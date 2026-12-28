@@ -38,7 +38,7 @@ $f$ çift olsun ve $(p, q)$ grafik üzerinde olsun. O zaman $q = f(p)$ olur. $-p
 Şimdi grafiğin bu özelliğe sahip olduğunu varsayalım ve $x$ tanım kümesinde olsun. $(x, f(x))$ noktası grafik üzerindedir, dolayısıyla $(-x, f(x))$ noktası da grafik üzerindedir. Grafiğin $-x$ üzerindeki noktasının yüksekliği $f(-x)$ olduğundan $f(-x) = f(x)$ olur. Böylece $f$ çifttir.
 :::
 
-Bölüm 2'nin diliyle, $f$ ancak ve ancak $f(-x) = f(x)$ ise, yani grafiğin ayna görüntüsü olan $y = f(-x)$ grafiği grafiğin kendisiyse çifttir (@thm:tr-mirror-y).
+Bölüm 2'nin diliyle, $f$ ancak ve ancak $f(-x) = f(x)$ ise, yani grafiğin $y$ eksenine göre simetriği olan $y = f(-x)$ grafiği, grafiğin kendisiyse çifttir (@thm:tr-mirror-y).
 
 ::: example ex:eo-quartic
 $f(x) = x^4 - 4x^2 + 3$ olsun. O zaman $f(-x) = (-x)^4 - 4(-x)^2 + 3 = x^4 - 4x^2 + 3 = f(x)$ olur, çünkü $-x$'in çift kuvveti, $x$'in aynı kuvvetine eşittir. Yani $f$ çifttir. @fig:eo-even grafiği gösteriyor. Kökleri $u = x^2$ değişken değiştirmesiyle buluruz: $u^2 - 4u + 3 = (u - 1)(u - 3)$, dolayısıyla $x^2 = 1$ ya da $x^2 = 3$ olur. Kökler $\pm 1$ ve $\pm\sqrt3$'tür. Teoremin öngördüğü gibi çiftler hâlinde gelirler.
@@ -67,11 +67,11 @@ Bir fonksiyonun çift olduğunu ispatlamak için tanım kümesindeki her $x$ iç
 :::
 
 ::: figure fig:eo-not-even {fig=s17-eo-not-even width=1}
-Çift olmayan iki fonksiyon. (a) $y = x^2 + 2x$: $1$ ve $-1$ üzerindeki noktaların yükseklikleri farklıdır. (b) $[-1, 2]$ üzerinde $y = x^2$: tanım kümesi simetrik değildir ve grafiğin $(1, 2]$ üzerindeki kısmının ayna görüntüsü yoktur.
+Çift olmayan iki fonksiyon. (a) $y = x^2 + 2x$: $1$ ve $-1$ üzerindeki noktaların yükseklikleri farklıdır. (b) $[-1, 2]$ üzerinde $y = x^2$: tanım kümesi simetrik değildir ve grafiğin $(1, 2]$ üzerindeki kısmının $y$ eksenine göre simetriği grafikte yoktur.
 :::
 
-::: pitfall pit:eo-one-pair (Tek bir çift ispat sayılmaz)
-$f(x) = x^2 + x^3 - x$ fonksiyonunda $f(1) = 1$ ve $f(-1) = 1$'dir. Bu, fonksiyonu çift yapmaz: $f(2) = 10$ ama $f(-2) = -2$'dir. Bir çift girdide değerlerin eşit olması hiçbir şeyi ispatlamaz. Çift olduğunun ispatı, rastgele seçilmiş bir $x$ kullanmalıdır.
+::: pitfall pit:eo-one-pair (Bir nokta çifti ispat değildir)
+$f(x) = x^2 + x^3 - x$ fonksiyonunda $f(1) = 1$ ve $f(-1) = 1$'dir. Bu, fonksiyonu çift yapmaz: $f(2) = 10$ ama $f(-2) = -2$'dir. 1 ve $-1$ gibi iki girdide değerlerin eşit olması hiçbir şeyi ispatlamaz. Çift olduğunun ispatı, tanım kümesindeki herhangi bir $x$ için yapılmalıdır.
 :::
 
 ::: check chk:eo-even

@@ -13,12 +13,12 @@ reviewed_by: ""
 @ex:fcomp-formulas içinde $f(x) = x + 3$ ve $g(x) = x^2$ fonksiyonları $(g \circ f)(x) = (x + 3)^2$ ve $(f \circ g)(x) = x^2 + 3$ sonuçlarını verdi. Bunlar farklı fonksiyonlardır. @fig:fcomp-order bunların grafiklerini gösteriyor. İlk grafik, $y = x^2$ parabolünün 3 birim sola ötelenmiş hâlidir. İkincisi, aynı parabolün 3 birim yukarı ötelenmiş hâlidir.
 
 ::: figure fig:fcomp-order {fig=s17-fcomp-order width=0.7}
-$y = (x + 3)^2$ (sürekli çizgi) ve $y = x^2 + 3$ (kesikli çizgi) grafikleri. Tek bir noktada kesişirler: $(-1, 4)$.
+$y = (x + 3)^2$ (düz çizgi) ve $y = x^2 + 3$ (kesikli çizgi) grafikleri. Tek bir noktada kesişirler: $(-1, 4)$.
 :::
 
-İki fonksiyon bir girdide aynı değeri alır. $(x + 3)^2 = x^2 + 3$ denklemi $x^2 + 6x + 9 = x^2 + 3$ verir, buradan $6x = -6$ ve $x = -1$ bulunur. Orada iki değer de 4'tür. İki fonksiyon ancak aynı tanım kümesine sahipse ve her girdide aynı değeri alıyorsa eşittir. Tek bir ortak değer yeterli değildir.
+İki fonksiyon bir girdide aynı değeri alır. $(x + 3)^2 = x^2 + 3$ denklemi $x^2 + 6x + 9 = x^2 + 3$ verir, buradan $6x = -6$ ve $x = -1$ bulunur. Orada iki değer de 4'tür. Bu bölümde bütün değer kümelerini $\mathbb{R}$ alıyoruz. O zaman iki fonksiyon, ancak ve ancak tanım kümeleri aynıysa ve her girdide aynı değeri alıyorlarsa eşittir. Tek bir ortak değer yeterli değildir.
 
-Bazen sıra önemli değildir. Sayı toplayan iki makine yer değiştirebilir: önce 2, sonra 5 eklemek ile önce 5, sonra 2 eklemek aynı sonucu verir. Doğrusal fonksiyonlarda sıranın ne zaman önemli olmadığını tam olarak bulabiliriz.
+Bazen sıra önemli değildir. $f \circ g = g \circ f$ ise $f$ ile $g$ yer değiştirir deriz. Sayı ekleyen iki makine yer değiştirir: önce 2, sonra 5 eklemek ile önce 5, sonra 2 eklemek aynı sonucu verir. Genel olarak bileşke işleminin değişme özelliği yoktur. Doğrusal fonksiyonlarda sıranın ne zaman önemli olmadığını tam olarak bulabiliriz.
 
 ::: proposition prop:fcomp-linear-commute (Doğrusal fonksiyonlar ne zaman yer değiştirir)
 $f(x) = ax + b$ ve $g(x) = cx + d$ olsun. O zaman ancak ve ancak $b(c - 1) = d(a - 1)$ ise $f \circ g = g \circ f$ olur.
@@ -67,7 +67,7 @@ $\mathbb{R}$ tanım kümeli $\mathrm{id}(x) = x$ fonksiyonuna birim fonksiyon de
 Bölüm 3'teki @exr:eo-compose alıştırmasında, dış fonksiyon $f$ ne olursa olsun, iç fonksiyon $g$ çiftse $f \circ g$ fonksiyonunun çift olduğunu gösterirsiniz. Nedeni kısadır: $(f \circ g)(-x) = f(g(-x)) = f(g(x))$. İki tek fonksiyonun bileşkesinin tek fonksiyon olduğunu da gösterirsiniz. Örneğin $\sqrt{x^2 + 1}$ çifttir, çünkü iç fonksiyonu $x^2 + 1$ çifttir. $(x^3 - x)^3$ tek fonksiyondur, çünkü $u^3$ ve $x^3 - x$ tek fonksiyonlarının bileşkesidir.
 
 ::: pitfall pit:fcomp-order (Sağdan sola okuyun)
-$g \circ f$ ifadesinde sağdaki fonksiyon önce işler. Sık yapılan bir hata, $g \circ f$ ifadesini soldan sağa, “önce $g$, sonra $f$” diye okumaktır. Bundan kaçınmak için değeri yazın: $(g \circ f)(x) = g(f(x))$. En içteki parantez önce işler.
+$g \circ f$ ifadesinde sağdaki fonksiyon önce işler. “$g$ bileşke $f$” diye okuruz, ama işlem sırası sağdan soladır. Sık yapılan bir hata, bunu “önce $g$, sonra $f$” diye anlamaktır. Bundan kaçınmak için değeri yazın: $(g \circ f)(x) = g(f(x))$. En içteki parantez önce işler.
 :::
 
 ::: check chk:fcomp-order

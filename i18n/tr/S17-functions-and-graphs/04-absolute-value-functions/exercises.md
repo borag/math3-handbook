@@ -71,7 +71,7 @@ $y = a|x - h| + k$ biçimindeki bir grafiğin köşesi $(-1, 3)$ noktasındadır
 :::
 
 ::: exercise exr:abs-fold-ex {level=2}
-$y = |x^2 - 2x - 3|$ ve $y = x^2 - 2|x| - 3$ grafiklerini çizin. Kökleri ve $x$ ekseni üzerinde olmayan en alçak ya da en yüksek noktaları verin.
+$y = |x^2 - 2x - 3|$ ve $y = x^2 - 2|x| - 3$ grafiklerini çizin. Kökleri ve $x$ ekseni üzerinde olmayan yerel en alçak ya da yerel en yüksek noktaları verin.
 :::
 
 ::: exercise exr:abs-floor-eq {level=2}
@@ -81,11 +81,11 @@ $y = |x^2 - 2x - 3|$ ve $y = x^2 - 2|x| - 3$ grafiklerini çizin. Kökleri ve $x
 :::
 
 ::: exercise exr:abs-parking {level=2}
-Bir otopark başlanan her saat için 3 alıyor, ama bir gün için hiçbir zaman 15'ten fazla almıyor. $0 < t \le 24$ olmak üzere $P(t)$, $t$ saatlik ücret olsun.
+Bir otopark başlanan her saat için 30 lira alıyor, ama bir gün için en fazla 150 lira alıyor. $0 < t \le 24$ olmak üzere $P(t)$, $t$ saatlik ücret olsun.
 
 (a) $P(0.5)$, $P(2)$, $P(2.1)$, $P(4.5)$ ve $P(10)$ değerlerini bulun.
 
-(b) $P(t)$ ifadesini tavan fonksiyonu ve $\min$ ile yazın. Ücret hangi andan itibaren 15'te kalır?
+(b) $P(t)$ ifadesini tavan fonksiyonu ve $\min$ ile yazın. Ücret hangi andan itibaren 150 lirada kalır?
 
 (c) $0 < t \le 6$ için $P$ fonksiyonunun grafiğini çizin.
 :::
@@ -103,7 +103,7 @@ $\lceil x \rceil$ tavan değeri, $x$'e eşit ya da $x$'ten büyük olan en küç
 :::
 
 ::: exercise exr:abs-min-sum {level=3}
-$S(x) = |x - 1| + |x - 2| + |x - 6|$ ifadesinin en küçük değerini ve bu değere ulaşıldığı $x$ sayısını bulun. Cevabınızı iki yolla ispatlayın: parçalarla ve üçgen eşitsizliğiyle.
+$S(x) = |x - 1| + |x - 2| + |x - 6|$ ifadesinin en küçük değerini ve bu değeri aldığı $x$ sayısını bulun. Cevabınızı iki yolla ispatlayın: parçalarla ve üçgen eşitsizliğiyle.
 :::
 
 ::: exercise exr:abs-hermite {level=3}
@@ -117,7 +117,7 @@ Her $x$ gerçek sayısı için $\lfloor x \rfloor + \left\lfloor x + \frac12 \ri
 :::
 
 ::: exercise exr:abs-gauss {level=4 source=miller2026fn}
-Tam değer fonksiyonunun sayı teorisinde uzun bir tarihi vardır. Gauss 1808'de bunun için $[x]$ köşeli parantezini kullandı. Iverson ise 1962'de $\lfloor x \rfloor$ işaretini ve İngilizcedeki “floor” (taban) adını getirdi. Bu alıştırma $100! = 1 \cdot 2 \cdot 3 \cdots 100$ içindeki 2 ve 5 çarpanlarını sayar.
+Tam değer fonksiyonunun sayı teorisinde uzun bir tarihi vardır. Gauss 1808'de bunun için $[x]$ köşeli parantezini kullandı. Iverson ise 1962'de $\lfloor x \rfloor$ işaretini getirdi. Bu alıştırma $100! = 1 \cdot 2 \cdot 3 \cdots 100$ içindeki 2 ve 5 çarpanlarını sayar.
 
 (a) $100!$ içindeki 2 çarpanlarının sayısının neden $\left\lfloor \frac{100}{2} \right\rfloor + \left\lfloor \frac{100}{4} \right\rfloor + \left\lfloor \frac{100}{8} \right\rfloor + \dots$ olduğunu açıklayın ve bu sayıyı hesaplayın.
 
@@ -129,6 +129,6 @@ Tam değer fonksiyonunun sayı teorisinde uzun bir tarihi vardır. Gauss 1808'de
 ## Konuşalım
 
 1. Mutlak değer, 0'a olan bir uzaklıktır ve $|a - b|$ iki sayı arasındaki uzaklıktır. Bu bölümün başka hangi kurallarını sayı doğrusu üzerindeki uzaklıklarla açıklayabilirsiniz?
-2. $|x|$ fonksiyonunun grafiğinin neden bir köşesi var, $x^2$ fonksiyonunun grafiğinin ise dibi yuvarlak? İki fonksiyonun $x = 0$ yakınındaki değerlerini karşılaştırın.
+2. $|x|$ fonksiyonunun grafiğinin neden bir köşesi vardır da $x^2$ fonksiyonunun grafiğinin köşesi yoktur? İki fonksiyonun $x = 0$ yakınındaki değerlerini karşılaştırın.
 3. Durumlara ayırarak yapılan bir çözümde, bir durum çözüm olmayan bir sayı verebilir. Bu neden olur ve bir grafik sizi nasıl uyarabilir?
 4. Günlük hayattan parçalı fonksiyon ya da basamak fonksiyonu olan kurallar bulun: fiyatlar, vergiler, notlar ya da posta ücretleri. Hangilerinde sıçramalar var ve nerede?

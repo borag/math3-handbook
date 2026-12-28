@@ -12,13 +12,13 @@ Kitabın ana konusu fonksiyondur: bir sayıyı alıp bir sayı veren kural. Bir 
 
 ## Kitabın sonunda neler yapabilirsiniz
 
-Kitabı bitirdiğinizde, formülünden yola çıkarak herhangi bir polinom ya da rasyonel fonksiyonun grafiğini kabaca çizebilirsiniz. $y = (x - 1)(x + 2)^2$ gibi bir polinom için köklerini, kökler arasında fonksiyonun işaretini ve grafiğin çok soldaki ve çok sağdaki davranışını bulursunuz. $y = \frac{2x + 1}{x - 3}$ gibi bir bölüm için ayrıca grafiğin yaklaştığı doğruları, yani asimptotlarını da bulursunuz. Bir fonksiyonun, varsa, ters fonksiyonunu bulabilirsiniz ve $\frac{x + 2}{x - 1} \ge 3$ gibi eşitsizlikleri işaret tablosuyla çözebilirsiniz.
+Kitabı bitirdiğinizde, köklerini bulabildiğiniz bir polinom ya da rasyonel fonksiyonun grafiğini formülünden yola çıkarak kabaca çizebilirsiniz. $y = (x - 1)(x + 2)^2$ gibi bir polinom için köklerini, kökler arasında fonksiyonun işaretini ve grafiğin çok soldaki ve çok sağdaki davranışını bulursunuz. $y = \frac{2x + 1}{x - 3}$ gibi bir bölüm için ayrıca grafiğin yaklaştığı doğruları, yani asimptotlarını da bulursunuz. Bir fonksiyonun, varsa, ters fonksiyonunu bulabilirsiniz ve $\frac{x + 2}{x - 1} \ge 3$ gibi eşitsizlikleri işaret tablosuyla çözebilirsiniz.
 
 ## Kitapta izlenecek yol
 
 On iki bölüm dört grup oluşturur.
 
-1. Fonksiyonlar. Bölüm 1 fonksiyonu, tanım kümesini, görüntü kümesini ve grafiğini tanımlar. Bölüm 2 grafikleri hareket ettirir: öteler, uzatır ve yansıtır. Bölüm 3, ayna simetrisi ya da nokta simetrisi olan grafikleri, yani çift ve tek fonksiyonları ele alır. Bölüm 4 mutlak değeri ve parçalar hâlinde verilen fonksiyonları inceler.
+1. Fonksiyonlar. Bölüm 1 fonksiyonu, tanım kümesini, görüntü kümesini ve grafiğini tanımlar. Bölüm 2 grafikleri hareket ettirir: öteler, uzatır ve yansıtır. Bölüm 3, bir doğruya ya da bir noktaya göre simetrik olan grafikleri, yani çift ve tek fonksiyonları ele alır. Bölüm 4 mutlak değeri ve parçalar hâlinde verilen fonksiyonları inceler.
 2. Eskilerden yeni fonksiyonlar. Bölüm 5 iki fonksiyonu art arda dizer, Bölüm 6 ise bir fonksiyonu geriye doğru çalıştırır.
 3. Polinomlar. Bölüm 7, doğal sayıları kalanlı böldüğünüz gibi, bir polinomu başka bir polinoma böler. Bölüm 8 kalan teoremini ve çarpan teoremini ispatlar, Bölüm 9 ise tam sayı katsayılı bir polinomun rasyonel köklerini bulur.
 4. Grafikler ve eşitsizlikler. Bölüm 10 polinomların, Bölüm 11 rasyonel fonksiyonların grafiklerini kabaca çizer. Bölüm 12 eşitsizlikleri çözmek için fonksiyonun işaretini kullanır.
@@ -31,11 +31,11 @@ Her bölümün parçaları aynıdır.
 
 1. Bir soru ve bir resim. Bölüm soruyu cevaplar.
 2. Öğretmenler için bir not, sonra “Hedefler” ve “Başlamadan önce”: bölümün hedefleri ve önceki bölümlerden ve kitaplardan nelere ihtiyacınız olduğunun bir listesi.
-3. Kısımlar. Her kısım bir örnekle başlar, sonra bir tanım, önermeler ve ispatlarını ve çözümlü örnekler verir. Her kısmın sonunda, devam etmeden önce “Kendinizi sınayın” başlığı altındaki soruları çözün. Cevapları bölümün sonundadır.
+3. Kısımlar. Her kısım bir örnekle başlar, sonra bir tanım, önermeler, bunların ispatlarını ve çözümlü örnekler verir. Her kısmın sonunda, devam etmeden önce “Kendinizi sınayın” başlığı altındaki soruları çözün. Cevapları bölümün sonundadır.
 4. “Dikkat” adlı kutular. Bu kutular, birçok öğrencinin yaptığı bir hatayı anlatır. Hatayı bildiğinizde ondan sakınabilirsiniz.
 5. Notlar. Fikirlerin tarihini ve fikirlerin sonraki kitaplarda nereye gittiğini anlatırlar.
 6. Bir özet ve yeni sembollerin bir tablosu.
-7. Alıştırmalar. Bir yıldız ★ rutin bir alıştırmayı, iki yıldız ★★ biraz düşünmeyi gerektiren bir alıştırmayı gösterir. Üç yıldız ★★★ bir fikir gerektiren bir problemi gösterir. Dört yıldız ★★★★ çoğunlukla bir yarışmadan ya da klasik bir kitaptan alınmış zor bir soruyu gösterir. ★ ve ★★ alıştırmalarının çözümleri bölümün sonundadır, ★★★ ve ★★★★ alıştırmalarının ise ipuçları vardır.
+7. Alıştırmalar. Bir yıldız ★ rutin bir alıştırmayı, iki yıldız ★★ biraz düşünmeyi gerektiren bir alıştırmayı gösterir. Üç yıldız ★★★ bir fikir gerektiren bir problemi gösterir. Dört yıldız ★★★★ çoğunlukla bir yarışmadan ya da klasik bir kitaptan alınmış zor bir soruyu gösterir. ★ ve ★★ alıştırmalarının çözümleri bölümün sonundadır. ★★★ ve ★★★★ alıştırmaları için orada bir ipucu ya da çözüm bulursunuz.
 8. “Konuşalım”. Bunlar bir arkadaşınızla ya da sınıfta konuşabileceğiniz sorular ve küçük bir projedir.
 
 ## İspatlar

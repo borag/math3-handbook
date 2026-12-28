@@ -72,10 +72,10 @@ Bu düzeyde bir formülde iki şey ters gidebilir. Bir payda 0 olabilir ve bir k
 
 ## İki çarpanın çarpımı
 
-Birçok koşul ikinci dereceden bir eşitsizliğe varır. Çarpımlarla ilgili bir olgu basit olanları çözer.
+Birçok koşul ikinci dereceden bir eşitsizliğe varır. Çarpımlarla ilgili bir özellik basit olanları çözmeye yeter.
 
 ::: proposition prop:dom-two-factors ($(x - a)(x - b)$ çarpımının işareti)
-$a < b$ olsun. Bu durumda $x < a$ ve $x > b$ için $(x - a)(x - b) > 0$, $a < x < b$ için $(x - a)(x - b) < 0$'dır.
+$a < b$ olsun. Bu durumda $x < a$ ya da $x > b$ ise $(x - a)(x - b) > 0$, $a < x < b$ ise $(x - a)(x - b) < 0$'dır.
 :::
 
 ::: proof

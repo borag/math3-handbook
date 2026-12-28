@@ -82,7 +82,7 @@ Görüntü kümesini bulun.
 ::: exercise exr:fcomp-parity {level=2}
 (a) $f$ tek, $g$ çift olsun ve ikisinin de tanım kümesi $\mathbb{R}$ olsun. $g \circ f$ fonksiyonunun çift olduğunu ispatlayın.
 
-(b) (a) şıkkını $f(x) = x^3$ ve $g(x) = |x| - 1$ ile kontrol edin.
+(b) (a) maddesini $f(x) = x^3$ ve $g(x) = |x| - 1$ ile kontrol edin.
 
 (c) $f(x) = x^3$ ve $g(x) = x + 1$ olsun. $g \circ f$ çift mi, tek mi, yoksa hiçbiri mi?
 :::
@@ -166,4 +166,4 @@ Richard Dedekind 1888'de bir fonksiyonu bir kümenin bir kümeye dönüşümü o
 1. Günlük hayatta art arda dizilmiş makineler bulun: bir yemek tarifi, iki otobüsle yapılan bir yolculuk ya da bir hesap makinesinin tuşları. Örneklerinizde adımların sırası önemli mi?
 2. $g \circ f$ fonksiyonunun tanım kümesi neden hem $f$'ye hem $g$'ye bağlıdır, ama $f$'nin tanım kümesi $g$'ye bağlı değildir?
 3. Aynı fonksiyon birkaç farklı biçimde makinelere ayrılabilir. İşe yarayan bir ayırmayı nasıl seçersiniz?
-4. Depo örneğinde su miktarı 20 litreye yaklaşır. Sabit bir değere oturan başka bir nicelik nerede görüyorsunuz? Ne kadar hızlı oturacağını ne belirler?
+4. Depo örneğinde su miktarı 20 litreye yaklaşır. Zamanla sabit bir değere yaklaşan başka hangi nicelikleri biliyorsunuz? Ne kadar hızlı oturacağını ne belirler?

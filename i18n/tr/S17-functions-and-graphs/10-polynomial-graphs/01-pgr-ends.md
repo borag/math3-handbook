@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Orijinden uzakta, bir polinomun grafiği baş teriminin grafiğine benzer. Bu kısımda bunu kesin hâle getiriyoruz. Diğer terimlerin işareti değiştiremeyeceği bir sayı buluyoruz ve grafiğin iki ucunu polinomun derecesinden ve baş katsayının işaretinden okuyoruz.
+Orijinden uzakta, bir polinomun grafiği baş teriminin grafiğine benzer. Bu kısımda bunu kesin hâle getiriyoruz. Öyle bir sayı buluyoruz ki mutlak değeri bu sayıdan büyük olan $x$ değerleri için diğer terimler işareti değiştiremez. Sonra grafiğin iki ucunu polinomun derecesinden ve baş katsayının işaretinden okuyoruz.
 
 ## Büyük girdiler
 
-$p(x) = x^3 - 4x^2 + x + 6$ polinomunu alın. $x = 10$ için terimler $1000$, $-400$, $10$ ve $6$'dır. $x = 100$ için terimler $1\,000\,000$, $-40\,000$, $100$ ve $6$'dır. Küp baskın gelir ve toplamdaki payı $x$ ile birlikte büyür. Sonraki lemma bunun ne kadar olduğunu söyler.
+$p(x) = x^3 - 4x^2 + x + 6$ polinomunu alın. $x = 10$ için terimler $1000$, $-400$, $10$ ve $6$'dır. $x = 100$ için terimler $1\,000\,000$, $-40\,000$, $100$ ve $6$'dır. $x^3$ terimi baskın gelir: terimlerin mutlak değerleri toplamındaki payı $x$ büyüdükçe artar. Sonraki lemma bunun ne kadar olduğunu söyler.
 
 ::: lemma lem:pgr-tail (Baş terim baskın gelir)
 $p(x) = a_n x^n + a_{n - 1} x^{n - 1} + \dots + a_1 x + a_0$ olsun; burada $n \ge 1$ ve $a_n \ne 0$ olsun. $C$, $k = 0, 1, \dots, n - 1$ için $\left|\frac{a_k}{a_n}\right|$ sayılarının en büyüğü olsun ve $R$, 1 ile $2nC$ sayılarından büyüğü olsun. O zaman $|x| \ge R$ olan her $x$ için
@@ -24,14 +24,14 @@ $$ p(x) = a_n x^n \left(1 + \frac{a_{n - 1}}{a_n} \cdot \frac1x + \frac{a_{n - 2
 1'den sonraki toplama $r(x)$ adını verelim. Bu toplamda $n - k \ge 1$ olmak üzere $\frac{a_k}{a_n} \cdot \frac{1}{x^{n - k}}$ biçiminde $n$ terim vardır. $|x| \ge 1$ olduğundan $|x|^{n - k} \ge |x|$ olur, bu yüzden her terimin mutlak değeri en çok $\frac{C}{|x|}$'tir. Üçgen eşitsizliğiyle $|r(x)| \le \frac{nC}{|x|}$ buluruz. $|x| \ge 2nC$ olduğundan bu değer en çok $\frac12$'dir. O zaman $1 + r(x)$ sayısı $\frac12$ ile $\frac32$ arasında kalır. Bu sayı pozitiftir, dolayısıyla $p(x)$, $a_n x^n$ ile aynı işaretlidir ve $|p(x)| = |a_n x^n| \, |1 + r(x)| \ge \frac12 |a_n| \, |x|^n$ olur.
 :::
 
-$p(x) = x^3 - 4x^2 + x + 6$ için $C = 6$ ve $R = 2 \cdot 3 \cdot 6 = 36$ buluruz. Bu sınır cömerttir: $p$ zaten $x > 3$ için pozitiftir. Ama sınır her polinom için çalışır ve bir resme ihtiyaç duymaz.
+$p(x) = x^3 - 4x^2 + x + 6$ için $C = 6$ ve $R = 2 \cdot 3 \cdot 6 = 36$ buluruz. Bu sınır gerekenden çok büyüktür: $p$ zaten $x > 3$ için pozitiftir. Ama böyle bir sınır her polinom için bulunur ve bunun için grafik gerekmez.
 
 ## Uç davranış
 
 $p(x)$ yeterince büyük her $x$ için verilen herhangi bir sayıdan büyük oluyorsa, $x$ sonsuza giderken $p(x)$ sonsuza gider deriz. Sembollerle, $x \to \infty$ iken $p(x) \to \infty$. Aynı biçimde $p(x) \to -\infty$, $p(x)$'in verilen herhangi bir negatif sayıdan küçük olması demektir.
 
 ::: definition def:pgr-end-behaviour (Uç davranış)
-Bir $f$ fonksiyonunun uç davranışı, büyük pozitif $x$ ve büyük negatif $x$ için aldığı değerleri anlatır. Bir polinom için, her uçta $f(x) \to \infty$ mu yoksa $f(x) \to -\infty$ mu olduğunu söyler.
+Bir $f$ fonksiyonunun uç davranışı, büyük pozitif $x$ ve büyük negatif $x$ için aldığı değerleri anlatır. Sabit olmayan bir polinom için, her uçta $f(x) \to \infty$ mu yoksa $f(x) \to -\infty$ mu olduğunu söyler.
 :::
 
 **Uç davranış**ı, grafiğin iki ucu hakkında bir ifadedir: sağ uçta grafik yukarı ya da aşağı gider, sol uçta da yukarı ya da aşağı gider.
@@ -74,7 +74,7 @@ Sıfırdan farklı polinomların çarpımının baş terimi, onların baş terim
 :::
 
 ::: proof
-$p = a x^m + (\text{alt terimler})$ ve $q = b x^k + (\text{alt terimler})$ olsun; burada $a \ne 0$ ve $b \ne 0$ olsun. Çarpımı açtığımızda $ab x^{m + k}$ terimi iki baş terimden gelir. $p$'nin bir terimi ile $q$'nun bir teriminin diğer her çarpımının derecesi $m + k$'den küçüktür. $ab \ne 0$ olduğundan $pq$ polinomunun baş terimi $ab x^{m + k}$'dir. Daha fazla çarpan için bu adımı tekrar tekrar kullanın.
+$p = a x^m + (\text{derecesi daha küçük terimler})$ ve $q = b x^k + (\text{derecesi daha küçük terimler})$ olsun; burada $a \ne 0$ ve $b \ne 0$'dır. Çarpımı açtığımızda $ab x^{m + k}$ terimi iki baş terimden gelir. $p$'nin bir terimi ile $q$'nun bir teriminin diğer her çarpımının derecesi $m + k$'den küçüktür. $ab \ne 0$ olduğundan $pq$ polinomunun baş terimi $ab x^{m + k}$'dir. Daha fazla çarpan için bu adımı tekrar tekrar kullanın.
 :::
 
 ::: example ex:pgr-ends-examples (Uçları okumak)
@@ -87,14 +87,14 @@ $p = a x^m + (\text{alt terimler})$ ve $q = b x^k + (\text{alt terimler})$ olsun
 
 ## Uzaktan görünüm
 
-@fig:pgr-zoom, $p(x) = x^3 - 4x^2 + x + 6 = (x + 1)(x - 2)(x - 3)$ polinomunu ve $y = x^3$ küpünü iki pencerede gösteriyor. Orijinin yakınında birbirlerinden çok farklıdırlar: $p$'nin üç kökü ve iki dönüşü vardır. Çok daha büyük bir pencerede iki grafik neredeyse aynıdır. @lem:pgr-tail nedeni verir: orada $p(x)$, $\frac12 x^3$ ile $\frac32 x^3$ arasında ve aslında $x^3$'e çok daha yakındır.
+@fig:pgr-zoom, $p(x) = x^3 - 4x^2 + x + 6 = (x + 1)(x - 2)(x - 3)$ polinomunu ve $y = x^3$ küpünü iki pencerede gösteriyor. Orijinin yakınında birbirlerinden çok farklıdırlar: $p$'nin üç kökü ve iki dönüşü vardır. Çok daha büyük bir pencerede iki grafik neredeyse aynıdır. Nedenini @lem:pgr-tail verir: $|x| \ge 36$ için $p(x)$, $\frac12 x^3$ ile $\frac32 x^3$ arasındadır ve aslında $x^3$'e çok daha yakındır.
 
 ::: figure fig:pgr-zoom {fig=s17-pgr-zoom width=1}
 (a) Orijinin yakınında, $y = (x + 1)(x - 2)(x - 3)$ (düz çizgi) ile $y = x^3$ (kesikli çizgi) farklı görünür. (b) $-40$ ile $40$ arasındaki pencerede, değerler binlik olarak alındığında, iki grafik neredeyse aynı eğridir.
 :::
 
 ::: pitfall pit:pgr-ends-middle (Uçlar ortayı söylemez)
-Uç davranışı grafiğin ortası hakkında hiçbir şey söylemez. $x^4$ ve $x^4 - 10x^2 + 9 = (x^2 - 1)(x^2 - 9)$ polinomlarının uçları aynıdır: iki uçta da yukarı. Birincinin 0'da tek bir kökü vardır. İkincinin $\pm 1$ ve $\pm 3$ olmak üzere dört kökü vardır ve $x$ ekseninin iki kez altına iner. Ortayı çizmek için köklere ve sonraki kısımlara ihtiyacımız var.
+Uç davranışı grafiğin ortası hakkında hiçbir şey söylemez. $x^4$ ve $x^4 - 10x^2 + 9 = (x^2 - 1)(x^2 - 9)$ polinomlarının uçları aynıdır: iki uçta da yukarı. Birincinin 0'da tek bir kökü vardır. İkincinin $\pm 1$ ve $\pm 3$ olmak üzere dört kökü vardır ve grafiği iki kez $x$ ekseninin altına iner. Ortayı çizmek için köklere ve sonraki kısımlara ihtiyacımız var.
 :::
 
 ::: check chk:pgr-ends

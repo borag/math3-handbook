@@ -16,7 +16,7 @@ $f$, tanım kümesi $A$ ve görüntü kümesi $B$ olan birebir bir fonksiyon ols
 
 Tanımdaki $x$ sayısı vardır, çünkü $y$, $f$'nin görüntü kümesindedir. Bu sayı tektir, çünkü $f$ birebirdir. Böylece $f^{-1}$ bir fonksiyondur. $f^{-1}$'i “$f$'nin tersi” diye okuruz. $f$'nin **ters fonksiyon**u, girdilerle çıktıların rollerini değiştirir:
 $$ f^{-1}(y) = x \quad \text{ancak ve ancak} \quad f(x) = y, $$
-burada $x \in A$ ve $y \in B$ alınır. Yani $f^{-1}$'in tanım kümesi $f$'nin görüntü kümesidir, $f^{-1}$'in görüntü kümesi de $f$'nin tanım kümesidir. Birebir olmayan bir fonksiyonun tersi yoktur: $x_1 \ne x_2$ olmak üzere $y = f(x_1) = f(x_2)$ çıktısı için $f^{-1}(y)$'nin iki değeri gerekirdi.
+burada $x \in A$ ve $y \in B$ alınır. Yani $f^{-1}$'in tanım kümesi $f$'nin görüntü kümesidir, $f^{-1}$'in görüntü kümesi de $f$'nin tanım kümesidir. Birebir olmayan bir fonksiyonun tersi yoktur: $x_1 \ne x_2$ olmak üzere $y = f(x_1) = f(x_2)$ çıktısı için $f^{-1}(y)$'nin iki değeri gerekirdi. Ders kitapları tersin var olması için $f$'nin birebir ve örten olmasını ister. Örten, görüntü kümesinin değer kümesine eşit olması demektir. Biz bu bölümde değer kümesi olarak her zaman $B$ görüntü kümesini alırız. Bu yüzden her birebir fonksiyon örten de olur ve tersi vardır.
 
 Sonlu bir küme üzerindeki fonksiyon için okları ters çeviririz. @fig:finv-arrows, $\{1, 2, 3, 4\}$ üzerinde $f(1) = 3$, $f(2) = 1$, $f(3) = 4$ ve $f(4) = 2$ olan birebir bir $f$ fonksiyonunu gösteriyor. Ters çevrilmiş oklar $f^{-1}(3) = 1$, $f^{-1}(1) = 2$, $f^{-1}(4) = 3$ ve $f^{-1}(2) = 4$ değerlerini verir.
 
@@ -26,7 +26,7 @@ Sonlu bir küme üzerindeki fonksiyon için okları ters çeviririz. @fig:finv-a
 
 ## Sadeleştirme kuralları
 
-$f^{-1}$ makinesi $f$'yi geri alır, $f$ de $f^{-1}$'i geri alır. Bölüm 5'in diliyle, iki bileşke de birim fonksiyondur.
+$f^{-1}$ makinesi $f$'nin yaptığını geri çevirir, $f$ de $f^{-1}$'in yaptığını geri çevirir. Bölüm 5'in diliyle, iki bileşke de her girdiyi değiştirmeden geri verir: $f^{-1} \circ f$ bunu $A$ üzerinde, $f \circ f^{-1}$ ise $B$ üzerinde yapar.
 
 ::: proposition prop:finv-cancel (Sadeleştirme kuralları)
 $f$, tanım kümesi $A$ ve görüntü kümesi $B$ olan birebir bir fonksiyon olsun. O zaman
@@ -42,7 +42,7 @@ $f$, tanım kümesi $A$ ve görüntü kümesi $B$ olan birebir bir fonksiyon ols
 
 Sadeleştirme kuralları, $f^{-1}$ için bir tahminin ne zaman doğru olduğunu da söyler.
 
-::: proposition prop:finv-check (Ters için bir test)
+::: proposition prop:finv-check (Ters fonksiyon için bir koşul)
 $f$'nin tanım kümesi $A$, görüntü kümesi $B$ olsun ve $g$, tanım kümesi $B$ olan bir fonksiyon olsun. Her $x \in A$ için $g(f(x)) = x$ ve her $y \in B$ için $f(g(y)) = y$ olsun. O zaman $f$ birebirdir ve $g = f^{-1}$.
 :::
 
@@ -52,7 +52,7 @@ $f(x_1) = f(x_2)$ olsun. Her iki yana $g$ uygulayalım: $x_1 = g(f(x_1)) = g(f(x
 
 ## Formül bulmak
 
-$f^{-1}$ için bir formül bulmak üzere $y = f(x)$ denklemini $x$ için çözeriz. Görüntü kümesindeki her $y$ için tek bir $x$ bulmamız için her adım tersinir olmalıdır. Sonuç $x = f^{-1}(y)$ olur. Pek çok kitap sonra değişkeni yeniden adlandırıp $f^{-1}(x)$ yazar, böylece girdiye yine $x$ denir. Bölüm 5'te açıklandığı gibi, girdinin adı önemli değildir.
+$f^{-1}$ için bir formül bulmak üzere $y = f(x)$ denklemini $x$ için çözeriz. Görüntü kümesindeki her $y$ için tek bir $x$ bulabilmek amacıyla, her adımdan geri dönülebilmelidir. Sonuç $x = f^{-1}(y)$ olur. Pek çok kitap sonra değişkenin adını değiştirip $f^{-1}(x)$ yazar, böylece girdiye yine $x$ denir. Bölüm 5'te açıklandığı gibi, girdinin adı önemli değildir.
 
 ::: example ex:finv-linear (Doğrusal bir fonksiyon)
 $f(x) = 2x + 3$ olsun. $y = 2x + 3$ denklemini çözelim: $x = \frac{y - 3}{2}$. Yani $f^{-1}(y) = \frac{y - 3}{2}$ ya da $f^{-1}(x) = \frac{x - 3}{2}$. @prop:finv-check ile kontrol edin: $f^{-1}(f(x)) = \frac{(2x + 3) - 3}{2} = x$ ve $f(f^{-1}(x)) = 2 \cdot \frac{x - 3}{2} + 3 = x$.
@@ -63,7 +63,7 @@ Bölüm girişindeki su deposu da aynı biçimde çalışır. $V = 200 + 15t$ de
 ::: example ex:finv-fraction (Bir kesir)
 $x \ne 2$ olmak üzere $f(x) = \frac{x + 1}{x - 2}$ olsun. $f^{-1}$'i tanım kümesiyle birlikte bulun.
 
-$y = \frac{x + 1}{x - 2}$ denklemini $x$ için çözün. $x - 2$ ile çarpın: $y(x - 2) = x + 1$, yani $yx - 2y = x + 1$ ve $x(y - 1) = 2y + 1$. $y \ne 1$ için $x = \frac{2y + 1}{y - 1}$ bulunur. $y = 1$ için denklem $0 = 3$ olur ve çözümü yoktur. Demek ki $f$'nin görüntü kümesi $y \ne 1$ olan tüm sayılardır, bu kümedeki her $y$ tek bir $x$'ten gelir ve
+$y = \frac{x + 1}{x - 2}$ denklemini $x$ için çözün. $x - 2$ ile çarpın: $y(x - 2) = x + 1$, yani $yx - 2y = x + 1$ ve $x(y - 1) = 2y + 1$. $y \ne 1$ için $x = \frac{2y + 1}{y - 1}$ bulunur. $y = 1$ için denklem $0 = 3$ olur ve çözümü yoktur. Bu $x$ hiçbir zaman 2 değildir, çünkü $2y + 1 = 2(y - 1)$ eşitliği $1 = -2$ verir. Demek ki $f$'nin görüntü kümesi $y \ne 1$ olan tüm sayılardır, bu kümedeki her $y$ tek bir $x$'ten gelir ve
 $$ f^{-1}(x) = \frac{2x + 1}{x - 1}, \qquad x \ne 1. $$
 Kontrol: $f^{-1}(f(0)) = f^{-1}\left(-\frac12\right) = \frac{-1 + 1}{-\frac32} = 0$.
 :::
@@ -71,11 +71,11 @@ Kontrol: $f^{-1}(f(0)) = f^{-1}\left(-\frac12\right) = \frac{-1 + 1}{-\frac32} =
 Bu örnek yararlı bir yan sonuç gösterir. $y = f(x)$ denklemini $x$ için çözmek, aynı zamanda $f$'nin görüntü kümesini bulmaktır: görüntü kümesi, çözümü olan $y$ değerlerinin kümesidir.
 
 ::: example ex:finv-cube-root (Bir küp)
-$f(x) = x^3 + 1$ olsun. $y = x^3 + 1$ denklemini çözelim: $x^3 = y - 1$. @prop:finv-cube gereği küp her değeri bir kez alır ve küpü $y - 1$ olan sayı, küpkök $\sqrt[3]{y - 1}$'dir. Yani $f^{-1}(x) = \sqrt[3]{x - 1}$ ve tanım kümesi $\mathbb{R}$'dir.
+$f(x) = x^3 + 1$ olsun. $y = x^3 + 1$ denklemini çözelim: $x^3 = y - 1$. @prop:finv-cube gereği küp fonksiyonu her değeri en çok bir kez alır. Küpü $y - 1$ olan tek sayı da $\sqrt[3]{y - 1}$ küpköküdür. Yani $f^{-1}(x) = \sqrt[3]{x - 1}$ ve tanım kümesi $\mathbb{R}$'dir.
 :::
 
 ::: pitfall pit:finv-reciprocal (Ters fonksiyon, çarpmaya göre ters değildir)
-$f^{-1}$ içindeki $-1$, değerin üssü değildir. $f(x) = 2x$ için ters fonksiyon $f^{-1}(x) = \frac x2$'dir ama çarpmaya göre ters $\frac{1}{f(x)} = \frac{1}{2x}$'tir. $x = 4$ için birincisi 2, ikincisi $\frac18$ olur. Bu gösterim, Bölüm 5'teki yinelemelerle uyumludur: $f^2 = f \circ f$ ve $f^{-1}$, bir $f$'yi geri alan fonksiyondur. Çarpmaya göre tersi parantezle, $\frac{1}{f(x)}$ ya da $\big(f(x)\big)^{-1}$ olarak yazarız.
+$f^{-1}$ içindeki $-1$, değerin üssü değildir. $f(x) = 2x$ için ters fonksiyon $f^{-1}(x) = \frac x2$'dir ama çarpmaya göre ters $\frac{1}{f(x)} = \frac{1}{2x}$'tir. $x = 4$ için birincisi 2, ikincisi $\frac18$ olur. Bu gösterim, Bölüm 5'teki yinelemelerle uyumludur: $f^2 = f \circ f$ ve $f^{-1}$, $f$'nin bir kez yaptığını geri çeviren fonksiyondur. Çarpmaya göre tersi parantezle, $\frac{1}{f(x)}$ ya da $\big(f(x)\big)^{-1}$ olarak yazarız.
 :::
 
 ::: check chk:finv-inverse

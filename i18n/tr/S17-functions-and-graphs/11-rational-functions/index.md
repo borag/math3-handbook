@@ -14,7 +14,7 @@ Başlangıçta derişim 0'dır. Derişim hiçbir zaman akan suyun derişimi olan
 (a) $0 \le t \le 200$ için $c(t) = \frac{30t}{t + 20}$ derişimi. Grafik 0'dan yükselir ve noktalı $c = 30$ doğrusuna yaklaşır. (b) Aynı formül, $t \ne -20$ olan bütün $t$ değerleri için. Solda ikinci bir kol görünür ve iki kol da noktalı $c = 30$ ve $t = -20$ doğrularına yaklaşır.
 :::
 
-$c$ fonksiyonu iki polinomun bölümüdür. Bu tür fonksiyonlara rasyonel fonksiyon denir. Bunların grafiklerinin, polinom grafiklerinde bulunmayan özellikleri vardır. Payda 0 olduğunda grafik düşey bir doğru boyunca yukarı ya da aşağı çıkabilir ya da tek bir noktası eksik olabilir. Orijinden uzakta grafik yatay bir doğruya ya da eğik bir doğruya yaklaşabilir. Bu doğrulara grafiğin asimptotları denir. Bu bölümde asimptotları formülden buluruz, resimlerin söylediği gibi davrandıklarını ispatlarız ve rasyonel fonksiyonların grafiklerini kabaca çizeriz.
+$c$ fonksiyonu iki polinomun bölümüdür. Bu tür fonksiyonlara rasyonel fonksiyon denir. Bunların grafiklerinin, polinom grafiklerinde bulunmayan özellikleri vardır. Paydanın 0 olduğu yerde grafik düşey bir doğru boyunca yukarı ya da aşağı gidebilir ya da grafiğin tek bir noktası eksik olabilir. Orijinden uzakta grafik yatay bir doğruya ya da eğik bir doğruya yaklaşabilir. Bu doğrulara grafiğin asimptotları denir. Bu bölümde asimptotları formülden buluruz, resimlerin söylediği gibi davrandıklarını ispatlarız ve rasyonel fonksiyonların grafiklerini kabaca çizeriz.
 
 ::: note {for=teachers}
 Kısım 1 rasyonel fonksiyonları tanımlar ve $\frac1x$, $\frac{1}{x^2}$ eğrilerini ve ötelenmiş $\frac{ax + b}{cx + d}$ eğrilerini inceler. Kısım 2, paydanın payın kökü olmayan bir kökünün düşey asimptot verdiğini ispatlar ve boşlukları ele alır. Kısım 3, Bölüm 7'deki @prop:pdiv-proper-small sınırını kullanarak yatay asimptotların üç durumunu derecelerden ispatlar. Kısım 4 eğik asimptotlar için aynısını yapar ve bir asimptot doğrusunun tek olduğunu ispatlar. Kısım 5 bilgileri kabaca çizim için bir yöntemde birleştirir. “Limit” sözcüğü kullanılmaz; tanımlar eşitsizliklerle yazılır ve N1 bunları limite dönüştürür.
@@ -24,7 +24,7 @@ Kısım 1 rasyonel fonksiyonları tanımlar ve $\frac1x$, $\frac{1}{x^2}$ eğril
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-1. bir rasyonel fonksiyonun tanım kümesini, kesişimlerini ve boşluklarını bulmak;
+1. bir rasyonel fonksiyonun tanım kümesini, grafiğinin eksenleri kestiği noktaları ve boşluklarını bulmak;
 2. düşey asimptotları bulmak ve grafiğin hangi tarafta yukarı, hangi tarafta aşağı gittiğini söylemek;
 3. yatay ya da eğik asimptotu derecelerden ve bölmeyle bulmak ve grafiğin asimptotun hangi tarafında kaldığını söylemek;
 4. bir rasyonel fonksiyonun işaret tablosunu yapmak ve grafiğini kabaca çizmek;

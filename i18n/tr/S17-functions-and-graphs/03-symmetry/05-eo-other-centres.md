@@ -1,14 +1,14 @@
 ---
-title: "Başka aynalar ve başka merkezler"
+title: "Başka simetri doğruları ve başka simetri merkezleri"
 source: content/S17-functions-and-graphs/03-symmetry/05-eo-other-centres.md
 source_hash: "454c7c4f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$y = x^2 - 4x + 1$ parabolü çift değildir ama bir ayna doğrusu vardır: ekseni, yani $x = 2$ doğrusu. $y = x^3 - 6x^2 + 9x - 4$ kübiği tek fonksiyon değildir ama bir merkezi vardır: yarım dönüşün grafiği kendi üzerine gönderdiği bir nokta. Bu kısımda böyle ayna doğrularını ve merkezleri buluyoruz. Fikir, grafiği Bölüm 2'deki gibi, ayna doğrusu $y$ eksenine ya da merkez orijine gelene kadar taşımaktır.
+$y = x^2 - 4x + 1$ parabolü çift değildir ama bir simetri doğrusu vardır: ekseni, yani $x = 2$ doğrusu. $y = x^3 - 6x^2 + 9x - 4$ üçüncü dereceden polinomu tek fonksiyon değildir ama bir merkezi vardır: yarım dönüşün grafiği kendi üzerine gönderdiği bir nokta. Bu kısımda böyle simetri doğrularını ve merkezleri buluyoruz. Fikir, grafiği Bölüm 2'deki gibi, simetri doğrusu $y$ eksenine ya da merkez orijine gelene kadar taşımaktır.
 
-## Düşey bir ayna doğrusu
+## Düşey bir simetri doğrusu
 
 $x = m$ düşey doğrusuna göre yansıma, $(m + t, q)$ noktasını $(m - t, q)$ noktasına gönderir. Bu yansıma grafiği kendi üzerine gönderiyorsa grafik $x = m$ doğrusuna göre simetriktir.
 
@@ -52,11 +52,11 @@ $f$ bir fonksiyon ve $(m, c)$ bir nokta olsun. $m + t$ tanım kümesinde olduğu
 Üçüncü ifade, böyle her $t$ için $f(-t + m) - c = -\big(f(t + m) - c\big)$ der, yani $f(m - t) + f(m + t) = 2c$. Bu 2. ifadedir. $g$'nin grafiği, $f$'nin grafiğinin $m$ birim sola ve $c$ birim aşağı taşınmış hâlidir (@prop:tr-shifts-commute). Bu taşıma $(m, c)$ noktasını orijine gönderir ve $(m, c)$ noktasına göre simetrik olan nokta çiftlerini orijine göre simetrik çiftlere gönderir. Bu yüzden 1. ifade $f$ için ancak ve ancak $g$'nin grafiği orijine göre simetrikse doğrudur. @thm:eo-odd-graph uyarınca bu, ancak ve ancak $g$ tek fonksiyonsa olur.
 :::
 
-İkinci ifadenin bir resmi vardır. $(m, c)$ noktası, $(m - t, f(m - t))$ noktasından $(m + t, f(m + t))$ noktasına giden doğru parçasının orta noktasıdır. İki yüksekliğin ortalaması $c$'dir.
+İkinci ifadeyi grafikte görebiliriz. $(m, c)$ noktası, $(m - t, f(m - t))$ noktasından $(m + t, f(m + t))$ noktasına giden doğru parçasının orta noktasıdır. İki yüksekliğin ortalaması $c$'dir.
 
-## Her kübiğin bir merkezi vardır
+## Her üçüncü dereceden polinomun bir merkezi vardır
 
-::: proposition prop:eo-cubic-centre (Bir kübiğin merkezi)
+::: proposition prop:eo-cubic-centre (Üçüncü dereceden bir polinomun merkezi)
 $f(x) = x^3 + px^2 + qx + r$ olsun ve $m = -\frac p3$ alalım. O zaman $f$'nin grafiği $(m, f(m))$ noktasına göre simetriktir.
 :::
 
@@ -67,11 +67,11 @@ $m = -\frac p3$ iken $t^2$'nin katsayısı $3m + p$ sıfırdır. Sabit terim $f(
 :::
 
 ::: example ex:eo-cubic-centre
-$f(x) = x^3 - 6x^2 + 9x - 4$ olsun. Burada $p = -6$ olduğundan $m = 2$ ve $f(2) = 8 - 24 + 18 - 4 = -2$ olur. Merkez $(2, -2)$ noktasıdır. Bir nokta çiftiyle kontrol edin: $f(0) = -4$ ve $f(4) = 64 - 96 + 36 - 4 = 0$. Yüksekliklerin ortalaması $\frac{-4 + 0}{2} = -2$'dir. @fig:eo-centre grafiği ve çifti gösterir. Aynı kübik Bölüm 2'de de görülmüştü: $y = x^3 - 3x$ grafiğinin 2 birim sağa ve 2 birim aşağı taşınmış hâli olarak.
+$f(x) = x^3 - 6x^2 + 9x - 4$ olsun. Burada $p = -6$ olduğundan $m = 2$ ve $f(2) = 8 - 24 + 18 - 4 = -2$ olur. Merkez $(2, -2)$ noktasıdır. Bir nokta çiftiyle kontrol edin: $f(0) = -4$ ve $f(4) = 64 - 96 + 36 - 4 = 0$. Yüksekliklerin ortalaması $\frac{-4 + 0}{2} = -2$'dir. @fig:eo-centre grafiği ve çifti gösterir. Aynı üçüncü dereceden polinom Bölüm 2'de de görülmüştü: $y = x^3 - 3x$ grafiğinin 2 birim sağa ve 2 birim aşağı taşınmış hâli olarak.
 :::
 
 ::: figure fig:eo-centre {fig=s17-eo-centre width=0.8}
-$y = x^3 - 6x^2 + 9x - 4$ kübiği $(2, -2)$ noktasına göre simetriktir. $(0, -4)$ ve $(4, 0)$ noktaları bir nokta çiftidir: merkez, aralarındaki doğru parçasının orta noktasıdır.
+$y = x^3 - 6x^2 + 9x - 4$ üçüncü dereceden polinomu $(2, -2)$ noktasına göre simetriktir. $(0, -4)$ ve $(4, 0)$ noktaları bir nokta çiftidir: merkez, aralarındaki doğru parçasının orta noktasıdır.
 :::
 
 ::: example ex:eo-fraction-centre

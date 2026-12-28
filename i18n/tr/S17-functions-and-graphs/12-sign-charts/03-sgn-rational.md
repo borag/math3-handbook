@@ -53,7 +53,7 @@ Böylece eşitsizlik $\frac{-(x - 3)(x + 2)}{x} > 0$ olur. Sıfırlar $-2$, 0 ve
 :::
 
 ::: figure fig:sgn-compare {fig=s17-sgn-compare width=0.8}
-$y = \frac{6}{x}$ ve $y = x - 1$ grafikleri. $x = -2$ ve $x = 3$ noktalarında kesişirler. $\frac{6}{x}$ grafiği, $x$ ekseninde işaretlenen $(-\infty, -2)$ ve $(0, 3)$ aralıklarında doğrunun üstündedir.
+$y = \frac{6}{x}$ ve $y = x - 1$ grafikleri. $x = -2$ ve $x = 3$ noktalarında kesişirler. $\frac{6}{x}$ grafiği, $x$ ekseninde işaretlenen $(-\infty, -2)$ ve $(0, 3)$ aralıklarında doğrunun yukarısındadır.
 :::
 
 ::: example ex:sgn-rat-two (İki kesir)
@@ -67,7 +67,7 @@ $$ [-3, -1) \cup (1, \infty). $$
 :::
 
 ::: figure fig:sgn-rational {fig=s17-sgn-rational width=0.8}
-$y = \frac{x + 3}{(x - 1)(x + 1)}$ grafiği. $-3$'te 0'dır; kesikli düşey doğruların bulunduğu $-1$ ve 1'de değeri yoktur. $(-3, -1)$ ve $(1, \infty)$ aralıklarında $x$ ekseninin üstündedir.
+$y = \frac{x + 3}{(x - 1)(x + 1)}$ grafiği. $-3$'te 0'dır; kesikli düşey doğruların bulunduğu $-1$ ve 1'de değeri yoktur. $(-3, -1)$ ve $(1, \infty)$ aralıklarında $x$ ekseninin yukarısındadır.
 :::
 
 Bir çarpan aynı anda hem payın hem de paydanın içinde bulunabilir. Onu sadeleştirebiliriz ama sıfırı tanım kümesinin dışında kalır.
@@ -78,14 +78,14 @@ $\frac{x^2 - 1}{x - 1} > 0$ eşitsizliğini çözün.
 Tanım kümesi $x \ne 1$'dir. $x \ne 1$ için $\frac{x^2 - 1}{x - 1} = \frac{(x - 1)(x + 1)}{x - 1} = x + 1$ olur. Bu yüzden eşitsizlik $x + 1 > 0$ ve $x \ne 1$ demektir. Çözüm kümesi $(-1, 1) \cup (1, \infty)$'dur. Bölüm 11, $\frac{x^2 - 1}{x - 1}$ grafiğinin $(1, 2)$ noktasında bir boşluğu olan $y = x + 1$ doğrusu olduğunu gösterir.
 :::
 
-Bir paydanın hiç sıfırı yoksa işareti sabittir ve onunla çarpabiliriz. Örneğin her $x$ için $x^2 + 1 > 0$ olur. Bu yüzden $\frac{x}{x^2 + 1} \le \frac{1}{2}$ eşitsizliği ile $2x \le x^2 + 1$ eşitsizliğinin, yani $(x - 1)^2 \ge 0$ eşitsizliğinin çözümleri aynıdır. Her gerçek sayı bir çözümdür.
+Bir paydanın hiç sıfırı yoksa işareti sabittir ve iki tarafı onunla çarpabiliriz. Payda her yerde pozitifse eşitsizliğin yönü değişmez, her yerde negatifse değişir. Örneğin her $x$ için $x^2 + 1 > 0$ olur. Bu yüzden $\frac{x}{x^2 + 1} \le \frac{1}{2}$ eşitsizliği ile $2x \le x^2 + 1$ eşitsizliğinin, yani $(x - 1)^2 \ge 0$ eşitsizliğinin çözümleri aynıdır. Her gerçek sayı bir çözümdür.
 
-::: example ex:sgn-rat-non (Karşı örnek: bir karekök)
-$\frac{\sqrt{x}}{x - 4} > 0$ eşitsizliği rasyonel eşitsizlik değildir, çünkü $\sqrt{x}$ bir polinom değildir. Bu kısmın yöntemini doğrudan kullanamayız. Ama işaret kuralları yine de işe yarar. $x > 0$ için $\sqrt{x}$ pozitiftir, bu yüzden bölüm $x - 4$'ün işaretini taşır. $x = 0$'da bölüm 0'dır, $x < 0$ için ise değeri yoktur. Böylece çözüm kümesi $(4, \infty)$'tur. Kısım 4 karekökleri ele alır.
+::: example ex:sgn-rat-non (Rasyonel olmayan bir örnek: bir karekök)
+$\frac{\sqrt{x}}{x - 4} > 0$ eşitsizliği rasyonel eşitsizlik değildir, çünkü $\sqrt{x}$ bir polinom değildir. Bu kısmın yöntemini doğrudan kullanamayız. Ama işaret kuralları yine de işe yarar. $x > 0$ için $\sqrt{x}$ pozitiftir, bu yüzden bölüm $x - 4$'ün işaretini taşır. $x = 0$'da bölüm 0'dır, $x < 0$ için ise değeri yoktur. Böylece çözüm kümesi $(4, \infty)$'dur. Kısım 4 karekökleri ele alır.
 :::
 
 ::: pitfall pit:sgn-multiply (İşareti bilinmeyen bir ifadeyle hiç çarpmayın)
-$\frac{6}{x} > x - 1$ eşitsizliğine sık görülen bir başlangıç, iki tarafı $x$ ile çarpmaktır. Bu, $6 > x^2 - x$ yani $(x - 3)(x + 2) < 0$ verir ve çözüm kümesi $(-2, 3)$ olur. Bu cevap üç yönden yanlıştır. $-6 > -2$ yanlış olduğu hâlde $x = -1$'i içerir. Tanım kümesinde olmayan $x = 0$'ı içerir. Ve çözüm olan $x = -3$'ü kaçırır. $x$ ile çarpmak yalnızca $x > 0$ için doğrudur. $x < 0$ için sıralamayı çevirir (@prop:ine-moves). Bunu @ex:sgn-rat-first ve @fig:sgn-compare ile karşılaştırın.
+$\frac{6}{x} > x - 1$ eşitsizliğine sık görülen bir başlangıç, iki tarafı $x$ ile çarpmaktır. Bu, $6 > x^2 - x$ yani $(x - 3)(x + 2) < 0$ verir ve çözüm kümesi $(-2, 3)$ olur. Bu cevap üç yönden yanlıştır. $-6 > -2$ yanlış olduğu hâlde $x = -1$'i içerir. Tanım kümesinde olmayan $x = 0$'ı içerir. Ve çözüm olan $x = -3$'ü kaçırır. $x$ ile çarpmak yalnızca $x > 0$ için doğrudur. $x < 0$ için eşitsizlik yön değiştirir (@prop:ine-moves). Bunu @ex:sgn-rat-first ve @fig:sgn-compare ile karşılaştırın.
 :::
 
 ::: check chk:sgn-rational

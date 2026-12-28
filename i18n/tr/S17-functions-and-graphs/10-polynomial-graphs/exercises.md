@@ -13,7 +13,7 @@ Her polinomun uç davranışını yazın.
 :::
 
 ::: exercise exr:pgr-leading {level=1}
-Çarpma işlemini yapmadan derece ve baş terimi bulun.
+Çarpma işlemini yapmadan dereceyi ve baş terimi bulun.
 
 (a) $(x + 1)^3 (x - 2)$ (b) $x(3 - x)^2 (2x + 1)$ (c) $(x^2 + 1)(4 - x^2)(x - 5)$
 :::
@@ -35,7 +35,7 @@ $p(x) = (x - 2)(x + 1)(x - 5)$ için $y$-kesenini, $x$-kesenlerini ve uç davran
 :::
 
 ::: exercise exr:pgr-ivt-basic {level=1}
-$x^3 + x - 3$ polinomunun 1 ile 2 arasında bir kökü olduğunu gösterin. Kökü bir ondalık basamağa kadar bulun.
+$x^3 + x - 3$ polinomunun 1 ile 2 arasında bir kökü olduğunu gösterin. Kökü onda birler basamağına yuvarlayarak bulun.
 :::
 
 ::: exercise exr:pgr-sketch-cubic {level=2}
@@ -85,7 +85,7 @@ $p(x) = x^3 - 3x$ olsun.
 
 (a) $p(x) - 2$ ve $p(x) + 2$ polinomlarını çarpanlarına ayırın.
 
-(b) $x \le 2$ için $p(x) \le 2$ ve $x \ge -2$ için $p(x) \ge -2$ olduğunu gösterin. Grafiğin hangi noktaları en üst ve en alt noktalardır?
+(b) $x \le 2$ için $p(x) \le 2$ ve $x \ge -2$ için $p(x) \ge -2$ olduğunu gösterin. Grafiğin tepesi ve çukuru hangi noktalardır?
 
 (c) Grafiği $y = 2$ ve $y = -2$ doğrularıyla birlikte kabaca çizin.
 :::
@@ -113,7 +113,7 @@ $p$ bir polinom ve $a$ bir sayı olsun. @lem:pgr-near ispatındaki gibi $p(a + t
 
 (a) $a$'nın, ancak ve ancak $c_0 = c_1 = \dots = c_{k - 1} = 0$ ve $c_k \ne 0$ ise katlılığı $k$ olan bir kök olduğunu ispatlayın.
 
-(b) (a) şıkkını kullanarak $x^4 - 4x^3 + 6x^2 - 4x + 1$ polinomunun 1 kökünün ve $x^3 + 3x^2 + 3x + 1$ polinomunun $-1$ kökünün katlılığını bulun.
+(b) (a) maddesini kullanarak $x^4 - 4x^3 + 6x^2 - 4x + 1$ polinomunun 1 kökünün ve $x^3 + 3x^2 + 3x + 1$ polinomunun $-1$ kökünün katlılığını bulun.
 :::
 
 ::: exercise exr:pgr-count-solutions {level=3}
@@ -129,13 +129,13 @@ $p(x) = x^3 + bx$ olsun; burada $b$ bir gerçek sayıdır.
 
 (a) $p$'nin tek fonksiyon olduğunu gösterin ve köklerini $b < 0$, $b = 0$ ve $b > 0$ durumları için bulun.
 
-(b) $b < 0$ için grafiğin orijinin solundaki en üst noktasının $x = -\sqrt{-b/3}$ noktasında olduğunu gösterin. İpucu: $p(x) - c$ polinomunun bu sayıda çift katlı kökü olacak şekilde $c$'yi bulun.
+(b) $b < 0$ için grafiğin orijinin solundaki en üst noktasının $x = -\sqrt{-b/3}$ noktasında olduğunu gösterin. İpucu: $p(x) - c$ polinomunun bu sayıda iki katlı kökü olacak şekilde $c$'yi bulun.
 :::
 
 ::: exercise exr:pgr-parity {level=4 source=oconnor1996a}
-Albert Girard 1629'da, $n$. dereceden bir denklemin her zaman $n$ çözümü olduğunu ileri sürdü. Gauss, bu türden bir teoremin ilk ispatını 1799'da verdi. S23'teki sonucu (@thm:fta-fundamental) şu biçimde kullanın: her gerçek polinom, bir sabitin, birinci dereceden çarpanların ve $b^2 - 4d < 0$ olan $x^2 + bx + d$ ikinci dereceden çarpanlarının çarpımıdır.
+Albert Girard 1629'da, $n$. dereceden bir denklemin her zaman $n$ çözümü olduğunu ileri sürdü. Gauss, bu türden bir teoremin ilk ispatını 1799'da verdi. S23'teki sonucu (@thm:fta-fundamental) şu biçimde kullanın: gerçek katsayılı her polinom; bir sabitin, birinci dereceden çarpanların ve $b^2 - 4d < 0$ olan $x^2 + bx + d$ biçimindeki ikinci dereceden çarpanların çarpımıdır.
 
-(a) $n$. dereceden bir gerçek polinomun, katlılıklarıyla sayılan gerçek köklerinin sayısının, $n$ çiftse çift, $n$ tekse tek olduğunu ispatlayın.
+(a) $n$. dereceden gerçek katsayılı bir polinomun, katlılıklarıyla sayılan gerçek köklerinin sayısının, $n$ çiftse çift, $n$ tekse tek olduğunu ispatlayın.
 
 (b) Derecesi tek sayı olan bir polinomun bir gerçek kökü olduğunu bir kez daha çıkarın ve @cor:pgr-odd-root ile karşılaştırın.
 
@@ -146,5 +146,5 @@ Albert Girard 1629'da, $n$. dereceden bir denklemin her zaman $n$ çözümü old
 
 1. Kabaca bir çizim ile bilgisayarın çizdiği grafik farklı görünebilir. Kabaca çizim neyi daha iyi gösterir, bilgisayar neyi daha iyi gösterir?
 2. @lem:pgr-tail içindeki $R$ gibi bir sınırı bilmek, sınır çok büyük olsa bile neden yararlıdır?
-3. Bir grafik $x$ eksenine değiyor. Bir değer tablosundan, grafiğin ona değip değmediğini mi yoksa birbirine çok yakın iki noktada mı kestiğini nasıl kontrol edebilirsiniz?
+3. Bir grafik $x$ eksenine değiyor. Bir değer tablosundan, grafiğin ona değdiğini mi yoksa birbirine çok yakın iki noktada mı kestiğini nasıl kontrol edebilirsiniz?
 4. Kutu probleminde polinom bütün $x$ değerleri için anlamlıdır ama kutu yalnızca $0 < x < 10$ için anlamlıdır. Bir modelin tanım kümesinin yalnızca bir bölümünde geçerli olduğu başka problemler bulun.

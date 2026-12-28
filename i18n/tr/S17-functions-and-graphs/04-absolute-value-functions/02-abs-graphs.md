@@ -14,7 +14,7 @@ Her girdi için tek bir çıktı veren kurala fonksiyon denir ve mutlak değer d
 Tanım kümesi $\mathbb{R}$ olan $x \mapsto |x|$ fonksiyonuna **mutlak değer fonksiyonu** denir.
 :::
 
-@prop:abs-cases uyarınca $y = |x|$ grafiği iki parçadan oluşur. $x \ge 0$ için $y = x$ doğrusu, $x < 0$ için $y = -x$ doğrusudur. @fig:abs-v iki yarım doğruyu gösteriyor. Bunlar orijinde kesişir ve sivri bir köşesi olan bir V oluşturur.
+@prop:abs-cases uyarınca $y = |x|$ grafiği iki parçadan oluşur. $x \ge 0$ için $y = x$ doğrusu, $x < 0$ için $y = -x$ doğrusudur. @fig:abs-v iki ışını gösteriyor. Bunlar orijinde kesişir ve sivri bir köşesi olan bir V oluşturur.
 
 ::: figure fig:abs-v {fig=s17-abs-v width=0.6}
 $y = |x|$ grafiği (düz çizgi): $x \ge 0$ için $y = x$ doğrusunun yarısı ve $x < 0$ için $y = -x$ doğrusunun yarısı. Noktalı çizgiler, iki doğrunun öbür yarılarıdır.
@@ -31,11 +31,11 @@ Formülden üç özellik okuyoruz ve bunları resimde görüyoruz.
 Bölüm 2'de grafikleri @thm:tr-combined ile hareket ettirmiştik. $y = a f(x - h) + k$ grafiği, $y = f(x)$ grafiğinden düşey yönde $a$ oranında uzatma, $h$ birim sağa ve $k$ birim yukarı öteleme ile elde edilir. Bunu $f(x) = |x|$ için kullanırız.
 
 ::: proposition prop:abs-v-shape ($a|x - h| + k$ grafiği)
-$a \ne 0$, $h$ ve $k$ gerçek sayılar olsun. $y = a|x - h| + k$ grafiği, eğimleri $a$ ve $-a$ olan ve $(h, k)$ köşesinde kesişen iki yarım doğrudan oluşur. Grafik $x = h$ doğrusuna göre simetriktir. $a > 0$ için V yukarı doğru açılır ve $k$ en küçük değerdir. $a < 0$ için V aşağı doğru açılır ve $k$ en büyük değerdir.
+$a \ne 0$, $h$ ve $k$ gerçek sayılar olsun. $y = a|x - h| + k$ grafiği, eğimleri $a$ ve $-a$ olan ve $(h, k)$ köşesinde kesişen iki ışından oluşur. Grafik $x = h$ doğrusuna göre simetriktir. $a > 0$ için V yukarı doğru açılır ve $k$ en küçük değerdir. $a < 0$ için V aşağı doğru açılır ve $k$ en büyük değerdir.
 :::
 
 ::: proof
-@prop:abs-cases uyarınca $x \ge h$ için $y = a(x - h) + k$ olur. Bu, $(h, k)$ noktasından geçen ve eğimi $a$ olan bir doğrudur. $x < h$ için $y = -a(x - h) + k$ olur. Bu da $(h, k)$ noktasından geçen ve eğimi $-a$ olan bir doğrudur. Demek ki grafik, $(h, k)$ noktasından başlayan iki yarım doğrudan oluşur.
+@prop:abs-cases uyarınca $x \ge h$ için $y = a(x - h) + k$ olur. Bu, $(h, k)$ noktasından geçen ve eğimi $a$ olan bir doğrudur. $x < h$ için $y = -a(x - h) + k$ olur. Bu da $(h, k)$ noktasından geçen ve eğimi $-a$ olan bir doğrudur. Demek ki grafik, $(h, k)$ noktasından başlayan iki ışından oluşur.
 
 $g(t) = a|t| + k$ fonksiyonu çifttir, bu yüzden $y = g(x - h)$ grafiği $x = h$ doğrusuna göre simetriktir (@thm:eo-line). $a > 0$ olsun. O zaman $a|x - h| \ge 0$ olur, dolayısıyla $y \ge k$ ve eşitlik $x = h$ noktasında sağlanır. $a < 0$ için $a|x - h| \le 0$ olur, dolayısıyla $y \le k$ ve eşitlik yine $x = h$ noktasında sağlanır.
 :::
@@ -47,7 +47,7 @@ $y = -2|x + 1| + 4$ grafiğinin köşesi $(-1, 4)$ noktasındadır, çünkü $x 
 :::
 
 ::: figure fig:abs-family {fig=s17-abs-family width=0.7}
-$y = |x|$ grafiği (düz çizgi), köşesi $(3, 1)$ olan $y = |x - 3| + 1$ grafiği (kesik çizgi) ve köşesi $(-1, 4)$, kökleri $-3$ ile 1 olan $y = -2|x + 1| + 4$ grafiği (noktalı çizgi).
+$y = |x|$ grafiği (düz çizgi), köşesi $(3, 1)$ olan $y = |x - 3| + 1$ grafiği (kesikli çizgi) ve köşesi $(-1, 4)$, kökleri $-3$ ile 1 olan $y = -2|x + 1| + 4$ grafiği (noktalı çizgi).
 :::
 
 Mutlak değerin içindeki bir çarpan @prop:abs-product ile dışarı çıkar. Örneğin $|2x - 6| = 2|x - 3|$ olur, bu yüzden $y = |2x - 6|$ grafiği köşesi $(3, 0)$ ve eğimleri $\pm 2$ olan bir V'dir. Köşe, mutlak değerin içindeki ifadenin köküne denk gelir.
@@ -68,7 +68,7 @@ $f$ bir fonksiyon olsun.
 2. $x \ge 0$ için $|x| = x$ olduğundan $f(|x|) = f(x)$ olur. $x \mapsto f(|x|)$ fonksiyonu çifttir, çünkü $f(|-x|) = f(|x|)$. Bu yüzden grafiği $y$ eksenine göre simetriktir (@thm:eo-even-graph) ve $x < 0$ olan kısım, $x > 0$ olan kısmın yansımasıdır.
 :::
 
-Sözle söylersek: $|f(x)|$, $x$ ekseninin altındaki kısımları yukarı katlar. $f(|x|)$ ise sol yarıyı atar ve yerine sağ yarının bir kopyasını koyar.
+Sözle söylersek: $|f(x)|$, $x$ ekseninin altındaki kısımları yukarı katlar. $f(|x|)$ ise sol yarıyı atar ve yerine sağ yarının $y$ eksenine göre simetriğini koyar.
 
 ::: example ex:abs-folds (Bir parabolü katlama)
 $f(x) = x^2 - 4x + 3 = (x - 1)(x - 3)$ olsun. 1 ve 3 kökleri arasında negatiftir ve en küçük değeri $f(2) = -1$'dir.

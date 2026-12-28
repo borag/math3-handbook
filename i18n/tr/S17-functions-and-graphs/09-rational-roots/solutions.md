@@ -93,7 +93,7 @@ Adaylar $\pm 1$ ve $\pm 3$'tür. $\pm 1$'deki değerler $1 - 4 + 3 = 0$, $\pm 3$
 :::
 
 ::: solution exr:rrt-parameter
-Polinom monik olduğu için bir rasyonel kök, 2'yi bölen bir tam sayıdır: $\pm 1$ ve $\pm 2$'den biri. 1'de değer $3 + k$, $-1$'de $1 - k$, 2'de $10 + 2k$ ve $-2$'de $-6 - 2k$'dır. Bunlar sırasıyla $k = -3$, $k = 1$, $k = -5$ ve $k = -3$ için 0'dır. Demek ki $k \in \{-5, -3, 1\}$. $k = -5$ için kök 2, $k = -3$ için kökler 1 ve $-2$, $k = 1$ için kök $-1$'dir.
+Polinom monik olduğu için bir rasyonel kök, 2'yi bölen bir tam sayıdır: $\pm 1$ ve $\pm 2$'den biri. 1'de değer $3 + k$, $-1$'de $1 - k$, 2'de $10 + 2k$ ve $-2$'de $-6 - 2k$'dır. Bunlar sırasıyla $k = -3$, $k = 1$, $k = -5$ ve $k = -3$ için 0'dır. Demek ki $k \in \{-5, -3, 1\}$. Rasyonel kök $k = -5$ için 2, $k = 1$ için $-1$'dir; $k = -3$ için rasyonel kökler 1 ve $-2$'dir.
 :::
 
 ::: solution exr:rrt-depress
@@ -115,7 +115,7 @@ Kontrol: $8 + 18 - 26 = 0$. $D > 0$ olduğu için @prop:rrt-one-root uyarınca 2
 :::
 
 ::: solution exr:rrt-parity
-(a) $f(x) = \sum a_kx^k$ yazın. O zaman $f(a) - f(b) = \sum a_k\left(a^k - b^k\right)$. İpucuna göre her $a^k - b^k$ farkı, $a - b$ çarpı bir tam sayıdır. Bu yüzden $a - b$ toplamı böler.
+(a) $f(x) = \sum a_kx^k$ yazın. O zaman $f(a) - f(b) = \sum a_k\left(a^k - b^k\right)$. İpucuna göre her $a^k - b^k$ farkı, $a - b$ çarpı bir tam sayıdır. Bu yüzden $a - b$ sayısı bu toplamı böler.
 
 (b) $r$ bir tam sayı olsun. $r$ çiftse $r - 0$ çifttir ve (a) uyarınca $f(r) - f(0)$'ı böler. Böylece $f(r) - f(0)$ çift sayıdır ve $f(r)$, $f(0)$ gibi tek sayıdır. $r$ tekse $r - 1$ çifttir ve aynı biçimde $f(r)$, $f(1)$ gibi tek sayıdır. 0 tek sayı değildir, bu yüzden $r$ kök değildir.
 

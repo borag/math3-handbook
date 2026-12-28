@@ -14,7 +14,7 @@ $<$ ve $>$ işaretleri basılı bir kitapta ilk kez 1631 tarihli *Artis Analytic
 Biliyor musunuz? $<$ ve $>$ işaretleri Harriot'un kendi el yazısında hiç bulunmaz. Miller'ın alıntıladığı tarihçiler Seltman ve Mizzy bunu söyler ve 1631 tarihli kitabın bu tür işaretlerin bilinen ilk kullanımı olduğunu ekler [@miller2026rel]. Harriot kendi kâğıtlarında farklı semboller kullandı. Kitaptaki işaretleri kitabın editörü getirdi [@oconnor2000b].
 :::
 
-“Küçük ya da eşit” ve “büyük ya da eşit” için işaretler daha sonra geldi. John Wallis 1670'te $<$ ve $>$ işaretlerinin üstüne bir çizgi koyarak işaretler kullandı. Pierre Bouguer 1734'te işaretlerin altına iki çizgi koydu [@miller2026rel]. Cajori, matematik işaretleri tarihinde bu bağıntılar için kullanılan daha pek çok işareti izler [@cajori1928, Cilt 1]. Bugün açının altında bir çizgi bulunan $\le$ ve $\ge$ işaretleri olağan işaretlerdir.
+“Küçük eşit” ve “büyük eşit” işaretleri daha sonra ortaya çıktı. John Wallis 1670'te, $<$ ve $>$ işaretlerinin üstüne bir çizgi eklenmiş işaretler kullandı. Pierre Bouguer 1734'te işaretlerin altına iki çizgi koydu [@miller2026rel]. Cajori, matematik işaretleri tarihinde bu bağıntılar için kullanılan daha pek çok işareti izler [@cajori1928, Cilt 1]. Bugün en çok, altında bir çizgi bulunan $\le$ ve $\ge$ işaretleri kullanılır.
 
 ## Buradan nereye
 

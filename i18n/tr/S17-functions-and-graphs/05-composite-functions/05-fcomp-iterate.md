@@ -21,7 +21,7 @@ $f(x) = 2x + 1$ olsun. O zaman $f^2(x) = 2(2x + 1) + 1 = 4x + 3$ ve $f^3(x) = 2(
 :::
 
 ::: pitfall pit:fcomp-iterate-power (Yineleme kuvvet değildir)
-Bu kitapta $f^2(x)$, $f(f(x))$ demektir. $\big(f(x)\big)^2$ demek değildir. $f(x) = 2x + 1$ için $f^2(x) = 4x + 3$ olur, ama $\big(f(x)\big)^2 = 4x^2 + 4x + 1$ olur. $x = 1$ iken birincisi 7, ikincisi 9'dur. Bazı kitaplar özel durumlarda $f^2$ ile $f$'nin karesini gösterir. Biz kareyi her zaman parantezle yazarız.
+Bu kitapta $f^2(x)$, $f(f(x))$ demektir. $\big(f(x)\big)^2$ demek değildir. $f(x) = 2x + 1$ için $f^2(x) = 4x + 3$ olur, ama $\big(f(x)\big)^2 = 4x^2 + 4x + 1$ olur. $x = 1$ iken birincisi 7, ikincisi 9'dur. Dikkat: lise ders kitaplarında $f^2(x)$ çoğu zaman $\big(f(x)\big)^2$ demektir. Biz kareyi her zaman parantezle yazarız.
 :::
 
 ## Sabit noktalar
@@ -59,12 +59,12 @@ $$ f^{n + 1}(x) - p = f\big(f^n(x)\big) - p = a\big(f^n(x) - p\big) = a \cdot a^
 Yani formül $n + 1$ için de doğrudur. Tümevarımla her $n \ge 1$ için doğrudur.
 :::
 
-Teorem, $f$'nin her çalışmasının $p$'ye olan uzaklığı $|a|$ ile çarptığını söyler. $|a| < 1$ için uzaklık küçülür ve yinelemeler $p$'ye giderek yaklaşır. $|a| > 1$ için uzaklık büyür ve yinelemeler, $p$'den başlamadıkları sürece $p$'den uzaklaşır. $a < 0$ için $x_n - p$ değerinin işareti her adımda değişir, bu yüzden yinelemeler $p$'nin bir yanından öbür yanına sıçrar. @ex:fcomp-iterates örneğinde $a = 2$ ve $p = -1$'dir ve gerçekten $f^n(0) + 1 = 2^n$ olur.
+Teorem, $f$'nin her çalışmasının $p$'ye olan uzaklığı $|a|$ ile çarptığını söyler. $|a| < 1$ için uzaklık küçülür ve yinelemeler $p$'ye giderek yaklaşır. $|a| > 1$ için uzaklık büyür ve yinelemeler, $p$'den başlamadıkları sürece $p$'den uzaklaşır. $a = -1$ için uzaklık değişmez ve yinelemeler $x_0$ ile $2p - x_0$ arasında gidip gelir. $a < 0$ için $x_n - p$ değerinin işareti her adımda değişir, bu yüzden yinelemeler $p$'nin bir yanından öbür yanına sıçrar. @ex:fcomp-iterates örneğinde $a = 2$ ve $p = -1$'dir ve gerçekten $f^n(0) + 1 = 2^n$ olur.
 
 ::: example ex:fcomp-tank (Bir su deposu)
 Bir depoda 100 litre su var. Her gün suyun yarısı kullanılıyor, sonra 10 litre ekleniyor. $n$ gün sonra depoda ne kadar su vardır?
 
-Litre cinsinden $w$ miktarı, $f(w) = \frac w2 + 10$ makinesiyle değişir. Burada $a = \frac12$ ve $b = 10$ olduğundan $p = \frac{10}{1/2} = 20$ olur. @thm:fcomp-linear-iterate gereği $f^n(100) - 20 = \frac{80}{2^n}$ olur, yani $n$ gün sonra depoda $20 + \frac{80}{2^n}$ litre su vardır. Miktarlar 60, 40, 30, 25, 22.5 diye gider. Uzun vadede depoda yaklaşık 20 litre su kalır. 20 litre suyu olan bir depo 20'de kalır: 10 litre kullanır ve 10 litre geri alır.
+Litre cinsinden $w$ miktarı, $f(w) = \frac w2 + 10$ makinesiyle değişir. Burada $a = \frac12$ ve $b = 10$ olduğundan $p = \frac{10}{1/2} = 20$ olur. @thm:fcomp-linear-iterate gereği $f^n(100) - 20 = \frac{80}{2^n}$ olur, yani $n$ gün sonra depoda $20 + \frac{80}{2^n}$ litre su vardır. Miktarlar 60, 40, 30, 25, 22.5 diye gider. Uzun vadede depoda yaklaşık 20 litre su kalır. 20 litre suyu olan bir depo 20'de kalır: 10 litre kullanılır, sonra 10 litre eklenir.
 :::
 
 ## Örümcek ağı şemaları

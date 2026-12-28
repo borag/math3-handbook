@@ -13,12 +13,12 @@ reviewed_by: ""
 ::: definition def:fcomp-composition (Bileşke)
 $f$ ve $g$ birer fonksiyon olsun. $g \circ f$ bileşkesi, kuralı şu olan fonksiyondur:
 $$ (g \circ f)(x) = g\big(f(x)\big). $$
-Tanım kümesi, $f$'nin tanım kümesinde olan ve $f(x)$'in $g$'nin tanım kümesinde olduğu bütün $x$ sayılarının kümesidir.
+Tanım kümesi, $f$'nin tanım kümesinde olan ve $f(x)$ değeri $g$'nin tanım kümesinde bulunan bütün $x$ sayılarının kümesidir.
 :::
 
-$g \circ f$ ifadesini “$f$'den sonra $g$” diye okuruz. $g \circ f$ fonksiyonu bir **bileşke fonksiyon**dur ve onu $f$ ile $g$'den elde eden işlem **bileşke**dir. $f$ fonksiyonu iç fonksiyon, $g$ ise dış fonksiyondur. İç fonksiyon, sağda yazılmasına rağmen ilk işlemi yapar. Bu sıra $g(f(x))$ formülünden gelir: $x$ girdisi önce $f$'ye girer, $f(x)$ ise $g$'ye girer.
+$g \circ f$ ifadesini “$g$ bileşke $f$” diye okuruz. Anlamı “önce $f$, sonra $g$”dir. $g \circ f$ fonksiyonu bir **bileşke fonksiyon**dur ve onu $f$ ile $g$'den elde etmeye yarayan işleme **bileşke** işlemi denir. $f$ fonksiyonu iç fonksiyon, $g$ ise dış fonksiyondur. İç fonksiyon, sağda yazılmasına rağmen ilk işlemi yapar. Bu sıra $g(f(x))$ formülünden gelir: $x$ girdisi önce $f$'ye girer, $f(x)$ ise $g$'ye girer.
 
-Tanımdaki tanım kümesi, iki makinenin de çalıştığı girdileri tam olarak içerir. $x$ sayısı $f$'ye girebilmeli, $f(x)$ çıktısı da $g$'ye girebilmelidir. $f$ ve $g$'nin tanım kümesi $\mathbb{R}$ ise $g \circ f$ bileşkesinin tanım kümesi de $\mathbb{R}$'dir.
+Tanımdaki tanım kümesi, iki makinenin de çalıştığı girdilerden oluşur; başka girdi içermez. $x$ sayısı $f$'ye girebilmeli, $f(x)$ çıktısı da $g$'ye girebilmelidir. $f$ ve $g$'nin tanım kümesi $\mathbb{R}$ ise $g \circ f$ bileşkesinin tanım kümesi de $\mathbb{R}$'dir.
 
 ::: example ex:fcomp-formulas (Formüllerden bileşke)
 $f(x) = x + 3$ ve $g(x) = x^2$ olsun. O zaman
@@ -58,7 +58,7 @@ $(g \circ f)(0)$ için $f(0) = 1$ okuruz. $g$'nin $(0, 4)$ noktasından $(2, 0)$
 :::
 
 ::: figure fig:fcomp-read {fig=s17-fcomp-read width=1}
-(a) $f$'nin grafiği. (b) $g$'nin grafiği. Kesikli yol $(g \circ f)(0)$ değerini okur: $x = 0$ noktasından $f$'nin grafiğine çıkmak $f(0) = 1$ verir, (b) resmindeki eksende 1'den $g$'nin grafiğine gitmek ise $g(1) = 2$ verir.
+(a) $f$'nin grafiği. (b) $g$'nin grafiği. $(g \circ f)(0)$ değeri şöyle okunur: (a) resmindeki renkli nokta $f(0) = 1$ değerini gösterir. (b) resmindeki kesikli çizgi, $x$ ekseninde 1'den $g$'nin grafiğine, oradan da $y$ ekseninde 2'ye gider: $g(1) = 2$.
 :::
 
 ## Bölüm 2'nin hareketleri birer bileşkedir

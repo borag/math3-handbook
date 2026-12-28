@@ -75,15 +75,15 @@ $f(2x - 6)$ grafiği, $f(2x)$ grafiğinin 6 birim sağa ötelenmiş hâli değil
 :::
 
 ::: pitfall pit:tr-order (Girdinin hareketlerini yanlış sırayla yapmak)
-Girdinin hareketleri başka bir sırayla yapılınca her zaman aynı sonucu vermez. $\sqrt x$ grafiğini $y$ eksenine göre yansıtın, sonra 2 birim sağa öteleyin. Yansıma $x$ yerine $-x$ koyar ve $\sqrt{-x}$ verir. Öteleme $x$ yerine $x - 2$ koyar ve tanım kümesi $(-\infty, 2]$ olan $\sqrt{-(x - 2)} = \sqrt{2 - x}$ verir. Diğer sırada önce $\sqrt{x - 2}$, sonra $\sqrt{-x - 2}$ elde ederiz ve tanım kümesi $(-\infty, -2]$ olur. Her hareket, o andaki formülde $x$ yerine bir şey koyar ve formülün öbür kısımlarını değiştirmez.
+Girdinin hareketleri başka bir sırayla yapılınca her zaman aynı sonucu vermez. $\sqrt x$ grafiğini $y$ eksenine göre yansıtın, sonra 2 birim sağa öteleyin. Yansıma $x$ yerine $-x$ koyar ve $\sqrt{-x}$ verir. Öteleme $x$ yerine $x - 2$ koyar ve tanım kümesi $(-\infty, 2]$ olan $\sqrt{-(x - 2)} = \sqrt{2 - x}$ verir. Diğer sırada önce $\sqrt{x - 2}$, sonra $\sqrt{-x - 2}$ elde ederiz ve tanım kümesi $(-\infty, -2]$ olur. Girdi üzerindeki her hareket, o andaki formülde $x$ yerine bir şey koyar ve formülün öbür kısımlarını değiştirmez.
 :::
 
 ## Her parabol aynı paraboldür
 
-Teorem, bütün parabollerin farklı ölçeklerde tek bir şekle sahip olduğunu gösterir.
+Teorem, bütün parabollerin $y = x^2$ parabolünden düşey uzatma, yansıma ve ötelemelerle elde edildiğini gösterir.
 
 ::: proposition prop:tr-all-parabolas (Bütün parabollerin tek şekli)
-$a \ne 0$ olsun. $y = ax^2 + bx + c$ grafiği, $y = x^2$ grafiğinin $|a|$ çarpanıyla bir düşey uzatma, $a < 0$ ise $x$ eksenine göre bir yansıma ve iki öteleme altındaki görüntüsüdür.
+$a \ne 0$ olsun. $y = ax^2 + bx + c$ grafiği, $y = x^2$ grafiğinden şu hareketlerle elde edilir: $|a|$ çarpanıyla bir düşey uzatma, $a < 0$ ise $x$ eksenine göre bir yansıma ve iki öteleme.
 :::
 
 ::: proof

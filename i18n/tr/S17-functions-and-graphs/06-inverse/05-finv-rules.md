@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Terslerin, sayıların çarpmaya göre terslerindeki gibi birkaç kuralı vardır. Bu kısımda bu kuralları @prop:finv-check testiyle ispatlayacağız ve kendi tersi olan fonksiyonlarla tanışacağız.
+Terslerin, sayıların çarpmaya göre terslerindeki gibi birkaç kuralı vardır. Bu kısımda bu kuralları @prop:finv-check önermesiyle ispatlayacağız ve kendi tersi olan fonksiyonlarla tanışacağız.
 
 ## Tersin tersi
 
@@ -44,8 +44,8 @@ $$ (g \circ f)\big(h(z)\big) = g\Big(f\big(f^{-1}(g^{-1}(z))\big)\Big) = g\big(g
 :::
 
 ::: example ex:finv-linear-rows (Bir dizi olarak doğrusal fonksiyon)
-$f(x) = 3x - 5$ fonksiyonu “3 ile çarpın, sonra 5 çıkarın” dizisidir. @thm:finv-composite gereği tersi “5 ekleyin, sonra 3'e bölün” dizisidir. Yani $f^{-1}(x) = \frac{x + 5}{3}$. Genel olarak, $a \ne 0$ için $ax + b$, Bölüm 5'teki gösterimle önce $m_a$ sonra $s_b$ dizisidir ve tersi önce $s_{-b}$ sonra $m_{1/a}$ dizisidir:
-$$ (s_b \circ m_a)^{-1} = m_{1/a} \circ s_{-b}, \qquad \text{yani} \qquad (ax + b) \text{ ifadesinin tersi } \frac{x - b}{a}. $$
+$f(x) = 3x - 5$ fonksiyonu “3 ile çarpın, sonra 5 çıkarın” işlemlerinden oluşur. @thm:finv-composite gereği tersi “5 ekleyin, sonra 3'e bölün” işlemlerinden oluşur. Yani $f^{-1}(x) = \frac{x + 5}{3}$. Genel olarak, $a \ne 0$ için $ax + b$, Bölüm 5'teki gösterimle önce $m_a$ sonra $s_b$ dizisidir ve tersi önce $s_{-b}$ sonra $m_{1/a}$ dizisidir:
+$$ (s_b \circ m_a)^{-1} = m_{1/a} \circ s_{-b}, \qquad \text{yani} \qquad (ax + b) \text{ ile verilen fonksiyonun tersi } \frac{x - b}{a}. $$
 :::
 
 ::: example ex:finv-moved (Ötelenmiş bir fonksiyonun tersi)
@@ -58,7 +58,7 @@ $g$'nin grafiği, $f$'nin grafiğinin $h$ sağa ve $k$ yukarı ötelenmiş hâli
 
 ## Kendi tersi olan fonksiyonlar
 
-Bazı makineler kendilerini geri alır. “İşareti değiştir” makinesi 5'i $-5$'e, $-5$'i de 5'e götürür.
+Bazı makineler kendi yaptıklarını geri çevirir. “İşareti değiştir” makinesi 5'i $-5$'e, $-5$'i de 5'e götürür.
 
 ::: proposition prop:finv-self (Kendi tersi olan fonksiyonlar)
 $f$, tanım kümesi $A$ olan bir fonksiyon olsun ve $A$ içindeki her $x$ için $f(x)$ de $A$ içinde olsun, ayrıca $A$ içindeki her $x$ için $f(f(x)) = x$ olsun. O zaman $f$ birebirdir, görüntü kümesi $A$'dır ve $f^{-1} = f$ olur. Grafiği, $y = x$ doğrusuna göre kendi yansımasıdır.
@@ -71,10 +71,10 @@ $A$ içindeki her $x$, $f(f(x))$'e eşittir, yani $f$'nin bir değeridir. Bütü
 $x \mapsto -x$, $x \mapsto c - x$ ve $x \ne 0$ için $x \mapsto \frac1x$ fonksiyonları kendi tersleridir. Bölüm 5'te gördüğünüz, $x \ne 1$ için tanımlı $f(x) = \frac{x + 1}{x - 1}$ fonksiyonu da öyledir. @fig:finv-self bu tür iki grafiği gösteriyor. Her biri $y = x$ doğrusuna göre simetriktir.
 
 ::: figure fig:finv-self {fig=s17-finv-self width=1}
-(a) $y = \frac1x$ grafiği ve (b) $y = \frac{x + 1}{x - 1}$ grafiği. Her grafik, $y = x$ doğrusuna (noktalı) göre kendi yansımasıdır, bu yüzden her fonksiyon kendi tersidir.
+(a) $y = \frac1x$ grafiği ve (b) $y = \frac{x + 1}{x - 1}$ grafiği. İki grafik de $y = x$ doğrusuna (noktalı çizgi) göre kendisinin simetriğidir, bu yüzden bu iki fonksiyonun her biri kendi tersidir.
 :::
 
-::: example ex:finv-self-check (Kendini geri alan bir fonksiyon)
+::: example ex:finv-self-check (Kendi tersi olan bir fonksiyon)
 $x \ne 2$ için $f(x) = \frac{2x + 5}{x - 2}$ fonksiyonunun kendi tersi olduğunu gösterin.
 
 Önce $f(x) \ne 2$ olduğunu görelim: $\frac{2x + 5}{x - 2} = 2$ denklemi $2x + 5 = 2x - 4$ verir ve bu yanlıştır. Demek ki $f(x)$ tanım kümesi içindedir. Sonra

@@ -127,11 +127,11 @@ $f \colon \mathbb{R} \to \mathbb{R}$ fonksiyonu her gerçek $x$ için $f(x) + 2f
 :::
 
 ::: exercise exr:dom-count-solutions {level=3}
-$f(x) = x^2$ fonksiyonunun tanım kümesi $[-1, 2]$ olsun. $f(x) = c$ denkleminin hangi $c$ sayıları için hiç çözümü yoktur, tek bir çözümü vardır ve tam iki çözümü vardır? Cevabı görmek için grafiği ve $y = c$ doğrusunu çizin, sonra cevabı ispatlayın.
+$f(x) = x^2$ fonksiyonunun tanım kümesi $[-1, 2]$ olsun. $f(x) = c$ denkleminin hangi $c$ sayıları için hiç çözümü yoktur, hangileri için tek bir çözümü vardır, hangileri için tam iki çözümü vardır? Cevabı görmek için grafiği ve $y = c$ doğrusunu çizin, sonra cevabı ispatlayın.
 :::
 
 ::: exercise exr:dom-dirichlet {level=4 source=oconnor2005fn}
-Dirichlet 1837'de $[0, 1]$ üzerinde, $x$ rasyonel olduğunda $D(x) = 0$ ve $x$ irrasyonel olduğunda $D(x) = 1$ olan $D$ fonksiyonunu inceledi. Burada aynı kuralı bütün gerçek $x$ değerleri için kullanıyoruz.
+Dirichlet 1829'da $[0, 1]$ üzerinde, $x$ rasyonel olduğunda $D(x) = 0$ ve $x$ irrasyonel olduğunda $D(x) = 1$ olan $D$ fonksiyonunu inceledi. Burada aynı kuralı bütün gerçek $x$ değerleri için kullanıyoruz.
 
 (a) $D\left(\frac12\right)$, $D\left(\sqrt2\right)$, $D(0.25)$ ve $D\left(1 + \sqrt2\right)$ değerlerini bulun. $D$'nin neden bir fonksiyon olduğunu açıklayın ve görüntü kümesini bulun.
 
@@ -146,5 +146,5 @@ Dirichlet 1837'de $[0, 1]$ üzerinde, $x$ rasyonel olduğunda $D(x) = 0$ ve $x$ 
 
 1. Bir girdi için iki çıktı veren bir makine fonksiyon değildir. İki girdi için tek çıktı veren bir makine ise fonksiyondur. Tanımın bu iki durumu neden farklı ele aldığını bir sınıf arkadaşınıza açıklayın.
 2. $\frac{1}{x}$ formülü bir fonksiyon mudur? Daha ne bilmeniz gerekir? Tanım kümesinin rolünü tartışın.
-3. Bir görüntü kümesi için eksiksiz bir cevap neden iki parça ister? Parça 1'in tek başına yanlış bir görüntü kümesi verdiği bir örnek bulun.
+3. Bir görüntü kümesi için eksiksiz bir cevap neden iki adım ister? 1. adımın tek başına yanlış bir görüntü kümesi verdiği bir örnek bulun.
 4. Günlük hayatınızda kuralı bir formül değil bir cümle olan bir fonksiyon bulun. Tanım kümesi ve görüntü kümesi nedir?

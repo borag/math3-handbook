@@ -79,11 +79,11 @@ Her eşitsizliği @prop:sgn-sqrt ile çözün.
 :::
 
 ::: exercise exr:sgn-graphs-above {level=2}
-$y = x^3$ fonksiyonunun grafiği, $y = x^2 + 2x$ fonksiyonunun grafiğinin nerede üstündedir? İki grafik nerede kesişir?
+$y = x^3$ fonksiyonunun grafiği, $y = x^2 + 2x$ fonksiyonunun grafiğinin nerede yukarısındadır? İki grafik nerede kesişir?
 :::
 
 ::: exercise exr:sgn-box-design {level=3}
-24 cm × 9 cm boyutunda bir kartondan her köşeden kenarı $x$ cm olan bir kare keseriz ve kenarları yukarı katlayarak üstü açık bir kutu elde ederiz.
+24 cm × 9 cm boyutlarındaki bir kartonun her köşesinden, kenarı $x$ cm olan bir kare keseriz ve kenarları yukarı katlayarak üstü açık bir kutu elde ederiz.
 
 (a) Hacmin $0 < x < 4.5$ için $V(x) = x(24 - 2x)(9 - 2x)$ cm³ olduğunu gösterin.
 
@@ -120,7 +120,7 @@ $$ a^3 + b^3 + c^3 - 3abc = \frac{1}{2}(a + b + c)\left[(a - b)^2 + (b - c)^2 + 
 
 (b) Bütün $a, b, c \ge 0$ için $a^3 + b^3 + c^3 \ge 3abc$ olduğunu çıkarın. Sonra $a = \sqrt[3]{u}$, $b = \sqrt[3]{v}$, $c = \sqrt[3]{w}$ koyun ve bütün $u, v, w \ge 0$ için $\frac{u + v + w}{3} \ge \sqrt[3]{uvw}$ olduğunu ispatlayın.
 
-(c) Kenarı 12 cm olan kare bir kartondan her köşeden kenarı $x$ cm olan bir kare keseriz ve üstü açık bir kutu katlarız. Hacmi $x(12 - 2x)^2$ olur. $x(12 - 2x)^2 = \frac{1}{4} \cdot 4x \cdot (12 - 2x) \cdot (12 - 2x)$ yazın ve (b) şıkkını kullanarak hacmin en çok 128 cm³ olduğunu ispatlayın. Hangi $x$ için hacim 128 cm³'e eşit olur?
+(c) Kenarı 12 cm olan kare bir kartondan her köşeden kenarı $x$ cm olan bir kare keseriz ve üstü açık bir kutu katlarız. Hacmi $x(12 - 2x)^2$ olur. $x(12 - 2x)^2 = \frac{1}{4} \cdot 4x \cdot (12 - 2x) \cdot (12 - 2x)$ yazın ve (b) maddesini kullanarak hacmin en çok 128 cm³ olduğunu ispatlayın. Hangi $x$ için hacim 128 cm³'e eşit olur?
 :::
 
 ## Konuşalım

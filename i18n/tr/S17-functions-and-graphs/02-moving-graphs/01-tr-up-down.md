@@ -12,7 +12,7 @@ Bir top yerden yukarı doğru atılıyor. $t$ saniye sonra yüksekliği $h(t) = 
 
 Formüldeki bir değişikliğin ne yaptığını görmek için grafiği belirgin bir şekle sahip bir fonksiyona ihtiyacımız var. Tanım kümesi $[-3, 3]$ olan ve grafiği şu dört noktadan geçen kırık çizgi olan $f$ fonksiyonunu kullanıyoruz:
 $$ (-3, 1), \quad (-1, 3), \quad (1, 0), \quad (3, 2). $$
-@fig:tr-shape bunu gösteriyor. Bu noktalardan ikisinin arasında grafik bir doğru parçasıdır. Böylece $f(-3) = 1$, $f(-2) = 2$, $f(-1) = 3$, $f(0) = 1.5$, $f(1) = 0$ ve $f(3) = 2$ olur. Görüntü kümesi $[0, 3]$ aralığıdır. Grafiğin hiçbir simetrisi yoktur, bu yüzden her hareketini görebiliriz. Bu $f$ fonksiyonunu bölüm boyunca kullanıyoruz.
+@fig:tr-shape bunu gösteriyor. Ardışık iki nokta arasında grafik bir doğru parçasıdır. Böylece $f(-3) = 1$, $f(-2) = 2$, $f(-1) = 3$, $f(0) = 1.5$, $f(1) = 0$ ve $f(3) = 2$ olur. Görüntü kümesi $[0, 3]$ aralığıdır. Grafiğin hiçbir simetrisi yoktur, bu yüzden her hareketini görebiliriz. Bu $f$ fonksiyonunu bölüm boyunca kullanıyoruz.
 
 ::: figure fig:tr-shape {fig=s17-tr-shape width=0.8}
 Bu bölümün $f$ fonksiyonu. Grafiği $(-3, 1)$, $(-1, 3)$, $(1, 0)$ ve $(3, 2)$ noktalarından geçen kırık çizgidir. Tanım kümesi $[-3, 3]$, görüntü kümesi $[0, 3]$ aralığıdır. Kesikli kopya, iki birim daha yukarıdaki $y = f(x) + 2$ grafiğidir.
@@ -46,10 +46,10 @@ $y = x^2$ parabolü (düz çizgi) ve kopyaları $y = x^2 + 3$ ile $y = x^2 - 2$ 
 
 ## Kökler kayar
 
-Düşey öteleme tanım kümesini kaydırmaz ama kökleri kaydırır. $g(x) = f(x) + k$ fonksiyonunun kökleri $f(x) = -k$ denkleminin çözümleridir. Bu yüzden düşey öteleme, @ex:tr-up-family içinde olduğu gibi kök oluşturabilir ve kökleri ortadan kaldırabilir.
+Düşey öteleme tanım kümesini kaydırmaz ama kökleri kaydırır. $g(x) = f(x) + k$ fonksiyonunun kökleri $f(x) = -k$ denkleminin çözümleridir. Bu yüzden düşey öteleme, @ex:tr-up-family içinde olduğu gibi kök oluşturabilir ve kökleri ortadan kaldırabilir. Bir fonksiyonun köklerine fonksiyonun sıfırları da denir.
 
 ::: example ex:tr-roots-shift
-$k$ hangi sayılar olduğunda $x^2 - 4x + k = 0$ denkleminin iki kökü vardır? $x^2 - 4x + k = (x - 2)^2 - 4 + k$ yazın. $y = x^2 - 4x$ grafiğinin tepe noktası $(2, -4)$ noktasıdır. $k$ eklemek tepe noktasını $(2, k - 4)$ noktasına taşır. Parabol yukarı doğru açıldığı için, ancak ve ancak tepe noktası eksenin altındaysa $x$ ekseniyle iki kez kesişir: $k - 4 < 0$, yani $k < 4$. Diskriminant koşulu $16 - 4k > 0$ da aynı cevabı verir.
+$k$'nin hangi değerleri için $x^2 - 4x + k = 0$ denkleminin iki farklı gerçek kökü vardır? $x^2 - 4x + k = (x - 2)^2 - 4 + k$ yazın. $y = x^2 - 4x$ grafiğinin tepe noktası $(2, -4)$ noktasıdır. $k$ eklemek tepe noktasını $(2, k - 4)$ noktasına taşır. Parabol yukarı doğru açıldığı için, ancak ve ancak tepe noktası eksenin altındaysa $x$ ekseniyle iki kez kesişir: $k - 4 < 0$, yani $k < 4$. Diskriminant koşulu $16 - 4k > 0$ da aynı cevabı verir.
 :::
 
 ::: example ex:tr-reciprocal-up
@@ -57,12 +57,12 @@ $y = \frac1x + 1$ grafiği, $y = \frac1x$ grafiğinin 1 birim yukarı ötelenmi�
 :::
 
 ::: pitfall pit:tr-add-output (Girdiye değil, çıktıya ekleyin)
-$f(x) + 3$ formülü, $f$ makinesi çalıştıktan sonra 3 ekler. $f(x + 3)$ formülü ise önce 3 ekler. Bunlar farklı fonksiyonlardır. $f(x) = x^2$ ve $x = 1$ için $f(1) + 3 = 4$ ama $f(1 + 3) = 16$ bulunur. $f(x + 3)$ ifadesinin grafiğe ne yaptığını Kısım 2 gösterir.
+$f(x) + 3$ formülü, $f$ makinesi çalıştıktan sonra 3 ekler. $f(x + 3)$ formülü ise önce 3 ekler. Bunlar genellikle farklı fonksiyonlardır. $f(x) = x^2$ ve $x = 1$ için $f(1) + 3 = 4$ ama $f(1 + 3) = 16$ bulunur. $f(x + 3)$ ifadesinin grafiğe ne yaptığını Kısım 2 gösterir.
 :::
 
 ::: check chk:tr-up-down
-1. $f$'nin grafiği $(2, -1)$ noktasından geçiyor. $y = f(x) - 4$ grafiğinin hangi noktası bunun üstünde ya da altındadır?
+1. $f$'nin grafiği $(2, -1)$ noktasından geçiyor. $y = f(x) - 4$ grafiğinin hangi noktası bunun yukarısında ya da altındadır?
 2. $y = \sqrt{x} + 2$ grafiğini ötelenmiş bir grafik olarak anlatın. Tanım kümesi ve görüntü kümesi nedir?
 3. @fig:tr-shape içindeki $f$ fonksiyonunun görüntü kümesi $[0, 3]$ aralığıdır. $y = f(x) - 3$ fonksiyonunun görüntü kümesini ve köklerinin sayısını bulun.
-4. $k$ hangi değerler için $x^2 + 6x + k = 0$ denkleminin kökü yoktur? Bir düşey öteleme kullanın.
+4. $k$'nin hangi değerleri için $x^2 + 6x + k = 0$ denkleminin gerçek kökü yoktur? Bir düşey öteleme kullanın.
 :::

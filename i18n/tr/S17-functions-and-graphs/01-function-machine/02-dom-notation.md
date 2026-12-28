@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$f(x)$ adı kısadır ve çok bilgi taşır. Fonksiyonu $f$, girdiyi $x$ ve çıktıyı birlikte adlandırır. Bu kısımda onu okumayı, içine sayılar ve ifadeler koymayı ve en sık yapılan yanlış okumadan kaçınmayı öğreneceksiniz.
+$f(x)$ adı kısadır ve çok bilgi taşır. $f$ fonksiyonunu, $x$ girdisini ve çıktıyı bir arada gösterir. Bu kısımda onu okumayı, içine sayılar ve ifadeler koymayı ve en sık yapılan yanlış okumadan kaçınmayı öğreneceksiniz.
 
 ## Değerler
 
@@ -45,15 +45,15 @@ Yine $f(x) = x^2 - 2x$ olsun. İfadeyi $x$'in bulunduğu her yere parantezle koy
 Parantezler önemlidir. Onlar olmazsa $f(-x)$ yanlışlıkla $-x^2 - 2 \cdot -x$ olabilir ve ilk terim yanlış çıkar. $-x$'in karesi $(-x)^2 = x^2$'dir, $-x^2$ değil.
 
 ::: pitfall pit:dom-not-linear ($f(a + b)$, $f(a) + f(b)$ değildir)
-Çoğu fonksiyon için $f(a + b)$, $f(a) + f(b)$'den farklıdır. $f(x) = x^2$ için $f(1 + 2) = f(3) = 9$ buluruz ama $f(1) + f(2) = 1 + 4 = 5$'tir. Aynı biçimde $f(2x)$ genellikle $2f(x)$ değildir: burada $f(2x) = 4x^2$. Fonksiyonu bir toplamın ya da çarpımın içinden dışarı taşımayın. Bunun yerine girdinin tamamını kurala koyun.
+Çoğu fonksiyon için $f(a + b)$, $f(a) + f(b)$'den farklıdır. $f(x) = x^2$ için $f(1 + 2) = f(3) = 9$ buluruz ama $f(1) + f(2) = 1 + 4 = 5$'tir. Aynı biçimde $f(2x)$ genellikle $2f(x)$ değildir: burada $f(2x) = 4x^2$. Fonksiyonu bir toplamın terimlerine ya da bir çarpımın çarpanlarına dağıtmayın. Bunun yerine girdinin tamamını kurala koyun.
 :::
 
-Bazı fonksiyonlar bu özelliğe sahiptir. Sonraki önerme, bunların hepsini doğrusal kurallar arasında bulur.
+Bazı fonksiyonlar bu özelliğe sahiptir. Sonraki önerme, doğrusal kurallar arasında bu özelliğe sahip olanların hepsini bulur.
 
-::: proposition prop:dom-additive (Toplamlara saygı gösteren doğrusal kurallar)
+::: proposition prop:dom-additive (Toplamı koruyan doğrusal kurallar)
 $m$ ve $c$ sayılar olsun ve her gerçek $x$ için $f(x) = mx + c$ olsun. O zaman
 $$ f(a + b) = f(a) + f(b) $$
-denklemi, bütün gerçek $a$ ve $b$ sayıları için ancak ve ancak $c = 0$ olduğunda sağlanır. $c = 0$ ise bütün gerçek $k$ ve $a$ için $f(ka) = k f(a)$ de sağlanır.
+eşitliği, bütün gerçek $a$ ve $b$ sayıları için ancak ve ancak $c = 0$ olduğunda sağlanır. $c = 0$ ise bütün gerçek $k$ ve $a$ için $f(ka) = k f(a)$ de sağlanır.
 :::
 
 ::: proof
@@ -75,7 +75,7 @@ $x = 1$ ve $h = 2$ için bu $4$'tür. $(1, 1)$ ve $(3, 9)$ noktaları grafik üz
 :::
 
 ::: figure fig:dom-secant {fig=s17-dom-secant width=0.8}
-$y = x^2$ grafiği ve onun $(1, 1)$ ile $(3, 9)$ noktalarından geçen doğru. Girdi $h = 2$ değişir, değer $8$ değişir ve doğrunun eğimi $\frac{8}{2} = 4 = 2 \cdot 1 + 2$'dir.
+$y = x^2$ grafiği ve onun $(1, 1)$ ile $(3, 9)$ noktalarından geçen doğru. Girdi $h = 2$ birim, değer $8$ birim artar ve doğrunun eğimi $\frac{8}{2} = 4 = 2 \cdot 1 + 2$'dir.
 :::
 
 Demek ki bu fark bölümü, grafiğin iki noktasından geçen doğrunun eğimidir. S14, Bölüm 2'de bir doğrunun eğimi her nokta çifti için aynıydı. $y = x^2$ için $2x + h$ eğimi noktalara bağlıdır: grafik bir doğru değildir. N1'in diferansiyel hesabı, $h$ 0'a yaklaşırken bu fark bölümünü inceler.
@@ -99,7 +99,7 @@ Her pozitif tam sayı $n$ için $d(n)$, $n$'nin pozitif bölenlerinin sayısı o
 :::
 
 ::: example ex:dom-fare
-Bir taksi başlangıçta 10 ve her kilometre ya da kilometrenin başlanmış kısmı için 2 alır. 3 km'lik bir yolculuk $10 + 2 \cdot 3 = 16$ tutar. 3.2 km'lik bir yolculuk 4 başlanmış kilometre sayılır ve 18 tutar. Ücret, mesafenin bir fonksiyonudur. Kuralı “başlanmış” sözcüğünü içeren bir cümledir. Bölüm 4 bu tür kuralları tam değer fonksiyonuyla yazar.
+Bir taksi başlangıçta 10 lira ve her kilometre ya da kilometrenin başlanmış kısmı için 2 lira alır. 3 km'lik bir yolculuk $10 + 2 \cdot 3 = 16$ lira tutar. 3.2 km'lik bir yolculuk 4 başlanmış kilometre sayılır ve 18 lira tutar. Ücret, mesafenin bir fonksiyonudur. Kuralı “başlanmış” sözcüğünü içeren bir cümledir. Bölüm 4 bu tür kuralları tavan fonksiyonuyla yazar.
 :::
 
 ::: check chk:dom-notation

@@ -26,7 +26,7 @@ reviewed_by: ""
 1. En çok altı. Örneğin $x^6 + 1$'in kökü yoktur, çünkü $x^6 + 1 \ge 1$.
 2. $x^3 - 4x = x(x - 2)(x + 2)$ ve kökleri 0, 2 ve $-2$'dir. Derece 3'tür, bu yüzden @thm:rft-at-most-n gereğince başka kök yoktur.
 3. Dört kökü var, bu 3'ten fazladır. @cor:rft-zero gereğince $p$ sıfır polinomudur.
-4. Hayır. @cor:rft-horizontal gereğince bir doğru, bir kübiğin grafiğiyle en çok üç noktada kesişir.
+4. Hayır. @cor:rft-horizontal gereğince bir doğru, üçüncü dereceden bir polinomun grafiğiyle en çok üç noktada kesişir.
 :::
 
 ::: answer chk:rft-identity
@@ -53,13 +53,13 @@ reviewed_by: ""
 
 (b) Çarpan teoremi gereğince $x - 1$ ve $x + 2$ çarpandır, $x + 1$ ve $x - 2$ çarpan değildir.
 
-(c) @cor:rft-distinct-roots gereğince $(x - 1)(x + 2) = x^2 + x - 2$ bir çarpandır. Uzun bölme $x^3 - 3x + 2 = \left(x^2 + x - 2\right)(x - 1)$ verir, bu yüzden $p(x) = (x - 1)^2(x + 2)$.
+(c) @cor:rft-distinct-roots gereğince $(x - 1)(x + 2) = x^2 + x - 2$ bir çarpandır. Yazılı bölme $x^3 - 3x + 2 = \left(x^2 + x - 2\right)(x - 1)$ verir, bu yüzden $p(x) = (x - 1)^2(x + 2)$.
 :::
 
 ::: solution exr:rft-root-count
 (a) Hayır. @thm:rft-at-most-n gereğince en çok dört farklı kökü olabilir.
 
-(b) Örneğin $x^3 + x = x\left(x^2 + 1\right)$ polinomunun yalnızca 0 kökü vardır, $x^4 - 1 = (x - 1)(x + 1)\left(x^2 + 1\right)$ polinomunun ise yalnızca 1 ve $-1$ kökleri vardır.
+(b) Örneğin $x^3 + x = x\left(x^2 + 1\right)$ polinomunun tek kökü 0'dır, $x^4 - 1 = (x - 1)(x + 1)\left(x^2 + 1\right)$ polinomunun kökleri ise yalnızca 1 ve $-1$'dir.
 
 (c) Üç kökü var, bu 2'den fazladır. @cor:rft-zero gereğince $p$ sıfır polinomudur.
 :::
@@ -87,7 +87,7 @@ $p(x) = x^3 + 2x^2 - 5x - 6$ olsun. O zaman $p(-1) = -1 + 2 + 5 - 6 = 0$. $x + 1
 ::: solution exr:rft-two-unknowns
 Çarpan teoremi gereğince 1 ve $-2$ için değerler 0'dır:
 $$ 1 + a + b - 6 = 0, \qquad -8 + 4a - 2b - 6 = 0. $$
-Böylece $a + b = 5$ ve $2a - b = 7$. Toplayınca $3a = 12$, yani $a = 4$ ve $b = 1$. $x^3 + 4x^2 + x - 6$ polinomunun $(x - 1)(x + 2) = x^2 + x - 2$ çarpanı vardır ve uzun bölme bölüm olarak $x + 3$ verir. Böylece $x^3 + 4x^2 + x - 6 = (x - 1)(x + 2)(x + 3)$.
+Böylece $a + b = 5$ ve $2a - b = 7$. Toplayınca $3a = 12$, yani $a = 4$ ve $b = 1$. $x^3 + 4x^2 + x - 6$ polinomunun $(x - 1)(x + 2) = x^2 + x - 2$ çarpanı vardır ve yazılı bölme bölüm olarak $x + 3$ verir. Böylece $x^3 + 4x^2 + x - 6 = (x - 1)(x + 2)(x + 3)$.
 :::
 
 ::: solution exr:rft-two-remainders
@@ -159,5 +159,5 @@ $$ \left(2^{100} - 1\right)x + 2 - 2^{100}. $$
 
 (b) Toplam $1 + 2 - 3 + 4 = 4$'tür. İki kökün çarpımları $2 - 3 + 4 - 6 + 8 - 12 = -7$ verir. Üç kökün çarpımları $-6 + 8 - 12 - 24 = -34$ verir. Dördünün çarpımı $-24$'tür. Bunlar 4, $-7$, $-34$ ve $-24$'tür. $x^3$, $x^2$, $x$ ve 1'in katsayıları, bu sayıların önüne $-, +, -, +$ işaretleri konmuş hâlleridir.
 
-(c) $(x - a)(x - b)(x - c)(x - d)$ ifadesini açın. Her terim her çarpandan $x$'i ya da bir kökün eksilisini seçer. $x^3$ içeren terimler bir kök seçer, bu yüzden $x^3$'ün katsayısı $-(a + b + c + d)$'dir. Aynı biçimde $x^2$'nin katsayısı iki kökün çarpımlarının toplamıdır. $x$'in katsayısı üç kökün çarpımları toplamının eksilisidir ve sabit terim $abcd$'dir. Bu, (b)'deki örüntüdür ve S15'teki @thm:vieta-formulas bunun 2. dereceden durumudur.
+(c) $(x - a)(x - b)(x - c)(x - d)$ ifadesini açın. Açılımdaki her terim, her çarpandan ya $x$'i ya da kökün ters işaretlisini alarak oluşur. $x^3$ içeren terimler bir kök seçer, bu yüzden $x^3$'ün katsayısı $-(a + b + c + d)$'dir. Aynı biçimde $x^2$'nin katsayısı iki kökün çarpımlarının toplamıdır. $x$'in katsayısı üç kökün çarpımları toplamının ters işaretlisidir ve sabit terim $abcd$'dir. Bu, (b)'deki örüntüdür ve S15'teki @thm:vieta-formulas bunun 2. dereceden durumudur.
 :::

@@ -15,7 +15,7 @@ reviewed_by: ""
 7. Sıfır polinomunun bütün katsayıları 0'dır ve her sayı onun köküdür. Derecesi $n \ge 0$ olan bir polinomun en çok $n$ farklı kökü vardır.
 8. Yatay bir doğru, derecesi $n \ge 1$ olan bir polinomun grafiğiyle en çok $n$ noktada kesişir.
 9. 0 olan ya da derecesi en çok $n$ olan ve $n$'den fazla kökü bulunan bir polinom, sıfır polinomudur.
-10. Derecesi en çok $n$ olan iki polinom $n + 1$ farklı sayıda aynı değeri alıyorsa katsayıları aynıdır. Bu yüzden polinomlar arasındaki bir özdeşlik, katsayıların eşit olması demektir.
+10. Derecesi en çok $n$ olan iki polinomun değerleri $n + 1$ farklı sayı için eşitse katsayıları aynıdır. Bu yüzden polinomlar arasındaki bir özdeşlik, katsayıların eşit olması demektir.
 11. Belirsiz katsayılar yöntemi bir özdeşlikteki bilinmeyen sayıları bulur: her kuvvetin katsayılarını karşılaştırın ya da seçilen sayılardaki değerleri karşılaştırın.
-12. Birinci koordinatları farklı $n + 1$ noktadan 0 olan ya da derecesi en çok $n$ olan tek bir polinom geçer: bu, interpolasyon polinomudur. Lagrange biçimi onu, bir düğümde 1, diğerlerinde 0 değerini alan $L_i$ parçalarından kurar.
+12. Birinci koordinatları birbirinden farklı $n + 1$ nokta verilsin. Bu noktaların hepsinden geçen, 0 ya da derecesi en çok $n$ olan yalnızca bir polinom vardır: interpolasyon polinomu. Lagrange biçimi onu, bir düğümde 1, diğerlerinde 0 değerini alan $L_i$ parçalarından kurar.
 13. Bir değer listesi bir sonraki değeri belirlemez: $n = 0, \ldots, 4$ için $(n, 2^n)$ noktalarından geçen polinom 5'te 32 değil, 31 verir.

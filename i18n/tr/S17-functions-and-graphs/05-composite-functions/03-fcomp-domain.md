@@ -15,11 +15,11 @@ Bir makine dizisi, ancak her makine girdisini alabildiğinde çalışır. İlk m
 ::: example ex:fcomp-domain-root (İkinci dereceden ifadenin karekökü)
 $f(x) = x^2 - 4$ ve $g(u) = \sqrt u$ olsun. $g \circ f$ fonksiyonunu ve tanım kümesini bulun.
 
-Kural $(g \circ f)(x) = \sqrt{x^2 - 4}$ olur. $f$ fonksiyonunun tanım kümesi $\mathbb{R}$, $g$ fonksiyonunun tanım kümesi $[0, \infty)$ aralığıdır. Bu yüzden $x^2 - 4 \ge 0$ olmalıdır, yani $x^2 \ge 4$ ya da $|x| \ge 2$. Tanım kümesi $(-\infty, -2] \cup [2, \infty)$ olur. @fig:fcomp-domain grafiği gösteriyor. $-2$ ile 2 arasında grafik yoktur, çünkü orada $y = x^2 - 4$ parabolü $x$ ekseninin altında kalır.
+Kural $(g \circ f)(x) = \sqrt{x^2 - 4}$ olur. $f$ fonksiyonunun tanım kümesi $\mathbb{R}$, $g$ fonksiyonunun tanım kümesi $[0, \infty)$ aralığıdır. Bu yüzden $x^2 - 4 \ge 0$ olmalıdır, yani $x^2 \ge 4$, başka bir deyişle $|x| \ge 2$. Tanım kümesi $(-\infty, -2] \cup [2, \infty)$ olur. @fig:fcomp-domain grafiği gösteriyor. $-2$ ile 2 arasında grafik yoktur, çünkü orada $y = x^2 - 4$ parabolü $x$ ekseninin altında kalır.
 :::
 
 ::: figure fig:fcomp-domain {fig=s17-fcomp-domain width=0.7}
-$y = x^2 - 4$ parabolü (noktalı) ve $y = \sqrt{x^2 - 4}$ grafiği (sürekli). Bileşke yalnızca parabolün $x$ ekseni üzerinde ya da eksenin üstünde olduğu yerlerde vardır, yani $|x| \ge 2$ için.
+$y = x^2 - 4$ parabolü (noktalı) ve $y = \sqrt{x^2 - 4}$ grafiği (düz çizgi). Bileşke yalnızca parabolün $x$ ekseniyle kesiştiği ya da eksenin yukarısında kaldığı yerlerde vardır, yani $|x| \ge 2$ için.
 :::
 
 Bu tanım kümesi, @def:dom-natural anlamında $\sqrt{x^2 - 4}$ formülünün en geniş tanım kümesidir. Genel olarak bir formülün en geniş tanım kümesi, formülün anlattığı bileşkenin tanım kümesidir. İki adımlı yöntem onu bulur.
@@ -32,12 +32,12 @@ $g \circ f$ için bir formülü sadeleştirdikten sonra, sadeleşmiş formülün
 $f(x) = \sqrt x$ ve $g(x) = x^2 - 4$ olsun. $g \circ f$ fonksiyonunu ve tanım kümesini bulun.
 
 $f$ fonksiyonunun tanım kümesi $[0, \infty)$ aralığıdır ve $g$ her gerçek girdiyi alır. Bu yüzden $g \circ f$ fonksiyonunun tanım kümesi $[0, \infty)$ olur. $x \ge 0$ için $(\sqrt x)^2 = x$ olduğundan
-$$ (g \circ f)(x) = (\sqrt x)^2 - 4 = x - 4 \quad \text{şu değerler için: } x \ge 0. $$
-Grafik, $y = x - 4$ doğrusunun tamamı değildir. @fig:fcomp-simplify içindeki gibi, $(0, -4)$ noktasından başlayan yarım doğrudur. Öbür sırada $(f \circ g)(x) = \sqrt{x^2 - 4}$ olur, bu da @ex:fcomp-domain-root örneğindeki fonksiyondur.
+$$ (g \circ f)(x) = (\sqrt x)^2 - 4 = x - 4 \quad \text{burada } x \ge 0. $$
+Grafik, $y = x - 4$ doğrusunun tamamı değildir. @fig:fcomp-simplify içindeki gibi, başlangıç noktası $(0, -4)$ olan bir ışındır. Öbür sırada $(f \circ g)(x) = \sqrt{x^2 - 4}$ olur, bu da @ex:fcomp-domain-root örneğindeki fonksiyondur.
 :::
 
 ::: figure fig:fcomp-simplify {fig=s17-fcomp-simplify width=0.7}
-$y = (\sqrt x)^2 - 4$ grafiği, $y = x - 4$ doğrusunun $x \ge 0$ için olan yarım doğrusudur (sürekli) ve uç noktası $(0, -4)$ noktasıdır. Doğrunun geri kalanı (noktalı) grafiğin parçası değildir.
+$y = (\sqrt x)^2 - 4$ grafiği, $y = x - 4$ doğrusunun $x \ge 0$ için kalan ışınıdır (düz çizgi) ve başlangıç noktası $(0, -4)$ noktasıdır. Doğrunun geri kalanı (noktalı) grafiğin parçası değildir.
 :::
 
 ::: pitfall pit:fcomp-root-square (İki farklı bileşke)

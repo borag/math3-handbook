@@ -22,19 +22,19 @@ reviewed_by: ""
 
 ::: answer chk:rfn-horizontal
 1. $y = 2$; $y = 0$; yok.
-2. $f(x) = 1 + \frac{3x - 1}{x^2 + 1}$. Grafik $y = 1$ doğrusuyla $x = \frac13$'te kesişir ve büyük pozitif $x$ için doğrunun üstündedir.
+2. $f(x) = 1 + \frac{3x - 1}{x^2 + 1}$. Grafik $y = 1$ doğrusuyla $x = \frac13$'te kesişir ve büyük pozitif $x$ için doğrunun yukarısındadır.
 3. $\frac{600}{t + 20} \le 1$ eşitsizliği ancak ve ancak $t \ge 580$ dakika ise sağlanır.
 :::
 
 ::: answer chk:rfn-slant
 1. $y = x - 1$ (kalan $-1$); $y = 2x$ (kalan $3x$); $y = x - 1$ (kalan 2).
-2. Aradaki fark $-\frac{1}{x - 2}$'dir: büyük pozitif $x$ için doğrunun altında, büyük negatif $x$ için doğrunun üstündedir.
+2. Aradaki fark $-\frac{1}{x - 2}$'dir: büyük pozitif $x$ için doğrunun altında, büyük negatif $x$ için doğrunun yukarısındadır.
 3. Yatay asimptot eğimi 0 olan bir doğrudur. @prop:rfn-unique-line gereği bir uçta en çok bir asimptot doğrusu vardır.
 :::
 
 ::: answer chk:rfn-sketch
-1. $1 + \frac{4}{x - 1}$: merkez $(1, 1)$, iki kesişim de $-3$, görüntü kümesi $y \ne 1$ olan bütün $y$ değerleri.
-2. İşaretler $-$, $+$, $-$, $+$ ve işaret noktaları $-1$, 0 ve 1'dir. Fonksiyon tek olduğu için grafik orijine göre simetriktir. Ortadaki kol $x = -1$ boyunca aşağı iner, orijinden geçer ve $x = 1$ boyunca aşağı gider.
+1. $1 + \frac{4}{x - 1}$: merkez $(1, 1)$, $x$-keseni de $y$-keseni de $-3$, görüntü kümesi $y \ne 1$ olan bütün $y$ değerleri.
+2. Tablodaki sayılar $-1$, 0 ve 1'dir; işaretler soldan sağa $-$, $+$, $-$, $+$ olur. Fonksiyon tek olduğu için grafik orijine göre simetriktir. Ortadaki kol $x = -1$ boyunca aşağı iner, orijinden geçer ve $x = 1$ boyunca aşağı gider.
 3. Örneğin $\frac{3x^2}{x^2 - 4}$.
 :::
 
@@ -63,7 +63,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rfn-slant
-(a) $x^2 + 2x = (x + 1)^2 - 1$: $y = x + 1$. (b) $3x^2 - x + 2 = (x - 1)(3x + 2) + 4$: $y = 3x + 2$. (c) $x + 1 + \frac{1}{x^2}$: $y = x + 1$; grafik iki uçta da doğrunun üstündedir.
+(a) $x^2 + 2x = (x + 1)^2 - 1$: $y = x + 1$. (b) $3x^2 - x + 2 = (x - 1)(3x + 2) + 4$: $y = 3x + 2$. (c) $x + 1 + \frac{1}{x^2}$: $y = x + 1$; grafik iki uçta da doğrunun yukarısındadır.
 :::
 
 ::: solution exr:rfn-intercepts
@@ -71,11 +71,11 @@ $f(x) = \frac{(x - 3)(x + 2)}{(x - 1)(x + 1)}$. $x$-kesenleri 3 ve $-2$'dir ve $
 :::
 
 ::: solution exr:rfn-sketch-hole
-$x \ne \pm 2$ için $f(x) = \frac{(x + 2)(x - 1)}{(x - 2)(x + 2)} = 1 + \frac{1}{x - 2}$. Boşluk $\left(-2, \frac34\right)$ noktasındadır. Asimptotlar $x = 2$ (solda aşağı, sağda yukarı) ve $y = 1$'dir. Kesişimler $x = 1$ ve $y = \frac12$'dir. Grafik, merkezi $(2, 1)$ olan hiperboldür ve sol kolunda içi boş bir daire vardır.
+$x \ne \pm 2$ için $f(x) = \frac{(x + 2)(x - 1)}{(x - 2)(x + 2)} = 1 + \frac{1}{x - 2}$. Boşluk $\left(-2, \frac34\right)$ noktasındadır. Asimptotlar $x = 2$ (solda aşağı, sağda yukarı) ve $y = 1$'dir. $x$-keseni 1, $y$-keseni $\frac12$'dir. Grafik, merkezi $(2, 1)$ olan hiperboldür ve sol kolunda içi boş bir nokta vardır.
 :::
 
 ::: solution exr:rfn-sketch-even
-(a) $x^2 - 4 = (x^2 + 1) - 5$. Düşey asimptot yoktur. Asimptot $y = 1$'dir ve grafik onun altında kalır. Kesişimler $\pm 2$ ve $-4$'tür.
+(a) $x^2 - 4 = (x^2 + 1) - 5$. Düşey asimptot yoktur. Asimptot $y = 1$'dir ve grafik onun altında kalır. $x$-kesenleri $\pm 2$, $y$-keseni $-4$'tür.
 
 (b) $\frac{5}{x^2 + 1} \le 5$ olduğundan $f(x) \ge -4$ olur ve eşitlik yalnızca 0'da sağlanır. $-4 \le y < 1$ için $x^2 = \frac{4 + y}{1 - y} \ge 0$ denkleminin çözümü vardır. Görüntü kümesi $[-4, 1)$'dir.
 
@@ -87,15 +87,15 @@ $x \ne \pm 2$ için $f(x) = \frac{(x + 2)(x - 1)}{(x - 2)(x + 2)} = 1 + \frac{1}
 
 (b) $(0, \infty)$ üzerinde hem $x$ hem $-\frac4x$ artar (@prop:rfn-reciprocal), toplamları da artar (@ex:finv-sum-increasing). Aynısı $(-\infty, 0)$ üzerinde de geçerlidir.
 
-(c) Sağ kol aşağıdan $y$ ekseni boyunca yükselir, ekseni 2'de keser ve $y = x$ doğrusuna aşağıdan yaklaşır. Sol kol onun orijine göre yansımasıdır. Her $y$ için $x^2 - yx - 4 = 0$ denkleminin çarpımı $-4$ olan iki kökü vardır, bu yüzden görüntü kümesi $\mathbb{R}$'dir.
+(c) Sağ kol $y$ ekseni boyunca aşağıdan yükselir, $x$ eksenini 2'de keser ve $y = x$ doğrusuna aşağıdan yaklaşır. Sol kol onun orijine göre yansımasıdır. Her $y$ için $x^2 - yx - 4 = 0$ denkleminin çarpımı $-4$ olan iki kökü vardır, bu yüzden görüntü kümesi $\mathbb{R}$'dir.
 :::
 
 ::: solution exr:rfn-sign
-(a) İşaret noktaları $-1$ (çift), 0, 1 ve 3'tür. Sağda işaret $+$'dır. Sola giderken: $(1, 3)$ üzerinde $-$, $(0, 1)$ üzerinde $+$, $(-1, 0)$ üzerinde $-$ ve $(-\infty, -1)$ üzerinde $-$.
+(a) Tablodaki sayılar $-1$ (iki katlı kök), 0, 1 ve 3'tür. Sağda işaret $+$'dır. Sola giderken: $(1, 3)$ üzerinde $-$, $(0, 1)$ üzerinde $+$, $(-1, 0)$ üzerinde $-$ ve $(-\infty, -1)$ üzerinde $-$.
 
 (b) 0'da $\frac{p(0)}{s(0)}$ oranı $\frac{-3}{-1} = 3$'tür: sağda yukarı, solda aşağı. 1'de oran $\frac{-8}{1}$'dir: sağda aşağı, solda yukarı. Pay $(x^2 - x)\,x - 5x - 3$ olduğundan eğik asimptot $y = x$'tir ve grafik büyük pozitif $x$ için onun altındadır.
 
-(c) Sol kol $y = x$ doğrusunun üstünden gelir, eksene $-1$'de aşağıdan değer ve $x = 0$ boyunca aşağı gider. Ortadaki kol $x = 0$ ile $x = 1$ arasında yukarıdan sarkar. Sağ kol $x = 1$ boyunca yükselir, ekseni 3'te keser ve $y = x$ doğrusuna aşağıdan yaklaşır.
+(c) Sol kol $y = x$ doğrusunun yukarısından gelir, eksene $-1$'de aşağıdan değer ve $x = 0$ boyunca aşağı gider. Ortadaki kol $x = 0$ ile $x = 1$ arasındadır, iki uçta da yukarı gider ve $x$ ekseninin yukarısında kalır. Sağ kol $x = 1$ boyunca yükselir, ekseni 3'te keser ve $y = x$ doğrusuna aşağıdan yaklaşır.
 :::
 
 ::: solution exr:rfn-find
@@ -139,7 +139,7 @@ $x \ne \pm 2$ için $f(x) = \frac{(x + 2)(x - 1)}{(x - 2)(x + 2)} = 1 + \frac{1}
 :::
 
 ::: solution exr:rfn-centre
-İpucu. (a) $f(1 + t) = t + 2 + \frac2t$ ve $f(1 - t) = -t + 2 - \frac2t$. @thm:eo-centre teoremini kullanın. (b) Asimptotlar $x = 1$ ve $y = x + 1$'dir. (c) $f(x) - k = \frac{x^2 - kx + 1 + k}{x - 1}$ ifadesi, $k^2 - 4k - 4 = 0$ olduğunda çift katlı köke sahiptir; bu durumda sağ kol için $k = 2 + 2\sqrt2$ ve $x = 1 + \sqrt2$ bulunur. Simetri gereği sol kolun en yüksek noktası $\left(1 - \sqrt2, 2 - 2\sqrt2\right)$'dir.
+İpucu. (a) $f(1 + t) = t + 2 + \frac2t$ ve $f(1 - t) = -t + 2 - \frac2t$. @thm:eo-centre teoremini kullanın. (b) Asimptotlar $x = 1$ ve $y = x + 1$'dir. (c) $f(x) - k = \frac{x^2 - kx + 1 + k}{x - 1}$ ifadesi, $k^2 - 4k - 4 = 0$ olduğunda iki katlı köke sahiptir; bu durumda sağ kol için $k = 2 + 2\sqrt2$ ve $x = 1 + \sqrt2$ bulunur. Simetri gereği sol kolun en yüksek noktası $\left(1 - \sqrt2, 2 - 2\sqrt2\right)$'dir.
 :::
 
 ::: solution exr:rfn-meet-count

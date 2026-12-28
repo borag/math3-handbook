@@ -55,7 +55,7 @@ $x^3 + \frac{1}{2}x^2 - \frac{5}{2}x + 1$ polinomunun köklerini bulun. İpucu: 
 :::
 
 ::: exercise exr:rrt-parameter {level=2}
-$k$ hangi tam sayılar olduğunda $x^3 + kx + 2$ polinomunun rasyonel bir kökü vardır? Böyle her $k$ için kökü verin.
+$k$ hangi tam sayılar olduğunda $x^3 + kx + 2$ polinomunun rasyonel bir kökü vardır? Böyle her $k$ için polinomun bütün rasyonel köklerini yazın.
 :::
 
 ::: exercise exr:rrt-depress {level=2}
@@ -87,7 +87,7 @@ $f$, tam sayı katsayılı bir polinom olsun.
 ::: exercise exr:rrt-cardano-sum {level=3}
 Şunu ispatlayın:
 $$ \sqrt[3]{2 + \sqrt{5}} + \sqrt[3]{2 - \sqrt{5}} = 1. $$
-İpucu: bu sayıyı kök olarak alan bir indirgenmiş kübik bulun.
+İpucu: bu sayıyı kök olarak alan indirgenmiş üçüncü dereceden bir polinom bulun.
 :::
 
 ::: exercise exr:rrt-monic-trick {level=3}
@@ -97,7 +97,7 @@ $f(x) = 2x^3 + x^2 + x - 1$ olsun.
 
 (b) $y^3 + y^2 + 2y - 4$ polinomunun rasyonel köklerini bulun ve bunlardan $f$ polinomunun rasyonel köklerini çıkarın.
 
-(c) Bu hilenin tam sayı katsayılı her polinomu nasıl monik bir polinoma dönüştürdüğünü açıklayın.
+(c) Bu yolla tam sayı katsayılı her polinomun nasıl monik bir polinoma dönüştürülebileceğini açıklayın.
 :::
 
 ::: exercise exr:rrt-negative-d {level=3}
@@ -115,15 +115,15 @@ $\sqrt{2} + \sqrt{5}$ sayısını kök olarak alan, tam sayı katsayılı, dörd
 :::
 
 ::: exercise exr:rrt-theodorus {level=4 source=oconnor1999th}
-Platon, Theaitetos diyaloğunda Kireneli Theodoros'un 3'ün, 5'in ve böylece 17'ye kadar sayıların kareköklerinin irrasyonel olduğunu ispatladığını aktarır. O zamanın diliyle bu uzunluklar birimle ölçülemezdir.
+Platon, Theaitetos diyaloğunda Kireneli Theodoros'un 3'ün, 5'in ve 17'ye kadar olan diğer sayıların kareköklerinin irrasyonel olduğunu ispatladığını aktarır. O zamanın diliyle bu uzunluklar birimle ölçülemezdir.
 
 (a) 2'den 17'ye kadar hangi $n$ doğal sayıları için $\sqrt{n}$ irrasyoneldir?
 
-(b) (a) şıkkındaki cevabınızı @thm:rrt-roots ile ispatlayın.
+(b) (a) maddesindeki cevabınızı @thm:rrt-roots ile ispatlayın.
 
 (c) $\sqrt{3}$ sayısının irrasyonel olduğunu rasyonel kök teoremini kullanmadan ispatlayın. En sade biçimde bir $\frac{p}{q}$ kesri ve @prop:prm-euclid kullanın, F1'de $\sqrt{2}$ için yapılan ispattaki gibi.
 
-(d) (c) şıkkındaki ispat $\sqrt{4}$ için neden başarısız olur?
+(d) (c) maddesindeki ispat $\sqrt{4}$ için neden başarısız olur?
 :::
 
 ## Konuşalım
@@ -131,4 +131,4 @@ Platon, Theaitetos diyaloğunda Kireneli Theodoros'un 3'ün, 5'in ve böylece 17
 1. Arkadaşınız şöyle diyor: “Rasyonel kök teoremi bir polinomun köklerini verir.” Teorem ne verir, ne vermez?
 2. Hangi polinomların aday kök listesi kısa, hangilerinin uzundur? $x^3 + 5x - 1$ ile $12x^3 + 5x - 30$ polinomlarını karşılaştırın.
 3. F1'deki, $\sqrt{2}$ sayısının irrasyonel olduğunu gösteren ispatı Kısım 4'teki ispatla karşılaştırın. Hangisini $\sqrt[3]{7}$ için değiştirmek daha kolaydır?
-4. Bir kübik için, rasyonel kök araması ne zaman Cardano formülünden iyidir, formül ne zaman daha iyidir?
+4. Üçüncü dereceden bir polinom için, rasyonel kök araması ne zaman Cardano formülünden iyidir, formül ne zaman daha iyidir?

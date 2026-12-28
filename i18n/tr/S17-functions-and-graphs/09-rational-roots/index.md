@@ -14,10 +14,10 @@ Bölüm 8'deki çarpan teoremi, bir kök bulduktan sonra ne yapacağımızı sö
 $y = 2x^3 + 3x^2 - 8x + 3$ fonksiyonunun grafiği. Yalnızca sekiz kesir kök olabilir ve bunlar $x$ ekseninde işaretlenmiştir. Grafik, ekseni bunlardan üçünde keser: $-3$, $\frac{1}{2}$ ve 1. Bu üçü dolu gösterilmiştir.
 :::
 
-Aynı test, hiç rasyonel kök olmadığını da söyler. O zaman kökler irrasyoneldir ve $\sqrt{2}$, $\sqrt[3]{5}$ ve $\sqrt{2} + \sqrt{3}$ gibi sayıların irrasyonel olduğunu ispatlamak için yeni bir yol elde ederiz. Bölümün sonunda kökleri rasyonel olmayan kübik denklemlere bakacağız. Bunlar için on altıncı yüzyıldan kalma bir formül, küpkökler ve kareköklerle yazılmış bir kök verir.
+Aynı test, hiç rasyonel kök olmadığını da söyler. O zaman varsa gerçek kökler irrasyoneldir ve $\sqrt{2}$, $\sqrt[3]{5}$ ve $\sqrt{2} + \sqrt{3}$ gibi sayıların irrasyonel olduğunu ispatlamak için yeni bir yol elde ederiz. Bölümün sonunda kökleri rasyonel olmayan üçüncü dereceden denklemlere (kübik denklemlere) bakacağız. Bunların bir bölümü için on altıncı yüzyıldan kalma bir formül, küpkökler ve kareköklerle yazılmış bir kök verir.
 
 ::: note {for=teachers}
-Bölümün tek bir ana sonucu vardır: rasyonel kök teoremi (@thm:rrt-rational-root). Kısım 1 tam sayı kökler durumunu ispatlar, Kısım 2 ise aralarında asal sayılar üzerine bir lemmadan (@lem:rrt-coprime) yola çıkarak teoremin tamamını ispatlar. Kısım 3 teoremi, çarpan teoremi ve Horner yöntemiyle bir aramaya dönüştürür. Kısım 4 teoremi irrasyonelliği ispatlamak için kullanır (@thm:rrt-roots). Kısım 5 ileriye bir bakıştır: indirgenmiş bir kübik için Cardano formülünü (@thm:rrt-cardano) çıkarır ve bu formülün rasyonel bir kökü görünür biçimde vermediği yeri gösterir. Sık yapılan hatalar şunlardır: negatif adayları unutmak (@pit:rrt-negative), bir adayı kök sanmak (@pit:rrt-candidates-not-roots) ve bir kök bulduktan sonra aramayı bırakmak (@pit:rrt-repeated).
+Bölümün tek bir ana sonucu vardır: rasyonel kök teoremi (@thm:rrt-rational-root). Kısım 1 tam sayı kökler durumunu ispatlar, Kısım 2 ise aralarında asal sayılar üzerine bir lemmadan (@lem:rrt-coprime) yola çıkarak teoremin tamamını ispatlar. Kısım 3 teoremi, çarpan teoremi ve Horner yöntemiyle bir aramaya dönüştürür. Kısım 4 teoremi irrasyonelliği ispatlamak için kullanır (@thm:rrt-roots). Kısım 5 ileriye bir bakıştır: indirgenmiş üçüncü dereceden bir polinom için Cardano formülünü (@thm:rrt-cardano) çıkarır ve bu formülün rasyonel bir kökü görünür biçimde vermediği yeri gösterir. Sık yapılan hatalar şunlardır: negatif adayları unutmak (@pit:rrt-negative), bir adayı kök sanmak (@pit:rrt-candidates-not-roots) ve bir kök bulduktan sonra aramayı bırakmak (@pit:rrt-repeated).
 :::
 
 ## Hedefler
@@ -28,7 +28,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 2. rasyonel kök teoremini ifade etmek ve ispatlamak, tam sayı katsayılı bir monik polinomun neden tam sayı olmayan kesir kökü olmadığını açıklamak;
 3. bir polinomun bütün rasyonel köklerini bulmak ve onu çarpan teoremi ile Horner yöntemini kullanarak çarpanlarına ayırmak;
 4. $\sqrt[m]{n}$ ya da $\sqrt{2} + \sqrt{3}$ gibi bir sayının irrasyonel olduğunu, onu kök olarak alan bir polinomla ispatlamak;
-5. üçüncü dereceden bir denklemi indirgenmiş kübiğe dönüştürmek ve bazı indirgenmiş kübikleri Cardano formülüyle çözmek.
+5. üçüncü dereceden bir denklemi indirgenmiş üçüncü dereceden polinoma dönüştürmek ve bazı indirgenmiş üçüncü dereceden polinomları Cardano formülüyle çözmek.
 
 ## Başlamadan önce
 

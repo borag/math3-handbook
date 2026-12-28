@@ -33,8 +33,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:sgn-uses
-1. $x^2 - 5x + 4 = (x - 1)(x - 4) \ge 0$ olmalıdır. En geniş tanım kümesi $(-\infty, 1] \cup [4, \infty)$'dür.
-2. $x^2 - x - 2 = (x - 2)(x + 1) > 0$ eşitsizliğini çözeriz. Parabol, doğrunun $(-\infty, -1) \cup (2, \infty)$ üzerinde üstündedir.
+1. $x^2 - 5x + 4 = (x - 1)(x - 4) \ge 0$ olmalıdır. En geniş tanım kümesi $(-\infty, 1] \cup [4, \infty)$'dur.
+2. $x^2 - x - 2 = (x - 2)(x + 1) > 0$ eşitsizliğini çözeriz. Parabol, doğrunun $(-\infty, -1) \cup (2, \infty)$ üzerinde yukarısındadır.
 3. Duvar boyunca kenar $30 - 2x$ metredir, bu yüzden $0 < x < 15$. $x(30 - 2x) \ge 100$ olmalıdır, yani $x^2 - 15x + 50 \le 0$, ya da $(x - 5)(x - 10) \le 0$. Demek ki $x$, 5 m ile 10 m arasındadır.
 :::
 
@@ -73,7 +73,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:sgn-domain-basic
-(a) $x^2 - 9 = (x - 3)(x + 3) \ge 0$. En geniş tanım kümesi $(-\infty, -3] \cup [3, \infty)$'dür.
+(a) $x^2 - 9 = (x - 3)(x + 3) \ge 0$. En geniş tanım kümesi $(-\infty, -3] \cup [3, \infty)$'dur.
 
 (b) $x - x^2 > 0$ olmalıdır, yani $x(1 - x) > 0$, ya da $x(x - 1) < 0$. En geniş tanım kümesi $(0, 1)$'dir.
 :::
@@ -117,7 +117,7 @@ $x \ge 1$ için toplam $2x + 1$'dir ve $2x + 1 < 5$ eşitsizliği $x < 2$ verir.
 :::
 
 ::: solution exr:sgn-graphs-above
-$x^3 - x^2 - 2x = x(x - 2)(x + 1) > 0$ eşitsizliğini çözeriz. Sağdan sola işaretler $+$, $-$, $+$, $-$'dir. Kübik, $(-1, 0) \cup (2, \infty)$ üzerinde üsttedir ve grafikler $x = -1$, 0 ve 2'de kesişir.
+$x^3 - x^2 - 2x = x(x - 2)(x + 1) > 0$ eşitsizliğini çözeriz. Sağdan sola işaretler $+$, $-$, $+$, $-$'dir. Üçüncü dereceden polinom, $(-1, 0) \cup (2, \infty)$ üzerinde doğrunun yukarısındadır ve grafikler $x = -1$, 0 ve 2'de kesişir.
 :::
 
 ::: solution exr:sgn-box-design
@@ -149,7 +149,7 @@ $$ x^2 + \frac{16}{x} - 12 = \frac{x^3 - 12x + 16}{x} = \frac{(x - 2)^2(x + 4)}{
 ::: solution exr:sgn-sum-fractions
 İpucu. Ortak payda $x(x - 1)(x - 2)$ ile toplam şudur:
 $$ \frac{(x - 1)(x - 2) + x(x - 2) + x(x - 1)}{x(x - 1)(x - 2)} = \frac{3x^2 - 6x + 2}{x(x - 1)(x - 2)}. $$
-Payın kökleri $1 \pm \frac{\sqrt{3}}{3}$'tür, yaklaşık 0.42 ve 1.58. $0 < 1 - \frac{\sqrt{3}}{3} < 1 < 1 + \frac{\sqrt{3}}{3} < 2$ olan beş sıfır farklıdır ve sabit 3'tür. @prop:sgn-rational ve @cor:sgn-alternate ile çözüm kümesi şudur:
+Payın kökleri $1 \pm \frac{\sqrt{3}}{3}$'tür, yaklaşık 0.42 ve 1.58. $0 < 1 - \frac{\sqrt{3}}{3} < 1 < 1 + \frac{\sqrt{3}}{3} < 2$ olduğundan beş sıfır birbirinden farklıdır; sabit çarpan 3'tür. @prop:sgn-rational ve @cor:sgn-alternate ile çözüm kümesi şudur:
 $$ \left(0, 1 - \tfrac{\sqrt{3}}{3}\right) \cup \left(1, 1 + \tfrac{\sqrt{3}}{3}\right) \cup (2, \infty). $$
 :::
 

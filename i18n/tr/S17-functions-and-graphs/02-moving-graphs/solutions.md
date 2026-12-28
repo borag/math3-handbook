@@ -12,7 +12,7 @@ reviewed_by: ""
 1. $(2, -5)$ noktası, $(2, -1)$ noktasının dört birim altındadır.
 2. Bu, $y = \sqrt x$ grafiğinin 2 birim yukarı ötelenmiş hâlidir. Tanım kümesi $[0, \infty)$, görüntü kümesi $[2, \infty)$'dur.
 3. Görüntü kümesi $[0 - 3, 3 - 3] = [-3, 0]$'dır. $f(x) - 3$ fonksiyonunun bir kökü, $f(x) = 3$ denkleminin bir çözümüdür. $f$ fonksiyonu 3 değerini yalnızca en yüksek noktasında, $x = -1$ için alır. Bu yüzden tek kök vardır: $x = -1$.
-4. $x^2 + 6x + k = (x + 3)^2 + k - 9$. Tepe noktası $(-3, k - 9)$'dur ve parabol yukarı doğru açılır. Parabol, ancak ve ancak tepe noktası $x$ ekseninin üstündeyse eksene değmez: $k - 9 > 0$, yani $k > 9$.
+4. $x^2 + 6x + k = (x + 3)^2 + k - 9$. Tepe noktası $(-3, k - 9)$'dur ve parabol yukarı doğru açılır. Parabol, ancak ve ancak tepe noktası $x$ ekseninin yukarısındaysa eksene değmez: $k - 9 > 0$, yani $k > 9$.
 :::
 
 ::: answer chk:tr-left-right
@@ -40,7 +40,7 @@ reviewed_by: ""
 1. $3f(x - 1) - 2$ için: $(2 + 1, 3 \cdot 4 - 2) = (3, 10)$. $-f(2x) + 1$ için: $b = 2$, $a = -1$, yani $\left(\frac22, -4 + 1\right) = (1, -3)$.
 2. $y = x^2$ grafiğini 4 birim sağa öteleyin, yüksekliğini yarıya sıkıştırın ve 1 birim aşağı öteleyin. Tepe noktası $(4, -1)$, görüntü kümesi $[-1, \infty)$'dur.
 3. $3x + 6 = 3(x + 2) = 3(x - (-2))$, yani $h = -2$. Tanım kümesi, $3x + 6 \ge 0$ olan kümedir, yani $[-2, \infty)$.
-4. Öteleme $(x + 2)^2$ verir. Ayna, $x$ yerine $-x$ koyar ve $(-x + 2)^2 = (x - 2)^2$ verir. Diğer sırayla, ayna $(-x)^2 = x^2$ verir ve öteleme $(x + 2)^2$ verir. İki sonuç farklıdır.
+4. Öteleme $(x + 2)^2$ verir. Yansıma, $x$ yerine $-x$ koyar ve $(-x + 2)^2 = (x - 2)^2$ verir. Diğer sırayla, yansıma $(-x)^2 = x^2$ verir ve öteleme $(x + 2)^2$ verir. İki sonuç farklıdır.
 :::
 
 ## Alıştırmalar
@@ -134,7 +134,7 @@ $g(x) = f(x - 3) + 1 = (x - 3)^2 - 2(x - 3) + 1 = x^2 - 6x + 9 - 2x + 6 + 1 = x^
 :::
 
 ::: solution exr:tr-balls
-(a) Yükseklik $h(t) + 15 = 20t - 5t^2 + 15$'tir. Bu, $t^2 - 4t - 3 = 0$ olduğunda 0'dır, yani $t = 2 + \sqrt7 \approx 4.65$ saniyedir. Diğer kök $2 - \sqrt7$ negatiftir.
+(a) Yükseklik, top yere düşene kadar $20t - 5t^2 + 15$ metredir; burada $h$'nin formülünü $t = 4$'ten sonra da kullanırız. Bu, $t^2 - 4t - 3 = 0$ olduğunda 0'dır, yani $t = 2 + \sqrt7 \approx 4.65$ saniyedir. Diğer kök $2 - \sqrt7$ negatiftir.
 
 (b) $1 \le t \le 5$ için yükseklik $h(t - 1) = 20(t - 1) - 5(t - 1)^2$'dir. Yükseklikler şu durumda eşittir:
 $$ 20t - 5t^2 = 20t - 20 - 5t^2 + 10t - 5, $$
@@ -168,5 +168,5 @@ $\frac pb + h = 3p - 6$ ve $aq + k = -2q + 1$ ifadelerini eşleştirin: $b = \fr
 :::
 
 ::: hint exr:tr-merton
-(a) $(p, q)$ ve $(2m - p, 2c - q)$ noktalarının orta noktası $(m, c)$'dir. @thm:tr-combined içinde $a = -1$, $b = -1$, $h = 2m$ ve $k = 2c$ alın. (b) $2c - v(T - t) = 2u + rT - u - rT + rt = u + rt$. (c) $[0, m]$ üzerinde grafik $y = c$ doğrusunun altındadır, $[m, T]$ üzerinde üstündedir. Yarım dönüş, solda $y = c$ doğrusunun altındaki boşluğu sağda $y = c$ doğrusunun üstündeki parçanın üzerine götürür. Bu yüzden alan, genişliği $T$ ve yüksekliği $c$ olan dikdörtgenin alanına eşittir. (d) 5. saniyedeki hız saniyede 5 m'dir, bu yüzden yol $10 \cdot 5 = 50$ m'dir.
+(a) $(p, q)$ ve $(2m - p, 2c - q)$ noktalarının orta noktası $(m, c)$'dir. @thm:tr-combined içinde $a = -1$, $b = -1$, $h = 2m$ ve $k = 2c$ alın. (b) $2c - v(T - t) = 2u + rT - u - rT + rt = u + rt$. (c) $[0, m]$ üzerinde grafik $y = c$ doğrusunun altındadır, $[m, T]$ üzerinde yukarısındadır. Yarım dönüş, solda $y = c$ doğrusunun altındaki boşluğu sağda $y = c$ doğrusunun yukarısındaki parçanın üzerine götürür. Bu yüzden alan, genişliği $T$ ve yüksekliği $c$ olan dikdörtgenin alanına eşittir. (d) 5. saniyedeki hız saniyede 5 m'dir, bu yüzden yol $10 \cdot 5 = 50$ m'dir.
 :::

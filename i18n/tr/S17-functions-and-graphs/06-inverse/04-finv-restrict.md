@@ -11,36 +11,36 @@ $x \mapsto x^2$ kare fonksiyonu birebir değildir, bu yüzden tersi yoktur. Ama 
 ## Kısıtlamalar
 
 ::: definition def:finv-restriction (Kısıtlama)
-$f$ bir fonksiyon, $D$ de tanım kümesindeki sayılardan oluşan bir küme olsun. $f$'nin $D$'ye kısıtlaması, tanım kümesi $D$ olan ve kuralı $f$ ile aynı olan fonksiyondur.
+$f$ bir fonksiyon, $D$ de tanım kümesinin bir alt kümesi olsun. $f$'nin $D$'ye kısıtlaması, tanım kümesi $D$ olan ve kuralı $f$ ile aynı olan fonksiyondur.
 :::
 
 **Kısıtlama**lar kuralı korur ve tanım kümesini küçültür. Bir kısıtlamanın grafiği, $f$ grafiğinin $D$ üzerindeki parçasıdır. Birebir bir fonksiyonun kısıtlaması birebirdir. Birebir olmayan bir fonksiyonun birebir kısıtlamaları olabilir ve bu kısıtlamaların tersleri vardır.
 
 ::: example ex:finv-square-root (Ters olarak karekök)
-$s$, $x \mapsto x^2$ fonksiyonunun $[0, \infty)$ kümesine kısıtlaması olsun. @prop:finv-square-increasing gereğince $s$ artandır, bu yüzden @prop:finv-monotone gereğince birebirdir. Görüntü kümesi $[0, \infty)$'dir, çünkü her $y \ge 0$ için $y = s(\sqrt y)$ olur. $y \ge 0$ için $s^{-1}(y)$ sayısı, $x^2 = y$ olan $x \ge 0$ sayısıdır. Bu, $\sqrt y$ tanımıdır. Yani $s^{-1}(x) = \sqrt x$ olur ve tanım kümesi $[0, \infty)$'dir.
+$s$, $x \mapsto x^2$ fonksiyonunun $[0, \infty)$ kümesine kısıtlaması olsun. @prop:finv-square-increasing gereğince $s$ artandır, bu yüzden @prop:finv-monotone gereğince birebirdir. Görüntü kümesi $[0, \infty)$'dur, çünkü her $y \ge 0$ için $y = s(\sqrt y)$ olur. $y \ge 0$ için $s^{-1}(y)$ sayısı, $x^2 = y$ olan $x \ge 0$ sayısıdır. Bu, $\sqrt y$ tanımıdır. Yani $s^{-1}(x) = \sqrt x$ olur ve tanım kümesi $[0, \infty)$'dur.
 
 $x \mapsto x^2$ fonksiyonunun $(-\infty, 0]$ kümesine kısıtlaması da birebirdir. Tersi, $y \ge 0$ sayısını $x^2 = y$ olan $x \le 0$ sayısına, yani $-\sqrt y$'ye götürür. @fig:finv-restrict iki kısıtlamayı ve iki tersi gösteriyor.
 :::
 
 ::: figure fig:finv-restrict {fig=s17-finv-restrict width=1}
-(a) $y = x^2$ parabolünün sağ yarısı (düz çizgi) ve ayna görüntüsü $y = \sqrt x$ (kesikli çizgi). (b) Parabolün sol yarısı (düz çizgi) ve ayna görüntüsü $y = -\sqrt x$ (kesikli çizgi). $y = x$ ayna doğrusu noktalı çizilmiştir.
+(a) $y = x^2$ parabolünün sağ yarısı (düz çizgi) ve yansıması $y = \sqrt x$ (kesikli çizgi). (b) Parabolün sol yarısı (düz çizgi) ve yansıması $y = -\sqrt x$ (kesikli çizgi). Simetri doğrusu $y = x$ noktalı çizilmiştir.
 :::
 
-@prop:finv-cancel içindeki iki sadeleştirme kuralı, $s$ kısıtlaması için şöyle okunur: $x \ge 0$ için $\sqrt{x^2} = x$ ve $x \ge 0$ için $(\sqrt x)^2 = x$. Birinci kural kısıtlamayı gerektirir. $x < 0$ için @prop:surd-sqrt-square, $\sqrt{x^2} = |x| = -x$ verir. Bu, Bölüm 5'teki tuzağın yeniden karşımıza çıkmasıdır: karekök kareyi yalnızca $[0, \infty)$ üzerinde geri alır.
+@prop:finv-cancel içindeki iki sadeleştirme kuralı, $s$ kısıtlaması için şöyle okunur: $x \ge 0$ için $\sqrt{x^2} = x$ ve $x \ge 0$ için $(\sqrt x)^2 = x$. Birinci kural kısıtlamayı gerektirir. $x < 0$ için @prop:surd-sqrt-square, $\sqrt{x^2} = |x| = -x$ verir. Bu, Bölüm 5'teki tuzağın yeniden karşımıza çıkmasıdır: karekök alma, kare almanın ters işlemidir, ama yalnızca $[0, \infty)$ üzerinde.
 
 ## İkinci dereceden fonksiyonlar
 
-İkinci dereceden bir fonksiyonun grafiği bir paraboldür ve tepe noktasından geçen simetri doğrusu onu iki yarıya böler. Her yarı yatay doğru testini geçer. Tepe noktası biçiminde her yarının tersini bulmak kolaydır.
+İkinci dereceden bir fonksiyonun grafiği bir paraboldür ve tepe noktasından geçen simetri ekseni onu iki eş parçaya ayırır. Her yarı yatay doğru testini geçer. Tepe noktası biçiminde her yarının tersini bulmak kolaydır.
 
 ::: proposition prop:finv-quadratic (Bir parabolün yarısının tersi)
-$a > 0$ olsun ve $f(x) = a(x - p)^2 + q$ fonksiyonunun tanım kümesi $[p, \infty)$ olsun. O zaman $f$ artandır, görüntü kümesi $[q, \infty)$'dir ve
+$a > 0$ olsun ve $f(x) = a(x - p)^2 + q$ fonksiyonunun tanım kümesi $[p, \infty)$ olsun. O zaman $f$ artandır, görüntü kümesi $[q, \infty)$'dur ve
 $$ f^{-1}(x) = p + \sqrt{\frac{x - q}{a}}, \qquad x \ge q. $$
 :::
 
 ::: proof
 $p \le x_1 < x_2$ olsun. O zaman $0 \le x_1 - p < x_2 - p$ olur. @prop:finv-square-increasing gereğince $(x_1 - p)^2 < (x_2 - p)^2$ olur. $a > 0$ ile çarpın ve $q$ ekleyin: $f(x_1) < f(x_2)$. Yani $f$ artandır.
 
-$y \ge q$ olsun. $y = a(x - p)^2 + q$ denklemini $x \ge p$ için çözeriz. Denklem $(x - p)^2 = \frac{y - q}{a}$ verir ve sağ taraf en az 0'dır. $x - p \ge 0$ olduğundan $x - p = \sqrt{\frac{y - q}{a}}$ elde ederiz. Bu, $x \ge p$ olan tek çözümdür. Yani her $y \ge q$ değeri, $f$'nin yalnızca bir kez aldığı bir değerdir. $y < q$ için çözüm yoktur, çünkü $a(x - p)^2 \ge 0$ olur. Yani görüntü kümesi $[q, \infty)$'dir ve $f^{-1}(y) = p + \sqrt{\frac{y - q}{a}}$ olur.
+$y \ge q$ olsun. $y = a(x - p)^2 + q$ denklemini $x \ge p$ için çözeriz. Denklem $(x - p)^2 = \frac{y - q}{a}$ verir ve sağ taraf en az 0'dır. $x - p \ge 0$ olduğundan $x - p = \sqrt{\frac{y - q}{a}}$ elde ederiz. Bu, $x \ge p$ olan tek çözümdür. Yani her $y \ge q$ değeri, $f$'nin yalnızca bir kez aldığı bir değerdir. $y < q$ için çözüm yoktur, çünkü $a(x - p)^2 \ge 0$ olur. Yani görüntü kümesi $[q, \infty)$'dur ve $f^{-1}(y) = p + \sqrt{\frac{y - q}{a}}$ olur.
 :::
 
 ::: example ex:finv-quadratic (Bir parabolün iki yarısı)
@@ -55,7 +55,7 @@ $(-\infty, 2]$ üzerinde $(x - 2)^2 = y + 3$ denklemini $x - 2 \le 0$ için çö
 (a) $y = (x - 2)^2 - 3$ eğrisinin sağ yarısı (düz çizgi) ve tersi $y = 2 + \sqrt{x + 3}$ (kesikli çizgi). (b) Sol yarı (düz çizgi) ve tersi $y = 2 - \sqrt{x + 3}$ (kesikli çizgi). $(2, -3)$ tepe noktası $(-3, 2)$ noktasına gider.
 :::
 
-Kısıtlamayı biz seçeriz ama bazı seçimler doğaldır. Kare için $x \ge 0$ tutarız, böylece ters alışılmış karekök olur. İkinci dereceden bir fonksiyon için tepe noktasının bir yanını tutarız. Tepe noktasının bir yanındaki daha küçük herhangi bir aralık da işe yarar ama hiçbir kazanç olmadan daha küçük bir tanım kümesi verir.
+Kısıtlamayı biz seçeriz ama bazı seçimler doğaldır. Kare fonksiyonunda $x \ge 0$ kısmını alırız; böylece ters fonksiyon, bildiğimiz karekök olur. İkinci dereceden bir fonksiyon için tepe noktasının bir yanını tutarız. Tepe noktasının bir yanındaki daha küçük herhangi bir aralık da işe yarar ama hiçbir kazanç olmadan daha küçük bir tanım kümesi verir.
 
 ## Günlük hayatta kısıtlamalar
 

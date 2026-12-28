@@ -31,7 +31,7 @@ Demek ki $r$ kalanı $p(a)$'dır.
 @fig:rft-shift teoremi $p(x) = x^3 - 4x^2 + x + 6$ ve $a = 4$ için gösteriyor. Kalan $p(4) = 10$'dur ve $p(x) - 10 = (x - 4)\left(x^2 + 1\right)$ olur. Yani $p$'nin grafiğini 10 birim aşağı ötelersek yeni grafik $x$ eksenini 4'te keser.
 
 ::: figure fig:rft-shift {fig=s17-rft-shift width=0.8}
-$p(x) = x^3 - 4x^2 + x + 6$ fonksiyonunun grafiği ve $p(x) - 10 = (x - 4)\left(x^2 + 1\right)$ fonksiyonunun grafiği. Üstteki grafiğin her noktası, alttaki grafiğin karşılık gelen noktasının 10 birim üstündedir. Alttaki grafik $x$ eksenini 4'te keser ve 10, $p(4)$ kalanıdır.
+$p(x) = x^3 - 4x^2 + x + 6$ fonksiyonunun grafiği ve $p(x) - 10 = (x - 4)\left(x^2 + 1\right)$ fonksiyonunun grafiği. Üstteki grafiğin her noktası, alttaki grafiğin karşılık gelen noktasının 10 birim yukarısındadır. Alttaki grafik $x$ eksenini 4'te keser ve 10, $p(4)$ kalanıdır.
 :::
 
 ::: example ex:rft-remainder-examples
@@ -78,7 +78,7 @@ Demek ki $12 + 2k = 10$ ve $k = -1$. Kontrol edin: $x^3 + 0x^2 - x + 4$ polinomu
 Kalan teoremi, derecesi 1 olan bir bölen hakkındadır. Derecesi 2 olan bir bölende kalan genel olarak bir sayı değildir ve $p$'nin bir değeri de değildir.
 
 ::: example ex:rft-not-number
-Bu bir karşı örnektir. $x^3$ polinomunun $x^2 - 1$ ile bölümünden kalan bir sayı değildir. Uzun bölme şunu verir:
+Kalan teoremi burada kullanılamaz. $x^3$ polinomunun $x^2 - 1$ ile bölümünden kalan bir sayı değildir. Yazılı bölme şunu verir:
 $$ x^3 = x\left(x^2 - 1\right) + x, $$
 ve kalan, derecesi 1 olan $x$'tir. $x^2 - 1$'in kökleri 1 ve $-1$'dir ve $p(1) = 1$ ile $p(-1) = -1$ değerleri iki farklı sayıdır. Yani “kalan, kökteki değerdir” cümlesi burada anlamlı değildir.
 :::
@@ -88,7 +88,7 @@ $$ p(x) = (x - 1)(x - 2)\,q(x) + cx + d. $$
 $x = 1$ ve $x = 2$ için ilk çarpım 0'dır. Demek ki $c + d = p(1) = 3$ ve $2c + d = p(2) = 5$. İkinci denklemden birincisini çıkarın: $c = 2$ ve sonra $d = 1$ bulunur. Kalan $2x + 1$'dir.
 
 ::: example ex:rft-two-remainders
-$p(x) = x^3 - 3x^2 + 4x + 1$ için $p(1) = 1 - 3 + 4 + 1 = 3$ ve $p(2) = 8 - 12 + 8 + 1 = 5$ olur. Yukarıdaki hesaba göre, bu polinomun $(x - 1)(x - 2) = x^2 - 3x + 2$ ile bölümünden kalan $2x + 1$'dir. Uzun bölme de aynı sonucu verir:
+$p(x) = x^3 - 3x^2 + 4x + 1$ için $p(1) = 1 - 3 + 4 + 1 = 3$ ve $p(2) = 8 - 12 + 8 + 1 = 5$ olur. Yukarıdaki hesaba göre, bu polinomun $(x - 1)(x - 2) = x^2 - 3x + 2$ ile bölümünden kalan $2x + 1$'dir. Yazılı bölme de aynı sonucu verir:
 $$ x^3 - 3x^2 + 4x + 1 = x\left(x^2 - 3x + 2\right) + 2x + 1. $$
 @fig:rft-two-remainders içinde $y = 2x + 1$ doğrusu, $p$'nin grafiğinin $(1, 3)$ ve $(2, 5)$ noktalarından geçer.
 :::

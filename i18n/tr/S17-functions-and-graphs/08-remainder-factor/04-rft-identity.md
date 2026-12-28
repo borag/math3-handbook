@@ -10,26 +10,26 @@ S15, Bölüm 3'te bir soru sormuştuk. Standart biçimde yazılmış ve katsayı
 
 ## Özdeşlik teoremi
 
-::: theorem thm:rft-identity (Yeterince çok sayıda aynı değeri alan polinomlar)
+::: theorem thm:rft-identity (Yeterince çok noktada aynı değeri alan polinomlar)
 $p$ ve $q$ birer polinom olsun ve her biri ya 0 ya da en çok $n$ dereceli olsun. $n + 1$ farklı $a$ sayısı için $p(a) = q(a)$ olsun. O zaman $p$ ile $q$'nun katsayıları aynıdır. Özellikle, her sayıda aynı değeri alan iki polinomun katsayıları aynıdır.
 :::
 
 ::: proof
-$d = p - q$ olsun. @prop:poly-degree-sum gereği $d$ ya 0'dır ya da en çok $n$ derecelidir. $n + 1$ sayının her birinde $d(a) = p(a) - q(a) = 0$ olur. Demek ki $d$'nin $n + 1$ farklı kökü vardır ve bu sayı $n$'den büyüktür. @cor:rft-zero gereği $d$ sıfır polinomudur. Yani $p$'nin her katsayısı eksi $q$'nun karşılık gelen katsayısı 0'dır ve katsayılar eşittir.
+$d = p - q$ olsun. @prop:poly-degree-sum gereği $d$ ya 0'dır ya da en çok $n$ derecelidir. $n + 1$ sayının her birinde $d(a) = p(a) - q(a) = 0$ olur. Demek ki $d$'nin $n + 1$ farklı kökü vardır ve bu sayı $n$'den büyüktür. @cor:rft-zero gereği $d$ sıfır polinomudur. Yani $p$ ile $q$'nun aynı dereceli terimlerinin katsayıları arasındaki fark hep 0'dır; bu katsayılar eşittir.
 
 Son cümle için, $n$ derecelerin büyüğü olsun; ikisi de 0 ise $n = 0$ alın. Her sayıda eşit değer, $0, 1, \ldots, n$ gibi $n + 1$ farklı sayıda da eşit değer verir.
 :::
 
 $(x + 1)^2 = x^2 + 2x + 1$ gibi, her $x$ sayısı için doğru olan bir eşitliğe *özdeşlik* denir. Teorem, polinomlar arasındaki bir özdeşliğin katsayıların eşit olmasıyla aynı şey olduğunu söyler. Bu yüzden bir polinomun yalnızca bir standart biçimi vardır: aynı fonksiyonu iki farklı katsayı listesiyle yazamayız.
 
-$n + 1$ sayısı daha küçük olamaz. En çok $n$ dereceli iki polinom $n$ sayıda aynı değeri alıp yine de farklı olabilir.
+$n + 1$ sayısı daha küçük olamaz. En çok $n$ dereceli iki polinom $n$ farklı noktada aynı değeri alıp yine de farklı olabilir.
 
 ::: example ex:rft-agree
-Bu bir karşı örnektir. $x^3$ ve $x$ polinomları $-1$, 0 ve 1'de aynı değerleri alır (@fig:rft-agree). Katsayıları farklıdır. Bir çelişki yoktur: ikisi de en çok 3 derecelidir, bu yüzden teorem dört sayı ister ve dördüncü sayı olan 2'de $8 \ne 2$ buluruz. Aynı biçimde, $x^2$ ve $3x - 2$, 1 ve 2'de aynı değeri alır ve en çok 2 dereceli, farklı iki polinomdur.
+Teorem burada kullanılamaz. $x^3$ ve $x$ polinomları $-1$, 0 ve 1'de aynı değerleri alır (@fig:rft-agree). Katsayıları farklıdır. Bir çelişki yoktur: ikisi de en çok 3 derecelidir, bu yüzden teorem dört sayı ister ve dördüncü sayı olan 2'de $8 \ne 2$ buluruz. Aynı biçimde, $x^2$ ile $3x - 2$ polinomlarının değerleri $x = 1$ ve $x = 2$ için eşittir; ama bunlar, derecesi en çok 2 olan iki farklı polinomdur.
 :::
 
 ::: figure fig:rft-agree {fig=s17-rft-agree width=0.8}
-$y = x^3$ ve $y = x$ grafikleri. $-1$, 0 ve 1 üzerindeki üç noktada kesişirler ve başka yerde kesişmezler. Üç sayıda aynı değeri alan, en çok 3 dereceli iki polinom farklı olabilir.
+$y = x^3$ ve $y = x$ grafikleri. $-1$, 0 ve 1 üzerindeki üç noktada kesişirler ve başka yerde kesişmezler. Üç noktada aynı değeri alan, en çok 3 dereceli iki polinom farklı olabilir.
 :::
 
 ## Katsayıları karşılaştırmak

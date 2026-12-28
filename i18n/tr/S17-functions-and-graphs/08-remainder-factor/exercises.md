@@ -75,7 +75,7 @@ $p(x) = x^3 - 3x$ olsun.
 
 (b) $x^3 - 3x - 2 = (x + 1)^2(x - 2)$ olduğunu gösterin. $y = 2$ doğrusu grafikle kaç kez kesişir?
 
-(c) Hiçbir yatay doğrunun grafikle dört kez kesişmediğini açıklayın.
+(c) Hiçbir yatay doğrunun grafikle neden dört kez kesişemeyeceğini açıklayın.
 :::
 
 ::: exercise exr:rft-shift-form {level=2}
@@ -85,13 +85,13 @@ $x^3 - 2x + 1$ polinomunu $x - 1$'in kuvvetleri cinsinden, yani $a(x - 1)^3 + b(
 ::: exercise exr:rft-partial {level=2}
 (a) $x \ne 1, -1$ olan her $x$ için $\dfrac{2}{x^2 - 1} = \dfrac{A}{x - 1} + \dfrac{B}{x + 1}$ olacak şekilde $A$ ve $B$'yi bulun.
 
-(b) (a) şıkkını kullanarak $\dfrac{2}{2^2 - 1} + \dfrac{2}{3^2 - 1} + \cdots + \dfrac{2}{10^2 - 1}$ toplamını hesaplayın.
+(b) (a) maddesini kullanarak $\dfrac{2}{2^2 - 1} + \dfrac{2}{3^2 - 1} + \cdots + \dfrac{2}{10^2 - 1}$ toplamını hesaplayın.
 :::
 
 ::: exercise exr:rft-sequence {level=2}
 Bir dizi, $n = 1, 2, 3, 4, 5$ konumları için $2, 5, 10, 17, 26$ ile başlar.
 
-(a) İlk üç nokta $(1, 2)$, $(2, 5)$ ve $(3, 10)$ üzerinden geçen, derecesi en çok 2 olan polinomu bulun.
+(a) İlk üç noktadan, yani $(1, 2)$, $(2, 5)$ ve $(3, 10)$ noktalarından geçen, derecesi en çok 2 olan polinomu bulun.
 
 (b) Bu polinom diğer iki terime uyuyor mu?
 
@@ -135,4 +135,4 @@ Derecesi en çok 2 olan hiçbir polinomun $(0, 0)$, $(1, 1)$, $(2, 4)$ ve $(3, 1
 1. Arkadaşınız şöyle diyor: “Kalanı bulmak için bölenin kökünü polinomda yerine koyuyorum.” Bu ne zaman doğrudur, ne zaman yetmez?
 2. Kalan teoremi ve çarpan teoremi: hangisi ötekinin özel bir durumudur? Kendi sözlerinizle açıklayın.
 3. Bir makine size derecesi en çok 5 olan gizli bir polinomun değerlerini veriyor. Polinomu bilmek için kaç değere ihtiyacınız var? Daha az değer neden yetmez?
-4. Proje: Bir çember üzerinde $n$ nokta işaretleyin ve her ikisini bir doğru parçasıyla birleştirin. İçeride hiçbir üç doğru parçası tek noktada kesişmesin. $n = 1, 2, 3, 4, 5$ için, sonra $n = 6$ için dairenin kaç parçaya ayrıldığını sayın. @pit:rft-next-term ile karşılaştırın.
+4. Proje: Bir çember üzerinde $n$ nokta işaretleyin ve bu noktaların her ikilisini bir doğru parçasıyla birleştirin. Noktaları öyle seçin ki çemberin içinde üç doğru parçası aynı noktadan geçmesin. $n = 1, 2, 3, 4, 5$ için, sonra $n = 6$ için dairenin kaç parçaya ayrıldığını sayın. @pit:rft-next-term ile karşılaştırın.

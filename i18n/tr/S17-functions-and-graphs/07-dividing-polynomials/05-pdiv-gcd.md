@@ -15,15 +15,15 @@ Aynı fikir, doğal sayıların en büyük ortak bölenini de bulur. 91 ve 35'in
 
 ## Ortak bölenler
 
-Bir $u$ polinomu için $p = g\,u$ oluyorsa, yani $p$ polinomu $g$ ile bölünebiliyorsa, $g \ne 0$ polinomu $p$ polinomunu *böler*. $p$ ve $s$ polinomlarının bir *ortak böleni*, ikisini de bölen bir polinomdur. $c \ne 0$ olan her sayı her polinomu böler, çünkü $p = c \cdot \frac{1}{c}p$. Ayrıca $g$ polinomu $p$ polinomunu bölüyorsa $c\,g$ de böler. Bu yüzden her derece için bir ortak böleni bir kuralla seçeriz: baş katsayısı 1 olmalıdır.
+Bir $u$ polinomu için $p = g\,u$ oluyorsa, yani $p$ polinomu $g$ polinomuna tam bölünüyorsa, $g \ne 0$ polinomu $p$ polinomunu *böler*. $p$ ve $s$ polinomlarının bir *ortak böleni*, ikisini de bölen bir polinomdur. $c \ne 0$ olan her sayı her polinomu böler, çünkü $p = c \cdot \frac{1}{c}p$. Ayrıca $g$ polinomu $p$ polinomunu bölüyorsa $c\,g$ de böler. Bu yüzden, birbirinin sayı katı olan ortak bölenlerden baş katsayısı 1 olanı seçeriz.
 
 ::: definition def:pdiv-gcd (En büyük ortak bölen)
-$p$ ve $s$, ikisi birden 0 olmayan polinomlar olsun. $p$ ve $s$ polinomlarının monik ortak bölenlerinden derecesi en büyük olana bu **iki polinomun en büyük ortak böleni** denir. Bunu $\gcd(p, s)$ ile yazarız.
+$p$ ve $s$ polinomlarından en az biri 0'dan farklı olsun. $p$ ve $s$ polinomlarının monik ortak bölenlerinden derecesi en büyük olana bu **iki polinomun en büyük ortak böleni** denir. Bunu $\operatorname{EBOB}(p, s)$ ile yazarız.
 :::
 
 Buradaki “en büyük”, “derecesi en büyük” demektir. @thm:pdiv-euclid, bu özelliği taşıyan tek bir polinom olduğunu gösterir.
 
-Baştaki ikili için $x - 1$, $x - 3$ ve $x^2 - 4x + 3$ monik ortak bölenlerdir, çünkü $p = \left(x^2 - 4x + 3\right)(x + 2)$ ve $s = \left(x^2 - 4x + 3\right)(x - 2)$. Derecesi 3 olan bir ortak bölen, $p$ polinomunun bir sayı katı ve $s$ polinomunun bir sayı katı olurdu. Oysa $p$, $s$ polinomunun bir sayı katı değildir. Bu yüzden $\gcd(p, s) = x^2 - 4x + 3$.
+Baştaki ikili için $x - 1$, $x - 3$ ve $x^2 - 4x + 3$ monik ortak bölenlerdir, çünkü $p = \left(x^2 - 4x + 3\right)(x + 2)$ ve $s = \left(x^2 - 4x + 3\right)(x - 2)$. Derecesi 3 olan bir ortak bölen, $p$ polinomunun bir sayı katı ve $s$ polinomunun bir sayı katı olurdu. Oysa $p$, $s$ polinomunun bir sayı katı değildir. Bu yüzden $\operatorname{EBOB}(p, s) = x^2 - 4x + 3$.
 
 ::: example ex:pdiv-not-gcd
 $2x^2 - 8x + 6$ polinomu $p$ ve $s$ polinomlarını böler ve derecesi en büyük derece olan 2'dir. Ama monik olmadığı için en büyük ortak bölen değildir.
@@ -48,7 +48,7 @@ $p$ ve $s$ polinomları için $s \ne 0$ olsun. $p$ polinomunu $s$ polinomuna bö
 
 1. En çok ($s$ polinomunun derecesi) $+ 1$ bölmeden sonra bir kalan 0 olur.
 2. $g$, 0 olmayan son kalan olsun ($r_1 = 0$ ise $g = s$). O zaman $g$ polinomu $p$ ve $s$ polinomlarını böler ve $p$ ile $s$ polinomlarının her ortak böleni $g$ polinomunu böler.
-3. $\gcd(p, s)$, $g$ polinomunun baş katsayısına bölünmüş hâlidir ve derecesi en büyük olan tek monik ortak bölendir.
+3. $\operatorname{EBOB}(p, s)$, $g$ polinomunun baş katsayısına bölünmüş hâlidir ve derecesi en büyük olan tek monik ortak bölendir.
 :::
 
 ::: proof
@@ -68,15 +68,15 @@ $p(x) = x^3 - 2x^2 - 5x + 6$ ve $s(x) = x^3 - 6x^2 + 11x - 6$ için ilk bölme �
 $$ p = 1 \cdot s + \left(4x^2 - 16x + 12\right). $$
 İkinci bölme, $s$ polinomunun $4x^2 - 16x + 12$ polinomuna bölünmesidir:
 $$ s = \left(\tfrac{1}{4}x - \tfrac{1}{2}\right)\left(4x^2 - 16x + 12\right) + 0. $$
-Demek ki $g = 4x^2 - 16x + 12$ ve $\gcd(p, s) = x^2 - 4x + 3$. @fig:pdiv-euclid, azalan dereceleri 91 ve 35 için yapılan aynı algoritmanın yanında gösteriyor.
+Demek ki $g = 4x^2 - 16x + 12$ ve $\operatorname{EBOB}(p, s) = x^2 - 4x + 3$. @fig:pdiv-euclid, azalan dereceleri 91 ve 35 için yapılan aynı algoritmanın yanında gösteriyor.
 :::
 
 ::: figure fig:pdiv-euclid {fig=s17-pdiv-euclid width=1}
-Öklid algoritması. (a) 91 ve 35 için 21, 14, 7 ve 0 kalanları küçülür ve 0 olmayan sonuncusu $\gcd(91, 35) = 7$ olur. (b) @ex:pdiv-euclid-cubics içindeki $p$ ve $s$ için 3, 3, 2 dereceleri azalır ve sonraki kalan 0 olur.
+Öklid algoritması. (a) 91 ve 35 için 21, 14, 7 ve 0 kalanları küçülür ve 0 olmayan sonuncusu $\operatorname{EBOB}(91, 35) = 7$ olur. (b) @ex:pdiv-euclid-cubics içindeki $p$ ve $s$ polinomlarının derecesi 3, ilk kalanın derecesi 2'dir; dereceler $s$'den başlayarak azalır. Sonraki kalan 0'dır.
 :::
 
 ::: example ex:pdiv-euclid-coprime
-$p(x) = x^3 + x + 1$ ve $s(x) = x^2 + 1$ olsun. O zaman $x^3 + x + 1 = \left(x^2 + 1\right)x + 1$ olur, yani $r_1 = 1$. Sonra $x^2 + 1 = 1 \cdot \left(x^2 + 1\right) + 0$. Demek ki $g = 1$ ve $\gcd(p, s) = 1$. Bu iki polinomun derecesi 1 ya da daha büyük olan bir ortak böleni yoktur.
+$p(x) = x^3 + x + 1$ ve $s(x) = x^2 + 1$ olsun. O zaman $x^3 + x + 1 = \left(x^2 + 1\right)x + 1$ olur, yani $r_1 = 1$. Sonra $x^2 + 1 = 1 \cdot \left(x^2 + 1\right) + 0$. Demek ki $g = 1$ ve $\operatorname{EBOB}(p, s) = 1$. Bu iki polinomun derecesi 1 ya da daha büyük olan bir ortak böleni yoktur.
 :::
 
 ## Ortak kökler
@@ -84,7 +84,7 @@ $p(x) = x^3 + x + 1$ ve $s(x) = x^2 + 1$ olsun. O zaman $x^3 + x + 1 = \left(x^2
 Şimdi kısmın başında sezdiğimiz şeyi ispatlayalım.
 
 ::: proposition prop:pdiv-common-roots (Ortak kökler)
-$p$ ve $s$ polinomları için $s \ne 0$ olsun. Bir $a$ sayısı, ancak ve ancak $\gcd(p, s)$ polinomunun kökü ise $p$ ve $s$ polinomlarının ikisinin de köküdür.
+$p$ ve $s$ polinomları için $s \ne 0$ olsun. Bir $a$ sayısı, ancak ve ancak $\operatorname{EBOB}(p, s)$ polinomunun kökü ise $p$ ve $s$ polinomlarının ikisinin de köküdür.
 :::
 
 ::: proof
@@ -106,8 +106,8 @@ $p(x) = x^3 - 2x^2 - 5x + 6$ ve $s(x) = x^3 - 6x^2 + 11x - 6$ polinomlarının g
 :::
 
 ::: check chk:pdiv-gcd
-1. Öklid algoritmasıyla $\gcd\left(x^2 - 1, \ x^2 + x - 2\right)$ değerini bulun.
+1. Öklid algoritmasıyla $\operatorname{EBOB}\left(x^2 - 1, \ x^2 + x - 2\right)$ polinomunu bulun.
 2. $x^2 - 5x + 6$ ve $x^2 - 7x + 12$ polinomlarının ortak köklerini bulun.
-3. Doğru mu yanlış mı: $\gcd(p, s) = 1$ ise $p$ ve $s$ polinomlarının ortak kökü yoktur.
+3. Doğru mu yanlış mı: $\operatorname{EBOB}(p, s) = 1$ ise $p$ ve $s$ polinomlarının ortak kökü yoktur.
 4. $2x - 2$, $x^2 - 1$ ve $x^2 + x - 2$ polinomlarının en büyük ortak böleni midir?
 :::

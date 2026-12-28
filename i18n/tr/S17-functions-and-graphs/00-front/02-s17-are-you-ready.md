@@ -41,5 +41,5 @@ Bu kitap S15'teki cebiri (polinomlar ve ikinci dereceden denklemler) ve S14'teki
 11. $\frac{(x - 2)(x + 2)}{x(x + 2)} = \frac{x - 2}{x}$. S15, Bölüm 5'e bakın.
 12. $2^{-3} = \frac{1}{8}$ ve $\left(2^3\right)^2 = 2^6 = 64$. S15, Bölüm 1'e bakın.
 13. $\sqrt{50} - \sqrt{8} = 5\sqrt{2} - 2\sqrt{2} = 3\sqrt{2}$ ve $\frac{1}{\sqrt{3} - 1} = \frac{\sqrt{3} + 1}{(\sqrt{3} - 1)(\sqrt{3} + 1)} = \frac{\sqrt{3} + 1}{2}$. S15, Bölüm 2'ye bakın.
-14. Toplam $\frac{7}{3}$, çarpım $\frac{2}{3}$'dür. S15, Bölüm 11'e bakın.
+14. Toplam $\frac{7}{3}$, çarpım $\frac{2}{3}$'tür. S15, Bölüm 11'e bakın.
 15. $x + 1 = x^2 - 1$ denkleminden $x^2 - x - 2 = (x - 2)(x + 1) = 0$ bulunur. Noktalar $(2, 3)$ ve $(-1, 0)$'dır. S15, Bölüm 12'ye bakın.

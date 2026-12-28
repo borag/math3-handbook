@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Şu polinomu $x$ ile, $x - 1$ ile ve $x - 4$ ile bölün:
 $$ p(x) = x^3 - 4x^2 + x + 6 $$
-Bölüm 7'deki uzun bölme ya da Horner yöntemi 6, 4 ve 10 kalanlarını verir. Şimdi $p$'nin 0, 1 ve 4 noktalarındaki değerlerini hesaplayın:
+Bölüm 7'deki yazılı bölme ya da Horner yöntemi 6, 4 ve 10 kalanlarını verir. Şimdi $p$'nin 0, 1 ve 4 noktalarındaki değerlerini hesaplayın:
 $$ p(0) = 6, \qquad p(1) = 1 - 4 + 1 + 6 = 4, \qquad p(4) = 64 - 64 + 4 + 6 = 10. $$
 Bunlar aynı sayılardır. @fig:rft-opening içinde her kalan, $p$'nin grafiğindeki bir yüksekliktir. $-1$, 2 ve 3 noktalarında yükseklik 0'dır ve orada bölme geriye hiçbir şey bırakmaz: $x + 1$, $x - 2$ ve $x - 3$, $p$'nin çarpanlarıdır.
 
@@ -28,8 +28,8 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 1. bir polinomun $x - a$ ya da $ax - b$ ile bölümünden kalanı bölme yapmadan bulmak ve bunu bilinmeyen katsayıları bulmak için kullanmak;
 2. çarpan teoremini ifade etmek ve ispatlamak, bazı kökleri bildiğinizde polinomları çarpanlarına ayırmak için kullanmak;
-3. $n$. dereceden bir polinomun en çok $n$ kökü olduğunu ve yatay bir doğrunun grafiğiyle en çok $n$ noktada kesiştiğini ispatlamak;
-4. derecesi en çok $n$ olan ve $n + 1$ sayıda aynı değeri alan iki polinomun katsayılarının aynı olduğunu ispatlamak ve bilinmeyen katsayıları bir karşılaştırmayla bulmak;
+3. $n$. dereceden bir polinomun en çok $n$ kökü olduğunu ve $n \ge 1$ ise bu polinomun grafiğinin yatay bir doğruyla en çok $n$ noktada kesiştiğini ispatlamak;
+4. derecesi en çok $n$ olan ve $n + 1$ farklı noktada aynı değeri alan iki polinomun katsayılarının aynı olduğunu ispatlamak ve bilinmeyen katsayıları bir karşılaştırmayla bulmak;
 5. verilen noktalardan geçen en küçük dereceli polinomu bulmak ve bir değer listesinin sonraki değeri neden belirlemediğini açıklamak.
 
 ## Başlamadan önce

@@ -76,7 +76,7 @@ $\lfloor 2.5 \rfloor = 2$, $\lfloor -2.5 \rfloor = -3$, $\lfloor -0.01 \rfloor =
 :::
 
 ::: solution exr:abs-closer
-Uzaklıklarla: $x$, 2'ye $-4$'ten daha yakındır. 2 ile $-4$'ün orta noktası $-1$'dir, bu yüzden çözümler $x > -1$ olan sayılardır.
+Uzaklıklarla: $x$'in 2'ye uzaklığı, $-4$'e uzaklığından küçüktür. 2 ile $-4$'ün orta noktası $-1$'dir, bu yüzden çözümler $x > -1$ olan sayılardır.
 
 Karelerle: iki taraf da pozitif ya da 0'dır, bu yüzden eşitsizlik ancak ve ancak $(x - 2)^2 < (x + 4)^2$ ise sağlanır. Bu, $x^2 - 4x + 4 < x^2 + 8x + 16$ demektir, yani $-12 < 12x$, ya da $x > -1$.
 :::
@@ -90,7 +90,7 @@ Karelerle: iki taraf da pozitif ya da 0'dır, bu yüzden eşitsizlik ancak ve an
 ::: solution exr:abs-three-pieces
 (a) $f(-3) = 0$, $f(-1) = 2$, $f(0) = 1$, $f(1) = 2$ ve $f(3) = -2$.
 
-(b) Sol parça, $(-1, 2)$ noktasına yaklaşan bir yarım doğrudur. Orta parça, $(-1, 2)$ noktasından $(0, 1)$ noktasına inen ve $(1, 2)$ noktasına çıkan bir parabol yayıdır. Sağ parça, $(1, 2)$ noktasından aşağı doğru giden bir yarım doğrudur. $x = -1$'de sol parça $-1 + 3 = 2 = f(-1)$ değerine yaklaşır, $x = 1$'de sağ parça $4 - 2 = 2 = f(1)$ değerine yaklaşır. Böylece parçalar birleşir.
+(b) Sol parça, $(-1, 2)$ noktasına yaklaşan bir ışındır. Orta parça, $(-1, 2)$ noktasından $(0, 1)$ noktasına inen ve $(1, 2)$ noktasına çıkan bir parabol yayıdır. Sağ parça, $(1, 2)$ noktasından aşağı doğru giden bir ışındır. $x = -1$'de sol parça $-1 + 3 = 2 = f(-1)$ değerine yaklaşır, $x = 1$'de sağ parça $4 - 2 = 2 = f(1)$ değerine yaklaşır. Böylece parçalar birleşir.
 
 (c) Sol parça 2'den küçük bütün değerleri, orta parça $[1, 2]$ içindeki değerleri, sağ parça da 2'den küçük bütün değerleri verir. Görüntü kümesi $(-\infty, 2]$'dir.
 :::
@@ -110,11 +110,11 @@ $x^2 - 2|x| - 3$ fonksiyonu çifttir. $x \ge 0$ için $(x - 3)(x + 1)$ olur, kö
 :::
 
 ::: solution exr:abs-parking
-(a) $P(0.5) = 3$, $P(2) = 6$, $P(2.1) = 9$, $P(4.5) = \min(15, 15) = 15$ ve $P(10) = \min(30, 15) = 15$.
+(a) $P(0.5) = 30$, $P(2) = 60$, $P(2.1) = 90$, $P(4.5) = \min(150, 150) = 150$ ve $P(10) = \min(300, 150) = 150$.
 
-(b) $P(t) = \min(3\lceil t \rceil, 15)$. Ücret ancak ve ancak $3\lceil t \rceil \ge 15$ ise 15'tir, yani $\lceil t \rceil \ge 5$, bu da $t > 4$ demektir.
+(b) $P(t) = \min(30\lceil t \rceil, 150)$. Ücret ancak ve ancak $30\lceil t \rceil \ge 150$ ise 150 liradır, yani $\lceil t \rceil \ge 5$, bu da $t > 4$ demektir.
 
-(c) Grafikte $(0, 1]$, $(1, 2]$, $(2, 3]$ ve $(3, 4]$ üzerinde 3, 6, 9 ve 12 yüksekliklerinde basamaklar, $(4, 6]$ üzerinde 15 yüksekliğinde bir basamak vardır. Her basamağın sol ucunda içi boş, sağ ucunda içi dolu bir nokta bulunur.
+(c) Grafikte $(0, 1]$, $(1, 2]$, $(2, 3]$ ve $(3, 4]$ üzerinde 30, 60, 90 ve 120 yüksekliklerinde basamaklar, $(4, 6]$ üzerinde 150 yüksekliğinde bir basamak vardır. Her basamağın sol ucunda içi boş, sağ ucunda içi dolu bir nokta bulunur.
 :::
 
 ::: hint exr:abs-reverse

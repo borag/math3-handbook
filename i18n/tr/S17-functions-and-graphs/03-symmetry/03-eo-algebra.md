@@ -37,11 +37,11 @@ $x$, $D$ içinde olsun.
 Aynı ispatlar bölümler için de işler. $g(x) \ne 0$ olan yerlerde $\frac fg$ bölümü, $fg$ çarpımı için olan kuralı izler.
 
 ::: example ex:eo-rules-use
-(a) $x^3 \cdot x^2 = x^5$: tek çarpı çift, tektir.
+(a) $x^3 \cdot x^2 = x^5$: tek ile çiftin çarpımı tektir.
 
-(b) $\frac{x}{x^2 + 1}$: tek bölü çift, tektir. Bu, @ex:eo-range-odd içindeki fonksiyondur.
+(b) $\frac{x}{x^2 + 1}$: tekin çifte bölümü tektir. Bu, @ex:eo-range-odd içindeki fonksiyondur.
 
-(c) $x \ne 0$ için $x \cdot \frac1x = 1$: tek çarpı tek çifttir ve bir sabit çifttir.
+(c) $x \ne 0$ için $x \cdot \frac1x = 1$: tek ile tekin çarpımı çifttir, gerçekten de sabit fonksiyon çifttir.
 
 (d) $x^3 + x^2$, tek fonksiyon ile çift fonksiyonun toplamıdır. Önerme böyle bir toplam için bir şey söylemez ve gerçekten de toplam ne çifttir ne de tektir.
 :::
@@ -63,7 +63,7 @@ Yani $x^6 - 2x^2 + 7$ çifttir, $4x^5 - x^3 + x$ ise tektir. Karşıtı da doğr
 Tek fonksiyonu çizmek için grafiği $x \ge 0$ için çizin ve onun orijin etrafında yarım dönüşle elde edilen görüntüsünü ekleyin. $x < 0$ için değerler, $x > 0$ için değerlerin ters işaretlisidir.
 
 ::: example ex:eo-half-turn
-$f(x) = \frac{x}{x^2 + 1}$ fonksiyonunu çizin. $x \ge 0$ için fonksiyon $0$'da sıfırdır ve sonrasında pozitiftir. Bölüm 1, en büyük değerinin $x = 1$'de $\frac12$ olduğunu gösterdi: gerçekten de $\frac12 - \frac{x}{x^2 + 1} = \frac{(x - 1)^2}{2(x^2 + 1)} \ge 0$. Büyük $x$ için değerler $0$'a yaklaşır, çünkü $f(10) = \frac{10}{101}$. @fig:eo-half önce sağ yarıyı, sonra bütün grafiği gösteriyor. En küçük değer $f(-1) = -\frac12$'dir.
+$f(x) = \frac{x}{x^2 + 1}$ fonksiyonunu çizin. $x \ge 0$ için fonksiyon $0$'da sıfırdır ve sonrasında pozitiftir. Bölüm 1, en büyük değerinin $x = 1$'de $\frac12$ olduğunu gösterdi: gerçekten de $\frac12 - \frac{x}{x^2 + 1} = \frac{(x - 1)^2}{2(x^2 + 1)} \ge 0$. Büyük $x$ için değerler $0$'a yaklaşır, çünkü $x > 0$ için $\frac{x}{x^2 + 1} < \frac{x}{x^2} = \frac1x$ olur. Örneğin $f(10) = \frac{10}{101}$'dir. @fig:eo-half önce sağ yarıyı, sonra bütün grafiği gösteriyor. En küçük değer $f(-1) = -\frac12$'dir.
 :::
 
 ::: figure fig:eo-half {fig=s17-eo-half width=1}

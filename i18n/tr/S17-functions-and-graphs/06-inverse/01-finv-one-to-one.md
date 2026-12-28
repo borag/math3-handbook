@@ -63,7 +63,7 @@ Tersine, her yatay doğru grafikle en çok bir noktada kesişsin ve $f(x_1) = f(
 Soldan sağa doğru sürekli yükselen bir grafik yatay doğru testini geçer: bir yüksekliğe ulaştıktan sonra o yüksekliğin üstüne çıkar ve bir daha dönmez. Bunu kesin bir dille söyleyelim.
 
 ::: definition def:finv-monotone (Artan ve azalan)
-$I$, $f$'nin tanım kümesinde bir sayı kümesi olsun. $I$ içindeki her $x_1$ ve $x_2$ için $x_1 < x_2$ ise $f(x_1) < f(x_2)$ oluyorsa $f$ fonksiyonu $I$ üzerinde artandır. $x_1 < x_2$ ise $f(x_1) > f(x_2)$ oluyorsa $I$ üzerinde azalandır.
+$I$, $f$'nin tanım kümesinin bir alt kümesi olsun. $I$ içindeki her $x_1$ ve $x_2$ için $x_1 < x_2$ ise $f(x_1) < f(x_2)$ oluyorsa $f$ fonksiyonu $I$ üzerinde artandır. $x_1 < x_2$ ise $f(x_1) > f(x_2)$ oluyorsa $I$ üzerinde azalandır.
 :::
 
 **Artan fonksiyon**, bütün tanım kümesi üzerinde artan olan fonksiyondur. **Azalan fonksiyon** da bütün tanım kümesi üzerinde azalan olan fonksiyondur. Örneğin $2x + 3$ artandır, $-x + 5$ azalandır. $mx + b$ doğrusal fonksiyonu $m > 0$ iken artan, $m < 0$ iken azalandır, $m = 0$ iken ikisi de değildir.

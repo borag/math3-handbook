@@ -31,23 +31,23 @@ Varsa yatay asimptotu bulun.
 :::
 
 ::: exercise exr:rfn-slant {level=1}
-Polinom bölmesiyle eğik asimptotu bulun.
+Yazılı bölmeyle eğik asimptotu bulun.
 
 (a) $\frac{x^2 + 2x}{x + 1}$ (b) $\frac{3x^2 - x + 2}{x - 1}$ (c) $\frac{x^3 + x^2 + 1}{x^2}$
 :::
 
 ::: exercise exr:rfn-intercepts {level=1}
-$f(x) = \frac{x^2 - x - 6}{x^2 - 1}$ olsun. Kesişimleri, düşey asimptotları ve yatay asimptotu bulun. Grafik yatay asimptotla nerede kesişir?
+$f(x) = \frac{x^2 - x - 6}{x^2 - 1}$ olsun. Grafiğin eksenleri kestiği noktaları, düşey asimptotları ve yatay asimptotu bulun. Grafik yatay asimptotla nerede kesişir?
 :::
 
 ::: exercise exr:rfn-sketch-hole {level=2}
-$f(x) = \frac{x^2 + x - 2}{x^2 - 4}$ fonksiyonunun grafiğini kabaca çizin. Boşluğu, asimptotları ve kesişimleri işaretleyin.
+$f(x) = \frac{x^2 + x - 2}{x^2 - 4}$ fonksiyonunun grafiğini kabaca çizin. Boşluğu, asimptotları ve eksenleri kestiği noktaları işaretleyin.
 :::
 
 ::: exercise exr:rfn-sketch-even {level=2}
 $f(x) = \frac{x^2 - 4}{x^2 + 1}$ olsun.
 
-(a) $f(x) = 1 - \frac{5}{x^2 + 1}$ olduğunu gösterin, sonra asimptotu ve kesişimleri bulun.
+(a) $f(x) = 1 - \frac{5}{x^2 + 1}$ olduğunu gösterin, sonra asimptotu ve grafiğin eksenleri kestiği noktaları bulun.
 
 (b) Her $x$ için $f(x) \ge -4$ olduğunu gösterin ve $f$'nin görüntü kümesini bulun.
 
@@ -147,14 +147,14 @@ Apollonius, asimptot için kullanılan Yunanca sözcüğü birbiriyle kesişmeye
 
 (b) $\frac{2x^2 + x}{x^2 + 1}$ fonksiyonunun grafiğinin yatay asimptotuyla kesiştiği noktaları bulun. Hobbes'un betimlemesi bu fonksiyon için geçerli midir?
 
-(c) $f$, sağ uçta $y = mx + c$ yatay ya da eğik asimptotuna sahip bir rasyonel fonksiyon olsun. Bütün tanım kümesinde $f(x) = mx + c$ değilse, $x > M$ için grafiğin doğruyla kesişmediği bir $M$ sayısının var olduğunu ispatlayın. Yani Hobbes'un “hiç değmez” sözü yeterince uzakta geçerlidir.
+(c) $f$, sağ uçta $y = mx + c$ yatay ya da eğik asimptotuna sahip bir rasyonel fonksiyon olsun. $f(x) = mx + c$ eşitliğinin tanım kümesindeki her $x$ için sağlandığı durum dışında, $x > M$ için grafiğin doğruyla kesişmediği bir $M$ sayısının var olduğunu ispatlayın. Yani Hobbes'un “hiç değmez” sözü yeterince uzakta geçerlidir.
 
 (d) Hobbes'un sözleriyle bir asimptot tanımı yazın ve onu @def:rfn-horizontal ile karşılaştırın. Kitap hangisini kullanıyor ve neden?
 :::
 
 ## Konuşalım
 
-1. Asimptot, bir grafiğin yaklaştığı doğrudur. Aradaki fark 0.001 olduğunda grafik doğruya “yakın” mıdır? Tanım neden tek bir küçük sayı yerine her $\varepsilon$ için konuşur?
-2. Bir bilgisayar $\frac{x - 1}{x^2 - 4}$ fonksiyonunun grafiğini çiziyor ve kolları $x = \pm 2$ yerlerinde dik doğrularla birleştiriyor. Bu neden olur ve doğruların yanlış olduğunu formülden nasıl anlarsınız?
+1. Asimptot, bir grafiğin yaklaştığı doğrudur. Aradaki fark 0.001 olduğunda grafik doğruya “yakın” mıdır? Tanımda neden tek bir küçük sayı değil de her $\varepsilon > 0$ sayısı geçer?
+2. Bir bilgisayar $\frac{x - 1}{x^2 - 4}$ fonksiyonunun grafiğini çiziyor ve kolları $x = \pm 2$ yakınında düşeye çok yakın doğru parçalarıyla birleştiriyor. Bu neden olur ve doğruların yanlış olduğunu formülden nasıl anlarsınız?
 3. Tank modeli negatif zamanlar için de bir formül verir. Grafiğin sol kolunun, varsa, anlamı nedir?
 4. Boşluklar, piksellerden oluşan bir çizimde görünmez. Boşluklu bir fonksiyon, boşluğu olmayan fonksiyondan farklı sayılmalı mı? Her iki cevap için de gerekçe verin.

@@ -12,7 +12,7 @@ reviewed_by: ""
 4. Parantezin dışındaki bir değişiklik $y$ koordinatına etki eder. Parantezin içindeki bir değişiklik $x$ koordinatına, ters yönde etki eder.
 5. $a > 0$ için $a f(x)$ fonksiyonunun grafiği, $f$'nin grafiğinin $a$ çarpanıyla düşey olarak uzatılmış hâlidir. Kökler ve tanım kümesi aynı kalır.
 6. $b > 0$ için $f(bx)$ fonksiyonunun grafiği, $f$'nin grafiğinin $\frac1b$ çarpanıyla yatay olarak uzatılmış hâlidir. Yani $f(2x)$ yarı genişliktedir.
-7. $f(x) = x^n$ için $f(bx) = b^n f(x)$ olur: bir kuvvetin yatay uzatması aynı zamanda düşey bir uzatmadır. $a > 0$ olan bütün $y = ax^2$ parabolleri aynı şekle sahiptir.
+7. $f(x) = x^n$ için $f(bx) = b^n f(x)$ olur: bir kuvvetin yatay uzatması aynı zamanda düşey bir uzatmadır. $a > 0$ olan bütün $y = ax^2$ parabolleri benzerdir.
 8. $-f(x)$ fonksiyonunun grafiği, $f$'nin grafiğinin $x$ eksenine göre yansımasıdır. $f(-x)$ fonksiyonunun grafiği ise $y$ eksenine göre yansımasıdır.
 9. $-f(-x)$ fonksiyonunun grafiği, $f$'nin grafiğinin orijin etrafında yarım dönüş yapmış hâlidir.
 10. $a f\big(b(x - h)\big) + k$ fonksiyonunun grafiği, $f$'nin grafiğinin $(p, q) \mapsto \left(\frac pb + h, aq + k\right)$ dönüşümü altındaki görüntüsüdür.

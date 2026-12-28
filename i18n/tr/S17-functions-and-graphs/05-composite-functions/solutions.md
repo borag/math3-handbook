@@ -23,8 +23,8 @@ reviewed_by: ""
 
 ::: answer chk:fcomp-domain
 1. $9 - x^2 \ge 0$ koşulu $[-3, 3]$ aralığını verir. $x^2 - 9 \ne 0$ koşulu $\pm 3$ dışındaki bütün $x$ değerlerini verir.
-2. Tanım kümesi $[1, \infty)$'dur ve orada $(g \circ f)(x) = (x - 1) + 1 = x$ olur. Grafik, $y = x$ doğrusunun $(1, 1)$ noktasından sağa doğru uzanan yarım doğrusudur.
-3. İçteki $x^2 + 16$ fonksiyonunun görüntü kümesi $[16, \infty)$'dur, bu yüzden görüntü kümesi $[4, \infty)$ olur. $x^4 - 2x^2$ için $u = x^2 \ge 0$ alın ve $g(u) = (u - 1)^2 - 1$ yazın. $u = 1$ tepe noktasına $x = \pm 1$ için ulaşılır, bu yüzden görüntü kümesi $[-1, \infty)$'dur.
+2. Tanım kümesi $[1, \infty)$'dur ve orada $(g \circ f)(x) = (x - 1) + 1 = x$ olur. Grafik, $y = x$ doğrusu üzerinde $(1, 1)$ noktasından başlayıp sağa doğru uzanan ışındır.
+3. İçteki $x^2 + 16$ fonksiyonunun görüntü kümesi $[16, \infty)$'dur, bu yüzden $\sqrt{x^2 + 16}$ fonksiyonunun görüntü kümesi $[4, \infty)$ olur. $x^4 - 2x^2$ için $u = x^2 \ge 0$ alın ve $g(u) = (u - 1)^2 - 1$ yazın. $u = 1$ tepe noktasına $x = \pm 1$ için ulaşılır, bu yüzden görüntü kümesi $[-1, \infty)$'dur.
 :::
 
 ::: answer chk:fcomp-split
@@ -34,7 +34,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fcomp-iterate
-1. $f^2(x) = 3 - (3 - x) = x$. Yani her çift yineleme birim fonksiyondur ve $f^{100}(5) = 5$.
+1. $f^2(x) = 3 - (3 - x) = x$. Yani $n$ çift sayı olduğunda $f^n$ birim fonksiyondur ve $f^{100}(5) = 5$.
 2. $x^2 - 6 = x$ denklemi $(x - 3)(x + 2) = 0$ verir, yani 3 ve $-2$. $\frac x4 + 3 = x$ denklemi $x = 4$ verir.
 3. $p = \frac{2}{1 - 1/3} = 3$ ve $f^n(0) = 3 + \frac{0 - 3}{3^n} = 3 - \frac{3}{3^n}$.
 :::
@@ -86,9 +86,9 @@ $(f \circ g)(0) = f(4) = 2$, $(f \circ g)(4) = f(2) = 3$, $(g \circ f)(2) = g(3)
 :::
 
 ::: solution exr:fcomp-range
-(a) İçteki $x^2 + 9$ fonksiyonunun görüntü kümesi $[9, \infty)$'dur, bu yüzden görüntü kümesi $[3, \infty)$ olur.
+(a) İçteki $x^2 + 9$ fonksiyonunun görüntü kümesi $[9, \infty)$'dur, bu yüzden $\sqrt{x^2 + 9}$ fonksiyonunun görüntü kümesi $[3, \infty)$ olur.
 
-(b) İçteki $x^2 + 4$ fonksiyonunun görüntü kümesi $[4, \infty)$'dur. $u \ge 4$ için $0 < \frac1u \le \frac14$ olur ve $\left(0, \frac14\right]$ içindeki her $y$, $u = \frac1y \ge 4$ için $\frac1u$'dur. Görüntü kümesi $\left(0, \frac14\right]$'dur.
+(b) İçteki $x^2 + 4$ fonksiyonunun görüntü kümesi $[4, \infty)$'dur. $u \ge 4$ için $0 < \frac1u \le \frac14$ olur ve $\left(0, \frac14\right]$ içindeki her $y$, $u = \frac1y \ge 4$ için $\frac1u$'dur. Görüntü kümesi $\left(0, \frac14\right]$ aralığıdır.
 
 (c) $u = x^2 \ge 0$ ile dıştaki fonksiyon $u^2 - 4u + 1 = (u - 2)^2 - 3$ olur. $u = 2$ tepe noktasına $x = \pm\sqrt 2$ için ulaşılır ve her $u \ge 0$ değeri oluşur. Yani görüntü kümesi $[-3, \infty)$'dur.
 
@@ -148,5 +148,5 @@ $(f \circ g)(0) = f(4) = 2$, $(f \circ g)(4) = f(2) = 3$, $(g \circ f)(2) = g(3)
 :::
 
 ::: hint exr:fcomp-dedekind
-(a) Listede $N + 1$ terim vardır, ama yalnızca $N$ eleman vardır. (b) (a)'daki $i < j$ değerlerini alın. $i \ge 1$ ise $f\big(f^{i - 1}(x)\big) = f\big(f^{j - 1}(x)\big)$ eşitliğine birebir olma özelliğini uygulamak iki indisi de 1 azaltır. Bunu $i = 0$ olana kadar tekrarlayın ve $k = j - i$ alın. (c) Her $x$ için (b)'den bir $k_x$ seçin ve $m$, bütün $k_x$ değerlerinin çarpımı olsun. (d) $f(1) = f(2) = f(3) = 1$ olan fonksiyon.
+(a) Listede $N + 1$ terim vardır, ama $S$ kümesinde yalnızca $N$ eleman vardır. (b) (a)'daki $i < j$ değerlerini alın. $i \ge 1$ ise $f\big(f^{i - 1}(x)\big) = f\big(f^{j - 1}(x)\big)$ eşitliğine birebir olma özelliğini uygulamak iki indisi de 1 azaltır. Bunu $i = 0$ olana kadar tekrarlayın ve $k = j - i$ alın. (c) Her $x$ için (b)'den bir $k_x$ seçin ve $m$, bütün $k_x$ değerlerinin çarpımı olsun. (d) $f(1) = f(2) = f(3) = 1$ olan fonksiyon.
 :::

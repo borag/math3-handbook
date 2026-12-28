@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdiye kadar formülden grafiğe gittik. Şimdi ters yöne gidiyoruz. Kökler ve katlılıkları bir polinomu bir sayı farkıyla belirler ve bir nokta daha bu sayıyı belirler. Sonunda bölümün açılışındaki kutuya geri döneceğiz.
+Şimdiye kadar formülden grafiğe gittik. Şimdi ters yöne gidiyoruz. Derece biliniyorsa ve gerçek köklerin katlılıkları toplamı dereceye eşitse, kökler polinomu sabit bir çarpan dışında belirler. Grafiğin bir noktası daha bu çarpanı da belirler. Sonunda bölümün açılışındaki kutuya geri döneceğiz.
 
-## Kökler polinomu bir çarpan farkıyla belirler
+## Kökler polinomu sabit bir çarpan dışında belirler
 
 ::: proposition prop:pgr-from-roots (Köklerinden bir polinom)
 $p$ polinomunun derecesi $n$, baş katsayısı $c$ olsun. $p$'nin farklı gerçek kökleri $r_1, \dots, r_m$ olsun ve bunların katlılıkları $k_1, \dots, k_m$ olmak üzere $k_1 + \dots + k_m = n$ olsun. O zaman
@@ -19,24 +19,24 @@ $$ p(x) = c\,(x - r_1)^{k_1} \cdots (x - r_m)^{k_m}. $$
 @thm:pgr-count gereğince $p(x) = (x - r_1)^{k_1} \cdots (x - r_m)^{k_m} \, s(x)$ yazılır. Kuvvetlerin çarpımının derecesi $n$'dir, yani $p$'nin derecesiyle aynıdır. Bu yüzden $s$'nin derecesi 0'dır: sıfırdan farklı bir sabittir. @prop:pgr-leading-product gereğince $p$'nin baş katsayısı bu sabittir, yani $s = c$.
 :::
 
-Bir grafiği okurken kökleri ve grafiğin ekseni kesip kesmediğini ya da yalnızca ona değip değmediğini görürüz. Derece biliniyorsa ve katlılıklar toplamı dereceyi veriyorsa polinom, bilinen bir çarpımın $c$ katıdır. Grafiğin bir noktası daha $c$'yi verir.
+Bir grafiği okurken kökleri ve grafiğin orada ekseni kestiğini mi yoksa eksene yalnızca değdiğini mi görürüz. Derece biliniyorsa ve katlılıklar toplamı dereceyi veriyorsa polinom, bilinen bir çarpımın $c$ katıdır. Grafiğin bir noktası daha $c$'yi verir.
 
-::: example ex:pgr-read-cubic (Grafiğinden bir üçüncü derece polinom)
-Üçüncü dereceden bir polinom $x$ eksenini $-2$, 1 ve 3'te kesiyor ve grafiği $(0, 6)$ noktasından geçiyor. Polinomu bulun.
+::: example ex:pgr-read-cubic (Grafiğinden üçüncü dereceden bir polinom)
+Üçüncü dereceden bir polinomun grafiği $x$ eksenini $-2$, 1 ve 3'te kesiyor ve $(0, 6)$ noktasından geçiyor. Polinomu bulun.
 
 Üç basit kök, 3. dereceyi tamamen kullanır. Bu yüzden $p(x) = c(x + 2)(x - 1)(x - 3)$ olur. Sonra $p(0) = c \cdot 2 \cdot (-1) \cdot (-3) = 6c$ bulunur. $6c = 6$ eşitliğinden $c = 1$ çıkar ve $p(x) = (x + 2)(x - 1)(x - 3) = x^3 - 2x^2 - 5x + 6$ olur.
 :::
 
-::: example ex:pgr-read-quartic (Eksene değen dördüncü derece polinom)
+::: example ex:pgr-read-quartic (Eksene değen dördüncü dereceden bir polinom)
 Derecesi 4 olan bir polinomun grafiği $x$ eksenine $-1$'de değiyor, 2'de ve 4'te ekseni kesiyor ve $(0, 4)$ noktasından geçiyor. Polinomu bulun.
 
-Değme, katlılığın çift, yani en az 2 olduğunu gösterir. Kesme noktalarında katlılık tek sayı, yani her birinde en az 1 olmalıdır. $2 + 1 + 1 = 4$ derece olduğu için bunlar tam katlılıklardır. Böylece $p(x) = c(x + 1)^2 (x - 2)(x - 4)$ olur ve $p(0) = c \cdot 1 \cdot (-2) \cdot (-4) = 8c = 4$ bulunur. Yani $c = \frac12$ ve polinom şudur:
+Değme, katlılığın çift, yani en az 2 olduğunu gösterir. Kesme noktalarında katlılık tek sayı, yani her birinde en az 1 olmalıdır. $2 + 1 + 1 = 4$ olduğu ve derece de 4 olduğu için katlılıklar tam olarak 2, 1 ve 1'dir. Böylece $p(x) = c(x + 1)^2 (x - 2)(x - 4)$ olur ve $p(0) = c \cdot 1 \cdot (-2) \cdot (-4) = 8c = 4$ bulunur. Yani $c = \frac12$ ve polinom şudur:
 $$ p(x) = \tfrac12 (x + 1)^2 (x - 2)(x - 4). $$
 @fig:pgr-read her iki grafiği gösteriyor.
 :::
 
 ::: figure fig:pgr-read {fig=s17-pgr-read width=1}
-(a) $(0, 6)$ noktasından geçen $y = (x + 2)(x - 1)(x - 3)$ üçüncü derece polinomu. (b) $(0, 4)$ noktasından geçen ve $-1$'de eksene değen $y = \frac12 (x + 1)^2 (x - 2)(x - 4)$ dördüncü derece polinomu.
+(a) $(0, 6)$ noktasından geçen $y = (x + 2)(x - 1)(x - 3)$ üçüncü dereceden polinomu. (b) $(0, 4)$ noktasından geçen ve $-1$'de eksene değen $y = \frac12 (x + 1)^2 (x - 2)(x - 4)$ dördüncü dereceden polinomu.
 :::
 
 ::: pitfall pit:pgr-degree-unknown (Grafik dereceyi göstermez)

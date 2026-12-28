@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S15, Bölüm 6'da ikinci dereceden bir denklemin en fazla iki kökü olduğunu ispatlamıştık (@prop:zp-at-most-two). Dört kökü olan bir kübik var mı? Altı kökü olan beşinci dereceden bir polinom var mı? Bir tane kurmaya çalışın. @cor:rft-distinct-roots uyarınca, 1, 2, 3 ve 4 gibi dört farklı kökü olan bir polinom $(x - 1)(x - 2)(x - 3)(x - 4)$ çarpımının katıdır ve bu çarpımın derecesi zaten 4'tür. 0 olmayan bir katın derecesi 4 ya da daha büyüktür. Yani hiçbir kübiğin bu dört kökü olamaz. Bu kısımda bu düşünceyi her derece için bir ispata dönüştüreceğiz.
+S15, Bölüm 6'da ikinci dereceden bir denklemin en fazla iki kökü olduğunu ispatlamıştık (@prop:zp-at-most-two). Dört kökü olan üçüncü dereceden bir polinom var mı? Altı kökü olan beşinci dereceden bir polinom var mı? Bir tane kurmaya çalışın. @cor:rft-distinct-roots uyarınca, kökleri arasında 1, 2, 3 ve 4 sayıları bulunan bir polinom $(x - 1)(x - 2)(x - 3)(x - 4)$ çarpımının katıdır ve bu çarpımın derecesi zaten 4'tür. 0 olmayan bir katın derecesi 4 ya da daha büyüktür. Yani hiçbir üçüncü dereceden polinomun bu dört kökü olamaz. Bu kısımda bu düşünceyi her derece için bir ispata dönüştüreceğiz.
 
 ## Sıfır polinomu
 
@@ -32,10 +32,10 @@ $p$ sıfır olmadığı için $s$ de sıfır değildir. $(x - a_1) \cdots (x - a
 
 $n = 2$ için bu, yine S15'teki @prop:zp-at-most-two önermesidir. O ispat, iki çarpan için sıfır çarpım özelliğini kullanmıştı. Yukarıdaki ispat aynı özelliği @cor:rft-distinct-roots aracılığıyla her sayıda çarpan için kullanır.
 
-Teorem bir sınır verir. Kaç kök olduğunu söylemez. @fig:rft-root-counts üç kübiği gösteriyor: birinin üç, birinin iki, birinin tek kökü var. İkinci dereceden $x^2 + 1$ polinomunun ise hiç kökü yoktur.
+Teorem bir sınır verir. Kaç kök olduğunu söylemez. @fig:rft-root-counts üçüncü dereceden üç polinomu gösteriyor: birinin üç, birinin iki, birinin bir kökü var. İkinci dereceden $x^2 + 1$ polinomunun ise hiç kökü yoktur.
 
 ::: figure fig:rft-root-counts {fig=s17-rft-root-counts width=1}
-Üç üçüncü dereceden polinom ve kökleri. (a) $x^3 - x = x(x - 1)(x + 1)$ polinomunun $-1$, 0 ve 1 olmak üzere üç kökü var. (b) $(x - 1)^2(x + 1)$ polinomunun $-1$ ve 1 olmak üzere iki kökü var ve grafik eksene 1'de değer. (c) $x^3 + x = x\left(x^2 + 1\right)$ polinomunun yalnızca 0 kökü var.
+Üç üçüncü dereceden polinom ve kökleri. (a) $x^3 - x = x(x - 1)(x + 1)$ polinomunun $-1$, 0 ve 1 olmak üzere üç kökü var. (b) $(x - 1)^2(x + 1)$ polinomunun $-1$ ve 1 olmak üzere iki kökü var ve grafik eksene 1'de değer. (c) $x^3 + x = x(x^2 + 1)$ polinomunun tek kökü 0'dır.
 :::
 
 ::: example ex:rft-count-roots
@@ -64,7 +64,7 @@ $p(x) = x^4 - 5x^2 + 4$ polinomunun derecesi 4'tür (@fig:rft-horizontal). $y = 
 $y = x^4 - 5x^2 + 4$ grafiği ve üç yatay doğru. Her doğrunun sağındaki sayı kesişme noktalarını sayar: $y = 2$ için 4, $y = 5$ için 2, $y = -3$ için 0. Hiçbir yatay doğru bu grafikle 4'ten fazla kesişmez.
 :::
 
-Sonuç, bir grafiğin küçük dereceli bir polinoma ait olmadığını gösteren bir test verir. $x$ ekseniyle yirmi kez kesişen bir dalga, 10. dereceden bir polinomun grafiği olamaz.
+Sonuç, bir grafiğin küçük dereceli bir polinoma ait olmadığını göstermenin bir yolunu verir. $x$ ekseniyle yirmi kez kesişen bir dalga, 10. dereceden bir polinomun grafiği olamaz.
 
 ## Çok fazla kök
 
@@ -82,19 +82,19 @@ $p$'nin sıfır polinomu olmadığını varsayalım. O zaman $p$'nin $m \le n$ g
 $(x + 1)^2 - (x - 1)^2 - 4x$ ifadesinin, açmadan, sıfır polinomu olduğunu gösterin. Bu polinom 0'dır ya da derecesi en fazla 2'dir. 0, 1 ve 2'deki değerleri $1 - 1 - 0 = 0$, $4 - 0 - 4 = 0$ ve $9 - 1 - 8 = 0$'dır. Yani en az üç kökü vardır, bu da 2'den fazladır ve @cor:rft-zero uyarınca polinom 0'dır. Böylece her $x$ için $(x + 1)^2 - (x - 1)^2 = 4x$ olur.
 :::
 
-Bu, değerlerle yapılan bir ispattır ve doğrudur. S15, Bölüm 3, değerlerle yapılan bir kontrolün bir açılımı ispatlayamayacağı konusunda uyarmıştı. Fark sayıdadır: burada, derece sınırının kök olarak izin verdiğinden daha fazla değeri kontrol ettik.
+Bu, değerlerle yapılan bir ispattır ve doğrudur. S15, Bölüm 3, değerlerle yapılan bir kontrolün bir açılımı ispatlayamayacağı konusunda uyarmıştı. Fark, denediğimiz sayıların çokluğundadır: burada, polinomun olabilecek en büyük derecesinden daha çok sayı için kontrol ettik.
 
 ::: example ex:rft-hundred-roots
-Bu bir karşı örnektir. $(x - 1)(x - 2)(x - 3) \cdots (x - 100)$ polinomunun $1, 2, \ldots, 100$ olmak üzere 100 kökü vardır ve sıfır polinomu değildir: 0'daki değeri $100 \cdot 99 \cdots 1$'dir ve bu 0 değildir. Çelişki yoktur, çünkü derecesi 100'dür. Çok sayıda kök tek başına hiçbir şey ispatlamaz: dereceden daha fazla köke ihtiyacımız vardır.
+Bu sonuç burada kullanılamaz. $(x - 1)(x - 2)(x - 3) \cdots (x - 100)$ polinomunun $1, 2, \ldots, 100$ olmak üzere 100 kökü vardır ve sıfır polinomu değildir: 0'daki değeri $100 \cdot 99 \cdots 1$'dir ve bu 0 değildir. Çelişki yoktur, çünkü derecesi 100'dür. Çok sayıda kök tek başına hiçbir şey ispatlamaz: dereceden daha fazla köke ihtiyacımız vardır.
 :::
 
 ::: pitfall pit:rft-exactly-n
-Teorem “en fazla $n$ kök” der, “tam $n$ kök” demez. $x^3 + x$ kübiğinin tek bir gerçek kökü vardır, $x^2 + 1$ ikinci dereceden polinomunun hiç kökü yoktur. Derecesi $n$ olan bir polinomun $n$'den az kökü olabilir, bu yüzden $n$'den az kök içeren bir liste eksiksiz olabilir. Ama $n$ kök bulduğunuzda başka kök yoktur.
+Teorem “en fazla $n$ kök” der, “tam $n$ kök” demez. $x^3 + x$ üçüncü dereceden polinomunun tek bir gerçek kökü vardır, $x^2 + 1$ ikinci dereceden polinomunun hiç kökü yoktur. Derecesi $n$ olan bir polinomun $n$'den az kökü olabilir, bu yüzden $n$'den az kök içeren bir liste eksiksiz olabilir. Ama $n$ kök bulduğunuzda başka kök yoktur.
 :::
 
 ::: check chk:rft-at-most-n
 1. Derecesi 6 olan bir polinomun kaç kökü olabilir? Derecesi 6 olan ve hiç kökü olmayan bir polinom verin.
 2. $x^3 - 4x$ polinomunun bütün köklerini bulun. Neden başka kök yoktur?
 3. $p$ polinomu 0'dır ya da derecesi en fazla 3'tür ve $p(1) = p(2) = p(3) = p(4) = 0$. $p$ nedir?
-4. $y = 7$ doğrusu bir üçüncü dereceden polinomun grafiğiyle dört kez kesişebilir mi? Açıklayın.
+4. $y = 7$ doğrusu üçüncü dereceden bir polinomun grafiğiyle dört kez kesişebilir mi? Açıklayın.
 :::

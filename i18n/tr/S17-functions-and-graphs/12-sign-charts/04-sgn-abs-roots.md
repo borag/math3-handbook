@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\lvert 2x - 3 \rvert < x$ ve $\sqrt{x + 2} > x$ eşitsizliklerini çözün. İkisi de ne bir polinom eşitsizliği ne de bir rasyonel eşitsizliktir. Onlar için iki aracımız var. Birinci araç, mutlak değerin içindeki ifadenin işaretine göre durumlara ayırmaktır. İkinci araç, çubukları ve kökü ortadan kaldıran, iki tarafın karesini almaktır. Kare alma yalnızca iki taraf da negatif olmadığında güvenlidir. Bu kısımda bunun ne zaman güvenli olduğunu ispatlıyoruz.
+$\lvert 2x - 3 \rvert < x$ ve $\sqrt{x + 2} > x$ eşitsizliklerini çözün. İkisi de ne bir polinom eşitsizliği ne de bir rasyonel eşitsizliktir. Onlar için iki aracımız var. Birinci araç, mutlak değerin içindeki ifadenin işaretine göre durumlara ayırmaktır. İkinci araç, iki tarafın karesini almaktır; bu, mutlak değeri ve karekökü ortadan kaldırır. Kare alma yalnızca iki taraf da negatif olmadığında güvenlidir. Bu kısımda bunun ne zaman güvenli olduğunu ispatlıyoruz.
 
 ## Denk eşitsizlikler
 
@@ -31,16 +31,16 @@ Demek ki iki tarafın da negatif olmadığı bir $D$ kümesinde, iki tarafın ka
 ::: example ex:sgn-abs-square (İki mutlak değer)
 $\lvert x - 1 \rvert < \lvert x + 3 \rvert$ eşitsizliğini çözün.
 
-İki taraf da negatif olmadığından, @prop:sgn-square gereği eşitsizlik bütün doğru üzerinde $(x - 1)^2 < (x + 3)^2$ ile denktir. Bu, $x^2 - 2x + 1 < x^2 + 6x + 9$ yani $-8 < 8x$ demektir, dolayısıyla $x > -1$ olur. @prop:abs-distance gereği eşitsizlik, $x$'in 1'e $-3$'ten daha yakın olduğunu söyler. 1 ile $-3$'ün orta noktası $-1$'dir ve 1'e daha yakın olan noktalar onun sağındadır.
+İki taraf da negatif olmadığından, @prop:sgn-square gereği eşitsizlik bütün doğru üzerinde $(x - 1)^2 < (x + 3)^2$ ile denktir. Bu, $x^2 - 2x + 1 < x^2 + 6x + 9$ yani $-8 < 8x$ demektir, dolayısıyla $x > -1$ olur. @prop:abs-distance gereği eşitsizlik, $x$'in 1'e uzaklığının $-3$'e uzaklığından küçük olduğunu söyler. 1 ile $-3$'ün orta noktası $-1$'dir ve 1'e daha yakın olan noktalar onun sağındadır.
 :::
 
 ::: example ex:sgn-square-non (Karşı örnek: negatif bir taraf)
-$-3 < 2$ olur, ama $(-3)^2 = 9$ ve $2^2 = 4$ olduğundan $9 > 4$ olur. Bir taraf negatif olduğu için kare alma sıralamayı çevirdi. Yani $u < v$ ve $u^2 < v^2$ eşitsizlikleri bütün sayı doğrusu üzerinde denk değildir. @prop:sgn-square içindeki $u \ge 0$ ve $v \ge 0$ koşulu gereklidir.
+$-3 < 2$ olur, ama $(-3)^2 = 9$ ve $2^2 = 4$ olduğundan $9 > 4$ olur. Bir taraf negatif olduğu için kare alınca eşitsizliğin yönü değişti. Yani $u < v$ ve $u^2 < v^2$ eşitsizlikleri bütün sayı doğrusu üzerinde denk değildir. @prop:sgn-square içindeki $u \ge 0$ ve $v \ge 0$ koşulu gereklidir.
 :::
 
 ## Durumlara ayırarak mutlak değerler
 
-Yalnızca bir tarafta mutlak değer varsa durumlara ayırabiliriz. @prop:abs-cases gereği, $A \ge 0$ olan yerde $\lvert A \rvert = A$, $A < 0$ olan yerde $\lvert A \rvert = -A$ olur. Her durumda çubuklar kalkar. Çözüm kümesi, iki durumun çözümlerinin birleşimidir.
+Yalnızca bir tarafta mutlak değer varsa durumlara ayırabiliriz. @prop:abs-cases gereği, $A \ge 0$ olan yerde $\lvert A \rvert = A$, $A < 0$ olan yerde $\lvert A \rvert = -A$ olur. Her durumda mutlak değer işaretleri kalkar. Çözüm kümesi, iki durumun çözümlerinin birleşimidir.
 
 ::: example ex:sgn-abs-cases (Bir mutlak değer ve bir doğru)
 $\lvert 2x - 3 \rvert < x$ eşitsizliğini çözün.
@@ -60,7 +60,7 @@ $y = \lvert 2x - 3 \rvert$ grafiği ve $y = x$ doğrusu. $x = 1$ ve $x = 3$ nokt
 
 ## Karekökler
 
-Bir $\sqrt{A}$ karekökünün değeri yalnızca $A \ge 0$ olan yerde vardır ve o zaman $\sqrt{A} \ge 0$ olur. Dolayısıyla $\sqrt{A}$ içeren bir eşitsizliğin en geniş tanım kümesi, $A \ge 0$ olan kümenin bir parçasıdır (@def:dom-natural).
+Bir $\sqrt{A}$ karekökünün değeri yalnızca $A \ge 0$ olan yerde vardır ve o zaman $\sqrt{A} \ge 0$ olur. Dolayısıyla $\sqrt{A}$ içeren bir eşitsizliğin en geniş tanım kümesi, $A \ge 0$ olan kümenin bir alt kümesidir (@def:dom-natural).
 
 ::: proposition prop:sgn-sqrt (Karekök içeren eşitsizlikler)
 $A$ ve $B$ birer sayı olsun.
@@ -75,7 +75,7 @@ $A$ ve $B$ birer sayı olsun.
 2\. madde. $\sqrt{A} > B$ olsun. O zaman $A \ge 0$ olur. $B < 0$ ise ilk durumdayız. $B \ge 0$ ise iki taraf da negatif değildir ve @prop:sgn-square, $A > B^2$ sonucunu verir. Şimdi karşıtı. $B < 0$ ve $A \ge 0$ ise $\sqrt{A} \ge 0 > B$ olur. $B \ge 0$ ve $A > B^2$ ise $A > 0$ olur ve $B \ge 0$, $\sqrt{A} \ge 0$ iken $B^2 < (\sqrt{A})^2$ olur. @prop:sgn-square gereği $B < \sqrt{A}$ olur.
 :::
 
-::: example ex:sgn-sqrt-greater (Bir doğrunun üstündeki kök)
+::: example ex:sgn-sqrt-greater (Karekök grafiği doğrunun yukarısında)
 $\sqrt{x + 2} > x$ eşitsizliğini çözün.
 
 @prop:sgn-sqrt önermesinin 2. maddesini $A = x + 2$ ve $B = x$ ile kullanırız.
@@ -88,7 +88,7 @@ $x \ge 0$ durumu. $x + 2 > x^2$ olmalıdır, yani $x^2 - x - 2 < 0$, ya da $(x -
 :::
 
 ::: figure fig:sgn-sqrt {fig=s17-sgn-sqrt width=0.75}
-$y = \sqrt{x + 2}$ grafiği $(-2, 0)$ noktasında başlar ve $[-2, 2)$ üzerinde $y = x$ doğrusunun üstündedir. $(2, 2)$ noktasında kesişirler. $[-2, -1]$ üzerinde doğru $x$ ekseninin altındadır ve iki tarafın karesini hemen alırsak çözümün bu parçası kaybolur.
+$y = \sqrt{x + 2}$ grafiği $(-2, 0)$ noktasında başlar ve $[-2, 2)$ üzerinde $y = x$ doğrusunun yukarısındadır. $(2, 2)$ noktasında kesişirler. $[-2, -1]$ üzerinde doğru $x$ ekseninin altındadır ve iki tarafın karesini hemen alırsak çözümün bu parçası kaybolur.
 :::
 
 ::: example ex:sgn-sqrt-less (Bir doğrunun altındaki kök)

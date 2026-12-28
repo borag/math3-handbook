@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:finv-inverse
 1. $y = \frac{x - 4}{3}$ denklemini çözün: $x = 3y + 4$. Yani $f^{-1}(x) = 3x + 4$. Kontrol edin: $f^{-1}(f(x)) = 3 \cdot \frac{x - 4}{3} + 4 = x$ ve $f(f^{-1}(x)) = \frac{3x + 4 - 4}{3} = x$.
-2. $y(x + 2) = 3x$ eşitliğinden $x(3 - y) = 2y$ bulunur. $y = 3$ için bu $0 = 6$ der, yani 3 bir çıktı değildir. $y \ne 3$ için $x = \frac{2y}{3 - y}$ olur. $f$ fonksiyonunun görüntü kümesi $y \ne 3$ olan bütün sayılardır ve $x \ne 3$ için $f^{-1}(x) = \frac{2x}{3 - x}$ olur.
+2. $y(x + 2) = 3x$ eşitliğinden $x(3 - y) = 2y$ bulunur. $y = 3$ için bu $0 = 6$ der, yani 3 bir çıktı değildir. $y \ne 3$ için $x = \frac{2y}{3 - y}$ olur ve bu sayı hiçbir zaman $-2$ olmaz, yani tanım kümesindedir. $f$ fonksiyonunun görüntü kümesi $y \ne 3$ olan bütün sayılardır ve $x \ne 3$ için $f^{-1}(x) = \frac{2x}{3 - x}$ olur.
 3. $f^{-1}(7) = 2$, $f^{-1}(-1) = 5$ ve $f\big(f^{-1}(7)\big) = f(2) = 7$.
 :::
 
@@ -95,7 +95,7 @@ $f$ fonksiyonu artandır, çünkü küp artandır. Bu yüzden her değerin tek b
 ::: solution exr:finv-fraction
 $y(x + 3) = 2x - 1$ eşitliğinden $x(y - 2) = -1 - 3y$ bulunur. $y = 2$ için bu $0 = -7$ der, yani 2 bir çıktı değildir. $y \ne 2$ için
 $$ x = \frac{3y + 1}{2 - y}. $$
-Yani $x \ne 2$ için $f^{-1}(x) = \frac{3x + 1}{2 - x}$. $f$ fonksiyonunun görüntü kümesi $y \ne 2$ olan bütün sayılardır. $f^{-1}$ fonksiyonunun görüntü kümesi $f$ fonksiyonunun tanım kümesidir, yani $x \ne -3$ olan bütün sayılar. Kontrol edin: $f(0) = -\frac13$ ve $f^{-1}\big(-\frac13\big) = \frac{-1 + 1}{2 + 1/3} = 0$.
+Bu sayı hiçbir zaman $-3$ olmaz, yani tanım kümesindedir. Böylece $x \ne 2$ için $f^{-1}(x) = \frac{3x + 1}{2 - x}$. $f$ fonksiyonunun görüntü kümesi $y \ne 2$ olan bütün sayılardır. $f^{-1}$ fonksiyonunun görüntü kümesi $f$ fonksiyonunun tanım kümesidir, yani $x \ne -3$ olan bütün sayılar. Kontrol edin: $f(0) = -\frac13$ ve $f^{-1}\big(-\frac13\big) = \frac{-1 + 1}{2 + 1/3} = 0$.
 :::
 
 ::: solution exr:finv-restrict
@@ -125,13 +125,13 @@ Yani $x \ne 2$ için $f^{-1}(x) = \frac{3x + 1}{2 - x}$. $f$ fonksiyonunun gör�
 $$ 3f(x) + 4 = \frac{3(3x + 4) + 4(x - 3)}{x - 3} = \frac{13x}{x - 3}, \qquad f(x) - 3 = \frac{(3x + 4) - 3(x - 3)}{x - 3} = \frac{13}{x - 3}. $$
 İkinci kesir hiçbir zaman 0 olmaz, bu yüzden $f(x) \ne 3$ ve $f(f(x))$ tanımlıdır. Bölün: $f(f(x)) = x$. @prop:finv-self gereği $f^{-1} = f$.
 
-(b) $g$ kendi tersiyse $g(g(0)) = 0$ olur. Burada $g(0) = -\frac12$ ve $g\big(-\frac12\big) = \frac{1 - k/2}{-5/2} = \frac{k - 2}{5}$. Yani $k = 2$. $k = 2$ için (a) şıkkındaki hesap $2g(x) + 1 = \frac{5x}{x - 2}$ ve $g(x) - 2 = \frac{5}{x - 2}$ verir, bu yüzden $g(g(x)) = x$.
+(b) $g$ kendi tersiyse $g(g(0)) = 0$ olur. Burada $g(0) = -\frac12$ ve $g\big(-\frac12\big) = \frac{1 - k/2}{-5/2} = \frac{k - 2}{5}$. Yani $k = 2$. $k = 2$ için (a) maddesindeki hesap $2g(x) + 1 = \frac{5x}{x - 2}$ ve $g(x) - 2 = \frac{5}{x - 2}$ verir, bu yüzden $g(g(x)) = x$.
 :::
 
 ::: solution exr:finv-meet
 (a) $x^2$ fonksiyonu $[0, \infty)$ üzerinde artandır, bu yüzden @prop:finv-meet uygulanır. $x^2 = x$ eşitliğinden $x = 0$ ya da $x = 1$ bulunur. Ortak noktalar $(0, 0)$ ve $(1, 1)$'dir.
 
-(b) Fonksiyon $[0, \infty)$ üzerinde artandır. $x^2 + 1 = x$ denkleminin diskriminantı $1 - 4 < 0$'dır, yani denklemin çözümü yoktur. @prop:finv-meet gereği iki grafik kesişmez. Resimde $f$ grafiği $y = x$ doğrusunun üstünde, $f^{-1}$ grafiği altında kalır.
+(b) Fonksiyon $[0, \infty)$ üzerinde artandır. $x^2 + 1 = x$ denkleminin diskriminantı $1 - 4 < 0$'dır, yani denklemin çözümü yoktur. @prop:finv-meet gereği iki grafik kesişmez. Resimde $f$ grafiği $y = x$ doğrusunun yukarısında, $f^{-1}$ grafiği altında kalır.
 :::
 
 ::: solution exr:finv-moved
@@ -149,11 +149,11 @@ $$ 3f(x) + 4 = \frac{3(3x + 4) + 4(x - 3)}{x - 3} = \frac{13x}{x - 3}, \qquad f(
 :::
 
 ::: solution exr:finv-mobius
-İpucu. (a) $y(cx + d) = ax + b$ denklemini $x$ için çözün ve $y = \frac ac$ değerinin bir çıktı olmadığını gösterin. (b) $f^{-1} = f$ eşitliği, izin verilen bütün $x$ için $(dx - b)(cx + d) = (ax + b)(-cx + a)$ demektir. Açın ve $x^2$ katsayılarını karşılaştırın: $c(a + d) = 0$. (c) Burada her $x \ne -2$ için $\frac{2x + 4}{x + 2} = 2$ olur. Fonksiyon sabittir ve tersi yoktur.
+İpucu. (a) $y(cx + d) = ax + b$ denklemini $x$ için çözün ve $y = \frac ac$ değerinin bir çıktı olmadığını gösterin. (b) $f^{-1} = f$ eşitliği, izin verilen bütün $x$ için $(dx - b)(cx + d) = (ax + b)(-cx + a)$ demektir. Açın ve $x^2$ katsayılarını karşılaştırın: $c(a + d) = 0$, yani $a + d = 0$. Tersine, $d = -a$ yazarsanız $f^{-1}(x) = \frac{-ax - b}{-cx + a} = \frac{ax + b}{cx - a} = f(x)$ olur. (c) Burada her $x \ne -2$ için $\frac{2x + 4}{x + 2} = 2$ olur. Fonksiyon sabittir ve tersi yoktur.
 :::
 
 ::: solution exr:finv-root-sum
-İpucu. (a) Hem $x$ hem $\sqrt x$ artandır. (c) şıkkına göre her $y \ge 0$ bir çıktıdır. (b) $f(4) = 6$ ve $f(9) = 12$. (c) $u = \sqrt x \ge 0$ alarak $u^2 + u = y$ denklemini çözün. $u \ge 0$ olan kök $u = \frac{-1 + \sqrt{1 + 4y}}{2}$ olur, yani $f^{-1}(x) = \left(\frac{-1 + \sqrt{1 + 4x}}{2}\right)^2$.
+İpucu. (a) Hem $x$ hem $\sqrt x$ artandır. (c) maddesine göre her $y \ge 0$ bir çıktıdır. (b) $f(4) = 6$ ve $f(9) = 12$. (c) $u = \sqrt x \ge 0$ alarak $u^2 + u = y$ denklemini çözün. $u \ge 0$ olan kök $u = \frac{-1 + \sqrt{1 + 4y}}{2}$ olur, yani $f^{-1}(x) = \left(\frac{-1 + \sqrt{1 + 4x}}{2}\right)^2$.
 :::
 
 ::: solution exr:finv-pieces

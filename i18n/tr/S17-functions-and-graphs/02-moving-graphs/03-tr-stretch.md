@@ -32,7 +32,7 @@ $f$'nin grafiği (düz çizgi), $y = 2f(x)$ grafiği (kesikli çizgi, daha yüks
 
 ## Girdiyi çarpmak
 
-$b > 0$ olsun ve $g(x) = f(bx)$ olsun. $g$ makinesi girdiyi $b$ ile çarpar, sonra $f$'yi çalıştırır. Yani $g$, ancak ve ancak $f$ $bx$'i kabul ederse $x$'i kabul eder.
+$b > 0$ olsun ve $g(x) = f(bx)$ olsun. $g$ makinesi girdiyi $b$ ile çarpar, sonra $f$'yi çalıştırır. Yani $g$, ancak ve ancak $f$ makinesi $bx$ sayısını kabul ederse $x$'i kabul eder.
 
 ::: theorem thm:tr-horizontal-stretch (Yatay uzatma)
 $f$ bir fonksiyon olsun, $b > 0$ olsun ve $bx$'in $f$'nin tanım kümesinde olduğu her $x$ için $g(x) = f(bx)$ olsun. O zaman $(p, q)$ noktası, ancak ve ancak $\left(\frac{p}{b}, q\right)$ noktası $g$'nin grafiği üzerindeyse $f$'nin grafiği üzerindedir.
@@ -58,7 +58,7 @@ $f$'nin grafiği (düz çizgi), $y = f(2x)$ grafiği (kesikli çizgi, yarı geni
 
 Bazı fonksiyonlarda yatay uzatma ile düşey uzatma aynı grafiği verir. $f(x) = x^2$ için $f(2x) = (2x)^2 = 4x^2 = 4f(x)$ olur. Yani $y = 4x^2$ grafiği, $y = x^2$ parabolünün genişliğinin yarısına sıkıştırılmış hâlidir ve aynı parabolün yüksekliğinin dört katına çekilmiş hâlidir. Aynı biçimde $x \ge 0$ için
 $$ \sqrt{4x} = \sqrt4 \cdot \sqrt x = 2\sqrt x. $$
-@fig:tr-squares iki durumu da gösteriyor. Bu olgu, $a > 0$ olan bütün $y = ax^2$ parabollerinin neden aynı şekle sahip olduğunu açıklar. Her biri, başka bir ölçekte görülen $y = x^2$ parabolüdür.
+@fig:tr-squares iki durumu da gösteriyor. $a > 0$ olan bütün $y = ax^2$ parabolleri benzerdir: $y = x^2$ parabolünün her $(p, p^2)$ noktasının iki koordinatını da $\frac1a$ ile çarparsak $y = ax^2$ üzerindeki $\left(\frac pa, \frac{p^2}{a}\right)$ noktasını buluruz. Her biri, başka bir ölçekte görülen $y = x^2$ parabolüdür.
 
 ::: figure fig:tr-squares {fig=s17-tr-squares width=1}
 (a) $y = x^2$ (düz çizgi) ve $y = (2x)^2 = 4x^2$ (kesikli çizgi). Genişliğin yarısına sıkıştırma ile yüksekliğin dört katına uzatma aynı eğriyi verir. (b) $y = \sqrt x$ (düz çizgi) ve $y = \sqrt{4x} = 2\sqrt x$ (kesikli çizgi).
@@ -79,7 +79,7 @@ Bir ses kaydı, başlangıçtan $t$ saniye sonra mikrofondaki hava basıncını 
 :::
 
 ::: pitfall pit:tr-factor-direction (Yatay uzatmanın çarpanı)
-$f(3x)$ grafiği, $f$'nin grafiğinden üç kat daha dardır, üç kat daha geniş değil. $f$'nin $x = 6$ noktası $x = 2$ noktasına gider, çünkü $3 \cdot 2 = 6$. Ötelemelerde olduğu gibi bir noktayla deneyin: yeni fonksiyon, $f$'nin $p$ noktasında yaptığını nerede yapıyor? $3x = p$ denklemini çözün.
+$f(3x)$ grafiğinin genişliği, $f$'nin grafiğinin genişliğinin üçte biridir, üç katı değil. $f$'nin $x = 6$ noktası $x = 2$ noktasına gider, çünkü $3 \cdot 2 = 6$. Ötelemelerde olduğu gibi bir noktayla deneyin: yeni fonksiyon, $f$'nin $p$ noktasında yaptığını nerede yapıyor? $3x = p$ denklemini çözün.
 :::
 
 ::: check chk:tr-stretch

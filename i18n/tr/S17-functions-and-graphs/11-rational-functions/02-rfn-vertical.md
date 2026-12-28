@@ -6,31 +6,31 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir rasyonel fonksiyonun, paydasının bir kökünde değeri yoktur. Böyle bir sayının yakınında iki şey olabilir. Değerler her sınırın ötesine büyüyebilir; $\frac1x$ fonksiyonunun 0 yakınında olduğu gibi. Ya da değerler bir sayıya yaklaşabilir; $\frac{x^2 - 1}{x - 1} = x + 1$ fonksiyonunun 1 yakınında olduğu gibi. Bu kısımda iki durumu formülden ayırt edeceğiz.
+Bir rasyonel fonksiyon, paydasının köklerinde tanımsızdır. Böyle bir sayının yakınında iki şey olabilir. Değerler her sınırın ötesine büyüyebilir; $\frac1x$ fonksiyonunun 0 yakınında olduğu gibi. Ya da değerler bir sayıya yaklaşabilir; $\frac{x^2 - 1}{x - 1} = x + 1$ fonksiyonunun 1 yakınında olduğu gibi. Bu kısımda iki durumu formülden ayırt edeceğiz.
 
 ## Düşey asimptotlar
 
 ::: definition def:rfn-vertical (Düşey asimptot)
 $f$, bir $r > 0$ sayısı için $0 < |x - a| < r$ koşulunu sağlayan her $x$ değerinde tanımlı bir fonksiyon olsun. Her $M > 0$ sayısı için şu koşulu sağlayan bir $\delta > 0$ sayısı varsa $x = a$ doğrusu $f$ fonksiyonunun grafiğinin bir düşey asimptotudur:
-$$ |f(x)| > M \quad \text{her } x \text{ için, burada } 0 < |x - a| < \delta. $$
+$$ |f(x)| > M \quad \text{şu koşulu sağlayan her } x \text{ için: } 0 < |x - a| < \delta. $$
 :::
 
-Sözle: $x$'i $a$'ya yeterince yaklaştırarak, ama $a$'ya eşit almayarak, $|f(x)|$ değerini istediğimiz kadar büyük yapabiliriz. Grafik o zaman $x = a$ doğrusu boyunca yukarı ya da aşağı çıkar. $x = a$ doğrusuna **düşey asimptot** denir. @prop:rfn-reciprocal[part 4] ile, $y$ ekseni olan $x = 0$ doğrusu $\frac1x$ fonksiyonunun bir düşey asimptotudur: verilen bir $M$ için $\delta = \frac1M$ sayısı işe yarar.
+Sözle: $x$'i $a$'ya yeterince yaklaştırarak, ama $a$'ya eşit almayarak, $|f(x)|$ değerini istediğimiz kadar büyük yapabiliriz. Bu durumda grafik $x = a$ doğrusu boyunca yukarı ya da aşağı gider. $x = a$ doğrusuna **düşey asimptot** denir. Burada rasyonel fonksiyonlar için iki yanlı tanım yeterlidir. Genel olarak grafiğin doğruya tek bir yandan böyle yaklaşması da yeterlidir. @prop:rfn-reciprocal[part 4] ile, $y$ ekseni olan $x = 0$ doğrusu $\frac1x$ fonksiyonunun bir düşey asimptotudur: verilen bir $M$ için $\delta = \frac1M$ sayısı işe yarar.
 
 ::: lemma lem:rfn-near-value (Bir polinom değerinin yakınında kalır)
 $g$, $g(a) \ne 0$ olan bir polinom olsun. O zaman şunu sağlayan bir $\delta > 0$ sayısı vardır:
-$$ \tfrac12 |g(a)| < |g(x)| < 2\,|g(a)| \quad \text{her } x \text{ için, burada } |x - a| < \delta. $$
+$$ \tfrac12 |g(a)| < |g(x)| < 2\,|g(a)| \quad \text{şu koşulu sağlayan her } x \text{ için: } |x - a| < \delta. $$
 :::
 
 ::: proof
-$g(a) > 0$ olsun. $g(x) - \frac12 g(a)$ polinomunun $a$'daki değeri $\frac12 g(a) > 0$'dır. @lem:pgr-near ile, bir $\delta_1 > 0$ için $|x - a| < \delta_1$ iken bu polinom pozitif kalır. Yani orada $g(x) > \frac12 g(a) > 0$ olur. Aynı biçimde $2g(a) - g(x)$ polinomunun $a$'daki değeri $g(a) > 0$'dır, bu yüzden $|x - a| < \delta_2$ iken pozitiftir. $\delta$, $\delta_1$ ile $\delta_2$'nin küçüğü olsun. $|x - a| < \delta$ için $\frac12 g(a) < g(x) < 2g(a)$ buluruz ve bu sayıların hepsi pozitiftir. $g(a) < 0$ ise aynı işlemi $-g$ için uygulayın.
+$g(a) > 0$ olsun. $g(x) - \frac12 g(a)$ polinomunun $a$'daki değeri $\frac12 g(a) > 0$'dır. @lem:pgr-near ile, bir $\delta_1 > 0$ için $|x - a| < \delta_1$ iken bu polinom pozitif kalır. Yani orada $g(x) > \frac12 g(a) > 0$ olur. Aynı biçimde $2g(a) - g(x)$ polinomunun $a$'daki değeri $g(a) > 0$'dır, bu yüzden $|x - a| < \delta_2$ iken pozitiftir. $\delta_1$ ile $\delta_2$'nin küçüğüne $\delta$ diyelim. $|x - a| < \delta$ için $\frac12 g(a) < g(x) < 2g(a)$ buluruz ve bu sayıların hepsi pozitiftir. $g(a) < 0$ ise aynı işlemi $-g$ için uygulayın.
 :::
 
 ::: theorem thm:rfn-vertical (Paydanın kökleri)
 $f(x) = \frac{p(x)}{q(x)}$ olsun; burada $p$ ve $q$ polinomdur. $a$, $q$ polinomunun katlılığı $k$ olan bir kökü olsun; yani $q(x) = (x - a)^k s(x)$ ve $s(a) \ne 0$ olsun. $p(a) \ne 0$ olduğunu varsayalım. O zaman:
 
 1. $x = a$ doğrusu $f$ fonksiyonunun grafiğinin bir düşey asimptotudur;
-2. $a$'nın yakınında $f(x)$'in işareti, $\frac{p(a)}{s(a)}$'nın işareti ile $(x - a)^k$'nın işaretinin çarpımıdır. Yani $k$ tekse $f$, $a$'nın iki yanında zıt işaretlidir; $k$ çiftse $f$, iki yanında da aynı işaretlidir.
+2. $a$'nın yakınında $f(x)$'in işareti, $\frac{p(a)}{s(a)}$'nın işareti ile $(x - a)^k$'nin işaretinin çarpımıdır. Yani $k$ tekse $f$, $a$'nın iki yanında zıt işaretlidir; $k$ çiftse $f$, iki yanında da aynı işaretlidir.
 :::
 
 ::: proof
@@ -39,16 +39,16 @@ $q$ polinomunun sonlu sayıda kökü vardır, bu yüzden $0 < |x - a| < r$ için
 @lem:rfn-near-value lemmasını $p$ ve $s$ için uygulayın ve verdiği iki $\delta$ sayısının küçüğüne $\delta_0$ deyin. $|x - a| < \delta_0$ için $|p(x)| > \frac12 |p(a)|$ ve $|s(x)| < 2|s(a)|$ olur; ayrıca $p(x)$ ve $s(x)$, sırasıyla $p(a)$ ve $s(a)$ ile aynı işaretlidir. $K = \frac{|p(a)|}{4|s(a)|}$ koyun. $0 < |x - a| < \delta_0$ için,
 $$ |f(x)| = \frac{|p(x)|}{|x - a|^k \, |s(x)|} > \frac{\frac12 |p(a)|}{|x - a|^k \cdot 2|s(a)|} = \frac{K}{|x - a|^k}. $$
 
-1. $M > 0$ olsun ve $\delta$, $\delta_0$, 1 ve $\frac{K}{M}$ sayılarının en küçüğü olsun. $0 < |x - a| < \delta$ ise $|x - a| < 1$ olur, bu yüzden $|x - a|^k \le |x - a|$ ve
+1. $M > 0$ olsun. $\delta_0$, 1 ve $\frac{K}{M}$ sayılarının en küçüğüne $\delta$ diyelim. $0 < |x - a| < \delta$ ise $|x - a| < 1$ olur, bu yüzden $|x - a|^k \le |x - a|$ ve
 $$ |f(x)| > \frac{K}{|x - a|^k} \ge \frac{K}{|x - a|} > \frac{K}{K/M} = M. $$
 
-2. $0 < |x - a| < \delta_0$ için $f(x) = \frac{p(x)}{s(x)} \cdot \frac{1}{(x - a)^k}$ olur. Birinci çarpan $\frac{p(a)}{s(a)}$'nın işaretini, ikinci çarpan $(x - a)^k$'nın işaretini taşır. Bu kuvvet $x > a$ için pozitiftir. $x < a$ için $k$ tekse negatif, $k$ çiftse pozitiftir.
+2. $0 < |x - a| < \delta_0$ için $f(x) = \frac{p(x)}{s(x)} \cdot \frac{1}{(x - a)^k}$ olur. Birinci çarpan $\frac{p(a)}{s(a)}$'nın işaretini, ikinci çarpan $(x - a)^k$'nin işaretini taşır. Bu kuvvet $x > a$ için pozitiftir. $x < a$ için $k$ tekse negatif, $k$ çiftse pozitiftir.
 :::
 
 İkinci madde bize her yandaki yönü söyler. $f$'nin pozitif olduğu yanda grafik asimptot boyunca yukarı çıkar; $f$'nin negatif olduğu yanda aşağı iner. @fig:rfn-vertical üç durumu gösteriyor.
 
 ::: figure fig:rfn-vertical {fig=s17-rfn-vertical width=1}
-$x = 1$ düşey asimptotu, noktalı çizgiyle. (a) $y = \frac{x + 1}{x - 1}$: paydanın basit kökü var, bu yüzden grafik solda aşağı, sağda yukarı gider. (b) $y = \frac{x + 1}{(x - 1)^2}$: çift katlı kök var ve grafik iki yanda da yukarı gider. (c) $y = -\frac{x + 1}{(x - 1)^2}$: çift katlı kök var ve grafik iki yanda da aşağı gider.
+$x = 1$ düşey asimptotu, noktalı çizgiyle. (a) $y = \frac{x + 1}{x - 1}$: paydanın basit kökü var, bu yüzden grafik solda aşağı, sağda yukarı gider. (b) $y = \frac{x + 1}{(x - 1)^2}$: iki katlı kök var ve grafik iki yanda da yukarı gider. (c) $y = -\frac{x + 1}{(x - 1)^2}$: iki katlı kök var ve grafik iki yanda da aşağı gider.
 :::
 
 ::: example ex:rfn-vertical-find (İki asimptot ve yanları)
@@ -76,7 +76,7 @@ $$ \frac{p(x)}{q(x)} = \frac{(x - a)u(x)}{(x - a)v(x)} = \frac{u(x)}{v(x)}. $$
 $v$'nin her kökü $q$'nun da köküdür. $v$'nin derecesi $q$'nun derecesinden bir eksiktir. Adımı $u$ ve $v$ ile tekrarlayın. Her adım paydanın derecesini düşürür, bu yüzden sonlu sayıda adımdan sonra ortak kök kalmaz.
 :::
 
-$\frac{p_1}{q_1}$ kesrinin en sade biçimde olduğunu söyleriz. $f$'nin tanım kümesi $\frac{p_1}{q_1}$'in tanım kümesinden küçük olabilir: $q$'nun bir $a$ kökü paydadan kaybolmuş olabilir. O zaman $\frac{p_1}{q_1}$'in $a$'da bir değeri vardır ama $f$'nin yoktur.
+Bu kitapta, payı ile paydasının ortak gerçek kökü olmayan böyle bir $\frac{p_1}{q_1}$ kesrinin en sade biçimde olduğunu söyleriz. ($\frac{x^2 + 1}{x(x^2 + 1)}$ gibi bir kesirde $x^2 + 1$ de sadeleşebilir, ama bu, boşlukları ve asimptotları değiştirmez.) $f$'nin tanım kümesi $\frac{p_1}{q_1}$'in tanım kümesinden küçük olabilir: $q$'nun bir $a$ kökü paydadan kaybolmuş olabilir. O zaman $\frac{p_1}{q_1}$, $a$'da tanımlıdır ama $f$ tanımlı değildir.
 
 ::: definition def:rfn-hole (Boşluk)
 $f$ bir rasyonel fonksiyon olsun ve $\frac{p_1}{q_1}$, $f$'nin tanım kümesindeki her $x$ için $f(x) = \frac{p_1(x)}{q_1(x)}$ olacak biçimde en sade biçimde olsun. $a$, $f$'nin tanım kümesinde olmayan ve $q_1(a) \ne 0$ olan bir sayı olsun. O zaman $f$'nin grafiğinin $\left(a, \frac{p_1(a)}{q_1(a)}\right)$ noktasında bir boşluğu vardır.
@@ -99,7 +99,7 @@ $-1$'de yeni payda $-3 \ne 0$ olduğundan grafiğin $\left(-1, \frac{-2}{-3}\rig
 :::
 
 ::: figure fig:rfn-hole {fig=s17-rfn-hole width=0.6}
-$y = \frac{x^2 - 1}{x^2 - x - 2}$ fonksiyonunun grafiği. Bu, $x = 2$ düşey asimptotu (noktalı) olan $y = 1 + \frac{1}{x - 2}$ hiperbolüdür ve $\left(-1, \frac23\right)$ noktasında, açık daire ile çizilmiş bir boşluğu vardır.
+$y = \frac{x^2 - 1}{x^2 - x - 2}$ fonksiyonunun grafiği. Bu, $x = 2$ düşey asimptotu (noktalı) olan $y = 1 + \frac{1}{x - 2}$ hiperbolüdür ve $\left(-1, \frac23\right)$ noktasında, içi boş bir nokta ile gösterilen bir boşluğu vardır.
 :::
 
 ::: pitfall pit:rfn-every-root (Her kök bir asimptot vermez)

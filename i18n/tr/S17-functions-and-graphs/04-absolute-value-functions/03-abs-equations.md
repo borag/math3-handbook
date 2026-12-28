@@ -23,7 +23,7 @@ Ayrıca $|u| = 0$ eşitliği ancak ve ancak $u = 0$ ise sağlanır ve $c < 0$ ol
 :::
 
 ::: proof
-@prop:abs-cases sonucunu kullanırız. $u \ge 0$ ise $|u| = u$ olur. Önermeler $u = c$, $u < c$ ve $u > c$ olur ve bunlar, $-c < 0 \le u$ olduğundan, $u \ge 0$ için sağ taraflarla uyuşur. $u < 0$ ise $|u| = -u$ olur. Önermeler $-u = c$, $-u < c$ ve $-u > c$ olur, yani @prop:ine-moves gereğince $u = -c$, $u > -c$ ve $u < -c$ olur. Bunlar, $u < 0 < c$ olduğundan, $u < 0$ için sağ taraflarla uyuşur. Son iki iddia $|u| \ge 0$ olmasından ve @prop:opp-abs-rules sonucundan çıkar.
+@prop:abs-cases sonucunu kullanırız. $u \ge 0$ ise $|u| = u$ olur. Sol taraftaki ifadeler $u = c$, $u < c$ ve $u > c$ olur. $-c < 0 \le u$ olduğundan bunlar, $u \ge 0$ için sağ taraftaki koşullara denktir. $u < 0$ ise $|u| = -u$ olur. Önermeler $-u = c$, $-u < c$ ve $-u > c$ olur, yani @prop:ine-moves gereğince $u = -c$, $u > -c$ ve $u < -c$ olur. Bunlar, $u < 0 < c$ olduğundan, $u < 0$ için sağ taraflarla uyuşur. Son iki iddia $|u| \ge 0$ olmasından ve @prop:opp-abs-rules sonucundan çıkar.
 :::
 
 Resim, 0'a uzaklıktır. $|u| < 2$ olan sayılar, 0'a uzaklığı 2 birimden az olan sayılardır, yani $(-2, 2)$ aralığı. $|u| > 2$ olan sayılar $[-2, 2]$ kapalı aralığının dışında kalır. $<$ ve $>$ yerine $\le$ ve $\ge$ yazılırsa uç noktalar da kümeye katılır.
@@ -73,12 +73,12 @@ Demek ki tek çözüm $x = 1$'dir. Kontrol: $|1 - 2| = 1$ ve $2 \cdot 1 - 1 = 1$
 :::
 
 ::: figure fig:abs-meet {fig=s17-abs-meet width=0.65}
-$y = |x - 2|$ grafiğinin V'si (düz çizgi), $y = 2x - 1$ doğrusu (kesik çizgi) ve ortak noktaları $(1, 1)$. Noktalı $y = x - 2$ doğrusu kesik çizgili doğruyla $(-1, -3)$ noktasında kesişir. Bu nokta V üzerinde değildir.
+$y = |x - 2|$ grafiğinin V'si (düz çizgi), $y = 2x - 1$ doğrusu (kesikli çizgi) ve ortak noktaları $(1, 1)$. Noktalı $y = x - 2$ doğrusu kesikli doğruyla $(-1, -3)$ noktasında kesişir. Bu nokta V üzerinde değildir.
 :::
 
 ## Mutlak değerlerin toplamları
 
-İki mutlak değer olduğunda sayı doğrusu, mutlak değerlerin içindeki iki ifadenin köklerinde üç parçaya ayrılır. Bu köklere kırılma noktaları diyoruz.
+İki mutlak değer olduğunda sayı doğrusu, mutlak değerlerin içindeki iki ifadenin köklerinde üç parçaya ayrılır. Bu köklere kırılma noktaları diyoruz. Ders kitaplarında bunlara kritik nokta da denir.
 
 ::: example ex:abs-sum-eq (İki uzaklığın toplamı)
 $|x - 1| + |x + 2| = 5$ denklemini çözün.

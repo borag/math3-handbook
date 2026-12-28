@@ -24,7 +24,7 @@ reviewed_by: ""
 
 ::: answer chk:eo-algebra
 1. $x^7 - 3x$ tektir ve $x^4 + x^2 - 1$ çifttir (@prop:eo-polynomial). $x^5 + 1$ ne tektir ne çifttir: $f(0) = 1$ ve $f(1) = 2 \ne f(-1) = 0$. $\frac{x^2}{x^4 + 1}$, çiftin çifte bölümüdür, yani çifttir. $\frac{x^3}{x^2 - 1}$, tekin çifte bölümüdür, yani $x \ne \pm1$ tanım kümesinde tektir.
-2. $f^2$, tek çarpı tektir, yani çifttir. $g^2$ çifttir ve $f g^2$, tek çarpı çifttir, yani tektir.
+2. $f^2$ iki tek fonksiyonun çarpımıdır, bu yüzden çifttir. $g^2$ çifttir ve $f g^2$, tek ile çiftin çarpımıdır, yani tektir.
 3. Bütün üsler çifttir, bu yüzden fonksiyon @prop:eo-polynomial uyarınca çifttir ve grafiği @thm:eo-even-graph uyarınca $y$ eksenine göre simetriktir.
 4. $f(-x) = -x^3 + ax^2 - x$ ve $-f(x) = -x^3 - ax^2 - x$. Bunlar, ancak ve ancak her $x$ için $2ax^2 = 0$ ise her $x$ için eşittir. $x = 1$ ile bu $a = 0$ verir ve $a = 0$ koşulu sağlar. Demek ki $a = 0$.
 :::
@@ -46,7 +46,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:eo-classify
-(a) Çift: bütün üsler çifttir. (b) Tek: bütün üsler tektir. (c) Ne tek ne çift: $f(1) = 2$ ve $f(-1) = 0$, yani $f(-1) \ne f(1)$ ve $f(-1) \ne -f(1)$. (d) Çift. (e) $x \ne 0$ tanım kümesinde tek. (f) Ne tek ne çift: $f(0) = 1 \ne 0$, bu yüzden tek değildir ve $f(1) = 2 \ne f(-1) = 0$, bu yüzden çift değildir.
+(a) Çift: bütün üsler çifttir. (b) Tek: bütün üsler tektir. (c) Ne tek ne çift: $f(1) = 2$ ve $f(-1) = 0$, yani $f(-1) \ne f(1)$ ve $f(-1) \ne -f(1)$. (d) Çift: sabit fonksiyon için $f(-x) = 7 = f(x)$. (e) $x \ne 0$ tanım kümesinde tek. (f) Ne tek ne çift: $f(0) = 1 \ne 0$, bu yüzden tek değildir ve $f(1) = 2 \ne f(-1) = 0$, bu yüzden çift değildir.
 :::
 
 ::: solution exr:eo-values
@@ -118,7 +118,7 @@ $f(1) = 1 - 1 - 1 + 2 = 1$ ve $f(-1) = -1 - 1 + 1 + 2 = 1$. Ama $f(2) = 4$ ve $f
 :::
 
 ::: solution exr:eo-signs
-(a) tek (b) tek (c) çift (d) çift (e) tek, çünkü $f^3 = f^2 \cdot f$ çift çarpı tektir (f) çift (g) tek
+(a) tek (b) tek (c) çift (d) çift (e) tek, çünkü $f^3 = f^2 \cdot f$ çift ile tekin çarpımıdır (f) çift (g) tek
 :::
 
 ::: solution exr:eo-extremes

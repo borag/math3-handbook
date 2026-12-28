@@ -13,7 +13,7 @@ $$ f(-1) = -1 + 7 - 6 = 0, \qquad f(-2) = -8 + 14 - 6 = 0, \qquad f(3) = 27 - 21
 Demek ki $-1$, $-2$ ve 3 köktür. Derece 3 olduğu için @thm:rft-at-most-n gereğince başka kök yoktur ve $f(x) = (x + 1)(x + 2)(x - 3)$ olur. @fig:rrt-integer grafiği gösteriyor. Bu kısımda bu düşünceyi, katsayıları tam sayı olan her polinom için işler hâle getiriyoruz.
 
 ::: figure fig:rrt-integer {fig=s17-rrt-integer width=0.8}
-$f(x) = x^3 - 7x - 6$ fonksiyonunun grafiği. $x$ ekseni üzerinde 6'nın $-3$ ile 3 arasındaki bölenleri işaretlenmiştir. Grafik ekseni $-2$, $-1$ ve 3'te keser. 2 böleninde değer $f(2) = -12$'dir, bu yüzden 2 kök değildir.
+$f(x) = x^3 - 7x - 6$ fonksiyonunun grafiği. $x$ ekseni üzerinde 6'nın $-3$'ten 3'e kadar olan bölenleri ($-3$ ve 3 dâhil) işaretlenmiştir. Grafik ekseni $-2$, $-1$ ve 3'te keser. 2 böleninde değer $f(2) = -12$'dir, bu yüzden 2 kök değildir.
 :::
 
 ## Tam sayı katsayılı polinomlar
@@ -74,7 +74,7 @@ $y = x^2 - 2$ parabolü. $\pm 1$ ve $\pm 2$ olan dört adayda değerler $-1$ ve 
 
 ## Katsayılar tam sayı olmalıdır
 
-::: example ex:rrt-not-integer-coeffs (Karşı örnek: katsayılarda kesirler)
+::: example ex:rrt-not-integer-coeffs (Teorem ne zaman kullanılamaz: kesirli katsayılar)
 $f(x) = x^2 - \frac{5}{2}x + 1$ olsun. O zaman $f(2) = 4 - 5 + 1 = 0$ olur, yani 2 bir köktür. Ama 2, sabit terim 1'i bölmez. Bu teoremle çelişmez, çünkü $-\frac{5}{2}$ katsayısı bir tam sayı değildir.
 
 Teoremi kullanmak için önce 2 ile çarpın. $2x^2 - 5x + 2$ polinomunun kökleri aynıdır ve katsayıları tam sayıdır. Sabit terimi 2'dir ve 2, 2'yi böler. Gerçekten de $2x^2 - 5x + 2 = (x - 2)(2x - 1)$ olur. İkinci kök $\frac{1}{2}$ bir tam sayı değildir, bu yüzden teorem onun hakkında bir şey söylemez.

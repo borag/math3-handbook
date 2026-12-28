@@ -12,7 +12,7 @@ Kökler ile çarpanlar arasındaki bağ, adından daha eskidir. Thomas Harriot, 
 
 Kök sayısının sınırının da kendine ait bir tarihi vardır. Albert Girard 1629'da, 34 yapraklık kısa bir kitap olan Invention Nouvelle en l'Algèbre'i yayımladı. $n$. dereceden bir polinom denkleminin her zaman $n$ çözümü olduğunu ilk iddia eden kişi odur [@oconnor1996a]. Örneği, @exr:rft-girard alıştırmasındaki $x^4 = 4x^3 + 7x^2 - 34x + 24$ denklemiydi. Bu denklemin “ne fazla ne eksik” dört kökü vardı. Girard, o alıştırmadaki gibi, katsayıların köklerin toplamından ve köklerin çarpımlarının toplamlarından geldiğini gördü [@oconnor2010]. Kısım 3 yalnızca “en çok $n$” sınırını ispatlar. Girard'ın iddiası için gerçek sayı olmayan çözümleri de saymamız gerekir. Descartes 1637'de, $n$. dereceden her denklem için $n$ kök “hayal edebileceğimizi” ve bu köklerin hiçbir gerçek niceliğe karşılık gelmediğini yazdı [@oconnor1996a].
 
-“Kalan teoremi” adı yenidir. Bilinen ilk kullanımı, George Chrystal'ın 1886 tarihli Algebra kitabındadır [@miller2026r]. “İnterpolasyon” sözcüğünü matematiğe John Wallis kazandırmıştır ve sözcük, onun 1685 tarihli cebir kitabının İngilizce çevirisinde geçer [@miller2026i].
+Teoremin bugünkü adı ise yenidir: bilinen ilk örneği George Chrystal'ın 1886 tarihli Algebra kitabındadır [@miller2026r]. “İnterpolasyon” sözcüğünü matematiğe John Wallis kazandırmıştır ve sözcük, onun 1685 tarihli cebir kitabının İngilizce çevirisinde geçer [@miller2026i].
 
 ## Buradan nereye
 

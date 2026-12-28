@@ -18,7 +18,7 @@ Bir $\alpha$ gerçek sayısı, sıfır polinomu olmayan ve tam sayı katsayılı
 
 $\alpha$ harfi Yunan alfabesindeki alfa harfidir. Her $\frac{p}{q}$ rasyonel sayısı cebirseldir, çünkü $qx - p$ polinomunun köküdür. $\sqrt{2}$ ve $\sqrt[3]{5}$ sayıları da $x^2 - 2$ ve $x^3 - 5$ polinomlarının kökleri olarak cebirseldir. Sonraki örneklerde $\sqrt{2} + \sqrt{3}$ ve $1 + \sqrt{2}$ sayılarının da cebirsel olduğunu göreceğiz. Cebirsel olmayan gerçek sayılar vardır. Örneğin $\pi$ sayısının cebirsel olmadığı bir teoremdir, ama ispatı bu kitabın çok ötesindedir.
 
-Böylece cebirsel bir sayı için bir testimiz olur: tam sayı katsayılı bir polinomun kökü o sayıysa ve bu polinomun hiçbir aday kökü kök değilse, sayı irrasyoneldir.
+Böylece cebirsel bir sayı için bir yöntemimiz olur: tam sayı katsayılı bir polinomun kökü o sayıysa ve bu polinomun hiçbir aday kökü kök değilse, sayı irrasyoneldir.
 
 ## Doğal sayıların kökleri
 

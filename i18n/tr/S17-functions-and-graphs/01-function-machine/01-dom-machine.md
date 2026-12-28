@@ -10,10 +10,10 @@ Bir makine bir sayı alır, onu iki katına çıkarır ve 3 ekler. 5'i koyarsan�
 
 ## Girdiler ve çıktılar
 
-Bu türden bir kural birçok yerde karşımıza çıkar. Bir dükkân kalemleri tanesi 2'den satar, bu yüzden her kalem sayısının bir fiyatı vardır. Bir pencerenin yanındaki termometre her saatte bir sıcaklık verir. Bir sınıf listesi her öğrenci için bir doğum ayı verir. Her durumda bir girdi kümesi vardır ve her girdinin tek bir çıktısı vardır. Bu türden kurallar **fonksiyon**lardır.
+Bu türden bir kural birçok yerde karşımıza çıkar. Bir dükkân kalemleri tanesi 20 liradan satar, bu yüzden her kalem sayısının bir fiyatı vardır. Bir pencerenin yanındaki termometre her saatte bir sıcaklık verir. Bir sınıf listesi her öğrenci için bir doğum ayı verir. Her durumda bir girdi kümesi vardır ve her girdinin tek bir çıktısı vardır. Bu türden kurallar **fonksiyon**lardır.
 
 ::: definition def:dom-function (Fonksiyon)
-$A$ ve $B$ iki küme olsun. $A$'dan $B$'ye bir $f$ fonksiyonu, $A$'nın her $x$ elemanına $B$'nin tek bir elemanını veren bir kuraldır. Bu eleman $f$'nin $x$'teki çıktısıdır ve onu $f(x)$ diye yazarız. “$f$, $A$'dan $B$'ye bir fonksiyondur” cümlesini $f \colon A \to B$ diye yazarız.
+$A$ ve $B$ iki küme olsun. $A$'dan $B$'ye bir $f$ fonksiyonu, $A$'nın her $x$ elemanını $B$'nin bir ve yalnız bir elemanıyla eşleyen bir kuraldır. Bu eleman $f$'nin $x$'teki çıktısıdır ve onu $f(x)$ diye yazarız. “$f$, $A$'dan $B$'ye bir fonksiyondur” cümlesini $f \colon A \to B$ diye yazarız.
 :::
 
 $A$ kümesi $f$'nin **tanım kümesi**dir: izin verilen girdilerin kümesi. $B$ kümesi $f$'nin **değer kümesi**dir: çıktıların içinde bulunması gereken küme. Çıktıların $B$'yi doldurması gerekmez. Gerçekten ortaya çıkan çıktıların kümesinin ayrı bir adı vardır.
@@ -22,7 +22,7 @@ $A$ kümesi $f$'nin **tanım kümesi**dir: izin verilen girdilerin kümesi. $B$ 
 $f \colon A \to B$ bir fonksiyon olsun. $f$'nin **görüntü kümesi**, $A$'daki $x$ değerleri için bütün $f(x)$ çıktılarının kümesidir. Yani tanım kümesinde en az bir $x$ için $y = f(x)$ oluyorsa $y$ sayısı görüntü kümesindedir.
 :::
 
-Her çıktı değer kümesinin içindedir, bu yüzden görüntü kümesi değer kümesinin bir parçasıdır. Değer kümesinin tamamı da olabilir, daha küçük bir küme de.
+Her çıktı değer kümesinin içindedir, bu yüzden görüntü kümesi değer kümesinin bir alt kümesidir. Değer kümesinin tamamı da olabilir, daha küçük bir küme de.
 
 ::: example ex:dom-temperature
 Bir öğrenci bir günün beş saatinde bir termometreyi okuyor.
@@ -54,10 +54,10 @@ Her girdinin tek bir çıktısı vardır, bu yüzden $f$ bir fonksiyondur. İki 
 $A = \{1, 2, 3, 4\}$ kümesinden $B = \{0, 1, 2, 3\}$ kümesine ok diyagramları. (a) @ex:dom-arrows içindeki fonksiyon: $A$'nın her elemanından bir ok çıkar ve oklar 0'da ve 1'de buluşur. (b) 3 elemanından iki ok çıkar: bu bir fonksiyon değildir. (c) 4 elemanından hiç ok çıkmaz: bu, $A$'dan $B$'ye bir fonksiyon değildir.
 :::
 
-Bir ok diyagramında bu sınama kolayca görülür. Kural, ancak ve ancak $A$'nın her elemanından bir ve yalnızca bir ok çıkıyorsa $A$'dan $B$'ye bir fonksiyondur. $B$'nin bir elemanına istenen sayıda ok, hatta hiç ok ulaşmayabilir.
+Bir ok diyagramında bu sınama kolayca görülür. Kural, ancak ve ancak $A$'nın her elemanından bir ve yalnızca bir ok çıkıyorsa $A$'dan $B$'ye bir fonksiyondur. $B$'nin bir elemanına istenen sayıda ok ulaşabilir, hiç ok ulaşmaması da mümkündür.
 
 ::: example ex:dom-not-function
-(a) Her $x \ge 0$ sayısına “karesi $x$ olan bir sayı” verin. Bu bir fonksiyon değildir. 4 girdisi için böyle iki sayı vardır, $2$ ve $-2$, ve kural hangisinin alınacağını söylemez. Negatif olmayanı alırsak $x \mapsto \sqrt{x}$ fonksiyonunu elde ederiz ve $\sqrt{4} = 2$ olur.
+(a) Her $x \ge 0$ sayısını “karesi $x$ olan bir sayı” ile eşleyin. Bu bir fonksiyon değildir. 4 girdisi için böyle iki sayı vardır, $2$ ve $-2$, ve kural hangisinin alınacağını söylemez. Negatif olmayanı alırsak $x \mapsto \sqrt{x}$ fonksiyonunu elde ederiz ve $\sqrt{4} = 2$ olur.
 
 (b) Yılın her ayına “sınıftan o ayda doğmuş bir öğrenci” verin. Bu da bir fonksiyon değildir. Bir ayda böyle bir öğrenci olmayabilir, bir ayda da üç öğrenci olabilir.
 
@@ -66,8 +66,8 @@ Bir ok diyagramında bu sınama kolayca görülür. Kural, ancak ve ancak $A$'n�
 
 \(a) içindeki $x \mapsto \sqrt{x}$ oku, bir fonksiyonu kuralıyla adlandırmanın kısa bir yoludur: “$x$, $\sqrt{x}$'e gider”. Yani $f \colon \mathbb{R} \to \mathbb{R}$, $x \mapsto 2x + 3$ baştaki makinedir. Burada $\mathbb{R}$ bütün gerçek sayıların kümesidir.
 
-::: pitfall pit:dom-one-output (Bir çıktı, bir girdi değil)
-Bazı öğrenciler bir fonksiyonun farklı girdilere farklı çıktılar vermesi gerektiğini düşünür. Gerekmez. $x \mapsto x^2$ kuralı hem 3'e hem $-3$'e 9 çıktısını verir ve bir fonksiyondur. Koşul girdiler üzerindedir: her girdinin tek bir çıktısı vardır. Bölüm 6, farklı girdilere farklı çıktılar da veren fonksiyonları inceler.
+::: pitfall pit:dom-one-output (Koşul: her girdiye tek çıktı. Tersi gerekmez)
+Bazı öğrenciler bir fonksiyonun farklı girdilere farklı çıktılar vermesi gerektiğini düşünür. Gerekmez. $x \mapsto x^2$ kuralı hem 3'e hem $-3$'e 9 çıktısını verir ve bir fonksiyondur. Koşul girdiler üzerindedir: her girdinin tek bir çıktısı vardır. Bölüm 6, farklı girdilere her zaman farklı çıktılar veren fonksiyonları inceler.
 :::
 
 ## Görüntü kümesi değer kümesinden küçük olabilir
@@ -85,7 +85,7 @@ $m \ne 0$ ve $c$ birer sayı olsun ve $f \colon \mathbb{R} \to \mathbb{R}$, $f(x
 :::
 
 ::: proof
-Görüntü kümesi $\mathbb{R}$ değer kümesinin bir parçasıdır. Bu yüzden her $y$ gerçek sayısının görüntü kümesinde olduğunu göstermeliyiz. $y$ bir gerçek sayı olsun. $mx + c = y$ olan bir $x$ girdisi arıyoruz. $m \ne 0$ olduğundan $x = \frac{y - c}{m}$ sayısı vardır ve
+Görüntü kümesi $\mathbb{R}$ değer kümesinin bir alt kümesidir. Bu yüzden her $y$ gerçek sayısının görüntü kümesinde olduğunu göstermeliyiz. $y$ bir gerçek sayı olsun. $mx + c = y$ olan bir $x$ girdisi arıyoruz. $m \ne 0$ olduğundan $x = \frac{y - c}{m}$ sayısı vardır ve
 $$ f(x) = m \cdot \frac{y - c}{m} + c = (y - c) + c = y. $$
 Demek ki $y$, $f$'nin bir çıktısıdır ve $y$ görüntü kümesindedir.
 :::

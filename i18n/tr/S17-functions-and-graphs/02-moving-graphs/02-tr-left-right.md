@@ -10,7 +10,7 @@ Bir lamba öğlen saat 12.00'de yanmaya başlıyor ve sıcaklığı bir $T(t)$ f
 
 ## Makineden önce girdiyi değiştirmek
 
-$h$ bir sayı olsun ve $g(x) = f(x - h)$ olsun. $g$ makinesi önce girdiden $h$ çıkarır, sonra $f$'yi çalıştırır. Yani $g$, ancak ve ancak $f$ $x - h$'yi kabul ederse $x$'i kabul eder. $g$'nin tanım kümesi, $a$ sayısı $f$'nin tanım kümesinde olmak üzere $a + h$ sayılarının kümesidir.
+$h$ bir sayı olsun ve $g(x) = f(x - h)$ olsun. $g$ makinesi önce girdiden $h$ çıkarır, sonra $f$'yi çalıştırır. Yani $g$, ancak ve ancak $f$ makinesi $x - h$ sayısını kabul ederse $x$'i kabul eder. $g$'nin tanım kümesi, $a$ sayısı $f$'nin tanım kümesinde olmak üzere $a + h$ sayılarının kümesidir.
 
 ::: theorem thm:tr-horizontal (Yatay öteleme)
 $f$ bir fonksiyon, $h$ bir sayı ve $x - h$, $f$'nin tanım kümesinde olan her $x$ için $g(x) = f(x - h)$ olsun. O zaman $(a, b)$ noktası, ancak ve ancak $(a + h, b)$ noktası $g$'nin grafiği üzerindeyse $f$'nin grafiği üzerindedir. Yani $g$'nin grafiği, $f$'nin grafiğinin $h > 0$ ise sağa $h$ kadar, $h < 0$ ise sola $-h$ kadar ötelenmiş hâlidir.
@@ -26,10 +26,10 @@ Bu hareket bir **yatay öteleme**dir. Her nokta yatay bir doğru boyunca aynı $
 
 ## İşaret neden yanlış görünüyor
 
-İspat nedeni veriyor. $g$'nin grafiği, $f$'nin $a$ noktasında ulaştığı yüksekliğe $a + h$ noktasında ulaşmalıdır. $f$'nin girdisini $a$ yapmak için $g$'nin girdisi $h$ kadar büyük olmalıdır. Yani $g$, $h$ kadar gecikmiştir ve geciken grafik sağda durur. Tek bir noktaya bakmak iyi bir testtir. Şunu sorun: “$g$, $f$'nin 0'da yaptığını nerede yapıyor?” Cevap, $x - h = 0$ olan yerdedir, yani $x = h$ noktasında.
+İspat nedeni veriyor. $g$'nin grafiği, $f$'nin $a$ noktasında ulaştığı yüksekliğe $a + h$ noktasında ulaşmalıdır. $f$'nin girdisini $a$ yapmak için $g$'nin girdisi $h$ kadar büyük olmalıdır. Yani $g$, $h$ kadar gecikmiştir ve geciken grafik sağda durur. Tek bir noktaya bakmak iyi bir kontroldür. Şunu sorun: “$g$, $f$'nin 0'da yaptığını nerede yapıyor?” Cevap, $x - h = 0$ olan yerdedir, yani $x = h$ noktasında.
 
 ::: example ex:tr-shape-right
-@fig:tr-right, @fig:tr-shape içindeki $f$ fonksiyonu için $y = f(x - 2)$ grafiğini gösteriyor. $f$'nin en yüksek noktası $(-1, 3)$, $(1, 3)$ noktasına kayar, çünkü $1 - 2 = -1$. En alçak nokta $(1, 0)$, $(3, 0)$ noktasına kayar. $[-3, 3]$ tanım kümesi $[-1, 5]$ olur: $x$ girdisine, $-3 \le x - 2 \le 3$ olduğunda, yani $-1 \le x \le 5$ olduğunda izin verilir. Görüntü kümesi $[0, 3]$ olarak kalır.
+@fig:tr-right, @fig:tr-shape içindeki $f$ fonksiyonu için $y = f(x - 2)$ grafiğini gösteriyor. $f$'nin en yüksek noktası olan $(-1, 3)$ noktası, $(1, 3)$ noktasına kayar, çünkü $1 - 2 = -1$. En alçak nokta olan $(1, 0)$ noktası, $(3, 0)$ noktasına kayar. $[-3, 3]$ tanım kümesi $[-1, 5]$ olur: $x$ girdisine, $-3 \le x - 2 \le 3$ olduğunda, yani $-1 \le x \le 5$ olduğunda izin verilir. Görüntü kümesi $[0, 3]$ olarak kalır.
 :::
 
 ::: figure fig:tr-right {fig=s17-tr-right width=0.8}
@@ -57,15 +57,15 @@ $u(x) = f(x - h)$ alalım. O zaman $g(x) = u(x) + k$ olur. @thm:tr-horizontal ge
 :::
 
 ::: example ex:tr-delay
-Bir bisikletli saniyede 6 m sabit hızla gidiyor. Öğleden $t$ saniye sonra bir köprüye uzaklığı, metre cinsinden, $d(t) = 6t$ olur. Arkadaşı aynı hızla gidiyor ama 3 saniye sonra ve köprünün 10 m gerisinden başlıyor. Arkadaşın $t$ anındaki uzaklığı, $t \ge 3$ için $6(t - 3) - 10 = 6t - 28$ olur. Grafiği, $d$ grafiğinin 3 birim sağa ve 10 birim aşağı ötelenmiş hâlidir. İki doğru paralel olduğu için aradaki uzaklık her zaman $6t - (6t - 28) = 28$ metredir.
+Bir bisikletli saniyede 6 m sabit hızla gidiyor. Öğleden $t$ saniye sonra köprüye göre konumu, metre cinsinden, $d(t) = 6t$ olur; köprünün gerisindeki konumlar negatiftir. Arkadaşı aynı hızla gidiyor ama 3 saniye sonra ve köprünün 10 m gerisinden başlıyor. Arkadaşın $t$ anındaki konumu, $t \ge 3$ için $6(t - 3) - 10 = 6t - 28$ olur. Grafiği, $d$ grafiğinin 3 birim sağa ve 10 birim aşağı ötelenmiş hâlidir. Grafikler paralel olduğu için $t \ge 3$ iken aradaki uzaklık hep $6t - (6t - 28) = 28$ metredir.
 :::
 
 ::: pitfall pit:tr-inside-outside (İçeride ve dışarıda)
-$f(x - 3)$ ve $f(x) - 3$ fonksiyonları farklıdır. Birincisi grafiği 3 birim sağa, ikincisi 3 birim aşağı öteler. $f(x) = x^2$ ve $x = 0$ için $f(0 - 3) = 9$ ve $f(0) - 3 = -3$ bulunur. Parantezin içindeki bir değişiklik $x$ koordinatına etki eder. Dışındaki bir değişiklik $y$ koordinatına etki eder.
+$f(x - 3)$ ve $f(x) - 3$ fonksiyonları genellikle farklıdır. Birincisi grafiği 3 birim sağa, ikincisi 3 birim aşağı öteler. $f(x) = x^2$ ve $x = 0$ için $f(0 - 3) = 9$ ve $f(0) - 3 = -3$ bulunur. Parantezin içindeki bir değişiklik $x$ koordinatına etki eder. Dışındaki bir değişiklik $y$ koordinatına etki eder.
 :::
 
 ::: pitfall pit:tr-direction (Ötelemenin yönü)
-$f(x + 4)$ grafiği, $f$'nin grafiğinin sağında değil, 4 birim solunda durur. $x + 4 = x - (-4)$ yazın, yani $h = -4$. Test etmek için $f$'ye giden yeni girdinin 0 olduğu yeri bulun: $x + 4 = 0$ için $x = -4$.
+$f(x + 4)$ grafiği, $f$'nin grafiğinin sağında değil, 4 birim solunda durur. $x + 4 = x - (-4)$ yazın, yani $h = -4$. Kontrol etmek için $f$'ye giden yeni girdinin 0 olduğu yeri bulun: $x + 4 = 0$ için $x = -4$.
 :::
 
 ::: check chk:tr-left-right

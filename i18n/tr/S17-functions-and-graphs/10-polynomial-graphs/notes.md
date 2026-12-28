@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Polinom sözcüğü Viète'e dayanır ve İngilizcedeki bilinen ilk kullanımı 1674 yılındandır [@miller2026p]. Albert Girard, 1629 tarihli L'invention en algèbre adlı kitabında, $n$. dereceden bir denklemin her zaman $n$ çözümü olduğunu ilk iddia eden kişiydi. Ondan önce Viète, $n$ köklü $n$. dereceden denklemler vermişti [@oconnor1996a].
+Polinom sözcüğü Viète'e dayanır [@miller2026p]. Albert Girard, 1629 tarihli Invention Nouvelle en l'Algèbre adlı kitabında, $n$. dereceden bir denklemin her zaman $n$ çözümü olduğunu ilk iddia eden kişiydi. Ondan önce Viète, $n$ köklü $n$. dereceden denklemler vermişti [@oconnor1996a].
 
 Thomas Harriot, $t$ noktasında 0 olan bir polinomun $x - t$ çarpanına sahip olduğunu biliyordu. Bu bilgi, René Descartes onu 1637 tarihli La Géométrie adlı kitabında ifade edince iyice yayıldı. Descartes ayrıca $n$. dereceden bir denklem için $n$ kök düşünülebileceğini, ama bunlardan bazılarının hiçbir gerçek niceliğe karşılık gelmediğini söyledi [@oconnor1996a]. Carl Friedrich Gauss, 1799 tarihli doktora tezinde cebirin temel teoremi için bir ispat verdi. Köklerin var olduğunu göstermeden önce onlarla hesap yapan eski gerekçelere karşı çıktı [@oconnor1996a]. @exr:pgr-parity bu teoremi kullanır.
 

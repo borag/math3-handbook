@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birçok soru ilk bakışta eşitsizliğe benzemez. Kareköklü bir formülün hangi $x$ değerlerinde değeri vardır? Bir grafik hangi bölgede ötekinin üstündedir? Bir kutu en çok ne kadar büyük olabilir? Bu kısımda bu soruların her biri bir eşitsizliğe dönüşür ve bir işaret tablosu onu cevaplar.
+Birçok soru ilk bakışta eşitsizliğe benzemez. Kareköklü bir formülün hangi $x$ değerlerinde değeri vardır? Bir grafik hangi bölgede ötekinin yukarısındadır? Bir kutu en çok ne kadar büyük olabilir? Bu kısımda bu soruların her biri bir eşitsizliğe dönüşür ve bir işaret tablosu onu cevaplar.
 
 ## En geniş tanım kümeleri
 
@@ -23,14 +23,14 @@ $g$ için $\frac{x - 1}{x + 3} \ge 0$ ve $x \ne -3$ gerekir. @prop:sgn-rational 
 $h$ için karekök yüzünden $4 - x^2 \ge 0$, payda yüzünden $\sqrt{4 - x^2} \ne 0$ gerekir. İkisi birlikte $4 - x^2 > 0$ demektir, yani $(x - 2)(x + 2) < 0$. Böylece en geniş tanım kümesi $(-2, 2)$ olur.
 :::
 
-## Bir grafik ötekinin üstünde
+## Bir grafik ötekinin yukarısında
 
-$(x, f(x))$ noktası, ancak ve ancak $f(x) > g(x)$, yani $f(x) - g(x) > 0$ ise $(x, g(x))$ noktasının üstündedir. Bu yüzden $f$ grafiğinin $g$ grafiğinin üstünde olduğu küme, $f(x) - g(x) > 0$ eşitsizliğinin çözüm kümesidir. İki grafik, $f(x) - g(x) = 0$ olduğu yerde kesişir. Bu fikirle @fig:sgn-compare ve @fig:sgn-sqrt içinde tanışmıştık.
+$(x, f(x))$ noktası, ancak ve ancak $f(x) > g(x)$, yani $f(x) - g(x) > 0$ ise $(x, g(x))$ noktasının yukarısındadır. Bu yüzden $f$ grafiğinin $g$ grafiğinin yukarısında olduğu küme, $f(x) - g(x) > 0$ eşitsizliğinin çözüm kümesidir. İki grafik, $f(x) - g(x) = 0$ olduğu yerde kesişir. Bu fikirle @fig:sgn-compare ve @fig:sgn-sqrt içinde tanışmıştık.
 
-::: example ex:sgn-above (Bir kübik ve bir doğru)
-$y = x^3$ grafiği, $y = 4x$ doğrusunun nerede üstündedir?
+::: example ex:sgn-above (Üçüncü dereceden bir polinom ve bir doğru)
+$y = x^3$ grafiği, $y = 4x$ doğrusunun nerede yukarısındadır?
 
-$x^3 - 4x > 0$ eşitsizliğini çözeriz. $x^3 - 4x = x(x - 2)(x + 2)$ olduğundan, kökler $-2$, 0 ve 2'dir ve sağdan sola işaretler $+$, $-$, $+$, $-$ olur. Böylece kübik, doğrunun $(-2, 0) \cup (2, \infty)$ üzerinde üstünde, $(-\infty, -2) \cup (0, 2)$ üzerinde altındadır. Grafikler $x = -2$, 0 ve 2'de kesişir.
+$x^3 - 4x > 0$ eşitsizliğini çözeriz. $x^3 - 4x = x(x - 2)(x + 2)$ olduğundan, kökler $-2$, 0 ve 2'dir ve sağdan sola işaretler $+$, $-$, $+$, $-$ olur. Böylece $y = x^3$ grafiği $(-2, 0) \cup (2, \infty)$ kümesinde doğrunun yukarısında, $(-\infty, -2) \cup (0, 2)$ kümesinde aşağısındadır. Grafikler $x = -2$, 0 ve 2'de kesişir.
 :::
 
 ## Çitler ve kutular
@@ -38,7 +38,7 @@ $x^3 - 4x > 0$ eşitsizliğini çözeriz. $x^3 - 4x = x(x - 2)(x + 2)$ olduğund
 ::: example ex:sgn-fence (Bir çit)
 Bir çiftçinin dikdörtgen biçimli bir ağıl için 40 m çiti var. Bir kenarın hangi uzunlukları için alan en az 96 m² olur?
 
-Bir kenara $x$ metre deyin. İki kenarın toplamı çitin yarısı, yani 20 m'dir. Bu yüzden öbür kenar $20 - x$ metredir ve $0 < x < 20$. $x(20 - x) \ge 96$ gerekir, yani $x^2 - 20x + 96 \le 0$. $x^2 - 20x + 96 = (x - 8)(x - 12)$ olduğundan çözüm kümesi $[8, 12]$ olur. Hepsi $(0, 20)$ içindedir. Böylece kenar 8 m ile 12 m arasında olmalıdır.
+Bir kenara $x$ metre deyin. Komşu iki kenarın toplamı çitin yarısı, yani 20 m'dir. Bu yüzden öbür kenar $20 - x$ metredir ve $0 < x < 20$. $x(20 - x) \ge 96$ gerekir, yani $x^2 - 20x + 96 \le 0$. $x^2 - 20x + 96 = (x - 8)(x - 12)$ olduğundan çözüm kümesi $[8, 12]$ olur. Hepsi $(0, 20)$ içindedir. Böylece kenar 8 m ile 12 m arasında olmalıdır.
 :::
 
 ::: example ex:sgn-box (En büyük kutu)
@@ -48,17 +48,17 @@ $$ V(x) = x(16 - 2x)(10 - 2x) \text{ cm}^3, \qquad 0 < x < 5. $$
 
 (a) Açarız: $V(x) = 4x^3 - 52x^2 + 160x$. Sonra
 $$ V(x) - 144 = 4(x^3 - 13x^2 + 40x - 36). $$
-Kübiğin 2'deki değeri $8 - 52 + 80 - 36 = 0$'dır. $x - 2$ ile Horner yöntemi, $x^2 - 11x + 18 = (x - 2)(x - 9)$ bölümünü verir. Böylece
+Üçüncü dereceden polinomun 2'deki değeri $8 - 52 + 80 - 36 = 0$'dır. $x - 2$ ile Horner yöntemi, $x^2 - 11x + 18 = (x - 2)(x - 9)$ bölümünü verir. Böylece
 $$ V(x) - 144 = 4(x - 2)^2(x - 9). $$
 $0 < x < 5$ için $x - 9$ çarpanı negatiftir ve $(x - 2)^2 \ge 0$'dır. Yani $V(x) - 144 \le 0$ olur ve eşitlik yalnızca $x = 2$ olduğunda sağlanır. En büyük hacim, $x = 2$ cm için 144 cm³'tür.
 
-(b) Aynı biçimde $V(x) - 112 = 4(x^3 - 13x^2 + 40x - 28)$ olur ve kübiğin bir kökü 1'dir. Horner yöntemi $x^2 - 12x + 28$ bölümünü verir. Bunun kökleri, kök formülüyle $6 \pm 2\sqrt{2}$ bulunur. Böylece
+(b) Aynı biçimde $V(x) - 112 = 4(x^3 - 13x^2 + 40x - 28)$ olur ve üçüncü dereceden polinomun bir kökü 1'dir. Horner yöntemi $x^2 - 12x + 28$ bölümünü verir. Bunun kökleri, kök formülüyle $6 \pm 2\sqrt{2}$ bulunur. Böylece
 $$ V(x) - 112 = 4(x - 1)\left(x - 6 + 2\sqrt{2}\right)\left(x - 6 - 2\sqrt{2}\right). $$
-Kökler $1 < 6 - 2\sqrt{2} < 6 + 2\sqrt{2}$ olup yaklaşık 1, 3.17 ve 8.83'tür ve sağdan sola işaretler $+$, $-$, $+$, $-$ olur. $(0, 5)$ içinde çözüm kümesi $[1, 6 - 2\sqrt{2}]$ olur. Yani $x$ 1 cm ile yaklaşık 3.17 cm arasında olduğunda hacim en az 112 cm³ olur. @fig:sgn-box iki kısmı da gösteriyor.
+Kökler $1 < 6 - 2\sqrt{2} < 6 + 2\sqrt{2}$ olup yaklaşık 1, 3.17 ve 8.83'tür ve sağdan sola işaretler $+$, $-$, $+$, $-$ olur. $(0, 5)$ içinde çözüm kümesi $[1, 6 - 2\sqrt{2}]$ olur. Yani $x$, 1 cm ile yaklaşık 3.17 cm arasında olduğunda hacim en az 112 cm³ olur. @fig:sgn-box iki kısmı da gösteriyor.
 :::
 
 ::: figure fig:sgn-box {fig=s17-sgn-box width=0.8}
-Kutunun $0 < x < 5$ için $V(x) = x(16 - 2x)(10 - 2x)$ hacmi. Grafik $V = 144$ doğrusuna $x = 2$'de değer ve başka her yerde onun altındadır. $x$, 1 ile $6 - 2\sqrt{2} \approx 3.17$ arasında olduğunda $V = 112$ doğrusunun üstündedir.
+Kutunun $0 < x < 5$ için $V(x) = x(16 - 2x)(10 - 2x)$ hacmi. Grafik $V = 144$ doğrusuna $x = 2$'de değer ve başka her yerde onun altındadır. $x$, 1 ile $6 - 2\sqrt{2} \approx 3.17$ arasında olduğunda $V = 112$ doğrusunun yukarısındadır.
 :::
 
 ::: pitfall pit:sgn-model-domain (Probleme uymayan çözümler)
@@ -93,6 +93,6 @@ Ortalamalar eşitsizliği için $a \ge 0$ ve $b \ge 0$ gerekir. $a = b = -4$ iç
 
 ::: check chk:sgn-uses
 1. $\sqrt{x^2 - 5x + 4}$ ifadesinin en geniş tanım kümesini bulun.
-2. $y = x^2$ grafiği, $y = x + 2$ doğrusunun nerede üstündedir?
+2. $y = x^2$ grafiği, $y = x + 2$ doğrusunun nerede yukarısındadır?
 3. Uzun bir duvara dayalı bir ağılın üç kenarında çit var ve toplam çit 30 m. Duvara değen iki kenarın uzunluğu $x$ metre. Hangi $x$ için alan en az 100 m² olur?
 :::

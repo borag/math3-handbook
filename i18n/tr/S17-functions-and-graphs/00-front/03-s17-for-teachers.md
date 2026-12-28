@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun onuncu ve on birinci yıllarındaki, yaklaşık 15-17 yaşındaki öğrenciler içindir. S15'ten sonra gelir; bu yüzden öğrenciler ifadeleri açabilir, çarpanlarına ayırabilir, ikinci dereceden denklemleri çözebilir ve bir parabolü tepe noktası biçiminden çizebilir. Fonksiyonlarla S14'te kurallar, tablolar ve doğru grafikleri olarak tanışmışlardır. Ama fonksiyonu henüz taşınabilen, birleştirilebilen ve tersi alınabilen, kendi başına bir nesne olarak ele almamışlardır.
+Bu kitap, 10 ve 11. sınıflardaki, yaklaşık 15-17 yaşındaki öğrenciler içindir. S15'ten sonra gelir; bu yüzden öğrenciler ifadeleri açabilir, çarpanlarına ayırabilir, ikinci dereceden denklemleri çözebilir ve bir parabolü tepe noktası biçiminden çizebilir. Fonksiyonlarla S14'te kurallar, tablolar ve doğru grafikleri olarak tanışmışlardır. Ama fonksiyonu henüz taşınabilen, birleştirilebilen ve tersi alınabilen, kendi başına bir nesne olarak ele almamışlardır.
 
 ## Kitap ne öğretiyor
 
@@ -28,18 +28,18 @@ Dağılma özelliğini yıllardır kullanan öğrenciler her parantezin “açı
 
 ### $f^{-1}$ ifadesini $\frac{1}{f}$ diye okumak
 
-$f^{-1}$ gösterimi bir kuvvete benzer ve S15'te $-1$ üssü, 1 bölü o sayı anlamına geliyordu. Bölüm 6 $f(x) = 2x$ için iki fonksiyonu da gösterir: ters fonksiyon $f^{-1}(x) = \frac{x}{2}$ ve çarpmaya göre tersi $\frac{1}{2x}$. Bu ikisi $x = 1$ noktasında farklıdır. Ters fonksiyon makineyi geri alır, çarpmaya göre ters ise yeni bir makinedir. Öğrencilerden bir ters fonksiyonu bileşke alarak kontrol etmelerini isteyin: $f\left(f^{-1}(x)\right)$ ifadesi $x$'i geri vermelidir.
+$f^{-1}$ gösterimi bir kuvvete benzer ve S15'te $-1$ üssü, 1 bölü o sayı anlamına geliyordu. Bölüm 6 $f(x) = 2x$ için iki fonksiyonu da gösterir: ters fonksiyon $f^{-1}(x) = \frac{x}{2}$ ve çarpmaya göre tersi $\frac{1}{2x}$. Bu ikisi örneğin $x = 4$ için farklıdır: birincisi 2, ikincisi $\frac18$ değerini verir. Ters fonksiyon makinenin yaptığını geri çevirir, çarpmaya göre ters ise yeni bir makinedir. Öğrencilerden bir ters fonksiyonu bileşke alarak kontrol etmelerini isteyin: $f\left(f^{-1}(x)\right)$ ifadesi $x$'i geri vermelidir.
 
 ### Yanlış yöne gidiyor gibi görünen bir öteleme
 
-$y = f(x - 2)$ grafiği, $y = f(x)$ grafiğinin sola değil, 2 birim sağa ötelenmiş hâlidir. Bölüm 2 bunu bir tabloyla açıklar: yeni fonksiyon her değere eskisinden 2 birim sonra ulaşır. Bölüm kuralı ayrıca grafiklerin noktalarıyla ispatlar. Bir öğrenci tereddüt ettiğinde, eski grafiğin 0'da aldığı değeri yeni grafiğin nerede aldığını sorun.
+$y = f(x - 2)$ grafiği, $y = f(x)$ grafiğinin sola değil, 2 birim sağa ötelenmiş hâlidir. Bölüm 2 bunu geç yakılan bir lambayla açıklar: yeni fonksiyon her değere eskisinden sonra ulaşır. Bölüm kuralı ayrıca grafiklerin noktalarıyla ispatlar. Bir öğrenci tereddüt ettiğinde, eski grafiğin 0'da aldığı değeri yeni grafiğin nerede aldığını sorun.
 
 ### Ortak çarpanı sadeleştirip bir boşluğu kaybetmek
 
-$\frac{x^2 - 1}{x - 1}$ ve $x + 1$ fonksiyonları $x \ne 1$ olan her $x$ için aynı değeri alır. Ama birincinin 1'de değeri yoktur. Grafiği, bir noktası eksik bir doğrudur. Bölüm 11 bu tür boşlukları küçük bir daireyle işaretler ve herhangi bir sadeleştirmeden önce tanım kümesini ister. Aynı özen Bölüm 12'de de görülür; orada bir eşitsizliği işareti bilinmeyen bir ifadeyle çarpmak, yanlış cevapların olağan kaynağıdır.
+$\frac{x^2 - 1}{x - 1}$ ve $x + 1$ fonksiyonları $x \ne 1$ olan her $x$ için aynı değeri alır. Ama birincisi 1'de tanımsızdır. Grafiği, bir noktası eksik bir doğrudur. Bölüm 11 bu tür boşlukları küçük bir daireyle işaretler ve herhangi bir sadeleştirmeden önce tanım kümesini ister. Aynı özen Bölüm 12'de de görülür; orada bir eşitsizliği işareti bilinmeyen bir ifadeyle çarpmak, yanlış cevapların en sık nedenidir.
 
 ## Kitabı sınıfta nasıl kullanmalı
 
 Her bölümde beş kısım vardır ve her kısım iki ya da üç derse uyar. Her kısmın sonundaki “Kendinizi sınayın” soruları, sonraki ders için kısa bir başlangıç olur. Bir ve iki yıldızlı alıştırmalar herkes için pekiştirmedir. Üç yıldızlılar birlikte çalışan bir gruba uygundur. Her bölümün sonundaki “Konuşalım” soruları, ikili ya da sınıf tartışması içindir. Her bölüm, öğrencilerin başkalarına gösterebileceği küçük bir projeyle biter.
 
-Grafik çizen bir program, kabaca çizimden sonra kontrol için yararlıdır, ondan önce değil. Kitap kesin çizimler değil, ana noktaları işaretlenmiş kabaca çizimler ister.
+Grafik çizen bir program, kabaca çizimden sonra kontrol için yararlıdır, ondan önce değil. Kitap ölçülü, ayrıntılı çizimler değil, ana noktaları işaretlenmiş kabaca çizimler ister.

@@ -62,7 +62,7 @@ Bir dizi $1, 3, 7, 13, 21$ ile başlıyor. Komşu terimlerin farkları $2, 4, 6,
 ## Sonraki terimi belirlemeyen listeler
 
 ::: example ex:rft-same-node
-Bu bir karşı örnektir. $(1, 2)$ ve $(1, 5)$ noktaları için bir interpolasyon polinomu yoktur. Bir polinomun 1'de tek bir değeri vardır, bu yüzden grafiği iki noktadan birden geçemez. Teorem farklı düğümler ister. Aynı düğüm aynı değerle iki kez verilirse, örneğin $(1, 2)$ iki kez yazılırsa, bu iki nokta değil tek nokta olur.
+Teorem burada kullanılamaz. $(1, 2)$ ve $(1, 5)$ noktaları için bir interpolasyon polinomu yoktur. Bir polinomun 1'de tek bir değeri vardır, bu yüzden grafiği iki noktadan birden geçemez. Teorem farklı düğümler ister. Aynı düğüm aynı değerle iki kez verilirse, örneğin $(1, 2)$ iki kez yazılırsa, bu iki nokta değil tek nokta olur.
 :::
 
 ::: pitfall pit:rft-next-term

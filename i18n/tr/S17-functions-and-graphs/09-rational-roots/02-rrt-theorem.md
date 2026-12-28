@@ -14,7 +14,7 @@ Demek ki $p$, $3q^3$'ü böler ve $q$, $2p^3$'ü böler. Kesir en sade biçimdey
 
 ## Aralarında asal sayılar üzerine bir lemma
 
-S10'dan hatırlayın: iki tam sayının tek pozitif ortak böleni 1 ise bu sayılar aralarında asaldır. Bölünebilirlik işaretlere bağlı değildir: $b$ sayısı $m$'yi ancak ve ancak $-b$ sayısı $m$'yi bölüyorsa böler, ve ancak ve ancak $b$ sayısı $-m$'yi bölüyorsa böler.
+S10'dan hatırlayın: iki tam sayının tek pozitif ortak böleni 1 ise bu sayılar aralarında asaldır. Bölünebilirlik işaretlere bağlı değildir: “$b$, $m$'yi böler”, “$-b$, $m$'yi böler” ve “$b$, $-m$'yi böler” ifadelerinden biri doğruysa diğerleri de doğrudur.
 
 ::: lemma lem:rrt-coprime (Aralarında asal bir çarpan işe yaramaz)
 $b$, $c$ ve $m$ tam sayılar olsun ve $b \ne 0$ olsun. $b$ ile $c$ aralarında asalsa ve $b$, $cm$'yi bölüyorsa $b$, $m$'yi böler.
@@ -76,7 +76,7 @@ $f$, tam sayı katsayılı monik bir polinom olsun. O zaman $f$'nin her rasyonel
 Bir rasyonel kökü, $q > 0$ olmak üzere en sade biçimde $\frac{p}{q}$ diye yazın. @thm:rrt-rational-root gereğince $q$, baş katsayı 1'i böler. Demek ki $q = 1$'dir ve kök $p$ tam sayısıdır. $a_0 \ne 0$ ise aynı teoreme göre $p$, $a_0$'ı böler.
 :::
 
-::: example ex:rrt-monic (Rasyonel kökü olmayan monik bir kübik)
+::: example ex:rrt-monic (Rasyonel kökü olmayan monik üçüncü dereceden bir polinom)
 $f(x) = x^3 - 3x + 1$ olsun. @cor:rrt-monic gereğince bir rasyonel kök, 1'i bölen bir tam sayıdır, yani 1 ya da $-1$'dir. Ama $f(1) = 1 - 3 + 1 = -1$ ve $f(-1) = -1 + 3 + 1 = 3$. Demek ki $f$'nin rasyonel kökü yoktur.
 
 @fig:rrt-monic, $f$'nin yine de üç gerçek kökü olduğunu gösterir. Bunlar yaklaşık $-1.88$, $0.35$ ve $1.53$'tür ve üçü de irrasyoneldir. $f(0) = 1$, $f(1) = -1$ ve $f(2) = 3$ değerlerinden 0 ile 1 arasında ve 1 ile 2 arasında işaret değişimi görürüz. Kısım 5'te olağan formüllerin bu kökleri neden sade bir biçimde vermediğini göreceğiz.
@@ -88,7 +88,7 @@ $f(x) = x^3 - 3x + 1$ fonksiyonunun grafiği. Tek adaylar $\pm 1$'dir ve değerl
 
 ## En sade biçim
 
-::: example ex:rrt-lowest-terms (Karşı örnek: en sade biçimde olmayan bir kesir)
+::: example ex:rrt-lowest-terms (Teorem ne zaman kullanılamaz: en sade biçimde olmayan bir kesir)
 $\frac{2}{4}$ sayısı $f(x) = 2x - 1$ polinomunun bir köküdür. Ama pay 2, sabit terim $-1$'i bölmez ve payda 4, baş katsayı 2'yi bölmez. Bu teoremle çelişmez, çünkü $\frac{2}{4}$ en sade biçimde değildir. En sade biçimi $\frac{1}{2}$'dir ve 1, $-1$'i, 2 de 2'yi böler.
 :::
 

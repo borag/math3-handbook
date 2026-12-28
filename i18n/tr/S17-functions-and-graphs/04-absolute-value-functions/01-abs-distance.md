@@ -10,7 +10,7 @@ S10'da $|a|$ mutlak değeri, $a$ sayısının sayı doğrusu üzerinde 0'a olan 
 
 ## İki durumda formül
 
-S10'daki kurallar (@prop:opp-abs-rules) formülü zaten içerir. Pozitif ya da 0 olan bir sayı, kendisinin 0'a olan uzaklığıdır. Negatif bir $a$ sayısı ise 0'ın $-a$ birim solunda yer alır.
+S10'daki kurallar (@prop:opp-abs-rules) formülü zaten içerir. Pozitif ya da 0 olan bir sayının 0'a uzaklığı, sayının kendisine eşittir. Negatif bir $a$ sayısı ise 0'ın $-a$ birim solunda yer alır.
 
 ::: proposition prop:abs-cases (İki durumda mutlak değer)
 Her $a$ gerçek sayısı için
@@ -75,7 +75,7 @@ Bölüm için $q = \frac ab$ olsun. O zaman $a = qb$ olur ve ilk kısım gereği
 
 ## Üçgen eşitsizliği
 
-Toplamlar için eşitlik yoktur. $a = 3$ ve $b = -5$ alın. O zaman $|a + b| = |-2| = 2$ olur ama $|a| + |b| = 8$'dir. Mutlak değerlerin toplamı burada daha büyüktür. Hiçbir zaman daha küçük olmaz.
+Toplamlarda eşitlik her zaman sağlanmaz. $a = 3$ ve $b = -5$ alın. O zaman $|a + b| = |-2| = 2$ olur ama $|a| + |b| = 8$'dir. Mutlak değerlerin toplamı burada daha büyüktür. Hiçbir zaman daha küçük olmaz.
 
 ::: theorem thm:abs-triangle (Üçgen eşitsizliği)
 Her $a$ ve $b$ gerçek sayısı için $|a + b| \le |a| + |b|$. Eşitlik ancak ve ancak $ab \ge 0$ ise, yani $a$ ile $b$ zıt işaretli değilse sağlanır.
@@ -89,7 +89,7 @@ $$(|a| + |b|)^2 - |a + b|^2 = a^2 + 2|ab| + b^2 - (a^2 + 2ab + b^2) = 2(|ab| - a
 Geriye karelerden sayıların kendisine geçmek kalıyor. $u = |a + b|$ ve $v = |a| + |b|$ olsun, ikisi de pozitif ya da 0. $u > v$ ise $u^2 > v^2$ olur, çünkü $u^2 - v^2 = (u - v)(u + v)$ ve iki çarpan da pozitiftir. $u^2 \le v^2$ olduğunu gösterdik, bu yüzden $u \le v$. Aynı şekilde $u^2 = v^2$ ise $u = v$ olur, $u = v$ ise $u^2 = v^2$ olur. Yani eşitlik ancak ve ancak $ab \ge 0$ ise sağlanır.
 :::
 
-Adı geometriden gelir. Bir üçgende bir kenar, öteki iki kenarın toplamından hiçbir zaman uzun değildir. Sayı doğrusunda 0'dan $a$'ya, sonra $b$ kadar ileri giden yolun uzunluğu $|a| + |b|$'dir. Bu yol $a + b$'de biter ve $a + b$, 0'a $|a + b|$ uzaklıktadır. Yol geri döndüğünde daha uzun olur ve bu, $a$ ile $b$ zıt işaretli olduğunda gerçekleşir.
+Adı geometriden gelir. Bir üçgende bir kenar, öteki iki kenarın toplamından hiçbir zaman uzun değildir. Sayı doğrusunda 0'dan $a$'ya, oradan da $a + b$'ye giden yolun uzunluğu $|a| + |b|$'dir. Bu yol $a + b$'de biter ve $a + b$, 0'a $|a + b|$ uzaklıktadır. Yol geri döndüğünde daha uzun olur ve bu, $a$ ile $b$ zıt işaretli olduğunda gerçekleşir.
 
 ::: example ex:abs-triangle-use (Üçgen eşitsizliğiyle bir sınır)
 $|x| \le 2$ olsun. $|x^2 - 3x + 1|$ için bir üst sınır bulun.

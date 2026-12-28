@@ -20,7 +20,7 @@ $(a, b)$ noktası, ancak ve ancak $a$, $f$ fonksiyonunun tanım kümesindeyse ve
 
 Örneğin $f(x) = 2x + 3$ için $f(1) = 5$ olduğundan $(1, 5)$ noktası grafiğinin üzerindedir. O hâlde $(5, 1)$ noktası $f^{-1}(x) = \frac{x - 3}{2}$ fonksiyonunun grafiği üzerindedir ve gerçekten $\frac{5 - 3}{2} = 1$ olur.
 
-Bir $P$ noktasının bir $\ell$ doğrusuna göre yansıması, $\ell$ doğrusunun $PP'$ doğru parçasının orta dikmesi olduğu $P'$ noktasıdır. $P$ noktası $\ell$ üzerindeyse $P' = P$ olur. Bölüm 2'de eksenlere göre yansımalar kullanıldı. Bu yansımalarda $(a, b)$ noktası $(a, -b)$ ya da $(-a, b)$ noktasına gider. Şimdi $y = x$ köşegen doğrusuna göre yansımaya ihtiyacımız var.
+Bir $P$ noktasının bir $\ell$ doğrusuna göre yansıması, $\ell$ doğrusunun $PP'$ doğru parçasının orta dikmesi olduğu $P'$ noktasıdır. $P$ noktası $\ell$ üzerindeyse $P' = P$ olur. Bölüm 2'de eksenlere göre yansımalar kullanıldı. Bu yansımalarda $(a, b)$ noktası $(a, -b)$ ya da $(-a, b)$ noktasına gider. Şimdi $y = x$ doğrusuna (birinci açıortay doğrusuna) göre yansımaya ihtiyacımız var.
 
 ::: theorem thm:finv-mirror (y = x doğrusuna göre yansıma)
 $(a, b)$ noktasının $y = x$ doğrusuna göre yansıması $(b, a)$ noktasıdır. Yani $f^{-1}$ fonksiyonunun grafiği, $f$ fonksiyonunun grafiğinin $y = x$ doğrusuna göre yansımasıdır.

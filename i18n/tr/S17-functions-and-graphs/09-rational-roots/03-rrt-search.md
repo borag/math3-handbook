@@ -18,7 +18,7 @@ $f(x) = a_nx^n + \cdots + a_0$, tam sayı katsayılı bir polinom olsun; $n \ge 
 
 @thm:rrt-rational-root uyarınca, $f$'nin her rasyonel kökü bir aday köktür. Farklı ikililer aynı adayı verebilir, örneğin $\frac{2}{2} = \frac{1}{1}$. Her sayıyı listeye bir kez yazarız.
 
-İki olgu aramayı kısaltır. İlki, bir bölmeden sonra hangi adaylara hâlâ ihtiyacımız olduğunu söyler.
+İki özellik aramayı kısaltır. İlki, bir bölmeden sonra hangi adaylara hâlâ ihtiyacımız olduğunu söyler.
 
 ::: proposition prop:rrt-quotient (Bölümün kökleri)
 $f(x) = (x - a)\,g(x)$ olsun. O zaman $g$'nin her kökü $f$'nin bir köküdür ve $f$'nin $a$'dan farklı her kökü $g$'nin köküdür.
@@ -30,7 +30,7 @@ $g(b) = 0$ ise $f(b) = (b - a) \cdot 0 = 0$ olur. $f(b) = 0$ ve $b \ne a$ ise $(
 
 Bir $a$ kökü bulup böldükten sonra, $f$'nin adaylarını $g$ bölümü üzerinde deneriz. $g$'nin her kökü $f$'nin de kökü olduğundan, $f$ için zaten başarısız olan adayları atlarız. $a$ bir tam sayı ise @prop:pdiv-integer uyarınca $g$ de tam sayı katsayılıdır.
 
-İkinci olgu, bazı durumlarda bütün pozitif ya da bütün negatif adayları eler.
+İkinci özellik, bazı durumlarda bütün pozitif ya da bütün negatif adayları eler.
 
 ::: proposition prop:rrt-positive (Katsayıların işaretleri)
 $f$, sıfır polinomu olmayan bir polinom olsun.
@@ -52,7 +52,7 @@ Burada bütün katsayılar negatiftir. Bu yüzden $-f(-x)$'in negatif katsayıs�
 
 ## İki arama
 
-::: example ex:rrt-search-cubic (Üç kesirli kökü olan bir kübik)
+::: example ex:rrt-search-cubic (Üç kesirli kökü olan üçüncü dereceden bir polinom)
 $f(x) = 6x^3 - 11x^2 + 6x - 1$ polinomunun köklerini bulun.
 
 Pay 1'i, payda 6'yı böler. Bu yüzden adaylar $\pm 1$, $\pm\frac{1}{2}$, $\pm\frac{1}{3}$ ve $\pm\frac{1}{6}$'dir. Katsayıların işaretleri sırayla değişiyor, bu yüzden @prop:rrt-positive uyarınca negatif kök yoktur. @fig:rrt-search içindeki gibi dört aday kalır.
@@ -94,7 +94,7 @@ Aramanın adımları şunlardır:
 
 Hiçbir aday kök değilse polinomun rasyonel kökü yoktur. Üçüncü dereceden bir polinom için bu daha fazlasını söyler.
 
-::: proposition prop:rrt-cubic-factor (Rasyonel kökü olmayan kübik)
+::: proposition prop:rrt-cubic-factor (Rasyonel kökü olmayan üçüncü dereceden polinom)
 $f$, rasyonel katsayılı ve rasyonel kökü olmayan üçüncü dereceden bir polinom olsun. O zaman $f$, dereceleri en az 1 olan ve rasyonel katsayılı iki polinomun çarpımı değildir.
 :::
 
@@ -102,7 +102,7 @@ $f$, rasyonel katsayılı ve rasyonel kökü olmayan üçüncü dereceden bir po
 $f = gh$ olsun; burada $g$ ve $h$ rasyonel katsayılıdır ve dereceleri en az 1'dir. @prop:poly-degree-product uyarınca iki derece toplamı 3 eder. Bu yüzden biri 1'dir, diyelim ki $g(x) = cx + d$; burada $c \ne 0$ ve $d$ rasyoneldir. O zaman $-\frac{d}{c}$ rasyoneldir ve $f\left(-\frac{d}{c}\right) = 0 \cdot h\left(-\frac{d}{c}\right) = 0$ olur. Bu, $f$'nin rasyonel bir köküdür ve çelişki elde ederiz.
 :::
 
-::: example ex:rrt-no-rational (Karşı örnek: arama hiçbir şey bulmaz)
+::: example ex:rrt-no-rational (Aramanın kök bulmadığı bir örnek)
 $f(x) = x^3 - 2$ olsun. Adaylar $\pm 1$ ve $\pm 2$'dir. Değerleri şunlardır:
 $$ f(1) = -1, \qquad f(-1) = -3, \qquad f(2) = 6, \qquad f(-2) = -10. $$
 Hiçbir aday kök değildir, bu yüzden arama bir çarpan bulmadan biter. @prop:rrt-cubic-factor uyarınca $x^3 - 2$, rasyonel katsayılı ve daha küçük dereceli polinomların çarpımı değildir. Gerçek kök $\sqrt[3]{2}$ irrasyoneldir. Bu polinom için yöntem yalnızca rasyonel kök olmadığını gösterir.

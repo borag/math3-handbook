@@ -1,5 +1,5 @@
 ---
-title: "Her fonksiyonun bir çift kısmı ve bir tek kısmı vardır"
+title: "Bir fonksiyonun çift kısmı ve tek kısmı"
 source: content/S17-functions-and-graphs/03-symmetry/04-eo-split.md
 source_hash: "1541372d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -30,7 +30,7 @@ Yani $E$ çift, $O$ tektir. Ayrıca $E(x) + O(x) = \frac{2f(x)}{2} = f(x)$.
 $E_1$ çift, $O_1$ tek ve $f = E_1 + O_1$ olsun. Teoremden önceki hesap, her $x$ için $E_1(x) = \frac{f(x) + f(-x)}{2} = E(x)$ ve $O_1(x) = O(x)$ olduğunu gösterir. Yani $E_1 = E$ ve $O_1 = O$.
 :::
 
-$E$ fonksiyonu, $f$'nin **çift kısım** denen parçasıdır; $O$ ise **tek kısım** denen parçasıdır. Çift kısım, $f$ ile onun $y$ eksenine göre ayna görüntüsünün ortalamasıdır. Tek kısım, farkın yarısıdır.
+$E$ fonksiyonuna $f$'nin çift kısmı, $O$ fonksiyonuna $f$'nin tek kısmı denir: **çift kısım** ve **tek kısım**, $f$'nin iki parçasıdır. Çift kısım, $f$ ile onun $y$ eksenine göre simetriğinin ortalamasıdır. Tek kısım, farkın yarısıdır.
 
 ::: example ex:eo-split-poly
 $f(x) = x^3 + x^2 - 2x + 1$ olsun. O zaman $f(-x) = -x^3 + x^2 + 2x + 1$ ve
@@ -39,7 +39,7 @@ Formüller terimleri üssün çift ya da tek olmasına göre ayırır. @fig:eo-s
 :::
 
 ::: figure fig:eo-split {fig=s17-eo-split width=0.8}
-$y = x^3 + x^2 - 2x + 1$ fonksiyonu (sürekli çizgi), çift kısmı $y = x^2 + 1$ (kesikli çizgi) ve tek kısmı $y = x^3 - 2x$ (noktalı çizgi). Her $x$ için sürekli eğrinin yüksekliği, diğer iki yüksekliğin toplamıdır.
+$y = x^3 + x^2 - 2x + 1$ fonksiyonu (düz çizgi), çift kısmı $y = x^2 + 1$ (kesikli çizgi) ve tek kısmı $y = x^3 - 2x$ (noktalı çizgi). Her $x$ için düz çizgili eğrinin yüksekliği, diğer iki yüksekliğin toplamıdır.
 :::
 
 ## Terimi olmayan fonksiyonlar

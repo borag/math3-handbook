@@ -20,7 +20,7 @@ Bir formülü parçalarına ayırmak için şunu sorun: hesap makinesi en son ne
 (c) $H(x) = \frac{1}{(x - 3)^2}$ için üç adım vardır: 3 çıkarmak, karesini almak ve çarpmaya göre tersini almak. Demek ki $H = k \circ g \circ f$ olur ve $f(x) = x - 3$, $g(u) = u^2$, $k(v) = \frac1v$ alınır. İki makine de kullanabiliriz: $f(x) = x - 3$ ve $q(u) = \frac{1}{u^2}$.
 :::
 
-Ayrılış tek türlü değildir. (c) şıkkı, bir fonksiyonun iki ayrılışını gösteriyor. Bir de işe yaramayan $F = F \circ \mathrm{id}$ ayrılışı vardır. İyi bir ayrılış, iyi tanıdığımız makineleri kullanır.
+Ayrılış tek türlü değildir. (c) maddesi, bir fonksiyonun iki ayrılışını gösteriyor. Bir de işe yaramayan $F = F \circ \mathrm{id}$ ayrılışı vardır. İyi bir ayrılış, iyi tanıdığımız makineleri kullanır.
 
 Bölüm 2'nin birleşik hareketleri, bir ayrılış olarak kısaca anlatılabilir. $f$ bir fonksiyon, $a \ne 0$, $b \ne 0$, $h$ ve $k$ da birer sayı olsun.
 
@@ -32,7 +32,7 @@ $B(x) = b(x - h)$ ve $A(u) = au + k$ olsun. O hâlde $b(x - h)$ değeri $f$'nin 
 @thm:fcomp-assoc ve @def:fcomp-composition gereği $(A \circ f \circ B)(x) = A\Big(f\big(B(x)\big)\Big) = A\Big(f\big(b(x - h)\big)\Big) = a f\big(b(x - h)\big) + k$ olur. $A$ ve $B$ her gerçek girdiyi aldığından, $A \circ f \circ B$ fonksiyonunun tanım kümesi tam olarak $B(x)$ değeri $f$'nin tanım kümesinde olan $x$'lerden oluşur.
 :::
 
-Demek ki @thm:tr-combined içindeki her fonksiyon, asıl $f$ fonksiyonunun öncesine bir doğrusal makine, sonrasına bir doğrusal makine eklenmiş hâlidir. $f$'den önce gelen $B$ makinesi grafiği yatay yönde öteler ve uzatır. $f$'den sonra gelen $A$ makinesi grafiği düşey yönde öteler ve uzatır.
+Demek ki @thm:tr-combined içindeki her fonksiyon, asıl $f$ fonksiyonunun öncesine bir doğrusal makine, sonrasına bir doğrusal makine eklenmiş hâlidir. $f$'den önce gelen $B$ makinesi grafiği yatay yönde öteler ve uzatır, $b < 0$ ise yansıtır da. $f$'den sonra gelen $A$ makinesi grafiği düşey yönde öteler ve uzatır, $a < 0$ ise yansıtır da.
 
 ## Denklemleri yerine koyarak çözmek
 
@@ -65,7 +65,7 @@ $x^2 - 2x = 3$ iç denklemi $x^2 - 2x - 3 = 0$ verir, yani $(x - 3)(x + 1) = 0$.
 :::
 
 ::: figure fig:fcomp-split {fig=s17-fcomp-split width=1}
-(a) $g(u) = u^2 - 2u - 3$ dış fonksiyonunun kökleri $u = -1$ ve $u = 3$'tür. (b) $f(x) = x^2 - 2x$ iç fonksiyonu $y = 3$ doğrusuyla $x = -1$ ve $x = 3$ noktalarında kesişir, $y = -1$ doğrusuna ise $x = 1$ noktasında değer.
+(a) $g(u) = u^2 - 2u - 3$ dış fonksiyonunun kökleri $u = -1$ ve $u = 3$'tür. (b) $f(x) = x^2 - 2x$ iç fonksiyonunun grafiği $y = 3$ doğrusunu $x = -1$ ve $x = 3$ için keser, $y = -1$ doğrusuna ise $x = 1$ için teğettir.
 :::
 
 ::: pitfall pit:fcomp-inner-range (Dış denklemin bir kökü erişilemez olabilir)

@@ -71,7 +71,7 @@ $f(x) = x^2 - 2x$ olsun. $g$ fonksiyonunun grafiği, $f$'nin grafiğinin 3 birim
 :::
 
 ::: exercise exr:tr-line {level=2}
-(a) $y = 2x + 1$ doğrusunu 3 birim sağa hareket ettirin. Sonra, ayrı bir adımda, aynı doğruyu 6 birim aşağı hareket ettirin. Aynı doğruyu elde ettiğinizi gösterin.
+(a) $y = 2x + 1$ doğrusunu 3 birim sağa hareket ettirin. Sonra baştaki $y = 2x + 1$ doğrusunu, bu kez 6 birim aşağı öteleyin. Aynı doğruyu elde ettiğinizi gösterin.
 
 (b) Her $y = mx + c$ doğrusu için $h$ kadar sağa öteleme ile $mh$ kadar aşağı ötelemenin aynı doğruyu verdiğini gösterin.
 :::
@@ -105,11 +105,11 @@ $y = x^3 - 6x^2 + 9x - 4$ grafiğinin, $y = x^3 - 3x$ grafiğinin iki öteleme s
 ::: exercise exr:tr-zigzag {level=3}
 (a) Tanım kümesi $\mathbb{R}$ olan, sabit olmayan ve grafiği 2 birim sağa taşındığında değişmeyen bir $f$ fonksiyonu bulun. Grafiğini çizin.
 
-(b) $f$, tanım kümesi $\mathbb{R}$ olan ve her $x$ için $f(x - 2) = f(x)$ sağlayan herhangi bir fonksiyon olsun. Her $x$ ve her tam sayı $n$ için $f(x + 2n) = f(x)$ olduğunu gösterin.
+(b) $f$, tanım kümesi $\mathbb{R}$ olan ve her $x$ için $f(x - 2) = f(x)$ eşitliğini sağlayan herhangi bir fonksiyon olsun. Her $x$ ve her tam sayı $n$ için $f(x + 2n) = f(x)$ olduğunu gösterin.
 :::
 
 ::: exercise exr:tr-lines-two-ways {level=3}
-$m \ne 0$ olsun. $y = mx + c$ doğrusunun, $y = x$ doğrusunun yalnızca düşey hareketlerle de, yalnızca yatay hareketlerle de görüntüsü olduğunu gösterin. Her durumda hareketleri verin.
+$m \ne 0$ olsun. $y = mx + c$ doğrusunun, $y = x$ doğrusundan hem yalnızca düşey hareketlerle hem de yalnızca yatay hareketlerle elde edilebileceğini gösterin. Her durumda hareketleri verin.
 :::
 
 ::: exercise exr:tr-hyperbola {level=3}
@@ -131,7 +131,7 @@ On dördüncü yüzyılda Oresme, bir büyüklüğün başka bir büyüklüğe b
 
 (c) Alınan yol, $v$'nin grafiği ile zaman ekseni arasındaki alandır. (b) sonucunu kullanarak bu alanın $T \cdot v\left(\frac T2\right)$ olduğunu gösterin.
 
-(d) Bir araba 10 saniyede saniyede 2 m hızdan saniyede 8 m hıza düzgün biçimde hızlanıyor. Bu sürede ne kadar yol alır?
+(d) Bir araba, hızını 10 saniye içinde saniyede 2 metreden saniyede 8 metreye düzgün biçimde çıkarıyor. Bu sürede ne kadar yol alır?
 :::
 
 ## Konuşalım

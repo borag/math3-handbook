@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir polinomun kökleri, grafiğinin $x$ ekseniyle kesiştiği noktalardır. Bazı köklerde grafik ekseni keser, bazılarında ise yalnızca ona değer. Bu fark, $x - a$ çarpanının polinomu kaç kez böldüğünden gelir. Bu kısımda bu sayıyı tanımlayacak ve grafiğe etkisini ispatlayacağız.
+Bir polinomun gerçek kökleri, grafiğinin $x$ ekseniyle ortak noktalarının apsisleridir. Bazı köklerde grafik ekseni keser, bazılarında ise yalnızca ona değer. Bu fark, $x - a$ çarpanının polinomu kaç kez böldüğünden gelir. Bu kısımda bu sayıyı tanımlayacak ve grafiğe etkisini ispatlayacağız.
 
 ## Bir kökün katlılığı
 
@@ -18,11 +18,11 @@ Burada $(x - 1)^3$ polinomu böler ve $x + 1$ bölümü $x = 1$ için 0 değildi
 $p$ sıfır polinomu olmayan bir polinom olsun ve $k \ge 1$ bir doğal sayı olsun. $q(a) \ne 0$ olan bir $q$ polinomu için $p(x) = (x - a)^k q(x)$ ise $p$'nin $a$ kökünün katlılığı $k$'dir.
 :::
 
-Bir $a$ kökü için $x - a$ çarpanının kaç kez geçtiğini sayan sayıya **katlılık** denir. Katlılığı 1 olan kök basit köktür, katlılığı 2 olan kök @def:qf-double-root içindeki gibi çift katlı köktür, katlılığı 3 olan kök de üç katlı köktür. Yukarıdaki örnekte 1 üç katlı kök, $-1$ basit köktür.
+Bir $a$ kökü için $x - a$ çarpanının kaç kez geçtiğini sayan sayıya **katlılık** denir. Katlılığı 1 olan köke basit kök, 2 olana iki katlı kök (@def:qf-double-root: çift katlı ya da çakışık kök), 3 olana üç katlı kök denir. (Okulda katlılığı tek sayı olan köke “tek katlı”, çift sayı olan köke “çift katlı” kök de denir.) Yukarıdaki örnekte 1 üç katlı kök, $-1$ basit köktür.
 
 Her kökün bir katlılığı vardır. $p$'yi $x - a$ ile bölün, bölümü yine $x - a$ ile bölün ve bölümün kökü $a$ olduğu sürece devam edin. Her adım dereceyi 1 düşürür, bu yüzden süreç durur. Bölme sayısı katlılıktır. Sonraki önerme, $p$'yi yazmanın başka hiçbir yolunun farklı bir sayı vermediğini gösterir.
 
-::: proposition prop:pgr-mult-unique (Katlılık tektir)
+::: proposition prop:pgr-mult-unique (Bir kökün yalnızca bir katlılığı vardır)
 $q(a) \ne 0$ ve $s(a) \ne 0$ olmak üzere $p(x) = (x - a)^k q(x) = (x - a)^m s(x)$ ise $k = m$ olur.
 :::
 
@@ -47,7 +47,7 @@ $a \ne b$ olsun ve $j \ge 0$, $k \ge 0$ olmak üzere $(x - b)^j$, $(x - a)^k q(x
 :::
 
 ::: proof
-$j$ üzerinde tümevarım kullanırız. $j = 0$ için ispatlanacak bir şey yoktur. $j \ge 1$ olsun ve lemmanın $j - 1$ için geçerli olduğunu varsayalım. $x - b$, $(x - a)^k q(x)$'i böldüğü için $b$ bunun köküdür: $(b - a)^k q(b) = 0$. $b - a \ne 0$ olduğundan $q(b) = 0$ bulunur. Çarpan teoremine göre $q(x) = (x - b) q_1(x)$ olur. Şimdi bir $u$ polinomu için $(x - b)^j u(x) = (x - a)^k (x - b) q_1(x)$ yazılır. @prop:pgr-mult-unique ispatındaki gibi bir $x - b$ çarpanını sadeleştirin: $(x - b)^{j - 1} u(x) = (x - a)^k q_1(x)$. Tümevarım hipotezine göre $(x - b)^{j - 1}$, $q_1(x)$'i böler. Dolayısıyla $(x - b)^j$, $(x - b) q_1(x) = q(x)$'i böler.
+$j$ üzerinde tümevarım kullanırız. $j = 0$ için ispatlanacak bir şey yoktur. $j \ge 1$ olsun ve lemmanın $j - 1$ için geçerli olduğunu varsayalım. $x - b$, $(x - a)^k q(x)$'i böldüğü için $b$ bunun köküdür: $(b - a)^k q(b) = 0$. $b - a \ne 0$ olduğundan $q(b) = 0$ bulunur. Çarpan teoremine göre $q(x) = (x - b) q_1(x)$ olur. Şimdi bir $u$ polinomu için $(x - b)^j u(x) = (x - a)^k (x - b) q_1(x)$ yazılır. @prop:pgr-mult-unique ispatındaki gibi bir $x - b$ çarpanını sadeleştirin: $(x - b)^{j - 1} u(x) = (x - a)^k q_1(x)$. Tümevarım varsayımına göre $(x - b)^{j - 1}$, $q_1(x)$'i böler. Dolayısıyla $(x - b)^j$, $(x - b) q_1(x) = q(x)$'i böler.
 :::
 
 ::: theorem thm:pgr-count (Katlılıkla sayılan kökler)
@@ -86,10 +86,10 @@ $a$, $p$'nin katlılığı $k$ olan bir kökü olsun.
 :::
 
 ::: proof
-$q(a) \ne 0$ olmak üzere $p(x) = (x - a)^k q(x)$ yazın. @lem:pgr-near gereği $|x - a| < \delta$ için $q(x)$'in işareti $q(a)$'nın işaretiyle aynı olacak şekilde bir $\delta > 0$ vardır. $x \ne a$ olan böyle $x$ değerleri için $p(x)$'in işareti, $q(a)$'nın işareti ile $(x - a)^k$'nın işaretinin çarpımıdır. $x > a$ için $(x - a)^k$ kuvveti pozitiftir. $x < a$ için $k$ tekse negatif, $k$ çiftse pozitiftir. Bu, her iki maddeyi de verir.
+$q(a) \ne 0$ olmak üzere $p(x) = (x - a)^k q(x)$ yazın. @lem:pgr-near gereği $|x - a| < \delta$ için $q(x)$'in işareti $q(a)$'nın işaretiyle aynı olacak şekilde bir $\delta > 0$ vardır. $x \ne a$ olan böyle $x$ değerleri için $p(x)$'in işareti, $q(a)$'nın işareti ile $(x - a)^k$'nin işaretinin çarpımıdır. $x > a$ için $(x - a)^k$ kuvveti pozitiftir. $x < a$ için $k$ tekse negatif, $k$ çiftse pozitiftir. Bu, her iki maddeyi de verir.
 :::
 
-Katlılık, kökün yakınındaki biçimi de değiştirir. @fig:pgr-mult, $k = 1, 2, 3$ için $y = (x + 1)(x - 1)^k$ grafiğini gösteriyor. Basit kökte grafik, bir doğru gibi eğik biçimde keser. Çift katlı kökte bir parabol gibi eksene değer. Üç katlı kökte keser ama orada, $y = x^3$ grafiğinin 0'daki hâli gibi yassıdır. Her durumda grafik, $a$'nın yakınında $q(a)(x - a)^k$ grafiğine, yani $x^k$ kuvvetinin ötelenmiş bir kopyasına benzer.
+Katlılık, kökün yakınındaki biçimi de değiştirir. @fig:pgr-mult, $k = 1, 2, 3$ için $y = (x + 1)(x - 1)^k$ grafiğini gösteriyor. Basit kökte grafik, bir doğru gibi eğik biçimde keser. İki katlı kökte bir parabol gibi eksene değer. Üç katlı kökte keser ama orada, $y = x^3$ grafiğinin 0'daki hâli gibi yassıdır. Her durumda grafik, $a$'nın yakınında $y = q(a)(x - a)^k$ grafiğine benzer. Bu grafik, $y = x^k$ grafiğinin düşey yönde $q(a)$ ile çarpılmış ve $a$ kadar ötelenmiş hâlidir.
 
 ::: figure fig:pgr-mult {fig=s17-pgr-mult width=1}
 1 köküne yakın $y = (x + 1)(x - 1)^k$ grafikleri. (a) $k = 1$ için grafik eğik biçimde keser. (b) $k = 2$ için eksene değer ve geri döner. (c) $k = 3$ için keser ve kestiği noktada yassıdır.
@@ -100,11 +100,11 @@ $p(x) = (x + 3)^2 (x - 1)(x - 4)^3$ için: $-3$'te grafik eksene değer, 1'de e�
 :::
 
 ::: pitfall pit:pgr-flat-cross (Yassı bir kesim yine de bir kesimdir)
-Üç katlı bir kökün yakınında grafik o kadar yassıdır ki çabuk yapılmış bir çizim onu eksenin üzerinde yatıyor ya da ona değiyor gösterebilir. Ama katlılığı tek sayı olan bir kökte işaret değişir. $y = x^3$ için $-0.1$'deki değer $-0.001$'dir, yani negatiftir. Grafik 0'ın solunda eksenin altında, sağında üstündedir.
+Üç katlı bir kökün yakınında grafik eksene o kadar yakındır ki özensiz bir çizimde eksenle çakışıyormuş ya da eksene yalnızca değiyormuş gibi görünebilir. Ama katlılığı tek sayı olan bir kökte işaret değişir. $y = x^3$ için $-0.1$'deki değer $-0.001$'dir, yani negatiftir. Grafik 0'ın solunda eksenin altında, sağında yukarısındadır.
 :::
 
 ::: check chk:pgr-multiplicity
 1. Köklerini ve katlılıklarını bulun: $x^3 (x - 2)^2$, $x^3 - 3x - 2$ ve $x^4 - 8x^2 + 16$.
 2. $(x - 1)^4 (x + 2)^5 (x - 3)$ grafiği $x$ eksenini hangi köklerde keser?
-3. Çift katlı kökü 0, üç katlı kökü 1 ve baş katsayısı $-2$ olan 5. dereceden bir polinom bulun.
+3. İki katlı kökü 0, üç katlı kökü 1 ve baş katsayısı $-2$ olan 5. dereceden bir polinom bulun.
 :::

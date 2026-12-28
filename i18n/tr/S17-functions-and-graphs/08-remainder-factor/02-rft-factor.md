@@ -26,7 +26,7 @@ $x - a$'nın $p$'nin bir çarpanı olduğunu varsayalım, yani bir $q$ polinomu 
 Şimdi $p(a) = 0$ olduğunu varsayalım. Kalan teoremine (@thm:rft-remainder) göre $p(x) = (x - a)\,q(x) + p(a) = (x - a)\,q(x)$. Demek ki $x - a$, $p$'nin bir çarpanıdır.
 :::
 
-Teorem, bir polinoma bakmanın iki yolunu birleştirir. Kök, bir değerle ilgili bir olgudur: grafik $a$ noktasında $x$ eksenini keser ya da ona değer. Çarpan ise cebirle ilgili bir olgudur: $p$ bir çarpımdır. $p$'nin her kökü bir çarpan verir ve her $x - a$ çarpanı bir kök verir.
+Teorem, bir polinoma bakmanın iki yolunu birleştirir. Kök, bir değerle ilgilidir: $p(a) = 0$'dır ve grafik $a$ noktasında $x$ eksenini keser ya da ona değer. Çarpan ise ifadenin yazılışıyla ilgilidir: $p$ bir çarpım olarak yazılır. $p$'nin her kökü bir çarpan verir ve her $x - a$ çarpanı bir kök verir.
 
 $a \ne 0$ olmak üzere $ax - b$ çarpanı için teorem aynı sonucu verir: $ax - b$, ancak ve ancak $p\left(\frac{b}{a}\right) = 0$ ise $p$'nin bir çarpanıdır. Nedeni $ax - b = a\left(x - \frac{b}{a}\right)$ eşitliğidir; bu yüzden iki bölenin katları aynıdır.
 
@@ -53,10 +53,10 @@ $$ x^n - 1 = (x - 1)\left(x^{n-1} + x^{n-2} + \cdots + x + 1\right). $$
 :::
 
 ::: figure fig:rft-powers {fig=s17-rft-powers width=1}
-(a) $n = 2, 3, 4, 5$ için $y = x^n - 1$ grafiklerinin hepsi $(1, 0)$ noktasından geçer, dolayısıyla $x - 1$ her birinin çarpanıdır. (b) $y = x^n + 1$ grafikleri: tek $n$ için $(-1, 0)$ noktasından geçerler, çift $n$ için $x$ ekseninin üstünde kalırlar.
+(a) $n = 2, 3, 4, 5$ için $y = x^n - 1$ grafiklerinin hepsi $(1, 0)$ noktasından geçer, dolayısıyla $x - 1$ her birinin çarpanıdır. (b) $y = x^n + 1$ grafikleri: tek $n$ için $(-1, 0)$ noktasından geçerler, çift $n$ için $x$ ekseninin yukarısında kalırlar.
 :::
 
-\(a) şıkkındaki formülü çarparak kontrol ederiz. $(x - 1)\left(x^{n-1} + \cdots + x + 1\right)$ çarpımı $\left(x^n + x^{n-1} + \cdots + x\right) - \left(x^{n-1} + \cdots + x + 1\right)$ olur ve $x^n - 1$ dışında bütün terimler birbirini götürür.
+\(a) maddesindeki formülü çarparak kontrol ederiz. $(x - 1)\left(x^{n-1} + \cdots + x + 1\right)$ çarpımı $\left(x^n + x^{n-1} + \cdots + x\right) - \left(x^{n-1} + \cdots + x + 1\right)$ olur ve $x^n - 1$ dışında bütün terimler birbirini götürür.
 
 ## Birkaç kök
 
@@ -75,7 +75,7 @@ $$ (a_k - a_1)(a_k - a_2) \cdots (a_k - a_{k-1})\,t(a_k) = 0. $$
 Kökler farklıdır, bu yüzden $i < k$ için her $a_k - a_i$ sayısı 0'dan farklıdır. Sıfır çarpım özelliğini (@thm:zp-zero-product) tekrar tekrar uygularsak $t(a_k) = 0$ buluruz. Çarpan teoremine göre bir $s$ polinomu için $t(x) = (x - a_k)\,s(x)$ olur. Demek ki $p(x) = (x - a_1) \cdots (x - a_k)\,s(x)$.
 :::
 
-Sonuçtaki kökler farklı olmalıdır. $x^2 - 1$ polinomunun bir kökü 1'dir ama $(x - 1)(x - 1)$ onun bir çarpanı değildir: $x^2 - 1 = (x - 1)(x + 1)$. Bölüm 10, $(x - 1)^2(x + 1)$ içindeki 1 gibi, karesi çarpan olan köklerle ilgilenir.
+Sonuç 8.11 içindeki kökler birbirinden farklı olmalıdır. $x^2 - 1$ polinomunun bir kökü 1'dir ama $(x - 1)(x - 1)$ onun bir çarpanı değildir: $x^2 - 1 = (x - 1)(x + 1)$. Bölüm 10, $(x - 1)^2(x + 1)$ polinomunun 1 kökü gibi, $(x - a)^2$ çarpanından gelen $a$ köklerini inceler.
 
 ::: example ex:rft-build
 Kökleri 1, 2 ve $-3$ olan ve 0'daki değeri 12 olan üçüncü dereceden bir polinom bulun. Sonuca göre böyle bir polinom $(x - 1)(x - 2)(x + 3)\,s(x)$ biçimindedir ve derecenin 3 olması $s$'nin bir $c$ sayısı olmasını gerektirir. 0'daki değer $(-1)(-2)(3)\,c = 6c$ olur, dolayısıyla $c = 2$. Polinom $2(x - 1)(x - 2)(x + 3)$'tür.
@@ -86,7 +86,7 @@ Kökleri 1, 2 ve $-3$ olan ve 0'daki değeri 12 olan üçüncü dereceden bir po
 Çarpan teoremi yalnızca birinci dereceden çarpanları bulur. Gerçek kökü olmayan bir polinomun $x - a$ çarpanı yoktur ama yine de daha yüksek dereceden çarpanları olabilir.
 
 ::: example ex:rft-no-linear
-Bu, yöntem için bir karşı örnektir. $x^2 + 1$ polinomu her $x$ sayısı için pozitiftir, dolayısıyla kökü yoktur. Çarpan teoremine göre $x - a$ çarpanı da yoktur ve yöntem hiçbir şey bulamaz.
+Yöntem burada işe yaramaz. $x^2 + 1$ polinomu her $x$ sayısı için pozitiftir, dolayısıyla kökü yoktur. Çarpan teoremine göre $x - a$ çarpanı da yoktur ve yöntem hiçbir şey bulamaz.
 
 $x^4 + 4$ polinomunun da kökü yoktur, çünkü $x^4 + 4 \ge 4$. Ama o, iki ikinci dereceden polinomun çarpımıdır:
 $$ x^4 + 4 = \left(x^4 + 4x^2 + 4\right) - 4x^2 = \left(x^2 + 2\right)^2 - (2x)^2 = \left(x^2 + 2x + 2\right)\left(x^2 - 2x + 2\right). $$

@@ -13,13 +13,13 @@ $$ x^3 - 2x^2 - 5x + 6 = (x + 2)(x - 1)(x - 3). $$
 Her çarpan işaretini yalnızca bir noktada değiştirir. Bu yüzden $-2$, 1 ve 3 noktaları sayı doğrusunu dört aralığa böler ve her aralıkta çarpımın işareti değişemez. Cevap, @fig:sgn-opening içindeki gibi $-2 < x < 1$ ya da $x > 3$'tür.
 
 ::: figure fig:sgn-opening {fig=s17-sgn-opening width=0.8}
-$y = x^3 - 2x^2 - 5x + 6 = (x + 2)(x - 1)(x - 3)$ fonksiyonunun grafiği. Grafiğin $x$ ekseninin üstündeki parçaları birinci renktedir, altındaki parçaları gridir. $x$ ekseni üzerindeki kalın doğru parçaları, eşitsizliğin $-2 < x < 1$ ya da $x > 3$ çözümünü gösterir.
+$y = x^3 - 2x^2 - 5x + 6 = (x + 2)(x - 1)(x - 3)$ fonksiyonunun grafiği. Grafiğin $x$ ekseninin yukarısında kalan parçaları mavi, aşağısında kalan parçaları gridir. $x$ ekseni üzerindeki kalın doğru parçaları, eşitsizliğin $-2 < x < 1$ ya da $x > 3$ çözümünü gösterir.
 :::
 
 Bu bölüm fikri bir yönteme, yani işaret tablosuna dönüştürür. Yöntem, polinomlu ve kesirli eşitsizlikler için işe yarar. Biraz dikkatle mutlak değerli ve kareköklü eşitsizlikler için de işe yarar. Bölümün sonunda onu en geniş tanım kümelerini bulmak ve iki grafiği karşılaştırmak için kullanırız. Bir karton parçasından katlayabileceğimiz en büyük kutuyu da grafik ve türev kullanmadan buluruz.
 
 ::: note {for=teachers}
-Bölümün tek bir merkezî sonucu vardır, @thm:sgn-constant: birinci dereceden çarpanların çarpımı, ardışık kökler arasında işaretini korur. Kısım 1 bunu çarpımlar için işaret kuralından (@prop:sgn-product) ispatlar ve işaret tablosunu kurar. Kısım 2 çarpanların kuvvetlerini (@thm:sgn-multiplicity) ve kökü olmayan ikinci dereceden çarpanları (@prop:sgn-no-root) ekler. Kısım 3 bir bölümü çarpıma indirger (@prop:sgn-quotient). Kısım 4 karesini almanın çözümleri ne zaman koruduğunu inceler (@prop:sgn-square, @prop:sgn-sqrt). Kısım 5'te uygulamalar ve bir kutunun en büyük hacminin ispatı vardır. Sık yapılan hatalar şunlardır: $r - x$ biçiminde bir çarpan (@pit:sgn-reversed-factor), kaybolan yalıtılmış bir çözüm (@pit:sgn-lost-point), işareti bilinmeyen bir ifadeyle çarpma (@pit:sgn-multiply) ve negatif olabilen bir tarafın karesini alma (@pit:sgn-squaring). Bölüm 10 ve 11 gerekmez: bu bölüm kullandığı bütün işaret bilgilerini kendisi ispatlar.
+Bölümün tek bir merkezî sonucu vardır, @thm:sgn-constant: birinci dereceden çarpanların çarpımı, ardışık kökler arasında işaretini korur. Kısım 1 bunu çarpımlar için işaret kuralından (@prop:sgn-product) ispatlar ve işaret tablosunu kurar. Kısım 2 çarpanların kuvvetlerini (@thm:sgn-multiplicity) ve kökü olmayan ikinci dereceden çarpanları (@prop:sgn-no-root) ekler. Kısım 3 bir bölümü çarpıma indirger (@prop:sgn-quotient). Kısım 4, kare almanın çözümleri ne zaman değiştirmediğini inceler (@prop:sgn-square, @prop:sgn-sqrt). Kısım 5'te uygulamalar ve bir kutunun en büyük hacminin ispatı vardır. Sık yapılan hatalar şunlardır: $r - x$ biçiminde bir çarpan (@pit:sgn-reversed-factor), gözden kaçan tek noktalık bir çözüm (@pit:sgn-lost-point), işareti bilinmeyen bir ifadeyle çarpma (@pit:sgn-multiply) ve negatif olabilen bir tarafın karesini alma (@pit:sgn-squaring). Bölüm 10 ve 11 gerekmez: bu bölüm kullandığı bütün işaret bilgilerini kendisi ispatlar.
 :::
 
 ## Hedefler
@@ -30,7 +30,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 2. bir işaret tablosu yapmak ve bir eşitsizliğin çözümlerini ondan okumak;
 3. tekrarlı köklü ve kökü olmayan ikinci dereceden çarpanlı polinom eşitsizliklerini çözmek;
 4. rasyonel eşitsizlikleri, işareti bilinmeyen bir ifadeyle çarpmadan çözmek;
-5. mutlak değerli ve kareköklü eşitsizlikleri, durumlara ayırarak ya da iki taraf negatif olmadığında karesini alarak çözmek;
+5. mutlak değerli ve kareköklü eşitsizlikleri, durumlara ayırarak ya da iki tarafın da sıfır veya pozitif olduğu yerde kare alarak çözmek;
 6. işaret tablolarını en geniş tanım kümelerini bulmak, grafikleri karşılaştırmak ve kutular ile çitler hakkındaki soruları cevaplamak için kullanmak.
 
 ## Başlamadan önce

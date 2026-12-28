@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 $$ 47 = 5 \cdot 9 + 2 \qquad \text{ve} \qquad 47 = 5 \cdot 8 + 7 $$
-eşitliklerinin ikisi de doğrudur. Ama yalnızca birincisi, 47'nin 5'e kalanlı bölünmesidir. İkincisinde 7, 5'ten küçük değildir, bu yüzden artan kısma bir 5 daha sığar (@fig:pdiv-number-line). Doğal sayılarda kural şudur: kalan en az 0'dır ve bölenden küçüktür. Bu kuralla bölüm ve kalan tektir.
+eşitliklerinin ikisi de doğrudur. Ama yalnızca birincisi, 47'nin 5'e kalanlı bölünmesidir. İkincisinde 7, 5'ten küçük değildir, bu yüzden artan kısma bir 5 daha sığar (@fig:pdiv-number-line). Doğal sayılarda kural şudur: kalan en az 0'dır ve bölenden küçüktür. Bu kurala uyan yalnızca bir bölüm ve bir kalan vardır.
 
 ::: figure fig:pdiv-number-line {fig=s17-pdiv-number-line width=1}
 47'yi 5'lik sıçramalarla yazmanın iki yolu. Dokuz sıçrama 2 bırakır ve bu 5'ten küçüktür. Sekiz sıçrama 7 bırakır ve 7'ye bir sıçrama daha sığar.
@@ -20,7 +20,7 @@ Polinomlarda artan kısmın büyüklüğü, onun derecesidir. Bu kısımda, Kıs
 ::: definition def:pdiv-quotient (Bölüm ve kalan)
 $p$ ve $d$ polinom olsun ve $d \ne 0$ olsun. $q$ ve $r$ polinomları şu koşulu sağlasın:
 $$ p = d\,q + r, \qquad r = 0 \ \text{ ya da } \ \text{(derece } r) < (\text{derece } d). $$
-O zaman $q$, $p$'nin $d$'ye bölünmesinin **bölüm**ü, $r$ ise **kalan**ıdır. $p$'ye *bölünen*, $d$'ye *bölen* diyoruz. $r = 0$ ise $p$, $d$'ye *bölünebilir* ve $d$, $p$'nin bir *çarpan*ıdır.
+O zaman $q$, $p$'nin $d$'ye bölünmesinin **bölüm**ü, $r$ ise **kalan**ıdır. $p$'ye *bölünen*, $d$'ye *bölen* diyoruz. $r = 0$ ise $p$, $d$'ye tam bölünür (kalansız bölünür) ve $d$, $p$'nin bir çarpanıdır. Okulda $p(x)$ polinomunun derecesi $\operatorname{der}[p(x)]$ ile gösterilir; buna göre koşul $\operatorname{der}[r(x)] < \operatorname{der}[d(x)]$ olur.
 :::
 
 Kalan bir sayı olabilir; Kısım 1'deki ilk bölmenin kalanı 3 gibi. Derecesi 2 olan bir bölen için kalanın derecesi 1 olabilir; @ex:pdiv-long-examples[(b)] içindeki $7 - 2x$ kalanı gibi.
@@ -30,7 +30,7 @@ $$ x^3 - 2x^2 - 5x + 6 = (x - 2)\left(x^2 - 4\right) + (-x - 2) $$
 eşitliği her $x$ için doğrudur. Ama $-x - 2$, $x - 2$'ye bölmenin kalanı değildir, çünkü derecesi olan 1, $x - 2$'nin derecesi olan 1'den küçük değildir. Yani $x^2 - 4$ bölüm değildir. Bölüm $x^2 - 5$, kalan $-4$'tür.
 :::
 
-@fig:pdiv-graphs kalanı iki grafik arasındaki fark olarak gösteriyor. $p = d\,q + r$ ise $p$'nin grafiği, her $x$ sayısı üzerinde, $d\,q$'nun grafiğinin $r(x)$ kadar üstündedir ($r(x) < 0$ ise altındadır).
+@fig:pdiv-graphs kalanı iki grafik arasındaki fark olarak gösteriyor. $p = d\,q + r$ ise $p$'nin grafiği, her $x$ sayısı üzerinde, $d\,q$'nun grafiğinin $r(x)$ kadar yukarısındadır ($r(x) < 0$ ise altındadır).
 
 ::: figure fig:pdiv-graphs {fig=s17-pdiv-graphs width=1}
 (a) $p(x) = x^3 - 2x^2 - 5x + 6$ ve $(x - 2)\left(x^2 - 5\right)$ grafikleri. Kalan $-4$'tür, bu yüzden birinci grafik, ikincinin 4 birim aşağı ötelenmiş hâlidir. (b) $2x^3 - 3x^2 + 4$ ve $\left(x^2 + 1\right)(2x - 3)$ grafikleri. Kalan $7 - 2x$'tir, bu yüzden fark $x$ ile değişir: $x = -1$ için 9, $x = 2$ için 3'tür.
@@ -45,7 +45,7 @@ Böyle yalnızca bir $q$, $r$ ikilisi vardır.
 :::
 
 ::: proof
-Varlık, uzun bölmeden gelir. @prop:pdiv-stops gereğince $p$'nin $d$'ye uzun bölmesi durur ve sonunda $p = d\,q + r$ olur; burada $r = 0$ ya da $r$'nin derecesi $d$'nin derecesinden küçüktür.
+Varlık, yazılı bölmeden gelir. @prop:pdiv-stops gereğince $p$'yi $d$'ye yazılı bölmeyle böldüğümüzde yöntem durur ve sonunda $p = d\,q + r$ olur; burada $r = 0$ ya da $r$'nin derecesi $d$'nin derecesinden küçüktür.
 
 Teklik için $n$, $d$'nin derecesi olsun ve iki ikilinin de koşulu sağladığını varsayalım:
 $$ p = d\,q_1 + r_1 \qquad \text{ve} \qquad p = d\,q_2 + r_2, $$
@@ -100,7 +100,7 @@ $p$ ve $d$, katsayıları tam sayı olan polinomlar olsun ve $d$ monik olsun. O 
 :::
 
 ::: proof
-$p$'nin $d$'ye uzun bölmesine bakalım. Başlangıçta ara kalan $r = p$'dir ve katsayıları tam sayıdır. Bir adımdan önce $r$'nin katsayılarının tam sayı olduğunu ve baş teriminin $ax^k$ olduğunu varsayalım. O zaman $a$ bir tam sayıdır. $d$'nin baş terimi $x^n$'dir, bu yüzden bölümün yeni terimi $m = \frac{a}{1}x^{k - n} = ax^{k - n}$ olur ve katsayısı tam sayıdır. $m\,d$ çarpımının katsayıları tam sayıdır, çünkü her katsayısı tam sayı çarpımlarının toplamıdır. Yani yeni ara kalan $r - m\,d$ de tam sayı katsayılıdır.
+$p$'yi $d$'ye yazılı bölmeyle bölelim. Başlangıçta ara kalan $r = p$'dir ve katsayıları tam sayıdır. Bir adımdan önce $r$'nin katsayılarının tam sayı olduğunu ve baş teriminin $ax^k$ olduğunu varsayalım. O zaman $a$ bir tam sayıdır. $d$'nin baş terimi $x^n$'dir, bu yüzden bölümün yeni terimi $m = \frac{a}{1}x^{k - n} = ax^{k - n}$ olur ve katsayısı tam sayıdır. $m\,d$ çarpımının katsayıları tam sayıdır, çünkü her katsayısı tam sayı çarpımlarının toplamıdır. Yani yeni ara kalan $r - m\,d$ de tam sayı katsayılıdır.
 
 Böylece her ara kalanın ve bölümün her yeni teriminin katsayıları tam sayıdır. @thm:pdiv-division gereğince sonuçtaki $q$ ve $r$, bölüm ve kalandır.
 :::
@@ -108,8 +108,8 @@ Böylece her ara kalanın ve bölümün her yeni teriminin katsayıları tam say
 Koşul yeterlidir ama gerekli değildir: $2x - 1$ monik olmadığı hâlde $6x^3 + x^2 - 4x + 1 = (2x - 1)\left(3x^2 + 2x - 1\right)$ olur. Bölüm 9, tam sayı katsayılı polinomların köklerini bulmak için @prop:pdiv-integer önermesini kullanır.
 
 ::: check chk:pdiv-theorem
-1. $x^3 + x = \left(x^2 + 1\right) \cdot x + 0$ kalanlı bir bölme midir? $x^3 + x$'in $x^2 + 1$'e bölümü ve kalanı nedir?
-2. $x^4 + 3$'ün $x^2 - 1$'e bölümünü ve kalanını uzun bölme yapmadan bulun.
+1. $x^3 + x = \left(x^2 + 1\right) \cdot x + 0$ eşitliği, bölme teoreminin koşullarını sağlar mı? $x^3 + x$'in $x^2 + 1$'e bölümü ve kalanı nedir?
+2. $x^4 + 3$'ün $x^2 - 1$'e bölümünü ve kalanını yazılı bölme yapmadan bulun.
 3. Derecesi 7 ve baş katsayısı 6 olan bir polinom, derecesi 3 ve baş katsayısı 2 olan bir polinoma bölünüyor. Bölümün derecesini ve baş katsayısını verin.
 4. $x + 5$, $x^2 + 1$'e bölmenin kalanı olabilir mi? $x - 1$'e bölmenin kalanı olabilir mi?
 :::

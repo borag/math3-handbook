@@ -7178,7 +7178,7 @@
   term:
     en: long division of polynomials
     vi: phép chia đa thức
-    tr: polinom bölmesi
+    tr: polinomlarda yazılı bölme
   home: S17/07-dividing-polynomials/01-pdiv-long
   prerequisites: [polynomial]
 - id: polynomial-quotient
@@ -7317,7 +7317,7 @@
   term:
     en: depressed cubic
     vi: phương trình bậc ba thu gọn
-    tr: indirgenmiş kübik
+    tr: indirgenmiş üçüncü dereceden polinom
   forms:
     en: [depressed cubics]
   home: S17/09-rational-roots/05-rrt-cubics

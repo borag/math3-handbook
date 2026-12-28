@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık bütün parçalar elimizde: tanım kümesi ve boşluklar, yönleriyle birlikte düşey asimptotlar, uzaktaki asimptot ve kökler. Bir olgu daha bunları birbirine bağlar: bir rasyonel fonksiyon da, bir polinom gibi, komşu özel sayılar arasında işaretini korur.
+Artık bütün parçalar elimizde: tanım kümesi ve boşluklar, yönleriyle birlikte düşey asimptotlar, uzaktaki asimptot ve kökler. Bir sonuç daha bunları birbirine bağlar: bir rasyonel fonksiyon da, bir polinom gibi, komşu özel sayılar arasında işaretini korur.
 
 ## Bir rasyonel fonksiyonun işaret tablosu
 
@@ -20,14 +20,14 @@ $$ f(x) = \frac{p(x)}{q(x)} = \frac{p(x)\,q(x)}{q(x)^2}. $$
 Yani $f(x)$, $p(x)\,q(x)$ polinomunun işaretini taşır. $p$ ile $q$'nun ortak kökü olmadığından $pq$'nun gerçek kökleri listedeki sayılardır ve her birinin katlılığı, $p$'deki ya da $q$'daki katlılığıdır. $pq$ polinomu @thm:pgr-sign-between içindeki biçimde bir çarpımdır, bu yüzden aralıkların her birinde sabit işaretlidir. @thm:pgr-cross-touch gereğince işareti, katlılığı tek olan bir kökte değişir, katlılığı çift olan bir kökte aynı kalır.
 :::
 
-Yani bir rasyonel fonksiyonun işaret tablosu, Bölüm 10'daki gibi yapılır; tabloya payın kökleri ve paydanın kökleri yazılır. Son sayının sağında işaret, baş katsayıların bölümünün işaretidir. Payın köklerinde değer 0'dır, paydanın köklerinde ise değer yoktur.
+Yani bir rasyonel fonksiyonun işaret tablosu, Bölüm 10'daki gibi yapılır; tabloya payın kökleri ve paydanın kökleri yazılır. Son sayının sağında işaret, baş katsayıların bölümünün işaretidir. Payın tanım kümesindeki köklerinde değer 0'dır; paydanın köklerinde ve boşluk noktalarında ise fonksiyon tanımsızdır.
 
 ## Kabaca çizim yöntemi
 
 Bir $f = \frac pq$ rasyonel fonksiyonunun grafiğini kabaca çizmek için:
 
 1. $p$'yi ve $q$'yu çarpanlarına ayırın. Tanım kümesini yazın. Ortak çarpanları sadeleştirin ve boşlukları işaretleyin (@thm:rfn-hole-or-asymptote).
-2. 0 tanım kümesindeyse $y$-kesenini, yani $f(0)$'ı, ayrıca yeni payın kökleri olan $x$-kesenlerini bulun.
+2. 0 tanım kümesindeyse $y$-kesenini, yani $f(0)$'ı bulun. $x$-kesenlerini de bulun: bunlar, yeni payın tanım kümesinde bulunan kökleridir.
 3. Yeni paydanın kökleri olan düşey asimptotları çizin. Her iki yandaki yönü bulun (@thm:rfn-vertical).
 4. Yatay ya da eğik asimptotu (@thm:rfn-horizontal, @thm:rfn-slant), grafiğin onun hangi yanında kaldığını ve asimptotla kesiştiği noktaları bulun.
 5. Bir işaret tablosu yapın (@thm:rfn-sign).
@@ -51,9 +51,9 @@ $f(x) = \frac{x - 1}{x^2 - 4}$ fonksiyonunun grafiğini kabaca çizin.
 ::: example ex:rfn-sketch-two (Bir çift fonksiyon)
 $f(x) = \frac{x^2}{x^2 - 1}$ fonksiyonunun grafiğini kabaca çizin.
 
-Fonksiyon çifttir, yani grafik $y$ eksenine göre simetriktir. Tanım kümesi $x \ne \pm 1$ olan bütün $x$ sayılarıdır ve boşluk yoktur. Tek kök 0'dır ve çift katlıdır, bu yüzden grafik $x$ eksenine orijinde değer. 1'de $k = 1$ ve $\frac{p(1)}{s(1)} = \frac12 > 0$: sağda yukarı, solda aşağı. Simetri gereği grafik $x = -1$'in solunda yukarı, sağında aşağı gider. Dereceler eşittir, bu yüzden yatay asimptot $y = 1$'dir ve fark şudur:
+Fonksiyon çifttir, yani grafik $y$ eksenine göre simetriktir. Tanım kümesi $x \ne \pm 1$ olan bütün $x$ sayılarıdır ve boşluk yoktur. Tek kök 0'dır ve iki katlıdır, bu yüzden grafik $x$ eksenine orijinde değer. 1'de $k = 1$ ve $\frac{p(1)}{s(1)} = \frac12 > 0$: sağda yukarı, solda aşağı. Simetri gereği grafik $x = -1$'in solunda yukarı, sağında aşağı gider. Dereceler eşittir, bu yüzden yatay asimptot $y = 1$'dir ve fark şudur:
 $$ f(x) - 1 = \frac{1}{x^2 - 1}. $$
-Bu ifade $|x| > 1$ için pozitif, $|x| < 1$ için negatiftir. Yani dış kollar $y = 1$ doğrusunun üstünde, orta kol altında kalır. Tablodaki sayılar $-1$, 0 ve 1 olmak üzere işaret tablosu $+$, $-$, $-$, $+$'dır ve çift katlı kök 0'da işaret değişmez.
+Bu ifade $|x| > 1$ için pozitif, $|x| < 1$ için negatiftir. Yani dış kollar $y = 1$ doğrusunun yukarısında, orta kol altında kalır. Tablodaki sayılar $-1$, 0 ve 1 olmak üzere işaret tablosu $+$, $-$, $-$, $+$'dır ve iki katlı kök 0'da işaret değişmez.
 
 Orta kol $x = -1$ boyunca aşağıdan çıkar, orijinde eksene değer ve $x = 1$ boyunca yeniden aşağı gider. $|x| < 1$ için $f(x) \le 0$'dır ve eşitlik yalnızca 0'da sağlanır, bu yüzden orijin orta kolun en yüksek noktasıdır.
 :::
@@ -61,11 +61,11 @@ Orta kol $x = -1$ boyunca aşağıdan çıkar, orijinde eksene değer ve $x = 1$
 ::: example ex:rfn-sketch-slant (Eğik asimptot, bir tepe ve bir çukur)
 $f(x) = \frac{x^2}{x - 1}$ fonksiyonunun grafiğini kabaca çizin.
 
-Tanım kümesi $x \ne 1$ olan bütün $x$ sayılarıdır. 0 kökü çift katlıdır, bu yüzden grafik $x$ eksenine orijinde değer. 1'de $p(1) = 1 > 0$ ve $k = 1$: sağda yukarı, solda aşağı. Bölme $x^2 = (x - 1)(x + 1) + 1$ verir, yani şu eşitlik vardır:
+Tanım kümesi $x \ne 1$ olan bütün $x$ sayılarıdır. 0 kökü iki katlıdır, bu yüzden grafik $x$ eksenine orijinde değer. 1'de $p(1) = 1 > 0$ ve $k = 1$: sağda yukarı, solda aşağı. Bölme $x^2 = (x - 1)(x + 1) + 1$ verir, yani şu eşitlik vardır:
 $$ f(x) = x + 1 + \frac{1}{x - 1}. $$
-$y = x + 1$ doğrusu eğik asimptottur. Grafik 1'in sağında bu doğrunun üstünde, solunda altında kalır. İşaret tablosu: $(-\infty, 0)$ ve $(0, 1)$ üzerinde $-$, $(1, \infty)$ üzerinde $+$.
+$y = x + 1$ doğrusu eğik asimptottur. Grafik 1'in sağında bu doğrunun yukarısında, solunda altında kalır. İşaret tablosu: $(-\infty, 0)$ ve $(0, 1)$ üzerinde $-$, $(1, \infty)$ üzerinde $+$.
 
-Sağ koldaki çukuru bulmak için, @ex:rfn-x-plus içindeki gibi, çift katlı bir kök ararız:
+Sağ koldaki çukuru bulmak için, @ex:rfn-x-plus içindeki gibi, iki katlı bir kök ararız:
 $$ f(x) - 4 = \frac{x^2 - 4x + 4}{x - 1} = \frac{(x - 2)^2}{x - 1}. $$
 $x > 1$ için bu ifade en az 0'dır ve eşitlik yalnızca $x = 2$'de sağlanır. Yani $(2, 4)$ sağ kolun en alçak noktasıdır. $x < 1$ için $f(x) = \frac{x^2}{x - 1} \le 0$'dır ve eşitlik yalnızca 0'da sağlanır, bu yüzden orijin sol kolun en yüksek noktasıdır. Görüntü kümesi $(-\infty, 0] \cup [4, \infty)$'dur (@fig:rfn-bottom).
 :::
@@ -85,7 +85,7 @@ $\frac{x - 1}{x^2 - 4}$ fonksiyonunun sağ kolunu orta koluna $x = 2$ üzerinden
 :::
 
 ::: check chk:rfn-sketch
-1. $\frac{x + 3}{x - 1}$ fonksiyonunun grafiğini kabaca çizin. Merkezini, kesişimlerini ve görüntü kümesini yazın.
+1. $\frac{x + 3}{x - 1}$ fonksiyonunun grafiğini kabaca çizin. Merkezini, eksenleri kestiği noktaları ve görüntü kümesini yazın.
 2. $\frac{x}{x^2 - 1}$ için bir işaret tablosu yapın ve grafiğini kabaca çizin. Grafiğin hangi simetrisi vardır?
 3. Grafiğinin düşey asimptotları $x = \pm 2$, yatay asimptotu $y = 3$ olan ve grafiği $x$ eksenine orijinde değen bir rasyonel fonksiyon bulun.
 :::

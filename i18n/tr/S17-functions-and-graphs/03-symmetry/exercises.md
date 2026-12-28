@@ -85,7 +85,7 @@ $f$ tek, $g$ çift olsun. İkisinin de tanım kümesi $\mathbb{R}$ olsun ve her 
 ::: exercise exr:eo-of-square {level=2}
 (a) $h$, tanım kümesi $[0, \infty)$ olan bir fonksiyon olsun ve her gerçek $x$ için $f(x) = h(x^2)$ olsun. $f$'nin çift olduğunu gösterin.
 
-(b) (a) şıkkını kullanarak $\sqrt{x^2 + 1}$ ve $(x^2 - 3)^3$ fonksiyonlarının çift olduğunu gösterin.
+(b) (a) maddesini kullanarak $\sqrt{x^2 + 1}$ ve $(x^2 - 3)^3$ fonksiyonlarının çift olduğunu gösterin.
 
 (c) $y = x^2(x + 2)^2$ grafiğinin $x = -1$ doğrusuna göre simetrik olduğunu gösterin. $x = t - 1$ yazın.
 :::
@@ -109,7 +109,7 @@ $f$'nin tanım kümesi $\mathbb{R}$ olsun.
 :::
 
 ::: exercise exr:eo-general-cubic {level=3}
-$a \ne 0$ olsun. $y = ax^3 + bx^2 + cx + d$ grafiğinin, birinci koordinatı $-\frac{b}{3a}$ olan noktaya göre simetrik olduğunu gösterin.
+$a \ne 0$ olsun. $y = ax^3 + bx^2 + cx + d$ grafiğinin, bu grafiğin birinci koordinatı $-\frac{b}{3a}$ olan noktasına göre simetrik olduğunu gösterin.
 :::
 
 ::: exercise exr:eo-parabola-no-centre {level=3}
@@ -125,14 +125,14 @@ Euler, 1727 tarihli bir makalesinde $x$ yerine $-x$ konunca değişmeyen fonksiy
 
 (a) Her $x$ için $f(x) + 2f(-x) = x^2 + x$ olacak biçimde, tanım kümesi $\mathbb{R}$ olan bütün $f$ fonksiyonlarını bulun. $f = E + O$ yazın ve @thm:eo-split kullanın.
 
-(b) $h$'nin tanım kümesi $\mathbb{R}$ olsun ve $a$, $a \ne 1$ ve $a \ne -1$ olan bir sayı olsun. Her $x$ için $f(x) + a f(-x) = h(x)$ eşitliğini sağlayan tek bir $f$ fonksiyonu olduğunu gösterin.
+(b) $h$'nin tanım kümesi $\mathbb{R}$ olsun ve $a$, $a \ne 1$ ve $a \ne -1$ olan bir sayı olsun. Her $x$ için $f(x) + a f(-x) = h(x)$ eşitliğini sağlayan bir ve yalnız bir $f$ fonksiyonu olduğunu gösterin.
 
 (c) $a = 1$ için, $f(x) + f(-x) = h(x)$ denkleminin çözümünün yalnızca $h$ çift olduğunda var olduğunu gösterin. $h$ çift olduğunda birçok çözüm bulun.
 :::
 
 ## Konuşalım
 
-1. “Çift” ve “tek” sözcükleri kuvvetlerin üslerinden gelir. @prop:eo-rules içindeki kurallar, çift ve tek tam sayıları toplama ve çarpma kurallarına neden benzer? Benzetme nerede bozulur?
+1. “Çift” ve “tek” sözcükleri kuvvetlerin üslerinden gelir. @prop:eo-rules içindeki çarpma kuralları, çift ve tek tam sayıları toplama kurallarına neden benzer? Benzetme nerede bozulur?
 2. Çift bir fonksiyonun tanım kümesi neden simetrik olmalıdır? Çift bir fonksiyonun formülünün, simetrik olmayan bir tanım kümesinde kullanıldığı bir örnek bulun.
 3. Bir sınıf arkadaşınız şöyle diyor: “Fonksiyon çift değil, o hâlde tektir.” Hatayı arkadaşınıza açıklayın.
-4. Bölüm 1 ve 2'deki grafiklere bakın. Hangilerinin bir ayna doğrusu ya da merkezi var? Bunu formülden nasıl görebilirsiniz?
+4. Bölüm 1 ve 2'deki grafiklere bakın. Hangilerinin bir simetri doğrusu ya da merkezi var? Bunu formülden nasıl görebilirsiniz?

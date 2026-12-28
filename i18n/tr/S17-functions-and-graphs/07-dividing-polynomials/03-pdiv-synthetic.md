@@ -8,26 +8,28 @@ reviewed_by: ""
 
 S15, Bölüm 3'te $p(x) = 2x^3 - 5x^2 + x - 4$ polinomunun $x = 3$ için değerini Horner şemasıyla bulmuştuk (@ex:poly-value). 2 ile başlayın, 3 ile çarpın ve sonraki katsayıyı ekleyin, bunu tekrar tekrar yapın:
 $$ 2, \qquad 2 \cdot 3 - 5 = 1, \qquad 1 \cdot 3 + 1 = 4, \qquad 4 \cdot 3 - 4 = 8. $$
-Şimdi aynı $p(x)$ polinomunu $x - 3$ ile uzun bölmeyle bölün. Bölüm $2x^2 + x + 4$, kalan 8'dir:
+Şimdi aynı $p(x)$ polinomunu $x - 3$'e yazılı bölmeyle bölün. Bölüm $2x^2 + x + 4$, kalan 8'dir:
 $$ 2x^3 - 5x^2 + x - 4 = (x - 3)\left(2x^2 + x + 4\right) + 8. $$
 Horner şemasındaki 2, 1, 4 ve 8 sayıları bölümün ve kalanın katsayılarıdır (@fig:pdiv-compare). Bu kısımda bunun nedenini görüyoruz ve $x - a$ ile bölmek için kısa bir yol elde ediyoruz.
 
 ::: figure fig:pdiv-compare {fig=s17-pdiv-compare width=1}
-$2x^3 - 5x^2 + x - 4$ polinomunun $x - 3$ ile iki kez bölünmesi. (a) Uzun bölme: işaretli terimler, ara kalanların baş terimleridir; katsayılar 2, 1, 4 ve kalan 8'dir. (b) Horner yöntemi yalnızca bu sayıları tek satırda tutar.
+$2x^3 - 5x^2 + x - 4$ polinomunun $x - 3$'e iki ayrı yolla bölünmesi. (a) Yazılı bölme: işaretli terimler, ara kalanların baş terimleridir; katsayılar 2, 1, 4 ve kalan 8'dir. (b) Horner yöntemi yalnızca bu sayıları tek satırda tutar.
 :::
 
-## $x - a$ ile uzun bölmenin bir adımı
+## $x - a$ ile yazılı bölmenin bir adımı
 
-$x - a$ ile uzun bölmenin bir adımına bakın. Ara kalan $c\,x^k + e\,x^{k-1} + (\text{daha düşük terimler})$ olsun. Bölümün yeni terimi $c\,x^{k-1}$'dir ve çarpım $c\,x^{k-1}(x - a) = c\,x^k - ac\,x^{k-1}$ olur. Bunu çıkarırız:
+$x - a$ ile yazılı bölmenin bir adımına bakın. Ara kalan $c\,x^k + e\,x^{k-1} + (\text{daha düşük terimler})$ olsun. Bölümün yeni terimi $c\,x^{k-1}$'dir ve çarpım $c\,x^{k-1}(x - a) = c\,x^k - ac\,x^{k-1}$ olur. Bunu çıkarırız:
 $$ \left(c\,x^k + e\,x^{k-1} + \cdots\right) - \left(c\,x^k - ac\,x^{k-1}\right) = (e + ac)\,x^{k-1} + \cdots. $$
-Daha düşük terimler değişmez. Yani her adımda yeni baş katsayı, eski sonraki katsayı ile $a$ çarpı eski baş katsayının toplamıdır. Bu, Horner şemasının adımıdır: $a$ ile çarpın ve sonraki katsayıyı ekleyin. Uzun bölmenin geri kalanı yalnızca terimleri kopyalar, bu yüzden onu atlayabiliriz.
+Daha düşük terimler değişmez. Yani her adımda $x^{k-1}$ teriminin yeni katsayısı, eski katsayısı ile eski baş katsayının $a$ katının toplamıdır. Bu sayı 0 da olabilir. Bu, Horner şemasının adımıdır: $a$ ile çarpın ve sonraki katsayıyı ekleyin. Yazılı bölmenin geri kalanı yalnızca terimleri kopyalar, bu yüzden onu atlayabiliriz.
 
 ## Yöntem
 
 ::: definition def:pdiv-synthetic (Horner yöntemi)
 $p(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0$, derecesi $n \ge 1$ olan bir polinom ve $a$ bir sayı olsun. $p$ polinomunun $x - a$ polinomuna bölünmesinde **Horner yöntemi**, $b_{n-1}, b_{n-2}, \ldots, b_0$ ve $r$ sayılarını şu kuralla hesaplar:
-$$ b_{n-1} = a_n, \qquad b_{k-1} = a_k + a\,b_k \ \text{ şu değerler için: } k = n - 1, \ldots, 1, \qquad r = a_0 + a\,b_0. $$
+$$ b_{n-1} = a_n, \qquad b_{k-1} = a_k + a\,b_k \ \text{ burada } k = n - 1, \ldots, 1, \qquad r = a_0 + a\,b_0. $$
 :::
+
+Bu yönteme sentetik bölme de denir.
 
 Kâğıt üzerinde $p$'nin katsayılarını bir satıra, $a$'yı da soluna yazarız (@fig:pdiv-synthetic). İlk sayı aşağı iner. Sonra alt satırdaki her sayıyı $a$ ile çarpar, çarpımı sonraki katsayının altına yazar ve sütunu toplarız.
 
@@ -56,12 +58,12 @@ Yani $(x - a)\,q(x) = p(x) - r$, başka bir deyişle $p(x) = (x - a)\,q(x) + r$ 
 $$ 1, \quad 0 + 2 \cdot 1 = 2, \quad 0 + 2 \cdot 2 = 4, \quad 0 + 2 \cdot 4 = 8, \quad -16 + 2 \cdot 8 = 0. $$
 Yani $x^4 - 16 = (x - 2)\left(x^3 + 2x^2 + 4x + 8\right)$ ve kalan 0'dır.
 
-(b) Bölümün açılışı. $x^3 - 2x^2 - 5x + 6$ ve $a = 3$ için alt satır $1, 1, -2, 0$'dır: bölüm $x^2 + x - 2$, kalan 0'dır. $a = 2$ için alt satır $1, 0, -5, -4$'tür: bölüm $x^2 + 0x - 5 = x^2 - 5$, kalan $-4$'tür.
+(b) Şekil 7.1 içindeki iki bölme. $x^3 - 2x^2 - 5x + 6$ ve $a = 3$ için alt satır $1, 1, -2, 0$'dır: bölüm $x^2 + x - 2$, kalan 0'dır. $a = 2$ için alt satır $1, 0, -5, -4$'tür: bölüm $x^2 + 0x - 5 = x^2 - 5$, kalan $-4$'tür.
 :::
 
 ## $ax - b$ ile bölme
 
-$2x - 1$ ile bölmek için $2x - 1 = 2\left(x - \frac{1}{2}\right)$ yazın. $x - \frac{1}{2}$ polinomuna Horner yöntemiyle böleriz, sonra 2 çarpanını taşırız.
+$2x - 1$ ile bölmek için $2x - 1 = 2\left(x - \frac{1}{2}\right)$ yazın. Önce $x - \frac{1}{2}$'ye Horner yöntemiyle böleriz, sonra bulduğumuz bölümü 2'ye böleriz. Kalan değişmez.
 
 ::: proposition prop:pdiv-linear-divisor (Birinci dereceden bir polinomla bölme)
 $a \ne 0$ olsun ve $Q$ ile $r$, $p$'nin $x - \frac{b}{a}$ ile bölümünden bölüm ve kalan olsun. O zaman $p$'nin $ax - b$ ile bölümü $\frac{1}{a}Q$'dur ve kalan aynı $r$ sayısıdır.
@@ -77,13 +79,13 @@ $$ 6, \quad 1 + \tfrac{1}{2} \cdot 6 = 4, \quad -4 + \tfrac{1}{2} \cdot 4 = -2, 
 Yani $Q = 6x^2 + 4x - 2$ ve $r = 0$. $2x - 1$ ile bölümün sonucu $\frac{1}{2}Q = 3x^2 + 2x - 1$'dir.
 :::
 
-Horner yöntemi yalnızca $x - a$ biçimindeki bir bölenle ya da yukarıdaki adımla $ax - b$ biçimindeki bir bölenle çalışır. $x^2 + 1$ gibi derecesi 2 olan bir bölen için uzun bölme kullanırız.
+Horner yöntemi yalnızca $x - a$ biçimindeki bir bölenle ya da yukarıdaki adımla $ax - b$ biçimindeki bir bölenle çalışır. $x^2 + 1$ gibi derecesi 2 olan bir bölen için yazılı bölme kullanırız.
 
 ::: pitfall pit:pdiv-synthetic-sign
 $x + 2$ böleni için soldaki sayı 2 değil $-2$'dir, çünkü $x + 2 = x - (-2)$. 2 ile $x - 2$'ye bölmüş olursunuz. Ayrıca eksik her kuvvet için bir 0 yazın. $x^4 - 16$ için üst satır $1, -16$ değil, $1, 0, 0, 0, -16$'dır.
 :::
 
-Alt satırın son sayısı $r = a_0 + a\,b_0$'dır. Horner şemasında bu, $p(a)$ değeridir. Yani $p$'nin $x - a$ ile bölümünden kalan, $p$'nin $a$'daki değeridir. Bölüm 8 bu olgudan başlar.
+Alt satırın son sayısı $r = a_0 + a\,b_0$'dır. Horner şemasında bu, $p(a)$ değeridir. Yani $p$'nin $x - a$ ile bölümünden kalan, $p$'nin $a$'daki değeridir. Bölüm 8 bu sonuçla başlar.
 
 ::: check chk:pdiv-synthetic
 1. $x^3 + 4x^2 - 3x - 10$ polinomunu $x - 2$'ye Horner yöntemiyle bölün.

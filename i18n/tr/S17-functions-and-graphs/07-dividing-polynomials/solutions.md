@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pdiv-theorem
-1. Evet: 0 kalanına izin verilir. Bölüm $x$, kalan 0'dır; yani $x^3 + x$, $x^2 + 1$ ile bölünebilir.
+1. Evet: kalan 0 olabilir. Bu, kalansız bir bölmedir. Bölüm $x$, kalan 0'dır; yani $x^3 + x$, $x^2 + 1$ polinomuna tam bölünür.
 2. $\left(x^2 - 1\right)\left(x^2 + 1\right) = x^4 - 1$ olduğundan $x^4 + 3 = \left(x^2 - 1\right)\left(x^2 + 1\right) + 4$ olur. Bölüm $x^2 + 1$, kalan 4'tür.
 3. @prop:pdiv-quotient-degree uyarınca derece $7 - 3 = 4$, baş katsayı $\frac{6}{2} = 3$'tür.
 4. $x^2 + 1$ için evet, çünkü derecesi olan 1, 2'den küçüktür. $x - 1$ için hayır, çünkü $x - 1$ ile bölmenin kalanı 0'dır ya da derecesi 0'dır.
@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:pdiv-gcd
 1. $x^2 + x - 2 = 1 \cdot \left(x^2 - 1\right) + (x - 1)$ ve $x^2 - 1 = (x + 1)(x - 1) + 0$. Yani en büyük ortak bölen $x - 1$'dir.
-2. Aynı yöntemle: $x^2 - 5x + 6 = 1 \cdot \left(x^2 - 7x + 12\right) + (2x - 6)$ ve $x^2 - 7x + 12 = (x - 3)(x - 4)$, $2x - 6 = 2(x - 3)$ ile bölünebilir. Yani en büyük ortak bölen $x - 3$'tür ve tek ortak kök 3'tür.
+2. Aynı yöntemle: $x^2 - 5x + 6 = 1 \cdot \left(x^2 - 7x + 12\right) + (2x - 6)$ ve $x^2 - 7x + 12 = (x - 3)(x - 4)$, $2x - 6 = 2(x - 3)$ polinomuna tam bölünür. Yani en büyük ortak bölen $x - 3$'tür ve tek ortak kök 3'tür.
 3. Doğru, @prop:pdiv-common-roots uyarınca: bir ortak kök, en büyük ortak bölen olan 1'in de kökü olurdu, ama 1'in kökü yoktur.
 4. Hayır. Bu, en büyük dereceli bir ortak bölendir ama monik değildir. En büyük ortak bölen $x - 1$'dir.
 :::
@@ -100,7 +100,7 @@ Bölenin derecesi 2'dir, bu yüzden kalan 0'dır ya da derecesi 0 veya 1'dir. Ya
 :::
 
 ::: solution exr:pdiv-two-ways
-Uzun bölme: ara kalanlar $2x^2 + 3x + 5$, $x + 5$ ve 4'tür. $a = -1$ ile Horner yöntemi: üst satır $1, 3, 3, 5$, alt satır $1, 2, 1, 4$. Açılım: $(x + 1)^3 = x^3 + 3x^2 + 3x + 1$, yani $x^3 + 3x^2 + 3x + 5 = (x + 1)(x + 1)^2 + 4$. Üçü de $x^2 + 2x + 1$ bölümünü ve 4 kalanını verir. Polinom bir küpe yakın olduğu için burada en hızlısı açılımdır.
+Yazılı bölme: ara kalanlar $2x^2 + 3x + 5$, $x + 5$ ve 4'tür. $a = -1$ ile Horner yöntemi: üst satır $1, 3, 3, 5$, alt satır $1, 2, 1, 4$. Açılım: $(x + 1)^3 = x^3 + 3x^2 + 3x + 1$, yani $x^3 + 3x^2 + 3x + 5 = (x + 1)(x + 1)^2 + 4$. Üçü de $x^2 + 2x + 1$ bölümünü ve 4 kalanını verir. Polinom bir küpe yakın olduğu için burada en hızlısı açılımdır.
 :::
 
 ::: solution exr:pdiv-find-k
@@ -130,15 +130,15 @@ Fark $\left(x^3 - 3x + 2\right) - \left(x^3 - x^2 - x + 1\right) = x^2 - 2x + 1$
 :::
 
 ::: hint exr:pdiv-same-remainder
-$p = d\,q_1 + r_1$ ve $s = d\,q_2 + r_2$ yazın. Sonra $p - s = d\,(q_1 - q_2) + (r_1 - r_2)$ olur ve $r_1 - r_2$ ya 0'dır ya da derecesi $d$'nin derecesinden küçüktür. @thm:pdiv-division içindeki teklik özelliği uyarınca $r_1 - r_2$, $p - s$ polinomunun kalanıdır. Yani $p - s$, ancak ve ancak $r_1 - r_2 = 0$ ise $d$ ile bölünebilir.
+$p = d\,q_1 + r_1$ ve $s = d\,q_2 + r_2$ yazın. Sonra $p - s = d\,(q_1 - q_2) + (r_1 - r_2)$ olur ve $r_1 - r_2$ ya 0'dır ya da derecesi $d$'nin derecesinden küçüktür. @thm:pdiv-division içindeki teklik özelliği uyarınca $r_1 - r_2$, $p - s$ polinomunun kalanıdır. Yani $p - s$, ancak ve ancak $r_1 - r_2 = 0$ ise $d$ polinomuna tam bölünür.
 :::
 
 ::: solution exr:pdiv-high-power
-$y = x^2$ ile $x^{100} - 1 = y^{50} - 1$ polinomu $y - 1 = x^2 - 1$ ile bölünebilir. Yani bir $Q$ polinomu için $x^{100} = \left(x^2 - 1\right)Q(x) + 1$ olur. Kalan 1'dir. Sonra $x^{101} = \left(x^2 - 1\right)x\,Q(x) + x$, yani $x^{101}$'in kalanı $x$'tir.
+$y = x^2$ ile $x^{100} - 1 = y^{50} - 1$ polinomu $y - 1 = x^2 - 1$ polinomuna tam bölünür. Yani bir $Q$ polinomu için $x^{100} = \left(x^2 - 1\right)Q(x) + 1$ olur. Kalan 1'dir. Sonra $x^{101} = \left(x^2 - 1\right)x\,Q(x) + x$, yani $x^{101}$'in kalanı $x$'tir.
 :::
 
 ::: solution exr:pdiv-find-ab
-$x^4 + 0x^3 + ax^2 + 0x + b$ polinomunun $x^2 + x + 1$ ile uzun bölmesi bölümün $x^2$, $-x$ ve $a$ terimlerini, ara kalanları da $-x^3 + (a - 1)x^2 + b$, sonra $ax^2 + x + b$, sonra $(1 - a)x + (b - a)$ olarak verir. Bölme, ancak ve ancak $1 - a = 0$ ve $b - a = 0$ ise geriye bir şey bırakmaz. Yani $a = 1$ ve $b = 1$.
+$x^4 + 0x^3 + ax^2 + 0x + b$ polinomunu $x^2 + x + 1$'e yazılı bölmeyle bölmek, bölümün $x^2$, $-x$ ve $a$ terimlerini, ara kalanları da $-x^3 + (a - 1)x^2 + b$, sonra $ax^2 + x + b$, sonra $(1 - a)x + (b - a)$ olarak verir. Bölme, ancak ve ancak $1 - a = 0$ ve $b - a = 0$ ise geriye bir şey bırakmaz. Yani $a = 1$ ve $b = 1$.
 :::
 
 ::: solution exr:pdiv-combination
@@ -156,9 +156,9 @@ Yani $u(x) = \frac{1}{2}$ ve $v(x) = -\frac{1}{2}(x - 1)$ uygundur.
 :::
 
 ::: solution exr:pdiv-cube-trick
-$x^3 - 1 = (x - 1)\left(x^2 + x + 1\right)$ ve $y^k - 1$ polinomu $y - 1$ ile bölünebildiği için her $x^{3k} - 1$, $x^2 + x + 1$ ile bölünebilir. Şimdi şunu yazın:
+$x^3 - 1 = (x - 1)\left(x^2 + x + 1\right)$ ve $y^k - 1$ polinomu $y - 1$ polinomuna tam bölündüğü için her $x^{3k} - 1$, $x^2 + x + 1$ polinomuna tam bölünür. Şimdi şunu yazın:
 $$ x^{100} = x\left(x^{99} - 1\right) + x, \quad x^{50} = x^2\left(x^{48} - 1\right) + x^2, \quad x^{10} = x\left(x^9 - 1\right) + x. $$
-99, 48 ve 9 sayıları 3'ün katı olduğundan parantezler $x^2 + x + 1$ ile bölünebilir. Yani
-$$ x^{100} + x^{50} + x^{10} + 1 = (\text{şunun bir katı: } x^2 + x + 1) + x + x^2 + x + 1 = (\text{şunun bir katı: } x^2 + x + 1) + \left(x^2 + x + 1\right) + x. $$
+99, 48 ve 9 sayıları 3'ün katı olduğundan parantezler $x^2 + x + 1$ polinomuna tam bölünür. Yani
+$$ x^{100} + x^{50} + x^{10} + 1 = (\text{şu polinomun bir katı: } x^2 + x + 1) + x + x^2 + x + 1 = (\text{şu polinomun bir katı: } x^2 + x + 1) + \left(x^2 + x + 1\right) + x. $$
 Kalan $x$'tir, çünkü derecesi olan 1, 2'den küçüktür.
 :::

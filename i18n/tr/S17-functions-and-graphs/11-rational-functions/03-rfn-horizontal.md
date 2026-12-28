@@ -12,8 +12,8 @@ Açılıştaki $c(t) = \frac{30t}{t + 20}$ derişimi, $t$ büyükken 30'a yakla�
 
 ::: definition def:rfn-horizontal (Yatay asimptot)
 $f$, bir $r$ sayısı için her $x > r$ değerinde tanımlı bir fonksiyon olsun. Her $\varepsilon > 0$ sayısı için şu koşulu sağlayan bir $M$ sayısı varsa $y = c$ doğrusu $f$ fonksiyonunun grafiğinin sağ uçtaki yatay asimptotudur:
-$$ |f(x) - c| < \varepsilon \quad \text{şu değerler için: } x > M. $$
-Sol uçta tanım aynıdır, yalnızca $x > M$ yerine $x < -M$ yazılır.
+$$ |f(x) - c| < \varepsilon \quad \text{şu koşulu sağlayan her sayı için: } x > M. $$
+Sol uçta $f$'nin her $x < r$ değerinde tanımlı olması gerekir ve $x > M$ yerine $x < -M$ yazılır.
 :::
 
 Sözle: yeterince sağdaki bütün $x$ değerleri için $f(x)$ ile $c$ arasındaki fark istediğimiz kadar küçüktür. **Yatay asimptot**, sağ uçta, sol uçta ya da iki uçta birden asimptot olan bir $y = c$ doğrusudur. $\varepsilon$ sayısı izin verdiğimiz fark büyüklüğüdür, $M$ ise sağa ne kadar gitmemiz gerektiğini söyler.
@@ -39,7 +39,7 @@ $f(x) = \frac{p(x)}{q(x)}$ olsun. Burada $p$ polinomunun derecesi $m$, baş kats
 ::: proof
 @prop:pdiv-fraction ile $f(x) = s(x) + \frac{r(x)}{q(x)}$ olur. Burada $s$ ve $r$, $p$ polinomunun $q$ ile bölümünden çıkan bölüm ve kalandır, $\frac rq$ ise basit cebirsel kesirdir. @prop:pdiv-proper-small ile, $|x| \ge M_0$ için $q(x) \ne 0$ ve $\left|\frac{r(x)}{q(x)}\right| \le \frac{C}{|x|}$ olacak biçimde pozitif $C$ ve $M_0$ sayıları vardır.
 
-1. $m < n$ ise @prop:pdiv-quotient-degree ile $s = 0$ olur, yani $f(x) = \frac{r(x)}{q(x)}$. $\varepsilon > 0$ verilsin ve $M$, $M_0$ ile $\frac{C}{\varepsilon}$ sayılarının büyüğü olsun. $|x| > M$ için $|f(x)| \le \frac{C}{|x|} < \frac{C}{C/\varepsilon} = \varepsilon$ elde ederiz. Bu iki uçta da geçerlidir.
+1. $m < n$ ise @prop:pdiv-quotient-degree ile $s = 0$ olur, yani $f(x) = \frac{r(x)}{q(x)}$. $\varepsilon > 0$ verilsin. $M_0$ ile $\frac{C}{\varepsilon}$ sayılarının büyüğüne $M$ diyelim. $|x| > M$ için $|f(x)| \le \frac{C}{|x|} < \frac{C}{C/\varepsilon} = \varepsilon$ elde ederiz. Bu iki uçta da geçerlidir.
 
 2. $m = n$ ise $s$ polinomunun derecesi 0 ve baş katsayısı $\frac ab$'dir, yani $s$ sabit $\frac ab$ sayısıdır. O zaman $f(x) - \frac ab = \frac{r(x)}{q(x)}$ olur ve 1. maddedeki $M$ aynen işe yarar.
 
@@ -66,12 +66,12 @@ $y = c$ doğrusu sağ uçta yatay asimptot olsaydı, $\varepsilon = 1$ alabilir 
 (d) $\frac{(1 - 2x)^2}{(x + 1)(3 - x)}$: çarpımları açmamız gerekmez. Baş terimler $(-2x)^2 = 4x^2$ ve $x \cdot (-x) = -x^2$'dir, yani asimptot $y = \frac{4}{-1} = -4$'tür.
 :::
 
-## Asimptotun üstünde mi, altında mı
+## Asimptotun yukarısında mı, altında mı
 
 2\. maddede fark $f(x) - \frac ab = \frac{r(x)}{q(x)}$ olur. Farkın işareti, grafiğin asimptotun hangi yanında kaldığını; farkın kökleri ise grafiğin asimptotla nerede kesiştiğini söyler.
 
 ::: proposition prop:rfn-side (Asimptotun hangi yanında)
-$f = \frac pq$ ve dereceler eşit olsun, ayrıca $c = \frac ab$ ve $\frac rq$ basit olmak üzere $f(x) = c + \frac{r(x)}{q(x)}$ olsun. O zaman $f$ fonksiyonunun grafiği $y = c$ doğrusuyla tam olarak tanım kümesindeki $r(x) = 0$ olan $x$ sayılarında kesişir. Grafik, $\frac{r(x)}{q(x)} > 0$ olan yerde doğrunun üstünde, $\frac{r(x)}{q(x)} < 0$ olan yerde altındadır. $r \ne 0$ ise büyük $|x|$ için bu işaret, $r$ ve $q$ polinomlarının baş terimlerinin bölümünün işaretidir.
+$f = \frac pq$ ve dereceler eşit olsun, ayrıca $c = \frac ab$ ve $\frac rq$ basit olmak üzere $f(x) = c + \frac{r(x)}{q(x)}$ olsun. O zaman $f$ fonksiyonunun grafiği $y = c$ doğrusuyla tam olarak tanım kümesindeki $r(x) = 0$ olan $x$ sayılarında kesişir. Grafik, $\frac{r(x)}{q(x)} > 0$ olan yerde doğrunun yukarısında, $\frac{r(x)}{q(x)} < 0$ olan yerde altındadır. $r \ne 0$ ise büyük $|x|$ için bu işaret, $r$ ve $q$ polinomlarının baş terimlerinin bölümünün işaretidir.
 :::
 
 ::: proof
@@ -81,11 +81,11 @@ $f(x) = c$ eşitliği ancak ve ancak $\frac{r(x)}{q(x)} = 0$, yani $r(x) = 0$ is
 ::: example ex:rfn-cross (Asimptotunu kesen bir grafik)
 $f(x) = \frac{2x^2 + x}{x^2 + 1}$ olsun. Dereceler eşittir ve $2x^2 + x = 2(x^2 + 1) + x - 2$ olur. Bu yüzden
 $$ f(x) = 2 + \frac{x - 2}{x^2 + 1}. $$
-$y = 2$ doğrusu yatay asimptottur. Grafik onunla $x = 2$ noktasında kesişir, orada $f(2) = \frac{10}{5} = 2$ olur. $x > 2$ için $\frac{x - 2}{x^2 + 1}$ farkı pozitiftir, yani grafik doğrunun üstündedir. $x < 2$ için fark negatiftir, yani grafik doğrunun altındadır ve en solda doğruya aşağıdan yaklaşır (@fig:rfn-cross).
+$y = 2$ doğrusu yatay asimptottur. Grafik onunla $x = 2$ noktasında kesişir, orada $f(2) = \frac{10}{5} = 2$ olur. $x > 2$ için $\frac{x - 2}{x^2 + 1}$ farkı pozitiftir, yani grafik doğrunun yukarısındadır. $x < 2$ için fark negatiftir, yani grafik doğrunun altındadır ve en solda doğruya aşağıdan yaklaşır (@fig:rfn-cross).
 :::
 
 ::: figure fig:rfn-cross {fig=s17-rfn-cross width=0.7}
-$y = \frac{2x^2 + x}{x^2 + 1}$ grafiği ve noktalı yatay asimptotu $y = 2$. Grafik asimptotu $(2, 2)$ noktasında keser, 2'nin sağında asimptotun üstündedir; sağ uçta ona yukarıdan, sol uçta aşağıdan yaklaşır.
+$y = \frac{2x^2 + x}{x^2 + 1}$ grafiği ve noktalı yatay asimptotu $y = 2$. Grafik asimptotu $(2, 2)$ noktasında keser, 2'nin sağında asimptotun yukarısındadır; sağ uçta ona yukarıdan, sol uçta aşağıdan yaklaşır.
 :::
 
 ::: pitfall pit:rfn-never-cross (Bir grafik asimptotunu kesebilir)
@@ -94,6 +94,6 @@ Asimptot bir çit değildir. Tanım yalnızca uzakta farkın küçülmesini iste
 
 ::: check chk:rfn-horizontal
 1. $\frac{4x - 3}{2x + 7}$, $\frac{x^2 - 1}{x^3 + x}$ ve $\frac{x^3}{1 - x^2}$ fonksiyonlarının yatay asimptotlarını bulun.
-2. $\frac{x^2 + 3x}{x^2 + 1}$ fonksiyonunun grafiği yatay asimptotuyla nerede kesişir? Büyük pozitif $x$ için grafik asimptotun üstünde mi, altında mı?
+2. $\frac{x^2 + 3x}{x^2 + 1}$ fonksiyonunun grafiği yatay asimptotuyla nerede kesişir? Büyük pozitif $x$ için grafik asimptotun yukarısında mı, altında mı?
 3. Hangi $t > 0$ değerleri için $c(t) = \frac{30t}{t + 20}$ derişimi litrede en az 29 gramdır?
 :::

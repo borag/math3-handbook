@@ -12,9 +12,9 @@ reviewed_by: ""
 
 Euler, 1748 tarihli *Introductio in analysin infinitorum* kitabında fonksiyonu merkezî nesne yaptı. Şöyle yazdı: “Değişken bir niceliğin fonksiyonu, o değişken niceliğin ve sayıların ya da sabit niceliklerin herhangi bir biçimde bir araya getirilmesiyle oluşan analitik bir ifadedir” [@oconnor2005fn; @euler1748]. Demek ki Euler için fonksiyon bir formüldü.
 
-Isı üzerine yapılan çalışmalar bu görüşü değiştirdi. Fourier 1822'de şöyle yazdı: “$f(x)$ fonksiyonu, her biri keyfî olan bir değerler ya da ordinatlar dizisini temsil eder.” Dirichlet 1837'de bu geniş anlayışı kabul etti. $[0, 1]$ üzerinde, rasyonel sayılarda 0, irrasyonel sayılarda 1 değerini alan bir fonksiyon verdi. Bu, ne formülü ne de çizimi olan bir kuraldı [@oconnor2005fn]. @exr:dom-dirichlet ile ele alınan fonksiyon budur. Bu bölümün tanımı, yani bir kümenin her girdisine bir çıktı veren kural, Fourier ve Dirichlet'nin görüşüne yakındır. Kleiner [@kleiner1989] bütün hikâyeyi anlatır.
+Isı üzerine yapılan çalışmalar bu görüşü değiştirdi. Fourier 1822'de şöyle yazdı: “$f(x)$ fonksiyonu, her biri keyfî olan bir değerler ya da ordinatlar dizisini temsil eder.” Dirichlet 1837'de bu geniş anlayışı kabul etti. Daha 1829'da, $[0, 1]$ üzerinde rasyonel sayılarda 0, irrasyonel sayılarda 1 değerini alan bir fonksiyon vermişti. Bu, ne formülü ne de çizimi olan bir kuraldı [@oconnor2005fn]. @exr:dom-dirichlet ile ele alınan fonksiyon budur. Bu bölümün tanımı, yani bir kümenin her girdisine bir çıktı veren kural, Fourier ve Dirichlet'nin görüşüne yakındır. Kleiner [@kleiner1989] bütün hikâyeyi anlatır.
 
-Suppes 1960'ta fonksiyonu yalnızca kümelerle tanımladı. Fonksiyon, hiçbir iki çiftin aynı $x$'e ve farklı $y$'lere sahip olmadığı $(x, y)$ çiftlerinden oluşan bir kümedir [@oconnor2005fn]. Bu, @def:dom-graph ile verilen grafiktir ve koşul, @thm:dom-vertical-line ile verilen düşey doğru testidir.
+Suppes 1960'ta fonksiyonu yalnızca kümelerle tanımladı. Fonksiyon, $x$'leri aynı ama $y$'leri farklı iki çift içermeyen bir $(x, y)$ çiftleri kümesidir. [@oconnor2005fn]. Bu, @def:dom-graph ile verilen grafiktir ve koşul, @thm:dom-vertical-line ile verilen düşey doğru testidir.
 
 ## Buradan nereye
 

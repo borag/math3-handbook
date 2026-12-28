@@ -110,7 +110,7 @@ Yarıçapı $r$ cm olan bir dairenin alanı $A(r) = \pi r^2$ santimetrekaredir.
 
 (a) $A$ için neden $[0, \infty)$ tanım kümesini alıyoruz? Alanı yarıçapa çeviren ters fonksiyonu bulun.
 
-(b) Alanı 50 cm² olan bir dairenin yarıçapını 0.01 cm'ye kadar bulun.
+(b) Alanı 50 cm² olan bir dairenin yarıçapını bulun ve sonucu yüzde birler basamağına yuvarlayın.
 :::
 
 ::: exercise exr:finv-mobius {level=3}
