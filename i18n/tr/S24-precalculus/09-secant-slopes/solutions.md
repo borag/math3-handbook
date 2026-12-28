@@ -95,7 +95,7 @@ Eğim fonksiyonu $20 - 10t$ olur. $t = 1$ anında top 10 m/s hızla yükselir, $
 :::
 
 ::: solution exr:sec-symmetric
-$\frac{f(a + h) - f(a - h)}{2h} = \frac12\left(\frac{f(a + h) - f(a)}{h} + \frac{f(a - h) - f(a)}{-h}\right)$. $x^2$ için bu $\frac{4ah}{2h} = 2a$ olur ve her $h$ için kesindir. $x^3$ için $\frac{6a^2 h + 2h^3}{2h} = 3a^2 + h^2$ olur. 0'daki $2^x$ için tablo $\frac{0.7177 + 0.6697}{2} = 0.6937$ ve $\frac{0.6956 + 0.6908}{2} = 0.6932$ değerlerini verir. Kesin değerler $0.693\,70$ ve $0.693\,153$ olur, hatalar $0.000\,6$ ve $0.000\,006$ olur. Bunlar tek taraflı eğimlerin hatalarından çok daha küçüktür.
+$\frac{f(a + h) - f(a - h)}{2h} = \frac12\left(\frac{f(a + h) - f(a)}{h} + \frac{f(a - h) - f(a)}{-h}\right)$. $x^2$ için bu $\frac{4ah}{2h} = 2a$ olur ve her $h$ için tam değerdir. $x^3$ için $\frac{6a^2 h + 2h^3}{2h} = 3a^2 + h^2$ olur. 0'daki $2^x$ için tablo $\frac{0.7177 + 0.6697}{2} = 0.6937$ ve $\frac{0.6956 + 0.6908}{2} = 0.6932$ değerlerini verir. Tam değerler $0.693\,70$ ve $0.693\,153$ olur, hatalar $0.000\,6$ ve $0.000\,006$ olur. Bunlar tek taraflı eğimlerin hatalarından çok daha küçüktür.
 :::
 
 ::: hint exr:sec-factor
@@ -144,7 +144,7 @@ $fg$ çarpımının kesen eğiminin payında $f(a + h)\,g(a)$ terimini ekleyin v
 :::
 
 ::: solution exr:sec-product
-$f(a + h_n) - f(a) = h_n \cdot \frac{f(a + h_n) - f(a)}{h_n} \to 0 \cdot p = 0$. Sonra şu eşitlik vardır:
+$f(a + h_n) - f(a) = h_n \cdot \frac{f(a + h_n) - f(a)}{h_n} \to 0 \cdot p = 0$. Sonra şu eşitlik geçerlidir:
 $$ \frac{f(a + h)g(a + h) - f(a)g(a)}{h} = f(a + h)\,\frac{g(a + h) - g(a)}{h} + g(a)\,\frac{f(a + h) - f(a)}{h}, $$
 ve $h_n \to 0$ olan adımlar için kurallar $f(a)\,q + g(a)\,p$ verir. $x \sin x$ fonksiyonunun eğim fonksiyonu $\sin x + x\cos x$, $x e^x$ fonksiyonunun eğim fonksiyonu $e^x + x e^x = (1 + x)e^x$ olur. Bu yalnızca $x = -1$ için 0 olur, solunda negatif, sağında pozitiftir. Bu yüzden $x e^x$ fonksiyonunun $\left(-1, -\frac1e\right)$ noktasında bir çukuru vardır.
 :::

@@ -88,7 +88,7 @@ $O$'dan geçen doğrunun yönleri $\theta$ ve $\theta + \pi$ olsun. Kardioit üz
 :::
 
 ::: solution exr:plr-mercury
-$a(1 - e^2) = 57.9 \times 0.9576 \approx 55.4$, yani $r = \frac{55.4}{1 - 0.206\cos\theta}$ milyon km. En yakın uzaklık $a(1 - e) \approx 46.0$, en uzak uzaklık $a(1 + e) \approx 69.8$ milyon km'dir. @sec:plr-conics kısmındaki gibi, Merkür en yakın noktasında $\left(\frac{1.206}{0.794}\right)^2 \approx 2.31$ çarpanı kadar daha hızlı döner.
+$a(1 - e^2) = 57.9 \times 0.9576 \approx 55.4$, yani $r = \frac{55.4}{1 - 0.206\cos\theta}$ milyon km. En yakın uzaklık $a(1 - e) \approx 46.0$, en uzak uzaklık $a(1 + e) \approx 69.8$ milyon km'dir. @sec:plr-conics kısmındaki gibi, Merkür en yakın noktasında $\left(\frac{1.206}{0.794}\right)^2 \approx 2.31$ katı hızla döner.
 :::
 
 ::: hint exr:plr-lemniscate

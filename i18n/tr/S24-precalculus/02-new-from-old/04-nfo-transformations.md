@@ -24,10 +24,10 @@ $v = f(u)$ ve $x = c + \frac{u}{b}$ olsun. O zaman $b(x - c) = u$ olur, dolayıs
 
 Kuralı iki yarıda okuyun. Yatayda $u \mapsto c + \frac{u}{b}$ önce $\frac{1}{b}$ çarpanıyla uzatır, sonra $c$ kadar öteler. Düşeyde $v \mapsto a v + d$ önce $a$ çarpanıyla uzatır, sonra $d$ kadar öteler. Negatif bir $b$ grafiği $y$ eksenine göre, negatif bir $a$ ise $x$ eksenine göre yansıtır.
 
-::: example ex:nfo-population (Tavanı olan bir nüfus)
+::: example ex:nfo-population (Tavanı olan bir yolcu sayısı)
 Bir kasaba yeni bir otobüs hattı açıyor. Başlangıçtan $t$ hafta sonraki günlük yolcu sayısı şu modelle veriliyor:
 $$ R(t) = \frac{3000}{1 + e^{-0.5(t - 10)}}. $$
-Bu, $L(x) = \frac{1}{1 + e^{-x}}$ lojistik fonksiyonu, $a = 3000$, $b = 0.5$, $c = 10$ ve $d = 0$ ile $a L(b(t - c))$ biçimindedir. $L$'nin $(0, \frac{1}{2})$ noktası $(10, 1500)$ noktasına gider: 10 hafta sonra hat, son yolcu sayısının yarısına ulaşmıştır. $\frac{1}{b} = 2$ çarpanıyla yatay uzatma büyümeyi iki kat yavaşlatır, düşey uzatma ise tavanı 1'den 3000'e taşır. @fig:nfo-transform iki grafiği gösteriyor.
+Bu, $L(x) = \frac{1}{1 + e^{-x}}$ lojistik fonksiyonu, $a = 3000$, $b = 0.5$, $c = 10$ ve $d = 0$ ile $a L(b(t - c))$ biçimindedir. $L$'nin $(0, \frac{1}{2})$ noktası $(10, 1500)$ noktasına gider: 10 hafta sonra hat, son yolcu sayısının yarısına ulaşmıştır. $\frac{1}{b} = 2$ çarpanıyla yatay uzatma büyüme hızını yarıya indirir, düşey uzatma ise tavanı 1'den 3000'e taşır. @fig:nfo-transform iki grafiği gösteriyor.
 :::
 
 ::: figure fig:nfo-transform {fig=s24-nfo-transform width=0.95}
@@ -47,7 +47,7 @@ $y = \sin (2x - \pi)$ grafiği $\pi$ kadar değil, $\frac{\pi}{2}$ kadar ötelen
 [[absolute-value-function|Mutlak değer]] bir fonksiyonun dışına ya da içine konabilir ve iki yer farklı grafikler verir.
 
 1. $y = |f(x)|$. $f(x) \ge 0$ olduğu yerde hiçbir şey değişmez, $f(x) < 0$ olduğu yerde değerin işareti değişir. Yani grafiğin $x$ ekseninin altındaki parçaları yukarı yansıtılır.
-2. $y = f(|x|)$. $x \ge 0$ için bu $f(x)$'tir. $x < 0$ için $f(-x)$'tir, yani ayna noktasındaki değerdir. Böylece $f$ grafiğinin sağ yarısı korunur ve $y$ eksenine göre ayna görüntüsü sol yarının yerine geçer.
+2. $y = f(|x|)$. $x \ge 0$ için bu $f(x)$'tir. $x < 0$ için $f(-x)$'tir, yani simetrik noktasındaki değerdir. Böylece $f$ grafiğinin sağ yarısı korunur ve $y$ eksenine göre simetriği sol yarının yerine geçer.
 
 ::: proposition prop:nfo-fold (İki katlama)
 Her $f$ fonksiyonu için $f(|x|)$ fonksiyonu çifttir ve $f$'nin tanım kümesindeki her $x$ için $|f(x)| \ge 0$ olur.
@@ -58,11 +58,11 @@ $|-x| = |x|$ olduğundan $f(|-x|) = f(|x|)$ olur. Mutlak değer de hiçbir zaman
 :::
 
 ::: example ex:nfo-abs-log (Logaritmanın iki katlaması)
-Logaritma $0 < x < 1$ aralığında negatiftir. Bu yüzden $|\ln x|$ o parçayı yukarı yansıtır: grafiği büyük değerlerden $x = 1$'de 0'a iner, sonra $\ln x$'i izler. Öte yandan $\ln |x|$ her $x \neq 0$ için tanımlıdır ve grafiği, $\ln x$ grafiği ile onun solundaki ayna görüntüsünden oluşur. @fig:nfo-abs-log ikisini de gösteriyor. Katlamaların tanım kümesini değiştirdiğine dikkat edin: $|\ln x|$ için $x > 0$ gerekir, ama $\ln |x|$ için yalnızca $x \neq 0$ gerekir.
+Logaritma $0 < x < 1$ aralığında negatiftir. Bu yüzden $|\ln x|$ o parçayı yukarı yansıtır: grafiği büyük değerlerden $x = 1$'de 0'a iner, sonra $\ln x$'i izler. Öte yandan $\ln |x|$ her $x \neq 0$ için tanımlıdır ve grafiği, $\ln x$ grafiği ile onun solundaki simetriğinden oluşur. @fig:nfo-abs-log ikisini de gösteriyor. İçteki katlamanın tanım kümesini değiştirdiğine dikkat edin: $|\ln x|$ için $x > 0$ gerekir, ama $\ln |x|$ için yalnızca $x \neq 0$ gerekir.
 :::
 
 ::: figure fig:nfo-abs-log {fig=s24-nfo-abs-log width=0.95}
-Solda: $y = |\ln x|$, $y = \ln x$ (kesikli) grafiğinin eksenin altındaki parçasını yansıtır ve $(1, 0)$ noktasında bir köşesi vardır. Sağda: $y = \ln |x|$, $x \neq 0$ için tanımlıdır ve sol yarısı sağ yarısının ayna görüntüsüdür.
+Solda: $y = |\ln x|$, $y = \ln x$ (kesikli) grafiğinin eksenin altındaki parçasını yansıtır ve $(1, 0)$ noktasında bir köşesi vardır. Sağda: $y = \ln |x|$, $x \neq 0$ için tanımlıdır ve sol yarısı sağ yarısının simetriğidir.
 :::
 
 ::: check chk:nfo-transformations

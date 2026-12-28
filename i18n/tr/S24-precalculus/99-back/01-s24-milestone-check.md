@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kontrol, kitabın dönüm noktasını sınar. Polinomlardan, köklerden, üstel fonksiyonlardan, logaritmalardan ve trigonometrik fonksiyonlardan kurulmuş bir fonksiyonu ele alabilirsiniz. Tanım kümesini bulabilir, grafiğini çizebilir, denklemlerini ve eşitsizliklerini çözebilirsiniz. Grafiğin bir noktadaki eğimini ve grafiğin altındaki alanı da tahmin edebilirsiniz. Ayrıca konik kesitleri denklemlerinden tanıyabilir, eğrileri parametrik ve kutupsal biçimde çizebilirsiniz. Kontrolde 15 soru vardır: her bölüm için bir ya da iki soru. Kurşun kalem, kareli kâğıt ve radyana ayarlı bir hesap makinesi kullanın. Çoğu kişi için yaklaşık 90 dakika gerekir. Cevaplar @sec:s24-answers içinde yer alır ve her cevap, kitabın yeniden okunacak bölümünü belirtir.
+Bu değerlendirme, kitabın hedeflerini sınar. Polinomlardan, köklerden, üstel fonksiyonlardan, logaritmalardan ve trigonometrik fonksiyonlardan kurulmuş bir fonksiyonu ele alabilirsiniz. Tanım kümesini bulabilir, grafiğini çizebilir, denklemlerini ve eşitsizliklerini çözebilirsiniz. Grafiğin bir noktadaki eğimini ve grafiğin altındaki alanı da tahmin edebilirsiniz. Ayrıca konik kesitleri denklemlerinden tanıyabilir, eğrileri parametrik ve kutupsal biçimde çizebilirsiniz. Değerlendirmede 15 soru vardır: her bölüm için bir ya da iki soru. Kurşun kalem, kareli kâğıt ve radyana ayarlı bir hesap makinesi kullanın. Çoğu kişi için yaklaşık 90 dakika gerekir. Cevaplar @sec:s24-answers içinde yer alır ve her cevap, kitabın yeniden okunacak bölümünü belirtir.
 
 ## Fonksiyonlar
 

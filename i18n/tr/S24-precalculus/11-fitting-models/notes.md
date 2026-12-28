@@ -16,7 +16,7 @@ Adrien-Marie Legendre en küçük kareler yöntemini 1805'te, kuyruklu yıldızl
 
 ## Buradan nereye
 
-Bölüm 12, bu kitabın araçlarını analize hazırlık için bir araya getirir. @sec:fit-laws kısmındaki yasaların çoğu bir değişim hızından söz eder. Bölüm 9 bu hızı kesenlerle ölçmeye başlamıştı. N1 Analiz kitabında bu yasalar diferansiyel denklemler olur. Soğuma yasası, fazlalığın kendisiyle orantılı bir hızla değiştiğini söyler ve çözümleri bu bölümdeki üstel modellerdir. İstatistik, en iyi eğimi en küçük kareler yöntemiyle bulur ve artıkları olasılık araçlarıyla inceler.
+Bölüm 12, bu kitabın araçlarını analize hazırlık için bir araya getirir. @sec:fit-laws kısmındaki yasaların çoğu bir değişim hızından söz eder. Bölüm 9 bu hızı kesenlerle ölçmeye başlamıştı. N1 Analiz kitabında bu yasalar diferansiyel denklemler olur. Soğuma yasası, sıcaklık farkıyla orantılı bir hızla değiştiğini söyler ve çözümleri bu bölümdeki üstel modellerdir. İstatistik, en iyi eğimi en küçük kareler yöntemiyle bulur ve artıkları olasılık araçlarıyla inceler.
 
 ## Başka kitaplar
 

@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık on iki temel fonksiyondan kurulmuş bir fonksiyonu ele alıp tanım kümesini bulabilir, grafiğini çizebilir ve denklemlerini çözebilirsiniz. Konik kesitleri, odaklarını ve yansıma özelliklerini biliyorsunuz. Zamana bağlı eğrileri ve kutupsal koordinatlardaki eğrileri çizebilirsiniz. Analizin iki sorusunu sordunuz: bir eğri ne kadar diktir ve altında ne kadar alan vardır. Bu soruları sayılarla cevapladınız. Okul rafının sonuna geldiniz ve bu beceriler üniversite raflarındaki ilk kitapların kapısını açar.
+Artık on iki temel fonksiyondan kurulmuş bir fonksiyonu ele alıp tanım kümesini bulabilir, grafiğini çizebilir ve denklemlerini çözebilirsiniz. Konik kesitleri, odaklarını ve yansıma özelliklerini biliyorsunuz. Zamana bağlı eğrileri ve kutupsal koordinatlardaki eğrileri çizebilirsiniz. Analizin iki sorusunu sordunuz: bir eğri ne kadar diktir ve altında ne kadar alan vardır. Bu soruları dizilerin limitiyle cevapladınız. Okul kitaplarının sonuna geldiniz ve bu beceriler ilk üniversite kitaplarının kapısını açar.
 
 ## N1 Analiz
 
-N1, Bölüm 8, 9 ve 10'u kesin hâle getirir. Bir dizinin limitini bir tolerans ve bir noktayla tanımlar: o noktadan sonraki her terim toleransın içinde kalır ve Bölüm 8'in kullandığı kuralları ispatlar. Sonra bir eğrinin eğimi türev, altındaki alan da integral olur. Analizin temel teoremi, Bölüm 10'un tablolarında gördüğü şeyi açıklar: alan fonksiyonunun eğimi, eğrinin yüksekliğidir. Bölüm 1'deki on iki fonksiyon türevleriyle geri gelir ve $2^x$ fonksiyonunun 0'daki eğiminin tam olarak $\ln 2$ olduğu ortaya çıkar.
+N1, Bölüm 8'deki dizi limitlerinden yola çıkar, fonksiyonların limitini tanımlar ve gerçek sayıların tamlığını temel alır. Sonra bir eğrinin eğimi türev, altındaki alan da integral olur. Analizin temel teoremi, Bölüm 10'un tablolarında gördüğü şeyi açıklar: alan fonksiyonunun eğimi, eğrinin yüksekliğidir. Bölüm 1'deki on iki fonksiyon türevleriyle geri gelir ve $2^x$ fonksiyonunun 0'daki eğiminin $\ln 2$ olduğu türevle yeniden bulunur.
 
 ## A1 Doğrusal Cebir
 
@@ -30,4 +30,4 @@ Bölüm 4 ve 5'teki konik kesitler mekanikte geri gelir. Orada Newton'un kütle 
 
 ## Yeniden başlayan yetişkinler için
 
-Matematiğe yeniden başlamak için bu kitaba geldiyseniz, artık okulun bütün araç takımı elinizde. Haberlerdeki bir grafiği okuyabilir, hangi fonksiyonu gösterdiğini, bir eğilimin doğru mu yoksa üstel mi olduğunu ve log ölçeğinin neyi gizlediğini sorabilirsiniz. Bir uydu çanağına ya da bir el fenerinin ışınına bakıp neden o biçimde olduğunu bilebilirsiniz. İlk analiz kitabınızı da güvenle okuyabilirsiniz.
+Matematiğe yeniden başlamak için bu kitaba geldiyseniz, artık okul matematiğinin bütün araçları elinizde. Haberlerdeki bir grafiği okuyabilir, hangi fonksiyonu gösterdiğini, bir eğilimin doğru mu yoksa üstel mi olduğunu ve log ölçeğinin neyi gizlediğini sorabilirsiniz. Bir uydu çanağına ya da bir el fenerinin ışınına bakıp neden o biçimde olduğunu bilebilirsiniz. İlk analiz kitabınızı da güvenle okuyabilirsiniz.

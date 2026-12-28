@@ -32,7 +32,7 @@ reviewed_by: ""
 1. $\lfloor 3.99 \rfloor = 3$, $\lfloor -3.99 \rfloor = -4$, $\lfloor \pi \rfloor = 3$ ve $\lfloor -\pi \rfloor = -4$.
 2. $-2 \le x < -1$: sayı doğrusunda $-2$'de dolu bir nokta, $-1$'de boş bir nokta ve ikisi arasında bir doğru parçası.
 3. $x - 1 = 3$ ya da $x - 1 = -3$, bu yüzden $x = 4$ ya da $x = -2$.
-4. 59 g için: $1.20 \times (\lfloor 2.95 \rfloor + 1) = 1.20 \times 3 = 3.60$ avro. 61 g için: $1.20 \times (\lfloor 3.05 \rfloor + 1) = 4.80$ avro.
+4. 59 g için: $1.20 \times (\lfloor 2.95 \rfloor + 1) = 1.20 \times 3 = 3.60$ lira. 61 g için: $1.20 \times (\lfloor 3.05 \rfloor + 1) = 4.80$ lira.
 :::
 
 ::: answer chk:twf-features
@@ -45,7 +45,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:twf-sketch
-Her çizimi @sec:twf-powers kısmından @sec:twf-corners-steps kısmına kadarki grafiklerle karşılaştırın. Kullanışlı kesin noktalar: $x$, $x^2$, $x^3$, $\frac{1}{x}$ ve $\sqrt{x}$ üzerinde $(1, 1)$; $e^x$ üzerinde $(0, 1)$; $\ln x$ üzerinde $(1, 0)$; $\sin x$ üzerinde $(\frac{\pi}{2}, 1)$; $\cos x$ üzerinde $(0, 1)$; $|x|$ üzerinde $(-1, 1)$; $\lfloor x \rfloor$ üzerinde $(1.5, 1)$; $L$ üzerinde $(0, \frac{1}{2})$.
+Her çizimi @sec:twf-powers kısmından @sec:twf-corners-steps kısmına kadarki grafiklerle karşılaştırın. Kullanışlı noktalar: $x$, $x^2$, $x^3$, $\frac{1}{x}$ ve $\sqrt{x}$ üzerinde $(1, 1)$; $e^x$ üzerinde $(0, 1)$; $\ln x$ üzerinde $(1, 0)$; $\sin x$ üzerinde $(\frac{\pi}{2}, 1)$; $\cos x$ üzerinde $(0, 1)$; $|x|$ üzerinde $(-1, 1)$; $\lfloor x \rfloor$ üzerinde $(1.5, 1)$; $L$ üzerinde $(0, \frac{1}{2})$.
 :::
 
 ::: solution exr:twf-order
@@ -109,7 +109,7 @@ $y = \frac{1}{1 + e^{-x}}$ eşitliğinden $1 + e^{-x} = \frac{1}{y}$ bulunur, bu
 :::
 
 ::: solution exr:twf-ceiling
-(a) $n = \lfloor -x \rfloor$ olsun. O zaman $n \le -x < n + 1$ olur, bu yüzden $-n - 1 < x \le -n$. $-n$ tam sayısı $x$'ten küçük değildir, bir önceki tam sayı $-n - 1$ ise $x$'ten küçüktür. Yani $-n$, $x$'ten küçük olmayan en küçük tam sayıdır, yani $\lceil x \rceil = -n = -\lfloor -x \rfloor$. (b) $20(k - 1) < w \le 20k$ ise mektup $k$ blok başlatır. 20'ye bölmek $k - 1 < \frac{w}{20} \le k$ verir, bu yüzden $k = \lceil \frac{w}{20} \rceil$ ve fiyat $1.20 \lceil \frac{w}{20} \rceil$ olur. $w = 40$ için bu $2.40$ avro verir. $w$ 20'nin katı değilse $\lceil \frac{w}{20} \rceil = \lfloor \frac{w}{20} \rfloor + 1$ olur ve formül @ex:twf-postage örneğindeki formülle uyuşur.
+(a) $n = \lfloor -x \rfloor$ olsun. O zaman $n \le -x < n + 1$ olur, bu yüzden $-n - 1 < x \le -n$. $-n$ tam sayısı $x$'ten küçük değildir, bir önceki tam sayı $-n - 1$ ise $x$'ten küçüktür. Yani $-n$, $x$'ten küçük olmayan en küçük tam sayıdır, yani $\lceil x \rceil = -n = -\lfloor -x \rfloor$. (b) $20(k - 1) < w \le 20k$ ise paket $k$ blok başlatır. 20'ye bölmek $k - 1 < \frac{w}{20} \le k$ verir, bu yüzden $k = \lceil \frac{w}{20} \rceil$ ve fiyat $1.20 \lceil \frac{w}{20} \rceil$ olur. $w = 40$ için bu $2.40$ lira verir. $w$ 20'nin katı değilse $\lceil \frac{w}{20} \rceil = \lfloor \frac{w}{20} \rfloor + 1$ olur ve formül @ex:twf-postage örneğindeki formülle uyuşur.
 :::
 
 ::: hint exr:twf-frac-part

@@ -124,7 +124,7 @@ Bölün: $\frac{2x + 1}{x - 1} = 2 + \frac{3}{x - 1}$. Sonra merkezi orijine öt
 :::
 
 ::: solution exr:con-rational
-$y = 2 + \frac{3}{x - 1}$ olduğundan grafik $(x - 1)(y - 2) = 3$ olur; bu, $X = x - 1$ ve $Y = y - 2$ koordinatlarında $XY = 3$ eğrisidir. @ex:con-xy örneğindeki yöntemle $XY = 3$ denklemi $u^2 - v^2 = 6$ olur; bu, $a = b = \sqrt{6}$ ve $c = 2\sqrt{3}$ olan bir dik hiperboldür. Yani grafik, merkezi $(1, 2)$ ve asimptotları $x = 1$ ile $y = 2$ olan bir hiperboldür. Tepe noktaları $Y = X$ doğrusu üzerinde $u = \pm\sqrt{6}$ noktalarındadır, burada $X = Y = \pm\sqrt{3}$: $\left(1 + \sqrt{3}, 2 + \sqrt{3}\right)$ ve $\left(1 - \sqrt{3}, 2 - \sqrt{3}\right)$ noktaları. Odakları $u = \pm 2\sqrt{3}$ noktalarındadır, burada $X = Y = \pm\sqrt{6}$: $\left(1 + \sqrt{6}, 2 + \sqrt{6}\right)$ ve $\left(1 - \sqrt{6}, 2 - \sqrt{6}\right)$ noktaları.
+$y = 2 + \frac{3}{x - 1}$ olduğundan grafik $(x - 1)(y - 2) = 3$ olur; bu, $X = x - 1$ ve $Y = y - 2$ koordinatlarında $XY = 3$ eğrisidir. @ex:con-xy örneğindeki yöntemle $XY = 3$ denklemi $u^2 - v^2 = 6$ olur; bu, $a = b = \sqrt{6}$ ve $c = 2\sqrt{3}$ olan bir ikizkenar hiperboldür. Yani grafik, merkezi $(1, 2)$ ve asimptotları $x = 1$ ile $y = 2$ olan bir hiperboldür. Tepe noktaları $Y = X$ doğrusu üzerinde $u = \pm\sqrt{6}$ noktalarındadır, burada $X = Y = \pm\sqrt{3}$: $\left(1 + \sqrt{3}, 2 + \sqrt{3}\right)$ ve $\left(1 - \sqrt{3}, 2 - \sqrt{3}\right)$ noktaları. Odakları $u = \pm 2\sqrt{3}$ noktalarındadır, burada $X = Y = \pm\sqrt{6}$: $\left(1 + \sqrt{6}, 2 + \sqrt{6}\right)$ ve $\left(1 - \sqrt{6}, 2 - \sqrt{6}\right)$ noktaları.
 :::
 
 ::: hint exr:con-two-circles

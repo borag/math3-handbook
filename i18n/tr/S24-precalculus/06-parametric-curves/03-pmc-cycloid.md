@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdi bölümün ilk sorusunu cevaplayabiliriz. Bir tekerlek düz bir doğru boyunca yuvarlanıyor ve biz jantının üzerindeki bir noktayı izliyoruz.
+Şimdi bölümün ilk sorusunu cevaplayabiliriz. Bir tekerlek düz bir doğru boyunca yuvarlanıyor ve biz dış kenarı üzerindeki bir noktayı izliyoruz.
 
 ::: definition def:pmc-cycloid (Sikloit)
-Yarıçapı $r$ olan bir tekerlek bir doğru boyunca kaymadan yuvarlanır. Tekerleğin jantı üzerindeki bir noktanın çizdiği eğriye **sikloit** denir.
+Yarıçapı $r$ olan bir tekerlek bir doğru boyunca kaymadan yuvarlanır. Tekerleğin dış kenarı üzerindeki bir noktanın çizdiği eğriye **sikloit** denir.
 :::
 
-“Kaymadan” demek, tekerleğin patinaj yapmaması demektir: tekerleğin zeminde aldığı yolun uzunluğu, zemine değen jant uzunluğuna eşittir. Bu tek koşul bütün eğriyi belirler.
+“Kaymadan” demek, tekerleğin patinaj yapmaması demektir: tekerleğin zeminde aldığı yolun uzunluğu, tekerleğin zemine değen yayının uzunluğuna eşittir. Bu tek koşul bütün eğriyi belirler.
 
 ## Denklemler
 
@@ -24,14 +24,14 @@ $$ x = r(t - \sin t), \qquad y = r(1 - \cos t). $$
 :::
 
 ::: proof
-$T$ tekerleğin zemine değdiği nokta, $C$ de merkezi olsun. @prop:rad-arc-sector gereğince jantın $TP$ yayının uzunluğu $rt$'dir. Tekerlek kaymadığı için $OT$ de $rt$ uzunluğundadır. Böylece $T = (rt, 0)$ ve $C = (rt, r)$ olur.
+$T$ tekerleğin zemine değdiği nokta, $C$ de merkezi olsun. @prop:rad-arc-sector gereğince tekerleğin $TP$ yayının uzunluğu $rt$'dir. Tekerlek kaymadığı için $OT$ de $rt$ uzunluğundadır. Böylece $T = (rt, 0)$ ve $C = (rt, r)$ olur.
 
 Başlangıçta $CP$ yarıçapı dosdoğru aşağıyı, yani $(0, -1)$ yönünü gösterir. Sağa yuvarlanırken tekerlek saat yönünde döner. Bu yüzden $t$ açısından sonra $CP$ yarıçapı, $(0, -1)$ yönünün saat yönünde $t$ kadar döndürülmüşünü gösterir. Bu yön $(-\sin t, -\cos t)$'dir. Dolayısıyla
 $$ P = C + r(-\sin t, -\cos t) = (rt - r\sin t,\ r - r\cos t). $$
 :::
 
 ::: figure fig:pmc-cycloid-derive {fig=s24-pmc-cycloid-derive width=0.85}
-$r = 1$ ve $t = 2.2$ için sikloidin elde edilişi. Zemindeki $OT$ ile jantın $TP$ yayı (ikisi de kalın) aynı $rt$ uzunluğundadır. $P$ noktası, aşağı bakan $CT$ yarıçapından $t$ açısı kadar uzaktadır. $C$'nin $r\sin t$ kadar solunda ve $r\cos t$ kadar altındadır (burada $\cos t < 0$ olduğu için $P$, $C$'nin üstündedir).
+$r = 1$ ve $t = 2.2$ için sikloidin elde edilişi. Zemindeki $OT$ ile tekerleğin $TP$ yayı (ikisi de kalın) aynı $rt$ uzunluğundadır. $P$ noktası, aşağı bakan $CT$ yarıçapından $t$ açısı kadar uzaktadır. $C$'nin $r\sin t$ kadar solunda ve $r\cos t$ kadar altındadır (burada $\cos t < 0$ olduğu için $P$, $C$'nin üstündedir).
 :::
 
 Yön, birkaç açıda kontrol edilebilir. $t = \frac{\pi}{2}$ olduğunda tekerlek çeyrek tur atmıştır ve $P$, merkezin solunda $r$ yüksekliğindedir: formül $\left(r\left(\frac{\pi}{2} - 1\right), r\right)$ verir. Bu nokta, $C = \left(\frac{\pi r}{2}, r\right)$'nin $r$ kadar solundadır. $t = \pi$ için formül $(\pi r, 2r)$ verir, yani tekerleğin en üst noktasını.
@@ -52,13 +52,13 @@ Sikloidin iki ünlü ölçüsü vardır. Bir kemerin altındaki alan $3\pi r^2$'
 $OT = rt$ yuvarlanma koşulu, yalnızca $t$ radyan cinsinden olduğunda geçerlidir. Ayrıca $t$, tekerleğin döndüğü açıdır, yani @fig:pmc-cycloid-derive içinde $C$ noktasındaki açıdır. $O$'dan $P$'ye giden ışının açısı değildir ve yoldan okuyabileceğiniz bir açı da değildir.
 :::
 
-## Jantın içindeki ve dışındaki noktalar
+## Tekerleğin içindeki ve dışındaki noktalar
 
 Merkezden $d$ uzaklıkta, bir jant telinin üzerine sabitlenmiş bir reflektör, dönme kısmında $r$ yerine $d$ olacak şekilde aynı biçimde hareket eder. Merkez yine $(rt, r)$ noktasındadır, bu yüzden nokta şurada bulunur:
 $$ x = rt - d\sin t, \qquad y = r - d\cos t. $$
 Böyle bir eğriye trokoit denir. @fig:pmc-trochoids iki türü gösteriyor.
 
-$d < r$ ise nokta jantın içindedir. Yüksekliği $r - d\cos t$, $r - d > 0$ ile $r + d$ arasında kalır. Bu yüzden zemine hiç değmez ve yol düzgün bir dalgadır. $d > r$ ise nokta jantın dışındadır. Bu, trenin raylar üzerinde kalmasını sağlamak için rayın üst yüzeyinin altına uzanan bir tren tekerleğinin kenar çıkıntısı gibidir. Her dönüşün en alt noktasında nokta zeminin altındadır ve yolda ilmekler vardır.
+$d < r$ ise nokta tekerleğin içindedir. Yüksekliği $r - d\cos t$, $r - d > 0$ ile $r + d$ arasında kalır. Bu yüzden zemine hiç değmez ve yol düzgün bir dalgadır. $d > r$ ise nokta tekerleğin dışındadır. Bu, trenin raylar üzerinde kalmasını sağlamak için rayın üst yüzeyinin altına uzanan bir tren tekerleğinin kenar çıkıntısı gibidir. Her dönüşün en alt noktasında nokta zeminin altındadır ve yolda ilmekler vardır.
 
 ::: figure fig:pmc-trochoids {fig=s24-pmc-trochoids width=0.95}
 $r = 1$ için tekerleğin iki dönüşünde çizilen iki trokoit. (a) $d = \frac{1}{2}$: bir jant teli üzerindeki nokta, zemine hiç ulaşmayan bir dalga çizer. (b) $d = \frac{3}{2}$: bir tren tekerleğinin kenar çıkıntısı üzerindeki nokta ilmekler çizer ve her dönüşün en altında rayın altına iner.

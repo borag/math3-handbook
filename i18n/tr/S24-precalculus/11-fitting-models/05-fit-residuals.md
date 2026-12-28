@@ -22,9 +22,9 @@ $$ r_i = y_i - f(x_i). $$
 ## Elle bir doğru
 
 ::: example ex:fit-line-stopping (Durma mesafelerinden geçen bir doğru)
-@ex:fit-stopping örneğindeki durma mesafelerinde eğriyi fark etmediğimizi ve iki grup yöntemiyle (@prop:trd-groups) bir doğru uydurduğumuzu varsayın. Sol yarının ortalamalar noktası $\left(40, \frac{64}{3}\right)$, sağ yarının ortalamalar noktası $\left(100, \frac{244}{3}\right)$'tür. Bu iki noktadan geçen doğrunun eğimi $\frac{180/3}{60} = 1$'dir, yani doğru şudur:
+@ex:fit-stopping örneğindeki durma mesafelerinde eğriyi fark etmediğimizi ve iki grup yöntemiyle (@prop:trd-groups) bir doğru uydurduğumuzu varsayın. Sol yarının ortalama noktası $\left(40, \frac{64}{3}\right)$, sağ yarının ortalama noktası $\left(100, \frac{244}{3}\right)$'tür. Bu iki noktadan geçen doğrunun eğimi $\frac{180/3}{60} = 1$'dir, yani doğru şudur:
 $$ d = v - \tfrac{56}{3}. $$
-Doğru, altı noktanın tamamının ortalamalar noktası olan $\left(70, \frac{154}{3}\right)$'ten geçer. Bu yüzden @prop:trd-means gereğince artıklarının toplamı 0'dır. Artıklar şunlardır:
+Doğru, altı noktanın tamamının ortalama noktası olan $\left(70, \frac{154}{3}\right)$'ten geçer. Bu yüzden @prop:trd-means gereğince artıklarının toplamı 0'dır. Artıklar şunlardır:
 $$ \tfrac{20}{3}, \quad -\tfrac{4}{3}, \quad -\tfrac{16}{3}, \quad -\tfrac{16}{3}, \quad -\tfrac{4}{3}, \quad \tfrac{20}{3}. $$
 Bunlar küçük değildir ve belirgin bir biçimi vardır: uçlarda pozitif, ortada negatif.
 :::
@@ -49,10 +49,10 @@ Demek ki U biçiminde, ya da $a < 0$ iken ters U biçiminde bir artık grafiği 
 
 ## Logaritmik ölçekte artıklar
 
-@ex:fit-cooling örneğindeki kahve için $\log(T - 20)$ grafiğinde artıkların büyüklüğü en fazla $0.003$'tür ve işaretleri karışıktır. Logaritmik ölçekte bir artığın kendine özgü bir anlamı vardır.
+@ex:fit-cooling örneğindeki kahve için $\log(T - 20)$ grafiğinde artıkların mutlak değeri en fazla $0.003$'tür ve işaretleri karışıktır. Logaritmik ölçekte bir artığın kendine özgü bir anlamı vardır.
 
 ::: proposition prop:fit-log-residual (Logaritmik artık bir çarpandır)
-Bir model $\log y \approx \ell(x)$ versin ve bir noktanın artığı $\rho = \log y_i - \ell(x_i)$ olsun. O zaman şu eşitlik vardır:
+Bir model $\log y \approx \ell(x)$ versin ve bir noktanın artığı $\rho = \log y_i - \ell(x_i)$ olsun. O zaman şu eşitlik geçerlidir:
 $$ y_i = 10^{\rho} \cdot 10^{\ell(x_i)}. $$
 Yani ölçülen değer, modelin değerinin $10^{\rho}$ katıdır. $0.01$ artık, modelin yaklaşık $\%2.3$ üstünde bir değer demektir. $-0.01$ artık ise yaklaşık $\%2.3$ altında demektir.
 :::
@@ -102,15 +102,15 @@ $$ (y_i - c)^2 = (y_i - q)^2 + 2(q - c)(y_i - q) + (q - c)^2. $$
 Bunları $i = 1, \dots, n$ üzerinden toplayın. İlk terimler $S(q)$'yu, son terimler $n(q - c)^2$'yi verir. Ortadaki terimler $2(q - c)\left((y_1 + \dots + y_n) - nq\right) = 0$ verir, çünkü $y_1 + \dots + y_n = nq$'dur. Böylece $S(c) = S(q) + n(q - c)^2$ olur. Son terim en az 0'dır ve yalnızca $c = q$ iken 0'dır.
 :::
 
-::: corollary cor:fit-through-mean (En iyi doğru ortalamalar noktasından geçer)
-$(x_1, y_1), \dots, (x_n, y_n)$ noktalarının ortalamalar noktası $(p, q)$ olsun ve bir $m$ eğimi sabitleyin. Bu eğimli $y = mx + k$ doğruları arasında artıkların kareleri toplamı, $(p, q)$ noktasından geçen doğru için en küçüktür.
+::: corollary cor:fit-through-mean (En iyi doğru ortalama noktasından geçer)
+$(x_1, y_1), \dots, (x_n, y_n)$ noktalarının ortalama noktası $(p, q)$ olsun ve bir $m$ eğimi sabitleyin. Bu eğimli $y = mx + k$ doğruları arasında artıkların kareleri toplamı, $(p, q)$ noktasından geçen doğru için en küçüktür.
 :::
 
 ::: proof
 Doğrunun artıkları, $z_i = y_i - mx_i$ olmak üzere $z_i - k$ sayılarıdır. $z_i$ sayılarının aritmetik ortalaması $q - mp$'dir. @prop:fit-mean-best gereğince $z_i - k$ sayılarının kareleri toplamı $k = q - mp$ iken en küçüktür, yani $q = mp + k$ iken ve doğru $(p, q)$ noktasından geçerken.
 :::
 
-Demek ki en iyi doğru, iki grup doğrusu gibi ortalamalar noktasından geçer. Geriye eğimi seçmek kalır. İstatistik kitapları eğimi aynı türden bir cebirle bulur. Durma mesafeleri için en iyi eğim, iki grup doğrusunda olduğu gibi 1'dir ve en iyi doğru bile bir U bırakır.
+Demek ki en iyi doğru, iki grup doğrusu gibi ortalama noktasından geçer. Geriye eğimi seçmek kalır. İstatistik kitapları eğimi aynı türden bir cebirle bulur. Durma mesafeleri için en iyi eğim, iki grup doğrusunda olduğu gibi 1'dir ve en iyi doğru bile bir U bırakır.
 
 ::: check chk:fit-residuals
 1. Model $y = 2x + 1$ ve veriler $(1, 3.4)$, $(2, 4.8)$ ve $(3, 7.3)$'tür. Artıkları bulun.

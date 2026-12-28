@@ -57,13 +57,13 @@ $$ \frac12\left(t^2 + t^3 + t^4 + \cdots\right) = \frac{t^2}{2(1 - t)} \le t^2. 
 
 3. @thm:nfo-sinc gereğince $x \cos x < \sin x < x$, dolayısıyla $0 < x - \sin x < x(1 - \cos x)$. @prop:rad-cos-bound gereğince $1 - \cos x < \frac{x^2}{2}$.
 
-4. Alt sınır @lem:rfc-exp-line lemmasıdır. Aynı lemma $-x$ için uygulandığında $e^{-x} \ge 1 - x > 0$ verir, yani $e^x \le \frac{1}{1 - x}$ olur ve şu eşitsizlik vardır:
+4. Alt sınır @lem:rfc-exp-line lemmasıdır. Aynı lemma $-x$ için uygulandığında $e^{-x} \ge 1 - x > 0$ verir, yani $e^x \le \frac{1}{1 - x}$ olur ve şu eşitsizlik geçerlidir:
 $$ e^x - 1 - x \le \frac{1}{1 - x} - (1 + x) = \frac{1 - (1 - x^2)}{1 - x} = \frac{x^2}{1 - x}. $$
 
 5. @lem:rfc-log-bounds gereğince $\frac{x}{1 + x} \le \ln(1 + x) \le x$, bu yüzden $0 \le x - \ln(1 + x) \le x - \frac{x}{1 + x} = \frac{x^2}{1 + x}$.
 :::
 
-Sınırlar, bir sabit farkıyla, 0'ın solunda da geçerlidir. $|x| \le \frac12$ için 4. ve 5. maddelerdeki sınırlar en fazla $2x^2$'dir. 1. madde, paydanın $1.2$'den büyük olduğu $-\frac12 \le x < 0$ için de geçerlidir. 2. maddenin ispatı, $x$ yerine $|x|$ ile yapılırsa, $|nx| \le \frac12$ için hatayı $(nx)^2$ ile sınırlar. 3. madde, sinüs tek fonksiyon olduğu için negatif $x$ değerlerine genişler. Böylece @prop:rfc-error-slope her kısma uygulanır ve beş eğrinin $x = 0$ noktasındaki eğimleri $\frac12$, $n$, 1, 1 ve 1'dir. $e^x$ için bu, @sec:rfc-slope-area kısmındaki sonuçla uyumludur. @fig:rfc-lines içindeki resim, eğrilerden dördünü doğrularıyla gösteriyor.
+Sınırlar, başka bir sabit çarpanla, 0'ın solunda da geçerlidir. $|x| \le \frac12$ için 4. ve 5. maddelerdeki sınırlar en fazla $2x^2$'dir. 1. madde, paydanın $1.2$'den büyük olduğu $-\frac12 \le x < 0$ için de geçerlidir. 2. maddenin ispatı, $x$ yerine $|x|$ ile yapılırsa, $|nx| \le \frac12$ için hatayı $(nx)^2$ ile sınırlar. 3. madde, sinüs tek fonksiyon olduğu için negatif $x$ değerlerine genişler. Böylece @prop:rfc-error-slope her kısma uygulanır ve beş eğrinin $x = 0$ noktasındaki eğimleri $\frac12$, $n$, 1, 1 ve 1'dir. $e^x$ için bu, @sec:rfc-slope-area kısmındaki sonuçla uyumludur. @fig:rfc-lines içindeki resim, eğrilerden dördünü doğrularıyla gösteriyor.
 
 ::: figure fig:rfc-lines {fig=s24-rfc-lines width=1}
 $-1 \le x \le 1$ için dört eğri ve bunların 0 noktasındaki doğrusal yaklaşımları: (a) $\sqrt{1 + x}$ ve $1 + \frac{x}{2}$; (b) $\sin x$ ve $x$; (c) $e^x$ ve $1 + x$; (d) $\ln(1 + x)$ ve $x$. Her eğri doğrusuna 0 noktasında değer ve iki yanda ondan uzaklaşarak bükülür.
@@ -97,7 +97,7 @@ $\sqrt{101} \approx 10.05$ (gerçek değer $10.0499$, hata sınırı $\frac{1}{8
 ::: example ex:rfc-pendulum (Sarkaçlı saat)
 Uzunluğu $L$ olan ve küçük açılarla salınan bir sarkacın periyodu $T = 2\pi\sqrt{L/g}$'dir. Burada $g = 9.81$ m/s² olur. $L = 1$ m için $T = 2.006$ s olur. Formülün kendisi, yer çekimi kuvveti için kullanılan [[small-angle-approximation|küçük açı yaklaşımı]] $\sin\theta \approx \theta$ üzerine kuruludur.
 
-Sıcak bir günde çubuk $\%0.1$ uzar. Yeni periyot şudur:
+Çubuk alüminyumsa ve sıcaklık yaklaşık 45 derece artarsa çubuk $\%0.1$ uzar. Yeni periyot şudur:
 $$ T\sqrt{1.001} \approx T\left(1 + \frac{0.001}{2}\right) = 1.0005\,T. $$
 Saat $\%0.05$ geri kalır. Bir günde $86\,400$ saniye vardır, bu yüzden saat günde yaklaşık $0.0005 \cdot 86\,400 = 43$ saniye kaybeder.
 :::

@@ -38,7 +38,7 @@ $-1 \le x, y \le 1$ karesi içinde dört Lissajous eğrisi: $x = \sin(at + \varp
 
 ## 1 : 2 oranı
 
-$b = 2a$ olduğunda düşey dalga, yatay dalgadan iki kat hızlıdır. Faz, şekli çok değiştirir. İki kat açı formülünü kolayca kullanmak için eğriyi $x = \cos t$, $y = \cos(2t + \varphi)$ diye yazın. Bu, saati başka bir zamanda başlatılmış aynı türden bir eğridir. @fig:pmc-phases üç fazı gösteriyor.
+$b = 2a$ olduğunda düşey dalga, yatay dalganın iki katı hızla salınır. Faz, şekli çok değiştirir. İki kat açı formülünü kolayca kullanmak için eğriyi $x = \cos t$, $y = \cos(2t + \varphi)$ diye yazın. Bu, saati başka bir zamanda başlatılmış aynı türden bir eğridir. @fig:pmc-phases üç fazı gösteriyor.
 
 $\varphi = 0$ için eğri $x = \cos t$, $y = \cos 2t$ olur. Bu, @ex:pmc-double örneğindeki $y = 2x^2 - 1$ parabolünün ileri geri çizilen yayıdır. $\varphi = \frac{\pi}{2}$ için $y = \cos\left(2t + \frac{\pi}{2}\right) = -\sin 2t = -2\sin t\cos t$ olur. Karesini alırsak şunu buluruz:
 $$ y^2 = 4x^2(1 - x^2), $$

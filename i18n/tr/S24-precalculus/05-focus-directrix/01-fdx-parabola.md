@@ -25,10 +25,10 @@ $F$ bir nokta, $\ell$ de $F$'den geçmeyen bir doğru olsun. Odağı $F$, **doğ
 $$ PF = d(P, \ell). $$
 :::
 
-Demek ki bir nokta, odağa ne kadar uzaksa doğrultmana da o kadar uzaksa parabol üzerindedir. @fig:fdx-definition böyle bir $P$ noktasını ve onun $\ell$ üzerindeki dikme ayağı $D$'yi gösteriyor, böylece $PF = PD$ olur. Parabolün $\ell$'ye en yakın noktası, $F$ ile onun $\ell$ üzerindeki ayağının orta noktası olan $V$ noktasıdır. Buna tepe noktası denir. $F$'den geçen ve $\ell$'ye dik olan doğru bir simetri doğrusudur, çünkü bu doğruya göre yansıma $F$'yi ve $\ell$'yi sabit bırakır ve bütün uzaklıkları korur.
+Demek ki bir nokta, odağa ne kadar uzaksa doğrultmana da o kadar uzaksa parabol üzerindedir. @fig:fdx-definition böyle bir $P$ noktasını ve onun $\ell$ üzerindeki dikme ayağı $D$'yi gösteriyor, böylece $PF = PD$ olur. Parabolün $\ell$'ye en yakın noktası, $F$ ile $F$'den $\ell$'ye indirilen dikmenin ayağının orta noktası olan $V$ noktasıdır. Buna tepe noktası denir. $F$'den geçen ve $\ell$'ye dik olan doğru bir simetri doğrusudur, çünkü bu doğruya göre yansıma $F$'yi ve $\ell$'yi sabit bırakır ve bütün uzaklıkları korur.
 
 ::: figure fig:fdx-definition {fig=s24-fdx-definition width=0.7}
-Odağı $F = (0, 1)$ ve doğrultmanı $\ell$, yani $y = -1$ doğrusu olan $x^2 = 4y$ parabolü. $P = (2.5, 1.5625)$ noktası için $PF = PD = 2.5625$ olur. Burada $D$, $P$'nin $\ell$ üzerindeki ayağıdır. Tepe noktası $V$, $F$ ile $\ell$'nin tam ortasındadır.
+Odağı $F = (0, 1)$ ve doğrultmanı $\ell$, yani $y = -1$ doğrusu olan $x^2 = 4y$ parabolü. $P = (2.5, 1.5625)$ noktası için $PF = PD = 2.5625$ olur. Burada $D$, $P$'den $\ell$'ye indirilen dikmenin ayağıdır. Tepe noktası $V$, $F$ ile $\ell$'nin tam ortasındadır.
 :::
 
 Denklemi bulmak için tepe noktasını orijine, odağı $y$ eksenine koyun. Odak $F = (0, f)$ ise doğrultman, $V$'nin öbür tarafında aynı uzaklıktaki $y = -f$ doğrusudur.

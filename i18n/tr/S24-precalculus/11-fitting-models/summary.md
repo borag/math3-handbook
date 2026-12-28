@@ -15,7 +15,7 @@ reviewed_by: ""
 7. Yasalar bir modelin ailesini belirler. Sabit hız doğru, serbest düşme ikinci dereceden bir fonksiyon, sabit yüzde ise üstel bir model verir. Soğuma bir düzey ile küçülen bir fazlalık, ölçekleme bir kuvvet modeli, yinelenme ise bir sinüs dalgası verir. Bir ölçüm sabiti belirler.
 8. $D + A\sin\left(\frac{2\pi}{P}(t - t_0)\right)$ sinüs modelinde $D = \frac{\max + \min}{2}$ ve $A = \frac{\max - \min}{2}$ olur.
 9. Artık, ölçülen değerden modelin değerinin çıkarılmasıyla bulunur. İyi artıklar küçüktür ve bir örüntü göstermez. Bir doğrunun artıklarında U biçimi, verilerin eğildiği anlamına gelir. Logaritmik ölçekte $\rho$ artığı, $10^{\rho}$ çarpanı demektir.
-10. Arkasında bir yasa yoksa bir model, nüfus sayımı modeli gibi, verilerinin dışında başarısız olabilir. Kepler yasasının arkasında ise Newton'un çekim yasası durur. En küçük kareler yöntemi artıkların kareleri toplamını en küçük yapar: en iyi sabit aritmetik ortalamadır ve en iyi doğru ortalamalar noktasından geçer.
+10. Arkasında bir yasa yoksa bir model, nüfus sayımı modeli gibi, verilerinin dışında başarısız olabilir. Kepler yasasının arkasında ise Newton'un çekim yasası durur. En küçük kareler yöntemi artıkların kareleri toplamını en küçük yapar: en iyi sabit aritmetik ortalamadır ve en iyi doğru ortalama noktasından geçer.
 
 ## Semboller
 

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:twf-sketch {level=1}
-Kareli kâğıda, on iki temel fonksiyonu ezbere çizin. Her birini kendi küçük eksenlerine çizin. Her grafikte en az iki kesin nokta işaretleyin. Sonra çizimlerinizi @fig:twf-opening içindeki resimle karşılaştırın.
+Kareli kâğıda, on iki temel fonksiyonu ezbere çizin. Her birini kendi küçük eksenlerine çizin. Her grafikte koordinatlarını tam bildiğiniz en az iki nokta işaretleyin. Sonra çizimlerinizi @fig:twf-opening içindeki resimle karşılaştırın.
 :::
 
 ::: exercise exr:twf-order {level=1}
@@ -35,7 +35,7 @@ $\lfloor 7.5 \rfloor$, $\lfloor -7.5 \rfloor$, $\lfloor \sqrt{50} \rfloor$ ve $\
 :::
 
 ::: exercise exr:twf-logistic-values {level=2}
-$L$ lojistik fonksiyon olmak üzere $L(\ln 3)$ ve $L(-\ln 3)$ değerlerini kesin olarak hesaplayın. @prop:twf-logistic önermesini bu iki değerle kontrol edin.
+$L$ lojistik fonksiyon olmak üzere $L(\ln 3)$ ve $L(-\ln 3)$ değerlerinin tam değerini hesaplayın. @prop:twf-logistic önermesini bu iki değerle kontrol edin.
 :::
 
 ::: exercise exr:twf-news {level=2}
@@ -63,7 +63,7 @@ $0 < y < 1$ olsun. $L(x) = y$ denklemini $x$ için çözün. Lojistik fonksiyonu
 :::
 
 ::: exercise exr:twf-ceiling {level=3}
-Bir $x$ gerçek sayısının tavan değeri $\lceil x \rceil$, $x$'e eşit ya da $x$'ten büyük olan en küçük tam sayıdır. (a) $\lceil x \rceil = -\lfloor -x \rfloor$ olduğunu gösterin. (b) @ex:twf-postage örneğindeki mektubun fiyatının, 20'nin katları dâhil her $w > 0$ ağırlığı için $1.20 \lceil \frac{w}{20} \rceil$ avro olduğunu gösterin.
+Bir $x$ gerçek sayısının tavan değeri $\lceil x \rceil$, $x$'e eşit ya da $x$'ten büyük olan en küçük tam sayıdır. (a) $\lceil x \rceil = -\lfloor -x \rfloor$ olduğunu gösterin. (b) @ex:twf-postage örneğindeki paketin fiyatının, 20'nin katları dâhil her $w > 0$ ağırlığı için $1.20 \lceil \frac{w}{20} \rceil$ lira olduğunu gösterin.
 :::
 
 ::: exercise exr:twf-frac-part {level=3}

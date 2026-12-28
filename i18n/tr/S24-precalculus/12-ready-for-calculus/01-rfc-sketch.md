@@ -29,7 +29,7 @@ Her $k \ge 1$ doğal sayısı için $x^k e^{-x}$, $x$ büyürken 0'a yakınsar.
 :::
 
 ::: proof
-$x \ge 1$ olsun ve $n$, $n \le x < n + 1$ olan doğal sayı olsun. O zaman $x^k < (n + 1)^k$ ve $e^{-x} \le e^{-n}$ olur, dolayısıyla şu eşitsizlik vardır:
+$x \ge 1$ olsun ve $n$, $n \le x < n + 1$ olan doğal sayı olsun. O zaman $x^k < (n + 1)^k$ ve $e^{-x} \le e^{-n}$ olur, dolayısıyla şu eşitsizlik geçerlidir:
 $$ 0 < x^k e^{-x} < (n + 1)^k e^{-n} = e \cdot \frac{(n + 1)^k}{e^{n+1}}. $$
 $b = e$ ile @prop:sql-ladder gereğince $\frac{m^k}{e^m}$ dizisi 0'a yakınsar. Böylece verilen bir $\varepsilon$ için her $m \ge N$ olduğunda $e \cdot \frac{m^k}{e^m} < \varepsilon$ olacak bir $N$ vardır. Her $x > N$ için $n + 1 > N$ olur ve o zaman $x^k e^{-x} < \varepsilon$ olur.
 :::
@@ -41,7 +41,7 @@ Solda, $x \le -1$ için $x^2 e^{-x} \ge e^{|x|}$ olur ve bu, @thm:gsq-size gere�
 Analiz, bir tümseğin en yüksek noktasını eğimlerle bulur. Biz onu burada tek bir eşitsizlikle bulacağız. S18'de @fig:enum-above, $e^x$ grafiğinin $(0, 1)$ noktasındaki teğet doğrusu $y = 1 + x$'in üstünde kaldığını gösterdi ve @prop:enum-above bunu $\pm\frac1k$ noktalarında ispatladı. Şimdi bunu her $x$ için ispatlıyoruz.
 
 ::: lemma lem:rfc-exp-line (Grafik teğetinin üstünde)
-Her gerçek $x$ sayısı için $e^x \ge 1 + x$ olur ve eşitlik yalnızca $x = 0$ için sağlanır.
+Her $x$ gerçek sayısı için $e^x \ge 1 + x$ olur ve eşitlik yalnızca $x = 0$ için sağlanır.
 :::
 
 ::: proof
@@ -51,7 +51,7 @@ $n$ büyürken sol taraf $e^x$'e yakınsar; bu, $x$ oranıyla @def:enum-continuo
 :::
 
 ::: lemma lem:rfc-log-bounds (Logaritma için sınırlar)
-Her $x > -1$ için şu eşitsizlikler vardır:
+Her $x > -1$ için şu eşitsizlikler geçerlidir:
 $$ \frac{x}{1 + x} \le \ln(1 + x) \le x, $$
 eşitlik yalnızca $x = 0$ için sağlanır.
 :::
@@ -62,10 +62,10 @@ $y = \ln(1 + x)$ olsun, yani $e^y = 1 + x$. @lem:rfc-exp-line, $1 + x \ge 1 + y$
 
 ## x kare çarpı e üzeri eksi x'in grafiği
 
-::: example ex:rfc-milestone (Dönüm noktası çizimi)
+::: example ex:rfc-milestone (Kitabın ana çizimi)
 $f(x) = x^2 e^{-x}$ grafiğini çizin.
 
-*Tanım kümesi.* Bütün doğru.
+*Tanım kümesi.* Bütün gerçek sayılar.
 
 *Sıfırlar ve işaret.* $e^{-x} > 0$ olduğundan $f(0) = 0$ ve her $x \ne 0$ için $f(x) > 0$ olur. Grafik orijinde $x$ eksenine dokunur ve başka yerlerde onun üstünde kalır.
 
@@ -102,7 +102,7 @@ $$ \frac{t - s}{t} < \ln\frac{t}{s} < \frac{t - s}{s}. $$
 $t \le 2$ ise soldaki eşitsizlik $2\ln\frac{t}{s} > \frac{2}{t}(t - s) \ge t - s$ verir, yani $f(t) > f(s)$ olur. $s \ge 2$ ise sağdaki eşitsizlik $2\ln\frac{t}{s} < \frac{2}{s}(t - s) \le t - s$ verir, yani $f(t) < f(s)$ olur. $s = 0$ durumu, $f(0) = 0 < f(t)$ olduğu için doğrudur.
 :::
 
-Böylece grafik sol üstten iner, en alçak noktası $(0, 0)$'da eksene dokunur, $(2, 0.541)$ noktasına tırmanır ve eksene doğru yeniden alçalır. N1 bu tür noktaları eğimlerle bulur: düzgün bir tümseğin tepesinde eğim 0'dır.
+Böylece grafik sol üstten iner, en alçak noktası $(0, 0)$'da eksene dokunur, $(2, 0.541)$ noktasına tırmanır ve eksene doğru yeniden alçalır. Bölüm 9 bu tür noktaları eğimlerle bulur: düzgün bir tümseğin tepesinde eğim 0'dır.
 
 ## Elips
 

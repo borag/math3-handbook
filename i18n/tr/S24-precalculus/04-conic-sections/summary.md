@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1. Bölümün başında duvara tutulan bir el feneri bir daire, bir oval ve açılan bir oval verdi. Bir düzlem çift koniyi tam dört çeşit eğriyle keser: konik kesitler olan çember, elips, parabol ve hiperbol.
+1. Bölümün başında duvara tutulan bir el feneri bir daire, bir oval ve açılan bir oval verdi. Tepe noktasından geçmeyen bir düzlemle çift koninin kesiti tam dört çeşit eğri olabilir. Bunlar konik kesitlerdir: çember, elips, parabol ve hiperbol.
 2. Yarı açısı $\alpha$ olan bir koni ve eğimi $\theta$ olan bir düzlem için kesit, düzlemin koordinatlarında $v^2 = Au^2 + Bu + C$ biçimindedir. $A = k^2\sin^2\theta - \cos^2\theta$ ifadesinin işareti türü belirler: $\theta < 90^\circ - \alpha$ ise elips (ya da çember), $\theta = 90^\circ - \alpha$ ise parabol, $\theta > 90^\circ - \alpha$ ise hiperbol.
-3. Tepe noktasından geçen bir düzlem bir noktayı, bir doğruyu ya da kesişen iki doğruyu keser. Bunlar dejenere konik kesitlerdir.
+3. Tepe noktasından geçen bir düzlemin kesiti bir nokta, bir doğru ya da kesişen iki doğrudur. Bunlar dejenere konik kesitlerdir.
 4. Odakları $F_1$ ve $F_2$ olan elips, $PF_1 + PF_2 = 2a$ koşulunu sağlayan noktaların kümesidir. Odaklar $(\pm c, 0)$ ise denklemi $a^2 = b^2 + c^2$ olmak üzere $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ olur. Asal ekseninin uzunluğu $2a$'dır ve odakları içerir, yedek ekseninin uzunluğu $2b$'dir.
 5. Dandelin küreleri, bir koninin kapalı bir kesitinin bu anlamda bir elips olduğunu ispatlar. Odaklar, iki kürenin düzleme değdiği noktalardır.
 6. Odakları $F_1$ ve $F_2$ olan hiperbol, $|PF_1 - PF_2| = 2a$ koşulunu sağlayan noktaların kümesidir. Odaklar $(\pm c, 0)$ ise denklemi $c^2 = a^2 + b^2$ olmak üzere $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ olur. $y = \pm\frac{b}{a}x$ asimptotları, köşeleri $(\pm a, \pm b)$ olan kutunun köşegenleridir.

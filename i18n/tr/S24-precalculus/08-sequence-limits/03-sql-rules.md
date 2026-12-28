@@ -54,7 +54,7 @@ Kurallar $a_n \to A$ ve $b_n \to B$ varsayımından başlar. Bunlar olmadan hiç
 
 ## Sıkıştırma
 
-::: theorem thm:sql-squeeze (Sıkıştırma teoremi)
+::: theorem thm:sql-squeeze (Sıkıştırma teoremi, öbür adıyla Sandviç teoremi)
 Belli bir indisten sonra $a_n \le c_n \le b_n$ olsun ve $a_n \to L$, $b_n \to L$ olsun. O hâlde $c_n \to L$.
 :::
 

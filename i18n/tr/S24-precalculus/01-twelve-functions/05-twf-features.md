@@ -44,7 +44,7 @@ Bir fonksiyon bütün sayı doğrusunda artabilir ve yine de sınırlı olabilir
 
 ## Uç davranış
 
-S17'de bir polinomun [[end-behaviour|uç davranışı]], grafiğinin her uçta yukarı mı aşağı mı gittiğini söylüyordu. On iki temel fonksiyonda daha çok olasılık vardır. Sağda, $x$ sınırsız büyürken bir grafik dört şeyden birini yapabilir. Bunlar @fig:twf-ends içinde gösterilmiştir.
+S17'de bir polinomun [[end-behaviour|uç davranışı]], grafiğinin her uçta yukarı mı aşağı mı gittiğini söylüyordu. On iki temel fonksiyonda daha çok olasılık vardır. Sağda, $x$ sınırsız büyürken on iki grafiğin her biri dört şeyden birini yapar. Bunlar @fig:twf-ends içinde gösterilmiştir.
 
 1. Sınırsız büyüyebilir; $x$, $x^2$, $x^3$, $\sqrt{x}$, $e^x$, $\ln x$, $|x|$ ve $\lfloor x \rfloor$ böyledir.
 2. $c \neq 0$ olmak üzere bir $y = c$ yatay doğrusuna yaklaşabilir; lojistik fonksiyon $y = 1$ doğrusuna böyle yaklaşır.

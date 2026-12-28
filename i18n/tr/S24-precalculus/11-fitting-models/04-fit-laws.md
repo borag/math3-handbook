@@ -13,8 +13,8 @@ reviewed_by: ""
 Birçok yasa, bir niceliğin başka bir niceliğin bir kuvvetiyle orantılı olduğunu söyler. “Yol zamanla orantılıdır” sözü, $d = kt$ ile verilen [[proportional-relationship|doğru orantı]] demektir. “Alan, uzunluğun karesiyle orantılıdır” sözü $A = kL^2$ demektir. “Kuvvet, uzaklığın karesiyle ters orantılıdır” sözü $F = \frac{k}{r^2}$ demektir ve bu, S9'daki [[inverse-proportion|ters orantıyı]] genişletir. Üçü de üssü bilinen kuvvet modelleridir.
 
 ::: proposition prop:fit-one-point (Bir ölçüm sabiti belirler)
-$y = k\,x^n$ olsun, üs $n$ bilinsin ve bir ölçüm $x_1 > 0$ için $y_1$ değerini versin. O zaman $k = \frac{y_1}{x_1^n}$ olur ve şu eşitlik vardır:
-$$ y = y_1 \left(\frac{x}{x_1}\right)^n \qquad \text{şu değerler için: } x > 0. $$
+$y = k\,x^n$ olsun, üs $n$ bilinsin ve bir ölçüm $x_1 > 0$ için $y_1$ değerini versin. O zaman $k = \frac{y_1}{x_1^n}$ olur ve $x > 0$ için şu eşitlik geçerlidir:
+$$ y = y_1 \left(\frac{x}{x_1}\right)^n \qquad \text{koşul: } x > 0. $$
 :::
 
 ::: proof
@@ -38,7 +38,7 @@ burada $P$ lambanın gücüdür. Bu, $k = -2$ olan, $r$'ye bağlı bir kuvvet mo
 Sabit bir yüzdeden söz eden yasa, S9'daki [[compound-interest|bileşik faizde]] ve S18'deki üstel modellerde olduğu gibi üstel bir model verir.
 
 ::: proposition prop:fit-percent (Sabit yüzde değişimi)
-$Q$ niceliği, uzunluğu $h$ olan her dönemde aynı $p$ yüzdesiyle değişsin, yani $Q(t + h) = \left(1 + \frac{p}{100}\right) Q(t)$ olsun. O zaman $t = 0, h, 2h, \dots$ anlarında şu eşitlik vardır:
+$Q$ niceliği, uzunluğu $h$ olan her dönemde aynı $p$ yüzdesiyle değişsin, yani $Q(t + h) = \left(1 + \frac{p}{100}\right) Q(t)$ olsun. O zaman $t = 0, h, 2h, \dots$ anlarında şu eşitlik geçerlidir:
 $$ Q(t) = Q(0) \cdot b^t \qquad \text{burada } b = \left(1 + \frac{p}{100}\right)^{1/h}. $$
 Azalma için $p$ negatiftir.
 :::
@@ -49,28 +49,28 @@ $Q(0), Q(h), Q(2h), \dots$ değerleri, ortak oranı $r = 1 + \frac{p}{100}$ olan
 
 $Q(0) \cdot b^t$ ifadesini tam dönemlerin arasında da kullanmak ayrı bir varsayımdır. Nüfuslara ve radyoaktif atomlara uyar.
 
-Isaac Newton 1701'de bir soğuma yasası ortaya koydu: sıcak bir cisim, sıcaklığının çevresinin sıcaklığını aşan kısmıyla orantılı bir hızla soğur [@newton1701]. Yüzdelerle söylersek, fazlalık her dakika kendisinin aynı oranını kaybeder.
+Isaac Newton 1701'de bir soğuma yasası ortaya koydu: sıcak bir cisim, sıcaklığının çevresinin sıcaklığını aşan kısmıyla orantılı bir hızla soğur [@newton1701]. Yüzdelerle söylersek, bu fark her dakika kendisinin aynı oranını kaybeder.
 
 ::: proposition prop:fit-newton (Newton'un soğuma yasası)
-Bir cisim $R$ sıcaklığındaki bir odada soğusun ve $T - R$ fazlalığı her dakika aynı $b$ çarpanıyla küçülsün, $0 < b < 1$ olsun. O zaman tam dakikalar $t$ için şu eşitlik vardır:
+Bir cisim $R$ sıcaklığındaki bir odada soğusun ve $T - R$ farkı her dakika aynı $b$ çarpanıyla küçülsün, $0 < b < 1$ olsun. O zaman tam dakikalar $t$ için şu eşitlik geçerlidir:
 $$ T(t) = R + (T_0 - R)\,b^t, $$
 burada $T_0$, $t = 0$ anındaki sıcaklıktır.
 :::
 
 ::: proof
-$E(t) = T(t) - R$ fazlalığı $E(t + 1) = b\,E(t)$ eşitliğini sağlar. Yani $E(0), E(1), E(2), \dots$ ortak oranı $b$ olan bir geometrik dizidir ve $E(t) = E(0)\,b^t = (T_0 - R)\,b^t$ olur. $R$'yi eklemek formülü verir.
+$E(t) = T(t) - R$ farkı $E(t + 1) = b\,E(t)$ eşitliğini sağlar. Yani $E(0), E(1), E(2), \dots$ ortak oranı $b$ olan bir geometrik dizidir ve $E(t) = E(0)\,b^t = (T_0 - R)\,b^t$ olur. $R$'yi eklemek formülü verir.
 :::
 
-@ex:fit-cooling örneğindeki kahve modeli, $R = 20$, $T_0 = 90$ ve $b = 0.968$ ile bu biçimdedir. Yasa, oda sıcaklığını neden çıkarmamız gerektiğini açıklar: yasa sıcaklıktan değil, fazlalıktan söz eder.
+@ex:fit-cooling örneğindeki kahve modeli, $R = 20$, $T_0 = 90$ ve $b = 0.968$ ile bu biçimdedir. Yasa, oda sıcaklığını neden çıkarmamız gerektiğini açıklar: yasa sıcaklıktan değil, oda sıcaklığıyla farktan söz eder.
 
 ## Birimleri kontrol etmek
 
 Bir modelin iki tarafı aynı birime sahip olmalıdır, bir toplamın terimleri de öyle. $v$ km/sa cinsindeyken $d = 0.3v + 0.005v^2$ ifadesinde $0.3$ sayısının birimi, km/sa başına metredir. $a \cdot b^t$ ifadesinde $b$ çarpanı bir döneme aittir: yılda $\%3$, yıllık $b = 1.03$ demektir ama aylık $1.03^{1/12} \approx 1.0025$ olur. $\sin$ ve $\log$ fonksiyonlarının girdisi saf bir sayı olmalıdır. Birimler bir yasayı bile bulabilir.
 
 ::: example ex:fit-pendulum (Birimlerinden bir yasa)
-Bir sarkacın bir salınımının süresi $T$, metre cinsinden uzunluğu $L$'ye ve metre bölü saniye kare cinsinden yer çekimi $g$'ye bağlıdır, başka hiçbir şeye bağlı değildir. $T = C\,L^p\,g^q$ olsun ve $C$ saf bir sayı olsun. Birimler şunu verir:
+Bir sarkacın bir salınımının süresi $T$'nin, metre cinsinden uzunluğu $L$'ye ve m/s² cinsinden yer çekimi $g$'ye bağlı olduğunu, başka hiçbir şeye bağlı olmadığını varsayalım. $T = C\,L^p\,g^q$ olsun ve $C$ saf bir sayı olsun. Birimler şunu verir:
 $$ \text{s} = \text{m}^p \cdot \text{m}^q\,\text{s}^{-2q}. $$
-Saniyeler $1 = -2q$, metreler $0 = p + q$ verir. Yani $q = -\frac12$ ve $p = \frac12$ olur, dolayısıyla $T = C\sqrt{\frac{L}{g}}$ bulunur. Demek ki birimler, dört kat uzun bir sarkacın iki kat yavaş salındığını gösterir. Fizik, küçük salınımlar için $C = 2\pi$ bulur.
+Saniyeler $1 = -2q$, metreler $0 = p + q$ verir. Yani $q = -\frac12$ ve $p = \frac12$ olur, dolayısıyla $T = C\sqrt{\frac{L}{g}}$ bulunur. Demek ki birimler, sarkacın uzunluğu dört katına çıkınca periyodunun iki katına çıktığını gösterir. Fizik, küçük salınımlar için $C = 2\pi$ bulur.
 :::
 
 ## Periyodik modeller
@@ -90,7 +90,7 @@ Sinüs $[-1, 1]$ aralığındaki değerleri alır, dolayısıyla $y$ değerleri 
 :::
 
 ::: example ex:fit-daylight (Londra'da gün ışığı)
-Londra'da en uzun günde yaklaşık $16.6$ saat, en kısa günde yaklaşık $7.8$ saat gün ışığı vardır. Yani $D = 12.2$ ve $A = 4.4$ olur. Periyot $P = 365$ gündür. Gece ile gündüz, yılın yaklaşık 80. günü olan ilkbahar ekinoksunda eşit uzunluktadır, dolayısıyla $t_0 = 80$ olur ve $t$. gündeki gün ışığı süresi şudur:
+Londra'da en uzun günde yaklaşık $16.6$ saat, en kısa günde yaklaşık $7.8$ saat gün ışığı vardır. Yani $D = 12.2$ ve $A = 4.4$ olur. Periyot $P = 365$ gündür. Gece ile gündüz, yılın yaklaşık 80. günü olan ilkbahar ekinoksunda hemen hemen eşit uzunluktadır, dolayısıyla $t_0 = 80$ olur ve $t$. gündeki gün ışığı süresi şudur:
 $$ H(t) = 12.2 + 4.4\sin\left(\frac{2\pi}{365}(t - 80)\right). $$
 121\. gün olan 1 Mayıs'ta model $12.2 + 4.4\sin(0.706) \approx 15.1$ saat verir.
 :::
@@ -103,7 +103,7 @@ Londra'daki gün ışığı süresi için @ex:fit-daylight içindeki sinüs mode
 
 ## Bir model seçmek
 
-Bir durumun anlatımı çoğu zaman modelinin ailesini söyler. Sabit bir hız doğru verir, hızın sabit bir değişim hızı ise, serbest düşmede olduğu gibi, ikinci dereceden bir fonksiyon verir. Sabit bir yüzde üstel bir fonksiyon verir. Bir düzeyin üzerindeki ve sabit bir yüzdeyle küçülen fazlalık $L + (y_0 - L)\,b^t$ verir. Bir büyüklükle ölçeklenme kuvvet modeli verir, yinelenen bir durum ise sinüs modeli verir. Üstel gibi başlayıp bir tavanın altında düzleşen büyüme, @def:twf-logistic içindeki [[logistic-function|lojistik modeli]] gerektirir.
+Bir durumun anlatımı çoğu zaman modelinin ailesini söyler. Sabit bir hız doğru verir, hızın sabit bir değişim hızı ise, serbest düşmede olduğu gibi, ikinci dereceden bir fonksiyon verir. Sabit bir yüzde üstel bir fonksiyon verir. Bir düzeyin üzerindeki ve sabit bir yüzdeyle küçülen fark $L + (y_0 - L)\,b^t$ verir. Bir büyüklükle ölçeklenme kuvvet modeli verir, yinelenen bir durum ise sinüs modeli verir. Üstel gibi başlayıp bir tavanın altında düzleşen büyüme, @def:twf-logistic içindeki [[logistic-function|lojistik modeli]] gerektirir.
 
 ::: pitfall pit:fit-same-start (İlk değerler karar vermez)
 Bir kasabada 10 000 kişi var. Bir plana göre kasaba yılda 500 kişi büyüyor, başka bir plana göre yılda $\%5$ büyüyor. İkisi de bir yıl sonra 10 500 verir. 10 yıl sonra 15 000 ve yaklaşık 16 300, 30 yıl sonra 25 000 ve yaklaşık 43 200 verirler. Başlangıçtaki birkaç değer iki modeli ayırt edemez ama büyümenin nedeni ayırt edebilir. Eğriye güvenmeden önce yasanın ne olduğunu sorun.

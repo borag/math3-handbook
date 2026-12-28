@@ -58,7 +58,7 @@ $\frac{1}{x}$ fonksiyonu $x > 0$ aralığında azalır: $0 < a < b$ ise $\frac{1
 
 ## Karekök
 
-$\sqrt{x}$ karekökü $x \ge 0$ için tanımlıdır. $y^2 = x$ olan $y \ge 0$ sayısıdır. Yani $x \ge 0$ sayılarında kareyi geri alır: tanım kümesi $x \ge 0$ ile kısıtlanmış $x^2$ fonksiyonunun ters fonksiyonudur. S17'ye göre bir ters fonksiyonun grafiği, fonksiyonun grafiğinin $y = x$ doğrusuna göre yansımasıdır. @fig:twf-root-mirror iki grafiği gösteriyor.
+$\sqrt{x}$ karekökü $x \ge 0$ için tanımlıdır. $y^2 = x$ olan $y \ge 0$ sayısıdır. Yani $x \ge 0$ sayılarında kare almanın ters işlemidir: tanım kümesi $x \ge 0$ ile kısıtlanmış $x^2$ fonksiyonunun ters fonksiyonudur. S17'ye göre bir ters fonksiyonun grafiği, fonksiyonun grafiğinin $y = x$ doğrusuna göre yansımasıdır. @fig:twf-root-mirror iki grafiği gösteriyor.
 
 ::: figure fig:twf-root-mirror {fig=s24-twf-root-mirror width=0.5}
 $y = x^2$ grafiğinin sağ yarısı ile $y = \sqrt{x}$ grafiği, $y = x$ doğrusuna göre birbirinin yansımasıdır. $(1.5, 2.25)$ noktasından $(2.25, 1.5)$ noktasına çizilen doğru parçasını ayna ortasından dik açıyla keser.

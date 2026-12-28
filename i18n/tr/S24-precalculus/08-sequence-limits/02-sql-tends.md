@@ -11,9 +11,9 @@ reviewed_by: ""
 ## Tanım
 
 ::: definition def:sql-limit (Bir dizinin limiti)
-Her $\varepsilon > 0$ toleransı için şu koşulu sağlayan bir $N$ doğal sayısı varsa $L$ sayısına $a_1, a_2, a_3, \dots$ dizisinin **limit**i denir:
-$$ |a_n - L| < \varepsilon \quad \text{şu değerlerin her biri için: } n \ge N. $$
-O zaman dizinin $L$'ye *yaklaştığını* ya da $L$'ye *yakınsadığını* söyler ve şöyle yazarız:
+Her $\varepsilon > 0$ toleransı için, $n \ge N$ olan her $n$'de şu koşulun sağlandığı bir $N$ doğal sayısı varsa $L$ sayısına $a_1, a_2, a_3, \dots$ dizisinin **limit**i denir:
+$$ |a_n - L| < \varepsilon \quad \text{koşul: } n \ge N. $$
+O zaman dizinin $L$'ye *yakınsadığını* söyler ve şöyle yazarız:
 $$ \lim_{n \to \infty} a_n = L \qquad \text{ya da} \qquad a_n \to L. $$
 Limiti olan diziye *yakınsak*, limiti olmayan diziye *ıraksak* denir.
 :::
@@ -37,7 +37,7 @@ $\varepsilon > 0$ olsun. O zaman $\frac{5}{n + 3} < \varepsilon$ eşitsizliği a
 :::
 
 ::: figure fig:sql-band {fig=s24-sql-band width=0.9}
-$a_n = \frac{2n + 1}{n + 3}$ terimleri ve $1.9$ ile $2.1$ arasındaki bant. $a_{47} = 1.9$ terimi bandın kenarındadır ve $N = 48$'den sonraki her terim bandın içinde kalır.
+$a_n = \frac{2n + 1}{n + 3}$ terimleri ve $1.9$ ile $2.1$ arasındaki bant. $a_{47} = 1.9$ terimi bandın kenarındadır ve $N = 48$'den başlayarak her terim bandın içinde kalır.
 :::
 
 Örnekteki yöntem birçok dizi için işe yarar. $|a_n - L|$ ifadesini kısa bir biçimde yazın, onu küçültmesi kolay bir ifadeyle üstten sınırlayın ve $n$ için çözün. $N$'nin işe yarayan en küçük sayı olması gerekmez. İşe yarayan her $N$ doğru bir cevaptır ve daha büyük olanı çoğunlukla bulmak daha kolaydır.

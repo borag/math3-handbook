@@ -30,7 +30,7 @@ $y = x^2$ parabolü tepe noktasında yuvarlaktır ama $|x|$ grafiğinin keskin b
 
 ## Tam değer fonksiyonu
 
-Bir gerçek sayı $x$'in tam değeri, $x$'e eşit ya da ondan küçük olan en büyük tam sayıdır. $\lfloor x \rfloor$ ile yazılır. Örneğin $\lfloor 2.7 \rfloor = 2$, $\lfloor 2 \rfloor = 2$ ve $\lfloor -2.3 \rfloor = -3$. Sayı doğrusunda $\lfloor x \rfloor$, $x$'in solundaki en yakın tam sayıdır; $x$ tam sayı ise $x$'in kendisidir.
+Bir $x$ gerçek sayısının tam değeri, $x$'e eşit ya da ondan küçük olan en büyük tam sayıdır. $\lfloor x \rfloor$ ile yazılır. Örneğin $\lfloor 2.7 \rfloor = 2$, $\lfloor 2 \rfloor = 2$ ve $\lfloor -2.3 \rfloor = -3$. Sayı doğrusunda $\lfloor x \rfloor$, $x$'in solundaki en yakın tam sayıdır; $x$ tam sayı ise $x$'in kendisidir.
 
 $\lfloor x \rfloor$ grafiği, @fig:twf-abs-floor içindeki resmin sağında, bir merdivendir. $n \le x < n + 1$ aralığında fonksiyon sabit $n$ değerini alır. Her tam sayıda değer 1 sıçrar. Her basamağın sol ucundaki dolu nokta $\lfloor n \rfloor = n$ olduğunu, sağ ucundaki boş nokta ise basamağın $(n + 1, n)$ noktasını içermediğini gösterir.
 
@@ -43,7 +43,7 @@ $$ x - 1 < \lfloor x \rfloor \le x. $$
 $n = \lfloor x \rfloor$ olsun. Tanıma göre $n \le x$ olur. $n + 1$ sayısı $n$'den büyük bir tam sayıdır, bu yüzden $\le x$ değildir, çünkü $n$ böyle sayıların en büyüğüdür. Demek ki $n + 1 > x$, yani $n > x - 1$ olur.
 :::
 
-Demek ki merdiven, $y = x - 1$ ve $y = x$ doğrularının arasında kalır. Tam değer fonksiyonu her gerçek sayı için tanımlıdır. Görüntü kümesi bütün tam sayıların kümesidir. Sıfırları, $0 \le x < 1$ olan $x$ sayılarıdır: sıfırlardan oluşan bütün bir aralık. Fonksiyon hiçbir zaman azalmaz: $a < b$ ise $\lfloor a \rfloor \le \lfloor b \rfloor$ olur. Ama kesin anlamda artmaz, çünkü her basamakta sabittir.
+Demek ki merdiven, $y = x - 1$ ve $y = x$ doğrularının arasında kalır. Tam değer fonksiyonu her gerçek sayı için tanımlıdır. Görüntü kümesi bütün tam sayıların kümesidir. Sıfırları, $0 \le x < 1$ olan $x$ sayılarıdır: sıfırlardan oluşan bütün bir aralık. Fonksiyon hiçbir zaman azalmaz: $a < b$ ise $\lfloor a \rfloor \le \lfloor b \rfloor$ olur. Ama artan değildir, çünkü her basamakta sabittir.
 
 ::: pitfall pit:twf-floor-negative (Negatif bir sayının tam değeri)
 Tam değer, “ondalıkları atılmış sayı” değildir. $2.7$ için ikisi aynıdır: ikisi de 2 verir. $-2.3$ için ondalıkları atmak $-2$ verir ama $-2 > -2.3$ olduğundan $-2$, $-2.3$'ün solunda değildir. Tam değer $\lfloor -2.3 \rfloor = -3$ olur. Aynı biçimde $\lfloor -0.5 \rfloor = -1$ iken $\lfloor 0.5 \rfloor = 0$ olur. Yani tam değer fonksiyonu ne çifttir ne de tektir.
@@ -64,17 +64,17 @@ En yakın tam sayıya yuvarlayan $r(x) = \lfloor x + \frac{1}{2} \rfloor$ grafi�
 
 ## Ağırlığa göre fiyatlar
 
-Birçok fiyat basamak basamak artar. Bir posta hizmeti, bir mektubun her 20 g'ı için ücret alabilir ve başlanmış her 20 g'lık blok tam sayılır. Bir otopark, başlanmış her saat için ücret alabilir.
+Birçok fiyat basamak basamak artar. Bir kargo şirketi, bir paketin her 20 g'ı için ücret alabilir ve başlanmış her 20 g'lık blok tam sayılır. Bir otopark, başlanmış her saat için ücret alabilir.
 
-::: example ex:twf-postage (Ağırlığa göre bir mektup)
-Bir mektup, başlanmış her 20 g'lık blok için 1.20 avro tutar. 45 g'lık bir mektup üç blok başlatır: 0-20, 20-40 ve 40-60. Bu yüzden $3 \times 1.20 = 3.60$ avro tutar. 20'nin katı olmayan bir $w$ gram ağırlığı için başlanmış blok sayısı $\left\lfloor \frac{w}{20} \right\rfloor + 1$ olur ve fiyat şudur:
+::: example ex:twf-postage (Ağırlığa göre bir paket)
+Bir kargo şirketi, bir paket için başlanmış her 20 g'lık blok başına 1.20 lira alıyor. 45 g'lık bir paket üç blok başlatır: 0-20, 20-40 ve 40-60. Bu yüzden $3 \times 1.20 = 3.60$ lira tutar. 20'nin katı olmayan bir $w$ gram ağırlığı için başlanmış blok sayısı $\left\lfloor \frac{w}{20} \right\rfloor + 1$ olur ve fiyat şudur:
 $$ P(w) = 1.20 \left( \left\lfloor \tfrac{w}{20} \right\rfloor + 1 \right). $$
-$w = 45$ için bu, $1.20 \times (2 + 1) = 3.60$ verir. Tam 40 g'lık bir mektup iki blok başlatır ama formül üç verir: 20'nin katı için ayrı bir kurala ihtiyaç vardır. @exr:twf-ceiling alıştırması bütün ağırlıklar için tek bir formül verir.
+$w = 45$ için bu, $1.20 \times (2 + 1) = 3.60$ verir. Tam 40 g'lık bir paket iki blok başlatır ama formül üç verir: 20'nin katı için ayrı bir kurala ihtiyaç vardır. @exr:twf-ceiling alıştırması bütün ağırlıklar için tek bir formül verir.
 :::
 
 ::: check chk:twf-corners-steps
 1. $\lfloor 3.99 \rfloor$, $\lfloor -3.99 \rfloor$, $\lfloor \pi \rfloor$ ve $\lfloor -\pi \rfloor$ değerlerini hesaplayın.
 2. $\lfloor x \rfloor = -2$ denklemini çözün ve çözümü bir sayı doğrusunda çizin.
 3. $|x - 1| = 3$ denklemini çözün.
-4. @ex:twf-postage örneğinde 59 g'lık bir mektup ne kadar tutar, 61 g'lık bir mektup ne kadar tutar?
+4. @ex:twf-postage örneğinde 59 g'lık bir paket ne kadar tutar, 61 g'lık bir paket ne kadar tutar?
 :::

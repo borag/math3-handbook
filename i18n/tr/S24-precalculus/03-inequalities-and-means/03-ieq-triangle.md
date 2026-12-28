@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sayı doğrusunda sağa 3 adım yürüyün, sonra 2 adım daha. Başladığınız yerden 5 adım uzakta kalırsınız. Şimdi sağa 3 adım, sonra sola 5 adım yürüyün. 8 adım yürüdünüz ama başlangıçtan yalnızca 2 adım uzaktasınız. Başlangıçtan uzaklık, yürüdüğünüz adım sayısından fazla değildir. Adımlar zıt yönlerdeyse uzaklık daha da azdır.
+Sayı doğrusunda sağa 3 adım yürüyün, sonra 2 adım daha. Başladığınız yerden 5 adım uzakta olursunuz. Şimdi sağa 3 adım, sonra sola 5 adım yürüyün. 8 adım yürüdünüz ama başlangıçtan yalnızca 2 adım uzaktasınız. Başlangıçtan uzaklık, yürüdüğünüz adım sayısından fazla değildir. Adımlar zıt yönlerdeyse uzaklık daha da azdır.
 
 ## Eşitsizlik
 
@@ -17,13 +17,13 @@ Sayı doğrusunda sağa 3 adım yürüyün, sonra 2 adım daha. Başladığını
 :::
 
 ::: theorem thm:ieq-triangle (Mutlak değer için üçgen eşitsizliği)
-Her $a$ ve $b$ gerçek sayısı için şu eşitsizlik vardır:
+Her $a$ ve $b$ gerçek sayısı için şu eşitsizlik geçerlidir:
 $$ |a + b| \le |a| + |b|. $$
 Eşitlik ancak ve ancak $ab \ge 0$ ise, yani $a$ ile $b$ zıt işaretli değilse geçerlidir.
 :::
 
 ::: proof
-Her $u$ sayısı için $-|u| \le u \le |u|$ olur, çünkü $|u|$ ya $u$ ya da $-u$'dur ve negatif değildir. O hâlde şu eşitsizlikler vardır:
+Her $u$ sayısı için $-|u| \le u \le |u|$ olur, çünkü $|u|$ ya $u$ ya da $-u$'dur ve negatif değildir. O hâlde şu eşitsizlikler geçerlidir:
 $$ -|a| \le a \le |a|, \qquad -|b| \le b \le |b|. $$
 İki zinciri toplamak (@prop:ieq-rules önermesindeki üçüncü kural) şunu verir:
 $$ -\left(|a| + |b|\right) \le a + b \le |a| + |b|. $$
@@ -41,7 +41,7 @@ Eşitsizlik daha çok terime de genişler. Üç sayı için, teoremi iki kez kul
 ## Ondan çıkan iki biçim
 
 ::: corollary cor:ieq-distances (Üçüncü bir noktadan geçen uzaklıklar)
-Her $x$, $y$ ve $z$ gerçek sayısı için şu eşitsizlik vardır:
+Her $x$, $y$ ve $z$ gerçek sayısı için şu eşitsizlik geçerlidir:
 $$ |x - z| \le |x - y| + |y - z|. $$
 :::
 
@@ -52,7 +52,7 @@ $$ |x - z| \le |x - y| + |y - z|. $$
 Sözle: $x$'ten $z$'ye uzaklık, $x$'ten $y$'ye uzaklık ile $y$'den $z$'ye uzaklığın toplamından fazla değildir. $y$ üzerinden dolaşmak hiçbir zaman daha kısa değildir.
 
 ::: corollary cor:ieq-reverse (Ters üçgen eşitsizliği)
-Her $a$ ve $b$ gerçek sayısı için şu eşitsizlik vardır:
+Her $a$ ve $b$ gerçek sayısı için şu eşitsizlik geçerlidir:
 $$ \big| |a| - |b| \big| \le |a - b|. $$
 :::
 
@@ -60,7 +60,7 @@ $$ \big| |a| - |b| \big| \le |a - b|. $$
 $a = (a - b) + b$ yazın. @thm:ieq-triangle gereğince $|a| \le |a - b| + |b|$ olur, yani $|a| - |b| \le |a - b|$. $a$ ile $b$'yi değiştirmek $|b| - |a| \le |b - a| = |a - b|$ verir. Böylece $|a| - |b|$ sayısı da, onun negatifi de $|a - b|$'den fazla değildir. İddia budur.
 :::
 
-Ters biçim bir alt sınır verir. $|x| \le 1$ ise $|x^2 - 4| \ge 4 - |x|^2 \ge 4 - 1 = 3$ olur. Bir kesrin paydası için alt sınır, kesir için üst sınırdır: $|x| \le 1$ iken şu eşitsizlik vardır:
+Ters biçim bir alt sınır verir. $|x| \le 1$ ise $|x^2 - 4| \ge 4 - |x|^2 \ge 4 - 1 = 3$ olur. Bir kesrin paydası için alt sınır, kesir için üst sınırdır: $|x| \le 1$ iken şu eşitsizlik geçerlidir:
 $$ \left|\frac{1}{x^2 - 4}\right| \le \frac{1}{3}. $$
 
 ::: pitfall pit:ieq-minus (Yanlış işaret)

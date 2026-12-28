@@ -12,7 +12,7 @@ Galileo, yaklaşık 1599'da sikloide adını verdi. Ad, Yunancada “çember” 
 
 Sikloit, iki ünlü sorunun cevabı çıktı. Christiaan Huygens 1673'te, sürtünmesiz biçimde baş aşağı duran bir sikloidin içinde kayan bir topun, her başlangıç yüksekliğinden dibe aynı sürede vardığını ispatladı. Bunu, salınımı geniş de olsa dar da olsa aynı sürede tamamlanan bir sarkaçlı saat yapmak için kullandı [@huygens1673]. 1696'da Johann Bernoulli, bir topu bir noktadan daha alçaktaki bir noktaya en kısa sürede taşıyan yolun hangi eğri olduğunu sordu. Onun, kardeşi Jacob'un, Leibniz'in ve Newton'un bulduğu cevap yine bir sikloit kemeriydi. Bu sorunlar varyasyonlar hesabının başlamasına yardım etti.
 
-Nathaniel Bowditch, 1815'te iki yönde salınan bir sarkaçla @sec:pmc-lissajous kısmındaki eğrileri inceledi. Jules Antoine Lissajous onları 1857'de görünür kıldı: birbirine dik duran iki diyapazona küçük aynalar tutturdu ve bir ışık demetini birinden ötekine yansıtarak bir perdeye düşürdü. Eğrileri, bugün bir osiloskopun iki sinyali karşılaştırması gibi, diyapazonları karşılaştırmak ve akort etmek için kullandı.
+Nathaniel Bowditch, 1815'te iki yönde salınan bir sarkaçla @sec:pmc-lissajous kısmındaki eğrileri inceledi. Jules Antoine Lissajous onları 1857'de görünür kıldı: birbirine dik duran iki diyapazona küçük aynalar tutturdu ve bir ışık demetini birinden ötekine yansıtarak bir perdeye düşürdü. Eğrileri, bugün bir osiloskobun iki sinyali karşılaştırması gibi, diyapazonları karşılaştırmak ve akort etmek için kullandı.
 
 ## Buradan nereye
 

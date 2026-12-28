@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:sec-rates {level=1}
-Ortalama değişim hızını bulun: (a) $f(x) = x^2 - 4x$ fonksiyonunun 0 ile 2 arasındaki ve 1 ile 4 arasındaki; (b) $g(x) = \sqrt x$ fonksiyonunun 1 ile 9 arasındaki; (c) $\sin x$ fonksiyonunun 0 ile $\frac{\pi}{2}$ arasındaki.
+Ortalama değişim oranını bulun: (a) $f(x) = x^2 - 4x$ fonksiyonunun 0 ile 2 arasındaki ve 1 ile 4 arasındaki; (b) $g(x) = \sqrt x$ fonksiyonunun 1 ile 9 arasındaki; (c) $\sin x$ fonksiyonunun 0 ile $\frac{\pi}{2}$ arasındaki.
 :::
 
 ::: exercise exr:sec-units {level=1}
@@ -84,8 +84,8 @@ $f$ ve $g$ grafiklerinin $a$ noktasındaki eğimlerinin $p$ ve $q$ olduğunu var
 
 ## Konuşalım
 
-1. Hareket eden bir araba bir anda hiç yol almaz. Bir anda nasıl bir hızı olabilir? Zenon'a kadar giden bu bilmeceyi @def:sec-slope ile karşılaştırın.
+1. Hareket eden bir araba bir anda hiç yol almaz. Bir anda nasıl bir hızı olabilir? Zenon'a kadar giden bu paradoksu @def:sec-slope ile karşılaştırın.
 2. Bir eğrinin teğeti, eğriyle bir kez kesişen bir doğruyla aynı şey midir? Fikri, $(1, 1)$ noktasındaki teğeti $y = 3x - 2$ eğriyle yeniden kesişen $y = x^3$ üzerinde ve $y = x^2$ eğrisiyle bir kez kesişen düşey $x = 1$ doğrusu üzerinde deneyin.
 3. Bir sınıf arkadaşınız $\frac{2^h - 1}{h}$ ifadesini bir hesap makinesinde $h = 10^{-15}$ ile hesaplıyor ve yanlış bir cevap ya da 0 buluyor. Tanım $h$'nin sonsuza kadar küçülmesine izin verdiği hâlde, bir adım hesap makinesi için neden çok küçük olabilir?
 
-Proje: Bir hesap tablosuyla, $b^x$ grafiğinin $(0, 1)$ noktasında eğimi 1 olan $b$ tabanını bulun. $b = 2$ ve $b = 3$ için $h = \pm 0.0001$ ile $\frac{b^h - 1}{h}$ değerini hesaplayın, sonra taban aralığının orta noktası için hesaplayın ve Bölüm 8'deki ikiye bölme yönteminde olduğu gibi aralığı tekrar tekrar yarıya bölün. Aralığın uzunluğu $0.001$ olduğunda durun. Bulduğunuz tabanı $e = 2.718\,28\ldots$ ile karşılaştırın ve cevabı @thm:sec-exp ve @cor:sec-base ile açıklayın.
+Proje: Bir hesap tablosuyla, $b^x$ grafiğinin $(0, 1)$ noktasında eğimi 1 olan $b$ tabanını bulun. $b = 2$ ve $b = 3$ için $h = \pm 0.0001$ ile $\frac{b^h - 1}{h}$ değerini hesaplayın, sonra taban aralığının orta noktası için hesaplayın ve Bölüm 8'deki ikiye bölme yönteminde olduğu gibi aralığı tekrar tekrar iki eşit parçaya ayırın. Aralığın uzunluğu $0.001$ olduğunda durun. Bulduğunuz tabanı $e = 2.718\,28\ldots$ ile karşılaştırın ve cevabı @thm:sec-exp ve @cor:sec-base ile açıklayın.

@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sinüs ve kosinüs, tekrar eden birçok şeyi anlatır. Örnekler şunlardır: bir sarkacın salınımı, dönme dolaptaki bir koltuğun yüksekliği, duvar prizindeki gerilim, bir yıl boyunca günün uzunluğu. Bu kısım, S19'daki grafiklerini hatırlatır ve ikisi arasındaki bağı ispatlar.
+Sinüs ve kosinüs, tekrar eden birçok şeyi anlatır. Örnekler şunlardır: bir sarkacın salınımı, dönme dolaptaki bir koltuğun yüksekliği, prizdeki gerilim, bir yıl boyunca günün uzunluğu. Bu kısım, S19'daki grafiklerini hatırlatır ve ikisi arasındaki bağı ispatlar.
 
 ## Çemberden dalgaya
 
-Bu kitapta açılar S19'daki gibi radyanla ölçülür ve $x$ bir gerçek sayıdır, derece sayısı değildir. $(1, 0)$ noktasından başlayarak birim çember üzerinde saat yönünün tersine $t$ uzunluğunda yürüyün. Bir noktaya varırsınız ve bu noktanın koordinatları $(\cos t, \sin t)$ olur. $t$ negatif olduğunda saat yönünde yürüyün. Yani $\sin t$ noktanın yüksekliğidir, $\cos t$ ise noktanın $y$ ekseninin sağındaki uzaklığıdır ve bir işareti vardır.
+Bu kitapta açılar S19'daki gibi radyanla ölçülür ve $x$ bir gerçek sayıdır, derece sayısı değildir. $(1, 0)$ noktasından başlayarak birim çember üzerinde saat yönünün tersine $t$ uzunluğunda yürüyün. Bir noktaya varırsınız ve bu noktanın koordinatları $(\cos t, \sin t)$ olur. $t$ negatif olduğunda saat yönünde yürüyün. Yani $\sin t$ noktanın yüksekliğidir, $\cos t$ ise noktanın $y$ eksenine uzaklığıdır; sağda pozitif, solda negatif alınır.
 
 @fig:twf-circle-wave yüksekliği çemberden bir grafiğe taşır. $t$, 0'dan $2\pi$'ye büyürken nokta çemberi bir kez dolaşır. Noktanın yüksekliği $\sin x$ grafiğinin bir dalgasını çizer: 0'dan 1'e çıkar, 0'dan geçerek $-1$'e iner ve yeniden 0'a döner.
 
@@ -22,11 +22,11 @@ $(\cos t, \sin t)$ noktası birim çember üzerindedir, bu yüzden $\cos^2 t + \
 
 ## Periyot ve sıfırlar
 
-Bir tur daha attıktan sonra $t + 2\pi$ uzunluğundaki yürüyüş, $t$ uzunluğundaki yürüyüşle aynı noktada biter. Bu yüzden şu eşitlikler vardır:
+Bir tur daha attıktan sonra $t + 2\pi$ uzunluğundaki yürüyüş, $t$ uzunluğundaki yürüyüşle aynı noktada biter. Bu yüzden şu eşitlikler geçerlidir:
 $$ \sin(x + 2\pi) = \sin x \quad \text{ve} \quad \cos(x + 2\pi) = \cos x \quad \text{her değeri için: } x. $$
 S19'un diliyle, iki fonksiyon da periyodiktir ve periyotları $2\pi$'dir: bundan küçük hiçbir pozitif sayı bu özelliği taşımaz. Her fonksiyonun grafiği, $2\pi$ uzunluğundaki her aralıktan sonra tekrar eder.
 
-Çemberin noktası $x$ ekseni üzerinde, yani $(1, 0)$ ya da $(-1, 0)$ noktasında olduğunda yüksekliği 0'dır. Bu, iki yönde de $0$, $\pi$, $2\pi$, ... yarım dönüşten sonra olur. Yani ancak ve ancak bir $k$ tam sayısı için $x = k\pi$ ise $\sin x = 0$ olur. Aynı biçimde nokta $y$ ekseni üzerinde olduğunda $\cos x = 0$ olur, yani ancak ve ancak bir $k$ tam sayısı için $x = \frac{\pi}{2} + k\pi$ ise.
+Çemberin noktası $x$ ekseni üzerinde, yani $(1, 0)$ ya da $(-1, 0)$ noktasında olduğunda yüksekliği 0'dır. Bu, iki yönde de $0$, $1$, $2$, ... yarım dönüşten sonra olur. Yani ancak ve ancak bir $k$ tam sayısı için $x = k\pi$ ise $\sin x = 0$ olur. Aynı biçimde nokta $y$ ekseni üzerinde olduğunda $\cos x = 0$ olur, yani ancak ve ancak bir $k$ tam sayısı için $x = \frac{\pi}{2} + k\pi$ ise.
 
 ## Simetri
 
@@ -42,7 +42,7 @@ $-x$ uzunluğundaki yürüyüş, $x$ uzunluğundaki yürüyüşle aynı yolu al�
 
 @fig:twf-waves içindeki $\sin x$ ve $\cos x$ grafikleri aynı biçimdedir. Kosinüs en üst noktasına $x = 0$ değerinde, yani sinüsten çeyrek periyot önce ulaşır. Sinüs en üst noktasına $x = \frac{\pi}{2}$ değerinde ulaşır.
 
-::: proposition prop:twf-shift (Kaydırılmış sinüs olarak kosinüs)
+::: proposition prop:twf-shift (Ötelenmiş sinüs olarak kosinüs)
 Her gerçek $x$ için $\cos x = \sin\left(x + \frac{\pi}{2}\right)$. Yani $\cos x$ grafiği, $\sin x$ grafiğinin sola doğru $\frac{\pi}{2}$ ötelenmiş hâlidir.
 :::
 
@@ -53,7 +53,7 @@ S17'ye göre, $c > 0$ olmak üzere $y = f(x + c)$ grafiği, $y = f(x)$ grafiğin
 :::
 
 ::: figure fig:twf-waves {fig=s24-twf-waves width=1.0}
-$-2\pi$ ile $2\pi$ arasında $y = \sin x$ ve $y = \cos x$ grafikleri. Ok, sinüsün en üst noktasını kosinüsün en üst noktasına taşıyan $\frac{\pi}{2}$ ötelemeyi gösterir. Küme parantezi bir periyodu işaretler.
+$-2\pi$ ile $2\pi$ arasında $y = \sin x$ ve $y = \cos x$ grafikleri. Ok, sinüsün en üst noktasını kosinüsün en üst noktasına taşıyan $\frac{\pi}{2}$ ötelemeyi gösterir. Süslü parantez bir periyodu gösterir.
 :::
 
 ## Uzatılmış dalgalar

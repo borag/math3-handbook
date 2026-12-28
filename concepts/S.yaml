@@ -9255,7 +9255,7 @@
   term:
     en: average rate of change
     vi: tốc độ thay đổi trung bình
-    tr: ortalama değişim hızı
+    tr: ortalama değişim oranı
   home: S24/09-secant-slopes/01-sec-average-rate
   prerequisites: [slope-of-line]
 - id: secant-slope

@@ -25,7 +25,7 @@ $f$, $a$'yı içeren bir aralıkta tanımlı bir fonksiyon olsun. $f$'nin $a$'da
 | $\frac1t$ | 1 | $\ln x$ | @sec:are-sums |
 | $9.8\,t$ | 0 | $4.9\,x^2$ | @ex:are-galileo |
 
-Bir işaretli hız için, başlangıçtan itibaren alan fonksiyonu, $x$ anına kadar konumdaki değişimdir. Yani bir işaretli hızın alan fonksiyonu, başlangıçtan ölçülen konumdur. Bir akış hızı için ise depodaki hacimdir. Alan fonksiyonu, yol sayacının göstergesi gibi biriken bir toplamdır.
+Bir hız için, başlangıçtan itibaren alan fonksiyonu, $x$ anına kadar konumdaki değişimdir. Yani bir hızın alan fonksiyonu, başlangıçtan ölçülen konumdur. Bir akış hızı için ise depodaki hacimdir. Alan fonksiyonu, yol sayacının göstergesi gibi biriken bir toplamdır.
 
 ::: figure fig:are-area-function {fig=s24-are-area-function width=0.8}
 Solda, $f(t) = t^2$ eğrisinin altında 0'dan $x$'e kadar uzanan bölge; alanı $A(x) = \frac{x^3}{3}$'tür. Sağda, $A$'nın grafiği ve ona $x = 1$ noktasında değen doğru. Bu doğrunun eğimi 1'dir, yani $f(1)$'dir.
@@ -66,7 +66,7 @@ $$ \frac{(x + h)^5 - x^5}{5h} = x^4 + 2x^3 h + 2x^2 h^2 + x h^3 + \frac{h^4}{5},
 ve bu, $h \to 0$ iken $x^4$'e yakınsar. Yani $t^4$'ün altında 1'den 2'ye kadar alan $\frac{32}{5} - \frac15 = \frac{31}{5} = 6.2$'dir. On şeritli bir orta nokta toplamı $6.1883$ verir ve bu uyuşur.
 :::
 
-Bu, Bölüm 9'un ve bu bölümün iki sorusu arasındaki bağdır. Bölüm 9 bir eğrinin eğimini, bu bölüm eğrinin altındaki alanı sorar. Teorem, bu iki sorunun birbirinin tersi olduğunu söyler: alan fonksiyonunun eğimi, ilk fonksiyondur. Analiz bu bağ üzerine kuruludur ve N1 onu tam genellikle ispatlar.
+Bu, Bölüm 9'un ve bu bölümün iki sorusu arasındaki bağdır. Bölüm 9 bir eğrinin eğimini, bu bölüm eğrinin altındaki alanı sorar. Teorem, bu iki sorunun birbirinin tersi olduğunu söyler: alan fonksiyonunun eğimi, ilk fonksiyondur. Analiz bu bağ üzerine kuruludur ve N1 onu en genel hâliyle ispatlar.
 
 ::: pitfall pit:are-start (Başlangıç önemlidir)
 Alan fonksiyonu başlangıcına bağlıdır. $t$'nin 0'dan başlayan alan fonksiyonu $\frac{x^2}{2}$, 2'den başlayan alan fonksiyonu $\frac{x^2}{2} - 2$'dir. İkisinin de $x$'teki eğimi $x$'tir. Farklı başlangıçlar, bir sabit kadar farklı fonksiyonlar verir ve bu fark, iki başlangıç arasındaki alandır. Bir alanı $G(b) - G(a)$ diye hesaplarken, doğru eğime sahip her $G$ tahmini işe yarar, çünkü sabit sadeleşir.
@@ -76,5 +76,5 @@ Alan fonksiyonu başlangıcına bağlıdır. $t$'nin 0'dan başlayan alan fonksi
 1. $f(t) = 3$ fonksiyonunun $a = 1$'den, $f(t) = 2t$ fonksiyonunun $a = 0$'dan başlayan alan fonksiyonunu yazın.
 2. Tabloyu kullanarak $t^3$'ün altında 2'den 3'e kadar alanı bulun.
 3. $A(x) = \frac{x^2}{2}$ için $x$'ten $x + h$'ye kirişin eğimini ve $h \to 0$ iken limitini hesaplayın.
-4. Bir $v$ işaretli hızının 0'dan başlayan alan fonksiyonu $0 \le x \le 3$ için $A(x) = 3x^2 - x^3$'tür. Cisim $x = 2$ anında nerededir? $x = 2$ anında ileri doğru mu hareket ediyor?
+4. Bir $v$ hızının 0'dan başlayan alan fonksiyonu $0 \le x \le 3$ için $A(x) = 3x^2 - x^3$'tür. Cisim $x = 2$ anında nerededir? $x = 2$ anında ileri doğru mu hareket ediyor?
 :::

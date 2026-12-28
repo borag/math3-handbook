@@ -25,7 +25,7 @@ $$ L_n = f(x_0)\,\Delta x + f(x_1)\,\Delta x + \dots + f(x_{n-1})\,\Delta x = \D
 $$ R_n = f(x_1)\,\Delta x + f(x_2)\,\Delta x + \dots + f(x_n)\,\Delta x = \Delta x \sum_{k=1}^{n} f(x_k). $$
 :::
 
-İki toplam $f(x_1)\,\Delta x, \dots, f(x_{n-1})\,\Delta x$ terimlerini ortak kullanır. Her uçta bir terim bakımından ayrılırlar: sol toplamda $f(a)\,\Delta x$ vardır, sağ toplamda onun yerine $f(b)\,\Delta x$ vardır. Bu yüzden şu eşitlik vardır:
+İki toplam $f(x_1)\,\Delta x, \dots, f(x_{n-1})\,\Delta x$ terimlerini ortak kullanır. Her uçta bir terim bakımından ayrılırlar: sol toplamda $f(a)\,\Delta x$ vardır, sağ toplamda onun yerine $f(b)\,\Delta x$ vardır. Bu yüzden şu eşitlik geçerlidir:
 $$ R_n - L_n = \big(f(b) - f(a)\big)\,\Delta x, $$
 bunu aşağıda kullanacağız.
 
@@ -45,7 +45,7 @@ $[0, 1]$ üzerinde $x^2$'nin dört şeritli sol ve sağ toplamı. Her sol dikdö
 Örnekteki resim her artan fonksiyon için geçerlidir. $f$, bir $[x_{k-1}, x_k]$ parçasında artansa, parçadaki en küçük değerini sol uçta, en büyük değerini sağ uçta alır.
 
 ::: proposition prop:are-between (Toplamlar alanı içine alır)
-$f \ge 0$, $[a, b]$ üzerinde artan olsun ve $A$, $f$'nin $a$'dan $b$'ye altındaki alan olsun. O zaman her $n$ için şu eşitsizlik vardır:
+$f \ge 0$, $[a, b]$ üzerinde artan olsun ve $A$, $f$'nin altında $a$'dan $b$'ye kadar kalan alan olsun. O zaman her $n$ için şu eşitsizlik geçerlidir:
 $$ L_n \le A \le R_n. $$
 $f \ge 0$ azalansa eşitsizlikler tersine döner: $R_n \le A \le L_n$.
 :::
@@ -68,7 +68,7 @@ Toplamlar iki yandan $0.333$'e yakın bir sayıya doğru yaklaşır. Son sütund
 ## Toplamlar arasındaki fark
 
 ::: proposition prop:are-gap (Sol ve sağ toplam arasındaki fark)
-$f$, $[a, b]$ üzerinde artan olsun. O zaman şu eşitlik vardır:
+$f$, $[a, b]$ üzerinde artan olsun. O zaman şu eşitlik geçerlidir:
 $$ R_n - L_n = \frac{\big(f(b) - f(a)\big)(b - a)}{n}. $$
 Bu yüzden $L_n$ ve $R_n$ toplamlarının her biri $A$ alanından en fazla bu kadar farklıdır.
 :::
@@ -86,7 +86,7 @@ Solda, $[0, 1]$ üzerinde $x^2$'nin altı şeritli sağ toplamının sol toplam�
 Fark $\frac1n$ gibi küçülür: on kat daha çok şerit, on kat daha küçük bir fark verir. $[0, 1]$ üzerinde $x^2$ için fark, tablonun gösterdiği gibi $\frac1n$'dir. Bu toplamlardan alanı $0.001$ içinde bulmak için $n \ge 1000$ gerekir. Bir hesap tablosu bin sayıyı bir anda toplar ama elle bu yavaştır. @sec:are-midpoint-trapezoid çok daha iyi sonuç veren toplamlar bulur.
 
 ::: pitfall pit:are-left-lower (Sol toplam her zaman küçük olan değildir)
-Artan bir fonksiyon için sol toplam çok küçük, sağ toplam çok büyüktür. Azalan bir fonksiyon için tersi olur: sol dikdörtgenler eğrinin üstüne taşar. Yukarı aşağı giden bir fonksiyon için, örneğin $[0, \pi]$ üzerinde $\sin x$ için, genel olarak hiçbir toplam bir sınır değildir. O zaman aralığı grafiğin tepesinde ya da dibinde bölün ve fonksiyonun artan ya da azalan olduğu her parçayı ayrı ele alın.
+Artan bir fonksiyon için sol toplam alandan küçük, sağ toplam alandan büyük kalır. Azalan bir fonksiyon için tersi olur: sol dikdörtgenler eğrinin üstüne taşar. Yukarı aşağı giden bir fonksiyon için, örneğin $[0, \pi]$ üzerinde $\sin x$ için, genel olarak hiçbir toplam bir sınır değildir. O zaman aralığı grafiğin tepesinde ya da dibinde bölün ve fonksiyonun artan ya da azalan olduğu her parçayı ayrı ele alın.
 :::
 
 ::: check chk:are-rectangles

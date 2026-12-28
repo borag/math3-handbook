@@ -44,7 +44,7 @@ $a = 2$, $b = \frac{3}{2}$ ve odakları $(\pm\frac{5}{2}, 0)$ olan $\frac{x^2}{4
 :::
 
 ::: proposition prop:con-asymptotes (Hiperbolün asimptotları)
-$\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ hiperbolünün asimptotları $y = \frac{b}{a}x$ ve $y = -\frac{b}{a}x$ doğrularıdır. Daha açık söylersek, sağ üst parçanın $x \ge a$ olan $\left(x, \frac{b}{a}\sqrt{x^2 - a^2}\right)$ noktası için şu eşitsizlik vardır:
+$\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ hiperbolünün asimptotları $y = \frac{b}{a}x$ ve $y = -\frac{b}{a}x$ doğrularıdır. Daha açık söylersek, sağ üst parçanın $x \ge a$ olan $\left(x, \frac{b}{a}\sqrt{x^2 - a^2}\right)$ noktası için şu eşitsizlik geçerlidir:
 $$ 0 < \frac{b}{a}x - \frac{b}{a}\sqrt{x^2 - a^2} \le \frac{ab}{x}. $$
 :::
 
@@ -54,7 +54,7 @@ $$ x - \sqrt{x^2 - a^2} = \frac{x^2 - (x^2 - a^2)}{x + \sqrt{x^2 - a^2}} = \frac
 Kesir pozitiftir ve paydası en az $x$ olduğu için en çok $\frac{a^2}{x}$ olur. $\frac{b}{a}$ ile çarpın. Eğrinin öbür üç parçası simetriyle çıkar.
 :::
 
-$x$ büyüdükçe $\frac{ab}{x}$, 0'a doğru küçülür ve eğri, doğruya değmeden istediğimiz kadar yaklaşır. Bu, S17'deki [[slant-asymptote|eğik asimptot]] kavramıdır; ancak burada eğri, tek bir fonksiyonun grafiği değildir. Bir hiperbolün iyi bir çizimi kutu ve köşegenleriyle başlar. Sonra kollar tepe noktalarından geçer ve köşegenlere sokulur.
+$x$ büyüdükçe $\frac{ab}{x}$, 0'a doğru küçülür ve eğri, doğruya değmeden istediğimiz kadar yaklaşır. Bu, S17'deki [[slant-asymptote|eğik asimptot]] kavramıdır; ancak burada eğri, tek bir fonksiyonun grafiği değildir. Bir hiperbolün iyi bir çizimi kutu ve köşegenleriyle başlar. Sonra kollar tepe noktalarından geçer ve köşegenlere yaklaşır.
 
 ::: example ex:con-hyperbola-read (Bir hiperbolü okumak)
 $9x^2 - 16y^2 = 144$ eğrisini kabaca çizin. 144'e bölün: $\frac{x^2}{16} - \frac{y^2}{9} = 1$. Demek ki $a = 4$, $b = 3$ ve $c^2 = 16 + 9 = 25$'tir. Tepe noktaları $(\pm 4, 0)$, odaklar $(\pm 5, 0)$ ve asimptotlar $y = \pm\frac{3}{4}x$'tir. Kutunun köşeleri $(\pm 4, \pm 3)$'tür. $x = 8$ için eğride $y = \frac{3}{4}\sqrt{48} \approx 5.20$, asimptotta ise $y = 6$'dır: aradaki fark $0.80$'dir ve $\frac{ab}{x} = 1.5$ sınırının altındadır.
@@ -79,12 +79,12 @@ $xy = 1$ eğrisi bir hiperboldür: tepe noktaları $y = x$ doğrusu üzerindeki 
 :::
 
 ::: example ex:con-xy ($xy = 1$ hiperbolü)
-Bir noktanın konumunu $y = x$ doğrusu boyunca ve ona dik doğrultuda, $u = \frac{x + y}{\sqrt{2}}$ ve $v = \frac{y - x}{\sqrt{2}}$ yeni koordinatlarıyla ölçün. Bunlar, eksenleri $45^\circ$ döndürülmüş koordinatlardır; yani orijin etrafında bir [[rotation-about-a-point|dönme]] söz konusudur ve uzaklıklar korunur. O zaman şu eşitlik vardır:
+Bir noktanın konumunu $y = x$ doğrusu boyunca ve ona dik doğrultuda, $u = \frac{x + y}{\sqrt{2}}$ ve $v = \frac{y - x}{\sqrt{2}}$ yeni koordinatlarıyla ölçün. Bunlar, eksenleri $45^\circ$ döndürülmüş koordinatlardır; yani orijin etrafında bir [[rotation-about-a-point|dönme]] söz konusudur ve uzaklıklar korunur. O zaman şu eşitlik geçerlidir:
 $$ u^2 - v^2 = \frac{(x + y)^2 - (y - x)^2}{2} = \frac{4xy}{2} = 2xy. $$
 Böylece $xy = 1$, $u^2 - v^2 = 2$ olur, yani $\frac{u^2}{2} - \frac{v^2}{2} = 1$. Bu, $a = b = \sqrt{2}$ ve $c = 2$ olan bir hiperboldür. Tepe noktaları $u = \pm\sqrt{2}$, $v = 0$ noktalarındadır; bunlar $(1, 1)$ ve $(-1, -1)$ noktalarıdır. Odakları $y = x$ doğrusu üzerinde $u = \pm 2$ noktalarındadır; bunlar $\left(\sqrt{2}, \sqrt{2}\right)$ ve $\left(-\sqrt{2}, -\sqrt{2}\right)$ noktalarıdır.
 :::
 
-$a = b$ olan bir hiperbolün asimptotları birbirine diktir ve buna dik hiperbol denir. $k > 0$ olan her $y = \frac{k}{x}$ grafiği bir dik hiperboldür.
+$a = b$ olan bir hiperbolün asimptotları birbirine diktir ve buna ikizkenar hiperbol denir. $k > 0$ olan her $y = \frac{k}{x}$ grafiği bir ikizkenar hiperboldür.
 
 ::: check chk:con-hyperbola
 1. $\frac{x^2}{9} - \frac{y^2}{16} = 1$ hiperbolünün tepe noktalarını, odaklarını ve asimptotlarını bulun.

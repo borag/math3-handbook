@@ -14,8 +14,8 @@ $t$ anından $t + h$ anına kadar nokta $P(t)$ konumundan $P(t + h)$ konumuna gi
 $$ \frac{P(t + h) - P(t)}{h} = \left(\frac{x(t + h) - x(t)}{h},\ \frac{y(t + h) - y(t)}{h}\right). $$
 Bu vektör, $P(t)$ noktasından $P(t + h)$ noktasına giden kiriş boyunca uzanır ve uzunluğu kirişin uzunluğunun zamana bölünmesine eşittir.
 
-::: definition def:pmc-velocity (Hız vektörü ve hız)
-$h$, 0'a yaklaştıkça ortalama hız vektörünün iki koordinatının $u$ ve $v$ sayılarına yaklaştığını varsayalım. O zaman $(u, v)$ vektörü noktanın $t$ anındaki hız vektörüdür, uzunluğu $\sqrt{u^2 + v^2}$ ise noktanın hızıdır.
+::: definition def:pmc-velocity (Hız vektörü ve sürat)
+$h$, 0'a yaklaştıkça ortalama hız vektörünün iki koordinatının $u$ ve $v$ sayılarına yaklaştığını varsayalım. O zaman $(u, v)$ vektörü noktanın $t$ anındaki hız vektörüdür, uzunluğu $\sqrt{u^2 + v^2}$ ise noktanın süratidir.
 :::
 
 “Yaklaşır” sözü burada @sec:new-from-old kısmındaki gibi kullanılıyor; orada $\frac{\sin x}{x}$ ifadesi 1'e yaklaşıyordu. N1 bu sözleri kesin hâle getirir. Şimdilik hesap yaparız: $h$'yi küçültün, sadeleştirin ve hangi sayıların kaldığını görün.
@@ -31,7 +31,7 @@ Birim çember üzerinde $t = 0.6$ anında, $h = 1.2$, $0.6$ ve $0.3$ için ortal
 ::: proposition prop:pmc-circle (Çember üzerinde hız vektörü)
 $r > 0$ ve $\omega > 0$ olmak üzere $x = r\cos\omega t$, $y = r\sin\omega t$ noktasının $t$ anındaki hız vektörü
 $$ (-r\omega\sin\omega t,\ r\omega\cos\omega t) $$
-vektörüdür. Bu vektör yarıçapa diktir ve hız $r\omega$'dır.
+vektörüdür. Bu vektör yarıçapa diktir ve sürat $r\omega$'dır.
 :::
 
 ::: proof
@@ -48,11 +48,11 @@ $$ \frac{r\cos(\omega(t + h)) - r\cos\omega t}{h} = r\omega \cdot \frac{\cos(s +
 ve $k$, $h$ ile birlikte 0'a yaklaştığından bu ifade $-r\omega\sin s$'ye yaklaşır. İkinci koordinat da aynıdır. Hız vektörünün $(r\cos s, r\sin s)$ yarıçapıyla iç çarpımı $-r^2\omega\cos s\sin s + r^2\omega\sin s\cos s = 0$'dır ve hız vektörünün uzunluğu $r\omega\sqrt{\sin^2 s + \cos^2 s} = r\omega$'dır.
 :::
 
-$r\omega$ hızı, onu bir yayın uzunluğundan bulan @prop:rad-speed ile uyuşur. Şimdi yönü de biliyoruz: çembere değen doğru boyunca, yarıçapa dik. Sapandan fırlatılan bir taş bu doğru boyunca uçar.
+$r\omega$ sürati, onu bir yayın uzunluğundan bulan @prop:rad-speed ile uyuşur. Şimdi yönü de biliyoruz: çembere değen doğru boyunca, yarıçapa dik. Sapandan fırlatılan bir taş bu doğru boyunca uçar.
 
 ## Atılan bir top
 
-Bir top yerden, yatayla $\alpha$ açısı yapacak biçimde ve $v$ hızıyla atılıyor. Başlangıçtaki hız vektörü $(v\cos\alpha, v\sin\alpha)$'dır. Havayı yok sayarsak yatay hareket hızını korur ve yer çekimi, $t$ süresinde yüksekliği $\frac{1}{2}gt^2$ kadar aşağı çeker. Burada $g \approx 9.8$ metre bölü saniye karedir. Buna göre
+Bir top yerden, yatayla $\alpha$ açısı yapacak biçimde ve $v$ süratiyle atılıyor. Başlangıçtaki hız vektörü $(v\cos\alpha, v\sin\alpha)$'dır. Hava direncini yok sayarsak yatay hareket hızını korur ve yer çekimi, $t$ süresinde yüksekliği $\frac{1}{2}gt^2$ kadar aşağı çeker. Burada $g \approx 9.8$ m/s²'dir. Buna göre
 $$ x = vt\cos\alpha, \qquad y = vt\sin\alpha - \tfrac{1}{2}gt^2. $$
 Bunlar Galileo'nun bulduğu denklemlerdir. @fig:pmc-projectile bunları dört açı için çiziyor.
 
@@ -74,12 +74,12 @@ Saniyede 20 metre hızla $30^\circ$, $45^\circ$, $60^\circ$ ve $75^\circ$ açıl
 
 ## Yuvarlanan tekerlek
 
-Şimdi bölüm girişindeki son soruya gelelim. Yarıçapı $r$ olan bir tekerlek $t$ süresinde $t$ açısı kadar dönsün. Böylece merkezi $(rt, r)$ sağa doğru $r$ hızıyla hareket eder. Jantın bir noktası @thm:pmc-cycloid teoremindeki sikloit üzerinde hareket eder.
+Şimdi bölüm girişindeki son soruya gelelim. Yarıçapı $r$ olan bir tekerlek $t$ süresinde $t$ açısı kadar dönsün. Böylece merkezi $(rt, r)$ sağa doğru $r$ süratiyle hareket eder. Tekerleğin dış kenarındaki bir nokta @thm:pmc-cycloid teoremindeki sikloit üzerinde hareket eder.
 
 ::: theorem thm:pmc-wheel (Yuvarlanan bir tekerleğin bir noktasının hız vektörü)
 $x = r(t - \sin t)$, $y = r(1 - \cos t)$ noktasının hız vektörü
 $$ \big(r(1 - \cos t),\ r\sin t\big) $$
-ve hızı $2r\left|\sin\frac{t}{2}\right|$'dir. Hız vektörü, noktadan temas noktası $T = (rt, 0)$'ya giden doğruya diktir ve hız, noktanın $T$'ye uzaklığına eşittir.
+ve sürati $2r\left|\sin\frac{t}{2}\right|$'dir. Hız vektörü, noktadan temas noktası $T = (rt, 0)$'ya giden doğruya diktir ve sürat, noktanın $T$'ye uzaklığına eşittir.
 :::
 
 ::: proof
@@ -90,13 +90,13 @@ $$ r^2\left(1 - 2\cos t + \cos^2 t + \sin^2 t\right) = 2r^2(1 - \cos t) = 4r^2\s
 $T$ noktasından noktaya giden vektör $(-r\sin t, r - r\cos t)$'dir. Bu vektörün hız vektörüyle iç çarpımı $-r^2\sin t(1 - \cos t) + r^2\sin t(1 - \cos t) = 0$'dır ve uzunluğunun karesi $r^2\sin^2 t + r^2(1 - \cos t)^2 = 2r^2(1 - \cos t)$'dir; bu, hız vektörünün uzunluğunun karesiyle aynıdır.
 :::
 
-Noktanın hız vektörü, merkezin $(r, 0)$ hız vektörü ile merkez etrafında dönmenin $(-r\cos t, r\sin t)$ hız vektörünün toplamıdır. En üstte, $t = \pi$ anında, ikisi eşittir ve toplanır: hız $2r$'dir, yani bisikletin hızının iki katıdır. En altta, $t = 0$ anında, birbirini yok ederler: yola değen nokta o anda durmaktadır. Teorem daha fazlasını söyler. Her anda tekerlek, sanki orada çivilenmiş gibi, temas noktası etrafında döner. Her nokta, $T$'ye giden doğrusuna dik olarak hareket eder ve hızı $T$'ye uzaklığıyla orantılıdır. @fig:pmc-wheel-velocity bunu gösteriyor.
+Noktanın hız vektörü, merkezin $(r, 0)$ hız vektörü ile merkez etrafında dönmenin $(-r\cos t, r\sin t)$ hız vektörünün toplamıdır. En üstte, $t = \pi$ anında, ikisi eşittir ve toplanır: sürat $2r$'dir, yani bisikletin süratinin iki katıdır. En altta, $t = 0$ anında, birbirini yok ederler: yola değen nokta o anda durmaktadır. Teorem daha fazlasını söyler. Her anda tekerlek, sanki orada çivilenmiş gibi, temas noktası etrafında döner. Her nokta, $T$'ye giden doğruya dik olarak hareket eder ve sürati $T$'ye uzaklığıyla orantılıdır. @fig:pmc-wheel-velocity bunu gösteriyor.
 
 ::: figure fig:pmc-wheel-velocity {fig=s24-pmc-wheel-velocity width=0.75}
-Yuvarlanan bir tekerleğin yedi noktasının hız vektörleri (yarı ölçekte çizilmiştir) ve merkezin hız vektörü. Her ok, temas noktası $T$'den noktaya giden kesikli doğruya diktir ve uzunluğu $T$'ye uzaklıkla orantılıdır. Üst nokta merkezin iki katı hızla hareket eder ve $T$ durmaktadır.
+Yuvarlanan bir tekerleğin yedi noktasının hız vektörleri (yarı ölçekte çizilmiştir) ve merkezin hız vektörü. Her ok, temas noktası $T$'den noktaya giden kesikli doğruya diktir ve uzunluğu $T$'ye uzaklıkla orantılıdır. Üst nokta merkezin iki katı süratle hareket eder ve $T$ durmaktadır.
 :::
 
-Böylece girişteki soruların cevapları şunlardır. Reflektör 2.2 metre genişliğinde ve 0.7 metre yüksekliğinde kemerler çizer. Hızi sürekli değişir: reflektör yola değdiğinde 0'dır, en üstte ise bisikletin hızının iki katıdır. Hareket hâlindeki bir bisikletin fotoğrafında tekerleğin üstündeki jant telleri bulanıktır, yola yakın olanlar ise nettir.
+Böylece girişteki soruların cevapları şunlardır. Reflektör 2.2 metre genişliğinde ve 0.7 metre yüksekliğinde kemerler çizer. Sürati sürekli değişir: reflektör yola değdiğinde 0'dır, en üstte ise bisikletin süratinin iki katıdır. Hareket hâlindeki bir bisikletin fotoğrafında tekerleğin üstündeki jant telleri bulanıktır, yola yakın olanlar ise nettir.
 
 ::: pitfall pit:pmc-average (Ortalama hız vektörü hareketi gizleyebilir)
 Bir çemberin tam bir turunda nokta başladığı yere geri döner, bu yüzden ortalama hız vektörü sıfır vektörüdür, oysa nokta bütün süre boyunca hareket etmiştir. Uzun bir zamandaki ortalama hız vektörü, tek bir andaki hareket hakkında çok az şey söyler. Bu yüzden $h$'nin 0'a yaklaşmasına izin veririz.
@@ -104,7 +104,7 @@ Bir çemberin tam bir turunda nokta başladığı yere geri döner, bu yüzden o
 
 ::: check chk:pmc-speed
 1. $x = 2t$, $y = t^2$ noktasının $t = 1$ anından $t = 3$ anına kadar ortalama hız vektörünü bulun.
-2. $x = 2t$, $y = t^2$ noktasının $t$ anındaki hız vektörünü ve $t = 1$ anındaki hızını bulun.
+2. $x = 2t$, $y = t^2$ noktasının $t$ anındaki hız vektörünü ve $t = 1$ anındaki süratini bulun.
 3. Bir top saniyede 30 metre hızla ve $30^\circ$ açıyla atılıyor. $g = 9.8$ ile top ne kadar uzağa düşer?
-4. Bir bisiklet saniyede 5 metre hızla gidiyor. Reflektör tekerleğin merkeziyle aynı yükseklikteyken ne kadar hızlı hareket eder?
+4. Bir bisiklet saniyede 5 metre hızla gidiyor. Reflektör tekerleğin merkeziyle aynı yükseklikteyken sürati ne olur?
 :::

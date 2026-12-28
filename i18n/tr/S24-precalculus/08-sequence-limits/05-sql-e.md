@@ -20,7 +20,7 @@ $$ 0 \le e - a_n \le b_n - a_n < \frac{3}{n}, \qquad 0 \le b_n - e \le b_n - a_n
 İki sınır da 0'a yakınsar ve sıkıştırma teoremi (@thm:sql-squeeze) iki limiti de verir.
 :::
 
-Aynı aralıklar, eksi işaretli bir limit de verir. $n \ge 2$ için $m = n - 1$ alın. O zaman şu eşitlik vardır:
+Aynı aralıklar, eksi işaretli bir limit de verir. $n \ge 2$ için $m = n - 1$ alın. O zaman şu eşitlik geçerlidir:
 $$ \left(1 - \frac1n\right)^n = \left(\frac{n - 1}{n}\right)^n = \frac{1}{\left(\frac{m + 1}{m}\right)^{m+1}} = \frac{1}{b_m}. $$
 $n$ büyüdükçe $m$ de büyür ve $b_m \to e$ olur. Bölüm kuralına göre $\left(1 - \frac1n\right)^n \to \frac1e = 0.367\,879\ldots$ olur. Değerinin $\frac1n$ kadarını $n$ kez kaybeden bir borç, $n$ büyükken değerinin yaklaşık $\%37$'sini korur.
 
@@ -30,7 +30,7 @@ $n$ büyüdükçe $m$ de büyür ve $b_m \to e$ olur. Bölüm kuralına göre $\
 
 ## Ne kadar hızlı
 
-$e - a_n < \frac3n$ sınırı hızı dürüstçe gösterir: $a_n$ dizisinin hatası $\frac1n$ gibi küçülür, ondan daha hızlı küçülmez.
+$e - a_n < \frac3n$ sınırı hızı doğru gösterir: $a_n$ dizisinin hatası $\frac1n$ gibi küçülür, ondan daha hızlı küçülmez.
 
 | $n$ | 1 | 10 | 100 | 1000 |
 |---|---|---|---|---|

@@ -42,7 +42,7 @@ Io ile Callisto'dan geçen log-log doğrusunun eğimini bulun. Her uydu için $\
 :::
 
 ::: exercise exr:fit-soup {level=2}
-20 derecelik bir odada bir kase çorba 10 dakikada 85 dereceden 60 dereceye soğuyor. @prop:fit-newton kullanarak çorbanın ne zaman 40 dereceye ineceğini bulun.
+20 derecelik bir odada bir kâse çorba 10 dakikada 85 dereceden 60 dereceye soğuyor. @prop:fit-newton kullanarak çorbanın ne zaman 40 dereceye ineceğini bulun.
 :::
 
 ::: exercise exr:fit-tide {level=2}
@@ -54,7 +54,7 @@ $x = 1, 2, 3, 4, 5, 6$ ve $y = 3.1, 4.8, 7.2, 8.9, 11.1, 12.9$ noktalarına iki 
 :::
 
 ::: exercise exr:fit-salary {level=2}
-İki iş de yılda 30 000 avroyla başlıyor. A işinde maaş her yıl 1500 avro artıyor, B işinde ise her yıl $\%4$ artıyor. Her biri için bir model yazın. B işi hangi yıl ilk kez daha çok ödüyor? B işinin bir noktada A işini neden geçmesi gerektiğini açıklayın.
+İki iş de yılda 600 000 lirayla başlıyor. A işinde maaş her yıl 30 000 lira artıyor, B işinde ise her yıl $\%4$ artıyor. Fiyatların değişmediğini varsayın. Her biri için bir model yazın. B işi ilk kez kaç yıl sonra daha çok ödüyor? B işinin bir noktada A işini neden geçmesi gerektiğini açıklayın.
 :::
 
 ::: exercise exr:fit-room {level=3}
@@ -82,4 +82,4 @@ Bir tablonun adımları eşit ve $h$ olsun, bütün $k$. farkları da $s \ne 0$ 
 2. Kepler yasasını altı gezegenden buldu ve yasa sonradan bulunan gezegenler için de geçerli kalıyor. Nüfus sayımı modeli sekiz sayıma uydu ve 40 yıl içinde başarısız oldu. Farkı ne yaratıyor?
 3. En küçük kareler yöntemi neden artıkların kendilerini değil, karelerini topluyor? Düz toplamda ne ters giderdi?
 
-Proje: Bir fincan sıcak suyun soğumasını ölçün. Yarım saat boyunca iki dakikada bir sıcaklığını ve odanın sıcaklığını kaydedin. Sıcaklığı çizin, sonra odanın sıcaklığından olan fazlalığın logaritmasını çizin. İkinci çizime bir doğru uydurun, @prop:fit-newton modelini yazın ve artık grafiğini çizin.
+Proje: Bir fincan sıcak suyun soğumasını ölçün. Yarım saat boyunca iki dakikada bir sıcaklığını ve odanın sıcaklığını kaydedin. Sıcaklığı çizin, sonra odanın sıcaklığıyla farkın logaritmasını çizin. İkinci çizime bir doğru uydurun, @prop:fit-newton modelini yazın ve artık grafiğini çizin.

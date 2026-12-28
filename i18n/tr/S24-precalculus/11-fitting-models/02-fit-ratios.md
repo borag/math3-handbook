@@ -37,7 +37,7 @@ Tasarruf hesabının farkları bu yüzden 100, 110, 121 idi: her biri bir değer
 Ölçülen değerlerin oranları hiçbir zaman tam olarak eşit olmaz. Doğru niceliği çizersek bir resim, oranların eşite yakın olup olmadığını hemen gösterir.
 
 ::: definition def:fit-semilog (Yarı logaritmik çizim)
-$(x_1, y_1), \dots, (x_n, y_n)$ her $y_i > 0$ olan veriler olsun. Verinin **yarı logaritmik çizim**i, $(x_i, \log y_i)$ noktalarının çizimidir. Yatay eksen olağan ölçeğe sahiptir, düşey eksen $\log y$ değerlerini taşır.
+$(x_1, y_1), \dots, (x_n, y_n)$ her $y_i > 0$ olan veriler olsun. Verinin **yarı logaritmik çizim**i, $(x_i, \log y_i)$ noktalarının çizimidir. Yatay eksen doğrusal ölçeklidir, düşey eksen $\log y$ değerlerini taşır.
 :::
 
 Burada $\log$, S18'deki gibi 10 tabanında [[logarithm|onluk logaritmadır]]. Düşey eksen, $y$ değerleri $\log y$ yüksekliklerine yazılarak işaretlenirse çizim, S18'deki [[semi-log-graph|yarı logaritmik grafiktir]] ve yarı logaritmik kâğıda çizilir. Resim aynıdır, yalnızca etiketler farklıdır.
@@ -69,7 +69,7 @@ $$ m = \frac{1.498 - 0.594}{7} = 0.129 \text{ (on yıl başına)}. $$
 Böylece on yıl başına $b = 10^{0.129} = 1.346$ ve model $P = 3.929 \cdot 1.346^n$ milyondur. Yıl başına çarpan $1.346^{1/10} = 1.030$'dur, yani yılda $\%3$ büyüme. İkiye katlanma süresi $\frac{0.301}{0.129} = 2.33$ on yıldır, yaklaşık 23 yıl.
 :::
 
-@fig:fit-census yarı logaritmik çizimi gösteriyor. Her nokta doğrunun $0.015$ yakınındadır ve $0.015$'lik bir yükseklik $10^{0.015} = 1.035$ çarpanına karşılık gelir. Bu yüzden her sayım modelin $\%4$ yakınındadır.
+@fig:fit-census yarı logaritmik çizimi gösteriyor. Her noktanın doğruya uzaklığı $0.008$'den azdır ve $0.008$'lik bir yükseklik $10^{0.008} = 1.019$ çarpanına karşılık gelir. Bu yüzden her sayım modelden en çok $\%2$ farklıdır.
 
 ::: figure fig:fit-census {fig=s24-fit-census width=0.85}
 Amerika Birleşik Devletleri nüfusunun 1790 ile 1860 arasındaki yarı logaritmik çizimi ve ilk ile son noktadan geçen doğru. Doğru her on yılda $0.129$ yükselir, yani $1.346$ çarpanı kadar.
@@ -84,20 +84,20 @@ Amerika Birleşik Devletleri nüfusunun 1790 ile 1860 arasındaki yarı logaritm
 | $T$ | 90.0 | 79.6 | 70.4 | 63.1 | 56.4 | 51.2 | 46.5 |
 | $T - 20$ | 70.0 | 59.6 | 50.4 | 43.1 | 36.4 | 31.2 | 26.5 |
 
-Sıcaklıkların oranları $0.884$, $0.884$, $0.896$, $0.894$, $0.908$ ve $0.908$'dir. Yukarı doğru kayıyorlar, bu yüzden $T$'nin kendisi bir üstel modele uymaz. Bu şaşırtıcı değildir: $b < 1$ olan bir üstel model 0'a doğru azalır, oysa kahve oda sıcaklığı olan 20 dereceye doğru soğur. Oda sıcaklığının üstündeki $T - 20$ fazlalığının oranları $0.851$, $0.846$, $0.855$, $0.845$, $0.857$ ve $0.849$'dur ve hepsi $0.85$'e yakındır.
+Sıcaklıkların oranları $0.884$, $0.884$, $0.896$, $0.894$, $0.908$ ve $0.908$'dir. Yukarı doğru kayıyorlar, bu yüzden $T$'nin kendisi bir üstel modele uymaz. Bu şaşırtıcı değildir: $b < 1$ olan bir üstel model 0'a doğru azalır, oysa kahve oda sıcaklığı olan 20 dereceye doğru soğur. Oda sıcaklığının üstündeki $T - 20$ farkının oranları $0.851$, $0.846$, $0.855$, $0.845$, $0.857$ ve $0.849$'dur ve hepsi $0.85$'e yakındır.
 
 ::: example ex:fit-cooling (Kahve için bir model)
-$E = T - 20$ fazlalığının yarı logaritmik çiziminde yükseklikler $t = 0$'da $\log 70 = 1.845$ ve $t = 30$'da $\log 26.5 = 1.423$'tür. Bu iki noktadan geçen doğrunun eğimi şudur:
+$E = T - 20$ farkının yarı logaritmik çiziminde yükseklikler $t = 0$'da $\log 70 = 1.845$ ve $t = 30$'da $\log 26.5 = 1.423$'tür. Bu iki noktadan geçen doğrunun eğimi şudur:
 $$ m = \frac{1.423 - 1.845}{30} = -0.0141 \text{ (dakika başına)}, $$
-dolayısıyla $b = 10^{-0.0141} = 0.968$. Fazlalık her dakika kendisinin $\%3.2$'sini kaybeder ve yarı ömrü $\frac{0.301}{0.0141} = 21$ dakikadır. Model şudur:
+dolayısıyla $b = 10^{-0.0141} = 0.968$. Bu fark her dakika kendisinin $\%3.2$'sini kaybeder ve yarı ömrü $\frac{0.301}{0.0141} = 21$ dakikadır. Model şudur:
 $$ T = 20 + 70 \cdot 0.968^t. $$
-$t = 15$'te $63.1$ derece verir, ölçülen değer budur.
+$t = 15$'te 63.0 derece verir, ölçülen değer $63.1$'dir.
 :::
 
 @fig:fit-cooling düzeyin neden önemli olduğunu gösteriyor. $T - 20$'nin logaritmaları bir doğru üzerinde yer alır, $T$'nin logaritmaları ise bükülür.
 
 ::: figure fig:fit-cooling {fig=s24-fit-cooling width=0.9}
-(a) Kahvenin sıcaklıkları, kesik çizgiyle çizilen oda sıcaklığına doğru düşer. (b) Yarı logaritmik çizimde $(t, \log(T - 20))$ noktaları bir doğru üzerinde yer alır, $(t, \log T)$ noktaları ise bükülür ve düzleşir.
+(a) Kahvenin sıcaklıkları, kesikli çizgiyle çizilen oda sıcaklığına doğru düşer. (b) Yarı logaritmik çizimde $(t, \log(T - 20))$ noktaları bir doğru üzerinde yer alır, $(t, \log T)$ noktaları ise bükülür ve düzleşir.
 :::
 
 ::: pitfall pit:fit-level (Önce düzeyi çıkarın)

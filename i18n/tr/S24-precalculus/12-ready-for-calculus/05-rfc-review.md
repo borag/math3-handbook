@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap dört kısımdan oluşuyor. Bölüm 1-3 bir fonksiyon araç takımı oluşturdu. Bölüm 4-7 eğriler çizdi. Bölüm 8-10 analizin iki sorusunu sordu. Bölüm 11, verileri ve yasaları anlatmak için fonksiyonlar seçti. Bu kısım dört kısmı bir kez daha gezer ve bundan sonra gelenlerin bir haritasıyla biter.
+Bu kitap dört kısımdan oluşuyor. Bölüm 1-3 fonksiyonlarla ilgili temel bilgileri verdi. Bölüm 4-7 eğriler çizdi. Bölüm 8-10 analizin iki sorusunu sordu. Bölüm 11, verileri ve yasaları anlatmak için fonksiyonlar seçti. Bu kısım dört kısmı bir kez daha gezer ve bundan sonra gelenlerin bir haritasıyla biter.
 
 ## Fonksiyonlar
 

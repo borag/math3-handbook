@@ -30,7 +30,7 @@ $a$, $b$, $c$ ve $d$ gerçek sayı olsun.
 6. $\frac{1}{a} - \frac{1}{b} = \frac{b - a}{ab}$. Pay pozitiftir ve payda olan $ab$, dördüncü kurala göre pozitiftir. Pozitif bir sayıyı pozitif bir sayıya bölmek pozitif verir, bu yüzden $\frac{1}{a} > \frac{1}{b}$ olur. Ayrıca $b \cdot \frac{1}{b} = 1 > 0$ ve $b > 0$ olduğundan $\frac{1}{b} > 0$ olur.
 :::
 
-Aynı kurallar, aynı ispatlarla, $<$ yerine $\le$ ile de geçerlidir. S11, birinci dereceden eşitsizlikleri çözmek için ikinci, dördüncü ve beşinci kuralları kullandı. Üçüncü kural, aynı yöne bakan eşitsizliklerin toplanabileceğini söyler. Eşitsizlikleri çıkarmak için bir kural yoktur ve @pit:ieq-subtract kutusu bunun nedenini gösterir.
+Aynı kurallar, aynı ispatlarla, $<$ yerine $\le$ ile de geçerlidir. Çarpmaya göre tersler için yine $0 < a$ gerekir. S11, birinci dereceden eşitsizlikleri çözmek için ikinci, dördüncü ve beşinci kuralları kullandı. Üçüncü kural, aynı yöne bakan eşitsizliklerin toplanabileceğini söyler. Eşitsizlikleri çıkarmak için bir kural yoktur ve @pit:ieq-subtract kutusu bunun nedenini gösterir.
 
 Dördüncü kuralın, kareler ve kökler için bir sonucu vardır. Negatif olmayan sayılarda kare almak ve karekök almak sıralamayı korur.
 

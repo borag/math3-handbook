@@ -77,7 +77,7 @@ Bir hesap tablosu daha fazlasını verir:
 
 Demek ki alan $0.6928$ ile $0.6934$ arasındadır. Hesap makinesi, S18'deki doğal logaritma olan $\ln 2 = 0.693\,147\ldots$ değerini verir. Bu bir rastlantı değildir.
 
-::: proposition prop:are-stretch (1/x eğrisinin altındaki bölgeyi uzatmak)
+::: proposition prop:are-stretch (1/x eğrisinin altındaki bölgeyi genişletmek)
 $c > 0$ ve $t > 1$ olsun. $\frac1x$ eğrisinin altında $c$ ile $ct$ arasındaki alan, $\frac1x$ eğrisinin altında 1 ile $t$ arasındaki alana eşittir.
 :::
 
@@ -87,7 +87,7 @@ $$ \frac{1}{c x_k} \cdot c\,\Delta x = \frac{1}{x_k}\,\Delta x, $$
 bu da birinci toplamın $k$. dikdörtgeninin alanıyla aynıdır. Bu yüzden iki sağ toplam her $n$ için eşittir, iki sol toplam da öyle. İki alan da aynı iki sayı arasında yer alır ve bu sayıların farkı $\frac{(1 - 1/t)(t - 1)}{n}$, 0'a yakınsar. Böylece iki alan eşittir.
 :::
 
-Uzatma bir resimde açıktır: bütün genişlikleri $c$ ile, bütün yükseklikleri $\frac1c$ ile çarpın, hiçbir alan değişmez. Şimdi $F(t)$, $\frac1x$ eğrisinin altında 1 ile $t$ arasındaki alan olsun. 1 ile $st$ arasındaki bölge, 1 ile $s$ arasındaki bölgeden ve $s$ ile $st$ arasındaki bölgeden oluşur. @prop:are-stretch uyarınca ikincisinin alanı $F(t)$'dir. Böylece şu eşitlik vardır:
+Uzatma bir resimde açıktır: bütün genişlikleri $c$ ile, bütün yükseklikleri $\frac1c$ ile çarpın, hiçbir alan değişmez. Şimdi $F(t)$, $\frac1x$ eğrisinin altında 1 ile $t$ arasındaki alan olsun. 1 ile $st$ arasındaki bölge, 1 ile $s$ arasındaki bölgeden ve $s$ ile $st$ arasındaki bölgeden oluşur. @prop:are-stretch uyarınca ikincisinin alanı $F(t)$'dir. Böylece şu eşitlik geçerlidir:
 $$ F(st) = F(s) + F(t). $$
 Bu, bir logaritmanın çarpım kuralıdır, yani @thm:logl-product. Örneğin $F(4) = 2F(2) = 1.386$ ve gerçekten $\ln 4 = 1.386\,29\ldots$ olur. N1'de her $t > 1$ için $F(t) = \ln t$ olduğunu ispatlıyoruz: $\frac1x$ eğrisinin altında 1 ile $e$ arasındaki alan tam olarak 1'dir. Burada bunu tabloların verdiği kanıta dayanarak kabul ediyoruz ve @sec:are-area-function kısmında kullanacağız.
 

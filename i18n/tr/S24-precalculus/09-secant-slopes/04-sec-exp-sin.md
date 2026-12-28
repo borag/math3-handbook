@@ -83,7 +83,7 @@ $x = a$ noktasında $y = \sin x$ grafiğinin eğimi $\cos a$, $y = \cos x$ grafi
 :::
 
 ::: proof
-[[addition-formulas|Toplam formülü]] uyarınca $\sin(a + h) = \sin a \cos h + \cos a \sin h$ olur. Dolayısıyla şu eşitlik vardır:
+[[addition-formulas|Toplam formülü]] uyarınca $\sin(a + h) = \sin a \cos h + \cos a \sin h$ olur. Dolayısıyla şu eşitlik geçerlidir:
 $$ \frac{\sin(a + h) - \sin a}{h} = \sin a \cdot \frac{\cos h - 1}{h} + \cos a \cdot \frac{\sin h}{h}. $$
 $h_n \to 0$ adımları için @lem:sec-sin-zero ve @thm:sql-rules, $\sin a \cdot 0 + \cos a \cdot 1 = \cos a$ limitini verir. Aynı biçimde $\cos(a + h) = \cos a \cos h - \sin a \sin h$ şunu verir:
 $$ \frac{\cos(a + h) - \cos a}{h} = \cos a \cdot \frac{\cos h - 1}{h} - \sin a \cdot \frac{\sin h}{h} \to -\sin a. $$

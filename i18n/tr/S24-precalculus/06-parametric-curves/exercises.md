@@ -75,7 +75,7 @@ Sikloit üzerindeki bir noktanın hız vektörünün, yuvarlanan tekerleğin en 
 :::
 
 ::: exercise exr:pmc-cardioid {level=4}
-Yarıçapı 1 olan bir tekerlek, merkezi $O$ olan ve yarıçapı 1 olan sabit bir tekerleğin dışında kaymadan yuvarlanıyor. Yuvarlanan tekerleğin jantı üzerindeki bir $P$ noktası, temas noktası olan $(1, 0)$ noktasından başlıyor. $O$ noktasından yuvarlanan tekerleğin merkezine giden doğru $t$ açısı kadar döndüğünde yuvarlanan tekerleğin $2t$ kadar döndüğünü ve $P$ noktasının şu denklemlerle verildiğini gösterin:
+Yarıçapı 1 olan bir tekerlek, merkezi $O$ olan ve yarıçapı 1 olan sabit bir tekerleğin dışında kaymadan yuvarlanıyor. Yuvarlanan tekerleğin dış kenarı üzerindeki bir $P$ noktası, temas noktası olan $(1, 0)$ noktasından başlıyor. $O$ noktasından yuvarlanan tekerleğin merkezine giden doğru $t$ açısı kadar döndüğünde yuvarlanan tekerleğin $2t$ kadar döndüğünü ve $P$ noktasının şu denklemlerle verildiğini gösterin:
 $$ x = 2\cos t - \cos 2t, \qquad y = 2\sin t - \sin 2t. $$
 Sonra $(1, 0)$ noktasından $P$ noktasına olan uzaklığın $2(1 - \cos t)$ olduğunu ve $(1, 0)$ noktasından $P$ noktasına giden ışının $x$ ekseniyle $t$ açısı yaptığını gösterin.
 :::

@@ -32,15 +32,15 @@ reviewed_by: ""
 ::: answer chk:are-distance
 1. $20 \cdot 30 + 25 \cdot 40 = 1600$ metre. Grafik, 20 ve 25 yüksekliklerinde iki yatay parçadan oluşur.
 2. $\Delta t = 5$ ile $L_3 = 5(2 + 3 + 5) = 50$ ve $R_3 = 5(3 + 5 + 6) = 70$. Alınan yol 50 m ile 70 m arasındadır.
-3. İşaretli hız $t = 2$'ye kadar negatiftir ve eksenin altında alanı $\frac12 \cdot 2 \cdot 2 = 2$ olan bir üçgen vardır. Sonrasında işaretli hız pozitiftir ve eksenin üstünde alanı $\frac12 \cdot 4 \cdot 4 = 8$ olan bir üçgen vardır. Konum değişimi $8 - 2 = 6$ m, alınan yol $8 + 2 = 10$ m'dir.
-4. İşaretli hız $t = 2$'de 0'dır, bu yüzden top $\frac12 \cdot 2 \cdot 20 = 20$ m yükselir. $t = 2$ ile $4$ arasında işaretli hız negatiftir ve alanı $\frac12 \cdot 2 \cdot 20 = 20$'dir. $t = 4$'te top başlangıç yüksekliğine geri dönmüştür.
+3. Hız $t = 2$'ye kadar negatiftir ve eksenin altında alanı $\frac12 \cdot 2 \cdot 2 = 2$ olan bir üçgen vardır. Sonrasında hız pozitiftir ve eksenin üstünde alanı $\frac12 \cdot 4 \cdot 4 = 8$ olan bir üçgen vardır. Konum değişimi $8 - 2 = 6$ m, alınan yol $8 + 2 = 10$ m'dir.
+4. Hız $t = 2$'de 0'dır, bu yüzden top $\frac12 \cdot 2 \cdot 20 = 20$ m yükselir. $t = 2$ ile $4$ arasında hız negatiftir ve alanı $\frac12 \cdot 2 \cdot 20 = 20$'dir. $t = 4$'te top başlangıç yüksekliğine geri dönmüştür.
 :::
 
 ::: answer chk:are-area-function
 1. $x \ge 1$ için $A(x) = 3(x - 1)$, yani bir dikdörtgendir. $A(x) = x^2$, tabanı $x$ ve yüksekliği $2x$ olan bir üçgendir.
 2. $\frac{81}{4} - \frac{16}{4} = \frac{65}{4}$.
 3. $\frac{(x + h)^2 - x^2}{2h} = \frac{2xh + h^2}{2h} = x + \frac{h}{2}$ olur ve bu $x$'e yakınsar.
-4. $A(2) = 12 - 8 = 4$, bu yüzden cisim başlangıç noktasının 4 birim ilerisindedir. 2 ile $2 + h$ arasındaki kirişin eğimi $\frac{A(2 + h) - 4}{h} = -3h - h^2$ olur ve bu 0'a yakınsar. Demek ki $x = 2$'de işaretli hız 0'dır: cisim bir an durur, sonra $A$ azalır, yani cisim geri gider.
+4. $A(2) = 12 - 8 = 4$, bu yüzden cisim başlangıç noktasının 4 birim ilerisindedir. 2 ile $2 + h$ arasındaki kirişin eğimi $\frac{A(2 + h) - 4}{h} = -3h - h^2$ olur ve bu 0'a yakınsar. Demek ki $x = 2$'de hız 0'dır: cisim bir an durur, sonra $A$ azalır, yani cisim geri gider.
 :::
 
 ## Alıştırmalar
@@ -66,7 +66,7 @@ $\Delta x = \frac12$ ve $0, \frac12, 1, \frac32, 2$ noktalarındaki değerler $1
 :::
 
 ::: solution exr:are-braking
-Hız azalmaktadır, bu yüzden 2 saniyelik her aralıkta hız, iki uçtaki okumaların arasındadır. Bu yüzden alınan yol, $R_4 = 2(26 + 20 + 12 + 0) = 116$ m ile $L_4 = 2(30 + 26 + 20 + 12) = 176$ m arasındadır. Yamuk toplamı $T_4 = 146$ m verir. Bu sınırlar yalnızca hız okumalar arasında sürekli azalıyorsa geçerlidir.
+Sürat azalmaktadır, bu yüzden 2 saniyelik her aralıkta sürat, iki uçtaki okumaların arasındadır. Bu yüzden alınan yol, $R_4 = 2(26 + 20 + 12 + 0) = 116$ m ile $L_4 = 2(30 + 26 + 20 + 12) = 176$ m arasındadır. Yamuk toplamı $T_4 = 146$ m verir. Bu sınırlar yalnızca hız okumalar arasında sürekli azalıyorsa geçerlidir.
 :::
 
 ::: solution exr:are-negative

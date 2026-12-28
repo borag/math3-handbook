@@ -11,8 +11,8 @@ Açılış sorusundaki gezegenlere dönelim. Uzaklıkları $a$ eşit adımlarla 
 ## Kuvvet modelleri
 
 ::: definition def:fit-power-model (Kuvvet modeli)
-$a > 0$ ve $k$ sabitleri olmak üzere şu biçimdeki bir fonksiyona **kuvvet modeli** denir:
-$$ y = a\,x^k \qquad \text{şu değerler için: } x > 0, $$
+$a > 0$ ve $k$ sabitleri olmak üzere $x > 0$ için şu biçimdeki bir fonksiyona **kuvvet modeli** denir:
+$$ y = a\,x^k \qquad \text{koşul: } x > 0, $$
 $k$ sayısı modelin *üssü*dür ve negatif ya da kesir olabilir.
 :::
 
@@ -84,11 +84,11 @@ Galileo, hayvanların ve ağaçların aynı biçimi koruyarak neden her boyuta u
 Bir hayvanın dinlenirken enerji kullanma hızı, yani metabolizma hızı $P$, kütlesi $m$'ye bağlıdır. Bir cisim ısıyı yüzeyinden kaybeder, bu yüzden $P = a\,m^{2/3}$ kuvvet modeli beklenebilir. Max Kleiber 1932'de sıçanlardan öküzlere kadar hayvanların verilerini log-log çizimde karşılaştırdı ve bunun yerine $\frac34$'e yakın bir eğim buldu [@kleiber1932].
 
 ::: example ex:fit-kleiber (Fare ve fil)
-Kleiber yasası çoğunlukla $P \approx 70\,m^{3/4}$ biçiminde yazılır; burada $m$ kilogram, $P$ günde kilokalori cinsindendir. $0.02$ kg'lık bir fare için $70 \cdot 0.02^{3/4} \approx 3.7$ kilokalori/gün bulunur, 4000 kg'lık bir fil için yaklaşık $35\,000$ bulunur. Filin kütlesi $200\,000$ kat fazladır ama @prop:fit-scaling gereğince yalnızca $200\,000^{3/4} \approx 9500$ kat enerji kullanır. Kilogram başına fare, filin yaklaşık $200\,000^{1/4} \approx 21$ katı kadar enerji yakar.
+Kleiber yasası çoğunlukla $P \approx 70\,m^{3/4}$ biçiminde yazılır; burada $m$ kilogram, $P$ günde kilokalori cinsindendir. $0.02$ kg'lık bir fare için $70 \cdot 0.02^{3/4} \approx 3.7$ kilokalori/gün bulunur, 4000 kg'lık bir fil için yaklaşık $35\,000$ bulunur. Filin kütlesi farenin $200\,000$ katıdır ama @prop:fit-scaling gereğince yalnızca $200\,000^{3/4} \approx 9500$ katı enerji kullanır. Kilogram başına fare, filin yaklaşık $200\,000^{1/4} \approx 21$ katı kadar enerji yakar.
 :::
 
 ::: pitfall pit:fit-straight-piece (Kısa bir doğru parçası çok az şey ispatlar)
-$x$'in kısa bir aralığında birçok eğri, sıradan eksenlerde olduğu gibi log-log çizimde de doğru görünür. $x$ bakımından 2 çarpanlık bir aralığı kapsayan veriler, bir kuvvet modelini pek sınamaz. Kepler'in gezegenleri uzaklıkta 25 çarpanlık, Kleiber'in hayvanları kütlede $10\,000$'den fazla çarpanlık bir aralığı kapsar. Üstel bir model de log-log çizimde yukarı doğru bükülür.
+$x$'in kısa bir aralığında birçok eğri, sıradan eksenlerde olduğu gibi log-log çizimde de doğru görünür. En büyük $x$ değeri en küçüğünün yalnızca 2 katı olan veriler, bir kuvvet modelini pek sınamaz. Kepler'in gezegenleri uzaklıkta 25 çarpanlık, Kleiber'in hayvanları kütlede $10\,000$'den fazla çarpanlık bir aralığı kapsar. Üstel bir model de log-log çizimde yukarı doğru bükülür.
 :::
 
 ## Hangi çizim hangi modeli doğrultur

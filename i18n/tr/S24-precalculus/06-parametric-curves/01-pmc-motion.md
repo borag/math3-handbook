@@ -60,7 +60,7 @@ Eğrinin verilen bir noktadan ne zaman geçtiğini bulmak için iki denklemi bir
 
 Farklı parametrik eğrilerin izi aynı olabilir. Şu iki eğrinin ikisinin de izi birim çemberdir:
 $$ x = \cos t,\ y = \sin t \qquad\text{ve}\qquad x = \cos 2t,\ y = \sin 2t \qquad (0 \le t < 2\pi) $$
-Birincisi çemberin çevresinde bir kez döner, ikincisi iki kat hızlı gittiği için iki kez döner. $x = \cos t$, $y = -\sin t$ eğrisi ters yönde, saat yönünde bir kez döner. $0 \le t \le \pi$ için $x = \cos t$, $y = \sin t$ ise yalnızca üst yarıyı kapsar.
+Birincisi çemberin çevresinde bir kez döner, ikincisi iki katı hızla gittiği için iki kez döner. $x = \cos t$, $y = -\sin t$ eğrisi ters yönde, saat yönünde bir kez döner. $0 \le t \le \pi$ için $x = \cos t$, $y = \sin t$ ise yalnızca üst yarıyı kapsar.
 
 ::: pitfall pit:pmc-path (Eğri, izinden fazlasıdır)
 İz noktaların kümesidir ve zamanı unutur. İzi aynı olan iki eğri farklı noktalardan başlayabilir, farklı yönlere gidebilir, farklı hızlarla hareket edebilir ya da birkaç kez dönebilir. Bir soru noktanın belirli bir anda nerede olduğunu ya da ne kadar hızlı gittiğini soruyorsa, iz tek başına bunu cevaplayamaz. Parametrik denklemleri saklayın.

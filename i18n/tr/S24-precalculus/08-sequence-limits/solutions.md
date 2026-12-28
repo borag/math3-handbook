@@ -149,5 +149,5 @@ Bir basıştan sonra $x_1$, $[-1, 1]$ içindedir. $0 < x_1 \le 1$ için terimler
 ::: solution exr:sql-sine-button
 $x_1 = \sin x_0$, $[-1, 1]$ içindedir. $x_1 = 0$ ise sonraki bütün terimler 0'dır. $0 < x_1 \le 1$ ise tümevarımla $0 < x_{n+1} = \sin x_n < x_n \le 1$. Terimler azalır ve 0 ile alttan sınırlıdır, bu yüzden $[0, 1]$ içinde bir $L$ limitleri vardır ve @ex:sql-fixed örneğindeki gibi $\sin L = L$ olur. $L > 0$ ise $\sin L < L$ olur, bu yüzden $L = 0$. $x_1 < 0$ ise terimler, $-x_1$'den başlayan terimlerin negatifleridir ve onlar da 0'a yakınsar.
 
-Kosinüs düğmesinde her basış hatayı en fazla $\sin 1 < 1$ ile çarpar, bu yüzden hata geometrik bir dizi gibi azalır. Sinüs düğmesinde ise @thm:nfo-sinc gereğince $\frac{x_{n+1}}{x_n} = \frac{\sin x_n}{x_n}$ oranı $\cos x_n$ ile 1 arasındadır, bu yüzden 1'e yakınsar. 1'in altında sabit bir çarpan yoktur ve terimler 0'a doğru sürünür: 100 basıştan sonra hâlâ $0.17$ büyüklüğündedirler.
+Kosinüs tuşunda her basış hatayı en fazla $\sin 1 < 1$ ile çarpar, bu yüzden hata geometrik bir dizi gibi azalır. Sinüs tuşunda ise @thm:nfo-sinc gereğince $\frac{x_{n+1}}{x_n} = \frac{\sin x_n}{x_n}$ oranı $\cos x_n$ ile 1 arasındadır, bu yüzden 1'e yakınsar. 1'in altında sabit bir çarpan yoktur ve terimler 0'a çok yavaş yaklaşır: 100 basıştan sonra hâlâ $0.17$ büyüklüğündedirler.
 :::

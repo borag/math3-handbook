@@ -47,7 +47,7 @@ $|x| \le a$ ve $c < a$ olduğundan $\frac{c}{a}|x| < a$ olur, yani $a + \frac{c}
 
 ## Elipsin parçaları
 
-$\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ denklemi, $x$ yerine $-x$ ya da $y$ yerine $-y$ yazıldığında değişmez. Bu yüzden elips her iki eksene göre ve merkezi olan orijine göre simetriktir. $x$ eksenini $(\pm a, 0)$ tepe noktalarında, $y$ eksenini $(0, \pm b)$ noktalarında keser. $(-a, 0)$ noktasından $(a, 0)$ noktasına giden doğru parçası uzunluğu $2a$ olan **asal eksen**dir. $(0, -b)$ noktasından $(0, b)$ noktasına giden doğru parçası ise uzunluğu $2b$ olan yedek eksendir. $a$ ve $b$ sayıları yarı eksenlerdir. Odaklar asal eksen üzerindedir.
+$\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ denklemi, $x$ yerine $-x$ ya da $y$ yerine $-y$ yazıldığında değişmez. Bu yüzden elips her iki eksene göre ve merkezi olan orijine göre simetriktir. $x$ eksenini $(\pm a, 0)$ tepe noktalarında (elipsin ve hiperbolün tepe noktalarına birçok kitapta köşe denir), $y$ eksenini $(0, \pm b)$ noktalarında keser. $(-a, 0)$ noktasından $(a, 0)$ noktasına giden doğru parçası uzunluğu $2a$ olan **asal eksen**dir. $(0, -b)$ noktasından $(0, b)$ noktasına giden doğru parçası ise uzunluğu $2b$ olan yedek eksendir. $a$ ve $b$ sayıları yarı eksenlerdir. Odaklar asal eksen üzerindedir.
 
 $a$, $b$ ve $c$ sayıları $a^2 = b^2 + c^2$ ile bağlıdır ve @fig:con-ellipse-parts nedenini gösteriyor. Yedek eksenin $(0, b)$ ucu iki odağa eşit uzaklıktadır, bu yüzden her uzaklık $a$'dır. Köşeleri $(0, 0)$, $(c, 0)$ ve $(0, b)$ olan dik üçgenin hipotenüsü o zaman $a$ olur ve Pisagor bağıntısı $b^2 + c^2 = a^2$ verir. Sözle: yedek eksenin ucundan bir odağa olan uzaklık, yarı asal eksene eşittir.
 
@@ -75,7 +75,7 @@ Elips, bir yönde uzatılmış bir çemberdir. @sec:nfo-transformations kısmın
 
 ## Dandelin küreleri
 
-Artık iki elipsimiz var: @sec:con-slices kısmındaki bir koninin kapalı kesitleri ve bahçıvanın eğrileri. 1822'de Belçika'da çalışan matematikçi Germinal Dandelin, bunların aynı olduğunu hiç denklem kullanmadan gösteren bir ispat buldu. İspat, küre ile ilgili bir olguya dayanır: bir kürenin dışındaki bir $P$ noktasından küreye çizilen bütün teğet doğru parçalarının uzunlukları eşittir. Gerçekten, $PT$ küreye $T$ noktasında değiyorsa $OT$ yarıçapı $PT$'ye diktir ve Pisagor bağıntısı $PT^2 = PO^2 - r^2$ verir. Bu, $P$'den çizilen her teğet için aynıdır; çember için @thm:cir-equal-tangents teoremindeki gibi. @fig:con-dandelin ispattaki iki küreyi gösteriyor.
+Artık iki elipsimiz var: @sec:con-slices kısmındaki bir koninin kapalı kesitleri ve bahçıvanın eğrileri. 1822'de Belçika'da çalışan matematikçi Germinal Dandelin, bunların aynı olduğunu hiç denklem kullanmadan gösteren bir ispat buldu. İspat, küre ile ilgili bir temel bilgiye dayanır: bir kürenin dışındaki bir $P$ noktasından küreye çizilen bütün teğet doğru parçalarının uzunlukları eşittir. Gerçekten, $PT$ küreye $T$ noktasında değiyorsa $OT$ yarıçapı $PT$'ye diktir ve Pisagor bağıntısı $PT^2 = PO^2 - r^2$ verir. Bu, $P$'den çizilen her teğet için aynıdır; çember için @thm:cir-equal-tangents teoremindeki gibi. @fig:con-dandelin ispattaki iki küreyi gösteriyor.
 
 ::: figure fig:con-dandelin {fig=s24-con-dandelin width=0.6}
 Yarı açısı $30^\circ$ olan bir koninin $20^\circ$ eğimli bir kesiti için Dandelin küreleri, yandan görünüşle. Küçük küre düzleme $F_1$ noktasında, büyük küre $F_2$ noktasında değer. Her biri koniye bir çember boyunca değer; burada bu çember kenardan görülür ve kesikli yatay bir kiriş gibi çizilmiştir.
@@ -86,9 +86,9 @@ Bir koninin bir düzlemle kapalı kesiti bir elipstir. Odakları, koninin içind
 :::
 
 ::: proof
-Düzlem koniyi kapalı bir eğri boyunca kessin. Merkezi eksen üzerinde olan bir küre koniye yatay bir çember boyunca değer. Böyle bir küreyi düzlemin altında, düzleme de $F_1$ noktasında değene kadar büyütün; ikincisini düzlemin üstünde, düzleme $F_2$ noktasında değene kadar büyütün, @fig:con-dandelin içindeki gibi. İki küre koniye $K_1$ ve $K_2$ çemberleri boyunca değsin.
+Düzlem koniyi kapalı bir eğri boyunca kessin. Merkezi eksen üzerinde olan ve koniye teğet olan bir küre, koniye yatay bir çember boyunca değer. Böyle bir küreyi düzlemin altında, düzleme de $F_1$ noktasında değene kadar büyütün; ikincisini düzlemin üstünde, düzleme $F_2$ noktasında değene kadar büyütün, @fig:con-dandelin içindeki gibi. İki küre koniye $K_1$ ve $K_2$ çemberleri boyunca değsin.
 
-Kesitin herhangi bir $P$ noktasını alın ve $P$'den geçen ana doğruyu çizin. Bu doğru $K_1$'i $Q_1$ noktasında, $K_2$'yi $Q_2$ noktasında keser ve $P$ bunların arasındadır. $PF_1$ ve $PQ_1$ doğru parçalarının ikisi de alt küreye teğettir: $PF_1$ teğet düzlemde, $PQ_1$ ise koni üzerinde yattığı için. Bu yüzden $PF_1 = PQ_1$ olur ve aynı biçimde $PF_2 = PQ_2$ olur. O zaman şu eşitlik vardır:
+Kesitin herhangi bir $P$ noktasını alın ve $P$'den geçen ana doğruyu çizin. Bu doğru $K_1$'i $Q_1$ noktasında, $K_2$'yi $Q_2$ noktasında keser ve $P$ bunların arasındadır. $PF_1$ ve $PQ_1$ doğru parçalarının ikisi de alt küreye teğettir: $PF_1$ teğet düzlemde, $PQ_1$ ise koni üzerinde yattığı için. Bu yüzden $PF_1 = PQ_1$ olur ve aynı biçimde $PF_2 = PQ_2$ olur. O zaman şu eşitlik geçerlidir:
 $$ PF_1 + PF_2 = PQ_1 + PQ_2 = Q_1Q_2. $$
 $Q_1Q_2$ uzunluğu, iki yatay çember arasında bir ana doğru boyunca ölçülen uzaklıktır ve her ana doğru için aynıdır. Dolayısıyla $PF_1 + PF_2$, kesitin her $P$ noktası için aynıdır.
 :::

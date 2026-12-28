@@ -21,16 +21,16 @@ Yani $f + g$ fonksiyonunun tanım kümesi, iki tanım kümesinin ortak sayılar�
 Grafikte toplam, yüksekliklerle ilgili bir iştir. Her $x$ üzerinde $f + g$ noktası, $f$ ve $g$ noktalarının yüksekliklerinin toplamı kadar yüksektir. Negatif bir yükseklik aşağı doğru sayılır. @fig:nfo-add-heights, $x > 0$ için $y = x$ ve $y = \frac{1}{x}$ fonksiyonlarını toplar ve yükseklikleri üç noktada çubuklarla gösterir.
 
 ::: figure fig:nfo-add-heights {fig=s24-nfo-add-heights width=0.8}
-$x > 0$ için $y = x + \frac{1}{x}$ grafiği (düz çizgi) ve onun parçaları $y = x$ ile $y = \frac{1}{x}$ (kesikli çizgi). $x = \frac{1}{2}$, 1 ve 3 noktalarında $\frac{1}{x}$ çubuğu (açık renk), $x$ çubuğunun (koyu renk) üstünde durur. En alçak nokta $(1, 2)$'dir.
+$x > 0$ için $y = x + \frac{1}{x}$ grafiği (düz çizgi) ve onun parçaları $y = x$ ile $y = \frac{1}{x}$ (kesikli çizgi). $x = \frac{1}{2}$, 1 ve 3 noktalarında $\frac{1}{x}$ çubuğu (mor), $x$ çubuğunun (gri) üstünde durur. En alçak nokta $(1, 2)$'dir.
 :::
 
 Şekilden hiç hesap yapmadan üç şey okunabilir.
 
 1. 0'a yakınken $\frac{1}{x}$ parçası büyük, $x$ küçüktür. Bu yüzden toplam $\frac{1}{x}$'e benzer: yukarı fırlar.
 2. Büyük $x$ için $\frac{1}{x}$ parçası küçüktür, bu yüzden toplam $x$'e benzer. Grafik $y = x$ doğrusuna yukarıdan yaklaşır. Bu doğru bir [[slant-asymptote|eğik asimptottur]].
-3. Bu iki durum arasında toplamın en alçak bir noktası vardır. Bu nokta $x = 1$'de gibi görünüyor ve yüksekliği 2.
+3. Bu iki durum arasında toplamın en alçak bir noktası vardır. Bu nokta $x = 1$'de gibi görünüyor ve yüksekliği 2'dir.
 
-Üçüncü okuma bir ispat ister. $x > 0$ için şu eşitsizlik vardır:
+Üçüncü okuma bir ispat ister. $x > 0$ için şu eşitsizlik geçerlidir:
 $$ x + \frac{1}{x} - 2 = \frac{x^2 - 2x + 1}{x} = \frac{(x - 1)^2}{x} \ge 0, $$
 ve eşitlik yalnızca $x = 1$'de sağlanır. Yani her $x > 0$ için $x + \frac{1}{x} \ge 2$ olur. Bölüm 3 aynı eşitsizliği ortalamalar eşitsizliğiyle ispatlar.
 
@@ -44,31 +44,31 @@ Toplam çifttir, çünkü $x$ yerine $-x$ yazmak iki parçanın yerini değişti
 
 ## Yükseklikleri çarpmak
 
-Bir çarpımı okumak toplamdan zordur ama işaretler ve büyüklükler yardımcı olur. $f(x) g(x)$ çarpımı, çarpanlardan birinin 0 olduğu yerde 0'dır. Çarpanların işareti aynıysa pozitif, işaretleri zıtsa negatiftir. Çarpanlardan biri $-1$ ile 1 arasında kalıyorsa, çarpımın büyüklüğü öbür çarpanın büyüklüğünü aşmaz.
+Bir çarpımı okumak toplamdan zordur ama işaretler ve mutlak değerler yardımcı olur. $f(x) g(x)$ çarpımı, çarpanlardan birinin 0 olduğu yerde 0'dır. Çarpanların işareti aynıysa pozitif, işaretleri zıtsa negatiftir. Çarpanlardan biri $-1$ ile 1 arasında kalıyorsa, çarpımın mutlak değeri öbür çarpanın mutlak değerini aşmaz.
 
 ::: proposition prop:nfo-envelope (İki eğri arasında bir dalga)
-$h$ bir fonksiyon olsun ve $g$, bütün $x$ için $-1 \le g(x) \le 1$ olan bir fonksiyon olsun. O zaman $h$ ve $g$'nin tanımlı olduğu her $x$ için şu eşitsizlik vardır:
+$h$ bir fonksiyon olsun ve $g$, bütün $x$ için $-1 \le g(x) \le 1$ olan bir fonksiyon olsun. O zaman $h$ ve $g$'nin tanımlı olduğu her $x$ için şu eşitsizlik geçerlidir:
 $$ -|h(x)| \le h(x)\, g(x) \le |h(x)| $$
 $g(x) = 1$ ve $h(x) \ge 0$ olan yerde çarpım $|h(x)|$'e eşittir.
 :::
 
 ::: proof
-$|g(x)| \le 1$ olduğundan $|h(x) g(x)| = |h(x)|\, |g(x)| \le |h(x)|$ elde ederiz. Büyüklüğü en çok $|h(x)|$ olan bir sayı, $-|h(x)|$ ile $|h(x)|$ arasında yer alır. $g(x) = 1$ ve $h(x) \ge 0$ ise $h(x) g(x) = h(x) = |h(x)|$ olur.
+$|g(x)| \le 1$ olduğundan $|h(x) g(x)| = |h(x)|\, |g(x)| \le |h(x)|$ elde ederiz. Mutlak değeri en çok $|h(x)|$ olan bir sayı, $-|h(x)|$ ile $|h(x)|$ arasında yer alır. $g(x) = 1$ ve $h(x) \ge 0$ ise $h(x) g(x) = h(x) = |h(x)|$ olur.
 :::
 
-$y = |h(x)|$ ve $y = -|h(x)|$ eğrileri, çarpımın zarfıdır. $x \sin x$ için zarf $y = \pm x$'tir ve bu, @fig:nfo-opening içindeki resmin sağ yarısıdır. $h$ küçüldüğünde salınımlar da onunla birlikte küçülür. @fig:nfo-damped, $e^{-x/4} \sin x$ fonksiyonunu gösterir. Bu dalganın yüksekliği, $2\pi$ uzunluğundaki her periyotta $e^{-\pi/2} \approx 0.21$ çarpanıyla azalır. Böyle sönümlü bir dalga, çekilip bırakılmış bir gitar telini ya da gitgide daha az sallanan, kapı kapatıcılı bir kapıyı anlatır.
+$y = |h(x)|$ ve $y = -|h(x)|$ eğrileri, çarpımın zarfıdır. $x \sin x$ için zarf $y = \pm x$'tir ve bu, @fig:nfo-opening içindeki resmin sağ yarısıdır. $h$ küçüldüğünde salınımlar da onunla birlikte küçülür. @fig:nfo-damped, $e^{-x/4} \sin x$ fonksiyonunu gösterir. Bu dalganın yüksekliği, $2\pi$ uzunluğundaki her periyotta $e^{-\pi/2} \approx 0.21$ katına iner. Böyle sönümlü bir dalga, çekilip bırakılmış bir gitar telini ya da gitgide daha az sallanan, kapı kapatıcılı bir kapıyı anlatır.
 
 ::: figure fig:nfo-damped {fig=s24-nfo-damped width=0.85}
 $0 \le x \le 4\pi$ için sönümlü dalga $y = e^{-x/4} \sin x$ (düz çizgi) ve zarfı $y = \pm e^{-x/4}$ (kesikli çizgi). Dalganın sıfırları $\sin x$ fonksiyonunun sıfırlarıdır. Dalga üst zarfa $x = \frac{\pi}{2}$ ile $x = \frac{5\pi}{2}$ noktalarında değer.
 :::
 
 ::: example ex:nfo-x-exp ($x e^{-x}$ çarpımı)
-$p(x) = x e^{-x}$ olsun. $e^{-x}$ çarpanı her zaman pozitiftir, bu yüzden $p(x)$ fonksiyonu $x$'in işaretini taşır: $x < 0$ için negatif, 0'da sıfır, $x > 0$ için pozitiftir. $x < 0$ için $x$ sola gittikçe iki çarpan da büyüklükte artar, bu yüzden $p(x)$ dik biçimde düşer. $x > 0$ için bir tablo, çarpanlar arasındaki yarışı gösterir:
+$p(x) = x e^{-x}$ olsun. $e^{-x}$ çarpanı her zaman pozitiftir, bu yüzden $p(x)$ fonksiyonu $x$'in işaretini taşır: $x < 0$ için negatif, 0'da sıfır, $x > 0$ için pozitiftir. $x < 0$ için $x$ sola gittikçe iki çarpanın da mutlak değeri artar, bu yüzden $p(x)$ dik biçimde düşer. $x > 0$ için bir tablo, çarpanlar arasındaki yarışı gösterir:
 $$ \begin{array}{c|cccccc} x & 0.5 & 1 & 2 & 3 & 5 & 10 \\ \hline x e^{-x} & 0.303 & 0.368 & 0.271 & 0.149 & 0.034 & 0.000454 \end{array} $$
 0'a yakınken $x$ çarpanı, uzaklarda $e^{-x}$ çarpanı üstün gelir. Bu yüzden grafik $x = 1$ yakınında en yüksek noktaya çıkar, sonra 0'a doğru düşer. Bölüm 12 böyle bir çizimi eksiksiz hâle getirir.
 :::
 
-## Çift ve tek kısımlar
+## Çift ve tek fonksiyonlarla işlemler
 
 Parçaların çift ya da tek olması, çarpımın çift ya da tek olmasını belirler. Örneğin $x \sin x$ iki tek fonksiyonun çarpımıdır ve @fig:nfo-opening içindeki grafiği $y$ eksenine göre simetriktir.
 
@@ -81,7 +81,7 @@ $f$ ve $g$ fonksiyonlarının tanım kümeleri 0'a göre simetrik olsun.
 :::
 
 ::: proof
-İkinci ifadeyi ispatlarız; öbürleri benzerdir. $f(-x) = -f(x)$ ve $g(-x) = -g(x)$ ise şu eşitlikler vardır:
+İkinci ifadeyi ispatlarız; öbürleri benzerdir. $f(-x) = -f(x)$ ve $g(-x) = -g(x)$ ise şu eşitlikler geçerlidir:
 $$ \begin{gathered} (f + g)(-x) = -f(x) - g(x) = -(f + g)(x), \\ (fg)(-x) = (-f(x))(-g(x)) = f(x) g(x) = (fg)(x). \end{gathered} $$
 Yani $f + g$ tektir ve $fg$ çifttir.
 :::

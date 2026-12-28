@@ -16,7 +16,7 @@ Tepe noktasından geçen kesit birkaç dejenere eğri verir. Bunlarla kısmın s
 
 ## Düzlemin eğimi
 
-Resmi, koniye yandan, eksene dik bir yönden bakacak biçimde çevirin. Koni bir X olur: $V$ noktasında kesişen iki ana doğru. Yandan görülen bir düzlem de bir doğru olur. @fig:con-opening bu biçimde çizilmişti. Düzlemin yataydan eğimini $\theta$ ile ölçün, $0^\circ \le \theta \le 90^\circ$. Resimdeki ana doğrular yatayla $90^\circ - \alpha$ açısı yapar.
+Resmi, koniye yandan, eksene dik bir yönden bakacak biçimde çevirin. Koni bir X olur: $V$ noktasında kesişen iki ana doğru. Yandan görülen bir düzlem de bir doğru olur. @fig:con-opening bu biçimde çizilmişti. Düzlemin yatayla yaptığı açıyı $\theta$ ile gösterin, $0^\circ \le \theta < 90^\circ$. Tepe noktasından geçmeyen düşey bir düzlemin kesiti de hiperboldür. Resimdeki ana doğrular yatayla $90^\circ - \alpha$ açısı yapar.
 
 Üç durum hemen göze çarpar. $\theta < 90^\circ - \alpha$ ise düzlem ana doğrulardan daha yatıktır ve her birini koninin üst yarısında keser: kesit kapalı bir eğridir. $\theta = 90^\circ - \alpha$ ise düzlem bir ana doğruya paraleldir ve onu hiç kesmez, bu yüzden kesit yalnız bir yönde sonsuza gider. $\theta > 90^\circ - \alpha$ ise düzlem ana doğrulardan daha diktir ve koninin iki yarısını da keser, bu yüzden kesit iki parçalıdır. Bu eğrilerin ne olduğunu görmek için denklemlerine ihtiyacımız var.
 
@@ -36,7 +36,7 @@ $A$ sayısı $\theta < 90^\circ - \alpha$ iken negatif, $\theta = 90^\circ - \al
 :::
 
 ::: proof
-$(d + u \sin\theta)^2 = d^2 + 2du\sin\theta + u^2 \sin^2\theta$ açılımını yapın ve $u^2\cos^2\theta$ terimini sağa taşıyın: denklem bulunur. $A$'nın işareti için, $\theta$ ve $90^\circ - \alpha$ değerlerinin ikisinin de $0^\circ$ ile $90^\circ$ arasında olduğunu, bu aralıkta tanjantın arttığını not edin. $\theta < 90^\circ$ ise $\cos\theta > 0$ olur ve şu eşitlik vardır:
+$(d + u \sin\theta)^2 = d^2 + 2du\sin\theta + u^2 \sin^2\theta$ açılımını yapın ve $u^2\cos^2\theta$ terimini sağa taşıyın: denklem bulunur. $A$'nın işareti için, $\theta$ ve $90^\circ - \alpha$ değerlerinin ikisinin de $0^\circ$ ile $90^\circ$ arasında olduğunu, bu aralıkta tanjantın arttığını not edin. $\theta < 90^\circ$ ise $\cos\theta > 0$ olur ve şu eşitlik geçerlidir:
 $$ A = \cos^2\theta \left(k^2 \tan^2\theta - 1\right). $$
 $k \tan\theta > 0$ olduğundan $A$, $k\tan\theta - 1$ ifadesinin, yani $\tan\theta - \tan(90^\circ - \alpha)$ ifadesinin işaretini taşır. Çünkü $\tan(90^\circ - \alpha) = \frac{1}{\tan\alpha} = \frac{1}{k}$'dır. $\theta = 90^\circ$ ise $A = k^2 > 0$ olur ve $90^\circ > 90^\circ - \alpha$'dır.
 :::
@@ -57,7 +57,7 @@ $\theta = 40^\circ$ için $A \approx -0.449$ buluruz, bu negatif bir sayıdır. 
 $\theta = 80^\circ$ için $A \approx 0.293$ buluruz ve tam kareye tamamlayınca $0.293\,(u + 1.120)^2 - v^2 \approx 0.034$ olur. Şimdi $(u + 1.120)^2$ en az yaklaşık $0.117$ olmalıdır, bu yüzden $u$ en az $-0.78$ ya da en çok $-1.46$ olur: aralarında boşluk olan iki kol.
 :::
 
-@ex:con-three-cuts örneğindeki üç denklem bütün bölümün kalıplarıdır. Pozitif bir sayıya eşit iki karenin toplamı, $p(u - u_0)^2 + v^2 = r$, kapalı bir eğri verir. İki karenin farkı, $p(u - u_0)^2 - v^2 = r$, iki kol verir. Doğrusal bir ifadeye eşit tek bir kare ise bir parabol verir. Sonraki üç kısım ilk iki eğriyi, elipsi ve hiperbolü adlandırır ve onlara koniden söz etmeyen tanımlar verir.
+@ex:con-three-cuts örneğindeki üç denklem bütün bölüm için örnektir. Pozitif bir sayıya eşit iki karenin toplamı, $p(u - u_0)^2 + v^2 = r$, kapalı bir eğri verir. İki karenin farkı, $p(u - u_0)^2 - v^2 = r$, iki kol verir. Doğrusal bir ifadeye eşit tek bir kare ise bir parabol verir. Sonraki üç kısım ilk iki eğriyi, elipsi ve hiperbolü adlandırır ve onlara koniden söz etmeyen tanımlar verir.
 
 ::: pitfall pit:con-circle-only (Her kapalı kesit bir çember değildir)
 Eğik bir düzlemin bir koniden kestiği eğri, her yatay kesit çember olsa da çember değildir. @ex:con-three-cuts örneğinde $\theta = 40^\circ$ için kesit yaklaşık $1.97$ uzunluğunda ve $1.32$ genişliğindedir. Kesitin ortasındaki merkezi $u_0 \approx 0.477$ noktasındadır ve düzlemin koni eksenini kestiği $D$ noktası değildir.

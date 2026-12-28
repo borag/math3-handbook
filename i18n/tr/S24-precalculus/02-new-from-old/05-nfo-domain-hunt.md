@@ -43,7 +43,7 @@ Bölüm $x = 1$ için 0 olur ve bir kökün içinde 0 olabilir. O hâlde tanım 
 
 ## Önce sadeleştirmeyin
 
-Tanım kümesi, formülün yazıldığı hâlinin bir özelliğidir. Doğrunun yalnızca bir kısmında doğru olan bir cebir adımı onu değiştirebilir.
+Tanım kümesi, formülün yazıldığı hâlinin bir özelliğidir. Yalnızca bazı $x$ değerleri için geçerli olan bir işlem, tanım kümesini değiştirebilir.
 
 ::: pitfall pit:nfo-log-square (Sadeleştirmek tanım kümesini değiştirebilir)
 Logaritma kuralları $\ln (x^2) = 2 \ln x$ verir, ama yalnızca $x > 0$ için. Sol taraf her $x \neq 0$ için tanımlıdır, sağ taraf yalnızca $x > 0$ için. Aynı biçimde $\ln (x(x - 1)) = \ln x + \ln (x - 1)$ eşitliği $x > 1$ için geçerlidir, ama sol taraf $x < 0$ için de tanımlıdır. Tanım kümesini formül verildiği hâliyle bulun ve sadeleştirmeyi ancak ondan sonra, bu tanım kümesi üzerinde yapın.
@@ -53,7 +53,7 @@ Logaritma kuralları $\ln (x^2) = 2 \ln x$ verir, ama yalnızca $x > 0$ için. S
 $\ln x + \ln (x - 2) = \ln 3$ denklemini çözün. Tanım kümesi için $x > 0$ ve $x > 2$ gerekir, yani $x > 2$. Bu tanım kümesinde sol taraf $\ln (x(x - 2))$ olur, bu yüzden $x(x - 2) = 3$, yani $x^2 - 2x - 3 = 0$ olur ve kökler 3 ile $-1$'dir. Yalnızca $x = 3$ tanım kümesindedir, bu yüzden tek çözüm odur. $-1$ kökü $\ln (x(x - 2)) = \ln 3$ denklemini sağlar, ama sorulan denklemi sağlamaz.
 :::
 
-## Bir grafik nerede yaşayabilir
+## Bir grafik nerede bulunabilir
 
 Tanım kümesi bize grafiği nerede arayacağımızı söyler. $f(x) = \frac{\ln (4 - x^2)}{x - 1}$ için grafiğin tamamı $x = -2$ ve $x = 2$ doğrularının arasında kalır. $x = 0$ için değer $\frac{\ln 4}{-1} \approx -1.39$'dur. $\ln (4 - x^2)$ payı, $4 - x^2 = 1$ olan $x = \pm \sqrt{3}$ noktalarında 0 olur ve bunlar $f$'nin sıfırlarıdır. $x = 1$ yakınında pay $\ln 3 \neq 0$ olur ve payda küçüktür, bu yüzden $x = 1$ bir düşey asimptottur. $x = \pm 2$ yakınında pay sınırsız olarak azalır. Böylece tanım kümesini aramak birkaç satırda kabaca bir çizimin büyük kısmını verir ve Bölüm 12 bu tür çizimleri tamamlar.
 

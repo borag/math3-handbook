@@ -75,7 +75,7 @@ $a_n \to 0$ olsun ve $m_n = \frac{a_1 + a_2 + \dots + a_n}{n}$ olsun. $m_n \to 0
 :::
 
 ::: exercise exr:sql-sine-button {level=4}
-Sinüs düğmesine tekrar tekrar basın: herhangi bir $x_0$ ile $x_{n+1} = \sin x_n$. $x_n \to 0$ olduğunu ispatlayın. @thm:nfo-sinc teoreminden çıkan, $0 < x \le 1$ için $0 < \sin x < x$ eşitsizliğini kullanın. $x_0 = 1$ ile başlayınca terimler $x_{10} = 0.463$ ve $x_{100} = 0.169$ olur. Bu hızı @prop:sql-cos önermesindeki kosinüs düğmesiyle karşılaştırın ve farkı ispatlardan yola çıkarak açıklayın.
+Sinüs tuşuna tekrar tekrar basın: herhangi bir $x_0$ ile $x_{n+1} = \sin x_n$. $x_n \to 0$ olduğunu ispatlayın. @thm:nfo-sinc teoreminden çıkan, $0 < x \le 1$ için $0 < \sin x < x$ eşitsizliğini kullanın. $x_0 = 1$ ile başlayınca terimler $x_{10} = 0.463$ ve $x_{100} = 0.169$ olur. Bu hızı @prop:sql-cos önermesindeki kosinüs tuşuyla karşılaştırın ve farkı ispatlardan yola çıkarak açıklayın.
 :::
 
 ## Konuşalım
@@ -84,4 +84,4 @@ Sinüs düğmesine tekrar tekrar basın: herhangi bir $x_0$ ile $x_{n+1} = \sin 
 2. Bir dizinin ilk bir milyon terimi, limitini bilmek için yeterli midir? @pit:sql-table uyarısını ve büyüme merdivenini tartışın.
 3. Limit tanımı neden önce “her $\varepsilon$ için”, sonra “bir $N$ vardır” der? Sıra değişirse, yani “öyle bir $N$ vardır ki her $\varepsilon$ için” dersek, tanım ne anlama gelirdi?
 
-Proje: Bir elektronik tabloyla $\sqrt{10}$ sayısını hesaplamanın dört yolunu karşılaştırın: $x_0 = 3$ ile Heron kuralı, $x_{n+1} = \frac{10}{x_n}$ kuralı, $x_{n+1} = \frac{x_n + 10}{x_n + 1}$ kuralı ve $[3, 4]$ aralığında ikiye bölme. Her biri için 1, 2, 5 ve 10 adımdan sonra doğru ondalık basamak sayısını kaydedin. İndirgeme bağıntılarının örümcek ağlarını çizin ve resimlere bakarak hangi kuralların yakınsadığını, hangilerinin yakınsamadığını ve Heron kuralının neden en hızlı olduğunu açıklayın.
+Proje: Bir hesap tablosuyla $\sqrt{10}$ sayısını hesaplamanın dört yolunu karşılaştırın: $x_0 = 3$ ile Heron kuralı, $x_{n+1} = \frac{10}{x_n}$ kuralı, $x_{n+1} = \frac{x_n + 10}{x_n + 1}$ kuralı ve $[3, 4]$ aralığında ikiye bölme. Her biri için 1, 2, 5 ve 10 adımdan sonra doğru ondalık basamak sayısını kaydedin. İndirgeme bağıntılarının örümcek ağlarını çizin ve resimlere bakarak hangi kuralların yakınsadığını, hangilerinin yakınsamadığını ve Heron kuralının neden en hızlı olduğunu açıklayın.

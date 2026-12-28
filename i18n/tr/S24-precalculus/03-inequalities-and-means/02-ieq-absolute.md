@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$|u|$ mutlak değeri, $u$ sayısının sayı doğrusu üzerinde 0'a olan uzaklığıdır ve $|x - a|$, $x$ ile $a$ arasındaki uzaklıktır. Bu yüzden $|x - 5| < 3$ gibi bir eşitsizlik uzaklıklar hakkında bir ifadedir: $x$, 5'ten 3'ten az uzaktadır. Eşitsizliği böyle okumak cevabı bir bakışta verir: $2 < x < 8$.
+$|u|$ mutlak değeri, $u$ sayısının sayı doğrusu üzerinde 0'a olan uzaklığıdır ve $|x - a|$, $x$ ile $a$ arasındaki uzaklıktır. Bu yüzden $|x - 5| < 3$ gibi bir eşitsizlik uzaklıklar hakkında bir ifadedir: $x$'in 5'e uzaklığı 3'ten küçüktür. Eşitsizliği böyle okumak cevabı bir bakışta verir: $2 < x < 8$.
 
 ## İçeride ve dışarıda
 
@@ -31,7 +31,7 @@ $u \ge 0$ ise $|u| = u$ olur ve $|u| < r$ demek $u < r$ demektir. $u \ge 0 > -r$
 
 $u = x - a$ alınırsa birinci kısım şunu söyler: $|x - a| < r$ eşitsizliğinin çözümü, $a - r$ ile $a + r$ arasındaki açık aralıktır. $a$ sayısı aralığın merkezi, $r$ ise yarıçapıdır. Sınırlı her aralık bu biçimde yazılabilir: merkez orta noktadır, yarıçap ise uzunluğun yarısıdır.
 
-::: example ex:ieq-milestone (Bir dönüm noktası sorusu)
+::: example ex:ieq-milestone (Kitap sonu değerlendirmesinden bir soru)
 $|2x - 3| \le 5$ eşitsizliğini çözün. $u = 2x - 3$ alıp @prop:ieq-abs-interval önermesini uygulayınca şu eşitsizlik elde edilir:
 $$ -5 \le 2x - 3 \le 5. $$
 Üç kısma da 3 ekleyin: $-2 \le 2x \le 8$. 2'ye bölün: $-1 \le x \le 4$. Uçları kontrol edin: $|2 \cdot (-1) - 3| = |-5| = 5$ ve $|2 \cdot 4 - 3| = 5$.
@@ -42,7 +42,7 @@ Cevap uzaklıklardan da çıkar. 2'ye bölün: $|2x - 3| = 2 \left|x - \frac{3}{
 @fig:ieq-abs-band aynı çözümü bir grafik üzerinde gösteriyor. $y = |2x - 3|$ grafiği, tepesi $\left(\frac{3}{2}, 0\right)$ noktasında olan bir V'dir ve $y = 5$ doğrusunun altındaki bantta tam olarak $x = -1$ ile $x = 4$ arasında kalır.
 
 ::: figure fig:ieq-abs-band {fig=s24-ieq-abs-band width=0.85}
-$y = |2x - 3|$ grafiği ve $y = 5$ doğrusu. Grafik, ancak ve ancak $-1 \le x \le 4$ ise doğrunun üzerinde ya da altındadır. Bu, $x$ ekseni üzerindeki kalın kapalı aralıktır.
+$y = |2x - 3|$ grafiği ve $y = 5$ doğrusu. Grafik, ancak ve ancak $-1 \le x \le 4$ ise doğrunun yukarısına geçmez. Bu, $x$ ekseni üzerindeki kalın kapalı aralıktır.
 :::
 
 ::: example ex:ieq-tolerance (Bir tolerans)
@@ -70,7 +70,7 @@ $$ |x - 1| + |x + 3| \le 6. $$
 Sol taraf, $x$'ten 1'e olan uzaklık ile $x$'ten $-3$'e olan uzaklığın toplamıdır. $x$, $-3$ ile 1 arasındaysa iki uzaklık toplamı, $-3$'ten 1'e olan uzaklığı, yani 4'ü verir. $x$ dışarıdaysa toplam daha büyüktür. @fig:ieq-sum-distances sol tarafın grafiğini gösteriyor: $-3$ ile 1 arasında 4 yüksekliğinde düz bir taban ve iki yanda eğimi $\pm 2$ olan doğrular.
 
 ::: figure fig:ieq-sum-distances {fig=s24-ieq-sum-distances width=0.85}
-$y = |x - 1| + |x + 3|$ grafiği. $-3$ ile 1 arasında değer 4'tür. Dışarıda her iki yanda eğim 2 ile yükselir ve $x = -4$ ile $x = 2$ noktalarında 6'ya ulaşır. Bu yüzden $|x - 1| + |x + 3| \le 6$ eşitsizliği ancak ve ancak $-4 \le x \le 2$ ise sağlanır.
+$y = |x - 1| + |x + 3|$ grafiği. $-3$ ile 1 arasında değer 4'tür. Dışarıda solda $-2$, sağda 2 eğimiyle uzanır ve $x = -4$ ile $x = 2$ noktalarında 6'ya ulaşır. Bu yüzden $|x - 1| + |x + 3| \le 6$ eşitsizliği ancak ve ancak $-4 \le x \le 2$ ise sağlanır.
 :::
 
 ::: example ex:ieq-sum-cases (İki uzaklığın toplamı)
@@ -80,7 +80,7 @@ $|x - 1| + |x + 3| \le 6$ eşitsizliğini çözün. $-3$ ve 1 sayıları doğruy
 2. $-3 \le x \le 1$ için sol taraf $-(x - 1) + (x + 3) = 4 \le 6$ olur. Bu $x$ değerlerinin hepsi çözümdür.
 3. $x > 1$ için sol taraf $(x - 1) + (x + 3) = 2x + 2$ olur ve $2x + 2 \le 6$ eşitsizliği $x \le 2$ verir. Yani $1 < x \le 2$.
 
-@fig:ieq-sum-distances içindeki resimde görüldüğü gibi, birlikte cevap $-4 \le x \le 2$ olur. Düzlemde, iki sabit noktaya olan uzaklıklarının toplamı sabit olan noktalar bir elips oluşturur. Bölüm 4 bu olgudan başlar.
+@fig:ieq-sum-distances içindeki resimde görüldüğü gibi, birlikte cevap $-4 \le x \le 2$ olur. Düzlemde, iki sabit noktaya olan uzaklıklarının toplamı sabit olan noktalar bir elips oluşturur. Bölüm 4 bu bilgiden başlar.
 :::
 
 ::: check chk:ieq-absolute

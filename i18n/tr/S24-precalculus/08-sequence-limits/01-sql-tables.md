@@ -59,7 +59,7 @@ $$ x_{n+1} - \sqrt2 = \frac{\left(x_n - \sqrt2\right)^2}{2x_n}. $$
 Sağ taraf hiçbir zaman negatif değildir, bu yüzden $x_1$'den itibaren her tahmin en az $\sqrt2$ kadardır ve o zaman $2x_n > 2$ olur. Yeni hata, eski hatanın karesinin yarısından azdır. $0.002$'lik bir hata $0.000\,002$'den küçük olur, $10^{-6}$'lık bir hata $10^{-12}$'den küçük olur. Doğru rakamların sayısı her adımda yaklaşık iki katına çıkar.
 
 ::: pitfall pit:sql-table (İlk terimler yanıltabilir)
-İlk terimlerin tablosu bir dizinin nereye gittiğini düşündürür ama hiçbir şeyi ispatlamaz. $a_n = \frac{1000^n}{n!}$ terimleri $1000$, $500\,000$, yaklaşık $1.7 \cdot 10^8$ biçimindedir ve $n = 999$'a kadar büyümeyi sürdürür. Orada terimler 430'dan fazla basamaklıdır. Ama $n = 1000$'den itibaren her terim öncekinden küçüktür ve @sec:sql-growth kısmında bunların 0'a yaklaştığını göreceğiz. Soruyu yalnızca her $n$ için geçerli bir gerekçe çözer.
+İlk terimlerin tablosu bir dizinin nereye gittiğini düşündürür ama hiçbir şeyi ispatlamaz. $a_n = \frac{1000^n}{n!}$ terimleri $1000$, $500\,000$, yaklaşık $1.7 \cdot 10^8$ biçimindedir ve $n = 999$'a kadar büyümeyi sürdürür. Orada terimler 430'dan fazla basamaklıdır. Ama $n = 1001$'den itibaren her terim öncekinden küçüktür ve @sec:sql-growth kısmında bunların 0'a yaklaştığını göreceğiz. Soruyu yalnızca her $n$ için geçerli bir gerekçe çözer.
 :::
 
 ::: check chk:sql-tables

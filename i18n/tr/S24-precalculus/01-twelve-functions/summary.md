@@ -7,9 +7,9 @@ reviewed_by: ""
 ---
 
 1. On iki temel fonksiyon $x$, $x^2$, $x^3$, $\frac{1}{x}$, $\sqrt{x}$, $e^x$, $\ln x$, $\sin x$, $\cos x$, $|x|$, $\lfloor x \rfloor$ ve lojistik fonksiyon $L(x) = \frac{1}{1 + e^{-x}}$ fonksiyonlarıdır.
-2. $0 < x < 1$ için kuvveti büyük olan daha küçüktür, $x^3 < x^2 < x$. $x > 1$ için kuvveti büyük olan daha büyüktür.
+2. $0 < x < 1$ için üssü büyük olan daha küçüktür, $x^3 < x^2 < x$. $x > 1$ için kuvveti büyük olan daha büyüktür.
 3. $\frac{1}{x}$ fonksiyonu $x \ne 0$ için tanımlıdır. İki parçasının her birinde azalır ama bütün tanım kümesinde azalmaz.
-4. $\sqrt{x}$, $x \ge 0$ için $x^2$ fonksiyonunun tersidir ve $\ln x$, $e^x$ fonksiyonunun tersidir. Bir fonksiyonun ve tersinin grafikleri $y = x$ doğrusuna göre birbirinin aynadaki görüntüsüdür.
+4. $\sqrt{x}$, $x \ge 0$ için $x^2$ fonksiyonunun tersidir ve $\ln x$, $e^x$ fonksiyonunun tersidir. Bir fonksiyonun ve tersinin grafikleri $y = x$ doğrusuna göre birbirinin simetriğidir.
 5. Lojistik fonksiyon 0'dan 1'e doğru büyür ve bu sayıların hiçbirine ulaşmaz. $L(-x) = 1 - L(x)$ eşitliğini sağlar ve tavanı olan büyümeyi modeller.
 6. $\sin x$ ve $\cos x$ fonksiyonlarının periyodu $2\pi$, görüntü kümesi $-1 \le y \le 1$ aralığıdır. Sinüs tek, kosinüs çifttir ve $\cos x = \sin\left(x + \frac{\pi}{2}\right)$ eşitliği geçerlidir.
 7. $|x| = \sqrt{x^2}$ fonksiyonunun 0'da bir köşesi vardır. $\lfloor x \rfloor$, $x$'ten büyük olmayan en büyük tam sayıdır ve $x - 1 < \lfloor x \rfloor \le x$ olur.

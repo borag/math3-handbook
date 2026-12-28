@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bazı dizilerin limiti yoktur, çünkü her sınırı aşarak büyürler. 1.1'den başlayıp kare düğmesine art arda basınca çıkan sayılar böyledir. Yine de bir yere giderler ve nereye gittiklerini söyleyebiliriz. Sonra büyüyen dizileri hızlarına göre karşılaştırırız ve hesap makinesi oyununu çözen teoremi ispatlarız: bir sınırın altında kalan artan bir dizinin limiti vardır.
+Bazı dizilerin limiti yoktur, çünkü her sınırı aşarak büyürler. 1.1'den başlayıp kare tuşuna art arda basınca çıkan sayılar böyledir. Yine de bir yere giderler ve nereye gittiklerini söyleyebiliriz. Sonra büyüyen dizileri hızlarına göre karşılaştırırız ve hesap makinesi oyununu çözen teoremi ispatlarız: bir sınırın altında kalan artan bir dizinin limiti vardır.
 
 ## Sonsuza ıraksamak
 
 ::: definition def:sql-infinity (Sonsuza ıraksamak)
-Her $M$ düzeyi için şu koşulu sağlayan bir $N$ doğal sayısı varsa $a_n$ dizisi **sonsuza ıraksar**:
-$$ a_n > M \quad \text{şu değerlerin her biri için: } n \ge N. $$
+Her $M$ düzeyi için, $n \ge N$ olan her $n$'de şu koşulun sağlandığı bir $N$ doğal sayısı varsa $a_n$ dizisi **sonsuza ıraksar**:
+$$ a_n > M \quad \text{koşul: } n \ge N. $$
 Bunu $a_n \to \infty$ ya da $\lim_{n \to \infty} a_n = \infty$ diye yazarız. Aynı biçimde, her $M$ için terimler belli bir indisten sonra $M$'den küçükse $a_n \to -\infty$ olur.
 :::
 
@@ -23,7 +23,7 @@ $a_n = \sqrt n$ ve $M > 0$ düzeyi için $\sqrt n > M$ eşitsizliği ancak ve an
 :::
 
 ::: figure fig:sql-infinity {fig=s24-sql-infinity width=0.9}
-$\sqrt{n}$ terimleri ve $M = 5$ düzeyi. $N = 26$'dan sonraki her terim düzeyin üstündedir. $M = 10$ düzeyi için $N = 101$ gerekir.
+$\sqrt{n}$ terimleri ve $M = 5$ düzeyi. $N = 26$'dan başlayarak her terim düzeyin üstündedir. $M = 10$ düzeyi için $N = 101$ gerekir.
 :::
 
 ::: proposition prop:sql-reciprocal (Büyük ve küçük)
@@ -104,7 +104,7 @@ Teorem, S18'de olduğu gibi, gerçek sayıların tamlığını ispatsız kabul e
 
 ## Hesap makinesi oyunu çözüldü
 
-::: proposition prop:sql-cos (Kosinüs düğmesi)
+::: proposition prop:sql-cos (Kosinüs tuşu)
 $x_0$ herhangi bir gerçek sayı olsun ve $x_{n+1} = \cos x_n$ olsun. O zaman dizi, $\cos L = L$ eşitliğini sağlayan tek $L$ sayısına yakınsar ve $L = 0.739\,085\ldots$ olur.
 :::
 
@@ -120,7 +120,7 @@ $$ |x_{n+1} - L| = |\cos x_n - \cos L| \le \sin 1 \cdot |x_n - L|. $$
 Böylece $|x_n - L| \le (\sin 1)^{n-2}\,|x_2 - L|$ olur ve bu, 0'a yakınsar. Eğer $\cos L' = L'$ ise $x_0 = L'$ başlangıcı sabit $L'$ dizisini verir ve bu dizi $L$'ye yakınsamak zorundadır, yani $L' = L$ olur.
 :::
 
-İspat, hesap makinesinin hızını da açıklar. $L$ yakınında hata her basışta yaklaşık $\sin L = 0.67$ çarpanıyla küçülür, bu yüzden on basış yalnızca yaklaşık iki basamak kazandırır. Basamakların ikiye katlandığı Heron kuralı çok daha hızlıdır.
+İspat, hesap makinesinin hızını da açıklar. $L$ yakınında hata her basışta yaklaşık $\sin L = 0.67$ katına iner, bu yüzden on basış yalnızca yaklaşık iki basamak kazandırır. Basamakların ikiye katlandığı Heron kuralı çok daha hızlıdır.
 
 ::: check chk:sql-growth
 1. $a_n = n^2 - 10n$ dizisi için, her $n \ge N$ olduğunda $a_n > 1000$ olacak şekilde bir $N$ bulun.

@@ -27,7 +27,7 @@ $h_k \ne 0$ olsun ve $k \to \infty$ iken $h_k \to 0$ olsun. $j \ge 1$ için her 
 İspat, limitten daha fazlasını gösterir. Kesenin eğimi, $n a^{n-1}$ sayısı artı $h$ çarpanı olan bir terimdir. Küçülen adımın ortadan kaldırdığı terim de budur. @fig:sec-powers, $x^n$ fonksiyonunun eğiminin $n$ olduğu $(1, 1)$ noktasındaki teğetleri gösteriyor.
 
 ::: figure fig:sec-powers {fig=s24-sec-powers width=0.95}
-(a) $y = x^2$, $y = x^3$ ve $y = x^4$ grafiklerinin hepsi $(1, 1)$ noktasından geçer. Oradaki kesik çizgili teğetlerinin eğimleri 2, 3 ve 4'tür. (b) $y = \sqrt x$ ve $y = \frac1x$ grafikleri de $(1, 1)$ noktasından geçer ve teğetlerinin eğimleri $\frac12$ ve $-1$'dir.
+(a) $y = x^2$, $y = x^3$ ve $y = x^4$ grafiklerinin hepsi $(1, 1)$ noktasından geçer. Oradaki kesikli teğetlerinin eğimleri 2, 3 ve 4'tür. (b) $y = \sqrt x$ ve $y = \frac1x$ grafikleri de $(1, 1)$ noktasından geçer ve teğetlerinin eğimleri $\frac12$ ve $-1$'dir.
 :::
 
 ::: pitfall pit:sec-binomial (Bir toplamın kuvveti)

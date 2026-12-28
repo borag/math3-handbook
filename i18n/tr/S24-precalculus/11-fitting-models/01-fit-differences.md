@@ -39,7 +39,7 @@ Bir tablo eşit adımlı olsun ve adım $h$ olsun. Noktaları, ancak ve ancak b�
 :::
 
 ::: proof
-$y_i = ax_i^2 + bx_i + c$ olsun. O zaman şu eşitlik vardır:
+$y_i = ax_i^2 + bx_i + c$ olsun. O zaman şu eşitlik geçerlidir:
 $$ y_{i+1} - y_i = a(x_i + h)^2 + b(x_i + h) - ax_i^2 - bx_i = 2ah\,x_i + ah^2 + bh. $$
 Birinci farklar, $2ah\,x + ah^2 + bh$ doğrusal fonksiyonunun, adımları eşit ve $h$ olan $x_i$ noktalarındaki değerleridir. @prop:fit-linear gereğince bunların farkları sabittir ve $2ah \cdot h = 2ah^2$ olur. Yani bütün ikinci farklar $s = 2ah^2$ olur ve $s \ne 0$ olur.
 
@@ -49,7 +49,7 @@ Tersine, bütün ikinci farklar $s$ olsun. S20'deki @thm:npt-second gereğince �
 S20'deki ispat aynı zamanda bir yöntemdir. $a = \frac{s}{2h^2}$ değerini bulun, her $y_i$ değerinden $ax_i^2$ çıkarın ve geriye kalanlardan geçen doğruyu bulun.
 
 ::: example ex:fit-stopping (Durma mesafeleri)
-Bir sürücü kursu, saatte $v$ kilometre hızla giden bir arabanın metre cinsinden $d$ durma mesafesini basıyor.
+Bir sürücü kursu, saatte $v$ kilometre hızla giden bir arabanın metre cinsinden $d$ durma mesafesini yayımlıyor.
 
 | $v$ | 20 | 40 | 60 | 80 | 100 | 120 |
 |---|---|---|---|---|---|---|
@@ -82,7 +82,7 @@ $k = 2$ için önerme, @thm:fit-quadratic teoremindeki gibi $2ah^2$ verir.
 
 ## Farklar sabitlenmediğinde
 
-Bazı tablolar hiçbir zaman sabit fark vermez. Yıllık $\%10$ faizle 1000 avroluk birikim 1000, 1100, 1210, 1331 değerlerini ve 100, 110, 121 farklarını, sonra da 10, 11 farklarını verir. Her satır, üstündeki satırın onda biridir, bu yüzden hiçbir satır sabit olmaz. Bunun yerine ne yapılacağını @sec:fit-ratios gösterir.
+Bazı tablolar hiçbir zaman sabit fark vermez. Yıllık $\%10$ faizle 1000 liralık birikim 1000, 1100, 1210, 1331 değerlerini ve 100, 110, 121 farklarını, sonra da 10, 11 farklarını verir. Her satır, üstündeki satırın onda biridir, bu yüzden hiçbir satır sabit olmaz. Bunun yerine ne yapılacağını @sec:fit-ratios gösterir.
 
 ::: pitfall pit:fit-equal-steps (Farklar eşit adım ister)
 $x = 0, 1, 2, 4, 8$ ve $y = 1, 3, 5, 9, 17$ olan tablonun birinci farkları $2, 2, 4, 8$'dir. Bunlar sabit değildir, ama her nokta $y = 2x + 1$ doğrusu üzerindedir. $x$'in adımları $1, 1, 2, 4$'tür. Adımlar farklı olduğunda bunun yerine $\frac{y_{i+1} - y_i}{x_{i+1} - x_i}$ eğimlerini karşılaştırın. Burada hepsi 2'dir.

@@ -14,7 +14,7 @@ reviewed_by: ""
 6. İki mutlak değer içeren bir eşitsizliğin karesi alınabilir ya da eşitsizlik uzaklıklar hakkında bir ifade olarak okunabilir. Mutlak değerlerin toplamı için, her parçanın işaret değiştirdiği noktalarda durumlara ayırmak gerekir.
 7. Üçgen eşitsizliği: $|a + b| \le |a| + |b|$; eşitlik ancak ve ancak $ab \ge 0$ ise sağlanır. Sonuçları $|x - z| \le |x - y| + |y - z|$ ve ters biçim $\big||a| - |b|\big| \le |a - b|$'dir.
 8. Bir noktanın yakınında bir ifade, çarpanlara ayırma ve üçgen eşitsizliğiyle sınırlanabilir: $|x - 2| < 0.1$ ise $|x^2 - 4| < 0.41$ olur.
-9. Ortalamalar eşitsizliği: negatif olmayan sayılar için geometrik ortalama en fazla aritmetik ortalamadır: $\sqrt{ab} \le \frac{a + b}{2}$ ve $\sqrt[3]{abc} \le \frac{a + b + c}{3}$. Eşitlik ancak ve ancak sayılar eşitse sağlanır. Bunu bir yarım daire ve dört dikdörtgen gösterir.
+9. Ortalamalar eşitsizliği: negatif olmayan sayılar için geometrik ortalama en fazla aritmetik ortalamadır: $\sqrt{ab} \le \frac{a + b}{2}$ ve $\sqrt[3]{abc} \le \frac{a + b + c}{3}$. Eşitlik ancak ve ancak sayılar eşitse sağlanır. Bunu bir yarım çember ve dört dikdörtgen gösterir.
 10. Pozitif $a$ ve $b$ için harmonik ortalama, geometrik ortalama, aritmetik ortalama ve karesel ortalama bu sırayla artar. Bir gidiş dönüşün ortalama hızı, iki hızın harmonik ortalamasıdır.
 11. Toplamı sabit olan çarpanlarda çarpım, çarpanlar eşit olduğunda en büyüktür. Çarpımı sabit olan terimlerde toplam, terimler eşit olduğunda en küçüktür. Çarpım ya da toplam sabit olsun diye terimleri bölün ya da ölçekleyin ve eşitliğe ulaşılabildiğini kontrol edin.
 

@@ -14,21 +14,21 @@ S18'deki $e^x$ fonksiyonu her gerçek sayı $x$ için tanımlıdır ve değerler
 
 Doğal logaritma $\ln x$, $e^x$ fonksiyonunun tersidir. $x > 0$ için $\ln x$ sayısı, $e^y = x$ olacak şekildeki $y$ üssüdür. Bu yüzden $\ln x$ yalnızca $x > 0$ için tanımlıdır ve her gerçek değeri alır. Grafiği $x$ eksenini $(1, 0)$ noktasında keser, çünkü $\ln 1 = 0$. Ayrıca $(e, 1)$ noktasından geçer.
 
-::: proposition prop:twf-mirror (Ayna görüntüleri)
-$(a, b)$ noktası, ancak ve ancak $(b, a)$ noktası $y = \ln x$ grafiği üzerindeyse $y = e^x$ grafiği üzerindedir. Yani iki grafik, $y = x$ doğrusuna göre birbirinin ayna görüntüsüdür.
+::: proposition prop:twf-mirror (Simetrik grafikler)
+$(a, b)$ noktası, ancak ve ancak $(b, a)$ noktası $y = \ln x$ grafiği üzerindeyse $y = e^x$ grafiği üzerindedir. Yani iki grafik, $y = x$ doğrusuna göre birbirinin simetriğidir.
 :::
 
 ::: proof
 $(a, b)$ noktası, $b = e^a$ olduğunda $e^x$ grafiği üzerindedir. O zaman $b > 0$ olur ve $a$, $e$ sayısını $b$ yapan üstür, yani $a = \ln b$. Bu, $(b, a)$ noktasının $\ln x$ grafiği üzerinde olduğunu söyler. Tersine, $b > 0$ için $a = \ln b$ ise logaritmanın tanımı gereği $e^a = b$ olur. $y = x$ doğrusuna göre yansıma her $(a, b)$ noktasını $(b, a)$ noktasına götürür, dolayısıyla bir grafiği ötekinin üzerine taşır.
 :::
 
-@fig:twf-exp-log çifti gösteriyor. Bir grafiğin her özelliğinin öbür grafikte bir ayna karşılığı vardır. Üstel fonksiyon solda $x$ eksenine yaklaşır. Logaritma ise aşağıdan $y$ eksenine yaklaşır. Üstel fonksiyon sağda hızlı büyür, logaritma yavaş büyür. 10 değerine ulaşmak için logaritmanın $x = e^{10} \approx 22\,026$ olması gerekir.
+@fig:twf-exp-log çifti gösteriyor. Bir grafiğin her özelliğinin öbür grafikte bir simetrik karşılığı vardır. Üstel fonksiyon solda $x$ eksenine yaklaşır. Logaritma ise aşağıdan $y$ eksenine yaklaşır. Üstel fonksiyon sağda hızlı büyür, logaritma yavaş büyür. 10 değerine ulaşmak için logaritmanın $x = e^{10} \approx 22\,026$ olması gerekir.
 
 ::: figure fig:twf-exp-log {fig=s24-twf-exp-log width=0.6}
-$y = e^x$ ve $y = \ln x$ grafikleri, kesikli $y = x$ doğrusuna göre birbirinin ayna görüntüsüdür. $(0, 1)$ ile $(1, 0)$ noktaları karşılıklıdır, $(1, e)$ ile $(e, 1)$ noktaları da öyle.
+$y = e^x$ ve $y = \ln x$ grafikleri, kesikli $y = x$ doğrusuna göre birbirinin simetriğidir. $(0, 1)$ ile $(1, 0)$ noktaları karşılıklıdır, $(1, e)$ ile $(e, 1)$ noktaları da öyle.
 :::
 
-İki fonksiyon da ne çifttir ne tek. Logaritma bunu sağlamaz, çünkü tanım kümesi 0'a göre simetrik değildir. Üstel fonksiyon da sağlamaz, çünkü $e^{-1} \approx 0.368$ sayısı ne $e^1$ ne de $-e^1$'dir.
+İki fonksiyon da ne çifttir ne tek. Logaritma ne çift ne tek olabilir, çünkü tanım kümesi 0'a göre simetrik değildir. Üstel fonksiyon da ne çift ne tektir, çünkü $e^{-1} \approx 0.368$ sayısı ne $e^1$ ne de $-e^1$'dir.
 
 ::: example ex:twf-exp-fast (Üstel fonksiyon küpü geçer)
 $e^x$ ile $x^3$ fonksiyonlarını karşılaştırın. $x = 2$ için $e^2 \approx 7.39 < 8$, $x = 4$ için $e^4 \approx 54.6 < 64$ buluruz. Ama $x = 5$ için $e^5 \approx 148.4 > 125$ ve $x = 10$ için $e^{10} \approx 22\,026 > 1000$ olur. $x = 5$'ten sonra üstel fonksiyon önde kalır. N1 Analiz, $e^x$ fonksiyonunun sonunda $x$'in her kuvvetini, ne kadar yüksek olursa olsun, geçtiğini ispatlar. Bu kitapta Bölüm 8 bunu tablolarla gösterir.
@@ -36,7 +36,7 @@ $e^x$ ile $x^3$ fonksiyonlarını karşılaştırın. $x = 2$ için $e^2 \approx
 
 ## Tavanlı büyüme
 
-1000 öğrencili bir okulda bir dedikodu yayılıyor. Başlangıçta bir öğrenci dedikoduyu biliyor. Her gün, dedikoduyu bilen her öğrenci onu başkalarına anlatıyor. Başta, dedikoduyu bilen öğrenci sayısı üstel fonksiyon gibi büyür, çünkü her yeni dinleyici yeni bir anlatıcı olur. Ama okulda yalnızca 1000 öğrenci var. Hikâyenin ilerleyen günlerinde bir anlatıcının karşılaştığı kişilerin çoğu dedikoduyu zaten bilir ve büyüme yavaşlar. Dedikoduyu bilen öğrenci sayısı 1000'i geçemez.
+1000 öğrencili bir okulda bir dedikodu yayılıyor. Başlangıçta bir öğrenci dedikoduyu biliyor. Her gün, dedikoduyu bilen her öğrenci onu başkalarına anlatıyor. Başta, dedikoduyu bilen öğrenci sayısı üstel fonksiyon gibi büyür, çünkü her yeni dinleyici yeni bir anlatıcı olur. Ama okulda yalnızca 1000 öğrenci var. Birkaç gün sonra, dedikoduyu anlatan birinin karşılaştığı kişilerin çoğu dedikoduyu zaten bilir ve büyüme yavaşlar. Dedikoduyu bilen öğrenci sayısı 1000'i geçemez.
 
 Hiçbir kuvvet, üstel fonksiyon ya da logaritma böyle davranmaz. Başta $e^x$ gibi büyüyen, sonra bir tavanın altında düzleşen bir fonksiyona ihtiyacımız var.
 

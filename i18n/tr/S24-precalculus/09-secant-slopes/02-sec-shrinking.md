@@ -27,7 +27,7 @@ $h = 0$ alamayız. O zaman kesenin iki noktası aynı olur ve bu iki nokta bir d
 
 ## Bir noktadaki eğim
 
-Bölüm 8, diziler için “yaklaşmak”a bir anlam verdi. Biz de adımı bir dizi boyunca koşturuyoruz. $h = \frac1n$ için kesen eğimleri $2 + \frac1n$, $h = -\frac1n$ için $2 - \frac1n$ olur. $\frac1n \to 0$ olduğundan @thm:sql-rules gereğince iki dizi de 2'ye yakınsar. Aynısı 0'a yakınsayan her adım dizisi için geçerlidir. @fig:sec-table-picture eğimleri adımlara göre çiziyor.
+Bölüm 8, diziler için “yaklaşmak”a bir anlam verdi. Biz de adımı bir dizinin terimlerinden seçiyoruz. $h = \frac1n$ için kesen eğimleri $2 + \frac1n$, $h = -\frac1n$ için $2 - \frac1n$ olur. $\frac1n \to 0$ olduğundan @thm:sql-rules gereğince iki dizi de 2'ye yakınsar. Aynısı 0'a yakınsayan her adım dizisi için geçerlidir. @fig:sec-table-picture eğimleri adımlara göre çiziyor.
 
 ::: figure fig:sec-table-picture {fig=s24-sec-table-picture width=0.8}
 $y = x^2$ eğrisinin $(1, 1)$ noktasındaki kesen eğimleri $m(h) = 2 + h$, $n = 1, 2, \dots, 10$ için $h = \pm\frac1n$ adımlarına göre çizilmiştir. Noktalar $m = 2 + h$ doğrusu üzerindedir ve iki yandan 2 yüksekliğine yaklaşır. $h = 0$ için kesen yoktur, bu yüzden oradaki daire boştur.
@@ -61,7 +61,7 @@ $\frac{(1 + h)^2 - 1}{h}$ bölümü $h = 0$ için $\frac00$ olur ve bunun bir de
 
 ## Köşenin eğimi yoktur
 
-Her eğrinin her noktada bir eğimi yoktur. $|x|$ grafiğinin orijinde bir köşesi vardır (@fig:sec-corner).
+Bir eğrinin her noktada eğimi olmayabilir. $|x|$ grafiğinin orijinde bir köşesi vardır (@fig:sec-corner).
 
 ::: proposition prop:sec-corner (Köşede eğim yoktur)
 $y = |x|$ grafiğinin $(0, 0)$ noktasında eğimi yoktur.

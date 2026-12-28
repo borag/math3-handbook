@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Analiz, bir eğri hakkındaki iki soruyla başlar. Eğri bir noktada ne kadar diktir? Eğrinin altında ne kadar alan vardır? Bir eğri için iki cevap da bir limit ister. Bu kısımda iki soruyu da $y = 2^x$ için cevaplıyoruz ve her cevabın ötekini geri aldığını görüyoruz.
+Analiz, bir eğri hakkındaki iki soruyla başlar. Eğri bir noktada ne kadar diktir? Eğrinin altında ne kadar alan vardır? Bir eğri için iki cevap da bir limit ister. Bu kısımda iki soruyu da $y = 2^x$ için cevaplıyoruz ve iki sorunun birbirinin tersi olduğunu görüyoruz.
 
 ## 2 üzeri x'in 0'daki eğimi
 
@@ -26,7 +26,7 @@ $h$ küçüldükçe kesen, eğriye $(0, 1)$ noktasında değen doğruya doğru d
 :::
 
 ::: proposition prop:rfc-secant (2 üzeri x'in kesen eğimleri)
-$0 < h \le 1$ için şu eşitsizlikler vardır:
+$0 < h \le 1$ için şu eşitsizlikler geçerlidir:
 $$ s(-h) < \ln 2 < s(h) \qquad\text{ve}\qquad s(h) - s(-h) < h. $$
 Yani hem $s(h)$ hem $s(-h)$, $\ln 2$'ye $h$'den daha yakındır ve $h$ her iki yandan 0'a yaklaşırken $s(h)$, $\ln 2$'ye yakınsar.
 :::
@@ -34,7 +34,7 @@ Yani hem $s(h)$ hem $s(-h)$, $\ln 2$'ye $h$'den daha yakındır ve $h$ her iki y
 ::: proof
 $2^h = e^{h \ln 2}$ yazın ve $y = h \ln 2 > 0$ alın. @lem:rfc-exp-line gereğince $e^y > 1 + y$ olur, yani $2^h - 1 > h \ln 2$ ve $s(h) > \ln 2$. $y$ yerine $-y$ alınca $e^{-y} > 1 - y$ olur, yani $1 - 2^{-h} < h \ln 2$ ve $s(-h) = \frac{1 - 2^{-h}}{h} < \ln 2$.
 
-Sonra $1 - 2^{-h} = 2^{-h}(2^h - 1)$ olduğundan $s(-h) = 2^{-h} s(h)$ olur ve şu eşitlik vardır:
+Sonra $1 - 2^{-h} = 2^{-h}(2^h - 1)$ olduğundan $s(-h) = 2^{-h} s(h)$ olur ve şu eşitlik geçerlidir:
 $$ s(h) - s(-h) = s(h)\left(1 - 2^{-h}\right) = h \, s(h) \, s(-h) = h \cdot 2^h s(-h)^2. $$
 $2^h \le 2$ ve $s(-h) < \ln 2$ olduğundan son çarpan $2(\ln 2)^2 = 0.96 < 1$ sayısından küçüktür. Böylece $s(h) - s(-h) < h$ olur. $\ln 2$ sayısı $s(-h)$ ile $s(h)$ arasında bulunur, bu yüzden ikisi de ona $h$'den daha yakındır.
 :::
@@ -69,14 +69,14 @@ Sol ve sağ toplamlar $L_n = \frac{1}{s(1/n)}$ ve $R_n = \frac{1}{s(-1/n)}$ eşi
 :::
 
 ::: proof
-$L_n$ toplamının terimleri, ilk terimi 1 ve oranı $q = 2^{1/n}$ olan bir geometrik dizi oluşturur ve $q^n = 2$'dir. Toplamı $\frac{q^n - 1}{q - 1} = \frac{1}{2^{1/n} - 1}$ olduğundan şu eşitlik vardır:
+$L_n$ toplamının terimleri, ilk terimi 1 ve oranı $q = 2^{1/n}$ olan bir geometrik dizi oluşturur ve $q^n = 2$'dir. Toplamı $\frac{q^n - 1}{q - 1} = \frac{1}{2^{1/n} - 1}$ olduğundan şu eşitlik geçerlidir:
 $$ L_n = \frac{1}{n\left(2^{1/n} - 1\right)} = \frac{1}{s(1/n)}. $$
 $R_n$ toplamının her terimi, $L_n$ toplamının bir teriminin $q$ katıdır, yani $R_n = 2^{1/n} L_n$. @prop:rfc-secant ispatında $s(-h) = 2^{-h} s(h)$ olduğunu görmüştük, bu yüzden $R_n = \frac{1}{s(-1/n)}$ olur. @prop:rfc-secant gereğince hem $s(1/n)$ hem $s(-1/n)$, $\ln 2$'ye yakınsar; bu yüzden limit kuralları (@thm:sql-rules) gereğince iki toplam da $\frac{1}{\ln 2}$'ye yakınsar. Alan her $n$ için $L_n$ ile $R_n$ arasında olduğundan bu limite eşittir.
 :::
 
 Demek ki alan, 0'daki eğimin çarpmaya göre tersidir. Bu, $2 - 1 = 1$ olmasından gelir: $3^x$ için alan $\frac{2}{\ln 3}$'tür. Her eğri için geçerli olan bağ sırada.
 
-## İki soru birbirini nasıl geri alır
+## İki soru nasıl birbirinin tersidir
 
 @prop:rfc-area önermesinin ispatı her $x > 0$ için $[0, x]$ üzerinde de işler. Genişliği $\frac{x}{n}$ olan $n$ şeritle sol toplam $\frac{x}{n} \cdot \frac{2^x - 1}{2^{x/n} - 1} = \frac{2^x - 1}{s(x/n)}$ olur ve bu, $\frac{2^x - 1}{\ln 2}$ değerine yakınsar. Böylece $t = 0$ ile $t = x$ arasında $y = 2^t$ eğrisinin altındaki alan şudur:
 $$ A(x) = \frac{2^x - 1}{\ln 2}. $$
@@ -89,7 +89,7 @@ Yükselen bir eğrinin $x$'e kadar altındaki $A(x)$ alanı ve $x$ ile $x + h$ a
 :::
 
 ::: proposition prop:rfc-strip (Alanın eğimi yüksekliktir)
-$f$ sürekli ve artan olsun ve $A(x)$, sabit bir noktadan $x$'e kadar $y = f(t)$ eğrisinin altındaki alan olsun. $h > 0$ için şu eşitsizlikler vardır:
+$f$ sürekli ve artan olsun ve $A(x)$, sabit bir noktadan $x$'e kadar $y = f(t)$ eğrisinin altındaki alan olsun. $h > 0$ için şu eşitsizlikler geçerlidir:
 $$ f(x) \le \frac{A(x + h) - A(x)}{h} \le f(x + h). $$
 Yani $h$, 0'a yaklaşırken $A$ fonksiyonunun $x$'teki kesen eğimleri $f(x)$'e yakınsar.
 :::

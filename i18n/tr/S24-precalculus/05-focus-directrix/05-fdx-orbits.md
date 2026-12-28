@@ -33,7 +33,7 @@ Elipsi standart konuma koyun ve Güneş $F_2 = (c, 0)$ noktasında olsun. @thm:c
 Bir gezegen için bu noktalar günberi ve günöteridir. Bu adlar Yunancada “Güneş'e yakın” ve “Güneş'ten uzak” anlamına gelen sözcüklerden gelir. İkisinin toplamı asal eksenin uzunluğu olan $2a$'dır.
 
 ::: example ex:fdx-earth (Dünya'nın yörüngesi)
-Dünya için $a = 149.6$ milyon km ve $e = 0.0167$'dir. Günberide Güneş'e uzaklığı $149.6 \times 0.9833 \approx 147.1$ milyon km, günöteride $149.6 \times 1.0167 \approx 152.1$ milyon km'dir. Günberi, kuzey yarım kürenin kışında, ocak ayının başında gerçekleşir. Demek ki mevsimler, yalnızca yaklaşık $\%3$ olan uzaklık değişiminden gelmez, Dünya'nın ekseninin eğikliğinden gelir.
+Dünya için $a = 149.6$ milyon km ve $e = 0.0167$'dir. Günberide Güneş'e uzaklığı $149.6 \times 0.9833 \approx 147.1$ milyon km, günöteride $149.6 \times 1.0167 \approx 152.1$ milyon km'dir. Günberi, kuzey yarım kürenin kışında, ocak ayının başında gerçekleşir. Demek ki mevsimlerin nedeni uzaklık değişimi değildir, çünkü bu değişim yalnızca $\%3$ kadardır. Mevsimler, Dünya'nın ekseninin eğikliğinden gelir.
 :::
 
 ::: example ex:fdx-halley (Halley kuyruklu yıldızı)
@@ -50,7 +50,7 @@ Edmond Halley, Newton'ın teorisini kullanarak 1531, 1607 ve 1682 kuyruklu yıld
 
 ## Fısıltı galerileri
 
-Tabanı eliptik ve duvarları düzgün olan bir odanın garip bir özelliği vardır. Bir odakta söylenen fısıltı, metrelerce ötedeki öbür odakta duyulur, aradaki insanlar ise hiçbir şey duymaz. @prop:fdx-ellipse-reflection bunun yarısını açıklar: $F_1$'den çıkıp duvara çarpan her ses ışını, @fig:fdx-gallery içindeki gibi $F_2$'ye yansır. Elipsin tanımı öbür yarısını açıklar. Böyle her yolun uzunluğu $PF_1 + PF_2 = 2a$'dır. Bu yüzden bütün yankılar aynı süreyi alır, birlikte varır ve toplanarak net bir ses oluşturur.
+Tabanı eliptik ve duvarları düzgün olan bir odanın garip bir özelliği vardır. Bir odakta söylenen fısıltı, metrelerce ötedeki öbür odakta duyulur, aradaki insanlar ise onu neredeyse hiç duymaz. @prop:fdx-ellipse-reflection bunun yarısını açıklar: $F_1$'den çıkıp duvara çarpan her ses ışını, @fig:fdx-gallery içindeki gibi $F_2$'ye yansır. Elipsin tanımı öbür yarısını açıklar. Böyle her yolun uzunluğu $PF_1 + PF_2 = 2a$'dır. Bu yüzden bütün yankılar aynı süreyi alır, birlikte varır ve toplanarak net bir ses oluşturur.
 
 ::: figure fig:fdx-gallery {fig=s24-fdx-gallery width=0.6}
 Odakları $F_1$ ve $F_2$ olan eliptik bir oda. $F_1$'den çıkan ses duvara birçok noktada çarpar ve her yankı $F_2$'ye gider. Bütün yolların uzunluğu aynıdır: $2a$.

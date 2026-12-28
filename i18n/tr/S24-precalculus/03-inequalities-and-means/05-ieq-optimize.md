@@ -23,14 +23,14 @@ $a \ge 0$ ve $b \ge 0$ olsun.
 
 Bu, baştaki soruyu cevaplar. Çevresi 20 olan bir dikdörtgenin kenarları $a$ ve $b$ ise $a + b = 10$ olur. Bu yüzden alanı en çok $\frac{10^2}{4} = 25$ olur ve buna yalnızca kenarı 5 olan kare ulaşır. Hiçbir tablo bunu ispatlayamaz ama bir satırlık cebir ispatlar.
 
-::: example ex:ieq-area-36 (Bir dönüm noktası sorusu)
+::: example ex:ieq-area-36 (Kitap sonu değerlendirmesinden bir soru)
 Bir dikdörtgenin alanı 36'dır. Kenarları $a$ ve $b$ için $ab = 36$ olur. O hâlde @prop:ieq-fixed gereğince $a + b \ge 2\sqrt{36} = 12$ olur ve çevre $2(a + b)$ en az 24 olur. Çevre yalnızca kenarı 6 olan karede 24'e eşittir.
 :::
 
 @fig:ieq-fixed-area bu örneği gösteriyor. Alanı 36 olan dikdörtgenlerin uzak köşeleri $xy = 36$ eğrisi üzerindedir. Çevreleri $2\left(x + \frac{36}{x}\right)$ ise en alçak noktası karede olan bir vadi çizer.
 
 ::: figure fig:ieq-fixed-area {fig=s24-ieq-fixed-area width=0.95}
-Alanı 36 olan dikdörtgenler. Solda: 4'e 9, 6'ya 6 ve 9'a 4 dikdörtgenleri ve uzak köşelerinin $xy = 36$ eğrisi üzerinde olduğu görülüyor. Sağda: $P = 2\left(x + \frac{36}{x}\right)$ çevresi $x$ kenarına göre çizilmiş. En küçük değeri olan 24'e karede ulaşır.
+Alanı 36 olan dikdörtgenler. Solda: $4 \times 9$, $6 \times 6$ ve $9 \times 4$ boyutlarındaki dikdörtgenler ve uzak köşelerinin $xy = 36$ eğrisi üzerinde olduğu görülüyor. Sağda: $P = 2\left(x + \frac{36}{x}\right)$ çevresi $x$ kenarına göre çizilmiş. En küçük değeri olan 24'e karede ulaşır.
 :::
 
 Aynı akıl yürütme, her $x > 0$ için $x + \frac{1}{x} \ge 2$ olduğunu ve eşitliğin yalnızca $x = 1$'de sağlandığını gösterir. $x$ ve $\frac{1}{x}$ terimlerinin çarpımı sabit olarak 1'dir. @sec:nfo-sums-products bu eşitsizliği bir hesapla ispatlamıştı.
@@ -59,7 +59,7 @@ Kenarı 12 olan bir kartondan açık kutu. Solda: her köşesinden kenarı $x = 
 :::
 
 ::: example ex:ieq-box (En büyük kutu)
-$x$, $12 - 2x$ ve $12 - 2x$ çarpanlarının toplamı sabit değildir: toplamları $24 - 3x$'tir. Ama $4x$, $12 - 2x$ ve $12 - 2x$ çarpanlarının toplamı her $x$ için 24'tür. @thm:ieq-mean-three gereğince şu eşitsizlik vardır:
+$x$, $12 - 2x$ ve $12 - 2x$ çarpanlarının toplamı sabit değildir: toplamları $24 - 3x$'tir. Ama $4x$, $12 - 2x$ ve $12 - 2x$ çarpanlarının toplamı her $x$ için 24'tür. @thm:ieq-mean-three gereğince şu eşitsizlik geçerlidir:
 $$ 4x(12 - 2x)^2 \le \left(\frac{4x + (12 - 2x) + (12 - 2x)}{3}\right)^3 = 8^3 = 512. $$
 Böylece $V = \frac{1}{4} \cdot 4x(12 - 2x)^2 \le 128$ olur. Eşitlik için $4x = 12 - 2x$ gerekir, yani $x = 2$ olur. En büyük kutunun yüksekliği 2 cm, tabanı 8 cm'ye 8 cm ve hacmi 128 cm$^3$'tür.
 :::
@@ -68,7 +68,7 @@ Böylece $V = \frac{1}{4} \cdot 4x(12 - 2x)^2 \le 128$ olur. Eşitlik için $4x 
 
 ## En ucuz konserve kutusu
 
-Bir konserve kutusu, yarıçapı $r$ ve yüksekliği $h$ olan kapalı bir silindirdir ve 1 litre almalıdır, yani $\pi r^2 h = 1000$ cm$^3$ olmalıdır. Kutunun metali, iki kapağın ve yan yüzün alanı kadardır:
+Bir konserve kutusu, yarıçapı $r$ ve yüksekliği $h$ olan kapalı bir silindirdir ve 1 litre almalıdır, yani $\pi r^2 h = 1000$ cm$^3$ olmalıdır. Kutunun metali, iki kapağın ve yanal yüzeyin alanı kadardır:
 $$ S = 2\pi r^2 + 2\pi r h = 2\pi r^2 + \frac{2000}{r}, $$
 çünkü $h = \frac{1000}{\pi r^2}$ olur. Hangi yarıçap en az metal ister?
 
@@ -78,10 +78,10 @@ $$ S = 2\pi r^2 + \frac{1000}{r} + \frac{1000}{r} \ge 3\sqrt[3]{2\pi r^2 \cdot \
 Eşitlik için $2\pi r^2 = \frac{1000}{r}$ gerekir, yani $r^3 = \frac{1000}{2\pi}$ ve $r \approx 5.42$ cm olur. O zaman $h = \frac{1000}{\pi r^2} = 2r \approx 10.84$ cm olur. En az metal isteyen kutunun yüksekliği genişliğine eşittir.
 :::
 
-@fig:ieq-can, $S$ alanını yarıçapa göre ve iki parçasıyla birlikte gösteriyor. İnce bir kutu yan yüzde metal harcar, basık bir kutu ise kapaklarda harcar. Gerçek kutular çoğu zaman bundan daha uzundur, çünkü kapakların metali daha kalındır ve dikişler de metal harcar.
+@fig:ieq-can, $S$ alanını yarıçapa göre ve iki parçasıyla birlikte gösteriyor. İnce bir kutu yanal yüzeyde metal harcar, basık bir kutu ise kapaklarda harcar. Gerçek kutular çoğu zaman bundan daha uzundur, çünkü kapakların metali daha kalındır ve dikişler de metal harcar.
 
 ::: figure fig:ieq-can {fig=s24-ieq-can width=0.85}
-1 litrelik bir kutunun $S = 2\pi r^2 + \frac{2000}{r}$ yüzey alanı, $r$ yarıçapına göre (sürekli çizgi). Kapaklar $2\pi r^2$ ve yan yüz $\frac{2000}{r}$ kesik çizgiyle gösterilmiş. En küçük alan yaklaşık 553.6 cm$^2$'dir ve $r \approx 5.42$ cm'de elde edilir.
+1 litrelik bir kutunun $S = 2\pi r^2 + \frac{2000}{r}$ yüzey alanı, $r$ yarıçapına göre (düz çizgi). Kapaklar $2\pi r^2$ ve yanal yüzey $\frac{2000}{r}$ kesikli çizgiyle gösterilmiş. En küçük alan yaklaşık 553.6 cm$^2$'dir ve $r \approx 5.42$ cm'de elde edilir.
 :::
 
 ::: check chk:ieq-optimize

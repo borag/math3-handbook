@@ -19,7 +19,7 @@ $4x^2 + 9y^2 - 16x + 18y - 11 = 0$ eğrisini bulun. Terimleri gruplayın ve baş
 $$ 4\left(x^2 - 4x\right) + 9\left(y^2 + 2y\right) = 11. $$
 Parantezlerin içinde kareleri tamamlayın: $x^2 - 4x = (x - 2)^2 - 4$ ve $y^2 + 2y = (y + 1)^2 - 1$. O zaman şu eşitlik bulunur:
 $$ 4(x - 2)^2 - 16 + 9(y + 1)^2 - 9 = 11, \quad\text{yani}\quad 4(x - 2)^2 + 9(y + 1)^2 = 36. $$
-36'ya bölün: $\frac{(x - 2)^2}{9} + \frac{(y + 1)^2}{4} = 1$. Bu, yarı eksenleri 3 ve 2 olan ve merkezi $(2, -1)$ olacak biçimde ötelenmiş, @ex:con-ellipse-read örneğindeki elipstir. Tepe noktaları $(2 \pm 3, -1)$, yani $(-1, -1)$ ve $(5, -1)$'dir. $c = \sqrt{9 - 4} = \sqrt{5}$ olduğundan odakları $\left(2 \pm \sqrt{5}, -1\right)$ noktalarıdır.
+36'ya bölün: $\frac{(x - 2)^2}{9} + \frac{(y + 1)^2}{4} = 1$. Bu, yarı eksenleri 3 ve 2 olan ve merkezi $(2, -1)$ olacak biçimde ötelenmiş $\frac{x^2}{9} + \frac{y^2}{4} = 1$ elipsidir; özellikleri @ex:con-ellipse-read örneğindeki gibi okunur. Tepe noktaları $(2 \pm 3, -1)$, yani $(-1, -1)$ ve $(5, -1)$'dir. $c = \sqrt{9 - 4} = \sqrt{5}$ olduğundan odakları $\left(2 \pm \sqrt{5}, -1\right)$ noktalarıdır.
 :::
 
 ::: example ex:con-general-hyperbola (Kılık değiştirmiş bir hiperbol)

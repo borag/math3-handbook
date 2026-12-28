@@ -70,7 +70,7 @@ Burada $a = -2$, $b = 1$, $c = 1$ ve $d = 4$. $x$ eksenine göre yansıtın ve d
 :::
 
 ::: solution exr:nfo-damped-cos
-Zarf $y = \pm e^{-x}$'tir. Grafik üst zarfa $\cos 2x = 1$ olduğu yerde, yani $x = 0$, $\pi$ ve $2\pi$'de, alt zarfa $\cos 2x = -1$ olduğu yerde, yani $x = \frac{\pi}{2}$ ve $\frac{3\pi}{2}$'de değer. Sıfırları $x = \frac{\pi}{4} + \frac{k\pi}{2}$ noktalarındadır. Salınımlar her periyotta $e^{-\pi} \approx 0.043$ çarpanıyla küçülür, bu yüzden ilk salınımdan sonra dalgayı görmek zordur.
+Zarf $y = \pm e^{-x}$'tir. Grafik üst zarfa $\cos 2x = 1$ olduğu yerde, yani $x = 0$, $\pi$ ve $2\pi$'de, alt zarfa $\cos 2x = -1$ olduğu yerde, yani $x = \frac{\pi}{2}$ ve $\frac{3\pi}{2}$'de değer. Sıfırları $x = \frac{\pi}{4} + \frac{k\pi}{2}$ noktalarındadır. Salınımlar her periyotta $e^{-\pi} \approx 0.043$ katına iner, bu yüzden ilk salınımdan sonra dalgayı görmek zordur.
 :::
 
 ::: solution exr:nfo-sign-chart
@@ -94,7 +94,7 @@ Tavan 500 bin oyuncudur. Yarısına, üs 0 olduğunda, yani $t = 20$'de ulaşıl
 :::
 
 ::: solution exr:nfo-abs-sin
-$|\sin x|$, eksenin üstünde eşit yaylardan oluşan bir dizidir ve $\pi$ periyotludur. $\sin |x|$, $x \ge 0$ için $\sin x$'tir, $x < 0$ için onun ayna görüntüsüdür. $x = 0$'da bir köşesi vardır ve başka hiçbir yerde yoktur, bu yüzden periyodik değildir: periyodik bir grafiğin ötelenmişi köşeyi tekrarlardı.
+$|\sin x|$, eksenin üstünde eşit yaylardan oluşan bir dizidir ve $\pi$ periyotludur. $\sin |x|$, $x \ge 0$ için $\sin x$'tir, $x < 0$ için onun $y$ eksenine göre simetriğidir. $x = 0$'da bir köşesi vardır ve başka hiçbir yerde yoktur, bu yüzden periyodik değildir: periyodik bir grafiğin ötelenmişi köşeyi tekrarlardı.
 :::
 
 ::: solution exr:nfo-compose-parity
@@ -130,7 +130,7 @@ $a > b$ ve $t = \frac{a - b}{2}$ alın. Her $t > 0$ için $|\sin t| < t$ olduğu
 :::
 
 ::: solution exr:nfo-x-plus-sin
-$a > b$ ve $t = \frac{a - b}{2} > 0$ olsun. O zaman şu eşitlik vardır:
+$a > b$ ve $t = \frac{a - b}{2} > 0$ olsun. O zaman şu eşitlik geçerlidir:
 $$ (a + \sin a) - (b + \sin b) = 2t + 2 \cos \frac{a + b}{2} \sin t. $$
-Önce $|\sin t| < t$: $0 < t < \frac{\pi}{2}$ için bu @thm:nfo-sinc teoreminden çıkar, $t \ge \frac{\pi}{2}$ için $|\sin t| \le 1 < \frac{\pi}{2} \le t$ olur. Böylece ikinci terimin büyüklüğü en çok $2|\sin t| < 2t$ olur ve fark pozitiftir. Yani $a > b$ olduğunda her zaman $a + \sin a > b + \sin b$ olur.
+Önce $|\sin t| < t$: $0 < t < \frac{\pi}{2}$ için bu @thm:nfo-sinc teoreminden çıkar, $t \ge \frac{\pi}{2}$ için $|\sin t| \le 1 < \frac{\pi}{2} \le t$ olur. Böylece ikinci terimin mutlak değeri en çok $2|\sin t| < 2t$ olur ve fark pozitiftir. Yani $a > b$ olduğunda her zaman $a + \sin a > b + \sin b$ olur.
 :::

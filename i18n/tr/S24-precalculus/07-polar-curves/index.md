@@ -25,7 +25,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 1. kutupsal ve Kartezyen koordinatlar arasında dönüşüm yapmak ve kutupsal koordinatlarla verilen iki nokta arasındaki uzaklığı bulmak;
 2. bir noktanın negatif yarıçaplı olanlar dahil bütün kutupsal adlarını sıralamak ve bir noktanın bir kutupsal eğri üzerinde olup olmadığına karar vermek;
 3. çember ve doğru denklemlerini kutupsal biçimde ve tersine yazmak, bir kutupsal eğriyi kutup çevresinde döndürmek;
-4. sarmalları, kardioitleri, limaçonları ve gülleri bir tablodan ve simetrilerinden çizmek ve bir gülün yapraklarını saymak;
+4. spiralleri, kardioitleri, limaçonları ve gülleri bir tablodan ve simetrilerinden çizmek ve bir gülün yapraklarını saymak;
 5. bir yaprağın alanını ince daire dilimlerinin toplamlarından hesaplamak;
 6. odağı kutupta olan bir koniği $r = \frac{ep}{1 - e\cos\theta}$ biçiminde yazmak, türünü ve tepe noktalarını okumak ve yörüngelere uygulamak.
 

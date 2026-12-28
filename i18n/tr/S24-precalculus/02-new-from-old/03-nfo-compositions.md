@@ -21,11 +21,11 @@ Zincir, çanın biçimini açıklar. İlk makine $x^2$ verir. Bu, $x = 0$ noktas
 Bu akıl yürütmenin son adımı genel bir kuraldır.
 
 ::: proposition prop:nfo-monotone (Artan fonksiyonların bileşkeleri)
-$g$, bir $I$ aralığında artan olsun. $f$ de, $I$ içindeki $x$ değerleri için bütün $g(x)$ değerlerini içeren bir aralıkta artan olsun. O zaman $f \circ g$, $I$ üzerinde artandır. Bunun yerine $f$ ve $g$ fonksiyonlarından biri artan, öbürü azalan ise $f \circ g$, $I$ üzerinde azalandır.
+$g$, bir $I$ aralığında artan olsun. $f$ de, $I$ içindeki $x$ değerleri için bütün $g(x)$ değerlerini içeren bir aralıkta artan olsun. O zaman $f \circ g$, $I$ üzerinde artandır. Bunun yerine $f$ ve $g$ fonksiyonlarından biri artan, öbürü azalan ise $f \circ g$, $I$ üzerinde azalandır. İkisi de azalan ise $f \circ g$, $I$ üzerinde artandır.
 :::
 
 ::: proof
-$I$ içinde $x_1 < x_2$ olsun. $g$ artan ise $g(x_1) < g(x_2)$ olur. $f$ de artan ise $f(g(x_1)) < f(g(x_2))$ olur. $g$ artan ve $f$ azalan ise ikinci eşitsizlik yön değiştirir ve $f(g(x_1)) > f(g(x_2))$ olur. $g$ azalan ve $f$ artan olduğunda durum aynıdır, yalnızca birinci eşitsizlik yön değiştirir.
+$I$ içinde $x_1 < x_2$ olsun. $g$ artan ise $g(x_1) < g(x_2)$ olur. $f$ de artan ise $f(g(x_1)) < f(g(x_2))$ olur. $g$ artan ve $f$ azalan ise ikinci eşitsizlik yön değiştirir ve $f(g(x_1)) > f(g(x_2))$ olur. $g$ azalan ve $f$ artan olduğunda durum aynıdır, yalnızca birinci eşitsizlik yön değiştirir. İkisi de azalan ise iki eşitsizlik de yön değiştirir ve yeniden $f(g(x_1)) < f(g(x_2))$ olur.
 :::
 
 $e^{-x^2}$ için: $x \le 0$ aralığında iç fonksiyon $-x^2$ artar ve $e^u$ artar, bu yüzden çan yükselir. $x \ge 0$ aralığında iç fonksiyon azalır, bu yüzden çan alçalır. Kural yine işaret kuralı gibi işler: artan $+$, azalan $-$ demektir.
@@ -48,7 +48,7 @@ Bir zincir farklı yerlerden de kesilebilir. $\sin^2 (3x) = (\sin 3x)^2$ fonksiy
 Genel olarak $f(g(x)) \neq g(f(x))$ olur. $f(x) = x^2$ ve $g(x) = \sin x$ ile iki sıra $\sin^2 x$ ve $\sin (x^2)$ verir. @fig:nfo-order bunları karşılaştırıyor.
 
 ::: figure fig:nfo-order {fig=s24-nfo-order width=0.95}
-Solda: $y = \sin^2 x$ dalganın karesini alır, bu yüzden 0 ile 1 arasında kalır ve periyodu $\pi$'dir. Sağda: $y = \sin (x^2)$ dalganın büyüklüğünü korur ama onu hızlandırır: $x$ büyüdükçe sıfırları $\sqrt{k\pi}$ birbirine yaklaşır.
+Solda: $y = \sin^2 x$ dalganın karesini alır, bu yüzden 0 ile 1 arasında kalır ve periyodu $\pi$'dir. Sağda: $y = \sin (x^2)$ dalganın genliğini korur ama onu hızlandırır: $x$ büyüdükçe sıfırları $\sqrt{k\pi}$ birbirine yaklaşır.
 :::
 
 İlki olan $\sin^2 x$, sinüsün değerlerini alıp karelerini alır. Her değer 0 ile 1 arasındadır ve negatif kemerler yukarı döner, bu yüzden periyot yarıya inerek $\pi$ olur. Gerçekten de S19'daki iki kat açı formüllerine göre $\sin^2 x = \frac{1 - \cos 2x}{2}$'dir. İkincisi olan $\sin (x^2)$, giderek daha hızlı büyüyen bir sayının sinüsünü alır. Sıfırları $x^2 = k\pi$ yani $x = \sqrt{k\pi}$ noktalarındadır ve $\sqrt{(k + 1)\pi} - \sqrt{k\pi}$ aralıkları küçülür. Dalgalar böylece sıklaşır. Hiç periyodik değildir.

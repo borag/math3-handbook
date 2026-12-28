@@ -19,7 +19,7 @@ reviewed_by: ""
 1. Oranların hepsi 3'tür, bu yüzden $y = 5 \cdot 3^x$.
 2. 2'lik adımlar için oranların hepsi $\frac14$'tür, bu yüzden $b = \left(\frac14\right)^{1/2} = \frac12$ ve $y = 80 \cdot \left(\frac12\right)^x$.
 3. $a = 10^{0.3} \approx 2.0$ ve $b = 10^{0.05} \approx 1.122$, bu yüzden $y \approx 2 \cdot 1.122^x$. Her birimde büyüme yaklaşık $\%12$'dir ve ikiye katlanma süresi $\frac{\log 2}{0.05} \approx 6.0$ birimdir.
-4. Kahve 0'a değil, oda sıcaklığı olan 20'ye yakınsar. Yalnızca $T - 20$ fazlalığı sabit bir çarpanla küçülür.
+4. Kahve 0'a değil, oda sıcaklığı olan 20'ye yakınsar. Yalnızca $T - 20$ farkı sabit bir çarpanla küçülür.
 :::
 
 ::: answer chk:fit-power-laws
@@ -84,11 +84,11 @@ $$ h = 3.1 + 2.1\cos\left(\frac{2\pi}{12.4}(t - 3)\right). $$
 :::
 
 ::: solution exr:fit-six-points
-Sol grubun ortalamalar noktası $(2, 5.033)$, sağ grubunki $(5, 10.967)$'dir. Bunlardan geçen doğru $y \approx 1.978x + 1.078$'dir. Artıklar $0.044$, $-0.233$, $0.189$, $-0.089$, $0.133$ ve $-0.044$'tür. Küçüktürler, toplamları 0'dır ve işaretleri sırayla değişir. Artık grafiğinde bir örüntü yoktur, bu yüzden doğru iyi bir modeldir.
+Sol grubun ortalama noktası $(2, 5.033)$, sağ grubunki $(5, 10.967)$'dir. Bunlardan geçen doğru $y \approx 1.978x + 1.078$'dir. Artıklar $0.044$, $-0.233$, $0.189$, $-0.089$, $0.133$ ve $-0.044$'tür. Küçüktürler, toplamları 0'dır ve işaretleri sırayla değişir. Artık grafiğinde bir örüntü yoktur, bu yüzden doğru iyi bir modeldir.
 :::
 
 ::: solution exr:fit-salary
-$n$ yıl sonra A işi $30\,000 + 1500n$, B işi $30\,000 \cdot 1.04^n$ öder. 11 yıl sonra 46 500 ve yaklaşık 46 184, 12 yıl sonra 48 000 ve yaklaşık 48 031 öderler. Yani B işi ilk kez 12. yılda daha çok öder. A işindeki artış her zaman 1500'dür, B işindeki artış ise büyüyen bir maaşın $\%4$'üdür. 37 500'den sonra bu artış 1500'den büyüktür ve büyümeye devam eder, bu yüzden B, A'yı geçmek zorundadır.
+$n$ yıl sonra A işi $600\,000 + 30\,000n$, B işi $600\,000 \cdot 1.04^n$ öder. 11 yıl sonra 930 000 ve yaklaşık 923 672 lira, 12 yıl sonra 960 000 ve yaklaşık 960 619 lira öderler. Yani B işi ilk kez 12 yıl sonra daha çok öder. A işindeki artış her zaman 30 000 liradır, B işindeki artış ise büyüyen bir maaşın $\%4$'üdür. Maaş 750 000 lirayı geçince bu artış 30 000 liradan büyüktür ve büyümeye devam eder, bu yüzden B, A'yı geçmek zorundadır.
 :::
 
 ::: hint exr:fit-room

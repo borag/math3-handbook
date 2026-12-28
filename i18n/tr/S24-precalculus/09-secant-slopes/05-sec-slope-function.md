@@ -49,7 +49,7 @@ Bir eğim fonksiyonunu formül olmadan, yalnızca bir grafikten çizebiliriz. Gr
 
 ## Zirveler, çukurlar ve düz noktalar
 
-$a$ çevresindeki bir açık aralıktaki her $x$ için $f(x) \le f(a)$ ise $f$'nin $a$'da bir zirvesi vardır. Bu tür her $x$ için $f(x) \ge f(a)$ ise $a$'da bir çukuru vardır. Düzgün bir tepenin üstünde yol bir an için yataydır. Sıradaki teorem bunu eğimlerle söyler.
+$a$ çevresindeki bir açık aralıktaki her $x$ için $f(x) \le f(a)$ ise $f$'nin $a$'da bir zirvesi vardır. Bu tür her $x$ için $f(x) \ge f(a)$ ise $a$'da bir çukuru vardır. Zirveye yerel maksimum, çukura yerel minimum noktası da denir. Düzgün bir tepenin üstünde yol bir an için yataydır. Sıradaki teorem bunu eğimlerle söyler.
 
 ::: theorem thm:sec-peak (Zirvede ya da çukurda eğim)
 $f$'nin $a$'da bir zirvesi ya da çukuru varsa ve grafiğinin $(a, f(a))$ noktasında bir eğimi varsa, bu eğim 0'dır.

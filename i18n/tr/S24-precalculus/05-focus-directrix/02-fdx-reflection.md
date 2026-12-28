@@ -10,7 +10,7 @@ Düz bir aynaya çarpan ışık ışını, aynadan geldiği açıyla ayrılır. 
 
 ## Teğet bir orta dikmedir
 
-$f > 0$ olmak üzere $x^2 = 4fy$ parabolünü, odağı $F = (0, f)$ ve doğrultmanı $\ell$ olan $y = -f$ doğrusunu alın. Parabolün bir $P = (x_0, y_0)$ noktası için $D = (x_0, -f)$, $P$'nin $\ell$ üzerindeki ayağı olsun. O zaman $PF = PD$ olur, dolayısıyla $P$, @fig:fdx-tangent içindeki gibi $FD$ doğru parçasının [[perpendicular-bisector|orta dikmesi]] üzerindedir.
+$f > 0$ olmak üzere $x^2 = 4fy$ parabolünü, odağı $F = (0, f)$ ve doğrultmanı $\ell$ olan $y = -f$ doğrusunu alın. Parabolün bir $P = (x_0, y_0)$ noktası için $D = (x_0, -f)$, $P$'den $\ell$'ye indirilen dikmenin ayağı olsun. O zaman $PF = PD$ olur, dolayısıyla $P$, @fig:fdx-tangent içindeki gibi $FD$ doğru parçasının [[perpendicular-bisector|orta dikmesi]] üzerindedir.
 
 ::: lemma lem:fdx-bisector-tangent ($FD$'yi teğet ikiye böler)
 $m$, $FD$'nin orta dikmesi olsun. O zaman $m$ doğrusu $P$'den geçer, düşey değildir ve parabolle yalnızca $P$'de kesişir. Dolayısıyla $m$, @def:sys-tangent anlamında $P$'deki [[tangent-to-parabola|teğettir]]. $m$, $FD$'nin $M = \left(\frac{x_0}{2}, 0\right)$ orta noktasından geçer.
@@ -19,7 +19,7 @@ $m$, $FD$'nin orta dikmesi olsun. O zaman $m$ doğrusu $P$'den geçer, düşey d
 ::: proof
 $FD$'nin orta dikmesi, $F$ ve $D$'ye eşit uzaklıktaki noktaların kümesidir ve $PF = PD$ olduğundan $P$, $m$ üzerindedir. $F$ ve $D$ noktalarının yükseklikleri farklıdır ($f$ ve $-f$), bu yüzden $FD$ yatay değildir ve ona dik olan $m$ düşey değildir.
 
-$Q$, $m$ üzerinde $P$'den farklı bir nokta ve $E$ de onun $\ell$ üzerindeki ayağı olsun. $E = D$ ise $Q$, $D$'den geçen düşey doğru üzerindedir ve bu doğru $m$ ile yalnızca $P$'de kesişir. Bu yüzden $E \neq D$ olur. O zaman $QD$, $QED$ dik üçgeninin hipotenüsüdür ve
+$Q$, $m$ üzerinde $P$'den farklı bir nokta ve $E$ de $Q$'dan $\ell$'ye indirilen dikmenin ayağı olsun. $E = D$ ise $Q$, $D$'den geçen düşey doğru üzerindedir ve bu doğru $m$ ile yalnızca $P$'de kesişir. Bu yüzden $E \neq D$ olur. O zaman $QD$, $QED$ dik üçgeninin hipotenüsüdür ve
 $$ QF = QD > QE = d(Q, \ell). $$
 Böylece $Q$ parabol üzerinde değildir. $F = (0, f)$ ile $D = (x_0, -f)$ noktalarının orta noktası $\left(\frac{x_0}{2}, 0\right)$ noktasıdır.
 :::
@@ -44,7 +44,7 @@ $P$ tepe noktasıysa ışın eksen boyunca ilerler, teğete dik çarpar ve doğr
 $PD$ doğrusu, $P$'den geçen ve eksene paralel olan düşey doğrudur. Bu doğru boyunca $P$'ye inen bir ışın, $DP$'nin $P$'nin üstündeki uzantısı boyunca gelir. Bu uzantı ile teğet arasındaki açı, $P$'nin öbür tarafında, $PD$ ile teğet arasındaki açının ters açısıdır. Bu yüzden gelen ışın ve giden $PF$ ışını teğetle eşit açılar yapar. Bu, aynanın kuralıdır. $F$'den çıkan bir ışın bu yolu geriye doğru izler.
 :::
 
-Bu, parabolün **yansıma özelliği**dir: eksene paralel her ışın, @fig:fdx-opening içindeki gibi odağa gönderilir. Her ışının açısı çarptığı yere bağlıdır ama hepsi $F$'de kesişir. İngilizcedeki *focus* (odak) sözcüğü Latincede “ocak” demektir: parabolik bir aynanın topladığı güneş ışığı odakta, ateş yakacak kadar ısıyla toplanır. Eksen üzerinde bir ikizkenar üçgenle ikinci bir ispat @exr:fdx-isosceles alıştırmasındadır.
+Bu, parabolün **yansıma özelliği**dir: eksene paralel her ışın, @fig:fdx-opening içindeki gibi odağa gönderilir. Her ışının açısı çarptığı yere bağlıdır ama hepsi $F$'de kesişir. Odağın Latince adı *focus*, “ocak” demektir: parabolik bir aynanın topladığı güneş ışığı odakta, ateş yakacak kadar ısıyla toplanır. Eksen üzerinde bir ikizkenar üçgenle ikinci bir ispat @exr:fdx-isosceles alıştırmasındadır.
 
 ## Bir parabolü katlamak
 
@@ -75,18 +75,18 @@ $P$, odakları $F_1$ ve $F_2$ olan bir elipsin noktası olsun. $P$'den geçen ve
 :::
 
 ::: proof
-$P$, $F_1F_2$ doğrusu üzerindeyse bir tepe noktasıdır, $m$ orada düşey doğrudur ve iddia simetriden çıkar. Değilse $F_2'$, $F_2$'nin $m$'ye göre [[reflection-in-a-line|ayna görüntüsü]] olsun (@fig:fdx-ellipse-reflect). Yansıma $P$'yi yerinde tutar ve $PF_2$ ışınını, $m$'nin öbür tarafında $m$ ile aynı açıyı yapan ışına çevirir. Bu ışın, $F_1P$'nin $P$'nin ötesindeki uzantısıdır. Bu yüzden $F_2'$, $F_1P$ doğrusu üzerinde $P$'nin ötesinde yer alır ve $PF_2' = PF_2$ olur, ayrıca
+$P$, $F_1F_2$ doğrusu üzerindeyse bir tepe noktasıdır, $m$ orada düşey doğrudur ve iddia simetriden çıkar. Değilse $F_2'$, $F_2$'nin $m$'ye göre [[reflection-in-a-line|simetriği]] olsun (@fig:fdx-ellipse-reflect). Yansıma $P$'yi yerinde tutar ve $PF_2$ ışınını, $m$'nin öbür tarafında $m$ ile aynı açıyı yapan ışına çevirir. Bu ışın, $F_1P$'nin $P$'nin ötesindeki uzantısıdır. Bu yüzden $F_2'$, $F_1P$ doğrusu üzerinde $P$'nin ötesinde yer alır ve $PF_2' = PF_2$ olur, ayrıca
 $$ F_1F_2' = PF_1 + PF_2 = 2a. $$
-$Q$, $m$ üzerinde $P$'den farklı herhangi bir nokta olsun. $m$ ayna olduğundan $QF_2 = QF_2'$ olur. $F_1$, $Q$ ve $F_2'$ noktaları doğrusal değildir, çünkü $F_1F_2'$ doğrusu $m$ ile yalnızca $P$'de kesişir. Üçgen eşitsizliğine göre şu eşitsizlik vardır:
+$Q$, $m$ üzerinde $P$'den farklı herhangi bir nokta olsun. $m$ ayna olduğundan $QF_2 = QF_2'$ olur. $F_1$, $Q$ ve $F_2'$ noktaları doğrusal değildir, çünkü $F_1F_2'$ doğrusu $m$ ile yalnızca $P$'de kesişir. Üçgen eşitsizliğine göre şu eşitsizlik geçerlidir:
 $$ QF_1 + QF_2 = QF_1 + QF_2' > F_1F_2' = 2a, $$
 yani $Q$ elipsin dışındadır. Böylece $m$, elipsle yalnızca $P$'de kesişir ve teğettir. Eşit açılar, aynanın kuralıdır.
 :::
 
 ::: figure fig:fdx-ellipse-reflect {fig=s24-fdx-ellipse-reflect width=0.65}
-$\frac{x^2}{25} + \frac{y^2}{9} = 1$ elipsi ve $P$'deki teğet. $F_1$'den çıkan bir ışın, iki yanda eşit açılarla $F_2$'ye yansır. $F_2$'nin teğete göre ayna görüntüsü $F_2'$, $F_1P$ doğrusu üzerinde, $F_1$'den $2a = 10$ uzaklıktadır.
+$\frac{x^2}{25} + \frac{y^2}{9} = 1$ elipsi ve $P$'deki teğet. $F_1$'den çıkan bir ışın, iki yanda eşit açılarla $F_2$'ye yansır. $F_2$'nin teğete göre simetriği $F_2'$, $F_1P$ doğrusu üzerinde, $F_1$'den $2a = 10$ uzaklıktadır.
 :::
 
-Bu, bir doğruya çarpıp dönen en kısa yol için S16'daki ispattır. $F_1$'den $F_2$'ye $m$ doğrusu üzerinden giden bütün yollar arasında $P$'den geçen en kısadır ve diğer her yol $2a$'dan uzundur. Hiperbolün benzer bir özelliği vardır; teğet, iki odak doğrusunun dışında değil, arasından geçer. Bu, @exr:fdx-hyperbola-reflect alıştırmasıdır.
+Bu, bir doğruya çarpıp dönen en kısa yol için S16'daki ispattır. $F_1$'den $F_2$'ye $m$ doğrusu üzerinden giden bütün yollar arasında $P$'den geçen en kısadır ve diğer her yol $2a$'dan uzundur. Hiperbolün benzer bir özelliği vardır; teğet, $P$'yi odaklara birleştiren iki doğrunun dışından değil, arasından geçer. Bu, @exr:fdx-hyperbola-reflect alıştırmasıdır.
 
 ::: check chk:fdx-reflection
 1. Bir çanağın genişliği 1.2 m, derinliği 0.2 m'dir. Odak, dibinden ne kadar uzaktadır?

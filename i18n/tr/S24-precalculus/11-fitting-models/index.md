@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1600 yılında gökbilimciler altı gezegen tanıyordu. Her biri için Güneş'e olan ortalama $a$ uzaklığını (birim olarak Dünya'nın uzaklığı alınır) ve bir turun yıl cinsinden $T$ süresini biliyorlardı. Merkür için $a = 0.387$ ve $T = 0.241$, Mars için $a = 1.524$ ve $T = 1.881$, Jüpiter için $a = 5.203$ ve $T = 11.862$, Satürn için $a = 9.537$ ve $T = 29.457$'dir. Satürn, Güneş'e Dünya'dan 9.5 kat daha uzaktır ama yılı 29.5 kat daha uzundur. $T$'yi $a$'ya bağlayan bir kural var mı? Johannes Kepler böyle bir kuralı yıllarca aradı.
+1600 yılında gökbilimciler altı gezegen tanıyordu. Her biri için Güneş'e olan ortalama $a$ uzaklığını (birim olarak Dünya'nın uzaklığı alınır) ve bir turun yıl cinsinden $T$ süresini biliyorlardı. Merkür için $a = 0.387$ ve $T = 0.241$, Mars için $a = 1.524$ ve $T = 1.881$, Jüpiter için $a = 5.203$ ve $T = 11.862$, Satürn için $a = 9.537$ ve $T = 29.457$'dir. Satürn'ün Güneş'e uzaklığı Dünya'nınkinin 9.5 katı, yılı ise 29.5 katıdır. $T$'yi $a$'ya bağlayan bir kural var mı? Johannes Kepler böyle bir kuralı yıllarca aradı.
 
 ::: figure fig:fit-opening {fig=s24-fit-opening width=0.85}
 1600 yılında bilinen altı gezegen. Yatay eksende Güneş'e olan $a$ uzaklığı (Dünya'nın uzaklığı birim), düşey eksende yıl cinsinden $T$ periyodu var. Noktalar yukarı doğru kıvrılan bir eğri üzerindedir. Bu hangi fonksiyondur?

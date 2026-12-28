@@ -48,7 +48,7 @@ Demek ki $a = 2$, $b = \sqrt{3}$ ve $c = \sqrt{4 - 3} = 1$ olur. Merkez $(1, 0)$
 :::
 
 ::: pitfall pit:fdx-ratio (Fark değil, oran)
-Dış merkezlik iki uzaklığı bölme ile karşılaştırır: $PF = e \cdot d(P, \ell)$ olduğundan eğrinin her noktası için $e = \frac{PF}{d(P, \ell)}$ olur. $PF - d(P, \ell)$ farkının sabit olduğu eğri başka bir eğridir ve yalnızca 0 değeri için bir konik olur.
+Dış merkezlik iki uzaklığı bölme ile karşılaştırır: $PF = e \cdot d(P, \ell)$ olduğundan eğrinin her noktası için $e = \frac{PF}{d(P, \ell)}$ olur. $PF - d(P, \ell)$ farkı dış merkezliği vermez. Fark, mutlak değeri odağın doğrultmana uzaklığından küçük bir sabit olduğunda eğri yine bir paraboldür, yalnızca doğrultmanı başkadır.
 :::
 
 ## Şekli dış merkezlik belirler

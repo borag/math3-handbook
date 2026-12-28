@@ -23,14 +23,14 @@ Bir çizimin iskeleti, resmi çözüm sayısının ispatına dönüştürür.
 
 *$x e^x = 1$.* $x \le 0$ için sol taraf en çok 0'dır. $x > 0$ için iki çarpan da artar, bu yüzden sol taraf artar ve 1 değerini en çok bir kez alır.
 
-*$2^x = x + 2$.* Burada $x = 2$ bir çözümdür: $4 = 4$. Solda, $x = -2$ noktasında eğri doğrunun üstündedir ($\frac14 > 0$), $x = -1$ noktasında ise altındadır ($\frac12 < 1$). Yani grafikler $-2$ ile $-1$ arasında kesişir.
+*$2^x = x + 2$.* Burada $x = 2$ bir çözümdür: $4 = 4$. Solda, $x = -2$ noktasında eğri doğrunun üstündedir ($\frac14 > 0$), $x = -1$ noktasında ise altındadır ($\frac12 < 1$). Yani grafikler $-2$ ile $-1$ arasında kesişir. Şekil 12.4 başka kesişim olmadığını gösterir; bunun ispatı N1'dedir.
 :::
 
 Son gerekçe ikinci araçtır: $2^x - x - 2$ farkı $-2$ ile $-1$ arasında işaret değiştirir.
 
 ## İşaret değişimi teoremi
 
-S17, polinomlar için @thm:pgr-ivt teoremini kullandı: işaret değiştiren bir polinomun arada bir sıfırı vardır. Grafiği bu anlamda kopukluk içermeyen her fonksiyon için aynısı geçerlidir. $[a, b]$ içindeki bir $x_n$ dizisi $c$'ye her yakınsadığında $f(x_n)$ değerleri de $f(c)$'ye yakınsıyorsa $f$ fonksiyonu $[a, b]$ üzerinde *sürekli*dir. Bölüm 1'deki temel fonksiyonlardan toplamlarla, çarpımlarla, bölümlerle ve bileşkelerle kurulan her fonksiyon, tanım kümesinin her noktasında bu özelliğe sahiptir. Tam değer fonksiyonu bu özelliğe sahip değildir: $\lfloor x \rfloor$ her tam sayıda sıçrar.
+S17, polinomlar için @thm:pgr-ivt teoremini kullandı: işaret değiştiren bir polinomun arada bir sıfırı vardır. Grafiği bu anlamda kopukluk içermeyen her fonksiyon için aynısı geçerlidir. $[a, b]$ içindeki bir $x_n$ dizisi $c$'ye her yakınsadığında $f(x_n)$ değerleri de $f(c)$'ye yakınsıyorsa $f$ fonksiyonu $[a, b]$ üzerinde *sürekli*dir. Bölüm 1'deki temel fonksiyonlardan, tam değer fonksiyonu dışında, toplamlarla, çarpımlarla, bölümlerle ve bileşkelerle kurulan her fonksiyon, tanım kümesinin her noktasında bu özelliğe sahiptir. Tam değer fonksiyonu bu özelliğe sahip değildir: $\lfloor x \rfloor$ her tam sayıda sıçrar.
 
 ::: theorem thm:rfc-sign-change (Bir işaret değişimi bir sıfırı yakalar)
 $f$, $[a, b]$ üzerinde sürekli olsun ve $f(a)$ ile $f(b)$ zıt işaretli olsun. O zaman $a < c < b$ olan bir $c$ için $f(c) = 0$ olur.
@@ -78,7 +78,7 @@ Altı adımdan sonra sıfır, uzunluğu $\frac{1}{64}$ olan $[0.5625, 0.578125]$
 $[0, 1]$ üzerinde $y = x e^x - 1$ grafiği ve ikiye bölme yönteminin 0'dan başlayarak numaralanmış ilk beş aralığı. Her çubuk bir üstündekinin yarısıdır ve her çubuk, kesikli çizgiyle işaretlenmiş $0.567$ civarındaki sıfırı içerir.
 :::
 
-$\cos x - x$ için $[0, 1]$ üzerinde yirmi adım, @prop:sql-cos önermesindeki kosinüs düğmesinin sayısı olan $0.739\,085$ değerini verir. $[-2, -1]$ üzerinde $2^x = x + 2$ için $-1.690\,093$ verir.
+$\cos x - x$ için $[0, 1]$ üzerinde yirmi adım, @prop:sql-cos önermesindeki kosinüs tuşunun sayısı olan $0.739\,085$ değerini verir. $[-2, -1]$ üzerinde $2^x = x + 2$ için $-1.690\,093$ verir.
 
 ## Yineleme, bir kez daha
 
@@ -94,7 +94,7 @@ Sol çözüm olan $-1.690$'a yaklaşırlar. $x_0 = 2.1$ ile başlarsa kaçıp gi
 $g(x) = \log_2(x + 2)$ ve $x_0 = 1$ ile terimler $1.585$, $1.842$, $1.942$, $1.979$, $1.992$ olur. İlk düzenlemenin ulaşamadığı çözüm olan 2'ye yaklaşırlar.
 :::
 
-2'deki kesişimde $2^x - 2$ grafiği $y = x$ doğrusundan daha diktir ve örümcek ağı dışarı doğru gider. $\log_2(x + 2)$ grafiği orada daha yataydır ve örümcek ağı içeri doğru kapanır. N1, $g$'nin eğiminin büyüklükçe 1'den küçük olduğu bir sabit noktanın yakınında yinelemenin yakınsadığını ispatlar. İkiye bölme yalnızca bir işaret değişimi ister ve hiç başarısız olmaz, ama adım başına yalnızca bir ikili basamak kazandırır.
+2'deki kesişimde $2^x - 2$ grafiği $y = x$ doğrusundan daha diktir ve örümcek ağı dışarı doğru gider. $\log_2(x + 2)$ grafiği orada daha yataydır ve örümcek ağı içeri doğru kapanır. N1, $g$'nin eğiminin mutlak değerce 1'den küçük olduğu bir sabit noktanın yakınında yinelemenin yakınsadığını ispatlar. İkiye bölme yalnızca bir işaret değişimi ister ve hiç başarısız olmaz, ama adım başına yalnızca bir ikili basamak kazandırır.
 
 ::: pitfall pit:rfc-false-change (Bir boşluğu aşan işaret değişimi ya da bir değmede işaret değişiminin olmaması)
 $\frac{1}{x}$ fonksiyonu $-1$'de $-1$, $1$'de $1$ değerini alır, ama sıfırı yoktur: 0'da tanımlı değildir ve ikiye bölme boşluğa doğru daralır. Bir işaret değişimine güvenmeden önce tanım kümesini kontrol edin. Ters yönde, $(x - 1)^2 e^x = 0$ denkleminin çözümü, grafiğin eksene kesmeden değdiği yerdedir. İşaret değişimi yoktur ve ikiye bölme onu bulamaz.

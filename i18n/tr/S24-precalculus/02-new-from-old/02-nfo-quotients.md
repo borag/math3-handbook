@@ -18,13 +18,13 @@ Bölüm, $f$ ve $g$ fonksiyonlarının tanım kümelerinde bulunan ve $g(x) \neq
 
 $a$, $g$ fonksiyonunun bir sıfırı olsun. $a$ yakınında $g(x)$ paydası küçüktür. Bölümün orada ne yaptığı paya bağlıdır.
 
-1. $f(a) \neq 0$ ise pay $f(a)$ yakınında kalırken payda küçülür. Bölümün büyüklüğü sınırsız artar ve grafiğin $x = a$ doğrusu bir [[vertical-asymptote|düşey asimptotu]] olur.
+1. $f(a) \neq 0$ ise pay $f(a)$ yakınında kalırken payda küçülür. Bölümün mutlak değeri sınırsız artar ve grafiğin $x = a$ doğrusu bir [[vertical-asymptote|düşey asimptotu]] olur.
 2. $f(a)$ da 0 ise pay ve payda birlikte küçülür ve bölüm bir sayıya yaklaşabilir. O zaman grafikte $x = a$ noktasında bir [[hole-of-graph|boşluk]] vardır.
 
 Polinomlarda ikinci durum, S17'deki çarpan teoremiyle çözülebilir.
 
 ::: proposition prop:nfo-hole (Ortak çarpanı sadeleştirmek)
-$p$ ve $q$ polinomları için $p(a) = q(a) = 0$ olsun. O zaman $p_1$ ve $q_1$ polinomları için $p(x) = (x - a) p_1(x)$ ve $q(x) = (x - a) q_1(x)$ olur ve şu eşitlik vardır:
+$p$ ve $q$ polinomları için $p(a) = q(a) = 0$ olsun. O zaman $p_1$ ve $q_1$ polinomları için $p(x) = (x - a) p_1(x)$ ve $q(x) = (x - a) q_1(x)$ olur ve şu eşitlik geçerlidir:
 $$ \frac{p(x)}{q(x)} = \frac{p_1(x)}{q_1(x)} \quad \text{her } x \neq a \text{ için, eğer } q_1(x) \neq 0. $$
 $q_1(a) \neq 0$ ise $\frac{p}{q}$ fonksiyonunun grafiği, $\frac{p_1}{q_1}$ grafiğinden $x = a$ noktasındaki tek noktanın çıkarılmasıyla elde edilir.
 :::
@@ -34,7 +34,7 @@ $q_1(a) \neq 0$ ise $\frac{p}{q}$ fonksiyonunun grafiği, $\frac{p_1}{q_1}$ graf
 :::
 
 ::: example ex:nfo-hole (Boşluklu bir doğru)
-$\frac{x^2 - 1}{x - 1}$ bölümü $x = 1$ noktasında tanımsızdır. $x \neq 1$ için şu eşitlik vardır:
+$\frac{x^2 - 1}{x - 1}$ bölümü $x = 1$ noktasında tanımsızdır. $x \neq 1$ için şu eşitlik geçerlidir:
 $$ \frac{x^2 - 1}{x - 1} = \frac{(x - 1)(x + 1)}{x - 1} = x + 1. $$
 Yani grafiği, @fig:nfo-hole içindeki resimde görüldüğü gibi, $(1, 2)$ noktası eksik olan $y = x + 1$ doğrusudur. Bir tablo 1 yakınındaki değerleri gösterir: $x = 0.99$ için bölüm $1.99$, $x = 1.001$ için $2.001$ olur.
 :::
@@ -70,12 +70,12 @@ $$ \begin{array}{c|ccccc} x & 1 & 0.5 & 0.1 & 0.01 & 0.001 \\ \hline \frac{\sin 
 Değerler 1'e yaklaşır. Fonksiyon çifttir, bu yüzden aynısı negatif $x$ için de geçerlidir. Bu, S19'daki $\sin x \approx x$ [[small-angle-approximation|küçük açı yaklaşımıdır]]. Birim çember bunu ispatlar.
 
 ::: theorem thm:nfo-sinc ($\frac{\sin x}{x}$ için bir sıkıştırma)
-$0 < |x| < \frac{\pi}{2}$ için şu eşitsizlik vardır:
+$0 < |x| < \frac{\pi}{2}$ için şu eşitsizlik geçerlidir:
 $$ \cos x < \frac{\sin x}{x} < 1. $$
 :::
 
 ::: proof
-İki taraf da $x$'in çift fonksiyonlarıdır, bu yüzden $0 < x < \frac{\pi}{2}$ alalım. Merkezi $O$ olan birim çemberi, $A = (1, 0)$ noktasını, $x$ açısındaki $P = (\cos x, \sin x)$ noktasını ve $OP$ doğrusunun $A$'dan geçen düşey doğruyu kestiği $T = (1, \tan x)$ noktasını çizin. $OAP$ üçgeni $OAP$ daire diliminin içinde, bu dilim de $OAT$ üçgeninin içinde kalır. Üç alan $\frac{1}{2} \sin x$, $\frac{1}{2} x$ ve $\frac{1}{2} \tan x$ olur, çünkü yarıçapı 1 olan bir çemberde $x$ açılı bir daire diliminin alanı $\frac{x}{2}$'dir. Böylece şu eşitsizlik vardır:
+İki taraf da $x$'in çift fonksiyonlarıdır, bu yüzden $0 < x < \frac{\pi}{2}$ alalım. Merkezi $O$ olan birim çemberi, $A = (1, 0)$ noktasını, $x$ açısındaki $P = (\cos x, \sin x)$ noktasını ve $OP$ doğrusunun $A$'dan geçen düşey doğruyu kestiği $T = (1, \tan x)$ noktasını çizin. $OAP$ üçgeni $OAP$ daire diliminin içinde, bu dilim de $OAT$ üçgeninin içinde kalır. Üç alan $\frac{1}{2} \sin x$, $\frac{1}{2} x$ ve $\frac{1}{2} \tan x$ olur, çünkü yarıçapı 1 olan bir çemberde $x$ açılı bir daire diliminin alanı $\frac{x}{2}$'dir. Böylece şu eşitsizlik geçerlidir:
 $$ \sin x < x < \frac{\sin x}{\cos x}. $$
 İlk eşitsizlik $\frac{\sin x}{x} < 1$ verir. İkinciyi pozitif $\frac{\cos x}{x}$ sayısıyla çarpın, $\cos x < \frac{\sin x}{x}$ elde edersiniz.
 :::

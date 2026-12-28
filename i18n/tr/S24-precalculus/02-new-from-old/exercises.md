@@ -51,7 +51,7 @@ $\frac{x^2 - 3x + 2}{x^2 - 1}$ fonksiyonunun boşluklarını ve düşey asimptot
 :::
 
 ::: exercise exr:nfo-riders {level=2}
-Yeni bir oyunun çıkışından $t$ gün sonra $N(t) = \dfrac{500}{1 + e^{-0.3(t - 20)}}$ bin oyuncusu var. Tavan değeri, oyuncu sayısının tavan değerin yarısı olduğu günü ve çıkış günündeki oyuncu sayısını bulun.
+Yeni bir oyunun çıkışından $t$ gün sonra $N(t) = \dfrac{500}{1 + e^{-0.3(t - 20)}}$ bin oyuncusu var. Üst sınırını, oyuncu sayısının üst sınırın yarısı olduğu günü ve çıkış günündeki oyuncu sayısını bulun.
 :::
 
 ::: exercise exr:nfo-abs-sin {level=2}

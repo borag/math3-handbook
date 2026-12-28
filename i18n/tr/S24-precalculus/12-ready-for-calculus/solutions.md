@@ -39,7 +39,7 @@ reviewed_by: ""
 ::: answer chk:rfc-review
 1. $0 \le t \le 2\pi$ için $x = 2\cos t$, $y = 2\sin t$ ve kutupsal koordinatlarda $r = 2$.
 2. $\pi \cdot 5 \cdot 4 = 20\pi = 62.83$.
-3. Grafikler için Bölüm 1-2, kosinüs düğmesi için Bölüm 8, ikiye bölme için bu bölüm.
+3. Grafikler için Bölüm 1-2, kosinüs tuşu için Bölüm 8, ikiye bölme için bu bölüm.
 :::
 
 ## Alıştırmalar
@@ -79,15 +79,15 @@ $h(x) = e^x - 3x$ olsun. $x \le 0$ için $h(x) > 0$'dır. $s < t$ için @lem:rfc
 :::
 
 ::: solution exr:rfc-iterate
-Terimler $0.6065$, $0.5452$, $0.5797$, $0.5601$, $0.5712$, $0.5649$'dur. Sırayla $0.567$ değerinin üstünde ve altında yer alırlar. $e^{-x}$ grafiği $y = x$ doğrusunu kestiği yerde azalır, bu yüzden örümcek ağı, kosinüs düğmesinde olduğu gibi, kesişme noktasının çevresinde kare bir spiral çizer.
+Terimler $0.6065$, $0.5452$, $0.5797$, $0.5601$, $0.5712$, $0.5649$'dur. Sırayla $0.567$ değerinin üstünde ve altında yer alırlar. $e^{-x}$ grafiği $y = x$ doğrusunu kestiği yerde azalır, bu yüzden örümcek ağı, kosinüs tuşunda olduğu gibi, kesişme noktasının çevresinde kare biçimli bir sarmal çizer.
 :::
 
 ::: solution exr:rfc-secant-3x
-$s(0.1) = 1.1612$, $s(-0.1) = 1.0404$, $s(0.01) = 1.1047$ ve $s(-0.01) = 1.0926$. @prop:rfc-secant önermesinin ispatı 2 yerine 3 ile de çalışır, bu yüzden eğim $1.0926$ ile $1.1047$ arasındadır. Eğim $\ln 3 = 1.0986$'dır.
+$s(0.1) = 1.1612$, $s(-0.1) = 1.0404$, $s(0.01) = 1.1047$ ve $s(-0.01) = 1.0926$. @prop:rfc-secant önermesinin ispatının ilk kısmı 2 yerine 3 ile de geçerlidir, bu yüzden eğim $1.0926$ ile $1.1047$ arasındadır. Eğim $\ln 3 = 1.0986$'dır.
 :::
 
 ::: solution exr:rfc-secant-sym
-$\frac12\left(s(h) + s(-h)\right) = \frac{(2^h - 1) + (1 - 2^{-h})}{2h} = \frac{2^h - 2^{-h}}{2h}$. $h = 0.1$ için bu $0.69370$'tir ve $\ln 2 = 0.69315$ değerinden en çok $0.0006$ uzaktadır. Oysa $s(0.1)$ ve $s(-0.1)$ sırasıyla $0.025$ ve $0.023$ kadar sapar. @prop:rfc-secant gereğince iki hatanın işareti zıttır ve büyüklükleri hemen hemen aynıdır, bu yüzden ortalamada neredeyse birbirini götürürler.
+$\frac12\left(s(h) + s(-h)\right) = \frac{(2^h - 1) + (1 - 2^{-h})}{2h} = \frac{2^h - 2^{-h}}{2h}$. $h = 0.1$ için bu $0.69370$'tir ve $\ln 2 = 0.69315$ değerinden en çok $0.0006$ uzaktadır. Oysa $s(0.1)$ ve $s(-0.1)$ sırasıyla $0.025$ ve $0.023$ kadar sapar. @prop:rfc-secant gereğince iki hatanın işareti zıttır ve mutlak değerleri hemen hemen aynıdır, bu yüzden ortalamada neredeyse birbirini götürürler.
 :::
 
 ::: solution exr:rfc-area-x2

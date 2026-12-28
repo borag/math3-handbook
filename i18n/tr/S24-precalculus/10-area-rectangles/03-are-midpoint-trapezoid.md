@@ -43,26 +43,26 @@ $$ M_4 = \frac14 \cdot \frac{1 + 9 + 25 + 49}{64} = \frac{84}{256} = \frac{21}{6
 Alan $\frac13 = 0.333\,33\ldots$ değerindedir. Hatalar $L_4$ için $0.115$, $R_4$ için $0.135$, $T_4$ için $0.0104$ ve $M_4$ için $0.0052$'dir. Yeni toplamlar, eskiler gibi fonksiyonun dört değerini kullanır ve on kattan fazla daha doğrudur.
 :::
 
-## Parabol için kesin hatalar
+## Parabol için tam hatalar
 
 $[0, 1]$ aralığında $x^2$ için iki yeni toplamı her $n$ için hesaplayabilir ve hataların nasıl küçüldüğünü görebiliriz.
 
 ::: proposition prop:are-parabola-errors (Parabol için hatalar)
-$[0, 1]$ aralığında $f(x) = x^2$ ve her $n$ için şu eşitlikler vardır:
+$[0, 1]$ aralığında $f(x) = x^2$ ve her $n$ için şu eşitlikler geçerlidir:
 $$ T_n = \frac13 + \frac{1}{6n^2} \qquad \text{ve} \qquad M_n = \frac13 - \frac{1}{12n^2}. $$
 :::
 
 ::: proof
 @thm:are-powers ispatında $b = 1$ alırsak $L_n = \frac{(n - 1)(2n - 1)}{6n^2}$ ve $R_n = \frac{(n + 1)(2n + 1)}{6n^2}$ olur. Buradan şu bulunur:
 $$ T_n = \frac{L_n + R_n}{2} = \frac{(2n^2 - 3n + 1) + (2n^2 + 3n + 1)}{12n^2} = \frac{4n^2 + 2}{12n^2} = \frac13 + \frac{1}{6n^2}. $$
-Orta noktalar $m_k = \frac{2k - 1}{2n}$ olduğundan $M_n = \frac{1}{n} \sum_{k=1}^{n} \frac{(2k - 1)^2}{4n^2}$ olur. İlk $n$ tek sayının karelerinin toplamı, $(2n)^2$'ye kadar bütün karelerin toplamından çift karelerin, yani $4 \cdot 1^2, 4 \cdot 2^2, \dots, 4n^2$ terimlerinin çıkarılmasıyla bulunur. @thm:sqc-squares gereğince şu eşitlik vardır:
+Orta noktalar $m_k = \frac{2k - 1}{2n}$ olduğundan $M_n = \frac{1}{n} \sum_{k=1}^{n} \frac{(2k - 1)^2}{4n^2}$ olur. İlk $n$ tek sayının karelerinin toplamı, $(2n)^2$'ye kadar bütün karelerin toplamından çift karelerin, yani $4 \cdot 1^2, 4 \cdot 2^2, \dots, 4n^2$ terimlerinin çıkarılmasıyla bulunur. @thm:sqc-squares gereğince şu eşitlik geçerlidir:
 $$ \sum_{k=1}^{n} (2k - 1)^2 = \frac{2n(2n + 1)(4n + 1)}{6} - 4 \cdot \frac{n(n + 1)(2n + 1)}{6} = \frac{2n(2n + 1)(2n - 1)}{6} = \frac{4n^3 - n}{3}. $$
 Böylece $M_n = \frac{4n^3 - n}{12n^3} = \frac13 - \frac{1}{12n^2}$ bulunur.
 :::
 
-Yeni toplamların hataları $\frac1n$ gibi değil, $\frac{1}{n^2}$ gibi küçülür. Şerit sayısını iki katına çıkarırsanız hata dörtte bire düşer. On katına çıkarırsanız hata yüz kat azalır. $0.001$'den küçük bir hata için yamuk toplamı $\frac{1}{6n^2} < 0.001$ ister, yani $n \ge 13$ gerekir. Orta nokta toplamı için $n \ge 10$ gerekir. Sol toplam için $n = 1000$ gerekiyordu.
+Yeni toplamların hataları $\frac1n$ gibi değil, $\frac{1}{n^2}$ gibi küçülür. Şerit sayısını iki katına çıkarırsanız hata dörtte bire düşer. On katına çıkarırsanız hata yüzde birine iner. $0.001$'den küçük bir hata için yamuk toplamı $\frac{1}{6n^2} < 0.001$ ister, yani $n \ge 13$ gerekir. Orta nokta toplamı için $n \ge 10$ gerekir. Sol toplam için hata sınırı $n = 1000$ istiyordu; gerçekte $n = 500$ yeter.
 
-Formüllerde daha fazlası var. Yamuk hatası, orta nokta hatasının iki katıdır ve işareti terstir. Bu yüzden $\frac{2M_n + T_n}{3}$ karışımının hatası $\frac{2}{3}\left(-\frac{1}{12n^2}\right) + \frac13 \cdot \frac{1}{6n^2} = 0$ olur: her $n$ için tam olarak $\frac13$ verir. Bu karışıma *Simpson kuralı* denir ve @exr:are-simpson onun her üçüncü dereceden polinom için kesin sonuç verdiğini gösterir.
+Formüllerde daha fazlası var. Yamuk hatası, orta nokta hatasının iki katıdır ve işareti terstir. Bu yüzden $\frac{2M_n + T_n}{3}$ karışımının hatası $\frac{2}{3}\left(-\frac{1}{12n^2}\right) + \frac13 \cdot \frac{1}{6n^2} = 0$ olur: her $n$ için tam olarak $\frac13$ verir. Bu karışıma *Simpson kuralı* denir ve @exr:are-simpson onun her üçüncü dereceden polinom için tam sonuç verdiğini gösterir.
 
 ## Düz doğrular ve eğri grafikler
 
@@ -78,16 +78,16 @@ Düz bir doğrunun altında her şerit bir yamuktur, dolayısıyla alanı $T_n$ 
 
 Düzgün bir grafik kısa bir parçada neredeyse düz görünür, bu yüzden yeni toplamlar her şeritte yalnızca küçük bir hata yapar. Sol ve sağ toplamlar ise düz bir doğruda bile hata yapar. Her şeritte hataları, tabanı $\Delta x$ ve yüksekliği $f(x_k) - f(x_{k-1})$ olan bir üçgendir ve bu yüksekliklerin toplamı $f(b) - f(a)$ eder. Toplam hata yaklaşık $\frac12\big(f(b) - f(a)\big)\Delta x$ olur ve $\frac1n$ gibi küçülür. $M_n$ ve $T_n$ hataları yalnızca grafiğin eğriliğinden gelir ve bir $\Delta x$ çarpanı kadar daha küçüktür.
 
-Eğrilik, hatanın işaretini de belirler. $x^2$ ve $\frac1x$ grafikleri bir kase gibi yukarı doğru eğrilir. O zaman kirişler grafiğin üstünde kalır ve $T_n$ fazla çıkar. $M_n$ ise eksik çıkar: orta nokta dikdörtgeninin alanı, grafiğe ortada değen doğrunun altındaki yamuğun alanına eşittir ve bu doğru bir kasenin altında kalır. Bu yüzden böyle grafikler için $M_n \le A \le T_n$ olur. $\sqrt x$ gibi aşağı doğru eğrilen bir grafikte sıra tersine döner.
+Eğrilik, hatanın işaretini de belirler. $x^2$ ve $\frac1x$ grafikleri bir kâse gibi yukarı doğru eğrilir. O zaman kirişler grafiğin üstünde kalır ve $T_n$ fazla çıkar. $M_n$ ise eksik çıkar: orta nokta dikdörtgeninin alanı, grafiğe ortada değen doğrunun altındaki yamuğun alanına eşittir ve bu doğru bir kâsenin altında kalır. Bu yüzden böyle grafikler için $M_n \le A \le T_n$ olur. $\sqrt x$ gibi aşağı doğru eğrilen bir grafikte sıra tersine döner.
 
 ::: example ex:are-ln-errors ($\ln 2$ için daha iyi toplamlar)
-$[1, 2]$ aralığında $\frac1x$ için $n = 4$ alırsak hatalar sol toplam için $0.066$, yamuk toplamı için $0.0039$ ve orta nokta toplamı için $0.0019$'dur. $n = 8$ için bunlar $0.032$, $0.000\,98$ ve $0.000\,49$ olur. Sol hata yarıya iner, öbür ikisi dörtte bire düşer. $M_{10} = 0.692\,835$ toplamı $\ln 2$ değerini üç ondalık basamağa kadar verir. Sol toplam buna $n = 500$ olmadan ulaşamaz.
+$[1, 2]$ aralığında $\frac1x$ için $n = 4$ alırsak hatalar sol toplam için $0.066$, yamuk toplamı için $0.0039$ ve orta nokta toplamı için $0.0019$'dur. $n = 8$ için bunlar $0.032$, $0.000\,98$ ve $0.000\,49$ olur. Sol hata yarıya iner, öbür ikisi dörtte bire düşer. $M_{10} = 0.692\,835$ toplamı $\ln 2$ değerini üç ondalık basamağa kadar verir. Sol toplam ancak $n = 709$'dan itibaren 0.693 verir.
 :::
 
-@fig:are-errors, $n = 1, \dots, 12$ için üç hatayı çizer. Sol toplamlar eksene doğru sürünerek iner, öbür ikisi birkaç adımda eksene ulaşır.
+@fig:are-errors, $n = 1, \dots, 12$ için üç hatayı çizer. Sol toplamlar eksene çok yavaş yaklaşır, öbür ikisi birkaç adımda eksene ulaşır.
 
 ::: figure fig:are-errors {fig=s24-are-errors width=0.8}
-$\frac1x$ eğrisinin 1'den 2'ye altındaki $\ln 2$ alanı için sol, yamuk ve orta nokta toplamlarının hataları, şerit sayısı $n$'ye karşı. Sol hatalar $\frac{1}{4n}$ gibi, öbür ikisi $\frac{1}{16n^2}$ ve $\frac{1}{32n^2}$ gibi küçülür.
+$\frac1x$ eğrisinin altında 1'den 2'ye kadar kalan $\ln 2$ alanı için sol, yamuk ve orta nokta toplamlarının hataları, şerit sayısı $n$'ye karşı. Sol hatalar $\frac{1}{4n}$ gibi, öbür ikisi $\frac{1}{16n^2}$ ve $\frac{1}{32n^2}$ gibi küçülür.
 :::
 
 ::: check chk:are-midpoint-trapezoid
