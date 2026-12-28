@@ -1,0 +1,27 @@
+---
+title: Testin cevapları
+source: content/C7-combinatorial-optimization/99-back/01-c7-answers.md
+source_hash: "9945d465"
+translator: agent:tr-claude-opus-5-6-2026-12
+reviewed_by: ""
+---
+
+## Hazır mısınız?
+
+Bunlar, kitabın başındaki @sec:c7-are-you-ready kısmındaki testin cevaplarıdır. Her cevabın ardından parantez içinde, o beceriyi öğreten, önceki bir kitaptaki kısım verilir. Bir soruyu yanlış yaptıysanız o kısmı okuyun, sonra soruyu yeniden çözün.
+
+1. En iyi değer, $x = 3$ ve $y = 1$'de 9'dur. Dual program $u + v \ge 2$, $u + 3v \ge 3$, $u \ge 0$ ve $v \ge 0$ altında $4u + 6v$'yi minimize eder. Çözümü $u = 3/2$, $v = 1/2$'nin değeri $6 + 3 = 9$'dur. Demek ki izin verilen her ikili için $2x + 3y = \frac{3}{2}(x + y) + \frac{1}{2}(x + 3y) \le 9$'dur. (C4, Kısım 5.6.)
+2. Uç noktalar $(2, 0)$, $(0, 2)$ ve $(2/3, 2/3)$'tür. Küme, $x$'i istenildiği kadar büyük olan noktalar içerir, dolayısıyla bir çokyüzlüdür ve politop değildir. $x + y$ toplamı $(2/3, 2/3)$'te en küçüktür ve değeri $4/3$'tür. Son iki koşulun toplamı $3x + 3y \ge 4$ verir ve bu onu ispatlar. (C4, Kısım 1.7 ve 5.2.)
+3. Üç eşitsizliği 1, 1 ve 3 ile çarpın ve toplayın. Sol yan $0$, sağ yan $2 - 1 - 3 = -2$'dir, dolayısıyla $0 \le -2$ çıkar ve bu yanlıştır. Farkas lemması, çözümü olmayan bir doğrusal eşitsizlik sisteminin her zaman, hepsi en az 0 olan böyle çarpanları olduğunu söyler. (C4, Kısım 1.6.)
+4. Çözüm $(3, 1)$ olarak kalır, çünkü $x \le 5$'i sağlar. Orada yeni koşul $3 < 5$ ile geçerlidir, dolayısıyla dual programdaki değişkeni 0'dır. Kural tamamlayıcı gevşekliktir: en iyi çözümde sıkı olmayan bir koşulun fiyatı 0'dır. (C4, Kısım 3.4 ve 5.6.)
+5. Matris ancak ve ancak $1 - t^2 \ge 0$ ise, yani $-1 \le t \le 1$ ise pozitif yarı tanımlıdır. En küçük değer $t = -1$'dir. Dualde $y_1 = y_2 = -1/2$ alın. O zaman matrisin bütün elemanları $1/2$'dir, dolayısıyla matris pozitif yarı tanımlıdır ve toplam $-1$'dir. (C4, Kısım 9.7.)
+6. Dört ayrıt. $v$ bir üçgene eşlenirse bu üçgenin öbür iki köşesi birbirine eşlenebilir ve öbür iki üçgenin her birinden bir ayrıt daha gelir. Daha çoğunun olmadığını $U = \{v\}$ kümesi ispatlar: $v$ olmadan, köşe sayısı tek olan üç bileşen vardır ve bunların yalnızca biri $v$'yi kullanabilir. Demek ki en az iki köşe serbest kalır ve bir eşlemenin en çok $(10 - 2)/2 = 4$ ayrıtı vardır. (D3, Kısım 2.3.)
+7. $S$, sol tarafta bir köşe kümesi olsun. $S$'deki $3|S|$ ayrıt, komşularının $N(S)$ kümesinde biter ve bu kümenin en çok $3|N(S)|$ ayrıtı vardır. Demek ki $|N(S)| \ge |S|$'dir ve Hall teoremi bir mükemmel eşleme verir. Onun $n$ ayrıtı, bir örtünün $n$ farklı köşesini gerektirir; bir taraf da $n$ köşeli bir örtüdür, dolayısıyla en küçük örtünün $n$ köşesi vardır. (D1, Kısım 12.2 ve 12.3.)
+8. Hayır. Her ayrıtı bir kez kullanan bir yürüyüşte derecesi tek sayı olan en çok iki köşe, yani iki ucu, vardır. Derecesi tek sayı olan dört köşeyi iki çift hâlinde birleştiren iki yeni ayrıt ekleyin. Şimdi bütün dereceler çift sayıdır ve her ayrıtı bir kez kullanan bir kapalı yürüyüş vardır. İki yeni ayrıtı ondan çıkarın; birlikte her eski ayrıtı bir kez kullanan en çok iki yürüyüşe ayrılır. (D1, Kısım 10.5.)
+9. Açgözlü algoritma ağırlığı 3 olan $b$'yi alır ve sonra hiçbir şey sığmaz. En iyi eşleme, ağırlığı 4 olan $\{a, c\}$'dir. Bir matroidde daha küçük bir bağımsız küme her zaman daha büyük birinin bir elemanıyla genişletilebilir. Burada $\{b\}$, $\{a, c\}$'den küçüktür ve ona ne $a$ ne de $c$ eklenebilir. (D12, Kısım 7.5.)
+10. $a$'nın uzaklığı $b$ üzerinden gidişle $2 - 1 = 1$, $t$'nin uzaklığı $1 + 3 = 4$'tür. Toplamı negatif olan bir döngüye ulaşılabiliyorsa her yeni dolanış onun köşelerine gidişi kısaltır, dolayısıyla en kısa yürüyüş yoktur. Bunu Bellman-Ford algoritması fark eder: $n$ numaralı turda hâlâ en az bir uzaklık düşer. (D12, Kısım 6.5.)
+11. $s \to a$ üzerinde 2, $s \to b$ üzerinde 2, $a \to b$ üzerinde 1, $a \to t$ üzerinde 1 ve $b \to t$ üzerinde 3 gönderin. Değer 4'tür. Bir tarafında $s$ ve $a$ olan kesimin yayları, kapasitesi $2 + 1 + 1 = 4$ olan $s \to b$, $a \to b$ ve $a \to t$'dir, dolayısıyla hiçbir akışın değeri daha büyük değildir. (D12, Kısım 9.2-9.4.)
+12. Problem NP'dedir, yani her “evet”in polinom zamanda kontrol edilebilen bir sertifikası vardır; ayrıca NP'deki her problem ona polinom zamanda indirgenebilir. Burada sertifika örtünün kendisidir. Bir “hayır” için genel olarak kısa bir sertifikayı kimse bilmiyor. Her zaman bir tane olsaydı NP, coNP'ye eşit olurdu. (D12, Kısım 11.3, 11.5 ve 11.6.)
+13. Ağırlıkları 2 ve 4 olan eşyaları alın. Değerleri 9'dur; ağırlıkları 2 ve 3 olan çiftinki ise yalnızca 7'dir. $W$ sayısı yaklaşık $\log_2 W$ basamakla yazılır, dolayısıyla $nW$ girdinin uzunluğuna göre üstel olabilir. (D12, Kısım 8.4.)
+14. Bir $x$ vektörü için kuadratik form $(x_1 - x_2)^2 + (x_2 - x_3)^2 + (x_1 - x_3)^2 \ge 0$'dır. $(1, 1, 1)$ vektörünün özdeğeri 0'dır. Koordinatlarının toplamı 0 olan ve sıfır olmayan her vektör, 3 özdeğeri için bir özvektördür, dolayısıyla özdeğerler 0, 3 ve 3'tür. Aralarında $120°$ açılar olan $\sqrt{2}$ uzunluğundaki üç vektörün iç çarpımları, matrisin istediği gibi $2 \cos 120° = -1$'dir. (A1, Kısım 9.3, 12.3 ve 12.4.)
+15. Her ayrıtın uçları $1/2$ olasılıkla iki farklı taraftadır. Böyle ayrıtların beklenen sayısı ayrıtlar üzerinden toplamdır ve $m/2$'dir. Bu toplam, ayrıtların olayları birbirine bağlı olsa da doğrudur. Her bölünüş $m/2$'den az ayrıt ayırsaydı $m/2$ ortalaması olanaksız olurdu, dolayısıyla en az bir bölünüş en az $m/2$ ayrıt ayırır. (P1, Kısım 4.1 ve 4.4.)
