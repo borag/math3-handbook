@@ -17,7 +17,7 @@ Kitabı bitirdiğinizde herhangi bir ikinci dereceden denklemi üç yolla çöze
 On iki bölüm dört grup oluşturur.
 
 1. Sayılar. Bölüm 1 üs kurallarını verir ve $2^0$ ile $2^{-3}$ ifadelerine bir anlam verir. Bölüm 2 karekökleri ve kareköklerle hesap yapmayı anlatır.
-2. Polinomlar. Bölüm 3 polinomları toplar ve çarpar. Bölüm 4, $(a + b)^2 = a^2 + 2ab + b^2$ gibi özel çarpımları verir. Bölüm 5 çarpmayı geri alır: bir polinomu çarpım olarak yazar.
+2. Polinomlar. Bölüm 3 polinomları toplar ve çarpar. Bölüm 4, $(a + b)^2 = a^2 + 2ab + b^2$ gibi özdeşlikleri verir. Bölüm 5'te bunun tersi yapılır: bir polinom çarpım olarak yazılır.
 3. Denklemler. Bölüm 6 ikinci dereceden denklemleri çarpanlarına ayırarak çözer. Bölüm 7 tam kareye tamamlar, Bölüm 8 bu yöntemi kök formülüne dönüştürür.
 4. Grafikler ve uygulamalar. Bölüm 9 parabolleri çizer, Bölüm 10 en büyük ve en küçük değerleri bulur. Bölüm 11 bir denklemin kökleriyle katsayılarını ilişkilendirir. Bölüm 12 bir doğrunun bir parabolle nerede kesiştiğini bulur.
 
@@ -33,7 +33,7 @@ Her bölümün parçaları aynıdır.
 4. “Dikkat” adlı kutular. Bu kutular, birçok öğrencinin yaptığı bir hatayı anlatır. Hatayı bildiğinizde ondan kaçınabilirsiniz.
 5. Notlar. Fikirlerin tarihini ve bu fikirlerin sonraki kitaplarda nereye gittiğini anlatır.
 6. Bir özet ve yeni sembollerin bir tablosu.
-7. Alıştırmalar. Tek yıldız ★ olağan bir alıştırmayı, iki yıldız ★★ biraz düşünmeyi gerektiren bir alıştırmayı, üç yıldız ★★★ bir fikir gerektiren bir problemi gösterir. Dört yıldız ★★★★ çoğu zaman bir yarışmadan ya da klasik bir kitaptan alınmış zor bir soruyu gösterir. ★ ve ★★ alıştırmalarının çözümleri bölümün sonundadır, ★★★ ve ★★★★ alıştırmalarının ise ipuçları vardır.
+7. Alıştırmalar. Tek yıldız ★ temel bir alıştırmayı, iki yıldız ★★ biraz düşünmeyi gerektiren bir alıştırmayı, üç yıldız ★★★ bir fikir gerektiren bir problemi gösterir. Dört yıldız ★★★★ çoğu zaman bir yarışmadan ya da klasik bir kitaptan alınmış zor bir soruyu gösterir. ★ ve ★★ alıştırmalarının çözümleri bölümün sonundadır, ★★★ ve ★★★★ alıştırmalarının ise ipuçları vardır.
 8. Konuşalım. Bir arkadaşınızla ya da sınıfta konuşulacak sorular ve küçük bir proje.
 
 ## İspatlar
@@ -45,7 +45,7 @@ Bir alıştırmayı çözerken gerekçelerinizi de yazın. Gerekçeleriyle yazı
 ## Elinizin altında neler olmalı
 
 - Kâğıt, kurşun kalem ve kareli kâğıt. Kitaptaki resimlere bakmadan önce parabolleri kendiniz, nokta nokta çizin.
-- Karekök tuşu olan bir hesap makinesi. Onu cevaplarınızı bulmak için değil, kontrol etmek için kullanın. Bu kitaptaki cevapların çoğu $3 + \sqrt{5}$ gibi kesin değerlerdir ve bir hesap makinesi yalnızca $5.236$ gibi ondalık bir yaklaşık değer verir.
+- Karekök tuşu olan bir hesap makinesi. Onu cevaplarınızı bulmak için değil, kontrol etmek için kullanın. Bu kitaptaki cevapların çoğu $3 + \sqrt{5}$ gibi tam değerlerdir ve bir hesap makinesi yalnızca $5.236$ gibi ondalık bir yaklaşık değer verir.
 
 ## Başlamadan önce
 

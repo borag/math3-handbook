@@ -8,11 +8,11 @@ reviewed_by: ""
 
 $x^2 - 10x + 21 = 0$ denkleminin kökleri 3 ve 7'dir, çünkü $x^2 - 10x + 21 = (x - 3)(x - 7)$. Köklerin toplamı $10$'dur, yani $x$'in katsayısının ters işaretlisidir. Köklerin çarpımı $21$'dir, yani sabit terimdir. Bu kısımda, gerçek kökleri olan her ikinci dereceden denklemin bu özelliği taşıdığını ispatlayacağız.
 
-## İki kök, doğru sayılmış
+## Kökleri doğru saymak
 
-@thm:qf-discriminant uyarınca, $a \ne 0$ ve $D = b^2 - 4ac$ olmak üzere $ax^2 + bx + c = 0$ denkleminin $D > 0$ iken iki farklı kökü, $D = 0$ iken bir kökü, $D < 0$ iken hiç kökü yoktur. Toplam ve çarpım için kökü olan her durumda iki sayı istiyoruz. Bu yüzden bir anlaşma yaparız. $D = 0$ iken tek kök olan $-\frac{b}{2a}$, bir çift katlı köktür (@def:qf-double-root) ve onu iki kez sayarız: köklerin $r = s = -\frac{b}{2a}$ olduğunu söyleriz.
+@thm:qf-discriminant uyarınca, $a \ne 0$ ve $D = b^2 - 4ac$ olmak üzere $ax^2 + bx + c = 0$ denkleminin $D > 0$ iken iki farklı kökü, $D = 0$ iken bir kökü, $D < 0$ iken hiç kökü yoktur. Toplam ve çarpım için kökü olan her durumda iki sayı istiyoruz. Bu yüzden şunu kabul ederiz. $D = 0$ iken tek kök olan $-\frac{b}{2a}$, bir çift katlı köktür (@def:qf-double-root) ve onu iki kez sayarız: köklerin $r = s = -\frac{b}{2a}$ olduğunu söyleriz.
 
-Bu anlaşmayla, $D \ge 0$ olan bir denklemin her zaman iki kökü $r$ ve $s$ vardır ve kök formülü ikisini de verir:
+Bu kabulle, $D \ge 0$ olan bir denklemin her zaman iki kökü $r$ ve $s$ vardır ve kök formülü ikisini de verir:
 $$ r = \frac{-b + \sqrt{D}}{2a}, \qquad s = \frac{-b - \sqrt{D}}{2a}. $$
 $D = 0$ iken iki formül aynı sayıyı verir.
 
@@ -23,7 +23,7 @@ $a \ne 0$ olsun ve $ax^2 + bx + c = 0$ denkleminin diskriminantı $D = b^2 - 4ac
 $$ r + s = -\frac{b}{a}, \qquad rs = \frac{c}{a}. $$
 :::
 
-Bunlar, on altıncı yüzyılda yaşamış Fransız hukukçu François Viète'in adını taşıyan **Vieta formülleri**dir. Baş katsayısı 1 olan $x^2 + px + q = 0$ denklemi için şunu söylerler: köklerin toplamı $-p$, köklerin çarpımı $q$'dur.
+Bunlar, on altıncı yüzyılda yaşamış Fransız hukukçu François Viète'in adını taşıyan **Vieta formülleri**dir. Baş katsayısı 1 olan $x^2 + px + q = 0$ denklemi için şunu söylerler: köklerin toplamı $-p$, köklerin çarpımı $q$'dur. Okul kitaplarında bu konunun adı “kökler ile katsayılar arasındaki ilişkiler”dir.
 
 ::: proof
 $d = \sqrt{D}$ olsun. Kök formülüne göre $r = \frac{-b + d}{2a}$ ve $s = \frac{-b - d}{2a}$. O zaman
@@ -44,7 +44,7 @@ Böylece $rs = \frac{c}{a}$.
 :::
 
 ::: example ex:vieta-check
-$2x^2 - 7x + 3 = 0$ denkleminde $D = 49 - 24 = 25$ ve kökleri $\frac{7 \pm 5}{4}$, yani $3$ ve $\frac12$'dir. Vieta formülleri toplamı $-\frac{-7}{2} = \frac72$, çarpımı $\frac32$ olarak öngörür. Gerçekten $3 + \frac12 = \frac72$ ve $3 \cdot \frac12 = \frac32$.
+$2x^2 - 7x + 3 = 0$ denkleminde $D = 49 - 24 = 25$ ve kökleri $\frac{7 \pm 5}{4}$, yani $3$ ve $\frac12$'dir. Vieta formülleri toplamı $-\frac{-7}{2} = \frac72$, çarpımı $\frac32$ olarak verir. Gerçekten $3 + \frac12 = \frac72$ ve $3 \cdot \frac12 = \frac32$.
 :::
 
 $x^2 - 10x + 21 = 0$ denkleminin kökleri, formülleri grafikte gösterir (@fig:vieta-parabola). $y = x^2 - 10x + 21$ parabolünün ekseni köklerin tam ortasındadır (@prop:par-factored-axis), yani $x = \frac{r + s}{2} = 5$ noktasında, toplamın yarısındadır. Tepe noktasının yüksekliği $21 - 25 = -4$'tür.
@@ -53,8 +53,8 @@ $x^2 - 10x + 21 = 0$ denkleminin kökleri, formülleri grafikte gösterir (@fig:
 $y = x^2 - 10x + 21$ parabolü $x$ ekseniyle 3 ve 7 köklerinde kesişir. Ekseni olan $x = 5$, köklerin toplamının yarısındadır ve her kök eksenden 2 uzaklıktadır.
 :::
 
-::: pitfall pit:vieta-no-roots (Kökü olmayan formüller)
-Vieta formülleri gerçek kök ister. $x^2 + x + 1 = 0$ denkleminde $D = 1 - 4 = -3 < 0$ olduğu için kök yoktur. $-1$ ve $1$ sayıları “köklerinin toplamı ve çarpımı” değildir. Formülleri kullanmadan önce diskriminantı hesaplayın.
+::: pitfall pit:vieta-no-roots (Kökü olmayan denklemde formüller)
+Vieta formülleri için gerçek kökler gerekir. $x^2 + x + 1 = 0$ denkleminde $D = 1 - 4 = -3 < 0$ olduğu için kök yoktur. $-1$ ve $1$ sayıları “köklerinin toplamı ve çarpımı” değildir. Formülleri kullanmadan önce diskriminantı hesaplayın.
 :::
 
 ## Çarpanlara ayrılmış biçim

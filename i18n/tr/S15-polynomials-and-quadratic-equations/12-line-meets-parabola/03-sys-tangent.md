@@ -19,7 +19,7 @@ $a \ne 0$ olsun. $y = ax^2 + bx + c$ parabolünün **teğet**i, düşey olmayan 
 @thm:sys-line-parabola gereği $y = mx + n$ doğrusu, ancak ve ancak birleşik denklem olan $ax^2 + (b - m)x + (c - n) = 0$ denkleminin diskriminantı 0 ise teğettir. O zaman kök bir çift katlı köktür (@def:qf-double-root) ve değme noktasının $x$ koordinatıdır.
 
 ::: figure fig:sys-vertical {fig=s15-sys-vertical width=1}
-(a) $x = 1$ düşey doğrusu $y = x^2$ parabolüyle yalnızca $(1, 1)$ noktasında kesişir, ama parabolü keser: teğet değildir. (b) $y = 2x - 1$ doğrusu da parabolle yalnızca $(1, 1)$ noktasında kesişir. Parabol onun üstünde kalır. Bu doğru, $(1, 1)$ noktasındaki teğettir.
+(a) $x = 1$ düşey doğrusu $y = x^2$ parabolüyle yalnızca $(1, 1)$ noktasında kesişir, ama parabolü keser: teğet değildir. (b) $y = 2x - 1$ doğrusu da parabolle yalnızca $(1, 1)$ noktasında kesişir. Parabol onun yukarısında kalır. Bu doğru, $(1, 1)$ noktasındaki teğettir.
 :::
 
 ## y = x² parabolünün teğeti
@@ -41,7 +41,7 @@ $2t$ eğimi $t$ ile birlikte büyür. $(0, 0)$ tepe noktasında teğet, yatay $y
 $y = x^2$ parabolü ve $t = -1$, $0$, $1$ ve $2$ olan noktalardaki teğetleri. Eğimleri $-2$, $0$, $2$ ve $4$'tür. Her teğet $y$ ekseniyle $-t^2$ yüksekliğinde kesişir.
 :::
 
-$y = 2tx - t^2$ teğeti $y$ ekseniyle $(0, -t^2)$ noktasında kesişir. Bu nokta orijinin, değme noktasının $x$ ekseninin üstündeki yüksekliği kadar altındadır. Böylece $(t, t^2)$ noktasındaki teğeti bir cetvelle çizebiliriz: değme noktasını $(0, -t^2)$ noktasıyla birleştirin. $t = 2$ için $(2, 4)$ ile $(0, -4)$ noktalarını birleştirin.
+$y = 2tx - t^2$ teğeti $y$ ekseniyle $(0, -t^2)$ noktasında kesişir. Değme noktası $x$ ekseninden ne kadar yukarıdaysa bu nokta da orijinden o kadar aşağıdadır. Böylece $(t, t^2)$ noktasındaki teğeti bir cetvelle çizebiliriz: değme noktasını $(0, -t^2)$ noktasıyla birleştirin. $t = 2$ için $(2, 4)$ ile $(0, -4)$ noktalarını birleştirin.
 
 ::: example ex:sys-tangent-at
 $y = x^2$ parabolünün $(3, 9)$ noktasındaki teğetini bulun ve diskriminantla kontrol edin.
@@ -56,7 +56,7 @@ Aynı ispat her parabol için işe yarar. Parabolün teğetin hangi tarafında k
 ::: proposition prop:sys-tangent-general (Bir parabolün teğeti)
 $a \ne 0$ olsun, $f(x) = ax^2 + bx + c$ olsun ve $t$ bir sayı olsun. $y = f(x)$ parabolünün değme noktası $(t, f(t))$ olan tek bir teğeti vardır. Eğimi $2at + b$'dir ve denklemi şudur:
 $$ y = f(t) + (2at + b)(x - t). $$
-Her $x$ için parabolün bu teğetin üstündeki yüksekliği şudur:
+Her $x$ için parabol ile bu teğet arasındaki yükseklik farkı şudur:
 $$ f(x) - \big(f(t) + (2at + b)(x - t)\big) = a(x - t)^2. $$
 :::
 
@@ -66,14 +66,14 @@ $$ f(x) - f(t) - k(x - t) = a(x^2 - t^2) + b(x - t) - k(x - t) = (x - t)\big(a(x
 Bu fark $x = t$ için ve $a(x + t) + b - k = 0$ olan $x$ için, yani $x = \frac{k - b}{a} - t$ için 0'dır. İki kök, ancak ve ancak $\frac{k - b}{a} = 2t$ olduğunda, yani $k = 2at + b$ olduğunda eşittir. Bu eğim için ikinci çarpan $a(x + t) + b - 2at - b = a(x - t)$ olur. Böylece fark $a(x - t)^2$'dir.
 :::
 
-$a > 0$ ise her $x \ne t$ için $a(x - t)^2 > 0$'dır. Yani yukarı açılan bir parabol her teğetinin üstünde kalır ve teğete yalnızca değme noktasında değer. $a < 0$ ise parabol her teğetinin altında kalır. Bir teğet ile düşey bir doğru arasındaki fark budur: teğet parabolü kesmez.
+$a > 0$ ise her $x \ne t$ için $a(x - t)^2 > 0$'dır. Yani yukarı açılan bir parabol her teğetinin yukarısında kalır ve teğete yalnızca değme noktasında değer. $a < 0$ ise parabol her teğetinin altında kalır. Bir teğet ile düşey bir doğru arasındaki fark budur: teğet parabolü kesmez.
 
 $t = -\frac{b}{2a}$ olan tepe noktasında eğim $2at + b = 0$'dır. Demek ki tepe noktasındaki teğet, $y = x^2$ için gördüğümüz gibi yataydır.
 
 ::: example ex:sys-tangent-general
 $y = x^2 - 4x + 5$ parabolünün $x = 3$ olan noktasındaki teğetini bulun.
 
-Burada $a = 1$, $b = -4$ ve $f(3) = 9 - 12 + 5 = 2$'dir. Eğim $2 \cdot 1 \cdot 3 - 4 = 2$'dir. Teğet $y = 2 + 2(x - 3) = 2x - 4$'tür. Bu, @ex:sys-three-lines içindeki, parabole $(3, 2)$ noktasında değen doğrudur. Parabolün onun üstündeki yüksekliği $(x - 3)^2$'dir.
+Burada $a = 1$, $b = -4$ ve $f(3) = 9 - 12 + 5 = 2$'dir. Eğim $2 \cdot 1 \cdot 3 - 4 = 2$'dir. Teğet $y = 2 + 2(x - 3) = 2x - 4$'tür. Bu, @ex:sys-three-lines içindeki, parabole $(3, 2)$ noktasında değen doğrudur. Parabol ile bu doğru arasındaki yükseklik farkı $(x - 3)^2$'dir.
 :::
 
 ## Verilen bir noktadan geçen teğetler

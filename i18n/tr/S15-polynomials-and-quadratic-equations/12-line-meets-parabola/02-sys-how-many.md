@@ -20,7 +20,7 @@ denkleminin kök sayısı kadardır. Bu denklemin diskriminantı $D = (b - m)^2 
 Bir $(x, y)$ noktası, ancak ve ancak $y = mx + n$, $y = ax^2 + bx + c$ sistemini sağlıyorsa ortak noktadır. Kısım 1'deki yönteme göre çözümler, $x$ değeri $ax^2 + bx + c = mx + n$ denkleminin kökü olan $(x, mx + n)$ ikilileridir. Bu denklem $ax^2 + (b - m)x + (c - n) = 0$ denklemidir. Farklı kökler farklı noktalar verir, çünkü noktaların $x$ koordinatları farklıdır. Bu yüzden ortak nokta sayısı kök sayısına eşittir. $a \ne 0$ olduğundan denklem ikinci derecedendir ve @thm:qf-discriminant ile $D$'nin işaretinden kök sayısı bulunur.
 :::
 
-Birleşik denklemin baş katsayısı $a$'dır, yani parabolün baş katsayısıdır. Doğruda $x^2$ terimi yoktur. Bu yüzden birleşik denklem her zaman ikinci derecedendir ve en fazla iki kökü vardır. Bir doğru ile bir parabol hiçbir zaman üç ortak noktası olmaz.
+Birleşik denklemin baş katsayısı $a$'dır, yani parabolün baş katsayısıdır. Doğruda $x^2$ terimi yoktur. Bu yüzden birleşik denklem her zaman ikinci derecedendir ve en fazla iki kökü vardır. Bir doğru ile bir parabolün hiçbir zaman üç ortak noktası olmaz.
 
 ::: example ex:sys-three-lines
 $y = x^2 - 4x + 5$ parabolünü ve $y = 2x - 3$, $y = 2x - 4$, $y = 2x - 5$ paralel doğrularını alın (@fig:sys-three-lines).
@@ -58,7 +58,7 @@ Teorem, $y = mx + n$ doğrularını ele alır. $x = p$ düşey doğrusunun böyl
 Her $x = p$ düşey doğrusu, $y = ax^2 + bx + c$ parabolüyle tek bir noktada kesişir. Bu nokta $(p, ap^2 + bp + c)$ noktasıdır.
 :::
 
-Bir çizimde, $y = x^2$ parabolünü kesen düşey bir doğru, parabolün altından üstüne geçer. Parabolü keser. $y = 0$ doğrusu da $y = x^2$ parabolüyle tepe noktasında tek bir noktada kesişir ama parabolü kesmez: parabol onun bir yanında kalır. Kısım 3, bu iki türlü tek noktayı birbirinden ayırır.
+Bir çizimde, $y = x^2$ parabolünü kesen düşey bir doğru, parabolün altından yukarısına geçer. Parabolü keser. $y = 0$ doğrusu da $y = x^2$ parabolüyle tepe noktasında tek bir noktada kesişir ama parabolü kesmez: parabol onun bir yanında kalır. Kısım 3, bu iki türlü tek noktayı birbirinden ayırır.
 
 ::: pitfall pit:sys-which-discriminant (Yanlış denklemin diskriminantı)
 Bir öğrenci, $y = 2x - 5$ doğrusunun $y = x^2 - 4x + 5$ parabolüyle kesişip kesişmediğine karar vermek için $x^2 - 4x + 5$ denkleminin diskriminantını hesaplar: $16 - 20 < 0$. Öğrenci ortak nokta olmadığı sonucuna varır. Sonuç tesadüfen doğrudur ama gerekçe yanlıştır. Bu diskriminant yalnızca parabolün $x$ ekseniyle kesişmediğini söyler. Aynı gerekçeyle öğrenci, $y = 2x - 3$ doğrusunun da parabolle kesişmediğini söylerdi. Oysa bu doğru parabolle iki noktada kesişir. Birleşik denklem $ax^2 + (b - m)x + (c - n) = 0$ denkleminin diskriminantını kullanın.
@@ -66,7 +66,7 @@ Bir öğrenci, $y = 2x - 5$ doğrusunun $y = x^2 - 4x + 5$ parabolüyle kesişip
 
 ::: check chk:sys-how-many
 1. $y = x^2 - 3x + 4$ parabolü ile şu doğruların kaç ortak noktası vardır: (a) $y = x$ (b) $y = 2x - 2$ (c) $y = -x + 2$?
-2. $n$ hangi sayılar olduğunda $y = n$ doğrusu $y = x^2 - 6x + 11$ parabolüyle iki noktada kesişir?
+2. Hangi $n$ sayıları için $y = n$ doğrusu $y = x^2 - 6x + 11$ parabolüyle iki noktada kesişir?
 3. $y = -2x$ doğrusu ile $y = x^2 + 1$ parabolünün tek bir ortak noktası olduğunu gösterin ve bu noktayı bulun.
 4. Bir doğru ile bir parabolün tam olarak üç ortak noktası olabilir mi? Açıklayın.
 :::

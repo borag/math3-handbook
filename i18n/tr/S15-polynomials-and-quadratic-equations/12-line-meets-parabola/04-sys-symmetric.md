@@ -29,7 +29,7 @@ $x$ ile $y$ yer değiştirdiğinde her denklem değişmez. Bu yüzden bir denkle
 $S = x + y$ ve $P = xy$ olsun. @prop:vieta-symmetric uyarınca birçok simetrik ifade $S$ ve $P$ cinsinden bir ifadedir. Örneğin $x^2 + y^2 = S^2 - 2P$ ve $x^3 + y^3 = S^3 - 3PS$. Ayrıca $x^2 y + x y^2 = xy(x + y) = PS$.
 
 1. Her denklemi $S$ ve $P$ ile yazın.
-2. Yeni sistemi $S$ ve $P$ için çözün. Çoğu zaman eski sistemden daha basittir.
+2. Yeni sistemden $S$ ve $P$ değerlerini bulun. Yeni sistem çoğu zaman eski sistemden daha basittir.
 3. Her $(S, P)$ ikilisi için $x$ ve $y$ değerlerini $t^2 - St + P = 0$ denkleminin kökleri olarak bulun (@prop:vieta-converse). Gerçek kökler ancak ve ancak $S^2 \ge 4P$ olduğunda vardır.
 4. $u$ ve $v$ kökleri farklıysa $(S, P)$ ikilisi $(u, v)$ ve $(v, u)$ olmak üzere iki çözüm verir. $u = v$ ise tek çözüm verir: $(u, u)$.
 

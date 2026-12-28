@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun dokuzuncu yılındaki, yaklaşık 14 ya da 15 yaşındaki öğrenciler içindir. S11 ve S14 ile başlayan ilk cebir dersini tamamlar. Öğrenciler birinci dereceden denklemleri, doğrusal fonksiyonları ve iki birinci dereceden denklemden oluşan sistemleri bilir. Karekökleri geometriden (S12) tanırlar ve $\sqrt{2}$ sayısının bir kesir olmadığını bilirler. Henüz negatif üsleri, kendi başına birer nesne olarak polinomları ya da ikinci dereceden herhangi bir denklemi görmemişlerdir.
+Bu kitap 9. sınıf öğrencileri, yani yaklaşık 14 ya da 15 yaşındakiler içindir. S11 ve S14 ile başlayan ilk cebir dersini tamamlar. Öğrenciler birinci dereceden denklemleri, doğrusal fonksiyonları ve iki birinci dereceden denklemden oluşan sistemleri bilir. Karekökleri geometriden (S12) tanırlar ve $\sqrt{2}$ sayısının bir kesir olmadığını bilirler. Henüz negatif üsleri, kendi başına birer nesne olarak polinomları ya da ikinci dereceden herhangi bir denklemi görmemişlerdir.
 
 ## Kitap ne öğretiyor
 
@@ -36,9 +36,9 @@ $D = b^2 - 4ac$ diskriminantı gerçek köklerin sayısını belirler. Öğrenci
 
 ## Kitabı kullanmak
 
-Her bölüm yaklaşık 28 sayfadır ve yaklaşık iki ya da üç haftalık ders süresi ister. Her kısım “Kendinizi sınayın” sorularıyla biter. Cevapları bölümün sonundadır. Alıştırmaların bir ile dört yıldızı vardır. ★ ve ★★ alıştırmalarının tam çözümleri, ★★★ ve ★★★★ alıştırmalarının ipuçları vardır. Her bölüm “Konuşalım” ile biter: sınıf tartışması için sorular ve küçük bir proje.
+Her bölüm yaklaşık 23 sayfadır ve yaklaşık iki ya da üç haftalık ders süresi ister. Her kısım “Kendinizi sınayın” sorularıyla biter. Cevapları bölümün sonundadır. Alıştırmaların bir ile dört yıldızı vardır. ★ ve ★★ alıştırmalarının tam çözümleri, ★★★ ve ★★★★ alıştırmalarının ipuçları vardır. Her bölüm “Konuşalım” ile biter: sınıf tartışması için sorular ve küçük bir proje.
 
-Kitap grafik çizen bir hesap makinesi gerektirmez. Öğrenciler parabolleri kareli kâğıt üzerinde önce bir değer tablosundan, sonra tepe noktası ve köklerden çizer. Karekök tuşu olan bir hesap makinesi cevapları kontrol etmeye yardım eder. Öğrencilerden $2 + \sqrt{3}$ gibi kesin cevaplar vermelerini, ondalık sayıları ise yalnızca cevapları kontrol etmek ya da bir ölçümle ilgili bir soruyu cevaplamak için kullanmalarını isteyin.
+Kitap grafik çizen bir hesap makinesi gerektirmez. Öğrenciler parabolleri kareli kâğıt üzerinde önce bir değer tablosundan, sonra tepe noktası ve köklerden çizer. Karekök tuşu olan bir hesap makinesi cevapları kontrol etmeye yardım eder. Öğrencilerden $2 + \sqrt{3}$ gibi tam cevaplar vermelerini, ondalık sayıları ise yalnızca cevapları kontrol etmek ya da bir ölçümle ilgili bir soruyu cevaplamak için kullanmalarını isteyin.
 
 ## Kaynaklar
 

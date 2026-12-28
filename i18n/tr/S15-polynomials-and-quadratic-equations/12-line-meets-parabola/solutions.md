@@ -98,7 +98,7 @@ Kenarlara $x$ m ve $y$ m deyin. O zaman $xy = 60$ ve $x^2 + y^2 = 169$ olur. Bur
 :::
 
 ::: solution exr:sys-ball
-(a) $2 + x - 0.1x^2 = 0.5x + 1$ denkleminden $x^2 - 5x - 10 = 0$ bulunur, yani $x = \frac{5 \pm \sqrt{65}}{2}$. Rampa üzerinde yalnızca pozitif kök vardır: $x = \frac{5 + \sqrt{65}}{2} \approx 6.53$. Yükseklik $0.5x + 1 = \frac{9 + \sqrt{65}}{4} \approx 4.27$ m'dir. (b) Rampanın üstündeki yükseklik $1 + 0.5x - 0.1x^2 = -0.1(x - 2.5)^2 + 1.625$'tir. En büyük yükseklik $x = 2.5$ için 1.625 m'dir.
+(a) $2 + x - 0.1x^2 = 0.5x + 1$ denkleminden $x^2 - 5x - 10 = 0$ bulunur, yani $x = \frac{5 \pm \sqrt{65}}{2}$. Rampa üzerinde yalnızca pozitif kök vardır: $x = \frac{5 + \sqrt{65}}{2} \approx 6.53$. Yükseklik $0.5x + 1 = \frac{9 + \sqrt{65}}{4} \approx 4.27$ m'dir. (b) Top ile rampa arasındaki yükseklik farkı $1 + 0.5x - 0.1x^2 = -0.1(x - 2.5)^2 + 1.625$'tir. En büyük fark $x = 2.5$ için 1.625 m'dir.
 :::
 
 ::: hint exr:sys-symmetric-hard
@@ -114,7 +114,7 @@ Burada $P = \frac{S^2 - 25}{2}$'dir. Tek ortak nokta $S^2 = 4P$ olduğunda vard�
 :::
 
 ::: hint exr:sys-two-points-line
-$r$ ve $s$ ikisi de $x^2 = mx + n$ denkleminin, yani $x^2 - mx - n = 0$ denkleminin köküdür. Bu denklemin en çok iki kökü vardır, bu yüzden kökleri tam olarak $r$ ve $s$'dir. Vieta formülleri $r + s = m$ ve $rs = -n$ verir. $r = -1$ ve $s = 2$ için: $m = 1$ ve $n = 2$, yani doğru $y = x + 2$'dir.
+$r$ de $s$ de $x^2 = mx + n$ denkleminin, yani $x^2 - mx - n = 0$ denkleminin köküdür. Bu denklemin en çok iki kökü vardır, bu yüzden kökleri tam olarak $r$ ve $s$'dir. Vieta formülleri $r + s = m$ ve $rs = -n$ verir. $r = -1$ ve $s = 2$ için: $m = 1$ ve $n = 2$, yani doğru $y = x + 2$'dir.
 :::
 
 ::: hint exr:sys-parabola-through

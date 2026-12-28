@@ -5468,10 +5468,10 @@
   term:
     en: linear-quadratic system
     vi: hệ gồm một phương trình bậc nhất và một phương trình bậc hai
-    tr: doğrusal-ikinci dereceden sistem
+    tr: biri birinci, öteki ikinci dereceden iki denklemden oluşan sistem
   forms:
     en: [linear-quadratic systems]
-    tr: [doğrusal-ikinci dereceden sistemler]
+    tr: ["biri birinci, öteki ikinci dereceden iki denklemden oluşan sistemler"]
   home: S15/12-line-meets-parabola/01-sys-substitution
   prerequisites: [quadratic-equation]
 - id: tangent-to-parabola

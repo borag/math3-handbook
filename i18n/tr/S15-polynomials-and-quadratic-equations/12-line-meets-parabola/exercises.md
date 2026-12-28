@@ -77,11 +77,11 @@ Dikdörtgen biçimindeki bir bahçenin alanı 60 m²'dir. Bir köşeden karşı 
 :::
 
 ::: exercise exr:sys-ball {level=2}
-Bölümün açılışındaki gibi, bir top $y = 2 + x - 0.1x^2$ eğrisi boyunca uçuyor ve bir rampa $x \ge 0$ için $y = 0.5x + 1$ doğrusu boyunca yükseliyor.
+Bölümün başındaki gibi, bir top $y = 2 + x - 0.1x^2$ eğrisi boyunca uçuyor ve bir rampa $x \ge 0$ için $y = 0.5x + 1$ doğrusu boyunca yükseliyor.
 
 (a) Top rampaya nerede çarpar? $x$ değerini hem tam olarak hem de iki ondalık basamakla verin.
 
-(b) Çarpmadan önce top rampanın üstündedir. Topun rampanın üstündeki en büyük yüksekliğini ve bunun gerçekleştiği $x$ değerini bulun.
+(b) Çarpmadan önce top rampanın yukarısındadır. Top ile rampa arasındaki en büyük yükseklik farkını ve bunun gerçekleştiği $x$ değerini bulun.
 :::
 
 ::: exercise exr:sys-symmetric-hard {level=3}

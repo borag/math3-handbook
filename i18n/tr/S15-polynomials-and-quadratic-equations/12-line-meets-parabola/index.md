@@ -1,5 +1,5 @@
 ---
-title: "Bir doğru bir parabolle kesişir: ikinci dereceden denklem içeren sistemler"
+title: "Doğru ile parabolün kesişmesi: ikinci dereceden denklem içeren sistemler"
 source: content/S15-polynomials-and-quadratic-equations/12-line-meets-parabola/index.md
 source_hash: "896a3f84"
 translator: agent:tr-claude-sonnet-5-5-2026-12

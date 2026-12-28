@@ -10,8 +10,8 @@ S14'te $y = 2x + 1$ ve $x + y = 7$ gibi sistemleri çözdünüz. Her denklem bir
 
 ## Bir tanesi ikinci dereceden olan sistemler
 
-::: definition def:sys-linear-quadratic (Doğrusal-ikinci dereceden sistem)
-$x$ ve $y$ bilinmeyenli iki denklemden oluşan ve denklemlerden biri birinci dereceden, öteki ikinci dereceden olan bir sisteme **doğrusal-ikinci dereceden sistem** denir. Sistemin çözümü, her iki denklemi de sağlayan bir $(x, y)$ ikilisidir.
+::: definition def:sys-linear-quadratic (Biri birinci, öteki ikinci dereceden iki denklem)
+Bu bölümde, bilinmeyenleri $x$ ve $y$ olan, **biri birinci, öteki ikinci dereceden iki denklemden oluşan sistem**leri inceliyoruz. Böyle bir sistemin çözümü, her iki denklemi de sağlayan bir $(x, y)$ ikilisidir.
 :::
 
 Burada birinci dereceden bir denklem $px + qy = r$ biçimindedir ve $p$ ile $q$ aynı anda 0 değildir. $x$ ve $y$ cinsinden ikinci dereceden bir denklem $x^2$, $xy$ ya da $y^2$ gibi terimler içerir ve daha yüksek dereceden terim içermez. $y = x^2 - 3$, $xy = 8$ ve $x^2 + y^2 = 13$ örnektir.
@@ -42,7 +42,7 @@ Kontrol: $4 = 2^2$ ve $4 = 2 + 2$; $1 = (-1)^2$ ve $1 = -1 + 2$. @fig:sys-substi
 $y = x^2$ parabolü ile $y = x + 2$ doğrusu $(-1, 1)$ ve $(2, 4)$ noktalarında kesişir. $x^2 - x - 2 = 0$ denkleminin $-1$ ve $2$ kökleri, ortak noktaların $x$ koordinatlarıdır.
 :::
 
-3\. adımdaki denklemin kökleri, ortak noktaların $x$ koordinatlarıdır. $x^2 - x - 2$ ifadesi $x^2 - (x + 2)$ farkıdır, yani parabolün doğrunun üstündeki yüksekliğidir. Parabol doğrunun üstünde olduğu yerde pozitif, altında olduğu yerde negatif, ortak noktalarda ise 0'dır.
+3\. adımdaki denklemin kökleri, ortak noktaların $x$ koordinatlarıdır. $x^2 - x - 2$ ifadesi $x^2 - (x + 2)$ farkıdır, yani parabol ile doğru arasındaki yükseklik farkıdır. Bu fark, parabolün doğrunun yukarısında olduğu yerde pozitif, altında olduğu yerde negatif, ortak noktalarda ise 0'dır.
 
 ::: example ex:sys-circle
 $x - y = 1$, $x^2 + y^2 = 13$ sistemini çözün.

@@ -57,11 +57,11 @@ Bölüm 9'da, $x$ koordinatları farklı üç nokta tek bir $ax^2 + bx + c$ fonk
 İki parabol, bir parabol ile teğeti gibi, birbirine değebilir. O zaman ortak noktalarının denkleminin çift katlı bir kökü vardır.
 
 ::: example ex:sys-parabolas-touch
-$n$ hangi sayılar olduğunda $y = x^2$ ve $y = -x^2 + 4x + n$ parabollerinin tek bir ortak noktası vardır?
+Hangi $n$ sayıları için $y = x^2$ ve $y = -x^2 + 4x + n$ parabollerinin tek bir ortak noktası vardır?
 
 Denklem $x^2 = -x^2 + 4x + n$, yani $2x^2 - 4x - n = 0$ olur. İndirgenmiş diskriminantı $D' = 4 + 2n$'dir. Tam olarak bir ortak nokta $D' = 0$ olduğunda, yani $n = -2$ için vardır. O zaman çift katlı kök $x = 1$ ve ortak nokta $(1, 1)$ olur.
 
-Bu noktada iki parabolün teğeti aynıdır. $y = x^2$ parabolünün $(1, 1)$ noktasındaki teğeti $y = 2x - 1$'dir. $y = -x^2 + 4x - 2$ parabolünün teğetinin eğimi $-2 + 4 = 2$'dir ve teğet $(1, 1)$ noktasından geçer, bu yüzden o da $y = 2x - 1$'dir. Birinci parabol bu doğrunun üstünde, ikincisi altında kalır.
+Bu noktada iki parabolün teğeti aynıdır. $y = x^2$ parabolünün $(1, 1)$ noktasındaki teğeti $y = 2x - 1$'dir. $y = -x^2 + 4x - 2$ parabolünün teğetinin eğimi $-2 + 4 = 2$'dir ve teğet $(1, 1)$ noktasından geçer, bu yüzden o da $y = 2x - 1$'dir. Birinci parabol bu doğrunun yukarısında, ikincisi altında kalır.
 :::
 
 ## İki eğrili bir problem
@@ -76,5 +76,5 @@ $0.02x^2 + 2 = -0.03x^2 + 12$ denklemi $0.05x^2 = 10$ verir, yani $x^2 = 200$ ve
 1. $y = x^2 - 3$ ve $y = 2x^2 - 7$ parabollerinin ortak noktalarını bulun.
 2. $y = x^2 + 4x$ ve $y = x^2 + 2x + 6$ parabollerinin ortak noktalarını bulun.
 3. $y = x^2 + 1$ ve $y = x^2 - 1$ parabollerinin ortak noktası olmadığını gösterin.
-4. $n$ hangi sayılar olduğunda $y = x^2$ ve $y = -x^2 + n$ parabollerinin iki ortak noktası vardır?
+4. Hangi $n$ sayıları için $y = x^2$ ve $y = -x^2 + n$ parabollerinin iki ortak noktası vardır?
 :::

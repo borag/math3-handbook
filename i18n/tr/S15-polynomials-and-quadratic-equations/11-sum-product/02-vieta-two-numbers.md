@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Vieta formülleri bir denklemden köklerinin toplamına ve çarpımına gider. Bu kısımda geri dönüyoruz: bir toplamdan ve bir çarpımdan sayılara. Bu, bölüm girişindeki soruları cevaplar.
+Vieta formülleri bir denklemden köklerinin toplamına ve çarpımına gider. Bu kısımda geri dönüyoruz: bir toplamdan ve bir çarpımdan sayılara. Bu, bölümün başındaki soruları cevaplar.
 
 ## Karşıt
 
@@ -28,7 +28,7 @@ Böylece ancak ve ancak $(t - u)(t - v) = 0$ ise, yani $t = u$ ya da $t = v$ ise
 2. $t^2 - St + P = 0$ denkleminin diskriminantı $S^2 - 4P$'dir. $S^2 < 4P$ olduğunu varsayalım. O zaman denklemin kökü yoktur, bu yüzden 1. maddeye göre böyle $u$ ve $v$ sayıları yoktur. $S^2 \ge 4P$ olduğunu varsayalım. $u$ ve $v$, kök formülünün verdiği iki kök olsun; bunlar yukarıdaki iki sayıdır. @thm:vieta-formulas uyarınca $u + v = -\frac{-S}{1} = S$ ve $uv = \frac{P}{1} = P$ olur. 1. maddeye göre toplamı ve çarpımı bunlar olan başka her ikili de bir kök ikilisidir, yani herhangi bir sırayla aynı ikilidir.
 :::
 
-Önermedeki formül, bölüm girişindeki Babil yöntemidir. Onu şöyle yazın:
+Önermedeki formül, bölümün başındaki Babil yöntemidir. Onu şöyle yazın:
 $$ \frac{S}{2} + \sqrt{\left(\frac{S}{2}\right)^2 - P} \quad \text{ve} \quad \frac{S}{2} - \sqrt{\left(\frac{S}{2}\right)^2 - P}. $$
 Toplamın yarısını alın, karesini alın, çarpımı çıkarın ve kökünü alın. İki sayı, toplamın yarısına bu kökün eklenmesi ve çıkarılmasıyla bulunur.
 
@@ -51,7 +51,7 @@ Yarı çevresi 10 olan dikdörtgenler (kenarların toplamı). Alanlar 9, 16, 21,
 Her $(S, P)$ ikilisi bir düzlemin noktasıdır. @prop:vieta-converse uyarınca ikili, ancak ve ancak $P \le \frac{S^2}{4}$ olduğunda, yani nokta $P = \frac{S^2}{4}$ parabolünün üzerinde ya da altında olduğunda iki gerçek sayıdan gelir (@fig:vieta-sp-plane). Parabolün üzerinde iki sayı eşittir: $u = v = \frac{S}{2}$.
 
 ::: figure fig:vieta-sp-plane {fig=s15-vieta-sp-plane width=0.8}
-$S$ toplamlarının ve $P$ çarpımlarının düzlemi. $P = \frac{S^2}{4}$ parabolünün üzerindeki ve altındaki ikililer iki gerçek sayıdan gelir. $(10, 21)$ noktası 3 ve 7'den, $(10, 25)$ noktası 5 ve 5'ten gelir. $(4, 8)$ noktası parabolün üstündedir: toplamı 4 ve çarpımı 8 olan gerçek sayı yoktur.
+$S$ toplamlarının ve $P$ çarpımlarının düzlemi. $P = \frac{S^2}{4}$ parabolünün üzerindeki ve altındaki ikililer iki gerçek sayıdan gelir. $(10, 21)$ noktası 3 ve 7'den, $(10, 25)$ noktası 5 ve 5'ten gelir. $(4, 8)$ noktası parabolün yukarısındadır: toplamı 4 ve çarpımı 8 olan gerçek sayı yoktur.
 :::
 
 ## Zihinden çözme
@@ -93,7 +93,7 @@ $l$ ve $-w$ sayılarının toplamı $l - w = 7$, çarpımı $-lw = -60$'tır. @p
 :::
 
 ::: figure fig:vieta-babylon {fig=s15-vieta-babylon width=1}
-(a) Genişliği $w$ ve uzunluğu $w + 7$ olan bir dikdörtgen. Genişliği 7 olan fazla şeridi, genişliği 3.5 olan iki yarıya kesin. (b) Bir yarıyı üste taşıyın. Şekil, kenarı $w + 3.5$ olan ve kenarı 3.5 olan bir köşesi eksik bir karedir. Böylece $(w + 3.5)^2 = 60 + 12.25 = 72.25$ ve $w + 3.5 = 8.5$ olur.
+(a) Genişliği $w$ ve uzunluğu $w + 7$ olan bir dikdörtgen. Genişliği 7 olan fazla şeridi, genişliği 3.5 olan iki eş şeride ayırın. (b) Bu şeritlerden birini üste taşıyın. Şekil, köşesinde kenarı 3.5 olan bir kare eksik olan, kenarı $w + 3.5$ olan bir karedir. Böylece $(w + 3.5)^2 = 60 + 12.25 = 72.25$ ve $w + 3.5 = 8.5$ olur.
 :::
 
 ::: check chk:vieta-two-numbers

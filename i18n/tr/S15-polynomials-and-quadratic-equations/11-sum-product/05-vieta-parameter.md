@@ -13,7 +13,7 @@ Birçok problem, katsayılarında bir $m$ harfi bulunan bir denklem verir. Örne
 Parametreli bir problemin üç adımı vardır.
 
 1. Denklemin ikinci dereceden olduğu ve kökleri bulunduğu $m$ değerlerini bulun: $a \ne 0$ ve $D \ge 0$ (problem iki farklı kök isterse $D > 0$).
-2. Köklerle ilgili koşulu $S$ ve $P$ ile, böylece $m$ ile yazın. $m$ için çözün.
+2. Köklerle ilgili koşulu $S$ ve $P$ ile, böylece $m$ ile yazın ve $m$'yi bulun.
 3. 2\. adımdan gelen $m$ değerlerinden yalnızca 1. adımı sağlayanları tutun.
 
 @fig:vieta-family, 1. adımın neden önemli olduğunu gösteriyor. Parametrenin bazı değerlerinde parabol $x$ ekseniyle kesişmez ve denklemin kökü yoktur.
@@ -37,7 +37,7 @@ Adım 3. Yalnızca $m = 2$ değeri $m \ge 1$ koşulunu sağlar. Kontrol edin: $m
 :::
 
 ::: pitfall pit:vieta-forget-discriminant (Kaybolan koşul)
-@ex:vieta-parameter içinde $m = -6$ değeri 2. adımın denklemini sağlar. Ama $m = -6$ için $x^2 + 10x + 39 = 0$ denkleminde $D' = 25 - 39 < 0$ olur ve kök yoktur. O zaman 2. adımın formülleri var olmayan kökleri anlatır. 3. adımı her zaman yapın.
+@ex:vieta-parameter içinde $m = -6$ değeri 2. adımın denklemini sağlar. Ama $m = -6$ için $x^2 + 10x + 39 = 0$ denkleminde $D' = 25 - 39 < 0$ olur ve kök yoktur. O zaman 2. adımdaki formüller, var olmayan köklerin toplamını ve çarpımını verir. 3. adımı her zaman yapın.
 :::
 
 ## Köklerden biri verilmiş
