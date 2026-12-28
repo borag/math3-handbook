@@ -107,7 +107,7 @@ Demek ki $\operatorname{tr}(\sigma_{X, X}) = \operatorname{tr}(1_X) = \dim X$ ol
 ::: solution exr:rgpv-cyclic-trace
 *Madde 1.* $P$, öbür ipler solunda olmak üzere, son ipi @exr:rgpv-swap-trace içindeki gibi kapatsın. $c_{n-1} \otimes 1_X$ çarpanı son ipe dokunmaz. Demek ki $P(c_n) = c_{n-1} \circ (1 \otimes P(\sigma_{X, X})) = c_{n-1}$ ve $\operatorname{tr}(c_n) = \operatorname{tr}(c_{n-1}) = \dots = \operatorname{tr}(c_1) = \dim X$ olur.
 
-*Madde 2.* Permütasyon $e_{i_1} \otimes \dots \otimes e_{i_n}$ taban tensörlerinin yerlerini değiştirir ve iz, $K$'nin bir elemanı olarak, sabit kalanların sayısıdır. Bir tensör ancak ve ancak $i$ her döngü üzerinde sabitse sabit kalır. Demek ki iz $(\dim X)^k$'dir.
+*Madde 2.* Permütasyon $e_{i_1} \otimes \dots \otimes e_{i_n}$ taban tensörlerinin yerlerini değiştirir ve iz, $K$'nin bir elemanı olarak, sabit kalanların sayısıdır. Bir tensör ancak ve ancak $i$ her devir üzerinde sabitse sabit kalır. Demek ki iz $(\dim X)^k$'dir.
 :::
 
 ::: solution exr:rgpv-ev-epi

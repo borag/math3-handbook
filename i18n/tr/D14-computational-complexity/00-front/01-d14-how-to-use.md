@@ -116,7 +116,7 @@ Bölüm 10-12'den oluşan Kesim IV ispatlar ve yaklaşım üzerinedir. Bölüm 1
 
 ## Okuma yolları
 
-Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır. Her yol, kısımlarının tanımlarının ve ispatlarının kullandığı bütün kısımları içerir ve @fig:d14-chapter-graph şeklinin programı bunu kısım kısım kontrol eder. Bazı kısımlar yolun dışından bir sonucu da ifade eder ya da karşılaştırmak için birini anar. Orada ifade yeterlidir.
+Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır. Her yol, kısımlarının tanımlarının ve ispatlarının kullandığı bütün kısımları içerir ve @fig:d14-chapter-graph resminin programı bunu kısım kısım kontrol eder. Bazı kısımlar yolun dışından bir sonucu da ifade eder ya da karşılaştırmak için birini anar. Orada ifade yeterlidir.
 
 - Dönüm noktası: Kısım 1.2, 5.7, 5.8, 6.2, 11.2-11.9, 12.2 ve 12.3.
 - Bellek: Kısım 1.2-1.5, 3.2-3.5, 3.8 ve 3.9.
