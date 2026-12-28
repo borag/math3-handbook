@@ -1,7 +1,7 @@
 ---
 title: "Simpleksel yaklaşım"
 source: content/G5-algebraic-topology/12-lefschetz/03-lef-simplicial-approximation.md
-source_hash: "de0a3551"
+source_hash: "97273462"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathcal{K}$, $V = \{ 0, \ldots, m \}$ köşe kümesi üzerinde, uzayı $|\math
 
 ::: definition def:lef-simplicial-map (Simpleksel dönüşüm)
 $\mathcal{K}$ ve $\mathcal{L}$ sonlu simpleksel kompleksler olsun. Bir $g \colon \mathcal{K} \to \mathcal{L}$ **simpleksel dönüşüm**ü (simplicial map), $\mathcal{K}$'nin her $s$ simpleksi için $g(s) = \{ g(v) : v \in s \}$, $\mathcal{L}$'nin bir simpleksi olacak biçimde, köşelerin bir dönüşümüdür. $|g| \colon |\mathcal{K}| \to |\mathcal{L}|$, $x \mapsto \sum_v x_v \, e_{g(v)}$ dönüşümünü indükler.
+:::
+
+::: lean def:lef-simplicial-map
 :::
 
 $|g|$ dönüşümü, $e_v$'yi $e_{g(v)}$'ye gönderen doğrusal dönüşümün kısıtlamasıdır, dolayısıyla süreklidir. Her kapalı simpleks üzerinde afindir ve $|s|$'yi $|g(s)|$ üzerine gönderir; $|g(s)|$, boyutu daha küçük olabilen bir simplekstir. $|g|$ yerine $g$ yazıyoruz. Bir simpleksel dönüşüm, hücreleri açık simpleksler olan yapılar için hücreseldir, çünkü $k$-simpleksleri, boyutu en çok $k$ olan simplekslerin birleşiminin içine gönderir.

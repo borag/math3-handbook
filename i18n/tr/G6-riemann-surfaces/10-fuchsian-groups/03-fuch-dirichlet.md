@@ -1,7 +1,7 @@
 ---
 title: "Dirichlet bölgeleri"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/03-fuch-dirichlet.md
-source_hash: "e4f4b867"
+source_hash: "6d08a9bd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,7 @@ Bir otomorfizma, $p$ ve $q$'dan geçen jeodeziği birim çembere, aralarındaki 
 
 ::: theorem thm:fuch-dirichlet (Dirichlet bölgeleri) {lean="none: the sides of a Dirichlet domain are bisectors, which are geodesics, and Mathlib has no geodesics in the upper half-plane"}
 $\Gamma$ bir Fuchs grubu ve $D = D_p$ bir Dirichlet bölgesi olsun.
+
 1. $D$ kapalı ve dışbükeydir. $p$'nin çevresindeki her kapalı diskte, $p$ ile $gp$ noktalarının sonlu sayıda orta dikmesiyle sınırlanır.
 2. $D$, $\Gamma$'nın bir temel bölgesidir ve her kompakt küme $gD$ kümelerinden yalnızca sonlu sayıdasıyla kesişir.
 3. $D$ ancak ve ancak $H/\Gamma$ kompakt ise kompakttır.
@@ -75,7 +76,7 @@ $A$, $g \in \Gamma'$ olan $gD$ kümelerinin, $B$ de ötekilerin birleşimi olsun
 
 $S(z) = - 1/z$ ve $T(z) = z + 1$ olsun. N5, $H$'nin her noktasının $F = \{ z \in H : |\operatorname{Re} z| \leq \frac{1}{2}, \, |z| \geq 1 \}$ içinde bir görüntüsü olduğunu gösterir (@prop:ell-fundamental-domain). $F$'nin bu özelliği taşıyan daha küçük bir parçası olmadığını tam olarak ispatlamaz. $\rho = e^{2 \pi i/3}$ koyarız.
 
-::: proposition prop:fuch-modular-domain (Modüler bölge)
+::: proposition prop:fuch-modular-domain (Modüler bölge) {lean="none: Lean proves only that S and T generate the group and that each point has a translate in F; that F is the Dirichlet domain with centre 2i and the elliptic points are missing"}
 $F$, $\operatorname{PSL}(2, \mathbb{Z})$'nin $2i$ merkezli Dirichlet bölgesidir ve $S$ ile $T$, $\operatorname{PSL}(2, \mathbb{Z})$'yi üretir. $F$'deki eliptik noktalar, mertebesi $2$ olan $i$ ve mertebesi $3$ olan $\rho$ ile $\rho + 1$'dir.
 :::
 
@@ -87,9 +88,6 @@ $$ |cz + d|^2 = c^2 |z|^2 + 2cd \operatorname{Re} z + d^2 \geq c^2 - |cd| + d^2 
 sağlanır ve $(c, d) \neq (0, 0)$ ise bu en az $1$'dir, çünkü o zaman $c^2 - |cd| + d^2$ pozitif bir tam sayıdır. $z$, $F$'nin bir iç noktası ve $c \neq 0$ ise eşitsizlik kesindir. $D_{2i} \neq F$ olduğunu varsayalım. O zaman $F$'nin, $D_{2i}$'de olmayan bir $z$ iç noktası vardır. Bir $M \neq 1$ onu $D_{2i} \subset F$ içine taşır. $c \neq 0$ ise $\operatorname{Im} Mz < \operatorname{Im} z$'dir. Ama $M^{-1}$ ve $Mz \in F$ için @eq:fuch-modular-estimate, $\operatorname{Im} z \leq \operatorname{Im} Mz$ verir. $c = 0$ ise $M$, bir $b \neq 0$ tam sayısıyla ötelemedir ve $|\operatorname{Re} Mz| > \frac{1}{2}$'dir. İkisi de olanaksızdır. Demek ki $D_{2i} = F$'dir. $F$'nin her kenarı, $2i$ ile $2i \pm 1$ ve $S(2i)$'den birinin orta dikmesi üzerindedir, dolayısıyla eşleştirmeler $T^{\pm 1}$ ve $S$'dir. @prop:fuch-pairings-generate gereğince grubu üretirler.
 
 $M \neq 1$, $z \in F$'yi sabit bıraksın. O zaman $c \neq 0$ ve $|cz + d| = 1$'dir, dolayısıyla @eq:fuch-modular-estimate içinde eşitlik vardır ve $c^2 - |cd| + d^2 = 1$'dir. Demek ki $|z| = 1$'dir ve $(c, d) = \pm (1, 0)$'dır ya da $\pm (1, \pm 1)$'dir ve o zaman $|\operatorname{Re} z| = \frac{1}{2}$'dir. Birinci durumda $Mz = a - 1/z = a - \bar{z}$'dir, dolayısıyla $a = 2 \operatorname{Re} z$'dir ve $z$; $i$, $\rho$ ya da $\rho + 1$'dir. $i$'de yalnızca $\pm (c, d) = (1, 0), (0, 1)$, $|ci + d| = 1$'i sağlar; $\rho$'da ise yalnızca $(1, 0), (0, 1), (1, 1)$. Her ikili, sabitleyenin en çok bir elemanına aittir. Demek ki mertebeler en çok $2$ ve $3$'tür. $S$ ve $ST$ elemanları $i$'yi ve $\rho$'yu sabit bırakır ve mertebeleri bunlardır; $T \rho = \rho + 1$'dir.
-:::
-
-::: lean prop:fuch-modular-domain
 :::
 
 @fig:fuch-modular görüntülerden bazılarını gösterir. $i$ noktası, $F$'nin yayının orta noktasıdır; orada $S$ yayı kendisiyle eşleştirir.

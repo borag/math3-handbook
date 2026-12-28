@@ -1,7 +1,7 @@
 ---
 title: Hesaplama
 source: content/G9-differential-topology/11-immersions-h-principle/09-hpri-computing.md
-source_hash: "d772799a"
+source_hash: "3444cf3c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Bu $(t, p)$ ikilileri için $G_{t,p}$ dönüşümü bir daldırmadır. $t = 3/2$
 
 ::: proof
 $w$'nin türevleri $w_h = iu$ ve $w_\varphi = itu - hu + p\overline{u}$'dur. $G_h \times G_\varphi$ normal vektörünün düşey bileşeni $\overline{w_h} w_\varphi$'nin sanal kısmıdır, bu da $h - p \cos 2\varphi$'dir. Bunun $0$ olmadığı yerde dönüşüm bir daldırmadır. $h = p \cos 2\varphi$ olsun. O zaman $w_\varphi = iu(t - p \sin 2\varphi)$ olur. Normal vektörün yatay bileşenini bir karmaşık sayı olarak yazarız:
-$$ i(z_h w_\varphi - z_\varphi w_h) = -u \bigl( (\sin 2\varphi - \kappa)(t - p \sin 2\varphi) - 2p \cos^2 2\varphi - t \sin 2\varphi \bigr) = u \bigl( p(2 - \sin^2 2\varphi - \kappa \sin 2\varphi) + \kappa t \bigr) . $$
+$$ \begin{aligned} i(z_h w_\varphi - z_\varphi w_h) &= -u \bigl( (\sin 2\varphi - \kappa)(t - p \sin 2\varphi) - 2p \cos^2 2\varphi - t \sin 2\varphi \bigr) \\ &= u \bigl( p(2 - \sin^2 2\varphi - \kappa \sin 2\varphi) + \kappa t \bigr) . \end{aligned} $$
 $p = 1$ için $\kappa = 0$ olur ve $u$'nun çarpanı en az $1$'dir. $t = 3/2$ için bu çarpan en az $p(1 - \kappa) + \kappa t = p^2 + \frac{3}{2}(1 - p) > 0$'dır. Demek ki normal vektör hiçbir zaman $\mathbf{0}$ değildir.
 
 $w \overline{u} = t + ih + ip\overline{u}^2$ eşitliğinden $|w|^2 = (t + p \sin 2\varphi)^2 + (h + p \cos 2\varphi)^2$ elde ederiz. $t = 3/2$ için birinci kare en az $1/4$'tür.

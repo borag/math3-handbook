@@ -1,7 +1,7 @@
 ---
 title: "Sözlük"
 source: content/G7-algebraic-varieties/01-affine-varieties/03-avar-dictionary.md
-source_hash: "09ab2c49"
+source_hash: "23dc220d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Polinom halkasının yerine $k[X]$'i koyarak $X$'in içindeki sıfır kümelerin
 $$ V(J) = \{ p \in X : f(p) = 0 \text{, şu elemanların her biri için: } f \in J \} , \qquad I_X(Y) = \{ f \in k[X] : f(q) = 0 \text{, şu noktaların her biri için: } q \in Y \} . $$ {#eq:avar-relative}
 Bir $p \in X$ noktası için $\mathfrak{m}_p = I_X(\{p\})$ olsun; bu, $k[X] \to k$, $f \mapsto f(p)$ değerlendirmesinin çekirdeğidir. $k[X]/\mathfrak{m}_p \cong k$ bir cisim olduğundan $\mathfrak{m}_p$ bir maksimal idealdir.
 
-::: theorem thm:avar-dictionary (Bir afin varyetenin sözlüğü)
+::: theorem thm:avar-dictionary (Bir afin varyetenin sözlüğü) {lean="none: this library has only the radical and the maximal ideals for the whole affine space, not the dictionary of a general affine variety"}
 $X \subseteq \mathbb{A}^n$ bir afin varyete olsun.
 
 1. $k[X]$'in her $J$ ideali için $I_X(V(J)) = \operatorname{rad}(J)$'dir. $J \mapsto V(J)$ ve $Y \mapsto I_X(Y)$ dönüşümleri, $k[X]$'in radikal idealleri ile $X$'in kapalı alt varyeteleri arasında birbirinin tersi olan birebir eşlemelerdir. İkisi de kapsamaları ters çevirir.
@@ -49,9 +49,6 @@ $P = k[x_1, \dots, x_n]$ ve $\pi : P \to k[X]$ bölüm dönüşümü olsun. $X =
 3. $\pi$ altında ters görüntü almak, $k[X]$'in maksimal ideallerinden $P$'nin $I(X)$'i içeren maksimal ideallerine bir birebir eşleme verir. $P$'nin maksimal idealleri, $p \in \mathbb{A}^n$ olmak üzere $I(\{p\})$ idealleridir; her nokta için yalnız bir tane vardır. Böyle bir ideal ancak ve ancak $p \in V(I(X)) = X$ ise $I(X)$'i içerir ve o zaman $\pi^{-1}(\mathfrak{m}_p)$'dir.
 
 4. 2\. maddedeki $P/I(Y)$ halkası $k[Y]$'dir ve izomorfizmanın tersi fonksiyonların kısıtlamasıdır.
-:::
-
-::: lean thm:avar-dictionary
 :::
 
 Teoremin kısa bir biçimi vardır:

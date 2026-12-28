@@ -1,7 +1,7 @@
 ---
 title: Pürüzsüz atlaslar
 source: content/G4-manifolds/01-smooth-manifolds/03-smf-atlases.md
-source_hash: "2d06fb54"
+source_hash: "d98d18f0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Bir topolojik manifoldun $(U, \varphi)$ ve $(V, \psi)$ haritalarına, $U \cap V 
 
 İki yön de gereklidir. $\mathbb{R}$'den $\mathbb{R}$ üzerine $t \mapsto t^3$ dönüşümü pürüzsüz ve bir homeomorfizmadır, ama tersi $0$ noktasında pürüzsüz değildir.
 
-::: proposition prop:smf-stereographic-transition (Stereografik geçiş dönüşümü) {lean="none: this library has not stated it yet"}
+::: proposition prop:smf-stereographic-transition (Stereografik geçiş dönüşümü)
 $S^2$ üzerindeki stereografik haritalar $\varphi_N$ ve $\varphi_S$, görüntüleri $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ olan $S^2 \setminus \{ N, S \}$ kümesinde örtüşür. Geçiş dönüşümü
 $$ \varphi_S \circ \varphi_N^{-1}(\mathbf{u}) = \frac{\mathbf{u}}{\lVert \mathbf{u} \rVert^2} , \qquad \mathbf{u} \ne \mathbf{0} , $$ {#eq:smf-inversion}
 dönüşümüdür ve kendi tersidir. Jacobi determinantı $-1/\lVert \mathbf{u} \rVert^4$'tür. Bu yüzden iki harita pürüzsüz uyumludur.
@@ -41,6 +41,9 @@ $$ \varphi_S(p) = \frac{(x, y)}{1 + z} = \frac{(x, y)}{1 - z} \cdot \frac{1 - z}
 $\iota(\mathbf{u}) = \mathbf{u}/\lVert \mathbf{u} \rVert^2$ dönüşümü $\lVert \iota(\mathbf{u}) \rVert = 1/\lVert \mathbf{u} \rVert$ eşitliğini sağlar, dolayısıyla $\iota(\iota(\mathbf{u})) = \mathbf{u}$ olur. Koordinatları, paydası $\lVert \mathbf{u} \rVert^2 \ne 0$ olan polinomların oranlarıdır, bu yüzden $\iota$ pürüzsüzdür. $r^2 = (u^1)^2 + (u^2)^2$ alınırsa Jacobi matrisi şudur:
 $$ \frac{1}{r^4} \begin{pmatrix} r^2 - 2(u^1)^2 & -2u^1u^2 \\ -2u^1u^2 & r^2 - 2(u^2)^2 \end{pmatrix} , $$
 determinantı da $\big( (r^2 - 2(u^1)^2)(r^2 - 2(u^2)^2) - 4(u^1u^2)^2 \big)/r^8 = (r^4 - 2r^4)/r^8 = -1/r^4$ eder.
+:::
+
+::: lean prop:smf-stereographic-transition
 :::
 
 $\iota$ dönüşümü, birim çembere göre ters çevirmedir. @fig:smf-transition bunun kutupsal bir ızgaraya ne yaptığını gösteriyor. $0$ noktasından çıkan her ışın kendine gider, $r$ yarıçaplı çember $1/r$ yarıçaplı çembere gider ve birim çember sabit kalır. Jacobi determinantının işareti negatiftir: $\iota$ yönlendirmeyi tersine çevirir.
@@ -82,7 +85,7 @@ $M$'nin bir pürüzsüz atlası $\mathcal{A}$, daha büyük bir pürüzsüz atla
 ::: lean def:smf-maximal-atlas
 :::
 
-::: theorem thm:smf-maximal-atlas (Her atlas bir maksimal atlasın içindedir) {lean="none: this library has not stated it yet"}
+::: theorem thm:smf-maximal-atlas (Her atlas bir maksimal atlasın içindedir)
 $\mathcal{A}$, bir topolojik manifold $M$'nin pürüzsüz bir atlası olsun.
 
 1. $M$'nin $\mathcal{A}$'daki her haritayla pürüzsüz uyumlu bütün haritalarının oluşturduğu $\overline{\mathcal{A}}$ ailesi maksimal bir pürüzsüz atlastır. $\mathcal{A}$'yı içeren tek maksimal pürüzsüz atlas da budur.
@@ -95,6 +98,9 @@ $\mathcal{A}$, bir topolojik manifold $M$'nin pürüzsüz bir atlası olsun.
 Maksimaldir. $(U, \varphi)$, $\overline{\mathcal{A}}$'nın her haritasıyla uyumlu bir harita olsun. O zaman $\mathcal{A} \subseteq \overline{\mathcal{A}}$'nın her haritasıyla uyumludur, dolayısıyla $\overline{\mathcal{A}}$'dadır. Böyle tek atlas odur. $\mathcal{M}$, $\mathcal{A} \subseteq \mathcal{M}$ koşulunu sağlayan maksimal bir atlas olsun. $\mathcal{M}$'nin her haritası $\mathcal{A}$'nın her haritasıyla uyumludur, yani $\mathcal{M} \subseteq \overline{\mathcal{A}}$ olur. $\mathcal{M}$ maksimal ve $\overline{\mathcal{A}}$ bir atlas olduğundan $\mathcal{M} = \overline{\mathcal{A}}$ bulunur.
 
 2. $\mathcal{A} \cup \mathcal{B}$ bir pürüzsüz atlas olsun. Onun maksimal atlası hem $\mathcal{A}$'yı hem $\mathcal{B}$'yi içerir, bu yüzden madde 1 gereğince $\overline{\mathcal{A}}$ ve $\overline{\mathcal{B}}$'ye eşittir. Tersine, $\overline{\mathcal{A}} = \overline{\mathcal{B}}$ olsun. O zaman $\mathcal{A} \cup \mathcal{B}$ bu tek atlasın içindedir, dolayısıyla haritaları ikişer ikişer uyumludur ve tanım kümeleri $M$'yi örter.
+:::
+
+::: lean thm:smf-maximal-atlas
 :::
 
 ::: definition def:smf-smooth-structure (Pürüzsüz yapı)
@@ -124,12 +130,15 @@ Bundan sonra, başka türlü söylemedikçe manifold pürüzsüz manifold, bir m
 
 ## Doğru üzerinde iki yapı
 
-::: proposition prop:smf-cube-root ($t^3$ haritası) {lean="none: this library has not stated it yet"}
+::: proposition prop:smf-cube-root ($t^3$ haritası)
 $\varphi(t) = t$ ve $\psi(t) = t^3$ dönüşümleri, $\mathbb{R}$'nin tanım kümesi $\mathbb{R}$ olan haritalarıdır. Her biri tek başına bir pürüzsüz atlastır ve ikisi pürüzsüz uyumlu değildir. Dolayısıyla $\mathbb{R}$ üzerinde iki farklı pürüzsüz yapı verirler.
 :::
 
 ::: proof
 $\psi$ dönüşümü, sürekli tersi $t \mapsto t^{1/3}$ olan, $\mathbb{R}$'den $\mathbb{R}$'ye sürekli ve birebir örten bir dönüşümdür, yani bir homeomorfizmadır ve $(\mathbb{R}, \psi)$ bir haritadır. Tek haritalı bir atlas pürüzsüz bir atlastır, çünkü bir haritanın kendisine geçiş dönüşümü birim dönüşümdür. $\varphi \circ \psi^{-1}(t) = t^{1/3}$ geçiş dönüşümünün $0$ noktasındaki fark bölümü $h^{1/3}/h = h^{-2/3}$'tür ve $h \to 0$ iken sınırlı değildir. Bu yüzden $0$ noktasında türevlenebilir değildir ve haritalar uyumlu değildir. @thm:smf-maximal-atlas gereğince iki maksimal atlas farklıdır.
+:::
+
+::: lean prop:smf-cube-root
 :::
 
 @fig:smf-cube-root iki geçiş dönüşümünü gösteriyor. Küpkökün $0$ noktasında düşey bir teğeti vardır. İki yapı farklı harita kümeleridir. Bölüm 2, $t \mapsto t^{1/3}$ dönüşümünün $\psi$ haritalı $\mathbb{R}$'den $\varphi$ haritalı $\mathbb{R}$'ye bir difeomorfizma olduğunu gösterir; yani iki manifold difeomorfizma farkıyla aynıdır.
@@ -140,12 +149,15 @@ $\mathbb{R}$'nin $\varphi(t) = t$ ve $\psi(t) = t^3$ haritalarının geçiş dö
 
 İki orijinli doğru aynı dersi başka bir biçimde verir.
 
-::: proposition prop:smf-two-origins (İki orijinli doğrunun bir pürüzsüz atlası vardır) {lean="none: this library has not stated it yet"}
+::: proposition prop:smf-two-origins (İki orijinli doğrunun bir pürüzsüz atlası vardır)
 $L$, $0_i$ noktasını $0$'a, diğer her $x$ noktasını $x$'e götüren $\varphi_i \colon U_i \to \mathbb{R}$ haritalarıyla iki orijinli doğru olsun. İki harita bir pürüzsüz atlas oluşturur ve $L$ ikinci sayılabilirdir ve Hausdorff değildir.
 :::
 
 ::: proof
 $U_1 \cap U_2$ kesişimi, iki orijin çıkarılmış $L$'dir ve $\varphi_1(U_1 \cap U_2) = \mathbb{R} \setminus \{ 0 \}$ olur. $\varphi_2 \circ \varphi_1^{-1}$ geçiş dönüşümü $\mathbb{R} \setminus \{ 0 \}$'nin birim dönüşümüdür ve pürüzsüzdür. Diğer iki iddia @prop:spq-two-origins ve @sec:smf-charts içindeki açıklamalardır.
+:::
+
+::: lean prop:smf-two-origins
 :::
 
 Demek ki pürüzsüz geçiş dönüşümleri bir uzayı Hausdorff yapmaz. Bir pürüzsüz manifoldun tanımının bir topolojik manifoldla başlamasının nedeni budur.

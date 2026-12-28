@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/G3-curves-and-surfaces/00-front/01-g3-how-to-use.md
-source_hash: "48873a81"
+source_hash: "44424e53"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Her bölümün parçaları aynıdır.
 8. Bir özet.
 9. Dört basamaklı bir merdivende alıştırmalar. Bir yıldız (★) bir kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçimi ya da iki kısmın birlikte kullanımını ister. Üç yıldız (★★★) bir fikir ister ve bazılarının ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bazıları özgün makalelerden alınmıştır. Her alıştırmanın bölümün sonunda bir çözümü ya da ipucu vardır.
 
-Bu kitapta Lean kodu içeren kutular yoktur. Cebirinin bir kısmı, serinin Lean kütüphanesinde, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean ile de ispatlanmıştır ve her bölümde Lean ile bir alıştırma vardır. F1, Bölüm 12 Lean'i nasıl okuyacağınızı öğretir. Lean kütüphanesi Mathlib'de henüz bir yüzeyin eğriliği yoktur, bu yüzden bu kitaptaki teoremlerin çoğunun henüz biçimsel bir ispatı yoktur.
+Bu kitabın birçok ifadesinin ardından “Lean'de” adlı kutular gelir. Böyle bir kutu, ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Kitabın bazı teoremleri, serinin Lean kütüphanesinde, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean ile de ispatlanmıştır ve her bölümde Lean ile bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean'i nasıl okuyacağınızı öğretir. Lean kütüphanesi Mathlib'de henüz bir yüzeyin eğriliği yoktur, bu yüzden bu kitaptaki teoremlerin çoğunun henüz biçimsel bir ispatı yoktur.
 
 ## Nasıl okunmalı
 

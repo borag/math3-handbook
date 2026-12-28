@@ -1,7 +1,7 @@
 ---
 title: "Simpleksel ve tekil"
 source: content/G5-algebraic-topology/06-singular-homology/07-shom-comparison.md
-source_hash: "2384dbc6"
+source_hash: "2dcd353e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Hemen üç sonuç daha çıkar. Birincisi, uzayları homeomorf olan iki Delta ko
 
 ::: definition def:shom-betti (Betti sayısı)
 $X$, homoloji grupları sonlu üreteçli olan bir uzay olsun. $H_n(X)$'in $b_n(X)$ rankına (@def:fab-rank) $n$ derecesinde $X$ için **uzayın Betti sayısı** (Betti number of a space) denir. $H_n(X)$'in burulma alt grubunun değişmez çarpanları onun burulma katsayılarıdır.
+:::
+
+::: lean def:shom-betti
 :::
 
 @thm:fab-structure gereğince, $1$'den büyük $d_1 \mid d_2 \mid \cdots \mid d_k$ burulma katsayılarıyla $H_n(X) \cong \mathbb{Z}^{b_n(X)} \oplus \mathbb{Z}/d_1 \oplus \cdots \oplus \mathbb{Z}/d_k$'dir. Bu sayılar grubu belirler. $b_n$ Betti sayısı, $H_n(X) \otimes \mathbb{Q}$ vektör uzayının da boyutudur ve sonlu bir kompleks için @thm:shom-snf-homology $b_n = c_n - r_n - r_{n+1}$ verir.

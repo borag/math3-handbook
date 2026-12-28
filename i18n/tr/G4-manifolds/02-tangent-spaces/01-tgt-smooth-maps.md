@@ -1,7 +1,7 @@
 ---
 title: Pürüzsüz dönüşümler
 source: content/G4-manifolds/02-tangent-spaces/01-tgt-smooth-maps.md
-source_hash: "c85edc78"
+source_hash: "5b6ca019"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -87,12 +87,15 @@ Birim haritalarıyla $\mathbb{R}^n$'nin açık kümeleri için bu, N2'nin [[diff
 
 Bölüm 1 doğru hakkında bir soru bıraktı. $\varphi(t) = t$ ve $\psi(t) = t^3$ haritaları, $\mathbb{R}$ kümesi üzerinde iki farklı maksimal atlas verir (@prop:smf-cube-root). $\mathbb{R}_\psi$, $\psi$ atlasıyla doğru; $\mathbb{R}$ ise olağan atlasla doğru olsun.
 
-::: proposition prop:tgt-cube-root (İki doğru difeomorftur) {lean="none: this library has not stated it yet"}
+::: proposition prop:tgt-cube-root (İki doğru difeomorftur)
 $F \colon \mathbb{R}_\psi \to \mathbb{R}$, $F(t) = t^3$ dönüşümü bir difeomorfizmadır. Yani bir küme üzerindeki iki farklı pürüzsüz yapı, difeomorf manifoldlar verebilir.
 :::
 
 ::: proof
 $F$ dönüşümü, tersi $F^{-1}(t) = t^{1/3}$ olan birebir örten bir dönüşümdür. $\psi$ ve $\mathrm{id}$ haritalarında yerel temsilcisi $\mathrm{id} \circ F \circ \psi^{-1}(s) = (s^{1/3})^3 = s$ olur. $F^{-1}$'in $\mathrm{id}$ ve $\psi$ haritalarındaki yerel temsilcisi $\psi \circ F^{-1}(t) = (t^{1/3})^3 = t$ olur. İkisi de $\mathbb{R}$'nin birim dönüşümüdür ve bu pürüzsüzdür.
+:::
+
+::: lean prop:tgt-cube-root
 :::
 
 $F$'nin $\mathbb{R}$ kümesinin birim dönüşümü olmadığına dikkat edin. $\mathbb{R}_\psi \to \mathbb{R}$ birim dönüşümünün yerel temsilcisi $s \mapsto s^{1/3}$'tür ve bu, $0$'da pürüzsüz değildir. Yani birim dönüşüm bir homeomorfizmadır ama bir difeomorfizma değildir; $t \mapsto t^3$ dönüşümü ise bir difeomorfizmadır. İki atlas farklıdır ama manifoldların özellikleri aynıdır.

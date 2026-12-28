@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/G8-riemannian-geometry/10-space-forms/notes.md
-source_hash: "1022e373"
+source_hash: "bdbfeb52"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Hilbert, 1900'de, $\mathbb{R}^n$'nin hücresi kompakt olan yalnızca sonlu çokl
 
 ## Buradan nereye
 
-Bölüm 11, simetrik uzaylar olarak kürelere ve hiperbolik uzaylara, birinin bölüm uzayı olarak da bir mercek uzayına döner. Düzlemin, bölüm uzayı kompakt olan grupları G2'nin 17 duvar kâğıdı grubudur. G31, $\mathbb{H}^3$'ün ayrık gruplarını inceler ve G18, boyutu $n \ge 3$ olan kapalı hiperbolik manifoldları gruplarının belirlediğini ispatlar.
+Bölüm 11, simetrik uzaylar olarak kürelere ve hiperbolik uzaylara, birinin bölüm uzayı olarak da bir mercek uzayına döner. Düzlemin, bölüm uzayı kompakt olan grupları G2'nin 17 duvar kâğıdı grubudur. G31, $\mathbb{H}^3$'ün ayrık gruplarını inceler ve G18, boyutu $3$ olan kapalı hiperbolik manifoldları gruplarının belirlediğini ispatlar.
 
 ## Başka kitaplar
 

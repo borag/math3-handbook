@@ -1,7 +1,7 @@
 ---
 title: "Karmaşık gruplar ve gerçek formlar"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/07-gliea-complex.md
-source_hash: "80cbf538"
+source_hash: "f8a383ce"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $\mathfrak{su}(2)$ ve $\mathfrak{sl}(2, \mathbb{R})$, $\mathfrak{sl}(2, \mathbb{
 İzi $0$ olan karmaşık bir matrisin gerçek ve sanal kısımlarının izi $0$'dır, dolayısıyla $\mathfrak{sl}(2, \mathbb{R})$ bir gerçek formdur. $\operatorname{tr} X = 0$ ise @eq:gliea-skew-hermitian içindeki iki kısmın da izi $0$'dır ve $\mathfrak{su}(2) \cap i\mathfrak{su}(2) = 0$ olduğundan toplam direkttir. Demek ki $\mathfrak{su}(2)$ bir gerçek formdur.
 
 Bir $\mathfrak{g}$ gerçek formunun bir tabanı $\mathfrak{h}$'nin bir karmaşık tabanıdır ve bu tabanda $\operatorname{ad} X$'in matrisi ikisi için de aynıdır. Demek ki $\mathfrak{g}$'nin [[killing-form|Killing formu]], $\mathfrak{sl}(2, \mathbb{C})$'ninkinin kısıtlamasıdır. @prop:kill-sl-n gereğince bu, $\kappa(X, Y) = 4\operatorname{tr}(XY)$'dir. Birinci ve ikinci cebirdeki $X$ için
-$$ X = \begin{pmatrix} ix & y + iz \\ -y + iz & -ix \end{pmatrix} , \; \kappa(X, X) = -8(x^2 + y^2 + z^2) ; \qquad X = \begin{pmatrix} x & y + z \\ y - z & -x \end{pmatrix} , \; \kappa(X, X) = 8(x^2 + y^2 - z^2) . $$
+$$ \begin{aligned} X &= \begin{pmatrix} ix & y + iz \\ -y + iz & -ix \end{pmatrix} , & \kappa(X, X) &= -8(x^2 + y^2 + z^2) ; \\ X &= \begin{pmatrix} x & y + z \\ y - z & -x \end{pmatrix} , & \kappa(X, X) &= 8(x^2 + y^2 - z^2) . \end{aligned} $$
 İzomorf gerçek Lie cebirlerinin Killing formlarının imzası aynıdır (@prop:kill-iso). @fig:gliea-real-forms içindeki resim iki formu gösterir.
 :::
 

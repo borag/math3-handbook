@@ -1,7 +1,7 @@
 ---
 title: "Zariski demetleri"
 source: content/G13-schemes/12-functor-of-points/03-fop-zariski.md
-source_hash: "3ade29c6"
+source_hash: "88ddfe3c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Demek ki $F$, her $T$ şeması üzerinde bir demettir ve bu demetler uyumludur. 
 $F$'nin, $T$'nin üç açık kümesi üzerindeki, ortak kısımlarda uyuşan elemanları. Parçalar birbirinden ayrı görünsün diye farklı yüksekliklerde çizilmiştir. $F$ bir Zariski demeti ise bunlar, $T$ üzerindeki yalnız bir elemanın kısıtlamalarıdır.
 :::
 
-::: proposition prop:fop-sheaf (Noktalar yapışır)
+::: proposition prop:fop-sheaf (Noktalar yapışır) {lean="none: this library has part 1 only for schemes over the integers, and not part 2"}
 1. Bir $X$ $S$-şeması için $h_X$ funktörü bir Zariski demetidir. $S = \operatorname{Spec} k$ ise $A \mapsto X(A)$, $k$-cebirleri üzerinde bir Zariski demetidir.
 2. $u : F \to G$, $S$-şemaları üzerindeki Zariski demetlerinin bir doğal dönüşümü olsun. $u$, bütün $T$ afin şemaları için $T$ üzerinde birebir örten ise bütün $T$'ler için birebir örtendir.
 :::
@@ -67,7 +67,7 @@ Bu, @pit:fop-fields ile çelişmez. $F_i$'ler açıktır ve cisimler ancak o zam
 
 F6'daki gibi, bir $X$ $S$-şeması için $h_X$'e izomorf ise $F$'ye [[representable-functor|temsil edilebilir]] deriz. Buna denk olarak bir $\xi \in F(X)$ evrensel elemanı vardır: her $T$ ve $\eta \in F(T)$ için $g^\ast\xi = \eta$ olan yalnız bir $g : T \to X$ vardır (@prop:yon-universal). @fig:fop-open-cover sıradaki teoremin ispatını gösterir.
 
-::: theorem thm:fop-representable (Şemalarla bir örtüsü olan funktörler)
+::: theorem thm:fop-representable (Şemalarla bir örtüsü olan funktörler) {lean="none: this library has it only for schemes over the integers, not over a general base"}
 $F$, $S$-şemaları üzerinde bir Zariski demeti ve $F_i$'ler ($i \in I$), $F$'yi örten açık alt funktörler olsun. Her $F_i$ bir $X_i$ $S$-şemasıyla temsil ediliyorsa $F$ bir $X$ $S$-şemasıyla temsil edilir. $X_i$'ler $X$'in, $X$'i örten açık alt şemalarıdır ve $X_i \cap X_j$, $F_i \cap F_j$ alt funktörünü temsil eder.
 :::
 

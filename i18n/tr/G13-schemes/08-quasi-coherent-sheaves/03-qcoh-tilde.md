@@ -1,7 +1,7 @@
 ---
 title: "Modüllerden demetlere"
 source: content/G13-schemes/08-quasi-coherent-sheaves/03-qcoh-tilde.md
-source_hash: "99359347"
+source_hash: "fb6983c5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ $X = \operatorname{Spec} A$ olsun.
 1. Demetlerin dizisi, bütün $M_{\mathfrak{p}} \to N_{\mathfrak{p}} \to P_{\mathfrak{p}}$ dizileri tam olduğunda tamdır (@prop:qcoh-abelian). Bunlar bütün maksimal idealler için tam ise modüllerin dizisi tamdır ve o zaman hepsi tamdır (@prop:lclz-exact-local, @prop:injf-localization-exact).
 2. @eq:qcoh-tilde-hom gereğince $\bigoplus_i M_i$'nin demetinden $\mathcal{F}$'ye bir morfizma, bir $\widetilde{M_i} \to \mathcal{F}$ morfizmaları ailesidir. Bu, direkt toplamın evrensel özelliğidir. Tensör çarpımı için $m \otimes n \mapsto m \otimes n$, $M \otimes_A N$'den $\Gamma(X, \widetilde{M} \otimes \widetilde{N})$'ye doğrusal bir dönüşümdür, dolayısıyla bir demet morfizması verir. Saplar üzerinde bu, $(M \otimes_A N)_{\mathfrak{p}} \to M_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} N_{\mathfrak{p}}$ dönüşümüdür. Birebir örtendir: @thm:injf-localization-tensor gereğince iki taraf da $A_{\mathfrak{p}} \otimes_A M \otimes_A N$'dir.
 3. $a \in A$'nın görüntüsü $b \in B$ olsun. O zaman $f^{-1}(D(a)) = D(b)$ ve $\Gamma(D(b), \widetilde{N}) = N_b = N_a$'dır. Bu, birinci iddiadır. $\operatorname{Spec} B$ üzerindeki her $\mathcal{F}$ için şu geçerlidir:
-   $$ \operatorname{Hom}(f^\ast\widetilde{M}, \mathcal{F}) = \operatorname{Hom}(\widetilde{M}, f_\ast\mathcal{F}) = \operatorname{Hom}_A(M, \Gamma(\operatorname{Spec} B, \mathcal{F})) = \operatorname{Hom}_B(B \otimes_A M, \Gamma(\operatorname{Spec} B, \mathcal{F})) , $$
+   $$ \begin{aligned} \operatorname{Hom}(f^\ast\widetilde{M}, \mathcal{F}) &= \operatorname{Hom}(\widetilde{M}, f_\ast\mathcal{F}) \\ &= \operatorname{Hom}_A(M, \Gamma(\operatorname{Spec} B, \mathcal{F})) = \operatorname{Hom}_B(B \otimes_A M, \Gamma(\operatorname{Spec} B, \mathcal{F})) , \end{aligned} $$
    burada @eq:qcoh-adjunction ve @eq:qcoh-tilde-hom kullanılır. Son küme, $B \otimes_A M$'nin $\mathcal{F}'$ demeti için $\operatorname{Hom}(\mathcal{F}', \mathcal{F})$'dir. Birebir eşleme $\mathcal{F}$'de doğaldır, dolayısıyla $f^\ast\widetilde{M} \cong \mathcal{F}'$'dür.
 :::
 

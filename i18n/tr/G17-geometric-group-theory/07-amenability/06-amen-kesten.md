@@ -1,7 +1,7 @@
 ---
 title: Kesten ölçütü
 source: content/G17-geometric-group-theory/07-amenability/06-amen-kesten.md
-source_hash: "6a44a190"
+source_hash: "853f4931"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ \frac{\kappa^2}{2} \leq 1 - \sqrt{1 - \kappa^2} \leq 1 - \|A\| \leq \kappa . 
 Üst sınır, sınırı küçük olan bir kümenin $A$'nın neredeyse hiç değiştirmediği bir fonksiyon verdiğini söyler. Alt sınır için bir fonksiyondan bir küme bulmamız gerekir. Kısım 7.3'teki gibi düzey kümelerini alırız.
 
 ::: proof
-*Üst sınır.* @eq:amen-indicator eşitliğine göre sonlu ve boş olmayan her $F$ için $\|A\| \geq 1 - |\partial F| / (|S| \, |F|)$ olur. Sağ tarafta $F$ üzerinden infimum alın.
+*Üst sınır.* @eq:amen-indicator eşitliğine göre sonlu ve boş olmayan her $F$ için $\|A\| \geq 1 - |\partial F| / (|S| \, |F|)$ olur. Kesrin $F$ üzerinden infimumunu alın.
 
 *Alt sınır.* $f$ sonlu destekli olsun ve $\|f\| = 1$ olsun. $|\langle Af, f \rangle| \leq \langle A|f|, |f| \rangle$ olduğu için $f \geq 0$ varsayabiliriz. $\theta = \langle Af, f \rangle \geq 0$ diyelim ve şu toplamı ele alalım:
 $$ I = \sum_{x \in G} \sum_{s \in S} |f(xs)^2 - f(x)^2| . $$

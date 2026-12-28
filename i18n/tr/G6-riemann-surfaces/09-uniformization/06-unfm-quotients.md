@@ -1,7 +1,7 @@
 ---
 title: "Üç modelin bölüm uzayları"
 source: content/G6-riemann-surfaces/09-uniformization/06-unfm-quotients.md
-source_hash: "6fb8fc97"
+source_hash: "c73086a4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,7 @@ $X$ Hausdorff olduğundan $Y$'nin görüntüleri farklı olan iki noktasının a
 
 ::: theorem thm:unfm-quotients (Bölüm uzayı olarak Riemann yüzeyleri) {lean="none: the proof uses the uniformization theorem and the lifted structure on a covering, which Mathlib does not have"}
 $X$ bir Riemann yüzeyi olsun.
+
 1. $M$, $\mathbb{P}^1$, $\mathbb{C}$ ve $\mathbb{D}$'den biri olmak üzere, bir $\pi \colon M \to X$ holomorf örtü dönüşümü vardır. $M$ modelini $X$ belirler.
 2. $\Gamma$, $M$'nin $\pi \circ g = \pi$ olan $g$ otomorfizmalarının grubu olsun. Bir örtü uzayı etkisiyle etki eder, dolayısıyla $\Gamma$'daki hiçbir $g \neq 1$'in sabit noktası yoktur. $\pi$ dönüşümü bir $M/\Gamma \to X$ homeomorfizması verir ve $\Gamma \cong \pi_1(X)$'tir.
 3. $\pi' \colon M' \to X'$ ve $\Gamma'$, ikinci bir $X'$ Riemann yüzeyine ait olsun. O zaman $X$ ile $X'$ ancak ve ancak $M = M'$ ve bir $g \in \operatorname{Aut}(M)$ için $\Gamma' = g \Gamma g^{-1}$ ise biholomorftur.
@@ -44,6 +45,7 @@ Basit bağlantılı örtü uzayı $\mathbb{D}$'ye biholomorf olan bir Riemann y�
 
 ::: proposition prop:unfm-list (Riemann yüzeylerinin listesi) {lean="none: the proof uses that each Riemann surface is a quotient of its universal cover, which rests on the uniformization theorem that Mathlib does not have"}
 $X$ bir Riemann yüzeyi olsun.
+
 1. $X$ hiperbolik değilse $\mathbb{P}^1$'e, $\mathbb{C}$'ye, $\mathbb{C} \setminus \{ 0 \}$'a ya da bir $\mathbb{C}/\Lambda$ simidine biholomorftur.
 2. $X$ hiperbolik ve $\pi_1(X)$ değişmeli ise $\pi_1(X)$ aşikârdır ya da sonsuz devirlidir.
 3. $X$, cinsi $g$ olan kompakt bir yüzey ise $g = 0$ için $X \cong \mathbb{P}^1$'dir, $g = 1$ için $X$ bir $\mathbb{C}/\Lambda$ simididir ve $g \geq 2$ için $X$ hiperboliktir.

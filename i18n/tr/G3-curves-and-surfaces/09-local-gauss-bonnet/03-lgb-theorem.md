@@ -1,7 +1,7 @@
 ---
 title: Yerel Gauss-Bonnet teoremi
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/03-lgb-theorem.md
-source_hash: "b73ebf52"
+source_hash: "99d73f8b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Düzlemde $K = 0$ ve $\kappa_g$ işaretli eğriliktir. Teorem, $C^2$ sınıfınd
 
 ## Yarım küre
 
-::: proposition prop:lgb-hemisphere (Yarım küre)
+::: proposition prop:lgb-hemisphere (Yarım küre) {lean="none: Lean checks only that the geodesic curvature of the equator is 0, not the region x(D), the turning of the tangent, the line integral or the integral of K over the hemisphere"}
 $R$, dışa bakan normalli birim küre $S^2$'nin üst yarısı $z \ge 0$ olsun. $\mathbf{x}(u, v) = (2u, \ 2v, \ 1 - u^2 - v^2)/(1 + u^2 + v^2)$, @prop:rsf-stereographic içindeki güney kutbundan alınan harita olsun. O zaman $R$, birim disk $D$ için $\mathbf{x}(D)$ basit bölgesidir. Sınırı boyunca, yani yukarıdan bakıldığında saat yönünün tersine dolanılan ekvator boyunca:
 
 1. teğetin $\mathbf{e}_1$'e göre açısı $2\pi$ kadar döner ve $\oint a\,du + b\,dv = -2\pi$ olur;
@@ -48,9 +48,6 @@ $\mathbf{x}(0, 0) = (0, 0, 1)$ noktasında harita normali $(0, 0, 1)$'dir, yani 
 @eq:lgb-isothermal eşitliğinden önceki açıklamaya göre $a\,du + b\,dv = -(\log\lambda)_v\,du + (\log\lambda)_u\,dv$ olur. Birim çember üzerinde, $u = \cos t$, $v = \sin t$ ile bu, $\log\lambda$'nın dışa doğru yarıçap boyunca türevinin $dt$ ile çarpımıdır. $\log\lambda = \log 2 - \log(1 + r^2)$ olduğundan bu türev $r = 1$ için $-2r/(1 + r^2) = -1$'dir. Böylece $\oint a\,du + b\,dv = -2\pi$.
 
 @eq:lgb-kappa-g gereğince $\kappa_g$'nin integrali $2\pi - 2\pi = 0$'dır. Ekvator bir büyük çemberdir, dolayısıyla jeodeziktir. Gerçekten de $z = 0$ düzlemine göre simetri $R$'yi alt yarıya götürür ve ekvatoru korur, bu yüzden her noktada $\kappa_g = 0$'dır. Birim kürede $K = 1$'dir ve $\iint_R K\,dA$, yarım kürenin alanı olan $2\pi$'dir.
-:::
-
-::: lean prop:lgb-hemisphere
 :::
 
 Aynı hesap her $z \ge \sin v_0$ kalotu için de işler. Sınırının jeodezik eğriliği @ex:lgb-latitude içindeki sabit $\tan v_0$, uzunluğu $2\pi\cos v_0$'dır. Böylece $\oint \kappa_g\,ds = 2\pi\sin v_0$ olur ve kalotun alanı $2\pi(1 - \sin v_0)$'dır. Toplam $2\pi$'dir. @exr:lgb-latitude-region alıştırması ayrıntıları istiyor. @fig:lgb-opening içindeki resim üç köşeli bir bölgeyi gösteriyor ve bir sonraki kısım bu tür bölgeleri ele alır.

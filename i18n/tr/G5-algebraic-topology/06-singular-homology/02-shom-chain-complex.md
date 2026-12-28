@@ -1,7 +1,7 @@
 ---
 title: "Zincir kompleksleri"
 source: content/G5-algebraic-topology/06-singular-homology/02-shom-chain-complex.md
-source_hash: "b87ad68f"
+source_hash: "749b4c0b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bir $C$ **değişmeli grupların zincir kompleksi** (chain complex of abelian gr
 $$ \partial_{n-1} \circ \partial_n = 0 \qquad \text{şu değerlerin her biri için: } n . $$ {#eq:shom-dd-zero}
 $\partial_n$ dönüşümüne $n$ derecesindeki **sınır homomorfizması** (boundary homomorphism) denir. $Z_n(C) = \ker \partial_n$'nin elemanları $n$-çevrimler, $B_n(C) = \operatorname{im} \partial_{n+1}$'in elemanları $n$-sınırlardır. $n$ derecesindeki **homoloji grubu** (homology group) şu bölüm grubudur:
 $$ H_n(C) = Z_n(C) / B_n(C) . $$
+:::
+
+::: lean def:shom-chain-complex
 :::
 
 @eq:shom-dd-zero koşulu $B_n(C) \subseteq Z_n(C)$ olduğunu söyler, dolayısıyla bölüm grubu tanımlıdır. Aynı sınıftaki iki çevrim homologdur: farkları bir sınırdır. Çoğu zaman indisi yazmaz ve $\partial \partial = 0$ yazarız. Bütün örneklerimizde $n < 0$ için, sonlu örneklerde ayrıca büyük $n$ için $C_n = 0$'dır. Böyle bir kompleksi soldan sağa bir dönüşümler satırı olarak yazarız:
@@ -31,6 +34,9 @@ $C$ ve $D$ zincir kompleksleri olsun. Bir $f \colon C \to D$ **zincir dönüşü
 $$ \partial_n \circ f_n = f_{n-1} \circ \partial_n \qquad \text{şu değerlerin her biri için: } n . $$
 :::
 
+::: lean def:shom-chain-map
+:::
+
 $C_n$'den $D_{n-1}$'e giden dönüşümlerin karesi değişmelidir: önce $f$'yi, sonra $D$'nin sınırını uygulayabiliriz ya da önce $C$'nin sınırını, sonra $f$'yi. Birim dönüşüm bir zincir dönüşümüdür, zincir dönüşümlerinin bileşkesi de öyledir.
 
 ::: proposition prop:shom-chain-map-homology (Zincir dönüşümleri homoloji üzerinde etki eder)
@@ -43,6 +49,9 @@ $f \colon C \to D$ ve $g \colon D \to E$ zincir dönüşümleri için $(g \circ 
 $\partial z = 0$ ise $\partial f(z) = f(\partial z) = 0$ olur. $z = \partial c$ ise $f(z) = f(\partial c) = \partial f(c)$ olur. Demek ki $f_n$, $Z_n(C)$'yi $Z_n(D)$'nin içine ve $B_n(C)$'yi $B_n(D)$'nin içine gönderir ve bölüm grupları arasında bir homomorfizma indükler. Bileşkeler için iki formül de temsilciler üzerinde geçerlidir: $(g \circ f)_*[z] = [g(f(z))] = g_* f_* [z]$.
 :::
 
+::: lean prop:shom-chain-map-homology
+:::
+
 ## Zincir homotopileri
 
 İki zincir dönüşümü, eşit olmadan homolojide aynı dönüşümü indükleyebilir. Bunun cebirsel nedeni bir zincir homotopisidir. Kısım 6.5, uzaylar arasındaki dönüşümlerin her homotopisinden bir zincir homotopisi kurar.
@@ -53,6 +62,9 @@ $$ \partial_{n+1} \circ s_n + s_{n-1} \circ \partial_n = g_n - f_n \qquad \text{
 Böyle bir homotopi varsa $f$ ve $g$ zincir homotoptur.
 :::
 
+::: lean def:shom-chain-homotopy
+:::
+
 $s_n$ dönüşümleri dereceyi bir artırır, dolayısıyla bir zincir dönüşümü değildir. @eq:shom-chain-homotopy eşitliğinin iki teriminin her biri bir $C_n \to D_n$ bileşkesidir.
 
 ::: proposition prop:shom-chain-homotopy (Zincir homotop dönüşümler homolojide aynıdır)
@@ -61,6 +73,9 @@ $f, g \colon C \to D$ zincir homotop ise her $n$ için $f_* = g_* \colon H_n(C) 
 
 ::: proof
 $z$ bir $n$-çevrim olsun. O zaman $\partial z = 0$'dır, dolayısıyla @eq:shom-chain-homotopy eşitliği $g(z) - f(z) = \partial s(z) + s(\partial z) = \partial s(z)$ verir. Bu bir sınırdır, dolayısıyla $[g(z)] = [f(z)]$ olur.
+:::
+
+::: lean prop:shom-chain-homotopy
 :::
 
 Zincir homotopisi, $C$'den $D$'ye giden zincir dönüşümleri üzerinde bir denklik bağıntısıdır. Bir $f \colon C \to D$ zincir dönüşümü, iki özelliği olan bir $g \colon D \to C$ zincir dönüşümü varsa bir zincir homotopi denkliğidir. $g \circ f$ dönüşümü $C$'nin birim dönüşümüne, $f \circ g$ ise $D$'nin birim dönüşümüne zincir homotoptur. O zaman @prop:shom-chain-map-homology ve @prop:shom-chain-homotopy gereğince $g_* f_*$ ve $f_* g_*$ birim dönüşümlerdir. Demek ki $f_*$ her derecede bir izomorfizmadır.

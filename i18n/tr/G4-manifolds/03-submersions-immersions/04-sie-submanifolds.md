@@ -1,7 +1,7 @@
 ---
 title: Gömülü altmanifoldlar
 source: content/G4-manifolds/03-submersions-immersions/04-sie-submanifolds.md
-source_hash: "b26fde05"
+source_hash: "5dfd6352"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,12 +60,15 @@ Demek ki “gömülü altmanifold” alt kümenin bir özelliğidir, ek bir veri
 
 Gömmelerin görüntüleri temel örneklerdir. $F \colon P \to M$ bir pürüzsüz gömme olsun. O zaman $F(P)$, $M$'nin $P$ ile aynı boyutlu bir gömülü altmanifoldudur ve $F$, $P$'nin $F(P)$ üzerine bir difeomorfizmasıdır. Bunu görmek için $P$'nin yapısını $F$ homeomorfizması aracılığıyla $F(P)$'ye taşıyın. Bu yapıda $F \colon P \to F(P)$ bir difeomorfizmadır ve $F(P)$'nin içerme dönüşümü, $F$ ile ters difeomorfizmanın bileşkesidir; dolayısıyla bir daldırmadır ve görüntüsü üzerine bir homeomorfizmadır. @thm:sie-proper-embedding gereğince, @sec:sie-embeddings kısmındaki $X(S^1 \times S^1) \subseteq \mathbb{R}^3$ simidi bir gömülü altmanifolddur.
 
-::: proposition prop:sie-graph (Grafikler gömülü altmanifolddur) {lean="none: this library has not stated it yet"}
+::: proposition prop:sie-graph (Grafikler gömülü altmanifolddur)
 $U \subseteq \mathbb{R}^m$ açık ve $f \colon U \to \mathbb{R}^n$ pürüzsüz olsun. $\Gamma(f) = \{ (\mathbf{x}, f(\mathbf{x})) : \mathbf{x} \in U \}$ grafiği, $\mathbb{R}^{m+n}$'nin $m$ boyutlu bir gömülü altmanifoldudur.
 :::
 
 ::: proof
 $\varphi(\mathbf{x}, \mathbf{y}) = (\mathbf{x}, \mathbf{y} - f(\mathbf{x}))$ dönüşümü, $U \times \mathbb{R}^n$'den kendi üzerine bir difeomorfizmadır ve tersi $(\mathbf{x}, \mathbf{z}) \mapsto (\mathbf{x}, \mathbf{z} + f(\mathbf{x}))$'dir. $\Gamma(f)$'yi $U \times \{\mathbf{0}\}$ üzerine gönderir. Demek ki $\Gamma(f)$'nin tamamını kapsayan bir dilim haritasıdır ve @thm:sie-slice-chart uygulanır.
+:::
+
+::: lean prop:sie-graph
 :::
 
 Grafiğin $\hat\varphi$ haritası, $(\mathbf{x}, f(\mathbf{x})) \mapsto \mathbf{x}$ izdüşümüdür; bu, @prop:smf-graph-charts içindeki haritadır. Yani Bölüm 1'deki yapı, biricik gömülü yapıdır. Aynısı küre için de geçerlidir. $S^2$'nin $\{ z > 0 \}$ üst yarım küresi, açık disk üzerinde $\sqrt{1 - x^2 - y^2}$ fonksiyonunun grafiğidir. Böylece $S^2$'nin her noktasının bir dilim haritası vardır ve @thm:smf-sphere içindeki yapı, gömülü yapıdır.

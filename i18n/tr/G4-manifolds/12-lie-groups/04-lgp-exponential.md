@@ -1,7 +1,7 @@
 ---
 title: Üstel dönüşüm
 source: content/G4-manifolds/12-lie-groups/04-lgp-exponential.md
-source_hash: "2a0072e8"
+source_hash: "5862ffd7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ $e$'nin bir komşuluğunda tanımlı olan, $\exp$'in $e$ yakınındaki tersine $
 
 $SO(3)$ içinde üstel dönüşümün kapalı bir biçimi vardır.
 
-::: proposition prop:lgp-rodrigues (Rodrigues formülü) {lean="none: this library has not stated it yet"}
+::: proposition prop:lgp-rodrigues (Rodrigues formülü)
 Bir birim vektör $\mathbf{n}$ ve $t \in \mathbb{R}$ için, $K = \hat{\mathbf{n}}$ olmak üzere,
 $$ \exp(tK) = e^{tK} = I + \sin t \, K + (1 - \cos t) \, K^2 = R(\mathbf{n}, t) . $$ {#eq:lgp-rodrigues}
 Dolayısıyla $\exp \colon \mathfrak{so}(3) \to SO(3)$ örtendir ve $SO(3)$'ün tek parametreli alt grupları, sabit bir eksen etrafında sabit bir $c$ hızıyla yapılan $t \mapsto R(\mathbf{n}, ct)$ dönmeleridir.
@@ -63,6 +63,9 @@ Dolayısıyla $\exp \colon \mathfrak{so}(3) \to SO(3)$ örtendir ve $SO(3)$'ün 
 $\mathbf{x} \in \mathbb{R}^3$ için $K^2 \mathbf{x} = \mathbf{n} \times (\mathbf{n} \times \mathbf{x}) = (\mathbf{n} \cdot \mathbf{x}) \mathbf{n} - \mathbf{x}$. Dolayısıyla $K^2 = \mathbf{n}\mathbf{n}^{\mathsf{T}} - I$ ve $K\mathbf{n} = \mathbf{0}$ olduğundan $K^3 = K\mathbf{n}\mathbf{n}^{\mathsf{T}} - K = -K$. O zaman $K^{2m+1} = (-1)^m K$ ve $K^{2m+2} = (-1)^m K^2$ olur ve @def:matrix-exponential içindeki seri ikiye ayrılır:
 $$ e^{tK} = I + \Big( t - \frac{t^3}{3!} + \frac{t^5}{5!} - \cdots \Big) K + \Big( \frac{t^2}{2!} - \frac{t^4}{4!} + \cdots \Big) K^2 = I + \sin t \, K + (1 - \cos t) \, K^2 . $$
 Bu, @eq:smf-rodrigues içindeki $R(\mathbf{n}, t)$, yani $\mathbf{n}$ etrafında $t$ kadar dönmedir. @lem:smf-axis gereğince her dönme bir $R(\mathbf{n}, \theta)$'dır, dolayısıyla $\exp$ örtendir. $\mathfrak{so}(3)$'ün her elemanı bir birim $\mathbf{n}$ için $cK$'dır ve $\exp(t cK) = R(\mathbf{n}, ct)$.
+:::
+
+::: lean prop:lgp-rodrigues
 :::
 
 Bölüm 1 bu formülle @eq:smf-rodrigues olarak, verilen bir eksen ve açıyla tanımlı bir dönme biçiminde karşılaşmıştı. Şimdi formül $\theta \hat{\mathbf{n}}$ çarpık simetrik matrisinin üstelidir, dolayısıyla her dönme bir tek parametreli alt grup üzerindedir. Bu formüle **Rodrigues formülü** (Rodrigues' formula) denir [@rodrigues1840]. @prop:smf-so3-ball içindeki yuvarda $\mathbf{v}$ noktası $R(\mathbf{v}/\lVert \mathbf{v} \rVert, \lVert \mathbf{v} \rVert) = \exp(\hat{\mathbf{v}})$ dönmesini temsil eder. Yani yuvar, $\exp$'in uzunluğu en çok $\pi$ olan vektörler üzerindeki görüntüsüdür. Bir tek parametreli alt grup bir çap boyunca ilerler, bir sınır noktasında yuvardan çıkar ve aynı dönmeyi temsil eden karşıt noktadan geri girer (@fig:lgp-exponential).
@@ -77,7 +80,7 @@ Bölüm 1 bu formülle @eq:smf-rodrigues olarak, verilen bir eksen ve açıyla t
 
 Kompakt olmayan gruplarda, grup bağlantılı olsa bile $\exp$ bazı elemanları kaçırabilir.
 
-::: proposition prop:lgp-sl2-not-onto (SL(2, R)'nin üstel dönüşümü örten değildir) {lean="none: this library has not stated it yet"}
+::: proposition prop:lgp-sl2-not-onto (SL(2, R)'nin üstel dönüşümü örten değildir)
 Her $X \in \mathfrak{sl}(2, \mathbb{R})$ için $\operatorname{tr} e^X \ge -2$ olur ve eşitlik yalnızca $e^X = -I$ ise sağlanır. Dolayısıyla
 $$ g = \begin{pmatrix} -2 & 0 \\ 0 & -1/2 \end{pmatrix} \in SL(2, \mathbb{R}) $$
 matrisi, hiçbir $X \in \mathfrak{sl}(2, \mathbb{R})$ için $\exp(X)$ değildir.
@@ -85,6 +88,9 @@ matrisi, hiçbir $X \in \mathfrak{sl}(2, \mathbb{R})$ için $\exp(X)$ değildir.
 
 ::: proof
 İzi $0$ olan $2 \times 2$ bir matris, Cayley-Hamilton teoremi gereğince $X^2 = -\det(X) I$ eşitliğini sağlar. $\delta = -\det X$ olsun, yani $X^2 = \delta I$. Seriyi üç durumda toplayın. $\delta = \mu^2 > 0$ ise çift ve tek kuvvetler $e^X = \cosh\mu \, I + \frac{\sinh\mu}{\mu} X$ verir ve bunun izi $2\cosh\mu \ge 2$'dir. $\delta = 0$ ise $e^X = I + X$ olur ve izi $2$'dir. $\delta = -\omega^2 < 0$ ise $e^X = \cos\omega \, I + \frac{\sin\omega}{\omega} X$ olur ve izi $2\cos\omega \ge -2$'dir. Eşitlik için $\cos\omega = -1$ gerekir, dolayısıyla $\sin\omega = 0$ ve $e^X = -I$. $g$ matrisinin izi $-5/2 < -2$'dir.
+:::
+
+::: lean prop:lgp-sl2-not-onto
 :::
 
 $SL(2, \mathbb{R})$ bağlantılıdır, dolayısıyla @lem:lgp-generated gereğince $\exp$'in görüntüsü yine de onu üretir. Burada $g = (-I) \operatorname{diag}(2, 1/2) = \exp(\pi F') \exp\big( (\ln 2) H \big)$ olur. Bu eşitlikte $F' = E - F$ ve $H$, @eq:lgp-sl2-brackets içindeki matrislerdir. Yani $g$, iki üstelin çarpımıdır. @fig:lgp-sl2 boşluğu gösterir.

@@ -1,7 +1,7 @@
 ---
 title: Bir itmeden sonra sayma
 source: content/G9-differential-topology/02-transversality/09-trnv-computing.md
-source_hash: "06f20686"
+source_hash: "d0567dfa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Girdi: merkezi $c$ olan bir $B$ kutusu ile $F(c)$'nin ve $DF(B)$'nin kuşatmalar
 
 1. $DF(B)$'nin kuşatmasının orta noktalarından oluşan matrisi alın ve onun yaklaşık bir tersi olan $Y$'yi kayan noktalı sayılarla hesaplayın. Tersinir her $Y$ kabul edilir.
 2. Şu kümeyi içeren bir kutu hesaplayın:
-$$ K(B) = c - Y F(c) + \bigl( I - Y \, DF(B) \bigr) (B - c) . $$ {#eq:trnv-krawczyk}
+$$ K(B) = c - Y F(c) + \bigl( I - Y \, DF(B) \bigr) (B - c) . $$
 
 Çıktı: $K(B)$, $B$'nin içinde (iç noktalarının kümesinde) kalıyorsa “tek bir sıfır var ve bu sıfır transversal”. $K(B)$ ile $B$'nin ortak noktası yoksa “sıfır yok”. Diğer durumlarda “karar yok”.
 :::

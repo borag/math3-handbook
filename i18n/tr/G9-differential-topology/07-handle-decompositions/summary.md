@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/G9-differential-topology/07-handle-decompositions/summary.md
-source_hash: "8f61df5e"
+source_hash: "05dc45c1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 - $\lambda$ indeksli bir kritik noktayı geçmek, $\lambda$ indeksli bir kulp yapıştırmaktır (@thm:hndl-morse). Bu yüzden $\partial W = V \sqcup V'$ olan her kompakt manifoldun $V$'ye göre bir kulp ayrışımı vardır (@cor:hndl-existence) ve her ayrışım bir Morse fonksiyonundan gelir (@prop:hndl-function).
 - Kulplar indekslerinin sırasıyla, aynı indeksli bütün kulplar da aynı anda yapıştırılabilir (@thm:hndl-rearrangement). Yukarıdan okunduğunda $\lambda$ indeksli bir kulp, $n - \lambda$ indeksli bir kulptur (@prop:hndl-dual). Bağlantılı bir manifoldda bir 0-kulp yeterlidir ya da hiç gerekmez (@prop:hndl-one-zero-handle).
 - Sıralı bir ayrışımın zincir kompleksinin her kulp için bir üreteci vardır ve matrislerinin elemanları, yapıştırma küreleri ile kuşak kürelerinin $S_\beta \cdot B_\alpha$ kesişim sayılarıdır. Homolojisi $H_*(W, V; \mathbb{Z})$'dir (@thm:hndl-boundary-operator).
-- Dual ayrışımın matrisleri, işaretler farkıyla, devrik matrislerdir. Bu, $H_k(W, V) \cong H^{n-k}(W, V')$ olduğunu ispatlar (@thm:hndl-duality).
+- Dual ayrışımın matrisleri, işaretler farkıyla, devrik matrislerdir. Bu, yönlendirilmiş bir $W$ için $H_k(W, V) \cong H^{n-k}(W, V')$ olduğunu ispatlar (@thm:hndl-duality).
 - Sınırı olan kompakt yönlendirilmiş bir $4k$-manifoldun bir kesişim formu ve bir imzası vardır (@def:hndl-form-boundary). Sınırın her bileşeni bir kürenin homolojisine sahipse form unimodülerdir (@prop:hndl-radical).
 - Bir kulbun başka bir kulp üzerinden kaydırılması, bir matrisin bir sütununu başka bir sütununa ekler ve sonraki matrisin satırlarına ters adımı uygular (@prop:hndl-slide). Standart bir kulp çifti eklenebilir ya da çıkarılabilir (@prop:hndl-standard-pair).
 - Kaydırmalar kapalı yüzeyleri sınıflandırır. Burulmuş bir şerit, iç içe geçmiş iki düz şeridi burulmuş iki şeride dönüştürür (@lem:hndl-three-bands, @thm:hndl-surfaces).

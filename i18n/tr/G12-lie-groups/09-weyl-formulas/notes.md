@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/G12-lie-groups/09-weyl-formulas/notes.md
-source_hash: "61da97f6"
+source_hash: "ed699724"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Diaconis ve Shahshahani rastgele matrislerin izlerinin limitini buldu [@diaconis
 
 ## Başka kitaplar
 
-[@broeckertomdieck1985], [@hall2015], [@knapp2023] ve [@bump2013] integral formülünü ve karakter formülünü içerir. A9, Bölüm 11 ve 12 cebirsel yanı içerir. A8, Bölüm 8 Schur polinomlarını, tabloları ve simetrik grubu, A20 ise kristalleri ele alır.
+[@broeckertomdieck1985], [@hall2015], [@knapp2023] ve [@bump2013] integral formülünü ve karakter formülünü içerir. A9, Bölüm 11 ve 12 cebirsel yanı içerir. A8, Bölüm 8 Schur polinomlarını, tabloları ve simetrik grubu, A31 ise kristalleri ele alır.
 
 Mathlib'de Haar ölçüsü ve bir kök sisteminin Weyl grubu vardır, ama Weyl karakter formülü yoktur [@mathlib2026].
 

@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/G13-schemes/00-front/01-g13-how-to-use.md
-source_hash: "1b5b7122"
+source_hash: "0586c7ab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
 4. Kısımlar. Yeni bir fikir önce sayılarla bir örnekte görülür. Sonra tanımlar, tam ispatlı teoremler ve daha fazla örnek gelir. Morfizmaların bir özelliğinin tanımı, afin parçalar üzerinde bir testle, bir örnekle ve bu özelliği taşımayan bir morfizmayla birlikte gelir. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla algoritmalar verir. Örnekler, bir denklemin asallar üzerindeki lifleri, bir rasyonel noktanın indirgemeleri, bir düz limitin ideali ve bir Grassmann varyetesinin sonlu bir cisim üzerindeki noktalarıdır. Programlar kitabın kaynağındaki `examples/G13` klasöründedir; yanlarındaki testler sayılarını kontrol eder.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de şemalar, lif çarpımları, değerleme ölçütleri, kuazi koherent demetler ve düz morfizmalar vardır. Her bölüm, teoremlerini, orada bulundukları yerde Mathlib'e bağlar ve hangilerinin orada olmadığını söyler. Her bölümde Lean ile bir alıştırma vardır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de şemalar, lif çarpımları, değerleme ölçütleri, kuazi koherent demetler ve düz morfizmalar vardır. Her bölüm, teoremlerini, orada bulundukları yerde Mathlib'e bağlar ve hangilerinin orada olmadığını söyler. Her bölümde Lean ile bir alıştırma vardır. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular, cevapları bölümün sonunda.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye gittikleri ve başka kitaplar.
 9. Bir özet.

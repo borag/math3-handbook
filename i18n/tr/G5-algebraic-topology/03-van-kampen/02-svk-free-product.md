@@ -1,7 +1,7 @@
 ---
 title: "Serbest çarpımlar"
 source: content/G5-algebraic-topology/03-van-kampen/02-svk-free-product.md
-source_hash: "f352a4d5"
+source_hash: "ee4af083"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $(G_\alpha)_{\alpha \in A}$ bir gruplar ailesi olsun. Bir *kelime*, $m \ge 0$ ol
 
 ::: definition def:svk-free-product (Serbest çarpım)
 $(G_\alpha)_{\alpha \in A}$, $G_\alpha$ grupları ayrık alınmış bir gruplar ailesi olsun. İndirgenmiş kelimelerin $\mathop{\ast}_{\alpha} G_\alpha$ kümesine, $u \cdot v = \operatorname{red}(u v)$ çarpımıyla, yani birleştirilmiş $u v$ kelimesinin indirgenmiş biçimiyle, **serbest çarpım** (free product) denir. İki grup için $G \ast H$ yazarız.
+:::
+
+::: lean def:svk-free-product
 :::
 
 Tanım iki olguya ihtiyaç duyar: $\operatorname{red}$'in anlamlı olması için her kelimenin yalnızca bir indirgenmiş biçimi olmalıdır ve çarpım grup kurallarına uymalıdır. İspat, A3'ün $F(S)$ için verdiği ispattır (@thm:pres-reduced-unique); $s^{\pm 1}$ harflerinin yerini $g \in G_\alpha$ harfleri alır.
@@ -32,6 +35,9 @@ Bir $w = (g_1, \dots, g_m)$ kelimesi için $L_w = L_{g_1} \circ \dots \circ L_{g
 İndirgenmiş $u, v, w$ için $(u \cdot v) \cdot w$ ve $u \cdot (v \cdot w)$ kelimelerinin ikisi de $u v w$ kelimesinin indirgenmiş biçimidir, dolayısıyla eşittirler. Boş kelime birim elemandır. $(g_1, \dots, g_m, g_m^{-1}, \dots, g_1^{-1})$ kelimesi ortadan dışarıya doğru $()$'ye indirgenir. Son olarak $\iota_\alpha(g) \cdot \iota_\alpha(h) = \operatorname{red}((g, h)) = \iota_\alpha(g h)$'dir ve $\iota_\alpha(g) = ()$ yalnızca $g = 1$ için geçerlidir.
 :::
 
+::: lean prop:svk-reduced-words
+:::
+
 $G_\alpha$'yı $\iota_\alpha$ altındaki görüntüsüyle özdeşleştiririz. O zaman indirgenmiş $(g_1, \dots, g_m)$ kelimesi $g_1 g_2 \cdots g_m$ çarpımıdır. Demek ki serbest çarpım, $G_\alpha$'ların birleşimi tarafından üretilir. $1$'den farklı her eleman, her $g_i \neq 1$ olmak ve komşu çarpanlar farklı gruplardan gelmek üzere, tek bir biçimde $g_1 \cdots g_m$ çarpımıdır. Bu, elemanın *normal biçimidir*.
 
 Devirli grupların bir serbest çarpımı için normal biçim, A3'ün serbest gruplar için yaptığı gibi (@alg:pres-reduce), kelimenin üzerinden bir kez geçerek bulunur. $s_j$, mertebesi $n_j$ olan devirli bir grubu üretsin; grup sonsuzsa $n_j = 0$ olsun. Bir *hece*, $s_j^e \neq 1$ olan bir $s_j^e$ kuvvetidir ve $n_j > 0$ olduğunda $0 < e < n_j$ alırız.
@@ -48,6 +54,9 @@ Her adım, yığının ve ardından okunmamış harflerin belirttiği elemanı k
 
 ::: theorem thm:svk-free-product-universal (Evrensel özellik)
 $H$ bir grup olsun ve her $\alpha$ için $\varphi_\alpha \colon G_\alpha \to H$ bir homomorfizma olsun. Öyle tek bir $\varphi \colon \mathop{\ast}_{\alpha} G_\alpha \to H$ homomorfizması vardır ki her $\alpha$ için $\varphi \circ \iota_\alpha = \varphi_\alpha$ olur.
+:::
+
+::: lean thm:svk-free-product-universal
 :::
 
 $G_\alpha$'lar ürettiğinden homomorfizma $\varphi(g_1 \cdots g_m) = \varphi_{\alpha_1}(g_1) \cdots \varphi_{\alpha_m}(g_m)$ olmak zorundadır. Bu formülün bir homomorfizma verdiğinin ispatı @exr:svk-universal-proof alıştırmasıdır. Demek ki serbest çarpım, F6'nın bir sunumla bulduğu gibi, gruplar kategorisinde $G_\alpha$'ların koçarpımıdır.
@@ -81,6 +90,9 @@ Serbest çarpım, çarpanlar arasına hiçbir bağıntı koymaz. $G_1$ ve $G_2$ 
 ::: definition def:svk-amalgam (Birleştirilmiş çarpım)
 $i_1 \colon H \to G_1$ ve $i_2 \colon H \to G_2$ homomorfizmalar olsun. $N$, $h \in H$ için $i_1(h)\, i_2(h)^{-1}$ elemanlarının $G_1 \ast G_2$'deki normal kapanışı olsun. $G_1$ ile $G_2$'nin $H$ üzerindeki **birleştirilmiş serbest çarpım**ı (amalgamated free product) şudur:
 $$ G_1 \ast_H G_2 = (G_1 \ast G_2) / N . $$
+:::
+
+::: lean def:svk-amalgam
 :::
 
 Gösterim $i_1$ ve $i_2$ dönüşümlerini gizler, ama grup onlara bağlıdır. $H = 1$ için $N$ grubu aşikârdır ve $G_1 \ast_H G_2 = G_1 \ast G_2$ olur. Grubun kendi evrensel özelliği vardır. $\varphi_1 \colon G_1 \to G$ ve $\varphi_2 \colon G_2 \to G$, $\varphi_1 i_1 = \varphi_2 i_2$ olan homomorfizmalar olsun. @thm:svk-free-product-universal gereğince bunlar bir $G_1 \ast G_2 \to G$ homomorfizması verir. Bu homomorfizma her $i_1(h) i_2(h)^{-1}$'i, dolayısıyla $N$'yi birim elemana gönderir. @prop:hom-universal gereğince bölüm grubuna tek bir biçimde geçer. Demek ki $G_1 \ast_H G_2$, F6 anlamında, gruplar kategorisinde $i_1$ ve $i_2$'nin ileri itmesidir.

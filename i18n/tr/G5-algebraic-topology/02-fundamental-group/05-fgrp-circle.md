@@ -1,7 +1,7 @@
 ---
 title: "Çember"
 source: content/G5-algebraic-topology/02-fundamental-group/05-fgrp-circle.md
-source_hash: "c912db2d"
+source_hash: "d327a0f4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $Z$ bağlantılı bir uzay olsun ve $u, v \colon Z \to \mathbb{R}$ aynı $f \col
 Her $z$ için $p(u(z)) = p(v(z))$ olur, dolayısıyla $u(z) - v(z)$ bir tam sayıdır. $n$, bunun bir $z_0$ noktasındaki değeri olsun. $u - v = n$ olan küme, $(n - \frac12, n + \frac12)$ açık aralığının sürekli $u - v$ dönüşümü altındaki ters görüntüsüdür, bu yüzden açıktır. Aynı zamanda $[n - \frac12, n + \frac12]$ kapalı aralığının ters görüntüsüdür, bu yüzden kapalıdır. Boş değildir, dolayısıyla @prop:tcon-clopen gereğince $Z$'dir.
 :::
 
+::: lean lem:fgrp-unique-lift
+:::
+
 Önce karenin dönüşümlerini, küçük karelerden oluşan bir ızgara üzerinde yükseltiriz. Yollar bu durumda özel bir hâldir.
 
 ::: proposition prop:fgrp-homotopy-lifting (Homotopi yükseltme)
@@ -40,6 +43,9 @@ $F^{-1}(U_+)$ ve $F^{-1}(U_-)$ kümeleri kompakt karenin bir açık örtüsünü
 $A$, tamamlanmış karelerin birleşimi olsun; $A$ üzerinde sürekli olan ve $\tilde{F}(0, 0) = \tilde{x}_0$ koşulunu sağlayan bir $\tilde{F}$ yükseltmesi bulunsun. $S = S_{ij}$ sıradaki kare olsun ve $F(S) \subseteq U$ olsun; burada $U$, $U_+$ ya da $U_-$'dir. $S \cap A$ kümesi $S$'nin alt kenarı, sol kenarı ya da bu ikisinin birleşimidir, dolayısıyla bağlantılıdır. $\tilde{F}$ altındaki görüntüsü bağlantılıdır ve $p^{-1}(U)$ içindedir, bu yüzden ayrık açık aralıklardan birinin içindedir; bu aralığa $J$ deyin. İlk kare için $A$ boştur ve $J$, $\tilde{x}_0$'ı içeren aralıktır. $\ell_J \colon U \to J$, $p$'nin $J$ üzerindeki tersi olsun ve $S$ üzerinde $\tilde{F} = \ell_J \circ F$ alın. $S \cap A$ üzerinde eski ve yeni değerler, aynı noktanın $J$ içindeki yükseltmeleridir ve $p$, $J$ üzerinde birebirdir. Bu yüzden değerler aynıdır. Hem $A$ hem $S$ kapalıdır, dolayısıyla @thm:tmap-pasting gereğince $\tilde{F}$, $A \cup S$ üzerinde süreklidir. $N^2$ adım sonra $\tilde{F}$ bütün kare üzerinde tanımlıdır.
 :::
 
+::: lean prop:fgrp-homotopy-lifting
+:::
+
 ::: figure fig:fgrp-lifting-square {fig=g5-fgrp-lifting-square width=0.9}
 Bir ızgara üzerinde homotopi yükseltme. (a) $4 \times 4$ küçük kareye bölünmüş ve yükseltme sırasıyla numaralanmış $I \times I$ karesi. Gölgeli kareler tamamlanmıştır. Sırada $7$ numaralı kare, yani $S_{21}$ vardır; alt ve sol kenarları zaten yükseltilmiştir. (b) $F$, $S_{21}$'i $U_+$ yayına gönderir. $U_+$ üzerinde doğru ayrık aralıklara ayrılır ve karenin yükseltmesi, alt ve sol kenarlarının yükseltmesini içeren aralığa gider.
 :::
@@ -52,10 +58,16 @@ $f \colon I \to S^1$ bir yol olsun ve $\tilde{x}_0 \in \mathbb{R}$, $p(\tilde{x}
 $F(s, t) = f(s)$ alın; bu, $F(0, 0) = p(\tilde{x}_0)$ olan bir $I \times I \to S^1$ dönüşümüdür. @prop:fgrp-homotopy-lifting gereğince $\tilde{F}(0, 0) = \tilde{x}_0$ olan bir $\tilde{F}$ yükseltmesi vardır. O zaman $\tilde{f}(s) = \tilde{F}(s, 0)$, $f$'nin $\tilde{f}(0) = \tilde{x}_0$ olan bir yükseltmesidir. $I$ bağlantılı olduğundan @lem:fgrp-unique-lift gereğince başka yükseltme yoktur.
 :::
 
+::: lean prop:fgrp-path-lifting
+:::
+
 ## Derece
 
 ::: definition def:fgrp-loop-degree (Çemberdeki bir ilmeğin derecesi)
 $f$, $S^1$'de bir ilmek ve $\tilde{f}$, $f$'nin bir yükseltmesi olsun. $\deg f = \tilde{f}(1) - \tilde{f}(0)$ sayısına, çemberdeki $f$ için **ilmeğin derecesi** (degree of a loop) denir.
+:::
+
+::: lean def:fgrp-loop-degree
 :::
 
 $p(\tilde{f}(1)) = f(1) = f(0) = p(\tilde{f}(0))$ olduğundan $\deg f$ sayısı bir tam sayıdır. İki yükseltme bir sabitle ayrıldığından (@lem:fgrp-unique-lift) yükseltmeye bağlı değildir. @eq:fgrp-omega içindeki ilmekler için $s \mapsto n s$, $\omega_n$'nin bir yükseltmesidir, bu yüzden $\deg \omega_n = n$ olur. @fig:fgrp-helix içindeki ilmeğin derecesi $2$'dir.
@@ -76,6 +88,9 @@ $[f] \mapsto \deg f$ kuralı bir $\deg \colon \pi_1(S^1, (1, 0)) \to \mathbb{Z}$
 
 ::: proof
 $(1, 0)$'daki ilmekler arasındaki bir yol homotopisi @lem:fgrp-degree-homotopy lemmasının koşulunu sağlar. Bu yüzden $\deg$, sınıflar üzerinde iyi tanımlıdır. $f$ ve $g$, $(1, 0)$'da ilmekler olsun ve $\tilde{f}$ ile $\tilde{g}$, bunların $0$'dan başlayan yükseltmeleri olsun. O zaman $\tilde{f}(1) = \deg f$ bir tam sayıdır. $s \le \frac12$ için $\tilde{f}(2s)$'ye, $s \ge \frac12$ için $\deg f + \tilde{g}(2s - 1)$'e eşit olan yol süreklidir ve $p(\deg f + x) = p(x)$ olduğundan $f \cdot g$'yi yükseltir. Bu yol $\deg f + \deg g$'de biter, dolayısıyla $\deg$ bir homomorfizmadır. $\deg \omega_n = n$ olduğundan örtendir. $\deg f = 0$ olsun. O zaman $\tilde{f}$, $\mathbb{R}$'de $0$'daki bir ilmektir ve $H(s, t) = (1 - t) \tilde{f}(s)$, $\tilde{f}$'den sabit ilmeğe bir yol homotopisidir. Demek ki $p \circ H$, $f$'den $c_{(1, 0)}$'a bir yol homotopisidir ve çekirdek aşikârdır.
+:::
+
+::: lean thm:fgrp-circle
 :::
 
 @thm:fgrp-basepoint gereğince çemberin her noktasındaki grup $\mathbb{Z}$'dir, dolayısıyla $S^1$ basit bağlantılı değildir. @cor:fgrp-contractible gereğince büzülebilir de değildir ve bu, Bölüm 1'in bir iddiasını karara bağlar. Demek ki @ex:htpy-letters örneğindeki, O gibi çember harfleri büzülebilir değildir ve $S^1$'in birim dönüşümü sıfıra homotop değildir. $x \mapsto x / |x|$ radyal retraksiyonu, $\mathbb{R}^2 \setminus \{ 0 \}$'dan $S^1$'e bir homotopi denkliğidir (@prop:htpy-punctured-space), bu yüzden $\pi_1(\mathbb{R}^2 \setminus \{ 0 \}) \cong \mathbb{Z}$ olur. $\mathbb{R}^2 \setminus \{ 0 \}$'daki bir $\gamma$ ilmeği için $\deg(\gamma / |\gamma|)$ sayısına $\gamma$'nın $0$ etrafındaki derecesi deriz ve bunu $\deg \gamma$ ile yazarız.

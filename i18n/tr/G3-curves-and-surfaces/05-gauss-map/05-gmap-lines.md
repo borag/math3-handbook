@@ -1,7 +1,7 @@
 ---
 title: Eğrilik çizgileri ve asimptotik eğriler
 source: content/G3-curves-and-surfaces/05-gauss-map/05-gmap-lines.md
-source_hash: "ad19ab96"
+source_hash: "1f42ac58"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ $S$'nin $\mathbf{p}$ noktasındaki **Dupin göstergesi** (Dupin indicatrix), $II
 ::: lean def:gmap-dupin
 :::
 
-::: proposition prop:gmap-dupin (Göstergenin biçimi)
+::: proposition prop:gmap-dupin (Göstergenin biçimi) {lean="none: this library has only the planar point and the distances on the rays, not the shapes of parts 1 to 3"}
 $\mathbf{w}$ vektörünü asli doğrultularda $\mathbf{w} = \xi\,\mathbf{e}_1 + \eta\,\mathbf{e}_2$ diye yazın. O zaman gösterge $k_1\xi^2 + k_2\eta^2 = \pm 1$ kümesidir ve:
 
 1. eliptik bir noktada, asli doğrultular boyunca yarı eksenleri $1/\sqrt{\lvert k_1 \rvert}$ ve $1/\sqrt{\lvert k_2 \rvert}$ olan bir elipstir;
@@ -104,9 +104,6 @@ $k_n(\mathbf{T}) \ne 0$ olan bir $\mathbf{T}$ birim vektörü için gösterge, $
 
 ::: proof
 @thm:gmap-euler ile $II(\xi\mathbf{e}_1 + \eta\mathbf{e}_2) = k_1\xi^2 + k_2\eta^2$ olur. Eliptik bir noktada $k_1$ ve $k_2$ aynı işaretlidir, bu yüzden iki denklemden birinin çözümü yoktur, diğeri bir elipstir. Hiperbolik bir noktada iki denklem, asimptotları $k_1\xi^2 + k_2\eta^2 = 0$ olan hiperboller verir. Bunlar @prop:gmap-asymptotic içindeki asimptotik doğrultulardır. Parabolik bir noktada, diyelim $k_2 = 0 \ne k_1$, küme $\xi = \pm 1/\sqrt{\lvert k_1 \rvert}$ olur. Düzlemsel bir noktada $II = 0$'dır. Son olarak $II(r\mathbf{T}) = r^2 k_n(\mathbf{T})$ ve bu, $r = 1/\sqrt{\lvert k_n(\mathbf{T}) \rvert}$ için $\pm 1$'dir.
-:::
-
-::: lean prop:gmap-dupin
 :::
 
 Göstergenin doğrudan bir anlamı vardır. @eq:gmap-height gereğince, $T_{\mathbf{p}}S$'ye paralel ve küçük bir $\varepsilon$ yüksekliğindeki düzlem, $S$'yi $\mathbf{p}$ yakınında $\frac12 II_{\mathbf{p}}(\mathbf{w}) = \varepsilon$ kümesine yakın bir eğri boyunca keser. Bu, göstergenin $\sqrt{2\lvert\varepsilon\rvert}$ ile ölçeklenmiş hâlidir: $\varepsilon > 0$ iken $+1$'li kısım, $\varepsilon < 0$ iken $-1$'li kısımdır. Yani gösterge, @fig:gmap-dupin içindeki resimde olduğu gibi, yüzeyin teğet düzlemine paralel ince dilimlerinin biçimidir.

@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/G2-classical-geometry/11-disc-half-plane/notes.md
-source_hash: "a8a8d68b"
+source_hash: "1c90d21d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Harold Coxeter diskin döşemelerini çizdi, Maurits Escher de dört Circle Limi
 
 ## Buradan nereye
 
-Bölüm 12, doğruların kiriş olduğu Klein modelini kurar ve düzlemin üç geometrisini Klein programına yerleştirir. N5, Möbius dönüşümlerini Riemann küresinin holomorf birebir örten dönüşümleri olarak inceler, @prop:pdh-distance-disc önermesindeki uzaklık için Schwarz-Pick lemmasını ispatlar ve Kısım 11.6'daki modüler grubu kullanır. G3 yarı düzlemi, sabit $-1$ eğrilikli $(dx^2 + dy^2)/y^2$ metriğine sahip yüzey olarak bulur; G25 ise süreksiz etki eden izometri gruplarını ve bunların verdiği yüzeyleri inceler.
+Bölüm 12, doğruların kiriş olduğu Klein modelini kurar ve düzlemin üç geometrisini Klein programına yerleştirir. N5, Möbius dönüşümlerini Riemann küresinin holomorf birebir örten dönüşümleri olarak inceler, @prop:pdh-distance-disc önermesindeki uzaklık için Schwarz-Pick lemmasını ispatlar ve Kısım 11.6'daki modüler grubu kullanır. G3 yarı düzlemi, sabit $-1$ eğrilikli $(dx^2 + dy^2)/y^2$ metriğine sahip yüzey olarak bulur; G6 ise süreksiz etki eden izometri gruplarını ve bunların verdiği yüzeyleri inceler.
 
 ## Başka kitaplar
 

@@ -1,7 +1,7 @@
 ---
 title: "CW kompleksleri"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/02-cw-complexes.md
-source_hash: "03a2d20f"
+source_hash: "dbce8c18"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,12 +20,18 @@ Bir **CW kompleksi** (CW complex), üç koşulu sağlayan bir $X^0 \subseteq X^1
 $X^n$ uzayı $X$'in **$n$-iskeleti**dir ($n$-skeleton). Bir $n$ için $X = X^n$ ise böyle en küçük $n$, $X$'in *boyutudur*. Hepsi birlikte sonlu sayıda hücresi varsa kompleks *sonludur*.
 :::
 
+::: lean def:cw-complex
+:::
+
 Koşul 3'teki topoloji, iskeletlerin *zayıf topolojisidir*. $X = X^n$ ise koşul 3 kendiliğinden sağlanır, çünkü $F \cap X^n = F$ olur. Demek ki bu koşul yalnızca $X$'in her boyutta hücreleri olduğunda önemlidir.
 
 Bir CW kompleksi kurmak için $J_n$ kümelerini ve $\varphi_\alpha$ dönüşümlerini her seferinde bir boyut olmak üzere seçer, sonra birleşime zayıf topolojiyi veririz. @sec:cw-examples kısmındaki simitte $J_0$, $J_1$ ve $J_2$'nin $1$, $2$ ve $1$ elemanı vardır. $S^n$ küresinin iki yapısı vardır: bir $0$-hücre ve bir $n$-hücre, ya da $n$'ye kadar her boyutta iki hücre. Topolojik çizge (@def:svk-graph), boyutu en çok $1$ olan bir CW kompleksidir.
 
 ::: definition def:cw-characteristic-map (Karakteristik dönüşüm ve yapıştırma dönüşümü)
 $X$ bir CW kompleksi ve $\alpha \in J_n$ olsun. $\alpha$ hücresinin **karakteristik dönüşüm**ü (characteristic map) $\Phi_\alpha \colon D^n \to X$, yapıştırmanın $D^n_\alpha \to X^n$ dönüşümü ile ardından gelen, $X^n$'nin $X$'e içerme dönüşümünün bileşkesidir. Bunun $S^{n-1}$'e kısıtlaması $\varphi_\alpha \colon S^{n-1} \to X^{n-1}$ dönüşümüdür; bu, hücrenin **yapıştırma dönüşümü**dür (attaching map). $e_\alpha = \Phi_\alpha(\operatorname{int} D^n)$ görüntüsü *açık hücre*, $\Phi_\alpha(D^n)$ ise *kapalı hücredir*. Bir $x \in X^0$ $0$-hücresi için açık hücre, kapalı hücre ve $\Phi_x \colon D^0 \to X$'in görüntüsü $x$ noktasıdır.
+:::
+
+::: lean def:cw-characteristic-map
 :::
 
 @lem:cw-attach gereğince $\Phi_\alpha$ dönüşümü $\operatorname{int} D^n$'yi homeomorfizmayla $e_\alpha$ üzerine gönderir ve $e_\alpha$, $X^n$ içinde açıktır. Ama $e_\alpha$'nın $X$ içinde açık olması gerekmez, çünkü ona daha yüksek boyutlu hücreler yapışır. Örneğin simidin $a$ $1$-hücresi $T^2$ içinde açık değildir, çünkü $a$'nın bir noktasının çevresindeki her disk $2$-hücreyle kesişir. Kapalı hücre kompakt bir kümenin görüntüsüdür, bu yüzden kompakttır (@thm:tcpt-image). Süreklilik gereğince $e_\alpha$'nın kapanışı içindedir.
@@ -60,6 +66,9 @@ Simit üzerinde daha ince bir yapı: her birinin iki $0$-hücresi ve iki $1$-hü
 Bir $X$ CW kompleksinin, $X$'in açık hücrelerinin bir birleşimi olan bir $A \subseteq X$ kapalı alt kümesi, $X$'in bir **alt kompleks**idir (subcomplex). O zaman $(X, A)$ çifti bir *CW çiftidir*.
 :::
 
+::: lean def:cw-subcomplex
+:::
+
 @lem:cw-topology gereğince her $X^n$ iskeleti bir alt komplekstir. $S^n$ üzerindeki, her boyutta iki hücreli yapıda, $k \le n$ olan her $S^k$ bir alt komplekstir. Bir çizgenin bir köşesi, bir açık ayrıtla birlikte bir alt kompleks değildir, çünkü kapalı değildir: ayrıtın öteki ucu onun kapanışı içindedir.
 
 $A$ bir alt kompleks ve $e_\alpha \subseteq A$ bir açık $n$-hücre olsun. $\Phi_\alpha(D^n)$ kapalı hücresi $e_\alpha$'nın kapanışı içindedir ve $A$ kapalı olduğundan bu kapanış $A$ içindedir. Özel olarak $\varphi_\alpha$ yapıştırma dönüşümünün değerleri $A^{n-1} = A \cap X^{n-1}$ içindedir. Demek ki $A$'nın hücreleri $A$'nın hücrelerine yapıştırılır. Sonraki sonuç, $A$'nın kendi başına bir CW kompleksi olduğunu söyler.
@@ -72,6 +81,9 @@ $A$, bir $X$ CW kompleksinin bir alt kompleksi olsun ve $A^n = A \cap X^n$ olsun
 $A^0$ kümesi, $X^0$'ın bir alt kümesi olarak ayrık topolojilidir. $n \ge 1$ olsun ve $J'_n \subseteq J_n$, $A$'daki $n$-hücrelerin kümesi olsun. $q \colon X^{n-1} \sqcup \bigsqcup_{J_n} D^n_\alpha \to X^n$ bölüm dönüşümü, son paragraf gereğince, $A^{n-1} \sqcup \bigsqcup_{J'_n} D^n_\alpha$'yı $A^n$ üzerine gönderir. Bu alt küme üzerinde tam olarak, $J'_n$ hücrelerinin $A^{n-1}$'e yapıştırılmasının yapıştırdığı noktaları yapıştırır. Geriye topolojileri karşılaştırmak kalır. $F \subseteq A^n$; $A^{n-1}$ ile ve $\alpha \in J'_n$ olan her $D^n_\alpha$ ile kapalı kümelerde kesişsin. $n$ üzerinde tümevarımla, $A^{n-1}$ kümesi alt uzay topolojisini taşır ve $X^{n-1}$ içinde kapalıdır, bu yüzden $F \cap A^{n-1}$, $X^{n-1}$ içinde kapalıdır. $\beta \in J_n \setminus J'_n$ için $e_\beta$ açık hücresi $A$ ile kesişmez. Bu yüzden $F$'nin $D^n_\beta$ içindeki ters görüntüsü $S^{n-1}$ içindedir ve orada $\varphi_\beta^{-1}(F \cap A^{n-1})$'dir; bu kapalı bir kümedir. @lem:cw-attach lemmasının 3. maddesi gereğince $F$, $X^n$ içinde kapalıdır. Böylece $A^n$, alt uzay topolojisiyle birlikte, yapıştırma uzayıdır ve $X^n$ içinde kapalıdır.
 
 Zayıf topoloji için $F \subseteq A$, her $A^n$ ile $A^n$'nin kapalı bir kümesinde kesişsin. $A^n$, $X^n$ içinde kapalı olduğundan $F \cap X^n = F \cap A^n$ kümesi $X^n$ içinde kapalıdır. Demek ki $F$, $X$ içinde kapalıdır.
+:::
+
+::: lean prop:cw-subcomplex-complex
 :::
 
 ## Projektif uzaylar

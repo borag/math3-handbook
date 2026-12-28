@@ -1,7 +1,7 @@
 ---
 title: Kleiner teoremi
 source: content/G17-geometric-group-theory/03-growth/06-grow-kleiner.md
-source_hash: "1eedc6c1"
+source_hash: "bfdc344e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ |f(xg) - f(x)|^2 \leq k \sum_{i=1}^{k} |f(xg_{i-1}s_i) - f(xg_{i-1})|^2 \leq 
 $x$ ve $xg$'nin her ikisi de $B(R)$ içinde olsun. $xg_{i-1}$ noktasının $x$'e uzaklığı $i - 1$, $xg$'ye uzaklığı en çok $k - i + 1$'dir. Bu sayıların küçük olanı en çok $\frac{k}{2} \leq R$ olur, dolayısıyla $xg_{i-1} \in B(2R)$. Sabit $g$ ve $i$ için $x \mapsto xg_{i-1}$ dönüşümü birebirdir. Bu yüzden bütün bu $x$'ler üzerindeki toplam en çok $k^2 \sum_{B(2R)} |\nabla f|^2 \leq 4R^2 \sum_{B(2R)} |\nabla f|^2$ olur. $b(2R)$ tane $g$ elemanı vardır. $\frac{1}{2b(R)}$ ile çarpın.
 :::
 
-Büyüme polinom ise ve yarıçap iyiyse $b(2R)/b(R)$ çarpanı sınırlıdır. Bir serbest grupta bu çarpan yaklaşık $3^R$'dir ve eşitsizlik pek bir şey söylemez.
+Büyüme polinom ise ve yarıçap iyiyse $b(2R)/b(R)$ çarpanı sınırlıdır. Rankı $2$ olan bir serbest grupta bu çarpan yaklaşık $3^R$'dir ve eşitsizlik pek bir şey söylemez.
 
 ::: lemma lem:grow-reverse-poincare (Harmonik fonksiyonlar için ters eşitsizlik)
 $R \geq 1$ bir tam sayı ve $f \colon G \to \mathbb{R}$ harmonik olsun. O zaman

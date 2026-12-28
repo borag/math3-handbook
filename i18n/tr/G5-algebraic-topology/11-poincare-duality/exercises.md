@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G5-algebraic-topology/11-poincare-duality/exercises.md
-source_hash: "8044485c"
+source_hash: "b378771f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ import Mathlib.Tactic
 example : Matrix.det !![(0 : ℤ), 1; -1, 0] = 1 := by
   sorry
 ```
+:::
+
+::: lean exr:pdual-lean-det
 :::
 
 ::: exercise exr:pdual-rp2 {level=2}

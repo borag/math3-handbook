@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/G9-differential-topology/08-cobordism/notes.md
-source_hash: "a991b318"
+source_hash: "fa4bcdff"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Rokhlin 1951'de her kapalı yönlendirilmiş 3-manifoldun bir sınır olduğunu 
 
 Bölüm 9, $M$'den $M'$'ye giden özel bir $W$ kobordizmine bakar; bu kobordizmde her iki ucun içerme dönüşümleri homotopi denklikleridir. Boyutu en az $5$ olan basit bağlantılı manifoldlar için bu kobordizm bir silindirdir. Bölüm 10, boyutu $7$ olan bazı kürelerin başka bir pürüzsüz yapısı olduğunu göstermek için @thm:cobd-signature ve @eq:cobd-l-genus sonuçlarını kullanır.
 
-G10 bütün boyutlarda homotopi gruplarını tanımlar ve onların daha fazlasını hesaplar. $\pi_{n+1}(S^n)$ ve $\pi_{n+2}(S^n)$ gruplarını başka yöntemlerle verir. @thm:cobd-thom içindeki birebir örten dönüşüm orada, homotopi grupları bir noktanın bir homoloji teorisi olan bir spektrumun ilk örneğidir. G11 Stiefel-Whitney sınıflarını ve Pontryagin sınıflarını kurar ve Grassmann manifoldlarının kohomolojisini hesaplar. Her ikisiyle birlikte kobordizm halkaları hesaplanabilir (@thm:cobd-ring). G28 bizimkinden daha ince bir soru sorar: manifoldlar arasındaki bir dönüşümü cerrahilerle bir homotopi denkliğine dönüştürebilir miyiz? İmza ilk engeldir.
+G10 bütün boyutlarda homotopi gruplarını tanımlar ve onların daha fazlasını hesaplar. $\pi_{n+1}(S^n)$ ve $\pi_{n+2}(S^n)$ gruplarını başka yöntemlerle verir. @thm:cobd-thom içindeki Thom uzayları orada bir spektrumun ilk örneğini oluşturur; bu spektrumun homotopi grupları, bir homoloji teorisinin bir noktadaki değerleridir. G11 Stiefel-Whitney sınıflarını ve Pontryagin sınıflarını kurar ve Grassmann manifoldlarının kohomolojisini hesaplar. Her ikisiyle birlikte kobordizm halkaları hesaplanabilir (@thm:cobd-ring). G28 bizimkinden daha ince bir soru sorar: manifoldlar arasındaki bir dönüşümü cerrahilerle bir homotopi denkliğine dönüştürebilir miyiz? İmza ilk engeldir.
 
 Mathlib [@mathlib2026] bir bordizm teorisinin nesnelerini içerir: `SingularManifold`, bir uzaya giden bir dönüşümle birlikte kapalı bir manifolddur. Mathlib'de kobordizm bağıntısı, $\mathfrak{N}_n$ grupları ve Thom uzayları yoktur. Bir kuadratik formun pozitif ve negatif karelerinin sayıları da vardır: `sigPos` ve `sigNeg`. @exr:cobd-lean alıştırmasının çözümü @lem:cobd-half içindeki cebiri ispatlar.
 

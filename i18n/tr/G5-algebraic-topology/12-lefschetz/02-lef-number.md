@@ -1,7 +1,7 @@
 ---
 title: "Lefschetz sayısı"
 source: content/G5-algebraic-topology/12-lefschetz/02-lef-number.md
-source_hash: "4f2d579b"
+source_hash: "02bf86bd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Katsayıları $\mathbb{Q}$'da olan homoloji, Kısım 9.2'deki homolojidir. $X$ s
 ::: definition def:lef-number (Lefschetz sayısı)
 $X$, $H_k(X; \mathbb{Q})$ rasyonel homoloji grupları sonlu boyutlu olan ve büyük $k$ için sıfır olan bir uzay olsun. Bir $f \colon X \to X$ dönüşümünün **Lefschetz sayısı** (Lefschetz number) şudur:
 $$ L(f) = \sum_{k \ge 0} (-1)^k \operatorname{tr} \big( f_* \colon H_k(X; \mathbb{Q}) \to H_k(X; \mathbb{Q}) \big) . $$ {#eq:lef-number}
+:::
+
+::: lean def:lef-number
 :::
 
 $T_k$ burulma alt grubu olmak üzere $F_k = H_k(X) / T_k$ olsun; bu, rankı $b_k$ olan serbest bir gruptur. $f_*$ dönüşümü $T_k$'yi $T_k$'nin içine gönderir, dolayısıyla $F_k$'nin, $F_k$'nin bir tabanındaki matrisi bir tam sayı matrisi olan bir dönüşümünü indükler. Bu taban $H_k(X) \otimes \mathbb{Q}$'nun da bir tabanıdır ve $f_*$'ın orada matrisi aynıdır. Demek ki $L(f)$, $f_*$'ın $H_k(X)$'lerin serbest kısımları üzerindeki izlerinin alterne toplamıdır ve bir tam sayıdır.

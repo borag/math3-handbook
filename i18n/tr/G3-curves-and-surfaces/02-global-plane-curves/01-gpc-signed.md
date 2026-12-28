@@ -1,7 +1,7 @@
 ---
 title: İşaretli eğrilik ve açı fonksiyonu
 source: content/G3-curves-and-surfaces/02-global-plane-curves/01-gpc-signed.md
-source_hash: "2b5a9eac"
+source_hash: "bab26bdc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ $\mathbf{u}$ ve $J\mathbf{u}$ vektörleri bir ortonormal taban oluşturur ve $\m
 $$ \mathbf{u} = \mathbf{e}(\alpha) \implies \mathbf{w} = \mathbf{e}\big(\alpha + \operatorname{ang}(\mathbf{u}, \mathbf{w})\big) . $$ {#eq:gpc-ang-step}
 $\operatorname{ang}$ fonksiyonu, $\mathbf{u} \cdot \mathbf{w} > 0$ olan ikililer kümesinde süreklidir ve $\operatorname{ang}(\mathbf{u}, \mathbf{u}) = 0$'dır.
 
-::: theorem thm:gpc-lifting (Açı fonksiyonlarının varlığı ve tekliği)
+::: theorem thm:gpc-lifting (Açı fonksiyonlarının varlığı ve tekliği) {lean="none: this library has only the uniqueness of the angle function, not its existence"}
 $K \subseteq \mathbb{R}^m$ kompakt ve dışbükey olsun, $\boldsymbol{\varphi} : K \to S^1$ sürekli olsun, $\mathbf{p}_0 \in K$ olsun ve $\theta_0$, $\boldsymbol{\varphi}(\mathbf{p}_0) = \mathbf{e}(\theta_0)$ olan bir açı olsun. Bu durumda $\boldsymbol{\varphi}$'nin $\theta(\mathbf{p}_0) = \theta_0$ olan tek bir $\theta$ açı fonksiyonu vardır.
 :::
 
@@ -74,9 +74,6 @@ Teklik. $\theta$ ve $\tilde\theta$ böyle iki açı fonksiyonu olsun. Her $\math
 Varlık. @thm:uniform-continuity-rn gereğince $\boldsymbol{\varphi}$, $K$ üzerinde düzgün süreklidir. Bu yüzden $\lVert \mathbf{p} - \mathbf{q} \rVert < \delta$ olduğunda $\lVert \boldsymbol{\varphi}(\mathbf{p}) - \boldsymbol{\varphi}(\mathbf{q}) \rVert < \sqrt{2}$ olacak şekilde bir $\delta > 0$ vardır. Birim vektörler için $\lVert \mathbf{u} - \mathbf{w} \rVert^2 = 2 - 2\,\mathbf{u} \cdot \mathbf{w}$ olduğundan bu durumda $\boldsymbol{\varphi}(\mathbf{p}) \cdot \boldsymbol{\varphi}(\mathbf{q}) > 0$ olur. $K$ kümesi sınırlıdır, çapı örneğin $D$ olsun. $D/n < \delta$ olacak şekilde bir $n$ tam sayısı seçin. $\mathbf{p} \in K$ için $k = 0, \dots, n$ olmak üzere $\mathbf{p}_k = \mathbf{p}_0 + \frac{k}{n}(\mathbf{p} - \mathbf{p}_0)$ olsun. $K$ dışbükey olduğundan bu noktalar $K$ içindedir ve $\lVert \mathbf{p}_k - \mathbf{p}_{k-1} \rVert \le D/n < \delta$ olur. Şunu tanımlayın:
 $$ \theta(\mathbf{p}) = \theta_0 + \sum_{k=1}^{n} \operatorname{ang}\big(\boldsymbol{\varphi}(\mathbf{p}_{k-1}), \boldsymbol{\varphi}(\mathbf{p}_k)\big) . $$
 @eq:gpc-ang-step ve $k$ üzerinden tümevarımla $\boldsymbol{\varphi}(\mathbf{p}_k) = \mathbf{e}(\theta_0 + \text{ilk } k \text{ terim})$ olur, dolayısıyla $\boldsymbol{\varphi}(\mathbf{p}) = \mathbf{e}(\theta(\mathbf{p}))$ olur. Her $\mathbf{p}_k$, $\mathbf{p}$'ye sürekli bağlıdır ve komşu değerlerin her ikilisinin iç çarpımı pozitiftir, bu yüzden her terim $\mathbf{p}$'nin sürekli bir fonksiyonudur. $\mathbf{p} = \mathbf{p}_0$ için bütün terimler $\operatorname{ang}(\mathbf{u}, \mathbf{u}) = 0$'dır, dolayısıyla $\theta(\mathbf{p}_0) = \theta_0$ olur.
-:::
-
-::: lean thm:gpc-lifting
 :::
 
 $[a, b]$ üzerinde regüler bir eğri için teoremi $K = [a, b]$ ile kullanırız. Aynı eğrinin iki açı fonksiyonu bir $2\pi k$ sabitiyle farklıdır, çünkü teklik gereğince her biri $a$'daki değeriyle belirlenir. Açık bir aralıkta da açı fonksiyonları vardır: onları artan bir kompakt aralıklar dizisi üzerinde kurun, teklik gereğince bunlar uyuşur. @sec:gpc-rotation-index kısmı teoremi bir dikdörtgen üzerinde, @sec:gpc-turning-tangents kısmı ise bir üçgen üzerinde kullanır.
@@ -96,7 +93,7 @@ $s_1$'i sabitleyin. $s_1$'e yakın $s$ için $\mathbf{T}(s_1) \cdot \mathbf{T}(s
 
 Uzayda Bölüm 1, bir eğriyi $\kappa$ ve $\tau$'dan yeniden kurmak için doğrusal denklem sistemleri üzerine bir teorem gerektiriyordu. Düzlemde açı, problemi iki integrale indirger ve $\kappa > 0$ koşulu gerekmez.
 
-::: theorem thm:gpc-plane-fundamental (Düzlem eğrileri için temel teorem)
+::: theorem thm:gpc-plane-fundamental (Düzlem eğrileri için temel teorem) {lean="none: this library has only the existence of the curve for the whole line, not the uniqueness up to a rigid motion"}
 $\kappa$, bir $I$ aralığında sürekli olsun, $s_0 \in I$ olsun, $\mathbf{p}_0 \in \mathbb{R}^2$ ve $\theta_0 \in \mathbb{R}$ olsun. Şunları tanımlayın:
 $$ \theta(s) = \theta_0 + \int_{s_0}^{s} \kappa(u)\,du , \qquad \boldsymbol{\beta}(s) = \mathbf{p}_0 + \int_{s_0}^{s} \mathbf{e}(\theta(u))\,du . $$ {#eq:gpc-rebuild}
 Bu durumda $\boldsymbol{\beta}$, işaretli eğriliği $\kappa$ olan, $C^2$ sınıfından birim hızlı bir eğridir ve $\boldsymbol{\beta}(s_0) = \mathbf{p}_0$ ve $\mathbf{T}(s_0) = \mathbf{e}(\theta_0)$ olur. İşaretli eğriliği $\kappa$ olan $I$ üzerindeki her birim hızlı eğri, $\boldsymbol{\beta}$'nın bir yön koruyan rijit hareket altındaki görüntüsüdür.
@@ -106,9 +103,6 @@ Bu durumda $\boldsymbol{\beta}$, işaretli eğriliği $\kappa$ olan, $C^2$ sın�
 Analizin temel teoremine göre $\boldsymbol{\beta}' = \mathbf{e}(\theta)$ olur, bunun uzunluğu $1$'dir ve $\mathbf{T}' = \theta'\,J\mathbf{e}(\theta) = \kappa\,J\mathbf{T}$ olur. Böylece $\boldsymbol{\beta}$'nın işaretli eğriliği $\kappa$'dır ve $s_0$'daki değerler doğrudur.
 
 $\tilde{\boldsymbol{\beta}}$, işaretli eğriliği $\kappa$ olan başka bir birim hızlı eğri olsun ve $\tilde\theta$ onun bir açı fonksiyonu olsun. @prop:gpc-angle-derivative gereğince $\tilde\theta' = \kappa = \theta'$ olur, dolayısıyla bir $c$ sabiti için $\tilde\theta = \theta + c$ olur. $R$, $c$ kadar dönme olsun; yani $R\,\mathbf{e}(\alpha) = \mathbf{e}(\alpha + c)$ olsun. Bu durumda $\tilde{\mathbf{T}} = \mathbf{e}(\theta + c) = R\mathbf{T}$ olur, bu yüzden $\tilde{\boldsymbol{\beta}} - R\boldsymbol{\beta}$ farkının türevi $\mathbf{0}$'dır ve fark bir $\mathbf{b}$ sabitidir. $\mathbf{x} \mapsto R\mathbf{x} + \mathbf{b}$ dönüşümü bir yön koruyan rijit harekettir (@def:scv-rigid-motion).
-:::
-
-::: lean thm:gpc-plane-fundamental
 :::
 
 ::: example ex:gpc-clothoid (Euler spirali)

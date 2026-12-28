@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/G5-algebraic-topology/00-front/01-g5-how-to-use.md
-source_hash: "4e62fbf5"
+source_hash: "bc3cb54d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
 4. Kısımlar. Her kısım, üzerinde elle hesap yapabileceğiniz bir uzayla başlar. Sonra tanımları, tam ispatlı teoremleri ve daha fazla örneği verir. Uzun bir ispat, numaralı adımlardan oluşan planıyla başlar ve ispat bu planı izler. Uzun ispatlar şunlardır: Seifert-van Kampen teoremi, örtü uzaylarının ve yüzeylerin sınıflandırılması, eksizyon, hücresel ve tekil homolojinin eşitliği, evrensel katsayı teoremi, Poincaré dualitesi ve simpleksel yaklaşım teoremi. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla algoritmalar verir. Örnekler, sonlu bir uzaydan vuruş noktalarının çıkarılması ve bir serbest grubun indeksi $n$ olan alt gruplarının sayılmasıdır. Bir başkası, bir simpleksel kompleksin homolojisinin, sınır matrislerinin Smith normal biçimiyle bulunmasıdır. Programlar kitabın kaynağındaki `examples/G5` klasöründedir; yanlarındaki testler, programların bulduğu sayıları elle hesaplayabileceğiniz değerlerle karşılaştırır.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de homotopiler, temel grup ve grupoit, örtü dönüşümleri, zincir kompleksleri ve homoloji vardır. Bu kitabın birçok tanımı ve teoremi Mathlib'deki adlarına bağlanmıştır ve her bölümde Lean ile bir alıştırma vardır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de homotopiler, temel grup ve grupoit, örtü dönüşümleri, zincir kompleksleri ve homoloji vardır. Bu kitabın birçok tanımı ve teoremi Mathlib'deki adlarına bağlanmıştır ve her bölümde Lean ile bir alıştırma vardır. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular, cevapları bölümün sonunda.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye gittikleri ve başka kitaplar.
 9. Bir özet.

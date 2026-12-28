@@ -1,7 +1,7 @@
 ---
 title: "Euler karakteristiği"
 source: content/G5-algebraic-topology/08-cellular-homology/05-cell-euler.md
-source_hash: "7add8c6f"
+source_hash: "174b16a6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Yirmiyüzlü ile iki hücreli küre, @sec:cell-examples kısmında aynı $2$ say
 ::: definition def:cell-euler (Bir CW kompleksinin Euler karakteristiği)
 $X$, $k$ boyutlu $c_k$ hücresi olan sonlu bir CW kompleksi olsun. $X$ için **CW kompleksinin Euler karakteristiği** (Euler characteristic of a CW complex) şu tam sayıdır:
 $$ \chi(X) = \sum_{k \ge 0} (-1)^k c_k = c_0 - c_1 + c_2 - \cdots . $$
+:::
+
+::: lean def:cell-euler
 :::
 
 Tanımlandığı biçimiyle $\chi(X)$ hücrelere bağlıdır. Sıradaki teorem onun yalnızca $X$'in homolojisine, dolayısıyla yalnızca homotopi tipine bağlı olduğunu gösterir. Bu, G3, Kısım 10.4'ün vaadidir; orada üçgenlenmiş bir yüzeyin $V - E + F$ sayısının bütün üçgenlemeler için aynı olduğu, eğrilikle ve yalnızca pürüzsüz yüzeyler için gösterilmişti.

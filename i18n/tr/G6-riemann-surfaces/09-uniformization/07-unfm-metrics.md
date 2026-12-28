@@ -1,7 +1,7 @@
 ---
 title: "Konform metrikler ve eğrilik"
 source: content/G6-riemann-surfaces/09-uniformization/07-unfm-metrics.md
-source_hash: "8b634e1d"
+source_hash: "80b7ed4b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,7 @@ Eğrilik her haritada aynıdır ve $F^* m$'nin eğriliği $K \circ F$'dir. Gerç
 
 ::: proposition prop:unfm-hyperbolic-metric (Hiperbolik metrik) {lean="none: Mathlib has the hyperbolic distance on the upper half-plane but no curvature of a conformal metric"}
 $\mathbb{D}$ üzerinde $m_{\mathbb{D}} = \frac{2 |dz|}{1 - |z|^2}$ ve $H$ üzerinde $m_H = \frac{|dz|}{\operatorname{Im} z}$ olsun.
+
 1. $H$'den $\mathbb{D}$'ye giden $C(z) = \frac{z - i}{z + i}$ dönüşümü $C^* m_{\mathbb{D}} = m_H$'yi sağlar. İki metriğin de eğriliği $-1$'dir.
 2. $\mathbb{D}$'nin ve $H$'nin otomorfizmaları bu metriklerin izometrileridir. Her holomorf $f \colon \mathbb{D} \to \mathbb{D}$ ve her $\gamma$ yolu için $f \circ \gamma$'nın uzunluğu en çok $\gamma$'nınki kadardır.
 3. $\mathbb{D}$'de $z$'den $w$'ye giden bir yolun en küçük uzunluğu, @def:conf-hyperbolic-distance içindeki $d(z, w)$ hiperbolik uzaklığıdır. $H$ üzerinde karşılık gelen uzaklık şöyledir:
@@ -98,6 +99,7 @@ Düzlemde alan $\pi R^2$'dir. Hiperbolik alan daha büyüktür ve $\pi e^R$ gibi
 
 ::: theorem thm:unfm-curvature-metric (Sabit eğrilikli metrikler) {lean="none: the proof uses the uniformization theorem and the curvature of the hyperbolic metric, which Mathlib does not have"}
 $X$ bir Riemann yüzeyi ve $\pi \colon M \to X$ onun bir modelle örtülmesi olsun.
+
 1. $X$'in, sabit $K$ eğrilikli bir konform metriği vardır; $M = \mathbb{P}^1$ ise $K = 1$, $M = \mathbb{C}$ ise $K = 0$ ve $M = \mathbb{D}$ ise $K = -1$'dir.
 2. $X$ hiperbolikse $X$ üzerinde $\pi^* m = m_{\mathbb{D}}$ olan yalnız bir $m$ konform metriği vardır. Bu metrik $\pi$'nin seçimine bağlı değildir ve $X$'in her otomorfizması onun bir izometrisidir.
 :::

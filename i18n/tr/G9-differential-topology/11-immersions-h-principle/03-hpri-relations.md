@@ -1,7 +1,7 @@
 ---
 title: Bağıntılar ve biçimsel çözümler
 source: content/G9-differential-topology/11-immersions-h-principle/03-hpri-relations.md
-source_hash: "a310036d"
+source_hash: "48f97171"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Bu dönüşüm $C$ yakınında pürüzsüzdür. $(x, y, B) \in M \times N \times
 :::
 
 ::: check chk:hpri-relations
-1. “$f \colon \mathbb{R}^2 \to \mathbb{R}$ birinci değişkene göre artandır” bağıntısını jetlerin bir kümesi olarak yazın. Bu bağıntı açık mıdır? h-ilkesi geçerli midir?
+1. $f \colon \mathbb{R}^2 \to \mathbb{R}$ için $\partial f / \partial x_1 > 0$ bağıntısını jetlerin bir kümesi olarak yazın. Bu bağıntı açık mıdır? h-ilkesi geçerli midir?
 2. $S^2 \to \mathbb{R}$ batırmaları bağıntısının bir biçimsel çözümünü verin ya da neden hiç biçimsel çözüm olmadığını açıklayın.
 3. @lem:hpri-smoothing içindeki madde 1'in hangi adımı $|L(v)| = |v|$ bağıntısı için başarısız olur?
 :::

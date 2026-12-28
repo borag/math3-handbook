@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/G17-geometric-group-theory/07-amenability/notes.md
-source_hash: "672a6903"
+source_hash: "0fc6f5ec"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Hausdorff [@hausdorff1914], ardından Banach ve Tarski [@banachtarski1924] bir küreyi ve bir yuvarı sonlu sayıda parçaya ayırdı ve bunlardan iki tane yaptı. Banach, böyle bir şeyin doğruda ve düzlemde olanaksız olduğunu göstermişti [@banach1923]. 1929'da von Neumann, nedenin hareketler grubunda yattığını gördü ve değişmez bir ölçüsü olan grupları inceledi [@vonneumann1929c]. Tarski, tek engelin bir paradoks olduğunu ispatladı [@tarski1938]. Evlilik lemması Hall'a dayanır [@hall1935].
 
-Følner bu grupları, sınırı küçük olan sonlu kümelerle karakterize etti [@folner1955]. Day, *amenabl* sözcüğünü 1950 dolaylarında, elemanter amenabl grupları ise daha sonra ortaya koydu [@day1957]. Kesten, ölçütünü 1959'da hem normla hem de dönüş olasılıklarıyla ispatladı [@kesten1959], [@kesten1959b]. Chou, amenabl, sonlu üreteçli ve sonsuz olan bir burulma grubu varsa elemanter grupların amenabl gruplardan daha az olduğunu gösterdi [@chou1980]. Grigorchuk böyle bir grup buldu [@grigorchuk1985]. Amenabl olmayan ve serbest alt grubu bulunmayan ilk gruplar Olshanskii'ye [@olshanskii1980] ve Adian'a [@adian1983] aittir.
+Følner bu grupları, sınırı küçük olan sonlu kümelerle karakterize etti [@folner1955]. Day, *amenabl* sözcüğünü 1950 dolaylarında, elemanter amenabl grupları ise daha sonra ortaya koydu [@day1957]. Kesten, ölçütünü 1959'da hem normla hem de dönüş olasılıklarıyla ispatladı [@kesten1959], [@kesten1959b]. Chou, amenabl, sonlu üreteçli ve sonsuz olan bir burulma grubu varsa elemanter grupların amenabl gruplardan daha az olduğunu gösterdi [@chou1980]. Grigorchuk böyle bir grup buldu [@grigorchuk1985]. Amenabl olmayan ve rankı $2$ olan serbest alt grubu bulunmayan ilk gruplar Olshanskii'ye [@olshanskii1980] ve Adian'a [@adian1983] aittir.
 
 ## Buradan nereye
 

@@ -1,7 +1,7 @@
 ---
 title: "Poincaré çokgen teoremi"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/04-fuch-polygon.md
-source_hash: "5fe03f57"
+source_hash: "267e2689"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,7 @@ O zaman $h_k v_k = v_0$'dır. $h_k P$ ve $h_{k+1} P$ çokgenlerinin $h_k s_k$ ke
 
 ::: theorem thm:fuch-poincare-polygon (Poincaré çokgen teoremi, kompakt durum) {lean="none: the proof needs a covering argument for the tiling by the images of the polygon, which Mathlib does not have"}
 $P$, $s \mapsto g_s$ kenar eşleştirmesi olan kompakt bir jeodezik çokgen olsun. Her köşe devri için açı toplamı, bir $m \geq 1$ tam sayısıyla $\frac{2 \pi}{m}$ olsun. $\Gamma$, $g_s$'lerin ürettiği grup olsun.
+
 1. $\Gamma$ bir Fuchs grubudur, $P$ onun bir temel bölgesidir ve $H/\Gamma$, her $s$ için $s$'yi $g_s$ ile $s'$'ye yapıştırarak $P$'den elde edilen uzaydır.
 2. Bir $v$ köşesinin $\Gamma_v$ sabitleyeninin $m$ elemanı vardır; burada $\frac{2 \pi}{m}$, $v$'nin devrinin açı toplamıdır. $P$'nin köşe olmayan her noktasının sabitleyeni aşikârdır.
 3. $g_s$'ler arasındaki bütün bağıntılar $g_{s'} = g_s^{-1}$'den ve her devir için yalnız bir tane olan $h_n^m = 1$ bağıntılarından çıkar.

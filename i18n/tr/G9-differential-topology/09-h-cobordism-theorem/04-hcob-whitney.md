@@ -1,7 +1,7 @@
 ---
 title: Whitney hilesi
 source: content/G9-differential-topology/09-h-cobordism-theorem/04-hcob-whitney.md
-source_hash: "ad8bfa2f"
+source_hash: "411e61b7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -138,7 +138,7 @@ burada $S^2$, ikinci çarpanda $S^3$'ün ekvatorudur. İkinci koordinat birebir 
 
 *Noktalar.* $M_a \cap N$ kesişiminin bir noktası $\vartheta = 0$ ve $m_a(\tau) = \frac{\pi}{2}$ değerlerine karşılık gelir. $a = 1$ için bu denklemin çözümleri $\tau = \frac{\pi}{2}$ ve $\sin 2u = u$, $u \approx 0.948$ olmak üzere $\tau = \frac{\pi}{2} \pm u$'dur. $m_1'(\tau) = 1 + 2\cos 2\tau$ türevi ortadaki noktada $-1$, diğer ikisinde pozitiftir. Demek ki uygun yönlendirmeler için işaretler $+$, $-$, $+$ olur.
 
-*Disk.* $C$, $M_1$'in $\vartheta = 0$ ve $\frac{\pi}{2} \leq \tau \leq \frac{\pi}{2} + u$ olan parçası olsun. İşareti $-$ olan noktayı işareti $+$ olan bir noktaya birleştirir. $C' \subset N$, ikinci koordinatları aynı olan yay olsun. $m_1(\tau) \leq b \leq \frac{\pi}{2}$ koşulunu sağlayan $((0, b), (0, \tau))$ noktaları $C$ ile $C'$ arasında bir $D$ diski oluşturur. İkinci koordinat $D$'nin $M_1$ ile yalnızca $C$'de buluştuğunu, birinci koordinat da $N$ ile yalnızca $C'$'de buluştuğunu gösterir. Demek ki $D$ bir Whitney diskidir. $N$'nin tümleyeni difeomorfizma farkıyla $\mathbb{R}^2 \times S^3$'tür ve basit bağlantılıdır. Bu, @thm:hcob-whitney-trick içindeki koşul 2'dir; burada $r = 2$ ve $s = 3$'tür.
+*Disk.* $C$, $M_1$'in $\vartheta = 0$ ve $\frac{\pi}{2} \leq \tau \leq \frac{\pi}{2} + u$ olan parçası olsun. İşareti $-$ olan noktayı işareti $+$ olan bir noktaya birleştirir. $C' \subset N$, ikinci koordinatları aynı olan yay olsun. $\frac{\pi}{2} \leq \tau \leq \frac{\pi}{2} + u$ ve $m_1(\tau) \leq b \leq \frac{\pi}{2}$ koşullarını sağlayan $((0, b), (0, \tau))$ noktaları $C$ ile $C'$ arasında bir $D$ diski oluşturur. İkinci koordinat $D$'nin $M_1$ ile yalnızca $C$'de buluştuğunu, birinci koordinat da $N$ ile yalnızca $C'$'de buluştuğunu gösterir. Demek ki $D$ bir Whitney diskidir. $N$'nin tümleyeni difeomorfizma farkıyla $\mathbb{R}^2 \times S^3$'tür ve basit bağlantılıdır. Bu, @thm:hcob-whitney-trick içindeki koşul 2'dir; burada $r = 2$ ve $s = 3$'tür.
 
 *İzotopi.* Burada bir izotopiyi hemen de görürüz: $a$, $1$'den $0$'a gitsin. $a < \frac12$ için $m_a$ fonksiyonu artandır ve $M_a$, $N$ ile bir noktada buluşur. $a = \frac12$ değerinde üç nokta bir araya gelir.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Regüler değerler ve sınırlar
 source: content/G9-differential-topology/01-sard-theorem/06-msrd-boundary.md
-source_hash: "e2cd6944"
+source_hash: "8d4ed993"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $M$, $n \geq 1$ olmak üzere sınırı olmayan pürüzsüz bir $n$-manifold olsu
 $f < c$ kümesi $M$ içinde açıktır, bu yüzden bir $n$-manifolddur. $f(p) = c$ olsun. $p$'deki bir haritada $f$'nin bir kısmi türevi $0$ değildir; bu türev $\partial f/\partial x^n$ olsun. Ters fonksiyon teoremi gereğince $x^1, \dots, x^{n-1}, c - f$ fonksiyonları $p$ yakınında $M$'nin koordinatlarıdır. Bu koordinatlarda $M_c$, son koordinatın en az $0$ olması koşuluyla verilir. Bu yüzden bunlar, $M_c$'nin $\mathbb{H}^n$'nin açık bir kümesi üzerine bir haritasını verir ve bu harita $f = c$ olan noktaları $\partial\mathbb{H}^n$'ye götürür. Bütün bu haritalar, $M$'nin haritalarının $M_c$'ye kısıtlamalarıdır, bu yüzden geçiş dönüşümleri pürüzsüzdür. $M_c$ uzayı, $M$'nin bir alt uzayı olarak Hausdorff ve ikinci sayılabilirdir.
 :::
 
-$M$'nin kendisinin $f^{-1}(c)$ ile buluşan bir sınırı varsa köşeler ortaya çıkar: kapalı diski ve $c = 0$ ile $y$ fonksiyonunu alın. Bölüm 6 ve 7 bundan kaçınır: orada $f$, sınırın her bileşeni üzerinde sabittir.
+$M$'nin kendisinin $f^{-1}(c)$ ile buluşan bir sınırı varsa köşeler ortaya çıkabilir: kapalı diski ve $c = 0$ ile $y$ fonksiyonunu alın. Bölüm 6 ve 7 bundan kaçınır: orada $f$, sınırın her bileşeni üzerinde sabittir.
 
 ::: check chk:msrd-boundary
 1. $\mathbb{R}$ üzerinde, kritik değerleri $\mathbb{R}$ içinde yoğun olan pürüzsüz bir fonksiyon bulun. Bu fonksiyonun regüler değerlerinin kümesi neden açık değildir?

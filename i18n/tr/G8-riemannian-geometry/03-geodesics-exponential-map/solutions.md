@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G8-riemannian-geometry/03-geodesics-exponential-map/solutions.md
-source_hash: "3fd479e3"
+source_hash: "67e33c57"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -192,6 +192,7 @@ Ekvatorda $x = 0$ ve $K = 1$'dir. $x = 1$ kutbunda $h = 0$ ve $h' = -1$'dir, dol
 | $16$-$20$ | $3.1721$ | $2.0668$ | $0.5803$ | $3.1843$ | $1.8386$ |
 
 $\theta$ ve $\theta - 2\pi$ koordinatları aynı noktaya aittir. Koordinatlardaki Newton yöntemi bunlardan birini arar, dolayısıyla programın elipsoidi iki taraftan da dolaşabilmesi için ikisi de gerekir. Yirmi durumun hepsinde, bulduğu en kısa jeodezik $\theta$'ya gider.
+
 2. Bulduğu eğri, adımların hatası farkıyla, bir jeodeziktir, dolayısıyla uzunluğu $d(p, q)$ için bir üst sınırdır. Yirmi durumun hepsinde bu eğri, koordinatlardaki düz doğru parçasının görüntüsünden daha kısadır. Program, başka hiçbir jeodeziğin daha kısa olmadığını ispatlamaz. $1$, $6$, $11$ ve $16$ numaralı ikililer için $24$ yönde başlangıçlar aynı uzunlukları verir. Bu bir kanıttır, bir ispat değildir.
 :::
 

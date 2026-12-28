@@ -1,7 +1,7 @@
 ---
 title: "Eşlenik noktaları hesaplamak"
 source: content/G8-riemannian-geometry/05-jacobi-fields/09-jac-computing.md
-source_hash: "bc5847a7"
+source_hash: "6b1b8e55"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Girdi: bir $g$ metriği, bir $x$ noktası, bir $v$ birim vektörü, bir $t$ zama
 1. $x$'te, $v^\perp$'in ortonormal bir tabanını oluşturan $E_1, \dots, E_{n-1}$ vektörlerini seçin. $A = 0$ ve $B = 1$ koyun.
 2. O andaki noktada $R$ tensörünü @alg:rcur-riemann ile ve simetrik $r_{ab} = R(E_b, v, v, E_a)$ matrisini hesaplayın.
 3. Runge-Kutta kuralını şu sisteme uygulayın:
-$$ \dot{x}^k = v^k , \quad \dot{v}^k = -\Gamma^k_{ij} v^i v^j , \quad \dot{E}_a^k = -\Gamma^k_{ij} v^i E_a^j , \quad \dot{A} = B , \quad \dot{B} = -rA . $$ {#eq:jac-program}
+$$ \dot{x}^k = v^k , \quad \dot{v}^k = -\Gamma^k_{ij} v^i v^j , \quad \dot{E}_a^k = -\Gamma^k_{ij} v^i E_a^j , \quad \dot{A} = B , \quad \dot{B} = -rA . $$
 4. $t$ zamanındaki $x, v, E_a, A, B$'yi döndürün.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Çokyüzlüler ve ağlar
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/07-ggb-discrete.md
-source_hash: "d444a2c7"
+source_hash: "3d1e22d1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,15 +16,12 @@ Bir küpün sekiz köşesi vardır ve her köşede üç kare buluşur. Bu karele
 
 Dışbükey bir çokyüzlüde, bir $\mathbf{v}$ köşesindeki [[angle-defect|açı eksikliği]], $2\pi$ eksi $\mathbf{v}$'yi içeren yüzlerin $\mathbf{v}$'deki açılarının toplamıdır. Yüzler yalnızca üçgen değil, dışbükey çokgenlerdir. Üçgenlerden oluşan bir ağ için bu, @def:gcv-angle-defect tanımıyla aynıdır. Sıradaki teorem olan **Descartes teoremi** (Descartes's theorem), Gauss-Bonnet teoreminin en eski biçimidir.
 
-::: theorem thm:ggb-descartes (Descartes teoremi)
+::: theorem thm:ggb-descartes (Descartes teoremi) {lean="none: this library has only the count for a closed mesh with V - E + F = 2 as a hypothesis, not the theorem for a convex polyhedron"}
 Dışbükey bir çokyüzlünün açı eksiklikleri toplamı $4\pi$ eder.
 :::
 
 ::: proof
 $n_f$ kenarlı bir yüz dışbükey bir çokgendir, bu yüzden açıları toplamı $(n_f - 2)\pi$ eder. Bunu bütün yüzler üzerinden toplayın. $\sum_f n_f = 2E$ olduğundan bütün yüz açılarının toplamı $2\pi E - 2\pi F$ olur. Açı eksiklikleri toplamı, $2\pi V$ eksi bu toplamdır. Bu da @thm:ggb-euler-polyhedra gereğince $2\pi(V - E + F) = 4\pi$ eder.
-:::
-
-::: lean thm:ggb-descartes
 :::
 
 Teorem, Euler formülünden eskidir: Descartes'ın 1630 dolaylarına ait bir el yazmasında yer alır [@federico1982]. @exr:ggb-euler-from-descartes alıştırması ispatı tersten yürütür: Descartes teoreminin doğrudan bir ispatı, Euler formülünün bir ispatını verir.

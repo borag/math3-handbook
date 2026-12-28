@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/notes.md
-source_hash: "798ab39e"
+source_hash: "200b8d92"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Poincaré, diferansiyel denklemlerle tanımlanan eğriler üzerine yazdığı ma
 
 ## Buradan nereye
 
-G5 cildi (Cebirsel Topoloji), kompakt bir yüzeyin Euler karakteristiğinin pürüzsüz yapıya bağlı olmadığını ispatlar ve onu her sonlu hücre kompleksi için tanımlar. Ayrıca bu bölümün yalnızca ifade ettiği kompakt yüzeylerin sınıflandırmasını ispatlar. G8 cildi (Riemann Geometrisi), Gauss-Bonnet teoremini yalnızca $\mathbb{R}^3$ içindeki yüzeyler için değil, herhangi bir Riemann metriği olan kompakt yüzeyler için ispatlar ve onu karşılaştırma teoremlerinde kullanır. G11 cildi (Karakteristik Sınıflar), Chern ile Gauss ve Bonnet'nin teoremini ispatlar. Çift boyutlu, kompakt, yönlendirilmiş bir Riemann manifoldunda, eğrilikteki bir polinomun integrali Euler karakteristiğinin bir katıdır. D1 cildinin Bölüm 13'ü Euler formülünü düzlem çizgeleri için ispatlar. D3 cildinin Bölüm 12'si ise bir çizgenin cinsini tanımlamak için bir yüzeyin Euler karakteristiğini kullanır. Geometri işlemede, @sec:ggb-discrete kısmındaki ayrık teorem, bir ağın kapalı olduğunu kontrol etmek ve cinsini bulmak için kullanılır.
+G5 cildi (Cebirsel Topoloji), kompakt bir yüzeyin Euler karakteristiğinin pürüzsüz yapıya bağlı olmadığını ispatlar ve onu her sonlu hücre kompleksi için tanımlar. Ayrıca kompakt yüzeylerin sınıflandırmasını homeomorfizma farkıyla ispatlar. G9 cildi (Diferansiyel Topoloji) onu, bu bölümün ifade ettiği gibi, difeomorfizma farkıyla ispatlar. G8 cildi (Riemann Geometrisi), Gauss-Bonnet teoremini yalnızca $\mathbb{R}^3$ içindeki yüzeyler için değil, herhangi bir Riemann metriği olan kompakt yüzeyler için ispatlar ve onu karşılaştırma teoremlerinde kullanır. G11 cildi (Karakteristik Sınıflar), Chern ile Gauss ve Bonnet'nin teoremini ispatlar. Çift boyutlu, kompakt, yönlendirilmiş bir Riemann manifoldunda, eğrilikteki bir polinomun integrali Euler karakteristiğinin bir katıdır. D1 cildinin Bölüm 13'ü Euler formülünü düzlem çizgeleri için ispatlar. D3 cildinin Bölüm 12'si ise bir çizgenin cinsini tanımlamak için bir yüzeyin Euler karakteristiğini kullanır. Geometri işlemede, @sec:ggb-discrete kısmındaki ayrık teorem, bir ağın kapalı olduğunu kontrol etmek ve cinsini bulmak için kullanılır.
 
 ## Başka kitaplar
 

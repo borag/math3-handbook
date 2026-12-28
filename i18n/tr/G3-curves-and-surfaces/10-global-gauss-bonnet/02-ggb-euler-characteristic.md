@@ -1,7 +1,7 @@
 ---
 title: Euler karakteristiği
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/02-ggb-euler-characteristic.md
-source_hash: "342249d7"
+source_hash: "0114571e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Bir üçgenlemeyi daha ince kesmenin en basit yolları $V - E + F$ sayısını d
 Bir üçgenlemeyi incelten üç hareket. Sol: bir üçgenin içinde yeni bir köşe, üç köşesine bağlanır. Orta: iki üçgen arasındaki bir ayrıtın içinde yeni bir köşe, üçgenlerin karşı köşelerine bağlanır. Sağ: $R$ bölgesinin sınırındaki bir ayrıtın içinde yeni bir köşe, karşı köşeye bağlanır. Her panelin altında $V$, $E$ ve $F$ değerlerinin değişimleri vardır. Her durumda $V - E + F$ değişimi $0$'dır.
 :::
 
-::: theorem thm:ggb-refinement (İnceltme Euler karakteristiğini değiştirmez)
+::: theorem thm:ggb-refinement (İnceltme Euler karakteristiğini değiştirmez) {lean="none: this library has only the change of the numbers of vertices, edges and triangles, not the triangulations and the moves"}
 $\mathcal{T}$, bir $R$ regüler bölgesinin üçgenlemesi olsun. $\mathcal{T}'$ de $R$ bölgesinin, $\mathcal{T}$ üçgenlemesinden şu hareketlerden biriyle elde edilen bir üçgenlemesi olsun:
 
 1. Bir $T$ üçgeninin içinde bir $\mathbf{p}$ noktası seçin ve $T$ üçgenini, her biri $T$ üçgeninin bir ayrıtı ile $\mathbf{p}$ noktasından o ayrıtın uçlarına giden iki yeni ayrıtla sınırlanan üç üçgenle değiştirin;
@@ -55,9 +55,6 @@ Her hareketin neyi eklediğini ve neyi çıkardığını sayarız.
 3. Bir yeni köşe. $e$ ayrıtı iki ayrıt olur, kesim bir ayrıt daha ekler. Bir üçgen kayboluyor, iki üçgen yeni. Böylece değişimler $+1$, $+2$ ve $+1$ olur ve $1 - 2 + 1 = 0$ çıkar.
 
 Son iddia, hareket sayısı üzerinden tümevarımla çıkar.
-:::
-
-::: lean thm:ggb-refinement
 :::
 
 Teorem, yeni ayrıtların $\mathcal{T}'$ bir üçgenleme olacak biçimde seçilebileceğini varsayar. Üçgenin dışbükey olduğu bir haritada düz doğru parçaları bunu sağlar.

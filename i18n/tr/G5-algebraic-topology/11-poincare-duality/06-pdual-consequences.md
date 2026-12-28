@@ -1,7 +1,7 @@
 ---
 title: "Dualitenin sonuçları"
 source: content/G5-algebraic-topology/11-poincare-duality/06-pdual-consequences.md
-source_hash: "c128c103"
+source_hash: "dd01b762"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,7 @@ $M$ kapalı bir $n$-manifold olsun. Her kompakt manifoldun homolojisi sonlu üre
 ::: theorem thm:pdual-pairing (Kup çarpımı eşleşmesi) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $M$, kapalı ve $R$-yönlendirilmiş bir $n$-manifold olsun ve şunu ele alın:
 $$ H^k(M; R) \times H^{n-k}(M; R) \to R , \qquad (a, b) \mapsto \langle a \smile b, [M] \rangle . $$ {#eq:pdual-pairing}
+
 1. $R$ bir cisim ise eşleşme dejenere değildir. Her $a \ne 0$ için $\langle a \smile b, [M] \rangle \ne 0$ olan bir $b$ ve her $b \ne 0$ için aynı özelliği taşıyan bir $a$ vardır.
 2. $R = \mathbb{Z}$ ise $\mathcal{T}^k$, $H^k(M)$'nin burulma alt grubu olsun. O zaman eşleşme, $H^k(M) / \mathcal{T}^k$ ile $H^{n-k}(M) / \mathcal{T}^{n-k}$'nin bir eşleşmesini indükler. Bunun herhangi iki tabandaki matrisi, determinantı $\pm 1$ olan bir kare matristir.
 :::

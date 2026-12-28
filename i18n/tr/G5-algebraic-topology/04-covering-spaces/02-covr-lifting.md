@@ -1,7 +1,7 @@
 ---
 title: "Örtü dönüşümleri ve yükseltme"
 source: content/G5-algebraic-topology/04-covering-spaces/02-covr-lifting.md
-source_hash: "feab6263"
+source_hash: "07e67400"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kısım, beş örneğin ortak özelliğine bir ad verir ve Kısım 2.5'teki y
 
 ::: definition def:covr-covering (Örtü dönüşümü)
 $p \colon \tilde{X} \to X$ bir dönüşüm olsun. $U \subseteq X$ açık kümesi için $p^{-1}(U)$, ayrık $V_\alpha$ açık kümelerinin bir birleşimiyse ve $p$ her $V_\alpha$'yı homeomorfizmayla $U$ üzerine gönderiyorsa, $U$'ya $p$ tarafından **düzgün örtülen** (evenly covered) küme denir. $V_\alpha$ kümeleri $U$'nun üzerindeki yapraklardır. $X$'in her noktasının düzgün örtülen bir açık komşuluğu varsa $p$'ye **örtü dönüşümü** (covering map) denir. O zaman $\tilde{X}$'e, $p$ dönüşümüyle birlikte, $X$'in bir **örtü uzayı** (covering space) denir. $x \in X$ için $p^{-1}(x)$ kümesi $x$'in üzerindeki liftir.
+:::
+
+::: lean def:covr-covering
 :::
 
 @fig:covr-evenly-covered düzgün örtülen bir kümeyi gösterir. Düzgün örtülen bir kümenin açık bir alt kümesi de düzgün örtülür. $p$'nin örten olmasını şart koşmuyoruz ve bir noktanın üzerindeki lif boş olabilir. Bir örtü dönüşümü yerel bir homeomorfizmadır: her $\tilde{x}$ noktası bir $V$ yaprağındadır ve $p$, $V$'yi homeomorfizmayla açık bir küme üzerine gönderir. Demek ki $p$ açık bir dönüşümdür ve lifler $\tilde{X}$'in ayrık topolojili alt uzaylarıdır.
@@ -38,6 +41,9 @@ Bağlantılı $X$ için bu sayı $p$'nin yaprak sayısıdır; sayı $n$ olduğun
 $p \colon \tilde{X} \to X$ bir örtü dönüşümü ve $f \colon Y \to X$ bir dönüşüm olsun. $p \circ \tilde{f} = f$ olan bir $\tilde{f} \colon Y \to \tilde{X}$ dönüşümüne $f$'nin bir **yükseltme**si (lift) denir.
 :::
 
+::: lean def:covr-lift
+:::
+
 ::: proposition prop:covr-unique-lift (Yükseltmelerin tekliği)
 $p \colon \tilde{X} \to X$ bir örtü dönüşümü, $Y$ bağlantılı bir uzay ve $\tilde{f}_1, \tilde{f}_2 \colon Y \to \tilde{X}$, aynı $f \colon Y \to X$ dönüşümünün iki yükseltmesi olsun. $\tilde{f}_1$ ile $\tilde{f}_2$ bir noktada aynı değeri alıyorsa $\tilde{f}_1 = \tilde{f}_2$ olur.
 :::
@@ -46,6 +52,9 @@ $p \colon \tilde{X} \to X$ bir örtü dönüşümü, $Y$ bağlantılı bir uzay 
 $A$, $\tilde{f}_1(y) = \tilde{f}_2(y)$ olan $y \in Y$ noktalarının kümesi olsun. $y \in Y$ olsun, $U$, $f(y)$'nin düzgün örtülen bir komşuluğu olsun, $V_1$ ve $V_2$ de $U$'nun üzerinde, sırasıyla $\tilde{f}_1(y)$ ve $\tilde{f}_2(y)$ noktalarını içeren yapraklar olsun. $N = \tilde{f}_1^{-1}(V_1) \cap \tilde{f}_2^{-1}(V_2)$ kümesi $y$'nin açık bir komşuluğudur.
 
 $y \in A$ ise $V_1 = V_2$ olur. $z \in N$ için $\tilde{f}_1(z)$ ve $\tilde{f}_2(z)$ noktaları $V_1$ içindedir ve aynı $f(z)$ görüntüsüne sahiptir; $p$ de $V_1$ üzerinde birebirdir, bu yüzden bu noktalar eşittir. Böylece $N \subseteq A$ olur. $y \notin A$ ise $V_1 \ne V_2$ olur, çünkü $p$ bir yaprak üzerinde birebirdir ve iki noktanın görüntüsü aynıdır. Yapraklar ayrıktır, bu yüzden her $z \in N$ için $\tilde{f}_1(z) \ne \tilde{f}_2(z)$ olur. Böylece $N$, $A$ ile kesişmez. Demek ki $A$ hem açık hem kapalıdır. Boş değildir ve $Y$ bağlantılıdır, dolayısıyla $A = Y$ olur.
+:::
+
+::: lean prop:covr-unique-lift
 :::
 
 Bu kısmın ana teoremi, @prop:fgrp-homotopy-lifting önermesinin genel hâlidir ve ispatı aynıdır.
@@ -66,6 +75,9 @@ $t = t_{i-1}$'de iki tanım da $V_i$'nin $F(y, t_{i-1})$ üzerindeki tek noktas�
 *Yapıştırma.* Doğru parçaları üzerindeki teklik gereğince $\tilde{F}_{y_0}$ ve $\tilde{F}_{y_1}$ yükseltmeleri $(N_{y_0} \cap N_{y_1}) \times I$ üzerinde uyuşur. Bu yüzden $Y \times I$ üzerinde tek bir $\tilde{F}$ fonksiyonu tanımlarlar. Bu fonksiyon süreklidir, çünkü her $N_{y_0} \times I$ açık kümesi üzerinde süreklidir ve bu kümeler $Y \times I$'yı örter.
 :::
 
+::: lean thm:covr-homotopy-lifting
+:::
+
 Teorem, her örtü dönüşümünün **homotopi yükseltme özelliği** (homotopy lifting property) olduğunu söyler. $Y$'nin bir nokta olduğu durum yolların yükseltilmesini, $Y = I$ durumu ise yol homotopilerinin yükseltilmesini verir.
 
 ::: corollary cor:covr-path-lifting (Yol yükseltme)
@@ -76,6 +88,9 @@ $p \colon \tilde{X} \to X$ bir örtü dönüşümü, $f$, $X$'te bir yol ve $\ti
 @thm:covr-homotopy-lifting teoremini, $Y$ bir nokta ve $F(y, t) = f(t)$ olmak üzere uygulayın.
 :::
 
+::: lean cor:covr-path-lifting
+:::
+
 Bu, örtü dönüşümlerinin **yol yükseltme özelliği**dir (path lifting property).
 
 ::: corollary cor:covr-path-homotopy (Homotop yolların yükseltmeleri)
@@ -84,6 +99,9 @@ $p \colon \tilde{X} \to X$ bir örtü dönüşümü olsun ve $f$ ile $g$, $X$'te
 
 ::: proof
 $F \colon I \times I \to X$, $F(s, 0) = f(s)$ ve $F(s, 1) = g(s)$ olmak üzere, $f$'den $g$'ye $\partial I$'ya göre bir homotopi olsun. $Y = I$ için @thm:covr-homotopy-lifting gereğince $F$'nin $\tilde{F}(s, 0) = \tilde{f}(s)$ olan bir $\tilde{F}$ yükseltmesi vardır. $t \mapsto \tilde{F}(0, t)$ yolu, $f(0)$'daki sabit yolu yükseltir ve $\tilde{x}$'te başlar. $\tilde{x}$'teki sabit yol da böyle bir yükseltmedir, bu yüzden @prop:covr-unique-lift gereğince her $t$ için $\tilde{F}(0, t) = \tilde{x}$ olur. Aynı biçimde her $t$ için $\tilde{F}(1, t) = \tilde{f}(1)$ olur. $s \mapsto \tilde{F}(s, 1)$ yolu $g$'yi yükseltir ve $\tilde{x}$'te başlar, yani $\tilde{g}$'dir. Böylece $\tilde{g}(1) = \tilde{F}(1, 1) = \tilde{f}(1)$ olur ve $\tilde{F}$, $\tilde{f}$'den $\tilde{g}$'ye $\partial I$'ya göre bir homotopidir.
+:::
+
+::: lean cor:covr-path-homotopy
 :::
 
 ## Bir lif üzerindeki etki
@@ -100,6 +118,9 @@ $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ bir örtü dönüşümü olsun.
 $\tilde{f}$, $\tilde{x}_0$'da $p_* [\tilde{f}] = 1$ olan bir ilmek olsun. O zaman $p \circ \tilde{f}$, $x_0$'daki $c$ sabit ilmeğine $\partial I$'ya göre homotoptur. $p \circ \tilde{f}$'nin $\tilde{x}_0$'dan başlayan yükseltmesi $\tilde{f}$, $c$'nin $\tilde{x}_0$'dan başlayan yükseltmesi ise sabit ilmektir. @cor:covr-path-homotopy gereğince bunlar $\partial I$'ya göre homotoptur, dolayısıyla $[\tilde{f}] = 1$ olur.
 
 $f$'nin $\tilde{x}_0$'dan başlayan $\tilde{f}$ yükseltmesi bir ilmek ise $[f] = p_* [\tilde{f}]$, $H$ içindedir. Tersine, $\tilde{x}_0$'daki bir $\tilde{g}$ ilmeği için $[f] = p_* [\tilde{g}]$ olsun. $p \circ \tilde{g}$'nin $\tilde{x}_0$'dan başlayan yükseltmesi $\tilde{g}$'dir ve bu bir ilmektir. $\partial I$'ya göre $f \simeq p \circ \tilde{g}$ olduğundan, @cor:covr-path-homotopy gereğince $f$'nin $\tilde{x}_0$'dan başlayan yükseltmesi aynı $\tilde{x}_0$ noktasında biter.
+:::
+
+::: lean prop:covr-injective
 :::
 
 ::: proposition prop:covr-sheets (Yaprak sayısı) {lean="none: this library has not stated it yet"}

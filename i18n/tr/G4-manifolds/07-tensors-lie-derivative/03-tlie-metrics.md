@@ -1,7 +1,7 @@
 ---
 title: Riemann metrikleri
 source: content/G4-manifolds/07-tensors-lie-derivative/03-tlie-metrics.md
-source_hash: "1c7a3911"
+source_hash: "9805cc95"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $$ g_{ij} = \frac{\partial \psi}{\partial u^i} \cdot \frac{\partial \psi}{\parti
 
 Altmanifoldun $\iota^*\bar{g}$ metriğine **indüklenmiş metrik** (induced metric) denir. $S^n$ küresinin $\mathbb{R}^{n + 1}$'den indüklenen metriğine **yuvarlak metrik** (round metric) denir. $(\theta, \varphi)$ boylam ve enlem koordinatlarında, @eq:tlie-induced-components gereğince $\cos^2\varphi \, d\theta^2 + d\varphi^2$ olur. Bu, G3'teki @eq:ffm-sphere eşitliğidir. Stereografik haritada ise basit bir biçimi vardır.
 
-::: proposition prop:tlie-round-metric (Stereografik haritada yuvarlak metrik) {lean="none: this library has not stated it yet"}
+::: proposition prop:tlie-round-metric (Stereografik haritada yuvarlak metrik)
 @eq:smf-stereographic içindeki $\varphi_N$ stereografik haritasında, $(u, v)$ koordinatlarıyla, $S^2$'nin yuvarlak metriği şudur:
 $$ g = \frac{4 \, (du^2 + dv^2)}{(1 + u^2 + v^2)^2} . $$ {#eq:tlie-round-metric}
 :::
@@ -54,6 +54,9 @@ $$ \frac{\partial\psi}{\partial u} = \frac{1}{D^2} \big( 2D - 4u^2, \ -4uv, \ 4u
 O hâlde $D^4 g_{11} = (2D - 4u^2)^2 + 16u^2v^2 + 16u^2 = 4D^2 - 16u^2 D + 16u^2(u^2 + v^2 + 1) = 4D^2$ bulunur. Aynı biçimde $D^4 g_{22} = 4D^2$ olur ve şu eşitlik geçerlidir:
 $$ D^4 g_{12} = -4uv(2D - 4u^2) - 4uv(2D - 4v^2) + 16uv = -16uvD + 16uv(u^2 + v^2 + 1) = 0 . $$
 Böylece @eq:tlie-induced-components gereğince $g_{11} = g_{22} = 4/D^2$ ve $g_{12} = 0$ bulunur.
+:::
+
+::: lean prop:tlie-round-metric
 :::
 
 @eq:tlie-round-metric içindeki matris birim matrisin bir katıdır, bu yüzden harita açıları korur: @prop:ffm-stereographic-conformal içindeki konform dönüşümdür. Uzunlukları korumaz. $(u, v)$ noktasındaki, Öklid uzunluğu $\ell$ olan bir vektörün küredeki uzunluğu $2\ell/D$'dir. $0$ yakınında küre, düzlemin iki katı kadar ölçer. $0$'dan uzakta ise çok daha az ölçer. @fig:tlie-round-metric içindeki resim bu etkiyi çemberler üzerinde gösterir: $S^2$ üzerindeki aynı yarıçaplı çemberler, düzlemde merkezleri $0$'dan uzaklaştıkça büyüyen çemberlere dönüşür.

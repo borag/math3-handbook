@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/G2-classical-geometry/99-back/04-g2-where-next.md
-source_hash: "377499b2"
+source_hash: "e05fe2b0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bölüm 11'deki Möbius dönüşümleri Riemann küresinin konform dönüşümle
 
 ## A4 Halkalar
 
-Bu kitap sonlu cisimleri verilmiş kabul etti ya da elle kurdu. @sec:hax-finite-models kısmındaki dört elemanlı cisim bunun bir örneğidir. A4, her sonlu cismi $f$ indirgenemez olmak üzere $\mathbb{F}_p[x]/(f)$ bölüm halkası olarak kurar. Böylece Bölüm 8'deki $\mathbf{P}^2(\mathbb{F}_q)$ düzlemleri her asal kuvvet $q$ için vardır. A4'teki Smith normal biçimi, Bölüm 4'teki duvar kâğıdı kafeslerinin alt kafesleri gibi $\mathbb{Z}^2$ içindeki alt grupları betimler. A4 için A2 ve A3 gerekir.
+Bu kitap sonlu cisimleri verilmiş kabul etti ya da elle kurdu. @sec:hax-finite-models kısmındaki dört elemanlı cisim bunun bir örneğidir. A4, $f$ indirgenemez olmak üzere $\mathbb{F}_p[x]/(f)$ bölüm halkasının sonlu bir cisim olduğunu gösterir. A5, her asal kuvvet $q$ için $q$ elemanlı bir cismin bulunduğunu ispatlar. Böylece Bölüm 8'deki $\mathbf{P}^2(\mathbb{F}_q)$ düzlemleri böyle her $q$ için vardır. A4'teki Smith normal biçimi, Bölüm 4'teki duvar kâğıdı kafeslerinin alt kafesleri gibi $\mathbb{Z}^2$ içindeki alt grupları betimler. A4 için A2 ve A3 gerekir.
 
 ## Diğer ciltler
 

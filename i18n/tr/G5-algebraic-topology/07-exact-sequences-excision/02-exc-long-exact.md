@@ -1,7 +1,7 @@
 ---
 title: "Uzun tam dizi"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/02-exc-long-exact.md
-source_hash: "a2ce3d9f"
+source_hash: "dd3d93be"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $H_n(C_\bullet)$'de: $b$ bir çevrim olmak üzere $c = j(b)$ ise $\partial b = 0
 $H_{n-1}(A_\bullet)$'de: $i_* \partial [c] = [i(a)] = [\partial b] = 0$'dır. Tersine, $a$, $i(a) = \partial b$ olan bir çevrim olsun. O zaman $\partial c = j(i(a)) = 0$ olduğundan $c = j(b)$ bir çevrimdir ve @eq:exc-connecting gereğince $\partial [c] = [a]$'dır.
 :::
 
+::: lean thm:exc-long-exact
+:::
+
 Madde 1'deki diziye, kısa tam dizinin verdiği **homolojide uzun tam dizi** (long exact sequence in homology) denir. Madde 2, kısa tam dizilerin bir dönüşümünün, her karesi değişmeli olan bir uzun tam diziler dönüşümü verdiğini söyler.
 
 ## Beş lemması
@@ -56,6 +59,9 @@ Bu durumda $f_1$ örten, $f_2$ ve $f_4$ izomorfizma ve $f_5$ birebir ise $f_3$ b
 Birebir: $x \in A_3$ ve $f_3(x) = 0$ olsun. O zaman $f_4(\alpha_3 x) = \beta_3 f_3(x) = 0$ olur, dolayısıyla $\alpha_3 x = 0$'dır ve bir $y \in A_2$ için $x = \alpha_2 y$'dir. Şimdi $\beta_2 f_2(y) = f_3(x) = 0$'dır, dolayısıyla $z \in B_1$ olmak üzere $f_2(y) = \beta_1 z$'dir ve $f_1$ örten olduğundan $z = f_1(w)$'dir. O zaman $f_2(\alpha_1 w) = \beta_1 f_1(w) = f_2(y)$ olur, dolayısıyla $f_2$ birebir olduğundan $y = \alpha_1 w$'dir. Demek ki $x = \alpha_2 \alpha_1 w = 0$'dır.
 
 Örten: $z \in B_3$ olsun. $f_4$ örten olduğundan bir $y \in A_4$ için $\beta_3 z = f_4(y)$'dir. O zaman $f_5(\alpha_4 y) = \beta_4 \beta_3 z = 0$ olur, dolayısıyla $\alpha_4 y = 0$'dır ve bir $x \in A_3$ için $y = \alpha_3 x$'tir. Şimdi $\beta_3 (z - f_3(x)) = f_4(y) - f_4(\alpha_3 x) = 0$'dır. Demek ki $u \in B_2$ olmak üzere $z - f_3(x) = \beta_2 u$'dur ve $f_2$ örten olduğundan $u = f_2(v)$'dir. O zaman $f_3(x + \alpha_2 v) = f_3(x) + \beta_2 f_2(v) = z$ olur.
+:::
+
+::: lean prop:exc-five-lemma
 :::
 
 İspatın ilk yarısı yalnızca $f_1$'in örten, $f_2$ ve $f_4$'ün birebir olduğunu kullanır. İkinci yarısı yalnızca $f_2$ ve $f_4$'ün örten, $f_5$'in birebir olduğunu kullanır. Çoğu kullanımda dıştaki dört dönüşümün hepsi izomorfizmadır.

@@ -1,7 +1,7 @@
 ---
 title: "Hangi doğrular kesişir?"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/07-cubs-configuration.md
-source_hash: "91762b9a"
+source_hash: "f9c06fa8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $S$, @thm:cubs-six-points teoremindeki gibi $\mathbb{P}^2$'nin altı noktada patlatılması olarak yazılmış pürüzsüz bir kübik yüzey olsun. Doğruları $1 \le i \le 6$ için $a_i$ ve $b_i$ ile $1 \le i < j \le 6$ için $c_{ij} = c_{ji}$'dir. Bu gösterim Schläfli'ye aittir. @fig:cubs-incidence hangi doğruların kesiştiğini gösterir.
 
-::: proposition prop:cubs-meeting (Hangi doğrular kesişir?)
+::: proposition prop:cubs-meeting (Hangi doğrular kesişir?) {lean="none: this library has only the products of the 27 classes, not the lines on a cubic surface"}
 $S$'nin iki farklı doğrusu ancak ve ancak şu durumlarda kesişir.
 
 - $a_i$ ve $b_j$, $i \ne j$ için kesişir.
@@ -24,24 +24,18 @@ $$ a_i = (0; -e_i) , \qquad b_j = (2; e - e_j) , \qquad c_{ij} = (1; e_i + e_j) 
 burada $e_1, \dots, e_6$, $\mathbb{Z}^6$'nın standart tabanı ve $e$ bunun toplamıdır. @eq:blw-form çarpımı $a_i \cdot a_j = 0$ verir ve $a_i \cdot b_j$, $e - e_j$'nin $i$ yerindeki bileşenidir. Aynı biçimde $a_i \cdot c_{jk}$, $e_j + e_k$'nin $i$ yerindeki bileşenidir. $i \ne j$ için $b_i \cdot b_j = 4 - 4 = 0$'dır. Son olarak $b_i \cdot c_{jk}$, $i \notin \{j, k\}$ ise $2 - 2 = 0$, değilse $2 - 1 = 1$'dir. Ayrıca $c_{ij} \cdot c_{kl} = 1 - |\{i, j\} \cap \{k, l\}|$'dir. İki doğru ancak ve ancak çarpım $1$ ise kesişir.
 :::
 
-::: lean prop:cubs-meeting
-:::
-
 ::: figure fig:cubs-incidence {fig=g7-cubs-incidence width=0.72}
 $27$ doğrunun tablosu. Bir hücre, satırının ve sütununun doğruları kesişiyorsa doludur. Her satırda on dolu hücre vardır. Tablo bütün pürüzsüz kübik yüzeyler için aynıdır.
 :::
 
 Demek ki bütün pürüzsüz kübik yüzeylerin kesişme tablosu aynıdır. Buna $27$ doğrunun *konfigürasyonu* deriz. $27$'den başka sayılar da içerir.
 
-::: proposition prop:cubs-numbers (Konfigürasyonun sayıları)
+::: proposition prop:cubs-numbers (Konfigürasyonun sayıları) {lean="none: this library has only the counts 45 and 216 for a table of 27 symbols, not for the lines on a cubic surface"}
 Pürüzsüz bir kübik yüzeyin $45$ tane üç teğetli düzlemi ve $216$ aykırı doğru çifti vardır. Doğruları, herhangi ikisi aykırı olan altı doğrudan oluşan $72$ küme içerir.
 :::
 
 ::: proof
 Her doğru $5$ tane üç teğetli düzlemdedir ve bu düzlemlerin her biri $3$ doğru içerir. Demek ki $27 \cdot 5/3 = 45$ düzlem vardır. Her doğru $16$ başka doğruya aykırıdır, dolayısıyla $27 \cdot 16/2 = 216$ çift vardır. $72$ sayısı @thm:cubs-group teoreminin ispatının bir parçasıdır.
-:::
-
-::: lean prop:cubs-numbers
 :::
 
 Bir *altılı*, $S$'nin herhangi ikisi aykırı olan altı doğrusundan oluşan bir kümedir. $a_1, \dots, a_6$ doğruları bir örnektir, $b_1, \dots, b_6$ ise bir başka örnektir.
@@ -51,7 +45,7 @@ Bir *altılı*, $S$'nin herhangi ikisi aykırı olan altı doğrusundan oluşan 
 Konfigürasyonun bir *simetrisi*, $27$ doğrunun, kesişen doğruları kesişen doğrulara, aykırı doğruları da aykırı doğrulara gönderen bir permütasyonudur. $1, \dots, 6$ sayılarının bir permütasyonu bir simetri verir. Daha az görünür bir simetri üç tür doğruyu karıştırır. Bir $v = (d; m_1, \dots, m_6)$ sınıfı için $t = d - m_1 - m_2 - m_3$ olsun ve şunu koyalım:
 $$ s(v) = (d + t; \, m_1 + t, \, m_2 + t, \, m_3 + t, \, m_4, \, m_5, \, m_6) . $$ {#eq:cubs-reflection}
 
-::: theorem thm:cubs-group (27 doğrunun simetrileri)
+::: theorem thm:cubs-group (27 doğrunun simetrileri) {lean="none: this library has only part 1 and a case of the uniqueness, not the existence and the order of the group"}
 1. $s$ dönüşümü, şu altı çiftin doğrularının yerlerini değiştiren
 $$ a_1, c_{23} \qquad a_2, c_{13} \qquad a_3, c_{12} \qquad b_4, c_{56} \qquad b_5, c_{46} \qquad b_6, c_{45} $$ {#eq:cubs-exchange}
 ve öteki $15$ doğruyu sabit bırakan bir simetri verir.
@@ -77,9 +71,6 @@ $$ s(v) \cdot s(v') = v \cdot v' + 2(v \cdot r)(v' \cdot r) - 2(v \cdot r)(v' \c
 *Madde 3.* Bu adımlardaki seçim sayıları daha önce seçtiğimiz doğrulara bağlı değildir, çünkü $N$ bütün seçimleri birbirine bağlar. Demek ki sıralı altılıların sayısı şudur:
 $$ 27 \cdot 16 \cdot 10 \cdot 6 \cdot 2 = 51840 . $$ {#eq:cubs-order}
 2\. madde gereğince bu, simetrilerin sayısıdır. Her altılının $6! = 720$ sıralanışı vardır ve $51\,840/720 = 72$'dir.
-:::
-
-::: lean thm:cubs-group
 :::
 
 İspat gereğince sayıların permütasyonları ve $s$ grubun tamamını üretir. A9'da bu grup, $E_6$ kök sisteminin Weyl grubu olarak yeniden ortaya çıkar. $s$ dönüşümünün geometrik bir anlamı vardır: $p_1, p_2, p_3$ noktalarıyla @prop:mrat-cremona önermesindeki kuadratik dönüşümden gelir.

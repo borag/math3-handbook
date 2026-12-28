@@ -1,7 +1,7 @@
 ---
 title: "İndüklenmiş homomorfizmalar"
 source: content/G5-algebraic-topology/02-fundamental-group/04-fgrp-functor.md
-source_hash: "3f747fcc"
+source_hash: "d46d7d92"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir dönüşüm ilmekleri ilmeklere, yol homotopilerini yol homotopilerine göt�
 
 ::: definition def:fgrp-induced (İndüklenmiş homomorfizma)
 $f \colon X \to Y$ bir dönüşüm ve $x_0 \in X$ olsun. $f_*[\gamma] = [f \circ \gamma]$ ile verilen $f_* \colon \pi_1(X, x_0) \to \pi_1(Y, f(x_0))$ dönüşümüne **indüklenmiş homomorfizma** (induced homomorphism) denir.
+:::
+
+::: lean def:fgrp-induced
 :::
 
 Kural iyi tanımlıdır: $H$, $\gamma$'dan $\gamma'$'ye bir yol homotopisi ise $f \circ H$, $f \circ \gamma$'dan $f \circ \gamma'$'ye bir yol homotopisidir. Bir homomorfizmadır, çünkü @eq:fgrp-product gereğince $f \circ (\gamma \cdot \delta) = (f \circ \gamma) \cdot (f \circ \delta)$ olur. $(g \circ f) \circ \gamma = g \circ (f \circ \gamma)$ ve $\mathrm{id} \circ \gamma = \gamma$ eşitliklerinden hemen iki kural çıkar:
@@ -42,6 +45,9 @@ Büzülebilir bir uzay basit bağlantılıdır.
 
 ::: proof
 $X$ büzülebilir olsun. @def:htpy-contractible gereğince $g f \simeq \mathrm{id}_X$ olan $f \colon X \to \{ * \}$ ve $g \colon \{ * \} \to X$ dönüşümleri vardır. $H$, $\mathrm{id}_X$'ten $g f$'ye bir homotopi olsun. Her $x$ için $t \mapsto H(x, t)$ yolu $x$'i $g(*)$ noktasına bağlar, dolayısıyla $X$ yol bağlantılıdır. @thm:fgrp-homotopy-invariance teoreminin 2. maddesi gereğince $\pi_1(X, x_0)$ bir noktanın grubuna izomorftur ve bu grup aşikârdır.
+:::
+
+::: lean cor:fgrp-contractible
 :::
 
 Demek ki Bölüm 1'deki her değişmezin artık bir grubu vardır. @prop:htpy-punctured-space gereğince $\pi_1(\mathbb{R}^n \setminus \{ 0 \}) \cong \pi_1(S^{n-1})$ olur. @ex:htpy-mobius gereğince Möbius şeridinin grubu çemberin grubudur ve @ex:htpy-letters gereğince her büyük harfin grubu bir noktanın, çemberin ya da sekiz şeklinin grubudur.

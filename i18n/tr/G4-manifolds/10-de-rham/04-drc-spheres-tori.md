@@ -1,7 +1,7 @@
 ---
 title: Küreler, simitler ve Betti sayıları
 source: content/G4-manifolds/10-de-rham/04-drc-spheres-tori.md
-source_hash: "a6079f24"
+source_hash: "4df620bf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,7 @@ $n \ge 1$ olsun. O zaman $k = 0$ ve $k = n$ için $H^k(S^n) \cong \mathbb{R}$ ve
 
 ::: proof
 $n = 1$ durumu @prop:drc-circle önermesidir. $n \ge 2$ olsun ve sonucun $S^{n-1}$ için doğru olduğunu kabul edelim. $U = S^n \setminus \{N\}$ ve $V = S^n \setminus \{S\}$ olsun; yani küreden kuzey kutbu ve güney kutbu çıkarılmıştır. Stereografik izdüşümler $U$ ve $V$'yi $\mathbb{R}^n$ üzerine taşıyan difeomorfizmalardır ve $U \cap V$'yi $\mathbb{R}^n \setminus \{0\}$ üzerine taşırlar. Bu yüzden $U$ ve $V$'nin kohomolojisi $0$ derecesinde $\mathbb{R}$, daha yüksek derecelerde $0$'dır (@thm:drc-poincare-lemma) ve @eq:drc-punctured gereğince $H^k(U \cap V) \cong H^k(S^{n-1})$ olur.
+
 1. $k \ge 1$ için, @eq:drc-mayer-vietoris dizisinin $H^k(U) \oplus H^k(V) \to H^k(U \cap V) \to H^{k+1}(S^n) \to H^{k+1}(U) \oplus H^{k+1}(V)$ kısmının iki ucunda $0$ vardır. Böylece $\delta \colon H^k(S^{n-1}) \cong H^{k+1}(S^n)$ olur. Tümevarım varsayımı gereğince bu, $H^n(S^n) \cong \mathbb{R}$ ve $1 \le k \le n - 2$ için $H^{k+1}(S^n) = 0$ sonucunu verir.
 2. $0$ derecesinde dizi $0 \to H^0(S^n) \to \mathbb{R}^2 \to H^0(U \cap V) \to H^1(S^n) \to 0$ biçimindedir. Burada $U \cap V$ bağlantılıdır ve $H^0(U \cap V) \cong \mathbb{R}$ olur. $\beta^*(a, b) = b - a$ dönüşümü örtendir, bu yüzden $H^1(S^n) = 0$ ve $H^0(S^n) \cong \mathbb{R}$ olur.
 3. $n$ derecesinin üstünde bütün gruplar $0$'dır. Hacim formunun integrali pozitiftir, bu yüzden tam değildir (@prop:stk-exact-zero) ve sınıfı $H^n(S^n)$ doğrusunu gerer.

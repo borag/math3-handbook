@@ -1,7 +1,7 @@
 ---
 title: "Çokgenlerden yüzeyler"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/05-cw-surfaces.md
-source_hash: "8c41ff28"
+source_hash: "971d97f4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $k \ge 2$ kenarlı bir *çokgen*, sınır çemberi üzerinde $k$ işaretli nokta
 
 ::: definition def:cw-polygon-word (Çokgen kelimesi)
 $k \ge 2$ ve $\varepsilon_i = \pm 1$ olmak üzere, her harfin tam olarak iki kez geçtiği bir $w = x_1^{\varepsilon_1} \cdots x_k^{\varepsilon_k}$ kelimesine **çokgen kelimesi** (word of a polygon) denir. Daha genel olarak bir *kelime ailesi*, her birinin uzunluğu en az $2$ olan ve her harfin toplamda tam olarak iki kez geçtiği böyle kelimelerin sonlu bir listesidir. $w$'nin $X_w$ *yüzeyi*, kenarları $w$ ile etiketlenmiş ve her harfin kenarları okları örtüşecek biçimde yapıştırılmış $k$ kenarlı çokgendir. Bir aile için her kelimeye bir çokgen alın ve aynı biçimde yapıştırın.
+:::
+
+::: lean def:cw-polygon-word
 :::
 
 İki kenarı, açıya göre doğrusal olan dönüşümle yapıştırıyoruz. Aynı harfi taşıyan bir kenar çiftinin iki olası türü vardır. Harf $x \ldots x$ biçiminde, aynı üsle iki kez geçiyorsa çift *bükülmüştür*, $x \ldots x^{-1}$ biçiminde geçiyorsa *bükülmemiştir*. Bütün çiftleri bükülmemiş olan bir kelime *yönlendirilebilirdir*. Simidin $a b a^{-1} b^{-1}$ karesinde iki çift de bükülmemiştir. $a b a b^{-1}$ karesinde $a$ çifti bükülmüştür, $a b a b$'de ise iki çift de bükülmüştür.

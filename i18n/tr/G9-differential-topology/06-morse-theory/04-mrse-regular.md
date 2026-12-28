@@ -1,7 +1,7 @@
 ---
 title: Kritik değerler arasında
 source: content/G9-differential-topology/06-morse-theory/04-mrse-regular.md
-source_hash: "6b1f9e79"
+source_hash: "445e9671"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $\xi$, $f$ için gradyan benzeri bir alansa $\Phi$'yi, $t \mapsto \Phi(q, t)$ e�
 ::: proof
 $\xi$ gradyan benzeri bir alan ya da $W$ üzerinde $\xi f > 0$ olan herhangi bir alan, örneğin bir gradyan olsun. $W$'nin bir komşuluğunda $\xi f > 0$ olur ve orada $\eta = \xi/(\xi f)$ koyarız. O zaman $\eta f = 1$ olur: $\eta$ boyunca $f$'nin değeri $1$ hızıyla artar.
 
-*$\partial X \cap W = \emptyset$ için madde 1.* $W$'nin bir komşuluğunda $\beta = 1$ olan pürüzsüz bir $\beta \colon X \to [0, 1]$ fonksiyonu alın. Desteği kompakt olsun ve bu komşuluğun içinde ve $X \setminus \partial X$ içinde kalsın. $0$ ile devam ettirilen $\beta\eta$ alanının $X \setminus \partial X$ içinde kompakt desteği vardır. Dolayısıyla bu alan tamdır (@thm:vff-compact-complete). Akışı $\sigma_t$ olsun. Bir eğri $W$ içinde kaldığı sürece $f$'nin değeri $1$ hızıyla artar. Dolayısıyla $q \in f^{-1}(a)$ noktasından çıkan eğri $0 \leq t \leq b - a$ için $W$ içinde kalır ve $p \in W$ noktasından geriye doğru giden eğri $f(p) - a$ süresi sonunda $a$ düzeyine ulaşır. Buna göre
+*$\partial X \cap W = \emptyset$ için madde 1.* $W$'nin bir komşuluğunda $\beta = 1$ olan pürüzsüz bir $\beta \colon X \to [0, 1]$ fonksiyonu alın. Desteği kompakt olsun ve $\xi f > 0$ olan komşuluğun içinde ve $X \setminus \partial X$ içinde kalsın. $0$ ile devam ettirilen $\beta\eta$ alanının $X \setminus \partial X$ içinde kompakt desteği vardır. Dolayısıyla bu alan tamdır (@thm:vff-compact-complete). Akışı $\sigma_t$ olsun. Bir eğri $W$ içinde kaldığı sürece $f$'nin değeri $1$ hızıyla artar. Dolayısıyla $q \in f^{-1}(a)$ noktasından çıkan eğri $0 \leq t \leq b - a$ için $W$ içinde kalır ve $p \in W$ noktasından geriye doğru giden eğri $f(p) - a$ süresi sonunda $a$ düzeyine ulaşır. Buna göre
 $$ \Phi(q, t) = \sigma_{t-a}(q) , \qquad \Phi^{-1}(p) = \bigl( \sigma_{a - f(p)}(p), f(p) \bigr) $$ {#eq:mrse-phi}
 dönüşümleri pürüzsüzdür ve birbirinin tersidir.
 

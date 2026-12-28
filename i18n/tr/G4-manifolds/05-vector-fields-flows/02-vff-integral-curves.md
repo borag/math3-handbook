@@ -1,7 +1,7 @@
 ---
 title: İntegral eğrileri
 source: content/G4-manifolds/05-vector-fields-flows/02-vff-integral-curves.md
-source_hash: "d26d2b23"
+source_hash: "2f25ffb3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,12 +35,15 @@ eğrisi $S^2$ üzerindedir ve hızı $(-r\sin(\alpha + t), r\cos(\alpha + t), 0)
 
 N3'ün teoremleri @eq:vff-ode sisteminin çözümlerini verir. Bu teoremler $\mathbb{R}^n$'nin tamamında bir Lipschitz koşulu ister, bu yüzden önce alanı keseriz.
 
-::: lemma lem:vff-cutoff (Bir alanı kesmek) {lean="none: this library has not stated it yet"}
+::: lemma lem:vff-cutoff (Bir alanı kesmek)
 $F \colon W \to \mathbb{R}^n$, açık bir $W \subseteq \mathbb{R}^n$ kümesi üzerinde pürüzsüz olsun ve $\bar{B}$, $W$ içinde kapalı bir yuvar olsun. $\bar{B}$ üzerinde $F$'ye eşit olan, $W$ içindeki kompakt bir kümenin dışında sıfır olan ve $\mathbb{R}^n$ üzerinde [[lipschitz-map|Lipschitz]] olan pürüzsüz bir $\tilde{F} \colon \mathbb{R}^n \to \mathbb{R}^n$ dönüşümü vardır.
 :::
 
 ::: proof
 Aynı merkezli, $W$ içinde daha büyük bir kapalı $\bar{B}'$ yuvarını ve $\bar{B}$ üzerinde $1$, $\bar{B}'$ dışında $0$ olan pürüzsüz bir $\beta$ fonksiyonunu alın; @lem:tgt-bump ispatındaki gibi. $W$ üzerinde $\tilde{F} = \beta F$, $W$ dışında $\tilde{F} = 0$ yazın. Türevi süreklidir ve $\bar{B}'$ dışında sıfırdır, dolayısıyla bir $L$ ile sınırlıdır. N2'deki ortalama değer eşitsizliğiyle $|\tilde{F}(\mathbf{x}) - \tilde{F}(\mathbf{y})| \le L |\mathbf{x} - \mathbf{y}|$ olur.
+:::
+
+::: lean lem:vff-cutoff
 :::
 
 ::: theorem thm:vff-integral-curves (İntegral eğrileri)
@@ -66,7 +69,7 @@ $\gamma_p$ eğrisine $X$'in $p$'den başlayan maksimal integral eğrisi (maximal
 
 Simit üzerinde sabit bir alanın integral eğrileri, açı haritalarında doğrulardır. @fig:vff-kronecker içindeki resimde görüldüğü gibi, davranışları eğime bağlıdır.
 
-::: proposition prop:vff-kronecker (Kronecker akışları) {lean="none: this library has not stated it yet"}
+::: proposition prop:vff-kronecker (Kronecker akışları)
 $\alpha \in \mathbb{R}$ olsun ve @eq:smf-torus ile verilen $T^2$ simiti üzerinde $X = \partial/\partial u + \alpha \, \partial/\partial v$ alanını alın. $\mathbf{x}(u_0, v_0)$ noktasından geçen maksimal integral eğrisi şudur:
 $$ \gamma(t) = \mathbf{x}(u_0 + t, \ v_0 + \alpha t) , \qquad t \in \mathbb{R} . $$ {#eq:vff-kronecker}
 
@@ -79,6 +82,9 @@ $(u_0 + t, v_0 + \alpha t)$ noktasını içeren bir açı haritasında eğrinin 
 
 1. $t + 2\pi b$ anında açılar $2\pi b$ ve $2\pi a$ kadar artmıştır ve $\mathbf{x}$ her açıda $2\pi$ periyotludur.
 2. Dönel simit, $\mathbf{x}(u, v) \mapsto (e^{iu}, e^{iv})$ ile $S^1 \times S^1 \subseteq \mathbb{C}^2$ kümesine difeomorftur. Bu dönüşümle $\gamma(2\pi s)$, $(e^{iu_0} e^{2\pi i s}, e^{iv_0} e^{2\pi i \alpha s})$ olur. Bu, @prop:sie-dense-line içindeki yoğun doğrunun $(e^{iu_0}, e^{iv_0})$ sabit noktasıyla çarpılmış hâlidir. Sabit bir noktayla çarpma $S^1 \times S^1$ üzerinde bir homeomorfizmadır, dolayısıyla iki özelliği de korur.
+:::
+
+::: lean prop:vff-kronecker
 :::
 
 Bu türden bir akışa **Kronecker akışı** (Kronecker flow) ya da simit üzerinde doğrusal akış (linear flow on the torus) denir. $\alpha = 2/3$ için eğri, $u$ üç kez, $v$ iki kez dönünce kapanır. $\alpha = \sqrt{2}$ için eğri hiç kapanmaz ve $t$ büyürken simitin her noktasına yaklaşır.

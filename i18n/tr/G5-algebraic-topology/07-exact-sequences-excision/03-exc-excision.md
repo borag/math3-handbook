@@ -1,7 +1,7 @@
 ---
 title: "Eksizyon"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/03-exc-excision.md
-source_hash: "ccb59689"
+source_hash: "743a4bd1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ $$ C_n(B) / C_n(A \cap B) \to (C_n(A) + C_n(B)) / C_n(A) , $$
 
 ::: definition def:exc-good-pair (İyi çift)
 $A$, $X$'in boş olmayan kapalı bir alt uzayı ise ve içi $A$'yı içeren kapalı bir $V$ kümesinin bir deformasyon retraktı ise $(X, A)$ çiftine **iyi çift** (good pair) denir.
+:::
+
+::: lean def:exc-good-pair
 :::
 
 Örneğin $(D^n, S^{n-1})$, $V = \{ x : \frac{1}{2} \le |x| \le 1 \}$ ile bir iyi çifttir. Kapalı bir diske homeomorf kapalı bir komşuluğu olan bir $x$ noktası bir $(X, \{ x \})$ iyi çifti verir.

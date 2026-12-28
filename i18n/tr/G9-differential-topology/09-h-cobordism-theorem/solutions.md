@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/G9-differential-topology/09-h-cobordism-theorem/solutions.md
-source_hash: "d652e50d"
+source_hash: "23f65350"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ $$ \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} \to \begin{pmatrix} 1 & 1 \\ -1
 
 ::: solution exr:hcob-other-side
 1. Bütün $H_i(W, V)$ grupları $0$ olduğundan, @thm:coh-uct gereğince bütün $H^j(W, V)$ grupları $0$'dır. Dualite, $V$ ile $V'$'nün rolleri değiştirilerek, $H_k(W, V') \cong H^{n-k}(W, V) = 0$ verir.
-2. $C$, $V$'ye göre bir ayrışımın kompleksi olsun. Tamdır ve sonlu ranklı serbest gruplardan oluşur. Dolayısıyla her $C_\lambda$, $\ker D_\lambda \oplus C_\lambda'$ biçimindedir ve $D_\lambda$, $C_\lambda'$'yü $\ker D_{\lambda-1}$ üzerine izomorf olarak gönderir. Burada $\ker D_{\lambda-1}$'in serbest olduğunu kullanırız. Dolayısıyla uygun tabanlarda her matris $\begin{pmatrix} 0 & I \\ 0 & 0 \end{pmatrix}$ olur. Devrik matrisler de, bloklar ters sırada olmak üzere, bu biçimdedir ve tam bir kompleks oluştururlar. @eq:hndl-dual-matrix gereğince bunlar işaretler farkıyla dual ayrışımın matrisleridir ve işaretler ne çekirdekleri ne de görüntüleri değiştirir.
+2. $C$, $V$'ye göre bir ayrışımın kompleksi olsun. Tamdır ve sonlu ranklı serbest değişmeli gruplardan oluşur. Dolayısıyla her $C_\lambda$, $\ker D_\lambda \oplus C_\lambda'$ biçimindedir ve $D_\lambda$, $C_\lambda'$'yü $\ker D_{\lambda-1}$ üzerine izomorf olarak gönderir. Burada $\ker D_{\lambda-1}$'in serbest olduğunu kullanırız. Dolayısıyla uygun tabanlarda her matris $\begin{pmatrix} 0 & I \\ 0 & 0 \end{pmatrix}$ olur. Devrik matrisler de, bloklar ters sırada olmak üzere, bu biçimdedir ve tam bir kompleks oluştururlar. @eq:hndl-dual-matrix gereğince bunlar işaretler farkıyla dual ayrışımın matrisleridir ve işaretler ne çekirdekleri ne de görüntüleri değiştirir.
 3. Önermede $W$ basit bağlantılıdır, dolayısıyla @prop:pdual-orientation-cover içindeki madde 4, $W$'nin içine uygulandığında, $W$'nin yönlendirilebilir olduğunu verir. Dolayısıyla madde 1, koşul 2'nin koşul 3'ü gerektirdiğini gösterir. $W$'yi baş aşağı çevirin: $V$ ile $V'$'nün yerleri değiştirilerek yapılan aynı akıl yürütme diğer yönü verir.
 :::
 
@@ -146,7 +146,7 @@ $D = D^{n+3}$ ve $T \cong \Delta \times D^2$ kapalı tüp olsun. $\Delta$ büzü
 :::
 
 ::: solution exr:hcob-surface-curves
-*Çember.* $F_1$ içinde $F_1$'i ayırmayan bir $a_1$ çemberi ve $F_2$ içinde aynı türden bir $a_2$ çemberi alın. Bunları $M$'yi bir kez kesen dar bir bantla birleştirin. Bandın uçları çıkarılmış iki çember, bandın iki uzun kenarıyla birlikte bir $N$ çemberi oluşturur. Bu çember $M$ ile, bandın her kenarında bir tane olmak üzere, iki noktada kesişir. $M$, $F_1$'in sınırı olduğundan sınıfı $0$'dır ve $I(M, N) = 0$. Dolayısıyla işaretler terstir. Bant, $N$ ile iki çember arasındaki sınır olduğundan, uygun yönlendirmelerle $[N] = [a_1] + [a_2]$ olur.
+*Çember.* $F_1$ içinde $F_1$'i ayırmayan bir $a_1$ çemberi ve $F_2$ içinde aynı türden bir $a_2$ çemberi alın. Bunları $M$'yi bir kez kesen dar bir bantla birleştirin. Bandın uçları çıkarılmış iki çember, bandın iki uzun kenarıyla birlikte bir $N$ çemberi oluşturur. Bu çember $M$ ile, bandın her kenarında bir tane olmak üzere, iki noktada kesişir. $M$, $F_1$'in sınırı olduğundan sınıfı $0$'dır ve $I(M, N) = 0$. Dolayısıyla işaretler terstir. $N - a_1 - a_2$ zinciri işaret farkıyla bandın sınırı olduğundan, uygun yönlendirmelerle $[N] = [a_1] + [a_2]$ olur.
 
 *İzotopi yok.* $F$'nin bir $\Phi$ izotopisi için $\Phi_1(M) \cap N = \emptyset$ olduğunu varsayalım. O zaman $N' = \Phi_1^{-1}(N)$, $M$ ile kesişmez. Bağlantılıdır, dolayısıyla $F_1$ ya da $F_2$ içindedir. $\Phi_1$ özdeşliğe homotop olduğundan sınıfı $[N]$'ye eşittir. Ama $H_1(F) = H_1(F_1) \oplus H_1(F_2)$'dir ve $[N]$'nin bileşenleri $[a_1] \neq 0$ ve $[a_2] \neq 0$'dır. Dolayısıyla $[N]$ iki toplanandan hiçbirinde değildir. Bu bir çelişkidir.
 
@@ -201,7 +201,7 @@ Başlangıçta en büyük elemanların iki ya da üç basamağı vardır. Yol bo
 :::
 
 ::: solution exr:hcob-lean-matrices
-$S$ matrisi üç elemanter matrisin çarpımıdır ve $T$ bunlardan biridir. Dolayısıyla kapanış, Mathlib'in bildiği her iki üreteci içerir. $S$ için eşitlik, $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ matrisi için üç kaydırmanın listesidir. Buradaki bütün matrislerin elemanları belirli tam sayılardır, dolayısıyla `decide` aralarındaki eşitlikleri ispatlar.
+$S$ matrisi üç elemanter matrisin çarpımıdır ve $T$'nin kendisi elemanterdir. Dolayısıyla kapanış, Mathlib'in bildiği her iki üreteci içerir. $S$ için eşitlik, $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ matrisi için üç kaydırmanın listesidir. Buradaki bütün matrislerin elemanları belirli tam sayılardır, dolayısıyla `decide` aralarındaki eşitlikleri ispatlar.
 
 ```lean
 import Mathlib.LinearAlgebra.Matrix.FixedDetMatrices

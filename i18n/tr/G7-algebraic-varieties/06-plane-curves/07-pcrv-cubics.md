@@ -1,7 +1,7 @@
 ---
 title: "Kübikler"
 source: content/G7-algebraic-varieties/06-plane-curves/07-pcrv-cubics.md
-source_hash: "ec7593e6"
+source_hash: "ed256cc6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,16 +16,13 @@ $$ F = \tfrac{3}{4}uv^2 + \tfrac{1}{4}u^3 + z^3 . $$
 $u = -\frac{4}{3}w$ ile bu, $F = -\bigl(v^2w - z^3 + \frac{16}{27}w^3\bigr)$ olur. Demek ki eğri $v^2w = z^3 - \frac{16}{27}w^3$'tür. Büküm noktası sonsuza taşınmıştır.
 :::
 
-::: theorem thm:pcrv-cubics (Kübiklerin normal formu)
+::: theorem thm:pcrv-cubics (Kübiklerin normal formu) {lean="none: this library has only one direction of the smoothness criterion, not the normal form"}
 $\operatorname{char} k \ne 2, 3$ olsun. $F$ indirgenemez bir kübik olsun.
 
 1. Projektif bir koordinat değişikliğinden ve bir sabitle çarpmadan sonra
 $$ F = y^2z - x^3 - axz^2 - bz^3 \qquad \text{burada } a, b \in k . $$ {#eq:pcrv-normal-cubic}
 2. Bütün $a, b \in k$ için @eq:pcrv-normal-cubic formu indirgenemezdir. Ancak ve ancak $4a^3 + 27b^2 \ne 0$ ise pürüzsüzdür.
 3. Pürüzsüz olmayan indirgenemez bir kübiğin tek bir tekil noktası vardır, bu da bir düğüm ya da bir sivri noktadır. Düğümse, bir koordinat değişikliğinden ve bir sabitle çarpmadan sonra $F$, $y^2z - x^3 - x^2z$ olur. Sivri noktaysa, $F$ bu yolla $y^2z - x^3$ olur.
-:::
-
-::: lean thm:pcrv-cubics
 :::
 
 @fig:pcrv-cubics olası gerçek şekilleri gösterir.

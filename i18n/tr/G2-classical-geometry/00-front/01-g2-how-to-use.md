@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/G2-classical-geometry/00-front/01-g2-how-to-use.md
-source_hash: "12af7f53"
+source_hash: "c7e9a92e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Her bölümün parçaları aynıdır.
 8. Bir özet.
 9. Dört basamaklı bir merdiven üzerinde alıştırmalar. Bir yıldız (★), bir kısmın doğrudan kullanımıdır. İki yıldız (★★), bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bazılarının ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bazıları özgün makalelerden alınmıştır. Her alıştırmanın, bölümünün sonunda bir çözümü ya da ipucu vardır.
 
-Bu kitapta Lean kodlu kutu yoktur. Sonuçlarından bazıları, serinin Lean kütüphanesinde, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean ile de ispatlanmıştır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir. Lean kütüphanesi Mathlib'de evirtim, yansımalar, afin uzaylar, projektif uzaylar ve üst yarı düzlem vardır. Çapraz oran, duvar kâğıdı grupları ve hiperboloit modeli henüz yoktur; bu yüzden bu kitabın bazı teoremlerinin henüz biçimsel bir ispatı yoktur.
+Bu kitabın birçok ifadesinin ardından “Lean'de” adlı kutular gelir. Böyle bir kutu, ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Kitabın bazı sonuçları, serinin Lean kütüphanesinde, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean ile de ispatlanmıştır. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir. Lean kütüphanesi Mathlib'de evirtim, yansımalar, afin uzaylar, projektif uzaylar ve üst yarı düzlem vardır. Çapraz oran, duvar kâğıdı grupları ve hiperboloit modeli henüz yoktur; bu yüzden bu kitabın bazı teoremlerinin henüz biçimsel bir ispatı yoktur.
 
 ## Nasıl okunur
 

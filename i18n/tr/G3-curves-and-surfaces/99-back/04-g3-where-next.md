@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/G3-curves-and-surfaces/99-back/04-g3-where-next.md
-source_hash: "bc2a9d7b"
+source_hash: "ac88c34b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bölüm 3'teki regüler yüzeyler, $\mathbb{R}^3$ içindeki $2$ boyutlu altmanif
 
 ## G5 Cebirsel Topoloji
 
-Bölüm 10, $\chi$'nin üçgenlemeye bağlı olmadığını Gauss-Bonnet teoremiyle, yani bir metrikle ispatladı ve kompakt yüzeylerin sınıflandırmasını ifade etti. G5 ikisini de, üçgenlenmiş her yüzey için homolojiyle ispatlar. Bölüm 2'deki dönme indeksi, çemberden çembere giden bir dönüşümün derecesidir. G5, kompakt yönlendirilmiş yüzeyler arasındaki herhangi bir dönüşümün derecesini tanımlar. O zaman $\iint_S K\,dA$, Gauss dönüşümünün derecesinin $4\pi$ katıdır ve Kısım 10.6'daki Poincaré-Hopf teoremi Euler sınıfı hakkında bir ifade olur. G5 için G1 ve A4 gerekir.
+Bölüm 10, $\chi$'nin üçgenlemeye bağlı olmadığını Gauss-Bonnet teoremiyle, yani bir metrikle ispatladı ve kompakt yüzeylerin sınıflandırmasını ifade etti. G5, homeomorf yüzeyler için $\chi$'nin aynı olduğunu metrik kullanmadan ispatlar. Sınıflandırmayı da homeomorfizma farkıyla ispatlar, G9 ise onu difeomorfizma farkıyla ispatlar. Bölüm 2'deki dönme indeksi, çemberden çembere giden bir dönüşümün derecesidir. G5, kompakt yönlendirilmiş yüzeyler arasındaki herhangi bir dönüşümün derecesini tanımlar. O zaman $\iint_S K\,dA$, Gauss dönüşümünün derecesinin $4\pi$ katıdır ve Kısım 10.6'daki Poincaré-Hopf teoremi Euler sınıfı hakkında bir ifade olur. G5 için G1 ve A4 gerekir.
 
 ## G11 Karakteristik Sınıflar
 

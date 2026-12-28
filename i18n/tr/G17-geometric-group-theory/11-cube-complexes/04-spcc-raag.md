@@ -1,7 +1,7 @@
 ---
 title: Dik açılı Artin grupları
 source: content/G17-geometric-group-theory/11-cube-complexes/04-spcc-raag.md
-source_hash: "ef0692e2"
+source_hash: "c46803e0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -94,13 +94,13 @@ Bu kompleksin her $v \in V$ için bir $v$ ilmeği, $\Gamma$'nın her ayrıtı i�
 :::
 
 ::: figure fig:spcc-salvetti {fig=g17-spcc-salvetti width=0.8}
-Köşeleri $a, b, c, d$ olan yol için $S_\Gamma$'nın köşesinin linki. Her harf için iki köşesi ve $\Gamma$'nın her ayrıtı için dört ayrıtı, yani $8$ köşesi ve $12$ ayrıtı vardır. $\Gamma$'nın her ayrıtı dört ayrıtlı bir ilmek verir ve hiç üçgen yoktur.
+Köşeleri $a, b, c, d$ olan yol için $S_\Gamma$'nın köşesinin linki. $\Gamma$'nın her köşesi için iki köşesi ve $\Gamma$'nın her ayrıtı için dört ayrıtı, yani $8$ köşesi ve $12$ ayrıtı vardır. $\Gamma$'nın her ayrıtı dört ayrıtlı bir ilmek verir ve hiç üçgen yoktur.
 :::
 
 ::: proof
 1\. Kareler, $uv$ ayrıtları için $[u, v]$ kelimeleri boyunca yapıştırılır. Boyutu en az $3$ olan hücreler grubu değiştirmediği için (@thm:cw-two-skeleton) iddia @prop:cw-presentation ile aynıdır.
 
-2\. $o$'dan başlayan yönlü ayrıtlar, $v \in V$ için $v^+$ ($v$ ilmeği) ve $v^-$ (bunun tersi) ayrıtlarıdır. $\sigma$'nın küpünün bir köşesi, her $v \in \sigma$ için bir $\varepsilon_v$ işaretinin seçimidir. Bu, köşeleri $v^{\varepsilon_v}$, $v \in \sigma$ olan simpleksi verir. Demek ki bir simpleksin köşeleri farklıdır ve $\sigma$'yı ve işaretleri belirler. Link bir simpleksel komplekstir. İki $u^\varepsilon$ ve $v^\delta$ köşesi ancak ve ancak $u$ ile $v$ $\Gamma$'da birbirine bağlıysa bağlıdır. Bu yüzden herhangi ikisi birbirine bağlı olan köşelerden oluşan bir kümede her harf için en çok bir işaret bulunur ve kümenin harfleri bir klik oluşturur. Demek ki bu küme bir simpleksin köşelerinin kümesidir ve link bir bayrak kompleksidir. Şimdi @cor:spcc-cover sonucunu kullanın. $S_\Gamma$ uzayı kompakttır, dolayısıyla etki @cor:qiso-universal-cover gereğince geometriktir.
+2\. $o$'dan başlayan yönlü ayrıtlar, $v \in V$ için $v^+$ ($v$ ilmeği) ve $v^-$ (bunun tersi) ayrıtlarıdır. $\sigma$'nın küpünün bir köşesi, her $v \in \sigma$ için bir $\varepsilon_v$ işaretinin seçimidir. Bu, köşeleri $v^{\varepsilon_v}$, $v \in \sigma$ olan simpleksi verir. Demek ki bir simpleksin köşeleri farklıdır ve $\sigma$'yı ve işaretleri belirler. Link bir simpleksel komplekstir. İki $u^\varepsilon$ ve $v^\delta$ köşesi ancak ve ancak $u$ ile $v$ $\Gamma$'da birbirine bağlıysa bağlıdır. Bu yüzden herhangi ikisi birbirine bağlı olan köşelerden oluşan bir kümede $\Gamma$'nın her köşesi için en çok bir işaret bulunur ve $\Gamma$'nın bu köşeleri bir klik oluşturur. Demek ki bu küme bir simpleksin köşelerinin kümesidir ve link bir bayrak kompleksidir. Şimdi @cor:spcc-cover sonucunu kullanın. $S_\Gamma$ uzayı kompakttır, dolayısıyla etki @cor:qiso-universal-cover gereğince geometriktir.
 
 3\. $m$ köşeli bir $\Delta$ kliği, @cor:spcc-subgroups gereğince $A_\Delta = \mathbb{Z}^m$ verir. Tersine $\mathbb{Z}^m \leq A_\Gamma$ olsun. @prop:catz-geometric gereğince elemanları yarı basittir. Demek ki @thm:catz-flat-torus gereğince $E^m$'nin $X_\Gamma$ içine bir izometrik gömmesi vardır. $F$ bunun görüntüsü olsun. İçi $F$ ile kesişen küpler arasında $C$, en büyük $k$ boyutuna sahip olsun ve $z \in F$, $C$'nin içinde bir nokta olsun. $z$ yakınında $X_\Gamma$ uzayı, $C$'nin ve $C$'yi yüz olarak bulunduran küplerin içlerindeki noktalardan oluşur. Bu sonuncular $F$ ile kesişmez. Demek ki $F$'nin $z$ çevresindeki küçük bir yuvarı $C$'nin içindedir ve bu, $E^m$'nin $E^k$ içine izometrik olarak gömülmüş bir yuvarıdır. Buradan $m \leq k$ elde edilir. $C$ küpü $k$ köşeli bir kliğe karşılık gelir ve bu köşelerin $m$ tanesi bir klik oluşturur.
 :::

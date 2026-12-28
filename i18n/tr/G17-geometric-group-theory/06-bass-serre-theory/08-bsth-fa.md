@@ -1,7 +1,7 @@
 ---
 title: "Her ağacın bir köşesini sabitleyen gruplar"
 source: content/G17-geometric-group-theory/06-bass-serre-theory/08-bsth-fa.md
-source_hash: "0864110d"
+source_hash: "63494df7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $G$ sayılabilir değilse koşul 1 değişir: $G$, alt grupların kesin artan bi
 
 $G$'nin sonlu üreteçli olmadığını varsayalım. $G$ sayılabilir olduğundan, $G_0 \subsetneq G_1 \subsetneq G_2 \subsetneq \cdots$ gruplarının birleşimidir. $T$'nin köşeleri bütün $n \geq 0$ için $gG_n$ yan kümeleri olsun ve $gG_n$'den $gG_{n+1}$'e bir ayrıt bulunsun. $g^{-1}h \in G_k$ ise $gG_k = hG_k$ olur, bu yüzden $T$ bağlantılıdır. Her köşede tek bir ayrıt başlar. Bu yüzden pozitif uzunluklu kapalı bir yol, $n$'nin en küçük olduğu bir köşeye gelir ve oradan aynı ayrıtla ayrılır. Yolun ayrıtları birbirinden farklı değildir ve $T$ bir ağaçtır. $G$ grubu $gG_n$ köşesini sabitleseydi $G = G_n$ olurdu, bu ise yanlıştır.
 
-*Koşullar FA özelliğini verir.* $G$, $T$ üzerinde ters çevirme olmadan etki etsin. @thm:bsth-structure gereğince $G$, $Y = G \backslash T$ üzerindeki bir gruplar çizgesinin temel grubudur. Bütün köşe gruplarını $1$'e gönderirsek, bir maksimal ağacın dışındaki ayrıtlar üzerindeki serbest grubu elde ederiz. Koşul 2 gereğince böyle ayrıtlar yoktur. Bu yüzden $T_0$'ın köşelerinin sabitleyenleri $G$'yi üretir ve bunların sonlu tanesi yeterlidir. $T_1 \subseteq T_0$, bunların köşelerini içeren sonlu bir alt ağaç olsun. $g$, $T_1$'in bir köşesini sabitliyorsa $T_1$ ile $gT_1$ kesişir. Bu yüzden bütün $gT_1$'lerin birleşimi, $G$'nin koruduğu ve sonlu sayıda ayrıt yörüngesi olan bir alt ağaçtır.
+*Koşullar FA özelliğini verir.* $G$, $T$ üzerinde ters çevirme olmadan etki etsin. @thm:bsth-structure gereğince $G$, $Y = G \backslash T$ üzerindeki bir gruplar çizgesinin temel grubudur. Köşe grupları, @lem:bsth-lift içindeki gibi bir $T_0 \subseteq T$ alt ağacının köşelerinin sabitleyenleridir; bu alt ağacın görüntüsü $Y$'nin bir maksimal ağacıdır. Bütün köşe gruplarını $1$'e gönderirsek, bu maksimal ağacın dışındaki ayrıtlar üzerindeki serbest grubu elde ederiz. Koşul 2 gereğince böyle ayrıtlar yoktur. Bu yüzden $T_0$'ın köşelerinin sabitleyenleri $G$'yi üretir ve bunların sonlu tanesi yeterlidir. $T_1 \subseteq T_0$, bunların köşelerini içeren sonlu bir alt ağaç olsun. $g$, $T_1$'in bir köşesini sabitliyorsa $T_1$ ile $gT_1$ kesişir. Bu yüzden bütün $gT_1$'lerin birleşimi, $G$'nin koruduğu ve sonlu sayıda ayrıt yörüngesi olan bir alt ağaçtır.
 
 Böyle bütün alt ağaçlar arasından, ayrıt yörüngelerinin sayısı en az olan bir $T'$ seçelim. Hiç ayrıt yoksa $T'$ tek bir köşeden oluşur ve $G$ onu sabitler. Aksi hâlde $T'$'nin bir $e$ ayrıtını seçelim ve $Ge$ yörüngesinin dışındaki bütün ayrıtları büzelim. Koşul 2 gereğince yeni bölüm çizgesi bir ilmek değildir, bu yüzden $G = A *_C B$ olur. Burada $A$ ve $B$, $e$'nin uç noktalarının yeni ağaçtaki sabitleyenleridir. Koşul 3 gereğince $G = B$ ya da $G = A$ olur. Bu yüzden $G$, büzülen bileşenlerden birini korur. Bu bileşen, daha az ayrıt yörüngesi olan bir alt ağaçtır ve bu, $T'$'nin seçimiyle çelişir.
 :::

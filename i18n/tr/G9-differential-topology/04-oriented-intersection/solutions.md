@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/G9-differential-topology/04-oriented-intersection/solutions.md
-source_hash: "3affd47b"
+source_hash: "72224fad"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -243,5 +243,6 @@ $$ C' \bigl( (1 + |r|)^{-2} + \varepsilon \bigr) . $$
 $\varepsilon$ terimi integrale en çok $2C'\ell h$ katar. Diğer terimin bütün $r$'ler üzerinden integrali sonludur, bu yüzden baskın yakınsaklık gereğince $\varepsilon \to 0$ limitini integralin altında alabiliriz. Limitte $G = rT + u$ olur. $r = \tan\varphi$ ile $G$'nin yönü $\cos\varphi \, u + \sin\varphi \, T$, yani madde 2'deki $c$ dönüşümüdür; $r$'nin $-\infty$'dan $\infty$'a gitmesi $\varphi$'nin $-\pi/2$'den $\pi/2$'ye gitmesidir. O hâlde şerit üzerindeki integral, $\varepsilon \to 0$ limitinde $4\pi \operatorname{Tw}$'den en çok $C_2h$ kadar farklıdır.
 
 *Son.* Bütün küçük $h$'ler için $|4\pi \operatorname{Lk} - 4\pi \operatorname{Wr} - 4\pi \operatorname{Tw}| \leq (C_1 + C_2)h$ olur. O hâlde formül geçerlidir.
+
 4. Bir düzlemde determinanttaki üç vektör bağımlıdır, bu yüzden $\operatorname{Wr} = 0$ olur ve $\operatorname{Tw} = \operatorname{Lk}$ bir tam sayıdır. Genel olarak yalnızca $\operatorname{Lk}$ bir tam sayıdır. Yalnızca $\operatorname{Wr}$, $x$ eğrisi tarafından belirlenir; $\operatorname{Lk}$ ve $\operatorname{Tw}$ kurdeleye bağlıdır. O hâlde aynı eğri üzerindeki bütün kurdelelerin $\operatorname{Lk} - \operatorname{Tw}$ farkı aynıdır. Fuller bunu kıvrılmanın tanımı olarak alır [@fuller1971].
 :::

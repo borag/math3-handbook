@@ -1,12 +1,12 @@
 ---
 title: Yuvarları saymak
 source: content/G17-geometric-group-theory/03-growth/01-grow-opening.md
-source_hash: "af4cf399"
+source_hash: "35d27b0d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Tablo beş grup için $b(n)$'yi gösteriyor. İlk dördü, her zamanki üreteçleriyle, @sec:wmet-gallery kısmındadır. $\mathfrak{G}$ grubu, mertebesi $2$ olan dört üreteciyle Grigorchuk grubudur ve @sec:grow-intermediate onu tanımlar.
+Tablo beş grup için $b(n)$'yi gösteriyor. $\mathfrak{G}$ grubu, mertebesi $2$ olan dört üreteciyle Grigorchuk grubudur ve @sec:grow-intermediate onu tanımlar. $\mathbb{Z}^2$, $H(\mathbb{Z})$ ve $L_2$ grupları @sec:wmet-gallery kısmında, $F_2$ ise @ex:wmet-first-balls örneğindedir; her biri her zamanki üreteçleriyle alınmıştır.
 
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25,6 +25,6 @@ Demek ki kuvvet $4$'tür. Bunun nedeni $z = [x, y]$ elemanıdır: @prop:wmet-hei
 $yx = xyz^{-1}$ gibi kısa bir bağıntı birçok kelimeyi eşit yapar ve o zaman $b(n)$ küçük kalır. Bu bölümün sorusu şudur. *Hangi grupların yuvarları en çok $n$'nin bir kuvveti kadar hızlı büyür?* Heisenberg grubu nilpotenttir. Bunun bir rastlantı olmadığını göreceğiz.
 
 ::: check chk:grow-opening
-1. Tablodan $H(\mathbb{Z})$ ve $F_2$ için $\log_2 (b(8)/b(4))$ değerini hesaplayın. Daha büyük $n$ için $b(2n)/b(n)$ oranını alırsanız bu iki sayıdan hangisi büyür?
+1. Tablodan $H(\mathbb{Z})$ ve $F_2$ için $\log_2 (b(8)/b(4))$ değerini hesaplayın. Daha büyük $n$ için $b(2n)/b(n)$ oranını alırsanız bu iki sayıdan hangisi sınırsız büyür?
 2. Üreteçleri $x^{\pm 1}, y^{\pm 1}$ olan her grup için $b(n)$ en çok $1 + 4 + 4 \cdot 3 + \dots + 4 \cdot 3^{n-1}$ midir? Neden?
 :::

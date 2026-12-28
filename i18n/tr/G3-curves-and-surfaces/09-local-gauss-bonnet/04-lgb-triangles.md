@@ -1,7 +1,7 @@
 ---
 title: Jeodezik üçgenler
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/04-lgb-triangles.md
-source_hash: "e364affe"
+source_hash: "8ee0a8bd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Pozitif yönlendirilmiş sınırı, kenarları jeodezik yayları (@def:geo-geode
 
 Dış açılar $(-\pi, \pi)$ aralığında olduğundan iç açılar $(0, 2\pi)$ aralığındadır. Birim hızlı bir jeodeziğin her noktasında $\kappa_g = 0$ olur, bu yüzden bir jeodezik çokgenin kenarları boyunca @eq:lgb-gauss-bonnet içindeki ilk toplam $0$'dır.
 
-::: theorem thm:lgb-angle-sum (Bir jeodezik çokgenin açılar toplamı)
+::: theorem thm:lgb-angle-sum (Bir jeodezik çokgenin açılar toplamı) {lean="none: this library has only the step from the local Gauss-Bonnet formula, which is a hypothesis here"}
 $P$, $n$ köşeli ve $\alpha_1, \dots, \alpha_n$ iç açılı bir jeodezik çokgen olsun. O zaman
 $$ \alpha_1 + \dots + \alpha_n = (n - 2)\pi + \iint_P K\,dA . $$ {#eq:lgb-angle-sum}
 Özel olarak, $\alpha$, $\beta$, $\gamma$ iç açılı bir jeodezik $T$ üçgeninde $\alpha + \beta + \gamma = \pi + \iint_T K\,dA$ olur.
@@ -24,9 +24,6 @@ $$ \alpha_1 + \dots + \alpha_n = (n - 2)\pi + \iint_P K\,dA . $$ {#eq:lgb-angle-
 
 ::: proof
 Kenarlarda $\kappa_g = 0$ olduğundan @thm:lgb-gauss-bonnet, $\iint_P K\,dA + \sum_{i=1}^{n} (\pi - \alpha_i) = 2\pi$ eşitliğini verir. $\alpha_i$'lerin toplamını yalnız bırakın.
-:::
-
-::: lean thm:lgb-angle-sum
 :::
 
 Demek ki farkın işaretini $K$'nin işareti belirler. $K > 0$ olan yerde bir jeodezik üçgenin açıları toplamı $\pi$'den büyük, $K < 0$ olan yerde küçüktür. $K = 0$ olan bir yüzeyde ise tam $\pi$'dir. Açılar ve eğrilik içsel olduğundan, arazide büyük üçgenlerin açılarını ölçen bir haritacı, araziden ayrılmadan üçgenlerin içindeki toplam eğriliği bulabilir.
@@ -43,16 +40,13 @@ $\mathbf{x}(u, v) = (\cos u, \sin u, v)$ silindirinde katsayılar $E = G = 1$ ve
 
 $r$ yarıçaplı bir kürede eğrilik $1/r^2$ sabitidir ve jeodezikler büyük çemberlerdir. O zaman @thm:lgb-angle-sum bir alan formülüne dönüşür.
 
-::: theorem thm:lgb-girard (Girard teoremi)
+::: theorem thm:lgb-girard (Girard teoremi) {lean="none: this library has only the step from the angle sum of a geodesic triangle, which is a hypothesis here"}
 $r$ yarıçaplı bir küre üzerinde, $\alpha$, $\beta$, $\gamma$ iç açılı bir jeodezik $T$ üçgeninin alanı şudur:
 $$ A(T) = r^2\,(\alpha + \beta + \gamma - \pi) . $$ {#eq:lgb-girard}
 :::
 
 ::: proof
 @thm:lgb-angle-sum gereğince $\alpha + \beta + \gamma - \pi = \iint_T r^{-2}\,dA = A(T)/r^2$.
-:::
-
-::: lean thm:lgb-girard
 :::
 
 $\alpha + \beta + \gamma - \pi$ sayısı, üçgenin [küresel fazlalık]{.idx} değeridir. Teoremin eğriliği hiç kullanmayan ikinci bir ispatı vardır ve @fig:lgb-girard içindeki resim bu ispatı gösteriyor. Bir $\mathbf{p}$ noktasından karşıt $-\mathbf{p}$ noktasına giden iki büyük yarım çember küreyi iki [küresel ikigen]{.idx}e ayırır. Köşelerindeki açısı $\alpha$ olan bir küresel ikigenin alanı $2\alpha r^2$'dir. Gerçekten de $\mathbf{p}$'den geçen eksen etrafındaki bir dönme, küresel ikigenleri aynı açılı küresel ikigenlere taşır, bu yüzden bir küresel ikigenin alanı $\alpha$ ile orantılıdır. $\alpha = \pi$ için küresel ikigen bir yarım küredir, alanı $2\pi r^2$'dir.

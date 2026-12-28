@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/G9-differential-topology/10-exotic-spheres/solutions.md
-source_hash: "090a386e"
+source_hash: "01950563"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -201,7 +201,7 @@ Bu, Gromoll ve Meyer'in bir teoremidir [@gromollmeyer1974]. Bölümün bir manif
 $4 \cdot 25 - 1 = 99$ olduğundan `BoundaryOrders(25)` çağrısını yaparız. Listenin $24$ elemanı vardır. İlk dokuzu @sec:exot-computing kısmındaki tablodadır. Diğerlerinden bazıları şunlardır:
 
 | $k$ | boyut | $bP_{4k}$'nin mertebesi | basamak sayısı |
-| --- | --- | --- | --- |
+| --- | ------- | ------------------------------------ | ----- |
 | 11 | 43 | 341653284209033216 | 18 |
 | 12 | 47 | 8316321134799694594048 | 22 |
 | 13 | 51 | 740764429532373450752 | 21 |

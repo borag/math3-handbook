@@ -1,7 +1,7 @@
 ---
 title: Hilbert teoremi
 source: content/G3-curves-and-surfaces/12-constant-curvature/05-ccs-hilbert.md
-source_hash: "37b47394"
+source_hash: "a6f1021e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Solda: psödoküre üzerindeki iki asimptotik eğri ailesi ve ağın gölgelenmi
 
 ## Bir dörtgenin alanı
 
-::: proposition prop:ccs-net-area (Ağın dörtgenleri)
+::: proposition prop:ccs-net-area (Ağın dörtgenleri) {lean="none: Lean shows only that the area element is the sine of the angle and that the four angles give a sum less than 2 pi, not the area formula of the quadrilateral"}
 $\mathbf{x}$, @thm:ccs-chebyshev teoremindeki gibi bir harita olsun ve $R = [u_1, u_2] \times [v_1, v_2]$ onun tanım kümesinde yer alsın. O zaman $\mathbf{x}(R)$'nin alanı şudur:
 $$ A = \theta(u_2, v_2) - \theta(u_1, v_2) - \theta(u_2, v_1) + \theta(u_1, v_1) , $$
 ve $A < 2\pi$ olur.
@@ -117,9 +117,6 @@ ve $A < 2\pi$ olur.
 Alan elemanı, @eq:ccs-sine-gordon gereğince $\sqrt{EG - F^2} = \sin\theta = \theta_{uv}$'dir. Böylece şu bulunur:
 $$ A = \int_{v_1}^{v_2} \int_{u_1}^{u_2} \theta_{uv}\,du\,dv = \int_{v_1}^{v_2} \big( \theta_v(u_2, v) - \theta_v(u_1, v) \big)\,dv , $$
 ve bu, verilen toplamdır. $\theta$'nın her değeri $(0, \pi)$ içindedir, bu yüzden $\theta(u_2, v_2) + \theta(u_1, v_1) < 2\pi$ ve $\theta(u_1, v_2) + \theta(u_2, v_1) > 0$ olur. Dolayısıyla $A < 2\pi$.
-:::
-
-::: lean prop:ccs-net-area
 :::
 
 Sınır, $R$'nin büyüklüğüne bağlı değildir. Ağın büyük bir karesinin alanı $2\pi$'den küçüktür. Oysa hiperbolik düzlemde $r$ yarıçaplı bir diskin alanı, @eq:ccs-polar-metric gereğince $2\pi(\cosh r - 1)$'dir. @fig:ccs-net-area içindeki resim ikisini karşılaştırıyor. Hilbert'in ispatı bunu bir çelişkiye dönüştürür.

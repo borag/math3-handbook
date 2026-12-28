@@ -1,7 +1,7 @@
 ---
 title: Geri çekme
 source: content/G4-manifolds/08-forms-on-manifolds/03-dfm-pullback.md
-source_hash: "fbb3c5b5"
+source_hash: "e9b27bc7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,13 +50,16 @@ Bir formun bir altmanifold üzerindeki kısıtlaması bir geri çekmedir. $\iota
 
 Kutupsal örnekte $r$ çarpanı, $F$'nin Jacobi determinantıdır. Bu, her üst form için geçerlidir.
 
-::: proposition prop:dfm-top-pullback (Bir üst formun geri çekmesi) {lean="none: this library has not stated it yet"}
+::: proposition prop:dfm-top-pullback (Bir üst formun geri çekmesi)
 $F \colon M \to N$, $n$ boyutlu manifoldlar arasında pürüzsüz bir dönüşüm olsun; $M$ üzerinde $(x^j)$, $N$ üzerinde $(y^i)$ haritaları verilsin. O zaman
 $$ F^*\big( g \, dy^1 \wedge \dots \wedge dy^n \big) = (g \circ F) \, \det\Big( \frac{\partial F^i}{\partial x^j} \Big) \, dx^1 \wedge \dots \wedge dx^n . $$ {#eq:dfm-top-pullback}
 :::
 
 ::: proof
 Kural 1 gereğince $g = 1$ almak yeterlidir. @prop:dfm-wedge-basis gereğince $F^*(dy^1 \wedge \dots \wedge dy^n)$ üst formu $h \, dx^1 \wedge \dots \wedge dx^n$ biçimindedir; burada $h$, onun $(\partial_1, \dots, \partial_n)$ üzerindeki değeridir. @eq:dfm-pullback ve @eq:dfm-wedge-det gereğince bu değer $\det\big( dy^i(dF(\partial_j)) \big) = \det\big( \partial F^i / \partial x^j \big)$ olur.
+:::
+
+::: lean prop:dfm-top-pullback
 :::
 
 Bu, N2'deki @eq:df-pullback-det eşitliğidir; şimdi manifoldların haritaları arasındadır. $F$ yerine $M$'nin birim dönüşümünü ve iki harita alırsak, üst taban formunun değişimini verir:

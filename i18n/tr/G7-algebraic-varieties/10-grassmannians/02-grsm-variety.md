@@ -1,7 +1,7 @@
 ---
 title: "Grassmann varyetesi"
 source: content/G7-algebraic-varieties/10-grassmannians/02-grsm-variety.md
-source_hash: "c86bbb2c"
+source_hash: "6e868917"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Altı sayı bağımsız değildir: $p_{01}p_{23} - p_{02}p_{13} + p_{03}p_{12} =
 
 @prop:wedge-subspace gereğince $[p_I(W)]$ noktası $W$'yi belirler. $r = 2$ için @thm:wedge-decomposable, ortaya çıkan noktaları kuadratik denklemlerle betimler. Sonraki ispat her $r$ için daha yüksek dereceli denklemler bulur.
 
-::: theorem thm:grsm-embedding (Alt uzaylar bir projektif varyete oluşturur)
+::: theorem thm:grsm-embedding (Alt uzaylar bir projektif varyete oluşturur) {lean="none: this library has only the Plücker relations for r = 2, not the injectivity and the closed image"}
 $0 < r < n$ ve $N = \binom{n}{r} - 1$ olsun. Şu dönüşüm
 $$ \mathrm{Gr}(r, n) \to \mathbb{P}^N , \qquad W \mapsto [p_I(W)]_I , $$ {#eq:grsm-embedding}
 birebirdir ve görüntüsü $\mathbb{P}^N$ içinde kapalıdır. $r = 2$ için görüntü, $a < b < c < d$ olmak üzere $p_{ab}p_{cd} - p_{ac}p_{bd} + p_{ad}p_{bc}$ formlarının sıfır kümesidir.
@@ -34,9 +34,6 @@ $$ \mu_\omega : V \to \Lambda^{r + 1}V , \qquad v \mapsto v \wedge \omega . $$
 $V$'nin, ilk $m$ vektörü $\ker \mu_\omega$'nın bir tabanı olan bir $v_1, \dots, v_n$ tabanını seçin. $\omega = \sum_J c_J v_J$ yazın; burada $v_J$'ler taban vektörlerinin kama çarpımlarıdır. $i \le m$ olsun. $i \notin J$ olan $v_i \wedge v_J$ çarpımları, işaret farkıyla, $\Lambda^{r + 1}V$'nin birbirinden farklı taban vektörleridir. Demek ki $v_i \wedge \omega = 0$, $i$'yi içermeyen her $J$ için $c_J = 0$ verir. Bu nedenle $\omega$ içinde yalnızca $\{ 1, \dots, m \} \subseteq J$ olan $J$ kümeleri bulunur. $\omega \ne 0$ olduğundan $m \le r$ elde ederiz. $m = r$ ise $\omega = c \, v_1 \wedge \dots \wedge v_r$ olur, dolayısıyla $\omega$ ayrışabilirdir. Tersine, $\omega = w_1 \wedge \dots \wedge w_r \ne 0$ ise bağımsız $r$ tane $w_i$ vektörü çekirdektedir, dolayısıyla $m = r$'dir.
 
 Demek ki $\omega$ ancak ve ancak $\dim \ker \mu_\omega \ge r$ ise, yani ancak ve ancak $\mu_\omega$'nın rankı en çok $n - r$ ise ayrışabilirdir. $\mu_\omega$'nın matrisinin elemanları $0$'dır ya da, işaret farkıyla, $\omega$'nın koordinatlarıdır. Rank üzerindeki koşul, bu matrisin $n - r + 1$ boyutundaki bütün minörlerinin $0$ olduğunu söyler. Bu minörler $\omega$'nın koordinatlarında formlardır, dolayısıyla görüntü bir projektif varyetedir.
-:::
-
-::: lean thm:grsm-embedding
 :::
 
 ::: definition def:grsm-variety (Grassmann varyetesi)

@@ -1,7 +1,7 @@
 ---
 title: "Poincaré dualitesi"
 source: content/G5-algebraic-topology/11-poincare-duality/05-pdual-duality.md
-source_hash: "8c538ee8"
+source_hash: "e9afa79a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $I$ bir [[directed-set|yönlendirilmiş küme]] olsun.
 
 ::: definition def:pdual-direct-limit (Direkt limit)
 Değişmeli grupların $I$ üzerinde bir **yönlendirilmiş sistem**i (directed system), $f_{ii} = \mathrm{id}$ ve $f_{jk} f_{ij} = f_{ik}$ olmak üzere, $G_i$ gruplarının ve $i \le j$ için $f_{ij} \colon G_i \to G_j$ homomorfizmalarının bir ailesidir. Bunun $\varinjlim G_i$ **direkt limit**i (direct limit), $\bigoplus_i G_i$'nin, $a - f_{ij}(a)$ elemanlarının ürettiği alt gruba göre bölüm grubudur. İndüklenen dönüşümler için $g_i \colon G_i \to \varinjlim G_i$ yazın.
+:::
+
+::: lean def:pdual-direct-limit
 :::
 
 ::: lemma lem:pdual-direct-limit (Direkt limitler) {lean="none: this library has not stated it yet"}

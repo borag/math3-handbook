@@ -1,7 +1,7 @@
 ---
 title: Alterne tensörler
 source: content/G4-manifolds/08-forms-on-manifolds/01-dfm-alternating.md
-source_hash: "80838d58"
+source_hash: "38cf614e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ $e_1, \dots, e_n$, $V$ uzayının bir tabanı olsun ve $\varepsilon^1, \dots, \v
 $$ \varepsilon^I = \varepsilon^{i_1} \wedge \dots \wedge \varepsilon^{i_k} . $$
 @eq:dfm-wedge-det gereğince $\varepsilon^I(e_{j_1}, \dots, e_{j_k})$ değeri, $(j_1, \dots, j_k) = I$ için $1$'dir. Diğer her artan $J$ dizisi için $0$'dır, çünkü o zaman $\big( \varepsilon^{i_a}(e_{j_b}) \big)$ matrisinin bir satırı $0$ olur.
 
-::: proposition prop:dfm-wedge-basis (Alterne tensörlerin bir tabanı) {lean="none: this library has not stated it yet"}
+::: proposition prop:dfm-wedge-basis (Alterne tensörlerin bir tabanı)
 $\{1, \dots, n\}$ kümesinin artan $k$-lileri $I$ için $\varepsilon^I$ tensörleri, $\Lambda^k(V^*)$ uzayının bir tabanını oluşturur. Her $\alpha \in \Lambda^k(V^*)$ için
 $$ \alpha = \sum_{I} \alpha(e_{i_1}, \dots, e_{i_k}) \, \varepsilon^I , $$ {#eq:dfm-basis-expansion}
 olur. Dolayısıyla $\dim \Lambda^k(V^*) = \binom{n}{k}$ eşitliği geçerlidir. $k = n$ için tek bir taban elemanı vardır ve $\varepsilon^1 \wedge \dots \wedge \varepsilon^n (v_1, \dots, v_n)$ değeri, $v_1, \dots, v_n$ vektörlerinin koordinatlarından oluşan matrisin determinantıdır.
@@ -70,6 +70,9 @@ olur. Dolayısıyla $\dim \Lambda^k(V^*) = \binom{n}{k}$ eşitliği geçerlidir.
 
 ::: proof
 $\beta$, @eq:dfm-basis-expansion eşitliğinin sağ tarafı olsun. Yukarıdaki $\varepsilon^I$ değerleri gereğince $\beta$ ve $\alpha$, taban vektörlerinin her artan dizisinde uyuşur. @eq:dfm-alt-permutation gereğince, farklı taban vektörlerinden oluşan her dizide uyuşurlar. Tekrar içeren dizilerde ikisi de $0$'dır. Taban vektörlerinin tüm dizilerinde uyuşan iki $k$-doğrusal dönüşüm eşittir. Dolayısıyla $\alpha = \beta$ olur ve $\varepsilon^I$ tensörleri $\Lambda^k(V^*)$ uzayını gerer. $\sum_I c_I \varepsilon^I = 0$ ise, bunu artan bir $J$ için $(e_{j_1}, \dots, e_{j_k})$ üzerinde hesaplayın. Bu, $c_J = 0$ verir; dolayısıyla $\varepsilon^I$ tensörleri bağımsızdır. $k = n$ için @eq:dfm-wedge-det, koordinatların $\big( \varepsilon^i(v_j) \big)$ matrisinin determinantını verir.
+:::
+
+::: lean prop:dfm-wedge-basis
 :::
 
 $\mathbb{R}^n$ uzayının $x^1, \dots, x^n$ koordinatlarında, Bölüm 7'deki gibi dual taban için $dx^i$ ve $\varepsilon^I$ için $dx^I$ yazarız. O zaman $dx^I(v_1, \dots, v_k)$ değeri, $(v_1 \cdots v_k)$ matrisinin $I$ satırlarındaki minördür. $dx^i$ terimlerinin herhangi bir sırayla kaması $0$ ya da $\pm dx^I$ olur: indisleri sıralayın ve yer değiştirmeleri sayın. Örneğin $dx^3 \wedge dx^1 \wedge dx^2 = dx^1 \wedge dx^2 \wedge dx^3$, yani üç çarpanın devirli bir kaymasıdır.

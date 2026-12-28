@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/G8-riemannian-geometry/07-second-variation/notes.md
-source_hash: "aaa9a170"
+source_hash: "ccba3d71"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Synge kapalı jeodezikleri [@synge1936] makalesinde kullandı. Weinstein @exr:sv
 
 ## Buradan nereye
 
-Bölüm 9, eğriliğin iki sınırı için indeks formlarını karşılaştırır. Ayrıca injektiflik yarıçapına bir alt sınır bulmak için kesim bölgesini ve Klingenberg lemmasını kullanır. Bölüm 12, $\operatorname{Ric} > 0$ ve $\operatorname{Ric} \ge 0$ durumlarına diferansiyel formlarla döner. Planlanan G9 cildinde Morse teorisi vardır. Planlanan G11 cildinde, bu indeksle ispatlanabilen Bott periyodikliği vardır. Planlanan G41 cildinde Cheng'in teoremi vardır.
+Bölüm 9, eğriliğin iki sınırı için indeks formlarını karşılaştırır. Ayrıca injektiflik yarıçapına bir alt sınır bulmak için kesim bölgesini ve Klingenberg lemmasını kullanır. Bölüm 12, $\operatorname{Ric} > 0$ ve $\operatorname{Ric} \ge 0$ durumlarına diferansiyel formlarla döner. G9'da Morse teorisi vardır. Planlanan G11 cildinde, bu indeksle ispatlanabilen Bott periyodikliği vardır. Planlanan G41 cildinde Cheng'in teoremi vardır.
 
 Yüzeyler durumu G3'te Bölüm 12'dedir. Örtü uzayları G5'te Bölüm 4'te, yüzeylerin listesi Bölüm 5'tedir.
 

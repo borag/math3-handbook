@@ -1,7 +1,7 @@
 ---
 title: Bir eğri boyunca açılar
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/01-lgb-angles.md
-source_hash: "5ab5f153"
+source_hash: "f8a527a7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $\psi$ fonksiyonu türevlenebilirdir, çünkü @prop:gpc-angle-derivative ispat�
 $\mathbf{x}(u, v) = (u, v, \frac14(u^2 - v^2))$ haritasının $\mathbf{e}_1$, $\mathbf{e}_2$ çatısı (koyu oklar), bir eğrinin dört noktasında ve eğri boyunca bir birim $\mathbf{w}$ alanı (renkli oklar). Her noktada $\psi$, teğet düzlemde $\mathbf{e}_1$'den $\mathbf{w}$'ye olan açıdır.
 :::
 
-::: lemma lem:lgb-frame (Çatı lemması)
+::: lemma lem:lgb-frame (Çatı lemması) {lean="none: this library has only part 1 at one point, not part 2 with the curvature"}
 $\mathbf{x} \colon U \to S$, @eq:lgb-frame çatısına ve @eq:lgb-connection içindeki $a$ ile $b$ fonksiyonlarına sahip pozitif bir harita olsun.
 
 1. $\boldsymbol{\alpha}(t) = \mathbf{x}(u(t), v(t))$ türevlenebilir bir eğri, $\mathbf{w}$ onun boyunca türevlenebilir bir birim teğet alan ve $\psi$ da $\mathbf{w}$'nin $\mathbf{e}_1$'e göre bir açısı olsun. O zaman
@@ -55,9 +55,6 @@ $$ b_u - a_v = (\mathbf{e}_1 \cdot \mathbf{N}_v)(\mathbf{e}_2 \cdot \mathbf{N}_u
 Bu matris, $(\xi, \eta) \mapsto d\mathbf{N}(\xi\mathbf{x}_u + \eta\mathbf{x}_v)$ doğrusal dönüşümünün $\mathbf{e}_1$, $\mathbf{e}_2$ tabanındaki matrisidir. Bu, $d\mathbf{N}_{\mathbf{p}}$'nin bu tabandaki $A$ matrisi ile sütunları bu tabanda $\mathbf{x}_u$ ve $\mathbf{x}_v$ olan $B$ matrisinin $AB$ çarpımıdır. Şimdi @def:gcv-gauss-curvature gereğince $\det A = \det(-W_{\mathbf{p}}) = K$'dır ve
 $$ \det B = (\mathbf{x}_u \cdot \mathbf{e}_1)(\mathbf{x}_v \cdot \mathbf{e}_2) - (\mathbf{x}_v \cdot \mathbf{e}_1)(\mathbf{x}_u \cdot \mathbf{e}_2) = (\mathbf{x}_u \times \mathbf{x}_v) \cdot (\mathbf{e}_1 \times \mathbf{e}_2) = \sqrt{EG - F^2} , $$
 çünkü $\mathbf{e}_1 \times \mathbf{e}_2 = \mathbf{N}$'dir ve harita pozitiftir.
-:::
-
-::: lean lem:lgb-frame
 :::
 
 @eq:lgb-ab gereğince @eq:lgb-frame-curvature denkleminin sol tarafı yalnızca $E$, $F$ ve $G$'ye bağlıdır. Böylece lemma, $K$'nin yalnızca birinci temel forma bağlı olduğunun, yani Bölüm 7'deki Theorema Egregium'un ikinci bir ispatını verir. $E = G = \lambda^2$ ve $F = 0$ olan izotermal koordinatlarda @eq:lgb-ab, $a = -\lambda_v/\lambda$ ve $b = \lambda_u/\lambda$ verir ve @eq:lgb-frame-curvature şu olur:

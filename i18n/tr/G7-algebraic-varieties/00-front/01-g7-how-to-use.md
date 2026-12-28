@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/G7-algebraic-varieties/00-front/01-g7-how-to-use.md
-source_hash: "8802a187"
+source_hash: "69775817"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
 4. Kısımlar. Yeni bir fikir önce, çizebileceğiniz bir eğri ya da bir yüzey üzerinde görülür. Sonra tanımlar, tam ispatlı teoremler ve daha fazla örnek gelir. Uzun bir ispat, numaralı adımlardan oluşan planıyla başlar ve ispat bu planı izler. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla algoritmalar verir. Örnekler, beş noktadan geçen konik, iki eğrinin kesişim sayısı, bir tekil noktanın patlatmalarının ağacı ve bir kübik yüzeyin sonlu bir cisim üzerindeki doğrularıdır. Programlar kitabın kaynağındaki `examples/G7` klasöründedir; yanlarındaki testler sayılarını kontrol eder.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de Nullstellensatz, Krull boyutu, düzenli yerel halkalar ve şemalar vardır. Düzlem eğrileri için Bézout teoremi, Riemann-Roch teoremi ve kübik yüzeyler yoktur, dolayısıyla bu kitabın birçok teoremi hâlâ biçimsel bir ispat bekliyor. Her bölümde Lean ile bir alıştırma vardır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de Nullstellensatz, Krull boyutu, düzenli yerel halkalar ve şemalar vardır. Düzlem eğrileri için Bézout teoremi, Riemann-Roch teoremi ve kübik yüzeyler yoktur, dolayısıyla bu kitabın birçok teoremi hâlâ biçimsel bir ispat bekliyor. Her bölümde Lean ile bir alıştırma vardır. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular, cevapları bölümün sonunda.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye gittikleri ve başka kitaplar.
 9. Bir özet.

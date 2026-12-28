@@ -1,17 +1,20 @@
 ---
 title: Akışlar
 source: content/G4-manifolds/05-vector-fields-flows/03-vff-flows.md
-source_hash: "ccd7b5f4"
+source_hash: "09fc1a4a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Her $p$ noktasının kendi $\gamma_p$ maksimal integral eğrisi vardır. Şimdi başlangıç noktasının da değişmesine izin verin. Bütün eğrileri aynı $t$ süresi boyunca izlemek, $M$'nin noktalarını birden taşır; tıpkı dünya küresinin dönerken bütün noktalarını birden taşıması gibi.
 
-::: definition def:vff-flow (Akış) {lean="none: Mathlib has integral curves, but not the maximal flow of a vector field"}
+::: definition def:vff-flow (Akış)
 $X$, $M$ üzerinde pürüzsüz bir vektör alanı olsun ve maksimal integral eğrileri $\gamma_p \colon J_p \to M$ olsun. $X$'in akış tanım kümesi (flow domain) şu kümedir:
 $$ \mathcal{D} = \{ (t, p) \in \mathbb{R} \times M : t \in J_p \} , $$
 $X$'in maksimal akışı (maximal flow) ise $\theta \colon \mathcal{D} \to M$, $\theta(t, p) = \gamma_p(t)$ dönüşümüdür. Buna **vektör alanının akışı** (flow of a vector field) deriz ve $\theta_t(p) = \theta(t, p)$ yazarız. Her $t$ için $\theta_t$ dönüşümü, $M_t = \{ p \in M : (t, p) \in \mathcal{D} \}$ kümesi üzerinde tanımlıdır.
+:::
+
+::: lean def:vff-flow
 :::
 
 $t \mapsto \theta_t(p)$ eğrisi $\gamma_p$'dir ve $\theta_0 = \mathrm{id}_M$ olur. İki örnek, @fig:vff-flow-domain içinde $\mathcal{D}$'nin biçimini gösterir. $M = (0, 1)$ aralığı üzerindeki $\partial/\partial x$ alanı için $x$'ten geçen eğri, $(0, 1)$ içinde kaldığı sürece $t \mapsto x + t$'dir. Böylece $J_x = (-x, 1 - x)$ olur ve $\mathcal{D}$, $-x < t < 1 - x$ eğik şerididir. $\mathbb{R}$ üzerindeki $x^2 \, \partial/\partial x$ için @eq:vff-escape, $tx < 1$ bölgesinde $\theta_t(x) = x/(1 - tx)$ verir.
@@ -22,12 +25,15 @@ $(t, x)$-düzleminde iki akış tanım kümesi $\mathcal{D}$. (a) $(0, 1)$ üzer
 
 Her iki örnekte de $\mathcal{D}$ açıktır ve $t = 0$ doğrusunu içerir. Akış, tanımlı olduğu ölçüde bir grup yasasına uyar.
 
-::: lemma lem:vff-group-law (Grup yasası) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
+::: lemma lem:vff-group-law (Grup yasası)
 $p \in M$ ve $s \in J_p$ olsun, $q = \theta_s(p)$ olsun. O zaman $J_q = J_p - s = \{ t - s : t \in J_p \}$ ve $t \in J_q$ için $\theta_t(q) = \theta_{s + t}(p)$ olur.
 :::
 
 ::: proof
 $t \in J_p - s$ için $\gamma(t) = \gamma_p(s + t)$ eğrisi $q$'dan başlar ve hızı $\gamma_p'(s + t) = X_{\gamma(t)}$'dir. Yani $q$'dan başlayan bir integral eğrisidir. @thm:vff-integral-curves gereğince $J_p - s \subseteq J_q$ ve $J_p - s$ üzerinde $\gamma = \gamma_q$ olur. Aynı biçimde $t \mapsto \gamma_q(t - s)$ eğrisi, ispatın ilk kısmı gereğince $\gamma_q(-s) = p$ olduğundan, $p$'den başlayan bir integral eğrisidir. Böylece $J_q + s \subseteq J_p$ olur ve iki aralık birbirine eşittir.
+:::
+
+::: lean lem:vff-group-law
 :::
 
 ## Başlangıç değerlerine pürüzsüz bağımlılık
@@ -42,7 +48,7 @@ $\Phi$'nin sürekliliği, iki problemde aynı alanla uygulanan @thm:cmap-depende
 
 ## Akışların temel teoremi
 
-::: theorem thm:vff-fundamental-flows (Akışların temel teoremi) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
+::: theorem thm:vff-fundamental-flows (Akışların temel teoremi) {lean="none: this library has the flow domain, the maximal flow and the group law (def:vff-flow, lem:vff-group-law), but not that the flow domain is open, which needs about 300 to 500 more lines of chart work, nor the smooth dependence on the initial point, which Mathlib does not have"}
 $X$, $M$ üzerinde pürüzsüz bir vektör alanı olsun; akış tanım kümesi $\mathcal{D}$ ve maksimal akışı $\theta$ olsun.
 
 1. $\mathcal{D}$, $\mathbb{R} \times M$ içinde açıktır ve $\{0\} \times M$'yi içerir, ayrıca $\theta \colon \mathcal{D} \to M$ pürüzsüzdür.

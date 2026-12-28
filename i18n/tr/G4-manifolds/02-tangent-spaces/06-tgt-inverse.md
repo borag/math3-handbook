@@ -1,7 +1,7 @@
 ---
 title: Manifoldlarda ters fonksiyon teoremi
 source: content/G4-manifolds/02-tangent-spaces/06-tgt-inverse.md
-source_hash: "fa5e6b6c"
+source_hash: "56faf549"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $S^2 \to \mathbb{R}P^2$ çift örtüsü. (a) $S^2$ üzerinde $\mathbf{p}$ ve $-\
 
 Bölüm 1, ispatlamadığı iki olguyu kullandı. Birincisi, pürüzsüz bir manifoldun boyutunun iyi tanımlı olmasıdır. İkincisi, sınırı olan bir manifoldun hiçbir noktasının hem iç nokta hem de sınır noktası olmamasıdır. İkisi de diferansiyelin doğrusal cebirinden çıkar.
 
-::: theorem thm:tgt-invariance (Boyutun ve sınırın değişmezliği) {lean="none: this library has not stated it yet"}
+::: theorem thm:tgt-invariance (Boyutun ve sınırın değişmezliği)
 1. $\mathbb{R}^m$ içindeki boş olmayan bir açık küme, $\mathbb{R}^n$ içindeki bir açık kümeye difeomorf ise $m = n$ olur. Yani boş olmayan pürüzsüz bir manifoldun tek bir boyutu vardır.
 2. $M$ pürüzsüz ve sınırı olan bir manifold olsun. $M$'nin hiçbir noktası hem iç nokta hem sınır noktası değildir. Yani $M$, $\operatorname{Int} M$ ile $\partial M$'nin ayrık birleşimidir.
 :::
@@ -57,6 +57,9 @@ Bölüm 1, ispatlamadığı iki olguyu kullandı. Birincisi, pürüzsüz bir man
 1. $F \colon U \to V$ bir difeomorfizma ve $\mathbf{a} \in U$ olsun. @thm:tgt-chain-rule gereğince $dF_{\mathbf{a}} \colon T_{\mathbf{a}}U \to T_{F(\mathbf{a})}V$ bir izomorfizmadır. @thm:tgt-basis gereğince iki uzayın boyutları $m$ ve $n$'dir, dolayısıyla $m = n$ olur. Bir manifoldun aynı noktada $\mathbb{R}^m$ ve $\mathbb{R}^n$ içine giden haritaları olsaydı, bunların geçiş dönüşümü $\mathbb{R}^m$ ve $\mathbb{R}^n$ içindeki boş olmayan açık kümeler arasında bir difeomorfizma olurdu.
 
 2. $p$ noktasının, $\varphi(p)$ noktası $\{ x^n > 0 \}$ açık kümesinde olan bir $(U, \varphi)$ haritası ve $\psi(p) \in \partial\mathbb{H}^n$ olan bir $(V, \psi)$ haritası olduğunu varsayın. $U$'yu, $U \subseteq V$ ve $\varphi(U) \subseteq \{ x^n > 0 \}$ olacak biçimde küçültün. O zaman $\varphi(U)$, $\mathbb{R}^n$ içinde açıktır. $\tau = \psi \circ \varphi^{-1} \colon \varphi(U) \to \mathbb{H}^n$ dönüşümü pürüzsüzdür ve değerleri $\mathbb{H}^n$ içindedir. Tersi $\sigma = \varphi \circ \psi^{-1}$, Bölüm 1'deki anlamda $\psi(U)$ üzerinde pürüzsüzdür: $\psi(p)$ yakınında, $\mathbb{R}^n$'nin bir açık kümesi üzerinde pürüzsüz bir $\tilde{\sigma}$ dönüşümüne genişler. $\varphi(p)$ yakınında $\tilde{\sigma} \circ \tau = \mathrm{id}$ olmasından ve zincir kuralından $D\tilde{\sigma}(\psi(p)) \, D\tau(\varphi(p)) = I_n$ çıkar. Yani $D\tau(\varphi(p))$ kare matrisi tersinirdir. @thm:inverse-function gereğince $\tau$, $\varphi(p)$'nin bir komşuluğunu, $\psi(p)$'yi içeren ve $\mathbb{R}^n$ içinde açık olan bir kümenin üzerine gönderir. $\mathbb{R}^n$'nin, $x^n = 0$ olan bir nokta içeren her açık kümesi, $x^n < 0$ olan noktalar da içerir. Ama $\tau$ değerlerini $\mathbb{H}^n$ içinde alır; bu bir çelişkidir.
+:::
+
+::: lean thm:tgt-invariance
 :::
 
 Topolojik manifoldlar için de her iki önerme doğrudur ama diferansiyel kullanılamaz. G5 bunları homolojiyle ispatlar. Yukarıdaki pürüzsüz ispatlar diferansiyelin tipik kullanımını gösterir: dönüşümler hakkındaki bir soru doğrusal dönüşümler hakkında bir soruya dönüşür ve doğrusal cebir onu yanıtlar.

@@ -1,7 +1,7 @@
 ---
 title: Kaydırmalar
 source: content/G9-differential-topology/07-handle-decompositions/06-hndl-slides.md
-source_hash: "72c19e90"
+source_hash: "d7a65442"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Demek ki $\alpha$ ve $g$ homolojide aynı dönüşümleri verir. $g$ dönüşüm
 $$ \gamma = \{ (t, 0, 0) : 0 \leq t \leq 1 \} , \qquad S_i = \{ t = 0, w = 0 \} , \qquad B_j = \{ t = 1, v = 0 \} . $$ {#eq:hndl-finger-chart}
 Böyle bir tüp vardır: yayın normal demeti aşikârdır ve uçlarında çatıyı, $v$ $S_i$'ye, $w$ da $B_j$'ye ait olacak şekilde önceden belirleyebiliriz. $\chi \colon [0, \infty) \to [0, 1]$ pürüzsüz olsun ve $\chi(0) = 1$, $a > 0$ için $\chi(a) < 1$, $a \geq 1$ için $\chi(a) = 0$ olsun. $S_i$'nin
 $$ (0, v, 0) \mapsto (\tfrac32 r \chi(|v|^2), v, 0) , \qquad 0 \leq r \leq 1 , $$ {#eq:hndl-finger}
-izotopisi $B_j$ ile yalnızca $v = 0$ ve $r = \frac23$ için kesişir. Oradaki hız $\partial/\partial t$'dir ve $v$ yönleri hareket eden küreye teğettir, bu yüzden kesişme transversaldir. @thm:tubn-isotopy-extension gereğince izotopi $\varphi_i$'ye genişler. Sonunda küre, kuşak küreleriyle kesişmez. @thm:hndl-rearrangement ispatındaki gibi, yapıştırma dönüşümünü inceltir ve onu hiçbir kuşak küresini kesmeden bütün $h_j$ kulplarının dışına iteriz. Bu, $\varphi_i'$ dönüşümünü verir.
+izotopisi $B_j$ ile yalnızca $v = 0$ ve $r = \frac23$ için kesişir. Oradaki hız $\partial/\partial t$'nin pozitif bir katıdır ve $v$ yönleri hareket eden küreye teğettir, bu yüzden kesişme transversaldir. @thm:tubn-isotopy-extension gereğince izotopi $\varphi_i$'ye genişler. Sonunda küre, kuşak küreleriyle kesişmez. @thm:hndl-rearrangement ispatındaki gibi, yapıştırma dönüşümünü inceltir ve onu hiçbir kuşak küresini kesmeden bütün $h_j$ kulplarının dışına iteriz. Bu, $\varphi_i'$ dönüşümünü verir.
 
 İşaret ancak ve ancak $(\partial/\partial t, v)$ sonda $h_j$'nin özünün yönlendirmesine sahip ise $+1$'dir; burada $v$, başlangıçta $S_i$ için pozitif olan bir çatıdır. $2 \leq \lambda \leq n - 2$ olsun. O zaman $v$ ve $w$'nin her birinin en az bir koordinatı vardır. $\gamma$'nın sonunda $v$'nin bir yönünü ve $w$'nin bir yönünü değiştirirsek çatı, $\mathrm{GL}_{n-2}(\mathbb{R})$'nin aynı bileşeninde kalır. Bu yüzden başlangıçtaki çatıyla yine birleştirilebilir ve işaret öbür işaret olur. Kuşak kürelerinin $N$ içindeki koboyutu $\lambda \geq 2$, $S_i$'nin koboyutu $n - \lambda \geq 2$'dir. $N$ manifoldunun boyutu $n - 1 \geq 3$'tür. $S_i$ ile $B_j$'nin $N$'nin aynı bileşeninde bulunduğunu varsayalım. O zaman $S_i$'den $B_j$'ye, uçları $S_i$ ve $B_j$'ye teğet olmayan kısa gömülü yaylar olan bir yol vardır. Yolu uçlarının yakınında olduğu gibi tutun. @prop:trnv-discs ve onun ispatından sonraki açıklamanın söylediği gibi, küçük bir homotopi onu, $S_i$ ve kuşak küreleriyle yalnızca uçlarında kesişen gömülü bir $\gamma$ yayına dönüştürür.
 :::

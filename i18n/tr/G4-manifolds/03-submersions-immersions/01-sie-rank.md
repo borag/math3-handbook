@@ -1,7 +1,7 @@
 ---
 title: Pürüzsüz dönüşümün rankı
 source: content/G4-manifolds/03-submersions-immersions/01-sie-rank.md
-source_hash: "07c7ce62"
+source_hash: "10ec95ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -78,12 +78,15 @@ Aralığın uçları $\beta(0) = (0, 0)$ noktasına yaklaşır, çünkü $t \to 
 
 Rank, simidin dört noktasında olduğu gibi bir noktada düşebilir ama bir noktanın yakınında düşemez.
 
-::: proposition prop:sie-rank-semicontinuous (Rank yakında yalnızca artabilir) {lean="none: this library has not stated it yet"}
+::: proposition prop:sie-rank-semicontinuous (Rank yakında yalnızca artabilir)
 $F \colon M \to N$ pürüzsüz olsun ve $\operatorname{rank}_p F = r$ olsun. O zaman $p$'nin, her $q \in U$ için $\operatorname{rank}_q F \ge r$ olan bir $U$ komşuluğu vardır. Özellikle $F$, $p$ noktasında daldırma ya da batırma ise $p$'nin bir komşuluğunda da öyledir.
 :::
 
 ::: proof
 $p$ ve $F(p)$ noktalarındaki haritalarda $dF_q$'nun rankı, $D\hat{F}$ Jacobi matrisinin $\varphi(q)$ noktasındaki rankıdır. Bir matrisin rankı ancak ve ancak bir $r \times r$ minörü sıfırdan farklıysa en az $r$'dir. $p$ noktasında böyle bir minör sıfırdan farklıdır. Bu minör $D\hat{F}$'nin elemanlarının bir polinomudur, dolayısıyla $q$'nun sürekli bir fonksiyonudur ve $p$'nin bir komşuluğunda sıfırdan farklı kalır. $r = \dim M$ ya da $r = \dim N$ ise rank $r$'nin üstüne çıkamaz, bu yüzden bu komşulukta $r$'ye eşittir.
+:::
+
+::: lean prop:sie-rank-semicontinuous
 :::
 
 Demek ki $F$'nin batırma olduğu noktalar açık bir küme oluşturur, daldırma olduğu noktalar da öyle. Rankın en büyük değerinden küçük olduğu küme kapalıdır. Sonraki kısmın rank teoremi sabit rank ister; bu önerme bunu daldırmalar ile batırmalar için sağlar.

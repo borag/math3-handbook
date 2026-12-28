@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G12-lie-groups/06-representations-su2/exercises.md
-source_hash: "99aab3e5"
+source_hash: "5226342b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ $\operatorname{Sym}^n V_m \cong \operatorname{Sym}^m V_n$ olduğunu gösterin. B
 
 ::: exercise exr:sutw-coefficients {level=4 source=racah1942}
 $M = a + b - 2r$ ve $k = j + r - i$ olsun. @alg:sutw-cg-coefficient içindeki $q_j$ vektöründe $p_i \otimes p_k$'nin katsayısının şu olduğunu gösterin:
-$$ \frac{\sqrt{(M-j)!\,j!\,(a-i)!\,i!\,(b-k)!\,k!}}{M!\,\nu} \sum_s (-1)^s \binom rs \binom{a-r}{i-s} \binom{b-r}{j-i+s} , \qquad \nu^2 = \frac{(r!)^2(a-r)!\,(b-r)!}{M!}\binom{a+b-r+1}{r} . $$
+$$ \begin{gathered} \frac{\sqrt{(M-j)!\,j!\,(a-i)!\,i!\,(b-k)!\,k!}}{M!\,\nu} \sum_s (-1)^s \binom rs \binom{a-r}{i-s} \binom{b-r}{j-i+s} , \\ \nu^2 = \frac{(r!)^2(a-r)!\,(b-r)!}{M!}\binom{a+b-r+1}{r} . \end{gathered} $$
 İpucu: her $\ell$ doğrusal formu için $\ell(z)^M$'yi $(z_1w_2 - z_2w_1)^r\,\ell(z)^{a-r}\ell(w)^{b-r}$'ye götüren bir $V_M \to V_a \otimes V_b$ $G$-dönüşümü bulun.
 :::
 

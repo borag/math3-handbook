@@ -1,7 +1,7 @@
 ---
 title: "Alan ve imza"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/05-fuch-area.md
-source_hash: "695da11c"
+source_hash: "a707c67d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Bir $\Gamma$ **Fuchs grubunun sivri ucu** (cusp of a Fuchsian group), $\mathbb{R
 ::: lean def:fuch-cusp
 :::
 
-$\Gamma$'nın bir *temel çokgeni*, sonsuzda köşeleri olabilen, bir temel bölge olan ve $\Gamma$'nın elemanlarıyla bir kenar eşleştirmesi bulunan bir $P$ jeodezik çokgenidir. Örneğin @thm:fuch-dirichlet gereğince kompakt bir Dirichlet bölgesi böyledir. $F$ modüler bölgesi de böyledir ve sonsuzda yalnız bir köşesi, $\infty$ sivri ucu, vardır.
+$\Gamma$'nın bir *temel çokgeni*, sonsuzda köşeleri olabilen, bir temel bölge olan ve $\Gamma$'nın elemanlarıyla bir kenar eşleştirmesi bulunan bir $P$ jeodezik çokgenidir. Örneğin kompakt bir Dirichlet bölgesi böyledir. Böyle bir bölge, @thm:fuch-dirichlet gereğince bir jeodezik çokgen ve bir temel bölgedir; kenar eşleştirmesini de Kısım 10.3 kurar. $F$ modüler bölgesi de böyledir ve sonsuzda yalnız bir köşesi, $\infty$ sivri ucu, vardır.
 
 $P$'ye sonsuzdaki köşelerini ekleyin ve kenarları yapıştırın. @prop:cw-word-surface gereğince sonuç kapalı bir yüzeydir. Her $g_s$, $P$'nin çevresinde dolandığımız yönü ters çevirir, dolayısıyla $P$'nin kelimesinde her harf her üsle birer kez geçer. Demek ki @thm:cw-classification gereğince yüzey $S^2$ ya da bir $M_g$'dir ve bir $g$ cinsi vardır. $v \in H$, $P$'nin, devri $v_1, \dots, v_n$ olan bir köşesi ve $m = |\Gamma_v|$ olsun. Kısım 10.4'teki gibi, kenarları geçerek $v$'nin çevresinde dolanırsak yalnızca, bir $k$ için $h v_k = v$ olan $hP$ çokgenleriyle karşılaşırız. Bunlar $v$'nin çevresindeki bir diski bir kez doldurur, dolayısıyla başka hiçbir $hP$, $v$'yi içermez. Her $k$ için böyle $m$ tane $h$ vardır. Demek ki devrin açı toplamı $\frac{2 \pi}{m}$'dir.
 
@@ -31,6 +31,7 @@ $m_i$'ler, $H/\Gamma$'daki eliptik noktaların mertebeleridir. $P$ kompakt ise k
 
 ::: theorem thm:fuch-area (Bir Fuchs grubunun alanı) {lean="none: Mathlib has no hyperbolic area of a fundamental domain"}
 $\Gamma$ bir Fuchs grubu olsun.
+
 1. $\Gamma$'nın, sınırlarının alanı $0$ olan iki temel bölgesinin alanı aynıdır. $\Gamma$'nın sonlu $n$ indeksli bir alt grubu için bu alan, bunun $n$ katıdır.
 2. $\Gamma$'nın bir temel çokgeni ve $(g; m_1, \dots, m_r; s)$ imzası varsa bu alan şudur:
 $$ 2 \pi \Big( 2g - 2 + s + \sum_{i=1}^r \Big( 1 - \frac{1}{m_i} \Big) \Big) . $$ {#eq:fuch-area}

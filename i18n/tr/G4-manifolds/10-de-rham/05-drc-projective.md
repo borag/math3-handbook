@@ -1,7 +1,7 @@
 ---
 title: Projektif uzaylar ve en yüksek derece
 source: content/G4-manifolds/10-de-rham/05-drc-projective.md
-source_hash: "d03e39ba"
+source_hash: "d671868c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,7 @@ Projektif uzaylar bir örüntü gösterir. $\mathbb{R}P^n$ ancak ve ancak $n$ te
 
 ::: theorem thm:drc-top-cohomology (En yüksek derece kohomolojisi) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 $M$, boyutu $n \ge 1$ olan, sınırı olmayan, kompakt ve bağlantılı bir manifold olsun.
+
 1. $M$ yönlendirilmişse integral, $[\omega] \mapsto \int_M \omega$ ile bir $H^n(M) \to \mathbb{R}$ izomorfizması verir.
 2. $M$ yönlendirilebilir değilse $H^n(M) = 0$ olur.
 :::

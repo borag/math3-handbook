@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/solutions.md
-source_hash: "460c2e13"
+source_hash: "04077c46"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -168,6 +168,7 @@ $g, h \in G$ ve $c = hg^{-1}$ olsun. $x \mapsto cx$ dönüşümü, $x \mapsto (c
 ::: solution exr:tspc-biduality
 $r = \dim X$ ve $X_0$, $X$'in pürüzsüz noktalarının kümesi olsun ve şunları koyun:
 $$ C = \{ (p, H) : p \in X_0 , \ \mathbb{T}_pX \subseteq H \} , \qquad C_X = \overline{C} . $$
+
 1. @thm:tspc-bertini teoreminin ispatındaki gibi, $J(a)$'nın $X_0$ üzerindeki rankı $n - r$ olduğundan $C$, $X_0 \times \check{\mathbb{P}}^n$ içinde kapalıdır. @thm:mrat-complete gereğince $C \to X_0$ izdüşümü kapalı kümeleri kapalı kümelere götürür. Lifleri, boyutu $n - r - 1 \ge 0$ olan doğrusal uzaylardır. @thm:vdim-irreducible gereğince $C$ indirgenemezdir ve $\dim C = r + (n - r - 1) = n - 1$'dir. Aynısı kapanışı için geçerlidir. $C_X$'in $\check{\mathbb{P}}^n$ içindeki görüntüsü kapalıdır ve $C$'nin görüntüsü onun içinde yoğundur. Demek ki bu görüntü $X^*$'dır.
 2. Baskın $C \to X^*$ morfizması için @lem:tspc-generic-surjective gereğince, her $c = (p, H) \in C'$ noktasında üç özelliği olan, boş olmayan bir $C' \subseteq C$ açık kümesi vardır. $c$ noktası $C$ üzerinde pürüzsüzdür, $H$, $X^*$ üzerinde pürüzsüzdür ve $T_cC \to T_HX^*$ örtendir.
 

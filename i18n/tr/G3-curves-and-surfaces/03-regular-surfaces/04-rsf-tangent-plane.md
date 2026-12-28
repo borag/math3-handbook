@@ -1,7 +1,7 @@
 ---
 title: Teğet düzlem ve diferansiyel
 source: content/G3-curves-and-surfaces/03-regular-surfaces/04-rsf-tangent-plane.md
-source_hash: "d00b9eac"
+source_hash: "3059423e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $S$ regüler bir yüzey ve $\mathbf{p} \in S$ olsun. $\mathbf{w} \in \mathbb{R}^
 
 Bu, N2'deki [[tangent-space-level-set|teğet uzay]] (@def:tangent-space-level-set) kavramıdır. Yalnızca $C^1$ sınıfından eğrilerin yerine pürüzsüz eğriler kullanılır. Sıradaki teorem, “düzlem” adının doğru olduğunu gösterir.
 
-::: theorem thm:rsf-tangent-plane (Bir haritada teğet düzlem)
+::: theorem thm:rsf-tangent-plane (Bir haritada teğet düzlem) {lean="none: this library has only the inclusion of the image of the differential in the tangent plane, not the equality"}
 $\mathbf{x} \colon U \to S$ bir parametrizasyon ve $\mathbf{x}(\mathbf{q}) = \mathbf{p}$ olsun. O zaman $T_{\mathbf{p}}S = d\mathbf{x}_{\mathbf{q}}(\mathbb{R}^2)$ olur. Bu, $\mathbf{0}$'dan geçen ve $\mathbf{x}_u(\mathbf{q})$ ile $\mathbf{x}_v(\mathbf{q})$ tarafından gerilen düzlemdir. Düzlem haritaya bağlı değildir.
 :::
 
@@ -31,9 +31,6 @@ $(a, b) \in \mathbb{R}^2$ olsun. $\boldsymbol{\alpha}(t) = \mathbf{x}(\mathbf{q}
 Tersine, $\boldsymbol{\alpha}$, $S$ üzerinde $\boldsymbol{\alpha}(0) = \mathbf{p}$ olan bir eğri olsun. @lem:rsf-smooth-inverse içindeki $W$ ve $\mathbf{G}$'yi alın. Küçük $t$ için $\boldsymbol{\alpha}(t)$ noktası $W \cap S$ içindedir. Bu yüzden $\boldsymbol{\beta}(t) = \mathbf{G}(\boldsymbol{\alpha}(t))$, $U$ içinde $\mathbf{x}(\boldsymbol{\beta}(t)) = \boldsymbol{\alpha}(t)$ olan pürüzsüz bir eğridir. $\boldsymbol{\beta}(t) = (u(t), v(t))$ ise zincir kuralı şunu verir:
 $$ \boldsymbol{\alpha}'(0) = u'(0)\,\mathbf{x}_u(\mathbf{q}) + v'(0)\,\mathbf{x}_v(\mathbf{q}) \in d\mathbf{x}_{\mathbf{q}}(\mathbb{R}^2) . $$ {#eq:rsf-velocity}
 $T_{\mathbf{p}}S$ tanımı bir haritadan söz etmez, dolayısıyla düzlem her harita için aynıdır.
-:::
-
-::: lean thm:rsf-tangent-plane
 :::
 
 @fig:rsf-tangent-plane içindeki resim, bir yüzey üzerindeki bir eğriyi ve onun teğet düzlemdeki hız vektörünü gösterir. İspattaki $\boldsymbol{\beta} = (u(t), v(t))$ eğrisi, $\boldsymbol{\alpha}$ eğrisinin koordinatlardaki hâlidir. @eq:rsf-velocity ise bu eğrinin hız vektörünün, $T_{\mathbf{p}}S$'nin $\mathbf{x}_u$, $\mathbf{x}_v$ tabanındaki koordinatlarının $(u'(0), v'(0))$ olduğunu söyler. $\mathbf{p} + T_{\mathbf{p}}S$ afin düzlemi, $S$'ye $\mathbf{p}$ noktasında değen düzlemdir. Bu, N2'de bir grafiğin [[tangent-plane|teğet düzlemi]] ve bir yama için @def:surf-tangent-plane içindeki düzlemdir.

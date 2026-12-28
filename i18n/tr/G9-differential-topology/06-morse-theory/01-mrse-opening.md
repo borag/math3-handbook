@@ -1,7 +1,7 @@
 ---
 title: Yükselen su
 source: content/G9-differential-topology/06-morse-theory/01-mrse-opening.md
-source_hash: "1cba403a"
+source_hash: "318e570d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,8 +32,8 @@ Dört noktanın her birinin yakınında yükseklik bir kuadratik forma benzer. E
 
 Bölüm, bir $M$ manifoldu üzerinde bütün kritik noktaları bu türden olan bir $f$ fonksiyonu hakkında üç şey ispatlar.
 
-1. $a$ ile $b$ arasında hiçbir kritik değer yoksa $f \leq a$ ve $f \leq b$ difeomorftur (@sec:mrse-regular).
-2. Aralarında $\lambda$ indeksli tek bir kritik nokta varsa $f \leq b$, homotopi farkıyla, $f \leq a$ ile $\lambda$ boyutlu bir hücreden oluşur (@sec:mrse-cells).
+1. $f^{-1}([a, b])$ kompaktsa ve $[a, b]$ içinde hiçbir kritik değer yoksa $f \leq a$ ve $f \leq b$ difeomorftur (@sec:mrse-regular).
+2. $f^{-1}([a, b])$ kompaktsa, $\lambda$ indeksli tek bir kritik nokta içeriyorsa ve orada $a < f < b$ ise $f \leq b$, homotopi farkıyla, $f \leq a$ ile $\lambda$ boyutlu bir hücreden oluşur (@sec:mrse-cells).
 3. Her manifoldun böyle fonksiyonları vardır ve olağan durum bunlardır (@sec:mrse-existence).
 
 Demek ki yukarıdaki tablo, her manifoldda ve her boyutta olabilecek her şeyi gösterir. Üçüncü sütun bunun bir kullanımını şimdiden gösteriyor: $\chi$ bir noktada ve bir diskte $1$ artar, bir doğru parçasında $1$ azalır. Simit için toplam $1 - 1 - 1 + 1 = 0$'dır, oysa onun birçok yükseklik fonksiyonundan yalnızca birini seçtik.

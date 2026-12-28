@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/G12-lie-groups/00-front/01-g12-how-to-use.md
-source_hash: "37f4a810"
+source_hash: "c00f58e6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Bir fikir önce çember üzerinde, $SU(2)$ ve $SO(3)$ üzerinde ya da $x \mapsto ax + b$ dönüşümlerinin grubu üzerinde görülür. Sonra $U(n)$ ve öteki klasik gruplar, en son genel grup gelir. Teoremlerin tam ispatları vardır ve uzun bir ispat, sözlerle anlatılan planıyla başlar. “Dikkat” adlı bir kutu, kolayca yapılan bir hatayı gösterir.
 5. Algoritmalar. Her bölüm, Go dilindeki programlarıyla birlikte algoritmalar verir. Bir çarpım için parantezler serisi, rastgele bir dönme, kompakt bir grubun karakterleri ve bir kafesin en kısa vektörü bunlara örnektir. Programlar, sayılarını kesin değerlerle karşılaştıran testlerle birlikte, kitabın kaynağındaki `examples/G12` klasöründedir.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de bir Lie grubunun Lie cebiri, modüler fonksiyonla birlikte Haar ölçüsü ve kök sistemleri vardır. Bir Lie grubunun üstel dönüşümü ve Peter ile Weyl'in teoremi yoktur; bu yüzden bu kitabın teoremlerinin çoğu hâlâ biçimsel bir ispat beklemektedir. Her bölümde bir Lean alıştırması vardır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de bir Lie grubunun Lie cebiri, modüler fonksiyonla birlikte Haar ölçüsü ve kök sistemleri vardır. Bir Lie grubunun üstel dönüşümü ve Peter ile Weyl'in teoremi yoktur; bu yüzden bu kitabın teoremlerinin çoğu hâlâ biçimsel bir ispat beklemektedir. Her bölümde bir Lean alıştırması vardır. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevaplar bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

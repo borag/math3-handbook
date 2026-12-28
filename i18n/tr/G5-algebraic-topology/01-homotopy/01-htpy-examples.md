@@ -1,7 +1,7 @@
 ---
 title: Deformasyon farkıyla uzaylar
 source: content/G5-algebraic-topology/01-homotopy/01-htpy-examples.md
-source_hash: "974b24d4"
+source_hash: "c65730ae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,12 +41,18 @@ $p = q \times \mathrm{id}$ dönüşümü sürekli ve örtendir. $W$, $p$'nin bö
 $p \colon X \times I \to W$ dönüşümü süreklidir. İkinci çarpan olarak $I$ alınırsa, @thm:fsp-exponential-law içindeki 1. madde gereğince $\hat{p}(x)(t) = (q(x), t)$ ile verilen $\hat{p} \colon X \to C(I, W)$ dönüşümü süreklidir. $q(x) = q(x')$ olduğunda $\hat{p}$, $x$ ve $x'$ noktalarında aynı değeri alır. Bu yüzden @thm:spq-quotient-universal gereğince, $h(y)(t) = (y, t)$ olan sürekli bir $h \colon Y \to C(I, W)$ dönüşümü vardır. $I$ yerel kompakt bir Hausdorff uzayıdır, bu yüzden @thm:fsp-exponential-law içindeki 2. madde gereğince $Y \times I$'dan $W$'ye giden $(y, t) \mapsto h(y)(t) = (y, t)$ dönüşümü süreklidir. Bu dönüşüm $j$'dir.
 :::
 
+::: lean lem:htpy-quotient-product
+:::
+
 ::: corollary cor:htpy-quotient-homotopy (Bir bölüm üzerinde homotopiler)
 $q \colon X \to Y$ bir bölüm dönüşümü olsun ve $J \colon X \times I \to Z$, $q(x) = q(x')$ olduğunda her zaman $J(x, t) = J(x', t)$ olan bir dönüşüm olsun. O zaman $H(q(x), t) = J(x, t)$ bir $H \colon Y \times I \to Z$ dönüşümü tanımlar.
 :::
 
 ::: proof
 $J$, her $(q \times \mathrm{id})^{-1}(y, t)$ kümesinde sabittir, bu yüzden @thm:spq-quotient-universal ve @lem:htpy-quotient-product sürekli $H$ dönüşümünü verir.
+:::
+
+::: lean cor:htpy-quotient-homotopy
 :::
 
 Demek ki simidi deforme etmek için kareyi deforme ederiz ve formülün, kelimenin yapıştırdığı noktalarda aynı değeri vermesini sağlarız. Altı uzayın bütün homotopileri böyle kurulur.

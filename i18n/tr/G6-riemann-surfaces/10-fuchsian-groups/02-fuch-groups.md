@@ -1,7 +1,7 @@
 ---
 title: "Fuchs grupları"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/02-fuch-groups.md
-source_hash: "7b439f25"
+source_hash: "297e6c3d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,8 +15,9 @@ $$ \operatorname{Im}(Mz) = \frac{\operatorname{Im} z}{|cz + d|^2} . $$ {#eq:fuch
 
 @thm:conf-types gereğince bir Möbius dönüşümü, izine göre parabolik, eliptik, hiperbolik ya da loksodromiktir. Buradaki matrisler gerçektir, dolayısıyla son tip ortaya çıkmaz.
 
-::: proposition prop:fuch-trace-types ($H$'deki tipler)
+::: proposition prop:fuch-trace-types ($H$'deki tipler) {lean="none: Lean proves only that the trace sorts the matrices into the elliptic, parabolic and hyperbolic types of Mathlib; the fixed points, the rotation and the normal forms are missing"}
 $\operatorname{PSL}(2, \mathbb{R})$'deki $T \neq 1$'in izi $\pm \tau$ olsun.
+
 1. $|\tau| < 2$ ise $T$ eliptiktir. $H$'de tam olarak bir $p$ sabit noktası vardır ve $w(p) = 0$ olan bir $w$ disk koordinatında bir $w \mapsto e^{i \theta} w$ dönmesidir.
 2. $|\tau| = 2$ ise $T$ paraboliktir. Sonsuzda tam olarak bir sabit noktası vardır, $H$'de yoktur; $\operatorname{PSL}(2, \mathbb{R})$'de $z \mapsto z + 1$'e ya da $z \mapsto z - 1$'e eşleniktir.
 3. $|\tau| > 2$ ise $T$ hiperboliktir. Sonsuzda tam olarak iki sabit noktası vardır, $H$'de yoktur; $\lambda > 1$ ve $\sqrt{\lambda} + 1/\sqrt{\lambda} = |\tau|$ olmak üzere $z \mapsto \lambda z$'ye eşleniktir.
@@ -26,9 +27,6 @@ $\operatorname{PSL}(2, \mathbb{R})$'deki $T \neq 1$'in izi $\pm \tau$ olsun.
 Sabit noktalar $cz^2 + (d - a) z - b = 0$'ın çözümleridir; $c = 0$ ise $z = \infty$ da bir çözümdür. Diskriminant $(d - a)^2 + 4bc = \tau^2 - 4$'tür. Demek ki ya birbirinin eşleniği iki sabit nokta, ya gerçek ya da sonsuz olan yalnız bir sabit nokta, ya da böyle iki sabit nokta vardır.
 
 Birinci durumda $w = \frac{z - p}{z - \bar{p}}$ olsun. O zaman $T$, $\mathbb{D}$'nin $0$'ı sabit bırakan bir otomorfizması olur, dolayısıyla bir dönmedir (@thm:conf-disc-automorphisms). İkinci durumda $\operatorname{PSL}(2, \mathbb{R})$'nin bir elemanı sabit noktayı $\infty$'a taşır. O zaman $T(z) = \lambda z + b$'dir ve $\infty$ biricik sabit nokta olduğundan $\lambda = 1$'dir. $\mu > 0$ olan bir $z \mapsto \mu z$ dönüşümü $b = \pm 1$ yapar. Üçüncü durumda sabit noktaları $0$'a ve $\infty$'a taşırız, gerekirse $- 1/z$ ile yerlerini değiştiririz. O zaman $\lambda > 1$ ile $T(z) = \lambda z$'dir ve matrisinin elemanları $\sqrt{\lambda}$ ve $1/\sqrt{\lambda}$'dır.
-:::
-
-::: lean prop:fuch-trace-types
 :::
 
 Örneğin $z \mapsto 2z$ hiperbolik, $z \mapsto z + 1$ parabolik, $z \mapsto - 1/z$ ise sabit noktası $i$ ve $\theta = \pi$ olmak üzere eliptiktir. @fig:fuch-types noktaların nasıl hareket ettiğini gösterir.
@@ -48,8 +46,9 @@ $\operatorname{PSL}(2, \mathbb{R})$'nin ayrık olan bir $\Gamma$ alt grubuna **F
 
 $C(z) = \frac{z - i}{z + i}$ yoluyla aynı sözcükler $\mathbb{D}$'nin otomorfizma grupları için de kullanılır.
 
-::: theorem thm:fuch-discrete (Ayrık gruplar has süreksiz etki eder)
+::: theorem thm:fuch-discrete (Ayrık gruplar has süreksiz etki eder) {lean="none: Lean proves only that a discrete group acts properly discontinuously; the converse and the statements on stabilizers and discs are missing"}
 $\Gamma$, $\operatorname{PSL}(2, \mathbb{R})$'nin bir alt grubu olsun. O zaman $\Gamma$ ancak ve ancak her $K \subset H$ kompakt kümesi için $gK \cap K \neq \varnothing$ olan yalnızca sonlu sayıda $g \in \Gamma$ varsa ayrıktır. Bu durumda:
+
 1. $p \in H$ olan her $\Gamma_p$ sabitleyeni sonlu devirli bir gruptur;
 2. her $p \in H$'nin, $g \in \Gamma_p$ için $gU = U$ ve öteki $g \in \Gamma$'lar için $gU \cap U = \varnothing$ olan, istenildiği kadar küçük $U$ açık diskleri vardır.
 :::
@@ -63,9 +62,6 @@ $\Gamma$ kompakt kümeler üzerindeki koşulu sağlasın. $\Gamma$ ayrık değil
 
 1. $K = \{ p \}$ ile $\Gamma_p$'nin sonlu olduğunu görürüz. $p$'deki bir $w$ disk koordinatında bu, $w \mapsto \zeta w$ dönmelerinin sonlu bir grubudur. $m$ elemanı varsa $\zeta$ sayıları $m$'inci dereceden birim köklerdir.
 2. $K$, $p$'nin çevresinde kapalı bir hiperbolik disk olsun. Yalnızca sonlu sayıda $g \notin \Gamma_p$, $gK \cap K \neq \varnothing$'yi sağlar. $K$'ninkinden küçük olan ve bu $g$'ler için $2r < d(p, gp)$'yi sağlayan bir $r$ yarıçapı alın. Bu yarıçaplı $U$ açık diski bütün $g \notin \Gamma_p$ için $gU \cap U = \varnothing$'yi sağlar ve $\Gamma_p$ onu korur.
-:::
-
-::: lean thm:fuch-discrete
 :::
 
 Demek ki eliptik noktaların $H$'de yığılma noktası yoktur ve her yörünge, $H$'de yığılma noktası olmayan kapalı bir kümedir. Yörüngeler sonsuzda ayrık olmayabilir. $\Gamma$'nın eliptik elemanı yoksa madde 2, $\Gamma$'nın bir örtü uzayı etkisiyle etki ettiğini söyler (@def:covr-action). Tersine, $\Gamma$, $H$ üzerinde bir örtü uzayı etkisiyle etki etsin ve $V$, $i$'nin, görüntüleri ikişer ikişer ayrık olan bir komşuluğu olsun. $\Gamma$ ayrık olmasaydı bir $g_n \neq 1$ için $g_n i \in V$ olurdu. Demek ki @thm:unfm-quotients gereğince her hiperbolik Riemann yüzeyi, $H$'nin eliptik elemanı olmayan bir Fuchs grubuna göre $H/\Gamma$ bölüm uzayıdır. Kısım 10.6 böyle her bölüm uzayının bir Riemann yüzeyi olduğunu gösterir.

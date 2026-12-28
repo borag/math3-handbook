@@ -1,7 +1,7 @@
 ---
 title: Švarc-Milnor lemması
 source: content/G17-geometric-group-theory/02-quasi-isometries/03-qiso-svarc-milnor.md
-source_hash: "a633faba"
+source_hash: "4e219680"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $X$ has bir jeodezik metrik uzay olsun ve $G$ grubu $X$ üzerinde geometrik olar
 Bu teoreme **Švarc-Milnor lemması** (Švarc-Milnor lemma) denir. İspat, bir jeodeziği uzunluğu $1$ olan adımlara böler ve her bölme noktasının yanına yörüngenin bir noktasını koyar (@fig:qiso-lemma).
 
 ::: figure fig:qiso-lemma {fig=g17-qiso-lemma width=0.95}
-Düzlem üzerinde $G = \mathbb{Z}^2$ için ispat; burada $x_0 = (0, 0)$ ve $g = (6, 3)$. Doğru parçası üzerindeki $p_i$ noktalarının birbirine uzaklığı, son adım dışında $1$'dir. Her $p_i$'nin yanında, uzaklığı en çok $D = \frac{\sqrt2}{2}$ olan bir $g_i x_0$ noktası vardır. Uzun oklar $s_i$ adımlarıdır.
+Düzlem üzerinde $G = \mathbb{Z}^2$ için ispat; burada $x_0 = (0, 0)$ ve $g = (6, 3)$. Doğru parçası üzerindeki ardışık $p_i$ noktalarının uzaklığı, son adım dışında $1$'dir. Her $p_i$'nin yanında, uzaklığı en çok $D = \frac{\sqrt2}{2}$ olan bir $g_i x_0$ noktası vardır. Uzun oklar $s_i$ adımlarıdır.
 :::
 
 ::: proof

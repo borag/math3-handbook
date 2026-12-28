@@ -1,7 +1,7 @@
 ---
 title: Örnekler
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/02-msf-examples.md
-source_hash: "bd865b32"
+source_hash: "c45cca5b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Dolayısıyla katenoit minimaldir. Bir parçası @fig:msf-catenoid içindeki res
 Solda: $\lvert z \rvert \le 1.2$ için $r = \cosh z$ katenoidi, meridyenleri ve paralelleriyle. Sağda: üç $c$ değeri için, $\pm c$ yüksekliklerindeki yarıçapı $1$ olan iki halkadan geçen $r = a\cosh(z/a)$ katenoitleri. $c$, $c^* \approx 0.6627$ kritik değerinden küçükse iki katenoit vardır, biri geniş biri dar. $c = c^*$ için bunlar çakışır, daha büyük $c$ için hiç katenoit yoktur.
 :::
 
-::: theorem thm:msf-catenoid (Katenoit)
+::: theorem thm:msf-catenoid (Katenoit) {lean="none: this library has only that the catenoid is minimal, not that a minimal surface of revolution is a plane or a catenoid"}
 Bağlantılı bir minimal dönel yüzey, eksene dik bir düzlemin parçasıdır ya da bir katenoidin parçasıdır.
 :::
 
@@ -50,9 +50,6 @@ Profil, $I$ açık aralığındaki $s$ için $r > 0$ olan birim hızlı bir $(r(
 **Adım 2: $J$, $I$ içinde kapalıdır.** $\beta \in I$, $J$'nin bir aralığının ucu olsun. Aralıkta Adım 1 gereğince $\lvert z' \rvert = a/r$ olur ve $r$, $\beta$ yakınında sınırlıdır. Süreklilikten $\lvert z'(\beta) \rvert = a/r(\beta) > 0$ bulunur ve $\beta \in J$ olur. Bu, açık $J$ kümesinin bir aralığının ucu için imkânsızdır.
 
 **Adım 3.** $I$ aralığı bağlantılıdır, dolayısıyla $J = I$ ya da $J = \emptyset$ olur. $J = \emptyset$ ise $z$ sabittir ve yüzey eksene dik bir düzlemin parçasıdır. $J = I$ ise $z$, $I$ üzerinde monotondur, profil bir aralık üzerinde tek bir grafiktir ve bir $z_0$ noktasında uygulanan Adım 1, bunun tek bir zincir eğrisi olduğunu gösterir.
-:::
-
-::: lean thm:msf-catenoid
 :::
 
 ## Helikoit

@@ -1,7 +1,7 @@
 ---
 title: Involütif distribüsyonlar
 source: content/G4-manifolds/11-frobenius/02-frb-involutive.md
-source_hash: "3d27a715"
+source_hash: "d99fe79a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Bir $3$-manifold üzerindeki bir $\theta$ $1$-formu her noktada $\theta \wedge d
 
 @prop:frb-form-criterion önermesinin ispatına göre bir kontak yapı, involütif olmaktan olabildiğince uzaktır, çünkü her noktada $d\theta(X, Y) = -\theta([X, Y])$ olur. $\ker\theta$ içindeki hiçbir iki alanın, bağımsız oldukları bir noktada parantezi $\ker\theta$ içinde değildir. Boyutu $2m + 1$ olan bir manifoldda koşul $\theta \wedge (d\theta)^m \ne 0$ olur.
 
-::: proposition prop:frb-contact (Kontak düzlemler) {lean="none: this library has not stated it yet"}
+::: proposition prop:frb-contact (Kontak düzlemler)
 $\mathbb{R}^3$ üzerindeki $\theta = dz - y \, dx$ $1$-formu bir kontak formdur ve $\theta \wedge d\theta = dx \wedge dy \wedge dz$ olur. Demek ki $\ker\theta$ involütif değildir ve hiçbir noktanın yakınında ona teğet bir yüzey yoktur. @ex:frb-four-fields örneğindeki $S^3$ üzerindeki $\mathcal{H}$ düzlem alanı da involütif değildir.
 :::
 
@@ -85,6 +85,9 @@ $\mathbb{R}^3$ üzerindeki $\theta = dz - y \, dx$ $1$-formu bir kontak formdur 
 $d\theta = -dy \wedge dx = dx \wedge dy$ olur. O zaman $\theta \wedge d\theta = dz \wedge dx \wedge dy - y \, dx \wedge dx \wedge dy = dx \wedge dy \wedge dz$ olur, çünkü $dz$'yi iki çarpanın ötesine taşımak işareti değiştirmez. $\ker\theta$ için gerisini @prop:frb-form-criterion ve @thm:frb-integrable-involutive verir.
 
 $S^3$ üzerinde $X_2 = A\mathbf{x}$ ve $X_3 = B\mathbf{x}$ alanları doğrusaldır ve $A$ ile $B$, $j$ ve $k$ ile soldan çarpımların matrisleridir. Doğrusal alanlar için @eq:vff-bracket-coordinates gereğince $[A\mathbf{x}, B\mathbf{x}] = (BA - AB)\mathbf{x}$ olur. Burada $BA - AB$, $kj - jk = -2i$ ile çarpımdır. Yani $[X_2, X_3] = -2X_1$ olur ve bu $\mathcal{H}$'ye ortogonaldir.
+:::
+
+::: lean prop:frb-contact
 :::
 
 Polinom veriler için test kesin aritmetikle yapılır ve `examples/G4/frobenius` paketi onu Bölüm 8'in formlarıyla çalıştırır.

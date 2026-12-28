@@ -1,7 +1,7 @@
 ---
 title: "Yükseltme ölçütü"
 source: content/G5-algebraic-topology/04-covering-spaces/03-covr-criterion.md
-source_hash: "dfcc009c"
+source_hash: "6739e3e1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $\tilde{f}$ varsa @eq:fgrp-functor funktör kuralı gereğince $f_* = p_* \tilde
 *Süreklilik.* $y \in Y$ olsun, $U$, $f(y)$'nin düzgün örtülen bir komşuluğu ve $V$, $U$'nun üzerinde $\tilde{f}(y)$'yi içeren yaprak olsun. $f$ sürekli ve $Y$ yerel yol bağlantılı olduğundan $y$'nin $f(N) \subseteq U$ olan yol bağlantılı bir $N$ açık komşuluğu vardır. $y' \in N$ olsun, $y_0$'dan $y$'ye bir $\gamma$ yolu ve $N$ içinde $y$'den $y'$'ye bir $\eta$ yolu alın ve $\tilde{f}(y')$'yü hesaplamak için $\gamma \cdot \eta$ yolunu kullanın. $f \circ (\gamma \cdot \eta)$'nın yükseltmesi, $f \circ \gamma$'nın $\tilde{f}(y)$'de biten yükseltmesi ile ardından $f \circ \eta$'nın $\tilde{f}(y)$'den başlayan yükseltmesidir. $f \circ \eta$ yolu $U$ içindedir, bu yüzden $\tilde{f}(y)$'den başlayan yükseltmesi $(p|_V)^{-1} \circ f \circ \eta$'dır. Demek ki $\tilde{f}(y') = (p|_V)^{-1}(f(y'))$ olur. Böylece $N$ üzerinde $\tilde{f} = (p|_V)^{-1} \circ f$ olur ve $\tilde{f}$, $y$'de süreklidir.
 :::
 
+::: lean thm:covr-lifting-criterion
+:::
+
 Teoremin verdiği test **yükseltme ölçütü**dür (lifting criterion). Yerel yol bağlantılılık yalnızca süreklilik için kullanılır. @exr:covr-warsaw, $\pi_1(Y)$'si aşikâr olan yol bağlantılı bir $Y$ uzayı ve $\mathbb{R}$'ye yükseltmesi olmayan bir $Y \to S^1$ dönüşümü verir.
 
 ::: corollary cor:covr-simply-connected-lift (Basit bağlantılı bir uzaydan çıkan dönüşümler)
@@ -34,6 +37,9 @@ $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ bir örtü dönüşümü olsun 
 
 ::: proof
 $\pi_1(Y, y_0)$ grubu aşikârdır, bu yüzden @eq:covr-criterion sağlanır.
+:::
+
+::: lean cor:covr-simply-connected-lift
 :::
 
 Örneğin $n \ge 2$ olsun. O zaman $S^n$ basit bağlantılıdır (@prop:fgrp-sphere), bu yüzden her $f \colon S^n \to S^1$ dönüşümü bir $\tilde{f} \colon S^n \to \mathbb{R}$ dönüşümüne yükselir. Doğru büzülebilirdir, bu yüzden $\tilde{f}$ ve $f = p \circ \tilde{f}$ sıfıra homotoptur.

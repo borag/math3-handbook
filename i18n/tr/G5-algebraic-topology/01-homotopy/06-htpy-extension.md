@@ -1,7 +1,7 @@
 ---
 title: Homotopi genişleme özelliği
 source: content/G5-algebraic-topology/01-homotopy/06-htpy-extension.md
-source_hash: "1b5e0a78"
+source_hash: "378bd2a6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kısımda, (çizge, ayrıt) çiftinin tek bir özelliği sayesinde bir çizge
 
 ::: definition def:htpy-hep (Homotopi genişleme özelliği)
 $A \subseteq X$ olsun. Her $f \colon X \to Y$ dönüşümü ve $A$ üzerinde $H_0 = f$ olan her $H \colon A \times I \to Y$ homotopisi için, $F_0 = f$ ve $A \times I$ üzerinde $F = H$ olan bir $F \colon X \times I \to Y$ homotopisi varsa, $(X, A)$ çiftinin **homotopi genişleme özelliği** (homotopy extension property) vardır denir.
+:::
+
+::: lean def:htpy-hep
 :::
 
 Yani başlangıcı zaten genişliyorsa, $A$ parçasının bir homotopisi bütünün bir homotopisine genişletilebilir. $A$ kapalı olduğunda $X \times \{ 0 \}$ ve $A \times I$ kümeleri $X \times I$ içinde kapalıdır. Yapıştırma lemması gereğince $f$ ve $H$ birlikte bu kümelerin birleşimi üzerinde tek bir $h$ dönüşümü oluşturur. Bu durumda özellik, $h$'nin $X \times I$ üzerindeki bir dönüşüme genişletilmesini ister.

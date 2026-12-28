@@ -1,7 +1,7 @@
 ---
 title: Alanın birinci varyasyonu
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/01-msf-variation.md
-source_hash: "d6d1b8f2"
+source_hash: "ca9e09dd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Yüzey bir [[regular-surface|regüler yüzey]]dir ve ortalama eğriliği $H$, @t
 $$ H = \frac{eG - 2fF + gE}{2(EG - F^2)} , \qquad e = -\langle \mathbf{x}_u, N_u \rangle , \quad f = -\langle \mathbf{x}_u, N_v \rangle = -\langle \mathbf{x}_v, N_u \rangle , \quad g = -\langle \mathbf{x}_v, N_v \rangle . $$ {#eq:msf-mean}
 $e$, $f$, $g$ için formüller @lem:gmap-second-form-coefficients lemmasındaki formüllerdir.
 
-::: theorem thm:msf-first-variation (Alanın birinci varyasyonu)
+::: theorem thm:msf-first-variation (Alanın birinci varyasyonu) {lean="none: this library has only the derivative of the area element at one point, not the derivative of the area"}
 $\mathbf{x}^t$, $\mathbf{x}(\overline D)$ kümesinin $\varphi$ ile normal varyasyonu olsun. O zaman küçük $\lvert t \rvert$ için $A(t)$ tanımlıdır ve
 $$ A'(0) = -2 \iint_D H \varphi \sqrt{EG - F^2} \, du \, dv . $$ {#eq:msf-first-variation}
 :::
@@ -55,9 +55,6 @@ eşitlikleri $\lvert t \rvert < \varepsilon$ için geçerlidir. Özellikle bu $t
 **Adım 3: türev.** $\lvert s \rvert \le \frac12$ için, @thm:taylor-lagrange gereğince $\lvert \sqrt{1 + s} - 1 - s/2 \rvert \le s^2/2$ olur. @eq:ffm-gram eşitliğindeki $\lVert \mathbf{x}^t_u \times \mathbf{x}^t_v \rVert = \sqrt{E^t G^t - (F^t)^2}$ eşitliğiyle bu, şunu verir:
 $$ \Big\lvert A(t) - A(0) + 2t \iint_D H \varphi \sqrt{EG - F^2} \, du \, dv \Big\rvert \le C' t^2 $$
 Burada $C'$ bir sabittir. $t$'ye bölün ve $t \to 0$ için limite geçin.
-:::
-
-::: lean thm:msf-first-variation
 :::
 
 ::: example ex:msf-sphere-variation (Büyüyen bir küre)

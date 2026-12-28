@@ -1,7 +1,7 @@
 ---
 title: "Bölüm uzayları ve modüler eğriler"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/06-fuch-quotients.md
-source_hash: "0c2ed965"
+source_hash: "61b0fb18"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -75,6 +75,7 @@ $\Gamma_0(N)$ için sayılar sonlu bir kümede sayılabilir. $\mathbb{P}^1(\math
 1. $M' M^{-1}$'in sol alt elemanı $c'd - d'c$'dir. Bu, $N$ modülünde ancak ve ancak $(c : d) = (c' : d')$ ise $0$'dır. Gerçekten de $0$ olsun, $xc + yd = 1$ olsun ve $u = xc' + yd'$ koyun. O zaman $N$ modülünde $uc = c'$ ve $ud = d'$'dür ve $\gcd(c', d') = 1$ olduğundan $u$ bir tersinir elemandır. Karşıtı açıktır. Her sınıf ortaya çıkar. $c \in \{ 1, \dots, N \}$ ve $\gcd(c, d, N) = 1$ olan $d$ için $k$'yi, $c$'nin hiçbir asal böleni $d + kN$'yi bölmeyecek biçimde seçin. Bu, Çin kalan teoremi gereğince olanaklıdır, çünkü $c$'yi ve $N$'yi bölen asallar $d$'yi bölmez. O zaman $c$ ile $d + kN$ bir matrisin ikinci satırıdır.
 
 $X(\Gamma)$'nın $j = 1728$ üzerindeki noktaları, $Mi$ noktalarının yörüngeleridir. Bunlar, $\Gamma M \mapsto \Gamma M S$ ile, $i$'nin $\{ 1, S \}$ sabitleyeninin $\Gamma M$ yan kümeleri üzerindeki yörüngelerine karşılık gelir. $Mi$ noktası ancak ve ancak $M S M^{-1} \in \Gamma$, yani $\Gamma M S = \Gamma M$ ise $\Gamma$ için eliptiktir. $S$ ile çarpma $(c, d)$ satırını $(d, - c)$'ye taşır. Aynı yolla, $\rho$'yu sabit bırakan ve $(c, d)$'yi $(d, d - c)$'ye taşıyan $ST$'yi kullanırız. $M \infty$ sivri ucu için, $(c, d)$'yi $(c, c + d)$'ye taşıyan $T$'yi kullanırız; genişlik, $\Gamma M T^h = \Gamma M$ olan en küçük $h$'dir.
+
 2. $p + 1$ nokta, $(0 : 1)$ ve $x \in \mathbb{F}_p$ olmak üzere $(1 : x)$'tir. $T$'nin dönüşümü, $M = 1$'in noktası olan $(0 : 1)$'i sabit bırakır ve $x$'i $x + 1$'e taşır; bu, $M = S$'nin $(1 : 0)$ noktasını içeren, $p$ uzunluğunda tek bir devirdir. $S$'nin dönüşümü $x \mapsto - \frac{1}{x}$, $ST$'ninki $x \mapsto \frac{x - 1}{x}$'tir. Bunlar $(0 : 1)$'i $(1 : 0)$'a ve $(1 : 1)$'e taşır.
 3. $\mathbb{F}_{11}$'deki kareler $0, 1, 3, 4, 5, 9$'dur. Demek ki $-1 = 10$ bir kare değildir, $x^2 - x + 1$'in $-3 = 8$ diskriminantı da değildir. Cins $1 + 1 - 0 - 0 - 1 = 1$'dir.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/G3-curves-and-surfaces/08-geodesics/solutions.md
-source_hash: "8ec3a4fd"
+source_hash: "eadc0ad2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -151,6 +151,7 @@ reviewed_by: ""
 | $\mathbf{w}$ hatası | $2.35 \cdot 10^{-6}$ | $1.49 \cdot 10^{-7}$ | $9.34 \cdot 10^{-9}$ | $5.83 \cdot 10^{-10}$ | $3.43 \cdot 10^{-11}$ |
 
 Oranlar $15.8$, $15.9$, $16.0$ ve $17.0$'dır. Runge-Kutta yönteminin mertebesi $4$'tür, bu yüzden uç noktanın hatası $h^4 = n^{-4}$ mertebesindedir ve hesaplanan $\mathbf{F}$'nin $\mathbf{w}$ kökü, $\mathbf{F}'$ tersinir olduğundan aynı mertebede kayar. Son oran, $n = 800$ için değerin kendi hatası ($2 \cdot 10^{-12}$ civarı) yüzünden sapar.
+
 3. Jeodeziğin hızı $3.346648$'dir, bu yüzden birim hız için sabit $\varphi^2u'/\lVert \boldsymbol{\gamma}' \rVert = 1.570476$'dır. $401$ noktada $2 \cdot 10^{-11}$ kadar değişir ve hız $3 \cdot 10^{-11}$ kadar değişir.
 :::
 

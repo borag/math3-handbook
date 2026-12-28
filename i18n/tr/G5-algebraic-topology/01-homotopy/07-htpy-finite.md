@@ -1,7 +1,7 @@
 ---
 title: Sonlu uzaylar
 source: content/G5-algebraic-topology/01-homotopy/07-htpy-finite.md
-source_hash: "84ca4d48"
+source_hash: "3778221d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Sonlu sayıda noktası olan bir uzay, homotopi teorisi için fazla küçük gör
 
 ::: definition def:htpy-finite-space (Sonlu uzay)
 Noktaları sonlu bir küme olan topolojik uzaya **sonlu topolojik uzay** (finite topological space) denir. Sonlu bir $X$ uzayının bir $x$ noktası için $U_x$, $x$'i içeren bütün açık kümelerin kesişimi olsun. $x \in U_y$ olduğunda $x \le y$ yazın.
+:::
+
+::: lean def:htpy-finite-space
 :::
 
 Sonlu sayıda açık küme vardır, bu yüzden $U_x$ açıktır ve $x$'i içeren en küçük açık kümedir. $\le$ bağıntısı yansıyandır, çünkü $x \in U_x$. Geçişkendir: $x \in U_y$ ve $y \in U_z$ ise $U_z$, $y$'yi içeren bir açık küme olduğundan $U_y \subseteq U_z$ olur, dolayısıyla $x \in U_z$. Yansıyan ve geçişken bir bağıntıya *ön sıralama* denir. Demek ki ancak ve ancak $U_x \subseteq U_y$ ise $x \le y$ olur.
@@ -26,6 +29,9 @@ Sonlu uzaylar arasındaki bir $f \colon X \to Y$ dönüşümü, ancak ve ancak $
 
 ::: proof
 $f$ sürekli olsun ve $x \le y$ olsun. $f^{-1}(U_{f(y)})$ kümesi açıktır ve $y$'yi içerir, bu yüzden $U_y$'yi ve $x$'i içerir. Böylece $f(x) \in U_{f(y)}$, yani $f(x) \le f(y)$. Tersine, $f$ sıralamayı korusun ve $V$, $Y$'nin açık bir kümesi olsun. $y \in f^{-1}(V)$ ve $x \le y$ ise $f(x) \le f(y)$ olur ve $V$ bir aşağı küme olduğundan $f(x) \in V$ olur. Demek ki $f^{-1}(V)$ bir aşağı kümedir, dolayısıyla açıktır.
+:::
+
+::: lean prop:htpy-finite-continuous
 :::
 
 Sonlu bir uzaya giden $f, g \colon X \to Y$ dönüşümleri için her $x$'te $f(x) \le g(x)$ olduğunda $f \le g$ yazın.
@@ -56,6 +62,9 @@ Bundan sonra bütün sonlu uzaylar $T_0$ olacaktır, yani kısmi sıralamalardı
 Sonlu bir $T_0$ uzayının bir $x$ noktası, $\hat{U}_x$ kümesinin bir [[greatest-element|en büyük elemanı]] varsa **aşağı vuruş noktası**, $\hat{F}_x$ kümesinin bir en küçük elemanı varsa **yukarı vuruş noktası** adını alır. Aşağı ya da yukarı vuruş noktası olan noktaya **vuruş noktası** (beat point) denir.
 :::
 
+::: lean def:htpy-beat-point
+:::
+
 Hasse diyagramında, $x$'ten aşağı tek bir ayrıt iniyorsa $x$ aşağı vuruş noktasıdır. $x$'ten yukarı tek bir ayrıt çıkıyorsa $x$ yukarı vuruş noktasıdır.
 
 ::: proposition prop:htpy-beat-point-removal (Bir vuruş noktasını çıkarmak) {lean="none: the proof needs that comparable maps into a finite space are homotopic, which this library has not stated yet"}
@@ -68,6 +77,9 @@ $x$ bir aşağı vuruş noktası olsun ve $y$, $\hat{U}_x$'in en büyük eleman�
 
 ::: definition def:htpy-minimal-space (Minimal sonlu uzay)
 Vuruş noktası olmayan sonlu bir $T_0$ uzayına **minimal sonlu uzay** (minimal finite space) denir. $X$ sonlu bir $T_0$ uzayı olsun. $X$'ten vuruş noktalarını birer birer çıkararak elde ettiğimiz her minimal sonlu uzaya $X$'in bir *çekirdeği* denir.
+:::
+
+::: lean def:htpy-minimal-space
 :::
 
 Her sonlu $T_0$ uzayının bir çekirdeği vardır: bir vuruş noktası bulunduğu sürece onu çıkarın. İşlem durur, çünkü her adım bir nokta çıkarır. @prop:htpy-beat-point-removal ve @lem:htpy-deformation-equivalence gereğince $X$, çekirdeklerinin her biriyle aynı homotopi tipindedir.

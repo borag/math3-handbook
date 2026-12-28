@@ -1,7 +1,7 @@
 ---
 title: Küçük bir itme
 source: content/G9-differential-topology/02-transversality/01-trnv-opening.md
-source_hash: "ddffbf20"
+source_hash: "0572f351"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Bütün manifoldlar pürüzsüz, Hausdorff ve ikinci sayılabilirdir. $M$, $N$ v
 
 $Z \subseteq N$ sınırı olmayan gömülü bir altmanifold olsun. Pürüzsüz bir $f \colon X \to N$ dönüşümünün bir $x$ noktasında $Z$'ye transversal olması, $f(x) \notin Z$ olması ya da şu eşitliğin sağlanması demektir:
 $$ df_x(T_xX) + T_{f(x)}Z = T_{f(x)}N . $$ {#eq:trnv-transverse-at}
-Bu, her $x \in X$ için sağlanıyorsa dönüşüm $Z$'ye transversaldir ve bu $f \pitchfork Z$ diye yazılır. Sınırı olmayan bir dönüşüm için bu, @def:pou-transverse ile verilen tanımdır. Bir batırma her $Z$'ye transversaldir. $\dim X < \operatorname{codim} Z$ ise $f \pitchfork Z$, $f(X)$'in $Z$ ile kesişmediği anlamına gelir.
+Bu, her $x \in X$ için sağlanıyorsa dönüşüm $Z$'ye transversaldir ve bu $f \pitchfork Z$ diye yazılır. $X$'in sınırı yoksa bu, @def:pou-transverse ile verilen tanımdır. Bir batırma her $Z$'ye transversaldir. $\dim X < \operatorname{codim} Z$ ise $f \pitchfork Z$, $f(X)$'in $Z$ ile kesişmediği anlamına gelir.
 
 ::: example ex:trnv-planes (4 boyutta iki düzlem)
 $P$, $\mathbb{R}^4$ içindeki $(x_1, x_2, 0, 0)$ noktalarının düzlemi olsun. $Q$ ise $\mathbf{a}, \mathbf{b}, \mathbf{c}, \mathbf{d} \in \mathbb{R}^2$ olmak üzere $(\mathbf{a}, \mathbf{b})$ ve $(\mathbf{c}, \mathbf{d})$ tarafından gerilsin. Düzlemler ancak ve ancak sütunları $\mathbf{b}$ ve $\mathbf{d}$ olan $2 \times 2$ boyutundaki $D$ matrisi tersinir ise $\mathbb{R}^4$'ü gerer. Bu durumda transversaldirler ve yalnızca $\mathbf{0}$'da kesişirler. $D$ tekil ise bir doğru boyunca kesişirler ya da eşittirler ve transversal değildirler. $D$'nin yerine $D + sI$ koyun. Bunun determinantı $s$'ye göre $2$. dereceden bir polinomdur, bu yüzden küçük her $s \neq 0$ için $0$'dan farklıdır.

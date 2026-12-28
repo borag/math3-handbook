@@ -1,7 +1,7 @@
 ---
 title: Lie parantezi
 source: content/G4-manifolds/05-vector-fields-flows/06-vff-bracket.md
-source_hash: "316b8c04"
+source_hash: "d935f1d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ [X, Y] f = X(Yf) - Y(Xf) . $$ {#eq:vff-bracket}
 
 $[X, Y]$ operatörü doğrusaldır ve çarpım kuralına uyar: $X(Y(fg)) - Y(X(fg))$ açıldığında, her çarpanda bir türev bulunan terimler ikişer ikişer birbirini götürür; @exr:vff-bracket-derivation alıştırması bunu kontrol etmenizi ister. Böylece @prop:vff-derivation gereğince $[X, Y]$ pürüzsüz bir vektör alanıdır, bu alana $X$ ve $Y$ **vektör alanlarının Lie parantezi** denir. Bir noktada $[X, Y]_p f = X_p(Yf) - Y_p(Xf)$ olur.
 
-::: proposition prop:vff-bracket-coordinates (Koordinatlarda parantez) {lean="none: this library has not stated it yet"}
+::: proposition prop:vff-bracket-coordinates (Koordinatlarda parantez)
 Bir $(x^i)$ haritasında $X = \sum_j X^j \, \partial/\partial x^j$ ve $Y = \sum_j Y^j \, \partial/\partial x^j$ olsun. O zaman şu eşitlik geçerlidir:
 $$ [X, Y] = \sum_{i=1}^n \sum_{j=1}^n \Big( X^j \frac{\partial Y^i}{\partial x^j} - Y^j \frac{\partial X^i}{\partial x^j} \Big) \frac{\partial}{\partial x^i} . $$ {#eq:vff-bracket-coordinates}
 $\mathbb{R}^n$ içindeki bir açık küme üzerinde, $\mathbb{R}^n$'ye dönüşümler olarak yazılan alanlar için bu, $[X, Y] = DY \, X - DX \, Y$ olur.
@@ -28,6 +28,9 @@ $\mathbb{R}^n$ içindeki bir açık küme üzerinde, $\mathbb{R}^n$'ye dönüş�
 
 ::: proof
 @eq:tgt-components gereğince $[X, Y]$'nin $i$ bileşeni $[X, Y] x^i = X(Y^i) - Y(X^i)$ olur ve $X(Y^i) = \sum_j X^j \, \partial Y^i/\partial x^j$ olur.
+:::
+
+::: lean prop:vff-bracket-coordinates
 :::
 
 $X = \partial/\partial x$ ve $Y = x \, \partial/\partial y$ için yalnızca $X^1 \, \partial Y^2/\partial x = 1$ terimi kalır, dolayısıyla yukarıda bulduğumuz gibi $[X, Y] = \partial/\partial y$ olur. Koordinat alanlarının parantezi $0$'dır: $[\partial/\partial x^i, \partial/\partial x^j] f = \partial_i \partial_j \hat{f} - \partial_j \partial_i \hat{f} = 0$.
@@ -62,7 +65,7 @@ Madde 4, bir difeomorfizma için $F_*[X, Y] = [F_*X, F_*Y]$ olduğunu söyler. D
 
 $\mathbf{a} \in \mathbb{R}^3$ için $V_{\mathbf{a}}(\mathbf{x}) = \mathbf{a} \times \mathbf{x}$ olsun; bu, A1'deki [[cross-product|vektörel çarpım]]dır. $\mathbf{a}$ ekseni etrafındaki dönmenin hız alanıdır ve $\mathbf{x} \cdot (\mathbf{a} \times \mathbf{x}) = 0$ olduğundan $S^2$'ye teğettir. @ex:vff-sphere-rotation içindeki alanlar $L_x = V_{\mathbf{e}_1} = (0, -z, y)$, $L_y = V_{\mathbf{e}_2} = (z, 0, -x)$ ve $L_z = V_{\mathbf{e}_3} = (-y, x, 0)$ alanlarıdır.
 
-::: proposition prop:vff-rotation-brackets (Dönme alanlarının parantezleri) {lean="none: this library has not stated it yet"}
+::: proposition prop:vff-rotation-brackets (Dönme alanlarının parantezleri)
 $\mathbf{a}, \mathbf{b} \in \mathbb{R}^3$ için $\mathbb{R}^3$ ve $S^2$ üzerinde $[V_{\mathbf{a}}, V_{\mathbf{b}}] = -V_{\mathbf{a} \times \mathbf{b}}$ olur. Özel olarak
 $$ [L_x, L_y] = -L_z , \qquad [L_y, L_z] = -L_x , \qquad [L_z, L_x] = -L_y . $$ {#eq:vff-rotation-brackets}
 :::
@@ -71,6 +74,9 @@ $$ [L_x, L_y] = -L_z , \qquad [L_y, L_z] = -L_x , \qquad [L_z, L_x] = -L_y . $$ 
 $V_{\mathbf{b}}$ doğrusaldır, dolayısıyla $DV_{\mathbf{b}} \, \mathbf{v} = \mathbf{b} \times \mathbf{v}$ olur. @prop:vff-bracket-coordinates gereğince
 $$ [V_{\mathbf{a}}, V_{\mathbf{b}}](\mathbf{x}) = \mathbf{b} \times (\mathbf{a} \times \mathbf{x}) - \mathbf{a} \times (\mathbf{b} \times \mathbf{x}) . $$
 Vektörel çarpımın kendi Jacobi özdeşliği vardır: $\mathbf{a} \times (\mathbf{b} \times \mathbf{x}) + \mathbf{b} \times (\mathbf{x} \times \mathbf{a}) + \mathbf{x} \times (\mathbf{a} \times \mathbf{b}) = \mathbf{0}$. Bu özdeşlik $\mathbf{a} \times (\mathbf{b} \times \mathbf{c}) = (\mathbf{a} \cdot \mathbf{c})\mathbf{b} - (\mathbf{a} \cdot \mathbf{b})\mathbf{c}$ eşitliğinden çıkar. $\mathbf{x} \times \mathbf{a} = -\mathbf{a} \times \mathbf{x}$ ile birlikte $\mathbf{b} \times (\mathbf{a} \times \mathbf{x}) - \mathbf{a} \times (\mathbf{b} \times \mathbf{x}) = \mathbf{x} \times (\mathbf{a} \times \mathbf{b}) = -V_{\mathbf{a} \times \mathbf{b}}(\mathbf{x})$ verir. $S^2$ üzerinde alanlar, $\mathbb{R}^3$ alanlarıyla $\iota$-ilişkilidir. Bu yüzden @thm:vff-bracket-jacobi teoremindeki 4. madde sonucu $S^2$'ye taşır.
+:::
+
+::: lean prop:vff-rotation-brackets
 :::
 
 Demek ki dönme alanlarının parantezi, işaret farkıyla eksenlerinin vektörel çarpımıdır. $L_x$, $L_y$, $L_z$ alanları $\mathfrak{X}(S^2)$ içinde $3$ boyutlu bir Lie cebiri gerer; bu, $SO(3)$ dönme grubunun Lie cebiridir. Bölüm 12 ona yeniden rastlar ve işareti açıklar.

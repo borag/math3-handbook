@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/G9-differential-topology/05-tubular-neighbourhoods/solutions.md
-source_hash: "c80326fd"
+source_hash: "ba7e6438"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -172,6 +172,7 @@ $\theta$'nın hiçbir $\varepsilon' > 0$ için $\partial X \times [0, \varepsilo
 *$d = 1$ durumu.* $M$ üzerinde bir metrik seçin. $\alpha$'ya karşılık gelen vektör alanının $|\alpha|^2$'ye bölünmesiyle elde edilen $V$ alanı $\alpha(V) = 1$ sağlar. $\theta_s$ akışı bütün zamanlar için vardır ve $f(\theta_s(x)) = f(x) + s$'dir. $x$ ve $x'$ bir lifin noktaları olsun ve $\gamma$, $M$ içinde $x$'ten $x'$'ye bir yol olsun. $\int_\gamma \alpha$ sayısı bir $k$ tam sayısıdır, çünkü $f(x) = f(x')$'dür. İntegrali $-k$ olan bir kapalı eğri vardır ve $x'$'ye gidip gelen bir yolla bu eğri $x'$'de başlar. Onu $\gamma$'ya ekleyin. Böylece $\int_\gamma \alpha = 0$ olduğunu varsayabiliriz. $a(t)$, $\alpha$'nın $\gamma$ üzerinde $0$'dan $t$'ye integrali olsun. $t \mapsto \theta_{-a(t)}(\gamma(t))$ yolu lifin içinde kalır, çünkü $f(\gamma(t)) = f(x) + a(t)$'dir. $x$'ten $x'$'ye gider, çünkü $a(0) = a(1) = 0$'dır. Böylece lif bağlantılıdır.
 
 *Genel durum.* $\alpha/d$ formu, lifleri bağlantılı olan bir $f_1$ dönüşümünü verir ve $\mathbb{R}/\mathbb{Z}$ üzerinde $m(t) = d \cdot t$ ile $f = m \circ f_1$'dir. Her noktanın $m$ altında $d$ ters görüntüsü vardır. Böylece $f$'nin bir lifi, $f_1$'in kapalı, ayrık ve bağlantılı olan $d$ lifinin birleşimidir.
+
 3. Burada $1$ modülüne göre $f(x, y) = 2x + 4y$'dir. $(p, q)$ sınıfından bir ilmeğin integrali $2p + 4q$'dur, bu yüzden $d = 2$ ve $f_1(x, y) = x + 2y$'dir. $f$'nin $c$ üzerindeki lifi, $1$ modülüne göre $x + 2y = \frac c2$ ve $x + 2y = \frac{c + 1}{2}$ olan iki kapalı eğriden oluşur. Her ikisi düzdür ve $(-2, 1)$ yönünde gider.
 :::
 
@@ -199,7 +200,7 @@ $s = 1$ için kural $g^{-1} \circ f$ verir ve bu, ilk tanımla uyuşur. Aile her
 ::: solution exr:tubn-tischler
 *1, 2'yi verir.* $f \colon M \to \mathbb{R}/\mathbb{Z}$ bir batırma ve $\alpha = f^*(dt)$ olsun. $dt$ kapalı olduğundan bu form kapalıdır ve her $x$ için $df_x$ örten olduğundan sıfırı yoktur.
 
-*2, 1'i verir.* $\alpha$ kapalı ve sıfırsız olsun. G5'in @sec:pdual-consequences kısmında söylediği gibi, kompakt $M$ manifoldunun homolojisi sonlu üreteçlidir. Böylece $H_1(M)$, sonlu bir grup ile tabanı $a_1, \dots, a_b$ olan serbest bir grubun toplamıdır. @thm:shom-hurewicz gereğince her $a_i$, bir $c_i$ kapalı eğrisinin sınıfıdır ve bu eğriyi pürüzsüz seçebiliriz. @thm:drc-de-rham gereğince, $\int_{c_i} \beta_j = 1$ değeri $i = j$ için, $0$ değeri $i \neq j$ için alınacak şekilde $\beta_1, \dots, \beta_b$ kapalı $1$-formları vardır. $\varepsilon_j$ gerçek sayıları için
+*2, 1'i verir.* $\alpha$ kapalı ve sıfırsız olsun. G5'in @sec:pdual-consequences kısmında söylediği gibi, kompakt $M$ manifoldunun homolojisi sonlu üreteçlidir. Böylece $H_1(M)$, sonlu bir grup ile tabanı $a_1, \dots, a_b$ olan serbest değişmeli bir grubun toplamıdır. @thm:shom-hurewicz gereğince her $a_i$, bir $c_i$ kapalı eğrisinin sınıfıdır ve bu eğriyi pürüzsüz seçebiliriz. @thm:drc-de-rham gereğince, $\int_{c_i} \beta_j = 1$ değeri $i = j$ için, $0$ değeri $i \neq j$ için alınacak şekilde $\beta_1, \dots, \beta_b$ kapalı $1$-formları vardır. $\varepsilon_j$ gerçek sayıları için
 $$ \alpha' = \alpha + \sum_{j=1}^b \varepsilon_j \beta_j $$ {#eq:tubn-rational-form}
 formu kapalıdır ve $\int_{c_i} \alpha' = \int_{c_i} \alpha + \varepsilon_i$'dir. Bir metrik seçin. $M$ kompakt olduğundan $|\alpha|$'nın pozitif bir minimumu vardır ve $|\beta_j|$'ler sınırlıdır. Böylece küçük $\varepsilon_j$ için $\alpha'$ formunun sıfırı yoktur. Rasyonel sayılar yoğundur, bu yüzden bütün $\int_{c_i} \alpha'$ sayıları rasyonel olacak şekilde küçük $\varepsilon_i$'ler seçebiliriz.
 

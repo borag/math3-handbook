@@ -1,7 +1,7 @@
 ---
 title: Bir grup üzerinde harmonik fonksiyonlar
 source: content/G17-geometric-group-theory/03-growth/05-grow-harmonic.md
-source_hash: "bce2bf12"
+source_hash: "4e8f9e1e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Bu sayı bütün $n$'ler için en az $\epsilon$ olsaydı $b(n) \geq (1 + \epsilo
 
 ## Varlık
 
-Madde 2'deki fonksiyonlar norma göre hemen hemen harmoniktir ama düzdürler. Eğimi küçük olmayan fonksiyonlara ihtiyacımız var. Dengeyi $\Delta$'nın karekökü kurar, çünkü $\|\sqrt\Delta f\|^2 = \langle f, \Delta f \rangle$ eğimlerin karelerinin toplamıdır.
+Madde 2'deki fonksiyonlar norma göre hemen hemen harmoniktir ama düzdürler. Eğimi küçük olmayan fonksiyonlara ihtiyacımız var. Dengeyi $\Delta$'nın karekökü kurar, çünkü $\|\sqrt\Delta f\|^2 = \langle f, \Delta f \rangle$ $\frac{1}{2|S|}$ çarpanı farkıyla eğimlerin karelerinin toplamıdır (@eq:grow-energy).
 
 ::: theorem thm:grow-harmonic-exists (Harmonik Lipschitz fonksiyonları vardır)
 $G$, büyümesi üstel altı olan sonsuz, sonlu üreteçli bir grup ve $S$ sonlu simetrik bir üreteç kümesi olsun. O zaman sabit olmayan bir harmonik Lipschitz fonksiyonu $F \colon G \to \mathbb{R}$ vardır.

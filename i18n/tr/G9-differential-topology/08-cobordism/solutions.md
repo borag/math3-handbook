@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/G9-differential-topology/08-cobordism/solutions.md
-source_hash: "b7aabd25"
+source_hash: "f5b25278"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ $W$ ancak ve ancak $\Sigma$ yönlendirilebilir ise yönlendirilebilirdir, yani y
 ::: solution exr:cobd-handlebody
 $D^3$'ün sınırı bir küredir. $1$ indeksli bir kulp, sınır yüzeyinden iki açık disk çıkarır ve yerine bir $D^1 \times S^1$ tüpü koyar. İki ayrık diski çıkarılmış bağlantılı bir yüzey bağlantılıdır, tüp de bağlantılıdır ve ona değer. Bu yüzden $\partial V_g$ bağlantılı kalır. $V_g$ yönlendirilebilirdir, bu yüzden sınırı da yönlendirilebilirdir. $\chi$ için @eq:hndl-euler-boundary eşitliğini kullanırız. Yuvar için $\chi = 1$'dir ve $1$ indeksli her kulp onu $-1$ kadar değiştirir. Bu yüzden $\chi(\partial V_g) = 2\chi(V_g) = 2(1 - g)$.
 
-$\Sigma$ bağlantılı, kapalı, yönlendirilmiş bir yüzey olsun. @thm:hndl-surfaces gereğince, difeomorfizma farkıyla, $2 - 2g$ Euler karakteristiğiyle belirlenir. Bu yüzden $\Sigma \cong \partial V_g$. Bu difeomorfizma yönlendirmeyi ters çeviriyorsa $-V_g$'yi kullanın. Birkaç bileşenli bir yüzey için ayrık birleşimi alın.
+$\Sigma$ bağlantılı, kapalı, yönlendirilmiş bir yüzey olsun. @thm:hndl-surfaces gereğince, difeomorfizma farkıyla, $2 - 2g$ Euler karakteristiğiyle belirlenir. Bu yüzden $\Sigma \cong \partial V_g$. Bu difeomorfizma yönlendirmeyi ters çeviriyorsa $-V_g$'yi kullanın. Aynısı birkaç bileşenli kapalı yönlendirilmiş bir yüzey için de geçerlidir: ayrık birleşimi alın.
 :::
 
 ::: solution exr:cobd-rp-odd

@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/G3-curves-and-surfaces/04-first-fundamental-form/solutions.md
-source_hash: "32cff5c3"
+source_hash: "a05efa63"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -130,9 +130,9 @@ $$ \frac{a^2 + b^2}{(c - d)^2} + \frac{c + d}{c - d} = \frac{a^2 + b^2 + c^2 - d
 | $200$ | $1.292 \cdot 10^{-4}$ | $1.292 \cdot 10^{-4}$ | $-6.460 \cdot 10^{-4}$ | $2.52 \cdot 10^{-9}$ |
 
 Ağ hataları, orta nokta hatalarının $-4.99$ ile $-5.00$ arasındaki katlarıdır. $\cos\varphi$ integrandı $\theta$'ya bağlı değildir ve $\varphi$ yönündeki orta nokta toplamı, $h = \pi/n$ ile $h/\sin(h/2) = 2 + h^2/12 + \dots$ olur. Bu yüzden orta nokta hatası $4\pi h^2/24 + \dots = \pi^3/(6n^2) + \dots$ olur.
+
 2. Birleşim, $1/n^2$ mertebesindeki terimleri yok eder. Hatası her ikiye katlamada on altıda birine iner, yani $1/n^4$ mertebesindedir.
 3. Simitte $R(A + R\cos v)$ integrandı $u$'ya bağlı değildir ve bir tam periyodun eşit aralıklı orta noktalarında $\cos v$ toplamı $0$ olur. Bu yüzden orta nokta toplamı integrale eşittir ve hatalar yalnızca farklardan ve yuvarlamadan gelir.
-
 :::
 
 ::: solution exr:ffm-lean

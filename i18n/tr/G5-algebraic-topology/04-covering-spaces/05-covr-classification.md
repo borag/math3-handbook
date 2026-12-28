@@ -1,7 +1,7 @@
 ---
 title: "Evrensel örtü ve sınıflandırma"
 source: content/G5-algebraic-topology/04-covering-spaces/05-covr-classification.md
-source_hash: "09e15417"
+source_hash: "bbf49923"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kısım, $\pi_1(X, x_0)$'ın her alt grubunun bir örtü uzayına ait olduğu
 
 ::: definition def:covr-slsc (Yarı yerel basit bağlantılı uzay)
 Her $x \in X$ noktasının, $U$ içinde $x$'teki her ilmek $X$'te sıfıra homotop olacak biçimde bir $U$ komşuluğu varsa, $X$ uzayına **yarı yerel basit bağlantılı** (semilocally simply connected) denir. Başka bir deyişle, içerme dönüşümünün indüklediği $\pi_1(U, x) \to \pi_1(X, x)$ dönüşümü aşikârdır.
+:::
+
+::: lean def:covr-slsc
 :::
 
 İlmeklerin $U$ içinde sıfıra homotop olması gerekmez. Basit bağlantılı bir uzay, bir manifold ve bir çizge yarı yerel basit bağlantılıdır.

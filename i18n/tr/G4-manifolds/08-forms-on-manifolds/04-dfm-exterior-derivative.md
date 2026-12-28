@@ -1,7 +1,7 @@
 ---
 title: Dış türev
 source: content/G4-manifolds/08-forms-on-manifolds/04-dfm-exterior-derivative.md
-source_hash: "bc9a61b7"
+source_hash: "030f9fd5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ $\mathbb{R}^3$ üzerinde bir $\mathbf{F} = (F_1, F_2, F_3)$ vektör alanı bir $
 $$ \omega_{\mathbf{F}} = F_1 \, dx + F_2 \, dy + F_3 \, dz , \qquad \Phi_{\mathbf{F}} = F_1 \, dy \wedge dz + F_2 \, dz \wedge dx + F_3 \, dx \wedge dy . $$
 $\mathrm{vol} = dx \wedge dy \wedge dz$ yazın. @eq:dfm-area-form-r3 içindeki $\Phi$ formu, konum alanının akı formudur.
 
-::: proposition prop:dfm-grad-curl-div (Gradyan, rotasyonel ve diverjans) {lean="none: this library has not stated it yet"}
+::: proposition prop:dfm-grad-curl-div (Gradyan, rotasyonel ve diverjans)
 $\mathbb{R}^3$ içindeki bir açık kümede bir $f$ fonksiyonu ve bir $\mathbf{F}$ vektör alanı için şunlar geçerlidir:
 $$ df = \omega_{\nabla f} , \qquad d\omega_{\mathbf{F}} = \Phi_{\operatorname{curl} \mathbf{F}} , \qquad d\Phi_{\mathbf{F}} = (\operatorname{div} \mathbf{F}) \, \mathrm{vol} . $$ {#eq:dfm-grad-curl-div}
 Dolayısıyla $d \circ d = 0$, $\operatorname{curl} \nabla f = 0$ ve $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$ olduğunu söyler.
@@ -90,6 +90,9 @@ Dolayısıyla $d \circ d = 0$, $\operatorname{curl} \nabla f = 0$ ve $\operatorn
 
 ::: proof
 Üç formül, @eq:dfm-d-coordinates formülünden gelen N2'nin @eq:df-grad-curl-div eşitlikleridir. Sonra @thm:dfm-dd-zero gereğince $\Phi_{\operatorname{curl} \nabla f} = d\omega_{\nabla f} = d(df) = 0$ ve $(\operatorname{div} \operatorname{curl} \mathbf{F}) \, \mathrm{vol} = d\Phi_{\operatorname{curl} \mathbf{F}} = d(d\omega_{\mathbf{F}}) = 0$ olur.
+:::
+
+::: lean prop:dfm-grad-curl-div
 :::
 
 @fig:dfm-table içindeki tablo bu önermedir. N2 aynı zinciri @fig:df-forms-table içinde çizmişti. Formlar her manifold üzerinde anlamlıdır, vektör alanları ise metriği ve yönlendirmesiyle $\mathbb{R}^3$'e ihtiyaç duyar.

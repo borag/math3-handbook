@@ -1,7 +1,7 @@
 ---
 title: "Diferansiyel"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/03-tspc-differential.md
-source_hash: "24fe9e87"
+source_hash: "3da4c263"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,11 +10,8 @@ reviewed_by: ""
 
 $\varphi : X \to Y$, $\varphi(p) = q$ olan, kuazi projektif varyetelerin bir morfizması olsun. $\varphi^* : \mathcal{O}_{Y,q} \to \mathcal{O}_{X,p}$ geri çekmesi $q$'da sıfır olan fonksiyonları $p$'de sıfır olan fonksiyonlara götürür. Demek ki $\mathfrak{m}_q$'yu $\mathfrak{m}_p$'nin içine ve $\mathfrak{m}_q^2$'yi $\mathfrak{m}_p^2$'nin içine götürür ve bir $\mathfrak{m}_q/\mathfrak{m}_q^2 \to \mathfrak{m}_p/\mathfrak{m}_p^2$ doğrusal dönüşümü verir.
 
-::: definition def:tspc-differential (Diferansiyel)
+::: definition def:tspc-differential (Diferansiyel) {lean="none: this library has only the matrix of partial derivatives as a linear map, not the map between the tangent spaces of the varieties"}
 Bir $\varphi : X \to Y$ **morfizmanın diferansiyeli** (differential of a morphism), $p$'de, $\varphi^*$'ın $\mathfrak{m}_{\varphi(p)}/\mathfrak{m}_{\varphi(p)}^2 \to \mathfrak{m}_p/\mathfrak{m}_p^2$ dönüşümünün duali olan $d_p\varphi : T_pX \to T_{\varphi(p)}Y$ doğrusal dönüşümüdür. Türetmeler için bu, $D \mapsto D \circ \varphi^*$'dır.
-:::
-
-::: lean def:tspc-differential
 :::
 
 Koordinatlarda bildik matrisi elde ederiz. $X \subseteq \mathbb{A}^m$ ve $Y \subseteq \mathbb{A}^n$ afin ve $\varphi_j$ polinomlarıyla $\varphi = (\varphi_1, \dots, \varphi_n)$ olsun. $D_v$ türetmesi, $y_j$ koordinatının $\varphi_j$ geri çekmesini $d_p\varphi_j(v)$'ye götürür. Demek ki şu geçerlidir:

@@ -1,7 +1,7 @@
 ---
 title: Cerrahi
 source: content/G9-differential-topology/08-cobordism/03-cobd-surgery.md
-source_hash: "81a7ac90"
+source_hash: "b1006d0e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ $m = 4$ için ilk durum, $S^1 \times w$ çemberiyle birlikte $M = S^1 \times S^3
 İspat $m \geq 4$ koşulunu iki yerde kullanır: çemberin koboyutu en az $3$ olmalıdır ve $S^{m-2}$ basit bağlantılı olmalıdır. $m = 3$ için yeni $D^2 \times S^1$ parçasının kendine ait bir temel grubu vardır ve bir cerrahi, götürdüğü kadarını getirebilir. Sonraki adım, küreler üzerinde cerrahilerle 2 boyuttaki homolojiyi yok etmek olurdu. $2q$ boyutunda böyle bir girişim orta boyutta bir engelle karşılaşır. $4k$-manifoldlar için bu engelin bir parçası Kısım 8.6'daki imzadır.
 
 ::: check chk:cobd-surgery
-1. Yönlendirilmiş bir yüzeyin aynı bileşenindeki iki nokta üzerinde $\lambda = 1$ olan bir cerrahi yönlendirilmiş değildir. Bu cerrahi $S^2$'den hangi yüzeyi yapar?
+1. Yönlendirilmiş bir yüzeyin aynı bileşenindeki iki nokta üzerinde $\lambda = 1$ olan bir cerrahinin yönlendirilmiş olmadığını varsayın. Bu cerrahi $S^2$'den hangi yüzeyi yapar?
 2. Hangi cerrahiler üç $S^2$ küresinden boş kümeye götürür? Kobordizm nasıl görünür?
 3. $S^1 \times S^3$'ten $S^4$'e götüren cerrahi için @eq:cobd-surgery-euler eşitliğini kontrol edin.
 :::

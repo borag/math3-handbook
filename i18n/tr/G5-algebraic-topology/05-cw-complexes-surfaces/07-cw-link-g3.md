@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: cins ve pürüzsüz yüzeyler"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/07-cw-link-g3.md
-source_hash: "a2d255c3"
+source_hash: "888d4d31"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,6 @@ G3, $\mathbf{N}$ Gauss dönüşümüyle yönlendirilmiş bir yüzey üzerinde ç
 
 G3 cinsi kulplarla tanımlar (@def:ggb-genus). $S$ yüzeyi, çıkarılmaları $2g$ delikli küreyi bırakan ayrık $g$ kulp içeriyorsa $S$'nin cinsi $g$'dir. @prop:ggb-genus-chi böyle bir $S$ için $\chi(S) = 2 - 2g$ olduğunu gösterir. Demek ki G3'ün cinsi, @sec:cw-classification kısmındaki $M_g$'nin $g$ cinsidir ve $\mathbb{R}^3$'te cinsi $g$ olan bir yüzey $M_g$'ye homeomorftur. G3 ayrıca, altı üçgenlik bir tüple, bir kulpun $\chi$'yi $2$ azalttığını sayar. Kelimelerle bu, @prop:cw-sum-words önermesidir: $c d c^{-1} d^{-1}$ bloğu iki harf ekler ve hiçbir köşe sınıfı eklemez, bu yüzden $\chi$, $2$ azalır.
 
-@thm:ggb-classification, bu cildin ispatladığından fazlasını söyler. Bir homeomorfizmadan güçlü olan bir difeomorfizma verir. @cor:cw-distinct-surfaces sonucundan, $\mathbb{R}^3$'te aynı cinsten iki yüzey homeomorftur. Homeomorfizmayı pürüzsüz yapmak, yüzeyler üzerindeki pürüzsüz yapılar teorisini gerektirir; iki cilt de bunu vermez. Öteki yönde, @thm:cw-classification bütün kapalı yüzeyleri, pürüzsüz olmayanları ve $\mathbb{R}^3$'te bulunmayanları da kapsar.
+@thm:ggb-classification, bu cildin ispatladığından fazlasını söyler. Bir homeomorfizmadan güçlü olan bir difeomorfizma verir. @cor:cw-distinct-surfaces sonucundan, $\mathbb{R}^3$'te aynı cinsten iki yüzey homeomorftur. G9, çokgenler yerine kulplar kullanarak bunların difeomorf olduğunu ispatlar (@thm:hndl-surfaces). Öteki yönde, @thm:cw-classification bütün kapalı yüzeyleri, pürüzsüz olmayanları ve $\mathbb{R}^3$'te bulunmayanları da kapsar.
 
 @fig:ggb-seven-vertex içindeki yedi köşeli simit, @fig:cw-triangulation içindeki üçgenlemedir. İkisi de $7$ modülünde $\{ i, i + 1, i + 3 \}$ ve $\{ i, i + 2, i + 3 \}$ üçgenlerini kullanır. G3 bunları üçgen kafesin bir şeridi üzerinde çizer, @fig:cw-triangulation ise $a b a^{-1} b^{-1}$ karesi üzerinde çizer. $7$ olan köşe sayısı, @exr:ggb-rado1925 gereğince, simidin sıkı bir üçgenlemesi için en küçük sayıdır.

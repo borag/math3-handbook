@@ -1,7 +1,7 @@
 ---
 title: Kareler ve değişmeli harfler
 source: content/G17-geometric-group-theory/11-cube-complexes/01-spcc-opening.md
-source_hash: "a7284060"
+source_hash: "bdb3ca45"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,5 +29,5 @@ Cevaplar Kısım 11.4, 11.5 ve 11.6'dadır. Ondan önce her boyuttan küplere ih
 
 ::: check chk:spcc-opening
 1. $b\,d\,b^{-1}d^{-1}$, $A$ içinde $1$'e eşit midir?
-2. Bir $\mathbb{Z}^2$ alt grubu üreten iki harf ve rankı $2$ olan bir serbest grup üreten iki harf bulun. Birinci ikili için hiçbir bağıntının kaybolmadığını gösterin: bir $A \to \mathbb{Z}^2$ homomorfizması bulun.
+2. Bir $\mathbb{Z}^2$ alt grubu üreten iki harf ve rankı $2$ olan bir serbest grup üreten iki harf bulun. Birinci ikili için başka bir bağıntı olmadığını gösterin: bir $A \to \mathbb{Z}^2$ homomorfizması bulun.
 :::

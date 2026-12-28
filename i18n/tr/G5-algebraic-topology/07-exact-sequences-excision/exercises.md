@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/exercises.md
-source_hash: "3f7916e3"
+source_hash: "fb504e1a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ example : Function.Exact (fun n : ℤ => 2 * n) (fun n : ℤ => (n : ZMod 2)) :=
 ```
 
 `ZMod.intCast_zmod_eq_zero_iff_dvd` lemması $2$ modülünde indirgemeyi bölünebilirliğe çevirir.
+:::
+
+::: lean exr:exc-lean-exact
 :::
 
 ::: exercise exr:exc-punctured-space {level=2}

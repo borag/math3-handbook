@@ -1,7 +1,7 @@
 ---
 title: Gradyan ve müzikal izomorfizmalar
 source: content/G4-manifolds/07-tensors-lie-derivative/04-tlie-gradient.md
-source_hash: "8ab36cab"
+source_hash: "5dd8ee91"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ N2'deki gradyan özellikleri @eq:tlie-gradient eşitliğinden gelir ve her Riema
 
 Gradyan metriğe bağlıdır, diferansiyel ise bağlı değildir. İndüklenmiş metrikle $\mathbb{R}^N$'nin bir altmanifoldunda gradyan bir izdüşümdür.
 
-::: proposition prop:tlie-gradient-height (Küre üzerinde yüksekliğin gradyanı) {lean="none: this library has not stated it yet"}
+::: proposition prop:tlie-gradient-height (Küre üzerinde yüksekliğin gradyanı)
 $M \subseteq \mathbb{R}^N$ indüklenmiş metrikli gömülü bir altmanifold olsun ve $f = F|_M$ olsun; burada $F$, $\mathbb{R}^N$'nin $M$'yi içeren bir açık kümesi üzerinde pürüzsüz bir fonksiyondur. O zaman $\operatorname{grad} f(p)$, $\nabla F(p)$'nin $T_pM$ üzerine ortogonal izdüşümüdür. Yuvarlak $S^2$ üzerinde $h(x, y, z) = z$ yüksekliği için şu eşitlik geçerlidir:
 $$ \operatorname{grad} h(p) = \mathbf{e}_3 - z \, p , \qquad p = (x, y, z) . $$ {#eq:tlie-gradient-height}
 Bu alan yalnızca kutuplarda $0$'dır. Diğer her noktada $p$'den geçen meridyene teğettir, kuzey kutbuna doğru yönelir ve uzunluğu $\sqrt{1 - z^2}$'dir.
@@ -49,6 +49,9 @@ Bu alan yalnızca kutuplarda $0$'dır. Diğer her noktada $p$'den geçen meridye
 
 ::: proof
 $P \nabla F(p)$ izdüşüm olsun. $v \in T_pM$ için $\langle P\nabla F(p), v \rangle = \nabla F(p) \cdot v = dF_p(v) = df_p(v)$ olur, çünkü $\nabla F(p) - P\nabla F(p)$, $T_pM$'ye ortogonaldır. @eq:tlie-gradient gereğince $P\nabla F(p) = \operatorname{grad} f(p)$'dir. $S^2$ üzerinde $T_pS^2 = p^\perp$'dir ve $\nabla h = \mathbf{e}_3$'ün izdüşümü $\mathbf{e}_3 - (\mathbf{e}_3 \cdot p) \, p = \mathbf{e}_3 - zp$'dir. Bunun uzunluğunun karesi $1 - 2z^2 + z^2 = 1 - z^2$'dir ve bu yalnızca $z = \pm 1$ için $0$'dır. Diğer noktalarda vektör, $0$, $p$ ve $\mathbf{e}_3$'ten geçen düzlemdedir ve bu düzlem $S^2$'yi $p$'den geçen meridyende keser. Vektör $S^2$'ye teğettir, bu yüzden bu büyük çembere teğettir. $\mathbf{e}_3$ ile çarpımı $1 - z^2 > 0$'dır, bu yüzden kuzeye doğru yönelir.
+:::
+
+::: lean prop:tlie-gradient-height
 :::
 
 Yani $\operatorname{grad} h$'nin integral eğrileri, güney kutbundan kuzey kutbuna giden meridyenlerdir. Her eğri, $t \to -\infty$ iken $h$'nin minimumuna, $t \to +\infty$ iken maksimumuna yakınsar. Alan kutuplarda $0$ olduğu için eğri hiçbir kutba ulaşmaz. Kuzey kutbundan alınan $\varphi_N$ stereografik haritasında gradyan, $u \, \partial_u + v \, \partial_v$ radyal alanıdır (@exr:tlie-sphere-gradient). İntegral eğrileri, orijinden çıkıp sonsuza giden $t \mapsto e^t (u_0, v_0)$ ışınlarıdır.

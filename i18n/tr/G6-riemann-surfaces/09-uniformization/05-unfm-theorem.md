@@ -1,7 +1,7 @@
 ---
 title: "Teorem"
 source: content/G6-riemann-surfaces/09-uniformization/05-unfm-theorem.md
-source_hash: "fb66fedc"
+source_hash: "d8f6f75b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,7 @@ Yani $f_p(x) = f_p(q)$ yalnızca $x = q$ için sağlanır. Bu, her $q \neq p$ i�
 
 ::: proposition prop:unfm-dipole (Dipol fonksiyonu) {lean="none: the proof uses the method of Perron and differentials with given singularities, which Mathlib does not have"}
 $X$ basit bağlantılı bir Riemann yüzeyi, $p \in X$ ve $z$, $z(p) = 0$ olan bir harita olsun.
+
 1. $X$ üzerinde, biricik kutbu $p$ olan öyle bir $f_p$ meromorf fonksiyonu vardır ki $f_p - \frac{1}{z}$, $p$ yakınında holomorftur ve $df_p$'nin normu $p$'nin her komşuluğunun dışında sonludur.
 2. $X$'in küçük kesme fonksiyonları varsa $f_p$, $p$'nin her komşuluğunun dışında sınırlıdır.
 :::

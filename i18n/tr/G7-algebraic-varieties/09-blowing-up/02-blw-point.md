@@ -1,7 +1,7 @@
 ---
 title: "Düzlemin bir noktasının patlatılması"
 source: content/G7-algebraic-varieties/09-blowing-up/02-blw-point.md
-source_hash: "ac3c1908"
+source_hash: "b71228e9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $E$ eğrisi birinci haritada $x = 0$ doğrusu, ikincide $y = 0$ doğrusudur. Ort
 Düzlem ve patlatmasının iki haritası. $E$ eğrisi birinci haritadaki düşey, ikincideki yatay kalın doğrudur. Öteki kalın doğru her resimde $y = 2x$'tir. Düzlemin orijininden geçen doğrular, $E$'yi farklı noktalarda kesen paralel doğrular olur. Birinci haritada $x = 0$ doğrusu, ikincide $y = 0$ doğrusu eksiktir.
 :::
 
-::: proposition prop:blw-plane (Düzlemin patlatması)
+::: proposition prop:blw-plane (Düzlemin patlatması) {lean="none: this library has only the bijection of points outside the origin, not the isomorphism, the smoothness and the closure"}
 1. $B$ pürüzsüz ve indirgenemez bir yüzeydir.
 2. $\sigma$ örtendir ve kısıtlaması bir $B \setminus E \to \mathbb{A}^2 \setminus \{ 0 \}$ izomorfizmasıdır.
 3. $E$, $\mathbb{P}^1$'e izomorftur ve $B$, $B \setminus E$'nin $\mathbb{A}^2 \times \mathbb{P}^1$ içindeki kapanışıdır.
@@ -35,9 +35,6 @@ Düzlem ve patlatmasının iki haritası. $E$ eğrisi birinci haritadaki düşey
 
 ::: proof
 İki harita $\mathbb{A}^2$'ye izomorftur, dolayısıyla $B$ pürüzsüzdür ve boyutu $2$'dir. Bunlar ortak noktaları olan indirgenemez açık kümelerdir, dolayısıyla birleşimleri $B$ indirgenemezdir. $(x, y) \ne 0$ ise $xv = yu$ olan biricik $[u : v]$, $[x : y]$'dir. $\sigma$'nın $\mathbb{A}^2 \setminus \{ 0 \}$ üzerindeki tersi $q \mapsto (q, [x(q) : y(q)])$ morfizmasıdır. $\sigma(E) = \{ 0 \}$ olduğundan bu, 2. maddeyi verir. İndirgenemez $B$ uzayının boş olmayan açık bir alt kümesi onun içinde yoğundur ve $B$ kapalıdır.
-:::
-
-::: lean prop:blw-plane
 :::
 
 $\mathbb{R}$ üzerinde $B$'yi çizebiliriz. Bir doğruyu yatay bir düzlemin orijini etrafında döndürün ve aynı zamanda yükseltin. Doğrular burulmuş bir yüzeyi tarar (@fig:blw-surface). Yarım dönüşten sonra doğru yine aynıdır, dolayısıyla resmin üst kenarı ile alt kenarı yapıştırılmalıdır. $E$ yakınında bir Möbius şeridi elde ederiz.

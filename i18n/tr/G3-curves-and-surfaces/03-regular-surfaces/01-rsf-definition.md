@@ -1,7 +1,7 @@
 ---
 title: Regüler yüzeyler
 source: content/G3-curves-and-surfaces/03-regular-surfaces/01-rsf-definition.md
-source_hash: "eafa8aef"
+source_hash: "0aefafa6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ $-(x, y)$ noktasının açısı $\theta - \pi \in (-\pi, \pi)$'dir ve bu formül
 $\mathbf{n} = (0, 0, 1)$ kuzey kutbundan yapılan stereografik izdüşüm, $S^2$'nin $\mathbf{p} = (x, y, z) \ne \mathbf{n}$ noktasını, $\mathbf{n}$ ve $\mathbf{p}$ üzerinden geçen doğrunun $z = 0$ düzlemiyle kesiştiği noktaya gönderir (@fig:rsf-stereographic). Doğru $\mathbf{n} + t(\mathbf{p} - \mathbf{n})$'dir ve üçüncü koordinatı $t = 1/(1 - z)$ için $0$ olur. Böylece
 $$ \pi_{\mathbf{n}}(x, y, z) = \Big( \frac{x}{1 - z}, \ \frac{y}{1 - z} \Big) . $$ {#eq:rsf-stereo}
 
-::: proposition prop:rsf-stereographic (Stereografik haritalar)
+::: proposition prop:rsf-stereographic (Stereografik haritalar) {lean="none: Lean shows only that the map is a bijection from the plane onto the sphere without the north pole, with the projection as its inverse, not that it is a parametrization, nor the formulas for x_u and x_v, nor the second chart and the cover"}
 $$ \mathbf{x}(u, v) = \frac{1}{u^2 + v^2 + 1} \big( 2u, \ 2v, \ u^2 + v^2 - 1 \big) , \qquad (u, v) \in \mathbb{R}^2 , $$ {#eq:rsf-stereo-inverse}
 dönüşümü, görüntüsü $S^2 \setminus \{ \mathbf{n} \}$ olan bir $S^2$ parametrizasyonudur ve tersi $\pi_{\mathbf{n}}$'dir. $r^2 = u^2 + v^2$ ile şu eşitlikler sağlanır:
 $$ \mathbf{x}_u \cdot \mathbf{x}_v = 0 , \qquad \lVert \mathbf{x}_u \rVert = \lVert \mathbf{x}_v \rVert = \frac{2}{1 + r^2} . $$ {#eq:rsf-stereo-metric}
@@ -91,9 +91,6 @@ $$ \mathbf{x}_u \cdot \mathbf{x}_v = 0 , \qquad \lVert \mathbf{x}_u \rVert = \lV
 Türevler şunlardır:
 $$ \mathbf{x}_u = \frac{2}{(1 + r^2)^2} \big( 1 - u^2 + v^2, \ -2uv, \ 2u \big) , \qquad \mathbf{x}_v = \frac{2}{(1 + r^2)^2} \big( -2uv, \ 1 + u^2 - v^2, \ 2v \big) . $$
 Parantez içindeki iki vektörün iç çarpımı $-2uv(1 - u^2 + v^2) - 2uv(1 + u^2 - v^2) + 4uv = 0$'dır. Birincisinin uzunluğunun karesi $(1 - u^2 + v^2)^2 + 4u^2v^2 + 4u^2 = (1 + u^2 + v^2)^2$'dir; ikincisininki de $u$ ile $v$ yer değiştirilince aynıdır. Bu, @eq:rsf-stereo-metric eşitliklerini verir. İki türev ortogonaldir ve $\mathbf{0}$ değildir, bu yüzden doğrusal bağımsızdır. İkinci harita, birincinin $z = 0$ düzlemine göre ayna görüntüsüdür.
-:::
-
-::: lean prop:rsf-stereographic
 :::
 
 ::: figure fig:rsf-stereographic {fig=g3-rsf-stereographic width=0.7}

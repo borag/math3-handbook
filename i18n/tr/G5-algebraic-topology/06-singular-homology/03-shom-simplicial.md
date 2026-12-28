@@ -1,7 +1,7 @@
 ---
 title: "Simpleksel kompleksler ve Delta kompleksleri"
 source: content/G5-algebraic-topology/06-singular-homology/03-shom-simplicial.md
-source_hash: "27c51e20"
+source_hash: "c914e09f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $n$ boyutlu **standart simpleks** (standard simplex) şu kümedir:
 $$ \Delta^n = \{ (t_0, \ldots, t_n) \in \mathbb{R}^{n+1} : t_i \ge 0 \text{ şu indislerin her biri için: } i, \ t_0 + \cdots + t_n = 1 \} . $$
 Köşeleri $e_0, \ldots, e_n$ birim vektörleridir. $0 \le i \le n$ için $\delta_i \colon \Delta^{n-1} \to \Delta^n$ yüz dönüşümü $i$ yerine bir $0$ koyar:
 $$ \delta_i (t_0, \ldots, t_{n-1}) = (t_0, \ldots, t_{i-1}, 0, t_i, \ldots, t_{n-1}) . $$
+:::
+
+::: lean def:shom-standard-simplex
 :::
 
 Demek ki $\Delta^0$ bir nokta, $\Delta^1$ bir doğru parçası, $\Delta^2$ bir üçgen ve $\Delta^3$ bir dörtyüzlüdür (@fig:shom-simplices). $\Delta^n$ simpleksi dışbükey ve kompakttır. $\delta_i$ yüz dönüşümü, $\Delta^{n-1}$'in $e_0, \ldots, e_{n-1}$ köşelerini, sıralarını koruyarak, $\Delta^n$'nin $e_i$ dışındaki köşelerine gönderen afin dönüşümdür. Görüntüsü, $e_i$'nin karşısındaki yüzdür.
@@ -34,6 +37,9 @@ Daha genel olarak $v_0, \ldots, v_n$, $\mathbb{R}^m$'nin noktaları olsun. $(t_0
 Bir $V$ kümesi üzerinde bir $\mathcal{K}$ **simpleksel kompleks**i (simplicial complex), $V$'nin sonlu ve boş olmayan alt kümelerinden, yani simplekslerden oluşan bir kümedir. Her tek noktalı $\{ v \}$ kümesi bir simpleks olmalıdır ve bir simpleksin boş olmayan her alt kümesi bir simpleks olmalıdır. $n + 1$ elemanlı bir simpleksin boyutu $n$'dir. $V$ üzerinde bir tam sıralama varsa kompleks sıralıdır.
 :::
 
+::: lean def:shom-simplicial-complex
+:::
+
 Sonlu bir $V = \{ 0, 1, \ldots, m \}$ kümesi için $\mathcal{K}$'nin uzayı, $s \in \mathcal{K}$ için $\{ e_v : v \in s \}$ kümelerinin dışbükey örtülerinin $|\mathcal{K}| \subseteq \mathbb{R}^{m+1}$ birleşimidir. Örneğin $\{ 0, 1, 2, 3 \}$'ün en çok üç elemanlı, boş olmayan alt kümeleri bir simpleksel kompleks oluşturur ve uzayı, $\Delta^3$ dörtyüzlüsünün sınırıdır; bu bir küredir. @fig:cw-triangulation içindeki, $7$ modülünde $\{ i, i+1, i+3 \}$ ve $\{ i, i+2, i+3 \}$ olan $14$ üçgen, boş olmayan bütün alt kümeleriyle birlikte, uzayı simit olan bir simpleksel kompleks oluşturur. Uzayı $X$'e homeomorf olan bir simpleksel kompleks, $X$'in bir üçgenlemesidir.
 
 Bir simpleksel kompleks katıdır. Farklı iki ayrıtın uç çiftleri farklıdır, dolayısıyla $V$ köşeli bir kompleksin en çok $V(V-1)/2$ ayrıtı vardır. Simidin bir üçgenlemesinde her ayrıt iki üçgendedir, dolayısıyla $2E = 3F$'dir. $V - E + F = 0$ ile (@prop:shom-euler) bu, $E = 3V$ verir ve o zaman $3V \le V(V-1)/2$ eşitsizliği $V \ge 7$ verir. Sıradaki kavram bir simpleksin kendisine yapıştırılmasına izin verir ve simidi tek köşeyle verir.
@@ -44,6 +50,9 @@ Bir simpleksel kompleks katıdır. Farklı iki ayrıtın uç çiftleri farklıd�
 Bir $X$ **Delta kompleksi** (Delta complex), $X_0, X_1, X_2, \ldots$ kümelerinden oluşan bir aile ile $n \ge 1$ ve $0 \le i \le n$ için $d_i \colon X_n \to X_{n-1}$ dönüşümlerinden, yani yüz dönüşümlerinden oluşur, öyle ki
 $$ d_i \circ d_j = d_{j-1} \circ d_i \qquad \text{şu değerler için: } i < j . $$ {#eq:shom-delta-identity}
 $X_n$'nin elemanları $n$-simplekslerdir. $X$'in $|X|$ uzayı, $X_n$ ayrık topolojili olmak üzere $X_n \times \Delta^n$ uzaylarının ayrık birleşiminin, bütün $x \in X_n$ ve $t \in \Delta^{n-1}$ için $(d_i x, t) \sim (x, \delta_i t)$ bağıntısına göre bölüm uzayıdır. $\sigma_x \colon \Delta^n \to |X|$, $t \mapsto [x, t]$ dönüşümü $x$'in karakteristik dönüşümüdür.
+:::
+
+::: lean def:shom-delta-complex
 :::
 
 Bir $Y$ uzayı üzerinde bir Delta kompleksi yapısı, bir $|X| \cong Y$ homeomorfizmasıyla birlikte bir $X$ Delta kompleksidir. Bütün $X_n$'ler sonlu ise ve büyük $n$ için $X_n$ boş ise kompleks sonludur. Bağıntı, her $x$ $n$-simpleksinin $i$-inci yüzünü $d_i x$ simpleksine yapıştırır. @eq:shom-delta-identity özdeşliği @eq:shom-face-identity özdeşliğine karşılık gelir, dolayısıyla yapıştırmalar yüzlerin yüzleri üzerinde uyuşur: $\sigma_x \circ \delta_j \circ \delta_i = \sigma_x \circ \delta_i \circ \delta_{j-1}$, $d_i d_j x = d_{j-1} d_i x$'in karakteristik dönüşümüdür.
@@ -74,10 +83,16 @@ $$ \partial \partial x = \sum_{j=0}^{n} \sum_{i=0}^{n-1} (-1)^{i+j} \, d_i d_j x
 Toplamı, $i < j$ olan terimlere ve $i \ge j$ olan terimlere ayırın. $i < j$ için @eq:shom-delta-identity özdeşliği $d_i d_j x = d_{j-1} d_i x$ verir; bu, indis çifti $(i', j') = (j - 1, i)$ olan terimdir. Bu çift için $i' \ge j'$'dür ve $(-1)^{i + j - 1}$ işareti $(-1)^{i+j}$ işaretinin tersidir. $(i, j) \mapsto (j - 1, i)$ dönüşümü, $i < j$ olan çiftlerden $i' \ge j'$ olan çiftler üzerine birebir örten bir dönüşümdür ve tersi $(i', j') \mapsto (j', i' + 1)$'dir. Demek ki terimler ikişer ikişer birbirini götürür ve $\partial \partial x = 0$ olur.
 :::
 
+::: lean prop:shom-dd
+:::
+
 Demek ki $C^\Delta_n(X)$ grupları @eq:shom-boundary sınırıyla, @def:shom-chain-complex anlamında bir zincir kompleksi oluşturur.
 
 ::: definition def:shom-simplicial-homology (Simpleksel homoloji)
 Bir $X$ Delta kompleksinin **simpleksel homoloji**si (simplicial homology), zincir kompleksinin homolojisidir: $H^\Delta_n(X) = H_n(C^\Delta(X))$.
+:::
+
+::: lean def:shom-simplicial-homology
 :::
 
 $X$ sonlu ise $c_n$, $n$-simplekslerin sayısı olmak üzere $C^\Delta_n(X) \cong \mathbb{Z}^{c_n}$'dir ve @thm:shom-snf-homology $H^\Delta_n(X)$'i hesaplar. İlk bakışta gruplar yalnızca uzaya değil, Delta kompleksine de bağlıdır. Kısım 6.7 bunların yalnızca uzaya bağlı olduğunu ifade eder.

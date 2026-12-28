@@ -1,7 +1,7 @@
 ---
 title: Her manifold bir Öklid uzayında kapalı bir kümedir
 source: content/G9-differential-topology/01-sard-theorem/07-msrd-whitney.md
-source_hash: "85e15b11"
+source_hash: "08307511"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ içindeki toplamların her noktada $0$ olmayan en çok bir terimi vardır. Her n
 *$2n + 1$'e iniş.* $F$'nin ilk iki kısmının normu en çok $1$'dir. Bu yüzden $F(M)$, son koordinat ekseninden en çok $2$ uzaklıkta kalır. Hedefin boyutu $N \geq 2n + 2$ olduğu sürece hemen her $a$ yönü @lem:msrd-projection içindeki üç maddenin hepsini sağlar, çünkü iki $\pm e$ noktası $S^{N-1}$ içinde sıfır ölçülüdür. Yeni dönüşüm yine has ve birebir bir daldırmadır ve görüntüsü bir doğrunun yakınında kalır. $\mathbb{R}^{2n+1}$ içinde dururuz. @thm:sie-proper-embedding gereğince son dönüşüm, görüntüsü kapalı olan bir gömmedir. Madde 1 gereğince bir izdüşüm daha, $\mathbb{R}^{2n}$ içine bir daldırma verir.
 :::
 
-İspat, $n = 0$ durumunu ve sonsuz sayıda bileşeni olan manifoldları da kapsar. $a \neq \pm e$ koşulu olmadan üçüncü özellik kaybolur: @ex:msrd-closed-curves içindeki üçüncü eğrinin son eksen boyunca izdüşümü spiraldir.
+İspat, $n = 0$ durumunu ve sonsuz sayıda bileşeni olan manifoldları da kapsar. $a \neq \pm e$ koşulu olmadan üçüncü özellik kaybolabilir: $\mathbb{R}^3$ içindeki son eksen, $t \mapsto (0, 0, t)$ has dönüşümünün görüntüsüdür ve kendisi boyunca izdüşümü tek bir noktadır. @ex:msrd-closed-curves içindeki üçüncü eğri bu eksenin yakınında kalmaz ama aynı özelliği kaybeder: son eksen boyunca izdüşümü, has olmayan spiraldir.
 
 Bölüm 2, sürekli dönüşümlerin yerine pürüzsüz dönüşümler koymak için bu teoremi kullanır. $2n + 1$ sayısı olabilecek en iyi sayı değildir. Whitney, $n \geq 1$ olan her pürüzsüz $n$-manifoldun $\mathbb{R}^{2n}$ içine gömüldüğünü ispatladı [@whitney1944]. Bunun için bir daldırmanın çift noktalarını yok eder ve Kısım 9.4 bu adımın arkasındaki hileyi ispatlar.
 

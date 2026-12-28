@@ -1,7 +1,7 @@
 ---
 title: Silindirler, koniler ve süspansiyonlar
 source: content/G5-algebraic-topology/01-homotopy/05-htpy-cylinder.md
-source_hash: "b9283cb1"
+source_hash: "2776b223"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ $A$ ve $B$ ikisi de bir $Z$ uzayının deformasyon retraktı ise $A$ ve $B$ ayn�
 
 ::: proof
 @lem:htpy-deformation-equivalence gereğince $A$'nın ve $B$'nin $Z$ içindeki içermeleri homotopi denklikleridir. Yani $A \simeq Z$ ve $Z \simeq B$ olur. $\simeq$ uzaylar üzerinde bir denklik bağıntısı olduğundan $A \simeq B$ elde edilir (@sec:htpy-equivalence).
+:::
+
+::: lean prop:htpy-common-retract
 :::
 
 Örneğin $1 \le |x| \le 2$ kapalı dairesel halkasının, @prop:htpy-punctured-space içindeki radyal hareketle hem iç çemberi hem dış çemberi üzerine deformasyon retraksiyonu vardır. Daha az belirgin bir örnek, @prop:htpy-theta içindeki $\varphi \colon \Theta \to S^1 \vee S^1$ çökertmesinin $M_\varphi$ dönüşüm silindiridir. Bu silindirin @thm:htpy-mapping-cylinder gereğince $S^1 \vee S^1$ üzerine, aşağıdaki @prop:htpy-hep-retract gereğince de teta çizgesi üzerine bir deformasyon retraksiyonu vardır. @prop:htpy-common-retract önermesinin karşıtı da doğrudur ve @sec:htpy-extension kısmında ifade edilir: aynı homotopi tipindeki iki uzay, bir uzayın deformasyon retraktlarıdır.

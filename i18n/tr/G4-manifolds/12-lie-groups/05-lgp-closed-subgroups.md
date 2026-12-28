@@ -1,7 +1,7 @@
 ---
 title: Homomorfizmalar ve kapalı alt gruplar
 source: content/G4-manifolds/12-lie-groups/05-lgp-closed-subgroups.md
-source_hash: "4072ef4b"
+source_hash: "59954589"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,13 +37,16 @@ Demek ki $v^L$ alanı $\varphi(v)^L$ ile, $w^L$ alanı da $\varphi(w)^L$ ile $F$
 
 İlk sonuç, homomorfizma teoreminin hemen verdiği bir formüldür.
 
-::: proposition prop:lgp-det-exp (Determinant ve iz) {lean="none: Mathlib has the matrix exponential, but not this formula"}
+::: proposition prop:lgp-det-exp (Determinant ve iz)
 Her $A \in M(n, \mathbb{R})$ için
 $$ \det e^A = e^{\operatorname{tr} A} . $$ {#eq:lgp-det-exp}
 :::
 
 ::: proof
 $\det \colon \mathrm{GL}_n(\mathbb{R}) \to \mathrm{GL}_1(\mathbb{R}) = \mathbb{R}^{\times}$ dönüşümü, $d\det_I = \operatorname{tr}$ olan bir Lie grubu homomorfizmasıdır (@sec:sie-level-sets). @prop:lgp-exp-local önermesi $1 \times 1$ matrislere uygulanırsa $\mathbb{R}^{\times}$'nin üstel dönüşümünün olağan $e^x$ olduğu görülür. @thm:lgp-homomorphism teoreminin 1. maddesi $\det e^A = e^{\operatorname{tr} A}$ verir.
+:::
+
+::: lean prop:lgp-det-exp
 :::
 
 Köşegen bir $A$ için formül $\prod e^{a_{ii}} = e^{\sum a_{ii}}$ olur. Üçgensel bir $A$ için $e^A$'nın köşegeni $e^{a_{ii}}$'dir. Yukarıdaki ispat bunların hiçbirine ihtiyaç duymaz. Ayrıca $\exp$ dönüşümünün izi $0$ olan matrisleri $SL(n, \mathbb{R})$ içine gönderdiğini ve $\det e^A > 0$ olduğunu, yani $e^A$'nın her zaman $\mathrm{GL}_n(\mathbb{R})$'nin birim bileşeninde yer aldığını yeniden gösterir.

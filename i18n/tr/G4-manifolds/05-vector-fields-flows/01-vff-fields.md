@@ -1,7 +1,7 @@
 ---
 title: Manifoldlar üzerinde vektör alanları
 source: content/G4-manifolds/05-vector-fields-flows/01-vff-fields.md
-source_hash: "e323de33"
+source_hash: "d5ff08fa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ $T^2$, @ex:smf-torus içindeki açı haritalarıyla birlikte @eq:smf-torus döne
 
 Çemberde ve simitte sıfırı olmayan alanlar vardır. Boyutu tek sayı olan her küre de böyledir.
 
-::: proposition prop:vff-odd-spheres (Boyutu tek sayı olan küreler) {lean="none: this library has not stated it yet"}
+::: proposition prop:vff-odd-spheres (Boyutu tek sayı olan küreler)
 $S^{2n - 1} \subseteq \mathbb{R}^{2n}$ üzerinde
 $$ X(x_1, x_2, \dots, x_{2n - 1}, x_{2n}) = (-x_2, x_1, \dots, -x_{2n}, x_{2n - 1}) $$ {#eq:vff-odd-field}
 alanı pürüzsüz bir vektör alanıdır ve her noktada $\lVert X(p) \rVert = 1$ olur. Özellikle sıfırı yoktur.
@@ -63,6 +63,9 @@ alanı pürüzsüz bir vektör alanıdır ve her noktada $\lVert X(p) \rVert = 1
 
 ::: proof
 $X$ dönüşümü $\mathbb{R}^{2n}$ üzerinde doğrusaldır, bu yüzden pürüzsüzdür. $p \in S^{2n - 1}$ noktasında $p \cdot X(p)$ içindeki terimler ikişer ikişer birbirini götürür: $-x_1 x_2 + x_2 x_1 = 0$ ve böyle devam eder. Böylece $X(p) \in p^\perp = T_pS^{2n - 1}$ olur ve @prop:vff-restriction uygulanır. $X(p)$'nin uzunluğu $p$'nin uzunluğudur, yani $1$'dir.
+:::
+
+::: lean prop:vff-odd-spheres
 :::
 
 $z_k = x_{2k - 1} + i x_{2k}$ ile @eq:vff-odd-field alanı, $\mathbb{C}^n$ üzerinde $i$ ile çarpmadır. $n = 1$ için bu, çemberin dönme alanıdır. $n = 2$ için bu, $S^3$ üzerindeki $(-x_2, x_1, -x_4, x_3)$ alanıdır ve ona Hopf alanı diyoruz. Eğrileri, @prop:sie-hopf-map içindeki Hopf dönüşümünün lifleri olan $t \mapsto e^{it} z$ çemberleridir. @fig:vff-odd-sphere bunları $S^3$'ün stereografik görünümünde çizer. Orada bu çemberler birbirine geçmiş çemberler olur.
@@ -79,7 +82,7 @@ Bir teğet vektör, fonksiyonların türevini tek bir noktada alır. Bir alan is
 $$ (Xf)(p) = X_p f . $$ {#eq:vff-xf}
 Bir haritada @eq:vff-components ve $\partial/\partial x^i$'nin tanımı $Xf = \sum_i X^i \, \partial \hat{f}/\partial x^i$ verir. Burada $\hat{f} = f \circ \varphi^{-1}$ ve kısmi türevler $\varphi(p)$ noktasında hesaplanır. $S^2$ üzerinde, @ex:vff-sphere-rotation içindeki dönme alanını $f(x, y, z) = x$ fonksiyonuna uygularsak $Zf = -y$ buluruz. Ekvatorun $(\cos\theta, \sin\theta)$ noktası $(\cos(\theta + t), \sin(\theta + t))$ noktasına döndükçe, birinci koordinatının $t = 0$ anındaki türevi $-\sin\theta = -y$ olur.
 
-::: proposition prop:vff-derivation (Alanlar türetmedir) {lean="none: this library has not stated it yet"}
+::: proposition prop:vff-derivation (Alanlar türetmedir)
 $X$, $M$ üzerinde pürüzsüz bir vektör alanı olsun.
 
 1. $f \in C^\infty(M)$ için $Xf$ fonksiyonu pürüzsüzdür. $f \mapsto Xf$ dönüşümü $C^\infty(M)$ üzerinde doğrusaldır ve $X(fg) = f \, Xg + g \, Xf$ kuralına uyar.
@@ -89,6 +92,9 @@ $X$, $M$ üzerinde pürüzsüz bir vektör alanı olsun.
 ::: proof
 1. Bir haritada $Xf = \sum_i X^i \, \partial \hat{f}/\partial x^i$, pürüzsüz fonksiyonların çarpımlarının toplamıdır. $fg$ için kural, her noktada uygulanan @eq:tgt-leibniz kuralıdır.
 2. $p \in M$ için $X_p f = (Df)(p)$ dönüşümü doğrusaldır ve $X_p(fg) = f(p) X_p g + g(p) X_p f$ koşulunu sağlar. Yani $X_p$, $p$ noktasında bir türetmedir ve $T_pM$ içinde bir vektördür. Bu $X$'i tanımlar ve her $f$ için $X_p f$ verildiğinden $X$ tektir. $X$'in pürüzsüz olduğunu görmek için bir $(U, (x^i))$ haritası ve bir $q \in U$ noktası alın. @lem:tgt-bump gereğince, desteği $U$ içinde olan ve $q$'nün bir $U_0$ komşuluğunda $1$ olan bir $\beta \in C^\infty(M)$ vardır. $\beta x^i$ fonksiyonları $0$ ile genişletilince $M$ üzerinde pürüzsüz fonksiyonlar olur. $p \in U_0$ için $\beta x^i$ fonksiyonu $p$ yakınında $x^i$ ile aynıdır, bu yüzden @prop:tgt-local gereğince $X^i(p) = X_p(x^i)$ bileşeni $X_p(\beta x^i) = D(\beta x^i)(p)$ değerine eşittir. Bu, $p$'ye göre pürüzsüzdür, dolayısıyla bileşenler $q$ yakınında pürüzsüzdür.
+:::
+
+::: lean prop:vff-derivation
 :::
 
 Böylece pürüzsüz bir alanı $C^\infty(M)$ cebirinin bir türetmesi olarak ele alabiliriz ve ikisini de $X$ diye yazarız. Bu bakış @sec:vff-bracket içindeki Lie parantezini verir.

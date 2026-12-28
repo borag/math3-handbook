@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/G9-differential-topology/06-morse-theory/solutions.md
-source_hash: "437af689"
+source_hash: "f083deb0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -143,6 +143,7 @@ $dE$'nin $(\dot x, \dot v) \neq 0$ üzerinde sıfır olduğunu varsayalım. $w =
 Tersine $w \neq \mathbf{0}$ ve $\operatorname{Hess}(w, \cdot) = 0$ olsun. O zaman $m = \dot x + \dot v$, $\dot x = w$ olan her eğri için $T_xM$'ye ortogonaldir. $(\mathbf{0}, m)$ vektörü $\nu_M$'nin $(x, v)$'deki lifine teğettir ve bu yüzden $(w, \dot v - m)$, $\nu_M$'nin bir teğet vektörüdür. Bu vektör $0$ değildir ve $dE$ onu $\mathbf{0}$'a gönderir. $\nu_M$ ile $\mathbb{R}^N$'nin boyutları eşittir, bu yüzden $(x, v)$, $E$'nin bir kritik noktasıdır.
 
 O hâlde $L_p$ ancak ve ancak $p$, $E$'nin bir regüler değeri ise bir Morse fonksiyonudur. @thm:msrd-morse-sard gereğince hemen her $p$ böyledir.
+
 3. $p = x(s) + \rho n(s)$ için, madde 2'deki formül $|x'| = 1$ ve $\langle x'', p - x \rangle = \rho\kappa$ ile $\operatorname{Hess}(x', x') = 2(1 - \rho\kappa)$ verir. Nokta ancak ve ancak $\rho = 1/\kappa$ ise yozlaşmıştır; o zaman $p$ eğrilik merkezidir. $\rho\kappa > 1$ için, yani $p$ eğrilik merkezinin ötesindeyken indeks $1$'dir. Diğer bütün $\rho \neq 1/\kappa$ değerleri için $0$'dır.
 4. $x$ koordinatında $L_p = x^2 + (x^2 - t)^2$ olur; birinci türev $2x(1 + 2x^2 - 2t)$, ikincisi $2 + 12x^2 - 4t$'dir. $t < \frac12$ için yalnız bir kritik nokta vardır: $x = 0$, indeksi $0$. $t > \frac12$ için $x = 0$ noktasının indeksi $1$'dir ve iki nokta daha vardır: $x = \pm\sqrt{t - \frac12}$, ikinci türevi $8t - 4 > 0$ ve indeksi $0$. $t = \frac12$ için $x = 0$ noktası yozlaşmıştır ve $(0, \frac12)$ tepe noktasındaki eğrilik merkezidir.
 :::
@@ -159,7 +160,7 @@ $s_k = \sum_{i \leq k} (-1)^{k-i}(c_i - b_i)$ ve $s_{-1} = 0$ olsun. O zaman bü
 ::: solution exr:mrse-grassmannian
 1. $e^{tY}S$ üzerine izdüşüm $e^{tY}P_Se^{-tY}$'dir, çünkü $e^{tY}$ üniterdir. $P = P_S$ ile $f$'nin türevi şudur:
 $$ \operatorname{tr}\bigl( D(YP - PY) \bigr) = \operatorname{tr}\bigl( Y(PD - DP) \bigr) . $$
-$Z = PD - DP$ matrisi ters Hermitseldir. Bir kritik noktada türev $Y = Z$ için sıfır olur. Ama $\operatorname{tr}(Z^2) = -\operatorname{tr}(ZZ^*)$, $Z$'nin elemanlarının mutlak değerlerinin kareleri toplamının eksi işaretlisidir. O hâlde $Z = 0$'dır ve $P$, $D$ ile değişmelidir. $D$'nin elemanları birbirinden farklıdır, bu yüzden $P$ köşegendir ve elemanları $0$ ile $1$'dir. O hâlde $S$, $\mathbf{e}_i$ vektörlerinden ikisinin germesidir ve böyle $\binom42 = 6$ uzay vardır.
+$Z = PD - DP$ matrisi ters Hermitseldir. Bir kritik noktada türev $Y = Z$ için sıfır olur. Ama $\operatorname{tr}(Z^2) = -\operatorname{tr}(ZZ^*)$, $Z$'nin elemanlarının mutlak değerlerinin kareleri toplamının eksi işaretlisidir. O hâlde $Z = 0$'dır ve $P$, $D$ ile değişmelidir. $D$'nin köşegen elemanları birbirinden farklıdır, bu yüzden $P$ köşegendir ve elemanları $0$ ile $1$'dir. O hâlde $S$, $\mathbf{e}_i$ vektörlerinden ikisinin germesidir ve böyle $\binom42 = 6$ uzay vardır.
 2. Tabanı önce $I$ gelecek şekilde sıralayın. $B = \begin{pmatrix} 1 \\ A \end{pmatrix}$ matrisinin sütunları $S$'nin bir tabanıdır ve $P_S = B(B^*B)^{-1}B^*$'dır. $D_I$ ve $D_J$, $D$'nin blokları olsun. O zaman şu geçerlidir:
 $$ f(S) = \operatorname{tr}\bigl( (1 + A^*A)^{-1}(D_I + A^*D_JA) \bigr) = \operatorname{tr} D_I + \operatorname{tr}(A^*D_JA) - \operatorname{tr}(A^*A D_I) + O(|A|^4) . $$
 İkinci mertebeden iki iz $\sum j|a_{ji}|^2$ ve $\sum i|a_{ji}|^2$'dir. Bu, iddiayı verir. Özel olarak altı noktanın hepsi kritiktir ve yozlaşmamıştır.
@@ -171,6 +172,7 @@ $$ f(S) = \operatorname{tr}\bigl( (1 + A^*A)^{-1}(D_I + A^*D_JA) \bigr) = \opera
 | İndeks | $0$ | $2$ | $4$ | $4$ | $6$ | $8$ |
 
 Bütün indeksler çifttir. @cor:mrse-lacunary gereğince $H_k(X; \mathbb{Z})$, $k = 0, 2, 6, 8$ için $\mathbb{Z}$, $k = 4$ için $\mathbb{Z}^2$, diğer bütün derecelerde $0$'dır. O hâlde $\chi(X) = 6$ olur.
+
 4. Ters simetrik $Y$ ve gerçek $A$ ile aynı hesap geçerlidir ve her çift bir negatif yön verir. O hâlde indeksler $0, 1, 2, 2, 3, 4$'tür ve $\chi(X') = 1 - 1 + 2 - 1 + 1 = 2$ olur. Her cisim üzerindeki Betti sayıları en çok $1, 1, 2, 1, 1$'dir. Boşluk ilkesi uygulanamaz ve homolojiyi bulmak için sınır dönüşümlerini incelememiz gerekirdi.
 :::
 
@@ -181,6 +183,7 @@ Bütün indeksler çifttir. @cor:mrse-lacunary gereğince $H_k(X; \mathbb{Z})$, 
 Bir $i \neq j$ için $\sigma_i = \sigma_j$ ise $e_i = 1$ ve $e_j = -1$ olan köşegen bir $X$ alın. Bu $X$ kritiktir ve $a_{ij}^2$'nin katsayısı $0$'dır. O hâlde $f$ bir Morse fonksiyonu değildir.
 
 $\sigma_i$'ler birbirinden farklı olsun. $S = \Sigma X$ simetrikse $S^2 = SS^T = \Sigma^2$ olur, bu yüzden $S$, $\Sigma^2$ ile değişmelidir ve köşegendir. $\Sigma X$'in $i$ numaralı satırı, $\sigma_i$ ile $X$'in $i$ numaralı satırının çarpımıdır. O hâlde $\sigma_i > 0$ için $X$'in $i$ numaralı satırı $\pm\mathbf{e}_i$'dir. $\sigma_i$'lerden en çok biri $0$'dır. Ona ait olan satır, öbür ikisine ortogonal bir birim vektördür, bu yüzden o da $\pm\mathbf{e}_i$'dir. Dolayısıyla $X$ köşegendir. $i < j$ için $\sigma_ie_i + \sigma_je_j$ sayısının işareti $e_j$'ninkiyle aynıdır, çünkü $\sigma_j > \sigma_i \geq 0$'dır. O hâlde Hessiyenin bütün katsayıları $0$'dan farklıdır ve $f$ bir Morse fonksiyonudur.
+
 3. Kritik noktalar sekiz $\operatorname{diag}(e_1, e_2, e_3)$ matrisidir. İndeks, $e_j = 1$ olan $i < j$ çiftlerinin sayısıdır, bu yüzden $e_2 = 1$ indekse $1$, $e_3 = 1$ ise $2$ katar. $e_1$ işaretinin indeks için önemi yoktur. $e_2$ ve $e_3$'ün her seçimi için $e_1$'i determinant belirler. O hâlde her bileşen üzerinde $0, 1, 2, 3$ indekslerinin her biri için tek bir kritik nokta vardır.
 4. Birbirinden farklı $\sigma_1 < \dots < \sigma_n$ tekil değerleri için $D = \Sigma$ durumunda kritik noktalar $\operatorname{diag}(e_1, \dots, e_n)$ matrisleridir ve indeks, $e_j = 1$ olan bütün $j - 1$'lerin toplamıdır. İspat aynıdır. Her bileşen üzerinde $e_1$ işaretini öbürleri belirler. O hâlde $c_k$ sayıları şu polinomun katsayılarıdır:
 $$ (1 + t)(1 + t^2) \cdots (1 + t^{n-1}) . $$
@@ -206,11 +209,13 @@ $n = 4$ için bu, $1 + t + t^2 + 2t^3 + t^4 + t^5 + t^6$'dır. O hâlde $SO(4)$'
 
 Madde 1 gereğince kapalı $A$ kümesi $W_a$'nın içinin içinde kalır. O hâlde @thm:exc-excision, $Z = A$ ile şunu verir:
 $$ H_k(W, W_a) \cong H_k(W \setminus A, W_a \setminus A) = H_k(V, V^a) = 0 \qquad \text{şu değerler için: } k < n . $$
+
 3. $a$ bütün kritik değerlerden büyük olsun. $W_a$'nın içi $A$'nın bir komşuluğudur, bu yüzden @thm:tubn-tubular onun içinde $A$'nın bir tüpünü verir. $A$ kompakt olduğundan $T$ olarak küçük yarıçaplı kapalı bir tüp alabiliriz. $T$, lifler boyunca $A$'ya büzülür, bu yüzden $A \to T$ bir homotopi denkliğidir. Madde 1 gereğince $W_{a'} \subseteq T$ olan bir $a' > a$ vardır.
 
 @thm:mrse-regular-interval teoreminin 1 numaralı maddesi $-L_p$'ye uygulanınca, $V^a$'nın $V^{a'}$ üzerine, $V^{a'}$'nün noktalarını hareket ettirmeyen bir deformasyonu vardır. Onu $A$ üzerinde özdeşlikle devam ettirin. $W_a$, kapalı $W_{a'}$ ve $\{ x \in V : a \leq L_p(x) \leq a' \}$ kümelerinin birleşimidir ve deformasyon her ikisi üzerinde süreklidir. O hâlde $W_{a'} \to W_a$ bir homotopi denkliğidir.
 
 $H_k(A) \to H_k(W_{a'}) \to H_k(T) \to H_k(W_a)$ dizisinde dönüşümler $\alpha$, $\beta$ ve $\gamma$ olsun. $\beta\alpha$ ve $\gamma\beta$'nın izomorfizma olduğunu biliyoruz. O hâlde $\beta$ örten ve birebirdir, dolayısıyla bir izomorfizmadır. O zaman $\alpha$ ve $\gamma$ da izomorfizmadır ve $\gamma\beta\alpha$ da öyledir.
+
 4. Madde 3 gereğince bütün $k$'ler için $H_k(W_a, A) = 0$'dır. O zaman $(W, W_a, A)$ üçlüsünün tam dizisi $H_k(W, A) \cong H_k(W, W_a)$ verir ve bu, $k < n$ için $0$'dır. $H_k(A) \to H_k(W)$ hakkındaki önerme, çiftin tam dizisidir (@prop:exc-pair-sequence).
 
 $W = \mathbb{C}P^n$ için $A$ kümesi onun içinde bir $\mathbb{C}P^{n-1}$ hiperdüzlemidir. İçerme, $k \leq 2n - 2$ için izomorfizmalar verir ve bu, teoremin söylediğinden fazladır. Yüzey için $z_0 = z_3$ düzlemini alın. $A$ koniği $z_0^2 = z_1z_2$'dir ve $\mathbb{C}P^1$'e difeomorftur. Teorem, $H_0(A) \to H_0(W)$'nin bir izomorfizma olduğunu ve $H_1(A) = 0 \to H_1(W)$'nin örten olduğunu söyler. @exr:mrse-spheres gereğince, olması gerektiği gibi $H_1(W) = 0$'dır ve $H_2(W) \cong \mathbb{Z}^2$'dir. O hâlde $H_2(A) \cong \mathbb{Z} \to H_2(W)$ örten değildir ve $k$ için sınır daha büyük olamaz.
@@ -227,6 +232,7 @@ Aşağıdaki sayılar, sabit bir tohumla, `examples/G9/morse` içindeki `TestRan
 | Fonksiyonlar | 2 | 1 | 2 | 17 | 31 | 50 | 31 | 32 | 13 | 11 | 3 | 4 | 3 |
 
 $c_1 = c_0 + c_2$ eşitliğinden sayının $2c_1$ olduğunu görürüz, bu yüzden sayı çifttir. Olanaklı en küçük sayı olan $4$ burada ortaya çıkmaz.
+
 3. $200$ fonksiyonun $971$ minimumu, $1953$ eyer noktası ve $982$ maksimumu vardır, yani her fonksiyon için yaklaşık $4.9$, $9.8$ ve $4.9$. Eyer noktalarının sayısı, öbür iki sayının kesin toplamıdır. $a_{jk}$ yerine $-a_{jk}$ koyarsak dağılım değişmez ve $f$, $-f$ olur. O hâlde minimumların ve maksimumların beklenen sayıları eşittir ve deneydeki fark rastlantıdan kaynaklanır.
 :::
 

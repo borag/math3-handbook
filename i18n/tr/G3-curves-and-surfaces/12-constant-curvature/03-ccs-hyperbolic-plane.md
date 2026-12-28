@@ -1,7 +1,7 @@
 ---
 title: Hiperbolik düzlem
 source: content/G3-curves-and-surfaces/12-constant-curvature/03-ccs-hyperbolic-plane.md
-source_hash: "aed77945"
+source_hash: "5e7526ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Bu dönüşümlerin her biri $\mathbb{H}$'nin kendi üzerine bir difeomorfizmas�
 $E = G = \lambda$, $F = 0$ için Christoffel sembolleri $\Gamma^1_{11} = -\Gamma^1_{22} = \Gamma^2_{12} = \lambda_u/2\lambda$ ve $\Gamma^2_{22} = -\Gamma^2_{11} = \Gamma^1_{12} = \lambda_v/2\lambda$ olur. $\lambda = v^{-2}$ için bu, $\Gamma^2_{11} = 1/v$, $\Gamma^1_{12} = \Gamma^2_{22} = -1/v$ verir, diğerleri $0$'dır. Böylece jeodezik denklemleri şunlardır:
 $$ u'' - \frac{2u'v'}{v} = 0 , \qquad v'' + \frac{u'^2 - v'^2}{v} = 0 . $$ {#eq:ccs-hyperbolic-geodesics}
 
-::: theorem thm:ccs-hyperbolic-geodesics (Hiperbolik düzlemin jeodezikleri)
+::: theorem thm:ccs-hyperbolic-geodesics (Hiperbolik düzlemin jeodezikleri) {lean="none: Lean checks only that the curves on the half circles solve the geodesic equations with unit speed, not that each geodesic runs along a vertical half line or a half circle, nor that exactly one of these curves passes through each point in each direction"}
 $\mathbb{H}$'nin birim hızlı jeodezikleri, $u = a$ düşey yarı doğruları boyunca ve $(u - a)^2 + v^2 = r^2$, $v > 0$ yarım çemberleri boyunca uzanır. Her noktadan her doğrultuda bu eğrilerden tek bir tanesi geçer ve bu eğri üzerindeki birim hızlı jeodezik her $t \in \mathbb{R}$ için tanımlıdır.
 :::
 
@@ -54,9 +54,6 @@ $$ (u - a)^2 + v^2 = \frac{v'^2 + c^2v^4}{c^2v^2} = \frac{v'^2 + u'^2}{c^2v^2} =
 Jeodezik, merkezi $(a, 0)$ ve yarıçapı $r = 1/\lvert c \rvert$ olan yarım çember boyunca uzanır ve $u' \ne 0$ olduğundan $u$ monotondur.
 
 Bir $q$ noktasından düşey doğrultuda bir düşey yarı doğru geçer. Başka her doğrultuda, $q$'dan geçen ve doğrultuya ortogonal olan doğru $u$ eksenini tek bir $(a, 0)$ noktasında keser. Bu merkezli ve $q$'dan geçen yarım çember, bu eğriler arasında $q$'da bu teğete sahip olan tek eğridir. Bu ilk değerlere sahip jeodezik (@thm:geo-existence) eğrilerden biri boyunca uzanır, dolayısıyla bu eğri boyunca uzanır. $u = a + r\cos\phi$, $v = r\sin\phi$ yazımındaki $\phi$ açısında uzunluk elemanı $d\phi/\sin\phi$'dir ve bunun integrali $\phi = 0$ ve $\phi = \pi$ noktalarında ıraksar. Bu yüzden bir yarım çember üzerindeki jeodezik, uçlardan birine ulaşmak için sonsuz zamana ihtiyaç duyar ve her $t$ için tanımlıdır.
-:::
-
-::: lean thm:ccs-hyperbolic-geodesics
 :::
 
 @fig:ccs-half-plane içindeki resim bir noktadan geçen jeodezikleri gösteriyor. $\mathbb{H}$'nin herhangi iki noktası tek bir jeodezik üzerinde yer alır. Bir $\gamma$ jeodeziğinin dışındaki bir noktadan, $\gamma$'yı kesmeyen sonsuz sayıda jeodezik geçer. Yani Öklid'in paralellik aksiyomu $\mathbb{H}$'de sağlanmaz, düzlem geometrisinin diğer aksiyomları sağlanır. Bu, Beltrami'nin 1868'de bulduğu Öklid dışı geometri modelidir [@beltrami1868]. $(0, v_1)$ ve $(0, v_2)$ noktalarının uzaklığı $\lvert \log(v_2/v_1) \rvert$'dir (@exr:ccs-distance).

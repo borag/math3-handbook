@@ -1,7 +1,7 @@
 ---
 title: Hiperbolik bir grubun alt grupları
 source: content/G17-geometric-group-theory/04-hyperbolic-groups/05-hypg-subgroups.md
-source_hash: "bb18bc74"
+source_hash: "6345868d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -117,5 +117,5 @@ $g \neq 1$, $\mathbb{Z}^2$'ye izomorf bir alt grubun elemanı olsun. Bu alt grup
 ::: check chk:hypg-subgroups
 1. Serbest bir grubun her $u \neq 1$ elemanının, bir taban ve $\delta = 0$ için düz olduğunu gösterin. İndirgenmiş kelimesini, $x$ olabildiğince uzun olacak biçimde $xvx^{-1}$ olarak yazın.
 2. $F(a, b)$ içinde $g = a^2$ için $E(g)$'yi bulun.
-3. $u \mapsto 2^ku + d$ ve $u \mapsto 2^lu + e$ biçimindeki iki dönüşüm değişmelidir. $BS(1, 2)$'nin $\mathbb{Z}^2$'ye izomorf bir alt grubu olmadığını gösterin.
+3. $u \mapsto 2^ku + d$ ve $u \mapsto 2^lu + e$ biçimindeki iki dönüşüm ne zaman değişmelidir? $BS(1, 2)$'nin $\mathbb{Z}^2$'ye izomorf bir alt grubu olmadığını gösterin.
 :::

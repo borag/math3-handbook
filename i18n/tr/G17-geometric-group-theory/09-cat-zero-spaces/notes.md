@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/G17-geometric-group-theory/09-cat-zero-spaces/notes.md
-source_hash: "aae22d7f"
+source_hash: "f272def4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ P = \langle a, b \mid b^{-1}a^2b = a^{-2}, \ a^{-1}b^2a = b^{-2} \rangle $$
 
 ## Buradan nereye
 
-Bölüm 11, link koşulunun kombinatoryal olduğu küp komplekslerini ele alır. $K \leq 0$ olan manifoldlar G8'de, simetrik uzaylar G30'da, binalar G25'tedir.
+Bölüm 11, link koşulunun kombinatoryal olduğu küp komplekslerini ele alır. $K \leq 0$ olan manifoldlar ve simetrik uzaylar G8'de, simetrik uzayların kafesleri G30'da, binalar G25'tedir.
 
 ## Başka kitaplar
 

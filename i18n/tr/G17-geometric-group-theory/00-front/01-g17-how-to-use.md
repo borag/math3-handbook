@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/G17-geometric-group-theory/00-front/01-g17-how-to-use.md
-source_hash: "54f1cd86"
+source_hash: "52187d62"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Her bölüm aynı parçalardan oluşur.
 3. Ön koşullar: bölümün kullandığı, bu kitaptan ve önceki kitaplardan bölümler.
 4. Kısımlar. Bir fikir önce $\mathbb{Z}^2$ ızgarasında, $F_2$ serbest grubunda ve tam sayı Heisenberg grubunda görülür. Sonra tanımlar, ispatlarıyla birlikte teoremler ve başka örnekler gelir. Uzun bir ispat, sözcüklerle anlatılan planıyla başlar. “Dikkat” adlı bir kutu, kolayca yapılan bir hatayı belirtir.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla birlikte algoritmalar verir. Bunlardan biri Dehn algoritmasıdır. Başkaları bir grubun kürelerini sayar, birleştirilmiş serbest çarpımdaki bir kelimeyi indirger ya da sonlu bir çizgenin spektrumundaki aralığı bulur. Programlar, kitabın kaynağındaki `examples/G17` klasöründedir. Yanlarında, sayılarını kesin değerlerle karşılaştıran testler vardır.
-6. Lean. Lean, bir ispatın her adımını denetleyen bir bilgisayar programıdır. Kütüphanesi Mathlib'de kelime metriği, serbest gruplar, birleştirilmiş serbest çarpımlar, HNN genişlemeleri, bir çizgenin uçları ve Følner dizileri vardır. Kuazi izometri, hiperbolik grup ve (T) özelliği yoktur, bu yüzden bu kitabın teoremlerinin çoğu hâlâ biçimsel bir ispat beklemektedir. Her bölümde Lean ile yapılan bir alıştırma vardır. F1, Bölüm 12 Lean okumayı öğretir.
+6. Lean. Lean, bir ispatın her adımını denetleyen bir bilgisayar programıdır. Kütüphanesi Mathlib'de kelime metriği, serbest gruplar, birleştirilmiş serbest çarpımlar, HNN genişlemeleri, bir çizgenin uçları ve Følner dizileri vardır. Kuazi izometri, hiperbolik grup ve (T) özelliği yoktur, bu yüzden bu kitabın teoremlerinin çoğu hâlâ biçimsel bir ispat beklemektedir. Her bölümde Lean ile yapılan bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean okumayı öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: cevapları bölümün sonunda olan kısa sorular.
 8. Notlar: fikirlerin tarihi, daha sonraki matematikte nereye gittikleri ve başka kitaplar.
 9. Bir özet.

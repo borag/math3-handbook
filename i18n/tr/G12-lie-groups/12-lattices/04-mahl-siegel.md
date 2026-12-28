@@ -1,7 +1,7 @@
 ---
 title: "Siegel kümeleri"
 source: content/G12-lie-groups/12-lattices/04-mahl-siegel.md
-source_hash: "0f79b6b4"
+source_hash: "e1970da4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 $n = 2$ için, işaret farkıyla, hemen hemen her yörüngeyle bir kez kesişen bir küme biliyoruz. Daha büyük $n$ için böyle bir küme karmaşıktır. Sonlu bir hacim için daha azı gerekir: ölçüsü sonlu olan ve her yörüngeyle en az bir kez kesişen bir küme. @lem:mahl-count gereğince bu yeter.
 
 ::: definition def:mahl-siegel-set (Siegel kümesi)
-$SL(n, \mathbb{R})$'nin [[siegel-set|**Siegel kümesi**]] (Siegel set), $k \in K$, $a \in A$, $n \in N$ olan ve şunu sağlayan $g = kan$ çarpımlarının $\mathfrak{S}$ kümesidir:
+$SL(n, \mathbb{R})$'nin **Siegel kümesi** (Siegel set), $k \in K$, $a \in A$, $n \in N$ olan ve şunu sağlayan $g = kan$ çarpımlarının $\mathfrak{S}$ kümesidir:
 $$ \frac{a_i}{a_{i + 1}} \le \frac{2}{\sqrt3} \quad (1 \le i < n) , \qquad |n_{ij}| \le \frac12 \quad (i < j) . $$ {#eq:mahl-siegel-set}
 :::
 

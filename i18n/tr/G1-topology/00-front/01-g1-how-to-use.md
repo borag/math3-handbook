@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/G1-topology/00-front/01-g1-how-to-use.md
-source_hash: "3190dcc3"
+source_hash: "2dec5440"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Her bölümün parçaları aynıdır.
 1. Bölümün çözdüğü bir problem ve bir resim.
 2. Hedefler: bölümden sonra neler yapabileceğiniz.
 3. Ön koşullar: bölümün kullandığı, bu kitabın, N3'ün ve F3'ün bölümleri.
-4. Kısımlar. Her kısım, elle kontrol edebileceğiniz küçük bir örnekle başlar: üç nokta üzerinde bir topoloji, düzlemin bir alt kümesi, kenarları yapıştırılmış bir kare. Sonra tanımları, tam ispatlarıyla teoremleri ve başka örnekleri verir. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır.
+4. Kısımlar. Her kısım, elle kontrol edebileceğiniz küçük bir örnekle başlar: üç nokta üzerinde bir topoloji, düzlemin bir alt kümesi, kenarları yapıştırılmış bir kare. Sonra tanımları, tam ispatlarıyla teoremleri ve başka örnekleri verir. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Kısım 1.6'dan başlayarak onun nasıl okunacağını öğretir.
 5. Algoritmalar. Bazı kısımlar, Go dilinde bir programla birlikte bir algoritma verir. Programlar, kitabın kaynağındaki `examples/G1` klasöründedir ve onları kontrol eden testlerle birliktedir. Programlar sonlu bir küme üzerindeki bütün topolojileri listeler, bir kümenin kapanış ve tümleyen altındaki yörüngesini bulur, sonlu uzayları ayırma aksiyomlarına göre sınıflandırır ve bir ızgara üzerinde bir Urysohn fonksiyonu hesaplar.
 6. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevapları bölümün sonundadır.
 7. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.

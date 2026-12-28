@@ -1,7 +1,7 @@
 ---
 title: "Rasyonel varyeteler"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/08-mrat-rational-varieties.md
-source_hash: "157ba0c0"
+source_hash: "2849f28b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $x^2 + y^2 - z^2$ çemberi, $p = (-1, 0, 1)$ noktası ve $v = (2, 1, 0)$ için f
 
 ## Kuadratik Cremona dönüşümü
 
-::: proposition prop:mrat-cremona (Kuadratik Cremona dönüşümü)
+::: proposition prop:mrat-cremona (Kuadratik Cremona dönüşümü) {lean="none: this library has only the identity of the coordinate vectors, not the rational map and its domain"}
 Şu rasyonel dönüşümü alın:
 $$ \kappa : \mathbb{P}^2 \dashrightarrow \mathbb{P}^2 , \qquad \kappa([x : y : z]) = [yz : xz : xy] $$ {#eq:mrat-cremona}
 Bu, $\kappa \circ \kappa = \mathrm{id}$ eşitliğini sağlar, dolayısıyla birasyoneldir. Tanım bölgesi, $[1 : 0 : 0]$, $[0 : 1 : 0]$ ve $[0 : 0 : 1]$ noktaları çıkarılmış $\mathbb{P}^2$'dir.
@@ -77,9 +77,6 @@ Bu, $\kappa \circ \kappa = \mathrm{id}$ eşitliğini sağlar, dolayısıyla bira
 $xyz \ne 0$ ise $\kappa([x : y : z]) = [\tfrac1x : \tfrac1y : \tfrac1z]$ olur. Demek ki $\kappa$ bu küme üzerinde kendi tersidir. $yz, xz, xy$ formlarının ortak sıfırları yalnızca üç köşedir, dolayısıyla $\kappa$ öteki bütün noktalarda tanımlıdır.
 
 $\kappa$'nın $[0 : 0 : 1]$'de tanımlı olduğunu varsayın. Bu noktanın yakınında, aynı dereceden, noktada hepsi birden $0$ olmayan üç $F_0, F_1, F_2$ formuyla verilir. İki formül de aynı dönüşümü verir, dolayısıyla formlar olarak $F_0 \cdot xz = F_1 \cdot yz$ ve $F_0 \cdot xy = F_2 \cdot yz$ olur. Bu nedenle $xF_0 = yF_1$ ve $xF_0 = zF_2$ olur. Demek ki $F_0$ hem $y$ ile hem $z$ ile, $F_1$ ile $F_2$ ise $x$ ile bölünür. Üçü de $[0 : 0 : 1]$'de $0$'dır, bu bir çelişkidir. Öteki köşeler simetriyle çıkar.
-:::
-
-::: lean prop:mrat-cremona
 :::
 
 $\kappa$ dönüşümüne **kuadratik Cremona dönüşümü** (quadratic Cremona transformation) denir. $xyz = 0$ üçgeninin her kenarını, köşeleri çıkarılmış olarak, karşı köşeye gönderir. $abc \ne 0$ olan bir $ax + by + cz = 0$ doğrusu, üç köşeden geçen $ayz + bxz + cxy = 0$ koniğine gider (@fig:mrat-cremona). Bir köşeden geçen bir doğru için bu konik parçalanır ve yalnızca bir kısmı görüntüdür (@exr:mrat-cremona-line).

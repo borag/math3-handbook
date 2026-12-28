@@ -1,7 +1,7 @@
 ---
 title: Sıfır ölçü ve Sard teoremi
 source: content/G4-manifolds/04-partitions-whitney/04-pou-sard.md
-source_hash: "64f7cfa9"
+source_hash: "3c80a759"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Her parça, sıfır ölçülü bir kümenin pürüzsüz bir geçiş dönüşüm�
 
 ## Daha küçük bir manifoldun görüntüsü
 
-::: proposition prop:pou-mini-sard (Düşük boyutlu manifoldların görüntüleri) {lean="none: this library has sets of measure zero, but not this result"}
+::: proposition prop:pou-mini-sard (Düşük boyutlu manifoldların görüntüleri)
 $M$ pürüzsüz bir $m$-manifold, $N$ pürüzsüz bir $n$-manifold olsun, $m < n$ olsun ve $F \colon M \to N$ pürüzsüz olsun. O zaman $F(M)$, $N$ içinde sıfır ölçülüdür.
 :::
 
@@ -56,6 +56,9 @@ $M$ pürüzsüz bir $m$-manifold, $N$ pürüzsüz bir $n$-manifold olsun, $m < n
 Önce $M = U$, $\mathbb{R}^m$ içinde açık ve $N = \mathbb{R}^n$ olsun. $G \colon U \times \mathbb{R}^{n - m} \to \mathbb{R}^n$ dönüşümünü $G(\mathbf{x}, \mathbf{y}) = F(\mathbf{x})$ ile tanımlayın. Bu dönüşüm $\mathbb{R}^n$'nin açık bir kümesinde pürüzsüzdür ve $F(U) = G(U \times \{ \mathbf{0} \})$ olur. $U \times \{ \mathbf{0} \}$ kümesi bir hiperdüzlemde kalır, bu yüzden sıfır ölçülüdür; @prop:pou-measure-zero-invariant ise $F(U)$ kümesinin sıfır ölçülü olduğunu gösterir.
 
 Genel durumda, $M$'yi sayılabilir çoklukta $(U_i, \varphi_i)$ haritasıyla örtün; öyle ki $F(U_i)$ kümesi $N$'nin bir $(V_i, \psi_i)$ haritasının tanım kümesinde kalsın. O zaman $\psi_i(F(U_i))$ kümesi, $\varphi_i(U_i)$ kümesinin $\psi_i \circ F \circ \varphi_i^{-1}$ yerel temsilcisi altındaki görüntüsüdür ve ilk durum gereğince sıfır ölçülüdür. Tek bir atlas yeterli olduğundan $F(M)$, $N$ içinde sıfır ölçülü kümelerin sayılabilir bir birleşimidir.
+:::
+
+::: lean prop:pou-mini-sard
 :::
 
 Düzlemdeki pürüzsüz bir eğri sıfır ölçülü bir kümedir; $\mathbb{R}^3$ içindeki pürüzsüz bir yüzey de öyledir. @fig:pou-mini-sard, ispattaki örtüleri bir eğri için gösterir. İspat türevlenebilir bir dönüşüm ister. Sürekli bir eğri, Peano eğrisinin yaptığı gibi bir kareyi doldurabilir ve görüntüsü sıfır ölçülü olmaz.

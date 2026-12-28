@@ -1,7 +1,7 @@
 ---
 title: "Simit üzerinde ilmekler"
 source: content/G5-algebraic-topology/02-fundamental-group/01-fgrp-examples.md
-source_hash: "3a356b64"
+source_hash: "06febf2c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bölüm 1'deki gibi, dönüşüm sürekli fonksiyon demektir ve $I = [0, 1]$'dir
 
 ::: definition def:fgrp-loop (Bir noktadaki ilmek)
 $x_0 \in X$ olsun. $f(0) = f(1) = x_0$ olan bir $f \colon I \to X$ yoluna, $x_0$ noktası için **bir noktadaki ilmek** (loop at a point) denir. $x_0$ noktası ilmeğin taban noktasıdır. $c_{x_0}$ sabit ilmeği her $s \in I$ için $x_0$ değerini alır.
+:::
+
+::: lean def:fgrp-loop
 :::
 
 $x_0$ noktasındaki bir ilmek, çemberden çıkan bir dönüşümle aynı şeydir. $\omega_1 \colon I \to S^1$, $\omega_1(s) = (\cos 2\pi s, \sin 2\pi s)$ bölüm dönüşümü $0$'ı $1$'e yapıştırır ve bir $I/\{0 \sim 1\} \cong S^1$ homeomorfizmasını indükler (@prop:spq-circle). Bir $f$ ilmeği için $f(0) = f(1)$ olur. Bu yüzden @thm:spq-quotient-universal gereğince $\hat{f} \circ \omega_1 = f$ olan tek bir $\hat{f} \colon S^1 \to X$ dönüşümü vardır ve $\hat{f}(1, 0) = x_0$ olur. Tersine, $g(1, 0) = x_0$ olan her $g \colon S^1 \to X$ dönüşümü $g \circ \omega_1$ ilmeğini verir.

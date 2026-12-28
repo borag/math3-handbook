@@ -1,7 +1,7 @@
 ---
 title: "Çizgelerin örtüleri"
 source: content/G5-algebraic-topology/04-covering-spaces/06-covr-graphs.md
-source_hash: "80b2ff4d"
+source_hash: "2afb9e12"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Bir $F(S)$ serbest grubunun her $H$ alt grubu serbesttir. $S$'nin $k$ elemanı v
 
 ::: proof
 $X = \bigvee_S S^1$ olsun, böylece $\pi_1(X, x_0) = F(S)$ olur. Buket bir çizgedir, bu yüzden yol bağlantılı, yerel yol bağlantılı ve yarı yerel basit bağlantılıdır. @thm:covr-classification gereğince $p_* \pi_1(X_H, \tilde{x}_H) = H$ olan yol bağlantılı bir $p \colon (X_H, \tilde{x}_H) \to (X, x_0)$ örtü uzayı vardır. @prop:covr-schreier önermesinin ispatı her $S$ kümesi için geçerlidir, bu yüzden $X_H$, $H$'nin Schreier çizgesi, yani bağlantılı bir çizgedir. @thm:svk-graph-free gereğince grubu serbesttir ve $p_*$ bu grubu izomorfizmayla $H$ üzerine gönderir (@prop:covr-injective). $|S| = k$ ve indeks $n$ ise $X_H$'nin $n$ köşesi ve $n k$ ayrıtı vardır, çünkü her köşede her etiketten bir ok başlar. @cor:svk-graph-rank gereğince grubu $n k - n + 1 = n (k - 1) + 1$ rankında serbesttir.
+:::
+
+::: lean cor:covr-nielsen-schreier
 :::
 
 Bu, A3'teki @thm:pres-nielsen-schreier teoremidir ve artık sonsuz indeksli alt gruplar için de geçerlidir. Örneğin $F_2$'nin komütatör alt grubunun örtü uzayı, düzlemdeki tam sayı ızgarasıdır. Ayrıtlarından sonsuz tanesi bir maksimal ağacın dışındadır, bu yüzden bu alt grup sonsuz rankta serbesttir.

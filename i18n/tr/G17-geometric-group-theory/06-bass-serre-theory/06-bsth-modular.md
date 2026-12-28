@@ -1,7 +1,7 @@
 ---
 title: "SL(2, Z) grubu"
 source: content/G17-geometric-group-theory/06-bass-serre-theory/06-bsth-modular.md
-source_hash: "c7180e1b"
+source_hash: "8d070f87"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ mertebeleri $4$ ve $6$ olan ve $S^2 = U^3 = -I$ eşitliğini sağlayan bu matris
 
 *Devre yoktur.* Pozitif uzunluklu bir kapalı yolun ayrıtlarının birbirinden farklı olduğunu varsayalım. Bu yol bir ikiliden geçer ve onu orada başlatabiliriz. Bu ikili $\{ \pm v, \pm w \}$ olsun ve işaretleri, ilk üçlü $v + w$'yi içerecek şekilde seçelim. İddiamız şudur: sonraki bütün ikililer $\{ \pm x, \pm y \}$ biçimindedir, burada $x$ ve $y$, $v$ ile $w$'nin katsayıları $\geq 0$ olan bileşimleridir ve katsayıların toplamı büyür. Yol $\{ \pm x, \pm y \}$ ikilisinden $x + y$'yi içeren üçlüye doğru ayrılırsa, sonraki ikili $\{ \pm x, \pm(x + y) \}$ ya da $\{ \pm y, \pm(x + y) \}$ olur ve toplam büyümüştür. $\{ \pm x, \pm(x + y) \}$ ikilisindeki öbür üçlü, iki vektörün toplamı olan $2x + y$'yi içerir. Demek ki durum kendini tekrarlar. Yol ilk ikiliye hiçbir zaman dönmez.
 
-*Etki.* Bir matris ikilileri ikililere, üçlüleri üçlülere taşır, bu yüzden ters çevirme yoktur. $v, w$ bir taban olsun. $w$'nin işareti değiştirildikten sonra, sütunları $v, w$ olan matrisin determinantı $1$'dir ve bu matris $e_1, e_2$ ikilisini $v, w$ ikilisine taşır. Bu ilk ikilinin sabitleyeni $\pm I$ ve $\pm S$'den, yani $S$'nin kuvvetlerinden oluşur. $Se_1 = e_2$ ve $Se_2 = -e_1$ olduğundan $S$ matrisi bu ikilideki iki üçlünün yerlerini değiştirir. Demek ki ayrıtların tek bir yörüngesi vardır ve bölüm çizgesi bir ayrıttır.
+*Etki.* Bir matris ikilileri ikililere, üçlüleri üçlülere taşır, bu yüzden ters çevirme yoktur. $v, w$ bir taban olsun. Gerekirse $w$'nin işareti değiştirildikten sonra, sütunları $v, w$ olan matrisin determinantı $1$'dir ve bu matris $e_1, e_2$ ikilisini $v, w$ ikilisine taşır. Bu ilk ikilinin sabitleyeni $\pm I$ ve $\pm S$'den, yani $S$'nin kuvvetlerinden oluşur. $Se_1 = e_2$ ve $Se_2 = -e_1$ olduğundan $S$ matrisi bu ikilideki iki üçlünün yerlerini değiştirir. Demek ki ayrıtların tek bir yörüngesi vardır ve bölüm çizgesi bir ayrıttır.
 
 *Üçlü.* $\Delta = \{ \pm e_1, \pm e_2, \pm(e_1 - e_2) \}$ olsun. $Ue_1 = e_2$, $Ue_2 = e_2 - e_1$ ve $U(e_2 - e_1) = -e_1$ olur. Demek ki $U$, $\Delta$'nın üç elemanını döngüsel olarak permüte eder ve $U^3 = -I$ olur. $\Delta$'nın sabitleyenindeki bir matrisin $\pm(e_1 - e_2)$'yi koruduğunu ve $\pm e_1$ ile $\pm e_2$'nin yerlerini değiştirdiğini varsayalım. Bu matris $e_1$'i $\varepsilon e_2$'ye, $e_2$'yi $\delta e_1$'e gönderir ve determinant için $-\varepsilon\delta = 1$ eşitliği $\delta = -\varepsilon$ verir. Demek ki $e_1 - e_2$, $\varepsilon(e_1 + e_2)$'ye gider; bu bir çelişkidir. $U$'nun kuvvetleriyle çarptıktan sonra bu, iki elemanın bütün yer değiştirmelerini dışlar. Her elemanı koruyan bir matris $\pm I$'dır. Demek ki sabitleyenin mertebesi $6$'dır ve sabitleyen $\langle U \rangle$ olur. İkili ile $\Delta$ arasındaki ayrıtın sabitleyeni $\langle S \rangle \cap \langle U \rangle = \{ \pm I \}$ olur. Şimdi @thm:bsth-structure teoremini uygulayın.
 :::

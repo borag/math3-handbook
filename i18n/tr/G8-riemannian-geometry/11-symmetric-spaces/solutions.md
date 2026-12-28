@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G8-riemannian-geometry/11-symmetric-spaces/solutions.md
-source_hash: "8c555341"
+source_hash: "409af5d9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -118,7 +118,7 @@ Demek ki $\pi_1(M, p)$'nin $(s_p)_*$ homomorfizması $\alpha \mapsto \alpha^{-1}
 
 ::: solution exr:rsym-cpn-dual
 *Madde 1.* $\operatorname{Re} v^*w = 0$ olduğundan $\tau \in \mathbb{R}$ ile $v^*w = i\tau$'dur. Matrislerin çarpımı şunu verir:
-$$ [X_v, X_w] = \begin{pmatrix} -2i\tau & 0 \\ 0 & wv^* - vw^* \end{pmatrix} , \qquad [[X_v, X_w], X_w] = X_u \ \text{ burada } \ u = (wv^* - vw^*)w + 2i\tau w = 3i\tau w - v . $$
+$$ \begin{gathered} [X_v, X_w] = \begin{pmatrix} -2i\tau & 0 \\ 0 & wv^* - vw^* \end{pmatrix} , \\ [[X_v, X_w], X_w] = X_u \ \text{ burada } \ u = (wv^* - vw^*)w + 2i\tau w = 3i\tau w - v . \end{gathered} $$
 @eq:rsym-curvature gereğince $K = \langle -u, v \rangle = 1 - 3\operatorname{Re}((i\tau w)^*v) = 1 + 3\tau^2$'dir. Burada $\tau^2 = \langle iw, v \rangle^2$'dir, dolayısıyla bu @eq:rcur-cpn eşitliğidir. Bütün $\tau \in [-1, 1]$ değerleri ortaya çıkar ve $1 \le K \le 4$'tür.
 
 *Madde 2.* @prop:rsym-dual gereğince dual uzayın eğrilikleri $-4$'ten $-1$'e kadardır. $\tau = \pm 1$ için düzlem, $v$'nin karmaşık doğrusudur. $\tau = 0$ için $v^*w = 0$ olan bir düzlemdir. İki durumda da $u$ düzlemin içindedir, $X_v$ ile parantez de öyledir. Demek ki bu düzlemler Lie üçlü sistemleridir. $K = -4$ ve $K = -1$ olan tamamen jeodezik yüzeylere teğettirler (@prop:rsym-triple).

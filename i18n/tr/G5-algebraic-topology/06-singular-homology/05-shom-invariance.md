@@ -1,7 +1,7 @@
 ---
 title: "Homotopi değişmezliği"
 source: content/G5-algebraic-topology/06-singular-homology/05-shom-invariance.md
-source_hash: "de9b89a3"
+source_hash: "87a0e499"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,12 +50,18 @@ $f, g \colon X \to Y$ homotop ise her $n$ için $f_* = g_* \colon H_n(X) \to H_n
 $g \colon Y \to X$, $f$'nin bir homotopi tersi olsun (@def:htpy-equivalence). O zaman $g \circ f \simeq \mathrm{id}_X$ ve $f \circ g \simeq \mathrm{id}_Y$ olur. İlk kısım ve @lem:shom-functor gereğince $g_* f_* = (g \circ f)_* = \mathrm{id}$ ve $f_* g_* = \mathrm{id}$ olur. Demek ki $f_*$ bir izomorfizmadır ve tersi $g_*$'dır. Genişletilmiş kompleksler üzerinde $(g \circ f)_\sharp = g_\sharp f_\sharp$ olduğundan, indirgenmiş homolojideki dönüşümler de funktör kurallarını sağlar. Demek ki aynı argüman, indirgenmiş homoloji için olan ilk kısımla, $\tilde{H}_n$ üzerindeki izomorfizmayı verir.
 :::
 
+::: lean thm:shom-homotopy-invariance
+:::
+
 ::: corollary cor:shom-contractible (Büzülebilir uzaylar)
 $X$ büzülebilir ise bütün $n$ için $\tilde{H}_n(X) = 0$'dır. Demek ki $H_0(X) \cong \mathbb{Z}$ ve $n \ge 1$ için $H_n(X) = 0$'dır.
 :::
 
 ::: proof
 Büzülebilir bir uzay bir $P$ noktasına homotopi denktir (@def:htpy-contractible). @thm:shom-homotopy-invariance gereğince indirgenmiş homolojisi $P$'ninkidir ve bu, @thm:shom-point gereğince $0$'dır.
+:::
+
+::: lean cor:shom-contractible
 :::
 
 ## Örnekler

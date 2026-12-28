@@ -1,7 +1,7 @@
 ---
 title: İlişkili alanlar ve ileri itmeler
 source: content/G4-manifolds/05-vector-fields-flows/05-vff-related.md
-source_hash: "62b8baca"
+source_hash: "7a31aba7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,12 +22,15 @@ $F \colon \mathbb{R} \to S^1$, $F(t) = (\cos t, \sin t)$ olsun. Diferansiyel, $t
 
 $\iota \colon S^2 \to \mathbb{R}^3$ içerme dönüşümü ikinci bir örnek verir. @prop:vff-restriction gereğince $\mathbb{R}^3$ üzerindeki $Z = (-y, x, 0)$ alanı $S^2$ üzerinde bir alana kısıtlanır ve @prop:sie-tangent-subspace içindeki özdeşleştirme olarak $d\iota$ alındığında ikisi $\iota$-ilişkilidir.
 
-::: lemma lem:vff-related-functions (Fonksiyonlar üzerinde ilişkili alanlar) {lean="none: this library has not stated it yet"}
+::: lemma lem:vff-related-functions (Fonksiyonlar üzerinde ilişkili alanlar)
 $X$ ile $Y$, ancak ve ancak her $f \in C^\infty(N)$ için $X(f \circ F) = (Yf) \circ F$ ise $F$-ilişkilidir.
 :::
 
 ::: proof
 $p$ noktasında sol taraf, @def:tgt-differential gereğince $X_p(f \circ F) = dF_p(X_p) f$ olur, sağ taraf ise $Y_{F(p)} f$ olur. $F(p)$ noktasındaki iki teğet vektör, bütün pürüzsüz fonksiyonlar üzerinde aynı değeri veriyorsa eşittir.
+:::
+
+::: lean lem:vff-related-functions
 :::
 
 ## İleri itmeler

@@ -1,7 +1,7 @@
 ---
 title: Kapalı ve tam formlar
 source: content/G4-manifolds/08-forms-on-manifolds/06-dfm-closed-exact.md
-source_hash: "ece7de34"
+source_hash: "bbf1b61f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $\omega$, $S^2$ üzerinde tam mıdır? $\omega = d\eta$ olsaydı, Bölüm 9'daki
 
 ## Poincaré lemması {#sec:dfm-closed-exact-link-n2 link=N2}
 
-$\mathbb{R}^n$'nin yıldız biçimli bir açık kümesinde, $k \ge 1$ olan her kapalı $k$-form tamdır (@thm:poincare-lemma-forms). N2 bunu, merkezden çıkan ışınlar boyunca integral alan bir $K$ koni operatörüyle ispatladı. Bir manifoldun her noktasının bir yuvarın üzerine giden bir haritası olduğundan $M$ üzerindeki kapalı bir form her noktanın yakınında tamdır. $M$'nin tamamında tamlığın önündeki engel globaldir, açı formu ile alan formu bunu gösterir. Bu örneklerde yerel ilkelleri birleştirmek başarısız olur, çünkü ilkeller kesişimlerde tam olması gerekmeyen kapalı formlarla birbirinden ayrılır. N2'deki formlar için [[closed-form|kapalı formlar]] ve [[exact-form|tam formlar]] kavramlarına bakın.
+$\mathbb{R}^n$'nin yıldız biçimli bir açık kümesinde, $k \ge 1$ olan her kapalı $k$-form tamdır (@thm:poincare-lemma-forms). N2 bunu, merkezden çıkan ışınlar boyunca integral alan bir $K$ koni operatörüyle ifade eder ve $k = 1$ durumunu ispatlar. Bölüm 10 onu her $k$ için ispatlar (@thm:drc-poincare-lemma). Bir manifoldun her noktasının bir yuvarın üzerine giden bir haritası olduğundan $M$ üzerindeki kapalı bir form her noktanın yakınında tamdır. $M$'nin tamamında tamlığın önündeki engel globaldir, açı formu ile alan formu bunu gösterir. Bu örneklerde yerel ilkelleri birleştirmek başarısız olur, çünkü ilkeller kesişimlerde tam olması gerekmeyen kapalı formlarla birbirinden ayrılır. N2'deki formlar için [[closed-form|kapalı formlar]] ve [[exact-form|tam formlar]] kavramlarına bakın.
 
 ::: check chk:dfm-closed-exact
 1. $\eta = x \, dy - y \, dx$ formu $\mathbb{R}^2$ üzerinde kapalı mıdır? Onun $S^1$'e geri çekmesi tam mıdır?

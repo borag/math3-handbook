@@ -1,7 +1,7 @@
 ---
 title: Cins ve yüzeylerin sınıflandırılması
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/05-ggb-genus.md
-source_hash: "a288b59f"
+source_hash: "5e159302"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Her $g \ge 1$ için $\mathbb{R}^3$ içinde cinsi $g$ olan bir $\Sigma_g$ yüzeyi
 Cinsi $0$, $1$, $2$ ve $3$ olan kapalı yüzeyler. Her deliğin iç duvarındaki koyu şerit bir kulptur. Kulplar çıkarılınca her yüzey $2g$ delikli bir küre olur. Her yüzeyin altında Euler karakteristiği $2 - 2g$ ve toplam eğriliği $4\pi(1 - g)$ yazılıdır.
 :::
 
-::: proposition prop:ggb-genus-chi (Cins ve Euler karakteristiği)
+::: proposition prop:ggb-genus-chi (Cins ve Euler karakteristiği) {lean="none: this library has only the last formula from the Gauss-Bonnet theorem, not the Euler characteristic of a surface of genus g"}
 Cinsi $g$ olan kompakt ve bağlantılı bir yüzeyde $\chi(S) = 2 - 2g$ olur. Yani cins $S$ tarafından belirlenir ve
 $$ \iint_S K\,dA = 4\pi(1 - g) . $$ {#eq:ggb-genus-total}
 :::
@@ -47,14 +47,11 @@ $$ \iint_S K\,dA = 4\pi(1 - g) . $$ {#eq:ggb-genus-total}
 @thm:ggb-chi-invariant ve @ex:ggb-chi-values örneğinin 4. maddesi gereğince her $H_i$ kulbu için $\chi(H_i) = \chi(Z) = 0$'dır. $S$'nin geri kalan $P$ kısmı için, @thm:ggb-chi-invariant ve @eq:ggb-holes gereğince $\chi(P) = \chi(P_{2g}) = 2 - 2g$'dir. Kulpları $P$'ye teker teker yapıştırın. Her kulp, geri kalanla pürüzsüz olan iki sınır eğrisi boyunca buluşur. @lem:ggb-gluing gereğince her adım $0$ ekler, dolayısıyla $\chi(S) = 2 - 2g$ olur. O zaman $g = (2 - \chi(S))/2$ yalnızca $S$'ye bağlıdır ve @thm:ggb-gauss-bonnet, @eq:ggb-genus-total eşitliğini verir.
 :::
 
-::: lean prop:ggb-genus-chi
-:::
-
 @sec:ggb-discrete kısmındaki voksel yüzeylerin sayımları, ağlar için aynı yasayı gösterir. Üçgenlerin bir sayımı, bir kulbun neden $2$'ye mal olduğunu gösterir. Üçgenlenmiş bir yüzeyden birbirine değmeyen iki üçgeni çıkarın ve sınırlarını, bir prizmanın yan yüzü gibi altı üçgenden oluşan bir tüple birleştirin. Tüp köşe eklemez, tüp boyunca $3$ ayrıt ve $3$ köşegen ekler, $2$ üçgen giderken $6$ üçgen ekler. Böylece $V - E + F$ değeri $0 - 6 + 4 = -2$ kadar değişir.
 
 ## Sınıflandırma
 
-Her kompakt yüzey kulplu bir küre midir? Evet, ve bu önermeye **kompakt yüzeylerin sınıflandırılması** (classification of compact surfaces) denir. Bu sonuç on dokuzuncu yüzyılda, diğerlerinin yanı sıra Möbius [@mobius1863] tarafından bulundu. Teoremi söylüyoruz, ispatı G5 cildindedir.
+Her kompakt yüzey kulplu bir küre midir? Evet, ve bu önermeye **kompakt yüzeylerin sınıflandırılması** (classification of compact surfaces) denir. Bu sonuç on dokuzuncu yüzyılda, diğerlerinin yanı sıra Möbius [@mobius1863] tarafından bulundu. Teoremi ispatsız söylüyoruz. G5 cildi böyle yüzeylerin homeomorf olduğunu ispatlar (@cor:cw-distinct-surfaces). G9 cildi bunların difeomorf olduğunu ispatlar (@thm:hndl-surfaces).
 
 ::: theorem thm:ggb-classification (Kompakt yüzeylerin sınıflandırılması)
 $\mathbb{R}^3$ içindeki her kompakt ve bağlantılı yüzeyin $g \ge 0$ olan bir cinsi vardır. $\mathbb{R}^3$ içindeki iki kompakt ve bağlantılı yüzey ancak ve ancak aynı cinse, ya da buna denk olarak aynı Euler karakteristiğine sahipse difeomorftur.

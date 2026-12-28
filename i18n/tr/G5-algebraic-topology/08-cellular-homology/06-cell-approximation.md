@@ -1,7 +1,7 @@
 ---
 title: "Hücresel yaklaşım"
 source: content/G5-algebraic-topology/08-cellular-homology/06-cell-approximation.md
-source_hash: "57e197b7"
+source_hash: "452cf51f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ CW kompleksleri arasındaki bir dönüşüm hücreleri herhangi bir biçimde kes
 
 ::: definition def:cell-cellular-map (Hücresel dönüşüm)
 $X$ ve $Y$ CW kompleksleri olsun. Her $n \ge 0$ için $f(X^n) \subseteq Y^n$ olan bir $f \colon X \to Y$ dönüşümüne **hücresel dönüşüm** (cellular map) denir.
+:::
+
+::: lean def:cell-cellular-map
 :::
 
 $\mathbb{R}P^k \to \mathbb{R}P^n$ içerme dönüşümü hücreseldir, @sec:cell-computations kısmındaki $M_g \to M_h$ sıkıştırma dönüşümü de öyledir. Değeri bir köşe olan sabit bir dönüşüm hücreseldir. $S^1$'in $0$ olmayan bir açıyla dönmesi, tek köşeli yapı için hücresel değildir, çünkü köşeyi açık $1$-hücrenin içine taşır.

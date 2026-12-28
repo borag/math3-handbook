@@ -1,7 +1,7 @@
 ---
 title: İlk örnekler
 source: content/G4-manifolds/01-smooth-manifolds/04-smf-examples.md
-source_hash: "26f73e1b"
+source_hash: "dc2a2359"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $SO(3)$ grubu $\mathrm{GL}_3(\mathbb{R})$ içinde yer alır ama orada açık de�
 
 ## Grafikler
 
-::: proposition prop:smf-graph-charts (Pürüzsüz dönüşümlerin grafikleri) {lean="none: this library has not stated it yet"}
+::: proposition prop:smf-graph-charts (Pürüzsüz dönüşümlerin grafikleri)
 $U \subseteq \mathbb{R}^n$ açık ve $f \colon U \to \mathbb{R}^k$ pürüzsüz olsun. Grafiği
 $$ \Gamma(f) = \{ (\mathbf{x}, f(\mathbf{x})) : \mathbf{x} \in U \} \subseteq \mathbb{R}^{n+k} $$
 alt uzay topolojisiyle topolojik bir $n$-manifolddur ve tek haritalı $\pi(\mathbf{x}, \mathbf{y}) = \mathbf{x}$ atlası onun pürüzsüz bir atlasıdır.
@@ -45,6 +45,9 @@ alt uzay topolojisiyle topolojik bir $n$-manifolddur ve tek haritalı $\pi(\math
 
 ::: proof
 $\Gamma(f)$, $\mathbb{R}^{n+k}$'nin bir alt uzayı olarak Hausdorff ve ikinci sayılabilirdir. $\pi \colon \Gamma(f) \to U$ dönüşümü doğrusal bir dönüşümün kısıtlamasıdır, bu yüzden süreklidir. Birebir ve örtendir ve tersi $\mathbf{x} \mapsto (\mathbf{x}, f(\mathbf{x}))$'tir. Bu ters, $f$ sürekli olduğu için süreklidir. Yani $\pi$, $U$ açık kümesi üzerine bir homeomorfizmadır ve $\Gamma(f)$ yerel Öklidyendir. Tek haritalı bir atlas pürüzsüzdür.
+:::
+
+::: lean prop:smf-graph-charts
 :::
 
 $S^2$'nin üst yarım küresi $\{ z > 0 \}$, açık birim disk üzerinde $f(x, y) = \sqrt{1 - x^2 - y^2}$ fonksiyonunun grafiğidir. Demek ki @sec:smf-four-examples içindeki grafik haritaları bu türden haritalardır.
@@ -88,12 +91,15 @@ $$ (\gamma_i^\pm)^{-1}(u^1, \dots, u^n) = \big( u^1, \dots, u^{i-1}, \ \pm\sqrt{
 
 İki atlasın ortak bir özelliği vardır. Her harita, $\mathbb{R}^{n+1}$'nin bir açık kümesi üzerindeki pürüzsüz bir dönüşümün $S^n$'ye kısıtlamasıdır ve her ters harita, $\mathbb{R}^{n+1}$'e giden bir dönüşüm olarak pürüzsüzdür. Uyumluluk için bu yeterlidir.
 
-::: lemma lem:smf-ambient-charts (Çevreleyen uzaydan gelen haritalar) {lean="none: this library has not stated it yet"}
+::: lemma lem:smf-ambient-charts (Çevreleyen uzaydan gelen haritalar)
 $M \subseteq \mathbb{R}^N$, alt uzay topolojisiyle topolojik bir $n$-manifold olsun. $(U, \varphi)$ ve $(V, \psi)$, $\varphi^{-1}$ ve $\psi^{-1}$ dönüşümleri $\mathbb{R}^N$'ye giden dönüşümler olarak pürüzsüz olan, $M$'nin haritaları olsun. Ayrıca $\varphi$ ve $\psi$, $\mathbb{R}^N$'nin $O_\varphi \supseteq U$ ve $O_\psi \supseteq V$ açık kümelerinde tanımlı pürüzsüz $\Phi$ ve $\Psi$ dönüşümlerinin kısıtlamaları olsun. O zaman iki harita pürüzsüz uyumludur.
 :::
 
 ::: proof
 $\varphi(U \cap V)$ açık kümesi üzerinde $\psi \circ \varphi^{-1} = \Psi \circ \varphi^{-1}$ olur, çünkü $\varphi^{-1}$ değerlerini $U \cap V \subseteq O_\psi$ içinde alır. Bu, pürüzsüz dönüşümlerin bileşkesidir, dolayısıyla pürüzsüzdür. Öbür geçiş dönüşümü için iki haritanın yerini değiştirin.
+:::
+
+::: lean lem:smf-ambient-charts
 :::
 
 ::: theorem thm:smf-sphere (Küre üzerinde tek pürüzsüz yapı) {lean="none: Mathlib has the stereographic atlas of the sphere, but not the graph charts"}

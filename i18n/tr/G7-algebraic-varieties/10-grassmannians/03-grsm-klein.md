@@ -1,7 +1,7 @@
 ---
 title: "Klein kuadriği"
 source: content/G7-algebraic-varieties/10-grassmannians/03-grsm-klein.md
-source_hash: "b737af6a"
+source_hash: "c1b010d5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,13 +16,10 @@ Herhangi iki $p, p' \in k^6$ vektörü için sağ tarafı $B(p, p')$ ile göster
 $$ B(p, p') = Q(p + p') - Q(p) - Q(p') , \qquad B(p, p) = 2Q(p) . $$ {#eq:grsm-polar}
 Demek ki $B$, $Q$'ya ait olan simetrik çift doğrusal formdur. Karakteristik $2$ ise her $p$ için $B(p, p) = 0$'dır. Bu nedenle $2$'ye bölmeyiz ve $Q$ ile $B$'yi birbirinden ayrı tutarız.
 
-::: proposition prop:grsm-klein (Klein kuadriği)
+::: proposition prop:grsm-klein (Klein kuadriği) {lean="none: this library has only one inclusion of part 1, not the equality and the other parts"}
 1. $\mathrm{Gr}(2, 4) = V(Q) \subset \mathbb{P}^5$'tir ve $V(Q)$, her karakteristikte, boyutu $4$ olan pürüzsüz bir hiperyüzeydir.
 2. $\mathbb{P}^3$ içinde, Plücker koordinatları $p$ ve $p'$ olan $L$ ve $L'$ doğruları ancak ve ancak $B(p, p') = 0$ ise kesişir ya da eşittir.
 3. $\mathbb{P}^3$'ün bir $a$ noktası ve bir $h$ düzlemi için $\Pi_a$, $a$'dan geçen doğruların kümesi, $\Pi_h$ de $h$ içindeki doğruların kümesi olsun. Bu kümeler $\mathbb{P}^5$ içinde, $V(Q)$ içinde bulunan düzlemlerdir ve $V(Q)$ içinde bulunan her düzlem bunlardan biridir.
-:::
-
-::: lean prop:grsm-klein
 :::
 
 $V(Q)$ hiperyüzeyine **Klein kuadriği** (Klein quadric) denir. 3. maddenin ispatı, $\mathbb{P}^5$'in hangi doğrularının onun içinde bulunduğunu da gösterir. Bir $h$ düzlemindeki bir $a$ noktası için *$(a, h)$ doğru demeti*, $a$'dan geçen ve $h$ içinde bulunan doğruların $\Pi_a \cap \Pi_h$ kümesidir. @fig:grsm-klein bir doğru demetini, @fig:grsm-planes ise iki tür düzlemi gösterir.

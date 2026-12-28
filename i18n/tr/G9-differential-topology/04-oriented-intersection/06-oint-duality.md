@@ -1,7 +1,7 @@
 ---
 title: İntegral olarak kesişimler
 source: content/G9-differential-topology/04-oriented-intersection/06-oint-duality.md
-source_hash: "945c11c2"
+source_hash: "fcea0b11"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ $$ S \cdot T = \int_S \eta_T = \int_M \eta_S \wedge \eta_T . $$ {#eq:oint-inters
 :::
 
 ::: proof
-Madde 2, $S$'nin içerme dönüşümü için madde 1'den ve $\omega = \eta_T$ için @prop:oint-dual-form önermesinden elde edilir. Madde 1'de her iki taraf yalnızca $f$'nin homotopi sınıfına bağlıdır: sağ taraf için bu, @thm:drc-homotopy-invariance ve Stokes teoremi gereğincedir. Bu yüzden $f \pitchfork T$ ve $f^{-1}(T) = \{x_1, \dots, x_r\}$ olsun.
+Madde 2, $S$'nin içerme dönüşümü için madde 1'den ve $\omega = \eta_T$ için @prop:oint-dual-form önermesinden elde edilir. Madde 1'de her iki taraf yalnızca $f$'nin homotopi sınıfına bağlıdır: sağ taraf için bu, @thm:drc-homotopy-invariance ve Stokes teoremi gereğincedir. Bu yüzden $f \pitchfork T$ ve $f^{-1}(T) = \{x_1, \dots, x_m\}$ olsun.
 
 *İnce bir tüp alabiliriz.* $r \in (0, 1]$ için $\tau_r$, $\tau$'nun $v \mapsto v/r$ altındaki geri çekmesi olsun. Bu, $|v| \geq rc'$ için $0$ olan bir Thom formudur. $1 \leq t \leq 1/r$ için $v \mapsto tv$ dönüşümleri bir homotopidir ve $\tau$'nun bunlar altındaki geri çekmeleri $|v| \geq c'$ için $0$'dır. Böylece $\tau_r - \tau = d\beta$ olur; burada $\beta$ da $|v| \geq c'$ için $0$'dır. Dolayısıyla $\eta_T$'nin sınıfı ve $f^*\eta_T$'nin integrali $r$'ye bağlı değildir.
 
@@ -95,7 +95,7 @@ $e(E) \neq 0$ olan bir demetin sıfırsız bir kesiti yoktur. $E$'nin yönlendir
 ::: example ex:oint-clutching (Küre üzerindeki demetler)
 $E_{R_m}$, @def:vbd-clutching tanımındaki, $S^2$ üzerinde yapıştırma fonksiyonu $R_m(\theta)$, yani $m\theta$ kadar dönme olan demet olsun. Geçiş matrislerinin determinantları pozitiftir, bu yüzden iki aşikârlaştırma onu yönlendirir. $S^2$'nin yönlendirmesi, yuvarın sınırı olarak aldığı yönlendirme olsun. O zaman güney kutbundan izdüşüm olan $\varphi_S$ haritası yönlendirmeyi korur, $\varphi_N$ ise ters çevirir.
 
-Kürenin alt yarısı olan $|\varphi_N| \leq 1$ diski üzerinde sabit $\mathbf{e}_1$ kesitini alalım. Ekvator üzerinde öbür aşikârlaştırma bu kesiti $R_m(\theta)\mathbf{e}_1$ olarak gösterir; bu da $e^{im\theta}$ karmaşık sayısıdır. Orada iki haritanın $\theta$ açısı aynıdır. Karmaşık sayı olarak $v = \varphi_S(p)$ olsun. $m \geq 0$ için $v^m$ fonksiyonu, $m < 0$ için $\bar{v}^{|m|}$ fonksiyonu kesiti $|v| \leq 1$ diski üzerinde devam ettirir. Tek sıfır kuzey kutbudur ve küçük bir çember üzerinde derecesi $m$'dir. Onu yozlaşmamış sıfırlara ayırırsak @lem:oint-direction şunu verir:
+Kürenin alt yarısı olan $|\varphi_N| \leq 1$ diski üzerinde sabit $\mathbf{e}_1$ kesitini alalım. Ekvator üzerinde öbür aşikârlaştırma bu kesiti $R_m(\theta)\mathbf{e}_1$ olarak gösterir; bu da $e^{im\theta}$ karmaşık sayısıdır. Orada iki haritanın $\theta$ açısı aynıdır. Karmaşık sayı olarak $v = \varphi_S(p)$ olsun. $m \geq 0$ için $v^m$ fonksiyonu, $m < 0$ için $\bar{v}^{|m|}$ fonksiyonu kesiti $|v| \leq 1$ diski üzerinde devam ettirir. $m = 0$ için sıfır yoktur ve sayı $0$'dır. $m \neq 0$ için tek sıfır kuzey kutbudur ve küçük bir çember üzerinde derecesi $m$'dir. Onu yozlaşmamış sıfırlara ayırırsak @lem:oint-direction şunu verir:
 $$ e(E_{R_m}) = m . $$ {#eq:oint-clutching}
 *Teğet demet.* @eq:vbd-ts2-clutching gereğince koordinat çatıları, determinantı $-1$ olan bir matrisle yapıştırılır, çünkü $\varphi_N$ yönlendirmeyi ters çevirir. $\varphi_N$'nin ikinci çatı vektörünü yansıtalım. Bu, ikinci sütunu $-1$ ile çarpar ve sonuç $-R_2(\theta)$, yani $2\theta + \pi$ kadar dönmedir. Dolanım sayısı $2$'dir, bu yüzden $e(TS^2) = 2$ olur. Bu, yükseklik alanının indislerinin toplamıdır.
 :::

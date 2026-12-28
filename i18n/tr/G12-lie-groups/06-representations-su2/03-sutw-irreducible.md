@@ -1,7 +1,7 @@
 ---
 title: "V_m temsilleri"
 source: content/G12-lie-groups/06-representations-su2/03-sutw-irreducible.md
-source_hash: "2f7dfb04"
+source_hash: "96330558"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ $V_m$ üzerinde, $p_0, \dots, p_m$'yi bir ortonormal taban yapan iç çarpım $S
 $\rho$ dönüşümünü sabitleriz. $(x, y, z) \in \mathbb{R}^3$ noktasına şu matris karşılık gelir:
 $$ M(x, y, z) = \begin{pmatrix} iz & -y + ix \\ y + ix & -iz \end{pmatrix} \in \mathfrak{su}(2) , \qquad M(\rho(g)v) = g\,M(v)\,g^{-1} . $$ {#eq:sutw-rotation}
 Bu, sanal kuaterniyonların sağ elli $-k, j, i$ ortonormal tabanı için @thm:lgp-su2-so3 teoremindeki dönüşümdür: $M(x, y, z)$, @eq:lgp-quaternion-matrix içinde $-xk + yj + zi$ kuaterniyonunun matrisidir. Demek ki $\cos\frac\theta2 + \sin\frac\theta2\,\mathbf{n}$, $\mathbf{n}$ çevresinde $\theta$ açılı dönmeye gider. Özel olarak
-$$ d(t) \mapsto \text{açısı } 2t \text{ olan, } z\text{ ekseni çevresindeki dönme} , \qquad r(\beta) = \begin{pmatrix} \cos\frac\beta2 & -\sin\frac\beta2 \\ \sin\frac\beta2 & \cos\frac\beta2 \end{pmatrix} \mapsto \text{açısı } \beta \text{ olan, } y\text{ ekseni çevresindeki dönme} . $$ {#eq:sutw-turns}
+$$ \begin{aligned} d(t) &\mapsto \text{açısı } 2t \text{ olan, } z\text{ ekseni çevresindeki dönme} , \\ r(\beta) = \begin{pmatrix} \cos\frac\beta2 & -\sin\frac\beta2 \\ \sin\frac\beta2 & \cos\frac\beta2 \end{pmatrix} &\mapsto \text{açısı } \beta \text{ olan, } y\text{ ekseni çevresindeki dönme} . \end{aligned} $$ {#eq:sutw-turns}
 
 ::: pitfall pit:sutw-half-angle (2 çarpanı)
 $d(t)$'nin $t$ parametresi, dönmenin $\theta = 2t$ açısının yarısıdır. Demek ki $d(t)$, $p_j$ üzerinde $e^{i(m - 2j)t} = e^{i(m/2 - j)\theta}$ ile etki eder ve $m/2 - j$ ancak ve ancak $m$ çift sayıysa tam sayıdır.

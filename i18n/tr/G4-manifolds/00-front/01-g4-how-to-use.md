@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/G4-manifolds/00-front/01-g4-how-to-use.md
-source_hash: "4620674a"
+source_hash: "59ee69cf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Her bölüm aynı parçalardan oluşur.
 8. Notlar, özet ve alıştırmalar. Notlar fikirlerin tarihini, sonraki matematikte nereye vardıklarını ve başka kitapları anlatır.
 9. Dört basamaklı bir merdiven üzerinde alıştırmalar. Bir yıldız (★), bir kısmın doğrudan kullanımıdır. İki yıldız (★★), bir yöntem seçimi ya da iki kısmın birlikte kullanımı gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bazılarında ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir. Her alıştırmanın, bölümünün sonunda bir çözümü ya da ipucu vardır.
 
-Bu kitapta Lean kodu içeren kutular yoktur. Lean kütüphanesi Mathlib'de pürüzsüz manifoldlar, teğet uzaylar, Lie grupları ve bir vektör uzayının açık kümeleri üzerinde dış türev vardır, bu yüzden bu kitabın birçok tanımının biçimsel bir sürümü vardır. Her bölümde, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean'de bir alıştırma vardır. F1, Bölüm 12 Lean okumayı öğretir.
+Bu kitabın birçok ifadesinin ardından “Lean'de” adlı kutular gelir. Böyle bir kutu, ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Lean kütüphanesi Mathlib'de pürüzsüz manifoldlar, teğet uzaylar, Lie grupları ve bir vektör uzayının açık kümeleri üzerinde dış türev vardır, bu yüzden bu kitabın birçok tanımının biçimsel bir sürümü vardır. Her bölümde, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean'de bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean okumayı öğretir.
 
 ## Nasıl okunmalı
 

@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/G17-geometric-group-theory/03-growth/notes.md
-source_hash: "b38ed4e5"
+source_hash: "ef475660"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Gromov, teoremini 1981'de ispatladı [@gromov1981b]. İspatı, Kısım 2.7'deki 
 
 ## Buradan nereye
 
-Bölüm 4 hiperbolik grupları inceler. Bunlar üstel büyümelidir ya da sonludur ya da sanal olarak $\mathbb{Z}$'dir. Bölüm 7, @lem:grow-laplacian ispatındaki eşitsizliği kullanır: üstel altı büyümeli bir grup amenabldır. $A$ operatörü $G$ üzerinde bir rastgele yürüyüşü betimler ve P4 rastgele yürüyüşleri ele alır. N43 yaklaşık grupları ve Breuillard, Green ve Tao'nun teoremini ele alır.
+Bölüm 4 hiperbolik grupları inceler. Bunlar üstel büyümelidir ya da sonludur ya da sanal olarak $\mathbb{Z}$'dir. Bölüm 7, @lem:grow-laplacian ispatındaki eşitsizliği kullanır: üstel altı büyümeli bir grup amenabldır. $A$ operatörü $G$ üzerinde bir rastgele yürüyüşü betimler ve P4 rastgele yürüyüşleri ele alır. D8 yaklaşık grupları, A24 ise Breuillard, Green ve Tao'nun bu gruplar üzerine teoremini ele alır.
 
 ## Başka kitaplar
 

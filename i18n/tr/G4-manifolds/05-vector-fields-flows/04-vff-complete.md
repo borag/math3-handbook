@@ -1,7 +1,7 @@
 ---
 title: Tam alanlar
 source: content/G4-manifolds/05-vector-fields-flows/04-vff-complete.md
-source_hash: "a83d799d"
+source_hash: "28ecd220"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $M$ üzerindeki pürüzsüz bir $X$ vektör alanının her maksimal integral eğ
 
 Bir $X$ alanının desteği, $X_p \ne 0$ olan noktalar kümesinin kapanışıdır.
 
-::: lemma lem:vff-uniform-time (Düzgün bir zaman) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
+::: lemma lem:vff-uniform-time (Düzgün bir zaman)
 $K \subseteq M$ kompakt olsun. $(-\varepsilon, \varepsilon) \times K \subseteq \mathcal{D}$ olacak şekilde bir $\varepsilon > 0$ vardır.
 :::
 
@@ -29,7 +29,10 @@ $K \subseteq M$ kompakt olsun. $(-\varepsilon, \varepsilon) \times K \subseteq \
 @thm:vff-fundamental-flows gereğince $\mathcal{D}$ açıktır ve $\{0\} \times K$ kümesini içerir. Bu yüzden her $p \in K$ için $\mathcal{D}$ içinde $(-\varepsilon_p, \varepsilon_p) \times U_p$ biçiminde bir komşuluk vardır. Sonlu sayıda $U_p$, $K$'yi örter. $\varepsilon$, bunların $\varepsilon_p$ değerlerinin en küçüğü olsun.
 :::
 
-::: theorem thm:vff-compact-complete (Kompakt destek tamlık verir) {lean="none: this library has not stated it yet"}
+::: lean lem:vff-uniform-time
+:::
+
+::: theorem thm:vff-compact-complete (Kompakt destek tamlık verir)
 Kompakt destekli pürüzsüz bir vektör alanı tamdır. Özel olarak, kompakt bir manifold üzerindeki her pürüzsüz vektör alanı tamdır.
 :::
 
@@ -37,6 +40,9 @@ Kompakt destekli pürüzsüz bir vektör alanı tamdır. Özel olarak, kompakt b
 $K$, $X$'in desteği olsun ve @lem:vff-uniform-time içindeki $\varepsilon$'u alın. $p \notin K$ için $X_p = 0$ olur ve $p$ noktasındaki sabit eğri, $\mathbb{R}$ üzerinde bir integral eğrisidir. Böylece $(-\varepsilon, \varepsilon) \times M \subseteq \mathcal{D}$ olur: her maksimal integral eğrisi, her başlangıç noktası çevresinde $|t| < \varepsilon$ için tanımlıdır.
 
 $J_p = (a, b)$ ve $b < \infty$ olsun. $s \in J_p$ ve $s > b - \varepsilon$ olacak şekilde bir $s$ alın ve $q = \theta_s(p)$ olsun. @lem:vff-group-law gereğince $J_q = J_p - s$ olur ve bunun sağ ucu $b - s < \varepsilon$ değerindedir. Ama $J_q \supseteq (-\varepsilon, \varepsilon)$ olmalıdır. Bu bir çelişkidir, dolayısıyla $b = \infty$. Aynı yolla $a = -\infty$ bulunur.
+:::
+
+::: lean thm:vff-compact-complete
 :::
 
 İspat daha fazlasını verir. Bir maksimal integral eğrisinin sonlu bir ucu varsa, eğri bu uca yakınken kompakt bir kümede kalamaz.

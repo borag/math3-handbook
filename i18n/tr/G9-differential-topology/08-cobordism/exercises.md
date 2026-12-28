@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G9-differential-topology/08-cobordism/exercises.md
-source_hash: "adf176c5"
+source_hash: "135033d8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $k \geq 1$ için $\sigma(S^{4k}) = 0$ olduğunu iki yoldan gösterin: tanımdan 
 :::
 
 ::: exercise exr:cobd-handlebody {level=2}
-$V_g$, $1$ indeksli $g$ tane yönlendirilebilir kulp eklenmiş $D^3$ yuvarı olsun. $\partial V_g$'nin bağlantılı ve yönlendirilebilir olduğunu ve $\chi = 2 - 2g$ olduğunu gösterin. Her kapalı yönlendirilmiş yüzeyin böyle bir manifoldun sınırı olduğu sonucuna varın.
+$V_g$, $1$ indeksli $g$ tane yönlendirilebilir kulp eklenmiş $D^3$ yuvarı olsun. $\partial V_g$'nin bağlantılı ve yönlendirilebilir olduğunu ve $\chi = 2 - 2g$ olduğunu gösterin. Her bağlantılı kapalı yönlendirilmiş yüzeyin böyle bir manifoldun sınırı olduğu sonucuna varın.
 :::
 
 ::: exercise exr:cobd-rp-odd {level=2}

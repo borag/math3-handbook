@@ -1,7 +1,7 @@
 ---
 title: Retraksiyonlar ve deformasyon retraksiyonları
 source: content/G5-algebraic-topology/01-homotopy/04-htpy-retraction.md
-source_hash: "3459a24f"
+source_hash: "98dff996"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,16 +14,25 @@ reviewed_by: ""
 $A \subseteq X$ olsun. Her $a \in A$ için $r(a) = a$ olan bir $r \colon X \to A$ dönüşümüne $A$ üzerine bir **alt uzaya retraksiyon** (retraction onto a subspace) denir. Böyle bir dönüşüm varsa $A$, $X$'in bir retraktıdır.
 :::
 
+::: lean def:htpy-retraction
+:::
+
 $i \colon A \to X$ içerme dönüşümüyle koşul $r i = \mathrm{id}_A$ demektir. $X$'in her noktası, sabit dönüşümle $X$'in bir retraktıdır. $S^{n-1}$ küresi, $x \mapsto x / |x|$ ile $\mathbb{R}^n \setminus \{ 0 \}$ kümesinin bir retraktıdır. Her $[a, b]$ kapalı aralığı, $x < a$ noktalarını $a$'ya ve $x > b$ noktalarını $b$'ye gönderen dönüşümle $\mathbb{R}$'nin bir retraktıdır. Sonraki önerme gereğince $[0, 1)$ aralığı $\mathbb{R}$'nin bir retraktı değildir.
 
 ::: proposition prop:htpy-retract-closed (Retraktlar kapalıdır)
 Bir Hausdorff uzayının retraktı kapalıdır.
 :::
 
+::: lean prop:htpy-retract-closed
+:::
+
 İspat @exr:htpy-retract-closed alıştırmasındadır: $A$ retraktı, $r(x) = x$ olan $x$ noktalarının kümesidir. Daha zor bir soru, $S^1$'in $D^2$ diskinin bir retraktı olup olmadığıdır. Bölüm 2 böyle olmadığını gösterir. Dolayısıyla $S^1$'in birim dönüşümü $D^2$'ye genişletilemez ve sıfıra homotop değildir (@prop:htpy-nullhomotopic-extends).
 
 ::: definition def:htpy-deformation-retraction (Deformasyon retraksiyonu)
 $A \subseteq X$ olsun. $H_0 = \mathrm{id}_X$, $H_1(X) \subseteq A$ ve her $a \in A$ ile her $t$ için $H(a, t) = a$ olan bir $H \colon X \times I \to X$ homotopisine $X$'in $A$ üzerine bir **deformasyon retraksiyonu** (deformation retraction) denir. Böyle bir homotopi varsa $A$, $X$'in bir deformasyon retraktıdır.
+:::
+
+::: lean def:htpy-deformation-retraction
 :::
 
 $A$'nın noktaları yalnızca sonda değil, homotopinin tamamı boyunca sabit kalır. Bazı kitaplar buna güçlü deformasyon retraksiyonu der ve daha kısa adı $A$'yı yalnızca $t = 1$ anında sabit tutan homotopi için kullanır.
@@ -34,6 +43,9 @@ $H$, $X$'in $A$ üzerine bir deformasyon retraksiyonu ise $r = H_1$, $A$ üzerin
 
 ::: proof
 $H_1$, $X$'i $A$'ya gönderir ve $A$'nın her noktasını sabit tutar. Bu yüzden bir retraksiyondur ve $r i = \mathrm{id}_A$ olur. $H$ homotopisi $\mathrm{id}_X$'ten $i r$'ye gider.
+:::
+
+::: lean lem:htpy-deformation-equivalence
 :::
 
 @prop:htpy-punctured-space ve @ex:htpy-mobius içindeki ispatlar deformasyon retraksiyonları kurar: $\mathbb{R}^n \setminus \{ 0 \}$'ın $S^{n-1}$ üzerine ve Möbius şeridinin orta çemberi üzerine. @sec:htpy-equivalence içindeki $P$ tarak uzayı için $t \le \tfrac12$ olduğunda $H((x, y), t) = (x, (1 - 2t) y)$ alın; bu, her dişi tabana doğru indirir. $t \ge \tfrac12$ olduğunda $H((x, y), t) = ((2 - 2t) x, 0)$ alın; bu da tabanı $(0, 0)$ noktasına taşır. İki formül de $P$ içinde kalır, $t = \tfrac12$ anında aynı değeri verir ve $(0, 0)$ noktasını sabit tutar. Böylece yapıştırma lemması gereğince $H$, $P$'nin $(0, 0)$ üzerine bir deformasyon retraksiyonudur ve $P$ büzülebilirdir.

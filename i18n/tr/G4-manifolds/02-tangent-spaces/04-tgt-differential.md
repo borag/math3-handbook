@@ -1,7 +1,7 @@
 ---
 title: Koordinatlarda diferansiyel
 source: content/G4-manifolds/02-tangent-spaces/04-tgt-differential.md
-source_hash: "dfdc75c5"
+source_hash: "b8521e69"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Bunu N2'deki zincir kuralıyla karşılaştırın: orada ispat için kalan terim
 
 Diferansiyel açık alt kümelere de uyar. $U \subseteq M$ açıksa $F|_U = F \circ \iota$ ve $d(F|_U)_p = dF_p \circ d\iota_p$ olur. @prop:tgt-open-subset içindeki özdeşleştirme altında $d\iota_p$ birim dönüşümdür, yani $d(F|_U)_p = dF_p$. Bir diferansiyeli $p$ çevresindeki herhangi bir açık kümede hesaplayabiliriz.
 
-::: corollary cor:tgt-dimension (Teğet uzayın boyutu) {lean="none: the proof needs the theorem on the tangent space of Euclidean space, which this library has not stated yet"}
+::: corollary cor:tgt-dimension (Teğet uzayın boyutu)
 $M$ pürüzsüz bir $n$-manifold ve $p \in M$ olsun. O zaman $\dim T_pM = n$.
 :::
 
@@ -53,11 +53,14 @@ $M$ pürüzsüz bir $n$-manifold ve $p \in M$ olsun. O zaman $\dim T_pM = n$.
 $(U, \varphi)$, $p$ noktasında pürüzsüz bir harita olsun. @prop:tgt-composition gereğince $\varphi \colon U \to \varphi(U)$ bir difeomorfizmadır, dolayısıyla @thm:tgt-chain-rule gereğince $d\varphi_p \colon T_pU \to T_{\varphi(p)}\varphi(U)$ bir izomorfizmadır. Birinci uzay @prop:tgt-open-subset gereğince $T_pM$'dir ve ikincisinin boyutu @thm:tgt-basis gereğince $n$'dir.
 :::
 
+::: lean cor:tgt-dimension
+:::
+
 ## Öklid uzayları arasındaki diferansiyeller
 
 Açık bir $U \subseteq \mathbb{R}^n$ kümesi için, @thm:tgt-basis yardımıyla $T_{\mathbf{a}}U$ uzayını $\mathbb{R}^n$ ile özdeşleştiririz: $\mathbf{v}$ vektörü $D_{\mathbf{v}}|_{\mathbf{a}}$ türetmesinin yerine geçer. Bu özdeşleştirme altında $dF_{\mathbf{a}}$ nedir?
 
-::: proposition prop:tgt-jacobian (Diferansiyel Jacobi matrisidir) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
+::: proposition prop:tgt-jacobian (Diferansiyel Jacobi matrisidir)
 $U \subseteq \mathbb{R}^n$ ve $V \subseteq \mathbb{R}^m$ açık olsun ve $F \colon U \to V$ pürüzsüz olsun. O zaman şu eşitlik vardır:
 $$ dF_{\mathbf{a}}\Big( \frac{\partial}{\partial x^j}\Big|_{\mathbf{a}} \Big) = \sum_{i=1}^m \frac{\partial F^i}{\partial x^j}(\mathbf{a}) \, \frac{\partial}{\partial y^i}\Big|_{F(\mathbf{a})} . $$ {#eq:tgt-jacobian}
 Yani koordinat türetmelerinin tabanlarında $dF_{\mathbf{a}}$ dönüşümünün matrisi $\big( \partial F^i/\partial x^j(\mathbf{a}) \big)$ [[jacobian-matrix|Jacobi matrisi]]dir ve $\mathbf{w} = DF(\mathbf{a})\mathbf{v}$ olmak üzere $dF_{\mathbf{a}}(D_{\mathbf{v}}) = D_{\mathbf{w}}$ olur; burada $DF(\mathbf{a})$, N2'deki [[total-derivative|tam türev]]dir.
@@ -65,6 +68,9 @@ Yani koordinat türetmelerinin tabanlarında $dF_{\mathbf{a}}$ dönüşümünün
 
 ::: proof
 @eq:tgt-basis gereğince, $dF_{\mathbf{a}}(\partial/\partial x^j|_{\mathbf{a}})$ içinde $\partial/\partial y^i$'nin katsayısı, onun $y^i$ koordinat fonksiyonu üzerindeki değeridir. Bu değer $\partial/\partial x^j|_{\mathbf{a}} (y^i \circ F) = \partial F^i/\partial x^j(\mathbf{a})$'dir.
+:::
+
+::: lean prop:tgt-jacobian
 :::
 
 Yani Öklid uzaylarının açık kümeleri için yeni bir şey yoktur: diferansiyel tam türevdir. Fark, $dF_p$'nin artık her manifold üzerinde anlamlı olmasıdır.
@@ -115,7 +121,7 @@ Yani $dF_I$'nin matrisi $\begin{pmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \end{pmatrix}$'
 
 $p$ noktasındaki iki harita, $T_pM$'nin iki tabanını verir. Bunlar birbiriyle nasıl ilişkilidir? @eq:tgt-differential-coordinates denklemini birim dönüşüme uygulayın: kaynakta $\varphi = (x^i)$ haritasını, hedefte $\tilde{\varphi} = (\tilde{x}^j)$ haritasını alın. Yerel temsilci, $\tilde{\varphi} \circ \varphi^{-1}$ geçiş dönüşümüdür.
 
-::: proposition prop:tgt-change-of-coordinates (Koordinat değişimi kuralı) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
+::: proposition prop:tgt-change-of-coordinates (Koordinat değişimi kuralı)
 $(x^i)$ ve $(\tilde{x}^j)$, $p$ noktasındaki iki pürüzsüz haritanın koordinatları olsun. O zaman şu eşitlik vardır:
 $$ \frac{\partial}{\partial x^i}\Big|_p = \sum_{j=1}^n \frac{\partial \tilde{x}^j}{\partial x^i}(p) \, \frac{\partial}{\partial \tilde{x}^j}\Big|_p , $$ {#eq:tgt-change-basis}
 burada $\partial \tilde{x}^j/\partial x^i(p)$, $\tilde{\varphi} \circ \varphi^{-1}$ geçiş dönüşümünün $\varphi(p)$ noktasındaki kısmi türevidir. $v \in T_pM$ vektörünün bileşenleri şöyle değişir:
@@ -124,6 +130,9 @@ $$ \tilde{v}^j = \sum_{i=1}^n \frac{\partial \tilde{x}^j}{\partial x^i}(p) \, v^
 
 ::: proof
 Birinci formül, $M$'nin birim dönüşümü için @eq:tgt-differential-coordinates denklemidir. İkincisi için @eq:tgt-components gereğince $\tilde{v}^j = v(\tilde{x}^j)$'dir. $v = \sum_i v^i \, \partial/\partial x^i|_p$ yazın ve @eq:tgt-coordinate-vector denklemini $f = \tilde{x}^j$ için uygulayın.
+:::
+
+::: lean prop:tgt-change-of-coordinates
 :::
 
 @eq:tgt-change-components kuralı, @sec:tgt-velocities kısmındaki ikinci yoldur: bir teğet vektörün her haritada bir bileşen vektörü vardır ve bunlar geçiş dönüşümünün Jacobi matrisiyle değişir. Fizikteki eski kontravaryant vektör tanımı budur.
@@ -155,12 +164,15 @@ Bu vektör fonksiyonlara $\gamma'(t_0) f = (f \circ \gamma)'(t_0)$ ile etki eder
 
 $(x^i)$ haritasında eğrinin bileşenleri $\hat{\gamma}^i = x^i \circ \gamma$'dir ve @eq:tgt-differential-coordinates, $\gamma'(t_0) = \sum_i (\hat{\gamma}^i)'(t_0) \, \partial/\partial x^i|_{\gamma(t_0)}$ verir. $M$, $\mathbb{R}^n$'nin açık bir kümesiyse bu, N1 ve N2'deki olağan hız vektörüdür.
 
-::: proposition prop:tgt-velocity-derivation (Her teğet vektör bir hızdır) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
+::: proposition prop:tgt-velocity-derivation (Her teğet vektör bir hızdır)
 $v \in T_pM$ olsun. $\gamma(0) = p$ ve $\gamma'(0) = v$ olan pürüzsüz bir $\gamma \colon (-\delta, \delta) \to M$ eğrisi vardır. $F \colon M \to N$ pürüzsüz ise $(F \circ \gamma)'(0) = dF_p(v)$ olur.
 :::
 
 ::: proof
 $(U, \varphi)$, $p$ noktasında bir harita ve $\hat{\mathbf{v}} = (v(x^1), \dots, v(x^n))$, $v$'nin bileşenleri olsun. $\lvert t \rvert < \delta$ için $\varphi(p) + t\hat{\mathbf{v}} \in \varphi(U)$ olacak biçimde $\delta > 0$ seçin ve $\gamma(t) = \varphi^{-1}\big( \varphi(p) + t\hat{\mathbf{v}} \big)$ olsun. Bileşenleri $\hat{\gamma}^i(t) = x^i(p) + t v^i$'dir ve türevleri $v^i$'dir, bu yüzden @eq:tgt-components gereğince $\gamma'(0) = v$ olur. Son ifade zincir kuralıdır: $(F \circ \gamma)'(0) = d(F \circ \gamma)_0(d/dt) = dF_p\big( \gamma'(0) \big)$.
+:::
+
+::: lean prop:tgt-velocity-derivation
 :::
 
 Yani @sec:tgt-velocities kısmındaki ilk yol da $T_pM$'yi verir. $p$'den geçen iki eğri, ancak ve ancak bileşenlerinin $0$'daki türevleri bir haritada, dolayısıyla her haritada aynıysa aynı türetmeyi tanımlar.

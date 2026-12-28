@@ -1,7 +1,7 @@
 ---
 title: Sıra ve dualite
 source: content/G9-differential-topology/07-handle-decompositions/04-hndl-order.md
-source_hash: "cd3f1efc"
+source_hash: "0e04a71d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Dolayısıyla bağlantılı kapalı bir manifoldun bir 0-kulplu ve bir $n$-kulpl
 @ex:hndl-ball-pair örneğindeki işlemin, yuvarın yerinde genel bir manifold bulunan hâlinin bir adı vardır. $W_1$ ve $W_2$, sınırları bağlantılı olan bağlantılı $n$-manifoldlar ise, $\partial W_1$'i $\partial W_2$'ye bağlayan bir 1-kulp $W_1 \natural W_2$ *sınır bağlantılı toplamını* verir. Yönlendirilmiş manifoldlar için 1-kulp, sonuç yönlendirilmiş olacak şekilde yapıştırılır. $\partial W_1$ ve $\partial W_2$ için @thm:tubn-disc gereğince bu toplam yerlere bağlı değildir ve $n \geq 3$ için $\partial(W_1 \natural W_2) = \partial W_1 \# \partial W_2$ olur. Örnek, $W \natural D^n \cong W$ olduğunu söyler.
 
 ::: example ex:hndl-solid ($g$ tüplü bir yuvar)
-$W$, bir 0-kulba ve $1$ indeksli $g$ kulba ayrışımı olan bağlantılı kompakt bir 3-manifold olsun ve $W$ yönlendirilebilir olsun. O zaman $W$, $g$ ile belirlenir. Yapıştırma bölgeleri $S^2$ içinde $2g$ ayrık disktir. $\varphi$ ve $\varphi'$, yönlendirilmiş manifoldlar için böyle iki yapıştırma dönüşümleri kümesi olsun. @thm:tubn-disc gereğince $\varphi$'nin ilk diskini $\varphi'$'nin ilk diskine taşırız. Kapalı bir diski çıkarırsak bir yüzey bağlantılı kalır, çünkü bir difeomorfizma farkıyla bu disk bir haritadaki küçük yuvarlak bir disktir (@cor:tubn-disc-complement). Bu yüzden ilk diskin tümleyeninde, ilk diski oynatmadan ikinci diski yerine taşırız ve böyle devam ederiz. Disk teoreminin yönlendirmeler üzerine de bir koşulu vardır. @lem:hndl-side lemmasının 5. maddesi gereğince her 1-kulbun iki ayağından biri yönlendirmeyi korur, diğeri tersine çevirir. $D^2$'nin her iki ayakta birden yansıması sonucu değiştirmez. Bu yüzden hem $\varphi$ hem $\varphi'$ için her kulbun ilk ayağının yönlendirmeyi koruduğunu varsayabiliriz. O zaman koşul sağlanır. Dolayısıyla $W$, $\mathbb{R}^3$ içinde $g$ cinsli bir yüzeyin sınırladığı bölge olan $V_g$ *kulplu cismidir* ve $\partial V_g$ bu yüzeydir. $g = 1$ için bu, $D^2 \times S^1$ dolu simididir.
+$W$, bir 0-kulba ve $1$ indeksli $g$ kulba ayrışımı olan bağlantılı kompakt bir 3-manifold olsun ve $W$ yönlendirilebilir olsun. O zaman $W$, $g$ ile belirlenir. Yapıştırma bölgeleri $S^2$ içinde $2g$ ayrık disktir. $\varphi$ ve $\varphi'$, yönlendirilmiş manifoldlar için böyle iki yapıştırma dönüşümleri kümesi olsun. @thm:tubn-disc gereğince $\varphi$'nin ilk diskini $\varphi'$'nin ilk diskine taşırız. Kapalı bir diski çıkarırsak bir yüzey bağlantılı kalır, çünkü bir difeomorfizma farkıyla bu disk bir haritadaki küçük yuvarlak bir disktir (@cor:tubn-disc-complement). Bu yüzden ilk diskin tümleyeninde, ilk diski oynatmadan ikinci diski yerine taşırız ve böyle devam ederiz. Disk teoreminin yönlendirmeler üzerine de bir koşulu vardır. @lem:hndl-side lemmasının 5. maddesi gereğince her 1-kulbun iki ayağından biri yönlendirmeyi korur, diğeri tersine çevirir. $D^2$'nin her iki ayakta birden yansıması sonucu değiştirmez. Bu yüzden hem $\varphi$ hem $\varphi'$ için her kulbun ilk ayağının yönlendirmeyi koruduğunu varsayabiliriz. O zaman koşul sağlanır. Dolayısıyla $W$, $\mathbb{R}^3$ içinde sınırı $g$ cinsli standart, düğümlenmemiş yüzey olan sınırlı bölge, yani $V_g$ *kulplu cismidir* ve $\partial V_g$ bu yüzeydir. $g = 1$ için bu, $D^2 \times S^1$ dolu simididir.
 :::
 
 ::: check chk:hndl-order

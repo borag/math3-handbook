@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/G9-differential-topology/11-immersions-h-principle/notes.md
-source_hash: "97220d4b"
+source_hash: "f7726115"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Phillips, açık manifoldların batırmaları üzerine teoremi 1967'de ispatlad�
 
 ## Buradan nereye
 
-Düzlem eğrilerinin dönme sayısı G3'ün de konusudur; orada eğrilikle birlikte incelenir. G10 izometrik gömmelere geri döner. Orada pürüzsüz durum, @thm:hpri-nash-kuiper ile verilen $C^1$ durumunun esnek olduğu birçok durumda katıdır. G36, esnek ve katı problemler arasındaki sınırı ele alır; ana alanı simplektik manifoldlar ve kontakt manifoldlardır.
+Düzlem eğrilerinin dönme sayısı G3'ün de konusudur; orada eğrilikle birlikte incelenir. G3, Bölüm 12'de yüzeylerin izometrik gömmelerini de ele alır. Orada pürüzsüz durum, @thm:hpri-nash-kuiper ile verilen $C^1$ durumunun esnek olduğu birçok durumda katıdır. G36, esnek ve katı problemler arasındaki sınırı ele alır; ana alanı simplektik manifoldlar ve kontakt manifoldlardır.
 
 Bu kitapta bu bölüm bir uç noktadır: Bölüm 9 ve 10 onu kullanmaz. Eliashberg ve Mishachev'in kitabındaki, h-ilkesinin holonomik yaklaşımla ispatı, @sec:hpri-flexible kısmındaki teoremlere giden ikinci bir yoldur.
 

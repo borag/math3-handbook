@@ -1,7 +1,7 @@
 ---
 title: Hesaplama
 source: content/G17-geometric-group-theory/07-amenability/09-amen-computing.md
-source_hash: "b82aae05"
+source_hash: "2f7723ea"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ func Least[E comparable](sets []map[E]bool, gens []E, mul func(g, s E) E) (int, 
 }
 ```
 
-@ex:amen-lamplighter örneğindeki $F_1, \dots, F_{10}$ kümeleri için program sonuncuyu ve $\frac15$ oranını döndürür. Heisenberg grubunda, $(p, q, r) = z^ry^qx^p$ elemanlarından $0 \leq p, q < n$ ve $0 \leq r < n^2$ koşullarını sağlayanların oluşturduğu kutuyu alın. $x^{\pm 1}$ üreteçleri $p$'yi değiştirir ve bu yönlerde $2n^3$ ayrıt kutudan çıkar. $y$ üreteci $q$'yu $q + 1$ yapar, $r$'yi de $r + p$ yapar. Bu üreteç, $q = n - 1$ olan $n^3$ elemandan ve başka $(n - 1) \sum_p p = \frac12n(n - 1)^2$ elemandan kutunun dışına çıkar. $y^{-1}$ ile aynı ayrıtları kutunun öbür tarafından sayarız. Hepsi birlikte şunu verir:
+@ex:amen-lamplighter örneğindeki $F_1, \dots, F_{10}$ kümeleri için program sonuncuyu ve $\frac15$ oranını döndürür. Heisenberg grubunda, $(p, q, r) = z^ry^qx^p$ elemanlarından $0 \leq p, q < n$ ve $0 \leq r < n^2$ koşullarını sağlayanların oluşturduğu kutuyu alın. $x^{\pm 1}$ üreteçleri $p$'yi değiştirir ve bu yönlerde $2n^3$ ayrıt kutudan çıkar. $y$ üreteci $q$'yu $q + 1$ yapar, $r$'yi de $r + p$ yapar. Bu üreteç, $q = n - 1$ olan $n^3$ elemandan ve başka $(n - 1) \sum_p p = \frac12n(n - 1)^2$ elemandan kutunun dışına çıkar. $y^{-1}$ ile kutunun öbür tarafından aynı sayıda ayrıt sayarız. Hepsi birlikte şunu verir:
 $$ \frac{|\partial F|}{|F|} = \frac{4n^3 + n(n - 1)^2}{n^4} < \frac5n . $$ {#eq:amen-heisenberg}
 $n = 10$ için bu, $4810$ ayrıt ve $10\,000$ eleman demektir. Aşağıdaki tabloda @alg:amen-returns ile bulunan kökler ve yuvar üzerinde $f \mapsto \frac12(f + Af)$ yinelemesiyle bulunan $\lambda_R$ sınırları vardır.
 

@@ -1,7 +1,7 @@
 ---
 title: Homotopi sınıfları
 source: content/G5-algebraic-topology/01-homotopy/02-htpy-classes.md
-source_hash: "891c6170"
+source_hash: "09b1e513"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ H(x, t) = \begin{cases} F(x, 2t) & 0 \le t \le \tfrac12 , \\ G(x, 2t - 1) & \
 $X \times [0, \tfrac12]$ ve $X \times [\tfrac12, 1]$ kümeleri kapalıdır ve $X \times I$'yı örter. $t = \tfrac12$ için iki formül de $g(x)$ verir. Böylece $H$, yapıştırma lemması (@thm:tmap-pasting) gereğince süreklidir ve $f$'den $h$'ye gider.
 :::
 
+::: lean thm:htpy-equivalence-relation
+:::
+
 İspat, önce $F$'nin filmini, sonra $G$'nin filmini iki kat hızla oynatır. G1'deki $C(X, Y)$ içinde yollarla yapılan ispatın tersine, $X$ üzerinde hiçbir koşul gerektirmez.
 
 ::: proposition prop:htpy-composition (Bileşke homotopiyle uyumludur)
@@ -30,10 +33,16 @@ $f_0 \simeq f_1 \colon X \to Y$ ve $g_0 \simeq g_1 \colon Y \to Z$ olsun. O zama
 $F$, $f_0$'dan $f_1$'e ve $G$, $g_0$'dan $g_1$'e giden homotopiler olsun. O zaman $K(x, t) = G(F(x, t), t)$, $X \times I$'dan $Y \times I$'ya giden $(x, t) \mapsto (F(x, t), t)$ dönüşümünün $G$ ile bileşkesidir, bu yüzden süreklidir. $K$, $g_0 f_0$'dan $g_1 f_1$'e gider.
 :::
 
+::: lean prop:htpy-composition
+:::
+
 Çoğu zaman bir homotopinin, Bölüm 2'deki bir yolun uç noktaları gibi bazı noktaları sabit tutması gerekir.
 
 ::: definition def:htpy-rel (Bir alt uzaya göre homotopi)
 $A \subseteq X$ olsun ve $f, g \colon X \to Y$ dönüşümleri $A$ üzerinde aynı olsun. Her $a \in A$ ve $t \in I$ için $H(a, t) = f(a)$ koşulunu sağlayan, $f$'den $g$'ye giden bir $H$ homotopisine, $f$'den $g$'ye $A$ **alt uzaya göre homotopi** (homotopy relative to a subspace) denir. Bu durumda $f \simeq g \ \mathrm{rel}\ A$ yazarız.
+:::
+
+::: lean def:htpy-rel
 :::
 
 @thm:htpy-equivalence-relation ispatındaki üç homotopi, $F$ ve $G$ $A$'yı sabit tutuyorsa $A$'yı sabit tutar. Yani $A$'ya göre homotopi de bir denklik bağıntısıdır.
@@ -56,6 +65,9 @@ $$ H(x, t) = (1 - t) f(x) + t g(x) . $$
 Toplama ve skalerle çarpma sürekli olduğundan $H$, $\mathbb{R}^n$'ye bir dönüşüm olarak süreklidir. Her $x$ ve $t$ için $H(x, t)$, $f(x)$'ten $g(x)$'e giden doğru parçası üzerindedir. $C$ dışbükey olduğundan bu doğru parçası $C$ içindedir. Yani $H$, $C$'ye giden bir dönüşümdür. $H_0 = f$ ve $H_1 = g$ olur ve $x \in A$ için her $t$'de $H(x, t) = (1 - t) f(x) + t f(x) = f(x)$ olur.
 :::
 
+::: lean prop:htpy-convex
+:::
+
 Örneğin @exr:fsp-homotopy-plane alıştırmasındaki iki dönüşüm doğru homotopisiyle homotoptur. @fig:htpy-straight-line içindeki resim, çemberin dışbükey olan $D^2$ diskine giden iki dönüşümünü ve aralarındaki doğru homotopisini gösteriyor.
 
 ::: figure fig:htpy-straight-line {fig=g5-htpy-straight-line width=0.8}
@@ -68,6 +80,9 @@ Toplama ve skalerle çarpma sürekli olduğundan $H$, $\mathbb{R}^n$'ye bir dön
 
 ::: definition def:htpy-nullhomotopic (Sıfıra homotop dönüşüm)
 Sabit bir dönüşüme homotop olan bir $f \colon X \to Y$ dönüşümüne **sıfıra homotop dönüşüm** (nullhomotopic map) denir.
+:::
+
+::: lean def:htpy-nullhomotopic
 :::
 
 Dışbükey ya da yıldız biçimli bir kümeye giden her dönüşüm sıfıra homotoptur. Örten olmayan her $f \colon X \to S^n$ dönüşümü de sıfıra homotoptur. $f$'nin görüntüsü $p$ noktasını içermiyorsa $f$, $S^n \setminus \{ p \}$ kümesine gider. Bu küme, bir dönmeden sonra @prop:tcpt-sphere ispatındaki stereografik izdüşümle $\mathbb{R}^n$'ye homeomorftur ve $\mathbb{R}^n$'de homotopiyi doğru parçası verir. Küreden çıkan dönüşümler için genişletmeyle bir test vardır.

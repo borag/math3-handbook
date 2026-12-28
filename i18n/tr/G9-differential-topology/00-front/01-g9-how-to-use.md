@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/G9-differential-topology/00-front/01-g9-how-to-use.md
-source_hash: "32c7be6d"
+source_hash: "a23ed1db"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Her bölümde aynı parçalar vardır.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Yeni bir fikir önce, bir resmin ispat olduğu boyut 1 ya da 2'de görülür. Sonra tanımlar, teoremler ve resmi olmayan bir boyuttaki bir durum gelir. “Dikkat” adlı bir kutu, kolayca yapılan bir hatayı adlandırır.
 5. Algoritmalar. Her bölümün sonuna yakın bir kısım, Go dilinde programlarla birlikte algoritmalar verir. Bir çizimden kenetlenme sayıları, bir kulp ayrışımının homolojisi ve simit üzerindeki bir fonksiyonun kritik noktaları bunlara örnektir. Programlar kitabın kaynağındaki `examples/G9` klasöründedir ve yanlarında sayılarını kontrol eden testler vardır.
-6. Lean. Lean, bir ispatın her adımını denetleyen bir bilgisayar programıdır. Kütüphanesi Mathlib'de şimdilik az diferansiyel topoloji vardır. Her bölüm, teoremlerini Mathlib'de bulundukları yerde ona bağlar ve hangilerinin orada olmadığını söyler. Her bölümde Lean ile bir alıştırma vardır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir.
+6. Lean. Lean, bir ispatın her adımını denetleyen bir bilgisayar programıdır. Kütüphanesi Mathlib'de şimdilik az diferansiyel topoloji vardır. Her bölümün notları, o bölümün konusunda Mathlib'de nelerin bulunduğunu ve nelerin bulunmadığını söyler. Her bölümde Lean ile bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: cevapları bölümün sonunda olan kısa sorular.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

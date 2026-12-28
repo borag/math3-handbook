@@ -1,7 +1,7 @@
 ---
 title: Dönme grubu
 source: content/G4-manifolds/01-smooth-manifolds/06-smf-rotations.md
-source_hash: "ec6deb84"
+source_hash: "e6269bea"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Her çarpık simetrik $3 \times 3$ matris, tek bir $\mathbf{w}$ için $\hat{\mat
 $$ R(\mathbf{n}, \theta) = I + \sin\theta \, K + (1 - \cos\theta) \, K^2 . $$ {#eq:smf-rodrigues}
 Bu, Rodrigues formülüdür. $R(\mathbf{n}, \theta)$'nın uzayı $\mathbf{n}$ etrafında $\theta$ kadar döndürdüğünü kontrol edelim. $K\mathbf{n} = \mathbf{n} \times \mathbf{n} = \mathbf{0}$ olduğundan $\mathbf{n}$'yi sabit bırakır. $\mathbf{a} \perp \mathbf{n}$ olan bir birim vektör $\mathbf{a}$ için $\mathbf{b} = \mathbf{n} \times \mathbf{a}$ alın. O zaman $K\mathbf{a} = \mathbf{b}$ ve $K^2\mathbf{a} = \mathbf{n} \times \mathbf{b} = -\mathbf{a}$ olur, dolayısıyla $R(\mathbf{n}, \theta)\mathbf{a} = \cos\theta \, \mathbf{a} + \sin\theta \, \mathbf{b}$ elde edilir. Aynı biçimde $R(\mathbf{n}, \theta)\mathbf{b} = -\sin\theta \, \mathbf{a} + \cos\theta \, \mathbf{b}$ olur. $\mathbf{a}, \mathbf{b}, \mathbf{n}$ ortonormal tabanında matris, $\mathbf{a}$ ile $\mathbf{b}$'nin düzleminde $\theta$ kadar bir dönmedir ve üçüncü eksen sabit kalır. Yani $R(\mathbf{n}, \theta) \in SO(3)$ ve izi $1 + 2\cos\theta$'dır.
 
-::: lemma lem:smf-axis (Her dönmenin bir ekseni vardır) {lean="none: this library has not stated it yet"}
+::: lemma lem:smf-axis (Her dönmenin bir ekseni vardır)
 Her $A \in SO(3)$, bir $\mathbf{n}$ birim vektörü ve bir $\theta \in [0, \pi]$ açısı için $R(\mathbf{n}, \theta)$'ya eşittir. Açı, $\operatorname{tr} A = 1 + 2\cos\theta$ ile belirlenir. $0 < \theta < \pi$ için $\mathbf{n}$ ekseni $A - A^{\mathsf T} = 2\sin\theta \, \hat{\mathbf{n}}$ ile belirlenir. $\theta = \pi$ için eksen, işaret farkıyla $A = 2\mathbf{n}\mathbf{n}^{\mathsf T} - I$ ile belirlenir ve $\theta = 0$ için her $\mathbf{n}$ için $A = I$'dır.
 :::
 
@@ -26,6 +26,9 @@ $$ \det(A - I) = \det(A - A A^{\mathsf T}) = \det A \, \det(I - A^{\mathsf T}) =
 çünkü $I - A$ matrisi $3 \times 3$'tür. Yani $\det(A - I) = 0$. $A\mathbf{n} = \mathbf{n}$ olan bir $\mathbf{n}$ birim vektörü alın. İç çarpımları koruduğu için $A$, $\mathbf{n}^\perp$ düzlemini kendisine götürür. Düzlemin $\mathbf{a}, \mathbf{b} = \mathbf{n} \times \mathbf{a}$ ortonormal tabanında matrisi ortogonaldir ve determinantı $\det A = 1$'dir. Dolayısıyla bu matris, düzlemin bir $\theta \in (-\pi, \pi]$ açısı kadar dönmesinin matrisidir. $\theta < 0$ ise $\mathbf{n}$ yerine $-\mathbf{n}$, $\mathbf{b}$ yerine $-\mathbf{b}$ alın; bu, $\theta$'yı $-\theta$ yapar. Şimdi $A$ ve $R(\mathbf{n}, \theta)$, $\mathbf{a}, \mathbf{b}, \mathbf{n}$ tabanında aynı değerleri alır, yani eşittirler.
 
 İz $\cos\theta$'yı verir, dolayısıyla $\theta \in [0, \pi]$. @eq:smf-rodrigues eşitliğinden, $K$ çarpık simetrik ve $K^2$ simetrik olduğu için $A - A^{\mathsf T} = 2\sin\theta \, K$ olur. $\theta = \pi$ için $A = I + 2K^2$ ve $K^2\mathbf{v} = \mathbf{n} \times (\mathbf{n} \times \mathbf{v}) = (\mathbf{n} \cdot \mathbf{v})\mathbf{n} - \mathbf{v}$ olduğundan $K^2 = \mathbf{n}\mathbf{n}^{\mathsf T} - I$'dır. $\mathbf{n}\mathbf{n}^{\mathsf T}$ matrisi $\mathbf{n}$'yi işaret farkıyla belirler.
+:::
+
+::: lean lem:smf-axis
 :::
 
 ## $\pi$ yarıçaplı yuvar
@@ -58,7 +61,7 @@ $\pi$ yarıçaplı kapalı yuvar olarak dönme grubu. Merkez, birim matris $I$'d
 
 Bir $A$ dönmesinin açısı ancak ve ancak $-1$ bir özdeğer ise, yani $\det(I + A) = 0$ ise $\pi$'dir. $V = \{ A \in SO(3) : \det(I + A) \ne 0 \}$ olsun; bu, açısı $\pi$'den küçük dönmelerin açık kümesidir.
 
-::: proposition prop:smf-cayley (Cayley haritası) {lean="none: this library has not stated it yet"}
+::: proposition prop:smf-cayley (Cayley haritası)
 $\hat{\mathbf{w}} = (I - A)(I + A)^{-1}$ olacak şekilde $c(A) = \mathbf{w}$ dönüşümü, $V$'den $\mathbb{R}^3$ üzerine bir homeomorfizmadır ve tersi $\mathbf{w} \mapsto (I - \hat{\mathbf{w}})(I + \hat{\mathbf{w}})^{-1}$'dir. $\mathbf{n}$ etrafında $\theta < \pi$ kadar dönme için,
 $$ c\big( R(\mathbf{n}, \theta) \big) = -\tan(\theta/2) \, \mathbf{n} . $$ {#eq:smf-cayley}
 :::
@@ -73,6 +76,9 @@ Ayrıca $I + A = 2(I + S)^{-1}$ tersinirdir, yani $A \in V$. $A(I + S) = I - S$ 
 @eq:smf-cayley için, @eq:smf-rodrigues sonrasındaki hesabın $\mathbf{a}, \mathbf{b}, \mathbf{n}$ tabanını kullanın. $A$, $\mathbf{n}$'yi sabit bıraktığı için $S\mathbf{n} = \mathbf{0}$. $\mathbf{a}$ ile $\mathbf{b}$'nin düzleminde, $\mathbf{a} \mapsto 1$ ve $\mathbf{b} \mapsto i$ ile $\mathbb{C}$ ile özdeşleştirildiğinde $A$, $e^{i\theta}$ ile çarpmadır ve $K = \hat{\mathbf{n}}$, $i$ ile çarpmadır. Yani $S$ şu sayıyla çarpmadır:
 $$ \frac{1 - e^{i\theta}}{1 + e^{i\theta}} = \frac{e^{-i\theta/2} - e^{i\theta/2}}{e^{-i\theta/2} + e^{i\theta/2}} = -i\tan(\theta/2) , $$
 yani $S = -\tan(\theta/2) \, K$.
+:::
+
+::: lean prop:smf-cayley
 :::
 
 Harita, $\pi$ yarıçaplı açık yuvarı bütün $\mathbb{R}^3$ üzerine uzatır. Her ışın boyunca $\theta$ uzunluğunu, işaret farkıyla $\tan(\theta/2)$'ye gönderir: $3$ radyanlık dönme $\tan 1.5 \approx 14.10$ uzaklığına, $3.14$ radyanlık dönme ise yaklaşık $1256$'ya gider. Açısı $\pi$ olan dönmeler sonsuza gitmiştir.

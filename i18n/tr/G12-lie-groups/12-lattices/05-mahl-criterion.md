@@ -1,7 +1,7 @@
 ---
 title: "Mahler ölçütü"
 source: content/G12-lie-groups/12-lattices/05-mahl-criterion.md
-source_hash: "bf8bf221"
+source_hash: "693dc83b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Son iki kısımda grup verilmişti ve bölüm uzayını inceledik. Şimdi bölüm uzayının noktalarına dönüyoruz: bunlar $\mathbb{R}^n$'de kafeslerdir ve bir kafesler kümesinin ne zaman sınırlı olduğunu soruyoruz.
 
 ::: definition def:mahl-space-of-lattices (Kafeslerin uzayı)
-[[space-of-lattices|**Unimodüler kafeslerin uzayı**]] (space of unimodular lattices) $X_n = SL(n, \mathbb{R})/SL(n, \mathbb{Z})$'dir. $g\,SL(n, \mathbb{Z})$ noktası $g\mathbb{Z}^n$ kafesidir. $\Lambda \in X_n$ için $\ell(\Lambda)$, $\Lambda$'nın sıfırdan farklı en kısa bir vektörünün uzunluğu olsun.
+**Unimodüler kafeslerin uzayı** (space of unimodular lattices) $X_n = SL(n, \mathbb{R})/SL(n, \mathbb{Z})$'dir. $g\,SL(n, \mathbb{Z})$ noktası $g\mathbb{Z}^n$ kafesidir. $\Lambda \in X_n$ için $\ell(\Lambda)$, $\Lambda$'nın sıfırdan farklı en kısa bir vektörünün uzunluğu olsun.
 :::
 
 ::: lean def:mahl-space-of-lattices
@@ -33,7 +33,7 @@ $$ a_i \ge \Big( \frac{\sqrt3}{2} \Big)^{i - 1}a_1 \ge \Big( \frac{\sqrt3}{2} \B
 $\prod a_i = 1$ olduğundan ayrıca $a_i \le s^{-(n - 1)}$'dir. Demek ki $(k, a, n)$, $K \times A \times N$'nin, $\Lambda$'ya bağlı olmayan kompakt bir alt kümesindedir. Bu alt kümenin $X_n$'deki görüntüsü kompakttır ve $M$'yi içerir.
 :::
 
-Bu teoreme [[mahler-criterion|**Mahler kompaktlık ölçütü**]] (Mahler's compactness criterion) denir [@mahler1946]. Sözle: $X_n$'deki bir dizinin kafesleri her kompakt kümeyi yalnızca bir yoldan terk edebilir: gittikçe daha kısa vektörler içerirler. Demek ki $X_n$, kompakt $\{ \Lambda : \ell(\Lambda) \ge r \}$ kümelerinin bir birleşimidir ve geri kalan $\{ \ell < r \}$ kümesine *sivri uç* denir. $n = 2$ için indirgenmiş tabanda $|v_1| = y^{-1/2}$'dir, dolayısıyla
+Bu teoreme **Mahler kompaktlık ölçütü** (Mahler's compactness criterion) denir [@mahler1946]. Sözle: $X_n$'deki bir dizinin kafesleri her kompakt kümeyi yalnızca bir yoldan terk edebilir: gittikçe daha kısa vektörler içerirler. Demek ki $X_n$, kompakt $\{ \Lambda : \ell(\Lambda) \ge r \}$ kümelerinin bir birleşimidir ve geri kalan $\{ \ell < r \}$ kümesine *sivri uç* denir. $n = 2$ için indirgenmiş tabanda $|v_1| = y^{-1/2}$'dir, dolayısıyla
 $$ \ell(\Lambda) = y^{-1/2} \quad \text{şu biçim için: } x + iy \in \mathcal{F} , $$ {#eq:mahl-ell-y}
 ve sivri uç, $\mathcal{F}$'nin üst ucudur.
 

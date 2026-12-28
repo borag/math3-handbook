@@ -1,7 +1,7 @@
 ---
 title: Gömmeler
 source: content/G4-manifolds/03-submersions-immersions/03-sie-embeddings.md
-source_hash: "44d1b5a9"
+source_hash: "ccbd3bab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Hem bir daldırma hem de bir [[top-embedding|topolojik gömme]], yani $M$'den $N
 
 @ex:sie-figure-eight içindeki sekiz şekli $\beta(t) = (\sin 2t, \sin t)$, $(-\pi, \pi)$ aralığında birebir bir daldırmadır. $E$ görüntüsü eğrinin tamamıdır ve kesişme noktası orijin, yani $\beta(0) = (0, 0)$ noktasıdır. $t \to \pm\pi$ iken $\beta(t)$ noktası öbür kol boyunca orijine geri döner.
 
-::: proposition prop:sie-figure-eight (Sekiz şekli bir gömme değildir) {lean="none: this library has not stated it yet"}
+::: proposition prop:sie-figure-eight (Sekiz şekli bir gömme değildir)
 $\beta(t) = (\sin 2t, \sin t)$ ile verilen $\beta \colon (-\pi, \pi) \to \mathbb{R}^2$ birebir daldırması pürüzsüz bir gömme değildir.
 :::
 
@@ -29,6 +29,9 @@ $\beta(t) = (\sin 2t, \sin t)$ ile verilen $\beta \colon (-\pi, \pi) \to \mathbb
 $\beta(\pm\pi) = (0, 0) = \beta(0)$ olduğundan $E = \beta\big( (-\pi, \pi) \big)$ görüntüsü, kompakt $[-\pi, \pi]$ aralığının $\beta\big( [-\pi, \pi] \big)$ görüntüsüdür. Yani $E$ kompakttır. $(-\pi, \pi)$ aralığı kompakt değildir. Bu yüzden $\beta$, $E$ üzerine bir homeomorfizma değildir.
 
 İkinci bir ispat neyin nerede bozulduğunu gösterir; @fig:sie-figure-eight içindeki resim de bunu çizer. $I = (-0.2, 0.2)$ kümesi $(-\pi, \pi)$ içinde açıktır. $\beta$, $E$ üzerine bir homeomorfizma olsaydı $\beta(I)$ kümesi $E$ içinde açık olurdu. O zaman orijin çevresinde, $D \cap E \subseteq \beta(I)$ olacak şekilde bir $D$ diski bulunurdu. Ama $t \to \pi$ iken $\beta(t) \to (0, 0)$ olduğundan $D$, $t$ değeri $\pi$'ye yakın olan $\beta(t)$ noktalarını içerir. $\beta$ birebir olduğundan bu noktalar $\beta(I)$ içinde değildir.
+:::
+
+::: lean prop:sie-figure-eight
 :::
 
 ::: figure fig:sie-figure-eight {fig=g4-sie-figure-eight width=1.0}
@@ -41,7 +44,7 @@ Resimde, orijin çevresindeki her disk $(-\pi, \pi)$ aralığının, ikisi uçla
 
 $T^2 = S^1 \times S^1 \subseteq \mathbb{C}^2$ simidi $2$ boyutlu bir manifolddur. @fig:sie-dense-line içindeki resimde görüldüğü gibi, eğimi irrasyonel olan bir doğru simidin çevresine sarılır ve hiç kapanmaz.
 
-::: proposition prop:sie-dense-line (Yoğun doğru) {lean="none: this library has not stated it yet"}
+::: proposition prop:sie-dense-line (Yoğun doğru)
 $\alpha$ irrasyonel bir sayı olsun ve $\gamma \colon \mathbb{R} \to T^2$, $\gamma(t) = \big( e^{2\pi i t}, e^{2\pi i \alpha t} \big)$ olsun. O zaman $\gamma$ birebir bir daldırmadır, görüntüsü $T^2$ içinde yoğundur ve $\gamma$ pürüzsüz bir gömme değildir.
 :::
 
@@ -53,6 +56,9 @@ $\alpha$ irrasyonel bir sayı olsun ve $\gamma \colon \mathbb{R} \to T^2$, $\gam
 *Yoğun.* Bir $k$ tam sayısı için $\{k\alpha\}$, $k\alpha$'nın kesirli kısmı olsun. $k \in \mathbb{Z}$ için $\{k\alpha\}$ sayıları aynı argümanla birbirinden farklıdır. $N \ge 1$ sabitleyin. $0 \le k \le N$ için $N + 1$ tane $\{k\alpha\}$ sayısından ikisi, güvercin yuvası ilkesine göre aynı $[j/N, (j+1)/N)$ aralığındadır. Bunların farkı, $0 < |q| \le N$ olan ve $\{q\alpha\}$ değeri $(0, 1/N)$ ya da $(1 - 1/N, 1)$ içinde olan bir $q$ tam sayısı verir. Böylece $q\alpha$'nın $1$ modülündeki katlarının adımları $1/N$'den kısadır ve bu katlar, uzunluğu $1/N$ olan her aralığa düşer. Şimdi $T^2$'nin bir $(e^{2\pi i a}, e^{2\pi i b})$ noktasını alın. $k \in \mathbb{Z}$ için $\gamma(a + k)$ noktaları $(e^{2\pi i a}, e^{2\pi i (\alpha a + \alpha k)})$ noktalarıdır ve ikinci açılar olan $\alpha a + \alpha k$ sayıları $1$ modülünde $b$'ye $1/N$'den daha az uzaklığa gelir. $N$ keyfî olduğundan bu nokta, $\gamma(\mathbb{R})$ noktalarının bir limitidir.
 
 *Gömme değil.* $I = (-1/2, 1/2)$ olsun. O zaman $\gamma(I)$, $\gamma(\mathbb{R})$ görüntüsü içinde açık değildir. $T^2$ içinde $\gamma(0)$'ın her komşuluğu, $|t| \ge 1/2$ olan $\gamma(t)$ noktaları içerir. Yoğunluk argümanını $a = 0$, $b = 0$ ile uygularsak, $\alpha k$ bir tam sayıya istediğimiz kadar yakın olan $k \ne 0$ tam sayıları vardır ve o zaman $\gamma(k)$, $\gamma(0)$'a yakındır.
+:::
+
+::: lean prop:sie-dense-line
 :::
 
 ::: figure fig:sie-dense-line {fig=g4-sie-dense-line width=1.0}

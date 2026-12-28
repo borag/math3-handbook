@@ -1,7 +1,7 @@
 ---
 title: Birimin ayrışımının kullanımları
 source: content/G4-manifolds/04-partitions-whitney/03-pou-uses.md
-source_hash: "45bff0ac"
+source_hash: "30140711"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Bu, G1'deki Urysohn lemmasının pürüzsüz biçimidir. Mathlib'de bu `exists_c
 
 Kapalı bir $A \subseteq M$ kümesi üzerindeki bir $f$ fonksiyonu, her $p \in A$ noktasının $M$ içinde açık bir $W_p$ komşuluğu ve $W_p$ üzerinde, $A \cap W_p$ üzerinde $f$ ile aynı olan pürüzsüz bir fonksiyon varsa, $A$ üzerinde pürüzsüzdür. Kapalı bir altmanifold için bu, Bölüm 3'ün dilim haritalarına göre, $f$'nin manifoldlar arası bir dönüşüm olarak pürüzsüz olmasıyla aynı şeydir.
 
-::: proposition prop:pou-extension (Pürüzsüz fonksiyonların genişletilmesi) {lean="none: this library has smooth partitions of unity, but not this result"}
+::: proposition prop:pou-extension (Pürüzsüz fonksiyonların genişletilmesi)
 $A \subseteq M$ kapalı olsun, $f \colon A \to \mathbb{R}^k$ fonksiyonu $A$ üzerinde pürüzsüz olsun ve $U \supseteq A$ açık olsun. O zaman $A$ üzerinde $F = f$ ve $\operatorname{supp} F \subseteq U$ olan pürüzsüz bir $F \colon M \to \mathbb{R}^k$ vardır.
 :::
 
@@ -35,6 +35,9 @@ $A \subseteq M$ kapalı olsun, $f \colon A \to \mathbb{R}^k$ fonksiyonu $A$ üze
 Her $p \in A$ için bir $W_p$ ve $W_p$ üzerinde, $A \cap W_p$ üzerinde $f$ ile aynı olan pürüzsüz bir $\tilde{f}_p$ seçin. $W_p$ yerine $W_p \cap U$ alabiliriz. $p \in A$ için $W_p$ kümeleri ve $M \setminus A$, $M$'nin açık bir örtüsünü oluşturur. Bu örtüye bağlı pürüzsüz bir birimin ayrışımı $(\psi_p)_{p \in A}$, $\psi_0$ alın ve şunu tanımlayın:
 $$ F = \sum_{p \in A} \psi_p \tilde{f}_p , $$
 burada her terim $W_p$ dışında $0$'dır. Her terim, destekler için yapıştırma kuralı gereğince $M$ üzerinde pürüzsüzdür ve toplam yerel sonludur, bu yüzden $F$ pürüzsüzdür. $x \in A$ için $\psi_0(x) = 0$'dır ve $\psi_p(x) \ne 0$ olduğunda $\tilde{f}_p(x) = f(x)$ olur. Böylece $F(x) = \sum_p \psi_p(x) f(x) = f(x)$ bulunur. $F$'nin desteği, $\psi_p$ desteklerinin birleşiminde yer alır. Bu birleşim yerel sonluluk nedeniyle kapalıdır ve $U$ içindedir.
+:::
+
+::: lean prop:pou-extension
 :::
 
 $A$ kümesi kapalı olmalıdır. Kapalı olmayan $A = (0, \infty) \subseteq \mathbb{R}$ üzerinde, pürüzsüz $f(x) = 1/x$ fonksiyonunun $\mathbb{R}$'ye sürekli bir genişletmesi yoktur.
@@ -52,7 +55,7 @@ Kompakt bir manifold üzerinde her sürekli fonksiyon bir tüketme fonksiyonudur
 
 Bir tüketme fonksiyonu, G1 anlamında bir has dönüşümdür (@def:tcpt-proper). $K \subseteq \mathbb{R}$ kompakt bir küme ise bir $(-\infty, c]$ içinde yer alır. Bu yüzden $f^{-1}(K)$, kompakt $f^{-1}\big( (-\infty, c] \big)$ kümesinin kapalı bir alt kümesidir ve kompakttır. Karşıtı için bir alt sınır gerekir: alttan sınırlı bir has fonksiyon bir tüketme fonksiyonudur. $\mathbb{R}$ üzerinde $x \mapsto x$ fonksiyonu hastır ama tüketme fonksiyonu değildir, çünkü $(-\infty, 0]$ kompakt değildir. $x \mapsto e^x$ fonksiyonu has değildir, çünkü $[0, 1]$'in ters görüntüsü $(-\infty, 0]$'dır.
 
-::: proposition prop:pou-exhaustion (Tüketme fonksiyonları vardır) {lean="none: this library has smooth partitions of unity, but not this result"}
+::: proposition prop:pou-exhaustion (Tüketme fonksiyonları vardır)
 Her pürüzsüz $M$ manifoldunun pürüzsüz bir $f \colon M \to [1, \infty)$ tüketme fonksiyonu vardır.
 :::
 
@@ -60,6 +63,9 @@ Her pürüzsüz $M$ manifoldunun pürüzsüz bir $f \colon M \to [1, \infty)$ t�
 @lem:pou-compact-exhaustion ispatındaki gibi, kapanışları kompakt olan ve $M$'yi örten sayılabilir çoklukta $V_1, V_2, \dots$ açık kümesi vardır. $(V_j)$'ye bağlı pürüzsüz bir birimin ayrışımı $(\psi_j)$ alın ve şunu tanımlayın:
 $$ f = \sum_{j \ge 1} j \, \psi_j . $$
 Toplam yerel sonludur, bu yüzden $f$ pürüzsüzdür ve $f \ge \sum_j \psi_j = 1$ olur. $c \in \mathbb{R}$ olsun ve $N \ge c$ olan bir tam sayı alın. $p \notin \bar{V}_1 \cup \dots \cup \bar{V}_N$ ise $j \le N$ için $\psi_j(p) = 0$ olur. Böylece $f(p) = \sum_{j > N} j \psi_j(p) \ge (N + 1) \sum_{j > N} \psi_j(p) = N + 1 > c$ bulunur. Demek ki $f^{-1}\big( (-\infty, c] \big)$ alt seviye kümesi, kompakt $\bar{V}_1 \cup \dots \cup \bar{V}_N$ kümesi içinde yer alır. $f$ sürekli olduğundan bu küme kapalıdır, dolayısıyla kompakttır.
+:::
+
+::: lean prop:pou-exhaustion
 :::
 
 Pürüzsüz bir tüketme fonksiyonunun $f^{-1}\big( (-\infty, j] \big)$ alt seviye kümeleri bir kompakt tüketim oluşturur. @sec:pou-sard kısmındaki Sard teoremi, hemen hemen her seviye için bunların sınırlarını pürüzsüz yapacaktır. @sec:pou-whitney, kompakt olmayan bir manifoldu $\mathbb{R}^N$'nin kapalı bir alt kümesi olarak gömmek için bir tüketme fonksiyonu kullanır.

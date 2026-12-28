@@ -1,7 +1,7 @@
 ---
 title: Boyut 3 ve 4
 source: content/G9-differential-topology/07-handle-decompositions/08-hndl-low.md
-source_hash: "cf9f0643"
+source_hash: "02070adc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -131,6 +131,7 @@ $$ H^2(W, \partial W) \xrightarrow{j^*} H^2(W) \to H^2(\partial W) \to H^3(W, \p
 
 $h_i$, $h_j$ üzerinden $m$ işaretiyle kayarsa $H_2(W_L)$'nin $e_i$ taban elemanının yerine $e_i + m e_j$ gelir. Demek ki şu olur:
 $$ Q_L' = P^{\mathsf{T}} Q_L P , \qquad n_i' = n_i + n_j + 2m \operatorname{lk}(K_i, K_j) . $$ {#eq:hndl-slide-form}
+
 ## Örnekler
 
 ::: example ex:hndl-framed-unknot (Çatılaması $n$ olan aşikâr düğüm)

@@ -1,7 +1,7 @@
 ---
 title: "Tekil homoloji"
 source: content/G5-algebraic-topology/06-singular-homology/04-shom-singular.md
-source_hash: "2856893a"
+source_hash: "9ecc200a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Simpleksel homoloji, uzayın simplekslere bir bölünüşünü gerektirir ve iki
 $X$ bir uzay olsun. $X$'te $n$ boyutlu bir **tekil simpleks** (singular simplex), bir $\sigma \colon \Delta^n \to X$ dönüşümüdür. Tabanı tekil $n$-simpleksler olan $C_n(X)$ serbest Abel grubu, $n$ derecesindeki **tekil zincir**ler (singular chains) grubudur. Bir tekil simpleksin sınırı şudur:
 $$ \partial \sigma = \sum_{i=0}^{n} (-1)^i \, \sigma \circ \delta_i , $$ {#eq:shom-singular-boundary}
 bu sınır zincirlere doğrusal olarak genişletilir ve $n < 0$ için $C_n(X) = 0$'dır. $X$'in **tekil homoloji**si (singular homology) $H_n(X) = H_n(C(X))$'tir.
+:::
+
+::: lean def:shom-singular
 :::
 
 Burada dönüşüm, Bölüm 1'deki gibi, sürekli fonksiyon demektir. Tekil simpleksin birebir olması gerekmez: sabit bir $\Delta^n \to X$ dönüşümü bir tekil simplekstir. $d_i \sigma = \sigma \circ \delta_i$ ile tekil $n$-simplekslerin $X_n$ kümeleri @eq:shom-delta-identity özdeşliğini sağlar. Gerçekten $i < j$ için @eq:shom-face-identity şunu verir:
@@ -34,6 +37,9 @@ $f_\sharp$ dönüşümü bir zincir dönüşümüdür. Demek ki $f$, $f_* \colon
 Bir $\sigma$ tekil simpleksi için
 $$ \partial f_\sharp \sigma = \sum_i (-1)^i f \circ \sigma \circ \delta_i = f_\sharp \partial \sigma . $$
 Demek ki $f_\sharp$ bir zincir dönüşümüdür ve @prop:shom-chain-map-homology $f_*$'ı verir. Ayrıca $(g \circ f)_\sharp = g_\sharp \circ f_\sharp$ ve $(\mathrm{id}_X)_\sharp = \mathrm{id}$ her simpleks üzerinde, dolayısıyla zincirler üzerinde geçerlidir ve @prop:shom-chain-map-homology gereğince homolojiye geçer.
+:::
+
+::: lean lem:shom-functor
 :::
 
 Demek ki homeomorf uzayların homoloji grupları izomorftur: $f$'nin tersi $g$ ise $g_* f_* = \mathrm{id}$ ve $f_* g_* = \mathrm{id}$ olur. Kategorilerin diliyle, $\pi_1$'in noktalı uzaylardan gruplara bir funktör olması gibi (@def:fgrp-induced), $H_n$ de uzaylardan değişmeli gruplara bir funktördür.
@@ -63,6 +69,9 @@ $$ c = \sum_x m_x x - \Big( \sum_x m_x \Big) x_0 = \sum_x m_x (x - x_0) = \parti
 Demek ki $\ker \varepsilon = B_0(X)$'tir ve $\varepsilon$, her noktanın sınıfını $1$'e gönderen bir $H_0(X) \cong \mathbb{Z}$ izomorfizması indükler.
 :::
 
+::: lean thm:shom-h0
+:::
+
 Örneğin ayrık topolojili üç noktalı bir kümenin üç yol bileşeni vardır, dolayısıyla $H_0 \cong \mathbb{Z}^3$'tür. G1'deki topoloğun sinüs eğrisi bağlantılıdır ama iki yol bileşeni vardır, dolayısıyla $H_0 \cong \mathbb{Z}^2$'dir. Homoloji bileşenleri değil, yol bileşenlerini görür.
 
 ## Bir noktanın homolojisi
@@ -77,6 +86,9 @@ $$ \partial \sigma_n = \sum_{i=0}^{n} (-1)^i \sigma_{n-1} = \begin{cases} \sigma
 Kompleks şudur:
 $$ \cdots \xrightarrow{\ 1\ } \mathbb{Z} \xrightarrow{\ 0\ } \mathbb{Z} \xrightarrow{\ 1\ } \mathbb{Z} \xrightarrow{\ 0\ } \mathbb{Z} \to 0 , $$
 burada $\partial_1 = 0$, $\partial_2 = 1$, $\partial_3 = 0$ vb. olur. $n$ tek sayıysa $\ker \partial_n = \mathbb{Z}$ ve $\operatorname{im} \partial_{n+1} = \mathbb{Z}$ elde ederiz, dolayısıyla $H_n = 0$'dır. $n \ge 2$ çift sayıysa $\ker \partial_n = 0$ elde ederiz. $0$ derecesinde $\ker \partial_0 = \mathbb{Z}$ ve $\operatorname{im} \partial_1 = 0$'dır, dolayısıyla $H_0 = \mathbb{Z}$'dir.
+:::
+
+::: lean thm:shom-point
 :::
 
 ## İndirgenmiş homoloji

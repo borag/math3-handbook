@@ -1,7 +1,7 @@
 ---
 title: Homotopi denkliği
 source: content/G5-algebraic-topology/01-homotopy/03-htpy-equivalence.md
-source_hash: "7d1fd55d"
+source_hash: "75bf5fa1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir homeomorfizmanın tersi vardır. Bir homotopi denkliğinin ise homotopi fark
 $g f \simeq \mathrm{id}_X$ ve $f g \simeq \mathrm{id}_Y$ olacak biçimde bir $g \colon Y \to X$ dönüşümü varsa, $f \colon X \to Y$ dönüşümüne **homotopi denkliği** (homotopy equivalence) denir. Bu durumda $g$, $f$'nin bir homotopi tersidir. Birinden ötekine bir homotopi denkliği varsa iki uzayın **homotopi tipi** (homotopy type) aynıdır; bu uzaylara homotopi denk de denir. Bunu $X \simeq Y$ ile yazarız.
 :::
 
+::: lean def:htpy-equivalence
+:::
+
 Bir homeomorfizma, tersi homotopi tersi olmak üzere bir homotopi denkliğidir. $X \simeq Y$ bağıntısı uzaylar üzerinde bir denklik bağıntısıdır. Yansımalılık ve simetri tanımdan gelir. Geçişkenlik için $f \colon X \to Y$ ve $f' \colon Y \to Z$ dönüşümlerinin homotopi tersleri $g$ ve $g'$ olsun. O zaman @prop:htpy-composition gereğince
 $$ (g g')(f' f) = g (g' f') f \simeq g \, \mathrm{id}_Y \, f = g f \simeq \mathrm{id}_X , $$
 ve aynı biçimde $(f' f)(g g') \simeq \mathrm{id}_Z$ olur.
@@ -22,6 +25,9 @@ $X \simeq X'$ ve $Y \simeq Y'$ ise, homotopi denklikleriyle bileşke, @prop:htpy
 
 ::: definition def:htpy-contractible (Büzülebilir uzay)
 Bir noktanın homotopi tipine sahip olan $X$ uzayına **büzülebilir uzay** (contractible space) denir.
+:::
+
+::: lean def:htpy-contractible
 :::
 
 $X \simeq \{ * \}$ olsun; bunu $f \colon X \to \{ * \}$ ve $g \colon \{ * \} \to X$ dönüşümleri sağlasın ve $x_0 = g(*)$ olsun. O zaman $f g = \mathrm{id}$ olur ve $g f$, $x_0$ değerli sabit dönüşümdür. Demek ki $X$ ancak ve ancak boş değilse ve birim dönüşümü sıfıra homotop ise büzülebilirdir (@exr:htpy-contractible-id). @prop:htpy-convex gereğince $\mathbb{R}^n$ içindeki boş olmayan her dışbükey küme büzülebilirdir. Bir noktasına göre yıldız biçimli olan her küme de $H(x, t) = (1 - t) x + t c$ homotopisiyle büzülebilirdir. Özellikle $\mathbb{R}^n$ ve $D^n$ diski büzülebilirdir. Büzülebilir bir uzaya giden her dönüşüm sıfıra homotoptur ve büzülebilir bir uzaya giden herhangi iki dönüşüm birbirine homotoptur (@exr:htpy-into-contractible).
@@ -36,6 +42,9 @@ $n \ge 1$ için $\mathbb{R}^n \setminus \{ 0 \}$ uzayı, $S^{n-1}$ küresinin ho
 $i \colon S^{n-1} \to \mathbb{R}^n \setminus \{ 0 \}$ içerme dönüşümü olsun ve $r(x) = x / |x|$ olsun. O zaman $r i = \mathrm{id}$ olur. Şu homotopi birim dönüşümden $i r$'ye gider:
 $$ H(x, t) = (1 - t) x + t \frac{x}{|x|} = \Bigl( 1 - t + \frac{t}{|x|} \Bigr) x $$
 Bu homotopi süreklidir ve hiçbir zaman $0$ değerini almaz, çünkü $H(x, t)$, $x$'in pozitif bir katıdır. Yani $i r \simeq \mathrm{id}$ olur.
+:::
+
+::: lean prop:htpy-punctured-space
 :::
 
 Her nokta, @fig:htpy-punctured-plane içindeki gibi, orijinden çıkan ışını boyunca birim küreye doğru hareket eder. Kürenin noktaları hiç hareket etmez. @sec:htpy-retraction kısmında böyle bir homotopiye deformasyon retraksiyonu denir.

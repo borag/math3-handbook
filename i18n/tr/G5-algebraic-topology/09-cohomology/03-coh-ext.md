@@ -1,7 +1,7 @@
 ---
 title: "Serbest çözülümler, Ext ve Tor"
 source: content/G5-algebraic-topology/09-cohomology/03-coh-ext.md
-source_hash: "fbfa7a94"
+source_hash: "58390bda"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bu kısım $\operatorname{Ext}(A, G)$ ve $\operatorname{Tor}(A, G)$ gruplarını
 $A$ bir değişmeli grup olsun. $F_0$ ve $F_1$ serbest Abel grupları olmak üzere, bir
 $$ 0 \to F_1 \xrightarrow{r} F_0 \xrightarrow{q} A \to 0 $$ {#eq:coh-resolution}
 tam dizisine $A$ için bir **değişmeli grubun serbest çözülümü** (free resolution of an abelian group) denir.
+:::
+
+::: lean def:coh-resolution
 :::
 
 $n \ge 1$ olan $\mathbb{Z}/n$ devirli grubu için $0 \to \mathbb{Z} \xrightarrow{n} \mathbb{Z} \to \mathbb{Z}/n \to 0$ dizisi bir serbest çözülümdür; @fig:coh-resolution onu $n = 3$ için gösterir.
@@ -46,10 +49,16 @@ $$ \operatorname{Ext}(A, G) = \operatorname{coker} \big( r^* \colon \operatornam
 grubuna $A$ ve $G$'nin **Ext grubu** (Ext group) denir.
 :::
 
+::: lean def:coh-ext
+:::
+
 ::: definition def:coh-tor (Tor grubu)
 $0 \to F_1 \xrightarrow{r} F_0 \to A \to 0$ bir serbest çözülüm ve $G$ değişmeli bir grup olsun.
 $$ \operatorname{Tor}(A, G) = \ker \big( r \otimes 1 \colon F_1 \otimes G \to F_0 \otimes G \big) $$ {#eq:coh-tor}
 grubuna $A$ ve $G$'nin **Tor grubu** (Tor group) denir.
+:::
+
+::: lean def:coh-tor
 :::
 
 $0 \to \operatorname{Hom}(A, G) \to \operatorname{Hom}(F_0, G) \to \operatorname{Hom}(F_1, G)$ dizisi tamdır: $F_0$ üzerinde, $r(F_1)$'i $0$'a gönderen bir dönüşüm, $A$ üzerinde bir dönüşümdür. $r^*$ dönüşümünün örten olması gerekmez ve $\operatorname{Ext}$, onun örten olmaktan ne kadar uzak olduğunu ölçer. Aynı biçimde $F_1 \otimes G \to F_0 \otimes G \to A \otimes G \to 0$, @lem:coh-right-exact gereğince tamdır ve $\operatorname{Tor}$, $r \otimes 1$'in birebir olmaktan ne kadar uzak olduğunu ölçer.

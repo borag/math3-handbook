@@ -1,7 +1,7 @@
 ---
 title: "İlk uygulamalar"
 source: content/G5-algebraic-topology/02-fundamental-group/06-fgrp-applications.md
-source_hash: "6b6810b8"
+source_hash: "58e3ed37"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $D^2$'nin $S^1$ sınır çemberi üzerine bir retraksiyonu yoktur.
 
 ::: proof
 $i \colon S^1 \to D^2$ içerme dönüşümü olsun ve $r \colon D^2 \to S^1$'in bir retraksiyon olduğunu varsayın. O zaman @sec:fgrp-functor gereğince $\pi_1(S^1, (1, 0)) \cong \mathbb{Z}$ üzerinde $r_* i_* = \mathrm{id}$ olur. Ama $i_*$, @ex:fgrp-convex gereğince aşikâr olan $\pi_1(D^2, (1, 0))$'a gider. Demek ki $r_* i_*$ aşikârdır, oysa $\mathbb{Z}$ aşikâr grup değildir.
+:::
+
+::: lean cor:fgrp-no-retraction
 :::
 
 Bu, önceki ciltlerin üç iddiasını karara bağlar. G1, Tietze teoreminden (@thm:ury-tietze) sonra, $S^1$'in birim dönüşümünün $D^2$'den $S^1$ üzerine bir dönüşüme genişletilemediğini belirtir. F6, $S^1 \to D^2$ içerme dönüşümünün $\mathsf{Top}$'un parçalanmayan bir monomorfizması olduğunu belirtir. Bölüm 1, $S^1$'in $D^2$'nin bir retraktı olmadığını belirtir. @prop:htpy-nullhomotopic-extends gereğince $S^1$'in birim dönüşümü sıfıra homotop değildir; bunu @thm:fgrp-circle de vermişti.
@@ -62,7 +65,10 @@ $$ |c_{n-1} z^{n-1} + \dots + c_0| \le (|c_{n-1}| + \dots + |c_0|) R^{n-1} < R^n
 dolayısıyla $g_t$'nin $|z| = R$ çemberi üzerinde kökü yoktur. Yine @lem:fgrp-degree-homotopy gereğince $\gamma_R = g_1(R e^{2\pi i s})$ ilmeğinin derecesi, $g_0(R e^{2\pi i s}) = R^n e^{2\pi i n s}$ ilmeğinin derecesidir ve bu $\deg \omega_n = n$'dir. Demek ki $n = 0$ olur, bu bir çelişkidir.
 :::
 
-İspat, büyük bir çemberin görüntüsünün $0$ etrafında kaç kez dolandığını sayar. S23 teoremi $|g|$'nin en küçük değeriyle ispatlar (@thm:fta-fundamental), N5 ise Liouville teoremiyle ispatlar.
+::: lean cor:fgrp-algebra
+:::
+
+İspat, büyük bir çemberin görüntüsünün $0$ etrafında kaç kez dolandığını sayar. S23 teoremi aynı yoldan açıklar ama adımların hepsini ispatlamaz (@thm:fta-fundamental). N5 onu Liouville teoremiyle ispatlar.
 
 ## Küreler ve uzayın boyutu
 

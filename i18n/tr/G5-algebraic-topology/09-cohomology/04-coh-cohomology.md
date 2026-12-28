@@ -1,7 +1,7 @@
 ---
 title: "Kohomoloji"
 source: content/G5-algebraic-topology/09-cohomology/04-coh-cohomology.md
-source_hash: "bdd3e688"
+source_hash: "5e70cbdb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bu kısım Kısım 9.1'in kozincirlerini bir uzayın tekil zincirleri üzerine k
 ::: definition def:coh-cochain (Kozincir kompleksi)
 Her $n$ için $\delta^{n+1} \circ \delta^n = 0$ olan $\delta^n \colon C^n \to C^{n+1}$ homomorfizmalarıyla birlikte, her $n \in \mathbb{Z}$ için bir tane olmak üzere $C^n$ değişmeli gruplarından oluşan bir $C$ ailesine **değişmeli grupların kozincir kompleksi** (cochain complex of abelian groups) denir. $Z^n(C) = \ker \delta^n$'nin elemanları $n$-koçevrimler, $B^n(C) = \operatorname{im} \delta^{n-1}$'in elemanları $n$-kosınırlardır. $n$ dereceli **kohomoloji grubu** (cohomology group) şu bölüm grubudur:
 $$ H^n(C) = Z^n(C) / B^n(C) . $$ {#eq:coh-cohomology}
+:::
+
+::: lean def:coh-cochain
 :::
 
 Bu, dereceleri yükselen bir zincir kompleksidir (@def:shom-chain-complex), dolayısıyla Bölüm 6 ve 7'nin cebiri geçerlidir. Bir *kozincir dönüşümü* $f \colon C \to C'$, $\delta f = f \delta$ olan $f^n \colon C^n \to C'^n$ dönüşümlerinin bir ailesidir ve $f^* \colon H^n(C) \to H^n(C')$ dönüşümlerini indükler. $f$ ve $g$ kozincir dönüşümleri arasında bir *kozincir homotopisi*, $\delta s + s \delta = f - g$ olan $s \colon C^n \to C'^{n-1}$ dönüşümlerinin bir ailesidir. Zincirlerdeki gibi (@prop:shom-chain-homotopy), homotop kozincir dönüşümleri kohomoloji üzerinde aynı dönüşümleri indükler. Kozincir komplekslerinin kısa bir $0 \to A \to B \to C \to 0$ tam dizisi

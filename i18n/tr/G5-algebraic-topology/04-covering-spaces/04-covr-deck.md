@@ -1,7 +1,7 @@
 ---
 title: "Güverte dönüşümleri ve grup etkileri"
 source: content/G5-algebraic-topology/04-covering-spaces/04-covr-deck.md
-source_hash: "5beb9aa2"
+source_hash: "5d26814e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bu kısımda $p \colon \tilde{X} \to X$ bir örtü dönüşümüdür, $X$ yol ba
 $p \circ \varphi = p$ olan bir $\varphi \colon \tilde{X} \to \tilde{X}$ homeomorfizmasına $p$'nin bir **güverte dönüşümü** (deck transformation) denir. Güverte dönüşümleri bileşke altında bir grup, yani $\operatorname{Deck}(\tilde{X})$ güverte grubunu oluşturur.
 :::
 
+::: lean def:covr-deck
+:::
+
 Bir güverte dönüşümü, $p$'nin $p$ boyunca bir yükseltmesidir. Bu yüzden @prop:covr-unique-lift gereğince bir güverte dönüşümü tek bir noktanın görüntüsüyle belirlenir ve sabit noktası olan tek güverte dönüşümü birim dönüşümdür. $\tilde{f}$, $f$'yi yükseltiyorsa $\varphi \circ \tilde{f}$ de yükseltir. Dolayısıyla @eq:covr-fiber-action etkisiyle yazarsak
 $$ \varphi(\tilde{x} \cdot [f]) = \varphi(\tilde{x}) \cdot [f] \quad \text{şu değerler için: } \tilde{x} \in p^{-1}(x_0), \ [f] \in \pi_1(X, x_0) . $$ {#eq:covr-deck-commutes}
 
@@ -27,6 +30,9 @@ Bu örneklerin her birinde güverte grubu her lif üzerinde geçişli etki eder.
 
 ::: definition def:covr-normal (Normal örtü uzayı)
 $\operatorname{Deck}(\tilde{X})$, $p$'nin her lifi üzerinde geçişli etki ediyorsa $\tilde{X}$ örtü uzayına $X$'in bir **normal örtü uzayı** (normal covering space) denir.
+:::
+
+::: lean def:covr-normal
 :::
 
 Bazı kitaplar düzenli örtü der. Güverte dönüşümleri yolların yükseltmelerini yolların yükseltmelerine gönderdiğinden, güverte grubunun tek bir lif üzerinde geçişli etki etmesi yeterlidir. A3'ten, bir $H$ alt grubunun $N(H) = \{ g : g H g^{-1} = H \}$ normalleyenini hatırlayın (@def:act-centralizer). Bu, $\pi_1(X, x_0)$'ın, içinde $H$'nin normal olduğu en büyük alt grubudur.
@@ -59,6 +65,9 @@ Temel grup lif üzerinde sağdan, güverte grubu ise soldan etki eder. Teoremdek
 
 ::: definition def:covr-action (Örtü uzayı etkisi)
 Bir $G$ grubu bir $Y$ uzayı üzerinde homeomorfizmalarla etki etsin. Her $y \in Y$ noktasının, $g \in G$ için $g V$ kümeleri ikişer ikişer ayrık olan bir $V$ açık komşuluğu varsa bu etkiye **örtü uzayı etkisi** (covering space action) denir.
+:::
+
+::: lean def:covr-action
 :::
 
 $g V \cap h V = g (V \cap g^{-1} h V)$ olduğundan, her $g \ne 1$ için $V \cap g V$'nin boş olması yeterlidir. Bir örtü uzayı etkisi serbesttir: $g y = y$, $g = 1$ olmasını gerektirir. Bazı kitaplar has süreksiz etki der, ama bu adın başka anlamları da vardır.

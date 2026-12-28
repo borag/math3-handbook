@@ -1,7 +1,7 @@
 ---
 title: Türetmeler
 source: content/G4-manifolds/02-tangent-spaces/03-tgt-derivations.md
-source_hash: "5acd5c74"
+source_hash: "4dcbe2d4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ $\mathbb{R}^n$ üzerinde pürüzsüzdür; $\lVert \mathbf{x} \rVert \le r$ için
 
 Bir manifoldun Hausdorff koşulunun analiz için önemli olduğu yer burasıdır. İki orijinli doğru üzerinde, bir orijindeki tümsek öbür orijin yakınında sıfır olamaz ve ispat bozulur.
 
-::: proposition prop:tgt-local (Türetmeler yereldir) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
+::: proposition prop:tgt-local (Türetmeler yereldir)
 $v \in T_pM$ olsun ve $f, g \in C^\infty(M)$ fonksiyonları $p$'nin bir komşuluğunda aynı olsun. O zaman $v(f) = v(g)$ olur.
 :::
 
@@ -85,9 +85,12 @@ $v \in T_pM$ olsun ve $f, g \in C^\infty(M)$ fonksiyonları $p$'nin bir komşulu
 $h = f - g$ olsun. Bu fonksiyon $p$'nin açık bir $W$ komşuluğunda sıfırdır. @lem:tgt-bump içindeki gibi bir $\beta$ alın. O zaman $M$'nin tamamında $\beta h = 0$ olur: $W$ üzerinde $h = 0$ olduğundan, $K \subseteq W$ dışında ise $\beta = 0$ olduğundan. Dolayısıyla $\beta(p) = 1$ ve $h(p) = 0$ olduğundan $0 = v(\beta h) = \beta(p) \, v(h) + h(p) \, v(\beta) = v(h)$ bulunur.
 :::
 
+::: lean prop:tgt-local
+:::
+
 Yerellik, $M$'nin teğet uzaylarını ve $p$'yi içeren bir $U$ açık kümesinin teğet uzaylarını karşılaştırmamızı sağlar. $U$ açık kümesi, $M$'nin $U$ içinde kalan haritalarıyla bir manifolddur (@prop:smf-open-subset).
 
-::: proposition prop:tgt-open-subset (Bir açık alt kümenin teğet uzayı) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
+::: proposition prop:tgt-open-subset (Bir açık alt kümenin teğet uzayı)
 $U$, $M$'nin açık bir alt kümesi ve $p \in U$ olsun. $v$'yi $f \mapsto v(f|_U)$ türetmesine gönderen $T_pU \to T_pM$ dönüşümü bir vektör uzayı izomorfizmasıdır.
 :::
 
@@ -99,13 +102,16 @@ Bu bir türetmedir. $\widetilde{fg}$ ve $\tilde{f}\tilde{g}$ fonksiyonları $p$ 
 İki dönüşüm birbirinin tersidir. $f \in C^\infty(M)$ için $\iota(\kappa(w))(f) = w\big( (f|_U)^\sim \big) = w(f)$ olur, çünkü $(f|_U)^\sim$ fonksiyonu $p$ yakınında $f$ ile aynıdır. $f \in C^\infty(U)$ için $\kappa(\iota(v))(f) = v(\tilde{f}|_U) = v(f)$ olur; bu, $U$ manifoldunda @prop:tgt-local ile elde edilir.
 :::
 
+::: lean prop:tgt-open-subset
+:::
+
 Bundan sonra $T_pU$ ile $T_pM$ uzaylarını bu dönüşümle özdeşleştiriyoruz. $p$ noktasındaki bir teğet vektör, $p$ yakınında tanımlı fonksiyonlara etki eder.
 
 ## Öklid uzayının teğet uzayı
 
 $\mathbb{R}^n$ için bütün türetmeleri bulabiliriz. Araç, bir fonksiyonu $\mathbf{a}$ noktasındaki değeri artı $x^i - a^i$ koordinatlarının pürüzsüz fonksiyonlarla çarpımlarının toplamı olarak yazan, Hadamard'ın bir formülüdür.
 
-::: proposition prop:tgt-hadamard (Hadamard lemması) {lean="none: this library has not stated it yet"}
+::: proposition prop:tgt-hadamard (Hadamard lemması)
 $U \subseteq \mathbb{R}^n$, $\mathbf{a}$ merkezli bir açık yuvar ya da $\mathbb{R}^n$ olsun ve $f \in C^\infty(U)$ olsun. Şu koşulları sağlayan $g_1, \dots, g_n \in C^\infty(U)$ fonksiyonları vardır:
 $$ f(\mathbf{x}) = f(\mathbf{a}) + \sum_{i=1}^n (x^i - a^i) \, g_i(\mathbf{x}) \quad \text{şu noktalarda: } \mathbf{x} \in U , \qquad g_i(\mathbf{a}) = \frac{\partial f}{\partial x^i}(\mathbf{a}) . $$ {#eq:tgt-hadamard}
 :::
@@ -116,9 +122,12 @@ $$ f(\mathbf{x}) - f(\mathbf{a}) = \int_0^1 \frac{d}{dt} f\big( \mathbf{a} + t(\
 $g_i(\mathbf{x})$ son integral olsun. $\mathbf{x} = \mathbf{a}$ noktasında integrand $\partial_i f(\mathbf{a})$ sabitidir, bu yüzden $g_i(\mathbf{a}) = \partial_i f(\mathbf{a})$ olur. İntegrand $(t, \mathbf{x})$ bakımından pürüzsüzdür ve $U$ içindeki her kapalı $\bar{B}$ yuvarı için $[0, 1] \times \bar{B}$ üzerinde $\mathbf{x}$'e göre her mertebeden türevleri sınırlıdır. Bu yüzden, N1'deki @lem:tech-differentiate-under lemmasını her seferinde bir değişkene uygulayarak integral işareti altında istediğimiz kadar türev alabiliriz. Böylece $g_i$ pürüzsüzdür.
 :::
 
+::: lean prop:tgt-hadamard
+:::
+
 $n = 1$ ve $a = 0$ için lemma, $g(x) = \int_0^1 f'(tx) \, dt$ olmak üzere $f(x) = f(0) + x \, g(x)$ olduğunu söyler; bu, $x \ne 0$ için $(f(x) - f(0))/x$'e, $x = 0$ için $f'(0)$'a eşittir. $f = \cos$ için $g(x) = (\cos x - 1)/x$ elde ederiz. Hadamard lemması, $0$ noktasında tamamlanmış bu oranın pürüzsüz olduğunu söyler.
 
-::: theorem thm:tgt-basis (Öklid uzayının teğet uzayı) {lean="none: the proof needs Hadamard's lemma, which this library has not stated yet"}
+::: theorem thm:tgt-basis (Öklid uzayının teğet uzayı)
 $\mathbf{a} \in \mathbb{R}^n$ olsun. $\partial/\partial x^1|_{\mathbf{a}}, \dots, \partial/\partial x^n|_{\mathbf{a}}$ türetmeleri $T_{\mathbf{a}}\mathbb{R}^n$ uzayının bir tabanını oluşturur. Her $v \in T_{\mathbf{a}}\mathbb{R}^n$, $\mathbf{v} = \big( v(x^1), \dots, v(x^n) \big)$ vektörü boyunca $D_{\mathbf{v}}|_{\mathbf{a}}$ yönlü türevidir:
 $$ v = \sum_{i=1}^n v(x^i) \, \frac{\partial}{\partial x^i}\Big|_{\mathbf{a}} . $$ {#eq:tgt-basis}
 Dolayısıyla $\mathbf{v} \mapsto D_{\mathbf{v}}|_{\mathbf{a}}$ bir $\mathbb{R}^n \to T_{\mathbf{a}}\mathbb{R}^n$ izomorfizmasıdır ve $\dim T_{\mathbf{a}}\mathbb{R}^n = n$ olur. Aynısı, $\mathbf{a}$'yı içeren her açık $U$ kümesi için $T_{\mathbf{a}}U$ uzayında da geçerlidir.
@@ -130,6 +139,9 @@ Dolayısıyla $\mathbf{v} \mapsto D_{\mathbf{v}}|_{\mathbf{a}}$ bir $\mathbb{R}^
 *Germe.* $v \in T_{\mathbf{a}}\mathbb{R}^n$ ve $f \in C^\infty(\mathbb{R}^n)$ olsun. $U = \mathbb{R}^n$ alarak $f$'yi @eq:tgt-hadamard biçiminde yazın. Doğrusallık, @prop:tgt-constants ve @eq:tgt-leibniz gereğince şu eşitlik vardır:
 $$ v(f) = v\big( f(\mathbf{a}) \big) + \sum_{i=1}^n \Big( (a^i - a^i) \, v(g_i) + g_i(\mathbf{a}) \, v(x^i - a^i) \Big) = \sum_{i=1}^n v(x^i) \, \frac{\partial f}{\partial x^i}(\mathbf{a}) . $$
 Bu, @eq:tgt-basis denkleminin $f$'ye uygulanmış hâlidir. $\mathbf{a}$'yı içeren bir açık $U$ kümesi için @prop:tgt-open-subset önermesini kullanın.
+:::
+
+::: lean thm:tgt-basis
 :::
 
 İspat, çarpım kuralının işini nerede yaptığını gösterir. Bir türetme $f(\mathbf{a})$ sabitini yok eder ve $\mathbf{a}$ noktasında sıfır olan iki fonksiyonun $(x^i - a^i)(g_i - g_i(\mathbf{a}))$ çarpımlarını yok eder. Geriye $f$'nin birinci mertebeden kısmı kalır ve türetme ona bir yönlü türev olarak etki etmek zorundadır. Hadamard lemması $f$'nin pürüzsüz olmasını ister. $k$ sonlu olmak üzere $C^k$ sınıfındaki fonksiyonlar için, bir noktadaki türetmelerin uzayı sonsuz boyutludur ve tanım bozulurdu.

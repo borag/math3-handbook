@@ -1,7 +1,7 @@
 ---
 title: Herhangi bir parametrede eğrilik ve burulma
 source: content/G3-curves-and-surfaces/01-space-curves/01-scv-any-parameter.md
-source_hash: "16739c05"
+source_hash: "f4cf8f68"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \mathbf{T}' = v\kappa\mathbf{N} , \qquad \mathbf{N}' = -v\kappa\mathbf{T} + v
 
 ## Formüller
 
-::: theorem thm:scv-any-parameter (Herhangi bir parametrede çatı, eğrilik ve burulma)
+::: theorem thm:scv-any-parameter (Herhangi bir parametrede çatı, eğrilik ve burulma) {lean="none: Lean defines the frame, the curvature and the torsion by these formulas, so it does not prove that they agree with the frame, the curvature and the torsion of the arc length parameter"}
 $\boldsymbol{\gamma}$, hızı $v$ olan $C^3$ sınıfından regüler bir eğri olsun. Ancak ve ancak $\boldsymbol{\gamma}'(t) \times \boldsymbol{\gamma}''(t) \ne \mathbf{0}$ ise eğriliği $t$ noktasında pozitiftir. Böyle bir noktada şunlar geçerlidir:
 $$ \mathbf{T} = \frac{\boldsymbol{\gamma}'}{v} , \qquad \mathbf{B} = \frac{\boldsymbol{\gamma}' \times \boldsymbol{\gamma}''}{\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert} , \qquad \mathbf{N} = \mathbf{B} \times \mathbf{T} , $$ {#eq:scv-frame-any}
 $$ \kappa = \frac{\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert}{v^3} , \qquad \tau = \frac{\det(\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}''')}{\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert^2} . $$ {#eq:scv-kappa-tau-any}
@@ -29,9 +29,6 @@ $$ \boldsymbol{\gamma}'' = v'\mathbf{T} + v\mathbf{T}' = v'\mathbf{T} + v^2\kapp
 Böylece $\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' = vv'\,\mathbf{T} \times \mathbf{T} + v^3\kappa\,\mathbf{T} \times \mathbf{N} = v^3\kappa\mathbf{B}$ olur, çünkü $\mathbf{T} \times \mathbf{T} = \mathbf{0}$. Bu vektör ancak ve ancak $\kappa = 0$ ise $\mathbf{0}$'dır. Aksi hâlde uzunluğu $v^3\kappa$, yönü $\mathbf{B}$'dir. Bu, $\kappa$'yı, $\mathbf{B}$'yi ve $\mathbf{N} = \mathbf{B} \times \mathbf{T}$'yi verir, çünkü $\mathbf{T}, \mathbf{N}, \mathbf{B}$ pozitif yönlü bir ortonormal tabandır. Bir kez daha türev alır ve yine @eq:scv-frenet-t eşitliğini kullanırız:
 $$ \boldsymbol{\gamma}''' = (v'' - v^3\kappa^2)\mathbf{T} + \big(v v'\kappa + (v^2\kappa)'\big)\mathbf{N} + v^3\kappa\tau\,\mathbf{B} . $$
 Sütunları $\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}'''$ olan determinant, $(\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'') \cdot \boldsymbol{\gamma}'''$ karma çarpımıdır (@prop:triple-product). $\boldsymbol{\gamma}'''$'nün yalnızca $\mathbf{B}$ bileşeni katkı verir ve çarpım $v^3\kappa \cdot v^3\kappa\tau = v^6\kappa^2\tau$ olur. $\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert^2 = v^6\kappa^2$ ile bölmek $\tau$'yu verir.
-:::
-
-::: lean thm:scv-any-parameter
 :::
 
 İspat, formüllerin biçimini de açıklar. Hız vektörü $\mathbf{T}$ yönündedir. $\boldsymbol{\gamma}''$ ivmesinin teğetsel bir parçası vardır: $v'\mathbf{T}$. Bu parça yalnızca hızı değiştirir. Normal parçası $v^2\kappa\mathbf{N}$'dir. Bu, yarıçapı $1/\kappa$ olan bir virajı $v$ hızıyla alan bir arabanın merkezcil ivmesidir. $\boldsymbol{\gamma}'$ ve $\boldsymbol{\gamma}''$'nün düzlemi, eğrinin büküldüğü düzlemdir ve bu düzlemden yalnızca üçüncü türev çıkabilir.
@@ -52,7 +49,7 @@ $|t| \le 1.1$ için burulmuş kübik $(t, t^2, t^3)$ ve üç gölgesi: zeminde $
 
 ::: example ex:scv-viviani (Viviani eğrisi)
 @fig:scv-opening içindeki $\boldsymbol{\gamma}(t) = (1 + \cos t, \sin t, 2\sin(t/2))$, $0 \le t \le 4\pi$ eğrisi $x^2 + y^2 + z^2 = 4$ küresi üzerindedir, çünkü $(1 + \cos t)^2 + \sin^2 t = 2 + 2\cos t = 4 - 4\sin^2(t/2)$. Eğri aynı zamanda $(x - 1)^2 + y^2 = 1$ silindiri üzerindedir. Yani bir kürenin ve ona içeriden değen bir silindirin kesişimidir. Türevleri şunlardır:
-$$ \boldsymbol{\gamma}' = (-\sin t, \cos t, \cos\tfrac{t}{2}) , \qquad \boldsymbol{\gamma}'' = (-\cos t, -\sin t, -\tfrac12\sin\tfrac{t}{2}) , \qquad \boldsymbol{\gamma}''' = (\sin t, -\cos t, -\tfrac14\cos\tfrac{t}{2}) . $$
+$$ \begin{gathered} \boldsymbol{\gamma}' = (-\sin t, \cos t, \cos\tfrac{t}{2}) , \\ \boldsymbol{\gamma}'' = (-\cos t, -\sin t, -\tfrac12\sin\tfrac{t}{2}) , \\ \boldsymbol{\gamma}''' = (\sin t, -\cos t, -\tfrac14\cos\tfrac{t}{2}) . \end{gathered} $$
 Bir hesap $v^2 = 1 + \cos^2(t/2) = (3 + \cos t)/2$, $\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert^2 = (13 + 3\cos t)/8$ ve $\det(\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}''') = \frac34\cos(t/2)$ verir. Böylece şunlar elde edilir:
 $$ \kappa(t) = \frac{\sqrt{13 + 3\cos t}}{(3 + \cos t)^{3/2}} , \qquad \tau(t) = \frac{6\cos(t/2)}{13 + 3\cos t} . $$
 $t = 0$ için $\kappa = 1/2$ ve $\tau = 3/8$'dir. Eğrilik hiçbir zaman $1/2$'den küçük olmaz. Bu, kürenin bir büyük çemberinin eğriliğidir. @sec:scv-special kısmında bunun yarıçapı 2 olan bir küre üzerindeki her eğri için geçerli olduğu gösterilir.

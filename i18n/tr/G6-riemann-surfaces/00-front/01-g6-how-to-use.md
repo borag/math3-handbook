@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/G6-riemann-surfaces/00-front/01-g6-how-to-use.md
-source_hash: "bc86c315"
+source_hash: "55b7fdaf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
 4. Kısımlar. Her kısım, üzerinde elle hesap yapabileceğiniz bir yüzeyle başlar. Sonra tanımları, tam ispatlı teoremleri ve daha fazla örneği verir. Riemann-Roch teoreminin ya da uniformizasyonun ispatı gibi uzun bir ispat, numaralı adımlardan oluşan planıyla başlar ve ispat bu planı izler. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla algoritmalar verir. Örnekler, $F(x, y) = 0$'ın bir kökünün bir yol boyunca devamı, bir yüzeyin monodromisinden cinsi ve $X_0(N)$ modüler eğrisinin cinsidir. Programlar kitabın kaynağındaki `examples/G6` klasöründedir; yanlarındaki testler, programların bulduğu sayıları elle hesaplayabileceğiniz değerlerle karşılaştırır.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de karmaşık manifoldlar, örtü dönüşümleri, üst yarı düzlem ve modüler grup vardır. Riemann-Roch teoremi yoktur. Bu kitabın birçok tanımı ve teoremi Mathlib'deki adlarına bağlanmıştır ve her bölümde Lean ile bir alıştırma vardır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de karmaşık manifoldlar, örtü dönüşümleri, üst yarı düzlem ve modüler grup vardır. Riemann-Roch teoremi yoktur. Bu kitabın birçok tanımı ve teoremi Mathlib'deki adlarına bağlanmıştır ve her bölümde Lean ile bir alıştırma vardır. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular, cevapları bölümün sonunda.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye gittikleri ve başka kitaplar.
 9. Bir özet.

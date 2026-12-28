@@ -1,7 +1,7 @@
 ---
 title: Sabit eğrilikli dönel yüzeyler
 source: content/G3-curves-and-surfaces/12-constant-curvature/01-ccs-revolution.md
-source_hash: "d22d56b2"
+source_hash: "7572b3dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bu yüzden @eq:ccs-profile denkleminin bir çözümü, $\lvert \varphi' \rvert \
 
 $c > 0$ için $\mathbf{p} \mapsto c\,\mathbf{p}$ homotetisi uzunlukları $c$ ile, Gauss eğriliğini $1/c^2$ ile çarpar. Bu yüzden $K = 1$, $0$ ve $-1$ olan yüzeyleri bulmak yeterlidir.
 
-::: theorem thm:ccs-revolution (Sabit eğrilikli dönel yüzeyler)
+::: theorem thm:ccs-revolution (Sabit eğrilikli dönel yüzeyler) {lean="none: Lean checks only that each listed function solves the equation of the profile, not that the profile of a surface of revolution with constant curvature must be one of these functions"}
 $S$, profili $(\varphi, \psi)$ bir aralıkta yay uzunluğuyla parametrize edilmiş ve $\varphi > 0$ olan bir dönel yüzey olsun ve $K$, $S$ üzerinde sabit olsun. $s$ kaydırıldıktan sonra ve gerekirse $s \mapsto -s$ değişimiyle, $\varphi$ fonksiyonu aşağıdakilerden biridir ve $\psi$ @eq:ccs-height ile verilir.
 
 1. $K = 0$ ise $\varphi = as + b$ ve $\lvert a \rvert \le 1$ olur.
@@ -36,9 +36,6 @@ $S$, profili $(\varphi, \psi)$ bir aralıkta yay uzunluğuyla parametrize edilmi
 - $\lvert A \rvert = \lvert B \rvert$ ise $A > 0$ için $\varphi = A e^{\pm s}$ olur. $s \mapsto -s$ değişimi $A e^{-s}$ verir ve $\log A$ kadar kaydırma $e^{-s}$ verir.
 
 $\varphi > 0$ olduğundan $A = B = 0$ durumu ortaya çıkmaz.
-:::
-
-::: lean thm:ccs-revolution
 :::
 
 ## Eğrilik 1 ve eğrilik 0

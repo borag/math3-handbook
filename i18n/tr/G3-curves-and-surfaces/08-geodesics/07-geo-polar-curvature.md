@@ -1,7 +1,7 @@
 ---
 title: Kutupsal koordinatlarda eğrilik
 source: content/G3-curves-and-surfaces/08-geodesics/07-geo-polar-curvature.md
-source_hash: "8bca906f"
+source_hash: "d19f51b4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,16 +32,13 @@ $g = \rho h$ fonksiyonu, $\rho = 0$ dâhil olmak üzere $(\rho, \theta)$ değiş
 $$ g(\rho, \theta) = \rho - \frac{K(\mathbf{p})}{6}\,\rho^3 + R(\rho, \theta) , \qquad \lvert R(\rho, \theta) \rvert \le M\rho^4 , $$ {#eq:geo-g-taylor}
 Burada $M$, $\theta$'ya bağlı olmayan bir sabittir.
 
-::: theorem thm:geo-circumference (Bertrand, Diguet ve Puiseux)
+::: theorem thm:geo-circumference (Bertrand, Diguet ve Puiseux) {lean="none: this library has only the step from the first formula to the second, not the expansion of the length of the geodesic circle"}
 $C(r)$, $\mathbf{p}$ etrafındaki $r$ yarıçaplı jeodezik çemberin uzunluğu olsun. O zaman
 $$ C(r) = 2\pi r - \frac{\pi}{3}\,K(\mathbf{p})\,r^3 + O(r^4) , \qquad K(\mathbf{p}) = \lim_{r \to 0} \frac{3}{\pi} \cdot \frac{2\pi r - C(r)}{r^3} . $$ {#eq:geo-circumference}
 :::
 
 ::: proof
 @eq:geo-g-taylor ifadesini $0 \le \theta \le 2\pi$ üzerinde $\rho = r$ alarak integre edin ve @eq:geo-circle-length kullanın.
-:::
-
-::: lean thm:geo-circumference
 :::
 
 Yüzeydeki bir böcek $K(\mathbf{p})$ değerini bir iple ölçebilir. $\mathbf{p}$ noktasından her yönde $r$ uzaklığı kadar yürür, noktaları işaretler ve bu noktalardan geçen kapalı eğrinin uzunluğunu ölçer. Eğri $2\pi r$'den kısaysa eğrilik pozitiftir, uzunsa eğrilik negatiftir. Bu, $K$'nin içsel olduğunun bir ispatı daha olur ve hiçbir haritaya ihtiyaç duymaz. Aynı şekilde $r$ yarıçaplı jeodezik diskin alanı $\pi r^2 - \frac{\pi}{12}K(\mathbf{p})\,r^4 + O(r^5)$ olur (@exr:geo-area-proof). @fig:geo-circumference içindeki resim, sabit eğrilikli üç yüzeyi karşılaştırır.

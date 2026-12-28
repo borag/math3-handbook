@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: izotermal koordinatlar"
 source: content/G6-riemann-surfaces/01-riemann-surfaces/09-rsurf-link-g3.md
-source_hash: "f188dcb7"
+source_hash: "12710f92"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,6 @@ Minimal bir yüzey için daha fazlası doğrudur. İzotermal bir parametrizasyon
 
 ## G3'ün cinsi {#sec:rsurf-link-g3-genus link=G3}
 
-G3, kompakt ve bağlantılı bir yüzeyin cinsini ayrık kulplarıyla tanımlar (@def:ggb-genus) ve cinsi $g$ olan bir yüzeyin Euler karakteristiğinin $2 - 2g$ olduğunu gösterir (@thm:ggb-classification). @eq:rsurf-euler-genus gereğince aynı sayı Kısım 1.8'in cinsini belirler. Demek ki kompakt, bağlantılı ve yönlendirilmiş bir düzgün $S$ yüzeyi için G3'ün cinsi, yukarıdaki karmaşık yapının $g(S)$ cinsidir ve global Gauss-Bonnet teoremi şöyle okunur:
+G3, kompakt ve bağlantılı bir yüzeyin cinsini ayrık kulplarıyla tanımlar (@def:ggb-genus) ve cinsi $g$ olan bir yüzeyin Euler karakteristiğinin $2 - 2g$ olduğunu gösterir (@prop:ggb-genus-chi). @eq:rsurf-euler-genus gereğince aynı sayı Kısım 1.8'in cinsini belirler. Demek ki kompakt, bağlantılı ve yönlendirilmiş bir düzgün $S$ yüzeyi için G3'ün cinsi, yukarıdaki karmaşık yapının $g(S)$ cinsidir ve global Gauss-Bonnet teoremi şöyle okunur:
 $$ \iint_S K \, dA = 2 \pi (2 - 2 g(S)) , $$
 bu eşitlik @thm:ggb-gauss-bonnet teoreminden gelir. O teorem $\mathbb{R}^3$ içindeki yüzeyler hakkındadır, ama aynı formül kompakt ve yönlendirilmiş soyut bir yüzey üzerindeki bir metrik için de geçerlidir. Demek ki, sabit $K$ eğrilikli bir metriği olan kompakt bir Riemann yüzeyi üzerinde cins, $K$'nin işaretini belirler: $g = 0$ için $K > 0$, $g = 1$ için $K = 0$ ve $g \ge 2$ için $K < 0$. Bölüm 10 son durumu hiperbolik düzlemle birlikte kullanır.

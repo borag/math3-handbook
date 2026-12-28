@@ -1,7 +1,7 @@
 ---
 title: Weierstrass-Enneper formülleri
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/04-msf-weierstrass.md
-source_hash: "6a758a5b"
+source_hash: "f9426500"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $$ \phi_1 = \tfrac12 f \, (1 - g^2) , \qquad \phi_2 = \tfrac{i}{2} f \, (1 + g^2
 ::: lean def:msf-weierstrass-data
 :::
 
-::: theorem thm:msf-weierstrass (Weierstrass-Enneper formülleri)
+::: theorem thm:msf-weierstrass (Weierstrass-Enneper formülleri) {lean="none: this library has only the first fundamental form at one point, not that the surface is minimal and not its normal"}
 $(f, g)$ Weierstrass verisi ve $\mathbf{x}$ onun yüzeyi olsun. O zaman
 $$ E = G = \lambda^2 = \tfrac14 \lvert f \rvert^2 \big( 1 + \lvert g \rvert^2 \big)^2 , \qquad F = 0 . $$
 Dolayısıyla $\mathbf{x}$, bir noktada ancak ve ancak $f(z) \ne 0$ ise regülerdir. Orada minimaldir ve birim normali şudur:
@@ -50,9 +50,6 @@ $$ \sum_k n_k \phi_k = f \big( (1 - g^2)\operatorname{Re} g + i(1 + g^2)\operato
 Bu toplamın gerçek ve sanal kısımları $\langle \mathbf{n}, \mathbf{x}_u \rangle$ ve $-\langle \mathbf{n}, \mathbf{x}_v \rangle$'dir. Yani $\mathbf{n}$ yüzeye normaldir ve $\lVert \mathbf{n} \rVert = 1 + \lvert g \rvert^2$. İşaret için, $\mathbf{x}_u \times \mathbf{x}_v$ vektörünün üçüncü koordinatı
 $$ \operatorname{Re}\phi_2 \operatorname{Im}\phi_1 - \operatorname{Re}\phi_1 \operatorname{Im}\phi_2 = \operatorname{Im}\big( \phi_1 \bar\phi_2 \big) = \tfrac14 \lvert f \rvert^2 \big( \lvert g \rvert^4 - 1 \big) = \lambda^2 \, \frac{\lvert g \rvert^2 - 1}{1 + \lvert g \rvert^2} , $$
 ve bu, $\lambda^2 \mathbf{n}/\lVert \mathbf{n} \rVert$ vektörünün üçüncü koordinatıdır. Bu, $\lvert g \rvert \ne 1$ olan yerlerde işareti belirler. $g$ sabit değilse bu noktalar yoğundur ve işaret süreklilikle her yerde geçerlidir. $g$ sabitse yüzey bir düzlemde yatar ve $\mathbf{x}_u \times \mathbf{x}_v$'nin doğrudan hesabı işareti verir.
-:::
-
-::: lean thm:msf-weierstrass
 :::
 
 @eq:msf-normal normali, @eq:rsf-stereo-inverse gereğince, birim kürenin @eq:rsf-stereo stereografik izdüşümü $g(z)$ olan noktasıdır. Yani $g$, stereografik haritada okunan Gauss dönüşümüdür ve $f$ yüzeyin büyüklüğünü belirler.
@@ -123,7 +120,7 @@ Testler sonucu, $(1, z)$ verisi için @def:msf-enneper ile karşılaştırır. $
 
 @alg:msf-weierstrass algoritmasındaki $t$ açısı her $\phi_k$'yi $e^{it}$ ile çarpar. Bu, @eq:msf-isotropic eşitliğindeki her iki toplamı korur, dolayısıyla aynı $\lambda$ ile yeni bir minimal yüzey verir. $t = \pi/2$ olan yüzey [eşlenik yüzey]{.idx}dir ve bütün aileye **ilişkili aile** (associate family) denir. Bu aile yalnızca polinom verisi için değil, her minimal yüzey için vardır.
 
-::: proposition prop:msf-associate-family (İlişkili aile)
+::: proposition prop:msf-associate-family (İlişkili aile) {lean="none: this library has only that the first fundamental form stays the same at one point, not the existence of the conjugate chart"}
 $\mathbf{x} \colon B \to \mathbb{R}^3$, açık bir $B$ diski üzerinde izotermal koordinatlı minimal bir harita olsun. O zaman $B$ üzerinde, @eq:msf-phi gösteriminde $\phi^* = i\phi$ olan, bir öteleme farkıyla tek olan minimal bir $\mathbf{x}^*$ haritası vardır. Her $t$ için
 $$ \mathbf{x}_t = \cos t \, \mathbf{x} + \sin t \, \mathbf{x}^* $$
 dönüşümü minimaldir ve izotermaldir, $\mathbf{x}$ ile aynı $\lambda$'ya sahiptir ve aynı birim normal $N(u, v)$'ye sahiptir. Yani $\mathbf{x}(u, v) \mapsto \mathbf{x}_t(u, v)$ dönüşümleri yerel izometrilerdir.
@@ -137,9 +134,6 @@ ve $\Delta x^*_k = \partial_u\partial_v x_k - \partial_v\partial_u x_k = 0$. $\m
 Normal için $\phi = \mathbf{a} + i\mathbf{b}$ yazın; burada $\mathbf{a} = \mathbf{x}_u$ ve $\mathbf{b} = -\mathbf{x}_v$ gerçek vektörlerdir. Vektörel çarpım, aynı formülle karmaşık vektörlere genişletildiğinde $\phi \times \bar\phi = -2i \, \mathbf{a} \times \mathbf{b}$ verir, dolayısıyla
 $$ \mathbf{x}_u \times \mathbf{x}_v = -\mathbf{a} \times \mathbf{b} = -\tfrac{i}{2} \, \phi \times \bar\phi . $$
 $\phi_t = e^{it}\phi$ için $e^{it} e^{-it} = 1$ çarpanı düşer, dolayısıyla $\mathbf{x}_{t,u} \times \mathbf{x}_{t,v} = \mathbf{x}_u \times \mathbf{x}_v$. Son iddia @thm:ffm-isometry-criterion teoreminden çıkar.
-:::
-
-::: lean prop:msf-associate-family
 :::
 
 Polinom verisi için eşlenik yüzey $(if, g)$ verisinin yüzeyidir ve $\mathbf{x}_t$, $(e^{it} f, g)$ verisinin yüzeyidir. $\mathbf{c}(u, v) = (\cosh v\cos u, \cosh v\sin u, v)$ katenoidi için @eq:msf-phi sayıları
