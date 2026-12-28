@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kenarı $a + b$ olan bir küpün hacmi $(a + b)^3$'tür. Kare için olduğu gibi bunun için de bir formül var mı? Toplamın karesini bir kez daha $a + b$ ile çarparız.
+Ayrıtı $a + b$ olan bir küpün hacmi $(a + b)^3$'tür. Kare için olduğu gibi bunun için de bir formül var mı? Toplamın karesini bir kez daha $a + b$ ile çarparız.
 
 ## Toplamın küpü
 
@@ -26,10 +26,10 @@ Altı çarpım $a^3$, $a^2b$, $2a^2b$, $2ab^2$, $ab^2$ ve $b^3$'tür. Benzer ter
 $$ (a - b)^3 = a^3 + 3a^2(-b) + 3a(-b)^2 + (-b)^3 = a^3 - 3a^2b + 3ab^2 - b^3. $$
 :::
 
-@fig:sp-cube ilk formülü pozitif $a$ ve $b$ için gösterir. Kenarı $a + b$ olan küpü, her yüz çiftine paralel birer düzlemle, bir köşeden $a$ uzaklıkta kesin. Küp 8 kutuya ayrılır: bir $a^3$ küpü, bir $b^3$ küpü, boyutları $a$, $a$, $b$ olan üç kutu ve boyutları $a$, $b$, $b$ olan üç kutu.
+@fig:sp-cube ilk formülü pozitif $a$ ve $b$ için gösterir. Ayrıtı $a + b$ olan küpü, her yüz çiftine paralel birer düzlemle, bir köşeden $a$ uzaklıkta kesin. Küp 8 kutuya ayrılır: bir $a^3$ küpü, bir $b^3$ küpü, boyutları $a$, $a$, $b$ olan üç kutu ve boyutları $a$, $b$, $b$ olan üç kutu.
 
 ::: figure fig:sp-cube {fig=s15-sp-cube width=0.9}
-(a) Kenarı $a + b$ olan bir küp, üç düzlemle kesilerek 8 kutuya ayrılmış. (b) Birbirinden ayrılmış 8 kutu: $a^3$ küpü (boyalı), üç $a^2b$ kutusu, üç $ab^2$ kutusu ve küçük $b^3$ küpü. Böylece $(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$.
+(a) Ayrıtı $a + b$ olan bir küp, üç düzlemle kesilerek 8 kutuya ayrılmış. (b) Birbirinden ayrılmış 8 kutu: $a^3$ küpü (boyalı), üç $a^2b$ kutusu, üç $ab^2$ kutusu ve küçük $b^3$ küpü. Böylece $(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$.
 :::
 
 ::: example ex:sp-cube-sum
@@ -73,10 +73,10 @@ $$ (a + b)\left(a^2 - ab + b^2\right) = a^3 - a^2b + ab^2 + a^2b - ab^2 + b^3 = 
 $a^2b$ ve $ab^2$ terimleri bir kez $+$ ile, bir kez $-$ ile görünür, bu yüzden birbirini götürür. İkinci formül için $b$ yerine $-b$ koyun: $a^3 + (-b)^3 = a^3 - b^3$ ve $\left(a + (-b)\right)\left(a^2 - a(-b) + (-b)^2\right) = (a - b)\left(a^2 + ab + b^2\right)$.
 :::
 
-@fig:sp-cube-diff, $a > b > 0$ için iki küpün farkını gösterir. Kenarı $a$ olan bir küpün köşesinden kenarı $b$ olan küçük bir küp alınır. Kalan parça üç kutuya ayrılır. Üçünün de bir yöndeki yüksekliği $a - b$'dir ve öteki kenarları $a^2 + ab + b^2$ ifadesini verir.
+@fig:sp-cube-diff, $a > b > 0$ için iki küpün farkını gösterir. Ayrıtı $a$ olan bir küpün köşesinden ayrıtı $b$ olan küçük bir küp alınır. Kalan parça üç kutuya ayrılır. Üçünün de bir yöndeki yüksekliği $a - b$'dir ve öteki ayrıtları $a^2 + ab + b^2$ ifadesini verir.
 
 ::: figure fig:sp-cube-diff {fig=s15-sp-cube-diff width=0.5}
-Üst ön köşesinden kenarı $b$ olan bir küp çıkarılmış, kenarı $a$ olan bir küp. Kalan parça üç kutudan oluşur: altta $a \cdot a \cdot (a - b)$, arkada $a \cdot b \cdot (a - b)$ ve yanda $b \cdot b \cdot (a - b)$. Toplamları $(a - b)(a^2 + ab + b^2)$'dir.
+Üst ön köşesinden ayrıtı $b$ olan bir küp çıkarılmış, ayrıtı $a$ olan bir küp. Kalan parça üç kutudan oluşur: altta $a \cdot a \cdot (a - b)$, arkada $a \cdot b \cdot (a - b)$ ve yanda $b \cdot b \cdot (a - b)$. Toplamları $(a - b)(a^2 + ab + b^2)$'dir.
 :::
 
 ::: example ex:sp-sum-cubes

@@ -1,5 +1,5 @@
 ---
-title: Toplam çarpı fark
+title: "Toplam ile farkın çarpımı: iki kare farkı"
 source: content/S15-polynomials-and-quadratic-equations/04-special-products/02-sp-difference-squares.md
 source_hash: "cec9ed6a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -66,7 +66,7 @@ Teorem, yuvarlak bir sayıya eşit uzaklıktaki iki sayıyı çarpmanın kısa b
 @fig:sp-mental (a) örneğinin fikrini daha küçük sayılarla kareli bir ızgara üzerinde gösterir: $9 \cdot 7 = (8 + 1)(8 - 1) = 8^2 - 1 = 63$.
 
 ::: figure fig:sp-mental {fig=s15-sp-mental width=0.8}
-(a) 8'e 8 bir kare; en üst satırındaki 8 birim kare boyalıdır. (b) Bu karelerden 7'sini yeni bir sütun olarak sağ yana taşıyın. Sonuç 9'a 7 bir dikdörtgendir ve bir birim kare artar. Yani $9 \cdot 7 = 8^2 - 1$.
+(a) Kenarı 8 olan bir kare; en üst satırındaki 8 birim kare boyalıdır. (b) Bu karelerden 7'sini yeni bir sütun olarak sağ yana taşıyın. Sonuç 9 × 7 boyutlarında bir dikdörtgendir ve bir birim kare artar. Yani $9 \cdot 7 = 8^2 - 1$.
 :::
 
 ## Formülü tersten okumak

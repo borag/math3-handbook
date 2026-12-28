@@ -31,7 +31,7 @@ Orta terimi ayırarak çarpanlarına ayırın.
 :::
 
 ::: exercise exr:fac-special {level=1}
-Bir özel çarpımdan yararlanarak çarpanlarına ayırın.
+Bir özdeşlikten yararlanarak çarpanlarına ayırın.
 
 (a) $x^2 - 121$ (b) $49a^2 - 4b^2$ (c) $x^2 + 12x + 36$ (d) $16x^2 - 24x + 9$ (e) $x^3 - 1$ (f) $64 + y^3$
 :::
@@ -115,7 +115,7 @@ $x^2 + 4x + 3$, $x^2 + 4x + 4$ ve $x^2 + 4x + 5$ ifadelerinden hangileri, $p$ ve
 :::
 
 ::: exercise exr:fac-fermat {level=4 source=oconnor2018p}
-Pierre de Fermat büyük sayıları çarpanlarına ayırmak için bir yöntem geliştirdi. Bu türden bir yöntem iki kare farkını kullanır. Bir $N$ tek sayısını çarpanlarına ayırmak için $N$'nin üstündeki $a^2$ karelerini sırayla deneyin; $a^2 - N$ bir $b^2$ karesi olunca durun. O zaman $N = (a - b)(a + b)$ olur.
+Pierre de Fermat büyük sayıları çarpanlarına ayırmak için bir yöntem geliştirdi. Bu türden bir yöntem iki kare farkını kullanır. Bir $N$ tek sayısını çarpanlarına ayırmak için $N$'den büyük $a^2$ karelerini sırayla deneyin; $a^2 - N$ bir $b^2$ karesi olunca durun. O zaman $N = (a - b)(a + b)$ olur.
 
 (a) Bu yöntemle $8051$ ve $5959$ sayılarını çarpanlarına ayırın.
 

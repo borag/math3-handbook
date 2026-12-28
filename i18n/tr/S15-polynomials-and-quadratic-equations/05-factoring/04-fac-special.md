@@ -1,5 +1,5 @@
 ---
-title: Özel çarpımları tanımak
+title: Özdeşlikleri tanımak
 source: content/S15-polynomials-and-quadratic-equations/05-factoring/04-fac-special.md
 source_hash: "b840c9af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -12,7 +12,7 @@ $x^2 + 6x + 9$ ifadesinin karoları bir kare oluşturur: bir $x^2$ karosu, iki k
 (a) $x^2 + 6x + 9$ ifadesinin karoları kenarı $x + 3$ olan bir kare oluşturur. (b) $x^2 + 6x + 8$ ifadesinin karoları kare oluşturmaz: aynı yerde bir birim kare eksiktir (kesik çizgili). Karolar $(x + 2)(x + 4)$ dikdörtgenini oluşturur.
 :::
 
-Bölüm 4'teki her özel çarpım, sağdan sola okunduğunda bir çarpanlara ayırma kuralıdır. Bu kısımda bir kuralın ne zaman uygulanabileceğini görmeyi öğreneceğiz.
+Bölüm 4'teki her özdeşlik, sağdan sola okunduğunda bir çarpanlara ayırma kuralıdır. Bu kısımda bir kuralın ne zaman uygulanabileceğini görmeyi öğreneceğiz.
 
 ## Tam kareler
 
@@ -45,7 +45,7 @@ Bir kare eksi bir kare biçiminde olan iki terimli bir polinom, $A^2 - B^2 = (A 
 ::: example ex:fac-difference
 (a) $25x^2 - 49 = (5x)^2 - 7^2 = (5x + 7)(5x - 7)$.
 
-(b) $x^4 - 16 = \left(x^2\right)^2 - 4^2 = \left(x^2 + 4\right)\left(x^2 - 4\right) = \left(x^2 + 4\right)(x + 2)(x - 2)$. $x^2 - 4$ çarpanı yine bir iki kare farkıdır.
+(b) $x^4 - 16 = \left(x^2\right)^2 - 4^2 = \left(x^2 + 4\right)\left(x^2 - 4\right) = \left(x^2 + 4\right)(x + 2)(x - 2)$. $x^2 - 4$ çarpanı da iki kare farkıdır.
 
 (c) $(x + 1)^2 - 9 = (x + 1 + 3)(x + 1 - 3) = (x + 4)(x - 2)$. Burada $A$, $x + 1$ parantezidir.
 
@@ -67,7 +67,7 @@ Akılda tutmak için bir ipucu: kısa parantezdeki işaret, küplerin arasındak
 
 (b) $x^3 + 125 = (x + 5)\left(x^2 - 5x + 25\right)$.
 
-(c) $a^6 - b^6$. Bir iki kare farkı olarak $a^6 - b^6 = \left(a^3 + b^3\right)\left(a^3 - b^3\right)$ olur. Sonra her parantez bir iki küp toplamı ya da farkıdır:
+(c) $a^6 - b^6$. İki kare farkı olarak $a^6 - b^6 = \left(a^3 + b^3\right)\left(a^3 - b^3\right)$ olur. Sonra her parantez iki küp toplamı ya da iki küp farkıdır:
 $$ a^6 - b^6 = (a + b)\left(a^2 - ab + b^2\right)(a - b)\left(a^2 + ab + b^2\right). $$
 :::
 
@@ -85,11 +85,11 @@ Aynı kurallar, karelere ya da küplere yakın büyük sayıları da çarpanlar�
 (d) $9991 = 10\,000 - 9 = 103 \cdot 97$.
 :::
 
-Bu sayılar ilk bakışta asal görünür ama her biri bir iki kare farkı ya da bir iki küp toplamıdır. Bu fikir, Fermat'nın büyük sayıların çarpanlarını bulma yönteminin temelidir (@exr:fac-fermat).
+Bu sayılar ilk bakışta asal görünür ama her biri iki kare farkı ya da iki küp toplamıdır. Bu fikir, Fermat'nın büyük sayıların çarpanlarını bulma yönteminin temelidir (@exr:fac-fermat).
 
 ::: check chk:fac-special
 1. Hangileri tam kare üç terimlidir? Olanları çarpanlarına ayırın: $x^2 - 14x + 49$, $9a^2 + 6a + 4$, $16x^2 + 40xy + 25y^2$.
 2. $81 - x^2$ ve $(x - 2)^2 - 25$ ifadelerini çarpanlarına ayırın.
 3. $x^3 - 8$ ve $27a^3 + 1$ ifadelerini çarpanlarına ayırın.
-4. 391'i bir iki kare farkı olarak yazın ve çarpanlarına ayırın.
+4. 391'i iki kare farkı olarak yazın ve çarpanlarına ayırın.
 :::

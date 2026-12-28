@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$2x^3 - 18x$ ifadesini çarpanlarına ayırın. Bir öğrenci ortak çarpan $2x$'i görür ve $2x\left(x^2 - 9\right)$ yazar. İş bitti mi? Hayır: parantez bir iki kare farkıdır, bu yüzden
+$2x^3 - 18x$ ifadesini çarpanlarına ayırın. Bir öğrenci ortak çarpan $2x$'i görür ve $2x\left(x^2 - 9\right)$ yazar. İş bitti mi? Hayır: parantezin içi iki kare farkıdır, bu yüzden
 $$ 2x^3 - 18x = 2x(x + 3)(x - 3). $$
 Şimdi hiçbir çarpan daha fazla ayrılamaz. Çarpanlara ayırma ancak her çarpan yeniden kontrol edildiğinde biter.
 
@@ -34,11 +34,11 @@ Demek ki $x^2 - 9 = (x + 3)(x - 3)$ olduğu için $2x\left(x^2 - 9\right)$ tamam
 
 (b) $x^4 - 13x^2 + 36$. $t = x^2$ ile bu ifade $t^2 - 13t + 36 = (t - 4)(t - 9)$ olur. Böylece $x^4 - 13x^2 + 36 = \left(x^2 - 4\right)\left(x^2 - 9\right) = (x - 2)(x + 2)(x - 3)(x + 3)$.
 
-(c) $x^3 - x^2 - 4x + 4 = x^2(x - 1) - 4(x - 1) = (x - 1)\left(x^2 - 4\right) = (x - 1)(x - 2)(x + 2)$. Gruplandırma bir iki kare farkı verir ve 3. adım onu bulur.
+(c) $x^3 - x^2 - 4x + 4 = x^2(x - 1) - 4(x - 1) = (x - 1)\left(x^2 - 4\right) = (x - 1)(x - 2)(x + 2)$. Gruplandırma iki kare farkı verir ve 3. adım onu bulur.
 
 (d) $-4a^2 + 24ab - 36b^2 = -4\left(a^2 - 6ab + 9b^2\right) = -4(a - 3b)^2$.
 
-(e) $x^6 - 64$. Bir iki kare farkı olarak $\left(x^3 - 8\right)\left(x^3 + 8\right)$, sonra iki küp:
+(e) $x^6 - 64$. İki kare farkı olarak $\left(x^3 - 8\right)\left(x^3 + 8\right)$, sonra iki küp:
 $$ x^6 - 64 = (x - 2)\left(x^2 + 2x + 4\right)(x + 2)\left(x^2 - 2x + 4\right). $$
 :::
 
@@ -60,13 +60,13 @@ $x^2 + x + 1 = (x + p)(x + q)$ eşitliğini her $x$ için sağlayan $p$ ve $q$ t
 Böyle $p$ ve $q$ tam sayılarının var olduğunu varsayalım. @prop:fac-monic ile $p + q = 1$ ve $pq = 1$ olur. Çarpımı 1 olan tam sayılar yalnızca $p = q = 1$ ve $p = q = -1$'dir. Toplamları $2$ ve $-2$'dir ve hiçbiri 1 değildir. Bu, $p + q = 1$ ile çelişir, bu yüzden $p$ ve $q$ yoktur.
 :::
 
-@fig:fac-fail aynı gerçeği karolarla gösterir. Yalnızca bir $x$ şeridi vardır, bu yüzden karenin yalnızca bir kenarı boyunca durabilir.
+@fig:fac-fail aynı sonucu karolarla gösterir. Yalnızca bir $x$ şeridi vardır, bu yüzden karenin yalnızca bir kenarı boyunca durabilir.
 
 ::: figure fig:fac-fail {fig=s15-fac-fail width=0.9}
-$x^2 + x + 1$ ifadesinin karolarını bir dikdörtgen olarak dizmek için iki deneme. (a) Kare ve şerit $x$ çarpı $x + 1$ bir dikdörtgen oluşturur ve birim kare artar. (b) Birim kare köşedeyken ikinci bir şerit eksiktir (kesik çizgili): bunlar $(x + 1)^2 = x^2 + 2x + 1$ karoları olurdu.
+$x^2 + x + 1$ ifadesinin karolarını bir dikdörtgen olarak dizmek için iki deneme. (a) Kare ve şerit, kenarları $x$ ve $x + 1$ olan bir dikdörtgen oluşturur ve birim kare artar. (b) Birim kare köşedeyken ikinci bir şerit eksiktir (kesik çizgili): bunlar $(x + 1)^2 = x^2 + 2x + 1$ karoları olurdu.
 :::
 
-@prop:fac-split-converse ile aynısı, tam sayılarla her $(px + q)(rx + s)$ çarpanlara ayırma için de geçerlidir: çarpımı $ac$ olan çiftler üzerindeki arama sonludur. Aslında $x^2 + x + 1$, herhangi bir $r$ sayısı için, kesir ya da kareköklü ifade bile olsa, $x - r$ biçiminde bir çarpanı yoktur. Böyle bir çarpan, $x = r$ için değeri 0 yapardı. Ama açınca $x^2 + x + 1 = \left(x + \frac{1}{2}\right)^2 + \frac{3}{4}$ olur ve bir kare hiçbir zaman negatif değildir, bu yüzden değer her zaman en az $\frac{3}{4}$'tür. Bölüm 7 böyle bir biçimin nasıl bulunacağını gösterir, Bölüm 8 ise bütün üç terimliler için bir test verir.
+@prop:fac-split-converse ile aynısı, tam sayılarla her $(px + q)(rx + s)$ çarpanlara ayırma için de geçerlidir: çarpımı $ac$ olan çiftler üzerindeki arama sonludur. Aslında $r$ bir kesir ya da irrasyonel bir sayı bile olsa, $x^2 + x + 1$ polinomunun $x - r$ biçiminde bir çarpanı yoktur. Böyle bir çarpan, $x = r$ için değeri 0 yapardı. Ama açınca $x^2 + x + 1 = \left(x + \frac{1}{2}\right)^2 + \frac{3}{4}$ olur ve bir kare hiçbir zaman negatif değildir, bu yüzden değer her zaman en az $\frac{3}{4}$'tür. Bölüm 7 böyle bir biçimin nasıl bulunacağını gösterir, Bölüm 8 ise bütün üç terimliler için bir test verir.
 
 Neyin çarpanlarına ayrılmış sayıldığı, izin verdiğimiz sayılara bağlıdır. Tam sayılarla $x^2 - 2$ çarpanlarına ayrılmaz: çarpımı $-2$ olan çiftler $1, -2$ ve $-1, 2$'dir, toplamları $-1$ ve $1$'dir, 0 değildir. Kareköklü ifadelerle ayrılır: $x^2 - 2 = \left(x + \sqrt{2}\right)\left(x - \sqrt{2}\right)$. Bu bölümde, başka türlü söylemedikçe “çarpanlarına ayırmak”, “tam sayılarla çarpanlarına ayırmak” demektir.
 

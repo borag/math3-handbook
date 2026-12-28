@@ -11,7 +11,7 @@ $$ V = x(30 - 2x)(20 - 2x). $$
 $x = 1$ için hacim $1 \cdot 28 \cdot 18 = 504$ cm³, $x = 5$ için $5 \cdot 20 \cdot 10 = 1000$ cm³'tür. Hangi kesim en büyük kutuyu verir?
 
 ::: figure fig:poly-opening {fig=s15-poly-opening width=1}
-(a) Her köşesinden kenarı $x$ olan bir kare kesilmiş 30 cm'ye 20 cm'lik bir karton. Kesik çizgiler katlama yerleridir. (b) Üstü açık kutu: tabanı $30 - 2x$ ile $20 - 2x$, yüksekliği $x$'tir.
+(a) Her köşesinden kenarı $x$ olan bir kare kesilmiş 30 cm × 20 cm boyutlarında bir karton. Kesik çizgiler katlama yerleridir. (b) Üstü açık kutu: tabanı $30 - 2x$ ile $20 - 2x$, yüksekliği $x$'tir.
 :::
 
 $V$ formülü üç çarpanın çarpımıdır. Çarpımı açarsak şunu elde ederiz:
@@ -19,7 +19,7 @@ $$ V = 4x^3 - 100x^2 + 600x. $$
 Bu bir polinomdur: her biri bir sayı çarpı $x$'in bir kuvveti olan terimlerin toplamı. Polinomlar bu kitabın ana konusudur. Bu bölümde polinomların parçalarına ad vereceğiz, onları toplamayı, çıkarmayı ve çarpmayı öğreneceğiz. Ayrıca bir polinomun, onluk tabanda yazılmış bir doğal sayı gibi davrandığını göreceğiz.
 
 ::: note {for=teachers}
-Bu bölüm, S11'in cebirini tek harfli polinomların teorisine dönüştürür. Öğrenciler benzer terimleri toplamayı ve bir parantezi açmayı bilir. Burada yeni olan fikirler derece, baş katsayı ve standart biçimdir; bir de derece hakkında iki olgu vardır (@prop:poly-degree-sum ve @prop:poly-degree-product). Bu olgular Bölüm 6'da yeniden karşımıza çıkar ve ikinci dereceden bir denklemin en çok iki kökü olduğunu göstermekte kullanılır. Kısım 5 polinomları basamak değerine bağlar; bir açılımı hızlıca kontrol etmenin yollarını da verir. Sık görülen hatalar şunlardır: çıkarmada kaybolan eksi işareti (@pit:poly-subtract), bir çarpımda eksik kalan terim (@pit:poly-missing-term) ve $x$'in tek bir değeriyle yapılan kontrolün bir açılımı ispatladığı inancı (@pit:poly-one-value).
+Bu bölüm, S11'in cebirini tek harfli polinomların teorisine dönüştürür. Öğrenciler benzer terimleri toplamayı ve bir parantezi açmayı bilir. Burada yeni olan fikirler derece, baş katsayı ve standart biçimdir; bir de derece hakkında iki önerme vardır (@prop:poly-degree-sum ve @prop:poly-degree-product). Bu önermeler Bölüm 6'da yeniden karşımıza çıkar ve ikinci dereceden bir denklemin en çok iki kökü olduğunu göstermekte kullanılır. Kısım 5 polinomları basamak değerine bağlar; bir açılımı hızlıca kontrol etmenin yollarını da verir. Sık görülen hatalar şunlardır: çıkarmada kaybolan eksi işareti (@pit:poly-subtract), bir çarpımda eksik kalan terim (@pit:poly-missing-term) ve $x$'in tek bir değeriyle yapılan kontrolün bir açılımı ispatladığı inancı (@pit:poly-one-value).
 :::
 
 ## Hedefler

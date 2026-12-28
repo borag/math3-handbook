@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Açılıştaki kutuya dönelim. Kutunun hacmi $V = x(30 - 2x)(20 - 2x)$ cm³'tür ve Kısım 4'te bu çarpımın $4x^3 - 100x^2 + 600x$ olduğunu ispatlayacağız. İkinci biçim üç [[monomial|tek terimlinin]] toplamıdır. Her $x$ kesimi için hacmi iki biçimden biriyle hesaplayabiliriz. Tablo, 0'dan 10'a kadar doğal sayı olan $x$ değerleri için hacimleri verir.
+Bölümün başındaki kutuya dönelim. Kutunun hacmi $V = x(30 - 2x)(20 - 2x)$ cm³'tür ve Kısım 4'te bu çarpımın $4x^3 - 100x^2 + 600x$ olduğunu ispatlayacağız. İkinci biçim üç [[monomial|tek terimlinin]] toplamıdır. Her $x$ kesimi için hacmi iki biçimden biriyle hesaplayabiliriz. Tablo, 0'dan 10'a kadar doğal sayı olan $x$ değerleri için hacimleri verir.
 
 | $x$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ Açılıştaki kutuya dönelim. Kutunun hacmi $V = x(30 - 2x)(20 - 2x)$ cm³'tü
 Hacim 0'dan başlayarak artar, $x = 4$ yakınında en yüksek değerine ulaşır ve $x = 10$'da yeniden 0'a düşer. @fig:poly-volume tablodaki noktaları ve bu noktalardan geçen eğriyi gösterir. En iyi kesim 4 cm'den biraz azdır: $x = 3.9$ için hacim yaklaşık $1056.3$ cm³'tür, yani $1056$'dan biraz fazladır. En iyi kesimi tam olarak bulmak için analiz gerekir; analiz sonraki bir ciltte gelir. İkinci dereceden polinomlar için Bölüm 10 en büyük değeri yalnızca cebirle bulur.
 
 ::: figure fig:poly-volume {fig=s15-poly-volume width=0.85}
-Kutunun $0 \le x \le 10$ için hacmi $V = 4x^3 - 100x^2 + 600x$. Noktalar tablodaki değerlerdir. En yüksek nokta $x = 4$'tedir ve eğrinin tepesi bunun biraz solunda, $x = 3.9$ yakınındadır.
+Kutunun $0 \le x \le 10$ için hacmi $V = 4x^3 - 100x^2 + 600x$. Noktalar tablodaki değerlerdir. İşaretli noktaların en yükseği $x = 4$'tedir. Eğrinin tepesi ise bunun biraz solunda, $x = 3.9$ yakınındadır.
 :::
 
 ## Polinomlar
@@ -39,7 +39,7 @@ Ama $\frac{x^2 + 2x}{3} = \frac{1}{3}x^2 + \frac{2}{3}x$ bir polinomdur. Bir say
 @fig:poly-tiles bir polinomu karolarla gösterir. Kenarı $x$ olan büyük bir karenin alanı $x^2$, kenarları $x$ ve 1 olan uzun bir karonun alanı $x$, küçük bir karenin alanı 1'dir. İki büyük kare, üç uzun karo ve bir küçük kare $2x^2 + 3x + 1$ polinomunu gösterir.
 
 ::: figure fig:poly-tiles {fig=s15-poly-tiles width=0.8}
-$2x^2 + 3x + 1$ polinomu için karolar: $x$'e $x$ iki kare, $x$'e 1 üç karo ve 1'e 1 bir kare. Aynı türden karolar benzer terimleri gösterir.
+$2x^2 + 3x + 1$ polinomu için karolar: kenarı $x$ olan iki kare, kenarları $x$ ve 1 olan üç uzun karo ve kenarı 1 olan bir kare. Aynı türden karolar benzer terimleri gösterir.
 :::
 
 ## Standart biçim, derece ve baş katsayı
@@ -81,7 +81,7 @@ $x$ cinsinden **ikinci dereceden polinom**, derecesi 2 olan bir polinomdur. Stan
 $$ ax^2 + bx + c, \qquad a \ne 0. $$
 :::
 
-Yani $x^2$, $2x^2 - 3x + 1$, $-x^2 + 4$ ve $\frac{1}{2}x^2 + x$ ikinci dereceden polinomlardır. $0x^2 + 3x + 1 = 3x + 1$ polinomu ikinci dereceden değildir: birinci derecedendir. Tanımda $a \ne 0$ koşulunun bulunmasının nedeni budur. İngilizcede ikinci dereceden polinoma “quadratic” denir. Bu sözcük, “kare” anlamına gelen Latince quadratus sözcüğünden gelir, çünkü $x^2$ kenarı $x$ olan bir karenin alanıdır.
+Yani $x^2$, $2x^2 - 3x + 1$, $-x^2 + 4$ ve $\frac{1}{2}x^2 + x$ ikinci dereceden polinomlardır. $0x^2 + 3x + 1 = 3x + 1$ polinomu ikinci dereceden değildir: birinci derecedendir. Tanımda $a \ne 0$ koşulunun bulunmasının nedeni budur.
 
 ::: example ex:poly-names
 | Polinom | Standart biçim | Derece | Baş katsayı | Sabit terim | Ad |
@@ -104,12 +104,12 @@ Uzun bir polinomun değerini hesaplamanın hızlı bir yolu vardır. Terimlerden
 $$ 4x^3 - 100x^2 + 600x = \left((4x - 100)x + 600\right)x. $$
 $V(3)$'ü bulmak için 4 ile başlayın, 3 ile çarpıp $-100$ ekleyin, 3 ile çarpıp 600 ekleyin ve 3 ile çarpın:
 $$ 4 \cdot 3 - 100 = -88, \quad -88 \cdot 3 + 600 = 336, \quad 336 \cdot 3 = 1008. $$
-Bunun için yalnızca üç çarpma gerekir. Bu yola Horner şeması denir. Bilgisayarlar yüksek dereceli polinomlar için bu yöntemi kullanır.
+Bunun için yalnızca üç çarpma gerekir. Bu yola Horner yöntemi denir. Bilgisayarlar yüksek dereceli polinomlar için bunu kullanır.
 
 ::: example ex:poly-value
 $p(x) = 2x^3 - 5x^2 + x - 4$ olsun. $p(3)$'ü $\left((2x - 5)x + 1\right)x - 4$ iç içe biçimiyle bulmak için:
 $$ 2 \cdot 3 - 5 = 1, \quad 1 \cdot 3 + 1 = 4, \quad 4 \cdot 3 - 4 = 8. $$
-Yani $p(3) = 8$. Olağan yol da aynı sonucu verir: $54 - 45 + 3 - 4 = 8$.
+Yani $p(3) = 8$. Bildiğimiz yol da aynı sonucu verir: $54 - 45 + 3 - 4 = 8$.
 :::
 
 ::: pitfall pit:poly-negative-value

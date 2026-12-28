@@ -1,4 +1,4 @@
-title: "Özel çarpımlar: $(a + b)^2$ ve $(a + b)(a - b)$"
+title: "Özdeşlikler: $(a + b)^2$ ve $(a + b)(a - b)$"
 budget: 28
 concepts: [special-product, square-of-sum, difference-of-squares, cube-of-sum, sum-of-cubes]
 figures: [s15-sp-opening, s15-sp-square-sum, s15-sp-square-diff, s15-sp-odd-numbers, s15-sp-diff-squares, s15-sp-mental, s15-sp-cube, s15-sp-cube-diff, s15-sp-pascal, s15-sp-four-rect]

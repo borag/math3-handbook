@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir tahtadan bir fotoğraf çerçevesi kesiliyor. Çerçevenin dış kenarı $x + 6$ cm ile $x + 4$ cm boyutlarında bir dikdörtgendir. Fotoğraf için açılan delik ise $x$ cm ile $x - 2$ cm boyutlarındadır. Alanların $x^2 + 10x + 24$ ve $x^2 - 2x$ cm² olduğunu sonra bulacağız. Tahtanın alanı iki alanın farkıdır:
+Bir tahtadan bir fotoğraf çerçevesi kesiliyor. Çerçevenin dışı, kenarları $x + 6$ cm ve $x + 4$ cm olan bir dikdörtgendir. Fotoğraf için açılan deliğin kenarları ise $x$ cm ve $x - 2$ cm'dir. Alanların $x^2 + 10x + 24$ ve $x^2 - 2x$ cm² olduğunu sonra bulacağız. Tahtanın alanı iki alanın farkıdır:
 $$ \left(x^2 + 10x + 24\right) - \left(x^2 - 2x\right) = 12x + 24. $$
 İki alan ikinci dereceden polinomlardır ama farkları birinci derecedendir: $x^2$ terimleri birbirini götürür. Bu kısımda polinomları toplamayı ve çıkarmayı öğreneceğiz ve derecenin ne zaman düştüğünü göreceğiz.
 
@@ -40,7 +40,7 @@ $p$'den $q$'yu çıkarmak için ters işaretlisini ekleriz: $p - q = p + (-q)$. 
 ::: example ex:poly-subtract
 (a) $\left(3x^2 + 2x - 1\right) - \left(x^2 - 4x + 5\right) = 3x^2 + 2x - 1 - x^2 + 4x - 5 = 2x^2 + 6x - 6$.
 
-(b) Açılışta anlatılan çerçevenin alanı: $\left(x^2 + 10x + 24\right) - \left(x^2 - 2x\right) = x^2 + 10x + 24 - x^2 + 2x = 12x + 24$.
+(b) Bu kısmın başındaki çerçevenin alanı: $\left(x^2 + 10x + 24\right) - \left(x^2 - 2x\right) = x^2 + 10x + 24 - x^2 + 2x = 12x + 24$.
 
 (c) $\left(x^3 - 1\right) - \left(x^3 - x\right) = x - 1$.
 :::
@@ -78,7 +78,7 @@ $m > n$ ise $b_m = 0$ olur ve $p + q$ içinde $x^m$'nin katsayısı $a_m + 0 = a
 $m = n$ ise $p + q$ içinde $x^m$'nin katsayısı $a_m + b_m$'dir. $a_m + b_m \ne 0$ olduğunda $p + q$'nun derecesi $m$'dir. $a_m + b_m = 0$ olduğunda $x^m$'li terim yok olur ve derece $m$'den küçüktür ya da $p + q = 0$'dır. Bu, 3. maddeyi ispatlar.
 :::
 
-Aynısı fark için de geçerlidir, çünkü $p - q = p + (-q)$ ve $-q$'nun derecesi $q$'nunkiyle aynıdır. Aynı dereceden iki polinomun farkında, derece tam da baş katsayılar eşit olduğunda düşer. Açılıştaki çerçeve bir örnektir: iki alanın da baş katsayısı 1'dir, bu yüzden farkın derecesi 2'den küçüktür.
+Aynısı fark için de geçerlidir, çünkü $p - q = p + (-q)$ ve $-q$'nun derecesi $q$'nunkiyle aynıdır. Aynı dereceden iki polinomun farkında, derece tam da baş katsayılar eşit olduğunda düşer. Bu kısmın başındaki çerçeve bir örnektir: iki alanın da baş katsayısı 1'dir, bu yüzden farkın derecesi 2'den küçüktür.
 
 ::: example ex:poly-degree-sum
 (a) $\left(x^4 + 3x\right) + \left(2x^2 - 1\right)$ polinomunun derecesi, 2. maddeye göre 4'tür.

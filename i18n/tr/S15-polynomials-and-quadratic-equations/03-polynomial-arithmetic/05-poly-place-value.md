@@ -14,10 +14,10 @@ Bu, $p(x) = 3x^3 + 5x^2 + 7x + 2$ polinomunun $x = 10$ için değeridir. Sayın�
 
 $12 \cdot 13$ çarpımını polinomlar olarak yapalım. Sayılar, $x + 2$ ve $x + 3$ polinomlarının $x = 10$ için değerleridir ve
 $$ (x + 2)(x + 3) = x^2 + 5x + 6. $$
-$x = 10$ için bu, $100 + 50 + 6 = 156$ verir ve gerçekten $12 \cdot 13 = 156$'dır. @fig:poly-blocks aynı çarpımı bir alan olarak gösterir. $x = 10$ iken Kısım 4'teki alan modeli, 12'ye 13 küçük karelik bir dikdörtgendir. Bu dikdörtgen, 100'lük bir kareden, beş tane 10'luk şeritten ve altı küçük kareden oluşur.
+$x = 10$ için bu, $100 + 50 + 6 = 156$ verir ve gerçekten $12 \cdot 13 = 156$'dır. @fig:poly-blocks aynı çarpımı bir alan olarak gösterir. $x = 10$ iken Kısım 4'teki alan modeli, 12 × 13 küçük kareden oluşan bir dikdörtgendir. Bu dikdörtgen, 100'lük bir kareden, beş tane 10'luk şeritten ve altı küçük kareden oluşur.
 
 ::: figure fig:poly-blocks {fig=s15-poly-blocks width=0.7}
-$(x + 2)(x + 3)$ için alan modeli, $x = 10$ ile çizilmiş: 12'ye 13 küçük karelik bir dikdörtgen. Dikdörtgen, $10 \cdot 10 = 100$'lük bir kareye (boyalı), $3 + 2 = 5$ tane 10'luk şeride ve $2 \cdot 3 = 6$ küçük kareye ayrılır. Böylece $12 \cdot 13 = 100 + 50 + 6 = 156$ olur. Bu, $x^2 + 5x + 6$ polinomunun 10 için değeridir.
+$(x + 2)(x + 3)$ için alan modeli, $x = 10$ ile çizilmiş: 12 × 13 küçük kareden oluşan bir dikdörtgen. Dikdörtgen, $10 \cdot 10 = 100$'lük bir kareye (boyalı), $3 + 2 = 5$ tane 10'luk şeride ve $2 \cdot 3 = 6$ küçük kareye ayrılır. Böylece $12 \cdot 13 = 100 + 50 + 6 = 156$ olur. Bu, $x^2 + 5x + 6$ polinomunun 10 için değeridir.
 :::
 
 Bu neden işe yarar? Bir çarpımın değeri, değerlerin çarpımıdır. Bu kısımdaki her kontrolün temeli budur, bu yüzden bunu bir önerme olarak yazıp ispatlayalım.
@@ -76,7 +76,7 @@ Değerlerle yapılan bir kontrol, bir açılımın yanlış olduğunu gösterebi
 
 ## 9 ile bölünebilme kuralı neden işe yarar
 
-Bilinen bir kural şöyle der: bir doğal sayı, rakamları toplamı 9'a bölünüyorsa ve yalnızca o zaman 9'a bölünür. Örneğin 3572 sayısının rakamları toplamı $3 + 5 + 7 + 2 = 17$'dir ve 9'a bölünmez, bu yüzden 3572 de 9'a bölünmez. Polinomlar kısa bir ispat verir.
+Bilinen bir kural şöyle der: bir doğal sayı, ancak ve ancak rakamları toplamı 9'a bölünüyorsa 9'a bölünür. Örneğin 3572 sayısının rakamları toplamı $3 + 5 + 7 + 2 = 17$'dir ve 9'a bölünmez, bu yüzden 3572 de 9'a bölünmez. Polinomlar kısa bir ispat verir.
 
 ::: proposition prop:poly-nine (Bir sayı ve rakamları toplamı)
 $N$, rakamları toplamı $s$ olan bir doğal sayı olsun. O zaman $N - s$ sayısı 9'a bölünür. Yani $N$ ve $s$ sayılarını 9'a böldüğümüzde aynı kalanı elde ederiz.

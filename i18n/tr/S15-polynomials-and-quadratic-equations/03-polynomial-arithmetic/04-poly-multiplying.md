@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Açılıştaki kutunun hacmi $x(30 - 2x)(20 - 2x)$ ifadesidir. Bunun $4x^3 - 100x^2 + 600x$ ifadesine eşit olduğunu söylemiştik. Bunu ispatlamak için polinomları çarpmamız gerekir. Bu kısımda herhangi iki polinom için işleyen bir yöntemi öğreneceğiz ve bir çarpımın derecesiyle ilgili temel olguyu ispatlayacağız.
+Bölümün başındaki kutunun hacmi $x(30 - 2x)(20 - 2x)$ ifadesidir. Bunun $4x^3 - 100x^2 + 600x$ ifadesine eşit olduğunu söylemiştik. Bunu ispatlamak için polinomları çarpmamız gerekir. Bu kısımda herhangi iki polinom için işleyen bir yöntemi öğreneceğiz ve bir çarpımın derecesiyle ilgili temel kuralı ispatlayacağız.
 
 ## Bir tek terimli ile bir polinomun çarpımı
 
@@ -61,7 +61,7 @@ $\left(x^2 + 2x - 1\right)(x - 3)$ için ızgara. Üstte üç terim ve solda iki
 Altı hücreyi toplarız. Benzer terimler sola doğru inen doğrular üzerinde durur, çünkü sağa atılan bir adım kuvveti 1 artırır, aşağı atılan bir adım 1 azaltır.
 $$ \left(x^2 + 2x - 1\right)(x - 3) = x^3 + (-3x^2 + 2x^2) + (-6x - x) + 3 = x^3 - x^2 - 7x + 3. $$
 
-Artık açılıştaki iddiayı ispatlayabiliriz. Önce @ex:poly-binomials sonucuna göre $(30 - 2x)(20 - 2x) = 4x^2 - 100x + 600$. Sonra
+Artık bölümün başındaki iddiayı ispatlayabiliriz. Önce @ex:poly-binomials sonucuna göre $(30 - 2x)(20 - 2x) = 4x^2 - 100x + 600$. Sonra
 $$ V = x\left(4x^2 - 100x + 600\right) = 4x^3 - 100x^2 + 600x. $$
 
 ::: example ex:poly-grid
@@ -93,10 +93,10 @@ $p = ax^m + (\text{derecesi } m\text{'den küçük terimler})$ ve $q = bx^n + (\
 
 İki baş terimin hücresi $ax^m \cdot bx^n = abx^{m+n}$ içerir. Öteki her hücrede, $p$'nin üssü $m$'den küçük bir terimi ya da $q$'nun üssü $n$'den küçük bir terimi ya da ikisi birden vardır. Bu hücrenin üssü en çok $m + n - 1$'dir. Demek ki $x^{m+n}$ kuvvetini taşıyan tek hücre baş terimlerin hücresidir ve hiçbir hücre daha yüksek bir kuvvet taşımaz.
 
-Bu yüzden benzer terimleri topladıktan sonra $pq$ içinde $x^{m+n}$'in katsayısı $ab$'dir ve $pq$ içinde daha yüksek kuvvet yoktur. $a \ne 0$ ve $b \ne 0$ olduğundan $ab \ne 0$ olur. Demek ki $pq$ sıfır değildir, derecesi $m + n$'dir ve baş katsayısı $ab$'dir.
+Bu yüzden benzer terimleri topladıktan sonra $pq$ içinde $x^{m+n}$'nin katsayısı $ab$'dir ve $pq$ içinde daha yüksek kuvvet yoktur. $a \ne 0$ ve $b \ne 0$ olduğundan $ab \ne 0$ olur. Demek ki $pq$ sıfır değildir, derecesi $m + n$'dir ve baş katsayısı $ab$'dir.
 :::
 
-İspat, sıfır olmayan iki sayının çarpımının sıfır olmadığı olgusunu kullanır. Bu yüzden bir çarpımın derecesi düşemez, oysa bir toplamın derecesi düşebilir (@prop:poly-degree-sum).
+İspat, sıfır olmayan iki sayının çarpımının sıfır olmamasını kullanır. Bu yüzden bir çarpımın derecesi düşemez, oysa bir toplamın derecesi düşebilir (@prop:poly-degree-sum).
 
 ::: corollary cor:poly-product-nonzero (Sıfır bölen yoktur)
 $p$ ve $q$ polinom ve $pq = 0$ ise, $p = 0$ ya da $q = 0$ olur.

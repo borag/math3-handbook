@@ -66,9 +66,9 @@ $x^2 + bx + c = (x + p)(x + q)$ içindeki $p$ ve $q$'nun işaretleri, $b$ ve $c$
 ::: example ex:fac-signs
 (a) $x^2 - 9x + 20$. Burada $c = 20 > 0$ ve $b = -9 < 0$, yani iki sayı da negatiftir. $(-1, -20)$, $(-2, -10)$, $(-4, -5)$ çiftlerinin toplamları $-21$, $-12$, $-9$'dur. Demek ki $x^2 - 9x + 20 = (x - 4)(x - 5)$.
 
-(b) $x^2 + 2x - 15$. Burada $c < 0$, yani işaretler farklıdır ve büyük sayı pozitiftir. $5$ ve $-3$ çiftinin toplamı 2'dir. Demek ki $x^2 + 2x - 15 = (x + 5)(x - 3)$.
+(b) $x^2 + 2x - 15$. Burada $c < 0$, yani işaretler farklıdır ve mutlak değerce büyük olan sayı pozitiftir. $5$ ve $-3$ çiftinin toplamı 2'dir. Demek ki $x^2 + 2x - 15 = (x + 5)(x - 3)$.
 
-(c) $x^2 - x - 12$. İşaretler farklıdır ve büyük sayı negatiftir. $-4$ ve $3$ çiftinin toplamı $-1$'dir. Demek ki $x^2 - x - 12 = (x - 4)(x + 3)$.
+(c) $x^2 - x - 12$. İşaretler farklıdır ve mutlak değerce büyük olan sayı negatiftir. $-4$ ve $3$ çiftinin toplamı $-1$'dir. Demek ki $x^2 - x - 12 = (x - 4)(x + 3)$.
 
 (d) $a^2 - 5ab + 6b^2$. Bunu, $a$'ya göre katsayıları $-5b$ ve $6b^2$ olan bir üç terimli olarak ele alın. Çarpımı $6b^2$, toplamı $-5b$ olan çifti arıyoruz: $-2b$ ve $-3b$. Demek ki $a^2 - 5ab + 6b^2 = (a - 2b)(a - 3b)$.
 :::

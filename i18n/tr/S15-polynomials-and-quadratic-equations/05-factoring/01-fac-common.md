@@ -54,7 +54,7 @@ Bazen parantezler yalnızca işaretleri farklıdır. $2 - x = -(x - 2)$ olduğun
 $$ 5(x - 2) + y(2 - x) = 5(x - 2) - y(x - 2) = (x - 2)(5 - y). $$
 
 ::: pitfall pit:fac-sign-bracket
-$a - b$ ve $b - a$ parantezleri eşit değildir: birbirinin tersidir. Bir parantezi dışarı almadan önce her terimde aynı olduğunu kontrol edin ve gerektiğinde $b - a = -(a - b)$ ile bir işareti değiştirin.
+$a - b$ ve $b - a$ parantezleri eşit değildir: birbirinin ters işaretlisidir. Bir parantezi dışarı almadan önce her terimde aynı olduğunu kontrol edin ve gerektiğinde $b - a = -(a - b)$ ile bir işareti değiştirin.
 :::
 
 ## Gruplandırarak çarpanlara ayırma
@@ -96,7 +96,7 @@ $x^3 + x^2 + x + 2$ polinomu gruplandırarak çarpanlarına ayrılmaz. $x^2(x + 
 
 ## Çarpanlara ayırmayla bir ispat
 
-Çarpanlara ayırma, tam sayılarla ilgili gerçekleri de ispatlar.
+Çarpanlara ayırma, tam sayılarla ilgili sonuçları ispatlamaya da yarar.
 
 ::: proposition prop:fac-three-consecutive
 Her $n$ tam sayısı için $n^3 - n$ sayısı 6'ya bölünebilir.
@@ -114,5 +114,5 @@ Demek ki $n^3 - n$ üç ardışık tam sayının çarpımıdır. İki ardışık
 1. En büyük ortak böleni dışarı alın: $14x^2 - 21x$, $9a^3b^2 + 6a^2b^3 - 3a^2b^2$.
 2. $3x(x - 5) + 7(x - 5)$ ve $a(b - 4) - 2(4 - b)$ ifadelerini çarpanlarına ayırın.
 3. Gruplandırarak çarpanlarına ayırın: $x^3 + 5x^2 + 2x + 10$ ve $ab + 3a - 2b - 6$.
-4. $37 \cdot 64 + 37 \cdot 36$ işlemini aklınızdan hesaplayın.
+4. $37 \cdot 64 + 37 \cdot 36$ işlemini zihninizden hesaplayın.
 :::

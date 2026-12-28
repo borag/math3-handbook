@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu bölümün özel çarpımları birer araçtır. Bu kısımda onları üç biçimde kullanacağız: zihinden hesap yapmak, iki ifadenin eşit olduğunu ispatlamak ve bir ifadenin bir başkasından hiçbir zaman küçük olmadığını ispatlamak.
+Bu bölümün özdeşlikleri birer araçtır. Bu kısımda onları üç biçimde kullanacağız: zihinden hesap yapmak, iki ifadenin eşit olduğunu ispatlamak ve bir ifadenin bir başkasından hiçbir zaman küçük olmadığını ispatlamak.
 
 ## Özdeşliği seçmek
 
@@ -47,7 +47,7 @@ Demek ki iki kare toplamı olan iki sayının çarpımı yine iki kare toplamıd
 
 ## Bir kare hiçbir zaman negatif değildir
 
-Her sayının karesi 0 ya da pozitiftir: $t^2 \ge 0$ ve $t^2 = 0$ yalnızca $t = 0$ için olur. Farkın karesi ile birlikte bu basit olgu bize ilk eşitsizliğimizi verir.
+Her sayının karesi 0 ya da pozitiftir: $t^2 \ge 0$ ve $t^2 = 0$ yalnızca $t = 0$ için olur. Farkın karesi ile birlikte bu basit sonuç bize ilk eşitsizliğimizi verir.
 
 ::: proposition prop:sp-square-nonneg-sum (İki karenin toplamı ve çarpımın iki katı)
 Bütün $a$ ve $b$ sayıları için

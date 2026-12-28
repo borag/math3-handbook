@@ -80,7 +80,7 @@ reviewed_by: ""
 ::: solution exr:fac-which-b
 (a) Çarpımı $-12$ olan çiftler $(1, -12)$, $(-1, 12)$, $(2, -6)$, $(-2, 6)$, $(3, -4)$ ve $(-3, 4)$'tür. Bunların toplamları $b = -11, 11, -4, 4, -1, 1$ değerlerini verir.
 
-(b) $p + q = 8$ ve $pq = c > 0$, bu yüzden $p$ ve $q$ ikisi de pozitiftir. $(1, 7)$, $(2, 6)$, $(3, 5)$ ve $(4, 4)$ çiftleri $c = 7, 12, 15, 16$ değerlerini verir.
+(b) $p + q = 8$ ve $pq = c > 0$, bu yüzden iki sayı da pozitiftir. $(1, 7)$, $(2, 6)$, $(3, 5)$ ve $(4, 4)$ çiftleri $c = 7, 12, 15, 16$ değerlerini verir.
 :::
 
 ::: solution exr:fac-rectangle

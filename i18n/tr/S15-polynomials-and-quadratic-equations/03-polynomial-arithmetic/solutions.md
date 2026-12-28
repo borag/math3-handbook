@@ -46,7 +46,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:poly-classify
-(a) Derecesi 3, baş katsayısı 5 olan bir polinom. (b) $\frac{1}{4}x + 1$, derecesi 1 ve baş katsayısı $\frac{1}{4}$ olan bir polinomdur. (c) Polinom değil: $\frac{4}{x} = 4x^{-1}$. (d) Polinom değil: $2^x$ ifadesinde harf üsttedir. (e) Derecesi 2, baş katsayısı $\sqrt{5}$ olan bir polinom. (f) $(x + 1) - x = 1$, derecesi 0 ve baş katsayısı 1 olan bir polinomdur.
+(a) Derecesi 3, baş katsayısı 5 olan bir polinom. (b) $\frac{1}{4}x + 1$, derecesi 1 ve baş katsayısı $\frac{1}{4}$ olan bir polinomdur. (c) Polinom değil: $\frac{4}{x} = 4x^{-1}$. (d) Polinom değil: $2^x$ ifadesinde harf üs olarak kullanılmıştır. (e) Derecesi 2, baş katsayısı $\sqrt{5}$ olan bir polinom. (f) $(x + 1) - x = 1$, derecesi 0 ve baş katsayısı 1 olan bir polinomdur.
 :::
 
 ::: solution exr:poly-standard
@@ -92,7 +92,7 @@ $p + q = 4x^2 + 2x - 5$. $p - q = 3x^2 - 2x + 1 - x^2 - 4x + 6 = 2x^2 - 6x + 7$.
 :::
 
 ::: solution exr:poly-box
-(a) Taban $40 - 2x$ ile $25 - 2x$ ölçülerindedir ve yükseklik $x$'tir. Önce $(40 - 2x)(25 - 2x) = 1000 - 80x - 50x + 4x^2 = 4x^2 - 130x + 1000$. Sonra $V = x\left(4x^2 - 130x + 1000\right) = 4x^3 - 130x^2 + 1000x$.
+(a) Tabanın kenarları $40 - 2x$ ve $25 - 2x$, yükseklik $x$'tir. Önce $(40 - 2x)(25 - 2x) = 1000 - 80x - 50x + 4x^2 = 4x^2 - 130x + 1000$. Sonra $V = x\left(4x^2 - 130x + 1000\right) = 4x^3 - 130x^2 + 1000x$.
 
 (b) Bütün uzunluklar pozitif olmalıdır: $x > 0$ ve $25 - 2x > 0$. Yani $0 < x < 12.5$.
 

@@ -25,7 +25,7 @@ Açın.
 :::
 
 ::: exercise exr:sp-numbers {level=1}
-Bir özel çarpımla zihinden hesaplayın.
+Bir özdeşlikle zihinden hesaplayın.
 
 (a) $61^2$ (b) $79^2$ (c) $65^2$ (d) $52 \cdot 48$ (e) $104 \cdot 96$ (f) $8.1^2$ (g) $3.02 \cdot 2.98$
 :::
@@ -109,7 +109,7 @@ Hangi doğal sayılar, iki doğal sayının karelerinin farkı olarak $m^2 - n^2
 
 (b) 4'ün her katının böyle bir fark olduğunu gösterin.
 
-(c) 2, 6 ve 10'un böyle bir fark olmadığını gösterin. İpucu: $m^2 - n^2 = (m + n)(m - n)$ ve $m + n$ ile $m - n$ ya ikisi de çifttir ya da ikisi de tektir.
+(c) 2, 6 ve 10'un böyle bir fark olmadığını gösterin. İpucu: $m^2 - n^2 = (m + n)(m - n)$ ve $m + n$ ile $m - n$ sayılarının ya ikisi de çifttir ya da ikisi de tektir.
 :::
 
 ::: exercise exr:sp-pascal {level=3}
@@ -125,6 +125,6 @@ Hangi doğal sayılar, iki doğal sayının karelerinin farkı olarak $m^2 - n^2
 ## Konuşalım
 
 1. Arkadaşınız şöyle diyor: “Bir toplamın karesi, karelerin toplamıdır.” Bunun neden yanlış olduğunu arkadaşınıza bir resimle ve sayılarla bir denemeyle açıklayın.
-2. Zihinden hesapta en sık hangi özel çarpımı kullanıyorsunuz? Onun kolaylaştırdığı üç çarpım örneği bulun.
+2. Zihinden hesapta en sık hangi özdeşliği kullanıyorsunuz? Onun kolaylaştırdığı üç çarpım örneği bulun.
 3. Harflerle yazılmış bir kural bütün sayılar için geçerlidir, bu yüzden $b$ yerine $-b$ ya da $3x$ koyabiliriz. Bunu neden yapabiliriz? Bu bölümde bunu bir ispatta kullandığımız bir yer bulun.
-4. Proje: Köpükten kenarı 6 cm olan bir küp kesin ya da 1 cm'lik küçük küplerden, $a = 4$ ve $b = 2$ olmak üzere kenarı $a + b$ olan bir küp olarak yapın. Onu @fig:sp-cube içindeki 8 kutuya ayırın ve küçük küpleri sayarak $(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$ formülünü kontrol edin.
+4. Proje: Köpükten ayrıtı 6 cm olan bir küp kesin ya da 1 cm'lik küçük küplerden, $a = 4$ ve $b = 2$ olmak üzere ayrıtı $a + b$ olan bir küp kurun. Onu @fig:sp-cube içindeki 8 kutuya ayırın ve küçük küpleri sayarak $(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$ formülünü kontrol edin.

@@ -29,7 +29,7 @@ Bu ifadeler tek terimli değildir.
 Bir tek terimlinin üssü, onda kaç tane $x$ çarpanı olduğunu söyler. Bu sayının bir adı vardır.
 
 ::: definition def:poly-degree-monomial (Tek terimlinin derecesi)
-$a \ne 0$ olsun. $ax^n$ biçimindeki bir **tek terimlinin derecesi** $n$ üssüdür. $ax^my^k$ gibi birkaç harfli bir tek terimlinin derecesi, bütün harflerinin üslerinin toplamı olan $m + k$'dır. 0 tek terimlisinin derecesi yoktur.
+$a \ne 0$ olsun. $ax^n$ biçimindeki bir **tek terimlinin derecesi** $n$ üssüdür. $ax^my^k$ gibi birkaç harfli bir tek terimlinin derecesi, bütün harflerinin üslerinin toplamı olan $m + k$'dir. 0 tek terimlisinin derecesi yoktur.
 :::
 
 Buna göre $9x^2$'nin derecesi 2, $-4x^3$'ün derecesi 3, $5x$'in derecesi 1, 7 sayısının derecesi 0'dır. İki harfli tek terimlilerde $3x^2y$'nin derecesi $2 + 1 = 3$, $xy$'nin derecesi 2'dir. Geometride derece, büyüklüğün türünü gösterir: $3x$ gibi uzunlukların derecesi 1, $xy$ gibi alanların derecesi 2, $xyz$ gibi hacimlerin derecesi 3'tür.

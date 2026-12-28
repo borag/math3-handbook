@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1. Özel çarpım, açılımı için kısa bir kuralı olan, özel biçimli polinomların çarpımıdır. Her kural bütün sayılar için geçerlidir, bu yüzden $a$ ya da $b$ yerine herhangi bir ifade konabilir.
+1. Özdeşlik, harflerinin bütün değerleri için doğru olan bir eşitliktir. Bu bölümdeki özdeşlikler, belirli biçimdeki çarpımların açılımını kısa bir kuralla verir. Her kural bütün sayılar için geçerlidir, bu yüzden $a$ ya da $b$ yerine herhangi bir ifade konabilir.
 2. Toplamın karesi $(a + b)^2 = a^2 + 2ab + b^2$, farkın karesi $(a - b)^2 = a^2 - 2ab + b^2$'dir. $2ab$ orta terimi hiçbir zaman eksik olmaz: genel olarak $(a + b)^2 \ne a^2 + b^2$.
 3. $a^2 \pm 2ab + b^2$ biçimindeki bir üç terimli, tam karedir.
 4. İki kare farkı $(a + b)(a - b) = a^2 - b^2$'dir. $49 \cdot 51$ gibi çarpımları $50^2 - 1^2$ biçimine getirir.

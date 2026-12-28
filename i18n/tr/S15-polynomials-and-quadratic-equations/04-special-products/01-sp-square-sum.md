@@ -8,11 +8,11 @@ reviewed_by: ""
 
 Bölüm 3'te [[polynomial|polinomları]] bir ızgarayla çarptık. Bazı çarpımlar o kadar sık karşımıza çıkar ki sonucunu ızgara kullanmadan hemen bilmek isteriz. Bunların ilki toplamın karesidir: $(a + b)^2 = (a + b)(a + b)$.
 
-::: definition def:sp-special-product (Özel çarpım)
-**Özel çarpım**, belirli bir biçimdeki bir çarpımın açılımını, harflerinin bütün değerleri için veren bir özdeşliktir. Onu ezbere öğreniriz ve harflerin yerine herhangi bir sayı ya da ifade koyarak kullanırız.
+::: definition def:sp-special-product (Özdeşlik ve özel çarpım)
+Harflerinin bütün değerleri için doğru olan eşitliğe özdeşlik denir. Belirli bir biçimdeki bir çarpımın açılımını veren özdeşliğe **özel çarpım** da denir. Bu özdeşlikleri ezbere öğreniriz ve harflerin yerine herhangi bir sayı ya da ifade koyarak kullanırız.
 :::
 
-Özdeşlik, harflerinin her değeri için geçerli olan bir eşitliktir; $2(a + b) = 2a + 2b$ buna örnektir. $a + 1 = 5$ eşitliği bir özdeşlik değildir: yalnızca $a = 4$ için geçerlidir.
+Örneğin $2(a + b) = 2a + 2b$ eşitliği bir özdeşliktir. $a + 1 = 5$ eşitliği ise özdeşlik değildir: yalnızca $a = 4$ için geçerlidir.
 
 ## Toplamın ve farkın kareleri
 
@@ -108,7 +108,7 @@ $$ 1 - 0 = 1, \quad 4 - 1 = 3, \quad 9 - 4 = 5, \quad 16 - 9 = 7, \quad \ldots $
 Gerçekten de $(n + 1)^2 - n^2 = n^2 + 2n + 1 - n^2 = 2n + 1$. @fig:sp-odd-numbers aynı şeyi bir resimle gösterir: kenarı $n$ olan bir kareden kenarı $n + 1$ olan bir kareye geçmek için $n + n + 1 = 2n + 1$ küçük karelik L biçiminde bir katman ekleriz. Böylece ilk $n$ tek sayının toplamı bir karedir: $1 + 3 + 5 + \cdots + (2n - 1) = n^2$.
 
 ::: figure fig:sp-odd-numbers {fig=s15-sp-odd-numbers width=0.45}
-5'e 5 noktadan oluşan bir kare; 1, 3, 5, 7 ve 9 noktalık L biçiminde katmanlara ayrılmıştır. Her katman kenarı $n$ olan bir kareyi kenarı $n + 1$ olan bir kareye dönüştürür ve $2n + 1$ nokta içerir. Böylece $1 + 3 + 5 + 7 + 9 = 25 = 5^2$.
+5 × 5 noktadan oluşan bir kare; 1, 3, 5, 7 ve 9 noktalık L biçiminde katmanlara ayrılmıştır. Her katman kenarı $n$ olan bir kareyi kenarı $n + 1$ olan bir kareye dönüştürür ve $2n + 1$ nokta içerir. Böylece $1 + 3 + 5 + 7 + 9 = 25 = 5^2$.
 :::
 
 ::: check chk:sp-square-sum

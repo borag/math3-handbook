@@ -1,12 +1,12 @@
 ---
-title: "Özel çarpımlar: $(a + b)^2$ ve $(a + b)(a - b)$"
+title: "Özdeşlikler: $(a + b)^2$ ve $(a + b)(a - b)$"
 source: content/S15-polynomials-and-quadratic-equations/04-special-products/index.md
 source_hash: "881cc889"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$51^2$ ve $49 \cdot 51$ işlemlerini birkaç saniyede zihinden hesaplayabilir misiniz? İşte bir yol. 51'i $50 + 1$ olarak düşünün. Kenarı $50 + 1$ olan bir kare; kenarı 50 olan bir kareden, kenarı 1 olan bir kareden ve 50'ye 1 boyutunda iki şeritten oluşur (@fig:sp-opening). Böylece
+$51^2$ ve $49 \cdot 51$ işlemlerini birkaç saniyede zihinden hesaplayabilir misiniz? İşte bir yol. 51'i $50 + 1$ olarak düşünün. Kenarı $50 + 1$ olan bir kare; kenarı 50 olan bir kareden, kenarı 1 olan bir kareden ve 50 × 1 boyutlarında iki şeritten oluşur (@fig:sp-opening). Böylece
 $$ 51^2 = 2500 + 50 + 50 + 1 = 2601. $$
 $49 \cdot 51$ için $(50 - 1)(50 + 1)$ olarak düşünün. Bu bölümde bu çarpımın $50^2 - 1^2 = 2499$ olduğunu ispatlayacağız.
 
