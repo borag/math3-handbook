@@ -1,7 +1,7 @@
 ---
 title: Dışbükey bir küme üzerinde minimizasyon
 source: content/C4-optimization/03-optimality-kkt/03-kkt-convex-set.md
-source_hash: "6a78f33c"
+source_hash: "eac895b3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kısıtları fonksiyonlarla yazmadan önce bir $C$ olurlu kümesini bir bütün 
 
 ::: definition def:kkt-tangent-cone (Teğet koni)
 $C \subseteq \mathbb{R}^n$ ve $x \in C$ olsun. $x_k \to x$, $t_k \to 0$ ve $(x_k - x)/t_k \to d$ olacak biçimde $x_k \in C$ noktaları ve $t_k > 0$ sayıları varsa $d$ vektörüne $C$'nin $x$ noktasındaki bir **teğet doğrultu** denir. Bu vektörlerin $T_C(x)$ kümesine $C$'nin $x$ noktasındaki **teğet koni**si (tangent cone) denir.
+:::
+
+::: lean def:kkt-tangent-cone
 :::
 
 $x_k = x$ alınarak $0$ vektörünün her zaman teğet olduğu görülür. $d$ teğetse $s > 0$ için $s d$ de teğettir: $t_k$ yerine $t_k / s$ alın. Demek ki $T_C(x)$ bir konidir. Ayrıca kapalıdır. $d^{(l)} \in T_C(x)$ vektörleri $d$'ye yakınsasın. Her $l$ için $t_{k_l} < \frac1l$ ve $\lVert d^{(l)}_{k_l} - d^{(l)} \rVert < \frac1l$ olacak biçimde bir $k_l$ seçin; burada $t_k$ ve $d_k$, $d^{(l)}$ vektörüne ait adımlar ve yönlerdir. Bu adımlar ve yönler $d$'nin teğet olduğunu gösterir. $C$'nin bir iç noktasında teğet koni bütün $\mathbb{R}^n$'dir. Pürüzsüz bir eğrinin bir noktasında teğet doğrudur, pürüzsüz bir bölgenin sınırındaki bir noktada ise bir yarı uzaydır. @fig:kkt-tangent-cone içindeki resim açılış bölgesi için birinci ve üçüncü durumu ve köşede yeni bir durumu gösterir.
@@ -26,6 +29,9 @@ $$ T_C(x) = \overline{ \{ s (y - x) : y \in C , \ s \ge 0 \} } \qquad \text{şu 
 ::: definition def:kkt-normal-cone (Normal koni)
 $C \subseteq \mathbb{R}^n$ dışbükey ve $x \in C$ olsun. $C$'nin $x$ noktasındaki **normal koni**si (normal cone) şudur:
 $$ N_C(x) = \{ g \in \mathbb{R}^n : \langle g, y - x \rangle \le 0 \text{ şu değerlerin her biri için: } y \in C \} . $$
+:::
+
+::: lean def:kkt-normal-cone
 :::
 
 Bu, Bölüm 2'deki @eq:cvxf-normal-cone kümesidir; orada gösterge fonksiyonunun alt diferansiyeli olarak ortaya çıkmıştı. Bir $g$ vektörü, $x$ noktası $\langle g, \cdot \rangle$ doğrusal fonksiyonunu $C$ üzerinde maksimize ettiğinde $x$ noktasında normaldir. @eq:kkt-tangent-convex gereğince, ancak ve ancak her $d \in T_C(x)$ için $\langle g, d \rangle \le 0$ ise $g \in N_C(x)$'tir. Bölüm 1'in diliyle $N_C(x) = -T_C(x)^*$, yani dual koninin (@def:cvxs-dual-cone) negatifidir. Normal koni kapalı bir dışbükey konidir. Bir iç noktada $\{ 0 \}$'dır ve @fig:kkt-normal-cone içindeki resimde olduğu gibi sınır sivrildikçe büyür.
@@ -61,6 +67,9 @@ $$ \langle \nabla f(x^*), y - x^* \rangle \ge 0 \quad \text{şu değerlerin her 
 Madde 1'in ispatı @exr:kkt-variational-proof alıştırmasıdır: $d_k \to d$ olmak üzere $x_k = x^* + t_k d_k$ yazın ve $f(x_k) \ge f(x^*)$ eşitsizliğini birinci mertebeye kadar açın. Madde 2 bundan çıkar, çünkü $y \in C$ için $y - x^* \in T_C(x^*)$'dır. Madde 3 için, @thm:cvxf-first-order gereğince $y \in C$ için $f(y) \ge f(x^*) + \langle \nabla f(x^*), y - x^* \rangle \ge f(x^*)$'dır.
 :::
 
+::: lean thm:kkt-variational
+:::
+
 Bir iç noktada $N_C(x^*) = \{ 0 \}$'dır ve teorem Fermat kuralına dönüşür. Sınırda $-\nabla f(x^*)$, $C$'nin dışına, normal koninin içine yönelir: $C$'nin içine giden her yön yokuş yukarıdır. @prop:kkt-normal-cone-examples ile birleştirilince teorem üç küme üzerindeki koşulları verir.
 
 - Kutu: $\partial f / \partial x_i (x^*)$, $x^*_i = l_i$ olan yerlerde $\ge 0$, $x^*_i = u_i$ olan yerlerde $\le 0$, arada ise $0$'dır.
@@ -80,6 +89,9 @@ $$ x^* = P_C \big( x^* - t \nabla f(x^*) \big) . $$ {#eq:kkt-fixed-point}
 
 ::: proof
 @thm:cvxs-projection gereğince, ancak ve ancak her $y \in C$ için $\langle z - x^*, y - x^* \rangle \le 0$ ise $x^* = P_C(z)$'dir. $z = x^* - t \nabla f(x^*)$ için bu koşul $-t \langle \nabla f(x^*), y - x^* \rangle \le 0$ olur; $t > 0$ olduğundan bu da @eq:kkt-variational koşuludur.
+:::
+
+::: lean prop:kkt-fixed-point
 :::
 
 $x \mapsto P_C(x - t \nabla f(x))$ dönüşümü yokuş aşağı bir adım atar ve $C$'ye geri döner. Sabit noktaları birinci mertebeden koşulu sağlayan noktalardır. Bölüm 6 bu dönüşümü izdüşümlü gradyan yöntemi olarak yineler. $\lVert x - P_C(x - t \nabla f(x)) \rVert$ uzaklığı $x$'in böyle bir noktaya ne kadar uzak olduğunu ölçer ve ancak ve ancak $x$ böyle bir noktaysa sıfırdır.

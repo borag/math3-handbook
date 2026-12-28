@@ -1,7 +1,7 @@
 ---
 title: Matris üsteli
 source: content/A1-linear-algebra/09-markov-graphs-odes/05-matrix-exponential.md
-source_hash: "c0f5f08c"
+source_hash: "32703094"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $x' = ax$ denkleminin çözümü $e^{at}x_0$ ifadesidir. $\mathbf{x}' = A\mathbf
 $n \times n$ boyutlu bir $A$ matrisinin **matris üsteli** (matrix exponential) şudur:
 $$ e^{A} = \sum_{k=0}^{\infty} \frac{A^k}{k!} = I + A + \frac{A^2}{2!} + \frac{A^3}{3!} + \cdots , $$ {#eq:dyn-exp}
 burada seri eleman eleman yakınsar. Bir $t$ gerçek sayısı için $tA$ matrisinin üstelini $e^{tA}$ diye yazarız.
+:::
+
+::: lean def:matrix-exponential
 :::
 
 Seri her $A$ için yakınsar. $m$, $A$'nın elemanlarının en büyük mutlak değeri olsun. $k$ üzerinde tümevarımla, $A^k$ matrisinin her elemanının büyüklüğü en çok $n^{k-1}m^k \le (nm)^k$ olur: $A^{k+1} = A^kA$ matrisinin bir elemanı, her birinin büyüklüğü en çok $(nm)^k \cdot m$ olan $n$ çarpımın toplamıdır. Böylece $t^kA^k/k!$ teriminin $(i, j)$ elemanının büyüklüğü en çok $(|t|nm)^k/k!$ olur ve bu sayıların toplamı $e^{|t|nm}$ eder. İkinci olguya göre @eq:dyn-exp serisinin her elemanı yakınsar.
@@ -73,6 +76,9 @@ $$ \frac{d}{dt}e^{tA} = \sum_{k \ge 1} \frac{kt^{k-1}A^k}{k!} = A\sum_{k \ge 1} 
 $A$ sağda olmak üzere aynı hesap $e^{tA}A$ verir, yani $A$ ile $e^{tA}$ değişmelidir. O zaman $\mathbf{x}(t) = e^{tA}\mathbf{x}_0$ için $\mathbf{x}' = Ae^{tA}\mathbf{x}_0 = A\mathbf{x}$ ve $\mathbf{x}(0) = I\mathbf{x}_0 = \mathbf{x}_0$ olur.
 
 Çarpım kuralı, çarpanların sırasını koruduğumuz sürece matris fonksiyonlarının çarpımları için eleman eleman geçerlidir. Önce $W(t) = e^{tA}e^{-tA}$ için $W' = Ae^{tA}e^{-tA} - e^{tA}Ae^{-tA} = 0$ olur, çünkü $A$ ile $e^{tA}$ değişmelidir. Yani $W$ sabittir ve $W(t) = W(0) = I$ olur. Şimdi $\mathbf{x}$ herhangi bir çözüm olsun ve $\mathbf{z}(t) = e^{-tA}\mathbf{x}(t)$ yazalım. O zaman $\mathbf{z}' = -Ae^{-tA}\mathbf{x} + e^{-tA}A\mathbf{x} = \mathbf{0}$ olur, dolayısıyla $\mathbf{z}(t) = \mathbf{z}(0) = \mathbf{x}_0$. $e^{tA}$ ile çarpın: $\mathbf{x}(t) = e^{tA}e^{-tA}\mathbf{x}(t) = e^{tA}\mathbf{x}_0$.
+:::
+
+::: lean thm:linear-ode
 :::
 
 İspat, $e^{-tA}$ matrisinin $e^{tA}$ matrisinin tersi olduğunu gösterir. Yani $e^{tA}$ her $A$ ve $t$ için tersinirdir. Aynı fikir $e^{(s+t)A} = e^{sA}e^{tA}$ eşitliğini verir: sabit bir $s$ için iki taraf da $t$'nin matris fonksiyonlarıdır, sütunları $\mathbf{x}' = A\mathbf{x}$ sistemini çözer ve $t = 0$ anında aynı sütunlara sahiptir. Yani $s + t$ anındaki çözüm, $s$ anındaki çözümden başlayan ve $t$ süre ilerleyen çözümdür. $e^{hA}$ matrisi her durumu $h$ süre ileri taşır ve $\mathbf{x}(0), \mathbf{x}(h), \mathbf{x}(2h), \dots$ örnekleri $\mathbf{u}_{k+1} = e^{hA}\mathbf{u}_k$ yinelemesidir. @thm:exp-diagonal teoremine göre $e^{hA}$ matrisinin özdeğerleri $e^{h\lambda_i}$ sayılarıdır.

@@ -1,7 +1,7 @@
 ---
 title: Doğrusal programlar için yol izleme
 source: content/C4-optimization/09-interior-point/05-ipm-path-following.md
-source_hash: "a0766481"
+source_hash: "829ca097"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ sayısına dualite ölçüsü denir. Merkezî yol üzerinde bu sayı parametredi
 $\theta \in (0, 1)$ için $\mathcal{N}_2(\theta)$ komşuluğu, $Ax = b$, $A^{\mathsf T} y + s = c$, $x > 0$, $s > 0$ koşullarını ve şu eşitsizliği sağlayan $(x, y, s)$ üçlülerinin kümesidir:
 $$ \lVert XSe - \mu e \rVert \le \theta \mu , $$
 burada $\mu = \langle x, s \rangle / n$ ve $S = \operatorname{diag}(s)$'dir.
+:::
+
+::: lean def:ipm-neighbourhood
 :::
 
 $\mathcal{N}_2(\theta)$ içinde her $x_j s_j$ çarpımı $(1 - \theta) \mu$ ile $(1 + \theta) \mu$ arasındadır. Geniş komşuluk ise küçük bir $\gamma$ için yalnızca $x_j s_j \ge \gamma \mu$ ister ve çok daha uzun adımlara izin verir [@wright1997, Bölüm 5].

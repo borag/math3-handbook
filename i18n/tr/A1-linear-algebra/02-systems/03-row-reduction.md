@@ -1,7 +1,7 @@
 ---
 title: Satır indirgeme
 source: content/A1-linear-algebra/02-systems/03-row-reduction.md
-source_hash: "87c27dc6"
+source_hash: "7bb4fa99"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,8 +28,14 @@ Sıfırdan farklı bir satırın soldan sayılan ilk sıfırdan farklı elemanı
 İki şey sağlanıyorsa bir matris **basamak biçimi**ndedir (echelon form). Her sıfır satır, her sıfırdan farklı satırın altında yer alır. Her sıfırdan farklı satırın baş elemanı, üstündeki satırın baş elemanının sağında yer alır.
 :::
 
+::: lean def:echelon-form
+:::
+
 ::: definition def:pivot (Pivot)
 Basamak biçimindeki bir matrisin **pivot**u, sıfırdan farklı satırlarından birinin baş elemanıdır. Bir pivot içeren sütuna pivot sütunu denir.
+:::
+
+::: lean def:pivot
 :::
 
 Baş elemanlar, @fig:echelon-staircase içindeki gibi her seferinde bir satır aşağı ve bir ya da daha fazla sütun sağa doğru basamak basamak iner. Merdivenin altında her eleman sıfırdır. Yukarıdaki hesabın sonundaki matris basamak biçimindedir ve pivotları 1. ve 3. sütunlarda 1 ve 1'dir. @ex:elimination-three içindeki üçgen matris de basamak biçimindedir ve köşegendeki pivotları 1, $-1$ ve 7'dir.
@@ -42,6 +48,9 @@ Bir basamak biçimi geriye doğru yerine koyma için yeterince iyidir. Devam edi
 
 ::: definition def:reduced-echelon-form (İndirgenmiş basamak biçimi)
 Bir matris basamak biçimindeyse, her pivot 1 ise ve her pivot kendi sütununun sıfırdan farklı tek elemanıysa matris **indirgenmiş basamak biçimi**ndedir (reduced echelon form).
+:::
+
+::: lean def:reduced-echelon-form
 :::
 
 Şu üç matristen
@@ -128,6 +137,9 @@ $A$, $m \times n$ boyutlu bir matris olsun ve @alg:gauss-jordan algoritmasını 
 İddianın $k$. sütundan sonra geçerli olduğunu varsayın ve $k + 1$. sütunun geçişine bakın. $r$'den aşağıdaki satırlar $k + 1$. sütunda sıfırsa hiçbir şey değişmez. O zaman $r$ ile $m$ arasındaki satırlar $1$ ile $k + 1$ arasındaki sütunlarda sıfırdır ve $k + 1$. sütunun baş elemanı yoktur, bu yüzden ilk $k + 1$ sütun hâlâ indirgenmiş basamak biçimindedir. Aksi hâlde geçiş, $r$'de ya da altında bulunan iki satırı yer değiştirir, $r$. satırı ölçekler ve $r$. satırın katlarını öteki satırlardan çıkarır. $r$ ile $m$ arasındaki satırlar $1$ ile $k$ arasındaki sütunlarda sıfır olduğundan bu adımların hiçbiri ilk $k$ sütunu değiştirmez. Bundan sonra $r$. satırın baş elemanı $k + 1$. sütunda 1'dir ve önceki her pivotun sağındadır. $k + 1$. sütun bu 1 dışında sıfırdır ve $r + 1$ ile $m$ arasındaki satırlar $1$ ile $k + 1$ arasındaki sütunlarda sıfırdır. Böylece iddia $k + 1$. sütundan sonra, $r$ yerine $r + 1$ ile geçerlidir. $n$. sütunun geçişinden sonra iddia, bütün matrisin indirgenmiş basamak biçiminde olduğunu söyler.
 :::
 
+::: lean thm:rref-exists
+:::
+
 ## Her matris için tek bir indirgenmiş biçim
 
 Satır işlemlerinin sırasını seçmek bize kalmıştır ve farklı sıralar farklı ara matrislerden geçer. Basamak biçimi bile sıraya bağlıdır: $\left[\begin{smallmatrix} 1 & 1 \\ 0 & 1 \end{smallmatrix}\right]$ ve $\left[\begin{smallmatrix} 1 & 2 \\ 0 & 1 \end{smallmatrix}\right]$ matrislerinin ikisi de basamak biçimindedir ve $R_1 \to R_1 + R_2$ birincisini ikincisine çevirir. İndirgenmiş biçimde durum farklıdır. Hangi yolu izlersek izleyelim aynı matrise varırız. Aşağıdaki ispat bölümün en zorudur. İlk okumada teoremi şimdilik kabul edip okumaya devam edebilir ve ispata @sec:homogeneous kısmından sonra dönebilirsiniz.
@@ -150,6 +162,9 @@ Farklı olduklarını varsayın, örneğin $i$. satırda. $[B \mid \mathbf{0}] \
 $s$, $B' = C'$ matrisinin sıfırdan farklı satır sayısı olsun. $B$'de $n$. sütunun pivotu, $B'$'de sıfır olan bir satırın baş elemanıdır ve $B'$'nin pivotlarının hemen altında yer alır, yani $s + 1$. satırdadır. İndirgenmiş basamak biçiminin bir pivotu olduğundan 1'dir ve $n$. sütunun geri kalanı sıfırdır. Aynısı $C$ için de geçerlidir. Böylece $B$ ve $C$'nin son sütunlarının ikisi de $s + 1$. satırında 1 olan ve başka yerde sıfır olan sütundur ve $B = C$ olur. Bu, varsayımımızla çelişir.
 :::
 
+::: lean thm:rref-unique
+:::
+
 $A$'ya satırca denk olan ve indirgenmiş basamak biçiminde olan matris, $A$'nın indirgenmiş basamak biçimidir ve $\operatorname{rref}(A)$ ile gösterilir. $A$'nın pivotları ve pivot sütunları $\operatorname{rref}(A)$'nınkilerdir. $A$'nın bir basamak biçiminin pivotları aynı yerlerdedir, çünkü onu $\operatorname{rref}(A)$'ya çeviren yukarı doğru geçiş, hiçbir baş elemanı yerinden oynatmadan elemanları ölçekler ve temizler.
 
 ## Pivot değişkenler ve serbest değişkenler
@@ -162,6 +177,9 @@ Her pivot bilinmeyen, $x_1$ ya da $x_3$, tek bir denklemde görünür, çünkü 
 
 ::: definition def:free-variable (Pivot ve serbest değişkenler)
 $A\mathbf{x} = \mathbf{b}$, $n$ bilinmeyenli bir doğrusal denklem sistemi olsun. $A$'nın $j$. sütunu bir pivot sütunuysa $x_j$ bilinmeyeni bir **pivot değişken**dir (pivot variable). Değilse **serbest değişken**dir (free variable).
+:::
+
+::: lean def:free-variable
 :::
 
 @eq:free-example içinde pivot değişkenler $x_1$ ve $x_3$, serbest değişkenler $x_2$ ve $x_4$'tür. Pivotlar $[A \mid \mathbf{b}]$'nin değil $A$'nındır. $[A \mid \mathbf{b}]$'nin son sütunundaki bir pivotun ne anlama geldiğini @sec:general-solution gösterir.
@@ -212,6 +230,9 @@ return out
 
 ::: definition def:rank (Rank)
 Bir $A$ matrisinin **rank**ı, indirgenmiş basamak biçimindeki pivot sayısıdır.
+:::
+
+::: lean def:rank
 :::
 
 Bunu $\operatorname{rank} A$ diye yazarız. @eq:free-example matrisinin rankı 2, ana örnekteki matrisin rankı 3 ve sıfır matrisin rankı 0'dır. $m \times n$ boyutlu bir matrisin her satırında en çok bir, her sütununda en çok bir pivot vardır, bu yüzden rankı en çok $m$ ve en çok $n$'dir. Rank pivot değişkenleri sayar, $n$ eksi rank ise serbest değişkenleri sayar. Sonraki teorem, serbest değişkenlerin, temel çözümleri aracılığıyla homojen sistemin bütün çözümlerini betimlediğini söyler.

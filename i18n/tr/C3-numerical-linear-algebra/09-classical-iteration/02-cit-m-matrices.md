@@ -1,7 +1,7 @@
 ---
 title: M-matrisler
 source: content/C3-numerical-linear-algebra/09-classical-iteration/02-cit-m-matrices.md
-source_hash: "c52b0e9d"
+source_hash: "ad032c53"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 A2'deki Perron-Frobenius teoremi (@thm:man-perron-frobenius) indirgenemez matrisler içindir. Bütün negatif olmayan matrisler için üç daha zayıf bilgiye ihtiyacımız var.
 
-::: lemma lem:cit-nonnegative (Negatif olmayan matrisler)
+::: lemma lem:cit-nonnegative (Negatif olmayan matrisler) {lean="none: the three parts are the theorem of Perron and Frobenius for nonnegative matrices and its consequences, and Mathlib has no Perron-Frobenius theorem"}
 $B \ge 0$ bir kare matris olsun.
 
 1. $\rho(B)$, $B$'nin bir özdeğeridir ve bu özdeğere ait bir özvektör $v \ge 0$, $v \ne 0$ biçimindedir.
@@ -34,9 +34,12 @@ $B \ge 0$ bir kare matris olsun.
 Her $i \ne j$ için $a_{ij} \le 0$ ise gerçek bir $A$ kare matrisine **Z-matris** (Z-matrix) denir. $B \ge 0$ ve $s > \rho(B)$ olmak üzere $A = sI - B$ ise **M-matris** (M-matrix) denir.
 :::
 
+::: lean def:cit-m-matrix
+:::
+
 Her M-matris bir Z-matristir. 5 noktalı matris $4I - B$ biçimindedir. Burada $B$'nin her komşu çifti için bir 1'i vardır ve @eq:cit-jacobi-eig ile $\rho(B) = 4 \cos \pi h < 4$ olur. Dolayısıyla bu matris bir M-matristir.
 
-::: theorem thm:cit-m-matrix (Bir M-matrisin üç biçimi)
+::: theorem thm:cit-m-matrix (Bir M-matrisin üç biçimi) {lean="none: the proof uses the Perron-Frobenius facts of lem:cit-nonnegative, which Mathlib does not have, and they are also not stated here"}
 Bir $A$ Z-matrisi için aşağıdakiler denktir.
 
 1. $A$ bir M-matristir.
@@ -56,7 +59,7 @@ Kontrol etmesi en kolay olan, 3. maddedeki koşuldur. Köşegeni pozitif ve kesi
 
 Teoremin 2. maddesi bir ayrık maksimum ilkesidir: $Au = f$ ve $f \ge 0$ ise $u \ge 0$ olur. Poisson denklemi için negatif olmayan bir kaynak, negatif olmayan bir çözüm verir.
 
-::: proposition prop:cit-five-point-m (5 noktalı matris)
+::: proposition prop:cit-five-point-m (5 noktalı matris) {lean="none: the proof needs the M-matrix test of thm:cit-m-matrix and the irreducibility of the 5-point matrix, and neither is stated here"}
 $m \times m$ ızgarasının 5 noktalı matrisi bir M-matristir ve tersinin her elemanı pozitiftir.
 :::
 

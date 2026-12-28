@@ -1,7 +1,7 @@
 ---
 title: "Bloklar"
 source: content/A8-representations-of-finite-groups/11-modular-representations/07-modr-blocks.md
-source_hash: "22444d16"
+source_hash: "c04f5a37"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,10 +49,10 @@ $S_5$'in $1, 1, 4, 4, 5, 5, 6$ yedi derecesi ve asalların $8$, $3$ ve $5$ tam k
 
 ## Teori nereye gider
 
-Her bloğun bir eksiklik grubu (defect group) vardır; bu, bloğun eksikliği sıfır olmaktan ne kadar uzak olduğunu ölçen bir $p$-alt grubudur. Green karşılıklılığı, $G$'nin, köşesi (vertex) bir $Q$ $p$-alt grubu olan ayrışmaz modüllerini $N_G(Q)$'nunkilerle eşler. Brauer'in ana teoremleri, $G$'nin eksiklik grubu verilen bir $Q$ olan bloklarını $N_G(Q)$'nun bloklarıyla eşler [@alperin1986]. Bu araçlar A15 Sonlu Grup Teorisi'ne götürür (@fig:modr-map).
+Her bloğun bir eksiklik grubu (defect group) vardır; bu, bloğun eksikliği sıfır olmaktan ne kadar uzak olduğunu ölçen bir $p$-alt grubudur. Green karşılıklılığı, $G$'nin, köşesi (vertex) bir $Q$ $p$-alt grubu olan ayrışmaz modüllerini $N_G(Q)$'nunkilerle eşler. Brauer'in ana teoremleri, $G$'nin eksiklik grubu verilen bir $Q$ olan bloklarını $N_G(Q)$'nun bloklarıyla eşler [@alperin1986]. Bu araçlar A26 Lie Tipi Sonlu Grupların Temsilleri'ne götürür (@fig:modr-map).
 
 ::: figure fig:modr-map {fig=a8-modr-map width=0.9}
-Bu bölümden Green karşılıklılığına ve Brauer'in ana teoremlerine, oradan da A15 Sonlu Grup Teorisi'ne.
+Bu bölümden Green karşılıklılığına ve Brauer'in ana teoremlerine, oradan da A26 Lie Tipi Sonlu Grupların Temsilleri'ne.
 :::
 
 ::: check chk:modr-blocks

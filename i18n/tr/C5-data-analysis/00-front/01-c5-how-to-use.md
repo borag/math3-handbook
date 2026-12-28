@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/C5-data-analysis/00-front/01-c5-how-to-use.md
-source_hash: "eb0edb89"
+source_hash: "6909a667"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -48,11 +48,11 @@ Yapabiliyorsanız bir grupla çalışın. İki arkadaş bir programı iki tohuml
 
 1. Bir veri kümesinin resmi ve bölümün cevapladığı bir soru.
 2. Hedefler ve bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
-3. Yedi kısım. Birincisi soruyu tek bir veri kümesi üzerinde sorar. Sonrakiler tanımları, yöntemleri, tam ispatlarıyla teoremleri ve veri üzerindeki kontrolleri verir. Uzun bir ispat, numaralı adımlarla yazılmış planıyla başlar. Son kısım, bölümün neyi ele almadığını ve bunun nerede ele alındığını söyler.
+3. Yedi kısım. Birincisi soruyu tek bir veri kümesi üzerinde sorar. Sonrakiler tanımları, yöntemleri, tam ispatlarıyla teoremleri ve veri üzerindeki kontrolleri verir. Uzun bir ispat, numaralı adımlarla yazılmış planıyla başlar. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Kısım 1.6'dan başlayarak onun nasıl okunacağını öğretir. Son kısım, bölümün neyi ele almadığını ve bunun nerede ele alındığını söyler.
 4. Her yöntem sözde kodla ve Go dilinde bir program olarak.
 5. Her kısmın sonunda “Kendinizi sınayın” soruları; cevapları bölümün sonundadır.
 6. Fikirlerin tarihini ve başka kitapları veren notlar ve bir özet.
-7. On sekiz alıştırma. Bir yıldız (★) bir kısmın doğrudan kullanımıdır, iki yıldız (★★) iki kısım ya da bir yöntem seçimi gerektirir, üç yıldız (★★★) bir fikir gerektirir, dört yıldız (★★★★) ise araştırma makalelerinden gelir. (Hesaplayın) işaretli alıştırmalar, bir programı bir veri kümesi üzerinde çalıştırmanızı ve değiştirmenizi ister. Bir alıştırma Lean'dedir; F1, Bölüm 12 onu okumayı öğretir. Her alıştırmanın, bölümünün sonunda bir çözümü ya da ipucu vardır.
+7. On sekiz alıştırma. Bir yıldız (★) bir kısmın doğrudan kullanımıdır, iki yıldız (★★) iki kısım ya da bir yöntem seçimi gerektirir, üç yıldız (★★★) bir fikir gerektirir, dört yıldız (★★★★) ise araştırma makalelerinden gelir. (Hesaplayın) işaretli alıştırmalar, bir programı bir veri kümesi üzerinde çalıştırmanızı ve değiştirmenizi ister. Bir alıştırma Lean'dedir. Her alıştırmanın, bölümünün sonunda bir çözümü ya da ipucu vardır.
 
 Kısım 8.7 ve 10.7, P3 Olasılık Teorisi'ne, Kısım 11.3 ise N6 Ölçü'ye işaret eder. Bunlar, ön koşul olmayan kitaplara giden Bağlantı kısımlarıdır ve sonraki hiçbir şey onlara dayanmaz.
 

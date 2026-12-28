@@ -1,7 +1,7 @@
 ---
 title: Arnoldi süreci
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/02-arn-arnoldi.md
-source_hash: "44f5cd1b"
+source_hash: "d1672dce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $A$ gerçek bir $n \times n$ matris ve $v \ne 0$ olsun. Her adım en yeni taban 
 
 `examples/C3/krylov` içindeki `Arnoldi` Go fonksiyonu, $h_{j + 1, j} \le 10^{-12} \lVert A v_j \rVert$ olduğunda $h_{j + 1, j}$ değerini sıfır sayar. $i \le j + 1$ için $h_{ij}$ sayıları $(k + 1) \times k$ boyutlu bir üst Hessenberg matrisi $\tilde{H}_k$ oluşturur. $H_k$ bunun kare kısmıdır, yani ilk $k$ satırıdır. Sonraki teorem, $Q_k$ yerine $V_k$ yazılmış hâliyle @prop:nla-arnoldi ile aynıdır. Bağıntının $\tilde{H}_k$ kullanan biçimini de içerir.
 
-::: theorem thm:arn-arnoldi-relation (Arnoldi bağıntısı)
+::: theorem thm:arn-arnoldi-relation (Arnoldi bağıntısı) {lean="none: the statement is about the whole run of the Arnoldi process with its stopping test, and Mathlib has no Arnoldi process"}
 Arnoldi süreci durmadan $k$ adım çalışsın. O zaman $v_1, \dots, v_k$, $\mathcal{K}_k(A, v)$ uzayının ortonormal tabanıdır ve $V_k = [v_1 \cdots v_k]$ için
 $$ A V_k = V_{k + 1} \tilde{H}_k = V_k H_k + h_{k + 1, k} \, v_{k + 1} e_k^{\mathsf T} , \qquad H_k = V_k^{\mathsf T} A V_k . $$ {#eq:arn-arnoldi}
 :::
@@ -52,7 +52,7 @@ Kesin aritmetikte klasik ve değiştirilmiş Gram-Schmidt, ispatın gösterdiği
 
 Süreç $h_{j + 1, j} = 0$ olduğunda 7. satırda durur. Bu şanslı bir durumdur.
 
-::: proposition prop:arn-breakdown (Çöküş, değişmez bir alt uzay demektir)
+::: proposition prop:arn-breakdown (Çöküş, değişmez bir alt uzay demektir) {lean="none: the statement is about the run of the Arnoldi process and the minimal polynomial of a vector, and Mathlib has no Arnoldi process"}
 Arnoldi süreci durmadan $j - 1$ adım çalışmış olsun. O zaman ancak ve ancak $\mathcal{K}_j(A, v)$ uzayı $A$ altında değişmez ise $h_{j + 1, j} = 0$ olur. Bu durum, ancak ve ancak $j$ sayısı $v$'nin minimal polinomunun, yani $p(A) v = 0$ koşulunu sağlayan en küçük dereceli monik $p$ polinomunun derecesi ise gerçekleşir. Bu durumda $A V_j = V_j H_j$ olur, $H_j$ matrisinin her özdeğeri $A$'nın bir özdeğeridir ve $H_j$'nin her $s$ özvektörü için $V_j s$, $A$'nın bir özvektörüdür.
 :::
 

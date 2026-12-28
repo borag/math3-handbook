@@ -1,7 +1,7 @@
 ---
 title: En iyi alt uzay
 source: content/A1-linear-algebra/14-data-pca/05-best-subspace.md
-source_hash: "3bc89d88"
+source_hash: "2682da05"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $V$, $\mathbb{R}^d$ içinde bir alt uzay ve $\mathbf{c}$ bir nokta olsun. $\math
 $P$, $V^{\perp}$ üzerine izdüşüm olsun. $\mathbf{x}$'ten $\mathbf{c} + V$'ye uzaklık $\lVert P(\mathbf{x} - \mathbf{c}) \rVert$'dir. $\mathbf{x}_i - \mathbf{c} = (\mathbf{x}_i - \mathbf{m}) + (\mathbf{m} - \mathbf{c})$ yazın. O zaman
 $$ \sum_i \lVert P(\mathbf{x}_i - \mathbf{c}) \rVert^2 = \sum_i \lVert P(\mathbf{x}_i - \mathbf{m}) \rVert^2 + 2\Bigl(P\sum_i (\mathbf{x}_i - \mathbf{m})\Bigr) \cdot P(\mathbf{m} - \mathbf{c}) + N\lVert P(\mathbf{m} - \mathbf{c}) \rVert^2 . $$
 Ortadaki terim 0'dır, çünkü $\sum_i (\mathbf{x}_i - \mathbf{m}) = \mathbf{0}$. Son terim en az 0'dır ve yalnızca $\mathbf{m} - \mathbf{c}$ vektörü $V$ içinde olduğunda, yani $\mathbf{m}$ noktası $\mathbf{c} + V$ içinde olduğunda 0'dır.
+:::
+
+::: lean prop:pca-through-mean
 :::
 
 Demek ki $k$ boyutlu en iyi afin alt uzay $\mathbf{m} + V_k$'dir. $k = 0$ için bu, yalnızca $\mathbf{m}$ noktasından oluşur: @ex:lsq-mean içinde sayılar için bulunduğu gibi, ortalama, kareler toplamı bakımından veriye en yakın noktadır.

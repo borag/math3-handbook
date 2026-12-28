@@ -1,7 +1,7 @@
 ---
 title: Çözüm kümeleri
 source: content/A1-linear-algebra/02-systems/04-general-solution.md
-source_hash: "101bb488"
+source_hash: "e50f0832"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $A\mathbf{x} = \mathbf{b}$ sisteminin ancak ve ancak $\operatorname{rank} [A \mi
 $A$, $m \times n$ boyutlu olsun ve $[R \mid \mathbf{c}] = \operatorname{rref}([A \mid \mathbf{b}])$ olsun. İndirgenmiş basamak biçimindeki bir matrisin son sütununu atınca yine indirgenmiş basamak biçiminde bir matris kalır ve $[A \mid \mathbf{b}]$'yi $[R \mid \mathbf{c}]$'ye götüren satır işlemleri $A$'yı $R$'ye götürür. @thm:rref-unique gereğince $R = \operatorname{rref}(A)$. Demek ki $[A \mid \mathbf{b}]$'nin pivotları, $A$'nın pivotlarıdır; son sütun bir pivot sütunuysa bir pivot daha eklenir.
 
 Son sütun bir pivot sütunuysa, pivotu $(0, \dots, 0 \mid 1)$ satırının baş elemanıdır, $R\mathbf{x} = \mathbf{c}$ sistemi $0 = 1$ denklemini içerir ve çözümü yoktur; ayrıca $\operatorname{rank} [A \mid \mathbf{b}] = \operatorname{rank} A + 1$ olur. Değilse iki rank eşittir. O zaman $R$'nin pivotları $1$'den $r$'ye kadar olan satırlarda ve $p_1, \dots, p_r$ sütunlarındadır. Ayrıca $c_{r+1}, \dots, c_m$ sıfırdır, çünkü sıfırdan farklı biri son sütunda bir pivot olurdu. Her serbest değişkeni 0 alın ve $i = 1, \dots, r$ için $x_{p_i} = c_i$ yazın. O zaman $R\mathbf{x}$'in $i \le r$ olan $i$. satırı $x_{p_i} = c_i$ olur, öbür satırlar $0 = 0$ der ve $\mathbf{x}$, $R\mathbf{x} = \mathbf{c}$ sistemini çözer. İki durumda da @thm:row-operations-preserve cevabı $A\mathbf{x} = \mathbf{b}$ sistemine geri taşır.
+:::
+
+::: lean cor:consistency
 :::
 
 Sütun resmi aynı şeyi başka bir dille söyler. $A\mathbf{x}$, $A$'nın sütunlarının bir bileşimidir, bu yüzden sistemin ancak ve ancak $\mathbf{b}$ sütunların bir bileşimiyse çözümü vardır. $A = \left[\begin{smallmatrix} 1 & 2 \\ 2 & 4 \end{smallmatrix}\right]$ alın. $\mathbf{a}_1 = (1, 2)$ ve $\mathbf{a}_2 = (2, 4)$ sütunları orijinden geçen aynı doğru üzerindedir ve bunların her bileşimi, @fig:consistency-column ile gösterildiği gibi, bu doğru üzerinde kalır. $\mathbf{b} = (3, 6)$ sağ tarafı doğru üzerindedir ve $[A \mid \mathbf{b}]$ matrisi $\left[\begin{smallmatrix} 1 & 2 & 3 \\ 0 & 0 & 0 \end{smallmatrix}\right]$ matrisine indirgenir; bunun rankı 1'dir, yani $A$'nın rankıdır. $\mathbf{b}' = (4, 3)$ sağ tarafı doğrunun dışındadır ve $R_2 \to R_2 - 2R_1$ işlemi $[A \mid \mathbf{b}']$ matrisini $\left[\begin{smallmatrix} 1 & 2 & 4 \\ 0 & 0 & -5 \end{smallmatrix}\right]$ matrisine çevirir; bunun rankı 2'dir.
@@ -84,6 +87,9 @@ Gerçek sayılar üzerinde bir doğrusal denklem sisteminin ya hiç çözümü y
 
 ::: proof
 Sistem $n$ bilinmeyenli $A\mathbf{x} = \mathbf{b}$ olsun ve bir $\mathbf{x}_p$ çözümü olduğunu varsayalım. $A$'nın rankı $n$ ise serbest değişken ve temel çözüm yoktur, bu yüzden @thm:rank-nullity gereğince $A\mathbf{x} = \mathbf{0}$ sisteminin tek çözümü $\mathbf{0}$'dır ve @thm:solution-structure gereğince $A\mathbf{x} = \mathbf{b}$ sisteminin tek çözümü $\mathbf{x}_p$'dir. Rank $n$'den küçükse bir $\mathbf{s}$ temel çözümü vardır ve her $c$ gerçek sayısı için $\mathbf{x}_p + c\mathbf{s}$ bir çözümdür. İki farklı $c$ sayısı farklı vektörler verir, çünkü $\mathbf{s}$'nin bir elemanı 1'dir ve bu yüzden $c \ne c'$ iken $c\mathbf{s} \ne c'\mathbf{s}$ olur. Gerçek sayılar sonsuz çoklukta olduğundan çözümler de sonsuz çoklukta olur.
+:::
+
+::: lean cor:three-cases
 :::
 
 İspat hangi durumda olduğumuzu da söyler. $n$ bilinmeyenli bir sistem için $\operatorname{rank}[A \mid \mathbf{b}] > \operatorname{rank} A$ ise çözüm yoktur; iki rank da $n$'ye eşitse tek bir çözüm vardır; iki rank eşit ve $n$'den küçükse sonsuz çoklukta çözüm vardır. Matrisinin rankı $n$ olan kare bir sistemin, her $\mathbf{b}$ sağ tarafı için tek bir çözümü vardır; bu da @sec:elimination kısmındaki durumdur.

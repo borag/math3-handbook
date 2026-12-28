@@ -1,7 +1,7 @@
 ---
 title: Çokyüzlüler ve uç noktaları
 source: content/C4-optimization/01-convex-sets/07-cvxs-polyhedra.md
-source_hash: "c9fd151f"
+source_hash: "46471a35"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,12 +12,18 @@ reviewed_by: ""
 Bir $m \times n$ boyutlu $A$ matrisi ve $b \in \mathbb{R}^m$ için $P = \{ x \in \mathbb{R}^n : Ax \le b \}$ kümesine **çokyüzlü** (polyhedron) denir. Bu küme, sonlu sayıda kapalı yarı uzayın kesişimidir. Sonlu sayıda noktanın dışbükey örtüsüne **politop** (polytope) denir.
 :::
 
+::: lean def:cvxs-polyhedron
+:::
+
 Çokyüzlü kapalı ve dışbükeydir. Boş olabilir ve diyet bölgesi gibi sınırsız olabilir. Politop, @prop:cvxs-hull-compact gereğince kompakttır. $[0, 1]^3$ küpü ikisidir de: altı $0 \le x_i \le 1$ eşitsizliğiyle kesilip çıkarılır ve sekiz köşesinin örtüsüdür. Kısmın sonundaki Minkowski ve Weyl teoremi, sınırlı kümelerde bunun her zaman böyle olduğunu söyler. Düzlemde, içi boş olmayan sınırlı bir çokyüzlü, dışbükey bir çokgendir. $A$'nın satırlarını $a_1^{\mathsf T}, \dots, a_m^{\mathsf T}$ diye yazarız. Böylece $P = \{ x : a_i^{\mathsf T} x \le b_i , \ i = 1, \dots, m \}$ olur.
 
 ## Uç noktalar
 
 ::: definition def:cvxs-extreme-point (Uç nokta)
 $C$ dışbükey olsun. Bir $x \in C$ noktası, $C$ içindeki hiçbir doğru parçasının uçlarından farklı bir noktası değilse, bu noktaya $C$'nin bir **uç nokta**sı (extreme point) denir: $y, z \in C$ ve $0 < t < 1$ için $x = (1 - t) y + t z$ ise $y = z = x$ olmalıdır. Uç noktalar kümesini $\operatorname{ext} C$ ile yazarız.
+:::
+
+::: lean def:cvxs-extreme-point
 :::
 
 Bir çokgenin uç noktaları köşeleridir, bir diskin uç noktaları da çemberinin noktalarıdır. Bir yarı düzlemin, bir doğrunun ve bir açık diskin uç noktası yoktur. Bir çokyüzlünün uç noktalarına köşe de denir. Bunları bulmak için, $x \in P$ noktasında $a_i^{\mathsf T} x = b_i$ ise $i$ kısıtına bu noktada aktif diyelim ve aktif kısıtların kümesi $I(x)$ olsun.

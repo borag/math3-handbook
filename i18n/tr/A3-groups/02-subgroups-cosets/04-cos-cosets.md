@@ -1,7 +1,7 @@
 ---
 title: Yan kümeler
 source: content/A3-groups/02-subgroups-cosets/04-cos-cosets.md
-source_hash: "64c9c8aa"
+source_hash: "055f45e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $D_4$'ün Cayley çizgesinde $\langle s \rangle$ ve $\langle r^2 \rangle$ alt gr
 
 ::: definition def:cos-left-coset (Yan küme)
 $H$, bir $G$ grubunun alt grubu ve $g$, $G$'nin bir elemanı olsun. $H$'nin $g$ ile **sol yan küme**si (left coset) $gH = \{gh : h \in H\}$ kümesidir, **sağ yan küme**si (right coset) ise $Hg = \{hg : h \in H\}$ kümesidir. $+$ ile yazılan bir grupta yan kümeler $a + H = \{a + h : h \in H\}$ olur.
+:::
+
+::: lean def:cos-left-coset
 :::
 
 Değişmeli bir grupta $gH = Hg$ olur ve yalnızca yan kümelerden söz ederiz. $eH$ yan kümesi $H$'nin kendisidir. Cayley çizgesinde $gH$, $g$'den başlayıp yalnızca $H$'nin elemanlarıyla etiketlenmiş oklar kullanan yürüyüşlerin bitiş noktalarının kümesidir. Böylece $D_4$'te $\langle s \rangle$'nin sol yan kümeleri, $s$ için çizilen çizgilerle birleştirilen $\{r^k, r^k s\}$ ikilileridir.
@@ -43,12 +46,18 @@ Bağıntı yansıyandır, çünkü $a^{-1}a = e \in H$. Simetriktir: $a^{-1}b \i
 Bir denklik bağıntısının sınıfları kümenin bir bölüntüsünü oluşturur (@thm:equivalence-partition). Bu yüzden her eleman tek bir sınıfta bulunur ve iki sınıf ya eşittir ya da ayrıktır (@prop:class-equal-or-disjoint). İki sınıf, ancak ve ancak elemanları ilişkiliyse eşittir. Bu da üçüncü iddiadır.
 :::
 
+::: lean prop:cos-cosets-partition
+:::
+
 ::: proposition prop:cos-coset-size (Bütün yan kümeler alt grubun büyüklüğündedir)
 $G$'deki her $g$ için $h \mapsto gh$ dönüşümü $H$'den $gH$'ye birebir örten bir fonksiyondur. Dolayısıyla sonlu bir $H$ alt grubunun her sol yan kümesi $|H|$ elemanlıdır.
 :::
 
 ::: proof
 Dönüşüm, $gH$'nin tanımı gereğince $gH$ üzerine örtendir. Sadeleştirme ile birebirdir: $gh = gh'$ ise $h = h'$ olur.
+:::
+
+::: lean prop:cos-coset-size
 :::
 
 Aynı ispatlar, $ab^{-1} \in H$ bağıntısıyla sağ yan kümeler için de geçerlidir. $H$'nin sol yan kümelerini sıralamak için bir $g_1$ elemanı alın ve $g_1 H$'yi yazın. Sonra henüz yazılmamış bir $g_2$ elemanı alın ve $g_2 H$'yi yazın, böyle devam edin. $g_1, g_2, \dots$ elemanları, her yan küme için bir tane olmak üzere [yan küme temsilcileri]{.idx}dir.
@@ -68,6 +77,9 @@ $S_3$'te $H = \langle (1\ 2) \rangle$ alt grubunun sol yan kümeleri (solda) ve 
 
 ::: definition def:cos-index (İndeks)
 $H$'nin $G$'deki sol yan kümelerinin sayısına $H$'nin $G$'deki **indeks**i (index) denir ve bu sayı $[G : H]$ ile yazılır. Sonsuz olabilir.
+:::
+
+::: lean def:cos-index
 :::
 
 Yukarıdaki akıl yürütmeye göre $[G : H]$ aynı zamanda sağ yan kümelerin sayısıdır. Örneğin $[\mathbb{Z} : 4\mathbb{Z}] = 4$, $[D_n : \langle r \rangle] = 2$, $[S_3 : \langle (1\ 2) \rangle] = 3$ ve $[G : \{e\}] = |G|$. Orijinden geçen bir $L$ doğrusunun $\mathbb{R}^2$'deki indeksi sonsuzdur. $\mathbb{Z}$'nin $\mathbb{R}$'deki indeksi de sonsuzdur.

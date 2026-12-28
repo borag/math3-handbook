@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/exercises.md
-source_hash: "d4109603"
+source_hash: "7b90fbeb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -104,6 +104,9 @@ import Mathlib
 theorem ept_nonsingular : (!![(4 : ℝ), 1; 2, 5]).det ≠ 0 := by
   sorry
 ```
+:::
+
+::: lean exr:ept-lean
 :::
 
 ## Konuşalım

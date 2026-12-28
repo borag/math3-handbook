@@ -1,7 +1,7 @@
 ---
 title: Serbest Abel grupları
 source: content/A3-groups/08-abelian-groups/02-fab-free.md
-source_hash: "cc3e7403"
+source_hash: "2a7da930"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $\mathbb{Z}^2$ içindeki üç vektör ikilisi ve onların gerdiği paralelkenarl
 
 ::: definition def:fab-free-abelian (Serbest Abel grubu)
 $F$ bir değişmeli grup olsun. $F$'nin her elemanı, $a_i$ tam sayılar olmak üzere $a_1 f_1 + \dots + a_n f_n$ biçiminde tek bir yolla yazılabiliyorsa $F$'nin elemanlarından oluşan $f_1, \dots, f_n$ listesine $F$'nin bir *taban*ı denir. Sonlu bir tabanı olan değişmeli bir gruba **serbest Abel grubu** (free abelian group) denir. Aşikâr grubu da boş tabanla serbest sayarız.
+:::
+
+::: lean def:fab-free-abelian
 :::
 
 $f_1, \dots, f_n$ listesi ancak ve ancak $\mathbb{Z}^n \to F$, $(a_1, \dots, a_n) \mapsto a_1 f_1 + \dots + a_n f_n$ dönüşümü bir izomorfizma ise $F$'nin bir tabanıdır. $f_i$ elemanları $F$'yi ürettiğinde dönüşüm örtendir. $0$'a eşit tek bileşimin bütün $a_i$ katsayıları $0$ olduğunda dönüşüm birebirdir. Yani $n$ elemanlı bir tabanı olan serbest bir Abel grubu $\mathbb{Z}^n$'ye izomorftur. Bu, bir vektör uzayının [[basis|tabanının]] (@def:basis) benzeridir. Burada bir cismin skalerleri yerine tam sayılar vardır.
@@ -38,6 +41,9 @@ Satırların bir taban oluşturduğunu varsayın. Her $e_i$, satırların tam sa
 Tersine, $\det B = \pm 1$ olsun. @prop:adjugate gereğince $B^{-1} = (\det B)^{-1} \operatorname{adj} B = \pm \operatorname{adj} B$. Ek matris, $B$'nin kofaktörlerinden oluşur ve kofaktörler tam sayıdır. Yani $C = B^{-1}$ tam sayılardan oluşan bir matristir. Her $x \in \mathbb{Z}^n$ için $x = (xC) B$ yazılır. Bu, satırların $xC$ katsayılarıyla tam sayı katsayılı bir bileşimidir. Bileşim tektir, çünkü $aB = a'B$ eşitliği $C$ ile çarpınca $a = a'$ verir.
 :::
 
+::: lean prop:fab-unimodular
+:::
+
 Determinantı $\pm 1$ olan, tam sayılardan oluşan bir kare matrise *unimodüler* denir. Bu matrisler çarpma altında $\mathrm{GL}_n(\mathbb{Z})$ grubunu oluşturur, çünkü bunlardan birinin tersi yine determinantı $\pm 1$ olan, tam sayılardan oluşan bir matristir. $u = (2, 1)$ ve $v = (3, 2)$ için determinant $2 \cdot 2 - 1 \cdot 3 = 1$'dir ve bu kısmın başındaki $a$ ile $b$ formülü ters matristir. $(2, 1)$ ve $(1, 3)$ için determinant $5$'tir.
 
 ## Rank
@@ -54,8 +60,14 @@ $$ \mathbb{Z}^m / 2\mathbb{Z}^m \to \mathbb{Z}^n / 2\mathbb{Z}^n . $$
 $\mathbb{Z}^m$'nin bir vektörü, ancak ve ancak bütün koordinatları çift ise $2\mathbb{Z}^m$ içindedir. Yani iki vektör, koordinatları 2 modülünde denk olduğunda aynı yan kümededir ve bölüm grubunun $2^m$ elemanı vardır. Aynı biçimde ikinci bölüm grubunun $2^n$ elemanı vardır. Dolayısıyla $2^m = 2^n$ ve $m = n$.
 :::
 
+::: lean thm:fab-rank-invariant
+:::
+
 ::: definition def:fab-rank (Rank)
 Serbest bir $F$ Abel grubunun **rank**ı, $F$'nin bir tabanının eleman sayısıdır. @thm:fab-rank-invariant gereğince taban seçimine bağlı değildir.
+:::
+
+::: lean def:fab-rank
 :::
 
 ## Serbest grupların alt grupları
@@ -74,6 +86,9 @@ $n \geq 1$ olsun ve $\pi \colon \mathbb{Z}^n \to \mathbb{Z}$ bir vektörü son k
 $d = 0$ ise $H = H'$ olur ve işimiz biter. Aksi hâlde $\pi(h) = d$ olacak biçimde bir $h \in H$ seçin. $h_1, \dots, h_k, h$ listesinin $H$'nin bir tabanı olduğunu gösteririz. $x \in H$ olsun. Bir $c$ tam sayısı için $\pi(x) = cd$ olur, bu yüzden $x - ch$, $H$ içindedir ve son koordinatı $0$'dır. Yani $x - ch \in H'$ ve $x - ch = a_1 h_1 + \dots + a_k h_k$. Bu, $x$'i bir bileşim olarak yazar. Teklik için $a_1 h_1 + \dots + a_k h_k + ch = 0$ olduğunu varsayın. $\pi$ uygulayın: $cd = 0$, bu yüzden $c = 0$. Sonra $h_i$ elemanları $H'$'nin tabanı olduğundan $a_1 = \dots = a_k = 0$ olur. Yani $H$ serbesttir ve rankı $k + 1 \leq n$'dir.
 :::
 
+::: lean thm:fab-subgroup-free
+:::
+
 İspat, basamak biçimine indirgemenin bir türüdür. İspatın kurduğu tabanda her vektörün sıfırdan farklı son elemanı, kendinden önceki vektörünkinden daha sağdadır. İki uyarı yapmak gerekir. Rankı $n$ olan bir alt grup $\mathbb{Z}^n$'nin tamamı olmak zorunda değildir: $\mathbb{Z}$'nin $2\mathbb{Z}$ alt grubunun rankı 1'dir. Ayrıca $H$'nin bir tabanı, $\mathbb{Z}^n$'nin bir tabanına genişlemek zorunda değildir. @sec:fab-structure, $\mathbb{Z}^n$'nin ve $H$'nin birbirine uyan birer tabanını bulur.
 
 ::: corollary cor:fab-subgroup-fg (Alt gruplar sonlu üreteçlidir)
@@ -82,6 +97,9 @@ Sonlu üreteçli bir değişmeli grubun her alt grubu sonlu üreteçlidir.
 
 ::: proof
 $G$, $n$ elemanla üretilsin, $\varphi \colon \mathbb{Z}^n \to G$, @prop:fab-quotient-of-zn içindeki dönüşüm olsun ve $H \leq G$ olsun. $\varphi^{-1}(H)$ ters görüntüsü $\mathbb{Z}^n$'nin bir alt grubudur, bu yüzden @thm:fab-subgroup-free gereğince sonlu bir tabanı vardır. $\varphi$ örten olduğundan, taban vektörlerinin görüntüleri $\varphi(\varphi^{-1}(H)) = H$'yi üretir.
+:::
+
+::: lean cor:fab-subgroup-fg
 :::
 
 ::: check chk:fab-free

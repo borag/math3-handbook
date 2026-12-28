@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C5-data-analysis/02-linear-models/exercises.md
-source_hash: "3076be74"
+source_hash: "aee6fed5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -54,6 +54,7 @@ $1, x, \ldots, x^k$'nin ve her $(x - \xi_m)_+^k$'nin B-spline'ların birer doğr
 
 ::: exercise exr:linm-koenker {level=4 source=koenker1978}
 $\hat\beta(\tau; y, X)$, $F_\tau$'nun herhangi bir minimum noktası olsun. Minimum noktalarının şunlar sağlanacak biçimde seçilebileceğini gösterin:
+
 1. $\lambda > 0$ için $\hat\beta(\tau; \lambda y, X) = \lambda \hat\beta(\tau; y, X)$;
 2. $\hat\beta(\tau; -y, X) = -\hat\beta(1 - \tau; y, X)$;
 3. her $\gamma \in \mathbb{R}^p$ için $\hat\beta(\tau; y + X\gamma, X) = \hat\beta(\tau; y, X) + \gamma$;

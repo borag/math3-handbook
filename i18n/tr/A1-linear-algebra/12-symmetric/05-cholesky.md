@@ -1,7 +1,7 @@
 ---
 title: Cholesky ayrışımı
 source: content/A1-linear-algebra/12-symmetric/05-cholesky.md
-source_hash: "c2815f6d"
+source_hash: "18f8d51e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:cholesky-factorization (Cholesky ayrışımı)
 Bir kare $A$ matrisinin **Cholesky ayrışımı** (Cholesky factorization), $L$'nin köşegeni pozitif elemanlardan oluşan bir alt üçgen matris olduğu $A = LL^{\mathsf T}$ ayrışımıdır.
+:::
+
+::: lean def:cholesky-factorization
 :::
 
 ::: theorem thm:cholesky (Cholesky ayrışımı)

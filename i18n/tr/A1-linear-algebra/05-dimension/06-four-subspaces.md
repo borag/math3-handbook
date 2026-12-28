@@ -1,7 +1,7 @@
 ---
 title: Dört temel alt uzay
 source: content/A1-linear-algebra/05-dimension/06-four-subspaces.md
-source_hash: "21e07832"
+source_hash: "eff1bc55"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Bölüm 4, her $m \times n$ boyutlu $A$ matrisine iki alt uzay verdi: $\mathbb{R
 $m \times n$ boyutlu bir $A$ matrisinin **satır uzayı** (row space), satırlarının gerdiği, $\mathbb{R}^n$ içindeki alt uzaydır. Bu, devriğin $C(A^{\mathsf T})$ sütun uzayıdır.
 :::
 
+::: lean def:row-space
+:::
+
 ::: definition def:left-null-space (Sol sıfır uzayı)
 $m \times n$ boyutlu bir $A$ matrisinin **sol sıfır uzayı** (left null space), devriğin $N(A^{\mathsf T})$ sıfır uzayıdır ve $\mathbb{R}^m$ içindeki bir alt uzaydır. $A^{\mathsf T}\mathbf{y} = \mathbf{0}$ koşulunu, yani $\mathbf{y}^{\mathsf T}A = \mathbf{0}^{\mathsf T}$ koşulunu sağlayan $\mathbf{y}$ vektörlerini içerir.
+:::
+
+::: lean def:left-null-space
 :::
 
 “Sol” adı ikinci biçimden gelir: $\mathbf{y}^{\mathsf T}$, $A$'yı soldan çarpar. $\mathbf{y}^{\mathsf T}A$ elemanları, $\mathbf{a}_j$ sütunları için $\mathbf{y} \cdot \mathbf{a}_j$ değerleridir. Bu yüzden $\mathbf{y}$, ancak ve ancak $A$'nın her sütununa ortogonal olduğunda $N(A^{\mathsf T})$ içindedir. Ayrıca $\mathbf{y}^{\mathsf T}A$, $A$'nın satırlarının $y_1, \dots, y_m$ ağırlıklarıyla bileşimidir. Yani sol sıfır uzayındaki sıfırdan farklı bir $\mathbf{y}$, $A$'nın satırları arasındaki bir bağımlılıktır.

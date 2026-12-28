@@ -1,7 +1,7 @@
 ---
 title: Ritz değerleri
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/03-arn-ritz.md
-source_hash: "8dd20bb4"
+source_hash: "7fe60b3b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Arnoldi süreci bir taban verir. Bu tabandan özdeğer kestirimleri elde etmek i
 $\mathcal{K}$, $\mathbb{R}^{n}$ içinde boyutu $k$ olan ve ortonormal tabanı $V$'nin sütunları olan bir alt uzay olsun. **Rayleigh-Ritz yöntemi** (Rayleigh-Ritz procedure), $y \in \mathcal{K}$, $y \ne 0$ olan ve şu koşulu sağlayan $(\theta, y)$ ikililerini bulur:
 $$ A y - \theta y \perp \mathcal{K} . $$
 $y = V s$ yazılırsa koşul $V^{\mathsf T} A V s = \theta s$ olur. Yani $\theta$, $k \times k$ boyutlu $V^{\mathsf T} A V$ matrisinin bir özdeğeridir ve $s$ bir özvektördür. Böyle her $\theta$ değerine $A$'nın $\mathcal{K}$ için bir **Ritz değeri** (Ritz value), $y$ vektörüne de bir **Ritz vektörü** (Ritz vector) denir.
+:::
+
+::: lean def:arn-ritz
 :::
 
 Arnoldi tabanıyla Krylov alt uzayı için @thm:arn-arnoldi-relation gereğince $V_k^{\mathsf T} A V_k = H_k$ olur. Bu yüzden Ritz değerleri, küçük Hessenberg matrisi $H_k$'nın özdeğerleridir. Bölüm 7'deki QR algoritması bunları $O(k^{3})$ flopta hesaplar. $A$ simetrikse $H_k$ de simetriktir, Ritz değerleri gerçektir ve $\theta = y^{\mathsf T} A y / y^{\mathsf T} y$, kendi Ritz vektörünün Rayleigh bölümüdür. O zaman Ritz değerleri $[\lambda_{\min}, \lambda_{\max}]$ aralığında kalır.
@@ -33,13 +36,16 @@ $A$ simetrik olsun, ortonormal özvektörleri $u_i$ ve özdeğerleri $\lambda_i$
 $$ \lVert A y - \theta y \rVert^{2} = \sum_i c_i^{2} (\lambda_i - \theta)^{2} \ge \min_i (\lambda_i - \theta)^{2} . $$
 :::
 
+::: lean prop:arn-residual
+:::
+
 Programlar, istenen her Ritz çiftinin artığı $\lvert \theta \rvert$ ile bir toleransın çarpımından küçük olduğunda durur.
 
 ## En iyi monik polinom
 
 $\mathcal{K}_k(A, v_1)$ içindeki her vektör, derecesi $k$'dan küçük bir $q$ polinomu için $q(A) v_1$ biçimindedir. Ritz değerlerinin polinomlarla bir tanımı vardır ve bu tanım, bu bölümdeki bütün yakınsama sonuçlarının temelidir.
 
-::: theorem thm:arn-minimal ($H_k$'nın karakteristik polinomu en iyisidir)
+::: theorem thm:arn-minimal ($H_k$'nın karakteristik polinomu en iyisidir) {lean="none: the proof uses the Arnoldi relation, thm:arn-arnoldi-relation, which is also not stated"}
 Arnoldi sürecinin $k$ adım durmadan çalıştığını varsayalım ve $p_k(t) = \det(t I - H_k)$ olsun. O zaman derecesi $k$ olan her monik $p$ polinomu için
 $$ \lVert p_k(A) v_1 \rVert \le \lVert p(A) v_1 \rVert , $$
 olur ve eşitlik yalnızca $p = p_k$ için sağlanır. Ayrıca $p_k(A) v_1 = (h_{21} h_{32} \cdots h_{k + 1, k}) \, v_{k + 1}$ olur.

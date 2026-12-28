@@ -1,7 +1,7 @@
 ---
 title: Vektör normları
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/02-cond-vector-norms.md
-source_hash: "a55c077c"
+source_hash: "495649a1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $F = \mathbb{R}$ ya da $\mathbb{C}$ olmak üzere $F^n$ üzerinde bir [[norm|norm
 $1 \le p < \infty$ olsun. $x \in F^n$ vektörünün **p-norm**u
 $$ \lVert x \rVert_p = \Big( \sum_{i=1}^n |x_i|^p \Big)^{1/p} , $$ {#eq:cond-p-norm}
 ve $\lVert x \rVert_\infty = \max_i |x_i|$ olarak tanımlanır.
+:::
+
+::: lean def:cond-p-norm
 :::
 
 Örnek: $x = (3, -4, 12)$ için $\lVert x \rVert_1 = 19$, $\lVert x \rVert_2 = \sqrt{169} = 13$ ve $\lVert x \rVert_\infty = 12$. `norms` paketindeki `TestPNorms` testi bu değerleri `PNorm` fonksiyonuyla kontrol eder.
@@ -48,6 +51,9 @@ Her iki yanı $\lVert x \rVert_p \, \lVert y \rVert_q$ ile çarpın.
 Eşitlik için $x \ne 0$ ve $1 < p < \infty$ olsun; $y_i = x_i |x_i|^{p-2}$ alalım, $x_i = 0$ ise $y_i = 0$ olsun. O zaman $\bar y_i x_i = |x_i|^p$ olur, dolayısıyla $y^* x = \lVert x \rVert_p^p$. $(p - 1) q = p$ olduğundan $\lVert y \rVert_q = (\sum_i |x_i|^p)^{1/q} = \lVert x \rVert_p^{p/q}$ ve $\lVert x \rVert_p \, \lVert y \rVert_q = \lVert x \rVert_p^{1 + p/q} = \lVert x \rVert_p^p$ bulunur. $p = 1$ için $y_i = x_i / |x_i|$ alın, $x_i = 0$ ise $y_i = 0$ olsun. $p = \infty$ için $y = e_k$ alın; burada $|x_k|$ en büyük modüldür.
 :::
 
+::: lean thm:cond-holder
+:::
+
 $p = 2$ için bu, Cauchy-Schwarz eşitsizliğidir. Eşitlik durumu, $p$-norm için bir maksimum formülü verir:
 $$ \lVert x \rVert_p = \max_{\lVert y \rVert_q = 1} |y^* x| . $$ {#eq:cond-p-norm-max}
 Her $y$ için $x \mapsto |y^* x|$ fonksiyonu üçgen eşitsizliğini sağlar ve bu tür fonksiyonların maksimumu da sağlar. Böylece $\lVert x + z \rVert_p \le \lVert x \rVert_p + \lVert z \rVert_p$ olur. Bu, Minkowski eşitsizliğidir ve $p$-norm her $p \ge 1$ için bir normdur.
@@ -62,6 +68,9 @@ $$ \lVert y \rVert_D = \max_{x \ne 0} \frac{|y^* x|}{\lVert x \rVert} = \max_{\l
 $x \ne 0$ vektörünün bir **dual vektör**ü (dual vector), $\lVert y \rVert_D = 1$ ve $y^* x = \lVert x \rVert$ koşullarını sağlayan bir $y$ vektörüdür.
 :::
 
+::: lean def:cond-dual-norm
+:::
+
 Maksimum vardır, çünkü normun birim küresi kapalı ve sınırlıdır; operatör normunda da böyledir (@def:man-operator-norm). Dual norm bir normdur: $y \ne 0$ için $|y^* y| > 0$ olduğundan pozitiftir ve $y \mapsto |y^* x|$ fonksiyonlarının maksimumu olarak üçgen eşitsizliğini sağlar. Tanım, Hölder eşitsizliğinin genel biçimini verir:
 $$ |y^* x| \le \lVert y \rVert_D \, \lVert x \rVert . $$ {#eq:cond-dual-holder}
 @thm:cond-holder gereğince $p$-normun duali $q$-normdur. Yani 1-norm ile $\infty$-norm birbirinin dualidir ve 2-norm kendi dualidir. `TestDualVector` testi, `DualVector` fonksiyonunun $p = 1, 2, 3$ ve $\infty$ için verdiği dual vektörleri kontrol eder.
@@ -74,6 +83,9 @@ Dual normun duali asıl normdur: her $x \in F^n$ için $\lVert x \rVert_{DD} = \
 @eq:cond-dual-holder gereğince $|y^* x| \le \lVert y \rVert_D \, \lVert x \rVert$, dolayısıyla $\lVert x \rVert_{DD} \le \lVert x \rVert$. Öbür eşitsizlik için $x \ne 0$ ve $x_0 = x / \lVert x \rVert$ olsun. Normun birim yuvarı $B$ kapalı ve dışbükeydir, $0$ bir iç noktasıdır ve $x_0$ sınırı üzerindedir. İç noktası olan kapalı dışbükey bir kümenin sınırının her noktasında bir destek hiperdüzlemi vardır [@hornjohnson2013, Kısım 5.5]. Yani $F^n$ üzerinde sıfırdan farklı öyle bir gerçek doğrusal $\ell$ fonksiyonu vardır ki her $z \in B$ için $\ell(z) \le \ell(x_0)$ olur. $F^n$ üzerindeki her gerçek doğrusal fonksiyon $\ell(z) = \operatorname{Re}(y^* z)$ biçimindedir ve $\ell(0) = 0 < \ell(x_0)$ olduğundan $y$'yi $\ell(x_0) = 1$ olacak biçimde ölçekleyebiliriz. $z \in B$ için $e^{i\theta} y^* z = |y^* z|$ olacak şekilde $\theta$ seçin. O zaman $e^{i\theta} z \in B$ ve $|y^* z| = \ell(e^{i\theta} z) \le 1$ olur. Yani $\lVert y \rVert_D \le 1$. Ayrıca $|y^* x_0| \le 1$ ve $\operatorname{Re}(y^* x_0) = 1$ olduğundan $y^* x_0 = 1$, $\lVert y \rVert_D = 1$ ve $y^* x = \lVert x \rVert$ olur. Bu $y$, $x$'in bir dual vektörüdür ve $\lVert x \rVert_{DD} \ge \lVert x \rVert$ olduğunu gösterir.
 :::
 
+::: lean prop:cond-dual-dual
+:::
+
 Örnek: $x = (3, -4, 12)$ vektörünün dual vektörleri 1-norm için $y = (1, -1, 1)$, 2-norm için $y = x/13$ ve $\infty$-norm için $y = (0, 0, 1)$'dir. Dual vektör tek olmak zorunda değildir. $\infty$-norm ve $x = (1, 1)$ için, $0 \le t \le 1$ olan her $y = (t, 1 - t)$ bir dual vektördür.
 
 ## Mutlak ve monoton normlar
@@ -84,9 +96,12 @@ $p$-normlar yalnızca elemanların modüllerini görür. Her norm böyle olmak z
 $F^n$ üzerinde bir norm, her $x$ için $\lVert\, |x| \,\rVert = \lVert x \rVert$ ise **mutlak**tır (absolute). $|x| \le |y|$ olduğunda $\lVert x \rVert \le \lVert y \rVert$ oluyorsa norm **monoton**dur (monotone).
 :::
 
+::: lean def:cond-absolute-norm
+:::
+
 $p$-normlar hem mutlak hem monotondur ve Bauer, Stoer ve Witzgall bu iki özelliğin aynı olduğunu ispatlamıştır [@bauerstoerwitzgall1961]. Özelliğin köşegen matrislerle ilgili üçüncü biçimi, sonraki bölümlerin kullandığı biçimdir.
 
-::: proposition prop:cond-absolute-monotone (Mutlak normlar monotondur)
+::: proposition prop:cond-absolute-monotone (Mutlak normlar monotondur) {lean="none: the step from absolute to monotone needs a convexity argument in each coordinate, and Mathlib has no absolute or monotone norms on F^n"}
 $F^n$ üzerinde bir norm için aşağıdakiler denktir.
 
 1. Norm monotondur.

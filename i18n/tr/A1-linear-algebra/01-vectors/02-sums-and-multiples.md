@@ -1,7 +1,7 @@
 ---
 title: Toplamlar ve katlar
 source: content/A1-linear-algebra/01-vectors/02-sums-and-multiples.md
-source_hash: "6e0a4bcb"
+source_hash: "c88486b3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $\mathbf{u} = (2, 1)$ ve $\mathbf{v} = (1, 3)$ için paralelkenar kuralı. (a)'d
 ::: definition def:sum-and-multiple (Toplam ve skaler kat)
 $\mathbf{u} = (u_1, \dots, u_n)$ ve $\mathbf{v} = (v_1, \dots, v_n)$, $\mathbb{R}^n$ içinde iki vektör ve $c$ bir gerçek sayı olsun. $\mathbf{u}$ ile $\mathbf{v}$'nin toplamı ve $\mathbf{v}$'nin $c$ ile **skaler kat**ı (scalar multiple) şu vektörlerdir:
 $$ \mathbf{u} + \mathbf{v} = (u_1 + v_1, \dots, u_n + v_n), \qquad c\mathbf{v} = (c v_1, \dots, c v_n). $$
+:::
+
+::: lean def:sum-and-multiple
 :::
 
 Doğrusal cebirde bir vektörü çarpan gerçek sayıya [skaler]{.idx} denir. Bütün elemanları 0 olan vektör **sıfır vektörü** (zero vector) $\mathbf{0}$'dır. Okunun uzunluğu ve yönü yoktur. $\mathbf{v}$'nin negatifi $-\mathbf{v} = (-1)\mathbf{v}$'dir ve fark $\mathbf{u} - \mathbf{v} = \mathbf{u} + (-\mathbf{v})$'dir.

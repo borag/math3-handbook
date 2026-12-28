@@ -1,7 +1,7 @@
 ---
 title: Kuvvetler, üstel fonksiyonlar ve kararlılık
 source: content/A2-advanced-linear-algebra/06-jordan-form/07-jor-functions.md
-source_hash: "1d4c2b5d"
+source_hash: "c467862d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -98,11 +98,8 @@ $A = S J S^{-1}$ yazalım. O zaman $e^A = S e^J S^{-1}$ olur, yani $\det e^A = \
 
 Gerçek olmayan bir özdeğere sahip gerçek bir matrisin, @def:jor-form anlamında gerçek bir Jordan biçimi yoktur, çünkü biçiminde gerçek olmayan elemanlar vardır. A1 bunu $2 \times 2$ matrisler için, $C = \begin{bmatrix} a & -b \\ b & a \end{bmatrix}$ dönme ve ölçekleme bloğuyla çözmüştü (@prop:eig-real-form). Aynı fikir her blok için işler.
 
-::: definition def:jor-real-form (Gerçek Jordan bloğu, gerçek Jordan biçimi)
+::: definition def:jor-real-form (Gerçek Jordan bloğu, gerçek Jordan biçimi) {lean="none: this library has only the real Jordan block, not the real Jordan form"}
 $a, b$ gerçek sayılar, $b \neq 0$, $C = \begin{bmatrix} a & -b \\ b & a \end{bmatrix}$ ve $k \geq 1$ olsun. Blok köşegeninde $C$'nin $k$ kopyası, her $(i, i+1)$ blok konumunda $I_2$ ve başka yerlerde $0$ bulunan $2k \times 2k$ $C_k(a, b)$ matrisine **gerçek Jordan bloğu** (real Jordan block) denir. Blokları, $\lambda$ gerçek olmak üzere $J_k(\lambda)$ Jordan blokları ve $C_k(a, b)$ gerçek Jordan blokları olan blok köşegen matrise **gerçek Jordan biçimi** (real Jordan form) denir.
-:::
-
-::: lean def:jor-real-form
 :::
 
 ::: theorem thm:jor-real (Gerçek Jordan biçimi) {lean="none: Mathlib has no real Jordan form"}

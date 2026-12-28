@@ -1,7 +1,7 @@
 ---
 title: Alterne grup
 source: content/A3-groups/06-symmetric-alternating/05-alt-alternating.md
-source_hash: "88f3a681"
+source_hash: "9fea4094"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $n \geq 3$ için 3-devirler $A_n$'yi üretir.
 3-devirler $A_n$ içindedir. Tersine, $\sigma \in A_n$ olsun. @prop:alt-transpositions-generate ve @prop:alt-sign-hom gereğince $\sigma$, çift sayıda transpozisyonun çarpımıdır. Bunları soldan başlayarak ikişerli gruplayın. Çarpanları eşit olan bir çift $e$'dir, tek bir ortak noktası olan bir çift 3-devirdir ve ayrık transpozisyonlardan oluşan bir çift, yukarıdaki iki kurala göre iki 3-devrin çarpımıdır. Böylece $\sigma$, 3-devirlerin çarpımıdır.
 :::
 
+::: lean prop:alt-three-cycles-generate
+:::
+
 @exr:alt-three-cycles-proof daha az sayıda 3-devrin yettiğini gösterir: $k = 3, \dots, n$ için $(1\ 2\ k)$ biçimindeki $n - 2$ devir $A_n$'yi üretir.
 
 ## Alterne grubun sınıfları
@@ -42,6 +45,9 @@ $C = C_{S_n}(\sigma)$ olsun. $\sigma$'nın $A_n$ içindeki merkezleyeni $C \cap 
 
 1. $C$ tek (yani çift olmayan) bir permütasyon içeriyorsa işaret, $C$'yi çekirdeği $C \cap A_n$ olacak şekilde $\{1, -1\}$ üzerine gönderir, yani $|C \cap A_n| = |C|/2$. O zaman $\sigma$'nın $A_n$ içindeki sınıfı $(n!/2)/(|C|/2) = n!/|C| = |K|$ elemanlıdır. Bu sınıf $K$ içindedir, yani $K$'ye eşittir.
 2. $C \subseteq A_n$ ise $\sigma$'nın $A_n$ içindeki sınıfı $(n!/2)/|C| = |K|/2$ elemanlıdır. $t = (1\ 2)$ olsun. $S_n$'nin her elemanı $a \in A_n$ için $a$ ya da $at$ biçimindedir, bu yüzden $K$'nin her elemanı $a\sigma a^{-1}$ ya da $a(t\sigma t^{-1})a^{-1}$ biçimindedir. Böylece $K$, $\sigma$'nın ve $t\sigma t^{-1}$'in $A_n$ içindeki sınıflarının birleşimidir. İkisi de $|K|/2$ elemanlıdır, çünkü $t$ ile eşleme, bir sınıfı ötekine götüren bir $A_n$ otomorfizmasıdır. $\sigma$'nın sınıfı $K$'nin tamamı olmadığından bu iki sınıf farklıdır.
+:::
+
+::: lean prop:alt-class-split
 :::
 
 Merkezleyen, devir tipiyle kolayca test edilir. $\sigma$'nın çift uzunlukta bir devri varsa bu devir $\sigma$ ile değişmelidir ve tek permütasyondur. $\sigma$'nın, sabit noktalar dâhil, uzunluğu aynı $k$ tek sayısı olan iki devri varsa, bunların noktalarının yerini karşılıklı değiştiren $k$ transpozisyonun çarpımı $\sigma$ ile değişmelidir ve tek permütasyondur. İki durumda da sınıf ayrılmaz. Devir uzunlukları tek sayı ve birbirinden farklıysa @prop:alt-class-size formülü $|C_{S_n}(\sigma)| = \prod k$ verir, yani uzunlukların çarpımını. $\sigma$'nın devirlerinin kuvvetleri merkezleyenin bu kadar elemanını verir ve hepsi çifttir. Böylece sınıf ancak ve ancak $\sigma$'nın devir uzunlukları tek sayı ve birbirinden farklıysa ayrılır.

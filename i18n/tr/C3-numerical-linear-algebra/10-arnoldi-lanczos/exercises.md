@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/exercises.md
-source_hash: "6479ef44"
+source_hash: "909bb3ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ Lanczos yöntemine en küçük yinelemeler yöntemi adını verdi ve onu simetri
 
 ::: exercise exr:arn-lean-det {level=2 lean=true}
 Lean'de Mathlib ile, $T = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ ve $\theta \in \{1, 3\}$ için $\det(T - \theta I) = 0$ olduğunu ispatlayın. Bunlar, @exr:arn-ritz-2x2 içindeki iki Lanczos adımının Ritz değerleridir.
+:::
+
+::: lean exr:arn-lean-det
 :::
 
 ## Konuşalım

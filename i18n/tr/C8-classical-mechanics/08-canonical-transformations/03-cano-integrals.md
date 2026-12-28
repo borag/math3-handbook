@@ -1,7 +1,7 @@
 ---
 title: "İntegraller ve Poisson teoremi"
 source: content/C8-classical-mechanics/08-canonical-transformations/03-cano-integrals.md
-source_hash: "10a1b969"
+source_hash: "61cc9385"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir ilk integral, her çözüm boyunca sabit olan bir fonksiyondur. Parantez int
 
 ## Değişim hızı
 
-::: proposition prop:cano-first-integral (Bir akış boyunca değişim hızı)
+::: proposition prop:cano-first-integral (Bir akış boyunca değişim hızı) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $H$ ve $f$, $\mathbb{R} \times N$ üzerinde pürüzsüz fonksiyonlar, yani $(t, z)$'nin fonksiyonları olsun. $H$ için Hamilton denklemlerinin her $z(t)$ çözümü boyunca
 $$ \frac{d}{dt}f(t, z(t)) = \Bigl( \frac{\partial f}{\partial t} + \{f, H\} \Bigr)(t, z(t)) . $$ {#eq:cano-rate}
 Burada parantez sabit bir anda alınır. Demek ki $f$, ancak ve ancak $\partial f/\partial t + \{f, H\} = 0$ ise bütün çözümler boyunca sabittir. $f$ ve $H$, $t$'ye bağlı değilse $f$, ancak ve ancak $\{f, H\} = 0$ ise $X_H$'nin bir [[first-integral|ilk integralidir]].
@@ -22,7 +22,7 @@ Zincir kuralı $\partial f/\partial t + df(X_H)$ verir ve @eq:cano-bracket-deriv
 
 $\{f, H\} = 0$ koşulu simetriktir. $f$, $H$ için bir integralse $H$ de $f$ için bir integraldir: $X_f$'nin akışı enerjiyi korur. Bu, simetrilerle integraller arasında @thm:symn-noether teoreminin kurduğu bağın başka bir biçimidir.
 
-::: theorem thm:cano-poisson-theorem (Poisson teoremi)
+::: theorem thm:cano-poisson-theorem (Poisson teoremi) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $f$, $g$ ve $H$ $t$'ye bağlı olabilmek üzere, $f$ ve $g$, $H$ için bütün çözümler boyunca sabit olsun. O zaman $\{f, g\}$ bütün çözümler boyunca sabittir.
 :::
 

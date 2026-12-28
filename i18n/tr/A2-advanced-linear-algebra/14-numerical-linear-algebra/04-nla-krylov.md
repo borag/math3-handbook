@@ -1,7 +1,7 @@
 ---
 title: Krylov yöntemleri
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/04-nla-krylov.md
-source_hash: "32a13931"
+source_hash: "48023cb7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \mathcal{K}_k(A, b) = \operatorname{span} \{ b, Ab, A^2 b, \dots, A^{k - 1} b
 
 $A^j b$ vektörleri, kuvvet yönteminde olduğu gibi baskın özvektöre doğru döner, bu yüzden kötü bir taban oluştururlar. Arnoldi yöntemi [@arnoldi1951] bunun yerine Gram-Schmidt ile ortonormal bir taban kurar: $q_1 = b / \lVert b \rVert_2$ alır ve $j = 1, 2, \dots$ için $w = A q_j$, $i \le j$ olmak üzere $h_{ij} = q_i^{\mathsf T} w$, $w \leftarrow w - \sum_{i \le j} h_{ij} q_i$, $h_{j + 1, j} = \lVert w \rVert_2$ ve $q_{j + 1} = w / h_{j + 1, j}$ olarak belirler.
 
-::: proposition prop:nla-arnoldi (Arnoldi bağıntısı)
+::: proposition prop:nla-arnoldi (Arnoldi bağıntısı) {lean="none: this library has only the last claim on the eigenvalues, not the Arnoldi relation itself"}
 Arnoldi yöntemi $j < k$ için $h_{j + 1, j} \neq 0$ olmak üzere $k$ adım çalışırsa $q_1, \dots, q_k$ vektörleri $\mathcal{K}_k(A, b)$ için ortonormal bir tabandır. $Q_k = [q_1 \cdots q_k]$ ve $k \times k$ boyutlu üst Hessenberg $H_k = (h_{ij})$ matrisi için şu geçerlidir:
 $$ A Q_k = Q_k H_k + h_{k + 1, k} \, q_{k + 1} e_k^{\mathsf T} , \qquad H_k = Q_k^{\mathsf T} A Q_k . $$ {#eq:nla-arnoldi}
 $h_{k + 1, k} = 0$ ise $\mathcal{K}_k(A, b)$ alt uzayı $A$ altında değişmezdir ve $H_k$'nin her özdeğeri $A$'nın da bir özdeğeridir.
@@ -26,9 +26,6 @@ $h_{k + 1, k} = 0$ ise $\mathcal{K}_k(A, b)$ alt uzayı $A$ altında değişmezd
 
 ::: proof
 Vektörler, Gram-Schmidt kurulumu gereğince ortonormaldir. $q_j \in \mathcal{K}_j$ ise $A q_j \in \mathcal{K}_{j + 1}$ olur, bu yüzden tümevarımla $q_{j + 1} \in \mathcal{K}_{j + 1}$ bulunur ve $\mathcal{K}_k$ içindeki $k$ ortonormal vektör onu gerer. @eq:nla-arnoldi bağıntısının $j$. sütunu, yöntemdeki $h_{j + 1, j} q_{j + 1} = A q_j - \sum_{i \le j} h_{ij} q_i$ adımıdır. @eq:nla-arnoldi bağıntısını soldan $Q_k^{\mathsf T}$ ile çarpın ve $Q_k^{\mathsf T} q_{k + 1} = 0$ eşitliğini kullanın: $H_k = Q_k^{\mathsf T} A Q_k$ elde edilir. $h_{k + 1, k} = 0$ ise $A Q_k = Q_k H_k$ olur, yani $\mathcal{K}_k$ değişmezdir. Ayrıca $H_k y = \theta y$ eşitliği $A (Q_k y) = \theta Q_k y$ sonucunu verir.
-:::
-
-::: lean prop:nla-arnoldi
 :::
 
 $H_k$'nin özdeğerleri Ritz değerleridir. $A$'nın özdeğerlerine, önce de spektrumun uçlarındakilere yaklaşırlar.

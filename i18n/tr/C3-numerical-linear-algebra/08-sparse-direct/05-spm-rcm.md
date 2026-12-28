@@ -1,7 +1,7 @@
 ---
 title: Bandı küçülten sıralamalar
 source: content/C3-numerical-linear-algebra/08-sparse-direct/05-spm-rcm.md
-source_hash: "a7d3627e"
+source_hash: "b6697b95"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$\operatorname{Env}(A) = \{ (i, j) : f_i \le j < i \}.$$
 Zarfın büyüklüğü $\lvert \operatorname{Env}(A) \rvert = \sum_i (i - f_i)$ olur ve yarı bant genişliği $\beta = \max_i (i - f_i)$ olur.
 :::
 
+::: lean def:spm-envelope
+:::
+
 Zarfa profil de denir. $i - f_i \le \beta$ olduğundan $\lvert \operatorname{Env}(A) \rvert \le n \beta$ olur ve zarf banttan çok daha küçük olabilir. Zarf çözücü, $L$ matrisinin her satırını $f_i$ ile $i$ arasında tek bir bitişik parça olarak saklar ve her eleman için ayrı bir indis tutmaz.
 
 ::: theorem thm:spm-envelope-fill (Dolgu zarfın içinde kalır)
@@ -24,6 +27,9 @@ $A$ pozitif tanımlı simetrik bir matris olsun ve $A = LL^{\mathsf T}$ olsun. $
 
 ::: proof
 $j < i$ için $l_{ij} \ne 0$ olsun. @thm:spm-fill-path gereğince $G(A)$ çizgesinde, $s < t$ için $v_s < j$ olan bir $i, v_1, \dots, v_t = j$ yolu vardır. O zaman $a_{i v_1} \ne 0$ ve $v_1 \le j$ olur, dolayısıyla $f_i \le j$ elde ederiz. İkinci madde için $a_{i f_i} \ne 0$ olur ve $A$ matrisinin sıfırdan farklı her elemanı $L$ matrisinin de sıfırdan farklı elemanıdır.
+:::
+
+::: lean thm:spm-envelope-fill
 :::
 
 Yani zarf çözücü, $f_i$ sayıları dışında bir sembolik aşamaya ihtiyaç duymaz. Ama zarfın içinde dolmayan sıfırları da saklar.

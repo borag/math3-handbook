@@ -1,7 +1,7 @@
 ---
 title: "İnvolüsyondaki integraller"
 source: content/C8-classical-mechanics/10-liouville-arnold/01-larn-opening.md
-source_hash: "e6f37f16"
+source_hash: "6b2a5e38"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,14 +12,14 @@ Bir integral bir boyut eksiltir: hareket bir seviye kümesi üzerinde kalır. Bi
 
 Bu bölümde $(N, \omega)$, $2n$ boyutlu bir simplektik manifold, örneğin $T^*Q$'dur ve bütün fonksiyonlar pürüzsüzdür.
 
-::: definition def:larn-involution (İnvolüsyon)
+::: definition def:larn-involution (İnvolüsyon) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $N$ üzerindeki $F_1, \dots, F_n$ pürüzsüz fonksiyonları şu koşulu sağlıyorsa onlara $H$ Hamilton fonksiyonunun **involüsyondaki integraller**i (integrals in involution) denir:
 $$ \{F_i, H\} = 0 \quad\text{ve}\quad \{F_i, F_j\} = 0 \qquad \text{şunların hepsi için: } i, j . $$ {#eq:larn-involution}
 :::
 
 Birinci koşul her $F_i$'nin bir [[first-integral|ilk integral]] olduğunu söyler (@prop:cano-first-integral). İkincisi her $F_i$'nin her $F_j$'nin akışı boyunca sabit olduğunu söyler. $F_1 = H$ alınabilir; o zaman birinci koşul ikincinin bir parçasıdır.
 
-::: definition def:larn-integrable (İntegrallenebilir sistem)
+::: definition def:larn-integrable (İntegrallenebilir sistem) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $H$'nin, $2n = \dim N$ olmak üzere, $dF_1, \dots, dF_n$'nin doğrusal bağımlı olduğu noktaların kümesi sıfır ölçülü olacak biçimde involüsyonda $n$ tane $F_1, \dots, F_n$ integrali varsa, $(N, \omega, H)$ sistemine **Liouville anlamında integrallenebilir sistem** (Liouville integrable system) denir.
 :::
 

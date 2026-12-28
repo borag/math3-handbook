@@ -1,7 +1,7 @@
 ---
 title: Householder yansımaları
 source: content/A1-linear-algebra/10-orthogonality/07-householder.md
-source_hash: "282db2d6"
+source_hash: "990ff523"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Gram-Schmidt, $Q$'yu $A$'nın sütunlarından sütun sütun kurar ve $R$ bir yan
 ::: definition def:householder-reflection (Householder yansıması)
 $\mathbf{v}$, $\mathbb{R}^m$ içinde sıfırdan farklı bir vektör olsun. Normali $\mathbf{v}$ olan **Householder yansıması** (Householder reflection) şu $m \times m$ boyutlu matristir:
 $$ H = I - \frac{2\,\mathbf{v}\mathbf{v}^{\mathsf T}}{\mathbf{v}^{\mathsf T}\mathbf{v}} . $$ {#eq:orth-householder}
+:::
+
+::: lean def:householder-reflection
 :::
 
 $\mathbf{v}\mathbf{v}^{\mathsf T}/\mathbf{v}^{\mathsf T}\mathbf{v}$ matrisi, @eq:orth-line-matrix gereğince $\mathbf{v}$ doğrusu üzerine izdüşümdür. Demek ki $H\mathbf{x}$, $\mathbf{x}$ eksi onun $\mathbf{v}$ boyunca olan parçasının iki katıdır: $\mathbf{v}^{\perp}$ düzlemindeki parça yerinde kalır, $\mathbf{v}$ boyunca olan parça ters döner. Bu, $\mathbf{v}^{\perp}$ aynasına göre yansımadır. @ex:orth-symmetric-reflection bunu $\mathbb{R}^3$ içinde bir $\mathbf{v}$ için bulmuştu. Yalnızca $\mathbf{v}$'nin yönü önemlidir: her $c \neq 0$ için $c\mathbf{v}$ aynı $H$'yi verir.
@@ -38,6 +41,9 @@ $\mathbf{x} \neq \mathbf{y}$, $\mathbb{R}^m$ içinde $\lVert \mathbf{x} \rVert =
 $\lVert \mathbf{x} \rVert^2 = \lVert \mathbf{y} \rVert^2$ olduğundan
 $$ \mathbf{v}^{\mathsf T}\mathbf{v} = \lVert \mathbf{x} \rVert^2 - 2\,\mathbf{x}^{\mathsf T}\mathbf{y} + \lVert \mathbf{y} \rVert^2 = 2(\lVert \mathbf{x} \rVert^2 - \mathbf{y}^{\mathsf T}\mathbf{x}) = 2\,\mathbf{v}^{\mathsf T}\mathbf{x} . $$
 Böylece $H\mathbf{x} = \mathbf{x} - \mathbf{v}\,(2\mathbf{v}^{\mathsf T}\mathbf{x})/(\mathbf{v}^{\mathsf T}\mathbf{v}) = \mathbf{x} - \mathbf{v} = \mathbf{y}$ olur.
+:::
+
+::: lean prop:orth-householder-target
 :::
 
 Bir sütunu ilk elemanının altında sıfırlamak için $\mathbf{y} = \alpha\mathbf{e}_1$ alın; burada $\alpha = \pm\lVert \mathbf{x} \rVert$. İki işaret de işe yarar.

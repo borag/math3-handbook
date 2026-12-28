@@ -1,7 +1,7 @@
 ---
 title: Homomorfizmalar
 source: content/A3-groups/03-homomorphisms-quotients/01-hom-homomorphisms.md
-source_hash: "a2c48101"
+source_hash: "00fa17cb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $a \mapsto a \bmod 4$ ile verilen $\mathbb{Z}/12 \to \mathbb{Z}/4$ indirgemesi. 
 $G$ ve $H$ birer grup olsun. Şu koşulu sağlayan bir $\varphi : G \to H$ dönüşümüne $G$'den $H$'ye bir **homomorfizma** (homomorphism) denir:
 $$ \varphi(ab) = \varphi(a)\,\varphi(b) \quad \text{şu değerlerin her biri için: } a, b \in G . $$
 Soldaki $ab$ çarpımı $G$'nin çarpımıdır, sağdaki çarpım ise $H$'nin çarpımıdır.
+:::
+
+::: lean def:hom-homomorphism
 :::
 
 Bir [[group-isomorphism|grup izomorfizması]] (@def:grp-isomorphism), birebir örten bir homomorfizmadır. Bir homomorfizmanın birebir ya da örten olması gerekmez. $+$ ile yazılan bir grupta kural $\varphi(a + b) = \varphi(a) + \varphi(b)$ biçimini alır ve iki yazımı karıştırabilir, örneğin $\varphi(a + b) = \varphi(a)\varphi(b)$ gibi.
@@ -49,6 +52,9 @@ $\varphi : G \to H$ bir homomorfizma olsun. O zaman:
 4. $\psi(\varphi(ab)) = \psi(\varphi(a)\varphi(b)) = \psi(\varphi(a))\,\psi(\varphi(b))$.
 :::
 
+::: lean prop:hom-basic
+:::
+
 Önermenin 3. maddesi birçok dönüşümü bir anda eler. $\mathbb{Z}/3$'ten $\mathbb{Z}/4$'e giden bir homomorfizma, $1$'i mertebesi hem 3'ü hem 4'ü bölen bir elemana gönderir. Yani $1$'i $0$'a gönderir ve homomorfizma aşikârdır.
 
 ## Çekirdek ve görüntü
@@ -57,6 +63,9 @@ $\varphi : G \to H$ bir homomorfizma olsun. O zaman:
 $\varphi : G \to H$ bir homomorfizma olsun. $\varphi$ için şu kümeye **çekirdek** (kernel) denir:
 $$ \ker \varphi = \{ g \in G : \varphi(g) = e \} , $$
 $\varphi$'nin [görüntü]{.idx}sü ise $\operatorname{im} \varphi = \{ \varphi(g) : g \in G \}$ kümesidir.
+:::
+
+::: lean def:hom-kernel
 :::
 
 Bunlar, A1 kitabındaki bir doğrusal dönüşümün [[kernel|çekirdeği]] ve [[image|görüntüsü]] ile aynıdır; yalnızca sıfır vektörünün yerinde $H$'nin birim elemanı $e$ vardır.
@@ -69,12 +78,18 @@ $\varphi : G \to H$ bir homomorfizma ise çekirdeği $G$'nin bir alt grubudur ve
 @prop:cos-subgroup-test testini kullanırız. @prop:hom-basic gereğince her iki küme de $e$'yi içerir. $a$ ve $b$ çekirdekte ise $\varphi(ab^{-1}) = \varphi(a)\varphi(b)^{-1} = e$ olur, yani $ab^{-1}$ çekirdektedir. $\varphi(a)$ ve $\varphi(b)$ görüntüde ise $\varphi(a)\varphi(b)^{-1} = \varphi(ab^{-1})$ görüntüdedir.
 :::
 
+::: lean prop:hom-kernel-image
+:::
+
 ::: proposition prop:hom-injective-kernel (Ancak ve ancak çekirdek aşikârsa birebir)
 $\varphi : G \to H$ bir homomorfizma olsun ve $a, b \in G$ alalım. O zaman ancak ve ancak $a^{-1}b \in \ker \varphi$ ise $\varphi(a) = \varphi(b)$ olur. Yani $\varphi$'nin $\varphi(a)$ üzerindeki lifi $a \ker \varphi$ sol yan kümesidir ve $\varphi$, ancak ve ancak $\ker \varphi = \{e\}$ ise birebirdir.
 :::
 
 ::: proof
 Ancak ve ancak $e = \varphi(a)^{-1}\varphi(b) = \varphi(a^{-1}b)$ ise $\varphi(a) = \varphi(b)$ olur. @prop:cos-cosets-partition gereğince $a^{-1}b$ elemanı $K = \ker \varphi$ içinde olan $b$ elemanları $aK$ elemanlarıdır. $K = \{e\}$ ise her $aK = \{a\}$ lifinin tek bir elemanı vardır, yani $\varphi$ birebirdir. $\varphi$ birebir ise yalnızca $e$, $e$'ye gider, yani $K = \{e\}$ olur.
+:::
+
+::: lean prop:hom-injective-kernel
 :::
 
 Böylece bir homomorfizma, çekirdeğinin her yan kümesindeki elemanları birbirine yapıştırır ve başka eleman yapıştırmaz. Sonlu bir $G$ grubu için her lifin $|\ker \varphi|$ elemanı vardır (@prop:cos-coset-size) ve görüntünün her elemanı için bir lif vardır. Bu nedenle

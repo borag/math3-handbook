@@ -1,7 +1,7 @@
 ---
 title: "Rezonanslar ve kaos"
 source: content/C8-classical-mechanics/11-perturbation-kam/07-kam-resonances.md
-source_hash: "c04605c1"
+source_hash: "05e8efbb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \mathcal{K}(\psi, J) = H_0(I_* + Jz) + \varepsilon c\cos\psi = H_0(I_*) + \tf
 2. Küçük $\varepsilon > 0$ için $J = 0$, $\cos\psi = -\operatorname{sign}(ac)$ noktası bir merkezdir. Etrafındaki küçük salınımların frekansı $\sqrt{\varepsilon\lvert ac\rvert}$'dir.
 3. Küçük $\varepsilon > 0$ için eyer noktasından geçen ayırıcı eğri merkezi çevreler ve $J$'ye göre en büyük genişliği şudur:
 $$ 4\sqrt{\varepsilon\Bigl\lvert\frac ca\Bigr\rvert} + O(\varepsilon) . $$ {#eq:kam-width}
+:::
+
+::: lean prop:kam-resonance-pendulum
 :::
 
 Bunu @exr:kam-resonance-pendulum alıştırmasında ispatlarsınız. Pertürbasyonun büyüklüğü $\varepsilon$ olduğu hâlde genişlik $\sqrt\varepsilon$ mertebesindedir. Demek ki bir rezonans, torları @eq:kam-trivial sınırından beklenenden çok daha kalın bir katmanda yok eder. Katmandaki hareket yavaştır: periyodu $1/\sqrt\varepsilon$ mertebesindedir.

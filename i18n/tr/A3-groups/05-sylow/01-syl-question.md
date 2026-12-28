@@ -1,7 +1,7 @@
 ---
 title: Soru
 source: content/A3-groups/05-sylow/01-syl-question.md
-source_hash: "d11599d7"
+source_hash: "c5e592af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,8 +18,14 @@ Yani $p^k$, $|G|$'yi bölen en büyük $p$ kuvvetidir. Mertebesi $p$'nin bir kuv
 $|G| = p^k m$ ve $p \nmid m$ olsun. $G$'nin mertebesi $p^k$ olan bir alt grubuna **Sylow p-alt grubu** (Sylow p-subgroup) denir. $G$'nin Sylow $p$-alt gruplarının kümesini $\operatorname{Syl}_p(G)$ ile yazarız.
 :::
 
+::: lean def:syl-sylow-subgroup
+:::
+
 ::: definition def:syl-number (Sylow alt gruplarının sayısı)
 $G$'nin **Sylow p-alt gruplarının sayısı** (number of Sylow p-subgroups) $n_p = |\operatorname{Syl}_p(G)|$ ile gösterilir. Grup bağlamdan anlaşılmadığında $n_p(G)$ yazarız.
+:::
+
+::: lean def:syl-number
 :::
 
 $p$, $|G|$'yi bölmüyorsa $k = 0$ olur, tek Sylow $p$-alt grubu $\{e\}$'dir ve $n_p = 1$ olur. İlginç olan asallar $|G|$'yi bölen asallardır. Her biri bir Sylow alt grubu verir. Böylece $|G|$ asal kuvvetlerine ayrılır ve her parça için bir alt grup vardır (@fig:syl-order-bars).

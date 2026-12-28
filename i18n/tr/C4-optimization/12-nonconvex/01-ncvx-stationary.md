@@ -1,7 +1,7 @@
 ---
 title: "Durağan noktalar"
 source: content/C4-optimization/12-nonconvex/01-ncvx-stationary.md
-source_hash: "60927cfd"
+source_hash: "fdd6b8bb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Daha çok değişkende üçüncü bir kritik nokta türü vardır: $f$'nin bazı
 $f \colon \mathbb{R}^n \to \mathbb{R}$ türevlenebilir olsun ve $\varepsilon > 0$ olsun. $\lVert \nabla f(x) \rVert \le \varepsilon$ ise $x$ noktasına $f$'nin bir **ε-durağan nokta**sı (ε-stationary point) denir.
 :::
 
+::: lean def:ncvx-eps-stationary
+:::
+
 Bir ε-durağan nokta bir kritik noktanın yakınında olmayabilir. $f(x) = \arctan x$ fonksiyonu $-\pi/2$ ile alttan sınırlıdır ve $f'(x) = 1/(1 + x^2) > 0$'dır, dolayısıyla kritik noktası yoktur. Yine de $\lvert x \rvert \ge \sqrt{1/\varepsilon - 1}$ olan her $x$ ε-durağandır.
 
 ## Gradyan inişi bir ε-durağan nokta bulur
@@ -34,6 +37,9 @@ Bir ε-durağan nokta bir kritik noktanın yakınında olmayabilir. $f(x) = \arc
 $f$ L-pürüzsüz (@def:cvxf-l-smooth) ve alttan sınırlı olsun. Sabit bir $0 < t < 2/L$ adımıyla $x_{k+1} = x_k - t \nabla f(x_k)$ olsun. O zaman her $k \ge 1$ için
 $$ \min_{0 \le j < k} \lVert \nabla f(x_j) \rVert^2 \le \frac{f(x_0) - f_{\inf}}{k \, t (1 - L t/2)} . $$ {#eq:ncvx-gd-stationary}
 $t = 1/L$ ile sağ taraf $2L(f(x_0) - f_{\inf})/k$'dir. O zaman her $\varepsilon > 0$ için, $\lVert \nabla f(x_j) \rVert \le \varepsilon$ olan bir $j \le 2L(f(x_0) - f_{\inf})/\varepsilon^2$ indisi vardır.
+:::
+
+::: lean thm:ncvx-gd-stationary
 :::
 
 İspatın planı @thm:gdes-nonconvex-rate teoremininkidir; ayrıntılar @exr:ncvx-gd-stationary-proof alıştırmasında istenir.
@@ -82,6 +88,9 @@ $f$ L-pürüzsüz ve alttan sınırlı olsun ve $0 < t < 2/L$ olsun. $t$ adıml�
 
 ::: proof
 Bir alt dizi boyunca $x_{k_i} \to \bar x$ olsun. $\nabla f(x_k) \to 0$ ve $\nabla f$ sürekli olduğundan $\nabla f(\bar x) = \lim_i \nabla f(x_{k_i}) = 0$ olur.
+:::
+
+::: lean prop:ncvx-limit-points
 :::
 
 Önerme yinelemelerin yakınsadığını söylemez. $\arctan x$'te olduğu gibi hiç yığılma noktaları olmayabilir. Çok sayıda yığılma noktaları da olabilir. P.-A. Absil, R. Mahony ve B. Andrews, birim diskin içinde pozitif, dışında sıfır olan, şapka biçimli pürüzsüz bir fonksiyon betimler [@absil2005]. Onun üzerinde bir iniş yönteminin yinelemeleri birim çembere doğru sarmal çizer ve çemberin her noktası bir yığılma noktasıdır. @sec:ncvx-pl, altında yinelemelerin gerçekten yakınsadığı bir koşul verir, @sec:ncvx-saddles ise hangi kritik noktaları bulduklarını sorar.

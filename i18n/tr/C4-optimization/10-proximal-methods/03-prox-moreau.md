@@ -1,7 +1,7 @@
 ---
 title: Genişlemeyen dönüşümler ve Moreau zarfı
 source: content/C4-optimization/10-proximal-methods/03-prox-moreau.md
-source_hash: "8e711374"
+source_hash: "252e46ac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bir $T \colon \mathbb{R}^n \to \mathbb{R}^n$ dönüşümü, her $x, y$ için $\l
 $$ \lVert Tx - Ty \rVert^2 \le \langle Tx - Ty, x - y \rangle \qquad \text{şu noktaların her biri için: } x, y \in \mathbb{R}^n . $$ {#eq:prox-firmly}
 :::
 
+::: lean def:prox-firmly-nonexpansive
+:::
+
 Genişlemeyen bir dönüşüm, sabiti $1$ olan bir [[lipschitz-map|Lipschitz dönüşümüdür]]. Bir [[contraction|büzülme dönüşümünün]] (@def:cmap-contraction) sabiti $1$'den küçüktür ve bu yüzden tek bir sabit noktası vardır (@thm:cmap-banach). Genişlemeyen bir dönüşümün hiç sabit noktası olmayabilir ($x \mapsto x + 1$) ya da çok sayıda sabit noktası olabilir (birim dönüşüm). Bu yüzden Banach teoremi burada uygulanamaz.
 
 Sıkıca genişlemeyen bir dönüşüm genişlemeyendir: Cauchy-Schwarz eşitsizliği gereğince @eq:prox-firmly eşitsizliğinden $\lVert Tx - Ty \rVert^2 \le \lVert Tx - Ty \rVert \lVert x - y \rVert$ çıkar. $u = Tx - Ty$ ve $w = x - y$ yazalım. $\lVert w - u \rVert^2 = \lVert w \rVert^2 - 2 \langle u, w \rangle + \lVert u \rVert^2$ olduğundan @eq:prox-firmly koşulu şuna denktir:
@@ -23,6 +26,9 @@ Demek ki $T$ sıkıca genişlemeyen ise $I - T$ dönüşümü de sıkıca geniş
 
 ::: theorem thm:prox-firmly-nonexpansive (Proksimal operatörler sıkıca genişlemeyendir)
 $f$ has, dışbükey ve kapalı olsun ve $\lambda > 0$ olsun. O zaman $\operatorname{prox}_{\lambda f}$ sıkıca genişlemeyendir, dolayısıyla genişlemeyendir.
+:::
+
+::: lean thm:prox-firmly-nonexpansive
 :::
 
 İspatın planı kısadır; ayrıntıları @exr:prox-firmly-nonexpansive-proof alıştırması ister. $p = \operatorname{prox}_{\lambda f}(x)$ ve $q = \operatorname{prox}_{\lambda f}(y)$ olsun.
@@ -43,6 +49,9 @@ $f$ has, dışbükey ve kapalı olsun ve $\lambda > 0$ olsun. O zaman $\operator
 ::: definition def:prox-moreau-envelope (Moreau zarfı)
 $f$ has, dışbükey ve kapalı olsun ve $\lambda > 0$ olsun. $f$ fonksiyonunun $\lambda$ parametreli **Moreau zarfı** (Moreau envelope) şu fonksiyondur:
 $$ M_{\lambda f}(v) = \min_{x \in \mathbb{R}^n} \Big( f(x) + \frac{1}{2\lambda} \lVert x - v \rVert^2 \Big) = f(p) + \frac{1}{2\lambda} \lVert p - v \rVert^2 , \qquad p = \operatorname{prox}_{\lambda f}(v) . $$ {#eq:prox-envelope}
+:::
+
+::: lean def:prox-moreau-envelope
 :::
 
 $x = v$ seçimi $M_{\lambda f}(v) \le f(v)$ verir. Zarf, $f = +\infty$ olan yerlerde bile her yerde sonludur. Kapalı dışbükey bir $C$ kümesinin gösterge fonksiyonu için zarf $\frac{1}{2\lambda} d(v, C)^2$ olur. Burada $d(v, C)$, $v$'nin $C$'ye uzaklığıdır.
@@ -68,6 +77,9 @@ $$ M_{\lambda f}(v) = \begin{cases} \dfrac{v^2}{2\lambda} , & \lvert v \rvert \l
 
 ::: proof
 @prop:prox-soft-thresholding içindeki $p = S_\lambda(v)$ değerini @eq:prox-envelope içine koyun. $\lvert v \rvert \le \lambda$ ise $p = 0$ ve $M_{\lambda f}(v) = v^2/(2\lambda)$ olur. $v > \lambda$ ise $p = v - \lambda$ ve $M_{\lambda f}(v) = v - \lambda + \lambda^2/(2\lambda) = v - \lambda/2$ olur. $v < -\lambda$ durumu simetriyle aynıdır. @eq:prox-envelope-gradient gereğince türev $(v - S_\lambda(v))/\lambda$ olur. Bu, $[-\lambda, \lambda]$ üzerinde $v/\lambda$, dışında $\pm 1$ değerini alır.
+:::
+
+::: lean prop:prox-huber
 :::
 
 Huber fonksiyonu $0$ yakınında kuadratiktir, uzakta ise $\lvert v \rvert$ gibi büyür. $\lvert v \rvert$ fonksiyonunun en çok $\lambda/2$ kadar altında kalır; $\lvert v \rvert \ge \lambda$ için fark tam bu kadardır. @fig:prox-huber içindeki resim onu üç $\lambda$ değeri için çizer.

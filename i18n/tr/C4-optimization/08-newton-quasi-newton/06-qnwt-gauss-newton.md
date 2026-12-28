@@ -1,7 +1,7 @@
 ---
 title: Doğrusal olmayan en küçük kareler
 source: content/C4-optimization/08-newton-quasi-newton/06-qnwt-gauss-newton.md
-source_hash: "f77b79e9"
+source_hash: "1a311667"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Birinci terim yalnızca birinci türevlere ihtiyaç duyar. İkinci terim, artık
 ::: definition def:qnwt-gauss-newton (Gauss-Newton yöntemi)
 $r_k = r(x_k)$ ve $J_k = J(x_k)$ yazalım ve $J_k$'nin tam sütun rankına sahip olduğunu varsayalım. $x_{k+1} = x_k + d_k$ alan yönteme **Gauss-Newton yöntemi** (Gauss-Newton method) denir; burada $d_k$ şu sistemin çözümüdür:
 $$ J_k^{\mathsf T} J_k \, d_k = -J_k^{\mathsf T} r_k . $$ {#eq:qnwt-gn}
+:::
+
+::: lean def:qnwt-gauss-newton
 :::
 
 Bu, @eq:qnwt-newton-system Newton sisteminin, @eq:qnwt-ls-hessian eşitliğindeki ikinci terim atılmış hâlidir. @thm:normal-equations gereğince @eq:qnwt-gn denklemleri, $\min_d \lVert J_k d + r_k \rVert^2$ doğrusal en küçük kareler probleminin normal denklemleridir. Yani $d_k$, $r(x_k + d)$'nin $r_k + J_k d$ doğrusallaştırmasını minimize eder. Uygulamada bu problemi QR çözer (@thm:least-squares-qr).
@@ -61,6 +64,7 @@ $x^*$'dan uzakta ya da $J_k$ rank eksikliğine yakınken Gauss-Newton adımı ge
 ::: proposition prop:qnwt-levenberg-marquardt (Levenberg-Marquardt adımı) {lean="none: the properties of the damped step need long matrix algebra that Mathlib does not have"}
 $J \in \mathbb{R}^{N \times n}$ ve $J^{\mathsf T} r \ne 0$ olan $r \in \mathbb{R}^N$ olsun. $\lambda > 0$ için şunu tanımlayalım:
 $$ d(\lambda) = -(J^{\mathsf T} J + \lambda I)^{-1} J^{\mathsf T} r . $$ {#eq:qnwt-lm}
+
 1. $d(\lambda)$, $\lVert J d + r \rVert^2 + \lambda \lVert d \rVert^2$ ifadesinin tek minimum noktasıdır.
 2. $d(\lambda)$, $\lVert J d + r \rVert^2$ ifadesini $\lVert d \rVert \le \lVert d(\lambda) \rVert$ yuvarı üzerinde minimize eder.
 3. $\lVert d(\lambda) \rVert$, $\lambda$ arttıkça kesin olarak azalır ve $\lambda \to \infty$ iken $\lambda d(\lambda) \to -J^{\mathsf T} r$ olur. $J$'nin tam sütun rankı varsa $\lambda \to 0$ iken $d(\lambda)$ Gauss-Newton adımına yakınsar.

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/C3-numerical-linear-algebra/09-classical-iteration/exercises.md
-source_hash: "c4cc856f"
+source_hash: "2a85ef3d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -96,6 +96,9 @@ $A = M_1 - N_1 = M_2 - N_2$, $A^{-1} > 0$, $N_1 \ne 0$, $N_1 \le N_2$ ve $N_1 \n
 
 ::: exercise exr:cit-lean-omega {level=2 lean=true}
 Lean ve Mathlib ile, $0 \le \rho < 1$ olan her gerçek $\rho$ için $1 \le 2/(1 + \sqrt{1 - \rho^{2}}) < 2$ olduğunu ispatlayın. Böylece $\omega_{\mathrm{opt}}$, SOR yönteminin yakınsayabileceği aralıkta yer alır.
+:::
+
+::: lean exr:cit-lean-omega
 :::
 
 ## Konuşalım

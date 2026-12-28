@@ -1,7 +1,7 @@
 ---
 title: Lanczos süreci
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/04-arn-lanczos.md
-source_hash: "c04d37e7"
+source_hash: "e90ea05f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Simetrik bir matris için Arnoldi süreci çok sadeleşir. Hessenberg matrisi ü
 
 ## Üç terim
 
-::: proposition prop:arn-lanczos-recurrence (Lanczos indirgeme bağıntısı)
+::: proposition prop:arn-lanczos-recurrence (Lanczos indirgeme bağıntısı) {lean="none: it follows from the Arnoldi relation, thm:arn-arnoldi-relation, which is also not stated"}
 $A$ simetrik olsun ve Arnoldi süreci $k$ adım boyunca durmadan çalışsın. O zaman $H_k$, köşegeni $\alpha_j = h_{jj}$ olan ve yanında $\beta_j = h_{j + 1, j} = h_{j, j + 1} > 0$ elemanları bulunan simetrik üç köşegenli bir $T_k$ matrisidir ve
 $$ \beta_j v_{j + 1} = A v_j - \alpha_j v_j - \beta_{j - 1} v_{j - 1} \qquad (1 \le j \le k) , $$ {#eq:arn-lanczos}
 olur; burada $\beta_0 v_0 = 0$ alınır.
@@ -27,6 +27,9 @@ $A$ simetrik bir $n \times n$ matris ve $v \ne 0$ olsun. **Lanczos süreci** (La
 $$ w = A v_j - \beta_{j - 1} v_{j - 1} , \quad \alpha_j = v_j^{\mathsf T} w , \quad w \leftarrow w - \alpha_j v_j , \quad \beta_j = \lVert w \rVert , \quad v_{j + 1} = w / \beta_j . $$
 $\beta_j = 0$ olunca durur. $k$ adımdan sonra $T_k$, köşegeni $\alpha_1, \dots, \alpha_k$ olan ve yanında $\beta_1, \dots, \beta_{k - 1}$ elemanları bulunan $k \times k$ simetrik üç köşegenli matristir ve
 $$ A V_k = V_k T_k + \beta_k v_{k + 1} e_k^{\mathsf T} . $$ {#eq:arn-lanczos-relation}
+:::
+
+::: lean def:arn-lanczos
 :::
 
 Süreç $\alpha_j$ değerini $\beta_{j - 1} v_{j - 1}$ çıkarıldıktan sonra hesaplar. Kesin aritmetikte bu bir şeyi değiştirmez, çünkü $v_j \perp v_{j - 1}$ olur. Kayan noktada ise Paige'in gösterdiği gibi daha doğru olan sıra budur. `examples/C3/krylov` içindeki `Lanczos` Go fonksiyonu, @sec:arn-finite içindeki yeniden ortogonalleştirmeyi bir seçenek olarak ekler.
@@ -60,7 +63,7 @@ Dolayısıyla Lanczos vektörlerinin ortonormalliği, $i \ne j$ için $\langle \
 
 $T_k = S \Theta S^{\mathsf T}$ yazalım, burada $\Theta = \operatorname{diag}(\theta_1, \dots, \theta_k)$ ve $S$ ortogonaldir. $s_{1i}$, $S$ matrisinin $i$. sütununun ilk elemanı olsun. $\theta_i$ Ritz değerleri $\pi_k$ polinomunun kökleridir ve bunlar C1'deki Gauss kuralının düğümleridir.
 
-::: theorem thm:arn-gauss-quadrature (Lanczos ve Gauss kuadratürü)
+::: theorem thm:arn-gauss-quadrature (Lanczos ve Gauss kuadratürü) {lean="none: the statement needs the spectral measure of A at v_1 and the Gauss rule for it, and Mathlib has no Gauss quadrature"}
 $A$ simetrik olsun ve Lanczos süreci $v_1$ birim vektöründen başlayıp $\beta_1, \dots, \beta_{k - 1} > 0$ ile $k$ adım çalışsın. O zaman derecesi en çok $2k - 1$ olan her $p$ polinomu için
 $$ v_1^{\mathsf T} p(A) \, v_1 = e_1^{\mathsf T} p(T_k) \, e_1 = \sum_{i = 1}^{k} s_{1i}^{2} \, p(\theta_i) . $$ {#eq:arn-gauss}
 Sağ taraf, @eq:arn-spectral-measure spektral ölçüsü için $k$ düğümlü Gauss kuralıdır.
@@ -86,7 +89,7 @@ Bu bakış, örneğin $f(t) = 1/t$ ile $v_1^{\mathsf T} f(A) v_1$ kuadratik form
 
 $T_k$ matrisi, $T_{k + 1}$ matrisinden son satır ve sütunun çıkarılmasıyla elde edilir. Bu yüzden Cauchy iç içe geçme teoremi uygulanır.
 
-::: proposition prop:arn-ritz-interlace (Ritz değerleri iç içe geçer)
+::: proposition prop:arn-ritz-interlace (Ritz değerleri iç içe geçer) {lean="none: the proof is the Cauchy interlacing theorem for T_k inside T_(k+1), and Mathlib has no interlacing theorem for the eigenvalues of symmetric matrices"}
 $A$ simetrik olsun ve $\theta_1^{(k)} \ge \dots \ge \theta_k^{(k)}$, $k$ Lanczos adımından sonraki Ritz değerleri olsun. Süreç $k + 1$ adım çalışırsa
 $$ \theta_1^{(k + 1)} \ge \theta_1^{(k)} \ge \theta_2^{(k + 1)} \ge \theta_2^{(k)} \ge \dots \ge \theta_k^{(k)} \ge \theta_{k + 1}^{(k + 1)} . $$
 :::

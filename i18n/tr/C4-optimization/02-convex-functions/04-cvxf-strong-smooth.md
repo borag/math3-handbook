@@ -1,7 +1,7 @@
 ---
 title: Kuvvetli dışbükeylik ve L-pürüzsüzlük
 source: content/C4-optimization/02-convex-functions/04-cvxf-strong-smooth.md
-source_hash: "ce1e6679"
+source_hash: "69314523"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,8 +16,14 @@ Bu kısımda $f \colon \mathbb{R}^n \to \mathbb{R}$ türevlenebilirdir.
 $\mu > 0$ olsun. $f(x) - \frac{\mu}{2} \lVert x \rVert^2$ dışbükey ise $f$ fonksiyonuna $\mu$ modülüyle **kuvvetli dışbükey** (strongly convex) denir.
 :::
 
+::: lean def:cvxf-strongly-convex
+:::
+
 ::: definition def:cvxf-l-smooth (L-pürüzsüz fonksiyon)
 $L > 0$ olsun. $f$'nin gradyanı $L$ sabitli bir [[lipschitz-map|Lipschitz dönüşümü]] ise, yani her $x, y$ için $\lVert \nabla f(x) - \nabla f(y) \rVert \le L \lVert x - y \rVert$ ise $f$ fonksiyonuna **L-pürüzsüz** (L-smooth) denir.
+:::
+
+::: lean def:cvxf-l-smooth
 :::
 
 Kuvvetli dışbükey bir fonksiyon kesin dışbükeydir. $\frac{\mu}{2} \lVert x \rVert^2$ fonksiyonunun kendisi $\mu$ modülüyle kuvvetli dışbükeydir ve gradyanı $\mu x$ olduğu için $\mu$-pürüzsüzdür. $\mathbb{R}$ üzerinde $e^x$ fonksiyonu kesin dışbükeydir ama kuvvetli dışbükey değildir, çünkü $e^x - \frac{\mu}{2} x^2$ fonksiyonunun ikinci türevi $e^x - \mu$'dür ve $x < \log \mu$ için negatiftir. $e^x$ L-pürüzsüz de değildir, çünkü $e^x$ her doğrusal fonksiyondan daha hızlı büyür.
@@ -33,6 +39,9 @@ $$ f(y) - \frac{\mu}{2} \lVert y \rVert^2 \ge f(x) - \frac{\mu}{2} \lVert x \rVe
 $\lVert y \rVert^2 - \lVert x \rVert^2 - 2 \langle x, y - x \rangle = \lVert y - x \rVert^2$ olduğundan bu, @eq:cvxf-strong-lower eşitsizliğidir.
 :::
 
+::: lean prop:cvxf-strong-quadratic-bound
+:::
+
 ::: theorem thm:cvxf-descent-lemma (İniş lemması)
 $f$ L-pürüzsüz olsun. O zaman her $x, y$ için şu eşitsizlik geçerlidir:
 $$ f(y) \le f(x) + \langle \nabla f(x), y - x \rangle + \frac{L}{2} \lVert y - x \rVert^2 . $$ {#eq:cvxf-descent}
@@ -42,6 +51,9 @@ $$ f(y) \le f(x) + \langle \nabla f(x), y - x \rangle + \frac{L}{2} \lVert y - x
 $\varphi(t) = f(x + t(y - x))$ olsun. Bu durumda $\varphi'(t) = \langle \nabla f(x + t(y - x)), y - x \rangle$ olur. Analizin temel teoremine göre şu eşitlik geçerlidir:
 $$ f(y) - f(x) - \langle \nabla f(x), y - x \rangle = \int_0^1 \langle \nabla f(x + t(y - x)) - \nabla f(x), y - x \rangle \, dt . $$
 Cauchy-Schwarz eşitsizliği ve Lipschitz koşulu gereğince integralin içindeki ifade en çok $L t \lVert y - x \rVert^2$'dir ve $\int_0^1 L t \, dt = \frac{L}{2}$'dir.
+:::
+
+::: lean thm:cvxf-descent-lemma
 :::
 
 Bu sonuca **iniş lemması** (descent lemma) denir ve dışbükeylik gerektirmez. @fig:cvxf-strong-smooth içindeki resim iki sınırı birlikte gösterir. $\mu$-kuvvetli dışbükey ve L-pürüzsüz bir fonksiyonun grafiği, her $x$ noktasında, ona $x$'te değen ve eğrilikleri $\mu$ ile $L$ olan iki parabolün arasında kalır.

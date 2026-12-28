@@ -1,7 +1,7 @@
 ---
 title: "Yumuşak ve sert kümeler"
 source: content/C5-data-analysis/08-mixture-models/05-gmm-hard.md
-source_hash: "04ef2e94"
+source_hash: "e9da810a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $\sigma > 0$'ı sabitleyin ve ağırlıkları eşit, $\pi_j = 1/k$, kovaryanslar
 $$ \gamma_{ij} = \frac{\exp\big( -\lVert x_i - \mu_j \rVert^2 / (2\sigma^2) \big)}{\sum_{l=1}^{k} \exp\big( -\lVert x_i - \mu_l \rVert^2 / (2\sigma^2) \big)} . $$ {#eq:gmm-spherical}
 Ortalamalar için M adımı, @eq:gmm-m-step içindeki orta parçadır. $M = (\mu_1, \dots, \mu_k)$ ortalamalarından EM'nin bir adımından sonraki ortalamaları $E_\sigma(M)$ ile gösterin. $M$ ortalamalarından Lloyd algoritmasının (@def:kmc-lloyd) bir turundan sonraki ortalamaları $L(M)$ ile gösterin: her noktayı $M$ içindeki en yakın merkezine atayın ve her merkezi kümesinin ortalamasına taşıyın.
 
-::: theorem thm:gmm-hard-limit (Lloyd algoritması EM'nin limitidir)
+::: theorem thm:gmm-hard-limit (Lloyd algoritması EM'nin limitidir) {lean="none: this library has only the limit of the responsibilities, not the limit of the run of EM"}
 1. $x_i$'nin $M$ içinde tek bir en yakın merkezi $\mu_c$ olsun. O zaman $\sigma \to 0$ iken $\gamma_{ij} \to [j = c]$ olur.
 2. $M^0$ bir başlangıç ve $M^{t+1} = L(M^t)$, Lloyd algoritmasının çalıştırması olsun. $t < T$ için her noktanın $M^t$ içinde tek bir en yakın merkezi olduğunu ve hiçbir kümenin boş olmadığını varsayalım. $M_\sigma^0 = M^0$ ve $M_\sigma^{t+1} = E_\sigma(M_\sigma^t)$ olsun. O zaman her $t \le T$ için, $\sigma \to 0$ iken $M_\sigma^t \to M^t$ olur.
 :::
@@ -25,9 +25,6 @@ $$ \gamma_{ij} = \frac{\exp\big( -(d_{ij} - d_{ic}) / (2\sigma^2) \big)}{1 + \su
 $l \ne c$ için $d_{il} - d_{ic}$ farkı pozitiftir, dolayısıyla terimi 0'a yakınsar. Bu, madde 1'i verir.
 
 Madde 2 için biraz daha fazlasını ispatlarız: $\sigma \to 0$ iken $M_\sigma \to M$ oluyorsa, noktaların $M$ içinde tek birer en yakın merkezi varsa ve boş küme yoksa $E_\sigma(M_\sigma) \to L(M)$ olur. $\delta > 0$, $M$ için hesaplanan $d_{il} - d_{ic}$ farklarının bütün $i$'ler ve bütün $l \ne c$'ler üzerinden en küçüğü olsun. Farklar merkezlere göre süreklidir, dolayısıyla küçük $\sigma$ için $M_\sigma$'daki farklar en az $\delta / 2$'dir ve en yakın merkezler aynıdır. O zaman $l \ne c$ olan her terim en çok $\exp(-\delta / (4\sigma^2))$'dir, dolayısıyla $M_\sigma$ için sorumluluklar, $M$'nin $C_j$ kümelerinin göstergelerine yakınsar. Demek ki $N_j \to \lvert C_j \rvert > 0$ ve $\sum_i \gamma_{ij} x_i \to \sum_{i \in C_j} x_i$ olur. Oran, $C_j$'nin ortalamasına yakınsar; bu, $L(M)$'nin $j$. merkezidir. Madde 2, $t$ üzerinden tümevarımla çıkar.
-:::
-
-::: lean thm:gmm-hard-limit
 :::
 
 Varsayımlar önemlidir. Bir eşitlik varsa ve $M$ sabitse madde 1'deki limit, noktayı en yakın merkezler arasında böler. Madde 2'de bir eşitlik, limiti eşitlik bozma kuralıyla çalışan Lloyd algoritmasından farklı yapabilir. @fig:gmm-hard, limiti simüle veri üzerinde, bütün $\sigma$'lar için aynı başlangıçtan gösterir.

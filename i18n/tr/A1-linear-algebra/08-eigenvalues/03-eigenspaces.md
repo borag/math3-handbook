@@ -1,7 +1,7 @@
 ---
 title: Özuzaylar
 source: content/A1-linear-algebra/08-eigenvalues/03-eigenspaces.md
-source_hash: "9c208e39"
+source_hash: "11e5d8da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Sabit bir $\lambda$ özdeğeri için özvektörler, $(A - \lambda I)\mathbf{v} =
 $\lambda$, $n \times n$ boyutlu $A$ matrisinin bir özdeğeri olsun. $A$'nın $\lambda$ için **özuzay**ı (eigenspace) şudur:
 $$ E_\lambda(A) = N(A - \lambda I) = \{ \mathbf{v} \in \mathbb{R}^n : A\mathbf{v} = \lambda\mathbf{v} \} . $$ {#eq:eig-eigenspace}
 Bu, $\lambda$ için özvektörlerin ve $\mathbf{0}$'ın kümesidir. Matris belli olduğunda $E_\lambda$ yazarız.
+:::
+
+::: lean def:eigenspace
 :::
 
 $E_\lambda$ bir sıfır uzayı olduğu için $\mathbb{R}^n$'nin bir alt uzayıdır ve Bölüm 5'in yöntemleri bir taban bulur. $A - \lambda I$ matrisini indirgenmiş basamak biçimine getirin ve her serbest değişken için bir temel çözüm okuyun. Boyutu serbest değişkenlerin sayısıdır ve @thm:rank-nullity gereğince bu sayı $n - \operatorname{rank}(A - \lambda I)$ olur. $\lambda$ bir özdeğer olduğu için boyut en az 1'dir.
@@ -81,6 +84,9 @@ $$ \mathbf{w}_1 + \mathbf{w}_2 + \dots + \mathbf{w}_k = \mathbf{0} . $$
 Bazı $\mathbf{w}_i$ vektörlerinin sıfır olmadığını varsayın. Bunların her biri $\lambda_i$ için bir özvektördür ve toplamları $\mathbf{0}$'dır. Bu, farklı özdeğerlere ait özvektörler arasında, bütün katsayıları 1 olan bir bağımlılıktır ve @thm:eigenvectors-independent buna izin vermez. Demek ki her $\mathbf{w}_i = \mathbf{0}$'dır. Şimdi $\mathbf{w}_i$, $\mathcal{B}_i$ tabanının $\mathbf{0}$'a eşit olan bir bileşimidir, bu yüzden katsayıları 0'dır. Bütün katsayılar 0'dır.
 
 $\mathbb{R}^n$ içindeki bağımsız bir listenin en fazla $n$ vektörü vardır. Bu da eşitsizliği verir.
+:::
+
+::: lean prop:eig-union-independent
 :::
 
 $B$ matrisi için $\{(-1, 1, 0), (-1, 0, 1)\}$ ve $\{(1, 1, 1)\}$ tabanları birleşerek üç bağımsız vektör, yani $\mathbb{R}^3$'ün bir tabanı olur. Bölüm 5'in diliyle, $E_{\lambda_1} + \dots + E_{\lambda_k}$ toplamı bir [[direct-sum|direkt toplam]]dır. Boyutların toplamı $B$'de olduğu gibi $n$ ettiğinde matrisin özvektörlerden oluşan bir tabanı vardır ve bu tabanın ne işe yaradığını @sec:diagonalization gösterir.

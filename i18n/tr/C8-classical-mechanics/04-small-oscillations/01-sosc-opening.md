@@ -1,7 +1,7 @@
 ---
 title: "Bir denge noktasının yakınında"
 source: content/C8-classical-mechanics/04-small-oscillations/01-sosc-opening.md
-source_hash: "03134963"
+source_hash: "10a9f6a0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ En alçak noktasında bir sarkaç durgun kalabilir ve küçük bir itme küçük
 
 $(Q, L)$, $L = T - U$ olan doğal bir mekanik sistem olsun. Kinetik enerjinin $(g_{ij}(q))$ matrisi pozitif tanımlıdır, dolayısıyla @prop:lagm-second-order-field gereğince hareketler, $TQ$ üzerinde pürüzsüz bir $Z$ vektör alanının integral eğrileridir. $\gamma(t) = p$ sabit eğrisi bir hareketse $p \in Q$ noktası sistemin bir denge noktasıdır. O zaman sistemin durumu, konumu $p$ ve hız vektörü $0$ olan, $TQ$'nun $(p, 0)$ noktasıdır.
 
-::: proposition prop:sosc-equilibria (Doğal bir sistemin denge noktaları)
+::: proposition prop:sosc-equilibria (Doğal bir sistemin denge noktaları) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 $p \in Q$ noktası, ancak ve ancak $U$'nun bir kritik noktasıysa, yani $dU(p) = 0$ ise $L = T - U$'nun bir denge noktasıdır. $Z$ alanının sıfırları, $dU(p) = 0$ olan $(p, 0)$ noktalarıdır.
 :::
 
@@ -22,7 +22,7 @@ Bunu @exr:sosc-equilibria alıştırmasında ispatlayacaksınız. @ex:lagm-doubl
 
 Kararlılık durumun bir özelliğidir, dolayısıyla hem konum hem hız vektörü hakkındadır. $(p, 0)$, bir doğal haritada $Z$'nin kararlı bir denge noktasıysa (@def:lyap-stable) $p$ denge noktası kararlıdır. Yani, $p$ yakınında küçük bir hız vektörüyle başlayan bir hareket, bütün $t \ge 0$ için, küçük hız vektörleriyle $p$ yakınında kalır. Her harita aynı cevabı verir, çünkü bir harita değişimi her iki yönde de süreklidir.
 
-::: theorem thm:sosc-lagrange-dirichlet (Lagrange ve Dirichlet)
+::: theorem thm:sosc-lagrange-dirichlet (Lagrange ve Dirichlet) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 Doğal bir mekanik sistemin $U$ potansiyel enerjisinin $p$'de kesin bir yerel minimumu varsa $p$ kararlı bir denge noktasıdır.
 :::
 
@@ -38,7 +38,7 @@ $U$'nun Hesse matrisi çabuk bir test verir. $U$'nun $p$ kritik noktasındaki ik
 
 ## Bir maksimum kararsızdır
 
-::: proposition prop:sosc-maximum-unstable (Bir maksimumda kararsızlık)
+::: proposition prop:sosc-maximum-unstable (Bir maksimumda kararsızlık) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 $p$, $U$'nun, bir haritada ikinci türevler matrisi negatif tanımlı olan bir kritik noktası olsun. O zaman $p$ kararsız bir denge noktasıdır.
 :::
 

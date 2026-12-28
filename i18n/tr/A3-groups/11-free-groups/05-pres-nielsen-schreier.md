@@ -1,7 +1,7 @@
 ---
 title: Serbest grupların alt grupları
 source: content/A3-groups/11-free-groups/05-pres-nielsen-schreier.md
-source_hash: "3eb3a508"
+source_hash: "843387c4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Bunların her biri 1 noktasını sabit tutar, bu yüzden $H$ içindedir. Sonraki
 
 ::: theorem thm:pres-nielsen-schreier (Nielsen-Schreier teoremi)
 Bir serbest grubun her alt grubu serbesttir.
+:::
+
+::: lean thm:pres-nielsen-schreier
 :::
 
 Schreier, teoremi bu genellikte ispatladı [@schreier1927]. Nielsen ise bunu daha önce sonlu üreteçli alt gruplar için ispatlamıştı. Biz bunu $F_k$ içindeki sonlu indeksli alt gruplar için, açık bir tabanla ispatlarız.

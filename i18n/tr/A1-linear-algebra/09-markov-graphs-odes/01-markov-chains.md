@@ -1,7 +1,7 @@
 ---
 title: Markov zincirleri
 source: content/A1-linear-algebra/09-markov-graphs-odes/01-markov-chains.md
-source_hash: "2b20c473"
+source_hash: "5320d095"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Matrisin 1. sütunu şehir halkının nereye gittiğini söyler: $\%90$'ı kalı
 
 ::: definition def:stochastic-matrix (Stokastik matris)
 [Olasılık vektörü]{.idx}, elemanları en az 0 olan ve toplamı 1 eden bir $\mathbb{R}^n$ vektörüdür. **Stokastik matris** (stochastic matrix) ya da Markov matrisi, sütunları olasılık vektörü olan $n \times n$ boyutlu bir $P$ matrisidir: her $i, j$ için $p_{ij} \ge 0$ ve her $j$ için $p_{1j} + \dots + p_{nj} = 1$.
+:::
+
+::: lean def:stochastic-matrix
 :::
 
 $1, \dots, n$ diye numaralanmış $n$ durum düşünün: yerler, hava durumları, web sayfaları. $p_{ij}$ elemanı, tek adımda $j$ durumundan $i$ durumuna geçme olasılığıdır. **Markov zinciri** (Markov chain), şu koşulu sağlayan $\mathbf{x}_0, \mathbf{x}_1, \mathbf{x}_2, \dots$ olasılık vektörleri dizisidir:
@@ -57,10 +60,16 @@ $$ |\lambda|\,|v_i| = \Bigl| \sum_j p_{ij}v_j \Bigr| \le \sum_j p_{ij}|v_j| . $$
 Bu eşitsizlikleri $i$ üzerinden toplayın. $\sum_i p_{ij}$ sütun toplamları 1'dir, dolayısıyla sağ tarafların toplamı $\sum_j |v_j|$ olur ve $|\lambda| \sum_i |v_i| \le \sum_j |v_j|$ olur. $\sum_j |v_j|$ toplamı pozitiftir, dolayısıyla $|\lambda| \le 1$.
 :::
 
+::: lean thm:stochastic-eigenvalue
+:::
+
 İlk iddianın ispatı, 1 özdeğerini özvektörünü bulmadan bulur. $P^{\mathsf T}$ matrisinin özvektörü kolaydır: $P^{\mathsf T}\mathbf{1} = \mathbf{1}$. İlginç olan, $P$'nin kendi özvektörüdür.
 
 ::: definition def:steady-state (Durağan durum)
 Bir $P$ stokastik matrisinin **durağan durum**u (steady state), $P\mathbf{q} = \mathbf{q}$ olan bir $\mathbf{q}$ olasılık vektörüdür.
+:::
+
+::: lean def:steady-state
 :::
 
 Durağan durum, 1 özdeğerine ait, elemanlarının toplamı 1 olacak biçimde ölçeklenmiş bir özvektördür. Zincir $\mathbf{q}$ ile başlarsa orada kalır. $\mathbf{q}$'yu bulmak için $(P - I)\mathbf{q} = \mathbf{0}$ denklemini çözün ve çözümü elemanlarının toplamına bölün. Bu, çözümün elemanları aynı işaretliyse işe yarar ve aşağıdaki Perron teoremi bunun ne zaman olduğunu söyler. Her stokastik matrisin en az bir durağan durumu vardır, ama ispat bu bölümde bulunandan fazlasını ister ve A2 cildi onu verir.
@@ -93,6 +102,9 @@ $P = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ matrisi iki durumu birbiriyle
 Bir $P$ stokastik matrisinin bir $P^m$ kuvvetinin tüm elemanları pozitifse $P$ düzenlidir. O zaman onun Markov zinciri bir **düzenli zincir**dir (regular chain).
 :::
 
+::: lean def:regular-chain
+:::
+
 Düzenli bir zincirde her durum, her duruma tam olarak $m$ adımda pozitif bir olasılıkla ulaşabilir. Hava zinciri $m = 1$ ile düzenlidir. $\begin{bmatrix} 0.5 & 1 \\ 0.5 & 0 \end{bmatrix}$ matrisinin zinciri $m = 2$ ile düzenlidir, çünkü karesi $\begin{bmatrix} 0.75 & 0.5 \\ 0.25 & 0.5 \end{bmatrix}$ pozitiftir.
 
 ::: theorem thm:perron-positive (Stokastik matrisler için Perron teoremi)
@@ -101,6 +113,9 @@ $P$, tüm elemanları pozitif olan bir stokastik matris olsun. O zaman:
 1. $P$'nin tek bir durağan durumu $\mathbf{q}$ vardır ve $\mathbf{q}$'nun tüm elemanları pozitiftir;
 2. $P$'nin 1'den farklı her $\lambda$ özdeğeri için $|\lambda| < 1$ olur ve 1 özdeğerinin cebirsel katlılığı 1'dir;
 3. her $\mathbf{x}$ olasılık vektörü için $P^k\mathbf{x}$ vektörleri $k \to \infty$ iken $\mathbf{q}$'ya yakınsar.
+:::
+
+::: lean thm:perron-positive
 :::
 
 Oskar Perron, elemanları pozitif her matris için daha güçlü bir teorem ispatladı [@perron1907]. Teoremi burada ifade eder ve kullanırız, A2 cildi onu negatif olmayan matrisler bölümünde ispatlar. Teorem düzenli bir zincir için de geçerlidir: onu elemanları pozitif olan $P^m$ matrisine uygulayın. 3. maddeyi, köşegenleştirilebilir bir $P$ için 2. maddeden @ex:mk-city içindeki gibi ispatlayabiliriz. Bir özvektör tabanında $\mathbf{x} = c_1\mathbf{q} + c_2\mathbf{v}_2 + \dots + c_n\mathbf{v}_n$ yazın. O zaman

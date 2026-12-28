@@ -1,7 +1,7 @@
 ---
 title: Eksik ayrışımlar
 source: content/C3-numerical-linear-algebra/13-preconditioning/04-pcd-incomplete.md
-source_hash: "c247e37b"
+source_hash: "6f759236"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölüm 8 seyrek bir matrisi kesin olarak ayrıştırdı ve dolguyla iyi sırala
 
 ::: definition def:pcd-ilu0 (Bir desen üzerinde eksik LU)
 $\mathcal{S}$, köşegeni içeren bir $(i, j)$ konumları kümesi olsun. $A$'nın $\mathcal{S}$ üzerindeki **eksik LU ayrışımı** (incomplete LU factorization), $(i, j) \notin \mathcal{S}$ için $l_{ij} = u_{ij} = 0$ ve $(i, j) \in \mathcal{S}$ için $(L U)_{ij} = a_{ij}$ olan, birim alt üçgen bir $L$ ile üst üçgen bir $U$'dur. $\mathcal{S}$, köşegenle birlikte $A$'nın deseni olduğunda buna ILU(0) denir.
+:::
+
+::: lean def:pcd-ilu0
 :::
 
 Demek ki $A = L U - R$ olur ve kalan $R$, $\mathcal{S}$ üzerinde sıfırdır. $A$ ve $\mathcal{S}$ simetrikse ve ayrışım, $U$'nun pozitif bir $D$ köşegeniyle var olursa, tekliğe göre $U = D L^{\mathsf T}$ olur ve $M = (L D^{1/2})(L D^{1/2})^{\mathsf T}$ elde edilir. Bu ayrışıma **eksik Cholesky ayrışımı** (incomplete Cholesky factorization) denir; $A$'nın deseni için buna IC(0) denir. $A$'dan fazlasını saklamaz ve $M$ ile bir çözüm, bir ileri ve bir geriye doğru yerine koymadır.
@@ -44,7 +47,7 @@ Genel bir simetrik pozitif tanımlı matris için bir pivot negatif olabilir. Ş
 $$ A = \begin{pmatrix} 3 & -2 & 0 & 2 \\ -2 & 3 & -2 & 0 \\ 0 & -2 & 3 & -2 \\ 2 & 0 & -2 & 3 \end{pmatrix} , $$ {#eq:pcd-breakdown}
 özdeğerleri $3 \pm 2 \sqrt{2} > 0$'dır. IC(0), $(2, 4)$ ve $(4, 2)$ konumlarındaki $4/3$ dolgusunu atar ve pivotları $3$, $5/3$, $3/5$ ve $-5$'tir. Böylece $M = L U$ pozitif tanımlı değildir ve IC(0)'ın karekökü başarısız olur. Meijerink ve van der Vorst bunun olamayacağı sınıfı buldu [@meijerink1977].
 
-::: theorem thm:pcd-meijerink (Meijerink ve van der Vorst)
+::: theorem thm:pcd-meijerink (Meijerink ve van der Vorst) {lean="none: the proof is an induction over the steps of incomplete elimination with the M-matrix facts of thm:cit-m-matrix, which are also not stated"}
 $A$ bir M-matris (@def:cit-m-matrix) olsun ve $\mathcal{S}$ köşegeni içersin. O zaman $A$'nın $\mathcal{S}$ üzerindeki eksik LU ayrışımı vardır, $u_{kk}$ pivotları pozitiftir ve $L$ ile $U$ M-matristir. Ayrıca $R \ge 0$ olmak üzere $A = L U - R$ bir düzenli parçalanıştır, dolayısıyla $\rho((L U)^{-1} R) < 1$ olur. $A$ simetrikse ve $\mathcal{S}$ simetrikse, $\mathcal{S}$ üzerinde IC vardır.
 :::
 
@@ -62,7 +65,7 @@ Böylece $L U = A + R$ olur, burada $R \ge 0$ matrisi $R_k$'leri toplar. Köşeg
 
 Daha büyük bir desen, daha yüksek bir maliyetle daha iyi bir $M$ verir. $\mathcal{S}$'yi büyütmenin klasik yolu, her dolgu elemanının ne kadar dolaylı olduğunu sayar.
 
-::: definition def:pcd-ilu-level (Dolgu düzeyi)
+::: definition def:pcd-ilu-level (Dolgu düzeyi) {lean="none: a definition through the steps of elimination, written as an update rule in pseudocode"}
 $\operatorname{lev}_{ij}$ **dolgu düzeyi** (level of fill) şöyle tanımlanır. $A$'nın sıfırdan farklı her elemanına ve her köşegen elemanına 0 düzeyini, diğer her konuma $\infty$ düzeyini verin. Yok etme $a_{ij}$'yi $a_{ik} a_{kj}$ ile güncellediğinde $\operatorname{lev}_{ij} \leftarrow \min(\operatorname{lev}_{ij}, \operatorname{lev}_{ik} + \operatorname{lev}_{kj} + 1)$ yapın. ILU($p$), düzeyi en çok $p$ olan konumları tutar.
 :::
 
@@ -93,7 +96,7 @@ $10^{-8}$ doğruluğa kadar GMRES adımları, dolgu oranına karşı. ILU(0), IL
 
 @fig:pcd-kappa-h, $m = 7, 15, 31, 63$ için $m \times m$ ızgarada $\kappa(M^{-1} A)$ değerini gösterir. Ön koşullandırıcı olmadan $\kappa$, $h$ yarıya indiğinde $h^{-2}$ gibi yaklaşık 4 katına çıkar. IC(0) için oranlar 3.24, 3.76 ve 3.94'tür, yani IC(0) sabiti düşürür ve $h^{-2}$ mertebesini korur. MIC için oranlar yaklaşık 2'dir. $m = 63$ için $\kappa$ değerleri 1659.38, 147.53 ve 19.58'dir. Gustafsson, köşegenin küçük bir değişimi için $h^{-1}$ mertebesini ispatladı.
 
-::: theorem thm:pcd-mic (Gustafsson)
+::: theorem thm:pcd-mic (Gustafsson) {lean="none: the statement has a constant independent of h over a family of grids and cites the proof in the literature, and the general case has a smooth coefficient that the text does not make precise"}
 $A$ model problemin 5 noktalı matrisi ve $c > 0$ sabit olsun. $M$, $A + c h^{2} \operatorname{diag}(A)$'nın MIC ayrışımı olsun. O zaman $h$'den bağımsız bir $C$ ile $\kappa(M^{-1} A) \le C h^{-1}$ olur. Daha genel olarak bu, pürüzsüz bir $a > 0$ için $-\nabla \cdot (a \nabla u)$ ifadesinin 5 noktalı ayrıklaştırmaları için de geçerlidir [@gustafsson1978].
 :::
 

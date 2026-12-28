@@ -1,7 +1,7 @@
 ---
 title: Devrik ve simetrik matrisler
 source: content/A1-linear-algebra/03-matrices/05-transpose.md
-source_hash: "125f5bf6"
+source_hash: "33b73c6d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ $$ (A^{\mathsf T})_{ij} = a_{ji} . $$
 $A^{\mathsf T}$ matrisinin $i$. satırı, $A$ matrisinin $i$. sütunudur.
 :::
 
+::: lean def:transpose
+:::
+
 Örneğin,
 $$ \begin{bmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \end{bmatrix}^{\mathsf T} = \begin{bmatrix} 1 & 4 \\ 2 & 5 \\ 3 & 6 \end{bmatrix}. $$
 $\mathbb{R}^n$ içindeki bir $\mathbf{x}$ sütun vektörünün devriği, $1 \times n$ boyutlu bir matristir, yani bir satırdır. Bu gösterimle [[dot-product|iç çarpım]] bir matris çarpımı olur: $\mathbf{x}^{\mathsf T}\mathbf{y} = x_1y_1 + \dots + x_ny_n = \mathbf{x} \cdot \mathbf{y}$. Burada $1 \times 1$ boyutlu matrisi bir sayı olarak okuruz.
 
 ::: proposition prop:transpose-rules (Devrik kuralları)
 Boyutlar her iki tarafı da tanımlı kıldığında $(A^{\mathsf T})^{\mathsf T} = A$, $(A + B)^{\mathsf T} = A^{\mathsf T} + B^{\mathsf T}$, $(cA)^{\mathsf T} = cA^{\mathsf T}$ ve $I^{\mathsf T} = I$ olur.
+:::
+
+::: lean prop:transpose-rules
 :::
 
 Her kural eleman eleman sağlanır. Çarpım kuralı, tersin kuralı gibi sırayı tersine çevirir.
@@ -43,6 +49,9 @@ Devriğin önemli olmasının nedeni bu özdeşliktir. Özdeşlik, Bölüm 10'da
 
 ::: definition def:symmetric-matrix (Simetrik matris)
 Bir kare $A$ matrisi, $A^{\mathsf T} = A$ olduğunda, yani her $i$ ve $j$ için $a_{ij} = a_{ji}$ olduğunda **simetrik** (symmetric) matristir. $A^{\mathsf T} = -A$ olduğunda [çarpık simetrik]{.idx} matristir.
+:::
+
+::: lean def:symmetric-matrix
 :::
 
 Simetrik bir matris, köşegenine göre kendisinin ayna görüntüsüdür:

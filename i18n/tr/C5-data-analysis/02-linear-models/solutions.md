@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/C5-data-analysis/02-linear-models/solutions.md
-source_hash: "d8855182"
+source_hash: "bbe69e32"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -113,6 +113,7 @@ Böylece $K + k + 1$ B-spline, @eq:linm-truncated-power içindeki bütün fonksi
 
 ::: solution exr:linm-koenker
 Her önerme, $F_\tau$'da bir değişken değiştirmeden çıkar.
+
 1. $\lambda > 0$ için $\rho_\tau(\lambda u) = \lambda \rho_\tau(u)$'dur, dolayısıyla $F_\tau(\lambda b; \lambda y) = \lambda F_\tau(b; y)$ olur ve $b$ ancak ve ancak $\lambda b$, $\lambda y$ için bir minimum noktasıysa $y$ için bir minimum noktasıdır.
 2. $\rho_\tau(-u) = \rho_{1-\tau}(u)$'dur, çünkü $u \ne 0$ için $-u(\tau - \mathbf{1}[-u < 0]) = u(1 - \tau - \mathbf{1}[u < 0])$ olur. Dolayısıyla $F_\tau(-b; -y) = F_{1-\tau}(b; y)$.
 3. $(y + X\gamma) - X(b + \gamma) = y - Xb$ olduğundan $F_\tau(b + \gamma; y + X\gamma) = F_\tau(b; y)$ olur.

@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/A5-galois-theory/99-back/02-a5-where-next.md
-source_hash: "09b741ab"
+source_hash: "ae7144ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bir sayı cismi $\mathbb{Q}$'nun sonlu bir genişlemesidir, bu yüzden Bölüm 1
 
 ## T4 Eliptik Eğriler
 
-$\mathbb{Q}$ üzerindeki bir eliptik eğrinin noktaları bir grup oluşturur ve $\overline{\mathbb{Q}}/\mathbb{Q}$ Galois grubu, eğrinin sonlu mertebeli noktaları üzerinde etki eder. T4, bu etkiyi ve Bölüm 8'deki Kummer teorisini kullanarak rasyonel noktalar grubunun sonlu üreteçli olduğunu söyleyen Mordell teoremini ispatlar. T1 ve N5 de gerekir.
+$\mathbb{Q}$ üzerindeki bir eliptik eğrinin noktaları bir grup oluşturur ve $\overline{\mathbb{Q}}/\mathbb{Q}$ Galois grubu, eğrinin sonlu mertebeli noktaları üzerinde etki eder. Mordell teoremi, rasyonel noktalar grubunun sonlu üreteçli olduğunu söyler. T4 bunu, mertebesi 2 olan bir rasyonel noktası bulunan eğriler için ispatlar. Öteki eğriler için bu etkiyi ve Bölüm 8'deki Kummer teorisinin fikrini kullanır ve cebirsel sayı teorisinden bir adımı ispatsız alır. T1 ve N5 de gerekir.
 
 ## D5 Kodlama Teorisi
 

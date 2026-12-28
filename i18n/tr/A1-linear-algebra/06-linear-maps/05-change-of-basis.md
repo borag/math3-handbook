@@ -1,7 +1,7 @@
 ---
 title: Taban değiştirme
 source: content/A1-linear-algebra/06-linear-maps/05-change-of-basis.md
-source_hash: "15c424ef"
+source_hash: "c1c25baa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $\mathcal{B} = (\mathbf{v}_1, \dots, \mathbf{v}_n)$ ve $\mathcal{B}' = (\mathbf{
 $\mathcal{B}$'den $\mathcal{B}'$'ye **taban değiştirme matrisi** (change of basis matrix), $j$. sütunu $[\mathbf{v}'_j]_{\mathcal{B}}$ olan $n \times n$ boyutlu $P$ matrisidir. Bu sütun, yeni taban vektörü $\mathbf{v}'_j$'nin eski tabandaki koordinatlarıdır.
 :::
 
+::: lean def:change-of-basis-matrix
+:::
+
 $P$'nin sütunları yeni tabanı eski tabanda tarif eder. @def:matrix-of-map ile karşılaştırınca $P$, tanım kümesinde $\mathcal{B}'$, değer kümesinde $\mathcal{B}$ alınan $I \colon V \to V$ birim dönüşümünün matrisidir: $P = [I]_{\mathcal{B}\mathcal{B}'}$. Bu bakış, özelliklerini hemen verir.
 
 ::: proposition prop:change-of-coordinates (Koordinat değişimi)
@@ -30,6 +33,9 @@ $P$ matrisi tersinirdir ve $P^{-1}$, $\mathcal{B}'$'den $\mathcal{B}$'ye taban d
 
 ::: proof
 Birim dönüşüm için @eq:matrix-coordinates, $[\mathbf{v}]_{\mathcal{B}} = [I]_{\mathcal{B}\mathcal{B}'}[\mathbf{v}]_{\mathcal{B}'}$ verir. Bu, @eq:change-of-coordinates eşitliğidir. $Q = [I]_{\mathcal{B}'\mathcal{B}}$ geri dönen taban değiştirme matrisi olsun. @thm:composition-matrix gereğince $PQ = [I \circ I]_{\mathcal{B}\mathcal{B}} = [I]_{\mathcal{B}}$ olur. Bunun $j$. sütunu $[\mathbf{v}_j]_{\mathcal{B}} = \mathbf{e}_j$'dir, yani $PQ$ birim matristir. @thm:one-sided-inverse gereğince $P$ tersinirdir ve $P^{-1} = Q$'dur.
+:::
+
+::: lean prop:change-of-coordinates
 :::
 
 Formülün yönü kolayca yanlış anlaşılır. $P$ matrisi, eski tabanda yazılmış yeni vektörlerden kurulur ve yeni koordinatları eski koordinatlara çevirir. Eski koordinatlardan yenilere geçmek için $P^{-1}$ gerekir.
@@ -81,6 +87,9 @@ Bir operatörün farklı tabanlardaki matrisleri @eq:change-of-basis ile birbiri
 $B = P^{-1}AP$ olacak biçimde tersinir bir $n \times n$ boyutlu $P$ matrisi varsa, $n \times n$ boyutlu $A$ ve $B$ matrisleri **benzer**dir (similar).
 :::
 
+::: lean def:similar
+:::
+
 Demek ki bir operatörün iki tabandaki matrisleri benzerdir. Karşıtı da doğrudur: $B = P^{-1}AP$ ise @thm:invertible-matrix gereğince $P$'nin sütunları $\mathbb{R}^n$'nin bir $\mathcal{B}'$ tabanıdır ve $B$, $A$'nın dönüşümünün bu tabandaki matrisidir. Benzer matrisler, aynı operatörün farklı tabanlardan görülen matrisleridir.
 
 ::: proposition prop:similar-equivalence (Benzerlik bir denklik bağıntısıdır)
@@ -91,6 +100,9 @@ Her kare matris kendisine benzerdir. $A$, $B$'ye benzerse $B$ de $A$'ya benzerdi
 Birincisi, $A = I^{-1}AI$. İkincisi, $B = P^{-1}AP$ ise $A = PBP^{-1} = (P^{-1})^{-1}B\,P^{-1}$ olur ve $P^{-1}$ tersinirdir. Üçüncüsü, $B = P^{-1}AP$ ve $C = Q^{-1}BQ$ ise $C = Q^{-1}P^{-1}APQ = (PQ)^{-1}A(PQ)$ olur ve $PQ$ tersinirdir.
 :::
 
+::: lean prop:similar-equivalence
+:::
+
 Operatörün bir özelliği tabana bağlı olmadığından, bütün matrisleri tarafından paylaşılmalıdır. Sonraki önerme bu türden iki sayı bulur. Bölüm 7 çarpım kuralıyla determinantı, Bölüm 8 de özdeğerleri ekler.
 
 ::: proposition prop:similar-trace (Benzerliğin değişmezleri)
@@ -99,6 +111,9 @@ Benzer matrislerin izleri de rankları da aynıdır.
 
 ::: proof
 $B = P^{-1}AP$ olsun. Bölüm 3'teki @exr:trace-ab gereğince kare matrisler $X$ ve $Y$ için $\operatorname{tr}(XY) = \operatorname{tr}(YX)$'tir. $X = P^{-1}A$ ve $Y = P$ ile bu, $\operatorname{tr} B = \operatorname{tr}(PP^{-1}A) = \operatorname{tr} A$ verir. Rank için, $P$'nin dönüşümü örtendir. Bu yüzden $AP\mathbf{x}$ vektörleri bütün $A\mathbf{y}$ vektörleridir ve $\operatorname{im}(AP) = \operatorname{im} A$ olur. $P^{-1}$'in dönüşümü birebirdir. $\operatorname{im} A$ alt uzayına kısıtlandığında çekirdeği $\{\mathbf{0}\}$'dır. Bu yüzden @thm:rank-nullity-maps gereğince onun görüntüsü $\operatorname{im} B$, $\operatorname{im} A$ ile aynı boyuta sahiptir.
+:::
+
+::: lean prop:similar-trace
 :::
 
 Böylece sonlu boyutlu bir uzaydaki bir operatörün izi iyi tanımlıdır: matrisinin herhangi bir tabandaki izini alın. Aynısı rank için de geçerlidir. Rank her durumda $\dim \operatorname{im} T$'dir.

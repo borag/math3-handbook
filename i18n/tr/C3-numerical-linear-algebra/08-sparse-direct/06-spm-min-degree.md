@@ -1,7 +1,7 @@
 ---
 title: En küçük derece
 source: content/C3-numerical-linear-algebra/08-sparse-direct/06-spm-min-degree.md
-source_hash: "90ef28e8"
+source_hash: "20e1cda7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Paketin `MinDegree` programı, yok etme çizgesini her köşe için bir komşu k
 
 Örnek: @fig:spm-graph içindeki çizgeyi alın. 1 ve 5 köşelerinin derecesi 3, diğerlerinin derecesi 2'dir. Kural 2'yi alır ve 1 ile 3'ü birleştirir, sonra 3'ü alır ve 1 ile 4'ü birleştirir. Sonra 4'ün komşuları 1 ve 5'tir ve bunlar zaten birleşiktir. Kural 1, 5, 6, 7, 8 ile devam eder. $2, 3, 4, 1, 5, 6, 7, 8$ sıralamasında 4 dolgu ayrıtı vardır ve $L$'nin 21 sıfır olmayan elemanı vardır. Doğal sıralamada bu sayı 24'tür.
 
-::: proposition prop:spm-arrow (Ok matrisi)
+::: proposition prop:spm-arrow (Ok matrisi) {lean="none: the counts of fill assume no cancellation, and the statement about minimum degree is about an algorithm in pseudocode"}
 $A$, $n \ge 3$ mertebeli simetrik pozitif tanımlı bir matris olsun. Köşegeninde ve bir satır ile bir sütununda sıfır olmayan elemanlar bulunsun, başka yerde sıfır olsun. Yoğun satır ve sütun ilk gelirse $L$ doludur ve $(n - 1)(n - 2)/2$ dolgu elemanı vardır. Bunlar son gelirse $L$, $A$'nın alt üçgeninin $2n - 1$ sıfır olmayan elemanına sahiptir ve dolgu yoktur. En küçük derece, dolgusuz bir sıralama verir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/A5-galois-theory/00-front/01-a5-how-to-use.md
-source_hash: "9d9f1ffc"
+source_hash: "ffc03761"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Her bölümün parçaları aynıdır.
 8. Bir özet.
 9. Dört basamaklı bir merdivende alıştırmalar. Bir yıldız (★) bir kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bazılarının ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bazıları klasik makalelerden ve kitaplardandır. Her alıştırmanın, kendi bölümünün sonunda bir çözümü ya da ipucu vardır.
 
-Bu kitapta Lean kodu içeren kutular yoktur. Teoremlerinin birçoğu serinin Lean kütüphanesinde Lean ile de ispatlanmıştır; Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Her bölümde Lean ile bir alıştırma vardır. F1, Bölüm 12 Lean okumayı öğretir. Lean kütüphanesi Mathlib, Galois teorisinin önemli bir bölümünü içerir, ama cetvel ve pergelle çizimleri, Dedekind'in asallar modülündeki çarpanlar üzerine teoremini ve Chebotarev teoremini içermez; bu yüzden bunlarla ilgili teoremlerin henüz Lean ispatı yoktur.
+Bu kitabın birçok ifadesinin ardından “Lean'de” adlı kutular gelir. Böyle bir kutu, ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Kitabın teoremlerinin birçoğu serinin Lean kütüphanesinde Lean ile de ispatlanmıştır; Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Her bölümde Lean ile bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean okumayı öğretir. Lean kütüphanesi Mathlib, Galois teorisinin önemli bir bölümünü içerir, ama cetvel ve pergelle çizimleri, Dedekind'in asallar modülündeki çarpanlar üzerine teoremini ve Chebotarev teoremini içermez.
 
 ## Nasıl okunmalı
 
@@ -79,5 +79,5 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri
 - Klasik problemler: çekirdek, sonra Bölüm 3, 7, 8 ve 9.
 - Sonlu cisimlere ve kodlamaya (D5) giden yol: Bölüm 1, 2, 4, 5, 6 ve 7.
 - Sayı teorisine (T2 ve T4) giden yol: çekirdek, sonra Bölüm 5, 7, 10 ve 12.
-- Değişmeli cebire ve model teorisine (A7 ve F8) giden yol: çekirdek, sonra Bölüm 5 ve 11.
+- Değişmeli cebire ve model teorisine (A7 ve F8) giden yol: çekirdek, sonra Bölüm 5 ve 11. A7 için, sonlu bir cismin cebirsel kapanışı ve ters limitler üzerine olan Kısım 12.1 ve 12.2'yi de okuyun.
 - Bir dönemlik ders: Bölüm 1-4 ve 6-9.

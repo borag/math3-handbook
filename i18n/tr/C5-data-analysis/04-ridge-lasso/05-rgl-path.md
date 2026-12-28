@@ -1,7 +1,7 @@
 ---
 title: "Lasso yolu"
 source: content/C5-data-analysis/04-ridge-lasso/05-rgl-path.md
-source_hash: "5f0c5928"
+source_hash: "e032b941"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ ama bu olanaksızdır. Demek ki $X\hat b = X\tilde b$'dir, iki kuadratik kısım
 
 ## Doğru parçaları
 
-::: theorem thm:rgl-path-linear (Yol parçalı doğrusaldır)
+::: theorem thm:rgl-path-linear (Yol parçalı doğrusaldır) {lean="none: this library has only that the path is zero for large λ, not that it is piecewise linear"}
 @eq:rgl-lasso fonksiyonunun her $\lambda > 0$ için tek bir $\hat\beta_\lambda$ minimum noktası olduğunu varsayalım. O zaman sonlu sayıda $0 < \lambda_K < \dots < \lambda_1 = \lambda_{\max}$ düğümü vardır; öyle ki $\lambda \mapsto \hat\beta_\lambda$, ardışık düğümler arasındaki her aralıkta ve $(0, \lambda_K]$ üzerinde afindir ve $\lambda \ge \lambda_{\max}$ için $\hat\beta_\lambda = 0$'dır. Yol süreklidir.
 :::
 
@@ -62,9 +62,6 @@ olsun. Bu, $\lambda$'ya göre afindir; $r(\lambda) = y - X_A b_A(\lambda)$ artı
 Her $\lambda > 0$ bir $\Lambda(A, s)$ içindedir. $A$ olarak $\hat\beta_\lambda$'nın desteğini, $s$ olarak onun işaretlerini alın. $A$ üzerinde bir $c \ne 0$ için $X_A c = 0$ olduğunu varsayalım. Küçük $\lvert t \rvert$ için $\hat\beta_\lambda + tc$ vektörünün uyumu ve işaretleri aynıdır, 1-normu ise $\lVert \hat\beta_\lambda \rVert_1 + t s^{\mathsf T} c$'dir. Minimum olma koşulu $s^{\mathsf T} c = 0$ olmasını zorunlu kılar ve o zaman bu vektörlerin hepsi minimum noktasıdır; bu, teklikle çelişir. Demek ki $X_A$'nın sütunları bağımsızdır.
 
 En çok $3^p$ tane $(A, s)$ ikilisi vardır ve bunların aralıkları $(0, \infty)$'u örter. Düğümler, bu aralıkların sonlu sayıdaki uç noktaları olsun. Ardışık düğümler arasındaki bir aralığın içinde hiçbir uç nokta yoktur; bu yüzden onunla kesişen her $\Lambda(A, s)$ onu içerir ve yol orada afindir. Bir $\kappa$ düğümünde, düğümün sağındaki aralık kapalı bir $\Lambda(A, s)$'nin içindedir ve bu küme o zaman $\kappa$'yı da içerir; dolayısıyla yol sağdan süreklidir. Aynısı soldan da geçerlidir. Son iddia @prop:rgl-lambda-max önermesidir.
-:::
-
-::: lean thm:rgl-path-linear
 :::
 
 Aktif kümesi $A$ ve işaretleri $s$ olan bir parçada, @eq:rgl-piece gereğince katsayılar $\lambda$ büyürken $-n (X_A^{\mathsf T} X_A)^{-1} s$ eğimiyle hareket eder. Bir katsayı 0'a ulaştığında ya da $A$'nın dışındaki bir kovaryans $\pm\lambda$'ya ulaştığında bir düğüm gelir.

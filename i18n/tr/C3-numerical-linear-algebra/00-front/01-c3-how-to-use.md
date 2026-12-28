@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/C3-numerical-linear-algebra/00-front/01-c3-how-to-use.md
-source_hash: "c56fd96a"
+source_hash: "507e02d3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Her bölümün parçaları aynıdır.
 8. Bir özet.
 9. Dört basamaklı bir merdivende alıştırmalar. Bir yıldız (★) bir kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçimi ya da iki kısmın birlikte kullanımını gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bazılarında ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir, bazıları araştırma makalelerinden ve klasik kitaplardan alınmıştır. (Hesaplama) ile işaretli alıştırmalar bölümün bir programını çalıştırmanızı, değiştirmenizi ve gördüğünüzü açıklamanızı ister. Her alıştırmanın, kendi bölümünün sonunda bir çözümü ya da ipucu vardır.
 
-Bu kitapta Lean kodlu kutu yoktur. Teoremlerinden bazıları, bir ispatın her adımını denetleyen bir bilgisayar programı olan Lean ile serinin Lean kütüphanesinde de ispatlanmıştır ve her bölümde Lean ile bir alıştırma vardır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir. Lean kütüphanesi Mathlib'de matris normları, Schur tümleyeni, Cholesky ayrışımı, Gershgorin teoremi, spektral teorem, tekil değerler ve Chebyshev polinomları vardır. Mathlib'de kayan nokta aritmetiğinin bir modeli ve Householder QR, QR algoritması ya da eşlenik gradyanlar gibi algoritmalar yoktur, bu yüzden bunlarla ilgili teoremlerin henüz bir Lean ispatı yoktur.
+Bu kitabın birçok ifadesinin ardından “Lean'de” adlı kutular gelir. Böyle bir kutu, ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Her bölümde, bir ispatın her adımını denetleyen bir bilgisayar programı olan Lean ile bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir. Lean kütüphanesi Mathlib'de matris normları, Schur tümleyeni, Cholesky ayrışımı, Gershgorin teoremi, spektral teorem, tekil değerler ve Chebyshev polinomları vardır. Mathlib'de kayan nokta aritmetiğinin bir modeli ve Householder QR, QR algoritması ya da eşlenik gradyanlar gibi algoritmalar yoktur, bu yüzden bunlarla ilgili teoremlerin birçoğunun henüz bir Lean ispatı yoktur.
 
 ## Nasıl okunmalı
 

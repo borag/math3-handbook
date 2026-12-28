@@ -1,7 +1,7 @@
 ---
 title: "Etki değişkenleri"
 source: content/C8-classical-mechanics/10-liouville-arnold/06-larn-actions.md
-source_hash: "a577e9ac"
+source_hash: "5ec8cbbc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Açılar bir tor üzerinde yaşar. Şimdi torlara enine iyi koordinatlar arıyor
 
 ## Bir tor üzerindeki form
 
-::: proposition prop:larn-lagrangian (Simplektik form torlar üzerinde sıfırdır)
+::: proposition prop:larn-lagrangian (Simplektik form torlar üzerinde sıfırdır) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $\mathcal{T}$, $M_f$'nin bir regüler bileşeni olsun. O zaman bütün $x \in \mathcal{T}$ ve $u, w \in T_x\mathcal{T}$ için $\omega_x(u, w) = 0$'dır. Bütün $w \in T_x\mathcal{T}$'ler için $\omega_x(u, w) = 0$ olan bir $u \in T_xN$ vektörünün kendisi $T_x\mathcal{T}$'dedir. Regüler bir noktada, bütün $i$'ler için $\{G, F_i\} = 0$ olan pürüzsüz bir $G$ fonksiyonunun $dG$ diferansiyeli, $dF_1, \dots, dF_n$'nin bir doğrusal bileşimidir.
 :::
 
@@ -18,7 +18,7 @@ Bunu @exr:larn-lagrangian alıştırmasında ispatlarsınız. Demek ki involüsy
 
 Şimdi $N$ üzerinde $\omega = -d\lambda$ olduğunu varsayın. $T^*Q$ üzerinde bu, $\lambda = \sum_ip_i\,dq^i$ ile geçerlidir (@def:dfm-tautological-form). O zaman $\lambda|_{\mathcal{T}}$ kısıtlaması kapalı bir $1$-formdur ve kapalı eğriler üzerindeki integralleri yalnızca eğrilerin torun etrafını kaç kez dolandığına bağlıdır.
 
-::: definition def:larn-action (Etkiler)
+::: definition def:larn-action (Etkiler) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $\mathcal{T}$, açıları @thm:larn-liouville-arnold teoremindeki gibi $\varphi$ olan kompakt bir regüler bileşen olsun. $\gamma_j$, üzerinde $\varphi_j$'nin $0$'dan $2\pi$'ye gittiği ve öteki açıların sabit olduğu kapalı bir eğri olsun. $\mathcal{T}$'nin etkileri şu sayılardır:
 $$ I_j = \frac1{2\pi}\oint_{\gamma_j}\lambda = \frac1{2\pi}\oint_{\gamma_j}\sum_ip_i\,dq^i , \qquad j = 1, \dots, n . $$ {#eq:larn-action-integral}
 :::
@@ -29,7 +29,7 @@ $$ I_j = \frac1{2\pi}\oint_{\gamma_j}\lambda = \frac1{2\pi}\oint_{\gamma_j}\sum_
 Bir tor üzerindeki iki temel eğri ve etkileri. (a) Tor üzerindeki $\gamma_1$ ve $\gamma_2$ eğrileri. (b) $\nu_1 = 1$ ve $\nu_2 = 2$ olan iki osilatör: $(q^i, p_i)$ düzlemlerindeki $\gamma_i$ eğrileri. Boyalı alanlar, $I_1 = 0.5$ ve $I_2 = 0.25$ ile $2\pi I_1$ ve $2\pi I_2$'dir.
 :::
 
-::: proposition prop:larn-action-well-defined (Etkiler iyi tanımlıdır)
+::: proposition prop:larn-action-well-defined (Etkiler iyi tanımlıdır) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 1. $I_j$ sayısı, öteki açıların $\gamma_j$'deki sabit değerlerine bağlı değildir. Daha genel olarak, $\mathcal{T}$ üzerinde, her $\varphi_j$'nin $m_j \in \mathbb{Z}$ olmak üzere $2\pi m_j$ kadar büyüdüğü kapalı bir eğri için $\oint\lambda = 2\pi\sum_jm_jI_j$'dir.
 2. Açılar $A \in \mathrm{GL}_n(\mathbb{Z})$ ile $\varphi' = A\varphi + c$'ye değiştirilirse etkiler $I' = (A^{-1})^{\mathsf T}I$ olur.
 :::

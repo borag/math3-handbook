@@ -1,7 +1,7 @@
 ---
 title: Yeniden başlatma ve iç özdeğerler
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/07-arn-restart.md
-source_hash: "796550ba"
+source_hash: "31a028b4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Arnoldi süreci $k$ vektör saklar ve ortogonalleştirme için $2 n k^{2}$ flop 
 
 İstenmeyen kısmın nerede olduğunu Ritz değerlerinin kendisi söyler. Sorensen [@sorensen1992], Bölüm 7'deki QR algoritmasının adımları olan @thm:nla-qr-step içindeki kaydırmalı QR adımlarının, $A$ ile hiçbir yeni çarpım yapmadan, böyle bir filtreyi bütün bir Arnoldi ayrışımına uyguladığını gördü.
 
-::: definition def:arn-implicit-restart (Kapalı yeniden başlatma)
+::: definition def:arn-implicit-restart (Kapalı yeniden başlatma) {lean="none: a definition of an algorithm by a sequence of shifted QR steps, and Mathlib has no QR factorization of a matrix"}
 $A V_m = V_m H_m + f_m e_m^{\mathsf T}$, $m = k + p$ uzunluğunda bir Arnoldi ayrışımı olsun. Burada $V_m^{\mathsf T} V_m = I$, $V_m^{\mathsf T} f_m = 0$ ve $H_m$ indirgenmemiş üst Hessenberg matrisidir. $\mu_1, \dots, \mu_p$ kaydırmalarını seçin. $j = 1, \dots, p$ için $H - \mu_j I = Q_j R_j$ ayrışımını yapın ve $H$ yerine $Q_j^{\mathsf T} H Q_j$ koyun. Başlangıçta $H = H_m$ alın. $Q = Q_1 \cdots Q_p$ ve $H^{+} = Q^{\mathsf T} H_m Q$ olsun. Şunları tutan işleme **kapalı yeniden başlatma** (implicit restart) denir:
 $$ V_k^{+} = V_m Q \begin{bmatrix} I_k \\ 0 \end{bmatrix} , \qquad H_k^{+} = \text{şu matrisin baştaki } k \times k \text{ bloğu: } H^{+} , \qquad f_k^{+} = h^{+}_{k + 1, k} V_m Q e_{k + 1} + q_{mk} f_m , $$
 Burada $q_{mk}$, $Q$'nun $(m, k)$ elemanıdır. Sonra bu $k$ uzunluğundaki ayrışımdan $p$ Arnoldi adımı daha çalıştırılır.
@@ -22,7 +22,7 @@ Burada $q_{mk}$, $Q$'nun $(m, k)$ elemanıdır. Sonra bu $k$ uzunluğundaki ayr�
 
 Kesin kaydırmalar, $p$ istenmeyen Ritz değeridir, yani $H_m$'nin spektrumun istenen kısmından en uzak özdeğerleridir. Olağan seçim bunlardır.
 
-::: theorem thm:arn-implicit-restart (Kapalı yeniden başlatma)
+::: theorem thm:arn-implicit-restart (Kapalı yeniden başlatma) {lean="none: the statement is about the algorithm of def:arn-implicit-restart, which is also not stated, and it needs the QR factorization, which Mathlib does not have"}
 @def:arn-implicit-restart içindeki durumda $\psi(t) = (t - \mu_1) \cdots (t - \mu_p)$ olsun. $H_m$ indirgenmemiş olduğundan $v_1, \dots, A^{m - 1} v_1$ bağımsızdır ve $\psi(A) v_1 \ne 0$'dır. O zaman
 
 1. $A V_k^{+} = V_k^{+} H_k^{+} + f_k^{+} e_k^{\mathsf T}$, ayrıca $(V_k^{+})^{\mathsf T} V_k^{+} = I$ ve $(V_k^{+})^{\mathsf T} f_k^{+} = 0$ olur, yani bu $k$ uzunluğunda bir Arnoldi ayrışımıdır;

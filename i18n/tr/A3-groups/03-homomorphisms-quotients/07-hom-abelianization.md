@@ -1,7 +1,7 @@
 ---
 title: Komütatörler ve değişmelileştirme
 source: content/A3-groups/03-homomorphisms-quotients/07-hom-abelianization.md
-source_hash: "a24db99e"
+source_hash: "c57cadd1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $S_3$ değişmeli değildir ama $S_3/A_3$ bölümü değişmelidir. $D_4$ deği�
 
 ::: definition def:hom-commutator-subgroup (Komütatör ve komütatör alt grubu)
 Bir $G$ grubunun $a$ ve $b$ elemanları için $[a, b] = aba^{-1}b^{-1}$ elemanına bu iki elemanın **komütatör**ü (commutator) denir. Bütün komütatörlerin ürettiği $G'$ alt grubuna $G$'nin **komütatör alt grubu** (commutator subgroup) denir. $G/G'$ bölümüne $G$'nin **değişmelileştirme**si (abelianization) denir.
+:::
+
+::: lean def:hom-commutator-subgroup
 :::
 
 Komütatör, $a$ ve $b$'nin değişmeli olmaktan ne kadar uzak olduğunu ölçer: $ab = [a, b]\,ba$ olduğundan ancak ve ancak $[a, b] = e$ ise $ab = ba$ olur. Bir grup, ancak ve ancak $G' = \{e\}$ ise değişmelidir. Bir komütatörün tersi bir komütatördür, $[a, b]^{-1} = [b, a]$, ama iki komütatörün çarpımı komütatör olmak zorunda değildir. Bu yüzden $G'$, üretilen bir alt grup olarak tanımlanır.
@@ -34,6 +37,9 @@ $G$ bir grup olsun. O zaman:
 1. Bir komütatörün eşleniği bir komütatördür, $g[a, b]g^{-1} = [gag^{-1}, gbg^{-1}]$, çünkü $c_g$ bir homomorfizmadır. Böylece $c_g$, $G'$'nin bir üreteç kümesini $G'$ içine gönderir. Bu yüzden $G'$'yi $G'$ içine gönderir ve @prop:hom-normal-test gereğince $G'$ normaldir. $G/G'$ grubunun değişmeli olması, 2. maddenin $N = G'$ durumudur.
 2. $G/N$ içinde ancak ve ancak $abN = baN$, yani $[a, b] = ab(ba)^{-1} \in N$ ise $(aN)(bN) = (bN)(aN)$ olur. Demek ki $G/N$, ancak ve ancak $N$ her komütatörü içeriyorsa, yani $N \supseteq G'$ ise değişmelidir.
 3. $A$ değişmeli olduğundan $\varphi([a, b]) = \varphi(a)\varphi(b)\varphi(a)^{-1}\varphi(b)^{-1} = e$ olur. Böylece $G' \subseteq \ker \varphi$ ve @prop:hom-universal, $\bar\varphi$'yi verir.
+:::
+
+::: lean prop:hom-abelianization
 :::
 
 Demek ki $G/G'$, $G$'nin en büyük değişmeli bölümüdür: üçüncü izomorfizma teoremine göre, değişmeli olan her $G/N$ bölümü onun bir bölümüdür. 3. maddeye göre $G$'den değişmeli bir gruba giden her dönüşüm $G/G'$ üzerinden ayrışır.

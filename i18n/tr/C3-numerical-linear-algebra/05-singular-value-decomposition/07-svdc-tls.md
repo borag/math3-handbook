@@ -1,7 +1,7 @@
 ---
 title: Toplam en küçük kareler
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/07-svdc-tls.md
-source_hash: "efcd1d48"
+source_hash: "b62b6f8b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,9 +14,12 @@ $$ \min \bigl\lVert [\Delta A, \; \Delta b] \bigr\rVert_F \quad \text{şu koşul
 Kısıtı en küçük düzeltmeyle sağlayan bir $x$ vektörü, bir toplam en küçük kareler çözümüdür ve $x_{\mathrm{TLS}}$ ile gösterilir.
 :::
 
+::: lean def:svdc-tls
+:::
+
 $C = [A, \; b]$ ($m \times (n + 1)$ boyutlu) ve $\Delta C = [\Delta A, \; \Delta b]$ yazın. Kısıt, $z = (x, -1)$ için $(C + \Delta C) z = 0$ demektir. Yani $C$'ye en yakın olan ve son elemanı 0 olmayan bir sıfır uzayı vektörü bulunan matrisi ararız. @thm:eckart-young gereğince rankı $n$ olan en yakın matris, $C$'nin son tekil üçlüsünden gelir.
 
-::: theorem thm:svdc-tls (Toplam en küçük karelerin çözümü)
+::: theorem thm:svdc-tls (Toplam en küçük karelerin çözümü) {lean="none: the proof needs the Eckart-Young theorem for the matrix [A, b] and the interlacing of the singular values of A and of [A, b], and Mathlib has neither"}
 $C = [A, \; b]$ matrisinin tekil değerleri $\sigma_1(C) \ge \dots \ge \sigma_{n + 1}(C)$ olsun. $v$, $C$'nin $\sigma_{n + 1}(C)$ için bir birim sağ tekil vektörü olsun ve bileşenleri $v_1, \dots, v_{n + 1}$ olsun. Eğer
 $$ \sigma_n(A) > \sigma_{n + 1}(C) , $$ {#eq:svdc-tls-cond}
 ise $v_{n + 1} \ne 0$ olur ve @eq:svdc-tls probleminin tek çözümü şudur:

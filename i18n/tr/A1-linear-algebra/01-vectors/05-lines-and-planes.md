@@ -1,7 +1,7 @@
 ---
 title: Doğrular ve düzlemler
 source: content/A1-linear-algebra/01-vectors/05-lines-and-planes.md
-source_hash: "18455ffc"
+source_hash: "65621d90"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \{\, \mathbf{p} + t\mathbf{d} : t \in \mathbb{R} \,\} . $$
 $\mathbf{x} = \mathbf{p} + t\mathbf{d}$ formülü, doğrunun bir [parametrik denklem]{.idx}idir ve $t$ bu denklemin [parametre]{.idx}sidir.
 :::
 
+::: lean def:line
+:::
+
 Orijinden geçen ve $\mathbf{d}$ yönündeki doğru, @sec:linear-combinations kısmındaki gibi $\operatorname{span}(\mathbf{d})$ kümesidir. Diğer her doğru, $\mathbf{p}$ kadar orijinden uzağa taşınmış bir germedir. Bir doğrunun birçok parametrik denklemi vardır: doğrunun her noktası $\mathbf{p}$ olarak, $\mathbf{d}$'nin sıfırdan farklı her katı da yön olarak kullanılabilir.
 
 Tekne doğrusunun okul biçimi tek bir denklemdir. $(x, y) = (1 + 2t, 3 - t)$ noktası her $t$ için $x + 2y = 1 + 2t + 6 - 2t = 7$ denklemini sağlar. Sol tarafı bir iç çarpım olarak okuyun: $x + 2y = (1, 2) \cdot (x, y)$. $(1, 2)$ vektörü $(2, -1)$ yönüne ortogonaldir, çünkü $2 - 2 = 0$. Demek ki denklem, doğrunun $(1, 2) \cdot \mathbf{x} = 7$ olan $\mathbf{x}$ noktalarının kümesi olduğunu söyler.
@@ -30,6 +33,9 @@ Uzayda bu türden bir denklem bir düzlem verir. Bir masa tablasını ve üzerin
 $\mathbf{n}$, $\mathbb{R}^3$ içinde $\mathbf{n} \neq \mathbf{0}$ olan bir vektör ve $c$ bir gerçek sayı olsun. $\mathbf{n} \cdot \mathbf{x} = c$ denklemiyle verilen **düzlem** (plane), şu kümedir:
 $$ \{\, \mathbf{x} \in \mathbb{R}^3 : \mathbf{n} \cdot \mathbf{x} = c \,\} . $$
 $\mathbf{n}$ vektörü düzlemin bir **normal vektör**ü (normal vector) ve $\mathbf{n} \cdot \mathbf{x} = c$ düzlemin bir [normal denklem]{.idx}idir.
+:::
+
+::: lean def:plane
 :::
 
 Koordinatlarla, $\mathbf{n} = (a, b, d)$ için denklem $ax + by + dz = c$ biçiminde okunur. Düzlemin iki noktası $\mathbf{x}$ ve $\mathbf{y}$ için $\mathbf{n} \cdot (\mathbf{x} - \mathbf{y}) = c - c = 0$ olur: düzlemin iki noktası arasındaki her ok $\mathbf{n}$'ye ortogonaldir.

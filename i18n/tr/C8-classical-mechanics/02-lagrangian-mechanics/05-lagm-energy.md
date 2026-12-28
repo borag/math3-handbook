@@ -1,7 +1,7 @@
 ---
 title: "Enerji"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/05-lagm-energy.md
-source_hash: "8f299d69"
+source_hash: "53fed447"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bölüm 1, kuvvetlerin bir potansiyeli olduğunda $T + U$'nun sabit olduğunu is
 
 ## Enerji fonksiyonu
 
-::: definition def:lagm-energy-function (Enerji fonksiyonu)
+::: definition def:lagm-energy-function (Enerji fonksiyonu) {lean="none: math3-lean has this definition for a configuration space that is an open set of a vector space, not yet for every manifold"}
 Bir $L$ Lagranjiyeninin enerji fonksiyonu, $TQ$ (ya da $TQ \times J$) üzerinde, her doğal haritada
 $$ E(q, v, t) = \sum_{i=1}^n v^i\frac{\partial L}{\partial v^i}(q, v, t) - L(q, v, t) $$ {#eq:lagm-energy}
 olan $E$ fonksiyonudur.
@@ -18,7 +18,7 @@ olan $E$ fonksiyonudur.
 
 Toplam, $s \mapsto L(p, sv, t)$'nin $s = 1$'deki türevidir. Bunun içinde koordinat yoktur, dolayısıyla $E$ her haritada aynı fonksiyondur.
 
-::: theorem thm:lagm-energy (Enerjinin korunumu)
+::: theorem thm:lagm-energy (Enerjinin korunumu) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 $(Q, L)$'nin her hareketi boyunca
 $$ \frac{d}{dt}E(q, q', t) = -\frac{\partial L}{\partial t}(q, q', t) . $$ {#eq:lagm-energy-rate}
 Demek ki $L$, $t$'ye bağlı değilse $E$ her hareket boyunca sabittir. Ayrıca $W$ matrisi $TQ$ üzerinde tersinirse, $E$, @prop:lagm-second-order-field önermesindeki $Z$ alanının bir [[first-integral|ilk integralidir]].

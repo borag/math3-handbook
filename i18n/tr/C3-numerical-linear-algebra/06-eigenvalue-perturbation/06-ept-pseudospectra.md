@@ -1,7 +1,7 @@
 ---
 title: Sözde spektrumlar
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/06-ept-pseudospectra.md
-source_hash: "7309ec3a"
+source_hash: "bd3b0e37"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,10 @@ $(z I - A)^{-1}$ matrisi, $A$'nın $z$ noktasındaki rezolventidir. Özdeğerler
 $\varepsilon > 0$ olsun. $\Lambda_\varepsilon(A)$ ile gösterilen **sözde spektrum** (pseudospectrum) ya da $\varepsilon$-sözde spektrum, $\lVert (z I - A)^{-1} \rVert > 1 / \varepsilon$ koşulunu sağlayan $z \in \mathbb{C}$ sayılarının kümesidir.
 :::
 
-::: theorem thm:ept-pseudospectra (Üç denk tanım)
+::: lean def:ept-pseudospectrum
+:::
+
+::: theorem thm:ept-pseudospectra (Üç denk tanım) {lean="none: the second set needs the smallest singular value of zI - A and the third the 2-norm of the perturbation, and Mathlib has no ordered singular values"}
 $\varepsilon > 0$ için şu kümeler eşittir:
 
 1. $\Lambda_\varepsilon(A) = \{ z : \lVert (z I - A)^{-1} \rVert > 1 / \varepsilon \}$;
@@ -34,7 +37,7 @@ Tersine, $u$ ve $v$ birim vektörler olmak üzere $\sigma = \sigma_{\min}(z I - 
 
 $z I - A$ matrisinin en küçük tekil üçlüsü, $z$'yi bir özdeğer yapan en küçük pertürbasyonu verir. Bu pertürbasyonun rankı birdir. Kümeler açıktır ve her bileşen bir özdeğer içerir (@exr:ept-pseudospectra-components).
 
-::: proposition prop:ept-normal-pseudospectra (Normal matrislerin sözde spektrumları)
+::: proposition prop:ept-normal-pseudospectra (Normal matrislerin sözde spektrumları) {lean="none: the second and third parts need the 2-norm of the resolvent through an eigenbasis and the condition number of V in the 2-norm, and Mathlib has no such bound"}
 Her $A$ için $\Lambda_\varepsilon(A)$, özdeğerler çevresindeki $\varepsilon$ yarıçaplı açık disklerin birleşimini içerir. $A$ normal ise bu birleşime eşittir. $A = V \Lambda V^{-1}$ ise $\varepsilon \kappa(V)$ yarıçaplı disklerin birleşiminde kalır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Doğrusal dönüşümler
 source: content/A1-linear-algebra/06-linear-maps/01-maps-and-examples.md
-source_hash: "429c92bb"
+source_hash: "101955f2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ T(c_1\mathbf{v}_1 + \dots + c_n\mathbf{v}_n) = c_1\,T\mathbf{v}_1 + \dots + c
 
 ::: proof
 @prop:scalar-rules gereğince $V$ içinde $\mathbf{0} = 0\mathbf{0}$ olur, dolayısıyla $T\mathbf{0} = T(0\mathbf{0}) = 0\,T\mathbf{0} = \mathbf{0}$ elde edilir. Burada $W$ içinde yine @prop:scalar-rules kullanılır. Aynı biçimde $-\mathbf{v} = (-1)\mathbf{v}$ olduğundan $T(-\mathbf{v}) = (-1)T\mathbf{v} = -T\mathbf{v}$ olur. @eq:linear-combination-map için $n$ üzerinden tümevarım kullanırız. $n = 1$ için bu, doğrusallığın ikinci kuralıdır. $n > 1$ için birinci kural son terimi ayırır: $T(\sum_{i<n} c_i\mathbf{v}_i + c_n\mathbf{v}_n) = T(\sum_{i<n} c_i\mathbf{v}_i) + T(c_n\mathbf{v}_n)$. Tümevarım birinci parçayı $\sum_{i<n} c_i\,T\mathbf{v}_i$ biçimine, ikinci kural da ikinci parçayı $c_n\,T\mathbf{v}_n$ biçimine getirir.
+:::
+
+::: lean prop:linear-map-rules
 :::
 
 Demek ki bir doğrusal dönüşüm her doğrusal bileşimi, görüntülerin aynı bileşimine gönderir. Bölümün tamamının kullandığı özellik budur. $T\mathbf{0} = \mathbf{0}$ testi, bir dönüşümün doğrusal olmadığını görmenin de hızlı bir yoludur.
@@ -77,6 +80,9 @@ $T \colon V \to W$ ve $S \colon W \to U$ doğrusal ise $S \circ T$ doğrusaldır
 $V$'nin $\mathbf{u}$, $\mathbf{v}$ vektörleri için, önce $T$'nin sonra $S$'nin doğrusallığı gereğince $S(T(\mathbf{u} + \mathbf{v})) = S(T\mathbf{u} + T\mathbf{v}) = S(T\mathbf{u}) + S(T\mathbf{v})$ olur. Aynı biçimde $S(T(c\mathbf{v})) = S(c\,T\mathbf{v}) = c\,S(T\mathbf{v})$.
 :::
 
+::: lean prop:composition-linear
+:::
+
 Matris dönüşümleri için @thm:product-composition, $A \circ B$'nin $AB$ dönüşümü olduğunu söyler. Başka uzaylarda bileşke yeni dönüşümler verir. $\mathcal{P}_n$ üzerinde $DJ$ bileşkesi birim dönüşümdür, çünkü $\int_0^x p$ ifadesinin türevi $p$'dir. Öbür sıra öyle değildir: $JD$, $p$'yi $p - p(0)$'a gönderir ve $JD(1 + x) = x$ olur. Doğrusal dönüşümlerin bileşkesi birleşmelidir, çünkü herhangi dönüşümlerin bileşkesi birleşmelidir, ama değişmeli değildir.
 
 Doğrusal dönüşümler toplanabilir ve sayılarla çarpılabilir. $S, T \colon V \to W$ için $S + T$ toplamı $\mathbf{v} \mapsto S\mathbf{v} + T\mathbf{v}$ dönüşümüdür ve $cT$, $\mathbf{v} \mapsto c\,T\mathbf{v}$ dönüşümüdür. İkisi de doğrusaldır ve bu işlemlerle $V$'den $W$'ye giden doğrusal dönüşümler bir vektör uzayı oluşturur. Bu uzayı $\mathcal{L}(V, W)$ ile yazarız. Sıfır vektörü, sıfır dönüşümüdür. @exr:space-of-maps bu uzayın boyutunu bulur.
@@ -91,6 +97,9 @@ $\mathbf{v}_1, \dots, \mathbf{v}_n$ vektörleri $V$'nin bir tabanı olsun ve $\m
 
 ::: proof
 @prop:unique-combination gereğince $V$'nin her $\mathbf{v}$ vektörü, tek bir $c_i$ sayı listesi için $c_1\mathbf{v}_1 + \dots + c_n\mathbf{v}_n$ olur. $T\mathbf{v} = c_1\mathbf{w}_1 + \dots + c_n\mathbf{w}_n$ olarak tanımlayın. O zaman $T\mathbf{v}_i = \mathbf{w}_i$ olur, çünkü $\mathbf{v}_i$ vektörünün $i$. yerdeki katsayısı 1, diğer yerlerde 0'dır. $\mathbf{u} = \sum a_i\mathbf{v}_i$ ve $\mathbf{v} = \sum c_i\mathbf{v}_i$ ise $\mathbf{u} + \mathbf{v} = \sum (a_i + c_i)\mathbf{v}_i$ olur, dolayısıyla $T(\mathbf{u} + \mathbf{v}) = \sum (a_i + c_i)\mathbf{w}_i = T\mathbf{u} + T\mathbf{v}$. Aynı biçimde $T(c\mathbf{v}) = c\,T\mathbf{v}$, yani $T$ doğrusaldır. $S$, $S\mathbf{v}_i = \mathbf{w}_i$ olan ikinci bir doğrusal dönüşümse @eq:linear-combination-map gereğince her $\mathbf{v}$ için $S\mathbf{v} = \sum c_i\,S\mathbf{v}_i = \sum c_i\mathbf{w}_i = T\mathbf{v}$ olur, yani $S = T$.
+:::
+
+::: lean prop:map-from-basis
 :::
 
 Taban her iki yarıda da gereklidir. $\mathbf{v}_i$ vektörleri $V$'yi germezse onların üzerindeki değerler $T$'yi belirlemez. Bağımlıysalar değerler serbestçe seçilemez: $\mathbf{v}_2 = 2\mathbf{v}_1$ için bir doğrusal dönüşümde $T\mathbf{v}_2 = 2\,T\mathbf{v}_1$ olmalıdır.

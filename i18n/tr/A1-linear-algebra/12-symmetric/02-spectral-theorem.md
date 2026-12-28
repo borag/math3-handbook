@@ -1,7 +1,7 @@
 ---
 title: Spektral teorem
 source: content/A1-linear-algebra/12-symmetric/02-spectral-theorem.md
-source_hash: "c1ee97ec"
+source_hash: "ddb36d4f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ortogonal matris (@def:orthogonal-matrix), sütunları ortonormal olan bir kare 
 Bir $A$ kare matrisinin **spektral ayrışım**ı (spectral decomposition), $Q$ ortogonal ve $\Lambda$ köşegen olmak üzere
 $$ A = Q\Lambda Q^{\mathsf T} $$
 biçimindeki bir ayrışımdır. $\Lambda$'nın köşegen elemanları $\lambda_1, \dots, \lambda_n$, $A$'nın özdeğerleridir. $Q$'nun sütunları $\mathbf{q}_1, \dots, \mathbf{q}_n$ ise ortonormal özvektörlerdir: $A\mathbf{q}_k = \lambda_k\mathbf{q}_k$.
+:::
+
+::: lean def:spectral-decomposition
 :::
 
 Son cümle $AQ = Q\Lambda Q^{\mathsf T}Q = Q\Lambda$ eşitliğinden çıkar: $AQ$'nun $k$. sütunu $A\mathbf{q}_k$, $Q\Lambda$'nın $k$. sütunu ise $\lambda_k\mathbf{q}_k$'dir. Tersine, $n$ ortonormal özvektörü $Q$'nun sütunları yapınca $AQ = Q\Lambda$ olur ve dolayısıyla $A = Q\Lambda Q^{\mathsf T}$ bulunur. Spektral ayrışım, Bölüm 8'deki $A = S\Lambda S^{-1}$ köşegenleştirmesinin, özvektörler matrisinin ortogonal olduğu ve bu yüzden tersinin devriğine eşit olduğu durumudur.
@@ -65,6 +68,9 @@ Her $P_k = \mathbf{q}_k\mathbf{q}_k^{\mathsf T}$ simetriktir, rankı 1'dir, $P_k
 
 ::: proof
 Sütunları $\mathbf{c}_k$ olan $n \times n$ bir matrisle satırları $\mathbf{r}_k^{\mathsf T}$ olan $n \times n$ bir matrisin çarpımı, Bölüm 3'teki çarpımın sütun çarpı satır biçimine göre $\sum_k \mathbf{c}_k\mathbf{r}_k^{\mathsf T}$'dir. $\mathbf{c}_k = \lambda_k\mathbf{q}_k$ ve $\mathbf{r}_k = \mathbf{q}_k$ ile bu, ilk formüldür. İkincisi için bunu $\mathbf{x}$'e uygulayın ve $\mathbf{q}_k^{\mathsf T}\mathbf{x} = \mathbf{q}_k \cdot \mathbf{x}$ kullanın. Sonra $P_jP_k = \mathbf{q}_j(\mathbf{q}_j^{\mathsf T}\mathbf{q}_k)\mathbf{q}_k^{\mathsf T}$ olur ve $\mathbf{q}_j^{\mathsf T}\mathbf{q}_k$, $j = k$ için 1, aksi durumda 0'dır. $P_k$'lerin toplamı $QIQ^{\mathsf T} = I$'dır.
+:::
+
+::: lean prop:spectral-sum
 :::
 
 $P_k$ matrisi $\mathbf{x}$'i $(\mathbf{q}_k \cdot \mathbf{x})\mathbf{q}_k$'ye gönderir; bu, $\mathbf{x}$'in $\mathbf{q}_k$ doğrusu üzerine Bölüm 1'deki ortogonal izdüşümüdür. Böylece @eq:spectral-sum, $A$'nın nasıl etki ettiğini söyler: $\mathbf{x}$'i özvektör doğruları boyunca parçalara ayırın, her parçayı özdeğeriyle uzatın ve toplayın. @fig:spectral-rank-one bunu @fig:symmetric-opening içindeki $S$ matrisi için yapıyor.

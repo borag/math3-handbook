@@ -1,7 +1,7 @@
 ---
 title: Rayleigh bölümü ve Jacobi yöntemi
 source: content/A1-linear-algebra/12-symmetric/06-rayleigh.md
-source_hash: "ea06b9a1"
+source_hash: "65633ff0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $\mathbf{x}^{\mathsf T}A\mathbf{x}$ enerjisi, $\mathbf{x}$'in uzunluğuyla birli
 ::: definition def:rayleigh-quotient (Rayleigh bölümü)
 Simetrik bir $A$ matrisinin $\mathbf{x} \neq \mathbf{0}$ vektöründeki **Rayleigh bölümü** (Rayleigh quotient) şu sayıdır:
 $$ R(\mathbf{x}) = \frac{\mathbf{x}^{\mathsf T}A\mathbf{x}}{\mathbf{x}^{\mathsf T}\mathbf{x}} . $$
+:::
+
+::: lean def:rayleigh-quotient
 :::
 
 Bir özvektörde $A\mathbf{q} = \lambda\mathbf{q}$ olduğundan $R(\mathbf{q}) = \lambda\,\mathbf{q}^{\mathsf T}\mathbf{q}/\mathbf{q}^{\mathsf T}\mathbf{q} = \lambda$ bulunur. Özvektörlerin arasında $R$, özdeğerler arasındaki değerleri alır.

@@ -1,7 +1,7 @@
 ---
 title: "Liouville ve Arnold teoremi"
 source: content/C8-classical-mechanics/10-liouville-arnold/05-larn-theorem.md
-source_hash: "d1e56ff7"
+source_hash: "93a3e903"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Teorem
 
-::: theorem thm:larn-liouville-arnold (Liouville-Arnold teoremi)
+::: theorem thm:larn-liouville-arnold (Liouville-Arnold teoremi) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $(N, \omega)$, $2n$ boyutlu bir simplektik manifold, $F_1, \dots, F_n$, $H$'nin involüsyondaki integralleri ve $\mathcal{T}$, bir $M_f$ seviye kümesinin kompakt bir regüler bileşeni olsun.
 
 1. $\mathcal{T}$ gömülü bir altmanifolddur, $H$'nin akışı altında değişmezdir ve $T^n$ toruna difeomorftur.
@@ -37,6 +37,9 @@ $\nu_j$ sayıları torun frekanslarıdır. Açıların seçimine bağlıdırlar.
 Bir $x(t)$ hareketi, $T^m$ toru üzerinde sürekli bir $u$ dönüşümüyle
 $$ x(t) = u(\nu_1t, \dots, \nu_mt) , \qquad t \in \mathbb{R} , $$ {#eq:larn-quasi-periodic}
 eşitliğini sağlıyorsa ona frekansları $\nu_1, \dots, \nu_m$ olan bir **yarı periyodik hareket** (quasi-periodic motion) denir. $z \ne 0$ olan bütün $z \in \mathbb{Z}^n$'ler için $\langle z, \nu\rangle \ne 0$ ise $\nu \in \mathbb{R}^n$ vektörü rezonanssızdır. Aksi hâlde rezonanslıdır.
+:::
+
+::: lean def:larn-quasi-periodic
 :::
 
 Demek ki bir değişmez tor üzerindeki bütün hareketler yarı periyodiktir. Bu kitapta periyodik hareketler, $m = 1$ olan özel bir durumdur.
@@ -69,6 +72,9 @@ $$ \lvert A_T(u)\rvert = \left\lvert\frac{e^{iT\langle z, \nu\rangle} - 1}{iT\la
 İki taraf da $u$'ya göre doğrusaldır, dolayısıyla iddia böyle fonksiyonların bütün sonlu toplamları için geçerlidir. Bu toplamlar, kompakt tor üzerindeki sürekli fonksiyonların bir karmaşık cebirini oluşturur. Cebir $1$'i içerir, noktaları ayırır ve eşlenik alma altında kapalıdır. @thm:sw-complex gereğince $C(T^n, \mathbb{C})$'de yoğundur. $u$ ve $\varepsilon > 0$ verilsin; her yerde $\lvert u - w\rvert \le \varepsilon$ olan bir $w$ toplamı seçin. O zaman $\lvert A_T(u) - A_T(w)\rvert \le \varepsilon$ ve $\lvert\bar u - \bar w\rvert \le \varepsilon$'dur. Demek ki yeterince büyük bütün $T$'ler ve bütün $\varphi$'ler için $\lvert A_T(u) - \bar u\rvert \le 3\varepsilon$'dur.
 
 Bir yörünge bir $V \ne \varnothing$ açık kümesiyle kesişmiyorsa, $V$'nin dışında $0$ ve içinde bir yerde pozitif olan sürekli bir $u \ge 0$ alın. Zaman ortalaması bütün $T$'ler için $0$'dır, ama $\bar u > 0$'dır. Bu bir çelişkidir.
+:::
+
+::: lean prop:larn-weyl
 :::
 
 Akışlar yerine diziler için böyle ortalamalar, Weyl'in eşit dağılım teoreminin konusudur [@weyl1916]. $z \ne 0$ ile $\langle z, \nu\rangle = 0$ ise $2\pi$ modülünde $\langle z, \varphi\rangle$ fonksiyonu her yörünge üzerinde sabittir. Demek ki hiçbir yörünge yoğun değildir ve ifade $u = e^{i\langle z, \varphi\rangle}$ için bozulur. İspat, bütün $u$'lar için bir hız vermez. Bir $\lvert\langle z, \nu\rangle\rvert$ küçük olduğunda @eq:larn-weyl-rate sınırı zayıftır. Bu küçük bölenler @sec:kam-small-divisors kısmında geri döner; orada @def:kam-diophantine onları alttan sınırlar.

@@ -1,7 +1,7 @@
 ---
 title: Boyut
 source: content/A1-linear-algebra/05-dimension/04-dimension-of-a-space.md
-source_hash: "82184a30"
+source_hash: "98d277df"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathbf{u}_1, \dots, \mathbf{u}_m$ ve $\mathbf{w}_1, \dots, \mathbf{w}_n$, bir 
 
 ::: proof
 $\mathbf{u}_i$ vektörleri bağımsızdır ve $\mathbf{w}_j$ vektörlerinin germesinde yer alır. Bu germe $V$'dir. Bu yüzden @thm:exchange gereğince $m \le n$ olur. İki tabanın rolleri değiştirilerek yapılan aynı akıl yürütme $n \le m$ verir.
+:::
+
+::: lean thm:dimension-well-defined
 :::
 
 ::: definition def:dimension (Boyut)
@@ -50,6 +53,9 @@ $W$, sonlu boyutlu bir $V$ uzayının alt uzayı olsun. O zaman $W$ sonlu boyutl
 @sec:bases, $W$'nin sonlu boyutlu olduğunu gösterdi. $W$'nin bir tabanı $V$ içinde bağımsız bir listedir. Bu yüzden @thm:basis-exists gereğince $V$'nin bir tabanına tamamlanır. Böylece $\dim W \le \dim V$ olur. $\dim W = \dim V$ ise tamamlama hiçbir vektör eklemez. Yani $W$'nin tabanı $V$'yi gerer ve $W = V$ olur.
 :::
 
+::: lean prop:subspace-dimension
+:::
+
 @rem:subspaces-of-r3, $\mathbb{R}^3$'ün o zaman bildiğimiz alt uzaylarını sıraladı: $\{\mathbf{0}\}$, $\mathbf{0}$'dan geçen doğrular ve düzlemler, bir de $\mathbb{R}^3$. Şimdi başka alt uzay olmadığını biliyoruz. $\mathbb{R}^3$'ün bir alt uzayının boyutu 0, 1, 2 ya da 3'tür. Boyutu 1 olan alt uzay, sıfırdan farklı bir vektörün germesidir, yani bir doğrudur. Boyutu 2 olan alt uzay, iki bağımsız vektörün germesidir, yani bir düzlemdir. Boyutu 3 olan alt uzay, @prop:subspace-dimension gereğince $\mathbb{R}^3$'tür. @fig:subspace-lattice dört türün bir zincirini gösteriyor.
 
 ::: figure fig:subspace-lattice {fig=a1-subspace-lattice width=0.95}
@@ -69,6 +75,9 @@ $\dim V = n$ olsun ve $\mathbf{v}_1, \dots, \mathbf{v}_n$, $V$'nin $n$ vektörü
 
 ::: proof
 1\. madde için @thm:basis-exists ile listeyi bir tabana tamamlayın. @thm:dimension-well-defined gereğince taban $n$ vektörlüdür, bu yüzden tamamlama hiçbir vektör eklemez ve liste bir tabandır. 2. madde için @thm:basis-exists gereğince liste bir taban içerir. Bu tabanda $n$ vektör vardır, yani taban listenin tamamıdır.
+:::
+
+::: lean cor:n-vectors-basis
 :::
 
 @thm:exchange ile birlikte bu, $n$ boyutlu bir uzay için üç kural verir. $n$'den fazla vektör bağımlıdır. $n$'den az vektör uzayı germez. Tam olarak $n$ vektör, bağımsızsa ya da geriyorsa bir tabandır. $\mathbb{R}^n$ için üçüncü kural, @thm:invertible-elementary teoreminin bir kısmını yineler: bir kare $A$ matrisinin $n$ sütunu bağımsızsa $A$ tersinirdir ve bu yüzden $A\mathbf{x} = \mathbf{b}$ denkleminin her $\mathbf{b}$ için bir çözümü vardır.

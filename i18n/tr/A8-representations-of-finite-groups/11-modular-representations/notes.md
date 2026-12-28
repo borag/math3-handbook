@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/A8-representations-of-finite-groups/11-modular-representations/notes.md
-source_hash: "cca6e9eb"
+source_hash: "ddf4c250"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Richard Brauer modüler temsil teorisini 1930'lardan başlayarak kurdu [@curtis1
 
 ## Buradan nereye
 
-A15 Sonlu Grup Teorisi blokları, eksiklik gruplarını ve Brauer'in ana teoremlerini ele alır.
+A26 Lie Tipi Sonlu Grupların Temsilleri blokları, eksiklik gruplarını ve Brauer'in ana teoremlerini ele alır.
 
 Mathlib'de [@mathlib2026] Maschke teoremi `MonoidAlgebra.Submodule.exists_isCompl`'dir; varsayımı `NeZero (Nat.card G : k)`'dir ve burada geçersiz olan tam olarak budur. $(x + y)^p = x^p + y^p$ özdeşliği `add_pow_char`, $\mathbb{Z}/p$'de $p = 0$ olması ise `ZMod.natCast_self`'tir. @prop:modr-cyclic-p, @thm:modr-number-simples, @thm:modr-cdc ve @thm:modr-defect-zero henüz Mathlib'de yoktur.
 

@@ -1,7 +1,7 @@
 ---
 title: "Devrelerden özyinelemelere"
 source: content/C6-signal-processing/05-z-transform/07-ztrf-bilinear.md
-source_hash: "e14b8662"
+source_hash: "65248210"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ sayılarıdır; bunlar $|s| = \Omega_c$ çemberinin sol yarısında $\frac{\pi}{
 
 Bir [[mobius-transformation|Möbius dönüşümü]], kararlı devrelerin yarı düzlemini kararlı özyinelemelerin birim diskine götürür. **Bilineer dönüşüm** (bilinear transform) $s$'nin yerine $\frac{z-1}{z+1}$ koyar.
 
-::: proposition prop:ztrf-bilinear (Bilineer dönüşüm)
+::: proposition prop:ztrf-bilinear (Bilineer dönüşüm) {lean="none: this library has only the inverse and the image of the disc, not the circle and the transfer function"}
 $z \ne -1$ için $\beta(z) = \dfrac{z - 1}{z + 1}$ olsun.
 
 (a) $\beta$, $\mathbb{C} \setminus \{-1\}$'den $\mathbb{C} \setminus \{1\}$'e, tersi $s \mapsto \frac{1+s}{1-s}$ olan bir birebir örten dönüşümdür. $|z| < 1$'i $\operatorname{Re} s < 0$'a, $-1$'i çıkarılmış çemberi sanal eksene, $|z| > 1$'i de $1$ noktası çıkarılmış $\operatorname{Re} s > 0$'a götürür. $z \to -1$ iken $|\beta(z)| \to \infty$ olur.
@@ -42,9 +42,6 @@ $z \ne -1$ için $\beta(z) = \dfrac{z - 1}{z + 1}$ olsun.
 (b) $|\omega| < \pi$ için $\beta(e^{i\omega}) = i\tan\frac\omega2$'dir.
 
 (c) $G = P/Q$, $\deg P \le \deg Q = N$ olan ve bütün kutupları $\operatorname{Re} s < 0$'da bulunan bir rasyonel fonksiyon olsun. O zaman $H(z) = G(\beta(z))$, en çok $N + 1$ filtre katsayısı ve en çok $N$ eski çıktısı olan kararlı bir özyinelemenin aktarım fonksiyonudur ve $|\omega| < \pi$ için $\hat h(\omega) = G(i\tan\frac\omega2)$'dir.
-:::
-
-::: lean prop:ztrf-bilinear
 :::
 
 İspat @exr:ztrf-bilinear alıştırmasıdır. $\operatorname{Re}\beta(z) = \frac{|z|^2 - 1}{|z + 1|^2}$ eşitliğinden başlar. Demek ki kararlılık korunur ve mertebe büyümez. $-\infty < \Omega < \infty$ ekseninin bütünü, her nokta bir kez olmak üzere, $-\pi < \omega < \pi$'ye gider, ama $\Omega = \tan\frac\omega2$ ile bükülür (@fig:ztrf-bilinear). $\Omega = \infty$ noktası $\omega = \pi$'ye gider. Bu yüzden $\omega_c$ kesim frekansı için $G$'yi $\Omega_c = \tan\frac{\omega_c}{2}$ ile tasarlayın.

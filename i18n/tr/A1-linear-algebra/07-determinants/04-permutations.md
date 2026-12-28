@@ -1,7 +1,7 @@
 ---
 title: Permütasyonlarla formül
 source: content/A1-linear-algebra/07-determinants/04-permutations.md
-source_hash: "6d411fc5"
+source_hash: "f40064ab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \operatorname{sgn} \sigma = (-1)^{N(\sigma)} . $$
 İşareti $1$ ise permütasyona [çift]{.idx}, $-1$ ise [tek]{.idx} denir.
 :::
 
+::: lean def:permutation-sign
+:::
+
 Birim permütasyonun hiç inversiyonu yoktur ve çifttir. Permütasyonu, üst satırdaki $1, \dots, n$ sayılarından alt satırdaki $\sigma(1), \dots, \sigma(n)$ yerlerine giden $n$ ip olarak çizin. İki ip, ancak ve ancak çiftleri bir inversiyon olduğunda kesişir. Böylece işaret, kesişme sayısının çift mi tek mi olduğunu söyler. @fig:permutation-sign bunu $n = 3$ için gösteriyor.
 
 ::: figure fig:permutation-sign {fig=a1-permutation-sign width=1.0}
@@ -34,6 +37,9 @@ $\sigma(1), \dots, \sigma(n)$ listesinin iki elemanı yer değiştirirse permüt
 Önce iki eleman yan yana, $i$ ve $i + 1$ yerlerinde dursun. Bu iki yerin çifti, yer değiştirmeden önce ancak ve ancak sonra bir inversiyon değilse bir inversiyondur. Bütün öteki eleman çiftleri sıralarını korur. Böylece $N(\sigma)$ 1 değişir ve işaret değişir.
 
 Şimdi elemanlar $i < j$ yerlerinde dursun ve $k = j - i$ olsun. $i$ yerindeki elemanı komşularının üzerinden geçirerek, komşularla $k$ yer değiştirmeyle sağa taşıyın. Eleman $j$ yerine iner ve $j$ yerindeki eleman şimdi $j - 1$ yerindedir. Bu elemanı komşularla $k - 1$ yer değiştirmeyle sola, $i$ yerine taşıyın. Öteki elemanlar yerlerine döndü. Komşularla $2k - 1$ yer değiştirme yapıldı, bu bir tek sayıdır, yani işaret tek sayıda kez değişti.
+:::
+
+::: lean lem:sign-exchange
 :::
 
 Demek ki $\sigma(1), \dots, \sigma(n)$ listesini yer değiştirmelerle $1, \dots, n$ biçimine sıralamanın her yolu, $\sigma$ çiftse çift sayıda, $\sigma$ tekse tek sayıda yer değiştirme ister.
@@ -73,6 +79,9 @@ Her kare $A$ matrisi için $\det A^{\mathsf T} = \det A$.
 
 ::: proof
 $A^{\mathsf T}$ için @eq:det-formula içindeki $\sigma$ terimi $\operatorname{sgn} \sigma \; a_{\sigma(1)1} \cdots a_{\sigma(n)n}$ ifadesidir. Çarpanlarını satırlarının sırasına koyun. $i$. satırdan gelen çarpan $a_{i\tau(i)}$ olur, burada $\tau$ [ters permütasyon]{.idx}dur: $\sigma(j) = i$ olduğunda $\tau(i) = j$. Böylece terim $\operatorname{sgn} \sigma \; a_{1\tau(1)} \cdots a_{n\tau(n)}$ olur. $j < l$ yer çifti, ancak ve ancak $\sigma(l) < \sigma(j)$ değer çifti $\tau$ için bir inversiyon olduğunda $\sigma$ için bir inversiyondur. Böylece $\sigma$ ve $\tau$ aynı sayıda inversiyona ve aynı işarete sahiptir. $\sigma$ bütün permütasyonlar üzerinden geçerken $\tau$ da geçer. $A^{\mathsf T}$ için toplam, $A$ için toplamdır.
+:::
+
+::: lean prop:det-transpose
 :::
 
 Böylece satırlarla ilgili her önerme sütunlar için de geçerlidir. Determinant her sütunda doğrusaldır ve iki sütun eşit olduğunda ya da bir sütun sıfır olduğunda 0'dır. İki sütunun yer değiştirmesi işareti değiştirir, bir sütunun bir katını başka bir sütuna eklemek hiçbir şeyi değiştirmez. @sec:volume kısmındaki alan, ayrıtların satırlar mı sütunlar mı olduğuna aldırmaz.

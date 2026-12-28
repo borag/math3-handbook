@@ -1,7 +1,7 @@
 ---
 title: Yörüngeler ve sabitleyenler
 source: content/A3-groups/04-group-actions/02-act-orbits.md
-source_hash: "b92e18e0"
+source_hash: "e9171b41"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,12 +20,18 @@ $$ G \cdot x = \{ g \cdot x : g \in G \} $$
 Bu küme, $G$'nin bir elemanının $x$'i götürdüğü noktalardan oluşur.
 :::
 
+::: lean def:act-orbit
+:::
+
 ::: proposition prop:act-orbits-partition (Yörüngeler bir bölüntü oluşturur)
 $G$, $X$ üzerinde etki etsin. Bir $g \in G$ için $y = g \cdot x$ olduğunda $x \sim y$ diyen bağıntı bir [[equivalence-relation|denklik bağıntısı]]dır ve sınıfları yörüngelerdir. Böylece yörüngeler $X$'in bir [[partition|bölüntü]]sünü oluşturur: her nokta tek bir yörüngede yer alır.
 :::
 
 ::: proof
 Bağıntı yansıyandır, çünkü $x = e \cdot x$. Simetriktir: $y = g \cdot x$ ise $x = g^{-1} \cdot y$. Geçişkendir: $y = g \cdot x$ ve $z = h \cdot y$ ise $z = (hg) \cdot x$. $x$'in sınıfı, bütün $g \cdot x$ noktalarının kümesidir, yani $G \cdot x$ yörüngesidir. Bir denklik bağıntısının sınıfları bir bölüntü oluşturur (@thm:equivalence-partition).
+:::
+
+::: lean prop:act-orbits-partition
 :::
 
 İspat, bir grubun her kuralını bir kez kullanır: yansıyan olması için birim eleman, simetrik olması için ters elemanlar, geçişken olması için çarpımlar. Bir alt grubun yan kümeleri özel bir durumdur. $H$ alt grubu $G$ üzerinde $h \cdot x = xh^{-1}$ ile etki eder (@pit:act-right-multiplication) ve $x$'in yörüngesi $xH$ sol yan kümesidir. Böylece @prop:act-orbits-partition, @prop:cos-cosets-partition önermesini yeniden ispatlar.
@@ -36,6 +42,9 @@ Bağıntı yansıyandır, çünkü $x = e \cdot x$. Simetriktir: $y = g \cdot x$
 $G$, $X$ üzerinde etki etsin ve $x \in X$ olsun. $x$'in **sabitleyen**i (stabilizer) şu kümedir:
 $$ G_x = \{ g \in G : g \cdot x = x \} $$
 Bu küme, $x$'i sabit bırakan elemanlardan oluşur.
+:::
+
+::: lean def:act-stabilizer
 :::
 
 ::: proposition prop:act-stabilizer-subgroup (Sabitleyenler alt gruptur)
@@ -50,6 +59,9 @@ $G$, $X$ üzerinde etki etsin. O zaman:
 2. Bu maddenin ispatı @exr:act-stabilizer-conjugate alıştırmasına bırakılmıştır.
 :::
 
+::: lean prop:act-stabilizer-subgroup
+:::
+
 Demek ki aynı yörüngedeki noktaların sabitleyenleri eşleniktir. Farklı yörüngelerdeki noktaların sabitleyenleri, sonraki örneklerin gösterdiği gibi, farklı gruplar olabilir.
 
 ::: definition def:act-fixed-points (Sabit noktalar ve geçişli etkiler)
@@ -57,6 +69,9 @@ $G$, $X$ üzerinde etki etsin.
 
 1. $g \in G$ için $g$'nin **sabit noktalar kümesi** (fixed-point set) $X^g = \{ x \in X : g \cdot x = x \}$ kümesidir. $G$'nin her elemanının sabit bıraktığı noktaların kümesi $X^G$'dir.
 2. Yalnızca bir yörünge varsa, yani her $x, y \in X$ için $g \cdot x = y$ olan bir $g \in G$ varsa, etkiye **geçişli** (transitive) denir.
+:::
+
+::: lean def:act-fixed-points
 :::
 
 Bir $x$ noktası, ancak ve ancak yörüngesi $\{x\}$ ise, yani $G_x = G$ ise $X^G$ içinde yer alır. Etkinin çekirdeği, bütün sabitleyenlerin kesişimidir.

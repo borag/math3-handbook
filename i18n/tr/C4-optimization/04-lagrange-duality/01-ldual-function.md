@@ -1,7 +1,7 @@
 ---
 title: Dual fonksiyon
 source: content/C4-optimization/04-lagrange-duality/01-ldual-function.md
-source_hash: "4b08b86b"
+source_hash: "6634c51c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ q(\lambda, \nu) = \inf_{x \in D} \mathcal{L}(x, \lambda, \nu) , \qquad \lambd
 Bu fonksiyon $-\infty$ değerini alabilir.
 :::
 
+::: lean def:ldual-dual-function
+:::
+
 İnfimum, hiçbir kısıt olmadan bütün $D$ üzerinden alınır. Kısıtlar yalnızca $\lambda_i$ ve $\nu_j$ fiyatları aracılığıyla işe girer. $q$ harfi, $g$ harfi kısıtlara kalsın diye seçilmiştir.
 
 ::: proposition prop:ldual-concave (Dual fonksiyon içbükeydir)
@@ -25,6 +28,9 @@ $f$, $g_i$ ve $h_j$ fonksiyonları ne olursa olsun, dual fonksiyon içbükeydir.
 
 ::: proof
 Sabit bir $x \in D$ için $(\lambda, \nu) \mapsto \mathcal{L}(x, \lambda, \nu)$ dönüşümü afindir. Dolayısıyla $-q$, $-\mathcal{L}(x, \cdot, \cdot)$ afin fonksiyonlarının supremumudur ve @prop:cvxf-supremum gereğince dışbükeydir.
+:::
+
+::: lean prop:ldual-concave
 :::
 
 @fig:ldual-dual-function içindeki resim bunu @eq:ldual-running için çizer. Olurlu ya da olurlu olmayan her $x$, bir $\lambda \mapsto f(x) + \lambda g(x)$ doğrusu verir ve $q$, bu doğruların hepsinin alt kenarıdır. $g(x) > 0$ olan bir nokta yükselen bir doğru, $g(x) < 0$ olan bir nokta alçalan bir doğru verir.
@@ -46,6 +52,9 @@ $$ q(\lambda, \nu) = \begin{cases} -\langle b, \nu \rangle & \text{eğer } c + A
 Kısıtlar, $\lambda_i$ çarpanlı $-x_i \le 0$ ve $\nu$ çarpanlı $Ax - b = 0$ kısıtlarıdır. Dolayısıyla
 $$ \mathcal{L}(x, \lambda, \nu) = \langle c, x \rangle - \langle \lambda, x \rangle + \langle \nu, Ax - b \rangle = -\langle b, \nu \rangle + \langle c + A^{\mathsf T} \nu - \lambda, x \rangle . $$
 $x$'in afin bir fonksiyonu $\mathbb{R}^n$ üzerinde yalnızca sabitse alttan sınırlıdır.
+:::
+
+::: lean prop:ldual-lp-dual
 :::
 
 *En küçük norm.* “$Ax = b$ kısıtıyla $\lVert x \rVert^2$ fonksiyonunu minimize edin” problemi için Lagrange fonksiyonu $\lVert x \rVert^2 + \langle \nu, Ax - b \rangle$, $x$'in dışbükey kuadratik bir fonksiyonudur. Gradyanı $2x + A^{\mathsf T} \nu$, $x = -\frac12 A^{\mathsf T} \nu$ noktasında sıfırdır, dolayısıyla
@@ -108,6 +117,9 @@ $$ q(\lambda, \nu) = -f^*(-A^{\mathsf T} \lambda - C^{\mathsf T} \nu) - \langle 
 $x$ içeren terimleri toplayın:
 $$ q(\lambda, \nu) = \inf_x \big( f(x) + \langle A^{\mathsf T} \lambda + C^{\mathsf T} \nu, x \rangle \big) - \langle b, \lambda \rangle - \langle d, \nu \rangle , $$
 ve $y = -A^{\mathsf T} \lambda - C^{\mathsf T} \nu$ için $\inf_x ( f(x) - \langle y, x \rangle ) = -f^*(y)$'dir.
+:::
+
+::: lean prop:ldual-conjugate-form
 :::
 
 Demek ki bir eşlenikler tablosu aynı zamanda bir dualler tablosudur. Herhangi bir norm ile “$Ax = b$ kısıtıyla $\lVert x \rVert$ fonksiyonunu minimize edin” problemi için normun eşleniği, @sec:cvxf-conjugate kısmındaki $\lVert \cdot \rVert_*$ dual normunun birim yuvarının gösterge fonksiyonudur. Dual fonksiyon, $\lVert A^{\mathsf T} \nu \rVert_* \le 1$ olduğunda $q(\nu) = -\langle b, \nu \rangle$, aksi hâlde $-\infty$'dur. $\nu$ yerine $-\nu$ yazarsanız dual problem “$\lVert A^{\mathsf T} \nu \rVert_* \le 1$ kısıtıyla $\langle b, \nu \rangle$ fonksiyonunu maksimize edin” biçimini alır.

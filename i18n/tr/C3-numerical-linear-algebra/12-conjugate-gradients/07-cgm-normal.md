@@ -1,7 +1,7 @@
 ---
 title: En küçük kareler için CG
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/07-cgm-normal.md
-source_hash: "e221d251"
+source_hash: "54590e8b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $A$, tam sütun rankına sahip gerçek bir $m \times n$ matris olsun ve $x_{\mat
 
 ## CGNR ve CGNE
 
-::: definition def:cgm-cgnr (CGNR)
+::: definition def:cgm-cgnr (CGNR) {lean="none: a definition of an algorithm by a change of the pseudocode of alg:cgm-cg"}
 @alg:cgm-cg algoritmasının $x_0 = 0$ noktasından $A^{\mathsf T} A x = A^{\mathsf T} b$ denklemine uygulanmasına **CGNR** ya da **CGLS** denir. Her $A^{\mathsf T} A p$ çarpımı $A^{\mathsf T} (A p)$ olarak hesaplanır ve $A^{\mathsf T} r_k$ yerine $r_k = b - A x_k$ artığı güncellenir.
 :::
 
@@ -28,7 +28,7 @@ dolayısıyla CGNR, artık normunu bu uzay üzerinde en küçük yapar. CGNE, $x
 
 Bunun bedeli koşul sayısıdır.
 
-::: proposition prop:cgm-cgnr-rate (CGNR'nin hızı)
+::: proposition prop:cgm-cgnr-rate (CGNR'nin hızı) {lean="none: it follows from the Chebyshev bound for CG, cor:cgm-kappa-bound, applied to A^T A, which is also not stated"}
 $\kappa = \kappa(A) = \sigma_{\max}(A)/\sigma_{\min}(A)$ olsun. O zaman CGNR şu eşitsizliği sağlar:
 $$ \lVert A (x_k - x_{\mathrm{LS}}) \rVert \le 2 \Bigl( \frac{\kappa - 1}{\kappa + 1} \Bigr)^{k} \lVert A x_{\mathrm{LS}} \rVert . $$
 :::
@@ -49,13 +49,13 @@ burada her $\mu_j, \nu_j > 0$, vektörü birim vektör yapacak biçimde seçilir
 $$ A V_k = U_{k + 1} B_k , $$ {#eq:cgm-gkl-relation}
 burada $B_k$, köşegeni $\mu_1, \dots, \mu_k$ olan ve onun altında $\nu_2, \dots, \nu_{k + 1}$ elemanlarını taşıyan $(k + 1) \times k$ boyutlu alt iki köşegenli matristir (@exr:cgm-lsqr-cgls).
 
-::: definition def:cgm-lsqr (LSQR)
+::: definition def:cgm-lsqr (LSQR) {lean="none: a definition of an algorithm by the Golub-Kahan bidiagonalization and Givens rotations, and Mathlib has neither"}
 $x_k = V_k y_k$ alan ve $y_k$'yi $\lVert \nu_1 e_1 - B_k y \rVert$ değerini en küçük yapacak biçimde seçen yönteme **LSQR** denir. LSQR bu küçük problemi, GMRES'in Bölüm 11'de yaptığı gibi, her adımda güncellenen Givens dönmeleriyle çözer.
 :::
 
 @eq:cgm-gkl-relation eşitliğinden ve $b = \nu_1 U_{k + 1} e_1$ ifadesinden $\lVert b - A V_k y \rVert = \lVert \nu_1 e_1 - B_k y \rVert$ bulunur. Yani LSQR, artık normunu $V_k$'nin gerdiği uzay üzerinde en küçük yapar.
 
-::: theorem thm:cgm-lsqr-cgls (LSQR ile CGLS aynıdır)
+::: theorem thm:cgm-lsqr-cgls (LSQR ile CGLS aynıdır) {lean="none: the statement compares LSQR and CGLS, def:cgm-lsqr and def:cgm-cgnr, which are algorithms in pseudocode and are not modelled in Lean"}
 $A$ tam sütun rankına sahip olsun ve iki süreç de $k$. adımdan önce durmasın. Kesin aritmetikte LSQR'nin ve CGLS'nin $k$. yaklaşık çözümleri eşittir: ikisi de $\mathcal{K}_k(A^{\mathsf T} A, A^{\mathsf T} b)$ üzerinde $\lVert b - A x \rVert$ değerini en küçük yapan tek vektördür.
 :::
 
@@ -113,7 +113,7 @@ for k := 0; k < maxIter; k++ {
 }
 ```
 
-Kayan noktalı aritmetikte yöntemler birbirinden ayrılır. @fig:cgm-lsqr, $\kappa(A) = 1000$ olan $100 \times 50$ boyutlu bir problemi LSQR ile, CGLS ile ve oluşturulmuş $A^{\mathsf T} A$ matrisi üzerinde CG ile çözer. Üçü, 60. adıma kadar $\%6$ içinde uyuşur. Hata $10^{-6}$'nın altına LSQR için 259. adımda, CGLS için 300. adımda, $A^{\mathsf T} A$ oluşturulduğunda ise 314. adımda iner. 400. adımda hatalar $8.6 \cdot 10^{-14}$, $2.7 \cdot 10^{-12}$ ve $1.8 \cdot 10^{-11}$'dir. $A^{\mathsf T} A$ matrisini oluşturmak, $A$ cinsinden problemde bulunmayan yuvarlama hataları getirir. Ortogonal adımlara sahip LSQR ise en az kaybeder.
+Kayan noktalı aritmetikte yöntemler birbirinden ayrılır. @fig:cgm-lsqr, $\kappa(A) = 1000$ olan $100 \times 50$ boyutlu bir problemi LSQR ile, CGLS ile ve oluşturulmuş $A^{\mathsf T} A$ matrisi üzerinde CG ile çözer. Üçü, 60. adıma kadar $\%10$ içinde uyuşur. Hata $10^{-6}$'nın altına LSQR için 260. adım, CGLS için 300. adım, $A^{\mathsf T} A$ oluşturulduğunda ise 310. adım civarında iner. 400. adımda hata LSQR için yaklaşık $10^{-13}$'tür, öteki ikisi için $10^{-12}$ ile $10^{-10}$ arasındadır. $A^{\mathsf T} A$ matrisini oluşturmak, $A$ cinsinden problemde bulunmayan yuvarlama hataları getirir. Ortogonal adımlara sahip LSQR ise en az kaybeder.
 
 ::: figure fig:cgm-lsqr {fig=c3-cgm-lsqr width=0.85}
 Tekil değerleri $10^{-3j/49}$ olan $100 \times 50$ boyutlu bir matris için LSQR'nin, CGLS'nin (kesikli çizgi) ve oluşturulmuş $A^{\mathsf T} A$ üzerinde CG'nin bağıl hatası $\lVert x_k - x_{\mathrm{LS}} \rVert / \lVert x_{\mathrm{LS}} \rVert$. Eğriler 60. adıma kadar uyuşur, sonra ayrılır.

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A3-groups/07-products/exercises.md
-source_hash: "fb5438ca"
+source_hash: "2af1b7df"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -68,6 +68,7 @@ $n = 2m$ olsun ve $m \geq 3$ tek sayı olsun. $D_n$ içinde $H = \langle r^2, s 
 ::: exercise exr:sdp-wreath-action {level=2}
 $G$ bir $X$ kümesi üzerinde etki etsin ve $H \leq S_n$ olsun. $(g, \sigma) \in G \wr H$ için ve $X$'in $i$ numaralı kopyasındaki bir $x$ noktası için şunu tanımlayın:
 $$ (g, \sigma) \cdot (i, x) = (\sigma(i), \ g_{\sigma(i)} \cdot x) . $$
+
 1. Bunun, $G \wr H$'nin $\{1, \dots, n\} \times X$ kümesi üzerindeki bir etki olduğunu gösterin.
 2. $G$'nin $X$ üzerindeki etkisi sadık ise bu etkinin de sadık olduğunu gösterin.
 3. $\mathbb{Z}/2 \wr S_n$ grubunun $S_{2n}$ içine gömüldüğünü çıkarın ve bunu `TestHyperoctahedral` testiyle karşılaştırın.

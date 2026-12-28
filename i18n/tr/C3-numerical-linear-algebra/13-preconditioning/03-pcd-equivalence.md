@@ -1,7 +1,7 @@
 ---
 title: Spektral denklik ve köşegen ölçekleme
 source: content/C3-numerical-linear-algebra/13-preconditioning/03-pcd-equivalence.md
-source_hash: "782301c3"
+source_hash: "bb3e6237"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $\kappa(M^{-1} A)$ değerini sınırlamak için özdeğerleri nadiren hesapları
 ::: definition def:pcd-spectral-equivalence (Spektral denklik)
 $A$ ve $M$, $n$ mertebeli simetrik pozitif tanımlı matrisler olsun. $0 < c_1 \le c_2$ sabitleri için şu eşitsizlikler sağlanıyorsa $A$ ile $M$'ye bu sabitlerle **spektral denk** (spectrally equivalent) denir:
 $$ c_1 \, x^{\mathsf T} M x \le x^{\mathsf T} A x \le c_2 \, x^{\mathsf T} M x \quad \text{şu değerlerin her biri için: } x \in \mathbb{R}^{n} . $$ {#eq:pcd-equivalence}
+:::
+
+::: lean def:pcd-spectral-equivalence
 :::
 
 Tek bir çift için bazı sabitler her zaman vardır. Tanım, ağ aralığıyla indekslenen bir $A_h$, $M_h$ ailesi için ve $c_1$ ile $c_2$ sabitleri $h$'ye bağlı olmadığında adını hak eder.
@@ -27,6 +30,9 @@ $$ \frac{x^{\mathsf T} A x}{x^{\mathsf T} M x} = \frac{y^{\mathsf T} \hat{A} y}{
 ve $x$ sıfırdan farklı bütün vektörleri dolaşırken $y$ de sıfırdan farklı bütün vektörleri dolaşır. Simetrik $\hat{A}$ matrisinin Rayleigh bölümü en küçük değeri $\lambda_{\min}(\hat{A})$'yı ve en büyük değeri $\lambda_{\max}(\hat{A})$'yı özvektörlerde alır. Yani @eq:pcd-equivalence ancak ve ancak $c_1 \le \lambda_{\min}(\hat{A})$ ve $\lambda_{\max}(\hat{A}) \le c_2$ ise sağlanır.
 :::
 
+::: lean thm:pcd-equivalence
+:::
+
 Örnek: $A$, $a_{\min} \le a(x, y) \le a_{\max}$ olan $-\nabla \cdot (a \nabla u)$ operatörünün 5 noktalı matrisinin $h^{2}$ katı olsun ve $a$ her ayrıtın orta noktasında alınsın. O zaman $x^{\mathsf T} A x$, $e$ ayrıtları üzerinden $a_e (x_i - x_j)^{2}$ terimlerinin toplamıdır; buna $a_e x_i^{2}$ sınır terimleri eklenir. $M$, $a = 1$ için olan matris ise her terim karşılaştırılır ve her $h$ için $\kappa(M^{-1} A) \le a_{\max} / a_{\min}$ olur. Laplace matrisi için hızlı bir çözücü, böyle her $A$ için bir ön koşullandırıcıdır.
 
 Örnek olmayan durum: @sec:pcd-incomplete kısmındaki eksik ayrışımlar, $h$'ye göre düzgün biçimde $A$ ile spektral denk değildir. $h$ küçüldükçe $\kappa$ değerleri büyür (@fig:pcd-kappa-h). Çok ızgaralı yöntem düzgün sabitler verir ve C10 Sayısal KDD bunu kurar.
@@ -35,7 +41,7 @@ ve $x$ sıfırdan farklı bütün vektörleri dolaşırken $y$ de sıfırdan far
 
 En ucuz ön koşullandırıcı, köşegen bir $M = D$ matrisidir. PCG için $D^{-1/2} A D^{-1/2}$, $\hat{A}$ matrisinin yerini alır. $D = \operatorname{diag}(A)$ ise bu, Jacobi ölçeklemesidir ve birim köşegenli bir matris verir. Model problemde köşegen sabit olduğundan hiçbir şeyi değiştirmez (@pit:itm-jacobi-constant). Kötü ölçeklenmiş bir matriste ise her şeyi değiştirebilir. Van der Sluis, başka hiçbir köşegen matrisin çok daha iyisini yapmadığını ispatlamıştır [@vandersluis1969].
 
-::: theorem thm:pcd-van-der-sluis (Van der Sluis)
+::: theorem thm:pcd-van-der-sluis (Van der Sluis) {lean="none: the proof bounds the extreme eigenvalues of the scaled matrix by the number of nonzero entries in a row, and Mathlib has no minimax characterization of the eigenvalues"}
 $A$, her satırında en çok $q$ tane sıfırdan farklı eleman bulunan simetrik pozitif tanımlı bir matris olsun ve $D = \operatorname{diag}(A)$ olsun. O zaman şu eşitsizlik geçerlidir:
 $$ \kappa ( D^{-1/2} A D^{-1/2} ) \le q \min_{E} \kappa ( E A E ) , $$ {#eq:pcd-van-der-sluis}
 burada $E$, pozitif köşegen matrisler üzerinde dolaşır.

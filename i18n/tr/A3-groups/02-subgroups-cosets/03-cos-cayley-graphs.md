@@ -1,7 +1,7 @@
 ---
 title: Cayley çizgeleri
 source: content/A3-groups/02-subgroups-cosets/03-cos-cayley-graphs.md
-source_hash: "1b471474"
+source_hash: "87503903"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir Cayley tablosu bir grubun bütün $n^2$ çarpımını listeler ve $n = 24$ i
 $G$ bir grup ve $S$, $G$'nin bir alt kümesi olsun. $G$'nin $S$ için **Cayley çizgesi** (Cayley graph), $G$'nin her elemanı için bir köşeye sahiptir. $G$'nin her $x$ elemanı ve $S$'nin her $s$ elemanı için de $x$'ten $xs$'e giden, $s$ etiketli bir ok vardır.
 :::
 
+::: lean def:cos-cayley-graph
+:::
+
 Her üretece kendi rengini ya da çizgi biçimini veririz. $s^2 = e$ olduğunda, $x$'ten $xs$'e giden ok ile $xs$'ten $xs \cdot s = x$'e geri dönen ok çift olarak gelir ve bu çifti okbaşsız tek bir çizgi olarak çizeriz. $x$'ten başlayıp $s_1, \dots, s_k$ etiketli okları izleyen ve $s_i^{-1}$ kullanmak için $s_i$ etiketli bir oku geriye doğru da katedebilen bir yürüyüş, $x s_1^{\pm 1} \cdots s_k^{\pm 1}$ elemanında biter. Böylece @prop:cos-words bu çizgeler hakkındaki ilk olguyu verir.
 
 ::: proposition prop:cos-cayley-connected (Üreteçler ve bağlantılı çizgeler)
@@ -22,6 +25,9 @@ $G$'nin $S$ için Cayley çizgesi, okların yönleri yok sayıldığında, ancak
 
 ::: proof
 $e$'ye bir yürüyüşle bağlanan köşeler $S$'deki kelimelerdir, bu yüzden @prop:cos-words gereğince $\langle S \rangle$'yi oluştururlar. $\langle S \rangle = G$ ise her köşe $e$'ye bağlıdır, dolayısıyla herhangi iki köşe $e$ üzerinden bağlıdır. Çizge bağlantılı ise her eleman $e$'ye bağlıdır, yani $\langle S \rangle = G$.
+:::
+
+::: lean prop:cos-cayley-connected
 :::
 
 Çizge her köşeden aynı görünür. Bir $g$ elemanıyla soldan çarpmak $x$ köşesini $gx$'e, $x$'ten $xs$'e giden oku da $gx$'ten $gxs$'e giden, aynı etiketli oka gönderir. Böylece her $g$ bütün çizgeyi etiketleri koruyarak kendi üzerine taşır ve $e$'yi $g$'ye götürür.
@@ -56,6 +62,9 @@ Hamilton'un kuaterniyonları, $D_4$ olmayan, mertebesi 8 olan bir grup verir.
 Çarpımı şu kurallarla verilen $\{1, -1, i, -i, j, -j, k, -k\}$ kümesine **kuaterniyon grubu** (quaternion group) denir ve bu grup $Q_8$ ile gösterilir:
 $$ i^2 = j^2 = k^2 = -1, \qquad ij = k, \quad jk = i, \quad ki = j, \qquad ji = -k, \quad kj = -i, \quad ik = -j , $$ {#eq:cos-quaternion-rules}
 Burada $1$ birim elemandır, $-1$ her elemanla değişmelidir, $(-1)^2 = 1$ ve $-x$, $(-1)x$ demektir.
+:::
+
+::: lean def:cos-quaternion
 :::
 
 Kurallardan çarpımın birleşmeli olduğu açık değildir. Bir model bunu çözer. Karmaşık elemanlı şu $2 \times 2$ matrisleri alın:

@@ -1,7 +1,7 @@
 ---
 title: İki resim
 source: content/A1-linear-algebra/02-systems/01-two-pictures.md
-source_hash: "e1f465f7"
+source_hash: "175a0cb7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $$ \begin{aligned} a_{11}x_1 + a_{12}x_2 + \dots + a_{1n}x_n &= b_1 \\ a_{21}x_1
 Burada $a_{ij}$ katsayıları ve $b_i$ sağ tarafları verilmiş gerçek sayılardır. Sistemin bir çözümü, $m$ denklemin hepsini sağlayan, $\mathbb{R}^n$ içindeki bir $\mathbf{x} = (x_1, \dots, x_n)$ vektörüdür. Sistemin [[solution-set|çözüm kümesi]], bütün çözümlerinin kümesidir.
 :::
 
+::: lean def:linear-system
+:::
+
 “Doğrusal” sözcüğü nelerin görünebileceğini söyler: her bilinmeyen bir sayıyla çarpılır ve çarpımlar toplanır. $x^2 + y = 1$ gibi bir denklem doğrusal değildir, $xy = 2$ ya da $\sin x = y$ de değildir. $a_{ij}$ içindeki ilk indis denklemi, ikinci indis bilinmeyeni belirtir. Yani $a_{23}$, ikinci denklemde $x_3$'ün katsayısıdır.
 
 Katsayılar, $m$ satırlı ve $n$ sütunlu bir tabloyu doldurur. Bu tablo, sistemin **katsayılar matrisi** (coefficient matrix) $A$'dır. $i$. satır ve $j$. sütundaki elemanı $a_{ij}$'dir. $i$. satır $i$. denklemin katsayılarını, $j$. sütun ise $x_j$ bilinmeyeninin bütün denklemlerdeki katsayılarını tutar. @eq:two-by-two için
@@ -95,6 +98,9 @@ Bir tür sistem o kadar sık karşımıza çıkar ki kendi adını alır.
 
 ::: definition def:homogeneous-system (Homojen sistem)
 $A\mathbf{x} = \mathbf{b}$ doğrusal denklem sistemi, bütün sağ tarafları sıfırsa, yani $\mathbf{b} = \mathbf{0}$ ise **homojen** (homogeneous) adını alır.
+:::
+
+::: lean def:homogeneous-system
 :::
 
 $A\mathbf{x} = \mathbf{0}$ homojen sisteminin her zaman en az bir çözümü vardır: [[zero-vector>|sıfır vektörü]]. Çünkü $A\mathbf{0}$, bütün ağırlıkları sıfır olan bir sütun bileşimidir. Satır resminde doğrularının ya da düzlemlerinin hepsi orijinden geçer. @sec:homogeneous, başka çözümlerinin ne zaman olduğunu sorar.

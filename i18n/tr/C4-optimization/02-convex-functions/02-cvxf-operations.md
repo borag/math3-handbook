@@ -1,7 +1,7 @@
 ---
 title: Dışbükeyliği koruyan işlemler
 source: content/C4-optimization/02-convex-functions/02-cvxf-operations.md
-source_hash: "13cb396e"
+source_hash: "072f58e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ reviewed_by: ""
 ::: proof
 1. $f_i$ için @eq:cvxf-convex eşitsizliğini $w_i \ge 0$ ile çarpın ve toplayın.
 2. $x \mapsto Ax + b$ dönüşümü $(1 - t) x + t y$ noktasını $(1 - t)(Ax + b) + t (Ay + b)$ noktasına götürür. Böylece $g((1 - t) x + t y) = f((1 - t)(Ax + b) + t(Ay + b)) \le (1 - t) g(x) + t g(y)$ olur.
+:::
+
+::: lean prop:cvxf-operations
 :::
 
 Buna göre $\lVert Ax - b \rVert$, $\lambda \ge 0$ için $\lVert Ax - b \rVert^2 + \lambda \lVert x \rVert^2$ ve $\operatorname{lse}(Ax + b)$ dışbükeydir. İkinci fonksiyon, istatistikteki ridge cezalı en küçük kareler fonksiyonudur ve @sec:cvxf-strong-smooth kısmında yeniden karşımıza çıkar.
@@ -57,6 +60,9 @@ $$ \begin{aligned} g((1 - t) x_1 + t x_2) &\le f((1 - t)(x_1, y_1) + t (x_2, y_2
 $\varepsilon > 0$ keyfî olduğundan $g$, @eq:cvxf-convex eşitsizliğini sağlar. $x_1$ ya da $x_2$ noktası $\operatorname{dom} g$ içinde değilse eşitsizlik açıktır.
 :::
 
+::: lean prop:cvxf-partial-min
+:::
+
 Boş olmayan bir dışbükey $C$ kümesine olan uzaklık bir örnektir. $f(x, y) = \lVert x - y \rVert + \iota_C(y)$ fonksiyonu birlikte dışbükeydir ve $y$ üzerinden infimumu $d(x, C) = \inf_{y \in C} \lVert x - y \rVert$ olur. Bu yüzden $d(\cdot, C)$ dışbükeydir. $C$ kapalı olduğunda infimum, @thm:cvxs-projection içindeki $P_C(x)$ izdüşümünde alınır.
 
 ## Perspektif
@@ -87,6 +93,9 @@ $g \colon \mathbb{R}^n \to \mathbb{R}$ ve $h \colon \mathbb{R} \to \mathbb{R}$ o
 1. $g$ dışbükey olduğundan $g((1 - t) x + t y) \le (1 - t) g(x) + t g(y)$ olur. $h$ azalmayan ve dışbükey olduğundan şu geçerlidir:
 $$ h(g((1 - t) x + t y)) \le h((1 - t) g(x) + t g(y)) \le (1 - t) h(g(x)) + t h(g(y)) . $$
 2. Burada $g((1 - t) x + t y) \ge (1 - t) g(x) + t g(y)$ olur ve $h$ artmayandır, bu yüzden madde 1'in ilk eşitsizliği yine geçerlidir.
+:::
+
+::: lean prop:cvxf-composition
 :::
 
 Böylece dışbükey bir $g$ için $e^{g(x)}$ dışbükeydir. İçbükey bir $g$'nin pozitif olduğu yerde $1 / g(x)$ de dışbükeydir, çünkü $1/u$, $u > 0$ üzerinde dışbükey ve azalandır. Aynı ispat, birden çok değişkenli $h$ için de çalışır: $h$, $g_i$'si dışbükey olan her argümanda azalmayan, $g_i$'si içbükey olan her argümanda artmayan olmalıdır. $h = \operatorname{lse}$ alındığında bu, dışbükey $g_i$ için $\log \sum_i e^{g_i(x)}$ ifadesinin dışbükey olduğunu gösterir.

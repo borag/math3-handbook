@@ -1,7 +1,7 @@
 ---
 title: Türevlenebilir dışbükey fonksiyonlar
 source: content/C4-optimization/02-convex-functions/03-cvxf-first-order.md
-source_hash: "a0f8ff19"
+source_hash: "71ccbdc9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ f(y) \ge f(x) + \langle \nabla f(x), y - x \rangle \qquad \text{şu noktalar�
 Madde 1, N2'deki @prop:ext-convex-tangent önermesidir. Madde 2, @exr:cvxf-first-order-proof alıştırmasıdır.
 :::
 
+::: lean thm:cvxf-first-order
+:::
+
 @eq:cvxf-first-order eşitsizliğinin sağ tarafı, grafiği $x$ noktasındaki teğet düzlem olan afin fonksiyondur. Yani türevlenebilir dışbükey bir fonksiyon, teğet düzlemlerinin her birinin üstünde kalır. $x = y$ için eşitlik sağlandığından da fonksiyon bunların supremumudur:
 $$ f(y) = \sup_{x \in C} \big( f(x) + \langle \nabla f(x), y - x \rangle \big) . $$
 @eq:cvxf-first-order eşitsizliği, $x$ noktasındaki yerel bilgiyi, yani değeri ve gradyanı, $f$ için $C$ üzerinde her yerde geçerli bir alt sınıra çevirir. Dışbükey problemlerin kesin bir güvenceyle çözülebilmesinin nedeni budur; Bölüm 6-8'deki yöntemler her adımda bu sınırı kullanır.
@@ -37,6 +40,9 @@ $$ \langle \nabla f(x) - \nabla f(y), x - y \rangle \ge 0 \qquad \text{şu nokta
 
 ::: proof
 $f$ dışbükeyse $f(y) \ge f(x) + \langle \nabla f(x), y - x \rangle$ ile $f(x) \ge f(y) + \langle \nabla f(y), x - y \rangle$ eşitsizliklerini toplayarak @eq:cvxf-monotone elde edilir. Karşıt yön @exr:cvxf-monotone-convex alıştırmasıdır: $f$'yi $x$'ten $y$'ye giden doğru parçasına kısıtlayın ve $\varphi(t) = f(x + t(y - x))$ fonksiyonunun türevinin azalmayan olduğunu gösterin.
+:::
+
+::: lean prop:cvxf-monotone-gradient
 :::
 
 $\langle F(x) - F(y), x - y \rangle \ge 0$ koşulunu sağlayan bir $F \colon C \to \mathbb{R}^n$ dönüşümüne monoton denir. $n = 1$ için koşul $(f'(x) - f'(y))(x - y) \ge 0$ olduğunu söyler, yani $f'$ azalmayandır. Bu, N1'deki testtir. $\mathbb{R}^n$ içinde koşul, gradyanın hiç geri dönmediğini söyler: iki nokta arasında gradyanın değişimi, bu noktalar arasındaki adımla en çok $90°$'lik bir açı yapar. Simetrik bir $A$ ile $f(x) = \frac12 x^{\mathsf T} A x$ için $\nabla f(x) = Ax$ olur ve @eq:cvxf-monotone koşulu $(x - y)^{\mathsf T} A (x - y) \ge 0$ haline gelir. Demek ki bu kuadratik fonksiyon ancak ve ancak $A$ pozitif yarı tanımlıysa dışbükeydir.
@@ -74,6 +80,9 @@ $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ dışbükey olsun.
 2. Minimum noktaları, $\min f$ düzeyindeki alt düzey kümesini oluşturur ve bu küme, @sec:cvxf-definition kısmında gösterildiği gibi dışbükeydir.
 3. $x \ne y$ noktalarının ikisi de $f$'yi $m$ değeriyle minimize ediyorsa $f(\frac12 (x + y)) < \frac12 m + \frac12 m = m$ olur. Bu mümkün değildir.
 4. $\nabla f(x^\star) = 0$ ise @eq:cvxf-first-order eşitsizliği her $y \in C$ için $f(y) \ge f(x^\star)$ verir. Bu, N2'deki @thm:convex-critical-global teoremidir. Tersine, bir iç noktadaki minimumun gradyanı @thm:fermat-rn gereğince sıfırdır.
+:::
+
+::: lean prop:cvxf-minimizers
 :::
 
 Dışbükey bir fonksiyon için $\nabla f(x) = 0$, tek bir noktada kontrol edilebilen bir global optimallik sertifikasıdır. Dışbükey olmayan $(x^2 - 1)^2$ çift kuyusunda $x = 0$ noktasındaki sıfır gradyan yerel bir maksimum verir. Bölüm 3, madde 4'ü kısıtlara, @sec:cvxf-subgradients ise gradyanı olmayan fonksiyonlara genişletir.

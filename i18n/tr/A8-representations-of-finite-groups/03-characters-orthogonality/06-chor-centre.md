@@ -1,7 +1,7 @@
 ---
 title: "Grup cebirinin merkezi"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/06-chor-centre.md
-source_hash: "77711d2f"
+source_hash: "326c96a2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,7 @@ Demek ki $\mathcal{C}(G)$ gibi $Z(\mathbb{C}[G])$'nin de boyutu $r$'dir; $r$ sı
 ::: theorem thm:chor-central-idempotents (Merkezî idempotentler) {lean="none: the proof needs the centre of the group algebra and its basis of class sums, which Mathlib does not describe, and is left to a later pass"}
 $\chi \in \operatorname{Irr}(G)$ için şunu koyalım:
 $$ e_\chi = \frac{\chi(1)}{|G|}\sum_{g \in G}\overline{\chi(g)}\,g. $$
+
 1. $e_\chi$, $\mathbb{C}[G]$'de merkezîdir.
 2. Her $V$ temsili üzerinde $e_\chi$, öteki izotipik bileşenlerin toplamı boyunca $V_\chi$ izotipik bileşeni üzerine izdüşüm olarak etki eder; $V_\chi$, karakteri $\chi$ olan indirgenemez alt temsillerin toplamıdır.
 3. $\chi \ne \psi$ için $e_\chi e_\psi = 0$, $e_\chi^2 = e_\chi$ ve $\sum_{\chi \in \operatorname{Irr}(G)}e_\chi = 1$ olur.

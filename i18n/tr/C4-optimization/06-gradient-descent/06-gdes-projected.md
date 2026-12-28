@@ -1,7 +1,7 @@
 ---
 title: İzdüşümlü gradyan
 source: content/C4-optimization/06-gradient-descent/06-gdes-projected.md
-source_hash: "9396106d"
+source_hash: "26196f4d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bu kısım boyunca $C \subseteq \mathbb{R}^n$ kapalı, dışbükey ve boş olmay
 ::: definition def:gdes-projected-gradient (İzdüşümlü gradyan yöntemi)
 $f$ türevlenebilir olsun ve $t > 0$ alalım. $x_0 \in C$ noktasından başlayıp şu adımları atan yönteme **izdüşümlü gradyan yöntemi** (projected gradient method) denir:
 $$ x_{k+1} = P_C \big( x_k - t \nabla f(x_k) \big) , \qquad k = 0, 1, 2, \dots $$ {#eq:gdes-projected}
+:::
+
+::: lean def:gdes-projected-gradient
 :::
 
 Yöntemi 1964'te A. Goldstein önerdi [@goldstein1964]; 1966'da E. Levitin ve B. Polyak inceledi [@levitin1966]. $C = \mathbb{R}^n$ olduğunda yöntem gradyan inişidir. @prop:kkt-fixed-point gereğince yöntemin sabit noktaları @eq:kkt-variational koşulunu sağlayan noktalardır; bu yüzden dışbükey bir $f$ için sabit noktalar, $f$'nin $C$ üzerindeki minimum noktalarıdır.
@@ -45,6 +48,9 @@ $C$'nin sınırındaki bir minimum noktasında gradyanın sıfır olması gerekm
 ::: definition def:gdes-gradient-mapping (Gradyan dönüşümü)
 $f$ türevlenebilir olsun ve $t > 0$ alalım. $f$'nin $C$ üzerindeki **gradyan dönüşümü** (gradient mapping) şudur:
 $$ G_t(x) = \frac{1}{t} \Big( x - P_C \big( x - t \nabla f(x) \big) \Big) , \qquad x \in C . $$ {#eq:gdes-gradient-mapping}
+:::
+
+::: lean def:gdes-gradient-mapping
 :::
 
 O hâlde @eq:gdes-projected, $x_{k+1} = x_k - t \, G_t(x_k)$ demektir ve $C = \mathbb{R}^n$ iken $G_t = \nabla f$ olur. Dışbükey bir $f$ için, ancak ve ancak $x$, $f$'yi $C$ üzerinde minimize ediyorsa $G_t(x) = 0$ olur. Ayrıca @prop:cvxs-nonexpansive gereğince $\lVert G_t(x) \rVert \le \lVert \nabla f(x) \rVert$ olur (@exr:gdes-mapping-zero). Sonraki eşitsizlik @eq:gdes-basic yerine geçer.

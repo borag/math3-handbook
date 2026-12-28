@@ -1,7 +1,7 @@
 ---
 title: "Newton yöntemi ve IRLS"
 source: content/C5-data-analysis/05-classification/05-clf-irls.md
-source_hash: "a1869f38"
+source_hash: "2d9ec241"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -120,13 +120,10 @@ Her $\beta_k$'ye aynı vektörü eklemek olasılıkları değiştirmez; bu yüzd
 $$ \ell(\beta_1, \dots, \beta_K) = \sum_{i=1}^n \Big( \eta_{i y_i} - \log \sum_{l=1}^K e^{\eta_{il}} \Big) $$
 C4'ün [[log-sum-exp|log-sum-exp]] fonksiyonunu içerir. Cezayla birlikte, @eq:clf-ridge içindeki gibi ama sabit terimlere de ceza uygulayarak, $\ell_\lambda = \ell - \frac{\lambda}{2} \sum_k |\beta_k|^2$ fonksiyonunu maksimize ederiz.
 
-::: proposition prop:clf-softmax-hessian (Multinom log-olabilirliğin Hesse matrisi)
+::: proposition prop:clf-softmax-hessian (Multinom log-olabilirliğin Hesse matrisi) {lean="none: this library has the gradient and the concavity, but not that the formula gives the second derivatives"}
 $\ell$'nin $\beta_k$'ye göre gradyanı $\sum_i (\mathbf{1}\{y_i = k\} - p_{ik}) \, x_i$'dir. Hesse matrisinin $(k, l)$ bloğu şudur:
 $$ \frac{\partial^2 \ell}{\partial \beta_k \, \partial \beta_l^T} = -\sum_{i=1}^n p_{ik} (\delta_{kl} - p_{il}) \, x_i x_i^T . $$
 Hesse matrisi negatif yarı tanımlıdır, dolayısıyla $\ell$ içbükeydir.
-:::
-
-::: lean prop:clf-softmax-hessian
 :::
 
 İspat @exr:clf-softmax-hessian alıştırmasıdır. Cezayla birlikte Newton adımı, matrisi $H + \lambda I$ olan bir doğrusal sistem çözer; burada $-H$ bu Hesse matrisidir.

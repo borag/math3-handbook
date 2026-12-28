@@ -1,7 +1,7 @@
 ---
 title: Hermitsel matrisler
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/04-ept-hermitian.md
-source_hash: "a4b0d1ad"
+source_hash: "eeab6a95"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Simetrik bir $A$ matrisinin 1, 2.2, 3, 4.5, 6 ve 7 özdeğerleri (üstte) ve $\l
 
 $E$ Frobenius normunda büyük olmadıkça, kaymaların hepsi $\lVert E \rVert$ kadar büyük olamaz.
 
-::: theorem thm:ept-hoffman-wielandt (Hoffman ve Wielandt)
+::: theorem thm:ept-hoffman-wielandt (Hoffman ve Wielandt) {lean="none: the proof pairs the eigenvalues in decreasing order through doubly stochastic matrices, and Mathlib has no such bound for the eigenvalues of Hermitian matrices"}
 $A$ ve $A + E$ Hermitsel olsun. O zaman
 $$ \sum_{k = 1}^{n} \bigl( \lambda_k(A + E) - \lambda_k(A) \bigr)^{2} \le \lVert E \rVert_F^{2} . $$ {#eq:ept-hw}
 :::
@@ -45,7 +45,7 @@ Aynı ispat Mirsky teoreminin (@thm:svdc-mirsky) Frobenius durumunu da verir. @p
 
 Uygulamada $\lVert x \rVert = 1$ olan yaklaşık bir $(\theta, x)$ özçiftini ve onun $r = A x - \theta x$ artığını biliriz. Verilen bir $x$ için en iyi $\theta$, [[rayleigh-quotient|Rayleigh bölümü]] $\theta = x^{*} A x$ olur ve bu, $r$'yi $x$'e ortogonal yapar.
 
-::: proposition prop:ept-residual (Artık sınırı)
+::: proposition prop:ept-residual (Artık sınırı) {lean="none: the proof expands x in a unitary eigenbasis of a normal matrix and uses the 2-norm of the resolvent, and Mathlib has no such residual bound"}
 $A$ normal, $\lVert x \rVert = 1$, $\theta \in \mathbb{C}$ ve $r = A x - \theta x$ olsun. O zaman $A$'nın $\lvert \lambda - \theta \rvert \le \lVert r \rVert$ koşulunu sağlayan bir $\lambda$ özdeğeri vardır.
 :::
 
@@ -55,7 +55,7 @@ $E = -r x^{*}$ matrisinin normu $\lVert r \rVert$'dir ve $(A + E) x = \theta x$ 
 
 Normal olmayan bir matris için yakın matris yine vardır, ama onun özdeğeri $A$'nın özdeğerlerinden uzak olabilir (@exr:ept-nonnormal). Hermitsel bir matris için sınır, $\lVert r \rVert^{2}$ bölü bir boşluk biçimine iyileşir.
 
-::: proposition prop:ept-kato-temple (Kato ve Temple)
+::: proposition prop:ept-kato-temple (Kato ve Temple) {lean="none: the bound needs the expansion of x in an eigenbasis of A together with the only eigenvalue in an interval, and Mathlib has no such residual bound for Hermitian matrices"}
 $A$ Hermitsel, $\lVert x \rVert = 1$, $\theta = x^{*} A x$ ve $r = A x - \theta x$ olsun. $\alpha < \theta < \beta$ olsun ve $\lambda$, $A$'nın $(\alpha, \beta)$ aralığındaki tek özdeğeri olsun. O zaman
 $$ \theta - \frac{\lVert r \rVert^{2}}{\beta - \theta} \le \lambda \le \theta + \frac{\lVert r \rVert^{2}}{\theta - \alpha} . $$ {#eq:ept-kato-temple}
 :::

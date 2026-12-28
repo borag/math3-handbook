@@ -1,7 +1,7 @@
 ---
 title: Ayrışımı okumak
 source: content/A1-linear-algebra/13-svd/03-reading-the-svd.md
-source_hash: "2554f994"
+source_hash: "27ed7177"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,7 @@ Tekil değer ayrışımı, ilk bölümlerdeki soruların çoğunun cevabını i�
 
 ::: theorem thm:svd-rank (SVD ve dört alt uzay)
 $A = U\Sigma V^{\mathsf T}$, $m \times n$ boyutlu $A$ matrisinin, $r$ tane pozitif tekil değeri olan bir tekil değer ayrışımı olsun. O zaman $r$, $A$'nın rankıdır ve
+
 1. $\mathbf{v}_1, \dots, \mathbf{v}_r$, satır uzayı $C(A^{\mathsf T})$'nin bir ortonormal tabanıdır;
 2. $\mathbf{v}_{r+1}, \dots, \mathbf{v}_n$, sıfır uzayı $N(A)$'nın bir ortonormal tabanıdır;
 3. $\mathbf{u}_1, \dots, \mathbf{u}_r$, sütun uzayı $C(A)$'nın bir ortonormal tabanıdır;

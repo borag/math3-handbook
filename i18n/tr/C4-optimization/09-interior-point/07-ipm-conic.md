@@ -1,7 +1,7 @@
 ---
 title: Koni programları
 source: content/C4-optimization/09-interior-point/07-ipm-conic.md
-source_hash: "625d2280"
+source_hash: "5edff930"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $C, A_1, \dots, A_m \in \mathbb{S}^n$ ve $b \in \mathbb{R}^m$ olsun; $\langle X,
 $$ \text{minimize edin: } \langle C, X \rangle \quad \text{kısıtlar:} \quad \langle A_i, X \rangle = b_i \ (i = 1, \dots, m) , \quad X \succeq 0 , $$ {#eq:ipm-sdp}
 ve duali şudur:
 $$ \text{maksimize edin: } \langle b, y \rangle \quad \text{kısıtlar:} \quad S = C - \sum_{i=1}^m y_i A_i \succeq 0 . $$ {#eq:ipm-sdp-dual}
+:::
+
+::: lean def:ipm-sdp
 :::
 
 Doğrusal program, köşegen matrisler durumudur. Dual biçim, $y$'nin afin bir fonksiyonunun $\mathbb{S}^n_+$ içinde değer aldığını söyler. Bu, bir doğrusal matris eşitsizliğidir.

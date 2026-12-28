@@ -1,7 +1,7 @@
 ---
 title: "Darbeli rotor"
 source: content/C8-classical-mechanics/11-perturbation-kam/06-kam-standard-map.md
-source_hash: "30d949fc"
+source_hash: "35a83d4e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ KAM teoreminin görülebildiği en yalın sistem, her zaman biriminde bir kez da
 Darbe şiddeti $K \ge 0$ olan **darbeli rotor** (kicked rotor), açısı $q$, momentumu $p$ ve Hamilton fonksiyonu şu olan sistemdir:
 $$ H = \frac{p^2}2 + K\cos q\sum_{m \in \mathbb{Z}}\delta(t - m) . $$ {#eq:kam-rotor-hamiltonian}
 Darbeler arasında $p$ sabittir ve $q$, $p$ hızıyla büyür. Her darbede $p$, $K\sin q$ kadar sıçrar.
+:::
+
+::: lean def:kam-kicked-rotor
 :::
 
 $(q, p)$ bir darbeden hemen önceki durum olsun. O zaman sonraki darbeden hemen önceki durum, $q$, $2\pi$ modülünde olmak üzere,
@@ -53,6 +56,9 @@ return q, p, j, top
 1. @eq:kam-rotor dönüşümünün determinantı her noktada $1$'dir.
 2. $n = 1$ olsun ve $H(q, p, t)$'nin $t$'ye göre periyodu $T$ olsun. $0$ anındaki durumu $T$ anındaki duruma gönderen dönüşüm $dq \wedge dp$'yi korur.
 3. $H(q, p)$'nin iki serbestlik derecesi olsun. $q^2 = c$, $H = E$ yüzeyi üzerinde, $\partial H/\partial p_2 > 0$ olan noktalarda, $(q^1, p_1)$ koordinatlarını kullanın. Akışın bu yüzeye dönüş dönüşümü, tanımlı olduğu yerde, $dq^1 \wedge dp_1$'i korur.
+:::
+
+::: lean prop:kam-section-area
 :::
 
 Bunu @exr:kam-section-area alıştırmasında ispatlarsınız. 3\. iddia, Poincaré'nin kesit yüzeyinin, @def:pbt-poincare-map, mekanikte bu kadar yararlı olmasının nedenidir. Boyutu üç olan bir enerji yüzeyi, bir düzlem bölgesinin bir dönüşümü olur, bir değişmez tor ise bir değişmez eğri olur.

@@ -1,7 +1,7 @@
 ---
 title: LU'nun düzenlenmesi
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/02-luc-lu.md
-source_hash: "6a8663bd"
+source_hash: "b88604a6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $i \le j$ için $u_{ij}$ elemanı $a_{ij} - \sum_{k < i} l_{ik} u_{kj}$, $i > j$
 
 Modern bir işlemci aritmetiği, veriyi ana belleğinden taşımaktan çok daha hızlı yapar ve yakın tarihli verileri önbelleklerde, yani çekirdeğin yakınındaki küçük hızlı belleklerde tutar. Bir algoritma, önbelleğe getirdiği her sayı için çok flop yaptığında hızlıdır.
 
-::: definition def:luc-blocked (Bloklu algoritma)
+::: definition def:luc-blocked (Bloklu algoritma) {lean="none: a definition of a way to arrange the computation for the memory, with no mathematical content to state"}
 **Bloklu algoritma** (blocked algorithm), her seferinde $b$ satırlık ya da sütunluk bloklar üzerinde çalışır. Burada $1 < b \ll n$ olup flop'larının çoğu blokların matris çarpımlarıdır. $b$ sayısı blok boyutudur.
 :::
 
@@ -52,7 +52,7 @@ Bloklu biçim, hangi çıkarmaların yapıldığını ya da bir elemana hangi s�
 
 ## BLAS
 
-::: definition def:luc-blas (BLAS)
+::: definition def:luc-blas (BLAS) {lean="none: a definition of a software interface, with no mathematical content to state"}
 **BLAS** (Basic Linear Algebra Subprograms, Temel Doğrusal Cebir Altprogramları), vektörler ve matrisler üzerinde üç düzeyde standart bir işlemler kümesidir. 1. düzey, $y \leftarrow \alpha x + y$ ve $x^{\mathsf T} y$ gibi vektör işlemlerini içerir. 2. düzey, $y \leftarrow A x + y$, $A \leftarrow A + x y^{\mathsf T}$ güncellemesi ve üçgen bir $T$ ile $T x = b$ çözümü gibi bir matrisin vektörlerle işlemlerini içerir. 3. düzey, $C \leftarrow A B + C$ ve $T X = B$ çözümü gibi matrislerin matrislerle işlemlerini içerir.
 :::
 
@@ -64,6 +64,9 @@ Uzunluğu $n$ olan vektörler ve mertebesi $n$ olan matrisler için, bir işlemi
 
 ::: proof
 $\alpha x + y$ güncellemesi her eleman için bir çarpma ve bir toplama yapar, $x$ ve $y$'yi okur ve $y$'yi yazar. $A x + y$ çarpımı $A$'nın her elemanı için bir çarpma ve bir toplama yapar. $A$, $x$ ve $y$'yi okur ve $y$'yi yazar; bunlar $n^{2} + 3n$ sayıdır ve $2n^{2}/(n^{2} + 3n) < 2$'dir. $A B + C$ çarpımı $C$'nin $n^{2}$ elemanının her biri için $n$ çarpma ve $n$ toplama yapar. $A$, $B$ ve $C$'yi okur ve $C$'yi yazar.
+:::
+
+::: lean prop:luc-blas-ratio
 :::
 
 Oranı $n$ ile büyüyen tek düzey 3. düzeydir. $A$, $B$ ve $C$ bir önbelleğe birlikte sığan $b$ mertebesinde bloklarsa, çarpım bellekten getirilen sayı başına $b/2$ flop yapar. $b$ onlar ya da yüzler mertebesindeyken işlemci tepe hızına yakın çalışır.

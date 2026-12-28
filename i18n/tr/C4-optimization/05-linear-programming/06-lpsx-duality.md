@@ -1,7 +1,7 @@
 ---
 title: Doğrusal programlar için dualite
 source: content/C4-optimization/05-linear-programming/06-lpsx-duality.md
-source_hash: "3df37494"
+source_hash: "85745b5b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bölüm 4, bir doğrusal programın dualini yazdı (@eq:ldual-lp-dual) ve onun i
 @eq:lpsx-standard probleminin duali şudur:
 $$ \text{maksimize edin: } \ \langle b, y \rangle \quad \text{kısıtlar:} \quad A^{\mathsf T} y \le c , \qquad y \in \mathbb{R}^m . $$ {#eq:lpsx-dual}
 @eq:lpsx-standard problemine bu durumda primal problem denir. Değeri $p^*$'dır, dualin değeri ise $d^*$'dır. Dualin olurlu noktası yoksa $d^* = -\infty$ olur.
+:::
+
+::: lean def:lpsx-dual
 :::
 
 Dualde primalin her denklemi için bir değişken, primalin her değişkeni için bir kısıt vardır. Eşitsizlikli bir problem için de aynı eşleme geçerlidir. Primal ve dual
@@ -39,6 +42,9 @@ Dolayısıyla $d^* \le p^*$.
 
 ::: proof
 $Ax = b$ olduğundan $\langle b, y \rangle = \langle Ax, y \rangle = \langle x, A^{\mathsf T} y \rangle$ olur ve bu eşitliği verir. Her terim, $\ge 0$ olan iki sayının çarpımıdır.
+:::
+
+::: lean prop:lpsx-weak-duality
 :::
 
 Bu, @thm:ldual-weak teoreminin tek satırlık bir ispatla elde edilen özel bir durumudur. @eq:lpsx-gap sayısı, $x, y$ çiftinin dualite boşluğudur.

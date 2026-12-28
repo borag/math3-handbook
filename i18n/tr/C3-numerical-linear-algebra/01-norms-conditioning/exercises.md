@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/exercises.md
-source_hash: "ce647f99"
+source_hash: "fc5ebe63"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -176,6 +176,9 @@ theorem kappa_inf_H₂ :
     max (|(1 : ℚ)| + |1/2|) (|(1/2 : ℚ)| + |1/3|) * max (|(4 : ℚ)| + |-6|) (|(-6 : ℚ)| + |12|) = 27 := by
   sorry
 ```
+:::
+
+::: lean exr:cond-lean-hilbert
 :::
 
 ## Konuşalım

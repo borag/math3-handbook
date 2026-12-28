@@ -1,7 +1,7 @@
 ---
 title: "Bir kompleks, birçok çözülüm"
 source: content/A10-homological-algebra/12-derived-categories/01-dcat-opening.md
-source_hash: "6e0efe7c"
+source_hash: "7fc65647"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Yine de homolojik cebirin hiçbir sorusu bunlar arasındaki seçime bağlı olma
 
 $F\colon \mathsf{Ch}(\mathcal{A}) \to \mathcal{D}$, kuazi izomorfizmaları izomorfizmalara gönderen herhangi bir funktör olsun. Homotop morfizmaları birbirinden ayırt edemez.
 
-::: proposition prop:dcat-homotopy (Homotopi zorunludur)
+::: proposition prop:dcat-homotopy (Homotopi zorunludur) {lean="none: this library has it only for the functor to the derived category, not for every functor that inverts the quasi-isomorphisms"}
 $F$ her kuazi izomorfizmayı bir izomorfizmaya gönderiyorsa homotop $f, g\colon A \to B$ morfizmaları için $F(f) = F(g)$ olur.
 :::
 

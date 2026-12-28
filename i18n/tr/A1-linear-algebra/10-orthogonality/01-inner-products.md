@@ -1,7 +1,7 @@
 ---
 title: İç çarpımlar
 source: content/A1-linear-algebra/10-orthogonality/01-inner-products.md
-source_hash: "e0cfb6b1"
+source_hash: "c51b3c09"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ $V$ gerçek bir vektör uzayı olsun. $V$ üzerinde bir **iç çarpım** (inner 
 3. $\langle \mathbf{v}, \mathbf{v} \rangle \ge 0$ ve $\langle \mathbf{v}, \mathbf{v} \rangle = 0$ yalnızca $\mathbf{v} = \mathbf{0}$ için (pozitiflik).
 :::
 
+::: lean def:inner-product
+:::
+
 2\. kural birinci yuvada doğrusallık ister. Simetri bunu ikinci yuvaya taşır: $\langle \mathbf{u}, \mathbf{v} + \mathbf{w} \rangle = \langle \mathbf{u}, \mathbf{v} \rangle + \langle \mathbf{u}, \mathbf{w} \rangle$ ve $\langle \mathbf{u}, c\mathbf{v} \rangle = c \langle \mathbf{u}, \mathbf{v} \rangle$. $c = 0$ alınca 2. kural her $\mathbf{v}$ için $\langle \mathbf{0}, \mathbf{v} \rangle = 0$ verir.
 
 ::: definition def:inner-product-space (İç çarpım uzayı)
 Üzerinde bir iç çarpım verilmiş gerçek bir $V$ vektör uzayına **iç çarpım uzayı** (inner product space) denir. Bir $\mathbf{v}$ vektörünün uzunluğu $\lVert \mathbf{v} \rVert = \sqrt{\langle \mathbf{v}, \mathbf{v} \rangle}$ sayısıdır. $\mathbf{u}$'dan $\mathbf{v}$'ye uzaklık $\lVert \mathbf{u} - \mathbf{v} \rVert$ sayısıdır. $\langle \mathbf{u}, \mathbf{v} \rangle = 0$ olduğunda $\mathbf{u}$ ve $\mathbf{v}$ [[orthogonal]] vektörlerdir.
+:::
+
+::: lean def:inner-product-space
 :::
 
 Uzunluğa $\mathbf{v}$'nin [norm]{.idx}u da denir. Pozitiflik karekökü mümkün kılar ve uzunluğu 0 olan tek vektörün $\mathbf{0}$ olmasını sağlar. Uzunluğu 1 olan vektör bir [[unit-vector|birim vektör]]dür. $\mathbf{v} \neq \mathbf{0}$ için $\mathbf{v} / \lVert \mathbf{v} \rVert$ bir birim vektördür, çünkü $\lVert c\mathbf{v} \rVert = \sqrt{c^2 \langle \mathbf{v}, \mathbf{v} \rangle} = |c| \, \lVert \mathbf{v} \rVert$.
@@ -70,6 +76,9 @@ $\mathbf{u}$ ve $\mathbf{v}$ bir iç çarpım uzayının vektörleri olsun. O za
 Her yuvadaki doğrusallıktan ve simetriden,
 $$ \langle \mathbf{u} + \mathbf{v}, \mathbf{u} + \mathbf{v} \rangle = \langle \mathbf{u}, \mathbf{u} \rangle + \langle \mathbf{u}, \mathbf{v} \rangle + \langle \mathbf{v}, \mathbf{u} \rangle + \langle \mathbf{v}, \mathbf{v} \rangle = \lVert \mathbf{u} \rVert^2 + 2\langle \mathbf{u}, \mathbf{v} \rangle + \lVert \mathbf{v} \rVert^2 . $$
 $\langle \mathbf{u}, \mathbf{v} \rangle = 0$ ise ortadaki terim 0 olur.
+:::
+
+::: lean prop:orth-pythagoras
 :::
 
 ::: theorem thm:orth-cauchy-schwarz (İç çarpım uzayında Cauchy-Schwarz)

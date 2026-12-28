@@ -1,7 +1,7 @@
 ---
 title: Ortonormal tabanlar
 source: content/A1-linear-algebra/10-orthogonality/02-orthonormal-bases.md
-source_hash: "61be3a91"
+source_hash: "46aa13d5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ $\mathbf{v} = (1, 2, 3)$ vektörünü, $\mathbb{R}^3$ uzayının $\mathbf{u}_1 =
 Bir iç çarpım uzayının $\mathbf{u}_1, \dots, \mathbf{u}_k$ vektör listesi, her $i \neq j$ için $\langle \mathbf{u}_i, \mathbf{u}_j \rangle = 0$ olduğunda bir **ortogonal küme** (orthogonal set) olur.
 :::
 
+::: lean def:orthogonal-set
+:::
+
 ::: definition def:orthonormal (Ortonormal liste ve ortonormal taban)
 $\mathbf{q}_1, \dots, \mathbf{q}_k$ listesi, birim vektörlerden oluşan bir ortogonal küme olduğunda **ortonormal** (orthonormal) olur:
 $$ \langle \mathbf{q}_i, \mathbf{q}_j \rangle = \begin{cases} 1 & \text{eğer } i = j, \\ 0 & \text{eğer } i \neq j. \end{cases} $$ {#eq:orth-orthonormal}
 Bir $V$ iç çarpım uzayının **ortonormal taban**ı (orthonormal basis), $V$'nin bir [[basis|taban]]ı olan bir ortonormal listedir.
+:::
+
+::: lean def:orthonormal
 :::
 
 Bir ortonormal listenin vektörleri için $\mathbf{q}$ harfini kullanırız. Bir ortogonal küme sıfır vektörünü içerebilir ama bir ortonormal liste içeremez, çünkü vektörlerinin her birinin uzunluğu 1'dir. $\mathbf{u}_1, \dots, \mathbf{u}_k$ sıfırdan farklı vektörlerin bir ortogonal kümesi ise $\mathbf{u}_1 / \lVert \mathbf{u}_1 \rVert, \dots, \mathbf{u}_k / \lVert \mathbf{u}_k \rVert$ ortonormaldir: pozitif bir sayıya bölmek iç çarpımları 0 bırakır ve uzunlukları 1 yapar.
@@ -42,6 +48,9 @@ $$ c_1 \langle \mathbf{u}_1, \mathbf{u}_j \rangle + \dots + c_k \langle \mathbf{
 $i \neq j$ olan her terim 0'dır, bu yüzden $c_j \langle \mathbf{u}_j, \mathbf{u}_j \rangle = 0$. $\mathbf{u}_j \neq \mathbf{0}$ olduğundan pozitiflik $\langle \mathbf{u}_j, \mathbf{u}_j \rangle > 0$ verir, dolayısıyla $c_j = 0$. Bu her $j$ için geçerlidir. Son iddia @cor:n-vectors-basis sonucundan çıkar: boyutu $n$ olan bir uzayda $n$ bağımsız vektör bir taban oluşturur.
 :::
 
+::: lean thm:orthogonal-independent
+:::
+
 Teorem size örneğin $1, \cos x, \sin x, \dots, \cos nx, \sin nx$ fonksiyonlarının bağımsız olduğunu söyler. Bunu grafiklerine bakarak görmek kolay değildir.
 
 ## İç çarpımlarla koordinatlar
@@ -57,6 +66,9 @@ $$ \mathbf{v} = \langle \mathbf{v}, \mathbf{q}_1 \rangle \mathbf{q}_1 + \dots + 
 
 ::: proof
 $\mathbf{u}_i$ vektörleri bir taban oluşturduğundan bazı $c_i$ sayıları için $\mathbf{v} = c_1\mathbf{u}_1 + \dots + c_n\mathbf{u}_n$ olur. $\mathbf{u}_j$ ile iç çarpım, @thm:orthogonal-independent teoreminin ispatındaki gibi $\langle \mathbf{v}, \mathbf{u}_j \rangle = c_j \langle \mathbf{u}_j, \mathbf{u}_j \rangle$ verir. $\langle \mathbf{u}_j, \mathbf{u}_j \rangle > 0$ değerine bölün. Bir ortonormal tabanda her $\langle \mathbf{q}_j, \mathbf{q}_j \rangle$ değeri 1'dir.
+:::
+
+::: lean prop:orth-coordinates
 :::
 
 Demek ki $\mathbf{v}$ vektörünün bir ortonormal tabandaki $j$. [[coordinate-vector|koordinat]]ı $\langle \mathbf{v}, \mathbf{q}_j \rangle$ sayısıdır. Bu, $\mathbf{v}$'nin $\mathbf{q}_j$ doğrusu üzerindeki gölgesinin işaretli uzunluğudur. @fig:orthonormal-coordinates bunu düzlemde gösteriyor.

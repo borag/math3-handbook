@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A2-advanced-linear-algebra/09-spectral/exercises.md
-source_hash: "3e56256b"
+source_hash: "276b9b7e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,15 +80,12 @@ $T^* = -T$ ise $T$ operatörüne çarpık eşlenik denir.
 3. $T$ üzerinde $10^{-12}$ toleransıyla `polar.Decompose` çalıştırın. Kaç adım sürer?
 :::
 
-::: exercise exr:spec-normal-poly {level=3 lean=true}
+::: exercise exr:spec-normal-poly {level=3}
 $T$, sonlu boyutlu karmaşık bir iç çarpım uzayında normal bir operatör olsun.
 
 1. Karmaşık katsayılı her $p$ polinomu için $p(T)$'nin normal olduğunu gösterin.
 2. Bir $q$ polinomu için $T^* = q(T)$ olduğunu gösterin. İpucu: @eq:spec-decomposition bağıntısını ve her özdeğer için $q(\lambda_j) = \overline{\lambda_j}$ olan bir polinomu kullanın.
 3. $T$ ile değişmeli olan her operatörün $T^*$ ile de değişmeli olduğu sonucunu çıkarın.
-:::
-
-::: lean exr:spec-normal-poly
 :::
 
 ::: exercise exr:spec-schur-inequality {level=3 lean=true}

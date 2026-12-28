@@ -1,7 +1,7 @@
 ---
 title: Bir matrisin çizgesi
 source: content/C3-numerical-linear-algebra/08-sparse-direct/03-spm-graph.md
-source_hash: "49f9fabe"
+source_hash: "8b32bded"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bundan sonra $A$, $n$ mertebeli simetrik pozitif tanımlı bir matristir ve $A =
 
 ::: definition def:spm-matrix-graph (Matrisin çizgesi)
 $A$, seyreklik deseni simetrik olan $n \times n$ boyutlu bir matris olsun. Köşeleri $1, \dots, n$ olan ve $a_{ij} \ne 0$ olan her $i \ne j$ ikilisi için bir $\{i, j\}$ ayrıtı bulunan $G(A)$ çizgesine $A$ matrisinin çizgesi, kısaca **matrisin çizgesi** (graph of a matrix) denir.
+:::
+
+::: lean def:spm-matrix-graph
 :::
 
 $G(A)$ çizgesinin komşuluk matrisinde (@def:adjacency-matrix), $A$ matrisinin köşegen dışında sıfır olmayan her elemanının yerinde 1 vardır. Yeniden sıralama köşelere yeni numaralar verir ve çizgeyi korur. Yani bilinmeyenlerin bir sırası, köşelerin bir numaralandırmasıdır. 5 noktalı matrisin çizgesi ızgaranın kendisidir ve matris, çizge Laplasyeni (@def:graph-laplacian) artı negatif olmayan bir köşegendir. @fig:spm-graph içindeki resim daha küçük bir örnek gösterir.
@@ -36,7 +39,7 @@ Bir eleman tam sadeleşmeyle de 0 olabilir ve desen bunu önceden kestiremez. Bu
 
 Rose, Tarjan ve Lueker'in bir teoremi, $L$ matrisinin yapısını doğrudan $A$ matrisinin çizgesinden okur [@rose1976].
 
-::: lemma lem:spm-elimination-path (Yok etme çizgelerinin ayrıtları)
+::: lemma lem:spm-elimination-path (Yok etme çizgelerinin ayrıtları) {lean="none: the elimination graphs G_k are defined in the text by the steps of symbolic elimination, which Mathlib does not model"}
 $0 \le k < u, w$ olsun. O zaman $\{u, w\}$, ancak ve ancak $G(A)$ çizgesinde $u$'dan $w$'ya, bütün iç köşeleri en çok $k$ olan bir yol varsa $G_k$ çizgesinin bir ayrıtıdır.
 :::
 
@@ -48,7 +51,7 @@ $k \ge 1$ olsun ve $u, w > k$ olsun. $\{u, w\}$ ayrıtının $G_k$ içinde oldu�
 Tersine, iç köşeleri en çok $k$ olan, $u$'dan $w$'ya bir yol alalım. $k$ bu yolun üzerinde değilse, varsayıma göre $\{u, w\}$, $G_{k-1}$ içinde bir ayrıttır ve $k$'nın çıkarılması onu korur. $k$ yolun üzerindeyse, $k$ yolu iç köşeleri en çok $k - 1$ olan iki yola böler. Böylece $\{u, k\}$ ve $\{k, w\}$, $G_{k-1}$ içinde ayrıttır ve $k$ adımı $u$ ile $w$'yu birleştirir.
 :::
 
-::: theorem thm:spm-fill-path (Dolgu yolu teoremi)
+::: theorem thm:spm-fill-path (Dolgu yolu teoremi) {lean="none: the statement assumes that no cancellation occurs, a structural assumption that the text leaves informal, and Mathlib has no symbolic Cholesky factorization"}
 $i > j$ olsun. O zaman ancak ve ancak $G(A)$ çizgesinde $i$'den $j$'ye, bütün iç köşeleri $j$'den küçük olan bir yol varsa $l_{ij} \ne 0$ olur.
 :::
 
@@ -70,7 +73,7 @@ $$1 + (c_j - 1) + (c_j - 1)c_j = c_j^{2}$$
 
 flop eder ve ayrışımın maliyeti $W = \sum_j c_j^{2}$ flop olur. Bu, yoğun bir matris için yaklaşık $n^{3}/3$'tür.
 
-::: proposition prop:spm-band-grid (Izgaranın bant sırası)
+::: proposition prop:spm-band-grid (Izgaranın bant sırası) {lean="none: the count rests on the fill path theorem, thm:spm-fill-path, which is also not stated, and on a count of paths in the grid"}
 $A$, doğal sırada $k \times k$ ızgaranın 5 noktalı matrisi olsun, $k \ge 2$ ve $n = k^{2}$ olsun. $i > j$ için, ancak ve ancak $i - j \le k$ ise ve ikili, ızgaranın ilk satırında aralarındaki uzaklık en az 2 olan iki nokta değilse $l_{ij} \ne 0$ olur. Böylece şu sonuç çıkar:
 
 $$\operatorname{nnz}(L) = k^{3} + k - 1,$$ {#eq:spm-band-count}

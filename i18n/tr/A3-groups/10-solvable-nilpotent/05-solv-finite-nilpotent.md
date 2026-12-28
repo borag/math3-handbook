@@ -1,7 +1,7 @@
 ---
 title: Sonlu nilpotent gruplar
 source: content/A3-groups/10-solvable-nilpotent/05-solv-finite-nilpotent.md
-source_hash: "695b1611"
+source_hash: "dfce58a7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $G$ nilpotent bir grup olsun ve $H$, $G$'nin $H \neq G$ olan bir alt grubu olsun
 
 ::: proof
 $Z_0 \subseteq Z_1 \subseteq \dots \subseteq Z_c = G$ üst merkezî seri olsun. $Z_0 = \{e\} \subseteq H$ ve $Z_c = G \not\subseteq H$ olduğundan, $Z_i \subseteq H$ olacak şekilde en büyük bir $i < c$ vardır. $x \notin H$ olacak şekilde $x \in Z_{i+1}$ seçin. Her $h \in H$ için $[x, h] \in Z_i \subseteq H$ olur, dolayısıyla $x h x^{-1} = [x, h] \, h \in H$ bulunur. Böylece $x$, $H$'yi normalleştirir (@def:act-centralizer). Yani $x \in N_G(H)$ ama $x \notin H$.
+:::
+
+::: lean prop:solv-normalizers-grow
 :::
 
 ## Bir nilpotent grubun Sylow alt grupları
@@ -45,12 +48,18 @@ $G$ sonlu bir grup olsun ve $p_1, \dots, p_k$, $|G|$'yi bölen farklı asallar o
 *4'ten 1'e.* Her $P_j$, @prop:solv-p-group-nilpotent gereğince nilpotenttir. Geriye, nilpotent grupların $H \times K$ direkt çarpımının nilpotent olduğunu göstermek kalır. $H \times K$ içindeki komütatörler her koordinatta ayrı hesaplanır: $[(h, k), (h', k')] = ([h, h'], [k, k'])$. $i$ üzerinden tümevarımla bu, $\gamma_i(H \times K) \subseteq \gamma_i(H) \times \gamma_i(K)$ verir. $\gamma_{c+1}(H)$ ve $\gamma_{c+1}(K)$ aşikâr ise $\gamma_{c+1}(H \times K)$ de aşikârdır.
 :::
 
+::: lean thm:solv-finite-nilpotent
+:::
+
 ::: corollary cor:solv-coprime-commute (Aralarında asal mertebeli elemanlar)
 Sonlu bir nilpotent grupta mertebeleri aralarında asal olan iki eleman birbiriyle değişmelidir.
 :::
 
 ::: proof
 @thm:solv-finite-nilpotent teoremindeki gibi $G = P_1 \times \dots \times P_k$ yazın. $x$'in mertebesi $m$ olsun. $x$'in $P_j$ içindeki koordinatının mertebesi $m$'yi böler ve $p_j$'nin bir kuvvetidir, bu yüzden $p_j$, $m$'yi bölmedikçe o koordinat $e$'dir. $y$'nin mertebesi $m$ ile aralarında asal ise, $x$ ve $y$'nin $e$'den farklı olduğu koordinatlar farklı çarpanlarda bulunur. Farklı çarpanların elemanları birbiriyle değişmelidir, dolayısıyla $xy = yx$ olur.
+:::
+
+::: lean cor:solv-coprime-commute
 :::
 
 Teorem hızlı bir test verir. $S_3$ içinde üç Sylow 2-alt grubu vardır, bu yüzden $S_3$ nilpotent değildir. Mertebesi 12 olan $D_6$ içinde, $j = 0, 1, 2$ için $\{e, r^3, r^j s, r^{j+3} s\}$ alt grupları üç farklı Sylow 2-alt grubudur. Bu yüzden $D_6$ nilpotent değildir. Bunu @ex:solv-dihedral içinde de bulmuştuk. $A_4$ içinde mertebesi 2 olan $(1\ 2)(3\ 4)$ elemanı ile mertebesi 3 olan $(1\ 2\ 3)$ elemanı birbiriyle değişmeli değildir, bu yüzden $A_4$ de nilpotent değildir. Bu bölümde karşılaştığımız dört grup sınıfı, @fig:solv-nested-classes ile gösterildiği gibi iç içedir.

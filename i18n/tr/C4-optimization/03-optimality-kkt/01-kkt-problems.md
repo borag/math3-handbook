@@ -1,7 +1,7 @@
 ---
 title: Optimizasyon problemleri
 source: content/C4-optimization/03-optimality-kkt/01-kkt-problems.md
-source_hash: "9d6c0ccc"
+source_hash: "c9159574"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ p^* = \inf \{ f(x) : x \in S \} , $$
 burada $S$ boşsa $p^* = +\infty$, $f$ fonksiyonu $S$ üzerinde alttan sınırlı değilse $p^* = -\infty$ alınır. Bir $x^* \in S$ noktası, her $x \in S$ için $f(x^*) \le f(x)$ ise bir *global minimum noktası*, $\lVert x - x^* \rVert < r$ koşulunu sağlayan her $x \in S$ için $f(x^*) \le f(x)$ olacak biçimde bir $r > 0$ varsa bir *yerel minimum noktası*dır. $x \ne x^*$ için eşitsizlik kesinse bu nokta *kesin* minimum noktasıdır.
 :::
 
+::: lean def:kkt-problem
+:::
+
 Bir $u(x) \ge v(x)$ kısıtı $v(x) - u(x) \le 0$ biçiminde yazılır ve bir $l \le x \le u$ kutusu $2n$ kısıttır. Açılış probleminde $n = 2$, $m = 2$ ve $p = 0$'dır; $g_1(x, y) = x^2 + y^2 - 5$ ve $g_2(x, y) = y - 1$'dir. Minimum noktası $(2, 1)$ ve $p^* = -4$'tür. Bir minimum noktasına çoğu zaman çözüm denir. $p^*$ değeri her durumda vardır, ama bir minimum noktası olmayabilir. $\mathbb{R}$ üzerinde $f(x) = e^x$ için $p^* = 0$'dır ve hiçbir noktada bu değere ulaşılmaz.
 
 ::: proposition prop:kkt-existence (Minimum noktasının varlığı)
@@ -31,12 +34,18 @@ $f$, $g_i$ ve $h_j$ sürekli olsun ve $S$ olurlu kümesi boş olmasın. O zaman 
 $\{ g_i \le 0 \}$ ve $\{ h_j = 0 \}$ kümelerinin her biri, kapalı bir kümenin sürekli bir fonksiyon altındaki ters görüntüsü olduğu için kapalıdır, dolayısıyla bunların kesişimi olan $S$ kapalıdır. Birinci durumda $S$ kompakttır ve @thm:extreme-value-rn gereğince bir minimum noktası vardır. İkinci durumda bir $x_0 \in S$ alın. $\lVert x \rVert > R$ için $f(x) > f(x_0)$ olacak biçimde bir $R$ vardır. $K = \{ x \in S : \lVert x \rVert \le R \}$ kümesi kompakttır ve $x_0$'ı içerir, bu yüzden $f$'nin $K$ üzerinde bir $x^*$ minimum noktası vardır. $x \in S \setminus K$ için $f(x) > f(x_0) \ge f(x^*)$ olur. Demek ki $x^*$, $f$'yi bütün $S$ üzerinde minimize eder.
 :::
 
+::: lean prop:kkt-existence
+:::
+
 İkinci durum, N2'deki @prop:ext-coercive-min önermesinin kısıtlı biçimidir. Açılış probleminde $S$ sınırlıdır, bu yüzden birinci durum geçerlidir.
 
 ## Dışbükey problemler
 
 ::: definition def:kkt-convex-problem (Dışbükey optimizasyon problemi)
 $f$ ve $g_1, \dots, g_m$ dışbükey, $h_1, \dots, h_p$ afin ise @eq:kkt-problem problemine **dışbükey optimizasyon problemi** (convex optimization problem) ya da **dışbükey program** denir.
+:::
+
+::: lean def:kkt-convex-problem
 :::
 
 Bir dışbükey programın olurlu kümesi dışbükeydir. $\{ g_i \le 0 \}$ kümelerinin her biri dışbükey bir fonksiyonun bir alt düzey kümesidir, $\{ h_j = 0 \}$ kümelerinin her biri bir hiperdüzlem, bütün $\mathbb{R}^n$ ya da boş kümedir ve dışbükey kümelerin kesişimi dışbükeydir. Eşitlik kısıtları afin olmalıdır: $x^2 + y^2 - 1$ dışbükey bir fonksiyon olduğu hâlde $\{ x^2 + y^2 - 1 = 0 \}$ bir çemberdir ve dışbükey değildir. Açılış problemi dışbükeydir, çünkü $f$ doğrusaldır ve iki $g_i$ de dışbükeydir.
@@ -47,6 +56,9 @@ Bir dışbükey optimizasyon probleminde her yerel minimum noktası bir global m
 
 ::: proof
 $x^*$, yarıçapı $r$ olan bir yerel minimum noktası olsun ve bir $y \in S$ için $f(y) < f(x^*)$ olduğunu varsayın. Küçük $t > 0$ için $x_t = (1 - t) x^* + t y$ noktası, $S$ dışbükey olduğundan $S$ içindedir ve $\lVert x_t - x^* \rVert < r$ olur. Dışbükeylikten $f(x_t) \le (1 - t) f(x^*) + t f(y) < f(x^*)$ çıkar; bu bir çelişkidir. Minimum noktaları $\{ x \in S : f(x) \le p^* \}$ kümesini oluşturur; bu küme $S$ ile $f$'nin bir alt düzey kümesinin kesişimidir, dolayısıyla dışbükeydir. $x \ne y$ iki minimum noktası ve $f$ kesin dışbükey ise olurlu bir noktada $f(\frac12 (x + y)) < p^*$ olur ki bu imkânsızdır.
+:::
+
+::: lean prop:kkt-local-global
 :::
 
 Bu, Bölüm 2'deki @prop:cvxf-minimizers önermesinin $f$ yerine $f + \iota_S$ alınmış biçimidir. Dışbükeylik olmadan önerme geçersizdir: $f(x) = x^4 - 2x^2 + \frac{x}{2}$ fonksiyonunun $\mathbb{R}$ üzerinde $x = -1.06$ ve $x = 0.93$ yakınında iki yerel minimum noktası vardır ve yalnızca ilki globaldir.

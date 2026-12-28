@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/A6-modules/99-back/02-a6-where-next.md
-source_hash: "9148e500"
+source_hash: "28f956b8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,4 +30,4 @@ Bölüm 11'den Bölüm 14'e kadar yarı basite yakın halkalar incelendi. A18 on
 
 ## Bu kitabın yanında
 
-A5 Galois Teorisi ve F6 Kategori Teorisi da üçüncü yıl kitaplarıdır. A5 cisim genişlemelerini ve Galois gruplarını inceler. Bölüm 5'teki cisimlerin tensör çarpımları ve Bölüm 13'te adı geçen çaprazlanmış çarpımlar orada Galois gruplarıyla geri gelir. F6 kategorilerin, funktörlerin ve doğal dönüşümlerin dilini verir. Bölüm 6'daki eşleniklik ve Bölüm 14'teki Morita teoremi bu dilde genel teoremlerin özel hâlleridir. İki kitap bu kitabın alanını daha derinlemesine kapsar: Lam'ın modüller ve halkalar üzerine dersleri [@lam1999] ve Anderson ile Fuller'ın halkalar ve modül kategorileri üzerine kitabı [@andersonfuller1992].
+A5 Galois Teorisi ve F6 Kategori Teorisi da üçüncü yıl kitaplarıdır. A5 cisim genişlemelerini ve Galois gruplarını inceler. Bunlar, Kısım 13.8'deki çaprazlanmış çarpımlarda geçen gruplardır; A10 bu çarpımları grup kohomolojisiyle inceler. F6 kategorilerin, funktörlerin ve doğal dönüşümlerin dilini verir. Bölüm 6'daki eşleniklik ve Bölüm 14'teki Morita teoremi bu dilde genel teoremlerin özel hâlleridir. İki kitap bu kitabın alanını daha derinlemesine kapsar: Lam'ın modüller ve halkalar üzerine dersleri [@lam1999] ve Anderson ile Fuller'ın halkalar ve modül kategorileri üzerine kitabı [@andersonfuller1992].

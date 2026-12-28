@@ -1,7 +1,7 @@
 ---
 title: Parçalanmayan genişlemeler
 source: content/A3-groups/07-products/05-sdp-extensions.md
-source_hash: "c79da37f"
+source_hash: "20390da3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir yarı direkt çarpımda bir normal alt grup $N$ ve $H \cong G/N$ olan bir t�
 
 ::: definition def:sdp-split (Genişleme)
 $N$ ve $Q$ birer grup olsun. $N' \cong N$ ve $G/N' \cong Q$ olacak biçimde bir $N'$ normal alt grubu olan bir $G$ grubuna $N$'nin $Q$ ile bir **genişleme**si (extension) denir. $N'$'nin $G$ içinde bir tümleyeni varsa genişlemeye **parçalanan genişleme** (split extension) denir.
+:::
+
+::: lean def:sdp-split
 :::
 
 Bazı kitaplar $N$ ve $Q$'yu ters sırada koyar ve $Q$'nun $N$ ile genişlemesinden söz eder. @thm:sdp-internal-semidirect gereğince, $N$'nin $Q$ ile parçalanan genişlemeleri $N \rtimes_\varphi Q$ yarı direkt çarpımlarıdır. Tersine, @thm:sdp-semidirect-group gereğince her $N \rtimes_\varphi Q$ bir parçalanan genişlemedir. Yani bir parçalanan genişleme, $\varphi \colon Q \to \operatorname{Aut}(N)$ homomorfizmasıyla belirlenir ve iki genişlemenin ne zaman aynı grubu verdiğini @sec:sdp-classify söyler.
@@ -33,6 +36,9 @@ $Q_8$'in $\{1\}$'den farklı her alt grubu $-1$'i içerir. Bu yüzden $Q_8$, $\{
 $Q_8$ içinde mertebesi 2 olan tek eleman $-1$'dir: $\pm i$, $\pm j$, $\pm k$ elemanlarının karesi $-1$'dir, yani mertebeleri 4'tür. $\{1\}$'den farklı bir alt grubun mertebesi Lagrange teoremine göre çifttir, bu yüzden Cauchy teoremine göre (@thm:act-cauchy) mertebesi 2 olan bir elemanı vardır ve bu eleman $-1$'dir. $N$ ve $H$'nin bir yarı direkt çarpımı için $N \cap H = \{1\}$ gerekir. $N \neq \{1\}$ ve $H \neq \{1\}$ ise $-1 \in N \cap H$ olur, bu da olanaksızdır.
 :::
 
+::: lean prop:sdp-q8-non-split
+:::
+
 @fig:sdp-q8-lattice, $Q_8$'in alt gruplarını $D_4$'ün alt grupları ile karşılaştırır. $D_4$ içinde $\langle r \rangle$ ve $\langle s \rangle$ alt grupları yalnızca $\{e\}$'de kesişir ve $D_4 = \langle r \rangle \rtimes \langle s \rangle$ olur. $Q_8$ içinde $\{1\}$'den yukarı çıkan her alt grup zinciri $\langle -1 \rangle$'den geçer, bu yüzden hiçbir iki alt grup yalnızca $\{1\}$'de kesişmez.
 
 ::: figure fig:sdp-q8-lattice {fig=a3-sdp-q8-lattice width=0.95}
@@ -51,10 +57,14 @@ Mertebelerle ilgili bir koşul parçalanmayı zorunlu kılar.
 $N$, sonlu bir $G$ grubunun $\gcd(|N|, [G : N]) = 1$ olan bir normal alt grubu olsun. O zaman $N$'nin $G$ içinde bir tümleyeni vardır, yani bir $\varphi$ için $G \cong N \rtimes_\varphi G/N$ olur.
 :::
 
+::: lean thm:sdp-schur-zassenhaus
+:::
+
 Teoremi bu kitapta ispatlamıyoruz. @exr:sdp-schur-zassenhaus-abelian, $N$ değişmeli olduğunda bir ispatın taslağını verir. Yukarıdaki örneklerde koşul sağlanmaz: $\mathbb{Z}/4$ içindeki $\{0, 2\}$ ve $Q_8$ içindeki $\langle -1 \rangle$ alt gruplarının mertebesi 2, indeksi ise 2 ya da 4'tür. @prop:sdp-order-pq ispatı, mertebesi $q$ olan normal alt grubun tümleyenini bir Sylow alt grubuyla buldu. Bu, teoremin ispatı kolay bir hâlidir. Aynı argüman, indeksi bir asal kuvveti olan normal bir Sylow alt grubu için de işler (@exr:sdp-normal-sylow).
 
 ::: example ex:sdp-order-12 (Mertebesi 3 olan normal alt grubu bulunan, mertebesi 12 olan gruplar)
 $|G| = 12$ olsun ve Sylow 3-alt grubu $N$ normal olsun. Mertebesi 4 olan bir Sylow 2-alt grubu $H$, $N$ ile yalnızca $\{e\}$'de kesişir, yani teoremin öngördüğü gibi bir tümleyendir. Böylece $H \cong \mathbb{Z}/4$ ya da $H \cong V_4$ için $G \cong \mathbb{Z}/3 \rtimes_\varphi H$ olur ve $\varphi \colon H \to \operatorname{Aut}(\mathbb{Z}/3) \cong \{\pm 1\}$ olur.
+
 1. $\varphi$ aşikâr olduğunda $\mathbb{Z}/12$ ve $\mathbb{Z}/3 \times V_4 \cong \mathbb{Z}/6 \times \mathbb{Z}/2$ elde ederiz.
 2. $H = V_4$ için aşikâr olmayan üç $\varphi$ homomorfizması vardır ve $V_4$'ün otomorfizmaları bunları permüte eder. Bu yüzden @prop:sdp-isomorphic-twists gereğince bunlar tek bir grup verir. Bu grup $D_6 \cong S_3 \times \mathbb{Z}/2$'dir (@prop:sdp-hexagon), çünkü $D_6$'nın mertebesi 3 olan normal alt grubu $\langle r^2 \rangle$ ve tümleyeni $\{e, r^3, s, r^3 s\} \cong V_4$ vardır.
 3. $H = \mathbb{Z}/4$ ve $\varphi_1(x) = -x$ için mertebesi 4 olan altı elemanı bulunan bir grup elde ederiz (@exr:sdp-compute). Bu grup, mertebesi 4 olan elemanı bulunmayan $D_6$ değildir.

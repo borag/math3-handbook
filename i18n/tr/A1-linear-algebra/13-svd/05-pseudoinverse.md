@@ -1,7 +1,7 @@
 ---
 title: Sözde ters
 source: content/A1-linear-algebra/13-svd/05-pseudoinverse.md
-source_hash: "c061c373"
+source_hash: "2442beaf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kare olmayan ya da kare ama tekil olan bir matrisin tersi yoktur. Yine de yalnı
 $A = U\Sigma V^{\mathsf T}$, rankı $r$ olan $m \times n$ boyutlu $A$ matrisinin bir tekil değer ayrışımı olsun. $A$'nın **sözde ters**i (pseudoinverse), şu $n \times m$ boyutlu matristir:
 $$ A^{+} = V\Sigma^{+}U^{\mathsf T} = \frac{1}{\sigma_1}\mathbf{v}_1\mathbf{u}_1^{\mathsf T} + \dots + \frac{1}{\sigma_r}\mathbf{v}_r\mathbf{u}_r^{\mathsf T} , $$ {#eq:pinv}
 Burada $\Sigma^{+}$, köşegeninde $1/\sigma_1, \dots, 1/\sigma_r$ bulunan ve başka yerlerde sıfır olan $n \times m$ boyutlu matristir.
+:::
+
+::: lean def:pseudoinverse
 :::
 
 Sözde ters, $A$'nın etkisini yapabildiği yerde geri alır. $i \le r$ için $\mathbf{u}_i$ vektörünü $\mathbf{v}_i/\sigma_i$ vektörüne geri gönderir ve sol sıfır uzayını sıfıra gönderir. Böylece $i \le r$ için $A^{+}A\mathbf{v}_i = \mathbf{v}_i$ ve $i > r$ için $A^{+}A\mathbf{v}_i = \mathbf{0}$ olur. Yani $A^{+}A$, satır uzayı üzerine ortogonal izdüşümdür ve aynı biçimde $AA^{+}$ da sütun uzayı üzerine ortogonal izdüşümdür. Satır uzayında ve sütun uzayında $A$ ile $A^{+}$ birbirinin tersidir.

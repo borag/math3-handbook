@@ -1,7 +1,7 @@
 ---
 title: Fonksiyonların yaklaşımı
 source: content/A1-linear-algebra/11-least-squares/05-approximation.md
-source_hash: "576ef646"
+source_hash: "95c51a50"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \sum_{k=0}^{N-1} \cos(m t_k) = 0 \qquad\text{ve}\qquad \sum_{k=0}^{N-1} \sin(
 $\mathbf{z}_k = (\cos m t_k, \sin m t_k)$ olsun. Bu, birim çemberin $m t_k = 2\pi mk/N$ açısındaki bir noktasıdır. $\mathbf{S} = \mathbf{z}_0 + \dots + \mathbf{z}_{N-1}$ olsun. $\theta = 2\pi m/N$ açısıyla yapılan $R$ dönmesi $\mathbf{z}_k$ noktasını $\mathbf{z}_{k+1}$ noktasına götürür. $\mathbf{z}_{N-1}$ noktasını da $2\pi m$ açısındaki noktaya götürür ve bu nokta $\mathbf{z}_0$'dır. Böylece $R$ noktaları kendi aralarında permüte eder ve $R\mathbf{S} = \mathbf{S}$ olur, yani $(R - I)\mathbf{S} = \mathbf{0}$. $R - I$ matrisinin determinantı $(\cos\theta - 1)^2 + \sin^2\theta = 2 - 2\cos\theta$ olur. $0 < \theta < 2\pi$ olduğundan bu sayı 0 değildir. Demek ki $R - I$ tersinirdir ve $\mathbf{S} = \mathbf{0}$ olur. $\mathbf{S}$'nin iki elemanı, iki toplamdır.
 :::
 
+::: lean lem:lsq-sum-zero
+:::
+
 Sinüs toplamı $m = 0$ için de 0'dır. $-N < m < 0$ için de $\sin(-x) = -\sin x$ ve $\cos(-x) = \cos x$ olduğundan sinüs toplamı 0'dır ve kosinüs toplamı da 0'dır.
 
 ::: proposition prop:discrete-fourier (Örneklenmiş sinüsler ve kosinüsler ortogonaldir)
@@ -40,11 +43,17 @@ $$ \begin{aligned} \mathbf{c}_j \cdot \mathbf{c}_l &= \tfrac12 \sum_k \bigl(\cos
 $j$ ve $l$, $N/2$'nin altında olduğundan $j + l$ ve $j - l$ sayıları $-N$'den büyük ve $N$'den küçüktür. @lem:lsq-sum-zero ve ondan sonraki açıklama gereğince her sinüs toplamı 0'dır, bu yüzden $\mathbf{s}_j \cdot \mathbf{c}_l = 0$. Her kosinüs toplamı, $t_k$'nin önündeki çarpan 0 olmadıkça 0'dır. Bu çarpan 0 olduğunda toplam $N$'dir. $j \neq l$ için $j - l$ de $j + l$ de 0 değildir, bu yüzden $\mathbf{c}_j \cdot \mathbf{c}_l = \mathbf{s}_j \cdot \mathbf{s}_l = 0$. $j = l \ge 1$ için yalnızca $j - l$ sıfırdır ve bu $N/2$ verir. $j = l = 0$ için ikisi de sıfırdır ve $\mathbf{c}_0 \cdot \mathbf{c}_0 = N$ olur.
 :::
 
+::: lean prop:discrete-fourier
+:::
+
 ## Fourier katsayıları
 
 ::: definition def:fourier-coefficient (Fourier katsayısı)
 $\mathbf{f}$, $f$'nin $N$ tane $t_k$ zamanındaki örneklerinin vektörü olsun. Aşağıdaki sayıların her birine $\mathbf{f}$'nin bir ayrık **Fourier katsayısı** (Fourier coefficient) denir:
 $$ a_0 = \frac{1}{N}\,\mathbf{f} \cdot \mathbf{c}_0, \qquad a_j = \frac{2}{N}\,\mathbf{f} \cdot \mathbf{c}_j, \qquad b_j = \frac{2}{N}\,\mathbf{f} \cdot \mathbf{s}_j \qquad (1 \le j < N/2) . $$
+:::
+
+::: lean def:fourier-coefficient
 :::
 
 Demek ki $a_0$, örneklerin ortalamasıdır. Her katsayı, $\mathbf{f}$'nin ortogonal $\mathbf{v}$ vektörlerinden birinden geçen doğru üzerindeki izdüşümünün $(\mathbf{f} \cdot \mathbf{v})/(\mathbf{v} \cdot \mathbf{v})$ katsayısıdır.

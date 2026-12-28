@@ -1,7 +1,7 @@
 ---
 title: "Faz uzayının hacmi sabittir"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/05-hmec-liouville.md
-source_hash: "823b1b3c"
+source_hash: "948586c5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $H = \frac12p^2 - \cos q$ sarkacının durumlarından oluşan bir disk; anlar $0
 
 ## Liouville hacmi
 
-::: definition def:hmec-liouville-volume (Liouville hacmi)
+::: definition def:hmec-liouville-volume (Liouville hacmi) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $P$, boyutu $2n$ olan bir faz uzayı olsun. $\omega^n = \omega \wedge \dots \wedge \omega$ formu hiçbir noktada sıfır olmaz, dolayısıyla $P$'ye bir yönlendirme verir. Kompakt bir $D \subseteq P$ bölgesinin **Liouville hacmi** (Liouville volume), bu yönlendirmeyle ve integrali tanımlı olan her $D$ için, şudur:
 $$ \operatorname{vol}(D) = \frac{1}{n!}\int_D \omega^n , $$ {#eq:hmec-volume}
 $T^*Q$'nun bir doğal haritasında bu, $\int_D dq^1 \cdots dq^n\,dp_1 \cdots dp_n$ hacmidir.
@@ -26,7 +26,7 @@ Son iddia @eq:dfm-canonical eşitliğidir: $\omega^n$, $\pm n!\,dq^1 \wedge \dot
 
 $H$, $t$'ye bağlıysa bir hareket başladığı ana bağlıdır. $s$ anında $z$'de olan hareketin $t$ anındaki durumu için $\Phi_{t,s}(z)$ yazarız. $H$, $t$'ye bağlı değilse $\Phi_{t,s} = \Phi_{t-s}$ akıştır. Hareketler $P$'den sonlu sürede çıkabilir, dolayısıyla $\Phi_{t,s}$ açık bir $P_{t,s} \subseteq P$ kümesi üzerinde tanımlıdır. Açık $P_{s,t}$ kümesi üzerine bir difeomorfizmadır ve $s$ ile $t$ arasındaki $r$ için $P_{t,s}$ üzerinde $\Phi_{t,s} = \Phi_{t,r} \circ \Phi_{r,s}$'dir ($\mathbb{R} \times P$ üzerindeki $\partial_t + X_H$ alanı için @thm:vff-fundamental-flows).
 
-::: theorem thm:hmec-liouville (Liouville teoremi)
+::: theorem thm:hmec-liouville (Liouville teoremi) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $H$, boyutu $2n$ olan bir $P$ faz uzayı üzerinde, $t$'ye bağlı olabilen pürüzsüz bir fonksiyon olsun. O zaman
 
 1. $P_{t,s}$ üzerinde $\Phi_{t,s}^*\,\omega = \omega$'dır;

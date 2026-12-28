@@ -1,7 +1,7 @@
 ---
 title: Sütun uzayı ve sıfır uzayı
 source: content/A1-linear-algebra/04-spaces/05-column-and-null-space.md
-source_hash: "3a649d7d"
+source_hash: "da78b210"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ $$ C(A) = \operatorname{span}(\mathbf{a}_1, \dots, \mathbf{a}_n), $$
 ve $\mathbb{R}^m$'nin bir alt kümesidir.
 :::
 
+::: lean def:column-space
+:::
+
 ::: definition def:null-space (Sıfır uzayı)
 $A$, $m \times n$ boyutlu bir matris olsun. $A$'nın **sıfır uzayı** (null space), $A\mathbf{x} = \mathbf{0}$ denkleminin çözümlerinin kümesidir,
 $$ N(A) = \{\, \mathbf{x} \in \mathbb{R}^n : A\mathbf{x} = \mathbf{0} \,\}, $$
 ve $\mathbb{R}^n$'nin bir alt kümesidir.
+:::
+
+::: lean def:null-space
 :::
 
 @eq:matrix-vector gereğince $A\mathbf{x} = x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n$, sütunların $\mathbf{x}$'in elemanlarıyla ağırlıklandırılmış doğrusal bileşimidir. $\mathbf{x}$, $\mathbb{R}^n$ üzerinde dolaşırken ağırlıklar $n$ sayılık bütün listeleri dolaşır, dolayısıyla

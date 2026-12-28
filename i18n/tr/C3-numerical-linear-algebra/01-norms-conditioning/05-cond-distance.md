@@ -1,7 +1,7 @@
 ---
 title: Tekilliğe uzaklık
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/05-cond-distance.md
-source_hash: "8873b986"
+source_hash: "a21003ab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Tersinir bir $A$ matrisi ve bir operatör normu için şu sayıya $A$'nın **tek
 $$ \operatorname{dist}(A) = \min \{ \lVert \Delta A \rVert : A + \Delta A \text{ tekil} \} , $$ {#eq:cond-distance}
 $\operatorname{dist}(A)/\lVert A \rVert$ ise bağıl uzaklıktır. Minimum vardır, çünkü tekil matrisler kapalı bir küme oluşturur. $\lVert \Delta A \rVert \le \lVert A \rVert$ koşulunu sağlayan matrisler de kapalı ve sınırlı bir küme oluşturur ve bu küme $\Delta A = -A$ matrisini içerir.
 
-::: theorem thm:cond-gastinel-kahan (Gastinel ve Kahan)
+::: theorem thm:cond-gastinel-kahan (Gastinel ve Kahan) {lean="none: Mathlib has no distance to the singular matrices, and the proof builds a nearest singular matrix from dual vectors in every operator norm"}
 $A$ tersinir olsun. Her operatör normunda
 $$ \operatorname{dist}(A) = \frac{1}{\lVert A^{-1} \rVert} , \qquad \frac{\operatorname{dist}(A)}{\lVert A \rVert} = \frac{1}{\kappa(A)} . $$ {#eq:cond-gastinel-kahan}
 En yakın tekil matrislerden biri $A + \Delta A$ matrisidir. Burada $\Delta A = -w y^* / \lVert A^{-1} \rVert$, $\lVert w \rVert = 1$, $\lVert A^{-1} w \rVert = \lVert A^{-1} \rVert$ ve $y$, $A^{-1} w$ vektörünün bir dual vektörüdür.

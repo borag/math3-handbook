@@ -1,7 +1,7 @@
 ---
 title: Karşıt doğru değildir
 source: content/A3-groups/02-subgroups-cosets/06-cos-converse.md
-source_hash: "5e190242"
+source_hash: "958aaea6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $[G : H] = 2$ ise $G$'deki her $g$ için $g^2 \in H$ olur.
 $g \in H$ ise $g^2 \in H$ olur. $g \notin H$ olsun. İki sol yan küme $H$ ve $gH$'dir ve $gH$, $H$'nin dışındaki elemanların kümesidir. $g^2 \notin H$ olduğunu varsayalım. O zaman $g^2 \in gH$ olur, yani $H$'de bir $h$ için $g^2 = gh$ olur. $g$'yi sadeleştirmek $g = h \in H$ verir ve bu bir çelişkidir. Demek ki $g^2 \in H$.
 :::
 
+::: lean lem:cos-index-two-squares
+:::
+
 ::: proposition prop:cos-a4-no-six ($A_4$'ün mertebesi 6 olan alt grubu yoktur)
 Mertebesi 12 olan $A_4$ grubunun mertebesi 6 olan bir alt grubu yoktur.
 :::
@@ -56,6 +59,9 @@ $g_1, \dots, g_m$, $H$'nin $G$ içindeki sol yan kümelerini, $h_1, \dots, h_n$ 
 Her yan kümeye ulaşılır. $x \in G$ olsun. O zaman bir $i$ için $x \in g_i H$ olur, yani $H$'de bir $h$ ile $x = g_i h$ olur. Bir $j$ için de $h \in h_j K$ olur, dolayısıyla $x \in g_i h_j K$ olur.
 
 Hiçbir yan kümeye iki kez ulaşılmaz. $g_i h_j K = g_{i'} h_{j'} K$ olsun. O zaman $K$'de bir $k$ için $g_i h_j = g_{i'} h_{j'} k$ olur. $h_j$ ve $h_{j'} k$ elemanları $H$'de olduğundan sağ taraf $g_{i'} H$'de, sol taraf $g_i H$'de yer alır. Yani $g_i H = g_{i'} H$ ve $i = i'$ olur. $g_i$'yi sadeleştirmek $h_j = h_{j'} k$ verir, dolayısıyla $h_j K = h_{j'} K$ ve $j = j'$ olur.
+:::
+
+::: lean prop:cos-index-tower
 :::
 
 Sonlu $G$ için kural Lagrange teoreminden de çıkar: $|G|/|K| = (|G|/|H|)(|H|/|K|)$. Yukarıdaki ispat ise $G$'nin sonlu olmasını gerektirmez. Örneğin $[\mathbb{Z} : 12\mathbb{Z}] = [\mathbb{Z} : 4\mathbb{Z}] \cdot [4\mathbb{Z} : 12\mathbb{Z}] = 4 \cdot 3$.

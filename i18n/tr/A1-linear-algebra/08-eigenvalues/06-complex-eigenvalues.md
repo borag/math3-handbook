@@ -1,7 +1,7 @@
 ---
 title: Karmaşık özdeğerler
 source: content/A1-linear-algebra/08-eigenvalues/06-complex-eigenvalues.md
-source_hash: "7349d820"
+source_hash: "0ead0427"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $A$ gerçek bir $n \times n$ matris olsun. $\mathbf{v} \neq \mathbf{0}$ için $A
 $A\mathbf{v} = \lambda\mathbf{v}$ eşitliğinin iki tarafının eşleniğini alın. $A$ gerçek olduğu için sol taraf $\overline{A\mathbf{v}} = A\bar{\mathbf{v}}$ verir. Sağ taraf $\bar{\lambda}\bar{\mathbf{v}}$ verir. Ayrıca $\bar{\mathbf{v}} \neq \mathbf{0}$'dır.
 :::
 
+::: lean prop:eig-conjugate
+:::
+
 @thm:fta-conjugate-roots teoremine göre bu çiftlerin cebirsel katlılıkları da aynıdır. Gerçek bir $3 \times 3$ matrisin ya üç gerçek özdeğeri vardır ya da bir gerçek özdeğeri ve bir eşlenik çifti vardır. İki durumda da en az bir gerçek özdeğeri, dolayısıyla bir gerçek özvektörü vardır. Uzayın gerçek bir dönüşümünün her zaman koruduğu bir ekseni vardır ve uzayın bir dönmesi böyle bir eksen etrafında döner.
 
 ## Dönme ve ölçekleme
@@ -67,6 +70,9 @@ $$ A\mathbf{x} + iA\mathbf{y} = (a - bi)(\mathbf{x} + i\mathbf{y}) = (a\mathbf{x
 $A\mathbf{x}$ ve $A\mathbf{y}$ gerçek olduğundan $A\mathbf{x} = a\mathbf{x} + b\mathbf{y}$ ve $A\mathbf{y} = -b\mathbf{x} + a\mathbf{y}$ olur. $PC$'nin sütunları $a\mathbf{x} + b\mathbf{y}$ ve $-b\mathbf{x} + a\mathbf{y}$'dir, yani $AP = PC$.
 
 Geriye $\mathbf{x}$ ile $\mathbf{y}$'nin bağımsız olduğunu göstermek kalıyor. Öyle olmadığını varsayın. O zaman ikisi de gerçek bir $\mathbf{u} \neq \mathbf{0}$ vektörünün katıdır, diyelim $\mathbf{x} = s\mathbf{u}$ ve $\mathbf{y} = t\mathbf{u}$. Bu durumda $\mathbf{v} = (s + it)\mathbf{u}$ ve $s + it \neq 0$'dır. $A\mathbf{v} = \lambda\mathbf{v}$ eşitliğini $s + it$ ile bölün: $A\mathbf{u} = \lambda\mathbf{u}$ bulursunuz. Sol taraf gerçektir. Sağ tarafın sanal kısmı $-b\mathbf{u} \neq \mathbf{0}$'dır. Bu bir çelişkidir, dolayısıyla $P$ tersinirdir ve $A = PCP^{-1}$ olur.
+:::
+
+::: lean prop:eig-real-form
 :::
 
 ::: example ex:eig-real-form (Bir spiral)

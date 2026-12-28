@@ -1,7 +1,7 @@
 ---
 title: Çarpım
 source: content/A1-linear-algebra/03-matrices/02-product.md
-source_hash: "768fd2bc"
+source_hash: "f87643a9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $B$ bir $n \times p$ matrisi, $A$ bir $m \times n$ matrisi olsun. $B$'nin dönü
 $A$ bir $m \times n$ matrisi, $B$ sütunları $\mathbf{b}_1, \dots, \mathbf{b}_p$ olan bir $n \times p$ matrisi olsun. $AB$ **matris çarpımı** (matrix product), sütunları $A\mathbf{b}_1, \dots, A\mathbf{b}_p$ olan $m \times p$ matrisidir:
 $$ AB = \begin{bmatrix} A\mathbf{b}_1 & A\mathbf{b}_2 & \cdots & A\mathbf{b}_p \end{bmatrix}. $$
 Çarpım yalnızca $A$'nın sütun sayısı $B$'nin satır sayısına eşit olduğunda tanımlıdır.
+:::
+
+::: lean def:matrix-product
 :::
 
 ::: theorem thm:product-composition (Çarpım bileşkedir)
@@ -87,6 +90,9 @@ Bazı matris çiftleri değişmelidir. Her matris kendisiyle, sıfır matrisiyle
 $n \times n$ **birim matris** (identity matrix) $I$ ya da $I_n$, elemanları köşegende 1, başka yerlerde 0 olan matristir. Sütunları $\mathbf{e}_1, \dots, \mathbf{e}_n$'dir, bu yüzden $\mathbb{R}^n$ içindeki her $\mathbf{x}$ için $I\mathbf{x} = \mathbf{x}$ olur.
 :::
 
+::: lean def:identity-matrix
+:::
+
 ::: proposition prop:product-rules (Çarpımın kuralları)
 $A$, $B$ ve $C$ matris, $c$ bir sayı olsun. Boyutlar her iki tarafı tanımlı kıldığında
 
@@ -98,6 +104,9 @@ $A$, $B$ ve $C$ matris, $c$ bir sayı olsun. Boyutlar her iki tarafı tanımlı 
 
 ::: proof
 Kural 1 için, @thm:product-composition iki kez uygulanınca her iki taraf da dönüşümü $\mathbf{x} \mapsto A(B(C\mathbf{x}))$ olan matrislerdir. Bir matris dönüşümüyle belirlenir, çünkü sütunları $\mathbf{e}_1, \dots, \mathbf{e}_n$'nin görüntüleridir. Böylece iki taraf eşittir. Kural 2 ve 3, @eq:product-entry formülünden çıkar, çünkü $\sum_k a_{ik}(b_{kj} + c_{kj}) = \sum_k a_{ik}b_{kj} + \sum_k a_{ik}c_{kj}$ olur ve diğer kurallar için de aynısı geçerlidir. Kural 4 için $IA$'nın $j$. sütunu $I\mathbf{a}_j = \mathbf{a}_j$, $AI$'nın $j$. sütunu $A\mathbf{e}_j = \mathbf{a}_j$'dir.
+:::
+
+::: lean prop:product-rules
 :::
 
 Kural 1 sayesinde $ABC$'yi parantezsiz yazabiliriz ve bir kare matrisin kuvvetlerini tanımlamamıza izin verir: $A^2 = AA$, $A^3 = AAA$ ve $A^0 = I$. $90^\circ$ dönme olan $R$ için $R^2 = -I$, yani yarım tur, ve $R^4 = I$, yani tam turdur.

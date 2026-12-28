@@ -1,7 +1,7 @@
 ---
 title: Bilgisayar grafiğinde doğrusal dönüşümler
 source: content/A1-linear-algebra/06-linear-maps/07-graphics.md
-source_hash: "5ce6ac1f"
+source_hash: "1b299057"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:homogeneous-coordinates (Homojen koordinatlar)
 $\mathbb{R}^n$ içindeki $\mathbf{x} = (x_1, \dots, x_n)$ noktasının **homojen koordinatlar**ı (homogeneous coordinates) $n + 1$ sayıdan oluşan $(x_1, \dots, x_n, 1)$ dizisidir. Daha genel olarak, $\mathbb{R}^{n+1}$ içindeki ve $w \neq 0$ olan her $(y_1, \dots, y_n, w)$ vektörü, $\mathbb{R}^n$ içindeki $(y_1/w, \dots, y_n/w)$ noktasını verir.
+:::
+
+::: lean def:homogeneous-coordinates
 :::
 
 Demek ki bir noktanın birçok homojen koordinatı vardır: $(1, 2, 1)$, $(2, 4, 2)$ ve $(-3, -6, -3)$'ün üçü de düzlemdeki $(1, 2)$ noktasını verir. Noktayı bulmak için son elemana böleriz. Aşağıdaki perspektif izdüşümü bu serbestliği kullanır. Düzlemde fazladan elemanı üçüncü koordinat olarak, uzayda dördüncü koordinat $w$ olarak yazarız.

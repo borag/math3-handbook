@@ -1,7 +1,7 @@
 ---
 title: Dış cebir
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/04-wedge-algebra.md
-source_hash: "fef3246c"
+source_hash: "6fed040f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -87,15 +87,12 @@ ve çarpımı, @def:wedge-exterior-product içindeki kama çarpımını çift do
 
 @prop:wedge-alternating-rules önermesinin 4. maddesi, bağımlı vektörlerin kama çarpımının 0 olduğunu söyler. Bunun karşıtı da doğrudur ve vektörlerin bütün bileşimleri hakkındaki bir soruyu tek bir hesaba çevirir.
 
-::: theorem thm:wedge-independence (Tek bir kama çarpımıyla bağımsızlık)
+::: theorem thm:wedge-independence (Tek bir kama çarpımıyla bağımsızlık) {lean="none: this library has only one direction, not that independent vectors have a nonzero wedge"}
 $V$ sonlu boyutlu olsun. $v_1, \dots, v_k \in V$ vektörleri ancak ve ancak $v_1 \wedge \dots \wedge v_k \ne 0$ ise doğrusal bağımsızdır.
 :::
 
 ::: proof
 Vektörler bağımlıysa, @prop:wedge-alternating-rules önermesinin 4. maddesi gereğince kama çarpımları 0'dır. Bağımsızlarsa, onları $V$'nin bir $v_1, \dots, v_n$ tabanına genişletin. Bu taban için @thm:wedge-basis gereğince $v_1 \wedge \dots \wedge v_k = e_{\{1, \dots, k\}}$, $\Lambda^k V$'nin bir taban elemanıdır, dolayısıyla 0 değildir.
-:::
-
-::: lean thm:wedge-independence
 :::
 
 Koordinatlarla söylersek: $[v_1 \; \cdots \; v_k]$ matrisinin rankı ancak ve ancak $k \times k$ minörlerinden en az biri 0'dan farklı ise $k$'dir.

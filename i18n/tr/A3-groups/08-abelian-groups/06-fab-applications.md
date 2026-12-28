@@ -1,7 +1,7 @@
 ---
 title: Uygulamalarda Abel grupları
 source: content/A3-groups/08-abelian-groups/06-fab-applications.md
-source_hash: "44562334"
+source_hash: "6a7772a1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Demek ki $U(7)$, mertebesi 6 olan bir devirli gruptur. 8 modülünde her $u$ ter
 Sonlu bir $G$ grubunda her $g \in G$ için $g^m = e$ olacak biçimdeki en küçük $m \geq 1$ tam sayısına $G$'nin **üs**sü (exponent) denir. Toplamsal yazımda koşul $mg = 0$ biçimindedir.
 :::
 
+::: lean def:fab-exponent
+:::
+
 Üs, elemanların mertebelerinin en küçük ortak katıdır, çünkü ancak ve ancak $g$'nin mertebesi $m$'yi bölüyorsa $g^m = e$ olur (@prop:grp-order-divides). Lagrange teoremine göre (@thm:cos-lagrange) her mertebe $|G|$'yi böler, bu yüzden üs de $|G|$'yi böler. $S_3$'ün üssü $\operatorname{lcm}(1, 2, 3) = 6 = |S_3|$ olur, ama $S_3$'te mertebesi 6 olan bir eleman yoktur. Değişmeli gruplarda bu durum olmaz.
 
 ::: proposition prop:fab-exponent-element (Üs bir mertebedir)
@@ -24,6 +27,9 @@ $G$, değişmez çarpanları $d_1 \mid \dots \mid d_t$ olan sonlu bir değişmel
 
 ::: proof
 $G = \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ yazalım. Her $d_i$, $d_t$'yi böler, bu yüzden her $g$ için $d_t g = 0$ olur ve üs $d_t$'yi böler. $(0, \dots, 0, 1)$ elemanının mertebesi $d_t$'dir, dolayısıyla üs $d_t$'dir. Grup, mertebesi $|G|$ olan bir elemanı varsa, yani $d_t = |G|$ ise devirlidir.
+:::
+
+::: lean prop:fab-exponent-element
 :::
 
 @exr:fab-exponent-element yapı teoremini kullanmayan ikinci bir ispat verir.
@@ -40,6 +46,9 @@ $F$ bir cisim olsun ve $H$, $F$'nin sıfırdan farklı elemanlarının çarpma a
 $H$ değişmeli bir gruptur. Üssü $e$ olsun. Her $h \in H$ için $h^e = 1$ olur, yani $h$, $x^e - 1$ polinomunun bir köküdür. Bu polinomun en çok $e$ kökü vardır, bu yüzden $|H| \leq e$ olur. $e$, $|H|$'yi böldüğü için $e = |H|$ elde ederiz ve @prop:fab-exponent-element gereğince $H$ devirlidir.
 :::
 
+::: lean prop:fab-field-cyclic
+:::
+
 $U(p)$'nin bir üretecine $p$ modülünde bir *ilkel kök* denir. İspat bir ilkel kökün var olduğunu gösterir ama onu bulmaz. Uygulamada sırayla $2, 3, \dots$ denenir: ancak ve ancak $p - 1$'i bölen her $q$ asalı için $a^{(p-1)/q} \neq 1$ ise $a$ bir ilkel köktür. $p = 7$ için asallar $2$ ve $3$'tür; $3^3 = 6$ ve $3^2 = 2$ olduğundan $3$ bir ilkel köktür, başta gördüğümüz gibi. $2$ ilkel kök değildir, çünkü $2^3 = 1$.
 
 ## Tersinir elemanlar grupları
@@ -54,6 +63,9 @@ Bu yüzden asal kuvvetler için $U(p^k)$'yi bulmak yeterlidir. $U(p^k)$ grubunun
    $$ U(2^k) = \langle -1 \rangle \times \langle 5 \rangle \cong \mathbb{Z}/2 \times \mathbb{Z}/2^{k-2} . $$
 :::
 
+::: lean prop:fab-units-structure
+:::
+
 1\. maddenin ispatı $1 + p$'nin mertebesine ihtiyaç duyar.
 
 ::: lemma lem:fab-one-plus-p ($1 + p$'nin kuvvetleri)
@@ -65,6 +77,9 @@ $$ (1 + p)^{p^j} \equiv 1 + p^{j+1} \pmod{p^{j+2}} . $$
 $j = 0$ için iki taraf da $1 + p$'dir. $(1 + p)^{p^j} = 1 + p^{j+1} u$ ve $u \equiv 1 \pmod p$ olsun. İki tarafın $p$. kuvvetini binom teoremiyle alalım:
 $$ (1 + p^{j+1} u)^p = 1 + p \cdot p^{j+1} u + \binom{p}{2} p^{2j+2} u^2 + \dots + p^{p(j+1)} u^p . $$
 $p$ tek sayı olduğu için $p$, $\binom{p}{2} = p(p-1)/2$'yi böler, bu yüzden üçüncü terim $p^{2j+3}$ ile bölünür. Sonraki terimler $p^{3j+3}$ ile bölünür. İki üs de en az $j + 3$'tür. Böylece kuvvet $p^{j+3}$ modülünde $1 + p^{j+2} u$ olur ve $u \equiv 1 \pmod p$ olduğundan $p^{j+2} u \equiv p^{j+2}$ olur ($p^{j+3}$ modülünde).
+:::
+
+::: lean lem:fab-one-plus-p
 :::
 
 ::: proof
@@ -81,6 +96,9 @@ $p$ tek sayı olan bir asal ve $k \geq 1$ olmak üzere, $U(n)$ grubu ancak ve an
 
 ::: proof
 Bu $n$ değerleri için grup, @prop:fab-units-structure gereğince devirlidir, çünkü $U(2p^k) \cong U(2) \times U(p^k) \cong U(p^k)$. Devirli bir grupta mertebesi 2 olan en çok bir eleman vardır. $n$ listede yoksa ya $8$, $n$'yi böler ya da $n = m_1 m_2$ olur ve $m_1, m_2 \geq 3$ aralarında asaldır. İlk durumda $a \geq 3$ için $U(2^a)$ bir çarpandır ve mertebesi 2 olan üç elemanı vardır. İkinci durumda $U(n) \cong U(m_1) \times U(m_2)$ olur ve $m_i \geq 3$ olduğundan $-1$ her çarpanda mertebesi 2 olan bir elemandır. $x$ ve $y$'nin mertebesi 2 ise çarpımda $(x, 1)$, $(1, y)$ ve $(x, y)$ mertebesi 2 olan üç elemandır. Her iki durumda da $U(n)$ devirli değildir.
+:::
+
+::: lean cor:fab-units-cyclic
 :::
 
 @fig:fab-units, $U(n)$'nin devirli olduğu $n \leq 60$ sayılarını gölgeler. $n$ büyüdükçe bu sayılar seyrelir, çünkü büyük $n$'lerin çoğu, ikisi de en az 3 olan iki aralarında asal çarpanın çarpımıdır.

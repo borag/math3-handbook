@@ -1,7 +1,7 @@
 ---
 title: Parçalanışlar, polinomlar ve yaklaşık tersler
 source: content/C3-numerical-linear-algebra/13-preconditioning/05-pcd-splitting.md
-source_hash: "097ad1fb"
+source_hash: "cfe86819"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ O zaman @prop:cit-ssor-split içindeki SSOR matrisi $M$, $\check{L} \check{L}^{\
 Çarpalım: $\check{L} \check{L}^{\mathsf T} = (\omega (2 - \omega))^{-1} (D - \omega L) D^{-1/2} D^{-1/2} (D - \omega L^{\mathsf T})$. Bu, @prop:cit-ssor-split içindeki $M$'dir. $\check{L}$'nin köşegeni $D^{1/2} / \sqrt{\omega(2 - \omega)} > 0$'dır. Kesin alt kısmı $L D^{-1/2}$'nin bir katıdır ve bu matris $L$'nin desenine sahiptir.
 :::
 
+::: lean prop:pcd-ssor-symmetric
+:::
+
 Demek ki **SSOR ön koşullandırıcısı** (SSOR preconditioner), hesaplanması gerekmeyen bir çarpanı olan IC(0)'a benzer. @prop:cit-ssor-split gereğince (hatırlatma), $M$ pozitif tanımlıdır ve $M^{-1} A$'nın özdeğerleri $(0, 1]$ aralığındadır. $\omega$, SOR'un en iyi değerine yakın olduğunda model problemde $\kappa(M^{-1} A)$ mertebesi $h^{-1}$ olur. $\omega = 1$ için bu mertebe $h^{-2}$'dir [@axelsson1994]. Bunu ispatsız veriyoruz. @fig:pcd-kappa-h içinde $\omega_{\mathrm{opt}}$ ile SSOR, $m = 63$ için $\kappa = 16.20$ değerine sahiptir ve oranları 2'ye yakındır. @fig:pcd-opening içinde 34 adım gerektirir ve bu, beş yöntem arasında en azıdır.
 
 ## Polinom ön koşullandırıcılar
@@ -36,6 +39,9 @@ $A = I - B$ ve $\rho(B) < 1$ olsun, ayrıca $p_k(A) = I + B + \dots + B^{k - 1}$
 Toplam sadeleşir: $(I + B + \dots + B^{k - 1})(I - B) = I - B^{k}$. $B = I - A$ olduğundan $p_k(A)$, $A$'nın bir polinomudur. $I - B^{k}$'nin özdeğerleri $1 - \mu^{k}$'dir ve $\lvert \mu^{k} \rvert \le \rho(B)^{k}$ sağlanır.
 :::
 
+::: lean prop:pcd-neumann
+:::
+
 Jacobi ölçeklemesinden sonra $D^{-1/2} A D^{-1/2} = I - B$ olur. Köşegeni pozitif ve kesin olarak köşegen baskın bir $A$ için $\rho(B) < 1$ geçerlidir (@exr:pcd-neumann). Neumann polinomu yalnızca $\lambda = 1$ civarında iyidir. $A$'nın spektrumu bilinen bir $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$ aralığındaysa en iyi seçim, $1 - \lambda p(\lambda)$'yı @eq:cit-chebyshev-p içindeki ölçeklenmiş Chebyshev polinomu yapan seçimdir (hatırlatma). O zaman $\lambda p(\lambda)$, bu aralıkta 1'e en çok $1 / T_k(\sigma)$ kadar uzaktadır.
 
 Bir sınır vardır. CG, gerçek spektrum için en iyi polinomu zaten uygular. $k - 1$ dereceli bir polinom ön koşullandırıcı, her dış adımın maliyetini $k$ çarpıma çıkarır ve çarpımların toplam sayısı CG'ninkinin altına düşmez. Kazandırdığı şey iç çarpımlardır. Paralel bir makinede her iç çarpım bir global toplam gerektirir.
@@ -48,9 +54,12 @@ $A$'yı yaklaşıklayıp ters almak yerine neden doğrudan $A^{-1}$ yaklaşıkla
 $J$ bir konum kümesi olsun. $(i, j) \notin J$ için $m_{ij} = 0$ olan bütün $M$ matrisleri arasında $\lVert A M - I \rVert_F$ değerini en küçük yapan $M$ matrisine, $A$'nın $J$ üzerindeki **seyrek yaklaşık ters** (sparse approximate inverse) denir; kısaca SPAI yazılır.
 :::
 
+::: lean def:pcd-spai
+:::
+
 Frobenius normu problemi sütunlara ayırır ve SPAI'yi paralel yapan şey budur [@grote1997].
 
-::: proposition prop:pcd-spai-columns (Her sütun için bir en küçük kareler problemi)
+::: proposition prop:pcd-spai-columns (Her sütun için bir en küçük kareler problemi) {lean="none: the reduction to n small least squares problems needs the restriction of A to the rows I_j and the columns J_j, a long bookkeeping of index sets that is not done here"}
 $J_j = \{ i : (i, j) \in J \}$, $M$'nin $j$ numaralı sütununun izin verilen satırları olsun. $I_j$ ise, $A$'nın $t \in J_j$ olan $a_t$ sütunlarından en az birinin sıfırdan farklı olduğu satırlar olsun. O zaman bu değeri en küçük yapan matrisin $m_j$ sütunu için $m_j(J_j) = \hat{m}_j$ olur. Burada $\hat{m}_j$, $\lVert A(I_j, J_j) \hat{m} - e_j(I_j) \rVert_2$ değerini en küçük yapar. $n$ problem birbirinden bağımsızdır ve her birinin boyutu $\lvert I_j \rvert \times \lvert J_j \rvert$'dir.
 :::
 

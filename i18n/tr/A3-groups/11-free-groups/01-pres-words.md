@@ -1,7 +1,7 @@
 ---
 title: Kelimeler
 source: content/A3-groups/11-free-groups/01-pres-words.md
-source_hash: "86a66cd4"
+source_hash: "4935e0a3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,12 +20,18 @@ Bir grubun elemanlarıyla değil, biçimsel sembollerle çalışırız. $S$ bir 
 $S$ bir küme olsun. $S$ üzerinde bir kelime, $S \cup S^{-1}$ kümesinden harflerin sonlu bir $x_1 x_2 \cdots x_n$ dizisidir. $n$ sayısı onun uzunluğudur. Uzunluğu 0 olan kelime boş kelimedir ve $1$ ile yazılır. İki kelimenin çarpımı, birini ötekinin arkasına yazarak elde edilen kelimedir.
 :::
 
+::: lean def:pres-word
+:::
+
 Buna göre $a b^{-1} a$ ve $a a b^{-1}$ uzunluğu 3 olan farklı kelimelerdir ve $a b$ ile $b^{-1} a$ kelimelerinin çarpımı $a b b^{-1} a$'dır. $a a a$ için $a^3$, $a^{-1} a^{-1}$ için $a^{-2}$ yazarız. $w = x_1 \cdots x_n$ kelimesinin tersi, $w^{-1} = x_n^{-1} \cdots x_1^{-1}$ kelimesidir.
 
 ## İndirgeme
 
 ::: definition def:pres-reduced (İndirgenmiş kelime)
 İçindeki hiçbir harf eşinin yanında durmuyorsa, yani içinde hiç $x x^{-1}$ yoksa, kelimeye **indirgenmiş kelime** (reduced word) denir. Bir temel indirgeme, kelimeden böyle bir $x x^{-1}$ çiftini siler. Bir $w$ kelimesinin bir indirgenmiş biçimi, $w$'den temel indirgemelerle ulaştığınız bir indirgenmiş kelimedir.
+:::
+
+::: lean def:pres-reduced
 :::
 
 Her temel indirgeme kelimeyi 2 kısaltır, bu yüzden en çok $n/2$ adım sonra indirgenmiş bir kelimeye ulaşırsınız. Çiftleri farklı seçmek, @fig:pres-reduction içindeki gibi farklı yollar verir. Teorem, bütün yolların aynı yerde bittiğini söyler.
@@ -44,6 +50,9 @@ $L_x$ ve $L_{x^{-1}}$ dönüşümleri birbirinin tersidir. $w \in R$ alın. $w$,
 $w = x_1 \cdots x_n$ kelimesi için $L_w = L_{x_1} \circ \cdots \circ L_{x_n}$ alın ve $L_1 = \mathrm{id}$ olsun. Bir temel indirgeme bir $x x^{-1}$ çiftini siler ve $L_x \circ L_{x^{-1}} = \mathrm{id}$ olduğundan $L_w$ değişmez. Bu yüzden $w$'nin her indirgenmiş biçimi $r$ için $L_w = L_r$ olur.
 
 Son olarak, $r = y_1 \cdots y_m$ indirgenmiş kelimesi için $L_r(1) = r$ olur. Gerçekten, dönüşümleri sağdan uygulayın. $L_{y_m}(1) = y_m$. $L_{y_{k+1}} \circ \cdots \circ L_{y_m}(1) = y_{k+1} \cdots y_m$ ise, $r$ indirgenmiş olduğundan $y_{k+1} \neq y_k^{-1}$ olur ve $L_{y_k}$, $y_k$'yi öne koyar. Böylece $w$'nin her indirgenmiş biçimi $r$, $L_w(1)$'e eşittir ve $w$'nin yalnızca bir indirgenmiş biçimi vardır.
+:::
+
+::: lean thm:pres-reduced-unique
 :::
 
 $w$'nin indirgenmiş biçimini $\operatorname{red}(w)$ ile yazarız. Hemen iki sonuç çıkar. $w$, temel indirgemelerle $w'$ kelimesine indirgenirse $\operatorname{red}(w) = \operatorname{red}(w')$ olur. Ayrıca $\operatorname{red}(u v) = \operatorname{red}(\operatorname{red}(u) \operatorname{red}(v))$ olur, çünkü önce iki yarıyı indirgeyip sonra devam edebilirsiniz.

@@ -1,7 +1,7 @@
 ---
 title: Araçlar ve plan
 source: content/A3-groups/12-small-groups/01-cls-tools.md
-source_hash: "62529f11"
+source_hash: "76177bad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $D_4$ ile $Q_8$'i karşılaştırın. İkisinin de 8 elemanı var ve ikisi de de
 
 ::: definition def:cls-order-profile (Mertebe profili)
 $G$ sonlu bir grup olsun. $G$'nin **mertebe profili** (order profile), her $d \geq 1$ tam sayısını $G$'deki mertebesi $d$ olan elemanların sayısına götüren fonksiyondur. Bunu, mertebesi $d$ olan $c \neq 0$ eleman bulunan her $d$ için bir tane olmak üzere, $d{:}c$ biçimindeki ikililerin listesi olarak yazarız.
+:::
+
+::: lean def:cls-order-profile
 :::
 
 Böylece $D_4$'ün profili $1{:}1 \ 2{:}5 \ 4{:}2$, $Q_8$'in profili $1{:}1 \ 2{:}1 \ 4{:}6$ olur. Her profilde sayıların toplamı $|G|$'dir, $d = 1$ için sayı 1'dir ve ortaya çıkan her $d$, Lagrange teoremine (@thm:cos-lagrange) göre $|G|$'yi böler.

@@ -1,7 +1,7 @@
 ---
 title: Simetrik matrisler
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/05-luc-symmetric.md
-source_hash: "f8e8ee5b"
+source_hash: "56061020"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ Satır değişimleri, karşılık gelen sütun değişimleri olmadan yapılırsa
 Simetrik bir $A$ matrisinin **LDLᵀ ayrışımı** (LDLᵀ factorization), $P A P^{\mathsf T} = L D L^{\mathsf T}$ biçimindedir. Burada $P$ bir permütasyon matrisidir, $L$ birim alt üçgen matristir ve $D$ simetrik, blok köşegen bir matristir; blokların mertebesi 1 ya da 2'dir. $D$'nin $k$ ve $k + 1$ satırlarında mertebesi 2 olan bir bloğu varsa, $L$'nin $l_{k + 1, k}$ elemanı 0'dır.
 :::
 
+::: lean def:luc-ldlt
+:::
+
 Bütün blokların mertebesi 1 ve $P = I$ olduğunda bu, köşegen bir $D$ ile A1'deki $A = L D L^{\mathsf T}$ ayrışımıdır (@eq:ldlt).
 
-::: proposition prop:luc-ldlt-exists (Pivotlamasız LDLᵀ)
+::: proposition prop:luc-ldlt-exists (Pivotlamasız LDLᵀ) {lean="none: Mathlib has the LDL decomposition only for positive definite matrices, and the case of invertible leading blocks needs elimination without pivoting"}
 $A$, $n$ mertebesinden simetrik bir matris olsun ve $k = 1, \dots, n - 1$ için $k$ mertebesinden baştaki blokları $A_k$ tersinir olsun. O zaman $L$ birim alt üçgen, $D$ köşegen olmak üzere $A = L D L^{\mathsf T}$ olur ve $\det A_0 = 1$ alınarak $d_k = \det A_k / \det A_{k - 1}$ bulunur.
 :::
 
@@ -46,11 +49,14 @@ Simetrik bir matrisin LDLᵀ ayrışımının $k$. adımında, $\lambda$ etkin b
 4. değilse, $k + 1$ ile $r$'nin simetrik değişiminden sonra mertebesi 2 olan $\begin{pmatrix} a_{kk} & a_{rk} \\ a_{rk} & a_{rr} \end{pmatrix}$ pivotunu.
 :::
 
+::: lean def:luc-bunch-kaufman
+:::
+
 `BunchKaufman` fonksiyonu bu seçimi yapar, sonra bir ya da iki sütunu yok eder.
 
 Altında $a_{ik}$ elemanları bulunan mertebesi 1 olan bir pivot, etkin bloğu onun Schur tümleyeniyle değiştirir: $a_{ij} \leftarrow a_{ij} - a_{ik} a_{kj} / a_{kk}$. Altında iki sütunluk $C$ bloğu bulunan mertebesi 2 olan bir $E$ pivotu, etkin bloğu $A_{22} - C E^{-1} C^{\mathsf T}$ ile değiştirir; bu da yine bir Schur tümleyenidir. $\rho_n$ büyüme çarpanı, bütün bu blokların en büyük elemanının $A$'nın en büyük elemanına oranıdır; C1'deki gibi.
 
-::: theorem thm:luc-bunch-kaufman-growth (Bunch-Kaufman pivotlamasının büyümesi)
+::: theorem thm:luc-bunch-kaufman-growth (Bunch-Kaufman pivotlamasının büyümesi) {lean="none: the bound is about the whole run of the pivoting algorithm, and Mathlib has no symmetric elimination with pivoting"}
 $A$ simetrik ve tersinir olsun. O zaman Bunch-Kaufman pivotlamanın seçtiği her pivot tersinirdir ve
 $$ \rho_n \le \Bigl( 1 + \frac{1}{\alpha} \Bigr)^{n - 1} \approx 2.56^{\, n - 1} . $$ {#eq:luc-bk-growth}
 :::

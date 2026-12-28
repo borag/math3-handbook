@@ -1,7 +1,7 @@
 ---
 title: Alt gruplar
 source: content/A3-groups/02-subgroups-cosets/01-cos-subgroups.md
-source_hash: "5c3cf8cb"
+source_hash: "238776c1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir karenin dört dönmesi $e$, $r$, $r^2$, $r^3$, $D_4$ içinde kendi başına 
 
 ::: definition def:cos-subgroup (Alt grup)
 Bir $G$ grubunun $H$ alt kümesi; $e$ elemanını, $H$ içindeki herhangi $a$, $b$ elemanlarının $ab$ çarpımını ve $H$ içindeki herhangi $a$ elemanının $a^{-1}$ tersini içeriyorsa, $H$'ye $G$ içinde bir **alt grup** (subgroup) denir. Bunu $H \le G$ diye yazarız.
+:::
+
+::: lean def:cos-subgroup
 :::
 
 Alt grup, $G$'nin işleminin $H$'ye kısıtlamasıyla elde edilen bir gruptur. Çarpım $H$ içinde kalır, birleşme özelliği $G$'de geçerli olduğu için $H$'de de geçerlidir ve $H$, $G$'nin birim elemanını ve terslerini içerir. Her $G$ grubunun iki alt grubu vardır: $\{e\}$, yani [aşikâr alt grup]{.idx} ve $G$'nin kendisi. $G$'den farklı bir alt gruba [has alt grup]{.idx} denir. $\le$ bağıntısı geçişkendir: $K \le H$ ve $H \le G$ ise $K \le G$ olur.
@@ -38,6 +41,9 @@ Bir $G$ grubunun bir $H$ alt kümesi, ancak ve ancak $H$ boş değilse ve $H$ i�
 Bir alt grup $e$'yi içerir, yani boş değildir; $a$ ve $b$ ile birlikte $b^{-1}$'i ve sonra $ab^{-1}$'i de içerir. Tersine, $H$ boş olmasın ve $H$ içindeki her $a$, $b$ için $ab^{-1} \in H$ olsun. $H$ içinden bir $a$ seçin. O zaman $e = aa^{-1} \in H$ olur. $H$ içindeki $b$ için $b^{-1} = eb^{-1} \in H$ olur. $H$ içindeki $a$, $b$ için artık $b^{-1} \in H$ olduğunu biliyoruz, dolayısıyla $ab = a(b^{-1})^{-1} \in H$ olur.
 :::
 
+::: lean prop:cos-subgroup-test
+:::
+
 $+$ ile yazılan bir grupta test şöyle okunur: $H$ boş değildir ve $H$ içindeki her $a$, $b$ için $a - b \in H$ olur. Bununla $n\mathbb{Z}$'nin alt grup olduğu tek satırda görülür: $na - nb = n(a - b)$.
 
 Sonlu bir küme için tersler kendiliğinden gelir; Bölüm 1'de permütasyonların kapalılığında da böyle olmuştu.
@@ -50,6 +56,9 @@ Bir grubun boş olmayan sonlu bir $H$ alt kümesi, ancak ve ancak $H$ içindeki 
 Bir alt grup çarpma altında kapalıdır. Tersine, $H$ sonlu, boş olmayan ve çarpma altında kapalı olsun ve $a \in H$ olsun. $a, a^2, a^3, \dots$ kuvvetlerinin hepsi sonlu olan $H$ içinde yer alır, dolayısıyla bunlardan ikisi eşittir: $i < j$ için $a^i = a^j$. O zaman $a^{j-i} = e$ olur, yani $e \in H$ ve $a$'nın sonlu bir $m$ mertebesi vardır. Tersi $a^{-1} = a^{m-1}$, $m = 1$ iken $e$'dir, $m \ge 2$ iken $a$'nın bir kuvvetidir. Demek ki $a^{-1} \in H$ olur.
 :::
 
+::: lean prop:cos-finite-subgroup
+:::
+
 Test sonsuz kümeler için işe yaramaz: $\{1, 2, 3, \dots\}$ kümesi toplama altında kapalıdır ama $\mathbb{Z}$'nin alt grubu değildir. @exr:cos-finite-order-test alıştırması tam koşulu bulur.
 
 ## Kesişimler
@@ -60,6 +69,9 @@ Bir $G$ grubunun boş olmayan herhangi bir alt grup ailesinin kesişimi, $G$'nin
 
 ::: proof
 $H$ kesişim olsun. Ailedeki her alt grup $e$'yi içerir, dolayısıyla $e \in H$ olur. $a$, $b$ elemanları $H$ içindeyse ailedeki her alt grupta yer alırlar ve $ab^{-1}$ de her birinde yer alır. Demek ki $ab^{-1} \in H$ olur ve @prop:cos-subgroup-test gereğince $H$ bir alt gruptur.
+:::
+
+::: lean prop:cos-intersection
 :::
 
 Örneğin $4\mathbb{Z} \cap 6\mathbb{Z}$, hem 4'e hem 6'ya bölünen tam sayıların kümesidir; $12$ en küçük ortak kat olduğu için bu küme $12\mathbb{Z}$'dir. $D_4$ içinde $\{e, r^2, s, r^2 s\}$ ve $\{e, r^2, rs, r^3 s\}$ alt grupları $\{e, r^2\}$ içinde kesişir. Alt grupların birleşimi nadiren bir alt gruptur: $2\mathbb{Z} \cup 3\mathbb{Z}$ kümesi $2$ ve $3$'ü içerir ama $2 + 3 = 5$'i içermez. @exr:cos-union alıştırması, iki alt grubun birleşiminin yalnızca biri ötekini içerdiğinde bir alt grup olduğunu gösterir.

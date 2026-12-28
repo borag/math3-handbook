@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C8-classical-mechanics/01-newton-two-body/exercises.md
-source_hash: "f3e7b982"
+source_hash: "65345466"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -90,4 +90,7 @@ Mathlib'de `crossProduct x y`, `x y : Fin 3 → ℝ`'nin vektörel çarpımıdı
 example (x : Fin 3 → ℝ) (c : ℝ) : crossProduct x (c • x) = 0 := by
   sorry
 ```
+:::
+
+::: lean exr:nwtn-lean-torque
 :::

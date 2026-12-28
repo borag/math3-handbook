@@ -1,14 +1,14 @@
 ---
 title: Çaprazlanmış çarpımlar
 source: content/A6-modules/13-central-simple-algebras/08-csa-crossed-products.md
-source_hash: "4c8560e8"
+source_hash: "4cd796c6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Çaprazlanmış çarpımlar {#sec:csa-link-a5 link=A5}
 
-Bu isteğe bağlı kısım Galois teorisine bağlanır. A5, sonlu bir [[galois-extension|Galois genişlemesi]] olan $L/k$ genişlemesini [[galois-group|Galois grubu]] $G$ üzerinden inceler. Böyle bir genişleme, $L$'yi maksimal alt cisim olarak içeren merkezî basit cebirler kurar. Brauer, Hasse ve Noether'in ve Albert'in bir teoremi gereğince $\mathbb{Q}$'nun sonlu bir genişlemesi üzerindeki her merkezî bölme cebiri bir devirli cebirdir, özel olarak bir çaprazlanmış çarpımdır [@brauerhassenoether1932]. Bu kısım olguları verir; A10 bunları Galois kohomolojisiyle ispatlar.
+Bu isteğe bağlı kısım Galois teorisine bağlanır. A5, sonlu bir [[galois-extension|Galois genişlemesi]] olan $L/k$ genişlemesini [[galois-group|Galois grubu]] $G$ üzerinden inceler. Böyle bir genişleme, $L$'yi maksimal alt cisim olarak içeren merkezî basit cebirler kurar. Brauer, Hasse ve Noether'in ve Albert'in bir teoremi gereğince $\mathbb{Q}$'nun sonlu bir genişlemesi üzerindeki her merkezî bölme cebiri bir devirli cebirdir, özel olarak bir çaprazlanmış çarpımdır [@brauerhassenoether1932]. Bu kısım olguları verir. A10, aşağıdaki çaprazlanmış çarpımlar ve $\operatorname{Br}(L/k)$ üzerine olguları Galois kohomolojisiyle ispatlar. Devirli cebirler üzerine teorem sayı teorisi gerektirir ve A10 onu ispatlamaz.
 
 **Çaprazlanmış çarpımlar.** $L/k$, grubu $G$ olan $n$ dereceli bir Galois genişlemesi olsun. $c : G \times G \to L^\times$ fonksiyonu şu koşulu sağlasın:
 $$ c(\sigma, \tau)\, c(\sigma\tau, \rho) = \sigma\bigl(c(\tau, \rho)\bigr)\, c(\sigma, \tau\rho) \quad \text{şu elemanların her biri için: } \sigma, \tau, \rho \in G . $$ {#eq:csa-cocycle}

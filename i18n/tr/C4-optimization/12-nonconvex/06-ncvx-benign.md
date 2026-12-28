@@ -1,7 +1,7 @@
 ---
 title: "İyi huylu dışbükey olmayan problemler"
 source: content/C4-optimization/12-nonconvex/06-ncvx-benign.md
-source_hash: "bd75c0f4"
+source_hash: "9beb9fdb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:ncvx-benign (İyi huylu fonksiyon)
 $f$'nin her yerel minimum noktası global minimum noktasıysa ve $f$'nin öteki her kritik noktası bir kesin eyer noktasıysa, $C^2$ sınıfından $f \colon \mathbb{R}^n \to \mathbb{R}$ fonksiyonuna **iyi huylu fonksiyon** (benign function) denir.
+:::
+
+::: lean def:ncvx-benign
 :::
 
 Kritik noktaları yalıtılmış olan iyi huylu bir fonksiyonda @thm:ncvx-saddle-measure-zero, rastgele bir başlangıçtan gradyan inişinin, yakınsarsa, $1$ olasılıkla global bir minimum noktasına yakınsadığını söyler. @eq:ncvx-saddle fonksiyonu iyi huyludur. $C^2$ sınıfından ve minimum noktası olan her dışbükey fonksiyon da öyledir, çünkü bütün kritik noktaları global minimum noktalarıdır. $x^4 - x^2$ fonksiyonu iyi huyludur, çünkü $f''(0) = -2$, onun $0$ yerel maksimum noktasını @def:ncvx-strict-saddle anlamında bir kesin eyer noktası yapar. $x^3$ fonksiyonu iyi huylu değildir, çünkü $0$ kritik noktası ne bir minimum noktası ne de bir kesin eyer noktasıdır.

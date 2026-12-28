@@ -1,7 +1,7 @@
 ---
 title: İnceltmeler
 source: content/A3-groups/09-composition-series/03-jh-refinement.md
-source_hash: "f2271a2e"
+source_hash: "616a86ea"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:jh-refinement (İnceltme)
 Bir alt normal serinin bir **inceltme**si (refinement), ilk serinin bütün terimlerini aynı sırayla içeren ve bu terimlerin arasında belki başka terimler de bulunan bir alt normal seridir.
+:::
+
+::: lean def:jh-refinement
 :::
 
 $\mathbb{Z}/12 \supseteq \langle 2 \rangle \supseteq \langle 4 \rangle \supseteq \{0\}$ serisi, $\mathbb{Z}/12 \supseteq \langle 4 \rangle \supseteq \{0\}$ serisinin bir inceltmesidir. Bir inceltme bir terimi yineleyebilir ve o zaman aşikâr bir çarpanı olur. Her seri kendisinin bir inceltmesidir.

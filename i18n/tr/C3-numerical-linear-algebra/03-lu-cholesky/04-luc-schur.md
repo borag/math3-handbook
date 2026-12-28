@@ -1,7 +1,7 @@
 ---
 title: Schur tümleyeni
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/04-luc-schur.md
-source_hash: "2b4954f1"
+source_hash: "ab8ea899"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $A$, $n \times n$ boyutlu bir matris olsun ve şu blok biçiminde yazılsın:
 $$ A = \begin{pmatrix} A_{11} & A_{12} \\ A_{21} & A_{22} \end{pmatrix} , $$
 Burada $A_{11}$ mertebesi $k$ olan tersinir bir bloktur. $A_{11}$'in $A$ içindeki **Schur tümleyeni** (Schur complement), mertebesi $n - k$ olan şu matristir:
 $$ S = A_{22} - A_{21} A_{11}^{-1} A_{12} . $$ {#eq:luc-schur}
+:::
+
+::: lean def:luc-schur-complement
 :::
 
 $k = 1$ için $A_{11}$ bloğu $a_{11}$ sayısıdır ve $S$, @eq:luc-outer içindeki matristir.
@@ -34,6 +37,9 @@ $A$, $A_{11}$ ve $S$, @def:luc-schur-complement içindeki gibi olsun.
 $$ A = \begin{pmatrix} L_{11} & 0 \\ L_{21} & I \end{pmatrix} \begin{pmatrix} U_{11} & U_{12} \\ 0 & \tilde{A}_{22} \end{pmatrix} , $$
 Burada $L_{11}$ birim alt üçgendir, $U_{11}$ köşegeninde $k$ sıfırdan farklı pivot bulunan üst üçgendir ve $\tilde{A}_{22}$ etkin bloktur. Blokları karşılaştırın: $A_{11} = L_{11} U_{11}$, yani $A_{11}$ tersinirdir; ayrıca $A_{12} = L_{11} U_{12}$, $A_{21} = L_{21} U_{11}$ ve $A_{22} = L_{21} U_{12} + \tilde{A}_{22}$ olur. Buradan şunu buluruz:
 $$ \tilde{A}_{22} = A_{22} - L_{21} U_{12} = A_{22} - (A_{21} U_{11}^{-1})(L_{11}^{-1} A_{12}) = A_{22} - A_{21} A_{11}^{-1} A_{12} = S . $$
+:::
+
+::: lean prop:luc-schur-det
 :::
 
 3\. madde, yok etmenin gruplanış biçimine bağlı olmadığını söyler. Sütunları tek tek ya da bloklu algoritmanın yaptığı gibi $k$ sütunluk bir bloğu birden yok edin, geriye aynı matris kalır. Bu aynı zamanda pivotları determinantlar cinsinden verir. $A_k$, mertebesi $k$ olan baştaki blok olsun. 1. ve 3. maddelere göre $\det A_k$, ilk $k$ pivotun çarpımıdır, bu yüzden $k$. adımın pivotu $\det A_k / \det A_{k - 1}$'dir. Wilkinson'ın @eq:luc-complete-bound sınırını kurduğu formül budur.
@@ -56,11 +62,14 @@ $$ \begin{pmatrix} x \\ y \end{pmatrix}^{\mathsf T} A \begin{pmatrix} x \\ y \en
 Bu ifade $y^{\mathsf T} S y$'ye eşittir. $(x, y)$ vektörü 0 değildir, bu yüzden $y^{\mathsf T} S y > 0$ olur.
 :::
 
+::: lean thm:luc-schur-spd
+:::
+
 $k = 1$ için teorem, [[cholesky-factorization|Cholesky ayrışımının]] varlığını yeniden verir (@thm:cholesky): $a_{11}$ pivotu pozitiftir, Schur tümleyeni pozitif tanımlıdır ve gerisini tümevarım yapar. Yani pivotlamasız yok etme, pozitif tanımlı bir matris üzerinde asla başarısız olmaz ve her pivot pozitiftir. `TestSchur` testi bunu mertebesi 12 olan rastgele pozitif tanımlı matrislerde her $k$ için kontrol eder.
 
 Aynısı köşegen baskınlık için de geçerlidir. C1, yok etmenin bir adımının satırlara göre kesin olarak köşegen baskınlığı koruduğunu ispatlamıştı (@thm:dls-diagonal-dominance).
 
-::: proposition prop:luc-dominance-kept (Köşegen baskın matrislerin Schur tümleyenleri)
+::: proposition prop:luc-dominance-kept (Köşegen baskın matrislerin Schur tümleyenleri) {lean="none: C1 ties only the case of one step, thm:dls-diagonal-dominance, and k steps need the quotient property of Schur complements, which Mathlib does not have"}
 $A$ satırlara göre [[strictly-diagonally-dominant|kesin olarak köşegen baskın]] ise her $k$ için $A_{11}$ bloğu tersinirdir ve $A_{11}$'in Schur tümleyeni satırlara göre kesin olarak köşegen baskındır. Aynısı sütunlara göre de geçerlidir.
 :::
 

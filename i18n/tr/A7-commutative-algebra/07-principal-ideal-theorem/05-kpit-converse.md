@@ -1,7 +1,7 @@
 ---
 title: "Karşıt"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/05-kpit-converse.md
-source_hash: "95f2f0dd"
+source_hash: "07ca6753"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,7 @@ $A$ bir Noether halkası ve $\mathfrak{p}$, yüksekliği $n$ olan bir asal olsun
 $\mathfrak{q}$, $I_i$ üzerinde minimal olsun. $I_{i - 1}$'i içerir, dolayısıyla @prop:prsp-minimal-exist gereğince bir $\mathfrak{q}_j$'yi içerir. $x_i$'yi de içerir, dolayısıyla $\mathfrak{q} \neq \mathfrak{q}_j$ ve $\operatorname{ht}(\mathfrak{q}) \ge \operatorname{ht}(\mathfrak{q}_j) + 1 = i$ olur. @thm:kpit-height gereğince $\operatorname{ht}(\mathfrak{q}) \le i$ olur.
 
 Sonunda $I_n \subseteq \mathfrak{p}$ olur, dolayısıyla $\mathfrak{p}$, $I_n$ üzerinde minimal olan ve yüksekliği $n$ olan bir $\mathfrak{q}$ asalını içerir. $\mathfrak{q} \neq \mathfrak{p}$ ise $\operatorname{ht}(\mathfrak{p}) \ge n + 1$ olur. Demek ki $\mathfrak{p} = \mathfrak{q}$, $I_n$ üzerinde minimaldir.
+
 2. @cor:kpit-local-finite gereğince $d = \operatorname{ht}(\mathfrak{m})$ sonludur. 1. maddeyi $\mathfrak{m}$'ye uygulayın. Her asal $\mathfrak{m}$'nin içindedir, dolayısıyla $\mathfrak{m}$, $(x_1, \dots, x_d)$'yi içeren biricik asaldır ve bu idealin radikali $\mathfrak{m}$'dir.
 :::
 

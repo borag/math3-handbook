@@ -1,7 +1,7 @@
 ---
 title: Koordinatlar
 source: content/A1-linear-algebra/05-dimension/05-coordinate-vectors.md
-source_hash: "e0925bcc"
+source_hash: "64db67eb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $\mathbb{F}^n$ içindeki her $(c_1, \dots, c_n)$ listesi, $V$'nin tek bir vektö
 
 ::: proof
 $\mathbf{x} = \sum a_i\mathbf{v}_i$ ve $\mathbf{y} = \sum b_i\mathbf{v}_i$ olsun. Vektör uzayının kurallarına göre $\mathbf{x} + \mathbf{y} = \sum (a_i + b_i)\mathbf{v}_i$ ve $c\mathbf{x} = \sum (ca_i)\mathbf{v}_i$ olur. @prop:unique-combination gereğince koordinatları veren bileşimler bunlardır, bu yüzden $\mathbf{x} + \mathbf{y}$'nin koordinatları $a_i + b_i$, $c\mathbf{x}$'in koordinatları $ca_i$'dir. $(c_1, \dots, c_n)$ listesi $\sum c_i\mathbf{v}_i$ vektörünün koordinat vektörüdür ve başka hiçbir vektörün değildir. Bu da yine @prop:unique-combination sonucudur.
+:::
+
+::: lean prop:coordinates-linear
 :::
 
 Demek ki $\mathbf{x} \mapsto [\mathbf{x}]_{\mathcal{B}}$, $V$ ile $\mathbb{F}^n$ arasında toplamlara ve katlara uyan birebir bir eşlemedir. $V$ içindeki bir doğrusal bileşim, koordinat vektörlerinin aynı doğrusal bileşimine gider ve $\mathbf{0}$, $\mathbf{0}$'a gider. Böylece $V$'nin vektörleri ancak ve ancak koordinat vektörleri bağımsız olduğunda bağımsızdır ve bir vektör ancak ve ancak koordinat vektörü diğerlerinin koordinat vektörlerinin germesinde olduğunda diğerlerinin germesindedir. Bu bölümün $n$ boyutlu bir uzay hakkındaki her sorusu $\mathbb{F}^n$ hakkında bir soruya dönüşür ve yok etme onu yanıtlar. Bölüm 6 böyle bir eşlemeye izomorfizma der.

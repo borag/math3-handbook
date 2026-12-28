@@ -1,18 +1,15 @@
 ---
 title: "İdeal alçak geçiren filtre"
 source: content/C6-signal-processing/04-filters/02-fltr-ideal.md
-source_hash: "924907cc"
+source_hash: "bc782fbe"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Bir kutunun katsayıları
 
-::: definition def:fltr-ideal (İdeal alçak geçiren filtre)
+::: definition def:fltr-ideal (İdeal alçak geçiren filtre) {lean="none: this library has only the function by which the filter multiplies, not the filter as a system"}
 $0 < \omega_c < \pi$ olsun. Kesim frekansı $\omega_c$ olan **ideal alçak geçiren filtre** (ideal low-pass filter), $\hat x$'i, periyodu $2\pi$ olan ve $\lvert \omega \rvert \le \omega_c$ için $m(\omega) = 1$, $\omega_c < \lvert \omega \rvert \le \pi$ için $m(\omega) = 0$ olan $m$ fonksiyonuyla çarpan, $\ell^2$ üzerindeki sınırlı sistemdir.
-:::
-
-::: lean def:fltr-ideal
 :::
 
 Bu, @thm:ltis-multiplier teoremindeki sistemlerden biridir. Darbe yanıtının örnekleri $m$'nin Fourier katsayılarıdır:

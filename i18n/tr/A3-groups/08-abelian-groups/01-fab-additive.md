@@ -1,7 +1,7 @@
 ---
 title: Toplamsal yazılan değişmeli gruplar
 source: content/A3-groups/08-abelian-groups/01-fab-additive.md
-source_hash: "f1baca9c"
+source_hash: "3acb305c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Sağdaki küme her $g_i$'yi içerir, toplamlar ve negatifler altında kapalıdı
 
 ::: definition def:fab-finitely-generated (Sonlu üreteçli değişmeli grup)
 Bir $G$ değişmeli grubunda $G = \langle g_1, \dots, g_n \rangle$ olacak biçimde $G$'nin sonlu sayıda $g_1, \dots, g_n$ elemanı varsa $G$ grubuna **sonlu üreteçli** (finitely generated) denir. $g_i$ elemanlarına bu durumda $G$'nin *üreteçleri* denir.
+:::
+
+::: lean def:fab-finitely-generated
 :::
 
 ::: example ex:fab-fg (Sonlu üreteçli gruplar)
@@ -42,6 +45,9 @@ Bir $G$ değişmeli grubu ancak ve ancak $\mathbb{Z}^n$'nin bir $K$ alt grubu i�
 $G$, $g_1, \dots, g_n$ ile üretiliyorsa yukarıdaki $\varphi$ dönüşümü $\mathbb{Z}^n / K \cong G$ verir. Tersine, $\mathbb{Z}^n / K$ grubu $e_i + K$ biçimindeki $n$ yan kümeyle üretilir ve bir izomorfizma üreteçleri üreteçlere taşır.
 :::
 
+::: lean prop:fab-quotient-of-zn
+:::
+
 Yani sonlu üreteçli değişmeli grupların incelenmesi, $\mathbb{Z}^n$'nin $K$ alt gruplarının incelenmesidir. Örneğin $(1, 0)$ ve $(0, 1)$ üreteçleriyle $\mathbb{Z}/2 \times \mathbb{Z}/3$ grubunun bağıntıları $(2, 0)$, $(0, 3)$ ve bunların bütün bileşimleridir, dolayısıyla $K = 2\mathbb{Z} \times 3\mathbb{Z}$.
 
 $\mathbb{Z}^n$'yi $\mathbb{R}^n$ içinde koordinatları tam sayı olan noktalar olarak çiziyoruz. $\mathbb{Z}^2$'nin, paralel olmayan iki vektörün gerdiği bir alt grubu, $\mathbb{Z}^2$ ızgarasının içinde bir nokta ızgarasıdır. Buna *alt kafes* diyoruz. Girişteki @fig:fab-opening içinde $L$ alt kafesi $(3, 1)$ ve $(1, 2)$ ile gerilir. $(x, y) \mapsto x + 2y \bmod 5$ dönüşümü, $\mathbb{Z}^2$'den $\mathbb{Z}/5$ üzerine bir homomorfizmadır, iki vektörü de $0$'a gönderir ve çekirdeği @sec:fab-structure kısmında gösterildiği gibi $L$'dir. Böylece $\mathbb{Z}^2 / L \cong \mathbb{Z}/5$. Şekildeki etiketler $L$'nin yan kümeleridir.
@@ -54,6 +60,9 @@ $\mathbb{Z} \times \mathbb{Z}/4$ grubunda $(0, 1)$ elemanının mertebesi 4, $(1
 Bir $G$ değişmeli grubunun sonlu mertebeli elemanına *burulma elemanı* denir. $G$'nin **burulma alt grubu** (torsion subgroup), burulma elemanlarının şu kümesidir:
 $$ T(G) = \{ g \in G : ng = 0 \text{ şu tam sayılardan biri için: } n \geq 1 \} $$
 $T(G) = \{0\}$ ise $G$ grubuna *burulmasız* denir.
+:::
+
+::: lean def:fab-torsion
 :::
 
 $T(G)$ kümesi bir alt gruptur. $0$'ı içerir. $m, n \geq 1$ için $mg = 0$ ve $nh = 0$ ise
@@ -73,6 +82,9 @@ Her $G$ değişmeli grubu için $G / T(G)$ bölüm grubu burulmasızdır.
 
 ::: proof
 $g + T(G)$, $G / T(G)$ içinde sonlu $n$ mertebesine sahip olsun. O zaman $ng \in T(G)$, yani bir $m \geq 1$ için $m(ng) = 0$. Dolayısıyla $(mn) g = 0$ ve $g \in T(G)$. Böylece $g + T(G)$, bölüm grubunun birim elemanıdır.
+:::
+
+::: lean prop:fab-torsion-quotient
 :::
 
 @sec:fab-structure kısmındaki yapı teoremi, sonlu üreteçli bir değişmeli grubun, sonlu olan burulma alt grubu ile bir $\mathbb{Z}^s$ grubunun çarpımı olduğunu gösterir. Burulma alt grubu sayabildiğimiz kısımdır, $\mathbb{Z}^s$ ise çizebildiğimiz kısımdır.

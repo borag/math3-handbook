@@ -1,7 +1,7 @@
 ---
 title: Doğrusal indirgeme bağıntıları
 source: content/A1-linear-algebra/08-eigenvalues/07-recurrences.md
-source_hash: "37da8594"
+source_hash: "59d41c52"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ burada $c_1, c_2$ sayıları $a_0$ ve $a_1$ ile belirlenir.
 
 ::: proof
 $r_1 \neq r_2$ özdeğerleri farklıdır, bu yüzden @cor:distinct-eigenvalues gereğince $(r_1, 1)$ ve $(r_2, 1)$ bir özvektör tabanı oluşturur. @prop:eig-recurrence gereğince bazı $c_1, c_2$ için $\mathbf{u}_k = c_1 r_1^k(r_1, 1) + c_2 r_2^k(r_2, 1)$ olur. İkinci eleman $a_k$'dir. $k = 0$ ve $k = 1$ için formül $c_1 + c_2 = a_0$ ve $c_1 r_1 + c_2 r_2 = a_1$ verir. $r_1 \neq r_2$ olduğundan bu sistemin tek bir çözümü vardır.
+:::
+
+::: lean cor:eig-two-term
 :::
 
 Kökler karmaşıksa formül karmaşık $c_1, c_2$ ile geçerlidir ve @sec:complex-eigenvalues onu sinüs ve kosinüslü gerçek bir formüle dönüştürür.

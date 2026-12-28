@@ -1,7 +1,7 @@
 ---
 title: Diferansiyel denklem sistemleri
 source: content/A1-linear-algebra/09-markov-graphs-odes/04-linear-odes.md
-source_hash: "a1376d17"
+source_hash: "e2a280da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ $A\mathbf{v} = \lambda\mathbf{v}$ ise $\mathbf{x}(t) = e^{\lambda t}\mathbf{v}$ 
 $\mathbf{x}$'in her elemanı $v_ie^{\lambda t}$'dir ve türevi $\lambda v_ie^{\lambda t}$'dir. Böylece $\mathbf{x}'(t) = \lambda e^{\lambda t}\mathbf{v} = e^{\lambda t}A\mathbf{v} = A\mathbf{x}(t)$.
 :::
 
+::: lean prop:dyn-eigen-solution
+:::
+
 $e^{\lambda t}\mathbf{v}$ çözümü $\mathbf{v}$'nin doğrusu üzerinde kalır; $\lambda > 0$ için dışarı, $\lambda < 0$ için içeri doğru hareket eder. Bu, @fig:dynamics-opening içindeki düz çözümdür. Bir özvektör tabanıyla bu tür çözümleri birleştirerek her başlangıç değerini karşılayabiliriz.
 
 ::: proposition prop:dyn-diagonalizable ($\mathbf{x}' = A\mathbf{x}$ sisteminin özvektörlerle çözümü)
@@ -57,6 +60,9 @@ $$ \mathbf{x}(t) = c_1e^{\lambda_1 t}\mathbf{v}_1 + c_2e^{\lambda_2 t}\mathbf{v}
 
 ::: proof
 @prop:dyn-eigen-solution ve doğrusallık gereğince @eq:dyn-solution bir çözümdür ve $t = 0$ için $\sum c_i\mathbf{v}_i = \mathbf{x}_0$ olur. Tekliği göstermek için $P = [\mathbf{v}_1 \cdots \mathbf{v}_n]$ ve $D = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$ alalım, böylece $A = PDP^{-1}$ olur. $\mathbf{x}$ herhangi bir çözüm olsun ve $\mathbf{y} = P^{-1}\mathbf{x}$ koyalım. O zaman $\mathbf{y}' = P^{-1}\mathbf{x}' = P^{-1}PDP^{-1}\mathbf{x} = D\mathbf{y}$. Bu sistem her $i$ için ayrı ayrı $y_i' = \lambda_iy_i$ der ve $\mathbf{y}(0) = P^{-1}\mathbf{x}_0 = (c_1, \dots, c_n)$ olduğundan $y_i(0) = c_i$'dir. @prop:dyn-scalar gereğince $y_i(t) = c_ie^{\lambda_i t}$. Böylece $\mathbf{x} = P\mathbf{y}$, @eq:dyn-solution eşitliğidir.
+:::
+
+::: lean prop:dyn-diagonalizable
 :::
 
 $\mathbf{y} = P^{-1}\mathbf{x}$ değişken değişikliği, @sec:diagonalization kısmındaki fikrin bir kez daha uygulanmasıdır: özvektör tabanında sistem, her koordinat için bir tane olmak üzere $n$ ayrı denkleme ayrılır. @eq:dyn-solution ile @eq:eig-recurrence eşitliğini karşılaştırın: bir adımın $\lambda^k$ kuvvetleri, bir akışın $e^{\lambda t}$ üstellerine dönüşür.
@@ -83,6 +89,9 @@ $\mathbf{y}' = C\mathbf{y}$ denklemini ve $\mathbf{y}(0) = \mathbf{y}_0$ koşulu
 
 ::: proof
 Dönme matrisine $R(t)$ diyelim ve $J = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ yazalım, böylece $C = aI + bJ$ olur. $R(t)$'nin eleman eleman türevi $b\begin{bmatrix} -\sin bt & -\cos bt \\ \cos bt & -\sin bt \end{bmatrix} = bJR(t)$'dir. Çarpım kuralına göre $\mathbf{y}' = ae^{at}R(t)\mathbf{y}_0 + e^{at}bJR(t)\mathbf{y}_0 = (aI + bJ)\mathbf{y}$.
+:::
+
+::: lean prop:dyn-rotation
 :::
 
 Çözüm $b$ açısal hızıyla döner ve uzunluğu $e^{at}$ çarpanıyla değişir. Bunun tek çözüm olduğunu @sec:matrix-exponential gösterir. $\mathbf{x} = P\mathbf{y}$ koordinatlarında $\mathbf{y}$'nin çemberleri elipslere dönüşür ve $\mathbf{x}$'in eğrileri elipsler ya da spirallerdir.

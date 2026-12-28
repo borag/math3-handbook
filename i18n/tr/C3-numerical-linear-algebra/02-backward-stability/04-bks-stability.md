@@ -1,7 +1,7 @@
 ---
 title: İleri, geriye doğru ve karma kararlılık
 source: content/C3-numerical-linear-algebra/02-backward-stability/04-bks-stability.md
-source_hash: "ccf2c8d0"
+source_hash: "cbc4763d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,9 +14,11 @@ Geriye doğru kararlılık güçlü bir koşuldur ve bazı iyi algoritmalar bunu
 
 ::: definition def:bks-mixed-stable (İleri kararlı ve karma kararlı) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
 Bir algoritma $y = f(x)$ için $\hat{y}$ değerini hesaplasın ve $\kappa_f(x)$, $f$ fonksiyonunun $x$ noktasındaki bağıl koşul sayısı olsun (@def:flp-condition-number).
+
 1. Her $x$ için $\lVert \hat{y} - y \rVert \le c \, \kappa_f(x) \, u \lVert y \rVert$ ise algoritma **ileri kararlı**dır (forward stable).
 2. Her $x$ için şu koşul sağlanıyorsa algoritma **karma ileri-geri kararlı**dır (mixed forward-backward stable):
 $$ \hat{y} + \Delta y = f(x + \Delta x) , \qquad \lVert \Delta y \rVert \le c u \lVert y \rVert , \quad \lVert \Delta x \rVert \le c u \lVert x \rVert . $$ {#eq:bks-mixed}
+
 Burada $c$, problemin boyutuna bağlıdır, $x$'e bağlı değildir.
 :::
 

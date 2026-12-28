@@ -1,7 +1,7 @@
 ---
 title: Pozitif tanımlı matrisler
 source: content/A1-linear-algebra/12-symmetric/04-positive-definite.md
-source_hash: "9c9b3879"
+source_hash: "81d3221a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ reviewed_by: ""
 Her $\mathbf{x} \neq \mathbf{0}$ vektörü için $\mathbf{x}^{\mathsf T}A\mathbf{x} > 0$ ise $A$ simetrik matrisine **pozitif tanımlı** (positive definite) denir.
 :::
 
+::: lean def:positive-definite
+:::
+
 ::: definition def:positive-semidefinite (Pozitif yarı tanımlı matris)
 Her $\mathbf{x}$ vektörü için $\mathbf{x}^{\mathsf T}A\mathbf{x} \ge 0$ ise $A$ simetrik matrisine **pozitif yarı tanımlı** (positive semidefinite) denir.
+:::
+
+::: lean def:positive-semidefinite
 :::
 
 Negatif tanımlı ve negatif yarı tanımlı sözcükleri, eşitsizlikler ters çevrilmiş hâlde aynı şeyi anlatır; yani $-A$ pozitif tanımlı ya da yarı tanımlıdır. Enerjisi iki işareti de alan simetrik matrise [belirsiz]{.idx} denir. Örneğin $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ pozitif tanımlıdır: $2x^2 + 2xy + 2y^2 = x^2 + y^2 + (x + y)^2$ ifadesi, $x = y = 0$ olmadıkça pozitiftir. $\begin{bmatrix} 1 & 1 \\ 1 & 1 \end{bmatrix}$ matrisi pozitif yarı tanımlıdır ama tanımlı değildir, çünkü $(x + y)^2$ ifadesi $(1, -1)$ noktasında 0'dır. $\begin{bmatrix} 1 & 2 \\ 2 & 1 \end{bmatrix}$ matrisi belirsizdir: enerjisi $(1, 1)$ noktasında 6, $(1, -1)$ noktasında $-2$'dir. Elemanların pozitif olması, matrisi pozitif tanımlı yapmaz.

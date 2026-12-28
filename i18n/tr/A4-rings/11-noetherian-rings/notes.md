@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/A4-rings/11-noetherian-rings/notes.md
-source_hash: "6eb62357"
+source_hash: "c34652fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Noether, 1921'de ayrışımın yalnızca zincir koşuluna ihtiyaç duyduğunu g�
 
 ## Buradan nereye
 
-A6 Modüller, zincir koşullarını modüller için kullanır. A7 Değişmeli Cebir ise bu bölümün konusuna geri döner. Orada bir Artin halkasının Noether halkası olduğu, en kısa primer ayrışımın radikallerinin yalnızca ideale bağlı olduğu ortaya çıkar ve sıfır yeri teoremi (Nullstellensatz), $\mathbb{C}$ üzerinde $I(V(J))$ idealini betimler. Cebirsel geometri rafı, @sec:noeth-varieties içindeki varyeteler üzerine kurulur. Hesaplama rafı, Gröbner tabanlarını Buchberger algoritmasıyla bulur ve @prop:noeth-leading-terms önermesinin ispatı, bir idealde üyeliğe karar veren bir algoritmaya dönüşür.
+A6 Modüller, zincir koşullarını modüller için kullanır. A7 Değişmeli Cebir ise bu bölümün konusuna geri döner. Orada bir Artin halkasının Noether halkası olduğu, en kısa primer ayrışımın radikallerinin yalnızca ideale bağlı olduğu ortaya çıkar ve sıfır yeri teoremi (Nullstellensatz), $\mathbb{C}$ üzerinde $I(V(J))$ idealini betimler. Cebirsel geometri rafı, @sec:noeth-varieties içindeki varyeteler üzerine kurulur. A7, Bölüm 13, Gröbner tabanlarını Buchberger algoritmasıyla bulur. Orada @prop:noeth-leading-terms önermesinin ispatı, bir idealde üyeliğe karar veren bir algoritmaya dönüşür.
 
 ## Başka kitaplar
 

@@ -1,7 +1,7 @@
 ---
 title: Kapalı bir dışbükey kümeye izdüşüm
 source: content/C4-optimization/01-convex-sets/04-cvxs-projection.md
-source_hash: "0d8717e1"
+source_hash: "6b917a4a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,10 +29,16 @@ $\lVert y - x \rVert^2$ terimini çıkarın, $2t$'ye bölün ve $t \to 0$ alın:
 $$ \lVert y - z \rVert^2 = \lVert y - x \rVert^2 - 2 \langle y - x, z - x \rangle + \lVert z - x \rVert^2 \ge \lVert y - x \rVert^2 . $$
 :::
 
+::: lean thm:cvxs-projection
+:::
+
 N6, Bölüm 8'deki $L^2$ gibi, iç çarpımlı bir [[complete-metric-space|tam]] uzayda kapalı ve sınırlı kümelerin kompakt olması gerekmez. Orada en yakın nokta, minimize eden bir dizinin limitidir. Paralelkenar yasası bu dizinin bir Cauchy dizisi olduğunu gösterir.
 
 ::: definition def:cvxs-projection (Kapalı bir dışbükey kümeye izdüşüm)
 $C \subseteq \mathbb{R}^n$ boş olmayan, kapalı ve dışbükey bir küme olsun. $y$ noktasını $C$ içindeki en yakın noktasına gönderen $P_C \colon \mathbb{R}^n \to C$ dönüşümüne, burada $C$'ye olmak üzere, **dışbükey kümeye izdüşüm** (projection onto a convex set) denir. Buna metrik izdüşüm de denir.
+:::
+
+::: lean def:cvxs-projection
 :::
 
 @eq:cvxs-obtuse koşulu şunu söyler: $P_C(y)$ noktasında, $y$ yönü ile $C$'nin herhangi bir noktasının yönü arasındaki açı en az bir dik açıdır. @fig:cvxs-projection içindeki resim bu geniş açıyı gösterir. $y \in C$ ise $P_C(y) = y$ olur.
@@ -50,6 +56,9 @@ $$ \lVert P_C(y) - P_C(y') \rVert \le \lVert y - y' \rVert . $$
 $x = P_C(y)$ ve $x' = P_C(y')$ olsun. @eq:cvxs-obtuse koşulunu $z = x'$ ve $z = x$ için uygularsak şunu buluruz:
 $$ \langle y - x, x' - x \rangle \le 0 , \qquad \langle y' - x', x - x' \rangle \le 0 . $$
 İkisini toplayın: $\langle (y - y') - (x - x'), x' - x \rangle \le 0$, yani $\lVert x - x' \rVert^2 \le \langle y - y', x - x' \rangle$. Cauchy-Schwarz eşitsizliği gereğince sağ taraf en çok $\lVert y - y' \rVert \, \lVert x - x' \rVert$ kadardır. $\lVert x - x' \rVert$ sıfır değilse ona bölün.
+:::
+
+::: lean prop:cvxs-nonexpansive
 :::
 
 Demek ki $P_C$, sabiti 1 olan bir [[lipschitz-map|Lipschitz dönüşümüdür]] ve özel olarak süreklidir. Bölüm 6'daki gradyan yöntemleri her adımdan sonra izdüşüm alır ve bu özellik hatalarının büyümesini engeller.

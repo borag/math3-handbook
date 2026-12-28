@@ -1,7 +1,7 @@
 ---
 title: Ortogonal izdüşümler
 source: content/A1-linear-algebra/10-orthogonality/04-projections.md
-source_hash: "18121a82"
+source_hash: "9c48ea48"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $\mathbf{b} = (1, 3)$ vektörünün $\mathbf{a} = (2, 1)$ içinden geçen doğru
 $W$, bir iç çarpım uzayı $V$'nin bir alt uzayı olsun ve $\mathbf{b}$, $V$ içinde olsun. $\mathbf{p}$ vektörü $W$ içinde ve $\mathbf{b} - \mathbf{p}$ vektörü $W^{\perp}$ içinde ise $\mathbf{p}$ vektörüne $\mathbf{b}$'nin $W$ üzerine **ortogonal izdüşüm**ü (orthogonal projection) denir.
 :::
 
+::: lean def:orthogonal-projection
+:::
+
 Böyle bir $\mathbf{p}$ en çok bir tanedir. $\mathbf{p}$ ve $\mathbf{p}'$ ikisi de uygunsa $\mathbf{p} - \mathbf{p}' = (\mathbf{b} - \mathbf{p}') - (\mathbf{b} - \mathbf{p})$ vektörü hem $W$ içinde hem $W^{\perp}$ içindedir, dolayısıyla @prop:orth-complement-subspace gereğince $\mathbf{0}$'dır. $W$'nin bir ortonormal tabanı varsa izdüşüm vardır ve bir formül onu verir.
 
 ::: proposition prop:orth-projection-formula (Ortonormal tabanla izdüşüm)
@@ -42,6 +45,9 @@ $$ \mathbf{p} = \langle \mathbf{b}, \mathbf{q}_1 \rangle \mathbf{q}_1 + \dots + 
 $\mathbf{p}$ vektörü $\mathbf{q}_i$'lerin bir bileşimidir, bu yüzden $W$ içindedir. Her $j$ için
 $$ \langle \mathbf{b} - \mathbf{p}, \mathbf{q}_j \rangle = \langle \mathbf{b}, \mathbf{q}_j \rangle - \sum_{i=1}^{k} \langle \mathbf{b}, \mathbf{q}_i \rangle \langle \mathbf{q}_i, \mathbf{q}_j \rangle = \langle \mathbf{b}, \mathbf{q}_j \rangle - \langle \mathbf{b}, \mathbf{q}_j \rangle = 0 , $$
 çünkü yalnızca $i = j$ terimi kalır. Yani $\mathbf{b} - \mathbf{p}$ her $\mathbf{q}_j$'ye ortogonaldir ve @prop:orth-complement-subspace önermesinin 2. maddesi gereğince $W^{\perp}$ içindedir.
+:::
+
+::: lean prop:orth-projection-formula
 :::
 
 @eq:orth-projection içindeki her terim, $\mathbf{b}$'nin bir $\mathbf{q}_i$ doğrusu üzerine izdüşümüdür. Ortonormal bir tabanda, doğrular üzerindeki izdüşümlerin toplamı alt uzay üzerindeki izdüşümü verir. $\mathbf{b}$, $W$ içindeyse $\mathbf{p} = \mathbf{b}$ olur ve @eq:orth-projection yine @eq:orth-coordinates olur. @sec:gram-schmidt, her sonlu boyutlu alt uzayın bir ortonormal tabanı olduğunu gösterir, dolayısıyla izdüşüm orada her zaman vardır.
@@ -63,6 +69,9 @@ $$ 0 = \mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x} = (A\mathbf{x})^{\mathsf T
 yani $A\mathbf{x} = \mathbf{0}$ olur. $A$'nın sütunları bağımsızsa @prop:independence-test gereğince $N(A) = \{\mathbf{0}\}$ olur, dolayısıyla kare matris $A^{\mathsf T}A$'nın yalnızca sıfır çözümü vardır ve tersinirdir. O zaman $\hat{\mathbf{x}} = (A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}$, @eq:orth-normal-equations denklemini çözer ve $A\hat{\mathbf{x}}$ vektörü $C(A)$ içindedir, $\mathbf{b} - A\hat{\mathbf{x}}$ ise $C(A)^{\perp}$ içindedir.
 :::
 
+::: lean prop:orth-gram-invertible
+:::
+
 $P = A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ matrisi, $C(A)$ üzerine **izdüşüm matrisi**dir (projection matrix). Tek bir $\mathbf{a}$ sütunu için bu @eq:orth-line-matrix olur. $A = Q$'nun sütunları ortonormalse $Q^{\mathsf T}Q = I$ olur ve formül $P = QQ^{\mathsf T}$ biçimine gelir. Bu, @eq:orth-projection eşitliğinin matris biçimidir: $QQ^{\mathsf T}\mathbf{b} = \sum \mathbf{q}_i(\mathbf{q}_i^{\mathsf T}\mathbf{b})$.
 
 ::: proposition prop:orth-projection-matrix (İzdüşüm matrisleri)
@@ -71,6 +80,9 @@ $P$, $\mathbb{R}^m$ içindeki bir $W = C(A)$ alt uzayı üzerine izdüşüm matr
 
 ::: proof
 Simetrik olan $G = A^{\mathsf T}A$ ile, $P^2 = AG^{-1}(A^{\mathsf T}A)G^{-1}A^{\mathsf T} = AG^{-1}A^{\mathsf T} = P$ olur. @prop:transpose-product gereğince $P^{\mathsf T} = (A^{\mathsf T})^{\mathsf T}(G^{-1})^{\mathsf T}A^{\mathsf T} = AG^{-1}A^{\mathsf T}$ olur, çünkü simetrik bir matrisin tersi simetriktir. Son iddialar için, $(I - P)\mathbf{b} = \mathbf{b} - P\mathbf{b}$ vektörü $W^{\perp}$ içindedir ve $\mathbf{b} - (I - P)\mathbf{b} = P\mathbf{b}$ vektörü $W \subseteq (W^{\perp})^{\perp}$ içindedir. Yani $(I - P)\mathbf{b}$, $\mathbf{b}$'nin $W^{\perp}$ üzerine izdüşümüdür.
+:::
+
+::: lean prop:orth-projection-matrix
 :::
 
 $P^2 = P$, ikinci bir izdüşümün hiçbir şeyi değiştirmediğini söyler, çünkü $P\mathbf{b}$ zaten $W$ içindedir.

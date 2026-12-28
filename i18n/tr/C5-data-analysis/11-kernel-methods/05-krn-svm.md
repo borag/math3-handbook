@@ -1,7 +1,7 @@
 ---
 title: "Destek vektör makineleri"
 source: content/C5-data-analysis/11-kernel-methods/05-krn-svm.md
-source_hash: "17913e06"
+source_hash: "6fb4e591"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ ve $x$'i $f(x) + \beta$'nın işaretiyle sınıflandırır.
 ::: lean def:krn-soft-svm
 :::
 
-::: theorem thm:krn-svm-dual (Çekirdekli dual)
+::: theorem thm:krn-svm-dual (Çekirdekli dual) {lean="none: this library has weak duality and the uniqueness of the minimizer, but not strong duality"}
 @def:krn-soft-svm tanımında iki etiket de bulunsun ve $K$, noktaların Gram matrisi olsun.
 
 1. @eq:krn-soft-svm probleminin bir $(f^*, \beta^*)$ minimum noktası vardır ve $f^*$ tektir.
@@ -58,9 +58,6 @@ $$ f^*(x) + \beta^* = \sum_{i = 1}^n \lambda^*_i y_i \, k(x, x_i) + \beta^* . $$
 *Varlık.* $w = 0$, $\beta = 0$, $\xi_i = 2$ noktası olurludur ve değeri $2 C n$'dir. Değeri en çok $2 C n$ olan olurlu noktalarda $\lVert w \rVert^2 \le 4 C n$ ve $0 \le \xi_i \le 2 n$'dir. $y_i = 1$ olan bir nokta $\beta \ge 1 - \xi_i - \langle w, a_i \rangle$, $y_l = -1$ olan bir nokta ise $\beta \le \xi_l - 1 - \langle w, a_l \rangle$ verir. Demek ki bu küme kapalı ve sınırlıdır ve sürekli amaç fonksiyonunun onun üzerinde bir minimumu vardır. Amaç fonksiyonu $w$'ye göre kesin dışbükeydir, dolayısıyla $w^*$ tektir; $k(\cdot, x_i)$'lerin gerdiği $S$ uzayındaki minimum noktaları arasında $f^*$ da tektir. $\Omega(t) = t^2 / 2$, $t \ge 0$ için kesin artan olduğundan @thm:krn-representer teoreminin 2. maddesi her minimum noktasını $S$ içine koyar, dolayısıyla $f^*$ tektir.
 
 *Dualite.* Aynı noktada $y_i (\langle w, a_i \rangle + \beta) = 0 > 1 - \xi_i = -1$ ve $\xi_i > 0$ kesin eşitsizlikleri geçerlidir, dolayısıyla nokta Slater koşulunu sağlar. @thm:ldual-strong-duality gereğince dualin bir maksimum noktası vardır ve değeri aynıdır. Yumuşak marjin probleminin duali, kutuyla birlikte @eq:ldual-svm-dual problemidir ve $\lVert \sum_i \lambda_i y_i a_i \rVert^2 = \sum_{i, l} \lambda_i \lambda_l y_i y_l K_{il}$ eşitliği onu @eq:krn-svm-dual problemine dönüştürür. Bir $\lambda^*$ maksimum noktası için $(w^*, \beta^*, \xi^*)$ minimum noktası, $\lambda^*$'daki Lagrange fonksiyonunu minimize eder (@thm:kkt-convex-slater). Lagrange fonksiyonu, $\frac12 \lVert w \rVert^2 - \sum_i \lambda^*_i y_i \langle w, a_i \rangle$ ile $w$ içermeyen terimlerin toplamıdır, dolayısıyla $w^* = \sum_i \lambda^*_i y_i a_i$ olur. O zaman $f^*(x) = \sum_i \lambda^*_i y_i k(x, x_i)$'dir ve iddia budur.
-:::
-
-::: lean thm:krn-svm-dual
 :::
 
 Karar fonksiyonu $k(x, x_i)$'yi, $\lambda^*_i > 0$ olan noktalar, yani [[support-vector|destek vektörleri]] için gerektirir. Bunların hangileri olduğunu C4'ün tamamlayıcı gevşekliği söyler.

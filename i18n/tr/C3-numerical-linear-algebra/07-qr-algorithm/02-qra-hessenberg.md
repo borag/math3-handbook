@@ -1,7 +1,7 @@
 ---
 title: Hessenberg indirgemesi
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/02-qra-hessenberg.md
-source_hash: "5ede423e"
+source_hash: "4111f338"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bunun yerine $2, \dots, n$ satırlarına etki eden yansıma, 1. sütunu 2. satı
 
 Bu fikri sütun sütun uygulayan yönteme **Hessenberg indirgemesi** (Hessenberg reduction) denir.
 
-::: theorem thm:qra-hessenberg-reduction (Hessenberg indirgemesi)
+::: theorem thm:qra-hessenberg-reduction (Hessenberg indirgemesi) {lean="none: the statement is about a sequence of Householder reflections and counts flops and rounding errors, and the book has no model of the cost or of floating point in Lean"}
 $A$ gerçek bir $n \times n$ matris olsun. $k = 1, \dots, n - 2$ için $P_k$, $P_{k - 1} \cdots P_1 A P_1 \cdots P_{k - 1}$ matrisinin $k$. sütununun $k + 2, \dots, n$ elemanlarını sıfırlayan, $k + 1, \dots, n$ koordinatlarındaki Householder yansıması olsun. O zaman
 $$ H = Q^{\mathsf T} A Q , \qquad Q = P_1 P_2 \cdots P_{n - 2} , $$ {#eq:qra-hessenberg}
 üst Hessenberg matrisidir. İndirgeme $10 n^{3} / 3 + O(n^{2})$ flopa mal olur, $Q$'yu oluşturmak $4 n^{3} / 3$ flop daha ister. $A$ simetrikse $H$ simetrik üç köşegenli bir matristir ve indirgeme $4 n^{3} / 3 + O(n^{2})$ flopa mal olur. Kayan noktalı aritmetikte hesaplanan $\hat H$, kesin olarak ortogonal bir $Q_0$ ve ılımlı bir $c$ sabiti için $\hat H = Q_0^{\mathsf T} (A + E) Q_0$ ve $\lVert E \rVert_F \le c n^{2} u \lVert A \rVert_F$ koşullarını sağlar.

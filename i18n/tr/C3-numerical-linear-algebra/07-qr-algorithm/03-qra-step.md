@@ -1,7 +1,7 @@
 ---
 title: Hessenberg matrisi üzerinde QR adımı
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/03-qra-step.md
-source_hash: "4e0d0e2d"
+source_hash: "275a188b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $G_k^{\mathsf T}$ dönmesi, mevcut matrisin $(k + 1, k)$ elemanını $(k, k)$ el
 
 ## Maliyet
 
-::: proposition prop:qra-step-cost (QR adımının maliyeti)
+::: proposition prop:qra-step-cost (QR adımının maliyeti) {lean="none: a count of flops, and the book has no model of the cost of an algorithm in Lean"}
 $H$, mertebesi $n$ olan bir üst Hessenberg matrisi olsun. @eq:qra-step adımı $6 n^{2} + O(n)$ flop tutar. $n$ satırlı bir $Z$ matrisini $Z \leftarrow Z Q$ biçiminde güncellemek $6 n^{2}$ flop daha tutar. $H'$ matrisi üst Hessenberg'dir. $H$ simetrik üç köşegenli ise $H'$ de öyledir ve adım $O(n)$ flop tutar.
 :::
 
@@ -34,6 +34,9 @@ $6 \times 6$ boyutlu bir Hessenberg matrisi üzerinde bir QR adımı. Soldan uyg
 $j = 1, \dots, n - 1$ için $h_{j + 1, j} \ne 0$ ise $H$ üst Hessenberg matrisine **indirgenmemiş Hessenberg matrisi** (unreduced Hessenberg matrix) denir.
 :::
 
+::: lean def:qra-unreduced
+:::
+
 Önem taşıyan durum indirgenmemiş Hessenberg matrisidir. $h_{k + 1, k} = 0$ ise $H$ blok üst üçgendir ve özdeğerleri iki köşegen bloğun özdeğerleridir. Problem ikiye ayrılır ve blokları ayrı ayrı ele alırız.
 
 İndirgenmemiş bir $H$ matrisinin, iki bağımsız özvektörü olan bir özdeğeri yoktur. Gerçekten de $H - \lambda I$ matrisinin ilk $n - 1$ sütunu, bir üçgenin altındaki köşegende $h_{21}, \dots, h_{n, n - 1}$ sıfırdan farklı elemanlarına sahiptir, dolayısıyla bağımsızdır. Buna göre $H - \lambda I$ matrisinin rankı en az $n - 1$'dir.
@@ -42,7 +45,7 @@ Kesin bir kaydırma matrisi tek adımda böler. $H$ indirgenmemiş ve $\lambda$ 
 
 ## Kapalı Q teoremi
 
-::: theorem thm:qra-implicit-q (Kapalı Q teoremi)
+::: theorem thm:qra-implicit-q (Kapalı Q teoremi) {lean="none: the proof builds the columns of Q one at a time from a Krylov sequence, and Mathlib has no Krylov matrices and no uniqueness of the QR factorization"}
 $Q$ ve $V$ ortogonal olsun. $H = Q^{\mathsf T} A Q$ ve $G = V^{\mathsf T} A V$ üst Hessenberg olsun. $H$ indirgenmemiş olsun ve $Q e_1 = V e_1$ olsun. O zaman elemanları $\pm 1$ olan bir köşegen $D$ için $V = Q D$ ve $G = D H D$ olur. Özel olarak her $j$ için $\lvert g_{j + 1, j} \rvert = \lvert h_{j + 1, j} \rvert$ olur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Uç özdeğerlere yakınsama
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/05-arn-convergence.md
-source_hash: "bade6aa7"
+source_hash: "cb2b8fb2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ En büyük Ritz değeri, $T_k$ matrisinin en büyük özdeğeridir. Bir boyutlu 
 $$ \theta_1 = \max_{y \in \mathcal{K}_k, \, y \ne 0} \frac{y^{\mathsf T} A y}{y^{\mathsf T} y} = \max_{\deg p \le k - 1} \frac{v_1^{\mathsf T} p(A) A \, p(A) v_1}{v_1^{\mathsf T} p(A)^{2} v_1} . $$ {#eq:arn-theta-max}
 Her $p$ polinomu $\theta_1$ için bir alt sınır verir. Kuvvet yöntemi $p(t) = t^{k - 1}$ polinomunu kullanır. Bir Chebyshev polinomu çok daha iyi sonuç verir.
 
-::: theorem thm:arn-kaniel-paige (Kaniel ve Paige)
+::: theorem thm:arn-kaniel-paige (Kaniel ve Paige) {lean="none: the proof needs the Courant-Fischer characterization of the largest Ritz value over the Krylov space, and Mathlib has no minimax characterization of the eigenvalues"}
 $\lambda_2 > \lambda_n$ olsun. Çöküş olmadan yapılan $k$ Lanczos adımından sonra
 $$ 0 \le \lambda_1 - \theta_1 \le (\lambda_1 - \lambda_n) \left( \frac{\tan \phi_1}{C_{k - 1}(1 + 2 \gamma)} \right)^{2} , \qquad \gamma = \frac{\lambda_1 - \lambda_2}{\lambda_2 - \lambda_n} , $$ {#eq:arn-kaniel-paige}
 olur. Burada $C_{k - 1} = T_{k - 1}$, $k - 1$ dereceli Chebyshev polinomudur (@def:bap-chebyshev-t). $T_k$ Lanczos matrisi olduğu için adı değiştirilmiştir.

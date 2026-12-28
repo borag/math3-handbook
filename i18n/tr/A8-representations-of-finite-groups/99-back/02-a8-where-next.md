@@ -1,7 +1,7 @@
 ---
 title: "Bundan sonra nereye"
 source: content/A8-representations-of-finite-groups/99-back/02-a8-where-next.md
-source_hash: "30caf3b9"
+source_hash: "d9454bab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ En büyük sporadik basit grup olan Monster'ın derecesi 196883 olan indirgeneme
 
 ## Bu kitabın yanında
 
-A5 Galois Teorisi, sonlu cisimleri, siklotomik cisimleri ve Artin'in bağımsızlık teoreminin karakterlerini ele alır; Bölüm 3, 6 ve 7'nin bağlantı kısımları bunların adını verdi. Galois grupları, Kısım 7.4'teki, birim köklerinin ortalamaları hakkındaki lemmanın olağan ispatını verir. D2 Kombinatorik, yarı standart tabloları ve RSK karşılıklılığını ele alır; bunlar Bölüm 9'daki $\sum (f^\lambda)^2 = n!$ eşitliğinin ikinci bir ispatını verir. Daha sonra A26 Lie Tipi Sonlu Grupların Temsilleri, Bölüm 6'daki, sonlu bir cisim üzerinde $\mathrm{GL}_2$'nin karakterlerini, Deligne ve Lusztig'in yöntemiyle Lie tipindeki bütün gruplara genişletir.
+A5 Galois Teorisi, sonlu cisimleri, siklotomik cisimleri ve Artin'in bağımsızlık teoreminin karakterlerini ele alır; Bölüm 3, 6 ve 7'nin bağlantı kısımları bunların adını verdi. Galois grupları, Kısım 7.4'teki, birim köklerinin ortalamaları hakkındaki lemmanın olağan ispatını verir. D2 Kombinatorik, Kısım 9.8'deki yarı standart tabloları bir determinantla sayar. D6'daki RSK karşılıklılığı, Bölüm 9'daki $\sum (f^\lambda)^2 = n!$ eşitliğinin ikinci bir ispatını verir. Daha sonra A26 Lie Tipi Sonlu Grupların Temsilleri, Bölüm 6'daki, sonlu bir cisim üzerinde $\mathrm{GL}_2$'nin karakterlerini, Deligne ve Lusztig'in yöntemiyle Lie tipindeki bütün gruplara genişletir.
 
 ## Kitaplar
 

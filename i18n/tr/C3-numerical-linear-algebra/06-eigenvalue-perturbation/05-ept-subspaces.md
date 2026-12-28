@@ -1,7 +1,7 @@
 ---
 title: Değişmez alt uzaylar ve açılar
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/05-ept-subspaces.md
-source_hash: "fb4f0650"
+source_hash: "933c934e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathcal{X}$ ve $\mathcal{Y}$, $\mathbb{C}^n$ içinde boyutu $k$ olan alt uzayl
 
 ::: definition def:ept-canonical-angles (Kanonik açılar)
 $\cos \theta_1 \ge \dots \ge \cos \theta_k$, $X^{*} Y$ matrisinin tekil değerleri olsun ve $0 \le \theta_1 \le \dots \le \theta_k \le \pi / 2$ olsun. $\theta_i$ sayılarına $\mathcal{X}$ ile $\mathcal{Y}$ arasındaki **kanonik açılar** (canonical angles) denir. $\Theta(\mathcal{X}, \mathcal{Y}) = \operatorname{diag}(\theta_1, \dots, \theta_k)$ yazarız.
+:::
+
+::: lean def:ept-canonical-angles
 :::
 
 Kanonik açılar tabanların seçimine bağlı değildir. $k = 1$ için $\cos \theta_1 = \lvert x^{*} y \rvert$ olur. $X^{*} Y = P \cos \Theta \, R^{*}$ bir tekil değer ayrışımı ise $X P$ ve $Y R$ matrislerinin sütunları asli vektörlerdir. Bunlar $\theta_i$ açılarını yapan çiftlerdir. @fig:ept-angles içindeki resim iki düzlemi gösterir.
@@ -32,7 +35,7 @@ Bu değer, ortogonal izdüşüm matrislerinin $\lVert X X^{*} - Y Y^{*} \rVert$ 
 
 $A$ ve $A + E$ Hermitsel matrisler olsun. $n \times k$ boyutlu bir ortonormal $\hat{X}$ ve elemanları $[a, b]$ aralığında olan bir köşegen $\hat{\Lambda}_1$ için $(A + E) \hat{X} = \hat{X} \hat{\Lambda}_1$ olsun. $A = [X_1, X_2] \operatorname{diag}(\Lambda_1, \Lambda_2) [X_1, X_2]^{*}$ bir üniter köşegenleştirme olsun ve $X_1$ matrisinin boyutu $n \times k$ olsun.
 
-::: theorem thm:ept-davis-kahan (Davis ve Kahan, sin teta teoremi)
+::: theorem thm:ept-davis-kahan (Davis ve Kahan, sin teta teoremi) {lean="none: the statement uses the setting of the text, an exact and an approximate invariant subspace, and the proof solves a Sylvester equation with separated spectra, which Mathlib does not treat"}
 Bu durumda $\delta > 0$ olsun ve $\Lambda_2$ içindeki her özdeğerin $(a - \delta, b + \delta)$ aralığının dışında kaldığını varsayalım. O zaman
 $$ \lVert \sin \Theta(X_1, \hat{X}) \rVert \le \frac{\lVert E \hat{X} \rVert}{\delta} \le \frac{\lVert E \rVert}{\delta} . $$ {#eq:ept-davis-kahan}
 :::

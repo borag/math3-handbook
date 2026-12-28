@@ -1,7 +1,7 @@
 ---
 title: Elemanter matrisler
 source: content/A1-linear-algebra/03-matrices/04-elementary-matrices.md
-source_hash: "cb8ecdc2"
+source_hash: "14dc6e7d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $n \times n$ boyutlu bir **elemanter matris** (elementary matrix), birim matris 
 3. $E_{ij}(c)$, $I$'dan $i \neq j$ olmak üzere $R_i \to R_i + cR_j$ ile elde edilir.
 :::
 
+::: lean def:elementary-matrix
+:::
+
 $n = 3$ için üç örnek şunlardır:
 $$ P_{12} = \begin{bmatrix} 0 & 1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{bmatrix}, \qquad D_2(5) = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 5 & 0 \\ 0 & 0 & 1 \end{bmatrix}, \qquad E_{31}(-2) = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ -2 & 0 & 1 \end{bmatrix}. $$
 
@@ -25,6 +28,9 @@ $A$ bir $n \times p$ matrisi olsun ve $E$, bir satır işleminin $I_n$'den elde 
 
 ::: proof
 Çarpımın satır görünümüne göre, $EA$'nın $i$. satırı, $E$'nin $i$. satırının $A$ ile çarpımıdır. Bu, $A$'nın satırlarının, $E$'nin $i$. satırındaki elemanlar ağırlık olmak üzere bir bileşimidir. İşlemin değiştirmediği bir $i$ satırı için $E$'nin $i$. satırı $\mathbf{e}_i$'dir ve $EA$'nın $i$. satırı $A$'nın $i$. satırıdır. Yer değiştirmede $P_{ij}$'nin $i$. satırı $\mathbf{e}_j$'dir, bu yüzden $P_{ij}A$'nın $i$. satırı $A$'nın $j$. satırıdır; $j$. satırı da aynı biçimde $A$'nın $i$. satırıdır. $D_i(c)$ için $D_i(c)$'nin $i$. satırı $c\mathbf{e}_i$'dir ve bu, $A$'nın $i$. satırının $c$ katını verir. $E_{ij}(c)$ için $i$. satır $\mathbf{e}_i + c\mathbf{e}_j$'dir ve bu, $A$'nın $i$. satırı artı $A$'nın $j$. satırının $c$ katını verir.
+:::
+
+::: lean prop:row-operation-product
 :::
 
 Demek ki bir satır işlemi yapmak için matrisi işlemin elemanter matrisiyle soldan çarpın. Sağdan çarpma ise sütunlara etki eder: $AE$, aynı işlemin $A$'nın sütunlarına uygulanmasının sonucudur. $E_{ij}(c)$ için $i$ ve $j$'nin rolleri yer değiştirir.

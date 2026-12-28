@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: Lie grupları"
 source: content/A9-lie-algebras/01-lie-algebras/09-lalg-link-g4.md
-source_hash: "33d7e5d4"
+source_hash: "31e231ea"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ G4'ün [[matrix-lie-group|matris Lie grupları]] için @prop:lgp-commutator, sol
 
 ## Homomorfizmalar ve alt gruplar {#sec:lalg-link-g4-subgroups link=G4}
 
-Lie gruplarının pürüzsüz bir homomorfizmasının birim elemanda bir türevi vardır ve @thm:lgp-homomorphism bu türevin Lie cebirlerinin bir homomorfizması olduğunu gösterir. Öteki yönde @prop:lgp-subalgebra, $G$'nin Lie cebirinin her Lie alt cebirinden, $G$'nin Lie cebiri o alt cebir olan bağlantılı bir alt grubunu kurar. Demek ki Kısım 1.4'ün alt cebirleri bağlantılı alt gruplarla eşleşir.
+Lie gruplarının pürüzsüz bir homomorfizmasının birim elemanda bir türevi vardır ve @thm:lgp-homomorphism bu türevin Lie cebirlerinin bir homomorfizması olduğunu gösterir. Öteki yönde @prop:lgp-subalgebra, $G$'nin Lie cebirinin her Lie alt cebirinden, $G$'nin Lie cebiri o alt cebir olan bağlantılı bir alt grubunu kurar. G4 ispatın bir taslağını verir, G12 Lie Grupları, Bölüm 4 ise ispatın tamamını verir. Demek ki Kısım 1.4'ün alt cebirleri bağlantılı alt gruplarla eşleşir.
 
 Eşleşme kusursuz değildir, çünkü farklı grupların Lie cebiri aynı olabilir. G4, birim kuaterniyonlar olan $SU(2)$'den $SO(3)$ üzerine, çekirdeği $\{\pm 1\}$ olan bir homomorfizma kurar (@thm:lgp-su2-so3). Türevi Lie cebirlerinin bir izomorfizmasıdır ve @exr:lalg-su2 onu matrislerle bulur. İki grubun merkezleri ve temel grupları farklıdır, ama Lie cebirleri farklı değildir.
 

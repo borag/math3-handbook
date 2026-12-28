@@ -1,7 +1,7 @@
 ---
 title: Kaydırmalar
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/04-qra-shifts.md
-source_hash: "7444d5fa"
+source_hash: "4360cc55"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Kaydırmalı @eq:qra-step adımı, son satırın $s$ kaydırmasıyla ters yinele
 
 Rayleigh kaydırması $s = h_{nn} = e_n^{\mathsf T} H e_n$ değeridir, yani $e_n$'nin Rayleigh bölümüdür. $h_{n, n - 1}$ küçük olduğunda $e_n^{\mathsf T}$ yaklaşık olarak bir sol özvektördür ve $h_{nn}$ yaklaşık olarak onun özdeğeridir.
 
-::: theorem thm:qra-rayleigh-quadratic (Rayleigh kaydırması karesel yakınsar)
+::: theorem thm:qra-rayleigh-quadratic (Rayleigh kaydırması karesel yakınsar) {lean="none: the bound needs the smallest singular value of a leading block and the exact form of one QR step by Givens rotations, and Mathlib has neither"}
 $H$, mertebesi $n$ olan bir üst Hessenberg matrisi olsun. $s = h_{nn}$ ve $\varepsilon = \lvert h_{n, n - 1} \rvert$ olsun. $H_{11}$, mertebesi $n - 1$ olan baştaki esas alt matris olsun ve $H_{11} - s I$ matrisinin en küçük tekil değeri $\delta > 0$ olsun. O zaman @eq:qra-step adımı şunu verir:
 $$ \lvert h'_{n, n - 1} \rvert \le \frac{\varepsilon^{2} \lVert H(1{:}n{-}1, n) \rVert_2}{\delta^{2}} . $$ {#eq:qra-rayleigh-bound}
 $H$ simetrik üç köşegenli ise $\lvert h'_{n, n - 1} \rvert \le \varepsilon^{3} / \delta^{2}$ olur.
@@ -48,6 +48,9 @@ $H$ matrisinin satırları $(0, 1)$ ve $(1, 0)$ olsun. $s = h_{22} = 0$ Rayleigh
 $H - s I = H$ matrisi ortogonaldir, bu yüzden köşegeni pozitif olan QR ayrışımı $H = H \cdot I$ olur. O zaman $H' = R Q + 0 \cdot I = I H = H$. Başka bir işaret seçimi $Q$'yu $Q D$'ye, $R$'yi $D R$'ye çevirir ve $D H D$ verir. Bir dönmenin determinantı 1'dir ve $\det H = -1$'dir. Bu yüzden @eq:qra-step içindeki $r_{11} = 1$ yapan $G_1$ dönmesi $r_{22} = -1$ yapar. Bu, $D = \operatorname{diag}(1, -1)$ için $-H = D H D$ verir.
 :::
 
+::: lean prop:qra-rayleigh-fails
+:::
+
 C1 aynı matrisle @ex:evc-qr-stall örneğinde karşılaşmıştı. Özdeğerler $1$ ve $-1$'dir ve 0 kaydırması bunların tam ortasındadır. Bu kaydırmayla ters yinelemenin hızı 1'dir. @fig:qra-opening içindeki Laplace matrisi de aynı nedenle takılır: spektrumu 2 kaydırmasına göre simetriktir.
 
 ## Wilkinson kaydırması
@@ -56,7 +59,7 @@ C1 aynı matrisle @ex:evc-qr-stall örneğinde karşılaşmıştı. Özdeğerler
 
 $h_{n, n - 1}$ küçük olduğunda Wilkinson kaydırması $h_{nn}$'den $O(\varepsilon)$ kadar, simetrik durumda $O(\varepsilon^{2})$ kadar farklıdır. O zaman @thm:qra-rayleigh-quadratic teoremindeki yerel hızlar bu kaydırma için de geçerli olur (@exr:qra-rayleigh-quadratic-proof). Asıl gücü globaldir.
 
-::: theorem thm:qra-wilkinson-global (Wilkinson kaydırmasının global yakınsaması)
+::: theorem thm:qra-wilkinson-global (Wilkinson kaydırmasının global yakınsaması) {lean="none: the convergence is about the whole run of the shifted QR algorithm on every unreduced tridiagonal matrix, and Mathlib has no QR algorithm"}
 $T$, gerçek simetrik, indirgenmemiş bir üç köşegenli matris olsun. Wilkinson kaydırmalı QR algoritması, böyle her $T$ için $t_{n, n - 1}$ değerini sıfıra götürür. Yakınsama en az karesel, genel durumda ise kübiktir.
 :::
 

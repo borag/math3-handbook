@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/A7-commutative-algebra/05-integral-extensions/exercises.md
-source_hash: "4e2d8fae"
+source_hash: "ca656c8f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -136,4 +136,7 @@ example (R : Type*) [CommRing R] [IsDomain R] [UniqueFactorizationMonoid R] :
     IsIntegrallyClosed R := by
   sorry
 ```
+:::
+
+::: lean exr:intx-lean
 :::

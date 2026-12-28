@@ -1,7 +1,7 @@
 ---
 title: Bir şeklin simetrileri
 source: content/A3-groups/01-symmetries/01-grp-symmetries.md
-source_hash: "e4f6728c"
+source_hash: "09508416"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Kâğıttan bir kare kesin ve aynı boyutta kare bir deliğe yerleştirin. Onu k
 
 ::: definition def:grp-symmetry (Bir şeklin simetrisi)
 $F$, düzlemde bir nokta kümesi olsun. Düzlemin kendi üzerine birebir örten bir $g$ fonksiyonu bütün uzaklıkları koruyorsa, yani bütün $P$ ve $Q$ noktaları için $|g(P) - g(Q)| = |P - Q|$ ise, ve $F$'yi $F$ üzerine gönderiyorsa, $g$'ye $F$'nin bir **simetri**si (symmetry) denir.
+:::
+
+::: lean def:grp-symmetry
 :::
 
 Düzlemin birebir örten fonksiyonları, F1 anlamında tersi olan fonksiyonlardır (@thm:bijective-iff-inverse). Bir simetri yalnızca şekli değil, bütün düzlemi hareket ettirir. Karenin merkezi etrafında $90$ derecelik bir dönme bir simetridir, köşegenlerinden birine göre yansıma da öyledir. Düzlemin bir ötelemesi kareyi kendi üzerinden çıkarır, bu yüzden karenin simetrisi değildir.

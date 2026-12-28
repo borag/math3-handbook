@@ -1,7 +1,7 @@
 ---
 title: Doğru ve eğri uydurma
 source: content/A1-linear-algebra/11-least-squares/03-fitting.md
-source_hash: "321fcc6a"
+source_hash: "c78a403e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir yaya ağırlık astığınızda yay uzar. 0, 1, 2 ve 3 birim ağırlık ası
 
 ::: definition def:regression-line (Regresyon doğrusu)
 $(t_1, y_1), \dots, (t_m, y_m)$ düzlemin noktaları olsun ve hepsinin $t_i$ değeri aynı olmasın. Noktaların **regresyon doğrusu** (regression line), $(\hat c, \hat d)$ çifti $i = 1, \dots, m$ için $c + d\,t_i = y_i$ sisteminin en küçük kareler çözümü olan $y = \hat c + \hat d\,t$ doğrusudur.
+:::
+
+::: lean def:regression-line
 :::
 
 Sistemin matrisinin sütunları $\mathbf{1} = (1, \dots, 1)$ ve $\mathbf{t} = (t_1, \dots, t_m)$ vektörleridir. $t_i$'lerin hepsi eşit olmadığı için bu sütunlar bağımsızdır, bu yüzden @thm:least-squares-unique gereğince regresyon doğrusu tektir. Eğimi ve kesim noktası $\bar t = (t_1 + \dots + t_m)/m$ ve $\bar y = (y_1 + \dots + y_m)/m$ ortalamaları cinsinden kısa bir formülle verilir.
@@ -61,6 +64,9 @@ $t_1, \dots, t_m$ sayılarından en az $d + 1$ tanesi farklıysa, satırları $(
 
 ::: proof
 $A\mathbf{c} = \mathbf{0}$ olsun. O zaman $c_0 + c_1 t + \dots + c_d t^d$ polinomunun her $t_i$'de değeri 0'dır, dolayısıyla en az $d + 1$ farklı kökü vardır. Derecesi en çok $d$ olan sıfırdan farklı bir polinomun en çok $d$ kökü vardır, bu yüzden bütün $c_j$ değerleri 0'dır. Böylece $N(A) = \{\mathbf{0}\}$ olur ve gerisini @thm:least-squares-unique verir.
+:::
+
+::: lean prop:lsq-vandermonde
 :::
 
 ::: algorithm alg:polyfit (Polinom uydurma)

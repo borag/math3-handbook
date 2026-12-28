@@ -1,7 +1,7 @@
 ---
 title: Kayan noktada Gram-Schmidt
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/05-qrl-gram-schmidt.md
-source_hash: "e28b5a59"
+source_hash: "96de6691"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Maliyeti $4 m n^{2}$ flop'tur. Kesin aritmetikte ikinci geçiş $s = 0$ bulur ve
 
 Değiştirilmiş Gram-Schmidt'in analizi, Björck ve Paige'in bir gözlemine dayanır [@bjorckpaige1992]. $A$'nın üstüne $n \times n$ boyutunda bir sıfır bloğu koyun ve sonuca Householder QR uygulayın.
 
-::: theorem thm:qrl-mgs-householder (Householder QR olarak değiştirilmiş Gram-Schmidt)
+::: theorem thm:qrl-mgs-householder (Householder QR olarak değiştirilmiş Gram-Schmidt) {lean="none: the statement compares the runs of two algorithms in pseudocode step by step, and Mathlib has neither of them"}
 $A \in \mathbb{R}^{m \times n}$ matrisinin sütunları bağımsız olsun ve @alg:qrl-mgs, $Q = [q_1 \cdots q_n]$ ile $R$'yi versin. $x_1 = 0$ olduğunda $\alpha = -\lVert x \rVert_2$ alınarak @alg:qrl-householder-qr algoritmasını şu matrise uygulayın:
 $$ \tilde{A} = \begin{bmatrix} 0_{n \times n} \\ A \end{bmatrix} \in \mathbb{R}^{(n + m) \times n} . $$ {#eq:qrl-padded}
 O zaman kesin aritmetikte $k$. adım $\beta_k = 1$ değerini ve uzunluğu $n + m$ olan $v_k = \begin{bmatrix} e_k \\ q_k \end{bmatrix}$ vektörünü kullanır ve üçgen çarpan $-R$'dir.
@@ -65,8 +65,9 @@ Bu nedenle değiştirilmiş Gram-Schmidt'in $\hat{R}$ matrisi, @thm:qrl-househol
 
 ## Bilinenler
 
-::: theorem thm:qrl-mgs-orthogonality (Gram-Schmidt'in ortogonallik kaybı)
+::: theorem thm:qrl-mgs-orthogonality (Gram-Schmidt'in ortogonallik kaybı) {lean="none: the rounding model is an assumption about the hardware, as in A2, and the constants are only quoted from the literature"}
 $A \in \mathbb{R}^{m \times n}$ tam sütun rankına sahip olsun, $\kappa = \kappa_2(A)$ olsun ve $c_1$ ile $c_2$, yalnızca $m$ ve $n$'ye bağlı sabitleri göstersin. @eq:bks-model altında:
+
 1. $c_1 u \kappa < 1$ ise değiştirilmiş Gram-Schmidt, $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2 \le c_2 u \kappa / (1 - c_1 u \kappa)$ olan bir $\hat{Q}$ hesaplar [@bjorck1967; @bjorckpaige1992].
 2. $c_1 u \kappa^{2} < 1$ ise klasik Gram-Schmidt, $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2 \le c_2 u \kappa^{2}$ olan bir $\hat{Q}$ hesaplar [@giraud2005].
 3. $c_1 u \kappa < 1$ ise iki kez çalıştırılan klasik Gram-Schmidt, $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2 \le c_2 u$ olan bir $\hat{Q}$ hesaplar [@giraud2005b].

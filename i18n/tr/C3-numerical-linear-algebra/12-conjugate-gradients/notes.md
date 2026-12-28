@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/notes.md
-source_hash: "2942cfa1"
+source_hash: "7350a86c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Yirmi yıl boyunca CG, kayan noktada başarısız olan bir doğrudan yöntem ola
 
 ## Buradan nereye
 
-Bölüm 13, ön koşullandırma ile $\kappa$ sayısını değiştirir. CG pratikte böyle kullanılır. @prop:cgm-steps önermesi, ön koşullandırılmış matris için adım sayısını sayar. C4 Optimizasyon cildinde, hızlandırılmış gradyan yöntemleri pürüzsüz dışbükey fonksiyonlar için aynı $\sqrt{\kappa}$ hızına ulaşır ve doğrusal olmayan CG, yöntemi ikinci dereceden fonksiyonların ötesine taşır. C10 cildinde, CG ve LSQR veri uydurmanın büyük en küçük kareler ve düzenlileştirilmiş problemlerini çözer. Orada durma adımı bir düzenlileştirme parametresi gibi davranır.
+Bölüm 13, ön koşullandırma ile $\kappa$ sayısını değiştirir. CG pratikte böyle kullanılır. @prop:cgm-steps önermesi, ön koşullandırılmış matris için adım sayısını sayar. C4 Optimizasyon cildinde, hızlandırılmış gradyan yöntemleri pürüzsüz dışbükey fonksiyonlar için aynı $\sqrt{\kappa}$ hızına ulaşır ve doğrusal olmayan CG, yöntemi ikinci dereceden fonksiyonların ötesine taşır. C10, kısmi diferansiyel denklemlerden gelen doğrusal sistemleri çözmek için CG'yi ve çok ızgaralı yöntemleri kullanır. C26, büyük en küçük kareler problemlerini, ön koşullandırıcı olarak rastgele taslaklar kullanarak çözer.
 
 ## Başka kitaplar
 

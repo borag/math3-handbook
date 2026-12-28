@@ -1,7 +1,7 @@
 ---
 title: "Coxeter çizgeleri ve Dynkin diyagramları"
 source: content/A9-lie-algebras/09-dynkin-classification/03-dynk-diagrams.md
-source_hash: "92dcc5e9"
+source_hash: "0620b988"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Ok $i$'den $j$'ye gittiğinde $-2$ elemanı $(i, j)$ yerindedir. Matris için de
 
 ## Bağlantılı diyagramlar
 
-::: proposition prop:dynk-connected (Bağlantılı diyagramlar ve indirgenemez kök sistemleri)
+::: proposition prop:dynk-connected (Bağlantılı diyagramlar ve indirgenemez kök sistemleri) {lean="none: this library has only that the diagram of an irreducible root system is connected, not the converse and not the components"}
 Bir kök sistemi, ancak ve ancak bir tabanının Dynkin diyagramı bağlantılı ise indirgenemezdir. Genel olarak diyagramın bağlantılı bileşenleri, $\Phi$'nin indirgenemez parçalarının Dynkin diyagramlarıdır.
 :::
 
@@ -71,9 +71,6 @@ Bir kök sistemi, ancak ve ancak bir tabanının Dynkin diyagramı bağlantılı
 Diyagram, ancak ve ancak $\Delta$, aralarında ayrıt olmayan, boş olmayan iki alt kümenin birleşimi ise bağlantılı değildir. Ayrıt olmaması ortogonal olmak demektir. Demek ki birinci iddia @prop:rsys-irreducible-base önermesidir.
 
 İkinci iddia için $\Phi$, indirgenemez parçaları $\Phi_1, \dots, \Phi_m$'nin ortogonal birleşimi olsun ve $\Delta_k = \Delta \cap \Phi_k$ koyalım. Bir $\beta \in \Phi_k$ kökü $\Delta$'nın bir bileşimidir. Parçaların gerdiği uzaylar birbirine ortogonaldir, dolayısıyla bileşimde yalnızca $\Delta_k$'nin elemanları bulunur. Demek ki $\Delta_k$, $\Phi_k$'nin bir tabanıdır. Birinci iddia gereğince diyagramı bağlantılıdır ve $k \neq l$ için $\Delta_k$ ile $\Delta_l$ arasında ayrıt yoktur.
-:::
-
-::: lean prop:dynk-connected
 :::
 
 Demek ki bağlantılı diyagramları bulmak yeter. @thm:rsys-simple-irreducible ve @thm:kill-simple-ideals gereğince, yarı basit bir Lie cebirinde diyagramın bileşenleri basit ideallere aittir.

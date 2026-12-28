@@ -1,7 +1,7 @@
 ---
 title: "Küçük bölenler"
 source: content/C8-classical-mechanics/11-perturbation-kam/04-kam-small-divisors.md
-source_hash: "10a2d74e"
+source_hash: "e4a04ebc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ S(\varphi) = -\sum_{z \ne 0,\, h_z \ne 0}\frac{h_z}{i\langle z, \nu\rangle}e^
 İki çözümün $u$ farkı $\langle\nu, \partial u/\partial\varphi\rangle = 0$'ı sağlar. Demek ki $u$ her $\varphi + t\nu$ yörüngesi üzerinde sabittir. $\nu$ rezonanssız olduğundan @prop:larn-weyl gereğince her yörünge yoğundur ve $u$ sabittir.
 :::
 
+::: lean prop:kam-homological
+:::
+
 ::: example ex:kam-pendulum-first (İkinci mertebeye kadar hızlı sarkaç)
 $n = 1$ ve $I > 0$ ile $H = \frac12I^2 + \varepsilon\cos\varphi$ olsun. Bu, tepeyi aşıp dönen bir sarkaçtır. Burada $\nu(J) = J$'dir, dolayısıyla $J\,\partial S/\partial\varphi = -\cos\varphi$ ve $S = -\frac1J\sin\varphi$'dir. $I = J - \frac\varepsilon J\cos\varphi$'yi $H$'de yerine koyarız:
 $$ H = \frac{J^2}2 - \varepsilon\cos\varphi + \frac{\varepsilon^2\cos^2\varphi}{2J^2} + \varepsilon\cos\varphi = \frac{J^2}2 + \frac{\varepsilon^2}{2J^2}\cos^2\varphi . $$ {#eq:kam-pendulum-first}
@@ -55,6 +58,9 @@ $$ \lvert\langle z, \nu\rangle\rvert \ge \frac\gamma{\lvert z\rvert^\tau} \qquad
 eşitsizliğini sağlıyorsa, $\nu$'nün $\gamma > 0$ ve $\tau > 0$ sabitleriyle **Diofant koşulu**nu (Diophantine condition) sağladığı söylenir; burada $\lvert z\rvert = \max_j\lvert z_j\rvert$'dir. $\nu$'nün Diofant olduğunu da söyleriz.
 :::
 
+::: lean def:kam-diophantine
+:::
+
 Bundan sonra $\tau$ bu üstür. @sec:kam-averaging kısmının yavaş zamanı değildir.
 
 ::: proposition prop:kam-dirichlet (Dirichlet: küçük bölenler her zaman vardır)
@@ -69,8 +75,14 @@ $$ \lvert\langle z, \nu\rangle\rvert \le \frac{N\lvert\nu\rvert_1}{(N + 1)^n - 1
 $\nu$, @eq:kam-diophantine koşulunu $\tau < n - 1$ ile sağlasaydı bütün $N$'ler için $\gamma N^{-\tau} \le \lvert\nu\rvert_1N^{-(n - 1)}$ olurdu. Bu, büyük $N$ için yanlıştır.
 :::
 
+::: lean prop:kam-dirichlet
+:::
+
 ::: proposition prop:kam-diophantine-measure (Vektörlerin çoğu Diofant'tır)
 $\tau > n - 1$ olsun. @eq:kam-diophantine koşulunu hiçbir $\gamma > 0$ için sağlamayan bütün $\nu \in \mathbb{R}^n$'lerin kümesi sıfır ölçülüdür.
+:::
+
+::: lean prop:kam-diophantine-measure
 :::
 
 Bunu @exr:kam-diophantine-measure alıştırmasında ispatlarsınız. Sabit bir $z$ için kötü vektörler, bir hiperdüzlemin etrafındaki $\lvert\langle z, \nu\rangle\rvert < \gamma\lvert z\rvert^{-\tau}$ dilimindedir. Dilimler sonsuz sayıda ve yoğundur, ama bir yuvardaki toplam hacimleri en çok $\gamma$'nın bir sabit katıdır. @fig:kam-diophantine onları $n = 2$ için gösteriyor.
@@ -101,6 +113,9 @@ $$ x = x_0(s) + \varepsilon x_1(s) + \varepsilon^2x_2(s) + \cdots , \qquad \nu =
 kuvvet serileri çiftine, bütün $x_k$'lerin $s$'ye göre periyodu $2\pi$ olmak üzere, bir **Lindstedt serisi** (Lindstedt series) denir.
 :::
 
+::: lean def:kam-lindstedt-series
+:::
+
 ::: algorithm alg:kam-lindstedt (Lindstedt serisinin bir mertebesi)
 *Girdi:* $x_0, \dots, x_{k-1}$ ve $\nu_1, \dots, \nu_{k-1}$ terimleri.
 
@@ -118,6 +133,9 @@ $x(0) = A$, $x'(0) = 0$ ile $x'' + x + \varepsilon x^3 = 0$ olsun ve $\delta = \
 $$ \nu = 1 + \tfrac38\varepsilon A^2 + O(\varepsilon^2) , \qquad x = A\cos s + \varepsilon\,\frac{A^3}{32}(\cos 3s - \cos s) + O(\varepsilon^2) . $$ {#eq:kam-duffing-series}
 Gerçek frekans şunu sağlar:
 $$ 1 + \tfrac38\delta - \tfrac{57}{256}\delta^2 \le \nu \le 1 + \tfrac38\delta . $$ {#eq:kam-duffing-bounds}
+:::
+
+::: lean prop:kam-lindstedt-duffing
 :::
 
 Bunu @exr:kam-duffing alıştırmasında ispatlarsınız. Sınırlar önemlidir: formal bir seriyi gerçek frekans hakkında bir ifadeye dönüştürürler. Paket onları @prop:phpl-period önermesinin periyot integraliyle kontrol eder.

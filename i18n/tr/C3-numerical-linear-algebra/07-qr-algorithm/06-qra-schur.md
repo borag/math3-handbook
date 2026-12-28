@@ -1,7 +1,7 @@
 ---
 title: Yakınsamadan sonra
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/06-qra-schur.md
-source_hash: "5a6adcbe"
+source_hash: "c3f5e71f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,9 +14,12 @@ reviewed_by: ""
 Gerçek bir $n \times n$ $A$ matrisinin **gerçek Schur biçimi** (real Schur form), $Z$ gerçek ortogonal ve $T$ gerçek blok üst üçgen olmak üzere $A = Z T Z^{\mathsf T}$ ayrışımıdır. $T$'nin her köşegen bloğu ya 1 mertebelidir ya da 2 mertebelidir ve bir çift karmaşık eşlenik özdeğer taşır.
 :::
 
+::: lean def:qra-real-schur
+:::
+
 A2'deki karmaşık [[schur-form|Schur biçimi]] (@thm:spec-schur), $T$'yi üçgen yapar ama elemanları karmaşıktır. [[real-schur-form|Gerçek Schur biçimi]] bütün aritmetiği gerçek tutar. Her karmaşık çift bir $2 \times 2$ blok kadar yer tutar.
 
-::: theorem thm:qra-real-schur (Gerçek Schur biçimi)
+::: theorem thm:qra-real-schur (Gerçek Schur biçimi) {lean="none: the proof needs a real invariant subspace of dimension 1 or 2 for every real matrix and an induction on the order, and Mathlib has no real Schur form"}
 Her gerçek kare matrisin bir gerçek Schur biçimi vardır.
 :::
 
@@ -67,10 +70,10 @@ $p(x) = x^{n} + c_{n - 1} x^{n - 1} + \dots + c_0$ polinomunun eşlik matrisi $C
 
 Edelman ve Murakami, hesaplanan köklerin katsayıları yakın bir polinomun kesin kökleri olduğunu gösterdi [@edelmanmurakami1995]. Köklerin ne kadar kaydığı bu durumda onların koşuluna bağlıdır. $\kappa_k = \sum_j \lvert c_j \rvert k^{j} / (k \lvert p'(k) \rvert)$, $k$ kökünün katsayılardaki küçük bağıl değişimler altındaki bağıl koşul sayısı olsun.
 
-@fig:qra-roots içindeki resimde `Roots`, 20. dereceden Wilkinson polinomuna uygulanır. Hesaplanan bütün kökler gerçektir. 1. kök $10^{-12}$'nin altında bir hatayla, 1'den 4'e kadar olan kökler $10^{-7}$ içinde doğrudur. Hata 15. kökte 0.20'ye, 16. kökte 0.21'e çıkar ve 20. kökte yaklaşık $2 \cdot 10^{-3}$'e düşer. $\kappa_{15}$ koşul sayısı yaklaşık $5.0 \cdot 10^{13}$'tür ve her hata, $\kappa_k u k$ kestiriminin en çok 16 katıdır. Algoritma, problemin izin verdiği kadar doğrudur.
+@fig:qra-roots içindeki resimde `Roots`, 20. dereceden Wilkinson polinomuna uygulanır. 1. kök $10^{-11}$'in altında bir hatayla, 1'den 4'e kadar olan kökler $10^{-6}$ içinde doğrudur. Hata en büyük değerini 15. kökün yakınında alır; bu değer 0.2 ile yaklaşık 1 arasındadır. 20. kökte hata 0.02'nin altına düşer. Gerisi makinenin yuvarlamasına bağlıdır. Bir makinede hesaplanan bütün kökler gerçektir; bir başkasında 15 ve 16 gibi bazı komşu kökler bir karmaşık çift olarak çıkar. $\kappa_{15}$ koşul sayısı yaklaşık $5.0 \cdot 10^{13}$'tür ve her hata, $\kappa_k u k$ kestiriminin en çok 50 katıdır. Algoritma, yaklaşık olarak problemin izin verdiği kadar doğrudur.
 
 ::: figure fig:qra-roots {fig=c3-qra-roots width=0.9}
-Wilkinson polinomunun $(x - 1)(x - 2) \cdots (x - 20)$ kökleri; yuvarlanmış katsayılarından, dengelenmiş eşlik matrisinin özdeğerleri olarak. Noktalar: $k$'nin yanındaki hesaplanan kökün hatası. Kesikli çizgi: $\kappa_k u k$ kestirimi.
+Wilkinson polinomunun $(x - 1)(x - 2) \cdots (x - 20)$ kökleri; yuvarlanmış katsayılarından, dengelenmiş eşlik matrisinin özdeğerleri olarak. Noktalar: $k$ ile, gerçek kısımlara göre sıralamada $k$. hesaplanan kök arasındaki uzaklık. Kesikli çizgi: $\kappa_k u k$ kestirimi.
 :::
 
 ::: check chk:qra-schur

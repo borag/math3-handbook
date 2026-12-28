@@ -1,7 +1,7 @@
 ---
 title: İki Krylov uzayıyla yöntemler
 source: content/C3-numerical-linear-algebra/11-gmres/07-gmr-bicg.md
-source_hash: "4037b0ba"
+source_hash: "f49fadd3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ elde edilir. Burada $\tilde{T}_k$ üç köşegenlidir ve artık simetrik değild
 
 ::: definition def:gmr-bicg (BiCG)
 $\tilde{r}_0$ için $\tilde{r}_0^{\mathsf T} r_0 \ne 0$ olsun. $r_k \perp \mathcal{K}_k(A^{\mathsf T}, \tilde{r}_0)$ olacak biçimde $x_k \in x_0 + \mathcal{K}_k(A, r_0)$ seçen yönteme **çift eşlenik gradyan yöntemi** (biconjugate gradient method), kısaca BiCG, denir.
+:::
+
+::: lean def:gmr-bicg
 :::
 
 Simetrik pozitif tanımlı $A$ ve $\tilde{r}_0 = r_0$ için bu yöntem eşlenik gradyan yöntemidir. Genel durumda $T_k y = \beta e_1$ olmak üzere $x_k = x_0 + V_k y$ alınır; bu, FOM'un benzeridir. Eşlenik gradyan yönteminin bağlaşık indirgeme bağıntıları buraya da taşınır [@fletcher1976].
@@ -60,7 +63,7 @@ BiCG, elde bulunmayabilen $A^{\mathsf T}$ matrisini gerektirir. Artığı, $\var
 6. | $\beta \leftarrow (\hat{r}^{\mathsf T} r_{k + 1} / \hat{r}^{\mathsf T} r_k)(\alpha / \omega)$, $\ p_{k + 1} \leftarrow r_{k + 1} + \beta (p_k - \omega v)$
 :::
 
-@fig:gmr-bicg içindeki resim dört yöntemi aynı problemde karşılaştırır. Artığı $10^{-6}$ katına indirmek için GMRES 46, BiCGSTAB 76, QMR 104 ve BiCG 106 çarpıma ihtiyaç duyar. BiCG artığı düşmeden önce $300 \lVert b \rVert$ değerinin üstüne çıkar ve QMR aynı eğilimi pürüzsüz biçimde izler. GMRES en az çarpımı kullanır ama depolaması ve işi $k$ ile birlikte büyür.
+@fig:gmr-bicg içindeki resim dört yöntemi aynı problemde karşılaştırır. Artığı $10^{-6}$ katına indirmek için GMRES 46, BiCGSTAB 76 çarpıma ihtiyaç duyar. QMR ve BiCG'nin her birine 100 ile 110 arasında çarpım gerekir; kesin sayı makinenin yuvarlamasına bağlıdır. BiCG artığı düşmeden önce $300 \lVert b \rVert$ değerinin üstüne çıkar ve QMR aynı eğilimi çok daha küçük sıçramalarla izler. GMRES en az çarpımı kullanır ama depolaması ve işi $k$ ile birlikte büyür.
 
 ::: figure fig:gmr-bicg {fig=c3-gmr-bicg width=0.85}
 $w = 20$ olan $20 \times 20$ ızgaranın konveksiyon-difüzyon matrisinde BiCG, QMR, BiCGSTAB ve tam GMRES; $A$ ya da $A^{\mathsf T}$ ile yapılan çarpım sayısına göre. QMR için eğri gerçek artıktır.
@@ -79,7 +82,7 @@ $w = 20$ olan $20 \times 20$ ızgaranın konveksiyon-difüzyon matrisinde BiCG, 
 
 Değiştirilmiş Gram-Schmidt ile Arnoldi vektörleri, Lanczos vektörleri gibi ortogonalliklerini kaybeder (@sec:arn-finite). GMRES için bunun zararı yoktur. $\varepsilon_{\mathrm{mach}}$ makine epsilonu olsun.
 
-::: theorem thm:gmr-mgs-stable (Paige, Rozložník ve Strakoš)
+::: theorem thm:gmr-mgs-stable (Paige, Rozložník ve Strakoš) {lean="none: a statement about rounding errors in floating point with an unspecified polynomial pi(n), and the book has no model of floating point in Lean"}
 $A$ tekil olmayan olsun ve $\varepsilon_{\mathrm{mach}} \, \kappa(A) \, n^{c}$, ılımlı bir $c$ sabiti için yeterince küçük olsun. Kayan noktada değiştirilmiş Gram-Schmidt ile çalışan GMRES, bir $k \le n$ adımında
 $$ \frac{\lVert b - A x_k \rVert}{\lVert b \rVert + \lVert A \rVert \lVert x_k \rVert} \le \pi(n) \, \varepsilon_{\mathrm{mach}} , $$
 norm bazında geri hatasına sahip bir $x_k$ hesaplar. Burada $\pi(n)$, $n$ cinsinden düşük dereceli bir polinomdur.

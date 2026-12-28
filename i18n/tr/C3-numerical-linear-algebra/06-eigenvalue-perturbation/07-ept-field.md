@@ -1,7 +1,7 @@
 ---
 title: Değerler alanı ve geçici büyüme
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/07-ept-field.md
-source_hash: "cafd1ca0"
+source_hash: "6cf625c6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: definition def:ept-field-of-values (Değerler alanı)
 $A$ matrisinin **değerler alanı** (field of values) ya da sayısal değer kümesi şu kümedir:
 $$ W(A) = \{ x^{*} A x : x \in \mathbb{C}^n, \ \lVert x \rVert = 1 \} . $$
+:::
+
+::: lean def:ept-field-of-values
 :::
 
 ::: proposition prop:ept-spectrum-in-field (Temel özellikler)
@@ -27,9 +30,12 @@ $A$, $n \times n$ boyutlu bir matris olsun.
 $A x = \lambda x$ eşitliğini sağlayan bir birim özvektör $x$ için $x^{*} A x = \lambda$ bulunur. Bu, birinci iddiayı ispatlar. Diğer iddialar @exr:ept-field-basic alıştırmasındadır.
 :::
 
+::: lean prop:ept-spectrum-in-field
+:::
+
 $2 \times 2$ boyutlu bir matris için $W(A)$'nın kesin bir betimlemesi vardır.
 
-::: proposition prop:ept-elliptical-range (Eliptik değer kümesi teoremi)
+::: proposition prop:ept-elliptical-range (Eliptik değer kümesi teoremi) {lean="none: the description of the field of values of a 2 by 2 matrix as an elliptical disc needs a long computation in the plane, and Mathlib has no elliptical discs"}
 $A$, özdeğerleri $\lambda_1$ ve $\lambda_2$ olan $2 \times 2$ boyutlu bir matris olsun. O zaman $W(A)$, odakları $\lambda_1$ ve $\lambda_2$ olan ve yedek ekseninin uzunluğu $\operatorname{dep}(A)$ olan kapalı elips bölgesidir. $\operatorname{dep}(A) = 0$ ise $W(A)$, $\lambda_1$'den $\lambda_2$'ye giden doğru parçasıdır.
 :::
 
@@ -45,7 +51,7 @@ $W(A) \subseteq \mathcal{E}$: Cauchy-Schwarz eşitsizliğinden $u^{2} = (a \cos 
 $\mathcal{E} \subseteq W(A)$: sabit bir $s$ için @eq:ept-2x2-field noktaları, merkezi $a \cos s$ ve yarıçapı $B \sin s$ olan çemberi oluşturur. $\gamma = \cos s$ olmak üzere $h = u^{2} + v^{2} - B^{2} - 2 a u \gamma + R^{2} \gamma^{2}$ sıfır olduğunda $(u, v)$ noktası bu çemberin üzerindedir. $\gamma = \pm 1$ için $h = (u \mp a)^{2} + v^{2} \ge 0$ olur. $\gamma = a u / R^{2}$ için $\mathcal{E}$ üzerinde $h = B^{2} (u^{2} / R^{2} + v^{2} / B^{2} - 1) \le 0$ olur. Demek ki $h$'nin bir sıfırı vardır. $b = 0$ ise noktalar $[-a, a]$ doğru parçasını doldurur.
 :::
 
-::: theorem thm:ept-toeplitz-hausdorff (Toeplitz ve Hausdorff)
+::: theorem thm:ept-toeplitz-hausdorff (Toeplitz ve Hausdorff) {lean="none: the proof reduces to the elliptical range theorem for compressions of order 2, prop:ept-elliptical-range, which is also not stated"}
 Her kare matrisin değerler alanı dışbükeydir.
 :::
 
@@ -85,7 +91,7 @@ Kuvvetler için, [[spectral-radius|spektral yarıçap]] $\rho(A)$ 1'in altınday
 $$ K(A) = \sup_{\lvert z \rvert > 1} (\lvert z \rvert - 1) \, \lVert (z I - A)^{-1} \rVert . $$ {#eq:ept-kreiss}
 Sözde spektrumlar cinsinden, $\Lambda_\varepsilon(A)$ içinde $\lvert z \rvert > 1 + \eta$ olan bir nokta varsa $K(A) > \eta / \varepsilon$ olur.
 
-::: theorem thm:ept-kreiss (Kreiss matris teoremi)
+::: theorem thm:ept-kreiss (Kreiss matris teoremi) {lean="none: the upper bound needs a contour integral of the resolvent and a bound on the arc length of rational curves, and Mathlib has no such estimate"}
 Her $n \times n$ boyutlu $A$ matrisi için şu eşitsizlikler geçerlidir:
 $$ K(A) \le \sup_{k \ge 0} \lVert A^k \rVert \le e \, n \, K(A) . $$
 :::

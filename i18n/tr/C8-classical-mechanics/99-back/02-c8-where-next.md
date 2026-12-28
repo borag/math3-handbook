@@ -1,7 +1,7 @@
 ---
 title: "Sonraki adım"
 source: content/C8-classical-mechanics/99-back/02-c8-where-next.md
-source_hash: "0acd48f4"
+source_hash: "4e7c08ee"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bölüm 3 hareketleri etkinin durağan eğrileri olarak buldu, Bölüm 5 Noether
 
 ## G16 Simplektik Geometri
 
-Bölüm 7 $\omega$ kanonik formunu kotanjant demet üzerine koydu, Bölüm 8 ise Darboux teoremini yalnızca doğrusal ve düzlemsel durumların ispatıyla ifade etti. Henüz yazılmamış olan G16 Simplektik Geometri, Darboux teoremini ispatlar ve genel olarak simplektik manifoldları inceler. Bölüm 5, konfigürasyonlar üzerinde etki eden bir grubun momentum dönüşümünü kurdu, Bölüm 6 da serbest katı cismin simetrisini, hareketini Euler denklemlerine indirgemek için kullandı. G16, momentum dönüşümlerini ve bir simetriyle indirgemeyi herhangi bir simplektik manifold için ele alır. Planı, Bölüm 10'un seviye torları gibi Lagranjiyen altmanifoldları ve Bölüm 9'un kanonik dönüşümler kurmak için kullandığı üreteç fonksiyonları da inceler. Dönüm noktası Gromov'un sıkıştırılamazlık teoremidir. Teorem, silindirin hacmi sonsuz olsa bile, bir yuvarın ince bir silindirden kanonik bir dönüşümle geçemeyeceğini söyler. Demek ki kanonik dönüşümler, yalnızca hacmi koruyan dönüşümlerden daha katıdır. G16 için G5 de gerekir.
+Bölüm 7 $\omega$ kanonik formunu kotanjant demet üzerine koydu, Bölüm 8 ise Darboux teoremini yalnızca doğrusal ve düzlemsel durumların ispatıyla ifade etti. G16 Simplektik Geometri, Darboux teoremini Bölüm 2'de ispatlar (@thm:darb-darboux) ve genel olarak simplektik manifoldları inceler. Bölüm 5, konfigürasyonlar üzerinde etki eden bir grubun momentum dönüşümünü kurdu, Bölüm 6 da serbest katı cismin simetrisini, hareketini Euler denklemlerine indirgemek için kullandı. G16, momentum dönüşümlerini ve bir simetriyle indirgemeyi herhangi bir simplektik manifold için ele alır. Planı, Bölüm 10'un seviye torları gibi Lagranjiyen altmanifoldları ve Bölüm 9'un kanonik dönüşümler kurmak için kullandığı üreteç fonksiyonları da inceler. Dönüm noktası Gromov'un sıkıştırılamazlık teoremidir. Teorem, silindirin hacmi sonsuz olsa bile, bir yuvarın ince bir silindirden kanonik bir dönüşümle geçemeyeceğini söyler. Demek ki kanonik dönüşümler, yalnızca hacmi koruyan dönüşümlerden daha katıdır. G16 için G5 de gerekir.
 
 ## N10 Dinamik Sistemler
 

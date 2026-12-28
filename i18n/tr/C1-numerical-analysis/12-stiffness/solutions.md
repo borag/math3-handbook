@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/C1-numerical-analysis/12-stiffness/solutions.md
-source_hash: "b7465d73"
+source_hash: "54e6c654"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ Sütunların toplamı 0'dır, bu yüzden 0 bir özdeğerdir. Diğer ikisi $-0.02
 :::
 
 ::: solution exr:stf-robertson-compute
-Mutlak tolerans, bağıl toleransın $10^{-4}$ katı olacak şekilde server3 üzerinde:
+Mutlak tolerans, bağıl toleransın $10^{-4}$ katı olacak şekilde:
 
 | Çözücü | rtol | Adım | Değerlendirme | Reddedilen |
 | --- | --- | --- | --- | --- |

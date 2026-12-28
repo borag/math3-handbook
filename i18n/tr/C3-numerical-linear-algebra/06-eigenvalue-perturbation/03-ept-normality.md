@@ -1,7 +1,7 @@
 ---
 title: Normal ve normal olmayan matrisler
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/03-ept-normality.md
-source_hash: "b9993df0"
+source_hash: "d26e7ddd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,11 +30,14 @@ Schur teoremi (@thm:spec-schur) gereğince her $A$ matrisinin $A = Q (D + N) Q^{
 $A$ matrisinin **normallikten sapma**sı (departure from normality) $\operatorname{dep}(A) = \lVert N \rVert_F$ sayısıdır. Burada $A = Q (D + N) Q^{*}$ bir Schur biçimidir.
 :::
 
+::: lean def:ept-departure
+:::
+
 Frobenius normu üniter değişmezdir ve $D$ ile $N$ matrislerinin sıfırdan farklı elemanları farklı yerlerdedir. Bu yüzden $\lVert A \rVert_F^{2} = \lVert D \rVert_F^{2} + \lVert N \rVert_F^{2}$ olur. Buradan şu eşitlik bulunur:
 $$ \operatorname{dep}(A)^{2} = \lVert A \rVert_F^{2} - \sum_{i = 1}^{n} \lvert \lambda_i \rvert^{2} , $$ {#eq:ept-dep}
 Bu ifade Schur biçimine bağlı değildir. Satırları $(1, c)$ ve $(0, 2)$ olan matris için sonuç $\lvert c \rvert$, $J_n$ için $\sqrt{n - 1}$ olur.
 
-::: theorem thm:ept-henrici (Henrici)
+::: theorem thm:ept-henrici (Henrici) {lean="none: the bound compares the eigenvalues of A + E with those of A through a Schur form and the inverse of a triangular matrix with a nilpotent part, and Mathlib has no such perturbation bound"}
 $A = Q (D + N) Q^{*}$ bir Schur biçimi olsun. $\nu \ge \lVert N \rVert$ olsun (örneğin $\nu = \operatorname{dep}(A)$) ve $\theta$ şöyle tanımlansın:
 $$ \theta = \lVert E \rVert \sum_{k = 0}^{n - 1} \nu^{k} . $$
 $A + E$ matrisinin her $\mu$ özdeğeri $\min_i \lvert \mu - \lambda_i \rvert \le \max(\theta, \theta^{1/n})$ eşitsizliğini sağlar. $A$ normal ise $\min_i \lvert \mu - \lambda_i \rvert \le \lVert E \rVert$ olur.

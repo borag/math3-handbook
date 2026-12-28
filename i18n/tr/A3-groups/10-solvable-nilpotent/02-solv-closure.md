@@ -1,7 +1,7 @@
 ---
 title: Alt gruplar, bölüm grupları ve genişlemeler
 source: content/A3-groups/10-solvable-nilpotent/02-solv-closure.md
-source_hash: "b69b28e7"
+source_hash: "f0e84f79"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Her maddede @prop:solv-derived-criterion önermesini kullanırız.
 3. $(G/N)^{(m)}$ aşikâr olsun ve $N^{(k)} = \{e\}$ olsun. 2. maddedeki gibi $\pi(G^{(m)}) = (G/N)^{(m)}$ aşikârdır, bu yüzden $G^{(m)} \subseteq N$ olur. 1. maddedeki gibi $G^{(m+k)} = (G^{(m)})^{(k)} \subseteq N^{(k)} = \{e\}$ elde ederiz.
 :::
 
+::: lean thm:solv-closure
+:::
+
 3\. madde, çözülebilir grupların genişlemeler altında kapalı olduğunu söyler: bir grup çözülebilir bir normal alt gruptan ve çözülebilir bir bölüm grubundan kurulmuşsa çözülebilirdir. İspat ayrıca $G$'nin türetilmiş uzunluğunu, $N$ ve $G/N$'nin türetilmiş uzunluklarının toplamıyla sınırlar.
 
 ::: corollary cor:solv-product (Çarpımlar)
@@ -34,6 +37,9 @@ $H$ ve $K$ birer grup olsun. $H \times K$ direkt çarpımı, ancak ve ancak $H$ 
 
 ::: proof
 $H \times \{e\}$ alt grubu $H \times K$ içinde normaldir, $H$'ye izomorftur ve bölüm grubu $K$'ye izomorftur. $H$ ve $K$ çözülebilir ise @thm:solv-closure teoreminin 3. maddesine göre $H \times K$ çözülebilirdir. $H \times K$ çözülebilir ise 1. maddeye göre alt grupları $H \times \{e\}$ ve $\{e\} \times K$ çözülebilirdir. $N \rtimes_\varphi H$ içinde $(n, e)$ ikilileri $N$'ye izomorf bir normal alt grup oluşturur, bu alt gruba göre bölüm grubu $H$'ye izomorftur ve yine 3. madde uygulanır.
+:::
+
+::: lean cor:solv-product
 :::
 
 Demek ki $S_4 \times D_5$ çözülebilirdir. $S_5 \times \mathbb{Z}/2$ ise çözülebilir değildir, çünkü $S_5 \times \{0\}$ alt grubunu içerir. $A_5$ çözülebilir olmadığı için $A_5$'i içeren bir grup hiçbir zaman çözülebilir değildir.

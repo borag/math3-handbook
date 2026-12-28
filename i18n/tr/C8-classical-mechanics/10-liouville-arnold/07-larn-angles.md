@@ -1,7 +1,7 @@
 ---
 title: "Etki-açı değişkenleri"
 source: content/C8-classical-mechanics/10-liouville-arnold/07-larn-angles.md
-source_hash: "e67e38cc"
+source_hash: "a60df4b2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Her tor üzerinde açılar yalnızca sabitler kadar kaydırılır, dolayısıyla
 *Denklemler.* $H$ her tor üzerinde sabittir: $dH = \omega(X_H, \cdot)$, @prop:larn-commuting önermesinin 4. iddiası ve @prop:larn-lagrangian gereğince, torun teğet vektörleri üzerinde sıfırdır. Demek ki $H = E(I)$'dır ve @eq:larn-equations, konum olarak $\varphi$ ve momentum olarak $I$ ile, kanonik koordinatlardaki Hamilton denklemleridir.
 :::
 
-::: definition def:larn-action-angle (Etki-açı değişkenleri)
+::: definition def:larn-action-angle (Etki-açı değişkenleri) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 @thm:larn-action-angle teoremindeki gibi, $\varphi_j$ açıları $2\pi$ modülünde olan $(\varphi, I)$ koordinatlarına $\mathcal{T}$'nin yakınında **etki-açı değişkenleri** (action-angle variables) denir. $I_j$'ler **etki değişkenleri**, $\varphi_j$'ler ise **açı değişkenleri**dir.
 :::
 
@@ -51,7 +51,7 @@ $$ I = \frac E\nu , \qquad E(I) = \nu I , \qquad q = \sqrt{\frac{2I}\nu}\sin\var
 
 Klasik kitaplar açıları bir $S$ fonksiyonundan bulur. Bu, Bölüm 9'un yöntemidir (@def:hjac-generating-function ve @prop:hjac-separation).
 
-::: proposition prop:larn-generating ($S$'den açılar)
+::: proposition prop:larn-generating ($S$'den açılar) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $N = T^*Q$ olsun ve $x \in W$, yakınında $(q, I) = (q^1, \dots, q^n, I_1, \dots, I_n)$'nin $N$'nin koordinatları olduğu bir nokta olsun. $x$'in yakınında şu koşulu sağlayan pürüzsüz bir $S(q, I)$ fonksiyonu vardır:
 $$ p_i = \frac{\partial S}{\partial q^i} , \qquad \varphi_j = \frac{\partial S}{\partial I_j} . $$ {#eq:larn-generating}
 Sabit tutulan $I$ için $S$'nin farkları, tor üzerindeki eğriler boyunca $\int p\,dq$ integralleridir.
@@ -69,7 +69,7 @@ Bir torun $Q$ üzerinde kıvrımları vardır: $Q$'ya izdüşümün bir yerel di
 
 ## Bir serbestlik derecesinin periyodu
 
-::: corollary cor:larn-period (Periyot ve etki)
+::: corollary cor:larn-period (Periyot ve etki) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $n = 1$ olsun ve bir açık aralıktaki her $E$ için $H = E$'nin regüler bileşeni, pürüzsüz bir aile içinde, kapalı bir eğri olsun. $I(E)$, $\gamma$ hareket boyunca yönlendirilmek üzere, onun etkisi olsun. O zaman periyot şudur:
 $$ T(E) = 2\pi\,\frac{dI}{dE}(E) . $$ {#eq:larn-period}
 :::

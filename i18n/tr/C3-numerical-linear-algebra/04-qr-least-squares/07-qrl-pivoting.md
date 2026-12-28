@@ -1,7 +1,7 @@
 ---
 title: Rank eksikliği ve sütun pivotlama
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/07-qrl-pivoting.md
-source_hash: "7b0123e6"
+source_hash: "b1cb69e3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Sütun pivotlama
 
-::: definition def:qrl-column-pivoting (Sütun pivotlama)
+::: definition def:qrl-column-pivoting (Sütun pivotlama) {lean="none: a definition of an algorithm in pseudocode, and Mathlib has no Householder QR to add the pivoting to"}
 Bir $\Pi$ permütasyon matrisi kullanan **sütun pivotlama** (column pivoting) ile QR, $A \Pi = Q R$ ayrışımını hesaplar. $k$. adımda, $k$ ile $m$ arasındaki satırlarda normu en büyük olan sütunu $k$. konuma taşır, sonra @alg:qrl-householder-qr algoritmasının $k$. adımındaki yansımayı uygular.
 :::
 
@@ -39,8 +39,12 @@ $0 < \theta < \pi/2$, $s = \sin \theta$ ve $c = \cos \theta$ olsun. Şu matrise 
 $$ K_n(\theta) = \operatorname{diag}(1, s, \dots, s^{n - 1}) \begin{bmatrix} 1 & -c & -c & \cdots & -c \\ & 1 & -c & \cdots & -c \\ & & \ddots & \ddots & \vdots \\ & & & 1 & -c \\ & & & & 1 \end{bmatrix} . $$ {#eq:qrl-kahan}
 :::
 
-::: proposition prop:qrl-kahan (Kahan matrisinde sütun pivotlama)
+::: lean def:qrl-kahan-matrix
+:::
+
+::: proposition prop:qrl-kahan (Kahan matrisinde sütun pivotlama) {lean="none: the second part is about the run of QR with column pivoting, and Mathlib has no Householder QR"}
 $K = K_n(\theta)$ ve $n \ge 2$ olsun.
+
 1. $K$'nın her sütununun normu 1'dir.
 2. Kesin aritmetikte, normlar eşit olduğunda ilk sütun seçilirse, sütun pivotlama hiçbir sütun değişimi yapmaz ve $\lvert r_{ii} \rvert = s^{i - 1}$ olur. Özellikle $\lvert r_{nn} \rvert = s^{n - 1}$.
 3. En küçük tekil değer $\sigma_n(K) \le s^{n - 1} / (c (1 + c)^{n - 2})$ koşulunu sağlar. Dolayısıyla $\lvert r_{nn} \rvert / \sigma_n \ge c (1 + c)^{n - 2}$.

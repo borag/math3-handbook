@@ -1,7 +1,7 @@
 ---
 title: Homojen sistemler
 source: content/A1-linear-algebra/02-systems/05-homogeneous.md
-source_hash: "75764458"
+source_hash: "500909d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $\mathbf{x}$ ve $\mathbf{y}$, $A\mathbf{x} = \mathbf{0}$ sistemini çözüyorsa,
 
 ::: proof
 @prop:mulvec-linear gereğince $A(\mathbf{x} + \mathbf{y}) = A\mathbf{x} + A\mathbf{y} = \mathbf{0} + \mathbf{0} = \mathbf{0}$ ve $A(c\mathbf{x}) = c(A\mathbf{x}) = c\mathbf{0} = \mathbf{0}$.
+:::
+
+::: lean prop:homogeneous-closed
 :::
 
 Demek ki homojen bir sistemin çözümleri, $\mathbf{0}$'ı içeren ve toplamlara ve katlara göre kapalı olan bir küme oluşturur. Bölüm 4 böyle bir kümeye alt uzay, bu kümeye de $A$'nın sıfır uzayı der. Sağ tarafı sıfırdan farklı olan bir sistemde böyle bir özellik yoktur. @fig:particular-plus-null içindeki $x + 2y = 4$ denkleminin çözümleri $\mathbf{0}$'ı içermez ve $(4, 0)$ ile $(0, 2)$ çözümlerinin toplamı olan $(4, 2)$ bir çözüm değildir.

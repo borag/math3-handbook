@@ -1,7 +1,7 @@
 ---
 title: İç çarpım ve matris çarpımları
 source: content/C3-numerical-linear-algebra/02-backward-stability/03-bks-products.md
-source_hash: "e72d040b"
+source_hash: "4dca1256"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu cildin her algoritması iç çarpımlardan kurulur. Yok etme elemanları iç 
 
 A2, soldan sağa toplanan bir iç çarpım için sınırı ispatladı (@prop:nla-dot). Toplama sırası sabitleri etkiler ve aşağıdaki ispat her terimi izler.
 
-::: proposition prop:bks-dot-order (Herhangi bir sırada iç çarpımlar)
+::: proposition prop:bks-dot-order (Herhangi bir sırada iç çarpımlar) {lean="none: the order of the additions is a binary tree that the text leaves informal, and the rounding model is an assumption about the hardware, as in A2"}
 $x, y \in \mathbb{R}^n$ vektörlerinin elemanları $F$'nin sayıları olsun ve $nu < 1$ olsun. $\hat{s}$, $s = x^{\mathsf T} y$ değerinin standart model altında, çarpımlar herhangi bir sırada toplanarak hesaplanmış hâli olsun. O zaman şu eşitlik geçerlidir:
 $$ \hat{s} = \sum_{i = 1}^{n} x_i y_i (1 + \theta^{(i)}) , \qquad \lvert \theta^{(i)} \rvert \le \gamma_{1 + a_i} , $$ {#eq:bks-dot-order}
 Burada $a_i$, $x_i y_i$ teriminin içinden geçtiği toplama sayısıdır. Böylece her sırada $\lvert \hat{s} - s \rvert \le \gamma_n \lvert x \rvert^{\mathsf T} \lvert y \rvert$ olur. Toplama ikişerli gruplarla yapılırsa $\lvert \hat{s} - s \rvert \le \gamma_{\lceil \log_2 n \rceil + 1} \lvert x \rvert^{\mathsf T} \lvert y \rvert$ olur.

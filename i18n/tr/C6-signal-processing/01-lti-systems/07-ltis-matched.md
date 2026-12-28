@@ -1,7 +1,7 @@
 ---
 title: "Gürültüde bilinen bir biçimi bulmak"
 source: content/C6-signal-processing/01-lti-systems/07-ltis-matched.md
-source_hash: "15fb7a5d"
+source_hash: "ef2063e0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Toplam, Cauchy-Schwarz eşitsizliği gereğince mutlak yakınsar ve $\lvert r_{x
 
 Bir korelasyon, sinyallerden biri ters çevrilmiş bir evrişimdir: $\tilde y[n] = \overline{y[-n]}$ ile $r_{xy} = x * \tilde y$ olur. $\tilde y$'nin dönüşümü $\overline{\hat y}$'dir.
 
-::: proposition prop:ltis-autocorrelation (Otokorelasyon)
+::: proposition prop:ltis-autocorrelation (Otokorelasyon) {lean="none: this library has only part (a), not the transform of the autocorrelation and its bound"}
 $x \in \ell^2$ olsun.
 
 (a) $r_x[0] = \lVert x \rVert_2^2$ ve $r_x[-k] = \overline{r_x[k]}$.
@@ -31,9 +31,6 @@ $x \in \ell^2$ olsun.
 (b) Bütün $k$'ler için $r_x[k] = \frac{1}{2\pi} \int_{-\pi}^{\pi} \lvert \hat x(\omega) \rvert^2\, e^{ik\omega}\, d\omega$ olur. $x \in \ell^1$ ise $r_x \in \ell^1$'dir ve dönüşümü $\lvert \hat x \rvert^2$'dir.
 
 (c) $\lvert r_x[k] \rvert \le r_x[0]$. $x \ne 0$ ise eşitsizlik her $k \ne 0$ için kesindir.
-:::
-
-::: lean prop:ltis-autocorrelation
 :::
 
 @exr:ltis-autocorrelation ispatı ister. Doğru üzerindeki ifade @prop:plch-autocorrelation önermesidir. (c) gereğince bir sinyal kendisiyle en iyi $0$ kaydırmasında uyuşur. Ne kadar daha iyi uyuştuğu sinyale bağlıdır.

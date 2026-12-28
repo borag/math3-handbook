@@ -1,7 +1,7 @@
 ---
 title: Yok etmeyle hesaplama
 source: content/A1-linear-algebra/07-determinants/03-by-elimination.md
-source_hash: "fc64b9c9"
+source_hash: "44863821"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $A$ üst üçgen ya da alt üçgen ise $\det A = a_{11} a_{22} \cdots a_{nn}$ ol
 $A$ üst üçgen olsun. Önce hiçbir köşegen elemanın 0 olmadığını varsayalım. $n$. satırın katlarını üstündeki satırlardan çıkararak $n$. sütunu köşegenin üstünde sıfırlayın. Sonra $n - 1$. satırı kullanarak $n - 1$. sütunu köşegenin üstünde sıfırlayın ve bunu 2. satıra kadar sürdürün. Bu işlemler determinantı değiştirmez (@prop:axiom-consequences) ve köşegeni de değiştirmez, çünkü $k$. satırın $a_{kk}$ elemanının solunda sıfırlar vardır. Sonuç, köşegeninde $a_{11}, \dots, a_{nn}$ bulunan köşegen matristir. 1. kural ile her $k$. satırdan $a_{kk}$ çarpanını dışarı alın. Geriye $\det I = 1$ kalır.
 
 Şimdi $a_{kk} = 0$ olan son yer $k$ olsun. $k$. satırın 1. sütundan $k$. sütuna kadar elemanları sıfırdır. Altındaki satırların köşegen elemanları sıfırdan farklıdır ve yukarıdaki gibi, $k$. satırın $k + 1, \dots, n$ sütunlarındaki elemanlarını soldan başlayarak her seferinde bir sütun sıfırlar. Bunu determinantı değiştirmeden yaparlar. $k$. satır sıfır olur ve $\det A = 0$ çıkar. Bu da köşegen elemanlarının çarpımıdır. Alt üçgen bir matris için aynı akıl yürütme, alttaki satırların yerine üstteki satırlarla yürür.
+:::
+
+::: lean prop:triangular-det
 :::
 
 Böylece $\det \begin{bmatrix} 2 & 7 & -1 \\ 0 & 3 & 5 \\ 0 & 0 & 4 \end{bmatrix} = 2 \cdot 3 \cdot 4 = 24$ olur ve köşegenin üstündeki elemanların hiçbir rolü yoktur. Özellikle bir köşegen matrisin determinantı köşegeninin çarpımıdır ve Bölüm 3'ün elemanter matrisleri için şunlar geçerlidir:

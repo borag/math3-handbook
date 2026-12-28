@@ -1,7 +1,7 @@
 ---
 title: Toplamlar ve kesişimler
 source: content/A1-linear-algebra/04-spaces/06-subspace-sums.md
-source_hash: "c4dbbf92"
+source_hash: "e8165369"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bir vektör uzayının iki alt uzayından yeni alt uzaylar kurabiliriz. Kesişim
 ::: definition def:subspace-sum (İki alt uzayın toplamı)
 $U$ ve $W$, bir $V$ vektör uzayının alt uzayları olsun. $U$ ile $W$'nin toplamı, yani bu **iki alt uzayın toplamı** (sum of two subspaces), şu kümedir:
 $$ U + W = \{\, \mathbf{u} + \mathbf{w} : \mathbf{u} \in U, \ \mathbf{w} \in W \,\}. $$
+:::
+
+::: lean def:subspace-sum
 :::
 
 $U \cap W$ kesişimi, hem $U$ içinde hem $W$ içinde bulunan vektörlerin kümesidir.
@@ -25,6 +28,9 @@ $$ (\mathbf{u}_1 + \mathbf{w}_1) + (\mathbf{u}_2 + \mathbf{w}_2) = (\mathbf{u}_1
 bu eşitlikler 1, 2 ve 7. kurallardan gelir. Ayrıca $\mathbf{u}_1 + \mathbf{u}_2$ ve $c\mathbf{u}_1$ vektörleri $U$ içindedir, $\mathbf{w}_1 + \mathbf{w}_2$ ve $c\mathbf{w}_1$ vektörleri ise $W$ içindedir. Demek ki $U + W$ bir alt uzaydır. Toplam, $U$'nun her $\mathbf{u} = \mathbf{u} + \mathbf{0}$ vektörünü ve $W$'nin her $\mathbf{w} = \mathbf{0} + \mathbf{w}$ vektörünü içerir. $U$ ve $W$'yi içeren bir $X$ alt uzayı, testin 2. koşulu gereği her $\mathbf{u} + \mathbf{w}$ toplamını içerir. Bu yüzden $U + W \subseteq X$ olur.
 
 Kesişim, ikisinde de bulunan $\mathbf{0}$ vektörünü içerir. $\mathbf{v}_1$ ve $\mathbf{v}_2$ vektörleri hem $U$ içinde hem $W$ içindeyse, $U$ bir alt uzay olduğu için $\mathbf{v}_1 + \mathbf{v}_2$ ve $c\mathbf{v}_1$ vektörleri $U$ içindedir. Aynı nedenle $W$ içindedir. Demek ki $U \cap W$ bir alt uzaydır. Hem $U$ hem $W$ içinde kalan bir alt uzay, kesişimin tanımı gereği $U \cap W$ içinde kalır.
+:::
+
+::: lean prop:sum-intersection
 :::
 
 Germeler için toplamı tarif etmek kolaydır. $\operatorname{span}(\mathbf{u}_1, \dots, \mathbf{u}_k) + \operatorname{span}(\mathbf{w}_1, \dots, \mathbf{w}_l)$ içindeki bir vektör, $\mathbf{u}_i$ vektörlerinin bir doğrusal bileşimi ile $\mathbf{w}_j$ vektörlerinin bir doğrusal bileşiminin toplamıdır. Bu da birleştirilmiş listenin bir doğrusal bileşimidir. Yani
@@ -55,6 +61,9 @@ $U + W$ içindeki her vektör bir $\mathbf{u} + \mathbf{w}$ toplamıdır, ama ik
 
 ::: definition def:direct-sum-two (İki alt uzayın direkt toplamı)
 $U$ ve $W$, bir $V$ vektör uzayının alt uzayları olsun. $U + W$ içindeki her vektör, $U$ içindeki bir $\mathbf{u}$ ile $W$ içindeki bir $\mathbf{w}$ için yalnızca tek yolla $\mathbf{u} + \mathbf{w}$ biçiminde yazılıyorsa, toplam direkttir. Bu durumda toplamı $U \oplus W$ ile yazarız. Toplam direktse ve $U + W = V$ ise, $V$ uzayı $U$ ile $W$'nin **direkt toplam**ıdır (direct sum) deriz ve $V = U \oplus W$ yazarız.
+:::
+
+::: lean def:direct-sum-two
 :::
 
 Aşağıdaki teorem, her ayrışmanın tekliğini tek bir alt uzay üzerinde bir teste çevirir.

@@ -1,7 +1,7 @@
 ---
 title: "Zorluk ve global yöntemler"
 source: content/C4-optimization/12-nonconvex/05-ncvx-hard.md
-source_hash: "d5e4333e"
+source_hash: "20c23c25"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Global bir minimumu belgelemek için bir yöntem, $f$'nin ne kadar hızlı deği
 $f$, $[a, b]$ üzerinde L-Lipschitz olsun ve $x_1, \dots, x_k$, $[a, b]$'nin noktaları olsun. Bu noktaların testere dişi fonksiyonu şudur:
 $$ \ell_k(x) = \max_{1 \le i \le k} \big( f(x_i) - L \lvert x - x_i \rvert \big) \le f(x) . $$ {#eq:ncvx-sawtooth}
 $f$'yi önce $a$ ve $b$'de, sonra her seferinde o anki testere dişinin en alçak bir noktasında hesaplayan yönteme **Piyavskii algoritması** (Piyavskii's algorithm) denir. Bulunan en iyi değerin testere dişinin en küçük değerine uzaklığı en çok $\varepsilon$ olduğunda yöntem durur.
+:::
+
+::: lean def:ncvx-piyavskii
 :::
 
 $\ell_k$'nin en küçük değeri $\min f$'nin bir alt sınırıdır, dolayısıyla durma anında en iyi değerin $\min f$'ye uzaklığı en çok $\varepsilon$'dur. Bu, hiçbir yerel yöntemin veremeyeceği bir sertifikadır.

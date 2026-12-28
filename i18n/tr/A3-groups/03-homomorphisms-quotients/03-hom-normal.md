@@ -1,7 +1,7 @@
 ---
 title: Normal alt gruplar
 source: content/A3-groups/03-homomorphisms-quotients/03-hom-normal.md
-source_hash: "43ca7ce1"
+source_hash: "a2cb96e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:hom-normal (Normal alt grup)
 $G$ içindeki her $g$ için $gNg^{-1} = N$ ise $G$ grubunun $N$ alt grubuna bir **normal alt grup** (normal subgroup) denir. Burada $gNg^{-1} = \{gng^{-1} : n \in N\}$ kümesidir. Bunu $N \trianglelefteq G$ ile yazarız.
+:::
+
+::: lean def:hom-normal
 :::
 
 ::: proposition prop:hom-normal-test (Normallik testleri)
@@ -33,6 +36,9 @@ $G$ grubunun bir $N$ alt grubu için aşağıdakiler denktir:
 ($4 \Rightarrow 1$) Bir $g'$ için $gN = Ng'$ olsun. $gN$ yan kümesi $g$ elemanını içerir, $Ng$ sağ yan kümesi de $g$ elemanını içerir. Sağ yan kümeler bir bölüntü oluşturur, bu yüzden $Ng' = Ng$ ve $gN = Ng$ olur. O zaman $N$ içindeki bir $n$ için, $N$ içindeki bir $n'$ ile $gn = n'g$ yazılır ve $gng^{-1} = n' \in N$ olur.
 :::
 
+::: lean prop:hom-normal-test
+:::
+
 Uygulamada kullanılacak olan 1. testtir. Bu test, $N$'nin $G$'nin tüm elemanlarıyla eşleme altında kapalı olduğunu söyler: normal bir alt grup, tam eşlenik sınıflarının birleşimidir. @fig:hom-conjugation içindeki resimde altıgenin $s$ yansımasının bir eşleniği $r^2 s$'dir, dolayısıyla $\langle s \rangle$, $D_6$ içinde normal değildir.
 
 ::: proposition prop:hom-kernel-normal (Çekirdekler normaldir)
@@ -43,12 +49,18 @@ $\varphi : G \to H$ homomorfizmasının çekirdeği, $G$'nin normal bir alt grub
 $\varphi(n) = e$ ise $\varphi(gng^{-1}) = \varphi(g)\,e\,\varphi(g)^{-1} = e$ olur.
 :::
 
+::: lean prop:hom-kernel-normal
+:::
+
 ::: proposition prop:hom-index-two (İndeks iki)
 $G$ içinde indeksi 2 olan bir $N$ alt grubu normaldir.
 :::
 
 ::: proof
 İki sol yan küme vardır: $N$ ve onun tümleyeni $G \setminus N$. Aynı biçimde iki sağ yan küme vardır: $N$ ve $G \setminus N$. Bu yüzden $N$ içindeki $g$ için $gN = N = Ng$ olur. $N$ içinde olmayan $g$ için $gN = G \setminus N = Ng$ olur. @prop:hom-normal-test içindeki 3. test sağlanır.
+:::
+
+::: lean prop:hom-index-two
 :::
 
 ::: example ex:hom-normal-examples (Normal alt gruplar)

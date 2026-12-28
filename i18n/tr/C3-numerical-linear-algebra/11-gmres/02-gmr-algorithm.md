@@ -1,7 +1,7 @@
 ---
 title: Algoritma
 source: content/C3-numerical-linear-algebra/11-gmres/02-gmr-algorithm.md
-source_hash: "769c44a5"
+source_hash: "dfb0951c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $k$. adımda, önceki adımların $G_1, \dots, G_{k - 1}$ dönmeleri $\tilde{H}_
 Dördüncü adımdaki dönmeler. Gölgeli elemanlar sıfırdan farklıdır. $G_1, G_2, G_3$ önceki adımlarda seçildi ve yeni son sütuna uygulanır. $G_4$, 4. ve 5. satırlara (kesikli) uygulanır ve $h_{5, 4}$'ü sıfırlar. Sağ tarafın son elemanı $\gamma_5$'tir ve $\lvert \gamma_5 \rvert$ artık normudur.
 :::
 
-::: proposition prop:gmr-givens-residual (Dönmelerden artık)
+::: proposition prop:gmr-givens-residual (Dönmelerden artık) {lean="none: the statement is about the Givens rotations of the GMRES algorithm step by step, and Mathlib has no Givens rotations and no Arnoldi process"}
 $Q_k = G_k \cdots G_1$ olsun. O zaman $Q_k \tilde{H}_k = \begin{pmatrix} R_k \\ 0 \end{pmatrix}$ olur ve $R_k$ üst üçgendir. Ayrıca $Q_k \beta e_1 = (g_1, \dots, g_k, \gamma_{k + 1})^{\mathsf T}$ olur ve burada
 $$ g_k = c_k \gamma_k , \qquad \gamma_{k + 1} = -s_k \gamma_k . $$
 $R_k$ tekil değilse GMRES vektörü $x_k = x_0 + V_k R_k^{-1} (g_1, \dots, g_k)^{\mathsf T}$ olur ve
@@ -49,7 +49,7 @@ Böylece GMRES, $x_k$'yi oluşturmadan her adımdan sonra $\lVert r_k \rVert$ de
 
 `examples/C3/gmres` içindeki `GMRES` Go fonksiyonu bu satırları izler. Arnoldi süreci $h_{k + 1, k} = 0$ olduğunda durur. GMRES için bu iyi bir olaydır.
 
-::: proposition prop:gmr-breakdown (Bir çöküş çözümü verir)
+::: proposition prop:gmr-breakdown (Bir çöküş çözümü verir) {lean="none: the proof uses the Arnoldi relation in the case h_(k+1,k) = 0, thm:arn-arnoldi-relation, which is also not stated"}
 $h_{k + 1, k} = 0$ ise $x_k$, $A x = b$ sistemini çözer.
 :::
 

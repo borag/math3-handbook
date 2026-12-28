@@ -1,7 +1,7 @@
 ---
 title: Çizgede yürüyüşler
 source: content/A1-linear-algebra/03-matrices/08-walks.md
-source_hash: "ddb1346c"
+source_hash: "baa1030d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir [çizge]{.idx}, [köşe]{.idx} denen noktalardan oluşan sonlu bir kümedir;
 
 ::: definition def:adjacency-matrix (Komşuluk matrisi)
 Bir çizgenin köşeleri $1, \dots, n$ olsun. Bu çizgenin **komşuluk matrisi** (adjacency matrix), $i$ ve $j$ köşeleri bir ayrıtla birleşiyorsa $a_{ij} = 1$, birleşmiyorsa $a_{ij} = 0$ olan $n \times n$ boyutlu $A$ matrisidir.
+:::
+
+::: lean def:adjacency-matrix
 :::
 
 Bir ayrıt $i$'yi $j$'ye ve aynı zamanda $j$'yi $i$'ye birleştirir, bu yüzden $A$ simetriktir. Hiçbir köşe kendisiyle birleşmez, bu yüzden $A$'nın köşegeni sıfırdır. $A$'nın $i$. satırında $i$'nin her komşusu için bir 1 vardır ve $i$. satırın toplamı $i$ köşesindeki ayrıtların sayısıdır, yani $i$'nin [derece]{.idx}sidir.

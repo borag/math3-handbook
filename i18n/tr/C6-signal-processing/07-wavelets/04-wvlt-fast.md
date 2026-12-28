@@ -1,7 +1,7 @@
 ---
 title: "Hızlı algoritma"
 source: content/C6-signal-processing/07-wavelets/04-wvlt-fast.md
-source_hash: "32d90928"
+source_hash: "206bf99a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -88,7 +88,7 @@ Demek ki örnekler, tek bir çarpan dışında, $a_J$'nin yerini alır.
 ## Filtre bankaları
 
 Algoritma, hiçbir fonksiyon olmadan, diziler için de anlamlıdır. Alt örneklemeli bir filtre çiftine, dönüş yolu için bir çiftle birlikte, **filtre bankası** (filter bank) denir. Her sinyali ne zaman tam olarak geri verir? Analiz filtreleri $\tilde h$, $\tilde g$, sentez filtreleri $h$, $g$ ve hepsi sonlu olsun ve şunları alın:
-$$ a[k] = \sum_n \overline{\tilde h[n - 2k]} \, x[n] , \quad d[k] = \sum_n \overline{\tilde g[n - 2k]} \, x[n] , \quad y[n] = \sum_k h[n - 2k] \, a[k] + \sum_k g[n - 2k] \, d[k] . $$ {#eq:wvlt-bank}
+$$ \begin{aligned} a[k] &= \sum_n \overline{\tilde h[n - 2k]} \, x[n] , \qquad d[k] = \sum_n \overline{\tilde g[n - 2k]} \, x[n] , \\ y[n] &= \sum_k h[n - 2k] \, a[k] + \sum_k g[n - 2k] \, d[k] . \end{aligned} $$ {#eq:wvlt-bank}
 $m_0$, $m_1$, $\tilde m_0$, $\tilde m_1$, sırasıyla $h$, $g$, $\tilde h$, $\tilde g$'nin $\sqrt2$'ye bölünmüş dönüşümleri olsun.
 
 ::: proposition prop:wvlt-perfect-reconstruction (Tam geri kurma) {lean="none: the conditions for perfect reconstruction need the filter bank with up and down sampling as maps of l^2 and their responses on the circle, which the Lean files do not develop"}

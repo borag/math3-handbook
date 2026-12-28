@@ -1,7 +1,7 @@
 ---
 title: "Üreteç fonksiyonlar"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/01-hjac-opening.md
-source_hash: "b738b174"
+source_hash: "a8680551"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ O zaman $S$'ye bir **kanonik dönüşümün üreteç fonksiyonu** (generating fu
 $$ p_i = \frac{\partial S}{\partial q^i}(q, P) , \qquad Q^i = \frac{\partial S}{\partial P_i}(q, P) . $$ {#eq:hjac-generating}
 :::
 
+::: lean def:hjac-generating-function
+:::
+
 Birinci formül $p$'yi $q$ ve $P$'den verir. Dönüşümü bulmak için onu $P$'ye göre çözer ve sonucu ikinci formülde yerine koyarız. Genel olarak bu, ancak bir noktanın yakınında mümkündür.
 
 ::: proposition prop:hjac-generating (Üreteç fonksiyonlar ve kanonik dönüşümler)
@@ -28,6 +31,9 @@ Birinci formül $p$'yi $q$ ve $P$'den verir. Dönüşümü bulmak için onu $P$'
 $$ p\,dq + Q\,dP = dS . $$ {#eq:hjac-ds}
 2. $q$ ve $p = \partial S/\partial q$ değerleri, $D$'nin bütün noktaları için $P$'yi belirliyorsa $\Phi$, $\{(q, \partial S/\partial q)\}$ açık kümesinin tamamı üzerinde bir kanonik dönüşümdür.
 3. Tersine, $\Phi(q, p) = (Q, P)$, $(q_0, p_0)$'ın yakınında kanonik olsun ve $\partial P/\partial p$ matrisi orada tersinir olsun. O zaman $\Phi$'nin, $(q_0, P_0)$'ın yakınında bir $S(q, P)$ üreteç fonksiyonu vardır. Bu fonksiyon bir yuvar üzerinde, eklenen bir sabit farkıyla, biriciktir.
+:::
+
+::: lean prop:hjac-generating
 :::
 
 Bunu @exr:hjac-generating alıştırmasında ispatlarsınız. Ana adım kısadır. @eq:hjac-ds denklemi yalnızca @eq:hjac-generating formüllerini yineler ve $d(dS) = 0$ olduğundan sol tarafının $d$'si $0$'dır. Demek ki $\sum_i dp_i \wedge dq^i + \sum_i dQ^i \wedge dP_i = 0$, yani $\sum_i dq^i \wedge dp_i = \sum_i dQ^i \wedge dP_i$'dir.
@@ -52,6 +58,9 @@ $$ K = H + \frac{\partial S}{\partial t} , $$ {#eq:hjac-k}
 burada sağ taraf $(q, P, t)$'de alınır, sonra $(Q, P, t)$ cinsinden yazılır.
 :::
 
+::: lean prop:hjac-time
+:::
+
 Bunu @exr:hjac-time alıştırmasında ispatlarsınız.
 
 $S$, $t$'ye bağlı değilse $K$, @prop:cano-fields önermesindeki gibi, $H$'nin yeni koordinatlardaki hâlidir.
@@ -73,6 +82,9 @@ $\Phi(q, p) = (Q, P)$, $(q_0, p_0)$'ın yakınında kanonik olsun. İkinci sütu
 
 ::: proof
 Birinci satırı alın. $(q, p) \mapsto (q, Q)$'nun türevinin determinantı $\det(\partial Q/\partial p) \ne 0$'dır. Demek ki $(q, Q)$, noktanın yakınında koordinatlardır (@thm:inverse-function). $\Phi$ kanonik olduğundan $p\,dq - P\,dQ$ formunun türevi $-\sum dq^i \wedge dp_i + \sum dQ^i \wedge dP_i = 0$'dır. @thm:drc-poincare-lemma gereğince bu form, $(q, Q)$ koordinatlarındaki bir yuvar üzerinde, bir $S_1$ fonksiyonu için $dS_1$'dir. Öteki satırlar aynı yolla $p\,dq + Q\,dP$, $-q\,dp - P\,dQ$ ve $-q\,dp + Q\,dP$ kapalı formlarından çıkar. Bunların $p\,dq - P\,dQ$'dan farkları $d(QP)$, $-d(qp)$ ve $d(QP - qp)$'dir.
+:::
+
+::: lean prop:hjac-types
 :::
 
 - Birim dönüşümün $S_2 = qP$ ve $S_3 = -pQ$ tipleri vardır. Bir $S_1(q, Q)$ fonksiyonu yoktur, çünkü $Q = q$'dur ve $(q, Q)$ ikilisi koordinat vermez.

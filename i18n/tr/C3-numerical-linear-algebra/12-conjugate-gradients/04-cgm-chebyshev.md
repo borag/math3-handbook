@@ -1,7 +1,7 @@
 ---
 title: Chebyshev min-max problemi
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/04-cgm-chebyshev.md
-source_hash: "bc293174"
+source_hash: "b9f7d5d8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,10 +34,16 @@ ve $x \ge 1$ için bu, C1'deki gibi (@eq:bap-chebyshev-outside) $\cosh(k \operat
 $w_{\pm} = x \pm \sqrt{x^{2} - 1}$ olsun; bunlar $w^{2} - 2 x w + 1 = 0$ denkleminin kökleridir. Dolayısıyla $w_{\pm}^{k + 1} = 2 x w_{\pm}^{k} - w_{\pm}^{k - 1}$ olur ve @eq:cgm-cosh eşitliğinin sağ tarafı $T_{k + 1} = 2 x T_k - T_{k - 1}$ indirgeme bağıntısını sağlar. Sağ taraf $k = 0$ için 1, $k = 1$ için $x$ değerini alır; $T_0$ ve $T_1$ de öyledir. $t \ge 0$ olmak üzere $x = \cosh t$ için $w_{\pm} = e^{\pm t}$ olur ve sağ taraf $\cosh k t$ değerine eşittir.
 :::
 
+::: lean prop:cgm-cosh-form
+:::
+
 ::: theorem thm:cgm-chebyshev-minmax (Chebyshev min-max teoremi)
 $0 < a < b$, $\kappa = b/a$ ve $\sigma = (\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$ olsun. O zaman şu eşitlik geçerlidir:
 $$ E_k(a, b) = \frac{1}{T_k(\gamma)} = \frac{2}{\sigma^{k} + \sigma^{-k}} , $$ {#eq:cgm-minmax-value}
 ve @eq:cgm-pstar ile verilen $p^{*}_k$, $\mathcal{P}_k^0$ içinde minimumun alındığı tek polinomdur.
+:::
+
+::: lean thm:cgm-chebyshev-minmax
 :::
 
 İspat dört adımdan oluşur. $M = 1/T_k(\gamma)$ olsun.
@@ -70,7 +76,7 @@ $y \ge 1$ için $P(y) \le T_k(y)$ eşitsizliği, Mathlib'deki sınırlı polinom
 
 ## CG için sınır
 
-::: corollary cor:cgm-kappa-bound (CG için Chebyshev sınırı)
+::: corollary cor:cgm-kappa-bound (CG için Chebyshev sınırı) {lean="none: the bound needs the optimality of CG over polynomials in the A-norm and an orthonormal eigenbasis, and the CG iteration is not modelled in Lean; the value of the Chebyshev problem is thm:cgm-chebyshev-minmax"}
 $A$, uç özdeğerleri $\lambda_1$ ve $\lambda_n$ olan simetrik pozitif tanımlı bir matris olsun; $\kappa = \lambda_n / \lambda_1 > 1$ olsun ve $\sigma$ @eq:cgm-sigma ile verilsin. O zaman şu eşitsizlikler geçerlidir:
 $$ \lVert e_k \rVert_A \le \frac{2}{\sigma^{k} + \sigma^{-k}} \lVert e_0 \rVert_A \le 2 \sigma^{k} \lVert e_0 \rVert_A . $$ {#eq:cgm-bound}
 :::
@@ -91,6 +97,9 @@ $k \ge \tfrac12 (\sqrt{\kappa} + 1) \ln(2 / \varepsilon)$ ise $2 \sigma^{k} \le 
 
 ::: proof
 $t = 2/(\sqrt{\kappa} + 1)$ olmak üzere $\sigma = 1 - t$ yazın. $\ln(1 - t) \le -t$ olduğundan $\sigma^{k} \le e^{-k t} \le \varepsilon / 2$ bulunur.
+:::
+
+::: lean prop:cgm-steps
 :::
 
 $\kappa = 100$ ve $\varepsilon = 10^{-6}$ için $\sigma = 9/11$ olur ve kural 80 adım ister. $2\sigma^{k}$ sınırının kendisi 73. adımdan itibaren $10^{-6}$'nın altındadır, çünkü $\ln(11/9) = 0.2007$ değeri $t = 2/11$ değerini aşar. Kural basit ve güvenlidir. Verdiği mesaj, adım sayısının $\sqrt{\kappa}$ gibi büyüdüğüdür.

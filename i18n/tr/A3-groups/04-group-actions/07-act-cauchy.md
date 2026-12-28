@@ -1,7 +1,7 @@
 ---
 title: Cauchy teoremi
 source: content/A3-groups/04-group-actions/07-act-cauchy.md
-source_hash: "547f965a"
+source_hash: "a0d50252"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ |X^{\mathbb{Z}/p}| \equiv |X| = |G|^{p - 1} \equiv 0 \pmod p , $$
 çünkü $p$, $|G|$'yi böler ve $p - 1 \geq 1$'dir. Bir demet, döndürmeyle ancak ve ancak $a_1 = a_2 = \dots = a_p$ ise sabit kalır. Yani sabit noktalar, $a^p = e$ olan $(a, \dots, a)$ demetleridir. $(e, \dots, e)$ demeti bunlardan biridir. Sayıları $p$'nin katı olduğu için en az $p - 1 \geq 1$ tane daha vardır ve her biri, $a^p = e$ olan bir $a \neq e$ elemanı verir. Bu elemanın mertebesi $p$'yi böler ve 1 değildir, yani $p$'dir.
 :::
 
+::: lean thm:act-cauchy
+:::
+
 ::: example ex:act-cauchy-s3 (S3'te sayım)
 $G = S_3$ olsun; mertebesi 6'dır.
 
@@ -48,6 +51,9 @@ Sonlu bir $G$ grubu, ancak ve ancak her elemanının mertebesi $p$'nin bir kuvve
 
 ::: proof
 $|G| = p^k$ ise @cor:cos-order-divides gereğince her elemanın mertebesi $p^k$'yı böler, dolayısıyla $p$'nin bir kuvvetidir. Tersine, $p$'den farklı bir $q$ asalı $|G|$'yi bölseydi, @thm:act-cauchy gereğince mertebesi $q$ olan bir eleman olurdu ve bu mertebe $p$'nin bir kuvveti değildir.
+:::
+
+::: lean cor:act-p-group-orders
 :::
 
 Cauchy teoremi, mertebesi $p$ olan devirli alt gruplar verir. Bölüm 5 çok daha ileri gider. $p^k$, $p$'nin $|G|$'yi bölen en büyük kuvveti olduğunda, Sylow teoremleri mertebesi $p^k$ olan alt gruplar verir. Bu alt grupları aynı araçla sayarlar: bir $p$-grubunun $p$ modülünde sabit noktaları.

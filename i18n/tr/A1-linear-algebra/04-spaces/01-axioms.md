@@ -1,7 +1,7 @@
 ---
 title: Aksiyomlar
 source: content/A1-linear-algebra/04-spaces/01-axioms.md
-source_hash: "1ca2db87"
+source_hash: "f5eebbd7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ burada her işaretin üstündeki sayı, kullandığımız kuraldır. 2. madde i�
 $$ \mathbf{w} \overset{3}{=} \mathbf{w} + \mathbf{0} \overset{4}{=} \mathbf{w} + (\mathbf{v} + (-\mathbf{v})) \overset{2}{=} (\mathbf{w} + \mathbf{v}) + (-\mathbf{v}) \overset{1}{=} (\mathbf{v} + \mathbf{w}) + (-\mathbf{v}) = \mathbf{0} + (-\mathbf{v}) \overset{1}{=} -\mathbf{v} + \mathbf{0} \overset{3}{=} -\mathbf{v} . $$
 :::
 
+::: lean prop:zero-unique
+:::
+
 Demek ki sıfır vektörünü ve negatifleri toplama belirler. Bir vektör uzayının iki sıfırı olamaz ve bir vektörün iki negatifi olamaz. 2. madde negatifi tanımanın bir yolunu verir: $\mathbf{v}$ ile toplandığında $\mathbf{0}$ veren her vektör $-\mathbf{v}$'dir. $\mathbf{u} + (-\mathbf{v})$ yerine $\mathbf{u} - \mathbf{v}$ yazarız.
 
 Skalerler için bir olgu daha işe yarar. Bir $\mathbf{u}$ vektörü için $\mathbf{u} + \mathbf{u} = \mathbf{u}$ ise $\mathbf{u} = \mathbf{0}$ olur. Gerçekten, iki tarafın sağına $-\mathbf{u}$ ekleyin ve 2, 4 ve 3. kuralları kullanın:
@@ -74,6 +77,9 @@ $$ 0\mathbf{v} = \mathbf{0}, \qquad c\mathbf{0} = \mathbf{0}, \qquad (-1)\mathbf
 8\. kurala göre $0\mathbf{v} = (0 + 0)\mathbf{v} = 0\mathbf{v} + 0\mathbf{v}$, bu yüzden @eq:self-sum ile $0\mathbf{v} = \mathbf{0}$ olur. 3 ve 7. kurallara göre $c\mathbf{0} = c(\mathbf{0} + \mathbf{0}) = c\mathbf{0} + c\mathbf{0}$, bu yüzden yine @eq:self-sum ile $c\mathbf{0} = \mathbf{0}$ olur. Son olarak,
 $$ \mathbf{v} + (-1)\mathbf{v} \overset{5}{=} 1\mathbf{v} + (-1)\mathbf{v} \overset{8}{=} (1 + (-1))\mathbf{v} = 0\mathbf{v} = \mathbf{0} , $$
 bu yüzden @prop:zero-unique önermesinin 2. maddesiyle $(-1)\mathbf{v} = -\mathbf{v}$ olur.
+:::
+
+::: lean prop:scalar-rules
 :::
 
 $(-1)\mathbf{v} = -\mathbf{v}$ ispatı, 5. kuralın ilk kez kullanıldığı yerdir. 5. kuralın bozulduğu @ex:not-spaces içindeki üçüncü kümede $(-1) \odot (1, 1) = (-1, 0)$ olur ve bu, negatif olan $(-1, -1)$ değildir.

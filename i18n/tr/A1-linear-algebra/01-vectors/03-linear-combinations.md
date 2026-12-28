@@ -1,7 +1,7 @@
 ---
 title: Doğrusal bileşimler ve germe
 source: content/A1-linear-algebra/01-vectors/03-linear-combinations.md
-source_hash: "b6711445"
+source_hash: "19f753a6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $\mathbf{u} = (2, 1)$ ve $\mathbf{v} = (1, 3)$ için $a$ ve $b$ tam sayı olmak 
 $\mathbf{v}_1, \dots, \mathbf{v}_k$, $\mathbb{R}^n$ içinde vektörler olsun. $\mathbf{v}_1, \dots, \mathbf{v}_k$ vektörlerinin bir **doğrusal bileşim**i (linear combination) şu biçimde bir vektördür:
 $$ c_1\mathbf{v}_1 + c_2\mathbf{v}_2 + \dots + c_k\mathbf{v}_k $$
 Burada $c_1, \dots, c_k$ gerçek sayılardır. $c_i$ sayıları bileşimin [ağırlıklar]{.idx}ıdır.
+:::
+
+::: lean def:linear-combination
 :::
 
 Robot ağırlık olarak tam sayıları kullandı. Tanım ise bütün gerçek sayılara izin verir: yarım hareket ya da geriye doğru bir hareket de olabilir. Gerçek ağırlıklarla robot düzlemin her noktasına ulaşabilir. $(x, y)$ noktasına ulaşmak için şunlar gerekir:
@@ -80,6 +83,9 @@ $\mathbf{v}_1, \dots, \mathbf{v}_k$, $\mathbb{R}^n$ içinde vektörler ve $S = \
 1\. madde için bütün ağırlıkları 0 alın, $\mathbf{0}$ elde edersiniz. $\mathbf{v}_i$ üzerinde ağırlığı 1, diğerlerinde 0 alın, $\mathbf{v}_i$ elde edersiniz. 2. madde için $\mathbf{x} = a_1\mathbf{v}_1 + \dots + a_k\mathbf{v}_k$ ve $\mathbf{y} = b_1\mathbf{v}_1 + \dots + b_k\mathbf{v}_k$ yazın. @prop:vector-arithmetic içindeki kurallara göre
 $$ \mathbf{x} + \mathbf{y} = (a_1 + b_1)\mathbf{v}_1 + \dots + (a_k + b_k)\mathbf{v}_k , $$
 olur. Bu bir doğrusal bileşimdir, dolayısıyla $S$ içindedir. 3. madde için aynı kurallar $c\mathbf{x} = (c a_1)\mathbf{v}_1 + \dots + (c a_k)\mathbf{v}_k$ verir ve bu da $S$ içindedir.
+:::
+
+::: lean prop:span-closed
 :::
 
 @ex:three-vectors, birçok bölümde yeniden karşımıza çıkan bir sorunun ilk örneğini gösterir. $\mathbf{w}_3$ vektörü $\mathbf{w}_1$ ve $\mathbf{w}_2$'nin bir bileşimidir, bu yüzden yeni bir yön eklemez. $\mathbf{e}_3$ ise bileşim değildir, bu yüzden bir yön ekler. Bölüm 5 bu özelliğe [[linear-independence>|doğrusal bağımsızlık]] adını verir ve onu kesin hâle getirir. Bölüm 2, herhangi bir vektör listesinin germesinde bir vektörün olup olmadığına karar veren bir yöntem verir. Bu yöntem, robot için elle yaptığımız yok etmedir.

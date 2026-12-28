@@ -1,7 +1,7 @@
 ---
 title: Karma duyarlıkta yinelemeli iyileştirme
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/07-luc-refinement.md
-source_hash: "25d05773"
+source_hash: "1d01c51a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $c = \eta/(1 - \eta)$ ve $\beta = \varphi/(1 - \eta) + \psi$ diyelim. $\eta < \f
 $$ \lVert e_k \rVert \le c^{k} \lVert e_0 \rVert + \beta (1 + c + \dots + c^{k - 1}) . $$
 İlk terim 0'a yakınsar, toplam ise $\beta/(1 - c)$ değerine yakınsar. $1 - c = (1 - 2\eta)/(1 - \eta)$ olduğundan şunu buluruz:
 $$ \frac{\beta}{1 - c} = \Bigl( \frac{\varphi}{1 - \eta} + \psi \Bigr) \frac{1 - \eta}{1 - 2 \eta} = \frac{\varphi + (1 - \eta) \psi}{1 - 2 \eta} . $$
+:::
+
+::: lean thm:luc-mixed-refinement
 :::
 
 Şimdi @alg:luc-mixed-refinement için büyüklükleri $\infty$-normunda yerine koyalım.

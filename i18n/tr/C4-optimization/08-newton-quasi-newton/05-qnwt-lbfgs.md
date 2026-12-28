@@ -1,7 +1,7 @@
 ---
 title: Sınırlı bellek
 source: content/C4-optimization/08-newton-quasi-newton/05-qnwt-lbfgs.md
-source_hash: "a7cec1e9"
+source_hash: "96af52f6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $n$ değeri $10^4$ ile $10^8$ arasında olduğunda, BFGS yönteminin yoğun $H_k
 $m \ge 1$ bellek olsun. Son $m$ tane $(s_i, y_i)$, $i = k-m, \dots, k-1$ çiftini tutan ve $p_k = -H_k \nabla f(x_k)$ adımını atan yönteme **L-BFGS** denir. Burada $H_k$, $H_k^0 = \gamma_k I$ matrisine bu çiftlerle, en eskiden başlayarak uygulanan BFGS güncellemelerinin @eq:qnwt-bfgs-h sonucudur ve
 $$ \gamma_k = \frac{s_{k-1}^{\mathsf T} y_{k-1}}{y_{k-1}^{\mathsf T} y_{k-1}} . $$ {#eq:qnwt-gamma}
 $H_k$ matrisi hiçbir zaman oluşturulmaz.
+:::
+
+::: lean def:qnwt-lbfgs
 :::
 
 Yöntem Nocedal'a aittir [@nocedal1980]. $\gamma_k$ sayısı, son adım boyunca ters eğriliği kestirir [@nocedal2006, denklem (7.20)]. Her $H_k$ yeniden $\gamma_k I$ matrisinden başlar, bu yüzden $m$ adımdan eski çiftlerin bilgisi kaybolur.

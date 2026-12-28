@@ -1,7 +1,7 @@
 ---
 title: Nesterov yöntemi
 source: content/C4-optimization/07-acceleration/03-nest-method.md
-source_hash: "f8e49f9d"
+source_hash: "dc482a8b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: definition def:nest-accelerated (Hızlandırılmış gradyan yöntemi)
 $f$ dışbükey ve L-pürüzsüz olsun ve $x_0 \in \mathbb{R}^n$ olsun. $y_0 = x_0$ ve $t_0 = 1$ ile başlayıp $k = 0, 1, 2, \dots$ için şu değerleri kuran yönteme **hızlandırılmış gradyan yöntemi** (accelerated gradient method) denir:
 $$ x_{k+1} = y_k - \frac1L \nabla f(y_k), \qquad t_{k+1} = \frac{1 + \sqrt{1 + 4 t_k^2}}{2}, \qquad y_{k+1} = x_{k+1} + \frac{t_k - 1}{t_{k+1}} \big( x_{k+1} - x_k \big) . $$ {#eq:nest-agd}
+:::
+
+::: lean def:nest-accelerated
 :::
 
 Bu yönteme Nesterov yöntemi de denir. Beck ve Teboulle'nin biçimini kullanıyoruz [@beck2009]; onlar bu biçimi FISTA'da bir prox adımıyla birlikte kullanır (Bölüm 10). $y_k$ noktası, ekstrapole edilmiş noktadır. $m_k = (t_k - 1)/t_{k+1}$ sayısı, $k$ adımının [[momentum-coefficient|momentumu]]dur.
@@ -36,6 +39,9 @@ $$ \frac{k + 2}{2} \le t_k \le k + 1 . $$ {#eq:nest-t-bounds}
 Kökler $(1 \pm \sqrt{1 + 4t_k^2})/2$ olduğundan, $t_{k+1}$ sayısı $s^2 - s - t_k^2 = 0$ denkleminin büyük köküdür. Bu, @eq:nest-t-identity eşitliğidir.
 
 Sınırlar için tümevarım kullanın. Sınırlar $t_0 = 1$ için geçerlidir. $t \ge 0$ için $\sqrt{1 + 4t^2} \ge 2t$ olduğundan $t_{k+1} \ge (1 + 2t_k)/2 = t_k + \frac12$ olur. $\sqrt{1 + 4t^2} \le 1 + 2t$ olduğundan $t_{k+1} \le t_k + 1$ olur. Bu adımları $t_0 = 1$'e ekleyin.
+:::
+
+::: lean prop:nest-t-sequence
 :::
 
 `TestTSequence` testi @eq:nest-t-identity eşitliğini $k \le 1000$ için kontrol eder; @exr:nest-lean-t-sequence alıştırması da bunu Lean'de ispatlar. $t_k \approx (k + 2)/2$ ile momentum şudur:

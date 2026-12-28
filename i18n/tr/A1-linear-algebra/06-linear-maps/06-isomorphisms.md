@@ -1,7 +1,7 @@
 ---
 title: İzomorfizmalar
 source: content/A1-linear-algebra/06-linear-maps/06-isomorphisms.md
-source_hash: "6f2b6a97"
+source_hash: "f531a3b9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $3 - x + 2x^2$ polinomu ile $(3, -1, 2)$ vektörü farklı nesnelerdir. Ama $\ma
 
 ::: definition def:isomorphism (İzomorfizma)
 Bir **izomorfizma** (isomorphism), birebir ve örten olan bir $T \colon V \to W$ doğrusal dönüşümüdür. $V$ ile $W$ vektör uzaylarını $V$'den $W$'ye bir izomorfizma varsa izomorf diye adlandırırız ve bu durumda $V \cong W$ yazarız.
+:::
+
+::: lean def:isomorphism
 :::
 
 Bir izomorfizma, $V$'nin her vektörünü $W$'nin tek bir vektörüyle eşler ve toplamlara ve skaler katlara uyar. Böylece iki uzay aynı yapıya sahiptir: $V$ içindeki toplamlar ve skaler katlar hakkındaki her önerme, eşlenen vektörlerle $W$ içinde doğru bir önermeye dönüşür. Sözcük, Yunancada “eşit biçim” anlamına gelen sözcükten gelir.
@@ -22,6 +25,9 @@ $T \colon V \to W$ bir izomorfizma ise ters dönüşümü $T^{-1} \colon W \to V
 
 ::: proof
 $\mathbf{w}_1$, $\mathbf{w}_2$, $W$ içinde olsun ve $\mathbf{v}_i = T^{-1}\mathbf{w}_i$ alalım. $T$ doğrusal olduğundan $T(\mathbf{v}_1 + \mathbf{v}_2) = \mathbf{w}_1 + \mathbf{w}_2$ olur. Demek ki $\mathbf{v}_1 + \mathbf{v}_2$, $T$'nin $\mathbf{w}_1 + \mathbf{w}_2$'ye gönderdiği vektördür, yani $T^{-1}(\mathbf{w}_1 + \mathbf{w}_2) = T^{-1}\mathbf{w}_1 + T^{-1}\mathbf{w}_2$. Aynı biçimde $T(c\mathbf{v}_1) = c\mathbf{w}_1$ eşitliği $T^{-1}(c\mathbf{w}_1) = c\,T^{-1}\mathbf{w}_1$ sonucunu verir. Birebir örten bir dönüşümün tersi de birebir örtendir, bu yüzden $T^{-1}$ bir izomorfizmadır.
+:::
+
+::: lean prop:inverse-linear
 :::
 
 ::: example ex:isomorphisms (İzomorfizmalar)
@@ -43,6 +49,9 @@ Sonlu boyutlu iki vektör uzayı $V$ ve $W$, ancak ve ancak $\dim V = \dim W$ is
 
 ::: proof
 $T \colon V \to W$ bir izomorfizma olsun. Çekirdeği $\{\mathbf{0}\}$, görüntüsü $W$'dir, bu yüzden @eq:rank-nullity-maps eşitliği $\dim V = 0 + \dim W$ verir. Tersine, $\dim V = \dim W = n$ olsun; $V$'nin tabanı $\mathbf{v}_1, \dots, \mathbf{v}_n$ ve $W$'nin tabanı $\mathbf{w}_1, \dots, \mathbf{w}_n$ olsun. @prop:map-from-basis gereğince $T\mathbf{v}_i = \mathbf{w}_i$ olan bir $T$ doğrusal dönüşümü vardır. Görüntüsü, bütün $\mathbf{w}_i$'leri içeren bir alt uzaydır, yani $W$'dir. Demek ki $T$ örtendir ve @cor:injective-iff-surjective gereğince birebirdir de.
+:::
+
+::: lean thm:isomorphic-iff-dimension
 :::
 
 Böylece izomorfizma farkıyla, her $n$ sonlu boyutu için tek bir gerçek vektör uzayı vardır ve $\mathbb{R}^n$ bunun bir modelidir. $\mathcal{P}_5$, $\mathbb{R}^{2 \times 3}$ ve $\mathbb{R}^6$ uzayları tek bir uzayın üç yüzüdür. Bölüm 2 ve 3'teki matris hesaplarının bütün sonlu boyutlu uzaylara uygulanmasının nedeni budur.

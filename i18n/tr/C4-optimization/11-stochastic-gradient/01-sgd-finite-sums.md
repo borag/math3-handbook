@@ -1,7 +1,7 @@
 ---
 title: "Sonlu toplamlar ve stokastik gradyanlar"
 source: content/C4-optimization/11-stochastic-gradient/01-sgd-finite-sums.md
-source_hash: "ea3da37e"
+source_hash: "b71f045a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir modeli veriye uydurma problemlerinin çoğu aynı biçimdedir: minimize edil
 Her $f_i \colon \mathbb{R}^d \to \mathbb{R}$ terimi türevlenebilir olmak üzere,
 $$ f(x) = \frac1n \sum_{i=1}^n f_i(x) $$ {#eq:sgd-finite-sum}
 fonksiyonunu $x \in \mathbb{R}^d$ üzerinde minimize etme problemine **sonlu toplam problemi** (finite-sum problem) denir. Bir minimum noktası için $x^*$ ve $f^* = f(x^*)$ yazarız.
+:::
+
+::: lean def:sgd-finite-sum
 :::
 
 $f$'nin gradyanı terimlerin gradyanlarının ortalamasıdır: $\nabla f(x) = \frac1n \sum_i \nabla f_i(x)$. Bu yüzden $f$'nin bir gradyanı $n$ terim gradyanına mal olur. Bu bölümdeki bütün yöntemlerin işini terim gradyanı sayısıyla ölçeriz. Veri üzerinden bir *geçiş*, bunlardan $n$ tanesidir, yani $f$'nin bir gradyanının maliyetidir.
@@ -31,6 +34,9 @@ $f$, @eq:sgd-finite-sum biçiminde sonlu bir toplam olsun ve $i$ indisi $\{1, \d
 $$ \sigma^2(x) = \frac1n \sum_{i=1}^n \lVert \nabla f_i(x) - \nabla f(x) \rVert^2 . $$ {#eq:sgd-variance}
 :::
 
+::: lean def:sgd-stochastic-gradient
+:::
+
 Stokastik gradyan bir terim gradyanına mal olur. Bu bir rastgele vektördür ve rastgele indis üzerinden, ileride de bir çalıştırmanın bütün rastgele indisleri üzerinden alınan [[expected-value|beklenen değeri]] $\mathbb{E}$ ile yazarız.
 
 ::: proposition prop:sgd-unbiased (Stokastik gradyan yansızdır)
@@ -40,6 +46,9 @@ $$ \mathbb{E} \lVert \nabla f_i(x) - \nabla f(x) \rVert^2 = \sigma^2(x) = \frac1
 
 ::: proof
 Her indisin olasılığı $1/n$'dir, dolayısıyla $\mathbb{E}\, \nabla f_i(x) = \frac1n \sum_i \nabla f_i(x)$ olur ve bu $\nabla f(x)$'tir. @eq:sgd-variance-shortcut içindeki ilk eşitlik @eq:sgd-variance tanımıdır. İkincisi için $\lVert \nabla f_i(x) - \nabla f(x) \rVert^2 = \lVert \nabla f_i(x) \rVert^2 - 2 \langle \nabla f_i(x), \nabla f(x) \rangle + \lVert \nabla f(x) \rVert^2$ açılımını yazın ve $i$ üzerinden ortalama alın. Önermenin ilk iddiasına göre ortadaki terimin ortalaması $-2 \lVert \nabla f(x) \rVert^2$'dir. Bu, @thm:rvr-shortcut ile verilen $\operatorname{Var} X = \mathbb{E} X^2 - (\mathbb{E} X)^2$ kısa yol kuralının her elemana uygulanıp toplanmış hâlidir.
+:::
+
+::: lean prop:sgd-unbiased
 :::
 
 Demek ki stokastik gradyan ortalamada doğrudur: $\nabla f(x)$'in yansız bir kestirimidir. Hatası $\sigma^2(x)$ ile ölçülür. Bir minimum noktasında $\nabla f(x^*) = 0$'dır ve @eq:sgd-variance-shortcut, $\sigma^2(x^*) = \frac1n \sum_i \lVert \nabla f_i(x^*) \rVert^2$ verir. Bu, her $i$ için $\nabla f_i(x^*) = 0$ olmadıkça pozitiftir; bu istisna ise bir en küçük kareler problemi bütün satırlarına kesin olarak uyduğunda ortaya çıkar.
@@ -59,6 +68,9 @@ $\ell(m) = \log(1 + e^{-m})$ değerine $m$ marjininin **lojistik kayıp** (logis
 $$ f(x) = \frac1n \sum_{i=1}^n f_i(x) , \qquad f_i(x) = \log\big( 1 + e^{-y_i \langle a_i, x \rangle} \big) + \frac{\lambda}{2} \lVert x \rVert^2 . $$ {#eq:sgd-logistic}
 :::
 
+::: lean def:sgd-logistic-loss
+:::
+
 $\ell(m)$ kaybı, doğru etiketin olasılığının logaritmasının eksi işaretlisidir. Dolayısıyla $\lambda = 0$ için lojistik regresyon, gözlenen etiketlerin en olası olduğu parametreleri seçer. @fig:sgd-logistic içindeki resim onu, hataları sayan kayıpla ve destek vektör makinelerinin $\max(0, 1 - m)$ menteşe kaybıyla karşılaştırır. Hata sayısının türevi, türevlenebilir olduğu her yerde $0$'dır, bu yüzden gradyan yöntemleri onu kullanamaz. Lojistik kayıp, $1/\log 2$ çarpanı farkıyla, onun için pürüzsüz ve dışbükey bir sınırdır.
 
 ::: figure fig:sgd-logistic {fig=c4-sgd-logistic width=1}
@@ -72,6 +84,9 @@ $$ \nabla f_i(x) = -\frac{y_i}{1 + e^{m_i}} \, a_i + \lambda x , \qquad \nabla^2
 
 ::: proof
 $\log(1 + e^{-m})$'nin türevi $-e^{-m}/(1 + e^{-m}) = -1/(1 + e^m)$'dir. Bunun türevi $e^m/(1 + e^m)^2$'dir ve $1/\big((1 + e^m)(1 + e^{-m})\big)$'ye eşittir. Payda $2 + e^m + e^{-m} \ge 4$'tür, dolayısıyla $0 < \ell''(m) \le \frac14$ olur. Zincir kuralı gereğince $\ell(y_i \langle a_i, x \rangle)$'in gradyanı $\ell'(m_i) y_i a_i$, Hesse matrisi ise $y_i^2 = 1$ ile $\ell''(m_i) y_i^2 a_i a_i^{\mathsf T}$'dir. Ceza $\lambda x$ ve $\lambda I$ ekler.
+:::
+
+::: lean prop:sgd-logistic-gradient
 :::
 
 Bir terimin gradyanı, $a_i$'nin bir katı ile cezanın toplamıdır. Marjini büyük olan bir örnek $x$'i az hareket ettirir.

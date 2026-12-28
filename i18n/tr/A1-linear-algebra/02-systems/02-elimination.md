@@ -1,7 +1,7 @@
 ---
 title: Yok etme
 source: content/A1-linear-algebra/02-systems/02-elimination.md
-source_hash: "3ff4f646"
+source_hash: "47f3c0ab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Yok ederken $x$, $y$, $z$ adları yalnızca eşlik eder; işi sayılar yapar. Bu
 $m$ denklemli ve $n$ bilinmeyenli $A\mathbf{x} = \mathbf{b}$ doğrusal denklem sisteminin **genişletilmiş matris**i (augmented matrix), ilk $n$ sütunu $A$'nın sütunları, son sütunu $\mathbf{b}$ olan $m \times (n + 1)$ boyutlu $[A \mid \mathbf{b}]$ matrisidir.
 :::
 
+::: lean def:augmented-matrix
+:::
+
 $[A \mid \mathbf{b}]$ matrisinin $i$. satırı, sistemin $i$. denklemidir ve $n + 1$ sayılık bir liste olarak yazılmıştır. @eq:three-by-three için genişletilmiş matris şudur:
 
 $$ [A \mid \mathbf{b}] = \left[\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 2 & 1 & -1 & 1 \\ 1 & -1 & 2 & 5 \end{array}\right]. $$
@@ -42,12 +45,18 @@ Denklemler üzerinde üç hareket çözümleri hiç değiştirmez: denklemleri b
 Bir matris üzerinde **satır işlemi** (row operation) üç hareketten biridir: iki satırın yerini değiştirmek, bir satırı sıfır olmayan bir sayıyla çarpmak, bir satıra başka bir satırın katını eklemek.
 :::
 
+::: lean def:row-operation
+:::
+
 $i$. satır için $R_i$ yazarız. Üç tür şöyle olur: $R_i \leftrightarrow R_j$ ($i$. ve $j$. satırların yerini değiştirmek), $c \neq 0$ olmak üzere $R_i \to cR_i$ ($i$. satırı $c$ ile çarpmak) ve $i \neq j$ olmak üzere $R_i \to R_i + cR_j$ ($i$. satıra $j$. satırın $c$ katını eklemek). Son türde yalnızca $i$. satır değişir; $j$. satır olduğu gibi kalır. $c$ negatif olduğunda $R_i \to R_i + (-3)R_j$ yerine $R_i \to R_i - 3R_j$ yazarız.
 
 Her satır işlemi, aynı türden bir satır işlemiyle geri alınabilir. Bir yer değiştirme aynı yer değiştirmeyle geri alınır. $i$. satırı $c$ ile çarpmak, $1/c$ ile çarparak geri alınır; $c \neq 0$ olduğu için $1/c$ vardır. $i$. satıra $j$. satırın $c$ katını eklemek, $i$. satıra $j$. satırın $-c$ katını ekleyerek geri alınır, çünkü $j$. satır değişmemiştir. Üç hareketin her birine izin verilmesinin ve “bir satırı 0 ile çarpmak” işleminin bunların arasında olmamasının nedeni budur: o işlem geri alınamaz.
 
 ::: definition def:row-equivalent (Satırca denk matrisler)
 Aynı boyuttaki $A$ ve $B$ matrisleri, sonlu bir satır işlemleri dizisi $A$'yı $B$'ye dönüştürüyorsa **satırca denk**tir (row-equivalent). Bunu $A \sim B$ ile yazarız.
+:::
+
+::: lean def:row-equivalent
 :::
 
 Her adım geri alınabildiği için $A \sim B$ ise $B \sim A$ olur: ters adımları ters sırayla uygulayın. Ayrıca $A \sim A$ (boş dizi) ve $A \sim B$ ile $B \sim C$ ise $A \sim C$ olur. Şimdi yok etmeyi doğru kılan olguyu söyleyebiliriz.
@@ -134,7 +143,7 @@ Birinci ok $R_2 \to 3R_2 - 2R_1$ ve $R_3 \to 3R_3 - R_1$ adımlarıdır; örneğ
 ::: lean thm:row-operations-preserve
 :::
 
-Bu, cildin ilk biçimsel önermesidir. Kutu, teoremi bu kitapla birlikte gelen Lean kütüphanesi math3-lean içinde belirtildiği ve ispatlandığı hâliyle gösterir; “Lean nasıl okunur” eki onu nasıl okuyacağınızı açıklar. Her Lean kutusunu atlayabilirsiniz: metin hiçbirine dayanmaz.
+Kutu, teoremi bu kitapla birlikte gelen Lean kütüphanesi math3-lean içinde belirtildiği ve ispatlandığı hâliyle gösterir; F1, Kısım 1.6 böyle bir ifadenin parçalarını açıklar. Her Lean kutusunu atlayabilirsiniz: metin hiçbirine dayanmaz.
 
 ::: pitfall pit:right-side
 Bir satır işlemi, sağ taraf dâhil bütün satır üzerinde işler. $x - 2y = 1$ ve $3x + 2y = 11$ denklemlerinden $R_2 \to R_2 - 3R_1$ adımı $8y = 8$ verir. Son sütunu unutursanız $8y = 11$ bulursunuz ve yanlış cevap $y = 11/8$ çıkar.

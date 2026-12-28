@@ -1,7 +1,7 @@
 ---
 title: Vektörel çarpım
 source: content/A1-linear-algebra/01-vectors/06-cross-product.md
-source_hash: "60281e73"
+source_hash: "3f6a817b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:cross-product (Vektörel çarpım)
 $\mathbf{u} = (u_1, u_2, u_3)$ ve $\mathbf{v} = (v_1, v_2, v_3)$, $\mathbb{R}^3$ içinde vektörler olsun. Bunların **vektörel çarpım**ı (cross product) şu vektördür:
 $$ \mathbf{u} \times \mathbf{v} = (u_2 v_3 - u_3 v_2,\; u_3 v_1 - u_1 v_3,\; u_1 v_2 - u_2 v_1) . $$
+:::
+
+::: lean def:cross-product
 :::
 
 Formülü akılda tutmanın bir yolu var. 1. eleman 2. ve 3. yerleri, 2. eleman 3. ve 1. yerleri, 3. eleman 1. ve 2. yerleri kullanır. Bu, $1 \to 2 \to 3 \to 1$ döngüsel sırasıdır. Girişteki vektörler için
@@ -37,6 +40,9 @@ $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$, $\mathbb{R}^3$ içinde vektörler ve $
 
 ::: proof
 1\. kural için tanımda $\mathbf{u}$ ve $\mathbf{v}$ yerlerini değiştirin: 1. eleman $v_2 u_3 - v_3 u_2 = -(u_2 v_3 - u_3 v_2)$ olur ve diğer iki elemanın işareti de aynı biçimde değişir. $\mathbf{v} = \mathbf{u}$ alınca $\mathbf{u} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{u})$ elde edilir, yani $\mathbf{u} \times \mathbf{u} = \mathbf{0}$ olur. 2. ve 3. kurallar geçerlidir, çünkü $\mathbf{u} \times \mathbf{v}$ vektörünün her elemanı $\pm u_i v_j$ çarpımlarının toplamıdır ve böyle bir ifade $\mathbf{u}$'ya göre doğrusaldır: örneğin $(u_2 + v_2) w_3 - (u_3 + v_3) w_2 = (u_2 w_3 - u_3 w_2) + (v_2 w_3 - v_3 w_2)$.
+:::
+
+::: lean prop:cross-rules
 :::
 
 ## Ortogonallik ve alan
@@ -89,6 +95,9 @@ ve $\mathbf{u} \cdot (\mathbf{v} \times \mathbf{w}) = \mathbf{v} \cdot (\mathbf{
 Tanıma göre
 $$ \mathbf{u} \cdot (\mathbf{v} \times \mathbf{w}) = u_1 (v_2 w_3 - v_3 w_2) + u_2 (v_3 w_1 - v_1 w_3) + u_3 (v_1 w_2 - v_2 w_1) , $$
 olur ve bu, altı terimli formüldür. Vektörleri $\mathbf{u} \to \mathbf{v} \to \mathbf{w} \to \mathbf{u}$ döngüsel sırasıyla yeniden adlandırın: artı işaretli üç terim birbirine, eksi işaretli üç terim de birbirine dönüşür. Böylece formül ve onunla birlikte sayı değişmez.
+:::
+
+::: lean prop:triple-product
 :::
 
 $\mathbf{u} \cdot (\mathbf{v} \times \mathbf{w})$ sayısına $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$ vektörlerinin **karma çarpım**ı (triple product) denir. Altı terimli formül, satırları $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$ olan 3'e 3 dizilimin [[determinant>|determinant]]ıdır. Bölüm 7 her boyuttaki determinantı tanımlar ve bunu o çerçevede yeniden ispatlar.

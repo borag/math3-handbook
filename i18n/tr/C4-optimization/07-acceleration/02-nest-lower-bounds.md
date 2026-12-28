@@ -1,7 +1,7 @@
 ---
 title: Birinci mertebeden yöntemler için alt sınırlar
 source: content/C4-optimization/07-acceleration/02-nest-lower-bounds.md
-source_hash: "66f4d059"
+source_hash: "22a966e7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ x_0 + \operatorname{span} \{ \nabla f(y_0), \dots, \nabla f(y_{k-1}) \} . $$ 
 Bileşimin katsayıları, yöntemin o ana kadar gördüğü her şeye herhangi bir biçimde bağlı olabilir.
 :::
 
+::: lean def:nest-first-order-model
+:::
+
 Adımları ne olursa olsun gradyan inişi, $y_k = x_k$ alınarak bu tanıma uyar. @def:nest-heavy-ball içindeki ağır top yöntemi ve Nesterov yöntemi de uyar. Ön koşullandırmalı bir yöntem uymaz, ama Nemirovski ve Yudin yalnızca değer ve gradyan kullanan her deterministik yöntem için aynı mertebeden sınırlar gösterir [@nemirovski1983].
 
 Gradyanı $A x - b$ olan kuadratik bir fonksiyon için @eq:nest-krylov kümesi, $x_0$ ile $r_0 = b - A x_0$ artığının $\mathcal{K}_k(A, r_0)$ [[krylov-subspace|Krylov alt uzayı]]nın toplamıdır (@def:nla-krylov-subspace). [[conjugate-gradient|Eşlenik gradyan yöntemi]], bu kümenin A-normuna göre en iyi noktasını seçer (@thm:nla-cg-optimal).
@@ -31,6 +34,7 @@ Sınır bir zincirden gelir: her koordinat iki komşusuna bağlıdır ve doğrus
 ::: proposition prop:nest-worst-function (En kötü fonksiyon) {lean="none: the eigenvalue bounds and the formula for the minimizer of this quadratic need long matrix algebra"}
 $L > 0$ ve $n \ge 1$ olsun ve şu fonksiyonu alalım:
 $$ f_n(x) = \frac{L}{4} \Big( \frac12 \Big( x_1^2 + \sum_{i=1}^{n-1} (x_i - x_{i+1})^2 + x_n^2 \Big) - x_1 \Big) , \qquad x \in \mathbb{R}^n . $$ {#eq:nest-worst}
+
 1. $f_n(x) = \frac12 x^{\mathsf T} A_n x - b^{\mathsf T} x$ olur; burada $A_n = \frac{L}{4} T_n$, $T_n$ köşegeninde $2$, köşegenin yanlarında $-1$ olan üç köşegenli matris ve $b = \frac{L}{4} e_1$'dir.
 2. Her $x$ için $0 \le x^{\mathsf T} A_n x \le L \lVert x \rVert^2$ olur, dolayısıyla $f_n$ dışbükey ve L-pürüzsüzdür.
 3. Tek minimum noktası $i = 1, \dots, n$ için $x^*_i = 1 - \frac{i}{n+1}$ ile verilir ve $f_n^* = \frac{L}{8} \big( \frac{1}{n+1} - 1 \big)$ olur.

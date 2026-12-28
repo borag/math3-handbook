@@ -1,7 +1,7 @@
 ---
 title: Bu kitabın ötesindeki iki teorem
 source: content/A3-groups/10-solvable-nilpotent/06-solv-outlook.md
-source_hash: "58a916e9"
+source_hash: "912073ed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bir grubun mertebesi, grubun çözülebilir olup olmadığını çoğu zaman bel
 
 ::: proof
 $G$ basit ve çözülebilir bir grup olsun. $G' = G$ ise her $i$ için $G^{(i)} = G$ olur ve $G \neq \{e\}$ olduğundan bu, @prop:solv-derived-criterion ile çelişir. Demek ki $G'$, $G$'den farklı bir normal alt gruptur ve basitlik $G' = \{e\}$ sonucunu verir. O zaman $G$ değişmelidir ve değişmeli bir basit grup, mertebesi asal olan bir devirli gruptur (@sec:alt-simplicity).
+:::
+
+::: lean lem:solv-simple
 :::
 
 Bu yüzden belirli bir mertebedeki bir grubun çözülebilir olduğunu göstermek için, değişmeli olmayan hiçbir basit grubun mertebesinin bu mertebeyi bölmediğini bilmeniz gerekir. @prop:solv-composition gereğince sonlu bir grup, ancak ve ancak hiçbir bileşim çarpanı değişmeli olmayan bir basit grup değilse çözülebilirdir.

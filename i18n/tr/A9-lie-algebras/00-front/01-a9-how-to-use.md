@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/A9-lie-algebras/00-front/01-a9-how-to-use.md
-source_hash: "9a0ee554"
+source_hash: "86bc0006"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Her bölümün parçaları aynıdır.
 
 Birkaç teorem ispatsız verilir, çünkü ispatları bu kitabın alabileceğinden fazlasını ister. Bölüm 5'teki Levi ve Ado teoremleri, Bölüm 6'daki Cartan alt cebirlerinin eşlenikliği ve Bölüm 9'daki Serre teoremi bunların arasındadır. Metin bunların her birini işaretler, ispatının nerede bulunacağını söyler ve teoremi kitabın cebirleri üzerinde kontrol eder.
 
-Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Bölüm 12 onun nasıl okunacağını öğretir. Serinin kütüphanesinde bu kitabın her bölümü için bir modül vardır. Lean kütüphanesi Mathlib'de Lie cebirleri, Engel ve Lie teoremleri, Killing formu, kök sistemleri ve Weyl grubu vardır. Tam indirgenebilirlik üzerine Weyl teoremi, PBW teoremi ve Weyl karakter formülü yoktur; bu yüzden bu sonuçların henüz Lean ispatı yoktur.
+Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Kısım 1.6'dan başlayarak onun nasıl okunacağını öğretir. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Serinin kütüphanesinde bu kitabın her bölümü için bir modül vardır. Lean kütüphanesi Mathlib'de Lie cebirleri, Engel ve Lie teoremleri, Killing formu, kök sistemleri ve Weyl grubu vardır. Tam indirgenebilirlik üzerine Weyl teoremi, PBW teoremi ve Weyl karakter formülü yoktur; bu yüzden bu sonuçların henüz Lean ispatı yoktur.
 
 ## Nasıl okunur
 

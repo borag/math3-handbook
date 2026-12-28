@@ -1,7 +1,7 @@
 ---
 title: Etkiler
 source: content/A3-groups/04-group-actions/01-act-actions.md
-source_hash: "2eb6f4f9"
+source_hash: "401a2e31"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $G$ bir grup, $X$ bir küme olsun. $(g, x) \mapsto g \cdot x$ biçiminde yazıla
 2. $g \cdot (h \cdot x) = (gh) \cdot x$.
 
 Bu durumda $G$'nin $X$ üzerinde etki ettiğini söyleriz.
+:::
+
+::: lean def:act-action
 :::
 
 İkinci kural, önce $h$ ile sonra $g$ ile etki etmenin, $gh$ çarpımıyla etki etmeyle aynı olduğunu söyler. Çarpım, kitabın geri kalanındaki gibi sağdan sola okunur. Etki açık olduğunda $g \cdot x$ yerine $gx$ yazarız.
@@ -56,10 +59,16 @@ Tersine, bir $\rho : G \to S_X$ homomorfizması, $g \cdot x = \rho(g)(x)$ ile bi
 Karşıtı için, @prop:hom-basic gereğince $\rho(e)$, $S_X$'in birim elemanıdır ve $\rho(gh) = \rho(g)\rho(h)$ bir etkinin ikinci kuralıdır.
 :::
 
+::: lean prop:act-action-hom
+:::
+
 Yani, noktalar numaralandırıldığında, $G$'nin $n$ noktalı bir küme üzerindeki bir etkisi, bir $G \to S_n$ homomorfizmasıyla aynı şeydir. Bu homomorfizmanın çekirdeği, her noktayı sabit bırakan elemanların kümesidir.
 
 ::: definition def:act-faithful (Sadık etki)
 $G$'nin $X$ üzerindeki bir etkisinin çekirdeği, her $x \in X$ için $g \cdot x = x$ olan $g \in G$ elemanlarının kümesidir. Çekirdek $\{e\}$ ise, yani $G$'nin farklı elemanları $X$'i farklı biçimlerde hareket ettiriyorsa, etkiye **sadık** (faithful) denir.
+:::
+
+::: lean def:act-faithful
 :::
 
 Çekirdek, $G \to S_X$ homomorfizmasının çekirdeğidir, dolayısıyla $G$'nin bir normal alt grubudur (@prop:hom-kernel-normal). Birinci izomorfizma teoremi (@thm:hom-first-isomorphism) gereğince, $G$'nin çekirdeğe bölümü $S_X$'in bir alt grubuna izomorftur. Sadık bir etki, $G$'nin kendisini $X$'in bir permütasyon grubuna izomorf yapar.

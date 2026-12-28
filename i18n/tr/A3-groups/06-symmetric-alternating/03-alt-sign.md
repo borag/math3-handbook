@@ -1,7 +1,7 @@
 ---
 title: Transpozisyonlar ve işaret
 source: content/A3-groups/06-symmetric-alternating/03-alt-sign.md
-source_hash: "d3c71aae"
+source_hash: "73a9544b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Birim permütasyondan sonraki en basit permütasyonlar iki noktayı değiş toku
 
 ::: definition def:alt-transposition (Transpozisyon)
 $(a\ b)$ biçimindeki bir 2-devre, yani $a \neq b$ olan iki noktayı değiş tokuş eden ve diğer bütün noktaları sabit bırakan permütasyona **transpozisyon** (transposition) denir.
+:::
+
+::: lean def:alt-transposition
 :::
 
 Bir transpozisyonun tersi kendisidir. Bir devir, hepsi devrin ilk noktasını içeren transpozisyonların çarpımıdır:
@@ -30,6 +33,9 @@ $n \geq 2$ olsun.
 2. 1\. madde gereğince, $i < j$ olan her $(i\ j)$ transpozisyonunu komşu transpozisyonların çarpımı olarak yazmak yeterlidir. $j - i$ üzerinden tümevarım kullanırız. $j = i + 1$ için yapılacak bir şey yoktur. $j > i + 1$ için yeniden adlandırma kuralı @eq:alt-relabel şunu verir:
 $$ (i\ j) = (i\ i{+}1)\,(i{+}1\ j)\,(i\ i{+}1) , $$
 çünkü $(i\ i{+}1)$'in tersi kendisidir ve $i$ ile $i + 1$ etiketlerini değiş tokuş eder. Ortadaki çarpanın uzaklığı daha küçük olan $j - i - 1$'dir, bu yüzden tümevarım gereğince komşu transpozisyonların çarpımıdır.
+:::
+
+::: lean prop:alt-transpositions-generate
 :::
 
 Komşu transpozisyonların çarpımları, @fig:alt-adjacent-swaps içindeki bağlantı diyagramlarıdır. Her kesişme, iki komşu yerdeki telleri değiş tokuş eder. Bu, A1'deki iplerin (@fig:permutation-sign) her seferinde bir kesişme çizilmiş hâlidir.
@@ -54,6 +60,9 @@ $i < j$ olmak üzere $t = (i\ j)$ olsun. $\sigma t$ listesi $\sigma(t(1)), \dots
 Şimdi $\tau = t_1 t_2 \cdots t_m$ diye transpozisyonların çarpımı olarak yazın (@prop:alt-transpositions-generate). İlk adımı $m$ kez uygulamak $\operatorname{sgn}(\sigma t_1 \cdots t_m) = (-1)^m \operatorname{sgn} \sigma$ verir. $\sigma = e$ için bu $\operatorname{sgn} \tau = (-1)^m$ olur ve böylece $\operatorname{sgn}(\sigma\tau) = \operatorname{sgn} \sigma \operatorname{sgn} \tau$ elde edilir. Bir $k$-devir, @eq:alt-cycle-transpositions gereğince $k - 1$ transpozisyonun çarpımıdır, bu yüzden işareti $(-1)^{k-1}$'dir.
 :::
 
+::: lean prop:alt-sign-hom
+:::
+
 Demek ki bir permütasyon hem çift sayıda hem de tek sayıda transpozisyonun çarpımı olamaz. Bir permütasyonun işareti artık devir tipinden okunabilir: uzunluğu çift sayı olan bir devir tek permütasyondur, uzunluğu tek sayı olan bir devir çift permütasyondur. Tipi $4 + 3 + 2$ olan @fig:alt-cycle-arrows içindeki permütasyonun işareti $(-1)^3 (-1)^2 (-1)^1 = 1$'dir. Genel olarak $\sigma \in S_n$ permütasyonunun sabit noktalar dâhil $c$ devri varsa $\operatorname{sgn} \sigma = (-1)^{n - c}$ olur, çünkü $k$ uzunluklu bir devir üsse $k - 1$ katar.
 
 ## Alterne grup
@@ -61,6 +70,9 @@ Demek ki bir permütasyon hem çift sayıda hem de tek sayıda transpozisyonun �
 ::: definition def:alt-alternating-group (Alterne grup)
 $\operatorname{sgn} \sigma = 1$ ise $\sigma$ permütasyonuna **çift permütasyon** (even permutation), $\operatorname{sgn} \sigma = -1$ ise **tek permütasyon** (odd permutation) denir. $S_n$ içindeki çift permütasyonların oluşturduğu şu gruba **alterne grup** (alternating group) denir:
 $$ A_n = \ker(\operatorname{sgn} : S_n \to \{1, -1\}) . $$
+:::
+
+::: lean def:alt-alternating-group
 :::
 
 Bir çekirdek olarak $A_n$, $S_n$'nin bir normal alt grubudur. $n \geq 2$ için işaret örtendir, çünkü $\operatorname{sgn}(1\ 2) = -1$'dir. Böylece birinci izomorfizma teoremi (@thm:hom-first-isomorphism) gereğince $S_n / A_n$'nin mertebesi 2'dir ve $|A_n| = n!/2$ olur. Tek permütasyonlar diğer yan kümeyi, $(1\ 2) A_n$'i oluşturur.

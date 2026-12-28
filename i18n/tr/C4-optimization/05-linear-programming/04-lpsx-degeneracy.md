@@ -1,7 +1,7 @@
 ---
 title: Dejenerelik ve döngüye girme
 source: content/C4-optimization/05-linear-programming/04-lpsx-degeneracy.md
-source_hash: "2bf4a70e"
+source_hash: "9620680d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:lpsx-degenerate (Dejenere temel olurlu çözüm)
 Bir $i$ için $x_{B(i)} = 0$ ise, yani $x$'in $m$'den az pozitif elemanı varsa, $B$ tabanının $x$ temel olurlu çözümüne **dejenere temel olurlu çözüm** (degenerate basic feasible solution) denir.
+:::
+
+::: lean def:lpsx-degenerate
 :::
 
 Dejenere bir $x$ noktasında $x_j \ge 0$ kısıtlarının $n - m$'den fazlası aktiftir. O zaman birkaç taban aynı noktayı adlandırabilir: pozitif elemanların sütunlarını içeren herhangi $m$ doğrusal bağımsız sütun, temel çözümü $x$ olan bir taban verir. Geometrik olarak, köşeden boyutunun gerektirdiğinden fazla hiperdüzlem geçer. @fig:lpsx-degenerate bunu düzlemde ve uzayda gösterir.
@@ -49,6 +52,9 @@ Maliyet hiçbir zaman $0$'dan oynamaz, oysa optimal değer $(\frac34, 0, 0, 1, 0
 
 ::: definition def:lpsx-bland (Bland kuralı)
 Girecek $x_s$ değişkenini $\bar c_s < 0$ olanlar arasından en küçük $s$ indisli olarak seçen, oran testinde ise minimuma ulaşan satırlar arasından temel değişkeni en küçük indisli olan satırı seçen kurala **Bland kuralı** (Bland's rule) denir.
+:::
+
+::: lean def:lpsx-bland
 :::
 
 Kural R. Bland'e aittir [@bland1977]. @alg:lpsx-tableau algoritmasının 2. ve 4. adımlarındaki kuraldır ve iki yerde de en küçük indis kullanılır. Beale örneğinde ilk üç pivotu Dantzig kuralıyla aynı yapar. Dördüncü tabanda Dantzig kuralı $x_7$'yi getirirken o $x_1$'i getirir ve altı pivottan sonra optimal noktada biter.

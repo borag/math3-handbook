@@ -1,7 +1,7 @@
 ---
 title: Bölüm grupları
 source: content/A3-groups/03-homomorphisms-quotients/04-hom-quotients.md
-source_hash: "f0381b99"
+source_hash: "226555fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,8 +30,14 @@ $b^{-1}nb$ elemanı normallik gereğince $N$'dedir, dolayısıyla $a'b' \in abN$
 2. Aksiyomlar $G$'nin aksiyomlarından gelir: $(aN)\big((bN)(cN)\big) = a(bc)N = (ab)cN = \big((aN)(bN)\big)(cN)$, $(eN)(aN) = aN = (aN)(eN)$ ve $(aN)(a^{-1}N) = eN = (a^{-1}N)(aN)$. Mertebe yan kümelerin sayısıdır ve Lagrange teoremi (@thm:cos-lagrange) $|G|/|N|$ değerini verir.
 :::
 
+::: lean prop:hom-quotient-group
+:::
+
 ::: definition def:hom-quotient-group (Bölüm grubu)
 $N$, $G$'nin normal bir alt grubu olsun. @prop:hom-quotient-group içindeki $G/N$ grubuna $G$'nin $N$'ye göre **bölüm grubu** (quotient group) denir ve “$G$ modulo $N$” diye okunur. $\pi : G \to G/N$, $\pi(a) = aN$ dönüşümüne bölüm dönüşümü denir.
+:::
+
+::: lean def:hom-quotient-group
 :::
 
 Bölüm dönüşümü bir homomorfizmadır, çünkü $\pi(ab) = abN = (aN)(bN)$. Bu dönüşüm örtendir ve çekirdeği $aN = N$ olan $a$'ların kümesidir, yani $N$'dir. @prop:hom-kernel-normal ile birlikte bu, normal alt grupların ikinci bir betimlemesini verir: normal alt gruplar tam da homomorfizmaların çekirdekleridir.

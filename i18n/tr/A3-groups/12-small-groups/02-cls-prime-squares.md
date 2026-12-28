@@ -1,7 +1,7 @@
 ---
 title: p ve p kare mertebeli gruplar
 source: content/A3-groups/12-small-groups/02-cls-prime-squares.md
-source_hash: "4893927b"
+source_hash: "8488aa26"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,11 +18,14 @@ $p$ bir asal olsun. Mertebesi $p$ olan her grup $\mathbb{Z}/p$ ile izomorftur. M
 $|G| = p$ olsun. @cor:cos-prime-order gereğince $G$ devirlidir. $g$, $G$'yi üretsin. $\mathbb{Z}/p \to G$, $k \mapsto g^k$ dönüşümü $g^p = e$ olduğu için iyi tanımlıdır, üs kuralları gereğince bir homomorfizmadır ve örtendir. İki kümenin de $p$ elemanı vardır, bu yüzden dönüşüm birebir örtendir. Lagrange teoremi gereğince $e$ dışındaki her elemanın mertebesi $p$'dir.
 :::
 
+::: lean prop:cls-prime
+:::
+
 Böylece 2, 3, 5, 7, 11 ve 13 mertebelerinin her biri bir grup verir. Asal mertebeli bir grubun $\{e\}$ ve kendisi dışında alt grubu yoktur, çünkü bir alt grubun mertebesi $p$'yi böler.
 
 ## p kare mertebeler
 
-::: proposition prop:cls-p-squared (p kare mertebeli gruplar)
+::: proposition prop:cls-p-squared (p kare mertebeli gruplar) {lean="none: Lean proves only that a group of order p squared is abelian, and that it is cyclic or every element has g^p = e. The two isomorphism types, the fact that the group is exactly one of them, and the order profiles are not proved"}
 $p$ bir asal olsun. Mertebesi $p^2$ olan her grup, $\mathbb{Z}/p^2$ ve $\mathbb{Z}/p \times \mathbb{Z}/p$ gruplarından tek birine izomorftur. Mertebe profilleri şunlardır:
 $$ \mathbb{Z}/p^2 : \ 1{:}1 \ \ p{:}(p - 1) \ \ p^2{:}(p^2 - p), \qquad \mathbb{Z}/p \times \mathbb{Z}/p : \ 1{:}1 \ \ p{:}(p^2 - 1). $$ {#eq:cls-p-squared-profiles}
 :::

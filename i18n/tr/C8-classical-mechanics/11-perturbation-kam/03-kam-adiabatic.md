@@ -1,7 +1,7 @@
 ---
 title: "Adyabatik değişmezler"
 source: content/C8-classical-mechanics/11-perturbation-kam/03-kam-adiabatic.md
-source_hash: "c3028666"
+source_hash: "64057ded"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,9 +17,15 @@ Her $\kappa > 0$ için, $0 < \varepsilon < \varepsilon_0$ olduğunda ele alınan
 $$ \bigl\lvert A\bigl( q(t), p(t), \varepsilon t \bigr) - A\bigl( q(0), p(0), 0 \bigr) \bigr\rvert < \kappa \qquad \text{şu aralık için: } 0 \le t \le \frac1\varepsilon . $$ {#eq:kam-adiabatic-def}
 :::
 
+::: lean def:kam-adiabatic-invariant
+:::
+
 ::: proposition prop:kam-adiabatic (Etki bir adyabatik değişmezdir)
 $[0, 1]$'i içeren bir açık aralıktaki her sabit $\tau$ için $H(q, p, \tau)$ sisteminin, $a < I < b$ olan bir bölge üzerinde $(\varphi, I)$ etki-açı değişkenleri olduğunu varsayın. Burada $I$, kapalı yörüngenin içindeki alanın $2\pi$'ye bölümüdür. Değişkenler $\tau$'ya pürüzsüz biçimde bağlı ve frekans $\nu(I, \tau) > 0$ olsun. $a < a' < b' < b$ olsun. O zaman $C$ ve $\varepsilon_0 > 0$ vardır, öyle ki $0 < \varepsilon < \varepsilon_0$ için $a' \le I(0) \le b'$ olan her çözüm şunu sağlar:
 $$ \lvert I(t) - I(0)\rvert \le C\varepsilon \qquad \text{şu aralık için: } 0 \le t \le \frac1\varepsilon . $$ {#eq:kam-adiabatic-bound}
+:::
+
+::: lean prop:kam-adiabatic
 :::
 
 Bunu @exr:kam-adiabatic alıştırmasında ispatlarsınız. İspatı iki olgu taşır. Birincisi, dondurulmuş bir $\tau$ için $I$ sabit olduğundan, bir çözüm boyunca $I' = \varepsilon g(\varphi, I, \tau)$'dur. İkincisi, $g$'nin $\varphi$ üzerinden ortalaması $0$'dır. Nedeni bir alandır. $(\varphi, I) \mapsto (q, p)$ dönüşümü her $\tau$ için alanları korur. Demek ki $I = \text{sabit}$ eğrisi her $\tau$ için aynı $2\pi I$ alanını çevreler ve noktaları içe doğru olduğu kadar dışa doğru hareket eder. O zaman ortalama alma ilkesi $J' = 0$ verir ve bir açı ve $\nu > 0$ ile ilke, $\varepsilon$ büyüklüğünde bir hata farkıyla doğrudur.

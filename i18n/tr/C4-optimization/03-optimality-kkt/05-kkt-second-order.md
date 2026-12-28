@@ -1,7 +1,7 @@
 ---
 title: İkinci mertebeden koşullar
 source: content/C4-optimization/03-optimality-kkt/05-kkt-second-order.md
-source_hash: "ab343136"
+source_hash: "13278130"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \langle \nabla f(x^*), d \rangle = - \sum_{i \in \mathcal{A}(x^*)} \lambda^*_
 ::: definition def:kkt-critical-cone (Kritik koni)
 $(\lambda^*, \nu^*)$ çarpanlarıyla bir $x^*$ KKT noktasının **kritik koni**si (critical cone) şudur:
 $$ \mathcal{C}(x^*, \lambda^*) = \{ d \in \mathcal{F}(x^*) : \langle \nabla g_i(x^*), d \rangle = 0 \text{ şu koşulu sağlayan her } i \in \mathcal{A}(x^*) \text{ için: } \lambda^*_i > 0 \} . $$
+:::
+
+::: lean def:kkt-critical-cone
 :::
 
 Yukarıdaki hesaba göre $\mathcal{C}(x^*, \lambda^*)$, $\langle \nabla f(x^*), d \rangle = 0$ olan $d \in \mathcal{F}(x^*)$ elemanlarının kümesidir. $\lambda^*_i > 0$ olan bir aktif kısıt, kritik bir yön boyunca aktif kalmalıdır. $\lambda^*_i = 0$ olan bir aktif kısıtın ise yalnızca sağlanmaya devam etmesi gerekir.

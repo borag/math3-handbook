@@ -1,7 +1,7 @@
 ---
 title: Tekil değer ayrışımı
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/index.md
-source_hash: "20d115bf"
+source_hash: "24d38734"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 @fig:svdc-opening içindeki resim, 64 mertebeli bir bulanıklaştırma matrisinin tekil değerlerini gösterir. Bu değerler 1'den $10^{-16}$'nın altına düşer ve son değerler gürültüdür.
 
 ::: figure fig:svdc-opening {fig=c3-svdc-opening width=0.9}
-@sec:svdc-opening kısmındaki 64 mertebeli Gauss bulanıklaştırma matrisinin çift duyarlıkla hesaplanmış tekil değerleri, logaritmik ölçekte (renkli noktalar). Gri daireler, her eleman $(-1, 1)$ aralığından rastgele bir $r$ için $1 + 2^{-53} r$ ile çarpıldıktan sonra aynı matrisin tekil değerleridir. İki küme $\sigma_{60}$'a kadar $\%1$ içinde uyuşur. Bundan sonra $\%2$ ile $\%26$ arasında farklılaşırlar. Kesikli çizgi $64 \varepsilon_{\mathrm{mach}} \sigma_1 \approx 1.4 \cdot 10^{-14}$ değerindedir ve 57 değer onun üstündedir.
+@sec:svdc-opening kısmındaki 64 mertebeli Gauss bulanıklaştırma matrisinin çift duyarlıkla hesaplanmış tekil değerleri, logaritmik ölçekte (renkli noktalar). Gri daireler, her eleman $(-1, 1)$ aralığından rastgele bir $r$ için $1 + 2^{-53} r$ ile çarpıldıktan sonra aynı matrisin tekil değerleridir. İki küme $\sigma_{60}$'a kadar $\%2$ içinde uyuşur. Bundan sonra değerlerin bazıları arasındaki fark yüzde birkaç ya da daha fazladır. Kesikli çizgi $64 \varepsilon_{\mathrm{mach}} \sigma_1 \approx 1.4 \cdot 10^{-14}$ değerindedir ve 57 değer onun üstündedir.
 :::
 
 A1, her matrisin $A = U \Sigma V^{\mathsf T}$ biçiminde bir tekil değer ayrışımı olduğunu ispatladı ve bundan rankı, normları ve daha düşük ranklı en iyi yaklaşımları okudu. Çarpanları tek taraflı Jacobi yöntemiyle hesapladı. Bu bölüm onları kütüphanelerin yaptığı gibi hesaplar ve hesaplanan sayıların ne anlama geldiğini sorar.

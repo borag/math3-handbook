@@ -1,7 +1,7 @@
 ---
 title: Tamsayılar üzerinde Smith biçimi
 source: content/A3-groups/08-abelian-groups/03-fab-smith.md
-source_hash: "9d9562e4"
+source_hash: "1eaac167"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Tam sayı sütun işlemleri de aynı biçimde tanımlanır. Bir cisim üzerinde 
 ::: definition def:fab-smith-form (Smith biçimi)
 Aşağıdaki koşulları sağlayan, tam sayılardan oluşan $m \times n$ türünde bir $D$ matrisine **Smith biçimi**nde (Smith form) denir: $i \neq j$ için $d_{ij} = 0$ olur, $r = \min(m, n)$ olmak üzere $d_1 = d_{11}, \dots, d_r = d_{rr}$ köşegen elemanları en az $0$'dır ve şu bölünebilirlik sağlanır:
 $$ d_1 \mid d_2 \mid \dots \mid d_r . $$
+:::
+
+::: lean def:fab-smith-form
 :::
 
 Her tam sayı $0$'ı böldüğü ve $0$ yalnızca $0$'ı böldüğü için köşegenin sıfır elemanları en sona gelir. Örneğin $\operatorname{diag}(1, 2, 6, 0)$ Smith biçimindedir. $\operatorname{diag}(2, 3)$ değildir, çünkü $2$, $3$'ü bölmez.

@@ -1,7 +1,7 @@
 ---
 title: Normal denklemler
 source: content/A1-linear-algebra/11-least-squares/02-normal-equations.md
-source_hash: "4862cc6c"
+source_hash: "cc8aead1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ A^{\mathsf T}A\,\hat{\mathbf{x}} = A^{\mathsf T}\mathbf{b} . $$ {#eq:lsq-norm
 
 ::: definition def:normal-equations (Normal denklemler)
 $m \times n$ bir $A$ matrisi ve $\mathbb{R}^m$ içinde bir $\mathbf{b}$ vektörü için, $n \times n$ boyutundaki $A^{\mathsf T}A\mathbf{x} = A^{\mathsf T}\mathbf{b}$ sistemine $A\mathbf{x} = \mathbf{b}$ sisteminin **normal denklemler**i (normal equations) denir.
+:::
+
+::: lean def:normal-equations
 :::
 
 Ad, artığın sütun uzayına normal, yani ortogonal olduğunu söyler. Aynı denklemler @eq:orth-normal-equations içinde, bir izdüşümün katsayıları için denklemler olarak görünmüştü. Bunları $A\mathbf{x} = \mathbf{b}$ denkleminden elde etmek için iki tarafı soldan $A^{\mathsf T}$ ile çarpın. Yeni sistem karedir ve aşağıdaki @thm:least-squares-unique, $A\mathbf{x} = \mathbf{b}$'nin çözümü olmasa bile bu sistemin her zaman bir çözümü olduğunu gösterir.
@@ -58,6 +61,9 @@ $$ 0 = \mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x} = (A\mathbf{x})^{\mathsf T
 dolayısıyla $A\mathbf{x} = \mathbf{0}$ olur. Böylece @prop:orth-gram-invertible içindeki gibi $N(A^{\mathsf T}A) = N(A)$ bulunur. İki matrisin de $n$ sütunu vardır, bu yüzden @thm:rank-nullity gereğince rankları, $n$ eksi aynı sıfırlıktır. $A^{\mathsf T}A$ kare matrisi ancak ve ancak sıfır uzayı $\{\mathbf{0}\}$ ise, yani $N(A) = \{\mathbf{0}\}$ ise tersinirdir. @prop:independence-test gereğince bu, $A$'nın sütunlarının bağımsız olduğunu söyler.
 :::
 
+::: lean thm:ata-invertible
+:::
+
 ::: theorem thm:least-squares-unique (En küçük kareler çözümlerinin kümesi)
 $A$ bir $m \times n$ matris ve $\mathbf{b}$, $\mathbb{R}^m$ içinde bir vektör olsun. Normal denklemlerin her zaman bir çözümü vardır. $\hat{\mathbf{x}}$ bir çözümse, bütün en küçük kareler çözümlerinin kümesi $\hat{\mathbf{x}} + N(A)$'dır. $A$'nın sütunları bağımsızsa en küçük kareler çözümü tektir:
 $$ \hat{\mathbf{x}} = (A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}, \qquad A\hat{\mathbf{x}} = A(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b} = \mathbf{p} . $$
@@ -65,6 +71,9 @@ $$ \hat{\mathbf{x}} = (A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}, \qquad A\hat
 
 ::: proof
 @prop:lsq-projection gereğince bir en küçük kareler çözümü vardır ve @thm:normal-equations gereğince bu çözüm normal denklemleri sağlar. Şimdi $\hat{\mathbf{x}}$ bir çözüm olsun. Bir $\mathbf{x}$ vektörü ancak ve ancak $A^{\mathsf T}A(\mathbf{x} - \hat{\mathbf{x}}) = \mathbf{0}$ ise, yani @thm:ata-invertible gereğince $\mathbf{x} - \hat{\mathbf{x}}$ vektörü $N(A^{\mathsf T}A) = N(A)$ içinde ise bir başka çözümdür. Sütunlar bağımsızsa $N(A) = \{\mathbf{0}\}$ olur ve $A^{\mathsf T}A$ tersinirdir, bu da formülü verir. Son eşitlik @eq:orth-projection-matrix denklemidir.
+:::
+
+::: lean thm:least-squares-unique
 :::
 
 $P = A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ matrisi, @prop:orth-projection-matrix içindeki izdüşüm matrisidir. Teorem, en küçük kareler uydurmasının verdiği $A\hat{\mathbf{x}}$ vektörünün $P\mathbf{b}$ olduğunu ve artığın $(I - P)\mathbf{b}$ olduğunu söyler.
@@ -95,6 +104,9 @@ $A$, sütunları bağımsız $\mathbf{a}_1, \dots, \mathbf{a}_n$ vektörleri ola
 @thm:qr içindeki gibi $A = QR$ yazın. $Q$'nun sütunları ortonormaldir, bu yüzden $Q^{\mathsf T}Q = I$ olur ve şu eşitlik çıkar:
 $$ A^{\mathsf T}A = R^{\mathsf T}Q^{\mathsf T}QR = R^{\mathsf T}R . $$
 @thm:det-product ve @prop:det-transpose gereğince $\det(A^{\mathsf T}A) = (\det R)^2$'dir. $R$ üst üçgen bir matristir, bu yüzden $\det R = r_{11} \cdots r_{nn} > 0$ olur. $m = n$ iken $\det(A^{\mathsf T}A) = \det(A^{\mathsf T})\det A = (\det A)^2$'dir.
+:::
+
+::: lean prop:lsq-gram-determinant
 :::
 
 İki vektör için determinant $\lVert \mathbf{a}_1 \rVert^2 \lVert \mathbf{a}_2 \rVert^2 - (\mathbf{a}_1 \cdot \mathbf{a}_2)^2 = \lVert \mathbf{a}_1 \rVert^2 \lVert \mathbf{a}_2 \rVert^2 \sin^2\theta$'dır; bu, $\lVert \mathbf{a}_1 \rVert$ tabanı ile $\lVert \mathbf{a}_2 \rVert \sin\theta$ yüksekliğinin çarpımının karesidir.

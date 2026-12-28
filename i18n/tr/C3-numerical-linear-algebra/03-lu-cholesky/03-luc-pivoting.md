@@ -1,7 +1,7 @@
 ---
 title: Kısmi, kale ve tam pivotlama
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/03-luc-pivoting.md
-source_hash: "209744fc"
+source_hash: "719eec7a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ büyümeyi sınırlar [@wilkinson1961]. Bu sınır $f(10) = 19.3$, $f(100) = 357
 Yok etmenin $k$. adımında **kale pivotlama** (rook pivoting), pivot olarak etkin bloğun, hem kendi satırında hem de kendi sütununda mutlak değerce en büyük olan bir elemanını alır. Bunu sütunlarla satırlar arasında gidip gelen bir aramayla bulur. $k$. sütundan ve onun en büyük elemanından başlayın. Sonra bu elemanın satırındaki en büyük elemanı, sonra da yeni elemanın sütunundaki en büyük elemanı alın. Bir eleman hem satırında hem sütununda en büyük olana kadar böyle sürdürün. Pivotu $(k, k)$ konumuna getirmek için satırların ve sütunların yeri değiştirilir. Sonuç, tam pivotlamada olduğu gibi $PAQ = LU$ olur.
 :::
 
+::: lean def:luc-rook
+:::
+
 Ad satrançtan gelir: arama bir kale gibi hareket eder. Pivotun bloğun en büyük elemanı olması gerekmez. Yine de pivotun sütunundaki çarpanlar, kısmi pivotlamadaki gibi $\lvert l_{ik} \rvert \le 1$ koşulunu sağlar ve satırındaki $u_{kj}/u_{kk}$ oranlarının büyüklüğü de en çok 1'dir.
 
 Her hareket, bir öncekinden kesinlikle daha büyük bir elemana gider. Bu yüzden arama, taradığı bir satıra ya da sütuna bir daha dönmez. $k$. adımda bloğun en çok $n - k + 1$ satırını ve $n - k + 1$ sütununu tarar ve en kötü durumda toplam yaklaşık $\frac{2}{3} n^{3}$ karşılaştırma yapılır. Bu, tam pivotlamanın mertebesidir. Uygulamada arama birkaç taramadan sonra durur.
@@ -28,7 +31,7 @@ Kale pivotlamada en kötü durum diğer ikisinin arasında yer alır. $\rho_n \l
 
 ## Uygulamada büyüme
 
-::: proposition prop:luc-growth-order (Üç stratejinin büyümesi)
+::: proposition prop:luc-growth-order (Üç stratejinin büyümesi) {lean="none: the bounds for complete and rook pivoting rest on analyses that the text quotes without proof, and Mathlib has no elimination with pivoting"}
 Her matris ve her $k$ için üç stratejinin çarpanları da $\lvert l_{ik} \rvert \le 1$ koşulunu sağlar. Bu yüzden etkin blok, her adımda en büyük elemanını en çok iki katına çıkarır ve $\rho_n \le 2^{n - 1}$ olur. Tam pivotlama @eq:luc-complete-bound sınırını, kale pivotlama ise $\rho_n \le 1.5 \, n^{\frac{3}{4} \ln n}$ sınırını sağlar.
 :::
 

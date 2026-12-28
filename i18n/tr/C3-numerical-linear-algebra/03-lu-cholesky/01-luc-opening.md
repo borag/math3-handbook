@@ -1,7 +1,7 @@
 ---
 title: Büyüyen bir matris
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/01-luc-opening.md
-source_hash: "5d3a4ce0"
+source_hash: "744d3091"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Ona Wilkinson matrisi diyoruz. @prop:dls-growth-bound içindeki $2^{n - 1}$ sın
 
 ## Çarpanlar
 
-::: theorem thm:luc-wilkinson-matrix (Wilkinson matrisi)
+::: theorem thm:luc-wilkinson-matrix (Wilkinson matrisi) {lean="none: the statement is about the run of elimination with partial pivoting on a matrix of every order, and Mathlib has no Gaussian elimination with pivoting"}
 $W_n$ üzerinde kısmi pivotlamalı yok etme hiçbir satır değişimi yapmaz. $W_n = LU$ ayrışımını verir. Burada $L$'nin köşegeninde 1, köşegenin altında $-1$ vardır. $U$ ise son sütunu dışında birim matristir ve son sütunu $(1, 2, 4, \dots, 2^{n - 1})^{\mathsf T}$'dir. Bu yüzden büyüme çarpanı $\rho_n = 2^{n - 1}$ olur. $V = W_n^{-1}$ tersinin sıfırdan farklı elemanları şunlardır:
 $$ v_{ii} = \tfrac{1}{2} , \quad v_{ij} = -2^{i - j - 1} \ (i < j < n) , \quad v_{in} = -2^{i - n} \ (i < n) , \quad v_{nj} = 2^{-j} \ (j < n) , \quad v_{nn} = 2^{1 - n} , $$
 Öbür elemanlar 0'dır. Dolayısıyla $\lVert W_n \rVert_\infty = n$, $\lVert W_n^{-1} \rVert_\infty = 1$ ve $\kappa_\infty(W_n) = n$ olur.

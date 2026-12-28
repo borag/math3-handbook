@@ -1,7 +1,7 @@
 ---
 title: Spektral yarıçap
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/02-man-spectral-radius.md
-source_hash: "b0ca2eba"
+source_hash: "9d06e8f1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ $\rho(A) = 0.9$ ve $\lVert A \rVert_2 = 2.31$ olan $A = \begin{bmatrix} 0.9 & 2 
 
 $|a| < 1$ olan bir $a$ sayısı için geometrik seri $1/(1 - a) = 1 + a + a^2 + \cdots$ eşitliğini verir. Aynısı matrisler için de geçerlidir.
 
-::: proposition prop:man-neumann (Neumann serisi)
+::: proposition prop:man-neumann (Neumann serisi) {lean="none: Lean proves the Neumann series only when the operator norm of A is below 1. Mathlib has no version under the weaker hypothesis that the spectral radius is below 1"}
 $\rho(A) < 1$ olsun. O zaman $I - A$ tersinirdir ve
 $$ (I - A)^{-1} = \sum_{k=0}^{\infty} A^k , $$ {#eq:man-neumann}
 olur; burada seri eleman eleman yakınsar. Bir operatör normunda $\lVert A \rVert < 1$ ise $\lVert (I - A)^{-1} \rVert \le 1 / (1 - \lVert A \rVert)$ olur.
@@ -77,9 +77,6 @@ olur; burada seri eleman eleman yakınsar. Bir operatör normunda $\lVert A \rVe
 
 ::: proof
 $S_m = I + A + \dots + A^{m-1}$ olsun. O zaman $(I - A) S_m = I - A^m$ olur. $\varepsilon$ ve $\lVert \cdot \rVert_N$ değerlerini @thm:man-gelfand ispatındaki gibi seçin ve $q = \rho(A) + \varepsilon < 1$ alın. Bir $B$ matrisinin her elemanının büyüklüğü, bir $C'$ sabiti için en çok $C' \lVert B \rVert_N$'dir. Dolayısıyla $A^k$'nin her elemanının büyüklüğü en çok $C' q^k$'dir. Geometrik seriyle karşılaştırınca $S_m$, bir $S$ matrisine eleman eleman yakınsar. $A^m \to 0$ olduğundan $(I - A) S_m = I - A^m$ ifadesinin limiti $(I - A) S = I$ olur. Sınır için $\lVert S_m \rVert \le \sum_{k < m} \lVert A \rVert^k \le 1 / (1 - \lVert A \rVert)$ olur ve limitin normu da aynı sınıra uyar.
-:::
-
-::: lean prop:man-neumann
 :::
 
 Seri, bir yinelemenin ne zaman yakınsadığını açıklar. Bir yöntem, $x = Bx + c$ denklemini çözmek için herhangi bir $x_0$'dan başlar ve $x_{k+1} = B x_k + c$ hesaplar. Hata $e_k = x_k - x$ için $e_{k+1} = B e_k$ olur, dolayısıyla $e_k = B^k e_0$ olur. @thm:man-gelfand gereğince yöntem ancak ve ancak $\rho(B) < 1$ ise her başlangıçtan yakınsar ve o zaman $x = (I - B)^{-1} c = \sum_k B^k c$ olur. @exr:man-iteration bunu Jacobi yöntemine uygular.

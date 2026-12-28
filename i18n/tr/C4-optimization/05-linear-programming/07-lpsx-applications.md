@@ -1,7 +1,7 @@
 ---
 title: Oyunlar, ulaştırma ve karmaşıklık
 source: content/C4-optimization/05-linear-programming/07-lpsx-applications.md
-source_hash: "8010310f"
+source_hash: "e4cf8750"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kısım dualite teoremini iki klasik probleme uygular: matris oyunlarına ve 
 
 ::: definition def:lpsx-matrix-game (Matris oyunu)
 $m \times n$ boyutlu bir $P$ matrisi bir **matris oyunu** (matrix game) tanımlar. Satır oyuncusu bir $i$ satırını, sütun oyuncusu bir $j$ sütununu aynı anda seçer ve sütun oyuncusu satır oyuncusuna $P_{ij}$ öder. Satırların olasılıklarından oluşan bir $y \in \Delta_m$ vektörüne satır oyuncusunun bir **karma strateji**si (mixed strategy) denir. Sütun oyuncusunun karma stratejisi ise bir $x \in \Delta_n$ vektörüdür. İki oyuncu da bağımsız olarak karma strateji oynarsa beklenen ödeme $\langle y, Px \rangle$ olur.
+:::
+
+::: lean def:lpsx-matrix-game
 :::
 
 Burada $\Delta_m = \{ y \in \mathbb{R}^m : y \ge 0 , \ \sum_i y_i = 1 \}$, Bölüm 4'teki gibi olasılık vektörlerinin simpleksidir. Sabit bir $y$ için $x \mapsto \langle y, Px \rangle = \langle P^{\mathsf T} y, x \rangle$ fonksiyonu $\Delta_n$ üzerinde doğrusaldır, bu yüzden minimumu bir köşededir: $\min_{x \in \Delta_n} \langle y, Px \rangle = \min_j (P^{\mathsf T} y)_j$. Sütun oyuncusunun bilinen bir $y$'ye en iyi karşılığı saf bir stratejidir. Aynı biçimde $\max_{y \in \Delta_m} \langle y, Px \rangle = \max_i (Px)_i$.
@@ -28,6 +31,9 @@ $$ \begin{aligned} & \text{minimize edin: } s \quad \text{kısıtlar:} \quad s \
 @sec:lpsx-duality kısmındaki tabloya göre ikinci problem birincinin dualidir. Birincinin $m$ tane $\ge$ kısıtına $y_i \ge 0$ dual değişkenleri, eşitliğine de serbest $t$ değişkeni karşılık gelir. $x_j \ge 0$ sütunu $t - (P^{\mathsf T} y)_j \le 0$ kısıtını, serbest $s$ değişkeni ise $\sum_i y_i = 1$ eşitliğini verir. İki problem de olurludur: herhangi bir $x \in \Delta_n$ ve $s = \max_i (Px)_i$ alın, herhangi bir $y \in \Delta_m$ ve $t = \min_j (P^{\mathsf T} y)_j$ alın. Bu yüzden birincinin değeri sonludur ve olurlu her $t$'nin değeriyle alttan sınırlıdır. @thm:lpsx-duality gereğince ikisinin de $s^* = t^* =: v$ olan optimal çözümleri $(x^*, s^*)$ ve $(y^*, t^*)$ vardır ve optimumda $s^* = \max_i (Px^*)_i$ ile $t^* = \min_j (P^{\mathsf T} y^*)_j$ olur. Bu, @eq:lpsx-minimax eşitliğidir. O zaman
 $$ \max_y \min_x \langle y, Px \rangle \ge \min_j (P^{\mathsf T} y^*)_j = v = \max_i (P x^*)_i \ge \min_x \max_y \langle y, Px \rangle , $$
 ve @prop:ldual-minimax-inequality öbür eşitsizliği verir.
+:::
+
+::: lean thm:lpsx-minimax
 :::
 
 @thm:ldual-von-neumann teoremi, yani **minimaks teoremi** (minimax theorem), burada doğrusal programlamayla ispatlanmış olur. $(y^*, x^*)$ ikilisi, @def:ldual-saddle-point tanımındaki gibi $\langle y, Px \rangle$ fonksiyonunun bir eyer noktasıdır. $v$ sayısı oyunun değeridir. Satır oyuncusu $y^*$ oynayarak $v$'yi garanti edebilir, sütun oyuncusu da $x^*$ oynayarak ödemeyi $v$ ile sınırlayabilir.

@@ -1,7 +1,7 @@
 ---
 title: Çözülebilir beşinci dereceden polinomlar
 source: content/A5-galois-theory/09-quintic/05-quin-solvable.md
-source_hash: "b4001dfb"
+source_hash: "7a093879"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,6 +73,7 @@ Galois, asal dereceler için grup adları kullanmayan bir test verdi [@galois184
 
 ::: theorem thm:quin-galois-prime (5. derece için Galois'nın ölçütü) {lean="none: the statement needs Galois's criterion in both directions, and Mathlib proves only one"}
 $f \in \mathbb{Q}[x]$, parçalanma cismi $L$ olan 5. dereceden indirgenemez bir polinom olsun. Aşağıdakiler denktir.
+
 1. $f$, $\mathbb{Q}$ üzerinde köklerle çözülebilirdir.
 2. $f$'nin birbirinden farklı her $\alpha$ ve $\beta$ kökü için $L = \mathbb{Q}(\alpha, \beta)$ olur.
 3. $f$'nin birbirinden farklı bazı $\alpha$ ve $\beta$ kökleri için $L = \mathbb{Q}(\alpha, \beta)$ olur.

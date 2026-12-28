@@ -1,7 +1,7 @@
 ---
 title: Rank-sıfırlık teoremi
 source: content/A1-linear-algebra/06-linear-maps/03-rank-nullity.md
-source_hash: "1dc024b6"
+source_hash: "f2a4f672"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Bir doğrusal dönüşüm bilgi kaybedebilir ve değer kümesinin bir kısmına 
 $T \colon V \to W$ doğrusal olsun ve $\operatorname{im} T$ sonlu boyutlu olsun. Bir **doğrusal dönüşümün rankı** (rank of a linear map), görüntüsünün boyutudur: $\operatorname{rank} T = \dim \operatorname{im} T$.
 :::
 
+::: lean def:rank-of-map
+:::
+
 ::: definition def:nullity (Sıfırlık)
 $T \colon V \to W$ doğrusal olsun ve $\ker T$ sonlu boyutlu olsun. $T$ dönüşümünün **sıfırlık** (nullity) değeri, çekirdeğinin boyutudur: $\dim \ker T$.
+:::
+
+::: lean def:nullity
 :::
 
 Bir $A$ matrisinin dönüşümü için görüntü sütun uzayıdır ve boyutu @alg:pivot-columns-basis gereğince pivot sayısına eşittir. Yani dönüşümün rankı, matrisin @def:rank ile tanımlanan rankıdır ve $\operatorname{rank} A$ gösterimi iki anlamda da aynı şeyi ifade eder. Çekirdek sıfır uzayıdır ve Bölüm 2'deki @thm:rank-nullity gereğince boyutu, temel çözümlerin sayısı olan $n - r$ sayısıdır.
@@ -63,6 +69,9 @@ $V$ ve $W$ sonlu boyutlu olsun ve $T \colon V \to W$ doğrusal olsun. $T$ birebi
 $T$ birebir ise çekirdek @prop:kernel-injective gereğince $\{\mathbf{0}\}$'dır, dolayısıyla @prop:subspace-dimension gereğince $\dim V = \dim \operatorname{im} T \le \dim W$ olur. $T$ örten ise görüntü $W$'dir, dolayısıyla $\dim V = \dim \ker T + \dim W \ge \dim W$ olur.
 :::
 
+::: lean cor:dimension-bounds
+:::
+
 Yani bir doğrusal dönüşüm $\mathbb{R}^3$ uzayını kayıpsız biçimde $\mathbb{R}^2$ içine gönderemez ve $\mathbb{R}^2$ uzayından $\mathbb{R}^3$ uzayını dolduramaz. Matrisler için ilk ifade Bölüm 2'deki @cor:more-unknowns sonucudur: $n > m$ olan $m \times n$ bir matrisin çekirdeği $\{\mathbf{0}\}$'dan farklıdır, bu yüzden $A\mathbf{x} = \mathbf{0}$ denkleminin $\mathbf{0}$'dan farklı bir çözümü vardır. İkinci ifade, bilinmeyenlerden daha çok denklemi olan bir $A\mathbf{x} = \mathbf{b}$ sisteminin bazı $\mathbf{b}$ değerleri için çözümünün olmadığını söyler.
 
 İki boyut eşit olduğunda iki özellik birleşir.
@@ -73,6 +82,9 @@ $V$ ve $W$ aynı sonlu $n$ boyutuna sahip olsun ve $T \colon V \to W$ doğrusal 
 
 ::: proof
 @prop:kernel-injective gereğince $T$ ancak ve ancak $\dim \ker T = 0$ ise birebirdir. @eq:rank-nullity-maps gereğince bu ancak ve ancak $\dim \operatorname{im} T = n$ ise gerçekleşir. $W$ uzayının $n = \dim W$ boyutlu bir alt uzayı, @prop:subspace-dimension gereğince $W$'nin tamamıdır. Dolayısıyla bu ancak ve ancak $T$ örten ise gerçekleşir.
+:::
+
+::: lean cor:injective-iff-surjective
 :::
 
 Bir kare matris için bu şunu söyler: $A\mathbf{x} = \mathbf{b}$ denkleminin her $\mathbf{b}$ için bir çözümü, ancak ve ancak $A\mathbf{x} = \mathbf{0}$ denkleminin tek çözümü $\mathbf{0}$ ise vardır. Bütün sağ taraflar için varlık ile teklik aynı özelliktir. @thm:invertible-matrix bunu tersinirliğin öbür biçimleriyle bir araya getirir.

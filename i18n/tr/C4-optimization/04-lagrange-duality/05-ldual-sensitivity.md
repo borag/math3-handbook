@@ -1,7 +1,7 @@
 ---
 title: Duyarlılık ve fiyatlar
 source: content/C4-optimization/04-lagrange-duality/05-ldual-sensitivity.md
-source_hash: "df401424"
+source_hash: "5c8dfd31"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ p^*(u, v) = \inf \{ f(x) : x \in D , \ g_i(x) \le u_i \text{ şu değerlerin 
 ve kısıtları sağlayan hiçbir $x$ yoksa $p^*(u, v) = +\infty$ alınır. $p^*(0, 0)$ sayısı, problemin $p^*$ değeridir.
 :::
 
+::: lean def:ldual-value-function
+:::
+
 Pozitif bir $u_i$, $g_i \le 0$ kısıtını gevşetir, negatif bir $u_i$ ise sıkılaştırır. $p^*$ fonksiyonu her $u_i$ değişkenine göre azalandır, çünkü daha büyük bir $u$ daha çok noktaya izin verir.
 
 ::: proposition prop:ldual-value-convex (Optimal değer fonksiyonu dışbükeydir)
@@ -22,6 +25,9 @@ $f$ ve $g_i$ dışbükey, $h_j$ afin ise $p^*$, değerleri $\mathbb{R} \cup \{ \
 
 ::: proof
 $p^*(u, v) < s$ ve $p^*(u', v') < s'$ olsun, ayrıca $0 \le \theta \le 1$ olsun. $f(x) < s$ olan ve kısıtları $(u, v)$ ile sağlayan bir $x$, $(u', v')$ için de $f(x') < s'$ olan bir $x'$ seçin. $x_\theta = (1 - \theta) x + \theta x'$ noktası, dışbükeylik gereğince $g_i(x_\theta) \le (1 - \theta) u_i + \theta u'_i$ eşitsizliğini sağlar. $h_j$ afin olduğu için $h_j(x_\theta) = (1 - \theta) v_j + \theta v'_j$ olur. Ayrıca $f(x_\theta) < (1 - \theta) s + \theta s'$ olur. Şimdi $(w, s)$ ve $(w', s')$ epigrafta olsun ve $\varepsilon > 0$ olsun. O zaman $p^*(w) < s + \varepsilon$ ve $p^*(w') < s' + \varepsilon$ olur. Bu yüzden yukarıdaki akıl yürütme, $w_\theta = (1 - \theta) w + \theta w'$ için $p^*(w_\theta) < (1 - \theta) s + \theta s' + \varepsilon$ verir. Bu, her $\varepsilon > 0$ için geçerlidir, dolayısıyla $p^*(w_\theta) \le (1 - \theta) s + \theta s'$ olur.
+:::
+
+::: lean prop:ldual-value-convex
 :::
 
 ::: theorem thm:ldual-sensitivity (Duyarlılık)
@@ -35,6 +41,9 @@ $$ \lambda^*_i = -\frac{\partial p^*}{\partial u_i}(0, 0) , \qquad \nu^*_j = -\f
 $x$, kısıtları $(u, v)$ ile sağlasın. O zaman
 $$ p^* = q(\lambda^*, \nu^*) \le f(x) + \sum_i \lambda^*_i g_i(x) + \sum_j \nu^*_j h_j(x) \le f(x) + \langle \lambda^*, u \rangle + \langle \nu^*, v \rangle , $$
 olur; burada $\lambda^* \ge 0$ ve $g_i(x) \le u_i$ kullanılmıştır. Bu tür $x$'ler üzerinden infimum alın. Türevlerle ilgili ifade @exr:ldual-sensitivity-proof alıştırmasıdır.
+:::
+
+::: lean thm:ldual-sensitivity
 :::
 
 Teorem dışbükeylik istemez, yalnızca bir dual optimal ikiliyle sıfır boşluk ister. @thm:ldual-strong-duality varsayımları altında bu ikili vardır. @eq:ldual-sensitivity eşitsizliği, $-(\lambda^*, \nu^*)$ ikilisinin, problem dışbükeyken dışbükey bir fonksiyon olan $p^*$ fonksiyonunun $(0, 0)$ noktasında @def:cvxf-subgradient anlamında bir alt gradyanı olduğunu söyler. Eşitsizlik, tek bir kısıt hakkında iki global ifade verir.

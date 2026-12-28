@@ -1,7 +1,7 @@
 ---
 title: Karesel ceza yöntemi
 source: content/C4-optimization/09-interior-point/01-ipm-penalty.md
-source_hash: "e01d696c"
+source_hash: "d35b74f6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Yalnızca eşitlik kısıtları olan @eq:kkt-problem problemini ele alalım: $h(
 $\rho > 0$ için problemin karesel ceza fonksiyonu şudur:
 $$ P_\rho(x) = f(x) + \frac{\rho}{2} \lVert h(x) \rVert^2 . $$ {#eq:ipm-penalty}
 Artan bir $\rho$ değerleri dizisi için $P_\rho$ fonksiyonunu, her seferinde bir önceki minimum noktasından başlayarak minimize eden yönteme **karesel ceza yöntemi** (quadratic penalty method) denir. Bir $g_i(x) \le 0$ eşitsizliği $\frac{\rho}{2} \max(0, g_i(x))^2$ terimini ekler.
+:::
+
+::: lean def:ipm-quadratic-penalty
 :::
 
 ::: algorithm alg:ipm-penalty (Karesel ceza yöntemi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
@@ -34,6 +37,7 @@ $x^2 + y^2$ fonksiyonunun $x + y = 1$ kısıtıyla ceza fonksiyonunun, $\rho = 1
 
 ::: theorem thm:ipm-penalty-convergence (Ceza yönteminin yakınsaması) {lean="none: Mathlib has no convergence results for penalty methods, and the proof of all three parts is long"}
 $f$ ve $h$ sürekli olsun ve $x^*$, $\{ h = 0 \}$ kümesinde $f$ fonksiyonunun bir global minimum noktası olsun. $0 < \rho_0 < \rho_1 < \dots$ ve $\rho_k \to \infty$ olsun, $x_k$ da $P_{\rho_k}$ fonksiyonunun bir global minimum noktası olsun.
+
 1. $P_{\rho_k}(x_k)$ ve $f(x_k)$ değerleri $k$ arttıkça artar, en çok $f(x^*)$ kadardır ve $\lVert h(x_k) \rVert$ azalır.
 2. $(x_k)$ dizisinin her yığılma noktası, $\{ h = 0 \}$ kümesinde $f$ fonksiyonunun bir global minimum noktasıdır.
 :::
@@ -79,6 +83,9 @@ $$ f(x) + \rho \Big( \sum_{j=1}^p \lvert h_j(x) \rvert + \sum_{i=1}^m \max(0, g_
 Bu bir **kesin ceza fonksiyonu**dur (exact penalty function): @prop:ipm-exact-penalty gereğince, sonlu bir $\rho$ problemin bir çözümünü bu fonksiyonun bir minimum noktası yapar.
 :::
 
+::: lean def:ipm-exact-penalty
+:::
+
 ::: proposition prop:ipm-exact-penalty (Sonlu bir ceza kesindir)
 $f$ dışbükey olsun, $h(x) = Ax - b$ olsun ve $x^*$, $h(x^*) = 0$ olacak biçimde $f + \langle \nu^*, h \rangle$ Lagrange fonksiyonunu minimize etsin. $\rho \ge \lVert \nu^* \rVert_\infty$ ise $x^*$, $f + \rho \lVert h \rVert_1$ fonksiyonunu minimize eder. $\rho > \lVert \nu^* \rVert_\infty$ ise $f + \rho \lVert h \rVert_1$ fonksiyonunun her minimum noktası olurludur, dolayısıyla problemi çözer.
 :::
@@ -87,6 +94,9 @@ $f$ dışbükey olsun, $h(x) = Ax - b$ olsun ve $x^*$, $h(x^*) = 0$ olacak biçi
 Her $x$ için $f(x) + \langle \nu^*, h(x) \rangle \ge f(x^*)$ ve $\lvert \langle \nu^*, h(x) \rangle \rvert \le \lVert \nu^* \rVert_\infty \lVert h(x) \rVert_1$ olur. Bu yüzden şu elde edilir:
 $$ f(x) + \rho \lVert h(x) \rVert_1 \ge f(x^*) + (\rho - \lVert \nu^* \rVert_\infty) \lVert h(x) \rVert_1 \ge f(x^*) . $$
 $\rho > \lVert \nu^* \rVert_\infty$ ve $h(x) \ne 0$ ise ortadaki terim $f(x^*)$ değerinden büyüktür, dolayısıyla $x$ bir minimum noktası değildir.
+:::
+
+::: lean prop:ipm-exact-penalty
 :::
 
 Örnekte $\nu^* = -1$'dir. $\rho < 1$ için $x^2 + y^2 + \rho \lvert x + y - 1 \rvert$ fonksiyonunun minimum noktası $(\frac\rho2, \frac\rho2)$ noktasıdır, $\rho \ge 1$ için ise çözüm olan $(\frac12, \frac12)$ noktasıdır. Bunun bedeli, çözümde Newton yönteminin uygulanamadığı bir kırılmadır. Sonraki kısım pürüzsüz cezayı korur ve ispattaki çarpan terimini ekler.

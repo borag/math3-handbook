@@ -1,7 +1,7 @@
 ---
 title: "KAM teoremi"
 source: content/C8-classical-mechanics/11-perturbation-kam/05-kam-theorem.md
-source_hash: "b814d9ef"
+source_hash: "94734d00"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Teorem etkilere değil, frekanslara tutunur. İyi bir frekans vektörünü sabit
 ::: definition def:kam-nondegenerate (Kolmogorov'un dejenere olmama koşulu)
 İntegrallenebilir $H_0(I)$ Hamilton fonksiyonu aşağıdaki koşulu sağlıyorsa $D$ üzerinde **Kolmogorov'un dejenere olmama koşulu**nu (Kolmogorov nondegeneracy condition) sağlar:
 $$ \det\frac{\partial^2H_0}{\partial I^2}(I) \ne 0 \qquad \text{şunların hepsi için: } I \in D . $$ {#eq:kam-nondegenerate}
+:::
+
+::: lean def:kam-nondegenerate
 :::
 
 Matris, $\nu = \partial H_0/\partial I$ frekans dönüşümünün türevidir. Demek ki @thm:inverse-function gereğince dönüşüm bir yerel difeomorfizmadır ve her frekans vektörünün yakınında bir tora ait olan Diofant vektörler vardır.

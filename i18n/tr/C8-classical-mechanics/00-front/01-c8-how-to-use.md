@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/C8-classical-mechanics/00-front/01-c8-how-to-use.md
-source_hash: "059c4fc7"
+source_hash: "0a586d98"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Her bölüm aynı parçalardan oluşur.
 
 Birkaç teorem ispatsız ifade edilir, çünkü ispatları bu kitabın içerebileceğinden fazlasını gerektirir. Bölüm 8'deki Darboux teoremi ve Bölüm 11'deki KAM teoremi bunların arasındadır. Bölüm 8, Darboux teoreminin doğrusal ve düzlemsel durumlarını ispatlar. Metin bu teoremlerin her birini işaretler, ispatının nerede bulunacağını söyler ve teoremi bir örnek sistem üzerinde kontrol eder.
 
-Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Bölüm 12 onun nasıl okunacağını öğretir. Lean kütüphanesi Mathlib'de simplektik matris grubu, diferansiyel denklemlerin akışları, manifoldlar üzerinde integral eğrileri ve Lie parantezleri, Lie grupları ve bir ölçüyü koruyan dönüşümler için Poincaré geri dönüşü vardır. Lagrange ya da Hamilton mekaniği, simplektik bir manifold üzerindeki fonksiyonların Poisson parantezi, Noether teoremi ve Liouville-Arnold teoremi yoktur. Bu yüzden bu kitabın Lean alıştırmaları matrislerle, türevlerle ve integrallerle çalışır.
+Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Kısım 1.6'dan başlayarak onun nasıl okunacağını öğretir. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Lean kütüphanesi Mathlib'de simplektik matris grubu, diferansiyel denklemlerin akışları, manifoldlar üzerinde integral eğrileri ve Lie parantezleri, Lie grupları ve bir ölçüyü koruyan dönüşümler için Poincaré geri dönüşü vardır. Lagrange ya da Hamilton mekaniği, simplektik bir manifold üzerindeki fonksiyonların Poisson parantezi, Noether teoremi ve Liouville-Arnold teoremi yoktur. Bu yüzden bu kitabın Lean alıştırmaları matrislerle, türevlerle ve integrallerle çalışır.
 
 ## Nasıl okunmalı
 

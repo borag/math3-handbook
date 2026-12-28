@@ -1,7 +1,7 @@
 ---
 title: Yörüngelerle saymak
 source: content/A3-groups/04-group-actions/06-act-counting.md
-source_hash: "718fbd98"
+source_hash: "930ca3bd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ |X / G| = \frac{1}{|G|} \sum_{g \in G} |X^g| . $$ {#eq:act-burnside}
 $F = \{ (g, x) \in G \times X : g \cdot x = x \}$ olsun. Sabit bir $g$ için $|X^g|$ ikili vardır, dolayısıyla $|F| = \sum_g |X^g|$ olur. Sabit bir $x$ için $|G_x|$ ikili vardır, dolayısıyla
 $$ |F| = \sum_{x \in X} |G_x| = \sum_{x \in X} \frac{|G|}{|G \cdot x|} . $$
 Son toplamı yörüngelere göre ayırın. Bir $O$ yörüngesinde $|O|$ nokta vardır ve her birinde $|G \cdot x| = |O|$ olur, bu yüzden yörünge toplama $|G|$ katar. Böylece $|F| = |G| \cdot |X / G|$ olur. $|G|$'ye bölün.
+:::
+
+::: lean thm:act-burnside
 :::
 
 Burada $X/G$, yörüngelerin kümesini gösterir. Lemma, zor bir sayımı (yörüngeleri) kolay sayımlarla (her elemanın sabit noktalarıyla) değiştirir. Aynı eşlenik sınıfındaki elemanların sabit nokta sayısı da aynıdır, çünkü $X^{hgh^{-1}} = h \cdot X^g$ olur. Böylece her sınıf için bir kez sayarsınız.

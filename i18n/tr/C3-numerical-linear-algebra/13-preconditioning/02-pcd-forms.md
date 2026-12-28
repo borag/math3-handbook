@@ -1,7 +1,7 @@
 ---
 title: Ön koşullandırmanın üç yolu
 source: content/C3-numerical-linear-algebra/13-preconditioning/02-pcd-forms.md
-source_hash: "c481911e"
+source_hash: "4501093e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ C1, simetrik pozitif tanımlı bir $A$ için bir ön koşullandırıcı tanımla
 
 ## Başka bir iç çarpımda CG olarak PCG
 
-::: proposition prop:pcd-pcg (PCG neyi en küçük yapar)
+::: proposition prop:pcd-pcg (PCG neyi en küçük yapar) {lean="none: the statement is about the iterates of the PCG recurrence, and the CG iteration is not modelled in Lean"}
 $A$ ve $M$ simetrik pozitif tanımlı olsun. $x_k$, $r_k$, $\alpha_k$ ve $\beta_k$, $x_0 = 0$ ile @eq:itm-pcg PCG indirgeme bağıntısından gelsin.
 
 1. $x_k$, $x \in \mathcal{K}_k(M^{-1} A, M^{-1} b)$ üzerinde $\lVert x^{*} - x \rVert_A$ değerini en küçük yapar.
@@ -76,9 +76,12 @@ Simetrik olmayan bir $A$ için simetrik tutulacak bir $\hat{A}$ yoktur ve $M$ ü
 $A$ ve $M = M_1 M_2$ tersinir olsun. Bir Krylov yöntemini $M^{-1} A x = M^{-1} b$ denklemine uygulamaya **soldan ön koşullandırma** (left preconditioning) denir. Yöntemi $A M^{-1} u = b$ denklemine uygulayıp $x = M^{-1} u$ döndürmeye **sağdan ön koşullandırma** (right preconditioning) denir. Yöntemi $M_1^{-1} A M_2^{-1} u = M_1^{-1} b$ denklemine uygulayıp $x = M_2^{-1} u$ döndürmeye **parçalanmış ön koşullandırma** (split preconditioning) denir.
 :::
 
+::: lean def:pcd-split
+:::
+
 Soldan ve sağdan, parçalanmış biçimin sırasıyla $M_2 = I$ ve $M_1 = I$ durumlarıdır. PCG, $M_1 = C$ ve $M_2 = C^{\mathsf T}$ olan parçalanmış biçimdir. Simetrik bir $A$'yı simetrik tutan biçim budur (@exr:pcd-split-symmetric). $M^{-1} A$, $A M^{-1}$ ve $M_1^{-1} A M_2^{-1}$ matrislerinin üçü de benzerdir, bu yüzden özdeğerleri ortaktır. Bunlar üzerinde GMRES yine de aynı yöntem değildir.
 
-::: proposition prop:pcd-left-right-norms (GMRES neyi en küçük yapar)
+::: proposition prop:pcd-left-right-norms (GMRES neyi en küçük yapar) {lean="none: the statement compares the iterates of GMRES on the three systems mapped back to x, a change of variables in the Krylov spaces that is not done here"}
 @def:pcd-split içindeki her biçimde GMRES'i $u_0 = 0$ ile çalıştırın ve $x_k$, $x$'e geri taşınmış $k$. yaklaşık çözüm olsun. Üç biçimde de $x_k$, $\mathcal{K}_k(M^{-1} A, M^{-1} b)$ içindedir. Soldan ön koşullandırma bu uzayda $\lVert M^{-1} (b - A x) \rVert_2$ değerini en küçük yapar. Sağdan ön koşullandırma $\lVert b - A x \rVert_2$ değerini en küçük yapar. Parçalanmış ön koşullandırma $\lVert M_1^{-1} (b - A x) \rVert_2$ değerini en küçük yapar.
 :::
 
@@ -94,7 +97,7 @@ Demek ki üç biçim aynı uzayı tarar ve yalnızca normda ayrılır. GMRES iç
 
 Sağdan ön koşullandırmanın bir kullanımı daha vardır. Sağdan ön koşullandırmalı GMRES'te Arnoldi süreci $A M^{-1}$ üzerinde çalışır ve yaklaşık çözüm $x_k = M^{-1} V_k y_k$ olur. Saad, bunun yerine $z_j = M^{-1} v_j$ vektörlerini saklayıp ön koşullandırıcının $j$ ile değişmesine izin verilebileceğini fark etti [@saad1993].
 
-::: definition def:pcd-flexible-gmres (Esnek GMRES)
+::: definition def:pcd-flexible-gmres (Esnek GMRES) {lean="none: a definition of an algorithm by a change of the Arnoldi process, and Mathlib has no Arnoldi process"}
 $M_1, M_2, \dots$ tersinir olsun. $z_j = M_j^{-1} v_j$ vektörünü hesaplayan ve $A z_j$ vektörünü Arnoldi'deki gibi $v_1, \dots, v_j$ vektörlerine karşı ortogonalleştiren yönteme **esnek GMRES** (flexible GMRES) denir. Bu, $Z_k = [z_1, \dots, z_k]$ ile $A Z_k = V_{k + 1} \tilde{H}_k$ verir. $x_k = Z_k y_k$ alınır; burada $y_k$, $\lVert \beta e_1 - \tilde{H}_k y \rVert_2$ değerini en küçük yapar ve $\beta = \lVert b \rVert_2$'dir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Stokastik gradyan inişi"
 source: content/C4-optimization/11-stochastic-gradient/02-sgd-method.md
-source_hash: "de1e98e9"
+source_hash: "6b095293"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Gradyan inişi $-\nabla f(x_k)$ boyunca adım atar. Stokastik yöntem ise rastge
 ::: definition def:sgd-method (Stokastik gradyan inişi)
 $f$, @eq:sgd-finite-sum biçiminde sonlu bir toplam olsun. Bir $x_0$ noktasından, önceden sabitlenmiş $\alpha_0, \alpha_1, \dots > 0$ adımlarıyla başlayan ve her $k = 0, 1, 2, \dots$ adımında $\{1, \dots, n\}$ kümesinden, önceki indislerden bağımsız olarak, düzgün dağılımla bir $i_k$ indisi çekip aşağıdaki güncellemeyi yapan yönteme **stokastik gradyan inişi** (stochastic gradient descent) ya da SGD denir:
 $$ x_{k+1} = x_k - \alpha_k \nabla f_{i_k}(x_k) . $$ {#eq:sgd-step}
+:::
+
+::: lean def:sgd-method
 :::
 
 ::: algorithm alg:sgd-basic (Stokastik gradyan inişi) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}
@@ -85,6 +88,9 @@ Adımlar ne kadar hızlı azalabilir? Robbins ve Monro bunu 1951'de, gürültüy
 ::: definition def:sgd-robbins-monro (Robbins-Monro koşulları)
 $\alpha_k > 0$ adımları için aşağıdaki iki koşula **Robbins-Monro koşulları** (Robbins-Monro conditions) denir:
 $$ \sum_{k=0}^\infty \alpha_k = \infty \quad \text{ve} \quad \sum_{k=0}^\infty \alpha_k^2 < \infty . $$ {#eq:sgd-robbins-monro}
+:::
+
+::: lean def:sgd-robbins-monro
 :::
 
 Birinci koşul yinelemelerin istenen uzaklığa gidebilmesini sağlar, böylece başlangıç unutulur: ortalama örneğinde $\prod_k (1 - \alpha_k)^2 \to 0$ olur. İkincisi toplam gürültüyü sonlu tutar: gürültü $k$ numaralı adımda hataya $\alpha_k^2 \sigma^2$ ekler. Robbins ve Monro, yöntemlerinin @eq:sgd-robbins-monro koşulları ve fonksiyon üzerindeki sınırlar altında karesel ortalamada yakınsadığını ispatladı. Ortalama örneğinde bu, @prop:sgd-mean-example ispatındaki yinelemeli bağıntıdan çıkar ve @exr:sgd-robbins-monro-paper bunu ister.

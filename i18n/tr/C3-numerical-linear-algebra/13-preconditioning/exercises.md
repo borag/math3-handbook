@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/C3-numerical-linear-algebra/13-preconditioning/exercises.md
-source_hash: "fea6fded"
+source_hash: "e27d8756"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Benzi'nin ön koşullandırma teknikleri üzerine derlemesini okuyun. Bu bölüm
 
 ::: exercise exr:pcd-lean {level=2 lean=true}
 Lean ve Mathlib ile $\varphi = (1 + \sqrt{5})/2$ sayısının $\varphi^{2} - \varphi - 1 = 0$ eşitliğini sağladığını, dolayısıyla @thm:pcd-saddle-three teoremindeki bir özdeğer olduğunu ispatlayın. `Real.sq_sqrt` ve `ring` kullanın.
+:::
+
+::: lean exr:pcd-lean
 :::
 
 ## Konuşalım

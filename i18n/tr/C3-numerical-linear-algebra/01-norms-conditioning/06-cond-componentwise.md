@@ -1,7 +1,7 @@
 ---
 title: Bileşen bazında koşullanma
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/06-cond-componentwise.md
-source_hash: "80193e74"
+source_hash: "ac8cab2d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $A$'nın **Skeel koşul sayısı** (Skeel's condition number) ise şudur:
 $$ \operatorname{cond}(A) = \lVert\, |A^{-1}| \, |A| \,\rVert_\infty . $$ {#eq:cond-skeel}
 :::
 
+::: lean def:cond-skeel
+:::
+
 Bu sayılarla yukarıdaki eşitsizlik $\lVert \Delta x \rVert_\infty \le \varepsilon ( 2 \operatorname{cond}(A, x) \lVert x \rVert_\infty + \operatorname{cond}(A) \lVert \Delta x \rVert_\infty )$ verir. Bu yüzden $\varepsilon \operatorname{cond}(A) < 1$ için şu eşitsizlik elde edilir:
 $$ \frac{\lVert \Delta x \rVert_\infty}{\lVert x \rVert_\infty} \le \frac{2 \varepsilon \operatorname{cond}(A, x)}{1 - \varepsilon \operatorname{cond}(A)} . $$ {#eq:cond-componentwise-bound}
 Bu, @eq:cond-componentwise-change değişimleri için @eq:cond-perturbation eşitsizliğinin benzeridir ve 2 çarpanı farkıyla keskindir [@higham2002, Kısım 7.2].
@@ -47,7 +50,7 @@ $$ \operatorname{cond}(DA) = \lVert\, |A^{-1}| \, |D^{-1}| \, |D| \, |A| \,\rVer
 
 $\kappa_\infty(DA)$ fonksiyonu $D$'ye bağlıdır ve @eq:cond-order ile @eq:cond-row-scaling gereğince hiçbir zaman $\operatorname{cond}(A)$'nın altına inmez. Bauer, en iyi $D$'nin bu değere ulaştığını göstermiştir [@bauer1963].
 
-::: theorem thm:cond-bauer-scaling (Satır ölçeklemesi için Bauer teoremi)
+::: theorem thm:cond-bauer-scaling (Satır ölçeklemesi için Bauer teoremi) {lean="none: the minimum over all diagonal scalings needs the infinity norm of DA as a maximum of row sums, and Mathlib has no row scaling"}
 $A$ tersinir olsun. Tersinir her köşegen $D$ matrisi için $\kappa_\infty(DA) \ge \operatorname{cond}(A)$ olur. $D = \operatorname{diag}(d_1, \dots, d_n)$ ve $d_i = 1/(|A| e)_i$ için eşitlik sağlanır. Bu seçim $A$'nın her satırını 1-normu 1 olacak biçimde ölçekler. Yani
 $$ \operatorname{cond}(A) = \min_D \kappa_\infty(DA) . $$ {#eq:cond-bauer}
 :::

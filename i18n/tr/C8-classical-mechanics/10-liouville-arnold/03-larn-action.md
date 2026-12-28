@@ -1,7 +1,7 @@
 ---
 title: '$\mathbb{R}^n$''nin bir grup etkisi'
 source: content/C8-classical-mechanics/10-liouville-arnold/03-larn-action.md
-source_hash: "0c4c7a7b"
+source_hash: "a0442b58"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,12 +21,18 @@ $$ g^\tau \circ g^\sigma = (g_1^{\tau_1} \circ g_1^{\sigma_1}) \circ \dots \circ
 Her çarpan başa alınabilir. Demek ki $\tau \mapsto g^\tau(x)$'in $e_i$ yönündeki türevi $X_i(g^\tau(x))$'tir ve zincir kuralı gereğince $\frac{d}{ds}g^{sa}(x) = \sum_ia_iX_i(g^{sa}(x))$'tir.
 :::
 
+::: lean prop:larn-action
+:::
+
 Bir $x_0 \in Y$ noktasını sabit tutun. Yörünge dönüşümü şudur:
 $$ \Theta \colon \mathbb{R}^n \to Y , \qquad \Theta(\tau) = g^\tau(x_0) , \qquad d\Theta_\tau(e_i) = X_i(\Theta(\tau)) . $$ {#eq:larn-orbit-map}
 Diferansiyeli bir tabanı bir tabana götürür. Haritalarda @thm:inverse-function gereğince $\Theta$ bir [[local-diffeomorphism|yerel difeomorfizmadır]].
 
 ::: lemma lem:larn-open-orbit (Bir tek yörünge)
 Etki geçişlidir: $\Theta$ örtendir.
+:::
+
+::: lean lem:larn-open-orbit
 :::
 
 Bunu @exr:larn-open-orbit alıştırmasında ispatlarsınız. Düşünce kısadır. Yörünge dönüşümü bir yerel difeomorfizma olduğundan her yörünge açıktır. Bir yörüngenin tümleyeni öteki yörüngelerin bir birleşimidir, dolayısıyla o da açıktır. Bağlantılı bir manifold, boş olmayan ayrık iki açık kümenin birleşimi değildir.

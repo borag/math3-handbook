@@ -1,7 +1,7 @@
 ---
 title: Güçlü dualite
 source: content/C4-optimization/04-lagrange-duality/04-ldual-strong.md
-source_hash: "deb7d82d"
+source_hash: "2858468a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $$ f(x^*) = q(\lambda^*, \nu^*) \le \mathcal{L}(x^*, \lambda^*, \nu^*) = f(x^*) 
 Dolayısıyla $\sum_i \lambda^*_i g_i(x^*) = 0$ olur. Bu, terim terim tamamlayıcı gevşekliği verir ve $x^*$, $\mathcal{L}(\cdot, \lambda^*, \nu^*)$ fonksiyonunu $\mathbb{R}^n$ üzerinde minimize eder. Fermat kuralı gereğince gradyanı $x^*$ noktasında $0$'dır. Olurluluk ve $\lambda^* \ge 0$ varsayımdan gelir. Madde 2 için: @thm:kkt-sufficient ispatı, $x^*$ noktasının $\mathcal{L}(\cdot, \lambda^*, \nu^*)$ fonksiyonunu $f(x^*)$ değeriyle minimize ettiğini göstermişti. Böylece $q(\lambda^*, \nu^*) = f(x^*)$ olur ve @cor:ldual-certificate ispatı tamamlar.
 :::
 
+::: lean prop:ldual-kkt-gap
+:::
+
 Demek ki bir Slater noktası olan dışbükey ve türevlenebilir bir problem için aynı şeyi söylemenin üç yolu vardır. $x^*$ noktası ve $(\lambda^*, \nu^*)$ ikilisi KKT koşullarını sağlar. Lagrange fonksiyonunun bir eyer noktasını oluştururlar. Primal ve dual problemi boşluk olmadan çözerler. Bölüm 9 ve 10, bu üçünün her biri üzerine yöntemler kurar.
 
 ## Boşluğun pozitif olduğu durumlar
@@ -68,6 +71,9 @@ Dışbükeylik ya da bir Slater noktası olmadan boşluk pozitif olabilir.
 $$ q(\lambda) = \inf_x \big( (x^2 - 1)^2 + (\lambda - 2) x \big) \le \min \big( \lambda - 2, \ 2 - \lambda \big) = -\lvert \lambda - 2 \rvert , $$
 burada eşitsizlik $x = 1$ ve $x = -1$ alınarak elde edilir. $\lambda = 2$ için $(x^2 - 1)^2$ fonksiyonunun infimumu $0$'dır. Bu yüzden $d^* = q(2) = 0$ olur.
 2. $x^2 / y$ fonksiyonu, $x^2$'nin perspektifi olarak $D$ üzerinde dışbükeydir (@prop:cvxf-perspective). Olurlu bir noktada $x = 0$ olur, dolayısıyla $p^* = e^0 = 1$ olur. $\lambda \ge 0$ için $x = t$ ve $y = t^3$ alın ve $t \to \infty$ olsun. O zaman $e^{-t} + \lambda / t \to 0$ olur ve Lagrange fonksiyonu pozitiftir, dolayısıyla $q(\lambda) = 0$ ve $d^* = 0$ olur.
+:::
+
+::: lean prop:ldual-positive-gap
 :::
 
 @fig:ldual-gap içindeki resim birinci problemi gösterir. $\mathcal{G}$ kümesi, burada $(x, f(x))$ ikililerinin kümesi, dışbükey değildir ve en iyi doğru ona eksenin iki yanındaki iki noktada değer. İkinci problemde $\mathcal{G}$ kümesi dışbükeydir ama tanım kümesinin hiçbir noktasında $x^2 / y < 0$ değildir. $\mathcal{G}$ kümesi eksenin soluna uzanmaz ve ayıran doğru düşeydir.

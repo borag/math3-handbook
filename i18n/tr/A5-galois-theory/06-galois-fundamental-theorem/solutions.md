@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/A5-galois-theory/06-galois-fundamental-theorem/solutions.md
-source_hash: "2f72e41b"
+source_hash: "e5e16bbe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -172,6 +172,7 @@ $M$, $L$'nin üreteçlerinin ayrılabilir olan farklı minimal polinomlarının 
 1. $\sigma \in \operatorname{Gal}(f)$ ve $\pi = \pi_\sigma$ olsun. $P(\alpha_1, \dots, \alpha_n) = 0$ ise $\sigma$'yı uygulayın. $\sigma$, $P$'nin katsayılarını sabit bırakır, bu yüzden $0 = \sigma(P(\alpha_1, \dots, \alpha_n)) = P(\alpha_{\pi(1)}, \dots, \alpha_{\pi(n)})$. Yani $\pi$ kabul edilebilirdir.
 
 Tersine, $\pi$ kabul edilebilir olsun. $\alpha_i$'ler cebirsel olduğundan, $L = K(\alpha_1, \dots, \alpha_n)$ cisminin her elemanı $K$ üzerinde bir $Q$ polinomu için $Q(\alpha_1, \dots, \alpha_n)$ biçimindedir. $\sigma(Q(\alpha_1, \dots, \alpha_n)) = Q(\alpha_{\pi(1)}, \dots, \alpha_{\pi(n)})$ tanımlayın. $Q(\alpha) = Q'(\alpha)$ ise $P = Q - Q'$ bir bağıntıdır, bu yüzden $Q(\alpha_\pi) = Q'(\alpha_\pi)$ olur ve $\sigma$ iyi tanımlıdır. Toplamları ve çarpımları korur ve $K$'yı sabit bırakır, yani $K$ üzerinde bir $L \to L$ cisim homomorfizmasıdır. Birebirdir ve $L$, $K$ üzerinde sonlu boyutludur, bu yüzden örtendir. Demek ki $\sigma \in \operatorname{Gal}(f)$ ve $\sigma(\alpha_i) = \alpha_{\pi(i)}$, yani $\pi = \pi_\sigma$.
+
 2. $a = Q(\alpha_1, \dots, \alpha_n)$ olsun ve her kabul edilebilir $\pi$ için $Q(\alpha_{\pi(1)}, \dots, \alpha_{\pi(n)}) = a$ olduğunu varsayın. Madde 1'e göre her $\sigma \in G = \operatorname{Gal}(f)$ için $\sigma(a) = a$'dır. $L$, ayrılabilir $f$'nin parçalanma cismi olduğundan @thm:ftgt-galois-equiv teoreminin (d) koşulu $L^G = K$ verir, yani $a \in K$.
 :::
 

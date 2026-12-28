@@ -1,7 +1,7 @@
 ---
 title: Doğru araması
 source: content/C4-optimization/06-gradient-descent/05-gdes-line-search.md
-source_hash: "39a7dd38"
+source_hash: "36f4db22"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Bu çarpan, @prop:gdes-optimal-step içindeki $2/(\mu + L)$ en iyi sabit adımı
 $d$, $f$'nin $x$ noktasındaki bir iniş yönü olsun (@def:gdes-descent-direction) ve $c \in (0, 1)$ olsun. Bir $t > 0$ adımı, şu durumda **Armijo koşulu**nu (Armijo condition) sağlar:
 $$ f(x + t d) \le f(x) + c \, t \, \langle \nabla f(x), d \rangle . $$ {#eq:gdes-armijo}
 $g = \nabla f(x)$ olmak üzere $d = -g$ yönü için koşul $f(x - t g) \le f(x) - c \, t \lVert g \rVert^2$ olur.
+:::
+
+::: lean def:gdes-armijo
 :::
 
 Koşula yeterli azalma koşulu da denir. $\varphi(t) = f(x + t d)$ ile koşul, $\varphi$'nin grafiğinin $(0, \varphi(0))$ noktasından geçen ve eğimi $c \varphi'(0)$ olan, teğetten daha az dik doğrunun altında kalmasını ister. $\varphi(t) = \varphi(0) + t \varphi'(0) + o(t)$ ve $\varphi'(0) < c \varphi'(0)$ olduğundan, koşul bütün küçük $t > 0$ için sağlanır. @fig:gdes-armijo içindeki resim bunu gösterir.
@@ -88,6 +91,9 @@ $c = \frac12$ için sınır $t \ge \min(t_0, \beta/L)$ olur.
 ::: proof
 1. @prop:gdes-one-step gereğince $f(x - t g) \le f(x) - t (1 - Lt/2) \lVert g \rVert^2$ olur. $t \le 2(1 - c)/L$ ise $Lt/2 \le 1 - c$ olur, yani $1 - Lt/2 \ge c$ ve Armijo koşulu sağlanır.
 2. Algoritma $t_0, \beta t_0, \beta^2 t_0, \dots$ adımlarını dener. $\beta^j t_0 \to 0$ olduğundan denemelerden biri en çok $2(1 - c)/L$ olur ve madde 1 gereğince döngü o denemede ya da daha önce durur. $t_0$ kabul edilirse sınır sağlanır. Aksi hâlde $j \ge 1$ için $t = \beta^j t_0$ kabul edilir ve ondan önceki $t/\beta$ denemesi başarısız olmuştur. Madde 1 gereğince $t/\beta > 2(1 - c)/L$ olur, yani $t > 2 \beta (1 - c)/L$.
+:::
+
+::: lean prop:gdes-armijo-step-bound
 :::
 
 Kabul edilen adım $2/L$'den uzun olabilir, çünkü gerçek ışın boyunca eğrilik $L$'den çok daha az olabilir. $\kappa = 10$ olan vadide $(10, 1)$ noktasından başlanınca, $t_0 = 1$ ve $\beta = c = \frac12$ ile adımlar $0.125, 0.5, 0.0625$ örüntüsünü tekrarlar ve hepsi en az $\beta/L = 0.05$'tir (`TestBacktracking`). Değer $k = 18$'de $10^{-3}$'ün altına düşer; sabit $1/L$ adımıyla bu $52$ adım sürer.

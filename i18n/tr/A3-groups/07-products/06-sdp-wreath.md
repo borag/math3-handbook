@@ -1,7 +1,7 @@
 ---
 title: Çelenk çarpımlar
 source: content/A3-groups/07-products/06-sdp-wreath.md
-source_hash: "b96e1045"
+source_hash: "408653f9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ G \wr H = G^n \rtimes_\varphi H , $$
 burada $\varphi$, @eq:sdp-shuffle ile verilir.
 :::
 
+::: lean def:sdp-wreath
+:::
+
 @thm:sdp-semidirect-group gereğince $G \wr H$, mertebesi $|G|^n \, |H|$ olan bir gruptur. $G^n$ bu grubun normal alt grubudur ve tümleyeni $H$'dir. Çarpımı şöyledir:
 $$ (g, \sigma)(g', \tau) = (g \, \varphi_\sigma(g'), \ \sigma\tau) . $$
 $(g, \sigma)$ elemanını bir tarif gibi okuyun: önce $n$ kopyayı $\sigma$ boyunca taşıyın, sonra $i$ yerindeki kopyaya $g_i$ ile etki edin. $G$ bir $X$ kümesi üzerinde etki ediyorsa $G \wr H$, $X$'in $n$ kopyası üzerinde bu biçimde etki eder. Bu kuralın bir etki olduğunu @exr:sdp-wreath-action ile kontrol edebilirsiniz.
@@ -32,8 +35,9 @@ $(g, \sigma)$ elemanını bir tarif gibi okuyun: önce $n$ kopyayı $\sigma$ boy
 $n = 2$ için sekiz işaretli permütasyon matrisi. Her biri $e_1$'in görüntüsüyle (düz çizgi) ve $e_2$'nin görüntüsüyle (kesikli çizgi) çizilmiştir. Üst satır eksenleri korur ve işaretleri değiştirir. Alt satır eksenleri birbiriyle değiştirir. Bunlar karenin 8 simetrisidir.
 :::
 
-::: proposition prop:sdp-hyperoctahedral-order (Küpün simetrileri)
+::: proposition prop:sdp-hyperoctahedral-order (Küpün simetrileri) {lean="none: Lean proves only the order 2^n n! of B_n, which is one step of the proposition. The symmetries of the cube and the wreath product are not formalized"}
 $C = [-1, 1]^n$, $\mathbb{R}^n$ içindeki küp olsun.
+
 1. Bir $A$ ortogonal matrisi için ancak ve ancak $A \in B_n$ ise $A(C) = C$ olur.
 2. $B_n \cong \mathbb{Z}/2 \wr S_n$ ve dolayısıyla $|B_n| = 2^n \, n!$.
 :::

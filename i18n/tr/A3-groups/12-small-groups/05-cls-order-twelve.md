@@ -1,7 +1,7 @@
 ---
 title: 12. mertebe
 source: content/A3-groups/12-small-groups/05-cls-order-twelve.md
-source_hash: "0e1c5e55"
+source_hash: "5006981d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ reviewed_by: ""
 
 ::: definition def:cls-dicyclic (Disiklik grup)
 $\varphi_1(x) = -x$ olmak üzere $\mathbb{Z}/3 \rtimes_\varphi \mathbb{Z}/4$ yarı direkt çarpımına **disiklik grup** (dicyclic group) denir ve $\mathrm{Dic}_3$ ile gösterilir. Bu grupta $b = (1, 0)$ elemanının mertebesi 3, $y = (0, 1)$ elemanının mertebesi 4'tür ve $y b y^{-1} = b^{-1}$ olur. Her eleman, $0 \leq i < 3$ ve $0 \leq j < 4$ olmak üzere $b^i y^j$ biçimindedir.
+:::
+
+::: lean def:cls-dicyclic
 :::
 
 $y^2$ elemanı $\langle b \rangle$ üzerinde $\varphi_2 = \varphi_1^2$ ile etki eder ve bu, birim dönüşümdür. Yani $y^2$, $b$ ile ve $y$ ile değişmelidir, dolayısıyla merkezdedir. Mertebesi 2 olan tek elemandır: $j$ üssü tek sayı olan bir $b^i y^j$ elemanının mertebesi 4'tür, $j = 2$ ve $i \neq 0$ olan bir elemanın mertebesi ise 6'dır. Böylece $\mathrm{Dic}_3$ grubunun profili $1{:}1 \ 2{:}1 \ 3{:}2 \ 4{:}6 \ 6{:}2$ olur. Merkez $\{e, y^2\}$ kümesidir. Merkeze göre bölüm grubu, değişmeli olmayan 6. mertebeden bir gruptur, yani $S_3$'tür.
@@ -38,6 +41,9 @@ $S_4$ içindeki 12. mertebeden tek alt grup $A_4$'tür.
 
 ::: proof
 $H \leq S_4$ ve $|H| = 12$ olsun. $H$'nin indeksi 2'dir, bu yüzden $S_4$'ün her elemanının karesini içerir (@lem:cos-index-two-squares). Bir 3-devir olan $c$ elemanının mertebesi 3'tür, dolayısıyla $c = c^4 = (c^2)^2$ bir karedir. $(1\ 2\ 3\ 4)$ elemanının karesi $(1\ 3)(2\ 4)$ olur ve aynı biçimde $(1\ 2)(3\ 4)$ ile $(1\ 4)(2\ 3)$ de 4-devirlerin karesidir. Böylece $H$; $e$ elemanını, sekiz 3-devri ve ayrık iki transpozisyonun üç çarpımını içerir. Bunlar 12 elemandır ve hepsi çifttir, yani $H = A_4$.
+:::
+
+::: lean lem:cls-s4-twelve
 :::
 
 ::: theorem thm:cls-order-twelve (12. mertebeden gruplar)

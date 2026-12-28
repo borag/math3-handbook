@@ -1,7 +1,7 @@
 ---
 title: ADMM
 source: content/C4-optimization/10-proximal-methods/06-prox-admm.md
-source_hash: "0355377e"
+source_hash: "a2b7aef9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $z_0$ ve $y_0$ ile başlayıp $k = 0, 1, 2, \dots$ için şunları alan yönteme
 $$ \begin{aligned} x_{k+1} &= \operatorname*{argmin}_x \mathcal{L}_\rho(x, z_k, y_k) , \\ z_{k+1} &= \operatorname*{argmin}_z \mathcal{L}_\rho(x_{k+1}, z, y_k) , \\ y_{k+1} &= y_k + \rho (A x_{k+1} + B z_{k+1} - c) . \end{aligned} $$ {#eq:prox-admm}
 :::
 
+::: lean def:prox-admm
+:::
+
 ADMM, 1970'lerin ortasına dayanır [@glowinski1975; @gabay1976]. $y$ güncellemesi, çarpanlar yönteminin güncellemesidir. @eq:prox-augmented ifadesindeki doğrusal ve kuadratik terim tek bir karede birleşir.
 
 ::: proposition prop:prox-scaled-admm (Ölçekli biçim)
@@ -30,6 +33,9 @@ $$ \begin{aligned} x_{k+1} &= \operatorname*{argmin}_x \Big( f(x) + \frac{\rho}{
 
 ::: proof
 Her $r$ vektörü için $\langle y, r \rangle + \frac{\rho}{2} \lVert r \rVert^2 = \frac{\rho}{2} \lVert r + u \rVert^2 - \frac{\rho}{2} \lVert u \rVert^2$ olur, burada $u = y/\rho$. $r = Ax + Bz - c$ alın. Son terim $x$'e ya da $z$'ye bağlı değildir, bu yüzden iki minimizasyon değişmez. $y$ güncellemesini $\rho$'ya bölün.
+:::
+
+::: lean prop:prox-scaled-admm
 :::
 
 $u_k$ vektörü artıkların birikimli toplamıdır: $u_k = u_0 + \sum_{j=1}^k r_j$, burada $r_j = Ax_j + Bz_j - c$. $A = I$, $B = -I$ ve $c = 0$ olduğunda iki minimizasyon proksimal adımlardır: $x_{k+1} = \operatorname{prox}_{f/\rho}(z_k - u_k)$ ve $z_{k+1} = \operatorname{prox}_{g/\rho}(x_{k+1} + u_k)$. Yani ADMM için $f$ ve $g$ fonksiyonlarının proksimal operatörleri gerekir, gradyan gerekmez.

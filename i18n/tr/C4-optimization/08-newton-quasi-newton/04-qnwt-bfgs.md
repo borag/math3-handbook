@@ -1,7 +1,7 @@
 ---
 title: Yarı Newton yöntemleri ve BFGS
 source: content/C4-optimization/08-newton-quasi-newton/04-qnwt-bfgs.md
-source_hash: "6fa36e58"
+source_hash: "a989e545"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ B_{k+1} s_k = y_k . $$ {#eq:qnwt-secant}
 Bir **yarı Newton yöntemi** (quasi-Newton method), $B_k p_k = -\nabla f(x_k)$ olacak biçimde $x_{k+1} = x_k + t_k p_k$ adımlarını atar. Burada her $B_{k+1}$ simetrik pozitif tanımlıdır ve @eq:qnwt-secant eşitliğini sağlar.
 :::
 
+::: lean def:qnwt-secant-equation
+:::
+
 Tek değişkenli durumda bu denklem $b_{k+1}$'i $f'$ fonksiyonunun bir kirişinin eğimi yapar (@exr:qnwt-secant-one-dim). $s_k^{\mathsf T} y_k = s_k^{\mathsf T} B_{k+1} s_k$ olduğundan, bir yarı Newton yöntemi her adımda $s_k^{\mathsf T} y_k > 0$ ister.
 
 ## BFGS güncellemesi
@@ -28,6 +31,9 @@ $n > 1$ için kiriş denklemi $B_{k+1}$'i belirlemez. Rankı iki olan bir düzel
 $B_k$ simetrik pozitif tanımlı olsun ve $s_k^{\mathsf T} y_k > 0$ olsun. BFGS güncellemesi şudur:
 $$ B_{k+1} = B_k - \frac{B_k s_k s_k^{\mathsf T} B_k}{s_k^{\mathsf T} B_k s_k} + \frac{y_k y_k^{\mathsf T}}{y_k^{\mathsf T} s_k} . $$ {#eq:qnwt-bfgs-b}
 Bu güncellemeyi kullanan yarı Newton yöntemine **BFGS yöntemi** (BFGS method) denir. Yöntem adını, onu 1970'te bulan Broyden, Fletcher, Goldfarb ve Shanno'dan alır [@broyden1970; @fletcher1970; @goldfarb1970; @shanno1970].
+:::
+
+::: lean def:qnwt-bfgs
 :::
 
 Güncelleme kiriş denklemini sağlar, çünkü $B_{k+1} s_k = B_k s_k - B_k s_k + y_k$ olur. Kiriş denklemini sağlayan simetrik matrisler arasında $B_{k+1}^{-1}$, ağırlıklı bir Frobenius normunda $B_k^{-1}$'e en yakın olandır [@nocedal2006, Kısım 6.1]. Aşağıda $s = s_k$, $y = y_k$ ve $\sigma_k = 1/(y^{\mathsf T} s)$ yazıyoruz.
@@ -55,6 +61,9 @@ $$ z^{\mathsf T} H_{k+1} z = w^{\mathsf T} H_k w + \sigma_k (s^{\mathsf T} z)^2 
 İki terim de en az $0$'dır. Toplam $0$ ise $s^{\mathsf T} z = 0$ ve $w = 0$ olur. Ama o zaman $w = z$ olduğundan $z = 0$ çıkar.
 :::
 
+::: lean prop:qnwt-bfgs-positive
+:::
+
 ## Wolfe koşulları
 
 Geri izleme (@alg:gdes-backtracking) $s^{\mathsf T} y > 0$ sağlamaz. İkinci bir koşul bunu sağlar. $p$, $x$ noktasında bir [[descent-direction|iniş yönü]] olsun. Yani $\varphi(t) = f(x + tp)$ için $\varphi'(0) = \nabla f(x)^{\mathsf T} p < 0$ olsun.
@@ -64,6 +73,9 @@ $0 < c_1 < c_2 < 1$ olsun. Bir $t > 0$ adımı şu iki eşitsizliği sağlıyors
 $$ f(x + tp) \le f(x) + c_1 t \nabla f(x)^{\mathsf T} p , $$ {#eq:qnwt-armijo-w}
 $$ \nabla f(x + tp)^{\mathsf T} p \ge c_2 \nabla f(x)^{\mathsf T} p . $$ {#eq:qnwt-curvature}
 Birincisi @eq:gdes-armijo ile verilen [[armijo-condition|Armijo koşulu]], ikincisi **eğrilik koşulu**dur (curvature condition). Kuvvetli Wolfe koşulları, @eq:qnwt-curvature yerine $\lvert \nabla f(x + tp)^{\mathsf T} p \rvert \le c_2 \lvert \nabla f(x)^{\mathsf T} p \rvert$ koşulunu koyar [@wolfe1969].
+:::
+
+::: lean def:qnwt-wolfe
 :::
 
 Eğrilik koşulu fazla kısa olan, sonrasında $\varphi$'nin hâlâ dik düştüğü adımları eler. $s = tp$ için $s^{\mathsf T} y = t (\varphi'(t) - \varphi'(0)) \ge (c_2 - 1) t \varphi'(0) > 0$ elde edilir. Böylece @prop:qnwt-bfgs-positive gereğince, Wolfe adımlarıyla çalışan BFGS her $H_k$'yi pozitif tanımlı tutar. Olağan sabitler $c_1 = 10^{-4}$ ve $c_2 = 0.9$'dur [@nocedal2006, Kısım 3.1]. @fig:qnwt-wolfe içindeki resim her iki koşulu da sağlayan adımları gösterir.

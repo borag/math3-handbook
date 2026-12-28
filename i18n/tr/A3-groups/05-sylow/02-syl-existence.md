@@ -1,7 +1,7 @@
 ---
 title: Varlık
 source: content/A3-groups/05-sylow/02-syl-existence.md
-source_hash: "c8a84f32"
+source_hash: "6de5f5ee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$ (1 + x)^{p^k m} \equiv (1 + x^{p^k})^m \pmod p . $$
 $x^{p^k}$ teriminin katsayılarını karşılaştırın. Solda bu katsayı $\binom{p^k m}{p^k}$'dir. Sağda $x^{p^k}$ yalnızca $m \, x^{p^k}$ teriminde görünür, bu yüzden katsayı $m$'dir.
 :::
 
+::: lean lem:syl-binomial-mod-p
+:::
+
 $p \nmid m$ olduğunda lemma, $p$'nin $\binom{p^k m}{p^k}$'yi bölmediğini söyler. Varlık ispatının sayılar hakkında ihtiyaç duyduğu tek olgu budur.
 
 ## Birinci teorem
@@ -47,6 +50,9 @@ $X$, $G$'nin $p^k$ elemanlı alt kümelerinin kümesi olsun. $g \in G$ ve $A \in
 Yörünge-sabitleyen teoremi (@thm:act-orbit-stabilizer) ile $|G| = |G \cdot A| \cdot |H|$. Burada $p^k$, $|G|$'yi böler ve $p$, $|G \cdot A|$'yı bölmez, bu yüzden Öklid lemması gereğince $p^k$, $|H|$'yi böler. Özellikle $|H| \geq p^k$.
 
 Öbür yandan $a \in A$ seçin. $h \in H$ için $ha \in hA = A$ ve $h \mapsto ha$ birebirdir. Yani $|H| \leq |A| = p^k$. Dolayısıyla $|H| = p^k$.
+:::
+
+::: lean thm:syl-first
 :::
 
 ::: example ex:syl-first-s3 (S3 ve p = 2 için ispat)

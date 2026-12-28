@@ -1,7 +1,7 @@
 ---
 title: Çok terimli yaklaşım olarak GMRES
 source: content/C3-numerical-linear-algebra/11-gmres/03-gmr-polynomial.md
-source_hash: "c0c946c7"
+source_hash: "608e1776"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\mathcal{K}_k(A, r_0)$ uzayının her vektörü, derecesi $k$'den küçük bir 
 
 ::: definition def:gmr-residual-polynomial (Artık polinomu)
 $\mathcal{P}_k^0$, derecesi en çok $k$ olan ve $p(0) = 1$ koşulunu sağlayan gerçek polinomların kümesi olsun. GMRES'in $k$. adımının **artık polinomu** (residual polynomial), $r_k = p_k(A) r_0$ olacak biçimde $p_k \in \mathcal{P}_k^0$ polinomudur.
+:::
+
+::: lean def:gmr-residual-polynomial
 :::
 
 Böylece GMRES bir yaklaşım problemini çözer:
@@ -24,9 +27,12 @@ GMRES'in artık normları artmaz. $d$, $r_0$ vektörünün $A$'ya göre minimal 
 $\mathcal{P}_{k - 1}^0 \subseteq \mathcal{P}_k^0$ olduğundan @eq:gmr-minpoly içindeki minimum $k$ ile birlikte artmaz. $\mu$, $\mu(A) r_0 = 0$ olan $d$ dereceli monik polinom olsun. $\mu(0) = 0$ ise $\mu(z) = z \nu(z)$ olur ve $A \nu(A) r_0 = 0$ eşitliğinden $\deg \nu < d$ olacak biçimde $\nu(A) r_0 = 0$ çıkar. Bu, $d$'nin seçimiyle çelişir. Demek ki $p = \mu / \mu(0)$ polinomu $\mathcal{P}_d^0$ içindedir ve $p(A) r_0 = 0$ olur.
 :::
 
+::: lean prop:gmr-finite
+:::
+
 ## Özdeğerlerle sınırlar
 
-::: theorem thm:gmr-diagonalizable (Özdeğer sınırı)
+::: theorem thm:gmr-diagonalizable (Özdeğer sınırı) {lean="none: the bound needs the 2-norm of p(A) = X p(Lambda) X^(-1) through the norms of X and its inverse, and Mathlib has the matrix 2-norm only as a scoped instance without this bound"}
 $A = X \Lambda X^{-1}$ ve $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$ olsun, ayrıca $\kappa(X) = \lVert X \rVert \lVert X^{-1} \rVert$ olsun. O zaman
 $$ \frac{\lVert r_k \rVert}{\lVert r_0 \rVert} \le \kappa(X) \min_{p \in \mathcal{P}_k^0} \max_{i} \lvert p(\lambda_i) \rvert . $$ {#eq:gmr-eigbound}
 :::
@@ -45,7 +51,7 @@ $A = \operatorname{diag}(\lambda_1, \dots, \lambda_{40})$ için GMRES artık pol
 
 Basit bir $p$ seçimi bir hız verir.
 
-::: proposition prop:gmr-disc (Diskteki özdeğerler)
+::: proposition prop:gmr-disc (Diskteki özdeğerler) {lean="none: it follows from the eigenvalue bound, thm:gmr-diagonalizable, which is also not stated; the bound on the polynomial (1 - z/c)^k in the disc is the Lean exercise of the chapter"}
 Köşegenleştirilebilir $A$ matrisinin her özdeğeri, $\rho < \lvert c \rvert$ olmak üzere $\lvert z - c \rvert \le \rho$ diskinde ise $\lVert r_k \rVert / \lVert r_0 \rVert \le \kappa(X) (\rho / \lvert c \rvert)^k$ olur.
 :::
 
@@ -59,7 +65,7 @@ Köşegenleştirilebilir $A$ matrisinin her özdeğeri, $\rho < \lvert c \rvert$
 
 $A$ matrisinin [[field-of-values|değerler alanı]] $W(A) = \{ x^{*} A x : x \in \mathbb{C}^n, \lVert x \rVert = 1 \}$ kümesidir. Bu küme dışbükeydir (@thm:ept-toeplitz-hausdorff) ve özdeğerleri içerir. Gerçek kısmı $M = (A + A^{\mathsf T}) / 2$ simetrik kısmıyla belirlenir: gerçek $x$ için $x^{\mathsf T} A x = x^{\mathsf T} M x$ olur.
 
-::: theorem thm:gmr-elman (Elman sınırı)
+::: theorem thm:gmr-elman (Elman sınırı) {lean="none: the proof bounds one step of the minimal residual method through the symmetric part of A in the 2-norm, and Mathlib has the matrix 2-norm only as a scoped instance without this bound"}
 $M = (A + A^{\mathsf T}) / 2$ pozitif tanımlı ve en küçük özdeğeri $\mu$ ise
 $$ \lVert r_k \rVert \le \Bigl( 1 - \frac{\mu^2}{\lVert A \rVert^2} \Bigr)^{k / 2} \lVert r_0 \rVert . $$ {#eq:gmr-elman}
 :::
@@ -82,7 +88,7 @@ Elman bu sınırı tezinde ispatladı [@elman1982]. İspat her seferinde tek bir
 
 $\varepsilon > 0$ için [[pseudospectrum|$\varepsilon$-sözde spektrum]] $\Lambda_\varepsilon(A) = \{ z \in \mathbb{C} : \lVert (z I - A)^{-1} \rVert > 1 / \varepsilon \}$ kümesidir; özdeğerlerde $\lVert (z I - A)^{-1} \rVert = \infty$ alınır. Bu küme, $\lVert E \rVert < \varepsilon$ olan bütün $A + E$ matrislerinin özdeğerlerinin kümesidir [@trefethen2005].
 
-::: theorem thm:gmr-pseudospectral (Sözde spektrum sınırı)
+::: theorem thm:gmr-pseudospectral (Sözde spektrum sınırı) {lean="none: the proof writes p(A) as a Cauchy integral of the resolvent over the curves, and Mathlib has no such integral over curves of a given length for matrices"}
 $\Gamma$, toplam uzunluğu $L$ olan, $\Lambda_\varepsilon(A)$ kümesini çevreleyen ve üzerinde $\lVert (z I - A)^{-1} \rVert \le 1 / \varepsilon$ olan kapalı eğrilerin sonlu bir birleşimi olsun. O zaman
 $$ \frac{\lVert r_k \rVert}{\lVert r_0 \rVert} \le \frac{L}{2 \pi \varepsilon} \min_{p \in \mathcal{P}_k^0} \max_{z \in \Gamma} \lvert p(z) \rvert . $$ {#eq:gmr-pseudo}
 :::

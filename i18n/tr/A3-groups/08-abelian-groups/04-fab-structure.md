@@ -1,7 +1,7 @@
 ---
 title: Yapı teoremi
 source: content/A3-groups/08-abelian-groups/04-fab-structure.md
-source_hash: "9a28c919"
+source_hash: "9f8af116"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ Varlık. Üreteçleri ve bir $A$ bağıntı matrisini seçin, böylece $G \cong 
 Teklik. Çarpımda burulma alt grubu $\{0\} \times \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$'dir, çünkü bir elemanın mertebesi, ancak ve ancak $\mathbb{Z}^s$ içindeki koordinatı $0$ ise sonludur. Bir izomorfizma burulma elemanlarını burulma elemanlarına gönderir. Bu yüzden $T(G)$, izomorfizma farkıyla $G$ tarafından belirlenir ve $G / T(G) \cong \mathbb{Z}^s$ de öyledir. @thm:fab-rank-invariant gereğince $s$ belirlidir. Sonlu $T(G) \cong \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ grubu, bir sonraki kısımdaki @thm:fab-uniqueness ile $d_i$ sayılarını belirler.
 :::
 
+::: lean thm:fab-structure
+:::
+
 ::: definition def:fab-invariant-factors (Değişmez çarpanlar)
 @thm:fab-structure içindeki $d_1, \dots, d_t$ sayıları $G$'nin **değişmez çarpanlar**ıdır (invariant factors) ve $s$, $G$'nin *rank*ıdır.
 :::
@@ -63,6 +66,9 @@ $G$, rankı $s$ olan sonlu üreteçli bir değişmeli grup olsun.
 
 ::: proof
 @thm:fab-structure içindeki gibi $G \cong \mathbb{Z}^s \times H$ yazın, burada $H = \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$'dir. Teklik ispatı $T(G) \cong H$ olduğunu gösterir. $H$ sonludur ve bu, 1. maddeyi verir. $G$ burulmasızsa $H$ aşikârdır ve $G \cong \mathbb{Z}^s$ olur. $G$ sonluysa $\mathbb{Z}^s$ sonludur, yani $s = 0$ olur ve $|G| = |H| = d_1 \cdots d_t$ olur.
+:::
+
+::: lean cor:fab-torsion-free
 :::
 
 İkinci madde, sonlu üreteçli olmayan gruplar için geçerli değildir: $\mathbb{Q}$ burulmasızdır ama serbest değildir (@exr:fab-q-not-free).
@@ -93,6 +99,9 @@ $A$, tam sayılardan oluşan $n \times n$ türünde bir matris olsun. $\det A \n
 
 ::: proof
 $D = PAQ$ Smith biçimi olsun. O zaman $\det D = \det P \det A \det Q = \pm \det A$ olur. $\det A \neq 0$ ise bütün $d_i$ pozitiftir ve @eq:fab-quotient gereğince bölüm grubunun $d_1 \cdots d_n = |\det A|$ elemanı vardır. $\det A = 0$ ise $d_n = 0$ olur ve bölüm grubunun bir $\mathbb{Z}$ çarpanı vardır.
+:::
+
+::: lean prop:fab-index-det
 :::
 
 Önermenin bir resmi vardır. $A$'nın satırları bir paralelkenarı, daha yüksek boyutlarda bir paralelyüzü gerer ve hacmi @thm:det-volume gereğince $|\det A|$'dır. $a_1, \dots, a_n$ satırlar olmak üzere, $0 \leq s_i < 1$ olan $s_1 a_1 + \dots + s_n a_n$ noktalarını alın. $R(A)$'nın her yan kümesi bu kutuyla tek bir noktada kesişir: $v$'den $s_i$ koordinatlarının tam kısımlarını çıkarın. Böylece kutu, $\mathbb{Z}^n$'nin $|\det A|$ noktasını içerir. Bunların her biri $\mathbb{Z}^n / R(A)$'nın bir elemanına karşılık gelir. @fig:fab-opening içinde kutu 5 nokta içerir, @fig:fab-torus içinde 12 nokta içerir.

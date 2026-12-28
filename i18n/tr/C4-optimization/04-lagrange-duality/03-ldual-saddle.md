@@ -1,7 +1,7 @@
 ---
 title: Eyer noktaları ve minimaks
 source: content/C4-optimization/04-lagrange-duality/03-ldual-saddle.md
-source_hash: "abac3607"
+source_hash: "3b9ac268"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Dolayısıyla $p^* = \inf_{x \in D} \sup_{\lambda \ge 0, \nu} \mathcal{L}(x, \la
 Bir $i$ için $g_i(x) > 0$ ise diğer fiyatları $0$ tutup $\lambda_i \to \infty$ alın. $h_j(x) \ne 0$ ise $\nu_j$'yi $h_j(x)$'in işaretiyle $\pm\infty$'a götürün. Her iki durumda da $\mathcal{L} \to +\infty$ olur. $x$ olurlu ise her $\lambda_i g_i(x) \le 0$ ve her $h_j(x) = 0$ olduğundan $\mathcal{L}(x, \lambda, \nu) \le f(x)$ olur ve eşitlik $\lambda = 0$ için sağlanır. $d^*$ formülü ise $q$'nun tanımıdır.
 :::
 
+::: lean prop:ldual-sup-lagrange
+:::
+
 Demek ki primal problemde önce minimize eden taraf hamle yapar, fiyatları ise ardından rakibi seçer. Dual problemde fiyatlar önce hamle yapar. Zayıf dualite, ikinci hamleyi yapmanın hiçbir zaman daha kötü olmadığını söyler ve bu, iki değişkenli her fonksiyon için geçerlidir.
 
 ::: proposition prop:ldual-minimax-inequality (Minimaks eşitsizliği)
@@ -29,6 +32,9 @@ $$ \sup_{y \in Y} \inf_{x \in X} F(x, y) \le \inf_{x \in X} \sup_{y \in Y} F(x, 
 Her $x' \in X$ ve $y' \in Y$ için $\inf_x F(x, y') \le F(x', y') \le \sup_y F(x', y)$ olur. Sol taraf $x'$ noktasına, sağ taraf $y'$ noktasına bağlı değildir. Solda $y'$ üzerinden supremum, sağda $x'$ üzerinden infimum alın.
 :::
 
+::: lean prop:ldual-minimax-inequality
+:::
+
 ## Eyer noktaları
 
 İki değere de ulaşıldığı durumda minimaks eşitsizliğinde eşitlik, iki tarafın da yerinden oynamak istemediği bir nokta çifti demektir.
@@ -36,6 +42,9 @@ Her $x' \in X$ ve $y' \in Y$ için $\inf_x F(x, y') \le F(x', y') \le \sup_y F(x
 ::: definition def:ldual-saddle-point (Lagrange fonksiyonunun eyer noktası)
 $x^* \in D$ ve $\lambda^* \ge 0$ olmak üzere şu koşulu sağlayan bir $(x^*, \lambda^*, \nu^*)$ üçlüsüne **Lagrange fonksiyonunun eyer noktası** (saddle point of the Lagrange function) denir:
 $$ \mathcal{L}(x^*, \lambda, \nu) \le \mathcal{L}(x^*, \lambda^*, \nu^*) \le \mathcal{L}(x, \lambda^*, \nu^*) \quad \text{şu değerlerin her biri için: } x \in D , \ \lambda \ge 0 , \ \nu . $$ {#eq:ldual-saddle}
+:::
+
+::: lean def:ldual-saddle-point
 :::
 
 $x^*$ noktası $\mathcal{L}(\cdot, \lambda^*, \nu^*)$ fonksiyonunu minimize eder, $(\lambda^*, \nu^*)$ fiyatları ise $\mathcal{L}(x^*, \cdot, \cdot)$ fonksiyonunu maksimize eder. N2'deki bir [[saddle-point|eyer noktası]] da aynı biçimdedir, bazı yönlerde bir minimum, bazılarında bir maksimum; ama orada pürüzsüz bir fonksiyonun bir kritik noktasıydı. Burada iki değişken kümesinin rolleri sabittir ve türev gerekmez.
@@ -46,6 +55,9 @@ Bir $(x^*, \lambda^*, \nu^*)$ üçlüsü, ancak ve ancak $x^*$ primal optimal, $
 
 ::: proof
 $(x^*, \lambda^*, \nu^*)$ bir eyer noktası olsun. @eq:ldual-saddle içindeki birinci eşitsizlik gereğince $\mathcal{L}(x^*, \cdot, \cdot)$ fonksiyonunun fiyatlar üzerindeki supremumu, sonlu $\mathcal{L}(x^*, \lambda^*, \nu^*)$ sayısıdır. @prop:ldual-sup-lagrange gereğince $x^*$ olurludur ve bu sayı $f(x^*)$'tır. İkinci eşitsizlik gereğince $q(\lambda^*, \nu^*) = \mathcal{L}(x^*, \lambda^*, \nu^*)$'dir. Böylece $q(\lambda^*, \nu^*) = f(x^*)$ olur ve @cor:ldual-certificate üç iddiayı verir. Karşıt yön @exr:ldual-saddle-proof alıştırmasıdır.
+:::
+
+::: lean thm:ldual-saddle
 :::
 
 @fig:ldual-saddle içindeki resim, @eq:ldual-running ile verilen ve bölüm boyunca izlenen örneğin eyer noktasını düzey eğrilerinin bir kesişimi olarak gösterir. $(x^*, \lambda^*) = (2, 2)$ noktası N2 anlamında da bir eyer noktasıdır: $\mathcal{L}$ fonksiyonunun, yerel ekstremum olmayan bir kritik noktasıdır. Ama $\lambda$ üzerindeki maksimum kesin değildir. Kısıt aktiftir, yani $g(2) = 0$'dır ve $x = 2$ doğrusu üzerinde $\mathcal{L}(2, \lambda) = 5 + \lambda g(2) = 5$ fonksiyonu sabittir.
@@ -63,6 +75,9 @@ Satır oyuncusu önce $y$'yi açıklarsa sütun oyuncusu en iyi $x$ ile karşıl
 ::: theorem thm:ldual-von-neumann (von Neumann minimaks teoremi)
 Her gerçek $m \times n$ boyutlu $A$ matrisi için şu sağlanır:
 $$ \max_{y \in \Delta_m} \min_{x \in \Delta_n} \langle y, Ax \rangle = \min_{x \in \Delta_n} \max_{y \in \Delta_m} \langle y, Ax \rangle . $$
+:::
+
+::: lean thm:ldual-von-neumann
 :::
 
 Simpleksler kompakt ve fonksiyonlar sürekli olduğundan maksimumlar ve minimumlar vardır. J. von Neumann teoremi 1928'de ispatladı [@vonneumann1928a]. Bölüm 5 teoremi iki doğrusal programın dualitesi olarak yeniden ispatlar; @exr:ldual-von-neumann alıştırmasında ise teorem bir ayıran hiperdüzlemle ispatlanır. Ortak değere oyunun değeri denir. Her oyuncunun bu değeri güvence altına alan bir stratejisi vardır ve hiçbir açıklama rakibe yardım edemez.

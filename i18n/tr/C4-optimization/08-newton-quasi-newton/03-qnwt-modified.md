@@ -1,7 +1,7 @@
 ---
 title: Değiştirilmiş Newton ve güven bölgeleri
 source: content/C4-optimization/08-newton-quasi-newton/03-qnwt-modified.md
-source_hash: "185891dc"
+source_hash: "5147e368"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $$ \min_p \; m_k(p) \quad \text{kısıtlar:} \quad \lVert p \rVert \le \Delta_k 
 probleminin yaklaşık bir çözümü $p_k$'yi ve gerçek azalmanın öngörülen azalmaya oranını alır:
 $$ \rho_k = \frac{f(x_k) - f(x_k + p_k)}{m_k(0) - m_k(p_k)} . $$ {#eq:qnwt-ratio}
 $\rho_k > \eta$ ise $x_{k+1} = x_k + p_k$, aksi hâlde $x_{k+1} = x_k$ alır. $\rho_k < \frac14$ ise $\Delta_{k+1} = \Delta_k / 4$, $\rho_k > \frac34$ ve $\lVert p_k \rVert = \Delta_k$ ise $\Delta_{k+1} = \min(2 \Delta_k, \Delta_{\max})$, aksi hâlde $\Delta_{k+1} = \Delta_k$ alır.
+:::
+
+::: lean def:qnwt-trust-region
 :::
 
 $\lVert p \rVert \le \Delta_k$ yuvarı güven bölgesidir. Yuvar kompakt olduğundan, $B_k$ belirsiz olsa bile @eq:qnwt-tr-sub probleminin bir minimum noktası vardır. $1$'e yakın bir oran modelin yuvar üzerinde iyi olduğunu, küçük bir oran ise kötü olduğunu söyler.

@@ -1,7 +1,7 @@
 ---
 title: "Rastgele öznitelikler"
 source: content/C5-data-analysis/11-kernel-methods/07-krn-random-features.md
-source_hash: "89164fd2"
+source_hash: "f552fe18"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $$ z(x) = \sqrt{2 / D} \, \big( \cos(\langle w_1, x \rangle + b_1), \dots, \cos(
 ::: lean def:krn-random-features
 :::
 
-::: theorem thm:krn-random-features (Sabit bir çift için rastgele öznitelikler)
+::: theorem thm:krn-random-features (Sabit bir çift için rastgele öznitelikler) {lean="none: this library has only the average over the phase, not the mean over the frequencies and the tail bound"}
 $k$, $\sigma$ genişlikli Gauss çekirdeği olsun ve $x, y \in \mathbb{R}^p$ sabit olsun. O zaman $\mathbb{E} \langle z(x), z(y) \rangle = k(x, y)$ olur ve her $\varepsilon > 0$ için şu geçerlidir:
 $$ \mathbb{P}\big( |\langle z(x), z(y) \rangle - k(x, y)| \ge \varepsilon \big) \le 2 \exp(-D \varepsilon^2 / 8) . $$
 :::
@@ -39,9 +39,6 @@ $$ \mathbb{P}\big( |\langle z(x), z(y) \rangle - k(x, y)| \ge \varepsilon \big) 
 $X_j = 2 \cos(\langle w_j, x \rangle + b_j) \cos(\langle w_j, y \rangle + b_j)$ ile $\langle z(x), z(y) \rangle = \frac1D \sum_j X_j$ yazın. $2 \cos u \cos v = \cos(u - v) + \cos(u + v)$ kuralından şu çıkar:
 $$ X_j = \cos \langle w_j, x - y \rangle + \cos\big(\langle w_j, x + y \rangle + 2 b_j\big) . $$
 Her sabit $c$ için, $[0, 2\pi)$ üzerinde düzgün dağılımlı $b$ üzerinden $\cos(c + 2 b)$'nin ortalaması 0'dır, çünkü integral iki tam periyodu kapsar. Demek ki ikinci terimin beklenen değeri 0'dır ve $\delta = x - y$ ile @eq:krn-cos-normal gereğince birincinin beklenen değeri $k(x, y)$'dir. $X_j$'ler bağımsızdır, beklenen değerleri $k(x, y)$'dir ve değerleri $[-2, 2]$ içindedir. $b - a = 4$ ile Hoeffding eşitsizliği (@thm:hoeffding), $2 \exp(-2 D \varepsilon^2 / 16)$ sınırını verir.
-:::
-
-::: lean thm:krn-random-features
 :::
 
 Bir çift için sınır, en az $1 - \delta$ olasılıkla $\varepsilon$ hatasına ulaşmak için $D \ge 8 \ln(2/\delta) / \varepsilon^2$ ister. Verinin $n^2$ çiftinin tümü üzerinde birleşim sınırı $D \ge 8 \ln(2 n^2 / \delta) / \varepsilon^2$ ister; bu, yalnızca $\ln n$ ile büyür. Rahimi ve Recht, bir kümenin bütün çiftleri için aynı anda geçerli bir sınır ispatladı [@rahimi2007]. Çapı $\operatorname{diam} M$ olan kompakt bir $M \subset \mathbb{R}^p$ kümesi ve $\sigma_p^2 = \mathbb{E} \lVert w \rVert^2 = p / \sigma^2$ için şu geçerlidir:

@@ -1,7 +1,7 @@
 ---
 title: Ağır top
 source: content/C4-optimization/07-acceleration/01-nest-heavy-ball.md
-source_hash: "90803980"
+source_hash: "7d3fec29"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $f$ türevlenebilir olsun, $\alpha > 0$ ve $0 \le \beta < 1$ olsun ve $x_0$ bir başlangıç noktası olsun. $x_{-1} = x_0$ alıp $k = 0, 1, 2, \dots$ için şu adımları atan yönteme **ağır top yöntemi** (heavy ball method) denir:
 $$ x_{k+1} = x_k - \alpha \nabla f(x_k) + \beta (x_k - x_{k-1}) . $$ {#eq:nest-heavy-ball}
 $\beta (x_k - x_{k-1})$ terimine **momentum** denir, $\beta$ sayısı da onun katsayısıdır.
+:::
+
+::: lean def:nest-heavy-ball
 :::
 
 Yönteme momentum yöntemi de denir. $\beta = 0$ için yöntem, $\alpha$ adım uzunluklu gradyan inişidir. Ad, $f$'nin grafiği üzerinde yuvarlanan ve katsayısı $a > 0$ olan bir sürtünmeyle yavaşlayan birim kütleli bir toptan gelir:

@@ -1,7 +1,7 @@
 ---
 title: "Toeplitz sistemleri"
 source: content/C6-signal-processing/03-discrete-fourier-transform/06-fftp-toeplitz.md
-source_hash: "4c1c317e"
+source_hash: "21b0365c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,13 +18,10 @@ Bir $N \times N$ matrisin satırları ve sütunları $0$'dan $N - 1$'e kadar num
 Bir Toeplitz matrisi her köşegen boyunca sabittir. Bir dolaşımlı matriste her sütun, kendinden önceki sütunun çember üzerinde bir yer aşağı kaydırılmışıdır. $N = 3$ için şöyledir:
 $$ T = \begin{pmatrix} t[0] & t[-1] & t[-2] \\ t[1] & t[0] & t[-1] \\ t[2] & t[1] & t[0] \end{pmatrix} , \qquad C = \begin{pmatrix} c[0] & c[2] & c[1] \\ c[1] & c[0] & c[2] \\ c[2] & c[1] & c[0] \end{pmatrix} . $$
 
-::: proposition prop:fftp-toeplitz-product (Toeplitz matrisleriyle çarpımlar)
+::: proposition prop:fftp-toeplitz-product (Toeplitz matrisleriyle çarpımlar) {lean="none: this library has only part (a) on circulant matrices, not the product with a Toeplitz matrix"}
 (a) İlk sütunu $c$ olan bir dolaşımlı matris $Cx = c \circledast x$ eşitliğini sağlar. Her $k$ için, elemanları $e^{2\pi i jk/N}$, $0 \le j < N$, olan vektör $C$'nin bir özvektörüdür ve özdeğer, $c$'nin dönüşümünün $k$ elemanıdır.
 
 (b) $T$, elemanları $t[j - k]$ olan bir Toeplitz matrisi ve $L \ge 2N - 1$ olsun. $0 \le n < N$ ve $1 \le n < N$ yerlerinde $c[n] = t[n]$ ve $c[L - n] = t[-n]$, öbür yerlerde $0$ alın. O zaman $T$, $c$'nin dolaşımlı matrisinin sol üst $N \times N$ bloğudur ve $Tx$, $c \circledast (x, 0)$'ın ilk $N$ elemanından oluşur.
-:::
-
-::: lean prop:fftp-toeplitz-product
 :::
 
 İspat @exr:fftp-toeplitz-product alıştırmasıdır; (a) ayrıca @prop:fagr-circulant önermesinin bir durumudur. Demek ki özdeğerler saklanırsa $Cx$ çarpımı iki dönüşüme mal olur; $Cz = r$'nin çözümü de öyledir: özdeğerlerle çarpmak yerine onlara bölün. $Tx$ için 2'nin $L \ge 2N - 1$ olan bir kuvvetini alırız. Bir çarpım $N \log N$ mertebesinde işleme mal olur ve matrisi hiç saklamayız.

@@ -1,7 +1,7 @@
 ---
 title: Karakteristik polinom
 source: content/A1-linear-algebra/08-eigenvalues/02-characteristic-polynomial.md
-source_hash: "9047c896"
+source_hash: "1126b074"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bu, $\lambda$ cinsinden bir polinomdur ve $(\lambda - 5)(\lambda - 2)$ olarak ç
 $A$, $n \times n$ bir matris olsun. $A$ matrisinin **karakteristik polinom**u (characteristic polynomial) şudur:
 $$ p_A(\lambda) = \det(\lambda I - A) . $$ {#eq:eig-charpoly}
 $p_A(\lambda) = 0$ denklemine $A$ matrisinin [karakteristik denklem]{.idx}i denir.
+:::
+
+::: lean def:characteristic-polynomial
 :::
 
 Birçok kitap bunun yerine $\det(A - \lambda I)$ kullanır. İkisi arasındaki tek fark $(-1)^n$ çarpanıdır, çünkü $A - \lambda I = -(\lambda I - A)$ ve $n \times n$ bir $M$ matrisi için $\det(-M) = (-1)^n \det M$ olur. Dolayısıyla kökleri aynıdır. Biz $\det(\lambda I - A)$ ifadesini kullanırız, çünkü bir sonraki önermenin gösterdiği gibi ilk katsayısı 1'dir ve Lean ile Mathlib de bunu kullanır.
@@ -38,6 +41,9 @@ $n \times n$ bir $A$ matrisinin **iz**i (trace), köşegen elemanlarının topla
 $$ \operatorname{tr} A = a_{11} + a_{22} + \dots + a_{nn} . $$
 :::
 
+::: lean def:trace
+:::
+
 $\begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ matrisinin izi 7, determinantı 10'dur. Bunlar $\lambda^2 - 7\lambda + 10$ polinomundaki sayılardır. Sonraki önerme bunun bir rastlantı olmadığını ve her $n$ için diğer katsayıların ne olduğunu söyler. $A$ matrisinin $k$ boyutlu bir [esas minör]{.idx}ü (principal minor), $k$ indisli bir $T$ kümesindeki numaralara sahip satırları ve sütunları tutan $k \times k$ boyutlu $A_T$ matrisinin determinantıdır. $3 \times 3$ bir matris için 2 boyutlu esas minörler, Bölüm 7'deki $M_{11}$, $M_{22}$ ve $M_{33}$ minörleridir. 1 boyutlu esas minörler ise köşegen elemanlarıdır.
 
 ::: proposition prop:eig-charpoly-coefficients (Katsayılar)
@@ -56,10 +62,16 @@ $$ \det(\lambda I - A) = \sum_{k=0}^{n} (-1)^k \Big( \sum_{|T| = k} \det A_T \Bi
 elde edilir. Bu, istenen formüldür. $k = 1$ için 1 boyutlu esas minörler köşegen elemanlarıdır ve toplamları $\operatorname{tr} A$ olur. $k = n$ için tek küme $T = \{1, \dots, n\}$ kümesidir ve $\det A_T = \det A$ olur.
 :::
 
+::: lean prop:eig-charpoly-coefficients
+:::
+
 $n$. dereceden bir polinomun en çok $n$ kökü vardır. @thm:eigenvalue-root ile bu, ilk sayımı verir.
 
 ::: corollary cor:eig-at-most-n (En çok $n$ özdeğer)
 $n \times n$ bir matrisin en çok $n$ farklı özdeğeri vardır.
+:::
+
+::: lean cor:eig-at-most-n
 :::
 
 Küçük matrisler için önerme, $\det(\lambda I - A)$ ifadesini açmadan, birkaç minörle polinomu verir:
@@ -106,6 +118,9 @@ Tam sayı olan bir kök, 8 sabit terimini böler. $\lambda = 1$ deneyin: $1 - 7 
 $A$ üçgen ise $\lambda I - A$ da üçgendir ve köşegen elemanları $\lambda - a_{ii}$ olur. @prop:triangular-det gereğince $p_A(\lambda) = (\lambda - a_{11})(\lambda - a_{22}) \cdots (\lambda - a_{nn})$ olur ve kökleri $a_{11}, \dots, a_{nn}$ sayılarıdır. @thm:eigenvalue-root teoremini uygulayın.
 :::
 
+::: lean prop:eig-triangular
+:::
+
 @pit:eig-row-operations bu yüzden önemlidir. Yok etme $A$ matrisini üçgen yapar ve sonucun köşegenini okumak kolaydır, ama bu, başka özdeğerleri olan başka bir matrisin köşegenidir.
 
 ## $2 \times 2$ bir matrisin izi ve determinantı
@@ -130,6 +145,9 @@ $A$, $n \times n$ bir matris ve $P$, $n \times n$ tersinir bir matris olsun. O z
 $P^{-1}(\lambda I)P = \lambda I$ olduğundan $\lambda I - P^{-1}AP = P^{-1}(\lambda I - A)P$ olur. @thm:det-product çarpım kuralına göre şunu buluruz:
 $$ \det(\lambda I - P^{-1}AP) = \det P^{-1} \det(\lambda I - A) \det P = \det(\lambda I - A) , $$
 çünkü $\det P^{-1} \det P = \det I = 1$. Özdeğerler köklerdir (@thm:eigenvalue-root), iz ve determinant ise katsayılardır (@prop:eig-charpoly-coefficients).
+:::
+
+::: lean prop:similar-charpoly
 :::
 
 Karşıtı doğru değildir; @pit:similar-invariants içinde olduğu gibi. $I$ birim matrisinin ve $S$ kaymasının ikisi de $(\lambda - 1)^2$ polinomuna sahiptir, ama her $P$ için $P^{-1}IP = I$ olduğundan hiçbir taban değişimi $I$ matrisini $S$ matrisine dönüştürmez.

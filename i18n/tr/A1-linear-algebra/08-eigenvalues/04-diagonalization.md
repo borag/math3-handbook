@@ -1,7 +1,7 @@
 ---
 title: Köşegenleştirme
 source: content/A1-linear-algebra/08-eigenvalues/04-diagonalization.md
-source_hash: "361faa14"
+source_hash: "f36cd3fd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ A = PDP^{-1} , \qquad \begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix} = \begin{b
 $n \times n$ boyutlu bir $A$ matrisi için şu eşitliği sağlayan $n \times n$ boyutlu tersinir bir $P$ matrisi ve bir $D$ köşegen matrisi varsa $A$ matrisine **köşegenleştirilebilir** (diagonalizable) denir:
 $$ A = PDP^{-1} . $$ {#eq:eig-diagonalization}
 $A$'yı [köşegenleştirmek]{.idx}, böyle $P$ ve $D$ bulmaktır.
+:::
+
+::: lean def:diagonalizable
 :::
 
 @eq:eig-diagonalization eşitliğini sağdan sola, bir $\mathbf{x}$ vektörüne uygulanan üç adım olarak okuyun. Önce $P^{-1}\mathbf{x}$, $\mathbf{x}$'in $P$'nin sütunlarının oluşturduğu tabandaki koordinatlarını verir. Sonra $D$ her koordinatı ölçekler. Sonra $P$ koordinatları yeniden bir vektöre çevirir. Bölüm 6'nın diliyle, $D$ aynı dönüşümün başka bir tabandaki matrisidir.
@@ -56,6 +59,9 @@ $n$ tane farklı gerçek özdeğeri olan $n \times n$ boyutlu bir matris köşeg
 
 ::: proof
 $n$ özdeğerin her biri için bir özvektör seçin. @thm:eigenvectors-independent gereğince bunlar $\mathbb{R}^n$ içinde $n$ bağımsız vektördür, yani bir taban oluştururlar. @thm:diagonalizable-criterion teoremini uygulayın.
+:::
+
+::: lean cor:distinct-eigenvalues
 :::
 
 Bunun karşıtı yanlıştır. $I$ birim matrisinin yalnızca 1 özdeğeri vardır ve zaten köşegendir. @ex:eig-eigenspaces-b içindeki $B$ matrisinin 1 özdeğeri katlıdır ve özuzaylarının boyutları 2 ile 1'dir, toplam 3 eder. Yani $B$ köşegenleştirilebilirdir; $P$, $(-1, 1, 0)$, $(-1, 0, 1)$, $(1, 1, 1)$ vektörlerinden kurulur ve $D = \operatorname{diag}(1, 1, 4)$ olur.

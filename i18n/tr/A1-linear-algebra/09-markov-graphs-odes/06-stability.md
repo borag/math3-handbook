@@ -1,7 +1,7 @@
 ---
 title: Kararlılık
 source: content/A1-linear-algebra/09-markov-graphs-odes/06-stability.md
-source_hash: "e3eb867c"
+source_hash: "47960aa9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Aşağı sarkan bir sarkaç küçük bir itişten sonra geri döner. Ucunun üze
 
 ::: definition def:stable (Kararlı)
 Her çözüm için $t \to \infty$ iken $\mathbf{x}(t) \to \mathbf{0}$ oluyorsa $\mathbf{x}' = A\mathbf{x}$ sistemine **kararlı** (stable) denir. Her çözüm için $k \to \infty$ iken $\mathbf{u}_k \to \mathbf{0}$ oluyorsa $\mathbf{u}_{k+1} = A\mathbf{u}_k$ yinelemesi de kararlıdır.
+:::
+
+::: lean def:stable
 :::
 
 Birçok kitap buna “asimptotik kararlı” der ve “kararlı” sözünü, çözümlerin sınırlı kalmasından oluşan daha zayıf özellik için saklar. Köşegenleştirilebilir bir matris için cevap @eq:dyn-solution ve @eq:eig-recurrence içindedir. Karmaşık özdeğerlere ve özvektörlere izin veririz ve $e^{(a+bi)t} = e^{at}(\cos bt + i\sin bt)$ karmaşık üstelini kullanırız. $\cos^2 bt + \sin^2 bt = 1$ olduğundan bunun büyüklüğü $|e^{(a+bi)t}| = e^{at}$ olur. Bu tanımla, karmaşık $\lambda$ için de $(e^{\lambda t})' = \lambda e^{\lambda t}$ olur ve @prop:dyn-diagonalizable karmaşık sayılarla geçerli kalır.
@@ -43,6 +46,9 @@ Gerçek bir $2 \times 2$ $\mathbf{x}' = A\mathbf{x}$ sistemi, ancak ve ancak $\o
 
 ::: proof
 Özdeğerler gerçekse, ikisi ancak ve ancak toplamları $\operatorname{tr} A$ negatif ve çarpımları $\det A$ pozitifse negatiftir. Özdeğerler $b \ne 0$ olmak üzere $a \pm bi$ ise $\operatorname{tr} A = 2a$ ve $\det A = a^2 + b^2 > 0$ olur ve gerçek kısım $a$ ancak ve ancak $\operatorname{tr} A < 0$ iken negatiftir. Köşegenleştirilebilir olmayan ve çift özdeğeri $\lambda$ olan matrislerde $\operatorname{tr} A = 2\lambda$ ve $\det A = \lambda^2$ olur. @prop:stability sonrasındaki açıklamaya göre bunlar ancak ve ancak $\lambda < 0$ ise kararlıdır.
+:::
+
+::: lean cor:dyn-trace-det
 :::
 
 @fig:trace-det-stability, @sec:linear-odes kısmındaki dört tür portreyi @fig:trace-det-plane içindeki iz-determinant düzlemine yerleştirir. $\det A = 0$ ekseninin altında eyerler yer alır. Eksenin üstünde $\det A = (\operatorname{tr} A)^2/4$ parabolü düğümleri spirallerden ayırır ve pozitif $\det$ ekseninde merkezler bulunur. Kararlı sistemler, eksenin üstünde solda kalan çeyreği doldurur.

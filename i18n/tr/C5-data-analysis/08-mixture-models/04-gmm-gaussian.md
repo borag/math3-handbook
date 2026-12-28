@@ -1,7 +1,7 @@
 ---
 title: "Gauss karışımları için EM"
 source: content/C5-data-analysis/08-mixture-models/04-gmm-gaussian.md
-source_hash: "6b7a51ed"
+source_hash: "54f7dd1f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir Gauss karışımı için E adımı @eq:gmm-responsibility ile verilen Bayes 
 
 M adımı, $\gamma_{ij} \ge 0$ ve $\sum_j \gamma_{ij} = 1$ olan sabit $\gamma_{ij}$ sorumlulukları için @eq:gmm-q-mixture fonksiyonunu maksimize eder; $N_j = \sum_i \gamma_{ij}$'dir, dolayısıyla $N_1 + \dots + N_k = n$ olur.
 
-::: theorem thm:gmm-m-step (Bir Gauss karışımının M adımı)
+::: theorem thm:gmm-m-step (Bir Gauss karışımının M adımı) {lean="none: this library has only the formula for the weights, not for the means and the covariances"}
 Bütün $j$'ler için $N_j > 0$ olsun ve şunları koyun:
 $$ \hat\pi_j = \frac{N_j}{n} , \qquad \hat\mu_j = \frac{1}{N_j} \sum_{i=1}^{n} \gamma_{ij} x_i , \qquad \hat\Sigma_j = \frac{1}{N_j} \sum_{i=1}^{n} \gamma_{ij} (x_i - \hat\mu_j)(x_i - \hat\mu_j)^{\mathsf T} . $$ {#eq:gmm-m-step}
 Her $\hat\Sigma_j$ pozitif tanımlıysa $\hat\theta$, @eq:gmm-q-mixture fonksiyonunun tek maksimum noktasıdır.
@@ -34,9 +34,6 @@ $$ Q_j(\hat\mu_j, \Sigma) = -\frac{N_j}{2} \big( g(\Sigma) + p \log(2\pi) \big) 
 $\Sigma \ne S$ için $g(\Sigma) > g(S)$ olduğunu gösteririz. $B = S^{1/2} \Sigma^{-1} S^{1/2}$ olsun; bu, özdeğerleri $\lambda_1, \dots, \lambda_p > 0$ olan simetrik, pozitif tanımlı bir matristir. O zaman $\operatorname{tr} B = \operatorname{tr}(\Sigma^{-1} S)$ ve $\det B = \det S / \det \Sigma$'dır, dolayısıyla
 $$ g(\Sigma) - g(S) = \operatorname{tr} B - \log\det B - p = \sum_{l=1}^{p} (\lambda_l - \log \lambda_l - 1) \ge 0 . $$
 Eşitlik bütün $l$'ler için $\lambda_l = 1$, yani $B = I$, yani $\Sigma = S$ olmasını gerektirir.
-:::
-
-::: lean thm:gmm-m-step
 :::
 
 Her $\gamma_{ij}$ 0 ya da 1 olduğunda M adımı, her kümenin örneklem ortalamasını ve $N_j$ böleniyle [[sample-covariance|örneklem kovaryansı]]nı verir.

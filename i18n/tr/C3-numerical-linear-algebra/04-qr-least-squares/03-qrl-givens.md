@@ -1,7 +1,7 @@
 ---
 title: Givens dönmeleri
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/03-qrl-givens.md
-source_hash: "dbd7a597"
+source_hash: "0fcdd9ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bir yansıma, bir sütunun tamamında aynı anda sıfır oluşturur. Bazen yaln�
 ::: definition def:qrl-givens (Givens dönmesi)
 $1 \le i < k \le m$ olsun ve $c$ ile $s$, $c^{2} + s^{2} = 1$ olacak şekilde gerçek sayılar olsun. **Givens dönmesi** (Givens rotation) $G(i, k)$, $m$ mertebeli birim matrisin $i$ ve $k$ numaralı satır ve sütunlarındaki elemanları şunlarla değiştirilerek elde edilen matristir:
 $$ \begin{pmatrix} g_{ii} & g_{ik} \\ g_{ki} & g_{kk} \end{pmatrix} = \begin{pmatrix} c & s \\ -s & c \end{pmatrix} . $$
+:::
+
+::: lean def:qrl-givens
 :::
 
 $G(i, k) A$ çarpımı, $A$'nın yalnızca $i$ ve $k$ numaralı satırlarını değiştirir. $i$ numaralı satır, $i$ numaralı satırın $c$ katı artı $k$ numaralı satırın $s$ katı olur. $k$ numaralı satır ise $i$ numaralı satırın $-s$ katı artı $k$ numaralı satırın $c$ katı olur. Bunun maliyeti sütun başına $6$ flop'tur. Matris ortogonaldir, çünkü $i$ ve $k$ numaralı sütunları ortonormaldir ve diğerleri $I$'nın sütunlarıdır. $(a, b) \ne (0, 0)$ sayı çifti için
@@ -33,7 +36,7 @@ Hem bir dönme hem de bir yansıma $(3, 4)$'ü $(5, 0)$'a gönderebilir, ama bun
 5. | $t \leftarrow b/a$, $\tau \leftarrow \operatorname{sign}(a) \sqrt{1 + t^{2}}$, $c \leftarrow 1/\tau$, $s \leftarrow t/\tau$, $r \leftarrow a \tau$
 :::
 
-::: proposition prop:qrl-givens-safe (Dönme güvenlidir)
+::: proposition prop:qrl-givens-safe (Dönme güvenlidir) {lean="none: the claim is about the intermediate quantities of an algorithm in pseudocode and about overflow in floating point, which Mathlib does not model"}
 Kesin aritmetikte @alg:qrl-givens, $c^{2} + s^{2} = 1$ ve $\begin{pmatrix} c & s \\ -s & c \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} r \\ 0 \end{pmatrix}$ koşullarını sağlayan $c$, $s$ ve $r$ değerlerini verir ve $\lvert r \rvert = \sqrt{a^{2} + b^{2}}$ olur. Her ara nicelik mutlak değerce 2 ile ya da $\lvert r \rvert$ ile sınırlıdır. Bu yüzden kayan noktada, $r$ taşmadıkça hiçbir ara sonuç taşmaz.
 :::
 

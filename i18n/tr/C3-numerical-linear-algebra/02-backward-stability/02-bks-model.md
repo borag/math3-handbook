@@ -1,7 +1,7 @@
 ---
 title: Aritmetiğin modeli
 source: content/C3-numerical-linear-algebra/02-backward-stability/02-bks-model.md
-source_hash: "f066f346"
+source_hash: "88953be1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -71,6 +71,7 @@ $$ \gamma_n = \frac{nu}{1 - nu} \qquad (nu < 1) $$ {#eq:bks-gamma}
 
 ::: lemma lem:bks-gamma-rules ($\gamma_n$ için kurallar)
 $i = 1, \dots, n$ için $\lvert \delta_i \rvert \le u$ ve $\rho_i = \pm 1$ olsun ve $nu < 1$ olsun. O zaman
+
 1. $\prod_{i = 1}^{n} (1 + \delta_i)^{\rho_i} = 1 + \theta_n$ ve $\lvert \theta_n \rvert \le \gamma_n$;
 2. $(1 + \theta_k)(1 + \theta_j) = 1 + \theta_{k + j}$ ve $(1 + \theta_k)/(1 + \theta_j) = 1 + \theta_{k + j}$;
 3. $\gamma_k + \gamma_j + \gamma_k \gamma_j \le \gamma_{k + j}$;
@@ -84,6 +85,9 @@ olur. Burada 2., 3. ve 4. maddelerde görünen bütün indisler $(\text{indis}) 
 2. İki çarpımın çarpımı ve oranı, $k + j$ tane $(1 + \delta)^{\pm 1}$ çarpanının çarpımlarıdır. Bu yüzden onlara 1. madde uygulanır.
 3. $1 + \gamma_k = 1/(1 - ku)$ olduğundan sol taraf $(1 + \gamma_k)(1 + \gamma_j) - 1 = 1/((1 - ku)(1 - ju)) - 1$ olur. Şimdi $(1 - ku)(1 - ju) = 1 - (k + j)u + kju^2 \ge 1 - (k + j) u$ olduğundan sol taraf en çok $1/(1 - (k + j)u) - 1 = \gamma_{k + j}$ olur.
 4. Birincisi, $j \gamma_k = jku/(1 - ku) \le jku/(1 - jku) = \gamma_{jk}$. İkincisi, $\gamma_k + u = (ku + u - ku^2)/(1 - ku) \le (k + 1)u/(1 - ku) \le (k + 1)u/(1 - (k + 1)u) = \gamma_{k + 1}$.
+:::
+
+::: lean lem:bks-gamma-rules
 :::
 
 `TestGammaRules` testi, 3. ve 4. kuralları @sec:bks-model içindeki dört biçim için ve 20'ye kadar $k$ ile $j$ için kontrol eder. @exr:bks-lean-gamma-two, 1. maddenin $n = 2$ durumunu, iki üs de $+1$ olacak şekilde Lean'de kontrol eder. Uygulamada $nu$ çok küçüktür: çift duyarlıkta $n \le 10^{13}$ için $\gamma_n \le 1.01 \, nu$ olur. O zaman $\gamma_n$, önemli olan her basamağa kadar $nu$'dur ve bu cildin sınırları “$u$ bağıl büyüklüğünde $n$ yuvarlama” diye okunur.

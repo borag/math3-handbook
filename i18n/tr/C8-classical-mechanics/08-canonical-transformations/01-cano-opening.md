@@ -1,7 +1,7 @@
 ---
 title: "Faz uzayında koordinat değiştirmek"
 source: content/C8-classical-mechanics/08-canonical-transformations/01-cano-opening.md
-source_hash: "b74b3aac"
+source_hash: "28cd0c67"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $q = (q^1, \dots, q^n)$ ve $p = (p_1, \dots, p_n)$, $T^*Q$'nun doğal koordinatl
 
 ## Formu koruyan dönüşümler
 
-::: definition def:cano-canonical-transformation (Kanonik dönüşüm)
+::: definition def:cano-canonical-transformation (Kanonik dönüşüm) {lean="none: math3-lean has this definition for symplectic manifolds that are open sets of vector spaces, not yet for all symplectic manifolds"}
 $(N, \omega)$ ve $(\bar{N}, \bar\omega)$, aynı $2n$ boyutlu simplektik manifoldlar olsun (@def:dfm-symplectic-form). Pürüzsüz bir $\Phi \colon N \to \bar{N}$ dönüşümü şunu sağlıyorsa bir **kanonik dönüşüm**dür (canonical transformation), başka bir deyişle kanoniktir:
 $$ \Phi^*\bar\omega = \omega . $$ {#eq:cano-canonical}
 :::
@@ -19,7 +19,7 @@ Sözcüğün bu bölümdeki anlamı budur. Bazı kitaplar, $c \ne 0$ sabitiyle $
 
 Kanonik bir dönüşüm bir [[local-diffeomorphism|yerel difeomorfizmadır]]. Gerçekten de $d\Phi_z(v) = 0$ ise bütün $w$'ler için $\omega_z(v, w) = \bar\omega(d\Phi_z v, d\Phi_z w) = 0$'dır, dolayısıyla $v = 0$'dır. Ama @ex:cano-polar örneğinin göstereceği gibi, birebir olması gerekmez. $(\Psi \circ \Phi)^* = \Phi^*\Psi^*$ olduğundan, kanonik dönüşümlerin bileşkeleri kanoniktir ve kanonik bir difeomorfizmanın tersi de kanoniktir.
 
-::: definition def:cano-canonical-coordinates (Kanonik koordinatlar)
+::: definition def:cano-canonical-coordinates (Kanonik koordinatlar) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $2n$ boyutlu bir simplektik manifoldun açık bir $U$ kümesi üzerindeki **kanonik koordinatlar** (canonical coordinates), $U$ üzerinde $\omega = \sum_i dq^i \wedge dp_i$ olan bir $(q^1, \dots, q^n, p_1, \dots, p_n)$ haritasıdır.
 :::
 
@@ -62,7 +62,7 @@ Birim kare (kesikli) ve düzlemin üç doğrusal kanonik dönüşümü altındak
 
 ## Alanlar birlikte gider
 
-::: proposition prop:cano-fields (Kanonik dönüşümler ve Hamilton alanları)
+::: proposition prop:cano-fields (Kanonik dönüşümler ve Hamilton alanları) {lean="none: math3-lean proves this for symplectic manifolds that are open sets of vector spaces, not yet for all symplectic manifolds"}
 $\Phi \colon N \to \bar{N}$, aynı boyutlu simplektik manifoldlar arasında pürüzsüz bir dönüşüm olsun. O zaman $\Phi$, ancak ve ancak $\bar{N}$ üzerindeki her pürüzsüz $H$ için $N$ üzerindeki $X_{H \circ \Phi}$ alanı $X_H$ ile $\Phi$-ilişkiliyse kanoniktir:
 $$ d\Phi_z\bigl( X_{H \circ \Phi}(z) \bigr) = X_H(\Phi(z)) , \qquad z \in N . $$ {#eq:cano-fields}
 :::

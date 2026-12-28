@@ -1,7 +1,7 @@
 ---
 title: Çekirdek ve görüntü
 source: content/A1-linear-algebra/06-linear-maps/02-kernel-and-image.md
-source_hash: "204e4713"
+source_hash: "dee3c338"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $T \colon V \to W$ bir doğrusal dönüşüm olsun. $T$'nin **görüntü**sü (i
 $$ \operatorname{im} T = \{\, T\mathbf{v} \mid \mathbf{v} \in V \,\} . $$
 :::
 
+::: lean def:image
+:::
+
 Çekirdek $V$ tanım kümesinin içindedir, görüntü ise $W$ değer kümesinin içindedir. Bir $A$ matrisinin dönüşümü için çekirdek sıfır uzayı, görüntü sütun uzayıdır: $\ker A = N(A)$ ve $\operatorname{im} A = C(A)$. Bazı kitaplar görüntüye $T$'nin erimi, bazıları çekirdeğe $T$'nin sıfır uzayı der.
 
 ::: proposition prop:kernel-image-subspaces (Çekirdek ve görüntü alt uzaydır)
@@ -26,6 +29,9 @@ $T \colon V \to W$ doğrusal olsun. O zaman $\ker T$, $V$'nin bir alt uzayıdır
 
 ::: proof
 @thm:subspace-test teoremini kullanırız. @prop:linear-map-rules gereğince $T\mathbf{0} = \mathbf{0}$ olduğundan $\mathbf{0}$ iki kümenin de içindedir. $T\mathbf{u} = \mathbf{0}$ ve $T\mathbf{v} = \mathbf{0}$ ise $T(\mathbf{u} + \mathbf{v}) = \mathbf{0} + \mathbf{0} = \mathbf{0}$ ve $T(c\mathbf{u}) = c\mathbf{0} = \mathbf{0}$ olur. Yani çekirdek toplama ve skaler kat almaya göre kapalıdır. Görüntü için $T\mathbf{u}$ ile $T\mathbf{v}$'nin toplamı $T(\mathbf{u} + \mathbf{v})$'dir ve $c\,T\mathbf{u} = T(c\mathbf{u})$ olur. Yani değerlerin toplamları ve skaler katları da değerdir.
+:::
+
+::: lean prop:kernel-image-subspaces
 :::
 
 @fig:kernel-image, $\mathbb{R}^3$'ten kendisine giden bir dönüşüm için iki alt uzayı gösteriyor. Dönüşüm uzayı bir düzleme yassılaştırır ve bir doğru boyunca bütün vektörler orijine gider.
@@ -53,6 +59,9 @@ Bir $T$ doğrusal dönüşümü ancak ve ancak $\ker T = \{\mathbf{0}\}$ ise bir
 $T$ birebir olsun ve $T\mathbf{v} = \mathbf{0}$ olsun. Ayrıca $T\mathbf{0} = \mathbf{0}$ olduğundan birebirlik $\mathbf{v} = \mathbf{0}$ verir. Yani çekirdek $\{\mathbf{0}\}$'dır. Tersine, $\ker T = \{\mathbf{0}\}$ ve $T\mathbf{u} = T\mathbf{v}$ olsun. O zaman $T(\mathbf{u} - \mathbf{v}) = T\mathbf{u} - T\mathbf{v} = \mathbf{0}$ olur. Yani $\mathbf{u} - \mathbf{v}$ çekirdektedir ve $\mathbf{u} = \mathbf{v}$ olur.
 :::
 
+::: lean prop:kernel-injective
+:::
+
 Genel bir fonksiyonda birebirlik her nokta çiftini sorgular. Doğrusal bir dönüşümde yalnızca $\mathbf{0}$'a giden noktalara bakmak yeter. $\mathcal{P}_n$ üzerindeki türev birebir değildir, çünkü $D1 = D0 = 0$. $J \colon \mathcal{P}_n \to \mathcal{P}_{n+1}$ integrali birebirdir: $Jp = 0$ ise $p = DJp = 0$ olur. Örten değildir, çünkü her $Jp$ değeri için $(Jp)(0) = 0$ olur ve $1$ sabit polinomu bir değer değildir.
 
 ## $T\mathbf{v} = \mathbf{w}$ denkleminin çözümleri
@@ -65,6 +74,9 @@ $T \colon V \to W$ doğrusal olsun ve $T\mathbf{v}_0 = \mathbf{w}$ olsun. O zama
 
 ::: proof
 Doğrusallıktan $T(\mathbf{v} - \mathbf{v}_0) = T\mathbf{v} - \mathbf{w}$ olur. Bu vektör ancak ve ancak $T\mathbf{v} = \mathbf{w}$ ise $\mathbf{0}$'dır.
+:::
+
+::: lean prop:fibers
 :::
 
 Demek ki $\mathbf{w}$ görüntüde değilse $T\mathbf{v} = \mathbf{w}$ denkleminin çözüm kümesi boştur. Görüntüdeyse çözüm kümesi, $\mathbf{v}_0$ kadar kaydırılmış bir çekirdek kopyasıdır. @fig:fibers, düzlemden doğruya giden bir dönüşüm için bu kopyaları gösteriyor. Her çözüm kümesi çekirdeğe paralel bir doğrudur ve doğrular birbirini kesmeden düzlemi doldurur.

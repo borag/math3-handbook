@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C8-classical-mechanics/08-canonical-transformations/exercises.md
-source_hash: "917ff4d0"
+source_hash: "a56dcdfc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -99,4 +99,7 @@ open Matrix in
 example : (Matrix.J (Fin 2) ℝ)ᵀ = -Matrix.J (Fin 2) ℝ := by
   sorry
 ```
+:::
+
+::: lean exr:cano-lean
 :::

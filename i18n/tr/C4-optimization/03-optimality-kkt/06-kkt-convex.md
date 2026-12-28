@@ -1,7 +1,7 @@
 ---
 title: Dışbükey programlar ve Slater koşulu
 source: content/C4-optimization/03-optimality-kkt/06-kkt-convex.md
-source_hash: "89fa5079"
+source_hash: "33b0d007"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ f(x) \ge f(x) + \sum_i \lambda_i g_i(x) + \sum_j \nu_j h_j(x) = \mathcal{L}(x
 burada ilk adımda $\lambda_i g_i(x) \le 0$ ve $h_j(x) = 0$, son adımda ise tamamlayıcı gevşeklik kullanılır.
 :::
 
+::: lean thm:kkt-sufficient
+:::
+
 İspat daha fazlasını gösterir: $x^*$, $\mathcal{L}(\cdot, \lambda, \nu)$ fonksiyonunu yalnızca $S$ üzerinde değil, bütün $\mathbb{R}^n$ üzerinde minimize eder. Kısıtlar doğru fiyatlarla amaç fonksiyonuna taşınmıştır. Bölüm 4, dual problemi bu fikrin üzerine kurar.
 
 ## Slater koşulu
@@ -28,6 +31,9 @@ Karşıt yön için bir kısıt nitelemesi gerekir. $g(x) = x^2 \le 0$ kısıtı
 
 ::: definition def:kkt-slater (Slater koşulu)
 Bir dışbükey programın bir **Slater noktası**, yani $g_i(\bar x) < 0$ eşitsizliklerini her $i$ için ve $h_j(\bar x) = 0$ eşitliklerini her $j$ için sağlayan bir $\bar x$ noktası varsa programın **Slater koşulu**nu (Slater's condition) sağladığı söylenir.
+:::
+
+::: lean def:kkt-slater
 :::
 
 Slater koşulu, problemin bütününün bir özelliğidir ve kontrol etmesi kolaydır: tek bir nokta yeter. Açılış problemi için $(0, 0)$ bir Slater noktasıdır. $-w_i \le 0$ eşitsizliklerini içeren @eq:kkt-markowitz portföy problemi için bir Slater noktası, bütün $w_i > 0$ olan ve ortalama getirisi $r$ olan bir portföydür. $r$, $\mu_i$ değerlerinin en küçüğü ile en büyüğü arasında kesin olarak yer alıyorsa böyle bir portföy vardır.
@@ -63,6 +69,9 @@ Bir sonuç daha: çarpanlar tek bir minimum noktasına değil, probleme aittir.
 
 ::: proof
 @thm:kkt-sufficient ispatı gereğince $x^*$, $\mathcal{L}(\cdot) = \mathcal{L}(\cdot, \lambda^*, \nu^*)$ fonksiyonunu $\mathbb{R}^n$ üzerinde $\mathcal{L}(x^*) = f(x^*) = p^*$ değeriyle minimize eder. $x^{**}$ başka bir minimum noktası olsun. O zaman $p^* \le \mathcal{L}(x^{**}) = p^* + \sum_i \lambda^*_i g_i(x^{**}) \le p^*$ olur. Böylece her $\lambda^*_i g_i(x^{**}) = 0$'dır ve $x^{**}$ da $\mathcal{L}$ fonksiyonunu minimize eder. Fermat kuralı $\nabla \mathcal{L}(x^{**}) = 0$ verir.
+:::
+
+::: lean prop:kkt-multipliers-independent
 :::
 
 ::: check chk:kkt-convex

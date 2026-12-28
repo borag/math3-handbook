@@ -1,7 +1,7 @@
 ---
 title: L-pürüzsüz dışbükey fonksiyonlar için hız
 source: content/C4-optimization/06-gradient-descent/02-gdes-convex.md
-source_hash: "0fdb0106"
+source_hash: "02aa3a80"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ Ayrıca $\nabla f(x_k) \to 0$ olur.
 @eq:cvxf-sufficient-decrease gereğince her $j$ için $\frac{1}{2L} \lVert \nabla f(x_j) \rVert^2 \le f(x_j) - f(x_{j+1})$. Bu eşitsizlikleri $j = 0, \dots, k - 1$ için toplayın. Sağ taraflar teleskopik olur:
 $$ \frac{1}{2L} \sum_{j=0}^{k-1} \lVert \nabla f(x_j) \rVert^2 \le f(x_0) - f(x_k) \le f(x_0) - f_{\inf} . $$
 $k$ sayının minimumu en çok ortalamalarına eşittir; bu da @eq:gdes-nonconvex-rate eşitsizliğini verir. Kısmi toplamlar için sınır her $k$ için geçerlidir, bu yüzden $\sum_j \lVert \nabla f(x_j) \rVert^2$ serisi yakınsar ve terimleri $0$'a yakınsar.
+:::
+
+::: lean thm:gdes-nonconvex-rate
 :::
 
 Teorem, ilk $k$ yineleme arasında yaklaşık bir kritik nokta verir; bir minimuma yakın bir nokta vermez. Şu fonksiyonu alalım:

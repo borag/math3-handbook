@@ -1,7 +1,7 @@
 ---
 title: Elemanter bölenler
 source: content/A3-groups/08-abelian-groups/05-fab-elementary-divisors.md
-source_hash: "84907000"
+source_hash: "c382eb51"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ burada $p_i$ asallarının farklı olması gerekmez. $p_i^{a_i}$ asal kuvvetleri
 
 ::: proof
 @thm:fab-structure içindeki her $\mathbb{Z}/d_j$ çarpanını yukarıdaki gibi ayırın. Teklik, aşağıdaki @thm:fab-uniqueness ile gösterilir.
+:::
+
+::: lean cor:fab-elementary
 :::
 
 ::: definition def:fab-elementary-divisors (Elemanter bölenler)

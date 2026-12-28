@@ -1,7 +1,7 @@
 ---
 title: "Dayanıklı regresyon"
 source: content/C5-data-analysis/02-linear-models/06-linm-robust.md
-source_hash: "68ea7a2d"
+source_hash: "e3fc6516"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Bazı $Z_m$ için $T(Z_m)$ tanımlı değilse supremum $\infty$ kabul edilir.
 
 Bir regresyon için bir nokta, bir $(x_i, y_i)$ ikilisidir.
 
-::: theorem thm:linm-breakdown (En küçük karelerin ve ortancanın çöküşü)
+::: theorem thm:linm-breakdown (En küçük karelerin ve ortancanın çöküşü) {lean="none: this library has the breakdown point of least squares, but not that of the median"}
 1. $X$'in rankı $p$ olsun ve birlerden oluşan bir sütunu bulunsun. En küçük kareler kestiricisi için her veri kümesinde $\varepsilon^* = 1/n$'dir. $y_i$'nin yerine $y_i + t$ konursa $\hat\beta$, $t\,(X^{\mathsf T} X)^{-1} x_i$ kadar değişir.
 2. $n$ sayının örneklem ortancası için her veri kümesinde $\varepsilon^* = \lceil n/2 \rceil / n$'dir.
 :::
@@ -29,9 +29,6 @@ Bir regresyon için bir nokta, bir $(x_i, y_i)$ ikilisidir.
 ::: proof
 1. $\hat\beta = (X^{\mathsf T} X)^{-1} X^{\mathsf T} y$ kestiricisi $y$'ye göre doğrusaldır ve $y + t e_i$, $X^{\mathsf T} y$'ye $t x_i$ ekler. $x_i$ satırında sabit terimin 1 elemanı bulunur, bu yüzden $t (X^{\mathsf T} X)^{-1} x_i$ değişimi, sıfırdan farklı sabit bir vektörün $t$ katıdır. Değiştirilen tek bir nokta yeter.
 2. @exr:linm-breakdown-median ispatı ister; ispat, ortancanın her iki yanındaki noktaların sayılmasıdır.
-:::
-
-::: lean thm:linm-breakdown
 :::
 
 Otomobiller için, ilk otomobil olan bir Chevrolet Chevelle Malibu'nun yakıt ekonomisindeki 162'lik bir yazım hatası, @eq:linm-line doğrusunun eğimini 0.30 değiştirir. Ortancaya daha yakın olan, ama ortalamanın etkinliğinin çoğunu koruyan bir uyum istiyoruz.

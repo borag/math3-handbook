@@ -1,7 +1,7 @@
 ---
 title: "Ağırlıklar ve ilkel vektörler"
 source: content/A9-lie-algebras/02-sl2-representations/02-sltw-weights.md
-source_hash: "cf85c105"
+source_hash: "8e0e5d5a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ $\mathbb{C}^2 \otimes \mathbb{C}^2$ içinde, @eq:sltw-on-xy içindeki gibi, her 
 
 ## e'yi f'nin ötesine geçirmek
 
-::: lemma lem:sltw-commutation (Komütasyon kuralları)
+::: lemma lem:sltw-commutation (Komütasyon kuralları) {lean="none: this library has only the action on a primitive vector, not the rules for the operators"}
 $\mathfrak{sl}_2$ üzerinde bir $V$ modülünün doğrusal operatörlerinin cebirinde, her $k \ge 1$ tam sayısı için
 $$ [h, f^k] = -2k f^k, \qquad [e, f^k] = k f^{k-1}(h - k + 1) . $$ {#eq:sltw-commutation}
 :::
@@ -75,9 +75,6 @@ Her iki kural da operatörler için $[a, bc] = [a, b]c + b[a, c]$ özdeşliğini
 $k$ için geçerli olduklarını varsayalım. Birincisi için $[h, f^{k+1}] = [h, f^k]f + f^k[h, f] = -2kf^{k+1} - 2f^{k+1} = -2(k+1)f^{k+1}$'dir. İkincisi için
 $$ [e, f^{k+1}] = [e, f^k]f + f^k[e, f] = kf^{k-1}(h - k + 1)f + f^kh . $$
 $hf = fh - 2f = f(h - 2)$ olduğundan ilk terim $kf^k(h - 2 - k + 1) = kf^k(h - k - 1)$'dir. Toplam $f^k(kh - k(k + 1) + h) = (k + 1)f^k(h - k)$'dir; bu, $k + 1$ için kuraldır.
-:::
-
-::: lean lem:sltw-commutation
 :::
 
 İspat hiç bölme kullanmaz, dolayısıyla lemma her cisim üzerinde geçerlidir. Ağırlığı $\lambda$ olan bir $v$ ilkel vektörü üzerinde $f^kev$ terimi $0$'dır ve ikinci kural şu biçimi alır:

@@ -1,7 +1,7 @@
 ---
 title: İniş yöntemleri
 source: content/C4-optimization/06-gradient-descent/01-gdes-descent.md
-source_hash: "2b7d612a"
+source_hash: "af292a84"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Bölümün tamamında $f \colon \mathbb{R}^n \to \mathbb{R}$ türevlenebilirdir,
 $\langle \nabla f(x), d \rangle < 0$ olduğunda, $d \in \mathbb{R}^n$ vektörüne $f$ fonksiyonunun $x$ noktasındaki **iniş yönü** (descent direction) denir.
 :::
 
+::: lean def:gdes-descent-direction
+:::
+
 Bir iniş yönü boyunca $f$, bütün küçük adımlar için azalır: $\varphi(t) = f(x + t d)$ için $\varphi'(0) = \langle \nabla f(x), d \rangle < 0$ olur. $d$ birim vektörleri arasında Cauchy-Schwarz eşitsizliği $\langle \nabla f(x), d \rangle \ge - \lVert \nabla f(x) \rVert$ verir ve eşitlik ancak ve ancak $d = -\nabla f(x) / \lVert \nabla f(x) \rVert$ ise sağlanır. Demek ki negatif gradyan en dik iniş yönüdür. Simetrik pozitif tanımlı bir $D$ ve $\nabla f(x) \ne 0$ için $-D \nabla f(x)$ vektörü de bir iniş yönüdür. Bölüm 8'deki Newton yöntemi $D$ matrisini ters Hesse matrisi olarak alır.
 
 ::: definition def:gdes-step-size (Adım uzunluğu)
 Bir $x_0$ noktasından başlayan gradyan inişi şu yinelemedir:
 $$ x_{k+1} = x_k - t_k \nabla f(x_k) , \qquad k = 0, 1, 2, \dots $$ {#eq:gdes-iteration}
 $t_k > 0$ sayısına $k$. adımın **adım uzunluğu** (step size) denir.
+:::
+
+::: lean def:gdes-step-size
 :::
 
 Makine öğrenmesinde adım uzunluğuna öğrenme oranı denir. Adım uzunluğu sabit olabilir, $t_k = t$; kesin olabilir, yani $t \ge 0$ üzerinde $t \mapsto f(x_k - t g_k)$ fonksiyonunu minimize edebilir; ya da @alg:gradient-descent içindeki geri izleme gibi bir doğru araması ile bulunabilir. @sec:gdes-line-search son ikisini ele alır.
@@ -42,6 +48,9 @@ $$ f(x - t g) \le f(x) - t \Big( 1 - \frac{L t}{2} \Big) \lVert g \rVert^2 . $$ 
 $y - x = -t g$ alınarak @eq:cvxf-descent gereğince şu elde edilir:
 $$ f(x - t g) \le f(x) + \langle g, -t g \rangle + \frac{L}{2} \lVert t g \rVert^2 = f(x) - t \lVert g \rVert^2 + \frac{L t^2}{2} \lVert g \rVert^2 , $$
 Bu da @eq:gdes-one-step eşitsizliğidir. $0 < t < 2/L$ için $t(1 - Lt/2)$ çarpanı pozitiftir.
+:::
+
+::: lean prop:gdes-one-step
 :::
 
 $t(1 - Lt/2)$ çarpanı $t = 1/L$ noktasında en büyüktür ve orada $1/(2L)$ değerine eşittir. Bu, @eq:cvxf-sufficient-decrease içindeki yeterli azalmadır: $f(x_{k+1}) \le f(x_k) - \frac{1}{2L} \lVert g_k \rVert^2$. @fig:gdes-descent-lemma içindeki resimde $1/L$ adımı, $f$ grafiğinin üstünde kalan @eq:cvxf-descent parabolünün en alçak noktasına gider. @exr:gdes-lean-step alıştırması cebiri Lean ile kontrol eder.

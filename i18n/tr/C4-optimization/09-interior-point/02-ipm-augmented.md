@@ -1,7 +1,7 @@
 ---
 title: Genişletilmiş Lagrange fonksiyonu
 source: content/C4-optimization/09-interior-point/02-ipm-augmented.md
-source_hash: "2840beed"
+source_hash: "43d18135"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Ceza yöntemi, $\rho$ büyük alınarak $h(x_\rho) \approx \nu^* / \rho$ olan k�
 ::: definition def:ipm-augmented-lagrangian (Genişletilmiş Lagrange fonksiyonu)
 $h(x) = 0$ kısıtı altında $f(x)$ fonksiyonunu minimize etme problemi için $\rho > 0$ cezasıyla **genişletilmiş Lagrange fonksiyonu** (augmented Lagrangian) şudur:
 $$ L_\rho(x, \nu) = f(x) + \langle \nu, h(x) \rangle + \frac{\rho}{2} \lVert h(x) \rVert^2 . $$ {#eq:ipm-augmented}
+:::
+
+::: lean def:ipm-augmented-lagrangian
 :::
 
 Bu, @eq:kkt-lagrange-function ile verilen Lagrange fonksiyonuna karesel ceza eklenmiş hâlidir. $x$'e göre gradyanı $\nabla f(x) + J(x)^{\mathsf T} (\nu + \rho h(x))$ ifadesidir. Dolayısıyla $x_+$, $L_\rho(\cdot, \nu)$ fonksiyonunu minimize ediyorsa, $x_+$ Lagrange koşulunu $\nu + \rho h(x_+)$ çarpanıyla sağlar ve yalnızca $h(x_+) = 0$ kısıtı sağlanmayabilir. Bu, çarpanların güncellenmesini akla getirir.
@@ -58,6 +61,9 @@ Dolayısıyla $h(x_\nu)$, içbükey $d_\rho$ fonksiyonunun $\nu$ noktasındaki b
 
 ::: proof
 $L_\rho$, $\nu$'ye göre afin olduğundan $d_\rho(\nu') \le L_\rho(x_\nu, \nu') = L_\rho(x_\nu, \nu) + \langle h(x_\nu), \nu' - \nu \rangle = d_\rho(\nu) + \langle h(x_\nu), \nu' - \nu \rangle$ elde ederiz.
+:::
+
+::: lean prop:ipm-multipliers-dual-ascent
 :::
 
 Örnekte $d_\rho$, türevi $h(x_\nu) = -(\nu + 1)/(1 + \rho)$ olan içbükey kuadratik bir fonksiyondur, dolayısıyla ikinci türevi $-1/(1 + \rho)$ olur. Gradyan boyunca atılan $\rho$ adımı, hatanın $1 - \rho/(1 + \rho) = 1/(1 + \rho)$ katını bırakır. Daha büyük bir $\rho$, $d_\rho$ fonksiyonunu daha düz yapar ve yükselişi hızlandırır. Ancak @prop:ipm-penalty-conditioning gereğince alt problemlerin koşullanması kötüleşir. Orta büyüklükte bir $\rho$, iyi koşullanmış alt problemlerle hızlı yakınsama sağlar. Yöntemin uygulamada başarılı olmasının nedeni budur.

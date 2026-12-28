@@ -1,7 +1,7 @@
 ---
 title: Pratikte en iyiye yakın yaklaşım
 source: content/C1-numerical-analysis/04-best-approximation/06-bap-near-best.md
-source_hash: "f7b7b099"
+source_hash: "bd1c7a05"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,16 +14,13 @@ En iyi hata $E_n(f)$ (noktalar) ve Chebyshev noktalarındaki interpolasyon polin
 
 ## En iyiye yakınlık sınırı
 
-::: proposition prop:bap-near-best (Chebyshev interpolasyonu en iyiye yakındır)
+::: proposition prop:bap-near-best (Chebyshev interpolasyonu en iyiye yakındır) {lean="none: this library has only the bound with the Lebesgue constant, not the bound with the logarithm"}
 $p_n$, $f \in C[-1, 1]$ fonksiyonunu $\cos(j\pi/n)$, $j = 0, \dots, n$ Chebyshev noktalarında interpole etsin. O zaman şu eşitsizlik geçerlidir:
 $$ \lVert f - p_n \rVert_\infty \le \Bigl( 2 + \frac{2}{\pi} \log(n + 1) \Bigr) E_n(f) . $$ {#eq:bap-near-best}
 :::
 
 ::: proof
 Lebesgue eşitsizliğini (@thm:itp-lebesgue) minimax yaklaşımı $p^*$ ile uygularsak $\lVert f - p_n \rVert_\infty \le (1 + \Lambda_n) E_n(f)$ olur. Chebyshev noktaları için $\Lambda_n \le \frac{2}{\pi} \log(n + 1) + 1$ olur. Bu, @sec:itp-runge içinde [@trefethen2019, Bölüm 15] kaynağından aktarılan sınırdır.
-:::
-
-::: lean prop:bap-near-best
 :::
 
 Çarpan $n = 100$ için $4.9$, $n = 1000$ için $6.4$ ve $n \le 10^{5}$ için $10$'dan azdır. Yani Chebyshev interpolasyonu, her sürekli $f$ için aynı dereceli en iyi polinoma göre bir ondalık basamaktan az kayıp verir. Uygulamada kayıp daha da küçüktür. Paketin Go örneği $E_n(e^{x})$ değerini, interpolasyon polinomunun hatasını ve bunların oranını yazdırır:

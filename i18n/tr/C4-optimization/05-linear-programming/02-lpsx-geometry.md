@@ -1,7 +1,7 @@
 ---
 title: Doğrusal programın geometrisi
 source: content/C4-optimization/05-linear-programming/02-lpsx-geometry.md
-source_hash: "d05cd1ce"
+source_hash: "b40b2254"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ $$ x_B = A_B^{-1} b , \qquad x_j = 0 \ \text{şu değerler için: } j \in N . $$
 $j$ indisi $B$ içinde olan $x_j$ değişkenlerine temel, diğerlerine temel olmayan değişken denir.
 :::
 
+::: lean def:lpsx-basic-solution
+:::
+
 Temel çözüm $Ax = A_B x_B = b$ eşitliğini sağlar ama negatif elemanlar içerebilir.
 
 ::: definition def:lpsx-basic-feasible (Temel olurlu çözüm)
 $x_B \ge 0$ olan bir temel çözüme **temel olurlu çözüm** (basic feasible solution) denir. Bu durumda $B$ olurlu bir tabandır.
+:::
+
+::: lean def:lpsx-basic-feasible
 :::
 
 @eq:lpsx-diet-standard diyet probleminde üç sütunluk $\binom53 = 10$ liste vardır. Onu da tersinir matris verir ve dördü temel olurlu çözüm verir:

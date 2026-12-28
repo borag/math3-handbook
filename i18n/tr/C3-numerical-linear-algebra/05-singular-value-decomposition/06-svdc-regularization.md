@@ -1,7 +1,7 @@
 ---
 title: Kötü konulmuş problemler ve düzenlileştirme
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/06-svdc-regularization.md
-source_hash: "2110a07f"
+source_hash: "4b2846ae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bulanıklaştırma probleminin Picard grafiği: $\sigma_i$ (siyah çizgi), $\lve
 
 Küçük $i$ için $u_i^{\mathsf T} b$ katsayıları $\sigma_i$'den hızlı azalır ve oranlar düşer; en küçük değer $i = 17$'dedir. $\sigma_i$ değerleri gürültü düzeyini $i = 29$'da geçer. Bundan sonra $u_i^{\mathsf T} b$ çoğunlukla gürültüdür; $i > 30$ için ortancası $4.0 \cdot 10^{-4}$'tür ve oranlar $1/\sigma_i$ gibi büyür. Hansen, kesin verinin, ilk kısmın işe yaramasını sağlayan özelliğine bir ad verdi [@hansen1990].
 
-::: definition def:svdc-picard (Ayrık Picard koşulu)
+::: definition def:svdc-picard (Ayrık Picard koşulu) {lean="none: an informal definition, since a decay on average above the noise level is not a mathematical condition"}
 $A = U \Sigma V^{\mathsf T}$ olsun ve $b_{\mathrm{ex}} = A x_{\mathrm{ex}}$ kesin sağ taraf olsun. $\sigma_i$ gürültü düzeyinin üstünde kaldığı sürece $\lvert u_i^{\mathsf T} b_{\mathrm{ex}} \rvert$ katsayıları ortalamada tekil değerler $\sigma_i$'den hızlı azalıyorsa, veri **ayrık Picard koşulu**nu (discrete Picard condition) sağlar.
 :::
 
@@ -38,6 +38,9 @@ $$ \lVert A x - b \rVert_2^{2} + \lambda^{2} \lVert x \rVert_2^{2} . $$ {#eq:svd
 $\lambda$ sayısına düzenlileştirme parametresi denir.
 :::
 
+::: lean def:svdc-tikhonov
+:::
+
 Tikhonov yöntemi 1963'te integral denklemleri için önermiştir [@tikhonov1963]. İstatistikte aynı yöntem sırt regresyonudur [@hoerl1970].
 
 ::: proposition prop:svdc-tikhonov-stacked (En küçük kareler olarak Tikhonov)
@@ -50,9 +53,12 @@ ve $(A^{\mathsf T} A + \lambda^{2} I) x = A^{\mathsf T} b$ denklemini sağlar.
 @eq:svdc-stacked içindeki normun karesi $\lVert A x - b \rVert^{2} + \lVert \lambda x \rVert^{2}$'dir ve bu @eq:svdc-tikhonov ifadesidir. Üst üste konmuş matris, $\lambda I$'nın bağımsız sütunlarını içerir. Bu yüzden en küçük kareler çözümü tektir ve normal denklemleri sağlar (@thm:normal-equations). Bu matrisin Gram matrisi $A^{\mathsf T} A + \lambda^{2} I$'dır ve $(b, 0)$ ile çarpımı $A^{\mathsf T} b$'dir.
 :::
 
+::: lean prop:svdc-tikhonov-stacked
+:::
+
 Dolayısıyla $(m + n) \times n$ boyutlu üst üste konmuş matrisin Householder QR ayrışımı, $A^{\mathsf T} A$'yı oluşturmadan $x_\lambda$'yı hesaplar (@exr:svdc-stacked).
 
-::: theorem thm:svdc-filter (Tikhonov bir filtredir)
+::: theorem thm:svdc-filter (Tikhonov bir filtredir) {lean="none: the statement is written in the coefficients of a full SVD with its singular vectors, and Mathlib has no SVD of a rectangular matrix"}
 $A = U \Sigma V^{\mathsf T}$, tekil değerleri $\sigma_1, \dots, \sigma_n$ olan bir tekil değer ayrışımı olsun; $m \ge n$ ve $\lambda > 0$ olsun. O zaman $x_\lambda$, filtre çarpanları şunlar olan @eq:svdc-filtered filtrelenmiş çözümüdür:
 $$ \varphi_i = \frac{\sigma_i^{2}}{\sigma_i^{2} + \lambda^{2}} , $$ {#eq:svdc-tik-filter}
 Burada $\sigma_i = 0$ olduğunda terim 0'dır. $c_i = u_i^{\mathsf T} b$ olsun ve $b_\perp$, $b$'nin $u_1, \dots, u_n$ vektörlerinin germesi dışında kalan kısmı olsun. O zaman

@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/C6-signal-processing/00-front/01-c6-how-to-use.md
-source_hash: "64792b95"
+source_hash: "6ee7e194"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Her bölüm aynı parçalardan oluşur.
 
 Birkaç teorem ispatsız ifade edilir, çünkü ispatları bu kitaba sığmayacak kadar çok şey gerektirir. Bölüm 2'de Landau'nun örneklerin yoğunluğu üzerine teoremi, Bölüm 6'da Hudson'ın Wigner dağılımı üzerine teoremi ve Bölüm 10'da Fourier matrisinin rastgele satırları üzerine sonuç bunlar arasındadır. Metin bu teoremlerin her birini işaretler ve ispatının nerede bulunacağını söyler.
 
-Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve onun nasıl okunacağını F1, Bölüm 12 öğretir. Lean'in kütüphanesi Mathlib'de ayrık Fourier dönüşümü, $L^2$'de Fourier serileri, doğru üzerinde Plancherel teoremi, Poisson toplama formülü ve Gauss ölçüleri vardır. 2026'nın sonunda kütüphanede yaptığımız aramada örnekleme teoremi, dalgacık ve kısıtlı izometri bulamadık. Bu yüzden bu kitabın Lean alıştırmaları, ispatların içindeki toplamlarla, eşitsizliklerle ve doğrusal cebirle çalışır.
+Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Kısım 1.6'dan başlayarak onun nasıl okunacağını öğretir. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Lean'in kütüphanesi Mathlib'de ayrık Fourier dönüşümü, $L^2$'de Fourier serileri, doğru üzerinde Plancherel teoremi, Poisson toplama formülü ve Gauss ölçüleri vardır. 2026'nın sonunda kütüphanede yaptığımız aramada örnekleme teoremi, dalgacık ve kısıtlı izometri bulamadık. Bu yüzden bu kitabın Lean alıştırmaları, ispatların içindeki toplamlarla, eşitsizliklerle ve doğrusal cebirle çalışır.
 
 ## Nasıl okunmalı
 

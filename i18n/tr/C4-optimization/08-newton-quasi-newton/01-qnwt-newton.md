@@ -1,7 +1,7 @@
 ---
 title: Minimizasyon için Newton yöntemi
 source: content/C4-optimization/08-newton-quasi-newton/01-qnwt-newton.md
-source_hash: "bf4b1429"
+source_hash: "8ad065df"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Hata $o(\lVert p \rVert^2)$ mertebesindedir. $\nabla^2 f(x_k)$ pozitif tanımlı
 $\nabla^2 f(x_k)$ pozitif tanımlı olsun. $x_k$ noktasındaki **Newton adımı** (Newton step), şu doğrusal denklem sisteminin $p_k$ çözümüdür:
 $$ \nabla^2 f(x_k) \, p = - \nabla f(x_k) , $$ {#eq:qnwt-newton-system}
 yani @eq:qnwt-model modelinin minimum noktasıdır. $x_0$ noktasından başlayıp $k = 0, 1, 2, \dots$ için $x_{k+1} = x_k + p_k$ alan yönteme **minimizasyon için Newton yöntemi** (Newton's method for minimization) denir.
+:::
+
+::: lean def:qnwt-newton-step
 :::
 
 Demek ki bu, N1'deki (@alg:newton) ve N2'deki (@alg:newton-rn) [[newton-method|Newton yönteminin]] $\nabla f = 0$ denklemine uygulanmasıdır; bu denklemin Jacobi matrisi Hesse matrisidir. Tek değişkende adım $x_{k+1} = x_k - f'(x_k) / f''(x_k)$ olur. Minimizasyon üç şey ekler: Hesse matrisi simetriktir, kesin bir minimum noktasının yakınında pozitif tanımlıdır (@prop:kkt-second-order-unconstrained) ve $f$'nin değerleri bir adımı değerlendirmeye yarar.

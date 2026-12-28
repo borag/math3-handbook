@@ -1,7 +1,7 @@
 ---
 title: Golub-Reinsch algoritması
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/04-svdc-golub-reinsch.md
-source_hash: "b4ba69eb"
+source_hash: "e9ee6f03"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $T$ üzerinde $\mu$ kaydırmalı bir QR adımı $T - \mu I = Q R$ ayrışımın�
 $d = (5, 4, 3, 2, 1)$ ve bütün $f_i = 1$ olan $5 \times 5$ matris üzerinde bir kapalı adım. Her çerçeve, iki sütunun ya da iki satırın bir dönmesinden sonraki matrisi gösterir. Köşegen ve üst köşegen gridir, tümsek ise $+$ ile işaretli renkli hücredir. Sekiz dönmeden sonra $B$ yeniden iki köşegenlidir ve $f_4$, 1'den 0.089'a düşmüştür.
 :::
 
-::: proposition prop:svdc-implicit-shift (Kapalı adım bir QR adımıdır)
+::: proposition prop:svdc-implicit-shift (Kapalı adım bir QR adımıdır) {lean="none: the proof rests on the implicit Q theorem, thm:qra-implicit-q, which is also not stated, and on the uniqueness of the QR factorization, which Mathlib does not have"}
 $B$, bütün $d_i$ ve $f_i$ elemanları sıfırdan farklı, $n$ mertebesinde üst iki köşegenli bir matris olsun. $T = B^{\mathsf T} B$ olsun ve $\mu$, $T$'nin bir özdeğeri olmasın. $T - \mu I = Q R$ bir QR ayrışımı olsun. $\bar B = \bar U^{\mathsf T} B \bar V$ üst iki köşegenli olsun. Burada $\bar U$ ve $\bar V$ ortogonal olsun ve $\bar V e_1 = \pm Q e_1$ sağlansın. O zaman, elemanları $\pm 1$ olan bir köşegen $D$ matrisi için
 $$ \bar B^{\mathsf T} \bar B = D Q^{\mathsf T} T Q D $$ {#eq:svdc-implicit}
 olur.
@@ -58,7 +58,7 @@ $10 \times 8$ boyutlu bir matris üzerinde Golub-Reinsch algoritması. Noktalar,
 
 İki köşegenli bir matris için daha fazlası doğrudur. Tekil değerleri, küçükler dahil, elemanları tarafından yüksek bağıl doğrulukla belirlenir.
 
-::: theorem thm:svdc-demmel-kahan (Demmel ve Kahan)
+::: theorem thm:svdc-demmel-kahan (Demmel ve Kahan) {lean="none: the proof uses the minimax characterization of the ordered singular values and a scaling of the entries one at a time, and Mathlib has no ordered singular values"}
 $B$, tekil değerleri $\sigma_1 \ge \dots \ge \sigma_n$ olan üst iki köşegenli bir matris olsun. $\tilde B$'nin elemanları $\alpha_{ij} \ne 0$ için $\alpha_{ij} b_{ij}$ olsun ve $\alpha = \prod \max(\lvert \alpha_{ij} \rvert, 1/\lvert \alpha_{ij} \rvert)$, $2n - 1$ elemanın hepsi üzerinden alınsın. O zaman $\tilde B$'nin $\tilde \sigma_i$ tekil değerleri $\sigma_i / \alpha \le \tilde \sigma_i \le \alpha \sigma_i$ koşulunu sağlar.
 :::
 

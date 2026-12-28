@@ -1,7 +1,7 @@
 ---
 title: Householder yansımaları
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/02-qrl-householder.md
-source_hash: "d77cc4a1"
+source_hash: "9377a0a7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Döngüden sonra $A$'nın üst üçgeni $R$'yi, köşegenin altındaki kısım i
 $6 \times 4$ bir matrisin Householder QR'si. Her panel, bir yansıma daha uygulandıktan sonraki matrisi gösterir. Yansımanın değiştirdiği elemanlar gölgelidir (vurgulu), yaptığı sıfırların içi boştur ve 0 ile işaretlidir, daha önce yapılan sıfırların içi boştur, dokunmadığı elemanlar griydir. $k$. yansıma, $k$ ile 4 arasındaki sütunların $k$ ile 6 arasındaki satırlarını değiştirir.
 :::
 
-::: proposition prop:qrl-householder-cost (Householder QR'nin maliyeti)
+::: proposition prop:qrl-householder-cost (Householder QR'nin maliyeti) {lean="none: a count of flops to leading order, and the book has no model of the cost of an algorithm in Lean"}
 $m \ge n$ olmak üzere $m \times n$ bir matrisin Householder QR'si, baş mertebede $2 m n^{2} - \tfrac{2}{3} n^{3}$ flop tutar. Saklanan vektörlerden $Q$'nun ilk $n$ sütununu oluşturmak ayrıca $2 m n^{2} - \tfrac{2}{3} n^{3}$ flop tutar.
 :::
 
@@ -59,6 +59,9 @@ Her yansıma 2. düzey bir işlemdir ve okuduğu her eleman için 4 flop yapar. 
 $Q = H_1 H_2 \cdots H_b$, $m$ mertebesinde $H_k = I - \beta_k v_k v_k^{\mathsf T}$ Householder yansımalarının çarpımı olsun. $Q$'nun bir **WY gösterimi** (WY representation), $Q = I - W Y^{\mathsf T}$ olacak şekilde $m \times b$ boyutlu $W$ ve $Y$ matrislerinin ikilisidir. Sıkıştırılmış WY biçimi, $Y = [v_1 \; \cdots \; v_b]$ ve $b$ mertebesinde üst üçgen bir $T$ ile $Q = I - Y T Y^{\mathsf T}$ biçimidir.
 :::
 
+::: lean def:qrl-wy
+:::
+
 ::: proposition prop:qrl-wy (Sıkıştırılmış WY biçimi)
 $Y_1 = [v_1]$ ve $T_1 = [\beta_1]$ olsun. $k = 2, \dots, b$ için $Y_k = [Y_{k - 1} \; v_k]$ olsun ve $T_k$ matrisi şöyle tanımlansın:
 $$ T_k = \begin{pmatrix} T_{k - 1} & -\beta_k T_{k - 1} Y_{k - 1}^{\mathsf T} v_k \\ 0 & \beta_k \end{pmatrix} . $$ {#eq:qrl-wy}
@@ -71,6 +74,9 @@ $$ Q_{k - 1} H_k = (I - Y T Y^{\mathsf T})(I - \beta_k v_k v_k^{\mathsf T}) = I 
 $z = -\beta_k T Y^{\mathsf T} v_k$ alın. Şu blok çarpımı ele alın:
 $$ \begin{pmatrix} Y & v_k \end{pmatrix} \begin{pmatrix} T & z \\ 0 & \beta_k \end{pmatrix} \begin{pmatrix} Y^{\mathsf T} \\ v_k^{\mathsf T} \end{pmatrix} = Y T Y^{\mathsf T} + Y z v_k^{\mathsf T} + \beta_k v_k v_k^{\mathsf T} $$
 Bu çarpımda $Y z v_k^{\mathsf T} = -\beta_k Y T Y^{\mathsf T} v_k v_k^{\mathsf T}$ olur. Yani $I$ eksi bu çarpım, $Q_{k - 1} H_k$'dir. $Y_b$'nin sıfır deseni, sütunlarının desenidir.
+:::
+
+::: lean prop:qrl-wy
 :::
 
 $Q^{\mathsf T} = I - Y T^{\mathsf T} Y^{\mathsf T}$'yi $m \times p$ boyutlu arka $C$ bloğuna uygulamak için önce $Y^{\mathsf T} C$'yi, sonra $T^{\mathsf T}$ çarpı sonucu, sonra da $C - Y(\cdot)$'yi hesaplayın. Bunlar yaklaşık $4 m b p$ flop tutan üç matris çarpımıdır ve bu sayı $b$ ayrı yansımanın flop sayısıyla aynıdır. LAPACK'taki bloklu QR, $b$ sütunluk bir paneli ayrıştırır, $T$'yi @eq:qrl-wy ile kurar ve geri kalanı bu çarpımlarla günceller. 12 mertebesinde $b = 4$ yansıma için $Y$ ve $T$, $Q$'nun 144 elemanı yerine $38 + 10 = 48$ sayı tutar.

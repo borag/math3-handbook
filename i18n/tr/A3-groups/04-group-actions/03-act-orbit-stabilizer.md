@@ -1,7 +1,7 @@
 ---
 title: Yörünge-sabitleyen teoremi
 source: content/A3-groups/04-group-actions/03-act-orbit-stabilizer.md
-source_hash: "bbead7e8"
+source_hash: "db73a795"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,8 +27,14 @@ $$ g \cdot x = h \cdot x \iff (h^{-1}g) \cdot x = x \iff h^{-1}g \in G_x \iff gG
 Sağdan sola okunduğunda bu, dönüşümün iyi tanımlı olduğunu söyler: aynı yan kümenin iki adı aynı noktayı verir. Soldan sağa okunduğunda ise dönüşümün birebir olduğunu söyler. Yörüngenin tanımı gereğince dönüşüm örtendir. Böylece yörüngenin nokta sayısı, $G_x$'in sol yan kümelerinin sayısına, yani $[G : G_x]$ indeksine eşittir (@def:cos-index). $G$ sonluysa Lagrange teoremi (@thm:cos-lagrange) $|G| = [G : G_x] \cdot |G_x|$ eşitliğini verir.
 :::
 
+::: lean thm:act-orbit-stabilizer
+:::
+
 ::: corollary cor:act-orbit-divides (Yörünge büyüklükleri mertebeyi böler)
 Sonlu bir $G$ grubu bir küme üzerinde etki ediyorsa her yörüngenin büyüklüğü $|G|$'yi böler.
+:::
+
+::: lean cor:act-orbit-divides
 :::
 
 Demek ki mertebesi 24 olan $S_4$'ün hiçbir küme üzerinde büyüklüğü 5 olan bir yörüngesi yoktur. Mertebesi 15 olan bir grup 7 noktalı bir küme üzerinde etki ediyorsa yörüngelerinin büyüklükleri yalnızca 1, 3 ve 5 olabilir. 7, 3'lerin ve 5'lerin toplamı olmadığı için etki en az bir noktayı sabit tutar.

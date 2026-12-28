@@ -1,7 +1,7 @@
 ---
 title: Yan küme sayımı
 source: content/A3-groups/11-free-groups/04-pres-todd-coxeter.md
-source_hash: "6da7895f"
+source_hash: "42ac375c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,7 @@ Bir tablonun $i$ satırı ve $w = x_1 \cdots x_n$ kelimesi için, $w$'yi $i$'den
 
 ::: definition def:pres-coset-table (Yan küme tablosu)
 $G = \langle S \mid R \rangle$ içinde $H$ için bir yan küme tablosu, $1, \dots, N$ satırları ve her $x \in S \cup S^{-1}$ harfi için bir sütunu olan bir tablodur. Hücrelerindeki $i \cdot x$ değerleri satırlardır ve
+
 1. $i \cdot x = j$ ancak ve ancak $j \cdot x^{-1} = i$ ise;
 2. her $r \in R$ bağıntı sözcüğü her $i$ satırından okunduğunda $i$'ye döner;
 3. her $w_k$ 1. satırdan okunduğunda 1. satıra döner;

@@ -1,7 +1,7 @@
 ---
 title: "Klasik cebirler"
 source: content/A9-lie-algebras/01-lie-algebras/03-lalg-classical.md
-source_hash: "fc0183fe"
+source_hash: "6a4667aa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $\beta$'nın $V$'nin bir tabanındaki matrisi $S$ olsun (@def:form-matrix). O za
 $$ J_n = \begin{bmatrix} 0 & I_n \\ -I_n & 0 \end{bmatrix} $$
 matrisi (@thm:form-symplectic-basis) için, $x^{\mathsf T} J_n + J_n x = 0$ olan $2n \times 2n$ matrislere $\mathfrak{sp}_{2n}$ yazarız.
 
-::: proposition prop:lalg-classical-dimensions (Klasik cebirlerin boyutları)
+::: proposition prop:lalg-classical-dimensions (Klasik cebirlerin boyutları) {lean="none: this library has only the dimension of the algebra of all matrices, not of the other classical algebras"}
 Her cisim üzerinde $\dim \mathfrak{gl}_n = n^2$ ve $\dim \mathfrak{sl}_n = n^2 - 1$'dir ve $\dim V = 2m$ olduğunda $\mathfrak{sp}(V, \beta)$'nın boyutu $m(2m + 1)$'dir. $k$'nin karakteristiği $2$ değilse, $\dim V = n$ olduğunda $\mathfrak{so}(V, \beta)$'nın boyutu $n(n - 1)/2$'dir.
 :::
 
@@ -45,9 +45,6 @@ Her cisim üzerinde $\dim \mathfrak{gl}_n = n^2$ ve $\dim \mathfrak{sl}_n = n^2 
 Matris birimleri $\dim \mathfrak{gl}_n = n^2$ verir. İz, $\mathfrak{gl}_n$'yi $k$'nin üzerine gönderir, dolayısıyla çekirdeği olan $\mathfrak{sl}_n$'nin boyutu $n^2 - 1$'dir.
 
 İfadeden önceki açıklama gereğince $\mathfrak{sp}(V, \beta)$'nın boyutu, simetrik $2m \times 2m$ matrislerin boyutu olan $2m(2m + 1)/2 = m(2m + 1)$'dir. Karakteristik $2$ dışında, çarpık simetrik bir matrisin köşegeni sıfırdır, dolayısıyla $\mathfrak{so}(V, \beta)$'nın boyutu $n(n - 1)/2$'dir.
-:::
-
-::: lean prop:lalg-classical-dimensions
 :::
 
 Satırları $(a, b)$ ve $(c, d)$ olan $x$ için $J_1 x$'in satırları $(c, d)$ ve $(-a, -b)$'dir ve bu matris ancak ve ancak $d = -a$ ise simetriktir. Demek ki $\mathfrak{sp}_2 = \mathfrak{sl}_2$'dir.
@@ -83,7 +80,7 @@ $\mathfrak{n}_3$ olarak Heisenberg cebiri; $x = E_{12}$, $y = E_{23}$ ve $z = E_
 $\mathbb{R}$ üzerinde, @eq:lalg-l-matrices ile verilen $L_1$, $L_2$, $L_3$ matrisleri $\mathfrak{so}_3$'ün bir tabanını oluşturur. $\mathbf{v} = (v_1, v_2, v_3)$ için şunu koyun:
 $$ \hat{\mathbf{v}} = v_1 L_1 + v_2 L_2 + v_3 L_3 = \begin{bmatrix} 0 & -v_3 & v_2 \\ v_3 & 0 & -v_1 \\ -v_2 & v_1 & 0 \end{bmatrix} . $$ {#eq:lalg-hat}
 
-::: proposition prop:lalg-so3-cross ($\mathfrak{so}_3$ vektörel çarpımdır)
+::: proposition prop:lalg-so3-cross ($\mathfrak{so}_3$ vektörel çarpımdır) {lean="none: this library has only that the map keeps the bracket, not that it is a bijection onto the skew-symmetric matrices"}
 $\mathbf{v} \mapsto \hat{\mathbf{v}}$ dönüşümü birebir örten bir $\mathbb{R}^3 \to \mathfrak{so}_3$ doğrusal dönüşümüdür. Bütün $\mathbf{v}, \mathbf{w} \in \mathbb{R}^3$ için
 $$ \hat{\mathbf{v}} \mathbf{w} = \mathbf{v} \times \mathbf{w} \qquad \text{ve} \qquad \widehat{\mathbf{v} \times \mathbf{w}} = [\hat{\mathbf{v}}, \hat{\mathbf{w}}] . $$
 Demek ki vektörel çarpımla birlikte $\mathbb{R}^3$, $\mathfrak{so}_3$ gerçek Lie cebirine izomorftur.
@@ -93,9 +90,6 @@ Demek ki vektörel çarpımla birlikte $\mathbb{R}^3$, $\mathfrak{so}_3$ gerçek
 Dönüşüm doğrusaldır ve $L_1$, $L_2$, $L_3$ bir taban oluşturduğundan birebir örtendir. $\hat{\mathbf{v}} \mathbf{w}$'nin elemanları $v_2 w_3 - v_3 w_2$, $v_3 w_1 - v_1 w_3$ ve $v_1 w_2 - v_2 w_1$'dir; bunlar @def:cross-product tanımındaki $\mathbf{v} \times \mathbf{w}$'nin elemanlarıdır.
 
 Son kuralın her iki tarafı da çift doğrusal ve alternedir, dolayısıyla onu $(\mathbf{e}_1, \mathbf{e}_2)$, $(\mathbf{e}_2, \mathbf{e}_3)$, $(\mathbf{e}_3, \mathbf{e}_1)$ ikilileri üzerinde kontrol etmek yeter. $\hat{\mathbf{e}}_i = L_i$ olduğundan, Kısım 1.1 ve @eq:lalg-cross-basis, $\widehat{\mathbf{e}_1 \times \mathbf{e}_2} = L_3 = [L_1, L_2]$ verir; öteki ikisi de aynı biçimdedir.
-:::
-
-::: lean prop:lalg-so3-cross
 :::
 
 @exr:lalg-so3-cross ikinci bir ispat verir. Bu, açılıştaki resmi açıklar: iki küçük dönmenin parantezi, eksenlerinin vektörel çarpımı etrafındaki küçük dönmedir.

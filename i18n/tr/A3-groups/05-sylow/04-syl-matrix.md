@@ -1,7 +1,7 @@
 ---
 title: Matris gruplarının Sylow alt grupları
 source: content/A3-groups/05-sylow/04-syl-matrix.md
-source_hash: "e972c47c"
+source_hash: "0f8548cf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ |\mathrm{GL}_n(\mathbb{F}_p)| = (p^n - 1)(p^n - p)(p^n - p^2) \cdots (p^n - p
 Bir matris ancak ve ancak $n$ sütunu doğrusal bağımsız ise tersinirdir. Sütunları birer birer seçmenin yollarını sayarız. İlk $i$ sütunun $\mathbf{v}_1, \dots, \mathbf{v}_i$ bağımsız olduğunu varsayalım. O zaman $c_1 \mathbf{v}_1 + \dots + c_i \mathbf{v}_i$ bileşimleri, farklı ağırlıklar için farklıdır. Bu yüzden bunların germesinde tam olarak $p^i$ vektör vardır. $\mathbf{v}_1, \dots, \mathbf{v}_{i+1}$ sütunları ancak ve ancak $\mathbf{v}_{i+1}$ bu germenin dışında kalıyorsa bağımsızdır. Demek ki 0'dan $n - 1$'e kadar her $i$ için $i + 1$. sütun için $p^n - p^i$ seçenek vardır.
 :::
 
+::: lean prop:syl-gl-order
+:::
+
 Örneğin Bölüm 1'deki gibi $|\mathrm{GL}_2(\mathbb{F}_2)| = 3 \cdot 2 = 6$ olur; ayrıca şu eşitlikler geçerlidir:
 $$ |\mathrm{GL}_2(\mathbb{F}_3)| = 8 \cdot 6 = 48, \qquad |\mathrm{GL}_3(\mathbb{F}_2)| = 7 \cdot 6 \cdot 4 = 168, \qquad |\mathrm{GL}_2(\mathbb{F}_5)| = 24 \cdot 20 = 480 . $$
 
@@ -30,6 +33,9 @@ Bu, bir Sylow $p$-alt grubunun mertebesidir. Bu kadar elemanlı bir alt grup ara
 
 ::: definition def:syl-unitriangular (Birim üçgensel matrisler)
 Köşegenin altındaki elemanları 0 ve köşegen üzerindeki elemanları 1 olan $n \times n$ matrise birim üst üçgensel matris denir. Bir $\mathbb{F}$ cismi üzerindeki birim üst üçgensel $n \times n$ matrislerin matris çarpımıyla oluşturduğu kümeye **birim üçgensel grup** (unitriangular group) $U_n(\mathbb{F})$ denir.
+:::
+
+::: lean def:syl-unitriangular
 :::
 
 ::: proposition prop:syl-unitriangular ($\mathrm{GL}_n$ grubunun bir Sylow alt grubu)

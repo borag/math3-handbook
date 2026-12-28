@@ -1,7 +1,7 @@
 ---
 title: "Ortalama alma"
 source: content/C8-classical-mechanics/11-perturbation-kam/02-kam-averaging.md
-source_hash: "543dffe1"
+source_hash: "33a59e2c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $D \subseteq \mathbb{R}^m$ açık olsun ve $f \colon D \times \mathbb{R} \to \ma
 $$ C = 2\pi B(1 + LT)e^{LT} . $$ {#eq:kam-averaging-constant}
 O zaman $0 < \varepsilon < \rho/C$ için $x' = \varepsilon f(x, t)$, $x(0) = x_0$'ın çözümü $[0, T/\varepsilon]$ üzerinde vardır ve
 $$ \lvert x(t) - Y(\varepsilon t)\rvert \le C\varepsilon \qquad \text{şu aralık için: } 0 \le t \le \frac T\varepsilon . $$ {#eq:kam-averaging-bound}
+:::
+
+::: lean thm:kam-averaging
 :::
 
 Bunu @exr:kam-averaging alıştırmasında ispatlarsınız. Asıl nokta kısadır. $y(t) = Y(\varepsilon t)$ ve $g = f - \bar f$ olsun. $g$'nin ortalaması $0$ olduğundan $G(x, t) = \int_0^tg(x, s)\,ds$ integrali $t$'ye göre periyodiktir. Demek ki süre uzun olduğu hâlde sınırlı kalır. $y(s)$ noktası en çok $\varepsilon B$ hızıyla hareket eder ve bu, sınırlı ikinci bir terim ekler. Dolayısıyla $\varepsilon\int_0^tg(y(s), s)\,ds$'nin büyüklüğü $\varepsilon$'dur ve gerisini Gronwall eşitsizliği yapar. $x$'in $T/\varepsilon$ anından önce $D$'den çıkmadığını da göstermek gerekir.
@@ -51,6 +54,9 @@ $T^n \times D$ üzerinde $\varphi' = \nu(I) + \varepsilon f(\varphi, I)$, $I' = 
 $$ J' = \varepsilon\,\bar g(J) , \qquad \bar g(J) = \frac1{(2\pi)^n}\int_{[0, 2\pi]^n}g(\varphi, J)\,d\varphi_1 \cdots d\varphi_n . $$ {#eq:kam-torus-mean}
 :::
 
+::: lean def:kam-averaging-principle
+:::
+
 Bu bir ilkedir, bir teorem değildir. Rezonanssız bir $\nu$ için @prop:larn-weyl onu akla yatkın kılar: zaman ortalamaları tor üzerinden ortalamalardır. $n = 1$ ve $\nu(I) \ge \nu_0 > 0$ için bir teoremdir. Açı yeni zaman olarak alınabilir ve o zaman @thm:kam-averaging, $dI/d\varphi$'deki $\varepsilon^2$ büyüklüğünde terimler farkıyla uygulanır. $n \ge 2$ için yanlış olabilir.
 
 ::: example ex:kam-averaging-fails (Bir rezonans)
@@ -79,6 +85,9 @@ denklemini $\psi(0) = \phi(0)$ ve $\psi'(0) = \phi'(0)$ ile çözsün.
 1. $C$ ve $\Omega_0$ vardır, öyle ki $0 \le t \le T$ ve $\Omega \ge \Omega_0$ için $\lvert\phi(t) - \psi(t)\rvert \le C/\Omega$'dır.
 2. $d^2\Omega^2 > 2g\ell$ ise $V$'nin $\psi = 0$'da kesin bir yerel minimumu vardır ve en yakın maksimumlar $\cos\psi = 2g\ell/(d^2\Omega^2)$'dedir.
 3. $d^2\Omega^2 \le 2g\ell$ ise $V$'nin $\psi = 0$'da kesin bir yerel maksimumu vardır.
+:::
+
+::: lean prop:kam-kapitza
 :::
 
 Bunu @exr:kam-kapitza alıştırmasında ispatlarsınız. Koşul, @prop:sosc-kapitza önermesininkidir. Yeni terimin bir anlamı vardır. $\phi'$'nün hızlı kısmı $-\frac a\ell\sin\Omega t\sin\phi$'dir ve karesinin yarısının ortalaması $\frac{a^2}{4\ell^2}\sin^2\phi$'dir. Demek ki ortalaması alınmış potansiyel, ikisi de $m\ell^2$'ye bölünmek üzere, potansiyel enerji artı hızlı hareketin ortalama kinetik enerjisidir. Bu enerji $\phi = 0$'da $0$'dır, yatay bir sarkaç için ise büyüktür. Sarkacı düşey doğruya doğru iter.

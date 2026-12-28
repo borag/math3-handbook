@@ -1,7 +1,7 @@
 ---
 title: "Mini yığınlar ve ortalama alma"
 source: content/C4-optimization/11-stochastic-gradient/04-sgd-minibatch.md
-source_hash: "f14624ac"
+source_hash: "6ff420ae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Sabit bir adımın tabanı, stokastik gradyanın varyansıyla orantılıdır. İ
 $\{1, \dots, n\}$ kümesinden alınan bir $i_1, \dots, i_b$ indis listesine, büyüklüğü $b$ olan bir **mini yığın** (mini-batch) denir. İadeli seçimde indisler bağımsız ve düzgün dağılımlıdır. İadesiz seçimde bunlar $b$ farklı indistir ve $b$ farklı indisten oluşan bütün listelerin olasılığı aynıdır. $x$ noktasındaki mini yığın gradyanı şudur:
 $$ g = \frac1b \sum_{l=1}^b \nabla f_{i_l}(x) . $$ {#eq:sgd-minibatch}
 Mini yığınlı SGD, her adımda yeni bir mini yığınla, $\nabla f_{i_k}(x_k)$ yerine $g$ konmuş @eq:sgd-step yöntemidir.
+:::
+
+::: lean def:sgd-minibatch
 :::
 
 ::: algorithm alg:sgd-minibatch (Mini yığınlı SGD) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}
@@ -68,6 +71,9 @@ ve $0 < \alpha < 2/L$ için $\mathbb{E} x_k \to x^*$ olur. Yinelemeler $x^*$ çe
 ::: definition def:sgd-average (Yinelemelerin ortalamasını alma)
 SGD'nin son $x_k$ yinelemesi yerine aşağıdaki ortalamayı döndürmeye **yinelemelerin ortalamasını alma** (iterate averaging) denir:
 $$ \bar x_k = \frac1k \sum_{j=1}^k x_j , \qquad \text{şöyle hesaplanır:} \quad \bar x_k = \bar x_{k-1} + \frac1k (x_k - \bar x_{k-1}) . $$ {#eq:sgd-average}
+:::
+
+::: lean def:sgd-average
 :::
 
 ::: algorithm alg:sgd-average (Yinelemelerin ortalamasını alan SGD) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}

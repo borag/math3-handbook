@@ -1,7 +1,7 @@
 ---
 title: Doğrusal dönüşümün matrisi
 source: content/A1-linear-algebra/06-linear-maps/04-matrix-of-a-map.md
-source_hash: "dbb5c8b6"
+source_hash: "00d75b77"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $\mathcal{P}_3$'ten $\mathcal{P}_2$'ye bir doğrusal dönüşüm sayı sütunlar
 $T \colon V \to W$ doğrusal olsun. $\mathcal{B}$ ve $\mathcal{C}$ tabanlarında $T$ **doğrusal dönüşümün matrisi** (matrix of a linear map), $j$. sütunu $\mathbf{v}_j$'nin görüntüsünün $[T\mathbf{v}_j]_{\mathcal{C}}$ koordinat vektörü olan $m \times n$ boyutlu $[T]_{\mathcal{C}\mathcal{B}}$ matrisidir.
 :::
 
+::: lean def:matrix-of-map
+:::
+
 Yani $[T]_{\mathcal{C}\mathcal{B}}$ matrisinin $(i, j)$ elemanı, $T\mathbf{v}_j = a_{1j}\mathbf{w}_1 + \dots + a_{mj}\mathbf{w}_m$ ifadesindeki $a_{ij}$ katsayısıdır. Değer kümesinin tabanı önce, tanım kümesinin tabanı sonra yazılır. Böylece sonraki formülde iki $\mathcal{B}$ harfi yan yana durur. $V$ üzerindeki bir operatör için aynı tabanı iki kez kullanırız ve $[T]_{\mathcal{B}\mathcal{B}}$ yerine $[T]_{\mathcal{B}}$ yazarız. $\mathbb{R}^n$'den $\mathbb{R}^m$'ye standart tabanlarda bir dönüşüm için bir vektörün koordinatları elemanlarıdır ve $[T]_{\mathcal{C}\mathcal{B}}$, @thm:matrix-of-map içindeki standart matristir.
 
 ::: proposition prop:matrix-coordinates (Matris koordinatlara etki eder)
@@ -50,6 +53,9 @@ $$ [T\mathbf{v}]_{\mathcal{C}} = [T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}]_{\ma
 
 ::: proof
 $[\mathbf{v}]_{\mathcal{B}} = (c_1, \dots, c_n)$ olsun, yani $\mathbf{v} = \sum c_j\mathbf{v}_j$. @eq:linear-combination-map gereğince $T\mathbf{v} = \sum c_j\,T\mathbf{v}_j$ olur. Koordinatlar toplamlara ve katlara uyar (@prop:coordinates-linear), bu yüzden $[T\mathbf{v}]_{\mathcal{C}} = \sum c_j\,[T\mathbf{v}_j]_{\mathcal{C}}$ olur. Bu, $[T]_{\mathcal{C}\mathcal{B}}$ sütunlarının $c_j$ ağırlıklarıyla bir doğrusal bileşimidir ve $[T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}]_{\mathcal{B}}$'ye eşittir.
+:::
+
+::: lean prop:matrix-coordinates
 :::
 
 $T$'yi uygulamak için artık koordinatları alabilir, matrisle çarpabilir ve sonucu $\mathcal{C}$ tabanında okuyabiliriz. Matris bütün dönüşümü $mn$ sayıda saklar.
@@ -77,6 +83,9 @@ $$ [S \circ T]_{\mathcal{D}\mathcal{B}} = [S]_{\mathcal{D}\mathcal{C}}\,[T]_{\ma
 
 ::: proof
 Sol tarafın $j$. sütunu $[S(T\mathbf{v}_j)]_{\mathcal{D}}$'dir. Önce $S$ için, sonra $T$ için @eq:matrix-coordinates gereğince bu, $[S]_{\mathcal{D}\mathcal{C}}\,[T\mathbf{v}_j]_{\mathcal{C}} = [S]_{\mathcal{D}\mathcal{C}}\,[T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}_j]_{\mathcal{B}}$ olur. $[\mathbf{v}_j]_{\mathcal{B}} = \mathbf{e}_j$ olduğundan bu, sağdaki çarpımın $j$. sütunudur.
+:::
+
+::: lean thm:composition-matrix
 :::
 
 İç tabanlar eşleşir: $\mathcal{C}$, $T$'nin değer kümesindeki tabanı ve $S$'nin tanım kümesindeki tabanıdır. @eq:composition-matrix içinde iki $\mathcal{C}$ harfi ortada buluşur. Tıpkı $m \times n$ ile $n \times p$ çarpımında iç boyutların $n$ olarak buluşması gibi.

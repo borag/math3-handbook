@@ -1,7 +1,7 @@
 ---
 title: Kuadratik formlar ve esas eksenler
 source: content/A1-linear-algebra/12-symmetric/03-principal-axes.md
-source_hash: "fd445519"
+source_hash: "8a3b5cac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $xy$ teriminin katsayısı olan 4, iki yarıya bölünür: biri $(1, 2)$ konumun
 $\mathbb{R}^n$ üzerinde bir **kuadratik form** (quadratic form), formun matrisi denen simetrik bir $n \times n$ $A$ matrisiyle
 $$ q(\mathbf{x}) = \mathbf{x}^{\mathsf T}A\mathbf{x} = \sum_{i=1}^n \sum_{j=1}^n a_{ij}x_ix_j $$
 biçiminde yazılan bir fonksiyondur.
+:::
+
+::: lean def:quadratic-form
 :::
 
 $x_1, \dots, x_n$ değişkenlerinde yalnızca 2. dereceden terimler içeren her polinom, tek bir biçimde kuadratik form olarak yazılır. $x_i^2$ teriminin katsayısı $a_{ii}$ konumuna gider. $i \neq j$ için $x_ix_j$ teriminin katsayısı $a_{ij}$ ile $a_{ji}$ arasında eşit olarak bölünür. Simetrik olmayan bir matris de bir kuadratik form verir, ama $\mathbf{x}^{\mathsf T}B\mathbf{x} = \mathbf{x}^{\mathsf T}\tfrac12(B + B^{\mathsf T})\mathbf{x}$ olduğu için yalnızca $B$'nin simetrik kısmı hesaba girer. Tanım bu yüzden simetrik bir matris ister.

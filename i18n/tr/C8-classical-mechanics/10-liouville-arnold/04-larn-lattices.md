@@ -1,7 +1,7 @@
 ---
 title: "Ayrık alt gruplar ve torlar"
 source: content/C8-classical-mechanics/10-liouville-arnold/04-larn-lattices.md
-source_hash: "c21ad549"
+source_hash: "a2a190c2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,11 +17,17 @@ $\Gamma$, $\mathbb{R}^n$'nin, $x_0 \in Y$ noktasına bağlı olmayan kapalı bir
 Önce, $0 \in \Gamma$'dır. $\tau, \sigma \in \Gamma$ için $g^{\tau - \sigma}(x_0) = g^{-\sigma}(g^\tau(x_0)) = g^{-\sigma}(x_0) = x_0$'dır. Demek ki $\Gamma$ bir alt gruptur. Bir noktanın sürekli $\Theta$ dönüşümü altındaki ters görüntüsü olarak kapalıdır. $y = g^\sigma(x_0)$ başka bir nokta olsun; @lem:larn-open-orbit gereğince her nokta bu biçimdedir. $\tau \in \Gamma$ ise $g^\tau(y) = g^\sigma(g^\tau(x_0)) = y$'dir. Simetri gereğince $x_0$ ve $y$'nin sabitleyenleri eşittir. Son olarak, bir yerel difeomorfizma olduğundan $\Theta$, $0$ etrafındaki bir yuvar üzerinde birebirdir. Bu yuvardaki hiçbir $\tau \ne 0$ için $\Theta(\tau) = \Theta(0) = x_0$ değildir.
 :::
 
+::: lean lem:larn-stabilizer-discrete
+:::
+
 ## $\mathbb{R}^n$'nin bütün ayrık alt grupları
 
 ::: proposition prop:larn-discrete-subgroups (Ayrık alt gruplar)
 $\Gamma$, $\mathbb{R}^n$'nin ayrık bir alt grubu olsun. O zaman $0 \le d \le n$ olmak üzere, şu eşitliği sağlayan doğrusal bağımsız $v_1, \dots, v_d \in \Gamma$ vektörleri vardır:
 $$ \Gamma = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_d . $$ {#eq:larn-lattice}
+:::
+
+::: lean prop:larn-discrete-subgroups
 :::
 
 $v_1, \dots, v_d$'ye $\Gamma$'nın bir tabanı deriz. $d = 0$ için bu, $\Gamma = \{0\}$ demektir. $d = n$ ise $\Gamma$, $\mathbb{R}^n$'de bir kafestir.
@@ -64,6 +70,9 @@ $$ \Psi \circ \rho = \Theta \circ L . $$ {#eq:larn-psi-square}
 Burada $\rho$ ve $\Theta \circ L$ yerel difeomorfizmalardır, dolayısıyla $\Psi$ pürüzsüzdür ve bir yerel difeomorfizmadır. $\Theta$ örten olduğundan örtendir. Birebirdir: $\Theta(L(z)) = \Theta(L(z'))$ ise $L(z - z') \in \Gamma$'dır. Demek ki $L(z - z')$, $v_1, \dots, v_d$'nin tam sayı katsayılı bir bileşimidir, yani $\rho(z) = \rho(z')$'dür. Birebir örten bir yerel difeomorfizma bir difeomorfizmadır.
 
 @eq:larn-orbit-map gereğince $\mathbb{R}^n$ üzerindeki $e_i$ alanı $X_i$ ile $\Theta$-ilişkilidir. $L^{-1}$ doğrusal dönüşümü $e_i$'yi sabit bir alana götürür. $d < n$ ise $\mathbb{R}^{n - d}$ çarpanı kompakt değildir, dolayısıyla $Y$ kompakt değildir.
+:::
+
+::: lean thm:larn-tori
 :::
 
 $\Psi$'nin pürüzsüzlüğü için $\Theta$'nın bir yerel difeomorfizma olması önemlidir. $s \mapsto s^3$'ün gösterdiği gibi, birebir örten pürüzsüz bir dönüşümün tersi pürüzsüz olmayabilir.

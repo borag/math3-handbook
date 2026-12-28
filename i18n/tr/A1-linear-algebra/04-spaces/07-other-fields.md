@@ -1,7 +1,7 @@
 ---
 title: Diğer cisimler
 source: content/A1-linear-algebra/04-spaces/07-other-fields.md
-source_hash: "b03ec907"
+source_hash: "e6311158"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ reviewed_by: ""
 4. $a + 0 = a$ ve $1a = a$;
 5. her $a$ için $F$ içinde $a + (-a) = 0$ olan bir $-a$ negatifi vardır;
 6. her $a \neq 0$ için $F$ içinde $aa^{-1} = 1$ olan bir $a^{-1}$ tersi vardır.
+:::
+
+::: lean def:field
 :::
 
 Bir cisimde çıkarabiliriz, $a - b = a + (-b)$, ve sıfırdan farklı her $b$ ile bölebiliriz, $a/b = ab^{-1}$. Gerçek sayılar $\mathbb{R}$ bir cisim oluşturur. Rasyonel sayılar $\mathbb{Q}$ da, yani $q \neq 0$ olan tam sayıların $p/q$ kesirleri de öyledir. Karmaşık sayılar $\mathbb{C}$ da bir cisim oluşturur: $a + bi \neq 0$ sayısının tersi $(a - bi)/(a^2 + b^2)$'dir. Tam sayılar $\mathbb{Z}$ bir cisim oluşturmaz, çünkü $2$'nin bunlar arasında tersi yoktur: $2b = 1$ denkleminin tam sayı çözümü yoktur.

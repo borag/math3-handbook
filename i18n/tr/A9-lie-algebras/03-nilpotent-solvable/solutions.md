@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/A9-lie-algebras/03-nilpotent-solvable/solutions.md
-source_hash: "bd10c6c4"
+source_hash: "7271af72"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -102,6 +102,7 @@ $$
 $$
 
 Burada $x^2 = E_{13}$ ve $x^3 = 0$'dır. $j = 4$ için $i \le 2$ ve $4 - i \le 2$ olan yalnız bir terim vardır, o da $i = 2$ terimidir. Bu terim $\binom{4}{2} x^2 E_{31} x^2 = 6E_{13}E_{31}E_{13} = 6E_{13}$ verir. Demek ki $(\operatorname{ad} x)^4 \ne 0$'dır, $n = 3$ ile lemma gereğince ise $(\operatorname{ad} x)^5 = 0$'dır.
+
 2. Şimdi $x^{n-1} = E_{1n}$ ve $x^n = 0$'dır. $j = 2n - 2$ için $i \le n - 1$ ve $j - i \le n - 1$ olan yalnız bir terim vardır; bu, işareti $(-1)^{n-1}$ olan $i = n - 1$ terimidir. Bu terim $(-1)^{n-1}\binom{2n-2}{n-1} E_{1n}E_{n1}E_{1n} = (-1)^{n-1}\binom{2n-2}{n-1} E_{1n}$ verir. $n = 2, 3, 4, 5$ için katsayılar $-2, 6, -20, 70$'tir. Demek ki $\mathbb{Q}$ üzerinde $(\operatorname{ad} x)^{2n-2} \ne 0$'dır.
 :::
 

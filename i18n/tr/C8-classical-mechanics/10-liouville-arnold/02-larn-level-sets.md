@@ -1,7 +1,7 @@
 ---
 title: "Ortak seviye kümeleri"
 source: content/C8-classical-mechanics/10-liouville-arnold/02-larn-level-sets.md
-source_hash: "83e3885e"
+source_hash: "2f76d98e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,11 +14,11 @@ $M_f$'de başlayan her hareket $M_f$'de kalır.
 
 Bir seviye kümesinin birkaç bağlantılı bileşeni olabilir ve bunların bazıları regüler olmayan noktalar içerebilir. Her seferinde bir bileşenle çalışırız.
 
-::: definition def:larn-regular-component (Regüler bileşen)
+::: definition def:larn-regular-component (Regüler bileşen) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $M_f$'nin bir regüler bileşeni, $\mathcal{T}$'nin her noktasında $dF_1, \dots, dF_n$ bağımsız olacak biçimde, $M_f$'nin bir $\mathcal{T}$ bağlantılı bileşenidir.
 :::
 
-::: lemma lem:larn-regular-component (Regüler bileşenler manifolddur)
+::: lemma lem:larn-regular-component (Regüler bileşenler manifolddur) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $M_f$'nin bir $\mathcal{T}$ regüler bileşeni, $N$'nin $n$ boyutlu, bağlantılı, gömülü bir altmanifoldudur. $M_f$'de hem açık hem kapalıdır ve $T_x\mathcal{T} = \ker dF_x$'tir.
 :::
 
@@ -38,7 +38,7 @@ $\nu_1 = \nu_2 = 1$ olan iki osilatör için $M_f$ kümesi, $p_i^2 + (q^i)^2 = 2
 
 ## Değişmeli alanlar
 
-::: proposition prop:larn-commuting (İntegrallerin alanları)
+::: proposition prop:larn-commuting (İntegrallerin alanları) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $\mathcal{T}$, $M_f$'nin bir regüler bileşeni olsun.
 
 1. $X_{F_1}, \dots, X_{F_n}$ alanları $\mathcal{T}$'ye teğettir ve her noktada onun teğet uzayının bir tabanını oluşturur.

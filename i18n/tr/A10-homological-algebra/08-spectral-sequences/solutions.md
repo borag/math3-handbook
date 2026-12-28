@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/A10-homological-algebra/08-spectral-sequences/solutions.md
-source_hash: "f8b110a0"
+source_hash: "a145f523"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -128,6 +128,7 @@ $$ jD^n/j(\ker i^{r-1}) \cong D^n/(\ell D^n + \ker \ell^{r-1}) $$
 alt uzayı ve $\operatorname{im} k \cap \ell^{r-1}D^{n+1} = {}_\ell D^{n+1} \cap \ell^{r-1}D^{n+1}$ bölüm uzayı vardır. İkisi de direkt toplamları korur, dolayısıyla tek bir devirli toplam terimine bakın.
 
 Bir $\mathbb{Z}$ toplam terimi birinci grupta $\mathbb{Z}/\ell$, ikincide $0$ verir. Mertebesi $\ell$ ile aralarında asal olan sonlu bir toplam terimi ikisinde de $0$ verir. Toplam terimi $\mathbb{Z}/\ell^s$ olsun. $r > s$ ise $\ell^{r-1}$ onu sıfırlar ve iki grup da $0$'dır. $r \leq s$ ise $\ker \ell^{r-1}$'i, $\ell$'nin bir katı olan $\ell^{s-r+1}$ üretir. Demek ki birinci grup $\mathbb{Z}/\ell$'dir. Mertebesi $\ell$ olan elemanlar $\ell^{s-1}$'in katlarıdır ve bu, $\ell^{r-1}$'in bir katıdır. Demek ki ikinci grup $\mathbb{Z}/\ell$'dir. Bütün toplam terimleri üzerinden toplam, formüldür.
+
 2. $\rho_r^n$ bu rank olsun. O zaman $\dim E_r^n - \dim E_{r+1}^n = c_r^n + c_r^{n+1} = \rho_r^{n-1} + \rho_r^n$'dir. $D^{n+1}$'in bir $\mathbb{Z}/\ell^r$ toplam terimi, $x$ onu üretmek üzere $ke = \ell^{r-1}x$ olan bir $e$ verir ve $d_r[e] = [jx] \neq 0$'dır. Farklı toplam terimleri için bu değerler doğrusal bağımsızdır. Demek ki her $n$ için $\rho_r^n \geq c_r^{n+1}$'dir ve toplamlar için verilen denklem eşitliği verir.
 3. Bütün $H^n(C)$'lerin ranklarını ve $s \geq 1$ olan bütün $c_s^n$ sayılarını. Demek ki $H^n(C)$'yi, mertebesi $\ell$ ile aralarında asal olan sonlu toplam terimleri farkıyla belirler.
 :::

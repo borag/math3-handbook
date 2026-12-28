@@ -1,12 +1,12 @@
 ---
 title: Bundan sonra nereye
 source: content/C4-optimization/99-back/02-c4-where-next.md
-source_hash: "9139feb4"
+source_hash: "51911162"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık bir kümenin ya da bir fonksiyonun dışbükey olduğunu ispatlayabilir, bir minimumun sağlaması gereken koşulları yazabilir, bir problemin dualini kurabilir ve çarpanlarını fiyat olarak okuyabilirsiniz. Bir doğrusal programı simpleks yöntemiyle çözebilir, problemin $L$ ve $\mu$ sabitlerine göre bir yöntem seçebilir ve fonksiyon dışbükey olmadığında bir yöntemin neyi garanti ettiğini söyleyebilirsiniz. Bu beceriler birkaç yol açar. Aşağıdaki C5, C7, C12, C17, C21, C22, C24 ve C3 kitaplarından yalnızca C3'ün tamamı ile C5'in bir kısmı yazılmıştır. Bu sayfa ötekilerin neyi ele alacağını söyler.
+Artık bir kümenin ya da bir fonksiyonun dışbükey olduğunu ispatlayabilir, bir minimumun sağlaması gereken koşulları yazabilir, bir problemin dualini kurabilir ve çarpanlarını fiyat olarak okuyabilirsiniz. Bir doğrusal programı simpleks yöntemiyle çözebilir, problemin $L$ ve $\mu$ sabitlerine göre bir yöntem seçebilir ve fonksiyon dışbükey olmadığında bir yöntemin neyi garanti ettiğini söyleyebilirsiniz. Bu beceriler birkaç yol açar. Aşağıdaki C5, C7, C12, C17, C21, C22, C24 ve C3 kitaplarından yalnızca C3 ve C5 yazılmıştır. Bu sayfa ötekilerin neyi ele alacağını söyler.
 
 ## C5 Veri Analizi
 
@@ -18,7 +18,7 @@ Bölüm 5, değişkenleri herhangi bir gerçek değer alabilen doğrusal program
 
 ## C12 Makine Öğreniminin Matematiği
 
-Bir modelin eğitimi, büyük bir örnek kümesi üzerindeki bir kaybın minimumudur ve Bölüm 11'in stokastik gradyan yöntemleriyle bulunur. C12, eğitim örneklerine uyan bir modelin yeni örnekleri de neden öngördüğünü soracak. Bu kitap bu soruya dokunmaz. C12, PAC öğreniminin temel teoremini ispatlayacak, Bölüm 4'ün destek vektör makinesini marjlı bir yöntem olarak ele alacak ve öğrenme için optimizasyon üzerine bir bölümde optimizasyona dönecek. C12, C5 Veri Analizi'nden ve kendisi de henüz yazılmamış olan P8 Yüksek Boyutlu Olasılık'tan yola çıkacak.
+Bir modelin eğitimi, büyük bir örnek kümesi üzerindeki bir kaybın minimumudur ve Bölüm 11'in stokastik gradyan yöntemleriyle bulunur. C12, eğitim örneklerine uyan bir modelin yeni örnekleri de neden öngördüğünü soracak. Bu kitap bu soruya dokunmaz. C12, PAC öğreniminin temel teoremini ispatlayacak, Bölüm 4'ün destek vektör makinesini marjlı bir yöntem olarak ele alacak ve öğrenme için optimizasyon üzerine bir bölümde optimizasyona dönecek. C12, C5 Veri Analizi'nden ve P8 Yüksek Boyutlu Olasılık'tan yola çıkacak; ikisi de yazılmıştır.
 
 ## C17 Dışbükey Analiz
 

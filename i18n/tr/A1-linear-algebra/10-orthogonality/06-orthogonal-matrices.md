@@ -1,7 +1,7 @@
 ---
 title: Ortogonal matrisler
 source: content/A1-linear-algebra/10-orthogonality/06-orthogonal-matrices.md
-source_hash: "756c0f43"
+source_hash: "99a4a352"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir kâğıdı masanın üzerinde döndürün ya da ters çevirin. Her nokta, di
 
 ::: definition def:orthogonal-matrix (Ortogonal matris)
 $Q^{\mathsf T}Q = I$ olan $n \times n$ boyutlu bir kare $Q$ matrisine **ortogonal matris** (orthogonal matrix) denir.
+:::
+
+::: lean def:orthogonal-matrix
 :::
 
 @eq:orth-qtq gereğince bu koşul, $Q$ matrisinin sütunlarının ortonormal olduğunu söyler. Dolayısıyla sütunlar $\mathbb{R}^n$ için bir ortonormal taban oluşturur. Ad “ortogonal” olsa da sütunlar daha fazlasıdır: ortonormaldir. Ad eskidir ve biz onu koruruz.
@@ -45,6 +48,9 @@ $$ (Q\mathbf{x}) \cdot (Q\mathbf{y}) = \tfrac12\left(\lVert Q(\mathbf{x} + \math
 4\. madde 1. maddeyi verir: $Q^{\mathsf T}Q$ matrisinin $(i, j)$ elemanı $(Q\mathbf{e}_i) \cdot (Q\mathbf{e}_j) = \mathbf{e}_i \cdot \mathbf{e}_j$'dir ve bu, $i = j$ için 1, aksi hâlde 0'dır.
 :::
 
+::: lean prop:orthogonal-matrix
+:::
+
 4\. maddeye göre ortogonal bir matris açıları da korur, çünkü bir açının kosinüsü, bir standart iç çarpımın uzunluklara bölümüdür. 2. maddeye göre ortogonal bir matrisin satırları da ortonormaldir. Bunu elemanlara bakarak görmek kolay değildir: yukarıdaki $3 \times 3$ örneğinde satırlar yine sütunlardır, ama $30^\circ$'lik bir dönmede satırlar ve sütunlar farklıdır ve ikisi de ortonormaldir.
 
 ::: proposition prop:orth-matrix-group (Çarpımlar, tersler ve determinantlar)
@@ -74,6 +80,9 @@ matrislerinden biridir. Birincisi $\theta$ kadar dönmedir. İkincisi, orijinden
 İlk sütun bir birim vektördür, dolayısıyla bir $\theta$ için $(\cos\theta, \sin\theta)$'dır. İkinci sütun ona ortogonal bir birim vektördür. $(\cos\theta, \sin\theta)$ vektörüne ortogonal vektörler @thm:complement gereğince, $(-\sin\theta, \cos\theta)$ içinden geçen bir doğru oluşturur ve bu doğru üzerindeki iki birim vektör $\pm(-\sin\theta, \cos\theta)$'dır. Bunlar iki matrisi verir. Determinantlar $\cos^2\theta + \sin^2\theta = 1$ ve $-\cos^2\theta - \sin^2\theta = -1$'dir.
 
 İkinci matris $F$ için $\mathbf{u} = (\cos\frac\theta2, \sin\frac\theta2)$ ve $\mathbf{u}' = (-\sin\frac\theta2, \cos\frac\theta2)$ olsun. $\theta - \frac\theta2$ için kosinüs ve sinüs formülleri $F\mathbf{u} = \mathbf{u}$ ve $F\mathbf{u}' = -\mathbf{u}'$ sonucunu verir. Yani $F$, $\mathbf{u}$ doğrusunu korur ve ona ortogonal doğruyu ters çevirir. Bu, $\mathbf{u}$ doğrusuna göre yansımadır.
+:::
+
+::: lean prop:orth-two-by-two
 :::
 
 ::: figure fig:orthogonal-maps {fig=a1-orthogonal-maps width=0.95}

@@ -1,7 +1,7 @@
 ---
 title: Pozitif operatörler ve karekökler
 source: content/A2-advanced-linear-algebra/09-spectral/06-spec-positive.md
-source_hash: "337a931e"
+source_hash: "26dd4e88"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bir $T$ operatörü için $R^2 = T$ eşitliğini sağlayan her $R$ operatörüne
 ::: lean def:spec-square-root
 :::
 
-::: theorem thm:spec-square-root (Pozitif operatörler ve karekökler)
+::: theorem thm:spec-square-root (Pozitif operatörler ve karekökler) {lean="none: this library has only three of the steps, not the existence and uniqueness of the positive square root"}
 $T$, sonlu boyutlu bir $V$ iç çarpım uzayı üzerinde öz-eşlenik bir operatör olsun. Şunlar denktir:
 
 1. $T$ pozitiftir;
@@ -41,9 +41,6 @@ Bir pozitif operatörün tek bir pozitif karekökü vardır; bu karekök $\sqrt{
 Madde 1 madde 2'yi verir: $v \neq 0$ için $Tv = \lambda v$ ise $\lambda\lVert v \rVert^2 = \langle v, Tv \rangle \ge 0$ olur. Madde 2 madde 3'ü verir: @eq:spec-decomposition içindeki gibi $T = \sum_k \lambda_kP_k$ yazın ve $R = \sum_k \sqrt{\lambda_k}\,P_k$ alın. O zaman $R$ öz-eşleniktir, $R^2 = \sum_k \lambda_kP_k = T$ olur ve $\langle v, Rv \rangle = \sum_k \sqrt{\lambda_k}\,\lVert P_kv \rVert^2 \ge 0$ bulunur. Madde 3 madde 4'ü verir: $R^2 = T$ olan pozitif bir $R$ için $R^* = R$ olur, dolayısıyla $T = R^*R$ olur. Madde 4 madde 1'i verir: $(R^*R)^* = R^*R$ ve $\langle v, R^*Rv \rangle = \lVert Rv \rVert^2 \ge 0$ olur.
 
 Teklik için, $T$'nin herhangi bir pozitif karekökü $R$ olsun ve spektral ayrışımı $R = \sum_j \mu_jQ_j$ olsun. Burada $\mu_j \ge 0$ sayıları farklıdır. O zaman $T = R^2 = \sum_j \mu_j^2Q_j$ olur. $\mu_j^2$ sayıları da farklıdır, bu yüzden bu, $T$'nin spektral ayrışımıdır. Böylece $Q_j$ operatörleri, $T$'nin özuzaylarına yapılan $P_k$ izdüşümleridir ve $\mu_j$, karşılık gelen özdeğerin kareköküdür. Demek ki $R = \sum_k \sqrt{\lambda_k}\,P_k$ olur; bu, ispatın ilk paragrafındaki operatördür.
-:::
-
-::: lean thm:spec-square-root
 :::
 
 İspat yöntemi verir: spektral ayrışımı bulun ve özdeğerlerin karekökünü alın. $R^*R$ pozitif operatörü ancak ve ancak $R$ birebir ise pozitif tanımlıdır, çünkü $\langle v, R^*Rv \rangle = \lVert Rv \rVert^2$ olur.

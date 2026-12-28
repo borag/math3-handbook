@@ -1,7 +1,7 @@
 ---
 title: Hangi bükmeler aynı grubu verir
 source: content/A3-groups/07-products/04-sdp-classify.md
-source_hash: "bfcc4f77"
+source_hash: "7180de00"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ F\big((n_1, h_1)(n_2, h_2)\big) = F(n_1 \varphi_{h_1}(n_2), h_1 h_2) = (\beta
 $N \rtimes_\psi H$ içinde,
 $$ F(n_1, h_1) F(n_2, h_2) = (\beta(n_1) \, \psi_{\alpha(h_1)}(\beta(n_2)), \ \alpha(h_1) \alpha(h_2)) . $$
 @eq:sdp-twist gereğince $\psi_{\alpha(h_1)}(\beta(n_2)) = \beta(\varphi_{h_1}(n_2))$ olur, yani ikisi aynıdır.
+:::
+
+::: lean prop:sdp-isomorphic-twists
 :::
 
 En çok kullanılan iki durum vardır. $\beta$ birim dönüşüm ise $\psi = \varphi \circ \alpha^{-1}$ olur: $H$'nin elemanlarını yeniden adlandırırız. $\alpha$ birim dönüşüm ise her $\psi_h$, $\varphi_h$'nin $\operatorname{Aut}(N)$ içinde $\beta$ ile eşleniğidir: $N$'nin elemanlarını yeniden adlandırırız.

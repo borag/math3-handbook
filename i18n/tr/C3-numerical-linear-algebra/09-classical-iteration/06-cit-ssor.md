@@ -1,7 +1,7 @@
 ---
 title: Simetrik SOR ve blok yöntemleri
 source: content/C3-numerical-linear-algebra/09-classical-iteration/06-cit-ssor.md
-source_hash: "1e87778d"
+source_hash: "83747bd6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ SOR matrisi $G_\omega$ simetrik değildir ve $\omega > \omega_{\mathrm{opt}}$ i�
 
 ::: definition def:cit-ssor (SSOR)
 Önce $1, \dots, n$ sırasıyla bir SOR taraması, ardından aynı $\omega$ ile $n, \dots, 1$ sırasıyla bir SOR taraması yapan adıma **simetrik ardışık aşırı gevşetme** (symmetric successive over-relaxation, SSOR) yönteminin bir adımı denir.
+:::
+
+::: lean def:cit-ssor
 :::
 
 ::: algorithm alg:cit-ssor (Bir SSOR adımı)
@@ -37,6 +40,9 @@ $M$ matrisi simetrik pozitif tanımlıdır, $N$ simetrik pozitif yarı tanımlı
 
 ::: proof
 İleri tarama $M_1 = \omega^{-1} (D - \omega L)$ parçalanışıdır, geri tarama ise $M_1^{\mathsf T}$ parçalanışıdır. $x \mapsto x + M_1^{-1} r$ ve ardından $x \mapsto x + M_1^{-\mathsf T} r$ olan iki adım, $M^{-1} = M_1^{-1} + M_1^{-\mathsf T} - M_1^{-\mathsf T} A M_1^{-1}$ ile tek bir adım verir. Bu da $M^{-1} = M_1^{-\mathsf T} (M_1 + M_1^{\mathsf T} - A) M_1^{-1}$ demektir. Burada $M_1 + M_1^{\mathsf T} - A = \omega^{-1} (2 - \omega) D$ olur ve bu $M$'yi verir. Her iki çarpımı açın: $\omega(2 - \omega)(M - N) = \omega(2 - \omega)(D - L - L^{\mathsf T})$ bulunur. $M$ ve $N$ ikisi de $D > 0$ ile $X D^{-1} X^{\mathsf T}$ biçimindedir ve $D - \omega L$ tersinirdir. Son olarak $M^{-1} A$, özdeğerleri pozitif olan $M^{-1/2} A M^{-1/2}$ matrisine benzerdir ve $x^{\mathsf T} A x \le x^{\mathsf T} M x$ eşitsizliği bu özdeğerlerin en çok 1 olduğunu verir.
+:::
+
+::: lean prop:cit-ssor-split
 :::
 
 Böylece SSOR yineleme matrisi $I - M^{-1} A$'nın özdeğerleri $[0, 1)$ aralığındadır ve Chebyshev hızlandırması (@alg:cit-chebyshev) $\lambda_{\mathrm{hi}} = 1$ ve $\lambda_{\mathrm{lo}} = 1 - \rho$ ile uygulanır. $31 \times 31$ ızgarada $\omega = 1.84$ ile hızlandırmasız SSOR için $\rho = 0.878$ olur ve altı basamak için 107 adım gerekir, bu SOR'dan biraz fazladır. $M$ ön koşullandırıcısıyla ve $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}] = [0.1223, 1]$ ile Chebyshev hızlandırması 21 adım ister. Her adım yaklaşık bir SOR taramasının iki katına mal olur. Bölüm 13, aynı $M$'yi eşlenik gradyanlar için ön koşullandırıcı olarak kullanır.

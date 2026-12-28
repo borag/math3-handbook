@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/A6-modules/09-length-krull-schmidt/solutions.md
-source_hash: "a35b178c"
+source_hash: "afbed5a0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -130,7 +130,8 @@ Bu çarpanlara sahip bir $\mathbb{Z}$-modülünün, $M/N \cong \mathbb{Z}/p$ ola
 :::
 
 ::: solution exr:flen-compute
-1. ve 2. Değişmez çarpanların çarpımı $n$'dir. Bu yüzden @thm:flen-length-additive ve @prop:flen-zn-length gereğince uzunluk, $n$'nin asal çarpanlarının sayısıdır ve çarpanlar bu asallar için $\mathbb{Z}/p$ gruplarıdır. $n = 128$ en çok gruba sahiptir: $15$, yani $7$'nin bölüntü sayısı.
+1 ve 2. Değişmez çarpanların çarpımı $n$'dir. Bu yüzden @thm:flen-length-additive ve @prop:flen-zn-length gereğince uzunluk, $n$'nin asal çarpanlarının sayısıdır ve çarpanlar bu asallar için $\mathbb{Z}/p$ gruplarıdır. $n = 128$ en çok gruba sahiptir: $15$, yani $7$'nin bölüntü sayısı.
+
 3. $\mathbb{F}_2$ üzerinde $x^{15} - 1 = (x + 1)(x^2 + x + 1)(x^4 + x + 1)(x^4 + x^3 + 1)(x^4 + x^3 + x^2 + x + 1)$, yani uzunluk $5$'tir. $\mathbb{F}_3$ üzerinde $x^8 - 1 = (x - 1)(x + 1)(x^2 + 1)(x^2 + x + 2)(x^2 + 2x + 2)$, yani uzunluk $5$'tir.
 :::
 

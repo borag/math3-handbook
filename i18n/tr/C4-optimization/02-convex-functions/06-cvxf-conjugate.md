@@ -1,7 +1,7 @@
 ---
 title: Dışbükey eşlenik
 source: content/C4-optimization/02-convex-functions/06-cvxf-conjugate.md
-source_hash: "2da6d3dd"
+source_hash: "17b1709c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Dışbükey bir fonksiyon, altında kalan afin fonksiyonların supremumudur. Eş
 ::: definition def:cvxf-conjugate (Dışbükey eşlenik)
 $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ has bir fonksiyon olsun. $f$'nin **dışbükey eşlenik**i (convex conjugate) şu fonksiyondur:
 $$ f^*(y) = \sup_{x \in \operatorname{dom} f} \big( \langle y, x \rangle - f(x) \big) , \qquad y \in \mathbb{R}^n . $$ {#eq:cvxf-conjugate}
+:::
+
+::: lean def:cvxf-conjugate
 :::
 
 $x \mapsto \langle y, x \rangle - c$ afin fonksiyonu, ancak ve ancak her $x$ için $c \ge \langle y, x \rangle - f(x)$, yani $c \ge f^*(y)$ ise $f$'nin altında kalır. Bu yüzden $-f^*(y)$, eğimi $y$ olan ve $f$'nin grafiğinin altında kalan bir doğrunun düşey eksenle kesişim değerlerinin en büyüğüdür; @fig:cvxf-conjugate içindeki (a) resmi bunu gösterir. Her $x$ için $y \mapsto \langle y, x \rangle - f(x)$ fonksiyonu afindir. Bu nedenle $f^*$ afin fonksiyonların supremumudur ve $f$ dışbükey olmasa bile @prop:cvxf-supremum gereğince dışbükeydir. Epigrafı kapalı yarı uzayların kesişimidir, dolayısıyla kapalıdır.
@@ -40,6 +43,9 @@ $f$ dışbükey ve has olsun, $x \in \operatorname{dom} f$ olsun. O zaman ancak 
 
 ::: proof
 Eşitlik, her $z$ için $\langle y, x \rangle - f(x) \ge \langle y, z \rangle - f(z)$ olduğunu, yani her $z$ için $f(z) \ge f(x) + \langle y, z - x \rangle$ olduğunu söyler. Bu, @eq:cvxf-subgradient ile aynıdır.
+:::
+
+::: lean prop:cvxf-fenchel-young-equality
 :::
 
 ## Çift eşlenik

@@ -1,7 +1,7 @@
 ---
 title: "Darboux teoremi"
 source: content/C8-classical-mechanics/08-canonical-transformations/05-cano-darboux.md
-source_hash: "e612aadd"
+source_hash: "4b91cf3c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Birim küre üzerinde $\varphi$ boylamını ve $\lvert\beta\rvert < \pi/2$ ile $
 $\omega$, $2n$ boyutlu bir $N$ manifoldu üzerinde kapalı ve dejenere olmayan bir $2$-form olsun. O zaman $N$'nin her noktasının kanonik koordinatları olan bir komşuluğu, yani $\omega = \sum_i dq^i \wedge dp_i$ olan bir haritası vardır.
 :::
 
-Bu teoremi, G4'ün @sec:dfm-symplectic kısmında yaptığı gibi, ifade eder ve tam ispatı G16'ya bırakırız. İspatlar [@arnold1989, §43] ve [@lee2013, Bölüm 22] içindedir. Moser'in fikri kısadır. Noktanın $0$ olduğu ve $0$'da $\omega$'nın, sabit katsayılarla genişletilmiş $\omega_0 = \sum dq^i \wedge dp_i$ standart biçimini aldığı bir harita seçin. İki formu $\omega_t = \omega_0 + t(\omega - \omega_0)$ ile birleştirin. $0$'ın yakınında $0 \le t \le 1$ için her $\omega_t$ dejenere olmayan bir formdur. Poincaré lemması (@thm:drc-poincare-lemma) gereğince $\omega - \omega_0 = d\alpha$'dır ve $0$ noktasında $\alpha = 0$ seçebiliriz. $Z_t$ alanları $i_{Z_t}\omega_t = -\alpha$ ile verilsin. Bu alanların akışı $0$'ın yakınında $\omega_0$'ı $\omega$'ya taşır, çünkü $\omega_t$'nin $t$'ye göre değişimi ile $Z_t$ boyunca değişimi birbirini götürür. Adımları @exr:cano-moser alıştırmasında tamamlarsınız.
+Bu teoremi, G4'ün @sec:dfm-symplectic kısmında yaptığı gibi, ifade eder ve tam ispatı G16'ya (@thm:darb-darboux) bırakırız. İspatlar [@arnold1989, §43] ve [@lee2013, Bölüm 22] içindedir. Moser'in fikri kısadır. Noktanın $0$ olduğu ve $0$'da $\omega$'nın, sabit katsayılarla genişletilmiş $\omega_0 = \sum dq^i \wedge dp_i$ standart biçimini aldığı bir harita seçin. İki formu $\omega_t = \omega_0 + t(\omega - \omega_0)$ ile birleştirin. $0$'ın yakınında $0 \le t \le 1$ için her $\omega_t$ dejenere olmayan bir formdur. Poincaré lemması (@thm:drc-poincare-lemma) gereğince $\omega - \omega_0 = d\alpha$'dır ve $0$ noktasında $\alpha = 0$ seçebiliriz. $Z_t$ alanları $i_{Z_t}\omega_t = -\alpha$ ile verilsin. Bu alanların akışı $0$'ın yakınında $\omega_0$'ı $\omega$'ya taşır, çünkü $\omega_t$'nin $t$'ye göre değişimi ile $Z_t$ boyunca değişimi birbirini götürür. Adımları @exr:cano-moser alıştırmasında tamamlarsınız.
 
 $\omega$ üzerindeki her iki varsayım da gereklidir. Her noktanın yakınında $\omega = \sum dq^i \wedge dp_i$ ise $\omega$ kapalıdır ve dejenere değildir.
 

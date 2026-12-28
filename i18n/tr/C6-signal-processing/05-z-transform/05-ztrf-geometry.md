@@ -1,7 +1,7 @@
 ---
 title: "Kutuplar, sıfırlar ve biçimler"
 source: content/C6-signal-processing/05-z-transform/05-ztrf-geometry.md
-source_hash: "b8a8b025"
+source_hash: "555209cd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Bir **tüm geçiren filtre** (all-pass filter), bütün $\omega$'lar için $|\ha
 
 $z^{-1}$ gecikmesi bunlardan biridir. Başkaları bir $p$ kutbunu, $p$'nin birim çemberdeki ayna görüntüsü olan $1/\bar p$'deki bir sıfırla eşler.
 
-::: proposition prop:ztrf-all-pass (Tüm geçiren filtreler)
+::: proposition prop:ztrf-all-pass (Tüm geçiren filtreler) {lean="none: this library has only part (b), not that the filter is all-pass"}
 (a) $|p| < 1$ olsun.
 $$ H_p(z) = \frac{z^{-1} - \bar p}{1 - p\, z^{-1}} $$ {#eq:ztrf-all-pass}
 olan özyineleme nedensel bir tüm geçiren filtredir. Kutbu $p$'dir ve $p \ne 0$ için sıfırı $1/\bar p$'dir. Böyle çarpanların ve modülü $1$ olan sabitlerin çarpımları da tüm geçiren filtrelerdir.
@@ -76,9 +76,6 @@ olan özyineleme nedensel bir tüm geçiren filtredir. Kutbu $p$'dir ve $p \ne 0
 (b) $|z| > 1$ için $|H_p(z)| < 1$, $z \ne 0, p$ olmak üzere $|z| < 1$ için $|H_p(z)| > 1$'dir.
 
 (c) $H_p$'nin grup gecikmesi $\tau(\omega) = \dfrac{1 - |p|^2}{|e^{i\omega} - p|^2} > 0$'dır.
-:::
-
-::: lean prop:ztrf-all-pass
 :::
 
 İspat @exr:ztrf-all-pass alıştırmasıdır. Çember üzerinde $\bar z = z^{-1}$'dir, dolayısıyla $|z^{-1} - \bar p| = |\bar z - \bar p| = |z - p| = |1 - p z^{-1}|$'dir. @eq:ltis-inversion gereğince bir tüm geçiren filtre $\ell^2$'deki her sinyalin enerjisini korur. $p = 0.5$ için gecikme $0$ frekansında $3$ örnek, $\pi$'de $\frac13$ örnektir, dolayısıyla yavaş dalgalar hızlılardan daha geç gelir.

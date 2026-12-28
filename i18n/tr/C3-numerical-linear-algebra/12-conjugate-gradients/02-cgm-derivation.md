@@ -1,7 +1,7 @@
 ---
 title: Eşlenik gradyanların Lanczos'tan türetilmesi
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/02-cgm-derivation.md
-source_hash: "1cb63d62"
+source_hash: "b8efcd77"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,15 +14,21 @@ C1, eşlenik gradyan yöntemini daha iyi bir en dik iniş olarak tanıttı ve A2
 $A$ simetrik pozitif tanımlı olsun. Bir $x$ vektörünün **enerji normu** (energy norm) ya da **A-normu** (A-norm) $\lVert x \rVert_A = (x^{\mathsf T} A x)^{1/2}$ ile tanımlanır. Bu norm, $\langle x, y \rangle_A = x^{\mathsf T} A y$ iç çarpımından gelir.
 :::
 
+::: lean def:cgm-energy-norm
+:::
+
 Ad mekanikten gelir. Ayrık bir esnek sistemin enerjisi olan $f(x) = \tfrac12 x^{\mathsf T} A x - b^{\mathsf T} x$ için $2(f(x) - f(x^{*})) = \lVert x - x^{*} \rVert_A^{2}$ olur. Yani $\lVert x - x^{*} \rVert_A$'yı küçültmek enerjiyi küçültmektir ve bunu $x^{*}$'ı bilmeden yapabiliriz.
 
 ::: definition def:cgm-conjugate (Eşlenik doğrultular)
 $p^{\mathsf T} A q = 0$ ise, yani $p$ ve $q$ vektörleri $\langle \cdot , \cdot \rangle_A$ içinde ortogonal ise bu vektörlere **A-eşlenik** (A-conjugate) denir. İkişer ikişer A-eşlenik olan sıfırdan farklı $p_0, \dots, p_{k - 1}$ vektörlerine **eşlenik doğrultular** (conjugate directions) denir.
 :::
 
+::: lean def:cgm-conjugate
+:::
+
 Eşlenik doğrultular, her ortogonal küme gibi doğrusal bağımsızdır. Enerji normunda minimizasyonu, tek boyutlu problemlerin toplamı hâline getirirler.
 
-::: proposition prop:cgm-conjugate-directions (Eşlenik doğrultular boyunca minimizasyon)
+::: proposition prop:cgm-conjugate-directions (Eşlenik doğrultular boyunca minimizasyon) {lean="none: the minimization over x_0 plus the span of the directions needs a projection argument in the A-inner product and the residuals of the recurrence, a long proof that is not done here"}
 $p_0, \dots, p_{k - 1}$ eşlenik doğrultular ve $x_0$ bir vektör olsun. $x_j$ vektörleri şöyle tanımlansın:
 $$ x_{j + 1} = x_j + \alpha_j p_j , \qquad \alpha_j = \frac{p_j^{\mathsf T} r_j}{p_j^{\mathsf T} A p_j} , \qquad r_j = b - A x_j . $$
 O zaman $x_k$, $x_0 + \operatorname{span} \{ p_0, \dots, p_{k - 1} \}$ üzerinde $\lVert x^{*} - x \rVert_A$'yı minimize eder.
@@ -52,7 +58,7 @@ $x \in \mathcal{K}_k$ üzerinde $\lVert x^{*} - x \rVert_A$'nın minimumu $d = 0
 
 $J_k y_k = \lVert b \rVert e_1$ sistemini her adımda yeniden çözmek $V_k$'nin tamamını gerektirirdi. $J_k$'nin ayrışımı bunu önler.
 
-::: theorem thm:cgm-lanczos-cg (Lanczos'tan CG)
+::: theorem thm:cgm-lanczos-cg (Lanczos'tan CG) {lean="none: the statement compares the Galerkin vectors of the Lanczos process with the iterates of the algorithm of Hestenes and Stiefel, which is pseudocode, and Mathlib has neither process"}
 $A$ simetrik pozitif tanımlı, $b \ne 0$ olsun ve $b / \lVert b \rVert$ ile başlayan Lanczos süreci durmadan $k$ adım çalışsın. $x_j$, $j \le k$ için @eq:cgm-galerkin Galerkin vektörleri ve $x_0 = 0$ olsun.
 
 1. $x_j$ ve $r_j = b - A x_j$, Hestenes ve Stiefel yöntemi olan @alg:cgm-cg algoritmasındakilerdir ve $r_j = (-1)^j \lVert r_j \rVert v_{j + 1}$ olur.

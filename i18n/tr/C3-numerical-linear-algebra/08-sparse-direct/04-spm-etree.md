@@ -1,7 +1,7 @@
 ---
 title: Yok etme ağacı
 source: content/C3-numerical-linear-algebra/08-sparse-direct/04-spm-etree.md
-source_hash: "6df5c377"
+source_hash: "7b2a51a5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$\operatorname{parent}(j) = \min \{ i > j : l_{ij} \ne 0 \}.$$
 Köşegenin altında sıfır olmayan elemanı bulunmayan bir sütun köktür. $A$'nın **yok etme ağacı** (elimination tree), $1, \dots, n$ köşeleri üzerinde, her $j$'den ebeveynine bir ayrıt bulunan çizgedir.
 :::
 
+::: lean def:spm-elimination-tree
+:::
+
 $\operatorname{parent}(j) > j$ olduğu için yok etme ağacı bir ormandır. $G(A)$ bağlantılı ise $j < n$ köşesinden $n$ köşesine bir yol alın. Bu yol üzerindeki, $i > j$ koşulunu sağlayan ilk $i$ köşesi, $j$'den $i$'ye bir dolgu yolu verir. Bu yüzden $j$'nin bir ebeveyni vardır ve ağacın kökü $n$'dir. $j$'den köke giden yoldaki köşeler, $j$ dahil, $j$'nin atalarıdır.
 
 Örnek: @fig:spm-etree içindeki resim, $3 \times 3$ boyutlu ızgaranın ağaçlarını iki sıralamada gösterir. (b) resminde $1, \dots, 8$ köşelerinin ebeveynleri $3, 3, 7, 6, 6, 7, 8, 9$'dur.
@@ -26,7 +29,7 @@ $3 \times 3$ ızgaranın iki sıralamadaki yok etme ağaçları. (a) Doğal sır
 
 ## Satırların yapısı
 
-::: lemma lem:spm-etree-climb (Ağaçta tırmanmak)
+::: lemma lem:spm-etree-climb (Ağaçta tırmanmak) {lean="none: the statement is about the structure of L with no cancellation, the assumption of thm:spm-fill-path, which the text leaves informal"}
 $i > j$ ve $l_{ij} \ne 0$ olsun, $p = \operatorname{parent}(j)$ olsun. O zaman $p \le i$ olur ve $p < i$ ise $l_{ip} \ne 0$ olur.
 :::
 
@@ -34,7 +37,7 @@ $i > j$ ve $l_{ij} \ne 0$ olsun, $p = \operatorname{parent}(j)$ olsun. O zaman $
 Ebeveynin tanımından $p \le i$ çıkar. $p < i$ olsun. $i$ ve $p$ ikisi de $G_{j-1}$ içinde $j$'nin komşusudur, bu yüzden $j$ adımı onları birleştirir. $j + 1, \dots, p - 1$ adımları $i$ ile $p$ arasındaki ayrıtı silmez. Böylece $\{i, p\}$, $G_{p-1}$ çizgesinin bir ayrıtıdır, yani $l_{ip} \ne 0$ olur.
 :::
 
-::: corollary cor:spm-etree-ancestor (Sıfır olmayan elemanlar yukarı giden yoldadır)
+::: corollary cor:spm-etree-ancestor (Sıfır olmayan elemanlar yukarı giden yoldadır) {lean="none: it follows from lem:spm-etree-climb, which is also not stated"}
 $i > j$ için $l_{ij} \ne 0$ ise $i$, $j$'nin atasıdır.
 :::
 
@@ -42,7 +45,7 @@ $i > j$ için $l_{ij} \ne 0$ ise $i$, $j$'nin atasıdır.
 $p_0 = j$ ve $p_{s+1} = \operatorname{parent}(p_s)$ olsun. @lem:spm-etree-climb gereğince, $p_s < i$ olduğu sürece $l_{i p_s} \ne 0$ ve $p_{s+1} \le i$ olur. $p_s$ sayıları artar ve en çok $i$ kadar kalır, bu yüzden $i$'ye ulaşırlar.
 :::
 
-::: theorem thm:spm-etree-rows (L'nin satırları alt ağaçlardır)
+::: theorem thm:spm-etree-rows (L'nin satırları alt ağaçlardır) {lean="none: the proof uses the fill path theorem and the climbing lemma, thm:spm-fill-path and lem:spm-etree-climb, which are also not stated"}
 $i$ bir satır olsun. $l_{ij} \ne 0$ olan $j \le i$ sütunları, $i$ ile $a_{ik} \ne 0$ olan her $k < i$ köşesinden $i$'ye yok etme ağacında giden yollardaki köşelerdir. Bunlar kökü $i$ olan bir alt ağaç oluşturur.
 :::
 
@@ -95,7 +98,7 @@ Süre $O(\operatorname{nnz}(A) \log n)$'dir ve uygulamada $\operatorname{nnz}(A)
 
 Seyrek bir Cholesky programı iki aşamada çalışır. **Sembolik ayrışım** (symbolic factorization), $L$'nin yapısını $A$'nın deseninden bulur ve belleği ayırır. Sayısal ayrışım ise değerleri hesaplar. Aynı desene sahip çok sayıda sistem için sembolik aşama bir kez çalışır.
 
-::: proposition prop:spm-symbolic (Sütunlar çocuklardan gelir)
+::: proposition prop:spm-symbolic (Sütunlar çocuklardan gelir) {lean="none: the structure of L is the symbolic structure with no cancellation, which the text leaves informal, and the count of operations has no model in Lean"}
 Her $j$ sütunu için, $L$'nin $j$ sütununun köşegen altındaki yapısı şu kümedir:
 
 $$\{ i > j : a_{ij} \ne 0 \} \cup \bigcup_{c :\, \operatorname{parent}(c) = j} \{ i > j : l_{ic} \ne 0 \}.$$

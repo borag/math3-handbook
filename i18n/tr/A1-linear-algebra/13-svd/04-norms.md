@@ -1,7 +1,7 @@
 ---
 title: Normlar ve koşul sayısı
 source: content/A1-linear-algebra/13-svd/04-norms.md
-source_hash: "4a5a0442"
+source_hash: "117684af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,9 +13,15 @@ Gerçek bir $m \times n$ $A$ matrisinin **spektral norm**u (spectral norm), $A$'
 $$ \lVert A \rVert = \max_{\mathbf{x} \neq \mathbf{0}} \frac{\lVert A\mathbf{x} \rVert}{\lVert \mathbf{x} \rVert} = \max_{\lVert \mathbf{x} \rVert = 1} \lVert A\mathbf{x} \rVert . $$
 :::
 
+::: lean def:spectral-norm
+:::
+
 ::: definition def:frobenius-norm (Frobenius normu)
 $A$'nın **Frobenius normu** (Frobenius norm), $A$'yı $mn$ sayıdan oluşan bir liste olarak gördüğümüzde bu listenin uzunluğudur:
 $$ \lVert A \rVert_F = \Big( \sum_{i=1}^{m} \sum_{j=1}^{n} a_{ij}^2 \Big)^{1/2} = \sqrt{\operatorname{tr}(A^{\mathsf T}A)} . $$
+:::
+
+::: lean def:frobenius-norm
 :::
 
 $\lVert A \rVert_F$ için verilen iki formül birbiriyle uyuşur, çünkü $A^{\mathsf T}A$ matrisinin $j$. köşegen elemanı, $A$'nın $j$. sütununun uzunluğunun karesidir. İki normun da bir uzunluğun üç özelliği vardır: $\lVert A \rVert \ge 0$ ve eşitlik yalnızca $A = 0$ için geçerlidir, $\lVert cA \rVert = |c|\,\lVert A \rVert$ olur ve üçgen eşitsizliği $\lVert A + B \rVert \le \lVert A \rVert + \lVert B \rVert$ sağlanır. Frobenius normu için bu, $\mathbb{R}^{mn}$ uzayının üçgen eşitsizliğidir. Spektral norm için ise $\lVert (A + B)\mathbf{x} \rVert \le \lVert A\mathbf{x} \rVert + \lVert B\mathbf{x} \rVert$ eşitsizliğinden çıkar. Spektral norm ayrıca $\lVert A\mathbf{x} \rVert \le \lVert A \rVert\,\lVert \mathbf{x} \rVert$ ve $\lVert AB \rVert \le \lVert A \rVert\,\lVert B \rVert$ eşitsizliklerini de sağlar.
@@ -50,6 +56,9 @@ $$ \frac{\lVert \delta\mathbf{x} \rVert}{\lVert \mathbf{x} \rVert} \le \frac{\si
 $n$. mertebeden tersinir bir $A$ matrisinin **koşul sayısı** (condition number) şudur:
 $$ \kappa(A) = \lVert A \rVert\,\lVert A^{-1} \rVert = \frac{\sigma_1}{\sigma_n} . $$
 Tekil bir kare matris için $\kappa(A) = \infty$ alırız.
+:::
+
+::: lean def:condition-number
 :::
 
 @eq:condition-bound sınırı, $\mathbf{b}$ içindeki bir bağıl hatanın çözümde en fazla $\kappa(A)$ katına çıkabileceğini söyler. Sınır keskindir: $\mathbf{b}$ vektörü $\mathbf{u}_1$ yönünde ve $\delta\mathbf{b}$ vektörü $\mathbf{u}_n$ yönünde olduğunda eşitlik gerçekleşir. O zaman $\mathbf{x}$ uzun eksen $\mathbf{v}_1$ yönünde, $\delta\mathbf{x}$ ise $A$'nın en çok küçülttüğü kısa eksen $\mathbf{v}_n$ yönündedir. @fig:condition-ellipse içindeki resim iki durumu gösteriyor: çemberin görüntüsü yuvarlak olan bir matris ve görüntüsü uzun ve ince olan bir matris.

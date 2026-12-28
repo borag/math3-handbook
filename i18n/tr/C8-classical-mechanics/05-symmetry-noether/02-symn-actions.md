@@ -1,7 +1,7 @@
 ---
 title: "Q üzerinde etki eden gruplar"
 source: content/C8-classical-mechanics/05-symmetry-noether/02-symn-actions.md
-source_hash: "6efed370"
+source_hash: "6c86010b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ $h_s$ de $X$'in akışıdır. Bir $G$ Lie grubu $Q$ üzerinde etki ediyorsa ve $
 
 Birçok alanın akışı yalnızca kısa süreler için ya da yalnızca $Q$'nun bir parçası üzerinde tanımlıdır. Bunlar için koşulun infinitezimal biçimi gerekir. Bir haritada $X = \sum_i X^i\,\partial/\partial q^i$ olsun.
 
-::: lemma lem:symn-infinitesimal (İnfinitezimal koşul)
+::: lemma lem:symn-infinitesimal (İnfinitezimal koşul) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 $h_s$, $X$'in, var olduğu noktalar ve zamanlar için tanımlı akışı olsun. O zaman, ancak ve ancak her doğal haritada aşağıdaki eşitlik sağlanıyorsa, $h_s$'nin tanımlı olduğu her yerde $L \circ Th_s = L$'dir:
 $$ \sum_i X^i\frac{\partial L}{\partial q^i} + \sum_{i,j}\frac{\partial X^i}{\partial q^j}v^j\frac{\partial L}{\partial v^i} = 0 . $$ {#eq:symn-infinitesimal}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Kovaryans matrisi
 source: content/A1-linear-algebra/14-data-pca/02-covariance.md
-source_hash: "5f90a175"
+source_hash: "ef1352c3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $X_c$ matrisinin sütunlarının bütün iç çarpımları, tek bir matris çarp
 $X$, $N \ge 2$ olan $N \times d$ boyutlu bir veri matrisi olsun ve $X_c$ onun merkezlenmiş verisi olsun. $X$ matrisinin **örneklem kovaryans matrisi** (sample covariance matrix), şu $d \times d$ matrisidir:
 $$ S = \frac{1}{N - 1}X_c^{\mathsf T}X_c . $$ {#eq:pca-covariance}
 $(j, k)$ elemanı $s_{jk}$ kovaryansıdır ve köşegen elemanları $s_1^2, \dots, s_d^2$ varyanslarıdır.
+:::
+
+::: lean def:sample-covariance
 :::
 
 ::: example ex:pca-five-covariance

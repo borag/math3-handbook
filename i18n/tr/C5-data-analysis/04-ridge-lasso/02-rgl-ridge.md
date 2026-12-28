@@ -1,7 +1,7 @@
 ---
 title: "Ridge regresyonu"
 source: content/C5-data-analysis/04-ridge-lasso/02-rgl-ridge.md
-source_hash: "bae21a21"
+source_hash: "1e54515a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Küçültme bir yanlılığa mal olur ve karşılığında daha küçük bir var
 
 Kestiricinin iki başka yorumu işe yarar. Birincisi cezanın yerine bir yuvar, ikincisi bir [[prior-distribution|önsel dağılım]] koyar.
 
-::: proposition prop:rgl-ridge-prior (Ridge regresyonunun iki yorumu)
+::: proposition prop:rgl-ridge-prior (Ridge regresyonunun iki yorumu) {lean="none: this library has only the reading with a ball, not the one with a normal prior"}
 $\lambda > 0$ olsun.
 
 1. $t = \lVert \hat\beta_\lambda \rVert$ olsun. O zaman $\hat\beta_\lambda$, $\lVert b \rVert \le t$ yuvarı üzerinde $\lVert y - Xb \rVert^2$ ifadesini minimize eder.
@@ -87,9 +87,6 @@ ve sağ taraf, cezalı amaç fonksiyonunun $\hat\beta_\lambda$ noktasındaki de�
 2. Sonsal yoğunluk, olabilirlik ile önselin çarpımıyla orantılıdır. Logaritması, bir sabit farkıyla, şudur:
 $$ -\frac{1}{2\sigma^2} \lVert y - Xb \rVert^2 - \frac{1}{2\tau^2} \lVert b \rVert^2 = -\frac{1}{2\sigma^2} \Big( \lVert y - Xb \rVert^2 + \lambda \lVert b \rVert^2 \Big) . $$
 Parantezi açın: $b^{\mathsf T} (X^{\mathsf T} X + \lambda I) b - 2 b^{\mathsf T} X^{\mathsf T} y + \lVert y \rVert^2$ olur. $M = X^{\mathsf T} X + \lambda I$ ile kareye tamamlayın. Parantez, $(b - \hat\beta_\lambda)^{\mathsf T} M (b - \hat\beta_\lambda)$ ile $b$ içermeyen bir terimin toplamıdır. Dolayısıyla sonsal $N(\hat\beta_\lambda, \sigma^2 M^{-1})$'dir. Normal bir yoğunluğun beklenen değeri, yoğunluğun maksimum noktasındadır.
-:::
-
-::: lean prop:rgl-ridge-prior
 :::
 
 Büyük bir $\tau^2$ önsel varyansı, katsayıların küçük olduğuna zayıf bir inanç demektir ve küçük bir $\lambda$ verir. @exr:rgl-prior-lasso lassoyu veren önseli bulur.

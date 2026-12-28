@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/C1-numerical-analysis/00-front/01-c1-how-to-use.md
-source_hash: "0b832b4b"
+source_hash: "a5f15972"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Her bölümün parçaları aynıdır.
 1. Bölümün çözdüğü bir problem ve bir resim.
 2. Hedefler: bölümden sonra neler yapabileceğiniz.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
-4. Kısımlar. Her kısım, bir cep hesap makinesiyle ya da kısa bir programla izleyebileceğiniz küçük bir hesapla başlar: dört yöntemle $\sqrt{2}$, on bir noktada örneklenmiş bir fonksiyon, üç denklemli bir sistem. Sonra tanımları, algoritmaları, tam ispatlarıyla teoremleri ve başka örnekleri verir. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır.
+4. Kısımlar. Her kısım, bir cep hesap makinesiyle ya da kısa bir programla izleyebileceğiniz küçük bir hesapla başlar: dört yöntemle $\sqrt{2}$, on bir noktada örneklenmiş bir fonksiyon, üç denklemli bir sistem. Sonra tanımları, algoritmaları, tam ispatlarıyla teoremleri ve başka örnekleri verir. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Kısım 1.6'dan başlayarak onun nasıl okunacağını öğretir.
 5. Algoritmalar. Her algoritma sözde kodla ve Go dilinde bir program olarak yazılmıştır. Programlar, kitabın kaynağındaki `examples/C1` klasöründedir. Her paketin, programları bilinen cevaplara ve teoremlerin hata sınırlarına karşı kontrol eden testleri vardır. Programlar yalnızca Go'nun standart kütüphanesini kullanır, bu yüzden onları çalıştırmak için başka bir şeye ihtiyacınız yoktur.
 6. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevapları bölümün sonundadır.
 7. Notlar: fikirlerin tarihi, sonraki matematikte ve yazılımda nereye vardıkları ve başka kitaplar.

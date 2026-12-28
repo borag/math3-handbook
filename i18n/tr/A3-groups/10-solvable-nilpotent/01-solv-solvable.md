@@ -1,7 +1,7 @@
 ---
 title: Çözülebilir gruplar
 source: content/A3-groups/10-solvable-nilpotent/01-solv-solvable.md
-source_hash: "0d4a9426"
+source_hash: "48883412"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ G = G_0 \supseteq G_1 \supseteq \dots \supseteq G_n = \{e\} $$
 biçiminde bir alt normal serisi varsa ve $G_i/G_{i+1}$ çarpanlarının hepsi değişmeliyse $G$ grubuna **çözülebilir** (solvable) denir.
 :::
 
+::: lean def:solv-solvable
+:::
+
 Her değişmeli grup, $G \supseteq \{e\}$ serisiyle çözülebilirdir. $S_3$ grubu, $S_3 \supseteq A_3 \supseteq \{e\}$ serisi ve $\mathbb{Z}/2$ ile $\mathbb{Z}/3$ çarpanlarıyla çözülebilirdir. Dihedral grup $D_n$ her $n$ için çözülebilirdir: dönmeler $\langle r \rangle$ indeksi 2 olan bir alt grup oluşturur ve bu alt grup normaldir (@prop:hom-index-two). Ayrıca
 $$ D_n \supseteq \langle r \rangle \supseteq \{e\} $$
 serisinin çarpanları $\mathbb{Z}/2$ ve $\langle r \rangle \cong \mathbb{Z}/n$'dir. $p$ asal olmak üzere mertebesi $p^n$ olan bir grup çözülebilirdir, çünkü @prop:jh-p-group-series içindeki serinin çarpanları $\mathbb{Z}/p$'dir.
@@ -28,6 +31,9 @@ Bir grubun çözülebilir olup olmadığını test etmek için bütün serilerin
 $G$ bir grup olsun. $G^{(0)} = G$ ve $G^{(i+1)} = (G^{(i)})'$ alın; burada $(G^{(i)})'$, $G^{(i)}$ grubunun komütatör alt grubudur (@def:hom-commutator-subgroup).
 $$ G = G^{(0)} \supseteq G^{(1)} \supseteq G^{(2)} \supseteq \dots $$
 zincirine $G$ grubunun **türetilmiş seri**si (derived series) denir.
+:::
+
+::: lean def:solv-derived-series
 :::
 
 Yani $G^{(1)} = G'$ ve $G^{(2)} = G''$ olur. $S_4$ için türetilmiş seri, @fig:solv-derived-s4 içindeki gibi $S_4 \supseteq A_4 \supseteq V \supseteq \{e\}$'dir. Türetilmiş serinin her terimi yalnızca kendinden önceki terimde değil, $G$ içinde de normaldir.
@@ -44,6 +50,9 @@ $G$ bir grup ve $\varphi$, $G$'nin bir otomorfizması olsun. O zaman her $i$ iç
 Bir homomorfizma bir komütatörü bir komütatöre götürür: $\varphi([a, b]) = \varphi(a)\varphi(b)\varphi(a)^{-1}\varphi(b)^{-1} = [\varphi(a), \varphi(b)]$. $\varphi(G^{(i)}) \subseteq G^{(i)}$ olduğunu $i$ üzerinden tümevarımla gösteririz. $i = 0$ için ispatlanacak bir şey yoktur. $\varphi(G^{(i)}) \subseteq G^{(i)}$ ise $\varphi$, $a, b \in G^{(i)}$ için her $[a, b]$ komütatörünü $G^{(i)}$ içindeki iki elemanın komütatörüne götürür. Bu komütatörler $G^{(i+1)}$'i üretir, bu yüzden $\varphi(G^{(i+1)}) \subseteq G^{(i+1)}$ olur. Aynısı $\varphi^{-1}$ için de geçerlidir ve bu $G^{(i)} \subseteq \varphi(G^{(i)})$ verir. $g \in G$ için $x \mapsto gxg^{-1}$ eşlemesi bir otomorfizmadır, bu yüzden $gG^{(i)}g^{-1} = G^{(i)}$ olur.
 :::
 
+::: lean lem:solv-derived-normal
+:::
+
 ::: proposition prop:solv-derived-criterion (Türetilmiş seri karar verir)
 Bir $G$ grubu, ancak ve ancak bir $n$ için $G^{(n)} = \{e\}$ ise çözülebilirdir. Daha kesin olarak, $G = G_0 \supseteq \dots \supseteq G_n = \{e\}$ değişmeli çarpanlı bir alt normal seri ise her $i$ için $G^{(i)} \subseteq G_i$ olur.
 :::
@@ -52,6 +61,9 @@ Bir $G$ grubu, ancak ve ancak bir $n$ için $G^{(n)} = \{e\}$ ise çözülebilir
 $G^{(n)} = \{e\}$ olsun. @prop:hom-abelianization gereğince $G^{(i+1)}$, $G^{(i)}$ içinde normaldir ve $G^{(i)}/G^{(i+1)}$ bölüm grubu değişmelidir. Yani türetilmiş seri değişmeli çarpanlı bir alt normal seridir ve $G$ çözülebilirdir.
 
 Tersine, $G_0 \supseteq \dots \supseteq G_n$ değişmeli çarpanlı bir alt normal seri olsun. $G^{(i)} \subseteq G_i$ olduğunu $i$ üzerinden tümevarımla gösteririz. $i = 0$ için iki taraf da $G$'dir. $G^{(i)} \subseteq G_i$ olsun. O zaman $G^{(i)}$ içindeki iki elemanın her komütatörü $G_i$ içindeki iki elemanın komütatörüdür, bu yüzden $G^{(i+1)} \subseteq G_i'$ olur. $G_i/G_{i+1}$ değişmelidir, bu yüzden @prop:hom-abelianization gereğince $G_i' \subseteq G_{i+1}$ olur. Dolayısıyla $G^{(i+1)} \subseteq G_{i+1}$ olur. $i = n$ için bu, $G^{(n)} \subseteq \{e\}$ verir.
+:::
+
+::: lean prop:solv-derived-criterion
 :::
 
 Türetilmiş seri aşağı inmenin en hızlı yoludur: değişmeli çarpanlı hiçbir seri $\{e\}$'ye daha az adımda ulaşamaz. Bunun için gereken adım sayısı $G$ grubunun türetilmiş uzunluğudur. $S_4$ grubunun türetilmiş uzunluğu 3'tür. $\{e\}$'den farklı bir değişmeli grubun türetilmiş uzunluğu 1'dir. $S_3$ ve $D_n$ değişmeli olmadıklarında türetilmiş uzunlukları 2'dir.
@@ -76,6 +88,9 @@ $S_n$ simetrik grubu ancak ve ancak $n \leq 4$ ise çözülebilirdir. $n \geq 5$
 
 ::: proof
 $n \leq 4$ için yukarıda değişmeli çarpanlı bir seri bulduk. $n \geq 5$ olsun. $S_n/A_n$ bölüm grubunun mertebesi 2'dir, bu yüzden değişmelidir ve @prop:hom-abelianization gereğince $S_n' \subseteq A_n$ olur. $S_n'$ alt grubu $S_n$ içinde normaldir ve $S_n$ değişmeli olmadığı için $\{e\}$ değildir. @cor:alt-normal-sn gereğince $S_n' = A_n$ olur. Sonra $A_n'$, $A_n$'nin normal bir alt grubudur ve $A_n$ basittir (@thm:alt-an-simple). Yani $A_n' = \{e\}$ ya da $A_n' = A_n$ olur. Birincisi $A_n$'yi değişmeli yapardı, ama $(1\ 2\ 3)$ ve $(1\ 2\ 4)$ birbiriyle değişmeli değildir. Dolayısıyla $A_n' = A_n$ olur. O zaman bütün $i \geq 1$ için $S_n^{(i)} = A_n \neq \{e\}$ olur ve @prop:solv-derived-criterion gereğince $S_n$ çözülebilir değildir.
+:::
+
+::: lean thm:solv-sn
 :::
 
 ::: figure fig:solv-s5-stuck {fig=a3-solv-s5-stuck width=0.85}

@@ -1,7 +1,7 @@
 ---
 title: Kuvvetli dışbükeylik ve doğrusal yakınsama
 source: content/C4-optimization/06-gradient-descent/03-gdes-strong.md
-source_hash: "683ed2e6"
+source_hash: "ae37c1e5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ \lVert x_k - x^* \rVert^2 \le \frac{2}{\mu} \Big( 1 - \frac{\mu}{L} \Big)^k \
 İspat tek bir adımdan oluşur. @eq:cvxf-sufficient-decrease yeterli azalma eşitsizliğinden ve $\lVert \nabla f(x_k) \rVert^2 \ge 2\mu (f(x_k) - f^*)$ diyen @eq:cvxf-pl eşitsizliğinden şu elde edilir:
 $$ f(x_{k+1}) - f^* \le f(x_k) - f^* - \frac{1}{2L} \lVert \nabla f(x_k) \rVert^2 \le \Big( 1 - \frac{\mu}{L} \Big) \big( f(x_k) - f^* \big) . $$
 Bunu $k$ kez uygulayın. Uzaklık için, $\nabla f(x^*) = 0$ olan $x^*$ noktasındaki @eq:cvxf-strong-lower alt sınırı $f(x_k) - f^* \ge \frac{\mu}{2} \lVert x_k - x^* \rVert^2$ verir.
+:::
+
+::: lean thm:gdes-strong-rate
 :::
 
 Tek adımlık eşitsizlik farkı $1 - 1/\kappa$ çarpanıyla küçültür. Bu yüzden $\log(f(x_k) - f^*)$ değerinin $k$'ye karşı çizildiği grafikte sınır, eğimi $\log(1 - 1/\kappa)$ olan bir doğrudur.
@@ -62,6 +65,9 @@ Dolayısıyla @prop:gdes-contraction önermesinin varsayımları altında, $2/(\
 
 ::: proof
 $t \le 1/L$ için çarpan $q(t) = 1 - t\mu$ olur ve $t$ büyüdükçe küçülür. $t \ge 1/\mu$ için $q(t) = tL - 1$ olur ve $t$ ile birlikte büyür. $1/L$ ile $1/\mu$ arasında $1 - t\mu$ terimi küçülür, $tL - 1$ terimi büyür ve $q(t)$ ikisinden büyük olandır. Dolayısıyla minimum, ikisinin eşit olduğu yerdedir: $1 - t\mu = tL - 1$, yani $t = 2/(\mu + L)$. Orada $q = 1 - 2\mu/(\mu + L) = (L - \mu)/(L + \mu)$ olur. $\mu$'ye bölün.
+:::
+
+::: lean prop:gdes-optimal-step
 :::
 
 En iyi adım düz yönle dik yönü dengeler; bu iki yön o zaman aynı çarpanla, ters işaretlerle küçülür. $\kappa = 10$ için adım $2/11$'dir ve $(10, 1)$ noktasından başlayan yinelemeler $(\frac{9}{11})^k (10, (-1)^k)$ olur, dolayısıyla $f(x_k) = 55 \, (\frac{81}{121})^k$ bulunur. Bu değer $k = 28$'de $10^{-3}$'ün altına düşer, $1/L$ adımında ise $52$ adım gerekir. Büyük $\kappa$ için bu adımın çarpanı yaklaşık $1 - 2/\kappa$'dır; yani hızı $1/L$ adımının hızının yaklaşık iki katıdır ama mertebe olarak daha hızlı değildir (`TestOptimalStep`).

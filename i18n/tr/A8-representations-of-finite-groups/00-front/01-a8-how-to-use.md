@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/A8-representations-of-finite-groups/00-front/01-a8-how-to-use.md
-source_hash: "e2cb5e59"
+source_hash: "4762f106"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Her bölümün parçaları aynıdır.
 
 Birkaç teorem ispatsız verilir, çünkü ispatları bu kitabın alabileceğinden fazlasını ister. Bölüm 9'daki Murnaghan-Nakayama kuralı ve Bölüm 11'deki, indirgenemez Brauer karakterlerinin bir taban olduğunu söyleyen teorem bunların arasındadır. Metin bunların her birini işaretler, ispatının nerede bulunacağını söyler ve teoremi kitabın tabloları üzerinde kontrol eder.
 
-Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Bölüm 12 onun nasıl okunacağını öğretir. Serinin kütüphanesinde bu kitabın her bölümü için bir modül vardır. Lean kütüphanesi Mathlib'de temsiller ve karakterleri, ortogonallik bağıntıları, Maschke teoremi, Frobenius karşılıklılığıyla birlikte indüksiyon, permütasyonların devir tipleri, çift yan kümeler, Young diyagramları ve karakter değerlerinin cebirsel tam sayı olması vardır. Burnside'ın $p^a q^b$ teoremi, Mackey formülü, Clifford teoremi, Specht modülleri, kanca uzunluğu formülü, Frobenius-Schur göstergesi ve Brauer karakterleri yoktur; bu yüzden bu sonuçların henüz Lean ispatı yoktur.
+Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Kısım 1.6'dan başlayarak onun nasıl okunacağını öğretir. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Serinin kütüphanesinde bu kitabın her bölümü için bir modül vardır. Lean kütüphanesi Mathlib'de temsiller ve karakterleri, ortogonallik bağıntıları, Maschke teoremi, Frobenius karşılıklılığıyla birlikte indüksiyon, permütasyonların devir tipleri, çift yan kümeler, Young diyagramları ve karakter değerlerinin cebirsel tam sayı olması vardır. Burnside'ın $p^a q^b$ teoremi, Mackey formülü, Clifford teoremi, Specht modülleri, kanca uzunluğu formülü, Frobenius-Schur göstergesi ve Brauer karakterleri yoktur; bu yüzden bu sonuçların henüz Lean ispatı yoktur.
 
 ## Nasıl okunur
 

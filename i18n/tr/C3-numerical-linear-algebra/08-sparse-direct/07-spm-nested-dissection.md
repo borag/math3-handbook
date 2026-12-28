@@ -1,7 +1,7 @@
 ---
 title: İç içe bölme
 source: content/C3-numerical-linear-algebra/08-sparse-direct/07-spm-nested-dissection.md
-source_hash: "6c5b12b3"
+source_hash: "769d345f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $G$, köşe kümesi $V$ olan bir çizge olsun. $V \setminus S$ kümesi, aralarında hiç ayrıt olmayan iki ayrık $V_1$ ve $V_2$ kümesinin birleşimi olacak biçimdeki bir $S \subseteq V$ kümesine $G$'nin bir **köşe ayırıcı**sı (vertex separator) denir.
 :::
 
+::: lean def:spm-separator
+:::
+
 $k \times k$ ızgaranın orta sütunu, $k$ köşeli bir ayırıcıdır ve neredeyse $k^{2}/2$ köşeli iki parça bırakır.
 
 Önce $V_1$'i, sonra $V_2$'yi, sonra $S$'yi numaralayın. Matris ve çarpanı o zaman şu blok biçimlerini alır:
@@ -24,6 +27,9 @@ $i \in V_2$ ve $j \in V_1$ için, $i$'den $j$'ye giden her yol $S$'den geçer, b
 
 ::: definition def:spm-nested-dissection (İç içe bölme)
 Bir çizgeyi aşağıdaki gibi sıralayan yönteme **iç içe bölme** (nested dissection) denir. $V_1$ ve $V_2$ parçalarıyla bir $S$ ayırıcısı bulun. Önce $V_1$'i, sonra $V_2$'yi iç içe bölmeyle sıralayın ve $S$'nin köşelerine son numaraları verin. Hiç ayrıtı olmayan bir çizge herhangi bir biçimde sıralanır.
+:::
+
+::: lean def:spm-nested-dissection
 :::
 
 Yöntemi 1973'te A. George tanıttı [@george1973]. Bizim kuralımız, ızgaranın bir dikdörtgenini, yüksekliği kadar ya da daha geniş ise orta sütunundan, değilse orta satırından keser.
@@ -47,7 +53,7 @@ $k = 2^{p} - 1$ olsun. Kural, kenarı $m$ olan bir kareyi $m$ satırlı ve $w = 
 
 ## Izgara için sayım
 
-::: lemma lem:spm-nd-boundary (Bir ayırıcının dolgusu)
+::: lemma lem:spm-nd-boundary (Bir ayırıcının dolgusu) {lean="none: the rectangles of the recursion and their boundary sets are defined by the run of the algorithm on the grid, which Mathlib does not model"}
 $R$, özyinelemenin bir dikdörtgeni ve $S$ onun ayırıcısı olsun. $B(R)$, $R$'nin dışında olup $R$'de komşusu bulunan ızgara noktalarının kümesi olsun. $j \in S$ ve $i > j$ için $l_{ij} \ne 0$ ise $i \in S \cup B(R)$ olur.
 :::
 
@@ -55,7 +61,7 @@ $R$, özyinelemenin bir dikdörtgeni ve $S$ onun ayırıcısı olsun. $B(R)$, $R
 $R$'nin köşeleri ardışık numaralar alır ve $S$'ninkiler en sonda yer alır. $B(R)$'nin her noktası daha büyük bir dikdörtgenin ayırıcısındadır, bu yüzden $R$'nin bütün noktalarından sonra gelir. $j$'den $i$'ye giden bir dolgu yolu alın. Yol $R$'den çıkarsa, $R$'nin dışındaki ilk köşesi $B(R)$'dedir ve $j$'den büyüktür, yani $i$'dir. Aksi hâlde $i \in R$ ve $i > j$ olur, dolayısıyla $i \in S$.
 :::
 
-::: theorem thm:spm-nested-dissection-grid (Izgaranın iç içe bölmesi)
+::: theorem thm:spm-nested-dissection-grid (Izgaranın iç içe bölmesi) {lean="none: the bounds come from recurrences over the rectangles of the recursion, built on lem:spm-nd-boundary, which is also not stated"}
 $k = 2^{p} - 1$ olsun ve $A$, $k \times k$ ızgaranın @alg:spm-nested-dissection sırasındaki 5 noktalı matrisi olsun. O zaman
 
 $$\operatorname{nnz}(L) < 8 (k + 1)^{2} \log_2 (k + 1) \quad \text{ve} \quad W < 75 (k + 1)^{3}.$$
@@ -101,7 +107,7 @@ $k \times k$ ızgara için $L$'nin sıfırdan farklı elemanları, $k = 3, 7, \d
 
 İşlem sayısında hiçbir sıra bundan iyisini yapamaz.
 
-::: theorem thm:spm-hmr-lower (Hoffman, Martin ve Rose)
+::: theorem thm:spm-hmr-lower (Hoffman, Martin ve Rose) {lean="none: the proof is a combinatorial argument on the elimination graphs of the grid for every order, which the text only sketches"}
 Öyle bir $c > 0$ sabiti vardır ki her $k$ için ve $k \times k$ ızgaranın her sıralaması için, 5 noktalı matrisin Cholesky ayrışımı en az $c k^{3}$ flop tutar.
 :::
 
@@ -133,7 +139,7 @@ $G(A)$ [[connected-graph|bağlantılı]] olduğunda (@def:connected), yok etme a
 
 Izgara bir [[planar-graph|düzlemsel çizgedir]] (@def:plane-graph). R. J. Lipton ve R. E. Tarjan, her düzlemsel çizgenin, ızgaradaki gibi yaklaşık $\sqrt{n}$ köşeli ayırıcıları olduğunu gösterdi.
 
-::: proposition prop:spm-planar-separator (Düzlemsel ayırıcı teoremi)
+::: proposition prop:spm-planar-separator (Düzlemsel ayırıcı teoremi) {lean="none: the theorem needs planar graphs and an algorithm in linear time, and Mathlib has no planar graphs"}
 $n$ köşeli her düzlemsel çizgenin, $\lvert S \rvert \le 2\sqrt{2}\sqrt{n}$ olan ve iki parçasının her biri en çok $2n/3$ köşeli olan bir $S$ köşe ayırıcısı vardır. Böyle bir ayırıcı $O(n)$ işlemle bulunabilir.
 :::
 

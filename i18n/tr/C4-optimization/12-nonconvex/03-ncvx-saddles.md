@@ -1,7 +1,7 @@
 ---
 title: "İkinci mertebeden koşullar ve eyer noktaları"
 source: content/C4-optimization/12-nonconvex/03-ncvx-saddles.md
-source_hash: "804957f6"
+source_hash: "912a0238"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,10 +17,16 @@ $f \colon \mathbb{R}^n \to \mathbb{R}$, $C^2$ sınıfından olsun. $\nabla f(x) 
 $$ \lVert \nabla f(x) \rVert \le \varepsilon \qquad \text{ve} \qquad \lambda_{\min} \big( \nabla^2 f(x) \big) \ge -\sqrt{\rho \varepsilon} . $$ {#eq:ncvx-eps-second-order}
 :::
 
+::: lean def:ncvx-second-order-stationary
+:::
+
 İki tolerans aynı biçimde ölçeklenir: $\sqrt{\rho \varepsilon}$'nun birimi Hesse matrisinin birimidir. Bu ölçekleme, Newton yönteminin Y. Nesterov ve B. Polyak'a ait kübik düzenlileştirmesinden gelir; o yöntem böyle noktalar bulur [@nesterov2018, Kısım 4.1].
 
 ::: definition def:ncvx-strict-saddle (Kesin eyer noktası)
 $f$, $C^2$ sınıfından olsun. $\lambda_{\min}(\nabla^2 f(x)) < 0$ ise $f$'nin $x$ kritik noktasına bir **kesin eyer noktası** (strict saddle point) denir.
+:::
+
+::: lean def:ncvx-strict-saddle
 :::
 
 Bir kesin eyer noktasında $d^{\mathsf T} \nabla^2 f(x) d < 0$ olan bir $d$ yönü, yani negatif eğrilikli bir yön vardır ve $f$ onun boyunca ikinci mertebede azalır. Dolayısıyla bir kesin eyer noktası yerel minimum noktası değildir. $C^2$ sınıfından bir fonksiyonun her kritik noktası ya ikinci mertebeden bir durağan nokta ya da bir kesin eyer noktasıdır. Güçlük, ikinci mertebeden bir durağan noktanın yerel minimum noktası olmayabilmesidir. $f(x, y) = x^2 + y^3$ fonksiyonunun tek kritik noktası $0$'dır ve oradaki $\operatorname{diag}(2, 0)$ Hesse matrisi pozitif yarı tanımlıdır. Yine de $y < 0$ için $f(0, y) = y^3 < 0$'dır. @sec:ncvx-hard, hiçbir verimli testin böyle durumlara genelde karar veremeyeceğini gösterir. İkinci mertebeden durağanlık, yöntemlerin ulaşabileceği hedeftir.
@@ -51,7 +57,7 @@ $\varphi$ tek fonksiyondur ve $[-\sqrt3, \sqrt3]$ üzerinde $\varphi'(y) = (9 - 
 
 ## Kararlı manifold
 
-Yinelemelerin eyer noktasına yakınsadığı başlangıçların kümesi $y = 0$ doğrusudur. Bu, $g(x, y) = (\frac78 x, \varphi(y))$ dönüşümünün $0$ sabit noktasının kararlı manifoldudur. $Dg(0) = \operatorname{diag}(\frac78, \frac98)$ türevinin bir özdeğeri $1$'den küçük, biri büyüktür, dolayısıyla $0$, $g$'nin hiperbolik bir sabit noktasıdır. Akışlar için N4, böyle bir kümenin kararlı yönlere teğet bir manifold olduğunu ispatlar (@thm:lzn-stable-manifold). @fig:ncvx-stable-manifold içindeki resim eyer noktasının yakınındaki yolları gösterir.
+Yinelemelerin eyer noktasına yakınsadığı başlangıçların kümesi $y = 0$ doğrusudur. Bu, $g(x, y) = (\frac78 x, \varphi(y))$ dönüşümünün $0$ sabit noktasının kararlı manifoldudur. $Dg(0) = \operatorname{diag}(\frac78, \frac98)$ türevinin bir özdeğeri $1$'den küçük, biri büyüktür, dolayısıyla $0$, $g$'nin hiperbolik bir sabit noktasıdır. Akışlar için böyle bir küme, kararlı yönlere teğet bir manifolddur (@thm:lzn-stable-manifold). N4 bu teoremi ifade eder ve düzlemdeki bir eyer noktası durumunu ispatlar, N10 ise teoremi genel olarak ispatlar (@thm:stm-stable-manifold-flows). @fig:ncvx-stable-manifold içindeki resim eyer noktasının yakınındaki yolları gösterir.
 
 ::: figure fig:ncvx-stable-manifold {fig=c4-ncvx-stable-manifold width=0.8}
 $f(x, y) = \frac12 x^2 - \frac12 y^2 + \frac14 y^4$ fonksiyonunun eyer noktası yakınında, $y_0 \in \{0, \pm 0.002, \pm 0.02, \pm 0.1, \pm 0.35\}$ ile $x_0 = \pm 1.2$'den $\frac18$ adımlı gradyan inişi. Her adım $x$'i $\frac78$ ile ve eyer noktasının yakınında $y$'yi yaklaşık $\frac98$ ile çarpar. $y_0 = 0$ olan yollar, kararlı manifold olan $y = 0$ doğrusu üzerinde kalır ve eyer noktasına yakınsar. Ötekiler eyer noktasına yaklaşır ve $y$ ekseni boyunca $(0, \pm 1)$'e doğru ondan ayrılır; $\lvert y_0 \rvert$ ne kadar küçükse o kadar geç ayrılırlar.

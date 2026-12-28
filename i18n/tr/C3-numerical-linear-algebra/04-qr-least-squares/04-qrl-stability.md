@@ -1,7 +1,7 @@
 ---
 title: Householder QR geriye doğru kararlıdır
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/04-qrl-stability.md
-source_hash: "faca85a8"
+source_hash: "84e42610"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Burada $c$, değerini belirtmediğimiz ve bir satırdan ötekine değişebilen k
 
 ## Tek bir yansıma
 
-::: lemma lem:qrl-house-computed (Hesaplanan yansıma)
+::: lemma lem:qrl-house-computed (Hesaplanan yansıma) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
 $x \in \mathbb{R}^m$ için @eq:bks-model altında hesaplanan vektör ve sayı $\hat{v}$ ve $\hat{\beta}$ olsun. O zaman eleman bazında $\lvert \Delta v \rvert \le \tilde{\gamma}_m \lvert v \rvert$ olmak üzere $\hat{v} = v + \Delta v$ olur ve $\lvert \tilde{\theta}_m \rvert \le \tilde{\gamma}_m$ olmak üzere $\hat{\beta} = \beta (1 + \tilde{\theta}_m)$ olur.
 :::
 
@@ -26,7 +26,7 @@ $i \ge 2$ için $v_i = x_i$ elemanları kesindir. $\lVert x \rVert_2$ normu, $m$
 
 Sonraki lemma ispatın kalbidir. Hesaplanan sonucu, ortogonal olmayan $\hat{P}$ ile değil, $x$ vektörü için kesin yansıma $P$ ile karşılaştırır.
 
-::: lemma lem:qrl-apply-reflection (Hesaplanan bir yansımayı uygulamak)
+::: lemma lem:qrl-apply-reflection (Hesaplanan bir yansımayı uygulamak) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
 $b \in \mathbb{R}^m$ olsun ve $\hat{y}$, @eq:bks-model altında $b - \hat{\beta} (\hat{v}^{\mathsf T} b) \hat{v}$ hesaplanarak elde edilen sonuç olsun. Burada $\hat{v}$ ve $\hat{\beta}$, @lem:qrl-house-computed içindeki gibidir. O zaman şunlar geçerlidir:
 $$ \hat{y} = P b + f , \qquad \lVert f \rVert_2 \le \tilde{\gamma}_m \lVert b \rVert_2 . $$ {#eq:qrl-apply}
 $b = x$ olduğunda ve program $\hat{y}$'nin ilk elemanını hesaplamak yerine $\hat{\alpha}$'ya, ötekileri sıfıra eşitlediğinde de aynısı geçerlidir.
@@ -53,11 +53,14 @@ $$ \hat{b}_r = P_r \cdots P_1 b + \sum_{k = 1}^{r} P_r \cdots P_{k + 1} f_k = P_
 Burada her $P_i$'nin kendi tersi olmasını kullandık. Toplam $\Delta b$'dir. Normu en çok $\sum_{k} \tilde{\gamma}_m (1 + \tilde{\gamma}_m)^{k - 1} \lVert b \rVert_2 = ((1 + \tilde{\gamma}_m)^{r} - 1) \lVert b \rVert_2$ olur. Ayrıca $\tilde{\gamma}$ için çarpım kuralı $r - 1$ kez uygulanınca $(1 + \tilde{\gamma}_m)^{r} \le 1 + \tilde{\gamma}_{rm}$ olur.
 :::
 
+::: lean lem:qrl-sequence
+:::
+
 @eq:qrl-sequence içindeki ortogonal çarpan $b$'ye bağlı değildir. Teoremdeki sınırı sütun bazında yapan budur.
 
 ## Teorem
 
-::: theorem thm:qrl-householder-stable (Householder QR geriye doğru kararlıdır)
+::: theorem thm:qrl-householder-stable (Householder QR geriye doğru kararlıdır) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
 $m \ge n$ olmak üzere $A \in \mathbb{R}^{m \times n}$ olsun ve $\hat{R}$, @alg:qrl-householder-qr algoritmasının @eq:bks-model altında hesapladığı üst üçgen çarpan olsun. Öyle bir ortogonal $Q \in \mathbb{R}^{m \times m}$ matrisi vardır ki
 $$ A + \Delta A = Q \begin{bmatrix} \hat{R} \\ 0 \end{bmatrix} , \qquad \lVert \Delta a_j \rVert_2 \le \tilde{\gamma}_{mn} \lVert a_j \rVert_2 \quad (j = 1, \dots, n) . $$ {#eq:qrl-householder-stable}
 Programın saklanan yansımalardan oluşturduğu her $\hat{q}_j$ sütunu $\lVert \hat{q}_j - Q e_j \rVert_2 \le \tilde{\gamma}_{mn}$ sağlar. Dolayısıyla ilk $n$ sütundan oluşan $m \times n$ boyutlu $\hat{Q}$ matrisi, $Q$'nun ilk $n$ sütunundan Frobenius normunda en çok $\sqrt{n} \, \tilde{\gamma}_{mn}$ kadar farklıdır.

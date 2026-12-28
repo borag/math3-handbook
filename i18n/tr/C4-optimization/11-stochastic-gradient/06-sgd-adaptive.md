@@ -1,7 +1,7 @@
 ---
 title: "Uyarlamalı adımlar ve momentum"
 source: content/C4-optimization/11-stochastic-gradient/06-sgd-adaptive.md
-source_hash: "717e3351"
+source_hash: "499017bc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ SGD bütün koordinatlar için tek bir adım uzunluğu kullanır. Koordinatları
 ::: definition def:sgd-adagrad (AdaGrad)
 $g_0, g_1, \dots$, bir çalıştırmanın elemanları $g_{k,j}$ olan stokastik gradyanları olsun. $\eta > 0$ adımını ve küçük bir $\epsilon > 0$ sayısını kullanan **AdaGrad** yöntemi her $j$ koordinatını şöyle günceller:
 $$ x_{k+1,j} = x_{k,j} - \frac{\eta}{\sqrt{G_{k,j}} + \epsilon}\, g_{k,j} , \qquad G_{k,j} = \sum_{s=0}^{k} g_{s,j}^2 . $$ {#eq:sgd-adagrad}
+:::
+
+::: lean def:sgd-adagrad
 :::
 
 ::: algorithm alg:sgd-adagrad (AdaGrad) {lean="none: the routine uses random gradients and floating point numbers, so its output has no exact value to prove"}
@@ -45,6 +48,9 @@ $G_{k,j}$ toplamı yalnızca büyür, bu yüzden AdaGrad'ın adımları yalnızc
 $\alpha > 0$, $0 \le \beta_1 < 1$, $0 \le \beta_2 < 1$ ve $\epsilon > 0$ olsun. **Adam** yöntemi $m_0 = v_0 = 0$ ile başlar ve $k = 1, 2, \dots$ numaralı adımda, $x_{k-1}$ noktasındaki $g_k$ stokastik gradyanıyla, her $j$ koordinatı için şunları hesaplar:
 $$ m_{k,j} = \beta_1 m_{k-1,j} + (1 - \beta_1) g_{k,j} , \qquad v_{k,j} = \beta_2 v_{k-1,j} + (1 - \beta_2) g_{k,j}^2 , $$ {#eq:sgd-adam-moments}
 $$ x_{k,j} = x_{k-1,j} - \alpha\, \frac{m_{k,j} / (1 - \beta_1^k)}{\sqrt{v_{k,j} / (1 - \beta_2^k)} + \epsilon} . $$ {#eq:sgd-adam-step}
+:::
+
+::: lean def:sgd-adam
 :::
 
 Programların çoğu [@kingma2015] çalışmasındaki $\beta_1 = 0.9$, $\beta_2 = 0.999$ ve $\epsilon = 10^{-8}$ değerlerini kullanır. $m_k$ sayısı geçmiş gradyanların üstel ağırlıklı bir ortalamasıdır, dolayısıyla momentum verir. $v_k$ sayısı RMSProp'un kareler ortalamasıdır. $1 - \beta_1^k$ ve $1 - \beta_2^k$ bölenleri sıfırdan başlamayı düzeltir: bütün $g_k$'ler $g$'ye eşitse $m_k = (1 - \beta_1^k) g$ olur, yani düzeltilmiş ortalama $g$'dir.

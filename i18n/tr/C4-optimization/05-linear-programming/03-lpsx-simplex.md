@@ -1,7 +1,7 @@
 ---
 title: Simpleks yöntemi
 source: content/C4-optimization/05-linear-programming/03-lpsx-simplex.md
-source_hash: "6fec4bb2"
+source_hash: "4375f9d5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \bar c_j = c_j - \langle y, A_j \rangle = c_j - \langle c_B, A_B^{-1} A_j \ra
 $y_i$ sayılarına $B$'nin simpleks çarpanları denir.
 :::
 
+::: lean def:lpsx-reduced-cost
+:::
+
 Temel sütunların indirgenmiş maliyetleri $0$'dır, çünkü $\langle y, A_{B(i)} \rangle = (A_B^{\mathsf T} y)_i = c_{B(i)}$.
 
 ::: proposition prop:lpsx-cost-identity (Maliyet, temel olmayan değişkenler cinsinden)
@@ -29,12 +32,18 @@ $$ \langle c, x' \rangle = \langle c, x \rangle + \sum_{j \in N} \bar c_j x'_j .
 $\bar c = c - A^{\mathsf T} y$ ve $\bar c_B = 0$ olduğundan $\langle c, x' \rangle - \langle y, Ax' \rangle = \langle \bar c, x' \rangle = \sum_{j \in N} \bar c_j x'_j$ olur. Ayrıca $\langle y, Ax' \rangle = \langle y, b \rangle = \langle y, A_B x_B \rangle = \langle A_B^{\mathsf T} y, x_B \rangle = \langle c_B, x_B \rangle = \langle c, x \rangle$.
 :::
 
+::: lean prop:lpsx-cost-identity
+:::
+
 ::: proposition prop:lpsx-optimality-test (Optimallik testi)
 $x$, $B$'nin temel olurlu çözümüyse ve her $j$ için $\bar c_j \ge 0$ ise $x$ optimaldir.
 :::
 
 ::: proof
 $x' \in P$ için bütün $x'_j \ge 0$ olduğundan @eq:lpsx-cost-identity içindeki toplamın her terimi $\ge 0$'dır ve $\langle c, x' \rangle \ge \langle c, x \rangle$ olur.
+:::
+
+::: lean prop:lpsx-optimality-test
 :::
 
 Bir $\bar c_s < 0$ varsa @eq:lpsx-cost-identity şunu söyler: $x_s$ değişkeni $0$'dan büyürken ve öbür temel olmayan değişkenler $0$'da kalırken maliyet düşer. $d = A_B^{-1} A_s$ olsun. $x'_s = \theta$ ve öbür $j \in N$ için $x'_j = 0$ olan noktalar şunlardır:
@@ -61,6 +70,9 @@ $B$ olurlu bir taban olsun, $\bar c_s < 0$ olsun ve $d = A_B^{-1} A_s \le 0$ ols
 $d \le 0$ ve $\theta \ge 0$ için $x_B - \theta d \ge x_B \ge 0$ olur ve $\langle c, x \rangle + \theta \bar c_s$ maliyeti $-\infty$'a ıraksar.
 :::
 
+::: lean prop:lpsx-unbounded
+:::
+
 İspattaki ışın bir sınırsızlık sertifikasıdır: $Az = 0$, $z \ge 0$ ve $\langle c, z \rangle < 0$ koşullarını sağlayan bir $z$ yönüdür.
 
 ## Tablo
@@ -71,6 +83,9 @@ Tek bir adımı yineleyen şu yönteme **simpleks yöntemi** (simplex method) de
 Olurlu bir $B$ tabanının **simpleks tablosu** (simplex tableau), $(m + 1) \times (n + 1)$ boyutlu şu tablodur:
 $$ \begin{array}{c|c} A_B^{-1} A & A_B^{-1} b \\ \hline \bar c^{\mathsf T} & -\langle c_B, x_B \rangle \end{array} $$
 Üst kısmın $i$. satırı $x_{B(i)}$ temel değişkenine aittir ve son elemanı $x_{B(i)}$'nin değeridir. Alt satır indirgenmiş maliyetleri ve son yerinde $x$'in maliyetinin negatifini taşır.
+:::
+
+::: lean def:lpsx-tableau
 :::
 
 Üst kısmın $j$ sütunu $A_B^{-1} A_j$ olduğundan $s$ sütunu, oran testindeki $d$ vektörüdür ve temel sütunlar bir birim matris oluşturur. $(r, s)$ elemanı üzerindeki pivot, Gauss-Jordan yok etmesinin bir adımıdır. $r$ satırını $d_r$'ye böler ve $s$ sütununun öbür elemanlarını sıfırlamak için bu satırın katlarını öbür satırlardan, alt satır dahil, çıkarır.

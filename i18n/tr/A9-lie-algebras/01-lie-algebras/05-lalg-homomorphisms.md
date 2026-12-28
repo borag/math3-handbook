@@ -1,7 +1,7 @@
 ---
 title: "Homomorfizmalar"
 source: content/A9-lie-algebras/01-lie-algebras/05-lalg-homomorphisms.md
-source_hash: "d814ad98"
+source_hash: "44f04577"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Bir homomorfizmanın çekirdeği bir idealdir, çünkü $\varphi(y) = 0$, $\varp
 
 ## İzomorfizma teoremleri
 
-::: theorem thm:lalg-isomorphism (İzomorfizma teoremleri)
+::: theorem thm:lalg-isomorphism (İzomorfizma teoremleri) {lean="none: this library has only the first of the four parts, not the other three"}
 $L$ bir Lie cebiri olsun.
 
 1. $\varphi : L \to L'$ bir homomorfizma ise $x + \ker \varphi \mapsto \varphi(x)$ bir $L / \ker \varphi \cong \operatorname{im} \varphi$ izomorfizmasıdır.
@@ -40,9 +40,6 @@ Birinci madde için, @thm:quo-first-isomorphism $\bar{\varphi}(x + \ker \varphi)
 Üçüncü madde için $a, b \in I$ ve $x, y \in K$ alın. O zaman $[a + x, b + y] = ([a, b] + [a, y] + [x, b]) + [x, y]$ olur; burada ilk üç terim $I$ içinde, sonuncusu $K$ içindedir. Demek ki $I + K$ bir Lie alt cebiridir. $K \to (I + K)/I$, $x \mapsto x + I$ homomorfizması örtendir ve çekirdeği $I \cap K$'dir; birinci madde ispatı bitirir.
 
 Dördüncü madde için $q : L \to L/I$ bölüm dönüşümü olsun. @thm:quo-correspondence gereğince $J \mapsto q(J) = J/I$ ve $S \mapsto q^{-1}(S)$, $L$'nin $I$'yı içeren alt uzayları ile $L/I$'nın alt uzayları arasında birbirinin tersi olan birebir örten dönüşümlerdir ve kapsamayı korurlar. $q([x, y]) = [q(x), q(y)]$ olduğundan ve $q$ örten olduğundan, bunlar idealleri ideallere götürür.
-:::
-
-::: lean thm:lalg-isomorphism
 :::
 
 ::: example ex:lalg-gl-mod-sl

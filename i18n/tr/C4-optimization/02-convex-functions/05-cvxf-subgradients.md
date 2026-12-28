@@ -1,7 +1,7 @@
 ---
 title: Alt gradyanlar
 source: content/C4-optimization/02-convex-functions/05-cvxf-subgradients.md
-source_hash: "4c5b8ec9"
+source_hash: "b835da23"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ Bu kısımda $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ dışbük
 Dışbükey bir $f$ fonksiyonu, $\operatorname{dom} f$ kümesinin iç kısmında süreklidir. Daha açık söylersek, her iç nokta $x$ için tanım kümesinde, üzerinde $f \le M$ olan bir $B(x, 2r)$ yuvarı vardır ve $f$, $B(x, r)$ üzerinde $2 (M - f(x)) / r$ sabitiyle Lipschitz'tir.
 :::
 
+::: lean thm:cvxf-continuity
+:::
+
 İspatın üç adımı vardır ve @exr:cvxf-continuity-proof alıştırması bunları ister. Birincisi, $f$ fonksiyonu, köşeleri $x \pm \delta e_i$ olan ve tanım kümesinde bulunan çapraz politop üzerinde, köşelerdeki değerleri ve Jensen eşitsizliği sayesinde üstten sınırlıdır. Dolayısıyla bu politopun içindeki bir yuvar üzerinde de üstten sınırlıdır. İkincisi, $f(x) \le \frac12 f(x + h) + \frac12 f(x - h)$ olduğundan $f$ yuvar üzerinde alttan da sınırlıdır. Üçüncüsü, $B(x, r)$ içindeki her doğru parçası boyunca $f$ fonksiyonunun eğimi, bu iki sınırla ve $B(x, 2r)$ kenarına olan $r$ uzaklığıyla kontrol edilir. Tanım kümesinin sınırında süreklilik bozulabilir: $(0, 1)$ üzerinde $0$, $0$ ve $1$ noktalarında $1$ olan fonksiyon $[0, 1]$ üzerinde dışbükeydir.
 
 ::: definition def:cvxf-subgradient (Alt gradyan ve alt diferansiyel)
 $x \in \operatorname{dom} f$ olsun. Bir $g \in \mathbb{R}^n$ vektörü şu koşulu sağlıyorsa, bu vektöre $f$ fonksiyonunun $x$ noktasındaki bir **alt gradyan**ı (subgradient) denir:
 $$ f(y) \ge f(x) + \langle g, y - x \rangle \qquad \text{şu noktaların her biri için: } y \in \mathbb{R}^n . $$ {#eq:cvxf-subgradient}
 $f$ fonksiyonunun $x$ noktasındaki bütün alt gradyanlarının $\partial f(x)$ kümesine $f$ fonksiyonunun $x$ noktasındaki **alt diferansiyel**i (subdifferential) denir.
+:::
+
+::: lean def:cvxf-subgradient
 :::
 
 Bölüm 1'in diliyle, $\{ (y, s) : s = f(x) + \langle g, y - x \rangle \}$ hiperdüzlemi, $f$ fonksiyonunun epigrafını $(x, f(x))$ noktasında destekliyorsa ve epigraf bu hiperdüzlemin üstünde kalıyorsa $g$, $x$ noktasında bir alt gradyandır. @fig:cvxf-subgradients içindeki resim, $\lvert x \rvert$ fonksiyonunun altında kalan ve eğimi $g \in [-1, 1]$ olan doğruları ve yalnızca bir doğrunun bulunduğu pürüzsüz bir fonksiyonun altındaki doğruyu gösterir.
@@ -50,6 +56,9 @@ $f$, $\operatorname{dom} f$ kümesinin bir $x$ iç noktasında türevlenebilir o
 $y \in \operatorname{dom} f$ ve $0 < t \le 1$ için dışbükeylik $\frac1t (f(x + t(y - x)) - f(x)) \le f(y) - f(x)$ verir ve $t \to 0$ iken sol taraf $\langle \nabla f(x), y - x \rangle$ değerine yakınsar. Yani $\nabla f(x)$ bir alt gradyandır. $g$ bir alt gradyan ve $v \in \mathbb{R}^n$ olsun. Küçük $t > 0$ için $f(x + tv) - f(x) \ge t \langle g, v \rangle$. $t$'ye bölüp $t \to 0$ yapın: $\langle \nabla f(x), v \rangle \ge \langle g, v \rangle$. $v = g - \nabla f(x)$ ile bu, $\lVert g - \nabla f(x) \rVert^2 \le 0$ verir.
 :::
 
+::: lean prop:cvxf-subgradient-gradient
+:::
+
 Dışbükey fonksiyonlar için Fermat kuralı türev gerektirmez.
 
 ::: proposition prop:cvxf-optimality-subgradient (Alt gradyanlarla optimallik)
@@ -58,6 +67,9 @@ Bir $x^*$ noktası ancak ve ancak $0 \in \partial f(x^*)$ ise $f$ fonksiyonunu m
 
 ::: proof
 $g = 0$ için @eq:cvxf-subgradient eşitsizliği, her $y$ için $f(y) \ge f(x^*)$ biçimini alır.
+:::
+
+::: lean prop:cvxf-optimality-subgradient
 :::
 
 Bu, Bölüm 3 ve 10'un kullandığı optimallik koşullarının biçimidir. Dışbükey ve türevlenebilir bir $f \colon \mathbb{R}^n \to \mathbb{R}$ fonksiyonunu kapalı dışbükey bir $C$ kümesi üzerinde minimize etmek için bunu $f + \iota_C$ fonksiyonuna uygulayın. $f$ her yerde sonlu olduğundan, $x \in C$ noktasındaki alt diferansiyel $\nabla f(x) + N_C(x)$ olur [@rockafellar1970, Teorem 23.8]. Burada $N_C(x)$ şu kümedir:

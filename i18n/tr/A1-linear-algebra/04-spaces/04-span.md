@@ -1,7 +1,7 @@
 ---
 title: Germe
 source: content/A1-linear-algebra/04-spaces/04-span.md
-source_hash: "a3ffe5ec"
+source_hash: "3ddda2be"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölüm 1, $\mathbb{R}^n$ içindeki vektörlerin germesini doğrusal bileşimler
 $\mathbf{w}_1, \dots, \mathbf{w}_k$, bir $V$ vektör uzayının vektörleri olsun. Bunların bir doğrusal bileşimi, $c_1, \dots, c_k$ gerçek sayılarıyla yazılan $c_1\mathbf{w}_1 + \dots + c_k\mathbf{w}_k$ vektörüdür. Bunların germesi, bütün doğrusal bileşimlerinin kümesidir:
 $$ \operatorname{span}(\mathbf{w}_1, \dots, \mathbf{w}_k) = \{\, c_1\mathbf{w}_1 + \dots + c_k\mathbf{w}_k : c_1, \dots, c_k \in \mathbb{R} \,\}. $$
 $k = 0$ olan boş listenin germesi $\{\mathbf{0}\}$ kümesidir.
+:::
+
+::: lean def:span-subspace
 :::
 
 Boş liste için bu kabul, geri kalanla uyumludur: hiç terimi olmayan bir toplam $\mathbf{0}$ olur. $\operatorname{span}(\mathbf{w}_1, \dots, \mathbf{w}_k) = S$ ise vektörlerin $S$'yi gerdiğini ya da $S$'nin onlar tarafından gerildiğini söyleriz.

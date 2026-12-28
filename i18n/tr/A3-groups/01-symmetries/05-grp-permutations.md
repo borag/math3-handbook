@@ -1,7 +1,7 @@
 ---
 title: Permütasyonlar
 source: content/A3-groups/01-symmetries/05-grp-permutations.md
-source_hash: "0529a2a3"
+source_hash: "cd302cd0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Karenin her simetrisi dört köşeyi dört yer arasında hareket ettirir, yani 1
 $X$ bir küme olsun. $X \to X$ biçimindeki bütün [[bijective|birebir örten fonksiyonlar]]ın kümesine, bileşke işlemiyle birlikte, $X$ üzerindeki **simetrik grup** (symmetric group) denir ve bu grup $S_X$ ile gösterilir. Elemanları $X$'in [permütasyon]{.idx}larıdır. $X = \{1, 2, \dots, n\}$ için $S_n$ yazarız.
 :::
 
+::: lean def:grp-symmetric-group
+:::
+
 Bu bir gruptur. İki birebir örten fonksiyonun bileşkesi birebir örtendir (@cor:fun-comp-bijective) ve bileşke birleşmelidir (@prop:fun-comp-assoc). $X$'in [[identity-function|birim fonksiyon]]u grubun birim elemanıdır. Her birebir örten fonksiyonun bir [[inverse-function|ters fonksiyon]]u vardır ve bu da birebir örtendir (@thm:bijective-iff-inverse). Simetrilerde olduğu gibi, $\sigma\tau$ çarpımı $\sigma \circ \tau$ demektir: önce $\tau$, sonra $\sigma$.
 
 ::: proposition prop:grp-symmetric-order ($S_n$'nin mertebesi)
@@ -22,6 +25,9 @@ $S_n$ grubunun $n!$ elemanı vardır.
 
 ::: proof
 $\{1, \dots, n\}$ kümesinin bir $\sigma$ permütasyonu, birbirinden farklı $\sigma(1), \sigma(2), \dots, \sigma(n)$ sayılarının listesiyle belirlenir. $\sigma(1)$ için $n$ seçenek vardır. $\sigma(2)$, $\sigma(1)$'den farklı olmak zorunda olduğu için $n - 1$ seçenek vardır ve böyle devam ederek $\sigma(n)$ için $1$ seçeneğe ineriz. Böylece $n(n - 1) \cdots 1 = n!$ permütasyon vardır.
+:::
+
+::: lean prop:grp-symmetric-order
 :::
 
 Mertebeler hızla büyür: $|S_3| = 6$, $|S_4| = 24$, $|S_5| = 120$ ve $|S_{10}| = 3\,628\,800$.

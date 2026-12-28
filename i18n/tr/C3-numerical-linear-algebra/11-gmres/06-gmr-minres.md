@@ -1,7 +1,7 @@
 ---
 title: Simetrik belirsiz sistemler
 source: content/C3-numerical-linear-algebra/11-gmres/06-gmr-minres.md
-source_hash: "11136ac5"
+source_hash: "b1b35cc6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Eşlenik gradyan yöntemi simetrik pozitif tanımlı bir matris ister. Hem pozit
 
 $A$ simetrik olsun. O zaman $H_k = V_k^{\mathsf T} A V_k$ simetrik ve Hessenberg'dir, yani Lanczos sürecinin (@def:arn-lanczos) üç köşegenli matrisi $T_k$'dir. Arnoldi bağıntısı $A V_k = V_{k + 1} \tilde{T}_k$ olur. Burada $\tilde{T}_k$, $T_k$ matrisine $\beta_k e_k^{\mathsf T}$ satırı eklenerek elde edilir. $\tilde{T}_k$ matrisinin her sütununda en çok üç eleman vardır. Bu yüzden dönmelerden sonra üçgen $R_k$ matrisinde yalnızca köşegen ve onun üstündeki iki köşegen kalır.
 
-::: definition def:gmr-minres (MINRES)
+::: definition def:gmr-minres (MINRES) {lean="none: an informal definition of an algorithm by reference to GMRES, the Lanczos process and an update in pseudocode"}
 Simetrik bir matris için, Arnoldi yerine Lanczos süreciyle ve aşağıdaki güncellemeyle yapılan GMRES'e **MINRES** denir.
 :::
 
@@ -35,7 +35,7 @@ Bir adım bir çarpıma ve yaklaşık $15 n$ işleme mal olur. MINRES birkaç ve
 
 Simetrik $A$ için @thm:gmr-diagonalizable, $\kappa(X) = 1$ ile geçerlidir. Bu yüzden problem, özdeğerler üzerinde polinom yaklaşımına iner. Özdeğerler, $0 < a < b$ olmak üzere $[-b, -a] \cup [a, b]$ içinde olsun ve $\kappa = b / a$ olsun. $T_k$ Lanczos matrisi olduğu için, $l$ dereceli Chebyshev polinomunu $C_l$ ile yazalım (@def:bap-chebyshev-t).
 
-::: proposition prop:gmr-minres-intervals (İki aralıkta MINRES)
+::: proposition prop:gmr-minres-intervals (İki aralıkta MINRES) {lean="none: the bound needs the eigenvalue bound, thm:gmr-diagonalizable, and a polynomial of the Chebyshev problem on two intervals, and neither is stated here"}
 Simetrik $A$ matrisinin özdeğerleri $[-b, -a] \cup [a, b]$ içindeyse
 $$ \frac{\lVert r_k \rVert}{\lVert r_0 \rVert} \le 2 \Bigl( \frac{\kappa - 1}{\kappa + 1} \Bigr)^{\lfloor k / 2 \rfloor} . $$ {#eq:gmr-two-intervals}
 :::

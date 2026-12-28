@@ -1,7 +1,7 @@
 ---
 title: Üç kural
 source: content/A1-linear-algebra/07-determinants/02-three-rules.md
-source_hash: "24d9facc"
+source_hash: "7782a1f1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $n \times n$ matrisler için bir determinant fonksiyonu, her $n \times n$ boyutl
 3. $D(I) = 1$.
 
 @thm:det-unique gereğince her $n$ için tek bir determinant fonksiyonu vardır. Bu fonksiyonun $A$'daki değerine $A$'nın **determinant**ı denir ve $\det A$ ya da $|A|$ diye yazılır.
+:::
+
+::: lean def:determinant
 :::
 
 Çubuklu gösterimde satırlar iki dikey çizgi arasına yazılır: $\begin{vmatrix} a & b \\ c & d \end{vmatrix} = \det \begin{bmatrix} a & b \\ c & d \end{bmatrix}$. $n = 1$ için tek determinant fonksiyonu $D([a]) = a$'dır, çünkü 1. ve 3. kurallara göre $D([a]) = a\,D([1]) = a$ olur.
@@ -45,13 +48,16 @@ $D$ bir determinant fonksiyonu ve $A$ bir $n \times n$ matris olsun.
 :::
 
 ::: proof
-1. Sıfır satırı, kendisinin $0$ katıdır. Bu yüzden 1. kurala göre $D(A) = 0 \cdot D(A) = 0$ olur.
+*Madde 1.* Sıfır satırı, kendisinin $0$ katıdır. Bu yüzden 1. kurala göre $D(A) = 0 \cdot D(A) = 0$ olur.
 
-3. 1\. kuralı $i$. satırda kullanırsak $D(\dots, \mathbf{r}_i + c\mathbf{r}_j, \dots, \mathbf{r}_j, \dots) = D(\dots, \mathbf{r}_i, \dots, \mathbf{r}_j, \dots) + c\, D(\dots, \mathbf{r}_j, \dots, \mathbf{r}_j, \dots)$ buluruz. Son matriste $j$. satır iki yerde bulunur, bu yüzden 2. kurala göre değeri 0'dır.
+*Madde 3.* 1. kuralı $i$. satırda kullanırsak $D(\dots, \mathbf{r}_i + c\mathbf{r}_j, \dots, \mathbf{r}_j, \dots) = D(\dots, \mathbf{r}_i, \dots, \mathbf{r}_j, \dots) + c\, D(\dots, \mathbf{r}_j, \dots, \mathbf{r}_j, \dots)$ buluruz. Son matriste $j$. satır iki yerde bulunur, bu yüzden 2. kurala göre değeri 0'dır.
 
-2. Yalnızca $i$. ve $j$. satırları yazıyoruz, çünkü diğer satırlar sabit kalır. Her iki yerinde de $\mathbf{r}_i + \mathbf{r}_j$ bulunan matrisin iki satırı eşittir. Önce 2. kuralı, sonra her iki yerde 1. kuralı kullanırsak şunu buluruz:
+*Madde 2.* Yalnızca $i$. ve $j$. satırları yazıyoruz, çünkü diğer satırlar sabit kalır. Her iki yerinde de $\mathbf{r}_i + \mathbf{r}_j$ bulunan matrisin iki satırı eşittir. Önce 2. kuralı, sonra her iki yerde 1. kuralı kullanırsak şunu buluruz:
 $$ 0 = D(\mathbf{r}_i + \mathbf{r}_j, \mathbf{r}_i + \mathbf{r}_j) = D(\mathbf{r}_i, \mathbf{r}_i) + D(\mathbf{r}_i, \mathbf{r}_j) + D(\mathbf{r}_j, \mathbf{r}_i) + D(\mathbf{r}_j, \mathbf{r}_j) . $$
 İlk ve son terim 2. kurala göre 0'dır. Böylece $D(\mathbf{r}_j, \mathbf{r}_i) = -D(\mathbf{r}_i, \mathbf{r}_j)$ olur.
+:::
+
+::: lean prop:axiom-consequences
 :::
 
 Bölüm 2'deki üçüncü satır işlemi, yani $c \neq 0$ için $R_i \to cR_i$, $D$'yi $c$ ile çarpar. Bu, 1. kuraldır. Böylece her satır işlemi $D$'nin değerini, $D$'ye bağlı olmayan bir sayıyla çarpar: $-1$ ile, $c$ ile ya da $1$ ile. 3. madde, @fig:shear-preserves-area içindeki kaymanın şimdi her boyuttaki hâlidir.

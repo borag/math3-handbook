@@ -1,7 +1,7 @@
 ---
 title: "Sonraki adım"
 source: content/C6-signal-processing/99-back/02-c6-where-next.md
-source_hash: "fa0ddafa"
+source_hash: "86dddd7d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,11 +18,11 @@ Bir kod da, az sayıda eleman yanlış olduğunda, bir iletiyi doğrusal ölçü
 
 ## N13 Harmonik Analiz
 
-Bölüm 7 dalgacıkların $L^2(\mathbb{R})$'nin bir tabanını oluşturduğunu gösterdi, Bölüm 6 da aynı uzay üzerinde Hilbert dönüşümünü kullandı. N13, dizinin, $L^p$ uzayları üzerinde Hilbert dönüşümü gibi operatörler hakkındaki cildidir. Yalnızca N8'i ve kapanışını gerektirir. Henüz yazılmamıştır.
+Bölüm 7 dalgacıkların $L^2(\mathbb{R})$'nin bir tabanını oluşturduğunu gösterdi, Bölüm 6 da aynı uzay üzerinde Hilbert dönüşümünü kullandı. N13, dizinin, $L^p$ uzayları üzerinde Hilbert dönüşümü gibi operatörler hakkındaki cildidir. Yalnızca N8'i ve kapanışını gerektirir ve yazılmıştır.
 
 ## N24 İntegral Denklemleri
 
-Kısım 3.6 sonlu Toeplitz sistemlerini çözdü. N24, integral denklemleri üzerine olan cilttir ve planı, operatörler olarak sonsuz Toeplitz matrislerini içerir. Yalnızca N8'i ve kapanışını gerektirir. Henüz yazılmamıştır.
+Kısım 3.6 sonlu Toeplitz sistemlerini çözdü. N24, integral denklemleri üzerine olan cilttir ve planı, operatörler olarak sonsuz Toeplitz matrislerini içerir. Yalnızca N8'i ve kapanışını gerektirir. İlk bölümleri yazılmıştır.
 
 ## C24 Kontrol Teorisi
 
@@ -30,7 +30,7 @@ Bölüm 1, 4 ve 5 bir sistemi verilmiş olarak aldı ve çıktısını bir filtr
 
 ## Bir yol seçmek
 
-Filtreleri ve yuvarlama hatalarını sevdiyseniz C3'e dönün ve iteratif yöntemler üzerine bölümlerini, aklınızda Toeplitz matrisleriyle, yeniden okuyun. Bölüm 10'daki rastgele matrisleri sevdiyseniz C5'i okuyun. En seyrek gösterimin biricikliğini sevdiyseniz D5'i okuyun. Bölüm 6 ve 7'nin ispatlarını sevdiyseniz N7 Fonksiyonel Analiz'in bu kitabın kullandığı bölümlerinin ötesiyle, daha sonra da, yazıldığında, N13 ile devam edin.
+Filtreleri ve yuvarlama hatalarını sevdiyseniz C3'e dönün ve iteratif yöntemler üzerine bölümlerini, aklınızda Toeplitz matrisleriyle, yeniden okuyun. Bölüm 10'daki rastgele matrisleri sevdiyseniz C5'i okuyun. En seyrek gösterimin biricikliğini sevdiyseniz D5'i okuyun. Bölüm 6 ve 7'nin ispatlarını sevdiyseniz N7 Fonksiyonel Analiz'in bu kitabın kullandığı bölümlerinin ötesiyle, sonra da N13 ile devam edin.
 
 ## Kitaplar
 

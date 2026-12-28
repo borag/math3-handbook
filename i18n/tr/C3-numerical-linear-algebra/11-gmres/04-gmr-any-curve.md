@@ -1,14 +1,14 @@
 ---
 title: Her eğri mümkündür
 source: content/C3-numerical-linear-algebra/11-gmres/04-gmr-any-curve.md
-source_hash: "5f61cf24"
+source_hash: "5e58da27"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 @prop:gmr-finite, GMRES artıklarının artmadığını söyler. Sıradaki teorem [@greenbaum1996], bunun her matris için geçerli tek kural olduğunu söyler: özdeğerler eğriye başka bir sınır koymaz.
 
-::: theorem thm:gmr-any-curve (Greenbaum, Pták ve Strakoš)
+::: theorem thm:gmr-any-curve (Greenbaum, Pták ve Strakoš) {lean="none: the proof builds A and b from a companion matrix and a basis chosen for the given residual norms, a long construction that is not done here"}
 $f_0 \ge f_1 \ge \dots \ge f_{n - 1} > 0$ olsun ve $\lambda_1, \dots, \lambda_n$ sıfırdan farklı gerçek sayılar olsun. Özdeğerleri $\lambda_1, \dots, \lambda_n$ olan bir $A$ matrisi ve bir $b$ vektörü vardır öyle ki $A x = b$ sistemine $x_0 = 0$ başlangıcından uygulanan GMRES için $k = 0, \dots, n - 1$ olmak üzere $\lVert r_k \rVert = f_k$ olur.
 :::
 

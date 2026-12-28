@@ -1,7 +1,7 @@
 ---
 title: "Dalga cepheleri ve ışınlar"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/07-hjac-fronts.md
-source_hash: "00c85aa7"
+source_hash: "70717faf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Optik, ışığı ışınlarla ya da dalga cepheleriyle betimler. Hamilton-Jacob
 
 $H = \frac12\lvert p \rvert^2 + U(q)$ bir doğal sistemin Hamilton fonksiyonu olsun. Burada $\langle v, w \rangle$, $\frac12\langle v, v \rangle$'yi kinetik enerji yapan ve Bölüm 3'te $g$ denen [[riemannian-metric|Riemann metriği]], $\lvert p \rvert$ ise bir kovektörün onun içindeki uzunluğudur. $\operatorname{grad}$ onun gradyanı olsun (@def:tlie-gradient). O zaman $p = dS$'ye ait hız vektörü $\operatorname{grad}S$'dir.
 
-::: proposition prop:hjac-fronts (Cepheler ve ışınlar)
+::: proposition prop:hjac-fronts (Cepheler ve ışınlar) {lean="none: math3-lean proves this for a set that is an open set of a vector space, not yet for an open set of every manifold"}
 $S$, $U < E$ olan bir $V$ açık kümesi üzerinde $\frac12\lvert dS \rvert^2 + U = E$'nin pürüzsüz bir çözümü olsun.
 
 1. $q' = \operatorname{grad}S(q)$'nun her çözümü, enerjisi $E$ olan bir harekettir ve momentumu $dS$'dir. Bu hareketlere $S$'nin ışınları deriz.

@@ -1,7 +1,7 @@
 ---
 title: "Soft-impute"
 source: content/C5-data-analysis/12-matrix-completion/05-mcp-soft-impute.md
-source_hash: "1904acfd"
+source_hash: "ffeb749b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ Z_{k+1} = \mathcal{D}_\lambda \big( P_\Omega(Y) + P_{\Omega^\perp}(Z_k) \big)
 
 Her adım gizli elemanları şimdiki tahminle doldurur ve dolu matrisin tekil değerlerini eşikler. $Z = 0$'da ilk adım $\mathcal{D}_\lambda(P_\Omega(Y))$'dir; bu, $\lambda \ge \lambda_{\max} = \lVert P_\Omega(Y) \rVert_2$ olduğunda $0$'dır. Demek ki $0$, daha büyük bütün cezalar için bir sabit nokta ve minimum noktasıdır.
 
-::: theorem thm:mcp-soft-impute (Soft-impute amaç fonksiyonunu azaltır)
+::: theorem thm:mcp-soft-impute (Soft-impute amaç fonksiyonunu azaltır) {lean="none: this library has the descent only under a hypothesis on thresholding that it does not prove yet"}
 $(Z_k)$, soft-impute'un herhangi bir $Z_0$'dan başlayan yinelemeleri olsun. O zaman şunlar geçerlidir:
 
 1. her $k$ için $f(Z_{k+1}) \le f(Z_k) - \frac12 \lVert Z_{k+1} - Z_k \rVert_F^2$;
@@ -41,9 +41,6 @@ $$ f(Z_k) = Q_k(Z_k) \ge Q_k(Z_{k+1}) + \tfrac12 \lVert Z_k - Z_{k+1} \rVert_F^2
 *Madde 2.* Madde 1'i $k = 0, \dots, K - 1$ üzerinden toplayın ve $f(Z_K) \ge f^*$ eşitsizliğini kullanın.
 
 *Madde 3.* $Z = \mathcal{D}_\lambda(P_\Omega(Y) + P_{\Omega^\perp}(Z))$ olduğunda $Z$ bir sabit noktadır. @thm:mcp-svt ve @prop:prox-characterization gereğince bu, ancak ve ancak $P_\Omega(Y - Z) \in \lambda \partial \lVert Z \rVert_*$ ise geçerlidir. $f$'nin birinci teriminin gradyanı $-P_\Omega(Y - Z)$'dir, dolayısıyla bu, @prop:cvxf-subdifferential-rules gereğince $0 \in \partial f(Z)$ demektir ve @prop:cvxf-optimality-subgradient gereğince $Z$, $f$'yi minimize eder. Madde 1 gereğince $\lambda \lVert Z_k \rVert_* \le f(Z_0)$'dır, dolayısıyla yinelemeler sınırlıdır ve limit noktaları vardır. $Z_{k_j} \to \bar Z$ olsun. $T$ adımı süreklidir, çünkü $\mathcal{D}_\lambda$, @thm:prox-firmly-nonexpansive gereğince sıkıca genişlemeyendir. Madde 2 gereğince $Z_{k_j + 1} - Z_{k_j} \to 0$'dır, dolayısıyla $T(\bar Z) = \lim T(Z_{k_j}) = \lim Z_{k_j + 1} = \bar Z$ olur, yani $\bar Z$ bir sabit noktadır.
-:::
-
-::: lean thm:mcp-soft-impute
 :::
 
 ## Cezalardan oluşan bir yol

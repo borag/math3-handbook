@@ -1,7 +1,7 @@
 ---
 title: "Hamilton denklemleri"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/03-hmec-equations.md
-source_hash: "2501daaf"
+source_hash: "43349158"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Lagrange denklemleri, $q(t)$ için ikinci mertebeden $n$ denklemdir. $(q, p)$ de
 
 ## Hamilton fonksiyonu
 
-::: definition def:hmec-hamiltonian-function (Hamilton fonksiyonu)
+::: definition def:hmec-hamiltonian-function (Hamilton fonksiyonu) {lean="none: math3-lean has this definition for a configuration space that is an open set of a vector space, not yet for every manifold"}
 $L$, $Q$ üzerinde hiperdüzenli bir Lagranjiyen, $E$ onun enerji fonksiyonu (@def:lagm-energy-function) olsun. $T^*Q$ üzerindeki $H = E \circ (\mathbb{F}L)^{-1}$ fonksiyonuna $L$'nin **Hamilton fonksiyonu** (Hamiltonian function) denir. Bir doğal haritada
 $$ H(q, p) = \sum_{i=1}^n p_iv^i - L(q, v) , \qquad \text{burada } v \text{ şunu çözer: } p = \frac{\partial L}{\partial v}(q, v) . $$ {#eq:hmec-hamiltonian}
 $L$, $t$'ye bağlıysa $H$ de bağlıdır.
@@ -27,7 +27,7 @@ $\sum p_iv^i - L$ formülü, $H$'yi ancak $v$'nin yerine $q$ ve $p$ cinsinden if
 
 ## Denklemler
 
-::: theorem thm:hmec-hamilton-equations (Hamilton denklemleri)
+::: theorem thm:hmec-hamilton-equations (Hamilton denklemleri) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 $L$, $Q$ üzerinde, $t$'ye bağlı olabilen hiperdüzenli bir Lagranjiyen ve $H$ onun Hamilton fonksiyonu olsun.
 
 1. $Q$'daki bir $q(t)$ eğrisi, ancak ve ancak $T^*Q$'daki $(q, p)(t) = \mathbb{F}L(q(t), q'(t))$ eğrisi doğal haritalarda şu **Hamilton denklemleri**ni (Hamilton's equations) sağlıyorsa $L$'nin bir hareketidir:

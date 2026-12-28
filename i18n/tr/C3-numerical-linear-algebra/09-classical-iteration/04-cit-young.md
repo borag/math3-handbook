@@ -1,7 +1,7 @@
 ---
 title: Young'ın SOR teorisi
 source: content/C3-numerical-linear-algebra/09-classical-iteration/04-cit-young.md
-source_hash: "b7ddbc1c"
+source_hash: "0f6a5796"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ C1, model problem için en iyi SOR parametresini verdi (@prop:itm-optimal-omega)
 Bir kare $A$ matrisinin indisleri, $i \ne j$ olmak üzere $a_{ij} \ne 0$ olması $i$ ile $j$'nin farklı kümelerde bulunmasını gerektirecek biçimde $S_1$ ve $S_2$ gibi iki kümeye ayrılıyorsa, $A$ matrisi **A özelliği** (property A) taşır.
 :::
 
+::: lean def:cit-property-a
+:::
+
 Yani $A$'nın çizgesi iki parçalı olduğunda (@def:bipartite-graph) $A$ matrisi A özelliği taşır. Izgara için $(i, j)$ noktasını, $i + j$ çift olduğunda kırmızıya, $i + j$ tek olduğunda siyaha boyayın; tıpkı bir satranç tahtasındaki gibi. Kırmızı bir noktanın her komşusu siyahtır, bu yüzden 5 noktalı matris A özelliği taşır. **Kırmızı-siyah sıralama** (red-black ordering) önce bütün kırmızı noktaları, sonra bütün siyah noktaları numaralandırır.
 
 ::: definition def:cit-consistently-ordered (Tutarlı sıralama)
 $A = D - L - U$ olsun ve $D$ tersinir olsun. Sıfırdan farklı her karmaşık $\alpha$ için $J(\alpha)$ şöyle tanımlansın:
 $$ J(\alpha) = \alpha D^{-1} L + \alpha^{-1} D^{-1} U . $$
 $J(\alpha)$'nın katlılıklarıyla birlikte özdeğerleri $\alpha$'ya bağlı değilse $A$ matrisine **tutarlı sıralı** (consistently ordered) denir.
+:::
+
+::: lean def:cit-consistently-ordered
 :::
 
 Burada $J(1) = G_J$ olur. $\alpha = -1$ için $J(-1) = -G_J$ elde ederiz. Dolayısıyla tutarlı sıralı bir matris için $G_J$'nin özdeğerleri $\pm \mu$ çiftleri hâlinde gelir. Bu, @fig:cit-jacobi-spectrum içindeki simetridir. A özelliğinin tersine, tutarlı sıralama bilinmeyenlerin sırasına bağlıdır.
@@ -36,6 +42,9 @@ $$ P \, G_J \, P^{-1} = \begin{pmatrix} 0 & \alpha^{-1} D_1^{-1} C \\ \alpha D_2
 olur, yani $J(\alpha)$, $G_J$'ye benzerdir.
 :::
 
+::: lean prop:cit-red-black
+:::
+
 @fig:cit-red-black, $7 \times 7$ ızgaranın kırmızı-siyah sırasını gösteriyor.
 
 ::: figure fig:cit-red-black {fig=c3-cit-red-black width=0.85}
@@ -46,7 +55,7 @@ Izgaranın doğal satır satır sırası da tutarlı sıralıdır. $(i, j)$ nokt
 
 ## Young bağıntısı
 
-::: theorem thm:cit-young (Young)
+::: theorem thm:cit-young (Young) {lean="none: the proof compares the characteristic polynomials of the SOR and Jacobi matrices through the scaling of def:cit-consistently-ordered, a long determinant computation that is not done here"}
 $A$ tutarlı sıralı olsun ve $\omega \ne 0$ olsun. Bir $\lambda \ne 0$ sayısı, ancak ve ancak $G_J$'nin bir $\mu$ özdeğeri için
 $$ (\lambda + \omega - 1)^{2} = \lambda \, \omega^{2} \mu^{2} $$ {#eq:cit-young}
 ise $G_\omega$'nın bir özdeğeridir.
@@ -60,7 +69,7 @@ $$ \det(\lambda I - G_\omega) = \prod_{i=1}^{n} (\lambda + \omega - 1 - \omega s
 Demek ki $\lambda$, ancak ve ancak $G_J$'nin bir $\mu$ özdeğeri için $\lambda + \omega - 1 = \omega s \mu$ ise $G_\omega$'nın bir özdeğeridir. $\mu$ bir özdeğer olduğunda $-\mu$ da özdeğer olduğundan, bu @eq:cit-young ile aynı şeydir.
 :::
 
-::: proposition prop:cit-gs-jacobi-square (Gauss-Seidel ve Jacobi)
+::: proposition prop:cit-gs-jacobi-square (Gauss-Seidel ve Jacobi) {lean="none: it is the case omega = 1 of the theorem of Young, thm:cit-young, which is also not stated"}
 $A$ tutarlı sıralıysa $\rho(G_{GS}) = \rho(G_J)^{2}$ olur.
 :::
 
@@ -72,7 +81,7 @@ Yani tutarlı sıralı bir matris için Gauss-Seidel yöntemi, Jacobi yöntemini
 
 ## En iyi parametre
 
-::: theorem thm:cit-best-omega (En iyi SOR parametresi)
+::: theorem thm:cit-best-omega (En iyi SOR parametresi) {lean="none: it rests on the theorem of Young, thm:cit-young, which is also not stated, and on a study of the roots of a quadratic for each eigenvalue of the Jacobi matrix"}
 $A$ tutarlı sıralı olsun, $G_J$'nin özdeğerleri gerçek olsun ve $\rho_J = \rho(G_J) < 1$ olsun. $\omega_{\mathrm{opt}}$ şöyle tanımlansın:
 $$ \omega_{\mathrm{opt}} = \frac{2}{1 + \sqrt{1 - \rho_J^{2}}} . $$ {#eq:cit-omega-opt}
 $0 < \omega < 2$ için

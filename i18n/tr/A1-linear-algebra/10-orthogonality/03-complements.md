@@ -1,7 +1,7 @@
 ---
 title: Ortogonal tümleyenler
 source: content/A1-linear-algebra/10-orthogonality/03-complements.md
-source_hash: "859f7ac2"
+source_hash: "ab81b3aa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $\mathbb{R}^3$ içinde orijinden geçen bir düzlemin bir [[normal-vector|normal
 ::: definition def:orthogonal-complement (Ortogonal tümleyen)
 $W$, bir $V$ iç çarpım uzayının alt uzayı olsun. $W$'nin **ortogonal tümleyen**i (orthogonal complement) şu kümedir:
 $$ W^{\perp} = \{ \mathbf{v} \in V : \langle \mathbf{v}, \mathbf{w} \rangle = 0 \text{ şu vektörlerin her biri için: } \mathbf{w} \in W \} . $$
+:::
+
+::: lean def:orthogonal-complement
 :::
 
 $W^{\perp}$ sembolü “W dik” diye okunur. Bir $\mathbf{v}$ vektörü, $W$'nin her vektörüne ortogonal olduğunda $W$'ye ortogonaldir. Bu yüzden $W^{\perp}$, $W$'ye ortogonal vektörlerin kümesidir.
@@ -29,6 +32,9 @@ $W$, bir $V$ iç çarpım uzayının alt uzayı olsun.
 1. Her $\mathbf{w}$ için $\langle \mathbf{0}, \mathbf{w} \rangle = 0$ olduğundan $\mathbf{0} \in W^{\perp}$. $\mathbf{u}$ ve $\mathbf{v}$, $W^{\perp}$ içinde ve $c$ bir sayı ise $W$'nin her $\mathbf{w}$ vektörü için $\langle \mathbf{u} + c\mathbf{v}, \mathbf{w} \rangle = \langle \mathbf{u}, \mathbf{w} \rangle + c\langle \mathbf{v}, \mathbf{w} \rangle = 0$. $\mathbf{v}$ hem $W$ içinde hem $W^{\perp}$ içindeyse kendisine ortogonaldir, yani $\langle \mathbf{v}, \mathbf{v} \rangle = 0$ ve pozitiflikten $\mathbf{v} = \mathbf{0}$.
 2. $\mathbf{v}$ her $\mathbf{w}_i$'ye ortogonal ve $\mathbf{w} = c_1\mathbf{w}_1 + \dots + c_k\mathbf{w}_k$ ise $\langle \mathbf{v}, \mathbf{w} \rangle = c_1\langle \mathbf{v}, \mathbf{w}_1 \rangle + \dots + c_k\langle \mathbf{v}, \mathbf{w}_k \rangle = 0$. Karşıtı da doğrudur, çünkü her $\mathbf{w}_i$ vektörü $W$ içindedir.
 3. $W$'nin her vektörüne ortogonal olan bir vektör, daha küçük olan $U$ kümesinin her vektörüne de ortogonaldir. Her vektör $\mathbf{0}$'a ortogonaldir. $V^{\perp}$ içindeki bir vektör hem $V$ içinde hem $V^{\perp}$ içindedir, bu yüzden 1. maddeden $\mathbf{0}$'dır.
+:::
+
+::: lean prop:orth-complement-subspace
 :::
 
 2\. madde, $W^{\perp}$ hesabını sonlu bir denklem listesine çevirir: $W$'nin sonsuz sayıdaki vektörünün hepsine karşı değil, geren bir listeyle denersiniz.
@@ -54,6 +60,9 @@ $$ N(A) = C(A^{\mathsf T})^{\perp} \quad\text{uzay: } \mathbb{R}^n, \qquad N(A^{
 
 ::: proof
 $A\mathbf{x}$ vektörünün $i$. elemanı, $A$'nın $i$. satırı ile $\mathbf{x}$'in standart iç çarpımıdır. Yani $A\mathbf{x} = \mathbf{0}$ eşitliği ancak ve ancak $\mathbf{x}$ her satıra ortogonal olduğunda sağlanır. @prop:orth-complement-subspace önermesinin 2. maddesine göre bu da ancak ve ancak $\mathbf{x}$ vektörü $C(A^{\mathsf T})^{\perp}$ içinde olduğunda doğrudur. Aynısını $A$ yerine $A^{\mathsf T}$ için uygulayın: $A^{\mathsf T}$'nin satırları $A$'nın sütunlarıdır, dolayısıyla $N(A^{\mathsf T}) = C(A)^{\perp}$.
+:::
+
+::: lean prop:fundamental-orthogonality
 :::
 
 @fig:row-null-orthogonal ilk yarıyı $2 \times 3$ bir matris için gösteriyor. İkinci yarı, [[left-null-space|sol sıfır uzayı]] adının nedenidir: $\mathbf{y}^{\mathsf T}A = \mathbf{0}^{\mathsf T}$ olan bir $\mathbf{y}$ vektörü her sütuna ortogonaldir. Resimdeki matris için $\operatorname{rank} A = 2$ olduğundan @eq:dim-column-null gereğince $\dim N(A) = 3 - 2 = 1$ ve $1 + 2 = 3$. Bu sayım bir rastlantı değildir.

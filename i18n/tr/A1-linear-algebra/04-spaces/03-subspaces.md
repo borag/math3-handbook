@@ -1,7 +1,7 @@
 ---
 title: Alt uzaylar
 source: content/A1-linear-algebra/04-spaces/03-subspaces.md
-source_hash: "b680125c"
+source_hash: "069b775c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Fibonacci kuralına uyan diziler, bütün dizilerin uzayının içinde yaşar. $
 
 ::: definition def:subspace (Alt uzay)
 $V$ bir [[vector-space|vektör uzayı]] olsun. $V$'nin toplaması ve skaler çarpmasıyla birlikte bir vektör uzayı olan bir $S$ alt kümesine $V$'nin bir **alt uzay**ı (subspace) denir.
+:::
+
+::: lean def:subspace
 :::
 
 Tanımı olduğu gibi kontrol etmek için, $S$'nin vektörlerinin toplamlarının ve katlarının $S$ içinde kaldığını kontrol etmemiz, $S$ içinde bir sıfır ve negatifler bulmamız, sonra sekiz kuralı kontrol etmemiz gerekir. Bu işin çoğu zaten yapılmıştır, çünkü kurallar $V$'nin bütün vektörleri için geçerlidir ve $S$'nin vektörleri bunların arasındadır. Sıradaki teorem yalnızca geriye kalan kısmı tutar.

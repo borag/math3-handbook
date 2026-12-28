@@ -1,7 +1,7 @@
 ---
 title: Kayan noktalı sayılarla Lanczos
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/06-arn-finite.md
-source_hash: "3389ca11"
+source_hash: "ff40c09b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Ortogonallik kaybı
 
-@fig:arn-orthogonality, tamamı birlerden oluşan vektörden başlayarak $A = \operatorname{diag}(1, \dots, 100)$ için düz Lanczos'u çalıştırıyor. $\max_{i \le k} \lvert v_i^{\mathsf T} v_{k + 1} \rvert$ ile ölçülen ortogonallik kaybı $10^{-16}$ civarında başlar, $k = 62$ iken $10^{-8}$'i, $k = 78$ iken $10^{-2}$'yi aşar. Tam yeniden ortogonalleştirmeyle $10^{-15}$'in altında kalır. Bu kayıp, yuvarlama hatalarının yavaş bir sürüklenmesi değildir. En büyük Ritz değeri yakınsadığında başlar ve onun Ritz vektörü doğrultusunda ilerler.
+@fig:arn-orthogonality, tamamı birlerden oluşan vektörden başlayarak $A = \operatorname{diag}(1, \dots, 100)$ için düz Lanczos'u çalıştırıyor. $\max_{i \le k} \lvert v_i^{\mathsf T} v_{k + 1} \rvert$ ile ölçülen ortogonallik kaybı $10^{-14}$'ün altında başlar, $k = 62$ civarında $10^{-8}$'i, $k = 78$ civarında $10^{-2}$'yi aşar. Tam yeniden ortogonalleştirmeyle $10^{-15}$'in altında kalır. Bu kayıp, yuvarlama hatalarının yavaş bir sürüklenmesi değildir. En büyük Ritz değeri yakınsadığında başlar ve onun Ritz vektörü doğrultusunda ilerler.
 
 ::: figure fig:arn-orthogonality {fig=c3-arn-orthogonality width=0.85}
 $A = \operatorname{diag}(1, \dots, 100)$ için, tamamı birlerden oluşan vektörden başlayan ve $k = 10, \dots, 80$ aralığında log ölçeğinde gösterilen kayan noktalı düz Lanczos. En büyük Ritz çifti $(\theta_1, y_1)$'in $\beta_k \lvert s_{k1} \rvert$ artığı düşer, $\lvert y_1^{\mathsf T} v_{k + 1} \rvert$ bileşeni ise onun aynadaki görüntüsü gibi yükselir. Ortogonallik kaybı (kesikli çizgi) hemen arkasından gelir. Düz kesikli çizgi, tam yeniden ortogonalleştirmedeki kayıptır.
@@ -20,7 +20,7 @@ $A = \operatorname{diag}(1, \dots, 100)$ için, tamamı birlerden oluşan vektö
 
 Paige hesaplanan nicelikleri çözümledi. Aşağıdaki $c$ sabiti $n$ ve $k$ ile yavaş büyür ve $\varepsilon_{\mathrm{mach}}^{2}$ mertebesindeki terimleri yok sayarız.
 
-::: theorem thm:arn-paige (Paige)
+::: theorem thm:arn-paige (Paige) {lean="none: a statement about rounding errors in floating point with an unspecified constant c, and the book has no model of floating point in Lean"}
 @def:arn-lanczos içindeki Lanczos süreci kayan noktalı aritmetikte $k$ adım çalışsın ve $\alpha_j$, $\beta_j$, $v_j$ ile $T_k$ hesaplanan sayılar, vektörler ve matris olsun. O zaman
 
 1. $A V_k = V_k T_k + \beta_k v_{k + 1} e_k^{\mathsf T} + F_k$ ve $\lVert F_k \rVert \le c \, \varepsilon_{\mathrm{mach}} \lVert A \rVert$;
@@ -41,7 +41,7 @@ Burada $G$ üst üçgendir. $G$'nin elemanları $F_k$'dan, $E$'den ve $\beta_j v
 @exr:arn-paige-identity ile $s_i^{\mathsf T} X s_i = 0$ olur. $X$ için yazılan denklemi soldan $s_i^{\mathsf T}$ ile, sağdan $s_i$ ile çarpın. Bu, $0 = \beta_k (y_i^{\mathsf T} v_{k + 1}) s_{ki} + s_i^{\mathsf T} G s_i$ verir. Bu da $\gamma_{ii} = s_i^{\mathsf T} G s_i$ olmak üzere @eq:arn-paige eşitliğidir.
 :::
 
-@prop:arn-residual gereğince $\beta_k \lvert s_{ki} \rvert$, yuvarlama payı farkıyla, $(\theta_i, y_i)$ Ritz çiftinin artığıdır. Demek ki @eq:arn-paige, artık ile $v_{k + 1}$'in $y_i$ boyunca bileşeninin çarpımının $\varepsilon_{\mathrm{mach}} \lVert A \rVert$ mertebesinde olduğunu söyler. Dolayısıyla artık küçüldüğü anda yeni vektör bir Ritz vektörü boyunca bileşen kazanır. @fig:arn-orthogonality içinde bu çarpım her $k$ için $10^{-16}$ ile $6 \cdot 10^{-16}$ arasında kalır ve $\varepsilon_{\mathrm{mach}} \lVert A \rVert = 2.2 \cdot 10^{-14}$'ün altındadır. Ortogonallik kaybı yakınsamayla el ele gider.
+@prop:arn-residual gereğince $\beta_k \lvert s_{ki} \rvert$, yuvarlama payı farkıyla, $(\theta_i, y_i)$ Ritz çiftinin artığıdır. Demek ki @eq:arn-paige, artık ile $v_{k + 1}$'in $y_i$ boyunca bileşeninin çarpımının $\varepsilon_{\mathrm{mach}} \lVert A \rVert$ mertebesinde olduğunu söyler. Dolayısıyla artık küçüldüğü anda yeni vektör bir Ritz vektörü boyunca bileşen kazanır. @fig:arn-orthogonality içinde bu çarpım her $k$ için $5 \cdot 10^{-15}$'in altında kalır; bu, $\varepsilon_{\mathrm{mach}} \lVert A \rVert = 2.2 \cdot 10^{-14}$'ten küçüktür. Ortogonallik kaybı yakınsamayla el ele gider.
 
 ## Hayalet özdeğerler
 

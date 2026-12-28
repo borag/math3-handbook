@@ -1,7 +1,7 @@
 ---
 title: Schreier-Sims algoritması
 source: content/A3-groups/06-symmetric-alternating/07-alt-schreier-sims.md
-source_hash: "5aa31a04"
+source_hash: "9320ee4f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $G$, sonlu bir $X$ kümesinin permütasyonlarından oluşan bir grup olsun. $G$'nin bir [taban]{.idx}ı, $X$'in $b_1, \dots, b_k$ noktalarından oluşan öyle bir listedir ki $G$'nin yalnızca birim elemanı bunların hepsini sabit bırakır. Bu tabanın **sabitleyen zinciri** (stabilizer chain) şudur:
 $$ G = G_0 \geq G_1 \geq \cdots \geq G_k = \{e\} , $$
 Burada $G_i$, $G$'nin $b_1, \dots, b_i$ noktalarını sabit bırakan elemanlarının kümesidir. Yani $G_i$, $b_i$'nin $G_{i-1}$ içindeki sabitleyenidir. $b_i$'nin $G_{i-1}$ altındaki yörüngesi $i$. [temel yörünge]{.idx} $O_i$'dir.
+:::
+
+::: lean def:alt-stabilizer-chain
 :::
 
 @fig:alt-stabilizer-chain, bir küpün 8 köşesi üzerinde etki eden 24 dönmesi için bir zincir gösteriyor. İlk taban noktası 1. köşedir ve yörüngesi 8 köşenin tamamıdır. $G_1$ sabitleyeni, 1. köşeden geçen köşegen etrafındaki üç dönmenin grubudur. İkinci taban noktası, 1. köşenin komşusu olan 2. köşedir ve $G_1$ altındaki yörüngesi, üç komşunun kümesi $\{2, 4, 5\}$'tir. 1. ve 2. köşeleri sabit bırakan bir dönme küpü sabit bırakır, bu yüzden $G_2 = \{e\}$ ve $24 = 8 \cdot 3$ olur.
@@ -29,6 +32,9 @@ $$ |G| = |O_1| \cdot |O_2| \cdots |O_k| . $$ {#eq:alt-chain-order}
 
 ::: proof
 $G_{i-1}$'in $X$ üzerindeki etkisi için @thm:act-orbit-stabilizer gereğince $b_i$'nin $G_{i-1}$ içindeki sabitleyeni $G_i$'nin indeksi $|O_i|$'dir. Yani her $i$ için $|G_{i-1}| = |O_i| \cdot |G_i|$ olur. Bu eşitlikleri $i = 1, \dots, k$ için çarpıp $|G_k| = 1$ kullanınca @eq:alt-chain-order elde edilir.
+:::
+
+::: lean prop:alt-chain-order
 :::
 
 Her $i$ düzeyi ve her $y \in O_i$ noktası için $u^{(i)}_y(b_i) = y$ olacak biçimde $u^{(i)}_y \in G_{i-1}$ elemanı seçin ve $u^{(i)}_{b_i} = e$ alın. Bu elemanlar $i$. düzeyde bir [transversal]{.idx} oluşturur. @alg:act-orbit içindeki Schreier vektörü bunları verir: Bölüm 4'teki `Transversal` fonksiyonu vektörü $y$'den $b_i$'ye kadar geri izler ve yoldaki üreteçleri çarpar.
@@ -78,6 +84,9 @@ Her Schreier üreteci $b$'yi sabit bırakır: $u_y$, $b$'yi $y$'ye götürür, s
 Tersine, $h \in H_b$ olsun. $H$ sonlu olduğundan bir üretecin tersi onun bir kuvvetidir, bu yüzden $h = s_m \cdots s_2 s_1$ biçiminde yazılır; burada her $s_j$, $S$'nin bir elemanıdır. $y_0 = b$ ve $y_j = s_j(y_{j-1})$ olsun, böylece $y_m = h(b) = b$ olur. O zaman şu eşitlik geçerlidir:
 $$ h = \bigl(u_{y_m}^{-1} s_m u_{y_{m-1}}\bigr) \cdots \bigl(u_{y_2}^{-1} s_2 u_{y_1}\bigr) \bigl(u_{y_1}^{-1} s_1 u_{y_0}\bigr) , $$
 çünkü içteki $u_{y_j} u_{y_j}^{-1}$ çarpanları sadeleşir ve dıştaki çarpanlar $u_{y_m}^{-1} = u_b^{-1} = e$ ve $u_{y_0} = u_b = e$'dir. $y_j = s_j(y_{j-1})$ olduğundan her parantez bir Schreier üretecidir.
+:::
+
+::: lean lem:alt-schreier
 :::
 
 @fig:alt-stabilizer-chain içindeki küp için $b = 1$ alınırsa 8 tane $y$ noktası ve birkaç $s$ üreteci vardır, bu yüzden lemma mertebesi 3 olan $G_1$ grubunun birkaç düzine Schreier üretecini verir. Bunların çoğu $e$'dir ve diğerlerinin birçoğu tekrar eder. Schreier-Sims algoritması, gereksiz olanları eleme ile ayıklar.

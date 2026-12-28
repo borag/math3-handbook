@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/A9-lie-algebras/10-enveloping-pbw/solutions.md
-source_hash: "c2a3b048"
+source_hash: "93b3de92"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -174,6 +174,7 @@ Burada $[e, fe] = he$, $[e, h] = -2e$ ve $eh = he - 2e$'yi kullandık. @exr:pbw-
 $q_d$, uzunluğu $d$ olan ilkel kelimelerin sayısı olsun. Bütün $m \ge 1$ için $n^m = \sum_{d \mid m} q_d$ olduğunu gösterdik. @eq:pbw-witt gereğince $d\,\ell_d$ sayıları aynı denklemleri sağlar. Bu denklemler sayıları birbiri ardına belirler. Demek ki $q_m = m\,\ell_m$'dir.
 
 $w$ ilkel ise $d = m$'dir. Demek ki $m$ döndürülmüşü birbirinden farklıdır ve bunlar da ilkeldir. Demek ki uzunluğu $m$ olan ilkel kelimeler, döndürme farkıyla $q_m/m = \ell_m$ sınıfa ayrılır.
+
 2. $n = 2$ için her sınıftan bir kelime şöyledir: $m = 1$ için $x$, $y$; $m = 2$ için $xy$; $m = 3$ için $xxy$, $xyy$; $m = 4$ için $xxxy$, $xxyy$, $xyyy$. $xyxy$ kelimesi ilkel değildir. Bu $2, 1, 2, 3$ verir. $n \ge 2$ için $xy^{m-1}$ kelimesi $x$ harfini yalnız bir kez içerir, dolayısıyla ilkeldir ve $\ell_m > 0$'dır. Bir $q$ asalı için @eq:pbw-witt, $\ell_1 = n$ olmak üzere $q\,\ell_q + \ell_1 = n^q$ olduğunu söyler. Demek ki $n^q - n = q\,\ell_q$, $q$ ile bölünür.
 :::
 

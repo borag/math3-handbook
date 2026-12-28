@@ -1,7 +1,7 @@
 ---
 title: "Weyl grubu"
 source: content/A9-lie-algebras/08-weyl-group/02-wgrp-definition.md
-source_hash: "faf83c10"
+source_hash: "3c7db813"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $E$'deki bir $\Phi$ kök sisteminin **Weyl grubu** (Weyl group) $W = W(\Phi)$, $
 
 $s_\alpha^{-1} = s_\alpha$ olduğundan $W$'nin elemanları, $\beta_1, \dots, \beta_k \in \Phi$ olmak üzere $s_{\beta_1}s_{\beta_2}\cdots s_{\beta_k}$ çarpımlarıdır. Boş çarpım $e$'dir. Yarı basit bir Lie cebirinin kök sistemi için $W$'ye cebirin Weyl grubu denir.
 
-::: proposition prop:wgrp-finite (Kökler üzerindeki etki)
+::: proposition prop:wgrp-finite (Kökler üzerindeki etki) {lean="none: this library has only the first part, that W keeps the invariant forms and permutes the roots, not that W is finite and not the conjugation of reflections"}
 $w \in W$ olsun.
 
 1. $w$ iç çarpımı korur, $w\Phi = \Phi$'dir ve $v \in E$ ile $\alpha \in \Phi$ için $\langle wv, w\alpha\rangle = \langle v, \alpha\rangle$'dır.
@@ -35,9 +35,6 @@ $w \in W$ olsun.
 3. $v \in E$ için
 $$ ws_\alpha w^{-1}(v) = w\bigl(w^{-1}v - \langle w^{-1}v, \alpha\rangle\alpha\bigr) = v - \langle v, w\alpha\rangle w\alpha = s_{w\alpha}(v) , $$ {#eq:wgrp-conjugate}
 burada $\langle w^{-1}v, \alpha\rangle = \langle v, w\alpha\rangle$ eşitliğini 1. madde verir.
-:::
-
-::: lean prop:wgrp-finite
 :::
 
 3\. madde, $w$'nin $\alpha$'nın aynasını $w\alpha$'nın aynasına taşıdığını söyler. Aşağıdaki ispatların hemen hepsinde bu formülü kullanırız.

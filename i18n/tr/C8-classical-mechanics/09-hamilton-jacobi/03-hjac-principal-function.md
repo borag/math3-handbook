@@ -1,7 +1,7 @@
 ---
 title: "Uç noktanın bir fonksiyonu olarak etki"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/03-hjac-principal-function.md
-source_hash: "412689c4"
+source_hash: "cedd4ee1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $V$, $t > t_0$ olan $(q, t)$ noktalarından oluşan bir açık küme olsun. Her 
 $$ \mathcal{S}(q, t) = \int_{t_0}^tL\bigl( \gamma_{q, t}(s), \gamma_{q, t}'(s), s \bigr)\,ds . $$ {#eq:hjac-principal}
 :::
 
+::: lean def:hjac-principal-function
+:::
+
 Bölüm 3'te $S$ harfi herhangi bir eğrinin etkisi demektir (@def:varp-action). Burada yalnızca hareketlere izin verilir ve $\mathcal{S}$, bir eğriler uzayı üzerinde değil, $V$ üzerinde bir fonksiyondur.
 
 Böyle bir aile ne zaman vardır? $q$ ucunun $p_0$'a göre türevi bir harekette tersinirse, @thm:inverse-function onun yakınında bir aile verir. Kısa süreler için durum budur. Gerçekten de $q = q_0 + (t - t_0)\,\partial H/\partial p(q_0, p_0, t_0) + O((t - t_0)^2)$'dir ve aynısı, $p_0$'ların kompakt kümeleri üzerinde düzgün olarak, $p_0$'a göre türevler için de geçerlidir. $L$ hiperdüzenli olduğundan $\partial^2H/\partial p^2$ matrisi tersinirdir. Demek ki $q$'nun türevi, küçük $t - t_0 > 0$ için tersinirdir. Tam $t = t_0$'da bütün hareketler $q_0$'dadır ve $\mathcal{S}$'nin orada bir tekilliği vardır.
@@ -25,6 +28,9 @@ Böyle bir aile ne zaman vardır? $q$ ucunun $p_0$'a göre türevi bir harekette
 $V$ üzerinde $\mathcal{S}$ fonksiyonu pürüzsüzdür ve
 $$ d\mathcal{S} = p\,dq - H\,dt , $$ {#eq:hjac-dprincipal}
 burada $p$, $\gamma_{q, t}$'nin son momentumudur ve $H$, $(q, p, t)$'de alınır. Demek ki $\mathcal{S}$, @eq:hjac-time Hamilton-Jacobi denklemini çözer.
+:::
+
+::: lean thm:hjac-principal-function
 :::
 
 Bunu @exr:hjac-principal-function alıştırmasında ispatlarsınız. $\partial\mathcal{S}/\partial q$ formülü, hareket eden bir uçla, birinci varyasyondan (@thm:varp-first-variation) gelir. Bir hareket için @eq:varp-first-variation-parts içindeki integral $0$'dır ve geriye yalnızca $L_v \cdot h = p \cdot h$ uç terimi kalır.
@@ -57,6 +63,9 @@ $L$ ve $H$, $t$'ye bağlı olmasın ve $t_0 = 0$ olsun. O zaman, verilen bir sü
 ::: definition def:hjac-characteristic-function (Hamilton'ın karakteristik fonksiyonu)
 $V$'nin bir noktasında $\partial^2\mathcal{S}/\partial t^2 \ne 0$ olduğunu varsayın. Onun yakınında $-\partial\mathcal{S}/\partial t(q, t) = E$'yi $t = t(q, E)$ için çözün. **Hamilton'ın karakteristik fonksiyonu** (Hamilton's characteristic function) şudur:
 $$ W(q, E) = \mathcal{S}(q, t(q, E)) + E\,t(q, E) . $$ {#eq:hjac-characteristic}
+:::
+
+::: lean def:hjac-characteristic-function
 :::
 
 @eq:hjac-dprincipal gereğince $E = -\partial\mathcal{S}/\partial t$ sayısı hareketin enerjisidir. Demek ki $W$, $-\mathcal{S}$'den, $H$'yi $L$'den yapan aynı adımla, bu kez $(t, E)$ çiftinde çıkar. $dW = d\mathcal{S} + E\,dt + t\,dE$'den şunu elde ederiz:

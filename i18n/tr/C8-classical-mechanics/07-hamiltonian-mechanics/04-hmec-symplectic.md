@@ -1,7 +1,7 @@
 ---
 title: "Faz uzayı ve kanonik formu"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/04-hmec-symplectic.md
-source_hash: "8710821e"
+source_hash: "4acae57d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hamilton denklemleri her doğal haritada aynı biçimdedir. Bunun arkasında $T^
 $$ \omega = \sum_{i=1}^n dq^i \wedge dp_i . $$ {#eq:hmec-omega}
 Bu bir [[symplectic-form|simplektik formdur]] (@def:dfm-symplectic-form): kapalıdır ve $i_X\omega = 0$ yalnızca $X = 0$ için geçerlidir. Demek ki pürüzsüz bir $H$ fonksiyonunun, $i_{X_H}\omega = dH$ olan tam olarak bir $X_H$ [[hamiltonian-vector-field|Hamilton vektör alanı]] vardır (@def:dfm-hamiltonian-field).
 
-::: definition def:hmec-phase-space (Faz uzayı)
+::: definition def:hmec-phase-space (Faz uzayı) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 Konfigürasyon uzayı $Q$ olan bir sistemin **faz uzayı** (phase space), $\omega = -d\lambda$ formuyla birlikte $T^*Q$ kotanjant demetidir. Daha genel olarak bir faz uzayı, bir $\omega$ simplektik formu olan bir $P$ manifoldudur. Onun üzerindeki bir Hamilton fonksiyonu, $P$ üzerinde, $t$'ye de bağlı olabilen pürüzsüz bir $H$ fonksiyonudur. Hareketleri, $X_H$ her anda alınmak üzere, $z' = X_H(z)$'nin çözümleridir.
 :::
 
@@ -24,7 +24,7 @@ Sarkaç için $Q = S^1$'dir ve $T^*S^1$, @fig:hmec-cotangent içindeki gibi bir 
 $H = \frac12p^2 - \cos q$'nun düzeyleriyle sarkacın $T^*S^1$ faz uzayı. Her düşey doğru bir $T_q^*S^1$ kotanjant uzayıdır. $H = 1$ ayırıcı eğrisi, tepedeki durgun durumdan iki kez geçer. İçindeki boyalı salınımların alanı $16$'dır; dönmeler silindirin etrafını dolaşır.
 :::
 
-::: proposition prop:hmec-coordinates (Koordinatsız Hamilton denklemleri)
+::: proposition prop:hmec-coordinates (Koordinatsız Hamilton denklemleri) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 1. $T^*Q$'nun her doğal haritasında, $z' = X_H(z)$'nin çözümleri @eq:hmec-hamilton Hamilton denklemlerinin çözümleridir. Demek ki bu denklemler bütün doğal haritalarda aynı biçimdedir.
 2. $F \colon P \to P'$, faz uzayları arasında $F^*\omega' = \omega$ olan bir difeomorfizma ve $H'$, $P'$ üzerinde bir fonksiyon olsun. O zaman $F$, $H' \circ F$'nin hareketlerini $H'$'nün hareketlerine taşır.
 :::

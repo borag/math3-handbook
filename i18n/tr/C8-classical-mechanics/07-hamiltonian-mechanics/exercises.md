@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/exercises.md
-source_hash: "51a60719"
+source_hash: "fdf6dfd7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -84,4 +84,7 @@ $(0, 1.4)$ merkezli, $0.5$ yarıçaplı çemberin $2000$ noktasını $q' = p$, $
 
 ::: exercise exr:hmec-lean {level=2 lean=true}
 Mathlib'de `Matrix.symplecticGroup` grubu, $AJA^{\mathsf T} = J$ olan $A$ matrislerinden oluşur. Böyle bir gerçek matrisin determinantının tersinir eleman olduğunu Lean'de ispatlayın. $A^{\mathsf T}JA = J$ olan $2 \times 2$ matrisler için determinantın $1$ olduğunu ispatlayın.
+:::
+
+::: lean exr:hmec-lean
 :::

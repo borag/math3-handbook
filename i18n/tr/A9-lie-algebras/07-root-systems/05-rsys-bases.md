@@ -1,7 +1,7 @@
 ---
 title: "Tabanlar"
 source: content/A9-lie-algebras/07-root-systems/05-rsys-bases.md
-source_hash: "42f237cc"
+source_hash: "4fa4242f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ $P$ ve $M$'nin ortak elemanı olmadığından $(v, v) = \sum_{\alpha \in P}\sum_
 
 ## Tabanlar vardır
 
-::: theorem thm:rsys-base-exists (Düzenli vektörlerden tabanlar)
+::: theorem thm:rsys-base-exists (Düzenli vektörlerden tabanlar) {lean="none: this library has only the existence of a base, not that the bases are the sets Δ(γ) of the regular vectors γ"}
 $\Phi$, $E$'de bir kök sistemi olsun.
 
 1. $\gamma \in E$ düzenli ise $\Delta(\gamma)$, $\Phi$'nin bir tabanıdır ve bu tabanın pozitif köklerinin kümesi $\Phi^+(\gamma)$'dır.
@@ -89,9 +89,6 @@ $\Phi$, $E$'de bir kök sistemi olsun.
 2. $\Delta$, pozitif kökleri $\Phi^+$ olan bir kök sistemi tabanı olsun. $\Delta$, $E$ vektör uzayının bir tabanı olduğundan $E \to \mathbb{R}^\ell$, $v \mapsto ((v, \alpha))_{\alpha \in \Delta}$ doğrusal dönüşümü birebirdir: vektör uzayının bir tabanına ortogonal olan bir vektör $0$'dır. Boyutlar eşittir, dolayısıyla dönüşüm birebir örtendir. Demek ki öyle bir $\gamma \in E$ vardır ki her $\alpha \in \Delta$ için $(\gamma, \alpha) = 1$ olur. Bir $\beta = \sum k_\alpha\alpha$ kökü için $(\beta, \gamma) = \sum k_\alpha$ elde ederiz. Bu, $\beta \in \Phi^+$ ise pozitif, $\beta \in \Phi^-$ ise negatif bir tam sayıdır. Demek ki $\gamma$ düzenlidir ve $\Phi^+(\gamma) = \Phi^+$'dır.
 
 $\alpha \in \Delta$ olsun. $\beta_1, \beta_2 \in \Phi^+(\gamma)$ olmak üzere $\alpha = \beta_1 + \beta_2$ ise $1 = (\alpha, \gamma) = (\beta_1, \gamma) + (\beta_2, \gamma) \geq 2$'dir; bu bir çelişkidir. Demek ki $\alpha \in \Delta(\gamma)$ ve $\Delta \subseteq \Delta(\gamma)$'dır. 1. maddeye göre her iki küme $\Phi$'nin tabanıdır, dolayısıyla ikisinin de $\ell$ elemanı vardır. Demek ki $\Delta = \Delta(\gamma)$'dır.
-:::
-
-::: lean thm:rsys-base-exists
 :::
 
 İspat (R4)'ü, iki kökün farkının bir kök olması gereken @lem:rsys-obtuse içinde kullanır. (R2) aynı yerde, @prop:rsys-pairs aracılığıyla girer. (R3) iki kez girer: $-\alpha \in \Phi$ verir ve @cor:rsys-difference ispatında kullanılır. (R1)'deki germe koşulu (B1)'i verir.

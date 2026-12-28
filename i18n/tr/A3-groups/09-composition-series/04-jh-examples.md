@@ -1,7 +1,7 @@
 ---
 title: Bilinen grupların bileşim çarpanları
 source: content/A3-groups/09-composition-series/04-jh-examples.md
-source_hash: "a260035c"
+source_hash: "2a1d3a39"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ biçiminde, $|G_i| = p^{n-i}$ olan normal alt grupları vardır. Özellikle $G$'
 
 ::: proof
 $n$ üzerinden tümevarım kullanırız. $n = 0$ için ispatlanacak bir şey yoktur. $n \geq 1$ olsun. $Z(G)$ merkezinin birden fazla elemanı vardır (@prop:act-p-group-center) ve mertebesi $p$'nin bir kuvvetidir, bu yüzden Cauchy teoremine (@thm:act-cauchy) göre mertebesi $p$ olan bir $z$ elemanı vardır. $N = \langle z \rangle$ alt grubu $G$ içinde normaldir, çünkü $z$ her elemanla değişmelidir. $G/N$ bölüm grubunun mertebesi $p^{n-1}$'dir. Tümevarım hipotezine göre $|Q_i| = p^{n-1-i}$ olan $G/N = Q_0 \supseteq \dots \supseteq Q_{n-1} = \{N\}$ normal alt grupları vardır. Karşılık teoremine göre, $N$'yi içeren ve $G$ içinde normal olan bir $G_i$ alt grubu için $Q_i = G_i/N$ olur ve $|G_i| = p \cdot |Q_i| = p^{n-i}$ bulunur. $G_n = \{e\}$ alın. Her çarpanın mertebesi $p$'dir, yani $\mathbb{Z}/p$'dir ve bu basittir.
+:::
+
+::: lean prop:jh-p-group-series
 :::
 
 Mertebesi 8 olan $D_4$ için ispat, merkez olan $\langle r^2 \rangle$'den başlar ve @fig:jh-p-group-series içindeki seriyi verebilir. Üç adımın hepsi yalnızca kendinden önceki terimde değil, $D_4$ içinde de normaldir.

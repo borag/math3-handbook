@@ -1,7 +1,7 @@
 ---
 title: "Poisson parantezleri"
 source: content/C8-classical-mechanics/08-canonical-transformations/02-cano-poisson.md
-source_hash: "80ac6a9a"
+source_hash: "47df2f11"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $(N, \omega)$ bir simplektik manifold, örneğin $T^*Q$ olsun. $N$ üzerindeki h
 
 ## Tanım ve kurallar
 
-::: definition def:cano-poisson-bracket (Poisson parantezi)
+::: definition def:cano-poisson-bracket (Poisson parantezi) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $N$ üzerindeki iki pürüzsüz $f$ ve $g$ fonksiyonunun **Poisson parantezi** (Poisson bracket) şu pürüzsüz fonksiyondur:
 $$ \{f, g\} = \omega(X_f, X_g) . $$ {#eq:cano-bracket}
 :::
@@ -23,7 +23,7 @@ $$ \{f, g\} = \sum_{i = 1}^n \Bigl( \frac{\partial f}{\partial q^i}\frac{\partia
 $$ \{q^i, q^j\} = 0 , \qquad \{p_i, p_j\} = 0 , \qquad \{q^i, p_j\} = \delta^i_j . $$ {#eq:cano-canonical-brackets}
 [@landau1976, §42] gibi bazı kitaplar zıt işareti kullanır.
 
-::: proposition prop:cano-bracket-rules (Parantez kuralları)
+::: proposition prop:cano-bracket-rules (Parantez kuralları) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $N$ üzerindeki pürüzsüz $f, g, h$ fonksiyonları için:
 
 1. parantez $\mathbb{R}$ üzerinde çift doğrusaldır ve $\{g, f\} = -\{f, g\}$'dir;
@@ -67,7 +67,7 @@ Pürüzsüz fonksiyonlar için hata kesin aritmetikte $O(d^2)$'dir; yuvarlama is
 
 ## Alanların parantezi
 
-::: proposition prop:cano-bracket-fields (Hamilton alanlarının parantezleri)
+::: proposition prop:cano-bracket-fields (Hamilton alanlarının parantezleri) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $N$ üzerindeki pürüzsüz $f$ ve $g$ fonksiyonları için
 $$ [X_f, X_g] = -X_{\{f, g\}} . $$ {#eq:cano-bracket-fields}
 :::
@@ -91,7 +91,7 @@ $f = \frac12p^2$ ve $g = -\cos q$ için $(1, 0.8)$ noktasından başlayan dört 
 
 ## Jacobi özdeşliği
 
-::: theorem thm:cano-jacobi-identity (Jacobi özdeşliği)
+::: theorem thm:cano-jacobi-identity (Jacobi özdeşliği) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 $N$ üzerindeki pürüzsüz $f, g, h$ fonksiyonları için
 $$ \{f, \{g, h\}\} + \{g, \{h, f\}\} + \{h, \{f, g\}\} = 0 . $$ {#eq:cano-jacobi}
 :::

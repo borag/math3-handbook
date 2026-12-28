@@ -1,7 +1,7 @@
 ---
 title: "6'yı çarpanlara ayırmanın iki yolu"
 source: content/A7-commutative-algebra/10-valuations-dedekind/01-dede-opening.md
-source_hash: "974612a2"
+source_hash: "a478793e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ burada dört çarpan da indirgenemezdir ve $2$ ile $3$'ün hiçbiri $1 \pm \sqrt
 ## Dört ideal çarpanı
 
 $P = (2, 1 + \sqrt{-5})$, $Q = (3, 1 + \sqrt{-5})$ ve $Q' = (3, 1 - \sqrt{-5})$ olsun. Sayı kümeleri olarak bunlar şöyledir (A4, @exr:ufd-3-sqrt-minus-five):
-$$ P = \{a + b\sqrt{-5} : a \equiv b \bmod 2\}, \quad Q = \{a + b\sqrt{-5} : a \equiv b \bmod 3\}, \quad Q' = \{a + b\sqrt{-5} : a \equiv -b \bmod 3\} . $$
+$$ P = \{a + b\sqrt{-5} : a \equiv b \bmod 2\}, \;\; Q = \{a + b\sqrt{-5} : a \equiv b \bmod 3\}, \;\; Q' = \{a + b\sqrt{-5} : a \equiv -b \bmod 3\} . $$
 $A$ içindeki indeksleri $2$, $3$ ve $3$'tür. Demek ki bölüm halkaları $\mathbb{F}_2$, $\mathbb{F}_3$ ve $\mathbb{F}_3$ cisimleridir ve üç ideal de maksimaldir. A4, @ex:ufd-ideal-factorization gereğince şu olur:
 $$ (2) = P^2, \qquad (3) = QQ', \qquad (1 + \sqrt{-5}) = PQ, \qquad (1 - \sqrt{-5}) = PQ' . $$ {#eq:dede-four-products}
 @eq:dede-six eşitliğinin iki tarafı da aynı ideal çarpımını, $(6) = P^2QQ'$'yü verir. Yalnızca onu iki biçimde, $(P^2)(QQ')$ ve $(PQ)(PQ')$ olarak gruplar. $P$, $Q$, $Q'$'nün hiçbiri esas değildir. $P$'nin bir üretecinin normu $N(2) = 4$'ü ve $N(1 + \sqrt{-5}) = 6$'yı bölerdi. $Q$ ve $Q'$ için ise $N(3) = 9$'u ve $6$'yı bölerdi. Bu norm $1$ değildir, çünkü idealler $A$ değildir. Demek ki $2$ ya da $3$ olurdu, oysa $A$'nın hiçbir elemanının $a^2 + 5b^2$ normu $2$'ye ya da $3$'e eşit değildir. Dolayısıyla üçünden hiçbiri sayıların bir çarpanlara ayrılışında görünemez.

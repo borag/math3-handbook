@@ -1,7 +1,7 @@
 ---
 title: "Hızlardan momentumlara"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/01-hmec-opening.md
-source_hash: "4e61fadb"
+source_hash: "631c03a3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Lagrange denklemleri $\frac{d}{dt}(\partial L/\partial v^i) = \partial L/\partia
 
 $L$, $n$ boyutlu bir $Q$ manifoldu üzerinde bir [[lagrangian-function|Lagranjiyen]] olsun (@def:lagm-lagrangian). $T_qQ$ teğet uzayı üzerinde $v \mapsto L(q, v)$, bir vektör uzayı üzerinde pürüzsüz bir fonksiyondur. $v$'deki türevi doğrusal bir $T_qQ \to \mathbb{R}$ dönüşümü, yani @def:tgt-cotangent-space tanımındaki $T_q^*Q$ [[cotangent-bundle|kotanjant uzayının]] bir elemanıdır.
 
-::: definition def:hmec-legendre-map (Legendre dönüşümü)
+::: definition def:hmec-legendre-map (Legendre dönüşümü) {lean="none: math3-lean has this definition for a configuration space that is an open set of a vector space, not yet for every manifold"}
 $Q$ üzerindeki bir $L$ Lagranjiyeninin **Legendre dönüşümü** (Legendre map), şöyle tanımlanan $\mathbb{F}L \colon TQ \to T^*Q$ dönüşümüdür:
 $$ \mathbb{F}L(q, v)(w) = \frac{d}{ds}L(q, v + sw)\Big|_{s = 0} , \qquad v, w \in T_qQ . $$ {#eq:hmec-legendre-map}
 $p = \mathbb{F}L(q, v)$ kovektörüne $(q, v)$'deki **eşlenik momentum** (conjugate momentum) denir. Bir doğal haritada bileşenleri şunlardır:
@@ -31,7 +31,7 @@ Düzlemde kütlesi $m$ olan serbest bir nokta için $L = \frac12m(r'^2 + r^2\the
 $(q, v)$ yerine $(q, p)$ kullanmak için geri dönebilmemiz gerekir. Bir doğal haritada $W = (\partial^2L/\partial v^i\partial v^j)$, @prop:lagm-second-order-field önermesindeki matris olsun. $\mathbb{F}L$'nin $(q, v)$ ve $(q, p)$ koordinatlarındaki türevi şudur:
 $$ \begin{pmatrix} I & 0 \\ * & W \end{pmatrix} , \qquad \text{determinantı şudur:} \quad \det W . $$ {#eq:hmec-fl-derivative}
 
-::: definition def:hmec-hyperregular (Düzenli ve hiperdüzenli Lagranjiyenler)
+::: definition def:hmec-hyperregular (Düzenli ve hiperdüzenli Lagranjiyenler) {lean="none: math3-lean has this definition for a configuration space that is an open set of a vector space, not yet for every manifold"}
 $W$, $TQ$'nun her noktasında tersinirse $Q$ üzerindeki $L$ Lagranjiyenine düzenli denir. $\mathbb{F}L \colon TQ \to T^*Q$ bir difeomorfizma ise $L$'ye **hiperdüzenli Lagranjiyen** (hyperregular Lagrangian) denir. $L$, $t$'ye bağlıysa bunun her anda geçerli olması gerekir.
 :::
 
@@ -45,7 +45,7 @@ $W$, $TQ$'nun her noktasında tersinirse $Q$ üzerindeki $L$ Lagranjiyenine düz
 
 Mekaniğin bir sisteminde kinetik enerji bir [[riemannian-metric|Riemann metriğidir]] ve her şey yolundadır.
 
-::: proposition prop:hmec-natural-legendre (Bir doğal sistemin Legendre dönüşümü)
+::: proposition prop:hmec-natural-legendre (Bir doğal sistemin Legendre dönüşümü) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 $L = \frac12\langle v, v\rangle_q - U(q)$, bir [[natural-mechanical-system|doğal mekanik sistemin]] Lagranjiyeni olsun. O zaman $L$ hiperdüzenlidir ve
 $$ \mathbb{F}L(q, v) = \langle v, \cdot\,\rangle_q . $$
 Bir doğal haritada $p = W(q)v$'dir; burada $W(q) = (g_{ij}(q))$ metriğin matrisidir. Demek ki $\mathbb{F}L$, her teğet uzayda, metriğin verdiği $T_qQ \to T_q^*Q$ doğrusal izomorfizmasıdır.

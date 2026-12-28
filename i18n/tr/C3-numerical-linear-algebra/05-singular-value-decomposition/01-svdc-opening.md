@@ -1,7 +1,7 @@
 ---
 title: Rankın bir resmi
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/01-svdc-opening.md
-source_hash: "a1959a6d"
+source_hash: "119ab856"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bulanık bir fotoğraf, bir matrisin içinden bakılan keskin bir fotoğraftır.
 $$ b = A x , \qquad a_{ij} = \frac{1}{s \sqrt{2 \pi}} \exp\Bigl( -\frac{(i - j)^{2}}{2 s^{2}} \Bigr) , \qquad s = 3 . $$ {#eq:svdc-blur}
 `Blur(64, 3)` fonksiyonu bu matrisi oluşturur. Matris simetrik ve pozitif tanımlıdır, bu yüzden kesin aritmetikte rankı 64'tür. @fig:svdc-opening içindeki resim, matrisin çift duyarlıkta hesaplanan tekil değerlerini gösterir.
 
-En büyük değer $\sigma_1 = 0.9903$'tür. $\sigma_{30}$'dan itibaren her değer bir öncekinden küçüktür; öncekinin sonrakine oranı yaklaşık 1.8'den neredeyse 4'e kadar büyür. $\sigma_{61} \approx 2 \cdot 10^{-16}$ civarında düşüş durur ve son değerler $5 \cdot 10^{-17}$ civarında düzleşir. Hesaplanan değerler yuvarlama düzeyine ulaşmıştır: matrisin elemanlarında bir yuvarlama hatası büyüklüğünde bir değişiklik, bunlardan bazılarını $\%10$ ya da daha fazla oynatır.
+En büyük değer $\sigma_1 = 0.9903$'tür. $\sigma_{30}$'dan itibaren her değer bir öncekinden küçüktür; öncekinin sonrakine oranı yaklaşık 1.8'den neredeyse 4'e kadar büyür. $\sigma_{61} \approx 2 \cdot 10^{-16}$ civarında düşüş durur ve son değerler $5 \cdot 10^{-17}$ civarında düzleşir. Hesaplanan değerler yuvarlama düzeyine ulaşmıştır: matrisin elemanlarında bir yuvarlama hatası büyüklüğünde bir değişiklik, bunlardan bazılarını yüzde birkaç ya da daha fazla oynatır.
 
 Peki bu matrisin rankı nedir? Üç cevap makuldür.
 

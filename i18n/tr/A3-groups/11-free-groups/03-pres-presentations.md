@@ -1,7 +1,7 @@
 ---
 title: Sunumlar
 source: content/A3-groups/11-free-groups/03-pres-presentations.md
-source_hash: "33c9a90d"
+source_hash: "0d1da98a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,12 +20,18 @@ $G$, $T$ ile üretilen bir grup olsun ve $\varphi : F(T) \to G$, @prop:pres-ever
 $R$, bir $F$ grubunun alt kümesi olsun. $R$ kümesinin $F$ içindeki **normal kapanış**ı (normal closure), $g \in F$ ve $r \in R$ için bütün $g r g^{-1}$ eşleniklerinin ürettiği alt gruptur. Bunu $\langle\langle R \rangle\rangle$ ile yazarız.
 :::
 
+::: lean def:pres-normal-closure
+:::
+
 ::: proposition prop:pres-normal-closure (En küçük normal alt grup)
 $\langle\langle R \rangle\rangle$, $F$ grubunun $R$ kümesini içeren bir normal alt grubudur ve $F$ grubunun $R$ kümesini içeren her normal alt grubunun içinde yer alır.
 :::
 
 ::: proof
 $\langle\langle R \rangle\rangle$ grubunun bir elemanı, $c_i = g_i r_i^{\pm 1} g_i^{-1}$ eşleniklerinin $c_1 \cdots c_m$ çarpımıdır. $h \in F$ için $h c_1 \cdots c_m h^{-1}$ elemanı $(h c_1 h^{-1}) \cdots (h c_m h^{-1})$ çarpımına eşittir ve her $h c_i h^{-1} = (h g_i) r_i^{\pm 1} (h g_i)^{-1}$ yine bir eşleniktir. Demek ki $\langle\langle R \rangle\rangle$ normaldir. Her $r = e r e^{-1}$ elemanını içerir. $R$ kümesini içeren bir $N$ normal alt grubu her $g r g^{-1}$ elemanını içerir, dolayısıyla bunların ürettiği alt grubu da içerir.
+:::
+
+::: lean prop:pres-normal-closure
 :::
 
 ## Sunumlar
@@ -36,8 +42,14 @@ $$ \langle S \mid R \rangle = F(S) / \langle\langle R \rangle\rangle . $$
 $G \cong \langle S \mid R \rangle$ olduğunda $G$ grubunun sunumu $\langle S \mid R \rangle$'dir. $S$ ve $R$ sonlu ise sunum sonludur.
 :::
 
+::: lean def:pres-presentation
+:::
+
 ::: definition def:pres-relator (Bağıntı sözcükleri ve bağıntılar)
 $\langle S \mid R \rangle$ sunumunda $R$ kümesinin elemanlarına **bağıntı sözcüğü** (relator) denir. İki kelime arasındaki $u = v$ bağıntısı, $u v^{-1}$ bağıntı sözcüğü anlamına gelir. Hangisi daha kısaysa sunumu bağıntılarla ya da bağıntı sözcükleriyle yazarız.
+:::
+
+::: lean def:pres-relator
 :::
 
 Yani $\langle r, s \mid r^4, s^2, (sr)^2 \rangle$ ile $\langle r, s \mid r^4 = s^2 = e, srs = r^{-1} \rangle$ aynı sunumdur, çünkü $srsr = e$ ve $srs = r^{-1}$ aynı şeyi söyler. $s \in S$ elemanlarının $\langle S \mid R \rangle$ içindeki görüntülerini aynı harflerle yazarız. $\langle S \mid R \rangle$ içinde her bağıntı sözcüğü $e$'ye eşittir ve bir kelime ancak ve ancak $F(S)$ içinde bağıntı sözcüklerinin ve terslerinin eşleniklerinin çarpımıysa $e$'ye eşittir.
@@ -56,9 +68,12 @@ $P = \langle S \mid R \rangle$ olsun, $G$ bir grup olsun ve $f : S \to G$ bir fo
 $\varphi$ dönüşümünün çekirdeği $R$ kümesini içeren bir normal alt gruptur, bu yüzden @prop:pres-normal-closure gereğince $\langle\langle R \rangle\rangle$ grubunu içerir. @prop:hom-universal gereğince $\varphi$, tek bir $\bar\varphi : P \to G$ homomorfizması üzerinden çarpanlara ayrılır. $\bar\varphi$ dönüşümünün görüntüsü, $\varphi$ dönüşümünün görüntüsüdür, yani $f(S)$ ile üretilen alt gruptur.
 :::
 
+::: lean thm:pres-dyck
+:::
+
 Bir $G$ grubunun $\langle S \mid R \rangle$ sunumuna sahip olduğunu göstermek için genellikle iki şey yaparsınız. Önce $G$ grubunun üreteçlerinin bağıntı sözcüklerini sağladığını kontrol edersiniz. Böylece von Dyck, $P \to G$ örten dönüşümünü verir ve $|P| \geq |G|$ olur. Sonra bağıntı sözcüklerini kullanarak $P$ grubunun her elemanının $|G|$ biçimden birine sahip olduğunu gösterirsiniz. Böylece $|P| \leq |G|$ olur. Sonlu $G$ için örten dönüşüm bu durumda birebir örtendir.
 
-::: proposition prop:pres-dihedral (Dihedral grubun bir sunumu)
+::: proposition prop:pres-dihedral (Dihedral grubun bir sunumu) {lean="none: Lean shows only that the group with this presentation maps onto D_n. That this map is an isomorphism is not proved"}
 $n \geq 3$ için
 $$ D_n \cong \langle r, s \mid r^n, s^2, (sr)^2 \rangle . $$ {#eq:pres-dihedral}
 :::
@@ -85,6 +100,9 @@ $\mathbb{Z}^2 \cong \langle a, b \mid a b a^{-1} b^{-1} \rangle$.
 
 ::: proof
 $P$ sunumla verilen grup olsun. $(1, 0)$ ve $(0, 1)$ değişmeli olduğundan von Dyck, $a \mapsto (1, 0)$ ve $b \mapsto (0, 1)$ olan örten bir $\bar\varphi : P \to \mathbb{Z}^2$ homomorfizması verir. $P$ içinde üreteçler değişmelidir, bu yüzden her eleman $i, j \in \mathbb{Z}$ için $a^i b^j$ biçiminde yazılabilir. O zaman $\bar\varphi(a^i b^j) = (i, j)$ olur ve $\bar\varphi$ birebirdir.
+:::
+
+::: lean prop:pres-z2
 :::
 
 Bağıntı sözcükleri eklemek bölüm grupları verir. $\langle a, b \mid a^3, b^3, a b a^{-1} b^{-1} \rangle$ grubu, $(3, 0)$ ve $(0, 3)$ elemanları aşikâr yapılmış $\mathbb{Z}^2$ grubudur, yani $\mathbb{Z}/3 \times \mathbb{Z}/3$ grubudur. Cayley çizgesi katlanmış ızgaradır: $(i, j)$ köşesi $(i \bmod 3, j \bmod 3)$ olur, @fig:pres-cayley-quotient içindeki gibi. $a^3$ okuyan bir yürüyüş katlanmayı bir kez dolanır.

@@ -1,7 +1,7 @@
 ---
 title: Bir problemin koşulu
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/04-cond-problems.md
-source_hash: "7eb006b5"
+source_hash: "22671be6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,13 +29,16 @@ $$ \frac{\lVert A \Delta x \rVert / \lVert Ax \rVert}{\lVert \Delta x \rVert / \
 $\Delta x \ne 0$ üzerinden supremumu, her büyüklükteki değişim için $\lVert A \rVert \, \lVert x \rVert / \lVert Ax \rVert$ olur; dolayısıyla @eq:flp-kappa içindeki limit bu değerdir. $\lVert x \rVert = \lVert A^{-1} A x \rVert \le \lVert A^{-1} \rVert \, \lVert Ax \rVert$ olduğundan değer en çok $\kappa(A)$ kadardır. $w = Ax$ için $\lVert A^{-1} w \rVert = \lVert A^{-1} \rVert \, \lVert w \rVert$ olduğunda eşitlik sağlanır. @eq:cond-operator-norm içindeki maksimuma ulaşıldığı için böyle bir $w \ne 0$ vardır. 2. madde, $A^{-1}$ matrisi için 1. maddedir, çünkü $\kappa(A^{-1}) = \kappa(A)$.
 :::
 
+::: lean prop:cond-matvec
+:::
+
 Demek ki aynı $\kappa(A)$ sayısı hem çarpımın hem de çözümün koşulunu sınırlar. Ancak verilen bir $x$ ya da $b$ için problem çok daha iyi koşullu olabilir. @fig:cond-opening içindeki matris ve $b = (1, 1)$ için çözüm $x = (1, 0)$'dır ve 2. maddenin koşul sayısı $\lVert A^{-1} \rVert_\infty = (2 + \delta)/\delta$ olur; orada bulduğumuz gibi bu, $\kappa_\infty(A)$'nın yarısıdır.
 
 ## Ters
 
 $A \mapsto A^{-1}$ dönüşümü doğrusal değildir ama koşul sayısı aynıdır.
 
-::: proposition prop:cond-inverse-condition (Tersin koşulu)
+::: proposition prop:cond-inverse-condition (Tersin koşulu) {lean="none: Mathlib has no relative condition number of a map, and the norm of the derivative of inversion needs the rank one maps of the text in every operator norm"}
 $A \mapsto A^{-1}$ dönüşümünün, $A$ ve $A^{-1}$ değişimleri operatör normuyla ölçülerek bulunan bağıl koşul sayısı $\kappa(A)$ değeridir.
 :::
 
@@ -73,6 +76,9 @@ $$ (A + \Delta A)(cx) = c \big( w - \varepsilon \lVert A \rVert \, w \, y^* x \b
 Bu, $c = (1 + \varepsilon)/(1 - \varepsilon \kappa(A))$ için $b + \Delta b = (1 + \varepsilon) w$ değerine eşittir. Böylece $\Delta x = (c - 1) x$ olur ve şunu buluruz:
 $$ \frac{\lVert \Delta x \rVert}{\lVert x \rVert} = c - 1 = \frac{\varepsilon (\kappa(A) + 1)}{1 - \varepsilon \kappa(A)} . $$
 Burada $\lVert A^{-1} \rVert \, \lVert b \rVert / \lVert x \rVert = 1$ olduğundan bu, @eq:cond-perturbation içindeki ilk sınırdır.
+:::
+
+::: lean thm:cond-perturbation
 :::
 
 İkinci sınır, $\lVert E \rVert / \lVert A \rVert$ ve $\lVert e \rVert / \lVert b \rVert$ değerlerinin ikisinin de en çok $\varepsilon$ olduğu durumda A2'nin sınırıdır. Birinci sınır daha keskindir. İki terimi iki hata kaynağını ayırır: $\kappa(A)$, $A$'nın değişiminden gelir; @prop:cond-matvec içindeki 2. maddenin koşul sayısı olan $\lVert A^{-1} \rVert \, \lVert b \rVert / \lVert x \rVert$ ise $b$'nin değişiminden gelir. Yalnızca $b$ değiştiğinde birinci terim yoktur.

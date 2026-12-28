@@ -1,7 +1,7 @@
 ---
 title: Çok sayıda alt uzayın direkt toplamı
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/01-inv-direct-sums.md
-source_hash: "af4e5e79"
+source_hash: "3edf7361"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $V_1, \dots, V_k$, $V$'nin alt uzayları olsun. Bunların $V_1 + \dots + V_k$ to
 
 Toplam bir alt uzaydır: $0 = 0 + \dots + 0$ vektörünü içerir ve bu biçimdeki vektörlerin toplamları ve katları aynı biçimdedir. $k = 2$ için tanım, A1'deki direkt toplamdır. Sıradaki teorem bir toplamı test etmek için beş yol verir. Üçüncüsü, A1'deki testin her seferinde tek bir alt uzaya uygulanmış hâlidir.
 
-::: theorem thm:inv-direct-sum-many (Direkt toplam için testler)
+::: theorem thm:inv-direct-sum-many (Direkt toplam için testler) {lean="none: this library has the tests 1 and 2 for a family and the dimension test only for two subspaces, not the third test"}
 $V_1, \dots, V_k$, $V$'nin alt uzayları olsun ve $S = V_1 + \dots + V_k$ olsun. Şu ifadeler denktir:
 
 1. toplam direkttir;
@@ -38,9 +38,6 @@ Her $V_j$ sonlu boyutlu olduğunda şunlar da bunlara denktir:
 2'den 5 çıkar: uç uca eklenmiş liste $S$'yi gerer, çünkü her $v_j$, $\mathcal{B}_j$'nin bir bileşimidir. Uç uca eklenmiş listenin $0$ olan bir bileşimini alalım ve $w_j$ de bu bileşimin $\mathcal{B}_j$ vektörleriyle oluşan kısmı olsun. O zaman $w_j$, $V_j$ içinde olmak üzere $w_1 + \dots + w_k = 0$ olur, dolayısıyla madde 2 gereğince her $w_j = 0$ olur. $\mathcal{B}_j$ listesi bağımsızdır, bu yüzden $w_j$'nin ağırlıkları $0$'dır. 5'ten 2 çıkar: $v_1 + \dots + v_k = 0$ ise her $v_j$'yi $\mathcal{B}_j$ tabanında yazın. Bu, eklenmiş listenin $0$ olan bir bileşimidir, dolayısıyla bütün ağırlıkları $0$'dır ve her $v_j = 0$ olur.
 
 5 ve 4: eklenmiş liste $S$'yi gerer ve $\dim V_1 + \dots + \dim V_k$ vektör içerir. $S$'yi geren bir liste, ancak ve ancak uzunluğu $\dim S$ ise bir tabandır (A1, @thm:basis-exists ve @cor:n-vectors-basis). Yani 5, ancak ve ancak 4 doğruysa doğrudur.
-:::
-
-::: lean thm:inv-direct-sum-many
 :::
 
 ::: example ex:inv-three-lines-direct (Uzayda üç doğru)

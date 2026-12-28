@@ -1,7 +1,7 @@
 ---
 title: Basitlik
 source: content/A3-groups/06-symmetric-alternating/06-alt-simplicity.md
-source_hash: "25f984ee"
+source_hash: "4b871450"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $G$ grubunun bir normal alt grubu $N$, $G$'yi daha küçük $N$ ve $G/N$ gruplar
 
 ::: definition def:alt-simple-group (Basit grup)
 Normal alt grupları yalnızca $\{e\}$ ve $G$ olan $G \neq \{e\}$ grubuna **basit grup** (simple group) denir.
+:::
+
+::: lean def:alt-simple-group
 :::
 
 Mertebesi asal olan bir grup basittir, çünkü Lagrange teoremine göre alt grupları yalnızca $\{e\}$ ve grubun kendisidir. Tersine, bir değişmeli grupta her alt grup normaldir. Bu yüzden basit bir değişmeli grubun $\{e\}$ ve kendisinden başka alt grubu yoktur ve grup mertebesi asal olan devirli bir gruptur. $A_2 = \{e\}$, $A_3$ ve $A_4$ grupları aşağıdaki teoreme karşı örnek değildir: $A_2$ aşikârdır, $A_3$ mertebesi 3 olan devirli ve basit bir gruptur, $A_4$'ün ise mertebesi 4 olan normal bir alt grubu $V$ vardır (@ex:alt-classes-a4).
@@ -26,6 +29,9 @@ Mertebesi 60 olan $A_5$ alterne grubu basittir.
 $N$, $A_5$'in bir normal alt grubu olsun. $N$, $A_5$'in sınıflarının birleşimidir ve $\{e\}$ sınıfını içerir. @eq:alt-a5-classes gereğince $|N|$, 1 ile $15$, $20$, $12$, $12$ sayılarından bazılarının toplamıdır. Olası toplamlar şunlardır:
 $$ 1,\ 13,\ 16,\ 21,\ 25,\ 28,\ 33,\ 36,\ 40,\ 45,\ 48,\ 60 . $$
 Lagrange teoremine göre $|N|$, 60'ı böler. 60'ın bölenleri $1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60$'tır. İki listenin ortak elemanları yalnızca $1$ ve $60$'tır (@fig:alt-a5-class-sums). Demek ki $N = \{e\}$ ya da $N = A_5$.
+:::
+
+::: lean thm:alt-a5-simple
 :::
 
 ::: figure fig:alt-a5-class-sums {fig=a3-alt-a5-class-sums width=1.0}
@@ -60,6 +66,9 @@ $n \geq 5$ olsun. Herhangi iki 3-devir $A_n$ içinde eşleniktir.
 $\tau$ ve $\rho$ iki 3-devir olsun. @thm:alt-conjugacy gereğince $\sigma\tau\sigma^{-1} = \rho$ olacak biçimde $\sigma \in S_n$ vardır. $\sigma$ çift ise işimiz biter. $\sigma$ tek permütasyon ise $\tau$'nun desteği dışında iki nokta $d, e$ seçin; $n \geq 5$ olduğu için bu mümkündür. $(d\ e)$ transpozisyonu $\tau$ ile değişmelidir, bu yüzden $\sigma' = \sigma(d\ e)$ çifttir ve $\sigma'\tau\sigma'^{-1} = \sigma\tau\sigma^{-1} = \rho$ olur.
 :::
 
+::: lean lem:alt-three-cycles-conjugate
+:::
+
 ::: theorem thm:alt-an-simple ($A_n$ basittir)
 $n \geq 5$ için $A_n$ alterne grubu basittir.
 :::
@@ -77,6 +86,9 @@ Tek bir araç kullanırız. $\sigma \in N$ ve $\rho \in A_n$ ise $\rho\sigma\rho
 Her durumda $N$ bir 3-devir içerir.
 :::
 
+::: lean thm:alt-an-simple
+:::
+
 1\. ve 4. durumlar kısa hesaplardır. 1. durumda $\sigma = (1\ 2\ 3\ 4\ a_5 \dots a_k)\tau$ yazın; burada $\tau$ diğer devirlerdir ve $1, 2, 3, 4$ noktalarına dokunmaz. O zaman @eq:alt-relabel gereğince $\rho\sigma\rho^{-1} = (2\ 3\ 1\ 4\ a_5 \dots a_k)\tau$ olur ve bunun $\sigma^{-1}$ ile çarpımı $1, 2, 4$ dışındaki her noktayı sabit tutar. @exr:alt-compute dört durumun hepsini bir programla kontrol etmenizi ister.
 
 Teorem aynı zamanda $S_n$'nin normal alt gruplarını da verir.
@@ -89,6 +101,9 @@ $n \geq 5$ için $S_n$'nin normal alt grupları yalnızca $\{e\}$, $A_n$ ve $S_n
 $N$, $S_n$ içinde normal olsun. O zaman $N \cap A_n$, $A_n$ içinde normaldir, dolayısıyla $\{e\}$ ya da $A_n$'dir. $N \cap A_n = A_n$ ise $A_n \subseteq N$ olur ve $A_n$'nin indeksi 2 olduğu için $N = A_n$ ya da $N = S_n$ olur.
 
 $N \cap A_n = \{e\}$ ise işaret $N$ üzerinde birebirdir, dolayısıyla $|N| \leq 2$ olur. $N = \{e, t\}$ olsun. O zaman $t$'nin sınıfı $\{t\}$'dir, yani $t$, $S_n$'nin merkezindedir. Ama $n \geq 3$ için $S_n$'nin merkezi aşikârdır. $\sigma \neq e$ ise $b = \sigma(a) \neq a$ olacak biçimde bir $a$ ve $a, b$'den farklı üçüncü bir $c$ noktası seçin. O zaman @eq:alt-relabel gereğince $(b\ c)\sigma(b\ c)^{-1}$, $a$'yı $c$'ye gönderir, yani $\sigma$ değildir. Demek ki $N = \{e\}$.
+:::
+
+::: lean cor:alt-normal-sn
 :::
 
 ::: check chk:alt-simplicity

@@ -1,7 +1,7 @@
 ---
 title: İç direkt çarpımlar
 source: content/A3-groups/07-products/02-sdp-internal.md
-source_hash: "f7cfe23f"
+source_hash: "357e5eb2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,9 +14,13 @@ Yani $\mathbb{Z}/6$, içeriden bakınca $H \times K \cong \mathbb{Z}/3 \times \m
 
 ::: definition def:sdp-internal-direct (İç direkt çarpım)
 Aşağıdaki koşullar sağlanıyorsa $G$ grubuna, iki alt grubu $H$ ile $K$'nin **iç direkt çarpım**ı (internal direct product) denir:
+
 1. $H$ ve $K$, $G$ içinde normaldir,
 2. $H \cap K = \{e\}$ ve
 3. $HK = G$, yani $G$'nin her elemanı $h \in H$ ve $k \in K$ olmak üzere bir $hk$ çarpımıdır.
+:::
+
+::: lean def:sdp-internal-direct
 :::
 
 @def:sdp-direct-product ile verilen $G \times H$ direkt çarpımı, $G \times \{e\}$ ve $\{e\} \times H$ alt gruplarının iç direkt çarpımıdır. İkisi de normaldir, bunu @sec:sdp-external kısmında gördük, yalnızca $(e, e)$ noktasında kesişirler ve $(g, e)(e, h) = (g, h)$ olur. Aşağıdaki teorem bunun karşıtını verir.
@@ -29,6 +33,9 @@ $H$ ve $K$, $G$'nin $H \cap K = \{e\}$ olan normal alt grupları olsun. O zaman 
 $c = h k h^{-1} k^{-1}$ komütatörünü alın. Onu $c = (h k h^{-1}) k^{-1}$ diye gruplayın. $K$ normal olduğu için $h k h^{-1} \in K$ olur, dolayısıyla $c \in K$ olur. Şimdi onu $c = h (k h^{-1} k^{-1})$ diye gruplayın. $H$ normal olduğu için $k h^{-1} k^{-1} \in H$ olur, dolayısıyla $c \in H$ olur. Böylece $c \in H \cap K = \{e\}$ ve $hk = kh$ bulunur.
 :::
 
+::: lean lem:sdp-commute
+:::
+
 ::: theorem thm:sdp-internal-direct (İç ve dış direkt çarpımlar)
 $G$, $H$ ve $K$'nin iç direkt çarpımı olsun. O zaman
 $$ f \colon H \times K \to G, \qquad f(h, k) = hk $$
@@ -39,6 +46,9 @@ dönüşümü bir izomorfizmadır. $G$'nin her elemanı, $h \in H$ ve $k \in K$ 
 $f$ dönüşümü bir homomorfizmadır. @lem:sdp-commute gereğince $k_1$'i $h_2$'nin yanından geçirebiliriz:
 $$ f(h_1, k_1) f(h_2, k_2) = h_1 k_1 h_2 k_2 = h_1 h_2 k_1 k_2 = f(h_1 h_2, k_1 k_2) . $$
 $HK = G$ olduğu için dönüşüm örtendir. Çekirdeği, $hk = e$ olan ikililerin kümesidir, yani $h = k^{-1}$. Böyle bir eleman $H \cap K = \{e\}$ içinde yer alır, dolayısıyla $h = k = e$ olur ve $f$ birebirdir. Birebir örten bir homomorfizma bir izomorfizmadır. Çarpanların tekliği, $f$'nin birebir olmasıdır.
+:::
+
+::: lean thm:sdp-internal-direct
 :::
 
 Sonlu gruplarda üçüncü koşulun yerine bir sayım koyabiliriz. $H$ ve $K$ normal ve $H \cap K = \{e\}$ ise, çarpım formülü (@prop:cos-product-formula) gereğince $|HK| = |H| \cdot |K|$ olur. Yani ancak ve ancak $|H| \cdot |K| = |G|$ ise $HK = G$ olur.

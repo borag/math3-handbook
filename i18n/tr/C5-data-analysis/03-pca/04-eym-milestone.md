@@ -1,7 +1,7 @@
 ---
 title: "Eckart-Young-Mirsky teoremi"
 source: content/C5-data-analysis/03-pca/04-eym-milestone.md
-source_hash: "e5483a1b"
+source_hash: "db2c116d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Vektörlerin $p$-normları, $1 \le p \le \infty$ için, simetrik ayar fonksiyonl
 
 Listemizdeki her matris normu, tekil değerlerin simetrik bir ayar fonksiyonudur. Frobenius normu $\sigma(A)$'nın 2-normu, 2-norm $\sigma(A)$'nın maksimum normu, nükleer norm ise 1-normudur. J. von Neumann bunun her üniter değişmez norm için geçerli olduğunu ispatladı [@vonneumann1937]. $x \in \mathbb{R}^\nu$ için $\operatorname{diag}(x)$, köşegeninde $x_1, \dots, x_\nu$, başka her yerde sıfır bulunan $m \times n$ matris olsun.
 
-::: proposition prop:eym-ui-gauge (Von Neumann)
+::: proposition prop:eym-ui-gauge (Von Neumann) {lean="none: this library has only the direction from norms to gauge functions, for square matrices"}
 $\lVert \cdot \rVert$, gerçek $m \times n$ matrisler üzerinde üniter değişmez bir norm olsun. O zaman $\Phi(x) = \lVert \operatorname{diag}(x) \rVert$ simetrik bir ayar fonksiyonudur ve
 $$ \lVert A \rVert = \Phi(\sigma(A)) \qquad \text{şu matrislerin her biri için: } A . $$ {#eq:eym-ui-gauge}
 Tersine, $\mathbb{R}^\nu$ üzerindeki her $\Phi$ simetrik ayar fonksiyonu için $A \mapsto \Phi(\sigma(A))$ fonksiyonu üniter değişmez bir normdur.
@@ -39,9 +39,6 @@ $x \mapsto \operatorname{diag}(x)$ dönüşümü doğrusal ve birebirdir, dolay�
 Aynı biçimde $D$, elemanları $\pm 1$ olan köşegen bir matris ve $\tilde D = \operatorname{diag}(D, I_{m - \nu})$ olsun. O zaman $\tilde D$ ortogonal olmak üzere $\operatorname{diag}(Dx) = \tilde D \operatorname{diag}(x)$ olur, dolayısıyla $\Phi(Dx) = \Phi(x)$'tir. Son olarak $A = U \operatorname{diag}(\sigma(A)) V^{\mathsf T}$, $U$ ve $V$ ortogonal olmak üzere, bir tam tekil değer ayrışımı olsun. O zaman $\lVert A \rVert = \lVert \operatorname{diag}(\sigma(A)) \rVert = \Phi(\sigma(A))$ olur.
 
 Karşıt için: ortogonal çarpanlar $\sigma(A)$'yı değiştirmediğinden $\Phi(\sigma(A))$'yı da değiştirmez. Bu değer $A \ne 0$ için pozitiftir ve $\sigma(cA) = \lvert c \rvert \sigma(A)$'dır. Zor olan kısım üçgen eşitsizliğidir. Bu, von Neumann'ın @eq:cond-trace-inequality iz eşitsizliğinden çıkar ve @exr:eym-mirsky-gauge ispatı ister.
-:::
-
-::: lean prop:eym-ui-gauge
 :::
 
 Karşıt önerme, her simetrik ayar fonksiyonunun bir norm verdiğini gösterir. Ky Fan normları için C3 üçgen eşitsizliğini doğrudan ispatladı [@fan1951]. İki olguya daha ihtiyacımız var. Birincisi, bir ayar fonksiyonunun, elemanlarının mutlak değerleriyle birlikte büyümesidir.
@@ -67,7 +64,7 @@ $\operatorname{rank} B \le k$ olsun, yani $\sigma_{k+1}(B) = 0$. @lem:weyl-singu
 $$ \sigma_i(A - B) \ge \sigma_{i+k}(A) , \qquad i = 1, \dots, \nu . $$ {#eq:eym-weyl-shift}
 Rankı $k$ olan bir matris en çok $k$ tekil değeri yok edebilir. Geriye kalanın $i$. tekil değeri en az $\sigma_{i+k}(A)$'dır.
 
-::: theorem thm:eym-mirsky-approximation (Eckart-Young-Mirsky teoremi)
+::: theorem thm:eym-mirsky-approximation (Eckart-Young-Mirsky teoremi) {lean="none: this library has only the error of the truncated matrix, not that it is the least error"}
 $A$ gerçek bir $m \times n$ matris olsun ve $0 \le k < \nu$ olsun. Ayar fonksiyonu $\Phi$ olan her üniter değişmez norm ve $\operatorname{rank} B \le k$ olan her $m \times n$ matris $B$ için şu geçerlidir:
 $$ \lVert A - B \rVert \ge \lVert A - A_k \rVert = \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0) . $$ {#eq:eym-mirsky}
 :::
@@ -75,9 +72,6 @@ $$ \lVert A - B \rVert \ge \lVert A - A_k \rVert = \Phi(\sigma_{k+1}, \dots, \si
 ::: proof
 $A - A_k = \sum_{j > k} \sigma_j u_j v_j^{\mathsf T}$ matrisinin tekil değerleri $\sigma_{k+1}, \dots, \sigma_\nu$ ve $k$ tane sıfırdır. Dolayısıyla @prop:eym-ui-gauge, @eq:eym-mirsky içindeki eşitliği verir. Şimdi $\operatorname{rank} B \le k$ olsun. @eq:eym-weyl-shift gereğince $i = 1, \dots, \nu$ için $\sigma_i(A - B) \ge \sigma_{i+k}(A) \ge 0$ olur; burada $i + k > \nu$ için $\sigma_{i+k}(A) = 0$'dır. Demek ki $\sigma(A - B)$'nin elemanları en az $(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$'ınkiler kadardır. @prop:eym-gauge-monotone ve @prop:eym-ui-gauge gereğince
 $$ \lVert A - B \rVert = \Phi(\sigma(A - B)) \ge \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0) = \lVert A - A_k \rVert . $$
-:::
-
-::: lean thm:eym-mirsky-approximation
 :::
 
 Bu, **Eckart-Young-Mirsky teoremi**dir. C. Eckart ve G. Young Frobenius durumunu 1936'da [@eckart1936], L. Mirsky genel durumu 1960'ta [@mirsky1960] ispatladı. Sözle söylersek: her üniter değişmez normda rankı $k$ olan en iyi yaklaşım kesik tekil değer ayrışımıdır ve hatası, tekil değerlerin $(\sigma_{k+1}, \dots, \sigma_\nu)$ kuyruğunun normudur. $\sigma$'nın maksimum normu için bu $\sigma_{k+1}$, $\sigma$'nın 2-normu için $(\sigma_{k+1}^2 + \dots + \sigma_\nu^2)^{1/2}$'dir. Bunlar, A1'in başka yollarla ispatladığı @thm:eckart-young teoreminin iki durumudur.

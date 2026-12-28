@@ -1,7 +1,7 @@
 ---
 title: Kayan noktalı aritmetikte CG
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/06-cgm-finite.md
-source_hash: "534afc4f"
+source_hash: "edc4d84e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,13 +22,13 @@ Kayan noktalı aritmetikte CG yakınsar, ama daha geç yakınsar. Bir Ritz değe
 
 A. Greenbaum, gecikmeyi niceliksel olarak açıklayan bir model buldu.
 
-::: theorem thm:cgm-greenbaum (Greenbaum)
+::: theorem thm:cgm-greenbaum (Greenbaum) {lean="none: a statement about rounding errors in floating point with intervals of unspecified width, and the book has no model of floating point in Lean"}
 $A x = b$ sisteminde kayan noktalı aritmetikle CG'nin $k$ adımını çalıştırın. Genel olarak daha büyük mertebeden, simetrik ve pozitif tanımlı bir $\hat A$ matrisi vardır ve bu matrisin özdeğerleri $A$'nın özdeğerleri çevresindeki küçük aralıklarda yer alır. Ayrıca öyle bir $\hat b$ sağ tarafı vardır ki, $\hat A \hat x = \hat b$ sistemine uygulanan kesin CG, bu $k$ adım için hesaplanan artık normlarına yakın artık normları üretir. Aralıkların genişliği, birim yuvarlama $u$ ile birlikte 0'a gider.
 :::
 
 Bunu ispatlamıyoruz; @exr:cgm-greenbaum alıştırması [@greenbaum1989] kaynağının ispatının ana hatlarını verir. Deneylerde genişlik, $u \lVert A \rVert$'nın mütevazı bir katıdır. $A$'nın tek bir özdeğerine yakın çok sayıda $\hat A$ özdeğeri, sıkı bir küme gibi davranır. Sıkı bir küme, yalnızca hata @prop:cgm-cluster içindeki $C\delta$ ile karşılaştırıldığında büyük olduğu sürece tek bir özdeğer gibi davranır. Burada $C$ çok büyüktür, bu yüzden CG her kopyanın yakınına bir sıfır yerleştirir ve her kopya bir adıma mal olur. Gecikme budur. Model ayrıca, @eq:cgm-minmax içindeki min-max ile küçük aralıklar üzerinde elde edilen sınırların kayan noktalı aritmetikte de geçerli olduğunu, yalnızca noktaların yerine aralıkların geldiğini gösterir [@meurantstrakos2006].
 
-@fig:cgm-greenbaum, Strakoš matrisi üzerinde 120 CG adımından @thm:cgm-lanczos-cg ile kurulan $J_{120}$ Lanczos matrisinin özdeğerlerine bakıyor. $A$'nın her özdeğerinin bunlar arasında $10^{-8}$ içinde en az bir kopyası vardır. En küçük 24 özdeğerin tam birer kopyası vardır ve kopya sayısı $\lambda_i$ ile birlikte artarak en büyük iki özdeğerde 7'ye ulaşır. $\lambda_{48} = 100$ özdeğerinin 7 kopyası ona $3 \cdot 10^{-13}$ içinde yakındır, bu da 30 birim $u \lVert A \rVert$'dan azdır. 120 özdeğerden on biri, her $\lambda_i$'ye $10^{-8}$'den daha uzaktadır.
+@fig:cgm-greenbaum, Strakoš matrisi üzerinde 120 CG adımından @thm:cgm-lanczos-cg ile kurulan $J_{120}$ Lanczos matrisinin özdeğerlerine bakıyor. $A$'nın her özdeğerinin bunlar arasında $10^{-8}$ içinde en az bir kopyası vardır. En küçük 24 özdeğerin tam birer kopyası vardır ve kopya sayısı $\lambda_i$ ile birlikte artarak en büyük iki özdeğerde 7'ye ulaşır. $\lambda_{48} = 100$ özdeğerinin 7 kopyası ona $5 \cdot 10^{-13}$ içinde yakındır, bu da 50 birim $u \lVert A \rVert$'dan azdır. 120 özdeğerden yaklaşık on tanesi, her $\lambda_i$'ye $10^{-8}$'den daha uzaktadır; kesin sayı makinenin yuvarlamasına bağlıdır.
 
 ::: figure fig:cgm-greenbaum {fig=c3-cgm-greenbaum width=0.85}
 Strakoš matrisinde CG'den elde edilen $J_{120}$'nin özdeğerleri. (a) Her $\lambda_i$'ye en çok $10^{-8}$ uzaklıktaki özdeğerlerin sayısı: $i \le 24$ için bir, $i = 47, 48$ için 7'ye çıkar. (b) $\lambda_{48} = 100$ özdeğerinin 7 kopyası, $10^{-13}$ birimiyle $\theta - 100$ farkları olarak.
@@ -38,7 +38,7 @@ Strakoš matrisinde CG'den elde edilen $J_{120}$'nin özdeğerleri. (a) Her $\la
 
 Artık normu ucuzdur, ama hatanın enerji normu değildir. Kısa bir özdeşlik bir kestirim verir.
 
-::: theorem thm:cgm-error-estimate (Katsayılardan hata)
+::: theorem thm:cgm-error-estimate (Katsayılardan hata) {lean="none: the identity is about the coefficients and residuals of the CG recurrence, and the CG iteration is not modelled in Lean"}
 Kesin aritmetikte, $k \ge 0$ ve $d \ge 1$ için şu eşitlik geçerlidir:
 $$ \lVert e_k \rVert_A^{2} - \lVert e_{k + d} \rVert_A^{2} = \sum_{j = k}^{k + d - 1} \alpha_j \lVert r_j \rVert^{2} . $$ {#eq:cgm-estimate}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Dışbükey fonksiyonlar ve epigrafları
 source: content/C4-optimization/02-convex-functions/01-cvxf-definition.md
-source_hash: "4c934a38"
+source_hash: "012f10ea"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ Bir optimizasyon probleminde sık sık kısıtlar vardır: dışbükey bir $C$ k
 $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ fonksiyonu, @eq:cvxf-convex bütün $x, y \in \mathbb{R}^n$ için geçerliyse dışbükeydir. Tanım kümesi $\operatorname{dom} f = \{ x : f(x) < \infty \}$ kümesidir. Tanım kümesi boş değilse fonksiyona has denir.
 :::
 
+::: lean def:cvxf-extended
+:::
+
 Dışbükey bir fonksiyonun tanım kümesi dışbükey bir kümedir: $f(x)$ ve $f(y)$ sonluysa @eq:cvxf-convex eşitsizliğinin sağ tarafı sonludur. Dışbükey bir $C$ kümesi üzerindeki dışbükey bir $f$ fonksiyonu, $C$ dışında $+\infty$ değerini alarak $\mathbb{R}^n$ üzerinde bir fonksiyon olur. En basit durum, $C$ üzerinde 0 olan fonksiyondur.
 
 ::: definition def:cvxf-indicator (Kümenin gösterge fonksiyonu)
 $C \subseteq \mathbb{R}^n$ olsun. Bu **kümenin gösterge fonksiyonu** (indicator function of a set), $x \in C$ için $\iota_C(x) = 0$ ve $x \notin C$ için $\iota_C(x) = +\infty$ olan $\iota_C$ fonksiyonudur.
+:::
+
+::: lean def:cvxf-indicator
 :::
 
 $\iota_C$ fonksiyonu ancak ve ancak $C$ dışbükeyse dışbükeydir. $f$ fonksiyonunu $C$ üzerinde minimize etme problemi, $f + \iota_C$ fonksiyonunu kısıt olmadan $\mathbb{R}^n$ üzerinde minimize etme problemidir. Bölüm 10 bu biçimi kullanır.
@@ -33,6 +39,9 @@ $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ fonksiyonunun **epigra
 $$ \operatorname{epi} f = \{ (x, s) \in \mathbb{R}^n \times \mathbb{R} : f(x) \le s \} . $$
 :::
 
+::: lean def:cvxf-epigraph
+:::
+
 ::: proposition prop:cvxf-epigraph-convex (Bir fonksiyon, ancak ve ancak epigrafı dışbükeyse dışbükeydir)
 $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ fonksiyonu ancak ve ancak $\operatorname{epi} f$ kümesi $\mathbb{R}^{n+1}$ uzayının dışbükey bir alt kümesiyse dışbükeydir.
 :::
@@ -41,6 +50,9 @@ $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ fonksiyonu ancak ve an
 $f$ dışbükey olsun ve $(x, s)$ ile $(y, r)$ noktaları $\operatorname{epi} f$ içinde olsun. $0 \le t \le 1$ için
 $$ f((1 - t) x + t y) \le (1 - t) f(x) + t f(y) \le (1 - t) s + t r , $$
 olduğundan $(1 - t)(x, s) + t (y, r)$ noktası $\operatorname{epi} f$ içindedir. Tersine, $\operatorname{epi} f$ dışbükey olsun, $x, y \in \operatorname{dom} f$ alalım ve $0 \le t \le 1$ olsun. $(x, f(x))$ ve $(y, f(y))$ noktaları $\operatorname{epi} f$ içindedir, bu yüzden bunların bileşimi olan $((1 - t) x + t y, (1 - t) f(x) + t f(y))$ noktası da içindedir. Bu, @eq:cvxf-convex eşitsizliğidir. $x$ ya da $y$ noktası $\operatorname{dom} f$ dışındaysa ve $0 < t < 1$ ise @eq:cvxf-convex eşitsizliğinin sağ tarafı $+\infty$ olur ve gösterilecek bir şey kalmaz. $t = 0$ ya da $t = 1$ için iki taraf eşittir.
+:::
+
+::: lean prop:cvxf-epigraph-convex
 :::
 
 @fig:cvxf-epigraph içindeki resim, dışbükey bir fonksiyonun epigrafını ve dışbükey olmayan bir fonksiyonun epigrafını gösterir. Epigraf sayesinde dışbükey kümeler hakkındaki her önerme, dışbükey fonksiyonlar hakkında bir önerme verir. Bunlardan ikisi hemen çıkar.
@@ -56,6 +68,9 @@ $$ f\Big( \sum_{i=1}^k \lambda_i x_i \Big) \le \sum_{i=1}^k \lambda_i f(x_i) . $
 
 ::: definition def:cvxf-sublevel-set (Alt düzey kümesi)
 $f$ fonksiyonunun $\alpha \in \mathbb{R}$ düzeyindeki **alt düzey kümesi** (sublevel set) $\{ x : f(x) \le \alpha \}$ kümesidir.
+:::
+
+::: lean def:cvxf-sublevel-set
 :::
 
 $f$ dışbükeyse ve $f(x), f(y) \le \alpha$ ise $f((1 - t) x + t y) \le (1 - t) \alpha + t \alpha = \alpha$ olur. Yani dışbükey bir fonksiyonun her alt düzey kümesi dışbükeydir. Karşıtı doğru değildir: $\mathbb{R}$ üzerinde $f(x) = x^3$ fonksiyonunun alt düzey kümeleri $(-\infty, \alpha^{1/3}]$ aralıklarıdır ve bunlar dışbükeydir, ama $f$ dışbükey değildir. @sec:cvxf-quasiconvex, alt düzey kümeleri dışbükey olan fonksiyonları inceler. Dışbükey bir $f$ fonksiyonunun minimum noktalarının kümesi $\min f$ düzeyindeki alt düzey kümesidir, bu yüzden o da dışbükeydir.
@@ -80,6 +95,9 @@ Bu fonksiyon istatistikte ve Bölüm 9'da karşımıza çıkar.
 $x \in \mathbb{R}^n$ için $\operatorname{lse}(x) = \log (e^{x_1} + \dots + e^{x_n})$ fonksiyonuna **log-sum-exp** fonksiyonu denir.
 :::
 
+::: lean def:cvxf-log-sum-exp
+:::
+
 $m = \max_i x_i$ olsun. $e^{x_1} + \dots + e^{x_n}$ toplamı $e^m$ ile $n e^m$ arasındadır, bu yüzden şu eşitsizlikler geçerlidir:
 $$ \max_i x_i \le \operatorname{lse}(x) \le \max_i x_i + \log n . $$ {#eq:cvxf-lse-bounds}
 Yani log-sum-exp, maksimumdan en çok $\log n$ kadar farklı olan pürüzsüz bir fonksiyondur. Programlar bunu $m + \log \sum_i e^{x_i - m}$ olarak hesaplar: her $e^{x_i - m}$ terimi en çok 1'dir ve toplam taşmaz.
@@ -92,6 +110,9 @@ $p = p(x)$, elemanları $p_i = e^{x_i} / \sum_j e^{x_j}$ olan vektör olsun. O z
 İlk formül zincir kuralıdır, ikincisi $\partial p_i / \partial x_j = p_i \delta_{ij} - p_i p_j$ eşitliğinden çıkar. $v \in \mathbb{R}^n$ için şu eşitsizlik geçerlidir:
 $$ v^{\mathsf T} (\operatorname{diag}(p) - p p^{\mathsf T}) v = \sum_i p_i v_i^2 - \Big( \sum_i p_i v_i \Big)^2 \ge 0 , $$
 çünkü bu, toplamı 1 olan $p_i > 0$ ağırlıklarıyla dışbükey $u \mapsto u^2$ fonksiyonu için Jensen eşitsizliğidir (@eq:cvxf-jensen). @prop:ext-convex-hessian gereğince $\operatorname{lse}$ dışbükeydir.
+:::
+
+::: lean prop:cvxf-log-sum-exp
 :::
 
 $p(x)$ vektörü, $x$'in softmax'idir. İspattaki kuadratik form, $p_i$ olasılığıyla $v_i$ değerini alan bir rastgele değişkenin varyansıdır. Bu form ancak ve ancak $v$, $(1, \dots, 1)$ vektörünün bir katıysa 0'dır: bu doğru üzerinde $\operatorname{lse}(x + t \mathbf{1}) = \operatorname{lse}(x) + t$ olur, yani lse dışbükeydir ama kesin dışbükey değildir.

@@ -1,7 +1,7 @@
 ---
 title: Bir grubu parçalara ayırmak
 source: content/A3-groups/09-composition-series/01-jh-series.md
-source_hash: "95ef9109"
+source_hash: "dc1134af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,8 +18,14 @@ $$ G = G_0 \supseteq G_1 \supseteq \dots \supseteq G_n = \{e\} $$
 alt grup zinciridir. $n$ sayısı serinin uzunluğudur.
 :::
 
+::: lean def:jh-subnormal-series
+:::
+
 ::: definition def:jh-factors (Bir serinin çarpanları)
 @def:jh-subnormal-series içindeki alt normal serinin çarpanları, $G_0/G_1, G_1/G_2, \dots, G_{n-1}/G_n$ bölüm gruplarıdır.
+:::
+
+::: lean def:jh-factors
 :::
 
 Son çarpan $G_{n-1}/\{e\} \cong G_{n-1}$ olur. Tanım $G_i = G_{i+1}$ olmasına izin verir ve o zaman $G_i/G_{i+1}$ çarpanı aşikârdır. Sonlu bir grup için Lagrange teoremi (@thm:cos-lagrange) her $i$ için $|G_i| = |G_i/G_{i+1}| \cdot |G_{i+1}|$ verir, dolayısıyla
@@ -42,10 +48,16 @@ $N$, $G$'nin $N \neq G$ olan bir normal alt grubu olsun. $G/N$ bölüm grubu, an
 Karşılık teoremine (@thm:hom-correspondence) göre $M \mapsto M/N$, $G$'nin $N$'yi içeren normal alt gruplarından $G/N$'nin normal alt gruplarına birebir örten bir fonksiyondur. $N$ ve $G$ alt grupları $\{N\}$ ve $G/N$'ye gider ve $N \neq G$ olduğundan $G/N \neq \{N\}$ olur. Bu yüzden $G/N$'nin bu ikisinden başka normal alt grubu olmaması, ancak ve ancak $G$'nin $N$ ile $G$ arasında kesin olarak yer alan bir normal alt grubunun olmamasıyla aynıdır.
 :::
 
+::: lean lem:jh-maximal-simple
+:::
+
 Bu özelliği taşıyan bir $N \neq G$ normal alt grubuna $G$'nin bir maksimal normal alt grubu denir. $\mathbb{Z}/12$ içinde maksimal normal alt gruplar, indeksi asal olan $\langle 2 \rangle$ ve $\langle 3 \rangle$ alt gruplarıdır.
 
 ::: definition def:jh-composition-series (Bileşim serisi)
 Bir $G$ grubunun **bileşim serisi** (composition series), bütün çarpanları basit grup olan bir alt normal seridir. Bu serinin çarpanları, serinin **bileşim çarpanı**larıdır (composition factors).
+:::
+
+::: lean def:jh-composition-series
 :::
 
 Basit bir grup aşikâr değildir, bu yüzden bir bileşim serisinin terimleri kesin olarak küçülür. @lem:jh-maximal-simple gereğince her $G_{i+1}$, $G_i$'nin bir maksimal normal alt grubudur ve iki terimin arasına hiçbir alt grup konamaz. Bu kısmın başındaki $\mathbb{Z}/12$ zincirlerinin üçü de, çarpanları asal mertebeli olan bileşim serileridir. $\mathbb{Z}/12 \supseteq \langle 4 \rangle \supseteq \{0\}$ zinciri değildir. Basit bir $G$ grubunun uzunluğu 1 olan $G \supseteq \{e\}$ bileşim serisi vardır ve aşikâr grubun uzunluğu 0 olan $\{e\}$ bileşim serisi vardır.

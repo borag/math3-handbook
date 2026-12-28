@@ -1,7 +1,7 @@
 ---
 title: Katlılıklar
 source: content/A1-linear-algebra/08-eigenvalues/05-multiplicities.md
-source_hash: "05fa61dc"
+source_hash: "03469e60"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,8 +19,14 @@ Birim çember üzerindeki $\mathbf{x}$ noktalarından, görüntü vektörleri bo
 $\lambda$, $n \times n$ boyutlu $A$ matrisinin bir özdeğeri olsun. $\lambda$ özdeğerinin **cebirsel katlılık**ı (algebraic multiplicity), $(t - \lambda)^m$ ifadesinin $p_A(t)$'yi böldüğü en büyük $m$ sayısıdır. Bu sayı, $\lambda$'nın karakteristik polinomun kökü olarak kaç kez geçtiğini gösterir.
 :::
 
+::: lean def:algebraic-multiplicity
+:::
+
 ::: definition def:geometric-multiplicity (Geometrik katlılık)
 $A$'nın bir $\lambda$ özdeğerinin **geometrik katlılık**ı (geometric multiplicity), özuzayının boyutudur: $\dim E_\lambda = n - \operatorname{rank}(A - \lambda I)$.
+:::
+
+::: lean def:geometric-multiplicity
 :::
 
 Bu kısımda $p_A$'nın değişkenine $t$ diyoruz, böylece $\lambda$ sabit bir özdeğer olarak kalabilir.
@@ -66,6 +72,9 @@ $A$, karakteristik polinomu gerçek doğrusal çarpanların çarpımı olan bir 
 Dereceler $m_1 + \dots + m_k = n$ verir. @thm:multiplicity-bound gereğince her $i$ için $\dim E_{\lambda_i} \le m_i$, yani
 $$ \sum_i \dim E_{\lambda_i} \le \sum_i m_i = n , $$
 ve eşitlik ancak ve ancak her $\dim E_{\lambda_i} = m_i$ ise sağlanır. @thm:diagonalizable-criterion gereğince eşitlik, $A$'nın köşegenleştirilebilir olması için gerek ve yeter koşuldur.
+:::
+
+::: lean cor:eig-diagonalizable-multiplicities
 :::
 
 Köşegenleştirilemeyen bir matrise [kusurlu]{.idx} (defective) denir. Sonuca göre, gerçek özdeğerli kusurlu bir matrisin, özuzayı çok küçük kalan tekrarlı bir özdeğeri vardır. Cebirsel katlılığı 1 olan bir özdeğer hiçbir zaman sorun çıkarmaz, çünkü o zaman $1 \le \dim E_\lambda \le 1$ olur.

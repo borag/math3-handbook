@@ -1,7 +1,7 @@
 ---
 title: Alt grup kafesi
 source: content/A3-groups/02-subgroups-cosets/07-cos-lattice.md
-source_hash: "db5de8fa"
+source_hash: "c167b3e3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir grubun alt grupları kapsama ile sıralanır ve bu sıranın resmi grubun ya
 
 ::: definition def:cos-subgroup-lattice (Alt grup kafesi)
 Bir $G$ grubunun **alt grup kafesi** (lattice of subgroups), $G$'nin bütün alt gruplarının kapsama ile kısmen sıralanmış kümesidir. Resmi, bu sıranın Hasse diyagramıdır (@def:hasse-diagram): her alt grup için bir düğüm vardır ve $H < K$ olup aralarında kesin olarak yer alan bir alt grup bulunmuyorsa $H$'den $K$'ye yukarı doğru bir çizgi çizilir.
+:::
+
+::: lean def:cos-subgroup-lattice
 :::
 
 İki alt grup $H$ ve $K$, bu sırada bir en büyük ortak alt sınıra sahiptir: kesişim $H \cap K$ (@prop:cos-intersection). Ayrıca bir en küçük ortak üst sınıra sahiptir: ikisinin birlikte ürettiği $\langle H \cup K \rangle$ alt grubu. Herhangi iki elemanının böyle sınırları olduğu bir kısmi sıraya kafes denir, adın nedeni budur. Aynı mertebedeki alt grupları aynı düzeye çizeriz, böylece diyagram Lagrange teoremini de gösterir: her düzey $|G|$'nin bir bölenidir.

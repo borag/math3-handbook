@@ -1,7 +1,7 @@
 ---
 title: Temel bileşenler
 source: content/A1-linear-algebra/14-data-pca/03-principal-components.md
-source_hash: "bc52461b"
+source_hash: "ff55deff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,10 +42,16 @@ $\mathbf{w} = \mathbf{w}_k$ iken $\mathbf{y}$ vektörü $\mathbf{e}_k$'dir ve de
 $S$, bir veri matrisinin kovaryans matrisi olsun; özdeğerleri $\lambda_1 \ge \dots \ge \lambda_d$ ve ortonormal özvektörleri $\mathbf{w}_1, \dots, \mathbf{w}_d$ olsun. $\mathbf{w}_k$ vektörü verinin $k$. **temel doğrultu**sudur (principal direction) ve $\lambda_k$ bu doğrultu boyunca varyanstır.
 :::
 
+::: lean def:principal-direction
+:::
+
 Birçok kitap $\mathbf{w}_k$ vektörüne $k$. temel bileşen der. Bazıları bu adı bir sonraki tanımdaki yeni özelliğe verir; bu nedenle biz bu addan kaçınırız. Özdeğerler farklı olduğunda her $\mathbf{w}_k$, işareti farkıyla tektir. İki özdeğer eşit olduğunda, özuzaylarının herhangi bir ortonormal tabanı işe yarar ve doğrultular tek değildir.
 
 ::: definition def:principal-score (Skorlar)
 $\mathbf{w}_1, \dots, \mathbf{w}_d$, ortalaması $\mathbf{m}$ olan bir $X$ veri matrisinin temel doğrultuları olsun. $i$. örneğin $k$. doğrultudaki **skor**u (score) $z_{ik} = (\mathbf{x}_i - \mathbf{m}) \cdot \mathbf{w}_k$ sayısıdır. $k$. doğrultudaki skorların vektörü $\mathbf{z}_k = X_c\mathbf{w}_k$, bütün skorların matrisi ise $Z = X_cW$ olur.
+:::
+
+::: lean def:principal-score
 :::
 
 Skorlar, merkezlenmiş noktaların $\mathbf{w}_1, \dots, \mathbf{w}_d$ ortonormal tabanındaki koordinatlarıdır. $W$ ortogonal olduğu için $X_c = ZW^{\mathsf T}$ olur ve her merkezlenmiş nokta $\mathbf{x}_i - \mathbf{m} = z_{i1}\mathbf{w}_1 + \dots + z_{id}\mathbf{w}_d$ biçimindedir. Yeni eksenlerin bir özelliği daha vardır: iki farklı eksendeki skorların kovaryansı 0'dır. Gerçekten, skor sütunlarının toplamı 0'dır ve kovaryans matrisleri
@@ -70,6 +76,9 @@ $W$ ortogonal olduğu için $\operatorname{tr}\Lambda = \operatorname{tr}(W^{\ma
 
 ::: definition def:explained-variance (Açıklanan varyans)
 $\lambda_1 \ge \dots \ge \lambda_d$, $\operatorname{tr} S > 0$ olan $S$ kovaryans matrisinin özdeğerleri olsun. $k$. doğrultunun **açıklanan varyans**ı (explained variance) $\lambda_k$'dir ve toplamdaki payı $\lambda_k/(\lambda_1 + \dots + \lambda_d)$ sayısıdır. İlk $k$ doğrultu $(\lambda_1 + \dots + \lambda_k)/\operatorname{tr} S$ payını açıklar.
+:::
+
+::: lean def:explained-variance
 :::
 
 Beş nokta için ilk doğrultu toplam varyansın $9/10 = \%90$'ını açıklar. Her noktayı $\mathbf{w}_1$ doğrusu üzerindeki izdüşümüyle değiştirirseniz, her nokta için iki sayı yerine bir sayı tutarsınız ve varyansın $\%90$'ını korursunuz. Çok boyutlu veriler çoğunlukla aynı biçimde davranır: birkaç doğrultu varyansın büyük kısmını açıklar ve bu doğrultulardaki skorlar her örneğin kısa bir özetidir. Yaygın bir kural, payı belirlenen bir düzeye, örneğin $\%90$'a ya da $\%95$'e ulaşan en küçük $k$ değerini tutar. Başka bir kural payları $k$'ye göre çizer ve eğrinin düzleştiği yerde durur. @sec:iris ikisini de uygular.

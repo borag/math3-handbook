@@ -1,7 +1,7 @@
 ---
 title: "Cartan matrisleri"
 source: content/A9-lie-algebras/09-dynkin-classification/02-dynk-cartan-matrix.md
-source_hash: "2d87ea58"
+source_hash: "473804b8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ $$ \langle\beta, \alpha_i\rangle = \sum_j k_jc_{ji} = \langle f(\beta), \alpha'_
 
 Hangi tam sayı matrisleri Cartan matrisidir? Sonraki ifade, bir bilgisayarın test edebileceği bir koşul verir. Bir matrisin esas minörü, bazı satırları, ya da hiçbir satırı, aynı numaralı sütunlarla birlikte sildiğimizde geriye kalan determinanttır.
 
-::: proposition prop:dynk-det (Cartan matrislerinin determinantları)
+::: proposition prop:dynk-det (Cartan matrislerinin determinantları) {lean="none: this library has only the positive determinant and the values of the exceptional types, not the principal minors and not the values of the types A to D"}
 1. Bir Cartan matrisinin bütün esas minörleri pozitiftir. Özel olarak $\det C > 0$'dır.
 2. Dokuz diyagramın matrislerinin determinantları şunlardır.
 
@@ -115,9 +115,6 @@ Boş matrisin determinantı $1$'dir.
 $A_n$ için $a_n = \det C$ sayıları $a_0 = 1$, $a_1 = 2$ ve $a_n = 2a_{n-1} - a_{n-2}$ eşitliklerini sağlar, dolayısıyla $a_n = n + 1$'dir. $B_n$ ve $C_n$ için son köşeyi kaldırın. Geriye $A_{n-1}$ kalır ve $2n - 2(n - 1) = 2$'dir. $D_n$ için, $n - 2$ ile birleştirilmiş olan $n$ köşesini kaldırın. Geriye $A_{n-1}$ kalır. $n - 2$ de kaldırılınca geriye $A_{n-3}$ ile yalnız kalan $n - 1$ köşesi kalır. $2n - (n - 2) \cdot 2 = 4$ elde ederiz.
 
 E tipleri için son köşeyi, sonra ondan öncekini kaldırın. $E_6$'nın $1, \dots, 5$ köşeleri, determinantı $4$ olan bir $D_5$ diyagramı oluşturur; $1, \dots, 4$ köşeleri ise determinantı $5$ olan $A_4$'ü oluşturur. Demek ki $E_6$ için $2 \cdot 4 - 5 = 3$, $E_7$ için $2 \cdot 3 - 4 = 2$ ve $E_8$ için $2 \cdot 2 - 3 = 1$ elde ederiz. $F_4$ için $4$ köşesini kaldırın. Geriye $B_3$ kalır, $3$ köşesi de kaldırılınca $A_2$ kalır. Demek ki determinant $2 \cdot 2 - 3 = 1$'dir. $G_2$ için $4 - 3 = 1$'dir.
-:::
-
-::: lean prop:dynk-det
 :::
 
 $E_7$'den $E_8$'e geçen adım, serinin neden durduğunu gösterir. $E_8$'in uzun koluna bir köşe daha eklersek determinant $2 \cdot 1 - 2 = 0$ olur. Demek ki bu matris bir Cartan matrisi değildir ve aynı indirgeme bağıntısı ondan sonra negatif sayılar verir.

@@ -1,7 +1,7 @@
 ---
 title: İkinci ve üçüncü izomorfizma teoremleri
 source: content/A3-groups/03-homomorphisms-quotients/06-hom-correspondence.md
-source_hash: "23226c7d"
+source_hash: "d549d2da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Birinci izomorfizma teoreminin üç tamamlayıcısı vardır. Bunlar üç soruyu
 ::: theorem thm:hom-second-isomorphism (İkinci izomorfizma teoremi)
 $H$, $G$'nin bir alt grubu ve $N$, $G$'nin normal bir alt grubu olsun. O zaman $HN = \{hn : h \in H, n \in N\}$, $G$'nin bir alt grubudur, $N$, $HN$ içinde normaldir, $H \cap N$, $H$ içinde normaldir ve
 $$ HN/N \cong H/(H \cap N) . $$
+:::
+
+::: lean thm:hom-second-isomorphism
 :::
 
 İspat @exr:hom-second-proof alıştırmasındadır. Plan, birinci izomorfizma teoremini $H \to HN/N$, $h \mapsto hN$ dönüşümüne uygulamaktır. Bu dönüşüm örtendir ve çekirdeği $H \cap N$'dir. @fig:hom-diamond içindeki resim dört alt grubu bir elmas biçiminde çizer. Teorem, iki kalın kenarın izomorf bölümler verdiğini söyler. Sonlu gruplar için $|HN| = |H|\,|N|/|H \cap N|$ elde edilir. Bu, @prop:cos-product-formula önermesinin $N$'nin normal olduğu durumudur.
@@ -38,12 +41,18 @@ $$ (G/K)/(N/K) \cong G/N . $$
 $\pi_N : G \to G/N$ bölüm dönüşümünün çekirdeği $N$'dir ve $N$, $K$'yi içerir. @prop:hom-universal gereğince $\psi(aK) = aN$ olan bir $\psi : G/K \to G/N$ homomorfizması vardır. Her $aN$ bir değer olduğundan $\psi$ örtendir. Çekirdeği, $a \in N$ olan $aK$ yan kümelerinin kümesidir ve bu küme $N/K$'dir. Böylece @prop:hom-kernel-normal gereğince $N/K$, $G/K$ içinde normaldir ve birinci izomorfizma teoremi $(G/K)/(N/K) \cong G/N$ sonucunu verir.
 :::
 
+::: lean thm:hom-third-isomorphism
+:::
+
 Örneğin $G = \mathbb{Z}$, $N = 4\mathbb{Z}$ ve $K = 12\mathbb{Z}$ alalım. Teorem, $\mathbb{Z}/12$'nin 4'ün katlarına göre bölümünün $\mathbb{Z}/4$ olduğunu söyler. Bunu @ex:hom-quotients örneğinde elle bulmuştuk. Önce $K$'ye, sonra $N$'nin görüntüsüne bölmek, doğrudan $N$'ye bölmekle aynıdır.
 
 ## Bir bölüm grubunun alt grupları
 
 ::: theorem thm:hom-correspondence (Karşılık teoremi)
 $N$, $G$'nin normal bir alt grubu olsun ve bölüm dönüşümü $\pi : G \to G/N$ olsun. $H \mapsto H/N = \pi(H)$ dönüşümü, $G$'nin $N$'yi içeren $H$ alt gruplarından $G/N$'nin alt gruplarına birebir örten bir fonksiyondur. Tersi, $G/N$'nin bir $\bar H$ alt grubunu $\pi^{-1}(\bar H)$'ye götürür. Bu karşılık kapsama ilişkisini korur, indeksi korur, yani $[G : H] = [G/N : H/N]$ olur, ve $H$, ancak ve ancak $H/N$, $G/N$ içinde normalse $G$ içinde normaldir.
+:::
+
+::: lean thm:hom-correspondence
 :::
 
 İspat @exr:hom-correspondence-proof alıştırmasındadır. Durumu @fig:hom-correspondence içindeki resim gösterir. $\mathbb{Z}/24$ içinde $N = \langle 4 \rangle$'in üstünde üç alt grup vardır: $\langle 4 \rangle$, $\langle 2 \rangle$ ve $\langle 1 \rangle$. $\mathbb{Z}/4$ bölüm grubunun da bir zincir oluşturan tam olarak üç alt grubu vardır. $\mathbb{Z}/24$ kafesinin geri kalanı bölüm grubunda görünmez.

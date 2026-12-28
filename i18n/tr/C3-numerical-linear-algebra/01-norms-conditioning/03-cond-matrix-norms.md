@@ -1,7 +1,7 @@
 ---
 title: Matris normları
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/03-cond-matrix-norms.md
-source_hash: "020441d9"
+source_hash: "dda19191"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $a \in F^m$ ve $b \in F^n$ olsun. $F^n$ ve $F^m$ üzerinde normlar verilmiş ols
 Her $x$ için $ab^* x = (b^* x) a$ olduğundan $\lVert ab^* x \rVert = |b^* x| \, \lVert a \rVert$ bulunur. @def:cond-dual-norm gereğince $\lVert x \rVert = 1$ üzerinde $|b^* x|$'in en büyük değeri $\lVert b \rVert_D$'dir.
 :::
 
+::: lean lem:cond-rank-one
+:::
+
 $\infty$-norm için $\lVert ab^* \rVert_\infty = \lVert a \rVert_\infty \lVert b \rVert_1$ olur. Bu, olması gerektiği gibi $|ab^*|$'in en büyük satır toplamıdır.
 
 ## Tutarlı normlar
@@ -28,6 +31,9 @@ Matrisler üzerindeki bazı yararlı normlar operatör normu değildir. Matrisle
 
 ::: definition def:cond-consistent-norm (Tutarlı norm)
 Her $m$ ve $n$ için $m \times n$ matrisler üzerinde birer norm içeren bir norm ailesine, $AB$ çarpımı tanımlı olduğu her durumda $\lVert AB \rVert \le \lVert A \rVert \, \lVert B \rVert$ oluyorsa **tutarlı** (consistent) denir.
+:::
+
+::: lean def:cond-consistent-norm
 :::
 
 $p$-normların operatör normları tutarlıdır, çünkü $\lVert ABx \rVert_p \le \lVert A \rVert_p \, \lVert B \rVert_p \, \lVert x \rVert_p$ olur. Bir vektör $n \times 1$ türünden bir matristir. Bu yüzden tutarlı bir norm $\lVert Ax \rVert \le \lVert A \rVert \, \lVert x \rVert$ eşitsizliğini de sağlar. Burada vektör normu, $n \times 1$ matrisler üzerindeki aynı ailedir. $\lVert A \rVert_F = (\sum_{i,j} |a_{ij}|^2)^{1/2}$ Frobenius normu tutarlıdır. $AB$'nin her elemanı, $A$'nın bir satırı ile $B$'nin bir sütununun çarpımıdır. Bu yüzden Cauchy-Schwarz eşitsizliğiyle şunu buluruz:
@@ -42,7 +48,7 @@ Sonlu boyutlu bir uzaydaki bütün normlar denktir (@def:equivalent-norms) ve ma
 $$ \lVert A \rVert_2 \le \lVert A \rVert_F \le \sqrt r \, \lVert A \rVert_2 . $$ {#eq:cond-two-frobenius}
 2-norm için tekil değerler gerekir. 1 ve $\infty$ normları ise elemanlar üzerinden tek bir geçişe mal olur. Sıradaki sonuç, pahalı normu ucuz normlarla sınırlar.
 
-::: proposition prop:cond-two-norm-bound (2-norm için sınırlar)
+::: proposition prop:cond-two-norm-bound (2-norm için sınırlar) {lean="none: Mathlib has the infinity and 2 operator norms of matrices only as separate instances, with no 1-norm and no comparison between them"}
 $m \times n$ türünden bir $A$ matrisi için
 $$ \lVert A \rVert_2^2 \le \lVert A \rVert_1 \, \lVert A \rVert_\infty , \qquad \frac{1}{\sqrt n} \lVert A \rVert_\infty \le \lVert A \rVert_2 \le \sqrt m \, \lVert A \rVert_\infty . $$ {#eq:cond-two-norm-bound}
 :::
@@ -108,12 +114,18 @@ for steps = 1; steps <= maxit; steps++ {
 $m \times n$ matrisler üzerindeki bir norma, her $A$ için ve $m$ mertebeli her üniter $U$ ile $n$ mertebeli her üniter $V$ için $\lVert UAV \rVert = \lVert A \rVert$ oluyorsa **üniter değişmez** (unitarily invariant) denir.
 :::
 
+::: lean def:cond-unitarily-invariant
+:::
+
 $A = U \Sigma V^*$ tekil değer ayrışımı ise (@thm:svd), üniter değişmez bir norm için $\lVert A \rVert = \lVert \Sigma \rVert$ olur. Yani böyle bir norm tekil değerlerin bir fonksiyonudur ve başka hiçbir şeyin değildir. Karşı örnek: $\infty$-norm üniter değişmez değildir. $\pi/4$ açısıyla dönme $Q$ için $\lVert Q \rVert_\infty = \sqrt 2$ iken $\lVert I \rVert_\infty = 1$'dir.
 
 ::: definition def:cond-schatten (Schatten ve Ky Fan normları)
 $A$'nın tekil değerleri $\sigma_1 \ge \sigma_2 \ge \dots \ge \sigma_\nu \ge 0$ olsun, burada $\nu = \min(m, n)$. $1 \le p \le \infty$ için $A$'nın **Schatten p-norm**u, tekil değerlerinin vektörünün $p$-normudur:
 $$ \lVert A \rVert_{S_p} = \Big( \sum_{i=1}^\nu \sigma_i^p \Big)^{1/p} , \qquad \lVert A \rVert_{S_\infty} = \sigma_1 . $$ {#eq:cond-schatten}
 $1 \le k \le \nu$ için **Ky Fan k-norm**u, en büyük $k$ tekil değerin toplamıdır: $\lVert A \rVert_{(k)} = \sigma_1 + \dots + \sigma_k$.
+:::
+
+::: lean def:cond-schatten
 :::
 
 Schatten $\infty$-normu ve Ky Fan 1-normu, 2-normdur. @thm:norm-sigma gereğince Schatten 2-normu Frobenius normudur. Schatten 1-normu ile Ky Fan $\nu$-normu aynıdır: bütün tekil değerlerin toplamıdır ve nükleer norm ya da iz normu diye adlandırılır. Örnek: $A = \operatorname{diag}(3, 2, 1)$ için $p = 1, 2, \infty$ olduğunda Schatten normları $6$, $\sqrt{14} \approx 3.742$ ve $3$'tür, Ky Fan normları ise $3$, $5$ ve $6$'dır. @fig:cond-schatten bu matrisin Schatten normunu bütün $p$ değerleri için gösteriyor.

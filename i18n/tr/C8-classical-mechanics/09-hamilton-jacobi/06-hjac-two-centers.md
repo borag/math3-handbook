@@ -1,7 +1,7 @@
 ---
 title: "İki sabit merkez"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/06-hjac-two-centers.md
-source_hash: "d061146a"
+source_hash: "4a4a9c6d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Düzlemdeki bir noktayı iki sabit merkez çeker. Noktanın açısal momentumu s
 ::: definition def:hjac-elliptic-coordinates (Eliptik koordinatlar)
 $c > 0$ olsun. Düzlemdeki bir noktanın, $\xi > 0$ ve $\eta$, $2\pi$ modülünde olmak üzere, $(\xi, \eta)$ **eliptik koordinatlar**ı (elliptic coordinates) şöyle verilir:
 $$ x = c\cosh\xi\cos\eta , \qquad y = c\sinh\xi\sin\eta . $$ {#eq:hjac-elliptic}
+:::
+
+::: lean def:hjac-elliptic-coordinates
 :::
 
 $\xi = \text{sabit}$ eğrileri, odakları $(\pm c, 0)$ olan elipsler, $\eta = \text{sabit}$ eğrileri ise aynı odaklı hiperbollerin yaylarıdır. $r_1$ ve $r_2$, $(-c, 0)$'dan ve $(c, 0)$'dan uzaklıklar olsun. O zaman, kare alarak kontrol edilebileceği gibi,
@@ -33,6 +36,9 @@ $$ \tfrac12p_\xi^2 = Ec^2\cosh^2\xi + c(k_1 + k_2)\cosh\xi - F , \qquad \tfrac12
 3. $F$ parametresi şu fonksiyonun değeridir:
 $$ F = \tfrac12\bigl( (xp_y - yp_x)^2 + c^2p_x^2 \bigr) + cx\Bigl( \frac{k_1}{r_1} - \frac{k_2}{r_2} \Bigr) , $$ {#eq:hjac-two-centers-f}
 bu fonksiyon, bir merkeze çarpmayan her hareket boyunca sabittir.
+:::
+
+::: lean prop:hjac-two-centers
 :::
 
 Bunu @exr:hjac-two-centers alıştırmasında, @prop:hjac-separation önermesinin 2. durumuyla ispatlarsınız. @eq:hjac-two-centers-f formülü doğru parçası üzerinde de, uçları dışında, pürüzsüzdür. Demek ki nokta doğru parçasını kestiğinde $F$ sabit kalır.

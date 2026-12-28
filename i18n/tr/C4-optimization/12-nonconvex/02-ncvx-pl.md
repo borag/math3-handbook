@@ -1,7 +1,7 @@
 ---
 title: "Polyak-Łojasiewicz eşitsizliği"
 source: content/C4-optimization/12-nonconvex/02-ncvx-pl.md
-source_hash: "fa2b1113"
+source_hash: "76e070ee"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $f \colon \mathbb{R}^n \to \mathbb{R}$ türevlenebilir ve alttan sınırlı olsu
 $$ \frac12 \lVert \nabla f(x) \rVert^2 \ge \mu \big( f(x) - f_{\inf} \big) \qquad \text{şu noktaların her biri için: } x . $$ {#eq:ncvx-pl}
 :::
 
+::: lean def:ncvx-pl
+:::
+
 Ona PL eşitsizliği de deriz. Özel olarak her kritik nokta global bir minimum noktasıdır: $\nabla f(x) = 0$ ise $f(x) = f_{\inf}$ olur. Minimum noktası tek olmayabilir ve $f$ dışbükey olmayabilir.
 
 ::: proposition prop:ncvx-strongly-convex-pl (Kuvvetli dışbükey fonksiyonlar)
@@ -23,6 +26,9 @@ Türevlenebilir ve $\mu$-kuvvetli dışbükey (@def:cvxf-strongly-convex) bir fo
 
 ::: proof
 Bu @eq:cvxf-pl eşitsizliğidir. Sabit bir $x$ için @eq:cvxf-strong-lower eşitsizliğinin sağ tarafı $y$'nin kuadratik bir fonksiyonudur; en küçük değerini $y = x - \nabla f(x)/\mu$ noktasında alır ve bu değer $f(x) - \lVert \nabla f(x) \rVert^2/(2\mu)$'dür. Dolayısıyla her $y$ için $f(y)$ en az bu değerdir ve $f_{\inf}$ de öyledir.
+:::
+
+::: lean prop:ncvx-strongly-convex-pl
 :::
 
 ## Dışbükey olmayan bir fonksiyon
@@ -50,6 +56,9 @@ Dışbükey olmayan ve PL eşitsizliğini sağlayan bir fonksiyon. (a) $f(x) = x
 $f$ L-pürüzsüz olsun ve PL eşitsizliğini $\mu$ sabitiyle sağlasın. $t = 1/L$ adımlı gradyan inişi şunu sağlar:
 $$ f(x_k) - f_{\inf} \le \Big( 1 - \frac{\mu}{L} \Big)^k \big( f(x_0) - f_{\inf} \big) . $$ {#eq:ncvx-pl-linear}
 Yinelemeler $f$'nin bir $\bar x$ global minimum noktasına yakınsar ve $q = \sqrt{1 - \mu/L}$ ile bir $C$ sabiti için $\lVert x_k - \bar x \rVert \le C q^k$ olur.
+:::
+
+::: lean thm:ncvx-pl-linear
 :::
 
 İspatın planı şöyledir. Ayrıntılar ve $C$ sabiti @exr:ncvx-pl-linear-proof alıştırmasında istenir.

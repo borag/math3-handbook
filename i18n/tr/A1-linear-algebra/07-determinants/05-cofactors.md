@@ -1,7 +1,7 @@
 ---
 title: Kofaktörler
 source: content/A1-linear-algebra/07-determinants/05-cofactors.md
-source_hash: "53fc7d8a"
+source_hash: "bfa43602"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Her parantez, 1. satır ve bir sütun silindiğinde geriye kalan $2 \times 2$ de
 $A$, $n \ge 2$ olan $n \times n$ bir matris olsun. $A$'nın $M_{ij}$ **minör**ü (minor), $A$'nın $i$. satırı ve $j$. sütunu silindiğinde geriye kalan $(n - 1) \times (n - 1)$ matrisin determinantıdır.
 :::
 
+::: lean def:minor
+:::
+
 ::: definition def:cofactor (Kofaktör)
 $A$'nın $(i, j)$ elemanının **kofaktör**ü (cofactor) $C_{ij} = (-1)^{i + j} M_{ij}$ sayısıdır.
+:::
+
+::: lean def:cofactor
 :::
 
 $(-1)^{i + j}$ işareti bir dama tahtası düzenini izler ve köşegen üzerinde $+$ vardır:
@@ -68,6 +74,9 @@ Yok etme ve açılım birbirine iyi uyar. Determinantı değiştirmeyen satır i
 4. | $M$, $A$'nın 1. satırı ve $j$. sütunu silinmiş hâli olsun
 5. | $\det M$ değerini bu yöntemle bulup $d = d + (-1)^{1 + j} a_{1j} \cdot \det M$ yapın
 6. $d$ değerini döndürün
+:::
+
+::: lean alg:det-cofactor
 :::
 
 Go fonksiyonu satırın sıfır elemanlarını atlar. Bu, yöntemin izin verdiği tek ucuz kazançtır.

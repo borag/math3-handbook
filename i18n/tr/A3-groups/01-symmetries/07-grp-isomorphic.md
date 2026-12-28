@@ -1,7 +1,7 @@
 ---
 title: İki grup ne zaman aynıdır
 source: content/A3-groups/01-symmetries/07-grp-isomorphic.md
-source_hash: "5b08de2a"
+source_hash: "35eff82e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ \varphi(ab) = \varphi(a)\,\varphi(b) \quad \text{şu değerlerin her biri iç
 $G$'den $H$'ye bir izomorfizma varsa bu gruplar izomorftur ve $G \cong H$ yazılır.
 :::
 
+::: lean def:grp-isomorphism
+:::
+
 Soldaki $ab$ çarpımı $G$ içinde, sağdaki çarpım $H$ içinde alınır. Bir grup $+$ ile yazılmışsa kural o tarafta $+$ ile okunur: yukarıdaki $\varphi(k) = 2^k$ için $\varphi(a + b) = \varphi(a)\varphi(b)$ olur. Tablolar açısından $\varphi$, $a$ satırı ile $b$ sütunundaki elemanı, $\varphi(a)$ satırı ile $\varphi(b)$ sütunundaki elemana götürür. Demek ki bir izomorfizma, elemanların bir yeniden adlandırılmasıdır ve bir [[cayley-table|Cayley tablosu]]nu ötekine çevirir.
 
 İki örnek daha. $0 \mapsto 1$ ve $1 \mapsto -1$ ile verilen $\mathbb{Z}/2 \to \{1, -1\}$ dönüşümü, çarpma altındaki $\{1, -1\}$ grubuna bir izomorfizmadır: $1 + 1 = 0$ işlemi $(-1)(-1) = 1$ işlemine gider. Üstel fonksiyon $x \mapsto e^x$, $\mathbb{R}$'den pozitif gerçek sayılara birebir örten bir fonksiyondur ve $e^{a+b} = e^a e^b$ olur. Yani toplama altında gerçek sayılar ile çarpma altında pozitif gerçek sayılar izomorftur ve logaritma ters izomorfizmadır. Logaritma tabloları, üç yüzyıl boyunca bu izomorfizma sayesinde çarpımları toplamlara çevirdi.
@@ -40,6 +43,9 @@ $e_G e_G = e_G$ eşitliğinden $\varphi(e_G)\varphi(e_G) = \varphi(e_G)$ elde ed
 Ters dönüşüm $\varphi^{-1}$ birebir örtendir (@thm:bijective-iff-inverse). $H$ içinde $x$ ve $y$ alın, $a = \varphi^{-1}(x)$ ve $b = \varphi^{-1}(y)$ olsun. O zaman $\varphi(ab) = xy$ olur, dolayısıyla $\varphi^{-1}(xy) = ab = \varphi^{-1}(x)\varphi^{-1}(y)$.
 :::
 
+::: lean prop:grp-isomorphism-basics
+:::
+
 İzomorfizma eşitlik gibi davranır. Her grup, birim fonksiyonla kendisine izomorftur. $G \cong H$ ise önermeye göre $H \cong G$ olur. $\varphi \colon G \to H$ ve $\psi \colon H \to K$ izomorfizmalar ise $\psi \circ \varphi$ birebir örtendir (@cor:fun-comp-bijective) ve $\psi(\varphi(ab)) = \psi(\varphi(a))\,\psi(\varphi(b))$ olur. Böylece $\cong$, herhangi bir grup kümesi üzerinde bir [[equivalence-relation|denklik bağıntısı]]nın üç özelliğine sahiptir.
 
 ::: proposition prop:grp-isomorphism-invariants (İzomorfizmanın değişmezleri)
@@ -52,6 +58,9 @@ $G \cong H$ olsun. O zaman:
 
 ::: proof
 Bir $\varphi$ izomorfizması birebir örtendir, bu birinci iddiayı verir. $G$ değişmeli ise $H$ içinde $x = \varphi(a)$ ve $y = \varphi(b)$ alın. O zaman $xy = \varphi(ab) = \varphi(ba) = yx$ olur. Aynı akıl yürütme $\varphi^{-1}$ ile karşıtını verir. Üçüncü iddia için: $\varphi$ birebir olduğundan ve $e_G$'yi $e_H$'ye götürdüğünden, ancak ve ancak $\varphi(g)^k = \varphi(g^k) = e_H$ ise $g^k = e_G$ olur. Böylece $g$ ile $\varphi(g)$'nin mertebesi aynıdır ve $\varphi$, $G$ içindeki mertebesi $n$ olan elemanları $H$ içindeki mertebesi $n$ olan elemanlara örten biçimde götürür.
+:::
+
+::: lean prop:grp-isomorphism-invariants
 :::
 
 Değişmezler “bu gruplar farklı mı?” sorusunu yanıtlar. $\mathbb{Z}/6$ ve $S_3$ gruplarının ikisinin de altı elemanı vardır ama $\mathbb{Z}/6$ değişmeli, $S_3$ değişmeli değildir, bu yüzden izomorf değildirler. $\mathbb{Z}/4$ ve $U(8)$ gruplarının ikisi de 4 mertebeli değişmeli gruplardır. Ama $\mathbb{Z}/4$ içinde $1$'in mertebesi 4'tür, $U(8)$ içinde ise $1$ dışındaki her elemanın mertebesi 2'dir. Yani $U(8) \not\cong \mathbb{Z}/4$ olur ve Klein dörtlü grubu mertebesi 4 olan ikinci bir gruptur.

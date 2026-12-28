@@ -1,7 +1,7 @@
 ---
 title: Zayıf dualite
 source: content/C4-optimization/04-lagrange-duality/02-ldual-weak.md
-source_hash: "c37c8dd5"
+source_hash: "cc950a4c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Dual fonksiyonun her değeri $p^*$ için bir alt sınırdır. En iyi sınır, ye
 Primal problemin **dual problem**i şudur:
 $$ \text{maksimize edin: } q(\lambda, \nu) \quad \text{kısıtlar:} \quad \lambda \ge 0 . $$ {#eq:ldual-dual-problem}
 $\lambda \ge 0$ ve $q(\lambda, \nu) > -\infty$ ise $(\lambda, \nu)$ ikilisine dual olurlu denir. Dualin optimal değeri $d^* = \sup \{ q(\lambda, \nu) : \lambda \ge 0 \}$'dir ve bu değere ulaşan ikiliye dual optimal denir.
+:::
+
+::: lean def:ldual-dual-problem
 :::
 
 Dual problem, Bölüm 3 anlamında bir dışbükey problemdir: dışbükey bir küme üzerinde içbükey bir fonksiyonu maksimize eder, bu da dışbükey $-q$ fonksiyonunu minimize etmekle aynıdır. Primal problem dışbükey olsa da olmasa da bu böyledir. Dualin her kısıt için bir tane olmak üzere $m + p$ değişkeni ve yalnızca $\lambda \ge 0$ işaret kısıtları vardır. $q > -\infty$ koşulu, @prop:ldual-lp-dual önermesinde olduğu gibi, çoğu zaman başka kısıtlar da getirir. Orada doğrusal programın duali, $\lambda = c + A^{\mathsf T} \nu$ değerinin $\ge 0$ olması gerektiğinden, “$A^{\mathsf T} \nu + c \ge 0$ kısıtıyla $-\langle b, \nu \rangle$ fonksiyonunu maksimize edin” olur. $y = -\nu$ ile bu, şu doğrusal programdır:
@@ -28,10 +31,16 @@ $$ q(\lambda, \nu) \le \mathcal{L}(x, \lambda, \nu) = f(x) + \sum_i \lambda_i g_
 Olurlu $x$ üzerinden infimumu, $\lambda \ge 0$ ve $\nu$ üzerinden supremumu alın.
 :::
 
+::: lean thm:ldual-weak
+:::
+
 Bu eşitsizliğe **zayıf dualite** (weak duality) denir. Dışbükey olsun olmasın her problem için geçerlidir ve hiçbir varsayım gerektirmez. $p^* = -\infty$ ise $d^* = -\infty$ çıkar, yani dualin hiçbir olurlu ikilisi yoktur. Dual üstten sınırsızsa primal olurlu değildir.
 
 ::: definition def:ldual-gap (Dualite boşluğu)
 Her ikisi de sonlu olduğunda $p^* - d^*$ farkına problemin **dualite boşluğu** (duality gap) denir. Olurlu bir $x$ ve dual olurlu bir $(\lambda, \nu)$ ikilisi için $f(x) - q(\lambda, \nu) \ge 0$ sayısı, ikilinin boşluğudur.
+:::
+
+::: lean def:ldual-gap
 :::
 
 Bir ikilinin boşluğu bir programın hesaplayabileceği bir sayıdır ve optimal değere olan uzaklığı iki yandan sınırlar.
@@ -40,6 +49,9 @@ Bir ikilinin boşluğu bir programın hesaplayabileceği bir sayıdır ve optima
 $x$ olurlu ve $(\lambda, \nu)$ dual olurlu olsun. O zaman
 $$ q(\lambda, \nu) \le d^* \le p^* \le f(x) , $$
 yani $x$'in değeri optimal değerden en çok $f(x) - q(\lambda, \nu)$ kadar uzaktır. İkilinin boşluğu $0$ ise $x$ primal optimaldir, $(\lambda, \nu)$ dual optimaldir ve $p^* = d^*$ olur.
+:::
+
+::: lean cor:ldual-certificate
 :::
 
 Yaklaşık bir minimum noktası bulduğunu ileri süren bir program, sertifika olarak dual olurlu bir ikili ekleyebilir. Herkes iki sayıyı hesaplayarak bu iddiayı kontrol edebilir. @sec:ldual-function kısmındaki program, kuadratik bir program için bu tür $q(\lambda)$ alt sınırlarını hesaplar. Bölüm 9'daki yöntemler, bir ikilinin boşluğu bir toleransın altına düşünce durur.

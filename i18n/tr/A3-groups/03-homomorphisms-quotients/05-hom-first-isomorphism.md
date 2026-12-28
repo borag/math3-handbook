@@ -1,7 +1,7 @@
 ---
 title: Birinci izomorfizma teoremi
 source: content/A3-groups/03-homomorphisms-quotients/05-hom-first-isomorphism.md
-source_hash: "1fa69c44"
+source_hash: "d58d5a9a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $N$, $G$'nin bir normal alt grubu olsun ve $\varphi : G \to H$, $N \subseteq \ke
 $aN = bN$ ise $a^{-1}b \in N \subseteq \ker \varphi$ olur, bu yüzden @prop:hom-injective-kernel gereğince $\varphi(a) = \varphi(b)$ bulunur. @prop:well-defined-quotient-map gereğince $\bar\varphi(aN) = \varphi(a)$ koşulunu sağlayan tek bir $\bar\varphi$ fonksiyonu vardır. Bu fonksiyon bir homomorfizmadır: $\bar\varphi((aN)(bN)) = \bar\varphi(abN) = \varphi(ab) = \varphi(a)\varphi(b)$. Değerleri $\varphi$'nin değerleridir ve ancak ve ancak $a \in \ker \varphi$ ise $\bar\varphi(aN) = e$ olur.
 :::
 
+::: lean prop:hom-universal
+:::
+
 ## Teorem
 
 ::: theorem thm:hom-first-isomorphism (Birinci izomorfizma teoremi)
@@ -28,6 +31,9 @@ ve bu izomorfizma $\bar\varphi(a \ker \varphi) = \varphi(a)$ ile verilir.
 
 ::: proof
 @prop:hom-universal önermesinde, @prop:hom-kernel-normal gereğince normal olan $N = \ker \varphi$ alt grubunu alın. $\bar\varphi$ dönüşümü $\operatorname{im} \varphi$ üzerine bir homomorfizmadır. Çekirdeği $\{aN : a \in N\} = \{N\}$ kümesidir. Bu küme yalnızca $G/N$'nin birim elemanını içerir, bu yüzden @prop:hom-injective-kernel gereğince $\bar\varphi$ birebirdir.
+:::
+
+::: lean thm:hom-first-isomorphism
 :::
 
 @fig:hom-first-isomorphism içindeki resim teoremi bir üçgen olarak çizer. $\varphi$ dönüşümü, çekirdeğin her yan kümesini bir noktaya birleştiren $\pi$ bölüm dönüşümünün ardından $\bar\varphi$ izomorfizmasının uygulanmasıdır. Sonlu $G$ için teorem @eq:hom-count eşitliğini içerir, çünkü $|G|/|\ker \varphi| = |\operatorname{im} \varphi|$ olur.

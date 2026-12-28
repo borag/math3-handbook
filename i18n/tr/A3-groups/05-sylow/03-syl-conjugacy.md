@@ -1,7 +1,7 @@
 ---
 title: Eşleniklik ve Sylow alt gruplarının sayısı
 source: content/A3-groups/05-sylow/03-syl-conjugacy.md
-source_hash: "5d2fb746"
+source_hash: "d81712d2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $G$ sonlu bir grup, $P$ bu grubun bir Sylow $p$-alt grubu ve $Q$ de $G$'nin bir 
 $X = G/P$, $P$'nin sol yan kümelerinin kümesi olsun. Bu kümenin $[G : P] = m$ elemanı vardır ve $p \nmid m$. $Q$, $X$ üzerinde soldan çarpmayla etki etsin: $q \cdot gP = qgP$. $Q$ bir $p$-grubu olduğundan @prop:act-fixed-points-mod-p ile $|X^Q| \equiv m \not\equiv 0 \pmod p$ bulunur. Yani bir $gP$ yan kümesi her $q \in Q$ tarafından sabit tutulur.
 
 Şimdi $qgP = gP$ ifadesi $g^{-1} q g \in P$ demektir, yani $q \in gPg^{-1}$. Böylece $Q \subseteq gPg^{-1}$ olur. $Q$ aynı zamanda bir Sylow $p$-alt grubuysa $Q$ ve $gPg^{-1}$'nin ikisinin de $p^k$ elemanı vardır, dolayısıyla $Q = gPg^{-1}$.
+:::
+
+::: lean thm:syl-second
 :::
 
 Teoremin ikinci bir okunuşu vardır. Her $p$-alt grubu bir Sylow $p$-alt grubunun içinde yer alır, yani Sylow $p$-alt grupları en büyük $p$-alt gruplarıdır. Örneğin $S_4$'ün mertebesi 2 ya da 4 olan her alt grubu, @fig:syl-s4-two-subgroups içindeki üç $D_4$ kopyasından birinin içindedir.
@@ -48,12 +51,18 @@ $G$, $\operatorname{Syl}_p(G)$ üzerinde eşlemeyle etki etsin: $g \cdot Q = gQg
 3\. madde için $P$ alt grubu $\operatorname{Syl}_p(G)$ üzerinde eşlemeyle etki etsin. @prop:act-fixed-points-mod-p ile $n_p$, sabit noktaların sayısına $p$ modülünde denktir. $P$ alt grubu bir sabit noktadır. $Q$ herhangi bir sabit nokta olsun: her $x \in P$ için $xQx^{-1} = Q$, yani $P \subseteq N_G(Q)$. O zaman $P$ ve $Q$, $N_G(Q)$'nun mertebesi $p^k$ olan alt gruplarıdır. $|N_G(Q)|$, $|G|$'yi böldüğünden bunlar $N_G(Q)$'nun Sylow $p$-alt gruplarıdır. @thm:syl-second teoremini $N_G(Q)$ grubunda uygulayınca $P = yQy^{-1}$ olacak biçimde bir $y \in N_G(Q)$ bulunur. Ama $N_G(Q)$ tanımına göre $yQy^{-1} = Q$'dur. Demek ki $P = Q$, tek bir sabit nokta vardır ve $n_p \equiv 1 \pmod p$.
 :::
 
+::: lean thm:syl-third
+:::
+
 ::: corollary cor:syl-normal-iff-unique (Normal bir Sylow alt grubu)
 $P$, $G$'nin bir Sylow $p$-alt grubu olsun. O zaman ancak ve ancak $P$, $G$'de normal ise $n_p = 1$ olur.
 :::
 
 ::: proof
 @thm:syl-second ile Sylow $p$-alt grupları $gPg^{-1}$ eşlenikleridir. Dolayısıyla ancak ve ancak her $g$ için $gPg^{-1} = P$ ise $n_p = 1$ olur. Bu da normal alt grubun tanımıdır.
+:::
+
+::: lean cor:syl-normal-iff-unique
 :::
 
 ::: example ex:syl-counts (S4 ve A5 içindeki sayılar)

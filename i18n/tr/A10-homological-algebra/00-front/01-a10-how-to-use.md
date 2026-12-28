@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/A10-homological-algebra/00-front/01-a10-how-to-use.md
-source_hash: "144f06fb"
+source_hash: "c56b7966"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Yeni bir fikir önce, bir satıra sığan bir örnekte görülür. Sonra tanımlar, tam ispatlı teoremler ve daha fazla örnek gelir. Uzun bir ispat, numaralı adımlarla yazılmış planıyla başlar ve ispat bu planı izler. Adı “Dikkat” olan bir kutu, yapılması kolay bir hatanın adını koyar ve bu hataların birçoğu işaretlerle ilgilidir.
 5. Algoritmalar. Her bölüm Go dilinde programlarla birlikte algoritmalar verir. Tam sayı matrislerinin bir kompleksinin kohomolojisi, bir minimal çözülüm, bir spektral dizinin bütün sayfaları ve bir koçevrime karşılık gelen grup bunlara örnektir. Programlar kitabın kaynağındaki `examples/A10` klasöründedir ve sayılarını kontrol eden testlerle birliktedir.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de türetilmiş funktörler, grup kohomolojisi, üçgenlenmiş kategoriler ve türetilmiş kategoriler vardır. Global boyut ve Hochschild kohomolojisi yoktur; bu yüzden bu kitabın bazı teoremleri hâlâ biçimsel bir ispat bekler. Her bölümde bir Lean alıştırması vardır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir, F6, Bölüm 13 ise Mathlib'deki kategorileri gösterir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de türetilmiş funktörler, grup kohomolojisi, üçgenlenmiş kategoriler ve türetilmiş kategoriler vardır. Global boyut ve Hochschild kohomolojisi yoktur; bu yüzden bu kitabın bazı teoremleri hâlâ biçimsel bir ispat bekler. Her bölümde bir Lean alıştırması vardır. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir, F6, Bölüm 13 ise Mathlib'deki kategorileri gösterir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevaplar bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

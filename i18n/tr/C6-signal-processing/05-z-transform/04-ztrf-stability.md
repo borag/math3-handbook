@@ -1,7 +1,7 @@
 ---
 title: "Kökler olmadan kararlılık"
 source: content/C6-signal-processing/05-z-transform/04-ztrf-stability.md
-source_hash: "b44912d6"
+source_hash: "6e6e0806"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Buradan sonra $P(z) = z^N + c_1 z^{N-1} + \dots + c_N$, katsayıları gerçek ya
 
 İşaret farkıyla, $c_N$ köklerin çarpımıdır. $|c_N| \ge 1$ ise bir kökün modülü en az $1$'dir. $|c_N| < 1$ ise henüz hiçbir şey bilmeyiz, ama dereceyi bir düşürebiliriz. Araç, ters çevrilmiş $P^*(z) = z^N\, \overline{P(1/\bar z)} = 1 + \bar c_1 z + \dots + \bar c_N z^N$ polinomudur. $|z| = 1$ için $1/\bar z = z$'dir, dolayısıyla $|P^*(z)| = |P(z)|$'dir. $\gamma = c_N = P(0)$ koyun. O zaman $P - \gamma P^*$'ın sabit terimi $0$'dır, dolayısıyla onu $z$'ye bölebiliriz.
 
-::: theorem thm:ztrf-schur-cohn (Schur ve Cohn testi)
+::: theorem thm:ztrf-schur-cohn (Schur ve Cohn testi) {lean="none: this library has only part (a), not the step and the test itself"}
 $P$, derecesi $N \ge 1$ olan, katsayıları karmaşık bir monik polinom olsun ve $\gamma = P(0)$ olsun.
 
 (a) $|\gamma| \ge 1$ ise $P$'nin $|z| \ge 1$ olan bir kökü vardır.
@@ -56,9 +56,6 @@ Rouché teoremi (@thm:argp-rouche) gereğince $G$'nin açık diskteki sıfırlar
 Şimdi $Q$'nun bütün kökleri açık diskte olsun. O zaman $G$'nin orada $N$ sıfırı vardır, çember üzerinde ise hiç sıfırı yoktur. Çemberin bir $z_0$ noktası için $P(z_0) = 0$ ise $|P^*(z_0)| = |P(z_0)| = 0$ ve $G(z_0) = 0$'dır, bu bir çelişkidir. Demek ki çember üzerinde $P \ne 0$'dır, orada @eq:ztrf-rouche geçerlidir ve aynı teorem gereğince $P$'nin açık diskte $N$ sıfırı vardır.
 
 (c) Süreç, kökü olmayan $P_0 = 1$'e ulaşırsa, (b) gereğince $P_1, P_2, \dots, P_N$'nin bütün kökleri açık disktedir. Süreç $|\gamma_n| \ge 1$ olan $P_n$'de durursa, (a) gereğince $P_n$'nin açık diskin dışında bir kökü vardır. (b) gereğince $P_{n+1}, \dots, P_N$'nin de vardır.
-:::
-
-::: lean thm:ztrf-schur-cohn
 :::
 
 $\gamma_N, \dots, \gamma_1$ sayıları **Schur-Cohn testi**nin (Schur-Cohn test) test sayılarıdır. Gerçek katsayılar için gerçektirler. Bir duruş, bir kökün birim çemberin üzerinde ya da dışında olduğunu söyler, daha fazlasını söylemez. Örneğin $z - 1$ ve $z - 2$ hemen durur; $z^2 + \frac52 z + 1$ ise, kökleri $-\frac12$ ve $-2$ olduğu hâlde, $\gamma_2 = 1$ ile durur.

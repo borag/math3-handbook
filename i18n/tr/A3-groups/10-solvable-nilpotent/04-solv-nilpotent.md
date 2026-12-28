@@ -1,7 +1,7 @@
 ---
 title: Nilpotent gruplar
 source: content/A3-groups/10-solvable-nilpotent/04-solv-nilpotent.md
-source_hash: "a49db5ac"
+source_hash: "b372bcc4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,10 +24,16 @@ $$ G = G_0 \supseteq G_1 \supseteq \dots \supseteq G_n = \{e\} $$
 zinciridir ve her $i$ için $[G, G_i] \subseteq G_{i+1}$ koşulunu sağlar.
 :::
 
+::: lean def:solv-central-series
+:::
+
 Bu koşul, $G_i/G_{i+1}$'in $G/G_{i+1}$'in merkezinde yer aldığını söyler. Gerçekten, $x \in G$ ve $y \in G_i$ için $xG_{i+1}$ ve $yG_{i+1}$ yan kümeleri ancak ve ancak $[x, y] \in G_{i+1}$ olduğunda birbiriyle değişmelidir. Özellikle her $G_i/G_{i+1}$ çarpanı değişmelidir.
 
 ::: definition def:solv-nilpotent (Nilpotent grup)
 Bir $G$ grubunun bir merkezî serisi varsa bu gruba **nilpotent grup** (nilpotent group) denir.
+:::
+
+::: lean def:solv-nilpotent
 :::
 
 Değişmeli bir $G$ grubu, $G \supseteq \{e\}$ merkezî serisiyle nilpotenttir. Yukarıdaki zincir $Q_8$'in nilpotent olduğunu gösterir. Aynısı $D_4$ için de geçerlidir: merkezi ve komütatör alt grubu ikisi de $\{e, r^2\}$'dir ve $D_4 \supseteq \{e, r^2\} \supseteq \{e\}$ bir merkezî seridir.
@@ -40,6 +46,9 @@ Her nilpotent grup çözülebilirdir.
 Bir merkezî seri $G$'nin normal alt gruplarından oluşur, bu yüzden her $G_{i+1}$, $G_i$ içinde normaldir ve seri bir alt normal seridir. Yukarıda gördüğümüz gibi çarpanları değişmelidir.
 :::
 
+::: lean prop:solv-nilpotent-solvable
+:::
+
 Karşıtı doğru değildir. $S_3$'ün merkezi $\{e\}$'dir, bu yüzden $S_3$'ün bir merkezî serisinin hiçbir katmanı $\{e\}$'den başlayamaz: sondaki aşikâr olmayan $G_{n-1}$ terimi $[G, G_{n-1}] = \{e\}$ koşulunu sağlardı ve dolayısıyla merkezde yer alırdı. Demek ki $S_3$ çözülebilirdir ama nilpotent değildir.
 
 ## Alt ve üst merkezî seriler
@@ -50,12 +59,18 @@ Karşıtı doğru değildir. $S_3$'ün merkezi $\{e\}$'dir, bu yüzden $S_3$'ün
 $G$ bir grup olsun. $\gamma_1(G) = G$ ve $\gamma_{i+1}(G) = [G, \gamma_i(G)]$ olsun. $\gamma_1(G) \supseteq \gamma_2(G) \supseteq \dots$ zincirine $G$'nin **alt merkezî seri**si (lower central series) denir.
 :::
 
+::: lean def:solv-lower-central
+:::
+
 $\gamma_i(G)$ için $\gamma_i$ yazarız. Böylece $\gamma_2 = G'$ olur. Her $\gamma_i$, @lem:solv-derived-normal ispatındaki gibi $G$ içinde normaldir: bir otomorfizma, $y \in \gamma_i$ olmak üzere $[x, y]$'yi, $\varphi(y) \in \gamma_i$ olmak üzere $[\varphi(x), \varphi(y)]$'ye götürür. Zincir aşağı iner, çünkü $x \in G$ ve $y \in \gamma_i$ için $[x, y] = (xyx^{-1})y^{-1}$ komütatörü $\gamma_i$ içindedir.
 
 ::: definition def:solv-upper-central (Üst merkezî seri)
 $G$ bir grup olsun. $Z_0 = \{e\}$ olsun ve şunu tanımlayın:
 $$ Z_{i+1} = \{ x \in G : [x, y] \in Z_i \text{, şu değerlerin her biri için: } y \in G \}. $$
 $Z_0 \subseteq Z_1 \subseteq Z_2 \subseteq \dots$ zincirine $G$'nin **üst merkezî seri**si (upper central series) denir.
+:::
+
+::: lean def:solv-upper-central
 :::
 
 Böylece $Z_1 = Z(G)$ merkezdir. Genel olarak $Z_{i+1}/Z_i$, $G/Z_i$'nin merkezidir, çünkü $xZ_i$ ancak ve ancak her $y$ için $[x, y] \in Z_i$ olduğunda her $yZ_i$ ile değişmelidir. Karşılık teoremine (@thm:hom-correspondence) göre $Z_{i+1}$, $G$'nin normal bir alt grubudur. Alt seri aşağı inmenin en hızlı yoludur, üst seri ise yukarı çıkmanın en hızlı yoludur.
@@ -72,10 +87,16 @@ Sonra $G_n = \{e\} = Z_0$ olur. $G_{n-i} \subseteq Z_i$ olduğunu varsayalım ve
 $\gamma_{c+1} = \{e\}$ olsun. $[G, \gamma_i] = \gamma_{i+1}$ olduğundan $\gamma_1 \supseteq \dots \supseteq \gamma_{c+1}$ zinciri $n = c$ olan bir merkezî seridir. $i = c$ için ikinci kapsama $G = \gamma_1 \subseteq Z_c$ verir. Tersine, $Z_c = G$ olsun. $Z_{i+1}$'in tanımına göre $[G, Z_{i+1}] \subseteq Z_i$ olduğundan $G = Z_c \supseteq Z_{c-1} \supseteq \dots \supseteq Z_0 = \{e\}$ zinciri bir merkezî seridir. $i = c$ için ilk kapsama $\gamma_{c+1} \subseteq Z_0 = \{e\}$ verir.
 :::
 
+::: lean prop:solv-lower-upper
+:::
+
 Demek ki bir grup ancak ve ancak alt merkezî serisi $\{e\}$'ye ulaşıyorsa nilpotenttir, yine ancak ve ancak üst merkezî serisi $G$'ye ulaşıyorsa nilpotenttir. İkisi de aynı sayıda adım atar.
 
 ::: definition def:solv-class (Nilpotentlik sınıfı)
 Nilpotent bir $G$ grubunun **nilpotentlik sınıfı** (nilpotency class), $\gamma_{c+1} = \{e\}$ olan, ya da aynı şekilde $Z_c = G$ olan en küçük $c \geq 0$ sayısıdır.
+:::
+
+::: lean def:solv-class
 :::
 
 Aşikâr grubun sınıfı 0'dır, aşikâr olmayan bir değişmeli grubun sınıfı 1'dir. $Q_8$ ve $D_4$ gruplarının sınıfı 2'dir. İki serinin uzunluğu aynı olabilir ve yine de terim terim farklı olabilir. @fig:solv-upper-lower bunları mertebesi 16 olan iki grup için karşılaştırır. Düzgün sekizgenin simetrileri olan $D_8$'de aynı alt grupları kullanırlar. $\mathbb{Z}/2 \times D_4$'te $Z_1 = \mathbb{Z}/2 \times \{e, r^2\}$ merkezinin mertebesi 4'tür, $\gamma_2 = \{0\} \times \{e, r^2\}$'nin mertebesi ise 2'dir.
@@ -118,6 +139,9 @@ Her sonlu $p$-grubu nilpotenttir.
 
 ::: proof
 $G$ mertebesi $p^n$ olan bir grup olsun. $Z_i \neq G$ olsun. O zaman $G/Z_i$ birden fazla elemanı olan bir $p$-grubudur, bu yüzden merkezi $Z_{i+1}/Z_i$ aşikâr değildir (@prop:act-p-group-center) ve $Z_{i+1} \supsetneq Z_i$ olur. Üst merkezî seri $G$'ye ulaşana kadar kesin olarak büyür ve $G$ sonlu olduğundan bir $c$ için $Z_c = G$ olur.
+:::
+
+::: lean prop:solv-p-group-nilpotent
 :::
 
 İspat sınıfı da sınırlar. $|G| = p^n$ ve $n \geq 2$ olsun ve $G$'nin sınıfı $c \geq 2$ olsun. $G/Z_{c-1}$ bölüm grubu, $G/Z_{c-2}$'nin kendi merkezine göre bölüm grubudur. Bu grup devirli olsaydı $G/Z_{c-2}$ değişmeli olurdu (@exr:hom-center-cyclic-quotient) ve $Z_{c-1}$ bütün $G$ olurdu. Demek ki $G/Z_{c-1}$'in mertebesi en az $p^2$'dir ve altındaki $c - 1$ adımın her birinin indeksi en az $p$'dir. Dolayısıyla $c \leq n - 1$ olur.

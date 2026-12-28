@@ -1,7 +1,7 @@
 ---
 title: "Kantil regresyonu"
 source: content/C5-data-analysis/02-linear-models/07-linm-quantile.md
-source_hash: "68ed5c07"
+source_hash: "38ad7727"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,7 @@ $\tau = 1/2$ için bu $\lvert u \rvert / 2$'dir. $u^+ = \max(u, 0)$ ve $u^- = \m
 
 ::: theorem thm:linm-quantile-minimizer (Kantiller kontrol kaybını minimize eder)
 $y_1, \ldots, y_n$ gerçek sayılar, $y_{(1)} \le \cdots \le y_{(n)}$ bunların sıra istatistikleri olsun, $0 < \tau < 1$ olsun ve $f(q) = \sum_i \rho_\tau(y_i - q)$ olsun.
+
 1. Bir $q$ sayısı ancak ve ancak $\#\{i : y_i < q\} \le n\tau \le \#\{i : y_i \le q\}$ ise $f$'yi minimize eder.
 2. $y_{(\lceil n\tau \rceil)}$ [[sample-quantile|örneklem kantili]] (@def:desc-sample-quantile) $f$'yi minimize eder. $n\tau$ tam sayı değilse tek minimum noktası odur. $n\tau = k$ bir tam sayıysa minimum noktaları $[y_{(k)}, y_{(k+1)}]$ aralığıdır.
 :::
@@ -49,6 +50,7 @@ minimum noktası $\tau$ düzeyindeki regresyon kantilidir ve onu uydurmaya **kan
 
 ::: theorem thm:linm-quantile-lp (Kantil regresyonu bir doğrusal programdır)
 $X$, rankı $p$ olan $n \times p$ boyutlu bir matris olsun, $y \in \mathbb{R}^n$ ve $0 < \tau < 1$ olsun.
+
 1. $F_\tau$'nun minimumu şu [[linear-program|doğrusal programın]] minimumuna eşittir:
 $$ \min_{\beta, u, v}\ \tau\, \mathbf{1}^{\mathsf T} u + (1 - \tau)\, \mathbf{1}^{\mathsf T} v \quad \text{kısıtlar:} \quad X\beta + u - v = y ,\ u \ge 0 ,\ v \ge 0 , $$ {#eq:linm-quantile-lp}
 burada $\beta$ serbesttir. Bir $\beta$ vektörü ancak ve ancak $(\beta, r^+, r^-)$, @eq:linm-quantile-lp programını çözüyorsa $F_\tau$'yu minimize eder; burada $r = y - X\beta$'dır ve pozitif ve negatif kısımlar eleman eleman alınır.

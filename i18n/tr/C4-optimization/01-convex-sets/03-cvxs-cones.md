@@ -1,7 +1,7 @@
 ---
 title: Koniler
 source: content/C4-optimization/01-convex-sets/03-cvxs-cones.md
-source_hash: "b15cbfa0"
+source_hash: "290eaae2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:cvxs-convex-cone (Dışbükey koni)
 Boş olmayan bir $K \subseteq \mathbb{R}^n$ kümesi, $x \in K$ ve $t \ge 0$ iken $tx \in K$ oluyorsa bu kümeye koni denir. Dışbükey olan bir koniye **dışbükey koni** (convex cone) denir. $x_1, \dots, x_k$ noktalarının **konik bileşim**i (conic combination), bütün $\lambda_i \ge 0$ olmak üzere $\lambda_1 x_1 + \dots + \lambda_k x_k$ noktasıdır.
+:::
+
+::: lean def:cvxs-convex-cone
 :::
 
 Bir koni $0$ noktasını içerir, çünkü $0 = 0 \cdot x$. Bir $K$ konisi, ancak ve ancak $x, y \in K$ iken $x + y \in K$ oluyorsa dışbükeydir. Gerçekten, $K$ dışbükeyse $x + y = 2 (\frac12 x + \frac12 y) \in K$ olur. Tersine, $K$ toplam altında kapalıysa $(1 - t) x + t y$, $K$'nin $(1 - t) x$ ve $t y$ noktalarının toplamıdır. Yani bir dışbükey koni, noktalarının her konik bileşimini içerir. Örtüde olduğu gibi, $S$'nin noktalarının bütün konik bileşimlerinin kümesi de $S$'yi içeren en küçük dışbükey konidir. Bunu $\operatorname{cone} S$ diye yazarız.
@@ -61,6 +64,9 @@ Bölümün açılışında $(1, 1, 0)$ çarpanları üç talebi maliyet üzerind
 ::: definition def:cvxs-dual-cone (Dual koni)
 Bir $K \subseteq \mathbb{R}^n$ kümesinin **dual koni**si (dual cone) şu kümedir:
 $$ K^* = \{ y \in \mathbb{R}^n : \langle y, x \rangle \ge 0 \text{, şu noktaların her biri için: } x \in K \} . $$ {#eq:cvxs-dual-cone}
+:::
+
+::: lean def:cvxs-dual-cone
 :::
 
 Her $x$ için $\langle y, x \rangle \ge 0$ koşulunu sağlayan $y$'lerin kümesi, 0'dan geçen kapalı bir yarı uzaydır; $x = 0$ ise bütün $\mathbb{R}^n$ olur. Yani $K^*$, 0'dan geçen kapalı yarı uzayların bir kesişimidir. $K$ dışbükey olmasa bile, her $K$ kümesi için kapalı bir dışbükey konidir. $K \subseteq L$ ise $L^* \subseteq K^*$ olur: daha büyük bir küme daha çok koşul getirir. Sonlu üreteçli bir koni için üreteçleri test etmek yeterlidir:

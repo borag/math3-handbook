@@ -1,7 +1,7 @@
 ---
 title: Dual aracılığıyla çözülen iki problem
 source: content/C4-optimization/04-lagrange-duality/07-ldual-applications.md
-source_hash: "054a4063"
+source_hash: "cf9faffd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $a_1, \dots, a_N \in \mathbb{R}^n$ noktalarının etiketleri $y_k \in \{ -1, +1 
 Etiketli $(a_k, y_k)$ noktaları için sert marjinli **destek vektör makinesi** (support vector machine, SVM) şu problemdir:
 $$ \text{minimize edin: } \tfrac12 \lVert w \rVert^2 \quad \text{kısıtlar:} \quad y_k (\langle w, a_k \rangle + \beta) \ge 1 , \quad k = 1, \dots, N , $$ {#eq:ldual-svm}
 burada değişkenler $w \in \mathbb{R}^n$ ve $\beta \in \mathbb{R}$'dir. Yeni bir $a$ noktası $\operatorname{sign}(\langle w, a \rangle + \beta)$ etiketini alır.
+:::
+
+::: lean def:ldual-svm
 :::
 
 Problem, $n + 1$ değişkenli ve $N$ kısıtlı dışbükey kuadratik bir programdır. Nokta sayısı $N$ çoğu zaman $n$'den çok büyüktür ve noktalar duale yalnızca iç çarpımları yoluyla girer.

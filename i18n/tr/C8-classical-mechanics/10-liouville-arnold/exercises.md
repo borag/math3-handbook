@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C8-classical-mechanics/10-liouville-arnold/exercises.md
-source_hash: "31993953"
+source_hash: "2fdc8cb7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -91,4 +91,7 @@ $\mathbb{R}$'nin ayrık bir alt grubu devirlidir ($n = 1$ ile @prop:larn-discret
 example (G : AddSubgroup ℝ) (h : ¬ IsAddCyclic G) : Dense (G : Set ℝ) := by
   sorry
 ```
+:::
+
+::: lean exr:larn-lean
 :::

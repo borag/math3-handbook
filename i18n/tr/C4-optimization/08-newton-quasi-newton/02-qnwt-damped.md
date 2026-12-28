@@ -1,7 +1,7 @@
 ---
 title: Sönümlü Newton yöntemi ve Newton azalması
 source: content/C4-optimization/08-newton-quasi-newton/02-qnwt-damped.md
-source_hash: "8214a785"
+source_hash: "7f5f15df"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $\nabla^2 f(x)$ pozitif tanımlı ve $\nabla f(x) \ne 0$ ise, $p = -\nabla^2 f(x
 Pozitif tanımlı bir matrisin tersi de pozitif tanımlıdır. Bu yüzden $\nabla f(x)^{\mathsf T} p = - \nabla f(x)^{\mathsf T} \nabla^2 f(x)^{-1} \nabla f(x) < 0$ olur.
 :::
 
+::: lean prop:qnwt-descent
+:::
+
 Bu, @def:gdes-descent-direction sonrasındaki açıklamanın $D = \nabla^2 f(x)^{-1}$ durumudur.
 
 ## Newton azalması
@@ -25,6 +28,9 @@ Bu, @def:gdes-descent-direction sonrasındaki açıklamanın $D = \nabla^2 f(x)^
 ::: definition def:qnwt-decrement (Newton azalması)
 $\nabla^2 f(x)$ pozitif tanımlı olsun. $f$'nin $x$ noktasındaki **Newton azalması** (Newton decrement) şudur:
 $$ \lambda(x) = \big( \nabla f(x)^{\mathsf T} \nabla^2 f(x)^{-1} \nabla f(x) \big)^{1/2} . $$ {#eq:qnwt-decrement}
+:::
+
+::: lean def:qnwt-decrement
 :::
 
 $p$ Newton adımı olmak üzere $\lambda(x)^2 = -\nabla f(x)^{\mathsf T} p = p^{\mathsf T} \nabla^2 f(x) p$ olur. Yani $\lambda(x)$, Newton adımının Hesse matrisinin verdiği $(v^{\mathsf T} \nabla^2 f(x) v)^{1/2}$ normundaki uzunluğudur. Afin değişmezdir: $g(y) = f(Ay + b)$ için @prop:qnwt-affine-invariance ispatındaki formüller $\lambda_g(y) = \lambda_f(Ay + b)$ sonucunu verir (@exr:qnwt-affine-decrement).
@@ -88,6 +94,7 @@ $f \colon \mathbb{R}^n \to \mathbb{R}$ fonksiyonu $C^2$ sınıfından olsun ve $
 $$ \mu I \preceq \nabla^2 f(x) \preceq M I , \qquad \lVert \nabla^2 f(x) - \nabla^2 f(y) \rVert \le L \lVert x - y \rVert . $$
 @alg:qnwt-damped-newton adımlarını, durma testi olmadan, $\alpha \in (0, \frac12)$ ve $\beta \in (0, 1)$ ile çalıştırın ve şunları tanımlayın:
 $$ \eta = \min \big( 1, 3 (1 - 2\alpha) \big) \frac{\mu^2}{L} , \qquad \gamma = \alpha \beta \eta^2 \frac{\mu}{M^2} . $$
+
 1. $\lVert \nabla f(x_k) \rVert \ge \eta$ ise $f(x_{k+1}) \le f(x_k) - \gamma$ olur.
 2. $\lVert \nabla f(x_k) \rVert < \eta$ ise doğru araması $t = 1$ alır, $\lVert \nabla f(x_{k+1}) \rVert < \eta$ olur ve
 $$ \frac{L}{2\mu^2} \lVert \nabla f(x_{k+1}) \rVert \le \Big( \frac{L}{2\mu^2} \lVert \nabla f(x_k) \rVert \Big)^2 . $$

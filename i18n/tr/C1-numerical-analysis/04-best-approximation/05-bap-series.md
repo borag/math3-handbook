@@ -1,7 +1,7 @@
 ---
 title: Chebyshev serisi
 source: content/C1-numerical-analysis/04-best-approximation/05-bap-series.md
-source_hash: "8a126d02"
+source_hash: "b163379c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -93,6 +93,7 @@ $[-1, 1]$ aralığının (kalın) çevresinde $\rho = 1.22$, $1.5$ ve $2$ için 
 
 ::: theorem thm:bap-analytic-decay (Analitik fonksiyonlar için azalma) {lean="none: the proof needs Chebyshev series and a contour integral on the Bernstein ellipse, which Mathlib does not have"}
 $f$, $E_\rho$ ile sınırlanan açık bölgede analitik olsun ve orada $\lvert f \rvert \le M$ olsun. O zaman
+
 1. $k \ge 1$ için $\lvert a_k \rvert \le 2M \rho^{-k}$;
 2. $f_n$ kesilmiş serisi için $\lVert f - f_n \rVert_\infty \le \dfrac{2M \rho^{-n}}{\rho - 1}$;
 3. $\cos(j\pi/n)$ Chebyshev noktalarındaki $p_n$ interpolasyon polinomu için $\lVert f - p_n \rVert_\infty \le \dfrac{4M \rho^{-n}}{\rho - 1}$.

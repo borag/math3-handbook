@@ -1,7 +1,7 @@
 ---
 title: Sol ve sağ özvektörler
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/02-ept-left-right.md
-source_hash: "93094b83"
+source_hash: "a53cf043"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu bölümde $A$ karmaşık bir $n \times n$ matristir, $x^{*}$ eşlenik devrikt
 
 ::: definition def:ept-left-eigenvector (Sol özvektör)
 $A$ matrisinin $\lambda$ özdeğeri için **sol özvektör** (left eigenvector), $y^{*} A = \lambda y^{*}$ koşulunu sağlayan sıfırdan farklı bir $y \in \mathbb{C}^n$ vektörüdür. Aynı şey şöyle de söylenir: $A^{*} y = \bar{\lambda} y$.
+:::
+
+::: lean def:ept-left-eigenvector
 :::
 
 Bu durumda sıradan bir özvektöre sağ özvektör denir. Her özdeğerin sol özvektörleri vardır, çünkü $A^{*}$ matrisinin özdeğerleri eşlenik özdeğerlerdir.

@@ -1,7 +1,7 @@
 ---
 title: Bir varyansı hesaplamanın iki yolu
 source: content/C3-numerical-linear-algebra/02-backward-stability/01-bks-opening.md
-source_hash: "59972fca"
+source_hash: "175a2b6c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ m_k = m_{k - 1} + \frac{d_k}{k} , \qquad S_k = S_{k - 1} + d_k (x_k - m_k) = 
 
 ::: proof
 $m_k$ formülü $k m_k = (k - 1) m_{k - 1} + x_k$ eşitliğinden çıkar. Sonra $x_k - m_k = d_k - d_k/k = \frac{k - 1}{k} d_k$ olur ve bu, $S_k$'nin ikinci biçimini verir. Her $a$ sayısı ve aritmetik ortalaması $m_k$ olan her $k$ sayı için $\sum_{i \le k} (x_i - a)^2 = S_k + k (m_k - a)^2$ olur, çünkü $2 (m_k - a) \sum_{i \le k} (x_i - m_k)$ çapraz terimi 0'dır. $a = m_{k - 1}$ alın. Sol taraf $S_{k - 1} + d_k^2$ olur, çünkü ilk $k - 1$ terimin aritmetik ortalaması $m_{k - 1}$'dir. Böylece $S_k = S_{k - 1} + d_k^2 - k (d_k/k)^2 = S_{k - 1} + \frac{k - 1}{k} d_k^2$ bulunur.
+:::
+
+::: lean prop:bks-welford
 :::
 
 Güncelleme, veriler aritmetik ortalamalarına yakınken küçük olan $d_k$ sapmalarıyla çalışır. $x_i^2$ gibi büyük sayıları hiç oluşturmaz. Üç algoritma `fpa` paketindedir ve `TestVariance` testi yukarıdaki sayıları yeniden üretir: tek geçiş için 30, $29.333\ldots$ ve $-170.67$; iki geçiş ve Welford güncellemesi için 30.

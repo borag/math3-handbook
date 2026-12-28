@@ -1,7 +1,7 @@
 ---
 title: Öz-uyumluluk
 source: content/C4-optimization/09-interior-point/04-ipm-self-concordance.md
-source_hash: "900b281e"
+source_hash: "b8800a77"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Engel yönteminin her merkezleme adımı, sönümlü Newton yönteminin bir çal
 $f$, açık ve dışbükey bir $D \subseteq \mathbb{R}^n$ kümesinde dışbükey ve $C^3$ sınıfından olsun. Her $x \in D$ ve $v \in \mathbb{R}^n$ için $\phi(s) = f(x + sv)$ fonksiyonu
 $$ \lvert \phi'''(s) \rvert \le 2 \, \phi''(s)^{3/2} $$ {#eq:ipm-self-concordant}
 eşitsizliğini, $x + sv \in D$ olan her $s$ için sağlıyorsa $f$ fonksiyonuna **öz-uyumlu** (self-concordant) denir.
+:::
+
+::: lean def:ipm-self-concordant
 :::
 
 Doğrusal ve dışbükey kuadratik fonksiyonlar öz-uyumludur, çünkü $\phi''' = 0$. $\phi(s) = -\log s$ için $\phi'' = 1/s^2$ ve $\phi''' = -2/s^3$ bulunur, dolayısıyla @eq:ipm-self-concordant eşitlikle sağlanır. $2$ sabiti bir ölçek seçimidir ve $-\log$ fonksiyonunun eşitliği tam sağlaması için yapılmıştır. $e^s$ fonksiyonu öz-uyumlu değildir, çünkü $\phi'''/\phi''^{3/2} = e^{-s/2}$ sınırlı değildir (@exr:ipm-log-self-concordant).
@@ -33,6 +36,7 @@ Böylece her $t \ge 0$ için $t \langle c, x \rangle - \sum_i \log (b_i - a_i^{\
 ::: theorem thm:ipm-self-concordant-newton (Öz-uyumlu bir fonksiyonda sönümlü Newton) {lean="none: Mathlib has no convergence results for the Newton method on self concordant functions"}
 $f$ kesin dışbükey ve öz-uyumlu olsun; alt düzey kümeleri kapalı olsun ve en küçük değeri $p^*$ olsun. @alg:qnwt-damped-newton algoritmasını $\alpha \in (0, \frac12)$ ve $\beta \in (0, 1)$ ile çalıştırın ve şunları tanımlayın:
 $$ \eta = \frac{1 - 2\alpha}{4} , \qquad \gamma = \frac{\alpha \beta \eta^2}{1 + \eta} . $$
+
 1. $\lambda(x_k) > \eta$ ise $f(x_{k+1}) \le f(x_k) - \gamma$ olur.
 2. $\lambda(x_k) \le \eta$ ise doğru araması $t = 1$ alır ve $2 \lambda(x_{k+1}) \le \big( 2 \lambda(x_k) \big)^2$ olur.
 

@@ -1,7 +1,7 @@
 ---
 title: Gram-Schmidt yöntemi
 source: content/A1-linear-algebra/10-orthogonality/05-gram-schmidt.md
-source_hash: "c5e0ae0c"
+source_hash: "eb248d5b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -72,6 +72,9 @@ Sonlu boyutlu her $V$ iç çarpım uzayının bir ortonormal tabanı vardır. $V
 Yöntemi $V$'nin bir tabanına uygulayın. @thm:gram-schmidt gereğince sonuç, aynı $V$ uzayını geren bir ortonormal listedir, yani bir ortonormal tabandır. İkinci iddia için $\mathbf{q}_1, \dots, \mathbf{q}_k$ ortonormal olsun. @thm:orthogonal-independent gereğince liste bağımsızdır ve @thm:basis-exists gereğince $V$'nin $\mathbf{q}_1, \dots, \mathbf{q}_k, \mathbf{a}_{k+1}, \dots, \mathbf{a}_n$ tabanına tamamlanabilir. Yöntemi uygulayın. $j \le k$ için $\mathbf{q}_j$ vektörü kendisinden öncekilere ortogonaldir, bu yüzden $\mathbf{v}_j = \mathbf{q}_j$ olur ve yöntem onu korur. Sonuç, $\mathbf{q}_1, \dots, \mathbf{q}_k$ ile başlayan bir ortonormal tabandır.
 :::
 
+::: lean cor:orth-basis-exists
+:::
+
 Şimdi @thm:complement, $\mathbb{R}^n$'den sonlu boyutlu her iç çarpım uzayına genişler.
 
 ::: corollary cor:orth-complement-any (Sonlu boyutlu her uzayda tümleyenler)
@@ -83,6 +86,9 @@ $$ V = W \oplus W^{\perp}, \qquad \dim W + \dim W^{\perp} = \dim V, \qquad (W^{\
 @prop:subspace-dimension gereğince $W$ sonlu boyutludur ve $V$'nin iç çarpımı $W$ üzerinde de bir iç çarpımdır. @cor:orth-basis-exists gereğince $W$'nin bir ortonormal tabanı vardır ve @prop:orth-projection-formula her $\mathbf{b}$ için $\mathbf{p}$ izdüşümünü verir. O zaman $\mathbf{b} = \mathbf{p} + (\mathbf{b} - \mathbf{p})$ olur; burada $\mathbf{p}$, $W$ içinde ve $\mathbf{b} - \mathbf{p}$, $W^{\perp}$ içindedir, dolayısıyla $W + W^{\perp} = V$ olur. $W \cap W^{\perp} = \{\mathbf{0}\}$ olduğundan toplam, @thm:direct-sum-criterion gereğince direkt toplamdır ve @thm:dimension-of-sum, $\dim W + \dim W^{\perp} = \dim V$ eşitliğini verir. Son iddia, @thm:complement ispatındaki gibi ikinci iddiadan çıkar.
 :::
 
+::: lean cor:orth-complement-any
+:::
+
 ## $A = QR$ ayrışımı
 
 $\mathbf{a}_j$ vektörleri, standart iç çarpımla birlikte, $m \times n$ boyutlu bir $A$ matrisinin sütunları olsun. @thm:gram-schmidt ispatının son satırı, $A$'nın $j$. sütununun ilk $j$ tane $\mathbf{q}_i$ sütununun bir bileşimi olduğunu söyler:
@@ -91,6 +97,9 @@ Matris biçiminde bu, $A = QR$ olur. Burada $Q$'nun sütunları $\mathbf{q}_j$ v
 
 ::: definition def:qr-factorization (QR ayrışımı)
 $m \times n$ boyutlu bir $A$ matrisinin **QR ayrışımı** (QR factorization), $m \times n$ boyutlu $Q$ matrisinin sütunlarının ortonormal, $n \times n$ boyutlu $R$ matrisinin üst üçgen olduğu $A = QR$ çarpımıdır.
+:::
+
+::: lean def:qr-factorization
 :::
 
 ::: figure fig:qr-columns {fig=a1-qr-columns width=0.8}

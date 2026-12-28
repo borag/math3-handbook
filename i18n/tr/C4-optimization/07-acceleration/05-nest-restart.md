@@ -1,7 +1,7 @@
 ---
 title: Yeniden başlatma ve hızlandırmanın bedeli
 source: content/C4-optimization/07-acceleration/05-nest-restart.md
-source_hash: "bb9e8b1b"
+source_hash: "b995624e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Büyük bir momentum minimum noktasından uzakta yardımcı olur, yakınında za
 
 ::: definition def:nest-restart (Uyarlamalı yeniden başlatma)
 O'Donoghue ve Candès'e [@odonoghue2015] ait olan ve @alg:nest-agd algoritmasında yapılan şu değişikliğe fonksiyon değerleriyle **uyarlamalı yeniden başlatma** (adaptive restart) denir. Bir adım $f(x_{k+1}) > f(x_k)$ verirse yöntem $x_{k+1}$ noktasını tutar, $t = 1$ ve $y_{k+1} = x_{k+1}$ yapar ve devam eder.
+:::
+
+::: lean def:nest-restart
 :::
 
 ::: algorithm alg:nest-restart (Uyarlamalı yeniden başlatmalı Nesterov yöntemi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}

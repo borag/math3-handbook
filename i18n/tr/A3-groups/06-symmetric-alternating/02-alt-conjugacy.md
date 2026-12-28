@@ -1,7 +1,7 @@
 ---
 title: Devir tipi ve eşlenik sınıfları
 source: content/A3-groups/06-symmetric-alternating/02-alt-conjugacy.md
-source_hash: "68e19657"
+source_hash: "8d880400"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:alt-cycle-type (Devir tipi)
 $\sigma \in S_n$ olsun. $\sigma$'nın devirlerinin uzunluklarını azalan sırayla yazın ve her sabit noktayı uzunluğu 1 olan bir devir sayın. Toplamı $n$ olan bu pozitif tam sayı listesine $\sigma$'nın **devir tipi** (cycle type) denir. Onu $4 + 3 + 2$ gibi bir toplam olarak yazarız.
+:::
+
+::: lean def:alt-cycle-type
 :::
 
 @fig:alt-cycle-arrows içindeki permütasyonun devir tipi $4 + 3 + 2$'dir. $S_5$ içindeki bir transpozisyonun devir tipi $2 + 1 + 1 + 1$'dir. Toplamı $n$ olan ve azalan sırayla yazılmış pozitif tam sayı listesi, $n$ sayısının bir bölüntüsüdür. $n$'nin her bölüntüsü bir permütasyonun devir tipidir: $1, 2, \dots, n$ sayılarını verilen uzunluklarda ardışık bloklara bölün ve her bloğu bir devir olarak döndürün. 5 sayısının yedi bölüntüsü vardır ve bunlar @fig:alt-classes-s5 içindeki yedi kutudur. Devir tipi, @prop:grp-permutation-order gereğince mertebeyi verir: mertebe, parçaların en küçük ortak katıdır.
@@ -36,6 +39,9 @@ $\rho = \sigma\tau\sigma^{-1}$ ise @eq:alt-relabel gereğince $\rho$'nun devirle
 Tersine, $\tau$ ve $\rho$ aynı devir tipine sahip olsun. $\tau$'nun devirlerini, sabit noktalar dâhil, en uzundan başlayarak bir satırda art arda yazın. $\rho$'nun devirlerini de onların altına aynı biçimde yazın; böylece $\rho$'nun her devri, aynı uzunluktaki bir $\tau$ devrinin altında durur. $1, \dots, n$ sayılarının her biri her satırda bir kez görünür. $\sigma$, üst satırdaki her sayıyı altındaki sayıya gönderen permütasyon olsun. O zaman $\sigma$, $\tau$'nun her $(a_1\ \dots\ a_k)$ devrini altındaki $(\sigma(a_1)\ \dots\ \sigma(a_k))$ devrine gönderir, dolayısıyla @eq:alt-relabel gereğince $\sigma\tau\sigma^{-1} = \rho$ olur.
 :::
 
+::: lean thm:alt-conjugacy
+:::
+
 Örneğin $S_5$ içinde $\tau = (1\ 2\ 3)(4\ 5)$ ve $\rho = (2\ 5\ 4)(1\ 3)$ olsun. Şöyle yazın:
 $$ \begin{matrix} (1 & 2 & 3) & (4 & 5) \\ (2 & 5 & 4) & (1 & 3) \end{matrix} $$
 ve $\sigma$'yı okuyun: $1 \mapsto 2$, $2 \mapsto 5$, $3 \mapsto 4$, $4 \mapsto 1$, $5 \mapsto 3$. Böylece $\sigma = (1\ 2\ 5\ 3\ 4)$ ve $\sigma\tau\sigma^{-1} = \rho$ olur. $\rho$'yu başka biçimlerde yazmak başka $\sigma$'lar verir. 3-devri 5'ten başlatıp $(5\ 4\ 2)$ yazmak ikinci bir $\sigma$ verir. @exr:alt-conjugators hepsini sayar.
@@ -52,6 +58,9 @@ Bu tipteki her permütasyonun merkezleyeninin $\prod_k k^{m_k} m_k!$ elemanı va
 
 ::: proof
 Her $k$ için uzunluğu $k$ olan $m_k$ boş devirli bir şablon yapın; sabit noktalar uzunluğu 1 olan devirler olarak dâhildir. $n$ yeri $1, \dots, n$ ile $n!$ yolun hepsinde doldurmak, bu tipteki her permütasyonu verir. @thm:alt-cycle-decomposition içindeki teklik uyarınca iki doldurma, ancak ve ancak yalnızca bazı devirlerin başlangıç noktaları ve eşit uzunluktaki devirlerin sırası bakımından farklıysa aynı permütasyonu verir. Uzunluğu $k$ olan her devrin $k$ başlangıç noktası vardır ve uzunluğu $k$ olan $m_k$ devir $m_k!$ sırayla dizilebilir. Böylece her permütasyon tam olarak $\prod_k k^{m_k} m_k!$ doldurmadan gelir ve bu @eq:alt-class-size sonucunu verir. @thm:alt-conjugacy gereğince bu tipteki permütasyonlar tek bir eşlenik sınıfı oluşturur ve @prop:act-class-size gereğince büyüklüğü $[S_n : C_{S_n}(\sigma)]$'dır. Yani $|C_{S_n}(\sigma)| = \prod_k k^{m_k} m_k!$ olur.
+:::
+
+::: lean prop:alt-class-size
 :::
 
 $S_5$ için yedi bölüntü, @fig:alt-classes-s5 içindeki sınıfları verir. Büyüklükleri şu toplamı verir:

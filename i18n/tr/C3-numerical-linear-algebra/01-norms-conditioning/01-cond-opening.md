@@ -1,7 +1,7 @@
 ---
 title: Neden koşullanma
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/01-cond-opening.md
-source_hash: "209433ae"
+source_hash: "96108553"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $Ax = b$ sisteminin çözümü $x_2 = (b_2 - b_1)/\delta$ ve $x_1 = b_1 - x_2$'d
 
 Bir bilgisayar bu problemi kesin olarak saklayamaz bile. Çift duyarlıkta $1 + 10^{-10}$ elemanı, en çok $u = 2^{-53} \approx 1.1 \cdot 10^{-16}$ kadar bir bağıl hatayla yuvarlanır. A2'nin pertürbasyon teoremi (@thm:man-perturbation) gereğince bu yuvarlama tek başına $x$'i $\kappa_\infty(A) \, u \approx 4.4 \cdot 10^{-6}$ civarında bir bağıl miktarda değiştirebilir. Bu yüzden hiçbir yöntem bu sistem için beş ya da altı doğru basamaktan fazlasını vaat edemez. Beş basamak veren bir yöntem işini yapmıştır. Hiç basamak vermeyen bir yöntem ise başarısız olmuştur. Koşul sayısı bu iki durumu birbirinden ayırmamızı sağlar.
 
-Bu ciltte koşullanmanın asıl kullanımı budur. Sonraki her bölüm bir algoritmanın geriye doğru kararlı olduğunu ispatlar: algoritma, verisi $u$'nun birkaç katı kadar değiştirilmiş bir problemin kesin cevabını hesaplar. Koşul sayısı da geri hatayı cevabın hatası için bir sınıra çevirir:
+Bu ciltte koşullanmanın asıl kullanımı budur. Sonraki bölümlerin birkaçı bir algoritmanın geriye doğru kararlı olduğunu ispatlar: algoritma, verisi $u$'nun birkaç katı kadar değiştirilmiş bir problemin kesin cevabını hesaplar. Koşul sayısı da geri hatayı cevabın hatası için bir sınıra çevirir:
 $$ \text{ileri hata} \lesssim \text{koşul sayısı} \times \text{geri hata} . $$ {#eq:cond-rule-of-thumb}
 C1 bu kuralı tek değişkenli fonksiyonlar için ifade etmişti (@def:flp-condition-number). Burada onu doğrusal denklem sistemleri, çarpımlar ve tersler için kesinleştiriyoruz. Bölüm 6 aynısını özdeğerler için yapar.
 

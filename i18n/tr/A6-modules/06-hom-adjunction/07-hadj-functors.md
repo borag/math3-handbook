@@ -1,7 +1,7 @@
 ---
 title: Eşlenikliğin verdikleri
 source: content/A6-modules/06-hom-adjunction/07-hadj-functors.md
-source_hash: "2bdc436e"
+source_hash: "f85ee196"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ 0 \to \operatorname{Hom}_S(M \otimes N'', P) \xrightarrow{(1 \otimes b)^*} \o
 O teoremin 3. maddesi gereğince, $v = 1_P$ ile, $(1 \otimes b)^*$ dönüşümünü $b^*$ dönüşümüne, $(1 \otimes a)^*$ dönüşümünü $a^*$ dönüşümüne çevirirler. Demek ki bu dizi de her $P$ için tamdır. 1. madde iddiayı verir.
 
 4. $P$ bir sol $S$-modül ve $H = \operatorname{Hom}_S(M, P)$ olsun. Şu birebir ve örten dönüşümler vardır:
-$$ \operatorname{Hom}_S\bigl(M \otimes \textstyle\bigoplus_i N_i, P\bigr) \cong \operatorname{Hom}_R\bigl(\textstyle\bigoplus_i N_i, H\bigr) \cong \prod_i \operatorname{Hom}_R(N_i, H) \cong \prod_i \operatorname{Hom}_S(M \otimes N_i, P) \cong \operatorname{Hom}_S\bigl(\textstyle\bigoplus_i (M \otimes N_i), P\bigr) , $$
+$$ \begin{aligned} \operatorname{Hom}_S\bigl(M \otimes \textstyle\bigoplus_i N_i, P\bigr) &\cong \operatorname{Hom}_R\bigl(\textstyle\bigoplus_i N_i, H\bigr) \cong \textstyle\prod_i \operatorname{Hom}_R(N_i, H) \\ &\cong \textstyle\prod_i \operatorname{Hom}_S(M \otimes N_i, P) \cong \operatorname{Hom}_S\bigl(\textstyle\bigoplus_i (M \otimes N_i), P\bigr) , \end{aligned} $$
 Bunlar @thm:hadj-adjunction ve @prop:hadj-sums-products sonuçlarından gelir. $f$ dönüşümünü bunların içinden izleyin. @thm:hadj-adjunction teoreminin 3. maddesi gereğince $f$ önce $(\Phi(f)\iota_i)_i = (\Phi(f(1 \otimes \iota_i)))_i$ elemanına, sonra $(f(1 \otimes \iota_i))_i$ elemanına, en sonunda $fu$ dönüşümüne gider. Demek ki bileşke $u^*$ dönüşümüdür ve 2. madde iddiayı verir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/C4-optimization/00-front/01-c4-how-to-use.md
-source_hash: "234505c5"
+source_hash: "07dc865d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Her bölümün parçaları aynıdır.
 8. Bir özet.
 9. Dört basamaklı bir merdivende alıştırmalar. Bir yıldız (★) bir kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bazılarında ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bazıları araştırma makalelerinden ve klasik kitaplardan alınmıştır. (Hesaplayın) işaretli alıştırmalar, bölümün bir programını çalıştırmanızı, değiştirmenizi ve gördüğünüzü açıklamanızı ister. Her alıştırmanın, bölümünün sonunda bir çözümü ya da ipucu vardır.
 
-Bu kitapta Lean kodu içeren kutu yoktur. Teoremlerinden bazıları, serinin Lean kütüphanesinde, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean'de de ispatlanmıştır ve her bölümde Lean'de bir alıştırma vardır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir. Lean kütüphanesi Mathlib'de dışbükey kümeler ve dışbükey fonksiyonlar, Carathéodory, Radon ve Helly teoremleriyle birlikte dışbükey örtüler ve uç noktalar vardır. Hahn ve Banach biçiminde ayırma teoremleri, koniler için Farkas lemmasının bir biçimi, kuvvetli dışbükey fonksiyonlar ve gradyan da vardır. Karush, Kuhn ve Tucker teoremi ve doğrusal programların dualitesi yoktur. Simpleks yöntemi ya da gradyan inişi gibi algoritmalar da yoktur, bu yüzden bunların hızlarına ilişkin teoremlerin henüz Lean ispatı yoktur.
+Bu kitabın birçok ifadesinin ardından “Lean'de” adlı kutular gelir. Böyle bir kutu, ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Kitabın teoremlerinden bazıları, serinin Lean kütüphanesinde, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean'de de ispatlanmıştır ve her bölümde Lean'de bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir. Lean kütüphanesi Mathlib'de dışbükey kümeler ve dışbükey fonksiyonlar, Carathéodory, Radon ve Helly teoremleriyle birlikte dışbükey örtüler ve uç noktalar vardır. Hahn ve Banach biçiminde ayırma teoremleri, koniler için Farkas lemmasının bir biçimi, kuvvetli dışbükey fonksiyonlar ve gradyan da vardır. Karush, Kuhn ve Tucker teoremi ve doğrusal programların dualitesi yoktur. Simpleks yöntemi ya da gradyan inişi gibi algoritmalar da yoktur, bu yüzden bunların hızlarına ilişkin teoremlerin çoğunun henüz Lean ispatı yoktur.
 
 ## Nasıl okunur
 

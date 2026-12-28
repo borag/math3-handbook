@@ -1,7 +1,7 @@
 ---
 title: Proksimal gradyan yöntemi
 source: content/C4-optimization/10-proximal-methods/04-prox-gradient.md
-source_hash: "4a0830cc"
+source_hash: "4a90af28"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Bu fonksiyon $F$'nin üstünde kalır ve $x = y$ noktasında $F$'ye eşittir. Ka
 ::: definition def:prox-gradient-method (Proksimal gradyan yöntemi)
 @eq:prox-composite için **proksimal gradyan yöntemi** (proximal gradient method) $x_0$ noktasından başlar ve şu noktaları alır:
 $$ x_{k+1} = \operatorname{prox}_{g/L} \Big( x_k - \frac{1}{L} \nabla f(x_k) \Big) , \qquad k = 0, 1, 2, \dots $$ {#eq:prox-gradient}
+:::
+
+::: lean def:prox-gradient-method
 :::
 
 Her adım, $f$ üzerinde bir gradyan adımı, yani ileri adım, ardından $g$ üzerinde bir proksimal adım, yani geri adımdır. Yönteme ileri-geri ayırma da denir [@lions1979]. Üç durum tanıdıktır. $g = 0$ ise yöntem, $1/L$ adımlı gradyan inişidir. $g = \iota_C$ ise @prop:prox-indicator-projection onu Bölüm 6'daki izdüşümlü gradyan yöntemi yapar (@def:gdes-projected-gradient). $f = 0$ ise yöntem proksimal nokta yöntemidir.
@@ -60,6 +63,9 @@ $A$, $m \times n$ boyutlu bir matris, $b \in \mathbb{R}^m$ ve $\lambda > 0$ olsu
 $$ \text{minimize edin:} \quad F(x) = \frac12 \lVert Ax - b \rVert^2 + \lambda \lVert x \rVert_1 . $$ {#eq:prox-lasso}
 :::
 
+::: lean def:prox-lasso
+:::
+
 Bunu 1996'da R. Tibshirani önerdi [@tibshirani1996]. Bölüm 4 onun ağırlığını $\tau$ ile yazar ve dualini @eq:ldual-lasso-dual olarak türetir. Burada $f(x) = \frac12 \lVert Ax - b \rVert^2$ fonksiyonunun gradyanı $A^{\mathsf T}(Ax - b)$, sabiti ise $A^{\mathsf T} A$'nın en büyük özdeğeri olan $L = \lVert A \rVert^2$ değeridir. @prop:prox-soft-thresholding gereğince @eq:prox-gradient adımı şudur:
 $$ x_{k+1} = S_{\lambda/L} \Big( x_k - \frac{1}{L} A^{\mathsf T} (A x_k - b) \Big) . $$ {#eq:prox-ista}
 Bu, ISTA'dır (iterative shrinkage-thresholding algorithm), yani yinelemeli büzme-eşikleme algoritmasıdır. I. Daubechies ve ortak yazarları yakınsamasını 2004'te ispatladı [@daubechies2004]. Bir adım, $A$ ile bir çarpıma ve $A^{\mathsf T}$ ile bir çarpıma mal olur; bu yaklaşık $4mn$ işlemdir.
@@ -72,6 +78,9 @@ $x = 0$ noktası @eq:prox-lasso problemini ancak ve ancak $\lambda \ge \lambda_{
 
 ::: proof
 @eq:prox-basic eşitsizliğinden sonra gösterdiğimiz gibi, $F$'nin minimum noktaları @eq:prox-gradient yönteminin sabit noktalarıdır. Dolayısıyla $0$ ancak ve ancak @eq:prox-ista adımı $0$'ı $0$'a götürüyorsa, yani $S_{\lambda/L}(A^{\mathsf T} b / L) = 0$ ise bir çözümdür. @eq:prox-soft gereğince bu, her $i$ için $\lvert (A^{\mathsf T} b)_i \rvert / L \le \lambda / L$ demektir.
+:::
+
+::: lean prop:prox-lasso-zero
 :::
 
 Bölüm 4 aynı sayıyı dualden bulmuştu. $\lambda$ için bir arama buradan başlar.

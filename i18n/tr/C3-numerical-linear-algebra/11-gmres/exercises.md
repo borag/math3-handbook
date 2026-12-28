@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/C3-numerical-linear-algebra/11-gmres/exercises.md
-source_hash: "2e7b8894"
+source_hash: "3544d12e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -116,6 +116,9 @@ Lanczos biortogonalleştirmesi çökme olmadan $k$ adım çalışsın ve $W_k$ m
 
 ::: exercise exr:gmr-lean {level=2 lean=true}
 Lean'de Mathlib ile, $\lVert z - 2 \rVert \le 1$ koşulunu sağlayan her karmaşık $z$ için ve her $k \in \mathbb{N}$ için $\lVert (1 - z / 2)^k \rVert \le (1/2)^k$ olduğunu ispatlayın. Bu, @prop:gmr-disc önermesinin $c = 2$ ve $\rho = 1$ için adımıdır.
+:::
+
+::: lean exr:gmr-lean
 :::
 
 ## Konuşalım

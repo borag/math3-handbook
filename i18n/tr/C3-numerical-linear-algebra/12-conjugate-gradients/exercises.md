@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/exercises.md
-source_hash: "575ebb71"
+source_hash: "c74238a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Hestenes ve Stiefel, CG yönteminin hatasının 2-normunda da azaldığını isp
 
 ::: exercise exr:cgm-lean {level=2 lean=true}
 Lean ve Mathlib ile, derecesi en çok $n$ olan ve $[-1, 1]$ üzerinde $\lvert P(x) \rvert \le 1$ sağlayan gerçek bir $P$ polinomunun, $x \ge 1$ için $P(x) \le T_n(x)$ eşitsizliğini sağladığını ispatlayın. $k = 0$ ile `Polynomial.Chebyshev.eval_iterate_derivative_le_of_forall_abs_le_one` kullanın. Bu, @thm:cgm-chebyshev-minmax teoreminin teklik ispatındaki eşitsizliktir.
+:::
+
+::: lean exr:cgm-lean
 :::
 
 ## Konuşalım

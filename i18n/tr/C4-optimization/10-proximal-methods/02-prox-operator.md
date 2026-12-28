@@ -1,7 +1,7 @@
 ---
 title: Proksimal operatör
 source: content/C4-optimization/10-proximal-methods/02-prox-operator.md
-source_hash: "d05090f0"
+source_hash: "daa3136d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $t$ adımıyla gradyan inişi $v$ noktasından $v - t \nabla f(v)$ noktasına gi
 ::: definition def:prox-operator (Proksimal operatör)
 $f$ has, dışbükey ve kapalı olsun ve $\lambda > 0$ olsun. $\lambda f$'nin **proksimal operatör**ü (proximal operator) şu dönüşümdür:
 $$ \operatorname{prox}_{\lambda f}(v) = \operatorname*{argmin}_{x \in \mathbb{R}^n} \Big( f(x) + \frac{1}{2\lambda} \lVert x - v \rVert^2 \Big) , \qquad v \in \mathbb{R}^n . $$ {#eq:prox-operator}
+:::
+
+::: lean def:prox-operator
 :::
 
 $\operatorname{prox}_{\lambda f}(v)$ noktası iki isteği dengeler: $f$'nin küçük bir değeri ve $v$'den küçük bir uzaklık. $\lambda$ sayısı dengeyi belirler. $\lambda \to 0$ iken nokta $v$'ye yakınsar, $\lambda$ büyüdükçe $f$'nin bir minimum noktasına doğru hareket eder. Bu ad, bu noktaya $v$'nin proksimal noktası diyen J. Moreau'dan [@moreau1965] gelir. Bu dönüşüme proksimal dönüşüm de denir. $\lambda = 1$ için $\operatorname{prox}_f$ yazarız.
@@ -48,12 +51,18 @@ $g \in \partial f(p)$ ise $f(x) \ge f(p) + \langle g, x - p \rangle$ olur ve top
 Tersine, $p$ noktası $h$'yi minimize etsin; o hâlde $p \in \operatorname{dom} f$ olur. $x$'i ve $s \in (0, 1)$ sayısını sabitleyin, $x_s = p + s(x - p)$ alın. Dışbükeylik $f(x_s) \le f(p) + s (f(x) - f(p))$ verir. $h(x_s) \ge h(p)$ eşitsizliği ve açılım ise $f(x_s) - f(p) \ge s \langle g, x - p \rangle - \frac{s^2}{2\lambda} \lVert x - p \rVert^2$ verir. Böylece $f(x) - f(p) \ge \langle g, x - p \rangle - \frac{s}{2\lambda} \lVert x - p \rVert^2$ olur. $s \to 0$ alındığında $g$'nin $p$ noktasında bir alt gradyan olduğu çıkar.
 :::
 
+::: lean prop:prox-characterization
+:::
+
 ::: proposition prop:prox-fixed-points (Sabit noktalar)
 $f$ has, dışbükey ve kapalı olsun ve $\lambda > 0$ olsun. Bir $x$ noktası ancak ve ancak $f$'yi minimize ediyorsa $x = \operatorname{prox}_{\lambda f}(x)$ eşitliğini sağlar.
 :::
 
 ::: proof
 $v = p = x$ için @prop:prox-characterization gereğince $x$ noktası ancak ve ancak $0 \in \partial f(x)$ ise sabittir. Alt gradyanın tanımına göre bu, her $y$ için $f(y) \ge f(x)$ demektir.
+:::
+
+::: lean prop:prox-fixed-points
 :::
 
 Dönüşümü tekrarlamak, B. Martinet'nin [@martinet1970] ve R. Rockafellar'ın [@rockafellar1976] $x_{k+1} = \operatorname{prox}_{\lambda f}(x_k)$ proksimal nokta yöntemini verir. Genel olarak bu yöntemin her adımı problemin kendisi kadar zordur. Bu yüzden @sec:prox-gradient operatörü yalnızca fonksiyonun operatörü kolay olan bir kısmına uygular.
@@ -76,6 +85,9 @@ Her $\lambda > 0$ için $\operatorname{prox}_{\lambda \iota_C} = P_C$ olur; bu, 
 $\iota_C(x) + \frac{1}{2\lambda} \lVert x - v \rVert^2$ fonksiyonu $C$ dışında $+\infty$, $C$ üzerinde $\frac{1}{2\lambda} \lVert x - v \rVert^2$ değerini alır. Dolayısıyla minimum noktası $C$'nin $v$'ye en yakın noktasıdır; @thm:cvxs-projection gereğince bu nokta $P_C(v)$'dir.
 :::
 
+::: lean prop:prox-indicator-projection
+:::
+
 Böylece proksimal operatör, izdüşümü kümelerden fonksiyonlara genişletir. @eq:prox-characterization koşulu $v - p \in \partial \iota_C(p)$ olur. Burada $\partial \iota_C(p)$, $C$'nin $p$ noktasındaki normal konisidir ve koşul @eq:cvxs-obtuse eşitsizliğinin kendisidir.
 
 *Mutlak değer.* $\lambda \lvert x \rvert$ fonksiyonunun proksimal operatörü $v$'yi $0$'a doğru $\lambda$ kadar yaklaştırır ve $0$'da durur.
@@ -86,12 +98,18 @@ $$ S_\lambda(v) = \operatorname{sign}(v) \max(\lvert v \rvert - \lambda, 0) = \b
 Bir vektör için $S_\lambda$ her elemana ayrı ayrı uygulanır.
 :::
 
+::: lean def:prox-soft-thresholding
+:::
+
 ::: proposition prop:prox-soft-thresholding (1-normunun proksimal operatörü)
 $\lambda > 0$ için $\mathbb{R}$ üzerinde $\operatorname{prox}_{\lambda \lvert \cdot \rvert} = S_\lambda$ olur ve $\mathbb{R}^n$ üzerinde eleman eleman $\operatorname{prox}_{\lambda \lVert \cdot \rVert_1} = S_\lambda$ olur.
 :::
 
 ::: proof
 $p = S_\lambda(v)$ alın ve @eq:prox-characterization koşulunu test edin; $p \ne 0$ için $\partial \lvert \cdot \rvert (p) = \{ \operatorname{sign} p \}$, $p = 0$ için $[-1, 1]$'dir. $v > \lambda$ ise $p = v - \lambda > 0$ ve $(v - p)/\lambda = 1$ olur. $\lvert v \rvert \le \lambda$ ise $p = 0$ ve $(v - p)/\lambda = v/\lambda \in [-1, 1]$ olur. $v < -\lambda$ ise $(v - p)/\lambda = -1$ olur. 1-normu, her biri tek bir elemanın fonksiyonu olan terimlerin toplamıdır; bu yüzden $\mathbb{R}^n$ için iddia aşağıdaki @prop:prox-separable önermesinden çıkar.
+:::
+
+::: lean prop:prox-soft-thresholding
 :::
 
 Böylece $\operatorname{prox}_{\lvert \cdot \rvert}(3) = 2$ ve $\operatorname{prox}_{\lvert \cdot \rvert}(0.5) = 0$ olur. $[-\lambda, \lambda]$ aralığı $0$'a gider ve bölümün başındaki örnekteki kesin sıfırların kaynağı budur. @fig:prox-soft içindeki resim $S_1$'i sert eşiklemenin yanında çizer. `examples/C4/proximal/` içindeki `Soft` fonksiyonu şudur:
@@ -122,6 +140,9 @@ $f(x) = \sum_{i=1}^m f_i(x_i)$ olsun ve her $f_i$, $\mathbb{R}^{n_i}$ üzerinde 
 
 ::: proof
 Minimize edilecek fonksiyon $\sum_i \big( f_i(x_i) + \frac{1}{2\lambda} \lVert x_i - v_i \rVert^2 \big)$ toplamıdır; her terim yalnızca bir bloğa bağlıdır. Toplam, her terim ayrı ayrı minimize edilerek minimize edilir.
+:::
+
+::: lean prop:prox-separable
 :::
 
 $\lVert x \rVert_1 + \iota_C(x)$ gibi ayrılabilir olmayan bir toplamın proksimal operatörü, genel olarak iki operatörün bileşkesi değildir. @sec:prox-admm bu tür toplamların nasıl ele alınacağını gösterir.

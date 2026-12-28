@@ -1,7 +1,7 @@
 ---
 title: "Değişkenlere ayırma"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/04-hjac-separation.md
-source_hash: "7d904c42"
+source_hash: "f2c708c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Analizin temel teoremi gereğince $\partial S/\partial q^j = w_j$'dir ve $S$ pü
 *Durum 2.* $w_j$ fonksiyonları aynı teorem gereğince vardır. @eq:hjac-quotient denklemlerinin toplamı $A_1 + A_2 = E(B_1 + B_2)$'dir, dolayısıyla $H = E$'dir. $a_j = \partial A_j/\partial p_j$ ile matrisin satırları $(B_1/a_1, 1/a_1)$ ve $(B_2/a_2, -1/a_2)$'dir. Determinantı $-(B_1 + B_2)/(a_1a_2) \ne 0$'dır.
 :::
 
+::: lean prop:hjac-separation
+:::
+
 $H$'de bulunmayan bir $q^j$ koordinatı hemen ayrılır: $w_j = P_j$ sabittir. Önerme bir test değil, yeterli koşullar verir. $\mathbb{R}^n$'deki serbest parçacık ve osilatörlerin bir toplamı Kartezyen koordinatlarda değişkenlerine ayrılır.
 
 ## Merkezî alan
@@ -58,6 +61,9 @@ $w_r$'nin integralini bir dönüş noktasında başlatmak istiyoruz. Bu nokta pa
 ::: lemma lem:hjac-turning (Bir dönüş noktasında başlamak)
 $g(r, P)$ pürüzsüz olsun ve $\rho(P)$, $r = \rho(P)$'de $g(\rho(P), P) = 0$ ve $\partial g/\partial r > 0$ olmak üzere pürüzsüz olsun. $\rho(P) < r < R$ için $g > 0$ olsun. O zaman $F(r, P) = \int_{\rho(P)}^r\sqrt{g(s, P)}\,ds$, $\rho(P) < r < R$ için pürüzsüzdür ve
 $$ \frac{\partial F}{\partial P_j} = \int_{\rho(P)}^r\frac{\partial g/\partial P_j}{2\sqrt g}\,ds . $$ {#eq:hjac-turning}
+:::
+
+::: lean lem:hjac-turning
 :::
 
 Bunu @exr:hjac-turning alıştırmasında ispatlarsınız. Bir üst dönüş noktasında, işaretler değiştirilerek, aynısı geçerlidir. $r = \rho$'nun yakınında $F$ fonksiyonu $(r - \rho)^{3/2}$ gibi davranır. Hareket orada döner ve $-w_r$ ile sürer.

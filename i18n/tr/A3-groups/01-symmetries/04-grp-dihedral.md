@@ -1,7 +1,7 @@
 ---
 title: Dihedral gruplar
 source: content/A3-groups/01-symmetries/04-grp-dihedral.md
-source_hash: "5a66e91f"
+source_hash: "bc36f7aa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $n \geq 3$ olsun ve $P$, merkezi $O$ olan düzgün bir $n$-gen olsun. Köşeleri
 Düzgün bir $n$-genin simetrilerinin, bileşke işlemiyle oluşturduğu gruba **dihedral grup** (dihedral group) denir ve bu grup $D_n$ ile gösterilir. Bu grupta $r$, merkez etrafında saat yönünün tersine $360/n$ derecelik dönmedir; $s$ ise merkezden ve $p_1$ köşesinden geçen doğruya göre yansımadır.
 :::
 
+::: lean def:grp-dihedral
+:::
+
 $r$ dönmesi her $p_k$ köşesini $p_{k+1}$ köşesine götürür. $s$ yansıması $p_1$ köşesini sabit bırakır ve $p_k$ köşesini $p_{2-k}$ köşesine götürür: $p_2$ ile $p_n$ yer değiştirir, $p_3$ ile $p_{n-1}$ yer değiştirir ve böyle devam eder. Bazı kitaplar bu grup için mertebesini indise yazarak $D_{2n}$ gösterimini kullanır. Ad, Yunancada “iki yüz” anlamına gelen kelimeden gelir: kartondan kesilmiş düzgün bir çokgenin iki yüzü vardır ve yansımalar onu ters çevirir.
 
 ::: theorem thm:grp-dihedral-elements ($D_n$ grubunun elemanları)
@@ -42,6 +45,9 @@ Birinci durumda $g$, $p_1$ ve $p_2$ köşelerinde $r^k$ ile aynı değerleri al�
 Demek ki her simetri listededir. Listedeki $2n$ elemanın hepsi farklıdır, çünkü $(p_1, p_2)$ ikilisini $2n$ farklı ikiliye götürürler. Her $r^k s$, köşelerin merkez etrafındaki sırasını ters çevirir, bu yüzden bir dönme değildir. Bu kısmın sonundaki matrisler, onun bir yansıma olduğunu gösterir.
 :::
 
+::: lean thm:grp-dihedral-elements
+:::
+
 ## D_n içinde hesap yapmak
 
 $D_n$ içindeki bir çarpım üç kuralla hesaplanabilir.
@@ -56,6 +62,9 @@ Dolayısıyla her $k$ tam sayısı için $s r^k = r^{-k} s$ olur ve her $r^k s$ 
 $r^n$ dönmesi $360$ derecelik dönmedir, yani $e$ elemanıdır. İki kez yapılan bir yansıma $e$ elemanıdır. Üçüncü kural için $srs$ ile $r^{-1}$ elemanlarını iki komşu köşede karşılaştırın. $srs$ dönüşümü $p_1$ köşesini $s(r(p_1)) = s(p_2) = p_n$ köşesine, $p_2$ köşesini $s(r(p_n)) = s(p_1) = p_1$ köşesine götürür. $r^{-1}$ dönmesi de $p_1$ köşesini $p_n$ köşesine, $p_2$ köşesini $p_1$ köşesine götürür. @thm:grp-dihedral-elements ispatında olduğu gibi, bir simetri iki komşu köşenin görüntüleriyle belirlenir, bu yüzden $srs = r^{-1}$ olur.
 
 $srs = r^{-1}$ ve $s = s^{-1}$ eşitliklerinden $sr = r^{-1}s$ elde ederiz. Sonra $k \geq 1$ için $sr^k = r^{-1}sr^{k-1} = \dots = r^{-k}s$ olur ve $k < 0$ durumu terslerin alınmasıyla çıkar. Son olarak $(r^k s)(r^k s) = r^k r^{-k} s s = e$ olur.
+:::
+
+::: lean prop:grp-dihedral-relations
 :::
 
 @fig:grp-dihedral-polygon içindeki resim üçüncü kuralı bir beşgen üzerinde izler. Bu kurallarla her çarpım $r^a$ ya da $r^a s$ normal biçimine indirgenir. Bütün $a$ ve $b$ tam sayıları için şu eşitlikler geçerlidir:

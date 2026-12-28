@@ -1,7 +1,7 @@
 ---
 title: Engeller ve merkezî yol
 source: content/C4-optimization/09-interior-point/03-ipm-barrier.md
-source_hash: "62e2757d"
+source_hash: "a6d67711"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Burada $f$ ve $g_i$ dışbükey ve iki kez türevlenebilirdir. Slater koşulunu 
 @eq:ipm-problem probleminin kısıtlarının **logaritmik engel**i (logarithmic barrier) şudur:
 $$ \varphi(x) = - \sum_{i=1}^m \log \big( -g_i(x) \big) \quad \text{şu noktalar için: } x \in D^\circ , $$
 Diğer $x$ için $\varphi(x) = +\infty$ alınır. $A$ matrisinin satırları $a_i^{\mathsf T}$ olan bir $Ax \le b$ çokyüzlüsü için $\varphi(x) = -\sum_i \log (b_i - a_i^{\mathsf T} x)$ olur.
+:::
+
+::: lean def:ipm-log-barrier
 :::
 
 $s_i = b_i - a_i^{\mathsf T} x$ sayısı $i$ kısıtının aylaklığıdır. $x$ sınırdaki bir noktaya yaklaşırken bir aylaklık $0$'a gider ve $\varphi(x) \to +\infty$ olur.
@@ -36,6 +39,9 @@ Engel yöntemi, bir $t > 0$ parametresi için @eq:ipm-problem problemini $t f + 
 
 ::: definition def:ipm-central-path (Merkezî yol)
 $t > 0$ için $x^*(t)$, var olduğunda ve tek olduğunda $t f + \varphi$ fonksiyonunun minimum noktası olsun. $t \mapsto x^*(t)$ eğrisine @eq:ipm-problem probleminin **merkezî yol**u (central path) denir. $\varphi$'nin minimum noktası, varsa, $D^\circ$ kümesinin analitik merkezidir.
+:::
+
+::: lean def:ipm-central-path
 :::
 
 “$[0, 1]$ üzerinde $x$'i minimize edin” için $t - 1/x + 1/(1 - x) = 0$ koşulu $t x^2 - (t + 2) x + 1 = 0$ denklemidir ve bunun $(0, 1)$ içindeki kökü şudur:
@@ -68,6 +74,9 @@ Merkezî yolun her noktası, Bölüm 4'teki dual problemin bir noktasıyla birli
 $f$ ve $g_i$ dışbükey ve türevlenebilir olsun, $x^*(t)$ de $t f + \varphi$ fonksiyonunu minimize etsin. $\lambda_i^*(t) = -1/\big(t \, g_i(x^*(t))\big)$ alın. O zaman $\lambda^*(t) > 0$ olur ve $\lambda^*(t)$'nin dual fonksiyondaki (@eq:ldual-dual-function) değeri şudur:
 $$ q(\lambda^*(t)) = f(x^*(t)) - \frac{m}{t} , $$
 Ayrıca $f(x^*(t)) - p^* \le m/t$ olur.
+:::
+
+::: lean thm:ipm-central-path-gap
 :::
 
 İspatın planı üç adımdan oluşur; eşitlik kısıtları da eklenerek ayrıntılar @exr:ipm-central-path-gap-proof alıştırmasında istenir.

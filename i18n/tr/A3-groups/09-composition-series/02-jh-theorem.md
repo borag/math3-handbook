@@ -1,7 +1,7 @@
 ---
 title: Jordan-Hölder teoremi
 source: content/A3-groups/09-composition-series/02-jh-theorem.md
-source_hash: "670190f0"
+source_hash: "29869797"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $\mathbb{Z}/60$ grubunun 12 bileşim serisi vardır. @fig:jh-opening bunlardan i
 ::: definition def:jh-equivalent-series (Denk seriler)
 Bir $G$ grubunun $G = G_0 \supseteq \dots \supseteq G_m = \{e\}$ ve $G = H_0 \supseteq \dots \supseteq H_n = \{e\}$ biçimindeki iki alt normal serisi için $m = n$ ise ve $\{0, 1, \dots, n - 1\}$ kümesinin aşağıdaki koşulu sağlayan bir $\sigma$ birebir örten fonksiyonu varsa bu serilere **denk** (equivalent) denir:
 $$ G_i / G_{i+1} \cong H_{\sigma(i)} / H_{\sigma(i)+1} \qquad \text{şu değerler için: } i = 0, 1, \dots, n - 1 . $$
+:::
+
+::: lean def:jh-equivalent-series
 :::
 
 Sözle söylersek, iki serinin çarpanları sıra ve izomorfizma farkıyla, her çarpan kaç kez geçiyorsa o kadar sayılarak aynıysa bu iki seri denktir. Serilerin denkliği bir denklik bağıntısıdır: $\sigma$ için birim dönüşümü, sonra $\sigma^{-1}$'i, sonra iki birebir örten fonksiyonun bileşkesini alın. @fig:jh-z12-paths içindeki $\mathbb{Z}/12$'nin üç bileşim serisi birbirine denktir.
@@ -68,6 +71,9 @@ $p_i$ ve $q_j$ asal olmak üzere $n = p_1 p_2 \cdots p_k = q_1 q_2 \cdots q_l$ i
 $\mathbb{Z}/n$ içinde, $n$'nin bir $d$ böleni için $\langle d \rangle$ alt grubunun mertebesi $n/d$'dir. Bu yüzden
 $$ \mathbb{Z}/n \supseteq \langle p_1 \rangle \supseteq \langle p_1 p_2 \rangle \supseteq \dots \supseteq \langle p_1 \cdots p_k \rangle = \{0\} $$
 zincirinde $\langle p_1 \cdots p_{i-1} \rangle / \langle p_1 \cdots p_i \rangle$ çarpanının mertebesi $p_i$'dir. Asal mertebeli bir grup devirli ve basittir, dolayısıyla zincir, çarpanları $\mathbb{Z}/p_1, \dots, \mathbb{Z}/p_k$ olan bir bileşim serisidir. $q_j$ sayıları, çarpanları $\mathbb{Z}/q_1, \dots, \mathbb{Z}/q_l$ olan ikinci bir bileşim serisi verir. @thm:jh-jordan-holder gereğince $k = l$ olur ve iki liste sıra ile izomorfizma farkıyla aynıdır. $\mathbb{Z}/p \cong \mathbb{Z}/q$ olması $p = q$ olmasını gerektirdiğinden, asal listeleri sıra farkıyla aynıdır.
+:::
+
+::: lean cor:jh-fta
 :::
 
 ::: check chk:jh-theorem

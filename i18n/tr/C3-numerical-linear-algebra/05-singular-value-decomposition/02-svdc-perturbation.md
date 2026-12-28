@@ -1,7 +1,7 @@
 ---
 title: Pertürbasyon altında tekil değer ayrışımı
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/02-svdc-perturbation.md
-source_hash: "35a43ab8"
+source_hash: "cd4a3c84"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,11 +16,14 @@ $$ J(A) = \begin{pmatrix} 0 & A \\ A^{\mathsf T} & 0 \end{pmatrix} $$ {#eq:svdc-
 simetrik matrisinin özdeğerleri $\pm \sigma_1, \dots, \pm \sigma_n$ ile $m - n$ tane sıfırdır. $\pm \sigma_i$ için özvektörler $(u_i, \pm v_i)/\sqrt{2}$ vektörleridir. Sıfırlar için özvektörler, $j > n$ olmak üzere $(u_j, 0)$ vektörleridir. Burada $u_j$, tam tekil değer ayrışımından gelir.
 :::
 
+::: lean prop:svdc-jordan-wielandt
+:::
+
 İspat, çarpımları açarak yapılır (@exr:svdc-jordan-wielandt). Önerme, tekil değerlerle ilgili soruları simetrik matrislerin özdeğerleriyle ilgili sorulara çevirir. A2 ve C1 bu sorulara cevap verir.
 
 ## Tekil değerler iyi koşulludur
 
-::: theorem thm:svdc-perturbation (Tekil değerlerin pertürbasyonu)
+::: theorem thm:svdc-perturbation (Tekil değerlerin pertürbasyonu) {lean="none: Mathlib has no singular values of a rectangular matrix in decreasing order, and the proof uses the minimax characterization, which Mathlib does not have"}
 $A$ ve $E$ gerçek $m \times n$ matrisler olsun. Her $i = 1, \dots, \min(m, n)$ için
 $$ \lvert \sigma_i(A + E) - \sigma_i(A) \rvert \le \lVert E \rVert_2 . $$ {#eq:svdc-weyl}
 :::
@@ -39,7 +42,7 @@ $\sigma(A) = (4, 3.2, 3, 1.5, 0.8, 0.3)$ olan $8 \times 6$ boyutlu $A$ matrisini
 
 Birçok amaç için bütün değişimleri birlikte sınırlayan bir sınır daha iyidir. Bütün ortogonal $Q$ ve $Z$ için $\lVert Q A Z \rVert = \lVert A \rVert$ koşulunu sağlayan bir norma [[unitarily-invariant-norm|üniter değişmez]] dendiğini hatırlayın.
 
-::: theorem thm:svdc-mirsky (Mirsky)
+::: theorem thm:svdc-mirsky (Mirsky) {lean="none: the statement is for every unitarily invariant norm and rests on symmetric gauge functions, and Mathlib has neither these nor ordered singular values"}
 $p = \min(m, n)$ olmak üzere, köşegeninde $\sigma_1(A), \dots, \sigma_p(A)$ bulunan $m \times n$ matris $\Sigma(A)$ olsun. Her üniter değişmez norm için $\lVert \Sigma(A + E) - \Sigma(A) \rVert \le \lVert E \rVert$ olur. Frobenius normunda şu eşitsizlik geçerlidir:
 $$ \sum_{i = 1}^{p} \bigl( \sigma_i(A + E) - \sigma_i(A) \bigr)^{2} \le \lVert E \rVert_F^{2} . $$ {#eq:svdc-mirsky}
 :::

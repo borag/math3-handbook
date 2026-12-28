@@ -1,7 +1,7 @@
 ---
 title: Dönmeyen yönler
 source: content/A1-linear-algebra/08-eigenvalues/01-eigenvectors.md
-source_hash: "c072318e"
+source_hash: "3238c0cb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,8 +21,14 @@ $A$, $n \times n$ bir matris olsun. $\mathbb{R}^n$ içindeki bir $\mathbf{v}$ ve
 $$ A\mathbf{v} = \lambda \mathbf{v} . $$ {#eq:eig-equation}
 :::
 
+::: lean def:eigenvector
+:::
+
 ::: definition def:eigenvalue (Özdeğer)
 $A$, $n \times n$ bir matris olsun. $A\mathbf{v} = \lambda\mathbf{v}$ eşitliğini sağlayan bir $\mathbf{v} \neq \mathbf{0}$ vektörü varsa, $\lambda$ sayısı $A$'nın bir **özdeğer**idir (eigenvalue). Böyle her $\mathbf{v}$, $A$'nın $\lambda$ özdeğerine karşılık gelen bir özvektörüdür ve $\lambda$, $\mathbf{v}$ ikilisine [özçift]{.idx} denir.
+:::
+
+::: lean def:eigenvalue
 :::
 
 “Eigen” sözcüğü Almancada “kendine ait” demektir: özvektör kendi doğrusunu koruyan bir vektördür ve özdeğeri, bu doğru boyunca uzatmanın çarpanıdır. Negatif bir özdeğer vektörü kendi doğrusu üzerinde ters çevirir, 0 özdeğeri ise onu $\mathbf{0}$'a gönderir. Yukarıdaki $A$ matrisi için $5$ ve $2$ özdeğerlerdir ve özvektörleri $(1, 1)$ ve $(1, -2)$'dir.
@@ -68,6 +74,9 @@ Bir $A$ kare matrisinin ancak ve ancak $A$ tersinir değilse 0 özdeğeri vardı
 
 ::: proof
 0 sayısı ancak ve ancak $A\mathbf{v} = 0\mathbf{v} = \mathbf{0}$ denkleminin $\mathbf{v} \neq \mathbf{0}$ olan bir çözümü varsa bir özdeğerdir. @thm:invertible-elementary gereğince bu, ancak ve ancak $A$ tersinir değilse olur.
+:::
+
+::: lean prop:eig-zero-singular
 :::
 
 Böylece “0, $A$'nın bir özdeğeri değildir” önermesi, $A$'nın tersinir olduğunu söyleyen önermeler listesine katılır.

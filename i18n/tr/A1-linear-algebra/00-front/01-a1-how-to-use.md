@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/A1-linear-algebra/00-front/01-a1-how-to-use.md
-source_hash: "3d013f55"
+source_hash: "3b683aff"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Her kısım, çoğunlukla iki ya da üç boyutta, elle hesaplayabileceğiniz somut bir örnekle başlar. Sonra tanımları, tam ispatlarıyla teoremleri ve çözümlü örnekleri verir. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır.
 5. Algoritmalar. Her yöntem numaralı adımlar olarak, çoğu ayrıca Go dilinde bir program olarak yazılmıştır. Programlar, kitabın kaynağındaki `examples/A1` klasöründe, `github.com/tamnd/math3-handbook/examples` modülündedir. Paketler, bölümlerin onları ilk kullandığı sırayla `mat`, `rref`, `lu`, `codes`, `graphics`, `det`, `eigen`, `markov`, `graph`, `ode`, `qr`, `lsq`, `chol`, `jacobi`, `svd` ve `pca`'dır. Her paketin, programları elle bulabileceğiniz cevaplara karşı kontrol eden testleri vardır. Programlar yalnızca Go'nun standart kütüphanesini ve aynı modülün başka paketlerini kullanır, bu yüzden onları çalıştırmak için başka bir şeye ihtiyacınız yoktur.
-6. “Lean'de” adlı kutular. Kitabın teoremlerinin çoğu, serinin Lean kütüphanesinde, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean ile de ispatlanmıştır. Kutu, teoremin Lean'deki adını ve Lean'in okuduğu biçimiyle ifadesini verir. Bu kutuları atlayabilirsiniz. F1, Bölüm 12 bunları okumayı öğretir.
+6. “Lean'de” adlı kutular. Kitabın teoremlerinin çoğu, serinin Lean kütüphanesinde, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean ile de ispatlanmıştır. Kutu, teoremin Lean'deki adını ve Lean'in okuduğu biçimiyle ifadesini verir. Bu kutuları atlayabilirsiniz. F1, Kısım 1.6'dan başlayarak bunları okumayı öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevapları bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte ve yazılımda nereye vardıkları ve başka kitaplar.
 9. Bölümün sembollerinin bir tablosuyla birlikte bir özet.

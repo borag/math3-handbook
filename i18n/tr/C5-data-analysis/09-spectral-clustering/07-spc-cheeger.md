@@ -1,7 +1,7 @@
 ---
 title: "Cheeger eşitsizliği"
 source: content/C5-data-analysis/09-spectral-clustering/07-spc-cheeger.md
-source_hash: "92b383ca"
+source_hash: "2134df44"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Demek ki $\int_0^1 \big( w(S_t, \bar S_t) - \sqrt{2 R(y)} \operatorname{vol} S_t
 
 ## Eşitsizlik
 
-::: theorem thm:spc-cheeger (Cheeger eşitsizliği)
+::: theorem thm:spc-cheeger (Cheeger eşitsizliği) {lean="none: this library has only the lower bound, not the upper bound"}
 $W$, bütün dereceleri pozitif olan bir benzerlik çizgesi ve $\lambda_2 = \lambda_2(L_{\mathrm{sym}})$ olsun. O zaman
 $$ \frac{\lambda_2}{2} \le \varphi(G) \le \sqrt{2 \lambda_2} . $$
 Üstelik $g$, $L_{\mathrm{rw}}$'nin $\lambda_2$ için $g^{\mathsf T} D \mathbf{1} = 0$ olan bir özvektörü olsun ve köşeleri $g_{v_1} \le \dots \le g_{v_n}$ olacak biçimde sıralayın. O zaman $1 \le j < n$ olan $\{v_1, \dots, v_j\}$ kümelerinden birinin iletkenliği en çok $\sqrt{2 \lambda_2}$'dir.
@@ -70,9 +70,6 @@ $$ (z_i - z_j)^2 \ge (z^+_i - z^+_j)^2 + (z^-_i - z^-_j)^2 . $$
 $z_i$ ile $z_j$'nin işareti aynı olduğunda sağdaki terimlerden biri 0, öteki sol taraftır. $z_i > 0 > z_j$ olduğunda sol taraf $(z_i + \lvert z_j \rvert)^2 \ge z_i^2 + z_j^2$'dir; bu son toplam eşitsizliğin sağ tarafıdır. Ayrıtlar üzerinden toplamak $z^{\mathsf T} L z \ge (z^+)^{\mathsf T} L z^+ + (z^-)^{\mathsf T} L z^-$ verir. $z^+$ ve $z^-$'nin destekleri ayrıktır, dolayısıyla $z^{\mathsf T} D z = (z^+)^{\mathsf T} D z^+ + (z^-)^{\mathsf T} D z^-$'dir. $a_1, a_2 \ge 0$ ve $b_1, b_2 > 0$ için $(a_1 + a_2) / (b_1 + b_2) \ge \min(a_1 / b_1, a_2 / b_2)$'dir. Demek ki $z^+$ ve $z^-$'den biri sıfır değildir ve Rayleigh bölümü en çok $R(z) \le \lambda_2$'dir. Bunlardan biri sıfırsa öteki $\pm z$'ye eşittir.
 
 Bu vektöre $y$ deyin. Desteğinin hacmi en çok $\operatorname{vol} V / 2$'dir, dolayısıyla @prop:spc-sweep uygulanır ve $\varphi(S) \le \sqrt{2 \lambda_2}$ olan bir $S$ düzey kümesi verir. $y = z^+$ için düzey kümeleri $\{ i : g_i > m + \sqrt t \}$, yani sıralamadaki son köşelerdir. $y = z^-$ için $\{ i : g_i < m - \sqrt t \}$, yani ilk köşelerdir. $\varphi(S) = \varphi(\bar S)$ olduğundan iki durumda da bir $\{v_1, \dots, v_j\}$ kümesinin iletkenliği en çok $\sqrt{2 \lambda_2}$'dir.
-:::
-
-::: lean thm:spc-cheeger
 :::
 
 Eşitsizliğin iki tarafı da sabit çarpanlar farkıyla keskindir. $Q_d$ hiperküpü için sol tarafa ulaşılır: $\lambda_2 = 2/d$ ve $\varphi = 1/d$'dir. $n$ çift sayı olmak üzere $C_n$ döngüsü için $\lambda_2 = 1 - \cos(2\pi/n)$ yaklaşık $2 \pi^2 / n^2$'dir, $\varphi = 2/n$ ise yaklaşık $\sqrt{2 \lambda_2} / \pi$'dir. Demek ki karekök kaldırılamaz (@exr:spc-cheeger-tight).

@@ -1,7 +1,7 @@
 ---
 title: Doğrusal bağımsızlık
 source: content/A1-linear-algebra/05-dimension/01-independence.md
-source_hash: "2e0e1454"
+source_hash: "edde4418"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \mathbf{v}_i = -\frac{c_1}{c_i}\mathbf{v}_1 - \dots - \frac{c_k}{c_i}\mathbf{
 burada toplam, $\mathbf{v}_i$ içeren terimi dışarıda bırakır. Tersine, $\mathbf{v}_i = \sum_{j \neq i} d_j\mathbf{v}_j$ ise $\sum_{j \neq i} d_j\mathbf{v}_j - \mathbf{v}_i = \mathbf{0}$ bir bağımlılıktır ve $\mathbf{v}_i$ üzerindeki ağırlık $-1 \neq 0$'dır.
 :::
 
+::: lean prop:independence-criterion
+:::
+
 Önerme, bağımlı bir listenin her vektörünün ötekilerin bir bileşimi olduğunu söylemez. $\mathbb{R}^2$ içindeki $(1, 0)$, $(2, 0)$, $(0, 1)$ listesinde ilk iki vektör birbirinin katıdır ama $(0, 1)$, $(1, 0)$ ve $(2, 0)$ vektörlerinin bir bileşimi değildir. @fig:dependent-planar, her birinin öteki ikisinin bir bileşimi olduğu, düzlemin üç bağımlı vektörünü gösteriyor.
 
 ::: figure fig:dependent-planar {fig=a1-dependent-planar width=0.6}
@@ -42,6 +45,9 @@ $\mathbf{v}_1, \dots, \mathbf{v}_k$ doğrusal bağımsız olsun ve $\mathbf{w}$,
 $c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k + d\mathbf{w} = \mathbf{0}$ olsun. $d \neq 0$ ise $\mathbf{w} = -(c_1/d)\mathbf{v}_1 - \dots - (c_k/d)\mathbf{v}_k$ vektörü germenin içinde olur ve bu yanlıştır. Demek ki $d = 0$. O zaman $c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k = \mathbf{0}$ olur ve $\mathbf{v}_i$ vektörlerinin bağımsızlığı $c_1 = \dots = c_k = 0$ verir.
 :::
 
+::: lean prop:add-vector
+:::
+
 ## Yok etme ile test
 
 $\mathbb{R}^m$ vektörleri için tanım, bir homojen sistem hakkında bir sorudur. $\mathbf{v}_1, \dots, \mathbf{v}_k$ vektörlerini $m \times k$ boyutlu bir $A$ matrisinin sütunları olarak yazın. O zaman $c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k = A\mathbf{c}$ olur, yani bir bağımlılık, $A\mathbf{c} = \mathbf{0}$ denkleminin sıfırdan farklı bir çözümüdür.
@@ -52,6 +58,9 @@ $m \times k$ boyutlu bir $A$ matrisinin sütunları ancak ve ancak $N(A) = \{\ma
 
 ::: proof
 İlk iddia, önermeden önceki gözlemdir. @thm:rank-nullity gereğince $A\mathbf{c} = \mathbf{0}$ denkleminin $k - \operatorname{rank} A$ tane temel çözümü vardır ve her çözüm bunların bir bileşimidir. Demek ki $N(A) = \{\mathbf{0}\}$ olması ancak ve ancak hiç temel çözüm olmamasıyla, yani $\operatorname{rank} A = k$ olmasıyla mümkündür.
+:::
+
+::: lean prop:independence-test
 :::
 
 Hemen iki sonuç çıkar. $\mathbb{R}^m$ içindeki $m$'den fazla vektör her zaman bağımlıdır, çünkü o zaman $A$'nın satırlardan fazla sütunu vardır ve @cor:more-unknowns sıfırdan farklı bir çözüm verir. Ayrıca $\mathbb{R}^n$ içindeki $n$ vektör, @thm:invertible-elementary gereğince, ancak ve ancak kare $A$ matrisi tersinir olduğunda bağımsızdır.

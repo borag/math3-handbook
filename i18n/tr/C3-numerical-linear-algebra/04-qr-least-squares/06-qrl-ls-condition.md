@@ -1,7 +1,7 @@
 ---
 title: En küçük karelerin koşullanması
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/06-qrl-ls-condition.md
-source_hash: "e6b50718"
+source_hash: "a43a254e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $n = 2$ olan $\mathbb{R}^3$ içindeki en küçük kareler problemi. Düzlem, $A$
 
 ## A ve b'deki değişimler
 
-::: theorem thm:qrl-ls-perturbation (En küçük karelerin duyarlılığı)
+::: theorem thm:qrl-ls-perturbation (En küçük karelerin duyarlılığı) {lean="none: the first order expansion uses the pseudoinverse and an O(epsilon^2) term, and Mathlib has no pseudoinverse of a real matrix"}
 $A \in \mathbb{R}^{m \times n}$ tam sütun rankına sahip olsun. $x$, $b$ için en küçük kareler çözümü, $r$ bu çözümün artığı ve $\theta < \pi/2$ açısı olsun; $\kappa = \kappa_2(A)$ olsun. $\lVert E \rVert_2 \le \varepsilon \lVert A \rVert_2$ ve $\lVert f \rVert_2 \le \varepsilon \lVert b \rVert_2$ koşullarını sağlayan bir $E$ matrisi ve bir $f$ vektörü için $x + \delta x$, $A + E$ ve $b + f$ için en küçük kareler çözümü olsun. O zaman şunlar geçerlidir:
 $$ \delta x = A^{+} (f - E x) + (A^{\mathsf T} A)^{-1} E^{\mathsf T} r + O(\varepsilon^{2}) , $$ {#eq:qrl-ls-first-order}
 Burada $A^{+} = (A^{\mathsf T} A)^{-1} A^{\mathsf T}$'dir. Ayrıca şu eşitsizlik geçerlidir:
@@ -50,7 +50,7 @@ $\kappa^{2} \tan \theta$ terimi $E^{\mathsf T} r$'den gelir: $A$'daki bir deği�
 
 $Q$ matrisi hiç oluşturulmaz ve maliyet baş terim olarak $2 m n^{2} - \tfrac23 n^{3}$ flop'tur. Normal denklemlerin maliyeti $m n^{2} + \tfrac13 n^{3}$'tür; $m \gg n$ olduğunda yaklaşık yarısı kadardır.
 
-::: theorem thm:qrl-ls-backward-stable (Householder QR ile en küçük kareler geriye doğru kararlıdır)
+::: theorem thm:qrl-ls-backward-stable (Householder QR ile en küçük kareler geriye doğru kararlıdır) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
 $A \in \mathbb{R}^{m \times n}$ tam sütun rankına sahip olsun ve $\hat{x}$, @eq:bks-model altında @alg:qrl-lsq ile hesaplansın. O zaman $\hat{x}$, şu problemin kesin en küçük kareler çözümüdür:
 $$ \min_{y} \lVert (b + \Delta b) - (A + \Delta A) y \rVert_2 , \qquad \lVert \Delta a_j \rVert_2 \le \tilde{\gamma}_{mn} \lVert a_j \rVert_2 , \quad \lVert \Delta b \rVert_2 \le \tilde{\gamma}_{mn} \lVert b \rVert_2 . $$ {#eq:qrl-ls-backward}
 :::
@@ -86,9 +86,12 @@ $A \in \mathbb{R}^{m \times n}$ ve $\alpha > 0$ olsun. $A$ ve $b$ için en küç
 $$ K_\alpha \begin{bmatrix} r / \alpha \\ x \end{bmatrix} = \begin{bmatrix} b \\ 0 \end{bmatrix} , \qquad K_\alpha = \begin{bmatrix} \alpha I_m & A \\ A^{\mathsf T} & 0 \end{bmatrix} . $$ {#eq:qrl-augmented}
 :::
 
+::: lean def:qrl-augmented-system
+:::
+
 Birinci blok satır $r + A x = b$, ikincisi $A^{\mathsf T} r / \alpha = 0$ denklemidir. Dolayısıyla $(r/\alpha, x)$ çifti, @eq:qrl-augmented sistemini ancak ve ancak $x$, $r$ artığına sahip bir en küçük kareler çözümü olduğunda sağlar (@thm:normal-equations).
 
-::: proposition prop:qrl-augmented (Genişletilmiş matrisin spektrumu)
+::: proposition prop:qrl-augmented (Genişletilmiş matrisin spektrumu) {lean="none: the eigenvalues need the singular values of a rectangular matrix with their multiplicities, which Mathlib does not have"}
 $m \ge n$ olmak üzere $A \in \mathbb{R}^{m \times n}$ matrisinin tekil değerleri $\sigma_1 \ge \dots \ge \sigma_n$ olsun ve $\alpha > 0$ olsun. Simetrik $K_\alpha$ matrisinin $\alpha$ özdeğeri en az $m - n$ katlıdır; ayrıca $K_\alpha$ şu $2n$ özdeğere sahiptir:
 $$ \lambda_i^{\pm} = \frac{\alpha}{2} \pm \sqrt{\frac{\alpha^{2}}{4} + \sigma_i^{2}} \qquad (i = 1, \dots, n) . $$ {#eq:qrl-augmented-eigenvalues}
 Dolayısıyla $K_\alpha$, ancak ve ancak $A$ tam sütun rankına sahip olduğunda tekil değildir ve o zaman $m$ pozitif, $n$ negatif özdeğere sahiptir.

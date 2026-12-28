@@ -1,7 +1,7 @@
 ---
 title: Kuvvet yöntemi
 source: content/A1-linear-algebra/08-eigenvalues/08-power-method.md
-source_hash: "736521ad"
+source_hash: "75594b9f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $A^k\mathbf{x}_0$ vektörünün elemanları $5^k$ gibi büyür ve büyük $k$ i�
 $n \times n$ bir $A$ matrisinin sıfırdan farklı bir $\mathbf{x}$ vektöründeki [Rayleigh bölümü]{.idx} şudur:
 $$ R(\mathbf{x}) = \frac{\mathbf{x} \cdot A\mathbf{x}}{\mathbf{x} \cdot \mathbf{x}} . $$ {#eq:eig-rayleigh}
 $A\mathbf{x} = \lambda\mathbf{x}$ ise $R(\mathbf{x}) = \lambda(\mathbf{x} \cdot \mathbf{x})/(\mathbf{x} \cdot \mathbf{x}) = \lambda$ olur. Ayrıca $c \neq 0$ olan her sayı için $R(c\mathbf{x}) = R(\mathbf{x})$ olur.
+:::
+
+::: lean def:eig-rayleigh
 :::
 
 Bölüm 12, bu $R$ oranını simetrik matrisler için inceler (@def:rayleigh-quotient). Orada bu oranın daha fazla yapısı vardır.

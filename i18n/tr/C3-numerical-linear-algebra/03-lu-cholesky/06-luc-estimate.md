@@ -1,14 +1,14 @@
 ---
 title: Koşul sayısını kestirmek
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/06-luc-estimate.md
-source_hash: "4732996c"
+source_hash: "6823a752"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 @thm:dls-wilkinson ile verilen sınır, $\hat{x}$ için bir hata sınırına ancak koşul sayısı üzerinden dönüşür: $\kappa_1(A) = \lVert A \rVert_1 \lVert A^{-1} \rVert_1$. $\lVert A \rVert_1$ normu, $\lvert A \rvert$ matrisinin en büyük sütun toplamıdır (@sec:cond-matrix-norms) ve $n^{2}$ işlem tutar. Tersin normu daha zordur. $A^{-1}$'i ayrışım çarpanlarından hesaplamak yaklaşık $\frac{4}{3} n^{3}$ flop tutar. Bu, ayrışımın iki katıdır ve yalnızca büyüklük mertebesi önem taşıyan tek bir sayıyı öğrenmek için harcanır.
 
-::: definition def:luc-condition-estimator (Koşul kestiricisi)
+::: definition def:luc-condition-estimator (Koşul kestiricisi) {lean="none: an informal definition, since within a modest factor in practice is not a mathematical condition"}
 Bir **koşul kestiricisi** (condition estimator), $A$'nın bir ayrışımından ve $O(n^{2})$ ek işlemden, $\gamma \le \lVert A^{-1} \rVert$ olan ve uygulamada $\lVert A^{-1} \rVert$'e makul bir çarpan içinde yakın kalan bir $\gamma$ sayısı hesaplayan algoritmadır. O zaman $\kappa(A)$ için kestirim $\lVert A \rVert \gamma$ olur.
 :::
 
@@ -34,7 +34,7 @@ Yöntem yalnızca $B$ ile ve $B^{\mathsf T}$ ile çarpımlara ihtiyaç duyar ve 
 
 $B = A^{-1}$ için $B x$ çarpımı, $A$'nın çarpanlarıyla bir çözümdür ve $B^{\mathsf T} \xi$ devrik çarpanlarla bir çözümdür. Bu yüzden her adım yaklaşık $4 n^{2}$ flop tutar. `lu` paketindeki `Hager` fonksiyonu en çok beş adımda durur.
 
-::: theorem thm:luc-hager (Hager yöntemi)
+::: theorem thm:luc-hager (Hager yöntemi) {lean="none: the statement is about the steps of an algorithm that the text gives in pseudocode, and Mathlib does not model it"}
 Kesin aritmetikte @alg:luc-hager şu özelliklere sahiptir.
 
 1. Her kestirim $\gamma \le \lVert B \rVert_1$ koşulunu sağlar.

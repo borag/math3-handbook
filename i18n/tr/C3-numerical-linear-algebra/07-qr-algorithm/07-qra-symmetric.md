@@ -1,7 +1,7 @@
 ---
 title: Simetrik üç köşegenli problem
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/07-qra-symmetric.md
-source_hash: "9273c657"
+source_hash: "6596dcc1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $$ f(\lambda) = 1 + \rho \sum_{i = 1}^{n} \frac{z_i^{2}}{d_i - \lambda} , $$ {#e
 $f(\lambda) = 0$ denklemine de **seküler denklem** (secular equation) denir.
 :::
 
+::: lean def:qra-secular
+:::
+
 [[secular-equation|Seküler denklemin]] adı, bu tür denklemlerin gezegen yörüngelerinin yavaş (seküler) değişimlerini verdiği gök mekaniğinden gelir. @fig:qra-secular içindeki resim, $n = 4$ için seküler fonksiyonu çizer.
 
 ::: theorem thm:qra-secular (Rankı bir olan değişimin özdeğerleri)
@@ -58,6 +61,9 @@ $$ (D + \rho z z^{\mathsf T}) (D - \lambda I)^{-1} z = \lambda (D - \lambda I)^{
 Şimdi $f'(\lambda) = \rho \sum z_i^{2} / (d_i - \lambda)^{2} > 0$ olduğundan $f$, kutupları arasında artar. $d_i$ yakınında soldan $+\infty$'a, sağdan $-\infty$'a gider. Böylece $f$'nin her $(d_i, d_{i + 1})$ aralığında tek bir kökü vardır ve $d_n$'nin sağında, 1'e doğru yükseldiği yerde bir kökü daha vardır. $d_1$'in solunda, 1'in üstünde kaldığı için kökü yoktur. $\lambda = d_n + \rho \lVert z \rVert^{2}$ noktasında her $\lvert d_i - \lambda \rvert \ge \rho \lVert z \rVert^{2}$ olur ve $i < n$ için eşitsizlik kesindir, dolayısıyla $f(\lambda) > 0$ olur. Bunlar $n$ köktür, yani bütün özdeğerler bunlardır.
 :::
 
+::: lean thm:qra-secular
+:::
+
 ::: figure fig:qra-secular {fig=c3-qra-secular width=0.9}
 $d = (1, 2, 3.5, 4.5)$, $z_i = 0.5$ ve $\rho = 1$ için seküler fonksiyon. Kutuplar kesikli çizgilerle gösterilir. Her kol sıfırdan bir kez yükselerek geçer (renkli noktalar), 1.17, 2.23, 3.73 ve 4.87 değerlerinde. Son kök $d_4 + \rho \lVert z \rVert^{2} = 5.5$ değerinin altındadır.
 :::
@@ -70,7 +76,7 @@ $(D - \lambda_i I)^{-1} z$ formülü, kökler kutuplara yakın olduğunda ortogo
 $$ z_j^{2} = \frac{\prod_{i} (\lambda_i - d_j)}{\rho \prod_{i \ne j} (d_i - d_j)} . $$ {#eq:qra-gu-eisenstat}
 Hesaplanan kökleri @eq:qra-gu-eisenstat içine koyarak, hesaplanan köklerin kesin özdeğerleri olduğu bir $\hat z$ vektörü elde ederler. O zaman $(D - \hat\lambda_i I)^{-1} \hat z$ vektörleri çalışma duyarlığında ortogonaldir.
 
-::: proposition prop:qra-cuppen-cost (Böl ve fethetin maliyeti)
+::: proposition prop:qra-cuppen-cost (Böl ve fethetin maliyeti) {lean="none: a count of flops, and the book has no model of the cost of an algorithm in Lean"}
 $n = 2^{p}$ olsun. Her birleştirme seküler denklemlerini $O(n^{2})$ flop ile çözerse ve $Q$ matrisini, $D + \rho z z^{\mathsf T}$ matrisinin özvektör matrisiyle yoğun matrisler olarak çarparsa, böl ve fethet yönteminin maliyeti şudur:
 $$ \sum_{j = 0}^{p - 1} 2^{j} \Bigl( \frac{n}{2^{j}} \Bigr)^{3} + O(n^{2}) = \frac{4}{3} n^{3} \bigl( 1 - 4^{-p} \bigr) + O(n^{2}) \text{ flop.} $$ {#eq:qra-cuppen-cost}
 :::

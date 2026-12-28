@@ -1,7 +1,7 @@
 ---
 title: "Zaman ve enerji"
 source: content/C8-classical-mechanics/05-symmetry-noether/05-symn-time.md
-source_hash: "a5417ad8"
+source_hash: "e16878da"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $L$, $Q$ üzerinde $t$'ye bağlı olabilen bir Lagranjiyen olsun. $Q$'daki bir e
 $$ \hat{L}(q, t, w, u) = L\Bigl(q, \frac wu, t\Bigr)u , \qquad u > 0 . $$ {#eq:symn-extended}
 Bu, $Q \times \mathbb{R}$ üzerinde, teğet demetin $u > 0$ açık parçasında tanımlı bir Lagranjiyendir. Lagrange denklemleri ve @thm:symn-noether teoreminin ispatı Lagranjiyenin yalnızca yükseltilmiş eğrinin yakınındaki değerlerini kullanır, dolayısıyla $\hat{L}$ için de geçerlidir.
 
-::: proposition prop:symn-energy (Enerji, zaman kaydırmalarının integralidir)
+::: proposition prop:symn-energy (Enerji, zaman kaydırmalarının integralidir) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 1. $t$ koordinatının momentumu, $L$'nin $E$ enerji fonksiyonuyla, $\partial\hat{L}/\partial u = -E(q, w/u, t)$'dir.
 2. Bir $q(t)$ eğrisi, ancak ve ancak $dt/d\tau > 0$ olan her $\tau$ parametresi için $(q(\tau), t(\tau))$ eğrisi $\hat{L}$'nin Lagrange denklemlerini sağlıyorsa $(Q, L)$'nin bir hareketidir.
 3. $L$, $t$'ye bağlı değilse $h_s(q, t) = (q, t + s)$ kaydırmaları $\hat{L}$'yi korur ve Noether integralleri $-E$'dir.
@@ -43,7 +43,7 @@ Bu, dönen çerçevenin @eq:lagm-frame-energy enerji fonksiyonudur. Astronomide 
 
 Galileo'nun ilkesi gereğince, bir $\mathbf{x} \mapsto \mathbf{x} + \mathbf{u}t$ düzgün hareketi, $N$ noktanın hareketlerini hareketlere götürür. Ama kinetik enerjiyi değiştirir, dolayısıyla $L$'yi korumaz. $L$'yi bir fonksiyonun zaman türevi kadar değiştirir ve böyle bir terim denklemleri değiştirmez (@prop:lagm-gauge). Noether teoreminin bu durum için bir biçimi vardır.
 
-::: proposition prop:symn-up-to-derivative (Bir zaman türevi farkıyla simetri)
+::: proposition prop:symn-up-to-derivative (Bir zaman türevi farkıyla simetri) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 $X(q, t)$, $Q$ üzerinde bir vektör alanı ve $f(q, t)$ bir fonksiyon olsun; ikisi de pürüzsüz olsun. Bir haritadaki her pürüzsüz $q(t)$ eğrisi için şunun geçerli olduğunu varsayalım:
 $$ \sum_i \Bigl( \frac{\partial L}{\partial q^i}X^i + \frac{\partial L}{\partial v^i}\frac{d}{dt}X^i(q, t) \Bigr) = \frac{d}{dt}f(q, t) . $$ {#eq:symn-quasi}
 O zaman $\sum_i \frac{\partial L}{\partial v^i}X^i - f$ her hareket boyunca sabittir.

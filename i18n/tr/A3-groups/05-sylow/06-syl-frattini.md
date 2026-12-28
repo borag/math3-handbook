@@ -1,7 +1,7 @@
 ---
 title: Frattini argümanı
 source: content/A3-groups/05-sylow/06-syl-frattini.md
-source_hash: "adbbe6c3"
+source_hash: "d7acbc7e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ G = H \, N_G(P) = \{ hx : h \in H, \ x \in N_G(P) \} . $$ {#eq:syl-frattini}
 
 ::: proof
 $g \in G$ olsun. $H$ normal olduğu için $gPg^{-1} \subseteq gHg^{-1} = H$ olur. Bu alt grubun mertebesi $P$'ninkiyle aynıdır, bu yüzden $H$'nin bir Sylow $p$-alt grubudur. @thm:syl-second teoremini $H$ grubunda uygularsak, $gPg^{-1} = hPh^{-1}$ olacak şekilde bir $h \in H$ vardır. O zaman $(h^{-1}g) P (h^{-1}g)^{-1} = P$ olur. Bu yüzden $x = h^{-1}g$ elemanı $N_G(P)$ içindedir ve $g = hx$ olur.
+:::
+
+::: lean prop:syl-frattini
 :::
 
 ::: example ex:syl-frattini-s4 (S4 içinde Frattini argümanı)
@@ -35,6 +38,9 @@ $P$, sonlu bir $G$ grubunun bir Sylow $p$-alt grubu olsun ve $N = N_G(P)$ alıns
 
 ::: proof
 $M = N_G(N)$ olsun. O zaman $N$, $M$ içinde normaldir. $P \subseteq N$ ve $|N|$ sayısı $|G|$'yi böldüğü için $P$, $N$'nin bir Sylow $p$-alt grubudur. @prop:syl-frattini önermesini $M$ grubuna ve onun normal alt grubu $N$'ye uygularsak $M = N \, N_M(P)$ buluruz. Ama $N_M(P) \subseteq N_G(P) = N$ olur. Böylece $M = N N \subseteq N$ elde edilir ve her zaman $N \subseteq M$ olduğundan $M = N$ olur.
+:::
+
+::: lean prop:syl-normalizer-self
 :::
 
 Demek ki bir Sylow alt grubunun normalleyeni, kendi normalleyenidir. $S_4$ içinde bir Sylow 2-alt grubunun normalleyeni alt grubun kendisidir ve bu bir $D_4$ kopyasıdır. $\langle (1\ 2\ 3) \rangle$ alt grubunun normalleyeni $S_3$'tür ve $S_3$'ün normalleyeni yine $S_3$'tür. @exr:syl-normalizer-overgroup, bu ifadeyi $N_G(P)$'yi içeren her alt gruba genişletir.

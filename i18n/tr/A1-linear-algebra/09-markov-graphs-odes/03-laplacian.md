@@ -1,7 +1,7 @@
 ---
 title: Çizgeler ve Laplace matrisleri
 source: content/A1-linear-algebra/09-markov-graphs-odes/03-laplacian.md
-source_hash: "8c874d7b"
+source_hash: "ba62b815"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Her ayrıta bir uçtan ötekine bir yön verin ve ayrıtları $1, \dots, m$ diye
 Bir çizgenin $n$ köşesi ve her biri yönlü $m$ ayrıtı olsun. Çizgenin **geliş matrisi** (incidence matrix), her ayrıt için bir satırı olan $m \times n$ boyutlu $B$ matrisidir. $k$. satırda, $k$. ayrıtın başlangıç köşesinin sütununda $-1$, bitiş köşesinin sütununda $1$ vardır ve başka yerlerde 0 vardır.
 :::
 
+::: lean def:lap-incidence
+:::
+
 Köşeler üzerindeki sayılardan oluşan bir $\mathbf{x}$ vektörü için, $k$. ayrıt $i$'den $j$'ye gidiyorsa $B\mathbf{x}$'in $k$. elemanı $x_j - x_i$'dir. Yani $B\mathbf{x}$, $\mathbf{x}$'in ayrıtlar boyunca farklarını listeler. Bir elektrik ağında bunlar tellerdeki voltaj düşüşleridir.
 
 ::: example ex:lap-square (Köşegenli kare)
@@ -30,6 +33,9 @@ $B^{\mathsf T}B$'nin köşegeninde 3, 2, 3, 2 dereceleri bulunur ve köşegen d�
 
 ::: definition def:graph-laplacian (Laplace matrisi)
 Bir çizgenin komşuluk matrisi $A$ ve dereceleri $d_1, \dots, d_n$ olsun ve $D = \operatorname{diag}(d_1, \dots, d_n)$ olsun. Çizgenin **Laplace matrisi** (Laplacian matrix) $L = D - A$'dır.
+:::
+
+::: lean def:graph-laplacian
 :::
 
 $L$'nin her satırında köşegende $d_i$ derecesi ve $d_i$ tane $-1$ elemanı vardır, bu yüzden satır toplamı 0'dır: $L\mathbf{1} = \mathbf{0}$. $A$ simetrik olduğu için $L$ de simetriktir. $L\mathbf{x}$'in $i$. elemanı
@@ -54,6 +60,9 @@ $$ \mathbf{x}^{\mathsf T}L\mathbf{x} = \sum_{\text{ayrıtlar } \{i, j\}} (x_i - 
 
 ::: proof
 @prop:lap-incidence önermesine göre $\mathbf{x}^{\mathsf T}L\mathbf{x} = \mathbf{x}^{\mathsf T}B^{\mathsf T}B\mathbf{x} = (B\mathbf{x}) \cdot (B\mathbf{x})$ olur. $B\mathbf{x}$'in elemanları ayrıtlar boyunca $x_j - x_i$ farklarıdır ve iç çarpım bunların karelerini toplar.
+:::
+
+::: lean prop:laplacian-form
 :::
 
 Böylece her $\mathbf{x}$ için $\mathbf{x}^{\mathsf T}L\mathbf{x} \ge 0$ olur ve $L$ pozitif yarı tanımlıdır; bu özelliği Bölüm 12 inceler. Özdeğerleri @thm:symmetric-real-eigenvalues gereğince gerçektir ve en az 0'dır: $\mathbf{x} \ne \mathbf{0}$ gerçek bir vektör olmak üzere $L\mathbf{x} = \lambda\mathbf{x}$ ise $\lambda\,\mathbf{x} \cdot \mathbf{x} = \mathbf{x}^{\mathsf T}L\mathbf{x} \ge 0$ olur. Onları $0 = \lambda_1 \le \lambda_2 \le \dots \le \lambda_n$ diye sıralarız; $L\mathbf{1} = \mathbf{0}$ olduğu için ilki 0'dır. $\mathbf{x}$ ayrıtlar boyunca az değişiyorsa form küçüktür ve sabit bir $\mathbf{x}$ için 0'dır.
@@ -99,6 +108,9 @@ Bir çizgenin $L$ Laplace matrisinin sıfır uzayının bir tabanı, bağlantıl
 $L\mathbf{x} = \mathbf{0}$ olsun. O zaman $\mathbf{x}^{\mathsf T}L\mathbf{x} = 0$ olur ve @prop:laplacian-form gereğince bir ayrıt üzerindeki her $(x_i - x_j)^2$ karesi 0'dır. Böylece her $\{i, j\}$ ayrıtı için $x_i = x_j$ olur ve bir yürüyüş boyunca $\mathbf{x}$'in elemanı değişmez. Demek ki $\mathbf{x}$ her bileşende sabittir; $C$ bileşenindeki değer $c_C$ ise $\mathbf{x} = \sum_C c_C\mathbf{1}_C$ olur. Gösterge vektörleri $N(L)$'yi gerer.
 
 Her gösterge vektörü $N(L)$ içindedir: her ayrıtın iki ucu da $C$ içindedir ya da hiçbiri $C$ içinde değildir, bu yüzden $B\mathbf{1}_C = \mathbf{0}$ ve $L\mathbf{1}_C = B^{\mathsf T}B\mathbf{1}_C = \mathbf{0}$ olur. Farklı bileşenlerin gösterge vektörlerinin 1'leri farklı yerlerdedir, bu yüzden bağımsızdırlar. Bunlar bir tabandır ve $\dim N(L)$ onların sayısıdır. Simetrik $L$ matrisi @thm:spectral-real gereğince köşegenleştirilebilirdir, bu yüzden 0 özdeğerinin cebirsel katlılığı $\dim N(L)$'dir ve $\lambda_2 > 0$ olması $\dim N(L) = 1$ olmasına denktir.
+:::
+
+::: lean thm:laplacian-components
 :::
 
 ::: example ex:lap-two-pieces (İki parçalı bir çizge)

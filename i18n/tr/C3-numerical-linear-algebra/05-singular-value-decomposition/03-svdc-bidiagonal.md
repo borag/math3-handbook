@@ -1,7 +1,7 @@
 ---
 title: Golub-Kahan iki köşegenleştirmesi
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/03-svdc-bidiagonal.md
-source_hash: "cd59f2f2"
+source_hash: "808e359f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Simetrik bir matris için QR algoritması, matrisi önce üç köşegenli biçim
 
 ::: definition def:svdc-bidiagonal (İki köşegenli matris)
 $j = i$ ya da $j = i + 1$ olmadıkça $b_{ij} = 0$ ise $B$ kare matrisine **üst iki köşegenli** (upper bidiagonal) denir. Köşegen için $d_i = b_{ii}$, üst köşegen için $f_i = b_{i, i + 1}$ yazarız. Her $f_i$ sıfırdan farklıysa matris indirgenmemiştir.
+:::
+
+::: lean def:svdc-bidiagonal
 :::
 
 $n$ mertebeli bir [[bidiagonal-matrix|iki köşegenli matrisin]] sıfırdan farklı olabilecek $2n - 1$ sayısı vardır ve tekil değer ayrışımının $n$ tekil değeri vardır. Bir $f_i = 0$ ise $B$, iki köşegenli iki bloktan oluşan bir blok köşegen matristir ve tekil değer ayrışımı iki küçük ayrışıma bölünür.
@@ -33,7 +36,7 @@ $n$ mertebeli bir [[bidiagonal-matrix|iki köşegenli matrisin]] sıfırdan fark
 $6 \times 4$ boyutlu bir matris üzerinde @alg:svdc-bidiagonalize algoritması. Her panel, bir yansıma daha uygulandıktan sonra matrisi gösterir: $P_1$, $Q_1$, $P_2$, $Q_2$, $P_3$, $P_4$. Yansımanın değiştirdiği elemanlar renklidir, yaptığı sıfırlar boş ve 0 ile işaretlidir, daha önce yapılan sıfırlar boştur, koruduğu elemanlar gridir.
 :::
 
-::: theorem thm:svdc-golub-kahan (Golub-Kahan iki köşegenleştirmesi)
+::: theorem thm:svdc-golub-kahan (Golub-Kahan iki köşegenleştirmesi) {lean="none: the counts of flops have no model in Lean, and the existence part needs a sequence of Householder reflections, which Mathlib does not have"}
 $A$, $m \ge n$ olan gerçek bir $m \times n$ matris olsun. $m$ mertebesinden bir ortogonal $U$ ve $n$ mertebesinden bir ortogonal $V$ vardır ve
 $$ U^{\mathsf T} A V = \begin{pmatrix} B \\ 0 \end{pmatrix} , $$ {#eq:svdc-gk}
 eşitliğini sağlar. Burada $B$, $n$ mertebesinden üst iki köşegenli bir matristir ve $A$ ile $B$'nin tekil değerleri aynıdır. @alg:svdc-bidiagonalize, baş mertebede $4 m n^{2} - \tfrac43 n^{3}$ flop ile $B$'yi hesaplar. $U$'nun ilk $n$ sütununu oluşturmak $2 m n^{2} - \tfrac23 n^{3}$ flop daha, $V$'yi oluşturmak $\tfrac43 n^{3}$ flop tutar.

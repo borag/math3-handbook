@@ -1,7 +1,7 @@
 ---
 title: Yarı direkt çarpımlar
 source: content/A3-groups/07-products/03-sdp-semidirect.md
-source_hash: "c2a98e68"
+source_hash: "4f141994"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $N$ normal olduğu için $h_1 n_2 h_1^{-1}$, $N$ içinde yer alır. Böylece $N$
 
 ::: definition def:sdp-complement (Tümleyen)
 $N$, bir $G$ grubunun normal alt grubu olsun. $N \cap H = \{e\}$ ve $NH = G$ koşullarını sağlayan bir $H$ alt grubuna $N$'nin bir **tümleyen**i (complement) denir.
+:::
+
+::: lean def:sdp-complement
 :::
 
 $H$, $N$'nin bir tümleyeni ise $G$'nin her elemanı, $n \in N$ ve $h \in H$ olmak üzere tek bir biçimde bir $nh$ çarpımıdır. $n_1 h_1 = n_2 h_2$ ise $n_2^{-1} n_1 = h_2 h_1^{-1}$, $N \cap H = \{e\}$ içinde yer alır. $nhN = hN$ yan kümesini $h$'ye gönderen $G/N \to H$ dönüşümü iyi tanımlıdır ve bir izomorfizmadır. Yani bir tümleyen, $G$ içinde bulunan bir $G/N$ kopyasıdır.
@@ -31,10 +34,14 @@ $N$ ve $H$ birer grup olsun ve $\varphi \colon H \to \operatorname{Aut}(N)$, $h 
 $$ (n_1, h_1)(n_2, h_2) = (n_1 \varphi_{h_1}(n_2), \ h_1 h_2) . $$ {#eq:sdp-semidirect}
 :::
 
+::: lean def:sdp-semidirect
+:::
+
 Her $\varphi_h$ birim dönüşüm ise @eq:sdp-semidirect, @def:sdp-direct-product içindeki çarpımdır ve $N \rtimes_\varphi H = N \times H$ olur. $\rtimes$ sembolü, $\times$ işaretini $N \trianglelefteq G$ içindeki üçgenle birleştirir ve üçgenin ucu normal çarpan $N$ tarafındadır. $\varphi$ bağlamdan anlaşılıyorsa $N \rtimes H$ yazarız.
 
 ::: theorem thm:sdp-semidirect-group (Yarı direkt çarpım bir gruptur)
 $G = N \rtimes_\varphi H$ olsun. O zaman
+
 1. $G$ bir gruptur; birimi $(e, e)$'dir ve $(n, h)^{-1} = (\varphi_{h^{-1}}(n^{-1}), h^{-1})$ olur;
 2. $\hat N = \{(n, e)\}$, $N$'ye izomorf bir normal alt gruptur ve $\hat H = \{(e, h)\}$, $H$'ye izomorf bir alt gruptur ve $\hat N$'nin bir tümleyenidir;
 3. $(e, h)$ ile eşleme $\hat N$ üzerinde $\varphi_h$ ile etki eder: $(e, h)(n, e)(e, h)^{-1} = (\varphi_h(n), e)$.
@@ -53,6 +60,9 @@ $$ (e, h)(n, e) = (\varphi_h(n), h) = (\varphi_h(n), e)(e, h) , $$
 bu da üçüncü iddiadır.
 :::
 
+::: lean thm:sdp-semidirect-group
+:::
+
 Bu kuruluş, kısmın ilk parçasındaki çözümlemeyi geri alır.
 
 ::: theorem thm:sdp-internal-semidirect (Tümleyeni olan gruplar)
@@ -61,6 +71,9 @@ $N$, $G$'nin bir $H$ tümleyeni olan normal alt grubu olsun ve $\varphi_h(n) = h
 
 ::: proof
 Dönüşüm, $g = nh$ yazılışının tekliği sayesinde bir birebir örten dönüşümdür. @eq:sdp-move gereğince bir homomorfizmadır: $(n_1, h_1)(n_2, h_2) = (n_1 \varphi_{h_1}(n_2), h_1 h_2)$ çarpımı $n_1 h_1 n_2 h_1^{-1} h_1 h_2 = (n_1 h_1)(n_2 h_2)$ elemanına gider.
+:::
+
+::: lean thm:sdp-internal-semidirect
 :::
 
 Demek ki bir $N$ normal alt grubu ve bir $H$ tümleyeni olan bir grup, izomorfizma farkıyla $N$'den, $H$'den ve $H$'nin $N$ üzerindeki etkisinden bilinir. Direkt çarpım, her $\varphi_h$'nin birim dönüşüm olduğu, yani $H$'nin de normal olduğu durumdur (@exr:sdp-projection).

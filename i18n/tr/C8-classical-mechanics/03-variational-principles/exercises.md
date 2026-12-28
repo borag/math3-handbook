@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C8-classical-mechanics/03-variational-principles/exercises.md
-source_hash: "e71d4420"
+source_hash: "b836f8f1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -106,4 +106,7 @@ example {E : Type*} [AddCommGroup E] [Module ℝ E]
     d = 0 := by
   sorry
 ```
+:::
+
+::: lean exr:varp-lean-stationary
 :::

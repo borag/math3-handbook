@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/C3-numerical-linear-algebra/08-sparse-direct/exercises.md
-source_hash: "958ce46c"
+source_hash: "8deed159"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -121,6 +121,9 @@ $A$, $k \times k \times k$ ızgaranın 7 noktalı matrisi olsun; $k = 2^{p} - 1$
 
 ::: exercise exr:spm-lean-count {level=2 lean=true}
 Mathlib ile Lean'de $3 \times 3$ ızgaranın 5 noktalı matrisini `gridA : Matrix (Fin 9) (Fin 9) ℤ` olarak tanımlayın; noktalar satır satır 0'dan başlayarak numaralansın. Tam olarak 33 sıfırdan farklı elemanı olduğunu ve simetrik olduğunu ispatlayın.
+:::
+
+::: lean exr:spm-lean-count
 :::
 
 ## Konuşalım

@@ -1,7 +1,7 @@
 ---
 title: Direkt çarpımlar
 source: content/A3-groups/07-products/01-sdp-external.md
-source_hash: "9c18784a"
+source_hash: "a3581867"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $G$ ve $H$ grup olsun. $g \in G$ ve $h \in H$ olmak üzere $(g, h)$ ikililerinin kümesine, şu çarpımla birlikte $G$ ile $H$'nin **direkt çarpım**ı (direct product) denir ve bu küme $G \times H$ ile gösterilir:
 $$ (g_1, h_1)(g_2, h_2) = (g_1 g_2, h_1 h_2) . $$ {#eq:sdp-direct-product}
 Daha genel olarak, $G_1 \times \dots \times G_k$ direkt çarpımı, çarpımın her bileşende ayrı ayrı alındığı sıralı $k$'lıların kümesidir.
+:::
+
+::: lean def:sdp-direct-product
 :::
 
 Aksiyomlar bileşen bileşen sağlanır. Çarpım her bileşende birleşmeli olduğu için birleşmelidir. Birim eleman $(e, e)$'dir ve $(g, h)$'nin tersi $(g^{-1}, h^{-1})$'dir. $G$ ve $H$ sonluysa $|G \times H| = |G| \cdot |H|$ olur. $G \times H$ grubu, ancak ve ancak $G$ ve $H$ değişmeli ise değişmelidir. Gruplar $\mathbb{Z}/3$ ve $\mathbb{Z}/4$ gibi toplamsal yazıldığında ikililerin çarpımı bir toplam olur: $(a_1, b_1) + (a_2, b_2) = (a_1 + a_2, b_1 + b_2)$.
@@ -40,6 +43,9 @@ $g \in G$ elemanının mertebesi $m$, $h \in H$ elemanının mertebesi $n$ olsun
 @prop:grp-order-divides gereğince ancak ve ancak $m \mid k$ ise $g^k = e$ olur, ancak ve ancak $n \mid k$ ise $h^k = e$ olur. Yani ancak ve ancak $k$, $m$ ile $n$'nin ortak katı ise $(g, h)^k = (e, e)$ olur. Bu koşulu sağlayan en küçük $k \geq 1$, $\operatorname{lcm}(m, n)$'dir.
 :::
 
+::: lean prop:sdp-order-lcm
+:::
+
 $\mathbb{Z}/3 \times \mathbb{Z}/4$ içinde $(1, 1)$ elemanının mertebesi $\operatorname{lcm}(3, 4) = 12$'dir, yani grubun mertebesidir. Demek ki $(1, 1)$ grubu üretir ve $\mathbb{Z}/3 \times \mathbb{Z}/4$ devirlidir. @fig:sdp-torus-grid içindeki sağ panel, her hücreye $k \cdot (1, 1) = (k \bmod 3, k \bmod 4)$ katını yazıyor. $\mathbb{Z}/2 \times \mathbb{Z}/4$ içinde her elemanın mertebesi 1, 2 ya da 4'tür, çünkü 4'ün iki böleninin en küçük ortak katı 4'ü böler. Bu yüzden mertebesi 8 olan bu grup devirli değildir. @fig:sdp-crt-diagonal iki durumu yan yana gösteriyor.
 
 ::: figure fig:sdp-crt-diagonal {fig=a3-sdp-crt-diagonal width=0.9}
@@ -62,6 +68,9 @@ $d = \gcd(m, n)$ ve $l = \operatorname{lcm}(m, n) = mn/d$ olsun. $a$'nın merteb
 $d = 1$ olsun. $m$ ve $n$, $mn$'yi böldüğü için $f(k) = (k \bmod m, k \bmod n)$ dönüşümü $\mathbb{Z}/mn$ üzerinde iyi tanımlıdır. Mod alma toplamlara uyduğu için bir homomorfizmadır. Çekirdeği, hem $m$'ye hem $n$'ye bölünen $k$'lerin kümesidir. $\gcd(m, n) = 1$ olduğundan bunlar $mn$'ye bölünür. Yani çekirdek $\{0\}$'dır ve $f$ birebirdir. İki grubun da $mn$ elemanı vardır, bu yüzden $f$ birebir örtendir. O zaman $\mathbb{Z}/m \times \mathbb{Z}/n$ devirlidir ve $f(1) = (1, 1)$ tarafından üretilir.
 :::
 
+::: lean thm:sdp-crt
+:::
+
 $f$'nin örtenliği, Çin kalan teoreminin varlık kısmıdır: her $a$ ve $b$ için $k \equiv a \pmod m$ ve $k \equiv b \pmod n$ olan bir $k$ vardır. Yukarıdaki ispat bunu birebirlikten sayarak elde eder. Tümevarımla şu sonuç çıkar: $n_1, \dots, n_k$ ikişer ikişer aralarında asal ise
 $$ \mathbb{Z}/n_1 n_2 \cdots n_k \cong \mathbb{Z}/n_1 \times \mathbb{Z}/n_2 \times \dots \times \mathbb{Z}/n_k . $$
 Örneğin $60 = 2^2 \cdot 3 \cdot 5$ olduğundan $\mathbb{Z}/60 \cong \mathbb{Z}/4 \times \mathbb{Z}/3 \times \mathbb{Z}/5$ olur. Bölüm 8, her sonlu değişmeli grubun devirli grupların direkt çarpımı olduğunu ispatlar. Bu teorem, çarpanların mertebesi asal kuvvet olacak biçimde seçilebileceğini gösterir.
@@ -76,6 +85,9 @@ $m, n \geq 2$ ve $\gcd(m, n) = 1$ olsun. O zaman $k \mapsto (k \bmod m, k \bmod 
 
 ::: proof
 @thm:sdp-crt içindeki $f$ dönüşümü $\mathbb{Z}/mn$ kümesinden $\mathbb{Z}/m \times \mathbb{Z}/n$ kümesine birebir örten bir dönüşümdür ve $f(kl) = f(k) f(l)$ olur; çarpım her bileşende ayrı alınır. Bir $k$ tam sayısı ancak ve ancak hem $m$ hem $n$ ile aralarında asal ise $mn$ ile aralarında asaldır. Dolayısıyla $f$, $U(mn)$ grubunu $U(m) \times U(n)$ grubunun üzerine taşır ve bir grup izomorfizmasıdır. Elemanları saymak Euler fonksiyonu (@def:euler-phi) için formülü verir.
+:::
+
+::: lean cor:sdp-units-crt
 :::
 
 ::: example ex:sdp-units (Tersinir elemanlar grupları)

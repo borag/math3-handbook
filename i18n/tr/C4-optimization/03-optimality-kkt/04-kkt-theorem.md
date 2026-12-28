@@ -1,7 +1,7 @@
 ---
 title: KKT teoremi
 source: content/C4-optimization/03-optimality-kkt/04-kkt-theorem.md
-source_hash: "4cfef9b5"
+source_hash: "cc818bd8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Artık olurlu küme @eq:kkt-problem içindeki gibi fonksiyonlarla verilmektedir 
 ::: definition def:kkt-active (Aktif kısıtlar)
 $x \in S$ olsun. $g_i(x) = 0$ ise $g_i(x) \le 0$ kısıtına $x$ noktasında bir **aktif kısıt** (active constraint) denir; $\mathcal{A}(x) = \{ i : g_i(x) = 0 \}$ kümesine de **aktif küme** denir. $x$ noktasındaki *doğrusallaştırılmış koni* şudur:
 $$ \mathcal{F}(x) = \{ d : \langle \nabla g_i(x), d \rangle \le 0 \text{ şu değerler için: } i \in \mathcal{A}(x) , \ \langle \nabla h_j(x), d \rangle = 0 \text{ şu değerlerin her biri için: } j \} . $$
+:::
+
+::: lean def:kkt-active
 :::
 
 Aktif olmayan bir kısıtta $g_i(x) < 0$'dır ve süreklilik gereğince kısıt $x$ yakınında da sağlanır; dolayısıyla $S$'nin yerel biçimine hiçbir etkisi yoktur. Doğrusallaştırılmış koni her aktif kısıtın yerine onun teğet yarı uzayını koyar. Bu koni çokyüzlü bir konidir ve $T_S(x)$'ten farklı olarak yalnızca gradyanlardan hesaplanır. Açılış probleminin $(2, 1)$ köşesinde iki kısıt da aktiftir ve $\mathcal{F}(2, 1) = \{ d : 4d_1 + 2d_2 \le 0 , \ d_2 \le 0 \}$, yani @fig:kkt-tangent-cone içindeki resimdeki konidir.
@@ -41,9 +44,15 @@ Bir **kısıt nitelemesi** (constraint qualification), kısıtlar üzerine bir n
 $i \in \mathcal{A}(x)$ için $\nabla g_i(x)$ gradyanları ve $j = 1, \dots, p$ için $\nabla h_j(x)$ gradyanları doğrusal bağımsızsa $x \in S$ noktasında **doğrusal bağımsızlık kısıt nitelemesi** (linear independence constraint qualification) ya da **LICQ** sağlanır.
 :::
 
+::: lean def:kkt-licq
+:::
+
 ::: definition def:kkt-mfcq (MFCQ)
 $\nabla h_j(x)$ gradyanları doğrusal bağımsızsa ve şu koşulları sağlayan bir $d$ varsa $x \in S$ noktasında **Mangasarian-Fromovitz kısıt nitelemesi** (Mangasarian-Fromovitz constraint qualification) ya da **MFCQ** sağlanır:
 $$ \langle \nabla g_i(x), d \rangle < 0 \text{ şu değerler için: } i \in \mathcal{A}(x) , \qquad \langle \nabla h_j(x), d \rangle = 0 \text{ şu değerlerin her biri için: } j . $$
+:::
+
+::: lean def:kkt-mfcq
 :::
 
 MFCQ'nun $d$ yönü her aktif eşitsizliğin kesin olarak içine, denklemlerin ise boyunca yönelir. Yalnızca eşitsizlikler varken MFCQ, Gordan teoremi (@cor:cvxs-gordan) gereğince, aktif gradyanların $\lambda \ge 0$ ve $\lambda \ne 0$ olmak üzere $\sum \lambda_i \nabla g_i(x) = 0$ biçiminde hiçbir bileşiminin olmamasını ister. Sivri noktada $(0, -1) + (0, 1) = 0$'dır, dolayısıyla iki koşul da bozulur. Açılış probleminin $(2, 1)$ köşesinde $(4, 2)$ ve $(0, 1)$ gradyanları bağımsızdır, dolayısıyla LICQ sağlanır.
@@ -67,6 +76,9 @@ $$ \nabla f(x^*) = - \textstyle\sum_{i \in \mathcal{A}(x^*)} \lambda_i \nabla g_
 
 ::: definition def:kkt-point (KKT noktası)
 @eq:kkt-conditions koşulları [[karush-kuhn-tucker-conditions|KKT koşulları]]dır; bir $(\lambda, \nu)$ ile bu koşulları sağlayan bir $x^*$ noktasına **KKT noktası** (KKT point) denir. $\lambda_i$ ve $\nu_j$ sayıları onun çarpanlarıdır. Son koşul olan $\lambda_i g_i(x^*) = 0$ koşuluna **tamamlayıcı gevşeklik** (complementary slackness) denir: her $i$ için ya kısıt aktiftir ya da çarpanı sıfırdır.
+:::
+
+::: lean def:kkt-point
 :::
 
 Şu Lagrange fonksiyonuyla

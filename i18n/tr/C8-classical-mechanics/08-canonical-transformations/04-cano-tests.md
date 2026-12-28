@@ -1,7 +1,7 @@
 ---
 title: "Kanonik dönüşümler için testler"
 source: content/C8-classical-mechanics/08-canonical-transformations/04-cano-tests.md
-source_hash: "c24cc753"
+source_hash: "356b011e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Artık bir özellik için üç dilimiz var: formlar, parantezler ve matrisler. B
 
 ## Üç test
 
-::: theorem thm:cano-characterization (Kanonik dönüşümler için testler)
+::: theorem thm:cano-characterization (Kanonik dönüşümler için testler) {lean="none: math3-lean proves this for symplectic manifolds that are open sets of vector spaces, not yet for all symplectic manifolds"}
 $\Phi \colon N \to \bar{N}$, aynı $2n$ boyutlu simplektik manifoldlar arasında pürüzsüz bir dönüşüm olsun. O zaman $\Phi$, ancak ve ancak bütün parantezleri koruyorsa kanoniktir:
 $$ \{f \circ \Phi, g \circ \Phi\} = \{f, g\} \circ \Phi \qquad \text{her pürüzsüz } f, g \text{ için; tanım kümesi: } \bar{N} . $$ {#eq:cano-keeps-brackets}
 $N$ ve $\bar{N}$, kotanjant demetler gibi, kanonik koordinatlarla örtülmüş olsun. $\Phi$'nin böyle koordinatlardaki kısmi türevlerinin matrisi için $D$, $\Phi$'nin bileşenleri için $(Q^1, \dots, Q^n, P_1, \dots, P_n)$ yazın. O zaman aşağıdakilerin her biri de, bütün noktalarda ve bir örtünün koordinatları için, buna denktir:
@@ -38,14 +38,14 @@ Bazı kanonik dönüşümler akış dönüşümü değildir. $P = \operatorname{
 
 $q$ koordinatlarının bir değişimi momentumları da değiştirir. Nasıl değiştirdiğini @eq:tgt-covector-change kovektör kuralı söyler.
 
-::: definition def:cano-cotangent-lift (Kotanjant yükseltme)
+::: definition def:cano-cotangent-lift (Kotanjant yükseltme) {lean="none: math3-lean has this definition for a configuration space that is an open set of a vector space, not yet for every manifold"}
 $h \colon Q \to \bar{Q}$ bir difeomorfizma olsun. Onun **kotanjant yükseltme**si (cotangent lift), şöyle tanımlanan $\hat{h} \colon T^*Q \to T^*\bar{Q}$ dönüşümüdür:
 $$ \hat{h}(q, p) = \bigl( h(q), \; p \circ (dh_q)^{-1} \bigr) . $$ {#eq:cano-lift}
 :::
 
 Koordinatlarda yeni momentum $\bigl( Dh(q)^{-1} \bigr)^{\mathsf T}p$'dir. Ters gereklidir, çünkü $q$'daki bir kovektör $h(q)$'daki vektörlere etki etmelidir. Demek ki $h$ en azından bir yerel difeomorfizma olmalıdır.
 
-::: proposition prop:cano-cotangent-lift (Yükseltmeler kanoniktir)
+::: proposition prop:cano-cotangent-lift (Yükseltmeler kanoniktir) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 $\hat{h}$ kotanjant yükseltmesi bir difeomorfizmadır. Totolojik 1-formu korur, yani $\hat{h}^*\bar\lambda = \lambda$'dır, dolayısıyla kanoniktir. Üstelik $\widehat{h_1 \circ h_2} = \hat{h}_1 \circ \hat{h}_2$'dir.
 :::
 
@@ -67,7 +67,7 @@ $U'$ özdeş olarak $0$ olmamak üzere $(q, p) \mapsto (q, p - U'(q))$ darbesi k
 
 Bir $G$ Lie grubu $Q$ üzerinde soldan pürüzsüz etki etsin ve $\mathfrak{g}$ onun Lie cebiri olsun. $\xi \in \mathfrak{g}$ için $\xi_Q$, @eq:lgp-generator içindeki, $Q$ üzerindeki üreteç olsun. $q \mapsto g \cdot q$ dönüşümlerinin yükseltmeleri, $G$'nin $T^*Q$ üzerinde bir etkisini oluşturur.
 
-::: proposition prop:cano-momentum-map (Momentum dönüşümü)
+::: proposition prop:cano-momentum-map (Momentum dönüşümü) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 $\xi \in \mathfrak{g}$ için $M_\xi$ şöyle tanımlansın:
 $$ M_\xi(q, p) = \langle p, \xi_Q(q) \rangle . $$ {#eq:cano-momentum-map}
 O zaman:

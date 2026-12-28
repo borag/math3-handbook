@@ -1,7 +1,7 @@
 ---
 title: "TQ üzerinde Lagranjiyen sistemler"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/04-lagm-tq.md
-source_hash: "e7770b92"
+source_hash: "3d0ab6fe"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $t$'ye bağlı olmayan bir $L$'nin Lagrange denklemlerinde $d/dt$ türevini hesa
 $$ \sum_{j=1}^n \frac{\partial^2 L}{\partial v^i \partial v^j}(q^j)'' = \frac{\partial L}{\partial q^i} - \sum_{j=1}^n \frac{\partial^2 L}{\partial v^i \partial q^j}(q^j)' . $$ {#eq:lagm-expanded}
 $W(q, v) = (\partial^2 L/\partial v^i \partial v^j)$ matrisi tersinir olduğunda denklemleri ivmelere göre çözebiliriz.
 
-::: proposition prop:lagm-second-order-field ($TQ$ üzerinde bir vektör alanı)
+::: proposition prop:lagm-second-order-field ($TQ$ üzerinde bir vektör alanı) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 $L$, $Q$ üzerinde $t$'ye bağlı olmayan bir Lagranjiyen olsun ve $W$, $TQ$'nun her noktasında, o noktadaki bir doğal haritada, tersinir olsun. $TQ$ üzerinde, integral eğrileri $(Q, L)$'nin hareketlerinin yükseltmeleri olan tam olarak bir pürüzsüz $Z$ vektör alanı vardır. Bir doğal haritada
 $$ Z = \sum_{i=1}^n v^i\frac{\partial}{\partial q^i} + \sum_{i=1}^n a^i(q, v)\frac{\partial}{\partial v^i} , $$ {#eq:lagm-second-order}
 burada $a = (a^i)$, $\sum_j W_{ij}a^j = \partial L/\partial q^i - \sum_j (\partial^2 L/\partial v^i\partial q^j)v^j$ sistemini çözer. Her $(p, v) \in TQ$ için, $\gamma(0) = p$ ve $\gamma'(0) = v$ olan tam olarak bir maksimal hareket vardır.

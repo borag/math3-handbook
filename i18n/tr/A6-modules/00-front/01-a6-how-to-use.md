@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/A6-modules/00-front/01-a6-how-to-use.md
-source_hash: "d15892de"
+source_hash: "14ee2c53"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Her bölümün parçaları aynıdır.
 8. Bir özet.
 9. Dört basamaklı bir merdiven üzerinde alıştırmalar. Bir yıldız (★), bir kısmın doğrudan kullanımıdır. İki yıldız (★★), bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir ister ve bazılarının ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bazıları klasik makalelerden ve kitaplardan alınmıştır. Her alıştırmanın çözümü ya da ipucu kendi bölümünün sonundadır.
 
-Bu kitapta Lean kodu içeren kutular yoktur. Teoremlerinin birçoğu aynı zamanda, bir ispatın her adımını denetleyen bir bilgisayar programı olan Lean'de, serinin Lean kütüphanesinde ispatlanmıştır ve her bölümde Lean'de bir alıştırma vardır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir. Lean kütüphanesi Mathlib'de modül teorisinin büyük bir kısmı bulunur: tam diziler, projektif ve injektif modüller, tensör çarpımları, yarı basit modüller, Artin-Wedderburn teoremi, Jacobson radikali ve Morita denkliği. Krull-Schmidt teoremi, Skolem-Noether teoremi, çift merkezleyen teoremi ve Frobenius teoremi orada yoktur; bu yüzden bunlarla ilgili teoremlerin henüz Lean ispatı yoktur.
+Bu kitabın birçok ifadesinin ardından “Lean'de” adlı kutular gelir. Böyle bir kutu, ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Kitabın teoremlerinin birçoğu aynı zamanda, bir ispatın her adımını denetleyen bir bilgisayar programı olan Lean'de, serinin Lean kütüphanesinde ispatlanmıştır ve her bölümde Lean'de bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir. Lean kütüphanesi Mathlib'de modül teorisinin büyük bir kısmı bulunur: tam diziler, projektif ve injektif modüller, tensör çarpımları, yarı basit modüller, Artin-Wedderburn teoremi, Jacobson radikali ve Morita denkliği. Krull-Schmidt teoremi, Skolem-Noether teoremi, çift merkezleyen teoremi ve Frobenius teoremi orada yoktur; bu yüzden bunlarla ilgili teoremlerin henüz Lean ispatı yoktur.
 
 ## Nasıl okunur
 
@@ -78,7 +78,7 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri
 
 - Her okuyucu için çekirdek: Bölüm 1-3, 5 ve 6.
 - Sonlu grupların temsillerine giden yol (A8): Bölüm 1-3, 5, 6 ve 9-13.
-- Değişmeli cebire giden yol (A7): Bölüm 1-7 ve 9, bir de radikal ve Nakayama lemması üzerine Kısım 12.1-12.3.
+- Değişmeli cebire giden yol (A7): Bölüm 1-7 ve 9, bir de Kısım 8.1-8.5 ve 12.1-12.5. Bölüm 8 Fitting ideallerine kadar, Bölüm 12 ise radikal, Nakayama lemması ve Artin halkaları için gerekir. Kısım 12.4 ve 12.5, Bölüm 10 ve 11'den yarı basit halkalar üzerine dört sonucu aktarır. Bu yolda bunların ifadelerini okuyun ve onları verilmiş kabul edin.
 - Homolojik cebire giden yol (A10): Bölüm 1-3 ve 5-8; kısımlarından ikisi için ayrıca Bölüm 13 ve 14.
 - Lie cebirlerine ve değişmeli olmayan halkalara giden yol (A9 ve A18): Bölüm 1, 2, 5, 8, 9 ve 10.
 - Hesaplama ve uygulamalar için yol: Bölüm 1-5.

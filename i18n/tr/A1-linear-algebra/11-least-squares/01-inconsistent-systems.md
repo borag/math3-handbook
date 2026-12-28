@@ -1,7 +1,7 @@
 ---
 title: Ax = b'nin çözümü olmadığında
 source: content/A1-linear-algebra/11-least-squares/01-inconsistent-systems.md
-source_hash: "d74b82fc"
+source_hash: "da358941"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,9 +20,15 @@ $$ \begin{aligned} c &= 1 \\ c + d &= 2 \\ c + 2d &= 2 \\ c + 3d &= 4 \end{align
 $A$, $m \times n$ bir matris, $\mathbf{b}$, $\mathbb{R}^m$ içinde bir vektör ve $\mathbf{x}$, $\mathbb{R}^n$ içinde bir vektör olsun. $\mathbf{x}$ vektörünün **artık** (residual) vektörü, $\mathbb{R}^m$ içindeki $\mathbf{r} = \mathbf{b} - A\mathbf{x}$ vektörüdür.
 :::
 
+::: lean def:residual
+:::
+
 ::: definition def:least-squares-solution (En küçük kareler çözümü)
 $\mathbb{R}^n$ içindeki bir $\hat{\mathbf{x}}$ vektörünün artığı olabildiğince kısaysa, bu vektöre $A\mathbf{x} = \mathbf{b}$'nin **en küçük kareler çözümü** (least squares solution) denir:
 $$ \lVert \mathbf{b} - A\hat{\mathbf{x}} \rVert \le \lVert \mathbf{b} - A\mathbf{x} \rVert \qquad\text{her } \mathbf{x} \text{ için, uzay: } \mathbb{R}^n . $$
+:::
+
+::: lean def:least-squares-solution
 :::
 
 Ad, uzunluğun karesinden gelir. Artığın $i$. elemanı, $i$. denklemin $r_i = b_i - (A\mathbf{x})_i$ hatasıdır ve $\lVert \mathbf{r} \rVert^2 = r_1^2 + \dots + r_m^2$. Yani en küçük kareler çözümü, hataların karelerinin toplamını en küçük yapar. Uzunluk ve karesi aynı $\mathbf{x}$ için en küçüktür.

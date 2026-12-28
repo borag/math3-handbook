@@ -1,7 +1,7 @@
 ---
 title: Ayırma ve destek hiperdüzlemleri
 source: content/C4-optimization/01-convex-sets/05-cvxs-separation.md
-source_hash: "4e355309"
+source_hash: "b251a543"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölümün açılışında $3x + 2y = 7$ doğrusunun bir yanında bütün diyetl
 $A, B \subseteq \mathbb{R}^n$ olsun. $a \ne 0$ olmak üzere $H = \{ x : \langle a, x \rangle = \beta \}$ hiperdüzlemi şu koşulu sağladığında, bu hiperdüzleme $A$ ile $B$'nin bir **ayıran hiperdüzlem**i (separating hyperplane) denir:
 $$ \langle a, x \rangle \le \beta \ \text{ şu noktaların her biri için: } x \in A \qquad \text{ve} \qquad \langle a, x \rangle \ge \beta \ \text{ şu noktaların her biri için: } x \in B . $$
 $A$ üzerinde $\langle a, x \rangle \le \beta - \varepsilon$ ve $B$ üzerinde $\langle a, x \rangle \ge \beta + \varepsilon$ olacak biçimde bir $\varepsilon > 0$ varsa hiperdüzlem onları kesin olarak ayırır.
+:::
+
+::: lean def:cvxs-separating-hyperplane
 :::
 
 Her hiperdüzlem, sıfırdan farklı bir [[linear-functional|doğrusal fonksiyonel]] $f$ için bir $\{ f = \beta \}$ düzey kümesidir (@prop:dual-hyperplane) ve $\mathbb{R}^n$ üzerinde $f(x) = \langle a, x \rangle$ olur. Yani $f$ bir kümede en çok $\beta$, öbüründe en az $\beta$ ise hiperdüzlem iki kümeyi ayırır.
@@ -26,6 +29,9 @@ Dolayısıyla $x$ ile $y$'nin orta noktasından geçen $\langle a, z \rangle = \
 
 ::: proof
 $y \notin C$ ve $x \in C$ olduğundan $a \ne 0$. @eq:cvxs-obtuse ölçütü $z \in C$ için $\langle a, z - x \rangle \le 0$ olduğunu söyler; bu birinci eşitsizliktir. İkincisi $\langle a, y - x \rangle = \lVert a \rVert^2 > 0$ eşitsizliğidir. $\langle a, \cdot \rangle$ fonksiyonunun orta noktadaki değeri $\langle a, x \rangle + \frac12 \lVert a \rVert^2$ olur, bu yüzden @def:cvxs-separating-hyperplane içinde $\varepsilon = \frac12 \lVert a \rVert^2$ işe yarar.
+:::
+
+::: lean thm:cvxs-separation
 :::
 
 @fig:cvxs-separation içindeki resim, teoremi birim diskin dışındaki bir nokta için gösterir.
@@ -44,6 +50,9 @@ Boş olmayan kapalı dışbükey bir $C \subseteq \mathbb{R}^n$ kümesi, onu iç
 Böyle her yarı uzay $C$'yi içerir, bu yüzden $C$ kesişimin içindedir. $y \notin C$ ise @thm:cvxs-separation içindeki $\{ z : \langle a, z \rangle \le \langle a, x \rangle \}$ yarı uzayı $C$'yi içerir, $y$'yi içermez; yani $y$ kesişimde değildir.
 :::
 
+::: lean prop:cvxs-intersection-halfspaces
+:::
+
 $C = \mathbb{R}^n$ için yarı uzay ailesi boştur ve olağan kurala göre kesişimi $\mathbb{R}^n$'dir. Kapalı bir dışbükey koni için yarı uzaylar 0'dan geçecek biçimde alınabilir ve bu, dualin dualini verir. Önce bir koniye izdüşümü anlatalım.
 
 ::: lemma lem:cvxs-cone-projection (Kapalı dışbükey koniye izdüşüm)
@@ -55,6 +64,9 @@ $$ \langle b - x, x \rangle = 0 \qquad \text{ve} \qquad \langle b - x, z \rangle
 @eq:cvxs-cone-projection sağlanıyorsa $z \in K$ için $\langle b - x, z - x \rangle = \langle b - x, z \rangle \le 0$ olur, bu yüzden @thm:cvxs-projection gereğince $x = P_K(b)$. Tersine $x = P_K(b)$ olsun. $z = 0$ ve $z = 2x$ noktaları $K$ içindedir ve @eq:cvxs-obtuse, $\langle b - x, -x \rangle \le 0$ ile $\langle b - x, x \rangle \le 0$ verir. Yani $\langle b - x, x \rangle = 0$ olur ve @eq:cvxs-obtuse artık $\langle b - x, z \rangle \le 0$ biçimini alır.
 :::
 
+::: lean lem:cvxs-cone-projection
+:::
+
 ::: proposition prop:cvxs-bidual-cone (Dual koninin duali)
 $K \subseteq \mathbb{R}^n$ kapalı bir dışbükey koni ise $K^{**} = K$.
 :::
@@ -63,6 +75,9 @@ $K \subseteq \mathbb{R}^n$ kapalı bir dışbükey koni ise $K^{**} = K$.
 $x \in K$ ve $y \in K^*$ ise $\langle x, y \rangle \ge 0$, yani $x \in K^{**}$. Tersine $b \notin K$ olsun, $x = P_K(b)$ olsun ve $y = x - b \ne 0$ alın. @lem:cvxs-cone-projection gereğince her $z \in K$ için $\langle y, z \rangle \ge 0$, yani $y \in K^*$ ve
 $$ \langle y, b \rangle = \langle y, x \rangle - \langle y, y \rangle = 0 - \lVert y \rVert^2 < 0 . $$
 Böylece $b \notin K^{**}$.
+:::
+
+::: lean prop:cvxs-bidual-cone
 :::
 
 Örneğin $(1, 0)$ ve $(1, 1)$ ile üretilen koninin dualinin duali yine o konidir. Genel olarak $K^{**}$, $K$'yı içeren en küçük dışbükey koninin kapanışıdır.
@@ -77,6 +92,9 @@ Böylece $b \notin K^{**}$.
 
 ::: definition def:cvxs-supporting-hyperplane (Destek hiperdüzlemi)
 $C \subseteq \mathbb{R}^n$ ve $x_0 \in \mathbb{R}^n$ olsun. $a \ne 0$ olmak üzere $\{ x : \langle a, x \rangle = \langle a, x_0 \rangle \}$ hiperdüzlemi için her $z \in C$ noktasında $\langle a, z \rangle \le \langle a, x_0 \rangle$ oluyorsa, bu hiperdüzleme $C$'nin $x_0$ noktasındaki bir **destek hiperdüzlemi** (supporting hyperplane) denir.
+:::
+
+::: lean def:cvxs-supporting-hyperplane
 :::
 
 Yani $C$, hiperdüzlemin iki kapalı yarı uzayından birinin içinde kalır ve hiperdüzlem $x_0$'dan geçer. Genellikle $x_0$, $C$'nin bir sınır noktasıdır. @fig:cvxs-supporting içindeki resim, bir köşede birçok destek hiperdüzlemi olabileceğini, sınırın pürüzsüz bir noktasında ise yalnızca birinin, yani teğetin bulunduğunu gösterir.
@@ -95,6 +113,9 @@ $C \subseteq \mathbb{R}^n$ dışbükey olsun ve $x_0$, $C$'nin iç noktası olma
 Şimdi $C$'nin bir $c$ iç noktası olsun. Önce $x_0$'ın $\overline{C}$'nin iç noktası olmadığını gösterelim. Olsaydı, bir $\varepsilon > 0$ için $w = x_0 + \varepsilon (x_0 - c) \in \overline{C}$ olurdu ve
 $$ x_0 = \frac{1}{1 + \varepsilon} \, w + \frac{\varepsilon}{1 + \varepsilon} \, c $$
 noktası, $c$'den $w$'ya giden doğru parçasının $w$'dan farklı bir noktası olurdu. @lem:cvxs-segment gereğince bu nokta $C$'nin iç noktası olurdu. Demek ki $y_k \to x_0$ olacak biçimde $y_k \notin \overline{C}$ noktaları vardır. Kapanış kapalı ve dışbükeydir ve @thm:cvxs-separation, her $z \in \overline{C}$ için $\langle a_k, z \rangle < \langle a_k, y_k \rangle$ olacak biçimde $a_k \ne 0$ verir. $\lVert a_k \rVert = 1$ olacak biçimde ölçekleyin. @thm:bolzano-weierstrass-rn gereğince $a_k$'lerin bir alt dizisi, $\lVert a \rVert = 1$ olan bir $a$'ya yakınsar. Limitte her $z \in C$ için $\langle a, z \rangle \le \langle a, x_0 \rangle$ olur.
+:::
+
+::: lean thm:cvxs-supporting
 :::
 
 Bir destek hiperdüzlemi, bir küpün yüzü gibi, kümeye bütün bir yüz boyunca değebilir. Destek hiperdüzlemi teoreminden, ayrık herhangi iki dışbükey kümenin ayrılması çıkar; bu ayırma kesin değildir ve kapalılık koşulu da gerektirmez.

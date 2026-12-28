@@ -1,7 +1,7 @@
 ---
 title: "Varyans azaltma"
 source: content/C4-optimization/11-stochastic-gradient/05-sgd-variance-reduction.md
-source_hash: "83681436"
+source_hash: "6d60360d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bir $\tilde x$ anlık görüntüsünü, bir kez hesaplanan $\nabla f(\tilde x)$ 
 $f$, @eq:sgd-finite-sum biçiminde sonlu bir toplam olsun. Bir $\tilde x$ anlık görüntüsü ve bir $x$ noktası için, $i$ indisli **SVRG** gradyanı şudur:
 $$ v = \nabla f_i(x) - \nabla f_i(\tilde x) + \nabla f(\tilde x) . $$ {#eq:sgd-svrg-gradient}
 SVRG yöntemi dönemler hâlinde çalışır. Her dönem $\nabla f(\tilde x)$'i hesaplar, $x_0 = \tilde x$ noktasından başlar, $x_t$'deki @eq:sgd-svrg-gradient gradyanıyla ve her adımda yeni bir düzgün dağılımlı $i_t$ indisiyle $m$ tane $x_{t+1} = x_t - \eta v_t$ adımı atar ve sonra yeni bir anlık görüntü belirler.
+:::
+
+::: lean def:sgd-svrg
 :::
 
 ::: algorithm alg:sgd-svrg (SVRG) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}

@@ -1,7 +1,7 @@
 ---
 title: Depolama
 source: content/C3-numerical-linear-algebra/08-sparse-direct/02-spm-storage.md
-source_hash: "6ff9cd1b"
+source_hash: "c59512f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Koordinat biçimi ya da [üçlü biçim]{.idx}, uzunluğu $\operatorname{nnz}(A)
 
 ::: definition def:spm-csr (Sıkıştırılmış seyrek satır biçimi)
 $A$, satırları ve sütunları 0'dan başlayarak sayılan $n \times n$ bir matris olsun. $A$'nın **sıkıştırılmış seyrek satır biçimi** (compressed sparse row format) üç dizidir. `Val`, depolanan değerleri satır satır tutar ve `Col[p]`, `Val[p]` değerinin sütunudur. `RowPtr` dizisinin uzunluğu $n + 1$'dir, `RowPtr[0]` $= 0$'dır ve $i$ satırının elemanları $\mathrm{RowPtr}[i] \le p < \mathrm{RowPtr}[i + 1]$ koşulunu sağlayan elemanlardır. Böylece `RowPtr[n]` $= \operatorname{nnz}(A)$ olur. Her satırda sütunlar artan sıradadır.
+:::
+
+::: lean def:spm-csr
 :::
 
 Kısa adı CSR'dir. @fig:spm-csr içindeki resim, 5 mertebeli bir matrisin dizilerini gösterir.
@@ -48,7 +51,7 @@ for i := 0; i < A.N; i++ {
 }
 ```
 
-::: proposition prop:spm-csr-matvec (Çarpımın maliyeti)
+::: proposition prop:spm-csr-matvec (Çarpımın maliyeti) {lean="none: a count of flops and of stored numbers, and the book has no model of the cost of an algorithm in Lean"}
 @alg:spm-csr-matvec, $y = Ax$ değerini hesaplar. Depolanan her elemanı bir kez okur ve $2 \operatorname{nnz}(A)$ flop tutar. Sıkıştırılmış seyrek satır biçimi $\operatorname{nnz}(A)$ sayı, $\operatorname{nnz}(A)$ sütun indisi ve $n + 1$ gösterici alır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "İkinci grup ve genişlemeler"
 source: content/A10-homological-algebra/06-group-cohomology/05-grco-h2.md
-source_hash: "66f84c08"
+source_hash: "24d69fef"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -127,7 +127,7 @@ $G = E/A$ olsun. $G$, $A$ üzerinde eşlemeyle etki eder ve $\lvert G \rvert$ il
 ::: lean thm:grco-schur-zassenhaus
 :::
 
-A3, çekirdek değişmeli olmadığında da bir tümleyen olduğunu ispatlar (@thm:sdp-schur-zassenhaus). Yeni olan, tümleyenlerin eşlenik olması ve iki parçanın da bir tek ortalama değerden gelmesidir. @exr:grco-coprime alıştırması, tümleyen için değişmeli durumdan bütün çekirdeklere, eşleniklik için ise çözülebilir çekirdeklere geçer.
+A3, değişmeli olsun olmasın her çekirdek için bir tümleyen olduğunu ispatsız ifade eder (@thm:sdp-schur-zassenhaus). Değişmeli bir çekirdek için artık bir ispatımız var; ayrıca tümleyenlerin eşlenik olduğunu da biliyoruz. İki parça da bir tek ortalama değerden gelir. @exr:grco-coprime alıştırması, tümleyen için değişmeli durumdan bütün çekirdeklere, eşleniklik için ise çözülebilir çekirdeklere geçer.
 
 ::: check chk:grco-h2
 1. $H^2(C_2, \mathbb{Z}/2)$'yi ve genişlemelerini bulun.

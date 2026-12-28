@@ -1,7 +1,7 @@
 ---
 title: Chebyshev hızlandırması
 source: content/C3-numerical-linear-algebra/09-classical-iteration/05-cit-chebyshev.md
-source_hash: "c84e0313"
+source_hash: "5ad1eae7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kısımda $A$ simetriktir ve özdeğerleri $0 < \lambda_{\mathrm{lo}} < \lamb
 
 ::: definition def:cit-richardson (Richardson yinelemesi)
 $\alpha > 0$ adımıyla **Richardson yinelemesi** (Richardson iteration) $x_{k+1} = x_k + \alpha (b - A x_k)$ biçimindedir. Yineleme matrisi $I - \alpha A$'dır.
+:::
+
+::: lean def:cit-richardson
 :::
 
 C1 bu yöntemle @ex:itm-richardson örneğinde tanışmıştı. Bu yöntem, $M = \alpha^{-1} I$ matris parçalanışıdır. Bir adım, $A$ ile bir çarpıma mal olur.
@@ -34,6 +37,9 @@ $I - \alpha A$ matrisinin spektral yarıçapı $\max(\lvert 1 - \alpha \lambda_{
 
 ::: proof
 $1 - \alpha \lambda$ özdeğerleri $1 - \alpha \lambda_{\max}$ ile $1 - \alpha \lambda_{\min}$ arasında yer alır. $\alpha \le 2/(\lambda_{\min} + \lambda_{\max})$ için mutlak değeri büyük olan $1 - \alpha \lambda_{\min}$'dir ve bu değer $\alpha$ ile azalır. Daha büyük $\alpha$ için büyük olan $\alpha \lambda_{\max} - 1$'dir ve bu değer artar. Bu, $\alpha$'nın değerini verir ve $1 - \alpha \lambda_{\min} = (\lambda_{\max} - \lambda_{\min}) / (\lambda_{\max} + \lambda_{\min})$ olur.
+:::
+
+::: lean prop:cit-richardson-optimal
 :::
 
 @fig:cit-richardson, $7 \times 7$ ızgara için üç $\alpha$ adımını gösteriyor.
@@ -66,7 +72,10 @@ $$ x_{k+1} = \omega_{k+1} \bigl( x_k + \gamma r_k - x_{k-1} \bigr) + x_{k-1} , \
 biçimindedir. Burada $r_k = b - A x_k$, $\omega_2 = 1/\bigl( 1 - 1/(2\sigma^{2}) \bigr)$ ve $\omega_{k+1} = 1/\bigl( 1 - \omega_k/(4\sigma^{2}) \bigr)$'dir.
 :::
 
-::: theorem thm:cit-chebyshev-semi (Chebyshev yarı yinelemesi)
+::: lean def:cit-chebyshev-iteration
+:::
+
+::: theorem thm:cit-chebyshev-semi (Chebyshev yarı yinelemesi) {lean="none: the bound needs the 2-norm of p_k(A) through an orthonormal eigenbasis of A, and Mathlib has the matrix 2-norm only as a scoped instance without this bound"}
 Chebyshev yinelemesinde $e_k = p_k(A) e_0$ olur ve $p_k$, @eq:cit-chebyshev-p içindeki polinomdur. Dolayısıyla
 $$ \lVert e_k \rVert_2 \le \frac{\lVert e_0 \rVert_2}{T_k(\sigma)} \le 2 \Bigl( \frac{\sqrt{\kappa} - 1}{\sqrt{\kappa} + 1} \Bigr)^{k} \lVert e_0 \rVert_2 . $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: Tabanlar
 source: content/A1-linear-algebra/05-dimension/03-bases.md
-source_hash: "012b836c"
+source_hash: "c7d1894c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Vektörlerin sırası tanım için önemli değildir, ama tabanı bir liste olar
 
 ::: definition def:standard-basis (Standart taban)
 $\mathbb{R}^n$'nin **standart taban**ı (standard basis), $\mathbf{e}_1, \dots, \mathbf{e}_n$ listesidir. Burada $\mathbf{e}_i$ vektörünün $i$. yerinde 1, öbür yerlerinde 0 vardır.
+:::
+
+::: lean def:standard-basis
 :::
 
 $\mathbf{e}_i$ vektörleri $I_n$ birim matrisinin sütunlarıdır. $x_1\mathbf{e}_1 + \dots + x_n\mathbf{e}_n$ bileşimi $(x_1, \dots, x_n)$ vektörüdür. Bu yüzden bileşim yalnızca bütün $x_i$ sayıları 0 olduğunda $\mathbf{0}$ olur ve $\mathbb{R}^n$'nin her vektörü böyle bir bileşimdir. Demek ki liste bir tabandır. Aynısı her $\mathbb{F}$ cismi üzerinde $\mathbb{F}^n$ için de geçerlidir.
@@ -39,12 +42,18 @@ $\mathbf{v}_1, \dots, \mathbf{v}_n$ listesi ancak ve ancak $V$'nin her $\mathbf{
 Liste bir taban olsun. Liste $V$'yi gerdiği için her $\mathbf{x}$ bir bileşimdir. $\mathbf{x} = \sum c_i\mathbf{v}_i = \sum d_i\mathbf{v}_i$ ise çıkarma $\sum (c_i - d_i)\mathbf{v}_i = \mathbf{0}$ verir ve bağımsızlık her $i$ için $c_i = d_i$ verir. Tersine, her $\mathbf{x}$ tek bir biçimde bir bileşimse liste $V$'yi gerer. $\mathbf{x} = \mathbf{0}$ için tek biçim aşikâr bileşimdir, bu yüzden liste bağımsızdır.
 :::
 
+::: lean prop:unique-combination
+:::
+
 ## Sonlu tabanlı uzaylar
 
 Sonlu ve geren bir listesi bulunmayan vektör uzayları da vardır. Bütün polinomların $\mathcal{P}$ uzayının böyle bir listesi yoktur: @ex:exchange-uses örneğinin 3. maddesi, hiçbir $n$ polinomun $\mathcal{P}$'yi germediğini gösterdi. Sonlu ve geren bir listesi olan uzayların bir adı vardır.
 
 ::: definition def:finite-dimensional (Sonlu boyutlu uzay)
 Sonlu bir vektör listesi $V$'yi geriyorsa $V$ vektör uzayına **sonlu boyutlu** (finite-dimensional) denir. Aksi hâlde $V$ sonsuz boyutludur.
+:::
+
+::: lean def:finite-dimensional
 :::
 
 $\mathbb{R}^n$, $\mathcal{P}_n$ ve $\mathbb{R}^{m \times n}$ uzayları sonlu boyutludur. $\mathcal{P}$ ve $\mathcal{F}(\mathbb{R})$ uzayları sonsuz boyutludur. $\mathcal{F}(\mathbb{R})$ için, $n$ fonksiyonun onu gerdiğini varsayın. $1, x, \dots, x^n$ biçimindeki $n + 1$ tek terimli, bu $n$ fonksiyonun germesinde yer alan bağımsız fonksiyonlardır ve bu, değişim lemmasıyla çelişir. Bu kitap hemen her zaman sonlu boyutlu uzaylarda çalışır. Sonraki teorem her birine iki yolla bir taban verir.
@@ -60,6 +69,9 @@ $V$ sonlu boyutlu bir vektör uzayı olsun.
 1\. madde için $\mathbf{w}_1, \dots, \mathbf{w}_n$ listesi $V$'yi gersin. Listeyi sırayla gezin. $\mathbf{w}_j$ kendinden önce tutulan vektörlerin germesinde değilse tutun, içindeyse atın. Her adımda tutulan vektörler @prop:add-vector gereğince bağımsızdır. Atılan vektör tutulan vektörlerin bir bileşimidir, bu yüzden @eq:span-extra gereğince tutulan vektörler, şimdiye kadar görülen bütün vektörlerle aynı uzayı gerer. Sonunda tutulan vektörler bağımsızdır ve $V$'yi gerer.
 
 2\. madde için $\mathbf{u}_1, \dots, \mathbf{u}_m$ bağımsız olsun ve $\mathbf{w}_1, \dots, \mathbf{w}_n$ listesi $V$'yi gersin. $\mathbf{u}_1, \dots, \mathbf{u}_m, \mathbf{w}_1, \dots, \mathbf{w}_n$ listesi $V$'yi gerer. Buna 1. maddenin yöntemini uygulayın. @prop:independence-criterion gereğince hiçbir $\mathbf{u}_j$, $\mathbf{u}_1, \dots, \mathbf{u}_{j-1}$ vektörlerinin germesinde değildir, bu yüzden bütün $\mathbf{u}_j$ vektörleri tutulur. Sonuç, $\mathbf{u}_1, \dots, \mathbf{u}_m$ ile başlayan bir tabandır.
+:::
+
+::: lean thm:basis-exists
 :::
 
 Değişim lemması bağımsız listeleri sınırlar: $n$ vektör $V$'yi gerdiğinde $V$'deki her bağımsız listenin en çok $n$ vektörü vardır. Buradan, sonlu boyutlu bir uzayın her alt uzayının sonlu boyutlu olduğu çıkar. Bunu görmek için $W$ alt uzayındaki bağımsız bir listeye, germesinin dışında $W$'nin bir vektörü kaldıkça böyle bir vektör ekleyin. @prop:add-vector gereğince liste bağımsız kalır ve değişim lemması gereğince bu süreç en çok $n$ adımdan sonra, $W$'yi geren bir listeyle durur.

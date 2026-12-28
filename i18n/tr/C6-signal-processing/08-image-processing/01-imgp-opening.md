@@ -1,7 +1,7 @@
 ---
 title: "Tablo olarak bir resim"
 source: content/C6-signal-processing/08-image-processing/01-imgp-opening.md
-source_hash: "c8fcc2a0"
+source_hash: "75e0c25c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,11 +44,8 @@ Matris olarak $h = u v^{\mathsf T}$, @fig:imgp-separable içindeki gibi, bir sü
 Genişliği $1$ olan Gauss filtresinin maskesi bir sütun ile bir satırın çarpımıdır. Koyu kareler büyük ağırlıklardır.
 :::
 
-::: proposition prop:imgp-separable (Ayrılabilir maskelerin rankı 1'dir)
+::: proposition prop:imgp-separable (Ayrılabilir maskelerin rankı 1'dir) {lean="none: this library has only one direction, from separable to rank 1, not the converse"}
 $0$ olmayan bir maske ancak ve ancak matrisinin rankı $1$ ise ayrılabilirdir. $h = u v^{\mathsf T}$ ise $h$ maskeli filtre, önce $v^{\mathsf T}$ satırlı filtrenin, ardından $u$ sütunlu filtrenin uygulanmasıdır.
-:::
-
-::: lean prop:imgp-separable
 :::
 
 Birinci kısım matrisler üzerine bir olgudur. İkinci kısım için @eq:imgp-filter içinde önce $l$ üzerinden toplayın:

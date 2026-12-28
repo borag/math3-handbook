@@ -1,7 +1,7 @@
 ---
 title: Daha düşük rankla en iyi yaklaşım
 source: content/A1-linear-algebra/13-svd/06-low-rank.md
-source_hash: "c22fbcec"
+source_hash: "820c04b4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ \sigma_{i+j-1}(X + Y) \le \sigma_i(X) + \sigma_j(Y) . $$
 ::: proof
 $X_{i-1}$ ve $Y_{j-1}$, $X$ ve $Y$'nin tekil değer ayrışımlarının sırasıyla $i - 1$ ve $j - 1$ terimli kısmi toplamları olsun. Toplamlarının rankı en çok $i + j - 2$'dir. @thm:eckart-young teoreminin spektral kısmını $k = i + j - 2$ ile $X + Y$'ye uygularsak ve üçgen eşitsizliğini kullanırsak,
 $$ \sigma_{i+j-1}(X + Y) \le \lVert (X + Y) - (X_{i-1} + Y_{j-1}) \rVert \le \lVert X - X_{i-1} \rVert + \lVert Y - Y_{j-1} \rVert = \sigma_i(X) + \sigma_j(Y) . $$
+:::
+
+::: lean lem:weyl-singular
 :::
 
 Sürekli kullandığımız örnek ve $k = 1$ için hata matrisi, @sec:reading-the-svd kısmındaki ikinci parça olan $\begin{bmatrix} 1.5 & -1.5 \\ -0.5 & 0.5 \end{bmatrix}$ matrisidir. Rankı birdir, bu yüzden iki normu da $\sigma_2 = \sqrt5$ olur. Rankı bir olan hiçbir matris, iki normun hiçbirinde $A$'ya $\sqrt5$'ten daha yakın değildir.

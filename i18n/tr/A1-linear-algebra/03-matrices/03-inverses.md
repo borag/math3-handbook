@@ -1,7 +1,7 @@
 ---
 title: Tersler
 source: content/A1-linear-algebra/03-matrices/03-inverses.md
-source_hash: "45134f73"
+source_hash: "e12739e7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $90^\circ$ dönme, düzlemi çeyrek tur döndürür. $-90^\circ$ dönme onu geri
 $A$ bir $n \times n$ matris olsun. Bir $n \times n$ $B$ matrisi, şu eşitlikler sağlandığında $A$'nın bir **ters**idir (inverse):
 $$ AB = I \quad \text{ve} \quad BA = I . $$
 $A$'nın bir tersi varsa $A$ [tersinir]{.idx} bir matristir ve tersini $A^{-1}$ ile gösteririz. Tersi olmayan bir kare matris [tekil]{.idx} bir matristir.
+:::
+
+::: lean def:inverse-matrix
 :::
 
 Bir matrisin en fazla bir tersi vardır. $B$ ve $C$'nin ikisi de $A$'nın tersiyse
@@ -66,6 +69,9 @@ $$ (AB)^{-1} = B^{-1} A^{-1} . $$
 
 ::: proof
 @prop:product-rules gereğince $(AB)(B^{-1}A^{-1}) = A(BB^{-1})A^{-1} = AIA^{-1} = AA^{-1} = I$. @thm:one-sided-inverse gereğince bu tek çarpım yeterlidir.
+:::
+
+::: lean prop:inverse-product
 :::
 
 Çorap ve ayakkabıda olduğu gibi sıra tersine döner: önce çorapları, sonra ayakkabıları giyersiniz, çıkarırken ise önce ayakkabıları çıkarırsınız. Önce $B$ sonra $A$ uygulamasını geri almak için önce $A$'yı, sonra $B$'yi geri alın.

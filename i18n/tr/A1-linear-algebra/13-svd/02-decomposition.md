@@ -1,7 +1,7 @@
 ---
 title: Ayrışım
 source: content/A1-linear-algebra/13-svd/02-decomposition.md
-source_hash: "ddaa578b"
+source_hash: "364c5da4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $A$ gerçek bir $m \times n$ matris ve $\sigma > 0$ onun tekil değerlerinden biri olsun. $\mathbb{R}^n$ içindeki $\mathbf{v}$ ve $\mathbb{R}^m$ içindeki $\mathbf{u}$ birim vektörleri için
 $$ A\mathbf{v} = \sigma\mathbf{u} \qquad\text{ve}\qquad A^{\mathsf T}\mathbf{u} = \sigma\mathbf{v} $$
 ise $\mathbf{v}$ vektörü $A$'nın $\sigma$ için bir **sağ tekil vektör**ü (right singular vector), $\mathbf{u}$ vektörü de bir **sol tekil vektör**üdür (left singular vector).
+:::
+
+::: lean def:singular-vectors
 :::
 
 İki denklem birlikte $A^{\mathsf T}A\mathbf{v} = \sigma A^{\mathsf T}\mathbf{u} = \sigma^2\mathbf{v}$ ve $AA^{\mathsf T}\mathbf{u} = \sigma^2\mathbf{u}$ verir. Yani sağ tekil vektörler $A^{\mathsf T}A$ matrisinin, sol tekil vektörler $AA^{\mathsf T}$ matrisinin özvektörleridir; ikisinde de özdeğer $\sigma^2$'dir. @sec:circle-to-ellipse kısmındaki örnekte $A^{\mathsf T}\mathbf{u}_1 = (3 + 12, 15)/\sqrt{10} = 15(1, 1)/\sqrt{10} = 3\sqrt5\,\mathbf{v}_1$ olur; tanımın istediği de budur.
@@ -37,6 +40,9 @@ $s = r$ olduğunu göstermek kaldı. $\mathbf{v}_i$ vektörleri $\mathbb{R}^n$ u
 $A$'nın @eq:svd biçimindeki bir ayrışımına $A$'nın bir **tekil değer ayrışımı** (singular value decomposition) denir; $U$ ve $V$ matrislerinin sütunları bu ayrışımın sol ve sağ tekil vektörleridir. $U$ ve $V$ matrislerinin yalnızca ilk $r$ sütununu tutmak **indirgenmiş tekil değer ayrışımı**nı (reduced singular value decomposition) verir:
 $$ A = U_r\Sigma_rV_r^{\mathsf T} = \sigma_1\mathbf{u}_1\mathbf{v}_1^{\mathsf T} + \sigma_2\mathbf{u}_2\mathbf{v}_2^{\mathsf T} + \dots + \sigma_r\mathbf{u}_r\mathbf{v}_r^{\mathsf T} , $$ {#eq:svd-reduced}
 burada $U_r$ matrisinin boyutu $m \times r$, $\Sigma_r = \operatorname{diag}(\sigma_1, \dots, \sigma_r)$ ve $V_r$ matrisinin boyutu $n \times r$'dir.
+:::
+
+::: lean def:svd
 :::
 
 Ayrışıma çoğu zaman SVD denir. İndirgenmiş biçim, $U$ ve $V$ matrislerinin $\Sigma$ içindeki sıfırlarla çarpılan sütunlarını atar. Bu sütunlar çarpımı değiştirmez ama tabanları tamamlar; @sec:reading-the-svd kısmı onları kullanır. @fig:svd-factors içindeki resim çarpanların biçimlerini gösteriyor. Programlar ince biçimi de kullanır: bu biçimde $U$ ve $V$ matrislerinin $p = \min(m, n)$ sütunu vardır ve $\Sigma$ matrisinin mertebesi $p$'dir. İnce biçim, tam biçimle indirgenmiş biçimin arasında kalır.

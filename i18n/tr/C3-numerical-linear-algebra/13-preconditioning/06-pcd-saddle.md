@@ -1,7 +1,7 @@
 ---
 title: Eyer noktası sistemleri
 source: content/C3-numerical-linear-algebra/13-preconditioning/06-pcd-saddle.md
-source_hash: "e03a1250"
+source_hash: "2b1f4393"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Durum $\lambda = 1$. O zaman $B^{\mathsf T} v = 0$ olur. $B^{\mathsf T}$'nin sü
 Durum $\lambda \ne 1$. O zaman $u = A^{-1} B^{\mathsf T} v / (\lambda - 1)$ olur, dolayısıyla $v \ne 0$'dır ve ikinci denklem $S v / (\lambda - 1) = \lambda S v$ olur. $S$ tersinir olduğundan $\lambda (\lambda - 1) = 1$ çıkar, yani $\lambda = (1 \pm \sqrt{5})/2$. Tersine, her $\lambda$ kökü ve her $v \ne 0$ için $(A^{-1} B^{\mathsf T} v / (\lambda - 1), v)$ çifti @eq:pcd-saddle-eig denklemlerini sağlar. $v$ için $\mathbb{R}^{m}$'nin bir tabanı, her kök için $m$ bağımsız özvektör verir.
 
 Farklı özdeğerlere ait özvektörler bağımsızdır. Böylece $(n - m) + 2m = n + m$ bağımsız özvektörümüz olur ve $P^{-1} K$ köşegenleştirilebilirdir. $q$ her özdeğerde sıfır olduğundan $q(P^{-1} K) = 0$ olur.
+:::
+
+::: lean thm:pcd-saddle-three
 :::
 
 MINRES simetrik bir matris ister. $P = C C^{\mathsf T}$ ayrışımını, $A$ ve $S$'nin Cholesky çarpanlarından $C = \operatorname{diag}(L_A, L_S)$ alarak yazın ve $H = C^{-1} K C^{-\mathsf T}$ koyun. $H$ simetriktir ve $P^{-1} K$'ye benzerdir, dolayısıyla $q(H) = 0$ olur. $q(0) = 1$ olduğundan $q$ polinomu, MINRES'in artık sınırında kabul edilebilir bir polinomdur. Bu yüzden @prop:gmr-finite gereğince artık 3 adımdan sonra sıfırdır. @fig:pcd-saddle üç özdeğeri gösteriyor. @fig:pcd-saddle-minres içinde, $H$ üzerinde MINRES'in artıkları 1, 0.6039, 0.4611 ve sonra $10^{-14}$'ün altındadır.

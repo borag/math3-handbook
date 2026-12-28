@@ -1,7 +1,7 @@
 ---
 title: Çember ve elips
 source: content/A1-linear-algebra/13-svd/01-circle-to-ellipse.md
-source_hash: "5f4117cb"
+source_hash: "b20ce0d7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ A^{\mathsf T}A = \begin{bmatrix} 3 & 4 \\ 0 & 5 \end{bmatrix}\begin{bmatrix} 
 $A$ gerçek bir $m \times n$ matris olsun, $p = \min(m, n)$ olsun ve $\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_n \ge 0$, $A^{\mathsf T}A$ matrisinin özdeğerleri olsun. $A$ matrisinin **tekil değer**leri (singular values) şu $p$ sayıdır:
 $$ \sigma_i = \sqrt{\lambda_i} , \qquad i = 1, \dots, p , $$
 Bunlar $\sigma_1 \ge \sigma_2 \ge \dots \ge \sigma_p \ge 0$ sırasıyla dizilir.
+:::
+
+::: lean def:singular-value
 :::
 
 Özdeğerler spektral teorem ve @exr:sym-ata gereğince gerçek ve en az 0'dır, bu yüzden karekökler vardır. $n > m$ ise $n$ mertebeli $A^{\mathsf T}A$ matrisinin rankı en çok $m$'dir, dolayısıyla son $n - m$ özdeğeri 0'dır ve tanım bunları dışarıda bırakır. @exr:svd-transpose alıştırması, $A$ ile $A^{\mathsf T}$ matrislerinin tekil değerlerinin aynı olduğunu gösterir.

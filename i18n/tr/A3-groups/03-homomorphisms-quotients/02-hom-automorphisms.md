@@ -1,7 +1,7 @@
 ---
 title: Eşleme ve otomorfizmalar
 source: content/A3-groups/03-homomorphisms-quotients/02-hom-automorphisms.md
-source_hash: "1235dbf9"
+source_hash: "ebcce3fa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Köşeleri 1'den 6'ya numaralanmış düzgün bir altıgen. $s$ yansımasının 
 $G$'den $G$'ye bir izomorfizmaya $G$ grubunun bir **otomorfizma**sı (automorphism) denir. $G$'nin otomorfizmaları bileşke altında bir grup oluşturur ve bu grup $\operatorname{Aut}(G)$ ile gösterilir.
 :::
 
+::: lean def:hom-automorphism
+:::
+
 İki otomorfizmanın bileşkesi, @prop:hom-basic gereğince birebir örten bir homomorfizmadır ve bir otomorfizmanın ters dönüşümü de yine bir homomorfizmadır. Dönüşümlerin bileşkesi birleşmelidir ve birim dönüşüm birim elemandır. Demek ki $\operatorname{Aut}(G)$ bir gruptur.
 
 Otomorfizma, elemanların Cayley tablosunu koruyan bir yeniden adlandırmasıdır. @prop:hom-basic önermesinin 3. maddesi otomorfizmaya ve tersine uygulanırsa, otomorfizma her elemanı aynı mertebeden bir elemana gönderir. Otomorfizma, üreteçler üzerindeki değerleriyle belirlenir, çünkü üreteçlerdeki bir kelimeyi, görüntülerindeki aynı kelimeye gönderir.
@@ -32,12 +35,18 @@ Otomorfizma, elemanların Cayley tablosunu koruyan bir yeniden adlandırmasıdı
 $k \mapsto \mu_k$ dönüşümü, $U(n)$ tersinir elemanlar grubundan (@def:grp-units-mod-n) $\operatorname{Aut}(\mathbb{Z}/n)$'ye bir izomorfizmadır.
 :::
 
+::: lean prop:hom-aut-cyclic
+:::
+
 İspat @exr:hom-aut-cyclic-proof alıştırmasındadır. İspat iki olguyu kullanır: bir $\varphi$ otomorfizması $k = \varphi(1)$ ile belirlenir ve $\varphi(1)$ bir üreteç olmalıdır. @cor:cos-generators gereğince bu, $\gcd(k, n) = 1$ demektir. Demek ki $\operatorname{Aut}(\mathbb{Z}/n)$'nin $\varphi(n)$ elemanı vardır. Burada bu $\varphi$, Euler fonksiyonudur.
 
 ## Eşleme
 
 ::: definition def:hom-conjugation (Eşleme)
 $g$, bir $G$ grubunun bir elemanı olsun. $g$ ile **eşleme** (conjugation), $c_g : G \to G$, $c_g(x) = gxg^{-1}$ dönüşümüdür. $G$ içindeki bir $g$ için $y = gxg^{-1}$ ise $x$ ve $y$ elemanlarına **eşlenik** (conjugate) denir.
+:::
+
+::: lean def:hom-conjugation
 :::
 
 $g$ ile eşleme bir homomorfizmadır: $c_g(x)c_g(y) = gxg^{-1}gyg^{-1} = gxyg^{-1} = c_g(xy)$. Bu dönüşüm birebir örtendir ve tersi $c_{g^{-1}}$'dir. Yani $c_g$ bir otomorfizmadır. Ayrıca
@@ -60,6 +69,9 @@ Kare için $r = (1\ 2\ 3\ 4)$ ve $s = (2\ 4)$ alınırsa $rsr^{-1} = (1\ 3)$ olu
 
 ::: definition def:hom-center (Merkez)
 Bir $G$ grubunun **merkez**i (center), her elemanla değişmeli olan elemanların kümesi olan $Z(G) = \{ z \in G : zg = gz \text{ şu elemanların her biri için: } g \in G \}$ kümesidir.
+:::
+
+::: lean def:hom-center
 :::
 
 Bir $z$ elemanı, ancak ve ancak her $g$ için $gzg^{-1} = z$ ise, yani $c_z$ birim dönüşüm ise merkezdedir. Demek ki $Z(G)$, $g \mapsto c_g$ dönüşümünün çekirdeğidir ve @prop:hom-kernel-image gereğince bir alt gruptur. Bir grup, ancak ve ancak $Z(G) = G$ ise değişmelidir.

@@ -1,7 +1,7 @@
 ---
 title: Çarpım kuralı
 source: content/A1-linear-algebra/07-determinants/06-product-rule.md
-source_hash: "3d7193d8"
+source_hash: "bd14086b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bir kare matris $A$ ancak ve ancak $\det A \neq 0$ olduğunda tersinirdir.
 
 ::: proof
 Gauss-Jordan yöntemi $A$'yı indirgenmiş basamak biçimi $R$'ye götürür ve @thm:det-elimination gereğince $\det A$, sıfırdan farklı bir sayı çarpı $\det R$'dir. $A$ tersinir ise @thm:invertible-elementary gereğince $R = I$ olur ve $\det A \neq 0$ çıkar. $A$ tersinir değilse $R \neq I$ olur, bu yüzden $R$'nin bir sıfır satırı vardır, $\det R = 0$ olur ve $\det A = 0$ çıkar.
+:::
+
+::: lean thm:det-invertible
 :::
 
 Bu, @thm:invertible-matrix listesine sekizinci bir önerme ekler: $A$ ancak ve ancak $\det A \neq 0$ olduğunda tersinirdir. $\det A = 0$ olan bir matrise [tekil]{.idx} denir.

@@ -1,7 +1,7 @@
 ---
 title: Bu mertebede basit grup yoktur
 source: content/A3-groups/05-sylow/05-syl-not-simple.md
-source_hash: "d2648f1e"
+source_hash: "294131ec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $p < q$ asal sayılar olsun ve $p \nmid q - 1$ olsun. Mertebesi $pq$ olan her gr
 @thm:syl-third gereğince $n_q$, $p$'yi böler ve $n_q \equiv 1 \pmod q$ olur. $1 < p < q + 1$ olduğundan $p$ sayısı $q$ modülünde 1'e denk değildir, yani $n_q = 1$ olur. Aynı biçimde $n_p$, $q$'yu böler ve hipotez gereğince $q \not\equiv 1 \pmod p$ olduğundan $n_p = 1$ olur. Mertebeleri $p$ ve $q$ olan Sylow alt grupları $P = \langle x \rangle$ ve $Q = \langle y \rangle$ olsun. İkisi de normaldir. Kesişimleri ikisinin de alt grubudur, bu yüzden mertebesi hem $p$'yi hem $q$'yu böler ve $P \cap Q = \{e\}$ olur.
 
 $c = xyx^{-1}y^{-1}$ elemanı $Q$'dadır, çünkü $c = (xyx^{-1}) y^{-1}$ ve $Q$ normaldir. $P$'dedir de, çünkü $c = x (yx^{-1}y^{-1})$ ve $P$ normaldir. Demek ki $c = e$ ve $xy = yx$ olur. O zaman her $j$ için $(xy)^j = x^j y^j$ olur. $xy$'nin mertebesi $pq$'yu böler. $(xy)^p = e$ olsaydı $y^p = x^{-p} = e$ olurdu, yani $q$, $p$'yi bölerdi; bu yanlıştır. $(xy)^q = e$ olsaydı $x^q = y^{-q} = e$ olurdu, yani $p$, $q$'yu bölerdi; bu yanlıştır. Ayrıca $x \notin Q$ olduğundan $xy \neq e$ olur. Böylece $xy$'nin mertebesi $pq$'dur ve $G = \langle xy \rangle$ olur.
+:::
+
+::: lean prop:syl-order-pq-cyclic
 :::
 
 Dolayısıyla mertebesi $15 = 3 \cdot 5$, $33 = 3 \cdot 11$ ya da $35 = 5 \cdot 7$ olan her grup devirlidir. $p \nmid q - 1$ koşulu gereklidir. $6 = 2 \cdot 3$ için $2 \mid 2$ olur ve $S_3$ devirli değildir. $21 = 3 \cdot 7$ için $3 \mid 6$ olur ve Bölüm 7, mertebesi 21 olan değişmeli olmayan bir grup kurar. $p < q$ olan $pq$ mertebeli her grupta ispatın ilk adımı yine işler: $n_q = 1$ olur, yani grup basit değildir.

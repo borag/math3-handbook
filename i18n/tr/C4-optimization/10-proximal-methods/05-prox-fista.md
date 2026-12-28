@@ -1,7 +1,7 @@
 ---
 title: FISTA
 source: content/C4-optimization/10-proximal-methods/05-prox-fista.md
-source_hash: "e2c2f57d"
+source_hash: "0e952c54"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ A. Beck ve M. Teboulle, Nesterov yönteminin momentumunu (@def:nest-accelerated)
 ::: definition def:prox-fista (FISTA)
 $F = f + g$, @eq:prox-composite içindeki gibi olsun ve $x_0 \in \operatorname{dom} g$ olsun. $y_0 = x_0$ ve $t_0 = 1$ ile başlayıp $k = 0, 1, 2, \dots$ için şu noktaları alan yönteme **FISTA** denir:
 $$ x_{k+1} = \operatorname{prox}_{g/L} \Big( y_k - \frac1L \nabla f(y_k) \Big) , \qquad t_{k+1} = \frac{1 + \sqrt{1 + 4 t_k^2}}{2} , \qquad y_{k+1} = x_{k+1} + \frac{t_k - 1}{t_{k+1}} \big( x_{k+1} - x_k \big) . $$ {#eq:prox-fista}
+:::
+
+::: lean def:prox-fista
 :::
 
 Ad, İngilizcedeki “fast iterative shrinkage-thresholding algorithm” (hızlı yinelemeli büzme-eşikleme algoritması) ifadesinden gelir. $g = 0$ olduğunda yöntem @eq:nest-agd yöntemine dönüşür. Lasso için ilk satır, @eq:prox-ista adımının $y_k$ noktasında atılmasıdır. Bu yüzden FISTA'nın bir adımı, ISTA'nın bir adımıyla aynı sayıda $A$ ve $A^{\mathsf T}$ çarpımına mal olur; buna momentum için $O(n)$ işlem eklenir.

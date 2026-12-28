@@ -1,7 +1,7 @@
 ---
 title: Cramer kuralı ve ters
 source: content/A1-linear-algebra/07-determinants/07-cramer.md
-source_hash: "d40c9307"
+source_hash: "5fe8423f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $2 \times 2$ bir matris için Bölüm 3, tersi bir formülle, @eq:inverse-two il
 
 ::: definition def:adjugate (Ek matris)
 $n \times n$ bir $A$ matrisinin **ek matris**i (adjugate), $(i, j)$ elemanı $C_{ji}$ kofaktörü olan $n \times n$ boyutundaki $\operatorname{adj} A$ matrisidir. Bu, kofaktörler matrisinin devriğidir.
+:::
+
+::: lean def:adjugate
 :::
 
 İndislerin sırasına dikkat edin: $A$'nın $(j, i)$ elemanının kofaktörü $(i, j)$ yerine gider. $A = \begin{bmatrix} a & b \\ c & d \end{bmatrix}$ için kofaktörler $C_{11} = d$, $C_{12} = -c$, $C_{21} = -b$ ve $C_{22} = a$'dır, dolayısıyla
@@ -24,6 +27,9 @@ $$ A^{-1} = \frac{1}{\det A} \operatorname{adj} A . $$ {#eq:inverse-adjugate}
 
 ::: proof
 $A \operatorname{adj} A$ çarpımının $(i, k)$ elemanı $a_{i1}C_{k1} + a_{i2}C_{k2} + \dots + a_{in}C_{kn}$'dir. $k = i$ için bu, @prop:cofactor-expansion gereğince $\det A$'nın $i$. satıra göre açılımıdır. $k \neq i$ için $A'$, $A$ matrisinin $k$. satırı yerine $i$. satırın yazılmasıyla elde edilen matris olsun. $C_{k1}, \dots, C_{kn}$ kofaktörleri $k$. satırı kullanmaz, bu yüzden $A$ ve $A'$ için aynıdır ve toplam, $\det A'$'nın $k$. satıra göre açılımıdır. Ama $A'$ matrisinin iki satırı eşittir, dolayısıyla toplam 0'dır. Bu, $A \operatorname{adj} A = (\det A) I$ eşitliğini ispatlar. Aynı argüman sütunlar ve @eq:cofactor-column için uygulanırsa $(\operatorname{adj} A) A = (\det A) I$ elde edilir. $\det A \neq 0$ ise $\det A$'ya bölün.
+:::
+
+::: lean prop:adjugate
 :::
 
 İspat, yolda yararlı bir olguyu da gösterir: $A$'nın bir satırı ile başka bir satırın kofaktörlerinin çarpımı 0 verir. Buna [yabancı kofaktörlerle açılım]{.idx} denir.

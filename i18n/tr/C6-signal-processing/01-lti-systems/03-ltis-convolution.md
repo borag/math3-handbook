@@ -1,7 +1,7 @@
 ---
 title: "Dizilerin evrişimi"
 source: content/C6-signal-processing/01-lti-systems/03-ltis-convolution.md
-source_hash: "4d67edbd"
+source_hash: "e4ea2c4d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $x \mapsto x * h$ biçimindeki bir sisteme [filtre]{.idx}, $h$'ye de onun darbe 
 
 ## Kurallar
 
-::: proposition prop:ltis-convolution-rules (Evrişimin kuralları)
+::: proposition prop:ltis-convolution-rules (Evrişimin kuralları) {lean="none: this library has only that the convolution is commutative and that the unit impulse does not change a signal, not Young's inequality and the other rules"}
 $1 \le p \le \infty$, $g, h \in \ell^1$ ve $x \in \ell^p$ olsun.
 
 (a) $h * x$ vardır, $\ell^p$'dedir ve $\lVert h * x \rVert_p \le \lVert h \rVert_1\, \lVert x \rVert_p$ olur (Young eşitsizliği).
@@ -47,9 +47,6 @@ $1 \le p \le \infty$, $g, h \in \ell^1$ ve $x \in \ell^p$ olsun.
 (c) Üç sinyalin de $n$ zamanındaki değeri $\sum_k h[k]\, x[n-1-k]$'dir. Son formül, $h = \delta$ ile, $\lvert k \rvert$ kez uygulanarak çıkar.
 
 (d) $p = 1$ ile (a) gereğince $g * h \in \ell^1$'dir. Her $n$ için iki taraf da, iki farklı sırayla toplanmış $\sum_{j, k} g[j]\, h[k]\, x[n-j-k]$ iki katlı toplamıdır. Büyüklüklerin toplamı en çok $\lVert g \rVert_1 \lVert h \rVert_1 \lVert x \rVert_\infty$'dur. Demek ki sayma ölçüsü için @thm:fub-fubini iki sıraya da izin verir.
-:::
-
-::: lean prop:ltis-convolution-rules
 :::
 
 \(a) maddesi, toplamlarla yazılmış @prop:lsp-young-convolution önermesidir. (d) gereğince arka arkaya iki filtre, darbe yanıtı $g * h$ olan tek bir filtredir ve (b) gereğince sıraları önemli değildir.

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/exercises.md
-source_hash: "3514605b"
+source_hash: "c3cdc789"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,15 +79,12 @@ Her vektörün 4. mertebeden ayrık Fourier dönüşümünü bulun ve her cevab�
 ::: lean exr:cip-polarization-real
 :::
 
-::: exercise exr:cip-kernel-range {level=3 lean=true}
+::: exercise exr:cip-kernel-range {level=3}
 $T : V \to W$, sonlu boyutlu karmaşık iç çarpım uzayları arasında bir doğrusal dönüşüm olsun.
 
 1. @eq:cip-kernel-range içindeki ilk denklemden $\operatorname{range} T^* = (\ker T)^{\perp}$ olduğunu ispatlayın.
 2. $T$'nin ancak ve ancak $T^*$ örten ise birebir olduğunu gösterin.
 3. $\ker T^*T = \ker T$ olduğunu gösterin ve $T^*T$ ile $T$ dönüşümlerinin rankının aynı olduğunu çıkarın.
-:::
-
-::: lean exr:cip-kernel-range
 :::
 
 ::: exercise exr:cip-gram-psd {level=3}
