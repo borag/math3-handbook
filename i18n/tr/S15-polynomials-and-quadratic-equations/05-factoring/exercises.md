@@ -103,7 +103,7 @@ Her $n$ tam sayısı için $n^5 - n$ sayısının 30'a bölünebildiğini ispatl
 :::
 
 ::: exercise exr:fac-hidden-square {level=3}
-(a) $x^4 + x^2 + 1 = \left(x^2 + 1\right)^2 - x^2$ olduğunu gösterin ve $x^4 + x^2 + 1$ ifadesini iki ikinci dereceden çarpana ayırın.
+(a) $x^4 + x^2 + 1 = \left(x^2 + 1\right)^2 - x^2$ olduğunu gösterin ve $x^4 + x^2 + 1$ ifadesini ikinci dereceden iki çarpana ayırın.
 
 (b) Her $n \ge 2$ tam sayısı için $n^4 + n^2 + 1$ sayısının asal olmadığını ispatlayın.
 

@@ -33,7 +33,7 @@ reviewed_by: ""
 1. (a) $(x + 1)^2 = 9$, bu yüzden $x = 2$ ya da $x = -4$. (b) $(x - 4)^2 = 3$, bu yüzden $x = 4 \pm \sqrt{3}$. (c) $x^2 + 2x = \frac{1}{3}$, bu yüzden $(x + 1)^2 = \frac{4}{3}$ ve $x = -1 \pm \frac{2}{\sqrt{3}} = -1 \pm \frac{2\sqrt{3}}{3}$.
 2. $x^2 + 4x + 9 = (x + 2)^2 + 5$ ve $(x + 2)^2 + 5 \ge 5 > 0$. Yani sol taraf hiçbir zaman 0 olmaz.
 3. Sayılara $n$ ve $n + 2$ deyin. O zaman $n^2 + 2n = 143$, bu yüzden $(n + 1)^2 = 144$ ve $n + 1 = \pm 12$. Sayılar 11 ve 13 ya da $-13$ ve $-11$'dir.
-4. Yalnızca geri alınamayan adımlar bir çözüm ekleyebilir; örneğin 0 ile çarpma ya da iki tarafın karesini alma. Yöntem yalnızca iki tarafa bir sayı ekler ya da $a \ne 0$ sayısına böler ve bu iki adım da geri alınabilir.
+4. Yalnızca tersi yapılamayan adımlar bir çözüm ekleyebilir; örneğin 0 ile çarpma ya da iki tarafın karesini alma. Yöntem yalnızca iki tarafa bir sayı ekler ya da $a \ne 0$ sayısına böler ve bu iki adımın da tersi yapılabilir.
 :::
 
 ::: answer chk:cs-least-value
@@ -88,13 +88,13 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cs-babylon
-(a) 7'yi ikiye bölmek yarım katsayı $\frac{7}{2}$'yi verir. Karesi $\frac{49}{4}$ köşe parçasıdır ve 60'ı ekleyince $\left(x + \frac{7}{2}\right)^2 = 60 + \frac{49}{4} = \frac{289}{4}$ olur. Karekök $x + \frac{7}{2} = \frac{17}{2}$'dir ve $\frac{7}{2}$ çıkarınca $x = 5$ bulunur. Uzunluk 12'dir ve $5 \cdot 12 = 60$.
+(a) 7'yi 2'ye bölmek, katsayının yarısı olan $\frac{7}{2}$'yi verir. Karesi $\frac{49}{4}$ köşe parçasıdır ve 60'ı ekleyince $\left(x + \frac{7}{2}\right)^2 = 60 + \frac{49}{4} = \frac{289}{4}$ olur. Karekök $x + \frac{7}{2} = \frac{17}{2}$'dir ve $\frac{7}{2}$ çıkarınca $x = 5$ bulunur. Uzunluk 12'dir ve $5 \cdot 12 = 60$.
 
 (b) $w = \sqrt{\frac{b^2}{4} + c}$ alın; bu durumda $w^2 = \frac{b^2}{4} + c$ ve $x = w - \frac{b}{2}$. O zaman $x^2 + bx = \left(x + \frac{b}{2}\right)^2 - \frac{b^2}{4} = w^2 - \frac{b^2}{4} = c$. Ve $x > 0$, çünkü $w^2 > \frac{b^2}{4}$ eşitsizliğinden @prop:surd-increasing ile $w > \frac{b}{2}$ bulunur.
 :::
 
 ::: solution exr:cs-frame
-Çerçeveli fotoğraf $(20 + 2x)$ cm ile $(30 + 2x)$ cm boyutundadır, bu yüzden $(20 + 2x)(30 + 2x) = 1200$. Açın: $4x^2 + 100x + 600 = 1200$, bu yüzden $x^2 + 25x = 150$. Tam kareye tamamlayın: $\left(x + \frac{25}{2}\right)^2 = 150 + \frac{625}{4} = \frac{1225}{4}$. Yani $x + \frac{25}{2} = \pm\frac{35}{2}$ ve $x = 5$ ya da $x = -30$. Çerçeve 5 cm genişliğindedir. Kontrol edin: $30 \cdot 40 = 1200$.
+Çerçeveli fotoğrafın kenarları $(20 + 2x)$ cm ve $(30 + 2x)$ cm'dir, bu yüzden $(20 + 2x)(30 + 2x) = 1200$. Açın: $4x^2 + 100x + 600 = 1200$, bu yüzden $x^2 + 25x = 150$. Tam kareye tamamlayın: $\left(x + \frac{25}{2}\right)^2 = 150 + \frac{625}{4} = \frac{1225}{4}$. Yani $x + \frac{25}{2} = \pm\frac{35}{2}$ ve $x = 5$ ya da $x = -30$. Çerçeve 5 cm genişliğindedir. Kontrol edin: $30 \cdot 40 = 1200$.
 :::
 
 ::: solution exr:cs-positive

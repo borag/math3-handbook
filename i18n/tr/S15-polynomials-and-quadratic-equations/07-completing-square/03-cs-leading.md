@@ -17,7 +17,7 @@ $$ 2x^2 + 12x + 5 = 2\left[(x + 3)^2 - 9\right] + 5 = 2(x + 3)^2 - 18 + 5 = 2(x 
 Parantezden çıkan sayıya dikkat edin. Parantezin içindeki $-9$, 2 ile çarpılır, bu yüzden dışarıda $-18$ olur. @fig:cs-two-squares bu adımı alanlarla gösteriyor.
 
 ::: figure fig:cs-two-squares {fig=s15-cs-two-squares width=0.85}
-$2x^2 + 12x$ alanı, $x^2 + 6x$ alanının iki kopyası olarak. Her kopyada kenarı $x$ olan bir kare ve $3$ ile $x$ boyutunda iki şerit vardır, $3$ ile $3$ boyutunda bir köşe boştur. Kenarı $x + 3$ olan iki tam kare için $2 \cdot 9 = 18$ daha gerekir, bu yüzden $2x^2 + 12x = 2(x + 3)^2 - 18$.
+$2x^2 + 12x$ alanı, $x^2 + 6x$ alanının iki kopyası olarak. Her kopyada kenarı $x$ olan bir kare ve $3 \times x$ boyutlarında iki şerit vardır, kenarı $3$ olan köşe karesi boştur. Kenarı $x + 3$ olan iki tam kare için $2 \cdot 9 = 18$ daha gerekir, bu yüzden $2x^2 + 12x = 2(x + 3)^2 - 18$.
 :::
 
 Şekilde $2x^2 + 12x$ alanı, $x^2 + 6x$ alanının iki kopyasıdır. Her kopyanın, kenarı $x + 3$ olan tam kare olması için 9 alanlı bir köşesi eksiktir. Yani iki köşe eksiktir ve birlikte alanları 18'dir.

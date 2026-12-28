@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 7'nin sonundan başlıyoruz. $a \ne 0$ olsun. @prop:cs-equivalent gereğince $ax^2 + bx + c = 0$ denkleminin çözümleri
+Bölüm 7'nin sonundan başlıyoruz. $a \ne 0$ olsun. @prop:cs-equivalent gereğince $ax^2 + bx + c = 0$ denkleminin çözümleri şu denklemin çözümleriyle aynıdır:
 $$ \left(x + \frac{b}{2a}\right)^2 = \frac{b^2 - 4ac}{4a^2}. $$
-denkleminin çözümleriyle aynıdır. Sol taraf bir karedir, sağ taraf ise bir sayıdır. Bu yüzden @prop:cs-shifted-square uygulanır. Geriye kalan tek iş, sağ tarafın karekökünü iyi bir biçimde yazmaktır.
+Sol taraf bir karedir, sağ taraf ise bir sayıdır. Bu yüzden @prop:cs-shifted-square uygulanır. Geriye kalan tek iş, sağ tarafın karekökünü iyi bir biçimde yazmaktır.
 
 ## Formülün çıkarılışı
 
@@ -16,13 +16,13 @@ $D = b^2 - 4ac$ olsun. $D \ge 0$ olduğunu varsayalım. Sağ tarafın karekökü
 $$ \sqrt{\frac{D}{4a^2}} = \frac{\sqrt{D}}{\sqrt{4a^2}} = \frac{\sqrt{D}}{2|a|}, $$
 olur. Burada bölümün kökü için olan kuralı (@prop:surd-quotient) ve $t = 2a$ ile $\sqrt{t^2} = |t|$ kuralını (@prop:surd-sqrt-square) kullandık. Böylece çözümler
 $$ x + \frac{b}{2a} = \pm\frac{\sqrt{D}}{2|a|}. $$
-olur. Mutlak değer bir sorun çıkarmaz. $a > 0$ ise $2|a| = 2a$ olur. $a < 0$ ise $2|a| = -2a$ olur ve işaret yalnızca $\pm$ çiftinin iki sayısının yerini değiştirir. Her iki durumda da $\pm\frac{\sqrt{D}}{2|a|}$ sayı çifti, $\pm\frac{\sqrt{D}}{2a}$ sayı çiftidir. Dolayısıyla
+Mutlak değer bir sorun çıkarmaz. $a > 0$ ise $2|a| = 2a$ olur. $a < 0$ ise $2|a| = -2a$ olur ve işaret yalnızca $\pm$ çiftinin iki sayısının yerini değiştirir. Her iki durumda da $\pm\frac{\sqrt{D}}{2|a|}$ sayı çifti, $\pm\frac{\sqrt{D}}{2a}$ sayı çiftidir. Dolayısıyla
 $$ x = -\frac{b}{2a} \pm \frac{\sqrt{D}}{2a} = \frac{-b \pm \sqrt{D}}{2a}. $$
 
 ::: definition def:qf-formula (Kök formülü)
-$a \ne 0$ olmak üzere $ax^2 + bx + c = 0$ denklemi için **kök formülü**
+$a \ne 0$ olmak üzere $ax^2 + bx + c = 0$ denklemi için **kök formülü** şudur:
 $$ x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}. $$ {#eq:qf-formula}
-biçimindedir. $\pm$ işareti iki sayı verir: biri $+$ ile, biri $-$ ile.
+$\pm$ işareti iki sayı verir: biri $+$ ile, biri $-$ ile.
 :::
 
 Adımları bir teorem olarak toplayalım. Her adım bir denklikti, bu yüzden formül bütün kökleri verir ve yalnızca kökleri verir.
@@ -62,7 +62,7 @@ $2x^2 + 3x - 1 = 0$ denklemini çözün.
 
 Burada $a = 2$, $b = 3$, $c = -1$. Böylece $b^2 - 4ac = 9 - 4 \cdot 2 \cdot (-1) = 9 + 8 = 17$ olur ve
 $$ x = \frac{-3 \pm \sqrt{17}}{4}. $$
-Bu, bölümün açılışındaki çözümle aynıdır.
+Bu, bölümün başındaki çözümle aynıdır.
 :::
 
 ::: example ex:qf-whole

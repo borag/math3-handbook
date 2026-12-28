@@ -40,7 +40,7 @@ $r \ne s$ olsun. İkisi de kök olduğundan
 $$ ar^2 + br + c = 0 \quad \text{ve} \quad as^2 + bs + c = 0. $$
 Birinci denklemden ikincisini çıkarın: $a(r^2 - s^2) + b(r - s) = 0$, yani $(r - s)\big(a(r + s) + b\big) = 0$. $r - s$ çarpanı 0 değildir, bu yüzden sıfır çarpım özelliği (@thm:zp-zero-product) ile $a(r + s) + b = 0$ olur. Bu, $r + s = -\frac{b}{a}$ verir. Şimdi $b = -a(r + s)$ ve birinci denklem
 $$ c = -ar^2 - br = -ar^2 + a(r + s)r = ars. $$
-olur. Böylece $rs = \frac{c}{a}$.
+Böylece $rs = \frac{c}{a}$.
 :::
 
 ::: example ex:vieta-check

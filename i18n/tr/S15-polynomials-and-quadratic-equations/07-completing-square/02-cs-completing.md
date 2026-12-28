@@ -10,10 +10,10 @@ Kısım 1, $(x + h)^2 = k$ denklemini çözdü. Çoğu denklem bu biçimde gelme
 
 ## Eksik köşe
 
-Kenarı $x$ olan bir kare karo ile $x$ çarpı 1 boyutunda altı şerit alın. Alanları $x^2 + 6x$ eder. Üç şeridi karenin sağ kenarına, üçünü de üst kenarına koyun (@fig:cs-tiles). Ortaya, kenarı $x + 3$ olan neredeyse bir kare çıkar. Yalnızca köşe eksiktir ve köşe $3$ çarpı $3$ boyutunda bir karedir.
+Kenarı $x$ olan bir kare karo ile $x \times 1$ boyutlarında altı şerit alın. Alanları $x^2 + 6x$ eder. Üç şeridi karenin sağ kenarına, üçünü de üst kenarına koyun (@fig:cs-tiles). Ortaya, kenarı $x + 3$ olan neredeyse bir kare çıkar. Yalnızca köşe eksiktir ve köşe, kenarı $3$ olan bir karedir.
 
 ::: figure fig:cs-tiles {fig=s15-cs-tiles width=0.8}
-(a) $x^2 + 6x$ ifadesinin karoları: kenarı $x$ olan bir kare, sağda üç şerit ve üstte üç şerit. $3$ çarpı $3$ boyutundaki köşe boştur. (b) Dokuz birim kare köşeyi doldurur ve karolar kenarı $x + 3$ olan bir kare oluşturur. Demek ki $x^2 + 6x + 9 = (x + 3)^2$.
+(a) $x^2 + 6x$ ifadesinin karoları: kenarı $x$ olan bir kare, sağda üç şerit ve üstte üç şerit. Kenarı $3$ olan köşe karesi boştur. (b) Dokuz birim kare köşeyi doldurur ve karolar kenarı $x + 3$ olan bir kare oluşturur. Demek ki $x^2 + 6x + 9 = (x + 3)^2$.
 :::
 
 Köşede dokuz birim kare olunca karolar, kenarı $x + 3$ olan bir kare oluşturur:
@@ -22,7 +22,7 @@ Yani $x^2 + 6x + 9$, Bölüm 5'teki gibi bir [[perfect-square-trinomial|tam kare
 $$ x^2 + 6x = (x + 3)^2 - 9. $$
 İhtiyacımız olan özdeşlik budur. $x^2 + 6x$ ifadesini, bir parantezin karesi eksi bir sayıya dönüştürür. 3 sayısı 6'nın yarısıdır ve $9 = 3^2$.
 
-Genel bir $b$ katsayısı için $bx$ ifadesini $\frac{b}{2}$ çarpı $x$ boyutunda iki şeride bölün. Bir şeridi sağa, birini üste koyun. Eksik köşe, kenarı $\frac{b}{2}$ olan ve alanı $\left(\frac{b}{2}\right)^2$ olan bir karedir.
+Genel bir $b$ katsayısı için $bx$ ifadesini $\frac{b}{2} \times x$ boyutlarında iki şeride bölün. Bir şeridi sağa, birini üste koyun. Eksik köşe, kenarı $\frac{b}{2}$ olan ve alanı $\left(\frac{b}{2}\right)^2$ olan bir karedir.
 
 ::: definition def:cs-complete (Tam kareye tamamlama)
 **Tam kareye tamamlama**, $x^2 + bx$ ifadesini bir parantezin karesi eksi bir sayı olarak yazan adımdır:
@@ -65,19 +65,19 @@ $$ x^2 + bx + c = \left(x + \frac{b}{2}\right)^2 + c - \frac{b^2}{4}. $$ {#eq:cs
 $b$ tek sayı olduğunda şeritlerin genişliği $\frac{b}{2}$ olur ve bu bir tam sayı değildir. Resim değişmez (@fig:cs-odd). Köşe, kenarı $\frac{5}{2}$ ve alanı $\frac{25}{4} = 6\frac{1}{4}$ olan bir karedir ve onu altı birim kare ile bir birim karenin dörtte biri doldurur.
 
 ::: figure fig:cs-odd {fig=s15-cs-odd width=0.55}
-$x^2 + 5x$ ifadesinde tam kareye tamamlama. $\frac{5}{2}$ çarpı $x$ boyutundaki iki şerit, kenarı $x$ olan karenin iki yanına gider. Köşenin kenarı $\frac{5}{2}$, alanı $\frac{25}{4}$'tür, bu yüzden $x^2 + 5x + \frac{25}{4} = \left(x + \frac{5}{2}\right)^2$.
+$x^2 + 5x$ ifadesinde tam kareye tamamlama. $\frac{5}{2} \times x$ boyutlarındaki iki şerit, kenarı $x$ olan karenin iki yanına gider. Köşenin kenarı $\frac{5}{2}$, alanı $\frac{25}{4}$'tür, bu yüzden $x^2 + 5x + \frac{25}{4} = \left(x + \frac{5}{2}\right)^2$.
 :::
 
 ## Harezmî'ye dönüş
 
-Şimdi açılıştaki denklemi cebirle çözüyoruz. $x^2 + 10x = 39$ denkleminde 10'un yarısı 5'tir, bu yüzden iki tarafa $5^2 = 25$ ekleriz:
+Şimdi bölümün başındaki denklemi cebirle çözüyoruz. $x^2 + 10x = 39$ denkleminde 10'un yarısı 5'tir, bu yüzden iki tarafa $5^2 = 25$ ekleriz:
 $$ x^2 + 10x + 25 = 39 + 25, \quad\text{yani}\quad (x + 5)^2 = 64. $$
 @prop:cs-shifted-square ile $x + 5 = 8$ ya da $x + 5 = -8$ olur. Demek ki $x = 3$ ya da $x = -13$.
 
-Harezmî yalnızca pozitif çözüm olan $x = 3$'ü verdi. Onun zamanında bir çözüm bir uzunluk ya da bir para miktarıydı ve negatif sayılar kabul edilmezdi. Kendi şekli bizimkinden biraz farklıdır [@oconnor1999a]. $10x$ ifadesini $\frac{10}{4} = 2\frac{1}{2}$ çarpı $x$ boyutunda dört şeride böldü ve karenin her kenarına bir şerit koydu (@fig:cs-four-strips). O zaman dört köşe eksiktir ve her birinin alanı $\left(2\frac{1}{2}\right)^2 = 6\frac{1}{4}$'tür, hepsi birlikte 25 eder. Tamamlanan karenin alanı $39 + 25 = 64$, kenarı 8'dir. Kenarı aynı zamanda $x + 2\frac{1}{2} + 2\frac{1}{2} = x + 5$'tir, dolayısıyla $x = 3$.
+Harezmî yalnızca pozitif çözüm olan $x = 3$'ü verdi. Onun zamanında bir çözüm bir uzunluk ya da bir para miktarıydı ve negatif sayılar kabul edilmezdi. Kendi şekli bizimkinden biraz farklıdır [@oconnor1999a]. $10x$ ifadesini, genişliği $\frac{10}{4} = 2\frac{1}{2}$ ve uzunluğu $x$ olan dört şeride böldü ve karenin her kenarına bir şerit koydu (@fig:cs-four-strips). O zaman dört köşe eksiktir ve her birinin alanı $\left(2\frac{1}{2}\right)^2 = 6\frac{1}{4}$'tür, hepsi birlikte 25 eder. Tamamlanan karenin alanı $39 + 25 = 64$, kenarı 8'dir. Kenarı aynı zamanda $x + 2\frac{1}{2} + 2\frac{1}{2} = x + 5$'tir, dolayısıyla $x = 3$.
 
 ::: figure fig:cs-four-strips {fig=s15-cs-four-strips width=0.55}
-Harezmî'nin $x^2 + 10x = 39$ için şekli. Karenin her kenarında $2\frac{1}{2}$ çarpı $x$ boyutunda bir şerit durur. $2\frac{1}{2}$ çarpı $2\frac{1}{2}$ boyutundaki dört köşenin toplam alanı 25'tir. Büyük karenin alanı $39 + 25 = 64$, kenarı $x + 5 = 8$'dir.
+Harezmî'nin $x^2 + 10x = 39$ için şekli. Karenin her kenarında $2\frac{1}{2} \times x$ boyutlarında bir şerit durur. Kenarı $2\frac{1}{2}$ olan dört köşe karesinin toplam alanı 25'tir. Büyük karenin alanı $39 + 25 = 64$, kenarı $x + 5 = 8$'dir.
 :::
 
 İki şekil de eklenen alan olarak aynı 25'i verir. İkisinde de eklenen alan, $x$'in katsayısının yarısının karesidir: kenarı $\frac{b}{4}$ olan dört köşenin alanı $4 \cdot \frac{b^2}{16} = \frac{b^2}{4}$ eder.
@@ -92,11 +92,11 @@ Parantezdeki sayı $b$'nin yarısıdır, $b$ değil. $(x + 6)^2 = x^2 + 12x + 36
 
 ## Eksi işaretiyle tam kareye tamamlama
 
-$b$ negatif olduğunda resim eklemek yerine keser. Kenarı $x$ olan kareyi, $x > 3$ olacak şekilde alın ve $x^2 - 6x + 9 = (x - 3)^2$ ifadesine bakın (@fig:cs-minus). Sağ kenardan genişliği 3 olan bir şerit ve üst kenardan genişliği 3 olan bir şerit kesin. Her şeridin alanı $3x$'tir. İki şerit $3$ çarpı $3$ boyutunda bir köşede çakışır, bu yüzden birlikte $3x + 3x - 9 = 6x - 9$ alanı kaplarlar. Geriye kenarı $x - 3$ olan bir kare kalır:
+$b$ negatif olduğunda resim eklemek yerine keser. Kenarı $x$ olan kareyi, $x > 3$ olacak şekilde alın ve $x^2 - 6x + 9 = (x - 3)^2$ ifadesine bakın (@fig:cs-minus). Sağ kenardan genişliği 3 olan bir şerit ve üst kenardan genişliği 3 olan bir şerit kesin. Her şeridin alanı $3x$'tir. İki şerit, kenarı $3$ olan bir köşe karesinde çakışır, bu yüzden birlikte $3x + 3x - 9 = 6x - 9$ alanı kaplarlar. Geriye kenarı $x - 3$ olan bir kare kalır:
 $$ (x - 3)^2 = x^2 - (6x - 9) = x^2 - 6x + 9. $$
 
 ::: figure fig:cs-minus {fig=s15-cs-minus width=0.55}
-Genişliği 3 olan iki şeridin çıkarıldığı, kenarı $x$ olan kare. Şeritler $3$ çarpı $3$ boyutunda bir köşede çakışır ve bu köşe iki kez çıkarılmış olur. Demek ki $(x - 3)^2 = x^2 - 6x + 9$: $+9$, iki kez alınan köşeyi geri koyar.
+Genişliği 3 olan iki şeridin çıkarıldığı, kenarı $x$ olan kare. Şeritler, kenarı $3$ olan bir köşe karesinde çakışır ve bu kare iki kez çıkarılmış olur. Demek ki $(x - 3)^2 = x^2 - 6x + 9$: $+9$, iki kez çıkarılan kareyi geri koyar.
 :::
 
 @thm:cs-complete içindeki cebir bu durumu $b = -6$ ile kapsar: $x^2 - 6x = (x - 3)^2 - 9$. Sayılarla, $x = 10$ için sol tarafta $100 - 60 = 40$, sağ tarafta $49 - 9 = 40$ bulunur.

@@ -15,7 +15,7 @@ Bölüm açılışındaki ağıllar arasında alanı en büyük olanı bulun.
 
 $x$ genişliği pozitif olmalıdır ve $40 - 2x$ uzunluğu da pozitif olmalıdır, yani $0 < x < 20$. Alan
 $$ A(x) = x(40 - 2x) = -2x^2 + 40x. $$
-olur. $A$'nın kökleri $0$ ve $20$'dir, bu yüzden @prop:par-factored-axis gereği tepe noktası $x = 10$'dadır. Tepe noktası izin verilen aralıktadır ve $a = -2 < 0$'dır. @thm:mm-quadratic-extreme gereği en büyük alan $A(10) = 10 \cdot 20 = 200\ \text{m}^2$'dir. En iyi ağıl 10 m genişliğinde ve 20 m uzunluğundadır (@fig:mm-pen-graph).
+$A$'nın kökleri $0$ ve $20$'dir, bu yüzden @prop:par-factored-axis gereği tepe noktası $x = 10$'dadır. Tepe noktası izin verilen aralıktadır ve $a = -2 < 0$'dır. @thm:mm-quadratic-extreme gereği en büyük alan $A(10) = 10 \cdot 20 = 200\ \text{m}^2$'dir. En iyi ağıl 10 m genişliğinde ve 20 m uzunluğundadır (@fig:mm-pen-graph).
 :::
 
 ::: figure fig:mm-pen-graph {fig=s15-mm-pen-graph width=0.8}
@@ -41,7 +41,7 @@ Duvar yoksa dört kenarın hepsi için çit gerekir. O zaman en iyisi karedir.
 ::: proof
 *Birinci ispat.* Bir kenar $x$ olsun. İki kenarın toplamı çevre uzunluğunun yarısıdır, bu yüzden diğer kenar $\frac{P}{2} - x$'tir. Alan
 $$ x\left(\frac{P}{2} - x\right) = -x^2 + \frac{P}{2}x = -\left(x - \frac{P}{4}\right)^2 + \frac{P^2}{16}. $$
-olur. @prop:cs-least gereği alan en fazla $\frac{P^2}{16}$'dir ve eşitlik yalnızca $x = \frac{P}{4}$ için sağlanır. O zaman diğer kenar da $\frac{P}{4}$ olur ve dikdörtgen bir karedir.
+@prop:cs-least gereği alan en fazla $\frac{P^2}{16}$'dir ve eşitlik yalnızca $x = \frac{P}{4}$ için sağlanır. O zaman diğer kenar da $\frac{P}{4}$ olur ve dikdörtgen bir karedir.
 
 *İkinci ispat.* Kenarlar $a$ ve $b$ olsun, yani $a + b = \frac{P}{2}$. O zaman
 $$ (a + b)^2 - 4ab = a^2 - 2ab + b^2 = (a - b)^2 \ge 0, $$
@@ -77,7 +77,7 @@ Bir çiftçinin 120 m çiti var. Dikdörtgen bir tarla yapıyor ve kenarlardan i
 
 Üç paralel çitin uzunluğu $x$, diğer iki kenarın uzunluğu $y$ olsun. O zaman $3x + 2y = 120$'dir, yani $y = 60 - \frac{3}{2}x$ ve $0 < x < 40$'tır. Alan
 $$ A = xy = x\left(60 - \frac32 x\right) = -\frac32 x^2 + 60x. $$
-olur. Kökler $0$ ve $40$'tır, bu yüzden tepe noktası $x = 20$'dedir. O zaman $y = 60 - 30 = 30$ olur ve en büyük alan $20 \cdot 30 = 600\ \text{m}^2$'dir.
+Kökler $0$ ve $40$'tır, bu yüzden tepe noktası $x = 20$'dedir. O zaman $y = 60 - 30 = 30$ olur ve en büyük alan $20 \cdot 30 = 600\ \text{m}^2$'dir.
 :::
 
 ::: figure fig:mm-field {fig=s15-mm-field width=0.7}

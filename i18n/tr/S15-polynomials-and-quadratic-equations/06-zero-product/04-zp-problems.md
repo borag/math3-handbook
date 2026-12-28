@@ -33,7 +33,7 @@ Demek ki $x = 5$ ya da $x = -30$. Genişlik pozitiftir, bu yüzden çerçeve 5 c
 :::
 
 ::: figure fig:zp-frame {fig=s15-zp-frame width=0.6}
-$x$ cm genişliğinde bir çerçeve içindeki 30 cm × 20 cm'lik bir resim. Dıştaki dikdörtgen $30 + 2x$ cm × $20 + 2x$ cm'dir.
+$x$ cm genişliğinde bir çerçeve içindeki 30 cm × 20 cm boyutlarında bir resim. Dıştaki dikdörtgenin kenarları $30 + 2x$ cm ve $20 + 2x$ cm'dir.
 :::
 
 ::: example ex:zp-paths
@@ -47,7 +47,7 @@ yani $x = 2$ ya da $x = 33$. 33 m'lik bir yol tarladan geniştir, bu yüzden bu 
 :::
 
 ::: figure fig:zp-paths {fig=s15-zp-paths width=0.75}
-(a) $x$ m genişliğinde iki yol, 20 m × 15 m'lik bir tarlayı keser. (b) Dört çimen parçası birbirine yaklaştırılınca $20 - x$ m × $15 - x$ m'lik bir dikdörtgen oluşturur.
+(a) $x$ m genişliğinde iki yol, 20 m × 15 m boyutlarındaki bir tarlayı keser. (b) Dört çimen parçası birbirine yaklaştırılınca kenarları $20 - x$ m ve $15 - x$ m olan bir dikdörtgen oluşturur.
 :::
 
 Bu örnekte iki kök de pozitiftir ve yine de yalnızca biri problemi cevaplar. Denklem yolun tarlanın içinde olduğunu bilmez. Bu bilgiyi en sonda biz geri getirmeliyiz.
@@ -56,7 +56,7 @@ Bu örnekte iki kök de pozitiftir ve yine de yalnızca biri problemi cevaplar. 
 
 Bir topu dümdüz yukarı attığınızda top yükselir, yavaşlar, tepede bir an durur ve geri düşer. Fizik kitapları yüksekliğini zamanın ikinci dereceden bir polinomu olarak verir. Elden saniyede 20 metre hızla ayrılan bir top için basit bir model, $t$ saniye sonraki yüksekliği
 $$ h = 20t - 5t^2 $$
-olarak verir. Bu yükseklik elin üstünden metre cinsindendir. 5 sayısı, 10'un yarısıdır. 10 ise Dünya'nın yüzeyine yakın düşen bir cismin ivmesinin yuvarlanmış değeridir. Gerçek değer yaklaşık 9.8 metre bölü saniye karedir ve sayıları küçük tutmak için 10 kullanırız.
+olarak verir. Burada $h$, topun elin kaç metre üstünde olduğunu gösterir. 5 sayısı, 10'un yarısıdır. 10 ise Dünya'nın yüzeyine yakın düşen bir cismin ivmesinin yuvarlanmış değeridir. Gerçek değer yaklaşık 9.8 metre bölü saniye karedir ve sayıları küçük tutmak için 10 kullanırız.
 
 ::: example ex:zp-throw
 Modeldeki top ne zaman elin 15 m üstündedir? Ne zaman ele geri döner?

@@ -13,7 +13,7 @@ $ax^2 + bx + c$ ikinci dereceden polinomunun ve $ax^2 + bx + c = 0$ denkleminin 
 $$ D = b^2 - 4ac. $$
 :::
 
-Sözcük, Latince “ayırt etmek” anlamındaki sözcükten gelir: diskriminant üç durumu birbirinden ayırır. Bazı kitaplar $D$ yerine $\Delta$ (Yunan alfabesinin büyük delta harfi) yazar.
+Sözcük, Latince “ayırt etmek” anlamındaki sözcükten gelir: diskriminant üç durumu birbirinden ayırır. Türkiye'deki okul kitaplarında diskriminant $\Delta$ (delta) ile gösterilir: $\Delta = b^2 - 4ac$. Bu kitapta $D$ yazıyoruz.
 
 ## İki kök, bir kök ya da hiç kök yok
 
@@ -50,7 +50,7 @@ Her denklemin kaç kökü var? Çözmeyin.
 \(d) şıkkında $\sqrt{109}$'u hesaplamadık. İşaretlere bir bakış yeter: $a$ ile $c$ ters işaretliyse $-4ac$ pozitiftir, dolayısıyla $D = b^2 - 4ac > 0$ olur. $a$ ile $c$'nin ters işaretli olduğu her denklemin iki kökü vardır. @fig:qf-three-cases üç durumu grafiklerle gösteriyor.
 
 ::: figure fig:qf-three-cases {fig=s15-qf-three-cases width=1}
-$a = 1$ ve $b = -4$ olan üç grafik. (a) $D = 4 > 0$ olan $y = x^2 - 4x + 3$, $x$ eksenini 1 ve 3'te iki kez keser. (b) $D = 0$ olan $y = x^2 - 4x + 4$, eksene 2'de bir kez değer. (c) $D = -4 < 0$ olan $y = x^2 - 4x + 5$, eksenin üstünde kalır.
+$a = 1$ ve $b = -4$ olan üç grafik. (a) $D = 4 > 0$ olan $y = x^2 - 4x + 3$, $x$ eksenini 1 ve 3'te iki kez keser. (b) $D = 0$ olan $y = x^2 - 4x + 4$, eksene 2'de bir kez değer. (c) $D = -4 < 0$ olan $y = x^2 - 4x + 5$, eksenin yukarısında kalır.
 :::
 
 $ax^2 + bx + c = 0$ denkleminin kökleri, $y = ax^2 + bx + c$ grafiğinin $x$ ekseniyle kesiştiği sayılardır. Grafiğin neden bu biçimde olduğunu Bölüm 9 açıklar. Burada, bir kâsenin bir doğruyu iki kez kesebileceğini, bir kez değebileceğini ya da onunla hiç kesişmeyebileceğini bilmek yeter.
@@ -60,7 +60,7 @@ Diskriminantta $b^2$ vardır ve $b^2$ hiçbir zaman negatif olmaz. $b = -4$ içi
 :::
 
 ::: pitfall pit:qf-negative-c
-$c$ negatifse $-4ac$ işaret değiştirir. $x^2 + 2x - 3 = 0$ için: $D = 4 - 4 \cdot 1 \cdot (-3) = 4 + 12 = 16$. Yanlış değer olan $4 - 12 = -8$, kök olmadığını söylerdi, oysa $x = 1$ bir köktür.
+$c$ negatifse $-4ac$ işaret değiştirir. $x^2 + 2x - 3 = 0$ için: $D = 4 - 4 \cdot 1 \cdot (-3) = 4 + 12 = 16$. Yanlış hesapla $4 - 12 = -8$ bulsaydık kök olmadığını sanırdık. Oysa $x = 1$ bir köktür.
 :::
 
 ## Çift katlı kök
@@ -70,7 +70,7 @@ $$ ax^2 + bx + c = a\left(x + \frac{b}{2a}\right)^2 = a(x - r)^2, \quad\text{ve}
 Polinom, $a$ çarpı bir karedir. $x - r$ çarpanı iki kez görünür.
 
 ::: definition def:qf-double-root (Çift katlı kök)
-$a \ne 0$ olmak üzere $ax^2 + bx + c = a(x - r)^2$ ise $r$, polinomun ve $ax^2 + bx + c = 0$ denkleminin **çift katlı kök**üdür.
+$a \ne 0$ olmak üzere $ax^2 + bx + c = a(x - r)^2$ ise $r$, polinomun ve $ax^2 + bx + c = 0$ denkleminin **çift katlı kök**üdür. Buna çakışık kök de denir.
 :::
 
 Yani ikinci dereceden bir denklemin ancak ve ancak diskriminantı 0 ise çift katlı kökü vardır. Örneğin $4x^2 - 12x + 9 = (2x - 3)^2 = 4\left(x - \frac{3}{2}\right)^2$ denkleminin çift katlı kökü $\frac{3}{2}$'dir ve $D = 144 - 144 = 0$'dır.
@@ -115,10 +115,10 @@ $m = 0$ durumu ayrı bir satır ister, çünkü teorem yalnızca $a \ne 0$ için
 
 ## $(b, c)$ düzleminde gerçek kökler
 
-$a = 1$ olan $x^2 + bx + c = 0$ denklemlerini alın. Her $(b, c)$ ikilisi düzlemde bir noktadır. $b^2 - 4c$ diskriminantı, ancak ve ancak $c \le \frac{b^2}{4}$ olduğunda en az 0'dır. Yani kökü olan denklemler, $c = \frac{b^2}{4}$ eğrisinin üzerindeki ve altındaki noktalardır (@fig:qf-bc-plane). Eğri üzerinde kök çift katlıdır. Eğrinin üstünde kök yoktur.
+$a = 1$ olan $x^2 + bx + c = 0$ denklemlerini alın. Her $(b, c)$ ikilisi düzlemde bir noktadır. $b^2 - 4c$ diskriminantı, ancak ve ancak $c \le \frac{b^2}{4}$ olduğunda en az 0'dır. Yani kökü olan denklemler, $c = \frac{b^2}{4}$ eğrisinin üzerindeki ve altındaki noktalardır (@fig:qf-bc-plane). Eğrinin üzerindeki noktalarda kök çift katlıdır. Eğrinin yukarısında kök yoktur.
 
 ::: figure fig:qf-bc-plane {fig=s15-qf-bc-plane width=0.75}
-Her $x^2 + bx + c = 0$ denklemi bir $(b, c)$ noktasıdır. $c = \frac{b^2}{4}$ eğrisinin üzerinde ve altında denklemin kökleri vardır, eğri üzerinde kök çift katlıdır. Eğrinin üstünde kök yoktur. $(-4, 3)$ noktası eğrinin altındadır ve $x^2 - 4x + 3 = 0$ denkleminin kökleri 1 ve 3'tür.
+Her $x^2 + bx + c = 0$ denklemi bir $(b, c)$ noktasıdır. $c = \frac{b^2}{4}$ eğrisinin üzerindeki ve altındaki noktalarda denklemin kökleri vardır, eğrinin üzerindeki noktalarda kök çift katlıdır. Eğrinin yukarısında kök yoktur. $(-4, 3)$ noktası eğrinin altındadır ve $x^2 - 4x + 3 = 0$ denkleminin kökleri 1 ve 3'tür.
 :::
 
 ::: check chk:qf-discriminant

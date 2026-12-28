@@ -94,7 +94,7 @@ $x^2 + 2b'x = -c$. $b'^2$ ekleyin: $(x + b')^2 = b'^2 - c$. $b'^2 - c > 0$ ise $
 :::
 
 ::: solution exr:qf-opposite-signs
-(a) $ac < 0$, bu yüzden $-4ac > 0$ ve $D = b^2 - 4ac > b^2 \ge 0$. @thm:qf-discriminant uyarınca iki kök vardır. (b) Hayır. $x^2 - 3x + 2 = 0$ denkleminin kökleri 1 ve 2'dir ve $a = 1$, $c = 2$ ikisi de pozitiftir. (c) $c < 0 \le \frac{b^2}{4}$.
+(a) $ac < 0$, bu yüzden $-4ac > 0$ ve $D = b^2 - 4ac > b^2 \ge 0$. @thm:qf-discriminant uyarınca iki kök vardır. (b) Hayır. $x^2 - 3x + 2 = 0$ denkleminin kökleri 1 ve 2'dir ve $a = 1$ ile $c = 2$ sayılarının ikisi de pozitiftir. (c) $c < 0 \le \frac{b^2}{4}$.
 :::
 
 ::: solution exr:qf-khwarizmi

@@ -22,7 +22,7 @@ $v > 0$ olsun ve $h(t) = h_0 + vt - 5t^2$ olsun.
 ::: proof
 Burada $a = -5 < 0$ ve tepe noktası $t = -\frac{v}{2 \cdot (-5)} = \frac{v}{10}$ anındadır. @thm:mm-quadratic-extreme gereği en büyük yükseklik
 $$ h\left(\frac{v}{10}\right) = h_0 + \frac{v^2}{10} - \frac{5v^2}{100} = h_0 + \frac{v^2}{20}. $$
-olur. 2. madde için $h$'yi tepe noktası biçiminde yazalım: $h(t) = -5\left(t - \frac{v}{10}\right)^2 + h_0 + \frac{v^2}{20}$. $t = \frac{v}{10} \pm s$ anlarında kare, iki işaret için de $s^2$ olur. Bu yüzden iki yükseklik eşittir.
+2. madde için $h$'yi tepe noktası biçiminde yazalım: $h(t) = -5\left(t - \frac{v}{10}\right)^2 + h_0 + \frac{v^2}{20}$. $t = \frac{v}{10} \pm s$ anlarında kare, iki işaret için de $s^2$ olur. Bu yüzden iki yükseklik eşittir.
 :::
 
 2\. madde şunu söyler: top, bir yükseklikten tepeye çıkarken geçen süre kadar, tepeden o yüksekliğe düşerken de zaman harcar.

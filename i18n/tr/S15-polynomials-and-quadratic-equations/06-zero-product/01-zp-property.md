@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir arkadaşınız iki sayı tutuyor ve size yalnızca çarpımlarını söylüyor. Çarpım 12 ise sayılar hakkında pek bir şey söyleyemezsiniz: sayılar 3 ve 4, ya da 2 ve 6, ya da $-1$ ve $-12$, ya da $\frac{1}{2}$ ve 24 olabilir ve bu böyle sonsuza kadar sürer. Ama çarpım 0 ise kesin bir şey bilirsiniz: iki sayıdan en az biri 0'dır. Başka hiçbir çarpım bu kadar bilgi vermez. Bu kısım bu olguyu ispatlar, bölümün geri kalanı da denklemleri çözmek için onu kullanır.
+Bir arkadaşınız iki sayı tutuyor ve size yalnızca çarpımlarını söylüyor. Çarpım 12 ise sayılar hakkında pek bir şey söyleyemezsiniz: sayılar 3 ve 4, ya da 2 ve 6, ya da $-1$ ve $-12$, ya da $\frac{1}{2}$ ve 24 olabilir ve bu böyle sonsuza kadar sürer. Ama çarpım 0 ise kesin bir şey bilirsiniz: iki sayıdan en az biri 0'dır. Başka hiçbir çarpım bu kadar bilgi vermez. Bu kısımda bunu ispatlarız, bölümün geri kalanında da denklemleri çözmek için kullanırız.
 
 ## İki çarpan
 

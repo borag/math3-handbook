@@ -30,7 +30,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 2. diskriminantı hesaplamak ve denklemi çözmeden, işaretinden denklemin kaç kökü olduğunu söylemek;
 3. $x$'in katsayısı çift olduğunda indirgenmiş diskriminantı kullanmak;
 4. verilen bir denklem için hızlı bir yöntem seçmek ve diskriminanttan köklerin rasyonel olup olmadığını söylemek;
-5. iki kareli denklemleri ve ikinci dereceden denkleme dönüşen diğer denklemleri çözmek ve yanlış kökleri kontrol etmek.
+5. $ax^4 + bx^2 + c = 0$ biçimindeki denklemleri ve ikinci dereceden denkleme dönüşen diğer denklemleri çözmek ve yanlış kökleri kontrol etmek.
 
 ## Başlamadan önce
 

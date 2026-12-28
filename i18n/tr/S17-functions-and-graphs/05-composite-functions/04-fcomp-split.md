@@ -46,9 +46,9 @@ $u_1, u_2, \dots, u_m$ sayıları $g(u) = c$ denkleminin bütün çözümleri ol
 $x$, $f$'nin tanım kümesinde olsun. $g(f(x)) = c$ ise $u = f(x)$ sayısı $g(u) = c$ denklemini sağlar, yani $u$ sayısı $u_i$'lerden biridir. Tersine, $f(x) = u_i$ ise $g(f(x)) = g(u_i) = c$ olur.
 :::
 
-S15, Bölüm 8'deki iki kareli denklemler (@def:qf-biquadratic) bu türdendir ve iç fonksiyonları $x^2$'dir.
+S15, Bölüm 8'deki $ax^4 + bx^2 + c = 0$ biçimindeki denklemler (@def:qf-biquadratic) bu türdendir ve iç fonksiyonları $x^2$'dir.
 
-::: example ex:fcomp-biquadratic (İki kareli bir denklem)
+::: example ex:fcomp-biquadratic (İkinci dereceden denkleme dönüşen bir denklem)
 $x^4 - 5x^2 + 4 = 0$ denklemini çözün.
 
 Burada sol taraf $g(f(x))$ biçimindedir, $f(x) = x^2$ ve $g(u) = u^2 - 5u + 4 = (u - 1)(u - 4)$ alınır. $g(u) = 0$ dış denkleminin çözümleri $u = 1$ ve $u = 4$'tür. $x^2 = 1$ ve $x^2 = 4$ iç denklemleri $x = \pm 1$ ve $x = \pm 2$ verir. Demek ki dört çözüm vardır: $-2$, $-1$, 1 ve 2.

@@ -36,9 +36,9 @@ $(x_1, y_1)$, $(x_2, y_2)$, $(x_3, y_3)$, $x$ koordinatları birbirinden farklı
 :::
 
 ::: proof
-*Varlık.* $m = \frac{y_2 - y_1}{x_2 - x_1}$, ilk iki noktadan geçen doğrunun eğimi olsun. Bir $A$ sayısı için
+*Varlık.* $m = \frac{y_2 - y_1}{x_2 - x_1}$, ilk iki noktadan geçen doğrunun eğimi olsun. Bir $A$ sayısı için şunu alalım:
 $$ f(x) = y_1 + m(x - x_1) + A(x - x_1)(x - x_2). $$
-alalım. O zaman her $A$ için $f(x_1) = y_1$ ve $f(x_2) = y_1 + m(x_2 - x_1) = y_2$ olur. $f(x_3) = y_3$ olmasını istiyoruz, yani
+O zaman her $A$ için $f(x_1) = y_1$ ve $f(x_2) = y_1 + m(x_2 - x_1) = y_2$ olur. $f(x_3) = y_3$ olmasını istiyoruz, yani
 $$ A(x_3 - x_1)(x_3 - x_2) = y_3 - y_1 - m(x_3 - x_1). $$
 $(x_3 - x_1)(x_3 - x_2)$ çarpanı 0 değildir, bu yüzden böyle bir $A$ vardır ve tektir. $f$'yi açtığımızda $x^2$'nin katsayısı $A$ olur.
 

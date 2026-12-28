@@ -8,15 +8,15 @@ reviewed_by: ""
 
 Bazı denklemler ikinci dereceden değildir, ama yeni bir harf onları ikinci dereceden yapar. Yeni harfe göre ikinci dereceden denklemi çözeriz, sonra $x$'e döneriz. Geri dönerken her adım iki kök, bir kök ya da hiç kök vermeyebilir, bu yüzden sonda dikkatli olmalıyız.
 
-## İki kareli denklemler
+## $ax^4 + bx^2 + c = 0$ biçimindeki denklemler
 
 $x^4 - 5x^2 + 4 = 0$ denklemi 4. derecedendir. Ama $x$'in yalnızca çift kuvvetlerini içerir ve $x^4 = \left(x^2\right)^2$'dir. Yani bu denklem, $x^2$'ye göre ikinci dereceden bir denklemdir.
 
-::: definition def:qf-biquadratic (İki kareli denklem)
-$a$, $b$, $c$ sayılar ve $a \ne 0$ olmak üzere $ax^4 + bx^2 + c = 0$ biçimindeki denkleme **iki kareli denklem** denir.
+::: definition def:qf-biquadratic (İkinci dereceden denkleme dönüştürülebilen denklem)
+$a$, $b$, $c$ sayılar ve $a \ne 0$ olmak üzere $ax^4 + bx^2 + c = 0$ biçimindeki denklem, $t = x^2$ yazılınca ikinci dereceden bir denkleme dönüşür. Böyle bir denkleme **ikinci dereceden denkleme dönüştürülebilen denklem** denir.
 :::
 
-Çözmek için $t = x^2$ alın. O zaman $ax^4 + bx^2 + c = at^2 + bt + c$ olur. $at^2 + bt + c = 0$ denklemini $t$ için çözün. Sonra her $t$ kökü için $x^2 = t$ denklemini çözün: $t > 0$ ise $x$ için iki değer, $t = 0$ ise bir değer verir, $t < 0$ ise hiç değer vermez.
+Çözmek için $t = x^2$ alın. O zaman $ax^4 + bx^2 + c = at^2 + bt + c$ olur. $at^2 + bt + c = 0$ denkleminin $t$ köklerini bulun. Sonra her $t$ kökü için $x^2 = t$ denklemini çözün: $t > 0$ ise $x$ için iki değer, $t = 0$ ise bir değer verir, $t < 0$ ise hiç değer vermez.
 
 ::: example ex:qf-biquadratic
 $x^4 - 5x^2 + 4 = 0$ denklemini çözün.
@@ -52,7 +52,7 @@ Bunu hemen görebilirdik: $x^4 \ge 0$ ve $5x^2 \ge 0$ olduğundan sol taraf en a
 $t$'ye göre denklemin kökleri cevap değildir. Soru $x$'i sorar. @ex:qf-biquadratic içinde “$t = 1$ ya da $t = 4$” cevabı işin yalnızca yarısıdır.
 :::
 
-Bir iki kareli denklemin 0, 1, 2, 3 ya da 4 kökü olabilir. Örneğin $x^4 - x^2 = 0$ denklemi $t = 0$ ya da $t = 1$ verir, dolayısıyla üç kökü vardır: $0$, $1$, $-1$. $x^4 + x^2 = 0$ denklemi ise $t = 0$ ya da $t = -1$ verir, dolayısıyla tek kökü vardır: $0$.
+Bu biçimdeki bir denklemin 0, 1, 2, 3 ya da 4 kökü olabilir. Örneğin $x^4 - x^2 = 0$ denklemi $t = 0$ ya da $t = 1$ verir, dolayısıyla üç kökü vardır: $0$, $1$, $-1$. $x^4 + x^2 = 0$ denklemi ise $t = 0$ ya da $t = -1$ verir, dolayısıyla tek kökü vardır: $0$.
 
 ## Başka değişken değiştirmeler
 
@@ -130,5 +130,5 @@ Kare aldıktan sonra kontrol bir seçenek değildir: çözümün parçasıdır. 
 1. Çözün: (a) $x^4 - 13x^2 + 36 = 0$ (b) $x^4 - 2x^2 - 8 = 0$ (c) $2x^4 + 7x^2 + 3 = 0$.
 2. $x - \dfrac{12}{x} = 1$ denklemini çözün.
 3. $x + 2 = \sqrt{4x + 13}$ denklemini çözün ve iki adayı da kontrol edin.
-4. Kökleri tam olarak $-3$ ve $3$ olan bir iki kareli denklem verin.
+4. Yalnızca $-3$ ve $3$ kökleri olan, $ax^4 + bx^2 + c = 0$ biçiminde bir denklem yazın.
 :::

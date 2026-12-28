@@ -34,7 +34,7 @@ Bu denklemin çözümleri, $b^x = u$ olan $x$ sayılarıdır. Burada $u$, $A u^2
 $b^{2x} = \left(b^x\right)^2$ olduğundan, bir $x$ sayısı denklemi ancak ve ancak $u = b^x$ sayısı $A u^2 + B u + C = 0$ denkleminin kökü olduğunda sağlar. $b^x$ değerleri pozitiftir, bu yüzden $u \le 0$ olan bir kök hiçbir zaman $b^x$ biçiminde olamaz. $u > 0$ olan bir kök için, @thm:expf-range gereğince $b^x = u$ olan tek bir $x$ vardır. İki farklı kök iki farklı $x$ sayısı verir, çünkü $x \mapsto b^x$ bir fonksiyondur.
 :::
 
-Demek ki denklemin en çok iki çözümü vardır: ikinci dereceden denklemin kaç pozitif kökü varsa o kadar. Aynı fikir, S15'teki iki kareli denklemleri $u = x^2$ ile çözmüştü (@def:qf-biquadratic). Orada $u$'nun negatif köklerini eledik, çünkü bir kare hiçbir zaman negatif olmaz. Burada onları eliyoruz, çünkü $b^x$ kuvveti hiçbir zaman negatif ya da sıfır olmaz.
+Demek ki denklemin en çok iki çözümü vardır: ikinci dereceden denklemin kaç pozitif kökü varsa o kadar. Aynı fikir, S15'teki $ax^4 + bx^2 + c = 0$ biçimindeki denklemleri $u = x^2$ ile çözmüştü (@def:qf-biquadratic). Orada $u$'nun negatif köklerini eledik, çünkü bir kare hiçbir zaman negatif olmaz. Burada onları eliyoruz, çünkü $b^x$ kuvveti hiçbir zaman negatif ya da sıfır olmaz.
 
 ::: example ex:xeq-reject
 $9^x - 3^x - 6 = 0$ denklemini çözün.

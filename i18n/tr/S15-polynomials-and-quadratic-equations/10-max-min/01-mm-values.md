@@ -43,7 +43,7 @@ $f(x) = ax^2 + bx + c$ ve $a \ne 0$ olsun, $D = b^2 - 4ac$ ve $h = -\frac{b}{2a}
 
 1. $a > 0$ olsun. @prop:cs-least gereği her $x$ için $f(x) \ge k$'dır ve eşitlik yalnızca $x = h$ için sağlanır. Demek ki $k$ en küçük değerdir. $f$'nin bir en büyük değeri $M$ olduğunu varsayalım. O zaman $M \ge f(h) = k$ olur. $t = \sqrt{\frac{M - k}{a}} + 1$ alalım. O zaman $t > \sqrt{\frac{M - k}{a}} \ge 0$ olur, yani $t^2 > \frac{M - k}{a}$ ve
 $$ f(h + t) = at^2 + k > (M - k) + k = M. $$
-bulunur. $M$ en büyük değer olduğu için bu mümkün değildir. Demek ki $f$'nin en büyük değeri yoktur.
+$M$ en büyük değer olduğu için bu mümkün değildir. Demek ki $f$'nin en büyük değeri yoktur.
 
 2. $a < 0$ olsun. O zaman $-f(x) = (-a)x^2 - bx - c$ ifadesinin baş katsayısı $-a > 0$ olur ve $h$ değeri aynıdır. 1. maddeye göre $-f$'nin en küçük değeri $-k$'dır, yalnızca $h$ noktasında elde edilir ve en büyük değeri yoktur. Demek ki $f$'nin en büyük değeri $k$'dır, yalnızca $h$ noktasında elde edilir ve en küçük değeri yoktur.
 :::

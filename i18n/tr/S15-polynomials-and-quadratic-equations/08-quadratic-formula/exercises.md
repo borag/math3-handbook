@@ -87,7 +87,7 @@ Hangi üç terimlilerin tam sayılarla çarpanlara ayrıldığına diskriminant 
 :::
 
 ::: exercise exr:qf-khwarizmi {level=2 source=oconnor1999a}
-El-Harezmî ikinci dereceden denklemleri yalnızca pozitif sayılarla altı standart biçime ayırdı. Biçimlerden biri “kökler ve sayılar karelere eşit”tir, yani $b > 0$ ve $c > 0$ için $bx + c = x^2$.
+Harezmî ikinci dereceden denklemleri yalnızca pozitif sayılarla altı standart biçime ayırdı. Biçimlerden biri “kökler ve sayılar karelere eşit”tir, yani $b > 0$ ve $c > 0$ için $bx + c = x^2$.
 
 (a) $3x + 4 = x^2$ denklemini çözün.
 

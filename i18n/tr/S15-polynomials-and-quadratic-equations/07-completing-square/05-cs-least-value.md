@@ -1,5 +1,5 @@
 ---
-title: Tamamlanmış kare ne söyler
+title: Tam kareye tamamlanmış biçimden ne okunur?
 source: content/S15-polynomials-and-quadratic-equations/07-completing-square/05-cs-least-value.md
 source_hash: "0e0be361"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -18,7 +18,7 @@ Bir kare hiçbir zaman negatif olmaz, bu yüzden $(x - 3)^2 \ge 0$ ve her $x$ i�
 $y = x^2 - 6x + 11 = (x - 3)^2 + 2$ fonksiyonunun grafiği. En alçak nokta $(3, 2)$ noktasıdır. 3'e aynı uzaklıktaki noktaların yüksekliği aynıdır: $p(2) = p(4) = 3$ ve $p(1) = p(5) = 6$.
 :::
 
-İlk harflerle yazılmış $x^2 - 6x + 11$ biçimi bunu göstermez. Bir değer tablosu bunu sezdirir ama tabloda yalnızca birkaç değer vardır. Tam kareye tamamlanmış biçim bunu bütün $x$ değerleri için aynı anda ispatlar. Grafiğin en alçak noktası $(3, 2)$ noktasıdır.
+Başta verilen $x^2 - 6x + 11$ biçimi bunu göstermez. Bir değer tablosu bunu sezdirir ama tabloda yalnızca birkaç değer vardır. Tam kareye tamamlanmış biçim bunu bütün $x$ değerleri için aynı anda ispatlar. Grafiğin en alçak noktası $(3, 2)$ noktasıdır.
 
 ::: proposition prop:cs-least (En küçük ve en büyük değerler)
 $a \ne 0$ olsun ve $p(x) = a(x - h)^2 + k$ olsun.
@@ -67,23 +67,23 @@ Aynı gerekçe $x^2 + 4x + 7 = 0$ denkleminin çözümü olmadığını gösteri
 
 $p(x) = (x - 3)^2 + 2$ polinomunun, 3'e aynı $t$ uzaklığındaki iki noktadaki değerlerine bakın:
 $$ p(3 + t) = t^2 + 2 \quad\text{ve}\quad p(3 - t) = (-t)^2 + 2 = t^2 + 2. $$
-Bunlar eşittir. Yani $p$'nin değerleri 3'ün iki yanında ayna sırasıyla tekrar eder: $p(2) = p(4) = 3$ ve $p(1) = p(5) = 6$ (@fig:cs-lowest). Genel olarak, $p(x) = a(x - h)^2 + k$ ise her $t$ için $p(h + t) = p(h - t)$ olur. $x = h$ düşey doğrusu grafik için bir aynadır. Bölüm 9 buna simetri ekseni der.
+Bunlar eşittir. Yani $p$'nin değerleri 3'ün iki yanında simetrik olarak tekrar eder: $p(2) = p(4) = 3$ ve $p(1) = p(5) = 6$ (@fig:cs-lowest). Genel olarak, $p(x) = a(x - h)^2 + k$ ise her $t$ için $p(h + t) = p(h - t)$ olur. Grafik, $x = h$ düşey doğrusuna göre simetriktir. Bölüm 9 bu doğruya simetri ekseni der.
 
-Simetri, $h$'yi bulmanın hızlı bir yolunu verir. İki sayının $p$ altındaki değeri aynıysa $h$ bu iki sayının aritmetik ortalamasıdır. Örneğin $x^2 - 4x - 12$ polinomunun $6$ ve $-2$ kökleri ikisi de 0 verir, bu yüzden $h = \frac{6 + (-2)}{2} = 2$ olur. Gerçekten de $x^2 - 4x - 12 = (x - 2)^2 - 16$.
+Simetri, $h$'yi bulmanın hızlı bir yolunu verir. $p$ polinomu iki sayıda aynı değeri alıyorsa $h$ bu iki sayının aritmetik ortalamasıdır. Örneğin $x^2 - 4x - 12$ polinomu, kökleri olan $6$ ve $-2$ sayılarının ikisinde de 0 değerini alır, bu yüzden $h = \frac{6 + (-2)}{2} = 2$ olur. Gerçekten de $x^2 - 4x - 12 = (x - 2)^2 - 16$.
 
 ## Toplamı verilen iki sayı
 
 Toplamı 10 olan hangi iki sayının çarpımı en büyüktür? Bunlara $x$ ve $10 - x$ deyin. Çarpımları
 $$ x(10 - x) = -x^2 + 10x = -\left(x^2 - 10x\right) = -\left[(x - 5)^2 - 25\right] = 25 - (x - 5)^2. $$
-olur. Yani çarpım en fazla 25'tir ve ancak ve ancak $x = 5$ ise 25 olur. En iyi seçim $5$ ve $5$'tir.
+Yani çarpım en fazla 25'tir ve ancak ve ancak $x = 5$ ise 25 olur. En iyi seçim $5$ ve $5$'tir.
 
-Dikdörtgenler diliyle: çevre uzunluğu 20 m olan bütün dikdörtgenler arasında, kenarı 5 m olan kare en büyük alana sahiptir (@fig:cs-product). $x$ ve $10 - x$ kenarlarının toplamı 10'dur ve alan $25 - (x - 5)^2$ olur. $x$ kenarı 5'ten uzaklaştıkça alan küçülür.
+Dikdörtgenlerle söylersek: çevre uzunluğu 20 m olan bütün dikdörtgenler arasında, kenarı 5 m olan kare en büyük alana sahiptir (@fig:cs-product). $x$ ve $10 - x$ kenarlarının toplamı 10'dur ve alan $25 - (x - 5)^2$ olur. $x$ kenarı 5'ten uzaklaştıkça alan küçülür.
 
 ::: figure fig:cs-product {fig=s15-cs-product width=0.9}
 Çevre uzunluğu 20 m olan üç dikdörtgen. (a) $2 \times 8$, alan 16. (b) $4 \times 6$, alan 24. (c) $5 \times 5$, alan 25. Alan $25 - (x - 5)^2$ olur; burada $x$ bir kenardır.
 :::
 
-Bölüm 4 aynı olgunun ikinci bir ispatını vermişti: $a^2 + b^2 \ge 2ab$ (@prop:sp-square-nonneg-sum). İki ispat da aynı olguya dayanır: bir kare hiçbir zaman negatif olmaz.
+Bölüm 4 aynı sonucun başka bir ispatını vermişti: $a^2 + b^2 \ge 2ab$ (@prop:sp-square-nonneg-sum). İki ispat da aynı bilgiye dayanır: bir kare hiçbir zaman negatif olmaz.
 
 ## İki harfle tam kareye tamamlama
 

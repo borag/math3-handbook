@@ -61,7 +61,7 @@ Bu beş örnek bütün olası sonuçları gösterir. Tam sayı olan iki kök, ka
 
 ## Adımlar çözümleri neden korur
 
-İki denklemin çözümleri aynıysa bu denklemlere *denk* denir. Yöntemin her adımı, iki nedenden biriyle denk bir denklem verir. İki tarafa aynı sayıyı ekleriz ya da iki tarafı 0 olmayan aynı sayıyla çarparız. İki işlem de geri alınabilir: sayıyı yeniden çıkarırız ya da yeniden ona böleriz. Bu yüzden yeni denklemin her çözümü eski denklemin de çözümüdür, tersi de doğrudur. 4. adım yalnızca sol tarafı, @thm:cs-complete ile başka bir biçimde yazar.
+İki denklemin çözümleri aynıysa bu denklemlere *denk* denir. Yöntemin her adımı, iki nedenden biriyle denk bir denklem verir. İki tarafa aynı sayıyı ekleriz ya da iki tarafı 0 olmayan aynı sayıyla çarparız. İki işlemin de tersi yapılabilir: sayıyı yeniden çıkarırız ya da yeniden ona böleriz. Bu yüzden yeni denklemin her çözümü eski denklemin de çözümüdür, tersi de doğrudur. 4. adım yalnızca sol tarafı, @thm:cs-complete ile başka bir biçimde yazar.
 
 Sonucu genel denklem için toplayalım.
 
@@ -97,7 +97,7 @@ Genişliğe $x$ m deyin. O zaman $x(x + 4) = 60$, yani $x^2 + 4x = 60$. 4 ekleyi
 :::
 
 ::: example ex:cs-garden
-Kenarı 10 m olan kare bir bahçenin iki kenarı boyunca, L harfi gibi, $x$ m eşit genişlikte bir yol yapılıyor. Yolla birlikte bahçe, alanı $150\ \text{m}^2$ olan bir karedir. Yol ne kadar geniştir?
+Kenarı 10 m olan kare bir bahçenin iki kenarı boyunca, L harfi gibi, genişliği her yerde $x$ m olan bir yol yapılıyor. Yolla birlikte bahçe, alanı $150\ \text{m}^2$ olan bir karedir. Yol ne kadar geniştir?
 
 Yeni karenin kenarı $10 + x$'tir, yani $(10 + x)^2 = 150$. Böylece $10 + x = \pm\sqrt{150} = \pm 5\sqrt{6}$. Yalnızca pozitif kök pozitif bir genişlik verir: $x = 5\sqrt{6} - 10 \approx 2.25$. Yolun genişliği yaklaşık 2.25 m'dir.
 :::
@@ -109,16 +109,16 @@ Bu bahçenin denklemi zaten bir kareydi. Bir sonraki problem için yöntemin tam
 Kenarları $x$ ve 1 olan bir dikdörtgen alın, $x > 1$ olsun. Kenarı 1 olan bir kareyi kesip çıkarın (@fig:cs-golden). Geriye kalan parça, kenarları 1 ve $x - 1$ olan bir dikdörtgendir. Küçük dikdörtgen hangi $x$ için büyüğüyle aynı şekle sahiptir? Aynı şekil, uzun kenarın kısa kenara oranının aynı olması demektir.
 
 ::: figure fig:cs-golden {fig=s15-cs-golden width=0.65}
-$x$ çarpı 1 boyutunda bir dikdörtgen. Solda kenarı 1 olan bir kare kesilir ve $x - 1$ çarpı 1 boyutunda bir dikdörtgen kalır. İki dikdörtgen, $\frac{x}{1} = \frac{1}{x - 1}$ olduğunda aynı şekle sahiptir, yani $x^2 - x - 1 = 0$ ve $x = \frac{1 + \sqrt{5}}{2} \approx 1.618$.
+$x \times 1$ boyutlarında bir dikdörtgen. Solda kenarı 1 olan bir kare kesilir ve kenarları $x - 1$ ve 1 olan bir dikdörtgen kalır. İki dikdörtgen, $\frac{x}{1} = \frac{1}{x - 1}$ olduğunda aynı şekle sahiptir, yani $x^2 - x - 1 = 0$ ve $x = \frac{1 + \sqrt{5}}{2} \approx 1.618$.
 :::
 
 Büyük dikdörtgende oran $\frac{x}{1} = x$'tir. Küçük dikdörtgende oran $\frac{1}{x - 1}$'dir, çünkü aradığımız $x$ için $x - 1 < 1$'dir. Bu yüzden
 $$ x = \frac{1}{x - 1}. $$
-olmalıdır. İki tarafı 0 olmayan $x - 1$ ile çarpın: $x^2 - x = 1$. Tam kareye tamamlayın: $-1$'in yarısı $-\frac{1}{2}$'dir, yani
+İki tarafı 0 olmayan $x - 1$ ile çarpın: $x^2 - x = 1$. Tam kareye tamamlayın: $-1$'in yarısı $-\frac{1}{2}$'dir, yani
 $$ \left(x - \frac{1}{2}\right)^2 = 1 + \frac{1}{4} = \frac{5}{4}, \quad\text{ve}\quad x = \frac{1}{2} \pm \frac{\sqrt{5}}{2}. $$
 Negatif kök $\frac{1 - \sqrt{5}}{2} \approx -0.618$ bir uzunluk değildir. Pozitif kök
 $$ x = \frac{1 + \sqrt{5}}{2} \approx 1.618. $$
-olur. Bu sayı *altın oran*dır. Kenarları bu oranda olan dikdörtgene altın dikdörtgen denir. Ondan bir kare kesersek geriye yine bir altın dikdörtgen kalır. Ondan da bir kare kesebiliriz ve bu sonsuza dek sürer. @exr:cs-continued aynı sayıyı başka bir yolla bulur.
+Bu sayı *altın oran*dır. Kenarları bu oranda olan dikdörtgene altın dikdörtgen denir. Ondan bir kare kesersek geriye yine bir altın dikdörtgen kalır. Ondan da bir kare kesebiliriz ve bu sonsuza dek sürer. @exr:cs-continued aynı sayıyı başka bir yolla bulur.
 
 Kontrol: $x - 1 = \frac{\sqrt{5} - 1}{2}$ ve $x(x - 1) = \frac{(\sqrt{5} + 1)(\sqrt{5} - 1)}{4} = \frac{5 - 1}{4} = 1$. Böylece $x = \frac{1}{x - 1}$ olur, istediğimiz de budur.
 

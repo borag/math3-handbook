@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Açılıştaki denklem $(x + 5)^2 = 64$ oldu. Bu biçimde bir karenin bir sayıya eşit olduğunu görürüz. Bu tür denklemleri önce çözeriz, çünkü sonraki kısımların göstereceği gibi her ikinci dereceden denklem bu biçime getirilebilir.
+Bölümün başındaki denklem $(x + 5)^2 = 64$ oldu. Bu biçimde bir karenin bir sayıya eşit olduğunu görürüz. Bu tür denklemleri önce çözeriz, çünkü sonraki kısımların göstereceği gibi her ikinci dereceden denklem bu biçime getirilebilir.
 
 ## Bir sayıya eşit olan bir kare
 
 Bölüm 2, $x^2 = c$ denklemini çözdü. Sonucu hatırlayalım (@prop:surd-square-equation). $c > 0$ ise tam olarak iki çözüm vardır: $\sqrt{c}$ ve $-\sqrt{c}$. $c = 0$ ise tek çözüm 0'dır. $c < 0$ ise çözüm yoktur, çünkü bir kare hiçbir zaman negatif olmaz.
 
-Aynı akıl yürütme, kare $x$'in değil de $x + h$'nin karesi olduğunda da geçerlidir. Parantezi yeni bir harfle adlandırırız, yeni harf için çözeriz ve geri döneriz.
+Aynı akıl yürütme, kare $x$'in değil de $x + h$'nin karesi olduğunda da geçerlidir. Parantezi yeni bir harfle adlandırırız, yeni harfin değerlerini buluruz ve $x$'e geri döneriz.
 
 ::: proposition prop:cs-shifted-square ($(x + h)^2 = k$ denklemi)
 $h$ ve $k$ birer sayı olsun.
@@ -46,7 +46,7 @@ $k < 0$ ise $u^2 = k$ denkleminin çözümü yoktur. Bu yüzden $(x + h)^2 = k$ 
 (e) $(x + 4)^2 = -1$. Çözüm yoktur: sol taraf hiçbir zaman negatif olmaz.
 :::
 
-(c)'de parantez $x + h$ değil, $2x - 3$'tür. İspat, $p \ne 0$ olmak üzere $px + q$ biçimindeki her parantezle işe yarar: önce parantez için çözün, sonra iki birinci dereceden denklemi çözün.
+(c)'de parantez $x + h$ değil, $2x - 3$'tür. İspat, $p \ne 0$ olmak üzere $px + q$ biçimindeki her parantezle işe yarar: önce parantezin değerlerini bulun, sonra birinci dereceden iki denklemi çözün.
 
 ## Resim: bir parabol ve bir doğru
 
@@ -92,7 +92,7 @@ Bazı denklemler $(x + h)^2 = k$ biçimine gelmeden önce bir ya da iki adım is
 
 $-h + \sqrt{k}$ ve $-h - \sqrt{k}$ çözümlerinin sayı doğrusunda basit bir anlamı vardır. Bunların aritmetik ortalaması
 $$ \frac{\left(-h + \sqrt{k}\right) + \left(-h - \sqrt{k}\right)}{2} = -h. $$
-olur. Yani iki çözüm $-h$'nin iki yanında, ikisi de $\sqrt{k}$ uzaklığında durur. $(x + h)^2 = k$ denklemi şunu sorar: hangi sayıların $-h$ noktasına uzaklığının karesi $k$'dir? Gerçekten de $(x + h)^2 = (x - (-h))^2$, $x$ ile $-h$ arasındaki uzaklığın karesidir.
+Yani iki çözüm $-h$'nin iki yanında, ikisi de $\sqrt{k}$ uzaklığında durur. $(x + h)^2 = k$ denklemi şunu sorar: hangi sayıların $-h$ noktasına uzaklığının karesi $k$'dir? Gerçekten de $(x + h)^2 = (x - (-h))^2$, $x$ ile $-h$ arasındaki uzaklığın karesidir.
 
 Bu bakış üç durumu açıklar. $k > 0$ ise $\sqrt{k}$ uzaklığında, her yanda bir tane olmak üzere iki nokta vardır. $k = 0$ ise 0 uzaklığındaki tek nokta $-h$'nin kendisidir. $k < 0$ ise hiçbir uzaklığın karesi negatif değildir.
 

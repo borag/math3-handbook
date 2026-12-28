@@ -67,7 +67,7 @@ Harezmî'nin bir başka problemi şöyledir: “bir kare ve yirmi bir birim, on 
 :::
 
 ::: exercise exr:cs-babylon {level=2 source=oconnor2000z}
-Eski Babil dönemine ait bir tablet, alanı 60 olan ve uzunluğu genişliğinden 7 fazla olan bir dikdörtgenin kenarlarını soruyor. Yazıcı 7'yi yarıya böler ve $3\frac{1}{2}$ bulur, bunun karesini alır ve $12\frac{1}{4}$ bulur. 60'ı ekler ve $72\frac{1}{4}$ bulur, karekökünü alır ve $8\frac{1}{2}$ bulur, sonra $3\frac{1}{2}$'yi çıkarır. Genişlik 5'tir.
+Eski Babil dönemine ait bir tablet, alanı 60 olan ve uzunluğu genişliğinden 7 fazla olan bir dikdörtgenin kenarlarını soruyor. Yazıcı 7'yi 2'ye böler ve $3\frac{1}{2}$ bulur, bunun karesini alır ve $12\frac{1}{4}$ bulur. 60'ı ekler ve $72\frac{1}{4}$ bulur, karekökünü alır ve $8\frac{1}{2}$ bulur, sonra $3\frac{1}{2}$'yi çıkarır. Genişlik 5'tir.
 
 (a) Genişlik $x$ için $x^2 + 7x = 60$ denklemini yazın ve yazıcının her adımını tam kareye tamamlamanın bir adımı olarak açıklayın.
 
@@ -75,7 +75,7 @@ Eski Babil dönemine ait bir tablet, alanı 60 olan ve uzunluğu genişliğinden
 :::
 
 ::: exercise exr:cs-frame {level=2}
-20 cm'ye 30 cm boyutlarındaki bir fotoğrafa, dört kenarında da genişliği aynı $x$ cm olan bir çerçeve takılıyor. Çerçeveli fotoğrafın alanı fotoğrafın alanının iki katıdır. $x$ değerini bulun.
+20 cm × 30 cm boyutlarındaki bir fotoğrafa, dört kenarında da genişliği aynı $x$ cm olan bir çerçeve takılıyor. Çerçeveli fotoğrafın alanı fotoğrafın alanının iki katıdır. $x$ değerini bulun.
 :::
 
 ::: exercise exr:cs-positive {level=2}
@@ -119,7 +119,7 @@ $p$ ve $q$ sayılar olsun.
 ::: exercise exr:cs-quartic {level=3}
 (a) $x^4 + x^2 + 1 = \left(x^2 + 1\right)^2 - x^2$ eşitliğini gösterin.
 
-(b) $x^4 + x^2 + 1$ ifadesini tam sayı katsayılı iki ikinci dereceden çarpana ayırın.
+(b) $x^4 + x^2 + 1$ ifadesini tam sayı katsayılı, ikinci dereceden iki çarpana ayırın.
 
 (c) Aynı yolla $x^4 - 3x^2 + 9$ ifadesini çarpanlarına ayırın. ($\left(x^2 + 3\right)^2$ ile tam kareye tamamlayın.)
 
@@ -163,4 +163,4 @@ $r$, $x^2 + x - 1 = 0$ denkleminin pozitif kökü olsun.
 1. Neden $x$'in katsayısının karesini değil de katsayının yarısının karesini eklediğimizi bir arkadaşınıza açıklayın. Karolarla ya da kâğıtla yapılmış bir resim kullanın.
 2. Harezmî yalnızca pozitif çözümleri kabul ediyordu. Negatif bir kökün anlamlı olduğu bir problem ve anlamsız olduğu bir problem bulun.
 3. Çarpanlarına ayırmak ne zaman tam kareye tamamlamaktan daha hızlıdır? Çarpanlara ayırmanın daha hızlı olduğu bir denklem ve tam kareye tamamlamanın daha hızlı olduğu bir denklem bulun.
-4. Proje: Kâğıttan kenarı 3 cm olan bir kare, 3 cm'ye 4 cm boyutlarında iki şerit ve 3 cm'ye 2 cm boyutlarında dört şerit kesin. $x^2 + 8x = 33$ için Harezmî'nin şeklini iki yolla kurun ve köşeleri dolduran kareler kesin. $x = 3$ çözümünün neden doğru olduğunu kâğıtla açıklayın.
+4. Proje: Kâğıttan kenarı 3 cm olan bir kare, 3 cm × 4 cm boyutlarında iki şerit ve 3 cm × 2 cm boyutlarında dört şerit kesin. $x^2 + 8x = 33$ için Harezmî'nin şeklini iki yolla kurun ve köşeleri dolduran kareler kesin. $x = 3$ çözümünün neden doğru olduğunu kâğıtla açıklayın.

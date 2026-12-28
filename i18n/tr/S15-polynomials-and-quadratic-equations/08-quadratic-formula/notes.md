@@ -22,8 +22,8 @@ Bölüm 9, $y = ax^2 + bx + c$ grafiğini çizer. Kökler grafiğin $x$ ekseniyl
 
 $D < 0$ olduğunda gerçek kök yoktur. S23 cildi, $i^2 = -1$ olan yeni bir $i$ sayısı ekler. Bununla $\sqrt{D}$ her $D$ için anlam kazanır ve her ikinci dereceden denklemin kökleri vardır. Bu bölümün formülü o zaman hiçbir değişiklik olmadan işler.
 
-3\. ve 4. dereceden denklemlerin de formülleri vardır. Bu formüller on altıncı yüzyılda İtalya'da bulundu ve 1545'te Cardano tarafından basıldı [@oconnor1998]. Çok daha uzundurlar ve karekök ile küpkök gerektirirler. 5. ve daha yüksek dereceler için bu türden genel bir formül yoktur. Bu olgunun ispatı sonraki bir cilde aittir.
+3\. ve 4. dereceden denklemlerin de formülleri vardır. Bu formüller on altıncı yüzyılda İtalya'da bulundu ve 1545'te Cardano tarafından basıldı [@oconnor1998]. Çok daha uzundurlar ve karekök ile küpkök gerektirirler. 5. ve daha yüksek dereceler için bu türden genel bir formül yoktur. Bunun ispatı sonraki bir cilttedir.
 
 ## Başka kitaplar
 
-Gelfand ve Shen [@gelfand1993], formülü tam kareye tamamlama ile çıkarır ve diskriminantın durumlarını birçok problemle tartışır. Rusczyk [@rusczyk2007], @ex:qf-parameter içindeki gibi parametreli problemlerde diskriminantı kullanır. Jacobs [@jacobs1979], formülü tam kareye tamamlamadan sonra verir ve birçok sözel problemde kullanır. Dokuzuncu sınıf için Japon kitabı [@kodaira1992b] de formüle tam kareye tamamlamadan ulaşır.
+Gelfand ve Shen [@gelfand1993], formülü tam kareye tamamlama ile çıkarır ve diskriminantın durumlarını birçok problemle tartışır. Rusczyk [@rusczyk2007], @ex:qf-parameter içindeki gibi parametreli problemlerde diskriminantı kullanır. Jacobs [@jacobs1979], formülü tam kareye tamamlamadan sonra verir ve birçok sözel problemde kullanır. 9. sınıf için yazılmış Japon kitabı [@kodaira1992b] de formüle tam kareye tamamlamadan ulaşır.

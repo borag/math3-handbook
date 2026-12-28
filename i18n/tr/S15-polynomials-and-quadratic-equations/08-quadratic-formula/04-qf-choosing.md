@@ -79,7 +79,7 @@ Tersine, $r = \frac{-b + \sqrt{D}}{2a}$ rasyonel olsun. O zaman $\sqrt{D} = 2ar 
 
 (b) $2x^2 + 3x - 1 = 0$. $D = 9 + 8 = 17$, tam kare değildir. $\frac{-3 \pm \sqrt{17}}{4}$ kökleri rasyonel değildir.
 
-(c) $x^2 - 6x + 9 = 0$. $D = 0 = 0^2$. 3 çift katlı kökü rasyoneldir.
+(c) $x^2 - 6x + 9 = 0$. $D = 0 = 0^2$. Çift katlı kök olan 3 rasyoneldir.
 :::
 
 ## Çarpanlara ayırma testi
@@ -95,7 +95,7 @@ $m + n = b$ ve $mn = ac$ olsun. O zaman
 $$ D = b^2 - 4ac = (m + n)^2 - 4mn = m^2 - 2mn + n^2 = (m - n)^2. $$
 Demek ki $D$ bir tam karedir.
 
-Tersine, $d \ge 0$ bir tam sayı olmak üzere $D = d^2$ olsun. $b^2$ ve $d^2 = b^2 - 4ac$ sayıları 4'ün bir katı kadar farklıdır, bu yüzden ikisi de çifttir ya da ikisi de tektir. Çift sayının karesi çifttir, tek sayının karesi tektir. Dolayısıyla $b$ ve $d$ ikisi de çifttir ya da ikisi de tektir ve $b + d$ ile $b - d$ çifttir. Bu yüzden
+Tersine, $d \ge 0$ bir tam sayı olmak üzere $D = d^2$ olsun. $b^2$ ve $d^2 = b^2 - 4ac$ sayıları 4'ün bir katı kadar farklıdır, bu yüzden ikisi de çifttir ya da ikisi de tektir. Çift sayının karesi çifttir, tek sayının karesi tektir. Dolayısıyla $b$ ile $d$ sayılarının ya ikisi de çifttir ya da ikisi de tektir ve $b + d$ ile $b - d$ çifttir. Bu yüzden
 $$ m = \frac{b + d}{2} \quad\text{ve}\quad n = \frac{b - d}{2} $$
 tam sayılardır. Toplamları $b$, çarpımları $\frac{b^2 - d^2}{4} = \frac{4ac}{4} = ac$'dir.
 :::
@@ -112,7 +112,7 @@ $$ 12x^2 + 16x - 9x - 12 = 4x(3x + 4) - 3(3x + 4) = (3x + 4)(4x - 3). $$
 Çarpımı $-144$ olan ikililerin listesinde, ilk sayısı pozitif olan 15 ikili vardır. Diskriminant doğru olanı hemen buldu.
 
 ::: pitfall pit:qf-perfect-square-integer
-Test, tam sayı katsayılar içindir. $x^2 - \frac{1}{4} = 0$ denkleminin $D = 1$'dir ve rasyonel kökleri $\pm\frac{1}{2}$'dir. Ama $x^2 - 2\sqrt{2}\,x + 1 = 0$ denkleminde $D = 8 - 4 = 4 = 2^2$'dir ve $\sqrt{2} \pm 1$ kökleri rasyonel değildir. Testi kullanmadan önce katsayıları tam sayı yapın.
+Test, tam sayı katsayılar içindir. $x^2 - \frac{1}{4} = 0$ denkleminde $D = 1$'dir ve rasyonel kökleri $\pm\frac{1}{2}$'dir. Ama $x^2 - 2\sqrt{2}\,x + 1 = 0$ denkleminde $D = 8 - 4 = 4 = 2^2$'dir ve $\sqrt{2} \pm 1$ kökleri rasyonel değildir. Testi kullanmadan önce katsayıları tam sayı yapın.
 :::
 
 ::: check chk:qf-choosing

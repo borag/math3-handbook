@@ -12,7 +12,7 @@ Bölüm 1'de fonksiyon bir makinedir: bir sayı girer, bir sayı çıkar. İki m
 Arka arkaya iki makine. $f$ makinesi 3 ekler, $g$ makinesi karesini alır. 2 girdisi önce $f(2) = 5$ olur, sonra $g(5) = 25$ olur. Bütün dizi, $x \mapsto (x + 3)^2$ kuralına sahip tek bir makinedir.
 :::
 
-Bütün dizi yine bir makinedir: 2'yi 25'e, $x$'i $(x + 3)^2$'ye götürür. Bu yeni fonksiyon, ikisinin bileşkesidir. Bileşke, eski fonksiyonlardan yeni fonksiyonlar kurmanın en yaygın yoludur. Bölüm 2'nin hareketleri bileşkedir, $\sqrt{x^2 - 4}$ formülü bir bileşkedir ve S15'teki iki kareli denklemde yapılan $u = x^2$ yerine koyması da öyledir.
+Bütün dizi yine bir makinedir: 2'yi 25'e, $x$'i $(x + 3)^2$'ye götürür. Bu yeni fonksiyon, ikisinin bileşkesidir. Bileşke, eski fonksiyonlardan yeni fonksiyonlar kurmanın en yaygın yoludur. Bölüm 2'nin hareketleri bileşkedir, $\sqrt{x^2 - 4}$ formülü bir bileşkedir ve S15'teki $ax^4 + bx^2 + c = 0$ biçimindeki denklemde yapılan $u = x^2$ yerine koyması da öyledir.
 
 Bu bölümde bileşkeyi tanımlıyor ve onunla hesap yapmayı öğreniyoruz. Makinelerin sırası önemlidir ve dizinin tanım kümesi dikkat ister. Fonksiyonları daha basit makinelere ayırıyoruz ve bunu denklem çözmek için kullanıyoruz. Sonunda tek bir makineyi tekrar tekrar çalıştırıyor ve çıktılarının nereye gittiğini izliyoruz.
 
@@ -32,4 +32,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 1'den fonksiyonlar, tanım kümeleri ve görüntü kümeleri (@def:dom-function, @def:dom-natural, @prop:dom-quadratic-range) gerekir. Bölüm 2'den birleşik hareket (@thm:tr-combined) gerekir. Bölüm 4'ten mutlak değer (@prop:abs-cases) gerekir. S15'ten bir sayının karesinin kökü (@prop:surd-sqrt-square) ve iki kareli denklemler (@def:qf-biquadratic) gerekir.
+Bölüm 1'den fonksiyonlar, tanım kümeleri ve görüntü kümeleri (@def:dom-function, @def:dom-natural, @prop:dom-quadratic-range) gerekir. Bölüm 2'den birleşik hareket (@thm:tr-combined) gerekir. Bölüm 4'ten mutlak değer (@prop:abs-cases) gerekir. S15'ten bir sayının karesinin kökü (@prop:surd-sqrt-square) ve $ax^4 + bx^2 + c = 0$ biçimindeki denklemler (@def:qf-biquadratic) gerekir.

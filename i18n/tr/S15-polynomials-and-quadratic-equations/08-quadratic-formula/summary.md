@@ -15,7 +15,7 @@ reviewed_by: ""
 7. Orta katsayı çift olduğunda, yani $b = 2b'$ için indirgenmiş diskriminant $D' = b'^2 - ac = \frac{D}{4}$ olur ve kökler $x = \frac{-b' \pm \sqrt{D'}}{a}$ biçimindedir.
 8. Hesaplamadan önce denkleme bakın: $b = 0$ ya da $c = 0$ ise veya kolay bir çarpanlara ayırma varsa, formülden daha hızlı bir yol bulursunuz.
 9. Katsayılar tam sayı olduğunda, kökler ancak ve ancak $D$ bir tam kare ise rasyoneldir. Bölüm 5'teki ayırma yöntemi de tam o zaman bir çift bulur, bu çift $\frac{b \pm \sqrt{D}}{2}$ sayılarıdır.
-10. $ax^4 + bx^2 + c = 0$ biçimindeki bir iki kareli denklem, $t = x^2$ ile ikinci dereceden bir denkleme dönüşür. $t > 0$ olan her kök $\pm\sqrt{t}$ biçiminde iki kök verir, $t = 0$ bir kök verir, $t < 0$ ise kök vermez.
+10. $ax^4 + bx^2 + c = 0$ biçimindeki bir denklem, $t = x^2$ ile ikinci dereceden bir denkleme dönüşür. $t > 0$ olan her kök $\pm\sqrt{t}$ biçiminde iki kök verir, $t = 0$ bir kök verir, $t < 0$ ise kök vermez.
 11. Paydalardan kurtulmak, paydayı 0 yapan kökler ekleyebilir. Karesini almak da $A = -B$ denkleminin köklerini ekleyebilir. Önce yasak değerleri yazın ve her adayı kontrol edin.
 
 ## Semboller
