@@ -7986,12 +7986,14 @@
   term:
     en: co-Yoneda lemma
     vi: bổ đề đối Yoneda
+    tr: ko-Yoneda lemması
   home: F14/08-coends-day-convolution/03-cody-co-yoneda
   prerequisites: [yoneda-lemma, coend]
 - id: tensor-product-of-functors
   term:
     en: tensor product of functors
     vi: tích tensor của các hàm tử
+    tr: funktörlerin tensör çarpımı
   forms:
     en: [tensor products of functors]
     vi: [các tích tensor của các hàm tử]
@@ -8001,6 +8003,7 @@
   term:
     en: profunctor
     vi: profunctor
+    tr: profunktör
   forms:
     en: [profunctors]
     vi: [các profunctor]
@@ -8011,6 +8014,7 @@
   term:
     en: Karoubi envelope
     vi: bao Karoubi
+    tr: Karoubi zarfı
   forms:
     en: [Karoubi envelopes]
     vi: [các bao Karoubi]
@@ -8021,6 +8025,7 @@
   term:
     en: Day convolution
     vi: tích chập Day
+    tr: Day evrişimi
   forms:
     en: [Day convolutions]
     vi: [các tích chập Day]
@@ -8082,6 +8087,7 @@
   term:
     en: monoidal signature
     vi: bộ ký hiệu monoidal
+    tr: monoidal imza
   forms:
     en: [monoidal signatures]
     vi: [các bộ ký hiệu monoidal]
@@ -8091,6 +8097,7 @@
   term:
     en: string diagram
     vi: biểu đồ dây
+    tr: ip diyagramı
   forms:
     en: [string diagrams]
     vi: [các biểu đồ dây]
@@ -8100,6 +8107,7 @@
   term:
     en: interchange move
     vi: bước hoán đổi
+    tr: yer değiştirme hamlesi
   forms:
     en: [interchange moves]
     vi: [các bước hoán đổi]
@@ -8109,6 +8117,7 @@
   term:
     en: progressive plane graph
     vi: đồ thị phẳng tiến
+    tr: ilerleyen düzlem çizgesi
   forms:
     en: [progressive plane graphs]
     vi: [các đồ thị phẳng tiến]
@@ -8118,6 +8127,7 @@
   term:
     en: module over a monoid object
     vi: môđun trên một vật vị nhóm
+    tr: monoid nesnesi üzerinde modül
   forms:
     en: [modules over a monoid object]
     vi: [các môđun trên một vật vị nhóm]
@@ -8128,6 +8138,7 @@
   term:
     en: comonoid object
     vi: vật đối vị nhóm
+    tr: komonoid nesnesi
   forms:
     en: [comonoid objects]
     vi: [các vật đối vị nhóm]
@@ -8138,6 +8149,7 @@
   term:
     en: coalgebra
     vi: đối đại số
+    tr: kocebir
   forms:
     en: [coalgebras]
     vi: [các đối đại số]
@@ -8148,6 +8160,7 @@
   term:
     en: Sweedler notation
     vi: ký hiệu Sweedler
+    tr: Sweedler gösterimi
   forms:
     en: [Sweedler's notation]
     vi: [các ký hiệu Sweedler]
@@ -8157,6 +8170,7 @@
   term:
     en: convolution of linear maps
     vi: tích chập của các ánh xạ tuyến tính
+    tr: doğrusal dönüşümlerin evrişimi
   forms:
     en: [convolutions of linear maps]
     vi: [các tích chập của các ánh xạ tuyến tính]
@@ -8166,6 +8180,7 @@
   term:
     en: group-like element
     vi: phần tử kiểu nhóm
+    tr: grup benzeri eleman
   forms:
     en: [group-like elements]
     vi: [các phần tử kiểu nhóm]
@@ -8176,6 +8191,7 @@
   term:
     en: bialgebra
     vi: song đại số
+    tr: bicebir
   forms:
     en: [bialgebras]
     vi: [các song đại số]
@@ -8186,9 +8202,11 @@
   term:
     en: primitive element of a coalgebra
     vi: phần tử nguyên thủy của đối đại số
+    tr: kocebirin ilkel elemanı
   forms:
     en: [primitive elements of a coalgebra]
     vi: [các phần tử nguyên thủy của đối đại số]
+    tr: [bicebirin ilkel elemanı]
   home: F14/04-hopf-algebras/04-hpfm-bialgebras
   prerequisites: [coalgebra, grouplike-element]
   mathlib: Bialgebra.IsPrimitiveElem
@@ -8196,6 +8214,7 @@
   term:
     en: Hopf algebra
     vi: đại số Hopf
+    tr: Hopf cebiri
   forms:
     en: [Hopf algebras]
     vi: [các đại số Hopf]
@@ -8206,9 +8225,11 @@
   term:
     en: antipode of a Hopf algebra
     vi: ánh xạ đối cực của đại số Hopf
+    tr: Hopf cebirinin antipodu
   forms:
     en: [antipodes of Hopf algebras]
     vi: [các ánh xạ đối cực của đại số Hopf]
+    tr: [antipot]
   home: F14/04-hopf-algebras/05-hpfm-antipode
   prerequisites: [bialgebra, convolution-of-linear-maps]
   mathlib: HopfAlgebra.antipode
@@ -8216,6 +8237,7 @@
   term:
     en: Hopf monoid
     vi: vị nhóm Hopf
+    tr: Hopf monoidi
   forms:
     en: [Hopf monoids]
     vi: [các vị nhóm Hopf]
@@ -8226,6 +8248,7 @@
   term:
     en: Taft algebra
     vi: đại số Taft
+    tr: Taft cebiri
   forms:
     en: [Taft algebras, Taft's algebra]
     vi: [các đại số Taft]
@@ -8235,6 +8258,7 @@
   term:
     en: Frobenius algebra
     vi: đại số Frobenius
+    tr: Frobenius cebiri
   forms:
     en: [Frobenius algebras]
     vi: [các đại số Frobenius]
@@ -8244,6 +8268,7 @@
   term:
     en: Yang-Baxter equation
     vi: phương trình Yang-Baxter
+    tr: Yang-Baxter denklemi
   forms:
     en: [Yang-Baxter equations]
     vi: [các phương trình Yang-Baxter]
@@ -8254,6 +8279,7 @@
   term:
     en: braided monoidal functor
     vi: hàm tử monoidal bện
+    tr: örgülü monoidal funktör
   forms:
     en: [braided monoidal functors]
     vi: [các hàm tử monoidal bện]
@@ -8264,6 +8290,7 @@
   term:
     en: bicharacter
     vi: song đặc trưng
+    tr: bikarakter
   forms:
     en: [bicharacters, bicharacter of an abelian group]
     vi: [các song đặc trưng, song đặc trưng của nhóm abel]
@@ -8273,6 +8300,7 @@
   term:
     en: braid group
     vi: nhóm bện
+    tr: örgü grubu
   forms:
     en: [braid groups]
     vi: [các nhóm bện]
@@ -8282,6 +8310,7 @@
   term:
     en: braid category
     vi: phạm trù các bện
+    tr: örgü kategorisi
   forms:
     en: [braid categories]
     vi: [các phạm trù các bện]
@@ -8291,6 +8320,7 @@
   term:
     en: super vector space
     vi: siêu không gian vectơ
+    tr: süper vektör uzayı
   forms:
     en: [super vector spaces]
     vi: [các siêu không gian vectơ]
@@ -8300,6 +8330,7 @@
   term:
     en: commutative monoid object
     vi: vật vị nhóm giao hoán
+    tr: değişmeli monoid nesnesi
   forms:
     en: [commutative monoid objects]
     vi: [các vật vị nhóm giao hoán]
@@ -8310,6 +8341,7 @@
   term:
     en: Markov category
     vi: phạm trù Markov
+    tr: Markov kategorisi
   forms:
     en: [Markov categories]
     vi: [các phạm trù Markov]
@@ -8320,6 +8352,7 @@
   term:
     en: Drinfeld center
     vi: tâm Drinfeld
+    tr: Drinfeld merkezi
   forms:
     en: [Drinfeld centers]
     vi: [các tâm Drinfeld]
@@ -8330,6 +8363,7 @@
   term:
     en: dual object
     vi: vật đối ngẫu
+    tr: dual nesne
   forms:
     en: [dual objects]
     vi: [các vật đối ngẫu]
@@ -8340,6 +8374,7 @@
   term:
     en: rigid category
     vi: phạm trù cứng
+    tr: rijit kategori
   forms:
     en: [rigid categories]
     vi: [các phạm trù cứng]
@@ -8350,6 +8385,7 @@
   term:
     en: invertible object
     vi: vật khả nghịch
+    tr: tersinir nesne
   forms:
     en: [invertible objects]
     vi: [các vật khả nghịch]
@@ -8359,6 +8395,7 @@
   term:
     en: tensor category
     vi: phạm trù tensor
+    tr: tensör kategorisi
   forms:
     en: [tensor categories]
     vi: [các phạm trù tensor]
@@ -8368,6 +8405,7 @@
   term:
     en: compact closed category
     vi: phạm trù đóng compact
+    tr: kompakt kapalı kategori
   forms:
     en: [compact closed categories]
     vi: [các phạm trù đóng compact]
@@ -8377,6 +8415,7 @@
   term:
     en: pivotal category
     vi: phạm trù pivotal
+    tr: pivotal kategori
   forms:
     en: [pivotal categories]
     vi: [các phạm trù pivotal]
@@ -8386,6 +8425,7 @@
   term:
     en: categorical trace
     vi: vết phạm trù
+    tr: kategorik iz
   forms:
     en: [categorical traces]
     vi: [các vết phạm trù]
@@ -8395,6 +8435,7 @@
   term:
     en: categorical dimension
     vi: số chiều phạm trù
+    tr: kategorik boyut
   forms:
     en: [categorical dimensions]
     vi: [các số chiều phạm trù]
@@ -8404,6 +8445,7 @@
   term:
     en: spherical category
     vi: phạm trù cầu
+    tr: küresel kategori
   forms:
     en: [spherical categories]
     vi: [các phạm trù cầu]
@@ -8413,6 +8455,7 @@
   term:
     en: Temperley-Lieb category
     vi: phạm trù Temperley-Lieb
+    tr: Temperley-Lieb kategorisi
   forms:
     en: [Temperley-Lieb categories]
     vi: [các phạm trù Temperley-Lieb]
@@ -8422,6 +8465,7 @@
   term:
     en: enriched category
     vi: phạm trù làm giàu
+    tr: zenginleştirilmiş kategori
   forms:
     en: [enriched categories]
     vi: [các phạm trù làm giàu]
@@ -8432,6 +8476,7 @@
   term:
     en: enriched functor
     vi: hàm tử làm giàu
+    tr: zenginleştirilmiş funktör
   forms:
     en: [enriched functors]
     vi: [các hàm tử làm giàu]
@@ -8442,6 +8487,7 @@
   term:
     en: enriched natural transformation
     vi: phép biến đổi tự nhiên làm giàu
+    tr: zenginleştirilmiş doğal dönüşüm
   forms:
     en: [enriched natural transformations]
     vi: [các phép biến đổi tự nhiên làm giàu]
@@ -8451,6 +8497,7 @@
   term:
     en: Lawvere metric space
     vi: không gian mêtric Lawvere
+    tr: Lawvere metrik uzayı
   forms:
     en: [Lawvere metric spaces]
     vi: [các không gian mêtric Lawvere]
@@ -8460,6 +8507,7 @@
   term:
     en: change of enrichment
     vi: phép đổi phạm trù làm giàu
+    tr: zenginleştirme değişimi
   home: F14/07-enriched-categories/04-enrc-base
   prerequisites: [enriched-category, monoidal-functor]
   mathlib: CategoryTheory.TransportEnrichment
@@ -8467,6 +8515,7 @@
   term:
     en: tensored category
     vi: phạm trù có tensor
+    tr: tensörlü kategori
   forms:
     en: [tensored categories]
     vi: [các phạm trù có tensor]
@@ -8476,6 +8525,7 @@
   term:
     en: cotensored category
     vi: phạm trù có đối tensor
+    tr: kotensörlü kategori
   forms:
     en: [cotensored categories]
     vi: [các phạm trù có đối tensor]
@@ -8485,6 +8535,7 @@
   term:
     en: weighted limit
     vi: giới hạn có trọng
+    tr: ağırlıklı limit
   forms:
     en: [weighted limits]
     vi: [các giới hạn có trọng]
@@ -8494,6 +8545,7 @@
   term:
     en: Cauchy complete category
     vi: phạm trù đầy đủ Cauchy
+    tr: Cauchy tam kategori
   forms:
     en: [Cauchy complete categories]
     vi: [các phạm trù đầy đủ Cauchy]
@@ -8503,6 +8555,7 @@
   term:
     en: comodule
     vi: đối môđun
+    tr: komodül
   forms:
     en: [comodules]
     vi: [các đối môđun]
@@ -8512,6 +8565,7 @@
   term:
     en: subcoalgebra
     vi: đối đại số con
+    tr: alt kocebir
   forms:
     en: [subcoalgebras]
     vi: [các đối đại số con]
@@ -8521,12 +8575,14 @@
   term:
     en: fundamental theorem of coalgebras
     vi: định lý cơ bản về đối đại số
+    tr: kocebirlerin temel teoremi
   home: F14/09-representation-categories/03-rphf-comodules
   prerequisites: [comodule, subcoalgebra]
 - id: representation-ring
   term:
     en: representation ring
     vi: vành biểu diễn
+    tr: temsil halkası
   forms:
     en: [representation rings]
     vi: [các vành biểu diễn]
@@ -8536,6 +8592,7 @@
   term:
     en: Hopf module
     vi: môđun Hopf
+    tr: Hopf modülü
   forms:
     en: [Hopf modules]
     vi: [các môđun Hopf]
@@ -8545,6 +8602,7 @@
   term:
     en: integral in a Hopf algebra
     vi: tích phân trong đại số Hopf
+    tr: Hopf cebirinde integral
   forms:
     en: [integrals in a Hopf algebra]
     vi: [các tích phân trong đại số Hopf]
@@ -8554,6 +8612,7 @@
   term:
     en: quasitriangular Hopf algebra
     vi: đại số Hopf tựa tam giác
+    tr: yarı üçgensel Hopf cebiri
   forms:
     en: [quasitriangular Hopf algebras]
     vi: [các đại số Hopf tựa tam giác]
@@ -8563,6 +8622,7 @@
   term:
     en: universal R-matrix
     vi: R-ma trận phổ dụng
+    tr: evrensel R-matrisi
   forms:
     en: [universal R-matrices]
     vi: [các R-ma trận phổ dụng]
@@ -8572,6 +8632,7 @@
   term:
     en: tensor automorphism
     vi: tự đẳng cấu tensor
+    tr: tensör otomorfizması
   forms:
     en: [tensor automorphisms]
     vi: [các tự đẳng cấu tensor]
@@ -8581,6 +8642,7 @@
   term:
     en: Tannaka reconstruction
     vi: phép dựng lại Tannaka
+    tr: Tannaka geri kurması
   forms:
     en: [Tannaka reconstructions]
     vi: [các phép dựng lại Tannaka]
@@ -8590,6 +8652,7 @@
   term:
     en: fibre functor
     vi: hàm tử thớ
+    tr: lif funktörü
   forms:
     en: [fibre functors]
     vi: [các hàm tử thớ]
@@ -8639,6 +8702,7 @@
   term:
     en: affine group scheme
     vi: lược đồ nhóm afin
+    tr: afin grup şeması
   forms:
     en: [affine group schemes]
     vi: [các lược đồ nhóm afin]
@@ -8648,6 +8712,7 @@
   term:
     en: diagonalizable group scheme
     vi: lược đồ nhóm chéo hóa được
+    tr: köşegenleştirilebilir grup şeması
   forms:
     en: [diagonalizable group schemes]
     vi: [các lược đồ nhóm chéo hóa được]
@@ -8657,6 +8722,7 @@
   term:
     en: neutral Tannakian category
     vi: phạm trù Tannaka trung hòa
+    tr: nötr Tannaka kategorisi
   forms:
     en: [neutral Tannakian categories]
     vi: [các phạm trù Tannaka trung hòa]
@@ -8666,6 +8732,7 @@
   term:
     en: tensor generator
     vi: vật sinh tensor
+    tr: tensör üreteci
   forms:
     en: [tensor generators]
     vi: [các vật sinh tensor]
@@ -8675,6 +8742,7 @@
   term:
     en: Tannakian category
     vi: phạm trù Tannaka
+    tr: Tannaka kategorisi
   forms:
     en: [Tannakian categories]
     vi: [các phạm trù Tannaka]
@@ -8684,6 +8752,7 @@
   term:
     en: Schur functor
     vi: hàm tử Schur
+    tr: Schur funktörü
   forms:
     en: [Schur functors]
     vi: [các hàm tử Schur]
@@ -8693,12 +8762,14 @@
   term:
     en: moderate growth
     vi: tăng trưởng vừa phải
+    tr: ılımlı büyüme
   home: F14/12-deligne-theorem/04-dlgn-growth
   prerequisites: [tensor-category]
 - id: affine-super-group-scheme
   term:
     en: affine super group scheme
     vi: siêu lược đồ nhóm afin
+    tr: afin süper grup şeması
   forms:
     en: [affine super group schemes]
     vi: [các siêu lược đồ nhóm afin]
@@ -8708,6 +8779,7 @@
   term:
     en: Deligne category
     vi: phạm trù Deligne
+    tr: Deligne kategorisi
   forms:
     en: [Deligne categories]
     vi: [các phạm trù Deligne]
@@ -8717,6 +8789,7 @@
   term:
     en: tensor ideal
     vi: iđêan tensor
+    tr: tensör ideali
   forms:
     en: [tensor ideals]
     vi: [các iđêan tensor]
@@ -8726,6 +8799,7 @@
   term:
     en: negligible morphism
     vi: cấu xạ không đáng kể
+    tr: ihmal edilebilir morfizma
   forms:
     en: [negligible morphisms]
     vi: [các cấu xạ không đáng kể]
@@ -8735,6 +8809,7 @@
   term:
     en: semisimplification
     vi: phép nửa đơn hóa
+    tr: yarı basitleştirme
   forms:
     en: [semisimplifications]
     vi: [các phép nửa đơn hóa]
@@ -8744,6 +8819,7 @@
   term:
     en: Verlinde category
     vi: phạm trù Verlinde
+    tr: Verlinde kategorisi
   forms:
     en: [Verlinde categories]
     vi: [các phạm trù Verlinde]
