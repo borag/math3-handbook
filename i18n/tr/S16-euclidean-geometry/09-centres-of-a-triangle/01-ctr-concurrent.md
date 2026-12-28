@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İki farklı doğru en çok bir noktada kesişir (@thm:prf-lines-meet-once). Paralel değillerse tek bir noktada kesişirler. Üç doğruda daha çok durum vardır. Üç doğru birbirine paralel olabilir ya da ikisi paralel olup üçüncüsü ikisini de kesebilir. Hiçbir ikisi paralel değilse her ikili kesişir ve üç kesişme noktası üç farklı nokta olabilir ya da tek bir nokta olabilir.
+İki farklı doğru en çok bir noktada kesişir (@thm:prf-lines-meet-once). Paralel değillerse tek bir noktada kesişirler. Üç doğruda daha çok durum vardır. Üç doğru birbirine paralel olabilir ya da ikisi paralel olup üçüncüsü ikisini de kesebilir. Bu doğrulardan hiçbiri diğerlerine paralel değilse doğrular ikişer ikişer kesişir ve kesişme noktaları üç farklı nokta ya da tek bir nokta olabilir.
 
 ::: definition def:ctr-concurrent (Noktadaş doğrular)
 Üç ya da daha fazla doğrunun hepsinin üzerinde bulunduğu bir nokta varsa bu doğrular **noktadaş**tır.
@@ -65,7 +65,7 @@ Son iddia için, $D$ noktası $AB$ doğrusunun $C$'yi içeren tarafındadır (@l
 :::
 
 ::: check chk:ctr-concurrent
-1. Üç doğru veriliyor ve hiçbir ikisi paralel değil. İki doğrunun üzerinde bulunan kaç nokta olabilir?
+1. Üç doğru veriliyor ve hiçbiri diğerlerine paralel değil. Bu doğrulardan en az ikisinin üzerinde bulunan kaç nokta olabilir?
 2. @rem:ctr-method içinde, $\ell$ ile $m$ üzerindeki $P$ noktasının $n$ üzerinde olduğunu yalnızca bir çizimde göstermek neden yetmez?
 3. $ABC$ üçgeninde $E$, $AB$'nin orta noktası ve $D$, $AC$'nin orta noktasıdır. $BD$ ve $CE$ doğru parçaları neden kesişir?
 4. Hilbert sisteminde Pasch'ın ifadesi bir aksiyomdur. Bölüm 1 onu bu kitabın hangi aksiyomundan ispatladı?

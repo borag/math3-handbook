@@ -43,7 +43,7 @@ reviewed_by: ""
 | 1. $P \ne Q$ noktaları hem $\ell$ hem $m$ üzerinde olsun | olmayana ergi için varsayım |
 | 2. $\ell$ ve $m$ ikisi de $P$ ve $Q$'yu içerir | 1 |
 | 3. $\ell = m$ | 2 ve Aksiyom 1 (a) |
-| 4. Bu veriyle çelişir, bu yüzden varsayım yanlıştır | 3 ve $\ell \ne m$ verilmiştir |
+| 4. Bu, verilenle çelişir; bu yüzden varsayım yanlıştır | 3 ve $\ell \ne m$ verilmiştir |
 
 3. Dik açının iki komşusu onunla komşu bütünler açı oluşturur, bu yüzden her biri $180^\circ - 90^\circ = 90^\circ$'dir. Dördüncü açı dik açının ters açısıdır, bu yüzden @thm:prf-vertical-angles gereğince $90^\circ$'dir.
 :::
@@ -130,7 +130,7 @@ $P$, $\angle AOC$'nin iç bölgesindedir, bu yüzden Aksiyom 4 (c) gereğince $\
 :::
 
 ::: solution exr:prf-find-error
-Hatalı olan adım 1'dir. Teoremin hükmünü söyler ve gerekçesi de yanlıştır: $N$'nin orta nokta olması $AN = \frac{1}{2}AM$ verir, $\frac{1}{4}AB$ vermez. Bu, @pit:prf-circular içindeki gibi döngüsel bir akıl yürütmedir. Adım 1'i çıkarın, 2'den 4'e kadar olan adımlar doğru bir ispattır.
+1\. adım hatalıdır. Teoremin hükmünü söyler ve gerekçesi de yanlıştır: $N$'nin orta nokta olması $AN = \frac{1}{2}AM$ verir, $\frac{1}{4}AB$ vermez. Bu, @pit:prf-circular içindeki gibi döngüsel bir akıl yürütmedir. 1. adımı çıkarın; 2., 3. ve 4. adımlar doğru bir ispattır.
 :::
 
 ::: solution exr:prf-pattern-fails
@@ -158,7 +158,7 @@ $AB$ doğrusu üzerine $A$ 0'da ve $B$ $b > 0$'da olacak şekilde bir cetvel koy
 :::
 
 ::: hint exr:prf-four-point-model
-\(b) şıkkında noktadan geçen doğruları sıralayın. Noktadan geçen bir doğru, ikinci noktası verilen doğru üzerinde değilse verilen doğruyu kesmez.
+\(b) maddesinde noktadan geçen doğruları sıralayın. Noktadan geçen bir doğru, ikinci noktası verilen doğru üzerinde değilse verilen doğruyu kesmez.
 :::
 
 ::: solution exr:prf-four-point-model
@@ -172,7 +172,7 @@ Varlık için Aksiyom 4 (b)'yi $\frac{1}{2}\angle AOB$ sayısıyla kullanın. Te
 :::
 
 ::: solution exr:prf-bisector-unique
-Bir açıortay vardır. Aksiyom 4 (b) gereğince, $D$ noktası $OA$ doğrusunun $B$'yi içeren tarafında olan ve $\angle AOD = \frac{1}{2}\angle AOB$ sağlayan bir $OD$ ışını vardır. $\angle AOD < \angle AOB$ olduğundan, verilen olgu gereğince $D$ noktası $\angle AOB$'nin iç bölgesindedir. Aksiyom 4 (c) gereğince $\angle DOB = \angle AOB - \angle AOD = \frac{1}{2}\angle AOB = \angle AOD$.
+Bir açıortay vardır. Aksiyom 4 (b) gereğince, $D$ noktası $OA$ doğrusunun $B$'yi içeren tarafında olan ve $\angle AOD = \frac{1}{2}\angle AOB$ sağlayan bir $OD$ ışını vardır. $\angle AOD < \angle AOB$ olduğundan, verilen bilgi gereğince $D$ noktası $\angle AOB$'nin iç bölgesindedir. Aksiyom 4 (c) gereğince $\angle DOB = \angle AOB - \angle AOD = \frac{1}{2}\angle AOB = \angle AOD$.
 
 Yalnızca bir tane vardır. $OE$ bir açıortay olsun. O zaman $E$ iç bölgededir, bu yüzden Aksiyom 4 (c) gereğince $\angle AOE + \angle EOB = \angle AOB$ ve iki parça eşittir, bu yüzden $\angle AOE = \frac{1}{2}\angle AOB$. Ayrıca $E$, $OA$'nın $B$'yi içeren tarafındadır. Aksiyom 4 (b) içindeki teklik gereğince $OE$ ve $OD$ ışınları aynıdır.
 :::

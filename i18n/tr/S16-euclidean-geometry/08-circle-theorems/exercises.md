@@ -27,7 +27,7 @@ Her ifadenin doğru mu yanlış mı olduğunu söyleyin. Yanlış bir ifade içi
 
 (c) Bir çemberin merkezi, kirişlerinin her birinin orta dikmesi üzerindedir.
 
-(d) Bir çevre açı, aynı yay üzerindeki merkez açının iki katıdır.
+(d) Bir çevre açı, aynı yayı gören merkez açının iki katıdır.
 
 (e) Her paralelkenar bir kirişler dörtgenidir.
 
@@ -35,7 +35,7 @@ Her ifadenin doğru mu yanlış mı olduğunu söyleyin. Yanlış bir ifade içi
 :::
 
 ::: exercise exr:cir-angle-numbers {level=1}
-$A$, $B$, $C$ ve $D$ merkezi $O$ olan bir çemberin noktalarıdır ve $C$ ile $D$, $AB$ doğrusunun zıt taraflarındadır.
+$A$, $B$, $C$ ve $D$ merkezi $O$ olan bir çemberin noktalarıdır ve $C$ ile $D$, $AB$ doğrusunun farklı taraflarındadır.
 
 (a) $\angle AOB = 84^\circ$ ve $C$, $O$'nun bulunduğu taraftaysa, $\angle ACB$ ve $\angle ADB$ açılarını bulun.
 
@@ -67,7 +67,7 @@ $P$'den çizilen teğetler, merkezi $O$ ve yarıçapı 6 olan çembere $A$ ve $B
 
 (a) $PA$'yı bulun.
 
-(b) $\angle APB = 74^\circ$ ise $\angle AOB$ açısını bulun.
+(b) $\angle APB \approx 73.7^\circ$ olduğuna göre $\angle AOB$ açısını yaklaşık olarak bulun.
 :::
 
 ::: exercise exr:cir-diameter-longest {level=2}

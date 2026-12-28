@@ -14,23 +14,23 @@ Bir $ABC$ üçgeni ve $BC$'ye paralel olan, $AB$ kenarını $D$'de, $AC$ kenarı
 
 ## Kesirler için ilk ispat
 
-$AD : DB = 2 : 3$ olsun. $AB$'yi 5 eşit parçaya bölün, öyle ki $D$ ikinci parçanın ucu olsun. Her bölme noktasından $BC$'ye paralel bir doğru çizin. Eşit kesişim parçaları teoremine (@thm:pgm-equal-intercepts) göre bu paraleller $AC$'yi de 5 eşit parçaya böler. $D$'den geçen paralel $DE$ doğrusudur, çünkü $D$'den $BC$'ye yalnızca bir paralel vardır (@def:pll-axiom-parallel). Yani $E$, $AC$ üzerinde ikinci parçanın ucudur ve $AE : EC = 2 : 3$ olur.
+$AD : DB = 2 : 3$ olsun. $AB$'yi 5 eşit parçaya bölün, $D$ ikinci parçanın ucu olur. Her bölme noktasından $BC$'ye paralel bir doğru çizin. Kesenler üzerindeki eşit parçalar teoremine (@thm:pgm-equal-intercepts) göre bu paraleller $AC$'yi de 5 eşit parçaya böler. $D$'den geçen paralel $DE$ doğrusudur, çünkü $D$'den $BC$'ye yalnızca bir paralel vardır (@def:pll-axiom-parallel). Yani $E$, $AC$ üzerinde ikinci parçanın ucudur ve $AE : EC = 2 : 3$ olur.
 
 Aynı düşünce, herhangi $m$ ve $n$ doğal sayıları için $AD : DB = m : n$ olduğunda da işe yarar: $AB$'yi $m + n$ eşit parçaya böleriz. Ama $AD : DB$ oranının bir kesir olması gerekmez. $AD$ bir karenin köşegeni, $DB$ de kenarı ise $AD : DB = \sqrt{2} : 1$ olur ve $\sqrt{2}$ bir kesir değildir. O zaman hem $AD$'ye hem $DB$'ye tam sayıda kez sığan bir parça yoktur ve bu yöntemde bölmek için kullanılacak bir parça kalmaz. Her oran için işe yarayan bir ispata ihtiyacımız var. Öklid alanlarla böyle bir ispat buldu.
 
 ## Üçgenlerin alanları
 
-$ABC$ üçgeninin alanını $\operatorname{area}(ABC)$ ile gösteririz. S7, Bölüm 7'den alan hakkında iki bilgiyi kullanırız. Bir üçgenin alanı, tabanı ile yüksekliğinin çarpımının yarısıdır. İki parçaya ayrılmış bir şeklin alanı, parçaların alanlarının toplamıdır. Bölüm 10 ikinci bilgiyi alanın bir aksiyomu olarak alır ve birincisini aksiyomlardan ispatlar. O ispat bu bölümü kullanmaz, bu yüzden formülü burada döngüye düşmeden kullanabiliriz.
+$ABC$ üçgeninin alanını $\operatorname{A}(ABC)$ ile gösteririz. S7, Bölüm 7'den alan hakkında iki bilgiyi kullanırız. Bir üçgenin alanı, tabanı ile yüksekliğinin çarpımının yarısıdır. İki parçaya ayrılmış bir şeklin alanı, parçaların alanlarının toplamıdır. Bölüm 10 ikinci bilgiyi alanın bir aksiyomu olarak alır ve birincisini aksiyomlardan ispatlar. O ispat bu bölümü kullanmaz, bu yüzden formülü burada döngüye düşmeden kullanabiliriz.
 
 İlk sonuç, yüksekliği aynı olan iki üçgeni karşılaştırır.
 
 ::: lemma lem:smr-same-height (Yüksekliği aynı olan üçgenler)
 $PQR$ ve $PQ'R'$ üçgenlerinin $QR$ ve $Q'R'$ tabanları bir $\ell$ doğrusu üzerindeyse ve $P$ noktası $\ell$ üzerinde değilse,
-$$ \frac{\operatorname{area}(PQR)}{\operatorname{area}(PQ'R')} = \frac{QR}{Q'R'} . $$
+$$ \frac{\operatorname{A}(PQR)}{\operatorname{A}(PQ'R')} = \frac{QR}{Q'R'} . $$
 :::
 
 ::: proof
-$h$, $P$'den $\ell$'ye olan uzaklık olsun. Bu uzaklık iki üçgenin de yüksekliğidir, bu yüzden $\operatorname{area}(PQR) = \tfrac{1}{2} \cdot QR \cdot h$ ve $\operatorname{area}(PQ'R') = \tfrac{1}{2} \cdot Q'R' \cdot h$ olur. Birinci eşitliği ikinciye bölün, $\tfrac{1}{2} h$ çarpanı sadeleşir.
+$h$, $P$'den $\ell$'ye olan uzaklık olsun. Bu uzaklık iki üçgenin de yüksekliğidir, bu yüzden $\operatorname{A}(PQR) = \tfrac{1}{2} \cdot QR \cdot h$ ve $\operatorname{A}(PQ'R') = \tfrac{1}{2} \cdot Q'R' \cdot h$ olur. Birinci eşitliği ikinciye bölün, $\tfrac{1}{2} h$ çarpanı sadeleşir.
 :::
 
 İkinci sonuç, S7'de üç eğik üçgenle gösterilen bilgidir: tabanı aynı olan ve tepeleri tabana paralel bir doğru üzerinde bulunan üçgenlerin alanları eşittir. Yükseklikler eşittir, çünkü tepelerden taban doğrusuna inen iki dikme ile iki paralel bir dikdörtgen oluşturur ve bir dikdörtgenin karşılıklı kenarları eşittir (@thm:pgm-properties).
@@ -44,11 +44,11 @@ $$ \frac{AD}{AB} = \frac{AE}{AC} \quad \text{ve} \quad \frac{AD}{DB} = \frac{AE}
 
 ::: proof
 $ADE$ ve $ABE$ üçgenlerine bakın. Tabanları $AD$ ve $AB$, $AB$ doğrusu üzerindedir ve ortak köşeleri $E$'dir, bu yüzden @lem:smr-same-height şunu verir:
-$$ \frac{\operatorname{area}(ADE)}{\operatorname{area}(ABE)} = \frac{AD}{AB} . $$
+$$ \frac{\operatorname{A}(ADE)}{\operatorname{A}(ABE)} = \frac{AD}{AB} . $$
 Aynı biçimde $ADE$ ve $ACD$ üçgenlerinin tabanları $AE$ ve $AC$, $AC$ doğrusu üzerindedir ve ortak köşeleri $D$'dir, bu yüzden
-$$ \frac{\operatorname{area}(ADE)}{\operatorname{area}(ACD)} = \frac{AE}{AC} . $$
+$$ \frac{\operatorname{A}(ADE)}{\operatorname{A}(ACD)} = \frac{AE}{AC} . $$
 Şimdi iki paydanın eşit olduğunu gösterelim. $DE$ doğru parçası $ABE$ üçgenini $ADE$ ve $BDE$ üçgenlerine, $ACD$ üçgenini de $ADE$ ve $CDE$ üçgenlerine ayırır. @fig:smr-intercept (b) içindeki $BDE$ ve $CDE$ üçgenlerinin tabanı aynı $DE$'dir ve tepeleri $B$ ile $C$, $DE$'ye paralel olan $BC$ doğrusu üzerindedir. Bu yüzden yükseklikleri ve alanları eşittir. O zaman
-$$ \operatorname{area}(ABE) = \operatorname{area}(ADE) + \operatorname{area}(BDE) = \operatorname{area}(ADE) + \operatorname{area}(CDE) = \operatorname{area}(ACD) . $$
+$$ \operatorname{A}(ABE) = \operatorname{A}(ADE) + \operatorname{A}(BDE) = \operatorname{A}(ADE) + \operatorname{A}(CDE) = \operatorname{A}(ACD) . $$
 İki kesrin payı da paydası da aynıdır, bu yüzden $AD / AB = AE / AC$ olur.
 
 İkinci eşitlik için $AB = AD + DB$ ve $AC = AE + EC$ yazın. Bu, $D$'nin $A$ ile $B$ arasında, $E$'nin de $A$ ile $C$ arasında olmasını kullanır. Birinci eşitliğin tersini alın: $(AD + DB)/AD = (AE + EC)/AE$, yani $1 + DB/AD = 1 + EC/AE$. 1'i çıkarın ve yine tersini alın.
@@ -86,7 +86,7 @@ $DE$, $BC$'ye paralel olan bir $ABC$ üçgeninde parçalar santimetre cinsinden 
 :::
 
 ::: pitfall pit:smr-wrong-ratio (Üçüncü kenar için yanlış oran)
-$AD = 4$, $DB = 6$ ve $BC = 15$ iken sık yapılan hata $DE / BC = AD / DB$ yazmaktır ve bu $DE = 10$ verir. Üçüncü kenar bütün kenarla gider: $DE / BC = AD / AB = 4 / 10$, yani $DE = 6$. $AD$ ve $DB$ parçaları yalnızca $AE$ ve $EC$ parçalarıyla bir oran verir. Hızlı bir kontrol: $DE$, $BC$'den kısa olmalıdır, çünkü küçük üçgen büyük üçgenin içindedir.
+$AD = 4$, $DB = 6$ ve $BC = 15$ iken sık yapılan hata $DE / BC = AD / DB$ yazmaktır ve bu $DE = 10$ verir. Üçüncü kenarın oranı, parçayla değil kenarın tamamıyla kurulur: $DE / BC = AD / AB = 4 / 10$, yani $DE = 6$. $AD$ ve $DB$ parçaları yalnızca $AE$ ve $EC$ parçalarıyla bir oran verir. Hızlı bir kontrol: $DE$, $BC$'den kısa olmalıdır, çünkü küçük üçgen büyük üçgenin içindedir.
 :::
 
 Paralel doğru $AB$ ve $AC$ doğrularını $B$ ile $C$'nin ötesinde kestiğinde de teorem geçerlidir. O zaman $BC$, $ADE$ üçgeninin $DE$ kenarına paraleldir ve teoremi bu üçgene uygularız. @exr:smr-x-shape, paralelin $A$'nın öbür tarafında olduğu durumu ele alır.

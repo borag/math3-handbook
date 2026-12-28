@@ -11,7 +11,7 @@ Her çokgen üçgenlere ayrılabilir ve çokgenin alanı bu üçgenlerin alanlar
 ## Dışbükey çokgenler
 
 ::: proposition prop:ara-convex (Dışbükey bir çokgenin alanı)
-$A_1 A_2 \dots A_n$ dışbükey bir çokgen olsun. $A_1$ köşesinden çizilen köşegenler çokgeni $A_1 A_2 A_3$, $A_1 A_3 A_4$, $\dots$, $A_1 A_{n-1} A_n$ üçgenlerine ayırır. Bu üçgenler çakışmaz (@fig:ara-polygon (a)) ve çokgenin alanı onların alanlarının toplamıdır.
+$A_1 A_2 \dots A_n$ dışbükey bir çokgen olsun. $A_1$ köşesinden çizilen köşegenler çokgeni $A_1 A_2 A_3$, $A_1 A_3 A_4$, $\dots$, $A_1 A_{n-1} A_n$ üçgenlerine ayırır. Bu üçgenler örtüşmez (@fig:ara-polygon (a)) ve çokgenin alanı onların alanlarının toplamıdır.
 :::
 
 ::: proof
@@ -32,7 +32,7 @@ Dışbükey bir çokgenin içindeki bir $O$ noktasının bütün kenarların do�
 Her $O A_k A_{k+1}$ üçgeninin tabanı $A_k A_{k+1}$, yüksekliği $r$'dir. $\tfrac12 \cdot A_k A_{k+1} \cdot r$ alanlarını bütün kenarlar üzerinden toplayın. Tabanların toplamı $p$'dir.
 :::
 
-Bölüm 9, her üçgenin böyle bir noktası olduğunu gösterir: iç teğet çemberin merkezi (@thm:ctr-incentre). Üçgen için formül, yarı çevre $s$ ile $\operatorname{area}(ABC) = rs$ biçimindedir (@sec:ctr-incentre). Her düzgün çokgenin de böyle bir noktası vardır: merkezi. Kenarı $a$ olan bir karede merkez için $r = \tfrac12 a$ olur ve formül $\tfrac12 \cdot 4a \cdot \tfrac12 a = a^2$ verir.
+Bölüm 9, her üçgenin böyle bir noktası olduğunu gösterir: iç teğet çemberin merkezi (@thm:ctr-incentre). Üçgen için formül, yarı çevre $s$ ile $\operatorname{A}(ABC) = rs$ biçimindedir (@sec:ctr-incentre). Her düzgün çokgenin de böyle bir noktası vardır: merkezi. Kenarı $a$ olan bir karede merkez için $r = \tfrac12 a$ olur ve formül $\tfrac12 \cdot 4a \cdot \tfrac12 a = a^2$ verir.
 
 ## İçe göçük yeri olan çokgenler
 

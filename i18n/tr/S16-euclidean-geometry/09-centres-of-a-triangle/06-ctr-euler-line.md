@@ -25,11 +25,11 @@ Eşkenar durum @ex:ctr-isosceles-centres ile verilmiştir. Şimdi $ABC$ eşkenar
 
 Cetvel aksiyomuna göre, $GO$ ışınının zıt ışını üzerinde $GH' = 2\,OG$ olan bir $H'$ noktası vardır. Yani $G$ noktası $O$ ile $H'$ arasındadır. $H'$ noktasının $A$ köşesinden inen yükseklik üzerinde olduğunu gösterelim.
 
-Önce $O$ noktasının $AD$ doğrusu üzerinde olmadığını varsayalım. O zaman $O \ne D$ olur ve $H' \ne A$ olur, çünkü aksi hâlde $OG$ doğrusu $AD$ doğrusu olurdu. $GAH'$ ve $GDO$ üçgenlerinde $G$ köşelerindeki açılar ters açılardır, bu yüzden eşittir. @thm:ctr-centroid ile $GA = 2\,GD$ olur ve $H'$ noktasının seçiminden $GH' = 2\,GO$ olur. Benzer üçgenler için KAK kuralına göre (@thm:smr-sas) $\triangle GDO \sim \triangle GAH'$ olur ve oran 2'dir. Yani $\angle GAH' = \angle GDO$ olur. $H'$ ve $O$ noktaları $AD$ doğrusunun zıt yanlarındadır, çünkü $OH'$ doğru parçası bu doğruyu $G$ noktasında keser. Demek ki bunlar, $AH'$ ve $DO$ doğrularının $AD$ keseniyle oluşturduğu eşit iç ters açılardır ve $AH' \parallel DO$ olur (@thm:pll-alternate-parallel). $DO$ doğrusu $BC$ doğrusuna diktir, bu yüzden $AH'$ de $BC$ doğrusuna diktir (@cor:pll-perp-to-parallel). Böylece $H'$ noktası $A$ köşesinden inen yükseklik üzerindedir.
+Önce $O$ noktasının $AD$ doğrusu üzerinde olmadığını varsayalım. O zaman $O \ne D$ olur ve $H' \ne A$ olur, çünkü aksi hâlde $OG$ doğrusu $AD$ doğrusu olurdu. $GAH'$ ve $GDO$ üçgenlerinde $G$ köşelerindeki açılar ters açılardır, bu yüzden eşittir. @thm:ctr-centroid gereği $GA = 2\,GD$ olur ve $H'$ noktasının seçiminden $GH' = 2\,GO$ olur. Benzer üçgenler için KAK kuralına göre (@thm:smr-sas) $\triangle GDO \sim \triangle GAH'$ olur ve oran 2'dir. Yani $\angle GAH' = \angle GDO$ olur. $H'$ ve $O$ noktaları $AD$ doğrusunun farklı taraflarındadır, çünkü $OH'$ doğru parçası bu doğruyu $G$ noktasında keser. Demek ki bunlar, $AH'$ ve $DO$ doğrularının $AD$ keseniyle oluşturduğu eşit iç ters açılardır ve $AH' \parallel DO$ olur (@thm:pll-alternate-parallel). $DO$ doğrusu $BC$ doğrusuna diktir, bu yüzden $AH'$ de $BC$ doğrusuna diktir (@cor:pll-perp-to-parallel). Böylece $H'$ noktası $A$ köşesinden inen yükseklik üzerindedir.
 
 Şimdi $O$ noktasının $AD$ doğrusu üzerinde olduğunu varsayalım. $O \ne D$ ise $AD$ doğrusu $OD$ doğrusudur ve bu doğru $BC$ doğrusuna diktir, bu yüzden $AD$ doğrusu $A$ köşesinden inen yüksekliktir. $H'$ noktası $OG$ doğrusu üzerindedir ve bu doğru $AD$ doğrusudur. $O = D$ ise $G$ noktası $D$ ile $H'$ arasındadır ve $GH' = 2\,GD = GA$ olur. $A$ noktası da $G$ noktasından $GD$ ışınının zıt ışını üzerinde $GA$ uzaklığındadır, bu yüzden $H' = A$ olur. İki durumda da $H'$ noktası $A$ köşesinden inen yükseklik üzerindedir.
 
-$B$ ve $C$ köşelerinden çıkan kenarortaylarla aynı akıl yürütme, $H'$ noktasının $B$ ve $C$ köşelerinden inen yükseklikler üzerinde de olduğunu gösterir. Böylece $H'$ noktası üç yüksekliğin hepsi üzerindedir ve @thm:ctr-orthocentre ile $H' = H$ olur. Demek ki $O$, $G$, $H$ tek bir doğru üzerindedir, $G$ noktası $O$ ile $H$ arasındadır ve $GH = 2\,OG$ olur.
+$B$ ve $C$ köşelerinden çıkan kenarortaylarla aynı akıl yürütme, $H'$ noktasının $B$ ve $C$ köşelerinden inen yükseklikler üzerinde de olduğunu gösterir. Böylece $H'$ noktası üç yüksekliğin hepsi üzerindedir ve @thm:ctr-orthocentre gereği $H' = H$ olur. Demek ki $O$, $G$, $H$ tek bir doğru üzerindedir, $G$ noktası $O$ ile $H$ arasındadır ve $GH = 2\,OG$ olur.
 :::
 
 ::: definition def:ctr-euler-line (Euler doğrusu)
@@ -51,7 +51,7 @@ Kenarların orta noktaları, yüksekliklerin ayakları ve $AH$, $BH$, $CH$ doğr
 :::
 
 ::: remark rem:ctr-nine-point (Dokuz nokta çemberi)
-Her üçgende yukarıdaki dokuz nokta tek bir çember üzerindedir. Bu çembere **dokuz nokta çemberi** denir. Merkezi $N$, Euler doğrusu üzerindeki $OH$ doğru parçasının orta noktasıdır ve yarıçapı $\tfrac{1}{2} R$, yani çevrel çemberin yarıçapının yarısıdır. @exr:ctr-nine-point sizi orta taban teoremiyle bir ispata götürür. 1822'de Karl Feuerbach bir olguyu daha ispatladı: dokuz nokta çemberi iç teğet çembere teğettir [@oconnor2010fe].
+Her üçgende yukarıdaki dokuz nokta tek bir çember üzerindedir. Bu çembere **dokuz nokta çemberi** denir. Merkezi $N$, Euler doğrusu üzerindeki $OH$ doğru parçasının orta noktasıdır ve yarıçapı $\tfrac{1}{2} R$, yani çevrel çemberin yarıçapının yarısıdır. @exr:ctr-nine-point sizi orta taban teoremiyle bir ispata götürür. 1822'de Karl Feuerbach bir sonuç daha ispatladı: dokuz nokta çemberi iç teğet çembere teğettir [@oconnor2010fe].
 :::
 
 ::: check chk:ctr-euler-line

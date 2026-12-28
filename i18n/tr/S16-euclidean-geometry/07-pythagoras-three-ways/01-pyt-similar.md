@@ -38,7 +38,7 @@ $$ a^2 + b^2 = p \cdot c + q \cdot c = (p + q) \cdot c = c \cdot c = c^2 . $$
 
 @ex:smr-altitude örneğinin hazırladığı ispat budur. İspat kısadır, çünkü zor işi Bölüm 6 yaptı: AA benzerlik kuralı, temel orantı teoremine dayanır. İspat, teoremden fazlasını da verir. $a^2 = pc$ ve $b^2 = qc$ eşitliklerini de verir ve iki küçük üçgenden üçüncü bir eşitlik çıkar.
 
-::: theorem thm:pyt-altitude (Hipotenüse inen yükseklik)
+::: theorem thm:pyt-altitude (Hipotenüse inen yükseklik: Öklid teoremi)
 $CH$, $ABC$ dik üçgeninin hipotenüse inen yüksekliği olsun ve $h = CH$, $p = BH$, $q = AH$ olsun. O zaman
 $$ h^2 = p \cdot q, \qquad a^2 = p \cdot c, \qquad b^2 = q \cdot c . $$
 :::
@@ -47,7 +47,7 @@ $$ h^2 = p \cdot q, \qquad a^2 = p \cdot c, \qquad b^2 = q \cdot c . $$
 Son iki eşitlik @thm:pyt-similar teoreminin ispatında vardır. İlki için $AHC$ ve $CHB$ küçük üçgenlerini karşılaştırın. İkisinin de $H$ köşesinde dik açısı vardır. $AHC$ dik üçgeninde $\angle ACH = 90^\circ - \angle A$ olur (@cor:pll-angle-facts). $ABC$ dik üçgeninde de $\angle B = 90^\circ - \angle A$ olur. Yani $\angle ACH = \angle CBH$ ve AA kuralına göre üçgenler $A \to C$, $H \to H$, $C \to B$ eşlemesiyle benzerdir. O zaman $AH / CH = CH / BH$, yani $h^2 = q \cdot p$.
 :::
 
-$h^2 = pq$ eşitliği, $h$'nin $p$ ile $q$'nun geometrik ortalaması olduğunu söyler. Aynı biçimde $a$, $p$ ile $c$'nin; $b$ de $q$ ile $c$'nin geometrik ortalamasıdır. Öklid, verilen iki $p$ ve $q$ uzunluğunun geometrik ortalamasını çizmek için birinci olguyu *Elemanlar*'ın VI. Kitabında kullanır [@heath1908]. Bu uzunlukları aynı doğru üzerinde arka arkaya koyun ve $H$ noktasındaki dikme üzerinde, $AB$'yi dik açıyla gören $C$ noktasını bulun. Bölüm 8, $C$'nin çapı $AB$ olan çember üzerinde olduğunu gösterir.
+$h^2 = pq$ eşitliği, $h$'nin $p$ ile $q$'nun geometrik ortalaması olduğunu söyler. Aynı biçimde $a$, $p$ ile $c$'nin; $b$ de $q$ ile $c$'nin geometrik ortalamasıdır. Öklid, verilen iki $p$ ve $q$ uzunluğunun geometrik ortalamasını çizmek için birinci eşitliği *Elemanlar*'ın VI. Kitabında kullanır [@heath1908]. Bu uzunlukları aynı doğru üzerinde arka arkaya koyun ve $H$ noktasındaki dikme üzerinde, $AB$'yi dik açıyla gören $C$ noktasını bulun. Bölüm 8, $C$'nin çapı $AB$ olan çember üzerinde olduğunu gösterir.
 
 ::: example ex:pyt-numbers (İki uzunluktan bütün uzunluklar)
 Bir dik üçgenin dik kenarları santimetre cinsinden $a = 15$ ve $b = 20$'dir. @thm:pyt-similar teoremine göre $c^2 = 225 + 400 = 625$, yani $c = 25$. @thm:pyt-altitude teoremine göre $p = a^2 / c = 225 / 25 = 9$ ve $q = b^2 / c = 400 / 25 = 16$. O zaman $h^2 = pq = 144$, yani $h = 12$. Alanlarla kontrol edin: dik kenarların çarpımının yarısı $\tfrac12 \cdot 15 \cdot 20 = 150$, hipotenüs çarpı yüksekliğin yarısı $\tfrac12 \cdot 25 \cdot 12 = 150$ eder. Genel olarak $ab = ch$ olur, çünkü ikisi de üçgenin alanının iki katıdır.
@@ -62,7 +62,7 @@ $a^2 + b^2 = c^2$ eşitliği, $c$ hipotenüs, yani dik açının karşısındaki
 :::
 
 ::: remark rem:pyt-parallel (Paralellik aksiyomu nerede devreye girer)
-Pisagor bağıntısının her ispatı paralellik aksiyomuna (@def:pll-axiom-parallel) ihtiyaç duyar. Yukarıdaki ispat onu, iç açılar toplamına ihtiyaç duyan AA kuralı üzerinden ve kesenler teoremi üzerinden kullanır. Aksiyom olmadan teorem yanlıştır. Bir kürenin yüzeyinde, büyük çemberleri doğru sayarak kuzey kutbunu ve ekvator üzerinde birbirinden ekvatorun dörtte biri kadar uzakta iki nokta alın. Bunların oluşturduğu üçgenin üç dik açısı ve üç eşit kenarı vardır, bu yüzden $a^2 + b^2 = 2c^2$ olur, $c^2$ değil. Bölüm 3, 1'den 5'e kadar aksiyomların iç açılar toplamını ispatlayamadığını gösterdi. Pisagor bağıntısını da ispatlayamazlar.
+Lisede Pisagor teoremi de denen Pisagor bağıntısının her ispatı paralellik aksiyomuna (@def:pll-axiom-parallel) ihtiyaç duyar. Yukarıdaki ispat onu, iç açılar toplamına ihtiyaç duyan AA kuralı üzerinden ve temel orantı teoremi üzerinden kullanır. Bu aksiyomun geçerli olmadığı hiperbolik geometride teorem yanlıştır. Küre üzerinde de yanlıştır, ama orada Aksiyom 1 de geçerli değildir (Bölüm 3). Bir kürenin yüzeyinde, büyük çemberleri doğru sayarak kuzey kutbunu ve ekvator üzerinde birbirinden ekvatorun dörtte biri kadar uzakta iki nokta alın. Bunların oluşturduğu üçgenin üç dik açısı ve üç eşit kenarı vardır, bu yüzden $a^2 + b^2 = 2c^2$ olur, $c^2$ değil. Bölüm 3, 1'den 5'e kadar aksiyomların iç açılar toplamını ispatlayamadığını gösterdi. Pisagor bağıntısını da ispatlayamazlar.
 :::
 
 ::: check chk:pyt-similar

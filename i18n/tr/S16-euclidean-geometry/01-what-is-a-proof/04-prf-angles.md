@@ -28,19 +28,19 @@ Yani bu kitapta bir açı her zaman doğru açıdan küçüktür: kolları aynı
 (d) $OA$ ve $OB$ zıt ışınlarsa ve $C$ noktası $AB$ doğrusu üzerinde değilse $\angle AOC + \angle COB = 180^\circ$ olur.
 :::
 
-\(b) kısmı açıölçerin ta kendisidir: açıölçeri $OA$ boyunca, doğrunun bir tarafına yerleştirirseniz ölçeğin her sayısı bir ışın verir. (c) kısmı açıların toplanmasıdır. (d) kısmı, bir doğru üzerindeki açıların toplamının $180^\circ$ olduğunu söyler; bu açı çiftine bir ad verelim.
+\(b) maddesi açıölçerin ta kendisidir: açıölçeri $OA$ boyunca, doğrunun bir tarafına yerleştirirseniz ölçeğin her sayısı bir ışın verir. (c) maddesi açıların toplanmasıdır. (d) maddesi, bir doğru üzerindeki açıların toplamının $180^\circ$ olduğunu söyler; bu açı çiftine bir ad verelim.
 
 ::: definition def:prf-linear-pair (Komşu bütünler açılar)
 $OA$ ve $OB$ zıt ışınlarsa ve $C$ noktası $AB$ doğrusu üzerinde değilse, $\angle AOC$ ve $\angle COB$ açıları **komşu bütünler açılar**dır.
 :::
 
-Aksiyom 4 (d)'ye göre, komşu bütünler açıların toplamı $180^\circ$'dir. S7'deki gibi, $90^\circ$'lik açı bir dik açıdır iki doğru kesişiyorsa ve kesiştikleri noktadaki açılardan biri dik açıysa bu doğrular birbirine diktir. Sonraki tanım, @sec:prf-first-theorems kısmındaki ilk teoremi hazırlar.
+Aksiyom 4 (d)'ye göre, komşu bütünler açıların toplamı $180^\circ$'dir. S7'deki gibi, $90^\circ$'lik açı bir dik açıdır; iki doğru kesişiyorsa ve kesiştikleri noktadaki açılardan biri dik açıysa bu doğrular birbirine diktir. Sonraki tanım, @sec:prf-first-theorems kısmındaki ilk teoremi hazırlar.
 
 ::: definition def:prf-vertical (Ters açılar)
 İki doğru bir $O$ noktasında kesişsin. $O$ noktasındaki iki açıdan birinin kolları, ötekinin kollarının zıt ışınlarıysa bu iki açı *ters açılar*dır.
 :::
 
-@fig:prf-vertical içinde (sonraki kısımda) 1 numaralı açının $OA$ kolu 3 numaralı açının $OB$ koluna zıttır ve $OC$, $OD$'ye zıttır. Yani 1 ve 3 numaralı açılar ters açılardır. S12, Bölüm 1'de kullanılan ad budur. İngilizce kitapların çoğu bunlara kısaca “vertical angles” der.
+@fig:prf-vertical içinde (sonraki kısımda) 1 numaralı açının $OA$ kolu 3 numaralı açının $OB$ koluna zıttır ve $OC$, $OD$'ye zıttır. Yani 1 ve 3 numaralı açılar ters açılardır. S12, Bölüm 1'de kullanılan ad budur.
 
 ::: example ex:prf-linear-pair-algebra (Komşu bütünler açılardan bir denklem)
 $\angle AOC = (3x + 10)^\circ$ ve $\angle COB = (2x - 5)^\circ$ açıları komşu bütünler açılardır. Bu açıları bulun.

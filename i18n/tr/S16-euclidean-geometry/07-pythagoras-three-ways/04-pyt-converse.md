@@ -38,7 +38,7 @@ $F$ köşeli bir dik açı çizin (Aksiyom 4) ve kollarının üzerinde $FE = a$
 
 ## Dar mı, geniş mi
 
-Teorem ve karşıtı şunu söyler: $C$'deki açı, ancak ve ancak $c^2 = a^2 + b^2$ olduğunda diktir. Açı dik değilse $c^2$'nin büyüklüğü bize daha fazlasını söyler. İspat, @fig:pyt-acute-obtuse içindeki gibi $A$'dan $BC$ doğrusuna bir dikme indirir.
+Teorem ve karşıtı şunu söyler: $C$'deki açı, ancak ve ancak $c^2 = a^2 + b^2$ olduğunda diktir. Açı dik değilse $c^2$'nin değeri bize daha fazlasını söyler. İspat, @fig:pyt-acute-obtuse içindeki gibi $A$'dan $BC$ doğrusuna bir dikme indirir.
 
 ::: theorem thm:pyt-acute-obtuse (Dar, dik ya da geniş)
 Kenarları $a = BC$, $b = CA$ ve $c = AB$ olan bir $ABC$ üçgeninde:
@@ -73,7 +73,7 @@ Bir üçgenin kenarları 7, 8 ve 11'dir. Dik ya da geniş bir açının karşıs
 :::
 
 ::: pitfall pit:pyt-largest-side (En büyük kenarla kontrol edin)
-Bir üçgenin dik olup olmadığını kontrol etmek için en büyük kenarı $c$'nin yerine koyun. 5, 12 ve 13 kenarları $5^2 + 13^2 = 194 \ne 144 = 12^2$ verir. Bu yalnızca 12 kenarının karşısındaki açının dik olmadığını ispatlar. Aslında bu açı dardır. En büyük kenarla yapılan kontrol, $25 + 144 = 169 = 13^2$, üçgenin 13 kenarının karşısında bir dik açısı olduğunu gösterir.
+Bir üçgenin dik üçgen olup olmadığını kontrol etmek için en büyük kenarı $c$'nin yerine koyun. 5, 12 ve 13 kenarları $5^2 + 13^2 = 194 \ne 144 = 12^2$ verir. Bu yalnızca 12 kenarının karşısındaki açının dik olmadığını ispatlar. Aslında bu açı dardır. En büyük kenarla yapılan kontrol, $25 + 144 = 169 = 13^2$, üçgenin 13 kenarının karşısında bir dik açısı olduğunu gösterir.
 :::
 
 ::: check chk:pyt-converse

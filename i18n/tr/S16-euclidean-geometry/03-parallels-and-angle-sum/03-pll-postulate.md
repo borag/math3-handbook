@@ -78,11 +78,11 @@ $\ell$ ve $m$ doğruları paraleldir ve bir $t$ keseni, $\ell$ doğrusunu $P$ no
 :::
 
 ::: pitfall pit:pll-not-parallel (Eşit açılar yalnızca paralel doğrularda)
-Çok doğrunun bulunduğu bir şekilde, yalnızca paralel görünen iki doğru için “iç ters açılar, öyleyse eşit” yazmak kolaydır. @thm:pll-parallel-alternate, doğruların paralel olmasını, verilmiş ya da ispatlanmış bir olgu olarak ister. Doğruların paralel olduğu bilinmiyorsa iç ters açılar, @fig:pll-angle-names içindeki gibi farklı olabilir. Teoremi kullanmadan önce iki paralel doğruyu ve keseni adlarıyla söyleyin.
+Çok doğrunun bulunduğu bir şekilde, yalnızca paralel görünen iki doğru için “iç ters açılar, öyleyse eşit” yazmak kolaydır. @thm:pll-parallel-alternate, doğruların paralel olduğunun verilmiş ya da ispatlanmış olmasını ister. Doğruların paralel olduğu bilinmiyorsa iç ters açılar, @fig:pll-angle-names içindeki gibi farklı olabilir. Teoremi kullanmadan önce iki paralel doğruyu ve keseni adlarıyla söyleyin.
 :::
 
 ::: check chk:pll-postulate
 1. Aksiyom 6'yı kendi sözlerinizle ifade edin. @cor:pll-parallel-exists buna ne ekler?
-2. $\ell$ ve $m$ doğruları paraleldir ve bir kesen $\ell$ ile $73^\circ$'lik bir açı yapar. $m$ üzerinde aynı yandaki karşı durumlu açıyı bulun.
+2. $\ell$ ve $m$ doğruları paraleldir ve bir kesen $\ell$ ile $73^\circ$'lik bir açı yapar. $m$ üzerinde aynı taraftaki karşı durumlu açıyı bulun.
 3. Bir kesenin oluşturduğu iki karşı durumlu açı $85^\circ$ ve $92^\circ$'dir. Doğrular kesişir mi? Hangi tarafta?
 :::

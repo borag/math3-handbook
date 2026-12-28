@@ -22,7 +22,7 @@ $$PA \cdot PB = PC \cdot PD.$$
 ::: proof
 @fig:cir-power (a) içindeki $PAC$ ve $PDB$ üçgenlerine bakın. $\angle APC$ ve $\angle DPB$ açıları ters açılardır, bu yüzden eşittir (@thm:prf-vertical-angles).
 
-$A$ ve $D$ noktaları $BC$ doğrusunun aynı yanındadır. Gerçekten de $P$, $A$ ile $B$ arasında olduğu için $A$, $BP$ ışını üzerindedir. $P$, $C$ ile $D$ arasında olduğu için $D$ de $CP$ ışını üzerindedir. @lem:prf-ray-one-side uyarınca ikisi de $P$'nin bulunduğu yandadır. Bu yüzden @cor:cir-same-arc uyarınca $BC$ kirişi üzerindeki $\angle BAC$ ve $\angle BDC$ çevre açıları eşittir, yani $\angle PAC = \angle PDB$.
+$A$ ve $D$ noktaları $BC$ doğrusunun aynı tarafındadır. Gerçekten de $P$, $A$ ile $B$ arasında olduğu için $A$, $BP$ ışını üzerindedir. $P$, $C$ ile $D$ arasında olduğu için $D$ de $CP$ ışını üzerindedir. @lem:prf-ray-one-side uyarınca ikisi de $P$'nin bulunduğu taraftadır. Bu yüzden @cor:cir-same-arc uyarınca $BC$ kirişini gören $\angle BAC$ ve $\angle BDC$ çevre açıları eşittir, yani $\angle PAC = \angle PDB$.
 
 AA benzerlik kuralı (@thm:smr-aa) gereği $P \to P$, $A \to D$, $C \to B$ eşlemesiyle $\triangle PAC \sim \triangle PDB$ olur. Karşılıklı kenarların oranları eşittir: $PA : PD = PC : PB$. Çarparak $PA \cdot PB = PC \cdot PD$ buluruz.
 :::
@@ -39,7 +39,7 @@ $$PA \cdot PB = PC \cdot PD.$$
 :::
 
 ::: proof
-$PAD$ ve $PCB$ üçgenlerinin $P$'deki açısı ortaktır. $A$, $P$ ile $B$ arasında olduğu için $B$ noktası, $AC$ doğrusunun $P$'ye göre öbür yanındadır. Aynı biçimde $D$ de $AC$ doğrusunun $P$'ye göre öbür yanındadır. Bu yüzden $B$ ve $D$, $AC$ doğrusunun aynı yanındadır ve @cor:cir-same-arc uyarınca $\angle ABC = \angle ADC$, yani $\angle PBC = \angle PDA$. AA benzerlik kuralı gereği $P \to P$, $A \to C$, $D \to B$ eşlemesiyle $\triangle PAD \sim \triangle PCB$ olur. Böylece $PA : PC = PD : PB$ ve $PA \cdot PB = PC \cdot PD$ bulunur.
+$PAD$ ve $PCB$ üçgenlerinin $P$'deki açısı ortaktır. $A$, $P$ ile $B$ arasında olduğu için $B$ noktası, $AC$ doğrusunun $P$'ye göre öbür tarafındadır. Aynı biçimde $D$ de $AC$ doğrusunun $P$'ye göre öbür tarafındadır. Bu yüzden $B$ ve $D$, $AC$ doğrusunun aynı tarafındadır ve @cor:cir-same-arc uyarınca $\angle ABC = \angle ADC$, yani $\angle PBC = \angle PDA$. AA benzerlik kuralı gereği $P \to P$, $A \to C$, $D \to B$ eşlemesiyle $\triangle PAD \sim \triangle PCB$ olur. Böylece $PA : PC = PD : PB$ ve $PA \cdot PB = PC \cdot PD$ bulunur.
 :::
 
 İkinci doğru, çembere değene kadar dönerse $C$ ve $D$ değme noktası $T$'de birleşir ve $PC \cdot PD$ çarpımı $PT^2$ olur. Teğet ile kiriş arasındaki açı teoremi bu sınır durumunu ispatlar.
@@ -50,7 +50,7 @@ $$PT^2 = PA \cdot PB.$$
 :::
 
 ::: proof
-$A$ ikisinin arasında olduğu için $P$ ve $B$ noktaları $TA$ doğrusunun zıt yanlarındadır. @thm:cir-tangent-chord, $TA$ kirişine ve teğetin $P$ noktasına uygulanınca $\angle PTA = \angle TBA$ verir, yani $\angle PTA = \angle PBT$. $PTA$ ve $PBT$ üçgenlerinin $P$'deki açısı da ortaktır. AA benzerlik kuralı gereği $P \to P$, $T \to B$, $A \to T$ eşlemesiyle $\triangle PTA \sim \triangle PBT$ olur. Böylece $PT : PB = PA : PT$ ve $PT^2 = PA \cdot PB$ bulunur.
+$A$ ikisinin arasında olduğu için $P$ ve $B$ noktaları $TA$ doğrusunun farklı taraflarındadır. @thm:cir-tangent-chord, $TA$ kirişine ve teğetin $P$ noktasına uygulanınca $\angle PTA = \angle TBA$ verir, yani $\angle PTA = \angle PBT$. $PTA$ ve $PBT$ üçgenlerinin $P$'deki açısı da ortaktır. AA benzerlik kuralı gereği $P \to P$, $T \to B$, $A \to T$ eşlemesiyle $\triangle PTA \sim \triangle PBT$ olur. Böylece $PT : PB = PA : PT$ ve $PT^2 = PA \cdot PB$ bulunur.
 :::
 
 ::: example ex:cir-horizon (Ufuk ne kadar uzakta?)
@@ -74,7 +74,7 @@ $P$ çemberin dışındaysa ve $P$'den çizilen teğet çembere $T$'de değiyors
 :::
 
 ::: proof
-$P = O$ ise $P$'den geçen her kiriş bir çaptır ve $PA \cdot PB = r \cdot r = r^2 = |0 - r^2|$ olur. Değilse $OP$ doğrusu, cetvel aksiyomu gereği, çemberi $OE = OF = r$ olan ve $O$'nun iki yanında bulunan $E$ ve $F$ noktalarında keser. Bu doğru boyunca bir cetvelde $O$ 0'da, $P$ ise $p = OP > 0$ noktasındadır ve $E$ ile $F$, $-r$ ve $r$ noktalarındadır. Böylece
+$P = O$ ise $P$'den geçen her kiriş bir çaptır ve $PA \cdot PB = r \cdot r = r^2 = |0 - r^2|$ olur. Değilse $OP$ doğrusu, cetvel aksiyomu gereği, çemberi $OE = OF = r$ olan ve $O$'nun iki tarafında bulunan $E$ ve $F$ noktalarında keser. Bu doğru boyunca bir cetvelde $O$ 0'da, $P$ ise $p = OP > 0$ noktasındadır ve $E$ ile $F$, $-r$ ve $r$ noktalarındadır. Böylece
 $$PE \cdot PF = |p + r| \cdot |p - r| = |p^2 - r^2| = |OP^2 - r^2|.$$
 $P$ çemberin içindeyse @thm:cir-intersecting-chords, $P$'den geçen her $AB$ kirişi için $PA \cdot PB = PE \cdot PF$ verir. $P$ dışarıdaysa @prop:cir-secants, $P$'den geçen her kesen için aynı sonucu verir ve @prop:cir-tangent-secant $PT^2 = PE \cdot PF$ verir.
 :::

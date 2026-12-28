@@ -12,7 +12,7 @@ reviewed_by: ""
 4. İkizkenar üçgenin taban açıları eşittir. Pappus'un ispatı $ABC$ üçgenini $ACB$ üçgeniyle eşler ve KAK kuralını kullanır. Eşkenar üçgenin üç açısı eşittir.
 5. AKA: bir kenar ve uçlarındaki iki açı bir üçgeni belirler. İspat KAK ile bir $C'$ noktası oluşturur ve $C'$ noktasının $F$ olduğunu gösterir.
 6. KKK: üç kenar bir üçgeni belirler. İspat, bir kenarın öbür tarafında bir kopya kurar, taban açıları teoremini üç durumda kullanır ve KAK ile bitirir. Bu yüzden çubuklardan yapılmış bir üçgen sağlamdır.
-7. İkizkenar üçgende tepe noktasından tabanın orta noktasına çizilen doğru parçası tepe açısını ikiye böler ve tabana diktir.
+7. İkizkenar üçgende tepe noktasından tabanın orta noktasına çizilen doğru parçası tepe açısını iki eş açıya ayırır ve tabana diktir.
 8. İki elemanın eşit olduğunu ispatlamak için bu elemanları içeren iki üçgen bulun, eşlemeyi yazın, üçgenlerin eş olduğunu bir kuralla ispatlayın ve elemanları okuyun.
 9. KKA ve AAA birer kural değildir. Bölüm 3 AAK kuralını, Bölüm 4 de DHK kuralını ekler.
 10. Bir ispat, hangi noktanın hangi noktalar arasında olduğunu şekilden okuyamaz. Her üçgenin ikizkenar olduğunu söyleyen yanlış ispat tam da burada çöker.
@@ -25,4 +25,4 @@ reviewed_by: ""
 | Taban açıları | $AB = AC$ ise $\angle B = \angle C$ | @thm:cgr-base-angles |
 | AKA | iki açı ve aradaki kenar | @thm:cgr-asa |
 | KKK | üç kenar | @thm:cgr-sss |
-| Tepe noktasından orta noktaya | doğru parçası tepe açısını ikiye böler ve tabana diktir | @cor:cgr-isosceles-half |
+| Tepe noktasından orta noktaya | doğru parçası tepe açısını iki eş açıya ayırır ve tabana diktir | @cor:cgr-isosceles-half |

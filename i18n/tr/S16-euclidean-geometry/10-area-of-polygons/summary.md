@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1. Çokgensel bölge, sonlu sayıda üçgensel bölgeye kesilebilen bir şekildir. Aksiyom 7 her çokgensel bölgeye bir alan verir: $\ge 0$ olan bir sayı. Bu sayı eş üçgenler için eşittir, çakışmayan parçalar üzerinde toplanır ve kenarları $a$ ve $b$ olan bir dikdörtgen için $ab$'dir.
+1. Çokgensel bölge, sonlu sayıda üçgensel bölgeye kesilebilen bir şekildir. Aksiyom 7 her çokgensel bölgeye bir alan verir: $\ge 0$ olan bir sayı. Bu sayı eş üçgenler için eşittir, örtüşmeyen parçalar üzerinde toplanır ve kenarları $a$ ve $b$ olan bir dikdörtgen için $ab$'dir.
 2. Kenarları kesir olan dikdörtgenlerde $ab$ formülü, birim kareden başlayarak küçük kareleri sayarak elde edilir. Diğer kenarlar için bir sıkıştırma, yani bir limit gerekir. Bu yüzden formülü aksiyom olarak alırız.
 3. Bir paralelkenarın alanı taban çarpı yüksekliktir, bir üçgenin alanı bunun yarısıdır, bir yamuğun alanı ise $\tfrac12 (a + c) h$'dir. İspatlar Bölüm 1 ile 5 arasını ve Aksiyom 7'yi kullanır, benzer üçgenleri kullanmaz.
 4. Bir üçgende $a h_a = b h_b = c h_c$ olur. Köşegenleri birbirine dik ve uzunlukları $d_1$ ile $d_2$ olan bir dışbükey dörtgenin alanı $\tfrac12 d_1 d_2$'dir.
@@ -28,7 +28,7 @@ reviewed_by: ""
 | Birbirine dik köşegenler | @prop:ara-diagonals | @sec:ara-formulas |
 | Aynı tabanlı üçgenler | @thm:ara-same-base | @sec:ara-same-base |
 | Aynı tabanda eşit alanlar | @thm:ara-same-base-converse | @sec:ara-same-base |
-| Kenarortay alanı ikiye böler | @prop:ara-median | @sec:ara-proofs |
+| Kenarortay alanı iki eşit parçaya böler | @prop:ara-median | @sec:ara-proofs |
 | Ortak açılı üçgenler | @prop:ara-common-angle | @sec:ara-proofs |
 | Viviani teoremi | @prop:ara-viviani | @sec:ara-proofs |
 | Dışbükey çokgenin alanı | @prop:ara-convex | @sec:ara-polygons |

@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:smr-intercept
 1. @thm:smr-intercept gereğince $AE / AC = AD / AB = 2/8$ olur, yani $AE = 12 \cdot \tfrac{1}{4} = 3$ ve $EC = 12 - 3 = 9$.
 2. @cor:smr-intercept-third gereğince $DE / BC = AD / AB = \tfrac{1}{4}$ olur, yani $DE = 2.5$.
-3. $\operatorname{area}(BDE) = \operatorname{area}(CDE)$ olduğunu gösteren adım. $B$ ve $C$ noktaları $DE$ doğrusuna paralel bir doğru üzerindedir, bu yüzden $DE$ tabanı üzerindeki iki üçgenin yüksekliği aynıdır.
+3. $\operatorname{A}(BDE) = \operatorname{A}(CDE)$ olduğunu gösteren adım. $B$ ve $C$ noktaları $DE$ doğrusuna paralel bir doğru üzerindedir, bu yüzden $DE$ tabanı üzerindeki iki üçgenin yüksekliği aynıdır.
 4. $AD : DB = \sqrt{2} : 1$ ise hem $AD$ içine hem $DB$ içine tam sayıda kez sığan bir parça yoktur. Çünkü öyle olsaydı $AD / DB$ bir kesir olurdu. Yani $AB$'yi bölebileceğimiz eşit bir parça yoktur.
 :::
 
@@ -24,7 +24,7 @@ reviewed_by: ""
 
 ::: answer chk:smr-similar
 1. $\angle Y = \angle Q$ ve $YZ = 3 \cdot QR = 15$.
-2. Birinci üçgenin açıları $40^\circ$, $75^\circ$ ve $180^\circ - 40^\circ - 75^\circ = 65^\circ$'dir. İkincisinin açıları $75^\circ$, $65^\circ$ ve $40^\circ$'dir. Bu yüzden @thm:smr-aa gereğince benzerdirler açısı $40^\circ$ olan köşeler birbiriyle, $75^\circ$ olanlar birbiriyle ve $65^\circ$ olanlar birbiriyle eşleşir.
+2. Birinci üçgenin açıları $40^\circ$, $75^\circ$ ve $180^\circ - 40^\circ - 75^\circ = 65^\circ$'dir. İkincisinin açıları $75^\circ$, $65^\circ$ ve $40^\circ$'dir. Bu yüzden @thm:smr-aa gereğince benzerdirler: açısı $40^\circ$ olan köşeler birbiriyle, $75^\circ$ olanlar birbiriyle ve $65^\circ$ olanlar birbiriyle eşleşir.
 3. İki eşkenar üçgen her zaman benzerdir: bütün açıları $60^\circ$'dir, bu yüzden AA uygulanır. İki ikizkenar üçgenin benzer olması gerekmez: birinde eşit kenarlar arasındaki açı $20^\circ$, ötekinde $100^\circ$ olabilir.
 4. AKA eşlik kuralı (@thm:cgr-asa), $AB'C'$ ve $DEF$ üçgenleri için.
 :::
@@ -47,7 +47,7 @@ reviewed_by: ""
 1. Çevre uzunluğu $3 \cdot 12 = 36$ cm, alan $3^2 \cdot 6 = 54\ \text{cm}^2$'dir.
 2. $k^2 = 50 / 8 = 6.25$ olduğundan $k = 2.5$.
 3. $AD / AB = 1/3$ olduğundan $ADE$ üçgeninin alanı $ABC$ alanının $\tfrac{1}{9}$'udur ve $DBCE$ yamuğunun alanı $\tfrac{8}{9}$'udur.
-4. Resim bir üçgeni yarı boyda 4 kopyaya böler, bu da $k = 2$ verir. $k = 3$ için 9 kopyaya bölünebilir, ama $k = \sqrt{2}$ için eş kopyalara bölmenin bir yolu yoktur. @thm:smr-area-ratio ispatı her $k$ için geçerlidir.
+4. Resim bir üçgeni yarı boyda 4 kopyaya böler, bu da $k = 2$ verir. $k = 3$ için 9 kopyaya bölünebilir, ama $k = \sqrt{2}$ için her üçgende işe yarayan böyle bir bölme yoktur. @thm:smr-area-ratio ispatı her $k$ için geçerlidir.
 :::
 
 ## Alıştırmalar
@@ -75,7 +75,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:smr-which-test
-(a) Üçüncü açılar $\angle C = 180^\circ - 35^\circ - 85^\circ = 60^\circ$ ve $\angle F = 180^\circ - 60^\circ - 35^\circ = 85^\circ$'dir. Yani ikisinin de açıları $35^\circ$, $60^\circ$ ve $85^\circ$'dir ve AA gereğince $A \to E$, $B \to F$, $C \to D$ eşlemesiyle $\triangle ABC \sim \triangle EDF$ olur.
+(a) Üçüncü açılar $\angle C = 180^\circ - 35^\circ - 85^\circ = 60^\circ$ ve $\angle F = 180^\circ - 60^\circ - 35^\circ = 85^\circ$'dir. Yani ikisinin de açıları $35^\circ$, $60^\circ$ ve $85^\circ$'dir ve AA gereğince $A \to E$, $B \to F$, $C \to D$ eşlemesiyle $\triangle ABC \sim \triangle EFD$ olur.
 
 (b) Artan sırayla kenarlar 3, 5, 7 ve 4.5, 7.5, 10.5'tir ve oranlar $1.5$'tir. Bu yüzden üçgenler KKK benzerlik kuralı gereğince benzerdir. Eşleme $AB = 3$'ü $EF = 4.5$'e, $BC = 5$'i $FD = 7.5$'e ve $CA = 7$'yi $DE = 10.5$'e gönderir. $B$ köşesi $AB$ ve $BC$'nin ortak köşesidir, bu yüzden $EF$ ve $FD$'nin ortak köşesi $F$'ye gider. Aynı biçimde $A \to E$ ve $C \to D$: $\triangle ABC \sim \triangle EFD$.
 
@@ -109,9 +109,9 @@ $AH = 4$ ve $HB = 9$ ile: $CH^2 = 36$ ve $CH = 6$. @ex:smr-altitude gereğince $
 ::: solution exr:smr-trapezoid
 (a) @exr:smr-x-shape alıştırmasındaki gibi $\triangle OAB \sim \triangle OCD$ ve $OAB$'nin $OCD$'ye oranı $AB / CD = 3$'tür, yani $AO : OC = 3 : 1$.
 
-(b) @thm:smr-area-ratio gereğince $\operatorname{area}(AOB) : \operatorname{area}(COD) = 9 : 1$.
+(b) @thm:smr-area-ratio gereğince $\operatorname{A}(AOB) : \operatorname{A}(COD) = 9 : 1$.
 
-(c) $AOB$'nin alanı 27'dir. $AOD$ ve $COD$ üçgenlerinin $AO$ ve $OC$ tabanları $AC$ doğrusu üzerindedir ve ortak köşeleri $D$'dir, bu yüzden @lem:smr-same-height gereğince $\operatorname{area}(AOD) = 3 \cdot \operatorname{area}(COD) = 9$. Aynı biçimde $\operatorname{area}(BOC) = 9$. Yamuğun alanı $27 + 9 + 9 + 3 = 48$'dir.
+(c) $AOB$'nin alanı 27'dir. $AOD$ ve $COD$ üçgenlerinin $AO$ ve $OC$ tabanları $AC$ doğrusu üzerindedir ve ortak köşeleri $D$'dir, bu yüzden @lem:smr-same-height gereğince $\operatorname{A}(AOD) = 3 \cdot \operatorname{A}(COD) = 9$. Aynı biçimde $\operatorname{A}(BOC) = 9$. Yamuğun alanı $27 + 9 + 9 + 3 = 48$'dir.
 :::
 
 ::: solution exr:smr-equivalence
@@ -133,7 +133,7 @@ $T$ ağacın ayağı, $P$ tepesi, $M$ ayna, $L$ ise Canan'ın gözlerinin ($E$) 
 ::: solution exr:smr-half-area
 (a) $ADE$ üçgeni $ABC$'ye $k = AD / AB$ oranıyla benzerdir ve alanı $ABC$ alanının $k^2$ katıdır. $k^2 = \tfrac{1}{4}$ olduğundan $k = \tfrac{1}{2}$ bulunur, yani $AD = 6$ cm: $D$, $AB$'nin orta noktasıdır.
 
-(b) Şimdi $k^2 = \tfrac{1}{2}$, yani $k = 1 / \sqrt{2}$ ve $AD = 12 / \sqrt{2} = 6\sqrt{2} \approx 8.49$ cm, yani yaklaşık 84.9 mm.
+(b) Şimdi $k^2 = \tfrac{1}{2}$, yani $k = 1 / \sqrt{2}$ ve $AD = 12 / \sqrt{2} = 6\sqrt{2} \approx 8.49$ cm, yani en yakın milimetreye yuvarlanınca 85 mm.
 :::
 
 ::: solution exr:smr-midsegment

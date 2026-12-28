@@ -13,7 +13,7 @@ Bu test, kitabın önceki kitaplardan kullandığı becerileri denetler. Testte 
 ## Açılar ve üçgenler
 
 1. İki doğru bir noktada kesişiyor. Noktadaki dört açıdan biri $38^\circ$. Diğer üçünü bulun.
-2. Bir doğru iki paralel doğruyu kesiyor. Oluşan sekiz açıdan biri $65^\circ$. Şekli çizin, bu açıyı işaretleyin ve ona yöndeş olan açıyı ve iç ters olan açıyı bulun. Hangi açı $115^\circ$ olur?
+2. Bir doğru iki paralel doğruyu kesiyor. Oluşan sekiz açıdan biri $65^\circ$. Şekli çizin, paralel doğruların arasında kalan $65^\circ$'lik bir açıyı işaretleyin ve ona yöndeş olan açıyı ve iç ters olan açıyı bulun. Hangi açı $115^\circ$ olur?
 3. Bir üçgenin iki açısı $47^\circ$ ve $68^\circ$. Üçüncü açıyı ve üçüncü köşedeki dış açıyı bulun.
 4. Bir altıgenin iç açıları toplamını bulun. Düzgün bir altıgenin her açısı kaç derecedir?
 5. Kenarları 5 cm, 6 cm ve 7 cm olan bir üçgeni cetvel ve pergelle çizin. Adımları sözcüklerle anlatın.
@@ -21,7 +21,7 @@ Bu test, kitabın önceki kitaplardan kullandığı becerileri denetler. Testte 
 
 ## Şekiller ve ölçüler
 
-7. 10 cm'ye 15 cm boyutunda bir fotoğraf, kısa kenarı 25 cm olacak şekilde büyütülüyor. Büyütülmüş fotoğrafın uzun kenarını bulun. Büyütülmüş fotoğrafın alanı kaç kat büyüktür?
+7. 10 cm'ye 15 cm boyutunda bir fotoğraf, kısa kenarı 25 cm olacak şekilde büyütülüyor. Büyütülmüş fotoğrafın uzun kenarını bulun. Fotoğrafın alanı kaç katına çıkar?
 8. Bir dik üçgenin dik kenarları 6 cm ve 8 cm. Hipotenüsünü bulun. Kenarları 7, 24 ve 25 olan üçgen bir dik üçgen midir?
 9. $(-1, 2)$ ve $(5, 10)$ noktaları arasındaki uzaklığı ve bu noktaları birleştiren doğru parçasının orta noktasını bulun.
 10. Tabanı 10 cm, yüksekliği 6 cm olan bir üçgenin alanını ve paralel kenarları 4 cm ile 9 cm, yüksekliği 5 cm olan bir yamuğun alanını bulun.

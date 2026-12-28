@@ -22,7 +22,7 @@ $x$ eksenine dik olan bir doğru düşeydir, $y$ eksenine dik olan bir doğru ya
 $P$ noktasının koordinatları. $P$ noktasından eksenlere inen dikmelerin ayakları $X$ ve $Y$'dir. $X$ noktasının $x$ ekseni üzerindeki sayısı $x$, $Y$ noktasının $y$ ekseni üzerindeki sayısı $y$'dir.
 :::
 
-@fig:cop-axes tanımı gösterir. $y$ ekseninin kendisi düşey, $x$ ekseni yataydır. Her noktanın her eksen üzerinde tek bir ayağı vardır, bu yüzden her noktanın tek bir koordinat çifti vardır. Sonraki iki sonuç, her sayı çiftinin tek bir noktaya ait olduğunu gösterir.
+@fig:cop-axes tanımı gösterir. $y$ ekseninin kendisi düşey, $x$ ekseni yataydır. Her noktanın her eksen üzerinde tek bir ayağı vardır, bu yüzden her noktanın koordinatları tek bir sıralı ikilidir. Sonraki iki sonuç, her sıralı ikilinin tek bir noktaya ait olduğunu gösterir.
 
 ::: lemma lem:cop-vertical (Düşey ve yatay doğrular)
 $a$ bir sayı olsun ve $X_a$, $x$ ekseninin $a$ sayısına karşılık gelen noktası olsun. $x$ koordinatı $a$ olan noktalar, $X_a$ noktasından geçen $v_a$ düşey doğrusunun noktalarıdır; başka nokta yoktur. Aynı biçimde, $y$ koordinatı $b$ olan noktalar, $y$ ekseninin $b$ sayısına karşılık gelen $Y_b$ noktasından geçen $h_b$ yatay doğrusunun noktalarıdır; başka nokta yoktur.
@@ -42,7 +42,7 @@ Herhangi $a$ ve $b$ sayıları için koordinatları $(a, b)$ olan tek bir nokta 
 $v_a$ doğrusu ve $y$ ekseni, ikisi de $x$ eksenine diktir. Bu yüzden ya $v_a$ doğrusu $y$ eksenidir ($a = 0$ iken), ya da iki doğru paraleldir (@cor:pll-corresponding-parallel). $h_b$ doğrusu $y$ eksenine diktir. Birinci durumda $h_b$, tanımı gereği $v_a$ doğrusuna diktir. İkinci durumda $h_b$, $v_a$ doğrusunu keser ve ona diktir; bu, paralellik aksiyomunu kullanan @cor:pll-perp-to-parallel sonucundan çıkar. İki doğru farklıdır, bu yüzden tek bir $P$ noktasında kesişirler (@thm:prf-lines-meet-once). @lem:cop-vertical gereği $P$ noktasının koordinatları $(a, b)$'dir ve bu koordinatlara sahip her nokta iki doğru üzerinde de bulunur, yani $P$ noktasıdır.
 :::
 
-Böylece koordinatlar, düzlemin noktalarını gerçek sayı çiftleriyle eşler: her nokta tek bir çiftle, her çift tek bir noktayla. Teorem, Bölüm 7'nin hazır aldığı ikinci bilgiyi de verir: her yatay doğru her düşey doğruya diktir.
+Böylece koordinatlar, düzlemin noktalarını sıralı ikililerle eşler: her nokta tek bir sıralı ikiliyle, her sıralı ikili tek bir noktayla eşlenir. Teorem, Bölüm 7'nin hazır aldığı ikinci bilgiyi de verir: her yatay doğru her düşey doğruya diktir.
 
 ## Uzaklıklar
 

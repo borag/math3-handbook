@@ -11,7 +11,7 @@ reviewed_by: ""
 3. Karşıt: $AD / AB = AE / AC$ ise $DE$, $BC$'ye paraleldir. $AD / AB = DE / BC$ eşitliği paralellik vermez.
 4. Bir doğru parçası, doğal sayılardan oluşan her $m : n$ oranında cetvel ve pergelle bölünebilir: ikinci bir ışın üzerinde $m + n$ eşit adım ve bir paralel yeterlidir.
 5. Karşılıklı açıları eşit ve karşılıklı kenarları tek bir $k$ oranında olan iki üçgen benzerdir, $\triangle ABC \sim \triangle DEF$. $k$ sayısına benzerlik oranı denir. Harflerin sırası eşlemeyi verir ve $k = 1$ ise üçgenler eştir.
-6. Kurallar: iki eşit açı (AA); orantılı iki kenar çifti ve aralarındaki eşit açı (KAK); orantılı üç kenar çifti (KKK). Her ispat, küçük üçgenin bir kopyasını büyük üçgenin bir köşesine yerleştirir ve paralel kesit kullanır. KKA bir kural değildir; üçten fazla kenarı olan çokgenlerde ne eşit açılar ne de orantılı kenarlar yeterlidir.
+6. Kurallar: iki eşit açı (AA); orantılı iki kenar çifti ve aralarındaki eşit açı (KAK); orantılı üç kenar çifti (KKK). Her ispat, küçük üçgenin bir kopyasını büyük üçgenin bir köşesine yerleştirir ve bir kenara paralel doğru kullanır. KKA bir kural değildir; üçten fazla kenarı olan çokgenlerde ne eşit açılar ne de orantılı kenarlar yeterlidir.
 7. Benzer üçgenlerle gölgelerden yükseklikler, nehirlerin genişlikleri ölçülür. Bir üçgenin $A$ açısının açıortayı, $BC$ kenarını $AB : AC$ oranında keser.
 8. Benzerlik oranı $k$ ise karşılıklı yükseklikler, kenarortaylar, açıortaylar ve çevre uzunlukları $k$ oranındadır, alanlar ise $k^2$ oranındadır.
 

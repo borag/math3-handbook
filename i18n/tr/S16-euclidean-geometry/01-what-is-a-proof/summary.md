@@ -20,7 +20,7 @@ reviewed_by: ""
 
 ## Aksiyomlar ve teoremler
 
-| Olgu | Etiket | Kısım |
+| Aksiyom ya da teorem | Etiket | Kısım |
 | --- | --- | --- |
 | Aksiyom 1: bağlantı | @def:prf-axiom-incidence | @sec:prf-terms |
 | Aksiyom 2: cetvel | @def:prf-axiom-ruler | @sec:prf-ruler |

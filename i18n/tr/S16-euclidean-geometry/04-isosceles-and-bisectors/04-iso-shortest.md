@@ -11,7 +11,7 @@ Bir tarlada $P$ noktasında duruyorsunuz ve yanınızdan düz bir yol $\ell$ ge�
 Bir $P$ noktası ve bir $\ell$ doğrusu için $P$'den geçen ve $\ell$'ye dik olan tek bir doğru vardır: $P$, $\ell$ üzerinde değilse @thm:pll-perpendicular-exists ile, $\ell$ üzerindeyse @thm:prf-perpendicular-unique ile.
 
 ::: definition def:iso-foot (Dikme ayağı)
-$P$, $\ell$ doğrusu üzerinde olmayan bir nokta olsun. $P$'den geçen ve $\ell$'ye dik olan doğru, $\ell$'yi bir $F$ noktasında keser. Bu $F$ noktasına $P$'den $\ell$'ye inen **dikme ayağı** denir. $P$, $\ell$ üzerindeyse dikme ayağı $P$'nin kendisidir.
+$P$, $\ell$ doğrusu üzerinde olmayan bir nokta olsun. $P$'den geçen ve $\ell$'ye dik olan doğru, $\ell$'yi bir $F$ noktasında keser. Bu $F$ noktasına $P$'den $\ell$'ye inen dikmenin ayağı, kısaca **dikme ayağı** denir. $P$, $\ell$ üzerindeyse dikme ayağı $P$'nin kendisidir.
 :::
 
 @fig:iso-shortest içinde $F$, $P$'den inen dikmenin ayağıdır ve $Q$, $\ell$ üzerindeki başka bir noktadır.
@@ -25,7 +25,7 @@ $P$, $\ell$ doğrusu üzerinde olmayan bir nokta ve $F$, $P$'den $\ell$'ye inen 
 :::
 
 ::: proof
-@fig:iso-shortest içindeki gibi $\ell$ üzerinde $Q \ne F$ bir nokta alalım. $PF$ doğrusu $\ell$'yi yalnızca $F$'de kestiği için (@thm:prf-lines-meet-once) $P$, $F$ ve $Q$ noktaları doğrusal değildir. $\triangle PFQ$ içinde $F$'deki açı diktir, bu yüzden $PQ$ hipotenüstür ve @cor:iso-longest-side ile $PQ > PF$ olur.
+@fig:iso-shortest içindeki gibi $\ell$ üzerinde $Q \ne F$ bir nokta alalım. $PF$ doğrusu $\ell$'yi yalnızca $F$'de kestiği için (@thm:prf-lines-meet-once) $P$, $F$ ve $Q$ noktaları doğrusal değildir. $\triangle PFQ$ içinde $F$'deki açı diktir, bu yüzden $PQ$ hipotenüstür ve @cor:iso-longest-side gereği $PQ > PF$ olur.
 :::
 
 Demek ki $P$'den $\ell$ üzerindeki bir noktaya giden bütün doğru parçaları arasında $PF$ en kısadır ve en kısa olan yalnızca odur. Bu, bir tanımı haklı çıkarır.
@@ -39,7 +39,7 @@ Bir $P$ evi, $PF$ dikmesi boyunca ölçüldüğünde düz bir yoldan 120 m uzakt
 :::
 
 ::: pitfall pit:iso-slanted-distance (Eğik bir doğru parçası boyunca ölçmek)
-Bir noktanın bir doğruya uzaklığı dikme boyunca ölçülür. $P$'den $\ell$'ye uzaklığı eğik bir $PQ$ doğru parçası boyunca ölçen bir öğrenci, @thm:iso-shortest gereği fazla büyük bir sayı bulur. Aynı biçimde, iki paralel doğru arasındaki uzaklık ortak bir dikme boyunca ölçülür. Bir üçgenin yüksekliği, bir köşeden karşı kenarın doğrusuna inen dikme boyunca ölçülür, bir kenar boyunca değil.
+Bir noktanın bir doğruya uzaklığı dikme boyunca ölçülür. $P$'den $\ell$'ye uzaklığı eğik bir $PQ$ doğru parçası boyunca ölçen bir öğrenci, @thm:iso-shortest gereği fazla büyük bir sayı bulur. Aynı biçimde, iki paralel doğru arasındaki uzaklık ortak bir dikme boyunca ölçülür. Bir üçgenin yüksekliği, bir köşeden karşı kenarı taşıyan doğruya inen dikme boyunca ölçülür, bir kenar boyunca değil.
 :::
 
 ## Hipotenüsleri eşit dik üçgenler
@@ -69,7 +69,7 @@ Bu kurala DHK kuralı denir: dik açı, hipotenüs ve kenar. @fig:iso-rhs ispatt
 | 6. $\triangle ABC \cong \triangle DEF$ | 2 ve 5, $A \leftrightarrow D$, $C \leftrightarrow F$, $B \leftrightarrow G \leftrightarrow E$ ile |
 :::
 
-Satır 5, Bölüm 3'teki AAK kuralını kullanır: iki açı, yani $\angle G$ ve dik açı, ve dik açının karşısındaki $DG$ kenarı. Bölüm 7 Pisagor bağıntısını ispatladıktan sonra DHK kuralı için ikinci bir ispat vardır: üçüncü kenarlar $\sqrt{AB^2 - AC^2}$ ve $\sqrt{DE^2 - DF^2}$ olduğundan eşittir ve KKK eşlik verir.
+5\. satır, Bölüm 3'teki AAK kuralını kullanır: iki açı, yani $\angle G$ ve dik açı, ve dik açının karşısındaki $DG$ kenarı. Bölüm 7 Pisagor bağıntısını ispatladıktan sonra DHK kuralı için ikinci bir ispat vardır: üçüncü kenarlar $\sqrt{AB^2 - AC^2}$ ve $\sqrt{DE^2 - DF^2}$ olduğundan eşittir ve KKK eşlik verir.
 
 ::: example ex:iso-rhs-use (Bir noktadan eşit uzaklıklar)
 $\ell$ doğrusunun $F$ ve $G$ noktaları, $\ell$ üzerinde olmayan bir $P$ noktasına aynı uzaklıktadır: $PF = PG$. $H$, $P$'den inen dikmenin ayağı olsun. O zaman $\triangle PHF$ ve $\triangle PHG$ üçgenlerinin $H$'de dik açıları, eşit hipotenüsleri $PF = PG$ ve ortak kenarı $PH$ vardır. @thm:iso-rhs gereği eştirler, bu yüzden $HF = HG$ olur. Dikme ayağı $FG$'nin orta noktasıdır.

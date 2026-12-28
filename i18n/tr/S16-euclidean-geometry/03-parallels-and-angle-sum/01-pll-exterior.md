@@ -16,7 +16,7 @@ $ABC$ bir üçgen olsun ve $D$, $C$ noktası $B$ ile $D$ arasında kalacak biçi
 
 $\angle ACB$ ve $\angle ACD$ açıları komşu bütünler açılardır, bu yüzden @def:prf-axiom-protractor gereği şunu yazarız:
 $$ \angle ACB + \angle ACD = 180^\circ. $$ {#eq:pll-linear-pair}
-Her köşede, iki yanda birer tane olmak üzere iki dış açı vardır ve bunlar ters açılardır. Bu yüzden @thm:prf-vertical-angles gereği eşittirler ve hangisini alacağımız fark etmez.
+Her köşede, iki tarafta birer tane olmak üzere iki dış açı vardır ve bunlar ters açılardır. Bu yüzden @thm:prf-vertical-angles gereği eşittirler ve hangisini alacağımız fark etmez.
 
 S12, dış açının komşu olmayan iki iç açının toplamına eşit olduğunu söyler. Bu önerme paralellik aksiyomunu ister ve onu @sec:pll-angle-sum kısmında ispatlarız. Bu aksiyom olmadan da bir eşitsizlik ispatlayabiliriz. Bu eşitsizlik Öklid'e, I. Kitabın 16. önermesine dayanır [@heath1908].
 
@@ -44,7 +44,7 @@ $\angle ACD > \angle A$ olduğunu ispatlarız. $M$, $AC$'nin orta noktası olsun
 | 7. $\angle ACD = \angle ACE + \angle ECD$ | 6 ve açıların toplanması, @def:prf-axiom-protractor |
 | 8. $\angle ACD > \angle ACE = \angle A$ | 7 (çünkü $\angle ECD > 0$) ve 5 |
 
-6\. adım bir gerekçe ister, çünkü bir şekil bizi yanıltabilir. $BE$ doğru parçası $AC$ doğrusunu $M$'de keser, bu yüzden $B$ ve $E$, $AC$ doğrusunun zıt taraflarındadır. $BD$ doğru parçası $AC$ doğrusunu $C$'de keser, bu yüzden $B$ ve $D$ de onun zıt taraflarındadır. @def:prf-axiom-plane gereği $E$ ve $D$, $AC$ doğrusunun aynı tarafındadır. Sonra, $AM$ doğru parçası $BC$ doğrusunu kesmez, çünkü $AC$ doğrusu $BC$ doğrusunu yalnızca $C$'de keser ve $C$, $A$ ile $M$ arasında değildir. Bu yüzden $M$, $BC$ doğrusunun $A$ ile aynı tarafındadır. $ME$ doğru parçası da $BC$ doğrusunu kesmez, çünkü $BM$ doğrusu $BC$ doğrusunu yalnızca $B$'de keser ve $B$, $ME$ doğru parçası üzerinde değildir. Bu yüzden $E$, $M$ ile aynı tarafta, yani $A$'nın tarafındadır. $CA$ doğrusunun $D$'nin bulunduğu tarafında ve $CD$ doğrusunun $A$'nın bulunduğu tarafında olan bir nokta, $\angle ACD$ açısının içindedir.
+6\. adım bir gerekçe ister, çünkü bir şekil bizi yanıltabilir. $BE$ doğru parçası $AC$ doğrusunu $M$'de keser, bu yüzden $B$ ve $E$, $AC$ doğrusunun farklı taraflarındadır. $BD$ doğru parçası $AC$ doğrusunu $C$'de keser, bu yüzden $B$ ve $D$ de onun farklı taraflarındadır. @def:prf-axiom-plane gereği $E$ ve $D$, $AC$ doğrusunun aynı tarafındadır. Sonra, $AM$ doğru parçası $BC$ doğrusunu kesmez, çünkü $AC$ doğrusu $BC$ doğrusunu yalnızca $C$'de keser ve $C$, $A$ ile $M$ arasında değildir. Bu yüzden $M$, $BC$ doğrusunun $A$ ile aynı tarafındadır. $ME$ doğru parçası da $BC$ doğrusunu kesmez, çünkü $BM$ doğrusu $BC$ doğrusunu yalnızca $B$'de keser ve $B$, $ME$ doğru parçası üzerinde değildir. Bu yüzden $E$, $M$ ile aynı tarafta, yani $A$'nın tarafındadır. $CA$ doğrusunun $D$'nin bulunduğu tarafında ve $CD$ doğrusunun $A$'nın bulunduğu tarafında olan bir nokta, $\angle ACD$ açısının içindedir.
 
 Komşu olmayan diğer açı $\angle B$ için, $F$ noktası $CA$'nın zıt ışını üzerinde olmak üzere $\angle BCF$ dış açısını kullanın. $BC$'nin orta noktasıyla yapılan aynı ispat $\angle BCF > \angle B$ verir. $\angle BCF$ ve $\angle ACD$ açıları ters açılardır, bu yüzden $\angle ACD > \angle B$ de doğrudur.
 :::
@@ -72,7 +72,7 @@ $D$, $ABC$ üçgeninin $BC$ kenarı üzerinde, $B$ ile $C$ arasında bir nokta o
 :::
 
 ::: example ex:pll-no-two-perpendiculars
-Bir $\ell$ doğrusu üzerinde olmayan bir $P$ noktasından $\ell$'ye dik iki farklı doğru çizilemeyeceğini gösterelim. Böyle iki doğrunun $\ell$'yi $F$ ve $G$ noktalarında kestiğini varsayın. O zaman $PFG$ üçgeninin $F$ ve $G$'de iki dik açısı olur. Bu, @cor:pll-one-obtuse gereği imkânsızdır. Bu olguyu @sec:pll-alternate kısmında yine kullanırız.
+Bir $\ell$ doğrusu üzerinde olmayan bir $P$ noktasından $\ell$'ye dik iki farklı doğru çizilemeyeceğini gösterelim. Böyle iki doğrunun $\ell$'yi $F$ ve $G$ noktalarında kestiğini varsayın. O zaman $PFG$ üçgeninin $F$ ve $G$'de iki dik açısı olur. Bu, @cor:pll-one-obtuse gereği imkânsızdır. Bu sonucu @sec:pll-alternate kısmında yine kullanırız.
 :::
 
 ::: pitfall pit:pll-inequality-not-sum (Büyük olmak, toplama eşit olmak değildir)

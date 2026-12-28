@@ -9,7 +9,7 @@ reviewed_by: ""
 Bu bölümün açılış sorusu, iki kasabaya eşit uzaklıktaki noktaları arıyor. Böyle sorular, bir koşulla tanımlanan bir nokta kümesini sorar. Böyle bir kümenin bir adı vardır.
 
 ::: definition def:iso-locus (Geometrik yer)
-Verilen bir koşulu sağlayan bütün noktaların kümesine **geometrik yer** denir. İngilizcede adı *locus*, çoğulu *loci*'dir.
+Verilen bir koşulu sağlayan bütün noktaların kümesine **geometrik yer** denir.
 :::
 
 Bir geometrik yeri bulmak için iki şeyi ispatlamamız gerekir: koşulu sağlayan her nokta adını verdiğimiz kümededir ve o kümenin her noktası koşulu sağlar. Yalnızca bir yönün ispatı yetmez. Örneğin $AB$'nin orta noktası $A$'ya ve $B$'ye eşit uzaklıktadır, ama geometrik yerin tamamı değildir.
@@ -64,11 +64,11 @@ $P \ne Q$ noktaları için $PA = PB$ ve $QA = QB$ olsun. O zaman $PQ$ doğrusu $
 S12'deki cetvel ve pergelle çizimin neden işe yaradığı buradan anlaşılır. $A$ ve $B$ merkezli, yarıçapları eşit iki çember çizin. Kesiştikleri $P$ ve $Q$ noktalarında $PA = PB$ ve $QA = QB$ olur. $PQ$ doğrusu orta dikmedir. (Çemberlerin kesişmesi için Bölüm 11'deki çember aksiyomu gerekir.)
 
 ::: example ex:iso-kite (Deltoidin köşegenleri)
-$ABCD$ deltoidinde $AB = AD$ ve $CB = CD$ olsun, $A \ne C$ olsun. @cor:iso-two-points gereği $AC$ doğrusu, diğer köşegen $BD$'nin orta dikmesidir. Yani deltoidin köşegenleri diktir ve $AC$ doğrusu $BD$'nin orta noktasından geçer.
+$ABCD$ deltoidinde $AB = AD$ ve $CB = CD$ olsun, $A \ne C$ olsun. @cor:iso-two-points gereği $AC$ doğrusu, diğer köşegen $BD$'nin orta dikmesidir. Yani deltoidin köşegenleri birbirine diktir ve $AC$ doğrusu $BD$'nin orta noktasından geçer.
 :::
 
 ::: example ex:iso-station (İki kasaba arasındaki istasyon)
-$A$ ve $B$ kasabaları, düz bir $r$ demir yolunun aynı yanında bulunuyor. $SA = SB$ olması için istasyon $S$, $r$ üzerinde nereye yapılmalı? @thm:iso-perp-bisector gereği $S$, $AB$'nin orta dikmesi $m$ üzerinde ve aynı zamanda $r$ üzerinde olmalıdır. Yani $S$, $m$ ile $r$'nin kesiştiği noktadır. $m$, $r$'ye paralel değilse böyle tek bir nokta vardır (@thm:prf-lines-meet-once). $m$, $r$'ye paralelse, yani $AB$, $r$'ye dikse, böyle bir istasyon yoktur. Bu, açılış sorusunu cevaplar.
+$A$ ve $B$ kasabaları, düz bir $r$ demir yolunun aynı tarafında bulunuyor. $SA = SB$ olması için istasyon $S$, $r$ üzerinde nereye yapılmalı? @thm:iso-perp-bisector gereği $S$, $AB$'nin orta dikmesi $m$ üzerinde ve aynı zamanda $r$ üzerinde olmalıdır. Yani $S$, $m$ ile $r$'nin kesiştiği noktadır. $m$, $r$'ye paralel değilse böyle tek bir nokta vardır (@thm:prf-lines-meet-once). $m$, $r$'ye paralelse, yani $AB$, $r$'ye dikse, böyle bir istasyon yoktur. Bu, açılış sorusunu cevaplar.
 :::
 
 ::: example ex:iso-two-loci (İki koşulu sağlayan nokta)

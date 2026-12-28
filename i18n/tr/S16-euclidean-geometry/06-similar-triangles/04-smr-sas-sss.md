@@ -31,17 +31,17 @@ ise $\triangle ABC \sim \triangle DEF$ olur.
 :::
 
 ::: proof
-Ortak oran $k$ olsun. $k = 1$ ise üçgenler KKK eşlik kuralıyla eştir (@thm:cgr-sss). Değilse üçgenleri $k < 1$ olacak biçimde adlandırabiliriz. @thm:smr-sas ispatındaki gibi $AB$ üzerinde $B'$ noktasını ve $AC$ üzerinde $C'$ noktasını $AB' = DE$ ve $AC' = DF$ olacak biçimde alırız. Yine $AB'/AB = k = AC'/AC$ olur, bu yüzden $B'C'$, $BC$ doğrusuna paraleldir ve $\triangle AB'C' \sim \triangle ABC$ olur, oran $k$'dır. Özellikle $B'C' = k \cdot BC = EF$ olur. Şimdi $AB'C'$ ve $DEF$ üçgenlerinin üç kenar çifti eşittir, bu yüzden KKK eşlik kuralıyla eştirler ve önceki gibi $\triangle ABC \sim \triangle DEF$ olur.
+Ortak oran $k$ olsun. $k = 1$ ise üçgenler KKK eşlik kuralıyla eştir (@thm:cgr-sss). Değilse üçgenleri $k < 1$ olacak biçimde adlandırabiliriz. @thm:smr-sas ispatındaki gibi $AB$ üzerinde $B'$ noktasını ve $AC$ üzerinde $C'$ noktasını $AB' = DE$ ve $AC' = DF$ olacak biçimde alırız. Yine $AB'/AB = k = AC'/AC$ olur, bu yüzden $B'C'$, $BC$ doğrusuna paraleldir ve $\triangle AB'C' \sim \triangle ABC$ olur, oran $k$'dir. Özellikle $B'C' = k \cdot BC = EF$ olur. Şimdi $AB'C'$ ve $DEF$ üçgenlerinin üç kenar çifti eşittir, bu yüzden KKK eşlik kuralıyla eştirler ve önceki gibi $\triangle ABC \sim \triangle DEF$ olur.
 :::
 
-Her iki ispatta da $AB'C'$ kopyasının önce paralel kesitle $ABC$ ile benzer olduğu, sonra Bölüm 2'deki bir kuralla $DEF$ ile eş olduğu gösterilir. Bu bölümün bütün yöntemi budur.
+Her iki ispatta da $AB'C'$ kopyasının önce kenara paralel doğruyla $ABC$ ile benzer olduğu, sonra Bölüm 2'deki bir kuralla $DEF$ ile eş olduğu gösterilir. Bu bölümün bütün yöntemi budur.
 
 ::: example ex:smr-sss-test
 Kenarları 4, 6, 8 ve 6, 9, 12 olan üçgenler benzer mi? Kenarları artan sırada yazarsak oranlar $6/4 = 9/6 = 12/8 = 1.5$ olur. Bu yüzden @thm:smr-sss gereği, en kısa kenarlar eşleşecek biçimde benzerdirler. Kenarları 4, 6, 8 ve 6, 9, 13 olan üçgenler benzer değildir. Benzer olsalardı eşleme en uzun kenarı en uzun kenara götürürdü, çünkü en uzun kenar en büyük açının karşısındadır (@thm:iso-larger-side). Ama $13/8 \ne 1.5$.
 :::
 
 ::: example ex:smr-sas-crossed
-$ABC$ üçgeninde $AB = 12$ ve $AC = 9$ olsun. $D$ noktası $AC$ üzerinde ve $AD = 3$, $E$ noktası $AB$ üzerinde ve $AE = 4$ olsun. $ADE$ ve $ABC$ üçgenlerinin $A$ açısı ortaktır. $D \to B$, $E \to C$ eşlemesinde $A$ köşesindeki kenarların oranları $AD / AB = 3/12$ ve $AE / AC = 4/9$ olur ve bunlar farklıdır. $D \to C$, $E \to B$ eşlemesinde ise $AD / AC = 3/9 = 1/3$ ve $AE / AB = 4/12 = 1/3$ olur. $A$ açısı ortaktır, bu yüzden @thm:smr-sas ile $\triangle ADE \sim \triangle ACB$ olur, oran $\tfrac{1}{3}$'tür. Buradan $DE = \tfrac{1}{3} BC$ bulunur, ama $DE$, $BC$ doğrusuna paralel değildir.
+$ABC$ üçgeninde $AB = 12$ ve $AC = 9$ olsun. $D$ noktası $AC$ üzerinde ve $AD = 4$, $E$ noktası $AB$ üzerinde ve $AE = 3$ olsun. $ADE$ ve $ABC$ üçgenlerinin $A$ açısı ortaktır. $D \to C$, $E \to B$ eşlemesinde $A$ köşesindeki kenarların oranları $AD / AC = 4/9$ ve $AE / AB = 3/12$ olur ve bunlar farklıdır. $D \to B$, $E \to C$ eşlemesinde ise $AD / AB = 4/12 = 1/3$ ve $AE / AC = 3/9 = 1/3$ olur. $A$ açısı ortaktır, bu yüzden @thm:smr-sas gereği $\triangle ADE \sim \triangle ABC$ olur, oran $\tfrac{1}{3}$'tür. Buradan $DE = \tfrac{1}{3} BC$ bulunur, ama $DE$, $BC$ doğrusuna paralel değildir.
 :::
 
 ## İşe yaramayan kurallar

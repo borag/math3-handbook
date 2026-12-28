@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S14'te bir doğruya $y = mx + b$ denklemi verilmişti ve $m$ eğimi, düşey değişimin yatay değişime bölümüydü. O cilt, eğimin seçtiğimiz iki noktaya bağlı olmadığını benzer üçgenlerle gösterdi ve dik doğruların eğimlerini çeyrek dönüşle buldu. Bu kısım aynı olguları @sec:cop-axes üzerinden ispatlar. Denklemi $y = mx + k$ diye yazarız, çünkü sonraki kısımlar $b$ harfini bir koordinat için kullanır.
+S14'te bir doğruya $y = mx + b$ denklemi verilmişti ve $m$ eğimi, düşey değişimin yatay değişime bölümüydü. O cilt, eğimin seçtiğimiz iki noktaya bağlı olmadığını benzer üçgenlerle gösterdi ve dik doğruların eğimlerini çeyrek dönüşle buldu. Bu kısım aynı sonuçları @sec:cop-axes üzerinden ispatlar. Denklemi $y = mx + k$ diye yazarız, çünkü sonraki kısımlar $b$ harfini bir koordinat için kullanır.
 
 ## Bir doğrunun denklemi
 
@@ -21,7 +21,7 @@ bölümü bütün bu ikililer için aynıdır. Bu, $\ell$ doğrusunun eğimidir.
 :::
 
 ::: proof
-\(a) şıkkı @lem:cop-vertical lemmasıdır.
+\(a) maddesi @lem:cop-vertical lemmasıdır.
 
 (b) Önce $\ell$ doğrusunun her düşey $v$ doğrusunu tek bir noktada kestiğini gösterelim. $\ell \ne v$ olduğu için $\ell$, $v$ doğrusunu en fazla bir kez keser (@thm:prf-lines-meet-once). $\ell$ ile $v$'nin paralel olduğunu varsayalım. $x$ ekseni $v$ doğrusuna diktir, bu yüzden @cor:pll-perp-to-parallel gereği $\ell$ doğrusunu keser ve ona diktir. O zaman $\ell$ düşeydir, bu ise yanlıştır. Demek ki $\ell$, $v$ doğrusunu keser. Böylece her $x$ sayısı için $\ell$ doğrusunun $x$ koordinatı bu sayı olan tek bir noktası vardır ve $\ell$ üzerindeki iki farklı noktanın $x$ koordinatları farklıdır.
 
@@ -32,7 +32,7 @@ $\ell$ üzerinde bir $(x_0, y_0)$ noktası sabitleyin ve $k = y_0 - m x_0$ olsun
 (c) $(0, k)$ ve $(1, m + k)$ noktaları farklı düşey doğrular üzerindedir, bu yüzden bu noktalardan geçen doğru düşey değildir. (b) gereği eğimi $\frac{(m + k) - k}{1 - 0} = m$ olur ve $(0, k)$ noktasından geçtiği için denklemi $y = mx + k$ olur. Demek ki $y = mx + k$ olan noktalar bu doğrunun noktalarıdır.
 :::
 
-Düşey bir doğrunun eğimi yoktur, çünkü yatay değişim $x_2 - x_1$ sıfırdır. Her doğrunun, $p$ ve $q$ ikisi birden 0 olmayacak biçimde, $px + qy = r$ denklemi vardır: $x = a$ için $p = 1$ ve $q = 0$ alın, $y = mx + k$ için $p = -m$ ve $q = 1$ alın.
+Düşey bir doğrunun eğimi tanımsızdır, çünkü yatay değişim $x_2 - x_1$ sıfırdır. Her doğrunun, $p$ ve $q$ ikisi birden 0 olmayacak biçimde, $px + qy = r$ denklemi vardır: $x = a$ için $p = 1$ ve $q = 0$ alın, $y = mx + k$ için $p = -m$ ve $q = 1$ alın.
 
 ## Paralel ve dik doğrular
 
@@ -41,11 +41,11 @@ Düşey olmayan iki farklı doğru, ancak ve ancak eğimleri eşitse paraleldir.
 :::
 
 ::: proof
-Doğrular $y = m_1 x + k_1$ ve $y = m_2 x + k_2$ olsun. Ortak bir nokta için $m_1 x + k_1 = m_2 x + k_2$ olur. $m_1 = m_2$ ise doğrular farklı olduğundan $k_1 \ne k_2$ olur ve denklemin çözümü yoktur: doğrular paraleldir. $m_1 \ne m_2$ ise denklemin $x = \frac{k_2 - k_1}{m_1 - m_2}$ çözümü vardır ve doğrular kesişir. Düşey doğrularla ilgili olgular @thm:cop-coordinates ve @prop:cop-line ispatlarındadır.
+Doğrular $y = m_1 x + k_1$ ve $y = m_2 x + k_2$ olsun. Ortak bir nokta için $m_1 x + k_1 = m_2 x + k_2$ olur. $m_1 = m_2$ ise doğrular farklı olduğundan $k_1 \ne k_2$ olur ve denklemin çözümü yoktur: doğrular paraleldir. $m_1 \ne m_2$ ise denklemin $x = \frac{k_2 - k_1}{m_1 - m_2}$ çözümü vardır ve doğrular kesişir. Düşey doğrularla ilgili iddialar @thm:cop-coordinates ve @prop:cop-line ispatlarındadır.
 :::
 
 ::: theorem thm:cop-perpendicular (Dik doğrular)
-Eğimleri $m_1$ ve $m_2$ olan, düşey olmayan iki doğru ancak ve ancak şu eşitlik sağlanırsa diktir:
+Eğimleri $m_1$ ve $m_2$ olan, düşey olmayan iki doğru ancak ve ancak şu eşitlik sağlanırsa birbirine diktir:
 $$ m_1 m_2 = -1 . $$
 Düşey bir doğru yatay doğrulara, yani eğimi 0 olan doğrulara diktir; başka hiçbir doğruya dik değildir.
 :::
@@ -66,7 +66,7 @@ $v$ düşey bir doğru olsun. @thm:cop-coordinates gereği her yatay doğru ona 
 (a) Eğimi $\tfrac12$ olan paralel doğrular: yatay değişimi 2, düşey değişimi 1 olan eğim üçgenleri iki doğruda da aynıdır. (b) $P$ noktasından geçen, eğimleri $m_1$ ve $m_2$ olan doğrular. $Q$ ve $R$ noktaları, iki doğru üzerinde $P$ noktasının bir adım sağındadır ve $QR$ düşeydir, uzunluğu $|m_1 - m_2|$'dir.
 :::
 
-S14'te $-\frac{1}{m}$ sayısına $m$'nin çarpmaya göre karşıtının ters işaretlisi denmişti ve bu test, bir eğim üçgenini dik açıyla döndürerek ispatlanmıştı. Burada ispat, Pisagor bağıntısını ve karşıtını kullanır. İki ispat farklı olgulara dayanır ve aynı testi verir.
+S14'te $-\frac{1}{m}$ sayısına $m$'nin çarpmaya göre tersinin ters işaretlisi denmişti ve bu koşul, bir eğim üçgenini çeyrek tur döndürerek ispatlanmıştı. Burada ispat, Pisagor bağıntısını ve karşıtını kullanır. İki ispat farklı bilgilere dayanır ve aynı koşulu verir.
 
 ::: example ex:cop-foot (Bir noktanın bir doğruya uzaklığı)
 $P = (6, 1)$ noktasının $y = 2x - 1$ denklemli $\ell$ doğrusuna uzaklığını bulun.

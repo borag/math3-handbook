@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:pll-alternate
 1. Evet. @cor:pll-corresponding-parallel gereği eşit yöndeş açılar paralel doğrular verir.
 2. $\angle QPR$ açısının $Q$ noktasındaki iç ters eşi, $t$ doğrusunun $R$'nin bulunmadığı tarafındadır. Onu bir açı olarak adlandırmak için $m$ üzerinde o tarafta bir noktaya ihtiyacımız var ve $S$ böyle bir noktadır. $Q$, $R$ ile $S$ arasında olduğundan $QS$ ışını $RQ$ kenarını uzatır, bu yüzden $\angle SQP$, $PQR$ üçgeninin bir dış açısıdır.
-3. Çizim gereği $Q$ noktası, $\ell$ doğrusunun $P$'nin bulunmadığı tarafındadır. @def:prf-axiom-plane uyarınca bir doğrunun zıt taraflarındaki iki noktayı birleştiren doğru parçası o doğruyu keser.
+3. Çizim gereği $Q$ noktası, $\ell$ doğrusunun $P$'nin bulunmadığı tarafındadır. @def:prf-axiom-plane uyarınca bir doğrunun farklı taraflarındaki iki noktayı birleştiren doğru parçası o doğruyu keser.
 :::
 
 ::: answer chk:pll-postulate
@@ -41,8 +41,8 @@ reviewed_by: ""
 
 ::: answer chk:pll-aas
 1. Evet, AAK ile. $AB$ kenarı $C$ açısının karşısındadır, $DE$ de karşılık gelen $F$ açısının karşısındadır. Eşleme $A \leftrightarrow D$, $B \leftrightarrow E$, $C \leftrightarrow F$'dir.
-2. Hayır. $A$'daki açı $30^\circ$ olduğundan $B$'den $AC$ doğrusuna uzaklık, $AB$'nin yarısı olan $3.5$'tir. 5 yarıçapı $3.5$'ten büyük ve $AB = 7$'den küçüktür. Bu yüzden $B$ merkezli, yarıçapı 5 olan çember, @fig:pll-ssa içindeki gibi $A$'dan çıkan ışını iki kez keser. $AC \approx 9.6$ ve $AC \approx 2.5$ olan iki üçgen vardır.
-3. Büyütme bütün açıları korur ve uzunlukları değiştirir. Örneğin kenarları 1 ve 2 olan eşkenar üçgenlerin üç açısı aynıdır, her biri $60^\circ$'dir, ama eş değildirler.
+2. Hayır. $A$'daki açı $30^\circ$ olduğundan $B$'den $AC$ doğrusuna uzaklık, $AB$'nin yarısı olan $3.5$'tir. Yarıçap 5'tir; bu, $3.5$'ten büyük ve $AB = 7$'den küçüktür. Bu yüzden $B$ merkezli, yarıçapı 5 olan çember, @fig:pll-ssa içindeki gibi $A$'dan çıkan ışını iki kez keser. $AC \approx 9.6$ ve $AC \approx 2.5$ olan iki üçgen vardır.
+3. Büyütme bütün açıları korur ve uzunlukları değiştirir. Örneğin birinin kenarı 1, ötekinin kenarı 2 olan iki eşkenar üçgenin bütün açıları $60^\circ$'dir, ama bu üçgenler eş değildir.
 :::
 
 ## Alıştırmalar
@@ -80,7 +80,7 @@ Açılar $x$, $2x$ ve $3x$ olsun. O zaman $6x = 180^\circ$, yani $x = 30^\circ$ 
 :::
 
 ::: solution exr:pll-zigzag
-$k$, $X$'ten geçen ve $U$'dan geçen doğruya paralel olan doğru olsun (@cor:pll-parallel-exists). @cor:pll-transitive uyarınca $k$, $V$'den geçen doğruya da paraleldir. $Y$, şekildeki gibi $k$ üzerinde $U$ ve $V$ tarafında bir nokta olsun. $k$ doğrusu iki paralelin arasında kalır, bu yüzden $U$ ve $V$, $k$'nin zıt taraflarındadır ve $XY$ ışını $\angle UXV$ açısının içinde kalır.
+$k$, $X$'ten geçen ve $U$'dan geçen doğruya paralel olan doğru olsun (@cor:pll-parallel-exists). @cor:pll-transitive uyarınca $k$, $V$'den geçen doğruya da paraleldir. $Y$, $k$ üzerinde, $X$'in $U$ ve $V$ noktalarının bulunduğu tarafında bir nokta olsun. $k$ doğrusu iki paralelin arasında kalır, bu yüzden $U$ ve $V$, $k$'nin farklı taraflarındadır ve $XY$ ışını $\angle UXV$ açısının içinde kalır.
 
 | İfade | Gerekçe |
 | --- | --- |
@@ -111,7 +111,7 @@ $F$, $AB$'nin zıt ışını üzerinde bir nokta olsun; böylece $\angle CAF$, $
 | 3. $\angle ABC = \angle ACB$ | $AB = AC$ ve @thm:cgr-base-angles |
 | 4. $\angle FAE = \angle EAC$ | 1, 2 ve 3 |
 
-Demek ki $\ell$, $A$'daki dış açıyı ikiye böler.
+Demek ki $\ell$, $A$'daki dış açıyı iki eş açıya ayırır.
 :::
 
 ::: solution exr:pll-median-right
@@ -129,7 +129,7 @@ Demek ki $\ell$, $A$'daki dış açıyı ikiye böler.
 ::: solution exr:pll-quadrilateral-sum
 | İfade | Gerekçe |
 | --- | --- |
-| 1. $C$, $\angle DAB$ açısının içindedir ve $A$, $\angle BCD$ açısının içindedir | $ABCD$ dışbükeydir; @def:pll-convex sonrasındaki olgu |
+| 1. $C$, $\angle DAB$ açısının içindedir ve $A$, $\angle BCD$ açısının içindedir | $ABCD$ dışbükeydir; @def:pll-convex sonrasındaki özellik |
 | 2. $\angle DAB = \angle DAC + \angle CAB$ | 1 ve açıların toplanması |
 | 3. $\angle BCD = \angle BCA + \angle ACD$ | 1 ve açıların toplanması |
 | 4. $\angle CAB + \angle B + \angle BCA = 180^\circ$ | $ABC$ üçgeni, @thm:pll-angle-sum |
@@ -154,7 +154,7 @@ $B$ merkezli, yarıçapı 4 cm olan çember, $A$'daki açının ikinci kenarın�
 ::: solution exr:pll-star
 İhtiyacımız olan kesişme noktalarına ad verelim. $P$, $AC$ ile $BE$'nin kesiştiği nokta, $Q$ de $AD$ ile $BE$'nin kesiştiği nokta olsun. O zaman $P$, $A$ ile $C$ arasında, $Q$, $A$ ile $D$ arasındadır ve $P$, $Q$ ikisi de $B$ ile $E$ arasındadır; $P$, $B$'ye daha yakındır.
 
-$PCE$ üçgeninde $C$'deki açı $\angle ACE$ uç açısıdır, $E$'deki açı da $\angle CEB$ uç açısıdır. $\angle APE$ açısı bu üçgenin $P$'deki bir dış açısıdır, bu yüzden @cor:pll-exterior-angle uyarınca $\angle APQ = \angle APE = \angle C + \angle E$. Aynı şekilde $QDB$ üçgeninde $D$ ve $B$'deki açılar oradaki uç açılarıdır ve $\angle AQP = \angle AQB = \angle D + \angle B$. Şimdi $APQ$ üçgeninin iç açılar toplamı $180^\circ$'dir:
+$PCE$ üçgeninde $C$'deki açı $\angle ACE$ uç açısıdır, $E$'deki açı da $\angle CEB$ uç açısıdır. $\angle APE$ açısı bu üçgenin $P$'deki bir dış açısıdır, bu yüzden @cor:pll-exterior-angle uyarınca $\angle APQ = \angle APE = \angle C + \angle E$. Aynı şekilde $QDB$ üçgeninde $D$ ve $B$'deki açılar oradaki uç açılarıdır ve $\angle AQP = \angle AQB = \angle D + \angle B$. Şimdi $APQ$ üçgeninin iç açıları toplamı $180^\circ$'dir:
 $$ \angle A + (\angle C + \angle E) + (\angle D + \angle B) = 180^\circ. $$
 :::
 
@@ -167,7 +167,7 @@ $B$ ve $C$'deki dış açılar $180^\circ - \angle B$ ve $180^\circ - \angle C$'
 :::
 
 ::: hint exr:pll-proclus
-İlk kısım için, bir $n$ doğrusunun $\ell$'yi $P$'de kestiğini ve $m$'yi kesmediğini varsayın. O zaman $\ell$ ve $n$, $P$'den $m$'ye çizilen iki paraleldir. İkinci kısım için $\ell$ ve $\ell'$, $P$'den $m$'ye çizilen iki paralel olsun. O zaman $\ell'$, $\ell$'yi keser ve $\ell$'ye eşit değildir, bu yüzden S, $\ell'$'nin $m$'yi kestiğini söyler.
+İlk yön için, bir $n$ doğrusunun $\ell$'yi $P$'de kestiğini ve $m$'yi kesmediğini varsayın. O zaman $\ell$ ve $n$, $P$'den $m$'ye çizilen iki paraleldir. İkinci yön için $\ell$ ve $\ell'$, $P$'den $m$'ye çizilen iki paralel olsun. O zaman $\ell'$, $\ell$'yi keser ve $\ell$'ye eşit değildir, bu yüzden S, $\ell'$'nin $m$'yi kestiğini söyler.
 :::
 
 ::: hint exr:pll-dart
@@ -183,5 +183,5 @@ $G$, $BA$ ışınında $BG = ED$ olan nokta olsun. $\triangle GBC \cong \triangl
 :::
 
 ::: hint exr:pll-legendre
-$M$, $BC$'nin orta noktası olsun ve $E$, $AM$ ışınında $M$'nin ötesinde $ME = AM$ olan nokta olsun. O zaman KAK kuralı gereği $\triangle AMB \cong \triangle EMC$ olur. $AEC$ üçgeninin iç açılar toplamının $ABC$ ile aynı olduğunu ve $A$ ile $E$'deki açılarının toplamının $\angle A$ olduğunu, dolayısıyla birinin en çok $\tfrac12 \angle A$ olduğunu gösterin. En çok $\angle A / 2^n$ olan bir açı elde etmek için bunu $n$ kez yineleyin. Toplam $180^\circ + \varepsilon$ olsaydı, $\angle A / 2^n < \varepsilon$ olacak biçimde bir $n$ seçin. O zaman diğer iki açının toplamı $180^\circ$'den büyük olurdu ve bu @cor:pll-two-angles ile çelişirdi.
+$M$, $BC$'nin orta noktası olsun ve $E$, $AM$ ışınında $M$'nin ötesinde $ME = AM$ olan nokta olsun. O zaman KAK kuralı gereği $\triangle AMB \cong \triangle EMC$ olur. $AEC$ üçgeninin iç açıları toplamının $ABC$ ile aynı olduğunu ve $A$ ile $E$'deki açılarının toplamının $\angle A$ olduğunu, dolayısıyla birinin en çok $\tfrac12 \angle A$ olduğunu gösterin. En çok $\angle A / 2^n$ olan bir açı elde etmek için bunu $n$ kez yineleyin. Toplam $180^\circ + \varepsilon$ olsaydı, $\angle A / 2^n < \varepsilon$ olacak biçimde bir $n$ seçin. O zaman diğer iki açının toplamı $180^\circ$'den büyük olurdu ve bu @cor:pll-two-angles ile çelişirdi.
 :::

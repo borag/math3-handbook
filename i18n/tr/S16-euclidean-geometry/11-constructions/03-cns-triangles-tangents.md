@@ -8,12 +8,12 @@ reviewed_by: ""
 
 ## Verilerinden bir üçgen
 
-@prop:cns-sss-exists önermesi üç kenardan bir üçgen çizer. Başka iki veri grubu da bir üçgeni belirler. Bölüm 2 ve 3'teki eşlik kuralları, çizilen üçgenin eşlik farkıyla tek üçgen olduğunu söyler.
+@prop:cns-sss-exists önermesi üç kenardan bir üçgen çizer. Başka iki veri grubu da bir üçgeni belirler. Bölüm 2 ve 3'teki eşlik kuralları, bu verilerle çizilen bütün üçgenlerin birbirine eş olduğunu söyler.
 
 ::: proposition prop:cns-sas-asa (KAK ve AKA verilerinden bir üçgen)
-(a) $b, c > 0$ olsun ve $0^\circ < \alpha < 180^\circ$ olsun. $AC = b$, $AB = c$ ve $\angle A = \alpha$ olan bir $ABC$ üçgeni vardır ve böyle her iki üçgen eştir.
+(a) $b, c > 0$ olsun ve $0^\circ < \alpha < 180^\circ$ olsun. $AC = b$, $AB = c$ ve $\angle A = \alpha$ olan bir $ABC$ üçgeni vardır ve bu koşulları sağlayan herhangi iki üçgen eştir.
 
-(b) $a > 0$ olsun ve $\beta + \gamma < 180^\circ$ olacak biçimde $\beta, \gamma > 0$ olsun. $BC = a$, $\angle B = \beta$ ve $\angle C = \gamma$ olan bir $ABC$ üçgeni vardır ve böyle her iki üçgen eştir.
+(b) $a > 0$ olsun ve $\beta + \gamma < 180^\circ$ olacak biçimde $\beta, \gamma > 0$ olsun. $BC = a$, $\angle B = \beta$ ve $\angle C = \gamma$ olan bir $ABC$ üçgeni vardır ve bu koşulları sağlayan herhangi iki üçgen eştir.
 :::
 
 ::: proof
@@ -29,7 +29,7 @@ $\angle A = 30^\circ$, $AB = 10$ ve $BC = 7$ olan bir $ABC$ üçgeni çizin. $A$
 
 $F$, $B$ noktasından öbür kola indirilen dikmenin ayağı olsun. $ABF$ üçgeninin açıları $30^\circ$, $60^\circ$ ve $90^\circ$'dir ve hipotenüsü 10'dur, bu yüzden @prop:pyt-special gereğince $BF = 5$ olur. $5 < 7$ olduğundan çember $AF$ doğrusunu $C_1$ ve $C_2$ olmak üzere iki noktada keser (@prop:cir-line-distance) ve $FC_1 = FC_2 = \sqrt{49 - 25} = \sqrt{24} \approx 4.9$ olur. Ayrıca $AF = 5\sqrt3 \approx 8.7$ olduğundan iki nokta da kolun üzerindedir ve $A$'dan uzaklıkları $AC_1 \approx 3.8$ ve $AC_2 \approx 13.6$'dır. İki üçgen vardır: $ABC_1$ ve $ABC_2$. Bu üçgenler eş değildir.
 
-$BC = 4$ için üçgen yoktur, çünkü $4 < 5$. $BC = 5$ için bir üçgen vardır ve bu üçgenin $C$ köşesinde dik açısı vardır. $BC = 12$ için yine yalnızca bir üçgen vardır: çemberin ikinci noktası kolun karşı ışını üzerindedir.
+$BC = 4$ için üçgen yoktur, çünkü $4 < 5$. $BC = 5$ için bir üçgen vardır ve bu üçgenin $C$ köşesinde dik açısı vardır. $BC = 12$ için yine yalnızca bir üçgen vardır: çemberin ikinci noktası kolun zıt ışını üzerindedir.
 :::
 
 ::: figure fig:cns-ssa {fig=s16-cns-ssa width=0.65}

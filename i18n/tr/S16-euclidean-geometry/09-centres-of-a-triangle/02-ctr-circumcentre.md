@@ -26,7 +26,7 @@ Merkezi $O$ ve yarıçapı $OA$ olan çember $A$, $B$ ve $C$ noktalarından geç
 @thm:ctr-circumcentre içindeki $O$ noktasına $ABC$ üçgeninde **çevrel çemberin merkezi** denir. Merkezi $O$ olan ve üç köşeden geçen çembere üçgenin **çevrel çember**i denir, yarıçapı $R = OA$ da çevrel çemberin yarıçapıdır.
 :::
 
-İngilizcedeki “circumcentre” (çevrel çemberin merkezi) sözcüğü, “çevresinde” anlamına gelen Latince *circum* sözcüğünden gelir: çevrel çember üçgenin çevresini dolanır. @prop:cir-three-points gereğince üç köşeden geçen tek çember budur.
+@prop:cir-three-points gereğince üç köşeden geçen tek çember, çevrel çemberdir.
 
 Doğrusal üç nokta hiçbir çemberin üzerinde değildir, çünkü bir doğru bir çemberi en fazla iki noktada keser (@cor:cir-line-twice; @exr:ctr-collinear ikinci bir ispat verir). Neredeyse bir doğru üzerinde olan üç noktadan geçen bir çember çizilirse yarıçapı çok büyük olur.
 

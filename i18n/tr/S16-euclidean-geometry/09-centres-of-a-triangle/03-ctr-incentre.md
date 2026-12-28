@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir çiftçinin üçgen biçiminde bir tarlası var ve içine sığacak en büyük yuvarlak havuzu yapmak istiyor. Böyle bir havuzun merkezi üç kenara eşit uzaklıkta olmalıdır. Bölüm 4'teki açıortay teoremine (@thm:iso-angle-bisector) göre, iki kenara eşit uzaklıktaki bir nokta, bu kenarlar arasındaki açının açıortayı üzerindedir. Bu yüzden bir üçgenin üç açıortayının kesişip kesişmediğini soruyoruz (@fig:ctr-incentre). Bölüm 4 bu ispata @ex:iso-incentre-preview ile başladı ve bir adımı açık bıraktı: teoremin (b) kısmındaki, dikme ayaklarına ilişkin koşul.
+Bir çiftçinin üçgen biçiminde bir tarlası var ve içine sığacak en büyük yuvarlak havuzu yapmak istiyor. Böyle bir havuzun merkezi üç kenara eşit uzaklıkta olmalıdır. Bölüm 4'teki açıortay teoremine (@thm:iso-angle-bisector) göre, iki kenara eşit uzaklıktaki bir nokta, bu kenarlar arasındaki açının açıortayı üzerindedir. Bu yüzden bir üçgenin üç açıortayının kesişip kesişmediğini soruyoruz (@fig:ctr-incentre). Bölüm 4 bu ispata @ex:iso-incentre-preview ile başladı ve bir adımı açık bıraktı: teoremin (b) maddesindeki, dikme ayaklarına ilişkin koşul.
 
 ::: theorem thm:ctr-incentre (Açıortaylar noktadaştır)
 $ABC$ üçgeninin üç açısının açıortayları, üçgenin iç bölgesindeki tek bir $I$ noktasında kesişir. $I$ noktasından $BC$, $CA$, $AB$ doğrularına indirilen dikmelerin $X$, $Y$, $Z$ ayakları sırasıyla $BC$, $CA$, $AB$ kenarları üzerindedir ve $IX = IY = IZ$ olur.
@@ -23,12 +23,12 @@ $\angle B$ açısının açıortayı, $\angle ABC$ açısının iç bölgesinde 
 
 $I$ noktası $\angle B$ açısının açıortayı üzerindedir ve $I \ne B$. @thm:iso-angle-bisector (a) uyarınca $Z$ ayağı $BA$ ışını üzerindedir, $X$ ayağı $BC$ ışını üzerindedir ve $IZ = IX$. Aynı biçimde $C$ köşesinde $X$ ayağı $CB$ ışını üzerindedir, $Y$ ayağı $CA$ ışını üzerindedir ve $IX = IY$. Demek ki $IY = IZ$.
 
-Şimdi $A$ köşesine bakalım. $I$ noktası $\angle BAC$ açısının iç bölgesindedir ve $\angle BAC < 90^\circ$. @exr:iso-feet-on-arms uyarınca $Z$ ve $Y$ ayakları $AB$ ve $AC$ ışınları üzerindedir ve $A$'dan farklıdır. Bunlar @thm:iso-angle-bisector (b) kısmının koşullarıdır ve $IY = IZ$ olduğundan $I$, $\angle A$ açısının açıortayı üzerindedir.
+Şimdi $A$ köşesine bakalım. $I$ noktası $\angle BAC$ açısının iç bölgesindedir ve $\angle BAC < 90^\circ$. @exr:iso-feet-on-arms uyarınca $Z$ ve $Y$ ayakları $AB$ ve $AC$ ışınları üzerindedir ve $A$'dan farklıdır. Bunlar @thm:iso-angle-bisector (b) maddesinin koşullarıdır ve $IY = IZ$ olduğundan $I$, $\angle A$ açısının açıortayı üzerindedir.
 
 Son olarak $X$, hem $BC$ ışını hem $CB$ ışını üzerinde olduğu için $BC$ doğru parçası üzerindedir. Aynı biçimde $Y$, $CA$ kenarı üzerinde, $Z$ da $AB$ kenarı üzerindedir. $I$ noktası $B$ ile $D$ arasında olduğundan $BC$ doğrusunun $A$'yı içeren tarafındadır (@lem:prf-ray-one-side). Diğer iki kenar için de aynısı geçerlidir: $I$, üçgenin iç bölgesindedir.
 :::
 
-İspattaki adlandırma adımı, Bölüm 4'teki notu (@rem:iso-feet) kullandığımız yerdir. Geniş bir açının iç bölgesindeki bir noktanın dikme ayakları, açının kollarının dışına düşebilir. Bir üçgende üç açıdan ikisi dardır ve ispat (b) kısmını yalnızca dar bir açıda uygular.
+İspattaki adlandırma adımı, Bölüm 4'teki notu (@rem:iso-feet) kullandığımız yerdir. Geniş bir açının iç bölgesindeki bir noktanın dikme ayakları, açının kollarının dışına düşebilir. Bir üçgende üç açıdan ikisi dardır ve ispat (b) maddesini yalnızca dar bir açıda uygular.
 
 ::: definition def:ctr-incentre (İç teğet çemberin merkezi ve iç teğet çember)
 @thm:ctr-incentre içindeki $I$ noktasına $ABC$ üçgeninde **iç teğet çemberin merkezi** denir. Merkezi $I$ ve yarıçapı $r = IX$ olan çembere üçgenin **iç teğet çember**i denir, $r$ de iç teğet çemberin yarıçapıdır.
@@ -39,8 +39,8 @@ Son olarak $X$, hem $BC$ ışını hem $CB$ ışını üzerinde olduğu için $B
 ## İç teğet çemberin yarıçapı ve alan
 
 İç teğet çemberin merkezi üçgeni $IBC$, $ICA$ ve $IAB$ üçgenlerine ayırır. $X$, $Y$, $Z$ ayakları kenarlar üzerinde olduğundan bu üçgenlerin her birinin, $ABC$ üçgeninin bir kenarına ait yüksekliği $r$'dir. $a = BC$, $b = CA$ ve $c = AB$ yazalım. $ABC$ üçgeninin alanı üç alanın toplamıdır (S7; Bölüm 10 bunu alan aksiyomlarından ispatlar), dolayısıyla
-$$ \operatorname{area}(ABC) = \tfrac{1}{2} a r + \tfrac{1}{2} b r + \tfrac{1}{2} c r = \tfrac{1}{2} (a + b + c)\, r . $$
-Yarı çevre $s = \tfrac{1}{2}(a + b + c)$ ile bu, $\operatorname{area}(ABC) = r s$ olarak yazılır.
+$$ \operatorname{A}(ABC) = \tfrac{1}{2} a r + \tfrac{1}{2} b r + \tfrac{1}{2} c r = \tfrac{1}{2} (a + b + c)\, r . $$
+Yarı çevre $s = \tfrac{1}{2}(a + b + c)$ ile bu, $\operatorname{A}(ABC) = r s$ olarak yazılır.
 
 ::: example ex:ctr-inradius (Bir dik üçgenin iç teğet çemberinin yarıçapı)
 Kenarları 3, 4 ve 5 cm olan üçgenin dik açısı 3 ve 4 kenarları arasındadır, bu yüzden alanı $\tfrac{1}{2} \cdot 3 \cdot 4 = 6\ \text{cm}^2$'dir. Yarı çevresi $s = 6$ cm'dir, dolayısıyla $r = 6 / 6 = 1$ cm olur. İç teğet çemberin çapı 2 cm'dir.

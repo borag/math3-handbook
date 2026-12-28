@@ -32,7 +32,7 @@ $BA$'nın zıt ışını üzerinde, @fig:iso-triangle-inequality içindeki gibi,
 | 5. $AD > AC$ | 4 ve $\triangle ACD$ içinde @thm:iso-larger-side (b) |
 | 6. $AB + BC > AC$ | 5, çünkü $AD = AB + BC$ |
 
-Köşelerin adları isteğe bağlıdır, bu yüzden aynı ispat her kenar için işe yarar.
+Köşelere hangi adları verdiğimiz önemli değildir, bu yüzden aynı ispat her kenar için geçerlidir.
 :::
 
 Eşitsizlikte eşitlik hâli yoktur, çünkü $A$, $B$ ve $C$ doğrusal değildir. Doğrusal üç nokta için, Bölüm 1'deki gibi, $B$ noktası $A$ ile $C$ arasındaysa $AB + BC = AC$ olur. İkisi birlikte, herhangi üç nokta için şunu verir:
@@ -64,7 +64,7 @@ Bir üçgenin iki kenarı 4 cm ve 9 cm'dir. @cor:iso-difference gereği üçünc
 :::
 
 ::: example ex:iso-road-crossing (Bir yolu geçen patika)
-$A$ ve $B$ köyleri, düz bir $\ell$ yolunun iki ayrı yanında yer alıyor. Bir patika $A$'dan yolun bir $X$ noktasına, oradan da $B$'ye gidiyor. Hangi $X$ noktası $AX + XB$ uzunluğunu en kısa yapar? Aksiyom 3 (b) gereği $AB$ doğru parçası $\ell$ ile bir $X_0$ noktasında kesişir ve $AX_0 + X_0B = AB$ olur. $\ell$ üzerindeki başka her $X$ noktası için $A$, $X$, $B$ doğrusal değildir, çünkü $AB$ doğrusu $\ell$ ile yalnızca $X_0$'da kesişir. Bu yüzden üçgen eşitsizliğine göre $AX + XB > AB$ olur. En iyi nokta, $AB$ düz doğru parçasının yolu kestiği $X_0$'dır. $A$ ve $B$, $\ell$'nin aynı yanında olduğunda soru daha zordur; @exr:iso-heron-reflection onu çözer.
+$A$ ve $B$ köyleri, düz bir $\ell$ yolunun iki farklı tarafında yer alıyor. Bir patika $A$'dan yolun bir $X$ noktasına, oradan da $B$'ye gidiyor. Hangi $X$ noktası $AX + XB$ uzunluğunu en kısa yapar? Aksiyom 3 (b) gereği $AB$ doğru parçası $\ell$ ile bir $X_0$ noktasında kesişir ve $AX_0 + X_0B = AB$ olur. $\ell$ üzerindeki başka her $X$ noktası için $A$, $X$, $B$ doğrusal değildir, çünkü $AB$ doğrusu $\ell$ ile yalnızca $X_0$'da kesişir. Bu yüzden üçgen eşitsizliğine göre $AX + XB > AB$ olur. En iyi nokta, $AB$ düz doğru parçasının yolu kestiği $X_0$'dır. $A$ ve $B$, $\ell$'nin aynı tarafında olduğunda soru daha zordur; @exr:iso-heron-reflection onu çözer.
 :::
 
 ::: pitfall pit:iso-straight-line-proof (Düz doğrunun en kısa olduğuna dair bir ispat)

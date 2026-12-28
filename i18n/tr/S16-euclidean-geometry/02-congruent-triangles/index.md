@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Üç tahta çubuğu uçlarından, eklemler dönebilecek biçimde, iğnelerle birleştirin. Çerçeveyi istediğiniz gibi itip çekin: şeklini korur. Dört çubuğu aynı biçimde birleştirip bir kare yapın: kare, @fig:cgr-opening içindeki gibi hemen bir eşkenar dörtgene katlanır. Ustalar bunu iyi bilir. Vinçler, köprüler ve ahır çatıları üçgenlerden yapılır; dört çubuklu bir bahçe kapısına da çapraz bir beşinci çubuk gerekir.
+Üç tahta çubuğu uçlarından, eklemler dönebilecek biçimde, pimlerle birleştirin. Çerçeveyi istediğiniz gibi itip çekin: şeklini korur. Dört çubuğu aynı biçimde birleştirip bir kare yapın: kare, @fig:cgr-opening içindeki gibi hemen bir eşkenar dörtgene katlanır. Ustalar bunu iyi bilir. Vinçler, köprüler ve ahır çatıları üçgenlerden yapılır; dört çubuklu bir bahçe kapısına da çapraz bir beşinci çubuk gerekir.
 
 ::: figure fig:cgr-opening {fig=s16-cgr-opening width=0.83}
 (a) Üç çubuktan oluşan üçgen şeklini korur. (b) Aynı uzunlukta dört çubuk bir kare yapar ve aynı dört çubuk birçok eşkenar dörtgen de yapar.
@@ -22,7 +22,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 2. KAK kuralının neden bir aksiyom olduğunu açıklamak ve onu ispatlarda kullanmak;
 3. bir ikizkenar üçgenin taban açılarının eşit olduğunu ispatlamak;
 4. AKA ve KKK kurallarını KAK kuralından ve Bölüm 1'in aksiyomlarından ispatlamak;
-5. uzunluklar ve açılar hakkındaki olguları eş üçgenlerle, iki sütunlu ispatla ve cümlelerle ispatlamak;
+5. uzunluklar ve açılar hakkındaki önermeleri eş üçgenlerle, iki sütunlu ispatla ve cümlelerle ispatlamak;
 6. KKA'nın bir eşlik kuralı olmadığını bir örnekle göstermek ve bir resme dayanan bir ispattaki hatayı bulmak.
 
 ## Başlamadan önce

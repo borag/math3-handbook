@@ -30,15 +30,15 @@ Yukarıdaki şekilde $ACFG$ karesinin alanı $AHLE$ dikdörtgeninin alanına, $B
 ::: proof
 İlk ifadeyi dört adımda ispatlarız. İkincisinin ispatı, $A$ yerine $B$ alınarak aynıdır.
 
-*Adım 1: $B$, $C$ ve $F$ noktaları doğrusaldır.* $\angle ACB$ ve $\angle ACF$ açıları diktir ve $B$ ile $F$, $AC$ doğrusunun zıt taraflarındadır. Bu yüzden iki açı birlikte bir doğru açı oluşturur ve $F$, $CB$ ışınının zıt ışını üzerindedir. Aynı biçimde $A$, $C$ ve $M$ de doğrusaldır.
+*1. adım: $B$, $C$ ve $F$ noktaları doğrusaldır.* $\angle ACB$ ve $\angle ACF$ açıları diktir ve $B$ ile $F$, $AC$ doğrusunun farklı taraflarındadır. Bu yüzden iki açı birlikte bir doğru açı oluşturur ve $F$, $CB$ ışınının zıt ışını üzerindedir. Aynı biçimde $A$, $C$ ve $M$ de doğrusaldır.
 
-*Adım 2: $GAB$ ve $CAE$ üçgenleri eştir.* $GA = CA$ ve $AB = AE$'dir, çünkü bunlar aynı karelerin kenarlarıdır. $\angle GAB$ açısı, $\angle GAC$ dik açısı ile $\angle CAB$ açısından oluşur. $\angle CAE$ açısı ise $\angle CAB$ açısı ile $\angle BAE$ dik açısından oluşur. Böylece $\angle GAB = 90^\circ + \angle A = \angle CAE$ olur ve KAK eşlik kuralı (@def:cgr-axiom-sas) $\triangle GAB \cong \triangle CAE$ sonucunu verir. Özellikle iki üçgenin alanı eşittir.
+*2. adım: $GAB$ ve $CAE$ üçgenleri eştir.* $GA = CA$ ve $AB = AE$'dir, çünkü bunlar aynı karelerin kenarlarıdır. $\angle GAB$ açısı, $\angle GAC$ dik açısı ile $\angle CAB$ açısından oluşur. $\angle CAE$ açısı ise $\angle CAB$ açısı ile $\angle BAE$ dik açısından oluşur. Böylece $\angle GAB = 90^\circ + \angle A = \angle CAE$ olur ve KAK eşlik kuralı (@def:cgr-axiom-sas) $\triangle GAB \cong \triangle CAE$ sonucunu verir. Özellikle iki üçgenin alanı eşittir.
 
-*Adım 3: $GAB$ üçgeni, $ACFG$ karesinin yarısıdır.* Taban olarak $AG$'yi alın. Adım 1'e göre $BF$ doğrusu $AC$'ye diktir, bu yüzden $AG$'ye paraleldir. Dolayısıyla $B$'nin $AG$ doğrusuna uzaklığı, $AG$ ve $CF$ paralel doğruları arasındaki uzaklıktır ve bu uzaklık $AC$'dir (@cor:pgm-parallel-segments). Üçgenin alanı $\tfrac12 \cdot AG \cdot AC = \tfrac12 b^2$ olur, yani karenin alanının yarısıdır.
+*3. adım: $GAB$ üçgeni, $ACFG$ karesinin yarısıdır.* Taban olarak $AG$'yi alın. 1. adıma göre $BF$ doğrusu $AC$'ye diktir, bu yüzden $AG$'ye paraleldir. Dolayısıyla $B$'nin $AG$ doğrusuna uzaklığı, $AG$ ve $CF$ paralel doğruları arasındaki uzaklıktır ve bu uzaklık $AC$'dir (@cor:pgm-parallel-segments). Üçgenin alanı $\tfrac12 \cdot AG \cdot AC = \tfrac12 b^2$ olur, yani karenin alanının yarısıdır.
 
-*Adım 4: $CAE$ üçgeni, $AHLE$ dikdörtgeninin yarısıdır.* Taban olarak $AE$'yi alın. $C$ noktası, $AE$'ye paralel olan $HL$ doğrusu üzerindedir. Dolayısıyla $C$'nin $AE$ doğrusuna uzaklığı, bu paralel doğrular arasındaki $AH$ uzaklığıdır. Üçgenin alanı $\tfrac12 \cdot AE \cdot AH$ olur, yani $AHLE$ dikdörtgeninin alanının yarısıdır.
+*4. adım: $CAE$ üçgeni, $AHLE$ dikdörtgeninin yarısıdır.* Taban olarak $AE$'yi alın. $C$ noktası, $AE$'ye paralel olan $HL$ doğrusu üzerindedir. Dolayısıyla $C$'nin $AE$ doğrusuna uzaklığı, bu paralel doğrular arasındaki $AH$ uzaklığıdır. Üçgenin alanı $\tfrac12 \cdot AE \cdot AH$ olur, yani $AHLE$ dikdörtgeninin alanının yarısıdır.
 
-Adım 2'den 4'e kadar olanlara göre $ACFG$ karesi ile $AHLE$ dikdörtgeni aynı alanın iki katıdır, bu yüzden eşittirler. İkinci ifadeyle birlikte, iki dikdörtgenden oluşan $ABDE$ karesinin alanı, $ACFG$ ve $BCMN$ karelerinin alanları toplamına eşittir.
+2., 3. ve 4. adımlara göre $ACFG$ karesinin alanı da $AHLE$ dikdörtgeninin alanı da aynı üçgen alanının iki katıdır, bu yüzden bu iki alan eşittir. İkinci ifadeyle birlikte, iki dikdörtgenden oluşan $ABDE$ karesinin alanı, $ACFG$ ve $BCMN$ karelerinin alanları toplamına eşittir.
 :::
 
 Sayılarla ifade edersek $AHLE$ dikdörtgeninin kenarları $AE = c$ ve $AH = q$'dur, bu yüzden ispat $b^2 = qc$ sonucunu verir, aynı biçimde $a^2 = pc$ olur. Bunlar @thm:pyt-altitude içindeki iki denklemdir. İki ispat aynı denklemlere farklı yollardan ulaşır: biri benzer üçgenlerin oranlarıyla, öbürü alanlarla. Denklemleri toplamak $a^2 + b^2 = (p + q)c = c^2$ sonucunu verir, bu da @eq:pyt-main ile verilen bağıntıdır.
@@ -48,7 +48,7 @@ Santimetre cinsinden $a = 6$ ve $b = 8$ olsun, yani $c = 10$. $AC$ üzerindeki k
 :::
 
 ::: remark rem:pyt-euclid-steps (İspat neden bir üçgeni döndürür)
-Adım 2 ispatın kalbidir. $AC$ üzerindeki kare ile $AHLE$ dikdörtgeninin biçimleri farklıdır ve düzlemin tek bir hareketi birini ötekinin üzerine götürmez. İspat iki üçgenden geçer. Her üçgen, bu biçimlerden birinin yarısıdır, çünkü tabanı ve yüksekliği o biçiminkiyle aynıdır. İki üçgen de eştir: $A$ etrafında $C$'yi $G$'ye götüren çeyrek tur, $E$'yi $B$'ye götürür. Bölüm 10 bu fikri genelleştirir: aynı paralel doğrular arasında tabanları aynı olan üçgenlerin alanları eşittir.
+İspatın en önemli adımı 2. adımdır. $AC$ üzerindeki kare ile $AHLE$ dikdörtgeninin biçimleri farklıdır ve düzlemin tek bir hareketi birini ötekinin üzerine götürmez. İspat iki üçgenden geçer. Her üçgen, bu biçimlerden birinin yarısıdır, çünkü tabanı ve yüksekliği o biçiminkiyle aynıdır. İki üçgen de eştir: $A$ etrafında $C$'yi $G$'ye götüren çeyrek tur, $E$'yi $B$'ye götürür. Bölüm 10 bu fikri genelleştirir: aynı paralel doğrular arasında tabanları aynı olan üçgenlerin alanları eşittir.
 :::
 
 ::: check chk:pyt-euclid

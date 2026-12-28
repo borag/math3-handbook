@@ -12,7 +12,7 @@ Sert kartondan bir üçgen kesin ve onu bir kurşun kalemin ucunda dengelemeye �
 Bir üçgende bir köşeden karşı kenarın orta noktasına çizilen doğru parçasına **kenarortay** denir.
 :::
 
-$ABC$ üçgeninin üç kenarortayı vardır. Bu kısımda $D$, $E$ ve $F$ sırasıyla $BC$, $CA$ ve $AB$ kenarlarının orta noktalarıdır. Böylece kenarortaylar $AD$, $BE$ ve $CF$ olur (@fig:ctr-centroid). İngilizcede istatistikteki ortanca da “median” adını taşır, ama bu başka bir kavramdır.
+$ABC$ üçgeninin üç kenarortayı vardır. Bu kısımda $D$, $E$ ve $F$ sırasıyla $BC$, $CA$ ve $AB$ kenarlarının orta noktalarıdır. Böylece kenarortaylar $AD$, $BE$ ve $CF$ olur (@fig:ctr-centroid).
 
 ::: theorem thm:ctr-centroid (Kenarortaylar noktadaştır)
 $ABC$ üçgeninin üç kenarortayı tek bir $G$ noktasında kesişir. Bu nokta her kenarortayı köşeden başlayarak $2 : 1$ oranında böler:
@@ -26,7 +26,7 @@ $AD$, $BE$ ve $CF$ kenarortayları $G$ noktasında kesişir. $FE$ orta tabanı $
 ::: proof
 $E$ noktası $A$ ile $C$ arasındadır, $F$ noktası da $A$ ile $B$ arasındadır. @lem:ctr-cevians-cross gereği $BE$ ve $CF$ kenarortayları, $B$ ile $E$ arasında ve $C$ ile $F$ arasında bulunan bir $G$ noktasında kesişir.
 
-Orta taban teoremine (@thm:pgm-midpoint) göre $FE \parallel BC$ ve $FE = \tfrac{1}{2} BC$ olur. $GFE$ ve $GCB$ üçgenlerini karşılaştıralım. $\angle FGE$ ve $\angle CGB$ açıları ters açılardır, bu yüzden eşittir (@thm:prf-vertical-angles). $\angle GFE$ ve $\angle GCB$ açıları, $FE$ ve $BC$ paralellerini kesen $CF$ doğrusunun oluşturduğu iç ters açılardır. $E$ ve $B$ noktaları $CF$ doğrusunun zıt taraflarındadır, çünkü $BE$ doğru parçası $CF$ doğrusunu $G$ noktasında keser. Bu yüzden bu açılar eşittir (@thm:pll-parallel-alternate). AA benzerlik kuralına (@thm:smr-aa) göre $\triangle GFE \sim \triangle GCB$ olur ve oran şöyledir:
+Orta taban teoremine (@thm:pgm-midpoint) göre $FE \parallel BC$ ve $FE = \tfrac{1}{2} BC$ olur. $GFE$ ve $GCB$ üçgenlerini karşılaştıralım. $\angle FGE$ ve $\angle CGB$ açıları ters açılardır, bu yüzden eşittir (@thm:prf-vertical-angles). $\angle GFE$ ve $\angle GCB$ açıları, $FE$ ve $BC$ paralellerini kesen $CF$ doğrusunun oluşturduğu iç ters açılardır. $E$ ve $B$ noktaları $CF$ doğrusunun farklı taraflarındadır, çünkü $BE$ doğru parçası $CF$ doğrusunu $G$ noktasında keser. Bu yüzden bu açılar eşittir (@thm:pll-parallel-alternate). AA benzerlik kuralına (@thm:smr-aa) göre $\triangle GFE \sim \triangle GCB$ olur ve oran şöyledir:
 $$ \frac{GE}{GB} = \frac{GF}{GC} = \frac{FE}{CB} = \frac{1}{2} . $$
 Yani $BG = 2\,GE$ ve $CG = 2\,GF$ olur. Özellikle $G$, $BE$ doğru parçası üzerinde $BG = \tfrac{2}{3} BE$ koşulunu sağlayan noktadır.
 

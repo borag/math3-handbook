@@ -70,9 +70,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:iso-locus-words
-(a) Noktalar hem $AB$'nin orta dikmesi üzerinde hem de $A$ merkezli, yarıçapı 5 cm olan çember üzerindedir. Böyle iki nokta vardır, $AB$'nin her iki yanında birer tane, her biri $AB$'nin orta noktasına 4 cm uzaklıkta (Pisagor bağıntısıyla $\sqrt{25 - 9} = 4$).
+(a) Noktalar hem $AB$'nin orta dikmesi üzerinde hem de $A$ merkezli, yarıçapı 5 cm olan çember üzerindedir. Böyle iki nokta vardır, $AB$'nin her iki tarafında birer tane, her biri $AB$'nin orta noktasına 4 cm uzaklıkta (Pisagor bağıntısıyla $\sqrt{25 - 9} = 4$).
 
-(b) $\ell$'ye paralel, her iki yanında birer tane olan ve her biri $\ell$'ye 2 cm uzaklıkta bulunan iki doğru.
+(b) $\ell$'ye paralel, her iki tarafında birer tane olan ve her biri $\ell$'ye 2 cm uzaklıkta bulunan iki doğru.
 
 (c) Dik açının açıortayı, köşesi hariç, @thm:iso-angle-bisector ve @exr:iso-feet-on-arms gereği.
 :::
@@ -82,7 +82,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:iso-distance-numbers
-(a) Hayır: $P$'den $\ell$'ye giden her doğru parçası en az 6 cm uzunluğundadır (@thm:iso-shortest). 6 cm için bir nokta vardır: dikme ayağı $F$. 10 cm için iki nokta vardır, $F$'nin her iki yanında birer tane (@ex:iso-rhs-use bunların $F$'ye eşit uzaklıkta olduğunu gösterir).
+(a) Hayır: $P$'den $\ell$'ye giden her doğru parçası en az 6 cm uzunluğundadır (@thm:iso-shortest). 6 cm için bir nokta vardır: dikme ayağı $F$. 10 cm için iki nokta vardır, $F$'nin her iki tarafında birer tane (@ex:iso-rhs-use bunların $F$'ye eşit uzaklıkta olduğunu gösterir).
 
 (b) $FQ = \sqrt{10^2 - 6^2} = 8$ cm.
 :::
@@ -98,7 +98,7 @@ $BEC$ ve $CFB$ üçgenlerinin $E$ ve $F$'de dik açıları, ortak hipotenüsleri
 ::: solution exr:iso-converse-alt
 $\angle B = \angle C$ olsun ve $AB \ne AC$ varsayalım; diyelim $AC > AB$ (öbür durum $B$ ile $C$ yer değiştirerek aynıdır). @thm:iso-larger-side (a) gereği $\angle B > \angle C$ olur ve bu bir çelişkidir. Yani $AB = AC$.
 
-@thm:iso-larger-side (a) şıkkının ispatı Aksiyom 2'yi, taban açıları teoremini, dış açı eşitsizliğini ve Aksiyom 4 (c)'yi kullanır. @thm:iso-converse teoremini kullanmaz, bu yüzden yeni ispat döngüsel değildir.
+@thm:iso-larger-side (a) maddesinin ispatı Aksiyom 2'yi, taban açıları teoremini, dış açı eşitsizliğini ve Aksiyom 4 (c)'yi kullanır. @thm:iso-converse teoremini kullanmaz, bu yüzden yeni ispat döngüsel değildir.
 :::
 
 ::: solution exr:iso-hypotenuse
@@ -138,11 +138,11 @@ $F$ ve $G$, $\ell_1$ ve $\ell_2$ üzerindeki dikme ayakları olsun. Önce $PF = 
 ::: solution exr:iso-two-lines-locus
 $F$ ve $G$, $P$'den $\ell_1$ ve $\ell_2$'ye indirilen dikmelerin ayakları olsun.
 
-$OP$ doğrusu dört açıdan birini ikiye bölsün. $OP$ doğrusu iki zıt ışından oluşur. Bunlardan biri bir açıyı ikiye bölüyorsa, öbürü @thm:prf-vertical-angles gereği ters açısını ikiye böler. Yani $OP$ ışını dört açıdan birini ikiye böler ve @thm:iso-angle-bisector (a) gereği $PF = PG$ olur.
+$OP$ doğrusu dört açıdan birini iki eş açıya ayırsın. $OP$ doğrusu iki zıt ışından oluşur. Bunlardan biri bir açıyı iki eş açıya ayırıyorsa, öbürü @thm:prf-vertical-angles gereği ters açısını iki eş açıya ayırır. Yani $OP$ ışını dört açıdan birini iki eş açıya ayırır ve @thm:iso-angle-bisector (a) gereği $PF = PG$ olur.
 
 Tersine, $PF = PG$ olsun. $P$ iki doğrunun da üzerinde değildir: $P$, $\ell_1$ üzerinde olsaydı $PF = 0 = PG$ olurdu ve $P$ iki doğru üzerinde de olurdu, yani $P = O$ olurdu. Demek ki $P$, dört açıdan birinin iç bölgesindedir. Bu açının kolları $\ell_1$ üzerindeki $r_1$ ve $\ell_2$ üzerindeki $r_2$ olsun, ölçüsü $\theta$ olsun ve $a$, $r_1$ ile $OP$ ışını arasındaki açı olsun. Aksiyom 4 (c) gereği $OP$ ışını ile $r_2$ arasındaki açı $\theta - a$'dır. $F$, $r_1$ üzerindeyse $\angle FOP = a$; $F$ zıt ışın üzerindeyse $\angle FOP = 180^\circ - a$'dır (komşu bütünler açılar). Aynı şekilde $\angle GOP$, $\theta - a$ ya da $180^\circ - \theta + a$'dır.
 
-Dikme ayakları $O$'dan farklıdır: $F = O$ ise $PG = PF = PO$ olur, bu yüzden @thm:iso-shortest gereği $G = O$ olur ve iki doğru da $O$'da $OP$'ye dik olur; bu @thm:prf-perpendicular-unique ile çelişir. Bu yüzden $OFP$ ve $OGP$ dik üçgenleri vardır. Ortak hipotenüsleri $OP$'dir ve $PF = PG$'dir, bu yüzden @thm:iso-rhs gereği eştirler ve $\angle FOP = \angle GOP$ olur. Dört durumdan ikisi $\theta = 180^\circ$ verir ve bu yanlıştır. Diğer ikisi $a = \theta - a$ ve $180^\circ - a = 180^\circ - \theta + a$ verir. İkisi de $\theta = 2a$ der, bu yüzden $OP$ ışını $r_1$ ile $r_2$ arasındaki açıyı ikiye böler.
+Dikme ayakları $O$'dan farklıdır: $F = O$ ise $PG = PF = PO$ olur, bu yüzden @thm:iso-shortest gereği $G = O$ olur ve iki doğru da $O$'da $OP$'ye dik olur; bu @thm:prf-perpendicular-unique ile çelişir. Bu yüzden $OFP$ ve $OGP$ dik üçgenleri vardır. Ortak hipotenüsleri $OP$'dir ve $PF = PG$'dir, bu yüzden @thm:iso-rhs gereği eştirler ve $\angle FOP = \angle GOP$ olur. Dört durumdan ikisi $\theta = 180^\circ$ verir ve bu yanlıştır. Diğer ikisi $a = \theta - a$ ve $180^\circ - a = 180^\circ - \theta + a$ verir. İkisi de $\theta = 2a$ der, bu yüzden $OP$ ışını $r_1$ ile $r_2$ arasındaki açıyı iki eş açıya ayırır.
 :::
 
 ::: hint exr:iso-inside-point
@@ -181,9 +181,9 @@ $B$'yi $\ell$'ye göre yansıtın: $H$, $B$'den $\ell$'ye inen dikmenin ayağı 
 :::
 
 ::: solution exr:iso-heron-reflection
-$H$ ve $B'$ ipucundaki gibi olsun. $\ell$ doğrusu $BB'$'ye orta noktası $H$'de diktir, bu yüzden $BB'$'nin orta dikmesidir ve $\ell$ üzerindeki her $X$ için $XB = XB'$'dür (@thm:iso-perp-bisector). $A$ ve $B'$ noktaları $\ell$'nin farklı yanlarındadır, bu yüzden $AB'$ doğru parçası $\ell$'yi bir $X_0$ noktasında keser (Aksiyom 3). $\ell$ üzerindeki herhangi bir $X$ için
+$H$ ve $B'$ ipucundaki gibi olsun. $\ell$ doğrusu $BB'$'ye orta noktası $H$'de diktir, bu yüzden $BB'$'nin orta dikmesidir ve $\ell$ üzerindeki her $X$ için $XB = XB'$'dür (@thm:iso-perp-bisector). $A$ ve $B'$ noktaları $\ell$'nin farklı taraflarındadır, bu yüzden $AB'$ doğru parçası $\ell$'yi bir $X_0$ noktasında keser (Aksiyom 3). $\ell$ üzerindeki herhangi bir $X$ için
 $$AX + XB = AX + XB' \ge AB' = AX_0 + X_0B' = AX_0 + X_0B,$$
-ve eşitsizlik, $X$ noktası $AB'$ doğru parçası üzerinde olmadıkça, yani $X = X_0$ olmadıkça kesindir. Demek ki en iyi nokta $X_0$'dır. $X_0$'da $X_0A$ ve $X_0B$ doğruları $\ell$ ile eşit açılar yapar: gelme açısı yansıma açısına eşittir.
+olur. Eşitlik ancak ve ancak $X$ noktası $AB'$ doğru parçası üzerindeyse, yani $X = X_0$ ise geçerlidir. Demek ki en iyi nokta $X_0$'dır. $X_0$'da $X_0A$ ve $X_0B$ doğruları $\ell$ ile eşit açılar yapar: gelme açısı yansıma açısına eşittir.
 :::
 
 ::: hint exr:iso-median-half-sum
@@ -195,11 +195,11 @@ $MA$'ya zıt ışın üzerinde $MD = MA$ olacak şekilde $D$ seçin. $AMB$ ve $D
 :::
 
 ::: hint exr:iso-hinge
-$\triangle DEF$'yi $AB$ üzerine kopyalayın: $C$ ile $AB$'nin aynı yanında, $\angle BAG = \angle EDF$ ve $AG = AC$ olan $G$'yi alın. Sonra $\angle GAC$'nin açıortayı $BC$'yi $K$'de kessin ve $KG = KC$ olduğunu gösterin.
+$\triangle DEF$'yi $AB$ üzerine kopyalayın: $AB$'nin $C$ ile aynı tarafında, $\angle BAG = \angle EDF$ ve $AG = AC$ olan $G$'yi alın. Sonra $\angle GAC$'nin açıortayı $BC$'yi $K$'de kessin ve $KG = KC$ olduğunu gösterin.
 :::
 
 ::: solution exr:iso-hinge
-Aksiyom 4 (b) ve 2 gereği, $C$ ile $AB$ doğrusunun aynı yanında, $\angle BAG = \angle D$ ve $AG = DF = AC$ olan $G$'yi seçin. $\angle BAG < \angle BAC$ olduğu için $AG$ ışını $\angle BAC$'nin iç bölgesindedir ve $G \ne C$. KAK ile $\triangle ABG \cong \triangle DEF$, yani $BG = EF$.
+Aksiyom 4 (b) ve Aksiyom 2 gereği, $AB$ doğrusunun $C$ ile aynı tarafında, $\angle BAG = \angle D$ ve $AG = DF = AC$ olan $G$ noktasını seçin. $\angle BAG < \angle BAC$ olduğu için $AG$ ışını $\angle BAC$'nin iç bölgesindedir ve $G \ne C$. KAK ile $\triangle ABG \cong \triangle DEF$, yani $BG = EF$.
 
 $\angle GAC$'nin açıortayı $\angle BAC$'nin iç bölgesindedir, bu yüzden $BC$ doğru parçasını bir $K$ noktasında keser. $AGK$ ve $ACK$ üçgenlerinde $AG = AC$, ortak kenar $AK$ ve $A$'da eşit açılar vardır, bu yüzden KAK ile eştirler ve $KG = KC$. O zaman
 $$BC = BK + KC = BK + KG \ge BG = EF.$$

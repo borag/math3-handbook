@@ -1,5 +1,5 @@
 ---
-title: Eğer, o zaman ve karşıtı
+title: Koşullu önermeler ve karşıtları
 source: content/S16-euclidean-geometry/01-what-is-a-proof/06-prf-converse.md
 source_hash: "435509f1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -49,6 +49,6 @@ Tablo, bir karşıtın çoğu zaman yanlış olduğunu gösteriyor. Ama geometri
 
 ::: check chk:prf-converse
 1. $P$, bir $\ell$ doğrusu üzerindeki $AB$ doğru parçasının orta noktasıdır. “Bir nokta $\ell$ doğrusuna $P$ noktasında çizilen dikme üzerindeyse $A$ ve $B$'ye eşit uzaklıktadır” önermesinin hipotezini ve hükmünü yazın.
-2. “İki doğru dikse kesişir” önermesinin karşıtını yazın. Doğru mu?
+2. “İki doğru birbirine dikse kesişir” önermesinin karşıtını yazın. Doğru mu?
 3. “$n^2$ çiftse $n$ çifttir” önermesinin karşıt tersini yazın.
 :::

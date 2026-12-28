@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her ispatta her adıma bir gerekçe verin: verilen, bir aksiyom ya da daha önce ispatlanmış bir teorem. @thm:pgm-tests içindeki (c) dışındaki testlerden birini kullandığınızda dörtgenin neden dışbükey olduğunu söyleyin.
+Her ispatta her adıma bir gerekçe verin: verilen, bir aksiyom ya da daha önce ispatlanmış bir teorem. @thm:pgm-tests içindeki (c) dışındaki koşullardan birini kullandığınızda dörtgenin neden dışbükey olduğunu söyleyin.
 
 ::: exercise exr:pgm-angles {level=1}
 $ABCD$ paralelkenarında köşegenler $O$ noktasında kesişiyor.
@@ -21,7 +21,7 @@ $ABCD$ paralelkenarında köşegenler $O$ noktasında kesişiyor.
 :::
 
 ::: exercise exr:pgm-which-test {level=1}
-Her dışbükey $ABCD$ dörtgeni için verilerin onun bir paralelkenar olduğunu ispatlayıp ispatlamadığını söyleyin. İspatlıyorsa testin adını yazın. İspatlamıyorsa bu verilere sahip olan ve paralelkenar olmayan bir şeklin adını yazın.
+Her dışbükey $ABCD$ dörtgeni için verilerin onun bir paralelkenar olduğunu ispatlayıp ispatlamadığını söyleyin. İspatlıyorsa koşulun adını yazın. İspatlamıyorsa bu verilere sahip olan ve paralelkenar olmayan bir şeklin adını yazın.
 
 (a) $AB = CD$ ve $AB \parallel DC$.
 
@@ -51,10 +51,10 @@ Tabloyu kopyalayın ve her hücreye “her zaman” ya da “her zaman değil”
 
 | Özellik | Paralelkenar | Dikdörtgen | Eşkenar dörtgen | Kare |
 | --- | --- | --- | --- | --- |
-| Köşegenler birbirini ikiye böler | | | | |
+| Köşegenler birbirini ortalar | | | | |
 | Köşegenler eşittir | | | | |
-| Köşegenler diktir | | | | |
-| Her köşegen iki açıyı ikiye böler | | | | |
+| Köşegenler birbirine diktir | | | | |
+| Her köşegen iki açıyı iki eş açıya ayırır | | | | |
 | Komşu açıların toplamı $180^\circ$'dir | | | | |
 :::
 
@@ -69,7 +69,7 @@ Beş paralel doğru $t$ kesenini $A_1, \dots, A_5$ noktalarında kesiyor ve $A_1
 ::: exercise exr:pgm-true-false {level=2}
 Her önermenin doğru mu yanlış mı olduğunu söyleyin. Doğru olan her önermeyi bölümdeki bir sonuçla ispatlayın, yanlış olan her önerme için bir karşı örnek çizin.
 
-(a) Köşegenleri birbirini ikiye bölen ve eşit olan bir dörtgen dikdörtgendir.
+(a) Köşegenleri birbirini ortalayan ve eşit olan bir dörtgen dikdörtgendir.
 
 (b) Köşegenleri eşit ve dik olan bir dörtgen karedir.
 
@@ -95,7 +95,7 @@ $ABCD$ paralelkenarında $\angle A$ ve $\angle B$ açılarının açıortayları
 :::
 
 ::: exercise exr:pgm-midpoint-parallelogram {level=2}
-@thm:pgm-midpoint için ikinci bir ispat verin. $P$ noktasını metindeki gibi alın; böylece $AMCP$ dörtgeninin köşegenleri birbirini ikiye böler. $AMCP$ için @thm:pgm-tests (c) testini, sonra $MBCP$ için @thm:pgm-tests (d) testini kullanın. $MBCP$ dörtgeninin dışbükey olduğunu varsayabilirsiniz. Bu varsayım, metindeki iki sütunlu ispatın hangi satırlarının yerini tutuyor?
+@thm:pgm-midpoint için ikinci bir ispat verin. $P$ noktasını metindeki gibi alın; böylece $AMCP$ dörtgeninin köşegenleri birbirini ortalar. $AMCP$ için @thm:pgm-tests (c) koşulunu, sonra $MBCP$ için @thm:pgm-tests (d) koşulunu kullanın. $MBCP$ dörtgeninin dışbükey olduğunu varsayabilirsiniz. Bu varsayım, metindeki iki sütunlu ispatın hangi satırlarının yerini tutuyor?
 :::
 
 ::: exercise exr:pgm-medial {level=2}
@@ -137,7 +137,7 @@ Alıştırmaların şekilleri. (a) $AM$ kenarortayı, orta noktası $P$ ve $AC$'
 :::
 
 ::: exercise exr:pgm-varignon-dent {level=3}
-$ABCD$, @fig:pgm-opening (b) içindeki gibi $D$ köşesinde çöküntüsü olan bir dörtgen olsun: $D$, $ABC$ üçgeninin içindedir. $AB$, $BC$, $CD$ ve $DA$ kenarlarının orta noktaları $P$, $Q$, $R$ ve $S$'nin bir paralelkenar oluşturduğunu ispatlayın. $A$ ve $C$ noktalarının $BD$ doğrusunun zıt yanlarında olduğunu kullanabilirsiniz. @thm:pgm-varignon ispatının hangi kısmı değişmelidir?
+$ABCD$, @fig:pgm-opening (b) içindeki gibi $D$ köşesi içbükey olan bir dörtgen olsun: $D$, $ABC$ üçgeninin içindedir. $AB$, $BC$, $CD$ ve $DA$ kenarlarının orta noktaları $P$, $Q$, $R$ ve $S$'nin bir paralelkenar oluşturduğunu ispatlayın. $A$ ve $C$ noktalarının $BD$ doğrusunun farklı taraflarında olduğunu kullanabilirsiniz. @thm:pgm-varignon ispatının hangi kısmı değişmelidir?
 :::
 
 ::: exercise exr:pgm-square-inside {level=3}

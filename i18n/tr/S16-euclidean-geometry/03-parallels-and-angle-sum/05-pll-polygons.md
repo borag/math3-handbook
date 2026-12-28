@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S12, bir çokgenin iç açıları toplamını çokgeni üçgenlere bölerek bulmuştu. Bu bölmeyi çizmek kolaydır, ama bir ispat, üçgenlerin çokgeni neden doldurduğunu ve üçgenlerin açılarının çokgenin açılarını neden tam doldurduğunu söylemelidir. Bunu içe göçük yeri olmayan çokgenler için yapıyoruz.
+S12, bir çokgenin iç açıları toplamını çokgeni üçgenlere bölerek bulmuştu. Bu bölmeyi çizmek kolaydır, ama bir ispat, üçgenlerin çokgeni neden doldurduğunu ve üçgenlerin açılarının çokgenin açılarını neden tam doldurduğunu söylemelidir. Bunu içbükey olmayan, yani dışbükey çokgenler için yapıyoruz.
 
 ::: definition def:pll-convex (Dışbükey çokgen)
 Bir çokgenin her kenarı için, diğer bütün köşeleri bu kenardan geçen doğrunun aynı tarafında kalıyorsa bu çokgene **dışbükey çokgen** denir.
 :::
 
-Bir dikdörtgen, bir düzgün altıgen ve her üçgen dışbükeydir. İçe göçük yeri olan bir ok ucu dışbükey değildir: göçük yerdeki kenarlardan birinden geçen doğrunun iki yanında da köşeler vardır.
+Bir dikdörtgen, bir düzgün altıgen ve her üçgen dışbükeydir. İçbükey bir ok ucu dışbükey değildir: içbükey köşedeki kenarlardan birinden geçen doğrunun iki tarafında da köşeler vardır.
 
-Dışbükey bir $A_1 A_2 \dots A_n$ çokgeninde, $3 \le k \le n - 1$ olan her $A_k$ köşesi $\angle A_2 A_1 A_n$ açısının içinde yer alır. Gerçekten de tanıma göre $A_k$, $A_1 A_2$ doğrusunun $A_n$'nin bulunduğu tarafındadır ve $A_n A_1$ doğrusunun $A_2$'nin bulunduğu tarafındadır. İspatın ihtiyaç duyduğu olgu budur.
+Dışbükey bir $A_1 A_2 \dots A_n$ çokgeninde, $3 \le k \le n - 1$ olan her $A_k$ köşesi $\angle A_2 A_1 A_n$ açısının içinde yer alır. Gerçekten de tanıma göre $A_k$, $A_1 A_2$ doğrusunun $A_n$'nin bulunduğu tarafındadır ve $A_n A_1$ doğrusunun $A_2$'nin bulunduğu tarafındadır. İspatta gereken özellik budur.
 
 ::: theorem thm:pll-polygon-sum (Dışbükey bir çokgenin iç açıları toplamı)
 $n$ kenarlı dışbükey bir çokgenin iç açılarının toplamı $(n - 2) \cdot 180^\circ$'dir.
@@ -23,9 +23,9 @@ $n$ kenarlı dışbükey bir çokgenin iç açılarının toplamı $(n - 2) \cdo
 ::: proof
 Çokgen $A_1 A_2 \dots A_n$ olsun. $A_1$ köşesinden $A_1 A_3, A_1 A_4, \dots, A_1 A_{n-1}$ köşegenlerini çizin (@fig:pll-polygon (a)). Bu köşegenler çokgeni şu $n - 2$ üçgene böler:
 $$ A_1 A_2 A_3, \quad A_1 A_3 A_4, \quad \dots, \quad A_1 A_{n-1} A_n. $$
-Her üçgenin iç açıları toplamı @thm:pll-angle-sum gereği $180^\circ$'dir, bu yüzden hepsinin açılarının toplamı $(n - 2) \cdot 180^\circ$'dir. Bu açıların çokgenin açılarını tam olarak doldurduğunu gösterelim.
+Her üçgenin iç açıları toplamı @thm:pll-angle-sum gereği $180^\circ$'dir, bu yüzden hepsinin açılarının toplamı $(n - 2) \cdot 180^\circ$'dir. Bu açıların, çokgenin açılarını boşluk bırakmadan ve üst üste binmeden doldurduğunu gösterelim.
 
-$A_1$ köşesinde: yukarıdaki olgu gereği $A_1 A_3, \dots, A_1 A_{n-1}$ ışınları $\angle A_2 A_1 A_n$ açısının içinde bu sırayla yer alır. Açıların toplanması (@def:prf-axiom-protractor) gereği üçgenlerin $A_1$'deki açılarının toplamı $\angle A_2 A_1 A_n$'dir. $3 \le k \le n - 1$ olan bir $A_k$ köşesinde: orada iki üçgen kesişir, $A_1 A_{k-1} A_k$ ve $A_1 A_k A_{k+1}$. $A_k A_1$ köşegeni, $A_k$ köşesinde aynı gerekçeyle $\angle A_{k-1} A_k A_{k+1}$ açısının içinde yer alır. Böylece bu iki üçgenin oradaki açılarının toplamı, çokgenin $A_k$'deki açısına eşittir. $A_2$ ve $A_n$ köşelerinde yalnızca bir üçgenin köşesi vardır ve onun açısı çokgenin açısıdır. Demek ki üçgenlerin açılarının toplamı çokgenin açılarının toplamına eşittir.
+$A_1$ köşesinde: yukarıdaki özellik gereği $A_1 A_3, \dots, A_1 A_{n-1}$ ışınları $\angle A_2 A_1 A_n$ açısının içinde bu sırayla yer alır. Açıların toplanması (@def:prf-axiom-protractor) gereği üçgenlerin $A_1$'deki açılarının toplamı $\angle A_2 A_1 A_n$'dir. $3 \le k \le n - 1$ olan bir $A_k$ köşesinde: burası iki üçgenin ortak köşesidir, $A_1 A_{k-1} A_k$ ve $A_1 A_k A_{k+1}$. $A_k A_1$ köşegeni, $A_k$ köşesinde aynı gerekçeyle $\angle A_{k-1} A_k A_{k+1}$ açısının içinde yer alır. Böylece bu iki üçgenin oradaki açılarının toplamı, çokgenin $A_k$'deki açısına eşittir. $A_2$ ve $A_n$ köşelerinde yalnızca bir üçgenin köşesi vardır ve onun açısı çokgenin açısıdır. Demek ki üçgenlerin açılarının toplamı çokgenin açılarının toplamına eşittir.
 :::
 
 ::: figure fig:pll-polygon {fig=s16-pll-polygon width=0.87}
@@ -59,7 +59,7 @@ Dışbükey bir beşgenin açıları $2 : 3 : 3 : 4 : 6$ oranındadır. Toplam $
 :::
 
 ::: remark rem:pll-non-convex (İçe göçük yeri olan çokgenler)
-Göçük yerdeki açı $180^\circ$'den büyük bir açı olarak ölçülürse, @thm:pll-polygon-sum dışbükey olsun olmasın her çokgen için doğrudur. İspat daha zordur, çünkü bir köşeden çizilen köşegen çokgenin dışına çıkabilir. İspat için her çokgenin içinde kalan bir köşegeni olduğu olgusu gerekir. @exr:pll-dart dörtgen durumunu ele alır.
+İçbükey köşedeki açı $180^\circ$'den büyük bir açı olarak ölçülürse, @thm:pll-polygon-sum dışbükey olsun olmasın her çokgen için doğrudur. İspat daha zordur, çünkü bir köşeden çizilen köşegen çokgenin dışına çıkabilir. İspat için her çokgenin içinde kalan bir köşegeni olduğunu bilmek gerekir. @exr:pll-dart dörtgen durumunu ele alır.
 :::
 
 ::: check chk:pll-polygons

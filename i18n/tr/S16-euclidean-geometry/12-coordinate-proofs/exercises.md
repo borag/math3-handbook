@@ -55,7 +55,7 @@ $A = (1, 2)$, $B = (5, 3)$ ve $C = (6, 7)$ noktaları bir $ABCD$ paralelkenarın
 :::
 
 ::: exercise exr:cop-rhombus-diagonals {level=2}
-Bir eşkenar dörtgenin köşegenlerinin dik olduğunu koordinatlarla ispatlayın. @ex:cop-parallelogram örneğindeki yerleşimi $a^2 = b^2 + c^2$ ile kullanın.
+Bir eşkenar dörtgenin köşegenlerinin birbirine dik olduğunu koordinatlarla ispatlayın. @ex:cop-parallelogram örneğindeki yerleştirmeyi $a^2 = b^2 + c^2$ ile kullanın.
 :::
 
 ::: exercise exr:cop-rectangle-diagonals {level=2}
@@ -69,7 +69,7 @@ Sonra bunu ikinci bir yolla, $ABD$ üçgeninde @thm:cop-apollonius teoremini kul
 :::
 
 ::: exercise exr:cop-isosceles-medians {level=2}
-$AB = AC$ olan bir $ABC$ üçgeninde $B$ ve $C$ köşelerinden çizilen kenarortayların eşit olduğunu koordinatlarla ispatlayın. @pit:cop-special-position buna karşı uyarırken burada $A = (0, 2h)$, $B = (-2b, 0)$, $C = (2b, 0)$ yerleşimini neden kullanabilirsiniz?
+$AB = AC$ olan bir $ABC$ üçgeninde $B$ ve $C$ köşelerinden çizilen kenarortayların eşit olduğunu koordinatlarla ispatlayın. @pit:cop-special-position buna karşı uyarırken burada $A = (0, 2h)$, $B = (-2b, 0)$, $C = (2b, 0)$ yerleştirmesini neden kullanabilirsiniz?
 :::
 
 ::: exercise exr:cop-perp-bisector-equation {level=2}
@@ -118,7 +118,7 @@ $$ P = \bigl( x_1 + t(x_2 - x_1),\ y_1 + t(y_2 - y_1) \bigr) . $$
 :::
 
 ::: exercise exr:cop-varignon-line {level=3}
-@thm:cop-varignon teoreminde $A \ne C$ ve $B \ne D$ olsun. $P$, $Q$, $R$ orta noktalarının ancak ve ancak $AC$ ve $BD$ doğruları paralel ya da aynı ise bir doğru üzerinde olduğunu gösterin. Hiçbir üçü bir doğru üzerinde olmayan ve bu durumu gerçekleştiren dört $A$, $B$, $C$, $D$ noktası örneği verin.
+@thm:cop-varignon teoreminde $A \ne C$ ve $B \ne D$ olsun. $P$, $Q$, $R$ orta noktalarının ancak ve ancak $AC$ ve $BD$ doğruları paralel ya da aynı ise bir doğru üzerinde olduğunu gösterin. Herhangi üçü doğrusal olmayan ve bu durumu gerçekleştiren dört $A$, $B$, $C$, $D$ noktası örneği verin.
 :::
 
 ::: exercise exr:cop-distance-line {level=3}
@@ -134,7 +134,7 @@ $\ell$, $P = (p, q)$ noktasından geçen bir doğru olsun. $\ell$'nin eğimi $m$
 :::
 
 ::: exercise exr:cop-euler-isosceles {level=3}
-@sec:cop-centres kısmındaki $A = (0, a)$, $B = (b, 0)$, $C = (c, 0)$ yerleşimini kullanın. $AB = AC$ eşitliğinin ancak ve ancak $b + c = 0$ ise sağlandığını ve bu durumda $O$, $G$ ve $H$'nin hepsinin $y$ ekseni üzerinde olduğunu gösterin. Eşkenar olmayan bir ikizkenar üçgenin Euler doğrusu nedir?
+@sec:cop-centres kısmındaki $A = (0, a)$, $B = (b, 0)$, $C = (c, 0)$ yerleştirmesini kullanın. $AB = AC$ eşitliğinin ancak ve ancak $b + c = 0$ ise sağlandığını ve bu durumda $O$, $G$ ve $H$'nin hepsinin $y$ ekseni üzerinde olduğunu gösterin. Eşkenar olmayan bir ikizkenar üçgenin Euler doğrusu nedir?
 :::
 
 ::: exercise exr:cop-incentre {level=3}
@@ -154,5 +154,5 @@ $A = (0, 0)$, $B = (4, 0)$ ve $C = (0, 3)$ olsun.
 
 (c) Bu uzaklığın, çevrel çemberin yarıçapı $R = OB$'nin yarısı olduğunu gösterin.
 
-(d) (b) ve (c) şıklarının, @rem:ctr-nine-point açıklamasındaki dokuz noktanın merkezi $N$ ve yarıçapı $\frac12 R$ olan çember üzerinde bulunduğunu neden ispatladığını açıklayın.
+(d) (b) ve (c) maddelerinin, @rem:ctr-nine-point içindeki dokuz noktanın merkezi $N$ ve yarıçapı $\frac12 R$ olan çember üzerinde bulunduğunu neden ispatladığını açıklayın.
 :::

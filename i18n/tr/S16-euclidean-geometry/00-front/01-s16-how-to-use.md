@@ -10,13 +10,13 @@ Kâğıttan bir üçgen kesin. Bir köşesi karşı kenarın doğrusuna gelecek 
 
 ## Neden okumalı
 
-Önceki kitaplarda şekilleri ölçtünüz ve onlarla ilgili gerçekler buldunuz. Bir üçgenin açılarının toplamı $180^\circ$'dir. Bir dik üçgende en uzun kenar üzerine çizilen karenin alanı, diğer iki kenar üzerine çizilen karelerin alanları toplamına eşittir. S12 Geometri ve Dönüşümler, paralel doğrularla ilgili gerçeklerden yola çıkarak bu gerçeklerin nedenlerini verdi. Bu kitap bir adım daha ileri gider. İspatsız kabul ettiğimiz kısa bir önerme listesinden, yani aksiyomlardan başlar ve diğer bütün gerçekleri bunlardan ispatlar. Yolda, yukarıdaki üçgenin üç katlama çizgisi gibi, hiçbir ölçümün önceden söyleyemeyeceği teoremlerle karşılaşırsınız.
+Önceki kitaplarda şekilleri ölçtünüz ve onlarla ilgili özellikler buldunuz. Bir üçgenin açılarının toplamı $180^\circ$'dir. Bir dik üçgende en uzun kenar üzerine çizilen karenin alanı, diğer iki kenar üzerine çizilen karelerin alanları toplamına eşittir. S12 Geometri ve Dönüşümler, paralel doğrularla ilgili özelliklerden yola çıkarak bu özelliklerin nedenlerini verdi. Bu kitap bir adım daha ileri gider. İspatsız kabul ettiğimiz kısa bir önerme listesinden, yani aksiyomlardan başlar ve diğer bütün özellikleri bunlardan ispatlar. Yolda, yukarıdaki üçgenin üç katlama çizgisi gibi, hiçbir ölçümün önceden söyleyemeyeceği teoremlerle karşılaşırsınız.
 
 Kitabı bitirdiğinizde, geometrinin bir teoremini aksiyomlardan ve kendinden önceki teoremlerden, iki sütunda ya da cümlelerle ispatlayabilirsiniz. Eş üçgenlerin kurallarını, üçgenin iç açıları toplamını, benzer üçgenlerin kurallarını, çemberin çevre açı teoremini ve Pisagor bağıntısını ispatlayabilirsiniz. Bunun tersini de yapabilirsiniz: bir ispatı okuyup gerekçesi olmayan adımı bulabilirsiniz.
 
 ## Bu kitap kimler için
 
-Kitap, okulun dokuzuncu ve onuncu yıllarındaki öğrenciler ve matematiğe yeniden başlayan, ispatın ne olduğunu öğrenmek isteyen yetişkinler için yazıldı. İspatın asıl konu olduğu okul rafının ilk kitabıdır. Üniversite matematiğine devam ederseniz, F1 İspatlar aynı fikirleri bütün matematiğe taşır.
+Kitap, 9. ve 10. sınıf öğrencileri ile matematiğe yeniden başlayan ve ispatın ne olduğunu öğrenmek isteyen yetişkinler için yazıldı. Okul kitapları dizisinde asıl konusu ispat olan ilk kitaptır. Üniversite matematiğine devam ederseniz, F1 İspatlar aynı fikirleri bütün matematiğe taşır.
 
 S12 Geometri ve Dönüşümler kitabındaki geometriye ihtiyacınız var: paralel doğrularda açılar, iç açılar toplamı, eş ve benzer şekiller, Pisagor bağıntısı ve iki nokta arasındaki uzaklık. S15 Polinomlar ve İkinci Dereceden Denklemler kitabındaki cebire de ihtiyacınız var: açmak, çarpanlarına ayırmak, karekökler ve kök formülü. Bölüm 12 ayrıca S14 Doğrusal Fonksiyonlar kitabındaki doğrunun eğimini kullanır. Önce sonraki sayfalardaki @sec:s16-are-you-ready testini çözün. Yaklaşık 25 dakika sürer. Her cevap, o beceriyi öğreten önceki kitaptaki bölümü belirtir. Böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
 
@@ -33,7 +33,7 @@ Her bölüm aynı parçalardan oluşur.
 7. Her kısmın sonunda “Kendinizi sınayın”: cevapları bölümün sonunda olan kısa sorular. Devam etmeden önce onları çözün.
 8. Notlar: fikirlerin tarihçesi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Özet: bölümün özeti ve teoremlerinin listesi.
-10. Dört basamaklı bir merdiven biçiminde alıştırmalar. Bir yıldız (★) bir kısmın doğrudan uygulamasıdır. İki yıldız (★★) bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bir ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bazıları klasik kitaplardan alınmıştır. Bir ve iki yıldızlı alıştırmaların tam çözümleri bölümün sonundadır.
+10. Dört düzeyde alıştırmalar. Bir yıldız (★) bir kısmın doğrudan uygulamasıdır. İki yıldız (★★) bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bir ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bazıları klasik kitaplardan alınmıştır. Bir ve iki yıldızlı alıştırmaların tam çözümleri bölümün sonundadır.
 
 ## Bir ispat nasıl okunur
 
@@ -41,7 +41,7 @@ Her bölüm aynı parçalardan oluşur.
 
 Bu yüzden her şekli iki kez çizin. Bir kez, neyin doğru olduğunu görmek için cetvel ve pergelle özenle çizin. Bir kez de, garip biçimli bir üçgenle kötü çizin ve ispatın yine işe yaradığını kontrol edin. İspatlardaki birçok hata ikinci şekilde ortaya çıkar.
 
-Her teoremin bir numarası ve bir adı vardır (örneğin Bölüm 1'deki ters açılar teoremi); sonraki ispatlar teoreme bunlarla başvurur. İlerledikçe teoremlerin bir listesini tutun. Kitabın sonunda liste uzun olur ve üzerindeki her teorem Bölüm 1, 2 ve 3'teki aksiyomlara dayanır.
+Her teoremin bir numarası ve bir adı vardır (örneğin Bölüm 1'deki ters açılar teoremi); sonraki ispatlar teoreme bunlarla başvurur. İlerledikçe teoremlerin bir listesini tutun. Kitabın sonunda liste uzun olur ve üzerindeki her teorem kitabın sekiz aksiyomuna dayanır.
 
 ## Kitabın planı
 

@@ -10,7 +10,7 @@ Pisagor bağıntısı, uzunluklarla ilgili soruları aritmetiğe çevirir. Bu k�
 
 ## İki nokta arasındaki uzaklık
 
-S10, Bölüm 11'de, birbirine dik iki eksenle bir düzlemde noktalar yerleştirdiniz ve her $P$ noktası $(x, y)$ koordinatlarını aldı. Yatay bir doğru üzerinde iki nokta arasındaki uzaklık, $x$ koordinatlarının farkının pozitif alınmış hâlidir. Düşey bir doğru üzerinde ise $y$ koordinatlarının farkının pozitif alınmış hâlidir. Bölüm 12 eksenleri aksiyomlarımızdan kurar. Burada bu bilgileri önceki ciltlerden alıyoruz. @fig:pyt-distance, Pisagor bağıntısının bunları nasıl bir formüle çevirdiğini gösteriyor.
+S10, Bölüm 11'de, birbirine dik iki eksenle bir düzlemde noktalar yerleştirdiniz ve her $P$ noktası $(x, y)$ koordinatlarını aldı. Yatay bir doğru üzerinde iki nokta arasındaki uzaklık, $x$ koordinatlarının farkının mutlak değeridir. Düşey bir doğru üzerinde ise $y$ koordinatlarının farkının mutlak değeridir. Bölüm 12 eksenleri aksiyomlarımızdan kurar. Burada bu bilgileri önceki ciltlerden alıyoruz. @fig:pyt-distance, Pisagor bağıntısının bunları nasıl bir formüle çevirdiğini gösteriyor.
 
 ::: corollary cor:pyt-distance (İki nokta arasındaki uzaklık)
 $P = (x_1, y_1)$ ve $Q = (x_2, y_2)$ noktaları arasındaki uzaklık şudur:
@@ -66,11 +66,11 @@ Yuvarlak bir masa tablasının çapı 2.6 m'dir. 1 m genişliğinde ve 2.4 m yü
 ::: example ex:pyt-horizon (Ne kadar uzağı görürsünüz)
 Denizden $h$ yüksekliğindeki bir kulede duruyorsunuz ve ufuk üzerindeki $T$ noktasına bakıyorsunuz. $O$ Dünya'nın merkezi, $R \approx 6370$ km de yarıçapı olsun. Gözünüzden ($E$) çıkan $ET$ bakış doğrusu Dünya'ya $T$'de değer ve Bölüm 8 bu doğrunun $OT$ yarıçapına dik olduğunu ispatlar. $OTE$ dik üçgeninde şunu buluruz:
 $$ ET^2 = (R + h)^2 - R^2 = 2Rh + h^2 . $$
-$h = 0.05$ km için, yani 50 m yüksekliğindeki bir kulede, $ET^2 = 637 + 0.0025$ olur ve $ET \approx 25$ km bulunur. $h^2$, $2Rh$ yanında çok küçük olduğundan uzaklık yaklaşık $\sqrt{2Rh}$'dir ve yüksekliğin karekökü gibi büyür. Dört kat yükseğe çıkarsanız iki kat uzağı görürsünüz.
+$h = 0.05$ km için, yani 50 m yüksekliğindeki bir kulede, $ET^2 = 637 + 0.0025$ olur ve $ET \approx 25$ km bulunur. $h^2$, $2Rh$ yanında çok küçük olduğundan uzaklık yaklaşık $\sqrt{2Rh}$'dir ve yüksekliğin karekökü gibi büyür. Yükseklik 4 katına çıkarsa görebildiğiniz uzaklık 2 katına çıkar.
 :::
 
 ::: check chk:pyt-distance
 1. $(-2, 3)$ ve $(4, -5)$ noktaları arasındaki uzaklığı bulun.
-2. Köşeleri $(0, 0)$, $(5, 0)$ ve $(1, 2)$ olan üçgen dik üçgen midir? Nerede?
+2. Köşeleri $(0, 0)$, $(5, 0)$ ve $(1, 2)$ olan üçgen dik üçgen midir? Öyleyse dik açı hangi köşededir?
 3. Ayrıtı 1 m olan bir küpün cisim köşegenini bulun.
 :::

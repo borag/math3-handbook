@@ -14,19 +14,19 @@ Bölümün girişinde bir örüntü verilmişti: 1, 2, 4, 8, 16. Her sayı kendi
 
 \(a) çiziminde hiçbir üç doğru aynı noktadan geçmez ve 31 bölge vardır. (b) çiziminde üç uzun doğru merkezden geçer ve ortadaki küçük bir bölge kaybolur: 30 bölge. İki çizim de 32 vermez. Genel konumdaki 7 nokta için 57 bölge vardır, bu da 64'ten çok uzaktır. Gerçek kural @exr:prf-regions-formula alıştırmasında bulunur.
 
-Bu örnek iki şey öğretir. Birincisi, beş durumda doğru olan bir örüntü altıncı durumda yanlış çıkabilir. İkincisi, bir çizim, biz fark etmeden özel bir durumu gösterebilir. (b) çizimindeki altıgen güzel bir seçim gibi görünür, oysa farklı sonuç veren tek seçim odur.
+Bu örnek iki şey öğretir. Birincisi, beş durumda doğru olan bir örüntü altıncı durumda yanlış çıkabilir. İkincisi, bir çizim, biz fark etmeden özel bir durumu gösterebilir. (b) çizimindeki altıgen güzel bir seçim gibi görünür, oysa farklı sonuç veren özel seçimlerden biridir.
 
 ::: example ex:prf-euler-primes (40 durumda tutan ama yanlış çıkan bir örüntü)
 $n = 0, 1, 2, 3, \dots$ için $n^2 + n + 41$ ifadesini hesaplayın. Değerler 41, 43, 47, 53, 61, 71 diye gider. Bunların her biri bir asal sayıdır ve bu durum $n = 39$'a kadar sürer; orada değer 1601'dir ve o da asaldır. Art arda kırk durum uyuyor. Ama $n = 40$ için şunu buluruz:
 $$ 40^2 + 40 + 41 = 40 \cdot 40 + 40 + 41 = 40 \cdot 41 + 41 = 41 \cdot 41, $$
-ve bu sayı asal değildir. “$n^2 + n + 41$ her zaman asaldır” önermesini yanlış çıkarmak için tek bir durum yeter. S11, Bölüm 4'teki gibi, böyle bir duruma karşı örnek denir.
+ve bu sayı asal değildir. “$n^2 + n + 41$ her zaman asaldır” önermesinin yanlış olduğunu göstermek için tek bir durum yeter. S11, Bölüm 4'teki gibi, böyle bir duruma karşı örnek denir.
 :::
 
 ## Ölçmek ispatlamak değildir
 
 S7'de kâğıttan üçgenlerin açılarını ölçmüş ve toplamlarının yaklaşık $180^\circ$ olduğunu bulmuştunuz. Açıölçer yaklaşık yarım derece duyarlıkla okunur, bu yüzden $179^\circ$ ya da $181^\circ$ gibi bir toplam hata payının içindedir. Ölçme, $180^\circ$ ile $180.01^\circ$ arasındaki farkı gösteremez. Çizmediğimiz üçgenler hakkında da hiçbir şey söylemez: bir kilometrelik üçgenler, bir açısı $0.001^\circ$ olan üçgenler. Sonsuz sayıda üçgen vardır ve biz yalnızca birkaçını ölçebiliriz.
 
-Öte yandan bir ölçme, yanlış bir olguyu doğruymuş gibi gösterebilir. @exr:prf-pattern-fails alıştırmasında, iyi bilinen bir tahmin dört durumda kontrol edilir ve sonra yanlış çıkar. Geometride de aynısı olur: özenle yapılmış bir çizim bazı noktaların bir doğru üzerinde olduğunu düşündürür, daha iyi bir çizim ise noktaların yalnızca neredeyse doğrusal olduğunu gösterir.
+Öte yandan bir ölçme, yanlış bir iddiayı doğruymuş gibi gösterebilir. @exr:prf-pattern-fails alıştırmasında, iyi bilinen bir tahmin dört durumda kontrol edilir ve sonra yanlış çıkar. Geometride de aynısı olur: özenle yapılmış bir çizim bazı noktaların bir doğru üzerinde olduğunu düşündürür, daha iyi bir çizim ise noktaların yalnızca neredeyse doğrusal olduğunu gösterir.
 
 ## İspat nedir
 

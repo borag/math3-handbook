@@ -9,7 +9,7 @@ reviewed_by: ""
 Bölüm 1 çemberin kesin tanımını verdi: merkezi $O$ ve yarıçapı $r > 0$ olan çember, $OP = r$ olan bütün $P$ noktalarının kümesidir. Bu bölümde, başka türlü söylemediğimiz sürece “çember”, merkezi $O$ ve yarıçapı $r$ olan bir çember demektir. $P$ noktası çemberin üzerindeyken $OP$ doğru parçasına da yarıçap denir. Yani bu sözcük hem doğru parçasının hem de onun uzunluğu olan $r$'nin adıdır. Bir $X$ noktası, $OX < r$ ise çemberin *içindedir*, $OX > r$ ise çemberin *dışındadır*.
 
 ::: definition def:cir-chord (Kiriş ve merkez açı)
-Bir çemberin iki ucu çemberin üzerinde olan doğru parçasına **kiriş** denir. Merkezden geçen bir kiriş çaptır. $AB$ kirişi bir çap değilse, merkezdeki $\angle AOB$ açısı onun **merkez açı**sıdır.
+İki ucu bir çemberin üzerinde olan doğru parçasına o çemberin bir **kiriş**i denir. Merkezden geçen bir kiriş çaptır. $AB$ kirişi bir çap değilse, merkezdeki $\angle AOB$ açısı onun **merkez açı**sıdır.
 :::
 
 @fig:cir-chord (a) içinde $AB$ bir kiriştir ve $\angle AOB$ onun merkez açısıdır. $AB$ çapının bizim anlamımızda bir merkez açısı yoktur, çünkü $A$, $O$ ve $B$ doğrusaldır.
@@ -20,7 +20,7 @@ Bir çemberin iki ucu çemberin üzerinde olan doğru parçasına **kiriş** den
 
 ## Bir kirişin noktaları
 
-Bir şekil, kirişin çemberin içinde kaldığını gösterir. İlk lemma bunu ispatlar ve $AB$ doğrusunun öbür noktalarının nerede olduğunu da söyler. Bu bölümdeki konumla ilgili pek çok olgu ona dayanır.
+Bir şekil, kirişin çemberin içinde kaldığını gösterir. İlk lemma bunu ispatlar ve $AB$ doğrusunun öbür noktalarının nerede olduğunu da söyler. Bu bölümdeki konumla ilgili pek çok sonuç ona dayanır.
 
 ::: lemma lem:cir-inside (Bir kirişin noktaları)
 $A$ ve $B$ bir çemberin iki noktası olsun ve $X$, $AB$ doğrusunun $A$ ve $B$'den farklı bir noktası olsun. $X$, $A$ ile $B$ arasındaysa $X$ çemberin içindedir. $X$, $A$ ile $B$ arasında değilse $X$ çemberin dışındadır.
@@ -48,7 +48,7 @@ Bir doğrunun üç noktasının çemberin üzerinde olduğunu varsayalım. Bunla
 
 @fig:cir-chord (a) içinde, merkezden kirişin orta noktasına giden doğru kirişe dik görünüyor. Gerçekten de diktir.
 
-::: theorem thm:cir-chord-perp (Merkezden inen dikme kirişi ikiye böler)
+::: theorem thm:cir-chord-perp (Merkezden inen dikme kirişi ortalar)
 $AB$, merkezi $O$ olan bir çemberin kirişi olsun ve $M$, $AB$'nin orta noktası olsun.
 
 (a) $AB$'nin orta dikmesi $O$'dan geçer.
@@ -83,7 +83,7 @@ $AB$'nin orta dikmesi $m$ ile $BC$'nin orta dikmesi $n$, $O$'da kesişir. Merkez
 ::: proof
 $m$ ve $n$, $AB$ ve $BC$'nin orta dikmeleri olsun.
 
-$m$ ve $n$ doğruları kesişir. Kesişmediklerini, yani $m \parallel n$ olduğunu varsayalım. $AB$ doğrusu $m$'ye diktir, bu yüzden @cor:pll-perp-to-parallel gereği $n$'ye de diktir. $BC$ doğrusu da $n$'ye diktir. Demek ki $AB$ ve $BC$ doğrularının ikisi de $n$'ye diktir ve $B$'den geçer. $B$ noktası $n$ üzerinde değildir, çünkü $B$, $B$'ye ve $C$'ye eşit uzaklıkta değildir. Bu yüzden @thm:pll-perpendicular-exists gereği iki doğru aynı doğrudur ve $A$, $B$, $C$ doğrusaldır. Bu bir çelişkidir.
+$m$ ve $n$ doğruları kesişir. $m \parallel n$ ya da $m = n$ olduğunu varsayalım. $AB$ doğrusu $m$'ye diktir, bu yüzden @cor:pll-perp-to-parallel gereği $n$'ye de diktir. $BC$ doğrusu da $n$'ye diktir. Demek ki $AB$ ve $BC$ doğrularının ikisi de $n$'ye diktir ve $B$'den geçer. $B$ noktası $n$ üzerinde değildir, çünkü $B$, $B$'ye ve $C$'ye eşit uzaklıkta değildir. Bu yüzden @thm:pll-perpendicular-exists gereği iki doğru aynı doğrudur ve $A$, $B$, $C$ doğrusaldır. Bu bir çelişkidir.
 
 $O$, $m$ ile $n$'nin kesiştiği nokta olsun. @thm:iso-perp-bisector gereği $OA = OB$ ve $OB = OC$ olur. Yani merkezi $O$ ve yarıçapı $OB$ olan çember üç noktadan da geçer.
 

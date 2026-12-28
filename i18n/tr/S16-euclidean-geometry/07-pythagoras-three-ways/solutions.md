@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:pyt-euclid
 1. $\triangle NBA$. $B$ etrafında $C$'yi $N$'ye götüren çeyrek dönüş, $D$'yi $A$'ya götürür.
 2. $AB = 13$ cm. $A$'nın yanındaki $AHLE$ dikdörtgeninin alanı $CA$ üzerindeki karenin alanına, yani 144 cm²'ye eşittir ve $HBDL$'nin alanı 25 cm²'dir. $AE = 13$ olduğu için $AH = 144 / 13 \approx 11.08$ cm.
-3. Taban $AG$ ve yükseklik $AC$ olan üçgenin alanı için 4. olgu, yükseklik için de @cor:pgm-parallel-segments. 3. olgu karenin alanını, yani $b^2$'yi verir.
+3. 4. bilgi (tabanı $AG$, yüksekliği $AC$ olan üçgenin alanı); yükseklik için de @cor:pgm-parallel-segments. 3. bilgi karenin alanını, yani $b^2$'yi verir.
 :::
 
 ::: answer chk:pyt-garfield
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:pyt-distance
 1. $\sqrt{6^2 + 8^2} = 10$.
-2. Kenarların kareleri $25$, $1 + 4 = 5$ ve $16 + 4 = 20$'dir. $5 + 20 = 25$ olduğu için üçgen diktir ve dik açı $(1, 2)$ noktasındadır.
+2. Kenarların kareleri $25$, $1 + 4 = 5$ ve $16 + 4 = 20$'dir. $5 + 20 = 25$ olduğu için üçgen dik üçgendir ve dik açı $(1, 2)$ noktasındadır.
 3. $\sqrt{1 + 1 + 1} = \sqrt3 \approx 1.73$ m.
 :::
 
@@ -51,11 +51,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pyt-altitude-numbers
-$AB = 20$. @thm:pyt-altitude ile $CH^2 = 4 \cdot 16 = 64$, bu yüzden $CH = 8$. $AC^2 = AH \cdot AB = 80$, bu yüzden $AC = 4\sqrt5 \approx 8.94$. $BC^2 = HB \cdot AB = 320$, bu yüzden $BC = 8\sqrt5 \approx 17.89$. Kontrol: $80 + 320 = 400 = 20^2$.
+$AB = 20$. @thm:pyt-altitude gereği $CH^2 = 4 \cdot 16 = 64$, bu yüzden $CH = 8$. $AC^2 = AH \cdot AB = 80$, bu yüzden $AC = 4\sqrt5 \approx 8.94$. $BC^2 = HB \cdot AB = 320$, bu yüzden $BC = 8\sqrt5 \approx 17.89$. Kontrol: $80 + 320 = 400 = 20^2$.
 :::
 
 ::: solution exr:pyt-euclid-rectangles
-$AB = \sqrt{64 + 225} = 17$ cm. @thm:pyt-euclid ile $A$'nın yanındaki $AHLE$ dikdörtgeninin alanı $CA$ üzerindeki karenin alanına, yani 225 cm²'ye eşittir ve $HBDL$'nin alanı $BC$ üzerindeki karenin alanına, yani 64 cm²'ye eşittir. İki dikdörtgenin de bir kenarı 17 cm'dir, bu yüzden $AH = 225 / 17 \approx 13.24$ cm ve $HB = 64 / 17 \approx 3.76$ cm. Toplamları $289 / 17 = 17$ cm'dir.
+$AB = \sqrt{64 + 225} = 17$ cm. @thm:pyt-euclid gereği $A$'nın yanındaki $AHLE$ dikdörtgeninin alanı $CA$ üzerindeki karenin alanına, yani 225 cm²'ye eşittir ve $HBDL$'nin alanı $BC$ üzerindeki karenin alanına, yani 64 cm²'ye eşittir. İki dikdörtgenin de bir kenarı 17 cm'dir, bu yüzden $AH = 225 / 17 \approx 13.24$ cm ve $HB = 64 / 17 \approx 3.76$ cm. Toplamları $289 / 17 = 17$ cm'dir.
 :::
 
 ::: solution exr:pyt-classify
@@ -75,7 +75,7 @@ Her durumda en uzun kenarın karesini, diğer iki karenin toplamıyla karşıla�
 ::: solution exr:pyt-distance-points
 (a) $\sqrt{5^2 + 12^2} = 13$ ve $\sqrt{3^2 + 4^2} = 5$.
 
-(b) Kenarların kareleri: $(1, 0)$ ile $(3, 4)$ arası için $2^2 + 4^2 = 20$, $(1, 0)$ ile $(-3, 2)$ arası için $4^2 + 2^2 = 20$, $(3, 4)$ ile $(-3, 2)$ arası için $6^2 + 2^2 = 40$. $20 + 20 = 40$ olduğu için @thm:pyt-converse ile üçgenin $(1, 0)$ noktasında bir dik açısı vardır. Üçgen aynı zamanda ikizkenardır.
+(b) Kenarların kareleri: $(1, 0)$ ile $(3, 4)$ arası için $2^2 + 4^2 = 20$, $(1, 0)$ ile $(-3, 2)$ arası için $4^2 + 2^2 = 20$, $(3, 4)$ ile $(-3, 2)$ arası için $6^2 + 2^2 = 40$. $20 + 20 = 40$ olduğu için @thm:pyt-converse gereği üçgenin $(1, 0)$ noktasında bir dik açısı vardır. Üçgen aynı zamanda ikizkenardır.
 
 (c) $(x, y)$ noktası, $x^2 + y^2 = 25$ olduğunda çemberin üzerindedir. Bu, $(5, 0)$, $(3, 4)$ ve $(-3, -4)$ için sağlanır, ama $x^2 + y^2 = 32$ olan $(4, 4)$ için sağlanmaz.
 :::
@@ -95,7 +95,7 @@ Kenarlar $16k$ ve $9k$ olsun. O zaman $(256 + 81) k^2 = 140^2$, bu yüzden $k = 
 :::
 
 ::: solution exr:pyt-rhombus
-Eşkenar dörtgen bir paralelkenardır, bu yüzden köşegenleri birbirini ikiye böler (@thm:pgm-properties) ve birbirine diktir (@thm:pgm-rectangle-rhombus). Köşegenler onu dik kenarları 5 cm ve 12 cm olan dört dik üçgene böler. Bu yüzden kenar $\sqrt{25 + 144} = 13$ cm'dir ve alan $4 \cdot \tfrac12 \cdot 5 \cdot 12 = 120$ cm²'dir. Bu, köşegenlerin çarpımının yarısıdır.
+Eşkenar dörtgen bir paralelkenardır, bu yüzden köşegenleri birbirini ortalar (@thm:pgm-properties) ve birbirine diktir (@thm:pgm-rectangle-rhombus). Köşegenler onu dik kenarları 5 cm ve 12 cm olan dört dik üçgene böler. Bu yüzden kenar $\sqrt{25 + 144} = 13$ cm'dir ve alan $4 \cdot \tfrac12 \cdot 5 \cdot 12 = 120$ cm²'dir. Bu, köşegenlerin çarpımının yarısıdır.
 :::
 
 ::: solution exr:pyt-isosceles-height
@@ -127,11 +127,11 @@ Bu yüzden $MA = MB = MC = \tfrac12 \sqrt{a^2 + b^2} = \tfrac{c}{2}$. Çapı $AB
 ::: solution exr:pyt-acute-range
 (a) Üçgen eşitsizliğiyle (@thm:iso-triangle-inequality) $12 - 5 < x < 12 + 5$, bu yüzden $x$, $8, 9, \ldots, 16$ sayılarından biridir.
 
-(b) $x \le 12$ ise en uzun kenar 12'dir ve karşısındaki açı, $144 < 25 + x^2$ olduğunda, yani $x^2 > 119$ olduğunda dardır. Bu, $x = 11$ ve $x = 12$ için geçerlidir. 119 bir kare olmadığı için açı hiçbir zaman dik değildir. $x \ge 13$ ise en uzun kenar $x$'tir ve $x^2$'yi $169$ ile karşılaştırırız: $x = 13$ için dik, $x = 14$, 15 ve 16 için geniş açılı. Yani üçgen $x = 13$ için diktir, $x = 11$ ve 12 için dar açılıdır, $x = 8$, 9, 10, 14, 15 ve 16 için geniş açılıdır.
+(b) $x \le 12$ ise en uzun kenar 12'dir ve karşısındaki açı, $144 < 25 + x^2$ olduğunda, yani $x^2 > 119$ olduğunda dardır. Bu, $x = 11$ ve $x = 12$ için geçerlidir. 119 bir kare olmadığı için açı hiçbir zaman dik değildir. $x \ge 13$ ise en uzun kenar $x$'tir ve $x^2$'yi $169$ ile karşılaştırırız: $x = 13$ için dik açılı, $x = 14$, 15 ve 16 için geniş açılı. Yani üçgen $x = 13$ için dik açılıdır, $x = 11$ ve 12 için dar açılıdır, $x = 8$, 9, 10, 14, 15 ve 16 için geniş açılıdır.
 :::
 
 ::: hint exr:pyt-bhaskara
-Küçük karenin her kenarı, bir uzun dik kenar $b$'nin, sonraki üçgenin kısa dik kenarı $a$ kesilmiş kalan parçasıdır. Küçük karenin açıları için üçgenlerin dik açılarını kullanın.
+Bir üçgenin uzun dik kenarından ($b$) sonraki üçgenin kısa dik kenarı ($a$) kadar bir parça çıkarılırsa küçük karenin bir kenarı kalır. Küçük karenin açıları için üçgenlerin dik açılarını kullanın.
 :::
 
 ::: solution exr:pyt-bhaskara
@@ -151,7 +151,7 @@ Küçük karenin her kenarı, bir uzun dik kenar $b$'nin, sonraki üçgenin kıs
 $$ AC^2 + BD^2 = (p + q)^2 + r^2 + (q - p)^2 + r^2 = 2p^2 + 2q^2 + 2r^2 . $$
 Burada $AB^2 = p^2$ ve $BC^2 = AD^2 = q^2 + r^2$, bu yüzden toplam $2AB^2 + 2BC^2$'dir.
 
-(b) Üçgen $PQR$ olsun, $PQ = c$, $QR = a$, $RP = b$ olsun ve $M$, $PQ$'nun orta noktası olsun, yani $RM = m$. $MR$'nin zıt ışını üzerinde $MS = MR$ olacak şekilde $S$'yi seçin. $PRQS$ dörtgeninin $PQ$ ve $RS$ köşegenleri birbirini ikiye böler, bu yüzden bir paralelkenardır (@thm:pgm-tests). Kenarları $a$ ve $b$, köşegenleri $c$ ve $2m$'dir. (a) gereğince $c^2 + 4m^2 = 2a^2 + 2b^2$ olur.
+(b) Üçgen $PQR$ olsun, $PQ = c$, $QR = a$, $RP = b$ olsun ve $M$, $PQ$'nun orta noktası olsun, yani $RM = m$. $MR$'nin zıt ışını üzerinde $MS = MR$ olacak şekilde $S$'yi seçin. $PRQS$ dörtgeninin $PQ$ ve $RS$ köşegenleri birbirini ortalar, bu yüzden bir paralelkenardır (@thm:pgm-tests). Kenarları $a$ ve $b$, köşegenleri $c$ ve $2m$'dir. (a) gereğince $c^2 + 4m^2 = 2a^2 + 2b^2$ olur.
 :::
 
 ::: hint exr:pyt-flag
@@ -180,7 +180,7 @@ Uzunluğu $s$ olan bir doğru parçası üzerindeki yarım dairenin alanı $\tfr
 ::: solution exr:pyt-lunes
 (a) Yarım dairelerin alanları $\tfrac{\pi}{8} a^2$, $\tfrac{\pi}{8} b^2$ ve $\tfrac{\pi}{8} c^2$'dir ve Pisagor bağıntısıyla $\tfrac{\pi}{8} a^2 + \tfrac{\pi}{8} b^2 = \tfrac{\pi}{8} c^2$.
 
-(b) $T$ üçgenin alanı, $L$ iki hilalin alanı olsun. Üçgen ile iki küçük yarım daire, büyük yarım daire ile iki hilalin oluşturduğu şeklin aynısıdır. Bu yüzden $T + \tfrac{\pi}{8} a^2 + \tfrac{\pi}{8} b^2 = \tfrac{\pi}{8} c^2 + L$ ve (a) ile $L = T$. Sakızlı Hipokrates, MÖ beşinci yüzyılda ikizkenar dik üçgen için böyle bir hilalin alanını buldu. Bu, çember yaylarıyla sınırlanan bir bölgenin bulunan ilk kesin alanıdır [@oconnor1999hc]. İbn el-Heysem, yaklaşık MS 1000 yılında bu tür hilallerin alanları hakkında yazdı ve her dik üçgen için olan ifade çoğu zaman ona atfedilir [@oconnor1999ah].
+(b) $T$ üçgenin alanı, $L$ iki hilalin alanı olsun. Üçgen ile iki küçük yarım daire, büyük yarım daire ile iki hilalin oluşturduğu şeklin aynısıdır. Bu yüzden $T + \tfrac{\pi}{8} a^2 + \tfrac{\pi}{8} b^2 = \tfrac{\pi}{8} c^2 + L$ ve (a) ile $L = T$. Sakızlı Hipokrates, MÖ beşinci yüzyılda ikizkenar dik üçgen için böyle bir hilalin alanını buldu. Böylece çember yaylarıyla sınırlanan bir bölgenin alanı ilk kez tam olarak bulunmuş oldu [@oconnor1999hc]. İbn el-Heysem, yaklaşık MS 1000 yılında bu tür hilallerin alanları hakkında yazdı ve her dik üçgen için olan ifade çoğu zaman ona atfedilir [@oconnor1999ah].
 :::
 
 ::: hint exr:pyt-even-leg

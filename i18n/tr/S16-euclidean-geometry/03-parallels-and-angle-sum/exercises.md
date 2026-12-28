@@ -49,11 +49,11 @@ Bir ikizkenar üçgenin bir taban açısı $34^\circ$'dir. Eşit kenarlar arası
 :::
 
 ::: exercise exr:pll-co-interior-columns {level=2}
-Şu önermenin iki sütunlu ispatını yazın: iki paralel doğru bir kesenle kesilirse, her karşı durumlu açı çiftinin toplamı $180^\circ$'dir. İç ters açılar için yalnızca @thm:pll-parallel-alternate ve aksiyomları kullanın.
+Şu önermenin iki sütunlu ispatını yazın: iki paralel doğru bir kesenle kesilirse, her karşı durumlu açı çiftinin toplamı $180^\circ$'dir. Yalnızca aksiyomları ve iç ters açılar için @thm:pll-parallel-alternate teoremini kullanın.
 :::
 
 ::: exercise exr:pll-isosceles-parallel {level=2}
-$AB = AC$ olan bir $ABC$ üçgeninde $\ell$, $A$ noktasından geçen ve $BC$'ye paralel olan doğru olsun. $\ell$ doğrusunun üçgenin $A$ köşesindeki dış açısını ikiye böldüğünü ispatlayın.
+$AB = AC$ olan bir $ABC$ üçgeninde $\ell$, $A$ noktasından geçen ve $BC$'ye paralel olan doğru olsun. $\ell$ doğrusunun, üçgenin $A$ köşesindeki dış açısının açıortayı olduğunu ispatlayın.
 :::
 
 ::: exercise exr:pll-median-right {level=2}
@@ -69,7 +69,7 @@ Dışbükey bir $ABCD$ dörtgeninin açılarının toplamının $360^\circ$ oldu
 :::
 
 ::: exercise exr:pll-aas-use {level=2}
-Bir $ABC$ üçgeninde $\angle B = \angle C$ ve $D$, $A$ noktasından $BC$'ye inilen dikmenin ayağıdır. $BD = DC$ olduğunu ispatlayın. Hangi eşlik kuralını kullanırsınız ve neden AKA değil?
+Bir $ABC$ üçgeninde $\angle B = \angle C$ ve $D$, $A$ noktasından $BC$'ye indirilen dikmenin ayağıdır. $BD = DC$ olduğunu ispatlayın. Hangi eşlik kuralını kullanırsınız ve neden AKA değil?
 :::
 
 ::: exercise exr:pll-ssa-numbers {level=2}
@@ -93,11 +93,11 @@ Bir $ABC$ üçgeninde $B$ ve $C$ köşelerindeki dış açıların açıortaylar
 :::
 
 ::: exercise exr:pll-proclus {level=3}
-Yalnızca ilk beş aksiyomla çalışın. S önermesi şu olsun: bir doğru iki paralel doğrudan birini kesiyorsa ve o doğru değilse, diğerini de keser. Aksiyom 6'nın S'yi gerektirdiğini ve S'nin Aksiyom 6'yı gerektirdiğini ispatlayın.
+Yalnızca ilk beş aksiyomla çalışın. S önermesi şu olsun: bir doğru, iki paralel doğrudan birini kesiyorsa ve kestiği doğrunun kendisi değilse, ötekini de keser. Aksiyom 6'nın S'yi gerektirdiğini ve S'nin Aksiyom 6'yı gerektirdiğini ispatlayın.
 :::
 
 ::: exercise exr:pll-dart {level=3}
-Bir $ABCD$ dörtgeninin $D$ köşesi içe göçüktür: $D$ noktası $ABC$ üçgeninin içindedir. Dörtgenin $D$ köşesindeki açısı, $180^\circ$'den büyük olan $360^\circ - \angle ADC$ açısıdır. Dörtgenin dört açısının toplamının yine $360^\circ$ olduğunu ispatlayın.
+Bir $ABCD$ dörtgeninin $D$ köşesi içbükeydir: $D$ noktası $ABC$ üçgeninin içindedir. Dörtgenin $D$ köşesindeki açısı, $180^\circ$'den büyük olan $360^\circ - \angle ADC$ açısıdır. Dörtgenin dört açısının toplamının yine $360^\circ$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:pll-aas-neutral {level=4}
@@ -109,7 +109,7 @@ Bir $ABCD$ dörtgeninin $A$ ve $B$ köşelerindeki açıları diktir, $AD = BC$ 
 :::
 
 ::: exercise exr:pll-legendre {level=4}
-Aksiyom 6 olmadan, yani tarafsız geometride çalışın. $ABC$ bir üçgen olsun. $ABC$ ile aynı iç açılar toplamına sahip ve bir açısı en çok $\tfrac{1}{2}\angle A$ olan bir üçgen bulunduğunu ispatlayın. Sonra hiçbir üçgenin iç açılar toplamının, $\varepsilon > 0$ olmak üzere, $180^\circ + \varepsilon$ olamayacağını açıklayın.
+Aksiyom 6 olmadan, yani tarafsız geometride çalışın. $ABC$ bir üçgen olsun. $ABC$ ile aynı iç açılar toplamına sahip ve bir açısı en çok $\tfrac{1}{2}\angle A$ olan bir üçgen bulunduğunu ispatlayın. Sonra hiçbir üçgenin iç açıları toplamının, $\varepsilon > 0$ olmak üzere, $180^\circ + \varepsilon$ olamayacağını açıklayın.
 :::
 
 ## Konuşalım

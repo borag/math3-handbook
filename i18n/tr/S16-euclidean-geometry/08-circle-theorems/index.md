@@ -6,24 +6,24 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir çember çizin ve üzerinde $A$ ile $B$ noktalarını işaretleyin. $AB$ doğrusunun üstünde, çember üzerinde bir $C$ noktası seçin ve $\angle ACB$ açısını ölçün. Sonra $C$'yi doğrunun üstünde başka bir yere taşıyın ve yeniden ölçün. @fig:cir-opening üç denemeyi gösteriyor: her seferinde açı $50^\circ$'dir. Şimdi noktayı doğrunun altına, $D$'ye koyun. $\angle ADB$ açısı $130^\circ$'dir ve $D$ doğrunun altında yer değiştirince bu açı da değişmez. $50 + 130 = 180$ olduğuna dikkat edin.
+Bir çember çizin ve üzerinde $A$ ile $B$ noktalarını işaretleyin. Çember üzerinde, $AB$ doğrusunun yukarısında bir $C$ noktası seçin ve $\angle ACB$ açısını ölçün. Sonra $C$'yi doğrunun yukarısında başka bir yere taşıyın ve yeniden ölçün. @fig:cir-opening üç denemeyi gösteriyor: her seferinde açı $50^\circ$'dir. Şimdi noktayı doğrunun aşağısına, $D$'ye koyun. $\angle ADB$ açısı $130^\circ$'dir ve $D$ doğrunun aşağısında yer değiştirince bu açı da değişmez. $50 + 130 = 180$ olduğuna dikkat edin.
 
 ::: figure fig:cir-opening {fig=s16-cir-opening width=0.6}
-Çemberin $AB$ kirişinin üstündeki üç noktası $C_1$, $C_2$, $C_3$ kirişi aynı açıyla, $50^\circ$ ile görür. Kirişin altındaki $D$ noktası onu $130^\circ$ ile görür.
+Çemberin $AB$ kirişinin yukarısındaki üç noktası $C_1$, $C_2$, $C_3$ kirişi aynı açıyla, $50^\circ$ ile görür. Kirişin aşağısındaki $D$ noktası onu $130^\circ$ ile görür.
 :::
 
 Açı neden aynı kalıyor ve iki değer neden toplamda $180^\circ$ ediyor? Cevap, @sec:cir-inscribed içindeki çevre açı teoremidir: köşesi çember üzerinde olan bir açı, aynı yayı gören merkez açının yarısıdır. Bunu ispatlamadan önce kirişler ve teğetler hakkındaki temel bilgilere ihtiyacımız var. İspattan sonra teoremi, köşeleri bir çember üzerinde olan dörtgenler için kullanırız. Benzer üçgenlerle birlikte de kesişen kirişler ve kesenler için kullanırız.
 
-S7 bir çemberin parçalarını adlandırdı, çemberin uzunluğunu ve alanını ölçtü. Bu bölüm çemberler hakkındaki bilgileri Bölüm 1, 2 ve 3'teki aksiyomlardan ve onlara dayanan teoremlerden ispatlar. Yeni bir aksiyoma gerek yoktur.
+S7 bir çemberin parçalarını adlandırdı, çemberin uzunluğunu ve dairenin alanını hesapladı. Bu bölüm çemberler hakkındaki bilgileri Bölüm 1, 2 ve 3'teki aksiyomlardan ve onlara dayanan teoremlerden ispatlar. Yeni bir aksiyoma gerek yoktur.
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-1. merkezden bir kirişe indirilen dikmenin kirişi ikiye böldüğünü ispatlamak ve bir çemberin merkezini üç noktasından bulmak;
+1. merkezden bir kirişe indirilen dikmenin kirişi ortaladığını ispatlamak ve bir çemberin merkezini üç noktasından bulmak;
 2. bir teğetin değme noktasındaki yarıçapa dik olduğunu ve çemberin dışındaki bir noktadan çizilen iki teğetin eşit olduğunu ispatlamak;
 3. çevre açı teoremini bütün durumlarında ispatlamak ve açıları bulmak için kullanmak;
-4. yarım çemberdeki açının dik açı olduğunu ve bunun karşıtını ispatlamak;
+4. çapı gören çevre açının dik açı olduğunu ve bunun karşıtını ispatlamak;
 5. kirişler dörtgeninin karşılıklı açılarının toplamının $180^\circ$ olduğunu ve karşıtını ispatlamak;
 6. kesişen kirişlerin, kesenlerin ve bir teğetin parçalarının çarpımlarıyla uzunluk bulmak.
 

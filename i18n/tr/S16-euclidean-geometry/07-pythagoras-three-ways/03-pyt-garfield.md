@@ -11,7 +11,7 @@ reviewed_by: ""
 İspat, @sec:pyt-euclid içindeki alan bilgilerini ve S7, Bölüm 7'den bir bilgiyi daha kullanır: paralel kenarları $x$ ve $y$, yüksekliği $h$ olan bir yamuğun alanı $\tfrac12 (x + y) h$'dir. Bölüm 10 bu formülü de ispatlar.
 
 ::: theorem thm:pyt-garfield (Garfield'in ispatı)
-$a$ ve $b$ bir dik üçgenin dik kenarları, $c$ de hipotenüsü olsun. @fig:pyt-garfield (a) içindeki yamuğu, üçgenin iki kopyasından ve dik kenarları $c$ olan bir dik ikizkenar üçgenden kurun. Yamuğun alanı hem $\tfrac12 (a + b)^2$ hem de $ab + \tfrac12 c^2$'dir. Bu yüzden $a^2 + b^2 = c^2$.
+$a$ ve $b$ bir dik üçgenin dik kenarları, $c$ de hipotenüsü olsun. @fig:pyt-garfield (a) içindeki yamuğu, üçgenin iki kopyasından ve dik kenarları $c$ olan bir ikizkenar dik üçgenden kurun. Yamuğun alanı hem $\tfrac12 (a + b)^2$ hem de $ab + \tfrac12 c^2$'dir. Bu yüzden $a^2 + b^2 = c^2$.
 :::
 
 ::: figure fig:pyt-garfield {fig=s16-pyt-garfield width=0.95}
@@ -38,7 +38,7 @@ $ab$'yi çıkarın ve 2 ile çarpın: $a^2 + b^2 = c^2$.
 
 ## Bir karede dört üçgen
 
-Garfield'in şekli, daha eski bir şeklin yarısıdır. @fig:pyt-garfield (b) içindeki gibi, dik üçgenin dört kopyasını kenarı $a + b$ olan bir karenin içine koyun. Büyük karenin her kenarı $a$ ve $b$ parçalarına ayrılır. Yukarıdaki ispatın düşüncesi, iç şeklin her köşesinde, iç şeklin dört dik açısı olduğunu gösterir. Dört kenarı da hipotenüstür, yani şekil kenarı $c$ olan bir karedir. Şimdi alanı iki yolla hesaplayalım:
+Garfield'in şekli, daha eski bir şeklin yarısıdır. @fig:pyt-garfield (b) içindeki gibi, dik üçgenin dört kopyasını kenarı $a + b$ olan bir karenin içine koyun. Büyük karenin her kenarı $a$ ve $b$ parçalarına ayrılır. Yukarıdaki ispatta $Z$ noktası için yapılanı iç şeklin her köşesi için tekrarlarsak dört açısının da dik olduğunu görürüz. Dört kenarı da hipotenüstür, yani şekil kenarı $c$ olan bir karedir. Şimdi alanı iki yolla hesaplayalım:
 $$ (a + b)^2 = 4 \cdot \tfrac12 ab + c^2, \quad\text{yani}\quad a^2 + 2ab + b^2 = 2ab + c^2 . $$
 Bu, Garfield'in denkleminin 2 ile çarpılmış hâlidir. (b) içindeki kareyi iç karenin bir köşegeni boyunca keserseniz Garfield'in yamuğunun iki kopyasını elde edersiniz.
 

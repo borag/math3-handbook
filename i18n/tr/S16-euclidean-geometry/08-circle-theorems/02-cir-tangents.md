@@ -34,7 +34,7 @@ $P$, merkezi $O$ olan bir çemberin bir noktası olsun ve $\ell$, $P$'den geçen
 (b) Karşıt tersini ispatlarız: $\ell$, $OP$'ye dik değilse $\ell$ çemberi ikinci bir noktada keser. $\ell$ doğrusu $O$'dan geçiyorsa cetvel aksiyomuna göre $OP$'nin zıt ışınında $OQ = r$ olan bir $Q$ noktası vardır ve $Q$, $\ell$'nin çember üzerindeki ikinci noktasıdır. $\ell$ doğrusu $O$'dan geçmiyorsa $F$, $O$'dan $\ell$'ye indirilen dikmenin ayağı olsun (@fig:cir-tangent (b)). $\ell$, $OP$'ye dik olmadığı için $F \ne P$ olur. Cetvel aksiyomuna göre $\ell$ üzerinde, $F$'nin $P$ ile $Q$ arasında olduğu ve $FQ = FP$ olan bir $Q$ noktası vardır. $OFP$ ve $OFQ$ üçgenlerinin ortak kenarı $OF$'dir, $F$'de dik açıları vardır ve $FP = FQ$'dur. KAK eşlik kuralına göre eştirler, bu yüzden $OQ = OP = r$ olur. Yani $P$'den farklı $Q$ noktası çember üzerindedir.
 :::
 
-@thm:prf-perpendicular-unique gereği $P$'den geçen ve $OP$'ye dik olan tek bir doğru vardır, bu yüzden bir çemberin her noktasında tek bir teğeti vardır. (a) kısmının ispatı, teğetin $P$'den başka her noktasının çemberin dışında olduğunu da gösterir. Sonraki not, çemberin teğetinin hangi tarafında kaldığını söyler.
+@thm:prf-perpendicular-unique gereği $P$'den geçen ve $OP$'ye dik olan tek bir doğru vardır, bu yüzden bir çemberin her noktasında tek bir teğeti vardır. (a) maddesinin ispatı, teğetin $P$'den başka her noktasının çemberin dışında olduğunu da gösterir. Sonraki not, çemberin teğetinin hangi tarafında kaldığını söyler.
 
 ::: remark rem:cir-one-side (Çember, her teğetin bir tarafında kalır)
 $\ell$, $P$'deki teğet olsun. Çemberin $P$'den farklı her $Q$ noktası, $\ell$'nin $O$ merkeziyle aynı tarafındadır. Gerçekten, $OQ$ doğru parçasının $Q$'dan farklı her $X$ noktası için $OX < OQ = r$ olur, bu yüzden $X$ çemberin içindedir ve $\ell$ üzerinde değildir. $Q$ noktası da $Q \ne P$ olduğundan $\ell$ üzerinde değildir. Yani $OQ$ doğru parçası $\ell$'yi kesmez ve Aksiyom 3 (b) gereği $Q$, $O$'nun tarafındadır.
@@ -87,7 +87,7 @@ $P$'den çizilen teğetler çembere $A$ ve $B$'de değer. $OAP$ ve $OBP$ dik ü�
 :::
 
 ::: proof
-@thm:cir-tangent-radius (b) gereği $\angle OAP = \angle OBP = 90^\circ$ olur (@fig:cir-equal-tangents). $OAP$ ve $OBP$ dik üçgenlerinin ortak hipotenüsü $OP$'dir ve dik kenarları eşittir: $OA = OB = r$. DHK kuralı (@thm:iso-rhs) gereği $O \to O$, $A \to B$, $P \to P$ eşlemesiyle $\triangle OAP \cong \triangle OBP$ olur. Karşılıklı elemanların eşitliği (a) ve (b) şıklarını verir. (c) için $P$ ve $O$ noktalarının ikisi de $A$ ve $B$'den eşit uzaklıktadır ve $P \ne O$'dur. @thm:iso-perp-bisector gereği ikisi de $AB$'nin orta dikmesi üzerindedir, bu yüzden $PO$ doğrusu bu orta dikmedir.
+@thm:cir-tangent-radius (b) gereği $\angle OAP = \angle OBP = 90^\circ$ olur (@fig:cir-equal-tangents). $OAP$ ve $OBP$ dik üçgenlerinin ortak hipotenüsü $OP$'dir ve dik kenarları eşittir: $OA = OB = r$. DHK kuralı (@thm:iso-rhs) gereği $O \to O$, $A \to B$, $P \to P$ eşlemesiyle $\triangle OAP \cong \triangle OBP$ olur. Karşılıklı elemanların eşitliği (a) ve (b) maddelerini verir. (c) için $P$ ve $O$ noktalarının ikisi de $A$ ve $B$'den eşit uzaklıktadır ve $P \ne O$'dur. @thm:iso-perp-bisector gereği ikisi de $AB$'nin orta dikmesi üzerindedir, bu yüzden $PO$ doğrusu bu orta dikmedir.
 :::
 
 $PA$ ve $PB$ doğru parçaları, $P$'den çizilen teğet doğru parçalarıdır. Yani teorem şunu söyler: bir noktadan bir çembere çizilen iki teğet doğru parçası eşittir.
@@ -97,7 +97,7 @@ $ABC$ üçgeninde $AB = 7$, $BC = 8$ ve $CA = 9$ olsun. Bir çember üç kenara 
 :::
 
 ::: pitfall pit:cir-touch-cross (Diğer eğrilere teğetler)
-Bir çember için tek ortak noktası olan doğru, @rem:cir-one-side gereği çembere değen ve onu kesmeyen doğruyla aynıdır. Diğer eğrilerde bu iki fikir farklıdır. $x = 1$ doğrusu $y = x^2$ parabolüyle yalnızca $(1, 1)$ noktasında kesişir ama parabolü orada keser ve S15'teki anlamda bir teğet değildir. Tek ortak nokta tanımını çemberden başka eğriler için kullanmayın.
+Çemberle tek ortak noktası olan bir doğru, @rem:cir-one-side gereği çembere değen ama onun içinden geçmeyen doğruyla aynıdır. Diğer eğrilerde bu iki fikir farklıdır. $x = 1$ doğrusu $y = x^2$ parabolüyle yalnızca $(1, 1)$ noktasında kesişir ama parabolü orada keser ve S15'teki anlamda bir teğet değildir. Tek ortak nokta tanımını çemberden başka eğriler için kullanmayın.
 :::
 
 ::: check chk:cir-tangents

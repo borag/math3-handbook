@@ -23,7 +23,7 @@ Her üçgende hangi kenarların eşit olduğuna karar verin. Nedenini söyleyin.
 :::
 
 ::: exercise exr:iso-which-lengths {level=1}
-Bu üçlülerden hangileri bir üçgenin kenar uzunluklarıdır? Diğerleri için, üç nokta bu uzaklıklara sahipse nasıl göründüklerini söyleyin.
+Bu üçlülerden hangileri bir üçgenin kenar uzunluklarıdır? Ötekilerde, aralarındaki uzaklıklar bu sayılar olan üç nokta var mıdır? Varsa bu noktalar nasıl dizilir?
 
 (a) 4, 5, 10. (b) 6, 6, 11. (c) 1.5, 2.5, 4. (d) 7, 24, 25.
 :::
@@ -55,7 +55,7 @@ Doğru mu yanlış mı? Bir neden ya da bir karşı örnek verin.
 :::
 
 ::: exercise exr:iso-distance-numbers {level=1}
-$P$ noktası $\ell$ doğrusuna 6 cm uzaklıktadır ve $F$, $P$'den inilen dikmenin ayağıdır.
+$P$ noktası $\ell$ doğrusuna 6 cm uzaklıktadır ve $F$, $P$'den indirilen dikmenin ayağıdır.
 
 (a) $\ell$ üzerinde $PQ = 5$ cm olan bir $Q$ noktası var mı? $PQ = 6$ cm olan? $PQ = 10$ cm olan? Kaç tane?
 
@@ -63,15 +63,15 @@ $P$ noktası $\ell$ doğrusuna 6 cm uzaklıktadır ve $F$, $P$'den inilen dikmen
 :::
 
 ::: exercise exr:iso-apex-bisector {level=2}
-@exr:pll-isosceles-parallel alıştırmasına göre bir ikizkenar üçgenin tepe köşesinden tabana paralel çizilen doğru, tepe köşesindeki dış açıyı ikiye böler. Bunun karşıtını ispatlayın: $\triangle ABC$ üçgeninde $A$ köşesindeki dış açının açıortayı $BC$'ye paralel ise $AB = AC$.
+@exr:pll-isosceles-parallel alıştırmasına göre bir ikizkenar üçgenin tepe köşesinden tabana paralel çizilen doğru, tepe köşesindeki dış açıyı iki eş açıya ayırır. Bunun karşıtını ispatlayın: $\triangle ABC$ üçgeninde $A$ köşesindeki dış açının açıortayı $BC$'ye paralel ise $AB = AC$.
 :::
 
 ::: exercise exr:iso-equal-altitudes {level=2}
-$ABC$ üç açısı dar olan bir üçgen olsun. $E$ ve $F$, sırasıyla $B$'den $AC$'ye ve $C$'den $AB$'ye inilen dikmelerin ayakları olsun. $E$'nin $A$ ile $C$ arasında, $F$'nin $A$ ile $B$ arasında olduğunu kullanabilirsiniz. @ex:pll-equal-altitudes örneğinde $AB = AC$ ise $BE = CF$ olduğunu ispatladık. Karşıtını ispatlayın: $BE = CF$ ise $AB = AC$.
+$ABC$ üç açısı dar olan bir üçgen olsun. $E$ ve $F$, sırasıyla $B$'den $AC$'ye ve $C$'den $AB$'ye indirilen dikmelerin ayakları olsun. $E$'nin $A$ ile $C$ arasında, $F$'nin $A$ ile $B$ arasında olduğunu kullanabilirsiniz. @ex:pll-equal-altitudes örneğinde $AB = AC$ ise $BE = CF$ olduğunu ispatladık. Karşıtını ispatlayın: $BE = CF$ ise $AB = AC$.
 :::
 
 ::: exercise exr:iso-converse-alt {level=2}
-@thm:iso-converse teoremini, @thm:iso-larger-side (a) şıkkını kullanarak, olmayana ergi yöntemiyle yeniden ispatlayın. Sonra @thm:iso-larger-side (a) ispatının @thm:iso-converse teoremini kullanmadığını kontrol edin; böylece yeni ispat döngüsel olmaz.
+@thm:iso-converse teoremini, @thm:iso-larger-side (a) maddesini kullanarak, olmayana ergi yöntemiyle yeniden ispatlayın. Sonra @thm:iso-larger-side (a) ispatının @thm:iso-converse teoremini kullanmadığını kontrol edin; böylece yeni ispat döngüsel olmaz.
 :::
 
 ::: exercise exr:iso-hypotenuse {level=2}
@@ -99,11 +99,11 @@ $PA = PB$ olan bir $P$ noktasının $AB$'nin orta dikmesi üzerinde olduğunu g�
 :::
 
 ::: exercise exr:iso-feet-on-arms {level=2}
-$\angle AOB \le 90^\circ$ olsun ve $P$, $\angle AOB$ açısının iç bölgesinde bir nokta olsun. $P$'den $OA$ doğrusuna inilen dikmenin ayağı $F$'nin $OA$ ışını üzerinde olduğunu ve $O$'dan farklı olduğunu ispatlayın.
+$\angle AOB \le 90^\circ$ olsun ve $P$, $\angle AOB$ açısının iç bölgesinde bir nokta olsun. $P$'den $OA$ doğrusuna indirilen dikmenin ayağı $F$'nin $OA$ ışını üzerinde olduğunu ve $O$'dan farklı olduğunu ispatlayın.
 :::
 
 ::: exercise exr:iso-two-lines-locus {level=3}
-$\ell_1$ ve $\ell_2$ doğruları $O$ noktasında kesişir. Bir $P \ne O$ noktasının, ancak ve ancak $OP$ doğrusu iki doğrunun $O$'da oluşturduğu dört açıdan birini ikiye bölüyorsa $\ell_1$ ve $\ell_2$ doğrularından eşit uzaklıkta olduğunu ispatlayın.
+$\ell_1$ ve $\ell_2$ doğruları $O$ noktasında kesişir. Bir $P \ne O$ noktasının, ancak ve ancak $OP$ doğrusu iki doğrunun $O$'da oluşturduğu dört açıdan birini iki eş açıya ayırıyorsa $\ell_1$ ve $\ell_2$ doğrularından eşit uzaklıkta olduğunu ispatlayın.
 :::
 
 ::: exercise exr:iso-inside-point {level=3 source=heath1908}
@@ -121,7 +121,7 @@ Yani düz bir doğru parçası, uçları aynı olan kırık bir çizgiden hiçbi
 :::
 
 ::: exercise exr:iso-heron-reflection {level=3}
-$A$ ve $B$ noktaları $\ell$ doğrusunun aynı yanında bulunur. $AX + XB$ toplamının en küçük olduğu $\ell$ üzerindeki $X$ noktasını bulun ve bulduğunuz noktanın en iyisi olduğunu ispatlayın. ($A$'dan $\ell$ aynasına, oradan da $B$'ye giden bir ışık ışını bu yolu izler.)
+$A$ ve $B$ noktaları $\ell$ doğrusunun aynı tarafında bulunur. $AX + XB$ toplamının en küçük olduğu $\ell$ üzerindeki $X$ noktasını bulun ve bulduğunuz noktanın en iyisi olduğunu ispatlayın. ($A$'dan $\ell$ aynasına, oradan da $B$'ye giden bir ışık ışını bu yolu izler.)
 :::
 
 ::: exercise exr:iso-median-half-sum {level=3}

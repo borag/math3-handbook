@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:ara-axioms
-1. Aksiyom 7 (d) 16 cm² ve 12 cm² alanlarını verir, parçalar çakışmadığı için (c) bunları toplar: 28 cm².
+1. Aksiyom 7 (d) 16 cm² ve 12 cm² alanlarını verir, parçalar örtüşmediği için (c) bunları toplar: 28 cm².
 2. Evet. Her üçgen bir üçgensel bölgedir ve ikisi en çok bir ortak köşede kesişir.
 3. Eşlik, Bölüm 2'de üçgenler için tanımlandı. Eş iki çokgen için eşit alanlar şuradan çıkar: aynı üçgenlere ayırma ikisinde de işe yarar, gerisini (b) ve (c) yapar.
 :::
@@ -17,13 +17,13 @@ reviewed_by: ""
 ::: answer chk:ara-formulas
 1. Alan $10 \cdot 4 = 40$ cm²'dir ve 6 cm'lik kenara ait yükseklik $40 / 6 \approx 6.67$ cm'dir.
 2. $\tfrac12 (7 + 13) h = 60$ olduğundan $h = 6$ cm'dir.
-3. $A$ ve $D$, @lem:pgm-convex ve @lem:pgm-diagonals gereği $BC$ doğrusunun zıt taraflarında yer alır.
+3. $A$ ve $D$, @lem:pgm-convex ve @lem:pgm-diagonals gereği $BC$ doğrusunun farklı taraflarında yer alır.
 :::
 
 ::: answer chk:ara-same-base
 1. Üçgenin tabanı $AB$'dir ve yüksekliği $P$'nin $AB$ doğrusuna uzaklığıdır. Bu da paralelkenarın $h$ yüksekliğidir. Dolayısıyla alanı $\tfrac12 \cdot AB \cdot h$'dir.
 2. $PQ \parallel AB$ ya da $P = Q$ (@thm:ara-same-base-converse).
-3. \(c) kısmı: $BD$ köşegeni dışbükey dörtgeni çakışmayan iki üçgene ayırır.
+3. \(c) maddesi: $BD$ köşegeni dışbükey dörtgeni örtüşmeyen iki üçgene ayırır.
 :::
 
 ::: answer chk:ara-proofs
@@ -47,7 +47,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:ara-numbers
-(a) $12 \cdot 5 = 60$ cm². (b) $\tfrac12 \cdot 9 \cdot 4 = 18$ cm². (c) $\tfrac12 (8 + 14) \cdot 6 = 66$ cm². (d) @prop:ara-diagonals gereği $\tfrac12 \cdot 10 \cdot 24 = 120$ cm². Eşkenar dörtgenin köşegenleri birbirini dik açıyla ikiye böler, bu yüzden kenar $\sqrt{5^2 + 12^2} = 13$ cm'dir ve yükseklik $120 / 13 \approx 9.23$ cm'dir.
+(a) $12 \cdot 5 = 60$ cm². (b) $\tfrac12 \cdot 9 \cdot 4 = 18$ cm². (c) $\tfrac12 (8 + 14) \cdot 6 = 66$ cm². (d) @prop:ara-diagonals gereği $\tfrac12 \cdot 10 \cdot 24 = 120$ cm². Eşkenar dörtgenin köşegenleri birbirini dik açıyla ortalar, bu yüzden kenar $\sqrt{5^2 + 12^2} = 13$ cm'dir ve yükseklik $120 / 13 \approx 9.23$ cm'dir.
 :::
 
 ::: solution exr:ara-which-part
@@ -73,15 +73,15 @@ $h$, paralelkenarın $AB$ tabanına ait yüksekliği olsun. $P$'den $AB$ doğrus
 :::
 
 ::: solution exr:ara-butterfly
-$ABD$ ve $ABC$ üçgenlerinin tabanı aynı $AB$'dir ve $D$ ile $C$, $AB$'ye paralel bir doğru üzerinde yer alır. @thm:ara-same-base gereği alanları eşittir. Birincisi $ABO$ ve $AOD$'dan, ikincisi $ABO$ ve $BOC$'dan oluşur. $ABO$'nun alanını çıkarın (@prop:ara-parts).
+$ABD$ ve $ABC$ üçgenlerinin tabanı aynı $AB$'dir ve $D$ ile $C$, $AB$'ye paralel bir doğru üzerinde yer alır. @thm:ara-same-base gereği alanları eşittir. Birincisi $ABO$ ve $AOD$'den, ikincisi $ABO$ ve $BOC$'den oluşur. $ABO$'nun alanını çıkarın (@prop:ara-parts).
 :::
 
 ::: solution exr:ara-varignon
-$ABD$ üçgeninde $DP$ bir kenarortaydır, bu yüzden $\operatorname{area}(APD) = \tfrac12 \operatorname{area}(ABD)$. $APD$ üçgeninde $PS$ bir kenarortaydır, bu yüzden $\operatorname{area}(APS) = \tfrac12 \operatorname{area}(APD) = \tfrac14 \operatorname{area}(ABD)$. Aynı biçimde $\operatorname{area}(CRQ) = \tfrac14 \operatorname{area}(CDB)$ olur. $BD$ köşegeni $ABCD$'yi $ABD$ ve $CDB$'ye ayırdığından, $A$ ve $C$ köşelerindeki iki köşe parçası birlikte $\operatorname{area}(ABCD)$'nin dörtte birini alır. $AC$ köşegeni aynısını $B$ ve $D$ köşeleri için verir. Dört köşe parçası alanın yarısını alır, bu yüzden $PQRS$ öbür yarıyı alır.
+$ABD$ üçgeninde $DP$ bir kenarortaydır, bu yüzden $\operatorname{A}(APD) = \tfrac12 \operatorname{A}(ABD)$. $APD$ üçgeninde $PS$ bir kenarortaydır, bu yüzden $\operatorname{A}(APS) = \tfrac12 \operatorname{A}(APD) = \tfrac14 \operatorname{A}(ABD)$. Aynı biçimde $\operatorname{A}(CRQ) = \tfrac14 \operatorname{A}(CDB)$ olur. $BD$ köşegeni $ABCD$'yi $ABD$ ve $CDB$'ye ayırdığından, $A$ ve $C$ köşelerindeki iki köşe parçası birlikte $\operatorname{A}(ABCD)$'nin dörtte birini alır. $AC$ köşegeni aynısını $B$ ve $D$ köşeleri için verir. Dört köşe parçası alanın yarısını alır, bu yüzden $PQRS$ öbür yarıyı alır.
 :::
 
 ::: solution exr:ara-midpoint-triangle
-$CF$ kenarortayı $\operatorname{area}(AFC) = \tfrac12 \operatorname{area}(ABC)$ verir. $AFC$ üçgeninde $FE$ bir kenarortaydır, bu yüzden $\operatorname{area}(AFE) = \tfrac14 \operatorname{area}(ABC)$. Aynı biçimde $BDF$ ve $CED$ üçgenlerinin her biri alanın dörtte birini alır. Dört üçgen $ABC$'yi çakışmadan doldurur, bu yüzden $DEF$ kalan dörtte biri alır.
+$CF$ kenarortayı $\operatorname{A}(AFC) = \tfrac12 \operatorname{A}(ABC)$ verir. $AFC$ üçgeninde $FE$ bir kenarortaydır, bu yüzden $\operatorname{A}(AFE) = \tfrac14 \operatorname{A}(ABC)$. Aynı biçimde $BDF$ ve $CED$ üçgenlerinin her biri alanın dörtte birini alır. Dört üçgen $ABC$'yi örtüşmeden doldurur, bu yüzden $DEF$ kalan dörtte biri alır.
 :::
 
 ::: solution exr:ara-dart
@@ -113,15 +113,15 @@ $PCA$ ve $PCB$ üçgenlerinin ortak kenarı $CP$'dir. @exr:ara-opposite-sides al
 :::
 
 ::: solution exr:ara-equal-thirds
-$CP$ doğrusu üçgenin içindeki $P$ noktasından geçer, bu yüzden $A$'yı $B$'den ayırır. $CPA$ ve $CPB$ üçgenlerinin tabanı $CP$'dir ve alanları eşittir. Bu yüzden @exr:ara-opposite-sides gereği $CP$ doğrusu $AB$'yi ikiye böler: $AB$'nin orta noktasından geçer. Böylece $P$, $C$'den inen kenarortay üzerinde yer alır. Aynı biçimde $A$ ve $B$'den inen kenarortaylar üzerinde de yer alır.
+$CP$ doğrusu üçgenin içindeki $P$ noktasından geçer, bu yüzden $A$'yı $B$'den ayırır. $CPA$ ve $CPB$ üçgenlerinin tabanı $CP$'dir ve alanları eşittir. Bu yüzden @exr:ara-opposite-sides gereği $CP$ doğrusu $AB$'yi ortalar: $AB$'nin orta noktasından geçer. Böylece $P$, $C$'den inen kenarortay üzerinde yer alır. Aynı biçimde $A$ ve $B$'den inen kenarortaylar üzerinde de yer alır.
 :::
 
 ::: hint exr:ara-fractions
-İki tarafı da 12 paydasıyla yazın ve birim kareyi kenarı $\tfrac1{12}$ olan karelere kesin.
+Dikdörtgenin iki kenarını da paydası 12 olan kesirlerle yazın ve birim kareyi kenarı $\tfrac1{12}$ olan karelere ayırın.
 :::
 
 ::: solution exr:ara-fractions
-Birim kare, kenarı $\tfrac1{12}$ olan 144 eş kareden oluşur. (b) ve (c) gereği bunların alanları eşittir ve toplamları 1'dir, bu yüzden her birinin alanı $\tfrac1{144}$'dir. Kenarları $\tfrac8{12}$ ve $\tfrac{15}{12}$ olan dikdörtgen bunlardan $8 \cdot 15 = 120$ tanesinden oluşur, bu yüzden (c) gereği alanı $\tfrac{120}{144} = \tfrac56$'tır.
+Birim kare, kenarı $\tfrac1{12}$ olan 144 eş kareden oluşur. (b) ve (c) gereği bunların alanları eşittir ve toplamları 1'dir, bu yüzden her birinin alanı $\tfrac1{144}$'tür. Kenarları $\tfrac8{12}$ ve $\tfrac{15}{12}$ olan dikdörtgen bunlardan $8 \cdot 15 = 120$ tanesinden oluşur, bu yüzden (c) gereği alanı $\tfrac{120}{144} = \tfrac56$'dır.
 :::
 
 ::: hint exr:ara-heron
@@ -160,6 +160,6 @@ Köşeleri $(0, 0)$, $(4, 0)$, $(7, 0)$ noktalarına koyun, böylece $P = (3, 0)
 
 ::: solution exr:ara-shoelace
 $OPQ$'nun dışındaki üç dik üçgenin alanları $\tfrac12 x_1 y_1$, $\tfrac12 x_2 y_2$ ve $\tfrac12 (x_1 - x_2)(y_2 - y_1)$'dir. Böylece
-$$ \operatorname{area}(OPQ) = x_1 y_2 - \tfrac12 x_1 y_1 - \tfrac12 x_2 y_2 - \tfrac12 (x_1 y_2 - x_1 y_1 - x_2 y_2 + x_2 y_1) = \tfrac12 (x_1 y_2 - x_2 y_1) . $$
+$$ \operatorname{A}(OPQ) = x_1 y_2 - \tfrac12 x_1 y_1 - \tfrac12 x_2 y_2 - \tfrac12 (x_1 y_2 - x_1 y_1 - x_2 y_2 + x_2 y_1) = \tfrac12 (x_1 y_2 - x_2 y_1) . $$
 Üçgeni $(-2, -1)$ kadar öteleyince köşeleri $(0, 0)$, $(5, 2)$ ve $(2, 7)$ olan eş bir üçgen elde edilir (KKK) ve bu üçgen koşullara uyar. Alanı $\tfrac12 (35 - 4) = 15.5$'tir.
 :::

@@ -51,9 +51,9 @@ $ABC$ ve $DEF$ üçgenleri hakkında verilen her veri kümesi için eşlik veren
 ::: exercise exr:cgr-included {level=1}
 $GHI$ üçgeninde şunları adlandırın:
 
-(a) $GH$ ve $GI$ kenarlarının aradaki açısını;
+(a) $GH$ ve $GI$ kenarlarının arasındaki açıyı;
 
-(b) $\angle H$ ve $\angle I$ açılarının aradaki kenarını;
+(b) $\angle H$ ve $\angle I$ açılarının arasındaki kenarı;
 
 (c) $HI$ ve $IG$ kenarlarının arasında olmayan iki açıyı.
 :::
@@ -69,7 +69,7 @@ Bir öğrenci $AB = EF$, $BC = FD$ ve $CA = DE$ olduğunu biliyor ve “KKK kura
 :::
 
 ::: exercise exr:cgr-base-angle-values {level=1}
-Her şıkta $ABC$, $AB = AC$ olan bir üçgendir. @thm:cgr-base-angles teoremini ve Bölüm 3'ün ispatladığı iç açılar toplamını, yani üçgenin açılarının toplamının $180^\circ$ olduğunu kullanın.
+Her maddede $ABC$, $AB = AC$ olan bir üçgendir. @thm:cgr-base-angles teoremini ve Bölüm 3'ün ispatladığı iç açılar toplamını, yani üçgenin açılarının toplamının $180^\circ$ olduğunu kullanın.
 
 (a) $\angle B = 52^\circ$. $\angle C$ ve $\angle A$ açılarını bulun.
 
@@ -97,7 +97,7 @@ $M$, $AB$ doğru parçasının orta noktası olsun. $P$, $M$'den geçen ve $AB$'
 :::
 
 ::: exercise exr:cgr-bisector-points {level=2}
-$AP$ ışını $\angle BAC$ açısını ikiye böler ve $AB = AC$'dir. Burada $P$, ışının $A$'dan farklı bir noktasıdır. $PB = PC$ ve $\angle ABP = \angle ACP$ olduğunu ispatlayın.
+$AP$ ışını $\angle BAC$ açısının açıortayıdır ve $AB = AC$'dir. Burada $P$, ışının $A$'dan farklı bir noktasıdır. $PB = PC$ ve $\angle ABP = \angle ACP$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:cgr-medians-isosceles {level=2}
@@ -133,7 +133,7 @@ Bir haritacı, bir gölün $AB$ uzunluğunu bulmak için hem $A$'ya hem de $B$'y
 :::
 
 ::: exercise exr:cgr-bisect-construction {level=2}
-$\angle BAC$ açısını pergelle ikiye bölmek için, $A$ merkezli, kolları $B$ ve $C$ noktalarında kesen bir çember çizin. Sonra $B$ ve $C$ merkezli, aynı yarıçaplı iki çember çizin ve bunların açının içinde bir $D$ noktasında kesiştiğini varsayın. $AD$ ışınının $\angle BAC$ açısını ikiye böldüğünü ispatlayın. (Bölüm 11, bu tür çemberlerin kesiştiğini ispatlar.)
+$\angle BAC$ açısını pergelle iki eş açıya ayırmak için, $A$ merkezli, kolları $B$ ve $C$ noktalarında kesen bir çember çizin. Sonra $B$ ve $C$ merkezli, aynı yarıçaplı iki çember çizin ve bunların açının içinde bir $D$ noktasında kesiştiğini varsayın. $AD$ ışınının $\angle BAC$ açısını iki eş açıya ayırdığını ispatlayın. (Bölüm 11, bu tür çemberlerin kesiştiğini ispatlar.)
 :::
 
 ::: exercise exr:cgr-pentagon {level=3}
@@ -149,7 +149,7 @@ $ABCDE$ beşgeninin beş kenarı eşit, beş açısı da eşittir.
 :::
 
 ::: exercise exr:cgr-two-isosceles {level=3}
-$ABC$ ve $DBC$ üçgenlerinin $BC$ kenarı ortaktır; $AB = AC$ ve $DB = DC$ olup $A$ ve $D$, $BC$ doğrusunun zıt yanlarındadır. Ayrıca $AD$ doğrusunun $B$ ya da $C$'den geçmediğini varsayın. $AD$ doğrusunun $BC$'ye dik olduğunu ve $BC$'nin orta noktasından geçtiğini ispatlayın.
+$ABC$ ve $DBC$ üçgenlerinin $BC$ kenarı ortaktır; $AB = AC$ ve $DB = DC$ olup $A$ ve $D$, $BC$ doğrusunun farklı taraflarındadır. Ayrıca $AD$ doğrusunun $B$ ya da $C$'den geçmediğini varsayın. $AD$ doğrusunun $BC$'ye dik olduğunu ve $BC$'nin orta noktasından geçtiğini ispatlayın.
 :::
 
 ::: exercise exr:cgr-hilbert {level=4}

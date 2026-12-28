@@ -55,7 +55,7 @@ reviewed_by: ""
 
 (e) Doğru. $\frac{m}{n}$ kesri iki birim toplamının bölümüdür, bu yüzden @thm:cns-field gereği çizilebilir.
 
-(f) Yanlış. Cetvel ve pergel $\sqrt[3]{2}$'yi kesin olarak çizemez. Başka araçlar çizebilir: işaretli bir cetvel ya da Menaikhmos'un eğrileri. Hacmi iki katına yakın bir küp yapmak ise kolaydır.
+(f) Yanlış. Cetvel ve pergelle $\sqrt[3]{2}$ uzunluğu tam olarak çizilemez. Başka araçlar çizebilir: işaretli bir cetvel ya da Menaikhmos'un eğrileri. Hacmi iki katına yakın bir küp yapmak ise kolaydır.
 :::
 
 ::: solution exr:cns-steps
@@ -81,7 +81,7 @@ $d = |r - s|$ ise, örneğin $r > s$ iken, aynı akıl yürütme tek bir ortak n
 :::
 
 ::: solution exr:cns-same-side
-$D'B = D'C$ ve $AB = AC$ olduğunu biliyoruz. $D' \ne A$ ise @cor:iso-two-points gereği $AD'$ doğrusu $BC$'nin orta dikmesidir. Bu doğru $BC$'nin orta noktası $M$'den geçer ve $AM$ ışını açıyı ikiye böler (@cor:cgr-isosceles-half). Yani $AD'$ doğrusu açıortayı içerir. $D' = A$ durumu $AB = BC$ iken, yani $ABC$ eşkenar iken ve açı $60^\circ$ iken olur.
+$D'B = D'C$ ve $AB = AC$ olduğunu biliyoruz. $D' \ne A$ ise @cor:iso-two-points gereği $AD'$ doğrusu $BC$'nin orta dikmesidir. Bu doğru $BC$'nin orta noktası $M$'den geçer ve $AM$ ışını açıyı iki eş açıya ayırır (@cor:cgr-isosceles-half). Yani $AD'$ doğrusu açıortayı içerir. $D' = A$ durumu $AB = BC$ iken, yani $ABC$ eşkenar iken ve açı $60^\circ$ iken olur.
 :::
 
 ::: solution exr:cns-square
@@ -95,7 +95,7 @@ Merkezi $A_k$ ve yarıçapı $r$ olan çember, birinci çemberi iki noktada kese
 ::: solution exr:cns-perp-end
 $E$ noktası $DC$ ışını üzerinde $C$'nin ötesindedir ve $CE = CD$ olur. $A$ noktası çapı $DE$ olan çember üzerindedir ve $A \ne D$. Ayrıca $A \ne E$: aksi hâlde $AD$ bir çap olurdu ve orta noktası $C$, $AB$ doğrusu üzerinde yer alırdı. @cor:cir-semicircle (a) gereği $\angle DAE = 90^\circ$ olur, yani $AE$, $AD$ doğrusuna, yani $AB$ doğrusuna diktir.
 
-Çember $AB$ doğrusunu yalnızca $A$'da kesiyorsa, doğru $A$'da bir teğettir. O zaman @thm:cir-tangent-radius (b) gereği $CA \perp AB$ olur ve $AC$ doğrusu zaten aranan diktir.
+Çember $AB$ doğrusunu yalnızca $A$'da kesiyorsa, doğru $A$'da bir teğettir. O zaman @thm:cir-tangent-radius (b) gereği $CA \perp AB$ olur ve $AC$ doğrusu zaten aranan dikmedir.
 :::
 
 ::: solution exr:cns-ssa-count
@@ -105,7 +105,7 @@ $F$, $B$'den öbür kola indirilen dikmenin ayağı olsun. $ABF$ üçgeninin aç
 - $a = 4\sqrt2$: bir üçgen, $C = F$'de dik açılı.
 - $4\sqrt2 < a < 8$: iki üçgen, çünkü ancak ve ancak $a^2 - 32 < 32$ ise $AF - \sqrt{a^2 - 32} > 0$ olur.
 - $a = 8$: bir üçgen. İkinci nokta $A$'nın kendisidir.
-- $a > 8$: bir üçgen. İkinci nokta kolun karşı ışını üzerindedir.
+- $a > 8$: bir üçgen. İkinci nokta kolun zıt ışını üzerindedir.
 :::
 
 ::: solution exr:cns-mean
@@ -165,11 +165,11 @@ $x = \angle ODC$ olsun. $DCO$ üçgeninde $CD = CO$ olduğundan taban açıları
 :::
 
 ::: solution exr:cns-compass-double
-Merkezi $B$ olan ve $A$'dan geçen çemberi çizin. Merkezi $A$ ve yarıçapı $AB$ olan çember onu bir $P_1$ noktasında keser. Merkezi $P_1$ ve yarıçapı $AB$ olan çember onu yine $P_2 \ne A$ noktasında keser ve merkezi $P_2$, yarıçapı $AB$ olan çember onu yine $P_3 \ne P_1$ noktasında keser. @exr:cns-hexagon alıştırmasındaki gibi $B A P_1$, $B P_1 P_2$ ve $B P_2 P_3$ üçgenleri eşkenardır ve $B$'deki $60^\circ$'lik üç açının toplamı $180^\circ$'dir. Demek ki $P_3$, $BA$'nın karşı ışını üzerindedir ve $B P_3 = BA$ olur. Yani $C = P_3$, $AB$ doğrusu üzerinde $B$'nin ötesindedir ve $AC = 2AB$ olur.
+Merkezi $B$ olan ve $A$'dan geçen çemberi çizin. Merkezi $A$ ve yarıçapı $AB$ olan çember onu bir $P_1$ noktasında keser. Merkezi $P_1$ ve yarıçapı $AB$ olan çember onu yine $P_2 \ne A$ noktasında keser ve merkezi $P_2$, yarıçapı $AB$ olan çember onu yine $P_3 \ne P_1$ noktasında keser. @exr:cns-hexagon alıştırmasındaki gibi $B A P_1$, $B P_1 P_2$ ve $B P_2 P_3$ üçgenleri eşkenardır ve $B$'deki $60^\circ$'lik üç açının toplamı $180^\circ$'dir. Demek ki $P_3$, $BA$'nın zıt ışını üzerindedir ve $B P_3 = BA$ olur. Yani $C = P_3$, $AB$ doğrusu üzerinde $B$'nin ötesindedir ve $AC = 2AB$ olur.
 :::
 
 ::: hint exr:cns-two-lines
-Böyle bir çemberin merkezi iki doğrudan da $r$ uzaklıktadır (@prop:cir-line-distance). Bir doğruya $r$ uzaklıktaki noktalar, her iki tarafta ona $r$ uzaklıkta iki paralel oluşturur. Bunları bir dikme ve @prop:cns-parallel ile çizin. Bir doğrunun iki paraleli, öbür doğrunun iki paraleliyle dört noktada kesişir. Bunların her biri, @prop:cir-line-distance (b) gereği iki doğruya da değen, yarıçapı $r$ olan bir çemberin merkezidir. Demek ki dört çember vardır ve merkezleri $O$'daki açıların iki açıortayı üzerindedir.
+Böyle bir çemberin merkezi iki doğrudan da $r$ uzaklıktadır (@prop:cir-line-distance). Bir doğruya uzaklığı $r$ olan noktalar, doğrunun iki tarafında birer tane olmak üzere ona paralel iki doğru oluşturur. Bunları bir dikme ve @prop:cns-parallel ile çizin. Bir doğrunun iki paraleli, öbür doğrunun iki paraleliyle dört noktada kesişir. Bunların her biri, @prop:cir-line-distance (b) gereği iki doğruya da değen, yarıçapı $r$ olan bir çemberin merkezidir. Demek ki dört çember vardır ve merkezleri $O$'daki açıların iki açıortayı üzerindedir.
 :::
 
 ::: solution exr:cns-prove-axiom
@@ -177,7 +177,7 @@ Böyle bir çemberin merkezi iki doğrudan da $r$ uzaklıktadır (@prop:cir-line
 
 (b) $h$ sayısı (a) gereği pozitiftir. $H \ne A$ ise $AHP$ üçgeni $H$'de dik açılıdır ve $AH = |x|$, $HP = h$ olur, bu yüzden Pisagor bağıntısı gereği $PA^2 = x^2 + h^2 = r^2$ olur. $H = A$ ise $x = 0$ ve $PA = h = r$ olur. Aynı biçimde, $HB = |d - x|$ ile,
 $$ PB^2 = (d - x)^2 + h^2 = d^2 - 2dx + r^2 = d^2 - (d^2 + r^2 - s^2) + r^2 = s^2 , $$
-olur ve bu $H = B$ iken de geçerlidir. Demek ki $P$ iki çember üzerindedir. $H$'deki dikmenin $AB$'nin her iki tarafında $h$ uzaklıkta bir $P$ noktası vardır, yani her tarafta bir ortak nokta vardır.
+olur ve bu $H = B$ iken de geçerlidir. Demek ki $P$ iki çember üzerindedir. $H$'deki dikmenin $AB$'nin her iki tarafında $h$ uzaklıkta birer $P$ noktası vardır, yani her tarafta bir ortak nokta vardır.
 :::
 
 ::: solution exr:cns-degree

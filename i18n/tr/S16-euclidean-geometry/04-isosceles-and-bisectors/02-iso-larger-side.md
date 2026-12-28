@@ -16,7 +16,7 @@ $ABC$ bir üçgen olsun.
 (b) $\angle B > \angle C$ ise $AC > AB$ olur.
 :::
 
-Sözle: bir üçgenin iki kenarından uzun olanı büyük açının karşısındadır, iki açısından büyük olanı da uzun kenarın karşısındadır. (a) şıkkının ispat fikri @fig:iso-larger-side içindeki resimdedir.
+Sözle: bir üçgenin iki kenarından uzun olanı büyük açının karşısındadır, iki açısından büyük olanı da uzun kenarın karşısındadır. (a) maddesinin ispat fikri @fig:iso-larger-side içindeki resimdedir.
 
 ::: figure fig:iso-larger-side {fig=s16-iso-larger-side width=0.5}
 $AC > AB$ olduğu için $AC$ üzerinde $AD = AB$ olan $D$ noktası $A$ ile $C$ arasındadır. $ABD$ üçgeni ikizkenardır ve $\angle ADB$, $\triangle BDC$ üçgeninin bir dış açısıdır.
@@ -35,12 +35,12 @@ $AC > AB$ olduğu için $AC$ üzerinde $AD = AB$ olan $D$ noktası $A$ ile $C$ a
 
 Böylece $\angle B > \angle C$ olur.
 
-(b) $\angle B > \angle C$ verilsin. $AC > AB$ olduğunu olmayana ergi yoluyla ispatlarız, bu yüzden $AC \le AB$ olduğunu varsayalım. İki durum vardır. $AC = AB$ ise @thm:cgr-base-angles gereği $\angle B = \angle C$ olur. $AC < AB$ ise (a) şıkkına göre, $B$ ile $C$'nin rolleri değiştirilerek, $\angle C > \angle B$ olur. İki durum da $\angle B > \angle C$ ile çelişir. Böylece $AC > AB$ olur.
+(b) $\angle B > \angle C$ verilsin. $AC > AB$ olduğunu olmayana ergi yoluyla ispatlarız, bu yüzden $AC \le AB$ olduğunu varsayalım. İki durum vardır. $AC = AB$ ise @thm:cgr-base-angles gereği $\angle B = \angle C$ olur. $AC < AB$ ise (a) maddesine göre, $B$ ile $C$'nin rolleri değiştirilerek, $\angle C > \angle B$ olur. İki durum da $\angle B > \angle C$ ile çelişir. Böylece $AC > AB$ olur.
 :::
 
-Satır 3 küçük bir gerekçe ister. $A$ ile $C$ arasındaki bir nokta, @lem:prf-ray-one-side gereği, $BA$ doğrusunun $C$ ile aynı tarafındadır ve $BC$ doğrusunun $A$ ile aynı tarafındadır. Üçgenin iç bölgesi hakkındaki bu tür olguları bundan sonra açıklama yapmadan kullanırız.
+3. satır küçük bir gerekçe ister. $A$ ile $C$ arasındaki bir nokta, @lem:prf-ray-one-side gereği, $BA$ doğrusunun $C$ ile aynı tarafındadır ve $BC$ doğrusunun $A$ ile aynı tarafındadır. Üçgenin iç bölgesiyle ilgili bu tür özellikleri bundan sonra açıklama yapmadan kullanırız.
 
-\(b) şıkkı, bir karşıtı ispatlamanın yaygın bir yolunu gösterir. İki uzunluk için üç olasılık vardır: küçük, eşit ya da büyük. İkisi çelişkiye götürürse üçüncüsü doğrudur. Aynı yöntem sonraki bölümlerde de karşıtları ispatlar.
+\(b) maddesi, bir karşıtı ispatlamanın yaygın bir yolunu gösterir. İki uzunluk için üç olasılık vardır: küçük, eşit ya da büyük. İkisi çelişkiye götürürse üçüncüsü doğrudur. Aynı yöntem sonraki bölümlerde de karşıtları ispatlar.
 
 ::: corollary cor:iso-longest-side (En uzun kenar)
 Bir dik üçgende hipotenüs her dik kenardan uzundur. Geniş açısı olan bir üçgende geniş açının karşısındaki kenar en uzun kenardır.
@@ -66,7 +66,7 @@ $\triangle ABC$ üçgeninde $AB = AC$ olsun ve $D$, $B$ ile $C$ arasında bir no
 | 3. $\angle ADB > \angle B$ | 1 ve 2 |
 | 4. $AB > AD$ | 3 ve $\triangle ABD$ içinde @thm:iso-larger-side (b) |
 
-Böylece tepeden tabanın içindeki bir noktaya çizilen her doğru parçası eşit kenarlardan kısadır. @exr:iso-cevian-shorter aynı olguyu herhangi bir üçgen için ister.
+Böylece tepeden tabanın içindeki bir noktaya çizilen her doğru parçası eşit kenarlardan kısadır. @exr:iso-cevian-shorter aynı sonucu herhangi bir üçgen için ister.
 :::
 
 ::: pitfall pit:iso-proportional (Daha büyük, ama orantılı değil)

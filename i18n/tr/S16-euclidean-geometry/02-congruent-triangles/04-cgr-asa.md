@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir üçgenin iki açısının ortak bir kenarı vardır. $ABC$ üçgeninde $A$ ve $B$ köşelerindeki açıların ikisinin de bir kolu $AB$ kenarıdır. Bu kenara $\angle A$ ve $\angle B$ açılarının **aradaki kenar**ı deriz.
+Bir üçgenin iki açısının ortak bir kenarı vardır. $ABC$ üçgeninde $A$ ve $B$ köşelerindeki açıların ikisinin de bir kolu $AB$ kenarıdır. $AB$, $\angle A$ ve $\angle B$ açılarının arasındaki kenardır; ona kısaca **aradaki kenar** deriz.
 
 Bir üçgenin bir kenarını ve bu kenarın iki ucundaki açıları bildiğinizi varsayın. Kenarı çizin ve iki ucuna, kenarın aynı tarafında kalacak biçimde iki açıyı çizin. İki serbest kol tek bir noktada kesişir, bu nokta üçüncü köşedir. Yani yine veriler üçgeni belirliyor gibi görünür. Bu kez bunu KAK kuralından ispatlayabiliriz.
 
@@ -45,13 +45,13 @@ Böylece KAK kuralı, Bölüm 1'in aksiyomlarıyla birlikte AKA kuralını ispat
 ::: example ex:cgr-river
 Bir asker bir nehrin kıyısında, $S$ noktasında duruyor ve karşı kıyıdaki bir $T$ noktasına olan $ST$ uzaklığını, yani nehrin genişliğini bulmak istiyor. Elinde hiçbir araç yok. Dimdik durur; gözleri $S$ noktasının tam üstündeki $E$ noktasındadır. Şapkasını, siperliğinin kenarı $T$ noktasına giden bakış doğrusu üzerine gelene kadar eğer. Sonra arkasını döner, başının eğimini aynı tutar ve kendi kıyısında, siperliğin kenarından geçen bakış doğrusu üzerindeki $U$ noktasını not eder. $SU$ uzaklığını adımlarıyla ölçer. Bu, nehrin genişliğidir.
 
-Neden işe yarar? Zemin düzdür ve asker dik durur, bu yüzden $\angle EST = \angle ESU = 90^\circ$ olur. Eğimi aynıdır, bu yüzden $\angle SET = \angle SEU$ olur. $ES$ kenarı ortaktır ve $E$ ile $S$ köşelerindeki iki açının aradaki kenarıdır. AKA kuralına göre $E \to E$, $S \to S$, $T \to U$ eşlemesiyle $\triangle EST \cong \triangle ESU$ olur. Demek ki $ST = SU$.
+Neden işe yarar? Zemin düzdür ve asker dik durur, bu yüzden $\angle EST = \angle ESU = 90^\circ$ olur. Eğimi aynıdır, bu yüzden $\angle SET = \angle SEU$ olur. $ES$ kenarı ortaktır ve $E$ ile $S$ köşelerindeki iki açının arasındaki kenardır. AKA kuralına göre $E \to E$, $S \to S$, $T \to U$ eşlemesiyle $\triangle EST \cong \triangle ESU$ olur. Demek ki $ST = SU$.
 :::
 
 Dördüncü bir kural daha vardır: AAK, yani iki açı ve bu açıların arasında olmayan bir kenar. O da doğrudur, ama ispatı için üçgenin iç açıları toplamı gerekir ve bunu Bölüm 3 ispatlar. Şimdilik açıların arasında olmayan bir kenar bize yetmez.
 
 ::: check chk:cgr-asa
-1. $KLM$ üçgeninde $\angle K$ ve $\angle M$ açılarının aradaki kenarını söyleyin.
+1. $KLM$ üçgeninde $\angle K$ ve $\angle M$ açılarının arasındaki kenarı söyleyin.
 2. $ABC$ ve $PQR$ üçgenlerinde $\angle B = \angle Q$, $BC = QR$ ve $\angle C = \angle R$ olduğunu biliyoruz. AKA kuralının verdiği eşliği yazın.
 3. AKA kuralının ispatında $C'$ noktasını neden $DF$ doğrusunun herhangi bir yerinde değil de $DF$ ışını üzerinde alırız?
 :::

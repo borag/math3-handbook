@@ -13,18 +13,18 @@ Düzlemdeki iki doğrunun ortak noktası yoksa bu doğrular paraleldir. S7'deki 
 ::: definition def:pll-transversal-angles (Bir kesenin oluşturduğu açılar)
 $\ell$ ve $m$ iki doğru olsun. Üçüncü bir $t$ doğrusu $\ell$ doğrusunu $P$ noktasında, $m$ doğrusunu $Q$ noktasında kessin ve $P \ne Q$ olsun. $t$ doğrusu, $\ell$ ve $m$ doğrularının bir kesenidir. $P$ noktasında dört, $Q$ noktasında dört açı oluşturur.
 
-- Biri $P$ noktasında, biri $Q$ noktasında olan iki açının ikisi de $\ell$ ile $m$ arasında ve $t$ doğrusunun zıt taraflarındaysa, bunlar iç ters açılardır.
-- Biri $P$ noktasında, biri $Q$ noktasında olan iki açı $t$ doğrusunun aynı tarafındaysa bunlar yöndeş açılardır. Ayrıca $P$ noktasındaki açı $\ell$ doğrusuna göre hangi taraftaysa, $Q$ noktasındaki açı da $m$ doğrusuna göre o taraftadır.
+- Biri $P$ noktasında, biri $Q$ noktasında olan iki açının ikisi de $\ell$ ile $m$ arasında ve $t$ doğrusunun farklı taraflarındaysa, bunlar iç ters açılardır.
+- Biri $P$ noktasında, biri $Q$ noktasında olan iki açı $t$ doğrusunun aynı tarafındaysa ve $P$ noktasındaki açı $\ell$ doğrusuna göre hangi taraftaysa $Q$ noktasındaki açı da $m$ doğrusuna göre o taraftaysa, bunlar yöndeş açılardır.
 - Biri $P$ noktasında, biri $Q$ noktasında olan iki açının ikisi de $\ell$ ile $m$ arasında ve $t$ doğrusunun aynı tarafındaysa, bunlar karşı durumlu açılardır.
 :::
 
 Bunlar S12, Bölüm 1'deki adlardır; orada Z ve F harflerinin biçimi göze yardım eder. @fig:pll-angle-names bir iç ters açı çiftini ve bir yöndeş açı çiftini gösteriyor. Tanım, $\ell$ ve $m$ doğrularının paralel olmasını gerektirmez: şekilde paralel değildirler.
 
 ::: figure fig:pll-angle-names {fig=s16-pll-angle-names width=0.91}
-Burada paralel olmayan $\ell$ ve $m$ doğrularının bir $t$ keseni. (a) $\ell$ ile $m$ arasında ve $t$ doğrusunun zıt taraflarında bir iç ters açı çifti. (b) $P$ ve $Q$ noktalarında aynı konumda bir yöndeş açı çifti.
+Burada paralel olmayan $\ell$ ve $m$ doğrularının bir $t$ keseni. (a) $\ell$ ile $m$ arasında ve $t$ doğrusunun farklı taraflarında bir iç ters açı çifti. (b) $P$ ve $Q$ noktalarında aynı konumda bir yöndeş açı çifti.
 :::
 
-Sekiz açı, ters açı çiftleri ve komşu bütünler açı çiftleri oluşturur. Bu yüzden bir iç ters açı çifti eşitse öbür bütün çiftler de buna bağlıdır.
+Sekiz açı, ters açı çiftleri ve komşu bütünler açı çiftleri oluşturur. Bu yüzden bir iç ters açı çiftinin eşit olması, öbür çiftleri de belirler.
 
 ::: lemma lem:pll-angle-pairs (Bir eşit çift diğerlerini verir)
 $t$, $\ell$ ve $m$ doğrularının bir keseni olsun. Aşağıdaki ifadeler denktir: her biri diğerlerini gerektirir.
@@ -39,7 +39,7 @@ $t$, $\ell$ ve $m$ doğrularının bir keseni olsun. Aşağıdaki ifadeler denkt
 :::
 
 ::: proof
-\(a) içindeki iki iç ters açıya, $P$ noktasındakine $\alpha$, $Q$ noktasındakine $\alpha'$ diyelim. $P$ noktasındaki öbür iç ters açı $\alpha$ ile komşu bütünler açılardır, bu yüzden @def:prf-axiom-protractor ile $180^\circ - \alpha$ olur. $Q$ noktasındaki diğeri de $180^\circ - \alpha'$ olur. Bu ikisi ancak ve ancak $\alpha = \alpha'$ ise eşittir. Demek ki (a) ve (b) denktir. $Q$ noktasında $\alpha$ açısına yöndeş olan açı, $\alpha'$ açısının ters açısıdır, bu yüzden @thm:prf-vertical-angles ile $\alpha'$ açısına eşittir. Böylece bu yöndeş açı çifti ancak ve ancak $\alpha = \alpha'$ ise eşittir. Diğer yöndeş açı çiftleri de komşu bütünler açı çiftleriyle ve ters açılarla aynı biçimde ele alınır. Son olarak $P$ noktasında $\alpha'$ ile aynı tarafta olan karşı durumlu açı $180^\circ - \alpha$ olur ve $Q$ noktasındaki eşi $\alpha'$ olur. Toplamları ancak ve ancak $\alpha = \alpha'$ ise $180^\circ$ eder.
+\(a) içindeki iki iç ters açıya, $P$ noktasındakine $\alpha$, $Q$ noktasındakine $\alpha'$ diyelim. $P$ noktasındaki öbür iç ters açı $\alpha$ ile komşu bütünler açılardır, bu yüzden @def:prf-axiom-protractor gereği $180^\circ - \alpha$ olur. $Q$ noktasındaki diğeri de $180^\circ - \alpha'$ olur. Bu ikisi ancak ve ancak $\alpha = \alpha'$ ise eşittir. Demek ki (a) ve (b) denktir. $Q$ noktasında $\alpha$ açısına yöndeş olan açı, $\alpha'$ açısının ters açısıdır, bu yüzden @thm:prf-vertical-angles gereği $\alpha'$ açısına eşittir. Böylece bu yöndeş açı çifti ancak ve ancak $\alpha = \alpha'$ ise eşittir. Diğer yöndeş açı çiftleri de komşu bütünler açı çiftleriyle ve ters açılarla aynı biçimde ele alınır. Son olarak $P$ noktasında $\alpha'$ ile aynı tarafta olan karşı durumlu açı $180^\circ - \alpha$ olur ve $Q$ noktasındaki eşi $\alpha'$ olur. Toplamları ancak ve ancak $\alpha = \alpha'$ ise $180^\circ$ eder.
 :::
 
 Şimdi ölçüte gelelim. Ölçüt dış açı eşitsizliğini kullanır, bu yüzden yalnızca ilk beş aksiyoma ihtiyaç duyar.
@@ -51,7 +51,7 @@ $t$, $\ell$ ve $m$ doğrularının bir keseni olsun. Aşağıdaki ifadeler denkt
 ::: proof
 Olmayana ergi yoluyla ispatlarız. $t$, $\ell$ doğrusunu $P$ noktasında, $m$ doğrusunu $Q$ noktasında kessin ve iç ters açılar eşit olsun. $\ell$ ve $m$ doğrularının paralel olmadığını varsayalım. O zaman bu doğrular, $t$ doğrusunun bir tarafında bulunan bir $R$ noktasında kesişir. @fig:pll-alternate-proof $PQR$ üçgenini gösteriyor. $S$, $m$ doğrusunun $t$'nin öbür tarafındaki bir noktası olsun; böylece $Q$ noktası $R$ ile $S$ arasında kalır.
 
-$\angle SQP$ açısı, $PQR$ üçgeninin $Q$ noktasındaki bir dış açısıdır ve $\angle QPR$ onun komşu olmayan iç açılarından biridir. Bu iki açı, $t$ kesenine göre bir iç ters açı çiftidir. Bu yüzden ya varsayım gereği eşittirler ya da öbür çift eşittir ve o zaman @lem:pll-angle-pairs gereği bunlar da eşittir. Oysa @thm:pll-exterior-inequality ile $\angle SQP > \angle QPR$ olur. Bu bir çelişkidir. Demek ki $\ell$ ve $m$ paraleldir.
+$\angle SQP$ açısı, $PQR$ üçgeninin $Q$ noktasındaki bir dış açısıdır ve $\angle QPR$ onun komşu olmayan iç açılarından biridir. Bu iki açı, $t$ kesenine göre bir iç ters açı çiftidir. Bu yüzden ya varsayım gereği eşittirler ya da öbür çift eşittir ve o zaman @lem:pll-angle-pairs gereği bunlar da eşittir. Oysa @thm:pll-exterior-inequality gereği $\angle SQP > \angle QPR$ olur. Bu bir çelişkidir. Demek ki $\ell$ ve $m$ paraleldir.
 :::
 
 ::: figure fig:pll-alternate-proof {fig=s16-pll-alternate-proof width=0.57}
@@ -75,9 +75,9 @@ $\ell$ bir doğru, $P$ de $\ell$ üzerinde olmayan bir nokta olsun. $P$ noktası
 :::
 
 ::: proof
-Teklik @ex:pll-no-two-perpendiculars örneğinden gelir. Varlık için $\ell$ doğrusunun iki noktasını, $A$ ve $B$ noktalarını alın (@def:prf-axiom-incidence). @fig:pll-perpendicular çizimi gösteriyor. @def:prf-axiom-protractor ile $A$ noktasından, $\ell$ doğrusunun $P$ noktasına göre öbür tarafında, $AB$ ışınıyla $\angle PAB$ açısını yapan bir ışın vardır. @def:prf-axiom-ruler ile bu ışın üzerinde $AQ = AP$ olan bir $Q$ noktası vardır.
+Teklik @ex:pll-no-two-perpendiculars örneğinden gelir. Varlık için $\ell$ doğrusunun iki noktasını, $A$ ve $B$ noktalarını alın (@def:prf-axiom-incidence). @fig:pll-perpendicular çizimi gösteriyor. @def:prf-axiom-protractor gereği $A$ noktasından, $\ell$ doğrusunun $P$ noktasına göre öbür tarafında, $AB$ ışınıyla $\angle PAB$ açısını yapan bir ışın vardır. @def:prf-axiom-ruler gereği bu ışın üzerinde $AQ = AP$ olan bir $Q$ noktası vardır.
 
-$P$ ve $Q$ noktaları $\ell$ doğrusunun zıt taraflarındadır, bu yüzden @def:prf-axiom-plane ile $PQ$ doğru parçası $\ell$ doğrusunu bir $F$ noktasında keser. $F = A$ ise $\angle PAB$ ve $\angle QAB$ eşittir ve komşu bütünler açılardır, bu yüzden her biri $90^\circ$ olur ve $PA$ doğrusu $\ell$ doğrusuna diktir. $F \ne A$ ise $PAF$ ve $QAF$ üçgenlerinde $AP = AQ$, ortak kenar $AF$ ve $\angle PAF = \angle QAF$ vardır. ($F$, $AB$ ışını üzerindeyse bunlar çizimdeki iki eşit açıdır. $F$ zıt ışın üzerindeyse bunlar o açıların bütünleridir ve onlar da eşittir.) KAK kuralı (@def:cgr-axiom-sas) gereği $\triangle PAF \cong \triangle QAF$ olur, dolayısıyla $\angle PFA = \angle QFA$. Bu iki açı komşu bütünler açılardır, bu yüzden her biri $90^\circ$ olur. $PF$ doğrusu $\ell$ doğrusuna diktir.
+$P$ ve $Q$ noktaları $\ell$ doğrusunun farklı taraflarındadır, bu yüzden @def:prf-axiom-plane gereği $PQ$ doğru parçası $\ell$ doğrusunu bir $F$ noktasında keser. $F = A$ ise $\angle PAB$ ve $\angle QAB$ eşittir ve komşu bütünler açılardır, bu yüzden her biri $90^\circ$ olur ve $PA$ doğrusu $\ell$ doğrusuna diktir. $F \ne A$ ise $PAF$ ve $QAF$ üçgenlerinde $AP = AQ$, ortak kenar $AF$ ve $\angle PAF = \angle QAF$ vardır. ($F$, $AB$ ışını üzerindeyse bunlar çizimdeki iki eşit açıdır. $F$ zıt ışın üzerindeyse bunlar o açıların bütünleridir ve onlar da eşittir.) KAK kuralı (@def:cgr-axiom-sas) gereği $\triangle PAF \cong \triangle QAF$ olur, dolayısıyla $\angle PFA = \angle QFA$. Bu iki açı komşu bütünler açılardır, bu yüzden her biri $90^\circ$ olur. $PF$ doğrusu $\ell$ doğrusuna diktir.
 :::
 
 ::: figure fig:pll-perpendicular {fig=s16-pll-perpendicular width=0.49}
@@ -93,11 +93,11 @@ $\ell$ bir doğru, $P$ de $\ell$ üzerinde olmayan bir nokta olsun. $P$ noktası
 :::
 
 ::: proof
-@thm:pll-perpendicular-exists ile $P$ noktasından $\ell$ doğrusuna inen dikme $PF$ olsun. @thm:prf-perpendicular-unique ile $m$, $P$ noktasından geçen ve $PF$ doğrusuna dik olan doğru olsun. $\ell$ ve $m$ doğrularının ikisi de $PF$ doğrusuna diktir; $P$ noktası $m$ üzerinde olup $\ell$ üzerinde olmadığı için bu doğrular farklıdır. @cor:pll-corresponding-parallel ile paraleldirler.
+@thm:pll-perpendicular-exists gereği $P$ noktasından $\ell$ doğrusuna inen dikme $PF$ olsun. @thm:prf-perpendicular-unique gereği $m$, $P$ noktasından geçen ve $PF$ doğrusuna dik olan doğru olsun. $\ell$ ve $m$ doğrularının ikisi de $PF$ doğrusuna diktir; $P$ noktası $m$ üzerinde olup $\ell$ üzerinde olmadığı için bu doğrular farklıdır. @cor:pll-corresponding-parallel gereği paraleldirler.
 :::
 
 ::: example ex:pll-test-parallel
-Bir kesen, $\ell$ ve $m$ doğrularını kesiyor. Kesenin $\ell$ ile kesişme noktasındaki bir açı $64^\circ$, $m$ ile kesişme noktasında aynı taraftaki karşı durumlu açı $116^\circ$'dir. $64^\circ + 116^\circ = 180^\circ$ olduğu için doğrular @cor:pll-corresponding-parallel ile paraleldir. İkinci açı $115^\circ$ olsaydı ölçüt hiçbir şey söylemezdi ve aslında doğrular kesişirdi. @sec:pll-postulate bunu ispatlar.
+Bir kesen, $\ell$ ve $m$ doğrularını kesiyor. Kesenin $\ell$ ile kesişme noktasındaki bir açı $64^\circ$, $m$ ile kesişme noktasında aynı taraftaki karşı durumlu açı $116^\circ$'dir. $64^\circ + 116^\circ = 180^\circ$ olduğu için doğrular @cor:pll-corresponding-parallel gereği paraleldir. İkinci açı $115^\circ$ olsaydı bu koşul hiçbir şey söylemezdi ve aslında doğrular kesişirdi. @sec:pll-postulate bunu ispatlar.
 :::
 
 ::: pitfall pit:pll-converse-direction (Ölçüt tek yönlüdür)

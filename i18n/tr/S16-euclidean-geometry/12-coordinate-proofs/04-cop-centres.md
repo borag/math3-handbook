@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım, Bölüm 9'un temel olgularını koordinatlarla yeniden ispatlar ve o bölümün adlarını kullanır: kenarortay, ağırlık merkezi, çevrel çemberin merkezi, yükseklik, diklik merkezi ve Euler doğrusu. İspatlar yalnızca Bölüm 1 ile 7 arasını ve bu kısımdan önceki kısımları kullanır. Bölüm 7'den buraya gelen bir okurun yalnızca @def:ctr-median, @def:ctr-centroid ve @def:ctr-altitude tanımlarına ve çevrel çemberin merkezinin üç köşeye eşit uzaklıktaki nokta olduğu bilgisine (@thm:ctr-circumcentre) ihtiyacı vardır.
+Bu kısım, Bölüm 9'un temel sonuçlarını koordinatlarla yeniden ispatlar ve o bölümün adlarını kullanır: kenarortay, ağırlık merkezi, çevrel çemberin merkezi, yükseklik, diklik merkezi ve Euler doğrusu. İspatlar yalnızca Bölüm 1 ile 7 arasını ve bu kısımdan önceki kısımları kullanır. Bölüm 7'den buraya gelen bir okurun yalnızca @def:ctr-median, @def:ctr-centroid ve @def:ctr-altitude tanımlarına ve çevrel çemberin merkezinin üç köşeye eşit uzaklıktaki nokta olduğu bilgisine (@thm:ctr-circumcentre) ihtiyacı vardır.
 
 ## Ağırlık merkezi köşelerin ortalamasıdır
 
@@ -43,21 +43,21 @@ $$ MC^2 = a^2 + b^2 , \qquad MB^2 = (a - 2a)^2 + b^2 = a^2 + b^2 , \qquad MA^2 =
 
 Sonraki ispatlarda $BC$ kenarını $x$ eksenine, $A$'dan inen yüksekliği $y$ eksenine koyarız. O zaman köşeler şunlardır:
 $$ A = (0, a) , \qquad B = (b, 0) , \qquad C = (c, 0) , $$
-burada $a \ne 0$ ve $b \ne c$'dir (@fig:cop-centres). Genel bir üçgenin gerektirdiği gibi üç harf vardır (@pit:cop-special-position). $b$ ve $c$ sayılarının işaretleri herhangi olabilir. $b$ ile $c$ aynı işaretliyse yüksekliğin ayağı olan $(0, 0)$ noktası $BC$ kenarının dışında kalır ve $B$ ya da $C$ köşesindeki açı geniş açıdır. $b = 0$ ya da $c = 0$ ise üçgenin $B$ ya da $C$ köşesinde dik açısı vardır.
+burada $a \ne 0$ ve $b \ne c$'dir (@fig:cop-centres). Genel bir üçgenin gerektirdiği gibi üç harf vardır (@pit:cop-special-position). $b$ ve $c$ sayıları pozitif, negatif ya da sıfır olabilir, ama ikisi birden sıfır olamaz. $b$ ile $c$ aynı işaretliyse yüksekliğin ayağı olan $(0, 0)$ noktası $BC$ kenarının dışında kalır ve $B$ ya da $C$ köşesindeki açı geniş açıdır. $b = 0$ ya da $c = 0$ ise üçgenin $B$ ya da $C$ köşesinde dik açısı vardır.
 
 ::: figure fig:cop-centres {fig=s16-cop-centres width=0.85}
-$A = (0, a)$, $B = (b, 0)$, $C = (c, 0)$ yerleşimi; çevrel çemberin merkezi $O$, ağırlık merkezi $G$ ve diklik merkezi $H$. (a) $a = 4$, $b = -2$, $c = 5$ olan dar açılı bir üçgen. (b) $a = 3$, $b = 1$, $c = 5$ olan ve $B$ köşesinde geniş açısı bulunan bir üçgen; $H$ ve $O$ noktaları üçgenin dışındadır.
+$A = (0, a)$, $B = (b, 0)$, $C = (c, 0)$ yerleştirmesi; çevrel çemberin merkezi $O$, ağırlık merkezi $G$ ve diklik merkezi $H$. (a) $a = 4$, $b = -2$, $c = 5$ olan dar açılı bir üçgen. (b) $a = 3$, $b = 1$, $c = 5$ olan ve $B$ köşesinde geniş açısı bulunan bir üçgen; $H$ ve $O$ noktaları üçgenin dışındadır.
 :::
 
 ::: theorem thm:cop-orthocentre (Koordinatlarla diklik merkezi)
-Yukarıdaki yerleşimde $ABC$ üçgeninin üç yüksekliği şu noktada kesişir:
+Yukarıdaki yerleştirmede $ABC$ üçgeninin üç yüksekliği şu noktada kesişir:
 $$ H = \left( 0,\ -\frac{bc}{a} \right) . $$
 :::
 
 ::: proof
 $A$'dan inen yükseklik, $A$'dan geçen ve $BC$'ye dik olan doğrudur. $BC$ doğrusu $x$ eksenidir, bu yüzden bu yükseklik $y$ eksenidir, yani $x = 0$ doğrusudur.
 
-$B$'den inen yükseklik, $B$'den geçen ve $AC$'ye dik olan doğrudur. $c \ne 0$ ise $AC$ doğrusunun eğimi $\frac{0 - a}{c - 0} = -\frac{a}{c}$'dır ve @thm:cop-perpendicular gereğince yüksekliğin eğimi $\frac{c}{a}$ olur. Yüksekliğin denklemi şudur:
+$B$'den inen yükseklik, $B$'den geçen ve $AC$'ye dik olan doğrudur. $c \ne 0$ ise $AC$ doğrusunun eğimi $\frac{0 - a}{c - 0} = -\frac{a}{c}$'dir ve @thm:cop-perpendicular gereğince yüksekliğin eğimi $\frac{c}{a}$ olur. Yüksekliğin denklemi şudur:
 $$ y = \frac{c}{a}\,(x - b) . $$
 $c = 0$ ise $AC$ doğrusu $y$ eksenidir ve $B$'den inen yükseklik $x$ eksenidir, yani $y = 0$ doğrusudur. Bu, aynı denklemde $c = 0$ almakla elde edilen denklemdir. Böylece her durumda $B$'den inen yükseklik $x = 0$ doğrusunu $y = -\frac{bc}{a}$ noktasında keser.
 
@@ -65,7 +65,7 @@ Aynı yolla, $b$ ile $c$'nin yerleri değiştirilerek, $C$'den inen yükseklik $
 :::
 
 ::: theorem thm:cop-circumcentre (Koordinatlarla çevrel çemberin merkezi)
-Yukarıdaki yerleşimde $A$, $B$ ve $C$'ye eşit uzaklıktaki nokta şudur:
+Yukarıdaki yerleştirmede $A$, $B$ ve $C$'ye eşit uzaklıktaki nokta şudur:
 $$ O = \left( \frac{b + c}{2},\ \frac{a^2 + bc}{2a} \right) . $$
 :::
 
@@ -74,7 +74,7 @@ $O = (p, q)$, $OB = OC$ olan bir nokta olsun. @eq:cop-distance gereğince $(p - 
 
 Şimdi $OA = OB$ koşulunu ekleyelim:
 $$ p^2 + (q - a)^2 = (p - b)^2 + q^2 , $$
-buradan $-2aq + a^2 = -2bp + b^2 = -b(b + c) + b^2 = -bc$ olur. $a \ne 0$ olduğundan $q = \frac{a^2 + bc}{2a}$'dir. Demek ki $A$, $B$ ve $C$'ye eşit uzaklıkta tek bir nokta vardır ve bu nokta $O$'dur.
+buradan $-2aq + a^2 = -2bp + b^2 = -b(b + c) + b^2 = -bc$ olur. $a \ne 0$ olduğundan $q = \frac{a^2 + bc}{2a}$'dır. Demek ki $A$, $B$ ve $C$'ye eşit uzaklıkta tek bir nokta vardır ve bu nokta $O$'dur.
 :::
 
 ::: theorem thm:cop-euler-line (Koordinatlarla Euler doğrusu)

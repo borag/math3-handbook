@@ -8,7 +8,7 @@ reviewed_by: ""
 
 S12'de iki şekil, düzlemin bir hareketi (bir öteleme, bir yansıma ya da bir dönme) birini öbürünün üzerine getirdiğinde eşti. Aksiyomlarımız hareketler hakkında bir şey söylemez. Yalnızca noktalardan, doğrulardan, uzunluklardan ve açılardan söz eder. Bu yüzden eş üçgenlerin yalnızca uzunlukları ve açıları kullanan bir tanımına ihtiyacımız var.
 
-Bir hareket $ABC$ üçgenini $DEF$ üçgeninin üzerine getirdiğinde, her köşeyi bir köşeye götürür. Hareket $A$'yı $D$'ye, $B$'yi $E$'ye ve $C$'yi $F$'ye götürürse, $AB$ kenarını $DE$ kenarının üzerine, $A$ köşesindeki açıyı da $D$ köşesindeki açının üzerine getirir. Yani hareket, bir üçgenin altı elemanını öbürünün altı elemanıyla eşler ve her eleman, karşılığıyla aynı büyüklüktedir. Bunu tanım olarak alırız.
+Bir hareket $ABC$ üçgenini $DEF$ üçgeninin üzerine getirdiğinde, her köşeyi bir köşeye götürür. Hareket $A$'yı $D$'ye, $B$'yi $E$'ye ve $C$'yi $F$'ye götürürse, $AB$ kenarını $DE$ kenarının üzerine, $A$ köşesindeki açıyı da $D$ köşesindeki açının üzerine getirir. Yani hareket, bir üçgenin altı elemanını öbürünün altı elemanıyla eşler ve her elemanın ölçüsü, karşılığının ölçüsüne eşittir. Bunu tanım olarak alırız.
 
 Bu bölümde $AB = DE$ yazısı $AB$ ve $DE$ doğru parçalarının uzunluklarının aynı olduğunu, $\angle ABC = \angle DEF$ yazısı da iki açının ölçülerinin aynı olduğunu söyler. Köşesi aynı olan başka bir açı yoksa, bir üçgenin $A$ köşesindeki açısını $\angle A$ diye yazarız.
 
@@ -53,7 +53,7 @@ Kural 3 için: $AB = DE$ ve $DE = GH$ eşitlikleri $AB = GH$ verir; öbür beş 
 İki üçgenin eş olduğunu tanımdan göstermek için altı eşitliği kontrol etmemiz gerekir. Bu çok iş ister. Bölümün geri kalanı, doğru üç eşitlik seçilirse üç eşitliğin yettiğini gösterir. Bunlar KAK, AKA ve KKK kurallarıdır.
 
 ::: check chk:cgr-matching
-1. $\triangle XYZ \cong \triangle UVW$ olsun. $YZ$'ye eşit olan kenar hangisidir? $\angle W$'ya eşit olan açı hangisidir?
+1. $\triangle XYZ \cong \triangle UVW$ olsun. $YZ$'ye eşit olan kenar hangisidir? $\angle W$'ye eşit olan açı hangisidir?
 2. $\triangle ABC \cong \triangle QRP$ ile $\triangle BAC \cong \triangle RQP$ aynı şeyi mi söyler?
 3. $\triangle ABC \cong \triangle QRP$ ile $\triangle CAB \cong \triangle QRP$ aynı şeyi mi söyler?
 :::

@@ -41,7 +41,7 @@ $y = x + 1$ değerini çemberin denkleminde yerine koyun: $x^2 + (x + 1)^2 = 25$
 
 İkinci dereceden bir denklemin diskriminantı pozitif, sıfır ya da negatif olduğunda sırasıyla iki, bir ya da sıfır gerçek kökü vardır. Her kök bir ortak nokta verir. Yani bir doğru bir çemberle iki noktada ya da tek bir noktada kesişir ya da hiç kesişmez. Bölüm 8, merkezin doğruya uzaklığı $d$'den aynı üç durumu bulmuştu (@prop:cir-line-distance). Koordinatlarda teğet durumu, diskriminantın 0'a eşit olduğu durumdur. @exr:cop-line-circle alıştırması, bir doğru ailesindeki teğetleri bulmak için bunu kullanır.
 
-İki çember de aynı işlemlere götürür. $x^2 + y^2 = 25$ ve $(x - 6)^2 + y^2 = 25$ çemberlerini alın. İkinci denklemi birinciden çıkarırsak $x^2$ ve $y^2$ kareleri sadeleşir ve geriye $12x - 36 = 0$ kalır. Yani her ortak nokta $x = 3$ doğrusu üzerindedir ve bu durumda $y^2 = 16$ olur: çemberler $(3, 4)$ ve $(3, -4)$ noktalarında kesişir. Genel olarak, merkezleri farklı iki çemberin denklemlerinin farkı bir doğrunun denklemidir, dolayısıyla iki çemberin ortak noktaları bir çemberle bir doğrunun ortak noktalarıdır. Bunlar ikinci dereceden tek bir denklemden gelir ve koordinatları için en çok karekök gerekir. Bölüm 11, cetvel ve pergelle çizilebilen uzunlukları anlatırken bu olguyu kullanır.
+İki çember de aynı işlemlere götürür. $x^2 + y^2 = 25$ ve $(x - 6)^2 + y^2 = 25$ çemberlerini alın. İkinci denklemi birinciden çıkarırsak $x^2$ ve $y^2$ kareleri sadeleşir ve geriye $12x - 36 = 0$ kalır. Yani her ortak nokta $x = 3$ doğrusu üzerindedir ve bu durumda $y^2 = 16$ olur: çemberler $(3, 4)$ ve $(3, -4)$ noktalarında kesişir. Genel olarak, merkezleri farklı iki çemberin denklemlerinin farkı bir doğrunun denklemidir, dolayısıyla iki çemberin ortak noktaları bir çemberle bir doğrunun ortak noktalarıdır. Bunlar ikinci dereceden tek bir denklemden gelir ve koordinatları için en çok karekök gerekir. Bölüm 11, cetvel ve pergelle çizilebilen uzunlukları anlatırken bu sonucu kullanır.
 
 ## Bir noktadaki teğet
 
@@ -68,12 +68,12 @@ Bu ispat, $OPQ$ üçgeninde cebirle bulunmuş Pisagor bağıntısıdır. $p \ne 
 $(3, 4)$ noktası $x^2 + y^2 = 25$ çemberinin üzerindedir. Bu noktadaki teğet $3x + 4y = 25$ doğrusudur. Merkezi orijin olmayan, $(a, b)$ olan bir çember için orijini merkeze taşıyın: @eq:cop-circle çemberinin $(p, q)$ noktasındaki teğeti $(p - a)(x - a) + (q - b)(y - b) = r^2$ doğrusudur.
 :::
 
-## Yarım çemberdeki açı
+## Çapı gören çevre açı
 
-::: example ex:cop-thales (Eğimlerle yarım çemberi gören açı)
+::: example ex:cop-thales (Eğimlerle çapı gören çevre açı)
 @cor:cir-semicircle (a) sonucunu yeniden ispatlıyoruz. Çemberin merkezini orijine, $AB$ çapını $x$ eksenine koyun: $A = (-r, 0)$ ve $B = (r, 0)$. $P = (x, y)$, çemberin $A$ ve $B$'den farklı bir noktası olsun. O zaman $y \ne 0$ olur, dolayısıyla $x^2 = r^2 - y^2 < r^2$ ve $x \ne \pm r$'dir. $PA$ ve $PB$ doğrularının eğimleri $\frac{y}{x + r}$ ve $\frac{y}{x - r}$'dir ve şu eşitlik sağlanır:
 $$ \frac{y}{x + r} \cdot \frac{y}{x - r} = \frac{y^2}{x^2 - r^2} = \frac{y^2}{-y^2} = -1 . $$
-@thm:cop-perpendicular gereğince $PA \perp PB$ olur, yani $\angle APB = 90^\circ$. Karşıtı olan (b) şıkkı @exr:cop-thales-converse alıştırmasıdır.
+@thm:cop-perpendicular gereğince $PA \perp PB$ olur, yani $\angle APB = 90^\circ$. Karşıtı olan (b) maddesi @exr:cop-thales-converse alıştırmasıdır.
 :::
 
 ## Noktanın kuvveti

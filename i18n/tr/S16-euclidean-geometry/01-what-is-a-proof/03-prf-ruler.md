@@ -17,7 +17,7 @@ $$ PQ = |p - q|. $$
 (c) Bir doğrunun farklı iki $A$ ve $B$ noktası için eşleme öyle seçilebilir ki $A$ noktasının sayısı 0, $B$ noktasının sayısı pozitif olur.
 :::
 
-(b)'deki gibi bir eşleme, doğru üzerinde bir cetveldir ve bir noktanın sayısı, bu cetveldeki koordinatıdır. (c) kısmı, cetvelin sıfırını istediğimiz noktaya koyabileceğimizi ve cetveli istediğimiz yöne çevirebileceğimizi söyler. @fig:prf-ruler üç noktalı bir cetveli gösteriyor.
+(b)'deki gibi bir eşleme, doğru üzerinde bir cetveldir ve bir noktanın sayısı, bu cetveldeki koordinatıdır. (c) maddesi, cetvelin sıfırını istediğimiz noktaya koyabileceğimizi ve cetveli istediğimiz yöne çevirebileceğimizi söyler. @fig:prf-ruler üç noktalı bir cetveli gösteriyor.
 
 ::: figure fig:prf-ruler {fig=s16-prf-ruler width=1.0}
 Bir doğru üzerinde cetvel. $A$, $B$ ve $C$ noktalarının sayıları $-1$, $1.5$ ve $4$'tür, bu yüzden $AB = 2.5$, $BC = 2.5$ ve $AC = 5$.
@@ -30,7 +30,7 @@ $A$, $B$ ve $C$ farklı üç doğrusal nokta olsun. Bu noktalar için şu eşitl
 $$ AB + BC = AC. $$
 :::
 
-@fig:prf-ruler içinde $AB + BC = 2.5 + 2.5 = 5 = AC$ olduğundan $B$, $A$ ile $C$ arasındadır. Tanım yalnızca uzaklıkları kullanır, ama bir cetvelle sayılar hakkında bir olguya dönüşür.
+@fig:prf-ruler içinde $AB + BC = 2.5 + 2.5 = 5 = AC$ olduğundan $B$, $A$ ile $C$ arasındadır. Tanım yalnızca uzaklıkları kullanır, ama bir cetvelle sayılar hakkında bir ifadeye dönüşür.
 
 ::: proposition prop:prf-between-numbers (Cetvel üzerinde arasında)
 $A$, $B$ ve $C$ bir doğrunun farklı noktaları olsun ve bir cetvel üzerindeki sayıları $a$, $b$ ve $c$ olsun. O zaman $B$ noktası, ancak ve ancak $b$ sayısı $a$ ile $c$ arasındaysa, yani $a < b < c$ ya da $c < b < a$ ise, $A$ ile $C$ arasındadır.

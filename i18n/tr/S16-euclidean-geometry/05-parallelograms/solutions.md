@@ -10,32 +10,32 @@ reviewed_by: ""
 
 ::: answer chk:pgm-properties
 1. $\angle D = 107^\circ$ ve $\angle A = \angle C = 180^\circ - 107^\circ = 73^\circ$.
-2. 5, 5, 7 ve 7. Köşegenler birbirini ikiye böler.
-3. Satır 1, 2 ve 9. Bu satırlar @thm:pll-parallel-alternate teoremini kullanır ve bu teoremin ispatı Aksiyom 6'yı kullanır.
+2. 5, 5, 7 ve 7. Köşegenler birbirini ortalar.
+3. 1., 2. ve 9. satırlar. Bu satırlar @thm:pll-parallel-alternate teoremini kullanır ve bu teoremin ispatı Aksiyom 6'yı kullanır.
 :::
 
 ::: answer chk:pgm-tests
-1. Hayır. $X$ noktası $KM$'nin orta noktasıdır ama $LN$'nin orta noktası değildir. Aslında $KLMN$ hiçbir biçimde paralelkenar değildir, çünkü @thm:pgm-properties (c) gereği bir paralelkenarın köşegenleri birbirini ikiye böler.
-2. Hayır. $BA = BC$ ve $DA = DC$ olan bir $ABCD$ deltoidinde $\angle A = \angle C$ olur ve bu açılar $75^\circ$ olabilirken $\angle B = 120^\circ$ ve $\angle D = 90^\circ$ olabilir. (b) testi, karşılıklı açıların her iki çiftini de ister.
-3. \(c) testi. Kesişme noktası $O$ verilmiştir ve bu, $B$ ile $D$'nin $AC$ doğrusunun zıt yanlarında olduğunu gösterir. Diğer testler bu bilgiyi @lem:pgm-diagonals ile elde etmek için dışbükeyliğe ihtiyaç duyar.
+1. Hayır. $X$ noktası $KM$'nin orta noktasıdır ama $LN$'nin orta noktası değildir. Aslında $KLMN$ hiçbir biçimde paralelkenar değildir, çünkü @thm:pgm-properties (c) gereği bir paralelkenarın köşegenleri birbirini ortalar.
+2. Hayır. $BA = BC$ ve $DA = DC$ olan bir $ABCD$ deltoidinde $\angle A = \angle C$ olur ve bu açılar $75^\circ$ olabilirken $\angle B = 120^\circ$ ve $\angle D = 90^\circ$ olabilir. (b) koşulu, karşılıklı açıların her iki çiftini de ister.
+3. \(c) koşulu. Kesişme noktası $O$ verilmiştir ve bu, $B$ ile $D$'nin $AC$ doğrusunun farklı taraflarında olduğunu gösterir. Diğer koşullar bu bilgiyi @lem:pgm-diagonals ile elde etmek için dışbükeyliğe ihtiyaç duyar.
 :::
 
 ::: answer chk:pgm-special
 1. Bir dikdörtgen, @thm:pgm-rectangle-rhombus (a) gereği.
-2. Bir eşkenar dörtgen. @thm:pgm-tests (c) gereği bir paralelkenardır ve @thm:pgm-rectangle-rhombus (b) gereği köşegenleri dik olan bir paralelkenar eşkenar dörtgendir.
+2. Bir eşkenar dörtgen. @thm:pgm-tests (c) gereği bir paralelkenardır ve @thm:pgm-rectangle-rhombus (b) gereği köşegenleri birbirine dik olan bir paralelkenar eşkenar dörtgendir.
 3. Evet. Bu bir dikdörtgendir, yani bir paralelkenardır ve karşılıklı kenarları eşittir. Komşu iki kenarı eşit olduğundan dört kenarı da eşittir.
 :::
 
 ::: answer chk:pgm-midpoint
 1. 3, 4 ve 5.5.
 2. $AX = 4.5$. @thm:pgm-midpoint-converse gereği $X$, $AC$'nin orta noktasıdır.
-3. Satır 6, eşit iç ters açılardan paralel doğrulara gider. Bu, yalnızca Aksiyom 1'den 5'e kadar olanları gerektiren @thm:pll-alternate-parallel testidir. Satır 8 ters yöne, paralel doğrulardan eşit açılara gider ve bu yön Aksiyom 6'yı gerektirir.
+3. 6. satır, eşit iç ters açılardan paralel doğrulara gider. Bu, yalnızca Aksiyom 1'den 5'e kadar olanları gerektiren @thm:pll-alternate-parallel koşuludur. 8. satır ters yöne, paralel doğrulardan eşit açılara gider ve bu yön Aksiyom 6'yı gerektirir.
 :::
 
 ::: answer chk:pgm-intercepts
 1. 4 cm. İkinci kesen üzerindeki üç parça eşittir ve toplamları 12 cm'dir.
 2. $10 + 16 = 26$.
-3. Bir kare. Bir karenin köşegenleri eşit ve diktir, bu yüzden orta noktalar paralelkenarı hem eşkenar dörtgen hem dikdörtgendir.
+3. Bir kare. Bir karenin köşegenleri eşit ve birbirine diktir, bu yüzden orta noktalar paralelkenarı hem eşkenar dörtgen hem dikdörtgendir.
 :::
 
 ## Alıştırmalar
@@ -51,17 +51,17 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pgm-which-test
-(a) Evet, (d) testi.
+(a) Evet, (d) koşulu.
 
 (b) Hayır. Dikdörtgen olmayan bir ikizkenar yamukta $AB \parallel DC$ ve $AD = BC$ olur.
 
-(c) Evet, (c) testi.
+(c) Evet, (c) koşulu.
 
-(d) Evet, (b) testi.
+(d) Evet, (b) koşulu.
 
 (e) Hayır. $AB = AD = 2$ ve $CB = CD = 4$ olan bir deltoit.
 
-(f) Hayır. Aynı deltoidin köşegenleri diktir.
+(f) Hayır. Aynı deltoidin köşegenleri birbirine diktir.
 :::
 
 ::: solution exr:pgm-midsegment-numbers
@@ -75,10 +75,10 @@ reviewed_by: ""
 ::: solution exr:pgm-family-table
 | Özellik | Paralelkenar | Dikdörtgen | Eşkenar dörtgen | Kare |
 | --- | --- | --- | --- | --- |
-| Köşegenler birbirini ikiye böler | her zaman | her zaman | her zaman | her zaman |
+| Köşegenler birbirini ortalar | her zaman | her zaman | her zaman | her zaman |
 | Köşegenler eşittir | her zaman değil | her zaman | her zaman değil | her zaman |
-| Köşegenler diktir | her zaman değil | her zaman değil | her zaman | her zaman |
-| Her köşegen iki açıyı ikiye böler | her zaman değil | her zaman değil | her zaman | her zaman |
+| Köşegenler birbirine diktir | her zaman değil | her zaman değil | her zaman | her zaman |
+| Her köşegen iki açıyı iki eş açıya ayırır | her zaman değil | her zaman değil | her zaman | her zaman |
 | Komşu açıların toplamı $180^\circ$'dir | her zaman | her zaman | her zaman | her zaman |
 :::
 
@@ -91,7 +91,7 @@ reviewed_by: ""
 ::: solution exr:pgm-true-false
 (a) Doğru. @thm:pgm-tests (c) gereği bir paralelkenardır ve @thm:pgm-rectangle-rhombus (a) gereği köşegenleri eşit olan bir paralelkenar dikdörtgendir.
 
-(b) Yanlış. $A = (0, 1)$, $C = (4, 1)$, $B = (1, 3)$ ve $D = (1, -1)$ alın. Köşegenlerin uzunluğu 4'tür ve dik kesişirler, ama $AB = \sqrt{5}$ ve $BC = \sqrt{13}$. Köşegenler birbirini ikiye bölmez, bu yüzden dörtgen paralelkenar bile değildir.
+(b) Yanlış. $A = (0, 1)$, $C = (4, 1)$, $B = (1, 3)$ ve $D = (1, -1)$ alın. Köşegenlerin uzunluğu 4'tür ve dik kesişirler, ama $AB = \sqrt{5}$ ve $BC = \sqrt{13}$. Köşegenler birbirini ortalamaz, bu yüzden dörtgen paralelkenar bile değildir.
 
 (c) Doğru. $\angle A = 90^\circ$ olsun. O zaman $\angle C = 90^\circ$ ve $\angle B = \angle D = 180^\circ - 90^\circ = 90^\circ$ olur; bu, @thm:pgm-properties ve karşı durumlu açılardan çıkar.
 
@@ -110,13 +110,13 @@ $$ \angle AXB = 180^\circ - \tfrac{1}{2} (\angle A + \angle B) = 180^\circ - 90^
 ::: solution exr:pgm-crossed-proof
 (a) $ABC$ ve $CDA$ üçgenlerinde $AB = CD$, $BC = DA$ ve ortak kenar $AC$ vardır. KKK ile $\triangle ABC \cong \triangle CDA$ olur, dolayısıyla $\angle BAC = \angle DCA$.
 
-(b) $\angle BAC$ ve $\angle DCA$ açıları yalnızca $B$ ile $D$, $AC$ doğrusunun zıt yanlarındaysa iç ters açılardır. Çaprazlanmış çerçevede $B$ ve $D$ aynı yandadır, bu yüzden bu iki açı iç ters açı değildir ve @thm:pll-alternate-parallel uygulanamaz.
+(b) $\angle BAC$ ve $\angle DCA$ açıları yalnızca $B$ ile $D$, $AC$ doğrusunun farklı taraflarındaysa iç ters açılardır. Çaprazlanmış çerçevede $B$ ve $D$ aynı taraftadır, bu yüzden bu iki açı iç ters açı değildir ve @thm:pll-alternate-parallel uygulanamaz.
 :::
 
 ::: solution exr:pgm-midpoint-parallelogram
 $AC$ ve $MP$ doğru parçalarının orta noktası aynı $N$ noktasıdır. @thm:pgm-tests (c) gereği $AMCP$ bir paralelkenardır, bu yüzden @thm:pgm-properties gereği $CP \parallel AM$ ve $CP = AM$. $M$, $AB$ üzerinde ve $AM = MB$ olduğundan $CP \parallel MB$ ve $CP = MB$ bulunur. $MBCP$ dörtgeni dışbükeydir, bu yüzden @thm:pgm-tests (d) gereği paralelkenardır. Demek ki $MP = BC$ ve $MP \parallel BC$, ayrıca $MN = \tfrac{1}{2} MP = \tfrac{1}{2} BC$.
 
-Bu varsayım satır 7 ile 8'in yerini tutar. (d) testi, bir köşegenin zıt yanlarındaki köşeleri bulmak için @lem:pgm-diagonals lemmasını, sonra da eşit iç ters açıları kullanır. Varsayım olmasaydı satır 7'yi yeniden ispatlamış olurduk.
+Bu varsayım 7. ve 8. satırların yerini tutar. (d) koşulu, bir köşegenin farklı taraflarındaki köşeleri bulmak için @lem:pgm-diagonals lemmasını, sonra da eşit iç ters açıları kullanır. Varsayım olmasaydı 7. satırı yeniden ispatlamış olurduk.
 :::
 
 ::: solution exr:pgm-medial
@@ -126,13 +126,13 @@ Her birinde birinci harf, $\tfrac{1}{2} AB$ ile $\tfrac{1}{2} CA$ kenarları ara
 :::
 
 ::: solution exr:pgm-diagonal-points
-$O$, $ABCD$'nin köşegenlerinin kesiştiği $AC$'nin orta noktası olsun. $E$ noktası $AB$ ışını üzerinde, $F$ noktası $CD$ ışını üzerindedir. Bu yüzden @lem:prf-ray-one-side gereği $E$, $AC$ doğrusunun $B$'nin bulunduğu yanında, $F$ ise $D$'nin bulunduğu yanındadır. @lem:pgm-diagonals gereği bu yanlar zıttır. Bu yüzden $\angle OAE = \angle BAC$ ve $\angle OCF = \angle DCA$ açıları, paralel $AB$ ve $DC$ doğrularının iç ters açılarıdır ve eşittir. $AO = CO$ ve $AE = CF$ ile KAK gereği $\triangle AOE \cong \triangle COF$. Demek ki $OE = OF$ ve $\angle AOE = \angle COF$.
+$O$, $AC$'nin orta noktası olsun; $ABCD$'nin köşegenleri bu noktada kesişir. $E$ noktası $AB$ ışını üzerinde, $F$ noktası $CD$ ışını üzerindedir. Bu yüzden @lem:prf-ray-one-side gereği $E$, $AC$ doğrusunun $B$'nin bulunduğu tarafında, $F$ ise $D$'nin bulunduğu tarafındadır. @lem:pgm-diagonals gereği bu iki taraf farklıdır. Bu yüzden $\angle OAE = \angle BAC$ ve $\angle OCF = \angle DCA$ açıları, paralel $AB$ ve $DC$ doğrularının iç ters açılarıdır ve eşittir. $AO = CO$ ve $AE = CF$ ile KAK gereği $\triangle AOE \cong \triangle COF$. Demek ki $OE = OF$ ve $\angle AOE = \angle COF$.
 
-$OE$'nin zıt ışını, ters açılar gereği $OC$ ile $\angle AOE$'ye eşit bir açı yapar ve $D$'nin yanında bulunur. @def:prf-axiom-protractor (b) gereği o yanda bu açıyı yapan tek bir ışın vardır ve $OF$ böyle bir ışındır. Demek ki $F$, $OE$'nin zıt ışını üzerindedir ve $O$, $E$ ile $F$ arasındadır. Yani $O$, $EF$'nin orta noktasıdır. $AECF$'nin köşegenleri $AC$ ve $EF$ birbirini ikiye böler ve @thm:pgm-tests (c) gereği $AECF$ bir paralelkenardır. $EF$ doğru parçası $O$'dan geçer.
+$OE$'nin zıt ışını, ters açılar gereği $OC$ ile $\angle AOE$'ye eşit bir açı yapar ve $AC$ doğrusunun $D$'yi içeren tarafındadır. @def:prf-axiom-protractor (b) gereği o tarafta bu açıyı yapan tek bir ışın vardır ve $OF$ böyle bir ışındır. Demek ki $F$, $OE$'nin zıt ışını üzerindedir ve $O$, $E$ ile $F$ arasındadır. Yani $O$, $EF$'nin orta noktasıdır. $AECF$'nin köşegenleri $AC$ ve $EF$ birbirini ortalar ve @thm:pgm-tests (c) gereği $AECF$ bir paralelkenardır. $EF$ doğru parçası $O$'dan geçer.
 :::
 
 ::: solution exr:pgm-varignon-shapes
-(a) @thm:pgm-varignon gereği $PQ \parallel AC$ ve $QR \parallel BD$. $AC \perp BD$ ise @cor:pll-perp-to-parallel gereği $PQ$ doğrusu $BD$'ye, sonra da $QR$'ye diktir. Bu yüzden $PQRS$ paralelkenarının $Q$'de bir dik açısı vardır. @exr:pgm-true-false (c) gereği bu bir dikdörtgendir.
+(a) @thm:pgm-varignon gereği $PQ \parallel AC$ ve $QR \parallel BD$. $AC \perp BD$ ise @cor:pll-perp-to-parallel gereği $PQ$ doğrusu $BD$'ye, sonra da $QR$'ye diktir. Bu yüzden $PQRS$ paralelkenarının $Q$'da bir dik açısı vardır. @exr:pgm-true-false (c) gereği bu bir dikdörtgendir.
 
 (b) $PQ = \tfrac{1}{2} AC$ ve $QR = \tfrac{1}{2} BD$. $AC = BD$ ise $PQRS$'nin komşu iki kenarı eşittir, bu yüzden @exr:pgm-true-false (f) gereği eşkenar dörtgendir.
 
@@ -160,7 +160,7 @@ $K$, $AC$ köşegeninin orta noktası olsun. $ACD$ ve $CAB$ üçgenlerinde orta 
 ::: solution exr:pgm-trapezoid-midsegment
 $K$, $AC$'nin orta noktası olsun. $ADC$ üçgeninde $MK$ bir orta tabandır, bu yüzden $MK \parallel DC$ ve $MK = \tfrac{1}{2} DC$. $CBA$ üçgeninde $KN$ bir orta tabandır, bu yüzden $KN \parallel AB$ ve $KN = \tfrac{1}{2} AB$. $MK$ doğrusu $DC$'ye paraleldir ve $DC \parallel AB$, bu yüzden @cor:pll-transitive gereği $MK \parallel AB$. $MK$ ve $KN$ doğruları $K$'den geçer ve $AB$'ye paraleldir, bu yüzden Aksiyom 6 gereği aynı doğrudur. Demek ki $M$, $K$ ve $N$, $AB$'ye paralel bir doğru üzerindedir.
 
-@lem:pgm-diagonals gereği $B$ ve $D$, $AC$ doğrusunun zıt yanlarındadır. $M$ noktası $AD$ ışını üzerinde, $N$ noktası $CB$ ışını üzerindedir, bu yüzden @lem:prf-ray-one-side gereği $M$ ve $N$ de zıt yanlardadır. Bu yüzden $MN$ doğru parçası $AC$ doğrusunu keser ve kesişme noktası, $MN$ ile $AC$ doğrularının tek ortak noktası olan $K$'dir. Demek ki $K$, $M$ ile $N$ arasındadır ve
+@lem:pgm-diagonals gereği $B$ ve $D$, $AC$ doğrusunun farklı taraflarındadır. $M$ noktası $AD$ ışını üzerinde, $N$ noktası $CB$ ışını üzerindedir, bu yüzden @lem:prf-ray-one-side gereği $M$ ve $N$ de farklı taraflardadır. Bu yüzden $MN$ doğru parçası $AC$ doğrusunu keser ve kesişme noktası, $MN$ ile $AC$ doğrularının tek ortak noktası olan $K$'dir. Demek ki $K$, $M$ ile $N$ arasındadır ve
 $$ MN = MK + KN = \tfrac{1}{2} DC + \tfrac{1}{2} AB = \tfrac{1}{2} (AB + DC). $$
 :::
 
@@ -169,17 +169,17 @@ $M$'den $BQ$'ye paralel doğruyu çizin. Bu doğru $AC$'yi $Y$'de kessin. Önce 
 :::
 
 ::: solution exr:pgm-third
-$M$'den $BQ$'ye paralel çizilen doğru $AC$'yi $Y$'de kessin. $CBQ$ üçgeninde $M$, $CB$'nin orta noktasıdır ve $MY$ doğrusu $BQ$'ye paraleldir. @thm:pgm-midpoint-converse gereği $Y$, $CQ$'nün orta noktasıdır, yani $QY = YC$. $AMY$ üçgeninde $P$, $AM$'nin orta noktasıdır ve $BQ$ doğrusu $P$'den geçer ve $MY$'ye paraleldir. Yine @thm:pgm-midpoint-converse gereği $BQ$ doğrusu $AY$'yi orta noktasında keser. $BQ$ doğrusu $AC$ doğrusunu yalnızca $Q$'de kestiğinden $Q$, $AY$'nin orta noktasıdır ve $AQ = QY$. Demek ki $AQ = QY = YC$ ve $AQ = \tfrac{1}{3} AC$.
+$M$'den $BQ$'ye paralel çizilen doğru $AC$'yi $Y$'de kessin. $CBQ$ üçgeninde $M$, $CB$'nin orta noktasıdır ve $MY$ doğrusu $BQ$'ye paraleldir. @thm:pgm-midpoint-converse gereği $Y$, $CQ$'nün orta noktasıdır, yani $QY = YC$. $AMY$ üçgeninde $P$, $AM$'nin orta noktasıdır ve $BQ$ doğrusu $P$'den geçer ve $MY$'ye paraleldir. Yine @thm:pgm-midpoint-converse gereği $BQ$ doğrusu $AY$'yi orta noktasında keser. $BQ$ doğrusu $AC$ doğrusunu yalnızca $Q$'da kestiğinden $Q$, $AY$'nin orta noktasıdır ve $AQ = QY$. Demek ki $AQ = QY = YC$ ve $AQ = \tfrac{1}{3} AC$.
 :::
 
 ::: hint exr:pgm-varignon-dent
-Önce $BD$ doğrusunun yanlarını kullanarak $QR$ ve $PS$ doğrularının farklı olduğunu gösterin. O zaman $PQ$ ve $SR$ doğruları da aynı doğru olamaz.
+Önce $BD$ doğrusunun iki tarafını kullanarak $QR$ ve $PS$ doğrularının farklı olduğunu gösterin. O zaman $PQ$ ve $SR$ doğruları da aynı doğru olamaz.
 :::
 
 ::: solution exr:pgm-varignon-dent
-@thm:pgm-varignon ispatının ilk paragrafı dışbükeyliği kullanmaz: uzunluklarla birlikte $PQ \parallel AC \parallel SR$ ve $QR \parallel BD \parallel PS$ verir. Yalnızca doğruların farklı olduğunu gösteren kısım değişmelidir, çünkü $B$ ve $D$ artık $AC$ doğrusunun aynı yanındadır.
+@thm:pgm-varignon ispatının ilk paragrafı dışbükeyliği kullanmaz: uzunluklarla birlikte $PQ \parallel AC \parallel SR$ ve $QR \parallel BD \parallel PS$ verir. Yalnızca doğruların farklı olduğunu gösteren kısım değişmelidir, çünkü $B$ ve $D$ artık $AC$ doğrusunun aynı tarafındadır.
 
-$BD$ doğrusunu kullanın. $Q$ noktası $BC$ ışını, $R$ noktası $DC$ ışını üzerindedir, bu yüzden @lem:prf-ray-one-side gereği ikisi de $C$'nin yanındadır. $P$ ve $S$ noktaları $BA$ ve $DA$ ışınları üzerindedir, bu yüzden ikisi de $A$'nın yanındadır. Bu yanlar farklıdır, bu yüzden $BD$'yi kesmeyen $QR$ doğrusu $C$'nin yanında, $PS$ doğrusu $A$'nın yanındadır. Demek ki $QR$ ve $PS$ doğruları farklıdır ve @cor:pll-transitive gereği paraleldir. $PQ$ ve $SR$ doğruları aynı doğru olsaydı $P$, $Q$, $R$ ve $S$'nin hepsi bu doğru üzerinde olurdu ve $QR$ ile $PS$ doğruları da bu doğru olurdu. Bu yanlıştır. Demek ki $PQ$ ve $SR$ farklı paralel doğrulardır ve $PQRS$ bir paralelkenardır.
+$BD$ doğrusunu kullanın. $Q$ noktası $BC$ ışını, $R$ noktası $DC$ ışını üzerindedir, bu yüzden @lem:prf-ray-one-side gereği ikisi de $BD$ doğrusunun $C$'yi içeren tarafındadır. $P$ ve $S$ noktaları $BA$ ve $DA$ ışınları üzerindedir, bu yüzden ikisi de $A$'yı içeren tarafındadır. Bu taraflar farklıdır, bu yüzden $BD$'yi kesmeyen $QR$ doğrusu $C$'yi içeren tarafta, $PS$ doğrusu $A$'yı içeren taraftadır. Demek ki $QR$ ve $PS$ doğruları farklıdır ve @cor:pll-transitive gereği paraleldir. $PQ$ ve $SR$ doğruları aynı doğru olsaydı $P$, $Q$, $R$ ve $S$'nin hepsi bu doğru üzerinde olurdu ve $QR$ ile $PS$ doğruları da bu doğru olurdu. Bu yanlıştır. Demek ki $PQ$ ve $SR$ farklı paralel doğrulardır ve $PQRS$ bir paralelkenardır.
 :::
 
 ::: hint exr:pgm-square-inside
@@ -209,9 +209,9 @@ $PK$ ve $LR$'nin ikisinin de $BC$'ye paralel, $PL$ ve $KR$'nin ikisinin de $AD$'
 :::
 
 ::: solution exr:pgm-bimedians
-$ABC$ üçgeninde $PK$ bir orta tabandır, bu yüzden $PK \parallel BC$. $DBC$ üçgeninde $LR$ bir orta tabandır, bu yüzden $LR \parallel BC$. $BAD$ üçgeninde $PL \parallel AD$ ve $CAD$ üçgeninde $KR \parallel AD$. $PK$ ve $LR$ doğruları aynı doğru olsaydı $P$, $K$, $L$ ve $R$ bu doğru üzerinde olurdu ve bu doğru $BC$'ye, $PL$ üzerinden de $AD$'ye paralel olurdu. O zaman $AD \parallel BC$ olurdu, bu yanlıştır. Demek ki $PK$ ve $LR$ farklı doğrulardır, ikisi de $BC$'ye paraleldir ve birbirine paraleldir. Aynı biçimde $PL \parallel KR$. Demek ki $PKRL$ bir paralelkenardır. Köşegenleri $PR$ ve $KL$'dir ve @thm:pgm-properties (c) gereği birbirini ikiye böler. Bu yüzden $KL$'nin orta noktası $PR$'nin orta noktasıdır.
+$ABC$ üçgeninde $PK$ bir orta tabandır, bu yüzden $PK \parallel BC$. $DBC$ üçgeninde $LR$ bir orta tabandır, bu yüzden $LR \parallel BC$. $BAD$ üçgeninde $PL \parallel AD$ ve $CAD$ üçgeninde $KR \parallel AD$. $PK$ ve $LR$ doğruları aynı doğru olsaydı $P$, $K$, $L$ ve $R$ bu doğru üzerinde olurdu ve bu doğru $BC$'ye, $PL$ üzerinden de $AD$'ye paralel olurdu. O zaman $AD \parallel BC$ olurdu, bu yanlıştır. Demek ki $PK$ ve $LR$ farklı doğrulardır, ikisi de $BC$'ye paraleldir ve birbirine paraleldir. Aynı biçimde $PL \parallel KR$. Demek ki $PKRL$ bir paralelkenardır. Köşegenleri $PR$ ve $KL$'dir ve @thm:pgm-properties (c) gereği birbirini ortalar. Bu yüzden $KL$'nin orta noktası $PR$'nin orta noktasıdır.
 
-@thm:pgm-varignon gereği $PQRS$, köşegenleri $PR$ ve $QS$ olan bir paralelkenardır. Bunlar birbirini ikiye böler, bu yüzden $QS$'nin orta noktası da $PR$'nin orta noktasıdır. Demek ki üç doğru parçasının da orta noktası aynıdır.
+@thm:pgm-varignon gereği $PQRS$, köşegenleri $PR$ ve $QS$ olan bir paralelkenardır. Bunlar birbirini ortalar, bu yüzden $QS$'nin orta noktası da $PR$'nin orta noktasıdır. Demek ki üç doğru parçasının da orta noktası aynıdır.
 :::
 
 ::: hint exr:pgm-ruler-only
@@ -219,5 +219,5 @@ Cetveli, iki kenarı $A$ ve $B$'den geçecek biçimde yerleştirin ve iki doğru
 :::
 
 ::: solution exr:pgm-ruler-only
-Cetveli, bir kenarı $A$'dan, öbür kenarı $B$'den geçecek biçimde yerleştirin. $AB > 3$ cm olduğundan bu mümkündür. $A$'dan geçen kenar boyunca $\ell$ doğrusunu, $B$'den geçen kenar boyunca $m$ doğrusunu çizin. Sonra cetveli $AB$ boyunca öbür eğimde, yine $A$ bir kenarda ve $B$ öbür kenarda olacak biçimde yerleştirin ve $A$'dan geçen $\ell'$ doğrusunu ve $B$'den geçen $m'$ doğrusunu çizin. $\ell$, $m'$'yü $X$'te; $m$, $\ell'$'yü $Y$'de kessin. $AXBY$ dörtgeninde $AX$, $\ell$ üzerinde ve $BY$, $m$ üzerindedir, bunlar paraleldir; $XB$, $m'$ üzerinde ve $YA$, $\ell'$ üzerindedir, bunlar da paraleldir. Demek ki $AXBY$ bir paralelkenardır. Bir kenar boyunca $XY$ doğrusunu çizin. @thm:pgm-properties (c) gereği bu doğru $AB$'yi orta noktasında keser.
+Cetveli, bir kenarı $A$'dan, öbür kenarı $B$'den geçecek biçimde yerleştirin. $AB > 3$ cm olduğundan bu mümkündür. $A$'dan geçen kenar boyunca $\ell$ doğrusunu, $B$'den geçen kenar boyunca $m$ doğrusunu çizin. Sonra cetveli $AB$'yi bu kez öbür yöne eğik olarak kesecek, yine bir kenarı $A$'dan, öbür kenarı $B$'den geçecek biçimde yerleştirin; $A$'dan geçen $\ell'$ doğrusunu ve $B$'den geçen $m'$ doğrusunu çizin. $\ell$, $m'$'yü $X$'te; $m$, $\ell'$'yü $Y$'de kessin. $AXBY$ dörtgeninde $AX$, $\ell$ üzerinde ve $BY$, $m$ üzerindedir, bunlar paraleldir; $XB$, $m'$ üzerinde ve $YA$, $\ell'$ üzerindedir, bunlar da paraleldir. Demek ki $AXBY$ bir paralelkenardır. Bir kenar boyunca $XY$ doğrusunu çizin. @thm:pgm-properties (c) gereği bu doğru $AB$'yi orta noktasında keser.
 :::

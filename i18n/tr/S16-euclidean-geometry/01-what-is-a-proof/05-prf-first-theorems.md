@@ -36,7 +36,7 @@ Verilen: $AB$ ve $CD$ doğruları $O$ noktasında kesişir; $O$, $A$ ile $B$ ara
 | 5. $\angle 1 + \angle 2 = \angle 2 + \angle 3$ | 2 ve 4: ikisi de $180^\circ$ |
 | 6. $\angle 1 = \angle 3$ | 5: iki taraftan $\angle 2$ çıkarılır |
 
-Aynı ispat, $\angle 1$ yerine $\angle 3$ alınarak, $O$ noktasındaki dördüncü açı olan $\angle 2 = \angle AOD$ eşitliğini de gösterir.
+Aynı yolla $\angle 2 = \angle AOD$ de gösterilir. $\angle AOD$, $O$ noktasındaki dördüncü açıdır; bu kez iki toplamda da bulunan açı $\angle 3$'tür.
 :::
 
 Aynı ispat cümlelerle şöyle yazılır: 2 numaralı açı, 1 numaralı açıyla ve 3 numaralı açıyla komşu bütünler açı çifti oluşturur, bu yüzden hem $\angle 1$ hem de $\angle 3$, $180^\circ - \angle 2$ değerine eşittir. Cümlelerle yazılan ispat daha kısadır ve gerekçeleri aynıdır. Bölüm 6'dan itibaren kitaptaki ispatların çoğu cümlelerle yazılmıştır.
@@ -54,7 +54,7 @@ Bazı teoremler, bir şeyin olamayacağını söyler. Bunları ispatlamanın iyi
 :::
 
 ::: proof
-$\ell$ ve $m$ farklı doğrular olsun. Olmayana ergi için, iki farklı $P$ ve $Q$ noktasını ortak içerdiklerini varsayalım. O zaman $\ell$, $P$ ve $Q$ noktalarını içeren bir doğrudur ve $m$ de öyledir. Aksiyom 1 (a) uyarınca $P$ ve $Q$ noktalarını içeren yalnızca bir doğru vardır, bu yüzden $\ell = m$ olur. Bu, $\ell$ ve $m$ doğrularının farklı olduğu verilenle çelişir. Demek ki varsayım yanlıştır ve $\ell$ ile $m$ doğrularının en çok bir ortak noktası vardır.
+$\ell$ ve $m$ farklı doğrular olsun. Olmayana ergi yoluyla ispatlamak için, bu doğruların iki farklı $P$ ve $Q$ ortak noktası olduğunu varsayalım. O zaman $\ell$, $P$ ve $Q$ noktalarını içeren bir doğrudur ve $m$ de öyledir. Aksiyom 1 (a) uyarınca $P$ ve $Q$ noktalarını içeren yalnızca bir doğru vardır, bu yüzden $\ell = m$ olur. Bu, $\ell$ ve $m$ doğrularının farklı olduğu bilgisiyle çelişir. Demek ki varsayım yanlıştır ve $\ell$ ile $m$ doğrularının en çok bir ortak noktası vardır.
 :::
 
 Yani iki farklı doğru ya tek bir noktada kesişir ya da hiç kesişmez. İkinci durumda doğrular paraleldir; Bölüm 3 bu doğruları konu alır.

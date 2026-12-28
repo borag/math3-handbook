@@ -47,7 +47,7 @@ Her üçgenin dar açılı, dik ya da geniş açılı olduğuna karar verin. Ned
 :::
 
 ::: exercise exr:pyt-screen {level=2}
-Bir ekranın boyutu köşegeninin uzunluğudur. Bir ekranın boyutu 140 cm ve kenarları $16 : 9$ oranındadır. Genişliğini ve yüksekliğini milimetreye yuvarlayarak bulun. Aynı şekle sahip ikinci bir ekranın alanı birincinin iki katıdır. Bu ekranın boyutu nedir?
+Bir ekranın boyutu köşegeninin uzunluğudur. Bir ekranın boyutu 140 cm'dir ve kenarları $16 : 9$ oranındadır. Genişliğini ve yüksekliğini milimetreye yuvarlayarak bulun. Aynı şekle sahip ikinci bir ekranın alanı birincinin iki katıdır. Bu ekranın boyutu nedir?
 :::
 
 ::: exercise exr:pyt-ladder {level=2}
@@ -91,7 +91,7 @@ $ABC$ üçgeninin dik açısı $C$ köşesinde olsun ve $M$, $AB$'nin orta nokta
 ::: exercise exr:pyt-acute-range {level=2}
 Bir üçgenin kenarları 5, 12 ve $x$'tir. Burada $x$ bir doğal sayıdır.
 
-(a) $x$ hangi değerler için üçgen vardır?
+(a) $x$'in hangi değerleri için böyle bir üçgen vardır?
 
 (b) $x$ hangi değerler için üçgen dik, hangileri için dar açılı, hangileri için geniş açılıdır?
 :::
@@ -109,7 +109,7 @@ Dik kenarları $a < b$ olan bir dik üçgenin dört kopyasını, her hipotenüs 
 ::: exercise exr:pyt-parallelogram-law {level=3}
 (a) $ABCD$ paralelkenarında köşegenlerin karelerinin toplamının dört kenarın karelerinin toplamına eşit olduğunu ispatlayın: $AC^2 + BD^2 = 2AB^2 + 2BC^2$.
 
-(b) Kenarları $a$, $b$ ve $c$ olan bir üçgende $c$ kenarına ait kenarortay $m$, bu kenarın orta noktasını karşı köşeye birleştirir. (a) şıkkını kullanarak $4m^2 = 2a^2 + 2b^2 - c^2$ olduğunu ispatlayın.
+(b) Kenarları $a$, $b$ ve $c$ olan bir üçgende $c$ kenarına ait kenarortay $m$, bu kenarın orta noktasını karşı köşeye birleştirir. (a) maddesini kullanarak $4m^2 = 2a^2 + 2b^2 - c^2$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:pyt-flag {level=3}
@@ -117,7 +117,7 @@ $ABCD$ bir dikdörtgen ve $P$ düzlemin herhangi bir noktası olsun. $PA^2 + PC^
 :::
 
 ::: exercise exr:pyt-perp-diagonals {level=3}
-$ABCD$ dörtgeninin köşegenleri diktir ve dörtgenin içindeki bir $O$ noktasında kesişir. $AB^2 + CD^2 = BC^2 + DA^2$ olduğunu ispatlayın.
+$ABCD$ dörtgeninin köşegenleri birbirine diktir ve dörtgenin içindeki bir $O$ noktasında kesişir. $AB^2 + CD^2 = BC^2 + DA^2$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:pyt-lunes {level=3 source=heath1921v1}

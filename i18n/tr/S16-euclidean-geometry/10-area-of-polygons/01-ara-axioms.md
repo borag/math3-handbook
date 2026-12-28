@@ -9,7 +9,7 @@ reviewed_by: ""
 Bu kitapta bir üçgen, üç doğru parçasıdır. Alanı, doğru parçalarının çevrelediği düzlem parçasına aittir. Bu yüzden önce o parçaya ad veririz. Bir nokta, şu üç koşul sağlandığında $ABC$ üçgeninin içindedir. Nokta $BC$ doğrusunun $A$'nın bulunduğu tarafında, $CA$ doğrusunun $B$'nin bulunduğu tarafında ve $AB$ doğrusunun $C$'nin bulunduğu tarafında yer alır (Aksiyom 3, @def:prf-axiom-plane). Üçgen ve içindeki noktalar birlikte $ABC$ *üçgensel bölgesini* oluşturur.
 
 ::: definition def:ara-polygonal-region (Çokgensel bölge)
-Sonlu sayıda üçgensel bölgeye, bu bölgelerden herhangi ikisi en çok ortak bir köşede ya da ortak bir kenarın bir parçasında kesişecek biçimde kesilebilen şekle **çokgensel bölge** denir. İki bölgenin içinde birlikte bulunan hiçbir nokta yoksa bu bölgeler *çakışmaz*. Kenarlarındaki noktaları paylaşabilirler.
+Sonlu sayıda üçgensel bölgeye, bu bölgelerden herhangi ikisi en çok ortak bir köşede ya da ortak bir kenarın bir parçasında kesişecek biçimde kesilebilen şekle **çokgensel bölge** denir. İki bölgenin ortak bir iç noktası yoksa bu bölgeler *örtüşmez*. Kenarlarındaki noktaları paylaşabilirler.
 :::
 
 Dışbükey bir çokgenin bölgesi çokgensel bir bölgedir: bir köşeden çıkan köşegenler onu üçgenlere böler, @thm:pll-polygon-sum ispatındaki gibi. @fig:ara-regions, girintili bir bölgeyi iki yolla üçgenlere kesilmiş olarak gösteriyor. @fig:ara-opening içindeki L çokgensel bir bölgedir. Yalnızca bir köşede değen iki kareden oluşan şekil de öyledir. Bir daire çokgensel bölge değildir, çünkü sonlu sayıda üçgen onu tam olarak dolduramaz.
@@ -20,16 +20,16 @@ Bir çokgensel bölge, iki yolla üçgenlere kesilmiş. (a) Beş üçgen. (b) D�
 
 ## Aksiyomlar
 
-$R$ bölgesinin alanını $\operatorname{area}(R)$ ile, bir üçgenin ya da çokgenin bölgesinin alanını $\operatorname{area}(ABC)$ veya $\operatorname{area}(ABCD)$ ile yazarız.
+$R$ bölgesinin alanını $\operatorname{A}(R)$ ile, bir üçgenin ya da çokgenin bölgesinin alanını $\operatorname{A}(ABC)$ veya $\operatorname{A}(ABCD)$ ile gösteririz.
 
 ::: definition def:ara-axiom-area (Aksiyom 7: alan)
-Her $R$ çokgensel bölgesine, bölgenin alanı olan bir $\operatorname{area}(R)$ sayısı karşılık gelir ve bu sayının şu özellikleri vardır.
+Her $R$ çokgensel bölgesine, bölgenin alanı olan bir $\operatorname{A}(R)$ sayısı karşılık gelir ve bu sayının şu özellikleri vardır.
 
-(a) $\operatorname{area}(R) \ge 0$.
+(a) $\operatorname{A}(R) \ge 0$.
 
-(b) $\triangle ABC \cong \triangle DEF$ ise $\operatorname{area}(ABC) = \operatorname{area}(DEF)$.
+(b) $\triangle ABC \cong \triangle DEF$ ise $\operatorname{A}(ABC) = \operatorname{A}(DEF)$.
 
-(c) $R$, çakışmayan iki çokgensel bölgeden, $R_1$ ve $R_2$'den oluşuyorsa $\operatorname{area}(R) = \operatorname{area}(R_1) + \operatorname{area}(R_2)$.
+(c) $R$, örtüşmeyen iki çokgensel bölgeden, $R_1$ ve $R_2$'den oluşuyorsa $\operatorname{A}(R) = \operatorname{A}(R_1) + \operatorname{A}(R_2)$.
 
 (d) Kenarları $a$ ve $b$ olan bir dikdörtgenin bölgesinin alanı $ab$'dir.
 :::
@@ -39,15 +39,15 @@ Her $R$ çokgensel bölgesine, bölgenin alanı olan bir $\operatorname{area}(R)
 Aksiyomu dikkatle okuyun. Bir bölgenin alanının nasıl bulunacağını söylemez. Her bölgenin bir alanı, yani tek bir sayısı olduğunu ve dört kuralın geçerli olduğunu söyler. Bu yüzden @fig:ara-regions içindeki (a) ve (b) aynı toplamı vermelidir. Bu bir tehlike midir? Bir bölgenin iki kesimi iki farklı toplam verebilir mi, öyle ki böyle bir sayı hiç olmasın? @sec:ara-polygons içindeki @rem:ara-safe bu soruya döner.
 
 ::: example ex:ara-l-shape (Açılıştaki L)
-@fig:ara-opening (a) içindeki L, çakışmayan iki parçadan oluşur: kenarları 2 ve 1 olan bir dikdörtgen ve bir birim kare. (d) ve (c) ile alanı $2 \cdot 1 + 1 = 3$ olur. (b) içindeki karenin alanı (d) ile $\sqrt3 \cdot \sqrt3 = 3$'tür. Aksiyom, açılıştaki ilk soruyu cevaplar: kenarı $\sqrt3$ olan karenin alanı 3'tür, çünkü Aksiyom 7 (d) öyle der.
+@fig:ara-opening (a) içindeki L, örtüşmeyen iki parçadan oluşur: kenarları 2 ve 1 olan bir dikdörtgen ve bir birim kare. (d) ve (c) ile alanı $2 \cdot 1 + 1 = 3$ olur. (b) içindeki karenin alanı (d) ile $\sqrt3 \cdot \sqrt3 = 3$'tür. Aksiyom, açılıştaki ilk soruyu cevaplar: kenarı $\sqrt3$ olan karenin alanı 3'tür, çünkü Aksiyom 7 (d) öyle der.
 :::
 
 ::: proposition prop:ara-parts (Bir parçanın alanı bütününkinden büyük değildir)
-Bir $S$ çokgensel bölgesi, çakışmayan $R$ ve $T$ çokgensel bölgelerinden oluşuyorsa $\operatorname{area}(R) \le \operatorname{area}(S)$ olur ve $\operatorname{area}(T) = \operatorname{area}(S) - \operatorname{area}(R)$ olur.
+Bir $S$ çokgensel bölgesi, örtüşmeyen $R$ ve $T$ çokgensel bölgelerinden oluşuyorsa $\operatorname{A}(R) \le \operatorname{A}(S)$ olur ve $\operatorname{A}(T) = \operatorname{A}(S) - \operatorname{A}(R)$ olur.
 :::
 
 ::: proof
-\(c) ile $\operatorname{area}(S) = \operatorname{area}(R) + \operatorname{area}(T)$ olur ve (a) ile $\operatorname{area}(T) \ge 0$ olur.
+\(c) ile $\operatorname{A}(S) = \operatorname{A}(R) + \operatorname{A}(T)$ olur ve (a) ile $\operatorname{A}(T) \ge 0$ olur.
 :::
 
 ## Dikdörtgen neden bir aksiyomdur
@@ -55,7 +55,7 @@ Bir $S$ çokgensel bölgesi, çakışmayan $R$ ve $T$ çokgensel bölgelerinden 
 ::: remark rem:ara-rectangle-axiom ((d) özelliğini ispatlayabilir miydik?)
 (a), (b) ve (c) özelliklerini koruyalım ve (d) yerine, birim karenin alanının 1 olduğunu söyleyen daha zayıf kuralı koyalım. Ne kadar ilerleriz? Kenarı 1 olan kareler eştir, bu yüzden alanları eşittir (her birini eş iki üçgene kesin). Kenarları 3 ve 2 olan bir dikdörtgen, @fig:ara-rectangle (a) içindeki gibi 6 birim kareden oluşur, bu yüzden alanı 6'dır. Aynısı bütün doğal sayılar için işe yarar. Sonra birim kare, kenarı $\tfrac1q$ olan $q^2$ küçük kareden oluşur, bu yüzden her birinin alanı $\tfrac1{q^2}$'dir. Kenarları $\tfrac pq$ ve $\tfrac rq$ olan bir dikdörtgen $pr$ küçük kareden oluşur, bu yüzden alanı $\tfrac{pr}{q^2} = \tfrac pq \cdot \tfrac rq$'dir (@fig:ara-rectangle (b)). İki kesir her zaman ortak paydayla yazılabilir, bu yüzden iki kenar da kesir olduğunda (d) geçerlidir.
 
-$\sqrt2$ gibi bir kenar için sayma yöntemi çöker. Kenarları $\sqrt2$ ve $1$ olan $R$ dikdörtgenini alın. $R$, kenarları $1.41$ ve $1$ olan bir dikdörtgeni içerir ve kenarları $1.42$ ve $1$ olan bir dikdörtgenin parçasıdır. @prop:ara-parts ile $1.41 \le \operatorname{area}(R) \le 1.42$ olur. $\sqrt2$'nin daha çok ondalık basamağıyla sınırlar yaklaşır ve hepsinin arasındaki tek sayı $\sqrt2$'dir. Yani (d) burada da geçerlidir, ama ispat bu sıkıştırmaya, bir limite ve arkasındaki gerçek sayılara ihtiyaç duyar. Öklid de oranlarla aynı sorunla karşılaştı, @rem:smr-not-fractions bunu anlatmıştı. Biz (d) özelliğini aksiyom olarak alırız ve emeği geometriye harcarız. @exr:ara-fractions, kesirler için adımları yazmanızı ister.
+$\sqrt2$ gibi bir kenar için sayma yöntemi çöker. Kenarları $\sqrt2$ ve $1$ olan $R$ dikdörtgenini alın. $R$, kenarları $1.41$ ve $1$ olan bir dikdörtgeni içerir ve kenarları $1.42$ ve $1$ olan bir dikdörtgenin parçasıdır. @prop:ara-parts gereği $1.41 \le \operatorname{A}(R) \le 1.42$ olur. $\sqrt2$'nin daha çok ondalık basamağıyla sınırlar yaklaşır ve hepsinin arasındaki tek sayı $\sqrt2$'dir. Yani (d) burada da geçerlidir, ama ispat bu sıkıştırmaya, bir limite ve arkasındaki gerçek sayılara ihtiyaç duyar. Öklid de oranlarla aynı sorunla karşılaştı, @rem:smr-not-fractions bunu anlatmıştı. Biz (d) özelliğini aksiyom olarak alırız ve emeği geometriye harcarız. @exr:ara-fractions, kesirler için adımları yazmanızı ister.
 :::
 
 ::: figure fig:ara-rectangle {fig=s16-ara-rectangle width=0.62}

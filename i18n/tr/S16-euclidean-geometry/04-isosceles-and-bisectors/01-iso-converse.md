@@ -31,10 +31,10 @@ $\triangle ABC$ üçgenini, aynı üçgenin başka bir sırayla okunuşu olan $\
 | 4. $\triangle ABC \cong \triangle ACB$ | 1, 2, 3 ve AKA (@thm:cgr-asa), $A \leftrightarrow A$, $B \leftrightarrow C$, $C \leftrightarrow B$ ile |
 | 5. $AB = AC$ | 4: eş üçgenlerde karşılıklı kenarlar eşittir |
 
-Satır 4'te birinci üçgenin $B$ köşesindeki açı, ikinci üçgenin $C$ köşesindeki açıyla eşleşir ve ikisi de $BC$ kenarının yanındadır. Bu, AKA verisidir.
+4. satırda birinci üçgenin $B$ köşesindeki açı, ikinci üçgenin $C$ köşesindeki açıyla eşleşir ve ikisi de $BC$ kenarının yanındadır. Bu, AKA verisidir.
 :::
 
-Satır 4'teki eşleme size garip geliyorsa, üçgenin ikinci bir kopyasını aydınger kâğıdına çizin, ters çevirin ve birincinin üstüne koyun. Kopyanın $B$ köşesi $C$'ye, $C$ köşesi $B$'ye oturur. İspat aynı şeyi kâğıt olmadan söyler.
+4. satırdaki eşleme size garip geliyorsa, üçgenin ikinci bir kopyasını aydınger kâğıdına çizin, ters çevirin ve birincinin üstüne koyun. Kopyanın $B$ köşesi $C$'ye, $C$ köşesi $B$'ye oturur. İspat aynı şeyi kâğıt olmadan söyler.
 
 Taban açıları teoremi ve karşıtı birlikte “ancak ve ancak” içeren tek bir önerme verir.
 
@@ -52,14 +52,14 @@ $AB = BC = CA$ ise @thm:cgr-base-angles gereğince $AB = BC$ olduğu için $\ang
 
 ## Tepeden inen doğru
 
-$AB = AC$ olan bir $ABC$ ikizkenar üçgeninde, eşit kenarların arasındaki $A$ köşesi tepedir ve $BC$ tabandır. $A$'dan geçen dört doğrunun adı vardır. $\angle A$'nın açıortayı açıyı ikiye böler. $A$'dan çizilen kenarortay, $BC$'nin orta noktası $M$'ye gider. $A$'dan çizilen yükseklik, $A$'dan geçen ve $BC$'ye dik olan doğrudur. $BC$'nin orta dikmesi $M$'den geçer ve $BC$'ye diktir. Genel bir üçgende bu dört doğru farklıdır. İkizkenar bir üçgende ise tek bir doğrudur.
+$AB = AC$ olan bir $ABC$ ikizkenar üçgeninde, eşit kenarların arasındaki $A$ köşesi tepedir ve $BC$ tabandır. Bu üçgende dört doğrunun adı vardır. $\angle A$'nın açıortayı açıyı iki eş açıya ayırır. $A$'dan çizilen kenarortay, $BC$'nin orta noktası $M$'ye gider. $A$'dan çizilen yükseklik, $A$'dan geçen ve $BC$'ye dik olan doğrudur. $BC$'nin orta dikmesi $M$'den geçer ve $BC$'ye diktir. Genel bir üçgende bu dört doğru farklıdır. İkizkenar bir üçgende ise tek bir doğrudur.
 
 ::: proposition prop:iso-apex-line (Tepeden inen tek doğru)
-$AB = AC$ olsun ve $M$, $BC$'nin orta noktası olsun. O zaman $AM$ doğrusu $\angle BAC$ açısını ikiye böler ve $BC$'ye diktir. Yani tepe açısının açıortayı, tepeden çizilen kenarortay, tepeden çizilen yükseklik ve tabanın orta dikmesi aynı doğrudur.
+$AB = AC$ olsun ve $M$, $BC$'nin orta noktası olsun. O zaman $AM$ doğrusu $\angle BAC$ açısını iki eş açıya ayırır ve $BC$'ye diktir. Yani tepe açısının açıortayı, tepeden çizilen kenarortay, tepeden çizilen yükseklik ve tabanın orta dikmesi aynı doğrudur.
 :::
 
 ::: proof
-İlk cümle, Bölüm 2'de KKK ile ispatlanan @cor:cgr-isosceles-half sonucudur. Yani $AM$, $\angle BAC$ açısını ikiye böler ve $BC$'ye orta noktasında diktir. Dört doğrunun her biri tektir: açıortay @exr:prf-bisector-unique ile, kenarortay Aksiyom 1 ile, yükseklik @thm:pll-perpendicular-exists ile ve orta dikme @thm:prf-perpendicular-unique ile. $AM$ doğrusu dört özelliğin hepsine sahiptir, bu yüzden dört doğrunun dördü de odur.
+İlk cümle, Bölüm 2'de KKK ile ispatlanan @cor:cgr-isosceles-half sonucudur. Yani $AM$, $\angle BAC$ açısını iki eş açıya ayırır ve $BC$'ye orta noktasında diktir. Dört doğrunun her biri tektir: açıortay @exr:prf-bisector-unique ile, kenarortay Aksiyom 1 ile, yükseklik @thm:pll-perpendicular-exists ile ve orta dikme @thm:prf-perpendicular-unique ile. $AM$ doğrusu dört özelliğin hepsine sahiptir, bu yüzden dört doğrunun dördü de odur.
 :::
 
 ::: example ex:iso-angles (İkizkenar üçgenlerin açıları)

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:ctr-match {level=1}
-Her soruyu cevaplayan $ABC$ üçgeninin merkezini ve orada kesişen üç doğruyu adlandırın.
+$ABC$ üçgeninin merkezlerinden hangisinin her bir soruyu cevapladığını ve orada hangi üç doğrunun kesiştiğini yazın.
 
 (a) $A$, $B$ ve $C$ noktalarındaki üç köyden eşit uzaklıkta olması için bir kuyu nereye kazılmalıdır?
 
@@ -77,7 +77,7 @@ $A = (0, 0)$, $B = (8, 0)$ ve $C = (2, 6)$ olsun.
 :::
 
 ::: exercise exr:ctr-collinear {level=2}
-$A$, $B$ ve $C$, bir $\ell$ doğrusu üzerinde üç farklı nokta olsun. Bölüm 8, @cor:cir-line-twice ile bu üçünden geçen bir çember olmadığını gösterir. Bunu $AB$ ve $BC$ orta dikmeleriyle yeniden ispatlayın.
+$A$, $B$ ve $C$, bir $\ell$ doğrusu üzerinde üç farklı nokta olsun. Bölüm 8, @cor:cir-line-twice gereği bu üçünden geçen bir çember olmadığını gösterir. Bunu $AB$ ve $BC$ orta dikmeleriyle yeniden ispatlayın.
 :::
 
 ::: exercise exr:ctr-right-converse {level=2}
@@ -106,11 +106,11 @@ $ABC$ eşkenar olmayan bir üçgen ve $AB = AC$ olsun. İç teğet çemberin mer
 :::
 
 ::: exercise exr:ctr-student-gap {level=2}
-Bir öğrenci @thm:ctr-incentre teoremini şöyle ispatlıyor: “$\angle B$ ve $\angle C$ açıortayları $I$'da kesişir. @thm:iso-angle-bisector (a) gereği $I$ üç kenardan eşit uzaklıktadır. @thm:iso-angle-bisector (b) gereği $I$, $\angle A$ açıortayı üzerindedir.” Öğrenci $\angle A = 120^\circ$ olan bir üçgen çiziyor. Öğrenci (b) kısmını $A$'da kullanmadan önce neyi kontrol etmelidir? $120^\circ$'lik bir açının iç bölgesindeki bir nokta, iki kolun doğrularından eşit uzaklıkta olduğu hâlde neden açıortay üzerinde olmayabilir? Metindeki ispat bu kontrolden nasıl kurtulur?
+Bir öğrenci @thm:ctr-incentre teoremini şöyle ispatlıyor: “$\angle B$ ve $\angle C$ açıortayları $I$'da kesişir. @thm:iso-angle-bisector (a) gereği $I$ üç kenardan eşit uzaklıktadır. @thm:iso-angle-bisector (b) gereği $I$, $\angle A$ açıortayı üzerindedir.” Öğrenci $\angle A = 120^\circ$ olan bir üçgen çiziyor. Öğrenci (b) maddesini $A$'da kullanmadan önce neyi kontrol etmelidir? $120^\circ$'lik bir açının iç bölgesindeki bir nokta için (b) maddesinin ispatı neden bu kontrol yapılmadan kullanılamaz? Metindeki ispat bu kontrolden nasıl kurtulur?
 :::
 
 ::: exercise exr:ctr-circumcentre-position {level=3}
-$O$, $ABC$ üçgeninin çevrel çemberinin merkezi olsun ve $O$, $AB$ doğrusu üzerinde olmasın. Çevre açı teoremini (@thm:cir-inscribed) kullanarak ispatlayın: $\angle C < 90^\circ$ ise $C$ ve $O$, $AB$ doğrusunun aynı yanındadır; $\angle C > 90^\circ$ ise zıt yanlardadır. Dar açılı bir üçgenin çevrel çemberinin merkezinin üçgenin içinde olduğunu çıkarın.
+$O$, $ABC$ üçgeninin çevrel çemberinin merkezi olsun ve $O$, $AB$ doğrusu üzerinde olmasın. Çevre açı teoremini (@thm:cir-inscribed) kullanarak ispatlayın: $\angle C < 90^\circ$ ise $C$ ve $O$, $AB$ doğrusunun aynı tarafındadır; $\angle C > 90^\circ$ ise farklı taraflardadır. Dar açılı bir üçgenin çevrel çemberinin merkezinin üçgenin içinde olduğunu çıkarın.
 :::
 
 ::: exercise exr:ctr-centroid-parallelogram {level=3}
@@ -142,7 +142,7 @@ $ABC$ üçgeninin iç teğet çemberi $BC$, $CA$, $AB$ kenarlarına $X$, $Y$, $Z
 :::
 
 ::: exercise exr:ctr-largest-circle {level=3}
-$P$, $ABC$ üçgeninin içinde bir nokta olsun ve $BC$, $CA$, $AB$ doğrularına uzaklıkları $d_a$, $d_b$, $d_c$ olsun. $a\, d_a + b\, d_b + c\, d_c = 2 \operatorname{area}(ABC)$ olduğunu ispatlayın. Merkezi $P$, yarıçapı $\rho$ olan bir çember üçgenin içinde kalıyorsa $\rho \le r$ olduğu sonucunu çıkarın. Yani iç teğet çember, üçgenin içindeki en büyük çemberdir.
+$P$, $ABC$ üçgeninin içinde bir nokta olsun ve $BC$, $CA$, $AB$ doğrularına uzaklıkları $d_a$, $d_b$, $d_c$ olsun. $a\, d_a + b\, d_b + c\, d_c = 2 \operatorname{A}(ABC)$ olduğunu ispatlayın. Merkezi $P$, yarıçapı $\rho$ olan bir çember üçgenin içinde kalıyorsa $\rho \le r$ olduğu sonucunu çıkarın. Yani iç teğet çember, üçgenin içindeki en büyük çemberdir.
 :::
 
 ::: exercise exr:ctr-nine-point {level=4}
@@ -152,7 +152,7 @@ $ABC$, diklik merkezi $H$ olan bir üçgen olsun ve $D$, $E$, $F$ sırasıyla $B
 
 (b) Aynı biçimde $DFKM$'nin bir dikdörtgen olduğunu ispatlayın.
 
-(c) İki dikdörtgenin ortak köşegeni $FM$'dir. $D$, $E$, $F$, $K$, $L$, $M$ noktalarının çapı $FM$ olan çember üzerinde olduğunu ve $DK$'nin de bir çap olduğu sonucunu çıkarın.
+(c) İki dikdörtgenin ortak köşegeni $FM$'dir. $D$, $E$, $F$, $K$, $L$, $M$ noktalarının çapı $FM$ olan çember üzerinde olduğu ve $DK$'nin de bir çap olduğu sonucunu çıkarın.
 
 (d) $P$, $A$'dan inen yüksekliğin ayağı olsun. $KPD$ üçgeninde @prop:ctr-right-triangle sonucunu kullanarak $P$'nin aynı çember üzerinde olduğunu ispatlayın. Diğer iki ayak da aynı biçimde çıkar.
 

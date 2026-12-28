@@ -30,14 +30,14 @@ $AB = AC$ olan bir $ABC$ üçgeninde taban açıları eşittir: $\angle B = \ang
 
 İspat bir hile gibi görünebilir. KAK iki üçgenden söz eder, burada ise yalnızca bir üçgen var. Ama eşliğin tanımı (@def:cgr-congruent) köşelerin bir eşlemesiyle ilgilidir ve içinde iki farklı üçgen isteyen hiçbir şey yoktur. Üçgenin kendisiyle $A \to A$, $B \to C$, $C \to B$ eşlemesi geçerli bir eşlemedir ve KAK kuralı ona uygulanır. Bu ispat, 1500 yıldan daha uzun zaman önce yaşamış İskenderiyeli Pappus'a aittir. Öklid'in kendi ispatı daha uzundur; bu bölümün notları onu anlatır.
 
-Bundan hemen iki olgu çıkar. Eşkenar üçgenin üç kenarı eşittir, bu yüzden üç farklı biçimde ikizkenardır.
+Bundan hemen iki sonuç çıkar. Eşkenar üçgenin üç kenarı eşittir, bu yüzden üç farklı biçimde ikizkenardır.
 
 ::: corollary cor:cgr-equilateral (Eşkenar üçgenler)
 Eşkenar üçgenin üç açısı eşittir.
 :::
 
 ::: proof
-$AB = BC = CA$ olsun. $AB = AC$ eşitliğinden @thm:cgr-base-angles ile $\angle B = \angle C$ bulunur. $BA = BC$ eşitliğinden, aynı teoremi tepe noktası $B$ alarak uygularsak $\angle A = \angle C$ bulunur. Böylece üç açının hepsi eşittir.
+$AB = BC = CA$ olsun. $AB = AC$ eşitliğinden @thm:cgr-base-angles gereği $\angle B = \angle C$ bulunur. $BA = BC$ eşitliğinden, aynı teoremi tepe noktası $B$ alarak uygularsak $\angle A = \angle C$ bulunur. Böylece üç açının hepsi eşittir.
 :::
 
 Peki ya karşıtı? @thm:cgr-base-angles teoreminin karşıtı şunu söyler: $\angle B = \angle C$ ise $AB = AC$. Bu da doğrudur. İspatı için sonraki kısımdaki AKA kuralı gerekir; bu ispatı Bölüm 4 verir.

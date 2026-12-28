@@ -47,7 +47,7 @@ Köşeleri $(1, 1)$, $(7, 2)$, $(6, 6)$ ve $(2, 5)$ olan dörtgenin alanını @e
 :::
 
 ::: exercise exr:ara-parallelogram-point {level=2}
-$P$, $ABCD$ paralelkenarının içinde bir nokta olsun. $\operatorname{area}(PAB) + \operatorname{area}(PCD) = \tfrac12 \operatorname{area}(ABCD)$ olduğunu ispatlayın.
+$P$, $ABCD$ paralelkenarının içinde bir nokta olsun. $\operatorname{A}(PAB) + \operatorname{A}(PCD) = \tfrac12 \operatorname{A}(ABCD)$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:ara-butterfly {level=2}
@@ -63,7 +63,7 @@ $D$, $E$, $F$, $ABC$ üçgeninin $BC$, $CA$, $AB$ kenarlarının orta noktaları
 :::
 
 ::: exercise exr:ara-dart {level=2}
-$D$ köşesinde girintisi olan bir $ABCD$ dörtgeninin köşegen doğruları diktir: $BD$ doğrusu $AC$'ye diktir ve $AC$ doğru parçasını keser. Alanının yine $\tfrac12 \cdot AC \cdot BD$ olduğunu ispatlayın.
+$D$ köşesinde girintisi olan bir $ABCD$ dörtgeninin köşegenlerini taşıyan doğrular birbirine diktir: $BD$ doğrusu $AC$'ye diktir ve $AC$ doğru parçasını keser. Alanının yine $\tfrac12 \cdot AC \cdot BD$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:ara-divide {level=2}
@@ -83,11 +83,11 @@ Kenarı 6 cm olan bir düzgün altıgenin $O$ merkezi altı köşeye birleştiri
 :::
 
 ::: exercise exr:ara-opposite-sides {level=2}
-$P$ ve $Q$ noktaları $AB$ doğrusunun zıt taraflarındadır ve $\operatorname{area}(ABP) = \operatorname{area}(ABQ)$ olur. $AB$ doğrusunun $PQ$ doğru parçasını ikiye böldüğünü ispatlayın.
+$P$ ve $Q$ noktaları $AB$ doğrusunun farklı taraflarındadır ve $\operatorname{A}(ABP) = \operatorname{A}(ABQ)$ olur. $AB$ doğrusunun $PQ$ doğru parçasını ortaladığını ispatlayın.
 :::
 
 ::: exercise exr:ara-equal-thirds {level=3}
-$ABC$ üçgeninin içindeki bir $P$ noktası için $\operatorname{area}(PAB) = \operatorname{area}(PBC) = \operatorname{area}(PCA)$ olsun. $CP$ doğrusunun $AB$'nin orta noktasından geçtiğini ispatlayın. Buradan $P$'nin üç kenarortayın hepsinin üzerinde olduğu sonucunu çıkarın.
+$ABC$ üçgeninin içindeki bir $P$ noktası için $\operatorname{A}(PAB) = \operatorname{A}(PBC) = \operatorname{A}(PCA)$ olsun. $CP$ doğrusunun $AB$'nin orta noktasından geçtiğini ispatlayın. Buradan $P$'nin üç kenarortayın hepsinin üzerinde olduğu sonucunu çıkarın.
 :::
 
 ::: exercise exr:ara-fractions {level=3}
@@ -113,11 +113,11 @@ $ABCD$ paralelkenarının köşeleri $A = (0, 0)$, $B = (2, 0)$, $C = (7, 1)$ ve
 
 (a) Bu kareleri, parçaları tek bir kare oluşturacak biçimde kesmek neden mümkündür? Bu karenin kenarı kaçtır?
 
-(b) Kareleri bir doğru üzerinde yan yana, büyük olan solda olacak şekilde koyun; bu, genişliği 7 cm olan bir şekil oluşturur. $P$, alt doğru üzerinde sol uçtan 3 cm uzaktaki nokta olsun. $P$'den büyük karenin sol üst köşesine ve küçük karenin sağ üst köşesine kesin. Üç parçanın kenarı 5 cm olan bir kare oluşturduğunu gösterin.
+(b) Kareleri bir doğru üzerinde yan yana, büyük olan solda olacak şekilde koyun; bu, genişliği 7 cm olan bir şekil oluşturur. $P$, alt doğru üzerinde sol uçtan 3 cm uzaktaki nokta olsun. Şekli, $P$ noktasından büyük karenin sol üst köşesine ve $P$ noktasından küçük karenin sağ üst köşesine çizilen doğru parçaları boyunca kesin. Üç parçanın kenarı 5 cm olan bir kare oluşturduğunu gösterin.
 :::
 
 ::: exercise exr:ara-shoelace {level=4}
 $O = (0, 0)$, $P = (x_1, y_1)$ ve $Q = (x_2, y_2)$ olsun; $0 < x_2 < x_1$ ve $0 < y_1 < y_2$ olsun. Şunu ispatlayın:
-$$ \operatorname{area}(OPQ) = \tfrac12 (x_1 y_2 - x_2 y_1) . $$
+$$ \operatorname{A}(OPQ) = \tfrac12 (x_1 y_2 - x_2 y_1) . $$
 Sonra formülü kullanarak köşeleri $(2, 1)$, $(7, 3)$ ve $(4, 8)$ olan üçgenin alanını bulun.
 :::

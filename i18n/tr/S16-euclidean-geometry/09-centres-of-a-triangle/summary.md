@@ -7,10 +7,10 @@ reviewed_by: ""
 ---
 
 1. Üç ya da daha fazla doğru, hepsinin üzerinde bulunan bir nokta varsa noktadaştır. Bunu ispatlamak için doğrulardan ikisinin kesiştiği noktayı bulun ve bu noktanın üçüncü doğruyu tanımlayan özelliğe sahip olduğunu gösterin. Bir çizim noktadaşlığı düşündürebilir ama ispatlayamaz.
-2. Bir üçgenin bir açısının iç bölgesindeki ışın karşı kenarı keser ve iki köşeden karşı kenarlara çizilen iki doğru parçası üçgenin içinde kesişir. Bu iki olgu da Pasch teoreminden çıkar.
+2. Bir üçgenin bir açısının iç bölgesindeki ışın karşı kenarı keser ve iki köşeden karşı kenarlara çizilen iki doğru parçası üçgenin içinde kesişir. Bu iki sonuç da Pasch teoreminden çıkar.
 3. Bir üçgenin kenarlarının orta dikmeleri, üç köşeye eşit uzaklıktaki tek nokta olan $O$ noktasında, yani çevrel çemberin merkezinde kesişir. Çevrel çemberin merkezi $O$'dur ve çember köşelerden geçer. Doğrusal olmayan üç noktadan geçen tek bir çember vardır.
 4. Çevrel çemberin merkezi dar açılı bir üçgenin içinde, dik üçgenin hipotenüsünün orta noktasında, geniş açılı bir üçgenin ise dışında bulunur. Dik üçgende hipotenüse ait kenarortay hipotenüsün yarısıdır.
-5. Açıortaylar, üçgenin içinde ve üç kenara eşit uzaklıkta olan $I$ noktasında, yani iç teğet çemberin merkezinde kesişir. İspat, açıortay teoreminin (b) kısmını yalnızca dar açıda kullanır. İç teğet çember her kenara teğettir ve yarıçapı, $s$ yarı çevre olmak üzere $\operatorname{area} = r s$ eşitliğini sağlar.
+5. Açıortaylar, üçgenin içinde ve üç kenara eşit uzaklıkta olan $I$ noktasında, yani iç teğet çemberin merkezinde kesişir. İspat, açıortay teoreminin (b) maddesini yalnızca dar açıda kullanır. İç teğet çember her kenara teğettir ve yarıçapı, $s$ yarı çevre olmak üzere $\operatorname{A} = r s$ eşitliğini sağlar.
 6. Kenarortaylar, her kenarortayı köşeden başlayarak $2 : 1$ oranında bölen $G$ noktasında kesişir. İspat orta taban teoremini ve benzer üçgenleri kullanır. Kartondan bir üçgen $G$ noktasında dengede durur.
 7. Yükseklikler, köşelerden geçip karşı kenarlara dik olan doğrulardır. İki kat büyük bir üçgenin orta dikmeleri oldukları için diklik merkezi $H$ noktasında kesişirler. Ön sözdeki kâğıt üçgenin katları yüksekliklerdir.
 8. Eşkenar olmayan bir üçgende $O$, $G$ ve $H$ Euler doğrusu üzerindedir; $G$, $O$ ile $H$ arasındadır ve $GH = 2\,OG$ olur. Eşkenar üçgende dört merkez tek bir noktadır.

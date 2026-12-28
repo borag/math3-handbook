@@ -25,13 +25,13 @@ $ABCD$, tabanı $AB = b$ olan paralelkenar olsun. $A$ köşesindeki açısı dik
 
 $D'$ ve $C'$, $D$ ve $C$ noktalarından $AB$ doğrusuna indirilen dikmelerin ayakları olsun. $DD'$ ve $CC'$ doğru parçalarının uzunluğu $h$'dir ve ikisi de $AB$ doğrusuna dik olduğu için paraleldir (@thm:pll-alternate-parallel). Yani $D'C'CD$, $D'$ ve $C'$ köşelerinde dik açıları olan bir paralelkenardır, bu da bir dikdörtgendir ve $D'C'$ kenarı $DC = AB = b$'ye eşittir (@thm:pgm-properties). $AD'D$ ve $BC'C$ dik üçgenlerinde $AD = BC$ (@thm:pgm-properties) ve $DD' = CC' = h$ olduğundan, bu üçgenler DHK kuralı (@thm:iso-rhs) gereğince eştir. Aksiyom 7 (b) uyarınca alanları aynıdır; bu alana $t$ deyin.
 
-Şimdi şekildeki $AC'CD$ yamuğuna bakın. $BC$ doğru parçası onu $ABCD$ paralelkenarına ve $BC'C$ üçgenine ayırır. $DD'$ doğru parçası onu $AD'D$ üçgenine ve $D'C'CD$ dikdörtgenine ayırır. Parçalar çakışmaz, bu yüzden Aksiyom 7 (c) şunu verir:
-$$ \operatorname{area}(ABCD) + t = \operatorname{area}(AC'CD) = t + bh , $$
-ve $\operatorname{area}(ABCD) = bh$ olur.
+Şimdi şekildeki $AC'CD$ yamuğuna bakın. $BC$ doğru parçası onu $ABCD$ paralelkenarına ve $BC'C$ üçgenine ayırır. $DD'$ doğru parçası onu $AD'D$ üçgenine ve $D'C'CD$ dikdörtgenine ayırır. Parçalar örtüşmez, bu yüzden Aksiyom 7 (c) şunu verir:
+$$ \operatorname{A}(ABCD) + t = \operatorname{A}(AC'CD) = t + bh , $$
+ve $\operatorname{A}(ABCD) = bh$ olur.
 :::
 
 ::: figure fig:ara-parallelogram {fig=s16-ara-parallelogram width=0.9}
-$ABCD$ paralelkenarı ile $BC'C$ üçgeni $AC'CD$ yamuğunu oluşturur; $D'C'CD$ dikdörtgeni ile eş $AD'D$ üçgeni de aynı yamuğu oluşturur. (a) Biraz yatık bir paralelkenar. (b) Çok yatık bir paralelkenar: $D'$ noktası $B$'nin ötesinde kalır, iki üçgen çakışır ve ispat değişmez.
+$ABCD$ paralelkenarı ile $BC'C$ üçgeni $AC'CD$ yamuğunu oluşturur; $D'C'CD$ dikdörtgeni ile eş $AD'D$ üçgeni de aynı yamuğu oluşturur. (a) Biraz yatık bir paralelkenar. (b) Çok yatık bir paralelkenar: $D'$ noktası $B$'nin ötesinde kalır, iki üçgen kısmen örtüşür ve ispat değişmez.
 :::
 
 İspat, S7'deki kes ve taşı resminin özenle yazılmış hâlidir. Orada $AD'D$ üçgeni kesilip öbür uca taşınır. Bu resim yalnızca $D'$ noktası $A$ ile $B$ arasına düştüğünde işe yarar. Burada bir üçgeni taşımak yerine bir üçgen ekliyoruz ve @fig:ara-parallelogram (b) durumu için ek bir işe gerek kalmıyor.
@@ -43,13 +43,13 @@ Tabanı $b$, bu tabana ait yüksekliği $h$ olan bir üçgenin alanı $\tfrac12 
 :::
 
 ::: proof
-$ABC$, tabanı $AB = b$ olan üçgen olsun ve $M$, $BC$'nin orta noktası olsun. @fig:ara-triangle (a) içindeki gibi, $AM$ kenarortayını $M$'nin ötesinde $MD = AM$ olacak şekilde $D$ noktasına uzatın (Aksiyom 2). $ABDC$ dörtgeninin $AD$ ve $BC$ köşegenleri $M$ noktasında birbirini ikiye böler, bu yüzden @thm:pgm-tests (c) uyarınca $ABDC$ bir paralelkenardır. $CD$ kenarı $AB$'ye paraleldir, bu yüzden $AB$ tabanına ait yüksekliği $C$ noktasının $AB$ doğrusuna uzaklığıdır, yani $h$'dir. @thm:ara-parallelogram uyarınca alanı $bh$'dir.
+$ABC$, tabanı $AB = b$ olan üçgen olsun ve $M$, $BC$'nin orta noktası olsun. @fig:ara-triangle (a) içindeki gibi, $AM$ kenarortayını $M$'nin ötesinde $MD = AM$ olacak şekilde $D$ noktasına uzatın (Aksiyom 2). $ABDC$ dörtgeninin $AD$ ve $BC$ köşegenleri $M$ noktasında birbirini ortalar, bu yüzden @thm:pgm-tests (c) uyarınca $ABDC$ bir paralelkenardır. $CD$ kenarı $AB$'ye paraleldir, bu yüzden $AB$ tabanına ait yüksekliği $C$ noktasının $AB$ doğrusuna uzaklığıdır, yani $h$'dir. @thm:ara-parallelogram uyarınca alanı $bh$'dir.
 
-@lem:pgm-convex ve @lem:pgm-diagonals uyarınca $A$ ve $D$ noktaları $BC$ doğrusunun zıt taraflarında bulunur. Bu yüzden $BC$ köşegeni paralelkenarı, çakışmayan $ABC$ ve $DCB$ üçgenlerine ayırır. Bu üçgenler KKK eşlik kuralıyla eştir, çünkü $AB = DC$ ve $AC = DB$ (@thm:pgm-properties) ve $BC$ ortaktır. Aksiyom 7 (b) ve (c) uyarınca her birinin alanı paralelkenarın alanının yarısıdır, yani $\tfrac12 bh$'dir.
+@lem:pgm-convex ve @lem:pgm-diagonals uyarınca $A$ ve $D$ noktaları $BC$ doğrusunun farklı taraflarında bulunur. Bu yüzden $BC$ köşegeni paralelkenarı, örtüşmeyen $ABC$ ve $DCB$ üçgenlerine ayırır. Bu üçgenler KKK eşlik kuralıyla eştir, çünkü $AB = DC$ ve $AC = DB$ (@thm:pgm-properties) ve $BC$ ortaktır. Aksiyom 7 (b) ve (c) uyarınca her birinin alanı paralelkenarın alanının yarısıdır, yani $\tfrac12 bh$'dir.
 :::
 
 ::: figure fig:ara-triangle {fig=s16-ara-triangle width=0.85}
-(a) $ABC$ üçgeni, köşegenleri $M$ noktasında birbirini ikiye bölen $ABDC$ paralelkenarının yarısıdır. (b) $B$ köşesinde geniş açısı olan bir üçgende, $AB$ tabanına ait yükseklik $AB$ doğru parçasının dışına düşer. İspat yüksekliğin ayağını hiç kullanmaz.
+(a) $ABC$ üçgeni, köşegenleri $M$ noktasında birbirini ortalayan $ABDC$ paralelkenarının yarısıdır. (b) $B$ köşesinde geniş açısı olan bir üçgende, $AB$ tabanına ait yükseklik $AB$ doğru parçasının dışına düşer. İspat yüksekliğin ayağını hiç kullanmaz.
 :::
 
 Bir üçgenin üç tabanı ve üç yüksekliği vardır ve teorem her çift için geçerlidir. Bir sayı için üç ifade eşit olmalıdır ve bu, ilk bakışta alanla hiçbir ilgisi olmayan, uzunluklar hakkında bir bilgi verir.
@@ -71,8 +71,8 @@ Paralel kenarları $a$ ve $c$ olan, bu kenarlar arasındaki uzaklığı $h$ olan
 :::
 
 ::: proof
-$ABCD$, $AB \parallel DC$, $AB = a$ ve $DC = c$ olan yamuk olsun. Kenarları kesişmeyen bir yamuk dışbükeydir; bunu şekilden alıyoruz. Bu yüzden @lem:pgm-diagonals uyarınca $AC$ köşegeni onu, çakışmayan $ABC$ ve $ACD$ üçgenlerine ayırır (@fig:ara-trapezoid). $ABC$ üçgeninin tabanı $AB = a$'dır ve yüksekliği $C$ noktasının $AB$ doğrusuna uzaklığıdır, yani $h$'dir. $ACD$ üçgeninin tabanı $DC = c$'dir ve yüksekliği $A$ noktasının $DC$ doğrusuna uzaklığıdır, bu da yine $h$'dir (@cor:pgm-parallel-segments). @thm:ara-triangle ve Aksiyom 7 (c) uyarınca
-$$ \operatorname{area}(ABCD) = \tfrac12 ah + \tfrac12 ch = \tfrac12 (a + c) h . $$
+$ABCD$, $AB \parallel DC$, $AB = a$ ve $DC = c$ olan yamuk olsun. Kenarları kesişmeyen bir yamuk dışbükeydir; bunu şekilden alıyoruz. Bu yüzden @lem:pgm-diagonals uyarınca $AC$ köşegeni onu, örtüşmeyen $ABC$ ve $ACD$ üçgenlerine ayırır (@fig:ara-trapezoid). $ABC$ üçgeninin tabanı $AB = a$'dır ve yüksekliği $C$ noktasının $AB$ doğrusuna uzaklığıdır, yani $h$'dir. $ACD$ üçgeninin tabanı $DC = c$'dir ve yüksekliği $A$ noktasının $DC$ doğrusuna uzaklığıdır, bu da yine $h$'dir (@cor:pgm-parallel-segments). @thm:ara-triangle ve Aksiyom 7 (c) uyarınca
+$$ \operatorname{A}(ABCD) = \tfrac12 ah + \tfrac12 ch = \tfrac12 (a + c) h . $$
 :::
 
 ::: figure fig:ara-trapezoid {fig=s16-ara-trapezoid width=0.5}
@@ -96,5 +96,5 @@ Bu kısımdaki ispatlar Aksiyom 7'yi ve Bölüm 1 ile 5 arasını kullandı, ba�
 ::: check chk:ara-formulas
 1. Bir paralelkenarın kenarları 10 cm ve 6 cm'dir ve 10 cm'lik kenara ait yükseklik 4 cm'dir. Alanını ve 6 cm'lik kenara ait yüksekliğini bulun.
 2. Bir yamuğun paralel kenarları 7 cm ve 13 cm, alanı 60 cm²'dir. Paralel kenarlar birbirinden ne kadar uzaktadır?
-3. @thm:ara-triangle ispatında $ABC$ ve $DCB$ üçgenlerinin çakışmadığını hangi bilgi gösterir?
+3. @thm:ara-triangle ispatında $ABC$ ve $DCB$ üçgenlerinin örtüşmediğini hangi bilgi gösterir?
 :::

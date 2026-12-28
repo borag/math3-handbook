@@ -10,7 +10,7 @@ Artık düzlem geometrisinin bir teoremini ispatlamak için iki yolumuz var. Sen
 
 ## Koordinatların daha iyi araç olduğu durumlar
 
-Koordinatlar, ifade orta noktalar, bir doğru üzerindeki oranlar, paralel doğrular, dik doğrular ve uzunluklar hakkında olduğunda iyi çalışır. Bu bilgiler kısa formüllere dönüşür: orta nokta bir ortalamadır, paralel doğruların eğimleri eşittir ve dik doğruların eğimlerinin çarpımı $-1$'dir. Orta taban teoreminin (@ex:cop-midpoint-theorem), Varignon teoreminin (@thm:cop-varignon) ve Apollonius teoreminin (@thm:cop-apollonius) ispatları birkaç satırdır.
+Orta noktalar, bir doğru üzerindeki oranlar, paralel doğrular, dik doğrular ve uzunluklarla ilgili teoremlerde koordinatlar çok işe yarar. Bu bilgiler kısa formüllere dönüşür: orta nokta bir ortalamadır, paralel doğruların eğimleri eşittir ve dik doğruların eğimlerinin çarpımı $-1$'dir. Orta taban teoreminin (@ex:cop-midpoint-theorem), Varignon teoreminin (@thm:cop-varignon) ve kenarortay teoreminin (@thm:cop-apollonius) ispatları birkaç satırdır.
 
 Koordinatlar durumları da ortadan kaldırır. Sentetik bir ispat çoğu zaman noktaların bir doğru üzerindeki sırasına ya da bir doğrunun hangi tarafında olduklarına bağlıdır ve o zaman her durumu ayrı ayrı incelemek gerekir. Bölüm 9'daki Euler doğrusunun ispatı, $O$ bir kenarortay üzerindeyken ayrı bir akıl yürütme gerektirmişti. Bölüm 5'teki Varignon teoreminin ispatı ise yalnızca dışbükey dörtgenler içindi. Analitik ispatlar (@thm:cop-euler-line ve @thm:cop-varignon) bütün durumlar için aynı anda geçerlidir.
 
@@ -18,7 +18,7 @@ Koordinatlar bir yöntem verir ve bu yöntem her yeni problem için yeni bir fik
 
 ## Sentetik ispatın daha iyi araç olduğu durumlar
 
-Sentetik bir ispat, ifade açılar hakkında olduğunda iyi çalışır. Çevre açı teoremi (@thm:cir-inscribed), aynı yayı gören bütün çevre açıların eşit olduğunu söyler. Koordinatlarla bir açıyı yazmak zordur: bu kitapta yalnızca bir açının dik açı olup olmadığını söyleyebiliriz. Bölüm 8'deki sentetik ispat ikizkenar üçgenleri ve iç açılar toplamını kullanır ve kısadır.
+Açılarla ilgili teoremlerde ise sentetik ispat çok işe yarar. Çevre açı teoremi (@thm:cir-inscribed), aynı yayı gören bütün çevre açıların eşit olduğunu söyler. Koordinatlarla bir açıyı yazmak zordur: bu kitapta yalnızca bir açının dik açı olup olmadığını söyleyebiliriz. Bölüm 8'deki sentetik ispat ikizkenar üçgenleri ve iç açılar toplamını kullanır ve kısadır.
 
 Karekökler hesapları uzatır. Bir üçgenin iç teğet çemberinin merkezi açıortayların üzerindedir. Koordinatlarında kenar uzunlukları vardır ve bunlar kareköklü ifadelerdir (@exr:cop-incentre). Bölüm 9'daki @thm:ctr-incentre teoreminin ispatı yalnızca eş üçgenleri kullanır.
 
@@ -38,7 +38,7 @@ Karşıtı da doğrudur. Noktalar olarak gerçek sayı çiftlerini, doğrular ol
 
 ## Geriye bakış
 
-Bu kitap sekiz aksiyomla başladı. Bölüm 1 noktaları ve doğruları, cetveli, bir doğrunun iki yanını ve açıölçeri verdi. Bölüm 2 KAK aksiyomunu ekledi ve AKA ile KKK kurallarını ispatladı. Bölüm 3 paralellik aksiyomunu ve onunla birlikte üçgenin iç açıları toplamını ekledi. Bunlardan yola çıkarak Bölüm 4 ikizkenar üçgenler, orta dikme ve üçgen eşitsizliği hakkındaki bilgileri, Bölüm 5 de paralelkenarın özelliklerini, testlerini ve orta taban teoremini ispatladı.
+Bu kitap sekiz aksiyomla başladı. Bölüm 1 noktaları ve doğruları, cetveli, bir doğrunun iki tarafını ve açıölçeri verdi. Bölüm 2 KAK aksiyomunu ekledi ve AKA ile KKK kurallarını ispatladı. Bölüm 3 paralellik aksiyomunu ve onunla birlikte üçgenin iç açıları toplamını ekledi. Bunlardan yola çıkarak Bölüm 4 ikizkenar üçgenler, orta dikme ve üçgen eşitsizliği hakkındaki bilgileri, Bölüm 5 de paralelkenarın özelliklerini, koşullarını ve orta taban teoremini ispatladı.
 
 Bölüm 6, benzerlik kurallarını ispatlamak için temel orantı teoremini kullandı; Bölüm 7 ise Pisagor bağıntısını üç yolla ispatladı ve uzaklık formülü bunun bir sonucu oldu. Bölüm 8 çemberler hakkındaki teoremleri ispatladı, Bölüm 9 üçgenin dört merkezini ve Euler doğrusunu buldu. Bölüm 10 alana kendi aksiyomunu verdi ve alan formüllerini ispatladı. Bölüm 11, iki çemberin kesiştiğini söyleyen aksiyomu ekledi ve cetvel ile pergelin hangi şekilleri çizebildiğini sordu. Bu bölüm aksiyomları koordinatlara çevirdi ve böylece bu kitabın geometrisini S14 ve S15'in cebirine bağladı.
 
@@ -46,7 +46,7 @@ Bu kitabın her teoremi, aksiyomlara kadar uzanan bir zincirin bir halkasıdır.
 
 ## Fikirler buradan nereye gider
 
-Koordinatlar sonraki ciltlerin temelidir. S17'de fonksiyonların grafikleri koordinat düzleminde yaşar. S23'te bir nokta orijinden çıkan bir oka dönüşür ve iki okun iç çarpımı, dik doğrular için açıları da ölçen kısa bir test verir. Bu, koordinatların açılardaki zayıflığına cevap verir. Analizde bir eğrinin teğeti, @sec:cop-circles kısmında çemberin teğetini bulduğumuz gibi, eğrinin denkleminden bulunur. Lineer cebirde eksenlerin boyut sayısı istenildiği kadar olabilir.
+Koordinatlar sonraki ciltlerin temelidir. S17'de fonksiyonların grafikleri koordinat düzleminde çizilir. S23'te bir nokta orijinden çıkan bir oka dönüşür ve iki okun iç çarpımı, dik doğrular için açıları da ölçen kısa bir koşul verir. Bu, koordinatların açılardaki zayıflığına cevap verir. Analizde bir eğrinin teğeti, @sec:cop-circles kısmında çemberin teğetini bulduğumuz gibi, eğrinin denkleminden bulunur. Lineer cebirde boyut, yani eksen sayısı istenildiği kadar büyük olabilir.
 
 ::: check chk:cop-compare
 1. Bu kitaptan, analitik ispatın daha iyi olduğunu düşündüğünüz bir teoremi ve sentetik ispatın daha iyi olduğunu düşündüğünüz bir teoremi söyleyin. Her biri için bir gerekçe verin.

@@ -11,19 +11,19 @@ Artık üç kuralımız var: KAK, AKA ve KKK. Sonraki bölümlerdeki ispatların
 ::: remark rem:cgr-method (Eş üçgenlerle ispat için bir yöntem)
 1. Eşit olduğunu ispatlamak istediğiniz iki elemanı içeren iki üçgen bulun. Bunları şekil üzerinde işaretleyin.
 2. Köşelerin eşlemesini yazın. İstediğiniz iki eleman karşılıklı elemanlar olmalıdır.
-3. KAK, AKA ya da KKK oluşturan üç eşit eleman çifti bulun. Her çift için bir gerekçe verin: verilen, ortak kenar, ters açılar, daha önce ispatlanmış bir olgu.
+3. KAK, AKA ya da KKK oluşturan üç eşit eleman çifti bulun. Her çift için bir gerekçe verin: verilen, ortak kenar, ters açılar, daha önce ispatlanmış bir teorem.
 4. Eşliği köşeleri eşleme sırasıyla yazın ve kuralı belirtin.
 5. İstediğiniz elemanları okuyun.
 :::
 
-İki üçgenin ortak kenarı kendisine eşittir. Bu basit olgu, @cor:cgr-isosceles-half içinde olduğu gibi, birçok ispatta üç çiftten birini verir. Sonraki iki örnek @fig:cgr-examples içindeki şekilleri kullanır.
+İki üçgenin ortak kenarı kendisine eşittir. Bu basit bilgi, @cor:cgr-isosceles-half içinde olduğu gibi, birçok ispatta üç çiftten birini verir. Sonraki iki örnek @fig:cgr-examples içindeki şekilleri kullanır.
 
 ::: figure fig:cgr-examples {fig=s16-cgr-examples width=0.83}
 (a) $AB = AD$ ve $CB = CD$ olan bir $ABCD$ deltoidi ve köşegeni $AC$. (b) $AB = AC$ olan bir $ABC$ üçgeni, $AB$ üzerinde $D$ ve $AC$ üzerinde $E$ noktaları ($AD = AE$) ve $BE$ ile $CD$ doğru parçaları.
 :::
 
 ::: example ex:cgr-kite
-@fig:cgr-examples (a) içinde $AB = AD$ ve $CB = CD$'dir. $\angle ABC = \angle ADC$ olduğunu ve $AC$ köşegeninin $\angle BAD$ açısını ikiye böldüğünü ispatlayın.
+@fig:cgr-examples (a) içinde $AB = AD$ ve $CB = CD$'dir. $\angle ABC = \angle ADC$ olduğunu ve $AC$ köşegeninin $\angle BAD$ açısını iki eş açıya ayırdığını ispatlayın.
 
 $\angle ABC$ ve $\angle ADC$ açıları $ABC$ ve $ADC$ üçgenlerinde bulunur. Eşleme $A \to A$, $B \to D$, $C \to C$ olur; böylece $B$ ile $D$ karşılıklıdır.
 
@@ -36,7 +36,7 @@ $\angle ABC$ ve $\angle ADC$ açıları $ABC$ ve $ADC$ üçgenlerinde bulunur. E
 | 5. $\angle ABC = \angle ADC$ | 4'ün karşılıklı elemanları |
 | 6. $\angle BAC = \angle DAC$ | 4'ün karşılıklı elemanları |
 
-6\. satır, $AC$'nin $\angle BAD$ açısını ikiye böldüğünü söyler. Aynı biçimde $\angle BCA = \angle DCA$ olur, yani $AC$, $\angle BCD$ açısını da ikiye böler.
+6\. satır, $AC$'nin $\angle BAD$ açısını iki eş açıya ayırdığını söyler. Aynı biçimde $\angle BCA = \angle DCA$ olur, yani $AC$, $\angle BCD$ açısını da iki eş açıya ayırır.
 :::
 
 Bir ispat cümlelerle de yazılabilir. Aynı gerekçeleri vermelidir ama adımları birleştirebilir ve numaraları atlayabilir. Sonraki örnek bu biçimi kullanır. Örnekteki üçgenler üst üste biner, bu yüzden onları görmek daha zordur.
@@ -68,7 +68,7 @@ $ABC$ ve $ABC'$ üçgenlerinin iki kenarı ve bu kenarların arasında olmayan b
 Kurallar doğrudur ve sonraki ispatın her adımı doğru bir kural kullanır. Yine de yanlış bir ifadeyi ispatlar. Uyarının sonunu okumadan önce hatayı bulun.
 
 ::: pitfall pit:cgr-all-isosceles (Her üçgen ikizkenardır)
-İşte her $ABC$ üçgeninde $AB = AC$ olduğunu söyleyen bir “ispat”. @fig:cgr-all-isosceles (a) içindeki resme bakın. $\angle A$ açısının açıortayı, $BC$'nin orta dikmesini $P$ noktasında kessin. Burada $D$, $BC$'nin orta noktasıdır; $E$ ve $F$ ise $P$ noktasından $AB$ ve $AC$ doğrularına inilen dikmelerin ayaklarıdır.
+İşte her $ABC$ üçgeninde $AB = AC$ olduğunu söyleyen bir “ispat”. @fig:cgr-all-isosceles (a) içindeki resme bakın. $\angle A$ açısının açıortayı, $BC$'nin orta dikmesini $P$ noktasında kessin. Burada $D$, $BC$'nin orta noktasıdır; $E$ ve $F$ ise $P$ noktasından $AB$ ve $AC$ doğrularına indirilen dikmelerin ayaklarıdır.
 
 1. $AEP$ ve $AFP$ üçgenlerinde $\angle EAP = \angle FAP$ olur, $E$ ve $F$ köşelerinde dik açılar vardır ve $AP$ kenarı ortaktır. AAK ile (Bölüm 3) eştirler, yani $AE = AF$ ve $PE = PF$.
 2. $PDB$ ve $PDC$ üçgenlerinde $DB = DC$ olur, $D$ köşesinde dik açılar vardır ve $PD$ kenarı ortaktır. KAK ile eştirler, yani $PB = PC$.

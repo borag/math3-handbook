@@ -26,11 +26,11 @@ Dört kural yardımcı olur:
 ## Paralelkenarlar ve orta noktalar
 
 ::: example ex:cop-parallelogram (Paralelkenarın köşegenleri)
-@thm:pgm-properties teoremindeki gibi bir paralelkenarın köşegenlerinin birbirini ikiye böldüğünü koordinatlarla ispatlıyoruz. $ABCD$ bir paralelkenar olsun. $A$'yı orijine, $x$ eksenini $AB$ boyunca yerleştirin ve $B$ pozitif tarafta olsun; böylece $a > 0$ olmak üzere $A = (0, 0)$ ve $B = (a, 0)$ olur (@fig:cop-placing (a)). $D = (b, c)$ olsun; $D$ noktası $AB$ doğrusu üzerinde olmadığı için $c \ne 0$ olur. $C = (p, q)$ olsun.
+@thm:pgm-properties teoremindeki gibi bir paralelkenarın köşegenlerinin birbirini ortaladığını koordinatlarla ispatlıyoruz. $ABCD$ bir paralelkenar olsun. $A$'yı orijine, $x$ eksenini $AB$ boyunca yerleştirin ve $B$ pozitif tarafta olsun; böylece $a > 0$ olmak üzere $A = (0, 0)$ ve $B = (a, 0)$ olur (@fig:cop-placing (a)). $D = (b, c)$ olsun; $D$ noktası $AB$ doğrusu üzerinde olmadığı için $c \ne 0$ olur. $C = (p, q)$ olsun.
 
 $DC$ kenarı yatay olan $AB$'ye paraleldir, bu yüzden $DC$ yataydır (@thm:cop-parallel) ve $q = c$ olur. $BC$ kenarı $AD$'ye paraleldir. $b \ne 0$ ise $AD$ doğrusunun eğimi $\frac{c}{b}$, $BC$ doğrusunun eğimi $\frac{c}{p - a}$ olur, dolayısıyla $p - a = b$ bulunur. $b = 0$ ise $AD$ doğrusu düşeydir, bu yüzden $BC$ de düşeydir ve $p = a = a + b$ olur. Her iki durumda da
 $$ C = (a + b,\ c) . $$
-@cor:cop-midpoint ile $AC$'nin orta noktası $\left( \frac{a + b}{2}, \frac{c}{2} \right)$, $BD$'nin orta noktası da $\left( \frac{a + b}{2}, \frac{c}{2} \right)$ olur. Yani köşegenler ortak orta noktalarında kesişir ve birbirini ikiye böler. Uzaklık formülü diğer özellikleri hemen verir: $AB = DC = a$ ve $AD^2 = BC^2 = b^2 + c^2$.
+@cor:cop-midpoint gereği $AC$'nin orta noktası $\left( \frac{a + b}{2}, \frac{c}{2} \right)$, $BD$'nin orta noktası da $\left( \frac{a + b}{2}, \frac{c}{2} \right)$ olur. Yani köşegenler ortak orta noktalarında kesişir ve birbirini ortalar. Uzaklık formülü diğer özellikleri hemen verir: $AB = DC = a$ ve $AD^2 = BC^2 = b^2 + c^2$.
 :::
 
 ::: figure fig:cop-placing {fig=s16-cop-placing width=0.85}
@@ -42,7 +42,7 @@ $M$ ve $N$, bir $ABC$ üçgeninin $AB$ ve $AC$ kenarlarının orta noktaları ol
 
 $B$'yi orijine, $x$ eksenini $BC$ boyunca yerleştirin: $c > 0$ ve $b \ne 0$ olmak üzere $B = (0, 0)$, $C = (2c, 0)$ ve $A = (2a, 2b)$ olsun (@fig:cop-placing (b)). O zaman
 $$ M = (a, b) , \qquad N = (a + c,\ b) . $$
-İki noktanın da $y$ koordinatı $b$'dir, bu yüzden $MN$ de $BC$ gibi yataydır ve $b \ne 0$ olduğundan $MN \parallel BC$ olur. @prop:cop-level-distance ile $MN = (a + c) - a = c$ ve $BC = 2c$ bulunur.
+İki noktanın da $y$ koordinatı $b$'dir, bu yüzden $MN$ de $BC$ gibi yataydır ve $b \ne 0$ olduğundan $MN \parallel BC$ olur. @prop:cop-level-distance gereği $MN = (a + c) - a = c$ ve $BC = 2c$ bulunur.
 :::
 
 Bunu, ikinci bir paralelkenar gerektiren ve doğruların taraflarına dikkatle bakmayı isteyen Bölüm 5'teki ispatla karşılaştırın. Burada emek @sec:cop-axes ve @sec:cop-lines kısımlarında harcandı ve ispatın kendisi birkaç satırdır.
@@ -64,20 +64,20 @@ O zaman $PQRS$ bir paralelkenardır ve $PQ = SR$ olur.
 :::
 
 ::: proof
-Denklemler $x_P + x_R = x_Q + x_S$ ve $y_P + y_R = y_Q + y_S$ verir. @cor:cop-midpoint ile $PR$ ve $QS$ doğru parçalarının orta noktası aynı $M$ noktasıdır. $Q$ noktası $PR$ doğrusu üzerinde değildir, bu yüzden iki köşegen farklı doğru parçalarıdır ve $M$'de birbirini ikiye böler. @thm:pgm-tests teoreminin (c) testine göre $PQRS$ bir paralelkenardır. @eq:cop-distance ile $PQ^2 = (x_Q - x_P)^2 + (y_Q - y_P)^2 = SR^2$ olur.
+Denklemler $x_P + x_R = x_Q + x_S$ ve $y_P + y_R = y_Q + y_S$ verir. @cor:cop-midpoint gereği $PR$ ve $QS$ doğru parçalarının orta noktası aynı $M$ noktasıdır. $Q$ noktası $PR$ doğrusu üzerinde değildir, bu yüzden iki köşegen farklı doğru parçalarıdır ve $M$'de birbirini ortalar. @thm:pgm-tests teoreminin (c) maddesine göre $PQRS$ bir paralelkenardır. @eq:cop-distance ile $PQ^2 = (x_Q - x_P)^2 + (y_Q - y_P)^2 = SR^2$ olur.
 :::
 
 ::: theorem thm:cop-varignon (Koordinatlarla Varignon teoremi)
-$A$, $B$, $C$, $D$ dört nokta olsun ve $P$, $Q$, $R$, $S$ sırasıyla $AB$, $BC$, $CD$, $DA$ doğru parçalarının orta noktaları olsun. $P$, $Q$, $R$ bir doğru üzerinde değilse $PQRS$ bir paralelkenardır. $PQ$ ve $SR$ kenarlarının eğimi $AC$'nin eğimiyle aynıdır ya da $AC$ gibi düşeydir ve $PQ = SR = \frac12 AC$ olur.
+$A$, $B$, $C$, $D$ dört nokta olsun ve $P$, $Q$, $R$, $S$ sırasıyla $AB$, $BC$, $CD$, $DA$ doğru parçalarının orta noktaları olsun. $P$, $Q$, $R$ bir doğru üzerinde değilse $PQRS$ bir paralelkenardır. $PQ$ ve $SR$ kenarları ya $AC$ ile aynı eğime sahiptir ya da $AC$ gibi düşeydir ve $PQ = SR = \frac12 AC$ olur.
 :::
 
 ::: proof
 @cor:cop-midpoint gereğince şunlar bulunur:
 $$ x_Q - x_P = \frac{x_B + x_C}{2} - \frac{x_A + x_B}{2} = \frac{x_C - x_A}{2} , \qquad x_R - x_S = \frac{x_C + x_D}{2} - \frac{x_D + x_A}{2} = \frac{x_C - x_A}{2} , $$
-ve aynısı $y$ koordinatları için de geçerlidir. @lem:cop-same-steps ile $PQRS$ bir paralelkenardır. $P$'den $Q$'ya adım, $A$'dan $C$'ye adımın yarısıdır, bu yüzden iki doğrunun eğimi aynıdır ya da ikisi de düşeydir ve @eq:cop-distance ile $PQ^2 = \frac14 AC^2$ olur.
+ve aynısı $y$ koordinatları için de geçerlidir. @lem:cop-same-steps gereği $PQRS$ bir paralelkenardır. $P$'den $Q$'ya adım, $A$'dan $C$'ye adımın yarısıdır, bu yüzden iki doğrunun eğimi aynıdır ya da ikisi de düşeydir ve @eq:cop-distance ile $PQ^2 = \frac14 AC^2$ olur.
 :::
 
-Bölüm 5, Varignon teoremini (@thm:pgm-varignon) dışbükey bir dörtgen için ispatladı ve ispat doğruların taraflarını dikkatle kullandı. Analitik ispat böyle bir dikkat gerektirmez: ok ucu biçimindeki içbükey bir dörtgen için de, kendini kesen bir dörtgen için de geçerlidir (@fig:cop-varignon). $P$, $Q$, $R$ üzerindeki koşul yalnızca özel bir durumda sağlanmaz ve bu durumu @exr:cop-varignon-line bulur. Koordinatların bir gücü budur: bir hesap, bir doğru üzerindeki noktaların sırasına ya da bir doğrunun taraflarına bağlı değildir. @sec:cop-compare aynı olgunun durumları gizleyebileceğini de gösterir.
+Bölüm 5, Varignon teoremini (@thm:pgm-varignon) dışbükey bir dörtgen için ispatladı ve ispat doğruların taraflarını dikkatle kullandı. Analitik ispat böyle bir dikkat gerektirmez: ok ucu biçimindeki içbükey bir dörtgen için de, kendini kesen bir dörtgen için de geçerlidir (@fig:cop-varignon). $P$, $Q$, $R$ üzerindeki koşul yalnızca özel bir durumda sağlanmaz ve bu durumu @exr:cop-varignon-line bulur. Koordinatların bir gücü budur: bir hesap, bir doğru üzerindeki noktaların sırasına ya da bir doğrunun taraflarına bağlı değildir. @sec:cop-compare aynı özelliğin durumları gizleyebileceğini de gösterir.
 
 ::: figure fig:cop-varignon {fig=s16-cop-varignon width=0.8}
 \(a) ok ucu biçiminde, yani $C$ köşesindeki açısı $180^\circ$'den büyük olan bir dörtgenin ve (b) kendini kesen bir dörtgenin kenarlarının $P$, $Q$, $R$, $S$ orta noktaları. İkisinde de $PQRS$, kenarları kesikli çizgiyle gösterilen $AC$ ve $BD$ köşegenlerine paralel olan bir paralelkenardır.
@@ -85,7 +85,7 @@ Bölüm 5, Varignon teoremini (@thm:pgm-varignon) dışbükey bir dörtgen için
 
 ## Bir kenarortayın uzunluğu
 
-::: theorem thm:cop-apollonius (Apollonius teoremi)
+::: theorem thm:cop-apollonius (Kenarortay teoremi: Apollonios teoremi)
 $D$, bir $ABC$ üçgeninin $BC$ kenarının orta noktası olsun. O zaman
 $$ AB^2 + AC^2 = 2\,AD^2 + 2\,BD^2 . $$
 :::
@@ -104,11 +104,11 @@ Bir üçgenin kenarları $AB = 5$, $AC = 7$ ve $BC = 6$ olsun. @eq:cop-median il
 
 ## Koordinatlardan alan
 
-Bu son parça, Bölüm 10'un alan aksiyomundan ispatladığı üçgenin alanı için $\frac12 \cdot \text{taban} \cdot \text{yükseklik}$ formülünü kullanır.
+Bu son parça, üçgenin alanı için $\frac12 \cdot \text{taban} \cdot \text{yükseklik}$ formülünü kullanır; Bölüm 10 bu formülü alan aksiyomundan ispatlar.
 
 ::: proposition prop:cop-triangle-area (Bir üçgenin köşelerinden alanı)
 $A = (x_A, y_A)$, $B = (x_B, y_B)$ ve $C = (x_C, y_C)$ bir üçgenin köşeleri olsun. $p = x_B - x_A$, $q = y_B - y_A$, $u = x_C - x_A$ ve $v = y_C - y_A$ yazın. O zaman
-$$ \operatorname{area}(ABC) = \tfrac12\,|pv - qu| . $$ {#eq:cop-triangle-area}
+$$ \operatorname{A}(ABC) = \tfrac12\,|pv - qu| . $$ {#eq:cop-triangle-area}
 :::
 
 ::: proof
@@ -123,7 +123,7 @@ Aynı örüntü, kenarları birbirini kesmeyen bir $P_1 P_2 \dots P_n$ çokgenin
 
 ::: check chk:cop-choosing
 1. Genel bir dikdörtgenin yerleştirilmesi kaç harf ister? Bir karenin yerleştirilmesi kaç harf ister?
-2. Bir öğrenci, $A = (0, 0)$, $B = (a, 0)$, $C = (a, c)$ ve $D = (0, c)$ olan bütün paralelkenarlar hakkında bir olguyu ispatlıyor. Öğrenci ne ispatlamıştır?
+2. Bir öğrenci, $A = (0, 0)$, $B = (a, 0)$, $C = (a, c)$ ve $D = (0, c)$ olan bütün paralelkenarlar hakkında bir özelliği ispatlıyor. Öğrenci ne ispatlamıştır?
 3. Bir üçgenin kenarları $AB = 4$, $AC = 6$ ve $BC = 8$'dir. $A$'dan çizilen kenarortayın uzunluğunu bulun.
 4. Köşeleri $(1, 1)$, $(5, 2)$ ve $(2, 4)$ olan üçgenin alanını bulun.
 :::

@@ -16,13 +16,13 @@ reviewed_by: ""
 
 ::: answer chk:cop-lines
 1. Eğim $\frac{-4 - 4}{3 - (-1)} = -2$'dir ve doğru $y - 4 = -2(x + 1)$, yani $y = -2x + 2$'dir.
-2. İkinci doğru $y = -\frac32 x + \frac52$'tir. Eğimlerin çarpımı $\frac23 \cdot \left( -\frac32 \right) = -1$'dir, bu yüzden doğrular diktir.
+2. İkinci doğru $y = -\frac32 x + \frac52$'dir. Eğimlerin çarpımı $\frac23 \cdot \left( -\frac32 \right) = -1$'dir, bu yüzden doğrular birbirine diktir.
 3. $m_1 = m_2$ ise doğrular paraleldir ya da çakışıktır ve kesişmeleri gerekmez. İspat için ortak bir $P$ noktası gerekir.
 :::
 
 ::: answer chk:cop-choosing
 1. Eksenler seçildikten sonra bir dikdörtgen iki komşu kenarıyla belirlenir, bu yüzden 2 harf gerekir, örneğin $A = (0, 0)$, $B = (a, 0)$, $C = (a, c)$, $D = (0, c)$. Bir kare için 1 harf yeterlidir.
-2. Yerleşimde yalnızca 2 harf vardır ve $A$'da bir dik açı vardır. Yani öğrenci olguyu yalnızca dikdörtgenler için ispatlamıştır.
+2. Yerleşimde yalnızca 2 harf vardır ve $A$'da bir dik açı vardır. Yani öğrenci bu özelliği yalnızca dikdörtgenler için ispatlamıştır.
 3. @eq:cop-median ile $AD^2 = \frac{2 \cdot 16 + 2 \cdot 36 - 64}{4} = 10$, yani $AD = \sqrt{10} \approx 3.16$.
 4. $p = 4$, $q = 1$, $u = 1$, $v = 3$, bu yüzden alan $\frac12 |12 - 1| = \frac{11}{2}$'dir.
 :::
@@ -41,7 +41,7 @@ reviewed_by: ""
 
 ::: answer chk:cop-compare
 1. Birçok cevap mümkündür. Örneğin Varignon teoremi koordinatlarla daha iyidir, çünkü ispat iki satırdır ve bütün dörtgenleri kapsar. Çevre açı teoremi ise sentetik yolla daha iyidir, çünkü açılarla ilgilidir.
-2. Bu bölümün araçları, eğimlerle yalnızca bir açının dik açı olup olmadığını test edebilir. Dik açı olmayan iki açıyı karşılaştıramaz.
+2. Bu bölümün araçları, eğimlerle yalnızca bir açının dik açı olup olmadığını sınayabilir. Dik açı olmayan iki açıyı karşılaştıramaz.
 3. Bölüm 3. Bu bölüm onu @thm:cop-coordinates teoreminin ispatında @cor:pll-perp-to-parallel üzerinden kullandı, dolayısıyla sonraki her sonuçta kullandı.
 :::
 
@@ -58,9 +58,9 @@ reviewed_by: ""
 ::: solution exr:cop-slopes-classify
 (a) İkinci doğru $y = 3x - \frac72$'dir. İki eğim de 3'tür, bu yüzden doğrular paraleldir.
 
-(b) Eğimlerin çarpımı $-1$'dir, bu yüzden doğrular diktir.
+(b) Eğimlerin çarpımı $-1$'dir, bu yüzden doğrular birbirine diktir.
 
-(c) Eğimler $-\frac23$ ve $\frac32$'tür, çarpımları $-1$'dir, bu yüzden doğrular diktir.
+(c) Eğimler $-\frac23$ ve $\frac32$'dir, çarpımları $-1$'dir, bu yüzden doğrular birbirine diktir.
 
 (d) Eğimler $2$ ve $-2$'dir, çarpımları $-4$'tür. Doğrular ne paraleldir ne de diktir.
 :::
@@ -92,7 +92,7 @@ $AC$ ve $BD$ köşegenlerinin orta noktası aynıdır, bu yüzden $x_D = x_A + x
 :::
 
 ::: solution exr:cop-rhombus-diagonals
-$A = (0, 0)$, $B = (a, 0)$, $D = (b, c)$ ve $C = (a + b, c)$ için $AB = AD$ koşulu $a^2 = b^2 + c^2$'dir. $b = a$ ya da $b = -a$ olsaydı $c = 0$ olurdu, bu yanlıştır. Yani $AC$'nin eğimi $\frac{c}{a + b}$, $BD$'nin eğimi $\frac{c}{b - a}$'dir. Çarpım $\frac{c^2}{b^2 - a^2} = \frac{c^2}{-c^2} = -1$'dir, bu yüzden $AC \perp BD$.
+$A = (0, 0)$, $B = (a, 0)$, $D = (b, c)$ ve $C = (a + b, c)$ için $AB = AD$ koşulu $a^2 = b^2 + c^2$'dir. $b = a$ ya da $b = -a$ olsaydı $c = 0$ olurdu, bu yanlıştır. Yani $AC$'nin eğimi $\frac{c}{a + b}$, $BD$'nin eğimi $\frac{c}{b - a}$'dır. Çarpım $\frac{c^2}{b^2 - a^2} = \frac{c^2}{-c^2} = -1$'dir, bu yüzden $AC \perp BD$.
 :::
 
 ::: solution exr:cop-rectangle-diagonals
@@ -100,7 +100,7 @@ Aynı yerleşimle $AC^2 = (a + b)^2 + c^2$ ve $BD^2 = (b - a)^2 + c^2$. Bunlar $
 :::
 
 ::: solution exr:cop-parallelogram-law
-Aynı yerleşimle $AC^2 + BD^2 = (a + b)^2 + c^2 + (b - a)^2 + c^2 = 2a^2 + 2(b^2 + c^2) = 2\,AB^2 + 2\,AD^2$. İkinci yol: köşegenler $M$'de birbirini ikiye böler, bu yüzden $AM$, $ABD$ üçgeninin bir kenarortayıdır ve $AM = \frac12 AC$, $BM = \frac12 BD$'dir. @thm:cop-apollonius ile $AB^2 + AD^2 = 2 \cdot \frac14 AC^2 + 2 \cdot \frac14 BD^2$. İki ile çarpın.
+Aynı yerleşimle $AC^2 + BD^2 = (a + b)^2 + c^2 + (b - a)^2 + c^2 = 2a^2 + 2(b^2 + c^2) = 2\,AB^2 + 2\,AD^2$. İkinci yol: köşegenler $M$'de birbirini ortalar, bu yüzden $AM$, $ABD$ üçgeninin bir kenarortayıdır ve $AM = \frac12 AC$, $BM = \frac12 BD$'dir. @thm:cop-apollonius gereği $AB^2 + AD^2 = 2 \cdot \frac14 AC^2 + 2 \cdot \frac14 BD^2$. İki ile çarpın.
 :::
 
 ::: solution exr:cop-isosceles-medians
@@ -138,7 +138,7 @@ $a > 0$, $h \ne 0$ ve $b > c$ olmak üzere $A = (0, 0)$, $B = (2a, 0)$, $D = (2c
 :::
 
 ::: solution exr:cop-thales-converse
-$P = (x, y)$ olsun. O zaman $P \ne A$ ve $P \ne B$. $PA$ düşey olsaydı @thm:cop-perpendicular ile $PB$ yatay olurdu, yani $y = 0$ ve $x = -r$ olurdu ve $P = A$ olurdu, bu yanlıştır. Yani $PA$ düşey değildir ve aynı biçimde $PB$ de düşey değildir. @thm:cop-perpendicular ile
+$P = (x, y)$ olsun. O zaman $P \ne A$ ve $P \ne B$. $PA$ düşey olsaydı @thm:cop-perpendicular gereği $PB$ yatay olurdu, yani $y = 0$ ve $x = -r$ olurdu ve $P = A$ olurdu, bu yanlıştır. Yani $PA$ düşey değildir ve aynı biçimde $PB$ de düşey değildir. @thm:cop-perpendicular ile
 $$ \frac{y}{x + r} \cdot \frac{y}{x - r} = -1 , $$
 yani $y^2 = r^2 - x^2$ ve $x^2 + y^2 = r^2$.
 :::
@@ -148,11 +148,11 @@ yani $y^2 = r^2 - x^2$ ve $x^2 + y^2 = r^2$.
 :::
 
 ::: hint exr:cop-varignon-line
-$P$'den $Q$'ya adım, $A$'dan $C$'ye adımın $\frac12$'idir ve $Q$'dan $R$'ye adım, $B$'den $D$'ye adımın $\frac12$'idir. $P \ne Q$ olan üç $P$, $Q$, $R$ noktası, ancak ve ancak iki adım düşeyse ya da eğimleri aynıysa bir doğru üzerindedir (@prop:cop-line). Örnek için $A = (0, 0)$, $B = (0, 1)$, $C = (1, 0)$ ve $D = (1, 1)$ alın: o zaman $P$, $Q$, $R$, $S$ noktalarının hepsi $y = \frac12$ doğrusu üzerindedir.
+$P$'den $Q$'ya adım, $A$'dan $C$'ye adımın yarısıdır ve $Q$'dan $R$'ye adım, $B$'den $D$'ye adımın yarısıdır. $P \ne Q$ olan üç $P$, $Q$, $R$ noktası, ancak ve ancak iki adım düşeyse ya da eğimleri aynıysa bir doğru üzerindedir (@prop:cop-line). Örnek için $A = (0, 0)$, $B = (0, 1)$, $C = (1, 0)$ ve $D = (1, 1)$ alın: o zaman $P$, $Q$, $R$, $S$ noktalarının hepsi $y = \frac12$ doğrusu üzerindedir.
 :::
 
 ::: hint exr:cop-distance-line
-(a) $F$'nin $\ell$ denklemini sağladığını ve $OF \perp \ell$ olduğunu kontrol edin: $p$ ve $q$ 0 değilse eğimler $\frac{q}{p}$ ve $-\frac{p}{q}$'dir. Sonra $OF^2 = \frac{(p^2 + q^2) r^2}{(p^2 + q^2)^2}$. @thm:iso-shortest ile $OF$ uzaklıktır. (b) Orijini $(x_0, y_0)$'a alan ve yönleri aynı olan eksenlerde yeni koordinatlar $X = x - x_0$ ve $Y = y - y_0$'dır ve $\ell$ doğrusu $pX + qY = r - p x_0 - q y_0$ olur. @ex:cop-foot için $2x - y = 1$ doğrusu ve $(6, 1)$ noktası $\frac{|12 - 1 - 1|}{\sqrt5} = 2\sqrt5$ verir.
+(a) $F$'nin $\ell$ denklemini sağladığını ve $OF \perp \ell$ olduğunu kontrol edin: $p$ ve $q$ 0 değilse eğimler $\frac{q}{p}$ ve $-\frac{p}{q}$'dir. Sonra $OF^2 = \frac{(p^2 + q^2) r^2}{(p^2 + q^2)^2}$. @thm:iso-shortest gereği $OF$ uzaklıktır. (b) Orijini $(x_0, y_0)$'a alan ve yönleri aynı olan eksenlerde yeni koordinatlar $X = x - x_0$ ve $Y = y - y_0$'dır ve $\ell$ doğrusu $pX + qY = r - p x_0 - q y_0$ olur. @ex:cop-foot için $2x - y = 1$ doğrusu ve $(6, 1)$ noktası $\frac{|12 - 1 - 1|}{\sqrt5} = 2\sqrt5$ verir.
 :::
 
 ::: hint exr:cop-line-points
@@ -168,5 +168,5 @@ $AB^2 = a^2 + b^2$ ve $AC^2 = a^2 + c^2$'dir ve $b \ne c$ iken $b^2 = c^2$ ise $
 :::
 
 ::: hint exr:cop-nine-point
-(a) $y_H = -\frac{2bc}{2a}$ ile $O$ ve $H$'nin koordinatlarının ortalamasını alın. (b) Üç nokta $D = \left( \frac{b + c}{2}, 0 \right)$, $(0, 0)$ ve $\left( 0, \frac{a^2 - bc}{2a} \right)$'dır. Her biri için $N$'den koordinat farkları $\pm\frac{b + c}{4}$ ve $\pm\frac{a^2 - bc}{4a}$'dir. (c) $R^2 - 4\,ND^2 = \frac{(c - b)^2 - (b + c)^2}{4} + \frac{(a^2 + bc)^2 - (a^2 - bc)^2}{4a^2} = -bc + bc = 0$ olduğunu gösterin. (d) $N$ noktası ve $R$ sayısı eksenlere bağlı değildir. Kenarları sırayla $x$ eksenine koyun.
+(a) $y_H = -\frac{2bc}{2a}$ ile $O$ ve $H$'nin koordinatlarının ortalamasını alın. (b) Üç nokta $D = \left( \frac{b + c}{2}, 0 \right)$, $(0, 0)$ ve $\left( 0, \frac{a^2 - bc}{2a} \right)$'dır. Her biri için $N$'den koordinat farkları $\pm\frac{b + c}{4}$ ve $\pm\frac{a^2 - bc}{4a}$'dır. (c) $R^2 - 4\,ND^2 = \frac{(c - b)^2 - (b + c)^2}{4} + \frac{(a^2 + bc)^2 - (a^2 - bc)^2}{4a^2} = -bc + bc = 0$ olduğunu gösterin. (d) $N$ noktası ve $R$ sayısı eksenlere bağlı değildir. Kenarları sırayla $x$ eksenine koyun.
 :::

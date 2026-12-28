@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Yunan geometrisinde bizim anladığımız anlamda koordinat yoktu. Ancak Perge'li Apollonios, milattan yaklaşık 200 yıl önce, konik kesitlerini sabit bir doğrudan ölçülen uzunluklar arasındaki bağıntılarla anlattı [@oconnor1999ap]. @thm:cop-apollonius teoremindeki kenarortay formülü onun adını taşır. Pappos bu formülü, Apollonios'un kayıp kitabı *Plane Loci* için yazdığı lemmalar arasında verir [@heath1921].
+Yunan geometrisinde bizim anladığımız anlamda koordinat yoktu. Ancak Pergeli Apollonios, MÖ 200 dolaylarında, konik kesitlerini sabit bir doğrudan ölçülen uzunluklar arasındaki bağıntılarla anlattı [@oconnor1999ap]. @thm:cop-apollonius teoremindeki kenarortay formülü onun adını taşır. Pappos bu formülü, Apollonios'un kayıp kitabı *Plane Loci* için yazdığı lemmalar arasında verir [@heath1921].
 
 René Descartes 1637'de *La Géométrie* adlı yapıtını, *Yöntem Üzerine Konuşma* kitabının bir eki olarak yayımladı [@oconnor1997d]. Uzunlukları harflerle adlandırdı, onlarla sayılarla çalışır gibi çalıştı ve geometri problemlerini denklemlere dönüştürdü. Başvuru doğruları her zaman birbirine dik iki eksen değildi. Pierre de Fermat aynı fikre yaklaşık aynı zamanda ulaştı [@oconnor2002f]. Düzlemsel ve cisimsel geometrik yerler üzerine yazdığı kısa yapıtında doğruların ve çemberlerin denklemlerini verir. Yapıtı 1636 ve 1637'de başka matematikçilere gönderdi, ama yapıt ancak ölümünden sonra, 1679'da basıldı [@fermat1679].
 

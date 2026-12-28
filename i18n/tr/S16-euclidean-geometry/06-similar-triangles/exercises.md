@@ -103,7 +103,7 @@ $ABC$ üçgeninde $AB = 12$ cm'dir. $BC$'ye paralel bir doğru $AB$'yi $D$, $AC$
 :::
 
 ::: exercise exr:smr-midsegment {level=2}
-@thm:smr-intercept-converse ve @cor:smr-intercept-third sonuçlarını kullanarak orta nokta teoremini ispatlayın: bir üçgenin iki kenarının orta noktalarını birleştiren doğru parçası üçüncü kenara paraleldir ve onun yarısı kadar uzundur.
+@thm:smr-intercept-converse ve @cor:smr-intercept-third sonuçlarını kullanarak orta taban teoremini ispatlayın: bir üçgenin iki kenarının orta noktalarını birleştiren doğru parçası üçüncü kenara paraleldir ve onun yarısı kadar uzundur.
 :::
 
 ::: exercise exr:smr-medians {level=3}

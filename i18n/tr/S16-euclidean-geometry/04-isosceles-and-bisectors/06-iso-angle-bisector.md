@@ -9,7 +9,7 @@ reviewed_by: ""
 Orta dikme, iki noktaya eşit uzaklıktaki noktaların geometrik yeridir. Şimdi iki noktanın yerine iki doğru koyuyoruz. Bir açının iki kolundan eşit uzaklıktaki noktalar hangileridir? Cevap *açıortay*dır (S12 ve @exr:prf-bisector-unique): $\angle AOB$ açısının iç bölgesinde, $\angle AOD = \angle DOB$ olan $OD$ ışınıdır. Doğrulara uzaklık, @def:iso-distance-to-line içindeki gibi dikmeler boyunca ölçülür, bu yüzden ispat @fig:iso-angle-bisector içindeki gibi dik üçgenler kullanır.
 
 ::: figure fig:iso-angle-bisector {fig=s16-iso-angle-bisector width=0.6}
-$OD$ ışını $\angle AOB$ açısını ikiye böler. Üzerindeki $P$ noktasının $OA$ üzerindeki dikme ayağı $F$, $OB$ üzerindeki dikme ayağı $G$'dir. $OFP$ ve $OGP$ dik üçgenlerinin hipotenüsü ortaktır ($OP$), bu yüzden eştirler ve $PF = PG$ olur.
+$OD$ ışını $\angle AOB$ açısını iki eş açıya ayırır. Üzerindeki $P$ noktasının $OA$ üzerindeki dikme ayağı $F$, $OB$ üzerindeki dikme ayağı $G$'dir. $OFP$ ve $OGP$ dik üçgenlerinin hipotenüsü ortaktır ($OP$), bu yüzden eştirler ve $PF = PG$ olur.
 :::
 
 ::: theorem thm:iso-angle-bisector (Açıortay teoremi)
@@ -46,10 +46,10 @@ $\angle AOB$ bir açı ve $P \ne O$ bir nokta olsun. $OA$ ve $OB$ doğruları i�
 Demek ki bir açının içinde, ayaklar kolların üzerine düştüğü sürece, açıortay iki koldan eşit uzaklıktaki noktaların geometrik yeridir.
 
 ::: remark rem:iso-feet (Ayaklar ne zaman kolların üzerine düşer)
-\(b) içindeki ayaklarla ilgili koşul yalnızca geniş açılar için gereklidir. $\angle AOB \le 90^\circ$ ise ve $P$ onun iç bölgesindeyse, iki ayak da kolların üzerine düşer. İspatını @exr:iso-feet-on-arms ister. Geniş bir açı için, iç bölgede $OA$ koluna yakın ve uzakta bir $P$ noktası alın. Bu noktanın $OB$ doğrusu üzerindeki ayağı, $OB$ ışınının zıt ışını üzerine düşebilir. O zaman $P$ noktası, açıortay üzerinde olmadan iki doğrudan eşit uzaklıkta olabilir.
+\(b) içindeki ayaklarla ilgili koşulu yalnızca geniş açılarda ayrıca denetlemek gerekir. $\angle AOB \le 90^\circ$ ise ve $P$ onun iç bölgesindeyse, iki ayak da kolların üzerine düşer. İspatını @exr:iso-feet-on-arms ister. Geniş bir açı için, iç bölgede $OA$ koluna yakın ve uzakta bir $P$ noktası alın. Bu noktanın $OB$ doğrusu üzerindeki ayağı, $OB$ ışınının zıt ışını üzerine düşebilir. Ama böyle bir $P$ noktası iki doğrudan eşit uzaklıkta olamaz (Alıştırma 4.18). Koşul yalnızca buradaki ispatı kısaltır.
 :::
 
-Uzaklıkları ışınlara değil de $OA$ ve $OB$ doğrularının tamamına ölçersek, geometrik yer daha büyük olur. $O$'da kesişen iki doğru dört açı oluşturur ve iki doğrudan eşit uzaklıktaki noktalar, bu dört açıyı ikiye bölen iki doğrunun noktalarıdır. Bu iki açıortay doğrusu birbirine diktir, çünkü bir açının yarısı ile bütünlerinin yarısının toplamı $90^\circ$'dir.
+Uzaklıkları ışınlara değil de $OA$ ve $OB$ doğrularının tamamına ölçersek, geometrik yer daha büyük olur. $O$'da kesişen iki doğru dört açı oluşturur ve iki doğrudan eşit uzaklıktaki noktalar, bu dört açının açıortaylarını oluşturan iki doğrunun noktalarıdır. Bu iki açıortay doğrusu birbirine diktir, çünkü bir açının yarısı ile bütünlerinin yarısının toplamı $90^\circ$'dir.
 
 ::: example ex:iso-bisector-distance (60 derecelik bir açının açıortayı üzerindeki nokta)
 $\angle AOB = 60^\circ$ olsun ve $P$ noktası onun açıortayı üzerinde olsun, $OP = 10$ cm. (a) gereği $F$ ve $G$ ayakları kolların üzerindedir ve $PF = PG$ olur. $OFP$ üçgeninin açıları $O$'da $30^\circ$, $F$'de $90^\circ$ ve dolayısıyla $P$'de $60^\circ$'dir. Bu üçgen, @pit:iso-proportional içindeki gibi, kenarı $OP$ olan bir eşkenar üçgenin yarısıdır, bu yüzden $PF = \frac{1}{2} OP = 5$ cm olur. Demek ki $P$ noktası her koldan 5 cm uzaktadır.
@@ -74,5 +74,5 @@ $\triangle ABC$ üçgeninde $\angle B$ ve $\angle C$ açılarının açıortayla
 ::: check chk:iso-angle-bisector
 1. $P$ noktası $\angle AOB$ açısının açıortayı üzerindedir ve $OA$ doğrusuna 4 cm uzaktadır. $OB$ doğrusuna uzaklığı kaçtır?
 2. $\angle AOB = 70^\circ$ açısının içindeki bir $P$ noktası her koldan 3 cm uzaktadır. $\angle AOP$ kaçtır?
-3. \(a) şıkkının ispatı neden Bölüm 3'teki iç açılar toplamına ihtiyaç duyar?
+3. \(a) maddesinin ispatı neden Bölüm 3'teki iç açılar toplamına ihtiyaç duyar?
 :::

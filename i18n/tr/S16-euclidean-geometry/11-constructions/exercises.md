@@ -21,7 +21,7 @@ Her ifadenin doğru mu yanlış mı olduğunu söyleyin. Yanlış bir ifade içi
 
 (b) Orta dikmenin çizimi, doğru parçasının yarısından büyük her yarıçapla işe yarar.
 
-(c) Cetvel ve pergelle her açı ikiye bölünebilir.
+(c) Cetvel ve pergelle her açı iki eş açıya bölünebilir.
 
 (d) Cetvel ve pergelle hiçbir açı üçe bölünemez.
 
@@ -91,7 +91,7 @@ $ABC$, $AB = AC$ olan bir üçgen olsun. $D$ ve $E$ noktaları $BC$'yi üç eşi
 :::
 
 ::: exercise exr:cns-neusis-proof {level=3}
-@rem:cns-neusis açıklamasındaki iddiayı ispatlayın: @fig:cns-neusis içindeki resimdeki gibi $CD = CO = OB$ ise $\angle AOB = 3 \angle ODC$.
+@rem:cns-neusis içindeki iddiayı ispatlayın: @fig:cns-neusis içindeki resimdeki gibi $CD = CO = OB$ ise $\angle AOB = 3 \angle ODC$.
 :::
 
 ::: exercise exr:cns-pentagon {level=3}
@@ -101,7 +101,7 @@ $ABCDE$ düzgün beşgeninin kenarı 1, köşegeni $d$'dir, yani $AC = AD = d$.
 
 (b) $\angle ACD$'nin açıortayı $AD$'yi $Y$'de kessin. $AY = CY = CD = 1$ olduğunu ve $ACD$ ile $CDY$ üçgenlerinin benzer olduğunu gösterin. Buradan $d(d - 1) = 1$, yani $d = \frac{1 + \sqrt5}{2}$ sonucunu çıkarın.
 
-(c) (b) şıkkını kullanarak kenarı 1 olan düzgün bir beşgen çizin.
+(c) (b) maddesini kullanarak kenarı 1 olan düzgün bir beşgen çizin.
 :::
 
 ::: exercise exr:cns-quadrature {level=3}

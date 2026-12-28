@@ -16,15 +16,15 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ctr-circumcentre
-1. Hipotenüs $\sqrt{25 + 144} = 13$ cm'dir ve @prop:ctr-right-triangle ile çevrel çemberin yarıçapı 6.5 cm'dir.
+1. Hipotenüs $\sqrt{25 + 144} = 13$ cm'dir ve @prop:ctr-right-triangle gereği çevrel çemberin yarıçapı 6.5 cm'dir.
 2. @prop:cir-three-points, $AB$'nin $m$ orta dikmesi ile $BC$'nin $n$ orta dikmesinin kesiştiği adım için.
 3. $m$ ile $n$'nin kesişme noktası $O$'nun üçüncü orta dikme üzerinde olduğunu gösteririz. O zaman üçüncü orta dikme $O$'dan geçer ve bu yüzden $m$ ile $n$'yi orada keser.
-4. $PA = PC$, çünkü ikisi de yarıçaptır. @thm:iso-perp-bisector ile $P$, $AC$'nin orta dikmesi üzerindedir.
+4. $PA = PC$, çünkü ikisi de yarıçaptır. @thm:iso-perp-bisector gereği $P$, $AC$'nin orta dikmesi üzerindedir.
 :::
 
 ::: answer chk:ctr-incentre
 1. $s = 15$ cm, bu yüzden $r = 30 / 15 = 2$ cm.
-2. @thm:iso-angle-bisector (b) kısmını $A$'da kullanmak için $AB$ ve $AC$ doğruları üzerindeki dikme ayakları kolların üzerinde olmalıdır. $90^\circ$'den küçük bir açı için bu, @exr:iso-feet-on-arms ile sağlanır. Geniş bir açı için sağlanmayabilir (@rem:iso-feet).
+2. @thm:iso-angle-bisector (b) maddesini $A$'da kullanmak için $AB$ ve $AC$ doğruları üzerindeki dikme ayakları kolların üzerinde olmalıdır. $90^\circ$'den küçük bir açı için bu, @exr:iso-feet-on-arms ile sağlanır. Geniş bir açı için sağlanmayabilir (@rem:iso-feet).
 3. $\angle BIC = 90^\circ + 40^\circ = 130^\circ$.
 4. Çevrel çember köşelerden geçer. İç teğet çember kenarlara teğettir.
 :::
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ctr-right-numbers
-(a) $AB = \sqrt{81 + 144} = 15$ cm ve @prop:ctr-right-triangle ile $R = 7.5$ cm.
+(a) $AB = \sqrt{81 + 144} = 15$ cm ve @prop:ctr-right-triangle gereği $R = 7.5$ cm.
 
 (b) $C$ köşesinde, @sec:ctr-orthocentre kısmındaki gibi.
 
@@ -101,19 +101,19 @@ Dikkatli bir çizim $OG \approx 0.7$ cm ve $GH \approx 1.4$ cm verir, bu yüzden
 :::
 
 ::: solution exr:ctr-collinear
-$A \ne C$ olduğundan $AB$ ve $BC$'nin orta noktaları farklı noktalardır. $AB$ ve $BC$'nin orta dikmelerinin ikisi de $\ell$'ye diktir ve $\ell$'nin farklı noktalarından geçerler, bu yüzden farklı doğrulardır. @cor:pll-corresponding-parallel ile paraleldirler, bu yüzden ortak noktaları yoktur. $A$, $B$, $C$'den geçen bir çemberin merkezi üç noktaya eşit uzaklıkta olurdu, bu yüzden @thm:iso-perp-bisector ile iki orta dikmenin ikisi üzerinde de bulunurdu. Dolayısıyla böyle bir çember yoktur.
+$A \ne C$ olduğundan $AB$ ve $BC$'nin orta noktaları farklı noktalardır. $AB$ ve $BC$'nin orta dikmelerinin ikisi de $\ell$'ye diktir ve $\ell$'nin farklı noktalarından geçerler, bu yüzden farklı doğrulardır. @cor:pll-corresponding-parallel gereği paraleldirler, bu yüzden ortak noktaları yoktur. $A$, $B$, $C$'den geçen bir çemberin merkezi üç noktaya eşit uzaklıkta olurdu, bu yüzden @thm:iso-perp-bisector gereği iki orta dikmenin ikisi üzerinde de bulunurdu. Dolayısıyla böyle bir çember yoktur.
 :::
 
 ::: solution exr:ctr-right-converse
-$OA = OC$, bu yüzden taban açıları teoremi (@thm:cgr-base-angles) ile $\angle OCA = \angle OAC = \angle A$. Aynı şekilde $\angle OCB = \angle B$. $O$ noktası $A$ ile $B$ arasındadır, bu yüzden $\angle ACB$'nin iç bölgesindedir ve Aksiyom 4 ile $\angle C = \angle OCA + \angle OCB = \angle A + \angle B$. İç açılar toplamıyla $180^\circ = \angle A + \angle B + \angle C = 2 \angle C$, bu yüzden $\angle C = 90^\circ$.
+$OA = OC$, bu yüzden taban açıları teoremi (@thm:cgr-base-angles) gereği $\angle OCA = \angle OAC = \angle A$. Aynı şekilde $\angle OCB = \angle B$. $O$ noktası $A$ ile $B$ arasındadır, bu yüzden $\angle ACB$'nin iç bölgesindedir ve Aksiyom 4 ile $\angle C = \angle OCA + \angle OCB = \angle A + \angle B$. İç açılar toplamıyla $180^\circ = \angle A + \angle B + \angle C = 2 \angle C$, bu yüzden $\angle C = 90^\circ$.
 :::
 
 ::: solution exr:ctr-six-triangles
-$GBD$ ve $GDC$ üçgenlerinin $BC$ doğrusu üzerinde eşit tabanları $BD = DC$ ve aynı yükseklikleri vardır; yükseklik, $G$'nin $BC$'ye uzaklığıdır. Bu yüzden alanları eşittir; her birine $x$ diyelim. Aynı gerekçe $E$'de alanı $y$ olan iki üçgen ve $F$'de alanı $z$ olan iki üçgen verir. $ABD$ ve $ADC$ üçgenlerinin de eşit tabanları ve aynı yüksekliği vardır, bu yüzden $\operatorname{area}(ABD) = \operatorname{area}(ADC)$, yani $2z + x = 2y + x$ ve $y = z$. Aynı şekilde $BE$ ve $CF$ kenarortayları $x = z$ ve $x = y$ verir. Böylece altı alanın hepsi eşittir ve her biri $ABC$'nin alanının altıda biridir.
+$GBD$ ve $GDC$ üçgenlerinin $BC$ doğrusu üzerinde eşit tabanları $BD = DC$ ve aynı yükseklikleri vardır; yükseklik, $G$'nin $BC$'ye uzaklığıdır. Bu yüzden alanları eşittir; her birine $x$ diyelim. Aynı gerekçe $E$'de alanı $y$ olan iki üçgen ve $F$'de alanı $z$ olan iki üçgen verir. $ABD$ ve $ADC$ üçgenlerinin de eşit tabanları ve aynı yüksekliği vardır, bu yüzden $\operatorname{A}(ABD) = \operatorname{A}(ADC)$, yani $2z + x = 2y + x$ ve $y = z$. Aynı şekilde $BE$ ve $CF$ kenarortayları $x = z$ ve $x = y$ verir. Böylece altı alanın hepsi eşittir ve her biri $ABC$'nin alanının altıda biridir.
 :::
 
 ::: solution exr:ctr-median-strips
-$ABD$ üçgeninde $PR$ doğru parçası $BD$'ye paraleldir. @cor:smr-intercept-third ile $PR / BD = AR / AD$. $ADC$ üçgeninde $RQ$ doğru parçası $DC$'ye paraleldir, bu yüzden $RQ / DC = AR / AD$. $BD = DC$ olduğundan $PR = RQ$ bulunur.
+$ABD$ üçgeninde $PR$ doğru parçası $BD$'ye paraleldir. @cor:smr-intercept-third gereği $PR / BD = AR / AD$. $ADC$ üçgeninde $RQ$ doğru parçası $DC$'ye paraleldir, bu yüzden $RQ / DC = AR / AD$. $BD = DC$ olduğundan $PR = RQ$ bulunur.
 :::
 
 ::: solution exr:ctr-centroid-mean
@@ -123,25 +123,25 @@ olur; ikinci koordinat da aynı biçimde bulunur.
 :::
 
 ::: solution exr:ctr-obtuse-h
-$P$ noktası $C$ değildir: aksi hâlde $\angle ACB = 90^\circ$ olurdu. $P$'nin $CB$ ışını üzerinde olduğunu varsayalım. O zaman $\angle ACP = \angle ACB$ geniş açıdır ve $ACP$ üçgeninin $P$'de bir dik açısı, $C$'de bir geniş açısı vardır. Bu, @cor:pll-one-obtuse ile imkânsızdır. Bu yüzden $P$, $CB$'nin zıt ışını üzerindedir.
+$P$ noktası $C$ değildir: aksi hâlde $\angle ACB = 90^\circ$ olurdu. $P$'nin $CB$ ışını üzerinde olduğunu varsayalım. O zaman $\angle ACP = \angle ACB$ geniş açıdır ve $ACP$ üçgeninin $P$'de bir dik açısı, $C$'de bir geniş açısı vardır. Bu, @cor:pll-one-obtuse gereği imkânsızdır. Bu yüzden $P$, $CB$'nin zıt ışını üzerindedir.
 :::
 
 ::: solution exr:ctr-incentre-euler
-@ex:ctr-isosceles-centres ile dört merkez de $AD$ doğrusu üzerindedir; burada $D$, $BC$'nin orta noktasıdır. Üçgen eşkenar değildir, bu yüzden @thm:ctr-euler-line ile $O \ne G$ ve Euler doğrusu $OG$ doğrusudur, yani $AD$'dir. Böylece $I$ onun üzerindedir.
+@ex:ctr-isosceles-centres ile dört merkez de $AD$ doğrusu üzerindedir; burada $D$, $BC$'nin orta noktasıdır. Üçgen eşkenar değildir, bu yüzden @thm:ctr-euler-line gereği $O \ne G$ ve Euler doğrusu $OG$ doğrusudur, yani $AD$'dir. Böylece $I$ onun üzerindedir.
 :::
 
 ::: solution exr:ctr-student-gap
-\(b) kısmı, $I$'nın $AB$ ve $AC$ doğruları üzerindeki dikme ayaklarının $AB$ ve $AC$ ışınları üzerinde olmasını ve $A$'dan farklı olmasını ister. Geniş bir açı için bu sağlanmayabilir. @rem:iso-feet, iç bölgede bir kola yakın olan ve diğer doğru üzerindeki dikme ayağı zıt ışına düşen bir noktayı anlatır; bu nokta iki doğruya eşit uzaklıktadır ama açıortay üzerinde değildir. Metin köşeleri $\angle A$ dar açı olacak biçimde adlandırır ve (b) kısmını yalnızca o köşede kullanır. Öbür iki köşede böyle bir koşulu olmayan (a) kısmını kullanır.
+\(b) maddesi, $I$'nın $AB$ ve $AC$ doğruları üzerindeki dikme ayaklarının $AB$ ve $AC$ ışınları üzerinde olmasını ve $A$'dan farklı olmasını ister. Geniş bir açı için bu sağlanmayabilir. @rem:iso-feet, iç bölgede bir kola yakın olan ve diğer doğru üzerindeki dikme ayağı zıt ışına düşen bir noktayı anlatır; böyle bir nokta iki doğruya eşit uzaklıkta değildir; yalnızca (b) maddesinin ispatı bu durumu kapsamaz. Metin köşeleri $\angle A$ dar açı olacak biçimde adlandırır ve (b) maddesini yalnızca o köşede kullanır. Öbür iki köşede böyle bir koşulu olmayan (a) maddesini kullanır.
 :::
 
 ::: solution exr:ctr-circumcentre-position
-$\angle AOB$, $OAB$ üçgeninin bir açısıdır, bu yüzden $\angle AOB < 180^\circ$. $C$ ve $O$ noktaları $AB$ doğrusu üzerinde değildir, bu yüzden ya aynı tarafta ya da zıt taraflardadır. Aynı taraftaysalar @thm:cir-inscribed (a) ile $\angle C = \tfrac{1}{2} \angle AOB < 90^\circ$. Zıt taraflardaysalar @thm:cir-inscribed (b) ile $\angle C = 180^\circ - \tfrac{1}{2} \angle AOB > 90^\circ$. Bu yüzden $\angle C < 90^\circ$ ikinci durumu, $\angle C > 90^\circ$ birinci durumu dışlar.
+$\angle AOB$, $OAB$ üçgeninin bir açısıdır, bu yüzden $\angle AOB < 180^\circ$. $C$ ve $O$ noktaları $AB$ doğrusu üzerinde değildir, bu yüzden ya aynı tarafta ya da farklı taraflardadır. Aynı taraftaysalar @thm:cir-inscribed (a) gereği $\angle C = \tfrac{1}{2} \angle AOB < 90^\circ$. Zıt taraflardaysalar @thm:cir-inscribed (b) gereği $\angle C = 180^\circ - \tfrac{1}{2} \angle AOB > 90^\circ$. Bu yüzden $\angle C < 90^\circ$ ikinci durumu, $\angle C > 90^\circ$ birinci durumu dışlar.
 
-Şimdi üçgen dar açılı olsun. $O$, $AB$ doğrusu üzerinde olsaydı hem $AB$ üzerinde hem $AB$'nin orta dikmesi üzerinde olurdu, yani $AB$'nin orta noktası olurdu. O zaman $AB$ çevrel çemberin çapı olurdu ve @cor:cir-semicircle (a) ile $\angle C = 90^\circ$ olurdu; bu yanlıştır. Bu yüzden $O$, $AB$ doğrusu üzerinde değildir ve ilk paragraftan $O$, $AB$'ye göre $C$ ile aynı taraftadır. Aynı şekilde $O$, $BC$'ye göre $A$ ile ve $CA$'ya göre $B$ ile aynı taraftadır. Böylece $O$ üçgenin içindedir.
+Şimdi üçgen dar açılı olsun. $O$, $AB$ doğrusu üzerinde olsaydı hem $AB$ üzerinde hem $AB$'nin orta dikmesi üzerinde olurdu, yani $AB$'nin orta noktası olurdu. O zaman $AB$ çevrel çemberin çapı olurdu ve @cor:cir-semicircle (a) gereği $\angle C = 90^\circ$ olurdu; bu yanlıştır. Bu yüzden $O$, $AB$ doğrusu üzerinde değildir ve ilk paragraftan $O$, $AB$'ye göre $C$ ile aynı taraftadır. Aynı şekilde $O$, $BC$'ye göre $A$ ile ve $CA$'ya göre $B$ ile aynı taraftadır. Böylece $O$ üçgenin içindedir.
 :::
 
 ::: solution exr:ctr-centroid-parallelogram
-$ABC$ üçgeninde orta taban teoremiyle $FE \parallel BC$ ve $FE = \tfrac{1}{2} BC$. $GBC$ üçgeninde $PQ \parallel BC$ ve $PQ = \tfrac{1}{2} BC$. Bu yüzden $FE = PQ$ ve @cor:pll-transitive ile $FE \parallel PQ$. @thm:pgm-tests (d) ile $FPQE$ bir paralelkenardır. Köşegenleri $PE$ ve $FQ$, $BE$ ve $CF$ doğruları üzerindedir, bu yüzden $G$'de kesişirler ve birbirini ikiye bölerler (@thm:pgm-properties). Böylece $GE = GP = PB$ ve $BG = 2\,GE$. Aynı şekilde $CG = 2\,GF$.
+$ABC$ üçgeninde orta taban teoremiyle $FE \parallel BC$ ve $FE = \tfrac{1}{2} BC$. $GBC$ üçgeninde $PQ \parallel BC$ ve $PQ = \tfrac{1}{2} BC$. Bu yüzden $FE = PQ$ ve @cor:pll-transitive gereği $FE \parallel PQ$. @thm:pgm-tests (d) gereği $FPQE$ bir paralelkenardır. Köşegenleri $PE$ ve $FQ$, $BE$ ve $CF$ doğruları üzerindedir, bu yüzden $G$'de kesişirler ve birbirini ortalar (@thm:pgm-properties). Böylece $GE = GP = PB$ ve $BG = 2\,GE$. Aynı şekilde $CG = 2\,GF$.
 :::
 
 ::: solution exr:ctr-orthocentre-swap
@@ -167,21 +167,21 @@ $D$, $BC$'nin orta noktası olsun. Her durumda $AB = AC$ olduğunu gösteririz. 
 :::
 
 ::: solution exr:ctr-largest-circle
-$P$ noktası üçgeni $PBC$, $PCA$ ve $PAB$ üçgenlerine ayırır; bunların $a$, $b$, $c$ tabanlarına ait yükseklikleri $d_a$, $d_b$, $d_c$'dir. Alanları toplamak $\operatorname{area}(ABC) = \tfrac{1}{2}(a\, d_a + b\, d_b + c\, d_c)$ verir. Çember üçgenin içindeyse $d_a \ge \rho$'dur. Aksi hâlde $P$'nin $BC$ üzerindeki dikme ayağı çemberin içinde kalır. O zaman çemberin, $P$'den bu dikme ayağından geçen ışın üzerindeki noktası $BC$ doğrusunun ötesinde, üçgenin dışında olur. Aynı şekilde $d_b \ge \rho$ ve $d_c \ge \rho$. Böylece $2 \operatorname{area}(ABC) \ge \rho\,(a + b + c) = 2 \rho s$. $\operatorname{area}(ABC) = r s$ olduğundan $\rho \le r$ bulunur.
+$P$ noktası üçgeni $PBC$, $PCA$ ve $PAB$ üçgenlerine ayırır; bunların $a$, $b$, $c$ tabanlarına ait yükseklikleri $d_a$, $d_b$, $d_c$'dir. Alanları toplamak $\operatorname{A}(ABC) = \tfrac{1}{2}(a\, d_a + b\, d_b + c\, d_c)$ verir. Çember üçgenin içindeyse $d_a \ge \rho$'dur. Aksi hâlde $P$'nin $BC$ üzerindeki dikme ayağı çemberin içinde kalır. O zaman çemberin, $P$'den bu dikme ayağından geçen ışın üzerindeki noktası $BC$ doğrusunun ötesinde, üçgenin dışında olur. Aynı şekilde $d_b \ge \rho$ ve $d_c \ge \rho$. Böylece $2 \operatorname{A}(ABC) \ge \rho\,(a + b + c) = 2 \rho s$. $\operatorname{A}(ABC) = r s$ olduğundan $\rho \le r$ bulunur.
 :::
 
 ::: hint exr:ctr-nine-point
-\(a) kısmında $FL$, $AH$'ye paraleldir ve $AH$, $BC$'ye diktir. (e) kısmında $AK = \tfrac{1}{2} AH = OD$.
+\(a) maddesinde $FL$, $AH$'ye paraleldir ve $AH$, $BC$'ye diktir. (e) maddesinde $AK = \tfrac{1}{2} AH = OD$.
 :::
 
 ::: solution exr:ctr-nine-point
-(a) $ABC$ ve $HBC$ üçgenlerinde orta taban teoremiyle $FE$ ve $LM$ doğruları $BC$'ye paraleldir, bu yüzden $FE \parallel LM$. $ABH$ ve $CAH$ üçgenlerinde $FL$ ve $EM$ doğruları $AH$'ye paraleldir, bu yüzden $FL \parallel EM$. Böylece $FEML$ bir paralelkenardır. $AH$ doğrusu $BC$'ye diktir, bu yüzden @cor:pll-perp-to-parallel ile $FL$ ve $EM$'nin her biri $FE$ ve $LM$'nin her birine diktir. Dört açı da dik açıdır ve $FEML$ bir dikdörtgendir.
+(a) $ABC$ ve $HBC$ üçgenlerinde orta taban teoremiyle $FE$ ve $LM$ doğruları $BC$'ye paraleldir, bu yüzden $FE \parallel LM$. $ABH$ ve $CAH$ üçgenlerinde $FL$ ve $EM$ doğruları $AH$'ye paraleldir, bu yüzden $FL \parallel EM$. Böylece $FEML$ bir paralelkenardır. $AH$ doğrusu $BC$'ye diktir, bu yüzden @cor:pll-perp-to-parallel gereği $FL$ ve $EM$'nin her biri $FE$ ve $LM$'nin her birine diktir. Dört açı da dik açıdır ve $FEML$ bir dikdörtgendir.
 
 (b) $ABC$ ve $AHC$ üçgenlerinde $FD$ ve $KM$ doğruları $AC$'ye paraleldir. $ABH$ ve $CBH$ üçgenlerinde $FK$ ve $DM$ doğruları, $AC$'ye dik olan $BH$'ye paraleldir. (a)'daki gibi $DFKM$ bir dikdörtgendir.
 
-(c) Bir dikdörtgenin köşegenleri eşittir ve birbirini ikiye böler, bu yüzden dört köşe de $FM$'nin $N$ orta noktasına $\tfrac{1}{2} FM$ uzaklıktadır. İki dikdörtgenin de köşegeni $FM$'dir, bu yüzden altı nokta da merkezi $N$ ve yarıçapı $\tfrac{1}{2} FM$ olan çember üzerindedir. İkinci dikdörtgenin öbür köşegeni $DK$'nin de orta noktası $N$'dir, bu yüzden $DK$ bir çaptır.
+(c) Bir dikdörtgenin köşegenleri eşittir ve birbirini ortalar, bu yüzden dört köşe de $FM$'nin $N$ orta noktasına $\tfrac{1}{2} FM$ uzaklıktadır. İki dikdörtgenin de köşegeni $FM$'dir, bu yüzden altı nokta da merkezi $N$ ve yarıçapı $\tfrac{1}{2} FM$ olan çember üzerindedir. İkinci dikdörtgenin öbür köşegeni $DK$'nin de orta noktası $N$'dir, bu yüzden $DK$ bir çaptır.
 
-(d) $P$, $D$ ya da $K$ ise (c) ile çember üzerindedir. Aksi hâlde $P$, $BC$'ye dik olan $AH$ doğrusu üzerindedir, bu yüzden $KPD$ üçgeninin $P$'de bir dik açısı vardır. @prop:ctr-right-triangle ile hipotenüsü $DK$'nin orta noktası $N$ için $NP = ND$'dir. Böylece $P$ çember üzerindedir.
+(d) $P$, $D$ ya da $K$ ise (c) ile çember üzerindedir. Aksi hâlde $P$, $BC$'ye dik olan $AH$ doğrusu üzerindedir, bu yüzden $KPD$ üçgeninin $P$'de bir dik açısı vardır. @prop:ctr-right-triangle gereği hipotenüsü $DK$'nin orta noktası $N$ için $NP = ND$'dir. Böylece $P$ çember üzerindedir.
 
-(e) $AK = \tfrac{1}{2} AH = OD$ ve $AK \parallel OD$. @thm:ctr-euler-line ispatında $H$ ve $O$, $AD$ doğrusunun zıt taraflarındadır ve $K$, $H$'nin tarafındadır. Böylece $AKDO$, bir çift karşılıklı kenarı eşit ve paralel olan dışbükey bir dörtgendir ve @thm:pgm-tests (d) ile paralelkenardır. Bu yüzden $KD = AO = R$ ve yarıçap $\tfrac{1}{2} KD = \tfrac{1}{2} R$'dir. Aynı şekilde $KH = OD$ ve $KH \parallel OD$, bu yüzden $KHDO$ bir paralelkenardır. Köşegenleri $KD$ ve $HO$ birbirini ikiye böler, bu yüzden $KD$'nin orta noktası $N$, $OH$'nin de orta noktasıdır.
+(e) $AK = \tfrac{1}{2} AH = OD$ ve $AK \parallel OD$. @thm:ctr-euler-line ispatında $H$ ve $O$, $AD$ doğrusunun farklı taraflarındadır ve $K$, $H$'nin tarafındadır. Böylece $AKDO$, bir çift karşılıklı kenarı eşit ve paralel olan dışbükey bir dörtgendir ve @thm:pgm-tests (d) gereği paralelkenardır. Bu yüzden $KD = AO = R$ ve yarıçap $\tfrac{1}{2} KD = \tfrac{1}{2} R$'dir. Aynı şekilde $KH = OD$ ve $KH \parallel OD$, bu yüzden $KHDO$ bir paralelkenardır. Köşegenleri $KD$ ve $HO$ birbirini ortalar, bu yüzden $KD$'nin orta noktası $N$, $OH$'nin de orta noktasıdır.
 :::

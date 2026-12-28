@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:prf-name-reason {level=1}
-Her ifade için bu bölümün bir aksiyomu, bir tanımı ya da bir teoremi olup olmadığını söyleyin ve adını yazın.
+Her ifadenin bu bölümün bir aksiyomu mu, bir tanımı mı, yoksa bir teoremi mi olduğunu söyleyin ve adını yazın.
 
 (a) Farklı iki doğrunun en çok bir ortak noktası vardır.
 
@@ -21,7 +21,7 @@ Her ifade için bu bölümün bir aksiyomu, bir tanımı ya da bir teoremi olup 
 :::
 
 ::: exercise exr:prf-six-points-lines {level=1}
-Hiçbir üçü doğrusal olmayan altı nokta veriliyor. Bu noktalardan ikisini içeren kaç doğru vardır? Hangi aksiyomu kullanırsınız? Altı noktanın üçü doğrusalsa ve başka hiçbir üçü doğrusal değilse ne değişir?
+Herhangi üçü doğrusal olmayan altı nokta veriliyor. Bu noktalardan ikisini içeren kaç doğru vardır? Hangi aksiyomu kullanırsınız? Altı noktanın üçü doğrusalsa ve başka hiçbir üçü doğrusal değilse ne değişir?
 :::
 
 ::: exercise exr:prf-ruler-numbers {level=1}
@@ -69,7 +69,7 @@ Her tanımın nesi yanlış? Daha iyi bir tanım yazın.
 :::
 
 ::: exercise exr:prf-vertical-x {level=2}
-İki doğru $O$'da kesişiyor. Ters açılardan ikisi $(5x - 20)^\circ$ ve $(3x + 30)^\circ$'dir. $O$'daki dört açıyı da bulun.
+İki doğru $O$'da kesişiyor. Birbirinin ters açısı olan iki açının ölçüleri $(5x - 20)^\circ$ ve $(3x + 30)^\circ$'dir. $O$'daki dört açıyı da bulun.
 :::
 
 ::: exercise exr:prf-midpoint-formula {level=2}
@@ -107,7 +107,7 @@ $A$ ve $B$, bir $\ell$ doğrusunun aynı tarafındadır ve $B$ ile $C$ farklı t
 :::
 
 ::: exercise exr:prf-regions-formula {level=3}
-Bir çember üzerine $n$ nokta koyun ve her iki noktayı bir doğruyla birleştirin; bu doğruların hiçbir üçü aynı noktadan geçmesin. Bölge sayısının şuna eşit olduğunu gösterin:
+Bir çember üzerine $n$ nokta koyun ve bu noktaları ikişer ikişer doğrularla birleştirin; bu doğruların herhangi üçü çemberin içinde aynı noktadan geçmesin. Bölge sayısının şuna eşit olduğunu gösterin:
 $$ 1 + \binom{n}{2} + \binom{n}{4}, $$
 burada $\binom{n}{2} = \frac{n(n - 1)}{2}$ doğru sayısı, $\binom{n}{4}$ ise noktalardan 4 tanesini seçme yollarının sayısıdır. Formülü $n = 1$'den $6$'ya kadar kontrol edin ve $n = 7$ için bölge sayısını bulun.
 :::

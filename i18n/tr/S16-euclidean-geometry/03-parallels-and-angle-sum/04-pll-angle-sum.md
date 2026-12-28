@@ -41,7 +41,7 @@ Bir üçgenin bir dış açısı, komşu olmayan iki iç açısının toplamına
 :::
 
 ::: proof
-$\angle ACD$, $ABC$ üçgeninin $C$ köşesindeki dış açısı olsun. @eq:pll-linear-pair ile $\angle ACD = 180^\circ - \angle ACB$ olur. @thm:pll-angle-sum ile $180^\circ - \angle ACB = \angle A + \angle B$ olur.
+$\angle ACD$, $ABC$ üçgeninin $C$ köşesindeki dış açısı olsun. @eq:pll-linear-pair ile $\angle ACD = 180^\circ - \angle ACB$ olur. @thm:pll-angle-sum gereği $180^\circ - \angle ACB = \angle A + \angle B$ olur.
 :::
 
 @fig:pll-exterior-angle, iç açılar toplamını kullanmayan ikinci bir ispatı gösteriyor. $BA$'ya paralel olan $CE$ doğrusu dış açıyı, $\alpha$'nın bir kopyasına (iç ters açılar) ve $\beta$'nın bir kopyasına (yöndeş açılar) ayırır.
@@ -50,9 +50,9 @@ $\angle ACD$, $ABC$ üçgeninin $C$ köşesindeki dış açısı olsun. @eq:pll-
 $CE$ doğrusu $BA$'ya paraleldir. $\angle ACD$ dış açısını, bir iç ters açı olan $\angle ACE = \alpha$ ve bir yöndeş açı olan $\angle ECD = \beta$ olarak ikiye ayırır.
 :::
 
-İç açılar toplamından, sonraki her bölümde kullanacağımız bir dizi olgu çıkar.
+İç açılar toplamından, sonraki her bölümde kullanacağımız bir dizi sonuç çıkar.
 
-::: corollary cor:pll-angle-facts (İç açılar toplamından çıkan olgular)
+::: corollary cor:pll-angle-facts (İç açılar toplamının sonuçları)
 (a) Bir dik üçgenin iki dar açısının toplamı $90^\circ$'dir.
 
 (b) Bir eşkenar üçgenin her açısı $60^\circ$'dir.
@@ -63,15 +63,15 @@ $CE$ doğrusu $BA$'ya paraleldir. $\angle ACD$ dış açısını, bir iç ters a
 :::
 
 ::: proof
-(a) $\angle C = 90^\circ$ ise $\angle A + \angle B = 180^\circ - 90^\circ = 90^\circ$ olur. (b) Eşkenar üçgen, her kenarı taban alınarak ikizkenardır, bu yüzden @thm:cgr-base-angles ile üç açının hepsi eşittir. Her biri $180^\circ \div 3 = 60^\circ$'dir. (c) Her iki üçgende üçüncü açı, $180^\circ$'den öbür iki açının toplamı çıkarılarak bulunur ve bu toplamlar eşittir. (d) Taban açıları @thm:cgr-base-angles ile eşittir, bu yüzden her biri $\frac{1}{2}(180^\circ - \theta)$'dır.
+(a) $\angle C = 90^\circ$ ise $\angle A + \angle B = 180^\circ - 90^\circ = 90^\circ$ olur. (b) Eşkenar üçgen, her kenarı taban alınarak ikizkenardır, bu yüzden @thm:cgr-base-angles gereği üç açının hepsi eşittir. Her biri $180^\circ \div 3 = 60^\circ$'dir. (c) Her iki üçgende üçüncü açı, $180^\circ$'den öbür iki açının toplamı çıkarılarak bulunur ve bu toplamlar eşittir. (d) Taban açıları @thm:cgr-base-angles gereği eşittir, bu yüzden her biri $\frac{1}{2}(180^\circ - \theta)$'dır.
 :::
 
 ::: example ex:pll-algebra-angles
-Bir üçgenin açıları $x + 10^\circ$, $2x$ ve $3x - 40^\circ$'dir. @thm:pll-angle-sum ile $6x - 30^\circ = 180^\circ$ olur, yani $x = 35^\circ$ ve açılar $45^\circ$, $70^\circ$ ve $65^\circ$'dir. Kontrol edin: $45 + 70 + 65 = 180$.
+Bir üçgenin açıları $x + 10^\circ$, $2x$ ve $3x - 40^\circ$'dir. @thm:pll-angle-sum gereği $6x - 30^\circ = 180^\circ$ olur, yani $x = 35^\circ$ ve açılar $45^\circ$, $70^\circ$ ve $65^\circ$'dir. Kontrol edin: $45 + 70 + 65 = 180$.
 :::
 
 ::: example ex:pll-exterior-use
-$ABC$ üçgeninin $C$ köşesindeki dış açısı $130^\circ$'dir ve $\angle A = 2\angle B$'dir. @cor:pll-exterior-angle ile $\angle A + \angle B = 130^\circ$ olur, yani $3\angle B = 130^\circ$. O zaman $\angle B = 43\tfrac{1}{3}^\circ$, $\angle A = 86\tfrac{2}{3}^\circ$ ve $\angle ACB = 180^\circ - 130^\circ = 50^\circ$ olur.
+$ABC$ üçgeninin $C$ köşesindeki dış açısı $130^\circ$'dir ve $\angle A = 2\angle B$'dir. @cor:pll-exterior-angle gereği $\angle A + \angle B = 130^\circ$ olur, yani $3\angle B = 130^\circ$. O zaman $\angle B = 43\tfrac{1}{3}^\circ$, $\angle A = 86\tfrac{2}{3}^\circ$ ve $\angle ACB = 180^\circ - 130^\circ = 50^\circ$ olur.
 :::
 
 ::: example ex:pll-bisector-angle
