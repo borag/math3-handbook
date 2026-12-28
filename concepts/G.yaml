@@ -14583,3 +14583,1603 @@
     vi: [các phép lộn mặt cầu]
   home: G9/11-immersions-h-principle/07-hpri-immersions
   prerequisites: [regular-homotopy, smale-hirsch-theorem]
+- id: symplectic-complement
+  term:
+    en: symplectic complement
+    vi: phần bù symplectic
+  forms:
+    en: [symplectic complements]
+    vi: [các phần bù symplectic]
+  home: G16/01-linear-algebra/02-slin-subspaces
+  prerequisites: [symplectic-basis, alternating-form]
+- id: isotropic-subspace-symplectic
+  term:
+    en: isotropic subspace of a symplectic space
+    vi: không gian con đẳng hướng của không gian symplectic
+  forms:
+    en: [isotropic subspaces of a symplectic space, isotropic subspace, isotropic subspaces]
+    vi: [các không gian con đẳng hướng của không gian symplectic, không gian con đẳng hướng, các không gian con đẳng hướng]
+  home: G16/01-linear-algebra/02-slin-subspaces
+  prerequisites: [symplectic-complement]
+- id: coisotropic-subspace
+  term:
+    en: coisotropic subspace
+    vi: không gian con đối đẳng hướng
+  forms:
+    en: [coisotropic subspaces]
+    vi: [các không gian con đối đẳng hướng]
+  home: G16/01-linear-algebra/02-slin-subspaces
+  prerequisites: [symplectic-complement]
+- id: lagrangian-subspace
+  term:
+    en: Lagrangian subspace
+    vi: không gian con Lagrange
+  forms:
+    en: [Lagrangian subspaces]
+    vi: [các không gian con Lagrange]
+  home: G16/01-linear-algebra/02-slin-subspaces
+  prerequisites: [isotropic-subspace-symplectic, coisotropic-subspace]
+- id: real-symplectic-group
+  term:
+    en: symplectic group
+    vi: nhóm symplectic
+  forms:
+    en: [symplectic groups]
+    vi: [các nhóm symplectic]
+  home: G16/01-linear-algebra/03-slin-group
+  prerequisites: [symplectic-basis]
+- id: tame-complex-structure
+  term:
+    en: tamed complex structure
+    vi: cấu trúc phức bị thuần hóa
+  forms:
+    en: [tamed complex structures]
+    vi: [các cấu trúc phức bị thuần hóa]
+  home: G16/01-linear-algebra/04-slin-compatible
+  prerequisites: [real-symplectic-group]
+- id: compatible-complex-structure
+  term:
+    en: compatible complex structure
+    vi: cấu trúc phức tương thích
+  forms:
+    en: [compatible complex structures]
+    vi: [các cấu trúc phức tương thích]
+  home: G16/01-linear-algebra/04-slin-compatible
+  prerequisites: [tame-complex-structure, inner-product]
+- id: maslov-index
+  term:
+    en: Maslov index
+    vi: chỉ số Maslov
+  forms:
+    en: [Maslov indices]
+    vi: [các chỉ số Maslov]
+  home: G16/01-linear-algebra/05-slin-topology
+  prerequisites: [real-symplectic-group, fundamental-group]
+- id: lagrangian-grassmannian
+  term:
+    en: Lagrangian Grassmannian
+    vi: đa tạp Grassmann Lagrange
+  forms:
+    en: [Lagrangian Grassmannians]
+    vi: [các đa tạp Grassmann Lagrange]
+  home: G16/01-linear-algebra/06-slin-lagrangian-grassmannian
+  prerequisites: [lagrangian-subspace]
+- id: williamson-normal-form
+  term:
+    en: Williamson normal form
+    vi: dạng chuẩn Williamson
+  forms:
+    en: [Williamson normal forms]
+    vi: [các dạng chuẩn Williamson]
+  home: G16/01-linear-algebra/07-slin-williamson
+  prerequisites: [real-symplectic-group, quadratic-form]
+- id: linear-symplectic-width
+  term:
+    en: linear symplectic width
+    vi: bề rộng symplectic tuyến tính
+  forms:
+    en: [linear symplectic widths, linear width]
+    vi: [các bề rộng symplectic tuyến tính, bề rộng tuyến tính]
+  home: G16/01-linear-algebra/08-slin-nonsqueezing
+  prerequisites: [real-symplectic-group]
+- id: symplectomorphism
+  term:
+    en: symplectomorphism
+    vi: vi phôi symplectic
+  forms:
+    en: [symplectomorphisms]
+    vi: [các vi phôi symplectic]
+  home: G16/02-darboux-moser/02-darb-examples
+  prerequisites: [symplectic-form, canonical-transformation]
+- id: symplectic-submanifold
+  term:
+    en: symplectic submanifold
+    vi: đa tạp con symplectic
+  forms:
+    en: [symplectic submanifolds]
+    vi: [các đa tạp con symplectic]
+  home: G16/02-darboux-moser/02-darb-examples
+  prerequisites: [symplectic-form, embedded-submanifold]
+- id: fubini-study-form
+  term:
+    en: Fubini-Study form
+    vi: dạng Fubini-Study
+  forms:
+    en: [Fubini-Study forms]
+    vi: [các dạng Fubini-Study]
+  home: G16/02-darboux-moser/02-darb-examples
+  prerequisites: [symplectic-form, complex-projective-space]
+- id: kodaira-thurston-manifold
+  term:
+    en: Kodaira-Thurston manifold
+    vi: đa tạp Kodaira-Thurston
+  forms:
+    en: [Kodaira-Thurston manifolds]
+    vi: [các đa tạp Kodaira-Thurston]
+  home: G16/02-darboux-moser/03-darb-topology
+  prerequisites: [symplectic-form, betti-number]
+- id: moser-method
+  term:
+    en: Moser's method
+    vi: phương pháp Moser
+  forms:
+    en: [Moser method]
+    vi: [phương pháp của Moser]
+  home: G16/02-darboux-moser/04-darb-moser
+  prerequisites: [symplectic-form, lie-derivative]
+- id: darboux-theorem-symplectic
+  term:
+    en: Darboux theorem
+    vi: định lý Darboux
+  forms:
+    en: [Darboux's theorem]
+    vi: [định lý của Darboux]
+  home: G16/02-darboux-moser/05-darb-darboux
+  prerequisites: [moser-method]
+- id: darboux-chart
+  term:
+    en: Darboux chart
+    vi: bản đồ Darboux
+  forms:
+    en: [Darboux charts, Darboux coordinates]
+    vi: [các bản đồ Darboux, tọa độ Darboux]
+  home: G16/02-darboux-moser/05-darb-darboux
+  prerequisites: [darboux-theorem-symplectic, canonical-coordinates]
+- id: symplectic-vector-field
+  term:
+    en: symplectic vector field
+    vi: trường vectơ symplectic
+  forms:
+    en: [symplectic vector fields, symplectic field, symplectic fields]
+    vi: [các trường vectơ symplectic, trường symplectic]
+  home: G16/03-hamiltonian-flows/02-hflw-fields
+  prerequisites: [symplectic-form, hamiltonian-vector-field]
+- id: hamiltonian-diffeomorphism
+  term:
+    en: Hamiltonian diffeomorphism
+    vi: vi phôi Hamilton
+  forms:
+    en: [Hamiltonian diffeomorphisms]
+    vi: [các vi phôi Hamilton]
+  home: G16/03-hamiltonian-flows/03-hflw-time
+  prerequisites: [hamiltonian-vector-field, symplectomorphism]
+- id: hamiltonian-diffeomorphism-group
+  term:
+    en: group of Hamiltonian diffeomorphisms
+    vi: nhóm các vi phôi Hamilton
+  forms:
+    en: [groups of Hamiltonian diffeomorphisms]
+    vi: [nhóm vi phôi Hamilton]
+  home: G16/03-hamiltonian-flows/03-hflw-time
+  prerequisites: [hamiltonian-diffeomorphism, normal-subgroup]
+- id: flux-homomorphism
+  term:
+    en: flux homomorphism
+    vi: đồng cấu thông lượng
+  forms:
+    en: [flux homomorphisms]
+    vi: [các đồng cấu thông lượng]
+  home: G16/03-hamiltonian-flows/04-hflw-flux
+  prerequisites: [symplectic-vector-field, de-rham-cohomology, group-homomorphism]
+- id: characteristic-foliation-hypersurface
+  term:
+    en: characteristic foliation of a hypersurface
+    vi: phân lá đặc trưng của siêu mặt
+  forms:
+    en: [characteristic foliations of hypersurfaces]
+    vi: [các phân lá đặc trưng của siêu mặt]
+  home: G16/03-hamiltonian-flows/06-hflw-levels
+  prerequisites: [symplectic-form, symplectic-complement]
+- id: poisson-manifold
+  term:
+    en: Poisson manifold
+    vi: đa tạp Poisson
+  forms:
+    en: [Poisson manifolds]
+    vi: [các đa tạp Poisson]
+  home: G16/03-hamiltonian-flows/07-hflw-poisson
+  prerequisites: [poisson-bracket]
+- id: lie-poisson-bracket
+  term:
+    en: Lie-Poisson bracket
+    vi: móc Lie-Poisson
+  forms:
+    en: [Lie-Poisson brackets]
+    vi: [các móc Lie-Poisson]
+  home: G16/03-hamiltonian-flows/07-hflw-poisson
+  prerequisites: [poisson-manifold, lie-algebra]
+- id: lagrangian-submanifold
+  term:
+    en: Lagrangian submanifold
+    vi: đa tạp con Lagrange
+  forms:
+    en: [Lagrangian submanifolds]
+    vi: [các đa tạp con Lagrange]
+  home: G16/04-lagrangian-submanifolds/02-lagr-definition
+  prerequisites: [lagrangian-subspace, symplectic-form, embedded-submanifold]
+- id: product-torus-lagrangian
+  term:
+    en: Lagrangian product torus
+    vi: xuyến tích Lagrange
+  forms:
+    en: [Lagrangian product tori]
+    vi: [các xuyến tích Lagrange]
+  home: G16/04-lagrangian-submanifolds/02-lagr-definition
+  prerequisites: [lagrangian-submanifold]
+- id: isotropic-submanifold
+  term:
+    en: isotropic submanifold
+    vi: đa tạp con đẳng hướng
+  forms:
+    en: [isotropic submanifolds]
+    vi: [các đa tạp con đẳng hướng]
+  home: G16/04-lagrangian-submanifolds/02-lagr-definition
+  prerequisites: [symplectic-form, symplectic-complement, embedded-submanifold]
+- id: coisotropic-submanifold
+  term:
+    en: coisotropic submanifold
+    vi: đa tạp con đối đẳng hướng
+  forms:
+    en: [coisotropic submanifolds]
+    vi: [các đa tạp con đối đẳng hướng]
+  home: G16/04-lagrangian-submanifolds/02-lagr-definition
+  prerequisites: [symplectic-form, symplectic-complement, embedded-submanifold]
+- id: conormal-bundle
+  term:
+    en: conormal bundle
+    vi: phân thớ đối pháp
+  forms:
+    en: [conormal bundles]
+    vi: [các phân thớ đối pháp]
+  home: G16/04-lagrangian-submanifolds/03-lagr-cotangent
+  prerequisites: [cotangent-bundle, embedded-submanifold]
+- id: weinstein-neighborhood-theorem
+  term:
+    en: Weinstein neighborhood theorem
+    vi: định lý lân cận Weinstein
+  forms:
+    en: ["Weinstein's neighborhood theorem"]
+    vi: [định lý lân cận của Weinstein]
+  home: G16/04-lagrangian-submanifolds/04-lagr-weinstein
+  prerequisites: [lagrangian-submanifold, cotangent-bundle, tubular-neighbourhood]
+- id: exact-lagrangian
+  term:
+    en: exact Lagrangian submanifold
+    vi: đa tạp con Lagrange khớp
+  forms:
+    en: [exact Lagrangian submanifolds]
+    vi: [các đa tạp con Lagrange khớp]
+  home: G16/04-lagrangian-submanifolds/07-lagr-exact
+  prerequisites: [lagrangian-submanifold, tautological-one-form, exact-form]
+- id: whitney-sphere
+  term:
+    en: Whitney sphere
+    vi: mặt cầu Whitney
+  forms:
+    en: [Whitney spheres]
+    vi: [các mặt cầu Whitney]
+  home: G16/04-lagrangian-submanifolds/07-lagr-exact
+  prerequisites: [exact-lagrangian, immersion]
+- id: maslov-class
+  term:
+    en: Maslov class
+    vi: lớp Maslov
+  forms:
+    en: [Maslov classes]
+    vi: [các lớp Maslov]
+  home: G16/04-lagrangian-submanifolds/08-lagr-area-class
+  prerequisites: [lagrangian-submanifold, maslov-index, de-rham-cohomology]
+- id: symplectic-action
+  term:
+    en: symplectic action
+    vi: tác động symplectic
+  forms:
+    en: [symplectic actions]
+    vi: [các tác động symplectic]
+  home: G16/05-moment-maps/02-momt-definition
+  prerequisites: [smooth-group-action, symplectomorphism]
+- id: moment-map
+  term:
+    en: moment map
+    vi: ánh xạ mômen
+  forms:
+    en: [moment maps]
+    vi: [các ánh xạ mômen]
+  home: G16/05-moment-maps/02-momt-definition
+  prerequisites: [symplectic-action, hamiltonian-vector-field, lie-algebra-of-group, dual-space]
+- id: hamiltonian-group-action
+  term:
+    en: Hamiltonian group action
+    vi: tác động Hamilton của một nhóm
+  forms:
+    en: [Hamiltonian group actions]
+    vi: [các tác động Hamilton của một nhóm]
+  home: G16/05-moment-maps/02-momt-definition
+  prerequisites: [moment-map]
+- id: coadjoint-orbit
+  term:
+    en: coadjoint orbit
+    vi: quỹ đạo đối phụ hợp
+  forms:
+    en: [coadjoint orbits]
+    vi: [các quỹ đạo đối phụ hợp]
+  home: G16/05-moment-maps/04-momt-coadjoint
+  prerequisites: [smooth-group-action, orbit, lie-algebra-of-group, dual-space]
+- id: kirillov-kostant-souriau-form
+  term:
+    en: Kirillov-Kostant-Souriau form
+    vi: dạng Kirillov-Kostant-Souriau
+  forms:
+    en: [Kirillov-Kostant-Souriau forms]
+    vi: [các dạng Kirillov-Kostant-Souriau]
+  home: G16/05-moment-maps/04-momt-coadjoint
+  prerequisites: [coadjoint-orbit, symplectic-form]
+- id: symplectic-reduction
+  term:
+    en: symplectic reduction
+    vi: phép rút gọn symplectic
+  forms:
+    en: [symplectic reductions]
+    vi: [các phép rút gọn symplectic]
+  home: G16/06-reduction/04-redu-mwm
+  prerequisites: [moment-map, symplectic-complement, smooth-group-action]
+- id: reduced-phase-space
+  term:
+    en: reduced space
+    vi: không gian rút gọn
+  forms:
+    en: [reduced spaces]
+    vi: [các không gian rút gọn]
+  home: G16/06-reduction/04-redu-mwm
+  prerequisites: [symplectic-reduction]
+- id: polygon-space
+  term:
+    en: polygon space
+    vi: không gian các đa giác
+  forms:
+    en: [polygon spaces]
+    vi: [các không gian đa giác]
+  home: G16/06-reduction/05-redu-examples
+  prerequisites: [symplectic-reduction, coadjoint-orbit]
+- id: duistermaat-heckman-theorem
+  term:
+    en: Duistermaat-Heckman theorem
+    vi: định lý Duistermaat-Heckman
+  forms:
+    en: [theorem of Duistermaat and Heckman]
+    vi: [định lý của Duistermaat và Heckman]
+  home: G16/06-reduction/07-redu-duistermaat-heckman
+  prerequisites: [symplectic-reduction, de-rham-cohomology]
+- id: symplectic-cut
+  term:
+    en: symplectic cut
+    vi: phép cắt symplectic
+  forms:
+    en: [symplectic cuts]
+    vi: [các phép cắt symplectic]
+  home: G16/06-reduction/08-redu-cuts
+  prerequisites: [symplectic-reduction]
+- id: symplectic-blow-up
+  term:
+    en: symplectic blow-up
+    vi: phép nổ symplectic
+  forms:
+    en: [symplectic blow-ups]
+    vi: [các phép nổ symplectic]
+  home: G16/06-reduction/08-redu-cuts
+  prerequisites: [symplectic-cut]
+- id: moment-polytope
+  term:
+    en: moment polytope
+    vi: đa diện mômen
+  forms:
+    en: [moment polytopes]
+    vi: [các đa diện mômen]
+  home: G16/07-convexity-toric/04-delz-convexity
+  prerequisites: [moment-map, convex-set]
+- id: atiyah-guillemin-sternberg-theorem
+  term:
+    en: Atiyah-Guillemin-Sternberg convexity theorem
+    vi: định lý lồi Atiyah-Guillemin-Sternberg
+  forms:
+    en: [Atiyah-Guillemin-Sternberg theorem]
+    vi: [định lý Atiyah-Guillemin-Sternberg]
+  home: G16/07-convexity-toric/04-delz-convexity
+  prerequisites: [moment-polytope, hamiltonian-group-action]
+- id: schur-horn-theorem
+  term:
+    en: Schur-Horn theorem
+    vi: định lý Schur-Horn
+  forms:
+    en: [theorem of Schur and Horn]
+    vi: [định lý của Schur và Horn]
+  home: G16/07-convexity-toric/05-delz-schur-horn
+  prerequisites: [atiyah-guillemin-sternberg-theorem, coadjoint-orbit]
+- id: symplectic-toric-manifold
+  term:
+    en: symplectic toric manifold
+    vi: đa tạp symplectic toric
+  forms:
+    en: [symplectic toric manifolds]
+    vi: [các đa tạp symplectic toric]
+  home: G16/07-convexity-toric/06-delz-construction
+  prerequisites: [hamiltonian-group-action, moment-polytope]
+- id: delzant-polytope
+  term:
+    en: Delzant polytope
+    vi: đa diện Delzant
+  forms:
+    en: [Delzant polytopes]
+    vi: [các đa diện Delzant]
+  home: G16/07-convexity-toric/06-delz-construction
+  prerequisites: [symplectic-toric-manifold]
+- id: hirzebruch-trapezoid
+  term:
+    en: Hirzebruch trapezoid
+    vi: hình thang Hirzebruch
+  forms:
+    en: [Hirzebruch trapezoids]
+    vi: [các hình thang Hirzebruch]
+  home: G16/07-convexity-toric/08-delz-reading
+  prerequisites: [delzant-polytope]
+- id: reeb-vector-field
+  term:
+    en: Reeb vector field
+    vi: trường vectơ Reeb
+  forms:
+    en: [Reeb field, Reeb fields, Reeb vector fields]
+    vi: [trường Reeb, các trường vectơ Reeb]
+  home: G16/08-contact-manifolds/02-cntc-forms
+  prerequisites: [contact-structure]
+- id: symplectization
+  term:
+    en: symplectization
+    vi: phép symplectic hóa
+  forms:
+    en: [symplectizations]
+    vi: [các phép symplectic hóa]
+  home: G16/08-contact-manifolds/03-cntc-symplectization
+  prerequisites: [contact-structure, symplectic-form]
+- id: liouville-vector-field
+  term:
+    en: Liouville vector field
+    vi: trường vectơ Liouville
+  forms:
+    en: [Liouville field, Liouville fields, Liouville vector fields]
+    vi: [trường Liouville, các trường vectơ Liouville]
+  home: G16/08-contact-manifolds/03-cntc-symplectization
+  prerequisites: [symplectic-form]
+- id: contact-type-hypersurface
+  term:
+    en: hypersurface of contact type
+    vi: siêu mặt kiểu tiếp xúc
+  forms:
+    en: [hypersurfaces of contact type]
+    vi: [các siêu mặt kiểu tiếp xúc]
+  home: G16/08-contact-manifolds/03-cntc-symplectization
+  prerequisites: [liouville-vector-field, contact-structure]
+- id: contactomorphism
+  term:
+    en: contactomorphism
+    vi: vi phôi tiếp xúc
+  forms:
+    en: [contactomorphisms]
+    vi: [các vi phôi tiếp xúc]
+  home: G16/08-contact-manifolds/04-cntc-darboux
+  prerequisites: [contact-structure]
+- id: legendrian-submanifold
+  term:
+    en: Legendrian submanifold
+    vi: đa tạp con Legendre
+  forms:
+    en: [Legendrian submanifolds, Legendrian knot, Legendrian knots]
+    vi: [các đa tạp con Legendre, nút Legendre]
+  home: G16/08-contact-manifolds/06-cntc-legendrian
+  prerequisites: [contact-structure, lagrangian-submanifold]
+- id: front-projection
+  term:
+    en: front projection
+    vi: phép chiếu front
+  forms:
+    en: [front projections]
+    vi: [các phép chiếu front]
+  home: G16/08-contact-manifolds/06-cntc-legendrian
+  prerequisites: [legendrian-submanifold]
+- id: thurston-bennequin-number
+  term:
+    en: Thurston-Bennequin number
+    vi: số Thurston-Bennequin
+  forms:
+    en: [number of Thurston and Bennequin]
+    vi: [số của Thurston và Bennequin]
+  home: G16/08-contact-manifolds/06-cntc-legendrian
+  prerequisites: [legendrian-submanifold, linking-number]
+- id: overtwisted-disk
+  term:
+    en: overtwisted disc
+    vi: đĩa xoắn quá mức
+  forms:
+    en: [overtwisted discs, overtwisted disk, overtwisted disks]
+    vi: [các đĩa xoắn quá mức]
+  home: G16/08-contact-manifolds/07-cntc-overtwisted
+  prerequisites: [contact-structure]
+- id: weinstein-conjecture
+  term:
+    en: Weinstein conjecture
+    vi: giả thuyết Weinstein
+  forms:
+    en: [Weinstein's conjecture, conjecture of Weinstein]
+    vi: [giả thuyết của Weinstein]
+  home: G16/08-contact-manifolds/08-cntc-weinstein
+  prerequisites: [reeb-vector-field]
+- id: almost-complex-structure
+  term:
+    en: almost complex structure
+    vi: cấu trúc hầu phức
+  forms:
+    en: [almost complex structures, almost complex manifold, almost complex manifolds]
+    vi: [các cấu trúc hầu phức, đa tạp hầu phức]
+  home: G16/09-holomorphic-curves/02-jhol-compatible
+  prerequisites: [compatible-complex-structure]
+- id: nijenhuis-tensor
+  term:
+    en: Nijenhuis tensor
+    vi: tensor Nijenhuis
+  forms:
+    en: [Nijenhuis tensors, tensor of Nijenhuis]
+    vi: [các tensor Nijenhuis]
+  home: G16/09-holomorphic-curves/03-jhol-integrable
+  prerequisites: [almost-complex-structure, lie-bracket-vector-fields]
+- id: kahler-manifold
+  term:
+    en: Kähler manifold
+    vi: đa tạp Kähler
+  forms:
+    en: [Kähler manifolds, Kähler form, Kähler forms]
+    vi: [các đa tạp Kähler, dạng Kähler]
+  home: G16/09-holomorphic-curves/03-jhol-integrable
+  prerequisites: [almost-complex-structure, symplectic-form]
+- id: pseudoholomorphic-curve
+  term:
+    en: pseudoholomorphic curve
+    vi: đường cong giả chỉnh hình
+  forms:
+    en: [pseudoholomorphic curves, $J$-holomorphic curve, $J$-holomorphic curves]
+    vi: [các đường cong giả chỉnh hình]
+  home: G16/09-holomorphic-curves/04-jhol-equation
+  prerequisites: [almost-complex-structure]
+- id: bubbling
+  term:
+    en: bubbling
+    vi: hiện tượng tạo bong bóng
+  forms:
+    en: [bubbles, bubble]
+    vi: [bong bóng]
+  home: G16/09-holomorphic-curves/07-jhol-bubbling
+  prerequisites: [pseudoholomorphic-curve]
+- id: gromov-compactness-curves
+  term:
+    en: Gromov compactness theorem for holomorphic curves
+    vi: định lý compact Gromov cho đường cong chỉnh hình
+  forms:
+    en: [Gromov's compactness theorem]
+    vi: [định lý compact của Gromov]
+  home: G16/09-holomorphic-curves/07-jhol-bubbling
+  prerequisites: [pseudoholomorphic-curve, bubbling]
+- id: non-squeezing-theorem
+  term:
+    en: non-squeezing theorem
+    vi: định lý không nén được
+  forms:
+    en: [Gromov's non-squeezing theorem, Gromov non-squeezing theorem]
+    vi: [định lý không nén được của Gromov]
+  home: G16/10-non-squeezing/02-nsqz-theorem
+  prerequisites: [symplectic-embedding, symplectomorphism]
+- id: symplectic-embedding
+  term:
+    en: symplectic embedding
+    vi: phép nhúng symplectic
+  forms:
+    en: [symplectic embeddings]
+    vi: [các phép nhúng symplectic]
+  home: G16/10-non-squeezing/02-nsqz-theorem
+  prerequisites: [symplectomorphism, symplectic-form]
+- id: symplectic-ball-packing
+  term:
+    en: symplectic ball packing
+    vi: phép xếp hình cầu symplectic
+  forms:
+    en: [symplectic ball packings, symplectic packing, ball packing]
+    vi: [các phép xếp hình cầu symplectic]
+  home: G16/10-non-squeezing/09-nsqz-packing
+  prerequisites: [symplectic-embedding]
+- id: linking-argument
+  term:
+    en: linking argument
+    vi: lập luận móc nối
+  forms:
+    en: [linking arguments]
+    vi: [các lập luận móc nối]
+  home: G16/10-non-squeezing/07-nsqz-linking
+  prerequisites: [hamiltonian-vector-field]
+- id: symplectic-capacity
+  term:
+    en: symplectic capacity
+    vi: dung lượng symplectic
+  forms:
+    en: [symplectic capacities]
+    vi: [các dung lượng symplectic]
+  home: G16/11-capacities-hofer/02-hofr-capacities
+  prerequisites: [symplectic-embedding, non-squeezing-theorem]
+- id: gromov-width
+  term:
+    en: Gromov width
+    vi: bề rộng Gromov
+  forms:
+    en: [Gromov widths]
+    vi: [các bề rộng Gromov]
+  home: G16/11-capacities-hofer/02-hofr-capacities
+  prerequisites: [symplectic-capacity, symplectic-embedding]
+- id: hofer-zehnder-capacity
+  term:
+    en: Hofer-Zehnder capacity
+    vi: dung lượng Hofer-Zehnder
+  forms:
+    en: [capacity of Hofer and Zehnder, Hofer-Zehnder capacities]
+    vi: [dung lượng của Hofer và Zehnder]
+  home: G16/11-capacities-hofer/03-hofr-hofer-zehnder
+  prerequisites: [symplectic-capacity, hamiltonian-vector-field, periodic-orbit]
+- id: symplectic-homeomorphism
+  term:
+    en: symplectic homeomorphism
+    vi: phép đồng phôi symplectic
+  forms:
+    en: [symplectic homeomorphisms]
+    vi: [các phép đồng phôi symplectic]
+  home: G16/11-capacities-hofer/05-hofr-rigidity
+  prerequisites: [symplectomorphism, homeomorphism, uniform-convergence]
+- id: hofer-norm
+  term:
+    en: Hofer norm
+    vi: chuẩn Hofer
+  forms:
+    en: [Hofer norms]
+    vi: [các chuẩn Hofer]
+  home: G16/11-capacities-hofer/06-hofr-norm
+  prerequisites: [hamiltonian-diffeomorphism-group, norm]
+- id: hofer-metric
+  term:
+    en: Hofer metric
+    vi: mêtric Hofer
+  forms:
+    en: [Hofer distance, Hofer metrics]
+    vi: [khoảng cách Hofer]
+  home: G16/11-capacities-hofer/06-hofr-norm
+  prerequisites: [hofer-norm, metric-space, bi-invariant-metric]
+- id: displacement-energy
+  term:
+    en: displacement energy
+    vi: năng lượng dời
+  forms:
+    en: [displacement energies]
+    vi: [năng lượng dời chỗ]
+  home: G16/11-capacities-hofer/07-hofr-energy
+  prerequisites: [hofer-norm, hamiltonian-diffeomorphism]
+- id: symplectic-folding
+  term:
+    en: symplectic folding
+    vi: phép gấp symplectic
+  forms:
+    en: [folding construction]
+    vi: [cách gấp symplectic]
+  home: G16/11-capacities-hofer/07-hofr-energy
+  prerequisites: [symplectic-embedding, hamiltonian-diffeomorphism]
+- id: ellipsoid-embedding-staircase
+  term:
+    en: Fibonacci staircase
+    vi: cầu thang Fibonacci
+  forms:
+    en: [infinite staircase, ellipsoid embedding staircase]
+    vi: [cầu thang symplectic]
+  home: G16/11-capacities-hofer/08-hofr-staircase
+  prerequisites: [symplectic-embedding, symplectic-capacity, ellipsoid]
+- id: arnold-conjecture
+  term:
+    en: Arnold conjecture
+    vi: giả thuyết Arnold
+  forms:
+    en: [conjecture of Arnold]
+    vi: [giả thuyết của Arnold]
+  home: G16/12-generating-functions-arnold/02-genf-arnold
+  prerequisites: [hamiltonian-diffeomorphism, critical-point-smooth-map, fixed-point]
+- id: nondegenerate-fixed-point
+  term:
+    en: nondegenerate fixed point
+    vi: điểm bất động không suy biến
+  forms:
+    en: [nondegenerate fixed points]
+    vi: [các điểm bất động không suy biến]
+  home: G16/12-generating-functions-arnold/02-genf-arnold
+  prerequisites: [fixed-point, differential-of-manifold-map]
+- id: cup-length
+  term:
+    en: cup length
+    vi: độ dài cup
+  forms:
+    en: [cup lengths]
+    vi: [các độ dài cup]
+  home: G16/12-generating-functions-arnold/02-genf-arnold
+  prerequisites: [cup-product, cohomology-ring]
+- id: broken-hamiltonian-path
+  term:
+    en: discrete Hamiltonian path
+    vi: đường Hamilton rời rạc
+  forms:
+    en: [discrete Hamiltonian paths]
+    vi: [các đường Hamilton rời rạc]
+  home: G16/12-generating-functions-arnold/03-genf-generating
+  prerequisites: [hamiltonian-diffeomorphism]
+- id: generating-function-at-infinity
+  term:
+    en: generating function quadratic at infinity
+    vi: hàm sinh toàn phương ở vô cực
+  forms:
+    en: [generating functions quadratic at infinity, quadratic at infinity]
+    vi: [các hàm sinh toàn phương ở vô cực, toàn phương ở vô cực]
+  home: G16/12-generating-functions-arnold/04-genf-conley-zehnder
+  prerequisites: [broken-hamiltonian-path, quadratic-form, critical-point-smooth-map]
+- id: extension-by-zero
+  term:
+    en: extension by zero
+    vi: thác triển bởi 0
+  forms:
+    en: [extensions by zero]
+    vi: [các thác triển bởi 0]
+  home: G14/01-sheaf-cohomology/02-shfc-modules
+  prerequisites: [sheaf-of-modules, stalk]
+- id: injective-sheaf-of-modules
+  term:
+    en: injective sheaf of modules
+    vi: bó môđun nội xạ
+  forms:
+    en: [injective sheaves of modules]
+    vi: [các bó môđun nội xạ]
+  home: G14/01-sheaf-cohomology/02-shfc-modules
+  prerequisites: [sheaf-of-modules, injective-object, skyscraper-sheaf]
+- id: discontinuous-sections
+  term:
+    en: sheaf of discontinuous sections
+    vi: bó các lát cắt không liên tục
+  forms:
+    en: [sheaves of discontinuous sections]
+    vi: [các bó các lát cắt không liên tục]
+  home: G14/01-sheaf-cohomology/04-shfc-noetherian
+  prerequisites: [stalk, flasque-sheaf]
+- id: grothendieck-vanishing-theorem
+  term:
+    en: "Grothendieck's vanishing theorem"
+    vi: định lý triệt tiêu Grothendieck
+  home: G14/01-sheaf-cohomology/05-shfc-vanishing
+  prerequisites: [sheaf-cohomology, noetherian-space, krull-dimension, extension-by-zero]
+- id: torsor-under-sheaf
+  term:
+    en: torsor under a sheaf of groups
+    vi: torsor dưới một bó nhóm
+  forms:
+    en: [torsors under a sheaf of groups]
+    vi: [các torsor dưới một bó nhóm]
+  home: G14/01-sheaf-cohomology/06-shfc-torsors
+  prerequisites: [sheaf-cohomology]
+- id: higher-direct-image
+  term:
+    en: higher direct image
+    vi: ảnh trực tiếp bậc cao
+  forms:
+    en: [higher direct images]
+    vi: [các ảnh trực tiếp bậc cao]
+  home: G14/01-sheaf-cohomology/07-shfc-direct-images
+  prerequisites: [direct-image-sheaf, derived-functor, sheaf-of-modules]
+- id: cech-cohomology
+  term:
+    en: Čech cohomology
+    vi: đối đồng điều Čech
+  home: G14/02-cech-cohomology/02-cech-complex
+  prerequisites: [sheaf-cohomology, cech-complex-cover]
+- id: alternating-cochain
+  term:
+    en: alternating cochain
+    vi: đối xích thay phiên
+  forms:
+    en: [alternating cochains]
+    vi: [các đối xích thay phiên]
+  home: G14/02-cech-cohomology/02-cech-complex
+  prerequisites: [cech-cohomology]
+- id: cech-complex-scheme
+  term:
+    en: Čech complex of an affine cover
+    vi: phức Čech của một phủ afin
+  forms:
+    en: [Čech complexes of affine covers]
+    vi: [các phức Čech của các phủ afin]
+  home: G14/02-cech-cohomology/04-cech-covers
+  prerequisites: [cech-cohomology, affine-scheme, quasi-coherent-sheaf]
+- id: serre-affineness-criterion
+  term:
+    en: "Serre's criterion for affine schemes"
+    vi: tiêu chuẩn Serre cho lược đồ afin
+  home: G14/02-cech-cohomology/05-cech-criterion
+  prerequisites: [sheaf-cohomology, affine-scheme, quasi-coherent-sheaf]
+- id: flat-base-change
+  term:
+    en: flat base change
+    vi: phép đổi cơ sở phẳng
+  home: G14/02-cech-cohomology/07-cech-flat-base-change
+  prerequisites: [higher-direct-image, flat-morphism, quasi-coherent-sheaf]
+- id: cup-product-sheaf
+  term:
+    en: cup product in sheaf cohomology
+    vi: tích cup trong đối đồng điều của bó
+  forms:
+    en: [cup products in sheaf cohomology]
+    vi: [các tích cup trong đối đồng điều của bó]
+  home: G14/02-cech-cohomology/08-cech-products
+  prerequisites: [cech-cohomology, sheaf-cohomology]
+- id: cohomology-of-projective-space
+  term:
+    en: cohomology of projective space
+    vi: đối đồng điều của không gian xạ ảnh
+  home: G14/03-projective-space/02-cpsp-cohomology
+  prerequisites: [sheaf-cohomology, cech-complex-scheme, twisting-sheaf]
+- id: trace-map-cohomology
+  term:
+    en: trace map
+    vi: ánh xạ vết
+  forms:
+    en: [trace maps]
+    vi: [các ánh xạ vết]
+  home: G14/03-projective-space/03-cpsp-pairing
+  prerequisites: [cohomology-of-projective-space, canonical-sheaf]
+- id: projective-complete-intersection
+  term:
+    en: projective complete intersection scheme
+    vi: lược đồ giao đầy đủ xạ ảnh
+  forms:
+    en: [projective complete intersection schemes]
+    vi: [các lược đồ giao đầy đủ xạ ảnh]
+  home: G14/03-projective-space/04-cpsp-intersections
+  prerequisites: [cohomology-of-projective-space]
+- id: bott-formula
+  term:
+    en: "Bott's formula"
+    vi: công thức Bott
+  home: G14/03-projective-space/05-cpsp-bott
+  prerequisites: [cohomology-of-projective-space, euler-sequence, koszul-complex]
+- id: splitting-type
+  term:
+    en: splitting type
+    vi: kiểu phân rã
+  forms:
+    en: [splitting types]
+    vi: [các kiểu phân rã]
+  home: G14/03-projective-space/06-cpsp-bundles
+  prerequisites: [locally-free-sheaf, twisting-sheaf]
+- id: horrocks-criterion
+  term:
+    en: "Horrocks' criterion"
+    vi: tiêu chuẩn Horrocks
+  home: G14/03-projective-space/06-cpsp-bundles
+  prerequisites: [splitting-type, cohomology-of-projective-space]
+- id: serre-finiteness-theorem
+  term:
+    en: "Serre's finiteness theorem"
+    vi: định lý hữu hạn Serre
+  home: G14/04-finiteness-and-vanishing/02-sfin-serre
+  prerequisites: [cohomology-of-projective-space, coherent-sheaf]
+- id: serre-vanishing-theorem
+  term:
+    en: "Serre's vanishing theorem"
+    vi: định lý triệt tiêu Serre
+  home: G14/04-finiteness-and-vanishing/02-sfin-serre
+  prerequisites: [cohomology-of-projective-space, twisting-sheaf]
+- id: projectively-normal
+  term:
+    en: projectively normal
+    vi: chuẩn tắc xạ ảnh
+  home: G14/04-finiteness-and-vanishing/03-sfin-graded
+  prerequisites: [serre-vanishing-theorem, twisting-sheaf]
+- id: devissage
+  term:
+    en: dévissage of coherent sheaves
+    vi: phép tháo gỡ bó mạch lạc
+  forms:
+    en: [dévissage]
+    vi: [phép tháo gỡ]
+  home: G14/04-finiteness-and-vanishing/05-sfin-proper
+  prerequisites: [coherent-sheaf]
+- id: euler-characteristic-of-sheaf
+  term:
+    en: Euler characteristic of a coherent sheaf
+    vi: đặc trưng Euler của bó mạch lạc
+  forms:
+    en: [Euler characteristics of coherent sheaves]
+    vi: [các đặc trưng Euler của bó mạch lạc]
+  home: G14/04-finiteness-and-vanishing/06-sfin-euler
+  prerequisites: [serre-finiteness-theorem, sheaf-cohomology]
+- id: arithmetic-genus
+  term:
+    en: arithmetic genus
+    vi: giống số học
+  forms:
+    en: [arithmetic genera]
+    vi: [các giống số học]
+  home: G14/04-finiteness-and-vanishing/06-sfin-euler
+  prerequisites: [euler-characteristic-of-sheaf]
+- id: castelnuovo-mumford-regularity
+  term:
+    en: Castelnuovo-Mumford regularity
+    vi: chỉ số chính quy Castelnuovo-Mumford
+  home: G14/04-finiteness-and-vanishing/07-sfin-regularity
+  prerequisites: [serre-vanishing-theorem, koszul-complex]
+
+- id: sheaf-ext
+  term:
+    en: Ext sheaf
+    vi: bó Ext
+  forms:
+    en: [Ext sheaves]
+    vi: [các bó Ext]
+  home: G14/05-serre-duality/02-sdua-ext
+  prerequisites: [ext-functor, sheaf-hom, injective-resolution]
+
+- id: local-to-global-ext-spectral-sequence
+  term:
+    en: local-to-global spectral sequence for Ext
+    vi: dãy phổ từ địa phương đến toàn cục cho Ext
+  home: G14/05-serre-duality/02-sdua-ext
+  prerequisites: [sheaf-ext, sheaf-cohomology]
+
+- id: dualizing-sheaf
+  term:
+    en: dualizing sheaf
+    vi: bó đối ngẫu hóa
+  forms:
+    en: [dualizing sheaves]
+    vi: [các bó đối ngẫu hóa]
+  home: G14/05-serre-duality/04-sdua-dualizing
+  prerequisites: [sheaf-ext, trace-map-cohomology, canonical-sheaf]
+
+- id: cohen-macaulay-scheme
+  term:
+    en: Cohen-Macaulay scheme
+    vi: lược đồ Cohen-Macaulay
+  forms:
+    en: [Cohen-Macaulay schemes]
+    vi: [các lược đồ Cohen-Macaulay]
+  home: G14/05-serre-duality/05-sdua-cohen-macaulay
+  prerequisites: [regular-local-ring, system-of-parameters]
+
+- id: serre-duality-scheme
+  term:
+    en: Serre duality for projective schemes
+    vi: đối ngẫu Serre cho lược đồ xạ ảnh
+  home: G14/05-serre-duality/06-sdua-duality
+  prerequisites: [dualizing-sheaf, cohen-macaulay-scheme]
+
+- id: enriques-severi-lemma
+  term:
+    en: lemma of Enriques, Severi and Zariski
+    vi: bổ đề Enriques-Severi-Zariski
+  home: G14/05-serre-duality/06-sdua-duality
+  prerequisites: [serre-duality-scheme]
+
+- id: local-complete-intersection
+  term:
+    en: local complete intersection
+    vi: giao đầy đủ địa phương
+  forms:
+    en: [local complete intersections]
+    vi: [các giao đầy đủ địa phương]
+  home: G14/05-serre-duality/07-sdua-computed
+  prerequisites: [koszul-complex, sheaf-of-ideals]
+
+- id: trace-of-differentials
+  term:
+    en: trace of differentials
+    vi: vết của vi phân
+  home: G14/05-serre-duality/08-sdua-residues
+  prerequisites: [field-trace, dualizing-sheaf]
+
+- id: grothendieck-duality
+  term:
+    en: Grothendieck duality
+    vi: đối ngẫu Grothendieck
+  home: G14/05-serre-duality/09-sdua-grothendieck
+  prerequisites: [serre-duality-scheme]
+
+- id: degree-of-invertible-sheaf
+  term:
+    en: degree of an invertible sheaf on a curve
+    vi: bậc của bó khả nghịch trên đường cong
+  forms:
+    en: [degree of an invertible sheaf, degrees of invertible sheaves on a curve]
+    vi: [bậc của bó khả nghịch]
+  home: G14/06-riemann-roch-curves/02-rrcv-degree
+  prerequisites: [euler-characteristic-of-sheaf, invertible-sheaf]
+
+- id: degree-of-vector-bundle
+  term:
+    en: degree of a vector bundle
+    vi: bậc của phân thớ vectơ
+  forms:
+    en: [degrees of vector bundles]
+  home: G14/06-riemann-roch-curves/02-rrcv-degree
+  prerequisites: [degree-of-invertible-sheaf]
+
+- id: riemann-roch-theorem-sheaves
+  term:
+    en: Riemann-Roch theorem for sheaves on a curve
+    vi: định lý Riemann-Roch cho bó trên đường cong
+  forms:
+    en: [Riemann-Roch theorem for sheaves]
+    vi: [định lý Riemann-Roch cho bó]
+  home: G14/06-riemann-roch-curves/03-rrcv-riemann-roch
+  prerequisites: [degree-of-vector-bundle, dualizing-sheaf]
+
+- id: nodal-curve
+  term:
+    en: nodal curve
+    vi: đường cong có điểm nút
+  forms:
+    en: [nodal curves]
+  home: G14/06-riemann-roch-curves/05-rrcv-singular
+  prerequisites: [normalization-of-scheme, dualizing-sheaf]
+
+- id: different-divisor
+  term:
+    en: ramification divisor of a separable map
+    vi: ước phân nhánh của ánh xạ tách được
+  home: G14/06-riemann-roch-curves/06-rrcv-hurwitz
+  prerequisites: [degree-of-invertible-sheaf, canonical-sheaf]
+
+- id: wild-ramification
+  term:
+    en: wild ramification
+    vi: phân nhánh hoang dã
+  home: G14/06-riemann-roch-curves/06-rrcv-hurwitz
+  prerequisites: [different-divisor]
+
+- id: artin-schreier-curve
+  term:
+    en: Artin-Schreier curve
+    vi: đường cong Artin-Schreier
+  forms:
+    en: [Artin-Schreier curves]
+  home: G14/06-riemann-roch-curves/06-rrcv-hurwitz
+  prerequisites: [wild-ramification]
+
+- id: special-divisor
+  term:
+    en: special divisor
+    vi: ước đặc biệt
+  forms:
+    en: [special divisors]
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [riemann-roch-theorem-sheaves]
+
+- id: hyperelliptic-curve
+  term:
+    en: hyperelliptic curve over a field
+    vi: đường cong siêu eliptic trên một trường
+  forms:
+    en: [hyperelliptic curves over a field]
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [degree-of-invertible-sheaf]
+
+- id: clifford-theorem-curves
+  term:
+    en: Clifford's theorem for curves over a field
+    vi: định lý Clifford cho đường cong trên một trường
+  forms:
+    en: [Clifford's theorem for curves]
+    vi: [định lý Clifford cho đường cong]
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [special-divisor, hyperelliptic-curve]
+
+- id: canonical-curve
+  term:
+    en: canonical curve in projective space
+    vi: đường cong chính tắc trong không gian xạ ảnh
+  forms:
+    en: [canonical curves in projective space]
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [hyperelliptic-curve, canonical-sheaf]
+
+- id: petri-theorem
+  term:
+    en: Petri's theorem
+    vi: định lý Petri
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [canonical-curve]
+
+- id: intersection-number-surface
+  term:
+    en: intersection number on a surface
+    vi: số giao trên mặt
+  forms:
+    en: [intersection numbers on a surface]
+  home: G14/07-riemann-roch-surfaces/02-rrsf-intersection
+  prerequisites: [euler-characteristic-of-sheaf, invertible-sheaf]
+
+- id: self-intersection-number
+  term:
+    en: self-intersection number on a surface
+    vi: số tự giao của một ước trên mặt
+  forms:
+    en: [self-intersection numbers on a surface]
+  home: G14/07-riemann-roch-surfaces/02-rrsf-intersection
+  prerequisites: [intersection-number-surface]
+
+- id: riemann-roch-theorem-surfaces
+  term:
+    en: Riemann-Roch theorem for surfaces
+    vi: định lý Riemann-Roch cho mặt
+  home: G14/07-riemann-roch-surfaces/03-rrsf-riemann-roch
+  prerequisites: [intersection-number-surface, canonical-sheaf]
+
+- id: irregularity-of-surface
+  term:
+    en: irregularity
+    vi: độ bất thường
+  home: G14/07-riemann-roch-surfaces/03-rrsf-riemann-roch
+  prerequisites: [euler-characteristic-of-sheaf]
+
+- id: geometric-genus-surface
+  term:
+    en: geometric genus of a surface
+    vi: giống hình học của mặt
+  home: G14/07-riemann-roch-surfaces/03-rrsf-riemann-roch
+  prerequisites: [canonical-sheaf, arithmetic-genus]
+
+- id: numerical-equivalence
+  term:
+    en: numerical equivalence
+    vi: tương đương số
+  home: G14/07-riemann-roch-surfaces/06-rrsf-index
+  prerequisites: [intersection-number-surface]
+
+- id: neron-severi-group
+  term:
+    en: Néron-Severi group
+    vi: nhóm Néron-Severi
+  forms:
+    en: [Néron-Severi groups]
+  home: G14/07-riemann-roch-surfaces/06-rrsf-index
+  prerequisites: [numerical-equivalence]
+
+- id: hodge-index-theorem
+  term:
+    en: Hodge index theorem
+    vi: định lý chỉ số Hodge
+  home: G14/07-riemann-roch-surfaces/06-rrsf-index
+  prerequisites: [riemann-roch-theorem-surfaces, numerical-equivalence, ample-sheaf]
+
+- id: nakai-moishezon-criterion
+  term:
+    en: Nakai-Moishezon criterion
+    vi: tiêu chuẩn Nakai-Moishezon
+  home: G14/07-riemann-roch-surfaces/07-rrsf-nakai-moishezon
+  prerequisites: [riemann-roch-theorem-surfaces, ample-sheaf]
+
+- id: castelnuovo-severi-inequality
+  term:
+    en: Castelnuovo-Severi inequality
+    vi: bất đẳng thức Castelnuovo-Severi
+  home: G14/07-riemann-roch-surfaces/08-rrsf-weil
+  prerequisites: [hodge-index-theorem]
+
+- id: weil-bound-curves
+  term:
+    en: Weil bound for curves
+    vi: cận Weil cho đường cong
+  home: G14/07-riemann-roch-surfaces/08-rrsf-weil
+  prerequisites: [castelnuovo-severi-inequality]
+
+- id: ruled-surface-algebraic
+  term:
+    en: geometrically ruled surface
+    vi: mặt kẻ hình học
+  forms:
+    en: [geometrically ruled surfaces]
+  home: G14/07-riemann-roch-surfaces/09-rrsf-invariants
+  prerequisites: [projective-bundle]
+
+- id: noether-formula
+  term:
+    en: Noether's formula
+    vi: công thức Noether
+  home: G14/07-riemann-roch-surfaces/09-rrsf-invariants
+  prerequisites: [riemann-roch-theorem-surfaces, irregularity-of-surface, geometric-genus-surface]
+
+- id: semicontinuity-theorem
+  term:
+    en: semicontinuity theorem
+    vi: định lý nửa liên tục
+  home: G14/08-base-change/03-cohb-semicontinuity
+  prerequisites: [coherent-sheaf, flat-morphism, euler-characteristic-of-sheaf]
+
+- id: cohomology-and-base-change
+  term:
+    en: cohomology and base change
+    vi: đối đồng điều và phép đổi cơ sở
+  home: G14/08-base-change/04-cohb-base-change
+  prerequisites: [higher-direct-image, flat-morphism, semicontinuity-theorem]
+
+- id: seesaw-theorem
+  term:
+    en: seesaw theorem
+    vi: định lý bập bênh
+  home: G14/08-base-change/05-cohb-seesaw
+  prerequisites: [picard-group-of-scheme, cohomology-and-base-change]
+
+- id: kodaira-spencer-class
+  term:
+    en: Kodaira-Spencer class
+    vi: lớp Kodaira-Spencer
+  forms:
+    en: [Kodaira-Spencer classes]
+    vi: [các lớp Kodaira-Spencer]
+  home: G14/08-base-change/06-cohb-deformations
+  prerequisites: [cech-cohomology, sheaf-of-differentials, flat-morphism]
+
+- id: normal-sheaf
+  term:
+    en: normal sheaf
+    vi: bó pháp
+  forms:
+    en: [normal sheaves]
+    vi: [các bó pháp]
+  home: G14/08-base-change/06-cohb-deformations
+  prerequisites: [conormal-sheaf]
+
+- id: formal-functions-theorem
+  term:
+    en: theorem on formal functions
+    vi: định lý về hàm hình thức
+  home: G14/08-base-change/07-cohb-formal-functions
+  prerequisites: [higher-direct-image, coherent-sheaf]
+
+- id: zariski-connectedness-theorem
+  term:
+    en: Zariski's connectedness theorem
+    vi: định lý liên thông Zariski
+  home: G14/08-base-change/08-cohb-connectedness
+  prerequisites: [formal-functions-theorem]
+
+- id: stein-factorization
+  term:
+    en: Stein factorization
+    vi: phân tích Stein
+  forms:
+    en: [Stein factorizations]
+    vi: [các phân tích Stein]
+  home: G14/08-base-change/08-cohb-connectedness
+  prerequisites: [zariski-connectedness-theorem, finite-morphism-schemes]
+
+- id: hilbert-polynomial-of-sheaf
+  term:
+    en: Hilbert polynomial of a coherent sheaf
+    vi: đa thức Hilbert của bó mạch lạc
+  forms:
+    en: [Hilbert polynomials of coherent sheaves]
+    vi: [các đa thức Hilbert của bó mạch lạc]
+  home: G14/09-hilbert-polynomials/02-hpol-polynomial
+  prerequisites: [hilbert-polynomial, euler-characteristic-of-sheaf]
+
+- id: numerical-polynomial
+  term:
+    en: numerical polynomial
+    vi: đa thức nhận giá trị nguyên
+  forms:
+    en: [numerical polynomials]
+    vi: [các đa thức nhận giá trị nguyên]
+  home: G14/09-hilbert-polynomials/02-hpol-polynomial
+  prerequisites: [polynomial]
+
+- id: snapper-polynomial
+  term:
+    en: Snapper polynomial
+    vi: đa thức Snapper
+  forms:
+    en: [Snapper polynomials]
+    vi: [các đa thức Snapper]
+  home: G14/09-hilbert-polynomials/03-hpol-snapper
+  prerequisites: [hilbert-polynomial-of-sheaf]
+
+- id: intersection-number-line-bundles
+  term:
+    en: intersection number of line bundles
+    vi: số giao của các phân thớ đường
+  forms:
+    en: [intersection numbers of line bundles]
+    vi: [các số giao của các phân thớ đường]
+  home: G14/09-hilbert-polynomials/03-hpol-snapper
+  prerequisites: [snapper-polynomial]
+
+- id: groebner-degeneration
+  term:
+    en: Gröbner degeneration
+    vi: suy biến Gröbner
+  forms:
+    en: [Gröbner degenerations]
+    vi: [các suy biến Gröbner]
+  home: G14/09-hilbert-polynomials/05-hpol-initial
+  prerequisites: [initial-ideal, flat-limit]
+
+- id: gotzmann-number
+  term:
+    en: Gotzmann number
+    vi: số Gotzmann
+  forms:
+    en: [Gotzmann numbers]
+    vi: [các số Gotzmann]
+  home: G14/09-hilbert-polynomials/06-hpol-bounds
+  prerequisites: [hilbert-polynomial-of-sheaf, castelnuovo-mumford-regularity]
+
+# G14 Cohomology of Schemes, Chapter 10: Algebraic de Rham cohomology.
+- id: algebraic-de-rham-cohomology
+  term:
+    en: algebraic de Rham cohomology
+    vi: đối đồng điều de Rham đại số
+  home: G14/10-algebraic-de-rham/02-adrc-definition
+  prerequisites: [sheaf-of-differentials, hyperderived-functor, cech-complex-scheme]
+
+- id: hodge-cohomology
+  term:
+    en: Hodge cohomology
+    vi: đối đồng điều Hodge
+  home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
+  prerequisites: [sheaf-of-differentials, sheaf-cohomology]
+
+- id: hodge-numbers
+  term:
+    en: Hodge numbers
+    vi: các số Hodge
+  home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
+  prerequisites: [hodge-cohomology]
+
+- id: hodge-diamond
+  term:
+    en: Hodge diamond
+    vi: hình thoi Hodge
+  forms:
+    en: [Hodge diamonds]
+    vi: [các hình thoi Hodge]
+  home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
+  prerequisites: [hodge-numbers]
+
+- id: hodge-to-de-rham-spectral-sequence
+  term:
+    en: Hodge-to-de Rham spectral sequence
+    vi: dãy phổ từ Hodge đến de Rham
+  home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
+  prerequisites: [hodge-cohomology, algebraic-de-rham-cohomology, spectral-sequence-double-complex]
+
+- id: first-chern-class-de-rham
+  term:
+    en: first de Rham Chern class
+    vi: lớp Chern de Rham thứ nhất
+  home: G14/10-algebraic-de-rham/05-adrc-duality
+  prerequisites: [algebraic-de-rham-cohomology, invertible-sheaf]
+
+- id: algebraic-cycle
+  term:
+    en: algebraic cycle
+    vi: chu trình đại số
+  forms:
+    en: [algebraic cycles]
+    vi: [các chu trình đại số]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [closed-subscheme]
+
+- id: cycle-of-subscheme
+  term:
+    en: fundamental cycle of a scheme
+    vi: chu trình cơ bản của lược đồ
+  forms:
+    en: [fundamental cycles of schemes]
+    vi: [các chu trình cơ bản của lược đồ]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [algebraic-cycle, module-length]
+
+- id: rational-equivalence
+  term:
+    en: rational equivalence
+    vi: tương đương hữu tỉ
+  forms:
+    en: [rationally equivalent]
+    vi: [tương đương hữu tỉ]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [algebraic-cycle, weil-divisor-class-group]
+
+- id: chow-group
+  term:
+    en: Chow group
+    vi: nhóm Chow
+  forms:
+    en: [Chow groups]
+    vi: [các nhóm Chow]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [rational-equivalence]
+
+- id: push-forward-of-cycles
+  term:
+    en: push-forward of cycles
+    vi: phép đẩy tới chu trình
+  forms:
+    en: [push-forwards of cycles]
+    vi: [các phép đẩy tới chu trình]
+  home: G14/12-chow-groups/03-chgr-functoriality
+  prerequisites: [chow-group, proper-morphism]
+
+- id: degree-of-zero-cycle
+  term:
+    en: degree of a zero-cycle
+    vi: bậc của 0-chu trình
+  forms:
+    en: [degrees of zero-cycles]
+    vi: [bậc của các 0-chu trình]
+  home: G14/12-chow-groups/03-chgr-functoriality
+  prerequisites: [push-forward-of-cycles]
+
+- id: flat-pull-back-of-cycles
+  term:
+    en: flat pull-back of cycles
+    vi: phép kéo lùi phẳng của chu trình
+  forms:
+    en: [flat pull-backs of cycles]
+    vi: [các phép kéo lùi phẳng của chu trình]
+  home: G14/12-chow-groups/03-chgr-functoriality
+  prerequisites: [chow-group, flat-morphism]
+
+# G14 Cohomology of Schemes, Chapter 11: characteristic p and the degeneration of the spectral sequence
+- id: relative-frobenius
+  term:
+    en: relative Frobenius morphism
+    vi: cấu xạ Frobenius tương đối
+  home: G14/11-characteristic-p/02-dgen-cartier
+  prerequisites: [scheme]
+
+- id: cartier-isomorphism
+  term:
+    en: Cartier isomorphism
+    vi: đẳng cấu Cartier
+  home: G14/11-characteristic-p/02-dgen-cartier
+  prerequisites: [relative-frobenius, algebraic-de-rham-cohomology]
+
+- id: witt-vectors-length-two
+  term:
+    en: Witt vectors of length two
+    vi: vectơ Witt cắt cụt độ dài hai
+  home: G14/11-characteristic-p/03-dgen-deligne-illusie
+  prerequisites: [perfect-field]
+
+- id: liftable-scheme
+  term:
+    en: scheme liftable to $W_2$
+    vi: lược đồ nâng được lên $W_2$
+  home: G14/11-characteristic-p/03-dgen-deligne-illusie
+  prerequisites: [witt-vectors-length-two, smooth-morphism-schemes]
+
+- id: kodaira-akizuki-nakano-vanishing
+  term:
+    en: Kodaira-Akizuki-Nakano vanishing theorem
+    vi: định lý triệt tiêu Kodaira-Akizuki-Nakano
+  home: G14/11-characteristic-p/04-dgen-degeneration
+  prerequisites: [ample-sheaf, hodge-cohomology, liftable-scheme]
+
+- id: segre-class
+  term:
+    en: Segre class
+    vi: lớp Segre
+  forms:
+    en: [Segre classes]
+    vi: [các lớp Segre]
+  home: G14/13-chern-classes/02-chrn-chern-classes
+  prerequisites: [chow-group, projective-bundle, flat-pull-back-of-cycles]
+
+- id: chern-class-chow
+  term:
+    en: Chern class in Chow groups
+    vi: lớp Chern trong nhóm Chow
+  forms:
+    en: [Chern classes in Chow groups]
+    vi: [các lớp Chern trong nhóm Chow]
+  home: G14/13-chern-classes/02-chrn-chern-classes
+  prerequisites: [segre-class]
+
+- id: whitney-sum-formula
+  term:
+    en: Whitney sum formula
+    vi: công thức tổng Whitney
+  forms:
+    en: [Whitney sum formulas]
+    vi: [các công thức tổng Whitney]
+  home: G14/13-chern-classes/02-chrn-chern-classes
+  prerequisites: [chern-class-chow]
+
+- id: normal-cone-subscheme
+  term:
+    en: normal cone of a closed subscheme
+    vi: nón pháp tuyến của lược đồ con đóng
+  forms:
+    en: [normal cones of closed subschemes]
+    vi: [các nón pháp tuyến của lược đồ con đóng]
+  home: G14/13-chern-classes/03-chrn-normal-cone
+  prerequisites: [blow-up-of-subscheme]
+
+- id: regular-embedding
+  term:
+    en: regular embedding
+    vi: phép nhúng chính quy
+  forms:
+    en: [regular embeddings]
+    vi: [các phép nhúng chính quy]
+  home: G14/13-chern-classes/03-chrn-normal-cone
+  prerequisites: [conormal-sheaf]
+
+- id: deformation-to-normal-cone
+  term:
+    en: deformation to the normal cone
+    vi: biến dạng về nón pháp tuyến
+  forms:
+    en: [deformations to the normal cone]
+    vi: [các biến dạng về nón pháp tuyến]
+  home: G14/13-chern-classes/03-chrn-normal-cone
+  prerequisites: [normal-cone-subscheme, flat-family]
+
+- id: gysin-homomorphism
+  term:
+    en: Gysin homomorphism
+    vi: đồng cấu Gysin
+  forms:
+    en: [Gysin homomorphisms]
+    vi: [các đồng cấu Gysin]
+  home: G14/13-chern-classes/03-chrn-normal-cone
+  prerequisites: [regular-embedding, deformation-to-normal-cone, chow-group]
+
+- id: intersection-product
+  term:
+    en: intersection product of cycles
+    vi: tích giao của chu trình
+  forms:
+    en: [intersection products of cycles]
+    vi: [các tích giao của chu trình]
+  home: G14/13-chern-classes/04-chrn-product
+  prerequisites: [gysin-homomorphism]
+
+- id: grothendieck-riemann-roch-theorem
+  term:
+    en: Grothendieck-Riemann-Roch theorem
+    vi: định lý Grothendieck-Riemann-Roch
+  home: G14/13-chern-classes/05-chrn-riemann-roch
+  prerequisites: [chern-class-chow, push-forward-of-cycles]

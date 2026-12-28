@@ -11,6 +11,9 @@ Let $A$ and $M$ be symmetric positive definite of order $n$. They are **spectral
 $$ c_1 \, x^{\mathsf T} M x \le x^{\mathsf T} A x \le c_2 \, x^{\mathsf T} M x \quad \text{for all } x \in \mathbb{R}^{n} . $$ {#eq:pcd-equivalence}
 :::
 
+::: lean def:pcd-spectral-equivalence
+:::
+
 For a single pair some constants always exist. The definition earns its name for a family $A_h$, $M_h$ indexed by the mesh width, when $c_1$ and $c_2$ do not depend on $h$.
 
 ::: theorem thm:pcd-equivalence (Equivalence bounds the condition number)
@@ -23,6 +26,9 @@ $$ \frac{x^{\mathsf T} A x}{x^{\mathsf T} M x} = \frac{y^{\mathsf T} \hat{A} y}{
 and $y$ runs over all nonzero vectors as $x$ does. The Rayleigh quotient of the symmetric $\hat{A}$ takes its least value $\lambda_{\min}(\hat{A})$ and its greatest value $\lambda_{\max}(\hat{A})$ at eigenvectors. So @eq:pcd-equivalence holds exactly when $c_1 \le \lambda_{\min}(\hat{A})$ and $\lambda_{\max}(\hat{A}) \le c_2$.
 :::
 
+::: lean thm:pcd-equivalence
+:::
+
 Example: let $A$ be $h^{2}$ times the 5-point matrix of $-\nabla \cdot (a \nabla u)$ with $a_{\min} \le a(x, y) \le a_{\max}$, with $a$ taken at the midpoint of each edge. Then $x^{\mathsf T} A x$ is a sum of terms $a_e (x_i - x_j)^{2}$ over the edges $e$, plus boundary terms $a_e x_i^{2}$. With $M$ the matrix for $a = 1$, every term compares, and $\kappa(M^{-1} A) \le a_{\max} / a_{\min}$ for every $h$. A fast solver for the Laplacian is then a preconditioner for every such $A$.
 
 Non-example: the incomplete factorizations of @sec:pcd-incomplete are not spectrally equivalent to $A$ uniformly in $h$. Their $\kappa$ grows as $h$ shrinks (@fig:pcd-kappa-h). Multigrid gives uniform constants, and C10 Numerical PDE builds it.
@@ -31,7 +37,7 @@ Non-example: the incomplete factorizations of @sec:pcd-incomplete are not spectr
 
 The cheapest preconditioner is a diagonal $M = D$. For PCG, $D^{-1/2} A D^{-1/2}$ plays the part of $\hat{A}$. When $D = \operatorname{diag}(A)$ this is the Jacobi scaling, and it gives a matrix with unit diagonal. On the model problem it changes nothing, since the diagonal is constant (@pit:itm-jacobi-constant). On a badly scaled matrix it can change everything. Van der Sluis proved that no other diagonal does much better [@vandersluis1969].
 
-::: theorem thm:pcd-van-der-sluis (Van der Sluis)
+::: theorem thm:pcd-van-der-sluis (Van der Sluis) {lean="none: the proof bounds the extreme eigenvalues of the scaled matrix by the number of nonzero entries in a row, and Mathlib has no minimax characterization of the eigenvalues"}
 Let $A$ be symmetric positive definite with at most $q$ nonzero entries in each row, and $D = \operatorname{diag}(A)$. Then
 $$ \kappa ( D^{-1/2} A D^{-1/2} ) \le q \min_{E} \kappa ( E A E ) , $$ {#eq:pcd-van-der-sluis}
 where $E$ runs over the positive diagonal matrices.

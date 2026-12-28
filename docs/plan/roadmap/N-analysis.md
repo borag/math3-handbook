@@ -20,7 +20,7 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N12 | Spectral Theory | graduate | | N8 | 413 |
 | N13 | Harmonic Analysis | graduate | | N8 | 475 |
 | N14 | Operator Algebras | graduate | | N12 | 450 |
-| N15 | Several Complex Variables | graduate | | N5, N7, G4 | 400 |
+| N15 | Several Complex Variables | graduate | | N5, N7, G4, A7, A10 | 522 |
 | N16 | Ergodic Theory | graduate | | N10, N7, P3 | 400 |
 | N17 | Calculus of Variations | graduate | | N11, C8 | 400 |
 | N18 | Nonlinear Dispersive and Wave Equations | research | | N22 | 450 |
@@ -28,8 +28,8 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N20 | Geometric Measure Theory | graduate | | N11, G4 | 530 |
 | N21 | Optimal Transport | research | | N17, P3, G8 | 400 |
 | N22 | Evolution Equations | graduate | | N11, N13 | 450 |
-| N23 | Special Functions, Asymptotics and Approximation | graduate | | N4, N8 | 577 |
-| N24 | Integral Equations | graduate | | N8 | 400 |
+| N23 | Special Functions, Asymptotics and Approximation | graduate | | N4, N8 | 685 |
+| N24 | Integral Equations | graduate | | N8 | 624 |
 | N25 | Differential and Difference Equations in the Complex Domain | graduate | | N23, N24, G5 | 400 |
 | N26 | Abstract Harmonic Analysis | graduate | | N14, G12 | 400 |
 | N27 | Smooth Dynamical Systems | graduate | | N16, G4 | 450 |
@@ -59,7 +59,7 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N51 | Amenability and Property (T) | research | | N26 | 350 |
 | N52 | Harmonic Measure and Rectifiability | research | | N20, N29 | 400 |
 
-Totals: 52 volumes, 22,115 pages; by level: undergraduate 10 volumes, 4,570 pages (year 1: 2 volumes, 1,050 pages; year 2: 3 volumes, 1,341 pages; year 3: 3 volumes, 1,329 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,495 pages; research 25 volumes, 10,050 pages.
+Totals: 52 volumes, 22,569 pages; by level: undergraduate 10 volumes, 4,570 pages (year 1: 2 volumes, 1,050 pages; year 2: 3 volumes, 1,341 pages; year 3: 3 volumes, 1,329 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,949 pages; research 25 volumes, 10,050 pages.
 
 ## Undergraduate
 
@@ -218,7 +218,7 @@ year: 3
 prereqs: [N6, A2]
 pages: 450
 msc: [46A, 46B, 46C, 47A]
-status: writing
+status: released
 ```
 
 **Why read it.** A differential or integral equation is a linear map between spaces of functions, so to solve it is to invert a linear map in infinite dimensions. Functional analysis tells you when that is possible. Its tools carry to PDE, quantum mechanics, probability and optimization.
@@ -242,7 +242,7 @@ year: 4
 prereqs: [N5, N7]
 pages: 400
 msc: [42A, 42B, 43A]
-status: writing
+status: released
 ```
 
 **Why read it.** Fourier analysis writes a function as a sum of waves. With it you solve the heat equation, evaluate ζ(2), prove Weyl's equidistribution theorem, understand why a sampled signal can be recovered, and meet the transform that the fast Fourier transform computes.
@@ -266,7 +266,7 @@ year: 4
 prereqs: [N4, N8]
 pages: 450
 msc: [35A, 35J, 35K, 35L, 35F]
-status: writing
+status: released
 ```
 
 **Why read it.** Heat, waves, electrostatics and traffic all obey partial differential equations, and each of the three model equations behaves in its own way: Laplace's equation smooths, the heat equation forgets, the wave equation carries signals at finite speed. This volume teaches the classical methods that solve them and the estimates that prove the solutions are unique.
@@ -315,7 +315,7 @@ level: graduate
 prereqs: [N9]
 pages: 500
 msc: [35J, 35B, 46E]
-status: writing
+status: released
 ```
 
 **Why read it.** Elliptic equations describe states of equilibrium, and their theory is the model for all regularity theory: you first find a weak solution in a Sobolev space, and then you prove that it is smooth. The methods of this volume return in geometry, probability and the calculus of variations.
@@ -340,7 +340,7 @@ level: graduate
 prereqs: [N8]
 pages: 413
 msc: [47A, 47B, 81Q, 35P]
-status: writing
+status: released
 ```
 
 **Why read it.** The operators of quantum mechanics and of PDE are unbounded, and the spectral theorem of N7 does not apply to them. This volume gives the spectral theorem for unbounded self-adjoint operators, the tests that show an operator is self-adjoint, and the methods that locate its spectrum.
@@ -365,7 +365,7 @@ level: graduate
 prereqs: [N8]
 pages: 475
 msc: [42B, 42A]
-status: writing
+status: released
 ```
 
 **Why read it.** Many estimates in PDE, geometry and number theory reduce to bounds for a few operators: maximal functions, singular integrals and Fourier multipliers. This volume proves those bounds and introduces the restriction and Kakeya problems, where the field is now most active.
@@ -412,10 +412,10 @@ code: N15
 title: Several Complex Variables
 slug: several-complex-variables
 level: graduate
-prereqs: [N5, N7, G4]
-pages: 400
-msc: [32A, 32D, 32E, 32T, 32W]
-status: planned
+prereqs: [N5, N7, G4, A7, A10]
+pages: 522
+msc: [32A, 32B, 32C, 32D, 32E, 32T, 32U, 32W]
+status: released
 ```
 
 **Why read it.** In two or more complex variables, new things happen: a function holomorphic on a shell extends to the whole ball, and only special domains carry functions that cannot extend. This volume explains which domains these are and gives the L^2 method for the ∂̄-equation, a main tool of complex geometry.
@@ -440,7 +440,7 @@ level: graduate
 prereqs: [N10, N7, P3]
 pages: 400
 msc: [37A, 28D]
-status: writing
+status: released
 ```
 
 **Why read it.** Ergodic theory studies the statistics of orbits: how much time a typical orbit spends in a given set. Its theorems give a law of large numbers for dynamics, and its methods prove results in number theory and combinatorics, such as Szemerédi's theorem on arithmetic progressions.
@@ -515,7 +515,7 @@ level: graduate
 prereqs: [N11, G4]
 pages: 530
 msc: [28A, 26B, 49Q]
-status: writing
+status: released
 ```
 
 **Why read it.** To find a surface of least area with a given boundary, you must allow surfaces with singularities, and you need a theory of k-dimensional area for rough sets. Geometric measure theory gives it, and it proves that minimizers are smooth except on a small set.
@@ -563,9 +563,9 @@ title: Special Functions, Asymptotics and Approximation
 slug: special-functions-asymptotics-approximation
 level: graduate
 prereqs: [N4, N8]
-pages: 577
+pages: 685
 msc: [33B, 33C, 40E, 40G, 41A, 44A, 42C]
-status: writing
+status: released
 ```
 
 **Why read it.** Physics and number theory need concrete functions and concrete numbers: the gamma function, Bessel functions, orthogonal polynomials, the size of a sum or an integral as a parameter grows. This volume gives the classical methods that compute them: summation and Tauberian theorems, asymptotic expansions, integral transforms and best approximation by polynomials.
@@ -588,9 +588,9 @@ title: Integral Equations
 slug: integral-equations
 level: graduate
 prereqs: [N8]
-pages: 400
+pages: 624
 msc: [45B, 45D, 45E, 47B, 47A, 30E]
-status: planned
+status: writing
 ```
 
 **Why read it.** An integral equation states a problem in the form that a computer can solve well, and boundary value problems become integral equations on the boundary. This volume gives the Fredholm and Volterra theories, the singular integral equations of complex analysis, and the index theory of Toeplitz and Wiener-Hopf operators.

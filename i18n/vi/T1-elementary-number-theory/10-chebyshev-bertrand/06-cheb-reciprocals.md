@@ -1,7 +1,7 @@
 ---
 title: Tổng các nghịch đảo của các số nguyên tố
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/06-cheb-reciprocals.md
-source_hash: "f1fa22c7"
+source_hash: "d01b27a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$
 \log \log x < \log P(x) = \sum_{p \leq x} -\log\Big(1 - \frac1p\Big) \leq \sum_{p \leq x} \frac1p + \sum_{p \leq x} \frac{1}{p^2} .
 $$
 Tổng cuối nhỏ hơn $\sum_{n \geq 2} \frac{1}{n(n - 1)} = 1$, điều này chứng minh cận.
+:::
+
+::: lean prop:cheb-reciprocals
 :::
 
 @fig:cheb-reciprocals so sánh tổng với $\log \log x$. Hiệu số ổn định nhanh. Nó bằng $0.342$ tại $x = 10$, $0.276$ tại $x = 100$ và $0.2615$ tại $x = 10^6$.

@@ -1,7 +1,7 @@
 ---
 title: Phép khử
 source: content/A1-linear-algebra/02-systems/02-elimination.md
-source_hash: "3ff4f646"
+source_hash: "47f3c0ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Khi khử, các tên $x$, $y$, $z$ chỉ đi theo cho có; các con số mới l
 **Ma trận mở rộng** của hệ phương trình tuyến tính $A\mathbf{x} = \mathbf{b}$ gồm $m$ phương trình và $n$ ẩn là ma trận $[A \mid \mathbf{b}]$ cỡ $m \times (n + 1)$ có $n$ cột đầu là các cột của $A$ và cột cuối là $\mathbf{b}$.
 :::
 
+::: lean def:augmented-matrix
+:::
+
 Hàng $i$ của $[A \mid \mathbf{b}]$ là phương trình thứ $i$ của hệ, viết thành một danh sách $n + 1$ số. Ma trận mở rộng của @eq:three-by-three là
 
 $$ [A \mid \mathbf{b}] = \left[\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 2 & 1 & -1 & 1 \\ 1 & -1 & 2 & 5 \end{array}\right]. $$
@@ -42,12 +45,18 @@ Có ba cách biến đổi phương trình không bao giờ làm thay đổi t�
 Một **phép biến đổi hàng** trên một ma trận là một trong ba thao tác: đổi chỗ hai hàng; nhân một hàng với một số khác không; cộng một bội của một hàng vào một hàng khác.
 :::
 
+::: lean def:row-operation
+:::
+
 Ta viết $R_i$ cho hàng $i$. Khi đó ba loại phép biến đổi là $R_i \leftrightarrow R_j$ (đổi chỗ hàng $i$ và hàng $j$), $R_i \to cR_i$ với $c \neq 0$ (nhân hàng $i$ với $c$), và $R_i \to R_i + cR_j$ với $i \neq j$ (cộng $c$ lần hàng $j$ vào hàng $i$). Ở loại cuối, chỉ hàng $i$ thay đổi; hàng $j$ giữ nguyên. Khi $c$ âm, ta viết $R_i \to R_i - 3R_j$ thay cho $R_i \to R_i + (-3)R_j$.
 
 Mỗi phép biến đổi hàng có thể được hoàn tác bằng một phép biến đổi hàng cùng loại. Một phép đổi chỗ được hoàn tác bằng chính phép đổi chỗ đó. Nhân hàng $i$ với $c$ được hoàn tác bằng cách nhân nó với $1/c$, số này tồn tại vì $c \neq 0$. Cộng $c$ lần hàng $j$ vào hàng $i$ được hoàn tác bằng cách cộng $-c$ lần hàng $j$ vào hàng $i$, vì hàng $j$ không thay đổi. Đó là lý do mỗi thao tác trong ba thao tác trên được phép, và vì sao “nhân một hàng với 0” không nằm trong số đó: nó không hoàn tác được.
 
 ::: definition def:row-equivalent (Ma trận tương đương hàng)
 Hai ma trận $A$ và $B$ cùng cỡ là **tương đương hàng** nếu có một dãy hữu hạn các phép biến đổi hàng biến $A$ thành $B$. Ta viết $A \sim B$.
+:::
+
+::: lean def:row-equivalent
 :::
 
 Vì mỗi bước đều hoàn tác được nên $A \sim B$ kéo theo $B \sim A$: thực hiện các bước ngược theo thứ tự ngược lại. Ngoài ra $A \sim A$ (dãy rỗng), và $A \sim B$ cùng với $B \sim C$ cho $A \sim C$. Bây giờ ta có thể phát biểu sự kiện làm cho phép khử đúng đắn.
@@ -134,7 +143,7 @@ Mũi tên thứ nhất là $R_2 \to 3R_2 - 2R_1$ và $R_3 \to 3R_3 - R_1$; chẳ
 ::: lean thm:row-operations-preserve
 :::
 
-Đây là phát biểu hình thức đầu tiên của tập sách. Khung trên trình bày định lý đúng như nó được phát biểu và chứng minh trong math3-lean, thư viện Lean đi kèm cuốn sách này; phụ lục “Cách đọc Lean” giải thích cách đọc nó. Bạn có thể bỏ qua mọi khung Lean: phần văn bản không bao giờ phụ thuộc vào chúng.
+Khung trên trình bày định lý đúng như nó được phát biểu và chứng minh trong math3-lean, thư viện Lean đi kèm cuốn sách này; F1, Mục 1.6 giải thích các phần của một phát biểu như vậy. Bạn có thể bỏ qua mọi khung Lean: phần văn bản không bao giờ phụ thuộc vào chúng.
 
 ::: pitfall pit:right-side
 Một phép biến đổi hàng tác động lên cả hàng, kể cả vế phải. Từ $x - 2y = 1$ và $3x + 2y = 11$, bước $R_2 \to R_2 - 3R_1$ cho $8y = 8$. Nếu quên cột cuối, bạn sẽ được $8y = 11$ và đáp số sai $y = 11/8$.

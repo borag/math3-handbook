@@ -35,7 +35,7 @@ After the loop the upper triangle of $A$ holds $R$, and the part below the diago
 Householder QR of a $6 \times 4$ matrix. Each panel shows the matrix after one more reflection. The entries that the reflection changed are shaded (accent), the zeros it made are open and marked 0, the zeros made earlier are open, and the entries it did not touch are grey. Reflection $k$ changes rows $k$ to 6 of columns $k$ to 4.
 :::
 
-::: proposition prop:qrl-householder-cost (Cost of Householder QR)
+::: proposition prop:qrl-householder-cost (Cost of Householder QR) {lean="none: a count of flops to leading order, and the book has no model of the cost of an algorithm in Lean"}
 Householder QR of an $m \times n$ matrix, $m \ge n$, takes $2 m n^{2} - \tfrac{2}{3} n^{3}$ flops to leading order. Forming the first $n$ columns of $Q$ from the stored vectors takes another $2 m n^{2} - \tfrac{2}{3} n^{3}$ flops.
 :::
 
@@ -55,6 +55,9 @@ Each reflection is a level 2 operation, with 4 flops for each entry it reads, an
 Let $Q = H_1 H_2 \cdots H_b$ be a product of Householder reflections $H_k = I - \beta_k v_k v_k^{\mathsf T}$ of order $m$. A **WY representation** of $Q$ is a pair of $m \times b$ matrices $W$ and $Y$ with $Q = I - W Y^{\mathsf T}$. The compact WY form is $Q = I - Y T Y^{\mathsf T}$ with $Y = [v_1 \; \cdots \; v_b]$ and $T$ upper triangular of order $b$.
 :::
 
+::: lean def:qrl-wy
+:::
+
 ::: proposition prop:qrl-wy (The compact WY form)
 Let $Y_1 = [v_1]$ and $T_1 = [\beta_1]$. For $k = 2, \dots, b$ let $Y_k = [Y_{k - 1} \; v_k]$ and
 $$ T_k = \begin{pmatrix} T_{k - 1} & -\beta_k T_{k - 1} Y_{k - 1}^{\mathsf T} v_k \\ 0 & \beta_k \end{pmatrix} . $$ {#eq:qrl-wy}
@@ -67,6 +70,9 @@ $$ Q_{k - 1} H_k = (I - Y T Y^{\mathsf T})(I - \beta_k v_k v_k^{\mathsf T}) = I 
 Put $z = -\beta_k T Y^{\mathsf T} v_k$. The block product
 $$ \begin{pmatrix} Y & v_k \end{pmatrix} \begin{pmatrix} T & z \\ 0 & \beta_k \end{pmatrix} \begin{pmatrix} Y^{\mathsf T} \\ v_k^{\mathsf T} \end{pmatrix} = Y T Y^{\mathsf T} + Y z v_k^{\mathsf T} + \beta_k v_k v_k^{\mathsf T} $$
 has $Y z v_k^{\mathsf T} = -\beta_k Y T Y^{\mathsf T} v_k v_k^{\mathsf T}$. So $I$ minus this product is $Q_{k - 1} H_k$. The zero pattern of $Y_b$ is that of its columns.
+:::
+
+::: lean prop:qrl-wy
 :::
 
 To apply $Q^{\mathsf T} = I - Y T^{\mathsf T} Y^{\mathsf T}$ to the trailing block $C$ of size $m \times p$, compute $Y^{\mathsf T} C$, then $T^{\mathsf T}$ times the result, then $C - Y(\cdot)$. These are three matrix products with about $4 m b p$ flops, the count of $b$ separate reflections. Blocked QR in LAPACK factors a panel of $b$ columns, builds $T$ by @eq:qrl-wy, and updates the rest by these products. For $b = 4$ reflections of order 12, $Y$ and $T$ hold $38 + 10 = 48$ numbers in place of the 144 entries of $Q$.

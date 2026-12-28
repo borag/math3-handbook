@@ -48,7 +48,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. Each section opens with data or a simulation, and then gives the definitions, the theorems with full proofs, and worked examples. A long proof starts with its plan in numbered steps. A theorem that the book states without proof says so and names a source.
 5. Programs. Each chapter has a package in the language Go, in the folder `examples/P4` of the source of the book, with tests that check its numbers. Each chapter also has 10 figures, each drawn by a program in the folder `figs/P4`.
-6. Boxes with the name "In Lean". Lean is a computer program that checks every step of a proof, and F1, Chapter 12 teaches how to read it. The box gives the name of a theorem in Lean and its statement as Lean reads it. You can skip these boxes.
+6. Boxes with the name "In Lean". Lean is a computer program that checks every step of a proof, and F1 teaches how to read it, from Section 1.6 on. The box gives the name of a theorem in Lean and its statement as Lean reads it. You can skip these boxes.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.
@@ -56,7 +56,7 @@ Each chapter has the same parts.
 
 A few theorems are stated without proof, because their proofs need more than this book can hold. De Finetti's theorem in Chapter 1 and the theorem of Bayer and Diaconis on the riffle shuffle in Chapter 4 are among them. So are the formula of Lévy and Khintchine in Chapter 5, Blackwell's theorem for laws that are not arithmetic in Chapter 7, and the limit of the size of a large outbreak in Chapter 8. The text marks each of them, says where to find its proof, and checks it on an example or a simulation.
 
-The Lean library Mathlib has Kolmogorov's extension theorem, the Ionescu-Tulcea theorem, and invariant, reversible and irreducible kernels. It has filtrations, stopping times and martingales in discrete time, total variation, Prokhorov's theorem in both directions, and Gaussian processes. It also has Brownian motion as a property of a process. It has no ergodic theorem for chains, no mixing times, no point processes, no renewal theory and no branching processes. It also has no existence theorem for Brownian motion and no Donsker theorem, so these results have no Lean proof yet.
+The Lean library Mathlib has Kolmogorov's extension theorem, the Ionescu-Tulcea theorem, and invariant, reversible and irreducible kernels. It has filtrations, stopping times and martingales in discrete time, total variation, Prokhorov's theorem in both directions, and Gaussian processes. It also has Brownian motion as a property of a process. It has no ergodic theorem for chains, no mixing times, no point processes, no renewal theory and no branching processes. It also has no existence theorem for Brownian motion and no Donsker theorem.
 
 ## How to read
 

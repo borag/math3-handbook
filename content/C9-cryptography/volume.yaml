@@ -3,7 +3,7 @@ title: Cryptography
 slug: cryptography
 level: undergraduate
 year: 4
-budget: 400
+budget: 518
 prerequisites: [T4, P1]
 lean_lib: C9
 chapters:
@@ -11,7 +11,7 @@ chapters:
   - 02-pseudorandomness
   - 03-symmetric-encryption
   - 04-hash-functions
-  - 05-rsa
+  - 05-rsa-encryption
   - 06-discrete-logarithms
   - 07-elliptic-curves
   - 08-digital-signatures

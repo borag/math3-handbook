@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N12-spectral-theory/05-stone-theorem/exercises.md
-source_hash: "495f700c"
+source_hash: "30ee477f"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Chứng minh rằng số $\delta_n$ của @eq:ston-euler thỏa mãn $\delta_n \
 :::
 
 ::: exercise exr:ston-strang-order {level=3}
-Cho $A$ và $B$ bị chặn và tự liên hợp, $S(\tau) = e^{i\tau A/2} e^{i\tau B} e^{i\tau A/2}$ và $V(\tau) = e^{i\tau(A + B)}$. Chứng minh rằng $S(\tau) - V(\tau) = O(\tau^3)$, bằng cách khai triển tới các số hạng bậc $\tau^2$ và chặn phần còn lại bằng các đuôi của chuỗi lũy thừa. Suy ra rằng $\lVert S(t/n)^n - V(t) \rVert \le C t^3 / n^2$ với $|t| \le 1$, trong đó $C$ phụ thuộc vào $\lVert A \rVert + \lVert B \rVert$. Giải thích vì sao $S(\tau) S(-\tau) = I$ làm cho $\log S(\tau)$ là một hàm lẻ của $\tau$ khi $\tau$ nhỏ, nên không có số hạng bậc $\tau^4$ nào xuất hiện trong đó.
+Cho $A$ và $B$ bị chặn và tự liên hợp, $S(\tau) = e^{i\tau A/2} e^{i\tau B} e^{i\tau A/2}$ và $V(\tau) = e^{i\tau(A + B)}$. Chứng minh rằng $S(\tau) - V(\tau) = O(\tau^3)$, bằng cách khai triển tới các số hạng bậc $\tau^2$ và chặn phần còn lại bằng các đuôi của chuỗi lũy thừa. Suy ra rằng $\lVert S(t/n)^n - V(t) \rVert \le C |t|^3 / n^2$ với $|t| \le 1$, trong đó $C$ phụ thuộc vào $\lVert A \rVert + \lVert B \rVert$. Giải thích vì sao $S(\tau) S(-\tau) = I$ làm cho $\log S(\tau)$ là một hàm lẻ của $\tau$ khi $\tau$ nhỏ, nên không có số hạng bậc $\tau^4$ nào xuất hiện trong đó.
 :::
 
 ::: exercise exr:ston-stone-announcement {level=4 source=stone1932b}
@@ -75,7 +75,7 @@ So sánh với chứng minh của @thm:ston-stone: mỗi con đường dùng tí
 
 ::: exercise exr:ston-ruelle {level=4 source=ruelle1969}
 Cho $H$ tự liên hợp trong $L^2(\mathbb{R}^n)$, cho $\chi_R$ là hàm chỉ thị của $\{ |x| \le R \}$, và giả sử $\chi_R (H + i)^{-1}$ compact với mọi $R$. Ruelle đặc trưng hai không gian con phổ bằng chuyển động của các trạng thái của chúng [@ruelle1969]. Chứng minh rằng
-$$ \mathcal{H}_c = \Big\{ x : \lim_{T \to \infty} \frac1T \int_0^T \lVert \chi_R e^{-itH} x \rVert^2 \, dt = 0 \text{ với mọi } R \Big\} , \qquad \mathcal{H}_{pp} = \Big\{ x : \lim_{R \to \infty} \sup_{t} \lVert (1 - \chi_R) e^{-itH} x \rVert = 0 \Big\} . $$
+$$ \begin{gathered} \mathcal{H}_c = \Big\{ x : \lim_{T \to \infty} \frac1T \int_0^T \lVert \chi_R e^{-itH} x \rVert^2 \, dt = 0 \text{ với mọi } R \Big\} , \\ \mathcal{H}_{pp} = \Big\{ x : \lim_{R \to \infty} \sup_{t} \lVert (1 - \chi_R) e^{-itH} x \rVert = 0 \Big\} . \end{gathered} $$
 Với $\subset$, lập luận như trong @ex:ston-sech-well và dùng @exr:ston-rage-pp. Với $\supset$, viết $x = x_{pp} + x_c$ và chứng minh rằng điều kiện trên $x$ chuyển sang $x_{pp}$ hoặc sang $x_c$.
 :::
 

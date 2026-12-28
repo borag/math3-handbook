@@ -535,8 +535,8 @@
     vi: số Bernoulli
     tr: Bernoulli sayıları
   forms:
-    en: [Bernoulli number, Bernoulli polynomials]
-    vi: [các số Bernoulli, đa thức Bernoulli, các đa thức Bernoulli]
+    en: [Bernoulli number]
+    vi: [các số Bernoulli]
     tr: [Bernoulli sayısı, Bernoulli polinomları]
   home: C1/06-quadrature/04-qdr-euler-maclaurin
   prerequisites: [taylor-polynomial]
@@ -5950,6 +5950,801 @@
     en: [semantically secure]
   home: C9/01-security-definitions/06-secd-reductions
   prerequisites: [security-reduction, efficient-adversary, negligible-function]
+- id: secure-pseudorandom-generator
+  term:
+    en: secure pseudorandom generator
+    vi: bộ sinh giả ngẫu nhiên an toàn
+  forms:
+    en: [secure pseudorandom generators]
+  home: C9/02-pseudorandomness/01-owfn-opening
+  prerequisites: [computational-indistinguishability, distinguisher, pseudorandom-generator]
+- id: one-way-function
+  term:
+    en: one-way function
+    vi: hàm một chiều
+  forms:
+    en: [one-way functions]
+  home: C9/02-pseudorandomness/02-owfn-one-way
+  prerequisites: [security-game, efficient-adversary, negligible-function]
+- id: one-way-permutation
+  term:
+    en: one-way permutation
+    vi: hoán vị một chiều
+  forms:
+    en: [one-way permutations]
+  home: C9/02-pseudorandomness/02-owfn-one-way
+  prerequisites: [one-way-function, permutation]
+- id: hard-core-bit
+  term:
+    en: hard-core bit
+    vi: bit lõi cứng
+  forms:
+    en: [hard-core bits]
+  home: C9/02-pseudorandomness/03-owfn-hard-core
+  prerequisites: [one-way-function, adversary-advantage]
+- id: next-bit-test
+  term:
+    en: next-bit test
+    vi: phép thử bit kế tiếp
+  home: C9/02-pseudorandomness/05-owfn-next-bit
+  prerequisites: [secure-pseudorandom-generator, hybrid-argument]
+- id: blum-blum-shub-generator
+  term:
+    en: Blum-Blum-Shub generator
+    vi: bộ sinh Blum-Blum-Shub
+  home: C9/02-pseudorandomness/05-owfn-next-bit
+  prerequisites: [secure-pseudorandom-generator, quadratic-residue, jacobi-symbol]
+- id: pseudorandom-function
+  term:
+    en: pseudorandom function
+    vi: hàm giả ngẫu nhiên
+  forms:
+    en: [pseudorandom functions]
+  home: C9/02-pseudorandomness/06-owfn-functions
+  prerequisites: [secure-pseudorandom-generator, distinguisher]
+- id: ggm-tree
+  term:
+    en: GGM tree
+    vi: cây GGM
+  home: C9/02-pseudorandomness/06-owfn-functions
+  prerequisites: [secure-pseudorandom-generator, pseudorandom-function]
+- id: pseudorandom-permutation
+  term:
+    en: pseudorandom permutation
+    vi: hoán vị giả ngẫu nhiên
+  forms:
+    en: [pseudorandom permutations, strong pseudorandom permutation]
+  home: C9/02-pseudorandomness/07-owfn-permutations
+  prerequisites: [pseudorandom-function, permutation]
+- id: prp-prf-switching
+  term:
+    en: switching lemma for permutations
+    vi: bổ đề chuyển đổi cho hoán vị
+  forms:
+    en: [switching lemma]
+  home: C9/02-pseudorandomness/07-owfn-permutations
+  prerequisites: [pseudorandom-permutation, pseudorandom-function]
+- id: feistel-network
+  term:
+    en: Feistel network
+    vi: mạng Feistel
+  forms:
+    en: [Feistel networks]
+  home: C9/02-pseudorandomness/07-owfn-permutations
+  prerequisites: [pseudorandom-permutation]
+- id: digital-signature
+  term:
+    en: digital signature
+    vi: chữ ký số
+  forms:
+    en: [digital signatures, signature scheme, signature schemes]
+  home: C9/08-digital-signatures/01-dsig-opening
+  prerequisites: [security-game, hash-function]
+- id: lamport-signature
+  term:
+    en: Lamport signature
+    vi: chữ ký Lamport
+  forms:
+    en: [Lamport signatures, one-time signature, one-time signatures]
+  home: C9/08-digital-signatures/02-dsig-one-time
+  prerequisites: [digital-signature, hash-function]
+- id: winternitz-signature
+  term:
+    en: Winternitz signature
+    vi: chữ ký Winternitz
+  forms:
+    en: [Winternitz signatures]
+  home: C9/08-digital-signatures/02-dsig-one-time
+  prerequisites: [lamport-signature]
+- id: full-domain-hash
+  term:
+    en: full-domain hash
+    vi: băm toàn miền
+  home: C9/08-digital-signatures/03-dsig-fdh
+  prerequisites: [digital-signature, rsa, hash-function]
+- id: identification-scheme
+  term:
+    en: identification scheme
+    vi: lược đồ định danh
+  forms:
+    en: [identification schemes]
+  home: C9/08-digital-signatures/04-dsig-schnorr
+  prerequisites: [security-game, discrete-logarithm]
+- id: schnorr-signature
+  term:
+    en: Schnorr signature
+    vi: chữ ký Schnorr
+  forms:
+    en: [Schnorr signatures]
+  home: C9/08-digital-signatures/05-dsig-forking
+  prerequisites: [identification-scheme, digital-signature, hash-function]
+- id: forking-lemma
+  term:
+    en: forking lemma
+    vi: bổ đề rẽ nhánh
+  home: C9/08-digital-signatures/05-dsig-forking
+  prerequisites: [schnorr-signature]
+- id: eddsa
+  term:
+    en: EdDSA
+    vi: chữ ký EdDSA
+  home: C9/08-digital-signatures/06-dsig-dsa
+  prerequisites: [schnorr-signature, elliptic-curve, hash-function]
+- id: bls-signature
+  term:
+    en: BLS signature
+    vi: chữ ký BLS
+  forms:
+    en: [BLS signatures]
+  home: C9/08-digital-signatures/07-dsig-bls
+  prerequisites: [digital-signature, weil-pairing, diffie-hellman]
+- id: aggregate-signature
+  term:
+    en: aggregate signature
+    vi: chữ ký gộp
+  forms:
+    en: [aggregate signatures]
+  home: C9/08-digital-signatures/07-dsig-bls
+  prerequisites: [bls-signature]
+- id: public-key-certificate
+  term:
+    en: public-key certificate
+    vi: chứng chỉ khóa công khai
+  forms:
+    en: [public-key certificates]
+  home: C9/08-digital-signatures/08-dsig-certificates
+  prerequisites: [digital-signature]
+- id: forward-secrecy
+  term:
+    en: forward secrecy
+    vi: bí mật chuyển tiếp
+  home: C9/08-digital-signatures/08-dsig-certificates
+  prerequisites: [diffie-hellman, public-key-certificate, security-game]
+- id: stream-cipher
+  term:
+    en: stream cipher
+    vi: mã dòng
+  forms:
+    en: [stream ciphers]
+  home: C9/03-symmetric-encryption/01-symc-opening
+  prerequisites: [one-time-pad]
+- id: nonce
+  term:
+    en: nonce
+    vi: số dùng một lần
+  forms:
+    en: [nonces]
+  home: C9/03-symmetric-encryption/01-symc-opening
+  prerequisites: [stream-cipher]
+- id: chosen-plaintext-security
+  term:
+    en: chosen-plaintext security
+    vi: độ an toàn trước tấn công chọn bản rõ
+  forms:
+    en: [CPA security, CPA-secure]
+  home: C9/03-symmetric-encryption/02-symc-cpa
+  prerequisites: [security-game, negligible-function, efficient-adversary]
+- id: block-cipher
+  term:
+    en: block cipher
+    vi: mã khối
+  forms:
+    en: [block ciphers]
+  home: C9/03-symmetric-encryption/03-symc-aes
+  prerequisites: [distinguisher]
+- id: aes-cipher
+  term:
+    en: AES
+    vi: AES
+  forms:
+    en: [Advanced Encryption Standard, AES-128]
+  home: C9/03-symmetric-encryption/03-symc-aes
+  prerequisites: [block-cipher, finite-field]
+- id: s-box
+  term:
+    en: S-box
+    vi: hộp S
+  forms:
+    en: [S-boxes, substitution box]
+  home: C9/03-symmetric-encryption/03-symc-aes
+  prerequisites: [block-cipher, finite-field]
+- id: branch-number
+  term:
+    en: branch number
+    vi: số nhánh
+  forms:
+    en: [branch numbers]
+  home: C9/03-symmetric-encryption/03-symc-aes
+  prerequisites: [aes-cipher]
+- id: cipher-block-chaining
+  term:
+    en: cipher block chaining
+    vi: chế độ xích các khối mã
+  forms:
+    en: [CBC mode, CBC]
+  home: C9/03-symmetric-encryption/04-symc-modes
+  prerequisites: [block-cipher, chosen-plaintext-security]
+- id: counter-mode
+  term:
+    en: counter mode
+    vi: chế độ bộ đếm
+  forms:
+    en: [CTR mode]
+  home: C9/03-symmetric-encryption/04-symc-modes
+  prerequisites: [block-cipher, nonce, chosen-plaintext-security]
+- id: chosen-ciphertext-security
+  term:
+    en: chosen-ciphertext security
+    vi: độ an toàn trước tấn công chọn bản mã
+  forms:
+    en: [CCA security, CCA-secure]
+  home: C9/03-symmetric-encryption/05-symc-cca
+  prerequisites: [chosen-plaintext-security]
+- id: padding-oracle-attack
+  term:
+    en: padding oracle attack
+    vi: tấn công dùng máy kiểm tra phần đệm
+  forms:
+    en: [padding oracle attacks]
+  home: C9/03-symmetric-encryption/05-symc-cca
+  prerequisites: [cipher-block-chaining, chosen-ciphertext-security]
+- id: meet-in-the-middle-attack
+  term:
+    en: meet-in-the-middle attack
+    vi: tấn công gặp nhau ở giữa
+  forms:
+    en: [meet-in-the-middle attacks, meet in the middle]
+  home: C9/03-symmetric-encryption/06-symc-search
+  prerequisites: [block-cipher]
+- id: differential-cryptanalysis
+  term:
+    en: differential cryptanalysis
+    vi: thám mã vi sai
+  forms:
+    en: [differential attack, differential attacks]
+  home: C9/03-symmetric-encryption/07-symc-differential
+  prerequisites: [block-cipher, s-box]
+# Chapter 4
+- id: message-authentication-code
+  term:
+    en: message authentication code
+    vi: mã xác thực thông điệp
+  forms:
+    en: [message authentication codes, MAC]
+  home: C9/04-hash-functions/01-hmsg-opening
+  prerequisites: [symmetric-cipher, efficient-adversary]
+- id: existential-unforgeability
+  term:
+    en: unforgeability under chosen messages
+    vi: tính không thể giả mạo dưới thông điệp được chọn
+  forms:
+    en: [existentially unforgeable, strongly unforgeable]
+  home: C9/04-hash-functions/01-hmsg-opening
+  prerequisites: [message-authentication-code, security-game, negligible-function]
+- id: polynomial-mac
+  term:
+    en: polynomial authentication code
+    vi: mã xác thực đa thức
+  forms:
+    en: [polynomial authentication codes]
+  home: C9/04-hash-functions/02-hmsg-carter-wegman
+  prerequisites: [finite-field, one-time-pad]
+- id: collision-resistance
+  term:
+    en: collision resistance
+    vi: tính kháng va chạm
+  forms:
+    en: [collision-resistant hash function, collision-resistant hash functions, collision-resistant]
+  home: C9/04-hash-functions/03-hmsg-collisions
+  prerequisites: [security-game, efficient-adversary, negligible-function]
+- id: birthday-attack
+  term:
+    en: birthday attack
+    vi: tấn công ngày sinh
+  forms:
+    en: [birthday attacks]
+  home: C9/04-hash-functions/03-hmsg-collisions
+  prerequisites: [collision-resistance, expectation]
+- id: merkle-damgard-construction
+  term:
+    en: Merkle-Damgård construction
+    vi: cấu trúc Merkle-Damgård
+  home: C9/04-hash-functions/04-hmsg-merkle-damgard
+  prerequisites: [collision-resistance]
+- id: length-extension-attack
+  term:
+    en: length extension attack
+    vi: tấn công mở rộng độ dài
+  forms:
+    en: [length extension attacks, length extension]
+  home: C9/04-hash-functions/04-hmsg-merkle-damgard
+  prerequisites: [merkle-damgard-construction, message-authentication-code]
+- id: hmac-code
+  term:
+    en: HMAC
+    vi: HMAC
+  home: C9/04-hash-functions/05-hmsg-hmac-sponge
+  prerequisites: [merkle-damgard-construction, message-authentication-code]
+- id: sponge-construction
+  term:
+    en: sponge construction
+    vi: cấu trúc bọt biển
+  forms:
+    en: [sponge, sponges]
+  home: C9/04-hash-functions/05-hmsg-hmac-sponge
+  prerequisites: [collision-resistance]
+- id: merkle-tree
+  term:
+    en: Merkle tree
+    vi: cây Merkle
+  forms:
+    en: [Merkle trees]
+  home: C9/04-hash-functions/06-hmsg-merkle-tree
+  prerequisites: [collision-resistance, rooted-tree]
+- id: random-oracle-model
+  term:
+    en: random oracle model
+    vi: mô hình tiên tri ngẫu nhiên
+  home: C9/04-hash-functions/07-hmsg-random-oracle
+  prerequisites: [security-reduction, collision-resistance]
+- id: authenticated-encryption
+  term:
+    en: authenticated encryption
+    vi: mã hóa có xác thực
+  home: C9/04-hash-functions/08-hmsg-authenticated
+  prerequisites: [existential-unforgeability, semantic-security]
+# Chapter 5
+- id: public-key-encryption
+  term:
+    en: public-key encryption scheme
+    vi: hệ mã hóa khóa công khai
+  forms:
+    en: [public-key encryption, public-key encryption schemes]
+  home: C9/05-rsa-encryption/01-rsac-opening
+  prerequisites: [public-key, symmetric-cipher, security-game]
+- id: key-encapsulation-mechanism
+  term:
+    en: key encapsulation mechanism
+    vi: cơ chế đóng gói khóa
+  forms:
+    en: [KEM, key encapsulation mechanisms]
+  home: C9/05-rsa-encryption/02-rsac-hybrid
+  prerequisites: [public-key-encryption]
+- id: hybrid-encryption
+  term:
+    en: hybrid encryption
+    vi: mã hóa lai
+  forms:
+    en: [hybrid scheme, hybrid schemes]
+  home: C9/05-rsa-encryption/02-rsac-hybrid
+  prerequisites: [key-encapsulation-mechanism, symmetric-cipher]
+- id: trapdoor-permutation
+  term:
+    en: trapdoor permutation
+    vi: hoán vị cửa sập
+  forms:
+    en: [trapdoor permutations]
+  home: C9/05-rsa-encryption/03-rsac-assumption
+  prerequisites: [efficient-adversary, negligible-function]
+- id: rsa-problem
+  term:
+    en: RSA problem
+    vi: bài toán RSA
+  forms:
+    en: [RSA assumption]
+  home: C9/05-rsa-encryption/03-rsac-assumption
+  prerequisites: [rsa, trapdoor-permutation, carmichael-function]
+- id: wiener-attack
+  term:
+    en: Wiener's attack
+    vi: tấn công Wiener
+  home: C9/05-rsa-encryption/05-rsac-small-exponents
+  prerequisites: [rsa, cf-convergent]
+- id: oaep-padding
+  term:
+    en: OAEP
+    vi: OAEP
+  forms:
+    en: [optimal asymmetric encryption padding]
+    vi: [phần đệm mã hóa bất đối xứng tối ưu]
+  home: C9/05-rsa-encryption/06-rsac-padding
+  prerequisites: [rsa-problem, public-key-encryption, random-oracle-model]
+- id: rabin-cryptosystem
+  term:
+    en: Rabin cryptosystem
+    vi: hệ mật Rabin
+  home: C9/05-rsa-encryption/07-rsac-rabin
+  prerequisites: [quadratic-residue, chinese-remainder-theorem, public-key-encryption]
+- id: goldwasser-micali-cryptosystem
+  term:
+    en: Goldwasser-Micali cryptosystem
+    vi: hệ mật Goldwasser-Micali
+  forms:
+    en: [Goldwasser-Micali scheme]
+  home: C9/05-rsa-encryption/07-rsac-rabin
+  prerequisites: [jacobi-symbol, quadratic-residue, public-key-encryption]
+- id: quadratic-residuosity-assumption
+  term:
+    en: quadratic residuosity assumption
+    vi: giả thiết thặng dư bậc hai
+  home: C9/05-rsa-encryption/07-rsac-rabin
+  prerequisites: [jacobi-symbol, quadratic-residue, negligible-function]
+- id: quadratic-sieve
+  term:
+    en: quadratic sieve
+    vi: sàng bậc hai
+  home: C9/05-rsa-encryption/08-rsac-factoring
+  prerequisites: [smooth-number, chinese-remainder-theorem]
+# Chapter 10
+- id: euclidean-lattice-dual
+  term:
+    en: dual of a Euclidean lattice
+    vi: đối ngẫu của một dàn Euclid
+  home: C9/10-learning-with-errors/01-latw-opening
+  prerequisites: [basis, dot-product]
+- id: shortest-vector-problem
+  term:
+    en: shortest vector problem
+    vi: bài toán vectơ ngắn nhất
+  forms:
+    en: [SVP]
+  home: C9/10-learning-with-errors/02-latw-minkowski
+  prerequisites: [basis, dot-product]
+- id: closest-vector-problem
+  term:
+    en: closest vector problem
+    vi: bài toán vectơ gần nhất
+  forms:
+    en: [CVP]
+  home: C9/10-learning-with-errors/02-latw-minkowski
+  prerequisites: [basis, dot-product]
+- id: bounded-distance-decoding-problem
+  term:
+    en: bounded distance decoding problem
+    vi: bài toán giải mã khoảng cách bị chặn
+  home: C9/10-learning-with-errors/02-latw-minkowski
+  prerequisites: [closest-vector-problem]
+- id: lll-algorithm
+  term:
+    en: LLL algorithm
+    vi: thuật toán LLL
+  home: C9/10-learning-with-errors/03-latw-lll
+  prerequisites: [gram-schmidt, shortest-vector-problem]
+- id: nearest-plane-algorithm
+  term:
+    en: nearest plane algorithm
+    vi: thuật toán mặt phẳng gần nhất
+  home: C9/10-learning-with-errors/03-latw-lll
+  prerequisites: [gram-schmidt, closest-vector-problem]
+- id: short-integer-solution
+  term:
+    en: short integer solution problem
+    vi: bài toán nghiệm nguyên ngắn
+  forms:
+    en: [SIS problem]
+  home: C9/10-learning-with-errors/04-latw-sis
+  prerequisites: [matrix, shortest-vector-problem]
+- id: learning-with-errors
+  term:
+    en: learning with errors
+    vi: học với lỗi
+  forms:
+    en: [LWE problem]
+  home: C9/10-learning-with-errors/05-latw-lwe
+  prerequisites: [matrix, distinguisher, gaussian-elimination]
+- id: leftover-hash-lemma
+  term:
+    en: leftover hash lemma
+    vi: bổ đề băm phần dư
+  home: C9/10-learning-with-errors/06-latw-regev
+  prerequisites: [total-variation-distance]
+- id: regev-encryption
+  term:
+    en: Regev's encryption scheme
+    vi: hệ mã hóa Regev
+  home: C9/10-learning-with-errors/06-latw-regev
+  prerequisites: [learning-with-errors, leftover-hash-lemma, public-key]
+- id: discrete-gaussian
+  term:
+    en: discrete Gaussian
+    vi: phân phối Gauss rời rạc
+  forms:
+    en: [discrete Gaussians]
+  home: C9/10-learning-with-errors/07-latw-gaussian
+  prerequisites: [normal-distribution]
+- id: smoothing-parameter
+  term:
+    en: smoothing parameter
+    vi: tham số làm trơn
+  home: C9/10-learning-with-errors/07-latw-gaussian
+  prerequisites: [discrete-gaussian, euclidean-lattice-dual]
+- id: worst-case-reduction
+  term:
+    en: worst-case to average-case reduction
+    vi: phép quy dẫn từ trường hợp xấu nhất về trường hợp trung bình
+  forms:
+    en: [worst-case to average-case reductions]
+  home: C9/10-learning-with-errors/08-latw-worst-case
+  prerequisites: [learning-with-errors, smoothing-parameter, security-reduction]
+# C9 Chapter 6
+- id: man-in-the-middle-attack
+  term:
+    en: man-in-the-middle attack
+    vi: tấn công người đứng giữa
+  forms:
+    en: [man-in-the-middle attacks, man in the middle]
+  home: C9/06-discrete-logarithms/01-dlgc-opening
+  prerequisites: [diffie-hellman]
+- id: computational-diffie-hellman
+  term:
+    en: computational Diffie-Hellman problem
+    vi: bài toán Diffie-Hellman tính toán
+  forms:
+    en: [CDH, computational Diffie-Hellman assumption]
+  home: C9/06-discrete-logarithms/02-dlgc-assumptions
+  prerequisites: [diffie-hellman, cyclic-group, efficient-adversary]
+- id: decisional-diffie-hellman
+  term:
+    en: decisional Diffie-Hellman problem
+    vi: bài toán Diffie-Hellman quyết định
+  forms:
+    en: [DDH, decisional Diffie-Hellman assumption]
+  home: C9/06-discrete-logarithms/02-dlgc-assumptions
+  prerequisites: [computational-diffie-hellman, distinguisher]
+- id: random-self-reduction
+  term:
+    en: random self-reduction
+    vi: phép tự quy dẫn ngẫu nhiên
+  forms:
+    en: [random self-reductions, randomly self-reducible]
+  home: C9/06-discrete-logarithms/03-dlgc-self-reduction
+  prerequisites: [decisional-diffie-hellman, security-reduction]
+- id: elgamal-encryption
+  term:
+    en: ElGamal encryption
+    vi: mã hóa ElGamal
+  forms:
+    en: [ElGamal scheme, hashed ElGamal]
+  home: C9/06-discrete-logarithms/04-dlgc-elgamal
+  prerequisites: [decisional-diffie-hellman, semantic-security]
+- id: cramer-shoup-cryptosystem
+  term:
+    en: Cramer-Shoup cryptosystem
+    vi: hệ mật Cramer-Shoup
+  forms:
+    en: [scheme of Cramer and Shoup]
+  home: C9/06-discrete-logarithms/05-dlgc-cramer-shoup
+  prerequisites: [elgamal-encryption, decisional-diffie-hellman]
+- id: kangaroo-method
+  term:
+    en: kangaroo method
+    vi: phương pháp chuột túi
+  forms:
+    en: [lambda method, kangaroos]
+  home: C9/06-discrete-logarithms/06-dlgc-generic
+  prerequisites: [discrete-logarithm, pollard-rho]
+- id: generic-group-model
+  term:
+    en: generic group model
+    vi: mô hình nhóm tổng quát
+  forms:
+    en: [generic algorithm, generic algorithms]
+    vi: [thuật toán tổng quát, các thuật toán tổng quát]
+  home: C9/06-discrete-logarithms/06-dlgc-generic
+  prerequisites: [cyclic-group, discrete-logarithm, baby-step-giant-step]
+- id: index-calculus
+  term:
+    en: index calculus
+    vi: phương pháp tính chỉ số
+  forms:
+    en: [index calculus method]
+  home: C9/06-discrete-logarithms/07-dlgc-index-calculus
+  prerequisites: [discrete-logarithm, smooth-number, primitive-root]
+- id: edwards-curve
+  term:
+    en: Edwards curve
+    vi: đường cong Edwards
+  forms:
+    en: [Edwards curves, twisted Edwards curve]
+  home: C9/07-elliptic-curves/02-eccp-edwards
+  prerequisites: [elliptic-curve-field, weierstrass-equation]
+- id: montgomery-form-curve
+  term:
+    en: Montgomery form of a curve
+    vi: dạng Montgomery của đường cong
+  forms:
+    en: [Montgomery curve, Montgomery curves, Montgomery form]
+  home: C9/07-elliptic-curves/02-eccp-edwards
+  prerequisites: [elliptic-curve-field, montgomery-ladder]
+- id: invalid-curve-attack
+  term:
+    en: invalid curve attack
+    vi: tấn công đường cong không hợp lệ
+  forms:
+    en: [invalid curve attacks, invalid-curve attack]
+  home: C9/07-elliptic-curves/01-eccp-opening
+  prerequisites: [elliptic-curve-field, discrete-logarithm, security-game]
+- id: anomalous-curve
+  term:
+    en: anomalous curve
+    vi: đường cong dị thường
+  forms:
+    en: [anomalous curves, anomalous]
+  home: C9/07-elliptic-curves/04-eccp-anomalous
+  prerequisites: [elliptic-curve-field, trace-of-frobenius, discrete-logarithm]
+- id: embedding-degree
+  term:
+    en: embedding degree
+    vi: bậc nhúng
+  forms:
+    en: [embedding degrees]
+  home: C9/07-elliptic-curves/05-eccp-mov
+  prerequisites: [torsion-point, finite-field, weil-pairing]
+- id: mov-attack
+  term:
+    en: MOV attack
+    vi: tấn công MOV
+  forms:
+    en: [MOV reduction]
+  home: C9/07-elliptic-curves/05-eccp-mov
+  prerequisites: [weil-pairing, discrete-logarithm, embedding-degree]
+- id: distortion-map
+  term:
+    en: distortion map
+    vi: ánh xạ biến dạng
+  forms:
+    en: [distortion maps]
+  home: C9/07-elliptic-curves/06-eccp-pairings
+  prerequisites: [weil-pairing, supersingular-curve, endomorphism-ring]
+- id: bilinear-diffie-hellman
+  term:
+    en: bilinear Diffie-Hellman problem
+    vi: bài toán Diffie-Hellman song tuyến tính
+  forms:
+    en: [BDH problem, bilinear Diffie-Hellman assumption]
+  home: C9/07-elliptic-curves/06-eccp-pairings
+  prerequisites: [bilinear-map, distortion-map, security-game]
+- id: identity-based-encryption
+  term:
+    en: identity-based encryption
+    vi: mã hóa dựa trên định danh
+  forms:
+    en: [identity-based encryption scheme, IBE]
+  home: C9/07-elliptic-curves/07-eccp-ibe
+  prerequisites: [public-key, bilinear-diffie-hellman, security-game]
+- id: pairing-friendly-curve
+  term:
+    en: pairing-friendly curve
+    vi: đường cong thân thiện với cặp ghép
+  forms:
+    en: [pairing-friendly curves]
+  home: C9/07-elliptic-curves/07-eccp-ibe
+  prerequisites: [embedding-degree, ordinary-curve, weil-pairing]
+- id: supersingular-isogeny-graph
+  term:
+    en: supersingular isogeny graph
+    vi: đồ thị đẳng giống siêu kỳ dị
+  forms:
+    en: [supersingular isogeny graphs, isogeny graph]
+  home: C9/07-elliptic-curves/08-eccp-isogenies
+  prerequisites: [supersingular-curve, isogeny, isogeny-degree, j-invariant-weierstrass]
+# Chapter 9
+- id: interactive-proof
+  term:
+    en: interactive proof
+    vi: chứng minh tương tác
+  forms:
+    en: [interactive proofs]
+  home: C9/09-zero-knowledge/01-zkpf-opening
+  prerequisites: [graph-isomorphism, efficient-adversary]
+- id: soundness-error
+  term:
+    en: soundness error
+    vi: sai số đúng đắn
+  forms:
+    en: [soundness errors]
+  home: C9/09-zero-knowledge/01-zkpf-opening
+  prerequisites: [interactive-proof]
+- id: zero-knowledge-proof
+  term:
+    en: zero-knowledge proof
+    vi: chứng minh không tiết lộ tri thức
+  forms:
+    en: [zero-knowledge proofs, zero-knowledge, zero knowledge]
+  home: C9/09-zero-knowledge/02-zkpf-simulator
+  prerequisites: [interactive-proof, total-variation-distance, negligible-function]
+- id: simulator
+  term:
+    en: simulator
+    vi: bộ mô phỏng
+  forms:
+    en: [simulators]
+  home: C9/09-zero-knowledge/02-zkpf-simulator
+  prerequisites: [zero-knowledge-proof]
+- id: commitment-scheme
+  term:
+    en: commitment scheme
+    vi: lược đồ cam kết
+  forms:
+    en: [commitment schemes, commitment, commitments]
+  home: C9/09-zero-knowledge/03-zkpf-commitments
+  prerequisites: [security-game, adversary-advantage]
+- id: pedersen-commitment
+  term:
+    en: Pedersen commitment
+    vi: cam kết Pedersen
+  forms:
+    en: [Pedersen commitments, Pedersen's commitment]
+  home: C9/09-zero-knowledge/03-zkpf-commitments
+  prerequisites: [commitment-scheme, group, discrete-logarithm-field]
+- id: sigma-protocol
+  term:
+    en: Sigma protocol
+    vi: giao thức Sigma
+  forms:
+    en: [Sigma protocols]
+  home: C9/09-zero-knowledge/05-zkpf-sigma
+  prerequisites: [interactive-proof, simulator]
+- id: proof-of-knowledge
+  term:
+    en: proof of knowledge
+    vi: chứng minh tri thức
+  forms:
+    en: [proofs of knowledge]
+  home: C9/09-zero-knowledge/05-zkpf-sigma
+  prerequisites: [interactive-proof, soundness-error]
+- id: knowledge-extractor
+  term:
+    en: knowledge extractor
+    vi: bộ trích xuất tri thức
+  forms:
+    en: [knowledge extractors, extractor]
+  home: C9/09-zero-knowledge/05-zkpf-sigma
+  prerequisites: [proof-of-knowledge]
+- id: fiat-shamir-transform
+  term:
+    en: Fiat-Shamir transform
+    vi: phép biến đổi Fiat-Shamir
+  forms:
+    en: [Fiat-Shamir heuristic]
+  home: C9/09-zero-knowledge/06-zkpf-fiat-shamir
+  prerequisites: [sigma-protocol, hash-function]
+- id: inner-product-argument
+  term:
+    en: inner-product argument
+    vi: lập luận tích trong
+  forms:
+    en: [inner-product arguments]
+  home: C9/09-zero-knowledge/07-zkpf-short
+  prerequisites: [pedersen-commitment, proof-of-knowledge]
+- id: polynomial-commitment
+  term:
+    en: polynomial commitment
+    vi: cam kết đa thức
+  forms:
+    en: [polynomial commitments]
+  home: C9/09-zero-knowledge/08-zkpf-kzg
+  prerequisites: [commitment-scheme, polynomial-ring]
 - id: averaging-principle
   term:
     en: averaging principle
@@ -7259,4 +8054,901 @@
     tr: seyrek geri kazanmanın faz geçişi
   home: C6/10-compressed-sensing/08-cpsr-algorithms
   prerequisites: [basis-pursuit]
+  mathlib: none
+# C7 Chapter 1 Graph problems and what a good algorithm is
+- id: combinatorial-optimization-problem
+  term:
+    en: combinatorial optimization problem
+    vi: bài toán tối ưu tổ hợp
+  forms:
+    en: [combinatorial optimization problems]
+  home: C7/01-graph-problems/02-gopt-instance
+  prerequisites: [travelling-salesman-problem, minimum-spanning-tree, matching]
+  mathlib: none
+- id: strongly-polynomial-algorithm
+  term:
+    en: strongly polynomial algorithm
+    vi: thuật toán đa thức mạnh
+  forms:
+    en: [strongly polynomial algorithms, strongly polynomial]
+  home: C7/01-graph-problems/03-gopt-good-algorithm
+  prerequisites: [polynomial-time, combinatorial-optimization-problem]
+  mathlib: none
+- id: good-characterization
+  term:
+    en: good characterization
+    vi: đặc trưng tốt
+  forms:
+    en: [good characterizations]
+  home: C7/01-graph-problems/04-gopt-characterization
+  prerequisites: [polynomial-time, proof-certificate]
+  mathlib: none
+- id: relaxation-of-a-problem
+  term:
+    en: relaxation
+    vi: bài toán nới lỏng
+  forms:
+    en: [relaxations, relaxation of a problem]
+  home: C7/01-graph-problems/06-gopt-ratio
+  prerequisites: [combinatorial-optimization-problem]
+  mathlib: none
+- id: metric-closure-of-a-graph
+  term:
+    en: metric closure of a graph
+    vi: bao đóng mêtric của đồ thị
+  forms:
+    en: [metric closure]
+  home: C7/01-graph-problems/07-gopt-transform
+  prerequisites: [complete-graph, triangle-inequality]
+  mathlib: none
+- id: fully-polynomial-time-approximation-scheme
+  term:
+    en: fully polynomial time approximation scheme
+    vi: sơ đồ xấp xỉ hoàn toàn đa thức
+  forms:
+    en: [fully polynomial time approximation schemes, fully polynomial scheme]
+  home: C7/01-graph-problems/08-gopt-knapsack
+  prerequisites: [polynomial-time, combinatorial-optimization-problem]
+  mathlib: none
+# C7 Chapter 2 Polyhedra and LP duality
+- id: incidence-vector
+  term:
+    en: incidence vector
+    vi: vectơ liên thuộc
+  forms:
+    en: [incidence vectors]
+    vi: [các vectơ liên thuộc]
+  home: C7/02-polyhedra-duality/02-pldy-polytope
+  prerequisites: [polytope]
+  mathlib: none
+- id: valid-inequality
+  term:
+    en: valid inequality
+    vi: bất đẳng thức hợp lệ
+  forms:
+    en: [valid inequalities]
+    vi: [các bất đẳng thức hợp lệ]
+  home: C7/02-polyhedra-duality/04-pldy-faces
+  prerequisites: [polyhedron-convex]
+  mathlib: none
+- id: face-of-polyhedron
+  term:
+    en: face of a polyhedron
+    vi: mặt của tập đa diện
+  forms:
+    en: [faces of a polyhedron, faces of the polyhedron]
+    vi: [các mặt của tập đa diện]
+  home: C7/02-polyhedra-duality/04-pldy-faces
+  prerequisites: [polyhedron-convex, valid-inequality]
+  mathlib: IsExposed
+- id: facet
+  term:
+    en: facet
+    vi: mặt tối đa
+  forms:
+    en: [facets]
+    vi: [các mặt tối đa]
+  home: C7/02-polyhedra-duality/05-pldy-facets
+  prerequisites: [face-of-polyhedron, affine-hull-rn]
+  mathlib: none
+- id: integral-polyhedron
+  term:
+    en: integral polyhedron
+    vi: tập đa diện nguyên
+  forms:
+    en: [integral polyhedra]
+    vi: [các tập đa diện nguyên]
+  home: C7/02-polyhedra-duality/06-pldy-integral
+  prerequisites: [face-of-polyhedron]
+  mathlib: none
+- id: total-dual-integrality
+  term:
+    en: totally dual integral system
+    vi: hệ nguyên đối ngẫu hoàn toàn
+  forms:
+    en: [totally dual integral, totally dual integral systems, total dual integrality, TDI]
+    vi: [nguyên đối ngẫu hoàn toàn, tính nguyên đối ngẫu hoàn toàn]
+  home: C7/02-polyhedra-duality/07-pldy-tdi
+  prerequisites: [integral-polyhedron, lp-duality-theorem]
+  mathlib: none
+- id: separation-problem
+  term:
+    en: separation problem
+    vi: bài toán tách
+  forms:
+    en: [separation problems, separation routine]
+    vi: [các bài toán tách, thủ tục tách]
+  home: C7/02-polyhedra-duality/08-pldy-separation
+  prerequisites: [valid-inequality]
+  mathlib: none
+- id: ellipsoid-method
+  term:
+    en: ellipsoid method
+    vi: phương pháp ellipsoid
+  home: C7/02-polyhedra-duality/08-pldy-separation
+  prerequisites: [separation-problem, positive-definite]
+  mathlib: none
+# C7 Chapter 3 Shortest paths and spanning trees
+- id: feasible-potential
+  term:
+    en: feasible potential
+    vi: thế chấp nhận được
+  forms:
+    en: [feasible potentials]
+    vi: [các thế chấp nhận được]
+  home: C7/03-paths-trees/02-spst-potentials
+  prerequisites: [negative-cycle, linear-program]
+  mathlib: none
+- id: a-star-search
+  term:
+    en: A* search
+    vi: tìm kiếm A*
+  forms:
+    en: [A* algorithm]
+    vi: [thuật toán A*, tìm kiếm A sao]
+  home: C7/03-paths-trees/02-spst-potentials
+  prerequisites: [feasible-potential, shortest-path-weight]
+  mathlib: none
+- id: minimum-mean-cycle
+  term:
+    en: minimum mean cycle
+    vi: chu trình có trung bình nhỏ nhất
+  forms:
+    en: [minimum mean cycles]
+    vi: [các chu trình có trung bình nhỏ nhất]
+  home: C7/03-paths-trees/04-spst-mean-cycle
+  prerequisites: [feasible-potential, negative-cycle]
+  mathlib: none
+- id: spanning-tree-polytope
+  term:
+    en: spanning tree polytope
+    vi: đa diện cây khung
+  forms:
+    en: [spanning tree polytopes]
+    vi: [các đa diện cây khung]
+  home: C7/03-paths-trees/05-spst-tree-polytope
+  prerequisites: [spanning-tree, incidence-vector]
+  mathlib: none
+- id: cut-relaxation
+  term:
+    en: cut relaxation
+    vi: bài toán nới lỏng theo lát cắt
+  forms:
+    en: [cut relaxations]
+    vi: [các bài toán nới lỏng theo lát cắt]
+  home: C7/03-paths-trees/06-spst-cut-relaxation
+  prerequisites: [spanning-tree-polytope, linear-program]
+  mathlib: none
+- id: minimum-cost-arborescence
+  term:
+    en: minimum-cost arborescence
+    vi: cây có hướng từ gốc có chi phí nhỏ nhất
+  forms:
+    en: [minimum-cost arborescences]
+    vi: [các cây có hướng từ gốc có chi phí nhỏ nhất]
+  home: C7/03-paths-trees/07-spst-arborescences
+  prerequisites: [arborescence, minimum-spanning-tree]
+# C7 Chapter 4 Flows and cuts
+- id: flow-decomposition
+  term:
+    en: flow decomposition
+    vi: sự phân tích luồng
+  forms:
+    en: [flow decompositions, decomposition of a flow]
+    vi: [phân tích luồng, các sự phân tích luồng]
+  home: C7/04-flows-cuts/02-fcut-program
+  prerequisites: [network-flow]
+  mathlib: none
+- id: push-relabel-algorithm
+  term:
+    en: push-relabel algorithm
+    vi: thuật toán đẩy và gán nhãn lại
+  forms:
+    en: [push and relabel, push-relabel algorithms]
+    vi: [đẩy và gán nhãn lại]
+  home: C7/04-flows-cuts/03-fcut-push-relabel
+  prerequisites: [network-flow, residual-network]
+  mathlib: none
+- id: minimum-cost-flow
+  term:
+    en: minimum cost flow
+    vi: luồng có chi phí nhỏ nhất
+  forms:
+    en: [minimum cost flows, minimum-cost flow, minimum-cost flows]
+    vi: [các luồng có chi phí nhỏ nhất]
+  home: C7/04-flows-cuts/04-fcut-costs
+  prerequisites: [network-flow, linear-program]
+  mathlib: none
+- id: gomory-hu-tree
+  term:
+    en: Gomory-Hu tree
+    vi: cây Gomory-Hu
+  forms:
+    en: [Gomory-Hu trees]
+    vi: [các cây Gomory-Hu]
+  home: C7/04-flows-cuts/07-fcut-gomory-hu
+  prerequisites: [s-t-cut]
+  mathlib: none
+- id: global-minimum-cut
+  term:
+    en: global minimum cut
+    vi: lát cắt cực tiểu toàn cục
+  forms:
+    en: [global minimum cuts]
+    vi: [các lát cắt cực tiểu toàn cục]
+  home: C7/04-flows-cuts/08-fcut-global
+  prerequisites: [s-t-cut]
+  mathlib: none
+- id: random-contraction-algorithm
+  term:
+    en: random contraction algorithm
+    vi: thuật toán co ngẫu nhiên
+  forms:
+    en: [random contraction]
+    vi: [co ngẫu nhiên]
+  home: C7/04-flows-cuts/08-fcut-global
+  prerequisites: [global-minimum-cut]
+  mathlib: none
+# C9 Chapter 11 The post-quantum standards
+- id: post-quantum-cryptography
+  term:
+    en: post-quantum cryptography
+    vi: mật mã hậu lượng tử
+  home: C9/11-post-quantum/01-pqcs-opening
+  prerequisites: [security-game]
+- id: module-lwe
+  term:
+    en: module learning with errors
+    vi: học với lỗi trên môđun
+  forms:
+    en: [module-LWE]
+  home: C9/11-post-quantum/02-pqcs-module-lwe
+  prerequisites: [learning-with-errors, quotient-ring]
+- id: number-theoretic-transform
+  term:
+    en: number-theoretic transform
+    vi: biến đổi lý thuyết số
+  forms:
+    en: [number-theoretic transforms]
+  home: C9/11-post-quantum/03-pqcs-ntt
+  prerequisites: [discrete-fourier-transform, quotient-ring, primitive-root-of-unity]
+- id: fujisaki-okamoto-transform
+  term:
+    en: Fujisaki-Okamoto transform
+    vi: phép biến đổi Fujisaki-Okamoto
+  home: C9/11-post-quantum/05-pqcs-fo
+  prerequisites: [security-game, hash-function]
+- id: ml-kem
+  term:
+    en: ML-KEM
+    vi: ML-KEM
+  home: C9/11-post-quantum/04-pqcs-ml-kem
+  prerequisites: [module-lwe, key-encapsulation-mechanism]
+- id: fiat-shamir-with-aborts
+  term:
+    en: Fiat-Shamir with aborts
+    vi: Fiat-Shamir có hủy
+  home: C9/11-post-quantum/06-pqcs-ml-dsa
+  prerequisites: [rejection-sampler, hash-function]
+- id: ml-dsa
+  term:
+    en: ML-DSA
+    vi: ML-DSA
+  home: C9/11-post-quantum/06-pqcs-ml-dsa
+  prerequisites: [module-lwe, fiat-shamir-with-aborts]
+- id: few-time-signature
+  term:
+    en: few-time signature
+    vi: chữ ký dùng vài lần
+  forms:
+    en: [few-time signatures]
+  home: C9/11-post-quantum/07-pqcs-slh-dsa
+  prerequisites: [hash-function]
+- id: slh-dsa
+  term:
+    en: SLH-DSA
+    vi: SLH-DSA
+  home: C9/11-post-quantum/07-pqcs-slh-dsa
+  prerequisites: [hash-function, few-time-signature]
+- id: hybrid-key-exchange
+  term:
+    en: hybrid key exchange
+    vi: trao đổi khóa lai
+  home: C9/11-post-quantum/08-pqcs-next
+  prerequisites: [diffie-hellman, post-quantum-cryptography]
+# C7 Chapter 5 Matchings and Edmonds' algorithm
+- id: minimum-cost-perfect-matching
+  term:
+    en: minimum cost perfect matching
+    vi: cặp ghép hoàn hảo có chi phí nhỏ nhất
+  forms:
+    en: [minimum cost perfect matchings]
+    vi: [các cặp ghép hoàn hảo có chi phí nhỏ nhất]
+  home: C7/05-weighted-matchings/01-wmat-opening
+  prerequisites: [perfect-matching]
+  mathlib: none
+- id: hungarian-method
+  term:
+    en: Hungarian method
+    vi: phương pháp Hungary
+  home: C7/05-weighted-matchings/02-wmat-hungarian
+  prerequisites: [bipartite-graph, augmenting-path, linear-program]
+  mathlib: none
+- id: odd-cut
+  term:
+    en: odd cut
+    vi: lát cắt lẻ
+  forms:
+    en: [odd cuts]
+    vi: [các lát cắt lẻ]
+  home: C7/05-weighted-matchings/04-wmat-dual
+  prerequisites: [perfect-matching]
+  mathlib: none
+- id: weighted-blossom-algorithm
+  term:
+    en: weighted blossom algorithm
+    vi: thuật toán bông hoa có trọng số
+  home: C7/05-weighted-matchings/05-wmat-blossom
+  prerequisites: [blossom, hungarian-method, odd-cut, minimum-cost-perfect-matching]
+  mathlib: none
+- id: t-join
+  term:
+    en: T-join
+    vi: T-nối
+  forms:
+    en: [T-joins]
+    vi: [các T-nối]
+  home: C7/05-weighted-matchings/08-wmat-t-join
+  prerequisites: [minimum-cost-perfect-matching]
+  mathlib: none
+- id: chinese-postman-problem
+  term:
+    en: Chinese postman problem
+    vi: bài toán người đưa thư Trung Hoa
+  home: C7/05-weighted-matchings/08-wmat-t-join
+  prerequisites: [t-join, eulerian-trail]
+  mathlib: none
+# C7 Chapter 6 The matching polytope
+- id: perfect-matching-polytope
+  term:
+    en: perfect matching polytope
+    vi: đa diện cặp ghép hoàn hảo
+  forms:
+    en: [perfect matching polytopes]
+    vi: [các đa diện cặp ghép hoàn hảo]
+  home: C7/06-matching-polytope/01-mpol-opening
+  prerequisites: [polytope, incidence-vector, perfect-matching]
+  mathlib: none
+- id: doubly-stochastic-matrix
+  term:
+    en: doubly stochastic matrix
+    vi: ma trận ngẫu nhiên kép
+  forms:
+    en: [doubly stochastic matrices]
+    vi: [các ma trận ngẫu nhiên kép]
+  home: C7/06-matching-polytope/02-mpol-bipartite
+  prerequisites: []
+  mathlib: doublyStochastic
+- id: birkhoff-von-neumann-theorem
+  term:
+    en: Birkhoff-von Neumann theorem
+    vi: định lý Birkhoff-von Neumann
+  home: C7/06-matching-polytope/02-mpol-bipartite
+  prerequisites: [doubly-stochastic-matrix, extreme-point]
+  mathlib: doublyStochastic_eq_convexHull_permMatrix
+- id: matching-polytope
+  term:
+    en: matching polytope
+    vi: đa diện cặp ghép
+  forms:
+    en: [matching polytopes]
+    vi: [các đa diện cặp ghép]
+  home: C7/06-matching-polytope/02-mpol-bipartite
+  prerequisites: [polytope, incidence-vector, matching]
+  mathlib: none
+- id: blossom-inequality
+  term:
+    en: blossom inequality
+    vi: bất đẳng thức bông hoa
+  forms:
+    en: [blossom inequalities]
+    vi: [các bất đẳng thức bông hoa]
+  home: C7/06-matching-polytope/04-mpol-matching
+  prerequisites: [matching-polytope]
+  mathlib: none
+- id: t-join-polyhedron
+  term:
+    en: T-join polyhedron
+    vi: tập đa diện T-nối
+  forms:
+    en: [T-join polyhedra]
+    vi: [các tập đa diện T-nối]
+  home: C7/06-matching-polytope/06-mpol-t-join
+  prerequisites: [t-join, incidence-vector]
+  mathlib: none
+- id: extended-formulation
+  term:
+    en: extended formulation
+    vi: mô tả mở rộng
+  forms:
+    en: [extended formulations]
+    vi: [các mô tả mở rộng]
+  home: C7/06-matching-polytope/08-mpol-extension
+  prerequisites: [polytope]
+  mathlib: none
+- id: extension-complexity
+  term:
+    en: extension complexity
+    vi: độ phức tạp mở rộng
+  home: C7/06-matching-polytope/08-mpol-extension
+  prerequisites: [extended-formulation]
+  mathlib: none
+# C7 Chapter 7 Total unimodularity and integer programs
+- id: integer-linear-program
+  term:
+    en: integer linear program
+    vi: bài toán quy hoạch nguyên
+  forms:
+    en: [integer linear programs, integer program, integer programs]
+    vi: [các bài toán quy hoạch nguyên]
+  home: C7/07-total-unimodularity/02-tuni-integer-program
+  prerequisites: [linear-program, relaxation-of-a-problem]
+  mathlib: none
+- id: integer-hull
+  term:
+    en: integer hull
+    vi: bao nguyên
+  forms:
+    en: [integer hulls]
+    vi: [các bao nguyên]
+  home: C7/07-total-unimodularity/02-tuni-integer-program
+  prerequisites: [polyhedron-convex, convex-hull]
+  mathlib: none
+- id: totally-unimodular-matrix
+  term:
+    en: totally unimodular matrix
+    vi: ma trận unimodular hoàn toàn
+  forms:
+    en: [totally unimodular matrices, totally unimodular]
+    vi: [các ma trận unimodular hoàn toàn, unimodular hoàn toàn]
+  home: C7/07-total-unimodularity/03-tuni-unimodular
+  prerequisites: [determinant]
+  mathlib: Matrix.IsTotallyUnimodular
+- id: network-matrix
+  term:
+    en: network matrix
+    vi: ma trận mạng
+  forms:
+    en: [network matrices]
+    vi: [các ma trận mạng]
+  home: C7/07-total-unimodularity/05-tuni-network
+  prerequisites: [tree, totally-unimodular-matrix]
+  mathlib: none
+- id: chvatal-gomory-cut
+  term:
+    en: Chvátal-Gomory cut
+    vi: nhát cắt Chvátal-Gomory
+  forms:
+    en: [Chvátal-Gomory cuts]
+    vi: [các nhát cắt Chvátal-Gomory]
+  home: C7/07-total-unimodularity/06-tuni-chvatal-gomory
+  prerequisites: [integer-hull]
+  mathlib: none
+- id: cutting-plane-method
+  term:
+    en: cutting-plane method
+    vi: phương pháp mặt phẳng cắt
+  forms:
+    en: [cutting-plane methods]
+    vi: [các phương pháp mặt phẳng cắt]
+  home: C7/07-total-unimodularity/06-tuni-chvatal-gomory
+  prerequisites: [chvatal-gomory-cut]
+  mathlib: none
+- id: cover-inequality
+  term:
+    en: cover inequality
+    vi: bất đẳng thức phủ
+  forms:
+    en: [cover inequalities]
+    vi: [các bất đẳng thức phủ]
+  home: C7/07-total-unimodularity/07-tuni-valid
+  prerequisites: [knapsack-problem, facet]
+  mathlib: none
+- id: lagrangian-relaxation
+  term:
+    en: Lagrangian relaxation
+    vi: nới lỏng Lagrange
+  forms:
+    en: [Lagrangian relaxations]
+    vi: [các nới lỏng Lagrange]
+  home: C7/07-total-unimodularity/08-tuni-lagrangian
+  prerequisites: [relaxation-of-a-problem, integer-linear-program]
+  mathlib: none
+- id: branch-and-cut
+  term:
+    en: branch and cut
+    vi: nhánh và cắt
+  forms:
+    en: []
+    vi: []
+  home: C7/07-total-unimodularity/09-tuni-computing
+  prerequisites: [branch-and-bound, cutting-plane-method]
+  mathlib: none
+# C7 Chapter 8 Matroid optimization and matroid intersection
+- id: matroid-rank-function
+  term:
+    en: rank function of a matroid
+    vi: hàm hạng của matroid
+  forms:
+    en: [rank functions of matroids]
+    vi: [các hàm hạng của matroid]
+  home: C7/08-matroids/02-mati-rank
+  prerequisites: [matroid]
+  mathlib: Matroid.eRk
+- id: matroid-circuit
+  term:
+    en: circuit of a matroid
+    vi: mạch của matroid
+  forms:
+    en: [circuits of a matroid]
+    vi: [các mạch của matroid]
+  home: C7/08-matroids/02-mati-rank
+  prerequisites: [matroid]
+  mathlib: Matroid.IsCircuit
+- id: partition-matroid
+  term:
+    en: partition matroid
+    vi: matroid phân hoạch
+  forms:
+    en: [partition matroids]
+    vi: [các matroid phân hoạch]
+  home: C7/08-matroids/02-mati-rank
+  prerequisites: [matroid]
+  mathlib: none
+- id: dual-matroid
+  term:
+    en: dual matroid
+    vi: matroid đối ngẫu
+  forms:
+    en: [dual matroids]
+    vi: [các matroid đối ngẫu]
+  home: C7/08-matroids/03-mati-dual
+  prerequisites: [matroid-base, matroid-rank-function]
+  mathlib: Matroid.dual
+- id: matroid-minor
+  term:
+    en: minor of a matroid
+    vi: minor của matroid
+  forms:
+    en: [minors of a matroid]
+    vi: [các minor của matroid]
+  home: C7/08-matroids/03-mati-dual
+  prerequisites: [matroid-rank-function]
+  mathlib: Matroid.IsMinor
+- id: matroid-polytope
+  term:
+    en: matroid polytope
+    vi: đa diện matroid
+  forms:
+    en: [matroid polytopes]
+    vi: [các đa diện matroid]
+  home: C7/08-matroids/04-mati-polytope
+  prerequisites: [matroid-rank-function, total-dual-integrality]
+  mathlib: none
+- id: matroid-intersection
+  term:
+    en: matroid intersection
+    vi: giao của hai matroid
+  forms:
+    en: []
+    vi: []
+  home: C7/08-matroids/05-mati-intersection
+  prerequisites: [matroid-rank-function, matroid-minor]
+  mathlib: none
+- id: matroid-union
+  term:
+    en: matroid union
+    vi: hợp của các matroid
+  forms:
+    en: [matroid unions]
+    vi: []
+  home: C7/08-matroids/07-mati-union
+  prerequisites: [matroid-intersection, partition-matroid]
+  mathlib: none
+- id: arboricity
+  term:
+    en: arboricity
+    vi: số rừng phủ
+  forms:
+    en: [arboricities]
+    vi: []
+  home: C7/08-matroids/07-mati-union
+  prerequisites: [forest, matroid-union]
+  mathlib: none
+- id: weight-splitting
+  term:
+    en: weight splitting
+    vi: phép tách trọng số
+  forms:
+    en: [weight splittings]
+    vi: [các phép tách trọng số]
+  home: C7/08-matroids/08-mati-weighted
+  prerequisites: [matroid-intersection, matroid-base]
+  mathlib: none
+
+# C7 Chapter 9 Submodular functions
+- id: submodular-function
+  term:
+    en: submodular function
+    vi: hàm dưới môđun
+  forms:
+    en: [submodular functions]
+    vi: [các hàm dưới môđun]
+  home: C7/09-submodular-functions/02-subm-submodular
+  prerequisites: []
+  mathlib: none
+- id: base-polytope
+  term:
+    en: base polytope
+    vi: đa diện cơ sở
+  forms:
+    en: [base polytopes]
+    vi: [các đa diện cơ sở]
+  home: C7/09-submodular-functions/03-subm-base
+  prerequisites: [submodular-function, polytope]
+  mathlib: none
+- id: polymatroid
+  term:
+    en: polymatroid
+    vi: polymatroid
+  forms:
+    en: [polymatroids]
+    vi: [các polymatroid]
+  home: C7/09-submodular-functions/03-subm-base
+  prerequisites: [submodular-function]
+  mathlib: none
+- id: lovasz-extension
+  term:
+    en: Lovász extension
+    vi: mở rộng Lovász
+  forms:
+    en: [Lovász extensions]
+    vi: [các mở rộng Lovász]
+  home: C7/09-submodular-functions/04-subm-lovasz-extension
+  prerequisites: [submodular-function, convex-function-rn]
+  mathlib: none
+- id: submodular-function-minimization
+  term:
+    en: submodular function minimization
+    vi: cực tiểu hóa hàm dưới môđun
+  home: C7/09-submodular-functions/05-subm-minimization
+  prerequisites: [submodular-function, base-polytope]
+  mathlib: none
+- id: minimum-norm-point
+  term:
+    en: minimum norm point
+    vi: điểm có chuẩn nhỏ nhất
+  forms:
+    en: [minimum norm points]
+    vi: [các điểm có chuẩn nhỏ nhất]
+  home: C7/09-submodular-functions/06-subm-minimum-norm
+  prerequisites: [base-polytope]
+  mathlib: none
+- id: discrete-separation-theorem
+  term:
+    en: discrete separation theorem
+    vi: định lý tách rời rạc
+  home: C7/09-submodular-functions/07-subm-two
+  prerequisites: [submodular-function]
+# C7 Chapter 10 LP rounding and the primal-dual method
+- id: set-cover-problem
+  term:
+    en: set cover problem
+    vi: bài toán phủ tập hợp
+  forms:
+    en: [set cover problems]
+    vi: [các bài toán phủ tập hợp]
+  home: C7/10-lp-rounding/03-lpro-set-cover
+  prerequisites: [linear-program, np-hard]
+  mathlib: none
+- id: half-integrality
+  term:
+    en: half-integrality
+    vi: tính nửa nguyên
+  forms:
+    en: []
+    vi: []
+  home: C7/10-lp-rounding/02-lpro-half-integral
+  prerequisites: [vertex-cover, extreme-point]
+  mathlib: none
+- id: dual-fitting
+  term:
+    en: dual fitting
+    vi: phép khớp đối ngẫu
+  forms:
+    en: []
+    vi: []
+  home: C7/10-lp-rounding/03-lpro-set-cover
+  prerequisites: [set-cover-problem, weak-duality]
+  mathlib: none
+- id: randomized-rounding
+  term:
+    en: randomized rounding
+    vi: phép làm tròn ngẫu nhiên hóa
+  forms:
+    en: []
+    vi: []
+  home: C7/10-lp-rounding/04-lpro-random
+  prerequisites: [linear-program, expected-value]
+  mathlib: none
+- id: maximum-satisfiability
+  term:
+    en: maximum satisfiability problem
+    vi: bài toán thỏa được cực đại
+  forms:
+    en: [maximum satisfiability]
+    vi: []
+  home: C7/10-lp-rounding/04-lpro-random
+  prerequisites: [satisfiable-formula]
+  mathlib: none
+- id: primal-dual-method
+  term:
+    en: primal-dual method
+    vi: phương pháp gốc-đối ngẫu
+  forms:
+    en: [primal-dual methods]
+    vi: [các phương pháp gốc-đối ngẫu]
+  home: C7/10-lp-rounding/05-lpro-primal-dual
+  prerequisites: [complementary-slackness, weak-duality, vertex-cover]
+  mathlib: none
+- id: steiner-tree
+  term:
+    en: Steiner tree
+    vi: cây Steiner
+  forms:
+    en: [Steiner trees]
+    vi: [các cây Steiner]
+  home: C7/10-lp-rounding/06-lpro-steiner
+  prerequisites: [spanning-tree]
+  mathlib: none
+- id: steiner-forest
+  term:
+    en: Steiner forest
+    vi: rừng Steiner
+  forms:
+    en: [Steiner forests]
+    vi: [các rừng Steiner]
+  home: C7/10-lp-rounding/06-lpro-steiner
+  prerequisites: [steiner-tree, primal-dual-method]
+  mathlib: none
+- id: facility-location-problem
+  term:
+    en: facility location problem
+    vi: bài toán đặt cơ sở phục vụ
+  forms:
+    en: [facility location problems, facility location]
+    vi: [các bài toán đặt cơ sở phục vụ]
+  home: C7/10-lp-rounding/07-lpro-facility
+  prerequisites: [metric-space, primal-dual-method]
+  mathlib: none
+# C7 Chapter 11 Cuts and semidefinite programs
+- id: vector-program
+  term:
+    en: vector program
+    vi: bài toán quy hoạch vectơ
+  forms:
+    en: [vector programs]
+    vi: [các bài toán quy hoạch vectơ]
+  home: C7/11-semidefinite/02-sdpr-vectors
+  prerequisites: [semidefinite-program, positive-semidefinite]
+  mathlib: none
+- id: random-hyperplane-rounding
+  term:
+    en: random hyperplane rounding
+    vi: phép làm tròn bằng siêu phẳng ngẫu nhiên
+  forms:
+    en: [random hyperplane rounding]
+    vi: [phép làm tròn bằng siêu phẳng ngẫu nhiên]
+  home: C7/11-semidefinite/03-sdpr-rounding
+  prerequisites: [vector-program, standard-normal-distribution, expected-value]
+  mathlib: none
+- id: low-rank-solution
+  term:
+    en: low-rank solution
+    vi: nghiệm hạng thấp
+  forms:
+    en: [low-rank solutions]
+    vi: [các nghiệm hạng thấp]
+  home: C7/11-semidefinite/05-sdpr-solve
+  prerequisites: [semidefinite-program]
+  mathlib: none
+- id: vector-coloring
+  term:
+    en: vector coloring
+    vi: phép tô màu vectơ
+  forms:
+    en: [vector colorings]
+    vi: [các phép tô màu vectơ]
+  home: C7/11-semidefinite/08-sdpr-coloring
+  prerequisites: [vector-program, coloring]
+# C7 Chapter 12 The travelling salesman problem
+- id: metric-travelling-salesman-problem
+  term:
+    en: metric travelling salesman problem
+    vi: bài toán người du lịch mêtric
+  forms:
+    en: [metric traveling salesman problem, metric TSP]
+    vi: []
+  home: C7/12-travelling-salesman/02-trsp-first
+  prerequisites: [travelling-salesman-problem, triangle-inequality]
+  mathlib: none
+- id: christofides-serdyukov-algorithm
+  term:
+    en: Christofides-Serdyukov algorithm
+    vi: thuật toán Christofides-Serdyukov
+  forms:
+    en: [algorithm of Christofides and Serdyukov]
+    vi: [thuật toán của Christofides và Serdyukov]
+  home: C7/12-travelling-salesman/03-trsp-christofides
+  prerequisites: [metric-travelling-salesman-problem, minimum-spanning-tree, minimum-cost-perfect-matching, eulerian-circuit]
+  mathlib: none
+- id: subtour-relaxation
+  term:
+    en: subtour relaxation
+    vi: bài toán nới lỏng theo lộ trình con
+  forms:
+    en: [subtour relaxations]
+    vi: []
+  home: C7/12-travelling-salesman/04-trsp-subtour
+  prerequisites: [travelling-salesman-problem, relaxation-of-a-problem, linear-program]
+  mathlib: none
+- id: one-tree
+  term:
+    en: one-tree
+    vi: 1-cây
+  forms:
+    en: [one-trees]
+    vi: [các 1-cây]
+  home: C7/12-travelling-salesman/06-trsp-held-karp
+  prerequisites: [minimum-spanning-tree]
+  mathlib: none
+- id: held-karp-bound
+  term:
+    en: Held-Karp bound
+    vi: cận Held-Karp
+  forms:
+    en: [bound of Held and Karp]
+    vi: [cận của Held và Karp]
+  home: C7/12-travelling-salesman/06-trsp-held-karp
+  prerequisites: [one-tree, lagrangian-relaxation, travelling-salesman-problem]
+  mathlib: none
+- id: asymmetric-travelling-salesman-problem
+  term:
+    en: asymmetric travelling salesman problem
+    vi: bài toán người du lịch không đối xứng
+  forms:
+    en: [asymmetric traveling salesman problem, asymmetric TSP]
+    vi: []
+  home: C7/12-travelling-salesman/08-trsp-variants
+  prerequisites: [travelling-salesman-problem, triangle-inequality]
   mathlib: none

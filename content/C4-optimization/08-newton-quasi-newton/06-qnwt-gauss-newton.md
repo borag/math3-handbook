@@ -13,6 +13,9 @@ Write $r_k = r(x_k)$ and $J_k = J(x_k)$, and let $J_k$ have full column rank. Th
 $$ J_k^{\mathsf T} J_k \, d_k = -J_k^{\mathsf T} r_k . $$ {#eq:qnwt-gn}
 :::
 
+::: lean def:qnwt-gauss-newton
+:::
+
 This is the Newton system @eq:qnwt-newton-system without the second term of @eq:qnwt-ls-hessian. By @thm:normal-equations, @eq:qnwt-gn are the normal equations of the linear least squares problem $\min_d \lVert J_k d + r_k \rVert^2$. So $d_k$ minimizes the linearization $r_k + J_k d$ of $r(x_k + d)$; in practice QR solves this problem (@thm:least-squares-qr).
 
 The matrix $J_k^{\mathsf T} J_k$ is positive definite (@thm:ata-invertible) even where $\nabla^2 f$ is not. If $\nabla f(x_k) \ne 0$, then $\nabla f(x_k)^{\mathsf T} d_k = -d_k^{\mathsf T} J_k^{\mathsf T} J_k d_k < 0$, and $d_k$ is a descent direction (@def:gdes-descent-direction).
@@ -57,6 +60,7 @@ Far from $x^*$, or when $J_k$ is close to rank deficient, the Gauss-Newton step 
 ::: proposition prop:qnwt-levenberg-marquardt (The Levenberg-Marquardt step) {lean="none: the properties of the damped step need long matrix algebra that Mathlib does not have"}
 Let $J \in \mathbb{R}^{N \times n}$ and $r \in \mathbb{R}^N$ with $J^{\mathsf T} r \ne 0$. For $\lambda > 0$ put
 $$ d(\lambda) = -(J^{\mathsf T} J + \lambda I)^{-1} J^{\mathsf T} r . $$ {#eq:qnwt-lm}
+
 1. $d(\lambda)$ is the unique minimizer of $\lVert J d + r \rVert^2 + \lambda \lVert d \rVert^2$.
 2. $d(\lambda)$ minimizes $\lVert J d + r \rVert^2$ over the ball $\lVert d \rVert \le \lVert d(\lambda) \rVert$.
 3. $\lVert d(\lambda) \rVert$ decreases strictly in $\lambda$, and $\lambda d(\lambda) \to -J^{\mathsf T} r$ as $\lambda \to \infty$. If $J$ has full column rank, $d(\lambda)$ tends to the Gauss-Newton step as $\lambda \to 0$.

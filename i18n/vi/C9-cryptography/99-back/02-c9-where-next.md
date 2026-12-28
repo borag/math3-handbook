@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/C9-cryptography/99-back/02-c9-where-next.md
-source_hash: "9f73c50e"
+source_hash: "af1fb194"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,15 +22,15 @@ Mục 10.7 đã phát biểu công thức tổng Poisson cho một dàn mà khô
 
 ## T2 và hình học của các số
 
-Chương 10 đã phát biểu định lý Minkowski mà không chứng minh, và dùng nó để chặn độ dài vectơ ngắn nhất của một dàn. Lý thuyết số dùng cùng định lý đó cho các dàn đến từ các trường số. T2 Lý thuyết số đại số là cuốn sách của bộ sách về các trường số, và chứng minh của định lý thuộc về Chương 5 của nó. T2 chưa được viết. Vành $\mathbb{Z}[X]/(X^n + 1)$ của Chương 11 là một ví dụ về các vành mà nó nghiên cứu.
+Chương 10 đã phát biểu định lý Minkowski mà không chứng minh, và dùng nó để chặn độ dài vectơ ngắn nhất của một dàn. Lý thuyết số dùng cùng định lý đó cho các dàn đến từ các trường số. T2 Lý thuyết số đại số là cuốn sách của bộ sách về các trường số, và Chương 5 của nó chứng minh định lý này. Vành $\mathbb{Z}[X]/(X^n + 1)$ của Chương 11 là một ví dụ về các vành mà nó nghiên cứu.
 
 ## Chứng minh, tính ngẫu nhiên và máy tính lượng tử
 
-Ba chủ đề của cuốn sách này có những cuốn riêng trong kế hoạch của bộ sách. Chương 9 đã gặp chứng minh tương tác, và D14 bàn tiếp về chúng. Chương 2 đã gặp tính giả ngẫu nhiên, và D16 bàn tiếp về nó. Các Mục 5.8, 6.8 và 10.8 đã dùng một máy tính lượng tử như một cỗ máy tìm chu kỳ và chuẩn bị các trạng thái, và C38 là cuốn sách về tính toán lượng tử. Chưa cuốn nào trong ba cuốn này được viết, và cuốn sách này không khẳng định gì về nội dung của chúng.
+Ba chủ đề của cuốn sách này dẫn đến các cuốn khác. Chương 9 đã gặp chứng minh tương tác, và chúng thuộc về D14 Độ phức tạp tính toán, cuốn sách về các lớp bài toán. @sec:rsac-factoring cùng các Mục 6.8 và 10.8 đã dùng một máy tính lượng tử như một cỗ máy tìm chu kỳ và chuẩn bị các trạng thái. Chương 8 của D14 định nghĩa mạch lượng tử và lớp các bài toán mà chúng giải được trong thời gian đa thức. D14 cần D12, F5 Tính toán được và D4 Phương pháp xác suất, nên hãy đọc các cuốn này trước. Chương 2 đã gặp tính giả ngẫu nhiên. Kế hoạch của bộ sách có cuốn D16 cho chủ đề này, và C38 cho tính toán lượng tử, nhưng hai cuốn này chưa được viết.
 
 ## Chọn một con đường
 
-Nếu bạn thích các phép quy dẫn của các Chương 1 và 2, hãy đọc D12. Nếu bạn thích các cuộc tấn công vào đường cong trong Chương 7, hãy trở lại T4 và đọc các chương cuối của nó. Nếu bạn thích các dàn của Chương 10, hãy đọc N8 để có công thức tổng, và sau này đọc T2 khi cuốn đó được viết. Nếu bạn thích các mã của Chương 11, hãy đọc D5.
+Nếu bạn thích các phép quy dẫn của các Chương 1 và 2, hãy đọc D12. Nếu bạn thích các cuộc tấn công vào đường cong trong Chương 7, hãy trở lại T4 và đọc các chương cuối của nó. Nếu bạn thích các dàn của Chương 10, hãy đọc N8 để có công thức tổng, rồi đọc T2. Nếu bạn thích các mã của Chương 11, hãy đọc D5.
 
 ## Sách
 

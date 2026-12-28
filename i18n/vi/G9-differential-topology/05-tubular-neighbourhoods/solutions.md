@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G9-differential-topology/05-tubular-neighbourhoods/solutions.md
-source_hash: "c80326fd"
+source_hash: "ba7e6438"
 translator: agent
 reviewed_by: ""
 ---
@@ -172,6 +172,7 @@ Giả sử không có $\varepsilon' > 0$ nào để $\theta$ là đơn ánh trê
 *Trường hợp $d = 1$.* Chọn một mêtric trên $M$. Trường vectơ ứng với $\alpha$, chia cho $|\alpha|^2$, là một trường $V$ với $\alpha(V) = 1$. Dòng $\theta_s$ của nó tồn tại với mọi thời gian, và $f(\theta_s(x)) = f(x) + s$. Cho $x$ và $x'$ là hai điểm của cùng một thớ, và cho $\gamma$ là một đường đi trong $M$ từ $x$ đến $x'$. Số $\int_\gamma \alpha$ là một số nguyên $k$, vì $f(x) = f(x')$. Có một đường cong đóng có tích phân $-k$, và nếu thêm một đường đi đến $x'$ và quay lại thì nó bắt đầu tại $x'$. Hãy nối nó vào $\gamma$. Vậy ta có thể giả sử rằng $\int_\gamma \alpha = 0$. Gọi $a(t)$ là tích phân của $\alpha$ trên $\gamma$ từ $0$ đến $t$. Đường đi $t \mapsto \theta_{-a(t)}(\gamma(t))$ ở lại trong thớ, vì $f(\gamma(t)) = f(x) + a(t)$. Nó đi từ $x$ đến $x'$, vì $a(0) = a(1) = 0$. Vậy thớ liên thông.
 
 *Trường hợp tổng quát.* Dạng $\alpha/d$ cho một ánh xạ $f_1$ có các thớ liên thông, và $f = m \circ f_1$ với $m(t) = d \cdot t$ trên $\mathbb{R}/\mathbb{Z}$. Mỗi điểm có $d$ nghịch ảnh qua $m$. Vậy một thớ của $f$ là hợp của $d$ thớ của $f_1$, và các thớ này đóng, rời nhau và liên thông.
+
 3. Ở đây $f(x, y) = 2x + 4y$ theo modulo $1$. Một đường cong đóng thuộc lớp $(p, q)$ có tích phân $2p + 4q$, nên $d = 2$, và $f_1(x, y) = x + 2y$. Thớ của $f$ trên $c$ gồm hai đường cong đóng $x + 2y = \frac c2$ và $x + 2y = \frac{c + 1}{2}$ theo modulo $1$. Cả hai đều thẳng và đi theo hướng $(-2, 1)$.
 :::
 
@@ -199,7 +200,7 @@ Với $s = 1$, quy tắc cho $g^{-1} \circ f$, trùng với định nghĩa đầ
 ::: solution exr:tubn-tischler
 *1 kéo theo 2.* Cho $f \colon M \to \mathbb{R}/\mathbb{Z}$ là một phép ngập và đặt $\alpha = f^*(dt)$. Dạng này đóng, vì $dt$ đóng, và nó không có không điểm, vì $df_x$ là toàn ánh với mỗi $x$.
 
-*2 kéo theo 1.* Cho $\alpha$ là một dạng đóng không có không điểm. Đồng điều của đa tạp compact $M$ là hữu hạn sinh, như G5 đã nói trong @sec:pdual-consequences. Vậy $H_1(M)$ là tổng của một nhóm hữu hạn và một nhóm tự do có cơ sở $a_1, \dots, a_b$. Theo @thm:shom-hurewicz, mỗi $a_i$ là lớp của một đường cong đóng $c_i$, và ta có thể chọn đường cong này trơn. Theo @thm:drc-de-rham, có các $1$-dạng đóng $\beta_1, \dots, \beta_b$ với $\int_{c_i} \beta_j = 1$ khi $i = j$ và bằng $0$ khi $i \neq j$. Với các số thực $\varepsilon_j$, dạng
+*2 kéo theo 1.* Cho $\alpha$ là một dạng đóng không có không điểm. Đồng điều của đa tạp compact $M$ là hữu hạn sinh, như G5 đã nói trong @sec:pdual-consequences. Vậy $H_1(M)$ là tổng của một nhóm hữu hạn và một nhóm abel tự do có cơ sở $a_1, \dots, a_b$. Theo @thm:shom-hurewicz, mỗi $a_i$ là lớp của một đường cong đóng $c_i$, và ta có thể chọn đường cong này trơn. Theo @thm:drc-de-rham, có các $1$-dạng đóng $\beta_1, \dots, \beta_b$ với $\int_{c_i} \beta_j = 1$ khi $i = j$ và bằng $0$ khi $i \neq j$. Với các số thực $\varepsilon_j$, dạng
 $$ \alpha' = \alpha + \sum_{j=1}^b \varepsilon_j \beta_j $$ {#eq:tubn-rational-form}
 là đóng, và $\int_{c_i} \alpha' = \int_{c_i} \alpha + \varepsilon_i$. Chọn một mêtric. Vì $M$ compact, $|\alpha|$ có một giá trị nhỏ nhất dương, và các $|\beta_j|$ bị chặn. Vậy khi các $\varepsilon_j$ nhỏ, dạng $\alpha'$ không có không điểm. Các số hữu tỉ trù mật, nên ta có thể chọn các $\varepsilon_i$ nhỏ sao cho mọi số $\int_{c_i} \alpha'$ đều là số hữu tỉ.
 

@@ -9,7 +9,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G1 | Topology | undergraduate | 2 | N3, F3 | 400 |
 | G2 | Classical Geometry | undergraduate | 2 | A2, A3, G24 | 350 |
 | G3 | Curves and Surfaces | undergraduate | 2 | N2, A2 | 413 |
-| G4 | Manifolds | undergraduate | 3 | G1, A2, N2 | 500 |
+| G4 | Manifolds | undergraduate | 3 | G1, A2, N2 | 556 |
 | G5 | Algebraic Topology | undergraduate | 3 | G1, A4 | 500 |
 | G6 | Riemann Surfaces | undergraduate | 4 | N5, G4, G5 | 400 |
 | G7 | Algebraic Varieties | undergraduate | 4 | A7, G1 | 467 |
@@ -19,7 +19,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G11 | Characteristic Classes | graduate | | G8 | 400 |
 | G12 | Lie Groups | graduate | | G4, G5, A9, N7 | 450 |
 | G13 | Schemes | graduate | | G7, F6 | 502 |
-| G14 | Cohomology of Schemes | graduate | | G13, A10 | 450 |
+| G14 | Cohomology of Schemes | graduate | | G13, A10 | 513 |
 | G15 | Complex Geometry | graduate | | G6, G11, N11 | 450 |
 | G16 | Symplectic Geometry | graduate | | G5, C8 | 450 |
 | G17 | Geometric Group Theory | graduate | | G3, G5, N7 | 400 |
@@ -51,7 +51,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G43 | Set-Theoretic Topology | research | | F9, G27 | 350 |
 | G44 | Minimal Surfaces and Scalar Curvature | research | | G8, N20 | 400 |
 
-Totals: 44 volumes, 18,789 pages; by level: high 1 volume, 350 pages; undergraduate 7 volumes, 3,030 pages (year 2: 3 volumes, 1,163 pages; year 3: 2 volumes, 1,000 pages; year 4: 2 volumes, 867 pages); graduate 17 volumes, 7,409 pages; research 19 volumes, 8,000 pages.
+Totals: 44 volumes, 18,908 pages; by level: high 1 volume, 350 pages; undergraduate 7 volumes, 3,086 pages (year 2: 3 volumes, 1,163 pages; year 3: 2 volumes, 1,056 pages; year 4: 2 volumes, 867 pages); graduate 17 volumes, 7,472 pages; research 19 volumes, 8,000 pages.
 
 ## High
 
@@ -170,7 +170,7 @@ slug: manifolds
 level: undergraduate
 year: 3
 prereqs: [G1, A2, N2]
-pages: 500
+pages: 556
 msc: [58A, 57R]
 status: released
 ```
@@ -220,7 +220,7 @@ year: 4
 prereqs: [N5, G4, G5]
 pages: 400
 msc: [30F, 14H]
-status: writing
+status: released
 ```
 
 **Why read it.** A Riemann surface is where a many-valued function, such as the square root, becomes a single-valued one. This volume shows you that compact Riemann surfaces and smooth projective curves are the same objects, and you will use the Riemann-Roch theorem to count the functions with given poles.
@@ -244,7 +244,7 @@ year: 4
 prereqs: [A7, G1]
 pages: 467
 msc: [14A, 14H, 14N]
-status: writing
+status: released
 ```
 
 **Why read it.** The solutions of polynomial equations form shapes with their own geometry. This volume teaches you to work with these varieties: to find their dimension, to see where they are singular and to count their intersections, up to the 27 lines on every smooth cubic surface.
@@ -269,7 +269,7 @@ level: graduate
 prereqs: [G3, G4, G5]
 pages: 450
 msc: [53C]
-status: writing
+status: released
 ```
 
 **Why read it.** Riemannian geometry measures lengths and angles on a manifold, and from them curvature. This volume shows you how curvature controls the shape of a space: positive Ricci curvature forces a complete manifold to close up, and nonpositive sectional curvature makes its universal cover a copy of R^n.
@@ -294,7 +294,7 @@ level: graduate
 prereqs: [G4, G5]
 pages: 507
 msc: [57R, 58E]
-status: writing
+status: released
 ```
 
 **Why read it.** How many smooth structures can a sphere carry? This volume gives you the tools that answer such questions: transversality, Morse functions, handles and cobordism. You will see the h-cobordism theorem prove the Poincaré conjecture in high dimensions, and Milnor's exotic 7-spheres.
@@ -369,7 +369,7 @@ level: graduate
 prereqs: [G4, G5, A9, N7]
 pages: 450
 msc: [22E, 22C, 17B]
-status: writing
+status: released
 ```
 
 **Why read it.** The symmetries of space form groups that are also manifolds: rotations, Lorentz transformations, unitary matrices. This volume shows you how the Lie algebra codes a whole Lie group, and how the compact Lie groups are classified and represented.
@@ -394,7 +394,7 @@ level: graduate
 prereqs: [G7, F6]
 pages: 502
 msc: [14A]
-status: writing
+status: released
 ```
 
 **Why read it.** Schemes put number theory and geometry in one language: the ring of integers and a plane curve become spaces of the same kind. This volume teaches you that language, so that you can read modern algebraic geometry and arithmetic geometry.
@@ -417,16 +417,16 @@ title: Cohomology of Schemes
 slug: cohomology-of-schemes
 level: graduate
 prereqs: [G13, A10]
-pages: 450
+pages: 513
 msc: [14F, 14C]
-status: planned
+status: writing
 ```
 
 **Why read it.** Cohomology measures how far local solutions are from gluing to global ones. On a projective variety it is finite, and its dimensions give the invariants of classical geometry: the genus, Riemann-Roch, intersection numbers. This volume computes them and proves the duality that links them.
 
 **Milestone.** Serre duality on a projective Cohen-Macaulay scheme, with the Riemann-Roch theorems for curves and surfaces as its first uses.
 
-**Chapters.** 1 Derived functor cohomology of sheaves; 2 Čech cohomology; 3 The cohomology of projective space; 4 Serre's finiteness and vanishing theorems; 5 Serre duality; 6 Riemann-Roch for curves; 7 Riemann-Roch for surfaces; 8 Cohomology and base change, semicontinuity; 9 Hilbert polynomials; 10 Algebraic de Rham cohomology and the Hodge-to-de Rham spectral sequence; 11 Chow groups and intersection theory.
+**Chapters.** 1 Derived functor cohomology of sheaves; 2 Čech cohomology; 3 The cohomology of projective space; 4 Serre's finiteness and vanishing theorems; 5 Serre duality; 6 Riemann-Roch for curves; 7 Riemann-Roch for surfaces; 8 Cohomology and base change, semicontinuity; 9 Hilbert polynomials; 10 Algebraic de Rham cohomology and the Hodge-to-de Rham spectral sequence; 11 Characteristic p and the degeneration of the spectral sequence; 12 Chow groups and first Chern classes; 13 Chern classes and intersection theory.
 
 **Recent research.** Prismatic cohomology (Bhatt and Scholze, 2022), which joins de Rham, crystalline and étale cohomology in mixed characteristic; its home is T14. Counterexamples to the Hochschild-Kostant-Rosenberg theorem in characteristic p (Antieau, Bhatt and Mathew, 2021). Sheaf cohomology on a site in Mathlib.
 
@@ -469,7 +469,7 @@ level: graduate
 prereqs: [G5, C8]
 pages: 450
 msc: [53D, 37J]
-status: planned
+status: writing
 ```
 
 **Why read it.** The phase space of classical mechanics carries a symplectic form, and Hamilton's equations give the flows that keep it. This volume shows you that symplectic maps are more rigid than maps that keep volume: a ball does not fit through a thin cylinder by a symplectic map, even when its volume fits.
@@ -494,7 +494,7 @@ level: graduate
 prereqs: [G3, G5, N7]
 pages: 400
 msc: [20F, 57M]
-status: writing
+status: released
 ```
 
 **Why read it.** A finitely generated group is also a metric space, and its geometry at large scale tells you algebraic facts about it. This volume teaches you to see groups this way, and you will prove that a group of polynomial growth has a nilpotent subgroup of finite index.

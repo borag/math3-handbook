@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/A6-modules/00-front/01-a6-how-to-use.md
-source_hash: "d15892de"
+source_hash: "14ee2c53"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Mỗi chương có cùng các phần.
 8. Một bản tóm tắt.
 9. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo và các cuốn sách kinh điển. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Cuốn sách này không có khung nào chứa mã Lean. Nhiều định lý của nó cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, trong thư viện Lean của bộ sách, và mỗi chương có một bài tập bằng Lean. Cuốn F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có nhiều phần của lý thuyết môđun, gồm dãy khớp, môđun xạ ảnh và môđun nội xạ, tích tensor, môđun nửa đơn, định lý Artin-Wedderburn, căn Jacobson và tương đương Morita. Nó không có định lý Krull-Schmidt, định lý Skolem-Noether, định lý tâm hóa tử kép hay định lý Frobenius, nên các định lý về những điều này chưa có chứng minh trong Lean.
+Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Nhiều định lý của sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, trong thư viện Lean của bộ sách, và mỗi chương có một bài tập bằng Lean. Cuốn F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6. Thư viện Lean Mathlib có nhiều phần của lý thuyết môđun, gồm dãy khớp, môđun xạ ảnh và môđun nội xạ, tích tensor, môđun nửa đơn, định lý Artin-Wedderburn, căn Jacobson và tương đương Morita. Nó không có định lý Krull-Schmidt, định lý Skolem-Noether, định lý tâm hóa tử kép hay định lý Frobenius, nên các định lý về những điều này chưa có chứng minh trong Lean.
 
 ## Cách đọc
 
@@ -78,7 +78,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 
 - Phần cốt lõi, cho mọi bạn đọc: các Chương 1 đến 3, 5 và 6.
 - Lộ trình hướng tới biểu diễn của nhóm hữu hạn (A8): các Chương 1 đến 3, 5, 6 và 9 đến 13.
-- Lộ trình hướng tới đại số giao hoán (A7): các Chương 1 đến 7 và 9, và các Mục 12.1 đến 12.3 về căn và bổ đề Nakayama.
+- Lộ trình hướng tới đại số giao hoán (A7): các Chương 1 đến 7 và 9, và các Mục 8.1 đến 8.5 và 12.1 đến 12.5. Bạn cần Chương 8 cho tới các iđêan Fitting, và Chương 12 cho căn, bổ đề Nakayama và các vành Artin. Các Mục 12.4 và 12.5 trích dẫn bốn kết quả về vành nửa đơn của các Chương 10 và 11. Trên lộ trình này, bạn hãy đọc phát biểu của chúng và tạm thừa nhận chúng.
 - Lộ trình hướng tới đại số đồng điều (A10): các Chương 1 đến 3 và 5 đến 8, cùng với các Chương 13 và 14 cho hai mục của nó.
 - Lộ trình hướng tới đại số Lie và vành không giao hoán (A9 và A18): các Chương 1, 2, 5, 8, 9 và 10.
 - Lộ trình cho tính toán và ứng dụng: các Chương 1 đến 5.

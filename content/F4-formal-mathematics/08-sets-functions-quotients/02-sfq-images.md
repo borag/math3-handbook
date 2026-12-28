@@ -85,7 +85,10 @@ example (α β : Type) (f : α → β) (s₁ s₂ : Set α) :
     · exact ⟨x, Or.inr hx, rfl⟩
 ```
 
-Part 5 is @exr:sfq-image-laws. ∎
+Part 5 is @exr:sfq-image-laws.
+:::
+
+::: lean thm:sfq-image-preimage
 :::
 
 In Mathlib the parts are `Set.image_preimage_subset`, `Set.subset_preimage_image`, `Set.preimage_union`, `Set.preimage_inter`, `Set.preimage_compl`, `Set.image_union` and `Set.image_inter_subset`. The names follow the conventions of Section 5.5: the name reads the left side of the statement, and `subset` marks an inclusion.

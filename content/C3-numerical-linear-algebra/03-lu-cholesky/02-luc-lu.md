@@ -26,7 +26,7 @@ In all three orders, each entry receives the subtractions $- l_{ik} u_{kj}$ in t
 
 A modern processor does arithmetic much faster than it moves data from its main memory, and it keeps recent data in caches, small fast memories near the core. An algorithm is fast when it does many flops on each number that it brings into a cache.
 
-::: definition def:luc-blocked (Blocked algorithm)
+::: definition def:luc-blocked (Blocked algorithm) {lean="none: a definition of a way to arrange the computation for the memory, with no mathematical content to state"}
 A **blocked algorithm** works on blocks of $b$ rows or columns at a time, with $1 < b \ll n$, so that most of its flops are matrix products of blocks. The number $b$ is the block size.
 :::
 
@@ -48,7 +48,7 @@ The blocked form changes when each subtraction happens, not which subtractions h
 
 ## The BLAS
 
-::: definition def:luc-blas (The BLAS)
+::: definition def:luc-blas (The BLAS) {lean="none: a definition of a software interface, with no mathematical content to state"}
 The **BLAS**, the Basic Linear Algebra Subprograms, are a standard set of operations on vectors and matrices in three levels. Level 1 has the operations on vectors, such as $y \leftarrow \alpha x + y$ and $x^{\mathsf T} y$. Level 2 has the operations of a matrix with vectors, such as $y \leftarrow A x + y$, the update $A \leftarrow A + x y^{\mathsf T}$ and the solve $T x = b$ with a triangular $T$. Level 3 has the operations of matrices with matrices, such as $C \leftarrow A B + C$ and the solve $T X = B$.
 :::
 
@@ -60,6 +60,9 @@ For vectors of length $n$ and matrices of order $n$, count the numbers that an o
 
 ::: proof
 The update $\alpha x + y$ does one multiplication and one addition per entry, reads $x$ and $y$ and writes $y$. The product $A x + y$ does one multiplication and one addition per entry of $A$; it reads $A$, $x$ and $y$ and writes $y$, which are $n^{2} + 3n$ numbers, and $2n^{2}/(n^{2} + 3n) < 2$. The product $A B + C$ does $n$ multiplications and $n$ additions for each of the $n^{2}$ entries of $C$; it reads $A$, $B$ and $C$ and writes $C$.
+:::
+
+::: lean prop:luc-blas-ratio
 :::
 
 Only level 3 has a ratio that grows with $n$. If $A$, $B$ and $C$ are blocks of order $b$ that fit together in a cache, the product does $b/2$ flops per number brought from memory. With $b$ in the tens or hundreds, the processor runs near its peak speed.

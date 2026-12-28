@@ -1,7 +1,7 @@
 ---
 title: Đường cong tích phân
 source: content/G4-manifolds/05-vector-fields-flows/02-vff-integral-curves.md
-source_hash: "d26d2b23"
+source_hash: "2f25ffb3"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,12 +35,15 @@ nằm trên $S^2$ và có vận tốc $(-r\sin(\alpha + t), r\cos(\alpha + t), 0
 
 Các định lý của N3 cho các nghiệm của @eq:vff-ode. Chúng cần một điều kiện Lipschitz trên toàn $\mathbb{R}^n$, nên trước hết ta cắt trường.
 
-::: lemma lem:vff-cutoff (Cắt một trường) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: lemma lem:vff-cutoff (Cắt một trường)
 Cho $F \colon W \to \mathbb{R}^n$ trơn trên một tập mở $W \subseteq \mathbb{R}^n$, và cho $\bar{B}$ là một quả cầu đóng trong $W$. Có một ánh xạ trơn $\tilde{F} \colon \mathbb{R}^n \to \mathbb{R}^n$ bằng $F$ trên $\bar{B}$, triệt tiêu bên ngoài một tập con compact của $W$, và là [[lipschitz-map|ánh xạ Lipschitz]] trên $\mathbb{R}^n$.
 :::
 
 ::: proof
 Lấy một quả cầu đóng lớn hơn $\bar{B}'$ trong $W$ có cùng tâm, và một hàm trơn $\beta$ bằng $1$ trên $\bar{B}$ và bằng $0$ bên ngoài $\bar{B}'$, như trong chứng minh của @lem:tgt-bump. Đặt $\tilde{F} = \beta F$ trên $W$ và $\tilde{F} = 0$ bên ngoài $W$. Đạo hàm của nó liên tục và triệt tiêu bên ngoài $\bar{B}'$, nên nó bị chặn bởi một số $L$ nào đó. Theo bất đẳng thức giá trị trung bình của N2, $|\tilde{F}(\mathbf{x}) - \tilde{F}(\mathbf{y})| \le L |\mathbf{x} - \mathbf{y}|$.
+:::
+
+::: lean lem:vff-cutoff
 :::
 
 ::: theorem thm:vff-integral-curves (Đường cong tích phân)
@@ -66,7 +69,7 @@ Cho $X$ là một trường vectơ trơn trên $M$ và $p \in M$.
 
 Trên mặt xuyến, các đường cong tích phân của một trường hằng là các đường thẳng trong các bản đồ góc. Dáng điệu của chúng phụ thuộc vào hệ số góc, như trong @fig:vff-kronecker.
 
-::: proposition prop:vff-kronecker (Dòng Kronecker) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:vff-kronecker (Dòng Kronecker)
 Cho $\alpha \in \mathbb{R}$, và cho $X = \partial/\partial u + \alpha \, \partial/\partial v$ trên mặt xuyến $T^2$ của @eq:smf-torus. Đường cong tích phân cực đại đi qua $\mathbf{x}(u_0, v_0)$ là
 $$ \gamma(t) = \mathbf{x}(u_0 + t, \ v_0 + \alpha t) , \qquad t \in \mathbb{R} . $$ {#eq:vff-kronecker}
 
@@ -79,6 +82,9 @@ Trong một bản đồ góc chứa $(u_0 + t, v_0 + \alpha t)$, đường cong 
 
 1. Tại thời điểm $t + 2\pi b$, các góc đã tăng thêm $2\pi b$ và $2\pi a$, và $\mathbf{x}$ tuần hoàn với chu kỳ $2\pi$ theo mỗi góc.
 2. Mặt xuyến tròn xoay vi phôi với $S^1 \times S^1 \subseteq \mathbb{C}^2$ qua $\mathbf{x}(u, v) \mapsto (e^{iu}, e^{iv})$. Qua ánh xạ này, $\gamma(2\pi s)$ trở thành $(e^{iu_0} e^{2\pi i s}, e^{iv_0} e^{2\pi i \alpha s})$. Đây là đường thẳng trù mật của @prop:sie-dense-line, nhân với điểm cố định $(e^{iu_0}, e^{iv_0})$. Phép nhân với một điểm cố định là một đồng phôi của $S^1 \times S^1$, nên nó giữ nguyên cả hai tính chất.
+:::
+
+::: lean prop:vff-kronecker
 :::
 
 Một dòng loại này là một **dòng Kronecker**, hay một **dòng tuyến tính trên xuyến**. Với $\alpha = 2/3$, đường cong khép lại sau khi $u$ quay ba vòng và $v$ quay hai vòng. Với $\alpha = \sqrt{2}$, nó không bao giờ khép lại, và khi $t$ tăng, nó đi tới gần mọi điểm của mặt xuyến.

@@ -1,7 +1,7 @@
 ---
 title: Các phương pháp dùng hai không gian Krylov
 source: content/C3-numerical-linear-algebra/11-gmres/07-gmr-bicg.md
-source_hash: "4037b0ba"
+source_hash: "f49fadd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ với $\tilde{T}_k$ ba đường chéo, giờ không đối xứng. Các cột c
 
 ::: definition def:gmr-bicg (BiCG)
 Cho $\tilde{r}_0$ thỏa mãn $\tilde{r}_0^{\mathsf T} r_0 \ne 0$. **Phương pháp gradient song liên hợp**, BiCG, lấy $x_k \in x_0 + \mathcal{K}_k(A, r_0)$ với $r_k \perp \mathcal{K}_k(A^{\mathsf T}, \tilde{r}_0)$.
+:::
+
+::: lean def:gmr-bicg
 :::
 
 Với $A$ đối xứng xác định dương và $\tilde{r}_0 = r_0$, đây là phương pháp gradient liên hợp. Trong trường hợp tổng quát, nó lấy $x_k = x_0 + V_k y$ với $T_k y = \beta e_1$, phương pháp tương tự của FOM. Các hệ thức truy hồi ghép đôi của phương pháp gradient liên hợp vẫn dùng được [@fletcher1976].
@@ -60,7 +63,7 @@ BiCG cần $A^{\mathsf T}$, mà có thể không có sẵn. Phần dư của nó
 6. | $\beta \leftarrow (\hat{r}^{\mathsf T} r_{k + 1} / \hat{r}^{\mathsf T} r_k)(\alpha / \omega)$, $\ p_{k + 1} \leftarrow r_{k + 1} + \beta (p_k - \omega v)$
 :::
 
-@fig:gmr-bicg so sánh bốn phương pháp trên một bài toán. Để giảm phần dư đi một thừa số $10^{-6}$, GMRES cần 46 phép nhân, BiCGSTAB 76, QMR 104 và BiCG 106. Phần dư BiCG tăng lên trên $300 \lVert b \rVert$ trước khi giảm, và QMR theo cùng xu hướng đó một cách trơn tru. GMRES dùng ít phép nhân nhất, nhưng bộ nhớ và khối lượng công việc của nó tăng theo $k$.
+@fig:gmr-bicg so sánh bốn phương pháp trên một bài toán. Để giảm phần dư đi một thừa số $10^{-6}$, GMRES cần 46 phép nhân và BiCGSTAB cần 76. QMR và BiCG mỗi phương pháp cần từ 100 đến 110; con số chính xác phụ thuộc vào cách làm tròn của máy. Phần dư BiCG tăng lên trên $300 \lVert b \rVert$ trước khi giảm, và QMR theo cùng xu hướng đó với những bước nhảy nhỏ hơn nhiều. GMRES dùng ít phép nhân nhất, nhưng bộ nhớ và khối lượng công việc của nó tăng theo $k$.
 
 ::: figure fig:gmr-bicg {fig=c3-gmr-bicg width=0.85}
 BiCG, QMR, BiCGSTAB và GMRES đầy đủ trên ma trận đối lưu-khuếch tán của lưới $20 \times 20$ với $w = 20$, theo số phép nhân với $A$ hoặc $A^{\mathsf T}$. Với QMR, đường cong là phần dư thật.
@@ -79,7 +82,7 @@ Bộ tiền điều kiện quan trọng hơn việc chọn giữa các phương 
 
 Với Gram-Schmidt cải biên, các vectơ Arnoldi mất tính trực giao, như các vectơ Lanczos (@sec:arn-finite). Với GMRES điều này không gây hại. Cho $\varepsilon_{\mathrm{mach}}$ là epsilon máy.
 
-::: theorem thm:gmr-mgs-stable (Paige, Rozložník và Strakoš)
+::: theorem thm:gmr-mgs-stable (Paige, Rozložník và Strakoš) {lean="none: một phát biểu về sai số làm tròn trong dấu phẩy động với một đa thức pi(n) không xác định, và cuốn sách không có mô hình dấu phẩy động trong Lean"}
 Cho $A$ khả nghịch với $\varepsilon_{\mathrm{mach}} \, \kappa(A) \, n^{c}$ đủ nhỏ với một hằng số $c$ vừa phải. GMRES với Gram-Schmidt cải biên trong dấu phẩy động tính được, ở một bước $k \le n$ nào đó, một $x_k$ có sai số ngược theo chuẩn
 $$ \frac{\lVert b - A x_k \rVert}{\lVert b \rVert + \lVert A \rVert \lVert x_k \rVert} \le \pi(n) \, \varepsilon_{\mathrm{mach}} , $$
 trong đó $\pi(n)$ là một đa thức bậc thấp theo $n$.

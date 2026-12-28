@@ -60,7 +60,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. They have the definitions, the theorems with full proofs, and worked examples with numbers. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make.
 5. Algorithms. Each chapter gives algorithms with programs in the language Go. Examples are the test of the pentagon for a finite group, the braid group acting on a free group, and the search for all families of maps that respect the tensor product. The programs are in the folder `examples/F14` of the source of the book, with tests that check their numbers.
-6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has monoidal, braided, rigid and enriched categories, the coherence theorem, Hopf algebras, Day convolution, and Tannaka reconstruction for finite groups. We found no braid group in it, no comodules, no categorical trace and no Tannakian categories. So the theorems of Chapters 11 and 12 still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
+6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has monoidal, braided, rigid and enriched categories, the coherence theorem, Hopf algebras, Day convolution, and Tannaka reconstruction for finite groups. We found no braid group in it, no comodules, no categorical trace and no Tannakian categories. So the theorems of Chapters 11 and 12 still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1 teaches how to read Lean, from Section 1.6 on.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.
@@ -99,9 +99,9 @@ The letter $S$ is the antipode of a Hopf algebra, and $S_n$ is the symmetric gro
 
 ## The four parts
 
-Part I, Chapters 1 to 3, is on the rules of the calculus. Chapter 1 has the examples, the unit, and associators that no change of notation can remove. Chapter 2 proves Mac Lane's coherence theorem: each diagram of associators and unit maps commutes. The proof lets the category act on itself, as in Cayley's theorem for groups. Chapter 3 proves that string diagrams are correct. Two pictures that differ by a move of independent boxes have the same value in every monoidal category, and no other equation holds in all of them.
+Part I, Chapters 1 to 3, is on the rules of the calculus. Chapter 1 has the examples, the unit, and associators that no change of notation can remove. Chapter 2 proves Mac Lane's coherence theorem: each formal diagram of associators and unit maps commutes. The proof lets the category act on itself, as in Cayley's theorem for groups. Chapter 3 proves that string diagrams are correct. Two pictures that differ by a move of independent boxes have the same value in every monoidal category, and no other equation holds in all of them.
 
-Part II, Chapters 4 to 6, adds structure inside a monoidal category. Chapter 4 has monoids with their modules, comonoids, and Hopf algebras, which join both. Chapter 5 is on swapping two factors. Its hero is the braid group, and its main theorem says that braids decide each equation between braidings. Chapter 6 is on duals. It proves that every natural map between monoidal functors is an isomorphism if all objects have duals, and it defines traces and dimensions.
+Part II, Chapters 4 to 6, adds structure inside a monoidal category. Chapter 4 has monoids with their modules, comonoids, and Hopf algebras, which join both. Chapter 5 is on swapping two factors. Its hero is the braid group, and its main theorem says that braids decide each equation between braidings. Chapter 6 is on duals. It proves that every monoidal natural map between monoidal functors is an isomorphism if all objects have duals, and it defines traces and dimensions.
 
 Part III, Chapters 7 and 8, is on two tools. In Chapter 7 the morphisms of a category form an object of another category, and one of the examples is a metric space. Chapter 8 has the calculus of ends and coends. It gives a tensor product of functors and the convolution of Day. Both chapters need only a little of Chapter 1, so you can read them early.
 
@@ -116,5 +116,5 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Pictures: Sections 1.2 to 1.7, 2.2 to 2.5, 3.2 to 3.8, 5.2 to 5.5 and 6.2 to 6.7.
 - Hopf algebras: Sections 1.2, 1.3, 1.5, 1.6, 2.2 to 2.5 and 3.2 to 3.4. Then read Chapter 4 and Sections 6.2, 9.2, 9.3 and 9.6.
 - Enrichment and coends, a path that you can read first: Sections 1.2 and 1.5, and Chapters 7 and 8.
-- The path to F25 Tensor Categories: Chapters 1 to 6, and Sections 8.2 to 8.6, 9.2 to 9.7, 11.4 and 12.7.
+- The path to F25 Tensor Categories: Chapters 1 to 6, and Sections 8.2 to 8.6, 9.2 to 9.7, 11.4, 12.2 and 12.7.
 - A course of one semester: Sections 1.2 to 1.7, 2.2 to 2.5, 3.2 to 3.4, 4.2 to 4.5 and 4.8. Then read Sections 5.2 to 5.6, 6.2 to 6.6, 9.2, 9.3 and 10.2 to 10.6.

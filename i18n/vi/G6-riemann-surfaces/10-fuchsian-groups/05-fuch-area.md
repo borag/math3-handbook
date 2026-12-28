@@ -1,7 +1,7 @@
 ---
 title: "Diện tích và ký hiệu"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/05-fuch-area.md
-source_hash: "695da11c"
+source_hash: "a707c67d"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một **điểm nhọn của nhóm Fuchs** $\Gamma$ là một điểm của $\ma
 ::: lean def:fuch-cusp
 :::
 
-Một *đa giác cơ bản* của $\Gamma$ là một đa giác trắc địa $P$, có thể có các đỉnh ở vô cực, đồng thời là một miền cơ bản. Ngoài ra, đa giác đó phải có một phép ghép cạnh bằng các phần tử của $\Gamma$. Chẳng hạn, một miền Dirichlet compact là một đa giác cơ bản, theo @thm:fuch-dirichlet. Miền modula $F$ là một đa giác cơ bản, với một đỉnh ở vô cực, là điểm nhọn $\infty$.
+Một *đa giác cơ bản* của $\Gamma$ là một đa giác trắc địa $P$, có thể có các đỉnh ở vô cực, đồng thời là một miền cơ bản. Ngoài ra, đa giác đó phải có một phép ghép cạnh bằng các phần tử của $\Gamma$. Chẳng hạn, một miền Dirichlet compact là một đa giác cơ bản. Theo @thm:fuch-dirichlet, miền như vậy là một đa giác trắc địa và một miền cơ bản, và Mục 10.3 xây dựng phép ghép cạnh của nó. Miền modula $F$ là một đa giác cơ bản, với một đỉnh ở vô cực, là điểm nhọn $\infty$.
 
 Thêm vào $P$ các đỉnh ở vô cực của nó và dán các cạnh. Kết quả là một mặt đóng theo @prop:cw-word-surface. Mỗi $g_s$ đảo chiều đi quanh $P$, nên trong từ của $P$ mỗi chữ cái xuất hiện một lần với mỗi số mũ. Vậy theo @thm:cw-classification, mặt đó là $S^2$ hoặc một $M_g$ nào đó, và nó có một giống $g$. Cho $v \in H$ là một đỉnh của $P$ với chu trình $v_1, \dots, v_n$, và cho $m = |\Gamma_v|$. Nếu ta đi quanh $v$ băng qua các cạnh như trong Mục 10.4, ta chỉ gặp các đa giác $hP$ với $h v_k = v$ với một $k$ nào đó. Chúng lấp đầy một đĩa quanh $v$ đúng một lần, nên không có $hP$ nào khác chứa $v$. Với mỗi $k$ có $m$ phần tử $h$ như vậy. Vậy tổng các góc của chu trình là $\frac{2 \pi}{m}$.
 
@@ -31,6 +31,7 @@ Các $m_i$ là cấp của các điểm eliptic trong $H/\Gamma$. Nếu $P$ comp
 
 ::: theorem thm:fuch-area (Diện tích của một nhóm Fuchs) {lean="none: Mathlib không có diện tích hyperbolic của một miền cơ bản"}
 Cho $\Gamma$ là một nhóm Fuchs.
+
 1. Hai miền cơ bản của $\Gamma$ có biên với diện tích $0$ thì có cùng diện tích. Với một nhóm con có chỉ số hữu hạn $n$ trong $\Gamma$, diện tích này lớn gấp $n$ lần.
 2. Nếu $\Gamma$ có một đa giác cơ bản và ký hiệu $(g; m_1, \dots, m_r; s)$ thì diện tích này là
 $$ 2 \pi \Big( 2g - 2 + s + \sum_{i=1}^r \Big( 1 - \frac{1}{m_i} \Big) \Big) . $$ {#eq:fuch-area}

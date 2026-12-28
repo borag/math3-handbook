@@ -1,7 +1,7 @@
 ---
 title: CG từ Lanczos
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/02-cgm-derivation.md
-source_hash: "1cb63d62"
+source_hash: "b8efcd77"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,15 +14,21 @@ C1 đã giới thiệu phương pháp gradient liên hợp như một phiên b�
 Cho $A$ đối xứng xác định dương. **Chuẩn năng lượng** hay chuẩn A của một vectơ $x$ là $\lVert x \rVert_A = (x^{\mathsf T} A x)^{1/2}$. Nó sinh ra từ tích trong $\langle x, y \rangle_A = x^{\mathsf T} A y$.
 :::
 
+::: lean def:cgm-energy-norm
+:::
+
 Cái tên này đến từ cơ học. Với $f(x) = \tfrac12 x^{\mathsf T} A x - b^{\mathsf T} x$, là năng lượng của một hệ đàn hồi rời rạc, ta có $2(f(x) - f(x^{*})) = \lVert x - x^{*} \rVert_A^{2}$. Vậy làm cho $\lVert x - x^{*} \rVert_A$ nhỏ cũng là làm cho năng lượng nhỏ, và ta làm được điều đó mà không cần biết $x^{*}$.
 
 ::: definition def:cgm-conjugate (Các hướng liên hợp)
 Hai vectơ $p$ và $q$ là liên hợp theo A khi $p^{\mathsf T} A q = 0$, nghĩa là khi chúng trực giao theo $\langle \cdot , \cdot \rangle_A$. Các vectơ khác không $p_0, \dots, p_{k - 1}$ đôi một liên hợp theo A là **các hướng liên hợp**.
 :::
 
+::: lean def:cgm-conjugate
+:::
+
 Các hướng liên hợp độc lập tuyến tính, như mọi tập trực giao. Chúng biến việc cực tiểu hóa theo chuẩn năng lượng thành một tổng các bài toán một chiều.
 
-::: proposition prop:cgm-conjugate-directions (Cực tiểu hóa dọc các hướng liên hợp)
+::: proposition prop:cgm-conjugate-directions (Cực tiểu hóa dọc các hướng liên hợp) {lean="none: phép cực tiểu hóa trên x_0 cộng bao tuyến tính của các hướng cần một lập luận chiếu trong tích vô hướng A và các phần dư của hệ thức truy hồi, một chứng minh dài chưa được làm ở đây"}
 Cho $p_0, \dots, p_{k - 1}$ là các hướng liên hợp, $x_0$ là một vectơ, và
 $$ x_{j + 1} = x_j + \alpha_j p_j , \qquad \alpha_j = \frac{p_j^{\mathsf T} r_j}{p_j^{\mathsf T} A p_j} , \qquad r_j = b - A x_j . $$
 Khi đó $x_k$ cực tiểu hóa $\lVert x^{*} - x \rVert_A$ trên $x_0 + \operatorname{span} \{ p_0, \dots, p_{k - 1} \}$.
@@ -52,7 +58,7 @@ Giá trị nhỏ nhất của $\lVert x^{*} - x \rVert_A$ trên $x \in \mathcal{
 
 Giải lại $J_k y_k = \lVert b \rVert e_1$ ở mỗi bước sẽ cần toàn bộ $V_k$. Phân tích của $J_k$ tránh được điều này.
 
-::: theorem thm:cgm-lanczos-cg (CG từ Lanczos)
+::: theorem thm:cgm-lanczos-cg (CG từ Lanczos) {lean="none: phát biểu so sánh các vectơ Galerkin của quá trình Lanczos với các bước lặp của thuật toán Hestenes và Stiefel, vốn là mã giả, và Mathlib không có quá trình nào trong hai quá trình đó"}
 Cho $A$ đối xứng xác định dương, $b \ne 0$, và giả sử quá trình Lanczos từ $b / \lVert b \rVert$ chạy $k$ bước mà không dừng. Cho $x_j$ là các vectơ Galerkin của @eq:cgm-galerkin với $j \le k$, và $x_0 = 0$.
 
 1. Các $x_j$ và $r_j = b - A x_j$ chính là các vectơ của @alg:cgm-cg, phương pháp của Hestenes và Stiefel, và $r_j = (-1)^j \lVert r_j \rVert v_{j + 1}$.

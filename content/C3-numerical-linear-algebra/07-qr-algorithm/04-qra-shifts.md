@@ -8,7 +8,7 @@ A shifted step @eq:qra-step makes the last row run inverse iteration with the sh
 
 The Rayleigh shift is $s = h_{nn} = e_n^{\mathsf T} H e_n$, the Rayleigh quotient of $e_n$. When $h_{n, n - 1}$ is small, $e_n^{\mathsf T}$ is nearly a left eigenvector, and $h_{nn}$ is nearly its eigenvalue.
 
-::: theorem thm:qra-rayleigh-quadratic (The Rayleigh shift converges quadratically)
+::: theorem thm:qra-rayleigh-quadratic (The Rayleigh shift converges quadratically) {lean="none: the bound needs the smallest singular value of a leading block and the exact form of one QR step by Givens rotations, and Mathlib has neither"}
 Let $H$ be upper Hessenberg of order $n$, let $s = h_{nn}$ and $\varepsilon = \lvert h_{n, n - 1} \rvert$. Let $H_{11}$ be the leading principal submatrix of order $n - 1$, and let $H_{11} - s I$ have the smallest singular value $\delta > 0$. Then the step @eq:qra-step gives
 $$ \lvert h'_{n, n - 1} \rvert \le \frac{\varepsilon^{2} \lVert H(1{:}n{-}1, n) \rVert_2}{\delta^{2}} . $$ {#eq:qra-rayleigh-bound}
 If $H$ is symmetric tridiagonal, then $\lvert h'_{n, n - 1} \rvert \le \varepsilon^{3} / \delta^{2}$.
@@ -44,6 +44,9 @@ Let $H$ have rows $(0, 1)$ and $(1, 0)$. With the Rayleigh shift $s = h_{22} = 0
 The matrix $H - s I = H$ is orthogonal, so its QR factorization with positive diagonal is $H = H \cdot I$. Then $H' = R Q + 0 \cdot I = I H = H$. Another choice of signs changes $Q$ to $Q D$ and $R$ to $D R$, which gives $D H D$. A rotation has determinant 1 and $\det H = -1$, so the rotation $G_1$ of @eq:qra-step that makes $r_{11} = 1$ makes $r_{22} = -1$. It gives $-H = D H D$ with $D = \operatorname{diag}(1, -1)$.
 :::
 
+::: lean prop:qra-rayleigh-fails
+:::
+
 C1 met the same matrix in @ex:evc-qr-stall. The eigenvalues are $1$ and $-1$, and the shift 0 lies halfway between them. Inverse iteration with this shift has the rate 1. The Laplacian of @fig:qra-opening stalls for the same reason: its spectrum is symmetric about the shift 2.
 
 ## The Wilkinson shift
@@ -52,7 +55,7 @@ The [[wilkinson-shift|Wilkinson shift]] is the eigenvalue of the trailing $2 \ti
 
 When $h_{n, n - 1}$ is small, the Wilkinson shift differs from $h_{nn}$ by $O(\varepsilon)$, and by $O(\varepsilon^{2})$ in the symmetric case. The local rates of @thm:qra-rayleigh-quadratic then hold for it too (@exr:qra-rayleigh-quadratic-proof). Its strength is global.
 
-::: theorem thm:qra-wilkinson-global (Global convergence of the Wilkinson shift)
+::: theorem thm:qra-wilkinson-global (Global convergence of the Wilkinson shift) {lean="none: the convergence is about the whole run of the shifted QR algorithm on every unreduced tridiagonal matrix, and Mathlib has no QR algorithm"}
 Let $T$ be a real symmetric unreduced tridiagonal matrix. The QR algorithm with the Wilkinson shift makes $t_{n, n - 1}$ tend to zero for every such $T$. The convergence is at least quadratic, and cubic in the generic case.
 :::
 

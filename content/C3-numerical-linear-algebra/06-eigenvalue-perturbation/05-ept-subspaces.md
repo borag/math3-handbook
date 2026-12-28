@@ -12,6 +12,9 @@ Let $\mathcal{X}$ and $\mathcal{Y}$ be subspaces of $\mathbb{C}^n$ of dimension 
 Let $\cos \theta_1 \ge \dots \ge \cos \theta_k$ be the singular values of $X^{*} Y$, with $0 \le \theta_1 \le \dots \le \theta_k \le \pi / 2$. The numbers $\theta_i$ are the **canonical angles** between $\mathcal{X}$ and $\mathcal{Y}$. We write $\Theta(\mathcal{X}, \mathcal{Y}) = \operatorname{diag}(\theta_1, \dots, \theta_k)$.
 :::
 
+::: lean def:ept-canonical-angles
+:::
+
 They do not depend on the choice of bases. For $k = 1$, $\cos \theta_1 = \lvert x^{*} y \rvert$. If $X^{*} Y = P \cos \Theta \, R^{*}$ is an SVD, the columns of $X P$ and $Y R$ are the principal vectors, pairs at the angles $\theta_i$. @fig:ept-angles shows two planes.
 
 ::: figure fig:ept-angles {fig=c3-ept-angles width=0.75}
@@ -28,7 +31,7 @@ It is also the distance $\lVert X X^{*} - Y Y^{*} \rVert$ of the orthogonal proj
 
 Let $A$ and $A + E$ be Hermitian, with $(A + E) \hat{X} = \hat{X} \hat{\Lambda}_1$ for an $n \times k$ orthonormal $\hat{X}$ and a diagonal $\hat{\Lambda}_1$ with entries in $[a, b]$. Let $A = [X_1, X_2] \operatorname{diag}(\Lambda_1, \Lambda_2) [X_1, X_2]^{*}$ be a unitary diagonalization, with $X_1$ of size $n \times k$.
 
-::: theorem thm:ept-davis-kahan (Davis and Kahan, the sin theta theorem)
+::: theorem thm:ept-davis-kahan (Davis and Kahan, the sin theta theorem) {lean="none: the statement uses the setting of the text, an exact and an approximate invariant subspace, and the proof solves a Sylvester equation with separated spectra, which Mathlib does not treat"}
 In this setting, let $\delta > 0$ and suppose every eigenvalue in $\Lambda_2$ lies outside the interval $(a - \delta, b + \delta)$. Then
 $$ \lVert \sin \Theta(X_1, \hat{X}) \rVert \le \frac{\lVert E \hat{X} \rVert}{\delta} \le \frac{\lVert E \rVert}{\delta} . $$ {#eq:ept-davis-kahan}
 :::

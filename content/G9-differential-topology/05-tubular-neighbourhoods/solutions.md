@@ -168,6 +168,7 @@ Suppose that $\theta$ is not injective on $\partial X \times [0, \varepsilon')$ 
 *Case $d = 1$.* Choose a metric on $M$. The vector field $V$ that belongs to $\alpha$, divided by $|\alpha|^2$, has $\alpha(V) = 1$. Its flow $\theta_s$ exists for all times, and $f(\theta_s(x)) = f(x) + s$. Let $x$ and $x'$ be points of one fibre, and let $\gamma$ be a path in $M$ from $x$ to $x'$. The number $\int_\gamma \alpha$ is an integer $k$, because $f(x) = f(x')$. There is a closed curve with the integral $-k$, and with a path to $x'$ and back it starts at $x'$. Add it to $\gamma$. So we may suppose that $\int_\gamma \alpha = 0$. Let $a(t)$ be the integral of $\alpha$ over $\gamma$ from $0$ to $t$. The path $t \mapsto \theta_{-a(t)}(\gamma(t))$ stays in the fibre, since $f(\gamma(t)) = f(x) + a(t)$. It goes from $x$ to $x'$, since $a(0) = a(1) = 0$. So the fibre is connected.
 
 *General case.* The form $\alpha/d$ gives a map $f_1$ with connected fibres, and $f = m \circ f_1$ with $m(t) = d \cdot t$ on $\mathbb{R}/\mathbb{Z}$. Each point has $d$ preimages under $m$. So a fibre of $f$ is the union of $d$ fibres of $f_1$, which are closed, disjoint and connected.
+
 3. Here $f(x, y) = 2x + 4y$ modulo $1$. A loop of the class $(p, q)$ has the integral $2p + 4q$, so $d = 2$, and $f_1(x, y) = x + 2y$. The fibre of $f$ over $c$ consists of the two closed curves $x + 2y = \frac c2$ and $x + 2y = \frac{c + 1}{2}$ modulo $1$. Both are straight and go in the direction $(-2, 1)$.
 :::
 
@@ -195,7 +196,7 @@ For $s = 1$ the rule gives $g^{-1} \circ f$, which agrees with the first definit
 ::: solution exr:tubn-tischler
 *1 gives 2.* Let $f \colon M \to \mathbb{R}/\mathbb{Z}$ be a submersion and $\alpha = f^*(dt)$. This form is closed, since $dt$ is closed, and it has no zeros, since $df_x$ is onto for each $x$.
 
-*2 gives 1.* Let $\alpha$ be closed without zeros. The homology of the compact manifold $M$ is finitely generated, as G5 says in @sec:pdual-consequences. So $H_1(M)$ is the sum of a finite group and a free group with a basis $a_1, \dots, a_b$. By @thm:shom-hurewicz each $a_i$ is the class of a closed curve $c_i$, and we can choose it smooth. By @thm:drc-de-rham there are closed $1$-forms $\beta_1, \dots, \beta_b$ with $\int_{c_i} \beta_j = 1$ for $i = j$ and $0$ for $i \neq j$. For real numbers $\varepsilon_j$ the form
+*2 gives 1.* Let $\alpha$ be closed without zeros. The homology of the compact manifold $M$ is finitely generated, as G5 says in @sec:pdual-consequences. So $H_1(M)$ is the sum of a finite group and a free abelian group with a basis $a_1, \dots, a_b$. By @thm:shom-hurewicz each $a_i$ is the class of a closed curve $c_i$, and we can choose it smooth. By @thm:drc-de-rham there are closed $1$-forms $\beta_1, \dots, \beta_b$ with $\int_{c_i} \beta_j = 1$ for $i = j$ and $0$ for $i \neq j$. For real numbers $\varepsilon_j$ the form
 $$ \alpha' = \alpha + \sum_{j=1}^b \varepsilon_j \beta_j $$ {#eq:tubn-rational-form}
 is closed, and $\int_{c_i} \alpha' = \int_{c_i} \alpha + \varepsilon_i$. Choose a metric. Since $M$ is compact, $|\alpha|$ has a positive minimum, and the $|\beta_j|$ are bounded. So for small $\varepsilon_j$ the form $\alpha'$ has no zeros. The rational numbers are dense, so we can choose small $\varepsilon_i$ such that all the numbers $\int_{c_i} \alpha'$ are rational.
 

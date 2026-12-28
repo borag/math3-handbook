@@ -18,15 +18,15 @@ Section 10.7 stated the Poisson summation formula for a lattice without proof. N
 
 ## T2 and the geometry of numbers
 
-Chapter 10 stated Minkowski's theorem without proof and used it to bound the shortest vector of a lattice. Number theory uses the same theorem for the lattices that come from number fields. T2 Algebraic Number Theory is the volume of the series on number fields, and the proof of the theorem belongs to its Chapter 5. T2 is not written yet. The ring $\mathbb{Z}[X]/(X^n + 1)$ of Chapter 11 is an example of the rings that it studies.
+Chapter 10 stated Minkowski's theorem without proof and used it to bound the shortest vector of a lattice. Number theory uses the same theorem for the lattices that come from number fields. T2 Algebraic Number Theory is the volume of the series on number fields, and its Chapter 5 proves the theorem. The ring $\mathbb{Z}[X]/(X^n + 1)$ of Chapter 11 is an example of the rings that it studies.
 
 ## Proofs, randomness and quantum computers
 
-Three subjects of this book have volumes of their own in the plan of the series. Chapter 9 met interactive proofs, and D14 takes them up. Chapter 2 met pseudorandomness, and D16 takes it up. Sections 5.8, 6.8 and 10.8 used a quantum computer as a machine that finds periods and prepares states, and C38 is the volume on quantum computing. None of the three is written yet, and this book makes no claim on what they will contain.
+Three subjects of this book lead to other volumes. Chapter 9 met interactive proofs, and they belong to D14 Computational Complexity, the volume on classes of problems. @sec:rsac-factoring and Sections 6.8 and 10.8 used a quantum computer as a machine that finds periods and prepares states. Chapter 8 of D14 defines quantum circuits and the class of the problems that they solve in polynomial time. D14 needs D12, F5 Computability and D4 Probabilistic Method, so read these first. Chapter 2 met pseudorandomness. The plan of the series has the volume D16 for it, and C38 for quantum computing, but these two are not written yet.
 
 ## Choosing a road
 
-If you liked the reductions of Chapters 1 and 2, read D12. If you liked the attacks on curves in Chapter 7, go back to T4 and read its last chapters. If you liked the lattices of Chapter 10, read N8 for the summation formula, and later T2, when it is written. If you liked the codes of Chapter 11, read D5.
+If you liked the reductions of Chapters 1 and 2, read D12. If you liked the attacks on curves in Chapter 7, go back to T4 and read its last chapters. If you liked the lattices of Chapter 10, read N8 for the summation formula, and then T2. If you liked the codes of Chapter 11, read D5.
 
 ## Books
 

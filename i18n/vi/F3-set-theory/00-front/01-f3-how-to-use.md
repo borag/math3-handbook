@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F3-set-theory/00-front/01-f3-how-to-use.md
-source_hash: "e34abcd8"
+source_hash: "a76f350a"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Mỗi chương có các phần giống nhau.
 1. Một hình vẽ và một bài toán mà chương giải quyết.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của F1 mà chương dùng.
-4. Các mục. Mỗi mục bắt đầu bằng một ví dụ nhỏ mà bạn có thể kiểm tra bằng tay hay bằng một chương trình: một tập có ba phần tử được vẽ thành cây, một thứ tự tốt trên năm điểm, một số thứ tự nhỏ hơn $\omega^2$. Sau đó nó đưa ra định nghĩa, định lý với chứng minh đầy đủ, và thêm ví dụ. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
+4. Các mục. Mỗi mục bắt đầu bằng một ví dụ nhỏ mà bạn có thể kiểm tra bằng tay hay bằng một chương trình: một tập có ba phần tử được vẽ thành cây, một thứ tự tốt trên năm điểm, một số thứ tự nhỏ hơn $\omega^2$. Sau đó nó đưa ra định nghĩa, định lý với chứng minh đầy đủ, và thêm ví dụ. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1 dạy cách đọc nó, bắt đầu từ Mục 1.6.
 5. Thuật toán. Một số mục đưa ra một thuật toán, với một chương trình bằng ngôn ngữ Go. Các chương trình nằm trong thư mục `examples/F3` của mã nguồn cuốn sách, cùng với các bài kiểm thử kiểm tra chúng. Chúng mã hóa các tập hữu hạn di truyền bằng số tự nhiên, kiểm tra thứ tự tốt và tính toán với số thứ tự ở dạng chuẩn Cantor. Chúng cũng chạy các dãy Goodstein, liệt kê các cặp bằng hàm ghép cặp của Chương 6 và kiểm tra bộ lọc và tập đóng không bị chặn trên các trường hợp nhỏ.
 6. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 7. Một mục về Lean ở cuối chương. Nó cho thấy Mathlib phát biểu các kết quả của chương như thế nào, và phần văn giải thích từng dòng. Bạn có thể đọc nó mà không chạy Lean, và có thể bỏ qua nó mà không mất gì cho phần còn lại của cuốn sách. Mỗi đoạn mã đã được kiểm tra bằng Lean 4 và Mathlib.
@@ -77,5 +77,5 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Lộ trình cốt lõi, cho một học kỳ: Chương 1 đến 3, Mục 4.1 đến 4.4 và 5.1 đến 5.5, Chương 6 và 7, và Mục 8.1 đến 8.4.
 - Lộ trình tới cột mốc, $\kappa \cdot \kappa = \kappa$ và định lý König. Mục 1.1 đến 1.6 và 2.4 đến 2.6, và Chương 3. Sau đó Mục 4.1 đến 4.4, 6.1 đến 6.4, 7.1 đến 7.4 và 8.1 đến 8.4.
 - Lộ trình cho giải tích và đại số, với tiên đề chọn và bổ đề Zorn. Mục 1.6, Mục 3.1 đến 3.4 và 4.1 đến 4.3, Chương 7, và Mục 9.1 đến 9.3.
-- Lộ trình tới F9 Phương pháp forcing: Chương 1 đến 4, Mục 6.1 đến 6.4, Chương 8, Mục 9.4 đến 9.6, và Chương 10.
+- Lộ trình tới F9 Phương pháp forcing: Chương 1 đến 4, Mục 5.1 đến 5.5, Chương 6 đến 8, Mục 9.1 đến 9.7, và Chương 10. Chương về Lean của F9 còn dùng Mục 11.5.
 - Lộ trình Lean: Mục 1.8, 2.8, 3.8, 5.8, 6.8, 7.7 và 8.7, và Chương 11, sau F1, Chương 12.

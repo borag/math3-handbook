@@ -1,7 +1,7 @@
 ---
 title: Các phép quay Givens
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/03-qrl-givens.md
-source_hash: "dbd7a597"
+source_hash: "0fcdd9ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một phép phản xạ tạo các số 0 trên cả một cột cùng lúc. Đ�
 ::: definition def:qrl-givens (Phép quay Givens)
 Cho $1 \le i < k \le m$, và cho $c$ và $s$ là các số thực với $c^{2} + s^{2} = 1$. **Phép quay Givens** $G(i, k)$ là ma trận đơn vị cấp $m$ với các phần tử ở các hàng và cột $i$ và $k$ được thay bằng
 $$ \begin{pmatrix} g_{ii} & g_{ik} \\ g_{ki} & g_{kk} \end{pmatrix} = \begin{pmatrix} c & s \\ -s & c \end{pmatrix} . $$
+:::
+
+::: lean def:qrl-givens
 :::
 
 Tích $G(i, k) A$ chỉ thay đổi các hàng $i$ và $k$ của $A$. Hàng $i$ trở thành $c$ lần hàng $i$ cộng $s$ lần hàng $k$, và hàng $k$ trở thành $-s$ lần hàng $i$ cộng $c$ lần hàng $k$. Việc này tốn $6$ flop mỗi cột. Ma trận này trực giao, vì các cột $i$ và $k$ của nó trực chuẩn và các cột khác là các cột của $I$. Với một cặp số $(a, b) \ne (0, 0)$, lựa chọn
@@ -33,7 +36,7 @@ Công thức @eq:qrl-givens-cs bình phương $a$ và $b$. Trong độ chính x�
 5. | $t \leftarrow b/a$, $\tau \leftarrow \operatorname{sign}(a) \sqrt{1 + t^{2}}$, $c \leftarrow 1/\tau$, $s \leftarrow t/\tau$, $r \leftarrow a \tau$
 :::
 
-::: proposition prop:qrl-givens-safe (Phép quay là an toàn)
+::: proposition prop:qrl-givens-safe (Phép quay là an toàn) {lean="none: khẳng định nói về các đại lượng trung gian của một thuật toán bằng mã giả và về tràn số trong dấu phẩy động, mà Mathlib không mô hình hóa"}
 Trong số học chính xác, @alg:qrl-givens trả về $c$, $s$ và $r$ với $c^{2} + s^{2} = 1$ và $\begin{pmatrix} c & s \\ -s & c \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} r \\ 0 \end{pmatrix}$, và $\lvert r \rvert = \sqrt{a^{2} + b^{2}}$. Mọi đại lượng trung gian đều bị chặn về giá trị tuyệt đối bởi 2 hoặc bởi $\lvert r \rvert$. Vậy trong dấu phẩy động, không kết quả trung gian nào bị tràn trên trừ khi $r$ bị tràn trên.
 :::
 

@@ -10,6 +10,9 @@ $$ \lvert \phi'''(s) \rvert \le 2 \, \phi''(s)^{3/2} $$ {#eq:ipm-self-concordant
 for all $s$ with $x + sv \in D$.
 :::
 
+::: lean def:ipm-self-concordant
+:::
+
 Linear and convex quadratic functions are self-concordant, since $\phi''' = 0$. For $\phi(s) = -\log s$ we get $\phi'' = 1/s^2$ and $\phi''' = -2/s^3$, so @eq:ipm-self-concordant holds with equality. The constant $2$ is a choice of scale, made so that $-\log$ satisfies it exactly. The function $e^s$ is not self-concordant, since $\phi'''/\phi''^{3/2} = e^{-s/2}$ is not bounded (@exr:ipm-log-self-concordant).
 
 ::: proposition prop:ipm-self-concordant-calculus (Rules for self-concordance) {lean="none: the three rules need third derivatives of sums and compositions, which are long to handle in Lean"}
@@ -29,6 +32,7 @@ So $t \langle c, x \rangle - \sum_i \log (b_i - a_i^{\mathsf T} x)$ is self-conc
 ::: theorem thm:ipm-self-concordant-newton (Damped Newton on a self-concordant function) {lean="none: Mathlib has no convergence results for the Newton method on self concordant functions"}
 Let $f$ be strictly convex and self-concordant, with closed sublevel sets and the least value $p^*$. Run @alg:qnwt-damped-newton with $\alpha \in (0, \frac12)$ and $\beta \in (0, 1)$, and put
 $$ \eta = \frac{1 - 2\alpha}{4} , \qquad \gamma = \frac{\alpha \beta \eta^2}{1 + \eta} . $$
+
 1. If $\lambda(x_k) > \eta$, then $f(x_{k+1}) \le f(x_k) - \gamma$.
 2. If $\lambda(x_k) \le \eta$, then the line search takes $t = 1$, and $2 \lambda(x_{k+1}) \le \big( 2 \lambda(x_k) \big)^2$.
 

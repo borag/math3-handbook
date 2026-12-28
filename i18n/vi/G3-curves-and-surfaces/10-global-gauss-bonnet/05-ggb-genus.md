@@ -1,7 +1,7 @@
 ---
 title: Giống và sự phân loại các mặt
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/05-ggb-genus.md
-source_hash: "a288b59f"
+source_hash: "5e159302"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Với mỗi $g \ge 1$ có một mặt $\Sigma_g$ giống $g$ trong $\mathbb{R}^3
 Các mặt đóng giống $0$, $1$, $2$ và $3$. Dải sẫm màu hơn trên thành trong của mỗi lỗ là một quai. Bỏ đi các quai, mỗi mặt là một mặt cầu có $2g$ lỗ. Dưới mỗi mặt là đặc trưng Euler $2 - 2g$ và độ cong toàn phần $4\pi(1 - g)$ của nó.
 :::
 
-::: proposition prop:ggb-genus-chi (Giống và đặc trưng Euler)
+::: proposition prop:ggb-genus-chi (Giống và đặc trưng Euler) {lean="none: thư viện này chỉ có công thức cuối từ định lý Gauss-Bonnet, chưa có đặc trưng Euler của mặt có giống g"}
 Một mặt compact liên thông giống $g$ có $\chi(S) = 2 - 2g$. Vậy giống của nó được xác định bởi $S$, và
 $$ \iint_S K\,dA = 4\pi(1 - g) . $$ {#eq:ggb-genus-total}
 :::
@@ -47,14 +47,11 @@ $$ \iint_S K\,dA = 4\pi(1 - g) . $$ {#eq:ggb-genus-total}
 Mỗi quai $H_i$ có $\chi(H_i) = \chi(Z) = 0$, theo @thm:ggb-chi-invariant và mục 4 của @ex:ggb-chi-values. Phần còn lại $P$ của $S$ có $\chi(P) = \chi(P_{2g}) = 2 - 2g$, theo @thm:ggb-chi-invariant và @eq:ggb-holes. Dán các quai vào $P$ lần lượt từng quai một. Mỗi quai gặp phần còn lại dọc theo hai đường cong biên của nó, vốn trơn. Theo @lem:ggb-gluing mỗi bước thêm $0$, nên $\chi(S) = 2 - 2g$. Khi đó $g = (2 - \chi(S))/2$ chỉ phụ thuộc vào $S$, và @thm:ggb-gauss-bonnet cho @eq:ggb-genus-total.
 :::
 
-::: lean prop:ggb-genus-chi
-:::
-
 Các phép đếm trên các mặt voxel trong @sec:ggb-discrete cho thấy cùng quy luật đó cho các lưới. Một phép đếm tam giác cho thấy vì sao một quai tốn $2$. Bỏ hai tam giác không chạm nhau khỏi một mặt đã được tam giác phân, và nối biên của chúng bằng một ống làm từ sáu tam giác, như trên mặt bên của một hình lăng trụ. Ống không thêm đỉnh nào, nó thêm $3$ cạnh dọc theo ống và $3$ đường chéo, và nó thêm $6$ tam giác trong khi $2$ tam giác bị bỏ đi. Vậy $V - E + F$ thay đổi $0 - 6 + 4 = -2$.
 
 ## Sự phân loại
 
-Có phải mọi mặt compact là một mặt cầu có gắn quai? Đúng vậy, và khẳng định này là **định lý phân loại mặt compact**. Nó được tìm ra vào thế kỷ mười chín, bởi Möbius [@mobius1863] cùng những người khác. Ta phát biểu nó, và chứng minh nằm trong Cuốn G5.
+Có phải mọi mặt compact là một mặt cầu có gắn quai? Đúng vậy, và khẳng định này là **định lý phân loại mặt compact**. Nó được tìm ra vào thế kỷ mười chín, bởi Möbius [@mobius1863] cùng những người khác. Ta phát biểu nó không kèm chứng minh. Cuốn G5 chứng minh rằng các mặt như vậy đồng phôi với nhau (@cor:cw-distinct-surfaces). Cuốn G9 chứng minh rằng chúng vi phôi với nhau (@thm:hndl-surfaces).
 
 ::: theorem thm:ggb-classification (Phân loại các mặt compact)
 Mọi mặt compact liên thông trong $\mathbb{R}^3$ có một giống $g \ge 0$. Hai mặt compact liên thông trong $\mathbb{R}^3$ vi phôi với nhau khi và chỉ khi chúng có cùng giống, hay tương đương, cùng đặc trưng Euler.

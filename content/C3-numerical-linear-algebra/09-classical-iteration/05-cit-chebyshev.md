@@ -10,6 +10,9 @@ In this section $A$ is symmetric and its eigenvalues lie in an interval $[\lambd
 **Richardson iteration** with the step $\alpha > 0$ is $x_{k+1} = x_k + \alpha (b - A x_k)$. Its iteration matrix is $I - \alpha A$.
 :::
 
+::: lean def:cit-richardson
+:::
+
 C1 met this method in @ex:itm-richardson. It is the splitting $M = \alpha^{-1} I$. One step costs one product with $A$.
 
 ::: algorithm alg:cit-richardson (One Richardson step)
@@ -30,6 +33,9 @@ The spectral radius of $I - \alpha A$ is $\max(\lvert 1 - \alpha \lambda_{\min} 
 
 ::: proof
 The eigenvalues $1 - \alpha \lambda$ lie between $1 - \alpha \lambda_{\max}$ and $1 - \alpha \lambda_{\min}$. For $\alpha \le 2/(\lambda_{\min} + \lambda_{\max})$ the larger absolute value is $1 - \alpha \lambda_{\min}$, which decreases with $\alpha$. For larger $\alpha$ it is $\alpha \lambda_{\max} - 1$, which increases. This gives the value of $\alpha$, and $1 - \alpha \lambda_{\min} = (\lambda_{\max} - \lambda_{\min}) / (\lambda_{\max} + \lambda_{\min})$.
+:::
+
+::: lean prop:cit-richardson-optimal
 :::
 
 @fig:cit-richardson shows three steps $\alpha$ for the $7 \times 7$ grid.
@@ -62,7 +68,10 @@ $$ x_{k+1} = \omega_{k+1} \bigl( x_k + \gamma r_k - x_{k-1} \bigr) + x_{k-1} , \
 where $r_k = b - A x_k$, $\omega_2 = 1/\bigl( 1 - 1/(2\sigma^{2}) \bigr)$ and $\omega_{k+1} = 1/\bigl( 1 - \omega_k/(4\sigma^{2}) \bigr)$.
 :::
 
-::: theorem thm:cit-chebyshev-semi (Chebyshev semi-iteration)
+::: lean def:cit-chebyshev-iteration
+:::
+
+::: theorem thm:cit-chebyshev-semi (Chebyshev semi-iteration) {lean="none: the bound needs the 2-norm of p_k(A) through an orthonormal eigenbasis of A, and Mathlib has the matrix 2-norm only as a scoped instance without this bound"}
 The Chebyshev iteration has $e_k = p_k(A) e_0$ with $p_k$ from @eq:cit-chebyshev-p. So
 $$ \lVert e_k \rVert_2 \le \frac{\lVert e_0 \rVert_2}{T_k(\sigma)} \le 2 \Bigl( \frac{\sqrt{\kappa} - 1}{\sqrt{\kappa} + 1} \Bigr)^{k} \lVert e_0 \rVert_2 . $$
 :::

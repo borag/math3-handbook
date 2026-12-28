@@ -1,7 +1,7 @@
 ---
 title: "Các cận dưới cho phương pháp bậc nhất"
 source: content/C4-optimization/07-acceleration/02-nest-lower-bounds.md
-source_hash: "66f4d059"
+source_hash: "22a966e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ x_0 + \operatorname{span} \{ \nabla f(y_0), \dots, \nabla f(y_{k-1}) \} . $$ 
 Các hệ số của tổ hợp có thể phụ thuộc theo bất kỳ cách nào vào mọi thứ mà phương pháp đã thấy.
 :::
 
+::: lean def:nest-first-order-model
+:::
+
 Phương pháp hạ gradient với các bước bất kỳ thỏa định nghĩa, với $y_k = x_k$, và quả cầu nặng của @def:nest-heavy-ball cùng phương pháp Nesterov cũng vậy. Một phương pháp có tiền điều kiện không thỏa định nghĩa, nhưng Nemirovski và Yudin chứng minh các cận cùng bậc cho mọi phương pháp tất định chỉ dùng giá trị và gradient [@nemirovski1983].
 
 Với một hàm bậc hai có gradient $A x - b$, tập @eq:nest-krylov là $x_0$ cộng với [[krylov-subspace|không gian con Krylov]] $\mathcal{K}_k(A, r_0)$ của phần dư $r_0 = b - A x_0$ (@def:nla-krylov-subspace). [[conjugate-gradient|Phương pháp gradient liên hợp]] chọn điểm tốt nhất của tập này theo chuẩn A (@thm:nla-cg-optimal).
@@ -31,6 +34,7 @@ Cận đến từ một chuỗi: mỗi tọa độ được ghép với hai tọ
 ::: proposition prop:nest-worst-function (Hàm xấu nhất) {lean="none: các cận giá trị riêng và công thức của điểm cực tiểu của hàm bậc hai này cần đại số ma trận dài"}
 Cho $L > 0$ và $n \ge 1$, và cho
 $$ f_n(x) = \frac{L}{4} \Big( \frac12 \Big( x_1^2 + \sum_{i=1}^{n-1} (x_i - x_{i+1})^2 + x_n^2 \Big) - x_1 \Big) , \qquad x \in \mathbb{R}^n . $$ {#eq:nest-worst}
+
 1. $f_n(x) = \frac12 x^{\mathsf T} A_n x - b^{\mathsf T} x$, trong đó $A_n = \frac{L}{4} T_n$, ma trận $T_n$ là ma trận ba đường chéo với $2$ trên đường chéo và $-1$ bên cạnh, và $b = \frac{L}{4} e_1$.
 2. $0 \le x^{\mathsf T} A_n x \le L \lVert x \rVert^2$ với mọi $x$, nên $f_n$ lồi và L-trơn.
 3. Điểm cực tiểu duy nhất là $x^*_i = 1 - \frac{i}{n+1}$ với $i = 1, \dots, n$, và $f_n^* = \frac{L}{8} \big( \frac{1}{n+1} - 1 \big)$.

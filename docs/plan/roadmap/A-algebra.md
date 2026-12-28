@@ -20,7 +20,7 @@ Shelf A holds linear algebra, groups, rings, fields, modules, Lie algebras, repr
 | A12 | Geometric Representation Theory | research | | A11, G14 | 450 |
 | A13 | Algebraic K-Theory | graduate | | A7, G10 | 450 |
 | A14 | Lattices and Universal Algebra | graduate | | A4, F2, G1 | 400 |
-| A15 | Finite Group Theory | graduate | | A8 | 400 |
+| A15 | Finite Group Theory | graduate | | A8 | 503 |
 | A16 | Cohen-Macaulay Rings | graduate | | A7, A10 | 400 |
 | A17 | Matrix Analysis | graduate | | A2, N3 | 400 |
 | A18 | Noncommutative Rings | graduate | | A6 | 400 |
@@ -40,7 +40,7 @@ Shelf A holds linear algebra, groups, rings, fields, modules, Lie algebras, repr
 | A32 | Derived Categories | research | | G14 | 400 |
 | A33 | Trace Methods | research | | A13, X1 | 400 |
 
-Totals: 33 volumes, 13,710 pages; by level: undergraduate 9 volumes, 3,860 pages (year 1: 2 volumes, 1,010 pages; year 2: 2 volumes, 800 pages; year 3: 3 volumes, 1,150 pages; year 4: 2 volumes, 900 pages); graduate 11 volumes, 4,600 pages; research 13 volumes, 5,250 pages.
+Totals: 33 volumes, 13,813 pages; by level: undergraduate 9 volumes, 3,860 pages (year 1: 2 volumes, 1,010 pages; year 2: 2 volumes, 800 pages; year 3: 3 volumes, 1,150 pages; year 4: 2 volumes, 900 pages); graduate 11 volumes, 4,703 pages; research 13 volumes, 5,250 pages.
 
 ## Undergraduate
 
@@ -199,7 +199,7 @@ year: 4
 prereqs: [A5, A6]
 pages: 450
 msc: [13A, 13B, 13C, 13E, 13H, 13P]
-status: writing
+status: released
 ```
 
 **Why read it.** Commutative algebra is the algebra of algebraic geometry and of algebraic number theory. Here you learn what the dimension of a ring is, why a system of polynomial equations without common zero generates the unit ideal, and how to compute with ideals by Gröbner bases.
@@ -247,7 +247,7 @@ year: 4
 prereqs: [A6]
 pages: 450
 msc: [17B]
-status: writing
+status: released
 ```
 
 **Why read it.** Lie algebras are the linear shadows of continuous symmetry groups. The simple ones over the complex numbers fall into four infinite families and five exceptions, read off from small diagrams. This classification, and the highest weight theory that comes with it, is used in physics, geometry and number theory.
@@ -272,7 +272,7 @@ level: graduate
 prereqs: [A6, F6]
 pages: 450
 msc: [18G, 20J, 13D, 18E]
-status: writing
+status: released
 ```
 
 **Why read it.** Homology measures how far an exact construction fails to stay exact. The same machine computes the cohomology of a group, the obstructions to extending a module, and the invariants of a space. After this volume you can read the homological parts of algebraic geometry, topology and number theory.
@@ -370,9 +370,9 @@ title: Finite Group Theory
 slug: finite-group-theory
 level: graduate
 prereqs: [A8]
-pages: 400
+pages: 503
 msc: [20D, 20E, 20B]
-status: planned
+status: released
 ```
 
 **Why read it.** A3 classifies the groups of order at most 15. This volume gives you the tools with which group theorists took apart all finite groups: transfer, fusion, Frobenius groups, the generalized Fitting subgroup and the structure of primitive permutation groups. It ends with the classification of the finite simple groups and how it is used.
@@ -404,7 +404,7 @@ status: planned
 
 **Milestone.** The theorem of Auslander, Buchsbaum and Serre: a Noetherian local ring is regular if and only if it has finite global dimension; hence every localization of a regular local ring is regular.
 
-**Chapters.** 1 Regular sequences and depth; 2 Koszul complexes; 3 Projective dimension and the Auslander-Buchsbaum formula; 4 Regular local rings and Serre's theorem; 5 Cohen-Macaulay rings and modules; 6 Gorenstein rings and injective resolutions; 7 Canonical modules; 8 Local cohomology; 9 Local duality; 10 Hilbert functions and multiplicity; 11 Stanley-Reisner rings and the upper bound theorem; 12 Rings of invariants and the Hochster-Roberts theorem.
+**Chapters.** 1 Regular sequences and depth; 2 Koszul complexes; 3 Projective dimension and the Auslander-Buchsbaum formula; 4 Regular local rings: Serre's theorem, and the Auslander-Buchsbaum theorem that they are unique factorization domains; 5 Cohen-Macaulay rings and modules; 6 Gorenstein rings and injective resolutions; 7 Canonical modules; 8 Local cohomology; 9 Local duality; 10 Hilbert functions and multiplicity; 11 Stanley-Reisner rings and the upper bound theorem; 12 Rings of invariants and the Hochster-Roberts theorem.
 
 **Recent research.** The direct summand theorem (André, 2018) and the Cohen-Macaulay property of the absolute integral closure in mixed characteristic (Bhatt, 2020), both by perfectoid methods (A27); the total rank conjecture on Betti numbers, proved outside characteristic 2 by Walker (2017); Stillman's conjecture on the projective dimension of ideals with a given number and degree of generators (Ananyan and Hochster, 2020); the Boij-Söderberg theory of Betti tables (Eisenbud and Schreyer, 2009); the g-conjecture for simplicial spheres by Adiprasito, and by Papadakis and Petrotou, through Lefschetz properties of face rings.
 
@@ -893,5 +893,5 @@ Weak spots. Class 17 beyond Lie algebras (Jordan, alternative and other nonassoc
 8. **No merge, split or drop.** Every code of the first roadmap (A1 to A13) is kept with its title.
 9. **Edges that break the old Rule G1** (shelf order F, A, N, G, T, D, P, C, X at the same level). This file checks levels and acyclicity instead. These edges go from A to a later shelf at the same level: A2 needs N1 (both undergraduate year 1); A13 needs G10 (both graduate, since A13 moves down from research); A21 needs T5 (both graduate); A26 needs G19, A27 needs T14 and A33 needs X1 (all research).
 10. **A new prerequisite (2026-12-24).** A11 takes F14 Monoidal Categories. F14 is the home of `hopf-algebra` and `affine-group-scheme`, which Chapter 1 of A11 needs, and it proves the reconstruction of an affine group scheme from its representations. The edge puts A8 and F14, 750 pages, before A11. A31 has F14 through A11 and does not list it.
-11. **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: A1 560 (was 500).
+11. **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: A1 560 (was 500), A15 503 (was 400, 2026-12-28).
 12. **A redundant prerequisite that stays.** A6 keeps A2 on purpose, although A4 implies it, because the book and its plan name A2 as a direct prerequisite.

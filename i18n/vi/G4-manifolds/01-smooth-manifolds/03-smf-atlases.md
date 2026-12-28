@@ -1,7 +1,7 @@
 ---
 title: Tập bản đồ trơn
 source: content/G4-manifolds/01-smooth-manifolds/03-smf-atlases.md
-source_hash: "2d06fb54"
+source_hash: "d98d18f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Hai bản đồ $(U, \varphi)$ và $(V, \psi)$ của một đa tạp tôpô là 
 
 Cần cả hai chiều. Ánh xạ $t \mapsto t^3$ từ $\mathbb{R}$ lên $\mathbb{R}$ trơn và là một phép đồng phôi, nhưng nghịch đảo của nó không trơn tại $0$.
 
-::: proposition prop:smf-stereographic-transition (Ánh xạ chuyển của các bản đồ chiếu nổi) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:smf-stereographic-transition (Ánh xạ chuyển của các bản đồ chiếu nổi)
 Các bản đồ chiếu nổi $\varphi_N$ và $\varphi_S$ của $S^2$ chồng lên nhau trên $S^2 \setminus \{ N, S \}$, có ảnh là $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$. Ánh xạ chuyển là
 $$ \varphi_S \circ \varphi_N^{-1}(\mathbf{u}) = \frac{\mathbf{u}}{\lVert \mathbf{u} \rVert^2} , \qquad \mathbf{u} \ne \mathbf{0} , $$ {#eq:smf-inversion}
 và nó là nghịch đảo của chính nó. Định thức Jacobi của nó là $-1/\lVert \mathbf{u} \rVert^4$. Vậy hai bản đồ tương thích trơn.
@@ -41,6 +41,9 @@ $$ \varphi_S(p) = \frac{(x, y)}{1 + z} = \frac{(x, y)}{1 - z} \cdot \frac{1 - z}
 Ánh xạ $\iota(\mathbf{u}) = \mathbf{u}/\lVert \mathbf{u} \rVert^2$ thỏa $\lVert \iota(\mathbf{u}) \rVert = 1/\lVert \mathbf{u} \rVert$, nên $\iota(\iota(\mathbf{u})) = \mathbf{u}$. Các tọa độ của nó là thương của các đa thức với mẫu $\lVert \mathbf{u} \rVert^2 \ne 0$, nên $\iota$ trơn. Với $r^2 = (u^1)^2 + (u^2)^2$, ma trận Jacobi của nó là
 $$ \frac{1}{r^4} \begin{pmatrix} r^2 - 2(u^1)^2 & -2u^1u^2 \\ -2u^1u^2 & r^2 - 2(u^2)^2 \end{pmatrix} , $$
 với định thức $\big( (r^2 - 2(u^1)^2)(r^2 - 2(u^2)^2) - 4(u^1u^2)^2 \big)/r^8 = (r^4 - 2r^4)/r^8 = -1/r^4$.
+:::
+
+::: lean prop:smf-stereographic-transition
 :::
 
 Ánh xạ $\iota$ là phép nghịch đảo qua đường tròn đơn vị. @fig:smf-transition cho thấy nó làm gì với một lưới cực. Mỗi tia từ $0$ đi vào chính nó, đường tròn bán kính $r$ đi vào đường tròn bán kính $1/r$, và đường tròn đơn vị đứng yên. Dấu của định thức Jacobi là âm: $\iota$ đảo hướng.
@@ -82,7 +85,7 @@ Một tập bản đồ trơn $\mathcal{A}$ của $M$ là một **tập bản đ
 ::: lean def:smf-maximal-atlas
 :::
 
-::: theorem thm:smf-maximal-atlas (Mỗi tập bản đồ nằm trong đúng một tập bản đồ tối đại) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: theorem thm:smf-maximal-atlas (Mỗi tập bản đồ nằm trong đúng một tập bản đồ tối đại)
 Cho $\mathcal{A}$ là một tập bản đồ trơn của một đa tạp tôpô $M$.
 
 1. Họ $\overline{\mathcal{A}}$ gồm mọi bản đồ của $M$ tương thích trơn với mỗi bản đồ của $\mathcal{A}$ là một tập bản đồ trơn cực đại. Nó là tập bản đồ trơn cực đại duy nhất chứa $\mathcal{A}$.
@@ -95,6 +98,9 @@ Cho $\mathcal{A}$ là một tập bản đồ trơn của một đa tạp tôpô
 Nó là cực đại. Cho $(U, \varphi)$ là một bản đồ tương thích với mỗi bản đồ của $\overline{\mathcal{A}}$. Khi đó nó tương thích với mỗi bản đồ của $\mathcal{A} \subseteq \overline{\mathcal{A}}$, nên nó nằm trong $\overline{\mathcal{A}}$. Nó là duy nhất. Cho $\mathcal{M}$ là một tập bản đồ tối đại với $\mathcal{A} \subseteq \mathcal{M}$. Mỗi bản đồ của $\mathcal{M}$ tương thích với mỗi bản đồ của $\mathcal{A}$, nên $\mathcal{M} \subseteq \overline{\mathcal{A}}$. Vì $\mathcal{M}$ cực đại và $\overline{\mathcal{A}}$ là một tập bản đồ, $\mathcal{M} = \overline{\mathcal{A}}$.
 
 2. Giả sử $\mathcal{A} \cup \mathcal{B}$ là một tập bản đồ trơn. Tập bản đồ tối đại của nó chứa $\mathcal{A}$ và $\mathcal{B}$, nên theo phần 1 nó bằng $\overline{\mathcal{A}}$ và bằng $\overline{\mathcal{B}}$. Ngược lại, giả sử $\overline{\mathcal{A}} = \overline{\mathcal{B}}$. Khi đó $\mathcal{A} \cup \mathcal{B}$ nằm trong tập bản đồ này, nên các bản đồ của nó tương thích từng đôi một, và các miền của chúng phủ $M$.
+:::
+
+::: lean thm:smf-maximal-atlas
 :::
 
 ::: definition def:smf-smooth-structure (Cấu trúc trơn)
@@ -124,12 +130,15 @@ Từ nay trở đi, một đa tạp có nghĩa là một đa tạp trơn, và m�
 
 ## Hai cấu trúc trên đường thẳng
 
-::: proposition prop:smf-cube-root (Bản đồ $t^3$) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:smf-cube-root (Bản đồ $t^3$)
 Các ánh xạ $\varphi(t) = t$ và $\psi(t) = t^3$ là các bản đồ của $\mathbb{R}$ với miền $\mathbb{R}$. Mỗi bản đồ tự nó là một tập bản đồ trơn, và hai bản đồ không tương thích trơn. Vậy chúng cho hai cấu trúc trơn khác nhau trên $\mathbb{R}$.
 :::
 
 ::: proof
 Ánh xạ $\psi$ là một song ánh liên tục của $\mathbb{R}$ với nghịch đảo liên tục $t \mapsto t^{1/3}$, nên nó là một phép đồng phôi, và $(\mathbb{R}, \psi)$ là một bản đồ. Một tập bản đồ chỉ có một bản đồ là một tập bản đồ trơn, vì ánh xạ chuyển từ một bản đồ sang chính nó là ánh xạ đồng nhất. Ánh xạ chuyển $\varphi \circ \psi^{-1}(t) = t^{1/3}$ có tỉ sai phân $h^{1/3}/h = h^{-2/3}$ tại $0$, không bị chặn khi $h \to 0$. Vậy nó không khả vi tại $0$, và hai bản đồ không tương thích. Theo @thm:smf-maximal-atlas, hai tập bản đồ tối đại là khác nhau.
+:::
+
+::: lean prop:smf-cube-root
 :::
 
 @fig:smf-cube-root cho thấy hai ánh xạ chuyển. Hàm căn bậc ba có tiếp tuyến thẳng đứng tại $0$. Hai cấu trúc là hai tập bản đồ khác nhau. Chương 2 chứng minh rằng ánh xạ $t \mapsto t^{1/3}$ là một vi phôi từ $\mathbb{R}$ với bản đồ $\psi$ sang $\mathbb{R}$ với bản đồ $\varphi$, nên hai đa tạp là như nhau sai khác một vi phôi.
@@ -140,12 +149,15 @@ Các ánh xạ chuyển của các bản đồ $\varphi(t) = t$ và $\psi(t) = t
 
 Đường thẳng có hai gốc cho cùng bài học dưới một dạng khác.
 
-::: proposition prop:smf-two-origins (Đường thẳng có hai gốc có một tập bản đồ trơn) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:smf-two-origins (Đường thẳng có hai gốc có một tập bản đồ trơn)
 Cho $L$ là đường thẳng có hai gốc, với các bản đồ $\varphi_i \colon U_i \to \mathbb{R}$ đưa $0_i$ tới $0$ và mỗi điểm $x$ khác tới $x$. Hai bản đồ này tạo thành một tập bản đồ trơn, và $L$ đếm được thứ hai và không Hausdorff.
 :::
 
 ::: proof
 Phần chung $U_1 \cap U_2$ là $L$ bỏ đi cả hai gốc, và $\varphi_1(U_1 \cap U_2) = \mathbb{R} \setminus \{ 0 \}$. Ánh xạ chuyển $\varphi_2 \circ \varphi_1^{-1}$ là ánh xạ đồng nhất của $\mathbb{R} \setminus \{ 0 \}$, vốn trơn. Hai khẳng định còn lại là @prop:spq-two-origins và các nhận xét của @sec:smf-charts.
+:::
+
+::: lean prop:smf-two-origins
 :::
 
 Vậy các ánh xạ chuyển trơn không làm một không gian trở thành Hausdorff. Đây là lý do định nghĩa đa tạp trơn xuất phát từ một đa tạp tôpô.

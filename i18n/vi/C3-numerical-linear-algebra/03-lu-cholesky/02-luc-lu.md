@@ -1,7 +1,7 @@
 ---
 title: Sắp xếp LU
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/02-luc-lu.md
-source_hash: "6a8663bd"
+source_hash: "b88604a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Trong cả ba thứ tự, mỗi phần tử nhận các phép trừ $- l_{ik} u_
 
 Một bộ xử lý hiện đại làm số học nhanh hơn nhiều so với việc nó di chuyển dữ liệu từ bộ nhớ chính, và nó giữ dữ liệu mới dùng trong các bộ nhớ đệm, những bộ nhớ nhỏ và nhanh ở gần lõi. Một thuật toán nhanh khi nó làm nhiều flop trên mỗi số mà nó đưa vào một bộ nhớ đệm.
 
-::: definition def:luc-blocked (Thuật toán khối)
+::: definition def:luc-blocked (Thuật toán khối) {lean="none: một định nghĩa về cách sắp xếp phép tính cho bộ nhớ, không có nội dung toán học để phát biểu"}
 Một **thuật toán khối** làm việc trên các khối gồm $b$ hàng hoặc cột mỗi lần, với $1 < b \ll n$, sao cho phần lớn các flop của nó là các tích ma trận của các khối. Số $b$ là cỡ khối.
 :::
 
@@ -52,7 +52,7 @@ Dạng khối thay đổi thời điểm mỗi phép trừ xảy ra, chứ khôn
 
 ## BLAS
 
-::: definition def:luc-blas (BLAS)
+::: definition def:luc-blas (BLAS) {lean="none: một định nghĩa về một giao diện phần mềm, không có nội dung toán học để phát biểu"}
 **BLAS**, Basic Linear Algebra Subprograms (các chương trình con đại số tuyến tính cơ bản), là một tập chuẩn các phép toán trên vectơ và ma trận, chia thành ba cấp. Cấp 1 gồm các phép toán trên vectơ, như $y \leftarrow \alpha x + y$ và $x^{\mathsf T} y$. Cấp 2 gồm các phép toán của một ma trận với các vectơ, như $y \leftarrow A x + y$, phép cập nhật $A \leftarrow A + x y^{\mathsf T}$ và phép giải $T x = b$ với một $T$ tam giác. Cấp 3 gồm các phép toán của ma trận với ma trận, như $C \leftarrow A B + C$ và phép giải $T X = B$.
 :::
 
@@ -64,6 +64,9 @@ Với các vectơ độ dài $n$ và các ma trận cấp $n$, đếm các số 
 
 ::: proof
 Phép cập nhật $\alpha x + y$ làm một phép nhân và một phép cộng cho mỗi phần tử, đọc $x$ và $y$ và ghi $y$. Tích $A x + y$ làm một phép nhân và một phép cộng cho mỗi phần tử của $A$; nó đọc $A$, $x$ và $y$ và ghi $y$, tức là $n^{2} + 3n$ số, và $2n^{2}/(n^{2} + 3n) < 2$. Tích $A B + C$ làm $n$ phép nhân và $n$ phép cộng cho mỗi phần tử trong $n^{2}$ phần tử của $C$; nó đọc $A$, $B$ và $C$ và ghi $C$.
+:::
+
+::: lean prop:luc-blas-ratio
 :::
 
 Chỉ cấp 3 có một tỉ số tăng theo $n$. Nếu $A$, $B$ và $C$ là các khối cấp $b$ cùng vừa trong một bộ nhớ đệm, tích này làm $b/2$ flop cho mỗi số được đưa từ bộ nhớ vào. Với $b$ cỡ hàng chục hay hàng trăm, bộ xử lý chạy gần tốc độ tối đa của nó.

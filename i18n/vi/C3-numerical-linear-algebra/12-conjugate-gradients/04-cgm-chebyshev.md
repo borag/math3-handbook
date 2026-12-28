@@ -1,7 +1,7 @@
 ---
 title: Bài toán min-max Chebyshev
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/04-cgm-chebyshev.md
-source_hash: "bc293174"
+source_hash: "b9f7d5d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,10 +34,16 @@ và với $x \ge 1$ biểu thức này bằng $\cosh(k \operatorname{arccosh} x)
 Đặt $w_{\pm} = x \pm \sqrt{x^{2} - 1}$, các nghiệm của $w^{2} - 2 x w + 1 = 0$. Do đó $w_{\pm}^{k + 1} = 2 x w_{\pm}^{k} - w_{\pm}^{k - 1}$, và vế phải của @eq:cgm-cosh thỏa mãn hệ thức truy hồi $T_{k + 1} = 2 x T_k - T_{k - 1}$. Nó bằng 1 khi $k = 0$ và bằng $x$ khi $k = 1$, giống như $T_0$ và $T_1$. Với $x = \cosh t$ và $t \ge 0$, ta có $w_{\pm} = e^{\pm t}$ và vế phải là $\cosh k t$.
 :::
 
+::: lean prop:cgm-cosh-form
+:::
+
 ::: theorem thm:cgm-chebyshev-minmax (Định lý min-max Chebyshev)
 Cho $0 < a < b$, $\kappa = b/a$ và $\sigma = (\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$. Khi đó
 $$ E_k(a, b) = \frac{1}{T_k(\gamma)} = \frac{2}{\sigma^{k} + \sigma^{-k}} , $$ {#eq:cgm-minmax-value}
 và $p^{*}_k$ của @eq:cgm-pstar là đa thức duy nhất của $\mathcal{P}_k^0$ tại đó giá trị nhỏ nhất đạt được.
+:::
+
+::: lean thm:cgm-chebyshev-minmax
 :::
 
 Chứng minh gồm bốn bước. Đặt $M = 1/T_k(\gamma)$.
@@ -70,7 +76,7 @@ Bất đẳng thức $P(y) \le T_k(y)$ với $y \ge 1$ là trường hợp đạ
 
 ## Cận cho CG
 
-::: corollary cor:cgm-kappa-bound (Cận Chebyshev cho CG)
+::: corollary cor:cgm-kappa-bound (Cận Chebyshev cho CG) {lean="none: cận cần tính tối ưu của CG trên các đa thức trong chuẩn A và một cơ sở riêng trực chuẩn, và phép lặp CG không được mô hình hóa trong Lean; giá trị của bài toán Chebyshev là thm:cgm-chebyshev-minmax"}
 Cho $A$ đối xứng xác định dương với các trị riêng biên $\lambda_1$ và $\lambda_n$, $\kappa = \lambda_n / \lambda_1 > 1$, và $\sigma$ như trong @eq:cgm-sigma. Khi đó
 $$ \lVert e_k \rVert_A \le \frac{2}{\sigma^{k} + \sigma^{-k}} \lVert e_0 \rVert_A \le 2 \sigma^{k} \lVert e_0 \rVert_A . $$ {#eq:cgm-bound}
 :::
@@ -91,6 +97,9 @@ Nếu $k \ge \tfrac12 (\sqrt{\kappa} + 1) \ln(2 / \varepsilon)$ thì $2 \sigma^{
 
 ::: proof
 Viết $\sigma = 1 - t$ với $t = 2/(\sqrt{\kappa} + 1)$. Vì $\ln(1 - t) \le -t$, ta được $\sigma^{k} \le e^{-k t} \le \varepsilon / 2$.
+:::
+
+::: lean prop:cgm-steps
 :::
 
 Với $\kappa = 100$ và $\varepsilon = 10^{-6}$, ta có $\sigma = 9/11$ và quy tắc đòi 80 bước. Bản thân cận $2\sigma^{k}$ đã nằm dưới $10^{-6}$ từ bước 73, vì $\ln(11/9) = 0.2007$ lớn hơn $t = 2/11$. Quy tắc này đơn giản và an toàn, và thông điệp của nó là số bước tăng như $\sqrt{\kappa}$.

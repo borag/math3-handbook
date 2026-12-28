@@ -31,12 +31,15 @@ lies on $S^2$ and has the velocity $(-r\sin(\alpha + t), r\cos(\alpha + t), 0) =
 
 The theorems of N3 give the solutions of @eq:vff-ode. They need a Lipschitz condition on all of $\mathbb{R}^n$, so we first cut the field off.
 
-::: lemma lem:vff-cutoff (Cutting off a field) {lean="none: this library has not stated it yet"}
+::: lemma lem:vff-cutoff (Cutting off a field)
 Let $F \colon W \to \mathbb{R}^n$ be smooth on an open set $W \subseteq \mathbb{R}^n$, and let $\bar{B}$ be a closed ball in $W$. There is a smooth map $\tilde{F} \colon \mathbb{R}^n \to \mathbb{R}^n$ that equals $F$ on $\bar{B}$, vanishes outside a compact subset of $W$, and is [[lipschitz-map|Lipschitz]] on $\mathbb{R}^n$.
 :::
 
 ::: proof
 Take a larger closed ball $\bar{B}'$ in $W$ with the same centre, and a smooth $\beta$ that is $1$ on $\bar{B}$ and $0$ outside $\bar{B}'$, as in the proof of @lem:tgt-bump. Put $\tilde{F} = \beta F$ on $W$ and $\tilde{F} = 0$ outside $W$. Its derivative is continuous and vanishes outside $\bar{B}'$, so it is bounded by some $L$. By the mean value inequality of N2, $|\tilde{F}(\mathbf{x}) - \tilde{F}(\mathbf{y})| \le L |\mathbf{x} - \mathbf{y}|$.
+:::
+
+::: lean lem:vff-cutoff
 :::
 
 ::: theorem thm:vff-integral-curves (Integral curves)
@@ -62,7 +65,7 @@ The curve $\gamma_p$ is the **maximal integral curve** of $X$ that starts at $p$
 
 On the torus the integral curves of a constant field are lines in the angle charts. Their behaviour depends on the slope, as in @fig:vff-kronecker.
 
-::: proposition prop:vff-kronecker (Kronecker flows) {lean="none: this library has not stated it yet"}
+::: proposition prop:vff-kronecker (Kronecker flows)
 Let $\alpha \in \mathbb{R}$, and let $X = \partial/\partial u + \alpha \, \partial/\partial v$ on the torus $T^2$ of @eq:smf-torus. The maximal integral curve through $\mathbf{x}(u_0, v_0)$ is
 $$ \gamma(t) = \mathbf{x}(u_0 + t, \ v_0 + \alpha t) , \qquad t \in \mathbb{R} . $$ {#eq:vff-kronecker}
 
@@ -75,6 +78,9 @@ In an angle chart that contains $(u_0 + t, v_0 + \alpha t)$, the curve has the c
 
 1. At the time $t + 2\pi b$ the angles have grown by $2\pi b$ and $2\pi a$, and $\mathbf{x}$ has the period $2\pi$ in each angle.
 2. The torus of revolution is diffeomorphic to $S^1 \times S^1 \subseteq \mathbb{C}^2$ by $\mathbf{x}(u, v) \mapsto (e^{iu}, e^{iv})$. Under this map, $\gamma(2\pi s)$ becomes $(e^{iu_0} e^{2\pi i s}, e^{iv_0} e^{2\pi i \alpha s})$. This is the dense line of @prop:sie-dense-line, multiplied by the constant point $(e^{iu_0}, e^{iv_0})$. Multiplication by a constant point is a homeomorphism of $S^1 \times S^1$, so it keeps both properties.
+:::
+
+::: lean prop:vff-kronecker
 :::
 
 A flow of this kind is a **Kronecker flow**, or a **linear flow on the torus**. For $\alpha = 2/3$ the curve closes after $u$ has turned three times and $v$ twice. For $\alpha = \sqrt{2}$ it never closes, and as $t$ grows it comes near each point of the torus.

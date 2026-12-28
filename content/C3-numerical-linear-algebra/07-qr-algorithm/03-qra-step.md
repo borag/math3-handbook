@@ -8,7 +8,7 @@ The rotation $G_k^{\mathsf T}$ zeroes the entry $(k + 1, k)$ against the entry $
 
 ## Cost
 
-::: proposition prop:qra-step-cost (Cost of a QR step)
+::: proposition prop:qra-step-cost (Cost of a QR step) {lean="none: a count of flops, and the book has no model of the cost of an algorithm in Lean"}
 Let $H$ be upper Hessenberg of order $n$. The step @eq:qra-step costs $6 n^{2} + O(n)$ flops, and updating a matrix $Z \leftarrow Z Q$ of $n$ rows costs $6 n^{2}$ more. The matrix $H'$ is upper Hessenberg. If $H$ is symmetric tridiagonal, so is $H'$, and the step costs $O(n)$ flops.
 :::
 
@@ -30,6 +30,9 @@ One QR step on a $6 \times 6$ Hessenberg matrix. The rotations $G_1^{\mathsf T},
 An upper Hessenberg matrix $H$ is an **unreduced Hessenberg matrix** if $h_{j + 1, j} \ne 0$ for $j = 1, \dots, n - 1$.
 :::
 
+::: lean def:qra-unreduced
+:::
+
 An unreduced Hessenberg matrix is the case that matters. If $h_{k + 1, k} = 0$, then $H$ is block upper triangular, and its eigenvalues are those of the two diagonal blocks. The problem splits, and we treat the blocks apart.
 
 An unreduced $H$ has no eigenvalue with two independent eigenvectors. Indeed, the first $n - 1$ columns of $H - \lambda I$ have the nonzero entries $h_{21}, \dots, h_{n, n - 1}$ on a diagonal below a triangle, so they are independent. Hence the rank of $H - \lambda I$ is at least $n - 1$.
@@ -38,7 +41,7 @@ An exact shift splits the matrix in one step. Let $H$ be unreduced and $\lambda$
 
 ## The implicit Q theorem
 
-::: theorem thm:qra-implicit-q (Implicit Q theorem)
+::: theorem thm:qra-implicit-q (Implicit Q theorem) {lean="none: the proof builds the columns of Q one at a time from a Krylov sequence, and Mathlib has no Krylov matrices and no uniqueness of the QR factorization"}
 Let $Q$ and $V$ be orthogonal, and let $H = Q^{\mathsf T} A Q$ and $G = V^{\mathsf T} A V$ be upper Hessenberg. Let $H$ be unreduced and $Q e_1 = V e_1$. Then $V = Q D$ for a diagonal $D$ with entries $\pm 1$, and $G = D H D$. In particular $\lvert g_{j + 1, j} \rvert = \lvert h_{j + 1, j} \rvert$ for every $j$.
 :::
 

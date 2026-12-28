@@ -21,6 +21,9 @@ $$
 by @prop:cfr-determinant. Since $a_{n+1} < x_{n+1} < a_{n+1} + 1$, the number $x_{n+1} q_n + q_{n-1}$ lies strictly between $q_{n+1}$ and $q_{n+1} + q_n$. Last, $q_{n+1} \geq q_n$.
 :::
 
+::: lean thm:cfr-error
+:::
+
 So $p_n/q_n \to x$, and we write $x = [a_0; a_1, a_2, \dots]$. The sign $(-1)^n$ says that the convergents lie alternately below and above $x$. @fig:cfr-convergents-line shows this for $\sqrt 2$, and @fig:cfr-error shows the error for $\pi$.
 
 ::: figure fig:cfr-convergents-line {fig=t1-cfr-convergents-line width=0.75}

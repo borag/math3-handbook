@@ -41,7 +41,7 @@ Compare this with the chain rule of N2, where the proof needed estimates of rema
 
 The differential also respects open subsets. If $U \subseteq M$ is open, then $F|_U = F \circ \iota$, and $d(F|_U)_p = dF_p \circ d\iota_p$. Under the identification of @prop:tgt-open-subset, $d\iota_p$ is the identity, so $d(F|_U)_p = dF_p$. We may compute a differential in any open set about $p$.
 
-::: corollary cor:tgt-dimension (The dimension of the tangent space) {lean="none: the proof needs the theorem on the tangent space of Euclidean space, which this library has not stated yet"}
+::: corollary cor:tgt-dimension (The dimension of the tangent space)
 Let $M$ be a smooth $n$-manifold and $p \in M$. Then $\dim T_pM = n$.
 :::
 
@@ -49,11 +49,14 @@ Let $M$ be a smooth $n$-manifold and $p \in M$. Then $\dim T_pM = n$.
 Let $(U, \varphi)$ be a smooth chart at $p$. By @prop:tgt-composition, $\varphi \colon U \to \varphi(U)$ is a diffeomorphism, so $d\varphi_p \colon T_pU \to T_{\varphi(p)}\varphi(U)$ is an isomorphism by @thm:tgt-chain-rule. The first space is $T_pM$, by @prop:tgt-open-subset, and the second has dimension $n$, by @thm:tgt-basis.
 :::
 
+::: lean cor:tgt-dimension
+:::
+
 ## Differentials between Euclidean spaces
 
 For an open set $U \subseteq \mathbb{R}^n$ we identify $T_{\mathbf{a}}U$ with $\mathbb{R}^n$ by @thm:tgt-basis: the vector $\mathbf{v}$ stands for the derivation $D_{\mathbf{v}}|_{\mathbf{a}}$. What is $dF_{\mathbf{a}}$ under this identification?
 
-::: proposition prop:tgt-jacobian (The differential is the Jacobian) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
+::: proposition prop:tgt-jacobian (The differential is the Jacobian)
 Let $U \subseteq \mathbb{R}^n$ and $V \subseteq \mathbb{R}^m$ be open, and let $F \colon U \to V$ be smooth. Then
 $$ dF_{\mathbf{a}}\Big( \frac{\partial}{\partial x^j}\Big|_{\mathbf{a}} \Big) = \sum_{i=1}^m \frac{\partial F^i}{\partial x^j}(\mathbf{a}) \, \frac{\partial}{\partial y^i}\Big|_{F(\mathbf{a})} . $$ {#eq:tgt-jacobian}
 So in the bases of coordinate derivations, $dF_{\mathbf{a}}$ has the [[jacobian-matrix|Jacobian matrix]] $\big( \partial F^i/\partial x^j(\mathbf{a}) \big)$, and $dF_{\mathbf{a}}(D_{\mathbf{v}}) = D_{\mathbf{w}}$ with $\mathbf{w} = DF(\mathbf{a})\mathbf{v}$, the [[total-derivative|total derivative]] of N2.
@@ -61,6 +64,9 @@ So in the bases of coordinate derivations, $dF_{\mathbf{a}}$ has the [[jacobian-
 
 ::: proof
 By @eq:tgt-basis, the coefficient of $\partial/\partial y^i$ in $dF_{\mathbf{a}}(\partial/\partial x^j|_{\mathbf{a}})$ is its value on the coordinate function $y^i$. This value is $\partial/\partial x^j|_{\mathbf{a}} (y^i \circ F) = \partial F^i/\partial x^j(\mathbf{a})$.
+:::
+
+::: lean prop:tgt-jacobian
 :::
 
 So for open sets of Euclidean spaces nothing is new: the differential is the total derivative. The difference is that $dF_p$ now makes sense on every manifold.
@@ -111,7 +117,7 @@ So the matrix of $dF_I$ is $\begin{pmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \end{pmatrix
 
 Two charts at $p$ give two bases of $T_pM$. How are they related? Apply @eq:tgt-differential-coordinates to the identity map, with the chart $\varphi = (x^i)$ on the source and $\tilde{\varphi} = (\tilde{x}^j)$ on the target. The local representative is the transition map $\tilde{\varphi} \circ \varphi^{-1}$.
 
-::: proposition prop:tgt-change-of-coordinates (The change of coordinates rule) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
+::: proposition prop:tgt-change-of-coordinates (The change of coordinates rule)
 Let $(x^i)$ and $(\tilde{x}^j)$ be the coordinates of two smooth charts at $p$. Then
 $$ \frac{\partial}{\partial x^i}\Big|_p = \sum_{j=1}^n \frac{\partial \tilde{x}^j}{\partial x^i}(p) \, \frac{\partial}{\partial \tilde{x}^j}\Big|_p , $$ {#eq:tgt-change-basis}
 where $\partial \tilde{x}^j/\partial x^i(p)$ is the partial derivative of the transition map $\tilde{\varphi} \circ \varphi^{-1}$ at $\varphi(p)$. The components of $v \in T_pM$ change by
@@ -120,6 +126,9 @@ $$ \tilde{v}^j = \sum_{i=1}^n \frac{\partial \tilde{x}^j}{\partial x^i}(p) \, v^
 
 ::: proof
 The first formula is @eq:tgt-differential-coordinates for the identity of $M$. For the second, $\tilde{v}^j = v(\tilde{x}^j)$ by @eq:tgt-components. Write $v = \sum_i v^i \, \partial/\partial x^i|_p$ and apply @eq:tgt-coordinate-vector to $f = \tilde{x}^j$.
+:::
+
+::: lean prop:tgt-change-of-coordinates
 :::
 
 The rule @eq:tgt-change-components is the second way of @sec:tgt-velocities: a tangent vector has a vector of components in each chart, and they change by the Jacobian matrix of the transition map. This is the old definition of a contravariant vector in physics.
@@ -151,12 +160,15 @@ It acts on functions by $\gamma'(t_0) f = (f \circ \gamma)'(t_0)$.
 
 In a chart $(x^i)$, the curve has the components $\hat{\gamma}^i = x^i \circ \gamma$, and @eq:tgt-differential-coordinates gives $\gamma'(t_0) = \sum_i (\hat{\gamma}^i)'(t_0) \, \partial/\partial x^i|_{\gamma(t_0)}$. If $M$ is an open set of $\mathbb{R}^n$, this is the usual velocity vector of N1 and N2.
 
-::: proposition prop:tgt-velocity-derivation (Each tangent vector is a velocity) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
+::: proposition prop:tgt-velocity-derivation (Each tangent vector is a velocity)
 Let $v \in T_pM$. There is a smooth curve $\gamma \colon (-\delta, \delta) \to M$ with $\gamma(0) = p$ and $\gamma'(0) = v$. If $F \colon M \to N$ is smooth, then $(F \circ \gamma)'(0) = dF_p(v)$.
 :::
 
 ::: proof
 Let $(U, \varphi)$ be a chart at $p$ and $\hat{\mathbf{v}} = (v(x^1), \dots, v(x^n))$ the components of $v$. Choose $\delta > 0$ such that $\varphi(p) + t\hat{\mathbf{v}} \in \varphi(U)$ for $\lvert t \rvert < \delta$, and let $\gamma(t) = \varphi^{-1}\big( \varphi(p) + t\hat{\mathbf{v}} \big)$. Its components are $\hat{\gamma}^i(t) = x^i(p) + t v^i$, with the derivatives $v^i$, so $\gamma'(0) = v$ by @eq:tgt-components. The last statement is the chain rule: $(F \circ \gamma)'(0) = d(F \circ \gamma)_0(d/dt) = dF_p\big( \gamma'(0) \big)$.
+:::
+
+::: lean prop:tgt-velocity-derivation
 :::
 
 So the first way of @sec:tgt-velocities also gives $T_pM$. Two curves through $p$ define the same derivation exactly when their components have the same derivatives at $0$ in one chart, and so in each chart.

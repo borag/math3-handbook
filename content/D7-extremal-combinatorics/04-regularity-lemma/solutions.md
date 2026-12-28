@@ -116,7 +116,7 @@ For fixed $k$ and $\delta$ and large $n$ this is less than $\delta$, so the redu
 
 ::: solution exr:szrl-four-cycles
 1. Let $c(u, v)$ be the number of common neighbors and $d(w)$ the degree. By @eq:szrl-hom-c4 and two uses of the inequality of Cauchy and Schwarz
-$$ \hom(C_4, G) = \sum_{u, v} c(u, v)^2 \ge \frac{1}{n^2} \Big( \sum_{u, v} c(u, v) \Big)^2 = \frac{1}{n^2} \Big( \sum_w d(w)^2 \Big)^2 \ge \frac{1}{n^2} \Big( \frac{(2m)^2}{n} \Big)^2 = \frac{(d n^2)^4}{n^4} = d^4 n^4 . $$
+$$ \begin{aligned} \hom(C_4, G) = \sum_{u, v} c(u, v)^2 &\ge \frac{1}{n^2} \Big( \sum_{u, v} c(u, v) \Big)^2 = \frac{1}{n^2} \Big( \sum_w d(w)^2 \Big)^2 \\ &\ge \frac{1}{n^2} \Big( \frac{(2m)^2}{n} \Big)^2 = \frac{(d n^2)^4}{n^4} = d^4 n^4 . \end{aligned} $$
 2. A map $u, x, v, y$ that is counted by $\hom(C_4, G)$ and not injective has $u = v$ or $x = y$, since adjacent vertices have different images. For $u = v$ there are at most $n$ choices for each of $u$, $x$ and $y$, so at most $n^3$ maps. The same holds for $x = y$. So at least $d^4 n^4 - 2n^3$ maps are injective.
 3. Here $d = \frac{5000}{10^4} = \frac{1}{2}$. There are at least $\frac{10^8}{16} - 2 \cdot 10^6 = 4\,250\,000$ labeled 4-cycles. Each 4-cycle is counted 8 times, so there are at least $531\,250$ of them. In $K_{50,50}$ a 4-cycle is given by two vertices on each side. There are $\binom{50}{2}^2 = 1225^2 = 1\,500\,625$ of them.
 :::
@@ -265,5 +265,6 @@ Let $\lvert Y_u \rvert \ge \gamma b$. By @lem:szrl-degrees with $Y = Y_u$ for al
 Let $\lvert Y_u \rvert < \gamma b$. Then $0 \le c(u, v) \le \lvert Y_u \rvert < \gamma b$ for all $v$, and $0 \le d^2 b \le db \le \lvert Y_u \rvert + \gamma b < 2 \gamma b$. So the difference is at most $2 \gamma b$ for all $v$.
 
 Together there are fewer than $2 \gamma a^2 + a \cdot 2 \gamma a = 4 \gamma a^2$ exceptions.
+
 4. Let $N$ be the number of the ordered pairs with $c(u, v) > (d^2 + \theta) b$. If $N \le \theta a^2$, then $(A, B)$ is $\varepsilon$-regular by part 2. Let $N > \theta a^2$, and suppose that $(A, B)$ is $\gamma$-regular with $\gamma = \frac{\varepsilon^5}{64} = \frac{\theta}{4}$. By part 3 at most $4 \gamma a^2 = \theta a^2$ pairs have $c(u, v) > d^2 b + 2 \gamma b = \left( d^2 + \frac{\theta}{2} \right) b$. So $N \le \theta a^2$, a contradiction.
 :::

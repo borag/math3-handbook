@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P4-stochastic-processes/00-front/01-p4-how-to-use.md
-source_hash: "d705a852"
+source_hash: "97c56df5"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Mỗi mục mở đầu bằng dữ liệu hoặc một mô phỏng, rồi đưa ra các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ giải sẵn. Một chứng minh dài bắt đầu bằng kế hoạch của nó trong các bước đánh số. Một định lý mà cuốn sách phát biểu không chứng minh thì nói rõ điều đó, và ghi tên một nguồn.
 5. Chương trình. Mỗi chương có một gói viết bằng ngôn ngữ Go, trong thư mục `examples/P4` của mã nguồn cuốn sách, với các phép thử kiểm tra các số của nó. Mỗi chương cũng có 10 hình, mỗi hình được vẽ bởi một chương trình trong thư mục `figs/P4`.
-6. Các khung có tên “Trong Lean”. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Khung ghi tên của một định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này.
+6. Các khung có tên “Trong Lean”. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1 dạy cách đọc nó, bắt đầu từ Mục 1.6. Khung ghi tên của một định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.
@@ -60,7 +60,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý de Finetti trong Chương 1 và định lý của Bayer và Diaconis về phép xáo bài kiểu riffle trong Chương 4 nằm trong số đó. Công thức Lévy-Khintchine trong Chương 5, định lý Blackwell cho các phân phối không có dạng lưới trong Chương 7 và giới hạn của quy mô một đợt bùng phát lớn trong Chương 8 cũng vậy. Văn bản đánh dấu từng định lý đó, nói nơi tìm chứng minh của nó, và kiểm tra nó trên một ví dụ hoặc một mô phỏng.
 
-Thư viện Mathlib của Lean có định lý mở rộng Kolmogorov, định lý Ionescu-Tulcea, và các hạch bất biến, khả nghịch và tối giản. Nó có bộ lọc, thời điểm dừng và martingale trong thời gian rời rạc, biến phân toàn phần, định lý Prokhorov theo cả hai chiều, và các quá trình Gauss. Nó cũng có chuyển động Brown như một tính chất của một quá trình. Nó không có định lý ergodic cho xích, không có thời gian trộn, không có quá trình điểm, không có lý thuyết đổi mới và không có quá trình phân nhánh. Nó cũng không có định lý tồn tại cho chuyển động Brown và không có định lý Donsker, nên các kết quả này chưa có chứng minh trong Lean.
+Thư viện Mathlib của Lean có định lý mở rộng Kolmogorov, định lý Ionescu-Tulcea, và các hạch bất biến, khả nghịch và tối giản. Nó có bộ lọc, thời điểm dừng và martingale trong thời gian rời rạc, biến phân toàn phần, định lý Prokhorov theo cả hai chiều, và các quá trình Gauss. Nó cũng có chuyển động Brown như một tính chất của một quá trình. Nó không có định lý ergodic cho xích, không có thời gian trộn, không có quá trình điểm, không có lý thuyết đổi mới và không có quá trình phân nhánh. Nó cũng không có định lý tồn tại cho chuyển động Brown và không có định lý Donsker.
 
 ## Cách đọc
 

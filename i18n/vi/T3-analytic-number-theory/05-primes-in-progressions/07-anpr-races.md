@@ -1,7 +1,7 @@
 ---
 title: "Các cuộc đua"
 source: content/T3-analytic-number-theory/05-primes-in-progressions/07-anpr-races.md
-source_hash: "eeefe41f"
+source_hash: "3d9d46ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Cho các số nguyên tố chạy đua trong hai đội, lớp 1 và lớp 3 mod
 | $10^5$ | 4 783 | 4 808 | 25 |
 | $10^6$ | 39 175 | 39 322 | 147 |
 
-Việc so sánh các số $\pi(x; q, a)$ của nhiều lớp là một [[prime-number-race|**cuộc đua số nguyên tố**]]. @fig:anpr-race cho thấy cuộc đua này.
+Việc so sánh các số $\pi(x; q, a)$ của nhiều lớp là một **cuộc đua số nguyên tố**. @fig:anpr-race cho thấy cuộc đua này.
 
 ::: figure fig:anpr-race {fig=t3-anpr-race width=0.95}
 Hiệu $\pi(x; 4, 3) - \pi(x; 4, 1)$ với $x \le 10^6$. Ở phía trên trục, lớp 3 dẫn trước. Hai dấu chỉ hai khoảng đầu tiên trong đó lớp 1 dẫn đầu, tại $26\,861$ và từ $616\,841$.
@@ -70,7 +70,7 @@ Ta phát biểu ba định lý nhưng không chứng minh. Hai định lý đầ
 
 *Cả hai lớp dẫn đầu vô hạn lần.* Năm 1914, Littlewood chứng minh rằng hiệu $\pi(x; 4, 3) - \pi(x; 4, 1)$ đổi dấu vô hạn lần [@littlewood1914; @granvillemartin2006].
 
-*Độ lệch.* Định lý của Rubinstein và Sarnak [@rubinsteinsarnak1994] có hai giả thiết, và cả hai đều còn mở. Thứ nhất là giả thuyết Riemann tổng quát: mọi không điểm của các hàm $L(s, \chi)$ với $0 < \sigma < 1$ có $\sigma = \frac12$. Thứ hai, các số $\gamma \ge 0$ mà $L(\frac12 + i\gamma, \chi) = 0$ với một $\chi$ nguyên thủy nào đó là độc lập tuyến tính trên $\mathbb{Q}$. Với cả hai giả thiết này, tập $E$ gồm mọi $x$ có $\pi(x; 4, 3) > \pi(x; 4, 1)$ có mật độ lôgarit $\lim_{X \to \infty} \frac{1}{\log X} \int \frac{dx}{x} = 0.9959\ldots$, trong đó tích phân lấy theo các $x \le X$ thuộc $E$. Vậy lớp 1 dẫn trước trong một phần dương của thời gian, nhưng phần này nhỏ. Bài [@granvillemartin2006] là một bài tổng quan về các cuộc đua như vậy.
+*Độ lệch.* Định lý của Rubinstein và Sarnak [@rubinsteinsarnak1994] có hai giả thiết, và tính đến tháng 12 năm 2026 cả hai đều chưa có chứng minh nào đã được bình duyệt. Thứ nhất là giả thuyết Riemann tổng quát: mọi không điểm của các hàm $L(s, \chi)$ với $0 < \sigma < 1$ có $\sigma = \frac12$. Thứ hai, các số $\gamma \ge 0$ mà $L(\frac12 + i\gamma, \chi) = 0$ với một $\chi$ nguyên thủy nào đó là độc lập tuyến tính trên $\mathbb{Q}$. Một bản thảo của OpenAI, đề ngày 11 tháng 12 năm 2026, tuyên bố giả thiết thứ nhất, nhưng không tuyên bố giả thiết thứ hai [@openai2026da]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó. Với cả hai giả thiết này, tập $E$ gồm mọi $x$ có $\pi(x; 4, 3) > \pi(x; 4, 1)$ có mật độ lôgarit $\lim_{X \to \infty} \frac{1}{\log X} \int \frac{dx}{x} = 0.9959\ldots$, trong đó tích phân lấy theo các $x \le X$ thuộc $E$. Vậy lớp 1 dẫn trước trong một phần dương của thời gian, nhưng phần này nhỏ. Bài [@granvillemartin2006] là một bài tổng quan về các cuộc đua như vậy.
 
 *Số nguyên tố đầu tiên.* Ta phải chờ bao lâu mới gặp người chạy đầu tiên của một lớp? Gọi $p(q, a)$ là số nguyên tố nhỏ nhất thuộc lớp $a$ modulo $q$, và gọi $P(q)$ là số lớn nhất trong các $p(q, a)$ với $\gcd(a, q) = 1$.
 

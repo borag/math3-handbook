@@ -16,7 +16,7 @@ The twelve chapters of this book, with short titles, in frames for the four part
 
 ## Why read it
 
-An algorithm shows what can be done. A theorem of this book often shows what a whole kind of machine cannot do, or that two kinds of machines can do the same. Many of these theorems are surprises. A machine that guesses does not need much more memory when it has to stop guessing. A computation of $t$ steps needs only about $\sqrt{t}$ cells of memory. If the coins can be removed from one famous test, then some function needs large circuits.
+An algorithm shows what can be done. A theorem of this book often shows what a whole class of machines cannot do, or that two kinds of machines can do the same. Many of these theorems are surprises. A machine that guesses does not need much more memory when it has to stop guessing. A computation of $t$ steps needs only about $\sqrt{t}$ cells of memory. If the coins can be removed from one famous test, then some function needs large circuits.
 
 The theorems also save work. If you know that a problem is complete for a class, you know which algorithms not to look for. If you know that a proof method cannot separate P from NP, you know that a new idea is necessary, and you know what the idea must do.
 
@@ -62,7 +62,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. They have the definitions, the theorems with full proofs, and worked examples with numbers. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make.
 5. Algorithms. Each chapter gives algorithms with programs in the language Go. Examples are the search with little memory of Savitch, the sum-check protocol, and a small simulator of a quantum computer. The programs are in the folder `examples/D14` of the source of the book, with tests that check their numbers.
-6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has Turing machines, a definition of functions that a machine computes in polynomial time, the permanent, and the lemma of Schwartz and Zippel. We found no class P or NP in it, no hierarchy theorem, no Boolean circuits and no PCP theorem. So most theorems of this book still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
+6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has Turing machines, a definition of functions that a machine computes in polynomial time, the permanent, and the lemma of Schwartz and Zippel. We found no class P or NP in it, no hierarchy theorem, no Boolean circuits and no PCP theorem. So most theorems of this book still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1 teaches how to read Lean, from Section 1.6 on.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.

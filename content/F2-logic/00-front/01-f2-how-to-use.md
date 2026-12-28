@@ -44,7 +44,7 @@ Each chapter has the same parts.
 8. A summary.
 9. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from research papers and classic books. Every exercise has a solution or a hint at the end of its chapter.
 
-This book has no boxes with Lean code. Many of its theorems are also proved in Lean, a computer program that checks every step of a proof, in the Lean library of the series. F1, Chapter 12 teaches how to read Lean, and Sections 3.9 and 6.8 compare the rules of this book with the rules of Lean.
+Boxes with the name "In Lean" stand after many statements of this book. Such a box gives the name of the statement in Lean and the statement as Lean reads it, and you can skip it. Many theorems of the book are also proved in Lean, a computer program that checks every step of a proof, in the Lean library of the series. F1 teaches how to read Lean, from Section 1.6 on. Sections 3.9 and 6.8 of this book compare its rules with the rules of Lean.
 
 ## How to read
 
@@ -71,5 +71,5 @@ You can read the book in order. The paths below are shorter, and each one leads 
 - The core path, for one semester: Chapters 1, 3, 5 and 7, and Sections 4.1 to 4.5, 6.1 to 6.6, 8.1, 8.2 and 8.4 to 8.6.
 - The path to F5 Computability: Chapters 1, 3, 5 and 11, and Sections 6.1 to 6.5, 7.1, 7.7 and 10.1 to 10.3.
 - The path to F7 Type Theory: Chapters 1 and 3, Section 4.1, and Sections 6.1 to 6.5 and 6.8.
-- The model theory path, to F8 Model Theory: Chapter 1, Sections 2.3 to 2.6, Chapters 5, 7, 8 and 9, and Sections 10.4 and 10.5.
+- The model theory path, to F8 Model Theory: Chapter 1, and Sections 2.1, 2.3 to 2.6, 3.1 to 3.6 and 4.1 to 4.6. Then come Chapter 5, Sections 6.1 to 6.6, Chapters 7, 8 and 9, and Sections 10.2 to 10.6.
 - The computation path: Chapter 1, Sections 2.1, 2.2, 2.7 and 2.8, Sections 3.8, 5.6 and 6.7, Section 9.4 and Section 11.1, with the Go programs.

@@ -8,16 +8,25 @@ The identity $x^2 + y^2 = (x + yi)(x - yi)$ turns a sum of two squares into a pr
 A Gaussian integer is a complex number $\alpha = a + bi$ with $a, b \in \mathbb{Z}$. The set of them is $\mathbb{Z}[i]$.
 :::
 
+::: lean def:sqs-gaussian-integer
+:::
+
 Each $\alpha \in \mathbb{Z}[i]$ is a **Gaussian integer**. Sums, differences and products of Gaussian integers are Gaussian integers. Divisibility is defined as in $\mathbb{Z}$: $\beta \mid \alpha$ if $\alpha = \kappa \beta$ for some $\kappa \in \mathbb{Z}[i]$.
 
 ::: definition def:sqs-norm (Norm)
 The norm of $\alpha = a + bi$ is $N(\alpha) = \alpha \bar\alpha = a^2 + b^2$, where $\bar\alpha = a - bi$.
 :::
 
+::: lean def:sqs-norm
+:::
+
 So $N(\alpha) = |\alpha|^2$ is the **norm of a Gaussian integer** $\alpha$. It is a nonnegative integer, zero only for $\alpha = 0$, and $N(\alpha \beta) = N(\alpha) N(\beta)$, which is @prop:sqs-brahmagupta again. If $\beta \mid \alpha$, then $N(\beta) \mid N(\alpha)$ in $\mathbb{Z}$. A unit is a divisor of 1. Its norm divides 1, so the units are $\pm 1$ and $\pm i$. Two Gaussian integers are associates if one is a unit times the other.
 
 ::: definition def:sqs-gaussian-prime (Gaussian prime)
 A Gaussian integer $\pi$ is prime if it is not 0 and not a unit, and each of its divisors is a unit or an associate of $\pi$.
+:::
+
+::: lean def:sqs-gaussian-prime
 :::
 
 Such a $\pi$ is a **Gaussian prime**. If $N(\pi)$ is a prime of $\mathbb{Z}$, then $\pi$ is a Gaussian prime, since a divisor has norm 1 or $N(\pi)$, and a divisor $\beta$ of norm $N(\pi)$ gives $\pi = \kappa \beta$ with $N(\kappa) = 1$. So $1 + i$, $2 + i$ and $3 + 2i$ are Gaussian primes, while $5 = (2 + i)(2 - i)$ is not.
@@ -33,6 +42,9 @@ Write the complex number $\alpha / \beta = s + ti$ with $s, t$ rational. Let $m$
 $$
 N(\rho) = |\alpha / \beta - \kappa|^2 \, N(\beta) = \bigl( (s - m)^2 + (t - n)^2 \bigr) N(\beta) \leq \tfrac12 N(\beta) .
 $$
+:::
+
+::: lean prop:sqs-gaussian-division
 :::
 
 The quotient $\kappa$ is the lattice point nearest to $\alpha / \beta$, as in @fig:sqs-gaussian-division.
@@ -69,6 +81,9 @@ Let $\pi$ be a Gaussian prime. It divides $\pi \bar\pi = N(\pi)$, a product of p
 If $N(\pi) = p$, then $\pi = a + bi$ with $a^2 + b^2 = p$, so $p = 2$ and $\pi$ is an associate of $1 + i$, or $p \equiv 1 \pmod 4$. If $N(\pi) = p^2$, then $p = \kappa \pi$ with $N(\kappa) = 1$, so $p$ itself is a Gaussian prime. This fails for $p = 2$ and for $p \equiv 1 \pmod 4$, since $p = (a + bi)(a - bi)$ with factors of norm $p$. So $p \equiv 3 \pmod 4$.
 
 Conversely, each listed number of prime norm is a Gaussian prime. A prime $q \equiv 3 \pmod 4$ is one too: a factor $\beta$ that is neither a unit nor an associate has $N(\beta) = q$, but $q$ is not a sum of two squares. Last, if $a - bi = \varepsilon (a + bi)$ for a unit $\varepsilon$, then a check of the four units gives $a = 0$, $b = 0$ or $a = \pm b$, which is impossible for an odd prime $a^2 + b^2$.
+:::
+
+::: lean thm:sqs-gaussian-primes
 :::
 
 @fig:sqs-gaussian-plane shows the Gaussian primes of norm below 400. The picture has the symmetries of the square, since units and conjugation map primes to primes.

@@ -12,7 +12,7 @@ The eleven chapters of this book in four parts. An arrow from one part to anothe
 
 F1 gave you a first look at Lean: a short section at the end of most chapters, and all of Chapter 12. There you read and wrote short proofs. This book goes further in three ways. It shows what the objects of Lean are: terms, types, propositions, inductive types, structures and classes. It shows how to work in a library of more than 100 000 definitions and 250 000 theorems. You learn how it is laid out, how its names are made, and how to find a lemma in it. It shows how a large formal proof is planned and shared among many people.
 
-Formal proofs are now part of research. The proof of the Kepler conjecture on the packing of spheres, the four colour theorem and a central theorem of condensed mathematics were all checked by proof assistants. Each later book of this series ties its theorems to Lean proofs, and this book teaches you to read and write those proofs.
+Formal proofs are now part of research. The proof of the Kepler conjecture on the packing of spheres, the four colour theorem and a central theorem of condensed mathematics were all checked by proof assistants. Many theorems of this series also have proofs in Lean, and this book teaches you to read and write such proofs.
 
 When you finish the book, you can:
 
@@ -43,7 +43,7 @@ Each chapter has the same parts.
 1. A figure and a problem that the chapter solves.
 2. Goals: what you can do after the chapter.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
-4. The sections. Each section gives definitions, examples in Lean and, where there are statements about mathematics, proofs. A box with the name "Pitfall" names an error that is easy to make.
+4. The sections. Each section gives definitions, examples in Lean and, where there are statements about mathematics, proofs. A box with the name "Pitfall" names an error that is easy to make. A box with the name "In Lean", in a few sections, gives the name of a statement in the Lean library of the series and the statement as Lean reads it.
 5. Programs in the language Go, in a few chapters. Each one shows how a part of Lean works, in a small form: a type checker, a search for instances, a normal form for polynomials. The programs are in the folder `examples/F4` of the source of the book, with tests that check them.
 6. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 7. Notes: the history of the ideas, where they go, and other books.

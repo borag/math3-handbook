@@ -1,7 +1,7 @@
 ---
 title: Bài toán ba đường chéo đối xứng
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/07-qra-symmetric.md
-source_hash: "9273c657"
+source_hash: "6596dcc1"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $$ f(\lambda) = 1 + \rho \sum_{i = 1}^{n} \frac{z_i^{2}}{d_i - \lambda} , $$ {#e
 và $f(\lambda) = 0$ là **phương trình thế kỷ**.
 :::
 
+::: lean def:qra-secular
+:::
+
 Tên gọi của [[secular-equation|phương trình thế kỷ]] đến từ cơ học thiên thể, nơi các phương trình như vậy cho những thay đổi chậm (thế kỷ) của quỹ đạo các hành tinh. @fig:qra-secular vẽ hàm thế kỷ với $n = 4$.
 
 ::: theorem thm:qra-secular (Trị riêng của một thay đổi hạng một)
@@ -58,6 +61,9 @@ $$ (D + \rho z z^{\mathsf T}) (D - \lambda I)^{-1} z = \lambda (D - \lambda I)^{
 Bây giờ $f'(\lambda) = \rho \sum z_i^{2} / (d_i - \lambda)^{2} > 0$, nên $f$ tăng giữa các cực điểm của nó. Gần $d_i$, nó dần tới $+\infty$ từ bên trái và tới $-\infty$ từ bên phải. Vậy $f$ có một nghiệm trong mỗi khoảng $(d_i, d_{i + 1})$ và một nghiệm ở bên phải $d_n$, nơi nó tăng dần về 1. Nó không có nghiệm nào ở bên trái $d_1$, nơi nó nằm trên 1. Tại $\lambda = d_n + \rho \lVert z \rVert^{2}$, mọi $\lvert d_i - \lambda \rvert \ge \rho \lVert z \rVert^{2}$, với bất đẳng thức ngặt khi $i < n$, nên $f(\lambda) > 0$. Đây là $n$ nghiệm, nên chúng là toàn bộ các trị riêng.
 :::
 
+::: lean thm:qra-secular
+:::
+
 ::: figure fig:qra-secular {fig=c3-qra-secular width=0.9}
 Hàm thế kỷ với $d = (1, 2, 3.5, 4.5)$, $z_i = 0.5$ và $\rho = 1$. Các cực điểm là các đường nét đứt. Mỗi nhánh đi lên qua số không đúng một lần (các chấm màu nhấn), tại 1.17, 2.23, 3.73 và 4.87; nghiệm cuối nằm dưới $d_4 + \rho \lVert z \rVert^{2} = 5.5$.
 :::
@@ -70,7 +76,7 @@ Công thức $(D - \lambda_i I)^{-1} z$ mất tính trực giao khi các nghiệ
 $$ z_j^{2} = \frac{\prod_{i} (\lambda_i - d_j)}{\rho \prod_{i \ne j} (d_i - d_j)} . $$ {#eq:qra-gu-eisenstat}
 Họ đưa các nghiệm tính được vào @eq:qra-gu-eisenstat để có một vectơ $\hat z$, mà các nghiệm tính được là các trị riêng chính xác ứng với nó. Khi đó các vectơ $(D - \hat\lambda_i I)^{-1} \hat z$ trực giao với độ chính xác làm việc.
 
-::: proposition prop:qra-cuppen-cost (Chi phí của chia để trị)
+::: proposition prop:qra-cuppen-cost (Chi phí của chia để trị) {lean="none: một phép đếm flop, và cuốn sách không có mô hình chi phí của thuật toán trong Lean"}
 Cho $n = 2^{p}$. Nếu mỗi lần ghép giải các phương trình thế kỷ của nó với $O(n^{2})$ flop và nhân $Q$ với ma trận vectơ riêng của $D + \rho z z^{\mathsf T}$ như các ma trận đặc, thì phương pháp chia để trị tốn
 $$ \sum_{j = 0}^{p - 1} 2^{j} \Bigl( \frac{n}{2^{j}} \Bigr)^{3} + O(n^{2}) = \frac{4}{3} n^{3} \bigl( 1 - 4^{-p} \bigr) + O(n^{2}) \text{ flops.} $$ {#eq:qra-cuppen-cost}
 :::

@@ -25,7 +25,7 @@ Two charts $(U, \varphi)$ and $(V, \psi)$ of a topological manifold are **smooth
 
 Both directions are needed. The map $t \mapsto t^3$ of $\mathbb{R}$ onto $\mathbb{R}$ is smooth and a homeomorphism, but its inverse is not smooth at $0$.
 
-::: proposition prop:smf-stereographic-transition (The stereographic transition map) {lean="none: this library has not stated it yet"}
+::: proposition prop:smf-stereographic-transition (The stereographic transition map)
 The stereographic charts $\varphi_N$ and $\varphi_S$ of $S^2$ overlap in $S^2 \setminus \{ N, S \}$, whose images are $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$. The transition map is
 $$ \varphi_S \circ \varphi_N^{-1}(\mathbf{u}) = \frac{\mathbf{u}}{\lVert \mathbf{u} \rVert^2} , \qquad \mathbf{u} \ne \mathbf{0} , $$ {#eq:smf-inversion}
 and it is its own inverse. Its Jacobian determinant is $-1/\lVert \mathbf{u} \rVert^4$. So the two charts are smoothly compatible.
@@ -37,6 +37,9 @@ $$ \varphi_S(p) = \frac{(x, y)}{1 + z} = \frac{(x, y)}{1 - z} \cdot \frac{1 - z}
 The map $\iota(\mathbf{u}) = \mathbf{u}/\lVert \mathbf{u} \rVert^2$ satisfies $\lVert \iota(\mathbf{u}) \rVert = 1/\lVert \mathbf{u} \rVert$, so $\iota(\iota(\mathbf{u})) = \mathbf{u}$. Its coordinates are quotients of polynomials with the denominator $\lVert \mathbf{u} \rVert^2 \ne 0$, so $\iota$ is smooth. With $r^2 = (u^1)^2 + (u^2)^2$, its Jacobian matrix is
 $$ \frac{1}{r^4} \begin{pmatrix} r^2 - 2(u^1)^2 & -2u^1u^2 \\ -2u^1u^2 & r^2 - 2(u^2)^2 \end{pmatrix} , $$
 with the determinant $\big( (r^2 - 2(u^1)^2)(r^2 - 2(u^2)^2) - 4(u^1u^2)^2 \big)/r^8 = (r^4 - 2r^4)/r^8 = -1/r^4$.
+:::
+
+::: lean prop:smf-stereographic-transition
 :::
 
 The map $\iota$ is the inversion in the unit circle. @fig:smf-transition shows what it does to a polar grid. Each ray from $0$ goes to itself, the circle of radius $r$ goes to the circle of radius $1/r$, and the unit circle stays fixed. The sign of the Jacobian is negative: $\iota$ reverses orientation.
@@ -78,7 +81,7 @@ A smooth atlas $\mathcal{A}$ of $M$ is a **maximal atlas** when it is not contai
 ::: lean def:smf-maximal-atlas
 :::
 
-::: theorem thm:smf-maximal-atlas (Each atlas lies in one maximal atlas) {lean="none: this library has not stated it yet"}
+::: theorem thm:smf-maximal-atlas (Each atlas lies in one maximal atlas)
 Let $\mathcal{A}$ be a smooth atlas of a topological manifold $M$.
 
 1. The family $\overline{\mathcal{A}}$ of all charts of $M$ that are smoothly compatible with each chart of $\mathcal{A}$ is a maximal smooth atlas. It is the only maximal smooth atlas that contains $\mathcal{A}$.
@@ -91,6 +94,9 @@ Let $\mathcal{A}$ be a smooth atlas of a topological manifold $M$.
 It is maximal. Let $(U, \varphi)$ be a chart compatible with each chart of $\overline{\mathcal{A}}$. Then it is compatible with each chart of $\mathcal{A} \subseteq \overline{\mathcal{A}}$, so it lies in $\overline{\mathcal{A}}$. It is the only one. Let $\mathcal{M}$ be a maximal atlas with $\mathcal{A} \subseteq \mathcal{M}$. Each chart of $\mathcal{M}$ is compatible with each chart of $\mathcal{A}$, so $\mathcal{M} \subseteq \overline{\mathcal{A}}$. Since $\mathcal{M}$ is maximal and $\overline{\mathcal{A}}$ is an atlas, $\mathcal{M} = \overline{\mathcal{A}}$.
 
 2. Suppose that $\mathcal{A} \cup \mathcal{B}$ is a smooth atlas. Its maximal atlas contains $\mathcal{A}$ and $\mathcal{B}$, so by part 1 it equals $\overline{\mathcal{A}}$ and $\overline{\mathcal{B}}$. Conversely, suppose that $\overline{\mathcal{A}} = \overline{\mathcal{B}}$. Then $\mathcal{A} \cup \mathcal{B}$ lies in this one atlas, so its charts are compatible in pairs, and their domains cover $M$.
+:::
+
+::: lean thm:smf-maximal-atlas
 :::
 
 ::: definition def:smf-smooth-structure (Smooth structure)
@@ -120,12 +126,15 @@ From now on, a manifold means a smooth manifold, and a chart of a manifold means
 
 ## Two structures on the line
 
-::: proposition prop:smf-cube-root (The chart $t^3$) {lean="none: this library has not stated it yet"}
+::: proposition prop:smf-cube-root (The chart $t^3$)
 The maps $\varphi(t) = t$ and $\psi(t) = t^3$ are charts of $\mathbb{R}$ with the domain $\mathbb{R}$. Each one is a smooth atlas by itself, and the two are not smoothly compatible. So they give two different smooth structures on $\mathbb{R}$.
 :::
 
 ::: proof
 The map $\psi$ is a continuous bijection of $\mathbb{R}$ with the continuous inverse $t \mapsto t^{1/3}$, so it is a homeomorphism, and $(\mathbb{R}, \psi)$ is a chart. An atlas with one chart is a smooth atlas, since the transition map of a chart to itself is the identity. The transition map $\varphi \circ \psi^{-1}(t) = t^{1/3}$ has the difference quotient $h^{1/3}/h = h^{-2/3}$ at $0$, which is not bounded as $h \to 0$. So it is not differentiable at $0$, and the charts are not compatible. By @thm:smf-maximal-atlas, the two maximal atlases are different.
+:::
+
+::: lean prop:smf-cube-root
 :::
 
 @fig:smf-cube-root shows the two transition maps. The cube root has a vertical tangent at $0$. The two structures are different sets of charts. Chapter 2 shows that the map $t \mapsto t^{1/3}$ is a diffeomorphism from $\mathbb{R}$ with the chart $\psi$ to $\mathbb{R}$ with the chart $\varphi$, so the two manifolds are the same up to diffeomorphism.
@@ -136,12 +145,15 @@ The transition maps of the charts $\varphi(t) = t$ and $\psi(t) = t^3$ of $\math
 
 The line with two origins has the same lesson in another form.
 
-::: proposition prop:smf-two-origins (The line with two origins has a smooth atlas) {lean="none: this library has not stated it yet"}
+::: proposition prop:smf-two-origins (The line with two origins has a smooth atlas)
 Let $L$ be the line with two origins, with the charts $\varphi_i \colon U_i \to \mathbb{R}$ that take $0_i$ to $0$ and each other point $x$ to $x$. The two charts form a smooth atlas, and $L$ is second countable and not Hausdorff.
 :::
 
 ::: proof
 The overlap $U_1 \cap U_2$ is $L$ without both origins, and $\varphi_1(U_1 \cap U_2) = \mathbb{R} \setminus \{ 0 \}$. The transition map $\varphi_2 \circ \varphi_1^{-1}$ is the identity of $\mathbb{R} \setminus \{ 0 \}$, which is smooth. The other two statements are @prop:spq-two-origins and the remarks of @sec:smf-charts.
+:::
+
+::: lean prop:smf-two-origins
 :::
 
 So smooth transition maps do not make a space Hausdorff. This is why the definition of a smooth manifold starts from a topological manifold.

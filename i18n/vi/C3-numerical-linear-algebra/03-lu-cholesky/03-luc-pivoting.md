@@ -1,7 +1,7 @@
 ---
 title: Chọn trụ một phần, kiểu quân xe và toàn phần
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/03-luc-pivoting.md
-source_hash: "209744fc"
+source_hash: "719eec7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ chặn sự tăng trưởng của nó [@wilkinson1961]. Cận này cho $f(10) = 
 Ở bước $k$ của phép khử, **chọn trụ kiểu quân xe** lấy làm phần tử trụ một phần tử của khối đang xử lý có giá trị tuyệt đối lớn nhất trong hàng của nó và cũng trong cột của nó trong khối. Nó tìm một phần tử như vậy bằng một phép tìm luân phiên giữa các cột và các hàng. Bắt đầu với cột $k$ và phần tử lớn nhất của nó. Rồi lấy phần tử lớn nhất trong hàng của phần tử đó, rồi phần tử lớn nhất trong cột của phần tử mới. Tiếp tục như vậy cho tới khi một phần tử là lớn nhất trong cả hàng lẫn cột của nó. Các hàng và cột được đổi chỗ để đưa phần tử trụ tới vị trí $(k, k)$. Vậy kết quả là $PAQ = LU$ như với chọn trụ toàn phần.
 :::
 
+::: lean def:luc-rook
+:::
+
 Tên gọi này đến từ cờ vua: phép tìm di chuyển như một quân xe. Phần tử trụ không nhất thiết là phần tử lớn nhất của khối. Dù vậy, các hệ số nhân trong cột của nó thỏa $\lvert l_{ik} \rvert \le 1$, như với chọn trụ một phần, và các tỉ số $u_{kj}/u_{kk}$ trong hàng của nó cũng có độ lớn không quá 1.
 
 Mỗi lần di chuyển đi tới một phần tử lớn hơn hẳn phần tử trước, nên phép tìm không bao giờ quay lại một hàng hay một cột mà nó đã quét. Ở bước $k$, nó quét nhiều nhất $n - k + 1$ hàng và $n - k + 1$ cột của khối, và trường hợp xấu nhất là tổng cộng khoảng $\frac{2}{3} n^{3}$ phép so sánh. Đây là cùng bậc với chọn trụ toàn phần. Trong thực tế, phép tìm dừng sau vài lần quét.
@@ -28,7 +31,7 @@ Với chọn trụ kiểu quân xe, trường hợp xấu nhất nằm giữa ha
 
 ## Sự tăng trưởng trong thực tế
 
-::: proposition prop:luc-growth-order (Sự tăng trưởng của ba chiến lược)
+::: proposition prop:luc-growth-order (Sự tăng trưởng của ba chiến lược) {lean="none: các cận cho chọn trụ toàn phần và chọn trụ kiểu quân xe dựa trên những phân tích mà bài trích dẫn không chứng minh, và Mathlib không có phép khử với chọn trụ"}
 Với mọi ma trận và mọi $k$, các hệ số nhân của cả ba chiến lược thỏa $\lvert l_{ik} \rvert \le 1$, nên khối đang xử lý nhiều nhất nhân đôi phần tử lớn nhất của nó ở mỗi bước và $\rho_n \le 2^{n - 1}$. Chọn trụ toàn phần thỏa @eq:luc-complete-bound, và chọn trụ kiểu quân xe thỏa $\rho_n \le 1.5 \, n^{\frac{3}{4} \ln n}$.
 :::
 

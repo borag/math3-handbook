@@ -51,7 +51,7 @@ Let $T^2$ be the torus of revolution @eq:smf-torus with the angle charts of @ex:
 
 The circle and the torus carry fields without zeros. So does every sphere of odd dimension.
 
-::: proposition prop:vff-odd-spheres (Odd spheres) {lean="none: this library has not stated it yet"}
+::: proposition prop:vff-odd-spheres (Odd spheres)
 On $S^{2n - 1} \subseteq \mathbb{R}^{2n}$ the field
 $$ X(x_1, x_2, \dots, x_{2n - 1}, x_{2n}) = (-x_2, x_1, \dots, -x_{2n}, x_{2n - 1}) $$ {#eq:vff-odd-field}
 is a smooth vector field with $\lVert X(p) \rVert = 1$ at each point. In particular it has no zero.
@@ -59,6 +59,9 @@ is a smooth vector field with $\lVert X(p) \rVert = 1$ at each point. In particu
 
 ::: proof
 The map $X$ is linear on $\mathbb{R}^{2n}$, so it is smooth. At $p \in S^{2n - 1}$ the terms of $p \cdot X(p)$ cancel in pairs, $-x_1 x_2 + x_2 x_1 = 0$ and so on. So $X(p) \in p^\perp = T_pS^{2n - 1}$, and @prop:vff-restriction applies. The length of $X(p)$ is the length of $p$, which is $1$.
+:::
+
+::: lean prop:vff-odd-spheres
 :::
 
 With $z_k = x_{2k - 1} + i x_{2k}$, the field @eq:vff-odd-field is the multiplication by $i$ on $\mathbb{C}^n$. For $n = 1$ it is the rotation field of the circle. For $n = 2$ it is the field $(-x_2, x_1, -x_4, x_3)$ on $S^3$, which we call the Hopf field. Its curves are the circles $t \mapsto e^{it} z$, the fibres of the Hopf map of @prop:sie-hopf-map. @fig:vff-odd-sphere draws them in the stereographic view of $S^3$, where they become linked circles.
@@ -75,7 +78,7 @@ A tangent vector differentiates functions at one point. A field differentiates t
 $$ (Xf)(p) = X_p f . $$ {#eq:vff-xf}
 In a chart, @eq:vff-components and the definition of $\partial/\partial x^i$ give $Xf = \sum_i X^i \, \partial \hat{f}/\partial x^i$, where $\hat{f} = f \circ \varphi^{-1}$ and the partial derivatives are evaluated at $\varphi(p)$. On $S^2$, the rotation field of @ex:vff-sphere-rotation applied to $f(x, y, z) = x$ gives $Zf = -y$. As a point $(\cos\theta, \sin\theta)$ of the equator turns to $(\cos(\theta + t), \sin(\theta + t))$, its first coordinate has the derivative $-\sin\theta = -y$ at $t = 0$.
 
-::: proposition prop:vff-derivation (Fields are derivations) {lean="none: this library has not stated it yet"}
+::: proposition prop:vff-derivation (Fields are derivations)
 Let $X$ be a smooth vector field on $M$.
 
 1. For $f \in C^\infty(M)$, the function $Xf$ is smooth. The map $f \mapsto Xf$ is linear on $C^\infty(M)$ and obeys $X(fg) = f \, Xg + g \, Xf$.
@@ -85,6 +88,9 @@ Let $X$ be a smooth vector field on $M$.
 ::: proof
 1. In a chart, $Xf = \sum_i X^i \, \partial \hat{f}/\partial x^i$ is a sum of products of smooth functions. The rule for $fg$ is @eq:tgt-leibniz at each point.
 2. For $p \in M$, the map $X_p f = (Df)(p)$ is linear and satisfies $X_p(fg) = f(p) X_p g + g(p) X_p f$. So $X_p$ is a derivation at $p$, a vector of $T_pM$. This defines $X$, and it is unique since $X_p f$ is given for each $f$. To see that $X$ is smooth, take a chart $(U, (x^i))$ and a point $q \in U$. By @lem:tgt-bump there is a $\beta \in C^\infty(M)$ with support in $U$ that is $1$ on a neighbourhood $U_0$ of $q$. The functions $\beta x^i$ extend by $0$ to smooth functions on $M$. For $p \in U_0$, the function $\beta x^i$ agrees with $x^i$ near $p$, so by @prop:tgt-local the component $X^i(p) = X_p(x^i)$ equals $X_p(\beta x^i) = D(\beta x^i)(p)$. This is smooth in $p$, so the components are smooth near $q$.
+:::
+
+::: lean prop:vff-derivation
 :::
 
 So we may treat a smooth field as a derivation of the algebra $C^\infty(M)$, and we write both as $X$. This view gives the Lie bracket of @sec:vff-bracket.

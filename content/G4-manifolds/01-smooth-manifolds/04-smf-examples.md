@@ -33,7 +33,7 @@ The group $SO(3)$ lies in $\mathrm{GL}_3(\mathbb{R})$, but it is not open there:
 
 ## Graphs
 
-::: proposition prop:smf-graph-charts (Graphs of smooth maps) {lean="none: this library has not stated it yet"}
+::: proposition prop:smf-graph-charts (Graphs of smooth maps)
 Let $U \subseteq \mathbb{R}^n$ be open and $f \colon U \to \mathbb{R}^k$ smooth. Its graph
 $$ \Gamma(f) = \{ (\mathbf{x}, f(\mathbf{x})) : \mathbf{x} \in U \} \subseteq \mathbb{R}^{n+k} $$
 with the subspace topology is a topological $n$-manifold, and the one chart $\pi(\mathbf{x}, \mathbf{y}) = \mathbf{x}$ is a smooth atlas of it.
@@ -41,6 +41,9 @@ with the subspace topology is a topological $n$-manifold, and the one chart $\pi
 
 ::: proof
 $\Gamma(f)$ is Hausdorff and second countable as a subspace of $\mathbb{R}^{n+k}$. The map $\pi \colon \Gamma(f) \to U$ is the restriction of a linear map, so it is continuous. It is one to one and onto, with the inverse $\mathbf{x} \mapsto (\mathbf{x}, f(\mathbf{x}))$, which is continuous because $f$ is. So $\pi$ is a homeomorphism onto the open set $U$, and $\Gamma(f)$ is locally Euclidean. An atlas with one chart is smooth.
+:::
+
+::: lean prop:smf-graph-charts
 :::
 
 The upper hemisphere $\{ z > 0 \}$ of $S^2$ is the graph of $f(x, y) = \sqrt{1 - x^2 - y^2}$ over the open unit disc. So the graph charts of @sec:smf-four-examples are charts of this kind.
@@ -84,12 +87,15 @@ By @prop:smf-graph-charts, each $\gamma_i^\pm$ is a homeomorphism onto $B^n$.
 
 The two atlases have a common feature. Each chart is the restriction to $S^n$ of a smooth map on an open set of $\mathbb{R}^{n+1}$, and each inverse chart is smooth as a map into $\mathbb{R}^{n+1}$. This is enough for compatibility.
 
-::: lemma lem:smf-ambient-charts (Charts that come from the ambient space) {lean="none: this library has not stated it yet"}
+::: lemma lem:smf-ambient-charts (Charts that come from the ambient space)
 Let $M \subseteq \mathbb{R}^N$ be a topological $n$-manifold with the subspace topology. Let $(U, \varphi)$ and $(V, \psi)$ be charts of $M$ such that $\varphi^{-1}$ and $\psi^{-1}$ are smooth as maps into $\mathbb{R}^N$. Suppose also that $\varphi$ and $\psi$ are restrictions of smooth maps $\Phi$ and $\Psi$ defined on open sets $O_\varphi \supseteq U$ and $O_\psi \supseteq V$ of $\mathbb{R}^N$. Then the two charts are smoothly compatible.
 :::
 
 ::: proof
 On the open set $\varphi(U \cap V)$ we have $\psi \circ \varphi^{-1} = \Psi \circ \varphi^{-1}$, since $\varphi^{-1}$ takes its values in $U \cap V \subseteq O_\psi$. This is a composition of smooth maps, so it is smooth. Exchange the two charts for the other transition map.
+:::
+
+::: lean lem:smf-ambient-charts
 :::
 
 ::: theorem thm:smf-sphere (One smooth structure on the sphere) {lean="none: Mathlib has the stereographic atlas of the sphere, but not the graph charts"}

@@ -1,7 +1,7 @@
 ---
 title: Phép đưa về dạng hai đường chéo Golub-Kahan
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/03-svdc-bidiagonal.md
-source_hash: "cd59f2f2"
+source_hash: "808e359f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Thuật toán QR cho một ma trận đối xứng bắt đầu bằng việc đ
 
 ::: definition def:svdc-bidiagonal (Ma trận hai đường chéo)
 Một ma trận vuông $B$ là **hai đường chéo trên** nếu $b_{ij} = 0$ trừ khi $j = i$ hoặc $j = i + 1$. Ta viết $d_i = b_{ii}$ cho đường chéo chính và $f_i = b_{i, i + 1}$ cho đường chéo trên. Ma trận là không suy giảm được nếu mọi $f_i$ đều khác không.
+:::
+
+::: lean def:svdc-bidiagonal
 :::
 
 Một [[bidiagonal-matrix|ma trận hai đường chéo]] cấp $n$ có $2n - 1$ số có thể khác không, và SVD của nó có $n$ giá trị kỳ dị. Nếu có một $f_i = 0$, thì $B$ là chéo khối với hai khối hai đường chéo, và SVD tách thành hai SVD nhỏ hơn.
@@ -33,7 +36,7 @@ Phép rút gọn xen kẽ hai loại [[householder-reflection|phép phản xạ 
 @alg:svdc-bidiagonalize trên một ma trận cỡ $6 \times 4$. Mỗi ô cho thấy ma trận sau thêm một phép phản xạ: $P_1$, $Q_1$, $P_2$, $Q_2$, $P_3$, $P_4$. Các phần tử mà phép phản xạ thay đổi được tô màu (màu nhấn), các số không mà nó tạo ra để trống và đánh dấu 0, các số không tạo ra trước đó để trống, và các phần tử mà nó giữ nguyên có màu xám.
 :::
 
-::: theorem thm:svdc-golub-kahan (Phép đưa về dạng hai đường chéo Golub-Kahan)
+::: theorem thm:svdc-golub-kahan (Phép đưa về dạng hai đường chéo Golub-Kahan) {lean="none: các phép đếm flop không có mô hình trong Lean, và phần tồn tại cần một dãy phép phản xạ Householder, mà Mathlib không có"}
 Cho $A$ là một ma trận thực cỡ $m \times n$ với $m \ge n$. Tồn tại các ma trận trực giao $U$ cấp $m$ và $V$ cấp $n$ sao cho
 $$ U^{\mathsf T} A V = \begin{pmatrix} B \\ 0 \end{pmatrix} , $$ {#eq:svdc-gk}
 trong đó $B$ là ma trận hai đường chéo trên cấp $n$, và $A$ và $B$ có cùng các giá trị kỳ dị. @alg:svdc-bidiagonalize tính $B$ với $4 m n^{2} - \tfrac43 n^{3}$ flop, tính tới bậc dẫn đầu. Lập $n$ cột đầu của $U$ tốn thêm $2 m n^{2} - \tfrac23 n^{3}$, và lập $V$ tốn $\tfrac43 n^{3}$.

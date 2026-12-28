@@ -120,6 +120,36 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - P1 has a `::: lean` box for each label that math3-lean ties, 191 new ones in English and as many in Vietnamese.
 - F6 Chapters 4 to 9 have their `::: lean` boxes, 122 in English and as many in Vietnamese.
 - `EDITION` pins math3-lean v0.2.23 (commit `a6ebe46fe51f241e82dadebced6c72224a66161c`), which adds D12 Chapters 1 to 4 and more ties of D1, D2 and D3, and `lean/book.json` is the `book.json` of that release.
+- 190 new `::: lean` boxes in A1, in English and Vietnamese: the definitions, statements and algorithms of A1 that math3-lean ties now have their box. 2 more get their box with the next pin, because the Lean entry changes there.
+- 199 new `::: lean` boxes in A3, in English and Vietnamese: the definitions, statements and algorithms of A3 that math3-lean ties now have their box. 16 more get their box with the next pin, because the Lean entry changes there.
+- 20 new `::: lean` boxes in D11, in English and Vietnamese: the definitions, statements and algorithms of D11 that math3-lean ties now have their box.
+- 156 new `::: lean` boxes in F1, in English and Vietnamese: the definitions, statements and algorithms of F1 that math3-lean ties now have their box.
+- 11 new `::: lean` boxes in F4, in English and Vietnamese: the definitions, statements and algorithms of F4 that math3-lean ties now have their box.
+- 223 new `::: lean` boxes in N1, in English and Vietnamese: the definitions, statements and algorithms of N1 that math3-lean ties now have their box. One more gets its box with the next pin, because the Lean entry changes there.
+- 95 new `::: lean` boxes in T1, in English and Vietnamese: the definitions, statements and algorithms of T1 that math3-lean ties now have their box. 20 more get their box with the next pin, because the Lean entry changes there.
+- The page "How to use this book" of A4, A5, A6, C4, D2, D3, F2, F6, G2, G3, G4 and P2 no longer says that the book has no boxes with Lean code. It says what the boxes "In Lean" give, in English and Vietnamese.
+- `EDITION` pins math3-agent v0.2.55. A term in bold inside a concept reference, as `[[derandomization|**Derandomization**]]`, prints as a link on the site, in the PDF and in the EPUB (before, the reference printed as written; this changes the books of D14, T3 and G12). A line, a list item, a quote or a definition that starts with a citation and a colon prints its text (0.2.53). `mhb check` gives C003 for a `[[...]]` whose id is not valid, as `[[nilpotent group]]`, and S018 for a citation and a colon at the start of a line; the reader gives P001 for a concept reference or an empty list item on a page, but not for the text of a tag attribute, as the alt text of a figure that names a concept (0.2.55). `docs/quality.md` lists S018 and the new text of C003.
+- `EDITION` pins math3-lean v0.2.36 (commit `531be4f15d140cfb2c6cc0bed14de0452bc300b4`), and `lean/book.json` is the `book.json` of that release.
+- New `::: lean` boxes for the labels that math3-lean ties: 4 in G4, 33 in P3, in English and as many in Vietnamese.
+- The page "How to use this book" of P3 says what the boxes "In Lean" give, in English and Vietnamese.
+- `thm:vff-integral-curves` of G4 is proved in full in Lean now. The reason of `thm:vff-fundamental-flows` says what the library still lacks, in English and Vietnamese.
+- The page budgets of G4 follow the built pages of v0.1.66: Chapter 1 46 pages, Chapter 2 44, Chapter 4 44, Chapter 6 40, Chapter 8 42, Chapter 12 42, and the volume 515. The sums of the roadmap follow.
+- `EDITION` pins math3-lean v0.2.35 (commit `567da99aedfc16c2aa89ad880df2269cf48da1c1`), and `lean/book.json` is the `book.json` of that release.
+- New `::: lean` boxes for the labels that math3-lean ties: 11 in G4, in English and as many in Vietnamese.
+- `EDITION` pins math3-lean v0.2.34 (commit `702a094c022595442c6df7fdd23f76e876be8d36`), and `lean/book.json` is the `book.json` of that release.
+- New `::: lean` boxes for the labels that math3-lean ties: 1 in C1, 1 in P2, 4 in T1, 15 in G4, 3 in N3, 4 in G1, in English and as many in Vietnamese.
+- `EDITION` pins math3-agent v0.2.52, the mhb with the checks S015 (a letter that no font of the books has), S016 (a list, a heading, a table or a quote with no blank line before it), S017 (the numbers of an ordered list that do not run on), R012, R013 and the empty caption of a figure (P001). `docs/quality.md` lists the new rules. The CI installs pandoc 3.15, the pandoc of the rebuild (3.12 and 3.15 give the same books).
+- `EDITION` pins math3-lean v0.2.33 (commit `8907d77219d601b48ccf7c73dca3897daea807e3`), and `lean/book.json` is the `book.json` of that release.
+- New `::: lean` boxes for the labels that math3-lean ties: 97 in C3, 14 in G4, in English and as many in Vietnamese.
+- The page "How to use this book" of C3 no longer says that the book has no boxes with Lean code. It says what the boxes "In Lean" give, in English and Vietnamese.
+- `EDITION` pins math3-lean v0.2.32 (commit `8e5943fbbd7f9a0ae79c2fb04f8be88b15193176`), and `lean/book.json` is the `book.json` of that release.
+- New `::: lean` boxes for the labels that math3-lean ties: 2 in A1, 16 in A3, 13 in A7, 11 in C8, 2 in G4, 105 in G5, 1 in N1, 12 in N7, 20 in T1, in English and as many in Vietnamese.
+- 73 labels have no Lean tie any more, since their Lean statement does not have the main claim. Each has a reason `lean="none: ..."`, in English and Vietnamese.
+- C3: the 120 labels without a Lean tie have a reason `lean="none: ..."`, in English and Vietnamese.
+- `EDITION` pins math3-lean v0.2.30 (commit `d51a992db79f2911ba82cb0d125e2df17df8788b`), and `lean/book.json` is the `book.json` of that release.
+- New `::: lean` boxes for the labels that math3-lean ties: 188 in C4, 40 in C8, in English and as many in Vietnamese.
+- 237 labels have no Lean tie any more, since their Lean statement does not have the main claim. Each has a reason `lean="none: ..."`, in English and Vietnamese.
+- 14 labels of C8 Chapters 9 and 10 that math3-lean v0.2.30 ties get no box, as the 31 labels of C8 before: Lean has them only for an open set of a vector space, and the book states them for a manifold. Their reasons come with the pin of v0.2.31, which has no ties for them.
 - `EDITION` pins math3-lean v0.2.29 (commit `0003a2a9f39b3242faf01ccc5f3f73cb037374f9`), and `lean/book.json` is the `book.json` of that release.
 - New `::: lean` boxes for the labels that math3-lean ties: 0 in T2, 72 in T5, 170 in A5, 178 in A6, 100 in A8, 88 in A10, 59 in C8, 27 in F6, 26 in F7, 1 in G2, 127 in G4, 0 in G6, 54 in G12, 105 in G13, 23 in N13, 0 in P4, in English and as many in Vietnamese.
 - 115 labels have no Lean tie any more, since their Lean statement does not have the main claim. Each has a reason `lean="none: ..."`, in English and Vietnamese.
@@ -137,3 +167,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - C5 has a `::: lean` box for each label that math3-lean ties, 173 in English and as many in Vietnamese.
 - F6 and A2 have a `::: lean` box for each label that math3-lean ties, with 52 new ones in F6 and 147 in A2, in English and as many in Vietnamese.
 - C1 and F7 have their `::: lean` boxes, 116 in C1 and 186 in F7, in English and as many in Vietnamese.
+- With mhb 0.2.56 the index of a Vietnamese book takes long bold terms, and three of them gave I002. The registry has the Vietnamese forms "phân tích giá trị kỳ dị rút gọn" of `svd` (A1 §13.2) and "giá trị ước lượng hợp lý cực đại" of `maximum-likelihood-estimator` (P2 §4.2), as it has the English forms "reduced singular value decomposition" and "maximum likelihood estimate". The list item "Thử dự đoán trên một mục mới" of D11 §1.2 is `{.noidx}`: it is no term, and its English is not in the index either.

@@ -8,6 +8,9 @@ The QR algorithm for a symmetric matrix starts by reducing the matrix to tridiag
 A square matrix $B$ is **upper bidiagonal** if $b_{ij} = 0$ unless $j = i$ or $j = i + 1$. We write $d_i = b_{ii}$ for the diagonal and $f_i = b_{i, i + 1}$ for the superdiagonal. The matrix is unreduced if every $f_i$ is nonzero.
 :::
 
+::: lean def:svdc-bidiagonal
+:::
+
 A [[bidiagonal-matrix|bidiagonal matrix]] of order $n$ has $2n - 1$ numbers that may be nonzero, and its SVD has $n$ singular values. If some $f_i = 0$, then $B$ is block diagonal with two bidiagonal blocks, and the SVD splits into two smaller ones.
 
 ## Reflections from both sides
@@ -29,7 +32,7 @@ The reduction alternates two kinds of [[householder-reflection|Householder refle
 @alg:svdc-bidiagonalize on a $6 \times 4$ matrix. Each panel shows the matrix after one more reflection: $P_1$, $Q_1$, $P_2$, $Q_2$, $P_3$, $P_4$. The entries the reflection changed are shaded (accent), the zeros it made are open and marked 0, the zeros made earlier are open, and the entries it kept are grey.
 :::
 
-::: theorem thm:svdc-golub-kahan (Golub-Kahan bidiagonalization)
+::: theorem thm:svdc-golub-kahan (Golub-Kahan bidiagonalization) {lean="none: the counts of flops have no model in Lean, and the existence part needs a sequence of Householder reflections, which Mathlib does not have"}
 Let $A$ be a real $m \times n$ matrix with $m \ge n$. There are orthogonal matrices $U$ of order $m$ and $V$ of order $n$ with
 $$ U^{\mathsf T} A V = \begin{pmatrix} B \\ 0 \end{pmatrix} , $$ {#eq:svdc-gk}
 where $B$ is upper bidiagonal of order $n$, and $A$ and $B$ have the same singular values. @alg:svdc-bidiagonalize computes $B$ in $4 m n^{2} - \tfrac43 n^{3}$ flops to leading order. Forming the first $n$ columns of $U$ costs $2 m n^{2} - \tfrac23 n^{3}$ more, and forming $V$ costs $\tfrac43 n^{3}$.

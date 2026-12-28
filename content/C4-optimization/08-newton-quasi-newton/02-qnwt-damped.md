@@ -12,6 +12,9 @@ If $\nabla^2 f(x)$ is positive definite and $\nabla f(x) \ne 0$, then the Newton
 The inverse of a positive definite matrix is positive definite. So $\nabla f(x)^{\mathsf T} p = - \nabla f(x)^{\mathsf T} \nabla^2 f(x)^{-1} \nabla f(x) < 0$.
 :::
 
+::: lean prop:qnwt-descent
+:::
+
 This is the case $D = \nabla^2 f(x)^{-1}$ of the remark after @def:gdes-descent-direction.
 
 ## The Newton decrement
@@ -21,6 +24,9 @@ The number $-\nabla f(x)^{\mathsf T} p$ in the proof measures how far $x$ is fro
 ::: definition def:qnwt-decrement (Newton decrement)
 Let $\nabla^2 f(x)$ be positive definite. The **Newton decrement** of $f$ at $x$ is
 $$ \lambda(x) = \big( \nabla f(x)^{\mathsf T} \nabla^2 f(x)^{-1} \nabla f(x) \big)^{1/2} . $$ {#eq:qnwt-decrement}
+:::
+
+::: lean def:qnwt-decrement
 :::
 
 With the Newton step $p$, we have $\lambda(x)^2 = -\nabla f(x)^{\mathsf T} p = p^{\mathsf T} \nabla^2 f(x) p$. So $\lambda(x)$ is the length of the Newton step in the norm $(v^{\mathsf T} \nabla^2 f(x) v)^{1/2}$ given by the Hessian. It is affine invariant: with $g(y) = f(Ay + b)$, the formulas in the proof of @prop:qnwt-affine-invariance give $\lambda_g(y) = \lambda_f(Ay + b)$ (@exr:qnwt-affine-decrement).
@@ -84,6 +90,7 @@ Let $f \colon \mathbb{R}^n \to \mathbb{R}$ be of class $C^2$, and let $0 < \mu \
 $$ \mu I \preceq \nabla^2 f(x) \preceq M I , \qquad \lVert \nabla^2 f(x) - \nabla^2 f(y) \rVert \le L \lVert x - y \rVert . $$
 Run the steps of @alg:qnwt-damped-newton, without the stopping test, with $\alpha \in (0, \frac12)$ and $\beta \in (0, 1)$, and put
 $$ \eta = \min \big( 1, 3 (1 - 2\alpha) \big) \frac{\mu^2}{L} , \qquad \gamma = \alpha \beta \eta^2 \frac{\mu}{M^2} . $$
+
 1. If $\lVert \nabla f(x_k) \rVert \ge \eta$, then $f(x_{k+1}) \le f(x_k) - \gamma$.
 2. If $\lVert \nabla f(x_k) \rVert < \eta$, then the line search takes $t = 1$, $\lVert \nabla f(x_{k+1}) \rVert < \eta$, and
 $$ \frac{L}{2\mu^2} \lVert \nabla f(x_{k+1}) \rVert \le \Big( \frac{L}{2\mu^2} \lVert \nabla f(x_k) \rVert \Big)^2 . $$

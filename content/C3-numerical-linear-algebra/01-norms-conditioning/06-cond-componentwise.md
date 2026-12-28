@@ -23,6 +23,9 @@ and **Skeel's condition number** of $A$ is
 $$ \operatorname{cond}(A) = \lVert\, |A^{-1}| \, |A| \,\rVert_\infty . $$ {#eq:cond-skeel}
 :::
 
+::: lean def:cond-skeel
+:::
+
 With these numbers the inequality above gives $\lVert \Delta x \rVert_\infty \le \varepsilon ( 2 \operatorname{cond}(A, x) \lVert x \rVert_\infty + \operatorname{cond}(A) \lVert \Delta x \rVert_\infty )$, so for $\varepsilon \operatorname{cond}(A) < 1$
 $$ \frac{\lVert \Delta x \rVert_\infty}{\lVert x \rVert_\infty} \le \frac{2 \varepsilon \operatorname{cond}(A, x)}{1 - \varepsilon \operatorname{cond}(A)} . $$ {#eq:cond-componentwise-bound}
 This is the analogue of @eq:cond-perturbation for the changes @eq:cond-componentwise-change, and it is sharp up to the factor 2 [@higham2002, Section 7.2].
@@ -43,7 +46,7 @@ The changes @eq:cond-componentwise-change do not see the scaling either: if $|\D
 
 The function $\kappa_\infty(DA)$ depends on $D$, and by @eq:cond-order and @eq:cond-row-scaling it is never below $\operatorname{cond}(A)$. Bauer showed that the best $D$ reaches this value [@bauer1963].
 
-::: theorem thm:cond-bauer-scaling (Bauer's theorem on row scaling)
+::: theorem thm:cond-bauer-scaling (Bauer's theorem on row scaling) {lean="none: the minimum over all diagonal scalings needs the infinity norm of DA as a maximum of row sums, and Mathlib has no row scaling"}
 Let $A$ be invertible. For every invertible diagonal matrix $D$, $\kappa_\infty(DA) \ge \operatorname{cond}(A)$. Equality holds for $D = \operatorname{diag}(d_1, \dots, d_n)$ with $d_i = 1/(|A| e)_i$, which scales each row of $A$ to the 1-norm 1. So
 $$ \operatorname{cond}(A) = \min_D \kappa_\infty(DA) . $$ {#eq:cond-bauer}
 :::
