@@ -31,7 +31,7 @@ Yukarıdaki ankette $n = 1000$ ve $X = 520$ olduğundan $\hat{p} = 0.52$ olur. B
 :::
 
 ::: example ex:sdi-heights (Bir okuldaki boylar)
-Bir okulda 1200 öğrenci var. Bir öğretmen rastgele seçilen 40 öğrencinin boyunu ölçüyor ve ortalama boyu $\bar{x} = 163.2$ cm, örneklem standart sapmasını $s = 8.1$ cm buluyor. Bu sayılar istatistiktir. 1200 öğrencinin tamamının ortalama boyu $\mu$ ise bir parametredir. Öğretmen 1200 öğrencinin hepsini ölçseydi çalışma bir tam sayım olurdu ve $\mu$ bilinirdi.
+Bir okulda 1200 öğrenci var. Bir öğretmen rastgele seçilen 40 öğrencinin boyunu ölçüyor ve ortalama boyu $\bar{x} = 163.2$ cm, örneklem standart sapmasını $s = 8.1$ cm buluyor. Bu sayılar istatistiktir. 1200 öğrencinin tamamının ortalama boyu $\mu$ ise bir parametredir. Öğretmen 1200 öğrencinin hepsini ölçseydi çalışma bir sayım olurdu ve $\mu$ bilinirdi.
 :::
 
 ## Rastgele bir çekiliş
@@ -44,7 +44,7 @@ Bir evrenin $N$ üyesi olsun ve bunların $M$ tanesi bir özelliği taşısın. 
 Örneklem oranı $\hat{p}$, evren oranı $p$ değildir. Bir anketten sonra “seçmenlerin %52'si yasayı destekliyor” yazan bir haber, bir istatistiği parametreymiş gibi verir. Bu bölümün geri kalanı, ikisinin birbirinden ne kadar uzak olabileceğini ölçer.
 :::
 
-Bir istatistik, evren hakkında ancak örneklem adil olduğunda bilgi verir. Çevrim içi bir soruyu cevaplayan kişilerden ya da anketörün arkadaşlarından oluşan bir örneklem rastgele değildir. Bölüm 1, böyle bir örneklemin ne kadar büyük olursa olsun evrenden nasıl uzak olabileceğini gösterir. Bu bölümün formülleri yalnızca rastgele örneklemler için geçerlidir.
+Bir istatistik, evren hakkında ancak örneklem yanlı değilse güvenilir bilgi verir. Çevrim içi bir soruyu cevaplayan kişilerden ya da anketörün arkadaşlarından oluşan bir örneklem rastgele değildir. Bölüm 1, böyle bir örneklemin ne kadar büyük olursa olsun evrenden nasıl uzak olabileceğini gösterir. Bu bölümün formülleri yalnızca rastgele örneklemler için geçerlidir.
 
 ::: check chk:sdi-parameter
 1. Bir fabrika bir haftada 50 000 ampul üretiyor. Bir denetçi rastgele seçtiği 200 ampulü deniyor ve 6 tanesi çalışmıyor. $n$, $X$ ve $\hat{p}$ değerlerini verin. Burada parametre nedir?

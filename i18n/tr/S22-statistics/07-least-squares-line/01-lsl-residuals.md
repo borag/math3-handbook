@@ -33,7 +33,7 @@ $y = 46.5 + 4.5x$ doğrusu için tahmin değerleri 51, 55.5, 60, 64.5, 69'dur. A
 En basit doğrularla, yani $y = c$ yatay doğrularıyla başlarız. Bunlar, $x$ ne olursa olsun her nokta için aynı $c$ değerini tahmin eder. Hangi $c$ en iyisidir?
 
 ::: proposition prop:lsl-constant (Ortalama en iyi sabittir)
-$y_1, \dots, y_n$ listesinin ortalaması $\bar{y}$ ve standart sapması $\sigma_y$ olsun. Her $c$ sayısı için şu eşitlik vardır:
+$y_1, \dots, y_n$ listesinin ortalaması $\bar{y}$ ve standart sapması $\sigma_y$ olsun. Her $c$ sayısı için şu eşitlik geçerlidir:
 $$ \sum_{i=1}^{n} (y_i - c)^2 = n\sigma_y^2 + n(\bar{y} - c)^2 . $$
 Bu yüzden kareler toplamı ancak ve ancak $c = \bar{y}$ olduğunda en küçüktür ve en küçük değeri $n\sigma_y^2$'dir.
 :::
@@ -61,7 +61,7 @@ Artık, noktadan doğruya olan düşey uzaklıktır, en kısa uzaklık değildir
 :::
 
 ::: remark rem:lsl-median
-Kareler yerine $|y_i - c|$ büyüklüklerini toplarsak en iyi sabit ortalama değil, listenin ortancasıdır. @exr:lsl-median alıştırması bunu kısa bir liste için kontrol eder. Kareler cebirle daha kolay işlenir ve ortalamaya götürür.
+Kareler yerine $|y_i - c|$ mutlak değerlerini toplarsak en iyi sabit ortalama değil, listenin ortancasıdır. @exr:lsl-median alıştırması bunu kısa bir liste için kontrol eder. Kareler cebirle daha kolay işlenir ve ortalamaya götürür.
 :::
 
 ::: check chk:lsl-residuals

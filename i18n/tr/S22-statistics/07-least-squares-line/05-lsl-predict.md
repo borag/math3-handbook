@@ -10,7 +10,7 @@ En küçük kareler doğrusu, $x$'ten $y$'yi tahmin etmek için kuruldu. Bu kıs
 
 ## Verinin içinde tahmin
 
-Yeni bir $x$ değeri için $y$'yi tahmin etmek üzere $x$'i doğrunun içine koyarız: $\hat{y} = a + bx$. Tahmin bir ortalamadır, bir söz değildir. 30 derecelik bir gün için içecek doğrusu 150 içecek tahmin eder. Verideki günlerde gerçek satışlar, tipik bir durumda doğrunun $\sigma_e = 7.2$ içecek kadar altında ya da üstünde kalmıştır. Bu yüzden dükkân sahibi yaklaşık 150 içecek bekleyebilir; gerçek sayı 7 kadar eksik ya da fazla olabilir.
+Yeni bir $x$ değeri için $y$'yi tahmin etmek üzere $x$'i doğrunun içine koyarız: $\hat{y} = a + bx$. Tahmin bir ortalamadır, bir garanti değildir. 30 derecelik bir gün için içecek doğrusu 150 içecek tahmin eder. Verideki günlerde gerçek satışlar, tipik bir durumda doğrunun $\sigma_e = 7.2$ içecek kadar altında ya da üstünde kalmıştır. Bu yüzden dükkân sahibi yaklaşık 150 içecek bekleyebilir; gerçek sayı 7 kadar eksik ya da fazla olabilir.
 
 Doğru, geldiği veriyi anlatır. Bir dükkândan, bir okuldan ya da bir yıldan çıkan doğru başka birinde geçerli olmayabilir. Dükkân sahibi doğruyu aynı dükkân için gelecek yaz kullanabilir. Başka bir kasabadaki dükkân hakkında ise pek az şey söyler.
 
@@ -71,5 +71,5 @@ Gerçek çalışmalar çoğu zaman birden çok açıklayıcı değişken kullan�
 :::
 
 ::: check chk:lsl-predict
-İçecek doğrusu, 22 ile 35 derece arasındaki günlerden çıkan $y = -67.2 + 7.25x$'tir. (a) 26 derece için satışları tahmin edin. (b) 15 derece için yapılan bir tahmin güvenli midir? Neden? (c) Dükkân sahibi 180 içeceğin hangi sıcaklıkla birlikte gittiğini öğrenmek istiyor. Hangi doğruyu kullanmalıdır?
+İçecek doğrusu, 22 ile 35 derece arasındaki günlerden çıkan $y = -67.2 + 7.25x$'tir. (a) 26 derece için satışları tahmin edin. (b) 15 derece için yapılan bir tahmin güvenli midir? Neden? (c) Dükkân sahibi 180 içeceğin hangi sıcaklığa karşılık geldiğini öğrenmek istiyor. Hangi doğruyu kullanmalıdır?
 :::

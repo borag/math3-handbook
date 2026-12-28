@@ -23,7 +23,7 @@ Her çalışma için evreni, parametreyi, örneklemi ve istatistiği belirtin.
 
 (b) 1500 seçmenlik bir örneklem, partiye oyların *%31*'ini veriyor.
 
-(c) Bir parlamentonun bütün üyelerinin yaş ortalaması *52* yıldır.
+(c) Bir parlamentonun bütün üyelerinin yaş ortalaması 52'dir.
 
 (d) Bir madenî paranın 200 atışında *104* tanesi tura geliyor. Soru, bu paranın tura gelme olasılığıyla ilgili.
 :::
@@ -35,7 +35,7 @@ Bir okulun 500 öğrencisinden 25 öğrencilik bir basit rastgele örneklem seç
 
 (b) Bunların kaç tanesi belirli bir öğrenciyi içerir?
 
-(c) Bu öğrencinin seçilme olasılığını hem (a) ve (b) şıklarından hem de @prop:sty-srs-chance önermesinden bulun.
+(c) Bu öğrencinin seçilme olasılığını hem (a) ve (b) maddelerinden hem de @prop:sty-srs-chance önermesinden bulun.
 :::
 
 ::: exercise exr:sty-alloc {level=1}
@@ -75,7 +75,7 @@ Bir anket rastgele 1000 kişi seçiyor ve bunlardan 400'ü yanıt veriyor. Yanı
 :::
 
 ::: exercise exr:sty-mix {level=2}
-İki hastane aynı hastalığı tedavi ediyor ve sayılar uydurulmuştur. Her iki hastanede de yaşlı hastaların %15'i, genç hastaların %3'ü ölüyor. A hastanesinde hastaların %70'i yaşlı, B hastanesinde %30'u yaşlı.
+İki hastane aynı hastalığı tedavi ediyor (örnek veri). Her iki hastanede de yaşlı hastaların %15'i, genç hastaların %3'ü ölüyor. A hastanesinde hastaların %70'i yaşlı, B hastanesinde %30'u yaşlı.
 
 (a) Her hastanenin ölüm oranını bulun.
 
@@ -85,7 +85,7 @@ Bir anket rastgele 1000 kişi seçiyor ve bunlardan 400'ü yanıt veriyor. Yanı
 :::
 
 ::: exercise exr:sty-strata-mean {level=2}
-@exr:sty-alloc alıştırmasındaki kasabada televizyonun günde kaç saat açık olduğu soruluyor. Örneklemin üç parçasındaki ortalamalar 6.5, 5.0 ve 3.2 saattir. Bütün kasaba için ortalamayı tahmin edin. Üç sayının düz ortalaması $\frac{6.5 + 5.0 + 3.2}{3}$ neden yanlış olurdu?
+@exr:sty-alloc alıştırmasındaki kasabada televizyonun günde kaç saat açık olduğu soruluyor. Örneklemin üç parçasındaki ortalamalar 6.5, 5.0 ve 3.2 saattir. Bütün kasaba için ortalamayı tahmin edin. Üç sayının aritmetik ortalaması $\frac{6.5 + 5.0 + 3.2}{3}$ neden yanlış olurdu?
 :::
 
 ::: exercise exr:sty-rows {level=2}
@@ -109,7 +109,7 @@ Bir bahçıvan, yeni bir gübreyi bir tarlanın 20 parselinde test etmek istiyor
 :::
 
 ::: exercise exr:sty-salk-rates {level=2}
-Çocuk felci denemesinin gözlenen kontrollü bölgelerinde çocuk felci, aşılanan 221 998 çocuğun 56'sına ve 1. ile 3. sınıftaki 725 173 çocuğun 391'ine bulaştı. 2. sınıfta ailesi onay vermeyen 123 605 çocuğun 54'üne de bulaştı [@meier1972]. Üç oranı 100 000 çocuk başına, bir ondalık basamağa kadar hesaplayın. Aşılanan çocuklar için adil karşılaştırma hangi oran olurdu? Bu tasarım onu veriyor mu?
+Çocuk felci denemesinin gözlenen kontrollü bölgelerinde çocuk felci, aşılanan 221 998 çocuğun 56'sına ve 1. ile 3. sınıftaki 725 173 çocuğun 391'ine bulaştı. 2. sınıfta ailesi onay vermeyen 123 605 çocuğun 54'üne de bulaştı [@meier1972]. Üç oranı 100 000 çocuk başına, bir ondalık basamağa kadar hesaplayın. Aşılanan çocukların oranını hangi oranla karşılaştırmak doğru olurdu? Bu tasarım onu veriyor mu?
 :::
 
 ::: exercise exr:sty-balance-small {level=2}
@@ -133,11 +133,11 @@ $2m$ denek var ve bunlardan $k \le m$ tanesinde bir özellik var. $m$ kişilik b
 :::
 
 ::: exercise exr:sty-reverse-mix {level=3}
-Hafif ve ağır vakaları olan bir hastalığın tedavisini inceleyen bir çalışmanın sayılarını uydurmak için @prop:sty-rate-mix kullanın. Her vaka türünde, tedaviyle ölen hasta sayısı tedavisiz ölenlerden az olmalı. Ama bütün grupta tedaviyle ölenler daha çok olmalı. Ağır vakaların oranları için ne doğru olmalıdır?
+Hafif ve ağır vakaları olan bir hastalığın tedavisini inceleyen bir çalışma için örnek sayılar bulmak üzere @prop:sty-rate-mix kullanın. Her vaka türünde, tedavi görenlerin ölüm oranı görmeyenlerinkinden düşük olmalı. Ama bütün grupta tedavi görenlerin ölüm oranı daha yüksek olmalı. Ağır vakaların oranları için ne doğru olmalıdır?
 :::
 
 ::: exercise exr:sty-random-response {level=3}
-Bir anket, bir sınavda kopya çekmiş öğrencilerin $p$ oranını bulmak istiyor. Bu, birçok öğrencinin yanlış cevapladığı bir sorudur. Her öğrenci gizlice bir madenî para atıyor. Tura gelirse öğrenci soruyu doğru cevaplıyor. Yazı gelirse öğrenci gerçek ne olursa olsun “evet” diyor.
+Bir anket, bir sınavda kopya çekmiş öğrencilerin $p$ oranını bulmak istiyor. Bu, birçok öğrencinin dürüst cevap vermediği bir sorudur. Her öğrenci gizlice bir madenî para atıyor. Tura gelirse öğrenci soruya dürüstçe cevap veriyor. Yazı gelirse öğrenci gerçek ne olursa olsun “evet” diyor.
 
 (a) “Evet” cevabının olasılığının $y = \frac12 p + \frac12$ olduğunu ispatlayın.
 
@@ -154,5 +154,5 @@ Bir anket, bir sınavda kopya çekmiş öğrencilerin $p$ oranını bulmak istiy
 
 1. İstatistik öğrenmemiş bir arkadaşınıza, 2.4 milyon cevaplı 1936 anketinin neden birkaç bin kişilik özenli bir anketten daha kötü sonuç verdiğini açıklayın.
 2. Bir gazete şöyle yazıyor: “Bir müzik aleti çalan öğrencilerin matematik notları daha iyi.” Bu çalışmanın neyi gösterebileceğini ve neyi gösteremeyeceğini konuşun. Neden-sonuç sorusunu hangi deney cevaplar ve bu yapılabilir mi?
-3. Bir tedavi bazı hastalara yardımcı olabilecekken onlara plasebo vermek adil midir? Çocuk felci denemesinin neden plasebo kullandığını ve böyle bir denemeye ne zaman izin verilmediğini konuşun.
+3. Bir tedavi bazı hastalara yardımcı olabilecekken onlara plasebo vermek etik midir? Çocuk felci denemesinin neden plasebo kullandığını ve böyle bir denemeye ne zaman izin verilmediğini konuşun.
 4. Proje. Bir anket şirketinden ya da bir istatistik kurumundan yakın zamanda yapılmış bir kamuoyu yoklamasının raporunu bulun. Evreni, örnekleme çerçevesini, yöntemi, örneklem büyüklüğünü, yanıt oranını ve bir sorunun sözlerini yazın. Hangi yanlılık türleri onu etkileyebilir? Değerlendirmenizi sınıfa sunun.

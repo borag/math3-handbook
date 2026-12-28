@@ -17,17 +17,17 @@ Bir sütun grafiğinin değer ekseni 0 yerine $c > 0$ sayısından başlıyorsa 
 :::
 
 ::: example ex:mis-sales (Biraz artan satışlar)
-Bu örnekteki sayılar uydurmadır. Bir dükkân dört yılda 52, 53, 54 ve 55 bin ürün satıyor. Satışlar 3 bin artıyor, yani $\frac{3}{52} \approx \%5.8$ oranında (@fig:mis-axis). Sol grafikte eksen 0'dan başlıyor ve dört sütun neredeyse eşit görünüyor. Sağ grafikte eksen 51'den başlıyor. İlk sütunun çizilen uzunluğu $52 - 51 = 1$, son sütunun çizilen uzunluğu $55 - 51 = 4$ olur. Son sütun ilkinin 4 katı yüksekliğinde görünür.
+Bu örnekteki sayılar gerçek veri değildir. Bir dükkân dört yılda 52, 53, 54 ve 55 bin ürün satıyor. Satışlar 3 bin artıyor, yani $\frac{3}{52} \approx \%5.8$ oranında (@fig:mis-axis). Sol grafikte eksen 0'dan başlıyor ve dört sütun neredeyse eşit görünüyor. Sağ grafikte eksen 51'den başlıyor. İlk sütunun çizilen uzunluğu $52 - 51 = 1$, son sütunun çizilen uzunluğu $55 - 51 = 4$ olur. Son sütun ilkinin 4 katı yüksekliğinde görünür.
 :::
 
 ::: figure fig:mis-axis {fig=s22-mis-axis width=1}
-Bir dükkânın dört yıldaki uydurma satışları: 52, 53, 54 ve 55 bin ürün. (a) Eksen 0'dan başlıyor. (b) Eksen 51'den başlıyor ve %5.8'lik artış 4 katlık bir artış gibi görünüyor.
+Bir dükkânın dört yıldaki satışları (örnek veri): 52, 53, 54 ve 55 bin ürün. (a) Eksen 0'dan başlıyor. (b) Eksen 51'den başlıyor ve %5.8'lik artış 4 katına çıkmış gibi görünüyor.
 :::
 
 Sağdaki grafik yanlış bir sayı göstermez ama göz uzunlukları okur ve uzunluklar yanlıştır. Kesik eksen, bir artışı her zaman daha büyük gösterir.
 
 ::: proposition prop:mis-truncated (Kesik eksen artışı daha büyük gösterir)
-$0 < c < a < b$ olsun. $a$ ve $b$ değerleri için $c$'den başlayan bir eksende çizilen iki sütunun uzunluklarının oranı için şu eşitsizlik vardır:
+$0 < c < a < b$ olsun. $a$ ve $b$ değerleri için $c$'den başlayan bir eksende çizilen iki sütunun uzunluklarının oranı için şu eşitsizlik geçerlidir:
 $$ \frac{b - c}{a - c} > \frac{b}{a} . $$
 $c$, $a$'ya yaklaştıkça çizilen uzunlukların oranı sınırsız büyür.
 :::
@@ -61,7 +61,7 @@ Kenarları $u$ ve $v$ olan bir dikdörtgen için büyütülmüş dikdörtgenin k
 :::
 
 ::: example ex:mis-wages (İki maaş, iki para çuvalı)
-Huff iki ülkedeki marangozların haftalık maaşlarını karşılaştırır: 60 dolar ve 30 dolar. İkinci ülke uydurmadır [@huff1954]. Bir sütun grafiği aynı genişlikte iki sütun çizer ve uzunlukları 2'ye 1'dir. Bir şekil grafiği ise büyük maaş için iki kat daha uzun bir para çuvalı çizer. @prop:mis-area gereğince çuvalın alanı o zaman 4 katına çıkar. Çuval gölgelendirilmiş bir cisim olarak çizilirse hacmi 8 katı olan bir çuval gibi görünür. @fig:mis-pictogram içindeki resim sütunları ve kareleri gösteriyor.
+Huff iki ülkedeki marangozların haftalık maaşlarını karşılaştırır: 60 dolar ve 30 dolar. İkinci ülke gerçek değildir [@huff1954]. Bir sütun grafiği aynı genişlikte iki sütun çizer ve uzunlukları 2'ye 1'dir. Bir şekil grafiği ise büyük maaş için iki katı uzunlukta bir para çuvalı çizer. @prop:mis-area gereğince çuvalın alanı o zaman 4 katına çıkar. Çuval gölgelendirilmiş bir cisim olarak çizilirse hacmi 8 katı olan bir çuval gibi görünür. @fig:mis-pictogram içindeki resim sütunları ve kareleri gösteriyor.
 :::
 
 ::: figure fig:mis-pictogram {fig=s22-mis-pictogram width=1}
@@ -79,5 +79,5 @@ Her grafik için şunları sorun: uzunluk ya da alan neyi gösteriyor, her eksen
 ::: check chk:mis-graphs
 1. Bir sütun grafiği 80 ve 90 değerlerini 70'ten başlayan bir eksende gösteriyor. Çizilen uzunlukların oranını ve gerçek oranı bulun.
 2. Bir şekil grafiği iki kasabanın nüfusunu aynı evin iki kopyasıyla gösteriyor ve evlerden biri ötekinin 3 katı yüksekliğinde. Yükseklik nüfuslar için hangi oranı gösterir, alan hangi oranı gösterir?
-3. Ekmek fiyatının çizgi grafiği, 2.00 ile 2.40 avro arasındaki fiyatları 1.90 ile 2.50 avro arasındaki bir eksende gösteriyor. Bu grafik yanıltıcı mıdır? Açıklayın.
+3. Ekmek fiyatının çizgi grafiği, 20 ile 24 lira arasındaki fiyatları 19 ile 25 lira arasındaki bir eksende gösteriyor. Bu grafik yanıltıcı mıdır? Açıklayın.
 :::

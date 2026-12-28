@@ -30,7 +30,7 @@ Normale yakın bir liste için alanlar, listenin oranlarına yakındır. Bu yüz
 4. Alanı yüzdeye çevirin ve sonucu kabaca çiziminizle kontrol edin.
 
 ::: example ex:zsc-heights (Kadınların boyları)
-Bir kasabadaki yetişkin kadınların boyları, ortalaması 158 cm ve standart sapması 6 cm olan bir normal eğriyi izliyor. Bu sayılar uydurmadır. Kadınların yüzde kaçı (a) 149 cm'den kısadır, (b) 152 ile 167 cm arasındadır, (c) 170 cm'den uzundur?
+Bir kasabadaki yetişkin kadınların boyları, ortalaması 158 cm ve standart sapması 6 cm olan bir normal eğriyi izliyor. Bu sayılar gerçek değildir, örnek için seçilmiştir. Kadınların yüzde kaçı (a) 149 cm'den kısadır, (b) 152 ile 167 cm arasındadır, (c) 170 cm'den uzundur?
 
 (a) 149'un z puanı $\frac{149 - 158}{6} = -1.5$'tir. Soldaki alan $\Phi(-1.5) = 1 - \Phi(1.5) = 1 - 0.9332 = 0.0668$'dir. Kadınların yaklaşık %6.7'si 149 cm'den kısadır.
 
@@ -56,9 +56,9 @@ Bir kasabadaki yetişkin kadınların boyları, ortalaması 158 cm ve standart s
 ::: example ex:zsc-two-sided (Ortalamadan uzakta)
 @ex:zsc-heights örneğindeki boylar için kadınların yüzde kaçı ortalamadan 9 cm'den fazla ayrılır?
 
-149 ve 167 cm boyları ortalamadan 9 cm uzaktadır ve z puanları $-1.5$ ile 1.5'tir. @prop:nor-rules gereğince aralarındaki alan $2\Phi(1.5) - 1 = 0.8664$'tür. Bu yüzden dışarıda kalan alan $1 - 0.8664 = 0.1336$'dır, yaklaşık %13. Eğrinin simetrisi nedeniyle her kuyrukta bunun yarısı, yani %6.7 vardır. Bu, @ex:zsc-heights örneğinin (a) şıkkındaki sonuçla aynıdır.
+149 ve 167 cm boyları ortalamadan 9 cm uzaktadır ve z puanları $-1.5$ ile 1.5'tir. @prop:nor-rules gereğince aralarındaki alan $2\Phi(1.5) - 1 = 0.8664$'tür. Bu yüzden dışarıda kalan alan $1 - 0.8664 = 0.1336$'dır, yaklaşık %13. Eğrinin simetrisi nedeniyle her kuyrukta bunun yarısı, yani %6.7 vardır. Bu, @ex:zsc-heights örneğinin (a) maddesindeki sonuçla aynıdır.
 :::
 
 ::: check chk:zsc-percents
-Bir çiftliğin yumurtalarının kütleleri, ortalaması 60 g ve standart sapması 5 g olan bir normal eğriyi izliyor (uydurma sayılar). Yumurtaların yüzde kaçı (a) 52 g'dan hafiftir, (b) 58 ile 68 g arasındadır?
+Bir çiftliğin yumurtalarının kütleleri, ortalaması 60 g ve standart sapması 5 g olan bir normal eğriyi izliyor (örnek veri). Yumurtaların yüzde kaçı (a) 52 g'dan hafiftir, (b) 58 ile 68 g arasındadır?
 :::

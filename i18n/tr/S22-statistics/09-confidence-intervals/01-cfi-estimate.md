@@ -35,7 +35,7 @@ $p$ yerine $\hat{p}$ konularak bulunan standart hataya tahminî standart hata de
 Demek ki $\hat{p}$ ve $\bar{x}$ yansızdır. Bölüm 3, örneklem standart sapması $s$'yi $n$ ile değil $n - 1$ ile bölerek hesaplar. Nedeni bir sonraki teoremdir.
 
 ::: theorem thm:cfi-variance-unbiased (n - 1 böleni)
-Ortalaması $\mu$, standart sapması $\sigma$ olan bir evrenden yerine koyarak seçilen rastgele bir örneklemin değerleri $X_1, \ldots, X_n$ ($n \ge 2$) olsun ve $\bar{x}$ bunların ortalaması olsun. O zaman şu eşitlik vardır:
+Ortalaması $\mu$, standart sapması $\sigma$ olan bir evrenden yerine koyarak seçilen rastgele bir örneklemin değerleri $X_1, \ldots, X_n$ ($n \ge 2$) olsun ve $\bar{x}$ bunların ortalaması olsun. O zaman şu eşitlik geçerlidir:
 $$ E\left(\frac{(X_1 - \bar{x})^2 + \cdots + (X_n - \bar{x})^2}{n - 1}\right) = \sigma^2 . $$
 Yani $s^2$, $\sigma^2$'nin yansız tahminidir.
 :::
@@ -63,7 +63,7 @@ Hata payı tek bir hata türünü sayar: rastgele bir örneklemin şans hatasın
 :::
 
 ::: example ex:cfi-mean-margin (Uyku saatleri)
-Uydurma bir ankette rastgele seçilen 64 öğrenci uyku saatlerini bildiriyor. Ortalama $\bar{x} = 7.1$ saat, örneklem standart sapması $s = 1.2$ saattir. $\bar{x}$'in tahminî standart hatası $\frac{1.2}{\sqrt{64}} = 0.15$ saattir, bu yüzden hata payı $1.96 \cdot 0.15 \approx 0.29$ saattir. Rapor şöyledir: “7.1 saat $\pm$ 0.29 saat”.
+Hayalî bir ankette rastgele seçilen 64 öğrenci uyku saatlerini bildiriyor. Ortalama $\bar{x} = 7.1$ saat, örneklem standart sapması $s = 1.2$ saattir. $\bar{x}$'in tahminî standart hatası $\frac{1.2}{\sqrt{64}} = 0.15$ saattir, bu yüzden hata payı $1.96 \cdot 0.15 \approx 0.29$ saattir. Rapor şöyledir: “7.1 saat $\pm$ 0.29 saat”.
 :::
 
 ::: check chk:cfi-estimate

@@ -40,7 +40,7 @@ Her üye tek bir grupta bulunur, bu yüzden tek bir sıklıkta sayılır. Böyle
 
 Yüzde olarak toplam 100'dür. Örnekteki gibi toplamı 99.9 ya da 100.1 eden bir tablo yanlış değildir. Değerleri yuvarlanmıştır. Ama yüzdelerinin toplamı 130 eden bir tabloda gruplar kesişiyordur ya da bazı üyeler iki kez sayılmıştır.
 
-::: pitfall pit:dst-overlap (Sınıflar kesişmemelidir)
+::: pitfall pit:dst-overlap (Grup aralıkları kesişmemelidir)
 “40-50” ve “50-60” gibi gruplar 50 ucunu paylaşır. Tam 50 dakikalık bir bekleme süresinin hangi gruba gireceğini söyleyin ve her grup için aynı kuralı kullanın. Yoksa bazı değerler iki kez sayılır ya da hiç sayılmaz.
 :::
 

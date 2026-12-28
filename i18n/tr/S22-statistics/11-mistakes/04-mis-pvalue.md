@@ -13,11 +13,11 @@ Bir çalışma, p-değeri 0.03 olan [[statistically-significant|anlamlı]] bir s
 [[p-value-school|p-değeri]], $H_0$'ın doğru olduğu varsayımı altında hesaplanan bir olasılıktır (@def:tst-pvalue). Sonucumuz verildiğinde $H_0$'ın doğru olma olasılığı ise başka bir koşullu olasılıktır. S21, $P(A \mid B)$ ile $P(B \mid A)$ değerlerinin birbirinden çok farklı olabileceğini göstermişti. Hastalık nadir olduğunda, bir tıbbi testin pozitif çıkması büyük olasılıkla [[false-positive|yanlış pozitif]] olabilir (@ex:bay-table). Anlamlılık testlerinde de aynı şey olur.
 
 ::: example ex:mis-thousand (Bin test)
-Bu örnekteki sayılar uydurmadır. Bir bilim alanı bir yıl içinde 1000 sıfır hipotezini test ediyor. Bunların 100'ünde gerçek bir etki var, öbür 900'ünde $H_0$ doğru. Her test $\alpha = 0.05$ düzeyini kullanıyor. Her testin gerçek etkiye karşı [[power-of-a-test|gücü]] 0.8'dir. O zaman 100 gerçek etkinin 80'i anlamlı sonuç verir. Doğru olan 900 sıfır hipotezinin yaklaşık %5'i de anlamlı sonuç verir, yani 45 test. Böylece $80 + 45 = 125$ anlamlı sonuç vardır ve bunların 45'i doğru bir $H_0$'dan gelir (@fig:mis-pvalue). Bu oran $\frac{45}{125} = \%36$ eder, %5 değil.
+Bu örnekteki sayılar gerçek veri değildir. Bir bilim alanı bir yıl içinde 1000 sıfır hipotezini test ediyor. Bunların 100'ünde gerçek bir etki var, öbür 900'ünde $H_0$ doğru. Her test $\alpha = 0.05$ düzeyini kullanıyor. Her testin gerçek etkiye karşı [[power-of-a-test|gücü]] 0.8'dir. O zaman 100 gerçek etkinin 80'i anlamlı sonuç verir. Doğru olan 900 sıfır hipotezinin yaklaşık %5'i de anlamlı sonuç verir, yani 45 test. Böylece $80 + 45 = 125$ anlamlı sonuç vardır ve bunların 45'i doğru bir $H_0$'dan gelir (@fig:mis-pvalue). Bu oran $\frac{45}{125} = \%36$ eder, %5 değil.
 :::
 
 ::: figure fig:mis-pvalue {fig=s22-mis-pvalue width=1}
-@ex:mis-thousand örneğindeki 1000 uydurma test, her test için bir kare. 125 anlamlı sonucun 80'i gerçek etkilerden, 45'i doğru sıfır hipotezlerinden gelir.
+@ex:mis-thousand örneğindeki 1000 test, her test için bir kare. 125 anlamlı sonucun 80'i gerçek etkilerden, 45'i doğru sıfır hipotezlerinden gelir.
 :::
 
 Bütün hipotezler içindeki gerçek etkilerin payı, S21'deki [[base-rate|temel oranın]] işlevini görür.
@@ -34,7 +34,7 @@ $N$ hipotez olsun. Ortalama olarak, $(1 - f)N$ doğru sıfır hipotezinin $(1 - 
 $f = 0.1$, $\alpha = 0.05$ ve $w = 0.8$ ile formül, örnekteki gibi $\frac{0.045}{0.045 + 0.08} = 0.36$ verir. @fig:mis-prior içindeki resim, 0.01 ile 0.5 arasındaki $f$ değerleri için bu oranı gösteriyor. Gerçek etkiler nadir olduğunda, anlamlı sonuçların çoğu doğru sıfır hipotezlerinden gelir. Gücü küçük olan küçük çalışmalar durumu daha da kötüleştirir. $w = 0.2$ ve $f = 0.1$ ile oran $\frac{0.045}{0.045 + 0.02} \approx 0.69$ olur.
 
 ::: figure fig:mis-prior {fig=s22-mis-prior width=0.8}
-@prop:mis-false-share önermesiyle bulunan, doğru sıfır hipotezlerinden gelen anlamlı sonuçların oranı; gerçek etkisi olan hipotezlerin $f$ oranına karşı, $\alpha = 0.05$ ve güç 0.8 ya da 0.2 için.
+@prop:mis-false-share önermesiyle bulunan, doğru sıfır hipotezlerinden gelen anlamlı sonuçların oranı; gerçek etkisi olan hipotezlerin $f$ oranına göre, $\alpha = 0.05$ ve güç 0.8 ya da 0.2 için.
 :::
 
 2005 yılında John Ioannidis bu hesabı, bir çalışmanın yanlılığı gibi daha çok etkenle birlikte, “Why most published research findings are false” başlıklı bir makalede kullandı [@ioannidis2005].
@@ -52,7 +52,7 @@ Genel düzeyi $\alpha$ olan $k$ test yapmak için **Bonferroni düzeltmesi**, he
 Düzeltme, testler bağımsız olmasa bile işe yarar. Dayanağı, bir birleşimin olasılığı için verilen sınırdır.
 
 ::: proposition prop:mis-union (Birleşim sınırı)
-Herhangi $A_1, \ldots, A_k$ olayları için şu eşitsizlik vardır:
+Herhangi $A_1, \ldots, A_k$ olayları için şu eşitsizlik geçerlidir:
 $$ P(A_1 \cup \cdots \cup A_k) \leq P(A_1) + \cdots + P(A_k) . $$
 :::
 

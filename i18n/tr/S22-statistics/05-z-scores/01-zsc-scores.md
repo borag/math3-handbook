@@ -22,7 +22,7 @@ $$ x = \bar{x} + z\sigma . $$
 Böylece z puanı $-1.5$ olan değer, ortalamanın bir buçuk standart sapma altındadır.
 
 ::: example ex:zsc-eight (Sekiz puan)
-Sekiz öğrencinin uydurma puanları 45, 55, 55, 55, 60, 60, 70, 80'dir. z puanlarını bulun.
+Sekiz öğrencinin puanları (örnek veri) 45, 55, 55, 55, 60, 60, 70, 80'dir. z puanlarını bulun.
 
 Toplam 480 olduğu için ortalama $\bar{x} = 60$ olur. Ortalamadan sapmalar $-15, -5, -5, -5, 0, 0, 10, 20$ değerleridir. Karelerinin toplamı $225 + 3 \cdot 25 + 0 + 0 + 100 + 400 = 800$ eder. O hâlde $\sigma^2 = \frac{800}{8} = 100$ ve $\sigma = 10$ olur.
 
@@ -44,11 +44,11 @@ $x_1, \dots, x_n$ listesinin ortalaması $\bar{x}$ ve standart sapması $\sigma 
 :::
 
 ::: proof
-Önce sapmaların toplamı 0'dır. @prop:sig-add ve @prop:sig-constant gereğince şu eşitlik vardır:
+Önce sapmaların toplamı 0'dır. @prop:sig-add ve @prop:sig-constant gereğince şu eşitlik geçerlidir:
 $$ \sum_{i=1}^{n} (x_i - \bar{x}) = \sum_{i=1}^{n} x_i - n\bar{x} = n\bar{x} - n\bar{x} = 0 , $$
 çünkü $\bar{x}$ toplamın $n$'ye bölünmesidir. @prop:sig-factor gereğince $\sum z_i = \frac{1}{\sigma} \sum (x_i - \bar{x}) = 0$ olur, yani $z_i$ değerlerinin ortalaması 0'dır.
 
-$z_i$ değerlerinin ortalaması 0 olduğu için, $z_i$ değerlerinin ortalamalarından sapmaları $z_i$ değerlerinin kendisidir. Varyansları, karelerinin ortalamasıdır. @prop:sig-factor gereğince şu eşitlik vardır:
+$z_i$ değerlerinin ortalaması 0 olduğu için, $z_i$ değerlerinin ortalamalarından sapmaları $z_i$ değerlerinin kendisidir. Varyansları, karelerinin ortalamasıdır. @prop:sig-factor gereğince şu eşitlik geçerlidir:
 $$ \frac{1}{n} \sum_{i=1}^{n} z_i^2 = \frac{1}{\sigma^2} \cdot \frac{1}{n} \sum_{i=1}^{n} (x_i - \bar{x})^2 = \frac{\sigma^2}{\sigma^2} = 1 . $$
 Standart sapma varyansın karekökü olduğundan 1'dir.
 :::

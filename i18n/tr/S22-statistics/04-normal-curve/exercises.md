@@ -23,7 +23,7 @@ Bir yoğunluk eğrisi, $[0, 8]$ üzerinde $\frac18$ yüksekliğindeki doğru par
 
 (a) 0.6'nın solunda; (b) $-1.4$'ün solunda; (c) 2.3'ün sağında. (d) $-1$ ile 0.5 arasında; (e) 0.5 ile 1.5 arasında; (f) $[-1.8, 1.8]$ aralığının dışında.
 
-Her şık için kabaca bir çizim yapın.
+Her madde için kabaca bir çizim yapın.
 :::
 
 ::: exercise exr:nor-phi-values {level=1}
@@ -33,13 +33,13 @@ Her şık için kabaca bir çizim yapın.
 :::
 
 ::: exercise exr:nor-test-scores {level=1}
-Bir sınavın puanları, ortalaması 100 ve standart sapması 15 olan bir normal eğriyi izliyor. Bu sayılar uydurulmuştur. 68-95-99.7 kuralını kullanarak şu puanların oranını bulun:
+Bir sınavın puanları, ortalaması 100 ve standart sapması 15 olan bir normal eğriyi izliyor. Bu sayılar gerçek değildir, örnek için seçilmiştir. 68-95-99.7 kuralını kullanarak şu puanların oranını bulun:
 
 (a) 130'un üstünde (b) 85 ile 115 arasında (c) 70'in altında (d) 100 ile 145 arasında.
 :::
 
 ::: exercise exr:nor-apples {level=1}
-Bir bahçeden toplanan elmaların kütleleri, ortalaması 150 g ve standart sapması 20 g olan bir normal eğriyi izliyor. Bu sayılar uydurulmuştur. Şu elmaların oranını bulun:
+Bir bahçeden toplanan elmaların kütleleri, ortalaması 150 g ve standart sapması 20 g olan bir normal eğriyi izliyor. Bu sayılar gerçek değildir, örnek için seçilmiştir. Şu elmaların oranını bulun:
 
 (a) 120 g'ın altında (b) 140 g ile 180 g arasında (c) 200 g'ın üstünde.
 :::
@@ -65,7 +65,7 @@ Hilesiz bir madenî para 400 kez atılıyor. Tura sayısının ortalaması 200, 
 :::
 
 ::: exercise exr:nor-check-list {level=2}
-Uydurma bir listenin 10 değeri şunlardır: 12, 15, 16, 18, 19, 20, 21, 22, 24 ve 33. Ortalaması 20'dir.
+Örnek bir listenin 10 değeri şunlardır: 12, 15, 16, 18, 19, 20, 21, 22, 24 ve 33. Ortalaması 20'dir.
 
 (a) $n$ böleniyle standart sapmasının $\sqrt{30} \approx 5.48$ olduğunu gösterin.
 
@@ -79,7 +79,7 @@ Bir normal dağılımın değerlerinin %95'i, 68-95-99.7 kuralına göre 40 ile 
 :::
 
 ::: exercise exr:nor-two-machines {level=2}
-A makinesi, kütleleri ortalaması 1000 g ve standart sapması 8 g olan bir normal eğriyi izleyen torbalar dolduruyor. B makinesinin ortalaması 1005 g, standart sapması 12 g'dır. Bu sayılar uydurulmuştur.
+A makinesi, kütleleri ortalaması 1000 g ve standart sapması 8 g olan bir normal eğriyi izleyen torbalar dolduruyor. B makinesinin ortalaması 1005 g, standart sapması 12 g'dır. Bu sayılar gerçek değildir, örnek için seçilmiştir.
 
 (a) Hangi makine 990 g'ın altında daha fazla torba üretir?
 
@@ -87,7 +87,7 @@ A makinesi, kütleleri ortalaması 1000 g ve standart sapması 8 g olan bir norm
 :::
 
 ::: exercise exr:nor-set-mean {level=2}
-Bir makine standart sapması 8 g olan torbalar dolduruyor ve kütleler bir normal eğriyi izliyor. Poşetlerin yalnızca %2.5'i 1000 g'ın altında olsun diye makine hangi ortalamaya ayarlanmalıdır?
+Bir makine standart sapması 8 g olan torbalar dolduruyor ve kütleler bir normal eğriyi izliyor. Torbaların yalnızca %2.5'i 1000 g'ın altında olsun diye makine hangi ortalamaya ayarlanmalıdır?
 :::
 
 ::: exercise exr:nor-small-sigma {level=2}
@@ -99,7 +99,7 @@ Bir makine standart sapması 8 g olan torbalar dolduruyor ve kütleler bir norma
 ::: exercise exr:nor-ten-coins {level=2}
 Hilesiz bir madenî parayı 10 kez atın. Tura sayısı $X$'in ortalaması 5, standart sapması $\sqrt{2.5}$'tir.
 
-(a) $P(X \le 3)$ değerini S21'deki binom formülüyle kesin olarak hesaplayın.
+(a) $P(X \le 3)$ değerini S21'deki binom formülüyle tam olarak hesaplayın.
 
 (b) Bunu normal eğri ve süreklilik düzeltmesiyle tahmin edin. $\Phi(-0.95) = 0.1711$ değerini kullanın.
 

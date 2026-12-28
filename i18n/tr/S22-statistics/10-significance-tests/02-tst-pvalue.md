@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tadımcı 4 fincanın hepsini buldu. Şansa seçen bir kişi bunu $\frac{1}{70}$ olasılıkla yapar. Bu olasılık, her testin kullandığı kanıt ölçüsüdür. Bunun bir adı var.
+Tadımcı 4 fincanın hepsini buldu. Rastgele seçen bir kişi bunu $\frac{1}{70}$ olasılıkla yapar. Bu olasılık, her testin kullandığı kanıt ölçüsüdür. Bunun bir adı var.
 
 ## Tanım
 
@@ -25,7 +25,7 @@ Devam etmeden önce bu cümleyi kendi sözlerinizle bir sınıf arkadaşınıza 
 ::: example ex:tst-tea-three (Dört fincandan üçü)
 Tadımcının önce sütün konduğu 4 fincandan yalnızca 3'ünü bulduğunu varsayın. 3 kadar ya da ondan daha uç sonuçlar 3 ve 4'tür. @prop:tst-tea önermesine göre p-değeri şudur:
 $$ \frac{16}{70} + \frac{1}{70} = \frac{17}{70} \approx 0.243 . $$
-Şansa seçen bir kişi yaklaşık dört denemede bir bu kadar iyi bir sonuç alır. Demek ki 4 fincandan 3'ü, yeteneğin zayıf bir kanıtıdır. 4 fincanın hepsi bulunduğunda p-değeri $\frac{1}{70} \approx 0.014$ olur ve bu çok daha güçlü bir kanıttır.
+Rastgele seçen bir kişi yaklaşık dört denemede bir bu kadar iyi bir sonuç alır. Demek ki 4 fincandan 3'ü, yeteneğin zayıf bir kanıtıdır. 4 fincanın hepsi bulunduğunda p-değeri $\frac{1}{70} \approx 0.014$ olur ve bu çok daha güçlü bir kanıttır.
 :::
 
 ## Anlamlılık düzeyi

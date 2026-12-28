@@ -13,7 +13,7 @@ Günlük konuşmada “anlamlı” sözcüğü “büyük” ya da “dikkate de
 ::: example ex:tst-million (Bir milyon atış)
 Bir madenî para $n = 1\,000\,000$ kez atılıyor ve 501 000 kez tura geliyor. Yani $\hat{p} = 0.501$. $H_0\colon p = 0.5$ altında standart hata $\sqrt{0.25/1\,000\,000} = 0.0005$ olur ve $z$ şudur:
 $$ z = \frac{0.501 - 0.5}{0.0005} = 2 . $$
-İki yönlü p-değeri $2\bigl(1 - \Phi(2)\bigr) \approx 0.046$'dır, yani %5 düzeyinde anlamlıdır. Ama $p$ için %95'lik aralık $0.501 \pm 1.96 \cdot 0.0005$ olup 0.50002 ile 0.50198 arasındadır. Paranın adil bir paradan farkı en fazla 0.2 yüzde puandır. Bu fark, yazı tura atan hiç kimse için önemli değildir.
+İki yönlü p-değeri $2\bigl(1 - \Phi(2)\bigr) \approx 0.046$'dır, yani %5 düzeyinde anlamlıdır. Ama $p$ için %95'lik aralık $0.501 \pm 1.96 \cdot 0.0005$ olup 0.50002 ile 0.50198 arasındadır. Paranın hilesiz bir paradan farkı en fazla 0.2 yüzde puandır. Bu fark, yazı tura atan hiç kimse için önemli değildir.
 :::
 
 $z$ istatistiği, farkın standart hataya bölümüdür. Standart hata, @prop:sdi-square-root gereğince $\frac{1}{\sqrt{n}}$ gibi küçülür. Bu yüzden sabit bir $\hat{p} - p_0 \neq 0$ farkı için $|z|$ değeri $\sqrt{n}$ gibi büyür. Yeterli veriyle her fark, ne kadar küçük olursa olsun, anlamlı hâle gelir. Bir p-değeri kanıtın gücünü ölçer, etkinin büyüklüğünü ölçmez.
@@ -48,7 +48,7 @@ Kaç test yaptığını söylemeden, birçok testten yalnızca bir anlamlı sonu
 
 ## Bir testin göremedikleri
 
-Bir test yalnızca şans hatasını ölçer. Verilerin rastgele bir örneklem olduğunu ya da grupların rastgele oluşturulduğunu varsayar. Örneklemde [[selection-bias|seçim yanlılığı]] ya da [[nonresponse-bias|yanıtsızlık yanlılığı]] varsa küçük bir p-değeri bunu düzeltmez. Veriler bir [[observational-study|gözlemsel çalışmadan]] geliyorsa anlamlı bir fark, aklımızdaki nedenden değil, bir [[confounding-variable|karıştırıcı değişkenden]] kaynaklanabilir. Bir test “büyük olasılıkla şans değil” der. Nedenini söylemez.
+Bir test yalnızca şans hatasını ölçer. Verilerin rastgele bir örneklem olduğunu ya da grupların rastgele oluşturulduğunu varsayar. Örneklemde [[selection-bias|seçim yanlılığı]] ya da [[nonresponse-bias|yanıtsızlık yanlılığı]] varsa küçük bir p-değeri bunu düzeltmez. Veriler bir [[observational-study|gözlemsel çalışmadan]] geliyorsa anlamlı bir fark, aklımızdaki nedenden değil, bir [[confounding-variable|karıştırıcı değişkenden]] kaynaklanabilir. Bir test yalnızca “sonuç yalnız şansla zor açıklanır” der. Nedenini söylemez.
 
 ::: check chk:tst-important
 1. 50 000 öğrencilik bir çalışma, kahvaltı eden öğrencilerin 100 puanlık bir testte 0.3 puan daha yüksek aldığını ve $p = 0.001$ olduğunu buluyor. Etki anlamlı mı? Önemli mi?

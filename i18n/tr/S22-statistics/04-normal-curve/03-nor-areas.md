@@ -32,7 +32,7 @@ Bir $z$ gerçek sayısı için $\Phi(z)$ sayısı, standart normal eğrinin alt�
 Üç değer daha sık kullanılır: $\Phi(1.645) = 0.9500$, $\Phi(1.96) = 0.9750$ ve $\Phi(3) = 0.9987$.
 
 ::: figure fig:nor-areas {fig=s22-nor-areas width=0.95}
-(a) $z = 1$'in solundaki $\Phi(1) = 0.8413$ alanı. (b) $-1$'in solundaki alan ile $1$'in sağındaki alan birbirinin ayna görüntüsüdür, bu yüzden ikisi de $1 - \Phi(1) = 0.1587$'dir.
+(a) $z = 1$'in solundaki $\Phi(1) = 0.8413$ alanı. (b) $-1$'in solundaki alan ile $1$'in sağındaki alan birbirinin simetriğidir, bu yüzden ikisi de $1 - \Phi(1) = 0.1587$'dir.
 :::
 
 ## Alan kuralları
@@ -72,7 +72,7 @@ $\Phi(0) = \frac12$ değeri, 0'ın eğrinin ortancası olduğunu bir kez daha s�
 (d) $-0.5$ ile $2$ arasındaki alan $\Phi(2) - \Phi(-0.5) = 0.9772 - (1 - 0.6915) = 0.9772 - 0.3085 = 0.6687$'dir.
 :::
 
-Hesaplamadan önce kabaca bir çizim yapın. İstediğiniz alanı boyayın ve bu alanın $\frac12$'den büyük mü küçük mü olduğuna karar verin. (b) şıkkında alan pozitif bir sayının sağındadır, bu yüzden $\frac12$'den küçük olmalıdır ve 0.2119 bu kontrolden geçer.
+Hesaplamadan önce kabaca bir çizim yapın. İstediğiniz alanı boyayın ve bu alanın $\frac12$'den büyük mü küçük mü olduğuna karar verin. (b) maddesinde alan pozitif bir sayının sağındadır, bu yüzden $\frac12$'den küçük olmalıdır ve 0.2119 bu kontrolden geçer.
 
 ::: example ex:nor-middle (Eğrinin ortası)
 Kuralların 4. maddesi gereğince $-1$ ile 1 arasındaki alan $2 \times 0.8413 - 1 = 0.6826$'dır. $-2$ ile 2 arasındaki alan $2 \times 0.9772 - 1 = 0.9544$'tür. $-3$ ile 3 arasındaki alan ise $2 \times 0.9987 - 1 = 0.9974$'tür. $\Phi$'nin daha fazla basamağıyla bu alanlar $0.6827$, $0.9545$ ve $0.9973$ olur. Yani alanın yaklaşık üçte ikisi merkezden en çok 1 uzaklıktadır ve alanın yalnızca yaklaşık %0.3'ü $[-3, 3]$ aralığının dışındadır. $-1.96$ ile $1.96$ arasındaki alan $2 \times 0.975 - 1 = 0.95$'tir. Bu sayı Bölüm 9'da yeniden karşımıza çıkacak.

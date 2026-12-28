@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir ziyaretçi Old Faithful'a bir püskürmeden hemen sonra varıyor. Bölüm 2'de, Ağustos 1985'te bir sonraki püskürmeye kadar geçen sürenin ortalamasının 72.3 dakika olduğunu bulmuştuk [@azzalini1990]. Ama hiçbir ziyaretçi tam olarak ortalama kadar beklemez. Bu yüzden ziyaretçi şunu da sorar: 72 dakika, ne kadar azıyla ya da fazlasıyla? Cevap için bekleme sürelerinin ortalama çevresindeki yayılımını gösteren bir sayı gerekir.
+Bir ziyaretçi Old Faithful'a bir püskürmeden hemen sonra varıyor. Bölüm 2'de, Ağustos 1985'te bir sonraki püskürmeye kadar geçen sürenin ortalamasının 72.3 dakika olduğunu bulmuştuk [@azzalini1990]. Ama hiçbir ziyaretçi tam olarak ortalama kadar beklemez. Bu yüzden ziyaretçi şunu da sorar: 72 dakikadan ne kadar az ya da çok beklenebilir? Cevap için bekleme sürelerinin ortalama çevresindeki yayılımını gösteren bir sayı gerekir.
 
 ::: figure fig:sdv-opening {fig=s22-sdv-opening width=1}
 Old Faithful'ın Ağustos 1985'teki 299 püskürmesinden önceki bekleme süreleri, yoğunluk ölçeğinde [@azzalini1990]. Kesikli çizgiler ortalamayı ve ortalamanın iki yanındaki bir standart sapmayı gösteriyor.
@@ -15,7 +15,7 @@ Old Faithful'ın Ağustos 1985'teki 299 püskürmesinden önceki bekleme sürele
 Bu bölüm o sayıyı, yani standart sapmayı (SS) oluşturuyor. Bekleme süreleri için bu sayı 13.9 dakikadır, bu yüzden cevap “72 dakika, 14 dakika kadar az ya da fazla” olur. @fig:sdv-opening içindeki resimde, 58.4 ile 86.2 dakika arasındaki bekleme süreleri ortalamadan en çok bir SS uzaktadır. Bunlar 299 bekleme süresinin 178'idir, yani %59.5'idir. Bir listedeki değerlerin çoğunun neden her zaman ortalamadan birkaç SS uzaklık içinde kaldığını ve hesap makinelerinde neden SS için iki tuş bulunduğunu göreceğiz.
 
 ::: note {for=teachers}
-Bir listenin SS'si, Freedman, Pisani ve Purves'ün kitabındaki gibi, $n$ böleniyle hesaplanır. $n - 1$ bölenli örneklem standart sapması $s$ yalnızca son kısımda, nedeniyle birlikte gelir. Hesap makinelerinde iki tuş de bulunan öğrenciler bunları 1, 2, 3 listesiyle denemelidir. Her ifadenin, yalnızca S20'deki $\Sigma$ kurallarını kullanan kısa bir ispatı vardır. Resimler Bölüm 2'deki gerçek verileri kullanır, bu yüzden sayılar tanıdıktır.
+Bir listenin SS'si, Freedman, Pisani ve Purves'ün kitabındaki gibi, $n$ böleniyle hesaplanır. $n - 1$ bölenli örneklem standart sapması $s$ yalnızca son kısımda, nedeniyle birlikte gelir. Hesap makinelerinde iki tuş da bulunan öğrenciler bunları 1, 2, 3 listesiyle denemelidir. Her ifadenin, yalnızca S20'deki $\Sigma$ kurallarını kullanan kısa bir ispatı vardır. Resimler Bölüm 2'deki gerçek verileri kullanır, bu yüzden sayılar tanıdıktır.
 :::
 
 ## Hedefler

@@ -13,7 +13,7 @@ reviewed_by: ""
 5. $y = a + bx$ ise $\sigma_y = |b| \, \sigma_x$ olur. Bir sabit eklemek standart sapmayı değiştirmez.
 6. Her $c$ sayısı için $\frac1n \sum (x_i - c)^2 = \sigma^2 + (\bar{x} - c)^2$ olur. Yani ortalama, sapmaların kareleri ortalamasını en küçük yapan sayıdır.
 7. Chebyshev eşitsizliği: bir listenin en çok $\frac{1}{k^2}$ kadarı, ortalamasından $k$ ya da daha çok standart sapma uzaktadır. Bu sınıra ulaşan listeler vardır.
-8. Örneklem standart sapması $s$, böleni $n - 1$ olarak alır. Değeri $\sigma \sqrt{n/(n - 1)}$ ile eşittir. Bir evrenin standart sapmasını bir örneklemden tahmin eder, çünkü örneklem ortalamasından sapmalar fazla küçüktür.
+8. Örneklem standart sapması $s$, böleni $n - 1$ olarak alır. Değeri $\sigma \sqrt{n/(n - 1)}$ sayısına eşittir. Bir evrenin standart sapmasını bir örneklemden tahmin eder, çünkü örneklem ortalamasından sapmalar fazla küçüktür.
 9. 1, 2, 3 listesinde $\sigma \approx 0.816$ ve $s = 1$ olur. Hesap makinesindeki iki tuşu birbirinden ayırmak için bu listeyi kullanın.
 
 ## Semboller

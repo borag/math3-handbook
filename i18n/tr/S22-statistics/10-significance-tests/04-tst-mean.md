@@ -18,9 +18,9 @@ $$ z = \frac{\bar{x} - \mu_0}{s/\sqrt{n}} . $$
 Büyük bir örneklemde $\frac{s}{\sqrt{n}}$, @thm:sdi-mean teoremindeki $\frac{\sigma}{\sqrt{n}}$ standart hatasına yakındır ve merkezî limit teoremi $H_0$ altında $z$'yi standart normale yaklaştırır. Bu yüzden @prop:tst-two-sided önermesindeki p-değerleri, $p$ ve $p_0$ yerine $\mu$ ve $\mu_0$ alınarak geçerli kalır. Bu kitaptaki pratik kural $n \ge 30$'dur.
 
 ::: example ex:tst-bread (Ekmeğin ağırlığı)
-Bir fırın, üzerinde 500 g yazan ekmekler satıyor. Bir müfettiş 64 ekmeklik rastgele bir örneklemi tartıyor ve $\bar{x} = 498.6$ g ile $s = 5.2$ g buluyor. Ekmekler ortalama olarak 500 g geliyor mu? $H_0\colon \mu = 500$ hipotezini $H_a\colon \mu \neq 500$ karşısında test edin. Standart hata $\frac{5.2}{8} = 0.65$'tir ve
+Bir fırın, üzerinde 500 g yazan ekmekler satıyor. Bir müfettiş 64 ekmeklik rastgele bir örneklemi tartıyor ve $\bar{x} = 498.6$ g ile $s = 5.2$ g buluyor. Ekmekler ortalama olarak 500 g geliyor mu? $H_0\colon \mu = 500$ hipotezini $H_a\colon \mu \neq 500$ hipotezine karşı test edin. Standart hata $\frac{5.2}{8} = 0.65$'tir ve
 $$ z = \frac{498.6 - 500}{0.65} \approx -2.15 . $$
-İki yönlü p-değeri $2\bigl(1 - \Phi(2.15)\bigr) \approx 0.031$'dir. Sonuç %5 düzeyinde anlamlıdır: ortalama ağırlık 500 g değildir. Bölüm 9'daki %95 güven aralığı $498.6 \pm 1.96 \cdot 0.65$, yani 497.33 ile 499.87 arasıdır ve 500 bu aralığın içinde değildir.
+İki yönlü p-değeri $2\bigl(1 - \Phi(2.15)\bigr) \approx 0.031$'dir. Sonuç %5 düzeyinde anlamlıdır: veriler, ortalama ağırlığın 500 g olmadığını gösteren bir kanıttır. Bölüm 9'daki %95 güven aralığı $498.6 \pm 1.96 \cdot 0.65$, yani 497.33 ile 499.87 arasıdır ve 500 bu aralığın içinde değildir.
 :::
 
 ## Testler ve aralıklar
@@ -37,7 +37,7 @@ $$ |\bar{x} - \mu_0| > 1.96\operatorname{SE} . $$
 @prop:cfi-turn önermesinde $x = \bar{x}$, $p = \mu_0$ ve $m = 1.96\operatorname{SE}$ alınırsa, karşıt ifade olan $|\bar{x} - \mu_0| \le 1.96\operatorname{SE}$, ancak ve ancak $\mu_0$, $\bar{x} - 1.96\operatorname{SE}$ ile $\bar{x} + 1.96\operatorname{SE}$ arasındaki aralıkta ise sağlanır. Demek ki test, ancak ve ancak $\mu_0$ aralığın dışındaysa anlamlıdır.
 :::
 
-Aynı ispat her düzey için işler: $1 - C$ düzeyindeki iki yönlü test, tam olarak $C$ düzeyindeki güven aralığının dışında kalan değerleri reddeder. Sonra @thm:cfi-cover, %5'in ne demek olduğunu söyler. $\mu_0$ gerçek ortalamaysa aralık onu bütün örneklemlerin %5'inde ıskalar, bu yüzden test de doğru bir $H_0$'ı bütün örneklemlerin %5'inde reddeder.
+Aynı ispat her düzey için işler: $1 - C$ düzeyindeki iki yönlü test, tam olarak $C$ düzeyindeki güven aralığının dışında kalan değerleri reddeder. Sonra @thm:cfi-cover, %5'in ne demek olduğunu söyler. $\mu_0$ gerçek ortalamaysa aralık onu bütün örneklemlerin %5'inde içermez, bu yüzden test de doğru bir $H_0$'ı bütün örneklemlerin %5'inde reddeder.
 
 @fig:tst-duality içindeki resim, teoremi @ex:tst-bread örneğindeki ekmekler için gösteriyor. Aralık, verinin %5 düzeyinde reddetmediği bütün $\mu$ değerlerini listeler.
 
@@ -62,7 +62,7 @@ $$ t = \frac{500.0 - 503}{1.53} \approx -1.96 . $$
 :::
 
 ::: check chk:tst-mean
-1. Rastgele seçilen 100 öğrenci ortalama $\bar{x} = 6.8$ saat uyuyor ve $s = 1.0$. $H_0\colon \mu = 7$ hipotezini $H_a\colon \mu \neq 7$ karşısında test edin.
+1. Rastgele seçilen 100 öğrenci ortalama $\bar{x} = 6.8$ saat uyuyor ve $s = 1.0$. $H_0\colon \mu = 7$ hipotezini $H_a\colon \mu \neq 7$ hipotezine karşı test edin.
 2. Bir ortalama için %95'lik aralık 12.1 ile 14.5 arasıdır. 12, 13 ve 14.6 değerlerinden hangileri %5 düzeyindeki iki yönlü testle reddedilir?
 3. @thm:tst-duality için test neden iki yönlü olmalıdır?
 :::

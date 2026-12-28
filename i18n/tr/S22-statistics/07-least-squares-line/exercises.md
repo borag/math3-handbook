@@ -43,7 +43,7 @@ Her artık grafiğinin doğru hakkında ne söylediğini açıklayın. (a) 0 çe
 :::
 
 ::: exercise exr:lsl-fahrenheit {level=2}
-İçecekler doğrusu $y = a + bx$ biçimindedir ve $x$ Celsius derece cinsindendir. $t = 1.8x + 32$ olmak üzere, Fahrenheit derece cinsinden $t$ sıcaklığı için doğruyu yazın. $a = -67.16$ ve $b = 7.2455$ için eğimini ve kesişimini bulun.
+İçecekler doğrusu $y = a + bx$ biçimindedir ve $x$ santigrat derece cinsindendir. $t = 1.8x + 32$ olmak üzere, Fahrenheit derece cinsinden $t$ sıcaklığı için doğruyu yazın. $a = -67.16$ ve $b = 7.2455$ için eğimini ve $y$-kesenini bulun.
 :::
 
 ::: exercise exr:lsl-study-back {level=2}

@@ -23,7 +23,7 @@ $\sigma_x > 0$ ve $\sigma_y > 0$ olan çiftlerin en küçük kareler doğrusunun
 
 1. $y$'nin ve $x$'in sapmalarının toplamı 0'dır, bu yüzden $\sum e_i = 0 - b \cdot 0 = 0$.
 
-2. @prop:sig-add, @prop:sig-factor ve @prop:crr-formula gereğince şu eşitlik vardır:
+2. @prop:sig-add, @prop:sig-factor ve @prop:crr-formula gereğince şu eşitlik geçerlidir:
 $$ \sum (x_i - \bar{x}) e_i = \sum (x_i - \bar{x})(y_i - \bar{y}) - b \sum (x_i - \bar{x})^2 = n r \sigma_x \sigma_y - r\frac{\sigma_y}{\sigma_x} \cdot n\sigma_x^2 = 0 . $$
 
 3. @thm:lsl-line gereğince $\sum e_i^2 = n\sigma_y^2(1 - r^2)$ olur. Bunu $n$'ye bölün. 1. madde gereğince artıkların ortalaması 0'dır, bu yüzden karelerinin ortalaması onların varyansıdır.
@@ -37,7 +37,7 @@ Teoremin 3. maddesi, tipik bir sapmanın büyüklüğünü verir. İçecekler i�
 
 ::: definition def:lsl-r2 (Belirlilik katsayısı)
 En küçük kareler doğrusunun **belirlilik katsayısı** şu sayıdır:
-$$ 1 - \frac{\text{doğrunun artık kareler toplamı}}{\text{şu doğrunun artık kareler toplamı: } y = \bar{y}} . $$
+$$ 1 - \frac{\text{doğrunun artık kareler toplamı}}{\text{yatay doğrunun artık kareler toplamı, } y = \bar{y}} . $$
 :::
 
 $y = \bar{y}$ doğrusu, $x$'i kullanmayan en iyi doğrudur ve artık kareler toplamı $n\sigma_y^2$'dir (@prop:lsl-constant). En küçük kareler doğrusunun artık kareler toplamı $n\sigma_y^2(1 - r^2)$'dir. Bu yüzden belirlilik katsayısı şudur:
@@ -58,7 +58,7 @@ Burada $\hat{y}_i = \bar{y} + b(x_i - \bar{x})$'dir. $x$'in sapmalarının topla
 İçecekler için $r^2 = 0.9662^2 = 0.934$'tür. Sıcaklık, satışların varyansının yaklaşık %93'ünü açıklar. Artık kareler toplamı 623.6'dır. $y = \bar{y}$ doğrusu için bu değer $12\sigma_y^2 = 9390.7$'dir. @ex:lsl-tests örneğindeki iki sınav için $r^2 = 0.37$'dir: birinci sınav, ikinci sınavın varyansının yalnızca yaklaşık üçte birini açıklar.
 :::
 
-::: pitfall pit:lsl-r2 (r kare, r'den küçüktür)
+::: pitfall pit:lsl-r2 ($0 < r < 1$ ise $r^2$, $r$'den küçüktür)
 0.5'lik bir korelasyon yarım gibi gelir ama varyansın yalnızca $0.5^2 = \%25$'ini açıklar. Artıkların standart sapması $\sigma_y$'nin $\sqrt{1 - 0.25} = 0.87$ katıdır. Yani 0.5'lik bir korelasyon, bir tahminin tipik hatasını yalnızca %13 küçültür.
 :::
 
@@ -77,7 +77,7 @@ Anscombe'un [@anscombe1973] I ve II kümelerinin, ortak $y = 3 + 0.5x$ doğrular
 :::
 
 ::: example ex:lsl-anscombe (Doğrusu aynı olan iki küme)
-@fig:crr-anscombe içindeki I ve II kümelerinin en küçük kareler doğrusu aynıdır: $y = 3 + 0.5x$. $r^2 = 0.816^2 = 0.67$ değeri de aynıdır. @fig:lsl-residuals bunların artık grafiklerini gösterir. I. kümede artıklar her $x$ için 0'ın altında ve üstünde dağılır. II. kümede iki uçta negatif, ortada pozitiftir. Doğru düzenli bir biçimde ıskalar, bu yüzden II. küme için doğrusal biçim yanlıştır.
+@fig:crr-anscombe içindeki I ve II kümelerinin en küçük kareler doğrusu aynıdır: $y = 3 + 0.5x$. $r^2 = 0.816^2 = 0.67$ değeri de aynıdır. @fig:lsl-residuals bunların artık grafiklerini gösterir. I. kümede artıklar her $x$ için 0'ın altında ve üstünde dağılır. II. kümede iki uçta negatif, ortada pozitiftir. Doğrunun hataları düzenli bir biçim gösterir, bu yüzden II. küme için doğrusal biçim yanlıştır.
 :::
 
 ::: check chk:lsl-fit

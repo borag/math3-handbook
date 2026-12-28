@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Ortalama kare hata fikri yaklaşık iki yüzyıl eskidir ama standart sapma adı 1893'te ortaya çıktı. Karl Pearson, 31 Ocak 1893 tarihli bir derste bu adı, “root mean square error” ve “mean error” gibi daha eski adların yerine kullandı [@miller2026s]. 1894 tarihli bir makalede standart sapmayı $\sigma$ ile yazdı [@miller2026s]. Ronald Fisher, 1918 tarihli bir makalede standart sapmanın karesine varyans adını verdi [@fisher1918].
 
-Kısım 4'teki eşitsizlik, onu 1867'de bağımsız rastgele niceliklerin toplamları için ispatlayan ve ondan bir büyük sayılar yasası türeten Pafnuti Chebyshev'in adını taşır [@chebyshev1867]. Irénée-Jules Bienaymé aynı eşitsizliği 1853'te yayımlamıştı [@bienayme1853]. Bu yüzden bazı kitaplar ona Bienaymé ve Chebyshev eşitsizliği der.
+Kısım 4'teki eşitsizlik, onu 1867'de bağımsız rastgele niceliklerin toplamları için ispatlayan ve ondan bir büyük sayılar yasası türeten Pafnuti Chebyshev'in (Çebişev) adını taşır [@chebyshev1867]. Irénée-Jules Bienaymé aynı eşitsizliği 1853'te yayımlamıştı [@bienayme1853]. Bu yüzden bazı kitaplar ona Bienaymé ve Chebyshev eşitsizliği der.
 
 ## Buradan nereye
 

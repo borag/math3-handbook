@@ -43,7 +43,7 @@ Bir ders notunda ödevin ağırlığı %20, sınavların ağırlığı %50 ve fi
 :::
 
 ::: exercise exr:dst-unequal {level=2}
-Küçük bir kasabadaki insanların yaşları (uydurma veri) eşit olmayan genişlikte grup aralıklarıyla verilmiştir. Grup aralıkları şunlardır: 0-5 yaş %6, 5-15 yaş %12, 15-25 yaş %14, 25-45 yaş %26, 45-65 yaş %26 ve 65-90 yaş %16.
+Küçük bir kasabadaki insanların yaşları (örnek veri) eşit olmayan genişlikte grup aralıklarıyla verilmiştir. Grup aralıkları şunlardır: 0-5 yaş %6, 5-15 yaş %12, 15-25 yaş %14, 25-45 yaş %26, 45-65 yaş %26 ve 65-90 yaş %16.
 
 (a) Yoğunluk ölçeğinde her sütunun yüksekliğini bulun. Yaşlar hangi grup aralığında en yoğundur?
 
@@ -99,7 +99,7 @@ $n = 2k + 1 \geq 3$ olmak üzere $x_1 \leq x_2 \leq \cdots \leq x_n$ olsun; yani
 :::
 
 ::: exercise exr:dst-hippel {level=4 source=vonhippel2005}
-Uydurma bir ankette 1000 hane, 10 yaşından küçük çocuk sayısını bildiriyor. 0 çocuklu 138, 1 çocuklu 302, 2 çocuklu 298, 3 çocuklu 174, 4 çocuklu 67, 5 çocuklu 18 ve 6 çocuklu 3 hane var.
+Hayalî bir ankette 1000 hane, 10 yaşından küçük çocuk sayısını bildiriyor. 0 çocuklu 138, 1 çocuklu 302, 2 çocuklu 298, 3 çocuklu 174, 4 çocuklu 67, 5 çocuklu 18 ve 6 çocuklu 3 hane var.
 
 (a) Histogramı çizin ve biçimini anlatın.
 

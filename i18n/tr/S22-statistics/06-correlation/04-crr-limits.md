@@ -26,7 +26,7 @@ Demek ki $r = 0$, “doğrusal ilişki yok” demektir. “İlişki yok” demek
 
 ## Aynı r, farklı bulutlar
 
-1973'te istatistikçi Frank Anscombe, grafiğin neden önce gelmesi gerektiğini göstermek için dört küçük veri kümesi uydurdu [@anscombe1973]. Her kümede 11 çift var. Dördünde de üç basamağa kadar $\bar{x} = 9$, $\bar{y} = 7.50$, $\sigma_x = 3.16$, $\sigma_y = 1.94$ ve $r = 0.816$ olur. Bölüm 7'deki $y = 3 + 0.5x$ eğilim doğrusu bile aynıdır. @fig:crr-anscombe dört grafiği gösteriyor.
+1973'te istatistikçi Frank Anscombe, grafiğin neden önce gelmesi gerektiğini göstermek için dört küçük veri kümesi hazırladı [@anscombe1973]. Her kümede 11 çift var. Dördünde de üç basamağa kadar $\bar{x} = 9$, $\bar{y} = 7.50$, $\sigma_x = 3.16$, $\sigma_y = 1.94$ ve $r = 0.816$ olur. Bölüm 7'deki $y = 3 + 0.5x$ eğilim doğrusu bile aynıdır. @fig:crr-anscombe dört grafiği gösteriyor.
 
 ::: figure fig:crr-anscombe {fig=s22-crr-anscombe width=1}
 Anscombe'un dört veri kümesi [@anscombe1973]. Her birinde $r = 0.816$ ve aynı $y = 3 + 0.5x$ doğrusu var. Yalnızca I. küme bir doğru çevresindeki bulut gibi görünür.
@@ -39,7 +39,7 @@ I. küme bir doğru çevresinde toplanan bir buluttur ve $r$ onu iyi anlatır. I
 S13'te [[outlier|aykırı değer]], bir listedeki diğer değerlerden uzak duran bir değerdi. Bir saçılım grafiğinde, iki değerinin her biri sıradan olduğu hâlde bir nokta buluttan uzak olabilir.
 
 ::: example ex:crr-hot-day (Satışların az olduğu bir gün)
-İçecek verisine 13. bir gün ekleyin: sıcaklığın 34 derece olduğu ve dükkânın yalnızca 60 içecek sattığı bir gün. Belki yol kapalıydı. 34 derecelik sıcaklık diğer günlerin aralığı içindedir, 60 sayısı da neredeyse öyledir. Ama nokta bulutun çok altında kalır. Korelasyon, @fig:crr-outlier içindeki gibi 0.966'dan 0.469'a düşer.
+İçecek verisine 13. bir gün ekleyin: sıcaklığın 34 derece olduğu ve dükkânın yalnızca 60 içecek sattığı bir gün. Belki yol kapalıydı. 34 derecelik sıcaklık diğer günlerin aralığı içindedir. 60 sayısı ise aralığın epey altındadır. Ama nokta bulutun çok altında kalır. Korelasyon, @fig:crr-outlier içindeki gibi 0.966'dan 0.469'a düşer.
 :::
 
 ::: figure fig:crr-outlier {fig=s22-crr-outlier width=1}
@@ -67,20 +67,20 @@ Veriler çoğu zaman ortalama olarak gelir: her okul, her kasaba ya da her ülke
 :::
 
 ::: example ex:crr-schools (Okuma ve kelime hazinesi)
-Uydurma bir ankette 4 okulun her birinden 8 öğrenci, haftada kaç saat okuduklarını ve bir kelime testindeki puanlarını bildiriyor. @fig:crr-ecological (a) 32 öğrenciyi gösteriyor ve $r = 0.59$ olur. Dört okul ortalaması, bir ondalık basamağa kadar, $(2.6, 43.8)$, $(5.4, 57.0)$, $(7.8, 60.0)$ ve $(9.1, 63.0)$'dur. Bunların $r$ değeri, (b) panelindeki gibi, $0.96$'dır.
+Hayalî bir ankette 4 okulun her birinden 8 öğrenci, haftada kaç saat okuduklarını ve bir kelime testindeki puanlarını bildiriyor. @fig:crr-ecological (a) 32 öğrenciyi gösteriyor ve $r = 0.59$ olur. Dört okul ortalaması, bir ondalık basamağa kadar, $(2.6, 43.8)$, $(5.4, 57.0)$, $(7.8, 60.0)$ ve $(9.1, 63.0)$'dur. Bunların $r$ değeri, (b) panelindeki gibi, $0.96$'dır.
 :::
 
 ::: figure fig:crr-ecological {fig=s22-crr-ecological width=1}
-Uydurma okuma saatleri ve kelime puanları. (a) Dört okuldan 32 öğrenci, $r = 0.59$. (b) Dört okul ortalaması, $r = 0.96$. Her okulun kendi işareti var.
+Okuma saatleri ve kelime puanları (örnek veri). (a) Dört okuldan 32 öğrenci, $r = 0.59$. (b) Dört okul ortalaması, $r = 0.96$. Her okulun kendi işareti var.
 :::
 
 Ortalamalar her okulun içindeki yayılımı gizler. Her ortalama kendi grubunun ortasına yakındır, bu yüzden dört nokta bir doğruya 32 öğrenciden daha yakın durur. Ekolojik korelasyon çoğu zaman kişiler için hesaplanan korelasyondan daha güçlüdür. Hatta işareti bile ters olabilir.
 
-::: example ex:crr-robinson (Yurt dışında doğmuş ve okuma bilmeyen)
-1950'de sosyolog William Robinson, Amerika Birleşik Devletleri'nin 1930 nüfus sayımını kullandı [@robinson1950]. Her kişi için yurt dışında doğup doğmadığını ve okuma bilip bilmediğini biliyordu. Kişiler için “yurt dışında doğmuş” ile “okuma bilmeyen” arasındaki korelasyon 0.118 idi: yurt dışında doğanlar biraz daha sık okuma bilmiyordu. 48 eyalet için yurt dışında doğanların yüzdesi ile okuma bilmeyenlerin yüzdesi arasındaki korelasyon $-0.526$ idi. Yurt dışında doğan çok sayıda insanın yaşadığı eyaletlerde okuma bilmeyen daha az insan vardı.
+::: example ex:crr-robinson (Yurt dışında doğmuş ve okuma yazma bilmeyen)
+1950'de sosyolog William Robinson, Amerika Birleşik Devletleri'nin 1930 nüfus sayımını kullandı [@robinson1950]. Her kişi için yurt dışında doğup doğmadığını ve okuma yazma bilip bilmediğini biliyordu. Kişiler için “yurt dışında doğmuş” ile “okuma yazma bilmeyen” arasındaki korelasyon 0.118 idi: yurt dışında doğanlar biraz daha sık okuma yazma bilmiyordu. 48 eyalet için yurt dışında doğanların yüzdesi ile okuma yazma bilmeyenlerin yüzdesi arasındaki korelasyon $-0.526$ idi. Yurt dışında doğan çok sayıda insanın yaşadığı eyaletlerde okuma yazma bilmeyen daha az insan vardı.
 :::
 
-İşaret değişir, çünkü yurt dışında doğanlar iyi okulları olan eyaletlerde yaşama eğilimindeydi. Orada doğanların çok azı okuma bilmiyordu. Eyalet ortalamaları eyaletler hakkında bir şey söyler, kişiler hakkında değil. Grupların korelasyonunu kişilerin korelasyonu gibi okuma hatasına ekolojik yanılgı denir.
+İşaret değişir, çünkü yurt dışında doğanlar iyi okulları olan eyaletlerde yaşama eğilimindeydi. Orada doğanların çok azı okuma yazma bilmiyordu. Eyalet ortalamaları eyaletler hakkında bir şey söyler, kişiler hakkında değil. Grupların korelasyonunu kişilerin korelasyonu gibi okuma hatasına ekolojik yanılgı denir.
 
 ::: remark rem:crr-ecological-use
 Ekolojik korelasyonlar kendi başlarına yanlış değildir. Bir şehir planlamacısı kişileri değil, ilçeleri önemseyebilir. Hata yalnızca gruplardan kişilere sıçramaktadır.

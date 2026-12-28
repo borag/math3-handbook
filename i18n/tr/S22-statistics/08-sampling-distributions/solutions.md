@@ -10,13 +10,13 @@ reviewed_by: ""
 
 ::: answer chk:sdi-parameter
 1. $n = 200$, $X = 6$ ve $\hat{p} = \frac{6}{200} = 0.03$. Parametre, haftanın 50 000 ampulünden çalışmayanların oranıdır.
-2. (a) Parametre, çünkü bir tam sayım bütün evreni ölçer. (b) İstatistik, 30 kişilik bir örneklemden hesaplanır. (c) İstatistik.
+2. (a) Parametre, çünkü bir sayım bütün evreni ölçer. (b) İstatistik, 30 kişilik bir örneklemden hesaplanır. (c) İstatistik.
 3. Her çekilişin olasılığı $\frac25$'tir ve çekilişler bağımsızdır, bu yüzden olasılık $\left(\frac25\right)^3 = \frac{8}{125} = 0.064$'tür.
 :::
 
 ::: answer chk:sdi-simulation
 1. $\hat{p} = 0.76$. @fig:sdi-simulate içinde birçok örneklem 0.44'e yakın değerler verir ve neredeyse hiçbiri 0.76'ya yakın bir değer vermez.
-2. `=IF(RAND()<1/6,1,0)`.
+2. `=EĞER(S_SAYI_ÜRET()<1/6;1;0)`.
 3. $\hat{p}$, $0$, $\frac12$ ve $1$ değerlerini sırasıyla $\frac14$, $\frac12$ ve $\frac14$ olasılıklarıyla alır.
 :::
 
@@ -93,7 +93,7 @@ Toplam kütle $X_1 + \cdots + X_{25}$ toplamıdır. Beklenen değeri $25 \cdot 1
 :::
 
 ::: solution exr:sdi-margin
-$\operatorname{SE}(\hat{p}) = \sqrt{\frac{0.25}{2500}} = \frac{0.5}{50} = 0.01$. @prop:sdi-95 gereğince $\hat{p}$ ile 0.5 arasındaki fark en çok $1.96 \cdot 0.01 \approx 0.02$ olur, yani yaklaşık 0.48 ile 0.52 arasındadır. 1000 kişilik anketin hata payı 0.031'dir; 2.5 kat büyük bir anketin hata payı $\sqrt{2.5} \approx 1.58$ kat daha küçüktür.
+$\operatorname{SE}(\hat{p}) = \sqrt{\frac{0.25}{2500}} = \frac{0.5}{50} = 0.01$. @prop:sdi-95 gereğince $\hat{p}$ ile 0.5 arasındaki fark en çok $1.96 \cdot 0.01 \approx 0.02$ olur, yani yaklaşık 0.48 ile 0.52 arasındadır. 1000 kişilik anketin hata payı 0.031'dir; örneklem 2.5 katına çıkınca hata payı bunun yaklaşık $\frac{1}{1.58}$'ine iner.
 :::
 
 ::: hint exr:sdi-product-fail

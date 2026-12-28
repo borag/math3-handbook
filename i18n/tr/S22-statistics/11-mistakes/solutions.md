@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:mis-graphs
 1. Çizilen uzunluklar $80 - 70 = 10$ ve $90 - 70 = 20$'dir ve oranları 2'dir. Gerçek oran $\frac{90}{80} = 1.125$'tir.
 2. Yükseklik 3 oranını gösterir. @prop:mis-area gereğince alan $3^2 = 9$ oranını gösterir.
-3. Eksenin etiketleri açıksa hayır. Çizgi grafiği değerleri eksene göre noktalar olarak gösterir, bu yüzden 0'dan başlaması gerekmez. Fiyatlar $\frac{0.40}{2.00} = \%20$ artar ve okuyucu bunu etiketlerden okuyabilir.
+3. Eksenin etiketleri açıksa hayır. Çizgi grafiği değerleri eksene göre noktalar olarak gösterir, bu yüzden 0'dan başlaması gerekmez. Fiyatlar $\frac{4}{20} = \%20$ artar ve okuyucu bunu etiketlerden okuyabilir.
 :::
 
 ::: answer chk:mis-simpson
@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:mis-percent
 1. 6 yüzde puanlık bir düşüş ve $\frac{24 - 30}{30} = -\%20$ yüzde değişim.
-2. $40 \cdot 1.25 = 50$ avro, sonra $50 \cdot 0.75 = 37.50$ avro.
+2. $400 \cdot 1.25 = 500$ lira, sonra $500 \cdot 0.75 = 375$ lira.
 3. $0.8 \cdot 1.25 = 1$ olduğu için $\frac{0.2}{0.8} = \%25$ artmalıdır.
 :::
 
@@ -53,7 +53,7 @@ Artış 1 yüzde puandır ve yüzde değişim $\frac{1}{5} = \%20$'dir. Manşetl
 :::
 
 ::: solution exr:mis-updown
-$100 \cdot 1.3 \cdot 0.7 = 91$ avro. Toplam değişim $-\%9$'dur, @cor:mis-up-down de bunu verir: $1 - 0.3^2 = 0.91$.
+$100 \cdot 1.3 \cdot 0.7 = 91$ lira. Toplam değişim $-\%9$'dur, @cor:mis-up-down de bunu verir: $1 - 0.3^2 = 0.91$.
 :::
 
 ::: solution exr:mis-library
@@ -73,7 +73,7 @@ $\frac{60 - c}{50 - c} = 3$ olmalıdır, yani $60 - c = 150 - 3c$ ve $c = 45$. 6
 
 (b) Erkekler: $\frac{825 + 560}{2691} \approx \%51.5$. Kadınlar: $\frac{108 + 25}{1835} \approx \%7.2$.
 
-(c) Erkeklerin toplam oranı, ağırlığın yaklaşık yarısı A ve B bölümlerinde olan ağırlıklı bir ortalamadır. Bu bölümler başvuranların %60'ından fazlasını kabul etti. Kadınların toplam oranı ise ağırlığın neredeyse tamamını en çok %35 kabul eden bölümlere verir.
+(c) Erkeklerin toplam oranı, ağırlığın yaklaşık yarısı A ve B bölümlerinde olan ağırlıklı bir ortalamadır. Bu bölümler başvuranların %60'ından fazlasını kabul etti. Kadınların toplam oranı ise ağırlığın neredeyse tamamını yaklaşık %35 ya da daha azını kabul eden bölümlere verir.
 :::
 
 ::: solution exr:mis-make

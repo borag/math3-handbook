@@ -9,7 +9,7 @@ reviewed_by: ""
 Bölüm 6'daki dükkân, sıcak günlerde daha fazla soğuk içecek sattı ve korelasyon katsayısı $r = 0.97$ çıktı. Dükkân sahibi, hava tahmininin 30 derece dediği yarın için kaç içecek sipariş etmesi gerektiğini bilmek istiyor. S14'te bir eğilim doğrusunu gözle çizmiştik. İki kişi iki farklı doğru çizer ve iki farklı cevap bulur. Hangi doğru en iyi doğrudur ve hangi anlamda?
 
 ::: figure fig:lsl-opening {fig=s22-lsl-opening width=0.6}
-Bölüm 6'daki uydurma 12 gün ve en küçük kareler doğrusu. Her düşey doğru parçası bir noktayı doğruya bağlar. İşaretiyle birlikte uzunluğu, noktanın artığıdır.
+Bölüm 6'daki 12 gün ve en küçük kareler doğrusu. Her düşey doğru parçası bir noktayı doğruya bağlar. İşaretiyle birlikte uzunluğu, noktanın artığıdır.
 :::
 
 Bu bölüm bu soruyu cevaplar. Her doğru için noktaların ona olan düşey uzaklıklarını ölçer, bu uzaklıkların karesini alır ve kareleri toplarız. En iyi doğru bu toplamı olabildiğince küçük yapar. Doğruyu, S15'te olduğu gibi tam kareye tamamlama ile buluruz ve analize gerek duymayız. @fig:lsl-opening içindeki doğru bu en iyi doğrudur. 30 derecelik bir gün için yaklaşık 150 içecek tahmin eder.

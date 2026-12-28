@@ -14,7 +14,7 @@ Jerzy Neyman (1894-1981), güven aralıkları teorisini 1934 ile 1938 arasında 
 
 ## Buradan nereye
 
-Bölüm 10 ters soruyu sorar. Verilere uyan bütün $p$ değerlerini aramak yerine, öne sürülen tek bir değerin verilere uyup uymadığını sorar. @thm:cfi-cover orada yeniden karşımıza çıkar: %5 düzeyindeki bir test, bir değeri ancak ve ancak %95'lik aralık o değeri içermiyorsa reddeder. P1'de merkezî limit teoremi ispatlanır ve bu bölümün yöntemi limitte kesin hâle gelir.
+Bölüm 10 ters soruyu sorar. Verilere uyan bütün $p$ değerlerini aramak yerine, öne sürülen tek bir değerin verilere uyup uymadığını sorar. @thm:cfi-cover orada yeniden karşımıza çıkar: %5 düzeyindeki iki yönlü bir test, bir ortalamayı ancak ve ancak %95'lik aralık o değeri içermiyorsa reddeder. Bir oran için bu yalnızca yaklaşık olarak doğrudur. P1'de merkezî limit teoremi ispatlanır ve bu bölümün yöntemi limitte tam doğru hâle gelir.
 
 ## Başka kitaplar
 

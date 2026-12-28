@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir tadımcı, fincana önce sütün mü yoksa çayın mı konduğunu tadından anlayabildiğini söylüyor. Her türden 4 tane olmak üzere 8 fincan çay hazırlıyoruz ve fincanları tadımcıya rastgele bir sırayla veriyoruz. Görev, önce süt konan 4 fincanı bulmaktır ve tadımcı 4'ünü de buluyor. Yalnızca şansa seçen bir kişinin bunu ne sıklıkla başardığını görmek için @fig:tst-opening içindeki resme bakın.
+Bir tadımcı, fincana önce sütün mü yoksa çayın mı konduğunu tadından anlayabildiğini söylüyor. Her türden 4 tane olmak üzere 8 fincan çay hazırlıyoruz ve fincanları tadımcıya rastgele bir sırayla veriyoruz. Görev, önce süt konan 4 fincanı bulmaktır ve tadımcı 4'ünü de buluyor. Yalnızca rastgele seçen bir kişinin bunu ne sıklıkla başardığını görmek için @fig:tst-opening içindeki resme bakın.
 
 ::: figure fig:tst-opening {fig=s22-tst-opening width=1}
-Şansa seçen bir kişinin, seçtiği 4 fincan arasında bulduğu önce süt konan fincanların sayısı. Eş olasılıklı 70 seçimden 1'i hiçbirini bulmaz, 16'sı birini, 36'sı ikisini, 16'sı üçünü ve 1'i dördünü de bulur.
+Rastgele seçen bir kişinin, seçtiği 4 fincan arasında bulduğu önce süt konan fincanların sayısı. Eş olasılıklı 70 seçimden 1'i hiçbirini bulmaz, 16'sı birini, 36'sı ikisini, 16'sı üçünü ve 1'i dördünü de bulur.
 :::
 
-Şansa seçen bir kişi 4 fincanın hepsini 70 seçimden yalnızca 1'inde bulur. Demek ki ya tadımcı şanslıydı ve bunun olasılığı yaklaşık %1.4'tür, ya da tadımcı farkı ayırt edebiliyor. Bu sonuç şans mı, yoksa daha fazlası mı? Bir anlamlılık testi bu soruyu bir sayıyla, yani p-değeriyle cevaplar. Bu bölümde p-değerlerini hesaplayacak, ne anlama geldiklerini ve ne anlama gelmediklerini öğrenecek ve testleri Bölüm 9'daki güven aralıklarıyla ilişkilendireceğiz.
+Rastgele seçen bir kişi 4 fincanın hepsini 70 seçimden yalnızca 1'inde bulur. Demek ki ya tadımcı şanslıydı ve bunun olasılığı yaklaşık %1.4'tür, ya da tadımcı farkı ayırt edebiliyor. Bu sonuç yalnızca şansla açıklanabilir mi? Bir anlamlılık testi bu soruyu bir sayıyla, yani p-değeriyle cevaplar. Bu bölümde p-değerlerini hesaplayacak, ne anlama geldiklerini ve ne anlama gelmediklerini öğrenecek ve testleri Bölüm 9'daki güven aralıklarıyla ilişkilendireceğiz.
 
 ::: note {for=teachers}
 Kısım 1, tüm olasılıkların saymaktan geldiği çay testiyle bir testi kurar. Kısım 2 p-değerini tanımlar ve doğru okunuşunu tek bir cümleyle verir; Kısım 3'e geçmeden önce her öğrenciden bu cümleyi kendi sözleriyle söylemesini isteyin. Kısım 3, bir oran için $z$ testini bir simülasyonla verir; Kısım 4 ise ortalama için testi verir. Kısım 4 ayrıca, %5 düzeyindeki iki yönlü bir testin bir değeri, ancak ve ancak %95'lik aralık o değeri dışarıda bırakıyorsa reddettiğini ispatlar. Kısım 5 iki hata türünü ve testin gücünü ele alır. Kısım 6 “anlamlı” ile “önemli” kavramlarını birbirinden ayırır. En sık yapılan hata, 0.03 olan bir p-değerini, sıfır hipotezinin doğru olma olasılığının %3 olduğu biçiminde okumaktır.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kısım 2'deki simülasyon, $\hat{p}$ değerinin $p$ çevresinde toplandığını ve dört kat büyük bir örneklemin yayılımı yarıya indirdiğini gösterdi. Bu kısımda bu iki olguyu ispatlıyoruz. Aracımız, bağımsız rastgele değişkenlerin toplamının varyansı için bir kuraldır.
+Kısım 2'deki simülasyon, $\hat{p}$ değerinin $p$ çevresinde toplandığını ve dört kat büyük bir örneklemin yayılımı yarıya indirdiğini gösterdi. Bu kısımda bu iki sonucu ispatlıyoruz. Aracımız, bağımsız rastgele değişkenlerin toplamının varyansı için bir kuraldır.
 
 S21'den hatırlayın: beklenen değeri $\mu = E(X)$ olan bir $X$ rastgele değişkeninin varyansı $\operatorname{Var}(X) = E\big((X - \mu)^2\big)$, standart sapması $\sqrt{\operatorname{Var}(X)}$ olur. $c$ bir sayı ise $cX$ değişkeninin beklenen değeri $c\mu$ olur, dolayısıyla $\operatorname{Var}(cX) = E\big((cX - c\mu)^2\big) = c^2\operatorname{Var}(X)$.
 
@@ -26,13 +26,13 @@ $X$ ve $Y$ sonlu sayıda değer alan bağımsız rastgele değişkenler ise $E(X
 :::
 
 ::: proof
-Örnek uzayın çıktılarını $(X, Y) = (a, b)$ değer çiftine göre gruplayın. $(a, b)$ çiftinin grubunda $XY$ çarpımı $ab$ değerini alır ve grubun olasılığı $P(X = a \text{ ve } Y = b)$ olur. Böylece şu eşitlik vardır:
+Örnek uzayın çıktılarını $(X, Y) = (a, b)$ değer çiftine göre gruplayın. $(a, b)$ çiftinin grubunda $XY$ çarpımı $ab$ değerini alır ve grubun olasılığı $P(X = a \text{ ve } Y = b)$ olur. Böylece şu eşitlik geçerlidir:
 $$ E(XY) = \sum_{a}\sum_{b} ab \, P(X = a \text{ ve } Y = b) = \sum_{a}\sum_{b} a P(X = a) \cdot b P(Y = b) . $$
 Çift toplam, $\left(\sum_a aP(X = a)\right)\left(\sum_b bP(Y = b)\right) = E(X)E(Y)$ çarpımına eşittir.
 :::
 
 ::: theorem thm:sdi-variance-sum (Bir toplamın varyansı)
-$X_1, X_2, \ldots, X_n$ sonlu sayıda değer alan bağımsız rastgele değişkenler ise şu eşitlik vardır:
+$X_1, X_2, \ldots, X_n$ sonlu sayıda değer alan bağımsız rastgele değişkenler ise şu eşitlik geçerlidir:
 $$ \operatorname{Var}(X_1 + X_2 + \cdots + X_n) = \operatorname{Var}(X_1) + \operatorname{Var}(X_2) + \cdots + \operatorname{Var}(X_n) . $$
 :::
 
@@ -57,11 +57,11 @@ $X = X_1 + \cdots + X_n$ yazın. Burada $X_i$, $i$. deneme başarılıysa 1, ba�
 
 ::: theorem thm:sdi-proportion (Bir örneklem oranının merkezi ve yayılımı)
 $\hat{p}$, oranı $p$ olan bir evrenden yerine koyarak çekilen $n$ büyüklüğündeki bir rastgele örneklemin örneklem oranı olsun. O zaman şunlar doğrudur:
-$$ E(\hat{p}) = p \quad \text{ve} \quad \text{standart sapma, } \hat{p} \text{ için: } \sqrt{\frac{p(1 - p)}{n}} . $$
+$$ E(\hat{p}) = p \quad \text{ve} \quad \text{standart sapma (} \hat{p} \text{ için): } \sqrt{\frac{p(1 - p)}{n}} . $$
 :::
 
 ::: proof
-Kısım 1'de gördüğümüz gibi $\hat{p} = \frac{X}{n}$ olur ve $X$, $n$ ve $p$ parametreli binom dağılımına uyar. @cor:sdi-binomial gereğince $E(\hat{p}) = \frac{np}{n} = p$ olur ve şu eşitlik vardır:
+Kısım 1'de gördüğümüz gibi $\hat{p} = \frac{X}{n}$ olur ve $X$, $n$ ve $p$ parametreli binom dağılımına uyar. @cor:sdi-binomial gereğince $E(\hat{p}) = \frac{np}{n} = p$ olur ve şu eşitlik geçerlidir:
 $$ \operatorname{Var}(\hat{p}) = \frac{1}{n^2}\operatorname{Var}(X) = \frac{np(1 - p)}{n^2} = \frac{p(1 - p)}{n} . $$
 Standart sapma, varyansın karekökü olur.
 :::

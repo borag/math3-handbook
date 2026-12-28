@@ -24,7 +24,7 @@ Kasaba örneğinde 40 000 yetişkinin tamamı içinde bisikletle gidenlerin oran
 (b) Bir okul, 900 öğrencisinden 60'ına ertesi gün okul olan gecelerde ne kadar uyuduklarını soruyor. Parametre 900 uyku süresinin ortancasıdır, istatistik ise 60 cevabın ortancasıdır.
 :::
 
-Bir çalışmanın amacı parametreyi öğrenmektir. İstatistiği parametrenin bir tahmini olarak kullanırız. Örneklem rastgele seçildiğinde tahminin parametreden ne kadar uzak olabileceğini Bölüm 9 anlatır. Bu bölüm ise ondan önce gelen bir soruyu sorar: örneklem, istatistik adil bir tahmin olacak biçimde seçilmiş mi?
+Bir çalışmanın amacı parametreyi öğrenmektir. İstatistiği parametrenin bir tahmini olarak kullanırız. Örneklem rastgele seçildiğinde tahminin parametreden ne kadar uzak olabileceğini Bölüm 9 anlatır. Bu bölüm ise ondan önce gelen bir soruyu sorar: örneklem, istatistik yanlı bir tahmin olmayacak biçimde seçilmiş mi?
 
 ## Oranlar birer ortalamadır
 

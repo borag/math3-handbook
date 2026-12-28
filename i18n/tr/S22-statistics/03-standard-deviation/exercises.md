@@ -85,11 +85,11 @@ Bienaymé eşitsizliği $k\sigma$ yerine bir $t$ uzaklığıyla ifade etti.
 
 (b) 299 gayzer bekleme süresinin varyansı 192.3'tür. 72.3 olan ortalamadan 30 dakika ya da daha fazla ayrılan bekleme süreleri için (a) ne verir? Bekleme süreleri 43 ile 108 dakika arasındadır; gerçekte böyle kaç bekleme süresi vardır?
 
-(c) (a) şıkkındaki sınırın bu veriler için neden zayıf olduğunu açıklayın.
+(c) (a) maddesindeki sınırın bu veriler için neden zayıf olduğunu açıklayın.
 :::
 
 ## Konuşalım
 
 1. Standart sapmanın neden sapmaların karesini aldığını ve sonra neden karekök aldığını bir arkadaşınıza açıklayın. 1, 2, 4, 7, 11 listesini ve @fig:sdv-squares içindeki resmi kullanın.
 2. Hesap makinenizde ya da bir hesap tablosunda iki standart sapma tuşunu bulun. Onları 1, 2, 3 listesinde deneyin ve hangisinin 0.816 verdiğini ve nedenini sınıfa açıklayın.
-3. Gerçek verilerle küçük bir proje. Ulusal bir meteoroloji hizmetinden iki şehir için bir ayın günlük en yüksek sıcaklıklarını Celsius derecesi olarak alın. Her şehir için ortalamayı ve standart sapmayı hesaplayın. Hangi şehrin havasının daha durağan olduğunu söyleyin ve günlerin yüzde kaçının ortalamadan en çok bir ve en çok iki standart sapma uzakta olduğunu kontrol edin.
+3. Gerçek verilerle küçük bir proje. Meteoroloji Genel Müdürlüğünün sitesinden iki şehir için bir ayın günlük en yüksek sıcaklıklarını santigrat derece olarak alın. Her şehir için ortalamayı ve standart sapmayı hesaplayın. Hangi şehrin havasının daha durağan olduğunu söyleyin ve günlerin yüzde kaçının ortalamadan en çok bir ve en çok iki standart sapma uzakta olduğunu kontrol edin.

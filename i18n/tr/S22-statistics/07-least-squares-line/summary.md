@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1. $y = a + bx$ doğrusu için bir noktanın artığı $e_i = y_i - \hat{y}_i$ sayısıdır: gözlenen değer eksi tahmin edilen değer. Artık kareler toplamı $\sum e_i^2$, doğrunun ıskalamalarını ölçer.
+1. $y = a + bx$ doğrusu için bir noktanın artığı $e_i = y_i - \hat{y}_i$ sayısıdır: gözlenen değer eksi tahmin edilen değer. Artık kareler toplamı $\sum e_i^2$, doğrunun hatalarını ölçer.
 2. Yatay doğrular arasında artık kareler toplamı en küçük olan doğru $y = \bar{y}$ doğrusudur; bu toplam $n\sigma_y^2$'ye eşittir.
 3. En küçük kareler doğrusunun eğimi $b = r\frac{\sigma_y}{\sigma_x}$'tir ve doğru $(\bar{x}, \bar{y})$ ortalamalar noktasından geçer. z puanlarıyla $z_y = r z_x$ tahminini verir.
 4. $|r| < 1$ olduğunda tahmin edilen değer, standart birimlerle ortalamaya verilen değerden daha yakındır. Bu regresyon etkisi için bir nedene gerek yoktur. Ona bir neden yüklemek regresyon yanılgısıdır.

@@ -6,12 +6,12 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir test bir kararla biter: $H_0$ reddedilir ya da reddedilmez. Bu karar iki biçimde yanlış olabilir. Jerzy Neyman ve Egon Pearson bu iki hataya 1933'te adlarını verdi.
+Bir test bir kararla biter: $H_0$ reddedilir ya da reddedilmez. Bu karar iki biçimde yanlış olabilir. Jerzy Neyman ve Egon Pearson bu iki hatayı 1933'te adlandırdı.
 
-## I. tip ve II. tip
+## Birinci tür ve ikinci tür hata
 
 ::: definition def:tst-errors (İki tür hata)
-$H_0$ doğruyken $H_0$'ı reddetmeye **birinci tür hata** denir. $H_0$ yanlışken $H_0$'ı korumaya **ikinci tür hata** denir.
+$H_0$ doğruyken $H_0$'ı reddetmeye **birinci tür hata** (I. tip hata) denir. $H_0$ yanlışken $H_0$'ı korumaya **ikinci tür hata** (II. tip hata) denir.
 :::
 
 Dört durum bir tabloya sığar.
@@ -21,7 +21,7 @@ Dört durum bir tabloya sığar.
 | $H_0$'ı reddederiz | birinci tür hata | doğru |
 | $H_0$'ı koruruz | doğru | ikinci tür hata |
 
-Bir mahkemede $H_0$, “yargılanan kişi masumdur” önermesidir. Birinci tür hata, masum bir kişiyi hapse gönderir. İkinci tür hata, suçlu bir kişinin serbest kalmasına yol açar. Mahkeme makul şüphenin ötesinde kanıt ister, çünkü birinci tür hatadan daha çok korkar.
+Bir mahkemede $H_0$, “yargılanan kişi masumdur” önermesidir. Birinci tür hata, masum bir kişiyi hapse gönderir. İkinci tür hata, suçlu bir kişinin serbest kalmasına yol açar. Mahkeme, suçun kuşkuya yer bırakmayacak biçimde kanıtlanmasını ister, çünkü birinci tür hatayı daha ağır sayar.
 
 ::: proposition prop:tst-type-one (Birinci tür hata olasılığı)
 $H_0$ doğru olsun, test p-değeri $\alpha$'nın altında olduğunda $H_0$'ı reddetsin ve p-değeri, @prop:tst-two-sided önermesindeki gibi normal eğriden gelsin. O zaman büyük $n$ için birinci tür hata olasılığı $\alpha$'ya yakındır.
@@ -35,14 +35,14 @@ Demek ki $\alpha$ düzeyi, önceden belirlenmiş birinci tür hata olasılığı
 
 ## Testin gücü
 
-İkinci tür hata olasılığını $\alpha$ belirlemez. Bu olasılık, $H_0$'ın ne kadar yanlış olduğuna bağlıdır: $p = 0.9$ olan bir madenî parayı yakalamak kolaydır, $p = 0.51$ olan bir parayı yakalamak zordur.
+İkinci tür hata olasılığını yalnızca $\alpha$ belirlemez. Bu olasılık, $H_0$'ın ne kadar yanlış olduğuna da bağlıdır: $p = 0.9$ olan bir madenî parayı yakalamak kolaydır, $p = 0.51$ olan bir parayı yakalamak zordur.
 
 ::: definition def:tst-power (Güç)
 Parametre belli bir değerdeyken testin $H_0$'ı reddetme olasılığına, o değerde **testin gücü** denir. $H_0$'ın yanlış olduğu bir değer için güç, 1 eksi ikinci tür hata olasılığıdır.
 :::
 
 ::: example ex:tst-power-coin (Bir madenî para için güç)
-$H_0\colon p = 0.5$ hipotezini $H_a\colon p > 0.5$ karşısında, 100 atışla ve $\alpha = 0.05$ düzeyinde test edin. Test, $z > 1.645$ olduğunda, yani şu eşitsizlik sağlandığında $H_0$'ı reddeder:
+$H_0\colon p = 0.5$ hipotezini $H_a\colon p > 0.5$ hipotezine karşı, 100 atışla ve $\alpha = 0.05$ düzeyinde test edin. Test, $z > 1.645$ olduğunda, yani şu eşitsizlik sağlandığında $H_0$'ı reddeder:
 $$ \hat{p} > 0.5 + 1.645 \cdot 0.05 \approx 0.582 . $$
 Paranın $p = 0.6$ olduğunu varsayın. O zaman $\hat{p}$'nin merkezi 0.6, standart hatası $\sqrt{0.6 \cdot 0.4/100} \approx 0.049$ olur. $\hat{p} > 0.582$ olma olasılığı yaklaşık şudur:
 $$ 1 - \Phi\left(\frac{0.582 - 0.6}{0.049}\right) = 1 - \Phi(-0.36) \approx 0.64 . $$
@@ -68,7 +68,7 @@ Tura gelme olasılığının gerçek değeri 0.6 iken, $p = 0.5$ hipotezinin 0.0
 Dikkatli bir planlayıcı, bir çalışmadan önce önemli olan en küçük etkiyi seçer ve bu etki için yüksek bir güç, çoğunlukla 0.8 ya da 0.9 veren $n$'yi bulur. Gücü düşük bir çalışma, var olan bir etkiyi çoğu zaman bulamaz. O çalışmanın “anlamlı değil” sonucu da pek az şey söyler.
 
 ::: pitfall
-$\alpha$'yı düşünmeden küçültmeyin. Daha küçük bir $\alpha$ kesme noktasını daha öteye taşır. Böylece birinci tür hata olasılığını azaltır ama ikinci tür hata olasılığını artırır. Sabit bir $n$ için iki hata birbirine karşı ödünleşir. İkisini birden yalnızca daha çok veri azaltır.
+$\alpha$'yı düşünmeden küçültmeyin. Daha küçük bir $\alpha$ kesme noktasını daha öteye taşır. Böylece birinci tür hata olasılığını azaltır ama ikinci tür hata olasılığını artırır. Sabit bir $n$ için bir hatanın olasılığı azalırsa ötekininki artar. İkisini birden yalnızca daha çok veri azaltır.
 :::
 
 ::: check chk:tst-errors

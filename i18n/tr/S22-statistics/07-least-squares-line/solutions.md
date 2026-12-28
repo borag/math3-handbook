@@ -21,7 +21,7 @@ Eğim $b = 0.5 \cdot \frac{10}{8} = 0.625$ kg/cm'dir ve $a = 65 - 0.625 \cdot 17
 :::
 
 ::: answer chk:lsl-fit
-(a) $r^2 = 0.64$, yani %64. (b) $\sigma_e = 15\sqrt{1 - 0.64} = 15 \cdot 0.6 = 9$. (c) Doğrunun ıskalamaları $x$ ile birlikte büyür. Büyük $x$ için yapılan tahminler, tek sayı olan $\sigma_e$'nin gösterdiğinden daha az güvenilirdir.
+(a) $r^2 = 0.64$, yani %64. (b) $\sigma_e = 15\sqrt{1 - 0.64} = 15 \cdot 0.6 = 9$. (c) Doğrunun hataları $x$ ile birlikte büyür. Büyük $x$ için yapılan tahminler, tek sayı olan $\sigma_e$'nin gösterdiğinden daha az güvenilirdir.
 :::
 
 ::: answer chk:lsl-predict
@@ -67,7 +67,7 @@ Burada $\sigma_x = \sqrt{5}$ ve $\sigma_y = \frac{\sqrt{5}}{2}$'dir, bu yüzden 
 :::
 
 ::: solution exr:lsl-fahrenheit
-$t = 1.8x + 32$ eşitliğinden $x = \frac{t - 32}{1.8}$ bulunur. Böylece $y = a + \frac{b}{1.8}(t - 32) = \left(a - \frac{32b}{1.8}\right) + \frac{b}{1.8} t$. Eğim Fahrenheit derecesi başına $\frac{7.2455}{1.8} = 4.03$ içecektir ve kesişim $-67.16 - 128.81 = -195.97$'dir.
+$t = 1.8x + 32$ eşitliğinden $x = \frac{t - 32}{1.8}$ bulunur. Böylece $y = a + \frac{b}{1.8}(t - 32) = \left(a - \frac{32b}{1.8}\right) + \frac{b}{1.8} t$. Eğim Fahrenheit derecesi başına $\frac{7.2455}{1.8} = 4.03$ içecektir ve $y$-keseni $-67.16 - 128.81 = -195.97$'dir.
 :::
 
 ::: solution exr:lsl-study-back

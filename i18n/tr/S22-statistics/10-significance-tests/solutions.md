@@ -75,7 +75,7 @@ Birinci tür hata, yangın yokken çalan alarmdır. İkinci tür hata, yangın s
 :::
 
 ::: solution exr:tst-dice
-$\hat{p} = 0.2$ ve $H_0$ altında standart hata $\sqrt{\frac16 \cdot \frac56/600} \approx 0.0152$'dir. Böylece $z = \frac{0.2 - 0.1667}{0.0152} \approx 2.19$ ve p-değeri $1 - \Phi(2.19) \approx 0.014$'tür. 0.05 düzeyinde, zar adil bir zar için fazla sayıda altı gösteriyor.
+$\hat{p} = 0.2$ ve $H_0$ altında standart hata $\sqrt{\frac16 \cdot \frac56/600} \approx 0.0152$'dir. Böylece $z = \frac{0.2 - 0.1667}{0.0152} \approx 2.19$ ve p-değeri $1 - \Phi(2.19) \approx 0.014$'tür. 0.05 düzeyinde, altı gelme sayısı hilesiz bir zardan beklenene göre anlamlı biçimde fazladır.
 :::
 
 ::: solution exr:tst-mean-test

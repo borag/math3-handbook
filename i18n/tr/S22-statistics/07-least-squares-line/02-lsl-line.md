@@ -6,21 +6,21 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdi doğrunun eğilmesine izin veriyoruz. $y = a + bx$ doğrusunun artık kareler toplamını olabildiğince küçük yapan $a$ ve $b$ sayılarını arıyoruz. Bunu iki adımda yapıyoruz: önce sabit bir $b$ eğimi için en iyi $a$ kesişimini, sonra en iyi eğimi buluyoruz.
+Şimdi doğrunun eğilmesine izin veriyoruz. $y = a + bx$ doğrusunun artık kareler toplamını olabildiğince küçük yapan $a$ ve $b$ sayılarını arıyoruz. Bunu iki adımda yapıyoruz: önce sabit bir $b$ eğimi için en iyi $a$ değerini ($y$-kesenini), sonra en iyi eğimi buluyoruz.
 
-## Sabit bir eğim için en iyi kesişim
+## Sabit bir eğim için en iyi y-keseni
 
 $b$ eğimini sabitleyin. $y = a + bx$ doğrusunun artıkları şunlardır:
 $$ e_i = (y_i - b x_i) - a . $$
-Böylece $a$, $w_i = y_i - b x_i$ listesi için @prop:lsl-constant önermesindeki $c$ sabitinin rolünü oynar. @prop:sig-add ve @prop:sig-factor gereğince bu listenin ortalaması $\bar{w} = \bar{y} - b\bar{x}$ olur. @prop:lsl-constant gereğince en iyi kesişim $a = \bar{y} - b\bar{x}$ değeridir.
+Böylece $a$, $w_i = y_i - b x_i$ listesi için @prop:lsl-constant önermesindeki $c$ sabitinin rolünü oynar. @prop:sig-add ve @prop:sig-factor gereğince bu listenin ortalaması $\bar{w} = \bar{y} - b\bar{x}$ olur. @prop:lsl-constant gereğince en iyi $y$-keseni $a = \bar{y} - b\bar{x}$ değeridir.
 
-Bu kesişimle doğru $y = \bar{y} + b(x - \bar{x})$ olur. Doğru, $(\bar{x}, \bar{y})$ ortalamalar noktasından geçer. Yani her eğim için, o eğimli en iyi doğru ortalamalar noktasından geçer. Artıkları şunlardır:
+Bu $y$-keseniyle doğru $y = \bar{y} + b(x - \bar{x})$ olur. Doğru, $(\bar{x}, \bar{y})$ ortalamalar noktasından geçer. Yani her eğim için, o eğimli en iyi doğru ortalamalar noktasından geçer. Artıkları şunlardır:
 $$ e_i = (y_i - \bar{y}) - b(x_i - \bar{x}) . $$
 
 ## En iyi eğim
 
 ::: theorem thm:lsl-line (En küçük kareler doğrusu)
-$(x_1, y_1), \dots, (x_n, y_n)$ çiftleri $\sigma_x > 0$ ve $\sigma_y > 0$ koşullarını sağlasın ve $r$ bunların korelasyon katsayısı olsun. Bütün $y = a + bx$ doğruları arasında artık kareler toplamı en küçük olan doğru yalnızca bir tanedir. Bu doğru için şu eşitlikler vardır:
+$(x_1, y_1), \dots, (x_n, y_n)$ çiftleri $\sigma_x > 0$ ve $\sigma_y > 0$ koşullarını sağlasın ve $r$ bunların korelasyon katsayısı olsun. Bütün $y = a + bx$ doğruları arasında artık kareler toplamı en küçük olan doğru yalnızca bir tanedir. Bu doğru için şu eşitlikler geçerlidir:
 $$ b = r \, \frac{\sigma_y}{\sigma_x} , \qquad a = \bar{y} - b\bar{x} . $$
 Doğru ortalamalar noktasından geçer ve artık kareler toplamı $n\sigma_y^2 (1 - r^2)$ olur.
 :::
@@ -32,11 +32,11 @@ Adım 1. Bu kısmın başında gösterildiği gibi, bütün $a$ ve $b$ için $S(
 
 Adım 2. $Q(b) = S(\bar{y} - b\bar{x}, b)$ yazalım. $(y_i - \bar{y}) - b(x_i - \bar{x})$ artıklarının karelerini alıp toplayalım. Bunun için @prop:sig-add ve @prop:sig-factor kullanılır:
 $$ Q(b) = \sum (y_i - \bar{y})^2 - 2b \sum (x_i - \bar{x})(y_i - \bar{y}) + b^2 \sum (x_i - \bar{x})^2 . $$
-Üç toplam sırasıyla $n\sigma_y^2$, $n r \sigma_x \sigma_y$ (@prop:crr-formula gereğince) ve $n\sigma_x^2$ değerleridir. Böylece şu eşitlik vardır:
+Üç toplam sırasıyla $n\sigma_y^2$, $n r \sigma_x \sigma_y$ (@prop:crr-formula gereğince) ve $n\sigma_x^2$ değerleridir. Böylece şu eşitlik geçerlidir:
 $$ Q(b) = n \left( \sigma_x^2 b^2 - 2 r \sigma_x \sigma_y \, b + \sigma_y^2 \right) . $$
 Parantezi $\sigma_x^2$'ye bölelim ve @thm:cs-complete ile tam kareye tamamlayalım:
 $$ b^2 - 2 r \frac{\sigma_y}{\sigma_x} b + \frac{\sigma_y^2}{\sigma_x^2} = \left( b - r\frac{\sigma_y}{\sigma_x} \right)^2 + \frac{\sigma_y^2}{\sigma_x^2} (1 - r^2) . $$
-Şimdi $n\sigma_x^2$ ile geri çarpalım:
+Şimdi $n\sigma_x^2$ ile çarpalım:
 $$ Q(b) = n\sigma_x^2 (b - b^*)^2 + n\sigma_y^2 (1 - r^2) . $$
 @prop:cs-least gereğince $Q(b) \ge n\sigma_y^2(1 - r^2)$ olur. Eşitlik ancak ve ancak $b = b^*$ ise sağlanır.
 
@@ -56,7 +56,7 @@ Adım 3. Bütün $a$ ve $b$ için Adım 1 ve Adım 2 şunu verir: $S(a, b) \ge Q
 ::: example ex:lsl-study (Beş öğrenci için doğru)
 @ex:crr-study örneğindeki beş öğrenci için $r = 0.9$, $\sigma_x = \sqrt{2}$, $\sigma_y = 5\sqrt{2}$, $\bar{x} = 3$ ve $\bar{y} = 60$ olur. @thm:lsl-line gereğince şu değerler bulunur:
 $$ b = 0.9 \cdot \frac{5\sqrt{2}}{\sqrt{2}} = 4.5 , \qquad a = 60 - 4.5 \cdot 3 = 46.5 . $$
-En küçük kareler doğrusu $y = 46.5 + 4.5x$ olur: çalışılan her ek saat, ortalama olarak 4.5 puan fazla ile birlikte gider. Artık kareler toplamı $5 \cdot 50 \cdot (1 - 0.81) = 47.5$ olur. Bunu @ex:lsl-residuals örneğinde de bulmuştuk.
+En küçük kareler doğrusu $y = 46.5 + 4.5x$ olur: çalışılan her ek saate ortalama 4.5 puanlık bir artış karşılık gelir. Artık kareler toplamı $5 \cdot 50 \cdot (1 - 0.81) = 47.5$ olur. Bunu @ex:lsl-residuals örneğinde de bulmuştuk.
 :::
 
 ::: example ex:lsl-drinks (İçecekler için doğru)
@@ -69,7 +69,7 @@ En küçük kareler doğrusu $y = -67.2 + 7.25x$ olur. 30 derecelik bir gün iç
 
 En küçük kareler doğrusunun z puanlarıyla yazılmış kısa bir biçimi vardır. $\hat{y} = \bar{y} + r \frac{\sigma_y}{\sigma_x}(x - \bar{x})$ eşitliğinden $\bar{y}$'yi çıkarın ve $\sigma_y$'ye bölün:
 $$ \frac{\hat{y} - \bar{y}}{\sigma_y} = r \cdot \frac{x - \bar{x}}{\sigma_x} . $$
-Sözle: $y$'nin tahmin edilen z puanı, $x$'in z puanının $r$ katıdır. Ortalamadan bir standart sapma daha sıcak olan bir günün, ortalamadan $r = 0.97$ standart sapma fazla sattığı tahmin edilir. Bu biçim eğimi açıklar: $x$'in bir standart sapması, $y$'nin $r$ standart sapmasıyla, yani $y$'nin $r\sigma_y$ birimiyle birlikte gider. $x$'in $\sigma_x$ birimine bölünce $r\frac{\sigma_y}{\sigma_x}$ eğimi elde edilir.
+Sözle: $y$'nin tahmin edilen z puanı, $x$'in z puanının $r$ katıdır. Ortalamadan bir standart sapma daha sıcak olan bir günün, ortalamadan $r = 0.97$ standart sapma fazla sattığı tahmin edilir. Bu biçim eğimi açıklar: $x$'in bir standart sapmasına $y$'nin $r$ standart sapması, yani $y$'nin $r\sigma_y$ birimi karşılık gelir. $x$'in $\sigma_x$ birimine bölünce $r\frac{\sigma_y}{\sigma_x}$ eğimi elde edilir.
 
 ::: remark rem:lsl-formula
 @prop:crr-formula gereğince $r \frac{\sigma_y}{\sigma_x} = \frac{\frac{1}{n} \sum x_i y_i - \bar{x}\bar{y}}{\sigma_x^2}$ olur. Eğimin bu biçimi $\sigma_y$ gerektirmez. Beş öğrenci için bu biçim $\frac{189 - 180}{2} = 4.5$ verir.
@@ -80,5 +80,5 @@ $r$ korelasyonunun birimi yoktur ama $b$ eğiminin birimi, $x$'in her birimi ba�
 :::
 
 ::: check chk:lsl-line
-Bir kasabadaki yetişkinlerin boylarının ortalaması 170 cm, standart sapması 8 cm'dir (uydurma sayılar). Kütlelerinin ortalaması 65 kg, standart sapması 10 kg'dır ve $r = 0.5$'tir. Kütleyi boydan tahmin etmek için en küçük kareler doğrusunu bulun ve 180 cm boyundaki bir yetişkinin tahmin edilen kütlesini hesaplayın.
+Bir kasabadaki yetişkinlerin boylarının ortalaması 170 cm, standart sapması 8 cm'dir (örnek veri). Kütlelerinin ortalaması 65 kg, standart sapması 10 kg'dır ve $r = 0.5$'tir. Kütleyi boydan tahmin etmek için en küçük kareler doğrusunu bulun ve 180 cm boyundaki bir yetişkinin tahmin edilen kütlesini hesaplayın.
 :::

@@ -23,7 +23,7 @@ Bir banka faiz oranını %4'ten %6'ya çıkarıyor. Artış 2 yüzde puandır. O
 ## Bağıl risk ve mutlak risk
 
 ::: example ex:mis-risk (İki katına çıkan bir risk)
-Bu örnekteki sayılar uydurmadır. Bir çalışma, bir ilacın nadir görülen bir yan etkinin riskini 10 000 kişide 1'den 10 000 kişide 2'ye çıkardığını buluyor. Bir manşet şöyle diyor: “İlaç riski iki katına çıkarıyor.” Bu, %100'lük bir artıştır. Mutlak artış 10 000 kişide 1 kişidir, yani 0.01 yüzde puandır. İlaç, kullanan her 100 kişiden 1'inde ciddi bir hastalığı önlüyorsa, yarar zararın 100 katıdır.
+Bu örnekteki sayılar gerçek veri değildir. Bir çalışma, bir ilacın nadir görülen bir yan etkinin riskini 10 000 kişide 1'den 10 000 kişide 2'ye çıkardığını buluyor. Bir manşet şöyle diyor: “İlaç riski iki katına çıkarıyor.” Bu, %100'lük bir artıştır. Mutlak artış 10 000 kişide 1 kişidir, yani 0.01 yüzde puandır. İlaç, kullanan her 100 kişiden 1'inde ciddi bir hastalığı önlüyorsa, yarar zararın 100 katıdır.
 :::
 
 İki riskin oranı, burada 2, bağıl risktir. Bir bağlantının ne kadar güçlü olduğunu söyler. Risklerin farkı, burada 0.0001, ilacı kullanma kararı için önem taşıyan sayıdır. Nadir bir olayın yalnızca bağıl riskini veren bir haber, küçük bir değişimi büyük gösterir.
@@ -50,9 +50,9 @@ $0 < p < 1$ olmak üzere, $p \cdot \%100$ artışın ardından $p \cdot \%100$ a
 @prop:mis-successive önermesini $a = p$ ve $b = -p$ ile kullanın: $(1 + p)(1 - p) = 1 - p^2 < 1$.
 :::
 
-%50 artan 200 avroluk bir fiyat 300 avro olur. Sonra %50 azalış, 300'ün yarısını alır ve 150 avro bırakır. Bu, başlangıcın $1 - 0.5^2 = 0.75$ kadarıdır. %20 artış ve %20 azalış, başlangıcın $1 - 0.04 = 0.96$ kadarını bırakır. %25 artışı geri almak için fiyatın %20 azalması gerekir, çünkü $1.25 \cdot 0.8 = 1$.
+%50 artan 200 liralık bir fiyat 300 lira olur. Sonra %50 azalış, 300'ün yarısını alır ve 150 lira bırakır. Bu, başlangıcın $1 - 0.5^2 = 0.75$ kadarıdır. %20 artış ve %20 azalış, başlangıcın $1 - 0.04 = 0.96$ kadarını bırakır. %25 artıştan sonra eski fiyata dönmek için fiyatın %20 azalması gerekir, çünkü $1.25 \cdot 0.8 = 1$.
 
-::: proposition prop:mis-undo (Bir değişimi geri alan değişim)
+::: proposition prop:mis-undo (Eski değere döndüren değişim)
 Bir nicelik $a > 0$ olmak üzere $a \cdot \%100$ artarsa, onu geri getiren azalış $\frac{a}{1 + a} \cdot \%100$ kadardır ve bu, $a \cdot \%100$'den küçüktür.
 :::
 
@@ -72,6 +72,6 @@ Aynı soru, Kısım 2'deki Berkeley verisini de açıklar: kadınların %30.4'ü
 
 ::: check chk:mis-percent
 1. Okula yürüyerek giden öğrencilerin payı %30'dan %24'e düşüyor. Değişimi yüzde puan ve yüzde cinsinden verin.
-2. Bir gömlek 40 avro. Fiyatı %25 artırılıyor, sonra %25 indiriliyor. Son fiyatı bulun.
+2. Bir gömlek 400 lira. Fiyatı %25 artırılıyor, sonra %25 indiriliyor. Son fiyatı bulun.
 3. Bir kentin nüfusu on yılda %20 azalıyor. Eski büyüklüğüne ulaşması için nüfusun yüzde kaç artması gerekir?
 :::

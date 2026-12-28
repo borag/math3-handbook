@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:nor-data
 1. “En çok 90”, 90.5'in solundaki alandır ve $z = \frac{90.5 - 100}{9.13} \approx -1.04$'tür. Tablo $\Phi(1.04) \approx 0.851$ verir, bu yüzden olasılık yaklaşık $1 - 0.851 = 0.149$'dur. Bir bilgisayar tam değeri 0.1487 olarak verir.
 2. 100 değerinin $z$ değeri $z = \frac{100 - 85}{12} = 1.25$'tir. Normal eğri alanının $1 - \Phi(1.25) = 0.1056$ kadarını, hiçbir notun olamayacağı 100'ün üstüne koyar. Yani histogram normale yakın değildir; solda uzun bir kuyruğu vardır.
-3. Bir sayımın her doğal sayıda pozitif bir olasılığı vardır ve sütunu her iki yanda yarım birim kaplar. Bir yoğunluk eğrisinde tek bir sayının alanı 0'dır, bu yüzden düzeltilecek bir şey yoktur.
+3. Bir sayım, 0'dan $n$'ye kadar her tam sayı değerini pozitif olasılıkla alır ve sütunu her iki yanda yarım birim kaplar. Bir yoğunluk eğrisinde tek bir sayının alanı 0'dır, bu yüzden düzeltilecek bir şey yoktur.
 :::
 
 ## Alıştırmalar
@@ -75,7 +75,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:nor-coin-400
-189.5 ile 210.5 arasındaki alanı alın. Uçların $z$ değerleri $\pm\frac{10.5}{10} = \pm 1.05$'tir, bu yüzden tahmin $2 \times 0.8531 - 1 = 0.7062$'dir. Kesin değerden 0.0001 farklıdır.
+189.5 ile 210.5 arasındaki alanı alın. Uçların $z$ değerleri $\pm\frac{10.5}{10} = \pm 1.05$'tir, bu yüzden tahmin $2 \times 0.8531 - 1 = 0.7062$'dir. Tam değerden 0.0001 farklıdır.
 :::
 
 ::: solution exr:nor-same-for-all
@@ -89,7 +89,7 @@ reviewed_by: ""
 
 (b) Ortalamadan en çok bir standart sapma uzakta, yani 14.52 ile 25.48 arasında, 15'ten 24'e kadar 8 değer vardır: %80. En çok iki standart sapma uzakta, yani 9.05 ile 30.95 arasında, 9 değer vardır: %90. Kural %68 ve %95 öngörür.
 
-(c) 10 değerle bir değer yüzdeyi 10 kadar oynatır, bu yüzden karşılaştırma pek bir şey söylemez. 33 değeri diğerlerinden çok uzaktadır ve diğer dokuz değer yaklaşık olarak 19.5'e göre simetriktir. Karar veremeyiz; daha fazla veriye ihtiyacımız var.
+(c) 10 değerle bir değer yüzdeyi 10 kadar oynatır, bu yüzden karşılaştırma pek bir şey söylemez. 33 değeri diğerlerinden çok uzaktadır ve diğer dokuz değer yaklaşık olarak 18.5'e göre simetriktir. Karar veremeyiz; daha fazla veriye ihtiyacımız var.
 :::
 
 ::: solution exr:nor-rule-reverse

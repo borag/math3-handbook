@@ -69,7 +69,7 @@ z puanları $\frac{1}{\sqrt{2}}(-2, -1, 0, 1, 2)$ ve $\frac{1}{\sqrt{2}}(-2, -1,
 :::
 
 ::: solution exr:crr-deviations
-@prop:sig-add ve @prop:sig-factor gereğince şu eşitlik vardır:
+@prop:sig-add ve @prop:sig-factor gereğince şu eşitlik geçerlidir:
 $$ \sum_{i=1}^{n} (x_i - \bar{x})(y_i - \bar{y}) = \sum_{i=1}^{n} (x_i - \bar{x}) \, y_i - \bar{y} \sum_{i=1}^{n} (x_i - \bar{x}) . $$
 Sapmaların toplamı, @prop:zsc-mean-sd önermesinin ispatındaki gibi 0'dır. Bu yüzden son toplam 0'dır. @prop:crr-formula gereğince $r = \frac{\frac{1}{n} \sum (x_i - \bar{x}) \, y_i}{\sigma_x \sigma_y}$ olur.
 :::
@@ -107,7 +107,7 @@ $x = -2, -1, 0, 1, 2$ ve $y = x^3 - cx$ alın. $\bar{x} = 0$ iken $r = 0$ koşul
 :::
 
 ::: hint exr:crr-robinson
-Bir eyalet ya da bir nüfus sayımı bölgesi içinde, renkten başka birçok şey bir kişinin okuma bilip bilmemesini etkiler. Büyük bir grubun ortalamasında bu diğer şeyler birbirini götürür ve ortalamalar esas olarak bölgeler arasındaki farkı korur. 1930'da bölgeler arasında okullar gibi başka neyin farklı olduğunu düşünün. Daha büyük grupların ortalamaları kişilerin yayılımını daha az korur, bu yüzden bir doğruya daha yakın durur.
+Bir eyalet ya da bir nüfus sayımı bölgesi içinde, renkten başka birçok şey bir kişinin okuma yazma bilip bilmemesini etkiler. Büyük bir grubun ortalamasında bu diğer şeyler birbirini götürür ve ortalamalar esas olarak bölgeler arasındaki farkı korur. 1930'da bölgeler arasında okullar gibi başka neyin farklı olduğunu düşünün. Daha büyük grupların ortalamaları kişilerin yayılımını daha az korur, bu yüzden bir doğruya daha yakın durur.
 :::
 
 ::: hint exr:crr-quartet

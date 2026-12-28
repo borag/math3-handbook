@@ -16,11 +16,11 @@ $$ \varphi(z) = \frac{1}{\sqrt{2\pi}} \, e^{-z^2/2} $$ {#eq:nor-phi}
 Burada $z$ bütün gerçek sayıları alır. $\varphi$ harfi Yunan alfabesindeki fi harfidir.
 :::
 
-Değişken $x$ değil $z$'dir, çünkü Bölüm 5'te bu eğrinin değişkeni bir z puanıdır. $\varphi(z)$ değerini hesaplamak için $z$'nin karesini alın, yarıya bölün, bu sayının negatifinin [[natural-exponential|doğal üstel fonksiyon]] değerini alın ve $\sqrt{2\pi} \approx 2.5066$ ile bölün. Örneğin,
+Değişken $x$ değil $z$'dir, çünkü Bölüm 5'te bu eğrinin değişkeni bir z puanıdır. $\varphi(z)$ değerini hesaplamak için $z$'nin karesini alın, 2'ye bölün, bu sayının negatifinin [[natural-exponential|doğal üstel fonksiyon]] değerini alın ve $\sqrt{2\pi} \approx 2.5066$ ile bölün. Örneğin,
 $$ \varphi(1) = \frac{e^{-1/2}}{\sqrt{2\pi}} \approx \frac{0.6065}{2.5066} \approx 0.2420 . $$
 
 ::: remark rem:nor-area-one
-Bu eğri hakkındaki iki olgu, analiz bilgisini ve P1'deki olasılığı gerektirir. Bu kitap onları ispatsız kullanır. Birincisi, eğrinin altındaki toplam alan tam olarak 1'dir, yani bu bir yoğunluk eğrisidir. İkincisi, @fig:nor-opening içindeki sütunların ve başka birçok binom dağılımının sütunlarının izlediği eğri budur. Formüldeki $\sqrt{2\pi}$ sayısı alanı 1 yapmak için oradadır. Birinci olguyu dikdörtgenlerle kontrol edebilirsiniz: $[-4, 4]$ üzerindeki genişliği 0.1 olan 80 dikdörtgenin her birinin yüksekliği eğrinin orta noktasındaki yüksekliği olursa, toplam alan 0.99994 çıkar.
+Bu eğri hakkındaki iki temel bilgi, analiz bilgisini ve P1'deki olasılığı gerektirir. Bu kitap onları ispatsız kullanır. Birincisi, eğrinin altındaki toplam alan tam olarak 1'dir, yani bu bir yoğunluk eğrisidir. İkincisi, @fig:nor-opening içindeki sütunların ve başka birçok binom dağılımının sütunlarının izlediği eğri budur. Formüldeki $\sqrt{2\pi}$ sayısı alanı 1 yapmak için oradadır. Birinci bilgiyi dikdörtgenlerle kontrol edebilirsiniz: $[-4, 4]$ üzerindeki genişliği 0.1 olan 80 dikdörtgenin her birinin yüksekliği eğrinin orta noktasındaki yüksekliği olursa, toplam alan 0.99994 çıkar.
 :::
 
 ## Biçim
@@ -54,7 +54,7 @@ $2 < e < 3$ olduğundan $e$ sayısı 1'den büyüktür. Bu yüzden @thm:expf-sha
 4. $z \ne 0$ olsun. $z > 0$ ise 3. madde, $a = 0$ ve $b = z$ alınınca, $\varphi(0) > \varphi(z)$ verir. $z < 0$ ise 2. madde ve $-z > 0$ durumu gereğince $\varphi(z) = \varphi(-z) < \varphi(0)$ olur. Son olarak $e^0 = 1$ olduğundan $\varphi(0) = \frac{1}{\sqrt{2\pi}}$.
 :::
 
-@prop:nor-symmetric-median önermesine ve 2. maddeye göre standart normal eğrinin ortancası 0'dır. Her simetrik eğride olduğu gibi ortalaması da 0'dır (@rem:nor-mean).
+@prop:nor-symmetric-median önermesine ve 2. maddeye göre standart normal eğrinin ortancası 0'dır. Ortalaması da 0'dır (@rem:nor-mean).
 
 Eğri, 1. madde gereğince eksene hiç değmez. Ama 0'dan uzakta eksene o kadar yakındır ki oradaki alan çok küçüktür. @sec:nor-areas kısmında alanın %0.3'ünden azının $[-3, 3]$ aralığının dışında kaldığını göreceğiz.
 

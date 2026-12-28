@@ -9,10 +9,10 @@ reviewed_by: ""
 Bir kasaba yeni bir park yapmayı planlıyor ve beş şirket seçmenlere planı destekleyip desteklemediklerini soruyor. Anketler beş farklı sonuç veriyor: %55, %49, %50, %52 ve %51. Her anket ayrıca 2.5 ile 4.9 yüzde puan arasında bir hata payı yazıyor. Beş anketi hata paylarıyla birlikte görmek için @fig:cfi-opening içindeki resme bakın.
 
 ::: figure fig:cfi-opening {fig=s22-cfi-opening width=1}
-Aynı kasaba için uydurulmuş beş anket. Her nokta bir anketin tahminidir ve her çubuk iki yana bir hata payı kadar uzanır. Gri bant, beş çubuğun ortak kısmıdır.
+Aynı kasaba için beş anket (örnek veri). Her nokta bir anketin tahminidir ve her çubuk iki yana bir hata payı kadar uzanır. Gri bant, beş çubuğun ortak kısmıdır.
 :::
 
-Beş tahmin birbirinden farklı ama çubuklar üst üste biniyor ve beşi de yaklaşık 0.50 ile 0.53 arasındaki değerleri içeriyor. Hangi anket haklı? 3 puanlık bir hata payı neyi vaat eder? Bölüm 8, bir örneklem oranının gerçek değerden genellikle ne kadar uzak olduğunu gösterdi. Bu bölümde o sonucu tersine çeviriyoruz ve örneklemlerin %95'inde gerçek değeri içeren bir aralık elde ediyoruz.
+Beş tahmin birbirinden farklı ama çubuklar üst üste biniyor ve beşi de yaklaşık 0.50 ile 0.53 arasındaki değerleri içeriyor. Hangi anketin sonucu doğru? 3 puanlık bir hata payı ne anlama gelir? Bölüm 8, bir örneklem oranının gerçek değerden genellikle ne kadar uzak olduğunu gösterdi. Bu bölümde o sonucu tersine çeviriyoruz ve örneklemlerin %95'inde gerçek değeri içeren bir aralık elde ediyoruz.
 
 ::: note {for=teachers}
 Kısım 1 hata payını tanımlar. Kısım 2, Bölüm 8'deki %95 kuralını tersine çevirir ve $\hat{p} \pm 1.96\sqrt{\hat{p}(1 - \hat{p})/n}$ aralığını kurar. Kısım 3, “%95”in ne anlama geldiğini simülasyonla üretilmiş 50 aralıkla açıklar ve başka düzeyleri verir. Kısım 4 örneklem büyüklüğü formülünü ispatlar. Kısım 5, küçük örneklemler için Gosset'in $t$ tablosuyla ortalama için aralığı verir. Kısım 6 iki oranı karşılaştırır. En sık yapılan hata, aralık hesaplandıktan sonra “$p$'nin bu aralıkta olma olasılığı %95'tir” demektir. Öğrencilerin Kısım 3'teki simülasyonu kendilerinin çalıştırmasını sağlayın.

@@ -20,10 +20,10 @@ Bir zarda $\frac16$ olasılıklı çekiliş “altı gelmesi” olayıdır, $\fr
 
 ## Bir hesap tablosuyla simülasyon
 
-Başka $p$ değerleri ve büyük örneklemler için hesap tablosu daha hızlıdır. `RAND()` işlevi 0 ile 1 arasında rastgele bir sayı verir ve her sayı ötekiler kadar olasıdır. Bu yüzden `RAND() < 0.4` ifadesi 0.4 olasılıkla doğrudur. Açılış örneğindeki okulun simülasyonunu yapmak için:
+Başka $p$ değerleri ve büyük örneklemler için hesap tablosu daha hızlıdır. Buradaki formüller Türkçe Excel içindir; ondalık ayırıcı virgül, bağımsız değişkenlerin ayırıcısı noktalı virgüldür. İngilizce programlarda `EĞER`, `S_SAYI_ÜRET`, `ORTALAMA`, `KAREKÖK` ve `MUTLAK` yerine `IF`, `RAND`, `AVERAGE`, `SQRT` ve `ABS` yazılır, örneğin `=IF(RAND()<0.4,1,0)`. `S_SAYI_ÜRET()` işlevi 0 ile 1 arasında rastgele bir sayı verir ve her sayı ötekiler kadar olasıdır. Bu yüzden `S_SAYI_ÜRET()<0,4` ifadesi 0.4 olasılıkla doğrudur. Açılış örneğindeki okulun simülasyonunu yapmak için:
 
-1. A1 ile Y1 arasındaki hücrelere `=IF(RAND()<0.4,1,0)` yazın. Her hücre örneklemin bir öğrencisidir: yürüyerek gelenler için 1, ötekiler için 0.
-2. Z1 hücresine `=AVERAGE(A1:Y1)` yazın. Bu, 25 öğrencilik bir örneklem için $\hat{p}$ değeridir.
+1. A1 ile Y1 arasındaki hücrelere `=EĞER(S_SAYI_ÜRET()<0,4;1;0)` yazın. Her hücre örneklemin bir öğrencisidir: yürüyerek gelenler için 1, ötekiler için 0.
+2. Z1 hücresine `=ORTALAMA(A1:Y1)` yazın. Bu, 25 öğrencilik bir örneklem için $\hat{p}$ değeridir.
 3. İlk satırı 1000. satıra kadar aşağı kopyalayın. Artık 1000 örnekleminiz var.
 4. Z sütununun histogramını çizin, ortalamasını ve standart sapmasını hesaplayın.
 
@@ -45,7 +45,7 @@ $p = 0.4$ olan bir evrenden simülasyonla alınan 1000 örneklemin örneklem ora
 Bir evren, bir $n$ büyüklüğü ve rastgele örneklem almanın bir yolunu sabitleyin. Örneklemden hesaplanan bir istatistik bu durumda bir rastgele değişkendir. Bu değişkenin olasılık dağılımına istatistiğin **örnekleme dağılımı** denir.
 :::
 
-Birçok örneklemle yapılan bir simülasyonun histogramı, çok sayıda denemeden sonra bir olayın göreli sıklığının olasılığına yakın olması gibi, örnekleme dağılımına yakındır. Örneklem oranı için hiç simülasyona gerek yoktur, çünkü dağılımı kesin olarak biliriz: $\hat{p} = \frac{X}{n}$ ve $X$ binom dağılımına uyar. Böylece $\hat{p}$, $\frac{k}{n}$ değerini $\binom{n}{k}p^k(1 - p)^{n - k}$ olasılığıyla alır. Simülasyon bu dağılımı görmemizi sağlar ve dağılımı hesaplaması zor istatistikler için de işe yarar.
+Birçok örneklemle yapılan bir simülasyonun histogramı, çok sayıda denemeden sonra bir olayın göreli sıklığının olasılığına yakın olması gibi, örnekleme dağılımına yakındır. Örneklem oranı için hiç simülasyona gerek yoktur, çünkü dağılımı tam olarak biliriz: $\hat{p} = \frac{X}{n}$ ve $X$ binom dağılımına uyar. Böylece $\hat{p}$, $\frac{k}{n}$ değerini $\binom{n}{k}p^k(1 - p)^{n - k}$ olasılığıyla alır. Simülasyon bu dağılımı görmemizi sağlar ve dağılımı hesaplaması zor istatistikler için de işe yarar.
 
 ::: example ex:sdi-small-exact (Elle bir örnekleme dağılımı)
 $p = 0.4$ ve $n = 3$ olsun. Bu durumda $\hat{p}$, $0, \frac13, \frac23, 1$ değerlerini şu olasılıklarla alır:

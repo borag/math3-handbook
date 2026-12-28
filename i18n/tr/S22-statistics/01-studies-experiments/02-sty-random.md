@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir öğretmenin 30 öğrencilik bir sınıfı var ve bunlardan 5'ine ödev hakkında soru sormak istiyor. Ön sırada oturan 5 öğrenciye sorabilir. Ama ön sırada oturan öğrenciler diğerlerinden farklı olabilir ve öğretmen istemeden bazı öğrencileri kayırabilir. Adil bir yöntem, öğretmenin kendi seçimini sürecin dışına çıkarır. Öğretmen 30 ismi eşit kartlara yazar, bir kutuda karıştırır ve 5 kart çeker. Bu, S13'teki rastgele örneklemdir (@def:smp-random). Bu kısımda ona kesin bir ad veriyoruz ve “adil” sözünün onun için ne anlama geldiğini ispatlıyoruz.
+Bir öğretmenin 30 öğrencilik bir sınıfı var ve bunlardan 5'ine ödev hakkında soru sormak istiyor. Ön sırada oturan 5 öğrenciye sorabilir. Ama ön sırada oturan öğrenciler diğerlerinden farklı olabilir ve öğretmen istemeden bazı öğrencileri kayırabilir. Yansız bir yöntem, öğretmenin kendi seçimini sürecin dışına çıkarır. Öğretmen 30 ismi eşit kartlara yazar, bir kutuda karıştırır ve 5 kart çeker. Bu, S13'teki rastgele örneklemdir (@def:smp-random). Bu kısımda ona bir ad veriyoruz ve bu yöntemin her üyeye aynı şansı verdiğini ispatlıyoruz.
 
 ## Basit rastgele örneklem
 
@@ -37,7 +37,7 @@ Kutudan isim çekmek için evrenin her üyesi için bir kart gerekir. Örneklemi
 Örneklemin çekildiği birimlerin listesine (isim, adres ya da telefon numarası listesi gibi) anketin **örnekleme çerçevesi** denir.
 :::
 
-Mükemmel bir ankette çerçeve evrenin kendisidir. Uygulamada ikisi farklıdır ve @fig:sty-frame bunu gösteriyor. Bir telefon numarası listesi telefonu olmayan kişileri dışarıda bırakır. Bir adres listesi evsizleri dışarıda bırakır ve boş evler içerebilir. Çerçeveden alınan basit rastgele örneklem çerçeveye karşı adildir, ama çerçevenin dışarıda bıraktığı üyelere ulaşamaz. Bu üyeler diğerlerinden farklıysa, örneklem ilk soru sorulmadan önce yanlıdır. Sonraki kısım bu konuya geri döner.
+Mükemmel bir ankette çerçeve evrenin kendisidir. Uygulamada ikisi farklıdır ve @fig:sty-frame bunu gösteriyor. Bir telefon numarası listesi telefonu olmayan kişileri dışarıda bırakır. Bir adres listesi evsizleri dışarıda bırakır ve boş evler içerebilir. Basit rastgele örneklem, çerçevedeki her üyeye aynı şansı verir, ama çerçevenin dışarıda bıraktığı üyelere ulaşamaz. Bu üyeler diğerlerinden farklıysa, örneklem ilk soru sorulmadan önce yanlıdır. Sonraki kısım bu konuya geri döner.
 
 ::: figure fig:sty-frame {fig=s22-sty-frame width=1}
 Evren ve örnekleme çerçevesi. Çerçeveden alınan bir örneklem, evrenin yalnızca boyalı kısmına ulaşır.
@@ -74,7 +74,7 @@ $$ \frac{1}{n} \sum_{h=1}^{k} n_h \bar{x}_h = \frac{1}{n} \sum_{h=1}^{k} \frac{n
 Önermenin 2. maddesi, örneklem ortalamasının her tabakayı evrendeki payıyla ağırlıklandırdığını söyler. S13'teki @prop:smp-parts gereğince evrenin ortalaması $\sum_h \frac{N_h}{N} \mu_h$'dir ve burada $\mu_h$, $h$ tabakasının ortalamasıdır. Böylece örneklemin her kısmı, evrenin kendi kısmını doğru ağırlıkla tahmin eder.
 
 ::: example ex:sty-strata (Bir okulda okuma süresi)
-Bir okulda alt sınıflarda 200, orta sınıflarda 300, üst sınıflarda 500 öğrenci var. Okul 50 kişilik bir örneklem istiyor. Orantılı dağıtım her tabakanın $\frac{50}{1000} = \frac{1}{20}$ kadarını alır: 10, 15 ve 25 öğrenci. Üç kısmın haftalık ortalama okuma sürelerini 90, 70 ve 40 dakika olarak bildirdiğini varsayın. Bu sayılar uydurulmuştur. Okul ortalamasının tahmini şudur:
+Bir okulda alt sınıflarda 200, orta sınıflarda 300, üst sınıflarda 500 öğrenci var. Okul 50 kişilik bir örneklem istiyor. Orantılı dağıtım her tabakanın $\frac{50}{1000} = \frac{1}{20}$ kadarını alır: 10, 15 ve 25 öğrenci. Üç kısmın haftalık ortalama okuma sürelerini 90, 70 ve 40 dakika olarak bildirdiğini varsayın. Bu sayılar gerçek değildir, örnek için seçilmiştir. Okul ortalamasının tahmini şudur:
 $$ 0.2 \cdot 90 + 0.3 \cdot 70 + 0.5 \cdot 40 = 18 + 21 + 20 = 59 \text{ dakika}. $$
 :::
 

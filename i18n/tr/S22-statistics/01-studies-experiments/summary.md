@@ -16,4 +16,4 @@ reviewed_by: ""
 8. Gözlemsel çalışmada denekler gruplarını kendileri seçer. Karıştırıcı bir değişken gruplar arasında farklıdır ve yanıtı etkiler; uygulamanın hiçbir etkisi yokken bile gruplar arasında bir fark yaratabilir.
 9. Bir grubun oranı, bir değişkenin düzeylerindeki oranların ağırlıklı ortalamasıdır. Düzeylerdeki oranları eşit olan iki grup, $(a - b)(q_1 - q_2)$ kadar farklıdır.
 10. Rastgele kontrollü deney, denekleri gruplara şansla yerleştirir. Plasebo ve çift kör tasarım, beklentinin ve yargının etkilerini ortadan kaldırır.
-11. Rastgele atama, herhangi bir özelliği taşıyan deneklerin ortalamada yarısını her gruba koyar ve bunu bütün özellikler için aynı anda yapar. Bu yüzden neden-sonuç ilişkisini yalnızca rastgele atama yapılan bir deney gösterebilir.
+11. Rastgele atama, herhangi bir özelliği taşıyan deneklerin ortalamada yarısını her gruba koyar ve bunu bütün özellikler için aynı anda yapar. Bu yüzden neden-sonuç ilişkisini en güvenilir biçimde rastgele atama yapılan bir deney gösterir.

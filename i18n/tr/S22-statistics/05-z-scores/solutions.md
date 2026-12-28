@@ -75,11 +75,11 @@ z puanlarının ortalaması 0'dır, bu yüzden standart sapmaları $\frac{1}{n} 
 :::
 
 ::: solution exr:zsc-list-percentiles
-(a) $c$'ye eşit ya da ondan küçük en az 9 değer ve $c$'ye eşit ya da ondan büyük en az 3 değer gerekir. Dokuzuncu değer 35, onuncu değer 37'dir. Bu yüzden 35 ile 37 arasındaki her $c$ bir 75. yüzdeliktir ve 36 bunlardan biridir. (b) Yedi değer 33'ten küçüktür, bu yüzden sıra $\frac{7}{12} \approx \%58$'dir.
+(a) $c$'ye eşit ya da ondan küçük en az 9 değer ve $c$'ye eşit ya da ondan büyük en az 3 değer gerekir. Dokuzuncu değer 35, onuncu değer 37'dir. Bu yüzden 35 ile 37 arasındaki her $c$ (35 ve 37 dâhil) bir 75. yüzdeliktir ve 36 bunlardan biridir. (b) Yedi değer 33'ten küçüktür, bu yüzden sıra $\frac{7}{12} \approx \%58$'dir.
 :::
 
 ::: solution exr:zsc-rank-check
-(a) 18 puan 75'ten küçüktür, bu yüzden sırası 90'dır. 50'den yalnızca 41 küçüktür, bu yüzden sırası 5'tir. (b) z puanları 1.5 ve $-1$'dir. Tahminler $100\,\Phi(1.5) = 93.3$ ve $100\,\Phi(-1) = 15.9$'dur. (c) 50 için tahmin daha kötüdür. 50, 50 ve 51 puanları birbirine yakındır, bu yüzden rank 50'de 5'ten 52'de 20'ye sıçrar. 20 değerlik bir listede her değer sırası 5 değiştirir ve eşit değerler sırasın sıçramasına yol açar.
+(a) 18 puan 75'ten küçüktür, bu yüzden sırası 90'dır. 50'den yalnızca 41 küçüktür, bu yüzden sırası 5'tir. (b) z puanları 1.5 ve $-1$'dir. Tahminler $100\,\Phi(1.5) = 93.3$ ve $100\,\Phi(-1) = 15.9$'dur. (c) 50 için tahmin daha kötüdür. 50, 50 ve 51 puanları birbirine yakındır, bu yüzden yüzdelik sıra, 50'de 5 iken 52'de 20'ye sıçrar. 20 değerlik bir listede her değer yüzdelik sırayı 5 artırır, eşit değerler ise yüzdelik sıranın sıçramasına yol açar.
 :::
 
 ::: solution exr:zsc-quartile-test
@@ -99,7 +99,7 @@ $i$'yi sabitleyin. @prop:zsc-mean-sd ve @exr:zsc-squares gereğince diğer $n - 
 :::
 
 ::: hint exr:zsc-far-out
-Dış sınırlar $Q_3 + 3 \cdot \text{IQR}$ ve $Q_1 - 3 \cdot \text{IQR}$'dir. @prop:zsc-normal-box ispatını izleyin. $\mu \pm 4.72\sigma$ bulmalısınız ve milyonda yaklaşık 2 değer dışarıda kalır.
+Dış sınırlar $Q_3 + 3 \cdot \text{çeyrekler açıklığı}$ ve $Q_1 - 3 \cdot \text{çeyrekler açıklığı}$'dir. @prop:zsc-normal-box ispatını izleyin. $\mu \pm 4.72\sigma$ bulmalısınız ve milyonda yaklaşık 2 değer dışarıda kalır.
 :::
 
 ::: hint exr:zsc-uniform-plot

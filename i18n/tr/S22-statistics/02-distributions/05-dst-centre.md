@@ -15,7 +15,7 @@ Ortalama denge noktasıdır. Ortancanın kendine özgü bir özelliği vardır: 
 ::: proposition prop:dst-median-min (Ortanca uzaklıkların toplamını en küçük yapar)
 $x_1 \leq x_2 \leq \cdots \leq x_n$ sıralı bir liste olsun. Her $c$ sayısı için şu toplamı tanımlayalım:
 $$ S(c) = \sum_{i=1}^{n} |x_i - c| $$
-$n$ tek sayıysa $S(c)$ en küçük değerini yalnızca ortanca olan $c = x_{(n+1)/2}$ noktasında alır. $n$ çiftse $S(c)$ en küçük değerini $x_{n/2}$ ile $x_{n/2+1}$ arasındaki $c$ sayılarında ve yalnızca onlarda alır; ortanca bunlardan biridir.
+$n$ tek sayıysa $S(c)$ en küçük değerini yalnızca ortanca olan $c = x_{(n+1)/2}$ noktasında alır. $n$ çiftse $S(c)$ en küçük değerini $x_{n/2}$ ile $x_{n/2+1}$ arasındaki $c$ sayılarında (uçlar dâhil) ve yalnızca onlarda alır; ortanca bunlardan biridir.
 :::
 
 ::: proof
@@ -69,5 +69,5 @@ Soruyu cevaplayan sayıyı seçin. Ortanca, çarpık bir liste için “tipik bi
 ::: check chk:dst-centre
 1. 2, 3, 3, 8, 20 listesi için $c = 3$ ve ortalama olan $c = 7.2$ noktalarında $S(c)$ değerini hesaplayın.
 2. 50 değerli bir listenin ortalaması 12'dir. En büyük değer olan 40 bir hataydı ve 90 olmalıydı. Doğru ortalama kaçtır?
-3. Bir firmada ayda 2000 kazanan 9 işçi ve 20 000 kazanan bir firma sahibi var. Ortalamayı ve ortancayı verin ve hangisinin firmadaki tipik bir kişinin maaşını anlattığını söyleyin.
+3. Bir firmada ayda 40 000 lira kazanan 9 işçi ve 400 000 lira kazanan bir firma sahibi var. Ortalamayı ve ortancayı verin ve hangisinin firmadaki tipik bir kişinin maaşını anlattığını söyleyin.
 :::

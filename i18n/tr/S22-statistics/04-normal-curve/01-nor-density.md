@@ -17,7 +17,7 @@ Her $x$ için $f(x) \ge 0$ olan ve grafiği ile $x$ ekseni arasındaki toplam al
 Her aralığın üzerindeki alan, değerlerin o aralıktaki oranına yakınsa, bir yoğunluk eğrisi bir veri listesini ya da rastgele bir niceliğin değerlerini betimler. Eğri bir modeldir. Tek bir değeri betimlemez ve histogramın küçük çıkıntılarını düzleştirir.
 
 ::: example ex:nor-bus (Otobüs beklemek)
-Her 10 dakikada bir otobüs geliyor ve siz rastgele bir anda geliyorsunuz. Bekleme süreniz 0 ile 10 dakika arasında bir sayıdır ve bu aralığın hiçbir parçası, aynı uzunluktaki başka bir parçadan daha olası değildir. Yoğunluk eğrisi, $[0, 10]$ aralığının üzerinde $0.1$ yüksekliğindeki doğru parçasıdır (@fig:nor-density (a)). Altındaki alan, alanı $10 \times 0.1 = 1$ olan bir dikdörtgendir. 2 ile 5 dakika arasındaki beklemelerin oranı $3 \times 0.1 = 0.3$ alanıdır. Yani zamanın yaklaşık %30'unda 2 ile 5 dakika arası beklersiniz.
+Her 10 dakikada bir otobüs geliyor ve siz rastgele bir anda geliyorsunuz. Bekleme süreniz 0 ile 10 dakika arasında bir sayıdır ve bu aralığın hiçbir parçası, aynı uzunluktaki başka bir parçadan daha olası değildir. Yoğunluk eğrisi, $[0, 10]$ aralığının üzerinde $0.1$ yüksekliğindeki doğru parçasıdır (@fig:nor-density (a)). Altındaki bölge, alanı $10 \times 0.1 = 1$ olan bir dikdörtgendir. 2 ile 5 dakika arasındaki beklemelerin oranı $3 \times 0.1 = 0.3$ alanıdır. Yani zamanın yaklaşık %30'unda 2 ile 5 dakika arası beklersiniz.
 :::
 
 ::: figure fig:nor-density {fig=s22-nor-density width=0.95}
@@ -25,7 +25,7 @@ Her 10 dakikada bir otobüs geliyor ve siz rastgele bir anda geliyorsunuz. Bekle
 :::
 
 ::: example ex:nor-triangle (Eğimli bir eğri)
-$0 \le x \le 2$ için $f(x) = \frac{x}{2}$ olsun, diğer bütün $x$ için $f(x) = 0$ olsun. Grafiğin altındaki bölge tabanı 2, yüksekliği 1 olan bir üçgendir, bu yüzden alanı $\frac12 \times 2 \times 1 = 1$ olur. Bu bir yoğunluk eğrisidir (@fig:nor-density (b)). $0 \le t \le 2$ için $t$'nin solundaki alan, tabanı $t$ ve yüksekliği $\frac{t}{2}$ olan bir üçgendir, yani $\frac{t^2}{4}$ olur. 0 ile 1 arasındaki oran $\frac14$, 1 ile 2 arasındaki oran $1 - \frac14 = \frac34$ olur. Burada büyük değerler küçük değerlerden daha yaygındır, çünkü eğri sağda daha yüksektir.
+$0 \le x \le 2$ için $f(x) = \frac{x}{2}$ olsun, diğer bütün $x$ için $f(x) = 0$ olsun. Grafiğin altındaki bölge tabanı 2, yüksekliği 1 olan bir üçgendir, bu yüzden alanı $\frac12 \times 2 \times 1 = 1$ olur. Bu bir yoğunluk eğrisidir (@fig:nor-density (b)). $0 \le t \le 2$ için $t$'nin solundaki bölge, tabanı $t$ ve yüksekliği $\frac{t}{2}$ olan bir üçgendir, yani alanı $\frac{t^2}{4}$ olur. 0 ile 1 arasındaki oran $\frac14$, 1 ile 2 arasındaki oran $1 - \frac14 = \frac34$ olur. Burada büyük değerler küçük değerlerden daha yaygındır, çünkü eğri sağda daha yüksektir.
 :::
 
 ::: pitfall pit:nor-height (Yükseklik bir oran değildir)
@@ -44,7 +44,7 @@ $f$, her $x$ için $f(x) \le M$ olan bir yoğunluk eğrisi olsun. O zaman eğrin
 Eğrinin altında $c$ sayısının üzerinde kalan bölge, $(c, 0)$ noktasından $(c, f(c))$ noktasına giden düşey bir doğru parçasıdır. $h > 0$ olsun. Doğru parçası, köşeleri $(c, 0)$ ve $(c + h, M)$ olan, alanı $Mh$ olan dikdörtgenin içinde kalır. Demek ki doğru parçasının alanı, her $h > 0$ için $A \le Mh$ olan bir $A \ge 0$ sayısıdır. $A > 0$ ve $M > 0$ ise $h = \frac{A}{2M}$ seçimi $A \le \frac{A}{2}$ verir ve bu yanlıştır. $M = 0$ ise $A \le 0$ olur. Dolayısıyla $A = 0$ olur. İkinci ifadedeki aralıklar $[a, b]$'den bir ya da iki tek sayı kadar farklıdır, bu yüzden alanları eşittir.
 :::
 
-Veri için bunun anlamı şudur: bir yoğunluk eğrisi “küçüktür” mü yoksa “en çok” mu yazdığımızı umursamaz. Tura sayısı gibi sayımlar için bu önemlidir ve @sec:nor-data kısmında bu konuya geri döneriz.
+Veri için bunun anlamı şudur: bir yoğunluk eğrisi “küçüktür” mü yoksa “en çok” mu yazdığımız sonucu değiştirmez. Tura sayısı gibi sayımlar için bu önemlidir ve @sec:nor-data kısmında bu konuya geri döneriz.
 
 ## Bir yoğunluk eğrisinin ortancası
 
@@ -65,7 +65,7 @@ $x = c$ doğrusuna göre yansıma $(c - t, y)$ noktasını $(c + t, y)$ noktası
 :::
 
 ::: remark rem:nor-mean
-Bir yoğunluk eğrisinin ortalaması da vardır: eğrinin altındaki bölge düz bir metal levhadan kesilseydi dengede duracağı, $x$ eksenindeki noktadır. Kesin tanımı N1'de karşılaşacağınız analiz bilgisini gerektirir. Histogramı eğriyi yakından izleyen bir veri listesinde, listenin ortalaması eğrinin ortalamasına yakındır. Simetrik bir eğride denge noktası merkezdir, bu yüzden ortalama ile ortanca eşittir. Sağda uzun bir kuyruğu olan bir eğride, Bölüm 2'deki verilerde olduğu gibi, ortalama ortancanın sağında yer alır.
+Bu kitaptaki yoğunluk eğrilerinin çoğunun bir ortalaması da vardır: eğrinin altındaki bölge düz bir metal levhadan kesilseydi dengede duracağı, $x$ eksenindeki noktadır. Tam tanımı için N1'de göreceğiniz analiz bilgisi gerekir. Histogramı eğriyi yakından izleyen bir veri listesinde, listenin ortalaması eğrinin ortalamasına yakındır. Simetrik bir eğrinin ortalaması varsa denge noktası merkezdir, bu yüzden ortalama ile ortanca eşittir. Sağda uzun bir kuyruğu olan bir eğride, Bölüm 2'deki verilerde olduğu gibi, ortalama genellikle ortancanın sağında yer alır.
 :::
 
 ::: check chk:nor-density

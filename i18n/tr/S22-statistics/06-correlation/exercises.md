@@ -15,7 +15,7 @@ $(1, 2)$, $(2, 1)$, $(3, 4)$, $(4, 3)$ çiftlerinin korelasyon katsayısını z 
 :::
 
 ::: exercise exr:crr-five {level=1}
-Beş uydurma çift $(2, 9)$, $(4, 7)$, $(6, 8)$, $(8, 4)$, $(10, 2)$ olsun. $r$ değerini iki kez bulun: sapmalarla ve @prop:crr-formula önermesindeki ikinci formülle.
+Beş örnek çift $(2, 9)$, $(4, 7)$, $(6, 8)$, $(8, 4)$, $(10, 2)$ olsun. $r$ değerini iki kez bulun: sapmalarla ve @prop:crr-formula önermesindeki ikinci formülle.
 :::
 
 ::: exercise exr:crr-match {level=1}
@@ -23,7 +23,7 @@ Dört saçılım grafiğinin korelasyonları $-0.9$, 0, 0.3 ve 0.99'dur. Her de�
 :::
 
 ::: exercise exr:crr-units {level=1}
-Bir kasabadaki yetişkinler için santimetre cinsinden boy ile santimetre cinsinden kulaç uzunluğunun $r = 0.8$ olduğunu varsayın (uydurma bir sayı). Her durumda $r$ değerini bulun. (a) Boylar metre cinsinden, kulaç uzunlukları milimetre cinsinden. (b) Her kulaç uzunluğu yerine 200 cm eksi kulaç uzunluğu alınıyor. (c) Kulaç uzunluğu yatay eksende, boy düşey eksende.
+Bir kasabadaki yetişkinler için santimetre cinsinden boy ile santimetre cinsinden kulaç uzunluğunun $r = 0.8$ olduğunu varsayın (örnek bir değer). Her durumda $r$ değerini bulun. (a) Boylar metre cinsinden, kulaç uzunlukları milimetre cinsinden. (b) Her kulaç uzunluğu yerine 200 cm eksi kulaç uzunluğu alınıyor. (c) Kulaç uzunluğu yatay eksende, boy düşey eksende.
 :::
 
 ::: exercise exr:crr-true {level=1}
@@ -51,7 +51,7 @@ Bir saçılım grafiğinin noktalarının $x = \bar{x}$ düşey doğrusuna göre
 :::
 
 ::: exercise exr:crr-classes {level=2}
-Üç sınıfın ortalama okuma saatleri 2, 4 ve 6, ortalama puanları 55, 60 ve 68'dir (uydurma sayılar). Bu üç ortalama çiftinin korelasyonunu bulun. Bundan yola çıkarak öğrenciler için korelasyonun ne kadar güçlü olduğunu söyleyebilir misiniz?
+Üç sınıfın ortalama okuma saatleri 2, 4 ve 6, ortalama puanları 55, 60 ve 68'dir (örnek veri). Bu üç ortalama çiftinin korelasyonunu bulun. Bundan yola çıkarak öğrenciler için korelasyonun ne kadar güçlü olduğunu söyleyebilir misiniz?
 :::
 
 ::: exercise exr:crr-range {level=2}
@@ -59,7 +59,7 @@ Hesap makinesi kullanın. @fig:crr-opening içindeki günlerden yalnızca 29 der
 :::
 
 ::: exercise exr:crr-confound {level=2}
-Her uydurma korelasyon için bir karıştırıcı değişken söyleyin ve bunun korelasyona nasıl yol açabileceğini açıklayın. (a) Bir ülkenin kasabaları arasında kilise sayısı ve suç sayısı. (b) Çocuklar arasında el büyüklüğü ve bir yazım sınavındaki puan. (c) Bir yılın günleri arasında şemsiye satışları ve trafik kazası sayısı.
+Verilen her korelasyon için (gerçek veri değildir) bir karıştırıcı değişken söyleyin ve bunun korelasyona nasıl yol açabileceğini açıklayın. (a) Bir ülkenin kasabaları arasında kilise sayısı ve suç sayısı. (b) Çocuklar arasında el büyüklüğü ve bir yazım sınavındaki puan. (c) Bir yılın günleri arasında şemsiye satışları ve trafik kazası sayısı.
 :::
 
 ::: exercise exr:crr-mean-point {level=3}
@@ -80,7 +80,7 @@ Noktalarının hepsi yatay doğru olmayan bir eğri üzerinde bulunan, düşey b
 :::
 
 ::: exercise exr:crr-robinson {level=4 source=robinson1950}
-Robinson, @ex:crr-robinson örneğindeki nüfus sayımı verilerinde siyah olmak ile okuma bilmemek arasındaki korelasyonu da buldu. Bu korelasyon kişiler için 0.203, 48 eyalet için 0.773, 9 nüfus sayımı bölgesi için 0.946 idi [@robinson1950]. Gruplar büyüdükçe korelasyonun neden büyüdüğünü açıklayın. Bir ortalamanın, kendi grubunun içindeki yayılımı gizlediği düşüncesini kullanın.
+Robinson, @ex:crr-robinson örneğindeki nüfus sayımı verilerinde siyah olmak ile okuma yazma bilmemek arasındaki korelasyonu da buldu. Bu korelasyon kişiler için 0.203, 48 eyalet için 0.773, 9 nüfus sayımı bölgesi için 0.946 idi [@robinson1950]. Gruplar büyüdükçe korelasyonun neden büyüdüğünü açıklayın. Bir ortalamanın, kendi grubunun içindeki yayılımı gizlediği düşüncesini kullanın.
 :::
 
 ::: exercise exr:crr-quartet {level=4 source=anscombe1973}

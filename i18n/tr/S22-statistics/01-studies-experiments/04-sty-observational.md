@@ -11,7 +11,7 @@ Bir çalışma 1000 yetişkini on yıl boyunca izliyor. Her gün kahve içenler,
 ## İzlemek ve yapmak
 
 ::: definition def:sty-observational (Gözlemsel çalışma)
-Bir çalışma, bir uygulama gören denekleri (**deney grubu**) uygulama görmeyen deneklerle (**kontrol grubu**) karşılaştırır. Kimin hangi grupta olacağına denekler ya da araştırmacılar dışında bir şey karar veriyorsa bu çalışma bir **gözlemsel çalışma**dır. Araştırmacılar yalnızca gözlemler.
+Bir çalışma, bir uygulama gören denekleri (**deney grubu**) uygulama görmeyen deneklerle (**kontrol grubu**) karşılaştırır. Kimin hangi grupta olacağına araştırmacılar değil, deneklerin kendisi ya da başka bir etken karar veriyorsa bu çalışma bir **gözlemsel çalışma**dır. Araştırmacılar yalnızca gözlemler.
 :::
 
 Burada “uygulama”, etkisini bilmek istediğimiz herhangi bir durumdur: bir ilaç, bir beslenme düzeni ya da bir alışkanlık gibi. Bazı sorular yalnızca gözlemle incelenebilir: kimse insanları yirmi yıl sigara içmeye zorlayamaz. Gözlemsel çalışmalar, sigara içenlerin akciğer kanserinden içmeyenlere göre çok daha sık öldüğünü gösterdi [@freedman2007, Bölüm 2]. Bu çalışmalar güçlü bir ilişkiyi gösterebilir. Ama bir ilişki tek başına, hangisinin hangisine neden olduğunu ya da üçüncü bir şeyin ikisine birden neden olup olmadığını göstermez.
@@ -38,13 +38,13 @@ $$ \big(a q_1 + (1 - a) q_2\big) - \big(b q_1 + (1 - b) q_2\big) = (a - b) q_1 -
 Fark, $a = b$ olduğunda ya da $q_1 = q_2$ olduğunda 0'dır. Yani iki düzeyli bir değişken, karşılaştırmayı ancak iki grupta eşit değilse ve aynı zamanda oranı değiştiriyorsa karıştırır. Bunlar @def:sty-confounding tanımının iki koşuludur.
 
 ::: example ex:sty-coffee (Kahve ve sigara)
-Bu örnekteki sayılar uydurulmuştur. Kahve içen 500 kişinin %60'ı sigara içiyor; diğer 500 kişinin %20'si sigara içiyor. Her iki grupta da sigara içenlerin %12'si, içmeyenlerin %4'ü hastalığa yakalanıyor. Yani her düzeyin içinde kahvenin hiçbir farkı yok. @prop:sty-rate-mix önermesine göre grupların oranları şunlardır:
-$$ 0.6 \cdot 12\% + 0.4 \cdot 4\% = 8.8\% \quad\text{ve}\quad 0.2 \cdot 12\% + 0.8 \cdot 4\% = 5.6\% . $$
+Bu örnekteki sayılar gerçek veri değildir. Kahve içen 500 kişinin %60'ı sigara içiyor; diğer 500 kişinin %20'si sigara içiyor. Her iki grupta da sigara içenlerin %12'si, içmeyenlerin %4'ü hastalığa yakalanıyor. Yani her düzeyin içinde kahvenin hiçbir farkı yok. @prop:sty-rate-mix önermesine göre grupların oranları şunlardır:
+$$ 0.6 \cdot \%12 + 0.4 \cdot \%4 = \%8.8 \quad\text{ve}\quad 0.2 \cdot \%12 + 0.8 \cdot \%4 = \%5.6 . $$
 Bu, kahve içenlerden 44 hasta, ötekilerden 28 hasta demektir. Fark $(0.6 - 0.2)(\%12 - \%4) = 3.2$ yüzde puandır ve yalnızca sigaradan gelir. @fig:sty-confound iki grubu gösteriyor.
 :::
 
 ::: figure fig:sty-confound {fig=s22-sty-confound width=1}
-Hastalığın yüzde olarak oranları, uydurma verilerle. Her sütunun genişliği, gruptaki sigara içenlerin ya da içmeyenlerin payıdır. Yüksekliği ise o kısımdaki orandır. Kesikli çizgi bütün grubun oranıdır.
+Hastalığın yüzde olarak oranları, örnek verilerle. Her sütunun genişliği, gruptaki sigara içenlerin ya da içmeyenlerin payıdır. Yüksekliği ise o kısımdaki orandır. Kesikli çizgi bütün grubun oranıdır.
 :::
 
 Bu örnekte karıştırıcı değişken bilindiği için sigara içenleri sigara içenlerle, içmeyenleri içmeyenlerle karşılaştırabiliriz. İyi gözlemsel çalışmalar, akıllarına gelen her karıştırıcı değişken için bunu yapar. Ama bir çalışma, hepsini düşündüğünden asla emin olamaz. Bilinmeyen bir değişken yine de gruplar arasında farklı olabilir.

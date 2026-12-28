@@ -51,7 +51,7 @@ Liste ortalaması $\bar{x}$, standart sapması $\sigma$ olan bir normal listeye 
 :::
 
 ::: pitfall pit:zsc-small-lists (Kısa listeler sallanır)
-Normal bir evrenden gelen 10 ya da 20 değerlik bir liste tam olarak bir doğru üzerinde durmaz. En çok uçları sallanır, çünkü onları birkaç değer belirler. Bir uçtaki tek bir nokta yüzünden normallikten vazgeçmeyin. @fig:zsc-qq (b) içindeki gibi, birçok noktadan geçen belirgin bir eğilme arayın.
+Normal bir evrenden gelen 10 ya da 20 değerlik bir liste tam olarak bir doğru üzerinde durmaz. En çok uçları değişir, çünkü onları birkaç değer belirler. Bir uçtaki tek bir nokta yüzünden normallikten vazgeçmeyin. @fig:zsc-qq (b) içindeki gibi, birçok noktadan geçen belirgin bir eğilme arayın.
 :::
 
 ::: check chk:zsc-checking

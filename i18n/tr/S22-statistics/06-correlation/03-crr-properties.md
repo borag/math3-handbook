@@ -11,7 +11,7 @@ reviewed_by: ""
 ## r'nin değer aralığı
 
 ::: theorem thm:crr-range (r, -1 ile 1 arasındadır)
-$\sigma_x > 0$ ve $\sigma_y > 0$ olan çiftler için şu eşitsizlik vardır:
+$\sigma_x > 0$ ve $\sigma_y > 0$ olan çiftler için şu eşitsizlik geçerlidir:
 $$ -1 \le r \le 1 . $$
 :::
 
@@ -22,7 +22,7 @@ $r$'nin tanımına göre $\sum u_i v_i = nr$ olur.
 
 Kareler toplamı hiçbir zaman negatif olmaz. Kareleri açalım ve @prop:sig-add ile @prop:sig-factor kullanalım:
 $$ 0 \le \sum_{i=1}^{n} (u_i + v_i)^2 = \sum u_i^2 + 2\sum u_i v_i + \sum v_i^2 = n + 2nr + n = 2n(1 + r) . $$
-Buradan $1 + r \ge 0$ yani $r \ge -1$ bulunur. Aynı biçimde şu eşitsizlik vardır:
+Buradan $1 + r \ge 0$ yani $r \ge -1$ bulunur. Aynı biçimde şu eşitsizlik geçerlidir:
 $$ 0 \le \sum_{i=1}^{n} (u_i - v_i)^2 = n - 2nr + n = 2n(1 - r) , $$
 bu yüzden $r \le 1$ olur.
 :::
@@ -39,7 +39,7 @@ bu yüzden $r \le 1$ olur.
 :::
 
 ::: proof
-1. $r = 1$ olsun. @thm:crr-range teoreminin ispatı gereğince $\sum (u_i - v_i)^2 = 2n(1 - r) = 0$ olur. Kareler toplamı ancak her kare 0 olduğunda 0'dır, bu yüzden her $i$ için $v_i = u_i$ olur. Yani şu eşitlikler vardır:
+1. $r = 1$ olsun. @thm:crr-range teoreminin ispatı gereğince $\sum (u_i - v_i)^2 = 2n(1 - r) = 0$ olur. Kareler toplamı ancak her kare 0 olduğunda 0'dır, bu yüzden her $i$ için $v_i = u_i$ olur. Yani şu eşitlikler geçerlidir:
 $$ \frac{y_i - \bar{y}}{\sigma_y} = \frac{x_i - \bar{x}}{\sigma_x} , \qquad y_i = \bar{y} + \frac{\sigma_y}{\sigma_x} (x_i - \bar{x}) . $$
 Böylece her $(x_i, y_i)$ noktası, pozitif eğimi $\frac{\sigma_y}{\sigma_x}$ olan $y = \bar{y} + \frac{\sigma_y}{\sigma_x}(x - \bar{x})$ doğrusu üzerindedir.
 

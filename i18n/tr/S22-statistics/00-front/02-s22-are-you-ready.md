@@ -12,7 +12,7 @@ Bu kitap S13'teki veri gösterimlerini ve özetlerini, S20'deki $\Sigma$ işaret
 
 1. 3, 8, 1, 9, 4, 7 verisinin ortalamasını ve ortancasını bulun.
 2. 2, 4, 5, 7, 8, 10, 12, 15 verisinin alt çeyreğini, üst çeyreğini ve çeyrekler açıklığını bulun.
-3. Küçük bir firmadaki maaşların ortalaması 52, ortancası 41'dir (bin olarak). Dağılımın sağa mı, sola mı çarpık olması daha olasıdır? Bir gerekçe verin.
+3. Küçük bir firmadaki maaşların ortalaması 52 bin lira, ortancası 41 bin liradır. Dağılımın sağa mı, sola mı çarpık olması daha olasıdır? Bir gerekçe verin.
 4. Bir okul, 800 öğrencisinin okula nasıl geldiğini öğrenmek istiyor. Satranç kulübündeki 30 öğrenciye soruyor. Bu örneklemin neden yanlış bir tablo çizebileceğine iki gerekçe yazın.
 5. $\sum_{i=1}^{4} (2i - 1)$ ve $\sum_{i=1}^{3} i^2$ değerlerini hesaplayın.
 6. $(2, 5)$ ve $(6, 13)$ noktalarından geçen doğrunun eğimini bulun ve denklemini yazın.
@@ -23,7 +23,7 @@ Bu kitap S13'teki veri gösterimlerini ve özetlerini, S20'deki $\Sigma$ işaret
 11. İki hilesiz zar atılıyor. Toplamın 7 olma olasılığını bulun.
 12. 10 kitaptan 3 kitabı kaç yolla seçebilirsiniz?
 13. 200 kişilik bir grupta 50 kişi sigara içiyor. Sigara içenlerin 15'inde öksürük var, içmeyenlerin de 15'inde öksürük var. Bir kişi sigara içiyorsa öksürüğü olma olasılığını bulun. Sonra bir kişinin öksürüğü varsa sigara içme olasılığını bulun.
-14. Bir oyun 0.2 olasılıkla 10 ödüyor, aksi hâlde hiçbir şey ödemiyor. Ödemenin beklenen değerini bulun.
+14. Bir oyun 0.2 olasılıkla 10 lira ödüyor, aksi hâlde hiçbir şey ödemiyor. Ödemenin beklenen değerini bulun.
 15. Hilesiz bir madenî para 4 kez atılıyor. Tam 2 kez tura gelme olasılığını bulun. Para 100 kez atılırsa beklenen tura sayısı kaçtır?
 
 ## Cevaplar
@@ -41,5 +41,5 @@ Bu kitap S13'teki veri gösterimlerini ve özetlerini, S20'deki $\Sigma$ işaret
 11. Eş olasılıklı 36 çıktı vardır ve bunların 6'sında toplam 7'dir: $(1, 6), (2, 5), \ldots, (6, 1)$. Olasılık $\frac{6}{36} = \frac{1}{6}$'dir. S21, Bölüm 7'ye bakın.
 12. $\binom{10}{3} = \frac{10 \cdot 9 \cdot 8}{3 \cdot 2 \cdot 1} = 120$. S21, Bölüm 3'e bakın.
 13. $\frac{15}{50} = 0.3$. Toplamda $15 + 15 = 30$ kişinin öksürüğü vardır ve bunların 15'i sigara içer, bu yüzden ikinci olasılık $\frac{15}{30} = 0.5$'tir. İki olasılık farklıdır. S21, Bölüm 8'e bakın.
-14. $10 \cdot 0.2 + 0 \cdot 0.8 = 2$. S21, Bölüm 11'e bakın.
+14. $10 \cdot 0.2 + 0 \cdot 0.8 = 2$ lira. S21, Bölüm 11'e bakın.
 15. $\binom{4}{2}\left(\frac{1}{2}\right)^4 = \frac{6}{16} = \frac{3}{8}$. 100 atışta beklenen tura sayısı $100 \cdot \frac{1}{2} = 50$'dir. S21, Bölüm 12'ye bakın.

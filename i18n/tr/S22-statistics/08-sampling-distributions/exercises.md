@@ -87,7 +87,7 @@ $p$ sayısının her değeri için $\operatorname{SE}(\hat{p}) \le 0.01$ olması
 :::
 
 ::: exercise exr:sdi-de-moivre {level=4 source=demoivre1756}
-Hilesiz bir para 3600 kez atılıyor. (a) Tura sayısının beklenen değerini ve standart sapmasını bulun. (b) Tura sayısının 1770'ten 1830'a kadar olması olasılığını bulmak için normal eğriyi kullanın. (c) Bir bilgisayarla kesin binom olasılığını bulun ve karşılaştırın.
+Hilesiz bir para 3600 kez atılıyor. (a) Tura sayısının beklenen değerini ve standart sapmasını bulun. (b) Tura sayısının 1770'ten 1830'a kadar olması olasılığını bulmak için normal eğriyi kullanın. (c) Bir bilgisayarla tam binom olasılığını bulun ve karşılaştırın.
 :::
 
 ::: exercise exr:sdi-without {level=4 source=freedman2007}

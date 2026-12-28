@@ -36,11 +36,11 @@ Rastgele bölgelerde aşılanan 200 745 çocuktan 57'si, plasebo verilen 201 229
 $$ \frac{57}{200745} \cdot 100000 \approx 28 \quad\text{ve}\quad \frac{142}{201229} \cdot 100000 \approx 71 . $$
 Aşı, oranı yarısının da altına indirdi. Bölüm 10, 200 000 kişilik gruplar arasındaki bu büyüklükte bir farkın şansın işi olamayacak kadar büyük olduğunu gösterir.
 
-Şimdi onayı olmayan çocuklara bakın. Her iki tasarımda da bu çocukların oranı, ailesi onay veren çocuklardan düşüktü: rastgele bölgelerde 46'ya karşı 71. Gönüllü olan aileler daha eğitimli ve daha varlıklı olma eğilimindeydi [@meier1972]. Böyle ailelerin çocukları çocuk felcine daha çok yakalanıyordu. Freedman ve ortak yazarları bunu hijyenle açıklar: temiz olmayan evlerdeki çocuklar virüsle çoğu zaman erken yaşta, annelerinden gelen antikorlar onları hâlâ korurken karşılaşır [@freedman2007, Bölüm 1]. Yani onay bir karıştırıcı değişkendir.
+Şimdi onayı olmayan çocuklara bakın. Rastgele bölgelerde bu çocukların oranı, ailesi onay veren ama aşı olmayan çocukların oranından düşüktü: 71'e karşı 46. Gönüllü olan aileler daha eğitimli ve daha varlıklı olma eğilimindeydi [@meier1972]. Böyle ailelerin çocukları çocuk felcine daha çok yakalanıyordu. Freedman ve ortak yazarları bunu hijyenle açıklar: temiz olmayan evlerdeki çocuklar virüsle çoğu zaman erken yaşta, annelerinden gelen antikorlar onları hâlâ korurken karşılaşır [@freedman2007, Bölüm 1]. Yani onay bir karıştırıcı değişkendir.
 
 Gözlenen kontrollü tasarım, hepsinin onayı olan aşılı çocukları, onaylı ve onaysız bütün birinci ve üçüncü sınıf çocuklarıyla karşılaştırır. Kontrol grubu oranı yüksek çocukların ve oranı düşük çocukların karışımıdır, bu yüzden grubun oranı (54) fazla düşüktür. Tasarım aşıyı olduğundan daha zayıf gösterir: 25'e karşı 54. Rastgele tasarım ise 28'e karşı 71 verir. Sınıflar yaş bakımından da farklıdır ve doktorlar hangi çocukların ikinci sınıfta olduğunu biliyordu.
 
-## Şans neden adildir
+## Rastgele atama neden iki grubu dengeler
 
 Araştırmacılar grupları neden kendileri seçip birbirine benzetmez? Yaş gibi bildikleri değişkenleri dengeleyebilirler. Ama bilmediklerini dengeleyemezler ve kendi seçimleri, fark etmeden, bir grubu kayırabilir. Şans yöntemi, bilinen ve bilinmeyen bütün değişkenleri ortalamada aynı anda dengeler. Sıradaki önerme bunu kesinleştirir.
 
@@ -52,7 +52,7 @@ $2m$ denek var ve bunlardan $k$ tanesi belli bir özelliği taşıyor. $m$ dene�
 Özelliği taşıyan denekleri 1'den $k$'ye kadar numaralandırın. $i$ numaralı denek deney grubundaysa $X_i = 1$, değilse $X_i = 0$ olsun. $n = m$ ve $N = 2m$ alınırsa, @prop:sty-srs-chance gereğince $i$ numaralı denek deney grubunda $\frac{m}{2m} = \frac12$ olasılıkla bulunur. Yani $X_i$'nin beklenen değeri $1 \cdot \frac12 + 0 \cdot \frac12 = \frac12$'dir. Deney grubunda özelliği taşıyan deneklerin sayısı $X_1 + \cdots + X_k$'dir. Beklenen değerin doğrusallığına göre bunun beklenen değeri $\frac12 + \cdots + \frac12 = \frac{k}{2}$'dir. Özelliği taşıyan diğer denekler kontrol grubundadır, bu yüzden orada beklenen sayı $k - \frac{k}{2} = \frac{k}{2}$'dir.
 :::
 
-Önerme her özellik için aynı anda geçerlidir, henüz kimsenin keşfetmediği bir gen için de. Tek bir deneyde iki grup tam olarak eşit olmaz, ama büyük gruplarda şansa bağlı farklar küçüktür ve Bölüm 10 bunları ölçer. Yani iki grup yanıtta şansın açıklayabileceğinden çok daha fazla farklılaşıyorsa geriye kalan tek neden uygulamadır. Rastgele kontrollü bir deneyin neden-sonuç ilişkisini gösterebilmesinin, gözlemsel bir çalışmanın gösterememesinin sebebi budur.
+Önerme her özellik için aynı anda geçerlidir, henüz kimsenin keşfetmediği bir gen için de. Tek bir deneyde iki grup tam olarak eşit olmaz, ama büyük gruplarda şansa bağlı farklar küçüktür ve Bölüm 10 bunları ölçer. Yani iki grup yanıtta şansın açıklayabileceğinden çok daha fazla farklılaşıyorsa geriye kalan tek neden uygulamadır. Rastgele kontrollü bir deneyin neden-sonuç ilişkisini gösterebilmesinin, tek bir gözlemsel çalışmanın ise buna yetmemesinin sebebi budur.
 
 ::: pitfall pit:sty-volunteers (Gönüllüler bir kontrol grubu değildir)
 Bir uygulamayı seçenlerle seçmeyenleri karşılaştırmak, uygulamayı araştırmacılar verse bile, gözlemsel bir çalışmadır. Çocuk felci denemesinde onayı olmayan çocukların oranı plasebo grubundan düşüktü. Aşılı çocukları onlarla karşılaştıran bir çalışma aşıyı olduğundan az değerlendirirdi. Gönüllüler arasında rastgele atama yapın ve yalnızca gönüllüleri karşılaştırın.

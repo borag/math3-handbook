@@ -37,7 +37,7 @@ $f$, ortalaması $\mu$ ve standart sapması $\sigma$ olan normal eğri olsun. O 
 @fig:nor-moves iki sayının etkisini gösteriyor. $\mu$'nün değişmesi eğriyi sola ya da sağa öteler ve biçimini değiştirmez. Daha büyük bir $\sigma$, eğriyi $\sigma$ çarpanı kadar genişletir ve aynı çarpan kadar alçaltır, böylece alan 1 olarak kalır.
 
 ::: figure fig:nor-moves {fig=s22-nor-moves width=0.95}
-Üç normal eğri. Kesik çizgili eğri standart normal eğridir. $\mu = 3$ ve $\sigma = 1$ olan eğri, aynı eğrinin 3 birim sağa ötelenmiş hâlidir. $\mu = 0$ ve $\sigma = 2$ olan eğri iki kat daha geniş ve yarı yüksekliktedir.
+Üç normal eğri. Kesik çizgili eğri standart normal eğridir. $\mu = 3$ ve $\sigma = 1$ olan eğri, aynı eğrinin 3 birim sağa ötelenmiş hâlidir. $\mu = 0$ ve $\sigma = 2$ olan eğrinin genişliği iki katı, yüksekliği yarısıdır.
 :::
 
 ## Alanlar standart eğriden
@@ -45,7 +45,7 @@ $f$, ortalaması $\mu$ ve standart sapması $\sigma$ olan normal eğri olsun. O 
 @thm:nor-any teoreminin 3. maddesi, bir normal dağılımla ilgili her sorunun aracıdır. Bir oran bulmak için her $x$ değerini $z = \frac{x - \mu}{\sigma}$ sayısına çevirin. Bu, $x$'ten ortalamaya kaç standart sapma olduğunu verir. Sonra $\Phi$'yi ve @prop:nor-rules kurallarını kullanın.
 
 ::: example ex:nor-rice (Pirinç torbaları)
-Bir makine pirinç torbalarını dolduruyor. Torbaların kütleleri, ortalaması 1000 g ve standart sapması 8 g olan bir normal eğriyi izliyor. Bu sayılar uydurulmuştur.
+Bir makine pirinç torbalarını dolduruyor. Torbaların kütleleri, ortalaması 1000 g ve standart sapması 8 g olan bir normal eğriyi izliyor. Bu sayılar gerçek değildir, örnek için seçilmiştir.
 
 (a) Torbaların hangi oranı 990 g'dan azdır? Burada $z = \frac{990 - 1000}{8} = -1.25$ ve $\Phi(-1.25) = 1 - \Phi(1.25) = 1 - 0.8944 = 0.1056$'dır. Torbaların yaklaşık %10.6'sı 990 g'ın altındadır.
 
@@ -71,11 +71,11 @@ Yuvarlak sayılarla bu, **68-95-99.7 kuralı**dır: bir normal dağılımın yak
 :::
 
 ::: example ex:nor-rule-rice (Pirinç için kural)
-@ex:nor-rice örneğindeki torbaların yaklaşık %68'inin kütlesi 992 g ile 1008 g arasındadır, yaklaşık %95'inin kütlesi ise 984 g ile 1016 g arasındadır. Kalan %5 dışarıda kalır ve simetri gereği yarısı her yandadır, bu yüzden torbaların yaklaşık %2.5'i 1016 g'dan fazladır. @ex:nor-rice örneğinin (c) şıkkı %2.3 verdi, çünkü %95, 0.9545'in yuvarlanmış değeridir.
+@ex:nor-rice örneğindeki torbaların yaklaşık %68'inin kütlesi 992 g ile 1008 g arasındadır, yaklaşık %95'inin kütlesi ise 984 g ile 1016 g arasındadır. Kalan %5 dışarıda kalır ve simetri gereği yarısı her yandadır, bu yüzden torbaların yaklaşık %2.5'i 1016 g'dan fazladır. @ex:nor-rice örneğinin (c) maddesi %2.3 verdi, çünkü %95, 0.9545'in yuvarlanmış değeridir.
 :::
 
 ::: pitfall pit:nor-ninety-five (İki mi, 1.96 mı)
-Kural “2 standart sapma içinde yaklaşık %95” der. 2 standart sapma içindeki kesin oran 0.9545'tir. Tam olarak %95 veren standart sapma sayısı 1.96'dır, çünkü $2\Phi(1.96) - 1 = 0.95$'tir. Hızlı bir tahmin için 2'yi kullanın. Bölüm 9'daki güven aralıkları için 1.96'yı kullanın.
+Kural “2 standart sapma içinde yaklaşık %95” der. 2 standart sapma içindeki tam oran 0.9545'tir. Tam olarak %95 veren standart sapma sayısı 1.96'dır, çünkü $2\Phi(1.96) - 1 = 0.95$'tir. Hızlı bir tahmin için 2'yi kullanın. Bölüm 9'daki güven aralıkları için 1.96'yı kullanın.
 :::
 
 ::: check chk:nor-any

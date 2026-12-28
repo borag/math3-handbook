@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir anket 1000 kişiye bir soru soruyor ve bunların 520'si evet diyor. Sonra bir haber, bütün seçmenlerin %52'sinin aynı fikirde olduğunu söylüyor. Oysa anketçi milyonlarca kişiye değil, 1000 kişiye sordu. Başka 1000 kişiyle yapılan ikinci bir anket farklı bir sayı verirdi, belki %49 ya da %54. Bir anketin verdiği sayı gerçek değerden ne kadar uzak olabilir? Anket adil miydi, yoksa yalnızca ulaşılması kolay kişilere mi sordu? İstatistik, bu tür sorulara cevap veren matematik dalıdır. Bir veri kümesinin ne söylediğini, şansa bağlı olarak ne kadar değişebileceğini ve bir iddiadan ne kadar emin olabileceğinizi anlatır.
+Bir anket 1000 kişiye bir soru soruyor ve bunların 520'si evet diyor. Sonra bir haber, bütün seçmenlerin %52'sinin aynı fikirde olduğunu söylüyor. Oysa anketçi milyonlarca kişiye değil, 1000 kişiye sordu. Başka 1000 kişiyle yapılan ikinci bir anket farklı bir sayı verirdi, belki %49 ya da %54. Bir anketin verdiği sayı gerçek değerden ne kadar uzak olabilir? Örneklem yanlı mıydı, yoksa evreni temsil ediyor muydu? İstatistik, bu tür sorulara cevap veren matematik dalıdır. Bir veri kümesinin ne söylediğini, şansa bağlı olarak ne kadar değişebileceğini ve bir iddiadan ne kadar emin olabileceğinizi anlatır.
 
 S13'te veriyi nokta grafikleri, histogramlar ve kutu grafikleriyle çizdiniz, ortalama, ortanca ve çeyreklerle betimlediniz. S21'de olasılıkları hesapladınız ve binom dağılımıyla tanıştınız. Bu kitap ikisini birleştirir. Bir örneklem rastgele bir sürecin sonucudur, bu yüzden olasılık kuralları, örneklemin sayılarının bütün evrenin sayılarından ne kadar uzaklaşabileceğini söyler.
 
@@ -43,15 +43,15 @@ Her bölümün parçaları aynıdır.
 
 Bu kitaptaki her önermenin bir ispatı vardır; metnin adını verdiği dört istisna dışında. Normal eğrinin formülü, altındaki alanın 1 olması ve Bölüm 8'in merkezî limit teoremi, analiz ve P1'in olasılık bilgisini gerektirir. Dördüncüsü, küçük örneklemler için Bölüm 9'daki t dağılımıdır; onu P2 türetir. Bu kitap bu gerçekleri ifade eder, sayılarla ve resimlerle kontrol eder ve kullanır. Diğer bütün önermeler, S20'deki toplamların cebiriyle ve S21'in olasılık bilgisiyle ispatlanır. Örneğin Bölüm 7, S15'teki gibi tam kareye tamamlama ile en iyi doğruyu bulur ve analiz gerektirmez.
 
-İstatistiğin hesapları uzundur ama basittir. Her adımı görmek için küçük örnekleri elle yapın. Gerçek veri için istatistik kipi olan bir hesap makinesi ya da bir elektronik tablo kullanın. Elektronik tablo simülasyon için de iyidir: bir saniyede bin rastgele örneklem çekebilir ve Bölüm 8 sizden bunu yapmanızı ister.
+İstatistiğin hesapları uzundur ama basittir. Her adımı görmek için küçük örnekleri elle yapın. Gerçek veri için istatistik kipi olan bir hesap makinesi ya da bir hesap tablosu kullanın. Hesap tablosu simülasyon için de iyidir: bir saniyede bin rastgele örneklem çekebilir ve Bölüm 8 sizden bunu yapmanızı ister.
 
 ## Elinizin altında neler olmalı
 
 - Kâğıt, kurşun kalem, cetvel ve kareli kâğıt.
-- İstatistik kipi olan bilimsel bir hesap makinesi ya da bir bilgisayarda elektronik tablo programı.
+- İstatistik kipi olan bilimsel bir hesap makinesi ya da bir bilgisayarda hesap tablosu programı.
 - Bölüm 1 ve 8'deki deneyler için birkaç madenî para ve zar.
 
-Standart sapma için iki hesap makinesi düğmesi çoğu kez yan yana bulunur: biri $n$ böleniyle, biri $n - 1$ böleniyle çalışır. Bölüm 3 farkı açıklar. O bölümden önce makinenizi 1, 2, 3 listesiyle deneyin: bir düğme yaklaşık 0.816, öbürü 1 verir.
+Standart sapma için iki hesap makinesi tuşu çoğu kez yan yana bulunur: biri $n$ böleniyle, biri $n - 1$ böleniyle çalışır. Bölüm 3 farkı açıklar. O bölümden önce makinenizi 1, 2, 3 listesiyle deneyin: bir tuş yaklaşık 0.816, öbürü 1 verir.
 
 ## Başlamadan önce
 

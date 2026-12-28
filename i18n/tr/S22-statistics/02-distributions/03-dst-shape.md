@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir histogram bir biçim gösterir ve biz bu biçimi sözcüklerle anlatırız. S13'te, resmi kendi ayna görüntüsü olan veriye [[symmetric-data|simetrik]], bir yanında uzun bir kuyruk bulunan veriye ise [[skewed-data|çarpık]] dedik (@def:dph-symmetric). Geri kalanlardan uzak bir değer olan [[outlier|aykırı değer]] ile de tanıştık. Gerçek verilerin biçimleri nadiren kusursuzdur, bu yüzden bu sözcükler her sütunu değil ana örüntüyü anlatır.
+Bir histogram bir biçim gösterir ve biz bu biçimi sözcüklerle anlatırız. S13'te, sağ ve sol yarısı birbirinin simetriği olan veriye [[symmetric-data|simetrik]], bir yanında uzun bir kuyruk bulunan veriye ise [[skewed-data|çarpık]] dedik (@def:dph-symmetric). Geri kalanlardan uzak bir değer olan [[outlier|aykırı değer]] ile de tanıştık. Gerçek verilerin biçimleri nadiren kusursuzdur, bu yüzden bu sözcükler her sütunu değil ana örüntüyü anlatır.
 
 ## Tepeler ve kuyruklar
 
@@ -19,7 +19,7 @@ Histogramında tek bir belirgin tepe bulunan dağılıma **tek tepeli**, aralar�
 “Belirgin” sözcüğü önemlidir. Dar gruplu bir histogramda, şanstan gelen birçok küçük iniş çıkış olur. Biz yalnızca grupları biraz değiştirdiğimizde de kalan tepeleri sayarız. @fig:dst-shapes üç yaygın biçimi gösteriyor. Önceki kısımdaki ozon verisi tek tepelidir ve sağa çarpıktır. Gayzerin bekleme süreleri ise iki tepelidir.
 
 ::: figure fig:dst-shapes {fig=s22-dst-shapes width=1}
-Uydurma verilerle üç biçim. (a) Tek tepeli ve simetrik. (b) Tek tepeli ve sağa çarpık, uzun bir sağ kuyruğu var. (c) İki tepeli.
+Örnek verilerle üç biçim. (a) Tek tepeli ve simetrik. (b) Tek tepeli ve sağa çarpık, uzun bir sağ kuyruğu var. (c) İki tepeli.
 :::
 
 Bir dağılımı anlatırken dört şeyi adlandırırız. Birincisi merkez: tipik bir değer. İkincisi yayılım: değerlerin merkezden ne kadar uzakta olduğu. Üçüncüsü biçim: tepeler, simetri ya da çarpıklık ve kuyruklar. Dördüncüsü aykırı değerler ve varsa boşluklar. Bu bölüm merkezi ele alır, Bölüm 3 yayılımı ele alır.

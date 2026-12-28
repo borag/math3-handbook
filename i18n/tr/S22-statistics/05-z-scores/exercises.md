@@ -17,7 +17,7 @@ Bir listenin ortalaması 40, standart sapması 5'tir.
 :::
 
 ::: exercise exr:zsc-iq-style {level=1}
-Büyük bir testin puanları, ortalaması 100 ve standart sapması 15 olan bir normal eğriyi izliyor (uydurma sayılar). Puanların yüzde kaçı (a) 85'in altındadır, (b) 130'un üstündedir, (c) 85 ile 115 arasındadır?
+Büyük bir testin puanları, ortalaması 100 ve standart sapması 15 olan bir normal eğriyi izliyor (örnek veri). Puanların yüzde kaçı (a) 85'in altındadır, (b) 130'un üstündedir, (c) 85 ile 115 arasındadır?
 :::
 
 ::: exercise exr:zsc-rank {level=1}
@@ -33,11 +33,11 @@ Bir grubun boylarının ortalaması 165 cm, standart sapması 8 cm'dir. Bir inç
 :::
 
 ::: exercise exr:zsc-saved {level=2}
-Öğrenciler bir görev için ortalama 20 dakikaya ihtiyaç duyar; standart sapma 4 dakikadır. Süre sınırı 30 dakikadır ve her öğrencinin kazandığı süre $y = 30 - x$ ile bulunur. (a) Kazanılan sürelerin ortalamasını ve standart sapmasını bulun. (b) Bir öğrenci 26 dakikaya ihtiyaç duyuyor. Gereken sürenin ve kazanılan sürenin z puanını bulun.
+Bir görev, öğrencilerin ortalama 20 dakikasını alır; standart sapma 4 dakikadır. Süre sınırı 30 dakikadır ve her öğrencinin kazandığı süre $y = 30 - x$ ile bulunur. (a) Kazanılan sürelerin ortalamasını ve standart sapmasını bulun. (b) Bir öğrenci görevi 26 dakikada bitiriyor. Harcanan sürenin ve kazanılan sürenin z puanını bulun.
 :::
 
 ::: exercise exr:zsc-sprint {level=2}
-Bir okul spor gününde Hoa 100 metreyi 12.1 saniyede koşuyor. Bu dalda ortalama 12.9 saniye, standart sapma 0.4 saniyedir. Hoa uzun atlamada da 5.9 m atlıyor. Bu dalda ortalama 5.2 m, standart sapma 0.35 m'dir. Diğerleriyle karşılaştırıldığında Hoa hangi dalda daha başarılıdır? Bütün sayılar uydurulmuştur.
+Bir okul spor gününde Hoa 100 metreyi 12.1 saniyede koşuyor. Bu dalda ortalama 12.9 saniye, standart sapma 0.4 saniyedir. Hoa uzun atlamada da 5.9 m atlıyor. Bu dalda ortalama 5.2 m, standart sapma 0.35 m'dir. Diğerleriyle karşılaştırıldığında Hoa hangi dalda daha başarılıdır? Bu sayılar gerçek değildir, örnek için seçilmiştir.
 :::
 
 ::: exercise exr:zsc-eggs {level=2}
@@ -90,7 +90,7 @@ McAlister, normal eğrinin çeyreklerine “higher quartile” ve “lower quart
 
 ## Konuşalım
 
-1. “Canan puanların %80'ini aldı” ile “Canan 80. yüzdelikte” arasındaki farkı bir arkadaşınıza açıklayın. İkisinin de farklı öğrenciler için doğru olduğu bir test uydurun.
+1. “Canan puanların %80'ini aldı” ile “Canan 80. yüzdelikte” arasındaki farkı bir arkadaşınıza açıklayın. İkisinin de farklı öğrenciler için doğru olduğu bir test örneği bulun.
 2. z puanının neden birimi yoktur? Bir sürat koşusuyla bir uzun atlamayı karşılaştırırken bu neden işe yarar?
 3. Bir gazete, bir şehirdeki öğrencilerin yarısının ortalamanın altında olduğunu yazıyor. Bu ne zaman doğrudur? Cevabınızda ortalama, ortanca ve z puanı sözcüklerini kullanın.
 4. Proje. En az 30 değerli gerçek bir liste bulun, örneğin sınıfınızın boyları ya da ücretsiz OpenIntro kitabındaki bir veri kümesi [@diez2019]. Ortalamayı, standart sapmayı, ortancayı ve çeyrekleri bulun. Listenin normale yakın olup olmadığına karar vermek için çeyrekler testini ve bir normal yüzdelik grafiğini kullanın.

@@ -13,35 +13,35 @@ reviewed_by: ""
 $p = 0.4$ olan bir evrenden 100 büyüklüğünde 50 örneklem simüle ediyoruz ve her örneklemin %95'lik aralığını hesaplıyoruz. @fig:cfi-fifty içindeki resim sonucu gösteriyor. Bu simülasyonda 48 aralık $p = 0.4$ değerini içeriyor, 2 aralık ise onu ıskalıyor. Iskalayan iki örneklem $\hat{p} = 0.25$ ve $\hat{p} = 0.51$ verdi.
 
 ::: figure fig:cfi-fifty {fig=s22-cfi-fifty width=1}
-Elli tane %95'lik güven aralığı. Her biri, $p = 0.4$ olan bir evrenden simüle edilmiş 100 büyüklüğünde bir örneklemden elde edildi. Kesikli çizgi $p$ değeridir. Kırk sekiz aralık bu çizgiyi keser. Siyah iki aralık onu ıskalar.
+Elli tane %95'lik güven aralığı. Her biri, $p = 0.4$ olan bir evrenden simüle edilmiş 100 büyüklüğünde bir örneklemden elde edildi. Kesikli çizgi $p$ değeridir. Kırk sekiz aralık bu çizgiyi keser. Siyah iki aralık onu kesmez.
 :::
 
-50 aralıktaki ıskalama sayısı da rastgeledir. Her aralık yaklaşık 0.05 olasılıkla ıskalar, bu yüzden 50 aralıktan ortalama 2.5 tanesi ıskalar. Simülasyon bir daha çalıştırılınca 0, 2, 4 ya da 6 ıskalama çıkabilir. Binlerce aralıkta, $p$ değerini içeren aralıkların oranı, Kısım 2'deki tam değer olan 0.948'e yaklaşır.
+50 aralıktan kaçının $p$'yi içermediği de rastgeledir. Her aralık yaklaşık 0.05 olasılıkla $p$'yi içermez, bu yüzden 50 aralıktan ortalama 2.5 tanesi $p$'yi içermez. Simülasyon bir daha çalıştırılınca bu sayı 0, 2, 4 ya da 6 çıkabilir. Binlerce aralıkta, $p$ değerini içeren aralıkların oranı, Kısım 2'deki tam değer olan 0.948'e yaklaşır.
 
 Bu simülasyonu, Bölüm 8'deki gibi bir hesap tablosuyla çalıştırabilirsiniz.
 
-1. A1 ile CV1 arasındaki hücrelere `=IF(RAND()<0.4,1,0)` yazın. Bunlar 100 çekiliştir.
-2. CW1 hücresine $\hat{p}$ için `=AVERAGE(A1:CV1)` yazın. CX1 hücresine hata payı için `=1.96*SQRT(CW1*(1-CW1)/100)` yazın.
-3. CY1 hücresine `=IF(ABS(CW1-0.4)<=CX1,1,0)` yazın. Aralık 0.4 değerini içeriyorsa sonuç 1 olur.
+1. A1 ile CV1 arasındaki hücrelere `=EĞER(S_SAYI_ÜRET()<0,4;1;0)` yazın. Bunlar 100 çekiliştir.
+2. CW1 hücresine $\hat{p}$ için `=ORTALAMA(A1:CV1)` yazın. CX1 hücresine hata payı için `=1,96*KAREKÖK(CW1*(1-CW1)/100)` yazın.
+3. CY1 hücresine `=EĞER(MUTLAK(CW1-0,4)<=CX1;1;0)` yazın. Aralık 0.4 değerini içeriyorsa sonuç 1 olur.
 4. Satırı 1000. satıra kadar aşağı kopyalayın ve CY sütununun ortalamasını hesaplayın.
 
 CY sütununun ortalaması, doğru aralıkların oranıdır. Genellikle yaklaşık 0.93 ile 0.96 arasındadır.
 
 ## Doğru okuma
 
-Demek ki “%95 güven” şu anlama gelir: yöntem, bütün örneklemlerin %95'i için parametreyi içeren bir aralık verir. 0.489 ile 0.551 arası gibi tek bir aralığı hesapladıktan sonra geriye bir olasılık kalmaz. $p$ parametresi sabit bir sayıdır ve aralık da sabittir. Aralık ya $p$ değerini içerir ya da içermez ve hangisi olduğunu bilmeyiz. Aralığa güveniriz, çünkü zamanın %95'inde doğru olan bir yöntemden gelir.
+Demek ki “%95 güven” şu anlama gelir: yöntem, bütün örneklemlerin %95'i için parametreyi içeren bir aralık verir. 0.489 ile 0.551 arası gibi tek bir aralığı hesapladıktan sonra geriye bir olasılık kalmaz. $p$ parametresi sabit bir sayıdır ve aralık da sabittir. Aralık ya $p$ değerini içerir ya da içermez ve hangisi olduğunu bilmeyiz. Aralığa güveniriz, çünkü örneklemlerin %95'inde doğru sonuç veren bir yöntemden gelir.
 
 ::: pitfall
 “$p$ değerinin 0.489 ile 0.551 arasında olma olasılığı %95'tir” demeyin. “%95 güvenle, $p$ değeri 0.489 ile 0.551 arasındadır” deyin ve bunun şu anlama geldiğini bilin: yöntem, bütün örneklemlerin %95'i için doğru bir aralık verir.
 :::
 
 ::: pitfall
-%95'lik bir güven aralığı bir sonraki örneklem hakkında bir ifade değildir. Aynı soruyu soran 1000 kişilik başka bir anketin $\hat{p}$ değeri, 0.95 olasılıkla 0.489 ile 0.551 arasına düşmek zorunda değildir. İki anket de $p$ çevresinde değişir ve ilk aralığın merkezi $p$ olmak zorunda değildir. $p = 0.5$ için binom dağılımıyla yapılan kesin bir hesap, anket çiftlerinin yaklaşık %17'sinde ikinci $\hat{p}$ değerinin ilk aralığın dışına düştüğünü gösterir.
+%95'lik bir güven aralığı bir sonraki örneklem hakkında bir ifade değildir. Aynı soruyu soran 1000 kişilik başka bir anketin $\hat{p}$ değeri, 0.95 olasılıkla 0.489 ile 0.551 arasına düşmek zorunda değildir. İki anket de $p$ çevresinde değişir ve ilk aralığın merkezi $p$ olmak zorunda değildir. $p = 0.5$ için binom dağılımıyla yapılan tam bir hesap, anket çiftlerinin yaklaşık %17'sinde ikinci $\hat{p}$ değerinin ilk aralığın dışına düştüğünü gösterir.
 :::
 
 ## Başka düzeyler
 
-%95'lik aralık tek seçenek değildir. %99'luk aralık daha seyrek ıskalar ama daha uzundur.
+%95'lik aralık tek seçenek değildir. %99'luk aralık $p$'yi daha seyrek dışarıda bırakır ama daha uzundur.
 
 ::: definition def:cfi-critical (Kritik değer)
 $0 < C < 1$ olsun. $C$ düzeyi için **kritik değer** $z^{*}$, standart normal eğrinin altında $-z^{*}$ ile $z^{*}$ arasındaki alanı $C$ yapan $z^{*} > 0$ sayısıdır, yani $2\Phi(z^{*}) - 1 = C$ koşulunu sağlar.

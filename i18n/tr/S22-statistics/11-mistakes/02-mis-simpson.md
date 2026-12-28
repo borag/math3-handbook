@@ -10,10 +10,10 @@ Açılıştaki altı bölümün toplamında erkeklerin kabul oranı daha yüksek
 
 ## Küçük bir tabloda tersine dönme
 
-Önce, tersine dönmenin tam olduğu küçük ve uydurma bir örnekle başlıyoruz.
+Önce, tersine dönmenin tam olduğu küçük bir örnekle başlıyoruz.
 
 ::: example ex:mis-clinics (İki klinik)
-Bu örnekteki sayılar uydurmadır. P ve Q klinikleri, bir hastalığın hafif biçimini ve ağır biçimini taşıyan hastaları tedavi ediyor. Tablo, tedavi edilenlerin kaçının iyileştiğini gösteriyor.
+Bu örnekteki sayılar gerçek veri değildir. P ve Q klinikleri, bir hastalığın hafif biçimini ve ağır biçimini taşıyan hastaları tedavi ediyor. Tablo, tedavi edilenlerin kaçının iyileştiğini gösteriyor.
 
 | | Hafif | Ağır | Hepsi |
 |---|---|---|---|
@@ -48,9 +48,9 @@ $j$ grubunda olayı yaşayan $n_j q_j$ kişi vardır. Bu yüzden olayı yaşayan
 Demek ki toplam oran, grup oranlarının [[weighted-mean|ağırlıklı ortalamasıdır]] (@def:dst-weighted) ve ağırlıklar grupların paylarıdır. İki toplam, grup oranları farklı olduğu için ya da ağırlıklar farklı olduğu için birbirinden ayrılabilir. Ağırlıklar eşitse tersine dönme olamaz.
 
 ::: proposition prop:mis-equal-weights (Ağırlıklar eşitse tersine dönme olmaz)
-İki tedavinin $j = 1, \ldots, k$ gruplarındaki oranları $p_j$ ve $q_j$ olsun ve her $j$ için $p_j \geq q_j$ olsun. İki tedavinin ağırlıkları da aynı $w_1, \ldots, w_k$ ise şu eşitsizlik vardır:
+İki tedavinin $j = 1, \ldots, k$ gruplarındaki oranları $p_j$ ve $q_j$ olsun ve her $j$ için $p_j \geq q_j$ olsun. İki tedavinin ağırlıkları da aynı $w_1, \ldots, w_k$ ise şu eşitsizlik geçerlidir:
 $$ \sum_{j=1}^{k} w_j p_j \geq \sum_{j=1}^{k} w_j q_j . $$
-En az bir $j$ için $p_j > q_j$ ise eşitsizlik kesindir.
+En az bir $j$ için $p_j > q_j$ ise iki taraf eşit olamaz, yani $>$ geçerlidir.
 :::
 
 ::: proof
@@ -75,10 +75,10 @@ Artık açılıştaki verileri okuyabiliriz. Tablo, 1973'te en büyük altı bö
 | F | 22 | 373 | %5.9 | 24 | 341 | %7.0 |
 | Hepsi | 1198 | 2691 | %44.5 | 557 | 1835 | %30.4 |
 
-@fig:mis-shares içindeki resim ağırlıkları, yani başvuranların her bölüme düşen paylarını gösteriyor. 2691 erkeğin 825 + 560 = 1385'i, yani %51.5'i A ve B bölümlerine başvurdu. Bu bölümler başvuranların %60'ından fazlasını kabul etti. 1835 kadının yalnızca 133'ü, yani %7.2'si A ve B'ye başvurdu. Diğer kadınların çoğu, başvuranların en fazla %35'ini kabul eden C, D, E ve F bölümlerine başvurdu.
+@fig:mis-shares içindeki resim ağırlıkları, yani başvuranların her bölüme düşen paylarını gösteriyor. 2691 erkeğin 825 + 560 = 1385'i, yani %51.5'i A ve B bölümlerine başvurdu. Bu bölümler başvuranların %60'ından fazlasını kabul etti. 1835 kadının yalnızca 133'ü, yani %7.2'si A ve B'ye başvurdu. Diğer kadınların hepsi, başvuranların yaklaşık %35'ini ya da daha azını kabul eden C, D, E ve F bölümlerine başvurdu.
 
 ::: figure fig:mis-shares {fig=s22-mis-shares width=1}
-1973'te bütün erkek adayların (beyaz sütunlar) ve bütün kadın adayların (boyalı sütunlar) yüzde kaçının Berkeley'deki altı bölümün her birine başvurduğu [@bickel1975]. Her bölümün altında, erkekler ve kadınlar birlikte için kabul oranı yer alıyor.
+1973'te bütün erkek adayların (beyaz sütunlar) ve bütün kadın adayların (boyalı sütunlar) yüzde kaçının Berkeley'deki altı bölümün her birine başvurduğu [@bickel1975]. Her bölümün altında, erkeklerle kadınların birlikte kabul oranı yer alıyor.
 :::
 
 @prop:mis-rate-weights önermesine göre erkeklerin genel oranı, kolay bölümlere büyük ağırlık veren bir ağırlıklı ortalamadır. Kadınların genel oranı ise zor bölümlere büyük ağırlık verir. Bu yüzden genel oranlar çoğunlukla bölümlerin kararlarını değil, bölüm seçimlerini karşılaştırır.
@@ -96,5 +96,5 @@ Bu örnekten sonra ayrılmış tablonun her zaman doğru tablo olduğu düşün�
 ::: check chk:mis-simpson
 1. @ex:mis-clinics örneğinde P kliniğine Q kliniğinin ağırlıklarını, hafif için 0.8 ve ağır için 0.2 verin. Oranını bulun ve %82 ile karşılaştırın.
 2. Bir okulda iki dersin her birinde geçme oranı erkekler için %70, kızlar için %60'tır. İki ders birlikte alındığında kızların geçme oranı daha yüksek olabilir mi? Ağırlıklarla açıklayın.
-3. Berkeley tablosunda, A bölümünün erkekler ve kadınlar birlikte için oranını bulun.
+3. Berkeley tablosunda, A bölümünün erkeklerle kadınların birlikte oranını bulun.
 :::

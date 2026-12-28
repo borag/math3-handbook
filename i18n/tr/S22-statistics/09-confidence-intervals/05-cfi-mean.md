@@ -50,7 +50,7 @@ $\bar{x}$ ve $s$, normal dağılımlı ve ortalaması $\mu$ olan bir evrenden al
 Normale yakın bir evrenden alınan küçük bir örneklem için aralık, $n - 1$ serbestlik dereceli $\bar{x} \pm t^{*}\frac{s}{\sqrt{n}}$ aralığıdır. $n = 30$ için 2.045 değeri 1.960'a yakındır. Büyük örneklemlerin $z^{*}$ kullanabilmesinin nedeni budur.
 
 ::: example ex:cfi-bread (On ekmek)
-Bir fırıncı bir günün 10 ekmeğini gram olarak tartıyor: 498, 503, 495, 507, 501, 492, 499, 505, 496, 504. Bu veriler uydurmadır. Ortalama $\bar{x} = 500.0$ g, örneklem standart sapması $s \approx 4.83$ g'dır. Standart hata $\frac{4.83}{\sqrt{10}} \approx 1.53$ g'dır. 9 serbestlik derecesiyle $t^{*} = 2.262$ olur ve %95'lik aralık $500.0 \pm 3.46$'dır, yani 496.5 ile 503.5 g arasıdır. $z^{*} = 1.96$ değeri daha kısa olan $500.0 \pm 2.99$ aralığını verirdi ve bu aralık verinin gösterdiğinden fazlasını iddia ederdi.
+Bir fırıncı bir günün 10 ekmeğini gram olarak tartıyor: 498, 503, 495, 507, 501, 492, 499, 505, 496, 504. Bu sayılar gerçek değildir, örnek için seçilmiştir. Ortalama $\bar{x} = 500.0$ g, örneklem standart sapması $s \approx 4.83$ g'dır. Standart hata $\frac{4.83}{\sqrt{10}} \approx 1.53$ g'dır. 9 serbestlik derecesiyle $t^{*} = 2.262$ olur ve %95'lik aralık $500.0 \pm 3.46$'dır, yani 496.5 ile 503.5 g arasıdır. $z^{*} = 1.96$ değeri daha kısa olan $500.0 \pm 2.99$ aralığını verirdi ve bu aralık verinin gösterdiğinden fazlasını iddia ederdi.
 :::
 
 ::: check chk:cfi-mean

@@ -19,7 +19,7 @@ Bir ülkenin işsizlik oranı %5'ten %6'ya çıkıyor. Artışı yüzde puan ola
 :::
 
 ::: exercise exr:mis-updown {level=1}
-100 avroluk bir hisse senedi fiyatı bir ayda %30 artıyor, sonraki ayda %30 azalıyor. Son fiyatı ve yüzde olarak toplam değişimi bulun.
+100 liralık bir hisse senedi fiyatı bir ayda %30 artıyor, sonraki ayda %30 azalıyor. Son fiyatı ve yüzde olarak toplam değişimi bulun.
 :::
 
 ::: exercise exr:mis-library {level=1}
@@ -27,7 +27,7 @@ Bir kasabada yeni bir kütüphane açılıyor. Sonraki yıl kasabadaki hırsızl
 :::
 
 ::: exercise exr:mis-grid {level=1}
-Bu alıştırmadaki sayılar uydurmadır. Bir alan 2000 sıfır hipotezini test ediyor. Bunların 400'ünde gerçek bir etki var. Her test 0.05 düzeyini kullanıyor ve gücü 0.5'tir. Gerçek etkilerden ve doğru sıfır hipotezlerinden gelen anlamlı sonuçların sayısını, ayrıca anlamlı sonuçların doğru bir $H_0$'dan gelen oranını bulun.
+Bu alıştırmadaki sayılar gerçek veri değildir. Bir alan 2000 sıfır hipotezini test ediyor. Bunların 400'ünde gerçek bir etki var. Her test 0.05 düzeyini kullanıyor ve gücü 0.5'tir. Gerçek etkilerden ve doğru sıfır hipotezlerinden gelen anlamlı sonuçların sayısını, ayrıca anlamlı sonuçların doğru bir $H_0$'dan gelen oranını bulun.
 :::
 
 ::: exercise exr:mis-cut {level=2}
@@ -41,7 +41,7 @@ Kısım 2'deki Berkeley tablosunu kullanın.
 :::
 
 ::: exercise exr:mis-make {level=2}
-S ve T adlı iki tedavi ve iki hasta grubu için bir tablo uydurun. S tedavisinin her grupta daha yüksek iyileşme oranı olmalı, T tedavisinin ise bütün hastalar üzerinde daha yüksek oranı olmalıdır. Tablonuzu @prop:mis-rate-weights önermesiyle kontrol edin.
+S ve T adlı iki tedavi ve iki hasta grubu için örnek bir tablo yazın. S tedavisinin her grupta daha yüksek iyileşme oranı olmalı, T tedavisinin ise bütün hastalar üzerinde daha yüksek oranı olmalıdır. Tablonuzu @prop:mis-rate-weights önermesiyle kontrol edin.
 :::
 
 ::: exercise exr:mis-top {level=2}

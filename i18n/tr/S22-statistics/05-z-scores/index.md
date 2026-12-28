@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Canan'ın matematik sınavında 70, İngilizce sınavında 80 puanı var. Hangi sonuç daha iyi? Ham sayılar bunu bize söylemez. İki sınavın ölçekleri farklıdır ve sınıf sınavlardan birinde daha başarılı olmuştur. @fig:zsc-opening bütün sınıfın puanlarını gösteriyor. Bu puan listesini bu bölüm için kendimiz uydurduk.
+Canan'ın matematik sınavında 70, İngilizce sınavında 80 puanı var. Hangi sonuç daha iyi? Ham sayılar bunu bize söylemez. İki sınavın ölçekleri farklıdır ve sınıf sınavlardan birinde daha başarılı olmuştur. @fig:zsc-opening bütün sınıfın puanlarını gösteriyor. Bu puanlar gerçek değildir, bu bölüm için seçilmiştir.
 
 ::: figure fig:zsc-opening {fig=s22-zsc-opening width=0.95}
-20 kişilik bir sınıfın iki sınavdaki uydurma puanları. (a) Matematik: ortalama 60, standart sapma 10. (b) İngilizce: ortalama 72, standart sapma 4. Canan'ın puanı her sınavda renkli noktadır.
+20 kişilik bir sınıfın iki sınavdaki puanları (örnek veri). (a) Matematik: ortalama 60, standart sapma 10. (b) İngilizce: ortalama 72, standart sapma 4. Canan'ın puanı her sınavda renkli noktadır.
 :::
 
 Matematikte Canan, ortalamanın 10 puan üstündedir, yani bir standart sapma üstündedir. İngilizcede Canan, ortalamanın 8 puan üstündedir, yani iki standart sapma üstündedir. Standart sapma cinsinden ölçülünce İngilizce sonucu daha iyidir. Sınıfta İngilizcede 80 ya da daha fazla alan yalnızca iki öğrenci vardır ama matematikte 70 ya da daha fazla alan dört öğrenci vardır. Bu bölüm her değeri bir standart sapma sayısına çevirir: z puanı. Bölüm 4'teki normal eğriyle birlikte bir z puanı, bir listenin yüzde kaçının bir değerin altında kaldığını da söyler.
@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 1. bir değerin z puanını bulmak ve bir z puanını yeniden değere çevirmek;
 2. bir listenin z puanlarının ortalamasının 0, standart sapmasının 1 olduğunu ispatlamak ve birim değişiminin onlara ne yaptığını söylemek;
-3. iki listeden alınan değerleri z puanlarıyla karşılaştırmak ve bu karşılaştırmanın ne zaman adil olduğunu söylemek;
+3. iki listeden alınan değerleri z puanlarıyla karşılaştırmak ve bu karşılaştırmanın ne zaman anlamlı olduğunu söylemek;
 4. normal bir listenin verilen değerlerin altında, üstünde ya da arasında kalan yüzdesini bulmak;
 5. veriler ve normal bir eğri için yüzdelik sıraları ve yüzdelikleri bulmak ve $\mu \pm 0.674\sigma$ çeyreklerini kullanmak;
 6. bir listenin normale yakın olup olmadığına çeyrekleriyle ve normal yüzdelik grafiğiyle karar vermek.

@@ -23,9 +23,9 @@ $0 < p < 100$ olsun. Değerlerin en az $\%p$'si $\le c$ ve en az $\%(100 - p)$'s
 :::
 
 ::: example ex:zsc-height-percentiles (20 boyun yüzdelikleri)
-@ex:nor-heights örneğindeki uydurma 20 boy, sıralı olarak 156, 160, 162, 164, 165, 166, 167, 168, 169, 170, 170, 171, 172, 173, 174, 176, 178, 180, 184, 185 cm'dir.
+@ex:nor-heights örneğindeki 20 boy, sıralı olarak 156, 160, 162, 164, 165, 166, 167, 168, 169, 170, 170, 171, 172, 173, 174, 176, 178, 180, 184, 185 cm'dir.
 
-90\. yüzdelik için en az 18 değer $\le c$ ve en az 2 değer $\ge c$ olmalıdır. 180 ile 184 arasındaki her $c$ sayısı uygundur, başka hiçbir sayı uygun değildir. 50. yüzdelik için en az 10 değer $\le c$ ve en az 10 değer $\ge c$ olmalıdır. Yalnızca $c = 170$ uygundur ve 170 ortancadır.
+90\. yüzdelik için en az 18 değer $\le c$ ve en az 2 değer $\ge c$ olmalıdır. 180 ile 184 arasındaki her $c$ sayısı (180 ve 184 dâhil) uygundur, başka hiçbir sayı uygun değildir. 50. yüzdelik için en az 10 değer $\le c$ ve en az 10 değer $\ge c$ olmalıdır. Yalnızca $c = 170$ uygundur ve 170 ortancadır.
 
 S13'teki çeyrekler $Q_1 = 165.5$ ve $Q_3 = 175$'tir. Beş değer $\le 165.5$, on beş değer $\ge 165.5$ olduğundan $Q_1$ bir 25. yüzdeliktir. Aynı biçimde $Q_3$ bir 75. yüzdeliktir.
 :::
@@ -89,13 +89,13 @@ Bir normal eğrinin 25. ve 75. yüzdelikleri onun çeyrekleridir. Tablo ve @prop
 Standart sapması $\sigma$ olan bir normal eğri için:
 
 1. çeyrekler açıklığı, üç ondalık basamağa kadar $1.349\sigma$'dır;
-2. S13'teki $1.5 \times \text{IQR}$ kuralının sınırları $\mu \pm 2.698\sigma$ noktalarındadır ve bunların dışında kalan alan 0.0070'tir.
+2. S13'teki $1.5 \times \text{çeyrekler açıklığı}$ kuralının sınırları $\mu \pm 2.698\sigma$ noktalarındadır ve bunların dışında kalan alan 0.0070'tir.
 :::
 
 ::: proof
-1. Daha kesin $z_{75} = 0.6745$ değeriyle IQR, $(\mu + 0.6745\sigma) - (\mu - 0.6745\sigma) = 1.349\sigma$'dır.
+1. Daha hassas $z_{75} = 0.6745$ değeriyle çeyrekler açıklığı $(\mu + 0.6745\sigma) - (\mu - 0.6745\sigma) = 1.349\sigma$'dır.
 
-2. Üst sınır $Q_3 + 1.5 \cdot \text{IQR} = \mu + (0.6745 + 1.5 \cdot 1.349)\sigma = \mu + 2.698\sigma$'dır ve alt sınır aynı biçimde $\mu - 2.698\sigma$'dır. @prop:nor-rules gereğince iki sınırın da dışında kalan alan $2\big(1 - \Phi(2.698)\big)$'dir. Bir bilgisayar $\Phi(2.698) = 0.9965$ verir, bu yüzden alan 0.0070'tir.
+2. Üst sınır $Q_3 + 1.5 \cdot \text{çeyrekler açıklığı} = \mu + (0.6745 + 1.5 \cdot 1.349)\sigma = \mu + 2.698\sigma$'dır ve alt sınır aynı biçimde $\mu - 2.698\sigma$'dır. @prop:nor-rules gereğince iki sınırın da dışında kalan alan $2\big(1 - \Phi(2.698)\big)$'dir. Bir bilgisayar $\Phi(2.698) = 0.9965$ verir, bu yüzden alan 0.0070'tir.
 :::
 
 ::: figure fig:zsc-quartiles {fig=s22-zsc-quartiles width=0.95}
@@ -105,5 +105,5 @@ $\mu \pm 0.674\sigma$ çeyrekleri ve $\mu$ ortancası, bir normal eğrinin altı
 Böylece S13'teki kural, büyük bir normal listenin 1000 değerinden yaklaşık 7'sini aykırı değer olarak işaretler. 20 değerli normal bir listede bu kurala göre bir aykırı değer nadirdir. Birkaç aykırı değeri olan bir liste büyük olasılıkla normal değildir.
 
 ::: check chk:zsc-percentiles
-Büyük bir sınavdaki puanlar, ortalaması 500 ve standart sapması 100 olan bir normal eğriyi izliyor (uydurma sayılar). (a) 95. ve 5. yüzdelikleri bulun. (b) Çeyrekleri ve çeyrekler açıklığını bulun.
+Büyük bir sınavdaki puanlar, ortalaması 500 ve standart sapması 100 olan bir normal eğriyi izliyor (örnek veri). (a) 95. ve 5. yüzdelikleri bulun. (b) Çeyrekleri ve çeyrekler açıklığını bulun.
 :::

@@ -23,7 +23,7 @@ $$ n\sigma^2 = \sum_{i=1}^{n} (x_i - \bar{x})^2 \geq \sum_{\text{uzak } i} (x_i 
 $k = 2$ için her listenin en çok $\frac14$ kadarı ortalamadan 2 ya da daha fazla standart sapma uzaktadır. Yani en az %75'i ortalamadan 2 standart sapmadan daha az uzaktadır. $k = 3$ için en az $1 - \frac19 \approx \%88.9$ kadarı 3 standart sapmadan daha az uzaktadır. $k \leq 1$ için sınır 1 ya da daha büyüktür ve hiçbir şey söylemez.
 
 ::: example ex:sdv-ozone (Ozon ölçümleri)
-116 ozon ölçümünün ortalaması 42.1 ppb, standart sapması 32.8 ppb'dir. Ortalamadan 2 standart sapma çıkarılınca sonuç negatif olur ve hiçbir ölçüm negatif değildir. Ortalamaya 2 standart sapma eklenince 107.8 ppb bulunur. Yalnızca 7 günde, yani günlerin %6.0'ında, ölçüm 107.8 ppb ya da daha yüksektir (@fig:sdv-chebyshev). Teorem %25'e kadar izin verir.
+116 ozon ölçümünün ortalaması 42.1 ppb, standart sapması 32.8 ppb'dir. Ortalamadan 2 standart sapma çıkarılınca sonuç negatif olur ve hiçbir ölçüm negatif değildir. Ortalamaya 2 standart sapma eklenince, yuvarlanmamış değerlerle, 107.8 ppb bulunur. Yalnızca 7 günde, yani günlerin %6.0'ında, ölçüm 107.8 ppb ya da daha yüksektir (@fig:sdv-chebyshev). Teorem %25'e kadar izin verir.
 :::
 
 ::: figure fig:sdv-chebyshev {fig=s22-sdv-chebyshev width=1}

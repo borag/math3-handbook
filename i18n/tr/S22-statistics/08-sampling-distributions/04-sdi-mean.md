@@ -30,7 +30,7 @@ $$ E(\bar{x}) = \mu \quad \text{ve} \quad \operatorname{SE}(\bar{x}) = \frac{\si
 :::
 
 ::: proof
-$X_i$, $i$. çekilişin değeri olsun. Çekilişler bağımsızdır, bu yüzden $X_1, \ldots, X_n$ bağımsızdır ve @prop:sdi-one-draw gereğince her birinde $E(X_i) = \mu$ ve $\operatorname{Var}(X_i) = \sigma^2$ olur. Bu durumda $\bar{x} = \frac{1}{n}(X_1 + \cdots + X_n)$ olur. Beklenen değerin doğrusallığından $E(\bar{x}) = \frac{n\mu}{n} = \mu$ bulunur. @thm:sdi-variance-sum ve $\operatorname{Var}(cX) = c^2\operatorname{Var}(X)$ eşitliği gereğince şu eşitlik vardır:
+$X_i$, $i$. çekilişin değeri olsun. Çekilişler bağımsızdır, bu yüzden $X_1, \ldots, X_n$ bağımsızdır ve @prop:sdi-one-draw gereğince her birinde $E(X_i) = \mu$ ve $\operatorname{Var}(X_i) = \sigma^2$ olur. Bu durumda $\bar{x} = \frac{1}{n}(X_1 + \cdots + X_n)$ olur. Beklenen değerin doğrusallığından $E(\bar{x}) = \frac{n\mu}{n} = \mu$ bulunur. @thm:sdi-variance-sum ve $\operatorname{Var}(cX) = c^2\operatorname{Var}(X)$ eşitliği gereğince şu eşitlik geçerlidir:
 $$ \operatorname{Var}(\bar{x}) = \frac{1}{n^2}(\sigma^2 + \cdots + \sigma^2) = \frac{n\sigma^2}{n^2} = \frac{\sigma^2}{n} . $$
 Standart hata bunun karekökü olan $\frac{\sigma}{\sqrt{n}}$'dir.
 :::
@@ -38,13 +38,13 @@ Standart hata bunun karekökü olan $\frac{\sigma}{\sqrt{n}}$'dir.
 Değerleri 0 ve 1 olan, birlerin oranı $p$ olan bir evren için $\mu = p$ ve $\sigma^2 = p(1 - p)^2 + (1 - p)p^2 = p(1 - p)$ olur. Yani @thm:sdi-proportion, @thm:sdi-mean teoreminin sıfırlar ve birler için özel hâlidir. Karekök kuralı ortalamalar için de geçerlidir: örneklem dört katına çıkınca standart hata yarıya iner.
 
 ::: example ex:sdi-die (25 atışın ortalaması)
-Hilesiz bir zarın bir atışı, $1, 2, 3, 4, 5, 6$ evreninden tek bir çekiliştir. Burada $\mu = 3.5$ ve $\sigma^2 = \frac{(2.5^2 + 1.5^2 + 0.5^2) \cdot 2}{6} = \frac{35}{12} \approx 2.917$ olur, yani $\sigma \approx 1.708$. 25 atışın ortalamasının beklenen değeri 3.5 ve $\operatorname{SE}(\bar{x}) = \frac{1.708}{5} \approx 0.342$ olur. Yani tek bir atış çoğu zaman 1 ya da 6 gelse de, 25 atışın ortalaması genellikle yaklaşık 3.2 ile 3.8 arasındadır.
+Hilesiz bir zarın bir atışı, $1, 2, 3, 4, 5, 6$ evreninden tek bir çekiliştir. Burada $\mu = 3.5$ ve $\sigma^2 = \frac{(2.5^2 + 1.5^2 + 0.5^2) \cdot 2}{6} = \frac{35}{12} \approx 2.917$ olur, yani $\sigma \approx 1.708$. 25 atışın ortalamasının beklenen değeri 3.5 ve $\operatorname{SE}(\bar{x}) = \frac{1.708}{5} \approx 0.342$ olur. Yani tek bir atış sık sık 1 ya da 6 gelse de, 25 atışın ortalaması genellikle yaklaşık 3.2 ile 3.8 arasındadır.
 :::
 
-@fig:sdi-dice, bütün toplamların olasılıklarını toplayarak bulunan kesin dağılımları gösteriyor. $n = 2$ için eş olasılıklı 36 çift vardır ve $\frac{7}{2}$ ortalaması bunların 6 tanesinden gelir. Tek atışın düz dağılımı, iki atış için bir üçgene, beş atış için neredeyse bir çana dönüşür. Yayılım $\frac{1.708}{\sqrt{n}}$ gibi küçülür.
+@fig:sdi-dice, bütün toplamların olasılıklarını toplayarak bulunan tam dağılımları gösteriyor. $n = 2$ için eş olasılıklı 36 çift vardır ve $\frac{7}{2}$ ortalaması bunların 6 tanesinden gelir. Tek atışın düz dağılımı, iki atış için bir üçgene, beş atış için neredeyse bir çana dönüşür. Yayılım $\frac{1.708}{\sqrt{n}}$ gibi küçülür.
 
 ::: figure fig:sdi-dice {fig=s22-sdi-dice width=1}
-Hilesiz bir zarın $n$ atışının ortalamasının kesin örnekleme dağılımı: (a) $n = 1$, (b) $n = 2$, (c) $n = 5$. Üçünün de merkezi 3.5'tir. Standart sapmalar yaklaşık 1.71, 1.21 ve 0.76'dır.
+Hilesiz bir zarın $n$ atışının ortalamasının tam örnekleme dağılımı: (a) $n = 1$, (b) $n = 2$, (c) $n = 5$. Üçünün de merkezi 3.5'tir. Standart sapmalar yaklaşık 1.71, 1.21 ve 0.76'dır.
 :::
 
 ## $\sigma$'yı bilmediğimizde
@@ -52,7 +52,7 @@ Hilesiz bir zarın $n$ atışının ortalamasının kesin örnekleme dağılım�
 $\frac{\sigma}{\sqrt{n}}$ formülü, bir parametre olan evren standart sapmasını gerektirir. Uygulamada onun yerine örneklem standart sapması $s$'yi koyar ve $\frac{s}{\sqrt{n}}$ kullanırız. Büyük örneklemlerde $s$, $\sigma$'ya yakındır. Küçük örneklemler için düzeltmeyi Bölüm 9 gösterir.
 
 ::: example ex:sdi-heights-se (Yine boylar)
-@ex:sdi-heights örneğinde 40 öğrencilik bir örneklemde $\bar{x} = 163.2$ cm ve $s = 8.1$ cm bulunmuştu. $\bar{x}$ değerinin standart hatası yaklaşık $\frac{8.1}{\sqrt{40}} \approx 1.28$ cm'dir. Yani 1200 öğrencinin tamamının ortalama boyu büyük olasılıkla 163.2 cm'den en fazla birkaç santimetre farklıdır, tek tek öğrenciler ise ondan yaklaşık 8 cm farklıdır.
+@ex:sdi-heights örneğinde 40 öğrencilik bir örneklemde $\bar{x} = 163.2$ cm ve $s = 8.1$ cm bulunmuştu. $\bar{x}$ değerinin standart hatası yaklaşık $\frac{8.1}{\sqrt{40}} \approx 1.28$ cm'dir. Yani örneklemlerin çoğunda örneklem ortalaması, 1200 öğrencinin ortalama boyundan en fazla birkaç santimetre farklıdır, tek tek öğrenciler ise ondan yaklaşık 8 cm farklıdır.
 :::
 
 ## Yerine koymadan çekmek

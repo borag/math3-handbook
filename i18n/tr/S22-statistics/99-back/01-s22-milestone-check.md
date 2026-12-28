@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kontrol, kitabın dönüm noktasını ölçer: bir oran ya da bir ortalama için güven aralığını hesaplayıp açıklayabilmek, basit bir hipotezi test edebilmek, bir en küçük kareler doğrusu uydurup değerlendirebilmek. Kontrolün 15 sorusu vardır, her bölümden bir ya da iki soru. Kurşun kalem, kâğıt ve hesap makinesi kullanın. Normal eğrinin altındaki her alan için Bölüm 4'teki $\Phi$ tablosu yeterlidir. Sorulardaki bütün veriler bu kontrol için uydurulmuştur. Çoğu kişinin yaklaşık 75 dakikaya ihtiyacı olur. Cevaplar @sec:s22-answers içindedir ve her cevap yeniden okunacak kısmı belirtir.
+Bu değerlendirme, kitabın asıl amacını ölçer: bir oran ya da bir ortalama için güven aralığını hesaplayıp açıklayabilmek, basit bir hipotezi test edebilmek, bir en küçük kareler doğrusu uydurup değerlendirebilmek. Değerlendirmenin 15 sorusu vardır, her bölümden bir ya da iki soru. Kurşun kalem, kâğıt ve hesap makinesi kullanın. Normal eğrinin altındaki her alan için Bölüm 4'teki $\Phi$ tablosu yeterlidir. Sorulardaki bütün veriler bu değerlendirme için hazırlanmıştır, gerçek değildir. Çoğu kişi bunu yaklaşık 75 dakikada bitirir. Cevaplar @sec:s22-answers içindedir ve her cevap yeniden okunacak kısmı belirtir.
 
 ## Veri ve verinin nasıl toplandığı
 
@@ -38,7 +38,7 @@ Bu kontrol, kitabın dönüm noktasını ölçer: bir oran ya da bir ortalama i�
 ## Testler ve hatalar
 
 13. Bir madenî para 400 kez atılıyor ve 228 kez tura geliyor. Paranın hilesiz olduğu şeklindeki sıfır hipotezini iki yönlü alternatif hipoteze karşı test edin. Test istatistiği $z$'yi ve p-değerini bulun. $\alpha = 0.05$ düzeyinde ne karar verirsiniz?
-14. Bir öğrenci şöyle diyor: “p-değeri 0.03, yani sıfır hipotezinin doğru olma şansı %3.” Cümleyi düzeltin. Sonra birinci tür hatanın ne olduğunu ve sıfır hipotezi doğru, $\alpha = 0.05$ iken ne sıklıkta ortaya çıktığını açıklayın.
+14. Bir öğrenci şöyle diyor: “p-değeri 0.03, yani sıfır hipotezinin doğru olma olasılığı %3.” Cümleyi düzeltin. Sonra birinci tür hatanın ne olduğunu ve sıfır hipotezi doğru, $\alpha = 0.05$ iken ne sıklıkta ortaya çıktığını açıklayın.
 15. A hastanesinde hafif durumdaki 100 hastanın 95'i, ağır durumdaki 400 hastanın 300'ü hayatta kalıyor. B hastanesinde hafif durumdaki 400 hastanın 372'si, ağır durumdaki 100 hastanın 70'i hayatta kalıyor. Her grupta hangi hastanenin hayatta kalma oranı daha iyidir? Genel olarak hangisinin oranı daha iyidir? Sonucu açıklayın.
 
 ## Nereden başlamalı

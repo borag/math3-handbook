@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:dst-centre
 1. $S(3) = 1 + 0 + 0 + 5 + 17 = 23$ ve $S(7.2) = 5.2 + 4.2 + 4.2 + 0.8 + 12.8 = 27.2$. Ortanca olan 3, daha küçük toplamı verir.
 2. Bir değer $d = 50$ kadar artıyor, bu yüzden @prop:dst-move-one gereğince ortalama $\frac{50}{50} = 1$ artar. Doğru ortalama 13'tür.
-3. Ortalama $\frac{9 \cdot 2000 + 20\,000}{10} = 3800$ ve ortanca 2000'dir. Ortanca, tipik bir kişinin kazancını anlatır: 10 kişiden 9'u 2000 kazanır.
+3. Ortalama $\frac{9 \cdot 40\,000 + 400\,000}{10} = 76\,000$ lira ve ortanca 40 000 liradır. Ortanca, tipik bir kişinin kazancını anlatır: 10 kişiden 9'u 40 000 lira kazanır.
 :::
 
 ## Alıştırmalar
@@ -79,7 +79,7 @@ Ortalama $\frac{55}{5} = 11$ ve ortanca 2'dir. Ortanca tipik bir değeri anlatı
 :::
 
 ::: solution exr:dst-combine
-@prop:dst-groups gereğince ortalama $\frac{30 \cdot 165 + 20 \cdot 158}{50} = \frac{8110}{50} = 162.2$ cm. 161.5 sayısı, iki ortalamanın düz ortalamasıdır. İki gruba eşit ağırlık verir ama erkekler kızlardan fazladır.
+@prop:dst-groups gereğince ortalama $\frac{30 \cdot 165 + 20 \cdot 158}{50} = \frac{8110}{50} = 162.2$ cm. 161.5 sayısı, iki ortalamanın aritmetik ortalamasıdır. İki gruba eşit ağırlık verir ama erkekler kızlardan fazladır.
 :::
 
 ::: solution exr:dst-missing

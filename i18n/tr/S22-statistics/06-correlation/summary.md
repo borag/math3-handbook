@@ -13,7 +13,7 @@ reviewed_by: ""
 5. $r$ sayısı yalnızca bir doğruya yakınlığı ölçer. Bir eğri üzerindeki noktalar için $r = 0$ olabilir ve farklı biçimli grafiklerin $r$ değeri aynı olabilir. Önce grafiğe bakın.
 6. Etkili bir nokta $r$'yi çok değiştirir. $r$ değerini o nokta varken ve yokken bildirin ve bir noktayı asla nedensiz çıkarmayın.
 7. Grup ortalamalarının korelasyonu olan ekolojik korelasyon, çoğu zaman kişiler için hesaplanan korelasyondan daha güçlüdür ve ters işaretli de olabilir.
-8. Korelasyon bir nedeni ispatlamaz. Korelasyon iki yönden birindeki bir nedenden, bir karıştırıcı değişkenden ya da şanstan doğabilir. Rastgele kontrollü bir deney bir nedeni gösterebilir.
+8. Korelasyon, neden-sonuç ilişkisini ispatlamaz. Korelasyon iki yönden birindeki bir nedenden, bir karıştırıcı değişkenden ya da şanstan doğabilir. Rastgele kontrollü bir deney neden-sonuç ilişkisini gösterebilir.
 
 ## Semboller
 

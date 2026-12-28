@@ -19,7 +19,7 @@ Aradığımız etkinin bulunmadığını, yani sonucun yalnızca şanstan geldi�
 - $H_0$: tadımcı fincanları birbirinden ayıramaz ve 4 fincanı rastgele seçer;
 - $H_a$: tadımcı fincanları, en azından kısmen, birbirinden ayırabilir.
 
-Sıfır hipotezi, kesin olasılıklar veren hipotezdir. $H_0$ altında her sonucun ne sıklıkla çıkacağını hesaplayabiliriz. $H_a$ altında hesaplayamayız, çünkü “en azından kısmen” ifadesi pek çok beceri derecesine izin verir.
+Sıfır hipotezi, tam olasılıklar veren hipotezdir. $H_0$ altında her sonucun ne sıklıkla çıkacağını hesaplayabiliriz. $H_a$ altında hesaplayamayız, çünkü “en azından kısmen” ifadesi pek çok beceri derecesine izin verir.
 
 ::: proposition prop:tst-tea (Sayarak çay testi)
 Tadımcının 8 fincandan 4'ünü rastgele seçtiğini, yani her 4 fincanlık kümenin olasılığının aynı olduğunu varsayın. O zaman tadımcının, önce süt konan 4 fincandan tam $k$ tanesini bulma olasılığı şudur:

@@ -10,13 +10,13 @@ reviewed_by: ""
 
 ## Önce bir simülasyon
 
-@ex:tst-coin-claim örneğindeki madenî para 100 atışta 61 kez tura geliyor. Bu, şansın açıklayabileceğinden fazla mı? p-değeri, adil bir madenî paranın 100 atışında 61 ya da daha fazla tura gelme olasılığıdır. Bunu, adil bir madenî parayı 100 kez atan, turaları sayan ve bunu 1000 kez yineleyen bir bilgisayarla tahmin edebiliriz. @fig:tst-coins içindeki resim böyle bir simülasyonun sonucunu gösteriyor.
+@ex:tst-coin-claim örneğindeki madenî para 100 atışta 61 kez tura geliyor. Bu, şansın açıklayabileceğinden fazla mı? p-değeri, hilesiz bir madenî paranın 100 atışında 61 ya da daha fazla tura gelme olasılığıdır. Bunu, hilesiz bir madenî parayı 100 kez atan, turaları sayan ve bunu 1000 kez yineleyen bir bilgisayarla tahmin edebiliriz. @fig:tst-coins içindeki resim böyle bir simülasyonun sonucunu gösteriyor.
 
 ::: figure fig:tst-coins {fig=s22-tst-coins width=1}
-Adil bir madenî paranın 100 atışının 1000 simüle edilmiş tekrarı. Her çubuk, o sayıda tura gelen tekrarların payını gösterir. 61 ve daha fazla turaya ait çubuklar renklidir; bunlar 1000 tekrarın 18'ini içerir.
+Hilesiz bir madenî paranın 100 atışının 1000 simüle edilmiş tekrarı. Her çubuk, o sayıda tura gelen tekrarların payını gösterir. 61 ve daha fazla turaya ait çubuklar renklidir; bunlar 1000 tekrarın 18'ini içerir.
 :::
 
-1000 tekrarın 18'inde adil madenî para 61 ya da daha fazla tura verdi. Bu yüzden p-değeri yaklaşık $\frac{18}{1000} = 0.018$ olur. Kesin binom toplamı $\sum_{k = 61}^{100} \binom{100}{k} 2^{-100}$ ise 0.0176'dır. Adil bir madenî para, 100 tekrarın 2'sinden azında 61 ya da daha fazla tura verir.
+1000 tekrarın 18'inde hilesiz madenî para 61 ya da daha fazla tura verdi. Bu yüzden p-değeri yaklaşık $\frac{18}{1000} = 0.018$ olur. Tam binom toplamı $\sum_{k = 61}^{100} \binom{100}{k} 2^{-100}$ ise 0.0176'dır. Hilesiz bir madenî para, 100 tekrarın 2'sinden azında 61 ya da daha fazla tura verir.
 
 ## z istatistiği
 
@@ -58,7 +58,7 @@ Birinci ve ikinci maddeler, @thm:tst-z-normal teoreminin sırasıyla $c = z$ ve 
 ::: example ex:tst-coin (Normal eğriyle madenî para)
 100 atışta 61 tura için $\hat{p} = 0.61$ ve $H_0$ altında standart hata $\sqrt{0.5 \cdot 0.5/100} = 0.05$'tir. Böylece şunu buluruz:
 $$ z = \frac{0.61 - 0.5}{0.05} = 2.2 . $$
-Tek yönlü $p > 0.5$ alternatifi için p-değeri $1 - \Phi(2.2) \approx 0.014$'tür. İki yönlü $p \neq 0.5$ alternatifi için yaklaşık $2 \cdot 0.014 = 0.028$'dir. İkisi de 0.05'in altındadır. Bölüm 4'teki süreklilik düzeltmesiyle $z = \frac{60.5 - 50}{5} = 2.1$ olur ve tek yönlü p-değeri 0.018'dir; bu, kesin 0.0176 değerine daha yakındır.
+Tek yönlü $p > 0.5$ alternatifi için p-değeri $1 - \Phi(2.2) \approx 0.014$'tür. İki yönlü $p \neq 0.5$ alternatifi için yaklaşık $2 \cdot 0.014 = 0.028$'dir. İkisi de 0.05'in altındadır. Bölüm 4'teki süreklilik düzeltmesiyle $z = \frac{60.5 - 50}{5} = 2.1$ olur ve tek yönlü p-değeri 0.018'dir; bu, tam 0.0176 değerine daha yakındır.
 :::
 
 @fig:tst-tails içindeki resim, @ex:tst-coin örneğindeki iki p-değerini standart normal eğrinin altındaki alanlar olarak gösteriyor.

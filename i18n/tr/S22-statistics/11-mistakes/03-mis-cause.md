@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sık yapılan bir hata, bir neden göstermesi mümkün olmayan verilerde neden görmektir. Bölüm 6, bir korelasyonun nedeni ispatlamadığını gösterdi (@sec:crr-cause). Ayakkabı numarası ve okuma örneği de bunu gösteriyordu (@ex:crr-shoes). Bu kısım sahte bir nedeni görmenin iki yolunu daha ekliyor: zaman içindeki sıra ve ortalamaya doğru çekim.
+Sık yapılan bir hata, neden-sonuç ilişkisini gösteremeyecek verilerde neden görmektir. Bölüm 6, bir korelasyonun neden-sonuç ilişkisini ispatlamadığını gösterdi (@sec:crr-cause). Ayakkabı numarası ve okuma örneği de bunu gösteriyordu (@ex:crr-shoes). Bu kısım sahte bir nedeni görmenin iki yolunu daha ekliyor: zaman içindeki sıra ve ortalamaya doğru çekim.
 
 ## Bundan sonra, öyleyse bundan dolayı
 
@@ -27,7 +27,7 @@ Sıradaki hatayı görmek daha zordur. İnsanları ya da yerleri aşırı bir de
 Bir sınav puanını iki parçanın toplamı olarak düşünün. Bir parça öğrencinin gerçek becerisidir. Öbür parça şanstır: çıkan sorular, önceki gecenin uykusu. En yüksek puanı alan öğrencinin becerisi büyük olasılıkla yüksektir ve büyük olasılıkla şansı da iyidir. Sonraki sınavda beceri kalır ama şans yenidir.
 
 ::: example ex:mis-skill-luck (Beceri ve şans)
-Bu modeldeki sayılar uydurmadır. Her öğrencinin bir becerisi $s$ vardır ve bu 1, 2, 3, 4 ya da 5'ten biridir. İki sınavın her birinde öğrencinin bir şansı $\ell_1$ ya da $\ell_2$ vardır ve bu $-2$, $-1$, 0, 1 ya da 2'den biridir. Puanlar $t_1 = s + \ell_1$ ve $t_2 = s + \ell_2$'dir. $5^3 = 125$ tane $(s, \ell_1, \ell_2)$ üçlüsünün hepsi eş olasılıklıdır, bu yüzden her üçlü için bir öğrenci olmak üzere 125 öğrencilik bir sınıf alırız. Puanlar $-1$ ile 7 arasında değişir ve her sınavın ortalaması 3'tür.
+Bu modeldeki sayılar gerçek veri değildir. Her öğrencinin bir becerisi $s$ vardır ve bu 1, 2, 3, 4 ya da 5'ten biridir. İki sınavın her birinde öğrencinin bir şansı $\ell_1$ ya da $\ell_2$ vardır ve bu $-2$, $-1$, 0, 1 ya da 2'den biridir. Puanlar $t_1 = s + \ell_1$ ve $t_2 = s + \ell_2$'dir. $5^3 = 125$ tane $(s, \ell_1, \ell_2)$ üçlüsünün hepsi eş olasılıklıdır, bu yüzden her üçlü için bir öğrenci olmak üzere 125 öğrencilik bir sınıf alırız. Puanlar $-1$ ile 7 arasında değişir ve her sınavın ortalaması 3'tür.
 :::
 
 ::: proposition prop:mis-regression (Bir grubun ikinci puanı)
@@ -44,7 +44,7 @@ $s + \ell_1 = t$ olduğunda bir öğrencinin $t_1 = t$'dir. Verilen bir $s$ bece
 @ex:mis-skill-luck örneğinde, her ilk puan için o puanı alan öğrencilerin ikinci puan ortalaması. Noktalar, eşit puanların kesik çizgisinden daha yatık olan $t_2 = \frac{t_1 + 3}{2}$ doğrusu üzerinde yer alır.
 :::
 
-Bu, Bölüm 7'deki regresyon etkisinin kesin bir biçimidir. Ortalamalardan geçen doğrunun eğimi $\frac12$'dir. Burada beceri ile şansın yayılımı aynıdır, bu yüzden ortalama olarak aşırı bir sapmanın yarısı beceri, yarısı şanstır. İkinci puanların yayılımı ilk puanların yayılımıyla aynıdır. Yani sınıf birbirine daha çok benzer hâle gelmez, yalnızca aşırı bir ilk değer yüzünden seçilen grup ortalamaya doğru kayar.
+Bu, Bölüm 7'deki regresyon etkisinin, tam olarak hesaplanabilen bir örneğidir. Ortalamalardan geçen doğrunun eğimi $\frac12$'dir. Burada beceri ile şansın yayılımı aynıdır, bu yüzden ortalama olarak aşırı bir sapmanın yarısı beceri, yarısı şanstır. İkinci puanların yayılımı ilk puanların yayılımıyla aynıdır. Yani sınıf birbirine daha çok benzer hâle gelmez, yalnızca aşırı bir ilk değer yüzünden seçilen grup ortalamaya doğru kayar.
 
 Bir ligde en iyi yılını geçiren bir spor takımı ya da bir sınıfta en düşük notu alan bir öğrenci, genellikle bir sonraki sefer ortalamaya doğru kayar. Aşırı değerin bir kısmı şanstı ve şans tekrar etmez. Değişimi arada yapılan bir eyleme bağlamak, Bölüm 7'deki regresyon yanılgısıdır (@pit:lsl-fallacy).
 

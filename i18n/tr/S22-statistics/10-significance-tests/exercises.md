@@ -35,7 +35,7 @@ Bir tadımcıya rastgele sırayla 6 fincan veriliyor. Bunların 3'ünde önce s�
 :::
 
 ::: exercise exr:tst-dice {level=2}
-Bir zar 600 kez atılıyor ve 120 kez altı geliyor. $H_0\colon p = \frac16$ hipotezini $H_a\colon p > \frac16$ karşısında test edin. $z$ değerini ve p-değerini bulun.
+Bir zar 600 kez atılıyor ve 120 kez altı geliyor. $H_0\colon p = \frac16$ hipotezini $H_a\colon p > \frac16$ hipotezine karşı test edin. $z$ değerini ve p-değerini bulun.
 :::
 
 ::: exercise exr:tst-mean-test {level=2}

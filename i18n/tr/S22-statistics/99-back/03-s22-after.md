@@ -14,7 +14,7 @@ P1, analizin ilk yılından sonra başlar. Normal eğrinin altındaki alanı bir
 
 ## P2 İstatistik
 
-P2, P1'e ve doğrusal cebire dayanır. Bir tahmini neyin iyi yaptığını sorar ve tahminleri en çok olabilirlik yöntemiyle bulur. Bölüm 9'da adı geçen Student $t$ dağılımını, küçük örneklemler için kesin biçimiyle verir. Çok değişkenli verilere en küçük kareler yöntemiyle bir doğru ya da düzlem uydurur ve bu uyumun kesin bir anlamda en iyisi olduğunu ispatlar. Ayrıca bootstrap yöntemini verir. Bu yöntem, formül olmadığında bilgisayarla bir standart hata bulmanın yoludur.
+P2, P1'e ve doğrusal cebire dayanır. Bir tahmini neyin iyi yaptığını sorar ve tahminleri en çok olabilirlik yöntemiyle bulur. Bölüm 9'da adı geçen Student $t$ dağılımını, küçük örneklemler için tam biçimiyle verir. Çok değişkenli verilere en küçük kareler yöntemiyle bir doğru ya da düzlem uydurur ve bu uyumun, tanımı açıkça verilen bir anlamda en iyisi olduğunu ispatlar. Ayrıca bootstrap yöntemini verir. Bu yöntem, formül olmadığında bilgisayarla bir standart hata bulmanın yoludur.
 
 ## A1 Doğrusal Cebir ve C5 Veri Analizi
 
@@ -22,7 +22,7 @@ Bölüm 7'deki en küçük kareler doğrusunun, A1'de doğrusal cebirle ikinci b
 
 ## Daha sonra
 
-Bölüm 1, bir neden-sonuç ilişkisini yalnızca rastgele bir deneyin gösterdiğini söylemişti. P16'nın konusu olan nedensel çıkarım, gözlemsel bir çalışmanın nedenle ilgili yine de ne söyleyebileceğini ve bunun için hangi varsayımlar gerektiğini sorar. Klinik araştırmalar, kamuoyu anketleri ve fabrikalardaki kalite kontrolü bu kitabın yöntemlerini her gün kullanır; formüllerden çok çalışmanın tasarımına özen gösterir.
+Bölüm 1, bir neden-sonuç ilişkisini göstermenin en güvenilir yolunun rastgele atama yapılan bir deney olduğunu söylemişti. P16'nın konusu olan nedensel çıkarım, gözlemsel bir çalışmanın nedenle ilgili yine de ne söyleyebileceğini ve bunun için hangi varsayımlar gerektiğini sorar. Klinik araştırmalar, kamuoyu anketleri ve fabrikalardaki kalite kontrolü bu kitabın yöntemlerini her gün kullanır; formüllerden çok çalışmanın tasarımına özen gösterir.
 
 ## Yeniden başlayan yetişkinler için
 

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bir listenin değerleri ortalamalarından ne kadar uzakta durur? Her $x_i$ değerinin [[deviation-from-mean|sapması]] $x_i - \bar{x}$ sayısıdır. Sapmaların tipik büyüklüğü için tek bir sayı istiyoruz. Sapmaların ortalaması işe yaramaz, çünkü sapmaların toplamı her zaman 0'dır (@prop:dst-deviations). Pozitif ve negatif sapmalar birbirini götürür.
 
-## Sayıların büyüklükleri
+## Sayıların mutlak değerleri
 
 İşaretlerin birbirini götürmesini önlemenin iki doğal yolu vardır. Mutlak değerleri alabiliriz ya da kare alabiliriz. Mutlak değerlerin ortalamasını anlamak kolaydır. Kareler ise cebiri daha elverişli bir sayıya götürür ve istatistiğin geri kalanı bu sayıyı kullanır.
 
@@ -17,7 +17,7 @@ $a_1, \ldots, a_n$ sayılarının **karesel ortalama**sı şudur:
 $$ \sqrt{\frac{1}{n} \sum_{i=1}^{n} a_i^2} . $$
 :::
 
-İngilizce adı “root-mean-square” (kök, ortalama, kare), sağdan sola okununca adımların sırasını verir. Önce her sayının karesini alın, sonra karelerin ortalamasını alın, sonra bu ortalamanın karekökünü alın. Kök, kare almayı geri alır, bu yüzden sonucun birimi sayıların birimiyle aynıdır.
+Adımların sırası şudur: kare, ortalama, karekök. Önce her sayının karesini alın, sonra karelerin ortalamasını alın, sonra bu ortalamanın karekökünü alın. Karekök alma, kare almanın ters işlemidir, bu yüzden sonucun birimi sayıların birimiyle aynıdır.
 
 ::: example ex:sdv-rms (Küçük bir listenin sapmaları)
 1, 2, 4, 7, 11 listesinin ortalaması 5'tir ve sapmaları $-4$, $-3$, $-1$, 2 ve 6'dır. Bunların kareleri 16, 9, 1, 4 ve 36'dır. Karelerin ortalaması $\frac{66}{5} = 13.2$'dir, bu yüzden sapmaların karesel ortalaması $\sqrt{13.2} \approx 3.63$ olur. Mutlak değerlerin ortalaması $\frac{4 + 3 + 1 + 2 + 6}{5} = 3.2$'dir.
@@ -29,9 +29,9 @@ $$ \sqrt{\frac{1}{n} \sum_{i=1}^{n} a_i^2} . $$
 1, 2, 4, 7, 11 listesinin $-4$, $-3$, $-1$, 2 ve 6 sapmaları kareler olarak. Son karenin alanı, alanların ortalaması olan 13.2'dir ve kenarı karesel ortalama olan 3.63'tür.
 :::
 
-Örnekte karesel ortalama, mutlak değerlerin ortalamasından büyüktür. Bu, bütün büyüklükler eşit olmadıkça her zaman geçerlidir.
+Örnekte karesel ortalama, mutlak değerlerin ortalamasından büyüktür. Bu, bütün mutlak değerler eşit olmadıkça her zaman geçerlidir.
 
-::: proposition prop:sdv-rms-mean (Karesel ortalama, ortalama büyüklükten küçük değildir)
+::: proposition prop:sdv-rms-mean (Karesel ortalama, mutlak değerlerin ortalamasından küçük değildir)
 $R$, $a_1, \ldots, a_n$ sayılarının karesel ortalaması olsun ve $m = \frac{1}{n} \sum_{i=1}^{n} |a_i|$ olsun. O zaman $R \geq m$ olur. Eşitlik ancak ve ancak bütün $|a_i|$ sayıları eşitse geçerlidir.
 :::
 
@@ -44,7 +44,7 @@ Burada $|a_i|^2 = a_i^2$ eşitliğini ve S20'deki kuralları kullandık. Demek k
 Kareler büyük sayılara daha fazla ağırlık verir. Örnekte 6 sapması, toplam 66'nın 36'sını verir. Bu yüzden karesel ortalama, uzaktaki değerlere mutlak değerlerin ortalamasından daha çok tepki verir.
 
 ::: pitfall pit:sdv-order (Adımların sırası)
-Karesel ortalamanın adımları yer değiştiremez. $-4$, $-3$, $-1$, 2 ve 6 sayılarının ortalamasının karesi 0'dır ve büyüklüklerin kareköklerinin ortalamasının hiçbir yararı yoktur. Önce kare alın, sonra ortalamayı alın, sonra kökü alın.
+Karesel ortalamanın adımları yer değiştiremez. $-4$, $-3$, $-1$, 2 ve 6 sayılarının ortalamasının karesi 0'dır ve mutlak değerlerin kareköklerinin ortalamasının hiçbir yararı yoktur. Önce kare alın, sonra ortalamayı alın, sonra kökü alın.
 :::
 
 ::: check chk:sdv-rms

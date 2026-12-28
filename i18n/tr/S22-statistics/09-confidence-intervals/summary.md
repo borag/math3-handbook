@@ -9,7 +9,7 @@ reviewed_by: ""
 1. Nokta tahmini, bir parametreyi tahmin eden tek bir sayıdır. %95 düzeyinde hata payı $1.96\operatorname{SE}$ değeridir ve bir tahmin “tahmin $\pm$ hata payı” biçiminde bildirilir.
 2. Bir istatistiğin beklenen değeri parametreye eşitse bu istatistik yansız tahmindir. $\hat{p}$, $\bar{x}$ ve böleni $n - 1$ olan $s^2$ yansızdır; $s$ yansız değildir.
 3. Hata payı yalnızca rastgele bir örneklemin şans hatasını kapsar. Yanlılığı kapsamaz.
-4. $x$'in $p$'ye uzaklığı, ancak ve ancak $p$'nin $x$'e uzaklığı en fazla $m$ ise en fazla $m$'dir. Bu yüzden $\hat{p}$ bütün örneklemlerin %95'inde $p$'ye en fazla $1.96\operatorname{SE}$ uzaklıktaysa, $\hat{p} \pm 1.96\operatorname{SE}$ aralığı bütün örneklemlerin %95'inde $p$'yi içerir.
+4. $x$, $p$'ye en fazla $m$ uzaklıktaysa $p$ de $x$'e en fazla $m$ uzaklıktadır. Tersi de doğrudur. Bu yüzden $\hat{p}$ bütün örneklemlerin %95'inde $p$'ye en fazla $1.96\operatorname{SE}$ uzaklıktaysa, $\hat{p} \pm 1.96\operatorname{SE}$ aralığı bütün örneklemlerin %95'inde $p$'yi içerir.
 5. Güven aralığı, bütün örneklemlerin bilinen bir $C$ oranında parametreyi içeren bir aralık veren bir yöntemden gelir. $C$ değerine güven düzeyi denir.
 6. Bir oran için %95'lik aralık $\hat{p} \pm 1.96\sqrt{\frac{\hat{p}(1 - \hat{p})}{n}}$ ifadesidir. En az 10 başarı ve 10 başarısızlık gerekir.
 7. “%95 güvenle” demek, yöntem hakkında bir cümledir. Hesaplanmış tek bir aralık ya $p$'yi içerir ya da içermez. Aralık, bir sonraki örneklem hakkında kesin bir şey söylemez.

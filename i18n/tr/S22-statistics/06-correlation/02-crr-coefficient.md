@@ -25,14 +25,14 @@ $(x_1, y_1), \dots, (x_n, y_n)$, $\sigma_x > 0$ ve $\sigma_y > 0$ olan değer ç
 $$ r = \frac{1}{n} \sum_{i=1}^{n} z_{x,i} \, z_{y,i} = \frac{1}{n} \sum_{i=1}^{n} \frac{x_i - \bar{x}}{\sigma_x} \cdot \frac{y_i - \bar{y}}{\sigma_y} . $$
 :::
 
-Kısaca çoğu zaman “korelasyon” deriz. Bir z puanının birimi yoktur, bu yüzden $r$'nin de birimi yoktur. Bütün $x$ değerleri eşit olduğunda $\sigma_x = 0$ olur ve çiftlerin korelasyon katsayısı yoktur. Bu durumda grafik, düşey bir nokta doğrusudur ve $x$ bize $y$ hakkında hiçbir şey söyleyemez.
+Kısaca çoğu zaman “korelasyon” deriz. Bir z puanının birimi yoktur, bu yüzden $r$'nin de birimi yoktur. Bütün $x$ değerleri eşit olduğunda $\sigma_x = 0$ olur ve çiftlerin korelasyon katsayısı yoktur. Bu durumda bütün noktalar düşey bir doğru üzerindedir ve $x$ bize $y$ hakkında hiçbir şey söyleyemez.
 
 Ortalamalar noktasından iki yönde de uzak olan bir nokta büyük bir çarpım verir. İki doğrudan birine yakın olan bir nokta, öbür koordinatı ne olursa olsun 0'a yakın bir çarpım verir. Bu yüzden iki yönde de uzakta kalan noktaların katkısı en büyüktür.
 
 ## Küçük bir örnek
 
 ::: example ex:crr-study (Çalışma saatleri ve puanlar)
-Beş öğrenci bir sınav için çalıştıkları saatleri ve aldıkları puanları veriyor. Sayılar uydurmadır. $r$ değerini bulun.
+Beş öğrenci bir sınav için çalıştıkları saatleri ve aldıkları puanları veriyor. Bu sayılar gerçek değildir, örnek için seçilmiştir. $r$ değerini bulun.
 
 | Öğrenci | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- |
@@ -53,14 +53,14 @@ Daha çok çalışan öğrenciler daha yüksek puan alma eğilimindedir ve beş 
 Tanım her z puanını ister. Hesap makinesiyle çalışırken ikinci bir formül çoğu zaman daha kısadır. Bu formül yalnızca $x_i$, $y_i$ ve $x_i y_i$ toplamlarını kullanır.
 
 ::: proposition prop:crr-formula (r için ikinci bir formül)
-$\sigma_x > 0$ ve $\sigma_y > 0$ olan çiftler için şu eşitlik vardır:
+$\sigma_x > 0$ ve $\sigma_y > 0$ olan çiftler için şu eşitlik geçerlidir:
 $$ r = \frac{\frac{1}{n} \sum_{i=1}^{n} (x_i - \bar{x})(y_i - \bar{y})}{\sigma_x \sigma_y} = \frac{\frac{1}{n} \sum_{i=1}^{n} x_i y_i - \bar{x}\bar{y}}{\sigma_x \sigma_y} . $$
 :::
 
 ::: proof
 Birinci biçim, tanımdan @prop:sig-factor gereğince çıkar: $\frac{1}{\sigma_x \sigma_y}$ çarpanı toplamın her teriminde aynıdır, bu yüzden toplamın dışına çıkar.
 
-İkinci biçim için her terimi açın: $(x_i - \bar{x})(y_i - \bar{y}) = x_i y_i - \bar{x} y_i - \bar{y} x_i + \bar{x}\bar{y}$. @prop:sig-add, @prop:sig-factor ve @prop:sig-constant gereğince şu eşitlik vardır:
+İkinci biçim için her terimi açın: $(x_i - \bar{x})(y_i - \bar{y}) = x_i y_i - \bar{x} y_i - \bar{y} x_i + \bar{x}\bar{y}$. @prop:sig-add, @prop:sig-factor ve @prop:sig-constant gereğince şu eşitlik geçerlidir:
 $$ \sum_{i=1}^{n} (x_i - \bar{x})(y_i - \bar{y}) = \sum_{i=1}^{n} x_i y_i - \bar{x} \sum_{i=1}^{n} y_i - \bar{y} \sum_{i=1}^{n} x_i + n\bar{x}\bar{y} . $$
 $y_i$'lerin ve $x_i$'lerin toplamları $n\bar{y}$ ve $n\bar{x}$'tir. Böylece sağ taraf $\sum x_i y_i - n\bar{x}\bar{y} - n\bar{x}\bar{y} + n\bar{x}\bar{y} = \sum x_i y_i - n\bar{x}\bar{y}$ olur. $n$'ye bölün.
 :::

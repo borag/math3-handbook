@@ -69,7 +69,7 @@ $\sum_{i=1}^{n} (x_i - \bar{x})^2$ toplamında, $v_j$'ye eşit olan $f_j$ değer
 :::
 
 ::: example ex:sdv-grouped (Gruplanmış bekleme sürelerinden SS)
-@ex:dst-geyser-table örneğinde bekleme süreleri 10 dakikalık gruplarda ve 16, 60, 32, 81, 90, 19, 1 sıklıklarıyla gelir. Her süreyi grubunun ortasına koyun: 45, 55, ..., 105. O zaman $\frac{1}{299} \sum f_j v_j^2 = \frac{1\,637\,475}{299} \approx 5476.51$ ve ortalama yaklaşık 72.69'dur. Böylece $\sigma^2 \approx 5476.51 - 72.69^2 \approx 192.33$ ve $\sigma \approx 13.87$ dakikadır. Bu, gerçek SS ile iki ondalık basamağa kadar uyuşur. Başka tablolarda tahmin daha az yakın olabilir, çünkü değerler orta noktalarda durmaz.
+@ex:dst-geyser-table örneğinde bekleme süreleri 10 dakikalık gruplarda ve 16, 60, 32, 81, 90, 19, 1 sıklıklarıyla gelir. Her süreyi grubunun ortasına koyun: 45, 55, ..., 105. O zaman $\frac{1}{299} \sum f_j v_j^2 = \frac{1\,637\,475}{299} \approx 5476.505$ ve ortalama yaklaşık 72.6923'tür. Böylece $\sigma^2 \approx 5476.505 - 72.6923^2 \approx 192.33$ ve $\sigma \approx 13.87$ dakikadır. Bu, gerçek SS ile iki ondalık basamağa kadar uyuşur. Başka tablolarda tahmin daha az yakın olabilir, çünkü değerler orta noktalarda durmaz.
 :::
 
 ::: pitfall pit:sdv-rounding (Kestirme yolda yuvarlama)
@@ -79,5 +79,5 @@ Kestirme yol, birbirine çok yakın iki büyük sayıyı çıkarır, bu yüzden 
 ::: check chk:sdv-sd
 1. 2, 4, 4, 4, 5, 5, 7, 9 listesinin ortalamasını ve SS'sini bulun.
 2. Kestirme yolu kullanarak 10, 11, 12, 13, 14 listesinin SS'sini bulun.
-3. Bir listenin SS'si, büyüklükçe en büyük sapmadan daha büyük olabilir mi? Açıklayın.
+3. Bir listenin SS'si, sapmaların en büyük mutlak değerinden daha büyük olabilir mi? Açıklayın.
 :::

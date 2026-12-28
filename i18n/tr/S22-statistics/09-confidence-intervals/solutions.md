@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cfi-meaning
-1. Her biri 0.10 olasılıkla ıskalar, bu yüzden bunlardan yaklaşık $200 \cdot 0.10 = 20$ tanesi ıskalar.
+1. Her biri 0.10 olasılıkla parametreyi içermez, bu yüzden bunlardan yaklaşık $200 \cdot 0.10 = 20$ tanesi parametreyi içermez.
 2. “%95 güvenle, $p$ değeri 0.30 ile 0.38 arasındadır.” Bu, yöntemin bütün örneklemlerin %95'i için doğru bir aralık verdiği anlamına gelir. Aralık sabittir, bu yüzden $p$'yi ya içerir ya da içermez.
 3. $\operatorname{SE} \approx \sqrt{\frac{0.25}{400}} = 0.025$ ve $2.576 \cdot 0.025 \approx 0.064$. Aralık 0.436 ile 0.564 arasındadır.
 :::
@@ -91,7 +91,7 @@ $\sqrt{n} \ge \frac{1.96 \cdot 12}{2} = 11.76$, yani $n \ge 138.3$ ve çalışma
 :::
 
 ::: solution exr:cfi-count-misses
-Örneklemler bağımsızdır, bu yüzden olasılık $0.95^{20} \approx 0.358$'dir. Böyle sınıfların yaklaşık %64'ünde en az bir aralık ıskalar.
+Örneklemler bağımsızdır, bu yüzden olasılık $0.95^{20} \approx 0.358$'dir. Böyle sınıfların yaklaşık %64'ünde en az bir aralık parametreyi içermez.
 :::
 
 ::: solution exr:cfi-bias
@@ -103,7 +103,7 @@ Burada $\mu = 3$ ve $\sigma^2 = \frac{4 + 0 + 4}{3} = \frac83$'tür. Büyüklü�
 :::
 
 ::: solution exr:cfi-spreadsheet-99
-Yalnızca CX1 hücresi değişir: 1.96 yerine 2.576 yazın. Aralıkların yaklaşık %99'u 0.4'ü içermelidir, hata payı $\hat{p}$'yi kullandığı için biraz daha azı.
+Yalnızca CX1 hücresi değişir: 1.96 yerine 2.576 (hücrede 1,96 yerine 2,576) yazın. Aralıkların yaklaşık %99'u 0.4'ü içermelidir, hata payı $\hat{p}$'yi kullandığı için biraz daha azı.
 :::
 
 ::: solution exr:cfi-diff-hospital

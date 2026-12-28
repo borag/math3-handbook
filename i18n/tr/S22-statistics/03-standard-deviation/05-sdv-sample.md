@@ -36,7 +36,7 @@ Demek ki $\bar{x} = \mu$ olmadıkça $\bar{x}$ ortalamasından olan sapmalar, $\
 Küçük bir evren etkiyi tam olarak gösterir. 1, 2, 3 evrenini alın: $\mu = 2$ ve $\sigma^2 = \frac23$. Yerine koyarak 2 değerli bir örneklem çekin. (1, 1), (1, 2), ..., (3, 3) biçimindeki 9 sıralı örneklemin hepsi eşit olasılıklıdır. @fig:sdv-samples her örneklem için 2 ile bölünerek bulunan ortalama kare sapma $v$ değerini ve 1 ile bölünerek bulunan $s^2$ değerini gösterir.
 
 ::: figure fig:sdv-samples {fig=s22-sdv-samples width=1}
-1, 2, 3 evreninden alınan 2 büyüklüğündeki 9 örneklem. $v$ değerlerinin 9 tanesinin ortalaması $\frac13$'tür ve gereğinden küçüktür. $s^2$ değerlerinin 9 tanesinin ortalaması $\frac23$'tür, yani evrenin varyansıdır.
+1, 2, 3 evreninden alınan 2 büyüklüğündeki 9 örneklem. 9 tane $v$ değerinin ortalaması $\frac13$'tür ve gereğinden küçüktür. 9 tane $s^2$ değerinin ortalaması $\frac23$'tür, yani evrenin varyansıdır.
 :::
 
 ::: example ex:sdv-nine (Dokuz örneklem)

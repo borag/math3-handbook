@@ -41,7 +41,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:sdv-rms-list
-İki listenin de karesel ortalaması 2'dir: $\sqrt{16/4} = 2$. Mutlak değerlerin ortalamaları 2 ve 1'dir. Birinci listenin büyüklük ortalaması daha fazladır. İkinci listede bir büyük sayı vardır ve kareler ona daha çok ağırlık verir.
+İki listenin de karesel ortalaması 2'dir: $\sqrt{16/4} = 2$. Mutlak değerlerin ortalamaları 2 ve 1'dir. Birinci listenin mutlak değerlerinin ortalaması daha büyüktür. İkinci listede bir büyük sayı vardır ve kareler ona daha çok ağırlık verir.
 :::
 
 ::: solution exr:sdv-small
@@ -87,7 +87,7 @@ Ortalama $\frac{785}{5} = 157$ g'dır. Sapmalar $-5$, 3, $-10$, 14 ve $-2$'dir v
 :::
 
 ::: solution exr:sdv-ozone-k
-Ortalamanın $\frac{168 - 42.1}{32.8} \approx 3.83$ standart sapma üstündedir. @thm:sdv-chebyshev gereğince ölçümlerin en çok $\frac{1}{3.83^2} \approx 0.068$ kadarı bu kadar uzaktadır, yani en çok $0.068 \cdot 116 \approx 7.9$, bu yüzden en çok 7 ölçüm. Gerçekte yalnızca 168 ölçümünün kendisi böyledir.
+Ortalamanın $\frac{168 - 42.13}{32.85} \approx 3.83$ standart sapma üstündedir. @thm:sdv-chebyshev gereğince ölçümlerin en çok $\frac{1}{3.83^2} \approx 0.068$ kadarı bu kadar uzaktadır, yani en çok $0.068 \cdot 116 \approx 7.9$, bu yüzden en çok 7 ölçüm. Gerçekte yalnızca 168 ölçümünün kendisi böyledir.
 :::
 
 ::: hint exr:sdv-two-groups

@@ -13,7 +13,7 @@ Birçok soru iki grubu karşılaştırır. Bu yıl otobüse geçen yıla göre d
 Oranları $p_1$ ve $p_2$ olan iki evren alın. Birincisinden $n_1$ büyüklüğünde bir rastgele örneklem, ikincisinden $n_2$ büyüklüğünde bağımsız bir rastgele örneklem alın. İki örneklem oranına $\hat{p}_1$ ve $\hat{p}_2$ deyin. İstediğimiz parametre $p_1 - p_2$'dir ve doğal tahmin $\hat{p}_1 - \hat{p}_2$'dir.
 
 ::: theorem thm:cfi-difference (Bir farkın yayılımı)
-Yerine koyarak çekilen bağımsız rastgele örneklemler için şu eşitlikler vardır:
+Yerine koyarak çekilen bağımsız rastgele örneklemler için şu eşitlikler geçerlidir:
 $$ E(\hat{p}_1 - \hat{p}_2) = p_1 - p_2 \quad \text{ve} \quad \operatorname{SE}(\hat{p}_1 - \hat{p}_2) = \sqrt{\frac{p_1(1 - p_1)}{n_1} + \frac{p_2(1 - p_2)}{n_2}} . $$
 :::
 
@@ -27,7 +27,7 @@ son adımda @thm:sdi-proportion teoremini kullandık. Standart hata, varyansın 
 
 Varyanslar, fark için de toplanır. Standart hatalar toplanmaz: farkın standart hatası $\operatorname{SE}(\hat{p}_1) + \operatorname{SE}(\hat{p}_2)$ toplamından küçüktür. Bu, şans hataları için Pisagor bağıntısıdır. İki hata bir dik üçgenin iki dik kenarı gibidir, farkın hatası da hipotenüs gibidir.
 
-Fark normale yakın mıdır? İki örneklemin büyüklüğü aynı $n$ ise 1. örneklemin ilk çekilişini 2. örneklemin ilk çekilişiyle eşleyin ve böyle sürdürün. Her çift $D_i = X_i - Y_i$ değerini verir; bu değer $1$, $0$ ya da $-1$'dir. O zaman şu eşitlik vardır:
+Fark normale yakın mıdır? İki örneklemin büyüklüğü aynı $n$ ise 1. örneklemin ilk çekilişini 2. örneklemin ilk çekilişiyle eşleyin ve böyle sürdürün. Her çift $D_i = X_i - Y_i$ değerini verir; bu değer $1$, $0$ ya da $-1$'dir. O zaman şu eşitlik geçerlidir:
 $$ \hat{p}_1 - \hat{p}_2 = \frac{D_1 + D_2 + \cdots + D_n}{n} $$
 Bu, aynı türden $n$ bağımsız çekilişin ortalamasıdır. Evren, 1. evrenin bir üyesi ile 2. evrenin bir üyesinden oluşan bütün çiftlerin listesidir. Bu yüzden Bölüm 8'deki merkezî limit teoremi geçerlidir ve $n$ büyük olduğunda $\hat{p}_1 - \hat{p}_2$ normale yakındır. Büyüklükler farklı olduğunda da, büyük örneklemler için fark normale yakındır, ama bu kitap o durumu ispatlamaz.
 

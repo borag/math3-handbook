@@ -77,7 +77,7 @@ Kasabada $10\,000$ hane var ve örneklem her mahallenin $\frac{800}{10\,000} = \
 :::
 
 ::: solution exr:sty-strata-mean
-@prop:sty-strata gereğince tahmin $0.15 \cdot 6.5 + 0.25 \cdot 5.0 + 0.6 \cdot 3.2 = 0.975 + 1.25 + 1.92 = 4.145$ saattir, yaklaşık 4.1 saat. 4.9 olan düz ortalama her mahalleye aynı ağırlığı verir, oysa hanelerin %60'ı üçüncü mahallededir.
+@prop:sty-strata gereğince tahmin $0.15 \cdot 6.5 + 0.25 \cdot 5.0 + 0.6 \cdot 3.2 = 0.975 + 1.25 + 1.92 = 4.145$ saattir, yaklaşık 4.1 saat. 4.9 olan aritmetik ortalama her mahalleye aynı ağırlığı verir, oysa hanelerin %60'ı üçüncü mahallededir.
 :::
 
 ::: solution exr:sty-rows
@@ -89,7 +89,7 @@ Kasabada $10\,000$ hane var ve örneklem her mahallenin $\frac{800}{10\,000} = \
 :::
 
 ::: solution exr:sty-salk-rates
-$\frac{56}{221\,998} \cdot 100\,000 \approx 25.2$, $\frac{391}{725\,173} \cdot 100\,000 \approx 53.9$ ve $\frac{54}{123\,605} \cdot 100\,000 \approx 43.7$. Adil karşılaştırma, onay veren ve aşı olmayan çocukların oranıdır. Bu tasarımda böyle bir grup yoktur: onay veren her ikinci sınıf çocuğu aşılandı ve birinci ile üçüncü sınıflarda onay istenmedi.
+$\frac{56}{221\,998} \cdot 100\,000 \approx 25.2$, $\frac{391}{725\,173} \cdot 100\,000 \approx 53.9$ ve $\frac{54}{123\,605} \cdot 100\,000 \approx 43.7$. Doğru karşılaştırma, onay veren ve aşı olmayan çocukların oranıdır. Bu tasarımda böyle bir grup yoktur: onay veren her ikinci sınıf çocuğu aşılandı ve birinci ile üçüncü sınıflarda onay istenmedi.
 :::
 
 ::: solution exr:sty-balance-small
