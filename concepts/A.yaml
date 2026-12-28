@@ -10117,6 +10117,7 @@
   term:
     en: semiregular action
     vi: tác động nửa chính quy
+    tr: yarı düzenli etki
   forms:
     en: [semiregular actions]
     vi: [các tác động nửa chính quy]
@@ -10126,6 +10127,7 @@
   term:
     en: regular action
     vi: tác động chính quy
+    tr: düzenli etki
   forms:
     en: [regular actions]
     vi: [các tác động chính quy]
@@ -10135,6 +10137,7 @@
   term:
     en: holomorph
     vi: nhóm toàn hình
+    tr: grubun holomorfu
   forms:
     en: [holomorphs]
     vi: [các nhóm toàn hình]
@@ -10144,6 +10147,7 @@
   term:
     en: block of imprimitivity
     vi: khối của nhóm hoán vị
+    tr: etkinin bloğu
   forms:
     en: [blocks of imprimitivity]
     vi: [các khối của nhóm hoán vị]
@@ -10153,6 +10157,7 @@
   term:
     en: block system
     vi: hệ khối
+    tr: blok sistemi
   forms:
     en: [block systems]
     vi: [các hệ khối]
@@ -10162,6 +10167,7 @@
   term:
     en: primitive permutation group
     vi: nhóm hoán vị nguyên thủy
+    tr: ilkel permütasyon grubu
   forms:
     en: [primitive permutation groups]
     vi: [các nhóm hoán vị nguyên thủy]
@@ -10171,6 +10177,7 @@
   term:
     en: orbital graph
     vi: đồ thị quỹ đạo
+    tr: orbital çizge
   forms:
     en: [orbital graphs]
     vi: [các đồ thị quỹ đạo]
@@ -10180,6 +10187,7 @@
   term:
     en: suborbit
     vi: quỹ đạo con
+    tr: alt yörünge
   forms:
     en: [suborbits]
     vi: [các quỹ đạo con]
@@ -10189,6 +10197,7 @@
   term:
     en: characteristic subgroup
     vi: nhóm con đặc trưng
+    tr: karakteristik alt grup
   forms:
     en: [characteristic subgroups]
     vi: [các nhóm con đặc trưng]
@@ -10198,6 +10207,7 @@
   term:
     en: minimal normal subgroup
     vi: nhóm con chuẩn tắc tối tiểu
+    tr: minimal normal alt grup
   forms:
     en: [minimal normal subgroups]
     vi: [các nhóm con chuẩn tắc tối tiểu]
@@ -10207,6 +10217,7 @@
   term:
     en: elementary abelian group
     vi: nhóm abel sơ cấp
+    tr: elemanter değişmeli grup
   forms:
     en: [elementary abelian groups]
     vi: [các nhóm abel sơ cấp]
@@ -10216,6 +10227,7 @@
   term:
     en: socle of a group
     vi: đế của nhóm
+    tr: grubun kaidesi
   forms:
     en: [socles of groups]
     vi: [các đế của nhóm]
@@ -10225,6 +10237,7 @@
   term:
     en: multiply transitive action
     vi: tác động bắc cầu bội
+    tr: çok kat geçişli etki
   forms:
     en: [multiply transitive actions]
     vi: [các tác động bắc cầu bội]
@@ -10234,6 +10247,7 @@
   term:
     en: sharply k-transitive action
     vi: tác động k-bắc cầu chính xác
+    tr: kesin k kat geçişli etki
   forms:
     en: [sharply k-transitive actions]
     vi: [các tác động k-bắc cầu chính xác]
@@ -10243,6 +10257,7 @@
   term:
     en: theorem of Jordan on primitive groups
     vi: định lý Jordan về nhóm nguyên thủy
+    tr: ilkel gruplar üzerine Jordan teoremi
   forms:
     en: [theorems of Jordan on primitive groups]
     vi: [các định lý Jordan về nhóm nguyên thủy]
@@ -10252,6 +10267,7 @@
   term:
     en: three subgroups lemma
     vi: bổ đề ba nhóm con
+    tr: üç alt grup lemması
   forms:
     en: [three subgroups lemmas]
     vi: [các bổ đề ba nhóm con]
@@ -10261,6 +10277,7 @@
   term:
     en: Frattini subgroup
     vi: nhóm con Frattini
+    tr: Frattini alt grubu
   forms:
     en: [Frattini subgroups]
     vi: [các nhóm con Frattini]
@@ -10270,6 +10287,7 @@
   term:
     en: Burnside basis theorem
     vi: định lý cơ sở Burnside
+    tr: Burnside taban teoremi
   forms:
     en: [Burnside basis theorems]
     vi: [các định lý cơ sở Burnside]
@@ -10279,6 +10297,7 @@
   term:
     en: Thompson subgroup
     vi: nhóm con Thompson
+    tr: Thompson alt grubu
   forms:
     en: [Thompson subgroups]
     vi: [các nhóm con Thompson]
@@ -10288,6 +10307,7 @@
   term:
     en: generalized quaternion group
     vi: nhóm quaternion suy rộng
+    tr: genelleştirilmiş kuaterniyon grubu
   forms:
     en: [generalized quaternion groups]
     vi: [các nhóm quaternion suy rộng]
@@ -10297,6 +10317,7 @@
   term:
     en: semidihedral group
     vi: nhóm nửa nhị diện
+    tr: yarı dihedral grup
   forms:
     en: [semidihedral groups]
     vi: [các nhóm nửa nhị diện]
@@ -10306,6 +10327,7 @@
   term:
     en: central product
     vi: tích tâm
+    tr: merkezî çarpım
   forms:
     en: [central products]
     vi: [các tích tâm]
@@ -10315,6 +10337,7 @@
   term:
     en: extraspecial group
     vi: nhóm siêu đặc biệt
+    tr: ekstra özel grup
   forms:
     en: [extraspecial groups]
     vi: [các nhóm siêu đặc biệt]
@@ -10324,6 +10347,7 @@
   term:
     en: p-group of maximal class
     vi: p-nhóm có lớp cực đại
+    tr: maksimal sınıflı p-grubu
   forms:
     en: [$p$-group of maximal class, p-groups of maximal class]
     vi: [$p$-nhóm có lớp cực đại, các p-nhóm có lớp cực đại]
@@ -10333,6 +10357,7 @@
   term:
     en: coclass
     vi: đối lớp
+    tr: eş sınıf
   forms:
     en: [coclasses]
     vi: [các đối lớp]
@@ -10342,12 +10367,14 @@
   term:
     en: Schur-Zassenhaus theorem
     vi: định lý Schur-Zassenhaus
+    tr: Schur-Zassenhaus teoremi
   home: A15/03-schur-zassenhaus-hall/03-schz-theorem
   prerequisites: [semidirect-product, normal-subgroup]
 - id: coprime-action
   term:
     en: coprime action
     vi: tác động nguyên tố cùng nhau
+    tr: aralarında asal etki
   forms:
     en: [coprime actions]
     vi: [các tác động nguyên tố cùng nhau]
@@ -10357,12 +10384,14 @@
   term:
     en: Glauberman's lemma
     vi: bổ đề Glauberman
+    tr: Glauberman lemması
   home: A15/03-schur-zassenhaus-hall/04-schz-coprime
   prerequisites: [coprime-action]
 - id: hall-subgroup
   term:
     en: Hall subgroup
     vi: nhóm con Hall
+    tr: Hall alt grubu
   forms:
     en: [Hall subgroups]
     vi: [các nhóm con Hall]
@@ -10372,6 +10401,7 @@
   term:
     en: Sylow system
     vi: hệ Sylow
+    tr: Sylow sistemi
   forms:
     en: [Sylow systems]
     vi: [các hệ Sylow]
@@ -10381,6 +10411,7 @@
   term:
     en: Carter subgroup
     vi: nhóm con Carter
+    tr: Carter alt grubu
   forms:
     en: [Carter subgroups]
     vi: [các nhóm con Carter]
@@ -10390,12 +10421,14 @@
   term:
     en: chief series
     vi: dãy chính
+    tr: baş seri
   home: A15/03-schur-zassenhaus-hall/08-schz-supersolvable
   prerequisites: [minimal-normal-subgroup, composition-series]
 - id: supersolvable-group
   term:
     en: supersolvable group
     vi: nhóm siêu giải được
+    tr: süperçözülebilir grup
   forms:
     en: [supersolvable groups]
     vi: [các nhóm siêu giải được]
@@ -10405,6 +10438,7 @@
   term:
     en: transfer homomorphism
     vi: đồng cấu chuyển
+    tr: transfer homomorfizması
   forms:
     en: [transfer homomorphisms]
     vi: [các đồng cấu chuyển]
@@ -10414,6 +10448,7 @@
   term:
     en: normal p-complement
     vi: p-phần bù chuẩn tắc
+    tr: normal p-tümleyeni
   forms:
     en: [normal p-complements]
     vi: [các p-phần bù chuẩn tắc]
@@ -10423,6 +10458,7 @@
   term:
     en: metacyclic group
     vi: nhóm metacyclic
+    tr: metadevirli grup
   forms:
     en: [metacyclic groups]
     vi: [các nhóm metacyclic]
@@ -10432,6 +10468,7 @@
   term:
     en: central extension
     vi: mở rộng tâm
+    tr: merkezî genişleme
   forms:
     en: [central extensions]
     vi: [các mở rộng tâm]
@@ -10441,6 +10478,7 @@
   term:
     en: perfect group
     vi: nhóm hoàn hảo
+    tr: mükemmel grup
   forms:
     en: [perfect groups]
     vi: [các nhóm hoàn hảo]
@@ -10450,6 +10488,7 @@
   term:
     en: universal central extension
     vi: mở rộng tâm phổ dụng
+    tr: evrensel merkezî genişleme
   forms:
     en: [universal central extensions]
     vi: [các mở rộng tâm phổ dụng]
@@ -10459,6 +10498,7 @@
   term:
     en: Schur multiplier
     vi: nhân tử Schur
+    tr: Schur çarpanı
   forms:
     en: [Schur multipliers]
     vi: [các nhân tử Schur]
@@ -10468,18 +10508,21 @@
   term:
     en: fusion
     vi: fusion
+    tr: füzyon
   home: A15/05-fusion/02-fusn-fusion
   prerequisites: [sylow-subgroup, conjugate-element]
 - id: control-of-fusion
   term:
     en: control of fusion
     vi: sự kiểm soát fusion
+    tr: füzyonun denetimi
   home: A15/05-fusion/02-fusn-fusion
   prerequisites: [fusion-in-sylow-subgroup, normalizer]
 - id: weakly-closed-subgroup
   term:
     en: weakly closed subgroup
     vi: nhóm con đóng yếu
+    tr: zayıf kapalı alt grup
   forms:
     en: [weakly closed subgroups]
     vi: [các nhóm con đóng yếu]
@@ -10489,6 +10532,7 @@
   term:
     en: focal subgroup
     vi: nhóm con tiêu điểm
+    tr: odak alt grubu
   forms:
     en: [focal subgroups]
     vi: [các nhóm con tiêu điểm]
@@ -10498,6 +10542,7 @@
   term:
     en: p-local subgroup
     vi: nhóm con p-địa phương
+    tr: p-yerel alt grup
   forms:
     en: [p-local subgroups]
     vi: [các nhóm con p-địa phương]
@@ -10507,12 +10552,14 @@
   term:
     en: Alperin's fusion theorem
     vi: định lý fusion Alperin
+    tr: Alperin füzyon teoremi
   home: A15/05-fusion/04-fusn-alperin
   prerequisites: [fusion-in-sylow-subgroup, p-local-subgroup]
 - id: strongly-p-embedded-subgroup
   term:
     en: strongly p-embedded subgroup
     vi: nhóm con p-nhúng mạnh
+    tr: güçlü p-gömülü alt grup
   forms:
     en: [strongly p-embedded subgroups]
     vi: [các nhóm con p-nhúng mạnh]
@@ -10522,6 +10569,7 @@
   term:
     en: essential subgroup
     vi: nhóm con cốt yếu
+    tr: esas alt grup
   forms:
     en: [essential subgroups]
     vi: [các nhóm con cốt yếu]
@@ -10531,6 +10579,7 @@
   term:
     en: p-nilpotent group
     vi: nhóm p-lũy linh
+    tr: p-nilpotent grup
   forms:
     en: [p-nilpotent groups]
     vi: [các nhóm p-lũy linh]
@@ -10540,6 +10589,7 @@
   term:
     en: fusion system
     vi: hệ fusion
+    tr: füzyon sistemi
   forms:
     en: [fusion systems]
     vi: [các hệ fusion]
@@ -10549,12 +10599,14 @@
   term:
     en: theorem of Frobenius and Wielandt
     vi: định lý Frobenius-Wielandt
+    tr: Frobenius-Wielandt teoremi
   home: A15/06-frobenius-groups/03-frbg-theorem
   prerequisites: [frobenius-kernel]
 - id: fixed-point-free-automorphism
   term:
     en: fixed-point-free automorphism
     vi: tự đẳng cấu không có điểm bất động
+    tr: sabit noktasız otomorfizma
   forms:
     en: [fixed-point-free automorphisms]
     vi: [các tự đẳng cấu không có điểm bất động]
@@ -10564,6 +10616,7 @@
   term:
     en: near-field
     vi: gần trường
+    tr: yakın cisim
   forms:
     en: [near-fields]
     vi: [các gần trường]
@@ -10573,6 +10626,7 @@
   term:
     en: trivial intersection subgroup
     vi: nhóm con giao tầm thường
+    tr: aşikâr kesişimli alt grup
   forms:
     en: [trivial intersection subgroups]
     vi: [các nhóm con giao tầm thường]
@@ -10582,18 +10636,21 @@
   term:
     en: exceptional characters
     vi: các đặc trưng ngoại lệ
+    tr: istisnai karakterler
   home: A15/06-frobenius-groups/08-frbg-exceptional
   prerequisites: [trivial-intersection-subgroup, induced-character]
 - id: odd-order-theorem
   term:
     en: odd order theorem
     vi: định lý cấp lẻ
+    tr: tek mertebe teoremi
   home: A15/06-frobenius-groups/08-frbg-exceptional
   prerequisites: [solvable-group]
 - id: p-core
   term:
     en: p-core
     vi: p-lõi
+    tr: p-özü
   forms:
     en: [p-cores]
     vi: [các p-lõi]
@@ -10603,6 +10660,7 @@
   term:
     en: Fitting subgroup
     vi: nhóm con Fitting
+    tr: Fitting alt grubu
   forms:
     en: [Fitting subgroups]
     vi: [các nhóm con Fitting]
@@ -10612,6 +10670,7 @@
   term:
     en: subnormal subgroup
     vi: nhóm con á chuẩn tắc
+    tr: altnormal alt grup
   forms:
     en: [subnormal subgroups]
     vi: [các nhóm con á chuẩn tắc]
@@ -10621,6 +10680,7 @@
   term:
     en: quasisimple group
     vi: nhóm tựa đơn
+    tr: kuazi basit grup
   forms:
     en: [quasisimple groups]
     vi: [các nhóm tựa đơn]
@@ -10630,6 +10690,7 @@
   term:
     en: component of a group
     vi: thành phần của nhóm
+    tr: grubun bileşeni
   forms:
     en: [components of a group, component of the group]
     vi: [các thành phần của nhóm]
@@ -10639,6 +10700,7 @@
   term:
     en: layer of a group
     vi: tầng của nhóm
+    tr: grubun katmanı
   forms:
     en: [layers of a group, layer of the group]
     vi: [các tầng của nhóm]
@@ -10648,6 +10710,7 @@
   term:
     en: generalized Fitting subgroup
     vi: nhóm con Fitting suy rộng
+    tr: genelleştirilmiş Fitting alt grubu
   forms:
     en: [generalized Fitting subgroups]
     vi: [các nhóm con Fitting suy rộng]
@@ -10657,6 +10720,7 @@
   term:
     en: p-solvable group
     vi: nhóm p-giải được
+    tr: p-çözülebilir grup
   forms:
     en: [p-solvable groups]
     vi: [các nhóm p-giải được]
@@ -10666,6 +10730,7 @@
   term:
     en: almost simple group
     vi: nhóm hầu đơn
+    tr: hemen hemen basit grup
   forms:
     en: [almost simple groups]
     vi: [các nhóm hầu đơn]
@@ -10675,6 +10740,7 @@
   term:
     en: outer automorphism group
     vi: nhóm tự đẳng cấu ngoài
+    tr: dış otomorfizma grubu
   forms:
     en: [outer automorphism groups]
     vi: [các nhóm tự đẳng cấu ngoài]
@@ -10684,6 +10750,7 @@
   term:
     en: synthematic total
     vi: hệ năm bộ ghép cặp
+    tr: sintematik total
   forms:
     en: [synthematic totals]
     vi: [các hệ năm bộ ghép cặp]
@@ -10693,12 +10760,14 @@
   term:
     en: Schreier's conjecture
     vi: giả thuyết Schreier
+    tr: Schreier sanısı
   home: A15/07-fitting-subgroups/07-gfit-almost-simple
   prerequisites: [outer-automorphism-group, solvable-group]
 - id: solvable-radical
   term:
     en: solvable radical
     vi: căn giải được
+    tr: çözülebilir radikal
   forms:
     en: [solvable radicals]
     vi: [các căn giải được]
@@ -10708,6 +10777,7 @@
   term:
     en: subdirect product of groups
     vi: tích trực tiếp con của các nhóm
+    tr: alt direkt çarpım
   forms:
     en: [subdirect product, subdirect products]
     vi: [các tích trực tiếp con]
@@ -10717,12 +10787,14 @@
   term:
     en: Goursat's lemma
     vi: bổ đề Goursat
+    tr: Goursat lemması
   home: A15/10-onan-scott/03-onan-subdirect
   prerequisites: [subdirect-product, quotient-group]
 - id: full-diagonal-subgroup
   term:
     en: full diagonal subgroup
     vi: nhóm con chéo đầy đủ
+    tr: tam köşegen alt grup
   forms:
     en: [full diagonal subgroups]
     vi: [các nhóm con chéo đầy đủ]
@@ -10732,6 +10804,7 @@
   term:
     en: primitive group of diagonal type
     vi: nhóm nguyên thủy kiểu đường chéo
+    tr: köşegen tipli ilkel grup
   forms:
     en: [primitive groups of diagonal type]
     vi: [các nhóm nguyên thủy kiểu đường chéo]
@@ -10741,6 +10814,7 @@
   term:
     en: product action
     vi: tác động tích
+    tr: çarpım etkisi
   forms:
     en: [product actions]
     vi: [các tác động tích]
@@ -10750,6 +10824,7 @@
   term:
     en: twisted wreath product
     vi: tích vòng hoa xoắn
+    tr: burulmuş çelenk çarpım
   forms:
     en: [twisted wreath products]
     vi: [các tích vòng hoa xoắn]
@@ -10759,12 +10834,14 @@
   term:
     en: O'Nan-Scott theorem
     vi: định lý O'Nan-Scott
+    tr: "O'Nan-Scott teoremi"
   home: A15/10-onan-scott/08-onan-theorem
   prerequisites: [socle-of-group, almost-simple-group, diagonal-type-group, product-action, twisted-wreath-product]
 - id: quasiprimitive-group
   term:
     en: quasiprimitive group
     vi: nhóm tựa nguyên thủy
+    tr: kuazi ilkel grup
   forms:
     en: [quasiprimitive groups]
     vi: [các nhóm tựa nguyên thủy]
@@ -10774,6 +10851,7 @@
   term:
     en: special linear group
     vi: nhóm tuyến tính đặc biệt
+    tr: özel doğrusal grup
   forms:
     en: [special linear groups]
     vi: [các nhóm tuyến tính đặc biệt]
@@ -10783,6 +10861,7 @@
   term:
     en: projective special linear group
     vi: nhóm tuyến tính đặc biệt xạ ảnh
+    tr: projektif özel doğrusal grup
   forms:
     en: [projective special linear groups]
     vi: [các nhóm tuyến tính đặc biệt xạ ảnh]
@@ -10792,6 +10871,7 @@
   term:
     en: transvection
     vi: phép co dịch (transvection)
+    tr: transveksiyon
   forms:
     en: [transvections]
     vi: [các phép co dịch]
@@ -10801,12 +10881,14 @@
   term:
     en: Iwasawa's lemma
     vi: bổ đề Iwasawa
+    tr: Iwasawa lemması
   home: A15/08-projective-special-linear/04-pslq-iwasawa
   prerequisites: [primitive-permutation-group, perfect-group]
 - id: flag-of-subspaces
   term:
     en: flag of subspaces
     vi: cờ các không gian con
+    tr: alt uzayların bayrağı
   forms:
     en: [flags of subspaces]
     vi: [các cờ không gian con]
@@ -10816,12 +10898,14 @@
   term:
     en: Bruhat decomposition of $\mathrm{GL}_n(q)$
     vi: phân tích Bruhat của $\mathrm{GL}_n(q)$
+    tr: "$\\mathrm{GL}_n(q)$ grubunun Bruhat ayrışımı"
   home: A15/08-projective-special-linear/05-pslq-flags
   prerequisites: [flag-of-subspaces, double-coset]
 - id: field-automorphism
   term:
     en: field automorphism
     vi: tự đẳng cấu trường
+    tr: cisim otomorfizması
   forms:
     en: [field automorphisms]
     vi: [các tự đẳng cấu trường]
@@ -10831,6 +10915,7 @@
   term:
     en: graph automorphism
     vi: tự đẳng cấu đồ thị
+    tr: çizge otomorfizması
   forms:
     en: [graph automorphisms]
     vi: [các tự đẳng cấu đồ thị]
@@ -10840,6 +10925,7 @@
   term:
     en: finite classical group
     vi: nhóm cổ điển hữu hạn
+    tr: sonlu klasik grup
   forms:
     en: [finite classical groups]
     vi: [các nhóm cổ điển hữu hạn]
@@ -10849,6 +10935,7 @@
   term:
     en: finite symplectic group
     vi: nhóm symplectic hữu hạn
+    tr: sonlu simplektik grup
   forms:
     en: [finite symplectic groups]
     vi: [các nhóm symplectic hữu hạn]
@@ -10858,6 +10945,7 @@
   term:
     en: finite unitary group
     vi: nhóm unita hữu hạn
+    tr: sonlu üniter grup
   forms:
     en: [finite unitary groups]
     vi: [các nhóm unita hữu hạn]
@@ -10867,6 +10955,7 @@
   term:
     en: finite orthogonal group
     vi: nhóm trực giao hữu hạn
+    tr: sonlu ortogonal grup
   forms:
     en: [finite orthogonal groups]
     vi: [các nhóm trực giao hữu hạn]
@@ -10876,12 +10965,14 @@
   term:
     en: Witt's extension theorem
     vi: định lý mở rộng Witt
+    tr: Witt genişletme teoremi
   home: A15/09-classical-groups/03-liet-witt
   prerequisites: [alternating-form, hermitian-form, quadratic-form-field]
 - id: symplectic-transvection
   term:
     en: symplectic transvection
     vi: phép co dịch symplectic
+    tr: simplektik transveksiyon
   forms:
     en: [symplectic transvections]
     vi: [các phép co dịch symplectic]
@@ -10891,6 +10982,7 @@
   term:
     en: unitary transvection
     vi: phép co dịch unita
+    tr: üniter transveksiyon
   forms:
     en: [unitary transvections]
     vi: [các phép co dịch unita]
@@ -10900,6 +10992,7 @@
   term:
     en: polar space
     vi: không gian cực
+    tr: polar uzay
   forms:
     en: [polar spaces]
     vi: [các không gian cực]
@@ -10909,6 +11002,7 @@
   term:
     en: group of Lie type
     vi: nhóm kiểu Lie
+    tr: Lie tipi grup
   forms:
     en: [groups of Lie type]
     vi: [các nhóm kiểu Lie]
@@ -10918,6 +11012,7 @@
   term:
     en: classification of the finite simple groups
     vi: định lý phân loại các nhóm đơn hữu hạn
+    tr: sonlu basit grupların sınıflandırılması
   forms:
     en: [classification]
     vi: [các định lý phân loại các nhóm đơn hữu hạn]
@@ -10927,6 +11022,7 @@
   term:
     en: sporadic group
     vi: nhóm sporadic
+    tr: sporadik grup
   forms:
     en: [sporadic groups]
     vi: [các nhóm sporadic]
@@ -10936,6 +11032,7 @@
   term:
     en: transitive extension
     vi: mở rộng bắc cầu
+    tr: geçişli genişletme
   forms:
     en: [transitive extensions]
     vi: [các mở rộng bắc cầu]
@@ -10945,6 +11042,7 @@
   term:
     en: Mathieu group
     vi: nhóm Mathieu
+    tr: Mathieu grubu
   forms:
     en: [Mathieu groups]
     vi: [các nhóm Mathieu]
@@ -10954,6 +11052,7 @@
   term:
     en: centralizer of an involution
     vi: tâm hóa tử của một phép đối hợp
+    tr: involüsyonun merkezleyeni
   forms:
     en: [centralizers of involutions]
     vi: [các tâm hóa tử của một phép đối hợp]
@@ -10963,6 +11062,7 @@
   term:
     en: theorem of Brauer and Fowler
     vi: định lý Brauer-Fowler
+    tr: Brauer-Fowler teoremi
   forms:
     en: [Brauer-Fowler theorem]
     vi: [các định lý Brauer-Fowler]
@@ -10972,6 +11072,7 @@
   term:
     en: group of component type
     vi: nhóm kiểu thành phần
+    tr: bileşen tipli grup
   forms:
     en: [groups of component type]
     vi: [các nhóm kiểu thành phần]
@@ -10981,6 +11082,7 @@
   term:
     en: group of characteristic 2 type
     vi: nhóm kiểu đặc số 2
+    tr: karakteristiği 2 tipli grup
   forms:
     en: [groups of characteristic 2 type]
     vi: [các nhóm kiểu đặc số 2]
@@ -10990,6 +11092,7 @@
   term:
     en: quasithin group
     vi: nhóm tựa mảnh
+    tr: kuazi ince grup
   forms:
     en: [quasithin groups]
     vi: [các nhóm tựa mảnh]
