@@ -14,9 +14,9 @@ $$ 0 \to \mathbb{Z} \xrightarrow{\ 2\ } \mathbb{Z} \to \mathbb{Z}/2 \to 0 . $$ {
 **$\mathbb{Z}/4$ üzerinde.** Üretecin bağıntıları, üreteci $2$ olan $\{0, 2\}$'dir. $2 \cdot 2 = 0$ olduğundan $2$'nin bağıntıları yine $\{0, 2\}$'dir. Adım sonsuza kadar geri gelir:
 $$ \cdots \to \mathbb{Z}/4 \xrightarrow{\ 2\ } \mathbb{Z}/4 \xrightarrow{\ 2\ } \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0 . $$ {#eq:resl-over-z4}
 
-**$R = \mathbb{Z}[C_2]$ üzerinde.** $g$, iki elemanlı bir $C_2$ grubunun üreteci olsun. $R$ halkasının elemanları, $u, v \in \mathbb{Z}$ ve $g^2 = 1$ olmak üzere, $u + vg$'lerdir. $R$, $g$ birim dönüşüm olarak etki etmek üzere, $\mathbb{Z}/2$ üzerinde etki eder. Üretecin bağıntıları, $u + v$'si çift sayı olan $u + vg$'lerdir ve iki üreteçleri vardır: $2$ ve $1 - g$. $P_0 = R$ ve $n \geq 1$ için $P_n = R^2$ alırız ve
+**$R = \mathbb{Z}[C_2]$ üzerinde.** $g$, iki elemanlı bir $C_2$ grubunun üreteci olsun. $R$ halkasının elemanları, $u, v \in \mathbb{Z}$ ve $g^2 = 1$ olmak üzere, $u + vg$'lerdir. $R$, $g$ birim dönüşüm olarak etki etmek üzere, $\mathbb{Z}/2$ üzerinde etki eder. Üretecin bağıntıları, $u + v$'si çift sayı olan $u + vg$'lerdir ve iki üreteçleri vardır: $2$ ve $1 - g$. $P_0 = R$ ve $n \geq 1$ için $P_n = R^2$ alırız ve şunu yazarız:
 $$ d_1(a, b) = 2a + (1 - g)b, \qquad d_n(a, b) = \bigl(-(1 \mp g)a,\ 2a + (1 \pm g)b\bigr) \quad (n \geq 2) . $$ {#eq:resl-over-zc2}
-yazarız. Üst işaretler $n$'nin çift sayı, alt işaretler $n$'nin tek sayı olduğu durum için geçerlidir. $(1 - g)(1 + g) = 1 - g^2 = 0$ olduğundan $d_1d_2 = 0$ ve $d_{n}d_{n+1} = 0$ olur.
+Üst işaretler $n$'nin çift sayı, alt işaretler $n$'nin tek sayı olduğu durum için geçerlidir. $(1 - g)(1 + g) = 1 - g^2 = 0$ olduğundan $d_1d_2 = 0$ ve $d_{n}d_{n+1} = 0$ olur.
 
 ::: proposition prop:resl-three-rings (Üçüncü satır tamdır) {lean="none: the proof is long and is left to a later pass"}
 @eq:resl-over-zc2 dönüşümleriyle $\cdots \to P_2 \to P_1 \to P_0 \to \mathbb{Z}/2 \to 0$ dizisi tamdır.

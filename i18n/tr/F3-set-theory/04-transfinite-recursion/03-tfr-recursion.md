@@ -73,9 +73,8 @@ $F$ ve $F'$, ordinaller üzerinde her $\alpha$ ordinali için $F(\alpha) = G(F \
 Aynı ispat, bir $A$ kümesi üzerindeki iyi temelli bir $R$ bağıntısı için de işler. Bu durumda bir $F(x)$ değeri, $x$'e ve $x$'in öncüllerindeki değerlere bağlı olabilir. $F \restriction \operatorname{pred}_R(x)$ kısıtlaması $F \restriction \alpha$'nın yerini, @prop:tfr-well-founded-induction ise @thm:tfr-induction teoreminin yerini alır.
 
 ::: theorem thm:tfr-recursion-wf (İyi temelli bir bağıntı üzerinde özyineleme)
-$R$, bir $A$ kümesi üzerinde iyi temelli bir bağıntı olsun ve $G$, bütün küme ikilileri üzerinde iki değişkenli bir sınıf fonksiyonu olsun. Tanım kümesi $A$ olan ve
+$R$, bir $A$ kümesi üzerinde iyi temelli bir bağıntı olsun ve $G$, bütün küme ikilileri üzerinde iki değişkenli bir sınıf fonksiyonu olsun. Tanım kümesi $A$ olan ve şunu sağlayan tek bir $F$ fonksiyonu vardır:
 $$ F(x) = G(x, F \restriction \operatorname{pred}_R(x)) \quad \text{şu değerlerin her biri için: } x \in A . $$
-sağlayan tek bir $F$ fonksiyonu vardır.
 :::
 
 ::: lean thm:tfr-recursion-wf

@@ -11,9 +11,9 @@ $f(x) = x - 1$ fonksiyonunu $x = 1.000001$ noktasında hesaplayın. Saklanan gir
 ## Bağıl koşul sayısı
 
 ::: definition def:flp-condition-number (Bağıl koşul sayısı)
-$f$, $x \ne 0$ noktasının yakınında tanımlı ve $f(x) \ne 0$ olan bir gerçek fonksiyon olsun. $f$'nin $x$ noktasındaki **bağıl koşul sayısı** (relative condition number)
+$f$, $x \ne 0$ noktasının yakınında tanımlı ve $f(x) \ne 0$ olan bir gerçek fonksiyon olsun. $f$'nin $x$ noktasındaki **bağıl koşul sayısı** (relative condition number) şu değerdir:
 $$ \kappa_f(x) = \lim_{\varepsilon \to 0} \ \sup_{0 < \lvert \Delta x \rvert \le \varepsilon \lvert x \rvert} \frac{\lvert f(x + \Delta x) - f(x) \rvert / \lvert f(x) \rvert}{\lvert \Delta x \rvert / \lvert x \rvert} . $$ {#eq:flp-kappa}
-değeridir. Verisi $x \in \mathbb{R}^n$ ve sonucu $f(x) \in \mathbb{R}^m$ olan bir problem için, mutlak değerlerin yerine normlar konarak aynı formül $\kappa_f(x)$'i tanımlar.
+Verisi $x \in \mathbb{R}^n$ ve sonucu $f(x) \in \mathbb{R}^m$ olan bir problem için, mutlak değerlerin yerine normlar konarak aynı formül $\kappa_f(x)$'i tanımlar.
 :::
 
 ::: lean def:flp-condition-number

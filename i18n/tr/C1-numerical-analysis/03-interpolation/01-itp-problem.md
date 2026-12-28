@@ -10,9 +10,9 @@ Bir tablo $\sin x$ değerlerini $x = 0, 0.5, 1, 1.5$ için veriyor ve biz $\sin 
 
 ## Vandermonde sistemi
 
-$x_0, \dots, x_n$ birbirinden farklı gerçek sayılar olsun, bunlara düğümler diyoruz, ve $f_0, \dots, f_n$ de değerler olsun. Derecesi en çok $n$ olan ve
+$x_0, \dots, x_n$ birbirinden farklı gerçek sayılar olsun, bunlara düğümler diyoruz, ve $f_0, \dots, f_n$ de değerler olsun. Derecesi en çok $n$ olan ve şu koşulu sağlayan bir $p$ polinomu arıyoruz:
 $$ p(x_i) = f_i \qquad (i = 0, \dots, n) . $$ {#eq:itp-problem}
-koşulunu sağlayan bir $p$ polinomu arıyoruz. S17'ye göre bu interpolasyon polinomu vardır ve tektir (@thm:rft-interpolation). Derecesi en çok $n$ olan polinomlar için $\mathcal{P}_n$ yazın. $p(x) = a_0 + a_1 x + \dots + a_n x^n$ için @eq:itp-problem koşulları, katsayılar için bir doğrusal denklem sistemidir.
+S17'ye göre bu interpolasyon polinomu vardır ve tektir (@thm:rft-interpolation). Derecesi en çok $n$ olan polinomlar için $\mathcal{P}_n$ yazın. $p(x) = a_0 + a_1 x + \dots + a_n x^n$ için @eq:itp-problem koşulları, katsayılar için bir doğrusal denklem sistemidir.
 
 ::: definition def:itp-vandermonde (Vandermonde matrisi)
 $x_0, \dots, x_n$ düğümlerinin **Vandermonde matrisi** (Vandermonde matrix), $V_{ij} = x_i^{j}$, $i, j = 0, \dots, n$ elemanlarıyla tanımlanan $(n + 1) \times (n + 1)$ boyutlu $V$ matrisidir:
@@ -44,9 +44,9 @@ Bir karşı örnek: beş veri noktası ve bir kübik polinom olduğunda @eq:itp-
 
 ## Lagrange tabanı
 
-A2'deki [[lagrange-basis|Lagrange tabanı]], @eq:itp-problem problemini bir sistem çözmeden çözer. $x_0, \dots, x_n$ düğümleri için
+A2'deki [[lagrange-basis|Lagrange tabanı]], @eq:itp-problem problemini bir sistem çözmeden çözer. $x_0, \dots, x_n$ düğümleri için $\ell_j$ şöyle tanımlansın:
 $$ \ell_j(x) = \prod_{k \ne j} \frac{x - x_k}{x_j - x_k} \qquad (j = 0, \dots, n) . $$ {#eq:itp-lagrange}
-olsun. O zaman $i = j$ ise $\ell_j(x_i) = 1$, aksi hâlde $0$ olur, dolayısıyla
+O zaman $i = j$ ise $\ell_j(x_i) = 1$, aksi hâlde $0$ olur, dolayısıyla
 $$ p(x) = \sum_{j = 0}^{n} f_j \, \ell_j(x) $$ {#eq:itp-lagrange-form}
 problemi çözer. Bu tabanda @eq:itp-problem koşullarının matrisi birim matristir. @fig:itp-lagrange-basis içindeki resim, $0, 1, \dots, 5$ düğümlerinin altı taban polinomunu gösterir.
 

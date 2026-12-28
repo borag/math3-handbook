@@ -45,9 +45,9 @@ Bu, N2'deki gradyan teoreminin (@thm:gradient-theorem) karmaşık biçimidir. Bu
 Kapalı eğriler boyunca integralleri sıfır olan sürekli bir fonksiyonun bir ilkeli vardır: sabit bir noktadan $z$'ye alınan integral. Sonraki lemma onun türevini hesaplar.
 
 ::: lemma lem:cint-derivative-integral (Bir fark bölümü)
-$f$ açık bir $U$ kümesinde sürekli olsun, $z \in U$ olsun ve $D(z, \delta) \subseteq U$ olsun. $F \colon U \to \mathbb{C}$ fonksiyonu
+$f$ açık bir $U$ kümesinde sürekli olsun, $z \in U$ olsun ve $D(z, \delta) \subseteq U$ olsun. $F \colon U \to \mathbb{C}$ fonksiyonu şu eşitliği sağlasın:
 $$ F(z + h) - F(z) = \int_{[z, z + h]} f(w) \, dw \qquad (|h| < \delta) . $$ {#eq:cint-increment}
-eşitliğini sağlasın. O zaman $F'(z) = f(z)$ olur.
+O zaman $F'(z) = f(z)$ olur.
 :::
 
 ::: proof

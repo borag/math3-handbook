@@ -9,9 +9,9 @@ reviewed_by: ""
 $\mathbb{R}P^n$ uzayının bir noktası, $\mathbb{R}^{n+1}$ uzayının orijininden geçen bir doğrudur. Yani $\mathbb{R}P^n$ uzayının her noktası yanında bir doğru taşır: noktanın kendisi, bir alt uzay olarak görülür. Bu doğrular $\mathbb{R}P^n$ üzerinde bir doğru demeti oluşturur ve Möbius şeridi bunun ilk örneğidir.
 
 ::: definition def:vbd-tautological (Totolojik demet)
-$\mathbb{R}P^n$ üzerindeki **totolojik demet** (tautological bundle)
+$\mathbb{R}P^n$ üzerindeki **totolojik demet** (tautological bundle) şöyle verilir:
 $$ \gamma^1_n = \{ ([\mathbf{x}], \mathbf{v}) \in \mathbb{R}P^n \times \mathbb{R}^{n+1} : \mathbf{v} \in \mathbb{R}\mathbf{x} \} , \qquad ([\mathbf{x}], \mathbf{v}) \mapsto [\mathbf{x}] . $$ {#eq:vbd-tautological}
-ile verilir. $[\mathbf{x}]$ noktasının üzerindeki lif, $\mathbb{R}\mathbf{x}$ doğrusunun kendisidir. Daha genel olarak, @def:smf-grassmannian içindeki $\mathrm{Gr}(k, \mathbb{R}^n)$ Grassmann manifoldu üzerindeki $\gamma^k(\mathbb{R}^n)$ totolojik demetinin $S$ noktası üzerindeki lifi $S$'dir.
+$[\mathbf{x}]$ noktasının üzerindeki lif, $\mathbb{R}\mathbf{x}$ doğrusunun kendisidir. Daha genel olarak, @def:smf-grassmannian içindeki $\mathrm{Gr}(k, \mathbb{R}^n)$ Grassmann manifoldu üzerindeki $\gamma^k(\mathbb{R}^n)$ totolojik demetinin $S$ noktası üzerindeki lifi $S$'dir.
 :::
 
 ::: lean def:vbd-tautological

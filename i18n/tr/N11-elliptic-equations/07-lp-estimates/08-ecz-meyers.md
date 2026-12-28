@@ -21,9 +21,9 @@ $$ \Big( \frac{1}{|B_r|} \int_{B_r} g^q \, dx \Big)^{1/q} = \Big( \frac{n}{n - a
 **Gehring lemması** (Gehring's lemma) genel bir fonksiyon için de yer olduğunu söyler.
 
 ::: lemma lem:ecz-gehring (Gehring lemması)
-$q > 1$ ve $M \ge 1$ olsun. Yalnızca $n$, $q$ ve $M$'ye bağlı, şu özelliği olan $\varepsilon_0 > 0$ ve $C$ vardır. $g, h \in L^q(B_1)$ negatif olmasın ve her $B_{2r}(x) \subset B_1$ yuvarı için
+$q > 1$ ve $M \ge 1$ olsun. Yalnızca $n$, $q$ ve $M$'ye bağlı, şu özelliği olan $\varepsilon_0 > 0$ ve $C$ vardır. $g, h \in L^q(B_1)$ negatif olmasın ve her $B_{2r}(x) \subset B_1$ yuvarı için şu koşul sağlansın:
 $$ \frac{1}{|B_r|} \int_{B_r(x)} g^q \, dy \le M \Big( \frac{1}{|B_{2r}|} \int_{B_{2r}(x)} g \, dy \Big)^q + \frac{1}{|B_{2r}|} \int_{B_{2r}(x)} h^q \, dy . $$ {#eq:ecz-reverse}
-olsun. O zaman $0 < \varepsilon \le \varepsilon_0$ için
+O zaman $0 < \varepsilon \le \varepsilon_0$ için
 $$ \lVert g \rVert_{L^{q+\varepsilon}(B_{1/2})} \le C \big( \lVert g \rVert_{L^q(B_1)} + \lVert h \rVert_{L^{q+\varepsilon}(B_1)} \big) . $$ {#eq:ecz-gehring}
 :::
 

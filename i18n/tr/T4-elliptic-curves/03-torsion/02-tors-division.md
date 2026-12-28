@@ -15,9 +15,9 @@ Bu kısımda $a$ ve $b$ birer belirsizdir ve $f = x^3 + ax + b$'dir. $x$ ve $y$ 
 ::: definition def:tors-division-polynomial (Bölme polinomları)
 $y^2 = x^3 + ax + b$ eğrisinin **bölme polinomları** (division polynomials) $\psi_n$, $y^2 - f$ modülünde alınan $\mathbb{Z}[a, b, x, y]$ polinomlarıdır. Bunlar $\psi_0 = 0$, $\psi_1 = 1$, $\psi_2 = 2y$, @eq:tors-psi3 ile verilen $\psi_3$,
 $$ \psi_4 = 4y\,(x^6 + 5ax^4 + 20bx^3 - 5a^2x^2 - 4abx - 8b^2 - a^3) , $$
-ve sırasıyla $m \geq 2$ ve $m \geq 3$ için
+ve sırasıyla $m \geq 2$ ve $m \geq 3$ için şöyle verilir:
 $$ \psi_{2m+1} = \psi_{m+2}\psi_m^3 - \psi_{m-1}\psi_{m+1}^3 , \qquad \psi_{2m} = \frac{\psi_m}{2y} \left( \psi_{m+2}\psi_{m-1}^2 - \psi_{m-2}\psi_{m+1}^2 \right) . $$ {#eq:tors-recursion}
-ile verilir. Ayrıca $n \geq 1$ için $\phi_n = x\psi_n^2 - \psi_{n+1}\psi_{n-1}$ olur.
+Ayrıca $n \geq 1$ için $\phi_n = x\psi_n^2 - \psi_{n+1}\psi_{n-1}$ olur.
 :::
 
 $2y$ ile bölme kesindir: her $\psi_n$ tam sayı katsayılıdır [@silverman2009, Alıştırma 3.7]. $2 \neq 0$ olan bir $K$ cismi üzerinde $a$, $b$ yerine sayılar konur ve $\psi_n(P)$, $\psi_n$'nin eğrinin bir $P$ noktasındaki değeridir.

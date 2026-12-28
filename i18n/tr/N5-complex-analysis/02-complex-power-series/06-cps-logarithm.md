@@ -45,9 +45,8 @@ $$ \mathbb{C}^- = \mathbb{C} \setminus (-\infty, 0] , $$
 üzerinde süreklidir ve negatif gerçek eksenden geçerken $2\pi$ sıçrar (@def:hol-argument).
 
 ::: definition def:cps-principal-log (Esas logaritma)
-$\mathbb{C} \setminus \{0\}$ üzerinde
+$\mathbb{C} \setminus \{0\}$ üzerinde aşağıdaki eşitlikle verilen fonksiyona **esas logaritma** (principal logarithm) denir:
 $$ \operatorname{Log} z = \ln |z| + i \operatorname{Arg} z . $$ {#eq:cps-principal-log}
-ile verilen fonksiyona **esas logaritma** (principal logarithm) denir.
 :::
 
 ::: lean def:cps-principal-log

@@ -41,9 +41,9 @@ $$ \int |f| \, \eta w \le \lVert f \rVert_{L^{q/2}} \lVert \eta w \rVert_{L^s} \
 Burada $\lVert \nabla(\eta w) \rVert^2 \le 2 \int \eta^2 |\nabla w|^2 + 2 \int w^2 |\nabla \eta|^2$'dir. Küçük parçaların toplamı $\frac{a_0}{2} \int \eta^2 |\nabla w|^2$'dir; bu sonludur ve sol tarafa gider. $S \subset B_R$ olduğundan $|S|$'nin kuvveti $|S|^{1 - 2/q} \, |S|^{2\delta/n} \le C |S|^{1 - 2/q} R^{2\delta}$'dır. İki veri terimi de artık en çok $C R^{-2\delta} N_R^2 |S|^{1 - 2/q}$'dur.
 :::
 
-Buradan sonra denklemi unuturuz. Bütün $k \ge 0$ ve yukarıdaki gibi bütün $\eta$'lar için
+Buradan sonra denklemi unuturuz. Bütün $k \ge 0$ ve yukarıdaki gibi bütün $\eta$'lar için aşağıdaki eşitsizlik sağlanıyorsa, $w \in H^1(B_R)$'nin $B_R$'de $N \ge 0$ sayısıyla *düzey eşitsizliklerini sağladığını* söyleriz:
 $$ \int_{B_R} |\nabla (\eta (w - k)_+)|^2 \, dx \le C_0 \int_{B_R} (w - k)_+^2 |\nabla \eta|^2 \, dx + C_0 \, R^{-2\delta} N^2 \, |\{ \eta > 0 , \, w > k \}|^{1 - 2/q} . $$ {#eq:edg-levels}
-ise, $w \in H^1(B_R)$'nin $B_R$'de $N \ge 0$ sayısıyla *düzey eşitsizliklerini sağladığını* söyleriz. @lem:edg-caccioppoli gereğince bir $u$ alt çözümünün $N = N_R$ ile bu özelliği vardır ve her $c$ sabiti için $u - c$'nin de vardır. Ayrı bir adın nedeni sınırdır; orada @sec:edg-boundary aynı eşitsizlikleri, hiçbir denklemi çözmeyen bir fonksiyon için kullanır.
+@lem:edg-caccioppoli gereğince bir $u$ alt çözümünün $N = N_R$ ile bu özelliği vardır ve her $c$ sabiti için $u - c$'nin de vardır. Ayrı bir adın nedeni sınırdır; orada @sec:edg-boundary aynı eşitsizlikleri, hiçbir denklemi çözmeyen bir fonksiyon için kullanır.
 
 ## İki kuvvet arasında bir yarış
 

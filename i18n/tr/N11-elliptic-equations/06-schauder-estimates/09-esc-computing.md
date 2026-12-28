@@ -66,9 +66,9 @@ Tek bir ölçek hiçbir şey ispatlamaz. $2^{-3}$ ölçeğinde ikinci fonksiyon,
 
 ## Bir ızgarada yürüyüş
 
-Süreklilik yöntemi bilgisayarda olduğu gibi çalıştırılabilir. Sınır değerleri sıfır olmak üzere $(0, 1)$ aralığını, $L_0 u = -u''$'yü ve
+Süreklilik yöntemi bilgisayarda olduğu gibi çalıştırılabilir. Sınır değerleri sıfır olmak üzere $(0, 1)$ aralığını, $L_0 u = -u''$'yü ve şunları alırız:
 $$ L_1 u = -\big( 1 + 2 \, |x - \tfrac12|^{1/2} \big) u'' + 3x \, u' + 5u , \qquad f = \sqrt x . $$ {#eq:esc-walk}
-alırız. $u''$'nün katsayısı $\frac12$ üssüyle Hölder süreklidir ve $\frac12$'de türevi yoktur. $n$ iç noktası olan bir ızgarada merkezi farklar $L_0$ ve $L_1$'i matrislere dönüştürür. $L_0$'ın tersi bilinir: Green fonksiyonunun değerlerinden oluşur.
+$u''$'nün katsayısı $\frac12$ üssüyle Hölder süreklidir ve $\frac12$'de türevi yoktur. $n$ iç noktası olan bir ızgarada merkezi farklar $L_0$ ve $L_1$'i matrislere dönüştürür. $L_0$'ın tersi bilinir: Green fonksiyonunun değerlerinden oluşur.
 
 ::: algorithm alg:esc-continuation (Süreklilik yöntemi)
 Girdi: $L_0$, $L_1$ ve $L_0^{-1}$. Çıktı: $L_1^{-1}$. $t = 0$ ile başlayın. $t < 1$ olduğu sürece $E = (L_0 - L_1) L_t^{-1}$ olsun ve $d \, \lVert E \rVert \le \frac12$ olan olabildiğince büyük bir $d \le 1 - t$ seçin. @eq:esc-walk-series ile $L_{t+d}^{-1}$'i hesaplayın ve yeni $t$ olarak $t + d$'yi alın.

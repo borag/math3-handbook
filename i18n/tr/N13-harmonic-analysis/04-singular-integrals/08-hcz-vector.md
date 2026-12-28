@@ -41,9 +41,9 @@ Monoton yakınsaklık gereğince aynısı sonsuz diziler için geçerlidir.
 $p = 1$ ve $p = \infty$'da $L^p$ üzerindeki sınırlar geçersizdir. $1_{[0,1]}$'in Hilbert dönüşümü $\frac1\pi \log \big| \frac{x}{x - 1} \big|$'dir (@exr:plch-hilbert-interval). $\infty$'da integrallenebilir değildir, $0$ ve $1$ yakınında da sınırlı değildir. Sınırlar ilk sorumuz için de geçersizdir.
 
 ::: example ex:hcz-endpoints ($p = 1$ ve $p = \infty$ için sınır yoktur)
-Düzlemde $\chi$, kompakt destekli ve birim disk üzerinde $\chi = 1$ olan pürüzsüz bir fonksiyon olsun. $0 < \varepsilon < 1$ için
+Düzlemde $\chi$, kompakt destekli ve birim disk üzerinde $\chi = 1$ olan pürüzsüz bir fonksiyon olsun. $0 < \varepsilon < 1$ için şunlar tanımlansın:
 $$ u_\varepsilon(x) = \chi(x) \log (\varepsilon^2 + |x|^2) , \qquad v_\varepsilon(x) = x_1 x_2 \, u_\varepsilon(x) . $$
-olsun. Birim diskin dışında $u_\varepsilon$'un ve türevlerinin $\varepsilon$'a bağlı olmayan sınırları vardır. Disk üzerinde $\Delta u_\varepsilon = \frac{4 \varepsilon^2}{(|x|^2 + \varepsilon^2)^2}$'dir, integrali en çok $4\pi$'dir, ve $\partial_1 \partial_2 u_\varepsilon = -\frac{4 x_1 x_2}{(|x|^2 + \varepsilon^2)^2}$'dir. Bunun mutlak değerinin integrali $8 \int_0^1 \frac{r^3}{(r^2 + \varepsilon^2)^2} dr \ge 8 \log \frac1\varepsilon - C$'dir. Demek ki @eq:hcz-question, $p = 1$ için geçersizdir. Ayrıca
+Birim diskin dışında $u_\varepsilon$'un ve türevlerinin $\varepsilon$'a bağlı olmayan sınırları vardır. Disk üzerinde $\Delta u_\varepsilon = \frac{4 \varepsilon^2}{(|x|^2 + \varepsilon^2)^2}$'dir, integrali en çok $4\pi$'dir, ve $\partial_1 \partial_2 u_\varepsilon = -\frac{4 x_1 x_2}{(|x|^2 + \varepsilon^2)^2}$'dir. Bunun mutlak değerinin integrali $8 \int_0^1 \frac{r^3}{(r^2 + \varepsilon^2)^2} dr \ge 8 \log \frac1\varepsilon - C$'dir. Demek ki @eq:hcz-question, $p = 1$ için geçersizdir. Ayrıca
 $$ \Delta v_\varepsilon = \frac{8 x_1 x_2}{|x|^2 + \varepsilon^2} + \frac{4 \varepsilon^2 x_1 x_2}{(|x|^2 + \varepsilon^2)^2} , \qquad \partial_1 \partial_2 v_\varepsilon(0) = 2 \log \varepsilon . $$ {#eq:hcz-endpoint}
 Disk üzerinde $|\Delta v_\varepsilon| \le \frac92$'dir, çünkü $2 |x_1 x_2| \le |x|^2$'dir. Demek ki @eq:hcz-question, $p = \infty$ için de geçersizdir.
 :::

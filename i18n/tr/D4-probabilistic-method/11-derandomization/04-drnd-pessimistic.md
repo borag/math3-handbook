@@ -40,9 +40,9 @@ $n, m \ge 1$ olmak üzere $S_1, \dots, S_m$, $[n]$'nin alt kümeleri olsun ve $t
 :::
 
 ::: proof
-$\chi(1), \dots, \chi(n)$ bağımsız, düzgün dağılımlı işaretler olsun ve $B$, bir $i$ için $\lvert \chi(S_i) \rvert \ge t$ olması olayı olsun. $\lambda = t/n > 0$ ve
+$\chi(1), \dots, \chi(n)$ bağımsız, düzgün dağılımlı işaretler olsun ve $B$, bir $i$ için $\lvert \chi(S_i) \rvert \ge t$ olması olayı olsun. $\lambda = t/n > 0$ olsun ve $Z$ şöyle tanımlansın:
 $$ Z = \sum_{i=1}^{m} e^{-\lambda t} \left( e^{\lambda \chi(S_i)} + e^{-\lambda \chi(S_i)} \right) . $$
-olsun. Terimler pozitiftir ve $\lvert \chi(S_i) \rvert \ge t$ ise $i$'nin terimi en az 1'dir. Dolayısıyla $B$ üzerinde $Z \ge 1$'dir ve $U_j = \mathbb{E}[Z \mid A(\chi(1), \dots, \chi(j))]$, $B$ için bir kötümser kestiricidir.
+Terimler pozitiftir ve $\lvert \chi(S_i) \rvert \ge t$ ise $i$'nin terimi en az 1'dir. Dolayısıyla $B$ üzerinde $Z \ge 1$'dir ve $U_j = \mathbb{E}[Z \mid A(\chi(1), \dots, \chi(j))]$, $B$ için bir kötümser kestiricidir.
 
 İlk $j$ işareti sabitleyin. $a_i$, $S_i$ içindeki sabitlenmiş işaretlerin toplamı ve $r_i$, $S_i$'nin $\{j+1, \dots, n\}$ içindeki noktalarının sayısı olsun. O zaman $e^{\lambda \chi(S_i)}$, $e^{\lambda a_i}$ ile, beklenen değeri $\cosh \lambda$ olan $r_i$ bağımsız $e^{\pm \lambda}$ çarpanının çarpımıdır. @prop:jd-functions-independent ve @thm:expectation-product-independent gereğince
 $$ U_j = \sum_{i=1}^{m} 2 e^{-\lambda t} \cosh(\lambda a_i) \, (\cosh \lambda)^{r_i} . $$ {#eq:drnd-balance-estimator}

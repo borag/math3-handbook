@@ -9,9 +9,9 @@ reviewed_by: ""
 $90^\circ$ dönme, düzlemi çeyrek tur döndürür. $-90^\circ$ dönme onu geri döndürür, bu yüzden iki matrisin çarpımı $I$ olur. Bu şekilde geri alınabilen bir matris tersinirdir ve onu geri alan matris onun tersidir.
 
 ::: definition def:inverse-matrix (Ters matris)
-$A$ bir $n \times n$ matris olsun. Bir $n \times n$ $B$ matrisi,
+$A$ bir $n \times n$ matris olsun. Bir $n \times n$ $B$ matrisi, şu eşitlikler sağlandığında $A$'nın bir **ters**idir (inverse):
 $$ AB = I \quad \text{ve} \quad BA = I . $$
-olduğunda $A$'nın bir **ters**idir (inverse). $A$'nın bir tersi varsa $A$ [tersinir]{.idx} bir matristir ve tersini $A^{-1}$ ile gösteririz. Tersi olmayan bir kare matris [tekil]{.idx} bir matristir.
+$A$'nın bir tersi varsa $A$ [tersinir]{.idx} bir matristir ve tersini $A^{-1}$ ile gösteririz. Tersi olmayan bir kare matris [tekil]{.idx} bir matristir.
 :::
 
 Bir matrisin en fazla bir tersi vardır. $B$ ve $C$'nin ikisi de $A$'nın tersiyse

@@ -12,9 +12,9 @@ $$ \int_{|x| > 2|y|} |K(x - y) - K(x)| \, dx \le A \qquad (y \in \mathbb{R}^n) ,
 $$ \bigg| \int_{r < |x| < R} K(x) \, dx \bigg| \le A \qquad (0 < r < R) . $$ {#eq:hcz-cancel}
 Birincisi büyüklüğü sınırlar, ikincisi Hörmander koşuludur. Üçüncüsü birbirini götürme koşuludur. @eq:hcz-log gereğince $|x|^{-n}$ için sağlanmaz ve $K$'nin $0$ çevresindeki her küre üzerindeki ortalaması $0$ ise sağlanır.
 
-$K(y) f(x - y)$'nin integrali mutlak yakınsamaz, bu yüzden $0$ çevresinde bir yuvarı kesip çıkarırız. $0 < \varepsilon < R$ için
+$K(y) f(x - y)$'nin integrali mutlak yakınsamaz, bu yüzden $0$ çevresinde bir yuvarı kesip çıkarırız. $0 < \varepsilon < R$ için şunlar tanımlansın:
 $$ T_{\varepsilon,R} f(x) = \int_{\varepsilon < |y| < R} K(y) f(x - y) \, dy , \qquad T_\varepsilon f(x) = \int_{|y| > \varepsilon} K(y) f(x - y) \, dy . $$ {#eq:hcz-truncation}
-olsun. Bunlar $K$ ile evrişimin kesilmeleridir. $T_{\varepsilon,R}$'nin çekirdeği $L^1$'dedir, dolayısıyla $T_{\varepsilon,R}$ her $L^p$'yi kendisine götürür. Young eşitsizliğinin verdiği norm $\log \frac R\varepsilon$ gibi büyür. $1 \le p < \infty$ olmak üzere $f \in L^p$ için $T_\varepsilon f(x)$, Hölder eşitsizliği gereğince her $x$ için mutlak yakınsar, çünkü $|y|^{-n} 1_{\{|y| > \varepsilon\}}$ sınırlıdır ve $L^{p'}$'dedir.
+Bunlar $K$ ile evrişimin kesilmeleridir. $T_{\varepsilon,R}$'nin çekirdeği $L^1$'dedir, dolayısıyla $T_{\varepsilon,R}$ her $L^p$'yi kendisine götürür. Young eşitsizliğinin verdiği norm $\log \frac R\varepsilon$ gibi büyür. $1 \le p < \infty$ olmak üzere $f \in L^p$ için $T_\varepsilon f(x)$, Hölder eşitsizliği gereğince her $x$ için mutlak yakınsar, çünkü $|y|^{-n} 1_{\{|y| > \varepsilon\}}$ sınırlıdır ve $L^{p'}$'dedir.
 
 ## $L^2$ üzerindeki sınır
 

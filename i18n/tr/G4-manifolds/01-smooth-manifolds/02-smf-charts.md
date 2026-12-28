@@ -25,9 +25,9 @@ olur. Burada $\varphi_S$, $S$'den yapılan izdüşümdür ve $S^2 \setminus \{ S
 :::
 
 ::: example ex:smf-stereographic (Stereografik haritanın tersi)
-$\varphi_N$ dönüşümünün $U_N = S^2 \setminus \{ N \}$ kümesinden $\mathbb{R}^2$ üzerine bir homeomorfizma olduğunu ve tersinin
+$\varphi_N$ dönüşümünün $U_N = S^2 \setminus \{ N \}$ kümesinden $\mathbb{R}^2$ üzerine bir homeomorfizma olduğunu ve tersinin şu olduğunu kontrol edelim:
 $$ \varphi_N^{-1}(\mathbf{u}) = \frac{\big( 2u^1, \ 2u^2, \ \lVert \mathbf{u} \rVert^2 - 1 \big)}{\lVert \mathbf{u} \rVert^2 + 1} . $$ {#eq:smf-stereo-inverse}
-olduğunu kontrol edelim. Sağ tarafa $\sigma(\mathbf{u})$ deyin ve $s = \lVert \mathbf{u} \rVert^2$ yazın. $4s + (s - 1)^2 = (s + 1)^2$ olduğu için $\sigma(\mathbf{u})$ noktası küre üzerindedir ve üçüncü koordinatı $(s - 1)/(s + 1)$, $1$'den küçüktür. İlk iki koordinatı $2\mathbf{u}/(s + 1)$'dir ve $1 - (s - 1)/(s + 1) = 2/(s + 1)$ olduğundan $\varphi_N(\sigma(\mathbf{u})) = \mathbf{u}$ olur.
+Sağ tarafa $\sigma(\mathbf{u})$ deyin ve $s = \lVert \mathbf{u} \rVert^2$ yazın. $4s + (s - 1)^2 = (s + 1)^2$ olduğu için $\sigma(\mathbf{u})$ noktası küre üzerindedir ve üçüncü koordinatı $(s - 1)/(s + 1)$, $1$'den küçüktür. İlk iki koordinatı $2\mathbf{u}/(s + 1)$'dir ve $1 - (s - 1)/(s + 1) = 2/(s + 1)$ olduğundan $\varphi_N(\sigma(\mathbf{u})) = \mathbf{u}$ olur.
 
 Ters sırada, $p = (x, y, z) \in U_N$ ve $\mathbf{u} = \varphi_N(p)$ olsun. O zaman $s = (x^2 + y^2)/(1 - z)^2 = (1 - z^2)/(1 - z)^2 = (1 + z)/(1 - z)$ olur. Böylece $s + 1 = 2/(1 - z)$ ve $s - 1 = 2z/(1 - z)$ bulunur ve $\sigma(\mathbf{u}) = (x, y, z)$ olur. Her iki dönüşüm de paydaları $0$ olmayan polinomların oranı olduğu için süreklidir. Demek ki $\varphi_N$ bir homeomorfizmadır. $z$ yerine $-z$ konularak yapılan aynı hesap $\varphi_S$ için de geçerlidir. G1, çemberin durumunu @prop:tmap-stereographic içinde yapmıştı.
 :::

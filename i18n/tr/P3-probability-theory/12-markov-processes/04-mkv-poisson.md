@@ -18,9 +18,9 @@ $\lambda > 0$ olsun. Hızı $\lambda$ olan bir **Poisson süreci** (Poisson proc
 3. $s < t$ için $N_t - N_s \sim \operatorname{Poisson}(\lambda (t - s))$ olur.
 :::
 
-Sonlu boyutlu dağılımlar 2. ve 3. maddelerle belirlenir. Bu yüzden hızı $\lambda$ olan bütün Poisson süreçlerinin yollar üzerindeki dağılımı aynıdır. Kurulum, tezgâh örneğindeki gibidir. $G_1, G_2, \ldots$, $\operatorname{Exp}(\lambda)$ dağılımlı bağımsız değişkenler olsun. $T_n = G_1 + \cdots + G_n$ varış zamanları olsun ($T_0 = 0$) ve
+Sonlu boyutlu dağılımlar 2. ve 3. maddelerle belirlenir. Bu yüzden hızı $\lambda$ olan bütün Poisson süreçlerinin yollar üzerindeki dağılımı aynıdır. Kurulum, tezgâh örneğindeki gibidir. $G_1, G_2, \ldots$, $\operatorname{Exp}(\lambda)$ dağılımlı bağımsız değişkenler olsun. $T_n = G_1 + \cdots + G_n$ varış zamanları olsun ($T_0 = 0$) ve $N_t$ şöyle tanımlansın:
 $$ N_t = \#\{n \ge 1 : T_n \le t\} . $$ {#eq:mkv-gaps}
-olsun. Güçlü yasaya göre $T_n / n \to 1 / \lambda$ olur. Dolayısıyla hemen hemen kesin olarak $T_n \to \infty$ olur ve her $t$ için $N_t$ sonludur. 1. madde bu olay üzerinde sağlanır.
+Güçlü yasaya göre $T_n / n \to 1 / \lambda$ olur. Dolayısıyla hemen hemen kesin olarak $T_n \to \infty$ olur ve her $t$ için $N_t$ sonludur. 1. madde bu olay üzerinde sağlanır.
 
 ::: theorem thm:mkv-poisson-increments (Sayılar Poisson dağılımlıdır)
 @eq:mkv-gaps ile verilen süreç, hızı $\lambda$ olan bir Poisson sürecidir. Ayrıca her $t \ge 0$ için kaydırılmış $N_{t+u} - N_t$, $u \ge 0$ süreci, hızı $\lambda$ olan bir Poisson sürecidir ve $\mathcal{F}_t = \sigma(N_s : s \le t)$'den bağımsızdır.

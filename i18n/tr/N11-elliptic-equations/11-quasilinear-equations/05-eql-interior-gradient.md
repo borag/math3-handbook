@@ -15,9 +15,9 @@ Bir çözüm ve ötelemesi. (a) $U$ diski, kaydırılmış $U - \tau$ diski ve o
 :::
 
 ::: proposition prop:eql-gradient-maximum (En büyük eğim sınırdadır)
-$u \in C^2(U) \cap C(\bar U)$, $U$'da $Qu = 0$ ile verilsin ve
+$u \in C^2(U) \cap C(\bar U)$, $U$'da $Qu = 0$ ile verilsin ve şu koşul sağlansın:
 $$ |u(x) - u(x_0)| \le K \, |x - x_0| \qquad \text{şunların hepsi için: } x \in \bar U , \ x_0 \in \partial U . $$
-olsun. O zaman her $x, y \in \bar U$ için $|u(x) - u(y)| \le K |x - y|$'dir. Özel olarak $U$'da $|\nabla u| \le K$'dir.
+O zaman her $x, y \in \bar U$ için $|u(x) - u(y)| \le K |x - y|$'dir. Özel olarak $U$'da $|\nabla u| \le K$'dir.
 :::
 
 ::: proof

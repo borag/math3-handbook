@@ -52,9 +52,9 @@ $t$'ye göre eğriler jeodeziktir, dolayısıyla $D_t \partial_t f = 0$'dır. $s
 $$ (J^i)'' + r_{ij}(t) J^j = 0 , \qquad r_{ij} = \langle R_\gamma E_j, E_i \rangle , $$ {#eq:jac-system}
 $(J^i, (J^i)')$ için birinci mertebeden bir sistem olarak doğrusaldır, dolayısıyla $[a, b]$'nin tamamı üzerinde tek bir sabitle Lipschitz'dir. @thm:cmap-picard-lindelof gereğince her başlangıç değerleri ikilisi için $[a, b]$ üzerinde tek bir çözüm vardır. Çözümlerin toplamları ve katları çözümdür. Dolayısıyla $J \mapsto (J(a), J'(a))$, $T_{\gamma(a)}M \times T_{\gamma(a)}M$ üzerine bir doğrusal izomorfizmadır.
 
-3\. $J$ bir Jacobi alanı olsun ve $\sigma(s)$, $\sigma(0) = \gamma(a)$ ve $\sigma'(0) = J(a)$ olan pürüzsüz bir eğri olsun. $W(s) \in T_{\sigma(s)}M$, $\gamma'(a) + s J'(a)$'nın $\sigma$ boyunca $0$'dan $s$'ye paralel taşınmışı olsun. $s$'ye göre pürüzsüzdür ve $W(0) = \gamma'(a)$ ve $D_s W(0) = J'(a)$'dır. @fig:jac-variation içindeki gibi
+3\. $J$ bir Jacobi alanı olsun ve $\sigma(s)$, $\sigma(0) = \gamma(a)$ ve $\sigma'(0) = J(a)$ olan pürüzsüz bir eğri olsun. $W(s) \in T_{\sigma(s)}M$, $\gamma'(a) + s J'(a)$'nın $\sigma$ boyunca $0$'dan $s$'ye paralel taşınmışı olsun. $s$'ye göre pürüzsüzdür ve $W(0) = \gamma'(a)$ ve $D_s W(0) = J'(a)$'dır. @fig:jac-variation içindeki gibi şunu tanımlayın:
 $$ f(s, t) = \gamma_{W(s)}(t - a) . $$ {#eq:jac-family}
-tanımlayın. @thm:rgeo-geodesic-flow teoreminin 2\. maddesi gereğince, $\gamma_v(t)$'nin var olduğu $(t, v)$ ikilileri, üzerinde $\gamma_v(t)$'nin pürüzsüz olduğu bir açık küme oluşturur. Bu küme, $a \le t \le b$ olan bütün $(t - a, W(0))$'ların kompakt kümesini içerir. Dolayısıyla $|s|$ küçükse her $t \in [a, b]$ için $(t - a, W(s))$'yi içerir ve $f$ orada tanımlı ve pürüzsüzdür.
+@thm:rgeo-geodesic-flow teoreminin 2\. maddesi gereğince, $\gamma_v(t)$'nin var olduğu $(t, v)$ ikilileri, üzerinde $\gamma_v(t)$'nin pürüzsüz olduğu bir açık küme oluşturur. Bu küme, $a \le t \le b$ olan bütün $(t - a, W(0))$'ların kompakt kümesini içerir. Dolayısıyla $|s|$ küçükse her $t \in [a, b]$ için $(t - a, W(s))$'yi içerir ve $f$ orada tanımlı ve pürüzsüzdür.
 
 1\. madde gereğince $\partial_s f(0, \cdot)$ bir Jacobi alanıdır. $a$'daki değeri $\sigma'(0) = J(a)$'dır. Oradaki türevi $D_t \partial_s f = D_s \partial_t f = D_s W(0) = J'(a)$'dır. 2\. madde gereğince bu alan $J$'dir.
 :::

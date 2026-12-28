@@ -26,9 +26,9 @@ $F$ her kuazi izomorfizmayı bir izomorfizmaya gönderiyorsa homotop $f, g\colon
 :::
 
 ::: proof
-$C$, $C^i = A^i \oplus A^{i+1} \oplus A^i$ ve
+$C$, $C^i = A^i \oplus A^{i+1} \oplus A^i$ olan ve diferansiyeli şöyle tanımlanan kompleks olsun:
 $$ d(a, a', b) = (da + a',\ -da',\ db - a') . $$ {#eq:dcat-cylinder}
-olan kompleks olsun. O zaman $d^2 = 0$'dır, çünkü $d(da + a') - da' = 0$ ve $d(db - a') + da' = 0$'dır. $p(a, a', b) = a + b$ dönüşümü bir $C \to A$ morfizmasıdır. $i_0(a) = (a, 0, 0)$ ve $i_1(b) = (0, 0, b)$ içermeleri $pi_0 = pi_1 = 1$ olan morfizmalardır. $s(a, a', b) = (0, b, 0)$ için $1 - i_0p = -(ds + sd)$ elde ederiz. Dolayısıyla $p$ bir homotopi denkliğidir ve bu nedenle bir kuazi izomorfizmadır. Dolayısıyla $F(i_0) = F(p)^{-1} = F(i_1)$ olur.
+O zaman $d^2 = 0$'dır, çünkü $d(da + a') - da' = 0$ ve $d(db - a') + da' = 0$'dır. $p(a, a', b) = a + b$ dönüşümü bir $C \to A$ morfizmasıdır. $i_0(a) = (a, 0, 0)$ ve $i_1(b) = (0, 0, b)$ içermeleri $pi_0 = pi_1 = 1$ olan morfizmalardır. $s(a, a', b) = (0, b, 0)$ için $1 - i_0p = -(ds + sd)$ elde ederiz. Dolayısıyla $p$ bir homotopi denkliğidir ve bu nedenle bir kuazi izomorfizmadır. Dolayısıyla $F(i_0) = F(p)^{-1} = F(i_1)$ olur.
 
 $f - g = ds + sd$ olsun. O zaman $h(a, a', b) = fa + sa' + gb$ bir $C \to B$ morfizmasıdır, çünkü $dfa + dsa' + dgb$ ile $f(da + a') - sda' + g(db - a')$'nün farkı $dsa' + sda' - (f - g)a' = 0$'dır. Şimdi $hi_0 = f$ ve $hi_1 = g$'dir, dolayısıyla $F(f) = F(h)F(i_0) = F(h)F(i_1) = F(g)$ olur.
 :::

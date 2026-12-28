@@ -12,9 +12,9 @@ Mertebesi 1 olan kodların, elemanları 1 ve $-1$ olan matrislerle ikinci bir be
 
 Mertebesi $N$ olan bir Hadamard matrisi, elemanları 1 ve $-1$ olan ve $H H^{\mathsf T} = N I$ eşitliğini sağlayan $N \times N$'lik bir $H$ matrisidir. Demek ki farklı herhangi iki satır ortogonaldir: konumların yarısında aynıdırlar.
 
-Sylvester'ın kuruluşu mertebeyi iki katına çıkarır. $H_0 = (1)$ ve
+Sylvester'ın kuruluşu mertebeyi iki katına çıkarır. $H_0 = (1)$ olsun ve $H_{m+1}$ şöyle tanımlansın:
 $$ H_{m+1} = \begin{pmatrix} H_m & H_m \\ H_m & -H_m \end{pmatrix} . $$ {#eq:rmc-sylvester}
-olsun. $H_m$'nin satırlarını ve sütunlarını, bizim sıramızla, $\mathbb{F}_2^m$'nin noktalarıyla numaralayın. O zaman $a$ satırındaki ve $x$ sütunundaki eleman şudur:
+$H_m$'nin satırlarını ve sütunlarını, bizim sıramızla, $\mathbb{F}_2^m$'nin noktalarıyla numaralayın. O zaman $a$ satırındaki ve $x$ sütunundaki eleman şudur:
 $$ (-1)^{a \cdot x} , \qquad a \cdot x = a_1 x_1 + \dots + a_m x_m \in \mathbb{F}_2 . $$ {#eq:rmc-character}
 Gerçekten de işaret yalnızca son blokta, $a_{m+1} = x_{m+1} = 1$ olduğu yerde değişir. İki $a \ne a'$ satırı, $(a - a') \cdot x = 0$ olan noktalarda aynıdır. Bunlar bütün noktaların yarısıdır, dolayısıyla $H_m$, mertebesi $2^m$ olan bir Hadamard matrisidir (@fig:rmc-hadamard).
 

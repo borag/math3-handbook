@@ -38,9 +38,9 @@ $G$ ve $H$, bir $I$ aralığında aynı $f$ fonksiyonunun ters türevleri olsun.
 :::
 
 ::: proof
-$D = G - H$ olsun. O zaman $D$, $I$ üzerinde türevlenebilirdir ve $D' = f - f = 0$ olur (@thm:derivative-rules). $x < y$, $I$ içinde iki nokta olsun. Türevlenebilir bir fonksiyon sürekli olduğu için (@thm:differentiable-continuous) $D$, $[x, y]$ üzerinde süreklidir; bir uç noktadaki tek yönlü durumun ispatı aynıdır. Ayrıca $D$, $(x, y)$ üzerinde türevlenebilirdir. Ortalama değer teoremi (@thm:mean-value), $(x, y)$ içinde
+$D = G - H$ olsun. O zaman $D$, $I$ üzerinde türevlenebilirdir ve $D' = f - f = 0$ olur (@thm:derivative-rules). $x < y$, $I$ içinde iki nokta olsun. Türevlenebilir bir fonksiyon sürekli olduğu için (@thm:differentiable-continuous) $D$, $[x, y]$ üzerinde süreklidir; bir uç noktadaki tek yönlü durumun ispatı aynıdır. Ayrıca $D$, $(x, y)$ üzerinde türevlenebilirdir. Ortalama değer teoremi (@thm:mean-value), $(x, y)$ içinde şunu sağlayan bir $c$ noktası verir:
 $$ D(y) - D(x) = D'(c) (y - x) = 0 . $$
-olacak şekilde bir $c$ noktası verir. Demek ki $D$, $I$ içindeki bütün noktalarda aynı $C$ değerini alır. Bu, $D$ fonksiyonu için @prop:zero-derivative-constant önermesidir.
+Demek ki $D$, $I$ içindeki bütün noktalarda aynı $C$ değerini alır. Bu, $D$ fonksiyonu için @prop:zero-derivative-constant önermesidir.
 :::
 
 ::: pitfall pit:ftc-not-an-interval
@@ -57,9 +57,9 @@ $$ \int_a^b G'(x) \, dx = G(b) - G(a) . $$ {#eq:ftc-second}
 :::
 
 ::: proof
-$P = \{x_0, \dots, x_n\}$, $[a, b]$ aralığının bir bölüntüsü olsun. Her $[x_{k-1}, x_k]$ parçasında $G$ süreklidir ve $(x_{k-1}, x_k)$ üzerinde türevlenebilirdir. Ortalama değer teoremine (@thm:mean-value) göre $(x_{k-1}, x_k)$ içinde
+$P = \{x_0, \dots, x_n\}$, $[a, b]$ aralığının bir bölüntüsü olsun. Her $[x_{k-1}, x_k]$ parçasında $G$ süreklidir ve $(x_{k-1}, x_k)$ üzerinde türevlenebilirdir. Ortalama değer teoremine (@thm:mean-value) göre $(x_{k-1}, x_k)$ içinde şunu sağlayan bir $c_k$ noktası vardır:
 $$ G(x_k) - G(x_{k-1}) = G'(c_k) \, \Delta x_k . $$
-olacak şekilde bir $c_k$ noktası vardır. $G'(c_k)$ değeri, $G'$ fonksiyonunun o parçadaki infimumu $m_k$ ile supremumu $M_k$ arasındadır. $\Delta x_k > 0$ ile çarpar ve $k$ üzerinden toplarız. Ortadaki toplam teleskopiktir:
+$G'(c_k)$ değeri, $G'$ fonksiyonunun o parçadaki infimumu $m_k$ ile supremumu $M_k$ arasındadır. $\Delta x_k > 0$ ile çarpar ve $k$ üzerinden toplarız. Ortadaki toplam teleskopiktir:
 $$ L(G', P) \le \sum_{k=1}^{n} \big( G(x_k) - G(x_{k-1}) \big) = G(b) - G(a) \le U(G', P) . $$
 Demek ki $G(b) - G(a)$ sayısı, her $P$ bölüntüsü için $G'$ fonksiyonunun alt toplamı ile üst toplamı arasındadır. $G'$ integrallenebilir olduğundan, bu özelliğe sahip tek sayı onun integralidir (@def:riemann-integral). Böylece $\int_a^b G' = G(b) - G(a)$ olur.
 :::

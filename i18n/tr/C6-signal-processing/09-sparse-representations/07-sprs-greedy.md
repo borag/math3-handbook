@@ -85,9 +85,9 @@ Bir adım, sütunlarla çarpımlar için yaklaşık $2mN$, Gram-Schmidt adımı 
 ## Açgözlü seçim ne zaman doğrudur
 
 ::: theorem thm:sprs-pursuit (Dik eşleme takibiyle tam geri kazanma) {lean="none: the exact recovery by orthogonal matching pursuit needs the algorithm of def:sprs-pursuit, which the Lean files do not model"}
-$A$, eşevreliliği $\mu > 0$ olan bir sözlük olsun. $k = \lVert x \rVert_0 \ge 1$ ve
+$A$, eşevreliliği $\mu > 0$ olan bir sözlük olsun. $y = Ax$, $k = \lVert x \rVert_0 \ge 1$ olsun ve şu koşul sağlansın:
 $$ k < \frac12 \Big( 1 + \frac1\mu \Big) . $$ {#eq:sprs-pursuit-condition}
-olmak üzere $y = Ax$ olsun. O zaman dik eşleme takibi her adımda $\operatorname{supp} x$'in bir indisini seçer ve tam $k$ adımdan sonra $x^{(k)} = x$ ile durur.
+O zaman dik eşleme takibi her adımda $\operatorname{supp} x$'in bir indisini seçer ve tam $k$ adımdan sonra $x^{(k)} = x$ ile durur.
 :::
 
 ::: proof

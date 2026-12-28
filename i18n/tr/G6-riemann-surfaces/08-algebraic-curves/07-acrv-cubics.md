@@ -23,9 +23,9 @@ Demek ki pürüzsüz bir $C$ düzlem kübiğinin rasyonel fonksiyonlarla bir par
 $C$ pürüzsüz bir düzlem kübiği olsun. @prop:acrv-plane-genus gereğince bir doğrunun $C$ üzerindeki böleninin derecesi $3$'tür. Bir doğrunun böleni $P + Q + R$ ise doğrunun $C$ ile $P, Q, R$'de karşılaştığını söyleriz. Doğru bir teğetse noktalardan ikisi eşittir. *Büküm*, $3O$ bir doğrunun böleni olacak biçimde bir $O$ noktasıdır.
 
 ::: proposition prop:acrv-group-law (Bir doğru üzerindeki üç nokta) {lean="none: the proof uses the theorem of Abel and the theorem that a surface of genus 1 is a torus, which Mathlib does not have"}
-$C$ pürüzsüz bir düzlem kübiği, $O \in C$ olsun ve $A \colon C \to \mathbb{C}/\Lambda$, @thm:ajac-genus-one teoremindeki, başlangıç noktası $O$ olan biholomorf dönüşüm olsun. Bütün $P, Q, R \in C$ için
+$C$ pürüzsüz bir düzlem kübiği, $O \in C$ olsun ve $A \colon C \to \mathbb{C}/\Lambda$, @thm:ajac-genus-one teoremindeki, başlangıç noktası $O$ olan biholomorf dönüşüm olsun. Bütün $P, Q, R \in C$ için şu denkliği sağlayan bir $s \in \mathbb{C}/\Lambda$ vardır:
 $$ P + Q + R \text{ bir doğrunun bölenidir} \iff A(P) + A(Q) + A(R) = s . $$ {#eq:acrv-group-law}
-olacak biçimde bir $s \in \mathbb{C}/\Lambda$ vardır. $s = 0$ ancak ve ancak $O$ bir bükümse doğrudur. $C$ kübiğinin tam olarak $9$ bükümü vardır.
+$s = 0$ ancak ve ancak $O$ bir bükümse doğrudur. $C$ kübiğinin tam olarak $9$ bükümü vardır.
 :::
 
 ::: proof

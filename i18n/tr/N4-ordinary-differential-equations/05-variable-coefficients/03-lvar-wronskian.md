@@ -70,9 +70,9 @@ $y'' + \frac{t}{4} y' + y = 0$ denkleminin, $(y_1, y_1')(0) = (1, 0)$ ve $(y_2, 
 Keyfî fonksiyonlar için yalnızca bir yön kalır. Bir noktada $W(y_1, \dots, y_n)(t_0) \ne 0$ ise fonksiyonlar bağımsızdır. $J$ üzerindeki bir $\sum c_k y_k = 0$ bağıntısının $n - 1$ kez türevi alınabilir. Bu, $c_k$ için $t_0$ noktasında @eq:lvar-wronskian-scalar matrisini taşıyan bir doğrusal sistem verir, dolayısıyla bütün $c_k = 0$ olur. Karşıtı geçersizdir.
 
 ::: example ex:lvar-wronskian-counter (Wronskiyeni sıfır olan bağımsız fonksiyonlar)
-$\mathbb{R}$ üzerinde $y_1(t) = t^3$ ve $y_2(t) = t^2 |t|$ olsun. İkisi de $C^2$ sınıfındandır ve $y_2' = 3t|t|$, $y_2'' = 6|t|$ olur. Wronskiyenleri
+$\mathbb{R}$ üzerinde $y_1(t) = t^3$ ve $y_2(t) = t^2 |t|$ olsun. İkisi de $C^2$ sınıfındandır ve $y_2' = 3t|t|$, $y_2'' = 6|t|$ olur. Wronskiyenleri şudur:
 $$ t^3 \cdot 3t|t| - 3t^2 \cdot t^2 |t| = 0 \qquad \text{şu değerlerin her biri için: } t . $$
-şeklindedir. Ama bunlar $\mathbb{R}$ üzerinde bağımsızdır: $t > 0$ için $y_2 = y_1$, $t < 0$ için $y_2 = -y_1$ olduğundan $y_2 = c y_1$ eşitliğini sağlayan bir $c$ sabiti yoktur. @prop:lvar-wronskian-zero gereğince bunlar, $\mathbb{R}$ üzerinde sürekli $p$ ve $q$ ile yazılan aynı $y'' + p y' + q y = 0$ denkleminin iki çözümü olamaz.
+Ama bunlar $\mathbb{R}$ üzerinde bağımsızdır: $t > 0$ için $y_2 = y_1$, $t < 0$ için $y_2 = -y_1$ olduğundan $y_2 = c y_1$ eşitliğini sağlayan bir $c$ sabiti yoktur. @prop:lvar-wronskian-zero gereğince bunlar, $\mathbb{R}$ üzerinde sürekli $p$ ve $q$ ile yazılan aynı $y'' + p y' + q y = 0$ denkleminin iki çözümü olamaz.
 :::
 
 ::: check chk:lvar-wronskian

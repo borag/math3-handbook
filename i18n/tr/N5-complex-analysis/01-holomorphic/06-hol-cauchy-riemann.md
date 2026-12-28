@@ -15,9 +15,9 @@ Bu kısım, hangi gerçek türevlerin karmaşık türev olduğunu araştırır.
 @sec:hol-polar kısmına göre $c = p + iq$ ile çarpma, $\mathbb{R}^2$'nin, matrisi @eq:hol-rotation-matrix eşitliğindeki matris olan doğrusal dönüşümüdür. Bu matrisin köşegen elemanları eşit, köşegen dışındaki elemanları ise birbirinin ters işaretlisidir. Bir $\mathbb{R}^2 \to \mathbb{R}^2$ doğrusal dönüşümü, ancak ve ancak matrisi bu biçimdeyse bir karmaşık sayıyla çarpmadır.
 
 ::: theorem thm:hol-cauchy-riemann (Cauchy-Riemann denklemleri)
-$U$ açık kümesi üzerinde $f = u + iv$ olsun ve $a \in U$ olsun. O zaman $f$, ancak ve ancak $a$'da bir tam türevi varsa ve $a$'daki kısmi türevleri
+$U$ açık kümesi üzerinde $f = u + iv$ olsun ve $a \in U$ olsun. O zaman $f$, ancak ve ancak $a$'da bir tam türevi varsa ve $a$'daki kısmi türevleri şu denklemleri sağlıyorsa $a$'da karmaşık türevlenebilirdir:
 $$ u_x = v_y, \qquad u_y = -v_x . $$ {#eq:hol-cauchy-riemann}
-denklemlerini sağlıyorsa $a$'da karmaşık türevlenebilirdir. Bu durumda $f'(a) = u_x + i v_x = v_y - i u_y$ olur ve $a$'daki Jacobi determinantı $|f'(a)|^2$'dir.
+Bu durumda $f'(a) = u_x + i v_x = v_y - i u_y$ olur ve $a$'daki Jacobi determinantı $|f'(a)|^2$'dir.
 :::
 
 ::: proof

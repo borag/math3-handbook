@@ -41,9 +41,9 @@ Sonuç, $D^2 G$'nin bütün $\mathbb{R}^n$ üzerinde bir sınırını istemez. �
 ## Açıkça yazılabilen bir yüzey
 
 ::: example ex:eql-scherk (Scherk yüzeyi)
-$|x| < \frac\pi2$, $|y| < \frac\pi2$ karesinde
+$|x| < \frac\pi2$, $|y| < \frac\pi2$ karesinde $u$ şöyle tanımlansın:
 $$ u(x, y) = \log \frac{\cos y}{\cos x} . $$ {#eq:eql-scherk}
-olsun. O zaman $u_x = \tan x$, $u_y = - \tan y$, $u_{xy} = 0$, $u_{xx} = 1 + \tan^2 x$ ve $u_{yy} = - (1 + \tan^2 y)$'dir. Demek ki @eq:eql-lagrange sağlanır:
+O zaman $u_x = \tan x$, $u_y = - \tan y$, $u_{xy} = 0$, $u_{xx} = 1 + \tan^2 x$ ve $u_{yy} = - (1 + \tan^2 y)$'dir. Demek ki @eq:eql-lagrange sağlanır:
 $$ (1 + \tan^2 y)(1 + \tan^2 x) - (1 + \tan^2 x)(1 + \tan^2 y) = 0 . $$
 Birim disk karenin içindedir. Demek ki $u$, disk üzerinde, kendi sınır değerleri için @thm:eql-minimal-surface teoreminin çözümüdür. En büyük eğim $(\pm 1, 0)$ ve $(0, \pm 1)$ noktalarındadır ve $\tan 1 = 1.557$'dir. $|D^2 u|$ da orada, $1 + \tan^2 1 = 3.426$ değeriyle, en büyüktür. $g = u$ ile teoremin sınırı $K = 4.983$'tür. Gerçek eğim bunun altındadır, yaklaşık $3$'te biridir. @fig:eql-scherk yüzeyi gösteriyor.
 :::

@@ -11,9 +11,9 @@ reviewed_by: ""
 Bir operatör için bir sınır, eşlenik operatörü için bir sınıra denktir. Kısıtlamanın eşlenik operatörü, yüzey üzerindeki bir fonksiyondan $\mathbb{R}^n$ üzerinde bir fonksiyon kurar.
 
 ::: definition def:hrs-extension (Kısıtlama ve genişletme operatörleri) {lean="none: Mathlib has the Fourier integral of a function against a measure, but no extension operator of a surface"}
-$\mu$, $\mathbb{R}^n$ üzerinde sonlu bir Borel ölçüsü olsun. $f \in L^1(\mathbb{R}^n)$ için $Rf$, $\hat f$'nin $\mu$'nün desteğine kısıtlaması olsun. $g \in L^1(\mu)$ için
+$\mu$, $\mathbb{R}^n$ üzerinde sonlu bir Borel ölçüsü olsun. $f \in L^1(\mathbb{R}^n)$ için $Rf$, $\hat f$'nin $\mu$'nün desteğine kısıtlaması olsun. $g \in L^1(\mu)$ için $Eg$ şöyle tanımlansın:
 $$ Eg(x) = \int e^{2\pi i x \cdot \xi} \, g(\xi) \, d\mu(\xi) \qquad (x \in \mathbb{R}^n) . $$ {#eq:hrs-extension}
-olsun. $S$ pürüzsüz bir hiperyüzey, $\sigma$ onun yüzey ölçüsü ve $\mu = \psi\sigma$ ise $E$'ye **yüzeyin genişletme operatörü** (extension operator of a surface) denir.
+$S$ pürüzsüz bir hiperyüzey, $\sigma$ onun yüzey ölçüsü ve $\mu = \psi\sigma$ ise $E$'ye **yüzeyin genişletme operatörü** (extension operator of a surface) denir.
 :::
 
 $Eg$ fonksiyonu sınırlı ve süreklidir. Birim küre için bu, $|\xi| = 1$ olan $e^{2\pi i x \cdot \xi}$ düzlem dalgalarının bir toplamıdır. Bunların her biri $\Delta u = -4\pi^2 u$'yu sağlar, dolayısıyla $Eg$ de sağlar.

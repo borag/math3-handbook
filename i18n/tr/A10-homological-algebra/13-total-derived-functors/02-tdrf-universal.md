@@ -11,9 +11,9 @@ reviewed_by: ""
 $\mathcal{A}$ bir Abel kategorisi, $\mathcal{K}$ de $\mathsf{K}(\mathcal{A})$, $\mathsf{K}^+(\mathcal{A})$ ya da $\mathsf{K}^-(\mathcal{A})$ olsun. $Q\colon \mathcal{K} \to \mathcal{D}$ asiklik komplekslere göre bölüm funktörü olsun, dolayısıyla $\mathcal{D}$; $\mathsf{D}(\mathcal{A})$, $\mathsf{D}^+(\mathcal{A})$ ya da $\mathsf{D}^-(\mathcal{A})$'dır. $F\colon \mathcal{K} \to \mathcal{T}$ üçgenlenmiş bir funktör olsun. $F$ asiklik kompleksleri $0$'a göndermiyorsa hiçbir $G$ funktörü $GQ = F$ eşitliğini sağlamaz. $F$'ye bir yandan en yakın olan funktörü arıyoruz (@fig:tdrf-universal).
 
 ::: definition def:tdrf-right (Toplam türetilmiş funktörler)
-$F$'nin sağdan bir **toplam türetilmiş funktör**ü (total derived functor), şu türden bir $\eta\colon F \to \mathbf{R}F \circ Q$ doğal dönüşümü olan bir $\mathbf{R}F\colon \mathcal{D} \to \mathcal{T}$ funktörüdür. Her $G\colon \mathcal{D} \to \mathcal{T}$ funktörü ve her doğal $\theta\colon F \to G \circ Q$ için
+$F$'nin sağdan bir **toplam türetilmiş funktör**ü (total derived functor), şu türden bir $\eta\colon F \to \mathbf{R}F \circ Q$ doğal dönüşümü olan bir $\mathbf{R}F\colon \mathcal{D} \to \mathcal{T}$ funktörüdür. Her $G\colon \mathcal{D} \to \mathcal{T}$ funktörü ve her doğal $\theta\colon F \to G \circ Q$ için şunu sağlayan yalnız bir doğal $\bar\theta\colon \mathbf{R}F \to G$ vardır:
 $$ \theta_A = \bar\theta_A \circ \eta_A \quad \text{şu nesnelerin her biri için: } A . $$ {#eq:tdrf-universal}
-olan yalnız bir doğal $\bar\theta\colon \mathbf{R}F \to G$ vardır. Soldan bir toplam türetilmiş funktör, $\varepsilon\colon \mathbf{L}F \circ Q \to F$ ile birlikte, her $G \circ Q \to F$'nin $\varepsilon$ üzerinden yalnız bir biçimde çarpanlara ayrıldığı bir $\mathbf{L}F$ funktörüdür.
+Soldan bir toplam türetilmiş funktör, $\varepsilon\colon \mathbf{L}F \circ Q \to F$ ile birlikte, her $G \circ Q \to F$'nin $\varepsilon$ üzerinden yalnız bir biçimde çarpanlara ayrıldığı bir $\mathbf{L}F$ funktörüdür.
 :::
 
 ::: lean def:tdrf-right

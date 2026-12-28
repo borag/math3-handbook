@@ -37,9 +37,9 @@ $G = U(n)$ ve $T$ köşegen simit olsun. $n$ elemanı birbirinden farklı olan b
 :::
 
 ::: example ex:mtor-weyl-su2 ($SU(2)$'deki ve $SO(3)$'teki çember)
-$T$, $SU(2)$'deki $d(t) = \operatorname{diag}(e^{it}, e^{-it})$'lerin grubu olsun ve
+$T$, $SU(2)$'deki $d(t) = \operatorname{diag}(e^{it}, e^{-it})$'lerin grubu olsun ve şu $J$ matrisini alın:
 $$ J = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} , \qquad J\,d(t)\,J^{-1} = d(-t) , \qquad J^2 = -I . $$ {#eq:mtor-j}
-alın. Son örnekteki akıl yürütmeyle $N(T) = T \cup TJ$'dir. Demek ki $W$'nin iki elemanı vardır ve aşikâr olmayanı $T$ üzerinde $t \mapsto t^{-1}$'dir.
+Son örnekteki akıl yürütmeyle $N(T) = T \cup TJ$'dir. Demek ki $W$'nin iki elemanı vardır ve aşikâr olmayanı $T$ üzerinde $t \mapsto t^{-1}$'dir.
 
 $SO(3)$'te $T$, $z$ ekseni çevresindeki dönmelerin grubu olsun. $N(T)$'deki bir dönme $T$'nin eksenini kendisine götürür. $(0, 0, 1)$ vektörünü koruyorsa $T$'dedir. Bu vektörün işaretini değiştiriyorsa $z = 0$ düzlemine $-1$ determinantıyla etki eder, dolayısıyla orada bir yansımadır. O zaman yatay bir eksen çevresinde $180^\circ$'lik dönmedir. Demek ki $N(T)$, $T$'den ve bir çemberden daha oluşur (@fig:mtor-normalizer). $z = 0$ düzlemi üzerindeki etki aracılığıyla $O(2)$'ye izomorftur.
 :::

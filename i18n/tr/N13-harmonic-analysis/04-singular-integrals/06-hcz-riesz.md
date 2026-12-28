@@ -41,9 +41,9 @@ Bu, @eq:hcz-question sorusunu yanıtlar. $1 < p < \infty$ olan her $p$ için bü
 Riesz dönüşümleri $H$'nin $\mathbb{R}^n$'deki doğru karşılığıdır, çünkü koordinatlar gibi dönerler. $f_\rho(x) = f(\rho x)$ olduğunu anımsayın.
 
 ::: proposition prop:hcz-riesz-rotation (Koordinatlarla birlikte dönen operatörler) {lean="none: new; Mathlib has no Riesz transforms"}
-$n \ge 2$ olsun ve $T_1, \dots, T_n$, $L^2(\mathbb{R}^n)$ üzerinde çarpanları sınırlı operatörler olsun. Her $r > 0$ sayısı ve bütün $f$ için $T_j (f_r) = (T_j f)_r$ olduğunu ve her $\rho = (\rho_{jk})$ ortogonal matrisi için
+$n \ge 2$ olsun ve $T_1, \dots, T_n$, $L^2(\mathbb{R}^n)$ üzerinde çarpanları sınırlı operatörler olsun. Her $r > 0$ sayısı ve bütün $f$ için $T_j (f_r) = (T_j f)_r$ olduğunu ve her $\rho = (\rho_{jk})$ ortogonal matrisi için şunun geçerli olduğunu varsayalım:
 $$ T_j (f_\rho) = \sum_{k=1}^n \rho_{kj} \, (T_k f)_\rho \qquad (j = 1, \dots, n) . $$ {#eq:hcz-covariance}
-olduğunu varsayalım. O zaman bütün $j$ için $T_j = c R_j$ olan bir $c \in \mathbb{C}$ vardır. Riesz dönüşümleri bu koşulları sağlar.
+O zaman bütün $j$ için $T_j = c R_j$ olan bir $c \in \mathbb{C}$ vardır. Riesz dönüşümleri bu koşulları sağlar.
 :::
 
 $L^2(\mathbb{R}^n)$ üzerinde sınırlı bir operatörün sınırlı bir çarpanı, Bölüm 3'ün doğru üzerinde kullandığı gibi, ancak ve ancak operatör ötelemelerle değişmeliyse vardır. Önermenin ispatı @exr:hcz-riesz-rotation alıştırmasıdır. Çarpanlar cinsinden @eq:hcz-covariance, $m = (m_1, \dots, m_n)$ için $m(\rho\xi) = \rho \, m(\xi)$ der. Demek ki $m(\xi)$, $\xi$'yi sabit bırakan bütün $\rho$'lar altında sabit kalır ve $\xi$'nin bir katıdır. Düzlemde yansımalar gereklidir: $(-R_2, R_1)$ çifti @eq:hcz-covariance koşulunu bütün dönmeler için sağlar.

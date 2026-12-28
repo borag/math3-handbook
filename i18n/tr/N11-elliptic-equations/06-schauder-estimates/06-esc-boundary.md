@@ -14,9 +14,9 @@ $\{ x_n = 0 \}$ düzleminin bir $y$ noktası için $B_R^+(y) = \{ x \in B_R(y) :
 Üst yarım diskte $v = x_2 (1 + x_1 + \frac12 x_1^2 - \frac16 x_2^2)$ harmonik fonksiyonunun ve alt yarıda onun tek fonksiyon olarak yansıtılmışının düzey eğrileri. (a) $v$; pozitif düzeyler kesiksiz, negatif olanlar kesikli çizilmiştir. (b) Yine tek fonksiyon olan $\partial_1 v$. (c) Çift fonksiyon olan $\partial_2 v$; bu yüzden düz yüzde küçük olması gerekmez.
 :::
 
-Şekilde düz yüz üzerinde $\partial_1 v = 0$'dır, ama $\partial_2 v$ değildir. Demek ki $\nabla v$'nin karşılaştırılacağı doğru sabitler $e_n$'nin katlarıdır. Değerleri $\mathbb{R}^n$'de olan $g \in L^2(E)$ için
+Şekilde düz yüz üzerinde $\partial_1 v = 0$'dır, ama $\partial_2 v$ değildir. Demek ki $\nabla v$'nin karşılaştırılacağı doğru sabitler $e_n$'nin katlarıdır. Değerleri $\mathbb{R}^n$'de olan $g \in L^2(E)$ için $J_n(g, E)$ şöyle tanımlansın:
 $$ J_n(g, E) = \min_{m \in \mathbb{R}} \int_E |g - m e_n|^2 \, dx = \sum_{i<n} \int_E g_i^2 \, dx + J(g_n, E) . $$ {#eq:esc-oscillation-flat}
-olsun. O zaman $J(g, E) \le J_n(g, E)$'dir ve @eq:esc-oscillation-rules kuralları $J_n$ için de geçerlidir.
+O zaman $J(g, E) \le J_n(g, E)$'dir ve @eq:esc-oscillation-rules kuralları $J_n$ için de geçerlidir.
 
 ::: lemma lem:esc-half-decay (Yarım yuvarlarda azalma)
 $A_0$, @lem:esc-comparison lemmasındaki gibi sabit ve simetrik bir matris olsun. Değerleri $\mathbb{R}^n$'de olan $F \in L^2(B_R^+)$ olsun ve $w \in H^1(B_R^+)$'nın düz yüz üzerindeki izi $0$ olsun ve bu fonksiyon $B_R^+$'da $-\operatorname{div}(A_0 \nabla w) = -\operatorname{div} F$'yi sağlasın. O zaman $0 < r \le R$ için

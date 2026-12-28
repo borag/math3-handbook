@@ -21,9 +21,9 @@ Bir $X$ yüzeyi için $d$. mertebeden **yüzeyin simetrik kuvveti** (symmetric p
 
 İki bileşeni eşit olan bir noktada $X^d$'nin koordinatları harita vermez. $X = \mathbb{C}$ ve $d = 2$ için, $z_1 + z_2$ ve $z_1 z_2$ bilindiğinde sırasız $\{z_1, z_2\}$ ikilisi de bilinir. Bu fikir genel olarak işe yarar.
 
-$D = m_1 p_1 + \dots + m_r p_r$, farklı $p_i$ noktalarıyla ve $m_i \geq 1$ ile, olsun. $p_i$'lerin çevresinde, $z_i$ haritalarıyla ayrık $U_i$ harita diskleri seçin. $\mathcal{U}$, $\operatorname{Sym}^d X$'teki, her $i$ için $U_i$'de tam olarak $m_i$ noktası olan bölenlerin kümesi olsun. $x_1, \dots, x_{m_i}$, böyle bir $E$ böleninin $U_i$'deki noktalarıysa
+$D = m_1 p_1 + \dots + m_r p_r$, farklı $p_i$ noktalarıyla ve $m_i \geq 1$ ile, olsun. $p_i$'lerin çevresinde, $z_i$ haritalarıyla ayrık $U_i$ harita diskleri seçin. $\mathcal{U}$, $\operatorname{Sym}^d X$'teki, her $i$ için $U_i$'de tam olarak $m_i$ noktası olan bölenlerin kümesi olsun. $x_1, \dots, x_{m_i}$, böyle bir $E$ böleninin $U_i$'deki noktalarıysa $P_i$ şöyle tanımlansın:
 $$ P_i(T) = \prod_{k=1}^{m_i} \big( T - z_i(x_k) \big) = T^{m_i} - s_{i1} T^{m_i - 1} + \dots + (-1)^{m_i} s_{i m_i} . $$ {#eq:ajac-symmetric-chart}
-olsun. $s_{i1}, \dots, s_{i m_i}$ sayıları koordinatların temel simetrik fonksiyonlarıdır. Bütün $i$'ler için birlikte bunlar $d$ sayıdır.
+$s_{i1}, \dots, s_{i m_i}$ sayıları koordinatların temel simetrik fonksiyonlarıdır. Bütün $i$'ler için birlikte bunlar $d$ sayıdır.
 
 ::: proposition prop:ajac-symmetric-power (Simetrik kuvvet bir manifolddur) {lean="none: Mathlib has no manifold structure on the quotient of a manifold by a finite group with fixed points"}
 1. $\operatorname{Sym}^d X$ kompakt, bağlantılı bir Hausdorff uzayıdır. $\mathcal{U}$ kümelerinin $E \mapsto (s_{ik})$ dönüşümleri, onu $d$ boyutlu karmaşık bir manifold yapan haritalardır. $X^d \to \operatorname{Sym}^d X$ bölüm dönüşümü holomorftur.

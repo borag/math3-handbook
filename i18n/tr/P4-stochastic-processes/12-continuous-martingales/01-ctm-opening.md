@@ -8,9 +8,9 @@ reviewed_by: ""
 
 Küçük bir firmanın sermayesi $2$ birimdir. Sermayesi rastgele biçimde yükselip alçalır ve firma her birim zamanda ortalama yarım birim kaybeder. Sahibi, sermaye $3$'e ulaşırsa firmayı satar, $0$'a ulaşırsa kapatır. Satışın olasılığı nedir ve firma ortalama ne kadar yaşar?
 
-$B$ bir Brown hareketi olsun ve
+$B$ bir Brown hareketi olsun ve şunları alalım:
 $$ X_t = B_t + \mu t , \qquad \tau = \inf\{t \ge 0 : X_t \notin (-b, a)\} . $$ {#eq:ctm-opening}
-alalım. Sermayedeki değişim, sürüklenmesi $\mu = -\frac12$ olan $X_t$'dir. $X$, $-b = -2$'den önce $a = 1$'e ulaşırsa firma satılır. Demek ki $\mathbb{P}(X_\tau = a)$ ve $\mathbb{E}[\tau]$ değerlerini soruyoruz.
+Sermayedeki değişim, sürüklenmesi $\mu = -\frac12$ olan $X_t$'dir. $X$, $-b = -2$'den önce $a = 1$'e ulaşırsa firma satılır. Demek ki $\mathbb{P}(X_\tau = a)$ ve $\mathbb{E}[\tau]$ değerlerini soruyoruz.
 
 $\mu = 0$ için cevaplar @prop:brown-exit önermesindedir. Satışın olasılığı $\frac{b}{a+b} = \frac23$, ortalama süre $ab = 2$'dir. Kayıplar satışı daha az olası yapmalıdır. Bunun ne kadar olduğunu ve ortalama sürenin hangi yönde değiştiğini tahmin etmek daha zordur (@fig:ctm-opening).
 

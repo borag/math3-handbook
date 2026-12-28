@@ -15,9 +15,9 @@ $a_{ij}$'lerin türevleri sınırlıysa bunu $b_j = \sum_i \partial_i a_{ij}$ il
 Bölüm 7'deki güçlü bir çözümün ikinci türevleri vardır: bir $p$ için $W^{2,p}_{\mathrm{loc}}(U)$'dadır ve denklem hemen her yerde sağlanır. Sürekli $A$ için o bölümün kestirimleri $1 < p < \infty$ olan bütün $p$'ler için geçerlidir. O zaman $p$'nin seçimi yalnızca bir zevk meselesi midir? Değildir ve @pit:ecz-discontinuous bunun nedenini zaten gösterdi. Bu örneğe yeniden, sayılarla bakıyoruz.
 
 ::: proposition prop:eks-nonuniqueness (İki çözüm)
-$n \ge 2$, $b > n - 2$, $\gamma = 1 - \frac{n-1}{1+b}$ ve
+$n \ge 2$, $b > n - 2$, $\gamma = 1 - \frac{n-1}{1+b}$ olsun ve $A$ şöyle tanımlansın:
 $$ A(x) = I + b \, \frac{x \otimes x}{|x|^2} \qquad (x \ne 0) . $$ {#eq:eks-radial-matrix}
-olsun. O zaman $0 < \gamma < 1$'dir ve $A$'nın $x$ yönünde $1 + b$ özdeğeri, $x$'e ortogonal bütün yönlerde $1$ özdeğeri vardır. $u(x) = |x|^\gamma - 1$ fonksiyonu $0$ dışında $B_1$'de $A : D^2 u = 0$'ı sağlar ve $\partial B_1$ üzerinde $u = 0$'dır. Ancak ve ancak $p < \frac{n}{2 - \gamma}$ ise $W^{2,p}(B_1)$'dedir.
+O zaman $0 < \gamma < 1$'dir ve $A$'nın $x$ yönünde $1 + b$ özdeğeri, $x$'e ortogonal bütün yönlerde $1$ özdeğeri vardır. $u(x) = |x|^\gamma - 1$ fonksiyonu $0$ dışında $B_1$'de $A : D^2 u = 0$'ı sağlar ve $\partial B_1$ üzerinde $u = 0$'dır. Ancak ve ancak $p < \frac{n}{2 - \gamma}$ ise $W^{2,p}(B_1)$'dedir.
 :::
 
 $|x|^\gamma$'nın ikinci türevleri ışın boyunca $\gamma (\gamma - 1) |x|^{\gamma - 2}$, ona dik yönlerde $\gamma |x|^{\gamma - 2}$'dir. Demek ki $A : D^2 u = \gamma \, |x|^{\gamma - 2} \big( (1 + b)(\gamma - 1) + n - 1 \big)$'dir ve parantez, $\gamma$'nın seçimi gereğince $0$'dır. Kontrolün geri kalanı @exr:eks-nonuniqueness alıştırmasıdır.

@@ -17,9 +17,9 @@ Bir kare $A$ matrisinin indisleri, $i \ne j$ olmak üzere $a_{ij} \ne 0$ olması
 Yani $A$'nın çizgesi iki parçalı olduğunda (@def:bipartite-graph) $A$ matrisi A özelliği taşır. Izgara için $(i, j)$ noktasını, $i + j$ çift olduğunda kırmızıya, $i + j$ tek olduğunda siyaha boyayın; tıpkı bir satranç tahtasındaki gibi. Kırmızı bir noktanın her komşusu siyahtır, bu yüzden 5 noktalı matris A özelliği taşır. **Kırmızı-siyah sıralama** (red-black ordering) önce bütün kırmızı noktaları, sonra bütün siyah noktaları numaralandırır.
 
 ::: definition def:cit-consistently-ordered (Tutarlı sıralama)
-$A = D - L - U$ olsun ve $D$ tersinir olsun. Sıfırdan farklı her karmaşık $\alpha$ için
+$A = D - L - U$ olsun ve $D$ tersinir olsun. Sıfırdan farklı her karmaşık $\alpha$ için $J(\alpha)$ şöyle tanımlansın:
 $$ J(\alpha) = \alpha D^{-1} L + \alpha^{-1} D^{-1} U . $$
-olsun. $J(\alpha)$'nın katlılıklarıyla birlikte özdeğerleri $\alpha$'ya bağlı değilse $A$ matrisine **tutarlı sıralı** (consistently ordered) denir.
+$J(\alpha)$'nın katlılıklarıyla birlikte özdeğerleri $\alpha$'ya bağlı değilse $A$ matrisine **tutarlı sıralı** (consistently ordered) denir.
 :::
 
 Burada $J(1) = G_J$ olur. $\alpha = -1$ için $J(-1) = -G_J$ elde ederiz. Dolayısıyla tutarlı sıralı bir matris için $G_J$'nin özdeğerleri $\pm \mu$ çiftleri hâlinde gelir. Bu, @fig:cit-jacobi-spectrum içindeki simetridir. A özelliğinin tersine, tutarlı sıralama bilinmeyenlerin sırasına bağlıdır.
@@ -73,9 +73,9 @@ Yani tutarlı sıralı bir matris için Gauss-Seidel yöntemi, Jacobi yöntemini
 ## En iyi parametre
 
 ::: theorem thm:cit-best-omega (En iyi SOR parametresi)
-$A$ tutarlı sıralı olsun, $G_J$'nin özdeğerleri gerçek olsun ve $\rho_J = \rho(G_J) < 1$ olsun.
+$A$ tutarlı sıralı olsun, $G_J$'nin özdeğerleri gerçek olsun ve $\rho_J = \rho(G_J) < 1$ olsun. $\omega_{\mathrm{opt}}$ şöyle tanımlansın:
 $$ \omega_{\mathrm{opt}} = \frac{2}{1 + \sqrt{1 - \rho_J^{2}}} . $$ {#eq:cit-omega-opt}
-olsun. $0 < \omega < 2$ için
+$0 < \omega < 2$ için
 $$ \rho(G_\omega) = \begin{cases} \frac{1}{4} \Bigl( \omega \rho_J + \sqrt{\omega^{2} \rho_J^{2} - 4(\omega - 1)} \Bigr)^{2} , & 0 < \omega \le \omega_{\mathrm{opt}} , \\ \omega - 1 , & \omega_{\mathrm{opt}} \le \omega < 2 . \end{cases} $$
 olur. Yarıçap $(0, \omega_{\mathrm{opt}}]$ üzerinde azalır, $[\omega_{\mathrm{opt}}, 2)$ üzerinde artar ve en küçük değeri $\omega_{\mathrm{opt}} - 1$'dir.
 :::

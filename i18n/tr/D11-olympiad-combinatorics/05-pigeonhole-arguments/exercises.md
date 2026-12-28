@@ -71,9 +71,9 @@ $k \ge 1$ bir tam sayı olsun ve $R$, alanı $k$'dan büyük olan sınırlı bir
 :::
 
 ::: exercise exr:php-tangent {level=3}
-Herhangi yedi gerçek sayı arasında,
+Herhangi yedi gerçek sayı arasında, şu koşulu sağlayan $x$ ve $y$ gibi iki sayı bulunduğunu gösterin:
 $$ 0 \le \frac{x - y}{1 + xy} \le \frac{1}{\sqrt3} . $$
-koşulunu sağlayan $x$ ve $y$ gibi iki sayı bulunduğunu gösterin. (Her sayıyı $-\frac\pi2 < t < \frac\pi2$ olmak üzere $\tan t$ olarak yazın.)
+(Her sayıyı $-\frac\pi2 < t < \frac\pi2$ olmak üzere $\tan t$ olarak yazın.)
 :::
 
 ::: exercise exr:php-board-n {level=3}

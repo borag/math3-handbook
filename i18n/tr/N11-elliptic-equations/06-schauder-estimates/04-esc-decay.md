@@ -54,9 +54,9 @@ Yuvar küçülünce birinci terim küçük olur. Öteki terimler $\frac rR$ çar
 ## Yineleme lemması
 
 ::: lemma lem:esc-iteration (Ölçekler üzerinde yineleme)
-$0 < b < a$ ve $A \ge 1$ olsun. Yalnızca $A$, $a$ ve $b$'ye bağlı, şu özelliği olan $\varepsilon_0 > 0$ ve $C$ sabitleri vardır. $\varphi \colon (0, R_0] \to [0, \infty)$ artan olsun, $B \ge 0$ ve $0 \le \varepsilon \le \varepsilon_0$ olsun ve
+$0 < b < a$ ve $A \ge 1$ olsun. Yalnızca $A$, $a$ ve $b$'ye bağlı, şu özelliği olan $\varepsilon_0 > 0$ ve $C$ sabitleri vardır. $\varphi \colon (0, R_0] \to [0, \infty)$ artan olsun, $B \ge 0$ ve $0 \le \varepsilon \le \varepsilon_0$ olsun ve şu koşul sağlansın:
 $$ \varphi(r) \le A \Big( \Big( \frac rR \Big)^a + \varepsilon \Big) \varphi(R) + B R^b \qquad \text{şunların hepsi için: } 0 < r \le R \le R_0 . $$ {#eq:esc-iteration-hypothesis}
-olsun. O zaman
+O zaman
 $$ \varphi(r) \le C \Big( \Big( \frac rR \Big)^b \varphi(R) + B r^b \Big) \qquad \text{şunların hepsi için: } 0 < r \le R \le R_0 . $$ {#eq:esc-iteration}
 :::
 

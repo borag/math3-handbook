@@ -68,9 +68,9 @@ $U'$ özdeş olarak $0$ olmamak üzere $(q, p) \mapsto (q, p - U'(q))$ darbesi k
 Bir $G$ Lie grubu $Q$ üzerinde soldan pürüzsüz etki etsin ve $\mathfrak{g}$ onun Lie cebiri olsun. $\xi \in \mathfrak{g}$ için $\xi_Q$, @eq:lgp-generator içindeki, $Q$ üzerindeki üreteç olsun. $q \mapsto g \cdot q$ dönüşümlerinin yükseltmeleri, $G$'nin $T^*Q$ üzerinde bir etkisini oluşturur.
 
 ::: proposition prop:cano-momentum-map (Momentum dönüşümü)
-$\xi \in \mathfrak{g}$ için
+$\xi \in \mathfrak{g}$ için $M_\xi$ şöyle tanımlansın:
 $$ M_\xi(q, p) = \langle p, \xi_Q(q) \rangle . $$ {#eq:cano-momentum-map}
-olsun. O zaman:
+O zaman:
 
 1. yükseltilmiş etkinin üreteci $X_{M_\xi}$ Hamilton alanıdır;
 2. $\xi, \eta \in \mathfrak{g}$ için $\{M_\xi, M_\eta\} = M_{[\xi, \eta]}$'dır;

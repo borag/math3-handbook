@@ -43,9 +43,9 @@ Yükseltmesi $x + \alpha$ olan her $R_\alpha$ dönmesi bir çember homeomorfizma
 Bir kalp hücresi, bir sarkaçlı saat ya da bir ateş böceği gibi bir osilatör, çevrimini kendi hızıyla dolaşır. $x \in \mathbb{S}$ onun fazı, yani çevrimin tamamladığı kesri olsun. Osilatöre düzenli aralıklarla vurun. İki vuruş arasında faz sabit bir $\omega$ kadar ilerler ve her vuruş, fazı vuruşun geldiği faza bağlı bir miktar kaydırır. Bu durumda vuruş anlarındaki faz bir çember dönüşümünü izler. Kaymanın en basit seçimi $\sin 2\pi x$'in bir katıdır.
 
 ::: definition def:rotn-arnold-family (Arnold ailesi)
-$\omega \in \mathbb{R}$ ve $0 \le K \le 1$ için
+$\omega \in \mathbb{R}$ ve $0 \le K \le 1$ için $F_{\omega, K}$ şöyle tanımlansın:
 $$ F_{\omega, K}(x) = x + \omega + \frac{K}{2\pi} \sin 2\pi x . $$ {#eq:rotn-arnold}
-olsun. Bu yükseltmelere sahip $f_{\omega, K}$ çember dönüşümleri **Arnold ailesi**ni (Arnold family) oluşturur.
+Bu yükseltmelere sahip $f_{\omega, K}$ çember dönüşümleri **Arnold ailesi**ni (Arnold family) oluşturur.
 :::
 
 $F_{\omega, K}'(x) = 1 + K \cos 2\pi x$ türevi en az $1 - K \ge 0$'dır. Yalnızca $x \equiv \frac12$ noktalarında ve yalnızca $K = 1$ iken sıfırlanır. Böylece $F_{\omega, K}$ artandır ve @lem:rotn-lift gereğince her $f_{\omega, K}$ bir çember homeomorfizmasıdır. $K < 1$ için türev pozitiftir ve $f_{\omega, K}$ bir difeomorfizmadır. $K = 1$ için ters dönüşüm, $\frac12$'nin görüntüsünde sonsuz eğimli olduğundan türevlenebilir değildir ve $f_{\omega, 1}$ bir homeomorfizmadır, difeomorfizma değildir. $K > 1$ için yükseltme $\frac12$ yakınında azalır ve dönüşüm artık birebir olmaz. $\omega$ sayısı yalnızca $1$ modülünde etkili olur: $f_{\omega + 1, K} = f_{\omega, K}$, yükseltme ise $1$ artar. $K = 0$ için aile, dönmelerin ailesidir.

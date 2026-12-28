@@ -34,9 +34,9 @@ Lemma, neredeyse dolu olan küpler hakkındaki bilgiyi bir kazanca çevirir. $E$
 ## Büyük değerlerin azalması
 
 ::: theorem thm:eks-weak-harnack (Zayıf Harnack eşitsizliği)
-Şu özelliği olan $\varepsilon \in (0, 1)$ ve $C$ evrensel sabitleri vardır. $R > 0$ ve $Q_{4 \sqrt n R}(x_0) \subset U$ olsun. $u \in W^{2,n}_{\mathrm{loc}}(U)$, $f_- \in L^n(Q_{4 \sqrt n R}(x_0))$ olmak üzere, $Q_{4 \sqrt n R}(x_0)$'da hemen her yerde $u \ge 0$ ve $-A : D^2 u \ge f$ ile verilsin.
+Şu özelliği olan $\varepsilon \in (0, 1)$ ve $C$ evrensel sabitleri vardır. $R > 0$ ve $Q_{4 \sqrt n R}(x_0) \subset U$ olsun. $u \in W^{2,n}_{\mathrm{loc}}(U)$, $f_- \in L^n(Q_{4 \sqrt n R}(x_0))$ olmak üzere, $Q_{4 \sqrt n R}(x_0)$'da hemen her yerde $u \ge 0$ ve $-A : D^2 u \ge f$ ile verilsin. $N$ şöyle tanımlansın:
 $$ N = \min_{Q_{3R}(x_0)} u + R \, \lVert f_- \rVert_{L^n(Q_{4 \sqrt n R}(x_0))} . $$ {#eq:eks-n}
-olsun. O zaman her $t > 0$ için
+O zaman her $t > 0$ için
 $$ |\{ x \in Q_R(x_0) : u(x) > t \}| \le C \, |Q_R| \, \Big( \frac Nt \Big)^\varepsilon . $$ {#eq:eks-decay}
 :::
 
@@ -47,9 +47,9 @@ $k = 1$ için bu, @eq:eks-measure eşitsizliğinden çıkar. $k \ge 2$ olsun ve 
 $$ E = \{ x \in Q_1 : u > M^k \} , \qquad G = \{ x \in Q_1 : u > M^{k-1} \} , \qquad \delta = 1 - \mu . $$
 $E \subset G$ ve $|E| \le |\{ x \in Q_1 : u > M \}| \le \delta$'dır.
 
-$i \ge 1$ ile $Q = Q_{2^{-i}}(y_0)$, $|E \cap Q| > \delta |Q|$ olan bir dyadik küp olsun ve $P$ onun öncülü olsun. $P$'nin $G$'nin içinde olmadığını, dolayısıyla bir $z \in P$ için $u(z) \le M^{k-1}$ olduğunu varsayın. $Q$'ya bir büyüteçle bakarız.
+$i \ge 1$ ile $Q = Q_{2^{-i}}(y_0)$, $|E \cap Q| > \delta |Q|$ olan bir dyadik küp olsun ve $P$ onun öncülü olsun. $P$'nin $G$'nin içinde olmadığını, dolayısıyla bir $z \in P$ için $u(z) \le M^{k-1}$ olduğunu varsayın. $Q$'ya bir büyüteçle bakarız. $v$ şöyle tanımlansın:
 $$ v(y) = M^{-(k-1)} \, u(y_0 + 2^{-i} y) . $$ {#eq:eks-rescaled}
-olsun. $y \mapsto y_0 + 2^{-i} y$ dönüşümü $Q_1$'i $Q$'ya götürür. $Q_3$'ü, $P$'yi içeren bir küpe götürür, dolayısıyla $\min_{Q_3} v \le 1$'dir. $Q_{4 \sqrt n}$'yi $Q_{4 \sqrt n}$'nin içine götürür, çünkü $\frac12 + 2^{-i} \cdot 2 \sqrt n \le \frac12 + \sqrt n \le 2 \sqrt n$'dir. Demek ki $v$ orada tanımlıdır ve $\ge 0$'dır. Matrisi, aynı sınırlarla, $A(y_0 + 2^{-i} y)$, sağ tarafı $\tilde f(y) = 2^{-2i} M^{-(k-1)} f(y_0 + 2^{-i} y)$'dir. Değişken değiştirme şunu verir:
+$y \mapsto y_0 + 2^{-i} y$ dönüşümü $Q_1$'i $Q$'ya götürür. $Q_3$'ü, $P$'yi içeren bir küpe götürür, dolayısıyla $\min_{Q_3} v \le 1$'dir. $Q_{4 \sqrt n}$'yi $Q_{4 \sqrt n}$'nin içine götürür, çünkü $\frac12 + 2^{-i} \cdot 2 \sqrt n \le \frac12 + \sqrt n \le 2 \sqrt n$'dir. Demek ki $v$ orada tanımlıdır ve $\ge 0$'dır. Matrisi, aynı sınırlarla, $A(y_0 + 2^{-i} y)$, sağ tarafı $\tilde f(y) = 2^{-2i} M^{-(k-1)} f(y_0 + 2^{-i} y)$'dir. Değişken değiştirme şunu verir:
 $$ \lVert \tilde f_- \rVert_{L^n(Q_{4 \sqrt n})} \le 2^{-2i} \, 2^i \, M^{-(k-1)} \lVert f_- \rVert_{L^n(Q_{4 \sqrt n})} \le \varepsilon_0 . $$ {#eq:eks-rescaled-norm}
 Demek ki @lem:eks-measure $v$ için geçerlidir ve $|\{ y \in Q_1 : v \ge M \}| \le 1 - \mu$'dür. Eski değişkenlerle $|\{ x \in Q : u > M^k \}| \le \delta |Q|$'dur. Bu, $Q$'nun seçimiyle çelişir, dolayısıyla $P \subset G$'dir. Lemma $|E| \le \delta |G| \le (1 - \mu)^k$ verir.
 

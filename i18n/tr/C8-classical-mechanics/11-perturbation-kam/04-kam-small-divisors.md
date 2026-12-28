@@ -58,9 +58,9 @@ eşitsizliğini sağlıyorsa, $\nu$'nün $\gamma > 0$ ve $\tau > 0$ sabitleriyle
 Bundan sonra $\tau$ bu üstür. @sec:kam-averaging kısmının yavaş zamanı değildir.
 
 ::: proposition prop:kam-dirichlet (Dirichlet: küçük bölenler her zaman vardır)
-$n \ge 2$, $\nu \in \mathbb{R}^n$ ve $\lvert\nu\rvert_1 = \lvert\nu_1\rvert + \cdots + \lvert\nu_n\rvert$ olsun. Her $N \ge 1$ tam sayısı için, $0 < \lvert z\rvert \le N$ ve
+$n \ge 2$, $\nu \in \mathbb{R}^n$ ve $\lvert\nu\rvert_1 = \lvert\nu_1\rvert + \cdots + \lvert\nu_n\rvert$ olsun. Her $N \ge 1$ tam sayısı için, $0 < \lvert z\rvert \le N$ olan ve şu eşitsizliği sağlayan bir $z \in \mathbb{Z}^n$ vardır:
 $$ \lvert\langle z, \nu\rangle\rvert \le \frac{\lvert\nu\rvert_1}{N^{n - 1}} . $$ {#eq:kam-dirichlet}
-olan bir $z \in \mathbb{Z}^n$ vardır. Demek ki hiçbir vektör @eq:kam-diophantine koşulunu $\tau < n - 1$ ile sağlamaz.
+Demek ki hiçbir vektör @eq:kam-diophantine koşulunu $\tau < n - 1$ ile sağlamaz.
 :::
 
 ::: proof

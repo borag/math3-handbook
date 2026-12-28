@@ -6,9 +6,9 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$f \in L^p$ için @thm:hcz-main teoreminin $T$ operatörü $L^p$'de bir limittir. Hemen her noktadaki limiti istiyoruz ve bunun için bütün kesilmeler için aynı anda geçerli olan tek bir sınır gerekir. $T$, çekirdeği $K$ olan bir Calderón-Zygmund operatörü olsun. $1 \le p < \infty$ olmak üzere $f \in L^p(\mathbb{R}^n)$ ve her $x$ için
+$f \in L^p$ için @thm:hcz-main teoreminin $T$ operatörü $L^p$'de bir limittir. Hemen her noktadaki limiti istiyoruz ve bunun için bütün kesilmeler için aynı anda geçerli olan tek bir sınır gerekir. $T$, çekirdeği $K$ olan bir Calderón-Zygmund operatörü olsun. $1 \le p < \infty$ olmak üzere $f \in L^p(\mathbb{R}^n)$ ve her $x$ için şunlar tanımlansın:
 $$ T_\varepsilon f(x) = \int_{|x - y| > \varepsilon} K(x, y) f(y) \, dy , \qquad T^* f(x) = \sup_{\varepsilon > 0} |T_\varepsilon f(x)| . $$ {#eq:hcz-maximal-truncation}
-olsun. İntegral, Kısım 4.4'teki gibi mutlak yakınsar. Sabit tutulan $x$ için $\varepsilon$'a göre sağdan süreklidir, dolayısıyla rasyonel $\varepsilon$'lar üzerinden supremum aynıdır ve $T^* f$ bir Borel fonksiyonudur.
+İntegral, Kısım 4.4'teki gibi mutlak yakınsar. Sabit tutulan $x$ için $\varepsilon$'a göre sağdan süreklidir, dolayısıyla rasyonel $\varepsilon$'lar üzerinden supremum aynıdır ve $T^* f$ bir Borel fonksiyonudur.
 
 ::: pitfall
 Bu kısımda $T^*$ maksimal kesilmedir. $T$'nin eşlenik operatörü değildir. Doğrusal değildir, ama alt doğrusaldır.

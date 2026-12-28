@@ -67,9 +67,9 @@ Sınır fazla büyüktür ve kesin kuyruğa oranı $k$ ile büyür, ama kesin h�
 $R$, bağımsız rastgele işaretlerden oluşan bir $k \times d$ matris olsun. $R$'nin bir $r$ satırı için $(r^{\mathsf T} x)^2 = \sum_j x_j^2 + \sum_{j \ne l} r_j r_l x_j x_l$'dir ve çapraz terimlerin beklenen değeri 0'dır, dolayısıyla $\operatorname{E} \lVert Rx \rVert^2 = k \lVert x \rVert^2$ olur. D. Achlioptas, $(r^{\mathsf T} x)^2$'nin moment üreten fonksiyonunun en çok Gauss durumundaki kadar olduğunu ispatladı; bu, aynı üst kuyruğu verir [@achlioptas2003]. Alt kuyruk ayrı bir akıl yürütme gerektirir (@exr:jll-achlioptas, madde 3 ve 4).
 
 ::: proposition prop:jll-signs (İşaret matrisleri) {lean="none: Mathlib has sub-Gaussian sums, but not the bound on the moments of the squared norm of R x for sign entries by those of a chi-squared variable"}
-$x_1, \dots, x_n \in \mathbb{R}^d$, $0 < \varepsilon < 1$ ve $\beta > 0$ olsun ve
+$x_1, \dots, x_n \in \mathbb{R}^d$, $0 < \varepsilon < 1$ ve $\beta > 0$ olsun ve şu koşul sağlansın:
 $$ k \ge \frac{(4 + 2\beta) \ln n}{\varepsilon^2/2 - \varepsilon^3/3} . $$
-olsun. $R$, elemanları bağımsız olan bir $k \times d$ matris olsun. Ya her eleman rastgele bir işarettir ya da her eleman, $1$, $0$ ve $-1$ değerlerini $\frac16$, $\frac23$ ve $\frac16$ olasılıklarıyla alan bir değişkenin $\sqrt{3}$ katıdır. O zaman $x \mapsto Rx/\sqrt{k}$ dönüşümü, en az $1 - n^{-\beta}$ olasılıkla, her $i$ ve $j$ için @eq:jll-keep koşulunu sağlar.
+$R$, elemanları bağımsız olan bir $k \times d$ matris olsun. Ya her eleman rastgele bir işarettir ya da her eleman, $1$, $0$ ve $-1$ değerlerini $\frac16$, $\frac23$ ve $\frac16$ olasılıklarıyla alan bir değişkenin $\sqrt{3}$ katıdır. O zaman $x \mapsto Rx/\sqrt{k}$ dönüşümü, en az $1 - n^{-\beta}$ olasılıkla, her $i$ ve $j$ için @eq:jll-keep koşulunu sağlar.
 :::
 
 Seyrek elemanlar $\frac23$ olasılıkla sıfırdır, bu yüzden $Rx$ toplamaların üçte birine mal olur.

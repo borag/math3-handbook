@@ -35,9 +35,9 @@ Burada $P + i H P = \frac{i}{\pi (x + i)}$'dir ve bu, üst yarı düzlemde holom
 $\frac{1}{\pi y}$ çekirdeğinin kesilmiş hâlleri $H f$ için $x$ değişkeninde bir formül verir.
 
 ::: proposition prop:plch-principal-value (Bir esas değer olarak Hilbert dönüşümü) {lean="none: Mathlib has no Hilbert transform and no principal value integrals"}
-$f \in L^1(\mathbb{R}) \cap L^2(\mathbb{R})$ ve $0 < \varepsilon < 1$ için
+$f \in L^1(\mathbb{R}) \cap L^2(\mathbb{R})$ ve $0 < \varepsilon < 1$ için $H_\varepsilon f$ şöyle tanımlansın:
 $$ H_\varepsilon f(x) = \frac{1}{\pi} \int_{\varepsilon < |y| < 1/\varepsilon} \frac{f(x - y)}{y} \, dy . $$
-olsun. O zaman $\varepsilon \to 0$ iken $\lVert H_\varepsilon f - H f \rVert_2 \to 0$ olur. $f$ ayrıca sürekli türevlenebilir ve kompakt destekliyse $\lim_{\varepsilon \to 0} H_\varepsilon f(x)$ limiti her $x$ için vardır ve hemen her $x$ için $H f(x)$'e eşittir.
+O zaman $\varepsilon \to 0$ iken $\lVert H_\varepsilon f - H f \rVert_2 \to 0$ olur. $f$ ayrıca sürekli türevlenebilir ve kompakt destekliyse $\lim_{\varepsilon \to 0} H_\varepsilon f(x)$ limiti her $x$ için vardır ve hemen her $x$ için $H f(x)$'e eşittir.
 :::
 
 ::: proof

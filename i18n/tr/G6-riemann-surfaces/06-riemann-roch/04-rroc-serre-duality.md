@@ -16,9 +16,9 @@ O zaman $\Omega(0) = \Omega(X)$'tir. Pozitif bir $D(p)$ sayısı bir sıfır ist
 $$ \dim \Omega(D) = l(K - D) . $$ {#eq:rroc-omega-dimension}
 
 ::: definition def:rroc-residue-pairing (Rezidü eşleşmesi)
-$r \in \mathcal{R}$ ve $X$ üzerindeki bir $\omega$ meromorf diferansiyeli için
+$r \in \mathcal{R}$ ve $X$ üzerindeki bir $\omega$ meromorf diferansiyeli için $\langle r, \omega \rangle$ şöyle tanımlansın:
 $$ \langle r, \omega \rangle = \sum_{p \in X} \operatorname{Res}_p(r_p \, \omega) . $$ {#eq:rroc-residue-pairing}
-olsun. $H^1(D)$ ile $\Omega(D)$'nin *rezidü eşleşmesi*, $r$'nin sınıfını ve $\omega \in \Omega(D)$'yi $\langle r, \omega \rangle$'ya gönderen bilineer dönüşümdür.
+$H^1(D)$ ile $\Omega(D)$'nin *rezidü eşleşmesi*, $r$'nin sınıfını ve $\omega \in \Omega(D)$'yi $\langle r, \omega \rangle$'ya gönderen bilineer dönüşümdür.
 :::
 
 ::: lean def:rroc-residue-pairing
@@ -45,9 +45,9 @@ $D$, kompakt bir $X$ Riemann yüzeyi üzerinde bir bölen olsun. Rezidü eşleş
 $$ h^1(D) = l(K - D) . $$ {#eq:rroc-serre-dimension}
 :::
 
-Bu, kompakt bir Riemann yüzeyi üzerindeki bölenler için **Serre dualitesi**dir (Serre duality). İspat için, $H^1(D)$ üzerindeki bir fonksiyoneli, $\mathcal{R}(D)$ üzerinde ve $\mathcal{M}(X)$ üzerinde $0$ olan bir $\varphi \colon \mathcal{R} \to \mathbb{C}$ doğrusal dönüşümü olarak görürüz. $f \in \mathcal{M}(X)$ ve böyle bir $\varphi$ için
+Bu, kompakt bir Riemann yüzeyi üzerindeki bölenler için **Serre dualitesi**dir (Serre duality). İspat için, $H^1(D)$ üzerindeki bir fonksiyoneli, $\mathcal{R}(D)$ üzerinde ve $\mathcal{M}(X)$ üzerinde $0$ olan bir $\varphi \colon \mathcal{R} \to \mathbb{C}$ doğrusal dönüşümü olarak görürüz. $f \in \mathcal{M}(X)$ ve böyle bir $\varphi$ için $f \varphi$ şöyle tanımlansın:
 $$ (f \varphi)(r) = \varphi(f r) , \qquad r \in \mathcal{R} . $$
-olsun. $f \in L(A)$ ve $r \in \mathcal{R}(D - A)$ ise $f r \in \mathcal{R}(D)$'dir, çünkü $-A(p) - (D(p) - A(p)) = -D(p)$'dir. Demek ki $f \varphi$, $\mathcal{R}(D - A)$ üzerinde ve $\mathcal{M}(X)$ üzerinde $0$'dır: $H^1(D - A)$ üzerinde bir fonksiyoneldir. Bir diferansiyelin $\varphi_\omega(r) = \langle r, \omega \rangle$ fonksiyoneli için $f \varphi_\omega = \varphi_{f \omega}$'dır.
+$f \in L(A)$ ve $r \in \mathcal{R}(D - A)$ ise $f r \in \mathcal{R}(D)$'dir, çünkü $-A(p) - (D(p) - A(p)) = -D(p)$'dir. Demek ki $f \varphi$, $\mathcal{R}(D - A)$ üzerinde ve $\mathcal{M}(X)$ üzerinde $0$'dır: $H^1(D - A)$ üzerinde bir fonksiyoneldir. Bir diferansiyelin $\varphi_\omega(r) = \langle r, \omega \rangle$ fonksiyoneli için $f \varphi_\omega = \varphi_{f \omega}$'dır.
 
 ::: lemma lem:rroc-functionals (İki fonksiyonel bir çarpan kadar farklıdır) {lean="none: the proof uses the first form of the Riemann-Roch theorem, which Mathlib does not have"}
 $\varphi_1$ ve $\varphi_2$, $H^1(D)$ üzerinde sıfırdan farklı fonksiyoneller olsun. $f_1 \varphi_1 = f_2 \varphi_2$ olan, sıfırdan farklı $f_1, f_2 \in \mathcal{M}(X)$ vardır.

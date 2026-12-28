@@ -67,9 +67,9 @@ olur ve her terimin mutlak değeri en çok $\lVert y - t \rVert \, \lVert A \rVe
 ## Rastgele matrisler alt uzayları gömer
 
 ::: theorem thm:jll-subspace (Gauss alt uzay gömmeleri) {lean="none: the proof applies the chi-squared tail bound thm:jll-chi-squared at each point of a net, and Mathlib has no chi-squared law"}
-$V$, $\mathbb{R}^n$'nin boyutu $d$ olan bir alt uzayı olsun, $0 < \varepsilon < 1$ ve $0 < \delta < 1$ olsun ve
+$V$, $\mathbb{R}^n$'nin boyutu $d$ olan bir alt uzayı olsun, $0 < \varepsilon < 1$ ve $0 < \delta < 1$ olsun ve şu koşul sağlansın:
 $$ m \ge \frac{24}{\varepsilon^2} \Big( d \ln 9 + \ln \frac{2}{\delta} \Big) . $$ {#eq:jll-subspace-rows}
-olsun. $G$, elemanları bağımsız standart normal olan $m \times n$ boyutlu bir matris ve $S = G/\sqrt{m}$ olsun. O zaman $S$, en az $1 - \delta$ olasılıkla, $V$ için bir $\varepsilon$-alt uzay gömmesidir.
+$G$, elemanları bağımsız standart normal olan $m \times n$ boyutlu bir matris ve $S = G/\sqrt{m}$ olsun. O zaman $S$, en az $1 - \delta$ olasılıkla, $V$ için bir $\varepsilon$-alt uzay gömmesidir.
 :::
 
 ::: proof

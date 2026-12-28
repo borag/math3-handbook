@@ -43,9 +43,9 @@ Bunlar $W_{\mathbf{p}}$ dönüşümünün [[determinant|determinantı]] ve [[tra
 
 $\mathbf{w} = a\,\mathbf{x}_u + b\,\mathbf{x}_v \ne \mathbf{0}$ teğet vektörü, bir $k$ için $B\binom{a}{b} = k\,M\binom{a}{b}$ ise asli doğrultudadır. $M\binom{a}{b} \ne \mathbf{0}$ olduğundan bu, $M\binom{a}{b}$ ve $B\binom{a}{b}$ vektörleri paralel olduğunda gerçekleşir, yani
 $$ (fE - eF)\,a^2 + (gE - eG)\,ab + (gF - fG)\,b^2 = 0 . $$ {#eq:gmap-lines-equation}
-Bir $t \mapsto \mathbf{x}(u(t), v(t))$ eğrisi, her $t$ için $(a, b) = (u', v')$ çifti @eq:gmap-lines-equation denklemini sağlıyorsa bir eğrilik çizgisidir. Aynı biçimde, eğri
+Bir $t \mapsto \mathbf{x}(u(t), v(t))$ eğrisi, her $t$ için $(a, b) = (u', v')$ çifti @eq:gmap-lines-equation denklemini sağlıyorsa bir eğrilik çizgisidir. Aynı biçimde, eğri şu denklemi sağlıyorsa asimptotik eğridir:
 $$ e\,u'^2 + 2f\,u'v' + g\,v'^2 = 0 . $$ {#eq:gmap-asymptotic-equation}
-denklemini sağlıyorsa asimptotik eğridir. $F = f = 0$ olduğunda @eq:gmap-lines-equation denklemi $(gE - eG)\,ab = 0$ olur. Demek ki koordinat eğrileri eğrilik çizgileridir ve asli eğrilikler $\mathbf{x}_u$ boyunca $e/E$, $\mathbf{x}_v$ boyunca $g/G$ değerleridir.
+$F = f = 0$ olduğunda @eq:gmap-lines-equation denklemi $(gE - eG)\,ab = 0$ olur. Demek ki koordinat eğrileri eğrilik çizgileridir ve asli eğrilikler $\mathbf{x}_u$ boyunca $e/E$, $\mathbf{x}_v$ boyunca $g/G$ değerleridir.
 
 ## Dönel yüzeyler ve simit
 

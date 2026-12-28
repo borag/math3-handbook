@@ -35,9 +35,9 @@ $t$ parametresi, çözebildiğimiz $x = 0$ problemini çözmek istediğimiz prob
 ## Dirichlet problemi
 
 ::: theorem thm:eql-reduction (Gradyan için bir sınır yeterlidir)
-$U$ pürüzsüz olsun, $Q$, @def:eql-quasilinear tanımındaki gibi olsun ve $g \in C^\infty(\bar U)$ olsun. Her $t \in [0, 1]$ ve her $u \in C^2(\bar U)$ için
+$U$ pürüzsüz olsun, $Q$, @def:eql-quasilinear tanımındaki gibi olsun ve $g \in C^\infty(\bar U)$ olsun. Her $t \in [0, 1]$ ve her $u \in C^2(\bar U)$ için aşağıdaki koşulu sağlayan $\gamma \in (0, 1)$ ve $M$ bulunduğunu varsayın:
 $$ Qu = 0 \ \text{ şurada: } U , \quad u = tg \ \text{ şurada: } \partial U \quad \Longrightarrow \quad \lVert u \rVert_{C^{1,\gamma}(\bar U)} \le M . $$ {#eq:eql-gradient-bound}
-olacak biçimde $\gamma \in (0, 1)$ ve $M$ bulunduğunu varsayın. O zaman $U$'da $Qu = 0$, $\partial U$ üzerinde $u = g$ probleminin yalnız bir $u \in C^2(U) \cap C(\bar U)$ çözümü vardır ve $u \in C^\infty(\bar U)$'dur.
+O zaman $U$'da $Qu = 0$, $\partial U$ üzerinde $u = g$ probleminin yalnız bir $u \in C^2(U) \cap C(\bar U)$ çözümü vardır ve $u \in C^\infty(\bar U)$'dur.
 :::
 
 ::: proof

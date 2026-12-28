@@ -53,9 +53,9 @@ $X = \mathbb{P}^1$ olsun. $r \in \mathcal{R}$ olsun. $\mathbb{C}$'nin noktaları
 ## İki bölen
 
 ::: lemma lem:rroc-add-point (İki böleni karşılaştırmak) {lean="none: the proof needs that l(D) is finite, which rests on the degree of a holomorphic map that Mathlib does not have"}
-$D \leq E$, $X$ üzerinde bölenler olsun. $H^1(D) \to H^1(E)$ doğal dönüşümü örtendir ve çekirdeğinin boyutu
+$D \leq E$, $X$ üzerinde bölenler olsun. $H^1(D) \to H^1(E)$ doğal dönüşümü örtendir ve çekirdeğinin boyutu şudur:
 $$ (\deg E - \deg D) - (l(E) - l(D)) . $$ {#eq:rroc-kernel}
-sayısıdır. Demek ki $h^1(D)$ ancak ve ancak $h^1(E)$ sonluysa sonludur ve o zaman
+Demek ki $h^1(D)$ ancak ve ancak $h^1(E)$ sonluysa sonludur ve o zaman
 $$ l(E) - h^1(E) - \deg E = l(D) - h^1(D) - \deg D . $$ {#eq:rroc-invariant}
 :::
 

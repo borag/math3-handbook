@@ -48,9 +48,9 @@ Bu, **Plancherel teoremi** (Plancherel's theorem) adını taşır. 1\. madde ger
 $f \in L^2$ için $\int f(x) e^{-2\pi i x \cdot \xi} \, dx$ integrali ıraksayabilir, ama kesilmiş hâlleri $L^2$'de yakınsar.
 
 ::: proposition prop:plch-limit (İntegrallerin limiti olarak dönüşüm) {lean="none: Mathlib defines the transform on L2 by density from Schwartz functions and has no truncated integrals converging to it"}
-$f \in L^2(\mathbb{R}^n)$ ve $R > 0$ için
+$f \in L^2(\mathbb{R}^n)$ ve $R > 0$ için $F_R$ şöyle tanımlansın:
 $$ F_R(\xi) = \int_{|x| \le R} f(x) \, e^{-2\pi i x \cdot \xi} \, dx . $$
-olsun. O zaman $F_R(\xi)$ her $\xi$ için tanımlıdır ve $R \to \infty$ iken $\lVert F_R - \mathcal{F} f \rVert_2 \to 0$ olur.
+O zaman $F_R(\xi)$ her $\xi$ için tanımlıdır ve $R \to \infty$ iken $\lVert F_R - \mathcal{F} f \rVert_2 \to 0$ olur.
 :::
 
 ::: proof

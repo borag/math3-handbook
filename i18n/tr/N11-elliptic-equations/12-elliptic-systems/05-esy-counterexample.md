@@ -13,9 +13,9 @@ Bölüm 9'da katsayılar yalnızca sınırlı ve ölçülebilirdi ve çözümler
 Fikir, bileşenleri olabildiğince güçlü biçimde bağlamaktır. Bir $u \colon B_1 \to \mathbb{R}^n$ alanı için $|\nabla u|^2$ enerjisine *bir tek* sayının, $\nabla u$'nun elemanlarının $x$'in yönüne bağlı ağırlıklarla toplamının, karesini ekleriz.
 
 ::: theorem thm:esy-de-giorgi (De Giorgi'nin karşı örneği)
-$n = N \ge 3$ olsun ve $x \ne 0$ için $\omega = \frac{x}{|x|}$ ve
+$n = N \ge 3$ olsun ve $x \ne 0$ için $\omega = \frac{x}{|x|}$ alıp şunları tanımlayalım:
 $$ B(x) = (n - 2) I + n \, \omega \otimes \omega , \qquad A(x) \xi = \xi + (B(x) : \xi) \, B(x) , \qquad A_{ij}^{\alpha\beta} = \delta_{ij} \delta_{\alpha\beta} + B_{i\alpha} B_{j\beta} . $$ {#eq:esy-dg-system}
-olsun. O zaman $A$ simetriktir, $0$'ın dışında pürüzsüzdür ve sınırlıdır ve Legendre koşulunu şununla sağlar:
+O zaman $A$ simetriktir, $0$'ın dışında pürüzsüzdür ve sınırlıdır ve Legendre koşulunu şununla sağlar:
 $$ |\xi|^2 \le A(x) \xi : \xi \le \big( 1 + n^2 (n - 1) \big) |\xi|^2 . $$ {#eq:esy-dg-bounds}
 Şöyle tanımlayın:
 $$ u(x) = \frac{x}{|x|^\gamma} , \qquad \gamma = \frac n2 \Big( 1 - \frac{1}{\sqrt{(2n - 2)^2 + 1}} \Big) . $$ {#eq:esy-dg-exponent}

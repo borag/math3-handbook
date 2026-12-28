@@ -125,9 +125,9 @@ $f \in \mathbb{Z}[x]$, $\alpha$'nın minimal polinomunun katsayılarının ortak
 
 $M$, $|f'|$ fonksiyonunun $[\alpha - 1, \alpha + 1]$ aralığındaki en büyük değeri olsun. $f'$ sıfırdan farklı bir polinom olduğu için $M$ pozitiftir. $c = \min(1, 1/M)$ alın ve $q \geq 1$ için $p/q \neq \alpha$ olsun.
 
-$|\alpha - p/q| \geq 1$ ise $|\alpha - p/q| \geq 1 \geq c/q^d$ olur. Aksi hâlde $p/q$ bu aralıktadır. O zaman $f(p/q) \neq 0$ ve $q^d f(p/q)$ bir tam sayıdır, çünkü her $a_i p^i q^{d-i}$ terimi tam sayıdır. Dolayısıyla $|f(p/q)| \geq 1/q^d$. Ortalama değer teoremine göre $\alpha$ ile $p/q$ arasında
+$|\alpha - p/q| \geq 1$ ise $|\alpha - p/q| \geq 1 \geq c/q^d$ olur. Aksi hâlde $p/q$ bu aralıktadır. O zaman $f(p/q) \neq 0$ ve $q^d f(p/q)$ bir tam sayıdır, çünkü her $a_i p^i q^{d-i}$ terimi tam sayıdır. Dolayısıyla $|f(p/q)| \geq 1/q^d$. Ortalama değer teoremine göre $\alpha$ ile $p/q$ arasında şunu sağlayan bir $\xi$ vardır:
 $$ \frac{1}{q^d} \leq |f(p/q)| = |f(p/q) - f(\alpha)| = |f'(\xi)|\,\Big|\frac pq - \alpha\Big| \leq M\,\Big|\alpha - \frac pq\Big| . $$
-sağlayan bir $\xi$ vardır. Böylece $|\alpha - p/q| \geq 1/(Mq^d) \geq c/q^d$.
+Böylece $|\alpha - p/q| \geq 1/(Mq^d) \geq c/q^d$.
 :::
 
 ::: lean thm:aclo-liouville

@@ -52,9 +52,9 @@ Talagrand, $p_c \le K q_f \ln \ell$ sınırını sanı olarak ortaya attı. $q \
 $q_f$ için, dolayısıyla $q$ için bir üst sınır, hiçbir küçük kümeyi kayırmayan rastgele bir minimal elemandan gelir. @prop:kkc-log-gap önermesinin ispatı düzgün dağılımlı rastgele transversali bu biçimde kullandı.
 
 ::: definition def:kkc-spread (Yayılmış ölçü)
-$\mathcal{H}$, $X$'in alt kümelerinden oluşan boş olmayan bir aile ve $\tau > 0$ olsun. $\mathcal{H}$ üzerindeki bir $\nu$ olasılık ölçüsü
+$\mathcal{H}$, $X$'in alt kümelerinden oluşan boş olmayan bir aile ve $\tau > 0$ olsun. $\mathcal{H}$ üzerindeki bir $\nu$ olasılık ölçüsü şu eşitsizliği sağlıyorsa ona $\tau$ parametreli bir **yayılmış ölçü** (spread measure) ya da $\tau$-yayılmış denir:
 $$ \nu \big( \{ S \in \mathcal{H} : T \subseteq S \} \big) \le \tau^{|T|} \quad \text{şu kümelerin her biri için: } T \subseteq X . $$
-eşitsizliğini sağlıyorsa ona $\tau$ parametreli bir **yayılmış ölçü** (spread measure) ya da $\tau$-yayılmış denir. $\mathcal{H}$ üzerindeki düzgün ölçü $\tau$-yayılmışsa $\mathcal{H}$ ailesi $\tau$-yayılmıştır.
+$\mathcal{H}$ üzerindeki düzgün ölçü $\tau$-yayılmışsa $\mathcal{H}$ ailesi $\tau$-yayılmıştır.
 :::
 
 ::: lean def:kkc-spread

@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## İki değişkende bir faz
 
-$W \subseteq \mathbb{R}^n \times \mathbb{R}^n$ açık, $\varphi \colon W \to \mathbb{R}$ pürüzsüz ve $a \in C_c^\infty(W)$ olsun. $\lambda > 0$ için
+$W \subseteq \mathbb{R}^n \times \mathbb{R}^n$ açık, $\varphi \colon W \to \mathbb{R}$ pürüzsüz ve $a \in C_c^\infty(W)$ olsun. $\lambda > 0$ için $T_\lambda f$ şöyle tanımlansın:
 $$ T_\lambda f(x) = \int_{\mathbb{R}^n} e^{i\lambda\varphi(x, y)} \, a(x, y) \, f(y) \, dy . $$
-olsun. Çekirdek sınırlıdır ve kompakt desteklidir, dolayısıyla $T_\lambda$, $L^2(\mathbb{R}^n)$ üzerinde sınırlıdır. Faz, farklı $y$'ler için $x$ ile farklı biçimde değişiyorsa normu küçültür. Bunu $M(x, y)$ *karışık Hesse matrisi* ölçer. Bu, elemanları $\frac{\partial^2 \varphi}{\partial x_j \, \partial y_k}(x, y)$ olan $n \times n$ matristir.
+Çekirdek sınırlıdır ve kompakt desteklidir, dolayısıyla $T_\lambda$, $L^2(\mathbb{R}^n)$ üzerinde sınırlıdır. Faz, farklı $y$'ler için $x$ ile farklı biçimde değişiyorsa normu küçültür. Bunu $M(x, y)$ *karışık Hesse matrisi* ölçer. Bu, elemanları $\frac{\partial^2 \varphi}{\partial x_j \, \partial y_k}(x, y)$ olan $n \times n$ matristir.
 
 Model, $M = -1$ olan $\varphi(x, y) = -x \cdot y$'dir. Genlik olmadan $T_\lambda f(x) = \hat f(\frac{\lambda x}{2\pi})$'dir ve Plancherel teoremi $\lVert T_\lambda f \rVert_2 = (\frac{2\pi}{\lambda})^{n/2} \lVert f \rVert_2$ verir. $\varphi(x, y) = g(x) + h(y)$ ise $M = 0$'dır. O zaman $e^{i\lambda g}$ ve $e^{i\lambda h}$, $L^2$ normlarını değiştirmez ve azalma yoktur.
 

@@ -29,17 +29,17 @@ Sol taraf en az $(l - k) \min(|P|, |Q|) \ge (l - k) \, |P| \, |Q| / |B_r|$'dir. 
 Demek ki $u$'nun bir enerji sınırı varsa ve $P$ ile $Q$'nun ikisinin de belirli bir büyüklüğü varsa $M$'nin de belirli bir büyüklüğü vardır. Bu, De Giorgi'nin ikinci fikridir ve onu şöyle kullandı.
 
 ::: lemma lem:edg-oscillation (Maksimumun altında bir boşluk)
-$\theta \in (0, 1)$ olsun. Yalnızca $n$, $q$, $a_0$, $a_1$ ve $\theta$'ya bağlı, şu özelliği olan bir $\eta \in (0, \frac12)$ vardır. $w$, $B_R$'de @eq:edg-levels düzey eşitsizliklerini bir $N \le \eta$ sayısıyla sağlasın, $B_R$'de $w \le 1$ olsun ve
+$\theta \in (0, 1)$ olsun. Yalnızca $n$, $q$, $a_0$, $a_1$ ve $\theta$'ya bağlı, şu özelliği olan bir $\eta \in (0, \frac12)$ vardır. $w$, $B_R$'de @eq:edg-levels düzey eşitsizliklerini bir $N \le \eta$ sayısıyla sağlasın, $B_R$'de $w \le 1$ olsun ve şu koşul sağlansın:
 $$ |\{ w \le 0 \} \cap B_{R/2}| \ge \theta \, |B_{R/2}| . $$
-olsun. O zaman $B_{R/4}$'te $w \le 1 - \eta$'dır.
+O zaman $B_{R/4}$'te $w \le 1 - \eta$'dır.
 :::
 
 ::: proof
 *Plan.* $w$'ye, $1$'in altındaki bölgeyi $2$ katına büyüten bir mercekle, yeniden ve yeniden bakarız. Her adımda sıfır kümesi büyüklüğünü korur. Büyük değerlerin kümesi de büyüklüğünü korusaydı aradaki bölgenin her adımda belirli bir hacmi olurdu ve bu bölgeler ayrıktır. Demek ki sınırlı sayıda adımdan sonra büyük değerlerin kümesi küçüktür. O zaman @thm:edg-bounded daha küçük yuvarda hiç büyük değer olmadığını söyler.
 
-$R = 1$ olsun. $j \ge 0$ için
+$R = 1$ olsun. $j \ge 0$ için $w_j$ şöyle tanımlansın:
 $$ w_j = 2^j (w - 1) + 1 , \qquad \text{öyle ki } \quad w_0 = w , \quad w_{j+1} = 2 w_j - 1 , \quad w_j \le 1 . $$
-olsun. O zaman $w_j = 2^j (w - (1 - 2^{-j}))$, düzey eşitsizliklerini $2^j N$ sayısıyla sağlar.
+O zaman $w_j = 2^j (w - (1 - 2^{-j}))$, düzey eşitsizliklerini $2^j N$ sayısıyla sağlar.
 $$ P_j = \{ w_j \le 0 \} , \quad M_j = \{ 0 < w_j < \tfrac12 \} , \quad Q_j = \{ w_j \ge \tfrac12 \} = \{ w_{j+1} \ge 0 \} $$
 $B_{1/2}$'nin parçaları olsun. $P_j \supset P_0$'dır, dolayısıyla $|P_j| \ge \theta |B_{1/2}|$'dir. $M_j$ kümesi $\{ 1 - 2^{-j} < w < 1 - 2^{-j-1} \}$'dir. Demek ki $M_j$ kümeleri ayrıktır.
 

@@ -123,9 +123,8 @@ Kenarları $\mathbf{u} = (4, 1)$, $\mathbf{v} = (1, 3)$ ve $\mathbf{u} - \mathbf
 :::
 
 ::: definition def:angle (Açı)
-$\mathbf{u}$ ve $\mathbf{v}$, $\mathbb{R}^n$ içinde ikisi de $\mathbf{0}$'dan farklı vektörler olsun. Aralarındaki **açı** (angle), $0 \leq \theta \leq \pi$ olan ve
+$\mathbf{u}$ ve $\mathbf{v}$, $\mathbb{R}^n$ içinde ikisi de $\mathbf{0}$'dan farklı vektörler olsun. Aralarındaki **açı** (angle), $0 \leq \theta \leq \pi$ olan ve şu eşitliği sağlayan $\theta$ sayısıdır:
 $$ \cos\theta = \frac{\mathbf{u} \cdot \mathbf{v}}{\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert} . $$
-eşitliğini sağlayan $\theta$ sayısıdır.
 :::
 
 Tanım @thm:cauchy-schwarz teoremine ihtiyaç duyar: bu oran $-1$ ile $1$ arasındadır, bu yüzden böyle tek bir $\theta$ vardır. Açı ancak ve ancak $\mathbf{u} \cdot \mathbf{v} = 0$ olduğunda $\pi/2$ olur; bu yüzden $\mathbf{0}$'dan farklı vektörler için ortogonal, “$\pi/2$ açısıyla” demektir. $\mathbf{v}$ vektörü $\mathbf{u}$ vektörünün pozitif bir katıysa açı 0, negatif bir katıysa $\pi$ olur.

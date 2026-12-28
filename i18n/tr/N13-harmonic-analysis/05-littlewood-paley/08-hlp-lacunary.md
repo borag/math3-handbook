@@ -8,9 +8,9 @@ reviewed_by: ""
 
 Bölüm 3, bir Fourier serisinin $S_N f$ kısmi toplamlarının $1 < p < \infty$ için $L^p(\mathbb{T})$'de $f$'ye yakınsadığını gösterdi. Hemen her yerde yakınsaklık Carleson ve Hunt'ın teoremidir (@rem:hht-carleson) ve burada ispatı yoktur. Mertebesi $2^j$ olan kısmi toplamlar için kare fonksiyonu kısa bir ispat verir.
 
-Önce çember üzerindeki kare fonksiyonu gerekir. $f \in L^1(\mathbb{T})$'nin Fourier katsayıları $c_k$ olsun. $j \ge 0$ için
+Önce çember üzerindeki kare fonksiyonu gerekir. $f \in L^1(\mathbb{T})$'nin Fourier katsayıları $c_k$ olsun. $j \ge 0$ için şunlar tanımlansın:
 $$ \Delta_j f = \sum_{k \in \mathbb{Z}} \hat\psi(2^{-j} k) \, c_k \, e_k , \qquad V_j f = \sum_{k \in \mathbb{Z}} \hat\Phi(2^{-j} k) \, c_k \, e_k . $$ {#eq:hlp-circle-pieces}
-olsun. Bu toplamlar sonludur ve @eq:hlp-telescope gereğince $V_j f = c_0 + \sum_{0 \le i \le j} \Delta_i f$'dir. $f$'yi $\mathbb{R}$ üzerinde periyodu $1$ olan bir fonksiyon olarak görürüz. $\int_{\mathbb{R}} f(x - y) \, \psi_{2^{-j}}(y) \, dy$ integrali, $\psi$ hızla azaldığından mutlak yakınsar ve Fubini teoremi gereğince Fourier katsayıları $\hat\psi(2^{-j} k) c_k$'dir. Demek ki $\mathbb{R}$ üzerindeki evrişimlerle $\Delta_j f = f * \psi_{2^{-j}}$ ve $V_j f = f * \Phi_{2^{-j}}$'dir.
+Bu toplamlar sonludur ve @eq:hlp-telescope gereğince $V_j f = c_0 + \sum_{0 \le i \le j} \Delta_i f$'dir. $f$'yi $\mathbb{R}$ üzerinde periyodu $1$ olan bir fonksiyon olarak görürüz. $\int_{\mathbb{R}} f(x - y) \, \psi_{2^{-j}}(y) \, dy$ integrali, $\psi$ hızla azaldığından mutlak yakınsar ve Fubini teoremi gereğince Fourier katsayıları $\hat\psi(2^{-j} k) c_k$'dir. Demek ki $\mathbb{R}$ üzerindeki evrişimlerle $\Delta_j f = f * \psi_{2^{-j}}$ ve $V_j f = f * \Phi_{2^{-j}}$'dir.
 
 ::: lemma lem:hlp-circle (Çember üzerinde kare fonksiyonu) {lean="none: new; Mathlib has no Littlewood-Paley decomposition"}
 $1 < p < \infty$ olsun. Şunu sağlayan mutlak bir $C$ sabiti vardır:

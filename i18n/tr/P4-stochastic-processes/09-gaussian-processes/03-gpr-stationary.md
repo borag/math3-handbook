@@ -41,9 +41,9 @@ Madde 2 Gauss varsayımını gerektirir. $X_t$, $t \in \mathbb{Z}$, bağımsız 
 $\mathbb{R}$ üzerindeki olanaklı sürekli $r$ fonksiyonları P3'ün Bochner teoreminden çıkar. $\mathbb{R}$ üzerindeki bir $\mu$ ölçüsüne, bütün $A$ Borel kümeleri için $\mu(-A) = \mu(A)$ olduğunda simetrik denir.
 
 ::: theorem thm:gpr-spectral (Durağan bir kovaryansın spektral gösterimi) {lean="none: Bochner's theorem is not in Mathlib"}
-$r \colon \mathbb{R} \to \mathbb{R}$ sürekli olsun. O zaman $r$, ancak ve ancak
+$r \colon \mathbb{R} \to \mathbb{R}$ sürekli olsun. O zaman $r$, ancak ve ancak aşağıdaki eşitliği sağlayan, $\mathbb{R}$ üzerinde sonlu ve simetrik bir $\mu$ Borel ölçüsü varsa $\mathbb{R}$ üzerinde zayıf durağan bir sürecin kovaryansıdır:
 $$ r(t) = \int_{\mathbb{R}} \cos(tx) \, \mu(dx) \qquad (t \in \mathbb{R}) . $$ {#eq:gpr-spectral}
-olan, $\mathbb{R}$ üzerinde sonlu ve simetrik bir $\mu$ Borel ölçüsü varsa $\mathbb{R}$ üzerinde zayıf durağan bir sürecin kovaryansıdır. $\mu$ ölçüsü biriciktir ve $\mu(\mathbb{R}) = r(0)$'dır. Ayrıca $\int_{\mathbb{R}} |r(t)| \, dt < \infty$ ise $\mu$'nün sınırlı ve sürekli olan şu yoğunluğu vardır:
+$\mu$ ölçüsü biriciktir ve $\mu(\mathbb{R}) = r(0)$'dır. Ayrıca $\int_{\mathbb{R}} |r(t)| \, dt < \infty$ ise $\mu$'nün sınırlı ve sürekli olan şu yoğunluğu vardır:
 $$ f(x) = \frac{1}{2\pi} \int_{\mathbb{R}} e^{-itx} r(t) \, dt = \frac1\pi \int_0^\infty \cos(tx) \, r(t) \, dt . $$ {#eq:gpr-spectral-density}
 :::
 

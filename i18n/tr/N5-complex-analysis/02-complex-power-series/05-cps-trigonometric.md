@@ -9,9 +9,9 @@ reviewed_by: ""
 N1 içindeki sinüs ve kosinüs serilerinin yakınsaklık yarıçapı sonsuzdur, bu yüzden bu seriler bütün düzlemde fonksiyonlar tanımlar.
 
 ::: definition def:cps-sin-cos (Karmaşık sinüs ve kosinüs)
-$\mathbb{C}$ üzerinde
+$\mathbb{C}$ üzerinde aşağıdaki eşitliklerle verilen fonksiyonlara **karmaşık sinüs** (complex sine) ve **karmaşık kosinüs** (complex cosine) denir:
 $$ \sin z = \sum_{k=0}^{\infty} \frac{(-1)^k z^{2k+1}}{(2k + 1)!} , \qquad \cos z = \sum_{k=0}^{\infty} \frac{(-1)^k z^{2k}}{(2k)!} . $$ {#eq:cps-sin-cos}
-ile verilen fonksiyonlara **karmaşık sinüs** (complex sine) ve **karmaşık kosinüs** (complex cosine) denir. Karmaşık hiperbolik sinüs ve kosinüs $\sinh z = (e^z - e^{-z})/2$ ve $\cosh z = (e^z + e^{-z})/2$ ile tanımlanır.
+Karmaşık hiperbolik sinüs ve kosinüs $\sinh z = (e^z - e^{-z})/2$ ve $\cosh z = (e^z + e^{-z})/2$ ile tanımlanır.
 :::
 
 ::: lean def:cps-sin-cos

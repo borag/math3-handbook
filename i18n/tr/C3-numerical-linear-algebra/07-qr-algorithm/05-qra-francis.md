@@ -10,9 +10,9 @@ Gerçek bir matrisin karmaşık özdeğerleri olabilir. Bu durumda gerçek bir $
 
 ## Tek adımda iki kaydırma
 
-$\sigma_1$ ve $\sigma_2$, $H$ matrisinin sağ alttaki $2 \times 2$ bloğunun özdeğerleri olsun ve
+$\sigma_1$ ve $\sigma_2$, $H$ matrisinin sağ alttaki $2 \times 2$ bloğunun özdeğerleri olsun ve $s$ ile $t$ şöyle tanımlansın:
 $$ s = \sigma_1 + \sigma_2 = h_{n - 1, n - 1} + h_{nn} , \qquad t = \sigma_1 \sigma_2 = h_{n - 1, n - 1} h_{nn} - h_{n - 1, n} h_{n, n - 1} . $$ {#eq:qra-double-shift}
-olsun. Kaydırmalar gerçek de olsa, eşlenik bir çift de olsa, ikisi de gerçektir.
+Kaydırmalar gerçek de olsa, eşlenik bir çift de olsa, ikisi de gerçektir.
 
 ::: proposition prop:qra-double-shift-real (Gerçek aritmetikte iki kaydırma)
 $H$ gerçek üst Hessenberg matrisi olsun ve $s$ ile $t$ gerçek olsun. $M = H^{2} - s H + t I = (H - \sigma_1 I)(H - \sigma_2 I)$ matrisi gerçektir ve ilk sütunu şudur:
@@ -51,9 +51,9 @@ $6 \times 6$ boyutlu bir Hessenberg matrisi üzerinde bir Francis adımı. 3 mer
 Yineleme ilerledikçe alt köşegen elemanları, önce en altta olmak üzere, ihmal edilebilir hâle gelir. Onları sıfır yapıp matrisi böleriz.
 
 ::: proposition prop:qra-deflation (Deflasyon)
-$H$ üst Hessenberg matrisi olsun ve
+$H$ üst Hessenberg matrisi olsun ve şu koşul sağlansın:
 $$ \lvert h_{k + 1, k} \rvert \le u \bigl( \lvert h_{kk} \rvert + \lvert h_{k + 1, k + 1} \rvert \bigr) . $$ {#eq:qra-deflation-test}
-sağlansın. $\hat H$, $H$'de $h_{k + 1, k}$ yerine sıfır konularak elde edilen matris olsun. O zaman $\hat H = H + E$ olur ve $\lVert E \rVert_2 \le 2 u \lVert H \rVert_2$ sağlanır. $\hat H$'nin özdeğerleri, mertebeleri $k$ ve $n - k$ olan köşegen bloklarının özdeğerleridir.
+$\hat H$, $H$'de $h_{k + 1, k}$ yerine sıfır konularak elde edilen matris olsun. O zaman $\hat H = H + E$ olur ve $\lVert E \rVert_2 \le 2 u \lVert H \rVert_2$ sağlanır. $\hat H$'nin özdeğerleri, mertebeleri $k$ ve $n - k$ olan köşegen bloklarının özdeğerleridir.
 :::
 
 ::: proof

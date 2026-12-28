@@ -35,9 +35,9 @@ $$ \lVert M_S f \rVert_p \le C \, \lVert f \rVert_p . $$ {#eq:hos-spherical-boun
 
 ## Frekans parçaları
 
-@eq:hlp-cutoff içindeki $\Phi$ ve $\psi$ ile
+@eq:hlp-cutoff içindeki $\Phi$ ve $\psi$ ile şunlar tanımlansın:
 $$ \sigma^0 = \sigma * \Phi , \qquad \sigma^j = \sigma * \psi_{2^{-j}} \quad (j \ge 1) , \qquad M_j f = \sup_{r > 0} |f * (\sigma^j)_r| . $$
-olsun. $\sigma^j$ fonksiyonu pürüzsüzdür ve dönüşümü $j = 0$ için $m_0 = \hat\sigma \hat\Phi$, $j \ge 1$ için $m_j(\xi) = \hat\sigma(\xi) \, \hat\psi(2^{-j}\xi)$'dir. Bu fonksiyonlar $C_c^\infty(\mathbb{R}^n)$'dedir, dolayısıyla $\sigma^j$ bir Schwartz fonksiyonudur.
+$\sigma^j$ fonksiyonu pürüzsüzdür ve dönüşümü $j = 0$ için $m_0 = \hat\sigma \hat\Phi$, $j \ge 1$ için $m_j(\xi) = \hat\sigma(\xi) \, \hat\psi(2^{-j}\xi)$'dir. Bu fonksiyonlar $C_c^\infty(\mathbb{R}^n)$'dedir, dolayısıyla $\sigma^j$ bir Schwartz fonksiyonudur.
 
 ::: lemma lem:hos-pieces (Tek bir parça için sınırlar) {lean="none: new; Mathlib has no spherical means"}
 Öyle bir $C = C(n)$ sabiti vardır ki bütün $j \ge 0$ için

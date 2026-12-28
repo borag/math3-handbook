@@ -101,9 +101,9 @@ Simetri gereğince $E1 = \hat\sigma$'dır. Sınırlıdır ve radyaldir. Büyük 
 :::
 
 ::: solution exr:hrs-knapp
-$\psi(\xi_0) > 0$ olsun. $\hat f$'nin bir ötelemesi $f$'yi modülü $1$ olan bir fonksiyonla çarpar ve bir dönme normları değiştirmez. Demek ki $\xi_0 = 0$ olsun ve $S$, $0$'ın yakınında, $h(0) = 0$ ve $\nabla h(0) = 0$ olan $h$'nin grafiği olsun. O zaman $|y| \le \delta_0$ için $|h(y)| \le C_0 |y|^2$'dir ve bu parça üzerinde $\psi \ge c$ alabiliriz. $\chi_1 \in C_c^\infty(\mathbb{R}^{n-1})$ birim yuvar üzerinde $1$, $\chi_2 \in C_c^\infty(\mathbb{R})$ de $[-C_0, C_0]$ üzerinde $1$ olsun ve
+$\psi(\xi_0) > 0$ olsun. $\hat f$'nin bir ötelemesi $f$'yi modülü $1$ olan bir fonksiyonla çarpar ve bir dönme normları değiştirmez. Demek ki $\xi_0 = 0$ olsun ve $S$, $0$'ın yakınında, $h(0) = 0$ ve $\nabla h(0) = 0$ olan $h$'nin grafiği olsun. O zaman $|y| \le \delta_0$ için $|h(y)| \le C_0 |y|^2$'dir ve bu parça üzerinde $\psi \ge c$ alabiliriz. $\chi_1 \in C_c^\infty(\mathbb{R}^{n-1})$ birim yuvar üzerinde $1$, $\chi_2 \in C_c^\infty(\mathbb{R})$ de $[-C_0, C_0]$ üzerinde $1$ olsun ve $\hat f$ şöyle tanımlansın:
 $$ \hat f(\xi) = \chi_1\Big( \frac{\xi'}{\delta} \Big) \, \chi_2\Big( \frac{\xi_n}{\delta^2} \Big) \qquad (0 < \delta \le \delta_0) . $$
-olsun. O zaman $|y| \le \delta$ olan $(y, h(y))$ noktalarında $\hat f = 1$'dir, dolayısıyla $\lVert \hat f \rVert_{L^q(\mu)} \ge c \, \delta^{(n-1)/q}$'dur. $\delta = 1$ için olan $F$ fonksiyonuyla $f(x) = \delta^{n+1} F(\delta x', \delta^2 x_n)$'dir, dolayısıyla $\lVert f \rVert_p = \delta^{(n+1)(1 - 1/p)} \lVert F \rVert_p = \delta^{(n+1)/p'} \lVert F \rVert_p$'dir. @eq:hrs-restriction sınırı bütün küçük $\delta$'lar için $\delta^{(n-1)/q} \le C \delta^{(n+1)/p'}$ verir ve bu, @eq:hrs-knapp-condition koşuludur.
+O zaman $|y| \le \delta$ olan $(y, h(y))$ noktalarında $\hat f = 1$'dir, dolayısıyla $\lVert \hat f \rVert_{L^q(\mu)} \ge c \, \delta^{(n-1)/q}$'dur. $\delta = 1$ için olan $F$ fonksiyonuyla $f(x) = \delta^{n+1} F(\delta x', \delta^2 x_n)$'dir, dolayısıyla $\lVert f \rVert_p = \delta^{(n+1)(1 - 1/p)} \lVert F \rVert_p = \delta^{(n+1)/p'} \lVert F \rVert_p$'dir. @eq:hrs-restriction sınırı bütün küçük $\delta$'lar için $\delta^{(n-1)/q} \le C \delta^{(n+1)/p'}$ verir ve bu, @eq:hrs-knapp-condition koşuludur.
 :::
 
 ::: solution exr:hrs-scaling

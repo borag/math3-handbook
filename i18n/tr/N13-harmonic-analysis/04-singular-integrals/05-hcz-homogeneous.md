@@ -11,9 +11,9 @@ $$ \int_{r < |x| < R} K(x) \, dx = \log \frac Rr \int_{S^{n-1}} \Omega \, d\sigm
 Demek ki @eq:hcz-cancel ancak $\Omega$'nın ortalaması $0$ ise sağlanır ve o zaman integral bütün $r$ ve $R$ için $0$'dır. $\Omega$ ayrıca sürekli türevlenebilirse $\nabla K(rx) = r^{-n-1} \nabla K(x)$'tir. Demek ki $|\nabla K(x)| \le A |x|^{-n-1}$'dir ve @thm:hcz-main, $L = 0$ limitiyle uygulanır. Bu çekirdekler için $T$'nin çarpanını hesaplayabiliriz. Bölüm 3'teki gibi ona $T$'nin sembolü deriz.
 
 ::: proposition prop:hcz-symbol (Homojen bir çekirdeğin sembolü) {lean="none: new; Mathlib has multipliers of tempered distributions, but no symbol of a singular kernel"}
-$\Omega$, $S^{n-1}$ üzerinde $\int \Omega \, d\sigma = 0$ olan sınırlı bir Borel fonksiyonu olsun. $\xi \ne 0$ ve $\omega = \xi / |\xi|$ için
+$\Omega$, $S^{n-1}$ üzerinde $\int \Omega \, d\sigma = 0$ olan sınırlı bir Borel fonksiyonu olsun. $\xi \ne 0$ ve $\omega = \xi / |\xi|$ için $m(\xi)$ şöyle tanımlansın:
 $$ m(\xi) = \int_{S^{n-1}} \Omega(\theta) \Big( \log \frac{1}{|\omega \cdot \theta|} - \frac{i \pi}{2} \operatorname{sgn}(\omega \cdot \theta) \Big) d\sigma(\theta) . $$ {#eq:hcz-symbol}
-olsun. $\int_{\varepsilon < |x| < R} K(x) e^{-2\pi i x \cdot \xi} dx$ integrallerinin mutlak değeri en çok $C_n \sup |\Omega|$'dır ve $\varepsilon \to 0$ ve $R \to \infty$ için $m(\xi)$'ye yakınsarlar. $f \in L^2(\mathbb{R}^n)$ için $T_{\varepsilon,R} f$ ve $T_\varepsilon f$ kesilmeleri $L^2$'de, çarpanı $m$ olan operatöre yakınsar.
+$\int_{\varepsilon < |x| < R} K(x) e^{-2\pi i x \cdot \xi} dx$ integrallerinin mutlak değeri en çok $C_n \sup |\Omega|$'dır ve $\varepsilon \to 0$ ve $R \to \infty$ için $m(\xi)$'ye yakınsarlar. $f \in L^2(\mathbb{R}^n)$ için $T_{\varepsilon,R} f$ ve $T_\varepsilon f$ kesilmeleri $L^2$'de, çarpanı $m$ olan operatöre yakınsar.
 :::
 
 ::: proof
@@ -51,9 +51,9 @@ burada $\lVert H \rVert_p$, Hilbert dönüşümünün $L^p(\mathbb{R})$ üzerind
 :::
 
 ::: proof
-*Tek bir yön.* Bir $\theta$ birim vektörü için
+*Tek bir yön.* Bir $\theta$ birim vektörü için $H_{\theta,\varepsilon} f$ şöyle tanımlansın:
 $$ H_{\theta,\varepsilon} f(x) = \frac1\pi \int_{|t| > \varepsilon} f(x - t\theta) \, \frac{dt}{t} . $$
-olsun. $x' \cdot \theta = 0$ ile $x = x' + s\theta$ ve $f_{x'}(s) = f(x' + s\theta)$ yazın. Tonelli teoremi gereğince hemen her $x'$ için $f_{x'} \in L^p(\mathbb{R})$'dir ve $H_{\theta,\varepsilon} f(x) = (H_\varepsilon f_{x'})(s)$'dir. @eq:hcz-hilbert eşitsizliğinin $p$'inci kuvvetinin $x'$ üzerinden integralini alırız. Bu, $\lVert H_{\theta,\varepsilon} f \rVert_p \le h_p \lVert f \rVert_p$ verir. $x'$'te, $(2 h_p)^p \lVert f_{x'} \rVert_p^p$ sınırıyla baskın yakınsaklık gereğince
+$x' \cdot \theta = 0$ ile $x = x' + s\theta$ ve $f_{x'}(s) = f(x' + s\theta)$ yazın. Tonelli teoremi gereğince hemen her $x'$ için $f_{x'} \in L^p(\mathbb{R})$'dir ve $H_{\theta,\varepsilon} f(x) = (H_\varepsilon f_{x'})(s)$'dir. @eq:hcz-hilbert eşitsizliğinin $p$'inci kuvvetinin $x'$ üzerinden integralini alırız. Bu, $\lVert H_{\theta,\varepsilon} f \rVert_p \le h_p \lVert f \rVert_p$ verir. $x'$'te, $(2 h_p)^p \lVert f_{x'} \rVert_p^p$ sınırıyla baskın yakınsaklık gereğince
 $$ \lVert H_{\theta,\varepsilon} f - H_{\theta,\varepsilon'} f \rVert_p \to 0 , \qquad \lim_{\varepsilon \to 0} \lVert H_{\theta,\varepsilon} f \rVert_p = \Big( \int \lVert H f_{x'} \rVert_p^p \, dx' \Big)^{1/p} \le \lVert H \rVert_p \lVert f \rVert_p . $$ {#eq:hcz-direction}
 
 *Minkowski'nin integral eşitsizliği.* $G$, $x$'in ve $\theta$'nın bir Borel fonksiyonu ve $\mu$ küre üzerinde sonlu bir ölçü olsun. O zaman

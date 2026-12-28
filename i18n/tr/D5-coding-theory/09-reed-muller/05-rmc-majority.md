@@ -10,9 +10,9 @@ $\operatorname{RM}(r, m)$'nin bir kelimesi gönderilir ve bazı harfler yanlış
 
 ## Bir katsayı için birçok toplam
 
-@lem:rmc-sum gereğince $c$'nin bütün uzay üzerindeki toplamı, $x_1 x_2 \cdots x_m$'nin katsayısıdır. Aynısı bir alt küp üzerinde de işler. $S \subseteq \{1, \dots, m\}$ ve her $i \in S$ için $b_i = 0$ olan bir $b$ noktası için
+@lem:rmc-sum gereğince $c$'nin bütün uzay üzerindeki toplamı, $x_1 x_2 \cdots x_m$'nin katsayısıdır. Aynısı bir alt küp üzerinde de işler. $S \subseteq \{1, \dots, m\}$ ve her $i \in S$ için $b_i = 0$ olan bir $b$ noktası için $Q_S(b)$ şöyle tanımlansın:
 $$ Q_S(b) = \{ x \in \mathbb{F}_2^m : x_i = b_i \text{, şu değerlerin her biri için: } i \notin S \} . $$ {#eq:rmc-subcube}
-olsun. $S$'deki koordinatlar serbesttir, dolayısıyla $Q_S(b)$'nin $2^{|S|}$ noktası vardır. $b$ için $2^{m - |S|}$ seçim vardır. Bu $b$'ler için $Q_S(b)$ kümeleri ayrıktır ve bütün noktaları örter.
+$S$'deki koordinatlar serbesttir, dolayısıyla $Q_S(b)$'nin $2^{|S|}$ noktası vardır. $b$ için $2^{m - |S|}$ seçim vardır. Bu $b$'ler için $Q_S(b)$ kümeleri ayrıktır ve bütün noktaları örter.
 
 ::: proposition prop:rmc-votes (Oylar) {lean="none: needs the sums of monomials over the subcubes; the proof is long"}
 $c$, $\sum_T a_T x_T$ indirgenmiş polinomunun kelimesi olsun. $S$, $S$'yi içeren ve $S$'den büyük olan her $T$ için $a_T = 0$ olacak biçimde bir küme olsun. O zaman $2^{m - |S|}$ tane $b$ noktasının her biri için

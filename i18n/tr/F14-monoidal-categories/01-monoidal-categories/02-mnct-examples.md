@@ -15,9 +15,9 @@ $$ \alpha_{A, B, C} \colon (A \otimes B) \otimes C \to A \otimes (B \otimes C) ,
 $\alpha$ birleştiricisi ile $\lambda$ ve $\rho$ birim dönüşümleri iki denklemi sağlar. @eq:mcc-pentagon beşgeni, $((A \otimes B) \otimes C) \otimes D$ nesnesinden $A \otimes (B \otimes (C \otimes D))$ nesnesine giden iki yolu karşılaştırır. @eq:mcc-triangle üçgeni şunu söyler:
 $$ (1_A \otimes \lambda_B) \circ \alpha_{A, I, B} = \rho_A \otimes 1_B . $$
 
-$A$'nın birim morfizması için $1_A$, nesne belli olduğunda da $1$ yazarız. Çoğu zaman bütün $(\mathcal{C}, \otimes, I, \alpha, \lambda, \rho)$ listesi için $\mathcal{C}$ yazarız. $\otimes$'in bir funktör olması, $1_A \otimes 1_B = 1_{A \otimes B}$ ve
+$A$'nın birim morfizması için $1_A$, nesne belli olduğunda da $1$ yazarız. Çoğu zaman bütün $(\mathcal{C}, \otimes, I, \alpha, \lambda, \rho)$ listesi için $\mathcal{C}$ yazarız. $\otimes$'in bir funktör olması, $1_A \otimes 1_B = 1_{A \otimes B}$ olması ve şu eşitliğin sağlanması demektir:
 $$ (f' \circ f) \otimes (g' \circ g) = (f' \otimes g') \circ (f \otimes g) . $$ {#eq:mnct-interchange}
-olması demektir. Bu, *değiş tokuş yasası*dır. İki yerde birim morfizma alınınca $f \otimes g = (f \otimes 1) \circ (1 \otimes g) = (1 \otimes g) \circ (f \otimes 1)$ verir.
+Bu, *değiş tokuş yasası*dır. İki yerde birim morfizma alınınca $f \otimes g = (f \otimes 1) \circ (1 \otimes g) = (1 \otimes g) \circ (f \otimes 1)$ verir.
 
 ## On bir örnek
 

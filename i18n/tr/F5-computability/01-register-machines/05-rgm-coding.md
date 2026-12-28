@@ -60,9 +60,8 @@ Mathlib'in farklı bir eşlemesi vardır: `Nat.pair`. $\pi(3, 5) = 41$ iken `Nat
 F2, $(a_1, \dots, a_k)$ dizisini $p_1^{a_1 + 1} \cdots p_k^{a_k + 1}$ sayısıyla kodlamıştı; burada $p_i$, $i$. asaldır (@def:inc-godel-number). Bu kod birebirdir ama çoğu sayı hiçbir dizinin kodu değildir: $0$'dan $200$'e kadar olan sayılardan yalnızca $27$'si koddur. Bu bölüm dizileri eşleme fonksiyonuyla kodlar ve her sayı tek bir dizinin kodu olur.
 
 ::: theorem thm:rgm-sequence-coding (Dizi kodlaması) {lean="none: the proof needs the computable pairing, which this library has not stated yet"}
-Doğal sayıların sonlu bir dizisinin kodunu
+Doğal sayıların sonlu bir dizisinin kodunu şöyle tanımlayın:
 $$ \operatorname{code}() = 0, \qquad \operatorname{code}(a_1, a_2, \dots, a_k) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_k)) \quad (k \ge 1). $$
-ile tanımlayın.
 1. $\operatorname{code}$ dönüşümü, doğal sayıların sonlu dizileri kümesinden $\mathbb{N}$ üzerine birebir örten bir dönüşümdür.
 2. Her $k$ için $(a_1, \dots, a_k) \mapsto \operatorname{code}(a_1, \dots, a_k)$ fonksiyonu hesaplanabilirdir.
 3. Kodu $z$ olan dizinin uzunluğu $\operatorname{lh}(z)$, $z$'nin hesaplanabilir bir fonksiyonudur. $i$. terimi olan $\operatorname{entry}(z, i)$ de öyledir; bu değer $i = 0$ ya da $i > \operatorname{lh}(z)$ olduğunda $0$ alınır.

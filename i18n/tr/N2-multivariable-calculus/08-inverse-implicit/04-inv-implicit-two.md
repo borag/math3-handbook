@@ -13,9 +13,9 @@ $F(x, y) = 0$ denklemi düzlemde bir eğriyi anlatır. Bu eğri, noktalarından 
 $F(x, y) = x^2 + y^2 - 1 = 0$ çemberi neyi beklemeniz gerektiğini gösterir. $(0.6, 0.8)$ noktasının yakınında çember, $\varphi(x) = \sqrt{1 - x^2}$ fonksiyonunun grafiğidir. $(1, 0)$ noktasının yakınında ise $x$'in bir fonksiyonunun grafiği değildir: $(1, 0)$ çevresindeki her kutu, bazı $x < 1$ değerlerinin üstünde çemberin iki noktasını içerir, $x > 1$ değerlerinin üstünde ise hiçbir noktasını içermez. $(1, 0)$ noktasında teğet doğru düşeydir ve $F_y = 2y$ kısmi türevi sıfırdır. @fig:inv-implicit-curve içindeki resim iki durumu gösterir.
 
 ::: theorem thm:implicit-function-two-variables (İki değişkenli kapalı fonksiyon teoremi)
-$U \subseteq \mathbb{R}^2$ açık olsun, $F \colon U \to \mathbb{R}$ fonksiyonu $C^1$ sınıfından olsun ve $(a, b)$, $U$ içinde
+$U \subseteq \mathbb{R}^2$ açık olsun, $F \colon U \to \mathbb{R}$ fonksiyonu $C^1$ sınıfından olsun ve $(a, b)$, $U$ içinde şu koşulları sağlayan bir nokta olsun:
 $$ F(a, b) = 0 \qquad \text{ve} \qquad F_y(a, b) \ne 0 . $$
-koşullarını sağlayan bir nokta olsun. O zaman $a \in I$ olan açık bir $I$ aralığı, $b \in J$ olan açık bir $J$ aralığı ve $C^1$ sınıfından bir $\varphi \colon I \to J$ fonksiyonu vardır öyle ki $I \times J \subseteq U$ olur ve $I \times J$ içindeki her $(x, y)$ için şu sağlanır:
+O zaman $a \in I$ olan açık bir $I$ aralığı, $b \in J$ olan açık bir $J$ aralığı ve $C^1$ sınıfından bir $\varphi \colon I \to J$ fonksiyonu vardır öyle ki $I \times J \subseteq U$ olur ve $I \times J$ içindeki her $(x, y)$ için şu sağlanır:
 $$ F(x, y) = 0 \iff y = \varphi(x) . $$
 $\varphi$'nin türevi şudur:
 $$ \varphi'(x) = -\frac{F_x\big(x, \varphi(x)\big)}{F_y\big(x, \varphi(x)\big)} \quad \text{şu değerlerin her biri için: } x \in I . $$ {#eq:inv-implicit-derivative}

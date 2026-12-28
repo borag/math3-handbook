@@ -47,9 +47,9 @@ $$ \det A \, \det M \le \Big( \frac{\operatorname{tr}(AM)}{n} \Big)^n . $$ {#eq:
 Gerçekten de $A^{1/2} M A^{1/2} \ge 0$'ın determinantı $\det A \det M$, izi $\operatorname{tr}(AM)$'dir. Determinant özdeğerlerin çarpımı, iz ise toplamıdır ve geometrik ortalama en çok aritmetik ortalamadır.
 
 ::: theorem thm:eks-abp (Alexandrov maksimum ilkesi)
-$U$ sınırlı, açık ve çapı $d$ olsun. $A$ ölçülebilir ve sınırları $a_0$ ve $a_1$ olsun ve $c \ge 0$ ölçülebilir olsun. $u \in W^{2,n}_{\mathrm{loc}}(U) \cap C(\bar U)$ ve $f_+ \in L^n(U)$ olsun ve
+$U$ sınırlı, açık ve çapı $d$ olsun. $A$ ölçülebilir ve sınırları $a_0$ ve $a_1$ olsun ve $c \ge 0$ ölçülebilir olsun. $u \in W^{2,n}_{\mathrm{loc}}(U) \cap C(\bar U)$ ve $f_+ \in L^n(U)$ olsun ve şu koşul sağlansın:
 $$ -A : D^2 u + cu \le f \qquad \text{hemen her yerde, şurada: } U . $$ {#eq:eks-subsolution}
-olsun. $m = \max_{\partial U} u_+$ olsun. O zaman
+$m = \max_{\partial U} u_+$ olsun. O zaman
 $$ \max_{\bar U} u \le m + C_n \, \frac{d}{a_0} \, \Big( \int_{\{ u > m \}} f_+^n \, dx \Big)^{1/n} , \qquad C_n = \frac{1}{n \, \omega_n^{1/n}} . $$ {#eq:eks-abp}
 $u$, $U$'da $C^2$ sınıfındansa $\{ y \in \Gamma^+ : u(y) > m \}$ üzerinden integral almak yeterlidir.
 :::

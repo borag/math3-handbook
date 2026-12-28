@@ -108,9 +108,9 @@ $$ \mathcal{E}(g) \le \gamma \, \langle g, g \rangle_\pi . $$ {#eq:mixt-cheeger-
 $$ \Phi_* \langle g, g \rangle_\pi \le \sum_{x, y} \pi(x) P(x, y) \big( g(x)^2 - g(y)^2 \big)^+ = \frac12 \sum_{x, y} \pi(x) P(x, y) \, |g(x)^2 - g(y)^2| , $$ {#eq:mixt-levels-sum}
 elde edilir.
 
-*Adım 3: Cauchy-Schwarz eşitsizliği.* $|g(x)^2 - g(y)^2| = |g(x) - g(y)| \, (g(x) + g(y))$ yazın. @eq:mixt-levels-sum eşitsizliğinin sağ tarafı, en çok, $\mathcal{E}(g)$ ile
+*Adım 3: Cauchy-Schwarz eşitsizliği.* $|g(x)^2 - g(y)^2| = |g(x) - g(y)| \, (g(x) + g(y))$ yazın. @eq:mixt-levels-sum eşitsizliğinin sağ tarafı, en çok, $\mathcal{E}(g)$ ile aşağıdaki ifadenin çarpımının kareköküdür:
 $$ \frac12 \sum_{x, y} \pi(x) P(x, y) (g(x) + g(y))^2 = \langle g, g \rangle_\pi + \langle Pg, g \rangle_\pi = 2 \langle g, g \rangle_\pi - \mathcal{E}(g) \le 2 \langle g, g \rangle_\pi . $$
-çarpımının kareköküdür. Demek ki @eq:mixt-cheeger-step gereğince $\Phi_*^2 \langle g, g \rangle_\pi^2 \le 2 \, \mathcal{E}(g) \langle g, g \rangle_\pi \le 2 \gamma \, \langle g, g \rangle_\pi^2$'dir.
+Demek ki @eq:mixt-cheeger-step gereğince $\Phi_*^2 \langle g, g \rangle_\pi^2 \le 2 \, \mathcal{E}(g) \langle g, g \rangle_\pi \le 2 \gamma \, \langle g, g \rangle_\pi^2$'dir.
 :::
 
 Teorem $\gamma_*$ hakkında değil, $\gamma$ hakkındadır ve tembelliğe ihtiyaç duymaz. Karışma zamanı için $\gamma_*$'a ihtiyacımız var. Demek ki teorem, genel olarak değil, tembel ve tersinir bir zincir için, @thm:mixt-spectral-bounds ile birleşip şunu verir:

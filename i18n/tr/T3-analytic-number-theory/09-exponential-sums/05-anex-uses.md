@@ -66,9 +66,9 @@ $b(x)$ fonksiyonu ile @lem:anex-sawtooth lemmasındaki $A^-$ (kesikli) ve $A^+$ 
 :::
 
 ::: lemma lem:anex-sawtooth (Testere dişi fonksiyonu)
-$K, D \ge 1$ tam sayılar olsun. Bütün $x$'ler için $A^-(x) \le b(x) \le A^+(x)$ ve
+$K, D \ge 1$ tam sayılar olsun. Bütün $x$'ler için $A^-(x) \le b(x) \le A^+(x)$ olan ve şu koşulları sağlayan $A^{\pm}(x) = \sum_{|k| \le D} c_k^{\pm} e(kx)$ gerçek trigonometrik polinomları vardır:
 $$ c_0^{\pm} = \pm \Big( \frac{1}{2K} + \frac{K}{\pi^2 D} \Big) , \qquad |c_k^{\pm}| \le \min\Big( \frac{1}{2\pi |k|} , \frac{K}{2\pi^2 k^2} \Big) \quad (k \neq 0) . $$ {#eq:anex-sawtooth}
-koşullarını sağlayan $A^{\pm}(x) = \sum_{|k| \le D} c_k^{\pm} e(kx)$ gerçek trigonometrik polinomları vardır. Buradan, $x_1, \dots, x_M$ gerçek sayıları için
+Buradan, $x_1, \dots, x_M$ gerçek sayıları için
 $$ \Big|\sum_{n = 1}^M b(x_n) \Big| \le \frac MK + \sum_{k = 1}^\infty \min\Big( \frac1k , \frac{K}{k^2} \Big) \Big|\sum_{n = 1}^M e(k x_n) \Big| . $$ {#eq:anex-sawtooth-sum}
 :::
 

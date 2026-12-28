@@ -9,9 +9,9 @@ reviewed_by: ""
 Bir matrisin satırları ve sütunları bir çarpımda iki farklı rol oynar. Devrik, bu ikisinin yerini değiştirir.
 
 ::: definition def:transpose (Devrik)
-$m \times n$ boyutlu bir $A$ matrisinin **devrik**i (transpose), elemanları
+$m \times n$ boyutlu bir $A$ matrisinin **devrik**i (transpose), $n \times m$ boyutlu $A^{\mathsf T}$ matrisidir. Elemanları şöyledir:
 $$ (A^{\mathsf T})_{ij} = a_{ji} . $$
-olan $n \times m$ boyutlu $A^{\mathsf T}$ matrisidir. $A^{\mathsf T}$ matrisinin $i$. satırı, $A$ matrisinin $i$. sütunudur.
+$A^{\mathsf T}$ matrisinin $i$. satırı, $A$ matrisinin $i$. sütunudur.
 :::
 
 Örneğin,

@@ -13,9 +13,9 @@ $$ \hat\Phi(\xi) = \frac{\eta(2 - |\xi|)}{\eta(2 - |\xi|) + \eta(|\xi| - 1)} , \
 Demek ki $\hat\Phi$ pürüzsüz ve radyaldir ve değerleri $[0, 1]$'dedir. $|\xi| \le 1$ için $1$, $|\xi| \ge 2$ için $0$'dır ve $\hat\psi \ge 0$, $\frac12 \le |\xi| \le 2$ dışında $0$'dır. $\Phi$ de $\psi$ de gerçektir ve çift fonksiyondur. Yalnızca bu özellikleri kullanırız, dolayısıyla bunları taşıyan başka her seçim, başka sabitlerle aynı teoremleri verir.
 
 ::: definition def:hlp-pieces (Parçalar) {lean="none: Mathlib has no Littlewood-Paley decomposition"}
-$1 \le p \le \infty$ olmak üzere $f \in L^p(\mathbb{R}^n)$ ve $j \in \mathbb{Z}$ için
+$1 \le p \le \infty$ olmak üzere $f \in L^p(\mathbb{R}^n)$ ve $j \in \mathbb{Z}$ için şunlar tanımlansın:
 $$ \Delta_j f = f * \psi_{2^{-j}} , \qquad \Delta_{<j} f = f * \Phi_{2^{1-j}} . $$ {#eq:hlp-pieces}
-olsun. $(\Delta_j f)_{j \in \mathbb{Z}}$ ailesi $f$'nin **Littlewood-Paley ayrışımı**dır (Littlewood-Paley decomposition).
+$(\Delta_j f)_{j \in \mathbb{Z}}$ ailesi $f$'nin **Littlewood-Paley ayrışımı**dır (Littlewood-Paley decomposition).
 :::
 
 $\Delta_j$'nin sembolü, $2^{j-1} \le |\xi| \le 2^{j+1}$'de yaşayan $\hat\psi(2^{-j} \xi)$'dir. $\Delta_{<j}$'nin sembolü $\hat\Phi(2^{1-j} \xi)$'dir. $|\xi| \le 2^{j-1}$ için $1$, $|\xi| \ge 2^j$ için $0$'dır. İlk sembollerin $i \le k < j$ üzerinden toplamı teleskopik olarak sadeleşir:

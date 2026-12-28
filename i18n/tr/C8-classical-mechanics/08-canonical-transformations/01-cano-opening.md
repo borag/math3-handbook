@@ -84,9 +84,9 @@ $H = \frac12(q^2 + p^2)$ olsun. $\Phi(z) = 2z$ dönüşümü dönmelerle değiş
 ## Osilatör için kutupsal koordinatlar
 
 ::: example ex:cano-polar (Açı ve alan)
-$(\varphi, I)$ koordinatları ve $d\varphi \wedge dI$ formuyla $\mathbb{R} \times (0, \infty)$ üzerinde
+$(\varphi, I)$ koordinatları ve $d\varphi \wedge dI$ formuyla $\mathbb{R} \times (0, \infty)$ üzerinde $\Phi$ şöyle tanımlansın:
 $$ \Phi(\varphi, I) = (q, p) = \bigl( \sqrt{2I}\sin\varphi, \; \sqrt{2I}\cos\varphi \bigr) . $$ {#eq:cano-polar}
-olsun. O zaman
+O zaman
 $$ dq \wedge dp = \Bigl( \sqrt{2I}\cos\varphi \cdot \frac{\cos\varphi}{\sqrt{2I}} + \frac{\sin\varphi}{\sqrt{2I}} \cdot \sqrt{2I}\sin\varphi \Bigr) d\varphi \wedge dI = d\varphi \wedge dI . $$
 Demek ki $\Phi$ kanoniktir; konumun yerinde $\varphi$, momentumun yerinde $I$ vardır. $H = \frac12(q^2 + p^2)$ fonksiyonu $H \circ \Phi = I$ olur ve denklemler $\varphi' = 1$, $I' = 0$'dır. Hareket $q = \sqrt{2I}\sin(t + \varphi_0)$, $p = \sqrt{2I}\cos(t + \varphi_0)$'dır.
 

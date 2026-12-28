@@ -62,9 +62,9 @@ $$ (n + 1)^{-k} \, e^{-n H(\nu \mid \mu)} \le \mathbb{P}(L_n = \nu) \le e^{-n H(
 ::: proof
 1. Bir tip, toplamı $n$ olan $n_1, \ldots, n_k \ge 0$ sayımlarının seçimidir ve yıldızlar ve çubuklar sayımı $\binom{n + k - 1}{k - 1}$ verir. Her sayım $\{0, \ldots, n\}$ içindedir, bu yüzden en çok $(n + 1)^k$ seçim vardır.
 2. Dizide $n\nu_a$ tane $a$ harfi vardır, bu yüzden olasılığı $\prod_a \mu_a^{n\nu_a} = \exp\big(n \sum_a \nu_a \log \mu_a\big)$'dır ve $\sum_a \nu_a \log \mu_a = -h(\nu) - H(\nu \mid \mu)$'dür.
-3. $X_i$'lerin $\nu$ dağılımıyla bağımsız ve aynı dağılımlı olduğu olasılığa $\mathbb{P}^\nu$ diyelim. 2. madde, $\mu$ için ve $\mu$ yerine $\nu$ için uygulanınca
+3. $X_i$'lerin $\nu$ dağılımıyla bağımsız ve aynı dağılımlı olduğu olasılığa $\mathbb{P}^\nu$ diyelim. 2. madde, $\mu$ için ve $\mu$ yerine $\nu$ için uygulanınca şu elde edilir:
 $$ \mathbb{P}(L_n = \nu) = \# T_n(\nu) \, e^{-n h(\nu)} e^{-n H(\nu \mid \mu)} = \mathbb{P}^\nu(L_n = \nu) \, e^{-n H(\nu \mid \mu)} . $$
-verir. Üst sınır $\mathbb{P}^\nu(L_n = \nu) \le 1$ eşitsizliğinden çıkar. Alt sınır için $\nu$'nün $\mathbb{P}^\nu$ altında en olası tip olduğunu gösteririz. $\nu'$, $n$ uzunluğunda başka bir tip olsun ve $m_a = n\nu_a$, $l_a = n\nu'_a$ yazalım. O zaman
+Üst sınır $\mathbb{P}^\nu(L_n = \nu) \le 1$ eşitsizliğinden çıkar. Alt sınır için $\nu$'nün $\mathbb{P}^\nu$ altında en olası tip olduğunu gösteririz. $\nu'$, $n$ uzunluğunda başka bir tip olsun ve $m_a = n\nu_a$, $l_a = n\nu'_a$ yazalım. O zaman
 $$ \frac{\mathbb{P}^\nu(L_n = \nu')}{\mathbb{P}^\nu(L_n = \nu)} = \prod_a \frac{m_a!}{l_a!} \, \nu_a^{\,l_a - m_a} . $$
 $m, l \ge 0$ tam sayıları için $m!/l! \le m^{m - l}$'dir; çünkü $m \ge l$ iken bu, her biri en çok $m$ olan $m - l$ çarpanın çarpımıdır, $m < l$ iken ise $m$'den büyük $l - m$ çarpanın çarpımının tersidir. Böylece oran en çok $\prod_a (n\nu_a)^{m_a - l_a} \nu_a^{l_a - m_a} = n^{\sum_a (m_a - l_a)} = 1$'dir. $\nu_a = 0$ olan bir harfte $m_a = 0$ olur ve çarpan, $l_a > 0$ ise $0$, $l_a = 0$ ise $1$'dir. Demek ki $\mathbb{P}^\nu(L_n = \nu)$, toplamı $1$ olan en çok $(n + 1)^k$ sayının en büyüğüdür ve en az $(n + 1)^{-k}$'dır.
 :::

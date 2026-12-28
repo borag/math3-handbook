@@ -22,9 +22,9 @@ $$ 2^n \, |\mathcal{A} \cap \mathcal{B}| \ge |\mathcal{A}| \, |\mathcal{B}| . $$
 ::: proof
 Önce $f$ ve $g$ artan olsun. $n$ üzerinde tümevarım kullanırız. $n = 0$ için $\emptyset$'den başka küme yoktur, fonksiyonlar sabittir ve @eq:corr-harris bir eşitliktir.
 
-$n \ge 1$ olsun ve teoremin $n - 1$ için geçerli olduğunu varsayın. $q = p_n$ yazın ve $\mathbb{E}'$, $p' = (p_1, \dots, p_{n-1})$ ile $\mathcal{P}([n - 1])$ üzerindeki $\mu_{p'}$ altındaki beklenen değer olsun. $S \subseteq [n - 1]$ için
+$n \ge 1$ olsun ve teoremin $n - 1$ için geçerli olduğunu varsayın. $q = p_n$ yazın ve $\mathbb{E}'$, $p' = (p_1, \dots, p_{n-1})$ ile $\mathcal{P}([n - 1])$ üzerindeki $\mu_{p'}$ altındaki beklenen değer olsun. $S \subseteq [n - 1]$ için şunları tanımlayın:
 $$ f_0(S) = f(S) , \quad f_1(S) = f(S \cup \{n\}) , \quad g_0(S) = g(S) , \quad g_1(S) = g(S \cup \{n\}) . $$
-koyun. Bu dört fonksiyon $\mathcal{P}([n - 1])$ üzerinde artandır ve $f$ ile $g$ artan olduğundan $f_0 \le f_1$ ve $g_0 \le g_1$'dir. @eq:corr-product gereğince $S \subseteq [n - 1]$ için $\mu_p(S) = (1 - q) \, \mu_{p'}(S)$ ve $\mu_p(S \cup \{n\}) = q \, \mu_{p'}(S)$'dir. Dolayısıyla tümevarım varsayımı gereğince
+Bu dört fonksiyon $\mathcal{P}([n - 1])$ üzerinde artandır ve $f$ ile $g$ artan olduğundan $f_0 \le f_1$ ve $g_0 \le g_1$'dir. @eq:corr-product gereğince $S \subseteq [n - 1]$ için $\mu_p(S) = (1 - q) \, \mu_{p'}(S)$ ve $\mu_p(S \cup \{n\}) = q \, \mu_{p'}(S)$'dir. Dolayısıyla tümevarım varsayımı gereğince
 $$ \mathbb{E}[fg] = (1 - q) \, \mathbb{E}'[f_0 g_0] + q \, \mathbb{E}'[f_1 g_1] \ge (1 - q) \, a_0 b_0 + q \, a_1 b_1 , $$
 olur; burada $a_j = \mathbb{E}'[f_j]$ ve $b_j = \mathbb{E}'[g_j]$'dir. Ayrıca $a_0 \le a_1$ ve $b_0 \le b_1$'dir; $\mathbb{E}[f] = (1 - q) a_0 + q a_1$ ve $\mathbb{E}[g] = (1 - q) b_0 + q b_1$'dir. Çarpımı açın:
 $$ (1 - q) a_0 b_0 + q a_1 b_1 - \big( (1 - q) a_0 + q a_1 \big) \big( (1 - q) b_0 + q b_1 \big) = q (1 - q) (a_1 - a_0)(b_1 - b_0) \ge 0 . $$

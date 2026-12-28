@@ -53,9 +53,9 @@ $1 \le n \le 250$ için Cantor ölçüsünün Fourier katsayılarının @eq:spbd
 :::
 
 ::: example ex:spbd-rank-one
-Spektral tip, rankı bir olan bir pertürbasyon altında değişebilir. $c > 0$ ve $L^2[0, 1]$ üzerinde $B_c u = x u + c \langle 1, u \rangle 1$ olsun. $\lambda > 1$ için $u(x) = 1/(\lambda - x)$ olsun. O zaman $(B_c - \lambda) u = -1 + c \langle 1, u \rangle$ ve $\langle 1, u \rangle = \log \frac{\lambda}{\lambda - 1}$ olur. Demek ki $c \log \frac{\lambda}{\lambda - 1} = 1$, yani
+Spektral tip, rankı bir olan bir pertürbasyon altında değişebilir. $c > 0$ ve $L^2[0, 1]$ üzerinde $B_c u = x u + c \langle 1, u \rangle 1$ olsun. $\lambda > 1$ için $u(x) = 1/(\lambda - x)$ olsun. O zaman $(B_c - \lambda) u = -1 + c \langle 1, u \rangle$ ve $\langle 1, u \rangle = \log \frac{\lambda}{\lambda - 1}$ olur. Demek ki $c \log \frac{\lambda}{\lambda - 1} = 1$ olduğunda $\lambda$ bir özdeğerdir, yani şu durumda:
 $$ \lambda = \frac{1}{1 - e^{-1/c}} > 1 . $$
-olduğunda $\lambda$ bir özdeğerdir. Demek ki $B_c$'nin sıfırdan farklı bir saf nokta kısmı vardır, oysa $M_x = B_0$'ın yoktur. @exr:spbd-rank-one alıştırması bundan başka özdeğer olmadığını gösterir ve $c < 0$ durumunu ele alır.
+Demek ki $B_c$'nin sıfırdan farklı bir saf nokta kısmı vardır, oysa $M_x = B_0$'ın yoktur. @exr:spbd-rank-one alıştırması bundan başka özdeğer olmadığını gösterir ve $c < 0$ durumunu ele alır.
 :::
 
 ::: pitfall

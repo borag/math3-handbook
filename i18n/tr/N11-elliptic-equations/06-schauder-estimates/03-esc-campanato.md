@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## Salınım integrali
 
-Bir zayıf çözüm değerlerle değil integrallerle gelir. Bu yüzden Hölder sürekliliğini integrallerde görmek isteriz. Ölçüsü pozitif olan sınırlı ölçülebilir bir $E$ kümesi ve değerleri $\mathbb{R}$'de ya da $\mathbb{R}^m$'de olan $g \in L^2(E)$ için $g_E$, $g$'nin $E$ üzerindeki ortalaması ve
+Bir zayıf çözüm değerlerle değil integrallerle gelir. Bu yüzden Hölder sürekliliğini integrallerde görmek isteriz. Ölçüsü pozitif olan sınırlı ölçülebilir bir $E$ kümesi ve değerleri $\mathbb{R}$'de ya da $\mathbb{R}^m$'de olan $g \in L^2(E)$ için $g_E$, $g$'nin $E$ üzerindeki ortalaması olsun ve $J(g, E)$ şöyle tanımlansın:
 $$ J(g, E) = \int_E |g - g_E|^2 \, dx . $$ {#eq:esc-oscillation}
-olsun. $J(g, E)$'ye *salınım integrali* deriz. Üç kural onu kullanmayı kolaylaştırır:
+$J(g, E)$'ye *salınım integrali* deriz. Üç kural onu kullanmayı kolaylaştırır:
 $$ J(g, E) = \min_m \int_E |g - m|^2 \, dx , \qquad J(g, E) \le J(g, E') \ \text{\ şunun için: } E \subset E' , \qquad J(g + h, E) \le 2 J(g, E) + 2 J(h, E) . $$ {#eq:esc-oscillation-rules}
 Minimum, $m$ sabitleri üzerindendir. Birinci kural, $\int_E |g - m|^2 \, dx = J(g, E) + |E| \, |g_E - m|^2$ olduğundan geçerlidir. İkincisi, daha küçük küme üzerinde $m = g_{E'}$ alırsak çıkar. Üçüncüsü $|p + q|^2 \le 2|p|^2 + 2|q|^2$'dir.
 

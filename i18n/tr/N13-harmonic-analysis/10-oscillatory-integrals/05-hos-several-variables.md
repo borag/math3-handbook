@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## Karelerle faz
 
-$\mathbb{R}^n$'de model faz, karelerin işaretli bir toplamıdır. $0 \le p \le n$ için
+$\mathbb{R}^n$'de model faz, karelerin işaretli bir toplamıdır. $0 \le p \le n$ için $Q$ şöyle tanımlansın:
 $$ Q(y) = y_1^2 + \dots + y_p^2 - y_{p+1}^2 - \dots - y_n^2 . $$ {#eq:hos-model}
-olsun. $s = p - (n - p)$ sayısı $Q$'nun *imzasıdır*: artı işaretlerinin sayısından eksi işaretlerinin sayısı çıkarılarak bulunur.
+$s = p - (n - p)$ sayısı $Q$'nun *imzasıdır*: artı işaretlerinin sayısından eksi işaretlerinin sayısı çıkarılarak bulunur.
 
 ::: lemma lem:hos-quadratic ($Q$ fazı) {lean="none: new; Mathlib has the Gaussian integrals but not this expansion"}
 $b$, $\mathbb{R}^n$ üzerinde bir Schwartz fonksiyonu olsun. O zaman öyle bir $C$ sabiti vardır ki

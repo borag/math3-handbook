@@ -13,9 +13,9 @@ Los Angeles'ta bir kışın 90 gününden yaklaşık 18'i yağışlıdır. Bağ�
 Şimdi $(X_k)$, sayılabilir bir $S$ kümesi üzerinde, indirgenemez, durağan dağılımı $\pi$ olan pozitif kalıcı bir Markov zinciri olsun. $f : S \to \mathbb{R}$ için $\pi(|f|) < \infty$ olsun ve $\bar f = f - \pi(f)$ olsun. @thm:cmc-ergodic gereğince $\bar f(X_k)$'nin ortalaması $0$'a yakınsar. Hata ne kadar büyüktür?
 
 ::: theorem thm:renw-chain-clt (Markov zincirleri için merkezî limit teoremi) {lean="none: the proof rests on the fact that the excursions of a chain are independent and identically distributed, which is not in Lean yet"}
-Bir $x$ durumu için
+Bir $x$ durumu için şunun geçerli olduğunu varsayın:
 $$ s^2 = \mathbb{E}_x\Big[ \Big( \sum_{k=0}^{\tau_x^+ - 1} \bar f(X_k) \Big)^2 \Big] < \infty . $$ {#eq:renw-block-variance}
-olduğunu varsayın. O zaman her başlangıç dağılımı için $n \to \infty$ iken
+O zaman her başlangıç dağılımı için $n \to \infty$ iken
 $$ \frac{1}{\sqrt n} \sum_{k=0}^{n-1} \bar f(X_k) \to N(0, \sigma^2) \quad \text{dağılımda; burada} \quad \sigma^2 = \frac{s^2}{\mathbb{E}_x[\tau_x^+]} . $$ {#eq:renw-chain-clt}
 Bu, **Markov zincirleri için merkezî limit teoremi**dir (central limit theorem for Markov chains). $\sigma = 0$ için limit $0$ sabitidir.
 :::

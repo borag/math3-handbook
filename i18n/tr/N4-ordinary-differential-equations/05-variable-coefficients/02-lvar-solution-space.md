@@ -35,9 +35,9 @@ Bütün çözümleri bir arada yazmanın doğru yolu, $S$ için bir taban almakt
 ::: lean def:lvar-fundamental-matrix
 :::
 
-Bir $X$ matris fonksiyonu, $X' = A(t) X$ matris denklemini ancak ve ancak her sütunu @eq:lvar-homogeneous denklemini çözüyorsa çözer. @thm:lvar-dimension gereğince, matris denkleminin bir $X$ çözümü, ancak ve ancak bir $t_0$ için $X(t_0)$ tersinir ise temel matristir ve bu durumda her $t \in J$ için $X(t)$ tersinirdir. $\Phi(t, s)$ matrisinin $k$. sütunu, $t = s$ anında $\mathbf{e}_k$ değerini alan çözümdür. Bu yüzden $\Phi(t, s)$, @thm:lvar-global gereğince vardır ve $\mathbf{x}(s) = \boldsymbol{\xi}$ olan çözüm
+Bir $X$ matris fonksiyonu, $X' = A(t) X$ matris denklemini ancak ve ancak her sütunu @eq:lvar-homogeneous denklemini çözüyorsa çözer. @thm:lvar-dimension gereğince, matris denkleminin bir $X$ çözümü, ancak ve ancak bir $t_0$ için $X(t_0)$ tersinir ise temel matristir ve bu durumda her $t \in J$ için $X(t)$ tersinirdir. $\Phi(t, s)$ matrisinin $k$. sütunu, $t = s$ anında $\mathbf{e}_k$ değerini alan çözümdür. Bu yüzden $\Phi(t, s)$, @thm:lvar-global gereğince vardır ve $\mathbf{x}(s) = \boldsymbol{\xi}$ olan çözüm şu biçimdedir:
 $$ \mathbf{x}(t) = \Phi(t, s) \boldsymbol{\xi} . $$ {#eq:lvar-principal-solution}
-biçimindedir. Yani $\Phi(t, s)$, $s$ anındaki durumu $t$ anındaki duruma götüren doğrusal dönüşümdür. Sabit bir matris için $\Phi(t, s) = e^{(t - s)A}$ olur.
+Yani $\Phi(t, s)$, $s$ anındaki durumu $t$ anındaki duruma götüren doğrusal dönüşümdür. Sabit bir matris için $\Phi(t, s) = e^{(t - s)A}$ olur.
 
 ::: proposition prop:lvar-principal (Esas matris çözüm için kurallar)
 $X$, @eq:lvar-homogeneous denkleminin bir temel matrisi olsun ve $r, s, t \in J$ olsun. O zaman:

@@ -38,9 +38,9 @@ $f \tilde f$ çarpımı yine $c_0 = 0$ olan bir polinomdur. Demek ki @eq:hht-dou
 
 ## $L^p$'de yakınsaklık
 
-$1 \le p < \infty$ olmak üzere $f \in L^p(\mathbb{R})$ ve $R > 0$ için
+$1 \le p < \infty$ olmak üzere $f \in L^p(\mathbb{R})$ ve $R > 0$ için $S_R f$ şöyle tanımlansın:
 $$ S_R f(x) = \int_{\mathbb{R}} f(x - y) \, \frac{\sin 2 \pi R y}{\pi y} \, dy . $$ {#eq:hht-partial-integral}
-olsun. Çekirdek $L^{p'}$'dedir. $f \in L^1 \cap L^2$ için bu, $\int_{-R}^R \hat f(\xi) e^{2 \pi i x \xi} \, d\xi$'dir. Çember üzerinde $S_N f = \sum_{|k| \le N} c_k(f) e_k$ olsun (@def:fser-partial-sum).
+Çekirdek $L^{p'}$'dedir. $f \in L^1 \cap L^2$ için bu, $\int_{-R}^R \hat f(\xi) e^{2 \pi i x \xi} \, d\xi$'dir. Çember üzerinde $S_N f = \sum_{|k| \le N} c_k(f) e_k$ olsun (@def:fser-partial-sum).
 
 ::: theorem thm:hht-partial-sums ($L^p$'de yakınsaklık) {lean="none: Mathlib has convergence of Fourier series in L2 only"}
 $1 < p < \infty$ olsun.

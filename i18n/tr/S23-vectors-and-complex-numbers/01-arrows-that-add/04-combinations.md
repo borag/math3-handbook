@@ -72,9 +72,9 @@ $O$ noktasından $AB$ doğru parçasının orta noktası $M$ noktasına giden ok
 Bir üçgenin bir [kenarortay]{.idx}ı, bir köşeyi karşı kenarın orta noktasına birleştirir. Geometride üç kenarortayın tek bir noktada kesiştiğini görmüş olabilirsiniz. Vektörlerle ispat kısa bir hesaptır (@fig:centroid).
 
 ::: theorem thm:medians-meet (Kenarortaylar kesişir)
-$ABC$ bir üçgen olsun ve $M_A$, $M_B$ ile $M_C$ sırasıyla $BC$, $CA$ ve $AB$ kenarlarının orta noktaları olsun. $O$ herhangi bir nokta olsun ve $G$ noktası
+$ABC$ bir üçgen olsun ve $M_A$, $M_B$ ile $M_C$ sırasıyla $BC$, $CA$ ve $AB$ kenarlarının orta noktaları olsun. $O$ herhangi bir nokta olsun ve $G$ noktası şu eşitliği sağlasın:
 $$ \overrightarrow{OG} = \tfrac{1}{3}\left(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC}\right). $$ {#eq:centroid}
-eşitliğini sağlayan nokta olsun. O zaman $\overrightarrow{AG} = \tfrac{2}{3}\overrightarrow{AM_A}$, $\overrightarrow{BG} = \tfrac{2}{3}\overrightarrow{BM_B}$ ve $\overrightarrow{CG} = \tfrac{2}{3}\overrightarrow{CM_C}$ olur. Yani üç kenarortay $G$ noktasından geçer ve $G$ noktası, her köşeden karşı kenarın orta noktasına giden yolun üçte ikisinde yer alır.
+O zaman $\overrightarrow{AG} = \tfrac{2}{3}\overrightarrow{AM_A}$, $\overrightarrow{BG} = \tfrac{2}{3}\overrightarrow{BM_B}$ ve $\overrightarrow{CG} = \tfrac{2}{3}\overrightarrow{CM_C}$ olur. Yani üç kenarortay $G$ noktasından geçer ve $G$ noktası, her köşeden karşı kenarın orta noktasına giden yolun üçte ikisinde yer alır.
 :::
 
 ::: proof

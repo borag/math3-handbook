@@ -47,9 +47,9 @@ burada $C$ yalnızca $U$'ya, $p$'ye, $a_0$'a, $a_1$'e, $|b| + c$'nin bir sınır
 :::
 
 ::: proof
-Plan [[method-of-continuity|süreklilik yöntemidir]]. $X = W^{2,p}(U) \cap W_0^{1,p}(U)$, $W^{2,p}(U)$'nun normuyla alınsın, $Y = L^p(U)$ olsun ve $t \in [0, 1]$ için
+Plan [[method-of-continuity|süreklilik yöntemidir]]. $X = W^{2,p}(U) \cap W_0^{1,p}(U)$, $W^{2,p}(U)$'nun normuyla alınsın, $Y = L^p(U)$ olsun ve $t \in [0, 1]$ için $L_t$ şöyle tanımlansın:
 $$ L_t = (1 - t)(-\Delta) + tL . $$ {#eq:eks-path}
-olsun. $X$, $W^{2,p}(U)$'nun kapalı bir alt uzayıdır, dolayısıyla bir Banach uzayıdır ve $L_t$, $X$'ten $Y$'ye sınırlıdır.
+$X$, $W^{2,p}(U)$'nun kapalı bir alt uzayıdır, dolayısıyla bir Banach uzayıdır ve $L_t$, $X$'ten $Y$'ye sınırlıdır.
 
 *Bütün $t$'ler için tek bir sabit.* $L_t$'nin matrisi $A_t = (1 - t) I + tA$'dır. Özdeğerleri $\min(1, a_0)$ ile $\max(1, a_1)$ arasındadır ve $A$'nın bir süreklilik modülü $A_t$ için de bir süreklilik modülüdür. Alt mertebeli $tb$ ve $tc$ katsayılarının sınırları $b$ ve $c$'ninkilerdir. Demek ki @thm:ecz-global, $t$'ye bağlı olmayan bir $C'$ sabiti verir ve
 $$ \lVert u \rVert_{W^{2,p}(U)} \le C' \big( \lVert u \rVert_{L^p(U)} + \lVert L_t u \rVert_{L^p(U)} \big) \qquad \text{şunların hepsi için: } u \in X . $$ {#eq:eks-uniform-global}

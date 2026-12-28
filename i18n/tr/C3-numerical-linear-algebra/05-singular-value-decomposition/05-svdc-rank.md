@@ -16,9 +16,9 @@ $\tau = 0$ için bu sayı rankın kendisidir. Eckart ve Young teoremi (@thm:ecka
 
 Tolerans, $A$'daki belirsizliğe uygun olmalıdır. Elemanlar çift duyarlıkla yapılmış bir hesaptan geliyorsa olağan seçim $\tau = \max(m, n)\, \varepsilon_{\mathrm{mach}} \sigma_1$'dir. Elemanlar birkaç basamak duyarlıkla ölçülmüşse $\tau$, ölçüm hatasının büyüklüğüdür.
 
-Sayısal rank ancak kararlıysa yararlıdır ve @thm:svdc-perturbation bunun ne zaman olduğunu söyler. $\lVert E \rVert_2 \le \eta$ olsun ve
+Sayısal rank ancak kararlıysa yararlıdır ve @thm:svdc-perturbation bunun ne zaman olduğunu söyler. $\lVert E \rVert_2 \le \eta$ olsun ve şu koşullar sağlansın:
 $$ \sigma_k(A) > \tau + \eta , \qquad \sigma_{k + 1}(A) < \tau - \eta . $$ {#eq:svdc-rank-gap}
-koşulları sağlansın. O zaman $\sigma_k(A + E) > \tau$ ve $\sigma_{k + 1}(A + E) < \tau$ olur, dolayısıyla böyle her $E$ için $\operatorname{rank}_\tau(A + E) = k$ olur. Tekil değerlerin $\tau$ çevresinde belirsizlikten daha geniş bir boşluğu varsa rank iyi tanımlıdır. @fig:svdc-opening içindeki resimde böyle bir boşluk yoktur: $10^{-14}$ ile $10^{-2}$ arasındaki her tolerans diziyi bir yerden keser. O zaman sayısal rank $\tau$'ya bağlıdır.
+O zaman $\sigma_k(A + E) > \tau$ ve $\sigma_{k + 1}(A + E) < \tau$ olur, dolayısıyla böyle her $E$ için $\operatorname{rank}_\tau(A + E) = k$ olur. Tekil değerlerin $\tau$ çevresinde belirsizlikten daha geniş bir boşluğu varsa rank iyi tanımlıdır. @fig:svdc-opening içindeki resimde böyle bir boşluk yoktur: $10^{-14}$ ile $10^{-2}$ arasındaki her tolerans diziyi bir yerden keser. O zaman sayısal rank $\tau$'ya bağlıdır.
 
 ## Kesik tekil değer ayrışımı
 

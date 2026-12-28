@@ -30,9 +30,9 @@ Serbest bir $y$ noktası için $w(y)$ ağırlığı, $y$'yi içeren canlı $A$ k
 :::
 
 ::: theorem thm:drnd-erdos-selfridge (Erdős ve Selfridge) {lean="none: rests on def:drnd-maker-breaker"}
-$\mathcal{F}$, sonlu bir $V$ kümesi üzerinde, kazanma kümelerinden oluşan ve
+$\mathcal{F}$, sonlu bir $V$ kümesi üzerinde, kazanma kümelerinden oluşan ve şu eşitsizliği sağlayan bir aile olsun:
 $$ \sum_{A \in \mathcal{F}} 2^{-\lvert A \rvert} < \frac12 . $$ {#eq:drnd-es-condition}
-eşitsizliğini sağlayan bir aile olsun. O zaman @alg:drnd-breaker algoritmasının stratejisi, $(V, \mathcal{F})$ üzerindeki Yapan-Bozan oyununu Bozan'a kazandırır.
+O zaman @alg:drnd-breaker algoritmasının stratejisi, $(V, \mathcal{F})$ üzerindeki Yapan-Bozan oyununu Bozan'a kazandırır.
 :::
 
 ::: proof
