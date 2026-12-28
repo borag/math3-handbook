@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-De Moivre formülü aynı sayıyı iki yolla verir. $c = \cos\theta$ ve $s = \sin\theta$ yazın. O zaman şu eşitlik vardır:
+De Moivre formülü aynı sayıyı iki yolla verir. $c = \cos\theta$ ve $s = \sin\theta$ yazın. O zaman şu eşitlik geçerlidir:
 $$ \cos n\theta + i\sin n\theta = (c + is)^n. $$
-Sol taraf kartezyen biçimdedir. Sağ tarafı binom teoremiyle açarız ve gerçek kısımları ile sanal kısımları karşılaştırırız. Bu, $\cos n\theta$ ve $\sin n\theta$ için $c$ ve $s$ cinsinden formüller verir.
+Sol taraf $a + bi$ biçimindedir. Sağ tarafı binom teoremiyle açarız ve gerçek kısımları ile sanal kısımları karşılaştırırız. Bu, $\cos n\theta$ ve $\sin n\theta$ için $c$ ve $s$ cinsinden formüller verir.
 
 ## $3\theta$ için kosinüs ve sinüs
 
 ::: proposition prop:moivre-triple (Üç kat açılar)
-Her gerçek $\theta$ sayısı için şu eşitlikler vardır:
+Her gerçek $\theta$ sayısı için şu eşitlikler geçerlidir:
 $$ \cos 3\theta = 4\cos^3\theta - 3\cos\theta, $$ {#eq:moivre-cos3}
 $$ \sin 3\theta = 3\sin\theta - 4\sin^3\theta. $$ {#eq:moivre-sin3}
 :::
@@ -58,7 +58,7 @@ Bu üçüncü dereceden denklemin üç gerçek kökü vardır. Bölüm 6, üçü
 Ters yöne de gidebilir ve $\cos^n\theta$ ifadesini $n\theta$, $(n - 2)\theta$ ve benzeri açıların kosinüsleriyle yazabiliriz. Bu tür formüller, analizde $\cos^n\theta$ ifadesinin integralini almaya yardım eder. Araç, sonraki önermedir.
 
 ::: proposition prop:moivre-z-plus-inverse (Tersiyle toplamlar)
-$z = \cos\theta + i\sin\theta$ olsun. Her $n$ tam sayısı için şu eşitlikler vardır:
+$z = \cos\theta + i\sin\theta$ olsun. Her $n$ tam sayısı için şu eşitlikler geçerlidir:
 $$ z^n + \frac{1}{z^n} = 2\cos n\theta \quad\text{ve}\quad z^n - \frac{1}{z^n} = 2i\sin n\theta. $$ {#eq:moivre-z-plus-inverse}
 :::
 

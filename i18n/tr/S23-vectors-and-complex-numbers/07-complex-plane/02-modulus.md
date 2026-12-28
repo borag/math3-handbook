@@ -85,7 +85,7 @@ Eşitlik ancak ve ancak $z = 0$ ise ya da bir $t \ge 0$ gerçek sayısı için $
 :::
 
 ::: proof
-@prop:plane-modulus-rules önermesinin (a) maddesi ve @prop:cx-conj-rules önermesinin (c) maddesi gereğince şu eşitlik vardır:
+@prop:plane-modulus-rules önermesinin (a) maddesi ve @prop:cx-conj-rules önermesinin (c) maddesi gereğince şu eşitlik geçerlidir:
 $$ |z + w|^2 = (z + w)(\overline{z} + \overline{w}) = |z|^2 + |w|^2 + \overline{z}w + z\overline{w}. $$
 $z\overline{w}$ sayısı $\overline{z}w$'nin eşleniğidir, bu yüzden son iki terim toplandığında $2\operatorname{Re}(\overline{z}w)$ olur. (e), (c) ve (b) kurallarına göre $\operatorname{Re}(\overline{z}w) \le |\overline{z}w| = |z|\,|w|$ olur. Böylece şu eşitsizliği buluruz:
 $$ |z + w|^2 \le |z|^2 + |w|^2 + 2|z|\,|w| = (|z| + |w|)^2, $$
@@ -106,7 +106,7 @@ $|z| = 2$ olsun. $|z + 3 - 4i|$ en çok ve en az ne kadar olabilir?
 :::
 
 ::: remark rem:plane-dot (Çarpımın içindeki iç çarpım)
-$z = a + bi$ ve $w = c + di$ olsun. O zaman şu eşitlik vardır:
+$z = a + bi$ ve $w = c + di$ olsun. O zaman şu eşitlik geçerlidir:
 $$ \overline{z}w = (a - bi)(c + di) = (ac + bd) + (ad - bc)i. $$
 Gerçek kısım $ac + bd$, $(a, b)$ ve $(c, d)$ vektörlerinin [[dot-product>|iç çarpımıdır]] (Bölüm 3). Demek ki $z \ne 0$ ve $w \ne 0$ sayılarının okları ancak ve ancak $\overline{z}w$ saf sanal ise diktir. Sanal kısım $ad - bc$, @eq:coord-parallel eşitliğindeki sayıdır, yani oklar ancak ve ancak $\overline{z}w$ gerçek ise paraleldir.
 :::

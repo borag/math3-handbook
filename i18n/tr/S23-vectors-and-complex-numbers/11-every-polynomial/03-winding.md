@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım, birçok modern kitapta kullanılan bir fikirle her polinomun neden bir kökü olduğunu açıklar. Bir çember üzerinde yürüyün ve polinomun yürüyüşü nereye götürdüğüne bakın. Açıklama, sonraki ciltlerin ispatladığı iki olguyu kullanır ve bunların nerede devreye girdiğini söyleriz.
+Bu kısım, birçok modern kitapta kullanılan bir fikirle her polinomun neden bir kökü olduğunu açıklar. Bir çember üzerinde yürüyün ve polinomun yürüyüşü nereye götürdüğüne bakın. Açıklama, sonraki ciltlerin ispatladığı iki temel bilgiyi kullanır ve bunların nerede devreye girdiğini söyleriz.
 
 ## Çemberler ve görüntüleri
 
@@ -50,13 +50,13 @@ Yani $p(z)$ dairenin içindedir. $0$ noktası merkeze $|a_0|$ uzaklıktadır, bu
 Büyük bir çember üzerinde $a_n z^n$ terimi, diğer bütün terimlerin toplamından büyüktür.
 
 ::: lemma lem:fta-large (Büyük çemberler)
-$M = |a_0| + |a_1| + \dots + |a_{n - 1}|$ olsun ve $R > 1$ ve $R > \frac{M}{|a_n|}$ olsun. O zaman $|z| = R$ çemberi üzerinde şu eşitsizlik vardır:
+$M = |a_0| + |a_1| + \dots + |a_{n - 1}|$ olsun ve $R > 1$ ve $R > \frac{M}{|a_n|}$ olsun. O zaman $|z| = R$ çemberi üzerinde şu eşitsizlik geçerlidir:
 $$ |p(z) - a_n z^n| < |a_n z^n|, $$ {#eq:fta-leash}
 ve $p(z)$ görüntüsü $0$'ın çevresini $n$ kez dolaşır.
 :::
 
 ::: proof
-$|z| = R > 1$ ve $k \le n - 1$ için $|z^k| = R^k \le R^{n - 1}$ olur. Bu yüzden şu eşitsizlik vardır:
+$|z| = R > 1$ ve $k \le n - 1$ için $|z^k| = R^k \le R^{n - 1}$ olur. Bu yüzden şu eşitsizlik geçerlidir:
 $$ |p(z) - a_n z^n| \le |a_{n - 1}|\,R^{n - 1} + \dots + |a_0|\,R^{n - 1} = M R^{n - 1} < |a_n|\,R \cdot R^{n - 1} = |a_n z^n|. $$
 Dolanım sayısı için $u = a_n z^n$ ve $w = p(z)$ olsun, $q = \frac{w}{u}$ alalım. @eq:fta-leash gereğince $|q - 1| < 1$ olur, yani $q$ merkezi $1$ ve yarıçapı $1$ olan dairenin içinde kalır. Bu dairenin içinde $0$ yoktur, bu yüzden $q$'nun dolanım sayısı $0$'dır. $w = u\,q$ değerinin argümanı, $u$'nun argümanı ile $q$'nun argümanının toplamıdır. Yürüyüş boyunca birincisi $2\pi n$, ikincisi $0$ kadar değişir. Yani $w$, $0$'ın çevresini $n$ kez dolaşır.
 :::
@@ -67,7 +67,7 @@ Dolanım sayısı için $u = a_n z^n$ ve $w = p(z)$ olsun, $q = \frac{w}{u}$ ala
 @fig:fta-leash içindeki resim, lemmayı $z^3 - z + 1$ ve $R = 2$ için gösteriyor. Yarıçapı $8$ olan çember üzerinde bir ağacın çevresinde üç kez yürüyen bir kişiyi düşünün. Yanında en çok $3$ uzunluğunda bir tasmayla bir köpek var. Köpek, yarıçapları $5$ ile $11$ arasındaki halkada kalır. Ağacı geçemez, bu yüzden o da ağacın çevresini üç kez dolaşır.
 
 ::: figure fig:fta-leash {fig=s23-fta-leash width=0.5}
-$|z| = 2$ üzerinde $z^3$ noktası, yarıçapı $8$ olan kesikli çemberin çevresini üç kez dolaşır. $p(z) = z^3 - z + 1$ noktası ona $|1 - z| \le 3$ uzaklığından fazla uzaklaşmaz ve renkli halkanın içinde kalır, bu yüzden o da $0$'ın çevresini üç kez dolaşır.
+$|z| = 2$ üzerinde $z^3$ noktası, yarıçapı $8$ olan kesik çizgili çemberin çevresini üç kez dolaşır. $p(z) = z^3 - z + 1$ noktası ona $|1 - z| \le 3$ uzaklığından fazla uzaklaşmaz ve renkli halkanın içinde kalır, bu yüzden o da $0$'ın çevresini üç kez dolaşır.
 :::
 
 ## Sıfırdan n'ye

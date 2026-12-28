@@ -33,7 +33,7 @@ $z^2 - 2z + (1 - 2i)$ polinomunun $2 + i$ ve $-i$ kökleri. Orta noktaları $1$'
 
 ## Çarpan teoremi
 
-Örnek genel bir olguyu gösteriyor: her $c$ kökü bir $z - c$ çarpanı verir. İspat için bir özdeşlik gerekir. $k \ge 1$ için şu eşitlik vardır:
+Örnek genel bir kuralı gösteriyor: her $c$ kökü bir $z - c$ çarpanı verir. İspat için bir özdeşlik gerekir. $k \ge 1$ için şu eşitlik geçerlidir:
 $$ z^k - c^k = (z - c)\left(z^{k - 1} + z^{k - 2}c + \dots + z c^{k - 2} + c^{k - 1}\right). $$ {#eq:fta-difference}
 Bunu ispatlamak için sağ tarafı çarpın. $z \cdot z^{k - 1 - j}c^j$ ve $c \cdot z^{k - j}c^{j - 1}$ terimleri ikişer ikişer sadeleşir ve geriye yalnızca $z^k - c^k$ kalır. $k = 2$ için bu, $z^2 - c^2 = (z - c)(z + c)$ kuralıdır.
 
@@ -46,7 +46,7 @@ $q$'nun baş katsayısı $p$'nin baş katsayısıdır.
 ::: proof
 $p(z) = (z - c)\,q(z)$ ise $p(c) = 0 \cdot q(c) = 0$ olur.
 
-Tersine, $p(c) = 0$ olsun ve $p$'yi @eq:fta-polynomial biçiminde yazın. O zaman şu eşitlik vardır:
+Tersine, $p(c) = 0$ olsun ve $p$'yi @eq:fta-polynomial biçiminde yazın. O zaman şu eşitlik geçerlidir:
 $$ p(z) = p(z) - p(c) = a_n(z^n - c^n) + a_{n - 1}(z^{n - 1} - c^{n - 1}) + \dots + a_1(z - c). $$
 $a_0$ terimi sadeleşir. @eq:fta-difference gereğince her $z^k - c^k$ parantezi, $z - c$ ile baş katsayısı $1$ olan, derecesi $k - 1$ olan bir polinomun çarpımıdır. Bütün terimlerden $z - c$ çarpanını dışarı alın. Geriye kalan bir $q$ polinomudur ve onun derecesi $n - 1$ olan tek terimi $a_n z^{n - 1}$'dir.
 :::
@@ -57,7 +57,7 @@ $a_0$ terimi sadeleşir. @eq:fta-difference gereğince her $z^k - c^k$ parantezi
 ::: example ex:fta-factor-cubic
 $p(z) = z^3 - z^2 + z - 1$ polinomunu çarpanlarına ayırın.
 
-$p(1) = 1 - 1 + 1 - 1 = 0$ olduğundan $1$ bir köktür ve $z - 1$ bir çarpandır. Terimleri gruplayın: $p(z) = z^2(z - 1) + (z - 1) = (z - 1)(z^2 + 1)$. $z^2 + 1$'in kökleri $i$ ve $-i$'dir. Bu yüzden şu eşitlik vardır:
+$p(1) = 1 - 1 + 1 - 1 = 0$ olduğundan $1$ bir köktür ve $z - 1$ bir çarpandır. Terimleri gruplayın: $p(z) = z^2(z - 1) + (z - 1) = (z - 1)(z^2 + 1)$. $z^2 + 1$'in kökleri $i$ ve $-i$'dir. Bu yüzden şu eşitlik geçerlidir:
 $$ z^3 - z^2 + z - 1 = (z - 1)(z - i)(z + i). $$
 Bu gerçek katsayılı polinomun tek bir gerçek kökü ve gerçek olmayan iki kökü vardır.
 :::

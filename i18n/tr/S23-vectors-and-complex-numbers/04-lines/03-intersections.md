@@ -19,7 +19,7 @@ Düzlemde $\ell$, $\mathbf{r} = \mathbf{a} + t\mathbf{d}$ doğrusu ve $m$, $\mat
 
 (a) $\mathbf{d}$ ve $\mathbf{e}$ paralel değilse, doğrular tek bir noktada kesişir.
 
-(b) $\mathbf{d}$ ve $\mathbf{e}$ paralelse, doğrular aynı doğrudur ya da hiç ortak noktaları yoktur.
+(b) $\mathbf{d}$ ve $\mathbf{e}$ paralelse, doğrular çakışıktır ya da hiç ortak noktaları yoktur.
 :::
 
 ::: proof
@@ -31,7 +31,7 @@ Düzlemde $\ell$, $\mathbf{r} = \mathbf{a} + t\mathbf{d}$ doğrusu ve $m$, $\mat
 ::: lean thm:lines-meet-plane
 :::
 
-Yukarıdaki kutu, teoremi Lean ispat asistanının ifade ettiği biçimde gösterir. Bu ifade, bu kitabın bir bilgisayarın denetlediği kütüphanesindendir. Okumaya devam etmek için ona ihtiyacınız yok.
+Yukarıdaki kutu, teoremi Lean ispat yardımcısının ifade ettiği biçimde gösterir. Bu ifade, bu kitabın bir bilgisayarın denetlediği kütüphanesindendir. Okumaya devam etmek için ona ihtiyacınız yok.
 
 @fig:line-three-cases içindeki resim üç durumu gösteriyor. (b) durumunda, doğrular aynı olsun ya da olmasın, onlara paralel diyoruz.
 

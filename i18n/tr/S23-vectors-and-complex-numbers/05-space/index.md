@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir odanın boyu 3 m, eni 6 m ve yüksekliği 2 m. Bir parti için, @fig:space-opening içindeki gibi, zeminin bir köşesinden tavanın karşı köşesine bir ışık teli geriliyor. Tel kaç metre uzunluğunda olmalı? Zeminle kaç derecelik bir açı yapar? Zeminin haritasında tel, bir dikdörtgenin köşegeni boyunca uzanır. Ama tel aynı zamanda 2 m yükselir ve zeminin haritası bunu göstermez.
+Bir odanın derinliği 3 m, genişliği 6 m ve yüksekliği 2 m. Bir parti için, @fig:space-opening içindeki gibi, zeminin bir köşesinden tavanın karşı köşesine süs ışıkları için bir tel geriliyor. Tel kaç metre uzunluğunda olmalı? Zeminle kaç derecelik bir açı yapar? Zeminin haritasında tel, bir dikdörtgenin köşegeni boyunca uzanır. Ama tel aynı zamanda 2 m yükselir ve zeminin haritası bunu göstermez.
 
 ::: figure fig:space-opening {fig=s23-space-opening width=0.6}
-Boyu 3 m, eni 6 m, yüksekliği 2 m olan bir oda ve zeminin $P$ köşesinden tavanın karşı köşesi $Q$'ya gerilen bir tel.
+Derinliği 3 m, genişliği 6 m, yüksekliği 2 m olan bir oda ve zeminin $P$ köşesinden tavanın karşı köşesi $Q$'ya gerilen bir tel.
 :::
 
 Odayı anlatmak için her nokta için üç sayıya ihtiyacımız var: ne kadar ileri, ne kadar yana ve ne kadar yukarı. Bu yüzden uzaydaki vektörlerin üç bileşeni vardır. Geri kalan her şey düzlemdeki gibi kalır: toplamlar, katlar, uzunluklar ve iç çarpımlar bir terim fazlasıyla aynı biçimde hesaplanır. Telin uzunluğu $\sqrt{3^2 + 6^2 + 2^2} = 7$ m'dir. Nedenini @sec:three-axes kısmında göreceksiniz.

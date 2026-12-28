@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Viète denklemleri, bilinen sayılar için harfler kullanarak yazdı ve “katsayı” sözcüğü ondan gelir. Bazı denklemlerin pozitif köklerinin katsayılarla nasıl ilişkili olduğunu da biliyordu [@oconnor2000a]. Albert Girard 1629 tarihli Invention nouvelle en l'algèbre adlı kitabında daha da ileri gitti. $n$. dereceden bir denklemin $n$ çözümü olduğunu söyledi ve @thm:fta-vieta teoremindeki kökler ile katsayılar arasındaki bağıntıları verdi [@oconnor2010]. Girard, çözümlerin $a + bi$ biçiminde olduğunu söylemedi. Böylece çözümlerin daha geniş bir sayı sisteminden gelebileceği olasılığını açık bıraktı [@oconnor1996a].
+Viète denklemleri, bilinen sayılar için harfler kullanarak yazdı; İngilizcedeki “coefficient” sözcüğü de ondan gelir. Bazı denklemlerin pozitif köklerinin katsayılarla nasıl ilişkili olduğunu da biliyordu [@oconnor2000a]. Albert Girard 1629 tarihli Invention nouvelle en l'algèbre adlı kitabında daha da ileri gitti. $n$. dereceden bir denklemin $n$ çözümü olduğunu söyledi ve @thm:fta-vieta teoremindeki kökler ile katsayılar arasındaki bağıntıları verdi [@oconnor2010]. Girard, çözümlerin $a + bi$ biçiminde olduğunu söylemedi. Böylece çözümlerin daha geniş bir sayı sisteminden gelebileceği olasılığını açık bıraktı [@oconnor1996a].
 
 Bu önermeye her zaman inanılmadı. 1702'de Leibniz, $x^4 + t^4$ ifadesinin iki gerçek ikinci dereceden çarpanın çarpımı olmadığını ileri sürdü. Euler 1742 tarihli mektuplarında bunun yanlış olduğunu gösterdi [@oconnor1996a]. Bunu @ex:fta-leibniz örneğindekine benzer bir çarpanlara ayırmayla yaptı.
 
@@ -24,4 +24,4 @@ Bu kitabın Lean kütüphanesinde teorem `Complex.exists_root` adını taşır v
 
 ## Başka kitaplar
 
-Fine ve Rosenberger [@fine1997], teoremin analiz, cebir ve topoloji yoluyla ispatlarını verir. Fefferman [@fefferman1967], @exr:fta-min-modulus alıştırmasındaki adımı iki sayfada ispatlar. Needham [@needham2023], dolanım argümanını birçok resimle çizer. Stillwell [@stillwell2010] teoremin tarihini anlatır. Andreescu ve Andrica [@andreescu2005], polinomlar ve kökleri üzerine pek çok problem içerir.
+Fine ve Rosenberger [@fine1997], teoremin analiz, cebir ve topoloji yoluyla ispatlarını verir. Fefferman [@fefferman1967], @exr:fta-min-modulus alıştırmasındaki adımı iki sayfada ispatlar. Needham [@needham2023], dolanım sayısıyla yapılan ispatı birçok resimle anlatır. Stillwell [@stillwell2010] teoremin tarihini anlatır. Andreescu ve Andrica [@andreescu2005], polinomlar ve kökleri üzerine pek çok problem içerir.

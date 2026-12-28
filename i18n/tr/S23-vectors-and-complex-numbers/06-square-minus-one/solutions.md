@@ -66,7 +66,7 @@ $\overline{z} = 2 + 5i$, $\overline{w} = -1 - 3i$, $z\overline{z} = 4 + 25 = 29$
 
 (b) $\sqrt{-3} \cdot \sqrt{12} = i\sqrt{36} = 6i$ ve $\sqrt{-36} = 6i$. Bunlar uyuşur.
 
-(c) Kural (a) şıkkında geçerli değildir, çünkü köklerin içindeki iki sayı da negatiftir ve iki $i$ çarpanı $i^2 = -1$ verir.
+(c) Kural (a) maddesinde geçerli değildir, çünkü köklerin içindeki iki sayı da negatiftir ve iki $i$ çarpanı $i^2 = -1$ verir.
 :::
 
 ::: solution exr:cx-divide
@@ -144,7 +144,7 @@ Gerçek kısımlarda aynı dört terim vardır, sanal kısımlarda da öyle.
 
 (b) Bunu $x^2 - y^2 = a$ ile toplayın ve çıkarın, şunu bulursunuz:
 $$ x^2 = \frac{\sqrt{a^2 + b^2} + a}{2}, \qquad y^2 = \frac{\sqrt{a^2 + b^2} - a}{2}. $$
-$b \ne 0$ olduğu için $\sqrt{a^2 + b^2} > |a|$ olur, bu yüzden ikisi de pozitiftir. Böylece $x$ için iki seçenek vardır ve her seçenek için $y = \frac{b}{2x}$ belirlidir. Bu, tam olarak iki karekök verir: $x + yi$ ve $-x - yi$. Bunlar ters işaretlidir. Her biri bir kareköktür: $x$ ve $y$ değerleri $2xy = b$'yi sağlar ve iki formül gereği $x^2 - y^2 = a$ olur.
+$b \ne 0$ olduğu için $\sqrt{a^2 + b^2} > |a|$ olur, bu yüzden ikisi de pozitiftir. Böylece $x$ için iki seçenek vardır ve her seçenek için $y = \frac{b}{2x}$ belirlidir. Bu, tam iki karekök verir: $x + yi$ ve $-x - yi$. Bunların toplamı 0'dır. Her biri bir kareköktür: $x$ ve $y$ değerleri $2xy = b$'yi sağlar ve iki formül gereği $x^2 - y^2 = a$ olur.
 
 (c) $3 + 4i$ için: $\sqrt{9 + 16} = 5$, bu yüzden $x^2 = 4$ ve $y^2 = 1$. $x = 2$ ile $y = \frac{4}{4} = 1$ buluruz. Kökler @ex:cx-sqrt-3-4i örneğindeki gibi $\pm(2 + i)$'dir.
 :::
@@ -178,7 +178,7 @@ $z^2 - 3z + (3 - i) = \left(z - \frac{3}{2}\right)^2 - \frac{9}{4} + 3 - i$, bu 
 
 (b) $p(z) = 0$ ise $p(\overline{z}) = \overline{0} = 0$ olur.
 
-(c) $(1 + i)^2 = 2i$ ve $(1 + i)^3 = -2 + 2i$, bu yüzden $p(1 + i) = (-2 + 2i) - 8i + (6 + 6i) - 4 = 0$. (b) şıkkı gereğince $1 - i$ de bir çözümdür. İkisi $(z - 1 - i)(z - 1 + i) = z^2 - 2z + 2$ çarpanını verir ve $z^3 - 4z^2 + 6z - 4 = (z^2 - 2z + 2)(z - 2)$. Çözümler $1 + i$, $1 - i$ ve $2$'dir.
+(c) $(1 + i)^2 = 2i$ ve $(1 + i)^3 = -2 + 2i$, bu yüzden $p(1 + i) = (-2 + 2i) - 8i + (6 + 6i) - 4 = 0$. (b) maddesi gereğince $1 - i$ de bir çözümdür. İkisi $(z - 1 - i)(z - 1 + i) = z^2 - 2z + 2$ çarpanını verir ve $z^3 - 4z^2 + 6z - 4 = (z^2 - 2z + 2)(z - 2)$. Çözümler $1 + i$, $1 - i$ ve $2$'dir.
 :::
 
 ::: hint exr:cx-z-squared-conj

@@ -12,7 +12,7 @@ reviewed_by: ""
 
 $\mathbf{u} = (u_1, u_2, u_3)$ ve $\mathbf{v} = (v_1, v_2, v_3)$ için [[dot-product>]] şudur:
 $$ \mathbf{u} \cdot \mathbf{v} = u_1 v_1 + u_2 v_2 + u_3 v_3. $$ {#eq:space-dot}
-Örneğin $(1, 2, 3) \cdot (4, -5, 6) = 4 - 10 + 18 = 12$. Bölüm 3'teki kurallar aynı ispatlarla geçerlidir: $\mathbf{u} \cdot \mathbf{v} = \mathbf{v} \cdot \mathbf{u}$, $\mathbf{u} \cdot (\mathbf{v} + \mathbf{w}) = \mathbf{u} \cdot \mathbf{v} + \mathbf{u} \cdot \mathbf{w}$, $(t\mathbf{u}) \cdot \mathbf{v} = t(\mathbf{u} \cdot \mathbf{v})$. Ayrıca şu eşitlik vardır:
+Örneğin $(1, 2, 3) \cdot (4, -5, 6) = 4 - 10 + 18 = 12$. Bölüm 3'teki kurallar aynı ispatlarla geçerlidir: $\mathbf{u} \cdot \mathbf{v} = \mathbf{v} \cdot \mathbf{u}$, $\mathbf{u} \cdot (\mathbf{v} + \mathbf{w}) = \mathbf{u} \cdot \mathbf{v} + \mathbf{u} \cdot \mathbf{w}$, $(t\mathbf{u}) \cdot \mathbf{v} = t(\mathbf{u} \cdot \mathbf{v})$. Ayrıca şu eşitlik geçerlidir:
 $$ \mathbf{v} \cdot \mathbf{v} = v_1^2 + v_2^2 + v_3^2 = \lVert \mathbf{v} \rVert^2 $$
 Son adım @thm:space-length teoreminden gelir.
 
@@ -21,7 +21,7 @@ Son adım @thm:space-length teoreminden gelir.
 Uzayda sıfırdan farklı iki vektör arasındaki [[angle>]], oklarının tek bir noktadan çizildiğinde aralarında kalan açıdır ve $0^\circ$ ile $180^\circ$ arasındadır. Tek bir noktadan çıkan iki ok aynı düzlemde bulunur, bu yüzden bu, düzlem geometrisindeki bir açıdır.
 
 ::: proposition prop:space-angle (Uzayda açı)
-$\mathbf{u}$ ve $\mathbf{v}$ uzayda sıfırdan farklı vektörler olsun ve aralarındaki açıya $\theta$ deyin. O zaman şu eşitlik vardır:
+$\mathbf{u}$ ve $\mathbf{v}$ uzayda sıfırdan farklı vektörler olsun ve aralarındaki açıya $\theta$ deyin. O zaman şu eşitlik geçerlidir:
 $$ \cos\theta = \frac{\mathbf{u} \cdot \mathbf{v}}{\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert}. $$ {#eq:space-angle}
 Özel olarak, $\mathbf{u}$ ve $\mathbf{v}$ ancak ve ancak $\mathbf{u} \cdot \mathbf{v} = 0$ ise diktir.
 :::

@@ -28,7 +28,7 @@ Bunlar, kitabın başındaki @sec:s23-are-you-ready testinin cevaplarıdır. Her
 
 ## Kitap sonu değerlendirmesi
 
-Bunlar, @sec:s23-milestone-check kontrolünün cevaplarıdır. Her cevabın ardından parantez içinde, bu kitapta yeniden okumanız gereken kısımlar yazılıdır.
+Bunlar, @sec:s23-milestone-check sorularının cevaplarıdır. Her cevabın ardından parantez içinde, bu kitapta yeniden okumanız gereken kısımlar yazılıdır.
 
 1. $\overrightarrow{AC} = \mathbf{u} + \mathbf{v}$ ve $\overrightarrow{BD} = \mathbf{v} - \mathbf{u}$. $\overrightarrow{DC} = \mathbf{u}$ olduğundan $\overrightarrow{AM} = \overrightarrow{AD} + \frac{1}{2}\overrightarrow{DC} = \mathbf{v} + \frac{1}{2}\mathbf{u}$. (@sec:adding-arrows ve @sec:stretching-arrows.)
 2. $\overrightarrow{AB} = (3, -4)$ ve uzunluğu $\sqrt{9 + 16} = 5$'tir. $P$ noktası, $A$'dan $B$'ye giden yolun üçte birindedir, bu yüzden $P = A + \frac{1}{3}\overrightarrow{AB} = \left(2, \frac{2}{3}\right)$. (@sec:components, @sec:length ve @sec:dividing-segments.)
@@ -43,5 +43,5 @@ Bunlar, @sec:s23-milestone-check kontrolünün cevaplarıdır. Her cevabın ard�
 11. Modüller çarpılır, argümanlar toplanır: $zw = 6\left(\cos\frac{\pi}{2} + i\sin\frac{\pi}{2}\right) = 6i$. $3 + i$ noktasını $1$ etrafında döndürmek için 1'den noktaya giden vektörü $i$ ile çarpın: $1 + i(2 + i) = 1 + 2i - 1 = 2i$. (@sec:multiplication ve @sec:rotations.)
 12. $1 + i = \sqrt{2}\left(\cos\frac{\pi}{4} + i\sin\frac{\pi}{4}\right)$ olduğundan $(1 + i)^{10} = 32\left(\cos\frac{5\pi}{2} + i\sin\frac{5\pi}{2}\right) = 32i$. $(\cos\theta + i\sin\theta)^3$ ifadesinin gerçek kısmı $\cos 3\theta = \cos^3\theta - 3\cos\theta\sin^2\theta = 4\cos^3\theta - 3\cos\theta$ verir. (@sec:powers ve @sec:multiple-angles.)
 13. $8i = 8\left(\cos\frac{\pi}{2} + i\sin\frac{\pi}{2}\right)$. Çözümlerin modülü 2'dir ve argümanları $\frac{\pi}{6}$, $\frac{5\pi}{6}$ ve $\frac{3\pi}{2}$'dir: bunlar $\sqrt{3} + i$, $-\sqrt{3} + i$ ve $-2i$'dir. Merkezi 0 olan bir eşkenar üçgenin köşeleridir. (@sec:nth-roots ve @sec:polygons.)
-14. Toplam 0'dır. Bu bir geometrik toplamdır ve $\omega^5 = 1$, $\omega \ne 1$ olduğundan $1 + \omega + \dots + \omega^4 = \frac{\omega^5 - 1}{\omega - 1} = 0$. $|\omega| = 1$ olduğundan $\overline{\omega} = \frac{1}{\omega} = \frac{\omega^5}{\omega} = \omega^4$. (@sec:sums-and-products.)
+14. Toplam 0'dır. Bu bir geometrik seridir ve $\omega^5 = 1$, $\omega \ne 1$ olduğundan $1 + \omega + \dots + \omega^4 = \frac{\omega^5 - 1}{\omega - 1} = 0$. $|\omega| = 1$ olduğundan $\overline{\omega} = \frac{1}{\omega} = \frac{\omega^5}{\omega} = \omega^4$. (@sec:sums-and-products.)
 15. $p(1) = 1 - 3 + 7 - 5 = 0$. $z - 1$'e bölün: $p(z) = (z - 1)(z^2 - 2z + 5)$ ve kök formülü $z = 1 \pm 2i$ verir. Yani kökler $1$, $1 + 2i$ ve $1 - 2i$'dir. Toplamları 3'tür, bu da $z^2$'nin katsayısı $-3$'ün ters işaretlisidir. Çarpımları $1 \cdot 5 = 5$'tir, bu da sabit terim $-5$'in ters işaretlisidir. (@sec:polynomials ve @sec:roots-and-coefficients.)

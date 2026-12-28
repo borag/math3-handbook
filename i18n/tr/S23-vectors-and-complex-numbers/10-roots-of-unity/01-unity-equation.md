@@ -10,10 +10,10 @@ $z^2 = 1$ denkleminin iki çözümü vardır: $1$ ve $-1$. $z^4 = 1$ denkleminin
 
 ## Kutupsal biçimle çözmek
 
-$0^n = 0$ olduğu için bir çözüm $0$ değildir. Bu yüzden onu [[polar-form|kutupsal biçimde]] yazabiliriz: $r > 0$ olmak üzere $z = r(\cos\theta + i\sin\theta)$. [[de-moivre-formula|De Moivre formülüne]] göre şu eşitlik vardır:
+$0^n = 0$ olduğu için $0$ bir çözüm değildir. Bu yüzden onu [[polar-form|kutupsal biçimde]] yazabiliriz: $r > 0$ olmak üzere $z = r(\cos\theta + i\sin\theta)$. [[de-moivre-formula|De Moivre formülüne]] göre şu eşitlik geçerlidir:
 $$ z^n = r^n(\cos n\theta + i\sin n\theta). $$
-$1$ sayısının modülü $1$, argümanı $0$'dır. Kutupsal biçimde yazılmış iki sayı, ancak ve ancak modülleri aynıysa ve açıları $2\pi$'nin tam sayı katı kadar farklıysa eşittir (Bölüm 8). Bu yüzden ancak ve ancak şu koşullar sağlanırsa $z^n = 1$ olur:
-$$ r^n = 1 \quad\text{ve}\quad n\theta = 2\pi k \text{ olacak biçimde bir tam sayı: } k. $$
+$1$ sayısının modülü $1$, argümanı $0$'dır. Kutupsal biçimde yazılmış iki sayı, ancak ve ancak modülleri aynıysa ve açıları $2\pi$'nin tam sayı katı kadar farklıysa eşittir (Bölüm 8). Bu yüzden ancak ve ancak bir $k$ tam sayısı için şu koşullar sağlanırsa $z^n = 1$ olur:
+$$ r^n = 1 \quad\text{ve}\quad n\theta = 2\pi k \text{, burada tam sayı: } k. $$
 $r$ modülü pozitif bir gerçek sayıdır ve $r^n = 1$ olan tek pozitif gerçek sayı $r = 1$'dir. Açı ise $\theta = \frac{2\pi k}{n}$'dir.
 
 Demek ki bütün çözümler birim çember üzerinde, $0, \frac{2\pi}{n}, \frac{4\pi}{n}, \dots$ açılarındadır. $k$'nin bir değerinden sonrakine geçerken açı $\frac{2\pi}{n}$ kadar artar. $k = n$ için açı $2\pi$ olur ve $k = 0$'ın $1$ noktasına döneriz. Böylece $k = 0, 1, \dots, n - 1$ değerleri bütün çözümleri verir. Bunlar $n$ farklı nokta verir, çünkü açıları $[0, 2\pi)$ aralığındadır ve hepsi farklıdır.
@@ -25,7 +25,7 @@ $n \ge 1$ bir doğal sayı olsun. $z^n = 1$ olan bir $z$ karmaşık sayısına $
 ::: lean def:uni-root-of-unity
 :::
 
-İngilizcedeki “unity” sözcüğü, bir sayısı için kullanılan eski bir sözcüktür. $n$. dereceden birim köklerden $1$'den sonra gelen ilkinin kendine ait bir harfi vardır:
+Buradaki “birim”, 1 sayısı demektir. $n$. dereceden birim köklerden $1$'den sonra gelen ilkinin kendine ait bir harfi vardır:
 $$ \omega = \cos\frac{2\pi}{n} + i\sin\frac{2\pi}{n}. $$ {#eq:uni-omega}
 De Moivre formülüne göre $\omega$'nın kuvvetleri $\omega^k = \cos\frac{2\pi k}{n} + i\sin\frac{2\pi k}{n}$'dir. Bunlar, bulduğumuz çözümlerin ta kendisidir. $\omega$ ile her çarpma, düzlemi $0$ etrafında $\frac{2\pi}{n}$ açısı kadar döndürür (@fig:unity-powers).
 
@@ -89,7 +89,7 @@ $n \ge 1$ olsun ve $\omega$ sayısı @eq:uni-omega eşitliğindeki gibi olsun.
 ::: lean prop:uni-powers
 :::
 
-Madde 3, $n$. dereceden birim köklerin eşlenik çiftler hâlinde, yani gerçek eksene göre ayna görüntüleri olarak geldiğini söyler. Kendi eşleniği olan bir birim kök gerçektir. Gerçek olanlar $1$ ve $n$ çiftse $-1$'dir.
+Madde 3, $n$. dereceden birim köklerin eşlenik çiftler hâlinde, yani gerçek eksene göre birbirinin simetriği olarak geldiğini söyler. Kendi eşleniği olan bir birim kök gerçektir. Gerçek olanlar $1$ ve $n$ çiftse $-1$'dir.
 
 ::: pitfall pit:uni-real-root (İki tarafın gerçek bir kökünü almayın)
 $z^4 = 1$ eşitliğinden $z = 1$ ya da $z = -1$ sonucu çıkmaz. Bunlar yalnızca gerçek çözümlerdir. “İki tarafın dördüncü kökünü alın” kuralı gerçek sayılardan gelir, orada $x^4 = 1$ denkleminin iki çözümü vardır. Karmaşık sayılarda $z^4 = 1$ denkleminin dört çözümü vardır ve bu kuralla $i$ ile $-i$ kaybolur.

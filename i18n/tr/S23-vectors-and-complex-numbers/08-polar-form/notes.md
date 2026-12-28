@@ -14,13 +14,13 @@ Wessel Danca yazdı ve makalesinin pek az okuru oldu. Jean-Robert Argand aynı r
 
 ## Buradan nereye
 
-Bölüm 9, bir sayıyı kendisiyle birçok kez çarpar. @thm:polar-product sayesinde kuvvetlerin basit bir kutupsal biçimi olur. Bu da De Moivre formülünü ve $e^{i\theta}$ üstel biçimini verir. Bölüm 10, $z^n = 1$ denklemini çözer ve düzgün çokgenlerin köşelerini tek bir sayının kuvvetleri olarak bulur. Bölüm 11, her polinomun bir kökü olduğunu ispatlamak için bir polinomun argümanını bir çember boyunca izler.
+Bölüm 9, bir sayıyı kendisiyle birçok kez çarpar. @thm:polar-product sayesinde kuvvetlerin basit bir kutupsal biçimi olur. Bu da De Moivre formülünü ve $e^{i\theta}$ üstel biçimini verir. Bölüm 10, $z^n = 1$ denklemini çözer ve düzgün çokgenlerin köşelerini tek bir sayının kuvvetleri olarak bulur. Bölüm 11, derecesi en az 1 olan her polinomun bir kökü olduğunu ispatlamak için bir polinomun argümanını bir çember boyunca izler.
 
 A1 Doğrusal Cebir kitabında, düzlemin $0$ noktası etrafındaki bir dönmesi doğrusal bir dönüşümdür ve matrisi şöyledir:
 $$ \begin{bmatrix} \cos\alpha & -\sin\alpha \\ \sin\alpha & \cos\alpha \end{bmatrix}. $$
 $\cos\alpha + i\sin\alpha$ ile çarpmak aynı dönüşümdür; yalnızca tek bir karmaşık sayıyla yazılmıştır.
 
-Bu kitabın Lean kütüphanesinde esas argüman, Mathlib'deki `Complex.arg` ile verilir. Mathlib bunun $(-\pi, \pi]$ aralığında olduğunu ispatlar ve modülü $\lVert z \rVert$ olarak yazar. Mathlib, bir çarpımın argümanı için kuralı, açıları $2\pi$ modülüne göre alarak, @rem:polar-arg-product açıklamasındaki gibi ifade eder.
+Bu kitabın Lean kütüphanesinde esas argüman, Mathlib'deki `Complex.arg` ile verilir. Mathlib bunun $(-\pi, \pi]$ aralığında olduğunu ispatlar ve modülü $\lVert z \rVert$ olarak yazar. Mathlib, bir çarpımın argümanı için kuralı, açıları mod $2\pi$ alarak, @rem:polar-arg-product açıklamasındaki gibi ifade eder.
 
 ## Başka kitaplar
 

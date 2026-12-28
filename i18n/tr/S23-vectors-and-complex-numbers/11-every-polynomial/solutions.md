@@ -67,7 +67,7 @@ $1 - 3 + 2 = 0$. $z^3 - 3z + 2 = (z^3 - 1) - 3(z - 1) = (z - 1)(z^2 + z + 1 - 3)
 :::
 
 ::: solution exr:fta-real-sixth
-Altıncı dereceden birim kökler $\pm 1$, $\frac{1}{2} \pm \frac{\sqrt{3}}{2}\,i$ ve $-\frac{1}{2} \pm \frac{\sqrt{3}}{2}\,i$'dir. @eq:fta-real-quadratic gereğince gerçek olmayan ilk çift $x^2 - x + 1$, ikinci çift $x^2 + x + 1$ verir. Böylece şu eşitlik vardır:
+Altıncı dereceden birim kökler $\pm 1$, $\frac{1}{2} \pm \frac{\sqrt{3}}{2}\,i$ ve $-\frac{1}{2} \pm \frac{\sqrt{3}}{2}\,i$'dir. @eq:fta-real-quadratic gereğince gerçek olmayan ilk çift $x^2 - x + 1$, ikinci çift $x^2 + x + 1$ verir. Böylece şu eşitlik geçerlidir:
 $$ x^6 - 1 = (x - 1)(x + 1)(x^2 + x + 1)(x^2 - x + 1). $$
 :::
 
@@ -94,7 +94,7 @@ $z^{n - 1} + z^{n - 2} + \dots + z + 1$ ifadesini birinci dereceden çarpanları
 :::
 
 ::: solution exr:fta-diagonals
-$q(z) = z^{n - 1} + \dots + z + 1$ olsun. O zaman $z^n - 1 = (z - 1)\,q(z)$. $k = 1, \dots, n - 1$ için $(\omega^k - 1)\,q(\omega^k) = 0$ ve $\omega^k \ne 1$ olduğundan $q(\omega^k) = 0$. Yani $q$ polinomunun $\omega, \dots, \omega^{n - 1}$ biçiminde $n - 1$ farklı kökü vardır. Derecesi $n - 1$, baş katsayısı $1$ olduğundan @cor:fta-linear-factors gereğince şu eşitlik vardır:
+$q(z) = z^{n - 1} + \dots + z + 1$ olsun. O zaman $z^n - 1 = (z - 1)\,q(z)$. $k = 1, \dots, n - 1$ için $(\omega^k - 1)\,q(\omega^k) = 0$ ve $\omega^k \ne 1$ olduğundan $q(\omega^k) = 0$. Yani $q$ polinomunun $\omega, \dots, \omega^{n - 1}$ biçiminde $n - 1$ farklı kökü vardır. Derecesi $n - 1$, baş katsayısı $1$ olduğundan @cor:fta-linear-factors gereğince şu eşitlik geçerlidir:
 $$ q(z) = (z - \omega)(z - \omega^2) \cdots (z - \omega^{n - 1}). $$
 $z = 1$ koyun: $n = (1 - \omega)(1 - \omega^2) \cdots (1 - \omega^{n - 1})$. İki tarafın modülünü alın.
 :::
@@ -138,7 +138,7 @@ $z = c + h$ koyun ve açın: $p(c + h) = p(c) + b_k h^k + b_{k + 1}h^{k + 1} + \
 :::
 
 ::: solution exr:fta-min-modulus
-$h$ değişkenli $p(c + h)$ polinomunun derecesi $n$, baş katsayısı $a_n \ne 0$'dır, bu yüzden $k \ge 1$ olan bir $b_k$ sıfırdan farklıdır. $u$'yu ipucundaki gibi seçin. $0 < t \le 1$ için şu eşitlik vardır:
+$h$ değişkenli $p(c + h)$ polinomunun derecesi $n$, baş katsayısı $a_n \ne 0$'dır, bu yüzden $k \ge 1$ olan bir $b_k$ sıfırdan farklıdır. $u$'yu ipucundaki gibi seçin. $0 < t \le 1$ için şu eşitlik geçerlidir:
 $$ p(c + tu) = p(c) - p(c)\,t^k + t^{k + 1}\left(b_{k + 1}u^{k + 1} + b_{k + 2}u^{k + 2}\,t + \dots\right). $$
 $C = |b_{k + 1}|\,|u|^{k + 1} + \dots + |b_n|\,|u|^n$ olsun. Üçgen eşitsizliği şunu verir:
 $$ |p(c + tu)| \le |p(c)|\,(1 - t^k) + C\,t^{k + 1} = |p(c)| - t^k\left(|p(c)| - C\,t\right). $$

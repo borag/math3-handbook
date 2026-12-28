@@ -67,7 +67,7 @@ $$ \mathbf{v} = r \begin{bmatrix} \cos\theta \\ \sin\theta \end{bmatrix} = \begi
 Fizikte ve denizcilikte bir vektör çoğu zaman uzunluğu ve yönüyle verilir. @eq:coord-polar bunu bileşenlere çevirir.
 
 ::: example ex:coord-two-forces
-İki ip bir direği çekiyor. Birincisi $x$ ekseninin $30^\circ$ üstündeki yönde 10 N'luk, ikincisi $120^\circ$ yönünde 8 N'luk kuvvetle çekiyor. Toplam kuvveti bulun.
+İki ip bir direği çekiyor. Birincisi $x$ ekseniyle $30^\circ$'lik açı yapan yönde 10 N'luk, ikincisi $120^\circ$ yönünde 8 N'luk kuvvetle çekiyor. Toplam kuvveti bulun.
 
 @eq:coord-polar gereğince kuvvetler şunlardır:
 $$ \mathbf{F}_1 = 10\begin{bmatrix} \cos 30^\circ \\ \sin 30^\circ \end{bmatrix} \approx \begin{bmatrix} 8.66 \\ 5 \end{bmatrix}, \qquad \mathbf{F}_2 = 8\begin{bmatrix} \cos 120^\circ \\ \sin 120^\circ \end{bmatrix} \approx \begin{bmatrix} -4 \\ 6.93 \end{bmatrix}. $$
@@ -75,10 +75,10 @@ Toplam kuvvet $\mathbf{F}_1 + \mathbf{F}_2 \approx (4.66, 11.93)$ olur ve uzunlu
 :::
 
 ::: figure fig:coord-angle {fig=s23-coord-angle width=0.55}
-@ex:coord-two-forces örneğindeki kuvvetler. Her kuvvetin bileşenleri $r\cos\theta$ ve $r\sin\theta$'dır. Toplam kuvvet, iki kuvvetin gerdiği dikdörtgenin köşegenidir.
+@ex:coord-two-forces örneğindeki kuvvetler. Her kuvvetin bileşenleri $r\cos\theta$ ve $r\sin\theta$'dır. Toplam kuvvet, iki kuvvetin oluşturduğu dikdörtgenin köşegenidir.
 :::
 
-Bileşenlerden uzunluğa ve yöne geri dönmek için $r$'yi bulmak için @eq:coord-length eşitliğini kullanın, $\theta$'yı ise $\cos\theta = a/r$ ve $\sin\theta = b/r$ eşitliklerinden bulun. Bu açıyı Bölüm 8 özenle inceler, çünkü karmaşık sayılarda önemli bir rol oynar.
+Bileşenlerden uzunluğa ve yöne geri dönerken $r$'yi bulmak için @eq:coord-length eşitliğini kullanın, $\theta$'yı ise $\cos\theta = a/r$ ve $\sin\theta = b/r$ eşitliklerinden bulun. Bu açıyı Bölüm 8 özenle inceler, çünkü karmaşık sayılarda önemli bir rol oynar.
 
 ::: pitfall pit:coord-length-sum (Uzunluk, bileşenlerin toplamı değildir)
 $\lVert (3, 4) \rVert$ değeri 5'tir, $3 + 4 = 7$ değil. Ayrıca $\sqrt{a^2 + b^2}$ ifadesi $a + b$ değildir: $a = 3$ ve $b = 4$ ile deneyin. Negatif bir bileşen de karesiyle hesaba girer: $\lVert (-6, 8) \rVert = \sqrt{36 + 64} = 10$ olur, $\sqrt{-36 + 64}$ değil.

@@ -27,7 +27,7 @@ Merkezi $c = 1 + i$ ve bir köşesi $3 + i$ olan kare. $c$ noktasından sonraki 
 
 ## Dönen kenarlar
 
-$n$ kenarlı düzgün bir çokgenin çevresinde saat yönünün tersine yürüyün. Her köşede aynı açıyla sola dönersiniz ve $n$ dönüşten sonra yine ilk yöne bakarsınız. Demek ki her dönüş $\frac{2\pi}{n}$ kadardır ve ok olarak her kenar, kendinden önceki kenarın $\omega$ ile çarpılmış hâlidir. Saat yönünün tersi sırasıyla $a_0, a_1, \dots, a_{n - 1}$ köşeleri için şu eşitlik vardır:
+$n$ kenarlı düzgün bir çokgenin çevresinde saat yönünün tersine yürüyün. Her köşede aynı açıyla sola dönersiniz ve $n$ dönüşten sonra yine ilk yöne bakarsınız. Demek ki her dönüş $\frac{2\pi}{n}$ kadardır ve ok olarak her kenar, kendinden önceki kenarın $\omega$ ile çarpılmış hâlidir. Saat yönünün tersi sırasıyla $a_0, a_1, \dots, a_{n - 1}$ köşeleri için şu eşitlik geçerlidir:
 $$ a_{k + 1} - a_k = \omega\,(a_k - a_{k - 1}). $$
 Üçgen için bu kural, tek bir denklemle yapılan bir test verir.
 
@@ -60,7 +60,7 @@ Kenarı $2$ olan bir eşkenar üçgenin yüksekliği $\sqrt{3}$ olduğundan sonu
 :::
 
 ::: pitfall pit:uni-orientation (Bir kenarın iki yanında iki üçgen)
-$a$ noktasından $b$ noktasına giden kenarı olan iki eşkenar üçgen vardır: $ab$ doğrusunun iki yanında birer tane. $c = b + \omega\,(b - a)$ formülü, $a$ noktasından $b$ noktasına giden okun solundaki üçgeni verir ve bu üçgende $a$, $b$, $c$ saat yönünün tersi sıralıdır. Öbürü $c' = b + \overline{\omega}\,(b - a)$ olur. @eq:uni-equilateral ile yapılan bir test köşeleri saat yönünün tersi sırasıyla almalıdır. Başka bir sırada $a + \omega c + \omega^2 b = 0$ denklemini kullanın.
+$a$ noktasından $b$ noktasına giden kenarı olan iki eşkenar üçgen vardır: $ab$ doğrusunun iki yanında birer tane. $c = b + \omega\,(b - a)$ formülü, $a$ noktasından $b$ noktasına giden okun solundaki üçgeni verir ve bu üçgende $a$, $b$, $c$ saat yönünün tersi sıralıdır. Öbürü $c' = b + \overline{\omega}\,(b - a)$ olur. @eq:uni-equilateral ile yapılan bir test köşeleri saat yönünün tersi sırasıyla almalıdır. Köşeler saat yönünde sıralanmışsa $a + \omega c + \omega^2 b = 0$ denklemini kullanın.
 :::
 
 ## Düzgün beşgen
@@ -68,7 +68,7 @@ $a$ noktasından $b$ noktasına giden kenarı olan iki eşkenar üçgen vardır:
 @eq:uni-cos72 eşitliğindeki $\cos 72^\circ$ değeri, birim çembere çizilmiş düzgün beşgenin kenarını verir.
 
 ::: example ex:uni-pentagon-side
-$\omega = \cos 72^\circ + i\sin 72^\circ$ olsun ve $s = |1 - \omega|$, beşinci dereceden birim köklerin oluşturduğu düzgün beşgenin kenarı olsun. O zaman şu eşitlik vardır:
+$\omega = \cos 72^\circ + i\sin 72^\circ$ olsun ve $s = |1 - \omega|$, beşinci dereceden birim köklerin oluşturduğu düzgün beşgenin kenarı olsun. O zaman şu eşitlik geçerlidir:
 $$ s^2 = (1 - \omega)(1 - \overline{\omega}) = 1 - (\omega + \overline{\omega}) + \omega\overline{\omega} = 2 - 2\cos 72^\circ = 2 - \frac{\sqrt{5} - 1}{2} = \frac{5 - \sqrt{5}}{2}. $$
 Böylece $s = \sqrt{\frac{5 - \sqrt{5}}{2}} \approx 1.176$ olur (@fig:unity-pentagon).
 :::

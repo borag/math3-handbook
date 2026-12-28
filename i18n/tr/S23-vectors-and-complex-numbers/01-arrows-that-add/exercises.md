@@ -17,7 +17,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:vector-or-point {level=1}
-Her öğe için, en iyi bir noktayla mı, bir vektörle mi yoksa tek bir sayıyla mı anlatıldığını söyleyin.
+Aşağıdakilerin her biri için, en iyi bir noktayla mı, bir vektörle mi yoksa tek bir sayıyla mı anlatıldığını söyleyin.
 
 (a) Bir kulenin tepesi.
 

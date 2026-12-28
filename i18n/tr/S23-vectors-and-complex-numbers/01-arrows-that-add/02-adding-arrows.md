@@ -35,7 +35,7 @@ $\overrightarrow{AB}$ vektörü $A$'yı $B$'ye, $\overrightarrow{BC}$ vektörü 
 ::: lean thm:triangle-rule
 :::
 
-Yukarıdaki kutu, üçgen kuralını Lean ispat asistanının ifade ettiği biçimde gösterir. Bu ifade, bu kitabın bir bilgisayarın denetlediği kütüphanesindendir. Okumaya devam etmek için ona ihtiyacınız yok; denemek isterseniz F1 İspatlar kitabının 1.6 numaralı kısmı böyle bir ifadenin parçalarını açıklar.
+Yukarıdaki kutu, üçgen kuralını Lean ispat yardımcısının ifade ettiği biçimde gösterir. Bu ifade, bu kitabın bir bilgisayarın denetlediği kütüphanesindendir. Okumaya devam etmek için ona ihtiyacınız yok; denemek isterseniz F1 İspatlar kitabının 1.6 numaralı kısmı böyle bir ifadenin parçalarını açıklar.
 
 ## Paralelkenar kuralı
 
@@ -54,7 +54,7 @@ $$ \overrightarrow{OA} + \overrightarrow{OB} = \overrightarrow{OA} + \overrighta
 ::: lean prop:parallelogram-rule
 :::
 
-Bu, **paralelkenar kuralı**dır: $O$'dan çıkan iki okun toplamı, bu okların gerdiği paralelkenarın $O$'dan çıkan köşegenidir (@fig:parallelogram). Resim ikinci bir bilgiyi de gösterir. Paralelkenarın etrafında öbür yoldan gidersek, yani önce $O$'dan $B$'ye $\mathbf{v}$, sonra $B$'den $C$'ye $\mathbf{u}$, yine $C$'ye varırız. Demek ki $\mathbf{u} + \mathbf{v} = \mathbf{v} + \mathbf{u}$: iki hareketin sırası nerede bittiğinizi değiştirmez.
+Bu, **paralelkenar kuralı**dır: $O$'dan çıkan iki okun toplamı, bu okların oluşturduğu paralelkenarın $O$'dan çıkan köşegenidir (@fig:parallelogram). Resim ikinci bir bilgiyi de gösterir. Paralelkenarın etrafında öbür yoldan gidersek, yani önce $O$'dan $B$'ye $\mathbf{v}$, sonra $B$'den $C$'ye $\mathbf{u}$, yine $C$'ye varırız. Demek ki $\mathbf{u} + \mathbf{v} = \mathbf{v} + \mathbf{u}$: iki hareketin sırası nerede bittiğinizi değiştirmez.
 
 ::: figure fig:parallelogram {fig=s23-parallelogram width=0.6}
 Paralelkenar kuralı. Önce $\mathbf{u}$ sonra $\mathbf{v}$ ile önce $\mathbf{v}$ sonra $\mathbf{u}$ yolları $O$'dan $C$'ye götürür, bu yüzden $\mathbf{u} + \mathbf{v} = \mathbf{v} + \mathbf{u}$, $\overrightarrow{OC}$ köşegenidir.
@@ -90,7 +90,7 @@ $\mathbf{u}$, $\mathbf{v}$ ve $\mathbf{w}$ birer vektör olsun. O zaman
 :::
 
 ::: figure fig:three-arrows {fig=s23-three-arrows width=0.75}
-Uç uca üç ok. (a) İlk ikisini gruplayın: kesikli ok $\mathbf{u} + \mathbf{v}$'dir. (b) Son ikisini gruplayın: kesikli ok $\mathbf{v} + \mathbf{w}$'dir. İki durumda da toplam $P$'den $Q$'ya gider.
+Uç uca üç ok. (a) İlk ikisini gruplayın: kesik çizgili ok $\mathbf{u} + \mathbf{v}$'dir. (b) Son ikisini gruplayın: kesik çizgili ok $\mathbf{v} + \mathbf{w}$'dir. İki durumda da toplam $P$'den $Q$'ya gider.
 :::
 
 \(b) sayesinde parantezleri bırakıp $\mathbf{u} + \mathbf{v} + \mathbf{w}$ yazabiliriz. (a) ile (b) birlikte, çok sayıda vektörün toplamının terimlerin sırasına bağlı olmadığını söyler. Oklardan oluşan bir yol için üçgen kuralı genişler: $\overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CD} = \overrightarrow{AD}$ ve bu, kaç adım olursa olsun böyle sürer.
@@ -131,7 +131,7 @@ $\mathbf{u}$ ve $\mathbf{v}$, $O$'dan çizildiğinde $\mathbf{u} - \mathbf{v}$ f
 ::: example ex:closed-path
 $A$, $B$, $C$ ve $D$ herhangi dört nokta olsun. O zaman
 $$ \overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CD} + \overrightarrow{DA} = \overrightarrow{AA} = \mathbf{0}. $$
-Başlangıcına dönen bir yol, sıfır vektörüne toplanır. İşte adım adım ikinci bir hesap. $\overrightarrow{AB} - \overrightarrow{CB} + \overrightarrow{CD}$ ifadesini sadeleştirmek için önce $-\overrightarrow{CB}$ yerine $\overrightarrow{BC}$ yazın. O zaman toplam $\overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CD} = \overrightarrow{AD}$ olur.
+Başladığı noktaya dönen bir yoldaki vektörlerin toplamı sıfır vektörüdür. İşte adım adım ikinci bir hesap. $\overrightarrow{AB} - \overrightarrow{CB} + \overrightarrow{CD}$ ifadesini sadeleştirmek için önce $-\overrightarrow{CB}$ yerine $\overrightarrow{BC}$ yazın. O zaman toplam $\overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CD} = \overrightarrow{AD}$ olur.
 :::
 
 ::: pitfall pit:sum-of-lengths (Uzunluklar toplanmaz)

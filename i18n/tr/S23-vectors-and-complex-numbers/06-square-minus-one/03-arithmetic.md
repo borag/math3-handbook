@@ -49,7 +49,7 @@ Her $z$, $w$ ve $u$ karmaşık sayısı için:
 :::
 
 ::: proof
-Her kural, @eq:cx-sum ve @eq:cx-product formüllerinden ve gerçek sayıların kurallarından çıkar. (a) maddesindeki çarpım kuralını gösterelim. $z = a + bi$ ve $w = c + di$ olsun. O zaman şu eşitlik vardır:
+Her kural, @eq:cx-sum ve @eq:cx-product formüllerinden ve gerçek sayıların kurallarından çıkar. (a) maddesindeki çarpım kuralını gösterelim. $z = a + bi$ ve $w = c + di$ olsun. O zaman şu eşitlik geçerlidir:
 $$ wz = (ca - db) + (cb + da)i = (ac - bd) + (ad + bc)i = zw. $$
 Toplamla ilgili kurallar gerçek ve sanal kısımlarda ayrı ayrı geçerlidir. Çarpımla ilgili öbür kurallar aynı türden daha uzun hesaplardır (@exr:cx-associative).
 :::
@@ -57,7 +57,7 @@ Toplamla ilgili kurallar gerçek ve sanal kısımlarda ayrı ayrı geçerlidir. 
 ::: lean prop:cx-rules
 :::
 
-Bu kuralların büyük bir sonucu vardır. Yalnızca bu kurallardan ispatlanan her cebir özdeşliği karmaşık sayılar için de geçerlidir. $(z + w)^2 = z^2 + 2zw + w^2$, $(z + w)(z - w) = z^2 - w^2$ ve $(z + w)^3$ ifadesinin açılımı bunlara örnektir. Bu yüzden Kısım 1'deki Bombelli hesabı, karmaşık sayılarla yapılmış doğru bir hesaptır. Bizim gösterimimizde $\sqrt{-1}$ sayısı $i$, $\sqrt{-121}$ sayısı $11i$'dir ve şu eşitlik vardır:
+Bu kuralların büyük bir sonucu vardır. Yalnızca bu kurallardan ispatlanan her cebir özdeşliği karmaşık sayılar için de geçerlidir. $(z + w)^2 = z^2 + 2zw + w^2$, $(z + w)(z - w) = z^2 - w^2$ ve $(z + w)^3$ ifadesinin açılımı bunlara örnektir. Bu yüzden Kısım 1'deki Bombelli hesabı, karmaşık sayılarla yapılmış doğru bir hesaptır. Bizim gösterimimizde $\sqrt{-1}$ sayısı $i$, $\sqrt{-121}$ sayısı $11i$'dir ve şu eşitlik geçerlidir:
 $$ (2 + i)^3 = (2 + i)^2 (2 + i) = (3 + 4i)(2 + i) = 6 + 3i + 8i + 4i^2 = 2 + 11i. $$
 
 ## $i$'nin kuvvetleri
@@ -79,7 +79,7 @@ $2026 = 4 \cdot 506 + 2$ olduğundan $i^{2026} = (i^4)^{506}\, i^2 = -1$ bulunur
 Gerçek sayılarda iki sayıdan hangisinin büyük olduğunu söyleyebiliriz. Karmaşık sayılarda böyle bir sıralama yoktur.
 
 ::: pitfall pit:cx-no-order (Karmaşık sayılar için “küçüktür” yoktur)
-Gerçek olmayan karmaşık sayılar için $z < w$ yazmayın. Bir $<$ sıralamasının olağan kurallara uyduğunu varsayalım: farklı iki sayıdan biri büyüktür ve iki pozitif sayının çarpımı pozitiftir. $i > 0$ ise $i \cdot i > 0$, yani $-1 > 0$ olur. $i < 0$ ise $-i > 0$ olur ve $(-i)(-i) = i^2 = -1 > 0$ olur. İki durum da $-1 > 0$ sonucunu verir ve bu yanlıştır. Bölüm 7'de karmaşık sayıların büyüklüklerini, gerçek bir sayı olan modülle karşılaştırırız.
+Gerçek olmayan karmaşık sayılar için $z < w$ yazmayın. Bir $<$ sıralamasının bilinen kurallara uyduğunu varsayalım: farklı iki sayıdan biri büyüktür ve iki pozitif sayının çarpımı pozitiftir. $i > 0$ ise $i \cdot i > 0$, yani $-1 > 0$ olur. $i < 0$ ise $-i > 0$ olur ve $(-i)(-i) = i^2 = -1 > 0$ olur. İki durum da $-1 > 0$ sonucunu verir ve bu yanlıştır. Bölüm 7'de karmaşık sayıları, gerçek sayı olan modülleriyle karşılaştırırız.
 :::
 
 ::: check chk:cx-arithmetic

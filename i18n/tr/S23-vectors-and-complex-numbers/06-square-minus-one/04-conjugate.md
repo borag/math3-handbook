@@ -35,7 +35,7 @@ $z = a + bi$ ve $w$ karmaşık sayılar olsun. O zaman:
 ::: proof
 (a) $(a + bi) + (a - bi) = 2a$ ve $(a + bi) - (a - bi) = 2bi$.
 
-(b) $(x + y)(x - y) = x^2 - y^2$ kuralına göre şu eşitlik vardır:
+(b) $(x + y)(x - y) = x^2 - y^2$ kuralına göre şu eşitlik geçerlidir:
 $$ z\overline{z} = (a + bi)(a - bi) = a^2 - b^2 i^2 = a^2 + b^2. $$ {#eq:cx-norm}
 İki gerçek sayının karelerinin toplamı negatif değildir ve yalnızca $a = 0$ ve $b = 0$ olduğunda 0 olur.
 
@@ -49,10 +49,10 @@ $$ \overline{z}\,\overline{w} = (a - bi)(c - di) = (ac - bd) + (-ad - bc)i. $$
 ::: lean prop:cx-conj-rules
 :::
 
-@fig:cx-conj-grid, (b) maddesini bir tablo olarak gösteriyor. $i$ içeren iki hücre birbirini sıfırlar ve $i^2$ içeren hücre $+b^2$ verir.
+@fig:cx-conj-grid, (b) maddesini bir tablo olarak gösteriyor. $i$ içeren iki hücre birbirini götürür ve $i^2$ içeren hücre $+b^2$ verir.
 
 ::: figure fig:cx-conj-grid {fig=s23-cx-conj-grid width=0.85}
-Bir karmaşık sayının ve eşleniğinin çarpımı. (a) $-abi$ ve $abi$ hücreleri birbirini sıfırlar ve $-b^2 i^2 = b^2$ olur, bu yüzden çarpım $a^2 + b^2$ gerçek sayısıdır. (b) $(3 + 4i)(3 - 4i) = 9 + 16 = 25$.
+Bir karmaşık sayının ve eşleniğinin çarpımı. (a) $-abi$ ve $abi$ hücreleri birbirini götürür ve $-b^2 i^2 = b^2$ olur, bu yüzden çarpım $a^2 + b^2$ gerçek sayısıdır. (b) $(3 + 4i)(3 - 4i) = 9 + 16 = 25$.
 :::
 
 ## Bölme

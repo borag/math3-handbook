@@ -62,7 +62,7 @@ $iz = -5 + 2i$, saat yönünün tersine çeyrek dönüş. $-z = -2 - 5i$, yarım
 ::: solution exr:polar-arg-traps
 (a) Bu kitapta $\arg(-i) = -\pi/2$ ve $\arg(-1 - i) = -3\pi/4$'tür. $[0, 2\pi)$ aralığıyla değerler $3\pi/2$ ve $5\pi/4$ olur.
 
-(b) $-2 - 2\sqrt{3}\,i$ sayısı üçüncü bölgededir ama $\arctan\sqrt{3} = \pi/3$ birinci bölgede bir açıdır. Arktanjant, ters işaretli sayı olan $2 + 2\sqrt{3}\,i$ sayısının yönünü verir. @eq:polar-arg-formula eşitliğine göre doğru değer $\pi/3 - \pi = -2\pi/3$'tür.
+(b) $-2 - 2\sqrt{3}\,i$ sayısı üçüncü bölgededir ama $\arctan\sqrt{3} = \pi/3$ birinci bölgede bir açıdır. Arktanjant, $-z = 2 + 2\sqrt{3}\,i$ sayısının yönünü verir. @eq:polar-arg-formula eşitliğine göre doğru değer $\pi/3 - \pi = -2\pi/3$'tür.
 
 (c) @ex:polar-convert örneğinden $\arg z = 5\pi/6$, dolayısıyla $\arg z + \arg w = 5\pi/3$. Çarpım $zw = 3 - 2\sqrt{3}\,i + i^2 = 2 - 2\sqrt{3}\,i$'dir. Dördüncü bölgededir ve $\arg(zw) = \arctan(-\sqrt{3}) = -\pi/3$. İki açı arasındaki fark $5\pi/3 - (-\pi/3) = 2\pi$'dir.
 
@@ -127,7 +127,7 @@ $\arg z$ ve $\arg w$ ikisi de $(-\pi/2, \pi/2)$ aralığındadır, bu yüzden to
 ::: solution exr:polar-two-rotations
 (a) Birinci dönme $z$'yi $iz$ noktasına gönderir. İkincisi $p$'yi $1 + i(p - 1)$ noktasına gönderir. Birlikte $z$, $1 + i(iz - 1) = 1 - z - i = -z + (1 - i)$ noktasına gider.
 
-(b) $c$ etrafındaki yarım dönüş $z$'yi $2c - z$ noktasına gönderir. $2c = 1 - i$ olduğunda bu, (a) şıkkındaki dönüşümdür; yani $c = \frac{1}{2} - \frac{1}{2}\,i$. Dönme açıları, $0$ etrafındaki iki dönmede olduğu gibi $\pi/2 + \pi/2 = \pi$ eder ama merkez kayar.
+(b) $c$ etrafındaki yarım dönüş $z$'yi $2c - z$ noktasına gönderir. $2c = 1 - i$ olduğunda bu, (a) maddesindeki dönüşümdür; yani $c = \frac{1}{2} - \frac{1}{2}\,i$. Dönme açıları, $0$ etrafındaki iki dönmede olduğu gibi $\pi/2 + \pi/2 = \pi$ eder ama merkez kayar.
 :::
 
 ::: hint exr:polar-equilateral-test

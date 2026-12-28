@@ -113,7 +113,7 @@ $n = 2$ için toplam nedir ve ispat orada neden işlemez?
 
 ## Konuşalım
 
-1. Bir arkadaşınız $(-8)^{1/3} = -2$ olduğunu söylüyor. Bir başkası $-8 = 8(\cos\pi + i\sin\pi)$ yazıp De Moivre formülünü kullanıyor ve $1 + \sqrt{3}\,i$ buluyor. Kimin haklı olduğunu ve @pit:moivre-integer-only uyarısının bu konuda ne söylediğini tartışın.
+1. Bir arkadaşınız $(-8)^{1/3} = -2$ olduğunu söylüyor. Bir başkası $-8 = 8(\cos\pi + i\sin\pi)$ yazıp De Moivre formülünü kullanıyor ve $1 + \sqrt{3}\,i$ buluyor. Hangisinin dediğinin doğru olduğunu ve @pit:moivre-integer-only uyarısının bu konuda ne söylediğini tartışın.
 2. $e^{i\theta}$ ifadesini tanımladık, ispatlamadık. Burada tanım ile teorem arasındaki farkı ve hangi nedenlerin bu tanımı iyi bir tanım yaptığını tartışın.
 3. $\cos 3\theta = 4\cos^3\theta - 3\cos\theta$ eşitliğini $\cos(2\theta + \theta)$ için toplam formülleriyle ispatlayın. Bu işi @prop:moivre-triple ispatıyla karşılaştırın.
 4. $\theta$ derece cinsinden ölçüldüğünde $e^{i\theta}$ yine iyi bir gösterim midir? Cevabınızda @rem:moivre-derivative açıklamasını kullanın.

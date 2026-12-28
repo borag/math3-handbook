@@ -9,7 +9,7 @@ reviewed_by: ""
 1. Cardano'nun $x^3 = px + q$ denklemi için formülü, gerçek çözümleri olan bazı denklemlerde, örneğin çözümü 4 olan $x^3 = 15x + 4$ denkleminde, $\frac{q^2}{4} - \frac{p^3}{27}$ negatif sayısının karekökünü gerektirir.
 2. Sanal birim $i$ için $i^2 = -1$ olur. Bir karmaşık sayı, $a = \operatorname{Re} z$ ve $b = \operatorname{Im} z$ gerçek sayıları olmak üzere $z = a + bi$ biçimindedir. Sanal kısım $bi$ değil, $b$ gerçek sayısıdır.
 3. İki karmaşık sayı, ancak ve ancak gerçek kısımları eşit ve sanal kısımları eşit olduğunda eşittir. Bir karmaşık denklem iki gerçek denklem verir.
-4. Toplamak ya da çarpmak için $i$ harfini içeren parantezlerle hesap yapar gibi hesaplayın ve $i^2$ yerine $-1$ koyun. Aritmetiğin olağan kuralları geçerlidir. $\mathbb{C}$ üzerinde $<$ sıralaması yoktur.
+4. Toplamak ya da çarpmak için $i$ harfini içeren parantezlerle hesap yapar gibi hesaplayın ve $i^2$ yerine $-1$ koyun. Aritmetiğin bilinen kuralları geçerlidir. $\mathbb{C}$ üzerinde $<$ sıralaması yoktur.
 5. $i$'nin kuvvetleri dört adımda bir tekrar eder: $i, -1, -i, 1$.
 6. $a + bi$ sayısının eşleniği $a - bi$'dir ve $z\overline{z} = a^2 + b^2$ bir gerçek sayıdır. Bir toplamın ya da bir çarpımın eşleniği, eşleniklerin toplamı ya da çarpımıdır.
 7. $w$'ye bölmek için pay ile paydayı $\overline{w}$ ile çarpın. Kısımları ayrı ayrı bölmeyin.

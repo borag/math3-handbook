@@ -9,14 +9,14 @@ reviewed_by: ""
 Bölüm 6'da $a + bi$ ile $c + di$ sayılarını $i^2 = -1$ kuralıyla çarptık. $(ac - bd) + (ad + bc)i$ sonucunun açık bir resmi yoktur. Kutupsal biçimde çarpım basitleşir.
 
 ::: theorem thm:polar-product (Çarpımın kutupsal biçimi)
-$z = r(\cos\alpha + i\sin\alpha)$ ve $w = s(\cos\beta + i\sin\beta)$ olsun. O zaman şu eşitlik vardır:
+$z = r(\cos\alpha + i\sin\alpha)$ ve $w = s(\cos\beta + i\sin\beta)$ olsun. O zaman şu eşitlik geçerlidir:
 $$ zw = rs\big(\cos(\alpha + \beta) + i\sin(\alpha + \beta)\big). $$ {#eq:polar-product}
 :::
 
 İspatın planı: çarpımı açarız ve gerçek kısımda ve sanal kısımda @eq:polar-addition toplam formüllerini buluruz.
 
 ::: proof
-Çarpım kuralına göre şu eşitlik vardır:
+Çarpım kuralına göre şu eşitlik geçerlidir:
 $$ zw = rs\big[(\cos\alpha\cos\beta - \sin\alpha\sin\beta) + i(\sin\alpha\cos\beta + \cos\alpha\sin\beta)\big]. $$
 @eq:polar-addition gereğince köşeli parantez içindeki gerçek kısım $\cos(\alpha + \beta)$, sanal kısım $\sin(\alpha + \beta)$ olur.
 :::
@@ -43,7 +43,7 @@ Birinci sonuç $z = 0$ ya da $w = 0$ için de geçerlidir, çünkü o zaman iki 
 $w = s(\cos\beta + i\sin\beta)$ sayısını sabitleyin ve her $z$ karmaşık sayısını $w$ ile çarpın. $z$'nin modülü $s$ ile çarpılır, argümanı $\beta$ kadar artar. Yani $w$ ile çarpma, düzlemi $0$ noktası etrafında $\beta$ açısı kadar döndürür ve $0$'dan olan her uzaklığı $s = |w|$ çarpanıyla uzatır (@fig:polar-product).
 
 ::: figure fig:polar-product {fig=s23-polar-product width=0.95}
-$|w| = 2$ ve $\arg w = \pi/3$ olan $w = 1 + \sqrt{3}\,i$ ile çarpma, $z = 1 + i$ sayısına uygulanmıştır. (a) İki sayı. (b) $z$'yi $0$ etrafında $\pi/3$ kadar döndürün. (c) Sonucu $2$ ile uzatın. Son nokta $zw = (1 - \sqrt{3}) + (1 + \sqrt{3})i$ olur.
+$|w| = 2$ ve $\arg w = \pi/3$ olan $w = 1 + \sqrt{3}\,i$ ile çarpma, $z = 1 + i$ sayısına uygulanmıştır. (a) İki sayı. (b) $z$'yi $0$ etrafında $\pi/3$ kadar döndürün. (c) Sonucun uzunluğunu $2$ katına çıkarın. Son nokta $zw = (1 - \sqrt{3}) + (1 + \sqrt{3})i$ olur.
 :::
 
 ::: example ex:polar-product
@@ -73,7 +73,7 @@ $w = 1 + i$ için $0$, $1$, $w$ üçgeni ve $z = 2 + i$ ile çarpma altındaki g
 Bölme, bir tersle çarpmadır. Bu yüzden modülleri böler ve argümanları çıkarır.
 
 ::: proposition prop:polar-quotient (Bölümün kutupsal biçimi)
-$z = r(\cos\alpha + i\sin\alpha)$ ve $w = s(\cos\beta + i\sin\beta)$ olsun. O zaman şu eşitlikler vardır:
+$z = r(\cos\alpha + i\sin\alpha)$ ve $w = s(\cos\beta + i\sin\beta)$ olsun. O zaman şu eşitlikler geçerlidir:
 $$ \frac{1}{w} = \frac{1}{s}\big(\cos(-\beta) + i\sin(-\beta)\big) \quad\text{ve}\quad \frac{z}{w} = \frac{r}{s}\big(\cos(\alpha - \beta) + i\sin(\alpha - \beta)\big). $$
 :::
 
@@ -100,7 +100,7 @@ burada $k$ tam sayısı $-1$, $0$ ya da $1$ olur ve sağ taraf $(-\pi, \pi]$ ara
 $z = w = -1 + i$ için esas argümanların toplamı $3\pi/2$'dir ve $zw = -2i$ çarpımı için $\arg(zw) = -\pi/2$ olur. İki açı aynı ışın üzerinde biter.
 :::
 
-Mathlib'de aynı olgu, $2\pi$ modülüne göre alınan açılar için ifade edilir: bir çarpımın argümanı, argümanların toplamıdır; bu bir açı olarak doğrudur, ama gerçek sayı olarak doğru değildir.
+Mathlib'de bu kural, mod $2\pi$ alınan açılar için ifade edilir: bir çarpımın argümanı, argümanların toplamıdır; bu bir açı olarak doğrudur, ama gerçek sayı olarak doğru değildir.
 
 ::: check chk:polar-product
 1. $2\left(\cos\frac{\pi}{6} + i\sin\frac{\pi}{6}\right) \cdot 3\left(\cos\frac{\pi}{3} + i\sin\frac{\pi}{3}\right)$ çarpımını hesaplayın.

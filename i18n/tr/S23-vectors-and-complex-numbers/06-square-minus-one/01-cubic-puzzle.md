@@ -1,5 +1,5 @@
 ---
-title: 1572'den bir bilmece
+title: 1572'den bir problem
 source: content/S23-vectors-and-complex-numbers/06-square-minus-one/01-cubic-puzzle.md
 source_hash: "64e8e4f0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -12,7 +12,7 @@ Scipione del Ferro bir tür üçüncü dereceden denklemi ilk çözen kişiydi a
 
 ## Üçüncü dereceden denklem için formül
 
-Üçüncü dereceden denklemi $x^3 = px + q$ biçiminde alalım. del Ferro'nun fikri, çözümü $x = u + v$ biçiminde aramaktır. Küpü açın:
+Üçüncü dereceden denklemi $x^3 = px + q$ biçiminde alalım. Del Ferro'nun fikri, çözümü $x = u + v$ biçiminde aramaktır. Küpü açın:
 $$ (u + v)^3 = u^3 + 3u^2 v + 3uv^2 + v^3 = 3uv\,(u + v) + (u^3 + v^3). $$
 Yani $x = u + v$ için $x^3 = 3uv \cdot x + (u^3 + v^3)$ olur. Şu eşitlikler sağlanırsa bu bizim denklemimiz olur:
 $$ 3uv = p \qquad \text{ve} \qquad u^3 + v^3 = q. $$
@@ -40,13 +40,13 @@ $$ x = \sqrt[3]{2 + \sqrt{-121}} + \sqrt[3]{2 - \sqrt{-121}}. $$
 Ama $x = 4$ bir çözümdür, çünkü $64 = 60 + 4$ ve @fig:cx-cubic-line (b) içindeki grafikler üç noktada kesişir.
 :::
 
-Bombelli $\sqrt{-121}$ ifadesinde durmadı. $\left(\sqrt{-1}\right)^2 = -1$ olan bir $\sqrt{-1}$ sayısı olduğunu varsaydı ve onunla cebirin olağan kurallarına göre hesap yaptı. $2 + \sqrt{-121}$ sayısının küpkökünün, $n$ bir tam sayı olmak üzere $2 + n\sqrt{-1}$ biçiminde olduğunu tahmin etti ve $n = 1$'i denedi. $(a + b)^3 = a^3 + 3a^2 b + 3ab^2 + b^3$ açılımıyla şunu buldu:
+Bombelli $\sqrt{-121}$ ifadesinde durmadı. $\left(\sqrt{-1}\right)^2 = -1$ olan bir $\sqrt{-1}$ sayısı olduğunu varsaydı ve onunla cebirin bilinen kurallarına göre hesap yaptı. $2 + \sqrt{-121}$ sayısının küpkökünün, $n$ bir tam sayı olmak üzere $2 + n\sqrt{-1}$ biçiminde olduğunu tahmin etti ve $n = 1$'i denedi. $(a + b)^3 = a^3 + 3a^2 b + 3ab^2 + b^3$ açılımıyla şunu buldu:
 $$ \left(2 + \sqrt{-1}\right)^3 = 8 + 12\sqrt{-1} + 6\left(\sqrt{-1}\right)^2 + \left(\sqrt{-1}\right)^3 = 8 + 12\sqrt{-1} - 6 - \sqrt{-1} = 2 + 11\sqrt{-1}. $$
 Onun kurallarına göre $11\sqrt{-1} = \sqrt{121}\sqrt{-1} = \sqrt{-121}$. Yani $(2 + \sqrt{-1})^3 = 2 + \sqrt{-121}$ ve aynı biçimde $(2 - \sqrt{-1})^3 = 2 - \sqrt{-121}$. O zaman şu sonuç çıkar:
 $$ x = \left(2 + \sqrt{-1}\right) + \left(2 - \sqrt{-1}\right) = 4. $$
 Negatif sayıların kareköklü terimleri birbirini götürür ve formül gerçek çözüm olan 4'ü verir.
 
-Bombelli bu çalışmayı 1572 tarihli Algebra adlı kitabında yayımladı. $\sqrt{-1}$ için “eksinin artısı” dedi ve “eksinin artısı çarpı eksinin artısı eksi eder” gibi kurallar verdi [@oconnor2000d]. Bu sayıları toplama, çıkarma ve çarpma kurallarını ilk yazan kişi oydu. Bu kurallarla Cardano formülünün, negatif sayıların kareköklerinden geçerek gerçek çözümler verdiğini gösterdi [@oconnor2000d].
+Bombelli bu çalışmayı 1572 tarihli Cebir (L'Algebra) adlı kitabında yayımladı. $\sqrt{-1}$ için “eksinin artısı” dedi ve “eksinin artısı çarpı eksinin artısı eksi eder” gibi kurallar verdi [@oconnor2000d]. Bu sayıları toplama, çıkarma ve çarpma kurallarını ilk yazan kişi oydu. Bu kurallarla Cardano formülünün, negatif sayıların kareköklerinden geçerek gerçek çözümler verdiğini gösterdi [@oconnor2000d].
 
 Demek ki negatif bir sayının karekökü, çözüm olmadığının işareti değildi. Gerçek bir çözüme giden yolda bir adımdı. Hatta formül, ancak ve ancak denklemin birbirinden farklı üç gerçek çözümü varsa negatif bir sayının kareköküne ihtiyaç duyar. @fig:cx-cubic-line (b) içindeki resim buna bir örnektir. Bunu burada ispatlamıyoruz. Kısım 2 ve 3, Bombelli'nin sayılarına bir ad ve kesin kurallar verir.
 

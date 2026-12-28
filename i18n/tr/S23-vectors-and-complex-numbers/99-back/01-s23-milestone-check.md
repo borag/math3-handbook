@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kontrol, kitabın son testidir. 15 sorusu vardır ve her bölümden en az bir soru içerir. Soruları kurşun kalemle ve hesap makinesi kullanmadan çözün, her biri için bir resim çizin. Çoğu kişinin buna yaklaşık 20 dakikaya ihtiyacı olur. Cevaplar @sec:s23-answers içinde yer alır ve her cevap, yeniden okumanız gereken kısımları belirtir.
+Bu değerlendirme, kitabın son testidir. 15 sorusu vardır ve her bölümden en az bir soru içerir. Soruları kurşun kalemle ve hesap makinesi kullanmadan çözün, her biri için bir resim çizin. Çoğu kişi bunu yaklaşık 20 dakikada bitirir. Cevaplar @sec:s23-answers içinde yer alır ve her cevap, yeniden okumanız gereken kısımları belirtir.
 
 ## Sorular
 
@@ -18,7 +18,7 @@ Bu kontrol, kitabın son testidir. 15 sorusu vardır ve her bölümden en az bir
 6. Uzayda $A = (1, 0, 2)$ ve $B = (3, 2, 1)$ olsun. $AB$ doğru parçasının uzunluğunu bulun. $A$ noktasından geçen ve $AB$ doğrusuna dik olan düzlemin denklemini bulun.
 7. $(2 + 3i)(1 - i)$ ve $\frac{3 + i}{1 - 2i}$ ifadelerini $a + bi$ biçiminde yazın.
 8. $z^2 - 4z + 13 = 0$ denklemini çözün. Sonra hatayı bulun: “$\sqrt{-4} \cdot \sqrt{-9} = \sqrt{36} = 6$.”
-9. $|3 - 4i|$ değerini bulun. $|z - 2 + i| = 3$ koşulunu sağlayan $z$ noktalarının kümesini ve $|z - 1| = |z + i|$ koşulunu sağlayan $z$ noktalarının kümesini tanımlayın.
+9. $|3 - 4i|$ değerini bulun. $|z - 2 + i| = 3$ koşulunu sağlayan $z$ noktalarının kümesini ve $|z - 1| = |z + i|$ koşulunu sağlayan $z$ noktalarının kümesini belirleyin.
 10. $-1 + \sqrt{3}\,i$ sayısını kutupsal biçimde yazın. $-1 - i$ sayısının esas argümanını bulun.
 11. $z = 2\left(\cos\frac{\pi}{3} + i\sin\frac{\pi}{3}\right)$ ve $w = 3\left(\cos\frac{\pi}{6} + i\sin\frac{\pi}{6}\right)$ olsun. $zw$ çarpımını $a + bi$ biçiminde bulun. Sonra $3 + i$ noktasını $1$ noktası etrafında $\frac{\pi}{2}$ açısı kadar döndürün.
 12. $(1 + i)^{10}$ değerini bulun. De Moivre formülünü kullanarak $\cos 3\theta$ ifadesini $\cos\theta$ cinsinden yazın.
@@ -34,7 +34,7 @@ Soru 1'deki paralelkenar: $\mathbf{u} = \overrightarrow{AB}$, $\mathbf{v} = \ove
 
 13 ya da daha fazla doğru cevabınız varsa bu kitabın dönüm noktasına ulaştınız demektir. Düzlemde ve uzayda vektörlerle işlem yapabilir, uzunluklar ve açılar için iç çarpımı kullanabilir, De Moivre formülüyle herhangi bir karmaşık sayının bütün $n$. dereceden köklerini bulabilirsiniz. Sonraki kitaba geçin.
 
-13'ten az doğru cevabınız varsa cevapların belirttiği kısımları okuyun, onların “Kendinizi sınayın” sorularını çözün ve soruları yeniden deneyin. Bu kontroldeki hataların çoğu üç yerden gelir. Birincisi, bir noktanın bir vektörle karıştırılmasıdır (1. ve 2. sorular). İkincisi, argümanın yanlış bölgede alınmasıdır (10. ve 13. sorular). Üçüncüsü, $i$ içeren bir çarpımda bir işaretin kaybolmasıdır (7. ve 11. sorular). Bir resim bunların çoğunu bulur.
+13'ten az doğru cevabınız varsa cevapların belirttiği kısımları okuyun, onların “Kendinizi sınayın” sorularını çözün ve soruları yeniden deneyin. Bu değerlendirmedeki hataların çoğu üç yerden gelir. Birincisi, bir noktanın bir vektörle karıştırılmasıdır (1. ve 2. sorular). İkincisi, argümanın yanlış bölgede alınmasıdır (10. ve 13. sorular). Üçüncüsü, $i$ içeren bir çarpımda bir işaretin kaybolmasıdır (7. ve 11. sorular). Bir resim bunların çoğunu bulur.
 
 ## Sırada ne var
 

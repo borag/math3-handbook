@@ -12,7 +12,7 @@ $x^2 + 1$ gerçek polinomunun gerçek kökü yoktur. Karmaşık sayılar, ona bi
 Karmaşık katsayılı, derecesi $n \ge 1$ olan her polinomun en az bir karmaşık kökü vardır.
 :::
 
-Bu ifadeye **cebirin temel teoremi** denir. Kısım 3, bu teoremin neden doğru olduğunu çemberlerin ve görüntülerinin bir resmiyle açıklar. Bu açıklama sürekli fonksiyonlarla ilgili iki olguyu kullanır ve sonraki ciltler bunları ispatlar. Gauss 1816'da tam bir ispat yayımladı (notlara bakın).
+Bu ifadeye **cebirin temel teoremi** denir. Kısım 3, bu teoremin neden doğru olduğunu çemberlerin ve görüntülerinin bir resmiyle açıklar. Bu açıklama sürekli fonksiyonlarla ilgili iki temel bilgiyi kullanır ve sonraki ciltler bunları ispatlar. Gauss 1816'da tam bir ispat yayımladı (notlara bakın).
 
 ::: lean thm:fta-fundamental
 :::
@@ -35,12 +35,12 @@ $n$ üzerinde tümevarım kullanırız. $n = 1$ için $a_1 z + a_0 = a_1\left(z 
 Bir sayı $z_1, \dots, z_n$ listesinde birden fazla kez görünebilir. Örneğin $z^3 - 3z + 2 = (z - 1)^2(z + 2)$. $c$ sayısının listede kaç kez göründüğüne $c$ kökünün [katlılık]{.idx} derecesi denir. Burada $1$ kökünün katlılığı $2$, $-2$ kökünün katlılığı $1$'dir. Her kökü katlılığı kadar sayarsak, derecesi $n$ olan bir polinomun tam $n$ kökü vardır.
 
 ::: example ex:fta-z4-minus-1
-$z^4 - 1$ polinomunun kökleri, dördüncü dereceden birim kökler olan $1, i, -1, -i$ sayılarıdır. Bu yüzden şu eşitlik vardır:
+$z^4 - 1$ polinomunun kökleri, dördüncü dereceden birim kökler olan $1, i, -1, -i$ sayılarıdır. Bu yüzden şu eşitlik geçerlidir:
 $$ z^4 - 1 = (z - 1)(z - i)(z + 1)(z + i). $$
 Aynı biçimde her $n \ge 1$ için $z^n - 1 = (z - 1)(z - \omega)(z - \omega^2) \cdots (z - \omega^{n - 1})$ olur.
 :::
 
-Çarpanlar $p(z)$'nin büyüklüğünü de gösterir. @eq:fta-linear-factors eşitliğinin iki tarafının modülünü alın:
+Çarpanlar $p(z)$'nin modülünü de gösterir. @eq:fta-linear-factors eşitliğinin iki tarafının modülünü alın:
 $$ |p(z)| = |a_n|\,|z - z_1|\,|z - z_2| \cdots |z - z_n|. $$ {#eq:fta-distances}
 Her $|z - z_j|$, $z$'den $z_j$ köküne olan uzaklıktır. Yani $|p(z)|$, $z$'den köklere olan uzaklıkların çarpımının $|a_n|$ katıdır (@fig:fta-product). Bu değer yalnızca köklerde $0$'dır ve bir kökün yakınında küçüktür.
 
@@ -50,14 +50,14 @@ $p(z) = z^3 - z + 1$ ve $z = 1 + i$ için, üç köke olan uzaklıkların $d_1 d
 
 ## Gerçek katsayılı polinomlar
 
-Gerçek katsayılı bir polinom aynı zamanda karmaşık katsayılı bir polinomdur, bu yüzden $n$ karmaşık kökü vardır. Bu köklerde bir simetri vardır.
+Gerçek katsayılı bir polinom aynı zamanda karmaşık katsayılı bir polinomdur, bu yüzden katlılıklarıyla sayılınca $n$ karmaşık kökü vardır. Bu köklerde bir simetri vardır.
 
 ::: theorem thm:fta-conjugate-roots (Eşlenik kökler)
 $p$, gerçek katsayılı bir polinom olsun. $c$, $p$'nin bir kökü ise $\overline{c}$ da $p$'nin bir köküdür.
 :::
 
 ::: proof
-Bir toplamın eşleniği eşleniklerin toplamıdır ve bir çarpımın eşleniği eşleniklerin çarpımıdır (Bölüm 7). Gerçek bir $a$ sayısı için $\overline{a} = a$ olur. Bu yüzden şu eşitlik vardır:
+Bir toplamın eşleniği eşleniklerin toplamıdır ve bir çarpımın eşleniği eşleniklerin çarpımıdır (Bölüm 6). Gerçek bir $a$ sayısı için $\overline{a} = a$ olur. Bu yüzden şu eşitlik geçerlidir:
 $$ \overline{p(c)} = \overline{a_n}\,\overline{c}^{\,n} + \dots + \overline{a_1}\,\overline{c} + \overline{a_0} = a_n\,\overline{c}^{\,n} + \dots + a_1\,\overline{c} + a_0 = p(\overline{c}). $$
 $p(c) = 0$ ise $p(\overline{c}) = \overline{0} = 0$ olur.
 :::
@@ -93,7 +93,7 @@ $n$ üzerinde tümevarım kullanırız. $p$'nin gerçek bir $r$ kökü varsa $p(
 ::: example ex:fta-leibniz
 $x^4 + 1$ polinomunu gerçek çarpanlara ayırın.
 
-$z^4 = -1$ denkleminin kökleri $\frac{\sqrt{2}}{2} \pm \frac{\sqrt{2}}{2}\,i$ ve $-\frac{\sqrt{2}}{2} \pm \frac{\sqrt{2}}{2}\,i$ sayılarıdır. İlk çift için $2\operatorname{Re} c = \sqrt{2}$ ve $|c|^2 = 1$. İkinci çift için $2\operatorname{Re} c = -\sqrt{2}$ ve $|c|^2 = 1$. @eq:fta-real-quadratic gereğince şu eşitlik vardır:
+$z^4 = -1$ denkleminin kökleri $\frac{\sqrt{2}}{2} \pm \frac{\sqrt{2}}{2}\,i$ ve $-\frac{\sqrt{2}}{2} \pm \frac{\sqrt{2}}{2}\,i$ sayılarıdır. İlk çift için $2\operatorname{Re} c = \sqrt{2}$ ve $|c|^2 = 1$. İkinci çift için $2\operatorname{Re} c = -\sqrt{2}$ ve $|c|^2 = 1$. @eq:fta-real-quadratic gereğince şu eşitlik geçerlidir:
 $$ x^4 + 1 = \left(x^2 - \sqrt{2}\,x + 1\right)\left(x^2 + \sqrt{2}\,x + 1\right). $$
 Kontrol edin: çarpım $(x^2 + 1)^2 - 2x^2 = x^4 + 1$ olur. @fig:fta-real-factors içindeki resim iki çifti gösteriyor.
 :::

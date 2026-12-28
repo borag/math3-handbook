@@ -100,7 +100,7 @@ $A = (1, 2)$ ile $\overrightarrow{AB} = (2, k - 2)$ ve $\overrightarrow{AC} = (6
 :::
 
 ::: solution exr:coord-isosceles
-$\overrightarrow{AB} = (4, 2)$, $\overrightarrow{AC} = (1, 3)$ ve $\overrightarrow{CB} = (3, -1)$. Buradan $AB = \sqrt{20}$, $AC = \sqrt{10}$ ve $CB = \sqrt{10}$ olur. Üçgen, $AC = CB$ olan bir ikizkenar üçgendir. Ayrıca $AC^2 + CB^2 = 20 = AB^2$ olduğundan, Pisagor bağıntısının tersine göre dik açı $C$'dedir.
+$\overrightarrow{AB} = (4, 2)$, $\overrightarrow{AC} = (1, 3)$ ve $\overrightarrow{CB} = (3, -1)$. Buradan $AB = \sqrt{20}$, $AC = \sqrt{10}$ ve $CB = \sqrt{10}$ olur. Üçgen, $AC = CB$ olan bir ikizkenar üçgendir. Ayrıca $AC^2 + CB^2 = 20 = AB^2$ olduğundan, Pisagor bağıntısının karşıtına göre dik açı $C$'dedir.
 :::
 
 ::: solution exr:coord-balance

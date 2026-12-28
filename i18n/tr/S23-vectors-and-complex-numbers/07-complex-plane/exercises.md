@@ -33,7 +33,7 @@ Her çemberin merkezini ve yarıçapını verin.
 :::
 
 ::: exercise exr:plane-reflect {level=1}
-$z = 4 - 3i$ olsun. $z$'nin gerçek eksene göre ayna görüntüsü hangi sayıdır? Sanal eksene göre ayna görüntüsü hangi sayıdır? $z$, 0 etrafında saat yönünün tersine $90^\circ$ döndürülürse hangi sayı elde edilir? Dört noktayı da çizin.
+$z = 4 - 3i$ olsun. $z$'nin gerçek eksene göre simetriği hangi sayıdır? Sanal eksene göre simetriği hangi sayıdır? $z$, 0 etrafında saat yönünün tersine $90^\circ$ döndürülürse hangi sayı elde edilir? Dört noktayı da çizin.
 :::
 
 ::: exercise exr:plane-fourth-corner {level=2}
@@ -47,7 +47,7 @@ Kuvvetleri açmadan hesaplayın.
 :::
 
 ::: exercise exr:plane-regions-draw {level=2}
-Her bölgeyi çizin. Bölgeye ait olan bir kenar için düz çizgi, ait olmayan bir kenar için kesikli çizgi kullanın.
+Her bölgeyi çizin. Bölgeye ait olan bir kenar için düz çizgi, ait olmayan bir kenar için kesik çizgi kullanın.
 
 (a) $|z + 2i| < 2$ (b) $2 < |z - 1| \le 3$ (c) $\operatorname{Re} z \ge 0$ ve $|z| \le 2$ (d) $|\operatorname{Im} z| < 1$
 :::
@@ -97,7 +97,7 @@ $k > 0$ ve $k \ne 1$ olan bir $k$ gerçek sayısı alın.
 
 (b) $|z| = 1$ ve $z \ne \pm 1$ olsun. $\frac{z + 1}{z - 1}$ sayısının saf sanal olduğunu gösterin. İpucu: eşleniğini (a) ile hesaplayın.
 
-(c) (b) şıkkındaki sonucu @rem:plane-dot açıklaması ve Bölüm 3'teki, yarım çemberdeki açıyla ilgili teoremle açıklayın.
+(c) (b) maddesindeki sonucu @rem:plane-dot açıklaması ve Bölüm 3'teki, yarım çemberdeki açıyla ilgili teoremle açıklayın.
 :::
 
 ::: exercise exr:plane-square-turn {level=3}
@@ -105,7 +105,7 @@ $k > 0$ ve $k \ne 1$ olan bir $k$ gerçek sayısı alın.
 
 (b) $z \ne 0$ olan her $z$ için $z$, $iz$, $-z$ ve $-iz$ noktalarının bir karenin köşeleri olduğunu gösterin.
 
-(c) $i\overline{z}$ sayısının $z$'nin $y = x$ doğrusuna göre ayna görüntüsü olduğunu gösterin.
+(c) $i\overline{z}$ sayısının $z$'nin $y = x$ doğrusuna göre simetriği olduğunu gösterin.
 :::
 
 ::: exercise exr:plane-equilateral {level=4 source=andreescu2005}
@@ -114,7 +114,7 @@ $z_1$, $z_2$ ve $z_3$ karmaşık sayıları $|z_1| = |z_2| = |z_3| = 1$ ve $z_1 
 
 ## Konuşalım
 
-1. Bir arkadaşınız şöyle diyor: “Karmaşık düzlem, koordinatlı düzlemden başka bir şey değil. Yeni bir şey yok.” Bölüm 1 ile 3 arasındakiyle aynı olan nedir, yeni olan nedir?
+1. Bir arkadaşınız şöyle diyor: “Karmaşık düzlem, koordinatlı düzlemden başka bir şey değil. Yeni bir şey yok.” Bölüm 1-3'tekiyle aynı olan nedir, yeni olan nedir?
 2. $|zw| = |z|\,|w|$ ve $|z + w| \le |z| + |w|$ kuralları birbirine benziyor. Neden birincisi bir eşitlik, ikincisi yalnızca bir eşitsizlik?
 3. Bir karmaşık sayı bir nokta mıdır, bir ok mu, yoksa bir sayı mı? Her bakış açısının ne zaman işe yaradığını tartışın.
 4. Proje: haritacı Caspar Wessel'i ve onun Danimarka haritasını araştırın. Onun karmaşık sayı resmi neden yaklaşık yüz yıl boyunca bilinmedi?

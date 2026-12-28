@@ -26,7 +26,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Parantezli cebir bilmeniz gerekir: $(a + b)^2 = a^2 + 2ab + b^2$, $(a + b)(a - b) = a^2 - b^2$ ve $(a + b)^3 = a^3 + 3a^2 b + 3ab^2 + b^3$ açılımı gibi. Önceki ciltlerden kök formülünü ve diskriminantı, ayrıca $a, b \ge 0$ için $\sqrt{a}\sqrt{b} = \sqrt{ab}$ kuralını bilmeniz gerekir. Bölüm 1 ile 5 arasındaki vektörler burada kullanılmaz. Bölüm 7'de yeniden karşınıza çıkacaklar.
+Parantezli cebir bilmeniz gerekir: $(a + b)^2 = a^2 + 2ab + b^2$, $(a + b)(a - b) = a^2 - b^2$ ve $(a + b)^3 = a^3 + 3a^2 b + 3ab^2 + b^3$ açılımı gibi. Önceki ciltlerden kök formülünü ve diskriminantı, ayrıca $a, b \ge 0$ için $\sqrt{a}\sqrt{b} = \sqrt{ab}$ kuralını bilmeniz gerekir. Bölüm 1-5'teki vektörler burada kullanılmaz. Bölüm 7'de yeniden karşınıza çıkacaklar.
 
 ::: note {for=teachers}
 Bölüm $x^2 = -1$ denkleminden değil, üçüncü dereceden denklemden başlar. $x^2 = -1$ ile başlayan öğrenciler çoğu zaman neden “çözüm yok” deyip bırakmadığımızı sorar ve bu cevap ikinci dereceden denklemler için doğrudur. Bombelli'nin üçüncü dereceden denklemi ise, formülün yalnızca negatif sayıların kareköklerinden geçerek ulaştığı gerçek bir cevap gösterir. Kısım 1 motivasyondur ve bir hikâye olarak anlatılabilir; yalnızca Kısım 3'teki $(2 + i)^3$ kontrolü ona dayanır. Sık yapılan hatalar şunlardır: $\operatorname{Im}(3 + 4i) = 4i$ yazmak (@pit:cx-imaginary-part), kısımları ayrı ayrı bölmek (@pit:cx-divide-parts) ve $\sqrt{-4}\sqrt{-9} = \sqrt{36}$ gibi yanlış bir kural kullanmak (@pit:cx-root-product). Karmaşık sayıların nokta olarak resmi Bölüm 7'ye bırakılmıştır, böylece cebir önce kendi ayakları üzerinde durur.

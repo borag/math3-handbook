@@ -99,7 +99,7 @@ $A = (2, 1)$ ve $B = (6, 5)$ olsun.
 
 (b) $PA = PB$ olan $P = (x, y)$ noktalarının, $x + y = 7$ eşitliğini sağlayan noktalarla aynı olduğunu gösterin.
 
-(c) $AB$'nin orta noktasının (b) şıkkındaki denklemi sağladığını kontrol edin ve bunun neden böyle olması gerektiğini açıklayın.
+(c) $AB$'nin orta noktasının (b) maddesindeki denklemi sağladığını kontrol edin ve bunun neden böyle olması gerektiğini açıklayın.
 :::
 
 ::: exercise exr:coord-area {level=3}
@@ -107,7 +107,7 @@ $A = (2, 1)$ ve $B = (6, 5)$ olsun.
 :::
 
 ::: figure fig:coord-area {fig=s23-coord-area width=0.55}
-Köşeleri $O$ ve $(a_1, b_2)$ olan dikdörtgenin içindeki $OAB$ üçgeni. Üç dik üçgen dikdörtgenin geri kalanını doldurur.
+Karşılıklı iki köşesi $O$ ve $(a_1, b_2)$ olan dikdörtgenin içindeki $OAB$ üçgeni. Üç dik üçgen dikdörtgenin geri kalanını doldurur.
 :::
 
 ::: exercise exr:coord-parallelogram-cut {level=3}
@@ -119,7 +119,7 @@ Bir uçak havada saatte 500 km hızla, burnu $060^\circ$ yön açısında (yani 
 
 (a) Uçağın havadaki hız vektörünü ve rüzgârın hız vektörünü bileşenlerle yazın.
 
-(b) Uçağın yere göre hızını ve yön açısını en yakın dereceye yuvarlayarak bulun.
+(b) Uçağın yere göre süratini ve yön açısını en yakın dereceye yuvarlayarak bulun.
 :::
 
 ::: exercise exr:coord-stewart {level=4 source=coxeter1967}

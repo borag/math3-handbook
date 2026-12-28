@@ -24,4 +24,4 @@ Bu kitabın Lean kütüphanesi, @pit:vector-has-no-place ile vurgulanan nokta il
 
 ## Başka kitaplar
 
-Strang ve Herman [@strang2016, Kısım 2.1] düzlemdeki vektörleri fizikten alınmış birçok çözümlü örnekle işler. Rusczyk [@rusczyk2009], matematik yarışmaları düzeyinde vektör problemleri içeren bir bölüm sunar. Hefferon [@hefferon2020, Bölüm 1, Kısım II] okları sayı listeleriyle ilişkilendirir ve doğrusal cebire geçiş yapar. Coxeter ve Greitzer [@coxeter1967] üçgenlere ilişkin klasik gerçekleri vektör kullanmadan ispatlar. Onların ispatlarını bizimkilerle karşılaştırmak iyi bir alıştırmadır.
+Strang ve Herman [@strang2016, Kısım 2.1] düzlemdeki vektörleri fizikten alınmış birçok çözümlü örnekle işler. Rusczyk [@rusczyk2009], matematik yarışmaları düzeyinde vektör problemleri içeren bir bölüm sunar. Hefferon [@hefferon2020, Bölüm 1, Kısım II] okları sayı listeleriyle ilişkilendirir ve doğrusal cebire geçiş yapar. Coxeter ve Greitzer [@coxeter1967] üçgenlerle ilgili klasik teoremleri vektör kullanmadan ispatlar. Onların ispatlarını bizimkilerle karşılaştırmak iyi bir alıştırmadır.

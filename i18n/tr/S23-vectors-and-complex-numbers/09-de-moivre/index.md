@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$(1 + i)^{20}$ kaç eder? Elle yirmi çarpma yapmak uzun sürer ve tek bir hata sonucu bozar. Bölüm 8 daha kısa bir yol verir. Her $1 + i$ çarpanı düzlemi $\pi/4$ kadar döndürür ve $\sqrt{2}$ kat uzatır. Böylece $1 + i$ sayısının kuvvetleri bir sarmal üzerinde durur (@fig:moivre-opening) ve yirminci kuvvetin modülü $(\sqrt{2})^{20} = 1024$, argümanı $20 \cdot \pi/4 = 5\pi$ olur. $5\pi$ açısı $\pi$ yönünü gösterir, bu yüzden $(1 + i)^{20} = -1024$.
+$(1 + i)^{20}$ kaç eder? Elle yirmi çarpma yapmak uzun sürer ve tek bir hata sonucu bozar. Bölüm 8 daha kısa bir yol verir. Her $1 + i$ çarpanı düzlemi $\pi/4$ kadar döndürür ve uzunlukları $\sqrt{2}$ katına çıkarır. Böylece $1 + i$ sayısının kuvvetleri bir sarmal üzerinde durur (@fig:moivre-opening) ve yirminci kuvvetin modülü $(\sqrt{2})^{20} = 1024$, argümanı $20 \cdot \pi/4 = 5\pi$ olur. $5\pi$ açısı $\pi$ yönünü gösterir, bu yüzden $(1 + i)^{20} = -1024$.
 
 ::: figure fig:moivre-opening {fig=s23-moivre-opening width=0.75}
-$n = 0, 1, \dots, 8$ için $(1 + i)^n$ kuvvetleri. Her adım $\pi/4$ kadar döner ve $\sqrt{2}$ kat uzatır, bu yüzden noktalar bir sarmal üzerinde durur. Sekiz adımdan sonra dönüş $2\pi$ olur ve $(1 + i)^8 = 16$.
+$n = 0, 1, \dots, 8$ için $(1 + i)^n$ kuvvetleri. Her adım $\pi/4$ kadar döndürür ve uzunluğu $\sqrt{2}$ katına çıkarır, bu yüzden noktalar bir sarmal üzerinde durur. Sekiz adımdan sonra dönüş $2\pi$ olur ve $(1 + i)^8 = 16$.
 :::
 
 Kuvvetler için bu kurala De Moivre formülü denir. Bu bölümde formülü ispatlıyoruz. Onu $\cos n\theta$ ve $\sin n\theta$ için formüller bulmakta ve birçok kosinüsü bir arada toplamakta kullanıyoruz. Sonunda $\cos\theta + i\sin\theta$ ifadesini $e^{i\theta}$ olarak yazıyoruz ve bölümün kuralları kuvvet kurallarına dönüşüyor.

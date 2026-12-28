@@ -10,14 +10,14 @@ $\cos\theta + \cos 2\theta + \dots + \cos 10\theta$ toplamı kaça eşittir? Yal
 
 ## Bir geometrik seri
 
-$z = \cos\theta + i\sin\theta$ olsun ve $z \ne 1$ olsun. Her pozitif $n$ tam sayısı için şu eşitlik vardır:
+$z = \cos\theta + i\sin\theta$ olsun ve $z \ne 1$ olsun. Her pozitif $n$ tam sayısı için şu eşitlik geçerlidir:
 $$ 1 + z + z^2 + \dots + z^{n - 1} = \frac{z^n - 1}{z - 1}. $$ {#eq:moivre-geometric}
 Bunu kontrol etmek için iki tarafı $z - 1$ ile çarpın. @thm:moivre-formula gereğince sol taraf şuna eşittir:
 $$ \sum_{k = 0}^{n - 1} \cos k\theta + i \sum_{k = 0}^{n - 1} \sin k\theta. $$
 Demek ki istediğimiz iki toplam, @eq:moivre-geometric eşitliğinin sağ tarafının gerçek kısmı ve sanal kısmıdır. Bu kısımları bulmak için payı ve paydayı kutupsal biçimde yazarız. Sonraki lemma bunu yapar.
 
 ::: lemma lem:moivre-half-angle (Yarım açılar)
-Her gerçek $\varphi$ sayısı için şu eşitlik vardır:
+Her gerçek $\varphi$ sayısı için şu eşitlik geçerlidir:
 $$ 1 - (\cos\varphi + i\sin\varphi) = -2i\sin\frac{\varphi}{2}\left(\cos\frac{\varphi}{2} + i\sin\frac{\varphi}{2}\right). $$
 :::
 
@@ -32,7 +32,7 @@ $$ 1 - u^2 = u(u^{-1} - u) = -2i\sin\frac{\varphi}{2} \cdot u. $$
 ## Toplam formülü
 
 ::: theorem thm:moivre-cos-sum (Kosinüs ve sinüslerin toplamları)
-$\theta$, $2\pi$'nin katı olmayan bir gerçek sayı olsun ve $n$ pozitif bir tam sayı olsun. O zaman şu eşitlikler vardır:
+$\theta$, $2\pi$'nin katı olmayan bir gerçek sayı olsun ve $n$ pozitif bir tam sayı olsun. O zaman şu eşitlikler geçerlidir:
 $$ \sum_{k = 0}^{n - 1} \cos k\theta = \frac{\sin(n\theta/2)}{\sin(\theta/2)} \cos\frac{(n - 1)\theta}{2}, \qquad \sum_{k = 0}^{n - 1} \sin k\theta = \frac{\sin(n\theta/2)}{\sin(\theta/2)} \sin\frac{(n - 1)\theta}{2}. $$ {#eq:moivre-cos-sum}
 :::
 
@@ -60,7 +60,7 @@ $z = \cos 30^\circ + i\sin 30^\circ$ için $1 + z + \dots + z^5$ toplamı. (a) U
 ## Bir tam dönüş
 
 ::: corollary cor:moivre-full-turn (Bir tam dönüş)
-$n \ge 2$ olsun ve $\theta = 2\pi/n$ olsun. O zaman şu eşitlikler vardır:
+$n \ge 2$ olsun ve $\theta = 2\pi/n$ olsun. O zaman şu eşitlikler geçerlidir:
 $$ \sum_{k = 0}^{n - 1} \cos\frac{2\pi k}{n} = 0 \quad\text{ve}\quad \sum_{k = 0}^{n - 1} \sin\frac{2\pi k}{n} = 0. $$
 :::
 
@@ -71,7 +71,7 @@ Burada $\theta$, $2\pi$'nin katı değildir ve $\sin(n\theta/2) = \sin\pi = 0$ o
 ::: lean cor:moivre-full-turn
 :::
 
-Resimde $n$ ok toplamda bir tam dönüş yapar. Bu yüzden oklar $n$ kenarlı düzgün bir çokgen olarak kapanır ve $0$'a geri döner (@fig:moivre-closed-polygon). Bu aynı zamanda kuvvetler hakkında bir ifadedir: düzgün bir çokgenin yönlerindeki $n$ eşit kuvvet dengededir.
+Resimde $n$ ok toplamda bir tam dönüş yapar. Bu yüzden oklar $n$ kenarlı düzgün bir çokgen olarak kapanır ve $0$'a geri döner (@fig:moivre-closed-polygon). Bu, fizikteki kuvvetler için de bir sonuç verir: düzgün bir çokgenin yönlerindeki $n$ eşit kuvvet dengededir.
 
 ::: figure fig:moivre-closed-polygon {fig=s23-moivre-closed-polygon width=0.8}
 $\theta = 2\pi/n$ için $1, z, \dots, z^{n - 1}$ okları uç uca eklendiğinde düzgün bir çokgen olarak kapanır, bu yüzden toplamları $0$'dır. (a) $n = 5$. (b) $n = 8$.

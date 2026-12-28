@@ -63,7 +63,7 @@ $M$ orta nokta olduğundan $\overrightarrow{AM} = \overrightarrow{MB}$ ve dolay�
 ::: lean prop:midpoint-vector
 :::
 
-Resimde @eq:midpoint, $\overrightarrow{OM}$ vektörünün, $\overrightarrow{OA}$ ve $\overrightarrow{OB}$ vektörlerinin gerdiği paralelkenarın $\overrightarrow{OC}$ köşegeninin yarısı olduğunu söyler. Çünkü bir paralelkenarın köşegenleri birbirini ikiye böler (@fig:midpoint).
+Resimde @eq:midpoint, $\overrightarrow{OM}$ vektörünün, $\overrightarrow{OA}$ ve $\overrightarrow{OB}$ vektörlerinin oluşturduğu paralelkenarın $\overrightarrow{OC}$ köşegeninin yarısı olduğunu söyler. Çünkü bir paralelkenarın köşegenleri birbirini ikiye böler (@fig:midpoint).
 
 ::: figure fig:midpoint {fig=s23-midpoint width=0.5}
 $O$ noktasından $AB$ doğru parçasının orta noktası $M$ noktasına giden ok, $OACB$ paralelkenarının $\overrightarrow{OC} = \overrightarrow{OA} + \overrightarrow{OB}$ köşegeninin yarısıdır.
@@ -97,9 +97,9 @@ Bir üçgenin üç kenarortayı $G$ noktasında kesişir. Her kenarortayda $G$ n
 Artık açılıştaki soruyu cevaplayabiliriz. Tekne durgun suda 4 km/sa hızla gidiyor ve nehir 3 km/sa hızla akıyor. Tekne $P$ noktasının tam karşısına çıkmak için hangi yöne yönelmelidir?
 
 ::: example ex:river-heading
-$\mathbf{c}$, suyun bir saatteki hareketi olsun: akıntı yönünde 3 km. $\mathbf{h}$, teknenin durgun suda bir saatte yöneldiği yöndeki hareketi olsun; yani $\lVert \mathbf{h} \rVert = 4$. Tekne gerçekte $\mathbf{h} + \mathbf{c}$ kadar hareket eder ve bu hareket tam karşıya doğru olmalıdır. Yani $\mathbf{h} + \mathbf{c}$ vektörü $\mathbf{c}$ vektörüne diktir. Uç uca eklenen $\mathbf{h}$, $\mathbf{c}$ ve $\mathbf{h} + \mathbf{c}$ okları, hipotenüsü $\mathbf{h}$ olan bir dik üçgen oluşturur (@fig:river-upstream). Pisagor bağıntısına göre şu eşitlik vardır:
+$\mathbf{c}$, suyun bir saatteki hareketi olsun: akıntı yönünde 3 km. $\mathbf{h}$, teknenin durgun suda bir saatte yöneldiği yöndeki hareketi olsun; yani $\lVert \mathbf{h} \rVert = 4$. Tekne gerçekte $\mathbf{h} + \mathbf{c}$ kadar hareket eder ve bu hareket tam karşıya doğru olmalıdır. Yani $\mathbf{h} + \mathbf{c}$ vektörü $\mathbf{c}$ vektörüne diktir. Uç uca eklenen $\mathbf{h}$, $\mathbf{c}$ ve $\mathbf{h} + \mathbf{c}$ okları, hipotenüsü $\mathbf{h}$ olan bir dik üçgen oluşturur (@fig:river-upstream). Pisagor bağıntısına göre şu eşitlik geçerlidir:
 $$ \lVert \mathbf{h} + \mathbf{c} \rVert = \sqrt{4^2 - 3^2} = \sqrt{7} \approx 2.65. $$
-$\mathbf{h}$ ile kıyı arasındaki, akıntıya karşı ölçülen $\theta$ açısı için $\cos\theta = \tfrac{3}{4}$ olur, yani $\theta \approx 41.4^\circ$. Tekne, akıntıya karşı kıyıyla yaklaşık $41^\circ$ açı yapacak biçimde yönelmelidir. O zaman yaklaşık 2.65 km/sa hızla karşıya geçer. Bu hız @ex:boat-speed örneğindeki 5 km/sa hızdan yavaştır ama tekne $P$ noktasının karşısına çıkar.
+$\mathbf{h}$ ile kıyı arasındaki, akıntıya karşı ölçülen $\theta$ açısı için $\cos\theta = \tfrac{3}{4}$ olur, yani $\theta \approx 41.4^\circ$. Tekne, akıntıya karşı kıyıyla yaklaşık $41^\circ$ açı yapacak biçimde yönelmelidir. O zaman yaklaşık 2.65 km/sa hızla karşıya geçer. Bu hız @ex:boat-speed örneğindeki 5 km/sa hızdan düşüktür ama tekne $P$ noktasının karşısına çıkar.
 :::
 
 ::: figure fig:river-upstream {fig=s23-river-upstream width=0.6}

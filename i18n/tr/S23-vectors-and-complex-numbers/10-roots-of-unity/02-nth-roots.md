@@ -39,7 +39,7 @@ $0$ sayısının yalnızca bir $n$. dereceden kökü vardır, $0$'ın kendisi, �
 Teorem kısa bir yöntem verir: bir $n$. dereceden kök $z_0$ bulun ve diğerlerini elde etmek için onu $n$. dereceden birim köklerle çarpın (@fig:unity-copy).
 
 ::: figure fig:unity-copy {fig=s23-unity-copy width=0.9}
-(a) Dördüncü dereceden birim kökler. (b) $-16$'nın dördüncü dereceden kökleri, aynı karenin $z_0 = \sqrt{2} + \sqrt{2}\,i$ ile çarpılmasıdır: kare $\frac{\pi}{4}$ kadar döner ve $2$ kat uzar.
+(a) Dördüncü dereceden birim kökler. (b) $-16$'nın dördüncü dereceden kökleri, aynı karenin $z_0 = \sqrt{2} + \sqrt{2}\,i$ ile çarpılmasıdır: kare $\frac{\pi}{4}$ kadar döner ve kenarları $2$ katına çıkar.
 :::
 
 ::: example ex:uni-cube-roots-8i
@@ -63,7 +63,7 @@ $$ \sqrt{2} + \sqrt{2}\,i, \quad -\sqrt{2} + \sqrt{2}\,i, \quad -\sqrt{2} - \sqr
 
 ## a + bi biçiminde karekökler
 
-Karekökler için açı kullanmayan ikinci bir yöntem vardır. $w$'nin açısı bilinen bir açı olmadığında kesin cevaplar verir.
+Karekökler için açı kullanmayan ikinci bir yöntem vardır. $w$'nin açısı bilinen bir açı olmadığında tam cevaplar verir.
 
 ::: example ex:uni-square-root
 $w = 3 + 4i$ sayısının kareköklerini bulun.
@@ -94,7 +94,7 @@ Burada $D = 4 - 4(1 - 2i) = 8i$. $8i$ sayısının bir karekökü $s = 2 + 2i$'d
 :::
 
 ::: pitfall pit:uni-root-sign (Kök işareti)
-Pozitif bir gerçek $\rho$ sayısı için $\sqrt{\rho}$ pozitif karekökü gösterir. Diğer karmaşık sayılar için hiçbir karekök ötekinden daha iyi değildir ve bu kitap onlar için $\sqrt{\phantom{x}}$ işaretini kullanmaz. $\sqrt{a}\,\sqrt{b} = \sqrt{ab}$ kuralı pozitif $a$ ve $b$ için geçerlidir ve genel olarak geçersizdir: $\sqrt{-1} = i$ ile bu kural $i \cdot i = \sqrt{(-1)(-1)} = \sqrt{1} = 1$ verirdi, ama $i \cdot i = -1$.
+Pozitif bir gerçek $\rho$ sayısı için $\sqrt{\rho}$ pozitif karekökü gösterir. Negatif gerçek sayılar için Bölüm 6'daki gibi $\sqrt{-a} = i\sqrt{a}$ yazarız ($a > 0$). Diğer karmaşık sayılar için bu kitap $\sqrt{\phantom{x}}$ işaretini kullanmaz, çünkü iki karekökten birini seçmenin doğal bir yolu yoktur. $\sqrt{a}\,\sqrt{b} = \sqrt{ab}$ kuralı pozitif $a$ ve $b$ için geçerlidir ve genel olarak geçersizdir: $\sqrt{-1} = i$ ile bu kural $i \cdot i = \sqrt{(-1)(-1)} = \sqrt{1} = 1$ verirdi, ama $i \cdot i = -1$.
 :::
 
 ::: check chk:uni-nth-roots

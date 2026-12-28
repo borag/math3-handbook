@@ -39,9 +39,9 @@ Bazı denklemler önce bir adım ister. $|2z - 6i| = 4$ denklemi, @prop:plane-mo
 
 Eşittir işareti bir eşitsizliğe dönüşürse bir bölge elde ederiz:
 
-- $|z - c| < r$ çemberin içidir, yani bir [daire]{.idx};
-- $|z - c| \le r$ dairenin ve kenarındaki çemberin birleşimidir;
-- $|z - c| > r$ çemberin dışıdır.
+- $|z - c| < r$ çemberin iç bölgesidir;
+- $|z - c| \le r$ [daire]{.idx}dir, yani çember ile iç bölgesinin birleşimidir;
+- $|z - c| > r$ çemberin dış bölgesidir.
 
 Gerçek ve sanal kısımlar üzerindeki koşullar yarı düzlemler ve şeritler verir. Örneğin $\operatorname{Re} z > 1$, $x = 1$ düşey doğrusunun sağındaki yarı düzlemdir ve $-1 \le \operatorname{Im} z \le 1$ yatay bir şerittir. Bir resimde bir kenar bölgeye aitse düz çizgiyle, ait değilse kesik çizgiyle çizeriz (@fig:plane-regions).
 

@@ -15,7 +15,7 @@ $a + bi$ karmaşık sayısının $(a, b)$ noktası olduğu bir koordinat sistemi
 ::: lean def:plane-complex-plane
 :::
 
-Gerçek eksenin noktaları $a + 0i = a$ sayılarıdır, bu yüzden gerçek eksen önceki ciltlerdeki sayı doğrusudur. Sanal eksenin noktaları saf sanal sayılar olan $0 + bi = bi$ sayılarıdır. $0$ sayısı orijindir, $1$ sayısı $(1, 0)$ noktasıdır ve $i$ sayısı $(0, 1)$ noktasıdır (@fig:plane-points). Her karmaşık sayı bir noktadır ve her nokta bir karmaşık sayıdır. Bu yüzden $z$ karmaşık sayısının noktası için çoğu zaman “$z$ noktası” deriz.
+Gerçek eksenin noktaları $a + 0i = a$ sayılarıdır, bu yüzden gerçek eksen önceki ciltlerdeki sayı doğrusudur. Sanal eksenin noktaları $0 + bi = bi$ sayılarıdır, yani 0 ve saf sanal sayılardır. $0$ sayısı orijindir, $1$ sayısı $(1, 0)$ noktasıdır ve $i$ sayısı $(0, 1)$ noktasıdır (@fig:plane-points). Her karmaşık sayı bir noktadır ve her nokta bir karmaşık sayıdır. Bu yüzden $z$ karmaşık sayısının noktası için çoğu zaman “$z$ noktası” deriz.
 
 ::: figure fig:plane-points {fig=s23-plane-points width=0.62}
 Karmaşık düzlem. $3 + 2i$ sayısı $(3, 2)$ noktasıdır: gerçek eksen boyunca 3 gidin, sonra 2 yukarı çıkın. $-1$ gerçek sayısı gerçek eksen üzerinde, $3i$ saf sanal sayısı sanal eksen üzerinde yer alır.
@@ -46,7 +46,7 @@ Kontrol edin: bir paralelkenarın köşegenleri birbirini ikiye böler ve gerçe
 $z$'den $w$'ya giden doğru parçasının orta noktası, Bölüm 2'deki yer vektörlerinde olduğu gibi $\frac{z + w}{2}$ sayısıdır.
 
 ::: pitfall pit:plane-product (Çarpım, kısımlar ayrı ayrı çarpılarak hesaplanmaz)
-Karmaşık sayıların toplamları vektörlerin toplamlarıdır. Ama $a + bi$ ile $c + di$ sayılarının çarpımı $(ac, bd)$ noktası değildir. Örneğin $(1 + i)(1 + i) = 2i$ olur, $1 + i$ değil. İki karmaşık sayının çarpımı yenidir: Bölüm 1 ile 3 arasındaki vektörlerin, yine düzlemin bir vektörü olan bir çarpımı yoktur. Çarpmanın noktalara ne yaptığını Kısım 4 ve Bölüm 8 gösterir.
+Karmaşık sayıların toplamları vektörlerin toplamlarıdır. Ama $a + bi$ ile $c + di$ sayılarının çarpımı $(ac, bd)$ noktası değildir. Örneğin $(1 + i)(1 + i) = 2i$ olur, $1 + i$ değil. İki karmaşık sayının çarpımı yenidir: Bölüm 1-3'teki vektörlerin, yine düzlemin bir vektörü olan bir çarpımı yoktur. Çarpmanın noktalara ne yaptığını Kısım 4 ve Bölüm 8 gösterir.
 :::
 
 ::: check chk:plane-points

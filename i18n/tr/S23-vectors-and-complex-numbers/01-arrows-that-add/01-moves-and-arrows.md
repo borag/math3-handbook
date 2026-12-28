@@ -40,9 +40,9 @@ $A$ ve $B$ iki nokta olsun. $\overrightarrow{AB}$ vektörü, $A$'yı $B$'ye göt
 
 Demek ki [[vector>]] düzlemin bir hareketidir ve bir noktadan görüntüsüne giden her yönlü doğru parçası bu hareketin bir resmidir, yani vektörün bir [ok]{.idx}udur. Bir vektörün sonsuz sayıda oku vardır, düzlemin her noktasından bir tane. Vektörleri koyu harflerle adlandırırız: $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$. El yazısında harfin üzerine küçük bir ok, $\vec{v}$, ya da altına bir çizgi koyun.
 
-$A$'yı $A$'ya götüren öteleme hiçbir noktayı yerinden oynatmaz. Bu, $\mathbf{0}$ ile yazılan [[zero-vector>]]dür ve tüm $A$ ve $B$ noktaları için $\overrightarrow{AA} = \overrightarrow{BB} = \mathbf{0}$ olur.
+$A$'yı $A$'ya götüren öteleme hiçbir noktayı yerinden oynatmaz. Bu, $\mathbf{0}$ ile yazılan [[zero-vector>|sıfır vektörüdür]] ve tüm $A$ ve $B$ noktaları için $\overrightarrow{AA} = \overrightarrow{BB} = \mathbf{0}$ olur.
 
-$\mathbf{v}$ vektörünün [uzunluk]{.idx sub="vektörün"} değeri, oklarından herhangi birinin uzunluğudur. 2. bilgiye göre bütün oklarının uzunluğu aynıdır. Bunu $\lVert \mathbf{v} \rVert$ ile yazarız. Sıfır vektörünün uzunluğu $0$'dır, diğer her vektörün uzunluğu pozitiftir.
+$\mathbf{v}$ vektörünün uzunluğu, oklarından herhangi birinin uzunluğudur. 2. bilgiye göre bütün oklarının uzunluğu aynıdır. Bunu $\lVert \mathbf{v} \rVert$ ile yazarız. Sıfır vektöründe [uzunluk]{.idx sub="vektörün"} $0$'dır, diğer her vektörde pozitiftir.
 
 ::: example ex:arrows-on-a-grid
 @fig:arrows-grid içindeki resim bir nokta ızgarası üzerinde dört yönlü doğru parçasını gösteriyor. $A$'dan $B$'ye gitmek için 3 adım sağa ve 2 adım yukarı gidersiniz. $C$'den $D$'ye de aynısı geçerlidir. $A$'yı $B$'ye götüren öteleme her noktayı 3 sağa ve 2 yukarı götürür, yani $C$'yi $D$'ye götürür ve $\overrightarrow{AB} = \overrightarrow{CD}$ olur. İki okun uzunluğu da $\sqrt{3^2 + 2^2} = \sqrt{13}$ adımdır.
@@ -95,7 +95,7 @@ $\mathbf{v}$ vektörü bir ötelemedir. $Q$, $P$'nin bu öteleme altındaki gör
 Bu durumda “$\mathbf{v}$, $P$'yi $Q$'ya götürür” ya da “$\mathbf{v}$'yi $P$'den çizeriz” deriz.
 
 ::: pitfall pit:vector-has-no-place (Vektörün yeri yoktur)
-Bir noktanın yeri vardır ama yönü yoktur. Bir vektörün yönü ve uzunluğu vardır ama yeri yoktur. “$\mathbf{v}$ vektörü nerede?” sorusunun cevabı yoktur. “$\mathbf{v}$, $P$ noktasını nereye götürür?” sorusunun ise tek bir cevabı vardır. @fig:arrows-grid içinde $A$'dan $B$'ye ve $C$'den $D$'ye giden oklar iki farklı yönlü doğru parçasıdır ama tek bir vektördür. $\overrightarrow{AB}$'yi “$A$'da duran ok” diye düşünürseniz onun $C$'de de durduğunu göremezsiniz.
+Bir noktanın yeri vardır ama yönü yoktur. Sıfır vektörü dışında her vektörün bir yönü ve uzunluğu vardır, ama hiçbir vektörün yeri yoktur. “$\mathbf{v}$ vektörü nerede?” sorusunun cevabı yoktur. “$\mathbf{v}$, $P$ noktasını nereye götürür?” sorusunun ise tek bir cevabı vardır. @fig:arrows-grid içinde $A$'dan $B$'ye ve $C$'den $D$'ye giden oklar iki farklı yönlü doğru parçasıdır ama tek bir vektördür. $\overrightarrow{AB}$'yi “$A$'da duran ok” diye düşünürseniz onun $C$'de de durduğunu göremezsiniz.
 :::
 
 ::: check chk:moves-and-arrows

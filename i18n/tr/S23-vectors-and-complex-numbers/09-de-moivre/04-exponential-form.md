@@ -85,6 +85,6 @@ $e^{it}$ noktası birim çember üzerinde $ie^{it}$ hızıyla hareket eder. Hız
 
 ::: check chk:moivre-exp
 1. $-3i$ ve $1 - \sqrt{3}i$ sayılarını üstel biçimde yazın.
-2. $\left(e^{i\pi/12}\right)^{8}$ sayısını kartezyen biçimde hesaplayın.
+2. $\left(e^{i\pi/12}\right)^{8}$ sayısını hesaplayın ve $a + bi$ biçiminde yazın.
 3. $e^{3i\theta} = i$ eşitliğini sağlayan bütün gerçek $\theta$ sayılarını bulun.
 :::

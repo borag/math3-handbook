@@ -81,7 +81,7 @@ $P = (5, 0)$ noktasından $\mathbf{r} = (0, 1) + t(1, 1)$ doğrusuna indirilen d
 :::
 
 ::: exercise exr:line-reflect {level=2}
-Bir $P$ noktasının bir doğruya göre yansıma görüntüsü $P'$, aynı $F$ dikme ayağına sahip ve $\overrightarrow{FP'} = -\overrightarrow{FP}$ olan noktadır. $P = (5, 0)$ noktasının $x - y = -1$ doğrusuna göre yansıma görüntüsünü bulun.
+Bir $P$ noktasının bir doğruya göre simetriği $P'$, aynı $F$ dikme ayağına sahip ve $\overrightarrow{FP'} = -\overrightarrow{FP}$ olan noktadır. $P = (5, 0)$ noktasının $x - y = -1$ doğrusuna göre simetriğini bulun.
 :::
 
 ::: exercise exr:line-two-ships {level=3}

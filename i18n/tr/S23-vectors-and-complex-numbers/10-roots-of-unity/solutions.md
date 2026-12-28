@@ -35,7 +35,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:uni-list
-(a) $\pm 1$ ve $\pm\frac{1}{2} \pm \frac{\sqrt{3}}{2}\,i$. (b) $\pm 1$, $\pm i$ ve $\pm\frac{\sqrt{2}}{2} \pm \frac{\sqrt{2}}{2}\,i$. (c) $1$, $\frac{\sqrt{3}}{2} + \frac{1}{2}\,i$, $\frac{1}{2} + \frac{\sqrt{3}}{2}\,i$ ve $i$; açıları $0^\circ$, $30^\circ$, $60^\circ$, $90^\circ$'dir. Çizimler düzgün bir altıgen, düzgün bir sekizgen ve düzgün bir 12-genin dörtte biridir.
+(a) $\pm 1$ ve $\pm\frac{1}{2} \pm \frac{\sqrt{3}}{2}\,i$. (b) $\pm 1$, $\pm i$ ve $\pm\frac{\sqrt{2}}{2} \pm \frac{\sqrt{2}}{2}\,i$. (c) $1$, $\frac{\sqrt{3}}{2} + \frac{1}{2}\,i$, $\frac{1}{2} + \frac{\sqrt{3}}{2}\,i$ ve $i$; açıları $0^\circ$, $30^\circ$, $60^\circ$, $90^\circ$'dir. Çizimler düzgün bir altıgen, düzgün bir sekizgen ve düzgün bir on ikigenin dörtte biridir.
 :::
 
 ::: solution exr:uni-powers
@@ -114,7 +114,7 @@ $1 - \omega^2 = (1 - \omega)(1 + \omega)$. $|1 + \omega|^2 = (1 + \omega)(1 + \o
 :::
 
 ::: solution exr:uni-golden
-(a) $|1 - \omega^2| = |1 - \omega|\,|1 + \omega|$, bu yüzden köşegenin kenara oranı $|1 + \omega|$'dır. Şimdi şu eşitlik vardır:
+(a) $|1 - \omega^2| = |1 - \omega|\,|1 + \omega|$, bu yüzden köşegenin kenara oranı $|1 + \omega|$'dır. Şimdi şu eşitlik geçerlidir:
 $$ |1 + \omega|^2 = 2 + \omega + \overline{\omega} = 2 + 2\cos 72^\circ = 2 + \frac{\sqrt{5} - 1}{2} = \frac{3 + \sqrt{5}}{2} = \left(\frac{1 + \sqrt{5}}{2}\right)^2. $$
 Böylece $|1 + \omega| = \frac{1 + \sqrt{5}}{2}$.
 
@@ -126,7 +126,7 @@ $n$ sayısını $d$'ye kalanlı bölün: $0 \le r < d$ olmak üzere $n = qd + r$
 :::
 
 ::: solution exr:uni-order-divides
-İpucuyla $\zeta^r = \zeta^n\,(\zeta^d)^{-q} = 1 \cdot 1 = 1$. $0 \le r < d$ olduğundan ve $d$, $1$ veren en küçük $d \ge 1$ kuvveti olduğundan $r = 0$. Yani $d$, $n$'yi böler. $\zeta$ sayısı bir $d$. dereceden birim köktür ve $1 \le m < d$ olan hiçbir daha küçük $\zeta^m$ kuvveti $1$ değildir, bu yüzden $\zeta$ ilkel bir $d$. dereceden birim köktür.
+İpucuyla $\zeta^r = \zeta^n\,(\zeta^d)^{-q} = 1 \cdot 1 = 1$. $0 \le r < d$ olduğundan ve $d$, $\zeta^d = 1$ eşitliğini sağlayan en küçük pozitif tam sayı olduğundan $r = 0$. Yani $d$, $n$'yi böler. $\zeta$ sayısı bir $d$. dereceden birim köktür ve $1 \le m < d$ olan hiçbir daha küçük $\zeta^m$ kuvveti $1$ değildir, bu yüzden $\zeta$ ilkel bir $d$. dereceden birim köktür.
 
 $n = 12$ için: $d = 1$ için $1$; $d = 2$ için $\omega^6 = -1$; $d = 3$ için $\omega^4, \omega^8$; $d = 4$ için $\omega^3, \omega^9$; $d = 6$ için $\omega^2, \omega^{10}$; $d = 12$ için $\omega, \omega^5, \omega^7, \omega^{11}$. Toplam $1 + 1 + 2 + 2 + 2 + 4 = 12$.
 :::

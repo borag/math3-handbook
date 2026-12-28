@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Yunan yazarlara kadar uzanan bir hikâyeye göre Miletoslu Tales, yaklaşık MÖ 600 yılında bir piramidin yüksekliğini gölgesinden ölçtü. Bir çubuğun gölgesinin çubuğun kendisi kadar uzun olduğu saati bekledi ya da @ex:rtt-shadow içindeki gibi iki gölgeyi karşılaştırdı. Tales'in hiçbir metni günümüze ulaşmadı, bu yüzden hikâyeyi yalnızca sonraki yazarlardan biliyoruz [@maor1998; @oconnor1999tl].
+Yunan yazarlara kadar uzanan bir hikâyeye göre Miletli Tales, yaklaşık MÖ 600 yılında bir piramidin yüksekliğini gölgesinden ölçtü. Bir çubuğun gölgesinin çubuğun kendisi kadar uzun olduğu saati bekledi ya da @ex:rtt-shadow içindeki gibi iki gölgeyi karşılaştırdı. Tales'in hiçbir metni günümüze ulaşmadı, bu yüzden hikâyeyi yalnızca sonraki yazarlardan biliyoruz [@maor1998; @oconnor1999tl].
 
 Yunan gökbilimciler sinüsü kullanmadı. MÖ ikinci yüzyılda Hipparkhos ve MS ikinci yüzyılda Batlamyus kiriş tabloları hazırladı: merkezdeki verilen bir açıya karşılık gelen, bir çemberin kirişinin uzunluğu. @exr:rtt-chord ile gösterildiği gibi, $2A$ açısına karşılık gelen kiriş $2r \sin A$ olduğundan, kiriş tablosu başka bir biçimde yazılmış bir sinüs tablosudur. Batlamyus'un Almagest'teki tablosu yarım derecelik adımlarla ilerler [@maor1998; @oconnor1996tr].
 

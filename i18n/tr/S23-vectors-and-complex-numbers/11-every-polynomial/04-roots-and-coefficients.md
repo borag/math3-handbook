@@ -21,9 +21,9 @@ Her katsayı, köklerin çarpımlarının bir toplamıdır ve işaretler sırayl
 ## Genel kural
 
 ::: theorem thm:fta-vieta (Vieta formülleri)
-$p(z) = a_n z^n + a_{n - 1} z^{n - 1} + \dots + a_0$ polinomunda $a_n \ne 0$ olsun ve kökleri, her biri katlılığıyla sayılarak, $z_1, \dots, z_n$ olsun. $k = 1, \dots, n$ için $e_k$, indisleri farklı olan $k$ kökün bütün çarpımlarının toplamı olsun. O zaman şu eşitlik vardır:
+$p(z) = a_n z^n + a_{n - 1} z^{n - 1} + \dots + a_0$ polinomunda $a_n \ne 0$ olsun ve kökleri, her biri katlılığıyla sayılarak, $z_1, \dots, z_n$ olsun. $k = 1, \dots, n$ için $e_k$, indisleri farklı olan $k$ kökün bütün çarpımlarının toplamı olsun. O zaman şu eşitlik geçerlidir:
 $$ e_k = (-1)^k\,\frac{a_{n - k}}{a_n}. $$
-Özel olarak şu eşitlikler vardır:
+Özel olarak şu eşitlikler geçerlidir:
 $$ z_1 + z_2 + \dots + z_n = -\frac{a_{n - 1}}{a_n}, \qquad z_1 z_2 \cdots z_n = (-1)^n\,\frac{a_0}{a_n}. $$ {#eq:fta-vieta}
 :::
 
@@ -47,7 +47,7 @@ $n \ge 2$ için @eq:fta-vieta bağıntısını $z^n - 1$ polinomuna uygulayın. 
 ::: example ex:fta-sum-squares
 $z_1, z_2, z_3$, $z^3 - z + 1$ polinomunun kökleri olsun. $z_1^2 + z_2^2 + z_3^2$ değerini hesaplayın.
 
-Kökler basit sayılar değildir ama onlara ihtiyacımız yok. @eq:fta-cubic gereğince $e_1 = z_1 + z_2 + z_3 = 0$ ve $e_2 = z_1 z_2 + z_1 z_3 + z_2 z_3 = -1$'dir. Şimdi şu eşitlik vardır:
+Kökler basit sayılar değildir ama onlara ihtiyacımız yok. @eq:fta-cubic gereğince $e_1 = z_1 + z_2 + z_3 = 0$ ve $e_2 = z_1 z_2 + z_1 z_3 + z_2 z_3 = -1$'dir. Şimdi şu eşitlik geçerlidir:
 $$ (z_1 + z_2 + z_3)^2 = z_1^2 + z_2^2 + z_3^2 + 2\,e_2, $$
 bu yüzden $z_1^2 + z_2^2 + z_3^2 = e_1^2 - 2e_2 = 0 + 2 = 2$ bulunur. $-1.3247$ ve $0.6624 \pm 0.5623\,i$ yaklaşık kökleriyle kontrol edin: $1.7549 + 2(0.4387 - 0.3162) = 2.0000$.
 :::

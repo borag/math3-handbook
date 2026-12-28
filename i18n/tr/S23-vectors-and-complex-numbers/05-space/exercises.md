@@ -87,7 +87,7 @@ Işık tam yukarıdan dik olarak düşer. $\mathbf{v} = (x, y, z)$ vektörünün
 :::
 
 ::: exercise exr:space-reflect-plane {level=2}
-$P = (1, 1, 3)$ noktasının $2x - y - 2z = 4$ düzlemine göre ayna görüntüsü olan $P'$ noktasını bulun. Yani düzlem $PP'$ doğru parçasına diktir ve $PP'$ doğru parçasının orta noktasından geçer.
+$P = (1, 1, 3)$ noktasının $2x - y - 2z = 4$ düzlemine göre simetriği olan $P'$ noktasını bulun. Yani düzlem $PP'$ doğru parçasına diktir ve $PP'$ doğru parçasının orta noktasından geçer.
 :::
 
 ::: exercise exr:space-cube-diagonals-angle {level=3}

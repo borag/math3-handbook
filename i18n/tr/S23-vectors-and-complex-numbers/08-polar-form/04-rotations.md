@@ -44,7 +44,7 @@ $c = 3 + 2i$ etrafında $\pi/2$ kadar dönme, $z = 5 + 3i$ sayısına uygulanmı
 $z = 5 + 3i$ sayısını $c = 3 + 2i$ etrafında $\pi/2$ kadar döndürün. Burada $u = i$, $z - c = 2 + i$ ve $i(2 + i) = -1 + 2i$ olur. Böylece $z' = 3 + 2i + (-1 + 2i) = 2 + 4i$ bulunur. Kontrol edin: $|z' - c| = |-1 + 2i| = \sqrt{5} = |z - c|$.
 :::
 
-$c$ etrafındaki yarım dönüş ($u = -1$), $z$ sayısını $c - (z - c) = 2c - z$ sayısına gönderir. Bu, $c$ noktasına göre yansımadır ve $c$, $z$ ile $2c - z$ sayılarının orta noktasıdır.
+$c$ etrafındaki yarım dönüş ($u = -1$), $z$ sayısını $c - (z - c) = 2c - z$ sayısına gönderir. Bu, $c$ noktasına göre simetridir ve $c$, $z$ ile $2c - z$ sayılarının orta noktasıdır.
 
 ## Kareler ve eşkenar üçgenler
 

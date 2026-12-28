@@ -33,7 +33,7 @@ $z = 2 + 5i$ olsun. $iz$, $-z$ ve $-iz$ değerlerini hesaplayın ve dört sayıy
 :::
 
 ::: exercise exr:polar-arg-traps {level=2}
-Bu alıştırma, @pit:polar-arg-range uyarısındaki hataları çalıştırır.
+Bu alıştırma, @pit:polar-arg-range uyarısındaki hatalar üzerinedir.
 
 (a) $\arg(-i)$ ve $\arg(-1 - i)$ değerlerini bu kitaba göre ve $[0, 2\pi)$ aralığını kullanan bir kitaba göre verin.
 
@@ -72,7 +72,7 @@ Karmaşık düzlemde $z$ noktalarının kümesini taramayla gösterin.
 
 (a) $\arg z = \pi/3$ (b) $\pi/4 \le \arg z \le 3\pi/4$ ve $1 \le |z| \le 2$ (c) $\arg z > \pi/2$
 
-\(a) şıkkında kümenin neden bütün bir doğru değil de bir ışın olduğunu açıklayın.
+\(a) maddesinde kümenin neden bütün bir doğru değil de bir ışın olduğunu açıklayın.
 :::
 
 ::: exercise exr:polar-arg-sum-rule {level=3}

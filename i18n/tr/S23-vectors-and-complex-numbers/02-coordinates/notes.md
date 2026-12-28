@@ -16,7 +16,7 @@ Vektörlerin bileşenleri, William Rowan Hamilton'ın 1843'teki kuaterniyonları
 
 Bölüm 3, vektörler arasındaki açıları yeni bir çarpımla, yani iç çarpımla hesaplamak için bileşenleri kullanır. Bölüm 5, uzaydaki vektörler için üçüncü bir bileşen ekler. @thm:coord-section teoremindeki bölen nokta formülü uzayda da aynı biçimdedir.
 
-A1 Doğrusal Cebir'de bir vektör, sütun olarak yazılan $n$ sayılık bir listedir ve @prop:coord-rules ile verilen kurallar toplamın ve katın tanımı olur. @prop:coord-parallel ile verilen $u_1 v_2 - u_2 v_1$ sayısı, iki vektörün determinantıdır. Bu sayı, iki vektörün gerdiği paralelkenarın alanını ölçer (@exr:coord-area) ve A1 Doğrusal Cebir bütün bir bölümü onun üzerine kurar.
+A1 Doğrusal Cebir'de bir vektör, sütun olarak yazılan $n$ sayılık bir listedir ve @prop:coord-rules ile verilen kurallar toplamın ve katın tanımı olur. @prop:coord-parallel ile verilen $u_1 v_2 - u_2 v_1$ sayısı, iki vektörün determinantıdır. Bu sayı, iki vektörün oluşturduğu paralelkenarın alanını ölçer (@exr:coord-area) ve A1 Doğrusal Cebir bütün bir bölümü onun üzerine kurar.
 
 Bu kitabın Lean kütüphanesinde, düzlemin bir vektörü bileşenleriyle, iki indisin her biri için bir gerçek sayı veren bir fonksiyondur. O zaman @prop:coord-rules ile verilen kurallar, her bileşenin ayrı ayrı hesaplanmasıyla sağlanır.
 

@@ -39,11 +39,11 @@ $\mathbb{C}$ kümesinde çözün.
 
 (b) $\sqrt{-3} \cdot \sqrt{12}$ ve $\sqrt{(-3) \cdot 12}$ değerlerini hesaplayın.
 
-(c) $\sqrt{a}\sqrt{b} = \sqrt{ab}$ kuralı hangi kısımda tutmuyor? Nedenini tek cümleyle söyleyin.
+(c) $\sqrt{a}\sqrt{b} = \sqrt{ab}$ kuralı hangi maddede geçerli değildir? Nedenini tek cümleyle söyleyin.
 :::
 
 ::: exercise exr:cx-divide {level=2}
-Hesaplayın ve (a) şıkkını çarparak kontrol edin.
+Hesaplayın ve (a) maddesini çarparak kontrol edin.
 
 (a) $\frac{1 + 3i}{1 - i}$ (b) $\frac{4 - 2i}{i}$ (c) $\frac{5}{2 - i}$ (d) $\frac{2 + i}{3 + 4i}$
 :::
@@ -59,7 +59,7 @@ Hangi $t$ gerçek sayıları için $(1 + ti)(2 + i)$ gerçek sayıdır? Hangiler
 :::
 
 ::: exercise exr:cx-quadratics {level=2}
-Çözün ve (c) şıkkını Vieta formülleriyle kontrol edin.
+Çözün ve (c) maddesini Vieta formülleriyle kontrol edin.
 
 (a) $z^2 - 6z + 13 = 0$ (b) $3z^2 - 2z + 1 = 0$ (c) $z^2 + z + 1 = 0$
 :::
@@ -99,7 +99,7 @@ $a$ ve $b$ gerçek sayılar olsun, $b \ne 0$ olsun ve gerçek $x$ ile $y$ için 
 
 (a) $x^2 + y^2 = \sqrt{a^2 + b^2}$ olduğunu gösterin.
 
-(b) $x^2$ ve $y^2$ değerlerini bulun. $a + bi$ sayısının tam olarak iki karekökü olduğunu ve bunların ters işaretli sayılar olduğunu gösterin.
+(b) $x^2$ ve $y^2$ değerlerini bulun. $a + bi$ sayısının tam iki karekökü olduğunu ve bunların toplamının 0 olduğunu gösterin.
 
 (c) Bulduğunuz formülleri $3 + 4i$ için kullanın ve @ex:cx-sqrt-3-4i örneğiyle karşılaştırın.
 :::
@@ -132,7 +132,7 @@ $z^2 = \overline{z}$ koşulunu sağlayan bütün $z$ karmaşık sayılarını bu
 
 ## Konuşalım
 
-1. Bir arkadaşınız şöyle diyor: “$x^2 + 1 = 0$ denkleminin çözümü yoktur.” Başka bir arkadaşınız şöyle diyor: “İki çözümü vardır.” Kim haklı? Her durumda doğru olan bir cümlede anlaşın.
+1. Bir arkadaşınız şöyle diyor: “$x^2 + 1 = 0$ denkleminin çözümü yoktur.” Başka bir arkadaşınız şöyle diyor: “İki çözümü vardır.” Hangisinin dediği doğru? Her durumda doğru olan bir cümlede anlaşın.
 2. Uzun süre birçok matematikçi negatif sayıları da kabul etmedi. Yeni bir sayı türünü neyin kabul edilebilir yaptığını tartışın: işleyen kurallar mı, bir resim mi, yoksa problemlerdeki kullanımlar mı.
 3. Karmaşık sayıları neden kısımlarını ayrı ayrı toplayarak toplayabiliriz de kısımlarını ayrı ayrı bölerek bölemeyiz? Cevabınızda @fig:cx-product-grid içindeki resmi kullanın.
 4. Proje: 1535 yarışması ve Tartaglia ile Cardano arasındaki kavga hakkında daha çok bilgi bulun ve hikâyeyi sınıfa anlatın. Hangi kısımların kesin olduğunu, hangilerinin yalnızca bir taraftan geldiğini söyleyin.

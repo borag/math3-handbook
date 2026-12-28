@@ -28,7 +28,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:plane-reflections
-1. $\overline{z} = -2 - 5i$, $-z = 2 - 5i$, $iz = -2i + 5i^2 = -5 - 2i$ ve sanal eksene göre ayna görüntüsü $-\overline{z} = 2 + 5i$'dir.
+1. $\overline{z} = -2 - 5i$, $-z = 2 - 5i$, $iz = -2i + 5i^2 = -5 - 2i$ ve sanal eksene göre simetriği $-\overline{z} = 2 + 5i$'dir.
 2. Köşeler $0$, $i$, $-1 + i$ ve $-1$ noktalarına gider. Görüntü, karenin 0 etrafında $90^\circ$ döndürülmüş hâlidir.
 3. $2 + i(5 - 2) = 2 + 3i$.
 :::
@@ -68,7 +68,7 @@ $A = 1$, $B = 3 + 2i$ ve $C = -1 + 3i$ olsun. Dördüncü köşe üç noktadan b
 :::
 
 ::: solution exr:plane-regions-draw
-(a) Merkezi $-2i$ ve yarıçapı 2 olan dairenin içi; kenar kesikli çizilir. (b) Merkezi 1 ve yarıçapları 2 ile 3 olan çemberler arasındaki halka; iç çember kesikli, dış çember düz çizilir. (c) $|z| \le 2$ dairesinin sağ yarısı; kenarları düz çizilir ve $-2i$ ile $2i$ arasındaki doğru parçasını da içerir. (d) $y = -1$ ve $y = 1$ doğruları arasındaki yatay şerit; kenarlar kesiklidir.
+(a) Merkezi $-2i$ ve yarıçapı 2 olan çemberin iç bölgesi; kenar kesik çizgiyle çizilir. (b) Merkezi 1 ve yarıçapları 2 ile 3 olan çemberler arasındaki halka; iç çember kesik çizgiyle, dış çember düz çizgiyle çizilir. (c) $|z| \le 2$ dairesinin sağ yarısı; kenarları düz çizgiyle çizilir ve $-2i$ ile $2i$ arasındaki doğru parçasını da içerir. (d) $y = -1$ ve $y = 1$ doğruları arasındaki yatay şerit; kenarlar kesik çizgiyle çizilir.
 :::
 
 ::: solution exr:plane-bisector
@@ -98,7 +98,7 @@ $|z + w|^2$ ve $|z - w|^2$ ifadelerini @thm:plane-triangle teoreminin ispatında
 :::
 
 ::: solution exr:plane-diagonals
-(a) @thm:plane-triangle teoreminin ispatındaki gibi şu eşitlikler vardır:
+(a) @thm:plane-triangle teoreminin ispatındaki gibi şu eşitlikler geçerlidir:
 $$ |z + w|^2 = |z|^2 + |w|^2 + 2\operatorname{Re}(\overline{z}w), \qquad |z - w|^2 = |z|^2 + |w|^2 - 2\operatorname{Re}(\overline{z}w). $$
 İki satırı toplayın.
 
@@ -134,7 +134,7 @@ Burada $m^2 - m = m(m - 1) = \frac{k^2}{(k^2 - 1)^2} > 0$. Yani küme, merkezi $
 ::: solution exr:plane-unit-circle
 (a) $|z| = 1$ ise $z\overline{z} = 1$ ve $z \ne 0$, bu yüzden $\overline{z} = \frac{1}{z}$. $\overline{z} = \frac{1}{z}$ ise $|z|^2 = z\overline{z} = 1$, bu yüzden $|z| = 1$.
 
-(b) $w = \frac{z + 1}{z - 1}$ olsun. (a) şıkkı gereğince şunu buluruz:
+(b) $w = \frac{z + 1}{z - 1}$ olsun. (a) maddesi gereğince şunu buluruz:
 $$ \overline{w} = \frac{\overline{z} + 1}{\overline{z} - 1} = \frac{\frac{1}{z} + 1}{\frac{1}{z} - 1} = \frac{1 + z}{1 - z} = -w. $$
 Bu yüzden $\operatorname{Re} w = \frac{w + \overline{w}}{2} = 0$. Ayrıca $z \ne -1$ olduğundan $w \ne 0$. Yani $w$ saf sanaldır.
 

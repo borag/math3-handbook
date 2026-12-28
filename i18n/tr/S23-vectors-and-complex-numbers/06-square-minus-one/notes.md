@@ -16,7 +16,7 @@ Bombelli'den sonra iki yüzyıl boyunca birçok matematikçi karmaşık sayılar
 
 ## Buradan nereye
 
-Bölüm 7, her $a + bi$ karmaşık sayısını bir düzlemin $(a, b)$ noktası olarak çizer. @prop:cx-conj-rules önermesindeki $z\overline{z} = a^2 + b^2$ gerçek sayısı, 0'dan $z$'ye olan uzaklığın karesi olur ve eşlenik bir yansıma olur. Bölüm 8, çarpmanın düzlemi döndürdüğünü ve uzattığını gösterir. Bölüm 9, $(1 + i)^8$ gibi kuvvetleri De Moivre formülüyle hesaplar, Bölüm 10 ise $z^n = 1$ denklemini çözer. Bölüm 11, her polinom denkleminin bir karmaşık çözümü olduğunu söyler, bu yüzden $\mathbb{C}$'den sonra yeni sayılara gerek kalmaz.
+Bölüm 7, her $a + bi$ karmaşık sayısını bir düzlemin $(a, b)$ noktası olarak çizer. @prop:cx-conj-rules önermesindeki $z\overline{z} = a^2 + b^2$ gerçek sayısı, 0'dan $z$'ye olan uzaklığın karesi olur ve eşlenik bir yansıma olur. Bölüm 8, çarpmanın düzlemi döndürdüğünü ve uzattığını gösterir. Bölüm 9, $(1 + i)^8$ gibi kuvvetleri De Moivre formülüyle hesaplar, Bölüm 10 ise $z^n = 1$ denklemini çözer. Bölüm 11, derecesi en az 1 olan her polinom denkleminin bir karmaşık çözümü olduğunu söyler, bu yüzden $\mathbb{C}$'den sonra yeni sayılara gerek kalmaz.
 
 Bu kitabın Lean kütüphanesinde bir karmaşık sayı, @rem:cx-pairs açıklamasındaki gibi, bir gerçek kısmı ve bir sanal kısmı olan bir gerçek sayı çiftidir ve $i$ sayısı `Complex.I` sayısıdır.
 

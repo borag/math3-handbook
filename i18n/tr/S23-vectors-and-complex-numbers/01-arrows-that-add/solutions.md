@@ -48,7 +48,7 @@ reviewed_by: ""
 ::: solution exr:vector-or-point
 (a) Bir nokta. (b) Bir vektör: yürüyüşün bir uzunluğu ve yönü vardır ve herhangi bir yerden başlayabilir. (c) Bir sayı. (d) Bir vektör. (e) Bir nokta. (f) Bir vektör. (g) Bir nokta. (h) Bir vektör.
 
-Kontrol eden kişi (b) ve (h) için gerekçeye bakar: bir hareket nereden başladığını söylemez.
+(b) ve (h) için gerekçe önemlidir: bir hareket nereden başladığını söylemez.
 :::
 
 ::: solution exr:simplify-sums
@@ -124,7 +124,7 @@ $\overrightarrow{MN}$'yi iki kez yazın: bir kez $M$, $A$, $B$, $N$ boyunca, bir
 :::
 
 ::: solution exr:three-forces
-Kuvvetlere 3 N, 4 N ve 5 N olmak üzere $\mathbf{f}_1$, $\mathbf{f}_2$, $\mathbf{f}_3$ deyin. Bunları bir $A$ noktasından uç uca çizin: $\mathbf{f}_1 = \overrightarrow{AB}$, $\mathbf{f}_2 = \overrightarrow{BC}$, $\mathbf{f}_3 = \overrightarrow{CD}$. Toplam $\overrightarrow{AD} = \mathbf{0}$ olur, yani $D = A$ ve $ABC$ kenarları 3, 4 ve 5 olan bir üçgendir. $3^2 + 4^2 = 5^2$ olduğu için Pisagor bağıntısının karşıtı $B$'de bir dik açı verir. $\mathbf{f}_1$ ile $\mathbf{f}_2$ arasındaki açı, bu vektörler tek bir noktadan çizildiğinde, $180^\circ$ eksi üçgenin $ABC$ açısıdır, dolayısıyla o da $90^\circ$'dir. Kontrol eden kişi bu son adıma bakar: üçgenin $B$'deki açısı $\overrightarrow{BA} = -\mathbf{f}_1$ ile $\overrightarrow{BC} = \mathbf{f}_2$ arasındadır.
+Kuvvetlere 3 N, 4 N ve 5 N olmak üzere $\mathbf{f}_1$, $\mathbf{f}_2$, $\mathbf{f}_3$ deyin. Bunları bir $A$ noktasından uç uca çizin: $\mathbf{f}_1 = \overrightarrow{AB}$, $\mathbf{f}_2 = \overrightarrow{BC}$, $\mathbf{f}_3 = \overrightarrow{CD}$. Toplam $\overrightarrow{AD} = \mathbf{0}$ olur, yani $D = A$ ve $ABC$ kenarları 3, 4 ve 5 olan bir üçgendir. $3^2 + 4^2 = 5^2$ olduğu için Pisagor bağıntısının karşıtı $B$'de bir dik açı verir. $\mathbf{f}_1$ ile $\mathbf{f}_2$ arasındaki açı, bu vektörler tek bir noktadan çizildiğinde, $180^\circ$ eksi üçgenin $ABC$ açısıdır, dolayısıyla o da $90^\circ$'dir. Bu son adımı unutmayın: üçgenin $B$'deki açısı $\overrightarrow{BA} = -\mathbf{f}_1$ ile $\overrightarrow{BC} = \mathbf{f}_2$ arasındadır.
 :::
 
 ::: hint exr:polygon-sum

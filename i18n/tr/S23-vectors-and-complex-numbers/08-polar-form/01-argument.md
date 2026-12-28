@@ -31,7 +31,7 @@ $z = -1 + \sqrt{3}\,i$ sayısının üç argümanı. (a) $2\pi/3$ kadar dönüş
 Her $z$ için tek bir sayı elde etmek üzere bir argüman seçeriz.
 
 ::: definition def:polar-principal-argument (Esas argüman)
-$z \ne 0$ olsun. $z$'nin $\arg z$ ile gösterilen **esas argüman**ı, $z$'nin $-\pi < \theta \le \pi$ koşulunu sağlayan $\theta$ argümanıdır.
+$z \ne 0$ olsun. $z$'nin $\arg z$ ile gösterilen **esas argüman**ı, $z$'nin $-\pi < \theta \le \pi$ koşulunu sağlayan $\theta$ argümanıdır. Bazı kitaplar esas argümanı $[0, 2\pi)$ aralığında seçer. O kitaplarda $-i$ sayısının esas argümanı $\frac{3\pi}{2}$ olur, burada ise $-\frac{\pi}{2}$'dir.
 :::
 
 ::: lean def:polar-principal-argument
@@ -54,7 +54,7 @@ $\pm 2 \pm 2i$ sayılarının esas argümanları. Gerçek eksenin üstünde pozi
 $a \ne 0$ olan $z = a + bi$ için bir $\theta$ argümanı $\tan\theta = \sin\theta / \cos\theta = b/a$ koşulunu sağlar. Arktanjant, bu tanjanta sahip ve $-\pi/2$ ile $\pi/2$ arasında kalan bir açı verir. Bu açı, yalnızca $z$ sanal eksenin sağında olduğunda doğru açıdır.
 
 ::: proposition prop:polar-arg-formula (Arktanjanttan esas argüman)
-$z = a + bi$ ve $z \ne 0$ olsun. O zaman şu eşitlik vardır:
+$z = a + bi$ ve $z \ne 0$ olsun. O zaman şu eşitlik geçerlidir:
 $$ \arg z = \begin{cases} \arctan(b/a) & \text{eğer } a > 0, \\ \arctan(b/a) + \pi & \text{eğer } a < 0 \text{ ve } b \ge 0, \\ \arctan(b/a) - \pi & \text{eğer } a < 0 \text{ ve } b < 0, \\ \pi/2 & \text{eğer } a = 0 \text{ ve } b > 0, \\ -\pi/2 & \text{eğer } a = 0 \text{ ve } b < 0. \end{cases} $$ {#eq:polar-arg-formula}
 :::
 
@@ -64,7 +64,7 @@ $$ \arg z = \begin{cases} \arctan(b/a) & \text{eğer } a > 0, \\ \arctan(b/a) + 
 İspatın planı: önce $a > 0$ durumunu $1 + \tan^2\theta = 1/\cos^2\theta$ özdeşliğiyle gösterin. Sonra $a < 0$ durumunu, sağda kalan $-z$ sayısından elde edin.
 
 ::: proof
-$a > 0$ ve $\theta = \arctan(b/a)$ olsun. O zaman $-\pi/2 < \theta < \pi/2$ olur, yani $\cos\theta > 0$ olur ve şu eşitlik vardır:
+$a > 0$ ve $\theta = \arctan(b/a)$ olsun. O zaman $-\pi/2 < \theta < \pi/2$ olur, yani $\cos\theta > 0$ olur ve şu eşitlik geçerlidir:
 $$ \cos\theta = \frac{1}{\sqrt{1 + \tan^2\theta}} = \frac{1}{\sqrt{1 + b^2/a^2}} = \frac{a}{\sqrt{a^2 + b^2}} = \frac{a}{|z|}. $$
 Ayrıca $\sin\theta = \tan\theta\cos\theta = (b/a)(a/|z|) = b/|z|$. Demek ki $\theta$, $z$'nin bir argümanıdır ve $(-\pi, \pi]$ içindedir.
 

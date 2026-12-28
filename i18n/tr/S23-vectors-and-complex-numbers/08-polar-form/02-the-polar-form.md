@@ -16,14 +16,14 @@ $$ z = r(\cos\theta + i\sin\theta) $$ {#eq:polar-form}
 ::: lean def:polar-form
 :::
 
-$r$ ve $\theta$ sayıları, $z$ noktasının kutupsal koordinatlarıdır. Kutupsal biçimde $r$ çarpanı pozitiftir ve kosinüste ve sinüste aynı $\theta$ açısı görünür. Her $z \ne 0$ sayısının birçok kutupsal biçimi vardır, her argüman için bir tane. $\theta = \arg z$ aldığımızda bunlardan birini elde ederiz ve ona esas argümanlı kutupsal biçim deriz. $0$ sayısının argümanı olmadığı için kutupsal biçimi yoktur.
+$\cos\theta + i\sin\theta$ yerine kısaca $\operatorname{cis}\theta$ da yazılır. $r$ ve $\theta$ sayıları, $z$ noktasının kutupsal koordinatlarıdır. Kutupsal biçimde $r$ çarpanı pozitiftir ve kosinüste ve sinüste aynı $\theta$ açısı görünür. Her $z \ne 0$ sayısının birçok kutupsal biçimi vardır, her argüman için bir tane. $\theta = \arg z$ aldığımızda bunlardan birini elde ederiz ve ona esas argümanlı kutupsal biçim deriz. $0$ sayısının argümanı olmadığı için kutupsal biçimi yoktur.
 
 ## Bir biçimden ötekine
 
 Kutupsal biçimden $a + bi$ biçimine geçmek için $a = r\cos\theta$ ve $b = r\sin\theta$ hesaplayın. $a + bi$ biçiminden kutupsal biçime geçmek için $r = \sqrt{a^2 + b^2}$ hesaplayın; argümanı da bölgeden ve @eq:polar-arg-formula eşitliğinden bulun.
 
 ::: example ex:polar-convert
-$z = -\sqrt{3} + i$ sayısını kutupsal biçimde yazın. Modül $r = \sqrt{3 + 1} = 2$ olur. Sayı ikinci bölgededir, $a < 0$ ve $b > 0$. Böylece $\arg z = \arctan(-1/\sqrt{3}) + \pi = -\pi/6 + \pi = 5\pi/6$ olur (@fig:polar-form-convert). Dolayısıyla şu eşitlik vardır:
+$z = -\sqrt{3} + i$ sayısını kutupsal biçimde yazın. Modül $r = \sqrt{3 + 1} = 2$ olur. Sayı ikinci bölgededir, $a < 0$ ve $b > 0$. Böylece $\arg z = \arctan(-1/\sqrt{3}) + \pi = -\pi/6 + \pi = 5\pi/6$ olur (@fig:polar-form-convert). Dolayısıyla şu eşitlik geçerlidir:
 $$ -\sqrt{3} + i = 2\left(\cos\frac{5\pi}{6} + i\sin\frac{5\pi}{6}\right). $$
 
 Ters yönde: $4\left(\cos\left(-\frac{2\pi}{3}\right) + i\sin\left(-\frac{2\pi}{3}\right)\right) = 4\left(-\frac{1}{2} - \frac{\sqrt{3}}{2}\,i\right) = -2 - 2\sqrt{3}\,i$.
@@ -33,7 +33,7 @@ Ters yönde: $4\left(\cos\left(-\frac{2\pi}{3}\right) + i\sin\left(-\frac{2\pi}{
 $z = -\sqrt{3} + i$ sayısı. Dik kenarları $\sqrt{3}$ ve $1$ olan dik üçgen, negatif gerçek eksenle $\pi/6$ açısını verir. Bu yüzden $\arg z = \pi - \pi/6 = 5\pi/6$ olur. Modül $r = 2$'dir.
 :::
 
-$\pi/6$, $\pi/4$ ve $\pi/3$ açıları ile bunların katları için sinüs ve kosinüs değerleri kesin olarak bilinir. Diğer sayılar için bir hesap makinesi ondalık değerler verir: $3 + 4i = 5(\cos\theta + i\sin\theta)$ ve $\theta = \arctan(4/3) \approx 0.927$.
+$\pi/6$, $\pi/4$ ve $\pi/3$ açıları ile bunların katları için sinüs ve kosinüs değerleri tam olarak bilinir. Diğer sayılar için bir hesap makinesi ondalık değerler verir: $3 + 4i = 5(\cos\theta + i\sin\theta)$ ve $\theta = \arctan(4/3) \approx 0.927$.
 
 ## İki kutupsal biçim ne zaman eşittir?
 
@@ -62,9 +62,9 @@ $-2\left(\cos\frac{\pi}{6} + i\sin\frac{\pi}{6}\right)$ ifadesinin çarpanı neg
 $3\left(\cos\frac{\pi}{5} - i\sin\frac{\pi}{5}\right)$ ifadesinde bir eksi işareti vardır. Bu ifade $3\left(\cos\left(-\frac{\pi}{5}\right) + i\sin\left(-\frac{\pi}{5}\right)\right)$ olur.
 :::
 
-İkinci örnek bir eşleniktir. $z = r(\cos\theta + i\sin\theta)$ ise şu eşitlik vardır:
+İkinci örnek bir eşleniktir. $z = r(\cos\theta + i\sin\theta)$ ise şu eşitlik geçerlidir:
 $$ \overline{z} = r(\cos\theta - i\sin\theta) = r\big(\cos(-\theta) + i\sin(-\theta)\big). $$ {#eq:polar-conjugate}
-Gerçek eksene göre yansıma modülü korur ve argümanın işaretini değiştirir; Bölüm 7'de de böyleydi. Aynı biçimde $-z = r\big(\cos(\theta + \pi) + i\sin(\theta + \pi)\big)$ olur: ters işaretli sayı, $z$'nin yarım dönüşüdür.
+Gerçek eksene göre yansıma modülü korur ve argümanın işaretini değiştirir; Bölüm 7'de de böyleydi. Aynı biçimde $-z = r\big(\cos(\theta + \pi) + i\sin(\theta + \pi)\big)$ olur: $-z$ sayısı, $z$'nin 0 etrafında yarım dönüş altındaki görüntüsüdür.
 
 Esas argümanlar için, negatif gerçek sayı olmayan her $z$ için $\arg \overline{z} = -\arg z$ olur. Negatif bir gerçek sayı olan $z$ için $\overline{z} = z$ olur ve $\arg \overline{z} = \pi$ olur, $-\pi$ olmaz.
 

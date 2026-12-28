@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun son iki yılındaki öğrenciler içindir. S19'daki trigonometriyi ve S20'deki dizileri ve tümevarımı bildiğinizi varsayar. S24 Önkalkülüs kitabına ve doğrusal cebir, geometri ve analiz alanındaki ilk üniversite derslerine hazırlar. Öğrenciler metni kendi başlarına okur. İspatlar eksiksizdir ve alıştırmalar doğrudan kullanımdan zor problemlere kadar gider.
+Bu kitap 11 ve 12. sınıf öğrencileri içindir. Bir ders programını adım adım izlemez; ileri düzey ve üniversiteye hazırlık için okulun ötesine geçer. S19'daki trigonometriyi ve S20'deki dizileri ve tümevarımı bildiğinizi varsayar. S24 Önkalkülüs kitabına ve doğrusal cebir, geometri ve analiz alanındaki ilk üniversite derslerine hazırlar. Öğrenciler metni kendi başlarına okur. İspatlar eksiksizdir ve alıştırmalar doğrudan kullanımdan zor problemlere kadar gider.
 
 ## Kitap ne öğretiyor
 
 Kitap iki fikir kurar. Vektör, büyüklüğü ve yönü olan bir niceliktir ve okları uç uca koyarak toplanır. Karmaşık sayı, düzlemin bir noktasıdır. Vektör gibi toplanır, ayrıca çarpılır. Bölüm 1-5, vektörleri düzlemin hareketlerinden kurar, sonra onlara bileşenleri, iç çarpımı, doğruların ve düzlemlerin denklemlerini verir. Bölüm 6-11, karmaşık sayıları $i^2 = -1$ denkleminden kurar, onları düzleme yerleştirir ve bir çarpımın döndürüp uzattığını gösterir. De Moivre formülü ve birim kökler bu resimden çıkar.
 
-İki sonuç en çok yükü taşır. Birincisi, Bölüm 3'teki $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert \cos\theta$ formülüdür. Bileşenlerin cebirini uzunlukların ve açıların geometrisine bağlar ve kitap bunu kosinüs teoreminden ispatlar. İkincisi, Bölüm 8'deki kuraldır: modüller çarpılır, argümanlar toplanır. Kitap bunu S19'daki toplam formüllerinden ispatlar. Bölüm 11, cebirin temel teoremini verir ve dolanım argümanını resimlerle gösterir. Tam ispatı, sonraki ciltlerin ispatladığı, sürekli fonksiyonlarla ilgili bilgileri gerektirir ve metin bunların nerede devreye girdiğini söyler.
+İki sonuç en çok yükü taşır. Birincisi, Bölüm 3'teki $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert \cos\theta$ formülüdür. Bileşenlerin cebirini uzunlukların ve açıların geometrisine bağlar ve kitap bunu kosinüs teoreminden ispatlar. İkincisi, Bölüm 8'deki kuraldır: modüller çarpılır, argümanlar toplanır. Kitap bunu S19'daki toplam formüllerinden ispatlar. Bölüm 11, cebirin temel teoremini verir ve dolanım sayısıyla yapılan ispatı resimlerle gösterir. Tam ispatı, sonraki ciltlerin ispatladığı, sürekli fonksiyonlarla ilgili bilgileri gerektirir ve metin bunların nerede devreye girdiğini söyler.
 
 ## Dört sık güçlük
 

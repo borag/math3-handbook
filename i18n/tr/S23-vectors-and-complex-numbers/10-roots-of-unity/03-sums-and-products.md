@@ -13,12 +13,12 @@ Beş tane beşinci dereceden birim kökü $0$'dan çıkan oklar olarak çizin ve
 :::
 
 ::: theorem thm:uni-sum-zero (Birim kökler toplamda sıfır eder)
-$n \ge 2$ olsun ve $\omega$ sayısı @eq:uni-omega eşitliğindeki gibi olsun. O zaman şu eşitlik vardır:
+$n \ge 2$ olsun ve $\omega$ sayısı @eq:uni-omega eşitliğindeki gibi olsun. O zaman şu eşitlik geçerlidir:
 $$ 1 + \omega + \omega^2 + \dots + \omega^{n - 1} = 0. $$ {#eq:uni-sum-zero}
 :::
 
 ::: proof
-Toplama $S$ diyelim ve onu $\omega$ ile çarpalım:
+Bu toplam $S$ olsun. Onu $\omega$ ile çarpalım:
 $$ \omega S = \omega + \omega^2 + \dots + \omega^{n - 1} + \omega^n = \omega + \omega^2 + \dots + \omega^{n - 1} + 1 = S, $$
 çünkü $\omega^n = 1$. Demek ki $(\omega - 1)\,S = 0$. $\omega$'nın açısı $\frac{2\pi}{n}$'dir ve $n \ge 2$ için bu açı $0$'dan büyük ve $2\pi$'den küçüktür. Bu yüzden $\omega \ne 1$. İki karmaşık sayının çarpımı yalnızca biri $0$ ise $0$ olur, çünkü $|uv| = |u|\,|v|$. Böylece $S = 0$.
 :::
@@ -35,8 +35,8 @@ $n = 3$ için birincisi $1 - \frac{1}{2} - \frac{1}{2} = 0$ olur.
 Aynı ispat, $\omega$'nın sabit adımlı kuvvetlerinin toplamları için de işler.
 
 ::: proposition prop:uni-power-sums (Kuvvetlerin toplamları)
-$n \ge 1$ olsun ve $m$ bir tam sayı olsun. O zaman şu eşitlik vardır:
-$$ 1 + \omega^m + \omega^{2m} + \dots + \omega^{(n - 1)m} = \begin{cases} n & \text{eğer } n \text{ şunu bölüyorsa: } m, \\ 0 & \text{aksi hâlde.} \end{cases} $$
+$n \ge 1$ olsun ve $m$ bir tam sayı olsun. O zaman şu eşitlik geçerlidir; $n \mid m$, “$n$, $m$'yi böler” demektir:
+$$ 1 + \omega^m + \omega^{2m} + \dots + \omega^{(n - 1)m} = \begin{cases} n & \text{eğer } n \text{ | } m, \\ 0 & \text{aksi hâlde.} \end{cases} $$
 :::
 
 ::: proof
@@ -47,7 +47,7 @@ $\zeta = \omega^m$ diyelim. $n$, $m$'yi bölüyorsa @prop:uni-powers gereğince 
 :::
 
 ::: example ex:uni-cos72
-$\cos 72^\circ$ değerini kesin olarak hesaplayın.
+$\cos 72^\circ$ değerinin tam değerini hesaplayın.
 
 $n = 5$ alın, yani $\omega = \cos 72^\circ + i\sin 72^\circ$ olsun. Her kökü eşleniğiyle eşleştirin ($\overline{\omega} = \omega^4$ ve $\overline{\omega^2} = \omega^3$) ve şunları tanımlayın:
 $$ a = \omega + \omega^4 = 2\cos 72^\circ, \qquad b = \omega^2 + \omega^3 = 2\cos 144^\circ. $$
@@ -81,7 +81,7 @@ $n = 4$ için: $1 \cdot i \cdot (-1) \cdot (-i) = i^2 = -1 = (-1)^3$. İkinci bi
 Dördüncü dereceden birim kökler $1, i, -1, -i$'dir. $i$'nin kuvvetleri $i, -1, -i, 1$'dir: dördü de. $-1$'in kuvvetleri ise yalnızca $-1$ ve $1$'dir. Demek ki bazı birim kökler, diğerlerinin hepsini kuvvet olarak verir, bazıları vermez.
 
 ::: definition def:uni-primitive (İlkel birim kök)
-$n \ge 1$ olsun ve $\zeta$ bir $n$. dereceden birim kök olsun. $m = 1, 2, \dots, n - 1$ için $\zeta^m \ne 1$ ise $\zeta$'ya **ilkel** denir. Yani $n$, $\zeta$'nın $1$ veren en küçük pozitif kuvvetidir.
+$n \ge 1$ olsun ve $\zeta$ bir $n$. dereceden birim kök olsun. $m = 1, 2, \dots, n - 1$ için $\zeta^m \ne 1$ ise $\zeta$'ya **ilkel** denir. Yani $n$, $\zeta^n = 1$ eşitliğini sağlayan en küçük pozitif tam sayıdır.
 :::
 
 ::: lean def:uni-primitive

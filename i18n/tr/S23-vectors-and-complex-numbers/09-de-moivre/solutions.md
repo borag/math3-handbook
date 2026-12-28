@@ -116,9 +116,9 @@ $z = e^{i\theta}$ olsun. Binom teoremi ve @thm:moivre-formula gereğince $(1 + z
 ::: solution exr:moivre-chebyshev
 (a) $z = \cos\theta + i\sin\theta$ olsun. O zaman $(z + z^{-1})(z^n + z^{-n}) = (z^{n + 1} + z^{-(n + 1)}) + (z^{n - 1} + z^{-(n - 1)})$. @prop:moivre-z-plus-inverse gereğince bu, $2\cos\theta \cdot 2\cos n\theta = 2\cos(n + 1)\theta + 2\cos(n - 1)\theta$ demektir.
 
-(b) İddia $n = 0$ ve $n = 1$ için doğrudur. $n - 1$ ve $n$ için doğru olsun ve $x = \cos\theta$ alalım. (a) şıkkı gereğince $\cos(n + 1)\theta = 2x\cos n\theta - \cos(n - 1)\theta = 2xT_n(x) - T_{n - 1}(x) = T_{n + 1}(x)$.
+(b) İddia $n = 0$ ve $n = 1$ için doğrudur. $n - 1$ ve $n$ için doğru olsun ve $x = \cos\theta$ alalım. (a) maddesi gereğince $\cos(n + 1)\theta = 2x\cos n\theta - \cos(n - 1)\theta = 2xT_n(x) - T_{n - 1}(x) = T_{n + 1}(x)$.
 
-(c) $T_2 = 2x^2 - 1$, $T_3 = 4x^3 - 3x$ ve $T_4 = 2x(4x^3 - 3x) - (2x^2 - 1) = 8x^4 - 8x^2 + 1$, @ex:moivre-cos4 örneğindeki gibi. $2xT_n$ terimi baş katsayıyı iki katına çıkarır ve $T_{n - 1}$ daha düşük derecelidir. Böylece $T_n$'nin baş katsayısı $2^{n - 1}$'dir. Bunlar Chebyshev polinomlarıdır.
+(c) $T_2 = 2x^2 - 1$, $T_3 = 4x^3 - 3x$ ve $T_4 = 2x(4x^3 - 3x) - (2x^2 - 1) = 8x^4 - 8x^2 + 1$, @ex:moivre-cos4 örneğindeki gibi. $2xT_n$ terimi baş katsayıyı iki katına çıkarır ve $T_{n - 1}$ daha düşük derecelidir. Böylece $T_n$'nin baş katsayısı $2^{n - 1}$'dir. Bunlar Chebyshev (Çebişev) polinomlarıdır.
 :::
 
 ::: hint exr:moivre-cos-squares

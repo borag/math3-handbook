@@ -12,7 +12,7 @@ Bir tekne bir nehrin kıyısındaki $P$ noktasından ayrılır ve saatte 4 km h�
 Tekne bir saatte karşıya 4 km gider ve nehir onu akıntı yönünde 3 km sürükler. İki hareket birlikte onu $P$'den $Q$'ya götürür: uzunluğu 5 olan tek bir ok.
 :::
 
-Demek ki iki ok toplanıp üçüncü bir ok verebilir ve toplamın uzunluğu, uzunlukların toplamı değildir. Bu bölüm bu düşünceyi kesin hâle getiriyor. Bir tekne kaptanının her gün sorduğu bir soruyu da cevaplıyor: tekne $P$'nin tam karşısına varsın diye hangi yöne doğru gitmelidir? Cevabı @sec:combinations kısmında bulacaksınız.
+Demek ki iki ok toplanıp üçüncü bir ok verebilir ve toplamın uzunluğu, uzunlukların toplamı değildir. Bu bölüm bu düşünceyi netleştiriyor. Bir tekne kaptanının her gün sorduğu bir soruyu da cevaplıyor: tekne $P$'nin tam karşısına varsın diye hangi yöne doğru gitmelidir? Cevabı @sec:combinations kısmında bulacaksınız.
 
 Bu türden bir ok bir vektördür. Vektörler hareketleri, kuvvetleri ve hızları anlatır ve çizebileceğiniz bir kuralla toplanır. Bu bölümde yalnızca çizimlerle çalışıyoruz; Bölüm 2'de aynı vektörler koordinat kazanacak.
 
@@ -31,5 +31,5 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 Önceki ciltlerden düzlemin ötelemelerini, paralelkenarı ve köşegenlerini, benzer üçgenleri ve Pisagor bağıntısını bilmeniz gerekir. Bölüm her bilgiyi kullandığı yerde yeniden hatırlatır.
 
 ::: note {for=teachers}
-Bölüm, vektörleri koordinatlardan önce düzlemin hareketleri (ötelemeler) olarak kurar; böylece bir vektörün yönü ve uzunluğu olur ama yeri olmaz. Bu aşamada en sık görülen hata, bir vektörü sabit bir konumu olan bir nokta gibi görmektir; @pit:vector-has-no-place ve @exr:vector-or-point bu hatayı ele alır ve Bölüm 2 yer vektörleriyle ona yeniden döner. İkinci sık hata, okların yerine uzunlukları toplamaktır (@pit:sum-of-lengths). İspatlar, geometri ciltlerindeki paralelkenar ve benzer üçgen bilgilerini kullanır; sınıf, bütün noktaların tek bir doğru üzerinde olduğu durumları kısa bir tartışma olarak ele alabilir. Kısım 1 ve 2 birer derse sığar; üçgenin kenarortaylarının yer aldığı Kısım 4, vektörlerin bir geometri teoremini ispatladığı ilk yerdir ve tam bir ders hak eder.
+Bölüm, vektörleri koordinatlardan önce düzlemin hareketleri (ötelemeler) olarak kurar; böylece bir vektörün uzunluğu ve (sıfır vektörü değilse) yönü olur ama yeri olmaz. Bu aşamada en sık görülen hata, bir vektörü sabit bir konumu olan bir nokta gibi görmektir; @pit:vector-has-no-place ve @exr:vector-or-point bu hatayı ele alır ve Bölüm 2 yer vektörleriyle ona yeniden döner. İkinci sık hata, okların yerine uzunlukları toplamaktır (@pit:sum-of-lengths). İspatlar, geometri ciltlerindeki paralelkenar ve benzer üçgen bilgilerini kullanır; sınıf, bütün noktaların tek bir doğru üzerinde olduğu durumları kısa bir tartışma olarak ele alabilir. Kısım 1 ve 2 birer derse sığar; üçgenin kenarortaylarının yer aldığı Kısım 4, vektörlerin bir geometri teoremini ispatladığı ilk yerdir ve tam bir ders hak eder.
 :::

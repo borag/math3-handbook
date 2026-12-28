@@ -102,7 +102,7 @@ $\mathbf{w} = (7, 0)$ vektörü, $\mathbf{u} = (1, 2)$ ve $\mathbf{v} = (3, -1)$
 @ex:coord-decompose örneğindeki denklem çifti [[linear-system>|iki doğrusal denklemden oluşan bir sistemdir]]. A1 Doğrusal Cebir'de aynı soru, daha çok vektör ve daha çok bileşenle, yok etme yöntemine götürür.
 
 ::: pitfall pit:coord-order (Bileşenlerin sırası)
-$(4, 3)$ vektörü $(3, 4)$ vektörü değildir. Birinci bileşen her zaman $x$ ekseni boyunca $\mathbf{e}_1$ ile, ikinci bileşen $\mathbf{e}_2$ ile gider. Bir okun adımlarını bu sırayla okuyun: önce sağa ya da sola, sonra yukarı ya da aşağı.
+$(4, 3)$ vektörü $(3, 4)$ vektörü değildir. Birinci bileşen her zaman $\mathbf{e}_1$'in, ikinci bileşen $\mathbf{e}_2$'nin katsayısıdır. Bir okun adımlarını bu sırayla okuyun: önce sağa ya da sola, sonra yukarı ya da aşağı.
 :::
 
 ::: check chk:coord-components

@@ -62,7 +62,7 @@ $\mathbf{d}$ ve $\mathbf{e}$ paralelse, @thm:lines-meet-plane teoreminin (b) mad
 
 Yukarıdaki kutu, teoremi Lean ispat yardımcısının ifade ettiği biçimde gösterir.
 
-@fig:space-skew üç durumu bir küpün ayrıtlarıyla gösteriyor. Uzayda aykırı doğrular olağan durumdur. Rastgele iki doğru seçerseniz neredeyse her zaman aykırı olurlar.
+@fig:space-skew üç durumu bir küpün ayrıtlarıyla gösteriyor. Uzayda aykırı doğrular en sık görülen durumdur. Rastgele iki doğru seçerseniz neredeyse her zaman aykırı olurlar.
 
 ::: figure fig:space-skew {fig=s23-space-skew width=0.95}
 Bir küpün bir ayrıtı boyunca uzanan $\ell$ doğrusu ve başka bir ayrıt boyunca uzanan ikinci bir $m$ doğrusu. (a) $m$, $\ell$ ile bir köşede kesişir. (b) $m$, $\ell$'ye paraleldir. (c) $m$, $\ell$'ye paralel değildir ve onu kesmez: doğrular aykırıdır.

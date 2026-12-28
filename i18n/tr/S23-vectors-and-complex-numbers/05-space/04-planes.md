@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir inşaatçı, masa yüzeyinin düz olup olmadığını çekül ile kontrol eder. Çekülün ipi yüzeye dik olduğunda yüzey düzdür. Bu, Bölüm 4, Kısım 2'deki fikrin bir boyut yukarısıdır. Orada bir nokta ve bir normal vektör, düzlemde bir doğruyu belirliyordu. Burada bir nokta ve bir normal vektör, uzayda bir düzlemi belirler.
+Bir inşaatçı, masa yüzeyinin yatay olup olmadığını çekül ile kontrol eder. Çekülün ipi yüzeye dik olduğunda yüzey yataydır. Bu, Bölüm 4, Kısım 2'deki fikrin bir boyut yukarısıdır. Orada bir nokta ve bir normal vektör, düzlemde bir doğruyu belirliyordu. Burada bir nokta ve bir normal vektör, uzayda bir düzlemi belirler.
 
 ## Düzlemin denklemi
 
-Geometriden bir bilgiyi alıyoruz. $A$ bir nokta, $\mathbf{n}$ de sıfırdan farklı bir vektör olsun. $\overrightarrow{AP}$ vektörü $\mathbf{n}$'ye dik olan $P$ noktaları, $A$ ile birlikte bir [[plane>]] oluşturur: $A$'dan geçen ve $\mathbf{n}$'ye dik olan düzlem. $\mathbf{n}$'ye düzlemin bir [[normal-vector>]] denir. $A$'dan geçen ve $\mathbf{n}$ boyunca uzanan bir çekül, düzlemin $A$'dan geçen her doğrusuna diktir.
+Geometriden bir bilgiyi alıyoruz. $A$ bir nokta, $\mathbf{n}$ de sıfırdan farklı bir vektör olsun. $\overrightarrow{AP}$ vektörü $\mathbf{n}$'ye dik olan $P$ noktaları, $A$ ile birlikte bir [[plane>]] oluşturur: $A$'dan geçen ve $\mathbf{n}$'ye dik olan düzlem. $\mathbf{n}$'ye düzlemin bir [[normal-vector>|normal vektörü]] denir. $A$'dan geçen ve $\mathbf{n}$ boyunca uzanan bir çekül, düzlemin $A$'dan geçen her doğrusuna diktir.
 
 ::: proposition prop:space-plane-equation (Düzlemin denklemi)
 $A$ bir nokta ve $\mathbf{n} = (n_1, n_2, n_3)$ sıfırdan farklı bir vektör olsun. Bir $P$ noktası, ancak ve ancak şu eşitlik sağlanıyorsa $A$'dan geçen ve normal vektörü $\mathbf{n}$ olan düzlemin üzerindedir:
@@ -38,10 +38,10 @@ $2x + 3y + 6z = 12$ düzlemi $x$ eksenini $y = z = 0$ olan yerde, yani $(6, 0, 0
 :::
 
 ::: figure fig:space-plane-intercepts {fig=s23-space-plane-intercepts width=0.55}
-$2x + 3y + 6z = 12$ düzlemi üç ekseni $(6, 0, 0)$, $(0, 4, 0)$ ve $(0, 0, 2)$ noktalarında keser. Renkli üçgen, düzlemin üç koordinat düzleminin önünde kalan parçasıdır. Eksenlerin kesikli çizilen parçaları onun arkasında kalır.
+$2x + 3y + 6z = 12$ düzlemi üç ekseni $(6, 0, 0)$, $(0, 4, 0)$ ve $(0, 0, 2)$ noktalarında keser. Renkli üçgen, düzlemin üç koordinat düzleminin önünde kalan parçasıdır. Eksenlerin kesik çizgiyle çizilen parçaları onun arkasında kalır.
 :::
 
-::: pitfall pit:space-equation-is-plane (Uzayda bir denklem bir düzlemdir)
+::: pitfall pit:space-equation-is-plane (Uzayda birinci dereceden bir denklem bir düzlem gösterir)
 Düzlemde $x = 2$ bir doğrudur. Uzayda $x = 2$ bir düzlemdir: $(2, y, z)$ biçimindeki bütün noktalar, $yz$ düzlemine paralel bir duvar. Aynı biçimde $y = 3x$, uzayda bir doğru değil düşey bir düzlemdir, çünkü $z$ her değeri alabilir. Bir denklemi çizmeden önce düzlemde mi yoksa uzayda mı çalıştığınızı sorun.
 :::
 
@@ -58,7 +58,7 @@ Kesim noktası $(2, 2, 2)$'dir (@fig:space-line-plane).
 :::
 
 ::: figure fig:space-line-plane {fig=s23-space-line-plane width=0.55}
-$\mathbf{r} = (1, 1, 0) + t(1, 1, 2)$ doğrusu, $x - y + 2z = 4$ düzleminden $t = 1$ olan $(2, 2, 2)$ noktasında geçer. Doğrunun kesikli çizilen parçası düzlemin arkasında kalır.
+$\mathbf{r} = (1, 1, 0) + t(1, 1, 2)$ doğrusu, $x - y + 2z = 4$ düzleminden $t = 1$ olan $(2, 2, 2)$ noktasında geçer. Doğrunun kesik çizgiyle çizilen parçası düzlemin arkasında kalır.
 :::
 
 $t$ için denklem her zaman $(\mathbf{n} \cdot \mathbf{d})\,t = c - \mathbf{n} \cdot \mathbf{a}$ biçimindedir. $\mathbf{n} \cdot \mathbf{d} \ne 0$ ise tek bir çözüm vardır ve doğru düzlemden geçer. $\mathbf{n} \cdot \mathbf{d} = 0$ ise doğrultu düzlem boyuncadır. O zaman $A$ düzlemdeyse doğru düzlemin içindedir, değilse düzlemle ortak noktası yoktur.
@@ -73,7 +73,7 @@ $$ \frac{|n_1 x_0 + n_2 y_0 + n_3 z_0 - c|}{\sqrt{n_1^2 + n_2^2 + n_3^2}} = \fra
 :::
 
 ::: proof
-$k = (\mathbf{n} \cdot \mathbf{p} - c) / (\mathbf{n} \cdot \mathbf{n})$ alın ve $F$, $\mathbf{f} = \mathbf{p} - k\mathbf{n}$ olan nokta olsun. O zaman $\mathbf{n} \cdot \mathbf{f} = \mathbf{n} \cdot \mathbf{p} - k\,\mathbf{n} \cdot \mathbf{n} = c$ olur, yani $F$ noktası $\Pi$ üzerindedir. $\Pi$'nin her $Q$ noktası için $\mathbf{n} \cdot \mathbf{q} = c$ olduğundan şu eşitlik vardır:
+$k = (\mathbf{n} \cdot \mathbf{p} - c) / (\mathbf{n} \cdot \mathbf{n})$ alın ve $F$, $\mathbf{f} = \mathbf{p} - k\mathbf{n}$ olan nokta olsun. O zaman $\mathbf{n} \cdot \mathbf{f} = \mathbf{n} \cdot \mathbf{p} - k\,\mathbf{n} \cdot \mathbf{n} = c$ olur, yani $F$ noktası $\Pi$ üzerindedir. $\Pi$'nin her $Q$ noktası için $\mathbf{n} \cdot \mathbf{q} = c$ olduğundan şu eşitlik geçerlidir:
 $$ \overrightarrow{FP} \cdot \overrightarrow{FQ} = k\mathbf{n} \cdot (\mathbf{q} - \mathbf{f}) = k(c - c) = 0. $$
 $PFQ$ üçgeninin $F$'deki açısı diktir ve $PQ^2 = PF^2 + FQ^2 \ge PF^2$ olur. Böylece uzaklık $PF = |k| \, \lVert \mathbf{n} \rVert = |\mathbf{n} \cdot \mathbf{p} - c| / \lVert \mathbf{n} \rVert$ değerine eşittir.
 :::

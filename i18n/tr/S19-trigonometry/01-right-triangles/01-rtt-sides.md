@@ -69,7 +69,7 @@ Ağaç 9 m boyundadır. $\alpha$ açısını bilmemiz gerekmedi. Yalnızca iki �
 1.5 m boyundaki bir çubuğun gölgesi 2 m uzunluğunda. Aynı anda bir ağacın gölgesi 12 m uzunluğunda. Güneşin paralel ışınları iki dik üçgende de zeminle aynı $\alpha$ açısını yapar.
 :::
 
-Miletoslu Tales'in bir piramidin yüksekliğini 2500 yıldan fazla önce bu yolla ölçtüğü söylenir. Bölümün sonundaki notlar bu hikâyeyi anlatır.
+Miletli Tales'in bir piramidin yüksekliğini 2500 yıldan fazla önce bu yolla ölçtüğü söylenir. Bölümün sonundaki notlar bu hikâyeyi anlatır.
 
 ::: check chk:rtt-sides
 1. $PQR$ üçgeninin $Q$ köşesinde dik açısı var. Hipotenüsünü, $P$ açısının karşı kenarını ve $R$ açısının komşu kenarını adlandırın.

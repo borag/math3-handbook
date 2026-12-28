@@ -14,7 +14,7 @@ Yazıyı neredeyse kimse fark etmedi. Jean-Robert Argand aynı resmi 1806'da, Ca
 
 ## Buradan nereye
 
-Bölüm 8, $z$ noktasının yönünü bir açıyla, yani argümanla ölçer ve $z = |z|(\cos\theta + i\sin\theta)$ yazar. Bu durumda bu bölümdeki $|zw| = |z|\,|w|$ kuralının açılar için bir eşi vardır ve her çarpma, Kısım 4'te $i$ için gördüğümüz gibi, bir dönme ve bir uzatma olur. Bölüm 10, $z^n = 1$ denkleminin çözümlerini $|z| = 1$ çemberi üzerine düzgün bir çokgenin köşeleri olarak yerleştirir. Bölüm 11 ise her polinomun bir karmaşık köke sahip olduğunu ispatlamak için düzlemdeki çemberleri kullanır.
+Bölüm 8, $z$ noktasının yönünü bir açıyla, yani argümanla ölçer ve $z = |z|(\cos\theta + i\sin\theta)$ yazar. Bu durumda bu bölümdeki $|zw| = |z|\,|w|$ kuralının açılar için bir eşi vardır ve her çarpma, Kısım 4'te $i$ için gördüğümüz gibi, bir dönme ve bir uzatma olur. Bölüm 10, $z^n = 1$ denkleminin çözümlerini $|z| = 1$ çemberi üzerine düzgün bir çokgenin köşeleri olarak yerleştirir. Bölüm 11 ise derecesi en az 1 olan her polinomun bir karmaşık kökü olduğunu ispatlamak için düzlemdeki çemberleri kullanır.
 
 Üniversitede aynı resim, $z$'nin fonksiyonlarının düzlemin dönüşümleri olarak görüldüğü karmaşık analizin başlangıcıdır. Üçgen eşitsizliği ve $|z - w|$ uzaklığı, $\mathbb{C}$'yi bir metrik uzay yapar. Bu kitabın Lean kütüphanesinde $z$'nin modülü, norm olarak, $\lVert z \rVert$ biçiminde yazılır.
 

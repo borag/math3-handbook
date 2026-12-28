@@ -33,7 +33,7 @@ Demek ki $a$ ve $b$ ikisi de negatif olduğunda $\sqrt{a}\sqrt{b} = \sqrt{ab}$ y
 Önceki ciltlerdeki kök formülü, [diskriminant]{.idx} $D = b^2 - 4ac$ sıfır ya da pozitif olduğunda $az^2 + bz + c = 0$ denklemini çözer. Karmaşık sayılarla negatif $D$ için de işe yarar.
 
 ::: theorem thm:cx-quadratic (Diskriminantı negatif olan ikinci dereceden denklemler)
-$a$, $b$ ve $c$ gerçek sayılar, $a \ne 0$ ve $D = b^2 - 4ac < 0$ olsun. O zaman $az^2 + bz + c = 0$ denkleminin tam olarak iki karmaşık çözümü vardır:
+$a$, $b$ ve $c$ gerçek sayılar, $a \ne 0$ ve $D = b^2 - 4ac < 0$ olsun. O zaman $az^2 + bz + c = 0$ denkleminin tam iki karmaşık çözümü vardır:
 $$ z = \frac{-b + i\sqrt{-D}}{2a} \qquad \text{ve} \qquad z = \frac{-b - i\sqrt{-D}}{2a}, $$ {#eq:cx-quadratic-formula}
 ve bu çözümler birbirinin eşleniğidir.
 :::
@@ -79,7 +79,7 @@ $$ x^2 - y^2 = 3, \qquad xy = 2. $$
 $x^2 - y^2 = 3$ ve $xy = 2$ eğrileri $(2, 1)$ ve $(-2, -1)$ olmak üzere iki noktada kesişir. Bu noktalar, $3 + 4i$ sayısının iki karekökü olan $2 + i$ ve $-2 - i$'yi verir.
 :::
 
-Aynı yöntem, 0'dan farklı her karmaşık sayının iki karekökünü bulur (@exr:cx-sqrt-general). Bunlarla kök formülü, katsayıları karmaşık olan denklemler için de işe yarar (@exr:cx-complex-coefficients). Bölüm 7, $x$ ve $y$'yi bulmanın daha hızlı bir yolunu verir. Bölüm 11 ise herhangi bir dereceden her polinom denkleminin bir karmaşık çözümü olduğunu gösterir ([[fundamental-theorem-of-algebra>]]).
+Aynı yöntem, 0'dan farklı her karmaşık sayının iki karekökünü bulur (@exr:cx-sqrt-general). Bunlarla kök formülü, katsayıları karmaşık olan denklemler için de işe yarar (@exr:cx-complex-coefficients). Bölüm 7, $x$ ve $y$'yi bulmanın daha hızlı bir yolunu verir. Bölüm 11 ise derecesi en az 1 olan her polinom denkleminin bir karmaşık çözümü olduğunu gösterir ([[fundamental-theorem-of-algebra>]]).
 
 ::: check chk:cx-quadratics
 1. $z^2 = -25$ ve $z^2 + 8 = 0$ denklemlerini çözün.

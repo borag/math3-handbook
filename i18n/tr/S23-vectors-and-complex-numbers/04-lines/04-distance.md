@@ -19,7 +19,7 @@ O zaman $\overrightarrow{FP}$ vektörü $\mathbf{d}$ vektörüne diktir ve $F$, 
 :::
 
 ::: proof
-$F$ noktası için $\mathbf{f} = \mathbf{a} + t_0\mathbf{d}$ olur. O zaman $t_0$ böyle seçildiği için şu eşitlik vardır:
+$F$ noktası için $\mathbf{f} = \mathbf{a} + t_0\mathbf{d}$ olur. O zaman $t_0$ böyle seçildiği için şu eşitlik geçerlidir:
 $$ \mathbf{d} \cdot (\mathbf{p} - \mathbf{f}) = \mathbf{d} \cdot (\mathbf{p} - \mathbf{a}) - t_0\,\mathbf{d} \cdot \mathbf{d} = 0 $$
 Yani $\overrightarrow{FP}$ vektörü $\mathbf{d}$ vektörüne diktir. $Q$, $\ell$ doğrusunun başka bir noktası olsun ve $\mathbf{q} = \mathbf{a} + t\mathbf{d}$ olsun. O zaman $\overrightarrow{FQ} = (t - t_0)\mathbf{d}$ vektörü $\overrightarrow{FP}$ vektörüne diktir ve $PFQ$ üçgeninin $F$ köşesindeki açısı dik açıdır. $FQ > 0$ olduğu için Pisagor bağıntısına göre $PQ^2 = PF^2 + FQ^2 > PF^2$ olur.
 :::
@@ -47,7 +47,7 @@ $$ \frac{|n_1 x_0 + n_2 y_0 - c|}{\sqrt{n_1^2 + n_2^2}} = \frac{|\mathbf{n} \cdo
 ::: proof
 Plan: $P$ noktasından normal boyunca $\ell$ doğrusuna ulaşana dek yürürüz ve ulaştığımız noktanın dikme ayağı olduğunu gösteririz.
 
-$k = (\mathbf{n} \cdot \mathbf{p} - c) / (\mathbf{n} \cdot \mathbf{n})$ alalım ve $F$, $\mathbf{f} = \mathbf{p} - k\mathbf{n}$ olan nokta olsun. O zaman $\mathbf{n} \cdot \mathbf{f} = \mathbf{n} \cdot \mathbf{p} - k\,\mathbf{n} \cdot \mathbf{n} = c$ olur, yani $F$ noktası $\ell$ üzerindedir. $\ell$ doğrusunun her $Q$ noktası için $\mathbf{n} \cdot \mathbf{q} = c$ olduğundan şu eşitlik vardır:
+$k = (\mathbf{n} \cdot \mathbf{p} - c) / (\mathbf{n} \cdot \mathbf{n})$ alalım ve $F$, $\mathbf{f} = \mathbf{p} - k\mathbf{n}$ olan nokta olsun. O zaman $\mathbf{n} \cdot \mathbf{f} = \mathbf{n} \cdot \mathbf{p} - k\,\mathbf{n} \cdot \mathbf{n} = c$ olur, yani $F$ noktası $\ell$ üzerindedir. $\ell$ doğrusunun her $Q$ noktası için $\mathbf{n} \cdot \mathbf{q} = c$ olduğundan şu eşitlik geçerlidir:
 $$ \overrightarrow{FP} \cdot \overrightarrow{FQ} = k\mathbf{n} \cdot (\mathbf{q} - \mathbf{f}) = k(c - c) = 0. $$
 Yani $PFQ$ üçgeninin $F$ köşesindeki açısı dik açıdır ve $PQ^2 = PF^2 + FQ^2 \ge PF^2$ olur. Demek ki $P$ noktasının $\ell$ doğrusuna uzaklığı $PF = \lVert k\mathbf{n} \rVert = |k| \, \lVert \mathbf{n} \rVert$ olur. $\mathbf{n} \cdot \mathbf{n} = \lVert \mathbf{n} \rVert^2$ olduğundan bu, $|\mathbf{n} \cdot \mathbf{p} - c| / \lVert \mathbf{n} \rVert$ eder.
 :::
@@ -55,7 +55,7 @@ Yani $PFQ$ üçgeninin $F$ köşesindeki açısı dik açıdır ve $PQ^2 = PF^2 
 ::: lean thm:distance-point-line
 :::
 
-Yukarıdaki kutu, teoremi Lean ispat asistanının ifade ettiği biçimde gösterir.
+Yukarıdaki kutu, teoremi Lean ispat yardımcısının ifade ettiği biçimde gösterir.
 
 @fig:line-distance içindeki resim formüle ikinci bir bakış sunar. Doğrunun herhangi bir $A$ noktasını alın. Uzaklık, $\overrightarrow{AP}$ vektörünün normal üzerindeki gölgesinin uzunluğudur ve $\mathbf{n} \cdot (\mathbf{p} - \mathbf{a}) = \mathbf{n} \cdot \mathbf{p} - c$ olur.
 

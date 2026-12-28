@@ -10,9 +10,9 @@ Bir tekne, bir nehri 4 km/sa hızla dosdoğru karşıya gidiyor ve su onu akış
 
 ## Neden okumalı
 
-Kuvvetler, hızlar ve düzlemdeki hareketler toplanan oklardır. Karmaşık sayılar her polinom denklemini çözülebilir yapar ve bir dönmeyi bir çarpmaya dönüştürür. İkisi de fizik ve mühendisliğin ilk araçlarıdır.
+Kuvvetler, hızlar ve düzlemdeki hareketler toplanan oklardır. Karmaşık sayılarla, derecesi en az 1 olan her polinom denkleminin bir çözümü olur, dönmeler de çarpmaya dönüşür. İkisi de fizik ve mühendisliğin ilk araçlarıdır.
 
-Kitabı bitirdiğinizde düzlemde ve uzayda vektörlerle işlem yapabilirsiniz. Uzunlukları ve açıları bulmak için iç çarpımı kullanabilir, doğruların ve düzlemlerin denklemlerini yazabilirsiniz. Karmaşık sayılarla $a + bi$ biçiminde ve kutupsal biçimde işlem yapabilir, De Moivre formülüyle herhangi bir karmaşık sayının bütün $n$. dereceden köklerini bulabilirsiniz. Bölüm 11, her polinomun karmaşık sayılar arasında bir kökü olduğunu söyleyen cebirin temel teoremini verir ve bunun neden doğru olduğunu bir resimle gösterir.
+Kitabı bitirdiğinizde düzlemde ve uzayda vektörlerle işlem yapabilirsiniz. Uzunlukları ve açıları bulmak için iç çarpımı kullanabilir, doğruların ve düzlemlerin denklemlerini yazabilirsiniz. Karmaşık sayılarla $a + bi$ biçiminde ve kutupsal biçimde işlem yapabilir, De Moivre formülüyle herhangi bir karmaşık sayının bütün $n$. dereceden köklerini bulabilirsiniz. Bölüm 11, derecesi en az 1 olan her polinomun karmaşık sayılar arasında bir kökü olduğunu söyleyen cebirin temel teoremini verir ve bunun neden doğru olduğunu bir resimle gösterir.
 
 ## Bu kitap kimler için
 
@@ -34,14 +34,14 @@ Her bölümün parçaları aynıdır.
 8. Her kısmın sonunda “Kendinizi sınayın”: cevapları bölümün sonunda olan kısa sorular. İlerlemeden önce bunları çözün.
 9. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 10. Bir özet ve yeni sembollerin listesi.
-11. Dört basamaklı bir merdiven gibi dizilmiş alıştırmalar. Bir yıldız (★), bir kısmı doğrudan kullanmaktır. İki yıldız (★★) bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir ister ve bazılarının ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir ve bazıları klasik kitaplardandır. Her alıştırmanın cevabı ya da tam çözümü kendi bölümünün sonundadır.
+11. Dört basamaklı bir merdiven gibi dizilmiş alıştırmalar. Bir yıldız (★), bir kısmı doğrudan kullanmaktır. İki yıldız (★★) bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir ister ve bazılarının ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir ve bazıları klasik kitaplardandır. Her alıştırmanın cevabı, çözümü ya da ipucu kendi bölümünün sonundadır.
 12. “Konuşalım”: bir grupta tartışılacak sorular, bir başkasına anlatılacak bir fikir ve küçük bir proje.
 
 ## Nasıl okunur
 
 Her vektör hesabı ve her karmaşık sayı için bir resim çizin. Vektör bir oktur, karmaşık sayı ise bir noktadır. İşaretlerde, açılarda ve bölgelerde yapılan hataların çoğu bir resimde hemen görünür. İlk bölümlerde kareli kâğıt, cetvel ve açıölçer işe yarar.
 
-Sayıları kontrol etmek, Bölüm 10'daki birim kökleri ve düzgün çokgenleri çizmek için hesap makinesi ya da bilgisayar işe yarar. Cebiri elle yapın. Her bölüm $\sqrt{2}$ ve $\frac{\pi}{4}$ gibi kesin cevaplar verir ve kesin biçim, bir ondalık gösterimin gizlediği fikri çoğu zaman gösterir.
+Sayıları kontrol etmek, Bölüm 10'daki birim kökleri ve düzgün çokgenleri çizmek için hesap makinesi ya da bilgisayar işe yarar. Cebiri elle yapın. Her bölüm $\sqrt{2}$ ve $\frac{\pi}{4}$ gibi tam cevaplar verir ve köklü biçim, bir ondalık gösterimin gizlediği fikri çoğu zaman gösterir.
 
 ## Kitabın iki yarısı
 
@@ -51,4 +51,4 @@ Bölüm 6, Bölüm 1-5'teki vektörleri kullanmaz. Bu yüzden iki yarıyı isted
 
 ## Kitabın sonunda
 
-Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte olan @sec:s23-milestone-check vardır. İki testin cevapları @sec:s23-answers içindedir. Kitap sonu değerlendirmesini geçerseniz, okul rafının son kitabı olan S24 Önkalkülüs kitabına hazırsınız demektir.
+Kitabın sonunda, “Hazır mısınız?” testiyle aynı uzunlukta olan @sec:s23-milestone-check vardır. İki testin cevapları @sec:s23-answers içindedir. Kitap sonu değerlendirmesini geçerseniz, okul rafının son kitabı olan S24 Önkalkülüs kitabına hazırsınız demektir.

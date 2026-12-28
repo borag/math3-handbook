@@ -58,7 +58,7 @@ Bu, @fig:dot-no-cancel içindeki durumu da açıklar. $\mathbf{u}$ üzerindeki i
 ::: example ex:dot-ramp
 Ağırlığı 50 N olan bir kutu, $30^\circ$ eğimle yükselen bir rampanın üzerinde duruyor. Yer çekimi kutuyu rampa boyunca aşağı hangi kuvvetle çeker ve kutu rampaya hangi kuvvetle bastırır?
 
-$\mathbf{e}_1$ zemin boyunca, $\mathbf{e}_2$ yukarı doğru olsun. Yer çekimi $\mathbf{g} = (0, -50)$ vektörüdür ve rampa yukarısını gösteren birim vektör $\mathbf{s} = (\cos 30^\circ, \sin 30^\circ)$ vektörüdür. O zaman $\mathbf{g} \cdot \mathbf{s} = -50 \sin 30^\circ = -25$ olur, dolayısıyla izdüşüm şudur:
+$\mathbf{e}_1$ zemin boyunca, $\mathbf{e}_2$ yukarı doğru olsun. Yer çekimi $\mathbf{g} = (0, -50)$ vektörüdür ve rampa boyunca yukarıyı gösteren birim vektör $\mathbf{s} = (\cos 30^\circ, \sin 30^\circ)$ vektörüdür. O zaman $\mathbf{g} \cdot \mathbf{s} = -50 \sin 30^\circ = -25$ olur, dolayısıyla izdüşüm şudur:
 $$ \operatorname{proj}_{\mathbf{s}} \mathbf{g} = -25\,\mathbf{s}. $$
 Yer çekimi kutuyu rampa boyunca aşağı doğru 25 N'luk kuvvetle çeker. Geri kalan $\mathbf{g} + 25\,\mathbf{s}$ vektörü rampaya diktir. Pisagor bağıntısına göre büyüklüğü $\sqrt{50^2 - 25^2} \approx 43.3$ N olur ve kutu rampaya bu kuvvetle bastırır (@fig:dot-ramp).
 :::

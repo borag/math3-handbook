@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Saat 12:00'de @fig:line-opening içindeki gemi, koordinatları 1 ve 1 olan $A$ noktasındadır. Gemi her 10 dakikada, bileşenleri 2 ve 1 olan $\mathbf{d}$ vektörü kadar ilerler. İki adım sonra $A$ artı $2\mathbf{d}$ noktasında, iki buçuk adım sonra, yani 12:25'te, $A$ artı $2.5\,\mathbf{d}$ noktasındadır. Öğleden önce ise $A$ artı $\mathbf{d}$'nin negatif bir katı noktasındaydı. Adım sayısının bütün gerçek değerleri için bu yerlerin hepsi bir doğru oluşturur. Bu kısımda bir doğruyu bu yolla anlatacağız: bir nokta ve bir doğrultu ile.
+Saat 12:00'de @fig:line-opening içindeki gemi, koordinatları 1 ve 1 olan $A$ noktasındadır. Gemi her 10 dakikada, bileşenleri 2 ve 1 olan $\mathbf{d}$ vektörü kadar ilerler. İki adım sonra $A$ artı $2\mathbf{d}$ noktasında, iki buçuk adım sonra, yani 12:25'te, $A$ artı $2.5\,\mathbf{d}$ noktasındadır. Öğleden önceki yerleri ise $A$'ya $\mathbf{d}$'nin negatif bir katı eklenerek bulunur. Adım sayısının bütün gerçek değerleri için bu yerlerin hepsi bir doğru oluşturur. Bu kısımda bir doğruyu bu yolla anlatacağız: bir nokta ve bir doğrultu ile.
 
 ## Bir doğrunun vektör denklemi
 
@@ -15,13 +15,13 @@ Bölüm 2'deki gibi bir $O$ noktasını, yani orijini sabitleriz ve bir $P$ nokt
 ::: definition def:line-vector-equation (Bir doğrunun vektör denklemi)
 $A$, yer vektörü $\mathbf{a}$ olan bir nokta ve $\mathbf{d}$ sıfırdan farklı bir vektör olsun. $A$ noktasından geçen ve $\mathbf{d}$ boyunca uzanan doğru, yer vektörleri şu biçimde olan noktaların kümesidir:
 $$ \mathbf{r} = \mathbf{a} + t\mathbf{d}, \qquad t \text{ bir gerçek sayı}. $$ {#eq:line-vector}
-Bu, doğrunun bir vektör denklemidir. $\mathbf{d}$ vektörü doğrunun bir **doğrultu vektörü**dür ve $t$ sayısı [parametre]{.idx sub="doğrunun"}dir.
+Bu, doğrunun bir vektör denklemidir. Bu denkleme vektörel denklem, $\mathbf{d}$ vektörüne doğrultman vektörü de denir. $\mathbf{d}$ vektörü doğrunun bir **doğrultu vektörü**dür ve $t$ sayısı [parametre]{.idx sub="doğrunun"}dir.
 :::
 
 ::: lean def:line-vector-equation
 :::
 
-Bu küme, geometrideki anlamıyla bir [[line>]]dur. $B$, $\overrightarrow{AB} = \mathbf{d}$ olan nokta olsun. @prop:collinear-points gereğince bir $P$ noktası, ancak ve ancak bir $t$ sayısı için $\overrightarrow{AP} = t\mathbf{d}$ ise $AB$ doğrusu üzerindedir. @eq:difference eşitliğinden $\overrightarrow{AP} = \mathbf{p} - \mathbf{a}$ olur. Yani $P$ noktası, ancak ve ancak $\mathbf{p} = \mathbf{a} + t\mathbf{d}$ ise $AB$ doğrusu üzerindedir. @prop:collinear-points önermesindeki sayı tek olduğu için doğrunun her noktası $t$'nin tek bir değerinden gelir.
+Bu küme, geometrideki anlamıyla bir [[line>|doğrudur]]. $B$, $\overrightarrow{AB} = \mathbf{d}$ olan nokta olsun. @prop:collinear-points gereğince bir $P$ noktası, ancak ve ancak bir $t$ sayısı için $\overrightarrow{AP} = t\mathbf{d}$ ise $AB$ doğrusu üzerindedir. @eq:difference eşitliğinden $\overrightarrow{AP} = \mathbf{p} - \mathbf{a}$ olur. Yani $P$ noktası, ancak ve ancak $\mathbf{p} = \mathbf{a} + t\mathbf{d}$ ise $AB$ doğrusu üzerindedir. @prop:collinear-points önermesindeki sayı tek olduğu için doğrunun her noktası $t$'nin tek bir değerinden gelir.
 
 @fig:line-vector-form içindeki resim doğruyu üç adımda kuruyor. Önce bir nokta ve bir doğrultu gelir. Sonra $t$'nin her değeri bir nokta verir ve bütün değerler birlikte bütün [doğru]{.idx sub="vektör denklemi"}yu verir.
 
@@ -48,13 +48,13 @@ Yolun alışılmış denklemini bulmak için $t$'yi yok edin. İkinci denklem $t
 İki farklı nokta bir doğruyu belirler. Birinden ötekine giden vektör bir doğrultu vektörüdür.
 
 ::: proposition prop:line-two-points (İki noktadan geçen doğru)
-$A$ ve $B$, yer vektörleri $\mathbf{a}$ ve $\mathbf{b}$ olan farklı noktalar olsun. $AB$ doğrusunun vektör denklemi
+$A$ ve $B$, yer vektörleri $\mathbf{a}$ ve $\mathbf{b}$ olan farklı noktalar olsun. $AB$ doğrusunun bir vektör denklemi şudur:
 $$ \mathbf{r} = \mathbf{a} + t(\mathbf{b} - \mathbf{a}). $$ {#eq:line-two-points}
 $t = 0$ değeri $A$'yı, $t = 1$ değeri $B$'yi verir ve $0 \le t \le 1$ değerleri $AB$ doğru parçasının noktalarını verir. $t = \tfrac{1}{2}$ değeri $AB$'nin orta noktasını verir.
 :::
 
 ::: proof
-@eq:difference eşitliğinden $\mathbf{b} - \mathbf{a} = \overrightarrow{AB}$ olur ve $A \ne B$ olduğu için bu $\mathbf{0}$ değildir. Böylece @eq:line-two-points, $A$ noktasından geçen ve $\overrightarrow{AB}$ boyunca uzanan doğrudur, yani $AB$ doğrusudur. $t = 0$ için $\mathbf{a}$, $t = 1$ için $\mathbf{a} + \mathbf{b} - \mathbf{a} = \mathbf{b}$ buluruz. Doğrunun bir $P$ noktası için $\overrightarrow{AP} = t\overrightarrow{AB}$ olur. $0 \le t \le 1$ olduğunda bu ok $A$'dan $B$'ye doğru yönelir ve uzunluğu $t \cdot AB \le AB$ olur, bu yüzden $P$ noktası $AB$ doğru parçası üzerindedir. Tersine, doğru parçasının her noktası, 0 ile 1 arasında bir $t$ için $A$'dan $B$'ye doğru $t \cdot AB$ uzaklıktadır. $t = \tfrac{1}{2}$ için $\mathbf{a} + \tfrac{1}{2}(\mathbf{b} - \mathbf{a}) = \tfrac{1}{2}(\mathbf{a} + \mathbf{b})$ buluruz ve bu, @prop:midpoint-vector gereğince orta noktadır.
+@eq:difference eşitliğinden $\mathbf{b} - \mathbf{a} = \overrightarrow{AB}$ olur ve $A \ne B$ olduğu için bu $\mathbf{0}$ değildir. Böylece @eq:line-two-points, $A$ noktasından geçen ve $\overrightarrow{AB}$ boyunca uzanan doğrudur, yani $AB$ doğrusudur. $t = 0$ için $\mathbf{a}$, $t = 1$ için $\mathbf{a} + \mathbf{b} - \mathbf{a} = \mathbf{b}$ buluruz. Doğrunun bir $P$ noktası için $\overrightarrow{AP} = t\overrightarrow{AB}$ olur. $0 \le t \le 1$ olduğunda bu ok $A$'dan $B$'ye doğru yönelir ve uzunluğu $t \cdot AB \le AB$ olur, bu yüzden $P$ noktası $AB$ doğru parçası üzerindedir. Tersine, doğru parçasının her noktası, 0 ile 1 arasında (uçlar dâhil) bir $t$ için $A$'dan $B$'ye doğru $t \cdot AB$ uzaklıktadır. $t = \tfrac{1}{2}$ için $\mathbf{a} + \tfrac{1}{2}(\mathbf{b} - \mathbf{a}) = \tfrac{1}{2}(\mathbf{a} + \mathbf{b})$ buluruz ve bu, @prop:midpoint-vector gereğince orta noktadır.
 :::
 
 ::: lean prop:line-two-points

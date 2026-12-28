@@ -8,12 +8,12 @@ reviewed_by: ""
 
 1. Vektör, düzlemin bir hareketidir, yani bir ötelemedir. $\overrightarrow{AB}$ vektörü $A$'yı $B$'ye taşır ve oklarının her biri onun bir yerdeki resmidir.
 2. Ancak ve ancak $AD$ ile $BC$'nin orta noktası aynı ise $\overrightarrow{AB} = \overrightarrow{CD}$ olur. Resimde bu, $ABDC$'nin bir paralelkenar olması demektir.
-3. Bir noktanın yeri vardır. Bir vektörün yönü ve uzunluğu vardır ama yeri yoktur.
+3. Bir noktanın yeri vardır. Sıfır vektörü dışında her vektörün bir yönü ve uzunluğu vardır, ama hiçbir vektörün yeri yoktur.
 4. $\mathbf{u} + \mathbf{v}$ toplamı “önce $\mathbf{u}$, sonra $\mathbf{v}$” demektir. Üçgen kuralı $\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$ der. Paralelkenar kuralı aynı noktadan çıkan iki ok için aynı toplamı verir.
 5. Vektörlerin toplanması sayıların toplanma kurallarına uyar ve $\overrightarrow{OA} - \overrightarrow{OB} = \overrightarrow{BA}$ olur.
 6. $t\mathbf{v}$ katının uzunluğu $|t| \, \lVert \mathbf{v} \rVert$ olur ve $t$'nin işaretine göre $\mathbf{v}$ ile aynı yöne ya da ters yöne bakar.
 7. Ancak ve ancak bir $t$ sayısı için $\overrightarrow{AC} = t\overrightarrow{AB}$ ise $C$ noktası $AB$ doğrusu üzerindedir.
-8. Paralel olmayan iki vektör, her vektöre $a\mathbf{u} + b\mathbf{v}$ bileşimiyle ulaşır. Buradaki $a$ ve $b$ sayıları tektir.
+8. Sıfırdan farklı ve paralel olmayan iki vektör, her vektöre $a\mathbf{u} + b\mathbf{v}$ bileşimiyle ulaşır. Buradaki $a$ ve $b$ sayıları tektir.
 9. $AB$'nin orta noktası $M$ için $\overrightarrow{OM} = \tfrac{1}{2}(\overrightarrow{OA} + \overrightarrow{OB})$ olur. Bir üçgenin kenarortayları, her birinin üzerinde köşeden başlayarak yolun üçte ikisinde kesişir.
 
 ## Semboller

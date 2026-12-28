@@ -12,7 +12,7 @@ Bir odanın köşesine bakın: iki duvar ve zemin orada buluşur. Köşeden üç
 
 Bir $O$ noktası, yani orijin seçin. $O$'dan geçen ve ikişer ikişer dik olan üç doğru seçin. Bunlar $x$ ekseni, $y$ ekseni ve $z$ eksenidir. Her eksende bir uzunluk birimi ve bir pozitif yön işaretleriz. $\mathbf{e}_1$, $\mathbf{e}_2$ ve $\mathbf{e}_3$, üç eksenin pozitif yönleri boyunca uzanan, uzunluğu 1 olan vektörler olsun. Birçok kitap bunlar için $\mathbf{i}$, $\mathbf{j}$ ve $\mathbf{k}$ yazar. Biz $i$ harfini Bölüm 6'daki karmaşık sayılar için ayırıyoruz.
 
-Üç eksen, birbirinin ayna görüntüsü olan iki biçimde düzenlenebilir (@fig:space-axes).
+Üç eksen, birbirinin simetriği olan iki biçimde düzenlenebilir (@fig:space-axes).
 
 ::: definition def:right-handed-system (Sağ el sistemi)
 Aşağıdaki durum geçerliyse eksenler bir **sağ el sistemi** oluşturur. $\mathbf{e}_3$'ün ucundan bakıldığında, $\mathbf{e}_1$'i $\mathbf{e}_2$'ye götüren çeyrek dönüş saat yönünün tersindedir.
@@ -32,7 +32,7 @@ $$ \mathbf{p} = \overrightarrow{OP} = x\mathbf{e}_1 + y\mathbf{e}_2 + z\mathbf{e
 Bu üç sayı $\mathbf{p}$'nin [[component|bileşenleridir]]. Metinde, düzlemde olduğu gibi $(x, y, z)$ yazarız.
 
 ::: example ex:space-point-box
-$P = (3, 4, 2)$ noktasına ulaşmak için $x$ ekseni boyunca 3 birim, sonra $y$ eksenine paralel 4 birim, sonra 2 birim yukarı gidin (@fig:space-box). Üç hareket $3\mathbf{e}_1$, $4\mathbf{e}_2$ ve $2\mathbf{e}_3$'tür ve toplamları $\mathbf{p}$'dir. Karşılıklı köşeleri $O$ ve $P$ olan ve ayrıtları eksenler boyunca uzanan [kutu]{.idx sub="bir noktadan geçen"}nun ayrıtları 3, 4 ve 2'dir. Bu kutunun çizimi $P$'nin nerede olduğunu gösterir. Düz bir sayfadaki tek bir nokta bunu gösteremez.
+$P = (3, 4, 2)$ noktasına ulaşmak için $x$ ekseni boyunca 3 birim, sonra $y$ eksenine paralel 4 birim, sonra 2 birim yukarı gidin (@fig:space-box). Üç hareket $3\mathbf{e}_1$, $4\mathbf{e}_2$ ve $2\mathbf{e}_3$'tür ve toplamları $\mathbf{p}$'dir. Karşılıklı köşeleri $O$ ve $P$ olan ve ayrıtları eksenler boyunca uzanan dikdörtgenler prizmasının (kısaca [kutu]{.idx sub="bir noktadan geçen"}) ayrıtları 3, 4 ve 2'dir. Bu kutunun çizimi $P$'nin nerede olduğunu gösterir. Düz bir sayfadaki tek bir nokta bunu gösteremez.
 :::
 
 ::: figure fig:space-box {fig=s23-space-box width=0.95}
@@ -52,7 +52,7 @@ Bu nedenle $A = (a_1, a_2, a_3)$ ve $B = (b_1, b_2, b_3)$ noktaları arasındaki
 :::
 
 ::: proof
-Plan: Pisagor bağıntısını iki kez kullanırız. Bir kez zeminde, bir kez de ayakta duran bir duvarda (@fig:space-diagonal).
+Plan: Pisagor bağıntısını iki kez kullanırız. Bir kez zeminde, bir kez de zemine dik olan bir düzlemde (@fig:space-diagonal).
 
 $P = (x, y, z)$ olsun, yani $\overrightarrow{OP} = \mathbf{v}$. $Q = (x, y, 0)$ da $P$'nin altındaki ya da üstündeki zemin noktası olsun. $xy$ düzleminde, Bölüm 2'deki uzunluk formülü $OQ^2 = x^2 + y^2$ verir. $QP$ doğru parçası $z$ eksenine paraleldir ve uzunluğu $|z|$'dir. Zemine diktir, bu yüzden $OQ$'ya da diktir. Böylece $OQP$ üçgeninin $Q$'da bir dik açısı vardır. Pisagor bağıntısına göre $OP^2 = OQ^2 + QP^2 = x^2 + y^2 + z^2$. Uzaklık için bunu $\overrightarrow{AB} = \mathbf{b} - \mathbf{a}$ vektörüne uygulayın.
 :::
@@ -63,7 +63,7 @@ $P = (x, y, z)$ olsun, yani $\overrightarrow{OP} = \mathbf{v}$. $Q = (x, y, 0)$ 
 Yukarıdaki kutu, teoremi bu kitabın kütüphanesinde Lean ispat yardımcısının ifade ettiği biçimde gösterir. Okumaya devam etmek için ona ihtiyacınız yok.
 
 ::: figure fig:space-diagonal {fig=s23-space-diagonal width=0.85}
-$P = (3, 4, 2)$ için iki kez Pisagor. (a) Zeminde $OQ = \sqrt{3^2 + 4^2} = 5$. (b) $OQP$ üçgeni ayakta durur ve $Q$'da bir dik açısı vardır, bu yüzden $OP = \sqrt{5^2 + 2^2} = \sqrt{29}$.
+$P = (3, 4, 2)$ için iki kez Pisagor. (a) Zeminde $OQ = \sqrt{3^2 + 4^2} = 5$. (b) $OQP$ üçgeni zemine diktir ve $Q$'da bir dik açısı vardır, bu yüzden $OP = \sqrt{5^2 + 2^2} = \sqrt{29}$.
 :::
 
 ::: example ex:space-string
