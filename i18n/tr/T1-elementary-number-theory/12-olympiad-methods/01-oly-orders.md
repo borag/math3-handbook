@@ -1,7 +1,7 @@
 ---
 title: Mertebeler bir araç olarak
 source: content/T1-elementary-number-theory/12-olympiad-methods/01-oly-orders.md
-source_hash: "bc289328"
+source_hash: "c90bf1c0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $p$ bir asal, $a$ bir tam sayı olsun.
 Burada $p \nmid a$ olur. $d$, $a$'nın $p$ modülündeki mertebesi olsun. 1. maddede $d$, $m$'yi ve $n$'yi böler, bu yüzden $\gcd(m, n)$'yi de böler ve $a^{\gcd(m, n)} \equiv 1$ olur. 2. maddede $d$, $n$'yi ve $p - 1$'i böler. O zaman $d$'nin her asal çarpanı $p$'den küçüktür ve $n$'yi böler, böyle bir asal ise yoktur. Dolayısıyla $d = 1$ olur.
 :::
 
+::: lean prop:oly-order-divides
+:::
+
 $p$'nin $n$'nin en küçük asal çarpanı olduğu 2. madde, problemlerde en çok kullanılan biçimdir. İşte ilk örnek.
 
 ::: proposition prop:oly-n-divides-2n ($2^n - 1$ sayısını bölen $n > 1$ yoktur)
@@ -27,6 +30,9 @@ $n \geq 1$ ve $n \mid 2^n - 1$ ise $n = 1$ olur.
 
 ::: proof
 $n > 1$ olsun ve $p$, $n$'nin en küçük asal çarpanı olsun. O zaman $p \mid 2^n - 1$ olur, dolayısıyla $p$ tek sayıdır. @prop:oly-order-divides önermesinin 2. maddesi $p \mid 2 - 1 = 1$ verir ve bu yanlıştır.
+:::
+
+::: lean prop:oly-n-divides-2n
 :::
 
 Aynı ispat, $n > 1$ sayısı $a^n - 1$ sayısını bölüyorsa $n$'nin en küçük asal çarpanının $a - 1$ sayısını böldüğünü gösterir.

@@ -1,7 +1,7 @@
 ---
 title: Legendre formülü
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/02-cheb-legendre-formula.md
-source_hash: "f654f27b"
+source_hash: "9abc519a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bu bölümün sınırları, $n!$ ve binom katsayılarının asal çarpanlara ayr
 
 ::: definition def:cheb-valuation (p-adik değerleme)
 $p$ bir asal ve $n$ sıfırdan farklı bir tam sayı olsun. $p^k \mid n$ koşulunu sağlayan en büyük $k \geq 0$ tam sayısına $n$'nin **p-adik değerleme**si (p-adic valuation) denir ve bu sayı $v_p(n)$ ile gösterilir.
+:::
+
+::: lean def:cheb-valuation
 :::
 
 Yani $v_2(24) = 3$ ve $v_3(24) = 1$ olur, $p \nmid n$ olduğunda da $v_p(n) = 0$ olur. Aritmetiğin temel teoremi (@thm:fundamental-theorem-arithmetic) gereğince $n = \pm \prod_p p^{v_p(n)}$ ve $v_p(mn) = v_p(m) + v_p(n)$ eşitlikleri geçerlidir. Ayrıca ancak ve ancak her $p$ asalı için $v_p(m) \leq v_p(n)$ ise $m \mid n$ olur.
@@ -40,6 +43,9 @@ $$
 $$
 :::
 
+::: lean thm:cheb-legendre-formula
+:::
+
 Bu teorem, Legendre'ın Essai adlı eserinin ikinci basımından gelen **Legendre formülü**dür (Legendre formula) [@legendre1808]. Kontrol edin: $(30 - 4)/(2 - 1) = 26$. Bir sayı, $v_2$ ve $v_5$ değerlerinden küçüğü kadar sıfırla biter. $v_5(100!) = 20 + 4 = 24$ olduğundan $100!$ sayısı 24 sıfırla biter. İkinci biçim, $v_p(n!) < n/(p - 1)$ sınırını verir. Aşağıdaki Go fonksiyonu ikinci biçimi hesaplar:
 
 ```go file=examples/T1/primes/primes.go region=legendre
@@ -65,6 +71,9 @@ $m$ ve $n$ sayılarını $p$ tabanında okuldaki yöntemle toplayın. Bir konumd
 
 ::: proposition prop:cheb-kummer (Kummer teoremi)
 $p$ bir asal ve $m, n \geq 0$ olsun. O zaman $v_p \binom{m + n}{m}$, $m$ ve $n$ sayılarının $p$ tabanında toplanmasındaki elde sayısıdır.
+:::
+
+::: lean prop:cheb-kummer
 :::
 
 Bu, Kummer'in 1852 tarihli karşılıklılık yasaları makalesinden gelen **Kummer teoremi**dir (Kummer's theorem) [@kummer1852]. Örneğin $\binom{30}{10}$ için: 2 tabanında $10 = 01010_2$ ve $20 = 10100_2$ elde olmadan toplanır, bu yüzden $\binom{30}{10}$ tek sayıdır. Öte yandan 3 tabanında $10 + 10 = 20$ işlemi $101_3 + 101_3 = 202_3$ olur ve elde yoktur, bu yüzden $3 \nmid \binom{20}{10}$ olur.

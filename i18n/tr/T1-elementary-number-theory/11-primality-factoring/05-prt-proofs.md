@@ -1,7 +1,7 @@
 ---
 title: Asallık ispatları
 source: content/T1-elementary-number-theory/11-primality-factoring/05-prt-proofs.md
-source_hash: "0a7fe16d"
+source_hash: "41adc8c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $n \geq 2$ olsun ve $a$, $a^{n-1} \equiv 1 \pmod n$ koşulunu ve $n - 1$ sayıs�
 
 ::: proof
 İlk denklik $a$ sayısını bir tersinir eleman yapar. @prop:ord-divides gereğince mertebesi $n - 1$ sayısını böler ama $(n - 1)/q$ sayılarının hiçbirini bölmez, dolayısıyla @prop:ord-test önermesindeki gibi mertebe $n - 1$'dir. Mertebe, @prop:euler-theorem gereğince $\varphi(n)$ sayısını da böler, bu yüzden $n - 1 \leq \varphi(n)$ olur. O zaman $1 \leq k \leq n - 1$ olan her $k$ sayısı $n$ ile aralarında asaldır ve $n$ asaldır.
+:::
+
+::: lean thm:prt-lucas
 :::
 
 Bu, Lucas'ın 1876'da verdiği **Lucas testi**dir (Lucas's test) [@lucas1878]. Testte $n - 1$ sayısının asal çarpanları gerekir. Bu çarpanlar, $k \cdot 2^m + 1$ gibi onlara sahip olacak biçimde kurulmuş sayılar için bilinir. Kısmi bir çarpanlara ayırma yeterlidir.
@@ -40,6 +43,9 @@ $n \geq 1$ olsun. O zaman ancak ve ancak $3^{(F_n - 1)/2} \equiv -1 \pmod{F_n}$ 
 @sec:rcp-applications kısmı, asal bir $F_n$ için bu denkliği ispatladı. Tersine, denklik sağlanırsa $3^{F_n - 1} \equiv 1$ olur. $F_n - 1 = 2^{2^n}$ sayısının tek asal çarpanı 2'dir ve $3^{(F_n - 1)/2} \equiv -1 \not\equiv 1$. Dolayısıyla @thm:prt-lucas gereğince $F_n$ asaldır.
 :::
 
+::: lean prop:prt-pepin
+:::
+
 Pépin bu testi 1877'de verdi [@pepin1877]. Test, $F_n$ modülünde $2^n - 1$ kare alma ister. Her $F_n$ sayısına bir **Fermat sayısı** (Fermat number) denir; $F_0, \dots, F_4$ asaldır ve başka bir Fermat asalı bilinmemektedir.
 
 ## Mersenne sayıları
@@ -60,6 +66,9 @@ $$
 \omega^{2^{p-2}} = -\bar\omega^{2^{p-2}}, \qquad \text{yani} \qquad \omega^{2^{p-1}} = -(\omega \bar\omega)^{2^{p-2}} = -1 .
 $$
 Yani $\omega$, $X$ içinde $\omega^{2^p} = 1$ ve $\omega^{2^{p-1}} \neq 1$ olan bir tersinir elemandır ve mertebesi @prop:ord-divides önermesindeki argümanla $2^p$ olur. Kuvvetleri $\omega, \omega^2, \dots, \omega^{2^p}$ birbirinden farklı tersinir elemanlardır, dolayısıyla $2^p \leq q^2 - 1 < M = 2^p - 1$ olur. Bu bir çelişkidir.
+:::
+
+::: lean thm:prt-lucas-lehmer
 :::
 
 ::: algorithm alg:prt-lucas-lehmer (Lucas-Lehmer testi)

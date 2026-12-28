@@ -1,7 +1,7 @@
 ---
 title: Aritmetik dizilerdeki asallar
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/07-cheb-progressions.md
-source_hash: "aedaa8ea"
+source_hash: "666439b7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$
 \Phi_n(x) = \prod_{\zeta} (x - \zeta) ,
 $$
 burada $\zeta$, ilkel $n$. dereceden birim kökler üzerinde dolaşır.
+:::
+
+::: lean def:cheb-cyclotomic
 :::
 
 Yani $\Phi_1(x) = x - 1$, $\Phi_2(x) = x + 1$ ve $\Phi_4(x) = x^2 + 1$. Bir $p$ asalı için $\Phi_p(x) = 1 + x + \cdots + x^{p - 1}$ olur. Bu, @sec:rcp-gauss-sums kısmındaki polinomdur. Her $n$. dereceden birim kök, $n$'nin tek bir $d$ böleni için, yani kendi mertebesi için, ilkel $d$. dereceden birim köktür. $x^n - 1$ polinomunun $n$ kökünü mertebelerine göre gruplarsak şu eşitliği buluruz:
@@ -79,6 +82,9 @@ Türev alın: $n x^{n - 1} \equiv (x - a)\bigl(2g(x) + (x - a)g'(x)\bigr)$. $x =
 Demek ki $d = n$. Fermat'nın küçük teoremi gereğince $a^{q - 1} \equiv 1$ olur, dolayısıyla $n \mid q - 1$.
 :::
 
+::: lean prop:cheb-cyclotomic-divisors
+:::
+
 Örneğin $\Phi_{12}(2) = 13$ ve $\Phi_{12}(10) = 9901$ olur; ikisi de asaldır ve 12 modülünde 1'e denktir.
 
 ::: theorem thm:cheb-primes-one-mod-n (1'e denk asallar)
@@ -89,6 +95,9 @@ Her $n \geq 1$ için $p \equiv 1 \pmod n$ olan sonsuz sayıda $p$ asalı vardır
 $p_1, \dots, p_r$, $\equiv 1 \pmod n$ olan asallardan oluşan, boş da olabilen sonlu bir liste olsun. Bir asal daha bulacağız. $P = n p_1 \cdots p_r$ olsun. Her $k$ tam sayısı için $\Phi_n(kP) \equiv \Phi_n(0) = \pm 1 \pmod P$ olur. $\Phi_n$'nin baş katsayısı 1 ve derecesi $\varphi(n) \geq 1$ olduğundan, bir $k$ için $|\Phi_n(kP)| > 1$ olur. $q$, $\Phi_n(kP)$'nin bir asal çarpanı olsun. O zaman $q \nmid P$ olur, dolayısıyla $q \nmid n$ ve $q$ listede yoktur. @prop:cheb-cyclotomic-divisors gereğince $q \equiv 1 \pmod n$ olur.
 :::
 
+::: lean thm:cheb-primes-one-mod-n
+:::
+
 $n = 8 q_1 \cdots q_r$ alınırsa bu teorem, @sec:qres-sums kısmında gereken asalları sağlar.
 
 ## Dirichlet teoremi
@@ -97,6 +106,9 @@ $n = 8 q_1 \cdots q_r$ alınırsa bu teorem, @sec:qres-sums kısmında gereken a
 
 ::: theorem thm:cheb-dirichlet (Dirichlet teoremi)
 $n \geq 1$ ve $a$ tam sayı olsun ve $\gcd(a, n) = 1$ olsun. O zaman $p \equiv a \pmod n$ olan sonsuz sayıda asal vardır.
+:::
+
+::: lean thm:cheb-dirichlet
 :::
 
 Bu, aritmetik dizilerdeki asallar için **Dirichlet teoremi** (Dirichlet's theorem) olarak bilinir. 1837'de $(\mathbb{Z}/n\mathbb{Z})^\times$ grubunun karakterleri ve $\sum \chi(m) m^{-s}$ serileriyle ispatlanmıştır [@dirichlet1837]. Burada ispatlamıyoruz. T3 ispatlar. De la Vallée Poussin 1896'da daha güçlü bir sonucu ispatladı: $\varphi(n)$ sınıf asalları eşit paylaşır. $p \leq x$ ve $p \equiv a \pmod n$ olan asalların sayısının $\pi(x)$'e oranı $1/\varphi(n)$'e yakınsar [@vallee1896]. @fig:cheb-progressions içindeki resim, 1000'in altındaki asalları 10 modülündeki dört sınıfa göre gösteriyor.

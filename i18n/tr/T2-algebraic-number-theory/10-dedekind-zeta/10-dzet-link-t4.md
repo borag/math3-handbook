@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: eliptik eğriler"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/10-dzet-link-t4.md
-source_hash: "3e85b27c"
+source_hash: "c1558d1d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,4 +25,4 @@ Birch ve Swinnerton-Dyer, bir bilgisayarda birçok eğri için, $p$ modülündek
 
 Eğri tarafında iki çarpan daha vardır: bir periyodun uzunluğu ve sonlu sayıda asalın her biri için birer tam sayı.
 
-Sayı cismi için her satır bir teoremdir. Eğri için beşinci satırdaki sonluluk bile genel olarak açıktır.
+Sayı cismi için her satır bir teoremdir. Eğri için beşinci satırdaki sonluluğun bile, Aralık 2026 itibarıyla, genel olarak hakem değerlendirmesinden geçmiş bir ispatı yoktur. OpenAI'ın 19 Aralık 2026 tarihli bir ön baskısı, onu bir sayı cismi üzerindeki her eliptik eğri için öne sürüyor [@openai2026dd]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz.

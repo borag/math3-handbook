@@ -1,7 +1,7 @@
 ---
 title: Yakınsayanlar
 source: content/T1-elementary-number-theory/07-continued-fractions/02-cfr-convergents.md
-source_hash: "4ccfe201"
+source_hash: "65b2a141"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir açılımı kısa kesmek, sayıya yaklaşan bir kesir dizisi verir.
 
 ::: definition def:cfr-convergent (Yakınsayan)
 $x = [a_0; a_1, a_2, \dots]$ sonlu ya da sonsuz bir açılım olsun. $a_n$ var olan her $n$ için $c_n = [a_0; a_1, \dots, a_n]$ sayısına $x$'in $n$. **yakınsayan**ı (convergent) denir.
+:::
+
+::: lean def:cfr-convergent
 :::
 
 $67/29 = [2; 3, 4, 2]$ için yakınsayanlar $2$, $2 + \frac13 = \frac73$, $[2; 3, 4] = \frac{30}{13}$ ve $\frac{67}{29}$'dir. Her birini içten dışa doğru hesaplamak yavaştır. Bir indirgeme bağıntısı hepsini tek geçişte verir.
@@ -31,6 +34,9 @@ $$
 \begin{aligned} [a_0; \dots, a_n, t] &= [a_0; \dots, a_{n-1}, a_n + 1/t] = \frac{(a_n + 1/t) p_{n-1} + p_{n-2}}{(a_n + 1/t) q_{n-1} + q_{n-2}} \\ &= \frac{p_n + p_{n-1}/t}{q_n + q_{n-1}/t} = \frac{t p_n + p_{n-1}}{t q_n + q_{n-1}} . \end{aligned}
 $$
 $t = a_n$ durumu $c_n = p_n/q_n$ verir.
+:::
+
+::: lean thm:cfr-recurrence
 :::
 
 $67/29$ için tablo $n = -2, -1$ sütunlarıyla başlar. Her yeni sütun, bir önceki sütunun $a_n$ katı artı ondan önceki sütundur:
@@ -55,6 +61,9 @@ $$
 
 ::: proof
 $n = -1$ için $p_{-1} q_{-2} - p_{-2} q_{-1} = 1 = (-1)^{-2}$ olur. Yineleme $p_n q_{n-1} - p_{n-1} q_n = (a_n p_{n-1} + p_{n-2}) q_{n-1} - p_{n-1}(a_n q_{n-1} + q_{n-2}) = -(p_{n-1} q_{n-2} - p_{n-2} q_{n-1})$ verir, yani işaret her adımda değişir. Aynı yerine koyma $p_n q_{n-2} - p_{n-2} q_n = a_n (p_{n-1} q_{n-2} - p_{n-2} q_{n-1}) = (-1)^n a_n$ verir. $p_n$ ve $q_n$'nin bir ortak böleni $\pm 1$'i böler. Son iddia için ilk özdeşliği $q_n q_{n-1}$'e bölün.
+:::
+
+::: lean prop:cfr-determinant
 :::
 
 $67/29$ için $n = 3$'teki özdeşlik $67 \cdot 13 - 30 \cdot 29 = 1$ olarak okunur. Bu, 67 ve 29 için Bézout özdeşliği olup Öklid algoritmasını geriye doğru yürütmeden tablodan okunur. Böylece $x = 13$, $y = 30$ ikilisi $67x - 29y = 1$ denklemini sağlar. O zaman $x = 13c$, $y = 30c$ ikilisi $67x - 29y = c$ denklemini sağlar. $(x, y)$ başka bir çözümse $67(x - 13c) = 29(y - 30c)$ olur, dolayısıyla Öklid lemmasına göre $29 \mid x - 13c$ olur. Çözümler, $t \in \mathbb{Z}$ için $x = 13c + 29t$, $y = 30c + 67t$ biçimindedir.

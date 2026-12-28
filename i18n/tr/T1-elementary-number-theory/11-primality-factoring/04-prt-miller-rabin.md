@@ -1,7 +1,7 @@
 ---
 title: Miller-Rabin testi
 source: content/T1-elementary-number-theory/11-primality-factoring/04-prt-miller-rabin.md
-source_hash: "376b3511"
+source_hash: "3fa8a071"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ zincirinin her terimi bir öncekinin karesidir. $n$ asalsa zincir Fermat'nın k�
 
 ::: definition def:prt-strong-pseudoprime (Güçlü sahte asal)
 $n$ bileşik bir tek sayı olsun, $n - 1 = 2^s d$ ve $d$ tek sayı olsun, ayrıca $1 \leq a \leq n - 1$ olsun. $a^d \equiv 1 \pmod n$ ise ya da $0 \leq r < s$ olan bir $r$ için $a^{2^r d} \equiv -1 \pmod n$ ise $n$'ye $a$ tabanına göre bir **güçlü sahte asal** (strong pseudoprime), $a$'ya da $n$ için bir güçlü yalancı denir.
+:::
+
+::: lean def:prt-strong-pseudoprime
 :::
 
 Bunu rastgele tabanlar için denetleyen teste **Miller-Rabin testi** (Miller-Rabin test) denir.

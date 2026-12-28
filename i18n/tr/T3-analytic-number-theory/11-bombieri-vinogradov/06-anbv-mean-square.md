@@ -1,7 +1,7 @@
 ---
 title: "Kareler ortalaması"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/06-anbv-mean-square.md
-source_hash: "e02d6edc"
+source_hash: "9cd4d3c2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$ \sum_{q \le Q} \ \sum_{\substack{a \bmod q \\ \gcd(a, q) = 1}} \Big| \psi(x; 
 Birinci sabit mutlaktır. İkincisi için bu ispat bir hesaplama yolu vermez. Demek ki $x (\log x)^{-A} \le Q \le x$ için toplam $O_A(Q x \log x)$'tir.
 :::
 
-Bu teoreme [[barban-davenport-halberstam-theorem|**Barban-Davenport-Halberstam teoremi**]] (Barban-Davenport-Halberstam theorem) denir.
+Bu teoreme **Barban-Davenport-Halberstam teoremi** (Barban-Davenport-Halberstam theorem) denir.
 
 ::: proof
 $L = \log x$ ve $V$ sol taraf olsun. $\chi \ne \chi_0$ için $\psi'(x, \chi) = \psi(x, \chi)$ ve $\psi'(x, \chi_0) = \psi(x, \chi_0) - x$ koyarız.

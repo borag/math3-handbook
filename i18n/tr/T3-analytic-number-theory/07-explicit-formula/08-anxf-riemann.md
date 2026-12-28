@@ -1,12 +1,12 @@
 ---
 title: "Riemann hipotezinin verdiği"
 source: content/T3-analytic-number-theory/07-explicit-formula/08-anxf-riemann.md
-source_hash: "1443f606"
+source_hash: "45662fa8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bütün sıfırlar için $\beta_\rho = \frac12$ ise her dalganın büyüklüğü $\frac{\sqrt x}{|\rho|}$'dur. [[riemann-hypothesis|Riemann hipotezi]] ispatlanmış değildir. Ama değerinin ne olduğunu ispatlayabiliriz: asallar üzerine bir ifadeye denktir.
+Bütün sıfırlar için $\beta_\rho = \frac12$ ise her dalganın büyüklüğü $\frac{\sqrt x}{|\rho|}$'dur. [[riemann-hypothesis|Riemann hipotezinin]] Aralık 2026 itibarıyla hakem değerlendirmesinden geçmiş bir ispatı yoktur. OpenAI'ın 11 Aralık 2026 tarihli bir ön baskısı, bir ispat öne sürüyor [@openai2026da]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz. Ama hipotezin değerinin ne olduğunu ispatlayabiliriz: asallar üzerine bir ifadeye denktir.
 
 ::: theorem thm:anxf-rh-error (Riemann hipotezi ve hata terimi)
 Aşağıdaki ifadeler birbirine denktir.

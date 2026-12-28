@@ -1,7 +1,7 @@
 ---
 title: "Neler biliniyor"
 source: content/T4-elliptic-curves/11-congruent-numbers/06-cnum-known.md
-source_hash: "48fe320e"
+source_hash: "57c2a07f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $n \equiv 5, 6$ ya da $7 \pmod 8$ olsun. $m$ karesiz olmak üzere $n = mk^2$ ise
 Sanı: $n \equiv 5, 6$ ya da $7 \pmod 8$ olan her $n \geq 1$ tam sayısı bir kongrüent sayıdır.
 :::
 
-Yukarıdaki akıl yürütme gereğince bu, Birch ve Swinnerton-Dyer sanısının bir sonucudur. Sanının tamamı gerekmez: parite ifadesi, yani rank ile sıfır olma mertebesinin paritesinin aynı olması yeter. @thm:cnum-parity teoreminin 3. maddesi, Ш sonlu olduğunda rankın paritesini ispatlar. Demek ki sanı, bu $n$'ler için Ш$(E_n)$ grubunun sonlu olmasından da çıkar.
+Yukarıdaki akıl yürütme gereğince bu, Birch ve Swinnerton-Dyer sanısının bir sonucudur. Sanının tamamı gerekmez: parite ifadesi, yani rank ile sıfır olma mertebesinin paritesinin aynı olması yeter. @thm:cnum-parity teoreminin 3. maddesi, Ш sonlu olduğunda rankın paritesini ispatlar. Demek ki sanı, bu $n$'ler için Ш$(E_n)$ grubunun sonlu olmasından da çıkar. OpenAI'ın ikisi de 19 Aralık 2026 tarihli olan iki ön baskısı, bu ifadeler hakkında iddialar öne sürüyor. Biri, $\mathbb{Q}$ üzerindeki her eliptik eğri için rank ile analitik rankın eşit olduğunu öne sürüyor [@openai2026dc]. Öteki, Ш grubunun bir sayı cismi üzerindeki her eliptik eğri için sonlu olduğunu öne sürüyor [@openai2026dd]. Bu satırlar yazılırken ikisi de hakem değerlendirmesinden geçmemiştir ve bu bölüm onları kullanmaz.
 
 @fig:cnum-table, 100'e kadar verileri gösterir. 5, 6 ve 7 satırlarındaki her sayı kongrüenttir; bunlar toplam 36 sayıdır. 1, 2 ve 3 satırlarında yalnızca 41, 65 ve 34 kongrüenttir. 0 ve 4 satırlarında $4m$ ve $8m$ sayıları vardır; bunlar, @sec:cnum-problem kısmındaki indirgeme gereğince, ancak ve ancak sırasıyla $m$ ya da $2m$ kongrüentse kongrüenttir.
 

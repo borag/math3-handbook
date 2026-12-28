@@ -1,12 +1,12 @@
 ---
 title: "Riemann hipotezi: bilinenler"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/index.md
-source_hash: "666d37ea"
+source_hash: "8d9de508"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-@fig:anrh-opening, zeta fonksiyonunun kritik şeritteki ilk 30 sıfırını gösteriyor. Hepsi ortadaki doğrunun üzerindedir. Riemann 1859'da bunun büyük olasılıkla bütün sıfırlar için doğru olduğunu yazdı [@riemann1859]. Bunu kimse ispatlayamadı ve kimse doğrunun üzerinde olmayan bir sıfır bulamadı.
+@fig:anrh-opening, zeta fonksiyonunun kritik şeritteki ilk 30 sıfırını gösteriyor. Hepsi ortadaki doğrunun üzerindedir. Riemann 1859'da bunun büyük olasılıkla bütün sıfırlar için doğru olduğunu yazdı [@riemann1859]. Aralık 2026 itibarıyla bunun hakem değerlendirmesinden geçmiş bir ispatı yoktur ve kimse doğrunun üzerinde olmayan bir sıfır bulamadı.
 
 ::: figure fig:anrh-opening {fig=t3-anrh-opening width=0.95}
 $0 < \sigma < 1$ şeridi; $t$ sağa doğru çizilmiştir. Noktalar: $\gamma_{30} = 101.3179$'a kadar, ilk 30 $\gamma$ yüksekliği için $\frac12 \pm i\gamma$ sıfırları. Kareler: örnek olarak dört simetrik nokta. Doğrunun dışında bir sıfır, bu biçimde üç sıfırla daha birlikte gelirdi.

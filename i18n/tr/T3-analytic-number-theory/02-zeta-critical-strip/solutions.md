@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T3-analytic-number-theory/02-zeta-critical-strip/solutions.md
-source_hash: "f4972f24"
+source_hash: "fca85e7d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -160,7 +160,7 @@ $(1 - p^{-2\sigma})^{-4}$ çarpanlarının çarpımı $\zeta(2\sigma)^4$, $1 - p
 :::
 
 ::: hint exr:anzf-riemann-memoir
-Önce şu ifadeleri arayın: devam, iki ispatıyla birlikte fonksiyonel denklem ve kuvvet serisiyle $\xi$ fonksiyonu. Sonra $T$ yüksekliğine kadar olan sıfırların sayısını, bunların gerçek kısımları hakkındaki cümleyi ve sıfırlar üzerinden çarpımı arayın. En son, asalların sayısı için sıfırlar üzerinden toplam içeren formül ve $\pi(x)$'in logaritmik integralle karşılaştırılması gelir. Bunları üç listeye ayırın: yazıda ispatlananlar, kısa bir gerekçeyle ifade edilenler ve olası denilenler. Yazının dışındaki ispatlar için fonksiyonel denklemi N5, Kısım 12.7 ile, çarpımı @thm:anzf-product ile, sıfırların sayımını ve asallar için formülü Bölüm 7 ile karşılaştırın. Gerçek kısımlar hakkındaki cümle Riemann hipotezidir ve hâlâ çözülmemiştir.
+Önce şu ifadeleri arayın: devam, iki ispatıyla birlikte fonksiyonel denklem ve kuvvet serisiyle $\xi$ fonksiyonu. Sonra $T$ yüksekliğine kadar olan sıfırların sayısını, bunların gerçek kısımları hakkındaki cümleyi ve sıfırlar üzerinden çarpımı arayın. En son, asalların sayısı için sıfırlar üzerinden toplam içeren formül ve $\pi(x)$'in logaritmik integralle karşılaştırılması gelir. Bunları üç listeye ayırın: yazıda ispatlananlar, kısa bir gerekçeyle ifade edilenler ve olası denilenler. Yazının dışındaki ispatlar için fonksiyonel denklemi N5, Kısım 12.7 ile, çarpımı @thm:anzf-product ile, sıfırların sayımını ve asallar için formülü Bölüm 7 ile karşılaştırın. Gerçek kısımlar hakkındaki cümle Riemann hipotezidir ve Aralık 2026 itibarıyla hakem değerlendirmesinden geçmiş bir ispatı yoktur.
 :::
 
 ::: hint exr:anzf-siegel

@@ -1,7 +1,7 @@
 ---
 title: Bir asal modülünde ilkel kökler
 source: content/T1-elementary-number-theory/02-primitive-roots/03-ord-primitive-p.md
-source_hash: "3fb6f3e0"
+source_hash: "bd402ced"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kuvvetleri bütün tersinir elemanları veren tersinir eleman en yararlı türd�
 $n \geq 2$ olsun. $\gcd(g, n) = 1$ olan bir $g$ tam sayısı için $\operatorname{ord}_n(g) = \varphi(n)$ ise $g$'ye $n$ modülünde bir **ilkel kök** (primitive root) denir.
 :::
 
+::: lean def:ord-primitive-root
+:::
+
 $g$, $n$ modülünde bir ilkel kök ise $1, g, \dots, g^{\varphi(n)-1}$ biçimindeki $\varphi(n)$ kuvvet, @prop:ord-divides gereğince birbirinden farklı tersinir elemanlardır. Yalnızca $\varphi(n)$ tane tersinir eleman olduğu için her tersinir eleman $g$'nin bir kuvvetidir. 11 modülünde 2 bir ilkel köktür, 3 ise değildir.
 
 ::: theorem thm:ord-primitive-p (Bir asal modülünde ilkel kökler)
@@ -20,6 +23,9 @@ Her $p$ asalının bir ilkel kökü vardır. $p$ modülünde $1, \dots, p - 1$ a
 
 ::: proof
 @prop:ord-count-of-order-d içinde $d = p - 1$ alın: mertebesi $p - 1$ olan $\varphi(p - 1) \geq 1$ tersinir eleman vardır. Her tersinir eleman, $0 \leq k < p - 1$ olmak üzere bir $g^k$ kuvvetidir ve @prop:ord-order-of-power gereğince mertebesi ancak ve ancak $\gcd(k, p - 1) = 1$ ise $p - 1$'dir.
+:::
+
+::: lean thm:ord-primitive-p
 :::
 
 11 modülünde $\varphi(10) = 4$ ilkel kök vardır: $2$, $2^3 = 8$, $2^7 \equiv 7$ ve $2^9 \equiv 6$. 13 modülünde de $\varphi(12) = 4$ tane vardır: 2, 6, 7 ve 11. İspat bize bir tanesini nasıl bulacağımızı söylemez. Onları sayar ve bu sayı, ilkel köklerin sık bulunduğunu gösterir. Bütün tersinir elemanlar içindeki payları $\varphi(p - 1)/(p - 1)$'dir; $p - 1$'in asal çarpanları yalnızca 2 ve 3 ise bu pay en az dörtte birdir.

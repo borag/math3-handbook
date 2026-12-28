@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/T5-local-fields/00-front/01-t5-how-to-use.md
-source_hash: "1f824e04"
+source_hash: "2c535ed1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Genel bir ifade önce sayılarla görülür. Sonra tanımlar, tam ispatlı teoremler ve daha fazla örnek gelir. Uzun bir ispat, sözlerle anlatılan planıyla başlar. Adı “Dikkat” olan bir kutu, yapılması kolay bir hatanın adını koyar.
 5. Algoritmalar. Her bölüm Go dilinde programlarla birlikte algoritmalar verir. Bir çarpanlara ayırmanın yükseltilmesi, Newton çokgeni, Witt vektörlerinin toplamı ve bir kuadratik form için karar bunlara örnektir. Programlar kitabın kaynağındaki `examples/T5` klasöründedir ve sayılarını kontrol eden testlerle birliktedir.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de mutlak değerlerin genişletilmesi, Krasner lemması, diferent ve Witt vektörleri halkası vardır. Eylemsizliğin üstündeki dallanma grupları, Hilbert sembolü ve Hasse-Minkowski teoremi yoktur; bu yüzden bu kitabın birçok teoremi hâlâ biçimsel bir ispat bekler. Her bölümde bir Lean alıştırması vardır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de mutlak değerlerin genişletilmesi, Krasner lemması, diferent ve Witt vektörleri halkası vardır. Eylemsizliğin üstündeki dallanma grupları, Hilbert sembolü ve Hasse-Minkowski teoremi yoktur; bu yüzden bu kitabın birçok teoremi hâlâ biçimsel bir ispat bekler. Her bölümde bir Lean alıştırması vardır. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevaplar bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

@@ -1,7 +1,7 @@
 ---
 title: Çin kalan teoremi bir dönüşüm olarak
 source: content/T1-elementary-number-theory/01-integers-mod-n/04-zn-crt.md
-source_hash: "52557b5e"
+source_hash: "827095f8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $m, n \geq 2$ ve $\gcd(m, n) = 1$ olsun. $\mathbb{Z}/mn\mathbb{Z}$'den $\mathbb{
 Dönüşüm örtendir, çünkü her $(a, b)$ ikilisi, @thm:chinese-remainder teoremindeki sistemin bir $x$ çözümü için $\rho(x)$'e eşittir. İki kümenin de $mn$ elemanı vardır, bu yüzden örten bir dönüşüm birebir örtendir. Toplam ve çarpım kuralları geçerlidir, çünkü $m$ modülünde ve $n$ modülünde indirgeme toplamları ve çarpımları korur (@prop:pc-congruence-arithmetic).
 
 Tersinir elemanlar için $x y \equiv 1 \pmod{mn}$ olsun. O zaman $\rho(x) \rho(y) = \rho(1) = (1, 1)$ olur, dolayısıyla $\rho(x)$'in iki bileşeni de tersinir elemandır. Tersine, $a$ ve $b$ tersinir elemanlar olmak üzere $\rho(x) = (a, b)$ olsun. $\rho(y) = (a^{-1}, b^{-1})$ olacak biçimde bir $y$ alın; $\rho$ örten olduğundan böyle bir $y$ vardır. O zaman $\rho(xy) = (1, 1) = \rho(1)$ olur ve $\rho$ birebir olduğundan $xy = 1$ bulunur.
+:::
+
+::: lean thm:zn-crt-map
 :::
 
 @fig:zn-crt-units içindeki resim dönüşümü $15 = 3 \cdot 5$ için çizer. 15 modülündeki sınıflar 3'e 5'lik bir ızgarada yer alır: satırı sınıfın 3 modülündeki sınıfı, sütunu da 5 modülündeki sınıfı belirler. Tersinir elemanlar, 3 modülündeki tersinir elemanların satırlarını ve 5 modülündeki tersinir elemanların sütunlarını doldurur; bu yüzden bunlardan $2 \cdot 4 = 8$ tane vardır.

@@ -1,7 +1,7 @@
 ---
 title: Fermat'nın son teoremi
 source: content/T1-elementary-number-theory/09-diophantine/06-dio-flt.md
-source_hash: "2f53e405"
+source_hash: "73ce9a4f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:dio-flt (Fermat'nın son teoremi)
 Her $n \geq 3$ tam sayısı için $x^n + y^n = z^n$ denkleminin pozitif tam sayılarda çözümü olmadığını söyleyen önermeye **Fermat'nın son teoremi** (Fermat's last theorem) denir.
+:::
+
+::: lean def:dio-flt
 :::
 
 Fermat'nın genel $n$ için bir ispatı bilinmiyor. $n = 4$ için ispatı, @thm:dio-fermat-four teoremindeki iniştir. @prop:dio-flt4 gereğince $n = 4$ durumunu ve $n = p$ sayısının tek sayı olan bir asal olduğu durumları ele almak yeter. $p \mid n$ ise $n$ için bir çözüm, $x^{n/p}$, $y^{n/p}$, $z^{n/p}$ ile $p$ için bir çözüm verir.
@@ -37,6 +40,14 @@ $\mathbb{Z}[\zeta]$ halkasında tek türlü çarpanlara ayırma olsaydı, @prop:
 Son ispat eliptik eğrilerden geçti. 1980'lerde Frey, bir $a^p + b^p = c^p$ çözümünün $y^2 = x(x - a^p)(x + b^p)$ eğrisini vereceğini, bu eğrinin modüler olamayacak kadar garip olduğunu öne sürdü. Ribet bu eğrinin modüler olamayacağını ispatladı. Böylece teorem, $\mathbb{Q}$ üzerindeki her eliptik eğrinin modüler olduğunu söyleyen Taniyama ve Shimura sanısından, bu türdeki yarı kararlı eğriler için çıkacaktı.
 
 Andrew Wiles, Haziran 1993'te Cambridge'deki derslerinde bu durumun bir ispatını duyurdu. Bir adımda bir boşluk ortaya çıktı. Richard Taylor ile birlikte onu 1994'te kapattı ve iki makale 1995'te yayımlandı [@wiles1995; @taylorwiles1995]. T4, eliptik eğrileri, modüler formları ve ispatın ana hatlarını tanıtır.
+
+## Üç farklı üs
+
+Üç üs birbirinden farklı olabildiğinde ne olur? $3^3 + 6^3 = 3^5$ denklemi bir örnektir ve orada üç tabanın hepsi 3 ile bölünür. *Beal sanısı*, bunun rastlantı olmadığını söyler: $x, y, z$ pozitif tam sayıları ve $i, j, k \geq 3$ üsleri için $x^i + y^j = z^k$ ise, bir asal sayı $x$, $y$ ve $z$'nin üçünü de böler. $1 + 2^3 = 3^2$ eşitliğinin gösterdiği gibi, üsler üzerindeki koşul gereklidir.
+
+Bu sanı, $n \geq 3$ için Fermat'nın teoremini içerir. $x^n + y^n = z^n$ ise ve bir $p$ asalı üç sayıyı da bölüyorsa, $x/p$, $y/p$, $z/p$ daha küçük bir çözümdür. Bunu, hiçbir ortak asal kalmayana kadar tekrarlayın; bu, sanıyla çelişir.
+
+Aralık 2026 itibarıyla hakem değerlendirmesinden geçmiş bir ispat bilinmemektedir. OpenAI'ın 14 Aralık 2026 tarihli bir ön baskısı, bir ispat öne sürüyor [@openai2026db]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz.
 
 ::: check chk:dio-flt
 1. $x^6 + y^6 = z^6$ denkleminin bir çözümünün $x^3 + y^3 = z^3$ denkleminin bir çözümünü verdiğini gösterin.

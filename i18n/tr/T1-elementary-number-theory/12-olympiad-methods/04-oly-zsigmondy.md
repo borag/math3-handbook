@@ -1,7 +1,7 @@
 ---
 title: Zsigmondy teoremi
 source: content/T1-elementary-number-theory/12-olympiad-methods/04-oly-zsigmondy.md
-source_hash: "478fc3fc"
+source_hash: "0aeb9359"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $n = 1, 2, 3, \dots$ için $2^n - 1$ sayıları $1, 3, 7, 15, 31, 63, 127, 255, 
 
 ::: definition def:oly-primitive-divisor (İlkel asal bölen)
 $a > b \geq 1$ aralarında asal tam sayılar ve $n \geq 1$ olsun. $p \mid a^n - b^n$ ve $1 \leq k < n$ için $p \nmid a^k - b^k$ ise $p$ asalına $a^n - b^n$ sayısının bir **ilkel asal bölen**i (primitive prime divisor) denir.
+:::
+
+::: lean def:oly-primitive-divisor
 :::
 
 $b = 1$ için bu, $a$'nın $p$ modülündeki mertebesinin $n$ olduğunu söyler. O zaman $n \mid p - 1$ olur, yani $p \equiv 1 \pmod n$ ve $p > n$.
@@ -21,7 +24,7 @@ $a > b \geq 1$ aralarında asal tam sayılar ve $n \geq 2$ olsun. O zaman iki du
 Bang $b = 1$ durumunu 1886'da [@bang1886], Zsigmondy genel durumu 1892'de ispatladı [@zsigmondy1892]. Sonuca çoğu zaman **Zsigmondy teoremi** (Zsigmondy's theorem) denir. $n = 2$ durumu bir istisnadır, çünkü $a^2 - b^2 = (a - b)(a + b)$ ve $a + b$ 2'nin kuvveti olduğunda her asal çarpan zaten $a - b$'yi böler. Örneğin $3^2 - 1 = 8$. $2^6 - 1$ durumu yukarıdaki listede gördüğümüz durumdur. @fig:oly-zsigmondy içindeki resim, $n \leq 24$ için $2^n - 1$ sayısının ilkel asal bölenlerini gösteriyor.
 
 ::: figure fig:oly-zsigmondy {fig=t1-oly-zsigmondy width=0.85}
-$2 \leq n \leq 24$ için $2^n - 1$ sayısının ilkel asal bölenleri $p$, $\log_{10} p$ olarak çizilmiştir. $n = 6$ dışında her $n$ için en az bir tane vardır. Hepsi, $p \equiv 1 \pmod n$ olduğundan, kesikli $p = n + 1$ doğrusunun üstündedir. $n = 11$ için bunlar 23 ve 89, $n = 23$ için 47 ve 178 481'dir.
+$2 \leq n \leq 24$ için $2^n - 1$ sayısının ilkel asal bölenleri $p$, $\log_{10} p$ olarak çizilmiştir. $n = 6$ dışında her $n$ için en az bir tane vardır. $p \equiv 1 \pmod n$ olduğundan, hiçbiri kesikli $p = n + 1$ doğrusunun altında değildir. $n = 11$ için bunlar 23 ve 89, $n = 23$ için 47 ve 178 481'dir.
 :::
 
 ## $a \geq 3$ için bir ispat

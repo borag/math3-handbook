@@ -1,7 +1,7 @@
 ---
 title: Uygulamalar
 source: content/T1-elementary-number-theory/04-reciprocity/07-rcp-applications.md
-source_hash: "dfcbf27b"
+source_hash: "90bac125"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Asallarla ilgili birçok soru, hangi asalların bir polinomun değerlerini böld
 
 ## İkinci dereceden polinomların asal bölenleri
 
-::: proposition prop:rcp-primes-n2-plus-1 (n² + 1, n² − 2 ve n² + n + 1 ifadelerinin asal bölenleri)
+::: proposition prop:rcp-primes-n2-plus-1 (n² + 1, n² − 2 ve n² + n + 1 ifadelerinin asal bölenleri) {lean="none: this library has only the part on n² + 1, not the other two parts"}
 $p$ tek sayı olan bir asal olsun.
 
 1. Ancak ve ancak $p \equiv 1 \pmod 4$ ise $p \mid n^2 + 1$ olacak biçimde bir $n$ tam sayısı vardır.

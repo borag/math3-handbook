@@ -1,7 +1,7 @@
 ---
 title: Gauss tam sayıları
 source: content/T1-elementary-number-theory/06-sums-of-squares/04-sqs-gaussian.md
-source_hash: "299da5a9"
+source_hash: "6fcf6144"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,16 +12,25 @@ $x^2 + y^2 = (x + yi)(x - yi)$ özdeşliği iki kare toplamını bir çarpıma �
 $a, b \in \mathbb{Z}$ olmak üzere $\alpha = a + bi$ karmaşık sayısına Gauss tam sayısı denir. Bunların kümesi $\mathbb{Z}[i]$'dir.
 :::
 
+::: lean def:sqs-gaussian-integer
+:::
+
 Her $\alpha \in \mathbb{Z}[i]$ elemanına bir **Gauss tam sayısı** (Gaussian integer) denir. Gauss tam sayılarının toplamı, farkı ve çarpımı yine Gauss tam sayısıdır. Bölünebilirlik $\mathbb{Z}$'deki gibi tanımlanır: bir $\kappa \in \mathbb{Z}[i]$ için $\alpha = \kappa \beta$ ise $\beta \mid \alpha$ olur.
 
 ::: definition def:sqs-norm (Norm)
 $\alpha = a + bi$ sayısının normu $N(\alpha) = \alpha \bar\alpha = a^2 + b^2$'dir. Burada $\bar\alpha = a - bi$'dir.
 :::
 
+::: lean def:sqs-norm
+:::
+
 Yani $N(\alpha) = |\alpha|^2$ sayısı, $\alpha$ **Gauss tam sayısının normu**dur (norm of a Gaussian integer). Bu sayı negatif olmayan bir tam sayıdır, yalnızca $\alpha = 0$ için sıfırdır ve $N(\alpha \beta) = N(\alpha) N(\beta)$ olur; bu da yine @prop:sqs-brahmagupta özdeşliğidir. $\beta \mid \alpha$ ise $\mathbb{Z}$'de $N(\beta) \mid N(\alpha)$ olur. 1'in bölenlerine tersinir eleman denir. Bir tersinir elemanın normu 1'i böler, bu yüzden tersinir elemanlar $\pm 1$ ve $\pm i$'dir. İki Gauss tam sayısından biri diğerinin tersinir bir elemanla çarpımıysa bunlar ilişkili elemanlardır.
 
 ::: definition def:sqs-gaussian-prime (Gauss asalı)
 Bir $\pi$ Gauss tam sayısı 0 değilse, tersinir değilse ve her böleni ya tersinir bir eleman ya da $\pi$'nin bir ilişkili elemanı ise $\pi$'ye asal denir.
+:::
+
+::: lean def:sqs-gaussian-prime
 :::
 
 Böyle bir $\pi$ sayısına **Gauss asalı** (Gaussian prime) denir. $N(\pi)$, $\mathbb{Z}$'nin bir asalıysa $\pi$ bir Gauss asalıdır. Çünkü bir bölenin normu 1 ya da $N(\pi)$'dir ve normu $N(\pi)$ olan bir $\beta$ böleni, $N(\kappa) = 1$ olacak biçimde $\pi = \kappa \beta$ verir. Böylece $1 + i$, $2 + i$ ve $3 + 2i$ Gauss asalıdır, $5 = (2 + i)(2 - i)$ ise değildir.
@@ -37,6 +46,9 @@ $\alpha / \beta$ karmaşık sayısını $s, t$ rasyonel olmak üzere $s + ti$ di
 $$
 N(\rho) = |\alpha / \beta - \kappa|^2 \, N(\beta) = \bigl( (s - m)^2 + (t - n)^2 \bigr) N(\beta) \leq \tfrac12 N(\beta) .
 $$
+:::
+
+::: lean prop:sqs-gaussian-division
 :::
 
 Bölmedeki $\kappa$ sayısı, @fig:sqs-gaussian-division içindeki resimde görüldüğü gibi $\alpha / \beta$'ya en yakın kafes noktasıdır.
@@ -73,6 +85,9 @@ $\pi$ bir Gauss asalı olsun. $\pi$, $\pi \bar\pi = N(\pi)$ sayısını böler. 
 $N(\pi) = p$ ise $\pi = a + bi$ ve $a^2 + b^2 = p$ olur. Bu durumda ya $p = 2$ olur ve $\pi$, $1 + i$'nin ilişkili elemanıdır ya da $p \equiv 1 \pmod 4$ olur. $N(\pi) = p^2$ ise $N(\kappa) = 1$ olacak biçimde $p = \kappa \pi$ olur, yani $p$'nin kendisi bir Gauss asalıdır. Bu, $p = 2$ ve $p \equiv 1 \pmod 4$ için geçersizdir, çünkü $p = (a + bi)(a - bi)$ ve çarpanların normu $p$'dir. Dolayısıyla $p \equiv 3 \pmod 4$ olur.
 
 Tersine, listedeki asal normlu her sayı bir Gauss asalıdır. $q \equiv 3 \pmod 4$ olan bir $q$ asalı da öyledir: tersinir olmayan ve ilişkili eleman da olmayan bir $\beta$ çarpanının normu $q$ olurdu, ama $q$ iki karenin toplamı değildir. Son olarak, bir $\varepsilon$ tersinir elemanı için $a - bi = \varepsilon (a + bi)$ ise dört tersinir elemanı denemek $a = 0$, $b = 0$ ya da $a = \pm b$ verir; $a^2 + b^2$ tek sayı olan bir asal olduğundan bu imkânsızdır.
+:::
+
+::: lean thm:sqs-gaussian-primes
 :::
 
 @fig:sqs-gaussian-plane içindeki resim, normu 400'ün altında olan Gauss asallarını gösterir. Tersinir elemanlarla çarpma ve eşlenik alma asalları asallara götürdüğü için resim, karenin simetrileri altında değişmez.

@@ -1,7 +1,7 @@
 ---
 title: Sonsuz sürekli kesirler
 source: content/T1-elementary-number-theory/07-continued-fractions/03-cfr-infinite.md
-source_hash: "8612faa3"
+source_hash: "9ef24ad6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$
 x - \frac{p_n}{q_n} = \frac{p_{n-1} q_n - p_n q_{n-1}}{q_n (x_{n+1} q_n + q_{n-1})} = \frac{(-1)^n}{q_n (x_{n+1} q_n + q_{n-1})}
 $$
 İkinci eşitlik @prop:cfr-determinant gereğince geçerlidir. $a_{n+1} < x_{n+1} < a_{n+1} + 1$ olduğundan $x_{n+1} q_n + q_{n-1}$ sayısı $q_{n+1}$ sayısından büyük, $q_{n+1} + q_n$ sayısından küçüktür. Son olarak $q_{n+1} \geq q_n$ olur.
+:::
+
+::: lean thm:cfr-error
 :::
 
 Demek ki $p_n/q_n \to x$ olur ve $x = [a_0; a_1, a_2, \dots]$ yazarız. $(-1)^n$ işareti, yakınsayanların sırayla $x$'in altında ve üstünde kaldığını söyler. @fig:cfr-convergents-line bunu $\sqrt 2$ için, @fig:cfr-error ise $\pi$ için hatayı gösterir.

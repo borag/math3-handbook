@@ -1,7 +1,7 @@
 ---
 title: Üç kare ve Waring problemi
 source: content/T1-elementary-number-theory/06-sums-of-squares/06-sqs-three-waring.md
-source_hash: "99b6df70"
+source_hash: "e21087cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $a, b \geq 0$ tam sayılar olmak üzere $n = 4^a (8b + 7)$ ise $n$, üç karenin
 
 ::: proof
 $a$ üzerinde tümevarım kullanırız. Bir kare, 8 modülünde $0$, $1$ ya da $4$'tür. Bu yüzden üç karenin toplamı 8 modülünde $0, 1, 2, 3, 4, 5, 6$ değerlerinden biridir, hiçbir zaman 7 olmaz. Bu, $a = 0$ durumunu çözer. $a \geq 1$ olsun ve $n = x^2 + y^2 + z^2$ olduğunu varsayalım. O zaman $4 \mid n$ olur. Bir kare, 4 modülünde $0$ ya da $1$'dir. Bu yüzden üç karenin hepsi 4 modülünde $0$'dır ve $x, y, z$ çifttir. O zaman $n/4 = (x/2)^2 + (y/2)^2 + (z/2)^2$ olur ve $n/4 = 4^{a-1}(8b + 7)$ olduğundan bu, tümevarım hipoteziyle çelişir.
+:::
+
+::: lean prop:sqs-three-squares-obstruction
 :::
 
 Karşıtına **üç kare teoremi** (three-square theorem) denir. Legendre bunu 1798'de eksik bir ispatla ifade etti [@legendre1798]. Gauss ise 1801'de kuadratik formlar teorisiyle tam bir ispat verdi [@gauss1801]. Biz teoremi ispatsız veriyoruz.

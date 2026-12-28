@@ -1,7 +1,7 @@
 ---
 title: Vieta atlaması
 source: content/T1-elementary-number-theory/12-olympiad-methods/03-oly-vieta.md
-source_hash: "4eabb34e"
+source_hash: "91f55dd0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 x' = B(y) - x, \qquad \text{ve} \qquad x' = C(y)/x \ \text{ eğer } x \neq 0 ,
 $$
 öbür köktür ve $(x', y)$ yine bir tam sayı çözümüdür. $(x, y)$ ikilisinden $(x', y)$ ikilisine geçen adıma, ya da aynı adımın $y$ için yapılmasına bir Vieta adımı denir. Bu tür adımları kullanan bir inişe (@prop:dio-descent) **Vieta atlaması** (Vieta jumping) denir.
+:::
+
+::: lean def:oly-vieta-jump
 :::
 
 $x'$ için birinci biçim, onun bir tam sayı olduğunu gösterir. İkinci biçim ise büyüklüğünü ve işaretini sınırlar. Girişteki problem şudur.

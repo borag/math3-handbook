@@ -1,7 +1,7 @@
 ---
 title: Ondalık periyotlar ve Artin sanısı
 source: content/T1-elementary-number-theory/02-primitive-roots/07-ord-decimals.md
-source_hash: "4153d036"
+source_hash: "e82fd72a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $a$, $-1$ olmayan ve tam kare olmayan bir tam sayı olsun. O zaman $a$, sonsuz s
 
 İki istisna gereklidir. $-1$ tersinir elemanının mertebesi en çok 2'dir. $a = b^2$ tam karesi için, $b$'yi bölmeyen ve tek sayı olan her $p$ asalı için $a^{(p-1)/2} = b^{p-1} \equiv 1$ olur, dolayısıyla mertebesi en çok $(p - 1)/2$'dir. Emil Artin, **Artin sanısı**nı (Artin's conjecture) 1927'de ortaya attı. Ayrıca $a$'nın ilkel kök olduğu asalların oranı için bir tahmin de verdi. $a = 2$ ve $a = 10$ için tahmini yaklaşık $0.3739558$'dir ve bu, yukarıdaki sayımlara yakındır.
 
-Bilinenler daha azdır ve bu kitaptaki her şeyden daha zordur. 1967'de Christopher Hooley, sanıyı Artin'in oranıyla birlikte, sayı cisimlerine bağlı fonksiyonların sıfırları hakkında ispatlanmamış bir iddia olan genelleştirilmiş Riemann hipotezi altında ispatladı [@hooley1967]. 1986'da Roger Heath-Brown, ispatlanmamış hiçbir hipotez olmadan, sanıyı sağlamayan $a$ asallarının en çok iki tane olduğunu ispatladı [@heathbrown1986]. Yani 2, 3 ve 5'ten en az biri sonsuz sayıda asal modülünde bir ilkel köktür. Ama hiçbir $a$ için, 2 için bile, hakem değerlendirmesinden geçmiş bir ispat Aralık 2026 itibarıyla bilinmemektedir. OpenAI'ın 4 Ekim 2026 tarihli bir ön baskısı, $-1$ ve tam kareler dışındaki her $a$ tam sayısının sonsuz sayıda asal modülünde bir ilkel kök olduğunu öne sürüyor [@openai2026l]. Ön baskı Artin'in oranını öne sürmez ve bu bölüm onu kullanmaz.
+Bilinenler daha azdır ve bu kitaptaki her şeyden daha zordur. 1967'de Christopher Hooley, sanıyı Artin'in oranıyla birlikte, sayı cisimlerine bağlı fonksiyonların sıfırları hakkında ispatlanmamış bir iddia olan genelleştirilmiş Riemann hipotezi altında ispatladı [@hooley1967]. 1986'da Roger Heath-Brown, ispatlanmamış hiçbir hipotez olmadan, sanıyı sağlamayan $a$ asallarının en çok iki tane olduğunu ispatladı [@heathbrown1986]. Yani 2, 3 ve 5'ten en az biri sonsuz sayıda asal modülünde bir ilkel köktür. Ama hiçbir $a$ için, 2 için bile, hakem değerlendirmesinden geçmiş bir ispat Aralık 2026 itibarıyla bilinmemektedir. OpenAI'ın 4 Ekim 2026 tarihli bir ön baskısı, $-1$ ve tam kareler dışındaki her $a$ tam sayısının sonsuz sayıda asal modülünde bir ilkel kök olduğunu öne sürüyor [@openai2026l]. Ön baskı Artin'in oranını öne sürmez. 11 Aralık 2026 tarihli ikinci bir ön baskı, Hooley'nin kullandığı hipotezi öne sürüyor [@openai2026da]. Bu satırlar yazılırken iki ön baskı da hakem değerlendirmesinden geçmemiştir ve bu bölüm onları kullanmaz.
 
 ::: check chk:ord-decimals
 1. @prop:ord-decimal-period ile $1/21$ ve $1/27$ sayılarının ondalık periyotlarını bulun.

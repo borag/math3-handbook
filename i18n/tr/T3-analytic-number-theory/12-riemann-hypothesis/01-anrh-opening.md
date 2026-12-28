@@ -1,12 +1,12 @@
 ---
 title: "İfade ve kanıtlar"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/01-anrh-opening.md
-source_hash: "65b839f6"
+source_hash: "bf15b60d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Kritik şeritteki ilk sıfırların yükseklikleri 14.1347, 21.0220 ve 25.0109'dur ve üçünün de gerçek kısmı $\frac12$'dir. [[riemann-hypothesis|Riemann hipotezi]], $\zeta(s)$'nin aşikâr olmayan her $\rho = \beta_\rho + i\gamma_\rho$ sıfırı için $\beta_\rho = \frac12$ olduğunu söyler. [[generalized-riemann-hypothesis|Genelleştirilmiş Riemann hipotezi]] aynısını bütün $\chi$ karakterlerinin $L(s, \chi)$ fonksiyonları için söyler (@def:anzr-grh). İkisi de çözülmemiştir.
+Kritik şeritteki ilk sıfırların yükseklikleri 14.1347, 21.0220 ve 25.0109'dur ve üçünün de gerçek kısmı $\frac12$'dir. [[riemann-hypothesis|Riemann hipotezi]], $\zeta(s)$'nin aşikâr olmayan her $\rho = \beta_\rho + i\gamma_\rho$ sıfırı için $\beta_\rho = \frac12$ olduğunu söyler. [[generalized-riemann-hypothesis|Genelleştirilmiş Riemann hipotezi]] aynısını bütün $\chi$ karakterlerinin $L(s, \chi)$ fonksiyonları için söyler (@def:anzr-grh). Aralık 2026 itibarıyla ikisinin de hakem değerlendirmesinden geçmiş bir ispatı ya da çürütmesi yoktur. OpenAI'ın 11 Aralık 2026 tarihli bir ön baskısı, ikisini de ve her sayı cisminin zeta fonksiyonu için aynı ifadeyi öne sürüyor [@openai2026da]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz.
 
 ## Dört nokta ya da iki nokta
 

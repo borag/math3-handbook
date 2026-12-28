@@ -1,7 +1,7 @@
 ---
 title: Merkezî binom katsayısı
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/03-cheb-central.md
-source_hash: "e19c3037"
+source_hash: "6bcd6a1c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$
 
 ::: proof
 Binom teoremi (@thm:binomial-theorem) gereğince $\binom{2n}{k}$ biçimindeki $2n + 1$ sayının toplamı $(1 + 1)^{2n} = 4^n$ eder. Hepsi pozitiftir, bu yüzden $\binom{2n}{n} < 4^n$ olur. Alt sınır için baştaki ve sondaki iki terimi, $\binom{2n}{0} + \binom{2n}{2n} = 2$, tek bir terimde birleştirin. Geriye toplamı $4^n$ olan $2n$ terim kalır ve bunların en büyüğü ortalamaları olan $4^n/(2n)$'den küçük olamaz. En büyük terim $\binom{2n}{n}$'dir, çünkü $k < n$ için $\binom{2n}{k + 1}/\binom{2n}{k} = (2n - k)/(k + 1) \geq 1$. Bu terim ayrıca en az 2'dir.
+:::
+
+::: lean prop:cheb-central-bounds
 :::
 
 Demek ki $\log \binom{2n}{n}$, $n \log 4 - \log 2n$ ile $n \log 4$ arasındadır. $n = 30$ için sınırlar $1.9 \cdot 10^{16}$ ve $1.2 \cdot 10^{18}$'dir ve $\binom{60}{30} = 118\,264\,581\,564\,861\,424$ bunların arasında kalır.
@@ -46,6 +49,9 @@ $n \geq 1$ olsun, $p$ bir asal olsun ve $N = \binom{2n}{n}$ olsun.
 (3) Burada $p^2 > 2n$, $\lfloor 2n/p \rfloor = 1$ ve $\lfloor n/p \rfloor = 0$ olur, bu yüzden toplam $1$'dir.
 
 (4) Burada $1 \leq n/p < 3/2$ olur, bu yüzden $\lfloor n/p \rfloor = 1$ ve $\lfloor 2n/p \rfloor = 2$ ve $k = 1$ terimi 0'dır. Ayrıca $p > 2n/3 \geq 2$, yani $p \geq 3$ ve $p^2 \geq 3p > 2n$. Böylece öbür terimler de 0'dır.
+:::
+
+::: lean prop:cheb-central-primes
 :::
 
 @fig:cheb-central içindeki resim bu olguları $n = 30$ için gösteriyor. 31'den 59'a kadar olan asallar birer kez görünür. $(20, 30]$ aralığındaki 23 ve 29 asalları görünmez. $\sqrt{60} < 8$ değerine kadar olan asallar daha yüksek kuvvetlerle görünebilir, ama bunların en büyüğü olan $2^4 = 16$ yine de 60'ın altındadır.

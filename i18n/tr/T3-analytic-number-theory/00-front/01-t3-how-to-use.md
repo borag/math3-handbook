@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/T3-analytic-number-theory/00-front/01-t3-how-to-use.md
-source_hash: "b3bf7e4c"
+source_hash: "a45157dd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Bir kestirim önce sayılarda görülür. Sonra tanımlar, tam ispatlı teoremler ve daha fazla örnek gelir. Uzun bir ispat, sözlerle anlatılan planıyla başlar. Adı “Dikkat” olan bir kutu, yapılması kolay bir hatanın adını koyar.
 5. Algoritmalar. Her bölüm Go dilinde programlarla birlikte algoritmalar verir. Bloklar hâlinde çalışan bir elek, hatası için bir sınırla birlikte zeta fonksiyonu, sıfırlardan elde edilen asallar ve her modül için en büyük hatanın hepsinin birden bulunması bunlara örnektir. Programlar kitabın kaynağındaki `examples/T3` klasöründedir ve sayılarını kontrol eden testlerle birliktedir.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de $\zeta(s)$ ve $L(s, \chi)$'nin fonksiyonel denklemleri, Dirichlet teoremi ve hata terimi olmadan asal sayı teoremi vardır; sonuncusu $q$ modülündeki bir sınıf için de vardır. Sıfırsız bölge, büyük elek ve Siegel ve Walfisz teoremi yoktur; bu yüzden sonraki bölümlerin teoremlerinin çoğu hâlâ biçimsel bir ispat bekler. Her bölümde bir Lean alıştırması vardır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de $\zeta(s)$ ve $L(s, \chi)$'nin fonksiyonel denklemleri, Dirichlet teoremi ve hata terimi olmadan asal sayı teoremi vardır; sonuncusu $q$ modülündeki bir sınıf için de vardır. Sıfırsız bölge, büyük elek ve Siegel ve Walfisz teoremi yoktur; bu yüzden sonraki bölümlerin teoremlerinin çoğu hâlâ biçimsel bir ispat bekler. Her bölümde bir Lean alıştırması vardır. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevaplar bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

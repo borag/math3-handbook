@@ -1,7 +1,7 @@
 ---
 title: "Şeritte büyüme"
 source: content/T3-analytic-number-theory/02-zeta-critical-strip/05-anzf-growth.md
-source_hash: "75c57d8b"
+source_hash: "763958f9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Kritik doğru üzerindeki $\frac14$ üssüne **dışbükeylik sınırı** (conve
 $\zeta(\sigma + it) = O_\varepsilon(|t|^{a + \varepsilon})$ olan $a$ üsleri. $\sigma \ge 1$ ve $\sigma \le 0$ için üs bilinir (düz çizgi). Aralarında dışbükeylik sınırı doğru parçasıdır (kesik çizgi). Lindelöf hipotezi olanaklı en alçak eğriyi verir (noktalı). $\sigma = \frac12$'deki nokta $\frac{13}{84}$ değeridir.
 :::
 
-Burada üç olgu ispatsız ifade edilir. Kritik doğru üzerindeki $\frac16$ üssü Hardy, Littlewood ve Weyl'e aittir [@titchmarsh1986, Bölüm 5]. 2026'da bilinen en iyi üs $\frac{13}{84} = 0.1547\ldots$'dir [@bourgain2017]. Lindelöf hipotezi üssün $0$ olduğunu, yani $\zeta(\frac12 + it) = O_\varepsilon(|t|^\varepsilon)$ olduğunu söyler [@lindelof1908]. İspatlanmamıştır. Bölüm 12 onun Riemann hipotezinden çıktığını gösterir. $|\zeta(\frac12 + it)|$'nin $1 \le t \le T$ için maksimumu, @exr:anzf-unbounded gereğince, $T$ büyürken sınırlı değildir.
+Burada üç olgu ispatsız ifade edilir. Kritik doğru üzerindeki $\frac16$ üssü Hardy, Littlewood ve Weyl'e aittir [@titchmarsh1986, Bölüm 5]. 2026'da bilinen en iyi üs $\frac{13}{84} = 0.1547\ldots$'dir [@bourgain2017]. Lindelöf hipotezi üssün $0$ olduğunu, yani $\zeta(\frac12 + it) = O_\varepsilon(|t|^\varepsilon)$ olduğunu söyler [@lindelof1908]. Aralık 2026 itibarıyla hakem değerlendirmesinden geçmiş bir ispatı yoktur. Bölüm 12 onun Riemann hipotezinden çıktığını gösterir. OpenAI'ın 11 Aralık 2026 tarihli bir ön baskısı, Riemann hipotezini öne sürüyor [@openai2026da]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz. $|\zeta(\frac12 + it)|$'nin $1 \le t \le T$ için maksimumu, @exr:anzf-unbounded gereğince, $T$ büyürken sınırlı değildir.
 
 ## 1 doğrusunun yakınında
 

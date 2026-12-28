@@ -1,7 +1,7 @@
 ---
 title: Tersinir bir elemanın mertebesi
 source: content/T1-elementary-number-theory/02-primitive-roots/01-ord-order.md
-source_hash: "f3ef0093"
+source_hash: "e9b9fea2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Euler teoremi, her tersinir elemanı 1'e götüren bir üs verir. Tek tek tersin
 
 ::: definition def:ord-order (n modülünde mertebe)
 $n \geq 2$ ve $\gcd(a, n) = 1$ olsun. $a^k \equiv 1 \pmod n$ koşulunu sağlayan en küçük $k \geq 1$ tam sayısına $a$'nın $n$ modülündeki **çarpımsal mertebe**si (multiplicative order) denir. Bunu $\operatorname{ord}_n(a)$ ile yazarız ve çoğu zaman kısaca $a$'nın mertebesi deriz.
+:::
+
+::: lean def:ord-order
 :::
 
 Mertebe vardır, çünkü @prop:euler-theorem gereğince $a^{\varphi(n)} \equiv 1$ olur, yani $k \geq 1$ olan bir üs işe yarar. Yalnızca tersinir elemanların mertebesi vardır: $k \geq 1$ için $a^k \equiv 1$ ise $a \cdot a^{k-1} \equiv 1$ olur, dolayısıyla $a$ tersinir elemandır. 11 modülündeki mertebeler şunlardır:
@@ -26,6 +29,9 @@ $\gcd(a, n) = 1$ ve $d = \operatorname{ord}_n(a)$ olsun. O zaman ancak ve ancak 
 
 ::: proof
 $m$'yi $d$'ye bölün: $0 \leq r < d$ olmak üzere $m = qd + r$. O zaman $a^m = (a^d)^q a^r \equiv a^r$ olur. $a^m \equiv 1$ ise $a^r \equiv 1$ olur ve $d$, 1 veren en küçük pozitif üs olduğundan $r = 0$ çıkar. Yani $d \mid m$. Tersine, $m = qd$ ise $a^m = (a^d)^q \equiv 1$ olur. İkinci iddia için $i \geq j$ alın ve $a^i \equiv a^j$ denkliğini $a^j$'nin tersiyle çarpın: bu denklik ancak ve ancak $a^{i-j} \equiv 1$ ise, yani $d \mid i - j$ ise sağlanır. Euler teoremi ve birinci iddia $d \mid \varphi(n)$ sonucunu verir.
+:::
+
+::: lean prop:ord-divides
 :::
 
 Demek ki $1, a, a^2, \dots, a^{d-1}$ kuvvetleri $d$ farklı tersinir elemandır ve bunlardan sonra liste $d$ periyoduyla tekrar eder. Tersinir elemanların saatinde $a$'nın kuvvetleri, @fig:ord-opening içindeki resimde olduğu gibi, $d$ uzunluğunda kapalı bir devir oluşturur. Önerme büyük kuvvetleri de kolaylaştırır. 11 modülünde $5 \mid 1000$ olduğundan $3^{1000} \equiv 1$ olur.
@@ -48,6 +54,9 @@ $$
 
 ::: proof
 $g = \gcd(k, d)$ olsun. @prop:ord-divides gereğince ancak ve ancak $d \mid km$ ise $(a^k)^m \equiv 1$ olur. $g$'ye bölün: bu ancak ve ancak $d/g$, $(k/g) m$'yi bölüyorsa sağlanır. $\gcd(d/g, k/g) = 1$ olduğundan, Öklid lemması gereğince bu ancak ve ancak $d/g \mid m$ ise sağlanır. Demek ki bu koşulu sağlayan en küçük $m \geq 1$, $d/g$'dir.
+:::
+
+::: lean prop:ord-order-of-power
 :::
 
 11 modülünde 2'nin mertebesi 10'dur. Dolayısıyla $4 = 2^2$ için mertebe $10/2 = 5$, $10 \equiv 2^5$ için mertebe $10/5 = 2$ ve $8 = 2^3$ için mertebe 10'dur. Tablo da bunu gösterir. $a, a^2, \dots, a^d$ kuvvetlerinden tam $\varphi(d)$ tanesinin mertebesi $d$'dir, yani olabilecek en büyük değerdir: $d$ ile aralarında asal olan her $k \leq d$ için bir tane.

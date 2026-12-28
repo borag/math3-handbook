@@ -1,7 +1,7 @@
 ---
 title: Çarpımsal fonksiyonlar
 source: content/T1-elementary-number-theory/05-arithmetic-functions/02-arf-multiplicative.md
-source_hash: "beb4f552"
+source_hash: "4995befc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 f(mn) = f(m) f(n) \quad \text{eğer } \gcd(m, n) = 1 .
 $$
 $f(1) = 1$ ise ve her $m$ ve $n$ için $f(mn) = f(m) f(n)$ ise $f$ tam çarpımsaldır.
+:::
+
+::: lean def:arf-multiplicative
 :::
 
 Böyle bir $f$ fonksiyonuna **çarpımsal fonksiyon** (multiplicative function), ikinci durumda ise **tam çarpımsal fonksiyon** (completely multiplicative function) denir. $f(1) = 1$ koşulu yalnızca sıfır fonksiyonunu dışarıda bırakır: aralarında asal $m, n$ için $f(mn) = f(m) f(n)$ ise ve bir $n$ için $f(n) \neq 0$ ise, $f(n) = f(n \cdot 1) = f(n) f(1)$ eşitliği $f(1) = 1$ olmasını gerektirir.
@@ -60,6 +63,9 @@ F(mn) = \sum_{d_1 \mid m} \sum_{d_2 \mid n} f(d_1) f(d_2) = \Big( \sum_{d_1 \mid
 $$
 :::
 
+::: lean thm:arf-multiplicative-sum
+:::
+
 $f = \mathbf{1}$ alındığında teorem $\tau$'nun çarpımsal olduğunu, $f(n) = n^k$ alındığında $\sigma_k$ için aynısını gösterir. Asal kuvvetlerindeki değerleri bulmak kolaydır: $p^a$'nın bölenleri $1, p, \dots, p^a$ sayılarıdır.
 
 ::: proposition prop:arf-tau-sigma-formulas (Tau ve sigma için formüller)
@@ -71,6 +77,9 @@ $$
 
 ::: proof
 @thm:arf-multiplicative-sum gereğince her fonksiyon çarpımsaldır, bu yüzden $n = p^a$ almak yeterlidir. Bölenleri $0 \leq j \leq a$ için $p^j$ sayılarıdır. Bunlardan $a + 1$ tane vardır ve $k$. kuvvetlerinin toplamı $1 + p^k + \dots + p^{ka} = (p^{k(a+1)} - 1)/(p^k - 1)$ geometrik toplamıdır.
+:::
+
+::: lean prop:arf-tau-sigma-formulas
 :::
 
 @fig:arf-divisor-lattice içindeki resim, toplamın neden çarpanlarına ayrıldığını gösterir. $72 = 2^3 \cdot 3^2$ sayısının bölenleri bir ızgara oluşturur; 3'ün her kuvveti için bir satır vardır. Her satır, 3'ün bir kuvveti ile $1, 2, 4, 8$ satırının çarpımıdır, bu yüzden satırların toplamları $15$, $45$ ve $135$ olur ve $\sigma(72) = 15 \cdot (1 + 3 + 9) = 195$ bulunur.

@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/T4-elliptic-curves/00-front/01-t4-how-to-use.md
-source_hash: "137d95f0"
+source_hash: "67843355"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Her bölümün parçaları aynıdır.
 
 Birkaç teorem ispatsız verilir, çünkü ispatları lisansüstü kitapların araçlarını gerektirir. $\mathbb{Q}$ üzerindeki eğrilerin burulması hakkındaki Mazur teoremi, modülerlik teoremi ve Tunnell teoremi bunlar arasındadır. Metin her birini işaretler, ispatının nerede bulunacağını söyler ve teoremi örnekler üzerinde kontrol eder.
 
-Bu kitapta Lean kodu içeren kutu yoktur. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Bu kitabın birçok tanımı serinin kütüphanesinde Lean ile yazılmıştır ve her bölümde Lean ile yapılan bir alıştırma vardır. F1, Bölüm 12 Lean okumayı öğretir. Lean kütüphanesi Mathlib'de Weierstrass denklemleri, bunların değişmezleri ve nokta grubu vardır. Mathlib'de Hasse sınırı, Nagell-Lutz teoremi ve $\mathbb{Q}$ üzerinde Mordell teoremi yoktur; bu yüzden bunların henüz Lean ispatı yoktur.
+Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Her bölümde Lean ile yapılan bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean okumayı öğretir. Lean kütüphanesi Mathlib'de Weierstrass denklemleri, bunların değişmezleri ve nokta grubu vardır. Mathlib'de Hasse sınırı, Nagell-Lutz teoremi ve $\mathbb{Q}$ üzerinde Mordell teoremi yoktur.
 
 ## Nasıl okunmalı
 

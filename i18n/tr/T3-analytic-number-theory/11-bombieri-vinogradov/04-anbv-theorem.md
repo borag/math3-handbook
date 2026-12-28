@@ -1,7 +1,7 @@
 ---
 title: "Teorem"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/04-anbv-theorem.md
-source_hash: "964b814a"
+source_hash: "fec82b49"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $$ \sum_{q \le Q} \ \max_{y \le x} \ \max_{\gcd(a, q) = 1} \Big| \psi(y; q, a) -
 Sabit yalnızca $A$'ya bağlıdır ve bu ispat onu hesaplamanın bir yolunu vermez.
 :::
 
-Bu teoreme [[bombieri-vinogradov-theorem|**Bombieri-Vinogradov teoremi**]] (Bombieri-Vinogradov theorem) denir. Logaritmanın kuvveti farkıyla, genelleştirilmiş Riemann hipotezinin ulaştığı $Q$'ya ulaşır.
+Bu teoreme **Bombieri-Vinogradov teoremi** (Bombieri-Vinogradov theorem) denir. Logaritmanın kuvveti farkıyla, genelleştirilmiş Riemann hipotezinin ulaştığı $Q$'ya ulaşır.
 
 ::: proof
 $L = \log x$, $R_1 = L^{A + 5}$ ve $1 \le Q \le \sqrt x \, L^{-B}$ olsun. Sol taraf, $E^*(x, q)$'ların toplamıdır. @eq:anbv-collected eşitsizliğinden başlarız ve oradaki iç toplamları @lem:anbv-phi-sum içindeki üçüncü maddeyle sınırlarız; bu sınır en çok $\frac{C(1 + L)}{\varphi(r)}$'dir. Üç katkı vardır.

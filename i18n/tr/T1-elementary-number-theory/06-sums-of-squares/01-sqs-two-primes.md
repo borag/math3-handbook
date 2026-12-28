@@ -1,7 +1,7 @@
 ---
 title: Hangi asallar iki karenin toplamıdır
 source: content/T1-elementary-number-theory/06-sums-of-squares/01-sqs-two-primes.md
-source_hash: "a85eb8bf"
+source_hash: "a18e1fe9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ $$
 x^2 + y^2 \equiv x^2 + a^2 x^2 = (1 + a^2) x^2 \equiv 0 \pmod p ,
 $$
 Öte yandan $0 < x^2 + y^2 < 2p$ olur. Bu aralıktaki $p$ katı yalnızca $p$'nin kendisidir, dolayısıyla $p = x^2 + y^2$ olur.
+:::
+
+::: lean thm:sqs-two-squares-prime
 :::
 
 Bu sonuca **iki kare teoremi** (two-square theorem) ya da Fermat'nın iki kare teoremi denir. $p = 13$ için $5^2 = 25 \equiv -1$ olduğundan $a = 5$ alırız. @fig:sqs-thue-box içindeki kutu $x = 3$, $y = 2$ verir ve gerçekten $13 = 3^2 + 2^2$ olur.

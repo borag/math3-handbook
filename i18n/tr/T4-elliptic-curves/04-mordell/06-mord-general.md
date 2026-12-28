@@ -1,7 +1,7 @@
 ---
 title: Genel durum ve Weil
 source: content/T4-elliptic-curves/04-mordell/06-mord-general.md
-source_hash: "b9601460"
+source_hash: "cc5160b4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $c_P$ fonksiyonu, A5'teki Kummer teorisinde (@thm:kumm-pure) $\sigma(\alpha)/\al
 
 Argümanın öbür yarısı $E(K)/2E(K)$ grubunun sonlu olmasıdır. $K$ üzerinde eğri $y^2 = (x - e_1)(x - e_2)(x - e_3)$ olur ve
 $$ P \mapsto (x - e_1, x - e_2) \in (K^\times/K^{\times 2})^2 $$
-dönüşümü $\alpha$'yı genelleştirir. Mertebesi 2 olan noktalarda uygun biçimde tanımlandığında $E(K)/2E(K)$ üzerinde birebirdir. Görüntüsü, $K$'nın $2\Delta$'yı bölmeyen her asalında değerlemesi çift olan sınıflar arasındadır. Bu alt grup sonludur, çünkü $K$'nın sınıf grubu sonludur ve tersinir elemanlar grubu sonlu üreteçlidir. Bu cilt, cebirsel sayı teorisinin bu iki olgusunu ispatlamaz. Argümanın tamamı için [@silverman2009, Kısım VIII.1 ve Önerme X.1.4] kaynağına, $\mathbb{Q}$ üzerindeki dönüşüm için Bölüm 5'e bakın.
+dönüşümü $\alpha$'yı genelleştirir. Mertebesi 2 olan noktalarda uygun biçimde tanımlandığında $E(K)/2E(K)$ üzerinde birebirdir. Görüntüsü, $K$'nın $2\Delta$'yı bölmeyen her asalında değerlemesi çift olan sınıflar arasındadır. Bu alt grup sonludur, çünkü $K$'nın sınıf grubu sonludur ve tersinir elemanlar grubu sonlu üreteçlidir. Bu cilt, cebirsel sayı teorisinin bu iki olgusunu ispatlamaz. T2 her ikisini de ispatlar (@thm:fcls-finite, @thm:unth-dirichlet). Argümanın tamamı için [@silverman2009, Kısım VIII.1 ve Önerme X.1.4] kaynağına, $\mathbb{Q}$ üzerindeki dönüşüm için Bölüm 5'e bakın.
 
 Bunu kabul edersek $E(\mathbb{Q})/2E(\mathbb{Q})$ grubu, çekirdeği sonlu olan sonlu bir gruba gider, dolayısıyla sonludur. Bu, Mordell teoreminin ispatını tamamlar: iniş teoremi, @sec:mord-weak kısmındaki gibi, @eq:mord-integral modelinin naif yüksekliğiyle uygulanır. İspat bu ciltte, mertebesi 2 olan rasyonel noktası bulunan eğriler için tamdır. Diğer eğrilerde ispat, $K$ üzerindeki anılan sonluluğa dayanır.
 

@@ -1,7 +1,7 @@
 ---
 title: Tüm çözümler
 source: content/T1-elementary-number-theory/08-pell/04-pell-all.md
-source_hash: "bd43da7b"
+source_hash: "bab1cd17"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Pozitif çözümler büyüklüklerine göre sıralanır, bu yüzden bir en küç
 
 ::: definition def:pell-fundamental (Esas çözüm)
 $x^2 - d y^2 = 1$ denkleminin, $y_1$ değeri en küçük olan $(x_1, y_1)$ pozitif çözümüne **esas çözüm** (fundamental solution) denir. $\varepsilon = x_1 + y_1 \sqrt d$ sayısına da esas çözüm deriz.
+:::
+
+::: lean def:pell-fundamental
 :::
 
 @lem:pell-sizes gereğince $\varepsilon$, $\mathbb{Z}[\sqrt d]$ içinde normu 1 olan ve 1'den büyük en küçük sayıdır. @thm:pell-from-cf gereğince, periyot uzunluğu $k$ çiftse $(x_1, y_1) = (p_{k-1}, q_{k-1})$, $k$ tek sayıysa $(p_{2k-1}, q_{2k-1})$ olur. Aşağıdaki tablo birkaç örnek verir.
@@ -37,6 +40,9 @@ Farklı $(\pm 1, n)$ ikilileri farklı çözümler verir. Pozitif çözümler, i
 $\pm\varepsilon^n$ sayılarının hepsi farklıdır, çünkü pozitif olanlar $n$ ile birlikte kesin artar. @lem:pell-sizes gereğince pozitif çözümler 1'den büyük olanlardır, yani $n \geq 1$ için $\varepsilon^n$.
 :::
 
+::: lean thm:pell-all-solutions
+:::
+
 Demek ki çözümlerin grubu $\{\pm 1\} \times \{\varepsilon^n\}$ grubudur, yani mertebesi 2 olan bir grup ile sonsuz bir devirli grubun çarpımıdır. $d = 2$ için her çözüm $\pm(3 + 2\sqrt 2)^n$ biçimindedir ve @fig:pell-composition içindeki resim 1'in yörüngesini gösterir.
 
 ## İndirgeme bağıntısı
@@ -53,6 +59,9 @@ ayrıca her iki dizi de $u_{n+1} = 2x_1 u_n - u_{n-1}$ bağıntısını sağlar.
 
 ::: proof
 İlk ikili, $\varepsilon^{n+1} = \varepsilon \cdot \varepsilon^n$ çarpımının açılmış hâlidir. İkincisi için $\varepsilon + \varepsilon' = 2x_1$ ve $\varepsilon \varepsilon' = 1$ olduğundan $\varepsilon^2 = 2x_1 \varepsilon - 1$ olur. Bunu $\varepsilon^{n-1}$ ile çarparsak $\varepsilon^{n+1} = 2x_1 \varepsilon^n - \varepsilon^{n-1}$ elde ederiz. $\sqrt d$ içeren ve içermeyen kısımları karşılaştırmak, $x_n$ ve $y_n$ için indirgeme bağıntısını verir.
+:::
+
+::: lean prop:pell-recurrence
 :::
 
 $d = 2$ için bağıntı $u_{n+1} = 6u_n - u_{n-1}$ olur. Bu, $x_n = 1, 3, 17, 99, 577, \dots$ ve $y_n = 0, 2, 12, 70, 408, \dots$ değerlerini verir. Terimler $\varepsilon^n$ gibi büyür, bu yüzden çözümler seyrektir: $N$'nin altında yaklaşık $\log N/\log \varepsilon$ tane çözüm vardır.

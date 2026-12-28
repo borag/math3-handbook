@@ -1,13 +1,16 @@
 ---
 title: Yöntemler
 source: content/T1-elementary-number-theory/09-diophantine/01-dio-methods.md
-source_hash: "998dcbfc"
+source_hash: "dbeb2f2e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ::: definition def:dio-diophantine (Diofant denklemi)
 Bir **Diofant denklemi** (Diophantine equation), $f(x_1, \dots, x_n) = 0$ biçiminde bir denklemdir. Burada $f$ tam sayı katsayılı bir polinomdur ve bilinmeyenlerin tam sayı olması istenir. Bazen bunun yerine bilinmeyenlerin rasyonel sayı olması istenir ve metin o zaman bunu söyler.
+:::
+
+::: lean def:dio-diophantine
 :::
 
 Sorular hep aynıdır. Çözüm var mı? Sonlu sayıda mı, sonsuz sayıda mı? Hepsini listeleyebilir miyiz? Tam sayılar üzerinde bir Diofant denklemi, iki bilinmeyenli ve 3. dereceden olsa bile zor olabilir. Genel olarak bir çözümün var olup olmadığına karar veren bir algoritma yoktur. Bu yüzden sık sık işe yarayan yöntemleri bir araya getiriyoruz.

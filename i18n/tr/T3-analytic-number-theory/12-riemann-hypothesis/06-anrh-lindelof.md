@@ -1,7 +1,7 @@
 ---
 title: "Lindelöf hipotezi"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/06-anrh-lindelof.md
-source_hash: "c2350211"
+source_hash: "9b201699"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Sıradaki hipotez büyüklük üzerinedir. Lindelöf 1908'de $\zeta(\frac12 + it)$'nin ne kadar hızlı büyüyebileceğini sordu [@lindelof1908]. Dışbükeylik sınırı $\frac14$ üssünü, @thm:anex-zeta-half ise $\frac16$ üssünü verir.
 
 ::: definition def:anrh-lindelof (Lindelöf hipotezi)
-[[lindelof-hypothesis|**Lindelöf hipotezi**]] (Lindelöf hypothesis) şunu söyler: her $\varepsilon > 0$ için, $t \ge 1$ olduğunda $\zeta(\tfrac12 + it) = O_\varepsilon(t^\varepsilon)$'dur.
+**Lindelöf hipotezi** (Lindelöf hypothesis) şunu söyler: her $\varepsilon > 0$ için, $t \ge 1$ olduğunda $\zeta(\tfrac12 + it) = O_\varepsilon(t^\varepsilon)$'dur.
 :::
 
 Farklı doğruları karşılaştırmak için büyüme üssünü tanımlarız:
@@ -44,7 +44,7 @@ Riemann hipotezi doğruysa bütün $\sigma$'lar için $\mu_\zeta(\sigma) = \max(
 @lem:anrh-log-zeta gereğince her $\sigma > \frac12$ için $\zeta(\sigma + it) = O_{\varepsilon,\sigma}(t^\varepsilon)$'dur. Demek ki $\sigma > \frac12$ için $\mu_\zeta(\sigma) = 0$'dır ve süreklilikten $\mu_\zeta(\frac12) = 0$'dır. @prop:anrh-growth-exponent içindeki formül $\sigma < \frac12$ için değerleri verir.
 :::
 
-Karşıtının doğru olup olmadığını kimse bilmiyor. İspatlanmış en iyi üs $\frac{13}{84} = 0.1547\ldots$'dir [@bourgain2017]. Üç olgu, hipotezin nerede durduğunu gösterir.
+Aralık 2026 itibarıyla karşıtının hakem değerlendirmesinden geçmiş bir ispatı bilinmemektedir. İspatlanmış en iyi üs $\frac{13}{84} = 0.1547\ldots$'dir [@bourgain2017]. Üç olgu, hipotezin nerede durduğunu gösterir.
 
 - *Sıfırlar.* Backlund, Lindelöf hipotezinin şu önermeye denk olduğunu gösterdi: her $\delta > 0$ için, $\beta_\rho \ge \frac12 + \delta$ ve $T < \gamma_\rho \le T + 1$ olan sıfırların sayısı, $T \to \infty$ iken $o(\log T)$'dir [@backlund1919]. Riemann hipotezi bu sayının 0 olduğunu söyler; aşikâr sınır ise $O(\log T)$'dir.
 - *Ortalama değerler.* Bu hipotez, bütün $k \ge 1$'ler için $\int_1^T |\zeta(\frac12 + it)|^{2k} \, dt = O_{k,\varepsilon}(T^{1 + \varepsilon})$ olmasına da denktir [@titchmarsh1986, Bölüm 13]. $k = 1$ için bu, @thm:anls-zeta-mean-square teoremidir.

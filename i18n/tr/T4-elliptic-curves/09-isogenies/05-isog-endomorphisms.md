@@ -1,7 +1,7 @@
 ---
 title: Endomorfizma halkası
 source: content/T4-elliptic-curves/09-isogenies/05-isog-endomorphisms.md
-source_hash: "cc4d268f"
+source_hash: "7c75674d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,11 +27,11 @@ $E$, $K$ üzerinde bir eliptik eğri ve $\alpha \in \operatorname{End}(E)$ olsun
 Burada *düzen*, rankı cebirin boyutuna eşit olan serbest bir $\mathbb{Z}$-modül olan alt halkadır. $\mathbb{Q}$ üzerinde definit bir kuaterniyon cebirinin, negatif $a$ ve $b$ rasyonel sayıları için $\beta^2 = a$, $\gamma^2 = b$ ve $\gamma\beta = -\beta\gamma$ koşullarını sağlayan bir $1, \beta, \gamma, \beta\gamma$ tabanı vardır. 1. maddeyi ve 3. maddenin $K \subseteq \mathbb{C}$ durumunu ispatlıyoruz, geri kalanı kaynaktan alıyoruz.
 
 ::: proof
-1. $d = \deg \alpha$ olsun. @thm:isog-dual gereğince $\widehat{1 - \alpha}(1 - \alpha) = (1 - \hat{\alpha})(1 - \alpha) = 1 - (\alpha + \hat{\alpha}) + d$ olur. Dolayısıyla $\alpha + \hat{\alpha} = 1 + d - \deg(1 - \alpha)$ bir $t$ tam sayısıdır ve $\alpha^2 - t\alpha + d = \alpha^2 - (\alpha + \hat{\alpha})\alpha + \hat{\alpha}\alpha = 0$ olur. @prop:isog-deg-quadratic içindeki $B$ tanımına göre $B(1, -\alpha) = \deg(1 - \alpha) - 1 - d = -t$ olur, yani çift doğrusallıktan $B(1, \alpha) = t$ bulunur. Böylece her $m, n$ tam sayısı için şu eşitsizlik geçerlidir:
+*Madde 1.* $d = \deg \alpha$ olsun. @thm:isog-dual gereğince $\widehat{1 - \alpha}(1 - \alpha) = (1 - \hat{\alpha})(1 - \alpha) = 1 - (\alpha + \hat{\alpha}) + d$ olur. Dolayısıyla $\alpha + \hat{\alpha} = 1 + d - \deg(1 - \alpha)$ bir $t$ tam sayısıdır ve $\alpha^2 - t\alpha + d = \alpha^2 - (\alpha + \hat{\alpha})\alpha + \hat{\alpha}\alpha = 0$ olur. @prop:isog-deg-quadratic içindeki $B$ tanımına göre $B(1, -\alpha) = \deg(1 - \alpha) - 1 - d = -t$ olur, yani çift doğrusallıktan $B(1, \alpha) = t$ bulunur. Böylece her $m, n$ tam sayısı için şu eşitsizlik geçerlidir:
 $$ \deg(m - n\alpha) = m^2 - tmn + dn^2 \geq 0 $$
 Aynı önermeden $t^2 \leq 4d$ çıkar. $t^2 = 4d$ ise $\deg(t - 2\alpha) = t^2 - 2t^2 + 4d = 0$ olur, yani $2\alpha = [t]$ bulunur. $t$ tek sayı olsaydı $[t]$, $E[2]$ üzerinde birebir örten olurdu, oysa $2\alpha$, $E[2]$'yi sıfırlar. Demek ki $t$ çift sayıdır ve $2(\alpha - t/2) = 0$ eşitliğinden $\alpha = t/2 \in \mathbb{Z}$ elde edilir. Böylece $\alpha \notin \mathbb{Z}$ için $t^2 < 4d$ olur. O zaman form pozitif tanımlıdır ve $m = n = 0$ olmadıkça $m - n\alpha \neq 0$ olur. $\mathbb{Z}[T]/(T^2 - tT + d)$ halkasının her elemanı bir $m - nT$ biçimindedir, bu yüzden $\mathbb{Z}[\alpha]$ bu halkaya izomorftur ve bu halka $\mathbb{Q}(\sqrt{t^2 - 4d})$ cismine gömülür.
 
-3. $K \subseteq \mathbb{C}$ için, $\mathbb{C}$ üzerindeki eğrilerin her izojenisi, simitlerinin holomorf bir dönüşümünden gelir [@silverman2009, Teorem VI.4.1]. @thm:ctor-maps gereğince $\operatorname{End}(E)$, $c\Lambda \subseteq \Lambda$ olan $c \in \mathbb{C}$ sayılarının halkasıdır ve bu halka değişmelidir.
+*Madde 3.* $K \subseteq \mathbb{C}$ için, $\mathbb{C}$ üzerindeki eğrilerin her izojenisi, simitlerinin holomorf bir dönüşümünden gelir [@silverman2009, Teorem VI.4.1]. @thm:ctor-maps gereğince $\operatorname{End}(E)$, $c\Lambda \subseteq \Lambda$ olan $c \in \mathbb{C}$ sayılarının halkasıdır ve bu halka değişmelidir.
 
 Geri kalan iddialar [@silverman2009, Kısım III.9] içindedir. Bunlar, rankın en çok 4 olması, üç türün listesi ve karakteristiği 0 olan genel cisim durumudur. Süpertekil eğrilerle bağlantı [@silverman2009, Teorem V.3.1] içindedir ve bunu Deuring bulmuştur [@deuring1941].
 :::

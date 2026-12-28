@@ -1,7 +1,7 @@
 ---
 title: Modül seçmek
 source: content/T1-elementary-number-theory/12-olympiad-methods/05-oly-moduli.md
-source_hash: "c6720085"
+source_hash: "664da82a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Her $x$ tam sayısı için $x^3$ küpü, 7 modülünde de 9 modülünde de $0$, 
 
 ::: proof
 $m = 7$ ya da $m = 9$ olsun. Her iki modülün de ilkel kökleri vardır ve ikisinde de $\varphi(m) = 6$'dır. $\gcd(x, m) = 1$ ise Euler teoremi gereğince $(x^3)^2 = x^6 \equiv 1 \pmod m$ olur. Bir devirli grupta karesi 1 olan elemanlar yalnızca $1$ ve $-1$'dir, bu yüzden $x^3 \equiv \pm 1$ olur. $7 \mid x$ ise $x^3 \equiv 0 \pmod 7$ olur. $3 \mid x$ ise $27 \mid x^3$ olur, dolayısıyla $x^3 \equiv 0 \pmod 9$ olur.
+:::
+
+::: lean prop:oly-cubes-mod-9
 :::
 
 @fig:oly-cubes-mod-9 içindeki resim iki $x \mapsto x^3$ dönüşümünü gösteriyor.

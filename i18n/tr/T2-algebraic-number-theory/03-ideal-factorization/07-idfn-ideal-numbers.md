@@ -1,7 +1,7 @@
 ---
 title: "İdeal sayılar"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/07-idfn-ideal-numbers.md
-source_hash: "1f0ab81b"
+source_hash: "ea253de9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Kummer, tek türlü çarpanlamanın bozulmasıyla ideallerden önce, mertebesi a
 
 $K \subseteq L$ sayı cisimleri olsun. $\mathcal{O}_K$'nin bir $\mathfrak{a}$ ideali, $\mathcal{O}_L$'nin $\mathfrak{a}\mathcal{O}_L$ [[extended-ideal|genişletilmiş idealini]] üretir; bu, $x_i \in \mathfrak{a}$ ve $y_i \in \mathcal{O}_L$ olmak üzere $\sum x_iy_i$ sonlu toplamlarının kümesidir. Aynı sözcükleri kesirli idealler için de kullanıyoruz. Üreteçler, $(\mathfrak{a}\mathfrak{b})\mathcal{O}_L = \mathfrak{a}\mathcal{O}_L \cdot \mathfrak{b}\mathcal{O}_L$ ve $(\alpha\mathcal{O}_K)\mathcal{O}_L = \alpha\mathcal{O}_L$ olduğunu gösterir. Sıradaki lemma hiçbir şeyin yitirilmediğini söyler.
 
-::: lemma lem:idfn-extension (Genişletme hiçbir şey yitirmez)
+::: lemma lem:idfn-extension (Genişletme hiçbir şey yitirmez) {lean="none: this library has it only for integral ideals, not for fractional ideals"}
 $K \subseteq L$ sayı cisimleri ve $\mathfrak{a}$, $\mathcal{O}_K$'nin sıfırdan farklı bir kesirli ideali olsun. O zaman $\mathfrak{a}\mathcal{O}_L \cap K = \mathfrak{a}$ olur. Demek ki $\mathcal{O}_K$'nin farklı idealleri $\mathcal{O}_L$'nin farklı ideallerini üretir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Çarpanlara ayırma
 source: content/T1-elementary-number-theory/11-primality-factoring/06-prt-factoring.md
-source_hash: "d6e29d46"
+source_hash: "a7ecbf10"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $B \geq 2$ ve $L = \operatorname{lcm}(1, 2, \dots, B)$ olsun. $p$, $n$'nin bir a
 
 ::: proof
 $p - 1$ sayısını bölen en büyük $q$ kuvveti olan her $q^e$ en çok $B$'dir, bu yüzden $L$'yi böler. Dolayısıyla $p - 1 \mid L$ olur ve @thm:fermat-little gereğince $a^L \equiv 1 \pmod p$ olur.
+:::
+
+::: lean prop:prt-pollard-p-1
 :::
 
 ::: algorithm alg:prt-pollard-p-1 (Pollard p - 1 yöntemi)

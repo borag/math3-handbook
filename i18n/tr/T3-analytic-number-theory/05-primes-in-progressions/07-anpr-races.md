@@ -1,7 +1,7 @@
 ---
 title: "Yarışlar"
 source: content/T3-analytic-number-theory/05-primes-in-progressions/07-anpr-races.md
-source_hash: "eeefe41f"
+source_hash: "3d9d46ed"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Asallar iki takım hâlinde koşsun: 4 modülündeki 1 sınıfı ve 3 sınıfı.
 | $10^5$ | 4783 | 4808 | 25 |
 | $10^6$ | 39 175 | 39 322 | 147 |
 
-$\pi(x; q, a)$ sayılarının birkaç sınıf için karşılaştırılmasına [[prime-number-race|**asal sayı yarışı**]] (prime number race) denir. @fig:anpr-race bu yarışı gösterir.
+$\pi(x; q, a)$ sayılarının birkaç sınıf için karşılaştırılmasına **asal sayı yarışı** (prime number race) denir. @fig:anpr-race bu yarışı gösterir.
 
 ::: figure fig:anpr-race {fig=t3-anpr-race width=0.95}
 $x \le 10^6$ için $\pi(x; 4, 3) - \pi(x; 4, 1)$ farkı. Eksenin üstünde 3 sınıfı öndedir. İki işaret, 1 sınıfının önde olduğu ilk iki aralığı gösterir: $26\,861$'de ve $616\,841$'den başlayarak.
@@ -70,7 +70,7 @@ $\pi(x; 4, 3) - \pi(x; 4, 1)$ farkının $\frac{\sqrt x}{\log x}$'e oranı; $x$ 
 
 *Her ikisi de sonsuz kez öne geçer.* Littlewood 1914'te $\pi(x; 4, 3) - \pi(x; 4, 1)$ farkının sonsuz kez işaret değiştirdiğini ispatladı [@littlewood1914; @granvillemartin2006].
 
-*Yanlılık.* Rubinstein ve Sarnak'ın teoreminin [@rubinsteinsarnak1994] iki varsayımı vardır ve ikisi de çözülmemiş birer problemdir. Birincisi genelleştirilmiş Riemann hipotezidir: $L(s, \chi)$ fonksiyonlarının $0 < \sigma < 1$ olan bütün sıfırları için $\sigma = \frac12$'dir. İkincisi: ilkel bir $\chi$ için $L(\frac12 + i\gamma, \chi) = 0$ olan $\gamma \ge 0$ sayıları $\mathbb{Q}$ üzerinde doğrusal bağımsızdır. Her iki varsayım altında, $\pi(x; 4, 3) > \pi(x; 4, 1)$ olan bütün $x$'lerin $E$ kümesinin logaritmik yoğunluğu $\lim_{X \to \infty} \frac{1}{\log X} \int \frac{dx}{x} = 0.9959\ldots$'dur; burada integral, $E$'deki $x \le X$'ler üzerindendir. Demek ki 1 sınıfı zamanın pozitif bir payında öndedir, ama bu pay küçüktür. [@granvillemartin2006] böyle yarışların bir derlemesidir.
+*Yanlılık.* Rubinstein ve Sarnak'ın teoreminin [@rubinsteinsarnak1994] iki varsayımı vardır ve Aralık 2026 itibarıyla ikisinin de hakem değerlendirmesinden geçmiş bir ispatı yoktur. Birincisi genelleştirilmiş Riemann hipotezidir: $L(s, \chi)$ fonksiyonlarının $0 < \sigma < 1$ olan bütün sıfırları için $\sigma = \frac12$'dir. İkincisi: ilkel bir $\chi$ için $L(\frac12 + i\gamma, \chi) = 0$ olan $\gamma \ge 0$ sayıları $\mathbb{Q}$ üzerinde doğrusal bağımsızdır. OpenAI'ın 11 Aralık 2026 tarihli bir ön baskısı, birinci varsayımı öne sürüyor, ama ikincisini öne sürmüyor [@openai2026da]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz. Her iki varsayım altında, $\pi(x; 4, 3) > \pi(x; 4, 1)$ olan bütün $x$'lerin $E$ kümesinin logaritmik yoğunluğu $\lim_{X \to \infty} \frac{1}{\log X} \int \frac{dx}{x} = 0.9959\ldots$'dur; burada integral, $E$'deki $x \le X$'ler üzerindendir. Demek ki 1 sınıfı zamanın pozitif bir payında öndedir, ama bu pay küçüktür. [@granvillemartin2006] böyle yarışların bir derlemesidir.
 
 *İlk asal.* Bir sınıfın ilk koşucusunu ne kadar beklemeliyiz? $p(q, a)$, $q$ modülündeki $a$ sınıfının en küçük asalı, $P(q)$ da $\gcd(a, q) = 1$ olan $p(q, a)$'ların en büyüğü olsun.
 

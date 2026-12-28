@@ -1,12 +1,12 @@
 ---
 title: "Doğrunun dışındaki sıfırları saymak"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/04-anrh-density.md
-source_hash: "a7c2afb0"
+source_hash: "a0ec318b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$\frac12 \le \sigma \le 1$ ve $T > 0$ için $N(\sigma, T)$, $\beta_\rho \ge \sigma$ ve $0 < \gamma_\rho \le T$ olan ve mertebeleriyle sayılan sıfırların sayısı olsun. Riemann hipotezi, bu sayının bütün $\sigma > \frac12$ için 0 olduğunu söyler. Ne ispatlayabiliriz? $N(\sigma, T)$ için, $T$'den çok daha küçük bir sınıra [[zero-density-estimate|**sıfır yoğunluğu kestirimi**]] (zero density estimate) denir.
+$\frac12 \le \sigma \le 1$ ve $T > 0$ için $N(\sigma, T)$, $\beta_\rho \ge \sigma$ ve $0 < \gamma_\rho \le T$ olan ve mertebeleriyle sayılan sıfırların sayısı olsun. Riemann hipotezi, bu sayının bütün $\sigma > \frac12$ için 0 olduğunu söyler. Ne ispatlayabiliriz? $N(\sigma, T)$ için, $T$'den çok daha küçük bir sınıra **sıfır yoğunluğu kestirimi** (zero density estimate) denir.
 
 ## Littlewood lemması
 
@@ -89,7 +89,7 @@ $T$'nin üsleri. $\sigma = \frac34$'te yukarıdan aşağıya: Carlson (kısa kes
 Asallar için $A(\sigma)$'nın en büyük değeri önemlidir. Ingham ve Huxley ile bu, $\sigma = \frac34$'te $\frac{12}{5}$'tir. Guth ve Maynard'ın sınırıyla $\sigma = \frac{7}{10}$'da $\frac{30}{13}$'tür.
 
 ::: definition def:anrh-density-hypothesis (Yoğunluk hipotezi)
-[[density-hypothesis|**Yoğunluk hipotezi**]] (density hypothesis) şunu söyler: her $\varepsilon > 0$ için, $\frac12 \le \sigma \le 1$ ve $T \ge 2$ olduğunda
+**Yoğunluk hipotezi** (density hypothesis) şunu söyler: her $\varepsilon > 0$ için, $\frac12 \le \sigma \le 1$ ve $T \ge 2$ olduğunda
 $$ N(\sigma, T) = O_\varepsilon\big( T^{2(1 - \sigma) + \varepsilon} \big) . $$ {#eq:anrh-density-hypothesis}
 :::
 

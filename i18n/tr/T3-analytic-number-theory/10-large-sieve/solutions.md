@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T3-analytic-number-theory/10-large-sieve/solutions.md
-source_hash: "25b0a7ad"
+source_hash: "02a46514"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -182,6 +182,7 @@ Birincisi, $d_k(n)^2 \le d_{k^2}(n)$'dir. $n = x_1 \cdots x_k = y_1 \cdots y_k$ 
 İkincisi, $x \ge 1$ için $\sum_{n \le x} d_j(n) \le x(1 + \log x)^{j - 1}$'dir. Bu, $j = 1$ için geçerlidir. $j - 1$'den $j$'ye adım şudur:
 $$ \sum_{n \le x} d_j(n) = \sum_{a \le x} \sum_{b \le x/a} d_{j - 1}(b) \le \sum_{a \le x} \frac xa (1 + \log x)^{j - 2} \le x (1 + \log x)^{j - 1} . $$
 $j = k^2$ ve $x = N^k$ alın.
+
 2. Sınır $2Q^4 Q^{-4\sigma} (1 + 2 \log Q)^{k^2 - 1}$'dir, dolayısıyla $\mathcal R = O_{k, \varepsilon}(Q^{4(1 - \sigma) + \varepsilon})$ olur. 1'e yakın $\sigma$ için hemen hemen hiçbir karakterin bu büyüklükte bir toplamı yoktur. Bu türden sınırlar, L-fonksiyonlarının sıfırlarının yoğunluğu üzerine teoremlere götürür.
 :::
 
@@ -197,6 +198,7 @@ Son adımda $d \le Q$ için $\log^2 \frac Qd = \log^2 Q + O(\log Q \cdot \log d)
 $G$'nin 2'deki çarpanı $\frac14 (1 + 1) = \frac12$'dir. $p > 2$ için çarpan şudur:
 $$ \Big( 1 - \frac1p \Big)^2 \Big( 1 + \frac2{p - 2} \Big) = \frac{(p - 1)^2}{p(p - 2)} = \Big( 1 - \frac1{(p - 1)^2} \Big)^{-1} . $$
 Demek ki $G = \frac1{2C_2}$ ve $L \sim \frac{\log^2 Q}{4C_2}$ olur.
+
 2. $Q = \lfloor \frac{\sqrt x}{\log x} \rfloor$ olsun. O zaman $Q^2 = o(x)$ ve $\log Q \sim \frac12 \log x$, dolayısıyla $L \sim \frac{\log^2 x}{16 C_2}$ olur. İkiz asalların sayısı en çok şudur:
 $$ Q + \frac{x + Q^2}L = (1 + o(1)) \frac{16 C_2 x}{\log^2 x} = (8 + o(1)) \, \frac{2C_2 x}{\log^2 x} . $$
 İlk terim $Q$'ya kadar asalları sayar, dolayısıyla $Q$'nun yerinde $\pi(Q)$ durabilir. $x = 10^6$ için en iyi $Q$ o zaman 41868.0 sınırını verir; sanıdaki sayı ise 6917.5'tir. Oran 6.1'dir. 8 limiti hâlâ çok uzaktadır, çünkü $L$'nin $\log Q$ mertebesinden ikinci bir terimi vardır.

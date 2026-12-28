@@ -1,7 +1,7 @@
 ---
 title: Fermat testi ve başarısızlıkları
 source: content/T1-elementary-number-theory/11-primality-factoring/02-prt-fermat.md
-source_hash: "c7d291bb"
+source_hash: "2ee3c2da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ func Fermat(n, a uint64) bool {
 $a \geq 2$ olsun. $a^{n-1} \equiv 1 \pmod n$ olan bileşik bir $n$ sayısına $a$ tabanına göre **sahte asal** (pseudoprime) denir.
 :::
 
+::: lean def:prt-pseudoprime
+:::
+
 1820'de Sarrus, $341 = 11 \cdot 31$ sayısının 2 tabanına göre sahte asal olduğunu fark etti [@sarrus1820]. Gerçekten $2^{10} = 1024 = 3 \cdot 341 + 1$ olduğundan $2^{340} = (2^{10})^{34} \equiv 1 \pmod{341}$ olur. 3 tabanı bu sayıyı ele verir, çünkü $3^{340} \equiv 56 \pmod{341}$. Sahte asallar seyrektir. @fig:prt-pseudoprimes içindeki resmin gösterdiği gibi, $10^6$'nın altında 78 498 asal sayı varken 2 tabanına göre yalnızca 245 sahte asal vardır.
 
 ::: figure fig:prt-pseudoprimes {fig=t1-prt-pseudoprimes width=0.85}
@@ -47,6 +50,9 @@ $n$ bir $b$ tersinir elemanı için testi geçemiyorsa, tersinir elemanların en
 $\gcd(a, n) = 1$ olan her $a$ için $a^{n-1} \equiv 1 \pmod n$ sağlayan bileşik bir $n$ sayısına **Carmichael sayısı** (Carmichael number) denir.
 :::
 
+::: lean def:prt-carmichael
+:::
+
 @def:ord-carmichael gereğince, bileşik bir $n$ sayısı ancak ve ancak $\lambda_C(n) \mid n - 1$ ise Carmichael sayısıdır. Korselt, 1899'da henüz hiçbir örnek bilinmezken aşağıdaki testi, yani **Korselt ölçütü**nü (Korselt's criterion) buldu [@korselt1899].
 
 ::: theorem thm:prt-korselt (Korselt ölçütü)
@@ -59,6 +65,9 @@ Bileşik bir $n$ sayısı ancak ve ancak $n$ karesizsa ve $n$'yi bölen her $p$ 
 $n$ çift olsun. Bileşik çift bir $n$, ya 4'e ya da tek sayı olan bir $p$ asalına bölünür ve o zaman $\lambda_C(4) = 2$, $e \geq 3$ için $\lambda_C(2^e) = 2^{e-2}$ ya da $\lambda_C(p^e) = p^{e-1}(p - 1)$ çifttir. Dolayısıyla $\lambda_C(n)$ çifttir ve tek sayı olan $n - 1$'i bölmez, yani $n$ Carmichael sayısı değildir. Korselt koşulu da sağlanmaz, çünkü ya $n$ karesiz değildir ya da $p - 1$ çifttir ve $n - 1$'i bölmez.
 
 $n$ tek sayı olsun. Her $\lambda_C(p^e) = p^{e-1}(p - 1)$ sayısı, ancak ve ancak $e = 1$ ve $p - 1 \mid n - 1$ ise $n - 1$'i böler, çünkü $n$'yi bölen $p$, $n - 1$'i bölemez.
+:::
+
+::: lean thm:prt-korselt
 :::
 
 $561 = 3 \cdot 11 \cdot 17$ sayısı karesizdir ve $2$, $10$ ve $16$ sayıları $560$'ı böler. Yani 561 bir Carmichael sayısıdır, hem de en küçüğü. Carmichael bunu 1910'da yayımladı [@carmichael1910]; sonrakiler $1105 = 5 \cdot 13 \cdot 17$ ve $1729 = 7 \cdot 13 \cdot 19$'dur. Korselt ölçütü ayrıca bir Carmichael sayısının tek sayı olduğunu ve en az üç asal çarpanı bulunduğunu gösterir (@exr:prt-carmichael-shape). $10^6$'nın altında bunlardan 43 tane vardır. 1994'te Alford, Granville ve Pomerance bunların sonsuz sayıda olduğunu, hatta yeterince büyük her $x$ için $x$'in altında $x^{2/7}$'den fazla olduğunu ispatladı [@alford1994].

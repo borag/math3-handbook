@@ -1,7 +1,7 @@
 ---
 title: Chebyshev sınırları
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/04-cheb-bounds.md
-source_hash: "ee3d4990"
+source_hash: "00456c7a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$
 M = \binom{2m + 1}{m} = \frac{(2m + 1)!}{m!\,(m + 1)!} .
 $$
 $2m + 1$. satırın eşit iki terimi $\binom{2m + 1}{m}$ ve $\binom{2m + 1}{m + 1}$ terimlerinin toplamı en çok $2^{2m + 1}$'dir, dolayısıyla $M \leq 4^m$ olur. Tümevarım hipotezi gereğince $(m + 1)\# < 4^{m + 1}$ olur. Böylece $n\# \leq (m + 1)\#\, M < 4^{m + 1} 4^m = 4^n$. Gerçek $x$ için bunu $n = \lfloor x \rfloor$ ile uygulayın.
+:::
+
+::: lean prop:cheb-primorial
 :::
 
 @fig:cheb-primorial içindeki resim, $\theta(n)$'yi bu sınırla karşılaştırıyor. Sınır, $\theta(n)$'nin yaklaşık $\log 4 = 1.386$ katıdır. $n \leq 1000$ için $\theta(n)/n$'nin en büyük değeri, $n = 887$'de $0.970$'tir.

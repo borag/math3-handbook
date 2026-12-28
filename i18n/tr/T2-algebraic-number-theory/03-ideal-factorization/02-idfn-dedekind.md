@@ -1,7 +1,7 @@
 ---
 title: "Tam sayılar halkası bir Dedekind bölgesidir"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/02-idfn-dedekind.md
-source_hash: "cee1d806"
+source_hash: "7f44e6bf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ A7'nin aynı teoremi gereğince $\mathcal{O}_K$'nin sıfırdan farklı her $\mat
 $$ \mathfrak{a} = \prod_{\mathfrak{p}} \mathfrak{p}^{v_{\mathfrak{p}}(\mathfrak{a})} $$ {#eq:idfn-factorization}
 ayrılışı vardır; üsler $\mathbb{Z}$'dedir ve hemen hemen hepsi $0$'dır. $\alpha \in K$, $\alpha \neq 0$ için $v_{\mathfrak{p}}(\alpha\mathcal{O}_K)$ üssü yerine $v_{\mathfrak{p}}(\alpha)$ yazıyoruz. Örneğin $\mathbb{Z}[\sqrt{-26}]$ içinde @eq:idfn-27 eşitliği $v_{\mathfrak{q}}(3) = 1$ ve $v_{\mathfrak{q}}(\beta) = 3$ ve $v_{\mathfrak{q}}(\beta') = 0$ verir. Demek ki $v_{\mathfrak{q}}(\beta/3) = 2$ ve $v_{\mathfrak{q}'}(\beta/3) = -1$'dir ve $\beta/3$ bir tam sayı değildir.
 
-::: proposition prop:idfn-divides (İçermek bölmektir)
+::: proposition prop:idfn-divides (İçermek bölmektir) {lean="none: this library has it only for integral ideals, not for fractional ideals"}
 $\mathcal{O}_K$'nin sıfırdan farklı $\mathfrak{a}$ ve $\mathfrak{b}$ kesirli idealleri için aşağıdakiler denktir:
 
 1. $\mathfrak{a} \subseteq \mathfrak{b}$;

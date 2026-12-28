@@ -1,7 +1,7 @@
 ---
 title: Asalların çarpmaya göre terslerinin toplamı
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/06-cheb-reciprocals.md
-source_hash: "f1fa22c7"
+source_hash: "d01b27a2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$
 \log \log x < \log P(x) = \sum_{p \leq x} -\log\Big(1 - \frac1p\Big) \leq \sum_{p \leq x} \frac1p + \sum_{p \leq x} \frac{1}{p^2} .
 $$
 Son toplam $\sum_{n \geq 2} \frac{1}{n(n - 1)} = 1$ değerinden küçüktür. Bu da sınırı ispatlar.
+:::
+
+::: lean prop:cheb-reciprocals
 :::
 
 @fig:cheb-reciprocals içindeki resim toplamı $\log \log x$ ile karşılaştırıyor. Fark çabucak bir değere yerleşir. $x = 10$ için $0.342$, $x = 100$ için $0.276$ ve $x = 10^6$ için $0.2615$'tir.

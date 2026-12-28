@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/T2-algebraic-number-theory/00-front/01-t2-how-to-use.md
-source_hash: "b5653a94"
+source_hash: "6eaeea20"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Yeni bir fikir önce, elle kontrol edebileceğiniz sayılarla, küçük bir cisimde görülür. Sonra tanımlar, tam ispatlı teoremler ve daha fazla örnek gelir. Uzun bir ispat, numaralı adımlarla yazılmış planıyla başlar ve ispat bu planı izler. Adı “Dikkat” olan bir kutu, yapılması kolay bir hatanın adını koyar.
 5. Algoritmalar. Her bölüm Go dilinde programlarla birlikte algoritmalar verir. Bir tam tabanın aranması, bir asal sayının çarpanlarına ayrılması, bir cismin sınıf grubu ve bir $p$-adik kökün basamakları bunlara örnektir. Programlar kitabın kaynağındaki `examples/T2` klasöründedir ve sayılarını kontrol eden testlerle birliktedir.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de tam sayılar halkası, sınıf grubunun sonluluğu, Dirichlet birim teoremi ve sınıf sayısı formülü vardır. Düzenli asallar ve cins teorisi yoktur; bu yüzden bu kitabın bazı teoremleri hâlâ biçimsel bir ispat bekler. Her bölümde bir Lean alıştırması vardır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de tam sayılar halkası, sınıf grubunun sonluluğu, Dirichlet birim teoremi ve sınıf sayısı formülü vardır. Düzenli asallar ve cins teorisi yoktur; bu yüzden bu kitabın bazı teoremleri hâlâ biçimsel bir ispat bekler. Her bölümde bir Lean alıştırması vardır. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevaplar bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

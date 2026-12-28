@@ -1,7 +1,7 @@
 ---
 title: "Dağılım düzeyi"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/08-anbv-level.md
-source_hash: "2d633570"
+source_hash: "502d51f2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Hataların toplamı nereye kadar küçük kalır?
 ## Üs için bir ad
 
 ::: definition def:anbv-level (Dağılım düzeyi)
-$0 < \theta \le 1$ olsun. Bütün $\varepsilon > 0$ ve $A > 0$ ve bütün $x \ge 3$ için şu geçerliyse, asallar $\theta$ [[level-of-distribution|**dağılım düzeyi**]]ne (level of distribution) sahiptir denir:
+$0 < \theta \le 1$ olsun. Bütün $\varepsilon > 0$ ve $A > 0$ ve bütün $x \ge 3$ için şu geçerliyse, asallar $\theta$ **dağılım düzeyi**ne (level of distribution) sahiptir denir:
 $$ \sum_{q \le x^{\theta - \varepsilon}} \ \max_{\gcd(a, q) = 1} \Big| \pi(x; q, a) - \frac{\operatorname{li}(x)}{\varphi(q)} \Big| = O_{A, \varepsilon}\Big( \frac{x}{(\log x)^A} \Big) . $$ {#eq:anbv-level}
 :::
 
@@ -23,7 +23,7 @@ Bazı yazarlar $\varepsilon$'u bırakır ve toplamı $q \le x^\theta$ üzerinden
 
 ## Sanı
 
-Hatalar $\sqrt{x / q}$ büyüklüğünde rastgele sayılar olsaydı, $q \le Q$ için toplamları yaklaşık $\sqrt{xQ}$ olurdu. Bu, $x$ bölü logaritmanın kuvvetlerine kadar bütün $Q$'lar için $x$'ten küçüktür. Demek ki $\frac12$'den fazlasını umabiliriz. [[elliott-halberstam-conjecture|**Elliott-Halberstam sanısı**]] (Elliott-Halberstam conjecture) *asalların 1 düzeyine sahip olduğunu* söyler [@elliotthalberstam1970]. Başka bir deyişle, sabit tutulan her $\theta < 1$ için $q \le x^\theta$ üzerinden toplam $O_{A, \theta}(x (\log x)^{-A})$'dır.
+Hatalar $\sqrt{x / q}$ büyüklüğünde rastgele sayılar olsaydı, $q \le Q$ için toplamları yaklaşık $\sqrt{xQ}$ olurdu. Bu, $x$ bölü logaritmanın kuvvetlerine kadar bütün $Q$'lar için $x$'ten küçüktür. Demek ki $\frac12$'den fazlasını umabiliriz. **Elliott-Halberstam sanısı** (Elliott-Halberstam conjecture) *asalların 1 düzeyine sahip olduğunu* söyler [@elliotthalberstam1970]. Başka bir deyişle, sabit tutulan her $\theta < 1$ için $q \le x^\theta$ üzerinden toplam $O_{A, \theta}(x (\log x)^{-A})$'dır.
 
 $x^{1 - \varepsilon}$ yerine $x (\log x)^{-B}$ konabilir mi? Rastgele model buna izin verirdi, ama yanıt hayırdır. Friedlander ve Granville tek bir $a$ tam sayısı alır ve $|\psi(x; q, a) - \frac{x}{\varphi(q)}|$ hatalarını, $a$ ile aralarında asal $q \le x (\log x)^{-B}$'ler üzerinden toplar. Sabit tutulan her $B > 0$ için, bu toplamın en az $x$'in pozitif bir sabit katı olduğu, istenildiği kadar büyük $x$ ve $a$ vardır [@friedlandergranville1989]. Böyle bir aralıkta bir sınıfta yalnızca az sayıda asal vardır: $\log x$'in bir kuvveti kadar. Sabit tutulan her $\theta < 1$ için olan sanı hâlâ çözülmemiştir.
 

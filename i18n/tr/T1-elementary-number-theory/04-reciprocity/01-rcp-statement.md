@@ -1,7 +1,7 @@
 ---
 title: Yasa ve kullanımı
 source: content/T1-elementary-number-theory/04-reciprocity/01-rcp-statement.md
-source_hash: "d9073389"
+source_hash: "de0fa32e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 \left(\frac{p}{q}\right) \left(\frac{q}{p}\right) = (-1)^{\frac{p-1}{2} \cdot \frac{q-1}{2}}.
 $$
 Yani $p \equiv 1$ ya da $q \equiv 1 \pmod 4$ iken $\left(\frac{q}{p}\right) = \left(\frac{p}{q}\right)$, $p \equiv q \equiv 3 \pmod 4$ iken $\left(\frac{q}{p}\right) = -\left(\frac{p}{q}\right)$ olur.
+:::
+
+::: lean thm:rcp-reciprocity
 :::
 
 Bu önermeye **karesel karşılıklılık yasası** (law of quadratic reciprocity) denir. $\frac{p-1}{2} \cdot \frac{q-1}{2}$ üssü ancak ve ancak iki çarpan da tek sayı ise, yani $p \equiv q \equiv 3 \pmod 4$ ise tek sayıdır. Bu, ikinci biçimi verir. @sec:rcp-lattice ve @sec:rcp-gauss-proof yasayı iki yolla ispatlar. Burada onu kullanırız. @fig:rcp-table içindeki resim, 50'nin altındaki asallar için $\left(\frac{p}{q}\right)$ sembollerini gösterir: tablo simetriktir, yalnızca ikisi de $\equiv 3 \pmod 4$ olan asal çiftlerinde işaret değiştirir.

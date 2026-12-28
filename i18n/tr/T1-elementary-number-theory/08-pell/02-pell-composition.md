@@ -1,7 +1,7 @@
 ---
 title: Çözümlerin bileşimi
 source: content/T1-elementary-number-theory/08-pell/02-pell-composition.md
-source_hash: "cadc5e1f"
+source_hash: "fc7af9dd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 (x^2 - d y^2)(u^2 - d v^2) = (xu + dyv)^2 - d(xv + yu)^2 .
 $$
 Yani $(x, y)$ ikilisi $x^2 - d y^2 = k$ denklemini, $(u, v)$ ikilisi de $u^2 - d v^2 = k'$ denklemini sağlıyorsa, $(xu + dyv, xv + yu)$ ikilisi sağ tarafı $kk'$ olan denklemi sağlar.
+:::
+
+::: lean prop:pell-composition
 :::
 
 $d = -1$ için bu, @prop:sqs-brahmagupta ile verilen iki kare toplamı özdeşliğidir. $x^2 - 2y^2 = 1$ denkleminin $(3, 2)$ çözümünü kendisiyle bileştirmek $(9 + 8, 6 + 6) = (17, 12)$ verir, bir daha bileştirmek $(99, 70)$ verir. Böylece bir çözümden sonsuz sayıda çözüm elde edilir.

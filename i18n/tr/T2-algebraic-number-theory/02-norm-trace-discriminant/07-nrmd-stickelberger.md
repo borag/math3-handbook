@@ -1,7 +1,7 @@
 ---
 title: "Diskriminantın işareti ve kalanı"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/07-nrmd-stickelberger.md
-source_hash: "29341ffc"
+source_hash: "fbbae3d8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu bölümün diskriminantlarından bazıları $-23$, $-107$, $-108$, $-300$, $-
 
 $r_1$, $K$'nin gerçek gömmelerinin sayısı, $r_2$ de karmaşık gömme çiftlerinin sayısı olsun; böylece $n = r_1 + 2r_2$ olur.
 
-::: proposition prop:nrmd-sign (Diskriminantın işareti)
+::: proposition prop:nrmd-sign (Diskriminantın işareti) {lean="none: this library has it only for the discriminant of the field, not for every basis"}
 $K$'nin $\mathbb{Q}$ üzerindeki her $w_1, \dots, w_n$ tabanı için $\operatorname{disc}(w_1, \dots, w_n)$'nin işareti $(-1)^{r_2}$'dir. Özel olarak bu, $d_K$'nin işaretidir.
 :::
 

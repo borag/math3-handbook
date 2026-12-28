@@ -1,7 +1,7 @@
 ---
 title: Bertrand postulatı
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/05-cheb-bertrand.md
-source_hash: "85b20ded"
+source_hash: "040188f3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: theorem thm:cheb-bertrand (Bertrand postulatı)
 Her $n \geq 1$ tam sayısı için $n < p \leq 2n$ koşulunu sağlayan bir $p$ asalı vardır.
+:::
+
+::: lean thm:cheb-bertrand
 :::
 
 Bu önerme bir teorem olduğu hâlde hâlâ **Bertrand postulatı** (Bertrand's postulate) diye anılır. İspat iki parçadan oluşur. Küçük $n$ değerleri bir asal zinciriyle, büyük $n$ değerleri ise merkezî binom katsayısıyla kontrol edilir.

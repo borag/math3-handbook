@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T5-local-fields/10-positive-characteristic/solutions.md
-source_hash: "e9f9eee8"
+source_hash: "94dba9c0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -185,6 +185,7 @@ $b \neq b'$ için $r \mapsto c_2(r(b - b'))$ dönüşümü doğrusaldır ve $0$ 
 Şimdi $b$ sınıflarını $c = c_2(b)$'ye göre ayırıyoruz. $c = 0$ için $\psi(b)$'nin $\deg b \leq 1$ üzerinden toplamı $0$'dır: $b$'nin yerine, bir kare olmayan bir $c'$ sabitiyle $c'b$ koyuyoruz ve $\psi(c') = \chi(c')^3 = -1$'dir. $c \neq 0$ için, derecesi $2$ olan monik bir $a$ ile $b = ca$ ve $\psi(b) = \chi(c)\psi(a)$'dır. Demek ki şu geçerlidir:
 $$ G = \Bigl( \sum_{c \in \mathbb{F}_q^\times} \chi(c)e(c) \Bigr) \cdot \sum_{\substack{a \text{ monik} \\ \deg a = 2}} \left(\frac ag\right) . $$
 $3$ ve $2$ dereceleriyle karşılıklılık gereğince ikinci çarpan $a_2$'dir. Birinci çarpan $\mathbb{F}_q$ üzerinde bir Gauss toplamıdır. $A/(g)$'nin yerinde $\mathbb{F}_q$ ile aynı hesap, mutlak değerinin $\sqrt q$ olduğunu gösterir. Demek ki $\lvert a_2 \rvert = q$ ve $\alpha\beta = a_2$'dir.
+
 3. $A_k = \mathbb{F}_{q^k}[t]$ olsun ve $P \in A$ monik, indirgenemez ve derecesi $n$ olsun. $m = \gcd(n, k)$ olsun. $A_k$'de $P$ polinomu, derecesi $\frac nm$ olan $m$ farklı indirgenemez $P'$ polinomunun çarpımıdır. $P'$'nün kalan sınıfı cisminin $A/(P)$ üzerindeki derecesi $\frac km$'dir. $A/(P)$'nin bir kare olmayan bir elemanı ancak ve ancak bu derece çift sayıysa bir kare olur. Demek ki $z = \left(\frac gP\right)$ ile $\left(\frac g{P'}\right) = z^{k/m}$'dir. $P'$'lerin Euler çarpımındaki, $u^k$'deki çarpanları birlikte şudur:
 $$ \bigl( 1 - z^{k/m}u^{kn/m} \bigr)^{-m} = \prod_{\omega^k = 1} \bigl( 1 - z(\omega u)^n \bigr)^{-1} , $$
 çünkü $\omega^n$, $x^{k/m} = 1$ olan birim kökleri $m$ kez dolaşır. Bütün $P$'ler üzerinden çarpım, $\mathbb{F}_{q^k}$ üzerindeki L-fonksiyonunun $u^k$'deki değerinin şu olduğunu gösterir:

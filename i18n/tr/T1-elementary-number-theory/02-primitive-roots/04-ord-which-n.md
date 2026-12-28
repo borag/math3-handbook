@@ -1,7 +1,7 @@
 ---
 title: Hangi modüllerin ilkel kökü vardır
 source: content/T1-elementary-number-theory/02-primitive-roots/04-ord-which-n.md
-source_hash: "a1813754"
+source_hash: "e46d27e3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ $n \geq 2$ olsun. Ancak ve ancak tek sayı olan bir $p$ asalı ve bir $k \geq 1$
 2 ve 4 için ilkel kökler 1 ve 3'tür. $p^k$ ve $2p^k$ için bir ilkel kökün var olduğunu gösterdik. Geri kalan her $n \geq 2$ ya $k \geq 3$ için $2^k$'dir ve bunun @prop:ord-two-power gereğince ilkel kökü yoktur, ya da $\gcd(m_1, m_2) = 1$, $m_1 > 2$ ve $m_2 > 2$ olmak üzere $n = m_1 m_2$ çarpımıdır. Gerçekten de $n$, tek sayı olan iki farklı asala bölünüyorsa ya da $4 \mid n$ ise ve $n$ tek sayı olan bir asala bölünüyorsa böyle bir ayrışma vardır.
 
 İkinci durumda $\varphi(m_1)$ ve $\varphi(m_2)$ ikisi de çifttir, çünkü $m > 2$ olan her $m$ için $\varphi(m)$ çifttir. $L = \operatorname{lcm}(\varphi(m_1), \varphi(m_2))$ olsun. Her iki $\varphi(m_i)$ çift olduğundan $L \leq \varphi(m_1)\varphi(m_2)/2 < \varphi(n)$ olur. $n$ modülündeki her $a$ tersinir elemanı için Euler teoremi $a^L \equiv 1$ sonucunu $m_1$ modülünde ve $m_2$ modülünde, dolayısıyla $n$ modülünde verir. Yani her mertebe en çok $L < \varphi(n)$'dir.
+:::
+
+::: lean thm:ord-which-n
 :::
 
 @fig:ord-orders-table içindeki resimde görüldüğü gibi, 20'ye kadar ilkel kökü olmayan modüller 8, 12, 15, 16 ve 20'dir. Örneğin 15 modülünde $L = \operatorname{lcm}(2, 4) = 4$ olur ve her tersinir eleman için $a^4 \equiv 1$'dir.

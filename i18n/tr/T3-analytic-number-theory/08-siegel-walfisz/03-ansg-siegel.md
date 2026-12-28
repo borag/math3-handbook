@@ -1,7 +1,7 @@
 ---
 title: "Siegel teoremi"
 source: content/T3-analytic-number-theory/08-siegel-walfisz/03-ansg-siegel.md
-source_hash: "45390690"
+source_hash: "ae99af16"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ Burada $q^{-12\delta} \ge q^{-\varepsilon/2}$'dir. Logaritma az şeye mal olur: 
 *$\chi_1$ karakterinin kendisi.* $L(1, \chi_1)$ sayısı pozitiftir. $C$ yerine, $C$ ile $L(1, \chi_1) \, q_1^\varepsilon$'un küçük olanını koyarsak @eq:ansg-siegel, $\chi = \chi_1$ için de geçerli olur.
 :::
 
-Bu, [[siegel-theorem-l-functions|**L-fonksiyonları üzerine Siegel teoremi**]]dir (Siegel's theorem on L-functions).
+Bu, **L-fonksiyonları üzerine Siegel teoremi**dir (Siegel's theorem on L-functions).
 
 ::: example ex:ansg-quarter (Dörtte bir için iki durum)
 $\varepsilon = \frac14$ olsun, dolayısıyla $\delta = \frac{1}{96}$'dır. Soru, bir $L(s, \chi)$'nin $1 - \frac{1}{96} \le s < 1$ olan bir sıfırı olup olmadığıdır.

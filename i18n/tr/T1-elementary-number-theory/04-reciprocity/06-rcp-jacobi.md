@@ -1,7 +1,7 @@
 ---
 title: Jacobi sembolü
 source: content/T1-elementary-number-theory/04-reciprocity/06-rcp-jacobi.md
-source_hash: "e9a30906"
+source_hash: "b6ecd50e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 \left(\frac{a}{n}\right) = \left(\frac{a}{p_1}\right) \left(\frac{a}{p_2}\right) \cdots \left(\frac{a}{p_r}\right),
 $$
 burada $\left(\frac{a}{1}\right) = 1$ alınır.
+:::
+
+::: lean def:rcp-jacobi
 :::
 
 $n$ asal ise bu, Legendre sembolüdür. Örneğin $\left(\frac{2}{15}\right) = \left(\frac{2}{3}\right)\left(\frac{2}{5}\right) = (-1)(-1) = 1$.
@@ -42,6 +45,9 @@ $m$ ve $n$ tek sayı olan pozitif tam sayılar, $a$ ve $b$ tam sayılar olsun.
 Madde 1 ve madde 2, her Legendre sembolü için geçerli olan aynı kurallardan ve tanımdan çıkar. Madde 3 için @thm:qres-supplements ve birinci olgu gereğince $\left(\frac{-1}{n}\right) = \prod_i (-1)^{(p_i-1)/2} = (-1)^{\sum_i (p_i - 1)/2} = (-1)^{(n-1)/2}$ olur. İkinci olgu, 2 için formülü aynı biçimde verir.
 :::
 
+::: lean prop:rcp-jacobi-rules
+:::
+
 ::: theorem thm:rcp-jacobi-reciprocity (Jacobi sembolü için karşılıklılık)
 $m$ ve $n$, $\gcd(m, n) = 1$ koşulunu sağlayan ve tek sayı olan pozitif tam sayılar olsun. O zaman şu eşitlik sağlanır:
 $$
@@ -55,6 +61,9 @@ $$
 \left(\frac{m}{n}\right) \left(\frac{n}{m}\right) = \prod_{i,j} \left(\frac{p_i}{q_j}\right)\left(\frac{q_j}{p_i}\right) = (-1)^{E}, \qquad E = \sum_{i,j} \frac{p_i - 1}{2} \cdot \frac{q_j - 1}{2} = \Bigl(\sum_i \frac{p_i - 1}{2}\Bigr) \Bigl(\sum_j \frac{q_j - 1}{2}\Bigr).
 $$
 Birinci olgu gereğince $E \equiv \frac{m-1}{2} \cdot \frac{n-1}{2} \pmod 2$ olur.
+:::
+
+::: lean thm:rcp-jacobi-reciprocity
 :::
 
 ## Algoritma

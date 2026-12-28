@@ -1,7 +1,7 @@
 ---
 title: "Sıfırları bir yüksekliğe kadar kontrol etmek"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/07-anrh-turing.md
-source_hash: "1de1742b"
+source_hash: "cae3279f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir program, 1000 yüksekliğine kadar $Z(t)$'nin 649 işaret değişimini buluy
 
 ## Gram noktaları
 
-$\vartheta$ fonksiyonu $t \ge 7$ için artandır. $n \ge -1$ için, $\vartheta(t) = \pi n$ olan $t \ge 7$ sayısına $g_n$ [[gram-point|**Gram noktası**]] (Gram point) denir. O zaman $\zeta(\tfrac12 + i g_n) = (-1)^n Z(g_n)$'dir. Gram 1903'te bu sayının genellikle pozitif olduğunu gözlemledi [@gram1903]. Sayı $g_n$ ve $g_{n+1}$'de pozitifse aralarında bir sıfır vardır. $(-1)^n Z(g_n) > 0$ kuralına *Gram yasası* denir, ama kural ilk kez $n = 126$'da bozulur.
+$\vartheta$ fonksiyonu $t \ge 7$ için artandır. $n \ge -1$ için, $\vartheta(t) = \pi n$ olan $t \ge 7$ sayısına $g_n$ **Gram noktası** (Gram point) denir. O zaman $\zeta(\tfrac12 + i g_n) = (-1)^n Z(g_n)$'dir. Gram 1903'te bu sayının genellikle pozitif olduğunu gözlemledi [@gram1903]. Sayı $g_n$ ve $g_{n+1}$'de pozitifse aralarında bir sıfır vardır. $(-1)^n Z(g_n) > 0$ kuralına *Gram yasası* denir, ama kural ilk kez $n = 126$'da bozulur.
 
 | $n$ | 0 | 1 | 125 | 126 | 127 | 128 |
 | --- | --- | --- | --- | --- | --- | --- |

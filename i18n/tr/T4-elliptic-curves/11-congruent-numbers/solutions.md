@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T4-elliptic-curves/11-congruent-numbers/solutions.md
-source_hash: "55fb7931"
+source_hash: "7291b0dc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -116,5 +116,9 @@ $(ka, kb, kc)$ üçlüsünün $E_{nk^2}$ üzerindeki noktası $(nk^2 \cdot kb/(k
 :::
 
 ::: solution exr:cnum-tunnell1983
-(a) Çarpım $g_1, g_3, \dots, g_{39} = 1, 2, 0, 0, 1, -2, 0, 0, -4, -2, 0, 0, -3, 0, 0, 0, 4, -4, 0, 0$ verir. Örneğin $A(17) - 2B(17) = 16 - 8 = 8 = -2 \cdot (-4)$ olur. Makineyle yapılan bir kontrol, bütün $n < 600$ tek sayıları için $A(n) - 2B(n) = -2g_n$ olduğunu ve $n$ çift sayıları için $g_n = 0$ olduğunu doğrular. (b) $h = q\prod(1 - q^{8k})(1 - q^{16k})\sum q^{4m^2} = \sum h_n q^n$ ile aynı kontrol, $n < 600$ tek sayıları için $C(n) - 2D(n) = -2h_n$ verir. Örneğin $h_{21} = -4$ ve $C(21) - 2D(21) = 8$ olur. (c) Tunnell, karesiz $n$ tek sayıları için $L(E_n, 1)$ değerinin $g_n^2/\sqrt{n}$ ile sıfırdan farklı bir sabitin çarpımı olduğunu ve $n$ çift sayıları için $h_{n/2}$ ile benzer bir formülün geçerli olduğunu ispatlar. Bu yüzden $L(E_n, 1) = 0$ ancak ve ancak ölçüt sağlanıyorsa doğrudur. Coates ve Wiles teoremiyle birlikte bu, @thm:cnum-tunnell teoreminin 1. ve 2. maddelerini verir, sanı ise 3. maddeyi verir.
+(a) Çarpım, $g_1, g_3, \dots, g_{39}$ için şu değerleri verir:
+
+$$ 1, 2, 0, 0, 1, -2, 0, 0, -4, -2, 0, 0, -3, 0, 0, 0, 4, -4, 0, 0 . $$
+
+Örneğin $A(17) - 2B(17) = 16 - 8 = 8 = -2 \cdot (-4)$ olur. Makineyle yapılan bir kontrol, bütün $n < 600$ tek sayıları için $A(n) - 2B(n) = -2g_n$ olduğunu ve $n$ çift sayıları için $g_n = 0$ olduğunu doğrular. (b) $h = q\prod(1 - q^{8k})(1 - q^{16k})\sum q^{4m^2} = \sum h_n q^n$ ile aynı kontrol, $n < 600$ tek sayıları için $C(n) - 2D(n) = -2h_n$ verir. Örneğin $h_{21} = -4$ ve $C(21) - 2D(21) = 8$ olur. (c) Tunnell, karesiz $n$ tek sayıları için $L(E_n, 1)$ değerinin $g_n^2/\sqrt{n}$ ile sıfırdan farklı bir sabitin çarpımı olduğunu ve $n$ çift sayıları için $h_{n/2}$ ile benzer bir formülün geçerli olduğunu ispatlar. Bu yüzden $L(E_n, 1) = 0$ ancak ve ancak ölçüt sağlanıyorsa doğrudur. Coates ve Wiles teoremiyle birlikte bu, @thm:cnum-tunnell teoreminin 1. ve 2. maddelerini verir, sanı ise 3. maddeyi verir.
 :::

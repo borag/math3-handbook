@@ -1,12 +1,12 @@
 ---
 title: Karmaşık sayılar üzerindeki her eğri bir simittir
 source: content/T4-elliptic-curves/08-complex-tori/02-ctor-uniformization.md
-source_hash: "ae286006"
+source_hash: "4d599125"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-N5, $g_2^3 - 27g_3^2 \neq 0$ koşulunu sağlayan her $g_2, g_3$ ikilisinin bir kafesten geldiğini ispatladı (@thm:ell-uniformization). Bu kısım, bu sonucu her Weierstrass denklemine uygular.
+$g_2^3 - 27g_3^2 \neq 0$ koşulunu sağlayan her $g_2, g_3$ ikilisi bir kafesten gelir (@thm:ell-uniformization). N5 bu teoremi ifade eder, G6, Kısım 10.6 ise onu ispatlar. Bu kısım, bu sonucu her Weierstrass denklemine uygular.
 
 ## Bir Weierstrass denkleminin kafes biçimi
 

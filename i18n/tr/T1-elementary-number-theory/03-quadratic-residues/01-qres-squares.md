@@ -1,7 +1,7 @@
 ---
 title: Bir asal modülünde kareler
 source: content/T1-elementary-number-theory/03-quadratic-residues/01-qres-squares.md
-source_hash: "868c94c6"
+source_hash: "d4647fc1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bölüm boyunca $p$ tek sayı olan bir asaldır. 2 asalı basittir, çünkü her
 
 ::: definition def:qres-residue (Karesel kalan)
 $p$ tek sayı olan bir asal ve $a$, $p \nmid a$ koşulunu sağlayan bir tam sayı olsun. $x^2 \equiv a \pmod p$ denkliğinin bir çözümü varsa $a$'ya $p$ modülünde **karesel kalan** (quadratic residue), hiç çözümü yoksa $p$ modülünde **karesel kalan olmayan** (quadratic nonresidue) denir.
+:::
+
+::: lean def:qres-residue
 :::
 
 $p$'nin katları ne kalandır ne de kalan olmayan. $a$'nın kalan olup olmadığı yalnızca $p$ modülündeki sınıfına bağlıdır, bu yüzden $1, \dots, p - 1$ sınıflarını listeleriz. 13 modülünde kalanlar, @fig:qres-opening içindeki resimde olduğu gibi 1, 3, 4, 9, 10, 12'dir. 17 modülünde $1, \dots, 8$ sayılarının kareleri $1, 4, 9, 16, 8, 2, 15, 13$'tür, bu yüzden kalanlar şunlardır:

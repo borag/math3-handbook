@@ -1,7 +1,7 @@
 ---
 title: İndeksler
 source: content/T1-elementary-number-theory/02-primitive-roots/05-ord-indices.md
-source_hash: "5feb567e"
+source_hash: "7c50b7fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $g$, $n$ modülünde bir ilkel kök olduğunda her tersinir eleman $g$'nin bir k
 
 ::: definition def:ord-index (İndeks)
 $g$, $n$ modülünde bir ilkel kök ve $a$ bir tersinir eleman olsun. $0 \leq k < \varphi(n)$ ve $g^k \equiv a \pmod n$ koşullarını yalnızca bir $k$ sayısı sağlar; bu sayıya $a$'nın $g$ tabanına göre **indeks**i (index) denir. Bunu $\operatorname{ind}_g(a)$ ile yazarız. Buna $a$'nın ayrık logaritması da denir.
+:::
+
+::: lean def:ord-index
 :::
 
 ::: proposition prop:ord-index-rules (İndeks kuralları)
@@ -43,6 +46,9 @@ Bunlar, üslerin $\varphi(n)$ modülünde alındığı logaritma kurallarıdır.
 
 ::: definition def:ord-power-residue (Kuvvet kalanı)
 $n \geq 2$ ve $k \geq 1$ olsun. $x^k \equiv a \pmod n$ denkliğinin bir çözümü varsa $a$ tersinir elemanına $n$ modülünde bir **k. kuvvet kalanı** (k-th power residue), yoksa bir $k$. kuvvet kalanı olmayan denir.
+:::
+
+::: lean def:ord-power-residue
 :::
 
 ::: theorem thm:ord-power-residue (Kuvvet kalanları ve test)

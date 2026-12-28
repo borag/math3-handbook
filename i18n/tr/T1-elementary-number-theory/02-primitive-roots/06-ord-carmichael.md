@@ -1,7 +1,7 @@
 ---
 title: Carmichael fonksiyonu
 source: content/T1-elementary-number-theory/02-primitive-roots/06-ord-carmichael.md
-source_hash: "9c9428a8"
+source_hash: "489e0102"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:ord-carmichael (Carmichael fonksiyonu)
 $n \geq 2$ olsun. $n$ modülündeki her $a$ tersinir elemanı için $a^e \equiv 1 \pmod n$ olacak biçimdeki en küçük $e \geq 1$ sayısı $\lambda_C(n)$ ile gösterilir; $\lambda_C$'ye **Carmichael fonksiyonu** (Carmichael function) denir.
+:::
+
+::: lean def:ord-carmichael
 :::
 
 Çoğu kitap $\lambda(n)$ yazar. Bu cilt $\lambda_C(n)$ yazar, çünkü Bölüm 5, $\lambda(n)$'yi Liouville fonksiyonu için kullanır. @prop:ord-divides gereğince, ancak ve ancak her mertebe $e$'yi bölüyorsa her tersinir eleman için $a^e \equiv 1$ olur. Böylece $\lambda_C(n)$, tersinir elemanların mertebelerinin en küçük ortak katıdır ve $\varphi(n)$'yi böler.

@@ -1,7 +1,7 @@
 ---
 title: Mertebeye göre sayma
 source: content/T1-elementary-number-theory/02-primitive-roots/02-ord-counting.md
-source_hash: "ce2253b2"
+source_hash: "8f3d7bc3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ olur. Burada toplam, $n$'nin pozitif $d$ bölenleri üzerinden alınır.
 
 ::: proof
 $\frac{1}{n}, \frac{2}{n}, \dots, \frac{n}{n}$ biçimindeki $n$ kesrin her birini en sade biçimde $\frac{j}{d}$ olarak yazın. Paydası $d$, $n$'yi böler ve $1 \leq j \leq d$ ile $\gcd(j, d) = 1$ olur. Tersine, bu türden her $(d, j)$ ikilisi tek bir kesirden gelir: $k = jn/d$ olmak üzere $\frac{k}{n}$ kesrinden. Demek ki $n$'nin her $d$ böleni için $d$ ile aralarında asal olan $\varphi(d)$ tane $j$ sayısını saydığımızda $n$ kesri yeniden saymış oluruz.
+:::
+
+::: lean thm:ord-sum-phi
 :::
 
 @fig:ord-sum-phi içindeki resim ispatı $n = 12$ için gösterir: $1 + 1 + 2 + 2 + 2 + 4 = 12$.

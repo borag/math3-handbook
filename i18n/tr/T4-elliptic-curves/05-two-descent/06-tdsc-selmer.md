@@ -1,7 +1,7 @@
 ---
 title: Selmer grubu ve engeli
 source: content/T4-elliptic-curves/05-two-descent/06-tdsc-selmer.md
-source_hash: "a211d5a7"
+source_hash: "23bd883d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ $z = 1$ düzleminde Selmer kübiği $3x^3 + 4y^3 + 5 = 0$ eğrisinin gerçek nok
 
 İniş rankı yukarıdan $s$ ile, arama ise aşağıdan $f$ ile sınırlar. $f = s$ olduğunda rank bilinir. $f < s$ olduğunda ya bir nokta eksiktir ya da Ш$[2]$ aşikâr değildir ve iniş hangisi olduğunu söyleyemez. 4 ya da 8 ile yapılan daha ince inişler Ш$[2]$ grubunu daha da ayırabilir, ama her biri yeni bir boşluk bırakabilir.
 
-$\mathbb{Q}$ üzerindeki her eliptik eğrinin rankını hesaplayan bir algoritma bilinmemektedir. Ш her eğri için sonluysa (bu bir sanıdır), sırayla arama yapmak ve daha ileri inmek her zaman sona erer. Bölüm 12'deki Birch ve Swinnerton-Dyer sanısı, rankı ve Ш mertebesini $E$ eğrisinin $L$-fonksiyonundan öngörür.
+$\mathbb{Q}$ üzerindeki her eliptik eğrinin rankını hesaplayan bir algoritma bilinmemektedir. Ш her eğri için sonluysa (bu bir sanıdır), sırayla arama yapmak ve daha ileri inmek her zaman sona erer. OpenAI'ın 19 Aralık 2026 tarihli bir ön baskısı, bu grubun bir sayı cismi üzerindeki her eliptik eğri için sonlu olduğunu öne sürüyor [@openai2026dd]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz. Bölüm 12'deki Birch ve Swinnerton-Dyer sanısı, rankı ve Ш mertebesini $E$ eğrisinin $L$-fonksiyonundan öngörür.
 
 ::: check chk:tdsc-selmer
 1. $|S^{(2)}(E/\mathbb{Q})| = 32$ ise ve bir arama $\delta(P)$ değeri $\delta(E(\mathbb{Q})_{\mathrm{tors}})$ dışında kalan bir $P$ noktası bulursa, olası ranklar nelerdir?

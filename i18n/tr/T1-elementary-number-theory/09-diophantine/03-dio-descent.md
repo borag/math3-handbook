@@ -1,7 +1,7 @@
 ---
 title: Sonsuz iniş
 source: content/T1-elementary-number-theory/09-diophantine/03-dio-descent.md
-source_hash: "cde56ae3"
+source_hash: "232c0039"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $S$, bir denklemin çözümlerinden oluşan bir küme olsun ve $h$, $S$ içindek
 
 ::: proof
 $S$ boş olmasaydı, $h(s)$ değerlerinin kümesi [[well-ordering-principle|iyi sıralama ilkesi]] gereğince bir en küçük elemana sahip olurdu; buna $h(s_0)$ deyin. $s_0'$ çözümünün değeri daha küçük olurdu. Bu bir çelişkidir.
+:::
+
+::: lean prop:dio-descent
 :::
 
 İlk örnek: $\sqrt 2$ irrasyoneldir. $\sqrt 2 = p/q$ olsun; burada $p$ ve $q$ pozitif tam sayılardır. $1 < \sqrt 2 < 2$ olduğundan $q < p < 2q$ elde ederiz. Kısa bir hesap şunu verir:
@@ -48,6 +51,9 @@ $$
 $r$, $s$ ve $r^2 + s^2$ çarpanları ikişer ikişer aralarında asaldır ve çarpımları $(y/2)^2$ karesidir. Bu yüzden her biri bir karedir: $r = u^2$, $s = v^2$ ve $r^2 + s^2 = w^2$; burada $u, v, w$ pozitif tam sayılardır. Bu, $u^4 + v^4 = w^2$ verir; yani yeni bir çözümdür. Büyüklüğü $w \leq w^2 = m \leq m^2 < m^2 + n^2 = z$ olur.
 :::
 
+::: lean thm:dio-fermat-four
+:::
+
 $x^4 + y^4 = z^4 = (z^2)^2$ eşitliği $x^4 + y^4 = Z^2$ denkleminin bir çözümü olacağından, Fermat'nın son teoreminin $n = 4$ durumunu elde ederiz (@sec:dio-flt).
 
 ::: proposition prop:dio-flt4 (Fermat'nın son teoremi, $n = 4$ için)
@@ -56,6 +62,9 @@ $x^4 + y^4 = z^4$ denkleminin pozitif tam sayılarda çözümü yoktur. $4$, $n$
 
 ::: proof
 İlk iddia, $Z = z^2$ alınarak @thm:dio-fermat-four teoreminden çıkar. $n = 4k$ ise $x^n + y^n = z^n$ denkleminin bir çözümü, ilk denklemin $(x^k, y^k, z^k)$ çözümünü verir.
+:::
+
+::: lean prop:dio-flt4
 :::
 
 ## Fermat'nın dik üçgen teoremi

@@ -1,7 +1,7 @@
 ---
 title: "Kesir olan bir zeta fonksiyonu"
 source: content/T5-local-fields/10-positive-characteristic/05-lpos-zeta.md
-source_hash: "7033c083"
+source_hash: "19f3bfc6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Dört sıfırın hepsinin tek bir çember üzerinde olması rastlantı değildir
 
 *İfade edildi, burada ispatlanmadı* [@weil1948b]. *$g$ karesiz ve derecesi $n \geq 1$ olsun. $L(u, g)$'nin $u \neq \pm1$ olan her $u$ sıfırı için $\lvert u \rvert = q^{-1/2}$'dir.*
 
-$u = q^{-s}$ ile bu, $\operatorname{Re}s = \frac12$ olduğunu söyler. Demek ki Riemann hipotezi sağ sütunda bir teoremdir. @fig:lpos-zeta içinde birçok $g$ için sıfırlar vardır. Weil'in ispatı $y^2 = g(x)$ eğrisinin geometrisini kullanır. Derecesi $3$ olan polinomlar için @exr:lpos-weil-cubic, kesin yarıçapı daha zayıf bir kestirimden türetir. [@rosen2002] kitabında, yüzeylerin geometrisini gerektirmeyen bir ispat vardır.
+$u = q^{-s}$ ile bu, $\operatorname{Re}s = \frac12$ olduğunu söyler. Demek ki Riemann hipotezi sağ sütunda bir teoremdir. Sol sütun için OpenAI'ın 11 Aralık 2026 tarihli bir ön baskısı, bir ispat öne sürüyor [@openai2026da]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz. @fig:lpos-zeta içinde birçok $g$ için sıfırlar vardır. Weil'in ispatı $y^2 = g(x)$ eğrisinin geometrisini kullanır. Derecesi $3$ olan polinomlar için @exr:lpos-weil-cubic, kesin yarıçapı daha zayıf bir kestirimden türetir. [@rosen2002] kitabında, yüzeylerin geometrisini gerektirmeyen bir ispat vardır.
 
 ::: figure fig:lpos-zeta {fig=t5-lpos-zeta width=0.95}
 $\mathbb{F}_3$ üzerinde derecesi $3$ (solda) ve derecesi $5$ (sağda) olan bütün monik karesiz $g$'ler için $L(u, g)$'nin sıfırları. $18$ ve $162$ polinom vardır ve birçoğunun L-fonksiyonu aynıdır. Bütün sıfırlar, yarıçapı $3^{-1/2}$ olan çemberin üzerindedir. Noktalı çemberin yarıçapı $1$'dir.

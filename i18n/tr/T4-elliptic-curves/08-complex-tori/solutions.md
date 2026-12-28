@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/T4-elliptic-curves/08-complex-tori/solutions.md
-source_hash: "35fe9a27"
+source_hash: "af4ba27b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -100,7 +100,7 @@ Pay ve payda aralarında asaldır ve dereceleri 4 ile 3'tür, bu yüzden derece 
 
 ::: solution exr:ctor-37a-compute
 `PeriodsBig` şunu verir:
-$$ \omega_1 = 2.9934586462319596298\ldots , \quad \omega_2 = 2.4513893819867900609\ldots\,i , \quad \Omega_E = 2\omega_1 = 5.9869172924639192597\ldots . $$
+$$ \begin{gathered} \omega_1 = 2.9934586462319596298\ldots , \quad \omega_2 = 2.4513893819867900609\ldots\,i , \\ \Omega_E = 2\omega_1 = 5.9869172924639192597\ldots . \end{gathered} $$
 @eq:ctor-37a gereğince kafes biçimi $Y^2 = 4X^3 - 4X + 1$ olup $g_2 = 4$ ve $g_3 = -1$ değerlerine sahiptir. @eq:ell-roots gereğince kökleri, $\wp$ fonksiyonunun yarım periyotlardaki değerleridir. $e_1 = 0.837565435283323035444$ noktasında $4x^3 - 4x + 1$ kübiğinin büyüklüğü $10^{-20}$'nin altındadır ve hesap bunu doğrular. `Wp(w1/2, w1, w2, 4, -1)` çağrısı $0.8375654352833276$ döndürür ve bu değer $e_1$ ile $10^{-14}$ hassasiyetle örtüşür (`TestWp`).
 :::
 

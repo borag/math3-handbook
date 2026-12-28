@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/T1-elementary-number-theory/11-primality-factoring/notes.md
-source_hash: "2e93a04c"
+source_hash: "2bca48bb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Pollard, $p - 1$ yöntemini 1974'te, rho yöntemini 1975'te verdi [@pollard1974;
 
 ## Buradan nereye
 
-Tersinir elemanların mertebeleri ve Çin kalan teoremi, bu bölümdeki her testi taşır. T4 eliptik eğrileri getirir. Bunlar, bir $p$ asal çarpanını yalnızca $p$'ye bağlı bir sürede bulan bir çarpanlara ayırma yöntemi verir. Ayrıca $n \pm 1$ için işe yarar çarpanı olmayan sayıların asallık ispatlarını da verir. C9 kriptografiyi işler: RSA için dolgu, imzalar, ayrık logaritmalar ve FIPS 203'ün arkasındaki kafesler. Lucas-Lehmer testindeki $X$ halkası, $q^2$ elemanlı bir sonlu cismin ilk örneğidir. A3 bunu genel olarak kurar.
+Tersinir elemanların mertebeleri ve Çin kalan teoremi, bu bölümdeki her testi taşır. T4 eliptik eğrileri getirir. Bunlar, bir $p$ asal çarpanını yalnızca $p$'ye bağlı bir sürede bulan bir çarpanlara ayırma yöntemi verir. Ayrıca $n \pm 1$ için işe yarar çarpanı olmayan sayıların asallık ispatlarını da verir. C9 kriptografiyi işler: RSA için dolgu, imzalar, ayrık logaritmalar ve FIPS 203'ün arkasındaki kafesler. Lucas-Lehmer testindeki $X$ halkası, $q^2$ elemanlı bir sonlu cismin ilk örneğidir. A5 bunu genel olarak kurar.
 
 ## Başka kitaplar
 

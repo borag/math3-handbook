@@ -1,7 +1,7 @@
 ---
 title: En iyi yaklaşımlar
 source: content/T1-elementary-number-theory/07-continued-fractions/04-cfr-best.md
-source_hash: "5504cbf3"
+source_hash: "7ab740fa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Kalitenin ölçüsü $|qx - p|$ sayısıdır, yani hata ile paydanın çarpımı
 
 ::: definition def:cfr-best-approximation (En iyi yaklaşım)
 $x$ bir gerçek sayı ve $p/q$, $q \geq 1$ olan bir kesir olsun. $p'/q' \neq p/q$ ve $1 \leq q' \leq q$ olan her $p'/q'$ kesri için $|q' x - p'| > |qx - p|$ ise $p/q$ kesrine $x$'in bir **en iyi yaklaşım**ı (best approximation) denir.
+:::
+
+::: lean def:cfr-best-approximation
 :::
 
 ::: theorem thm:cfr-best-approximation (Yakınsayanlar en iyi yaklaşımlardır)
@@ -46,6 +49,9 @@ $x$ irrasyonel ve $N \geq 1$ olsun. $1 \leq q \leq N$ ve $|qx - p| < 1/N$ olacak
 $k = 0, \dots, N$ için $kx - \lfloor kx \rfloor$ biçimindeki $N + 1$ sayı $[0, 1)$ aralığındadır. $[0, 1)$ aralığını $[j/N, (j + 1)/N)$ biçimindeki $N$ aralığa bölün. Güvercin yuvası ilkesi (@cor:card-pigeonhole) gereğince, $k < l$ olmak üzere $k$ ve $l$ indisli iki sayı aynı aralıktadır. O zaman $q = l - k$ ve $p = \lfloor lx \rfloor - \lfloor kx \rfloor$ için $|qx - p| < 1/N$ ve $|x - p/q| < 1/(qN) \leq 1/q^2$ olur. $x$ irrasyonel olduğundan $|qx - p| > 0$ olur. $N > 1/|qx - p|$ almak yeni bir kesir verir ve bu böyle sürer.
 :::
 
+::: lean prop:cfr-dirichlet
+:::
+
 Yakınsayanlar aynı sınırı @thm:cfr-error ile verir. Bunun kısmi bir karşıtı, verilen bir kesrin yakınsayan olup olmadığına karar verir.
 
 ::: theorem thm:cfr-legendre-criterion (Legendre ölçütü)
@@ -60,10 +66,16 @@ $$
 Bu, $1/(2 q q_n) < 1/(2q^2)$ verir, yani $q < q_n$ olur. Bu bir çelişkidir.
 :::
 
+::: lean thm:cfr-legendre-criterion
+:::
+
 Ardışık iki yakınsayandan en az biri $|x - p/q| < 1/(2q^2)$ eşitsizliğini sağlar (@exr:cfr-two-consecutive). Yani ölçüt sonsuz çoklukta yakınsayanı yakalar. Hurwitz en iyi sabiti buldu.
 
 ::: proposition prop:cfr-hurwitz (Hurwitz teoremi)
 Her irrasyonel $x$ için $|x - p/q| < 1/(\sqrt 5\, q^2)$ olan sonsuz çoklukta $p/q$ kesri vardır. $x = \varphi$ için $\sqrt 5$ sabiti daha büyük bir sabitle değiştirilemez.
+:::
+
+::: lean prop:cfr-hurwitz
 :::
 
 Bu, Hurwitz'in 1891'de Farey kesirleriyle ispatladığı **Hurwitz teoremi**dir (Hurwitz's theorem) [@hurwitz1891]. Bir ispat, ardışık her üç yakınsayandan en az birinin sınırı sağladığını gösterir (@exr:cfr-hurwitz-proof). $\varphi$ için yakınsayanlar $F_{n+2}/F_{n+1}$'dir ve $F_{n+1}^2 |\varphi - F_{n+2}/F_{n+1}| \to 1/\sqrt 5$ olur, bu yüzden daha büyük hiçbir sabit işe yaramaz.

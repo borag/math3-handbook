@@ -1,7 +1,7 @@
 ---
 title: Kafes noktalarıyla ispat
 source: content/T1-elementary-number-theory/04-reciprocity/03-rcp-lattice.md
-source_hash: "e5d70233"
+source_hash: "ef4f6ab2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$
 
 ::: proof
 $1 \leq x \leq h$, $1 \leq y \leq k$ dikdörtgeninin $hk$ tane $(x, y)$ kafes noktasını sayın. Hiçbiri $py = qx$ köşegeni üzerinde değildir, çünkü $p \mid qx$ olsaydı $p \mid x$ olması gerekirdi, oysa $0 < x < p$'dir. Bir nokta, $y < qx/p$ olduğunda köşegenin altındadır. Sabit bir $x$ için bunlar $1 \leq y \leq \lfloor qx/p \rfloor$ olan $y$ değerleridir ve hepsi dikdörtgenin içindedir, çünkü $qx/p < q/2$ olduğundan $\lfloor qx/p \rfloor \leq k$ olur. Böylece ilk toplam köşegenin altındaki noktaları sayar. Aynı şekilde, $x$ ile $y$'nin rolleri değiştirilerek, ikinci toplam köşegenin üstündeki noktaları sayar.
+:::
+
+::: lean prop:rcp-lattice-count
 :::
 
 @fig:rcp-lattice-counts içindeki resim, $p = 5$ ve $q = 7$ için sayımı gösterir: altta 3 nokta, üstte 3 nokta ve toplam $2 \cdot 3 = 6$ nokta.

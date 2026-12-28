@@ -1,7 +1,7 @@
 ---
 title: Pisagor üçlüleri
 source: content/T1-elementary-number-theory/09-diophantine/02-dio-pythagoras.md
-source_hash: "e3f906ae"
+source_hash: "84c666f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,10 +10,16 @@ reviewed_by: ""
 $a^2 + b^2 = c^2$ eşitliğini sağlayan pozitif tam sayılardan oluşan bir $(a, b, c)$ üçlüsüne Pisagor üçlüsü denir. Pisagor teoremi gereğince bunlar, kenarları tam sayı olan dik üçgenlerdir.
 :::
 
+::: lean def:dio-pythagorean-triple
+:::
+
 $(a, b, c)$ bir üçlü ise her $k \geq 1$ için $(ka, kb, kc)$ de bir üçlüdür. Tersine, $d$ sayısı $a$, $b$, $c$ sayılarından ikisini bölüyorsa $d^2$ üçüncünün karesini böler, dolayısıyla $d$ üçüncüyü de böler. Bu yüzden ortak çarpana bölebilir ve aşağıdaki duruma indirgeyebiliriz.
 
 ::: definition def:dio-primitive (İlkel üçlü)
 $\gcd(a, b) = 1$ ise $(a, b, c)$ Pisagor üçlüsüne **ilkel Pisagor üçlüsü** (primitive Pythagorean triple) denir. O zaman $\gcd(a, c) = \gcd(b, c) = 1$ de olur.
+:::
+
+::: lean def:dio-primitive
 :::
 
 İlkel bir üçlüde $a$ ve $b$ birlikte çift olamaz. İkisi birden tek sayı da olamaz, çünkü o zaman $a^2 + b^2 \equiv 2 \pmod 4$ bir kare olurdu. Demek ki dik kenarlardan tam olarak biri çift sayı, $c$ ise tek sayıdır. Uzunluğu tek sayı olan dik kenarı başa yazarız.
@@ -34,6 +40,9 @@ $$
 $u = (c + a)/2$ ve $v = (c - a)/2$ olsun. $u$ ile $v$'nin bir ortak böleni $u + v = c$ sayısını ve $u - v = a$ sayısını böler, dolayısıyla $\gcd(u, v) = 1$ olur. Çarpımı bir kare olan aralarında asal iki pozitif tam sayı, asal çarpanlara ayırmanın tekliği gereğince birer karedir. Yani $m > n > 0$ ve $\gcd(m, n) = 1$ olmak üzere $u = m^2$ ve $v = n^2$ olur. Buradan $c = m^2 + n^2$, $a = m^2 - n^2$ ve $b = 2mn$ bulunur. $c$ tek sayı olduğu için $m$ ve $n$ zıt paritelidir.
 
 Tersine, $m$ ve $n$ belirtildiği gibi olsun. $(m^2 - n^2)^2 + (2mn)^2 = (m^2 + n^2)^2$ özdeşliği bir üçlü verir ve $a$ tek sayıdır. Bir $p$ asalı $a$ ve $c$'yi bölüyorsa $p$ tek sayıdır ve $2m^2 = c + a$ ile $2n^2 = c - a$ sayılarını böler, dolayısıyla $p$ hem $m$'yi hem $n$'yi böler. Bu olanaksızdır, yani üçlü ilkeldir. Son olarak $m^2 = (c + a)/2$ ve $n^2 = (c - a)/2$ eşitlikleri $m$ ile $n$'yi üçlüden geri elde ettirir.
+:::
+
+::: lean thm:dio-pythagorean
 :::
 
 $(2, 1)$, $(3, 2)$, $(4, 1)$, $(4, 3)$, $(5, 2)$ ikilileri sırasıyla $(3, 4, 5)$, $(5, 12, 13)$, $(15, 8, 17)$, $(7, 24, 25)$ ve $(21, 20, 29)$ üçlülerini verir. $(3, 1)$ ikilisi dışarıda kalır: $(8, 6, 10)$ verir, bu da $(4, 3, 5)$'in iki katıdır.

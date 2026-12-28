@@ -1,7 +1,7 @@
 ---
 title: Tersinir elemanlar
 source: content/T1-elementary-number-theory/01-integers-mod-n/02-zn-units.md
-source_hash: "8be0a9b1"
+source_hash: "8ebc926d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tersi olan sınıflar, bölme yapabildiğimiz sınıflardır. Bunlar bu cildin m
 $n \geq 2$ olsun. $\mathbb{Z}/n\mathbb{Z}$'nin bir $a$ sınıfı için $ab = 1$ koşulunu sağlayan bir $b$ sınıfı varsa, $a$'ya $n$ modülünde bir **tersinir eleman** (unit) denir. Tersinir elemanların kümesi $(\mathbb{Z}/n\mathbb{Z})^{\times}$ ile gösterilir.
 :::
 
+::: lean def:zn-unit
+:::
+
 @prop:inverse-mod-n gereğince bir tersinir elemanın tek bir tersi vardır; bu tersi $a^{-1}$ ile gösteririz. F1 hangi sınıfların tersinir eleman olduğunu bulmuştu. Sonucu yeni dille yeniden ifade edelim.
 
 ::: proposition prop:zn-unit-iff-coprime (Tersinir elemanlar ve en büyük ortak bölen)
@@ -20,6 +23,9 @@ $n \geq 2$ olsun. Bir $a$ sınıfı, ancak ve ancak $\gcd(a, n) = 1$ ise $n$ mod
 
 ::: proof
 İlk iddia @prop:inverse-mod-n önermesidir. İkinci iddia, $\gcd(a, n)$ ya 1'e eşit ya da 1'den büyük olduğundan, bundan ve @prop:zn-zero-divisor-gcd önermesinden çıkar. $n$ ile aralarında asal olan sınıflar, @def:euler-phi tanımında sayılan $\varphi(n)$ sayının sınıflarıdır.
+:::
+
+::: lean prop:zn-unit-iff-coprime
 :::
 
 Buna göre bir $p$ asalı için $\mathbb{Z}/p\mathbb{Z}$'nin $1, \dots, p - 1$ olmak üzere $p - 1$ tersinir elemanı vardır ve sıfırdan farklı her sınıfa bölme yapılabilir. 20 modülünde $\varphi(20) = 8$ tersinir eleman vardır. @fig:zn-units-clock içindeki resim her birini tersine bağlar.
@@ -36,12 +42,18 @@ $n \geq 2$ olsun. $a$ ve $b$, $n$ modülünde tersinir elemanlarsa $ab$ ve $a^{-
 Çarpma değişmeli ve birleşmeli olduğundan $(ab)(a^{-1} b^{-1}) = (a a^{-1})(b b^{-1}) = 1$ olur. $a^{-1} a = 1$ eşitliği de $a$'nın $a^{-1}$'in bir tersi olduğunu söyler.
 :::
 
+::: lean prop:zn-units-closed
+:::
+
 ## İndirgenmiş kalan sistemleri
 
 F1, Euler teoreminin ispatında (@prop:euler-theorem) $n$ ile aralarında asal olan sayıları $a$ ile çarpmıştı. Bu kümenin bir adı vardır.
 
 ::: definition def:zn-reduced-system (İndirgenmiş kalan sistemi)
 $n \geq 2$ olsun. $\varphi(n)$ tam sayıdan oluşan bir küme, $n$ modülünde tersinir eleman olan her sınıftan tek bir tam sayı içeriyorsa, bu kümeye $n$ modülünde bir **indirgenmiş kalan sistemi** (reduced residue system) denir.
+:::
+
+::: lean def:zn-reduced-system
 :::
 
 12 modülünde $\{1, 5, 7, 11\}$ bir indirgenmiş kalan sistemidir, $\{1, 5, -5, -1\}$ de öyledir. Bir $p$ asalı modülünde $1, 2, \dots, p - 1$ sayıları bir indirgenmiş kalan sistemi oluşturur. $\{r_1, \dots, r_n\}$ bir tam kalan sistemi ise, bu kümenin $n$ ile aralarında asal olan elemanları bir indirgenmiş kalan sistemi oluşturur.

@@ -1,7 +1,7 @@
 ---
 title: Möbius ters çevirme
 source: content/T1-elementary-number-theory/05-arithmetic-functions/05-arf-mobius.md
-source_hash: "4505c771"
+source_hash: "1785e2d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Başka bir deyişle, $\mu * \mathbf{1} = \varepsilon$ olur.
 İki taraf da çarpımsaldır; sol taraf @thm:arf-multiplicative-sum gereğince. $a \geq 1$ olmak üzere bir $p^a$ asal kuvvetinde sol taraf $\mu(1) + \mu(p) = 1 - 1 = 0$ olur, çünkü $j \geq 2$ için $\mu(p^j) = 0$'dır. Bu, $\varepsilon(p^a) = 0$ ile uyuşur.
 :::
 
+::: lean prop:arf-mobius-sum
+:::
+
 Doğrudan görmek için $n > 1$ sayısının $r \geq 1$ farklı asal çarpanı olsun. $n$'nin karesiz bölenleri bu asalların alt kümelerinin çarpımlarıdır ve bunlardan $\binom{r}{j}$ tanesinin $j$ çarpanı vardır. Dolayısıyla toplam $\sum_j (-1)^j \binom{r}{j} = (1 - 1)^r = 0$ olur.
 
 ::: theorem thm:arf-mobius-inversion (Möbius ters çevirme)
@@ -31,6 +34,9 @@ $$
 
 ::: proof
 Soldaki önerme $g = f * \mathbf{1}$ olduğunu, sağdaki önerme $f = g * \mu$ olduğunu söyler. $g = f * \mathbf{1}$ ise @prop:arf-convolution-rules ve @prop:arf-mobius-sum gereğince $g * \mu = f * (\mathbf{1} * \mu) = f * \varepsilon = f$ olur. $f = g * \mu$ ise aynı yolla $f * \mathbf{1} = g * (\mu * \mathbf{1}) = g$ olur.
+:::
+
+::: lean thm:arf-mobius-inversion
 :::
 
 Bu denkliğe **Möbius ters çevirme formülü** (Möbius inversion formula) denir. Möbius bunu 1832'de, serilerin ters çevrilmesi üzerine yazdığı bir makalede buldu [@mobius1832]. Bir $g(n)$ niceliği, daha basit bir $f(d)$ niceliğinin $n$'nin $d$ bölenleri üzerindeki toplamı olduğunda, formül $f$'yi geri verir. @fig:arf-mobius içindeki resim, formülün kullandığı $\mu$ değerlerini gösteriyor.
@@ -50,6 +56,9 @@ $$
 
 ::: proof
 @thm:ord-sum-phi, $\mathrm{id} = \varphi * \mathbf{1}$ olduğunu söyler, dolayısıyla @thm:arf-mobius-inversion gereğince $\varphi = \mathrm{id} * \mu$ olur. Bu, toplamın kendisidir. Yalnızca karesiz bölenler katkı yapar ve bunlar $n$'nin asallarının alt kümelerinin çarpımlarıdır. Böylece toplam, $n$ çarpı $\prod_{p \mid n} (1 - 1/p)$ çarpımının açılımıdır.
+:::
+
+::: lean prop:arf-phi-mobius
 :::
 
 ::: example ex:arf-mangoldt-inversion (Ters çevirmeyle von Mangoldt fonksiyonu)

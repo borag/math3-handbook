@@ -1,7 +1,7 @@
 ---
 title: Aritmetik fonksiyonlar
 source: content/T1-elementary-number-theory/05-arithmetic-functions/01-arf-functions.md
-source_hash: "28c7a294"
+source_hash: "9e2c91a1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $n$'nin kaç böleni vardır, bunların toplamı nedir, $n$'ye kadar kaç sayı 
 
 ::: definition def:arf-arithmetic-function (Aritmetik fonksiyon)
 **Aritmetik fonksiyon** (arithmetic function), pozitif tam sayılardan karmaşık sayılara giden bir $f$ fonksiyonudur.
+:::
+
+::: lean def:arf-arithmetic-function
 :::
 
 Fonksiyonlarımızın çoğu tam sayı değeri alır. Bu bölümde bir toplamın ya da çarpımın altındaki $d \mid n$ ifadesi, $d$'nin $n$'nin pozitif bölenleri üzerinde gezdiği anlamına gelir. $p$ ise her zaman bir asal sayıyı gösterir.
@@ -41,6 +44,9 @@ Bir $n$ pozitif tam sayısı için şunu tanımlayın:
 $$
 \mu(n) = \begin{cases} 1 & \text{eğer } n = 1, \\ (-1)^r & \text{eğer } n = p_1 p_2 \cdots p_r \text{ ise, şu farklı asallarla: } p_i, \\ 0 & \text{eğer } p^2 \mid n \text{ ise, bir asal için: } p. \end{cases}
 $$
+:::
+
+::: lean def:arf-mobius
 :::
 
 Bu $\mu$ fonksiyonuna **Möbius fonksiyonu** (Möbius function) denir. Karesiz olmayan sayılarda değeri 0'dır. Karesiz bir $n$ için değeri $(-1)^{\omega(n)}$'dir. Yani $\mu(2) = \mu(3) = -1$, $\mu(6) = 1$, $\mu(4) = 0$ ve $\mu(30) = -1$ olur. @sec:arf-mobius içindeki @fig:arf-mobius, 100'e kadar olan değerlerini gösterir.

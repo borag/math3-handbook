@@ -1,7 +1,7 @@
 ---
 title: Kalan sistemleri ve $\mathbb{Z}/n\mathbb{Z}$
 source: content/T1-elementary-number-theory/01-integers-mod-n/01-zn-residues.md
-source_hash: "89769b52"
+source_hash: "e3af275d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Sınıflarla hesap yapmak için her sınıftan bir tam sayı seçeriz. Olağan s
 $n \geq 2$ olsun. $n$ tam sayıdan oluşan bir küme $n$ modülündeki her kalan sınıfından tek bir tam sayı içeriyorsa, bu kümeye $n$ modülünde bir **tam kalan sistemi** (complete residue system) denir.
 :::
 
+::: lean def:zn-complete-system
+:::
+
 $n$ tane sınıf olduğundan, $n$ tam sayıdan oluşan bir küme ancak ve ancak hiçbir iki elemanı $n$ modülünde denk değilse bir tam kalan sistemidir. $\{0, 1, \dots, n-1\}$ kalanları bir tam kalan sistemi oluşturur. Tek sayı olan $n$ için $-(n-1)/2$'den $(n-1)/2$'ye kadar olan sayılar bir başkasını oluşturur: en küçük mutlak kalanlar. 7 modülünde bunlar $-3, -2, \dots, 3$ sayılarıdır ve elle yapılan hesapları kısaltır: $6 \cdot 5 \equiv (-1)(-2) = 2 \pmod 7$.
 
 ::: proposition prop:zn-shift-scale (Tam kalan sistemini taşımak)
@@ -26,12 +29,18 @@ $\{r_1, \dots, r_n\}$ kümesi $n$ modülünde bir tam kalan sistemi, $\gcd(a, n)
 $n$ tane sayı vardır, bu yüzden hiçbir ikisinin denk olmadığını göstermek yeter. $a r_i + b \equiv a r_j + b$ ise $a r_i \equiv a r_j$ olur ve $a$ sadeleştirilerek $r_i \equiv r_j$ bulunur (@cor:pc-cancel). $r_i$ sayıları farklı sınıflarda olduğundan $i = j$ olur.
 :::
 
+::: lean prop:zn-shift-scale
+:::
+
 $\gcd(a, n) = 1$ koşulu gereklidir. 6 modülünde $2 \cdot 0, 2 \cdot 1, \dots, 2 \cdot 5$ sayıları $0, 2, 4, 0, 2, 4$ kalanlarını verir ve üç sınıf atlanır.
 
 ## Sınıfların halkası
 
 ::: definition def:zn-ring ($n$ modülünde tam sayılar)
 $n \geq 2$ olsun. $n$ modülündeki kalan sınıflarının kümesi, $[a] + [b] = [a + b]$ toplamı ve $[a][b] = [ab]$ çarpımıyla birlikte, $\mathbb{Z}/n\mathbb{Z}$ ile gösterilir; buna $n$ modülünde tam sayılar denir.
+:::
+
+::: lean def:zn-ring
 :::
 
 @prop:pc-congruence-arithmetic gereğince toplam ve çarpım, sınıflardan seçtiğimiz $a$ ve $b$ tam sayılarına bağlı değildir. Bu yüzden tam sayı aritmetiğinin kuralları aynen geçerlidir: toplam ve çarpım değişmeli ve birleşmelidir, çarpımın toplam üzerine dağılma özelliği vardır, $[0]$ ve $[1]$ etkisiz elemanlardır ve $[-a]$, $[a]$'nın toplamsal tersidir. Cebir diliyle $\mathbb{Z}/n\mathbb{Z}$ bir değişmeli halkadır.
@@ -44,6 +53,9 @@ Tam sayılarda bir çarpım yalnızca bir çarpan sıfır olduğunda sıfırdır
 
 ::: definition def:zn-zero-divisor (Sıfır bölen)
 $n \geq 2$ olsun. $\mathbb{Z}/n\mathbb{Z}$'nin bir $a \neq 0$ sınıfı için $ab = 0$ koşulunu sağlayan bir $b \neq 0$ sınıfı varsa, $a$'ya bir **sıfır bölen** (zero divisor) denir.
+:::
+
+::: lean def:zn-zero-divisor
 :::
 
 ::: proposition prop:zn-zero-divisor-gcd (Sıfır bölenler ve en büyük ortak bölen)

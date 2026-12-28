@@ -1,7 +1,7 @@
 ---
 title: "Eisenstein lemması"
 source: content/T1-elementary-number-theory/04-reciprocity/02-rcp-eisenstein.md
-source_hash: "0d98b2bb"
+source_hash: "1693d93f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $p$ tek sayı olan bir asal, $a$ da $p \nmid a$ koşulunu sağlayan bir tek say�
 $$
 \left(\frac{a}{p}\right) = (-1)^{T}, \qquad T = \sum_{k=1}^{h} \left\lfloor \frac{ka}{p} \right\rfloor.
 $$
+:::
+
+::: lean thm:rcp-eisenstein
 :::
 
 Bu formüle **Eisenstein lemması** (Eisenstein's lemma) denir. Burada $\lfloor x \rfloor$, $x$'in tam değeridir, yani $\leq x$ olan en büyük tam sayıdır.

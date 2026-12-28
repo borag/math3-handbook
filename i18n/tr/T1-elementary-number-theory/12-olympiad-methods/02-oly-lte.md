@@ -1,7 +1,7 @@
 ---
 title: Üs yükseltme
 source: content/T1-elementary-number-theory/12-olympiad-methods/02-oly-lte.md
-source_hash: "968349b9"
+source_hash: "1b1c4d2c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $p$ tek sayı olduğu için $\frac{p-1}{2}$ bir tam sayıdır, bu yüzden son te
 Böylece $p \nmid n$ ise $v_p(a^n - b^n) = v_p(a - b)$ olur, ayrıca $v_p(a^p - b^p) = v_p(a - b) + 1$ olur. Genel olarak $n = p^k m$ yazın, burada $p \nmid m$. $a^{p^j}, b^{p^j}$ ikilisi hipotezleri yine sağlar. Bu yüzden $j = 0, \dots, k - 1$ için $n = p$ durumunu, sonra da $p \nmid m$ durumunu uygulamak, $v_p(a - b)$ değerine $k = v_p(n)$ ekler.
 :::
 
+::: lean thm:oly-lte
+:::
+
 ::: figure fig:oly-lte {fig=t1-oly-lte width=0.85}
 Çubuklar, tam sayılardan hesaplanan $n = 1, \dots, 40$ için $v_3(2^n - (-1)^n)$ değerleridir. Noktalar $1 + v_3(n)$ değerleridir; lemma, $a = 2$, $b = -1$ ve $v_3(a - b) = 1$ ile bunu öngörür. $n = 27$ çubuğu 4'e ulaşır.
 :::
@@ -40,6 +43,9 @@ $a$ ve $b$ tek sayılar olsun. $n$ tek sayı ise $v_2(a^n - b^n) = v_2(a - b)$. 
 $$
 v_2(a^n - b^n) = v_2(a - b) + v_2(a + b) + v_2(n) - 1 .
 $$
+:::
+
+::: lean thm:oly-lte-two
 :::
 
 $n$'nin tek sayı olduğu durum, yukarıdaki ispattaki gibi çıkar, çünkü bu durumda $S_n$, her biri tek sayı olan $n$ terimin toplamıdır. @exr:oly-lte-two alıştırması, $n$ çift iken geçerli olan durumu $a^{2m} - b^{2m} = (a^m - b^m)(a^m + b^m)$ çarpanlara ayırmasından ispatlar. Örneğin tek sayı olan $n$ için $v_2(3^n - 1) = 1$, çift $n$ için $v_2(3^n - 1) = v_2(n) + 2$ olur.

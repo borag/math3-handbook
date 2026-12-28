@@ -1,7 +1,7 @@
 ---
 title: Sürekli kesirlerden çözümler
 source: content/T1-elementary-number-theory/08-pell/03-pell-from-cf.md
-source_hash: "7293abeb"
+source_hash: "04dab620"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ Tam kare olmayan her pozitif $d$ için $x^2 - d y^2 = 1$ Pell denkleminin bir po
 
 ::: proof
 @thm:pell-from-cf teoreminde $j = 2$ alın: $(-1)^{2k} = 1$ olduğundan $(p_{2k-1}, q_{2k-1})$ denklemi sağlar.
+:::
+
+::: lean thm:pell-existence
 :::
 
 $k$ çiftse ilk periyot zaten $p_{k-1}^2 - d q_{k-1}^2 = 1$ verir. $k$ tek sayıysa ilk periyodun sonu $-1$, ikinci periyodun sonu $+1$ verir. $d = 61$ ve $k = 11$ için $p_{21}/q_{21}$ yakınsayanı $1\,766\,319\,049/226\,153\,980$ olur. @fig:pell-sizes içindeki resim, $d \leq 200$ için en küçük çözümün basamak sayısını gösterir.

@@ -1,13 +1,16 @@
 ---
 title: Denklem ve tarihi
 source: content/T1-elementary-number-theory/08-pell/01-pell-history.md
-source_hash: "20bab906"
+source_hash: "0071cf3d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ::: definition def:pell-equation (Pell denklemi)
 $d$, tam kare olmayan bir pozitif tam sayı olsun. $x$ ve $y$ tam sayılarında çözülecek $x^2 - d y^2 = 1$ denklemine **Pell denklemi** (Pell's equation) denir. $x > 0$ ve $y > 0$ ise çözüme pozitif denir.
+:::
+
+::: lean def:pell-equation
 :::
 
 Aşikâr çözümler $(\pm 1, 0)$ ikilileridir. $d$ bir $c^2$ karesi olsaydı, $(x - cy)(x + cy) = 1$ yalnızca bu çözümlere izin verirdi. $d < 0$ ise $x^2 + |d| y^2 = 1$ eşitliğini sağlayan yalnızca sonlu sayıda ikili vardır. Bu yüzden ilginç durum, tam kare olmayan pozitif bir $d$'dir. O zaman $x^2 - d y^2 = 1$, $x/y$ kesrinin $\sqrt d$'ye yakın olduğunu söyler:

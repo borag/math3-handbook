@@ -1,7 +1,7 @@
 ---
 title: Mükemmel sayılar
 source: content/T1-elementary-number-theory/05-arithmetic-functions/03-arf-perfect.md
-source_hash: "2974ea48"
+source_hash: "e1f89b7f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Yunanlılar bir sayıyı, kendisi dışındaki bölenlerinin, yani öz bölenler
 
 ::: definition def:arf-perfect (Mükemmel sayı)
 Bir $n$ pozitif tam sayısı, $\sigma(n) = 2n$ ise mükemmeldir. $\sigma(n) > 2n$ ise $n$'ye bol, $\sigma(n) < 2n$ ise eksik denir.
+:::
+
+::: lean def:arf-perfect
 :::
 
 Böyle bir $n$ sayısına **mükemmel sayı** (perfect number) denir. Her asal sayı eksiktir, çünkü $\sigma(p) = p + 1$'dir. Her asal kuvveti de eksiktir. @fig:arf-sigma-ratio içindeki resim, $n \leq 200$ için $\sigma(n)/n$ oranını gösteriyor. Mükemmel sayıların doğrusu üzerinde yalnızca 6 ve 28 bulunur. Sayıların çoğu bu doğrunun altında kalır; bu aralıkta doğrunun üstündeki bol sayıların hepsi çifttir.
@@ -48,6 +51,9 @@ $2^k - 1$ asal ise $k$ asaldır.
 
 ::: proof
 $1 < a < k$ olmak üzere $k = ab$ olsun. $x - 1$, $x^b - 1$'i böldüğü için $2^a - 1$ sayısı $(2^a)^b - 1 = 2^k - 1$'i böler. Ayrıca $1 < 2^a - 1 < 2^k - 1$ olduğundan $2^k - 1$ bileşiktir.
+:::
+
+::: lean prop:arf-mersenne-prime-exponent
 :::
 
 Karşıtı yanlıştır: $2^{11} - 1 = 2047 = 23 \cdot 89$. Böylece çift mükemmel sayılar, Mersenne asallarına birebir karşılık gelir. @fig:arf-perfect-history içindeki resim ilk sekizini listeliyor.

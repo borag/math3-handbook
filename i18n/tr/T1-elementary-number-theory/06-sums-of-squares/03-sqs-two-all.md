@@ -1,7 +1,7 @@
 ---
 title: İki karenin toplamı olan tüm sayılar
 source: content/T1-elementary-number-theory/06-sums-of-squares/03-sqs-two-all.md
-source_hash: "a73ea9b7"
+source_hash: "e4301cc4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Yani iki kare toplamı olan iki sayının çarpımı da iki kare toplamıdır.
 Her iki taraf da $a^2 c^2 + a^2 d^2 + b^2 c^2 + b^2 d^2$ değerine eşittir, çünkü sağ tarafta $-2abcd$ ve $+2abcd$ çapraz terimleri birbirini götürür.
 :::
 
+::: lean prop:sqs-brahmagupta
+:::
+
 Bu eşitliğe **Brahmagupta-Fibonacci özdeşliği** (Brahmagupta-Fibonacci identity) denir. Diophantos bunu Arithmetica adlı eserinde kullandı. Brahmagupta ise 628'de $x^2 - N y^2$ için genel bir biçim verdi [@weil1984]. $c$ ile $d$ yer değiştirince ikinci bir yol çıkar: $(ac + bd)^2 + (ad - bc)^2$. Örneğin $5 \cdot 13 = (2^2 + 1^2)(3^2 + 2^2)$ için $65 = 4^2 + 7^2 = 8^2 + 1^2$ bulunur.
 
 ## Ölçüt
@@ -34,6 +37,9 @@ $q \equiv 3 \pmod 4$ bir asal olsun. $q \mid x^2 + y^2$ ise $q \mid x$ ve $q \mi
 $q \nmid y$ olduğunu varsayalım ve $y'$, $y$'nin $q$ modülünde bir tersi olsun. O zaman $(x y')^2 \equiv -1 \pmod q$ olur, yani $-1$, $q$ modülünde bir karedir. Bu, $q \equiv 3 \pmod 4$ için yanlıştır (@sec:qres-minus-one-two). Demek ki $q \mid y$ olur, sonra $q \mid x^2$ ve dolayısıyla $q \mid x$ bulunur.
 :::
 
+::: lean lem:sqs-divides-both
+:::
+
 ::: theorem thm:sqs-two-squares (İki kare toplamları)
 Bir $n$ pozitif tam sayısı, ancak ve ancak $q \equiv 3 \pmod 4$ olan her $q$ asalı $n$'nin asal çarpanlara ayrılışında çift üsle yer alıyorsa iki karenin toplamıdır.
 :::
@@ -42,6 +48,9 @@ Bir $n$ pozitif tam sayısı, ancak ve ancak $q \equiv 3 \pmod 4$ olan her $q$ a
 Koşulun sağlandığını varsayalım. O zaman $n = m^2 k$ yazılır. Burada $k$, 2 asalının ve $p \equiv 1 \pmod 4$ olan asalların çarpımıdır ve $k = 1$ olabilir. Bu asalların her biri iki karenin toplamıdır (@thm:sqs-two-squares-prime). Bu yüzden @prop:sqs-brahmagupta gereğince $k$ da öyledir; $k = x^2 + y^2$ olsun. O zaman $n = (mx)^2 + (my)^2$ olur.
 
 Tersi için $n$ üzerinde güçlü tümevarım kullanırız. $n = x^2 + y^2$ olsun. $n$'yi $q \equiv 3 \pmod 4$ olan hiçbir asal bölmüyorsa ispatlanacak bir şey yoktur. Aksi hâlde $n$'yi bölen bir $q \equiv 3 \pmod 4$ asalı alalım. @lem:sqs-divides-both gereğince $q \mid x$ ve $q \mid y$ olur. Böylece $q^2 \mid n$ olur ve $n / q^2 = (x/q)^2 + (y/q)^2$ daha küçük bir iki kare toplamıdır. Tümevarımla, $q' \equiv 3 \pmod 4$ olan her $q'$ asalı $n/q^2$'nin asal çarpanlara ayrılışında çift üsle yer alır. Dolayısıyla $n$'ninkinde de çift üsle yer alır.
+:::
+
+::: lean thm:sqs-two-squares
 :::
 
 Örneğin $245 = 5 \cdot 7^2 = 7^2 (2^2 + 1^2) = 14^2 + 7^2$ olur. Buna karşılık $21 = 3 \cdot 7$ ve $63 = 3^2 \cdot 7$ iki karenin toplamı değildir.

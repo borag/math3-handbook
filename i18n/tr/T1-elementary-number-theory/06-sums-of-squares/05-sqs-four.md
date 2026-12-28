@@ -1,7 +1,7 @@
 ---
 title: Dört kare
 source: content/T1-elementary-number-theory/06-sums-of-squares/05-sqs-four.md
-source_hash: "3d868fe6"
+source_hash: "133d6099"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$
 
 ::: proof
 Sağ tarafı açın. Kareler, sol tarafın $a^2 w^2, a^2 x^2, \dots, d^2 z^2$ biçimindeki 16 çarpımını verir. Birinci karedeki $2 aw \cdot bx$ gibi 24 çapraz terimin her biri, ters işaretle bir kez daha görünür; bu örnekte ikinci karede $-2 ax \cdot bw$ olarak. Böylece çapraz terimler birbirini götürür.
+:::
+
+::: lean prop:sqs-euler-identity
 :::
 
 Demek ki dört karenin toplamı olan sayıların çarpımı da dört karenin toplamıdır. $1 = 1^2 + 0^2 + 0^2 + 0^2$ ve $2 = 1^2 + 1^2 + 0^2 + 0^2$ olduğundan tek sayı olan asalları ele almak yeterlidir.
@@ -49,6 +52,9 @@ Bu, dört tam sayı karesinin toplamıdır ve $m$'nin seçimiyle çelişir.
 $m$ tek sayı ise $m \geq 3$ olur. $|w|, |x|, |y|, |z| < m/2$ olacak biçimde $w \equiv a$, $x \equiv b$, $y \equiv c$, $z \equiv d \pmod m$ seçin. O zaman $w^2 + x^2 + y^2 + z^2 \equiv mp \equiv 0 \pmod m$ olur, yani bu toplam $0 \leq r < m$ olan bir $r$ için $m r$'ye eşittir. $r = 0$ ise $w = x = y = z = 0$ olur, dolayısıyla $m$, $a, b, c, d$ sayılarını böler ve $m^2 \mid mp$ olur. O zaman $m \mid p$ olur ve bu $1 < m < p$ için olanaksızdır. Demek ki $0 < r < m$ olur. Euler özdeşliği gereğince $(mp)(mr) = m^2 r p$, özdeşliğin sağ tarafındaki dört karenin toplamıdır. Oradaki dört terimin her biri $m$ ile bölünür: birincisi $\equiv a^2 + b^2 + c^2 + d^2 \equiv 0$, ikincisi $\equiv ab - ba + cd - dc = 0$ ve böyle devam eder. Her terim $m$'ye bölününce $rp$, $0 < r < m$ olmak üzere dört karenin toplamı olarak yazılmış olur. Bu, $m$'nin seçimiyle çelişir.
 
 Demek ki $m = 1$ ve $p$ dört karenin toplamıdır. Her $n \geq 2$ asalların çarpımıdır, bu yüzden Euler özdeşliği gereğince dört karenin toplamıdır. $0$ ve $1$ için durum açıktır.
+:::
+
+::: lean thm:sqs-four-squares
 :::
 
 Buna **dört kare teoremi** (four-square theorem) denir. İspat bir iniş argümanıdır: $mp$'nin bir gösteriminden, $r < m$ olmak üzere $rp$'nin bir gösterimini kurar. Bölüm 9'da iniş yöntemi, bazı denklemlerin çözümü olmadığını göstermek için kullanılır.

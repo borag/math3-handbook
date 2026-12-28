@@ -1,7 +1,7 @@
 ---
 title: "p - 1 sayısının bölenleri"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/07-anbv-titchmarsh.md
-source_hash: "43654f14"
+source_hash: "96eda4fe"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $x \ge 10$ için şu geçerlidir:
 $$ \sum_{p \le x} \tau(p - 1) = \frac{\zeta(2) \zeta(3)}{\zeta(6)} \, x + O\Big( \frac{x \log\log x}{\log x} \Big) . $$ {#eq:anbv-titchmarsh}
 :::
 
-Bu toplamı bulma problemine [[titchmarsh-divisor-problem|**Titchmarsh bölen problemi**]] (Titchmarsh divisor problem) denir.
+Bu toplamı bulma problemine **Titchmarsh bölen problemi** (Titchmarsh divisor problem) denir.
 
 ## Hiperbol
 

@@ -1,12 +1,12 @@
 ---
 title: "Neler ispatlandı"
 source: content/T4-elliptic-curves/12-bsd-modularity/06-bsdm-known.md
-source_hash: "02149837"
+source_hash: "253c83ab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Sanı genel olarak ispatlanmamıştır, ama bazı parçaları teoremdir. Bunlar modülerlik teoremini ya da, karmaşık çarpımlı eğriler için, daha eski olan Hecke karakterleri teorisini gerektirir. Bu kısım onları ispatsız listeler. OpenAI'ın 7 Ekim 2026 tarihli bir ön baskısı, bir $q$ asalı için $q$-kuvvet Selmer grubunun korankı $0$ ya da $1$ olan her eğri için güçlü biçimi öne sürüyor [@openai2026o]. Ш$(E)$ sonluysa bu korank, $E(\mathbb{Q})$ grubunun rankıdır. Ön baskı, 2 ya da daha büyük bir korank için hiçbir şey öne sürmez. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz.
+Sanı genel olarak ispatlanmamıştır, ama bazı parçaları teoremdir. Bunlar modülerlik teoremini ya da, karmaşık çarpımlı eğriler için, daha eski olan Hecke karakterleri teorisini gerektirir. Bu kısım onları ispatsız listeler. OpenAI'ın 7 Ekim 2026 tarihli bir ön baskısı, bir $q$ asalı için $q$-kuvvet Selmer grubunun korankı $0$ ya da $1$ olan her eğri için güçlü biçimi öne sürüyor [@openai2026o]. Ш$(E)$ sonluysa bu korank, $E(\mathbb{Q})$ grubunun rankıdır. Ön baskı, 2 ya da daha büyük bir korank için hiçbir şey öne sürmez. OpenAI'ın daha sonraki iki ön baskısının ikisi de 19 Aralık 2026 tarihlidir. Biri, $\mathbb{Q}$ üzerindeki her eliptik eğri için zayıf biçimi öne sürüyor [@openai2026dc]. Öteki, Ш grubunun bir sayı cismi üzerindeki her eliptik eğri için sonlu olduğunu öne sürüyor [@openai2026dd]. Bu satırlar yazılırken üç ön baskının hiçbiri hakem değerlendirmesinden geçmemiştir ve bu bölüm onları kullanmaz.
 
 ## Analitik rank 0 ve 1
 
@@ -22,9 +22,9 @@ Demek ki zayıf biçim, 11a3 ve 37a için olduğu gibi, $r_{\mathrm{an}} \le 1$ 
 
 ## Analitik rank 2 ve daha yüksek
 
-Burada genel olarak bilinen azdır. 389a için iniş rank 2 verir ve Kısım 12.3 gereğince $r_{\mathrm{an}} = 2$ olur. 5077a için iniş rank 3 verir ve Buhler, Gross ve Zagier gereğince $r_{\mathrm{an}} = 3$ olur. Demek ki zayıf biçim bu iki eğri için doğrudur. Ama Ш$(E)$'nin sonlu olduğu, $r_{\mathrm{an}} \ge 2$ olan hiçbir eğri için bilinmemektedir. O zaman güçlü biçim, 389a ve 5077a için $m = 1$ öngören, yalnızca sayısal bir ifadedir.
+Burada genel olarak bilinen azdır. 389a için iniş rank 2 verir ve Kısım 12.3 gereğince $r_{\mathrm{an}} = 2$ olur. 5077a için iniş rank 3 verir ve Buhler, Gross ve Zagier gereğince $r_{\mathrm{an}} = 3$ olur. Demek ki zayıf biçim bu iki eğri için doğrudur. Ama Ш$(E)$'nin sonlu olduğunun, $r_{\mathrm{an}} \ge 2$ olan bir tane eğri için bile hakem değerlendirmesinden geçmiş bir ispatı yoktur. O zaman güçlü biçim, 389a ve 5077a için $m = 1$ öngören, yalnızca sayısal bir ifadedir.
 
-$r_{\mathrm{an}} \ge 2$ olmasının rankın en az 2 olmasını gerektirdiği de genel olarak bilinmemektedir. $L'(E/K, 1) = 0$ iken Heegner noktalarının yüksekliği 0'dır ve nokta kurmanın başka bir genel yolu bilinmemektedir. @fig:bsdm-known ispatlanmış olanları özetler.
+$r_{\mathrm{an}} \ge 2$ olmasının rankın en az 2 olmasını gerektirdiğinin de genel olarak hakem değerlendirmesinden geçmiş bir ispatı yoktur. $L'(E/K, 1) = 0$ iken Heegner noktalarının yüksekliği 0'dır ve nokta kurmanın başka hiçbir genel yolunun hakem değerlendirmesinden geçmiş bir ispatı yoktur. @fig:bsdm-known ispatlanmış olanları özetler.
 
 ::: figure fig:bsdm-known {fig=t4-bsdm-known width=0.95}
 Analitik ranka göre, sanı hakkında ispatlanmış olanlar. $r_{\mathrm{an}} = 0$ için: rank 0 (karmaşık çarpımlı eğriler için Coates-Wiles 1977) ve genel olarak rank 0 ve Ш sonlu (Gross-Zagier ve Kolyvagin). $r_{\mathrm{an}} = 1$ için: rank 1 ve Ш sonlu (Gross-Zagier ve Kolyvagin). $r_{\mathrm{an}} \ge 2$ için: zayıf biçim, 389a ve 5077a gibi tek tek eğriler için kontrol edilmiştir; Ш'nin sonlu olup olmadığı hiçbir eğri için bilinmemektedir.

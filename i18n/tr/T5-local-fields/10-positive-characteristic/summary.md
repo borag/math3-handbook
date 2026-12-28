@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T5-local-fields/10-positive-characteristic/summary.md
-source_hash: "0fca8cd0"
+source_hash: "fc4d06a9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,6 @@ Bu bölümde $A = \mathbb{F}_q[t]$ ve $F = \mathbb{F}_q(t)$'dir.
 | yerel cismin derecesi $p$ olan genişlemeleri | sonlu sayıda | sonsuz sayıda ve yalnız biri ayrılamaz |
 | derece $p$ için sıçramalar | en çok $\frac{p\,e_K}{p - 1}$ | $p \nmid m$ olan bütün $m \geq 1$ |
 | bütün asallarda dallanmamış genişlemeler | derecesi $n > 1$ olan yok | her $n$ için sabitlerle bir tane |
-| Riemann hipotezi | çözülmemiş | Weil tarafından ispatlandı |
+| Riemann hipotezi | hakem değerlendirmesinden geçmiş ispatı yok (Aralık 2026) | Weil tarafından ispatlandı |
 | Galois grubu olarak $(R/P)^\times$ grubu | birim kökler | $C_P(x)$'in sıfırları |
 | $17$ değişkenli, derecesi $4$ olan formlar | $p = 2$ için yalnızca aşikâr sıfırı olabilir | her zaman aşikâr olmayan bir sıfırı vardır |

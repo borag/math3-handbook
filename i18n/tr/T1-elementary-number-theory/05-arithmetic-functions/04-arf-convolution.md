@@ -1,7 +1,7 @@
 ---
 title: Dirichlet evrişimi
 source: content/T1-elementary-number-theory/05-arithmetic-functions/04-arf-convolution.md
-source_hash: "d013e712"
+source_hash: "6445058a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 (f * g)(n) = \sum_{d \mid n} f(d) \, g(n/d) = \sum_{de = n} f(d) \, g(e) ,
 $$
 burada ikinci toplam, $de = n$ olan $(d, e)$ pozitif tam sayı ikilileri üzerinden alınır.
+:::
+
+::: lean def:arf-convolution
 :::
 
 Bu $f * g$ çarpımına $f$ ve $g$'nin **Dirichlet evrişimi** (Dirichlet convolution) ya da Dirichlet çarpımı denir. $de = n$ olan $(d, e)$ ikilileri, @fig:arf-convolution içindeki gibi, birinci bölgede $xy = n$ hiperbolü üzerindeki kafes noktalarıdır. Bunların sayısı $\tau(n)$'dir.
@@ -47,6 +50,9 @@ $$
 yani çarpımı $n$ olan pozitif tam sayı üçlüleri üzerinden alınan toplama. Solda üçlüleri $d = ab$'ye göre, sağda $e = bc$'ye göre gruplayın. 3. madde @ex:arf-convolution-examples örneğinde vardır, 4. madde ise her terimdeki dağılma özelliğinden çıkar.
 :::
 
+::: lean prop:arf-convolution-rules
+:::
+
 Demek ki aritmetik fonksiyonlar $+$ ve $*$ ile, birimi $\varepsilon$ olan bir değişmeli halka oluşturur. Sıradaki soru, hangi fonksiyonların bu halkada tersinin olduğudur.
 
 ::: theorem thm:arf-convolution-group (Dirichlet tersleri)
@@ -64,6 +70,9 @@ $$
 $n = 1$ için $g(1) = 1/f(1)$ bulunur. $n > 1$ için toplam, $g$'yi yalnızca $n/d < n$ sayılarında kullanır. Bu yüzden teoremdeki formül $g(n)$'yi $n = 2, 3, \dots$ için sırayla tanımlar ve tek seçenek odur. Demek ki $g$ vardır ve tektir.
 :::
 
+::: lean thm:arf-convolution-group
+:::
+
 Tersi $f^{-1}$ ile göstereceğiz. @prop:arf-convolution-rules ile birlikte teorem, $f(1) \neq 0$ olan fonksiyonların $*$ işlemine göre bir değişmeli grup oluşturduğunu söyler. $f(1) = 1$ olan fonksiyonlar bir alt grup oluşturur, çarpımsal fonksiyonlar da öyle.
 
 ::: proposition prop:arf-convolution-multiplicative (Çarpımsal fonksiyonların çarpımları)
@@ -76,6 +85,9 @@ $$
 h(mn) = \sum_{d_1 \mid m} \sum_{d_2 \mid n} f(d_1) f(d_2) \, g(m/d_1) \, g(n/d_2) = h(m) \, h(n) .
 $$
 Ters için, her asal kuvvetinde $k(p^a) = f^{-1}(p^a)$ olan çarpımsal fonksiyona $k$ deyin. O zaman ilk kısım gereğince $f * k$ çarpımsaldır. Bir asal kuvvetindeki değeri yalnızca aynı asalın kuvvetlerinde $f$ ve $k$'yi kullanır ve orada $k$, $f^{-1}$ ile aynıdır. Bu yüzden $f * k$, bütün asal kuvvetlerinde $\varepsilon$ ile aynıdır. İkisi de çarpımsal olduğundan $f * k = \varepsilon$ olur ve teklikten dolayı $k = f^{-1}$'dir.
+:::
+
+::: lean prop:arf-convolution-multiplicative
 :::
 
 Bu önerme, $g = \mathbf{1}$ durumu olan @thm:arf-multiplicative-sum teoremini içerir. Ayrıca özdeşlikleri hızlı kontrol etmeyi sağlar: iki çarpımsal fonksiyon, asal kuvvetlerinde aynı olur olmaz eşittir.

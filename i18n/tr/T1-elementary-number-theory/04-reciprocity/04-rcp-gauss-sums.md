@@ -1,7 +1,7 @@
 ---
 title: Gauss toplamları
 source: content/T1-elementary-number-theory/04-reciprocity/04-rcp-gauss-sums.md
-source_hash: "e443e8bb"
+source_hash: "21fb616c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$
 g = \sum_{a=1}^{p-1} \left(\frac{a}{p}\right) \zeta^a.
 $$
 Bu sayı, katsayıları $\pm 1$ olan $G(x) = \sum_{a=1}^{p-1} \left(\frac{a}{p}\right) x^a$ polinomunun $g = G(\zeta)$ değeridir.
+:::
+
+::: lean def:rcp-gauss-sum
 :::
 
 Yani $g$, kalan olan $a$ değerleri için $\zeta^a$ köşelerini toplar, kalan olmayanlar için bu köşeleri çıkarır.

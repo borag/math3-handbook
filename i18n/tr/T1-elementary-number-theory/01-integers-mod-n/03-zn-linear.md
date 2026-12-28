@@ -1,7 +1,7 @@
 ---
 title: Doğrusal denklikler
 source: content/T1-elementary-number-theory/01-integers-mod-n/03-zn-linear.md
-source_hash: "144cb20f"
+source_hash: "fbb8e269"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir $a$ tersinir elemanına bölme yapılabilir, bu yüzden $ax \equiv b \pmod n
 
 ::: definition def:zn-linear-congruence (Doğrusal denklik)
 $n \geq 2$ olsun ve $a$ ile $b$ tam sayılar olsun. $x$ bilinmeyenli bir $ax \equiv b \pmod n$ denkliğine **doğrusal denklik** (linear congruence) denir. Bu denkliğin $n$ modülündeki çözümleri, $\mathbb{Z}/n\mathbb{Z}$'nin $ax = b$ eşitliğini sağlayan $x$ sınıflarıdır.
+:::
+
+::: lean def:zn-linear-congruence
 :::
 
 $6x \equiv 4 \pmod{10}$ denkliğine bakın. 6 ile çarpma $0, 1, \dots, 9$ sayılarını $0, 6, 2, 8, 4, 0, 6, 2, 8, 4$ sayılarına gönderir. Değerler çift sınıflardır ve her biri ikişer kez alınır; @fig:zn-linear içindeki resim 4'te biten iki oku gösterir. Böylece denkliğin iki çözümü vardır, 4 ve 9; $6x \equiv 5 \pmod{10}$ denkliğinin ise hiç çözümü yoktur.

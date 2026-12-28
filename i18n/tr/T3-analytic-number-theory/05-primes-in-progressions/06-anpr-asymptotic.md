@@ -1,7 +1,7 @@
 ---
 title: "Dizilerde asal sayı teoremi"
 source: content/T3-analytic-number-theory/05-primes-in-progressions/06-anpr-asymptotic.md
-source_hash: "ed341aa3"
+source_hash: "d3ace27f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $$ \psi(x; q, a) \sim \frac{x}{\varphi(q)} , \qquad \theta(x; q, a) \sim \frac{x
 Demek ki $\frac{\pi(x; q, a)}{\pi(x)} \to \frac{1}{\varphi(q)}$ olur.
 :::
 
-Buna [[prime-number-theorem-progressions|**aritmetik diziler için asal sayı teoremi**]] (prime number theorem for arithmetic progressions) denir.
+Buna **aritmetik diziler için asal sayı teoremi** (prime number theorem for arithmetic progressions) denir.
 
 ::: proof
 *Adım 1: seri.* $n \equiv a \pmod q$ ise $a_n = \Lambda(n)$, değilse $a_n = 0$ olsun. O zaman $a_n \ge 0$ ve @eq:anpt-psi-bound gereğince $A(x) = \psi(x; q, a) \le \psi(x) \le 4x$ olur. $\sigma > 1$ için @eq:anpr-log-l eşitliğinin türevi $\frac{L'(s, \chi)}{L(s, \chi)} = -\sum \chi(n) \Lambda(n) n^{-s}$'dir. @eq:anch-class-sum gereğince

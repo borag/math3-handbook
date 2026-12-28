@@ -1,7 +1,7 @@
 ---
 title: "Sanı"
 source: content/T4-elliptic-curves/12-bsd-modularity/03-bsdm-conjecture.md
-source_hash: "9fd8659d"
+source_hash: "e1b76da8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -116,7 +116,7 @@ Gerçek periyot Bölüm 8'deki değerdir. Bölüm 4, $\hat{h}(P) = 0.0511114082$
 Program aşağıdaki sayıları verir; burada $r$ Kısım 12.1'deki rank, $L^* = L^{(r)}(E, 1)/r!$ ve $T = \#E(\mathbb{Q})_{\mathrm{tors}}$'tur.
 
 | Eğri | $r$ | $w$ | $L^*$ | $\Omega_E$ | $R_E$ | $T$ | $\Omega_E R_E/T^2$ |
-|---|---|---|---|---|---|---|---|
+|-----|---|---|----------|----------|----------|---|----------|
 | 11a3 | 0 | $+1$ | 0.2538418609 | 6.3460465214 | 1 | 5 | 0.2538418609 |
 | 37a | 1 | $-1$ | 0.3059997738 | 5.9869172925 | 0.0511114082 | 1 | 0.3059997738 |
 | 389a | 2 | $+1$ | 0.7593165003 | 4.9804251217 | 0.1524601779 | 1 | 0.7593165003 |

@@ -1,7 +1,7 @@
 ---
 title: -1 ve 2 ne zaman kare olur?
 source: content/T1-elementary-number-theory/03-quadratic-residues/03-qres-minus-one-two.md
-source_hash: "0a2c13ff"
+source_hash: "ab76d75d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Sonsuz sayıda $p \equiv 1 \pmod 4$ asalı vardır.
 $p_1, \dots, p_r$, $\equiv 1 \pmod 4$ olan asalların herhangi bir sonlu listesi ve $N = (2 p_1 \cdots p_r)^2 + 1$ olsun. $N > 1$ tek sayıdır, dolayısıyla tek sayı olan bir $q$ asal çarpanı vardır. $(2 p_1 \cdots p_r)^2 \equiv -1 \pmod q$ olduğundan $-1$, $q$ modülünde bir kalandır, bu yüzden $q \equiv 1 \pmod 4$ olur. $q$, $p_i$'lerden biri olsaydı $N - (2 p_1 \cdots p_r)^2 = 1$ sayısını bölerdi. Demek ki $q$, $\equiv 1 \pmod 4$ olan yeni bir asaldır ve hiçbir sonlu liste bu asalların hepsini içermez.
 :::
 
+::: lean prop:qres-primes-4k1
+:::
+
 $\equiv 3 \pmod 4$ olan asallar için daha basit bir argüman, $4 p_1 \cdots p_r - 1$ sayısıyla işler: bu sayı $\equiv 3 \pmod 4$ olduğundan asal çarpanlarından biri $\equiv 3 \pmod 4$ olur. $1 \pmod 4$ için bu argüman bozulur, çünkü $\equiv 3 \pmod 4$ olan asalların bir çarpımı $\equiv 1$ olabilir; bu yüzden $-1$ kalanına ihtiyaç vardır.
 
 ## Gauss lemması
@@ -47,6 +50,9 @@ $$
 a^h \cdot h! \equiv (-1)^{\mu} \cdot h! \pmod p.
 $$
 $h!$ tersinir elemanını sadeleştirince $a^h \equiv (-1)^{\mu}$ elde edilir; sonra Euler ölçütünü uygulayın.
+:::
+
+::: lean thm:qres-gauss-lemma
 :::
 
 İspat, Fermat teoremindeki fikrin aynısıdır; orada $a, 2a, \dots, (p - 1)a$ katları, tersinir elemanların başka bir sıradaki listesidir. Burada katların yalnızca yarısı kullanılır ve işaretler korunur. @fig:qres-gauss-lemma içindeki resim $p = 13$ ve $a = 5$ durumunu gösterir: altı kalandan üçü $13/2$'nin üstündedir, bu yüzden $\left(\frac{5}{13}\right) = -1$ olur.
@@ -76,6 +82,9 @@ Yani $-1$ ancak ve ancak $p \equiv 1 \pmod 4$ ise kalandır, $2$ ise ancak ve an
 4. $r = 7$: $\mu = (4m + 3) - (2m + 1)$, çift sayı.
 
 Demek ki $\left(\frac{2}{p}\right) = 1$ olması ancak ve ancak $p \equiv \pm 1 \pmod 8$ ise gerçekleşir. $(p^2 - 1)/8$ üssünün tek ya da çift oluşu da aynıdır: $p = 8m \pm 1$ için üs $8m^2 \pm 2m$'dir ve çift sayıdır; $p = 8m \pm 3$ için $8m^2 \pm 6m + 1$'dir ve tek sayıdır.
+:::
+
+::: lean thm:qres-supplements
 :::
 
 İki yasa çarpılınca, $\left(\frac{-2}{p}\right) = 1$ olmasının ancak ve ancak $p \equiv 1$ ya da $3 \pmod 8$ ise gerçekleştiği elde edilir. @fig:qres-two içindeki resim üç sembolü bir arada gösterir. Örneğin 2; 7, 17, 23 ve 31 modülünde bir karedir: $3^2 \equiv 2 \pmod 7$ ve $6^2 = 36 \equiv 2 \pmod{17}$.

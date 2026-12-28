@@ -1,7 +1,7 @@
 ---
 title: Asalları saymak
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/01-cheb-counting.md
-source_hash: "bd4ef6bf"
+source_hash: "c9e5ec00"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,10 +10,13 @@ reviewed_by: ""
 $x$ gerçek sayısı için **asal sayma fonksiyonu** (prime-counting function) $\pi(x)$, $p \leq x$ olan asalların sayısıdır.
 :::
 
+::: lean def:cheb-prime-counting
+:::
+
 Böylece $\pi(10) = 4$ ve $\pi(100) = 25$ olur. Burada $\pi$, $3.14159\ldots$ sayısı değildir. Bağlam ikisini her zaman ayırır. Bir dizüstü bilgisayarda bir kalbur, yaklaşık $10^{10}$'a kadar olan $x$ için $\pi(x)$ değerini hesaplar. Daha büyük değerler için, asalları listelemeden sayan daha akıllı yöntemler gerekir.
 
 | $x$ | 10 | $10^2$ | $10^3$ | $10^4$ | $10^6$ | $10^9$ | $10^{12}$ |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| ---- | --- | --- | ---- | ---- | ----- | -------- | ----------- |
 | $\pi(x)$ | 4 | 25 | 168 | 1229 | 78 498 | 50 847 534 | 37 607 912 018 |
 | $x/\pi(x)$ | 2.5 | 4.0 | 6.0 | 8.1 | 12.7 | 19.7 | 26.6 |
 
@@ -39,6 +42,9 @@ $$
 \theta(x) = \sum_{p \leq x} \log p, \qquad \psi(x) = \sum_{n \leq x} \Lambda(n) = \sum_{p^k \leq x} \log p ,
 $$
 burada $p$ asallar üzerinde dolaşır ve $\Lambda$, Bölüm 5'teki von Mangoldt fonksiyonudur.
+:::
+
+::: lean def:cheb-theta-psi
 :::
 
 Böylece $\theta(x)$, $x$'e kadar olan asalların çarpımının logaritmasıdır. $\psi(x)$ ise $1, 2, \dots, \lfloor x \rfloor$ sayılarının en küçük ortak katının logaritmasıdır (@exr:cheb-lcm). Örneğin $\theta(10) = \log 210$ ve $\psi(10) = \log 2520$ olur. $k \geq 2$ için $p^k$ asal kuvvetleri çok az ekler: $p^k \leq x$ koşulu $p \leq \sqrt x$ olmasını gerektirdiğinden şu eşitlik vardır:

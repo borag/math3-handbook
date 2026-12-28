@@ -1,7 +1,7 @@
 ---
 title: "Möbius fonksiyonu"
 source: content/T3-analytic-number-theory/03-prime-number-theorem/06-anpt-mobius.md
-source_hash: "2e7a6178"
+source_hash: "03ef048e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Tabloda $M(x)$'in altı değeri var, @fig:anpt-mobius içinde ise $10^6$'ya kada
 $x \le 10^6$ için Mertens fonksiyonu $M(x)$ ve $\sqrt x$ ile $-\sqrt x$ eğrileri (kesikli). Bu aralıkta bütün $x > 1$ için $\lvert M(x) \rvert < \sqrt x$'tir.
 :::
 
-Resim $M(x) = o(x)$'ten çok daha fazlasını gösteriyor. Ne sonuç çıkarabiliriz? Her $\varepsilon > 0$ için bir $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ sınırı, $\frac{1}{\zeta(s)} = s \int_1^\infty M(x)\, x^{-s - 1}\, dx$ integralinin $\sigma > \frac12$ için yakınsadığını gösterirdi. O zaman $\zeta(s)$'nin orada sıfırı olmazdı. Bu, Riemann hipotezidir ve kimsenin elinde bir ispatı yoktur. Bölüm 12, $M(x)$'e geri döner ve $10^6$'ya kadar bir tablonun zayıf bir kanıt olduğunu gösterir.
+Resim $M(x) = o(x)$'ten çok daha fazlasını gösteriyor. Ne sonuç çıkarabiliriz? Her $\varepsilon > 0$ için bir $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ sınırı, $\frac{1}{\zeta(s)} = s \int_1^\infty M(x)\, x^{-s - 1}\, dx$ integralinin $\sigma > \frac12$ için yakınsadığını gösterirdi. O zaman $\zeta(s)$'nin orada sıfırı olmazdı. Bu, Riemann hipotezidir ve Aralık 2026 itibarıyla hakem değerlendirmesinden geçmiş bir ispatı yoktur. OpenAI'ın 11 Aralık 2026 tarihli bir ön baskısı, bir ispat öne sürüyor [@openai2026da]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz. Bölüm 12, $M(x)$'e geri döner ve $10^6$'ya kadar bir tablonun zayıf bir kanıt olduğunu gösterir.
 
 ::: check chk:anpt-mobius
 1. $M(10)$'u ve $\sum_{n \le 10} \frac{\mu(n)}{n}$'yi elle hesaplayın.

@@ -1,7 +1,7 @@
 ---
 title: Polinom denklikleri ve Lagrange teoremi
 source: content/T1-elementary-number-theory/01-integers-mod-n/05-zn-lagrange.md
-source_hash: "8a57a955"
+source_hash: "5e738d89"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Gerçek sayılar üzerinde $d$ dereceli bir polinomun en çok $d$ kökü vardır
 
 ::: definition def:zn-polynomial-congruence (Polinom denkliği)
 $n \geq 2$ olsun ve $f(x) = c_d x^d + \dots + c_1 x + c_0$ tam sayı katsayılı olsun. $f(x) \equiv 0 \pmod n$ biçimindeki bir denkliğe **polinom denkliği** (polynomial congruence) denir. Bu denkliğin $n$ modülündeki kökleri, $\mathbb{Z}/n\mathbb{Z}$'nin $f(x) = 0$ koşulunu sağlayan $x$ sınıflarıdır. $f$'nin $n$ modülündeki derecesi, $n \nmid c_k$ koşulunu sağlayan en büyük $k$ sayısıdır.
+:::
+
+::: lean def:zn-polynomial-congruence
 :::
 
 $n$ modülündeki derece, polinomun derecesinden küçük olabilir: $6x^2 + x + 1$ polinomunun 3 modülünde de 2 modülünde de derecesi 1'dir. $f(a) \equiv 0$ ve $a \equiv a'$ ise @prop:pc-congruence-arithmetic gereğince $f(a') \equiv 0$ olur; demek ki kökler sınıflardır ve onları $\mathbb{Z}/n\mathbb{Z}$ içinde sayarız.
@@ -24,6 +27,9 @@ $p$ bir asal olsun ve $f$ tam sayı katsayılı ve $p$ modülündeki derecesi $d
 Katsayıları $p$'nin katı olan terimleri atın. Bu, $f$'nin $p$ modülündeki hiçbir değerini değiştirmez, dolayısıyla $p \nmid c_d$ varsayabiliriz. $d$ üzerinden tümevarım kullanırız. $d = 0$ için $p \nmid c_0$ olmak üzere $f = c_0$ polinomunun kökü yoktur. $d \geq 1$ olsun ve $a$ bir kök olsun; hiç kök yoksa işimiz biter. $x - a$ ile uzun bölme şunu verir:
 $$ f(x) = (x - a) g(x) + f(a) , $$
 burada $g$ tam sayı katsayılıdır ve baş katsayısı $c_d$'dir, bu yüzden $g$'nin $p$ modülündeki derecesi $d - 1$'dir. $b$ herhangi bir kök olsun. O zaman $(b - a) g(b) \equiv f(b) - f(a) \equiv 0 \pmod p$ olur. $p$ modülünde sıfır bölen yoktur, dolayısıyla $b \equiv a$ ya da $g(b) \equiv 0$ olur. Tümevarım varsayımı gereğince $g$'nin en çok $d - 1$ kökü vardır, bu yüzden $f$'nin en çok $d$ kökü vardır.
+:::
+
+::: lean thm:zn-lagrange
 :::
 
 Bu sonuca **polinom denklikleri için Lagrange teoremi** (Lagrange's theorem on polynomial congruences) denir. İspat $p$ hakkında tek bir olgu kullandı: sıfırdan farklı iki sınıfın çarpımı 0 değildir. Bu olgu bileşik $n$ için geçersizdir, teorem de öyle. 8 modülünde $x^2 \equiv 1$ denkliğinin dört kökü vardır, 1, 3, 5 ve 7; çünkü $(x - 1)(x + 1)$ iki çift sayının çarpımıdır ve bunlardan biri 4'ün katıdır. @fig:zn-squares-mod-8 içindeki resim bunu $p = 7$ ile karşılaştırır.
@@ -55,6 +61,9 @@ Bir $n \geq 2$ tam sayısı ancak ve ancak $(n - 1)! \equiv -1 \pmod n$ ise asal
 Asal $n$ için teorem, yukarıdaki gibi @prop:zn-fermat-factor önermesinden çıkar. İkinci bir ispat şudur; @fig:zn-wilson-pairs içindeki resim onu $p = 13$ için gösterir. $p$ modülündeki her tersinir elemanı tersiyle eşleyin. Bir tersinir eleman $a^2 \equiv 1$ olduğunda, yani $p \mid (a - 1)(a + 1)$ olduğunda kendi kendisinin tersidir; bu yalnızca $a \equiv 1$ ve $a \equiv -1$ için olur. Diğer tersinir elemanlar, çarpımı 1 olan çiftlere ayrılır. Dolayısıyla $1, \dots, p - 1$ tersinir elemanlarının hepsinin çarpımı $1 \cdot (-1) = -1$'dir.
 
 Karşıtı için $n$ bileşik olsun: $1 < a < n$ olmak üzere $n = ab$. O zaman $a \leq n - 1$ olur, bu yüzden $a$, $(n - 1)!$ sayısını böler. $(n - 1)! \equiv -1 \pmod n$ olsaydı $a$, $(n - 1)! + 1$ sayısını da bölerdi ve böylece $a \mid 1$ olurdu. Bu yanlıştır, dolayısıyla $(n - 1)! \not\equiv -1$ olur.
+:::
+
+::: lean thm:zn-wilson
 :::
 
 ::: figure fig:zn-wilson-pairs {fig=t1-zn-wilson-pairs width=0.45}

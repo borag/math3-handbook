@@ -1,7 +1,7 @@
 ---
 title: Legendre sembolü ve Euler ölçütü
 source: content/T1-elementary-number-theory/03-quadratic-residues/02-qres-euler.md
-source_hash: "4965eadf"
+source_hash: "9a20bae4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $p$ tek sayı olan bir asal ve $a$ bir tam sayı olsun. $a$'nın $p$ modülünde
 $$
 \left(\frac{a}{p}\right) = \begin{cases} 1 & \text{eğer } a \text{ şu modülde karesel kalan ise: } p, \\ -1 & \text{eğer } a \text{ şu modülde karesel kalan olmayan ise: } p, \\ 0 & \text{eğer } p \mid a. \end{cases}
 $$
+:::
+
+::: lean def:qres-legendre
 :::
 
 Sembol bir kesir değildir ve “$a$'nın $p$'ye göre Legendre sembolü” diye okunur. Yalnızca $a \bmod p$ değerine bağlıdır. @prop:qres-half gereğince, bu sembolle $x^2 \equiv a \pmod p$ denkliğinin $p$ modülünde tam olarak $1 + \left(\frac{a}{p}\right)$ çözümü vardır: kalan için iki, kalan olmayan için hiç, $p \mid a$ olduğunda ise bir çözüm, $x \equiv 0$.
@@ -28,6 +31,9 @@ $$
 
 ::: proof
 $p \mid a$ ise iki taraf da $\equiv 0$ olur. $p \nmid a$ ve $b = a^{(p-1)/2}$ olsun. Fermat'nın küçük teoremi gereğince $b^2 = a^{p-1} \equiv 1$ olur, dolayısıyla @prop:qres-half gereğince $b \equiv 1$ ya da $b \equiv -1$ olur. $a \equiv x^2$ bir kalan ise $b \equiv x^{p-1} \equiv 1$ olur. Yani $(p - 1)/2$ kalanın her biri $x^{(p-1)/2} - 1$ polinomunun bir köküdür. @thm:zn-lagrange gereğince bu polinomun $p$ modülünde en çok $(p - 1)/2$ kökü vardır, bu yüzden hiçbir kalan olmayan bir kök değildir. Demek ki kalan olmayan bir $a$ için $b \not\equiv 1$, yani $b \equiv -1$ olur.
+:::
+
+::: lean thm:qres-euler-criterion
 :::
 
 İspatta ilkel kök kullanılmadı. Bir $g$ ilkel kökü ile de ölçüt açıktır: $g^{(p-1)/2}$'nin karesi 1'dir ve kendisi 1 değildir, bu yüzden $g^{(p-1)/2} \equiv -1$ olur; dolayısıyla $(g^k)^{(p-1)/2} \equiv (-1)^k$ olur. Bu değer, @prop:qres-even-index önermesinin söylediği gibi, $k$ çift sayıysa $1$, tek sayıysa $-1$'dir. @fig:qres-euler içindeki resim ölçütü 11 modülünde gösterir.
@@ -52,6 +58,9 @@ ve $a \equiv b \pmod p$ ise $\left(\frac{a}{p}\right) = \left(\frac{b}{p}\right)
 
 ::: proof
 Euler ölçütü gereğince formülün iki tarafı da $p$ modülünde $\equiv (ab)^{(p-1)/2} = a^{(p-1)/2} b^{(p-1)/2}$ olur. İkisi de $0, 1, -1$ değerlerinden biridir ve bunlardan $p \geq 3$ modülünde denk olan iki değer eşittir. İkinci iddia, sembolün $a$'nın sınıfına bağlı olmasından çıkar. @prop:qres-half gereğince toplamda $(p - 1)/2$ terim 1'e, $(p - 1)/2$ terim de $-1$'e eşittir.
+:::
+
+::: lean prop:qres-multiplicative
 :::
 
 Yani bir çarpımın sembolü sembollerin çarpımıdır ve $\left(\frac{q}{p}\right)$ değerini $q = -1$ ve $q$ asalları için bilmek yeter. Örneğin $p \nmid b$ için $\left(\frac{b^2}{p}\right) = 1$ olduğundan $\left(\frac{12}{13}\right) = \left(\frac{4}{13}\right) \left(\frac{3}{13}\right) = \left(\frac{3}{13}\right)$ olur. $3^6 = 729 = 56 \cdot 13 + 1$ olduğundan da $\left(\frac{3}{13}\right) = 1$ olur. Bölüm 4, $q$ asalları için $\left(\frac{q}{p}\right)$ değerini karesel karşılıklılık yasasıyla hesaplar. [[unit-mod-n|Tersinir elemanlar]] diliyle önerme şunu söyler: $a \mapsto \left(\frac{a}{p}\right)$ dönüşümü $p$ modülündeki tersinir elemanları $\{1, -1\}$ kümesinin üzerine gönderir ve çarpımları korur.

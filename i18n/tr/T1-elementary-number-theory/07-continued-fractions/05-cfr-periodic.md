@@ -1,7 +1,7 @@
 ---
 title: Karesel irrasyoneller
 source: content/T1-elementary-number-theory/07-continued-fractions/05-cfr-periodic.md
-source_hash: "5601600f"
+source_hash: "1ec4ad4b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\varphi$ ve $\sqrt 2$ sayılarının açılımları tekrar eder. Bu kısım, bi
 
 ::: definition def:cfr-quadratic-irrational (Karesel irrasyonel)
 En az biri 0'dan farklı olan bazı $A$, $B$, $C$ tam sayıları için $A x^2 + B x + C = 0$ eşitliğini sağlayan irrasyonel bir $x$ gerçek sayısına **karesel irrasyonel** (quadratic irrational) denir. Buna denk olarak, $x = (P + \sqrt d)/Q$ yazılabilir; burada $P$ ve $Q \neq 0$ tam sayılardır ve $d > 0$ kare olmayan bir tam sayıdır. Eşleniği $x' = (P - \sqrt d)/Q$ sayısıdır.
+:::
+
+::: lean def:cfr-quadratic-irrational
 :::
 
 İki tanımın denk olduğu, ikinci dereceden denklemin kök formülünden çıkar. $r$ ve $s$ rasyonel olmak üzere $r + s\sqrt d$ biçimindeki sayıların toplamları, çarpımları ve oranları da bu biçimdedir ve eşlenik alma bunlarla uyumludur. Bu yüzden her karesel irrasyonel $x$ ve $ae - bc \neq 0$ koşulunu sağlayan tam sayılar için $(ax + b)/(cx + e)$ bir karesel irrasyoneldir.

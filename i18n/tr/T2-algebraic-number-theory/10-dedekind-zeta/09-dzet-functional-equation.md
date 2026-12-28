@@ -1,7 +1,7 @@
 ---
 title: "Bütün düzlem"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/09-dzet-functional-equation.md
-source_hash: "dd7bc939"
+source_hash: "1d985fc7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Dolayısıyla $\zeta_K(2) = \frac{\pi^2}{6} \cdot \frac{4\pi^2}{25\sqrt5} = \fra
 
 ## Sıfırlar ve $h_KR_K$'nin büyüklüğü
 
-Euler çarpımı gereğince $\zeta_K$'nin $\operatorname{Re} s > 1$ olan hiçbir sıfırı yoktur. *Genelleştirilmiş Riemann hipotezi*, her $K$ sayı cismi için, $\zeta_K$'nin $0 < \operatorname{Re} s < 1$ olan her $s$ sıfırının $\operatorname{Re} s = \frac12$ koşulunu sağladığı sanısıdır. $K = \mathbb{Q}$ için bile açıktır. Sınıf grupları için programlar onu kullanır (Bölüm 6).
+Euler çarpımı gereğince $\zeta_K$'nin $\operatorname{Re} s > 1$ olan hiçbir sıfırı yoktur. *Genelleştirilmiş Riemann hipotezi*, her $K$ sayı cismi için, $\zeta_K$'nin $0 < \operatorname{Re} s < 1$ olan her $s$ sıfırının $\operatorname{Re} s = \frac12$ koşulunu sağladığı sanısıdır. Aralık 2026 itibarıyla, $K = \mathbb{Q}$ için bile hakem değerlendirmesinden geçmiş bir ispatı yoktur. OpenAI'ın 11 Aralık 2026 tarihli bir ön baskısı, onu her sayı cismi için öne sürüyor [@openai2026da]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz. Sınıf grupları için programlar bu hipotezi kullanır (Bölüm 6).
 
 Sınıf sayısı formülü $h_KR_K$'yi $\sqrt{\lvert d_K\rvert}$ ile karşılaştırır. Rezidü, $w_K$ ile $2$ ve $\pi$'nin kuvvetleri farkıyla, bu ikisinin oranıdır ve aşağıdaki koşul altında logaritması $\log\sqrt{\lvert d_K\rvert}$'nin yanında küçüktür [@brauer1947a].
 

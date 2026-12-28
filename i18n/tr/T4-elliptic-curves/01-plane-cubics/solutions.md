@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/T4-elliptic-curves/01-plane-cubics/solutions.md
-source_hash: "c7073b67"
+source_hash: "56e0cb8b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -104,7 +104,11 @@ $3P = (-1, -1)$ olmak üzere $P + 3P$ için eğim $(-1 - 0)/(-1 - 0) = 1$'dir, b
 :::
 
 ::: solution exr:cubc-chord-sequence
-Paketin `Multiples` fonksiyonunu $(-2, 3)$ noktası ve $n = 10$ ile çağırın. Birinci koordinatlar $-2$, $8$, $19/25$, $752/529$, $174598/32761$, $-4471631/3027600$, $12870778678/76545001$, $-3705032916448/1556248765009$, $15080161077203059/1146705139411225$ ve $x(10P) = 2621479238320017368/21550466484219504001$'dir. Paydaların basamak sayıları 1, 1, 2, 3, 5, 7, 8, 13, 16, 20'dir. Büyüme yaklaşık olarak ikinci derecedendir ve paydalar karelerdir. Bölüm 4, ikisini de bir noktanın yüksekliğiyle açıklar. `TestChordSequence` testi bu basamakları ve $x(10P)$ değerini kontrol eder.
+Paketin `Multiples` fonksiyonunu $(-2, 3)$ noktası ve $n = 10$ ile çağırın. Birinci koordinatlar $-2$, $8$, $19/25$, $752/529$, $174598/32761$, $-4471631/3027600$, $12870778678/76545001$, $-3705032916448/1556248765009$, $15080161077203059/1146705139411225$ ve son olarak şudur:
+
+$$ x(10P) = 2621479238320017368/21550466484219504001 . $$
+
+Paydaların basamak sayıları 1, 1, 2, 3, 5, 7, 8, 13, 16, 20'dir. Büyüme yaklaşık olarak ikinci derecedendir ve paydalar karelerdir. Bölüm 4, ikisini de bir noktanın yüksekliğiyle açıklar. `TestChordSequence` testi bu basamakları ve $x(10P)$ değerini kontrol eder.
 :::
 
 ::: solution exr:cubc-singular-test-proof

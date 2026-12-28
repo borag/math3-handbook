@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T4-elliptic-curves/12-bsd-modularity/solutions.md
-source_hash: "8daeb530"
+source_hash: "0c1c0f33"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bsdm-known
-1. @thm:bsdm-gross-zagier-kolyvagin. Kök numarası $-1$'dir ve @prop:bsdm-37-check içindeki hata sınırıyla $L'(E, 1) = 0.306 \ne 0$ olur, bu yüzden $r_{\mathrm{an}} = 1$ olur. 2. Analitik rankı çifttir ve sıfırdan farklıdır, bu yüzden en az 2'dir. Teorem onun hakkında hiçbir şey söylemez. 3. Güçlü biçim Ш$(E)$'nin sonlu olduğunu varsayar ve bu, $r_{\mathrm{an}} \ge 2$ olan hiçbir eğri için bilinmemektedir. Demek ki $m$'nin var olduğu bilinmemektedir ve formül onu yalnızca öngörür.
+1. @thm:bsdm-gross-zagier-kolyvagin. Kök numarası $-1$'dir ve @prop:bsdm-37-check içindeki hata sınırıyla $L'(E, 1) = 0.306 \ne 0$ olur, bu yüzden $r_{\mathrm{an}} = 1$ olur. 2. Analitik rankı çifttir ve sıfırdan farklıdır, bu yüzden en az 2'dir. Teorem onun hakkında hiçbir şey söylemez. 3. Güçlü biçim Ш$(E)$'nin sonlu olduğunu varsayar ve bunun, $r_{\mathrm{an}} \ge 2$ olan hiçbir eğri için hakem değerlendirmesinden geçmiş bir ispatı yoktur. Demek ki $m$'nin varlığı burada ispatlanmış değildir ve formül onu yalnızca öngörür.
 :::
 
 ## Alıştırmalar

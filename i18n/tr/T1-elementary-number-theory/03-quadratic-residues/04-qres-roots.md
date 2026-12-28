@@ -1,7 +1,7 @@
 ---
 title: $p$ modülünde karekök bulmak
 source: content/T1-elementary-number-theory/03-quadratic-residues/04-qres-roots.md
-source_hash: "e160a210"
+source_hash: "b325d94a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $p \equiv 3 \pmod 4$ bir asal ve $a$, $p$ modülünde bir karesel kalan olsun. B
 
 ::: proof
 $(p + 1)/4$ üssü bir tam sayıdır. Euler ölçütü gereğince $x^2 = a^{(p+1)/2} = a \cdot a^{(p-1)/2} \equiv a \cdot 1$ olur.
+:::
+
+::: lean prop:qres-root-3-mod-4
 :::
 
 23 modülünde $2$ bir kalandır, çünkü $23 \equiv 7 \pmod 8$. Bu durumda $x = 2^6 = 64 \equiv 18$ ve $18^2 = 324 = 14 \cdot 23 + 2$ olur. Öbür kök $-18 \equiv 5$'tir.
