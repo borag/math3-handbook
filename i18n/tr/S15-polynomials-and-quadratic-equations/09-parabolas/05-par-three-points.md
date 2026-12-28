@@ -60,7 +60,7 @@ $(x_3 - x_1)(x_3 - x_2)$ çarpanı 0 değildir, bu yüzden böyle bir $A$ vardı
 ::: example ex:par-fountain
 $t = 0$ ve $t = 0.8$ anlarındaki yükseklikler eşittir. @prop:par-equal-values gereği eksen $t = 0.4$ doğrusudur, yani tepe noktası $(0.4, 1.3)$'tür. @prop:par-vertex-form gereği
 $$ h = a(t - 0.4)^2 + 1.3. $$
-$t = 0$ için: $0.16a + 1.3 = 0.5$, yani $a = -5$. Böylece $h = -5(t - 0.4)^2 + 1.3$ olur. Açın: $h = -5t^2 + 4t - 0.8 + 1.3 = 0.5 + 4t - 5t^2$. Bu, bölümün açılışındaki eğridir ve tablodaki dokuz noktanın hepsinden geçer.
+$t = 0$ için: $0.16a + 1.3 = 0.5$, yani $a = -5$. Böylece $h = -5(t - 0.4)^2 + 1.3$ olur. Açın: $h = -5t^2 + 4t - 0.8 + 1.3 = 0.5 + 4t - 5t^2$. Bu, bölümün başındaki eğridir ve tablodaki dokuz noktanın hepsinden geçer.
 
 Damla havuza $h = 0$ olduğunda ulaşır:
 $$ 5(t - 0.4)^2 = 1.3, \qquad (t - 0.4)^2 = 0.26, \qquad t = 0.4 \pm \sqrt{0.26}. $$

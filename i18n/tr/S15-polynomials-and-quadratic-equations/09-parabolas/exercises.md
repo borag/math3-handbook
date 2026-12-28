@@ -19,13 +19,13 @@ Tepe noktasını ve simetri eksenini bulun.
 :::
 
 ::: exercise exr:par-intercepts {level=1}
-Eksenlerle bütün kesişimleri bulun.
+Grafiğin eksenleri kestiği bütün noktaları bulun.
 
 (a) $y = x^2 - 5x + 6$ (b) $y = -x^2 + 2x + 8$ (c) $y = x^2 + 2x + 3$ (d) $y = 4x^2 - 4x + 1$
 :::
 
 ::: exercise exr:par-sketch {level=1}
-Her parabolü kabaca çizin. Tepe noktasını, ekseni, kesişimleri ve bir ayna noktasını işaretleyin.
+Her parabolü kabaca çizin. Tepe noktasını, simetri eksenini, eksenleri kestiği noktaları ve bir simetrik noktayı işaretleyin.
 
 (a) $y = x^2 - 4x$ (b) $y = -x^2 + 2x + 3$ (c) $y = 2x^2 + 4x + 3$ (d) $y = -(x + 1)(x - 5)$
 :::
@@ -87,7 +87,7 @@ Bir köprünün kemeri parabol biçimindedir. Kemer su seviyesinde 40 m genişti
 :::
 
 ::: exercise exr:par-ball {level=2}
-Bir top 2 m yükseklikten yukarı atılıyor. $t$ saniye sonra yüksekliği $h = 2 + 14t - 5t^2$ metredir. En büyük yüksekliği, topun bu yüksekliğe ulaştığı zamanı ve topun yere çarptığı zamanı bulun. Son zamanı hem kesin olarak hem de iki ondalık basamakla verin.
+Bir top 2 m yükseklikten yukarı atılıyor. $t$ saniye sonra yüksekliği $h = 2 + 14t - 5t^2$ metredir. En büyük yüksekliği, topun bu yüksekliğe ulaştığı zamanı ve topun yere çarptığı zamanı bulun. Son zamanı hem tam olarak hem de iki ondalık basamakla verin.
 :::
 
 ::: exercise exr:par-galileo {level=2 source=galilei1914}
@@ -109,7 +109,7 @@ Her $m$ sayısı için $P_m$, $y = x^2 - 2mx + 2m$ parabolü olsun.
 :::
 
 ::: exercise exr:par-increasing {level=3}
-$a > 0$ olsun ve $h$, $f(x) = ax^2 + bx + c$ parabolünün tepe noktasının $x$-koordinatı olsun. $f$ fonksiyonunun $h$'nin sağında arttığını ispatlayın: $h \le p < q$ ise $f(p) < f(q)$ olur. $h$'nin solunda buna karşılık gelen olgu nedir?
+$a > 0$ olsun ve $h$, $f(x) = ax^2 + bx + c$ parabolünün tepe noktasının $x$-koordinatı olsun. $f$ fonksiyonunun $h$'nin sağında arttığını ispatlayın: $h \le p < q$ ise $f(p) < f(q)$ olur. $h$'nin solunda bunun karşılığı nedir?
 :::
 
 ::: exercise exr:par-same-a {level=3}

@@ -1,5 +1,5 @@
 ---
-title: "En yüksek ve en alçak: en büyük ve en küçük değer problemleri"
+title: "En büyük ve en küçük değer problemleri"
 source: content/S15-polynomials-and-quadratic-equations/10-max-min/index.md
 source_hash: "8f503d23"
 translator: agent:tr-claude-sonnet-5-5-2026-12

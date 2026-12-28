@@ -29,9 +29,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mm-best-price
-1. $R = p(200 - 4p)$ ve kökleri $0$ ile $50$'dir. En iyi fiyat 25 madenî paradır ve gelir $25 \cdot 100 = 2500$ madenî paradır.
-2. Burada $c = 20$ ve $\frac{N}{k} = 50$ olduğundan en iyi fiyat $\frac{20 + 50}{2} = 35$ madenî paradır. Kâr $15 \cdot 60 = 900$ madenî paradır.
-3. $n$ fazladan öğrenci olduğunda gelir $(20 + n)(30 - n)$ olur ve kökleri $-20$ ile $30$'dur. Tepe noktası $n = 5$'tedir: her biri 25 madenî para ödeyen 25 öğrenci 625 madenî para getirir.
+1. $R = p(200 - 4p)$ ve kökleri $0$ ile $50$'dir. En iyi fiyat 25 liradır ve gelir $25 \cdot 100 = 2500$ liradır.
+2. Burada $c = 20$ ve $\frac{N}{k} = 50$ olduğundan en iyi fiyat $\frac{20 + 50}{2} = 35$ liradır. Kâr $15 \cdot 60 = 900$ liradır.
+3. $n$ fazladan öğrenci olduğunda gelir $(20 + n)(30 - n)$ olur ve kökleri $-20$ ile $30$'dur. Tepe noktası $n = 5$'tedir: her biri 25 lira ödeyen 25 öğrenci 625 lira getirir.
 :::
 
 ::: answer chk:mm-interval
@@ -61,9 +61,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:mm-revenue
-(a) $R = p(60 - p)$ ifadesinin tepe noktası $p = 30$'dadır. En büyük gelir $900$ madenî paradır.
+(a) $R = p(60 - p)$ ifadesinin tepe noktası $p = 30$'dadır. En büyük gelir $900$ liradır.
 
-(b) @prop:mm-best-price gereği en iyi fiyat $\frac{20 + 60}{2} = 40$ madenî paradır. Kâr $(40 - 20)(60 - 40) = 400$ madenî paradır.
+(b) @prop:mm-best-price gereği en iyi fiyat $\frac{20 + 60}{2} = 40$ liradır. Kâr $(40 - 20)(60 - 40) = 400$ liradır.
 :::
 
 ::: solution exr:mm-interval
@@ -89,7 +89,7 @@ Sayılara $x$ ve $10 - x$ deyin. O zaman $x^2 + 3(10 - x)^2 = 4x^2 - 60x + 300$ 
 :::
 
 ::: solution exr:mm-group-trip
-$n$ kişi fazla olduğunda gelir $(40 + n)(200 - 4n) = 4(40 + n)(50 - n)$ olur. Kökler $-40$ ve $50$'dir, bu yüzden tepe noktası $n = 5$'tedir. Yani her biri 180 madenî para ödeyen 45 kişi en büyük geliri verir: $8100$ madenî para.
+$n$ kişi fazla olduğunda gelir $(40 + n)(200 - 4n) = 4(40 + n)(50 - n)$ olur. Kökler $-40$ ve $50$'dir, bu yüzden tepe noktası $n = 5$'tedir. Yani her biri 180 lira ödeyen 45 kişi en büyük geliri verir: $8100$ lira.
 :::
 
 ::: solution exr:mm-triangle
@@ -109,7 +109,7 @@ Doğrunun bir noktası $(x, x + 4)$'tür. Bu noktanın $(2, 0)$'a uzaklığını
 :::
 
 ::: hint exr:mm-parameter
-Tepe noktası $x = k$'dadır ve en küçük değer $f(k) = -k^2 + k + 6$'dır. (a) $k^2 - k - 6 = 0$ denkleminden $k = 3$ ya da $k = -2$ bulunur. (b) $k$'nın $-k^2 + k + 6$ fonksiyonu en büyük değerini $k = \frac12$ için alır. Bu durumda $f$'nin en küçük değeri $\frac{25}{4}$'tir.
+Tepe noktası $x = k$'dedir ve en küçük değer $f(k) = -k^2 + k + 6$'dır. (a) $k^2 - k - 6 = 0$ denkleminden $k = 3$ ya da $k = -2$ bulunur. (b) $k$'nin $-k^2 + k + 6$ fonksiyonu en büyük değerini $k = \frac12$ için alır. Bu durumda $f$'nin en küçük değeri $\frac{25}{4}$'tir.
 :::
 
 ::: hint exr:mm-half-half

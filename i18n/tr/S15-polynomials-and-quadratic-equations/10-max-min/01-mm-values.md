@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir fonksiyonun en büyük değeri, en küçük değeri, ikisi birden ya da hiçbiri olabilir. İkinci dereceden bir fonksiyonda parabolün tepe noktası belirleyicidir. Bu kısımda sözcükleri kesinleştiriyoruz ve cevabı her ikinci dereceden fonksiyon için ispatlıyoruz.
+Bir fonksiyonun en büyük değeri, en küçük değeri, ikisi birden ya da hiçbiri olabilir. İkinci dereceden bir fonksiyonda parabolün tepe noktası belirleyicidir. Bu kısımda sözcüklerin tanımını veriyoruz ve cevabı her ikinci dereceden fonksiyon için ispatlıyoruz.
 
 ## En büyük ve en küçük
 
@@ -21,7 +21,7 @@ $S$ verilmediğinde $S$, bütün gerçek sayıların kümesidir.
 
 Tanımın iki parçası vardır ve ikisi de gereklidir. $f(x) = x^2$ için her değer en az $-1$'dir ama $-1$ en küçük değer değildir: hiçbir $x$ için $x^2 = -1$ olmaz. En küçük değer $0$'dır ve $x = 0$ noktasında elde edilir.
 
-Bir en büyük ya da en küçük değer probleminin cevabı iki parçalıdır: değer ve yer. Bölüm başındaki ağıl örneğinde en büyük alan $200\ \text{m}^2$'dir ve $x = 10$ m genişliğinde elde edilir.
+Bir en büyük ya da en küçük değer probleminin cevabı iki parçalıdır: değer ve yer. Bölümün başındaki ağıl örneğinde en büyük alan $200\ \text{m}^2$'dir ve $x = 10$ m genişliğinde elde edilir.
 
 ::: pitfall pit:mm-value-place
 Değeri ve yeri karıştırmayın. $f(x) = (x - 3)^2 + 2$ için en küçük değer $2$'dir ve $x = 3$ noktasında elde edilir. “En küçük değer 3'tür” cevabı yanlıştır.
@@ -39,13 +39,13 @@ $f(x) = ax^2 + bx + c$ ve $a \ne 0$ olsun, $D = b^2 - 4ac$ ve $h = -\frac{b}{2a}
 :::
 
 ::: proof
-@prop:cs-general-form gereği $k = -\frac{D}{4a}$ olmak üzere $f(x) = a(x - h)^2 + k$ ve $f(h) = k$'dır.
+@prop:cs-general-form gereği $k = -\frac{D}{4a}$ olmak üzere $f(x) = a(x - h)^2 + k$ ve $f(h) = k$'dir.
 
-1. $a > 0$ olsun. @prop:cs-least gereği her $x$ için $f(x) \ge k$'dır ve eşitlik yalnızca $x = h$ için sağlanır. Demek ki $k$ en küçük değerdir. $f$'nin bir en büyük değeri $M$ olduğunu varsayalım. O zaman $M \ge f(h) = k$ olur. $t = \sqrt{\frac{M - k}{a}} + 1$ alalım. O zaman $t > \sqrt{\frac{M - k}{a}} \ge 0$ olur, yani $t^2 > \frac{M - k}{a}$ ve
+1. $a > 0$ olsun. @prop:cs-least gereği her $x$ için $f(x) \ge k$'dir ve eşitlik yalnızca $x = h$ için sağlanır. Demek ki $k$ en küçük değerdir. $f$'nin bir en büyük değeri $M$ olduğunu varsayalım. O zaman $M \ge f(h) = k$ olur. $t = \sqrt{\frac{M - k}{a}} + 1$ alalım. O zaman $t > \sqrt{\frac{M - k}{a}} \ge 0$ olur, yani $t^2 > \frac{M - k}{a}$ ve
 $$ f(h + t) = at^2 + k > (M - k) + k = M. $$
 $M$ en büyük değer olduğu için bu mümkün değildir. Demek ki $f$'nin en büyük değeri yoktur.
 
-2. $a < 0$ olsun. O zaman $-f(x) = (-a)x^2 - bx - c$ ifadesinin baş katsayısı $-a > 0$ olur ve $h$ değeri aynıdır. 1. maddeye göre $-f$'nin en küçük değeri $-k$'dır, yalnızca $h$ noktasında elde edilir ve en büyük değeri yoktur. Demek ki $f$'nin en büyük değeri $k$'dır, yalnızca $h$ noktasında elde edilir ve en küçük değeri yoktur.
+2. $a < 0$ olsun. O zaman $-f(x) = (-a)x^2 - bx - c$ ifadesinin baş katsayısı $-a > 0$ olur ve $h$ değeri aynıdır. 1. maddeye göre $-f$'nin en küçük değeri $-k$'dir, yalnızca $h$ noktasında elde edilir ve en büyük değeri yoktur. Demek ki $f$'nin en büyük değeri $k$'dir, yalnızca $h$ noktasında elde edilir ve en küçük değeri yoktur.
 :::
 
 Teorem, @fig:mm-values ile gösterilen durumu söyler. Yukarı açılan bir parabolün en alçak noktası, yani tepe noktası vardır ve iki yanda sonsuza kadar yükselir. Aşağı açılan bir parabolün en yüksek noktası vardır ve sonsuza kadar alçalır.

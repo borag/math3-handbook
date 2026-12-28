@@ -81,7 +81,7 @@ Ağılın $A(x) = x(40 - 2x)$ alanı, izin verilen $12 \le x < 20$ değerlerinde
 ::: example ex:mm-distance
 $y = 10 - 2x$ doğrusunun hangi noktası $O$ orijinine en yakındır?
 
-Doğrunun bir noktası $P = (x, 10 - 2x)$ olsun. Pisagor bağıntısına göre bu noktanın $O$'ya uzaklığının karesi
+Doğrunun bir noktası $P = (x, 10 - 2x)$ olsun. Pisagor bağıntısına göre bu noktanın $O$'ya uzaklığının karesi şudur:
 $$ d^2 = x^2 + (10 - 2x)^2 = 5x^2 - 40x + 100 = 5(x - 4)^2 + 20. $$
 $d^2$ değerinin en küçüğü $x = 4$ için $20$ olur. Bir uzaklık hiçbir zaman negatif olmaz, bu yüzden en küçük $d^2$ en küçük $d$ değerini verir. En yakın nokta $(4, 2)$ noktasıdır ve orijine uzaklığı $\sqrt{20} = 2\sqrt5$ olur (@fig:mm-distance).
 :::

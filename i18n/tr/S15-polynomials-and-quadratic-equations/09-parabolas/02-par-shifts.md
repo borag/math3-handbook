@@ -66,7 +66,7 @@ Tepe noktasını, ekseni ve açılma yönünü okuyun.
 $y = 2(x - 1)^2 - 3$ grafiği, tepe noktası $(1, -3)$ ve kesikli çizgiyle gösterilen $x = 1$ ekseniyle. $(0, -1)$ ve $(2, -1)$ noktaları eksenin iki yanında aynı yüksekliktedir. Grafik $x$ ekseniyle $1 \pm \sqrt{1.5}$ noktalarında kesişir.
 :::
 
-Tepe noktası biçimi kesişimleri de verir. (a) şıkkında $x = 0$ için $y = 2 \cdot 1 - 3 = -1$. $x$-kesenleri için $2(x - 1)^2 - 3 = 0$ denklemini çözün: $(x - 1)^2 = \frac{3}{2}$, yani $x = 1 \pm \sqrt{1.5}$, yaklaşık $-0.22$ ve $2.22$. (b) şıkkında $-(x + 2)^2 + 4 = 0$ denkleminden $(x + 2)^2 = 4$ bulunur, yani $x = 0$ ya da $x = -4$.
+Tepe noktası biçiminden eksenleri kestiği noktalar da bulunur. (a) şıkkında $x = 0$ için $y = 2 \cdot 1 - 3 = -1$. $x$-kesenleri için $2(x - 1)^2 - 3 = 0$ denklemini çözün: $(x - 1)^2 = \frac{3}{2}$, yani $x = 1 \pm \sqrt{1.5}$, yaklaşık $-0.22$ ve $2.22$. (b) şıkkında $-(x + 2)^2 + 4 = 0$ denkleminden $(x + 2)^2 = 4$ bulunur, yani $x = 0$ ya da $x = -4$.
 
 ## Resimden denkleme
 

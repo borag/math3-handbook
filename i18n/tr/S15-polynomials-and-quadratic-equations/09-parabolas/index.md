@@ -21,7 +21,7 @@ Su damlasının $0, 0.1, \dots, 0.8$ s anlarındaki yükseklikleri ve bu noktala
 Noktalar $h = 0.5 + 4t - 5t^2$ eğrisi üzerinde yer alır. Böyle bir eğri bir paraboldür, yani ikinci dereceden bir polinomun grafiğidir. Bu bölümde bir parabolü denkleminden okumayı öğreneceğiz: hangi yöne açıldığını, en yüksek ya da en alçak noktasının nerede olduğunu ve eksenlerle nerede kesiştiğini. Sonunda fıskiyenin denklemini üç noktasından bulacak ve soruyu cevaplayacağız.
 
 ::: note {for=teachers}
-Kısım 1, $y = x^2$ grafiğini bir tablodan çizer, simetrisini ve büyümesini ispatlar, parabolü, tepe noktasını ve eksenini adlandırır. Kısım 2, $y = ax^2$ grafiğini sağa $h$, yukarı $k$ kadar öteler ve ispatı her noktayı izleyerek yapar. Kısım 3 bunu Bölüm 7'deki tam kareye tamamlama ile birleştirir: her $y = ax^2 + bx + c$ grafiği, tepe noktası $\left(-\frac{b}{2a}, -\frac{D}{4a}\right)$ olan, $y = ax^2$ grafiğinin ötelenmiş bir kopyasıdır. Kısım 4 kabaca çizim için bir yöntem verir, Kısım 5 ise üç noktadan geçen bir parabol bulur. Öğrencilerin $y = x^2$ grafiğini bir kez kareli kâğıda elle, tepe noktasının yakınında çok nokta alarak çizmesine izin verin. Tipik hatalar şunlardır: $-\frac{b}{2a}$ yerine $\frac{b}{2a}$ ile tepe noktası bulmak, $(x - 3)^2$ için sola öteleme yapmak ve yuvarlak bir tepe noktası yerine sivri bir V çizmek.
+Kısım 1, $y = x^2$ grafiğini bir tablodan çizer, simetrisini ve büyümesini ispatlar, parabolü, tepe noktasını ve eksenini adlandırır. Kısım 2, $y = ax^2$ grafiğini sağa $h$, yukarı $k$ kadar öteler ve ispatı her noktayı izleyerek yapar. Kısım 3 bunu Bölüm 7'deki tam kareye tamamlama ile birleştirir: her $y = ax^2 + bx + c$ grafiği, tepe noktası $\left(-\frac{b}{2a}, -\frac{D}{4a}\right)$ olan, $y = ax^2$ grafiğinin ötelenmiş bir kopyasıdır. Kısım 4 kabaca çizim için bir yöntem verir, Kısım 5 ise üç noktadan geçen bir parabol bulur. Öğrencilerin $y = x^2$ grafiğini bir kez kareli kâğıda elle, tepe noktasının yakınında çok nokta alarak çizmesini isteyin. Tipik hatalar şunlardır: $-\frac{b}{2a}$ yerine $\frac{b}{2a}$ ile tepe noktası bulmak, $(x - 3)^2$ için sola öteleme yapmak ve yuvarlak bir tepe noktası yerine sivri bir V çizmek.
 :::
 
 ## Hedefler
@@ -30,7 +30,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 1. $y = ax^2$ grafiğini çizmek ve $a$'nın grafiği nasıl değiştirdiğini söylemek;
 2. $y = a(x - h)^2 + k$ tepe noktası biçiminden tepe noktasını, simetri eksenini ve yönü okumak;
-3. $y = ax^2 + bx + c$ grafiğinin tepe noktasını ve kesişimlerini bulmak, $a$ ve $D$ değerlerinden altı resimden hangisi olduğunu söylemek;
+3. $y = ax^2 + bx + c$ grafiğinin tepe noktasını ve eksenleri kestiği noktaları bulmak, $a$ ve $D$ değerlerinden altı resimden hangisi olduğunu söylemek;
 4. hesaplanmış birkaç noktadan ve simetriden bir parabolü kabaca çizmek;
 5. bir parabolün denklemini tepe noktasından ve bir noktasından ya da üç noktasından bulmak.
 

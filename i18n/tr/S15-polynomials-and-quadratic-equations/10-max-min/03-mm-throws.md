@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Dümdüz yukarı atılan bir top yavaşlar, tepede bir an durur ve geri düşer. Dünya'nın yüzeyine yakın bir yerde, $t$ saniye sonraki yüksekliği şuna yakındır:
 $$ h(t) = h_0 + vt - 5t^2 \ \text{metre}. $$
-Burada $h_0$ topun elden çıktığı yüksekliktir, metre cinsindendir. $v$ ise topun o anda yukarı doğru hızıdır, metre bölü saniye cinsindendir. $5$ sayısı, düşen bir cismin ivmesinin yarısıdır. Bu ivme yaklaşık $10\ \text{m}/\text{s}^2$'dir. Model havayı hesaba katmaz. Bölüm 9, fıskiye için aynı modelle tanışmıştı.
+Burada $h_0$ topun elden çıktığı yüksekliktir, metre cinsindendir. $v$ ise topun o anda yukarı doğru hızıdır, metre bölü saniye cinsindendir. $5$ sayısı, düşen bir cismin ivmesinin yarısıdır. Bu ivme yaklaşık $10\ \text{m}/\text{s}^2$'dir. Model havayı hesaba katmaz. Bölüm 9'da fıskiye için aynı modeli kullanmıştık.
 
 ## En yüksek nokta
 
@@ -20,7 +20,7 @@ $v > 0$ olsun ve $h(t) = h_0 + vt - 5t^2$ olsun.
 :::
 
 ::: proof
-Burada $a = -5 < 0$ ve tepe noktası $t = -\frac{v}{2 \cdot (-5)} = \frac{v}{10}$ anındadır. @thm:mm-quadratic-extreme gereği en büyük yükseklik
+Burada $a = -5 < 0$ ve tepe noktası $t = -\frac{v}{2 \cdot (-5)} = \frac{v}{10}$ anındadır. @thm:mm-quadratic-extreme gereği en büyük yükseklik şudur:
 $$ h\left(\frac{v}{10}\right) = h_0 + \frac{v^2}{10} - \frac{5v^2}{100} = h_0 + \frac{v^2}{20}. $$
 2. madde için $h$'yi tepe noktası biçiminde yazalım: $h(t) = -5\left(t - \frac{v}{10}\right)^2 + h_0 + \frac{v^2}{20}$. $t = \frac{v}{10} \pm s$ anlarında kare, iki işaret için de $s^2$ olur. Bu yüzden iki yükseklik eşittir.
 :::

@@ -29,11 +29,11 @@ Bir top elden 1 m yükseklikte, yukarı doğru 15 m/s hızla çıkıyor, yani $h
 :::
 
 ::: exercise exr:mm-revenue {level=1}
-Bir tezgâh, fiyat $p$ madenî para iken $0 \le p \le 60$ için $60 - p$ torba kuruyemiş satıyor.
+Bir tezgâh, fiyat $p$ lira iken $0 \le p \le 60$ için $60 - p$ torba kuruyemiş satıyor.
 
 (a) Gelirin en büyük olduğu fiyatı ve bu geliri bulun.
 
-(b) Her torba tezgâha 20 madenî paraya mal oluyor. Kârın en büyük olduğu fiyatı ve bu kârı bulun.
+(b) Her torba tezgâha 20 liraya mal oluyor. Kârın en büyük olduğu fiyatı ve bu kârı bulun.
 :::
 
 ::: exercise exr:mm-interval {level=1}
@@ -61,7 +61,7 @@ Bir çiftçi 80 m çitle bir dikdörtgen yapıyor ve genişliğe paralel iki çi
 :::
 
 ::: exercise exr:mm-group-trip {level=2}
-Bir otobüs şirketi 40 kişilik bir geziyi kişi başı 200 madenî paraya sunuyor. 40 kişiden fazla her kişi için herkesin fiyatı 4 madenî para düşüyor. Kaç kişi şirkete en büyük geliri sağlar? Gelir kaçtır?
+Bir otobüs şirketi 40 kişilik bir geziyi kişi başı 200 liraya sunuyor. 40 kişiden fazla her kişi için herkesin fiyatı 4 lira düşüyor. Kaç kişi şirkete en büyük geliri sağlar? Gelir kaçtır?
 :::
 
 ::: exercise exr:mm-triangle {level=2}

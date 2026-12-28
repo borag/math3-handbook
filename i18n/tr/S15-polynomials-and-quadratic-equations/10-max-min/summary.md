@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1. Bir fonksiyonun bir küme üzerindeki en büyük değeri, hiçbir başka değerin aşmadığı bir değerdir. En küçük değeri ise hiçbir başka değerin altında kalmadığı bir değerdir. İkisi de fonksiyonun değerlerinden biri olmalıdır.
+1. Bir fonksiyonun bir küme üzerindeki en büyük değeri, başka hiçbir değerin aşmadığı değerdir. En küçük değeri ise başka hiçbir değerin kendisinden küçük olmadığı değerdir. İkisi de fonksiyonun değerlerinden biri olmalıdır.
 2. En büyük ya da en küçük değer problemlerinin cevabı iki parçadan oluşur: değer ve bu değerin elde edildiği yer.
 3. $a > 0$ için $ax^2 + bx + c$ fonksiyonunun $x = -\frac{b}{2a}$ noktasında en küçük değeri $-\frac{D}{4a}$'dır ve en büyük değeri yoktur. $a < 0$ için aynı noktada en büyük değeri $-\frac{D}{4a}$'dır ve en küçük değeri yoktur.
 4. Bir problemin üç adımı vardır: bir değişken ve onun alabileceği değerleri seçin, niceliği bir fonksiyon olarak yazın ve tepe noktasını bulun.

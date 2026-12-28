@@ -14,7 +14,7 @@ Fransa'da avukat olan Pierre de Fermat, 1620'li yılların ikinci yarısında Bo
 
 ## Buradan nereye
 
-Bir parabolün tepe noktası, grafiğin bir anlığına yatay olduğu yerdir. Analiz (N1 cildi) bunu türevle kesin hâle getirir: bir aralığın içindeki en büyük ya da en küçük değerde türev 0'dır. $ax^2 + bx + c$ için türev $2ax + b$'dir ve $x = -\frac{b}{2a}$ noktasında 0 olur. Bu, bizim tepe noktamızdır.
+Bir parabolün tepe noktası, grafiğin bir anlığına yatay olduğu yerdir. Analizde (N1 cildi) bu, türevle ifade edilir: bir aralığın içindeki en büyük ya da en küçük değerde türev 0'dır. $ax^2 + bx + c$ için türev $2ax + b$'dir ve $x = -\frac{b}{2a}$ noktasında 0 olur. Bu, bizim tepe noktamızdır.
 
 @prop:mm-mean içindeki eşitsizlik, aritmetik ortalama ile bir çarpımın kökü arasındaki genel bir eşitsizliğin iki sayı için olan hâlidir. Bu genel eşitsizlik, istenen sayıda pozitif sayı için geçerlidir. @exr:mm-cauchy içindeki eşitsizliğin de, istenen sayıda ikili için genel bir biçimi vardır. Bölüm 12 diskriminantı yeniden kullanır: bir doğru ile bir parabol iki noktada kesişir, bir noktada kesişir ya da hiç kesişmez.
 

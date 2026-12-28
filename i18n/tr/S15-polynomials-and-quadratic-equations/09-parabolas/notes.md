@@ -14,10 +14,10 @@ Galileo Galilei, atılan bir cismin yolunu son kitabı olan 1638 tarihli İki Ye
 
 ## Buradan nereye
 
-Tepe noktası, grafiğin en yüksek ya da en alçak noktasıdır. Bölüm 10, alan, kâr ve hareket problemlerinde ikinci dereceden bir fonksiyonun en büyük ve en küçük değerini bulmak için onu kullanır. Bölüm 11, köklerin toplamını ve çarpımını bulur ve $x = -\frac{b}{2a}$ ekseni iki kökün aritmetik ortalamasıdır. Bölüm 12, bir parabolü bir doğruyla keser (@thm:sys-line-parabola) ve parabolün teğetlerini bulur (@prop:sys-tangent-general). Parabolle yalnızca bir noktada kesişen ve onu kesmeyen doğru bir teğettir.
+Tepe noktası, grafiğin en yüksek ya da en alçak noktasıdır. Bölüm 10, alan, kâr ve hareket problemlerinde ikinci dereceden bir fonksiyonun en büyük ve en küçük değerini bulmak için onu kullanır. Bölüm 11, köklerin toplamını ve çarpımını bulur ve $x = -\frac{b}{2a}$ ekseni iki kökün aritmetik ortalamasıdır. Bölüm 12, bir parabolü bir doğruyla keser (@thm:sys-line-parabola) ve parabolün teğetlerini bulur (@prop:sys-tangent-general). Parabole yalnızca bir noktada değen ve onu kesmeyen doğru teğettir.
 
 @exr:par-focus parabolü bir nokta ve bir doğruyla, yani odak ve doğrultmanla tanımlar. Eksene paralel gelen ışık, parabolik bir ayna tarafından odağa yansıtılır. Çanak antenler ve güneş ocakları bu özelliği kullanır. Sonraki ciltler parabolü, elipsi ve hiperbolü odaklarıyla birlikte ele alır.
 
 ## Başka kitaplar
 
-Gelfand ve Shen [@gelfand1993], ikinci dereceden fonksiyonların grafiklerini $y = x^2$ grafiğinden başlayıp öteleme ve uzatmalarla oluşturur, tıpkı Kısım 2'deki gibi. Jacobs [@jacobs1979], genel kuraldan önce tablolardan birçok parabol çizer. Rusczyk [@rusczyk2007], en büyük ve en küçük değerleri bulmak için tepe noktasını kullanır. Dokuzuncu sınıf için yazılmış Japon kitabı [@kodaira1992b] $y = ax^2$ fonksiyonunu ve grafiğini işler.
+Gelfand ve Shen [@gelfand1993], ikinci dereceden fonksiyonların grafiklerini $y = x^2$ grafiğinden başlayıp öteleme ve uzatmalarla oluşturur, tıpkı Kısım 2'deki gibi. Jacobs [@jacobs1979], genel kuraldan önce tablolardan birçok parabol çizer. Rusczyk [@rusczyk2007], en büyük ve en küçük değerleri bulmak için tepe noktasını kullanır. 9. sınıf için yazılmış Japon kitabı [@kodaira1992b] $y = ax^2$ fonksiyonunu ve grafiğini işler.
