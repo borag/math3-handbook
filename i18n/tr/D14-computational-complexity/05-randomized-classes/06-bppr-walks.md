@@ -25,7 +25,7 @@ $$ \Bigl| p_t(v) - \frac1n \Bigr| \leq \Bigl( \frac{\lambda(G)}{d} \Bigr)^t . $$
 $e_v$, $v$'de $1$, başka yerlerde $0$ olan vektör ve $\mathbf{1}$, bütün elemanları $1$ olan vektör olsun. $f = e_u - \frac1n \mathbf{1}$ koyun. Bu, $\mathbf{1}$'e ortogonaldir ve $\|f\|^2 = 1 - \frac1n \leq 1$ olur. $W = \frac1d A$ olsun. O zaman $W^t e_u = \frac1n \mathbf{1} + W^t f$ olur. Özvektörlerden oluşan tabanda $f$'nin yalnızca, $W$ için özdeğeri mutlak değerce en çok $\lambda(G)/d$ olan parçaları vardır. Böylece $\| W^t f \| \leq (\lambda(G)/d)^t$ olur. $W^t f$'nin her elemanı mutlak değerce en çok bu vektörün uzunluğu kadardır.
 :::
 
-İlmeksiz bir ayrıt gibi iki yanlı bir çizgede bir yürüyüş sonsuza kadar bir yandan öbürüne gider. Orada $-d$ bir özdeğerdir ve $\lambda(G) = d$ olur. Bunu durdurmak için bir ilmek yeter.
+İlmeksiz bir ayrıt gibi iki parçalı bir çizgede bir yürüyüş sonsuza kadar bir yandan öbürüne gider. Orada $-d$ bir özdeğerdir ve $\lambda(G) = d$ olur. Bunu durdurmak için bir ilmek yeter.
 
 ::: lemma lem:bppr-walk-gap (Her bağlantılı çizge için bir aralık) {lean="none: Mathlib does not have this bound"}
 $G$, en az bir ilmeği olan, $n$ köşeli, bağlantılı, $d$-düzenli bir çizge olsun. O zaman

@@ -64,7 +64,7 @@ reviewed_by: ""
 
 ::: answer chk:bppr-link-mixing
 1. $1$'dir. Bir adımdan sonra dağılım düzgündür. $0$ anında uzaklık $\frac12 > \frac14$'tür.
-2. Bir ilmek olmadan $G$, bir ayrıt ya da uzunluğu çift sayı olan bir döngü gibi iki yanlı olabilir. O zaman yürüyüş her adımda yan değiştirir ve dağılımı düzgün dağılıma hiçbir zaman yaklaşmaz.
+2. Bir ilmek olmadan $G$, bir ayrıt ya da uzunluğu çift sayı olan bir döngü gibi iki parçalı olabilir. O zaman yürüyüş her adımda yan değiştirir ve dağılımı düzgün dağılıma hiçbir zaman yaklaşmaz.
 :::
 
 ## Alıştırmalar

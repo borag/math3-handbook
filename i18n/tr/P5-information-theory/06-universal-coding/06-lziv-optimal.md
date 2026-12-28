@@ -112,14 +112,14 @@ Aynı akıl yürütme @thm:aepr-smb ile, her ergodik kaynak için 1 olasılıkla
 
 İspat sayılar verir ve bunlar iyi değildir. $k = 1$, $m = 2$ ve $n = 10^6$ için @eq:lziv-final içinde $\frac1n C_Q$'dan sonraki terimler harf başına 0.74 bittir. Buradaki kayıp $\frac{\log \log n}{\log n}$ büyüklüğündedir ve bu 0'a yavaş gider.
 
-Kod bu sınırdan iyidir, ama o da yavaştır. @fig:lziv-rate, olasılığı 0.1 olan bir madenî paranın bir metnini ve @ex:aepr-chain içindeki, oranı 0.569 olan zincirin bir metnini gösteriyor. Zincir ve $n = 10^6$ için Lempel-Ziv kodu harf başına 0.676 bit gerektirir. Doğru mertebe olan $k = 1$ ile tahmin edici 0.569 gerektirir, $k = 3$ olanı da öyle. Bağlamsız tahmin edici 0.722'de kalır, çünkü belleği göremez.
+Kod bu sınırdan iyidir, ama o da yavaştır. @fig:lziv-rate, olasılığı 0.1 olan bir madenî paranın bir metnini ve @ex:aepr-chain içindeki, oranı 0.569 olan zincirin bir metnini gösteriyor. Zincir ve $n = 10^6$ için Lempel-Ziv kodu harf başına 0.676 bit gerektirir. Doğru mertebe olan $k = 1$ ile kestirici 0.569 gerektirir, $k = 3$ olanı da öyle. Bağlamsız kestirici 0.722'de kalır, çünkü belleği göremez.
 
 ::: figure fig:lziv-rate {fig=p5-lziv-rate panels=2 width=1.0}
-Her uzunluktan birer metinde harf başına bitler. Noktalar: Lempel-Ziv kodu. Daireler: bağlamsız tahmin edici. Kareler: $k = 1$ olan tahmin edici. Kesikli çizgiler entropi oranlarıdır. Sol: olasılığı 0.1 olan bir madenî para. Sağ: Kısım 4.7'deki zincir. Orada bağlamsız tahmin edici çizginin çok üstünde kalır. Lempel-Ziv kodu kısa metinler için ondan kötü, $10^5$ harften başlayarak ondan iyidir.
+Her uzunluktan birer metinde harf başına bitler. Noktalar: Lempel-Ziv kodu. Daireler: bağlamsız kestirici. Kareler: $k = 1$ olan kestirici. Kesikli çizgiler entropi oranlarıdır. Sol: olasılığı 0.1 olan bir madenî para. Sağ: Kısım 4.7'deki zincir. Orada bağlamsız kestirici çizginin çok üstünde kalır. Lempel-Ziv kodu kısa metinler için ondan kötü, $10^5$ harften başlayarak ondan iyidir.
 :::
 
 ::: remark rem:lziv-choice (Hangi kodu almalı)
-Kaynağınızı içeren küçük bir sınıf biliyorsanız bağlamlı bir tahmin edici ve aritmetik kodlayıcıyı kullanın. Kaybı her bilinmeyen sayı için yaklaşık $\frac{\log n}{2n}$'dir ve bu, öbeklerin kaybından çok daha azdır. Hiçbir şey bilmiyorsanız Lempel-Ziv kodu güvenlidir: limitte bütün ergodik kaynaklar için doğrudur ve her harf için birkaç adım atar.
+Kaynağınızı içeren küçük bir sınıf biliyorsanız bağlamlı bir kestirici ve aritmetik kodlayıcıyı kullanın. Kaybı her bilinmeyen sayı için yaklaşık $\frac{\log n}{2n}$'dir ve bu, öbeklerin kaybından çok daha azdır. Hiçbir şey bilmiyorsanız Lempel-Ziv kodu güvenlidir: limitte bütün ergodik kaynaklar için doğrudur ve her harf için birkaç adım atar.
 :::
 
 Durağan ama ergodik olmayan bir kaynak için limitin $\overline H$ sayısı olması gerekmez. Başta iki madenî paradan birini seçip sonra onu bırakmayan kaynak buna bir örnektir (@ex:aepr-mixture). Her metinde kod, seçilen paranın entropisine ulaşır. İki para üzerinden ortalama $\overline H$'dir, bu yüzden kod bu kaynak için de evrenseldir.

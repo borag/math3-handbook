@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Mark Kac, dönüş zamanları hakkındaki lemmasını 1947'de ispatladı [@kac1947]. Peter Elias 1975'te tam sayılar için kodlar verdi [@elias1975]. Jacob Ziv ve Abraham Lempel, bir pencereyi gösteren işaretçilerle çalışan yöntemi 1977'de [@zivlempel1977], öbeklerle çalışan yöntemi 1978'de yayımladı [@zivlempel1978]. Terry Welch ikinci yöntemi 1984'te değiştirdi [@welch1984].
 
-R. Krichevsky ve V. Trofimov, başlangıç değeri $\frac12$ olan tahmin ediciyi 1981'de inceledi [@krichevskytrofimov1981]. Jorma Rissanen genel sınıflar için alt sınırı 1984'te ispatladı [@rissanen1984]. Frans Willems, Yuri Shtarkov ve Tjalling Tjalkens 1995'te, bağlamlarının uzunlukları çeşitli olan modelleri karıştıran bir yöntem yayımladı [@willems1995]. Aaron Wyner ve Jacob Ziv 1989'da dönüş zamanlarını entropiyle ilişkilendirdi [@wynerziv1989]. D. Ornstein ve B. Weiss 1993'te 1 olasılıkla yakınsamayı ispatladı [@ornsteinweiss1993].
+R. Krichevsky ve V. Trofimov, başlangıç değeri $\frac12$ olan kestiriciyi 1981'de inceledi [@krichevskytrofimov1981]. Jorma Rissanen genel sınıflar için alt sınırı 1984'te ispatladı [@rissanen1984]. Frans Willems, Yuri Shtarkov ve Tjalling Tjalkens 1995'te, bağlamlarının uzunlukları çeşitli olan modelleri karıştıran bir yöntem yayımladı [@willems1995]. Aaron Wyner ve Jacob Ziv 1989'da dönüş zamanlarını entropiyle ilişkilendirdi [@wynerziv1989]. D. Ornstein ve B. Weiss 1993'te 1 olasılıkla yakınsamayı ispatladı [@ornsteinweiss1993].
 
 ## Buradan nereye
 
@@ -22,4 +22,4 @@ Thomas Cover ve Joy Thomas, evrensel kodları ve iki Lempel-Ziv yöntemini de B�
 
 ## Lean
 
-Mathlib'de beta fonksiyonu `Complex.betaIntegral`, binom dağılımı `ProbabilityTheory.binomial` adıyla vardır [@mathlib2026]. Krichevsky ve Trofimov tahmin edicisi, Lempel-Ziv ayrıştırması ve bunların teoremleri orada bulunamadı. @exr:lziv-lean-order küçük bir parçayı ispatlar.
+Mathlib'de beta fonksiyonu `Complex.betaIntegral`, binom dağılımı `ProbabilityTheory.binomial` adıyla vardır [@mathlib2026]. Krichevsky ve Trofimov kestiricisi, Lempel-Ziv ayrıştırması ve bunların teoremleri orada bulunamadı. @exr:lziv-lean-order küçük bir parçayı ispatlar.

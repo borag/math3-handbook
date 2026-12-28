@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - $n$ uzunluğundaki kelimeler için bir kod ile bu kelimeler üzerindeki bir dağılım, 2 bit farkıyla aynıdır. Ortalama fazladan maliyet fazlalık, bir metindeki fazladan maliyet pişmanlıktır (@def:lziv-regret).
 - Önce saymanın pişmanlığı en çok $\log (n + 1)$'dir (@prop:lziv-two-part). Bu, her sayıma 1 ekleyen kuralla aynı dağılımdır.
-- $\frac12$ ekleyen tahmin edicinin pişmanlığı $n$ bitlik her metinde en çok $\frac12 \log n + 1$'dir (@thm:lziv-kt). $k$ bitlik bağlamlarla bu bedel $2^k$ kez ortaya çıkar (@prop:lziv-contexts).
+- $\frac12$ ekleyen kestiricinin pişmanlığı $n$ bitlik her metinde en çok $\frac12 \log n + 1$'dir (@thm:lziv-kt). $k$ bitlik bağlamlarla bu bedel $2^k$ kez ortaya çıkar (@prop:lziv-contexts).
 - Her dağılım bir parada en az $\frac12 \log n - 1.9$ bit öder (@thm:lziv-minimax-lower).
 - Lempel-Ziv ayrıştırması bir metni, her biri eski bir öbek ve bir yeni harf olan öbeklere böler. $n$ harflik bir metnin en çok $(1 + \delta_n) \frac n{\log_m n}$ öbeği vardır (@lem:lziv-phrase-count).
 - Her metinde $c \log c$, en çok $k$ mertebeli her modelin maliyeti ile $n \, \eta_k(n)$'nin toplamıdır (@prop:lziv-individual). Demek ki kod her ergodik kaynağın entropi oranına ulaşır (@thm:lziv-optimal).

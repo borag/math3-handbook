@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:lziv-by-hand {level=1}
-001, 010 ve 100 metinleri için tahmin edicinin olasılıklarını hesaplayın. Bu metinlerin pişmanlığı nedir ve sınır nedir?
+001, 010 ve 100 metinleri için kestiricinin olasılıklarını hesaplayın. Bu metinlerin pişmanlığı nedir ve sınır nedir?
 :::
 
 ::: exercise exr:lziv-zeros {level=1}
@@ -32,14 +32,14 @@ Bir kod önce yuvarlanmış bir olasılık gönderiyor. $M = \lceil \sqrt n \, \
 :::
 
 ::: exercise exr:lziv-letters {level=2}
-Alfabe $\{1, \ldots, m\}$ olsun. Bir kod her harfin yerine “1 mi?”, “2 mi?” ve böyle $m - 1$'e kadar soruların, ilk evete kadarki cevaplarını koyar. Her sorunun kendi tahmin edicisi vardır.
+Alfabe $\{1, \ldots, m\}$ olsun. Bir kod her harfin yerine “1 mi?”, “2 mi?” ve böyle $m - 1$'e kadar soruların, ilk evete kadarki cevaplarını koyar. Her sorunun kendi kestiricisi vardır.
 
 1. Bu kodun, bağımsız harfli bütün kaynaklarla karşılaştırıldığında pişmanlığının en çok $(m - 1)(\frac12 \log n + 1)$ olduğunu gösterin.
 2. Başka bir kod, $a$ harfine $\frac{c_a + 1/2}{n + m/2}$ olasılığını verir; burada $c_a$, şimdiye kadarki $n$ harf arasında $a$'nın sayımıdır. Olasılıkların çarpımının metnin sırasına bağlı olmadığını gösterin.
 :::
 
 ::: exercise exr:lziv-rule-one {level=2}
-$k$ tane bir içeren metinler ve büyük $n$ için, tahmin ediciyi 1 ekleyen kuralla karşılaştırın.
+$k$ tane bir içeren metinler ve büyük $n$ için, kestiriciyi 1 ekleyen kuralla karşılaştırın.
 
 1. $k = 0$ için iki kuralın pişmanlığı nedir?
 2. $0 < t < 1$ ile $\frac kn \to t$ olsun. Büyük $n$ için, $t (1 - t) > \frac1{\pi^2}$ ise 1 ekleyen kuralın daha iyi, $t (1 - t) < \frac1{\pi^2}$ ise daha kötü olduğunu gösterin. Bu hangi $t$ içindir?
@@ -54,7 +54,7 @@ $k$ tane bir içeren metinler ve büyük $n$ için, tahmin ediciyi 1 ekleyen kur
 Bir kaynak, her birini $\frac12$ olasılıkla, $0101 \ldots$ ya da $1010 \ldots$ gönderiyor.
 
 1. $n$ harflik bir metnin öbek sayısının $2 \sqrt n + 1$'den az olduğunu gösterin. Harf başına maliyetin limiti nedir?
-2. Bağlamsız tahmin edicinin maliyeti nedir?
+2. Bağlamsız kestiricinin maliyeti nedir?
 :::
 
 ::: exercise exr:lziv-clock {level=2}
@@ -72,11 +72,11 @@ Bir kaynak, her birini $\frac12$ olasılıkla, $0101 \ldots$ ya da $1010 \ldots$
 Bir oyuncu 1 birim parayla başlıyor ve bir metnin her biti üzerine bahse giriyor. Her bitten önce parasının bir $t$ kısmını 1'e, geri kalanını 0'a koyuyor. Doğru bitin üzerindeki kısım iki katına çıkıyor, öteki kısım kaybediliyor.
 
 1. $n$ bitten sonraki parasının, bir $q$ dağılımı için $2^n q(x^n)$ olduğunu gösterin. Demek ki parasının $\log$'u, $n$ eksi metnin maliyetidir.
-2. Oyuncu, 100 bir içeren 1000 bitlik bir metinde tahmin ediciyle bahse giriyor. Parası sonuçta kaç kez iki katına çıkar?
+2. Oyuncu, 100 bir içeren 1000 bitlik bir metinde kestiriciyle bahse giriyor. Parası sonuçta kaç kez iki katına çıkar?
 :::
 
 ::: exercise exr:lziv-orders {level=3}
-$j \ge 0$ için $q_j$, uzunluğu $j$ olan bağlamlı tahmin edicinin $\{0, 1\}^n$ üzerindeki dağılımı olsun; burada ilk $j$ harfin olasılığı $\frac12$'dir. $q = \sum_{j \ge 0} 2^{-j-1} q_j$ olsun.
+$j \ge 0$ için $q_j$, uzunluğu $j$ olan bağlamlı kestiricinin $\{0, 1\}^n$ üzerindeki dağılımı olsun; burada ilk $j$ harfin olasılığı $\frac12$'dir. $q = \sum_{j \ge 0} 2^{-j-1} q_j$ olsun.
 
 1. Her $j$ için, her metnin $q$ altındaki maliyetinin en çok $q_j$ altındaki maliyeti ile $j + 1$ bitin toplamı olduğunu gösterin.
 2. $q$ için aritmetik kodun bitlerin bütün durağan kaynakları için evrensel olduğunu gösterin.
@@ -104,7 +104,7 @@ $S_n = \sum_{k=0}^n \binom nk 2^{-n h(k/n)}$ olsun.
 
 1. $\{0, 1\}^n$ üzerinde, bütün madenî paralarla karşılaştırıldığında en büyük pişmanlığı olabildiğince küçük olan $q$ dağılımını bulun. Bu pişmanlığın $\log S_n$ olduğunu gösterin.
 2. $\log S_n = \frac12 \log \frac{\pi n}2 + o(1)$ olduğunu gösterin. *İpucu:* @thm:stirling teoremini ve $\frac1{\sqrt{t (1 - t)}}$'nin integralini kullanın.
-3. $\log S_n$'yi $n = 2$ için hesaplayın ve tahmin edicinin en büyük pişmanlığıyla karşılaştırın.
+3. $\log S_n$'yi $n = 2$ için hesaplayın ve kestiricinin en büyük pişmanlığıyla karşılaştırın.
 :::
 
 ::: exercise exr:lziv-files {level=2 compute=true}
@@ -117,13 +117,13 @@ $S_n = \sum_{k=0}^n \binom nk 2^{-n h(k/n)}$ olsun.
 Her dosya için aşağıdakilerin bayt başına bitlerini bulun:
 
 1. $m = 256$ olan Lempel-Ziv kodu;
-2. 256 harfli, 0, 1, 2 ve 3 baytlık bağlamlı tahmin edici; her sayım önce $\frac12$, sonra $\frac1{32}$ ile başlasın.
+2. 256 harfli, 0, 1, 2 ve 3 baytlık bağlamlı kestirici; her sayım önce $\frac12$, sonra $\frac1{32}$ ile başlasın.
 
 Farkları açıklayın.
 :::
 
 ::: exercise exr:lziv-lean-order {level=2 lean=true}
-Tahmin edicinin olasılıklarının çarpımının bitlerin sırasına bağlı olmadığını Lean'de ispatlayın.
+Kestiricinin olasılıklarının çarpımının bitlerin sırasına bağlı olmadığını Lean'de ispatlayın.
 
 ```lean
 import Mathlib.Data.List.Perm.Basic
@@ -144,4 +144,4 @@ theorem kt_perm {x y : List Bool} (h : x.Perm y) (a b : ℕ) :
 
 - **Bir sınıf arkadaşınıza öğretin.** Sınıf arkadaşınızdan, çok tekrarı olan bir metnin 30 harfini yazmasını isteyin. Onu birlikte öbeklere bölün ve ağacı çizin.
 - **Tartışın.** 1000 bitlik iki dosyanın her birinde 100 bir vardır. Birinde birler rastgele yerlerde, birinde baştadır. Bu bölümün hangi kodları farkı görür?
-- **Proje.** Lempel-Ziv kodunun programını, işaretçileri ve harfleri öğrenen tahmin edicilerle kodlayacak biçimde değiştirin. Kendi dosyalarınız ne kadar kısalır?
+- **Proje.** Lempel-Ziv kodunun programını, işaretçileri ve harfleri öğrenen kestiricilerle kodlayacak biçimde değiştirin. Kendi dosyalarınız ne kadar kısalır?

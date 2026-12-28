@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bağlamlı bir tahmin edici, birinin seçtiği bir $k$ mertebesi gerektirir. Şimdi hiçbir model olmadan yeniden başlıyoruz. Ziv ve Lempel'in fikri, entropisi küçük olan bir metnin kendini tekrarlamasıdır. Bu yüzden gördüğümüz bütün parçaları saklar ve sonraki parçayı eski bir parçayı gösteren bir işaretçiyle betimleriz [@zivlempel1978].
+Bağlamlı bir kestirici, birinin seçtiği bir $k$ mertebesi gerektirir. Şimdi hiçbir model olmadan yeniden başlıyoruz. Ziv ve Lempel'in fikri, entropisi küçük olan bir metnin kendini tekrarlamasıdır. Bu yüzden gördüğümüz bütün parçaları saklar ve sonraki parçayı eski bir parçayı gösteren bir işaretçiyle betimleriz [@zivlempel1978].
 
 ::: definition def:lziv-parsing (Lempel-Ziv ayrıştırması) {lean="none: not in Mathlib"}
 $x^n$, $\mathcal{X}$ alfabesi üzerinde bir kelime olsun. **Lempel-Ziv ayrıştırması** (Lempel-Ziv parsing) onu soldan başlayarak öbeklere böler. Her öbek, bulunulan yerde başlayan ve daha önceki bir öbek olmayan en kısa kelimedir. Metnin geriye kalanının kendisi daha önceki bir öbekse o, son öbektir. Öbeklerin sayısı $c(x^n)$'dir.

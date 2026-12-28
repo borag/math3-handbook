@@ -1,0 +1,9 @@
+# The labels of figs/D14/d14-inap-scale.py in Turkish.
+'$\text{knapsack}$': '$\text{sırt çantası}$'
+'$\text{MAX-3SAT}$': '$\text{MAX-3SAT}$'
+'$\text{MAX-CUT}$': '$\text{MAX-CUT}$'
+'$\text{metric tours}$': '$\text{metrik turlar}$'
+'$\text{vertex cover}$': '$\text{köşe örtüsü}$'
+'$\text{set cover}$': '$\text{küme örtüsü}$'
+'$\text{cliques}$': '$\text{klikler}$'
+'$\text{arbitrary tours}$': '$\text{keyfî turlar}$'

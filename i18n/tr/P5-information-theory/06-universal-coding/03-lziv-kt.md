@@ -1,5 +1,5 @@
 ---
-title: Krichevsky ve Trofimov tahmin edicisi
+title: Krichevsky ve Trofimov kestiricisi
 source: content/P5-information-theory/06-universal-coding/03-lziv-kt.md
 source_hash: "5569371a"
 translator: agent:tr-claude-opus-5-6-2026-12
@@ -8,8 +8,8 @@ reviewed_by: ""
 
 @sec:lziv-opening kısmındaki ikinci yöntem her sayıma bir yarım ekler. Neden bir yarım ve bunun maliyeti en çok nedir? Önce bir metnin bütün olasılıklarının çarpımını hesaplarız. Sonra her bir metin için pişmanlığını sınırlarız.
 
-::: definition def:lziv-kt (Krichevsky ve Trofimov tahmin edicisi) {lean="none: not in Mathlib"}
-Bitlerden oluşan bir kelimede $a$ sıfır ve $b$ bir olsun. **Krichevsky-Trofimov tahmin edicisi** (Krichevsky-Trofimov estimator) sonraki bite şu olasılıkları verir:
+::: definition def:lziv-kt (Krichevsky ve Trofimov kestiricisi) {lean="none: not in Mathlib"}
+Bitlerden oluşan bir kelimede $a$ sıfır ve $b$ bir olsun. **Krichevsky-Trofimov kestiricisi** (Krichevsky-Trofimov estimator) sonraki bite şu olasılıkları verir:
 $$ \text{0 için: } \frac{a + \frac12}{a + b + 1} , \qquad \text{1 için: } \frac{b + \frac12}{a + b + 1} . $$ {#eq:lziv-kt}
 :::
 
@@ -40,9 +40,9 @@ Bu, @prop:lziv-two-part içindeki $q^*$ dağılımıdır. Demek ki önce saymak 
 
 ## Pişmanlık
 
-Sonraki teorem tahmin edicinin vaadidir. Her metin için geçerlidir ve hiçbir olasılık gerektirmez.
+Sonraki teorem kestiricinin vaadidir. Her metin için geçerlidir ve hiçbir olasılık gerektirmez.
 
-::: theorem thm:lziv-kt (Tahmin edicinin pişmanlığı) {lean="none: not in Mathlib"}
+::: theorem thm:lziv-kt (Kestiricinin pişmanlığı) {lean="none: not in Mathlib"}
 $n \ge 1$ bitlik bir metinde $b$ tane bir olsun. O zaman
 $$ \log \frac1{\kappa(n - b, b)} \le n \, h\Big( \frac bn \Big) + \frac12 \log n + 1 . $$ {#eq:lziv-kt-regret}
 olur. Eşitlik ancak ve ancak $n = 1$ ise geçerlidir.
@@ -63,10 +63,10 @@ $$ \ln f(a) = \Big( a + \frac12 \Big) \ln \frac a{a + 1} + \ln \frac{a + \frac12
 olur. İlk hesap gereğince birinci terim $-1 - \frac{s^2}3 - \frac{s^4}5 - \cdots$'dir. İkinci terimde $\frac{a (a + 1)}{(a + \frac12)^2} = 1 - s^2$'dir, bu yüzden bu terim $-\frac12 \ln(1 - s^2) = \frac{s^2}2 + \frac{s^4}4 + \cdots$ olur. $\frac12 > \frac13$, $\frac14 > \frac15$ ve böyle devam ettiği için toplam $-1$'den büyüktür.
 :::
 
-@eq:lziv-red-reg gereğince tahmin edicinin fazlalığı her madenî para için en çok $\frac12 \log n + 1$'dir. $n = 1000$ için bu 5.98 bittir.
+@eq:lziv-red-reg gereğince kestiricinin fazlalığı her madenî para için en çok $\frac12 \log n + 1$'dir. $n = 1000$ için bu 5.98 bittir.
 
 ::: example ex:lziv-kt (On bit)
-Bir metinde sekiz sıfır ve iki bir vardır. En iyi paranın 1 gösterme olasılığı $\frac15$'tir ve bu para $10 \, h(0.2) = 7.22$ bit gerektirir. Tahmin edici şunu verir:
+Bir metinde sekiz sıfır ve iki bir vardır. En iyi paranın 1 gösterme olasılığı $\frac15$'tir ve bu para $10 \, h(0.2) = 7.22$ bit gerektirir. Kestirici şunu verir:
 $$ \kappa(8, 2) = \frac{\frac12 \cdot \frac32 \cdots \frac{15}2 \cdot \frac12 \cdot \frac32}{10!} = \frac{429}{262144} , $$
 Demek ki maliyeti 9.26 bittir. Pişmanlık 2.04 bit, sınır $\frac12 \log 10 + 1 = 2.66$'dır. On bitin bütün sıralarının maliyeti aynıdır.
 :::
@@ -90,35 +90,35 @@ func Estimate(x []int) *big.Rat {
 
 Uzun metinler için bir kodlayıcı kesirleri çarpmaz. Sayımları @sec:srcd-arithmetic kısmındaki aritmetik kodlayıcıya harf harf verir ve sayım tablosu her harften sonra değişir.
 
-Sınır ne kadar iyidir? @fig:lziv-regret iki kuralın da $n = 50$ için pişmanlığını gösteriyor. Tahmin edicinin pişmanlığı uçlarda en büyüktür. $n$ sıfırdan oluşan bir metin için
+Sınır ne kadar iyidir? @fig:lziv-regret iki kuralın da $n = 50$ için pişmanlığını gösteriyor. Kestiricinin pişmanlığı uçlarda en büyüktür. $n$ sıfırdan oluşan bir metin için
 $$ \kappa(n, 0) = \frac{1 \cdot 3 \cdots (2n - 1)}{2 \cdot 4 \cdots (2n)} = \binom{2n}n 4^{-n} , $$ {#eq:lziv-kt-zeros}
 olur ve @thm:stirling gereğince bu, $\frac1{\sqrt{\pi n}}$'ye yakındır. Demek ki pişmanlık $\frac12 \log (\pi n) = \frac12 \log n + 0.83$'e yakındır. Aynı teorem ortada yaklaşık $\frac12 \log \frac{\pi n}2 = \frac12 \log n + 0.33$ verir.
 
 ::: figure fig:lziv-regret {fig=p5-lziv-regret width=1.0}
-$k$ tane bir içeren 50 bitlik metinler için pişmanlık. Noktalar: başlangıç değeri $\frac12$ olan tahmin edici. 3.16 ile 3.65 arasında, 3.82 sınırının (kesikli çizgi) altındadır. Daireler: 1 ekleyen kural. Ortada 2.52 ile biraz daha iyi, uçlarda 5.67 ile daha kötüdür.
+$k$ tane bir içeren 50 bitlik metinler için pişmanlık. Noktalar: başlangıç değeri $\frac12$ olan kestirici. 3.16 ile 3.65 arasında, 3.82 sınırının (kesikli çizgi) altındadır. Daireler: 1 ekleyen kural. Ortada 2.52 ile biraz daha iyi, uçlarda 5.67 ile daha kötüdür.
 :::
 
 1 ekleyen kural, olasılığı $\frac12$'ye yakın olan paralar için daha az, neredeyse sabit metinler için $\log(n + 1)$'e varan bir bedel öder. Yarım, bütün metinler için aynı anda iyi bir uzlaşmadır. @exr:lziv-rule-one iki kuralı karşılaştırır.
 
 ## Bağlamlar
 
-Belleği olan bir metnin birden çok sayım çiftine ihtiyacı vardır. Bir $k$ mertebesini sabitleyin. Bir harfin bağlamı, ondan önceki $k$ harfin bloğudur. Her bağlam için bir sayım çifti tutarız ve her çiftin kendi tahmin edicisi vardır. İlk $k$ harfin tam bir bağlamı yoktur, bu yüzden her birine $\frac12$ olasılığını veririz.
+Belleği olan bir metnin birden çok sayım çiftine ihtiyacı vardır. Bir $k$ mertebesini sabitleyin. Bir harfin bağlamı, ondan önceki $k$ harfin bloğudur. Her bağlam için bir sayım çifti tutarız ve her çiftin kendi kestiricisi vardır. İlk $k$ harfin tam bir bağlamı yoktur, bu yüzden her birine $\frac12$ olasılığını veririz.
 
-::: proposition prop:lziv-contexts (Bağlamlı tahmin edici) {lean="none: not in Mathlib"}
-$x^n$, $n > k$ bitlik bir metin olsun ve $k$ bitlik her $s$ bloğu için $Q(\cdot \mid s)$, $\{0, 1\}$ üzerinde herhangi bir dağılım olsun. $k$ mertebeli tahmin edici için $x^n$'nin maliyeti en çok şudur:
+::: proposition prop:lziv-contexts (Bağlamlı kestirici) {lean="none: not in Mathlib"}
+$x^n$, $n > k$ bitlik bir metin olsun ve $k$ bitlik her $s$ bloğu için $Q(\cdot \mid s)$, $\{0, 1\}$ üzerinde herhangi bir dağılım olsun. $k$ mertebeli kestirici için $x^n$'nin maliyeti en çok şudur:
 $$ \sum_{i = k + 1}^n \log \frac1{Q(x_i \mid x_{i-k} \ldots x_{i-1})} + k + 2^k \Big( \frac12 \log n + 1 \Big) . $$ {#eq:lziv-contexts}
 :::
 
 ::: proof
-$s$ bağlamından sonra gelen harfleri alın; bunlardan $n_s$ tane olsun. Bunlar kendi başlarına bir metindir ve onu $s$'nin tahmin edicisi kodlar. $n_s \ge 1$ ise @thm:lziv-kt gereğince maliyeti, en iyi paranın maliyetinden en çok $\frac12 \log n_s + 1$ fazladır; dolayısıyla $Q(\cdot \mid s)$ parasınınkinden de. Burada $n_s \le n$'dir ve $2^k$ bağlam vardır. İlk $k$ harf $k$ bit tutar.
+$s$ bağlamından sonra gelen harfleri alın; bunlardan $n_s$ tane olsun. Bunlar kendi başlarına bir metindir ve onu $s$'nin kestiricisi kodlar. $n_s \ge 1$ ise @thm:lziv-kt gereğince maliyeti, en iyi paranın maliyetinden en çok $\frac12 \log n_s + 1$ fazladır; dolayısıyla $Q(\cdot \mid s)$ parasınınkinden de. Burada $n_s \le n$'dir ve $2^k$ bağlam vardır. İlk $k$ harf $k$ bit tutar.
 :::
 
-Kaynak, her harfin dağılımının son $k$ harfe bağlı olduğu durağan bir zincir olsun. $Q$'nun yerine kaynağın gerçek geçiş olasılıkları konunca toplamın beklenen değeri $(n - k) \overline H$'dir. Geri kalanı en çok $k + 2^k (\frac12 \log n + 1)$'dir. $n$'ye bölününce 0'a yakınsar. Demek ki her $k$ için, bu tahmin edicinin aritmetik kodu, bitlerin $k$ mertebeli bütün zincirleri için evrenseldir.
+Kaynak, her harfin dağılımının son $k$ harfe bağlı olduğu durağan bir zincir olsun. $Q$'nun yerine kaynağın gerçek geçiş olasılıkları konunca toplamın beklenen değeri $(n - k) \overline H$'dir. Geri kalanı en çok $k + 2^k (\frac12 \log n + 1)$'dir. $n$'ye bölününce 0'a yakınsar. Demek ki her $k$ için, bu kestiricinin aritmetik kodu, bitlerin $k$ mertebeli bütün zincirleri için evrenseldir.
 
-$2^k$ çarpanı uzun bir belleğin bedelidir. $k = 10$ ve $n = 1000$ ile harflerden çok bağlam vardır ve sınır hiçbir şey söylemez. @exr:lziv-orders birçok mertebenin tahmin edicilerini tek bir tahmin edicide karıştırır.
+$2^k$ çarpanı uzun bir belleğin bedelidir. $k = 10$ ve $n = 1000$ ile harflerden çok bağlam vardır ve sınır hiçbir şey söylemez. @exr:lziv-orders birçok mertebenin kestiricilerini tek bir kestiricide karıştırır.
 
 ::: check chk:lziv-kt
-1. Bir metinde şimdiye kadar beş sıfır vardır. Tahmin edici 1'e hangi olasılığı verir ve 1 ekleyen kural hangi olasılığı verir?
+1. Bir metinde şimdiye kadar beş sıfır vardır. Kestirici 1'e hangi olasılığı verir ve 1 ekleyen kural hangi olasılığı verir?
 2. $\kappa(2, 2)$'yi hesaplayın. Kaç metinde iki sıfır ve iki bir vardır ve bunlar toplam olasılığın hangi kısmını alır?
-3. Bir metin 500 tane 01 bloğundan oluşuyor. Bağlamsız tahmin edicinin maliyeti, yaklaşık 20 bit farkıyla, nedir ve $k = 1$ ile nedir?
+3. Bir metin 500 tane 01 bloğundan oluşuyor. Bağlamsız kestiricinin maliyeti, yaklaşık 20 bit farkıyla, nedir ve $k = 1$ ile nedir?
 :::

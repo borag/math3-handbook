@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-pcpg-verifier.py in Turkish.
+'proof': 'ispat'
+'verifier': 'doğrulayıcı'
+'$\text{input } x$': '$x \text{ girdisi}$'
+'$\text{coins } \rho$': '$\rho \text{ paraları}$'
+'accept or reject': 'kabul ya da ret'

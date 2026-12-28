@@ -12,7 +12,7 @@ F5 tek bir $x$ dizgisini hiçbir dağılım olmadan ölçer. Onun $C(x)$ sayıs�
 
 $X_1, X_2, \ldots$, olasılığı $\theta$ olan bir madenî paranın atışları olsun. $\frac1n \, \mathbb{E} \, C(X^n) \to h(\theta)$ olduğunu gösteriyoruz.
 
-*Üst sınır.* $M$, $E(n)$'yi, sonra @sec:lziv-kt kısmındaki tahmin edici için aritmetik kod kelimesini okuyan ve metni yazan makine olsun. İçindeki bütün sayılar kesirdir, bu yüzden $M$ vardır ve $\theta$'yı içermez. @thm:lziv-kt gereğince okuduğu bitlerin ortalama sayısı en çok $n h(\theta) + \frac12 \log n + 3$ ile $E(n)$'nin uzunluğunun toplamıdır. Değişmezlik teoremi $c_M$ ekler.
+*Üst sınır.* $M$, $E(n)$'yi, sonra @sec:lziv-kt kısmındaki kestirici için aritmetik kod kelimesini okuyan ve metni yazan makine olsun. İçindeki bütün sayılar kesirdir, bu yüzden $M$ vardır ve $\theta$'yı içermez. @thm:lziv-kt gereğince okuduğu bitlerin ortalama sayısı en çok $n h(\theta) + \frac12 \log n + 3$ ile $E(n)$'nin uzunluğunun toplamıdır. Değişmezlik teoremi $c_M$ ekler.
 
 *Alt sınır.* Her $x^n$ metnine en kısa $p$ girdisini verin ve önüne $E(\lvert p \rvert + 1)$ koyun. Farklı metinlerin girdileri farklıdır, bu yüzden bu kelimeler bir önek kodu oluşturur. @thm:srcd-entropy-bound gereğince ortalama uzunluğu en az $H(X^n) = n h(\theta)$'dır. F5'teki @prop:kolm-upper gereğince bir girdi hiçbir zaman $n$ ile bir sabitin toplamından uzun değildir. Demek ki $E(\lvert p \rvert + 1)$ kelimeleri en çok yaklaşık $\log n + 2 \log \log n$ bit ekler.
 

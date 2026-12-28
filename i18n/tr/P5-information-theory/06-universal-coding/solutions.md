@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lziv-kt
-1. Tahmin edici $\frac{1/2}6 = \frac1{12}$ verir. 1 ekleyen kural $\frac17$ verir.
+1. Kestirici $\frac{1/2}6 = \frac1{12}$ verir. 1 ekleyen kural $\frac17$ verir.
 2. $\kappa(2, 2) = \frac{(\frac12 \cdot \frac32)^2}{4!} = \frac3{128}$'dir. Böyle altı metin vardır ve birlikte $\frac{18}{128} = \frac9{64}$ alırlar.
 3. Bitlerin yarısı 1'dir. Demek ki bağlam olmadan maliyet, $1000$ bit ile yaklaşık 5.3 bitlik bir pişmanlığın toplamı, yani yaklaşık 1005 bittir. $k = 1$ ile ilk bit 1 bit tutar. Bir 0'dan sonra 500 kez hep 1, bir 1'den sonra 499 kez hep 0 gelir. @eq:lziv-kt-zeros gereğince iki listenin her biri yaklaşık $\frac12 \log (500 \pi) = 5.3$ bit tutar. Toplam yaklaşık 12 bittir.
 :::
@@ -94,17 +94,17 @@ $n = 1000$ için $M = 32$'dir ve $j$ numarası 5 bit gerektirir. 0.1'e en yakın
 ::: solution exr:lziv-letters
 1. Kaynağın olasılıkları $p_1, \ldots, p_m$ olsun. Soru $i$, harf $1, \ldots, i - 1$'den biri değilken sorulur ve cevabı kaynak altında $r_i = \frac{p_i}{p_i + \cdots + p_m}$ olasılıkla evettir. (Payda 0 ise ve kaynak metne pozitif bir olasılık veriyorsa soru hiçbir zaman sorulmaz.) Bir harfin olasılığı, cevaplarının olasılıklarının çarpımıdır. Demek ki metnin kaynak altındaki maliyeti, soru $i$'nin cevaplarının $r_i$ parası için maliyetlerinin $i$ üzerinden toplamıdır.
 
-Soru $i$, $n_i \le n$ kez sorulsun. $n_i \ge 1$ ise @thm:lziv-kt gereğince sorunun tahmin edicisi $r_i$ parasından en çok $\frac12 \log n_i + 1$ bit fazla öder. $n_i = 0$ ise maliyet yoktur. $m - 1$ soru vardır, bu yüzden toplam en çok $(m - 1)(\frac12 \log n + 1)$'dir.
+Soru $i$, $n_i \le n$ kez sorulsun. $n_i \ge 1$ ise @thm:lziv-kt gereğince sorunun kestiricisi $r_i$ parasından en çok $\frac12 \log n_i + 1$ bit fazla öder. $n_i = 0$ ise maliyet yoktur. $m - 1$ soru vardır, bu yüzden toplam en çok $(m - 1)(\frac12 \log n + 1)$'dir.
 
 2. $n$ harflik bir metin için paydalar, her sırada, $\frac m2, 1 + \frac m2, \ldots, n - 1 + \frac m2$'dir. $a$ harfinin payları, $n_a$ harfin metindeki sayımı olmak üzere, bu sırayla $\frac12, \frac32, \ldots, n_a - \frac12$'dir. Demek ki çarpım yalnızca sayımlara bağlıdır.
 :::
 
 ::: solution exr:lziv-rule-one
-1. En iyi para metne 1 olasılığını verir. Tahmin edicinin pişmanlığı $-\log \kappa(n, 0)$, yani yaklaşık $\frac12 \log (\pi n)$'dir. Öteki kural $\frac1{n + 1}$ verir, bu yüzden pişmanlığı $\log (n + 1)$'dir ve neredeyse iki katıdır.
+1. En iyi para metne 1 olasılığını verir. Kestiricinin pişmanlığı $-\log \kappa(n, 0)$, yani yaklaşık $\frac12 \log (\pi n)$'dir. Öteki kural $\frac1{n + 1}$ verir, bu yüzden pişmanlığı $\log (n + 1)$'dir ve neredeyse iki katıdır.
 
 2. $a$ ve $b$ sayımlar olsun. $\frac12 \cdot \frac32 \cdots (a - \frac12) = \frac{(2a)!}{4^a a!}$'dir. $q^*$'ın @eq:lziv-uniform-mixture içindeki değeriyle
 $$ \frac{\kappa(a, b)}{q^*} = \frac{(2a)! \, (2b)!}{4^n a! \, b! \, n!} \cdot \frac{(n + 1)!}{a! \, b!} = (n + 1) \, \binom{2a}a 4^{-a} \, \binom{2b}b 4^{-b} . $$
-olur. @thm:stirling gereğince $a \to \infty$ için $\binom{2a}a 4^{-a} \sim \frac1{\sqrt{\pi a}}$'dır. Demek ki bölüm $\frac1{\pi \sqrt{t (1 - t)}}$'ye yakınsar. Bölüm 1'in altındaysa, yani $t (1 - t) > \frac1{\pi^2}$ ise 1 ekleyen kural daha iyidir. $t (1 - t) = \frac1{\pi^2}$ denkleminin kökleri 0.114 ve 0.886'dır. Demek ki 1 ekleyen kural bunların arasında kazanır. @sec:lziv-opening kısmındaki metin için $t = 0.1$'dir; bu, aralığın biraz dışındadır ve orada tahmin edici 0.08 bitle kazanır.
+olur. @thm:stirling gereğince $a \to \infty$ için $\binom{2a}a 4^{-a} \sim \frac1{\sqrt{\pi a}}$'dır. Demek ki bölüm $\frac1{\pi \sqrt{t (1 - t)}}$'ye yakınsar. Bölüm 1'in altındaysa, yani $t (1 - t) > \frac1{\pi^2}$ ise 1 ekleyen kural daha iyidir. $t (1 - t) = \frac1{\pi^2}$ denkleminin kökleri 0.114 ve 0.886'dır. Demek ki 1 ekleyen kural bunların arasında kazanır. @sec:lziv-opening kısmındaki metin için $t = 0.1$'dir; bu, aralığın biraz dışındadır ve orada kestirici 0.08 bitle kazanır.
 :::
 
 ::: solution exr:lziv-one-letter
@@ -149,7 +149,7 @@ olur. Kaynak durağandır, bu yüzden toplamın her teriminin beklenen değeri $
 
 3. $x^i$ bitlerinden sonra sonraki bit
 $$ \frac{\sum_j 2^{-j-1} q_j(x^i 1)}{\sum_j 2^{-j-1} q_j(x^i)} . $$
-olasılıkla 1'dir. Bu, tahmin edicilerin verdiği olasılıkların, $2^{-j-1} q_j(x^i)$ ağırlıklı bir ortalamasıdır. Şimdiye kadar iyi tahmin eden bir mertebe büyük bir ağırlık alır. Toplam sonuçta sonludur: bütün $j > i$ mertebeleri her bite $\frac12$ olasılığını vermiştir ve sonrakine de bunu verir, bu yüzden ağırlığı $2^{-i-1} \cdot 2^{-i}$ olan tek bir terim oluştururlar.
+olasılıkla 1'dir. Bu, kestiricilerin verdiği olasılıkların, $2^{-j-1} q_j(x^i)$ ağırlıklı bir ortalamasıdır. Şimdiye kadar iyi tahmin eden bir mertebe büyük bir ağırlık alır. Toplam sonuçta sonludur: bütün $j > i$ mertebeleri her bite $\frac12$ olasılığını vermiştir ve sonrakine de bunu verir, bu yüzden ağırlığı $2^{-i-1} \cdot 2^{-i}$ olan tek bir terim oluştururlar.
 :::
 
 ::: solution exr:lziv-return
@@ -191,13 +191,13 @@ $$ \frac1{\sqrt{2 \pi n}} \sum_{k=1}^{n-1} f\Big( \frac kn \Big) \sim \frac{\pi 
 
 Şimdi $\varepsilon > 0$ olsun. $K \le k \le n - K$ olan bütün $n$ ve $k$ için $\frac{s_n}{s_k s_{n-k}}$'nin $1 - \varepsilon$ ile $1 + \varepsilon$ arasında olduğu bir $K$ sayısı vardır. $S_n$'nin öteki terimleri en çok $2K$ tanedir. Her biri bir sayımın olasılığıdır, bu yüzden en çok 1'dir. $s$ sayıları olmadan aynı terimler de sınırlıdır. Demek ki toplamı sınırlı bir sayı kadar değiştirirler, oysa $\sqrt{\pi n/2} \to \infty$'dur. Bu, $S_n \sim \sqrt{\pi n/2}$ verir ve logaritması iddiadır.
 
-3. $S_2 = 1 + 2 \cdot \frac14 + 1 = \frac52$'dir, bu yüzden en iyi en büyük pişmanlık $\log \frac52 = 1.322$'dir. Tahmin edici için $\kappa(2, 0) = \frac38$ ve $\kappa(1, 1) = \frac18$'dir. Pişmanlıkları $\log \frac83 = 1.415$ ve $\log 8 - 2 = 1$'dir, bu yüzden en büyük pişmanlığı 1.415'tir.
+3. $S_2 = 1 + 2 \cdot \frac14 + 1 = \frac52$'dir, bu yüzden en iyi en büyük pişmanlık $\log \frac52 = 1.322$'dir. Kestirici için $\kappa(2, 0) = \frac38$ ve $\kappa(1, 1) = \frac18$'dir. Pişmanlıkları $\log \frac83 = 1.415$ ve $\log 8 - 2 = 1$'dir, bu yüzden en büyük pişmanlığı 1.415'tir.
 
 $n = 1000$ için $\log S_n = 5.333$ elde ederiz ve $\frac12 \log (500 \pi) = 5.309$'dur. Bu dağılım iyidir, ama $n$ ve $n + 1$ uzunluğundaki metinler için değerleri birbirine uymaz, bu yüzden $n$ bilinmiyorken harf harf kullanılamaz. Xie ve Barron böyle dağılımları ayrıntılı olarak inceler [@xiebarron2000].
 :::
 
 ::: solution exr:lziv-files
-`examples/P5/universal/` içindeki `Parse`, `CodeLength` ve `Cost` fonksiyonlarını, ikinci dosya için de `Chain(1, 100000)`'i kullandık. Tablo bayt başına biti verir. 0 ile 3 arasındaki sütunlar, başlangıç değeri $\frac12$ olan tahmin edicilerdir.
+`examples/P5/universal/` içindeki `Parse`, `CodeLength` ve `Cost` fonksiyonlarını, ikinci dosya için de `Chain(1, 100000)`'i kullandık. Tablo bayt başına biti verir. 0 ile 3 arasındaki sütunlar, başlangıç değeri $\frac12$ olan kestiricilerdir.
 
 | Dosya | Bayt | Öbek | Lempel-Ziv | 0 | 1 | 2 | 3 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -205,7 +205,7 @@ $n = 1000$ için $\log S_n = 5.333$ elde ederiz ve $\frac12 \log (500 \pi) = 5.3
 | zincir | 100 000 | 5622 | 1.099 | 0.735 | 0.591 | 0.609 | 0.638 |
 | çarpımlar | 144 696 | 22 317 | 3.321 | 3.525 | 2.833 | 2.768 | 3.396 |
 
-$\frac1{32}$ başlangıç değeriyle tahmin ediciler şunları verir:
+$\frac1{32}$ başlangıç değeriyle kestiriciler şunları verir:
 
 | Dosya | 0 | 1 | 2 | 3 |
 | --- | --- | --- | --- | --- |
@@ -213,7 +213,7 @@ $\frac1{32}$ başlangıç değeriyle tahmin ediciler şunları verir:
 | zincir | 0.722 | 0.569 | 0.571 | 0.575 |
 | çarpımlar | 3.517 | 2.756 | 2.402 | 2.441 |
 
-Her tahmin edici, 256 baytın çoğunun gelmediğini öğrenmelidir. $\frac12$ başlangıç değeriyle, hiç gelmeyen baytlar her bağlamın başında birlikte 121 ile 127 arasında sayım tutar ve uzun bağlamlar bu bedeli birçok kez tekrarlar. $\frac1{32}$ değeri onu küçültür. Zincir için doğru mertebe 1'dir ve $\frac1{32}$ ile 0.569 oranına ulaşır. Lempel-Ziv kodu her yeni harf için 8 bit öder ve burada daha çok kaybeder. 1'den 20 000'e kadar bütün sayıların, sırayla, kısa bir betimlemesi vardır, ama tablodaki hiçbir kod onu bulmaz, çünkü hiçbiri sayı sayamaz.
+Her kestirici, 256 baytın çoğunun gelmediğini öğrenmelidir. $\frac12$ başlangıç değeriyle, hiç gelmeyen baytlar her bağlamın başında birlikte 121 ile 127 arasında sayım tutar ve uzun bağlamlar bu bedeli birçok kez tekrarlar. $\frac1{32}$ değeri onu küçültür. Zincir için doğru mertebe 1'dir ve $\frac1{32}$ ile 0.569 oranına ulaşır. Lempel-Ziv kodu her yeni harf için 8 bit öder ve burada daha çok kaybeder. 1'den 20 000'e kadar bütün sayıların, sırayla, kısa bir betimlemesi vardır, ama tablodaki hiçbir kod onu bulmaz, çünkü hiçbiri sayı sayamaz.
 :::
 
 ::: solution exr:lziv-lean-order

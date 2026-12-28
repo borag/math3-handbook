@@ -58,7 +58,7 @@ Karışma lemmasında $T = \overline{S}$ alın. Ortalama $\frac{d |S| (n - |S|)}
 Böylece D3'teki $h(G)$ ayrıt genişlemesi için $h(G) \geq \frac{d - \lambda}{2}$ olur. Bu, Cheeger eşitsizliğinin (@thm:gmx-cheeger) ilk yarısıdır; bu kez ilmekleri ve paralel ayrıtları olan çizgeler için.
 
 ::: remark rem:bppr-bipartite (İki parçalı genişleticiler)
-Kodlar, soldaki her küçük kümenin sağda birçok komşusunun olduğu iki yanlı çizgeler kullanır (@def:expc-expander). Bir genişletici çizge böyle bir çizge verir: $V$'nin iki kopyasını alın ve her $uv$ ayrıtı için soldaki $u$'yu sağdaki $v$ ile birleştirin. Bir $S$ kümesi için $N(S)$ komşularının kümesi olsun ve $\sigma = \lambda / d$ koyun. $S$'den $T = V \setminus N(S)$'ye hiçbir ayrıt yoktur. $e(S, T) = 0$ ile karışma lemması, kare aldıktan sonra şunu verir:
+Kodlar, soldaki her küçük kümenin sağda birçok komşusunun olduğu iki parçalı çizgeler kullanır (@def:expc-expander). Bir genişletici çizge böyle bir çizge verir: $V$'nin iki kopyasını alın ve her $uv$ ayrıtı için soldaki $u$'yu sağdaki $v$ ile birleştirin. Bir $S$ kümesi için $N(S)$ komşularının kümesi olsun ve $\sigma = \lambda / d$ koyun. $S$'den $T = V \setminus N(S)$'ye hiçbir ayrıt yoktur. $e(S, T) = 0$ ile karışma lemması, kare aldıktan sonra şunu verir:
 $$ |S| \, |T| \leq \sigma^2 (n - |S|)(n - |T|) , \qquad \text{dolayısıyla} \qquad |N(S)| \geq \frac{|S|}{\sigma^2 + (1 - \sigma^2) \frac{|S|}{n}} . $$
 Demek ki küçük kümeler $\sigma^{-2}$'ye yakın bir çarpanla büyür. D5'teki kodlar $\frac d2$'nin üzerinde bir çarpan ister. Bu sınır onu veremez, çünkü büyük çizgeler için $\sigma^{-2}$ en çok yaklaşık $\frac{d^2}{4(d - 1)}$'dir (@exr:bppr-lower-bound).
 :::

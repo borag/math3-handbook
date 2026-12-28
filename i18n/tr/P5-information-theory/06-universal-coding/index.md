@@ -23,7 +23,7 @@ Bölümün iki parçası vardır. Birinci parçada, birkaç bilinmeyen sayısı 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir kodu bir dağılıma ve bir dağılımı bir koda dönüştürmek, fazlalığı ve pişmanlığı hesaplamak;
-- bitleri Krichevsky ve Trofimov tahmin edicisiyle kodlamak ve pişmanlığının en çok $\frac12 \log n + 1$ olduğunu ispatlamak;
+- bitleri Krichevsky ve Trofimov kestiricisiyle kodlamak ve pişmanlığının en çok $\frac12 \log n + 1$ olduğunu ispatlamak;
 - hiçbir kodun bütün madenî paralar için $\frac12 \log n - 2$'den küçük bir bedeli olmadığını ispatlamak;
 - bir metni Lempel ve Ziv öbeklerine bölmek, bir kodlayıcı ve bir çözücü yazmak;
 - Lempel-Ziv kodunun her ergodik kaynağın entropi oranına ulaştığını ispatlamak;

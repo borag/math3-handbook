@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-@sec:lziv-kt kısmındaki tahmin edici, bilinmeyen bir madenî para için en çok $\frac12 \log n + 1$ bit öder. Daha akıllı bir dağılım daha iyisini, diyelim $\frac14 \log n$ biti başarabilir mi? Tek bir para için başarabilir: $q$ dağılımı $p_{0.3}$'ün kendisiyse $\theta = 0.3$ için hiçbir şey ödemez. Ama o zaman başka paralar için çok daha fazlasını öder. Her dağılımın bir parada, hatta bütün paralar üzerinden ortalamada, yaklaşık $\frac12 \log n$ bit ödediğini ispatlıyoruz.
+@sec:lziv-kt kısmındaki kestirici, bilinmeyen bir madenî para için en çok $\frac12 \log n + 1$ bit öder. Daha akıllı bir dağılım daha iyisini, diyelim $\frac14 \log n$ biti başarabilir mi? Tek bir para için başarabilir: $q$ dağılımı $p_{0.3}$'ün kendisiyse $\theta = 0.3$ için hiçbir şey ödemez. Ama o zaman başka paralar için çok daha fazlasını öder. Her dağılımın bir parada, hatta bütün paralar üzerinden ortalamada, yaklaşık $\frac12 \log n$ bit ödediğini ispatlıyoruz.
 
 ## Bir ortalama için en iyi dağılım
 
@@ -52,7 +52,7 @@ Sol: $\theta = 0.3$ için sayımların olasılıkları, $n = 25$ (daireler) ve $
 ::: theorem thm:lziv-minimax-lower (Bilinmeyen bir madenî paranın bedeli) {lean="none: not in Mathlib"}
 $n \ge 1$ olsun ve $q$, $\{0, 1\}^n$ üzerinde herhangi bir dağılım olsun. O zaman
 $$ \int_0^1 D(p_\theta \,\Vert\, q) \, d\theta \ge \frac12 \log n - 1.9 . $$ {#eq:lziv-lower}
-olur. Demek ki bir $\theta$ parası için $D(p_\theta \,\Vert\, q) \ge \frac12 \log n - 1.9$'dur. Öte yandan Krichevsky ve Trofimov tahmin edicisi için, bütün $\theta$'larda $D(p_\theta \,\Vert\, q) \le \frac12 \log n + 1$'dir.
+olur. Demek ki bir $\theta$ parası için $D(p_\theta \,\Vert\, q) \ge \frac12 \log n - 1.9$'dur. Öte yandan Krichevsky ve Trofimov kestiricisi için, bütün $\theta$'larda $D(p_\theta \,\Vert\, q) \le \frac12 \log n + 1$'dir.
 :::
 
 ::: proof
@@ -62,7 +62,7 @@ olur. Demek ki bir $\theta$ parası için $D(p_\theta \,\Vert\, q) \ge \frac12 \
 Aynısı kodlar için de geçerlidir. @sec:lziv-redundancy kısmında gördüğümüz gibi, uzunlukları $\ell(x^n)$ olan, tek türlü çözülebilen bir kod için $\log \frac1{q(x^n)} \le \ell(x^n)$ olan bir $q$ dağılımı vardır. Demek ki bir para için ortalama uzunluk en az $n h(\theta) + \frac12 \log n - 1.9$'dur.
 
 ::: example ex:lziv-price (Bin atış)
-$n = 1000$ olsun. Teorem $4.98 - 1.9 = 3.08$ bitlik alt sınırı verir. @eq:lziv-mixture-redundancy ile yapılan kesin bir hesap daha fazlasını söyler. $q^*$'ın ortalama fazlalığı 4.38 bittir, bu yüzden 1000 bitlik metinler üzerindeki her dağılım için fazlalığı en az 4.38 olan bir para vardır. Tahmin edici hiçbir zaman 5.81 bitten fazlasını ödemez. Bunu, sıfırlardan oluşan metnin kesin olduğu $\theta = 0$ için öder. Demek ki en kötü durumun mümkün olan en iyi değeri 4.38 ile 5.81 bit arasındadır.
+$n = 1000$ olsun. Teorem $4.98 - 1.9 = 3.08$ bitlik alt sınırı verir. @eq:lziv-mixture-redundancy ile yapılan kesin bir hesap daha fazlasını söyler. $q^*$'ın ortalama fazlalığı 4.38 bittir, bu yüzden 1000 bitlik metinler üzerindeki her dağılım için fazlalığı en az 4.38 olan bir para vardır. Kestirici hiçbir zaman 5.81 bitten fazlasını ödemez. Bunu, sıfırlardan oluşan metnin kesin olduğu $\theta = 0$ için öder. Demek ki en kötü durumun mümkün olan en iyi değeri 4.38 ile 5.81 bit arasındadır.
 
 Bunlar bütün metin için fazladan bitlerdir. Harf başına, bilinmeyen bir paranın bedeli yaklaşık 0.005 bittir.
 :::
@@ -73,14 +73,14 @@ Teorem her paranın $\frac12 \log n$ bit tuttuğunu söylemez. $p_{0.3}$ dağıl
 
 ## Daha çok bilinmeyen sayı
 
-Bir madenî paranın bir bilinmeyen sayısı vardır. $m$ harfli bir alfabeden bağımsız harfler üreten bir kaynağın $m - 1$ bilinmeyen sayısı vardır, çünkü olasılıkların toplamı 1'dir. Her harfin sayımına $\frac12$ ekleyen tahmin edicinin pişmanlığı en çok $\frac{m - 1}2 \log n$ ile yalnızca $m$'ye bağlı bir sabitin toplamıdır. @exr:lziv-letters, @sec:lziv-kt kısmının sonuçlarıyla bu biçimde bir sınır ispatlar. Öteki yönde, hiçbir dağılımın ilk terimi daha küçük değildir. Bunu ispatsız ifade ediyoruz: her sabit $m$ için en kötü fazlalığın mümkün olan en küçük değeri, $\frac{m - 1}2 \log n$ ile sınırlı bir sayının toplamıdır [@xiebarron2000].
+Bir madenî paranın bir bilinmeyen sayısı vardır. $m$ harfli bir alfabeden bağımsız harfler üreten bir kaynağın $m - 1$ bilinmeyen sayısı vardır, çünkü olasılıkların toplamı 1'dir. Her harfin sayımına $\frac12$ ekleyen kestiricinin pişmanlığı en çok $\frac{m - 1}2 \log n$ ile yalnızca $m$'ye bağlı bir sabitin toplamıdır. @exr:lziv-letters, @sec:lziv-kt kısmının sonuçlarıyla bu biçimde bir sınır ispatlar. Öteki yönde, hiçbir dağılımın ilk terimi daha küçük değildir. Bunu ispatsız ifade ediyoruz: her sabit $m$ için en kötü fazlalığın mümkün olan en küçük değeri, $\frac{m - 1}2 \log n$ ile sınırlı bir sayının toplamıdır [@xiebarron2000].
 
 Bitlerin $k$ mertebeli bir zincirinin, her bağlam için bir tane olmak üzere $2^k$ bilinmeyen sayısı vardır ve @eq:lziv-contexts içindeki bedeli yaklaşık $2^k \cdot \frac12 \log n$'dir. Rissanen, $r$ düzgün değişen bilinmeyen sayısı olan genel sınıflar için, burada sıralamadığımız koşullar altında bir alt sınır ispatladı. Her $\varepsilon > 0$ için, herhangi bir kodun bedeli, hacmi $n$ büyürken 0'a giden bir değerler kümesi dışında, en az $\frac{r - \varepsilon}2 \log n$'dir [@rissanen1984]. $k$ mertebeli zincirler, $r = 2^k$ ile böyle bir sınıftır.
 
 Demek ki zengin bir sınıf pahalıdır. Bütün durağan kaynakların sınıfı bütün mertebelerin zincirlerini içerir. İspatlamadığımız bu alt sınır gereğince, sabit bir $c$ sayısıyla hiçbir $c \log n$ bedeli bu sınıfın tamamı için geçerli olamaz. Yine de her bir kaynak için entropi oranına ulaşabiliriz. Sonraki iki kısım bunu hepsi için tek bir yöntemle yapar.
 
 ::: check chk:lziv-price
-1. $n = 1$ için $D(p_\theta \,\Vert\, q^*)$'yi hesaplayın. Hangi paralar için en büyüktür?
+1. $n = 1$ için $D(p_\theta \,\Vert\, q^*)$'ı hesaplayın. Hangi paralar için en büyüktür?
 2. Kötü bir para bulmak için $\theta$ üzerinden ortalama neden yeter?
-3. Bir $q$ dağılımı ağırlığının yarısını $p_{0.3}$'e, yarısını tahmin ediciye veriyor. $\theta = 0.3$'te en çok kaç bit, başka paralarda en çok kaç bit öder?
+3. Bir $q$ dağılımı ağırlığının yarısını $p_{0.3}$'e, yarısını kestiriciye veriyor. $\theta = 0.3$'te en çok kaç bit, başka paralarda en çok kaç bit öder?
 :::
