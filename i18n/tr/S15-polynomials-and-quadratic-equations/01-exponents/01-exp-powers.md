@@ -11,7 +11,7 @@ Kenarları 5 cm olan bir karenin alanı $5 \times 5 = 25$ cm²'dir. Ayrıtları 
 ::: definition def:exp-power (Kuvvet)
 $a$ bir sayı, $n$ de $n \ge 1$ olan bir doğal sayı olsun. $a$'nın $n$. **kuvvet**i, her biri $a$'ya eşit olan $n$ çarpanın çarpımıdır:
 $$ a^n = \underbrace{a \cdot a \cdot \ldots \cdot a}_{n \text{ çarpan}}. $$
-$a$ sayısına kuvvetin **taban**ı, $n$ sayısına da **üs**sü denir.
+$a$ sayısına kuvvetin **taban**ı, $n$ sayısına da **üs**sü denir. $a^n$ biçimindeki ifadelere üslü ifade denir.
 :::
 
 Yani $5^3 = 5 \cdot 5 \cdot 5 = 125$ olur; taban 5, üs 3'tür. Birinci kuvvet sayının kendisidir: $a^1 = a$, tek çarpanlı bir çarpımdır. $a^n$ ifadesini “$a$ üssü $n$” ya da “$a$'nın $n$. kuvveti” diye okuruz. İkinci kuvvet $a^2$, $a$'nın karesidir; üçüncü kuvvet $a^3$ ise $a$'nın küpüdür. Bu adlar bir karenin alanından ve bir küpün hacminden gelir (@fig:exp-square-cube).
@@ -55,7 +55,7 @@ Taban negatif olabilir. O zaman kuvvetin işareti üse bağlıdır.
 @ex:exp-negative-base içindeki işaretler sırayla değişir: artı, eksi, artı, eksi (@fig:exp-signs). Bir sonraki önerme bunun her zaman böyle olduğunu söyler.
 
 ::: figure fig:exp-signs {fig=s15-exp-signs width=0.85}
-$n = 1$ ile $5$ arasında $(n, (-2)^n)$ noktaları. Çift üsler eksenin üstünde, tek üsler eksenin altında noktalar verir. Büyüklük her adımda iki katına çıkar.
+$n = 1$ ile $5$ arasında $(n, (-2)^n)$ noktaları. Çift üsler eksenin yukarısında, tek üsler eksenin aşağısında noktalar verir. Mutlak değer her adımda iki katına çıkar.
 :::
 
 ::: proposition prop:exp-sign (Bir kuvvetin işareti)

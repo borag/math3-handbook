@@ -34,10 +34,10 @@ $a \ne 0$ olsun ve $n \ge 1$ bir doğal sayı olsun. Üssü $-n$ olan, yani **ne
 $$ a^{-n} = \frac{1}{a^n}. $$
 :::
 
-Yani negatif bir üs, bir kuvvetin çarpmaya göre tersini gösterir. @fig:exp-halving içindeki iki satır aynı sayıları alan olarak gösterir: bir kez, iki kez ve üç kez yarıya bölünen bir birim kare.
+Yani negatif bir üs, bir kuvvetin çarpmaya göre tersini gösterir. @fig:exp-halving içindeki iki satır aynı sayıları alan olarak gösterir: bir kez, iki kez ve üç kez ikiye bölünen bir birim kare.
 
 ::: figure fig:exp-halving {fig=s15-exp-halving width=0.95}
-Tekrar tekrar yarıya bölünen bir birim kare. Boyalı parçaların alanları $2^{-1} = \frac{1}{2}$, $2^{-2} = \frac{1}{4}$ ve $2^{-3} = \frac{1}{8}$'dir. Aynı şey @fig:exp-opening içindeki katlanmış kâğıdın üst yüzüne de olur.
+Tekrar tekrar ikiye bölünen bir birim kare. Boyalı parçaların alanları $2^{-1} = \frac{1}{2}$, $2^{-2} = \frac{1}{4}$ ve $2^{-3} = \frac{1}{8}$'dir. Aynı şey @fig:exp-opening içindeki katlanmış kâğıdın üst yüzüne de olur.
 :::
 
 ::: example ex:exp-negative
@@ -59,14 +59,14 @@ Hayır. Eksi işareti üssün içindedir, sayının önünde değildir. $2^{-3} 
 :::
 
 ::: remark rem:exp-zero-zero (0'ın kuvvetleri)
-$n \ge 1$ için $0^n = 0$'dır. Ama $0^{-1}$, $\frac{1}{0}$ olurdu ve bunun anlamı yoktur, bu yüzden 0'ın negatif kuvvetleri yoktur. $0^0$ için yukarıdaki gerekçe işlemez: $0 \cdot 0^0 = 0$ eşitliğinden $0^0$'ı bulamayız, çünkü 0'a bölemeyiz. Bu kitapta $0^0$ kullanılmaz. Sonraki kitaplar bazen $0^0 = 1$ diye anlaşır, çünkü bu bazı formülleri kısa tutar. Bu anlaşma bir seçimdir, ispatladığımız bir olgu değildir.
+$n \ge 1$ için $0^n = 0$'dır. Ama $0^{-1}$, $\frac{1}{0}$ olurdu ve bunun anlamı yoktur, bu yüzden 0'ın negatif kuvvetleri yoktur. $0^0$ için yukarıdaki gerekçe işlemez: $0 \cdot 0^0 = 0$ eşitliğinden $0^0$'ı bulamayız, çünkü 0'a bölemeyiz. Bu kitapta $0^0$ kullanılmaz. Sonraki kitaplarda bazen $0^0 = 1$ kabul edilir, çünkü bazı formüller böylece daha kısa yazılır. Bu bir seçimdir, ispatladığımız bir sonuç değildir.
 :::
 
 ## Bütün tam sayı üsler için kurallar
 
 Tanımlar, çarpım kuralını iki özel durumda korumak için seçildi. Şimdi beş kuralın hepsinin bütün tam sayı üsler için geçerli olduğunu ispatlayacağız. Tam sayıların $\ldots, -2, -1, 0, 1, 2, \ldots$ sayıları olduğunu hatırlayın (S10, Bölüm 1).
 
-Önce her durumda kullandığımız küçük bir olgu.
+Önce her durumda kullandığımız küçük bir sonuç.
 
 ::: lemma lem:exp-reciprocal (Bir kuvvetin çarpmaya göre tersi)
 $a \ne 0$ olsun. O zaman her $k$ tam sayısı için $a^{-k} = \frac{1}{a^k}$ olur.

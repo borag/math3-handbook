@@ -16,19 +16,19 @@ Böylece $\sqrt{49} = 7$, $\sqrt{0} = 0$, $\sqrt{\frac{9}{25}} = \frac{3}{5}$ ve
 
 ## Kareköklü ifadeler
 
-Bazı kareköklerin değeri, $\sqrt{49} = 7$ gibi, bir doğal sayı ya da bir kesirdir. Çoğu öyle değildir. @fig:surd-opening içindeki küçük karelerin kenarı olan $\sqrt{2}$ bir kesir değildir (aşağıdaki @thm:surd-root2). Ondalık basamakları $1.41421356\ldots$ tekrar eden bir blok olmadan sonsuza kadar sürer. Bu tür köklerin bir adı vardır.
+Bazı kareköklerin değeri, $\sqrt{49} = 7$ gibi, bir doğal sayı ya da bir kesirdir. Çoğu öyle değildir. @fig:surd-opening içindeki küçük karelerin kenarı olan $\sqrt{2}$ bir kesir değildir (aşağıdaki @thm:surd-root2). Ondalık basamakları $1.41421356\ldots$ tekrar eden bir blok olmadan sonsuza kadar sürer. Şimdi bu ifadelere birer ad verelim.
 
 ::: definition def:surd-surd (Kareköklü ifade)
-Kendisi rasyonel sayı olmayan, $a \ge 0$ rasyonel sayısının $\sqrt{a}$ karekökü bir **kareköklü ifade**dir. Daha geniş anlamda, bu tür köklerle rasyonel sayılardan oluşan $3\sqrt{2}$ ya da $1 + \sqrt{5}$ gibi ifadelere de kareköklü ifade deriz.
+İçinde karekök bulunan $\sqrt{16}$, $3\sqrt{2}$ ya da $1 + \sqrt{5}$ gibi ifadelere **kareköklü ifade** denir. $a \ge 0$ rasyonel sayısının $\sqrt{a}$ karekökü rasyonel değilse $\sqrt{a}$'ya irrasyonel karekök deriz.
 :::
 
-Böylece $\sqrt{2}$, $\sqrt{3}$, $\sqrt{50}$ ve $\sqrt{\frac{1}{2}}$ kareköklü ifadelerdir. İngilizcede İngiliz kitapları “surd” (kareköklü ifade), Amerikan kitapları ise çoğu zaman “radical” (köklü ifade) der. $\sqrt{\phantom{a}}$ işaretine kök işareti, altındaki sayıya kök içi denir.
+Böylece $\sqrt{2}$, $\sqrt{3}$, $\sqrt{50}$ ve $\sqrt{\frac{1}{2}}$ irrasyonel kareköklerdir. $\sqrt{\phantom{a}}$ işaretine kök işareti, altındaki sayıya kök içi denir.
 
 ::: example ex:surd-not-surd
-$\sqrt{16} = 4$, $\sqrt{\frac{4}{9}} = \frac{2}{3}$ ve $\sqrt{1.44} = 1.2$ kökleri kareköklü ifade değildir, çünkü değerleri rasyoneldir. $\sqrt{-3}$ ifadesi de kareköklü ifade değildir: sayılarımız arasında bir anlamı yoktur.
+$\sqrt{16} = 4$, $\sqrt{\frac{4}{9}} = \frac{2}{3}$ ve $\sqrt{1.44} = 1.2$ de kareköklü ifadelerdir ama irrasyonel değildir, çünkü değerleri rasyoneldir. $\sqrt{-3}$ ifadesinin ise sayılarımız arasında bir anlamı yoktur.
 :::
 
-$\sqrt{2}$'nin bir kesir olmadığını nasıl biliriz? İspatı S12, Bölüm 8 verir. Burada yineliyoruz, çünkü aynı fikir birçok başka kökün de kareköklü ifade olduğunu gösterir.
+$\sqrt{2}$'nin bir kesir olmadığını nasıl biliriz? İspatı S12, Bölüm 8 verir. Burada yineliyoruz, çünkü aynı fikir başka birçok kökün de irrasyonel olduğunu gösterir.
 
 ::: theorem thm:surd-root2 ($\sqrt{2}$ bir kesir değildir)
 $p$ ve $q \ge 1$ doğal sayıları için $\left(\frac{p}{q}\right)^2 = 2$ olacak şekilde bir $\frac{p}{q}$ kesri yoktur.
@@ -38,17 +38,17 @@ $p$ ve $q \ge 1$ doğal sayıları için $\left(\frac{p}{q}\right)^2 = 2$ olacak
 Böyle bir kesir olduğunu varsayalım. Ortak çarpanları sadeleştirebiliriz, bu yüzden $\frac{p}{q}$ kesrinin en sade biçimde olduğunu varsayabiliriz: $p$ ve $q$'nun 1'den büyük ortak böleni yoktur. $\frac{p^2}{q^2} = 2$ eşitliğinden $p^2 = 2q^2$ buluruz. Yani $p^2$ çifttir. O zaman $p$ de çifttir, çünkü tek sayının karesi tek sayıdır: $(2k + 1)^2 = 4k^2 + 4k + 1$. $p = 2m$ yazalım. O zaman $4m^2 = 2q^2$ olur, yani $q^2 = 2m^2$ ve $q^2$ çifttir. Aynı gerekçeyle $q$ de çifttir. Şimdi $p$ ve $q$'nun ortak çarpanı 2'dir ve bu, en sade biçimdeki bir kesir için yanlıştır. Demek ki böyle bir kesir olamaz.
 :::
 
-Aynı ispat, 2 yerine 3 alınarak, $\sqrt{3}$'ün kareköklü ifade olduğunu gösterir (@exr:surd-root3). Genel olarak @exr:surd-whole-or-surd, bir $n$ doğal sayısı için $\sqrt{n}$ kökünün ya bir doğal sayı ya da bir kareköklü ifade olduğunu gösterir. Hiçbir zaman $\frac{7}{2}$ gibi bir kesir olmaz.
+Aynı ispat, 2 yerine 3 alınarak, $\sqrt{3}$'ün irrasyonel olduğunu gösterir (@exr:surd-root3). Genel olarak @exr:surd-whole-or-surd, bir $n$ doğal sayısı için $\sqrt{n}$ kökünün ya bir doğal sayı ya da irrasyonel olduğunu gösterir. Hiçbir zaman $\frac{7}{2}$ gibi bir kesir olmaz.
 
 ## Köklerden bir sarmal
 
-Pisagor bağıntısı (S12, Bölüm 9), her $\sqrt{n}$ kökünü bir uzunluk olarak çizmenin bir yolunu verir. İki kenarı 1 uzunluğunda olan bir dik üçgenle başlayın. Uzun kenarı $\sqrt{1 + 1} = \sqrt{2}$ olur. Bu kenarın üzerine, diğer kısa kenarı 1 olan ikinci bir dik üçgen koyun. Uzun kenarı $\sqrt{2 + 1} = \sqrt{3}$ olur. Bu şekilde devam edin (@fig:surd-spiral).
+Pisagor bağıntısı (S12, Bölüm 9), her $\sqrt{n}$ kökünü bir uzunluk olarak çizmenin bir yolunu verir. Dik kenarlarının ikisi de 1 olan bir dik üçgenle başlayın. Hipotenüsü $\sqrt{1 + 1} = \sqrt{2}$ olur. Bu hipotenüsün üzerine, öbür dik kenarı 1 olan ikinci bir dik üçgen koyun. Hipotenüsü $\sqrt{2 + 1} = \sqrt{3}$ olur. Bu şekilde devam edin (@fig:surd-spiral).
 
 ::: figure fig:surd-spiral {fig=s15-surd-spiral width=0.7}
-Theodoros sarmalı. Her üçgenin bir dik açısı ve uzunluğu 1 olan bir dış kenarı vardır. Merkezden çıkan uzun kenarların uzunlukları $\sqrt{2}, \sqrt{3}, \sqrt{4} = 2, \sqrt{5}, \ldots, \sqrt{17}$'dir. Bir üçgen daha ilk üçgenin üzerine biner.
+Theodoros sarmalı. Her üçgenin bir dik açısı ve uzunluğu 1 olan bir dış kenarı vardır. Merkezden çıkan hipotenüslerin uzunlukları $\sqrt{2}, \sqrt{3}, \sqrt{4} = 2, \sqrt{5}, \ldots, \sqrt{17}$'dir. Bir üçgen daha ilk üçgenin üzerine biner.
 :::
 
-Her adımda uzun kenarın karesi $1^2 = 1$ kadar artar. Böylece $n - 1$ üçgenden sonra uzun kenar $\sqrt{n}$ olur. Yunan matematikçi Theodoros, $\sqrt{3}, \sqrt{5}, \ldots, \sqrt{17}$ sayılarının kesir olmadığını gösterdi ve sarmal onun adını taşır (notlara bakın).
+Her adımda hipotenüsün karesi $1^2 = 1$ kadar artar. Böylece $n - 1$ üçgenden sonra hipotenüs $\sqrt{n}$ olur. Yunan matematikçi Theodoros, $\sqrt{3}, \sqrt{5}, \ldots, \sqrt{17}$ sayılarının kesir olmadığını gösterdi ve sarmal onun adını taşır (notlara bakın).
 
 ## Bir karenin kökü
 
@@ -69,7 +69,7 @@ $y = \sqrt{x^2}$ grafiği, $y = |x|$ grafiğidir: köşesi orijinde olan bir V. 
 :::
 
 ::: pitfall pit:surd-sqrt-square ($\sqrt{a^2}$ her zaman $a$ mıdır?)
-Hayır. Yalnızca $a \ge 0$ olduğunda $a$'dır. $a = -3$ için $\sqrt{(-3)^2} = \sqrt{9} = 3 = -a$ buluruz. Yani “kök kareyi geri alır” yalnızca 0 ya da pozitif sayılar için doğrudur. Öbür sıra güvenlidir: her $a \ge 0$ için $\left(\sqrt{a}\right)^2 = a$.
+Hayır. Yalnızca $a \ge 0$ olduğunda $a$'dır. $a = -3$ için $\sqrt{(-3)^2} = \sqrt{9} = 3 = -a$ buluruz. Yani “karekök, kare almanın ters işlemidir” sözü yalnızca 0 ya da pozitif sayılar için doğrudur. Öbür sıra güvenlidir: her $a \ge 0$ için $\left(\sqrt{a}\right)^2 = a$.
 :::
 
 ::: example ex:surd-root-square
@@ -106,7 +106,7 @@ $3\sqrt{5}$ ile $5\sqrt{2}$ sayılarından hangisi daha büyüktür? İkisi de p
 
 ::: check chk:surd-roots
 1. $\sqrt{121}$, $\sqrt{\frac{16}{49}}$, $\sqrt{0.09}$ ve $\sqrt{(-11)^2}$ değerlerini bulun.
-2. Bunlardan hangileri kareköklü ifadedir: $\sqrt{8}$, $\sqrt{\frac{25}{4}}$, $\sqrt{0.4}$, $\sqrt{0.04}$?
+2. Bunlardan hangileri irrasyoneldir: $\sqrt{8}$, $\sqrt{\frac{25}{4}}$, $\sqrt{0.4}$, $\sqrt{0.04}$?
 3. $\sqrt{90}$ hangi iki doğal sayı arasındadır?
 4. $2\sqrt{7}$ ile $3\sqrt{3}$ sayılarından hangisi daha büyüktür?
 :::

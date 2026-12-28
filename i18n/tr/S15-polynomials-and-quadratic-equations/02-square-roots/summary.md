@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 1. $a \ge 0$ için $\sqrt{a}$ karekökü, 0 ya da pozitif olan ve karesi $a$ olan sayıdır. Her $a$ sayısı için $\sqrt{a^2} = |a|$.
-2. Kareköklü ifade, rasyonel bir sayının rasyonel olmayan köküdür, örneğin $\sqrt{2}$. Bir $n$ doğal sayısı için $\sqrt{n}$ kökü ya bir doğal sayıdır ya da bir kareköklü ifadedir.
+2. Kareköklü ifade, içinde karekök bulunan bir ifadedir. Rasyonel bir sayının karekökü irrasyonel olabilir, örneğin $\sqrt{2}$. Bir $n$ doğal sayısı için $\sqrt{n}$ kökü ya bir doğal sayıdır ya da irrasyoneldir.
 3. $0 \le a < b$ ise $\sqrt{a} < \sqrt{b}$ olur. İki pozitif sayıyı karşılaştırmak için karelerini karşılaştırabiliriz.
 4. 0 ya da pozitif olan ve kareleri eşit olan iki sayı eşittir. Buradan, $a, b \ge 0$ için $\sqrt{a}\sqrt{b} = \sqrt{ab}$ ve $a \ge 0$, $b > 0$ için $\frac{\sqrt{a}}{\sqrt{b}} = \sqrt{\frac{a}{b}}$ bulunur.
 5. En sade kök biçimindeki $k\sqrt{n}$ ifadesinde $n$ doğal sayısının 1'den büyük bir kare çarpanı yoktur. Benzer kareköklü ifadelerde $n$ aynıdır ve bunları benzer terimler gibi toplarız.

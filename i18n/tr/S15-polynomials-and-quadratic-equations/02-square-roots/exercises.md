@@ -13,7 +13,7 @@ Hesaplayın ya da ifadenin anlamı olmadığını söyleyin.
 :::
 
 ::: exercise exr:surd-which {level=1}
-Bu sayılardan hangileri kareköklü ifadedir? Her biri için bir gerekçe verin.
+Bu sayılardan hangileri irrasyoneldir? Her biri için bir gerekçe verin.
 
 (a) $\sqrt{20}$ (b) $\sqrt{400}$ (c) $\sqrt{\dfrac{1}{9}}$ (d) $\sqrt{\dfrac{2}{9}}$ (e) $\sqrt{2.25}$ (f) $\sqrt{0.9}$
 :::
@@ -73,11 +73,11 @@ Her çifti bir gerekçeyle sıraya koyun. Hesap makinesi kullanmayın.
 :::
 
 ::: exercise exr:surd-geometry {level=2}
-Her cevabı en sade kök biçimiyle ve iki ondalık basamaklı bir ondalık sayı olarak verin.
+Her cevabı en sade kök biçimiyle ve iki basamaklı ondalık gösterimle verin.
 
 (a) Bir dikdörtgenin eni 4 cm, boyu 8 cm. Köşegeni kaç cm uzunluğundadır?
 
-(b) Bir küpün ayrıtları 2 cm. Bir yüzün köşegeni kaç cm uzunluğundadır? Küpün bir köşesinden, içinden geçerek karşı köşesine olan köşegen kaç cm uzunluğundadır?
+(b) Bir küpün ayrıtları 2 cm. Bir yüzün köşegeni kaç cm uzunluğundadır? Küpün cisim köşegeni kaç cm uzunluğundadır?
 
 (c) Bir dairenin alanı $50\pi$ cm². Yarıçapını bulun.
 :::
@@ -137,11 +137,11 @@ $(x - k)^2 = k$ denkleminin hangi $k$ sayıları için iki çözümü, bir çöz
 ::: exercise exr:surd-theodorus {level=4 source=heath1921v1}
 Bu alıştırma Theodoros sarmalı (@fig:surd-spiral) ile ilgilidir.
 
-(a) Sarmalın $k$. üçgeninin uzun kenarının $\sqrt{k + 1}$ olduğunu ispatlayın.
+(a) Sarmalın $k$. üçgeninin hipotenüsünün $\sqrt{k + 1}$ olduğunu ispatlayın.
 
-(b) Sarmalı kâğıda cetvel ve gönyeyle, birim olarak 2 cm alarak çizin. Yeni bir üçgen ilk üçgenin üzerine binmeden önce merkezin çevresine kaç üçgenin sığdığını sayın. Sığan son üçgenin uzun kenarı hangi sayının köküdür?
+(b) Sarmalı kâğıda cetvel ve gönyeyle, birim olarak 2 cm alarak çizin. Yeni bir üçgen ilk üçgenin üzerine binmeden önce merkezin çevresine kaç üçgenin sığdığını sayın. Sığan son üçgenin hipotenüsü hangi sayının köküdür?
 
-(c) Platon, Theodoros'un $\sqrt{3}, \sqrt{5}, \ldots, \sqrt{17}$ köklerinin kareköklü ifade olduğunu ispatlayıp durduğunu söyler. (b) şıkkındaki cevabınızla karşılaştırın ve @exr:surd-whole-or-surd yöntemiyle $\sqrt{17}$ sayısının bir kesir olmadığını ispatlayın.
+(c) Platon, Theodoros'un $\sqrt{3}, \sqrt{5}, \ldots, \sqrt{17}$ köklerinin irrasyonel olduğunu ispatlayıp durduğunu söyler. (b) şıkkındaki cevabınızla karşılaştırın ve @exr:surd-whole-or-surd yöntemiyle $\sqrt{17}$ sayısının bir kesir olmadığını ispatlayın.
 :::
 
 ## Konuşalım
@@ -149,4 +149,4 @@ Bu alıştırma Theodoros sarmalı (@fig:surd-spiral) ile ilgilidir.
 1. Bir arkadaşınız şöyle diyor: “$\sqrt{9}$ sayısı $\pm 3$'tür, çünkü $(-3)^2 = 9$ da olur.” $\sqrt{9}$ sayısı ile $x^2 = 9$ denkleminin çözümleri arasındaki farkı arkadaşınıza kendi sözlerinizle açıklayın.
 2. $\sqrt{ab} = \sqrt{a}\sqrt{b}$ kuralı doğru, $\sqrt{a + b} = \sqrt{a} + \sqrt{b}$ kuralı yanlıştır. Cebirin başka hangi kuralları çarpımlar için işler ama toplamlar için işlemez? Bölüm 1'e geri dönüp bakın.
 3. Hesap makineleri varken kitaplar neden paydanın rasyonel yapılmasını ister? Hâlâ geçerli olan bir neden bulun; örneğin $\frac{1}{\sqrt{2}}$ ile $\frac{\sqrt{2}}{2}$'yi karşılaştırın ya da $\frac{1}{\sqrt{3}} + \frac{\sqrt{3}}{3}$ toplamını yapın.
-4. Proje: 5'e 5 noktalık bir ızgaranın iki noktası arasındaki bütün doğru parçalarının uzunluklarını bulun. Hangi uzunluklar doğal sayıdır, hangileri kareköklü ifadedir? Her kareköklü ifadeyi en sade biçimiyle yazın ve benzer kareköklü ifadeleri gruplayın.
+4. Proje: 5 × 5 noktalık bir ızgaranın iki noktası arasındaki bütün doğru parçalarının uzunluklarını bulun. Hangi uzunluklar doğal sayıdır, hangileri irrasyoneldir? Her irrasyonel uzunluğu en sade kök biçimiyle yazın ve benzer kareköklü ifadeleri gruplayın.

@@ -22,7 +22,7 @@ Simon Stevin 1585'te ondalık kesirleri önerdi. Ondalık gösterimler sayı do�
 
 ## Buradan nereye
 
-Bölüm 9 Pisagor bağıntısını ispatlar. Bu bağıntı her dikdörtgenin köşegenini verir ve bu uzunlukların birçoğu irrasyoneldir. Bölüm 10 koordinat düzlemindeki noktalar arasındaki uzaklıkları bulur ve bunlar çoğu zaman $\sqrt{13}$ gibi köklerdir. S15'te aynı ispat birçok kökün kareköklü ifade olduğunu gösterir ve kareköklü ifadelerin kuralları @prop:irr-sum sonucunu kullanır. Cebir üzerine sonraki bir kitap, denklemlerin rasyonel kökleri için genel bir test ispatlar. Analiz kitapları gerçek sayıları rasyonel sayılardan kurar ve sayı doğrusunun boşluk içermediğini ispatlar.
+Bölüm 9 Pisagor bağıntısını ispatlar. Bu bağıntı her dikdörtgenin köşegenini verir ve bu uzunlukların birçoğu irrasyoneldir. Bölüm 10 koordinat düzlemindeki noktalar arasındaki uzaklıkları bulur ve bunlar çoğu zaman $\sqrt{13}$ gibi köklerdir. S15'te aynı ispat birçok kökün irrasyonel olduğunu gösterir ve kareköklü ifadelerin kuralları @prop:irr-sum sonucunu kullanır. Cebir üzerine sonraki bir kitap, denklemlerin rasyonel kökleri için genel bir test ispatlar. Analiz kitapları gerçek sayıları rasyonel sayılardan kurar ve sayı doğrusunun boşluk içermediğini ispatlar.
 
 Lean kütüphanesi Mathlib'de bir $x$ gerçek sayısı, bir rasyonel sayının görüntüsü olmadığında `Irrational x` olur. `irrational_sqrt_two` teoremi @thm:irr-root-two sonucudur ve `irrational_sqrt_natCast_iff`, @thm:irr-whole-root sonucundaki gibi, $\sqrt{n}$ sayısının ancak ve ancak $n$ tam kare olmadığında irrasyonel olduğunu söyler [@mathlib2026].
 

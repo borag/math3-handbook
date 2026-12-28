@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir aile alanı 50 m² olan kare bir bahçe istiyor. Her kenar kaç metre olur? $s$ kenarı $s^2 = 50$ eşitliğini sağlamalıdır. $7^2 = 49$ olduğu için kenar 7 m'den biraz uzundur. Hesap makinesi 7.0710678 diyor ama bu da kesin değildir: $7.0710678^2 = 49.99999986\ldots$. Kenarın kesin değeri 50'nin kareköküdür ve $\sqrt{50}$ diye yazılır.
+Bir aile alanı 50 m² olan kare bir bahçe istiyor. Her kenar kaç metre olur? $s$ kenarı $s^2 = 50$ eşitliğini sağlamalıdır. $7^2 = 49$ olduğu için kenar 7 m'den biraz uzundur. Hesap makinesi 7.0710678 diyor ama bu da tam değer değildir: $7.0710678^2 = 49.99999983\ldots$. Kenarın tam değeri 50'nin kareköküdür ve $\sqrt{50}$ diye yazılır.
 
 Bu kenarı görmenin ikinci bir yolu var. Kareyi, @fig:surd-opening içindeki gibi, köşeleri kenarı 1 m olan karelerden oluşan bir ızgaranın dört noktasında olacak biçimde çizin. (b) kısmındaki eğik kare, 5 satırda 5'er tane olmak üzere 25 küçük eğik kareden oluşur. Her küçük kare dört yarım ızgara karesinden oluşur, bu yüzden alanı 2 m²'dir. Kenarı, bir ızgara karesinin köşegenidir ve uzunluğu $\sqrt{1^2 + 1^2} = \sqrt{2}$ m'dir. O hâlde bahçenin kenarı 5 küçük kenardır: $\sqrt{50} = 5\sqrt{2}$.
 
@@ -17,7 +17,7 @@ Bu kenarı görmenin ikinci bir yolu var. Kareyi, @fig:surd-opening içindeki gi
 $\sqrt{50}$ ve $5\sqrt{2}$ cevapları aynı sayının adıdır. Bu bölüm, bir biçimi öbürüne çeviren kuralları verir. Bu kuralları kökleri sadeleştirmek, toplamak, çarpmak ve bir kesrin paydasından kurtarmak için kullanırız. Sonunda $x^2 = c$ denklemini çözeriz. Bu, kitabın ilk ikinci dereceden denklemidir ve Bölüm 6-8 onun üzerine kurulur.
 
 ::: note {for=teachers}
-Öğrenciler $\sqrt{a}$ ifadesiyle S12, Bölüm 7'de, $\sqrt{2}$ sayısının kesir olmadığının ispatıyla S12, Bölüm 8'de tanıştı. Burada ikisini de hatırlatır, sonra köklerin çarpımı ve bölümü için kuralları tek bir olgudan ispatlarız: karesi aynı olan, 0 ya da pozitif iki sayı eşittir (@lem:surd-unique). Bölüm her kuralda $a \ge 0$ koşulunda ısrar eder, çünkü olağan hatalar kuralların kapsamı dışında kullanılmasından gelir: negatif $a$ için $\sqrt{a^2} = a$ (@pit:surd-sqrt-square), $\sqrt{a} + \sqrt{b} = \sqrt{a + b}$ (@pit:surd-sum) ve $\sqrt{9} = \pm 3$ (@pit:surd-plus-minus). Son kısım Bölüm 6-8'e hazırlık yapar: $x^2 = c$ denkleminin iki, bir ya da hiç çözümü vardır (@prop:surd-square-equation).
+Öğrenciler $\sqrt{a}$ ifadesiyle S12, Bölüm 7'de, $\sqrt{2}$ sayısının kesir olmadığının ispatıyla S12, Bölüm 8'de tanıştı. Burada ikisini de hatırlatır, sonra köklerin çarpımı ve bölümü için kuralları tek bir sonuçtan ispatlarız: karesi aynı olan, 0 ya da pozitif iki sayı eşittir (@lem:surd-unique). Bölüm her kuralda $a \ge 0$ koşulunda ısrar eder, çünkü sık yapılan hatalar kuralların kapsamı dışında kullanılmasından gelir: negatif $a$ için $\sqrt{a^2} = a$ (@pit:surd-sqrt-square), $\sqrt{a} + \sqrt{b} = \sqrt{a + b}$ (@pit:surd-sum) ve $\sqrt{9} = \pm 3$ (@pit:surd-plus-minus). Son kısım Bölüm 6-8'e hazırlık yapar: $x^2 = c$ denkleminin iki, bir ya da hiç çözümü vardır (@prop:surd-square-equation).
 :::
 
 ## Hedefler

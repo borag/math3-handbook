@@ -95,7 +95,7 @@ Bir karenin köşegeni 10 cm'dir. Kenarı kaç cm'dir? Kenar $s$ cm olsun ve $s 
 :::
 
 ::: example ex:surd-triangle-height
-Bir eşkenar üçgenin kenarları 6 cm'dir. Yüksekliği onu, uzun kenarı 6 ve bir kısa kenarı 3 olan iki dik üçgene böler. $h > 0$ yüksekliği için $h^2 + 3^2 = 6^2$ olur, yani $h^2 = 27$ ve $h = \sqrt{27} = 3\sqrt{3} \approx 5.20$ cm. Üçgenin alanı $\frac{1}{2} \cdot 6 \cdot 3\sqrt{3} = 9\sqrt{3} \approx 15.6$ cm²'dir.
+Bir eşkenar üçgenin kenarları 6 cm'dir. Yüksekliği onu, hipotenüsü 6 ve bir dik kenarı 3 olan iki dik üçgene böler. $h > 0$ yüksekliği için $h^2 + 3^2 = 6^2$ olur, yani $h^2 = 27$ ve $h = \sqrt{27} = 3\sqrt{3} \approx 5.20$ cm. Üçgenin alanı $\frac{1}{2} \cdot 6 \cdot 3\sqrt{3} = 9\sqrt{3} \approx 15.6$ cm²'dir.
 :::
 
 @fig:surd-line, bu bölümdeki bazı kareköklü ifadeleri ilk ondalık basamaklarıyla sayı doğrusuna yerleştiriyor.

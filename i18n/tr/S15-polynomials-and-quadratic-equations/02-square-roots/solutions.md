@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:surd-roots
 1. $\sqrt{121} = 11$, $\sqrt{\frac{16}{49}} = \frac{4}{7}$, $\sqrt{0.09} = 0.3$ ve $\sqrt{(-11)^2} = |-11| = 11$.
-2. $\sqrt{8}$ bir kareköklü ifadedir, çünkü 8 tam kare olmayan bir doğal sayıdır. $\sqrt{\frac{25}{4}} = \frac{5}{2}$ kareköklü ifade değildir. $\sqrt{0.4} = \sqrt{\frac{2}{5}}$ bir kareköklü ifadedir. $\sqrt{0.04} = 0.2$ kareköklü ifade değildir.
+2. $\sqrt{8}$ irrasyoneldir, çünkü 8 tam kare olmayan bir doğal sayıdır. $\sqrt{\frac{25}{4}} = \frac{5}{2}$ rasyoneldir. $\sqrt{0.4} = \sqrt{\frac{2}{5}}$ irrasyoneldir. $\sqrt{0.04} = 0.2$ rasyoneldir.
 3. $81 < 90 < 100$ olduğundan @prop:surd-increasing uyarınca $9 < \sqrt{90} < 10$ olur.
 4. $\left(2\sqrt{7}\right)^2 = 28$ ve $\left(3\sqrt{3}\right)^2 = 27$. İki sayı da pozitiftir, bu yüzden $2\sqrt{7}$ daha büyüktür.
 :::
@@ -49,7 +49,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:surd-which
-(a) Kareköklü ifade: 20 tam kare olmayan bir doğal sayıdır ve @exr:surd-whole-or-surd uygulanır. (b) Kareköklü ifade değil: $\sqrt{400} = 20$. (c) Kareköklü ifade değil: $\frac{1}{3}$. (d) Kareköklü ifade: $\sqrt{\frac{2}{9}} = \frac{\sqrt{2}}{3}$ ve bu bir $r$ kesri olsaydı $\sqrt{2} = 3r$ de bir kesir olurdu. (e) Kareköklü ifade değil: $\sqrt{2.25} = 1.5$. (f) Kareköklü ifade: $\sqrt{0.9} = \frac{3}{\sqrt{10}}$ ve $\sqrt{10}$ bir kareköklü ifadedir, bu yüzden (d) şıkkındaki gibi bölüm bir kesir değildir.
+(a) İrrasyonel: 20 tam kare olmayan bir doğal sayıdır ve @exr:surd-whole-or-surd uygulanır. (b) Rasyonel: $\sqrt{400} = 20$. (c) Rasyonel: $\frac{1}{3}$. (d) İrrasyonel: $\sqrt{\frac{2}{9}} = \frac{\sqrt{2}}{3}$ ve bu bir $r$ kesri olsaydı $\sqrt{2} = 3r$ de bir kesir olurdu. (e) Rasyonel: $\sqrt{2.25} = 1.5$. (f) İrrasyonel: $\sqrt{0.9} = \frac{3}{\sqrt{10}}$ ve $\sqrt{10}$ irrasyoneldir, bu yüzden (d) şıkkındaki gibi bölüm bir kesir değildir.
 :::
 
 ::: solution exr:surd-simplify
@@ -113,7 +113,7 @@ reviewed_by: ""
 ::: solution exr:surd-geometry
 (a) $\sqrt{16 + 64} = \sqrt{80} = 4\sqrt{5} \approx 8.94$ cm.
 
-(b) Yüz köşegeni $\sqrt{4 + 4} = 2\sqrt{2} \approx 2.83$ cm'dir. İçten geçen köşegen, dik kenarları 2 ve $2\sqrt{2}$ olan bir dik üçgenin hipotenüsüdür, bu yüzden $\sqrt{4 + 8} = 2\sqrt{3} \approx 3.46$ cm'dir.
+(b) Yüz köşegeni $\sqrt{4 + 4} = 2\sqrt{2} \approx 2.83$ cm'dir. Cisim köşegeni, dik kenarları 2 ve $2\sqrt{2}$ olan bir dik üçgenin hipotenüsüdür, bu yüzden $\sqrt{4 + 8} = 2\sqrt{3} \approx 3.46$ cm'dir.
 
 (c) $\pi r^2 = 50\pi$ olduğundan $r^2 = 50$ ve $r = 5\sqrt{2} \approx 7.07$ cm.
 :::
@@ -151,7 +151,7 @@ $q \ge 2$ olmak üzere $\sqrt{n} = \frac{p}{q}$ olduğunu en sade biçimde varsa
 ::: solution exr:surd-sum-not-one
 (a) $2 + 2\sqrt{2}\sqrt{3} + 3 = 5 + 2\sqrt{6}$.
 
-(b) $\sqrt{2} + \sqrt{3} = r$ ve $r$ rasyonel ise $r^2 = 5 + 2\sqrt{6}$ olur, yani $\sqrt{6} = \frac{r^2 - 5}{2}$ rasyoneldir. Ama $4 < 6 < 9$ olduğundan 6 tam kare değildir ve @exr:surd-whole-or-surd uyarınca $\sqrt{6}$ bir kareköklü ifadedir. Bu bir çelişkidir.
+(b) $\sqrt{2} + \sqrt{3} = r$ ve $r$ rasyonel ise $r^2 = 5 + 2\sqrt{6}$ olur, yani $\sqrt{6} = \frac{r^2 - 5}{2}$ rasyoneldir. Ama $4 < 6 < 9$ olduğundan 6 tam kare değildir ve @exr:surd-whole-or-surd uyarınca $\sqrt{6}$ irrasyoneldir. Bu bir çelişkidir.
 
 (c) $\sqrt{2} + \sqrt{3} = k\sqrt{n}$ ise karesini almak $5 + 2\sqrt{6} = k^2 n$ verir, bu da rasyonel bir sayıdır. (b) şıkkındaki gibi $\sqrt{6}$ rasyonel olurdu, bu yanlıştır.
 :::

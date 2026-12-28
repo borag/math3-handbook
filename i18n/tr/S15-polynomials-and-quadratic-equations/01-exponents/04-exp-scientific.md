@@ -12,7 +12,7 @@ Dünya'dan Güneş'e uzaklık yaklaşık 150 000 000 000 m'dir. Bir alyuvar yakl
 
 @def:exp-power uyarınca, $n \ge 1$ için $10^n$ sayısı 1 ve onu izleyen $n$ tane sıfırdır. @def:exp-zero ve @def:exp-negative uyarınca $10^0 = 1$ ve $10^{-n} = \frac{1}{10^n}$ olur. Bu, $n$ basamaklı bir ondalık gösterimdir: $10^{-1} = 0.1$, $10^{-2} = 0.01$ ve $10^{-3} = 0.001$. Yani $10^{-n}$ sayısındaki 1 rakamı, ondalık noktadan sonraki $n$. basamaktadır.
 
-Bir ondalık gösterimi $10^n$ ile çarpmak için ondalık noktayı $n$ basamak sağa kaydırın. $10^{-n}$ ile çarpmak, yani $10^n$'e bölmek için noktayı $n$ basamak sola kaydırın. Örneğin $3.7 \times 10^4 = 37\,000$ ve $3.7 \times 10^{-4} = 0.000\,37$.
+Bir ondalık gösterimi $10^n$ ile çarpmak için ondalık noktayı $n$ basamak sağa kaydırın. $10^{-n}$ ile çarpmak, yani $10^n$'ye bölmek için noktayı $n$ basamak sola kaydırın. Örneğin $3.7 \times 10^4 = 37\,000$ ve $3.7 \times 10^{-4} = 0.000\,37$.
 
 @fig:exp-scale, bir molekülün boyutundan Güneş'e olan uzaklığa kadar uzunlukları tek bir doğru üzerinde gösteriyor. Doğru üzerindeki her adım uzunluğu 100 ile çarpar.
 
@@ -86,7 +86,7 @@ Bir hesap makinesi de büyük sayıları ve 0'a yakın küçük sayıları bilim
 
 ## Yuvarlama
 
-Ölçülen sayılar kesin değildir. Güneş'e uzaklığı $1.5 \times 10^{11}$ m diye yazdığımızda, uzaklığın $140\,000\,000\,000$ m ya da $160\,000\,000\,000$ m değerinden çok $150\,000\,000\,000$ m değerine yakın olduğunu söyleriz. $a$'nın rakamları güvendiğimiz rakamlardır. Ölçülen sayıların çarpımında, en az kesin olan çarpanın sahip olduğu kadar rakam tutun ve sonda yuvarlayın. @ex:exp-sci-cells içinde iki çarpan da iki ya da bir rakamlıdır, bu yüzden $1.75 \times 10^8$ m cevabını yaklaşık $2 \times 10^8$ m diye vermek daha iyidir.
+Ölçülen sayılar yaklaşık değerlerdir. Güneş'e uzaklığı $1.5 \times 10^{11}$ m diye yazdığımızda, uzaklığın $140\,000\,000\,000$ m ya da $160\,000\,000\,000$ m değerinden çok $150\,000\,000\,000$ m değerine yakın olduğunu söyleriz. $a$'nın rakamları güvendiğimiz rakamlardır. Ölçülen sayıların çarpımında, en az rakamla verilen çarpan kadar rakam bırakın ve sonda yuvarlayın. @ex:exp-sci-cells içinde çarpanlardan biri iki, öbürü bir rakamla verilmiştir, bu yüzden $1.75 \times 10^8$ m cevabını yaklaşık $2 \times 10^8$ m diye vermek daha iyidir.
 
 ::: check chk:exp-scientific
 1. Bilimsel gösterimle yazın: $93\,000\,000$, $0.000\,48$ ve $602$.

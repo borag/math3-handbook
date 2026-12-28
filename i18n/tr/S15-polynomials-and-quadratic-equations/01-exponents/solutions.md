@@ -26,7 +26,7 @@ reviewed_by: ""
 1. $7^0 = 1$, $3^{-2} = \frac{1}{9}$, $(-2)^{-3} = \frac{1}{-8} = -\frac{1}{8}$ ve $\left(\frac{1}{5}\right)^{-2} = 5^2 = 25$.
 2. $a^{-4} b^2 = \frac{b^2}{a^4}$ ve $\frac{1}{c^{-3}} = c^3$.
 3. $x^{-2 + 7 - 3} = x^2$.
-4. @def:exp-power yalnızca $n \ge 1$ üsleri için geçerlidir, bu yüzden $2^0$ hakkında bir şey söylemez. $2^0$'ın anlamını biz seçeriz ve çarpım kuralını koruyan tek seçim 1'dir: $2^1 \cdot 2^0 = 2^1$ eşitliğinden $2^0 = 1$ buluruz. Yarıya bölme örüntüsü $8, 4, 2$ de 0 ile değil, 1 ile sürer.
+4. @def:exp-power yalnızca $n \ge 1$ üsleri için geçerlidir, bu yüzden $2^0$ hakkında bir şey söylemez. $2^0$'ın anlamını biz seçeriz ve çarpım kuralını koruyan tek seçim 1'dir: $2^1 \cdot 2^0 = 2^1$ eşitliğinden $2^0 = 1$ buluruz. 2'ye bölme örüntüsü $8, 4, 2$ de 0 ile değil, 1 ile sürer.
 :::
 
 ::: answer chk:exp-scientific

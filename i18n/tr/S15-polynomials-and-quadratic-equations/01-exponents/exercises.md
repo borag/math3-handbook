@@ -133,7 +133,7 @@ Bir öğrenci başka bir anlam öneriyor: $2^{-1} = -2$, $2^{-2} = -4$ ve genel 
 :::
 
 ::: exercise exr:exp-sand-reckoner {level=4 source=heath1921v1}
-Arşimet Kum Sayıcı adlı yapıtında, Yunanlıların düşündüğü biçimiyle evrenin kaç kum tanesiyle dolacağını tahmin etti ve $10^{63}$'ten küçük bir sayı buldu. Aynı anlayışla modern bir tahmin yapın. Bir kum tanesini ayrıtı 0.5 mm olan bir küp alın. “Evreni” ayrıtı $3 \times 10^{13}$ m olan bir küp alın; bu, Neptün'ün yörüngesinden biraz büyüktür.
+Arşimet Kum Sayıcı adlı yapıtında, Yunanlıların düşündüğü biçimiyle evrenin kaç kum tanesiyle dolacağını tahmin etti ve $10^{63}$'ten küçük bir sayı buldu. Aynı anlayışla modern bir tahmin yapın. Bir kum tanesini ayrıtı 0.5 mm olan bir küp alın. “Evreni” ayrıtı $3 \times 10^{13}$ m olan bir küp alın; bu, Neptün'ün yörüngesinin çapının yaklaşık üç katıdır.
 
 (a) Ayrıtı 1 m olan bir küpü kaç tane doldurur? Cevabı bilimsel gösterimle yazın.
 

@@ -1,5 +1,5 @@
 ---
-title: Köklerin çarpımı ve bölümü
+title: Kareköklerin çarpımı ve bölümü
 source: content/S15-polynomials-and-quadratic-equations/02-square-roots/02-surd-rules.md
 source_hash: "590b59f6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -8,7 +8,7 @@ reviewed_by: ""
 
 $\sqrt{4} \cdot \sqrt{9}$ ve $\sqrt{4 \cdot 9}$ değerlerini hesaplayın. Birincisi $2 \cdot 3 = 6$, ikincisi $\sqrt{36} = 6$ olur. İkisi eşittir. $\sqrt{2} \cdot \sqrt{8}$ işlemini bir hesap makinesiyle deneyin: makine $1.41421\ldots \times 2.82842\ldots = 4.0000\ldots$ gösterir ve $\sqrt{16} = 4$ olur. Yine eşittirler. Bu kısımda bunun her zaman böyle olduğunu ispatlayacağız ve bölümler için de aynı kuralı vereceğiz.
 
-Bütün ispatlar tek bir olguya dayanır. Negatif olmayan ve kareleri aynı olan iki sayı eşittir.
+Bütün ispatlar tek bir sonuca dayanır. Negatif olmayan ve kareleri aynı olan iki sayı eşittir.
 
 ::: lemma lem:surd-unique (Eşit kareler)
 $x \ge 0$ ve $y \ge 0$ olsun ve $x^2 = y^2$ olsun. O zaman $x = y$ olur.
@@ -18,7 +18,7 @@ $x \ge 0$ ve $y \ge 0$ olsun ve $x^2 = y^2$ olsun. O zaman $x = y$ olur.
 $x < y$ olduğunu varsayalım. O zaman $y > 0$ olur, çünkü $y > x \ge 0$. $x < y$ eşitsizliğinden $x \cdot x \le x \cdot y < y \cdot y$ elde ederiz, yani $x^2 < y^2$. Bu yanlıştır. Aynı biçimde $y < x$ olsaydı $y^2 < x^2$ olurdu ve bu da yanlıştır. Demek ki $x = y$.
 :::
 
-Bu lemma karekökler için bir ölçüt verir. Bir $x$ sayısının $\sqrt{c}$ sayısına eşit olduğunu göstermek için iki şeyi gösteririz: $x \ge 0$ ve $x^2 = c$. O zaman $x$ ile $\sqrt{c}$ ikisi de negatif değildir ve kareleri aynı $c$ sayısıdır, dolayısıyla eşittirler.
+Bu lemma karekökler için bir ölçüt verir. Bir $x$ sayısının $\sqrt{c}$ sayısına eşit olduğunu göstermek için iki şeyi gösteririz: $x \ge 0$ ve $x^2 = c$. O zaman $x$ de $\sqrt{c}$ de negatif değildir ve ikisinin de karesi $c$'dir, dolayısıyla eşittirler.
 
 ## Çarpım kuralı
 
@@ -41,7 +41,7 @@ $a \ge 0$ ve $b \ge 0$ olsun. O zaman $\sqrt{a} \cdot \sqrt{b} = \sqrt{ab}$ olur
 @fig:surd-product, $\sqrt{2} \cdot \sqrt{8} = 4$ örneğini bir alan olarak gösteriyor. Kenarları $\sqrt{2}$ ve $\sqrt{8}$ olan bir dikdörtgen bir ızgara üzerine çizilmiştir. Kenarları köşegendir ve alanı ızgaradan sayılabilir.
 
 ::: figure fig:surd-product {fig=s15-surd-product width=0.85}
-(a) Birim karelerden oluşan bir ızgarada eğik bir dikdörtgen. Bir kenarı 1 sağa ve 1 yukarı gider, bu yüzden uzunluğu $\sqrt{2}$'dir. Öbür kenarı 2 sağa ve 2 aşağı gider, bu yüzden uzunluğu $\sqrt{8}$'dir. (b) Alanı: onu çevreleyen, alanı 9 olan 3'e 3'lük kareden, alanları $\frac{1}{2}, \frac{1}{2}, 2, 2$ olan dört dik üçgen çıkarılır. Böylece alan $9 - 5 = 4$ olur ve $\sqrt{2} \cdot \sqrt{8} = 4 = \sqrt{16}$ bulunur.
+(a) Birim karelerden oluşan bir ızgarada eğik bir dikdörtgen. Bir kenarı 1 birim sağa ve 1 birim yukarı gider, bu yüzden uzunluğu $\sqrt{2}$'dir. Öbür kenarı 2 birim sağa ve 2 birim aşağı gider, bu yüzden uzunluğu $\sqrt{8}$'dir. (b) Alanı: onu çevreleyen, kenarı 3, alanı 9 olan kareden, alanları $\frac{1}{2}, \frac{1}{2}, 2, 2$ olan dört dik üçgen çıkarılır. Böylece alan $9 - 5 = 4$ olur ve $\sqrt{2} \cdot \sqrt{8} = 4 = \sqrt{16}$ bulunur.
 :::
 
 ::: example ex:surd-product

@@ -11,7 +11,7 @@ $\sqrt{8} + \sqrt{18}$, $\sqrt{50}$'ye eşit midir? Hesap makinesi $2.828 + 4.24
 @fig:surd-multiples bu sayıları uzunluk olarak gösteriyor. Bir ızgara karesinin köşegeninin uzunluğu $\sqrt{2}$'dir. 2 kareyi boydan boya geçen bir köşegenin uzunluğu $\sqrt{2^2 + 2^2} = \sqrt{8}$'dir ve 2 küçük köşegenden oluşur. Böylece $\sqrt{8} = 2\sqrt{2}$ eşitliği görülebilir.
 
 ::: figure fig:surd-multiples {fig=s15-surd-multiples width=0.85}
-Bir ızgara üzerindeki köşegenler. Bir karenin köşegeninin uzunluğu $\sqrt{2}$'dir. 2'ye 2'lik karenin köşegeni ortasında bir ızgara noktasından geçer ve bu türden 2 parçadan oluşur, bu yüzden $\sqrt{8} = 2\sqrt{2}$. 3'e 3'lük ve 5'e 5'lik karelerin köşegenleri $\sqrt{18} = 3\sqrt{2}$ ve $\sqrt{50} = 5\sqrt{2}$ eşitliklerini verir.
+Bir ızgara üzerindeki köşegenler. Bir karenin köşegeninin uzunluğu $\sqrt{2}$'dir. Kenarı 2 olan karenin köşegeni ortasında bir ızgara noktasından geçer ve bu türden 2 parçadan oluşur, bu yüzden $\sqrt{8} = 2\sqrt{2}$. Kenarı 3 ve kenarı 5 olan karelerin köşegenleri $\sqrt{18} = 3\sqrt{2}$ ve $\sqrt{50} = 5\sqrt{2}$ eşitliklerini verir.
 :::
 
 ## En sade biçim
@@ -78,7 +78,7 @@ Dağılma özelliği, harflerde olduğu gibi, kareköklü ifadeler içeren topla
 
 \(d) şıkkında kareköklü ifadeler birbirini götürür ve bir doğal sayı kalır. Bir sonraki kısmın fikri budur.
 
-## Köklerin toplamı, toplamın kökü değildir
+## Kareköklerin toplamı, toplamın karekökü değildir
 
 ::: pitfall pit:surd-sum ($\sqrt{a} + \sqrt{b} = \sqrt{a + b}$ midir?)
 Hayır. $a = 9$ ve $b = 16$ için $\sqrt{9} + \sqrt{16} = 3 + 4 = 7$ buluruz, ama $\sqrt{9 + 16} = \sqrt{25} = 5$'tir. $\sqrt{a}\sqrt{b} = \sqrt{ab}$ çarpım kuralı doğrudur, ama toplamlar için böyle bir kural yoktur. Aynı biçimde $\sqrt{x^2 + 9}$, $x + 3$ değildir.
@@ -87,12 +87,12 @@ Hayır. $a = 9$ ve $b = 16$ için $\sqrt{9} + \sqrt{16} = 3 + 4 = 7$ buluruz, am
 $3 + 4 > 5$ örneği, kenarları 3, 4 ve 5 olan bir dik üçgendir. @fig:surd-triangle aynı resmin bütün pozitif $a$ ve $b$ için işlediğini gösteriyor.
 
 ::: figure fig:surd-triangle {fig=s15-surd-triangle width=0.6}
-Kısa kenarları $\sqrt{a}$ ve $\sqrt{b}$ olan bir dik üçgenin uzun kenarı, Pisagor bağıntısına göre $\sqrt{a + b}$'dir. İki kısa kenar boyunca giden yol, düz uzun kenardan daha uzundur, bu yüzden $\sqrt{a} + \sqrt{b} > \sqrt{a + b}$. Burada $a = 9$ ve $b = 16$.
+Dik kenarları $\sqrt{a}$ ve $\sqrt{b}$ olan bir dik üçgenin hipotenüsü, Pisagor bağıntısına göre $\sqrt{a + b}$'dir. İki dik kenar boyunca giden yol, hipotenüsten daha uzundur, bu yüzden $\sqrt{a} + \sqrt{b} > \sqrt{a + b}$. Burada $a = 9$ ve $b = 16$.
 :::
 
 Resim, düz yolun en kısa yol olduğu bilgisini kullanır. İşte yalnızca sayılarla bir ispat.
 
-::: proposition prop:surd-sum (Köklerin toplamı)
+::: proposition prop:surd-sum (Kareköklerin toplamı)
 $a > 0$ ve $b > 0$ olsun. O zaman $\sqrt{a} + \sqrt{b} > \sqrt{a + b}$.
 :::
 

@@ -27,7 +27,7 @@ Payda $b > 0$ olmak üzere $k\sqrt{b}$ ise payı ve paydayı $\sqrt{b}$ ile çar
 :::
 
 ::: example ex:surd-not-rationalized
-$\frac{\sqrt{3}}{\sqrt{12}}$ kesrinin paydasında kök var, yani paydası rasyonel yapılmış değildir. Ama bu kesir hiç de kareköklü bir ifade değildir: bölüm kuralına göre $\frac{\sqrt{3}}{\sqrt{12}} = \sqrt{\frac{3}{12}} = \sqrt{\frac{1}{4}} = \frac{1}{2}$. Her zaman önce sadeleştirin.
+$\frac{\sqrt{3}}{\sqrt{12}}$ kesrinin paydasında kök var, yani paydası rasyonel yapılmış değildir. Ama bu kesir aslında rasyonel bir sayıdır: bölüm kuralına göre $\frac{\sqrt{3}}{\sqrt{12}} = \sqrt{\frac{3}{12}} = \sqrt{\frac{1}{4}} = \frac{1}{2}$. Her zaman önce sadeleştirin.
 :::
 
 ## Paydada toplam
@@ -36,7 +36,7 @@ $\frac{1}{\sqrt{3} - 1}$ için ne yapmalı? $\sqrt{3}$ ile çarparsak payda $3 -
 $$ \left(\sqrt{3} - 1\right)\left(\sqrt{3} + 1\right) = 3 + \sqrt{3} - \sqrt{3} - 1 = 2. $$
 
 ::: definition def:surd-conjugate (Eşlenik)
-$p$, $q$ ve $r$ rasyonel sayılar olsun; $r > 0$, $q \ne 0$ ve $\sqrt{r}$ kareköklü bir ifade olsun. $p + q\sqrt{r}$ sayısı için $p - q\sqrt{r}$ sayısına **eşlenik** denir. Aynı biçimde $\sqrt{a} + \sqrt{b}$ sayısının eşleniği $\sqrt{a} - \sqrt{b}$ sayısıdır.
+$p$, $q$ ve $r$ rasyonel sayılar olsun; $r > 0$, $q \ne 0$ ve $\sqrt{r}$ irrasyonel olsun. $p + q\sqrt{r}$ ile $p - q\sqrt{r}$ sayılarına **eşlenik** sayılar denir: $p - q\sqrt{r}$ sayısı $p + q\sqrt{r}$ sayısının eşleniğidir. Aynı biçimde $\sqrt{a} + \sqrt{b}$ sayısının eşleniği $\sqrt{a} - \sqrt{b}$ sayısıdır.
 :::
 
 Buna göre $2 + 3\sqrt{5}$ sayısının eşleniği $2 - 3\sqrt{5}$, $\sqrt{3} - 1 = -1 + \sqrt{3}$ sayısının eşleniği $-1 - \sqrt{3}$ ve $\sqrt{7} - \sqrt{2}$ sayısının eşleniği $\sqrt{7} + \sqrt{2}$ sayısıdır. İşaret yalnızca kareköklü kısmın önünde değişir. $\sqrt{3} - 1$ için $\sqrt{3} + 1$ sayısını da kullanabiliriz: bu, eşleniğin $-1$ katıdır ve aynı işi görür.
@@ -48,13 +48,13 @@ $-2 - 3\sqrt{5}$ sayısı $2 + 3\sqrt{5}$ sayısının eşleniği değildir: iki
 ::: proposition prop:surd-conjugate-product (Kareköklü bir ifade ile eşleniğinin çarpımı)
 $p$, $q$ ve $r$ rasyonel sayılar olsun ve $r \ge 0$ olsun. O zaman
 $$ \left(p + q\sqrt{r}\right)\left(p - q\sqrt{r}\right) = p^2 - q^2 r, $$
-ve bu sayı rasyoneldir. $\sqrt{r}$ kareköklü bir ifade ise ve $p$ ile $q$ ikisi birden 0 değilse bu sayı 0 değildir.
+ve bu sayı rasyoneldir. $\sqrt{r}$ irrasyonelse ve $p$ ile $q$'nun ikisi birden 0 değilse bu sayı 0 değildir.
 :::
 
 ::: proof
 Dağılma özelliğiyle açarız:
 $$ \left(p + q\sqrt{r}\right)\left(p - q\sqrt{r}\right) = p^2 - pq\sqrt{r} + pq\sqrt{r} - q^2\left(\sqrt{r}\right)^2 = p^2 - q^2 r. $$
-Ortadaki terimler birbirini götürür. Sonuç, rasyonel sayılardan çarpma ve çıkarmayla elde edildiği için rasyoneldir. Şimdi $\sqrt{r}$ kareköklü bir ifade olsun ve $p^2 - q^2 r = 0$ olsun. $q \ne 0$ ise $r = \frac{p^2}{q^2}$ olur, dolayısıyla @prop:surd-sqrt-square gereği $\sqrt{r} = \left|\frac{p}{q}\right|$ bulunur. Bu rasyonel bir sayıdır ve kareköklü bir ifade için bu yanlıştır. O hâlde $q = 0$ olur ve bu durumda $p^2 = 0$ eşitliği $p = 0$ verir.
+Ortadaki terimler birbirini götürür. Sonuç, rasyonel sayılardan çarpma ve çıkarmayla elde edildiği için rasyoneldir. Şimdi $\sqrt{r}$ irrasyonel olsun ve $p^2 - q^2 r = 0$ olsun. $q \ne 0$ ise $r = \frac{p^2}{q^2}$ olur, dolayısıyla @prop:surd-sqrt-square gereği $\sqrt{r} = \left|\frac{p}{q}\right|$ bulunur. Bu rasyonel bir sayıdır, oysa $\sqrt{r}$ irrasyoneldir. O hâlde $q = 0$ olur ve bu durumda $p^2 = 0$ eşitliği $p = 0$ verir.
 :::
 
 @fig:surd-conjugate, ispatın arkasındaki özdeşliği $x > y$ pozitif sayıları için gösteriyor: $(x + y)(x - y) = x^2 - y^2$. Bu özdeşliği, yani iki kare farkını, Bölüm 4 ayrıntılı olarak inceler.
@@ -75,7 +75,7 @@ $p + q\sqrt{r}$ paydasını rasyonel yapmak için payı ve paydayı onun eşleni
 (d) $\dfrac{1 + \sqrt{2}}{1 - \sqrt{2}} = \dfrac{\left(1 + \sqrt{2}\right)^2}{1 - 2} = -\left(3 + 2\sqrt{2}\right) = -3 - 2\sqrt{2}$.
 :::
 
-\(a) şıkkını ondalık sayılarla kontrol edelim. Sol taraf $\frac{1}{0.7320508} \approx 1.3660$, sağ taraf $\frac{2.7320508}{2} \approx 1.3660$ eder. İkisi uyuşuyor.
+\(a) şıkkını ondalık gösterimle kontrol edelim. Sol taraf $\frac{1}{0.7320508} \approx 1.3660$, sağ taraf $\frac{2.7320508}{2} \approx 1.3660$ eder. İkisi uyuşuyor.
 
 ::: pitfall pit:surd-conjugate-sign (Payda her zaman pozitif mi olur?)
 Hayır, bu bir hata da değildir. @ex:surd-conjugate (d) örneğinde yeni payda $1 - 2 = -1$ olur. Negatif payda sorun değildir; işaretini öne alırız. Kaçınılacak hata, işareti yalnızca paydada değiştirmektir: pay da aynı eşlenikle çarpılmalıdır.
