@@ -92,10 +92,10 @@ $\psi$, parametresiz bir aritmetik cümle ya da bir $\Sigma^1_2$ cümlesi ya da 
 Madde 2, zorlayabildiğimiz başka önermeler için, örneğin Martin aksiyomu için aynı biçimde işler. GCH, $\mathbf{L}$ içinde doğru olduğundan (@thm:gchl-gch), madde 1 GCH'yi de ispatlardan kaldırır. Ayrıca analizin birçok önermesi $\Pi^1_2$ önermesidir: her $x$ gerçek sayısı için aritmetik bir özelliği olan bir $y$ gerçek sayısının var olduğunu söylerler.
 
 ::: example ex:dsdt-riemann (Fermat ve Riemann)
-Fermat teoremi, bütün $x, y, z \ge 1$ ve $n \ge 3$ tam sayıları için $x^n + y^n \ne z^n$ olduğunu söyler. Demek ki hesaplanabilir bir testin hiçbir zaman başarısız olmadığını söyler. Bu, bir “her” niceleyicisi olan aritmetik bir önermedir.
+Fermat teoremi, bütün $x, y, z \ge 1$ ve $n \ge 3$ tam sayıları için $x^n + y^n \ne z^n$ olduğunu söyler. Demek ki hesaplanabilir bir testin hiçbir zaman başarısız olmadığını söyler. Bu, tek bir “her” niceleyicisi olan aritmetik bir önermedir.
 
 Riemann hipotezi bir fonksiyonun karmaşık sıfırlarından söz eder. Ama aynı zamanda böyle bir önermeye denktir. $d(n)$, $n$'nin bölenlerinin toplamı olsun, $H_n = 1 + \tfrac{1}{2} + \dots + \tfrac{1}{n}$ olsun ve $R_n = H_n + e^{H_n} \log H_n$ olsun. Lagarias'ın bir teoremi gereğince Riemann hipotezi ancak ve ancak şu koşul sağlanıyorsa doğrudur:
-$$ d(n) \le R_n \quad \text{şu değerler için: } n \ge 1 $$ {#eq:dsdt-riemann}
+$$ d(n) \le R_n \quad \text{şu koşuldaki bütün sayılar için: } n \ge 1 $$ {#eq:dsdt-riemann}
 [@lagarias2002]. Bir program her $n$ ve $k$ için $|r_{n, k} - R_n| \le 2^{-k}$ olan bir $r_{n, k}$ rasyonel sayısı hesaplar. Demek ki @eq:dsdt-riemann şunu söyler: bütün $n$ ve $k$ için $d(n) \le r_{n, k} + 2^{-k}$ olur.
 
 *Bundan ne çıkar.* Biri Riemann hipotezini $\mathbf{V} = \mathbf{L}$ ile, ya da CH ile, ya da bir jenerik filtreyle ispatlarsa, ZF içinde bir ispat vardır. Hiçbir zorlama argümanı ZFC'nin ona karar vermediğini gösteremez, çünkü $M$ ve $M[G]$ onun hakkında her zaman aynı görüştedir. *Bundan ne çıkmaz.* Hipotezin ispatlanabilir olup olmadığı sorusu hakkında hiçbir şey öğrenmeyiz. Hipotez yanlışsa, bazı $n$ ve $k$ değerleri bunu gösterir ve ZF onun yanlış olduğunu ispatlar.

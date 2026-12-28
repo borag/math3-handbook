@@ -19,7 +19,7 @@ $\{0, \{0\}\}$ kümesi için iki ağaç. Soldaki ağaçta kökteki dallar iki do
 Bir tip teorisi, bu türden bir özyineleme ile bir tip tanımlamamıza izin verir. Tanım F3'tedir (@def:stl-pre-set) ve onu burada evreni göz önünde tutarak yineliyoruz.
 
 ::: definition def:fpax-pset (Ağaç olarak kümeler)
-$\mathcal{U}$ bir tipler evreni olsun. **ağaç olarak kümeler** (sets as trees) bakışının üç parçası vardır. $\mathcal{U}$ üzerinde bir *ağaç*, $\mathcal{U}$ içindeki bir $\alpha$ tipi ile her $i : \alpha$ için bir $x_i$ ağacından oluşur. Onu $(x_i)_{i : \alpha}$ ile gösteririz. Ağaçlar üzerinde özyineleme ile, $(x_i)_{i : \alpha}$ ve $(y_j)_{j : \beta}$ ağaçlarına şu koşullar sağlanırsa *küme olarak eşit* denir:
+$\mathcal{U}$ bir tipler evreni olsun. Burada anlatılan **ağaç olarak kümeler** (sets as trees) bakışının üç parçası vardır. $\mathcal{U}$ üzerinde bir *ağaç*, $\mathcal{U}$ içindeki bir $\alpha$ tipi ile her $i : \alpha$ için bir $x_i$ ağacından oluşur. Onu $(x_i)_{i : \alpha}$ ile gösteririz. Ağaçlar üzerinde özyineleme ile, $(x_i)_{i : \alpha}$ ve $(y_j)_{j : \beta}$ ağaçlarına şu koşullar sağlanırsa *küme olarak eşit* denir:
 
 - her $i$ için öyle bir $j$ vardır ki $x_i$ ve $y_j$ küme olarak eşittir ve
 - her $j$ için öyle bir $i$ vardır ki $x_i$ ve $y_j$ küme olarak eşittir.

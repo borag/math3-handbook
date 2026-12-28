@@ -54,7 +54,7 @@ inductive Fml : ℕ → Type
 
 Burada değişkenleri, Lean 3'teki projenin yaptığı gibi, *içten* başlayarak sayıyoruz: bir niceleyicinin arkasında yeni değişkenin numarası $0$'dır ve eskilerin numaraları birer artar.
 
-Formüllerden oluşan bir $\Gamma$ kümesinden türetim sekiz kural kullanır. $\Gamma \vdash \varphi$ yazarız ve $\Gamma \cup \{\varphi\}$ yerine $\Gamma, \varphi$ yazarız; yani $\Gamma, \varphi$ bu birleşimi gösterir.
+Formüllerden oluşan bir $\Gamma$ kümesinden türetim sekiz kural kullanır. $\Gamma \vdash \varphi$ yazarız ve $\Gamma \cup \{\varphi\}$ yerine $\Gamma, \varphi$ yazarız.
 
 | kural | eğer | o zaman |
 |---|---|---|
@@ -109,7 +109,7 @@ def Independent (T : Set (Fml 0)) (φ : Fml 0) : Prop :=
 
 Mathlib'de bulunan parçalarla başka bir teorem ifade edebilirdik: CH, ZFC'nin bazı modellerinde doğrudur, bazılarında ise yanlıştır. Tamlık teoremi (@thm:henk-completeness) gereğince bu aynı şeyi söyler ama bunun için bu teoremi bilmeniz gerekir.
 
-Bir türetimin olmadığı nasıl ispatlanır? Sağlamlık ile. Her kural doğru formüllerden doğru formüllere götürüyorsa, $T$'den bir türetim, $T$'nin doğru olduğu her yerde doğru olan bir formül verir (@thm:fnd-soundness). Bu yüzden $T$'nin doğru ve $\varphi$'nin yanlış olduğu bir yapı yeterlidir (@cor:fnd-countermodel). Kısım 12.5 sağlamlığı yeniden, bu kez “doğru” ve “yanlış” yerine bir Boole cebirindeki değerlerle ispatlar.
+Bir türetimin olmadığı nasıl ispatlanır? Sağlamlık ile. Her kural doğru formüllerden doğru formüllere götürüyorsa, $T$'den bir türetim, $T$'nin doğru olduğu her yerde doğru olan bir formül verir (@thm:fnd-soundness). Bu yüzden $T$'nin doğru ve $\varphi$'nin yanlış olduğu tek bir yapı yeterlidir (@cor:fnd-countermodel). Kısım 12.5 sağlamlığı yeniden, bu kez “doğru” ve “yanlış” yerine bir Boole cebirindeki değerlerle ispatlar.
 
 ::: check chk:fpax-syntax
 1. $\exists x\, \forall y\, \neg\, y \in x$ formülünü sayılarla, bir kez dıştan, bir kez de içten sayarak yazın.

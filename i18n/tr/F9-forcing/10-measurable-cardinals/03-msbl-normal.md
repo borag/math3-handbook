@@ -20,7 +20,7 @@ Yani “temel olmayan” ve “$\kappa$-tam” tanımın parçalarıdır. $f$, @
 Birim fonksiyonun altında bir $f$ fonksiyonu. Normal bir ultrafiltre için bu fonksiyon büyük bir küme üzerinde bir $\gamma$ değerini alır. Eksendeki kalın işaretler bu kümenin noktalarıdır.
 :::
 
-Fonksiyonların yerine kümelerin geçtiği eşit bir biçim vardır. $X_\alpha \subseteq \kappa$ kümelerinin [[diagonal-intersection]] kavramını hatırlayın: bu, her $\alpha < \xi$ için $\xi \in X_\alpha$ olacak şekildeki bütün $\xi < \kappa$ ordinallerinin kümesidir.
+Fonksiyonların yerine kümelerin geçtiği eşdeğer bir biçim vardır. $X_\alpha \subseteq \kappa$ kümelerinin [[diagonal-intersection]] kavramını hatırlayın: bu, her $\alpha < \xi$ için $\xi \in X_\alpha$ olacak şekildeki bütün $\xi < \kappa$ ordinallerinin kümesidir.
 
 ::: proposition prop:msbl-diagonal (Normallik ve köşegen kesişimler)
 $U$, sayılamaz bir $\kappa$ kardinali üzerinde temel olmayan $\kappa$-tam bir ultrafiltre olsun. $U$ ancak ve ancak $U$'daki kümelerin her $(X_\alpha)_{\alpha < \kappa}$ dizisinin köşegen kesişimi $U$'da ise normaldir.

@@ -13,7 +13,7 @@ Gödel'in $\mathbf{L}$ sınıfı ZFC'yi ve GCH'yi sağlar ve en küçük iç mod
 :::
 
 ::: proof
-Ölçülebilir bir kardinal olduğunu ve $\mathbf{V} = \mathbf{L}$ olduğunu varsayalım. $\kappa$ *en küçük* ölçülebilir kardinal olsun. $\kappa$ üzerinde asal olmayan $\kappa$-tam bir ultrafiltre alalım ve $j : \mathbf{V} \to M$, @thm:msbl-embedding ile verilen gömme olsun.
+Ölçülebilir bir kardinal olduğunu ve $\mathbf{V} = \mathbf{L}$ olduğunu varsayalım. $\kappa$ *en küçük* ölçülebilir kardinal olsun. $\kappa$ üzerinde temel olmayan $\kappa$-tam bir ultrafiltre alalım ve $j : \mathbf{V} \to M$, @thm:msbl-embedding ile verilen gömme olsun.
 
 $M$ sınıfı bir iç modeldir. @thm:cstr-minimal gereğince $\mathbf{L} \subseteq M$ olur. Böylece $\mathbf{V} = \mathbf{L} \subseteq M \subseteq \mathbf{V}$ ve $M = \mathbf{V}$ elde ederiz.
 
@@ -26,7 +26,7 @@ $M$ sınıfı bir iç modeldir. @thm:cstr-minimal gereğince $\mathbf{L} \subset
 Çelişki. $\mathbf{V} = \mathbf{L}$ altında $\mathbf{V}$'den başka bir iç modele yer yoktur, bu yüzden $M = \mathbf{V}$ olur. O zaman $\kappa$ ve $j(\kappa)$'nın her ikisi de en küçük ölçülebilir kardinaldir ve $\kappa < j(\kappa)$ olur.
 :::
 
-İspat, elemanterliğin sonlu sayıda örneğini kullanır: $M$'nin, $\mathbf{L} \subseteq M$ ispatının gerek duyduğu sonlu sayıda ZF aksiyomunu sağlaması ve ölçülebilir kardinaller hakkındaki o bir önerme.
+İspat, elemanterliğin sonlu sayıda örneğini kullanır: $M$'nin, $\mathbf{L} \subseteq M$ ispatının gerek duyduğu sonlu sayıda ZF aksiyomunu sağlaması ve ölçülebilir kardinaller hakkındaki tek bir önerme.
 
 ## Teorem L hakkında ne söyler
 
@@ -40,13 +40,13 @@ ZF, “ölçülebilir kardinal yoktur” cümlesinin $\mathbf{L}$ içinde doğru
 ZFC'nin aksiyomları ve $\mathbf{V} = \mathbf{L}$ cümlesi $\mathbf{L}$ içinde doğrudur. Bu yüzden ZFC'nin $\mathbf{V} = \mathbf{L}$ varsayımından ispatladığı her şey $\mathbf{L}$ içinde doğrudur ve @thm:msbl-scott böyle bir sonuçtur. İkinci iddia @thm:absm-relative-consistency gereğince elde edilir.
 :::
 
-Şimdi $\kappa$'nın $\mathbf{V}$ içinde $U$ normal ultrafiltresiyle ölçülebilir olduğunu varsayalım. O zaman $\kappa$, $\mathbf{L}$'nin bir ordinalidir ve @prop:gchl-inaccessible gereğince $\mathbf{L}$ içinde erişilemezdir. Erişilemez olmak $\mathbf{L}$'ye iner, ölçülebilir olmak ise inmez. Kaybolan nedir? $U \cap \mathbf{L}$ kümesi, $\kappa$'nın $\mathbf{L}$ içindeki alt kümeleri için asal olmayan bir ultrafiltrenin özelliklerini taşır. Ama $\mathbf{L}$'nin bir elemanı değildir. Ölçülebilir bir kardinali olan bir iç model istiyorsak $U$'yu onun içine koymamız gerekir: $\kappa$, $\mathbf{L}[U]$ içinde ölçülebilirdir (@exr:msbl-l-of-u).
+Şimdi $\kappa$'nın $\mathbf{V}$ içinde $U$ normal ultrafiltresiyle ölçülebilir olduğunu varsayalım. O zaman $\kappa$, $\mathbf{L}$'nin bir ordinalidir ve @prop:gchl-inaccessible gereğince $\mathbf{L}$ içinde erişilemezdir. Erişilemez olmak $\mathbf{L}$'ye iner, ölçülebilir olmak ise inmez. Kaybolan nedir? $U \cap \mathbf{L}$ kümesi, $\kappa$'nın $\mathbf{L}$ içindeki alt kümeleri için temel olmayan bir ultrafiltrenin özelliklerini taşır. Ama $\mathbf{L}$'nin bir elemanı değildir. Ölçülebilir bir kardinali olan bir iç model istiyorsak $U$'yu onun içine koymamız gerekir: $\kappa$, $\mathbf{L}[U]$ içinde ölçülebilirdir (@exr:msbl-l-of-u).
 
 ::: example ex:msbl-l-of-real (Küçük kümeler yardımcı olmaz)
-$\kappa$ ölçülebilir olsun ve $a$ bir gerçek sayı ya da $V_\kappa$ içindeki başka herhangi bir küme olsun. O zaman $\mathbf{V} \ne \mathbf{L}[a]$ olur. Bunu görmek için $j : \mathbf{V} \to M$, $\kappa$ üzerindeki bir ultrafiltrenin gömmesi olsun. @lem:msbl-critical, madde 3 gereğince $a = j(a) \in M$ olur. @thm:cstr-l-of-a gereğince $a$'yı içeren her iç model $\mathbf{L}[a]$'yı içerir. O hâlde $\mathbf{V} = \mathbf{L}[a]$ ise $M = \mathbf{V}$ olur ve bu, @prop:msbl-closure, madde 3 ile çelişir.
+$\kappa$ ölçülebilir olsun ve $a$ bir gerçek sayı ya da $V_\kappa$ içindeki başka herhangi bir küme olsun. O zaman $\mathbf{V} \ne \mathbf{L}[a]$ olur. Bunu görmek için $j : \mathbf{V} \to M$, $\kappa$ üzerindeki bir ultrafiltrenin gömmesi olsun. @lem:msbl-critical, madde 3 gereğince $a = j(a) \in M$ olur. @thm:cstr-l-of-a gereğince $a$'yı içeren her iç model $\mathbf{L}[a]$'yı kapsar. O hâlde $\mathbf{V} = \mathbf{L}[a]$ ise $M = \mathbf{V}$ olur ve bu, @prop:msbl-closure, madde 3 ile çelişir.
 :::
 
-Demek ki ölçülebilir bir kardinal $\mathbf{L}$'den çok uzaktadır. $\mathbf{L}$'den $\mathbf{V}$'ye bir gerçek sayı ya da $V_\kappa$ içindeki bir kümeyi ekleyerek ulaşamayız. Sonraki kısım, bu uzaklığın çok daha aşağıda, gerçek sayılar kümesinde görülebildiğini gösterir.
+Demek ki ölçülebilir bir kardinal $\mathbf{L}$'den çok uzaktadır. $\mathbf{L}$'den $\mathbf{V}$'ye tek bir gerçek sayı ya da $V_\kappa$ içindeki tek bir kümeyi ekleyerek ulaşamayız. Sonraki kısım, bu uzaklığın çok daha aşağıda, gerçek sayılar kümesinde görülebildiğini gösterir.
 
 Scott teoremi $\mathbf{V} = \mathbf{L}$ eşitliğinin yanlış olduğunu söylemez. İki önermenin birbirini dışladığını ve bunlardan yalnız birini kabul edebileceğimizi söyler. Ölçülebilir kardinalleri kabul ederseniz $\mathbf{V} = \mathbf{L}$ eşitliğini reddedersiniz. $\mathbf{V} = \mathbf{L}$ eşitliğini kabul ederseniz Ulam'ın sorusunun cevabı hayırdır.
 

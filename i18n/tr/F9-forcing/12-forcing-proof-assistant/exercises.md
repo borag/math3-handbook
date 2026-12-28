@@ -43,8 +43,8 @@ Kısım 5.1'deki sekiz adı, koşulların yerine $\{0, a, b, 1\}$ kümesinin ele
 ::: exercise exr:fpax-supremum {level=2}
 @prop:fpax-forcing-values önermesini ispatlayın. Önce $S \subseteq \mathbb{B}$ ve $v, w \in \mathbb{B}$ için şunları gösterin:
 
-1. $e(p) \le \bigvee S$ olması için ancak ve ancak şu koşul sağlanmalıdır: en az bir $s \in S$ için $e(q) \le s$ olan bütün $q$'ların kümesi $p$'nin altında yoğundur;
-2. $e(p) \le (v \Rightarrow w)$ olması için ancak ve ancak şu koşul sağlanmalıdır: $e(q) \le v$ olan her $q \le p$ için $e(q) \le w$ olur.
+1. $e(p) \le \bigvee S$ ancak ve ancak en az bir $s \in S$ için $e(q) \le s$ olan bütün $q$'ların kümesi $p$'nin altında yoğunsa doğrudur;
+2. $e(p) \le (v \Rightarrow w)$ ancak ve ancak $e(q) \le v$ olan her $q \le p$ için $e(q) \le w$ oluyorsa doğrudur.
 :::
 
 ::: exercise exr:fpax-union {level=2}

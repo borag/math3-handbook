@@ -27,7 +27,7 @@ burada $*$ fazladan bir renktir. En çok $|P| + 1 < \kappa$ renk vardır. @thm:m
 
 *Alt model.* $B$, $t \in T$ ve $\xi_1, \dots, \xi_n \in H$ olmak üzere bütün $t(e(\xi_1), \dots, e(\xi_n))$ değerlerinin kümesi olsun. O zaman $B$ bir $\mathfrak{B}$ elemanter alt yapısının evrenidir ve her $\xi \in H$ için $e(\xi) \in B$ olur. Demek ki $|B| = \kappa$.
 
-*Sayılabilir parça.* $b \in B \cap P$ olsun, yani $b = t(e(\xi_1), \dots, e(\xi_n))$. $\xi_1, \dots, \xi_n$ ordinalleri herhangi bir sırada olabilir ve bazıları eşit olabilir. Farklı olanları artan sırayla $\eta_1 < \dots < \eta_m$ diye yazın. O zaman $b = t'(e(\eta_1), \dots, e(\eta_m))$ olur; burada $t'$, içine bazı izdüşümler konmuş $t$'dir. Bu $t'$, $T$'dedir. Demek ki $b = F_{t'}(\{\eta_1, \dots, \eta_m\})$ olur ve bu, $F_{t'}$'nün $[H]^m$ üzerinde aldığı tek bir renktir. Dolayısıyla $b$, $t'$ tarafından belirlenir ve $B \cap P$'nin en çok $|T| = \aleph_0$ elemanı vardır.
+*Sayılabilir parça.* $b \in B \cap P$ olsun, yani $b = t(e(\xi_1), \dots, e(\xi_n))$. $\xi_1, \dots, \xi_n$ ordinalleri herhangi bir sırada olabilir ve bazıları eşit olabilir. Farklı olanları artan sırayla $\eta_1 < \dots < \eta_m$ diye yazın. O zaman $b = t'(e(\eta_1), \dots, e(\eta_m))$ olur; burada $t'$, içine bazı izdüşümler konmuş $t$'dir. Bu $t'$, $T$'dedir. Demek ki $b = F_{t'}(\{\eta_1, \dots, \eta_m\})$ olur ve bu, $F_{t'}$'nün $[H]^m$ üzerinde aldığı tek renktir. Dolayısıyla $b$, $t'$ tarafından belirlenir ve $B \cap P$'nin en çok $|T| = \aleph_0$ elemanı vardır.
 :::
 
 ## L'nin gerçek sayıları
@@ -63,7 +63,7 @@ Aynı ispat daha fazlasını verir ve $\omega_1^{\mathbf{L}}, \omega_2^{\mathbf{
 ::: proof
 Sonlu bir $\alpha$ için $\mathcal{P}(\alpha)$ kümesi sonludur. $\omega \le \alpha < \omega_1$ olsun. Son ispatı $P = \mathcal{P}(\alpha) \cap \mathbf{L}$ ile yineleriz ve dile her $\xi \le \alpha$ için bir sabit ekleriz. Dil yine sayılabilirdir. $\omega_1$ ordinali $\mathbf{L}$'de bir kardinaldir ve $\alpha \subseteq \omega_1$ olur. Demek ki $\mathbf{L}$ içinde @lem:gchl-subsets gereğince $P \subseteq L_{\omega_2} \subseteq L_\kappa$ elde ederiz. $|P| \le 2^{\aleph_0} < \kappa$ olur. Lemmadaki $X$ kümesi, sabitler sayesinde $\alpha + 1$'i kapsar. Demek ki $\pi$, $\alpha \cup \{\alpha\}$ kümesinin her elemanını sabit bırakır ve önceki gibi her $x \in P$, $X$'tedir. Demek ki $P$ sayılabilirdir.
 
-$\theta = \omega_1^{\mathbf{V}}$ olsun. Bu, $\mathbf{V}$'de ve dolayısıyla $\mathbf{L}$'de düzenli ve sayılamaz bir kardinaldir. $\mu < \theta$, $\mathbf{L}$'nin bir kardinali olsun. $\mathbf{L}$'de $\mathcal{P}(\mu) \cap \mathbf{L}$ kümesinden $(2^\mu)^{\mathbf{L}}$ ordinaline birebir örten bir fonksiyon vardır. Birinci kısma göre bu ordinal $\mathbf{V}$'de sayılabilirdir, dolayısıyla $(2^\mu)^{\mathbf{L}} < \theta$ olur. Demek ki $\theta$, $\mathbf{L}$'de bir güçlü limittir.
+$\theta = \omega_1^{\mathbf{V}}$ olsun. Bu, $\mathbf{V}$'de ve dolayısıyla $\mathbf{L}$'de düzenli ve sayılamaz bir kardinaldir. $\mu < \theta$, $\mathbf{L}$'nin bir kardinali olsun. $\mathbf{L}$'de $\mathcal{P}(\mu) \cap \mathbf{L}$ kümesinden $(2^\mu)^{\mathbf{L}}$ ordinaline birebir örten bir fonksiyon vardır. İspatın birinci kısmına göre bu ordinal $\mathbf{V}$'de sayılabilirdir, dolayısıyla $(2^\mu)^{\mathbf{L}} < \theta$ olur. Demek ki $\theta$, $\mathbf{L}$'de bir güçlü limittir.
 :::
 
 Bunu Bölüm 6 ile karşılaştırın. Zorlama ile $\mathbf{L}$'ye gerçek sayılar ekleyebiliriz, ama Cohen'in kısmi sıralı kümesini kullanırsak $\omega_1^{\mathbf{L}}$ bir kardinal olarak kalır. Sürekliliğin çok üstündeki ölçülebilir bir kardinal, $\omega_1^{\mathbf{L}}$'yi sayılabilir yapar. Gerçek sayıların çok üstündeki bir küme hakkındaki bir önerme, gerçek sayılar hakkında bir şeyi karara bağlar.
@@ -83,10 +83,10 @@ Burada her formülün, sabit bir kodlamayla verilen bir numarası vardır, dolay
 $0^\#$'nin var olduğunu varsayalım. O zaman ordinallerden oluşan ve şu özellikleri taşıyan kapalı ve sınırsız bir $I$ sınıfı vardır. Bu sınıf $\mathbf{V}$'nin her sayılamaz kardinalini içerir ve her sayılamaz $\kappa$ kardinali için $I \cap \kappa$ kümesi, $L_\kappa$ için bir ayırt edilemezler kümesidir. Bütün sayılamaz $\kappa < \lambda$ kardinalleri için $(L_\kappa, \in) \preccurlyeq (L_\lambda, \in)$ olur ve $\kappa$ ile $\lambda$, $\mathbf{L}$'de erişilemezdir.
 :::
 
-Jack Silver bunu tezinde ispatladı [@silver1971]. İspat ve ayrıca karşıt yön, [@jech2003, Bölüm 18] ve [@kanamori2003, Kısım 9] kitaplarında vardır. Demek ki $0^\#$ varsa, $\mathbf{L}$, $\mathbf{V}$'nin $\aleph_1, \aleph_2, \dots$ kardinallerini birbirinden ayırt edemez. $0^\#$ gerçek sayısı $\mathbf{L}$'de değildir. Eğer yoksa, Ronald Jensen'in bir teoremi $\mathbf{L}$'nin kesin bir anlamda $\mathbf{V}$'ye yakın olduğunu söyler [@jech2003, Bölüm 18]. Bu kitaptaki hiçbir ispat bunu kullanmaz.
+Jack Silver bunu tezinde ispatladı [@silver1971]. İspat ve ayrıca karşıt yön, [@jech2003, Bölüm 18] ve [@kanamori2003, Kısım 9] kitaplarında vardır. Demek ki $0^\#$ varsa, $\mathbf{L}$, $\mathbf{V}$'nin $\aleph_1, \aleph_2, \dots$ kardinallerini birbirinden ayırt edemez. $0^\#$ gerçek sayısı $\mathbf{L}$'de değildir. $0^\#$ yoksa, Ronald Jensen'in bir teoremi $\mathbf{L}$'nin kesin bir anlamda $\mathbf{V}$'ye yakın olduğunu söyler [@jech2003, Bölüm 18]. Bu kitaptaki hiçbir ispat bunu kullanmaz.
 
 ::: check chk:msbl-reals-of-l
-1. @thm:msbl-reals-of-l ispatında, bilinen aşağı doğru Löwenheim-Skolem teoremi neden işe yaramaz? Bu teorem, $X \cap P$ sayılabilir olacak şekilde bir $X$ verir.
+1. @thm:msbl-reals-of-l ispatında, olağan aşağı doğru Löwenheim-Skolem teoremi neden işe yaramaz? Bu teorem, $X \cap P$ sayılabilir olacak şekilde bir $X$ verir.
 2. $\mathfrak{A} = (L_\kappa, \in)$ olsun ve $P$, $\kappa$'nın altındaki bütün ordinallerin kümesi olsun. Bu $P$ için lemmadaki gibi bir $\mathfrak{B}$ var mıdır? İspat nerede başarısız olur?
 3. $0^\#$ varsa, $\aleph_\omega^{\mathbf{V}}$ $\mathbf{L}$'de düzenli bir kardinal midir? $\mathbf{V}$'de tekil olduğu hâlde bu nasıl olabilir?
 :::

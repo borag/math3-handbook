@@ -16,14 +16,14 @@ reviewed_by: ""
 
 ::: answer chk:fpax-sets
 1. $2 \cdot 2 = 4$ ağaç vardır, çünkü iki dalın her biri iki ağaçtan biridir. Bunlar üç küme verir: $\{0\}$, $\{\{0\}\}$ ve iki kez $\{0, \{0\}\}$.
-2. Hayır. İki boş dalı olan ağaç ile bir boş dalı olan ağaç aynı $\{0\}$ kümesidir ve dal sayıları farklıdır.
+2. Hayır. İki boş dalı olan ağaç ile tek bir boş dalı olan ağaç aynı $\{0\}$ kümesidir ve dal sayıları farklıdır.
 3. $(x_i)_{i : \alpha}$ ağacının kuvvet kümesinin ağacı `Set α` indis tipine sahiptir. $\mathcal{U}$ üzerinde bir ağacın tanımı, $\mathcal{U}$ içinde bir indis tipi ister.
 :::
 
 ::: answer chk:fpax-syntax
 1. Dışarıdan: $\exists\, \forall\, \neg\, 1 \in 0$. İçeriden: $\exists\, \forall\, \neg\, 0 \in 1$.
 2. ZFC'nin formülleri sonlu metinlerdir. Sonsuz listelerle bir formül “ZFC'nin bütün aksiyomları” diyebilirdi ve sayılamaz çoklukta formül olurdu. Kompaktlık teoremi geçerli olmazdı.
-3. $\{x \in x\}$ kümesinden $\forall x\, x \in x$ türetebilirdik. Varsayım bir elemandan, sonuç ise bütün elemanlardan söz eder. Bir elemanın kendisinin elemanı olduğu, başka bir elemanın ise olmadığı bir yapı, bunun yanlış olduğunu gösterir.
+3. $\{x \in x\}$ kümesinden $\forall x\, x \in x$ türetebilirdik. Varsayım tek bir elemandan, sonuç ise bütün elemanlardan söz eder. Bir elemanın kendisinin elemanı olduğu, başka bir elemanın ise olmadığı bir yapı, bunun yanlış olduğunu gösterir.
 4. $\Gamma = \{\varphi\}$ ile `ax` satırı. Tam metin aşağıdadır. Metin, eşitliği ve elemanlığı bir tam Boole cebirinde değer alan her `BModel` yapısı için Kısım 12.5'teki sağlamlık teoremini de içerir. Son teorem şunu söyler: $T$'nin tamamı $1$ değerini alıyor ve $\varphi$ almıyorsa, $\varphi$ $T$'den türetilemez.
 
 ```lean
@@ -498,7 +498,7 @@ O hâlde $d \wedge \lVert \rho \in \sigma \rVert \ne 0$ olan bir $\rho \in \oper
 ::: solution exr:fpax-ultrafilter
 @prop:fpax-bvm-equality gereğince $\sim$ bir denklik bağıntısıdır ve adların yerine denk adlar koyarsak $E$ değişmez. O hâlde $\sim$ eşitliğin rolünü oynayabilir.
 
-Her formül için şunu gösterelim: $\varphi(\sigma)$'nın yapıda doğru olması, ancak ve ancak $\lVert \varphi(\sigma) \rVert \in U$ ise geçerlidir. Atomik formüller için bu, tanımdır. Bir ultrafiltre $v$ ve $\neg v$ elemanlarından tek birini içerir ve $v \wedge w$ elemanını ancak ve ancak her ikisini de içeriyorsa içerir. Bu, $\neg$ ve $\wedge$ için adımları verir. $\exists x\, \varphi(x)$ için, $v$ değerinin $U$ içinde olduğunu varsayalım. Maksimum ilkesi gereğince $\lVert \varphi(\tau) \rVert = v \in U$ olan bir $\tau$ adı vardır, bu yüzden önerme yapıda doğrudur. Burada ilkeye ihtiyacımız vardır, çünkü $U$'nun, içerdiği bir supremumun bir elemanını içermesi gerekmez. Tersine, $\lVert \varphi(\tau) \rVert \in U$, $\exists x\, \varphi(x)$ önermesinin değerinin altındadır.
+Her formül için şunu gösterelim: $\varphi(\sigma)$'nın yapıda doğru olması, ancak ve ancak $\lVert \varphi(\sigma) \rVert \in U$ ise geçerlidir. Atomik formüller için bu, tanımdır. Bir ultrafiltre $v$ ve $\neg v$ elemanlarından yalnız birini içerir ve $v \wedge w$ elemanını ancak ve ancak her ikisini de içeriyorsa içerir. Bu, $\neg$ ve $\wedge$ için adımları verir. $\exists x\, \varphi(x)$ için, $v$ değerinin $U$ içinde olduğunu varsayalım. Maksimum ilkesi gereğince $\lVert \varphi(\tau) \rVert = v \in U$ olan bir $\tau$ adı vardır, bu yüzden önerme yapıda doğrudur. Burada ilkeye ihtiyacımız vardır, çünkü $U$'nun, içerdiği bir supremumun bir elemanını içermesi gerekmez. Tersine, $\lVert \varphi(\tau) \rVert \in U$, $\exists x\, \varphi(x)$ önermesinin değerinin altındadır.
 
 O hâlde ZFC'nin bütün aksiyomları yapıda doğrudur ve Kısım 12.6'daki cebir için CH yapıda yanlıştır. Bu yine bir şemadır.
 
@@ -507,7 +507,7 @@ $E$ bağıntısının iyi temelli olması gerekmez. $(a_n)_{n \in \omega}$, supr
 
 ::: solution exr:fpax-replacement
 1. $(F(x_i))_{i : \alpha}$ ağacını alın. İndis tipi $\alpha$'dır, bu yüzden $\mathcal{U}$ üzerinde bir ağaçtır. $u$, $x$'in bir elemanı olsun. O zaman $u$ bir $x_i$'nin kümesidir ve $f(u)$, $F(x_i)$'nin kümesidir. $u$ başka bir $t$ ağacının da kümesiyse $t$ ile $x_i$ küme olarak eşittir, $F(t)$ ile $F(x_i)$ de öyledir. O hâlde yeni ağacın kümesinin elemanları tam olarak $u \in x$ olan $f(u)$'lardır. Hiçbir şey seçilmedi.
-2. $i : \alpha$ için $T_i$, $u$ $x_i$'nin kümesi olmak üzere, kümesi $f(u)$ olan bütün ağaçların tipi olsun. Her $T_i$ boş değildir. Seçim aksiyomu gereğince her $i$ için $T_i$ içinde bir $y_i$ ağacı veren bir fonksiyon vardır. $(y_i)_{i : \alpha}$ ağacının kümesi $x$'in görüntüsüdür.
+2. $i : \alpha$ için $T_i$, $u$ $x_i$'nin kümesi olmak üzere, kümesi $f(u)$ olan bütün ağaçların tipi olsun. $T_i$'lerin hiçbiri boş değildir. Seçim aksiyomu gereğince her $i$ için $T_i$ içinde bir $y_i$ ağacı veren bir fonksiyon vardır. $(y_i)_{i : \alpha}$ ağacının kümesi $x$'in görüntüsüdür.
 3. Her $i$ için $T_i$ içinde bir ağaç bulunduğunu yine biliriz. Ama indis tipi $\alpha$ olan bir ağaç, $\alpha$ üzerinde bir *fonksiyondur*. Lean'de “her $i$ için bir $y$ vardır” önermesi böyle bir fonksiyon içermez, çünkü bir önermenin bütün ispatları eşit sayılır. Aczel'in çalışmasındaki [@aczel1978] tip teorisinde “her $i$ için bir $y$ vardır” önermesinin bir ispatı, değerleri bu $y$'ler olan bir fonksiyondur. Orada indis tipleri için seçim bir teoremdir. Werner [@werner1997], modeli için Coq'un tip teorisine seçim aksiyomları ekler.
 4. Bir cevap şu aksiyomdur. $\alpha$, $\mathcal{U}$ içinde bir tip olsun ve $T_i$ tipleri boş olmasın. O zaman $\mathcal{U}$ içinde bir $\beta$ tipi, $\beta$'dan $\alpha$'ya örten bir $g$ fonksiyonu ve her $j : \beta$ için $T_{g(j)}$ içinde bir $y_j$ veren bir fonksiyon vardır. O zaman $(y_j)_{j : \beta}$ ağacının kümesi $x$'in görüntüsüdür, çünkü her $i$ bir $g(j)$'dir. Bu aksiyom aynı $T_i$'den birden fazla eleman alabilir. Bu yüzden karar vermek zorunda değildir ve yalnızca topluluğun $\mathcal{U}$ içinde kalmasını ister. Kümeler teorisindeki toplama aksiyomuna yakındır.
 :::

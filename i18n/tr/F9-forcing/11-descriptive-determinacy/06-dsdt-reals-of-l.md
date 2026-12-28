@@ -10,7 +10,7 @@ $\mathbf{V} = \mathbf{L}$ ise gerçek sayıların, açıkça yazabileceğimiz bi
 
 ## Bir aşamayı kodlayan bir gerçek sayı
 
-İki gerçek sayı $x, y \in \mathbf{L}$ bir $L_\delta$ aşamasında ortaya çıkar ve bu aşama hangisinin daha küçük olduğunu bilir. Aşama büyük bir kümedir, ama sayılabilir bir aşama bir gerçek sayıyla kodlanabilir.
+İki gerçek sayı $x, y \in \mathbf{L}$ bir $L_\delta$ aşamasında ortaya çıkar ve bu aşama hangisinin daha küçük olduğunu bilir. Aşama büyük bir kümedir, ama sayılabilir bir aşama tek bir gerçek sayıyla kodlanabilir.
 
 $\sigma$, @thm:cstr-recognition içindeki cümle olsun. $\sigma^+$ da $\sigma$ ile @prop:gchl-order-absolute içindeki sonlu aksiyom listesinin tümel evetlemesi olsun; bu liste, $<_{\mathbf{L}}$ sıralamasının $\vartheta$ formülüne aittir. Bir $z$ gerçek sayısı $\omega$ üzerinde bir bağıntı kodlar: $z(\langle m, n \rangle) = 1$ ise $m \mathrel{E_z} n$ olsun. Kümeler teorisinin sabit bir formülünün $(\omega, E_z)$ yapısında yalnızca $\omega$ üzerinde niceleyicileri vardır. Bu yüzden “$(\omega, E_z) \models \varphi[i, j]$”, $z$ hakkında aritmetik bir önermedir.
 
@@ -22,7 +22,7 @@ $\sigma$, @thm:cstr-recognition içindeki cümle olsun. $\sigma^+$ da $\sigma$ i
 ::: proof
 1. İddiamız şudur: $x <_{\mathbf{L}} y$ ancak ve ancak şu özellikleri taşıyan $z$ ve $r$ gerçek sayıları ile $i$ ve $j$ sayıları varsa sağlanır:
 
-   - (a) $\omega$ üzerindeki $E_z$ bağıntısı iyi temelli ve genişlemseldir ve $\sigma^+$, $(\omega, E_z)$ içinde doğrudur;
+   - (a) $\omega$ üzerindeki $E_z$ bağıntısı iyi temelli ve genişlemelidir ve $\sigma^+$, $(\omega, E_z)$ içinde doğrudur;
    - (b) $r(0)$, $E_z$-elemanı olmayan elemandır ve her $k$ için $r(k + 1)$'in $E_z$-elemanları $r(k)$ ile $r(k)$'nin $E_z$-elemanlarıdır;
    - (c) $(\omega, E_z)$ içinde $i$ ve $j$ elemanları $\omega$'dan $\omega$'ya fonksiyonlardır; $r(k)$ ile $r(l)$'nin ikilisi ancak ve ancak $x(k) = l$ ise $i$'nin içindedir, ancak ve ancak $y(k) = l$ ise $j$'nin içindedir;
    - (d) $(\omega, E_z) \models \vartheta[i, j]$.
@@ -68,7 +68,7 @@ Mükemmel küme özelliği bir düzey daha önce bozulur.
 $\mathbf{V} = \mathbf{L}$ olduğunu varsayalım. O zaman mükemmel alt kümesi olmayan sayılamaz bir $\Pi^1_1$ kümesi vardır.
 :::
 
-Fikir şudur: her elemanı tanımlanabilir olan bir $L_\delta$ aşaması bir gerçek sayıyla, yani o aşamada doğru olan cümlelerin kümesiyle kodlanabilir. Bu gerçek sayı bu türden *biricik* koddur, bu yüzden bir kod seçmek için niceleyiciye ihtiyacımız yoktur. Kodlar sayılamaz bir $\Pi^1_1$ kümesi oluşturur. Kodlardan oluşan mükemmel bir küme, @prop:dsdt-wo içindeki $\mathrm{WO}$ kümesini analitik yapardı. @exr:dsdt-coanalytic-thin ispatı adım adım verir.
+Fikir şudur: her elemanı tanımlanabilir olan bir $L_\delta$ aşaması tek bir gerçek sayıyla, yani o aşamada doğru olan cümlelerin kümesiyle kodlanabilir. Bu gerçek sayı bu türden *biricik* koddur, bu yüzden bir kod seçmek için niceleyiciye ihtiyacımız yoktur. Kodlar sayılamaz bir $\Pi^1_1$ kümesi oluşturur. Kodlardan oluşan mükemmel bir küme, @prop:dsdt-wo içindeki $\mathrm{WO}$ kümesini analitik yapardı. @exr:dsdt-coanalytic-thin ispatı adım adım verir.
 
 ::: check chk:dsdt-reals-of-l
 1. @thm:dsdt-l-wellorder için verilen ispatın hangi kısmı, bir $x \notin \mathbf{L}$ gerçek sayısı için geçerli olmaz?

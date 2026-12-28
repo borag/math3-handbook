@@ -38,7 +38,7 @@ Böylece her konum iki oyuncudan yalnız biri için iyidir. Bu, baştaki boş ko
 
 $$ x_0, \ x_1, \ x_2, \ x_3, \ \dots $$
 
-Burada çift indisli terimleri I, tek indisli terimleri II yazar. Sonuç sonsuz bir $x$ dizisidir. Oyundan önce sonsuz dizilerden oluşan bir $A$ kümesini sabit tutarız. $x \in A$ ise oyuncu I, $x \notin A$ ise II kazanır.
+Burada çift indisli terimleri I, tek indisli terimleri II yazar. Sonuç sonsuz bir $x$ dizisidir. Oyundan önce sonsuz dizilerden oluşan bir $A$ kümesi sabitleriz. $x \in A$ ise oyuncu I, $x \notin A$ ise II kazanır.
 
 ::: example ex:dsdt-first-games (Bitlerle üç sonsuz oyun)
 1. $A$, sonsuz sayıda bir içeren dizilerin kümesi olsun. O zaman I kazanır: her zaman $1$ yazar.

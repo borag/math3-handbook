@@ -9,7 +9,7 @@ reviewed_by: ""
 Gerçek sayı, $\mathcal{N}$'nin bir elemanıdır. Başka bir teorinin adı verilmemişse alıştırmalar ZFC'yi kullanır.
 
 ::: exercise exr:dsdt-six-moves {level=1}
-İki oyuncu sırayla altı bit yazar ve Oyuncu I başlar. Birlerin sayısı $4$ ile bölünebiliyorsa Oyuncu I kazanır. Kazanma stratejisi kimdedir? Bu stratejiyi verin. Oyuncu II başlarsa ne değişir?
+İki oyuncu sırayla altı bit yazar ve oyuncu I başlar. Birlerin sayısı $4$ ile bölünebiliyorsa oyuncu I kazanır. Kazanma stratejisi kimdedir? Bu stratejiyi verin. Oyuncu II başlarsa ne değişir?
 :::
 
 ::: exercise exr:dsdt-rationals {level=1}
@@ -17,7 +17,7 @@ Rasyonel sayılar kümesi $\mathbb{Q}$'nun, $\boldsymbol{\Sigma}^0_2$ sınıfın
 :::
 
 ::: exercise exr:dsdt-finite-win {level=1}
-$A \subseteq \mathcal{N}$ sonlu olsun. $G(A)$ oyununda Oyuncu II için bir kazanma stratejisi verin. Oyuncu II'nin kaç hamlesi önemlidir? Aynısını, elemanlarının bir listesi verilen sayılabilir bir $A$ kümesi için yapın.
+$A \subseteq \mathcal{N}$ sonlu olsun. $G(A)$ oyununda oyuncu II için bir kazanma stratejisi verin. Oyuncu II'nin kaç hamlesi önemlidir? Aynısını, elemanlarının bir listesi verilen sayılabilir bir $A$ kümesi için yapın.
 :::
 
 ::: exercise exr:dsdt-singletons {level=1}
@@ -49,7 +49,7 @@ $W$, $(\omega, <_x)$'in sıra tipi $\omega$ olan $x \in \mathrm{WO}$'ların küm
 :::
 
 ::: exercise exr:dsdt-other-first {level=2}
-$A \subseteq \mathcal{N}$ için $A^+ = \{x \in \mathcal{N} : (x_1, x_2, x_3, \dots) \notin A\}$ olsun. $G(A)$'nın ancak ve ancak $G(A^+)$ belirlenmişse belirlenmiş olduğunu gösterin ve hangi oyunu kimin kazandığını söyleyin. Sonra Oyuncu I'in hem $G(A)$ hem de $G(\mathcal{N} \setminus A)$ oyununu kazandığı bir $A$ kümesi bulun.
+$A \subseteq \mathcal{N}$ için $A^+ = \{x \in \mathcal{N} : (x_1, x_2, x_3, \dots) \notin A\}$ olsun. $G(A)$'nın ancak ve ancak $G(A^+)$ belirlenmişse belirlenmiş olduğunu gösterin ve hangi oyunu kimin kazandığını söyleyin. Sonra oyuncu I'in hem $G(A)$ hem de $G(\mathcal{N} \setminus A)$ oyununu kazandığı bir $A$ kümesi bulun.
 :::
 
 ::: exercise exr:dsdt-ad-no-wellorder {level=2}
@@ -57,7 +57,7 @@ $\mathsf{AD}$ ile birlikte ZF'de çalışın ve yalnızca @thm:dsdt-perfect-set-
 :::
 
 ::: exercise exr:dsdt-ad-choice {level=2 source=mycielski1964}
-$\mathsf{AD}$ ile birlikte ZF'de çalışın. $A_0, A_1, A_2, \dots$ gerçek sayılardan oluşan, boş olmayan kümeler olsun. Öyle bir oyun bulun ki Oyuncu II'nin bir kazanma stratejisi, bütün $n$ için $f(n) \in A_n$ olan bir $f$ fonksiyonu versin. İspat neden bir $(A_x)_{x \in \mathcal{N}}$ ailesi için ya da gerçek sayılardan oluşmayan kümeler için işlemez?
+$\mathsf{AD}$ ile birlikte ZF'de çalışın. $A_0, A_1, A_2, \dots$ gerçek sayılardan oluşan, boş olmayan kümeler olsun. Öyle bir oyun bulun ki oyuncu II'nin bir kazanma stratejisi, bütün $n$ için $f(n) \in A_n$ olan bir $f$ fonksiyonu versin. İspat neden bir $(A_x)_{x \in \mathcal{N}}$ ailesi için ya da gerçek sayılardan oluşmayan kümeler için işlemez?
 :::
 
 ::: exercise exr:dsdt-real-in-l {level=3}
@@ -74,34 +74,34 @@ Bu alıştırma @prop:dsdt-l-thin-set için bir ispat verir. $\mathbf{V} = \math
 :::
 
 ::: exercise exr:dsdt-covering-game {level=3 source=mycielskiswierczkowski1964}
-$\mathsf{AD}$ ile birlikte ZF'de çalışın. $A \subseteq \mathcal{C}$ için $\mu^*(A)$, $\mu(O)$'nun $O \supseteq A$ açık kümeleri üzerindeki en büyük alt sınırı olsun. $\varepsilon > 0$ rasyonel olsun. *Örtme oyunu*nda Oyuncu I $x_0, x_1, \dots$ bitlerini oynar. Oyuncu II, $n$ numaralı hamlesinde, $[s]$ temel kümelerinin sonlu bir birleşimi olan ve $\mu(O_n) \le \varepsilon / 4^{n + 1}$ koşulunu sağlayan bir $O_n$ kümesi oynar. $x = (x_0, x_1, \dots) \in A$ ve $x \notin \bigcup_n O_n$ ise Oyuncu I kazanır.
+$\mathsf{AD}$ ile birlikte ZF'de çalışın. $A \subseteq \mathcal{C}$ için $\mu^*(A)$, $\mu(O)$'nun $O \supseteq A$ açık kümeleri üzerindeki en büyük alt sınırı olsun. $\varepsilon > 0$ rasyonel olsun. *Örtme oyunu*nda oyuncu I $x_0, x_1, \dots$ bitlerini oynar. Oyuncu II, $n$ numaralı hamlesinde, $[s]$ temel kümelerinin sonlu bir birleşimi olan ve $\mu(O_n) \le \varepsilon / 4^{n + 1}$ koşulunu sağlayan bir $O_n$ kümesi oynar. $x = (x_0, x_1, \dots) \in A$ ve $x \notin \bigcup_n O_n$ ise oyuncu I kazanır.
 
 1. Bunu $\omega$ üzerinde bir oyun olarak kodlayın.
 2. Şunu gösterin: Oyuncu II'nin bir kazanma stratejisi varsa $\mu^*(A) \le \varepsilon$ olur.
-3. Şunu gösterin: Oyuncu I'in bir kazanma stratejisi varsa $A$, sıfır ölçülü olmayan bir analitik küme içerir.
-4. $A \subseteq \mathcal{C}$ herhangi bir küme olsun. $B \setminus A$ pozitif ölçülü hiçbir analitik küme içermeyecek şekilde bir $B \supseteq A$ Borel kümesi bulun ve $A$'nın ölçülebilir olduğunu gösterin.
+3. Şunu gösterin: Oyuncu I'in bir kazanma stratejisi varsa $A$, sıfır ölçülü olmayan bir analitik kümeyi kapsar.
+4. $A \subseteq \mathcal{C}$ herhangi bir küme olsun. $B \setminus A$ pozitif ölçülü hiçbir analitik kümeyi kapsamayacak şekilde bir $B \supseteq A$ Borel kümesi bulun ve $A$'nın ölçülebilir olduğunu gösterin.
 :::
 
 ::: exercise exr:dsdt-delta-two {level=4 source=moschovakis2009}
 Bu alıştırma şunu adım adım ispatlar: $A \subseteq \mathcal{N}$ kümesi $\boldsymbol{\Delta}^0_2$ ise $G(A)$ belirlenmiştir. Bir $p$ konumu için $G(A, p)$, $p$'den başlayan oyun olsun. $G(A)$'nın belirlenmiş olmadığını varsayın ve $S$, $i \le \operatorname{len}(p)$ olan $G(A, p \restriction i)$ oyunlarından hiçbiri belirlenmiş olmayacak şekildeki $p$ konumlarının kümesi olsun.
 
-1. $S$'nin, her düğümünün daha uzun bir genişlemesi olan bir ağaç olduğunu gösterin. $p \in S$ konumunda hamle sırası Oyuncu I'deyse, $p^\frown m \notin S$ olan $p^\frown m$ hamleleri hakkında ne biliyorsunuz?
+1. $S$'nin, her düğümünün daha uzun bir genişlemesi olan bir ağaç olduğunu gösterin. $p \in S$ konumunda hamle sırası oyuncu I'deyse, $p^\frown m \notin S$ olan $p^\frown m$ hamleleri hakkında ne biliyorsunuz?
 2. $[S]$ uzayında Baire kategori teoremini kullanarak $[S] \cap [p] \subseteq A$ ya da $[S] \cap [p] \cap A = \emptyset$ olacak şekilde bir $p \in S$ bulun.
-3. $[S] \cap [p] \subseteq A$ olsun. Oyuncu I'in $G(A, p)$ oyununda bir kazanma stratejisi olduğunu gösterin. Oyuncu II $S$'de kaldığı sürece Oyuncu I de $S$'de kalır. Oyuncu II $S$'den çıkınca Oyuncu I ne yapar?
+3. $[S] \cap [p] \subseteq A$ olsun. Oyuncu I'in $G(A, p)$ oyununda bir kazanma stratejisi olduğunu gösterin. Oyuncu II $S$'de kaldığı sürece oyuncu I de $S$'de kalır. Oyuncu II $S$'den çıkınca oyuncu I ne yapar?
 4. İspatı bitirin. İspat, $\boldsymbol{\Sigma}^0_2$ olan bir $A$ kümesi için nerede başarısız olur?
 :::
 
 ::: exercise exr:dsdt-ones-program {level=2 compute=true}
-$n$ bit arasındaki birlerin sayısı $m$ ile bölünebiliyorsa Oyuncu I kazanır. `examples/F9/games` paketini kullanın ya da kendi programınızı yazın ve bütün $m \le 8$ ve $n \le 20$ için kazananı bulun. Bir kural ifade edin ve onu ispatlayın. ($m \ge 2$ için çift ve tek $n$'lere ayrı ayrı bakın.)
+$n$ bit arasındaki birlerin sayısı $m$ ile bölünebiliyorsa oyuncu I kazanır. `examples/F9/games` paketini kullanın ya da kendi programınızı yazın ve bütün $m \le 8$ ve $n \le 20$ için kazananı bulun. Bir kural ifade edin ve onu ispatlayın. ($m \ge 2$ için çift ve tek $n$'lere ayrı ayrı bakın.)
 :::
 
 ::: exercise exr:dsdt-lean {level=2 lean=true}
-Sonlu bir oyun ağacı, ya kazananı belirten bir yapraktır ya da sonlu sayıda, ama en az bir, sonraki ağacı olan bir düğümdür. Bu tipi Lean'de tanımlayın. Oyuncuların sırayla hamle yaptığı durumda, Oyuncu I'in ya da Oyuncu II'nin kazanmayı garantileyebilmesinin ne demek olduğunu tanımlayın. İkisinden yalnız birinin bunu yapabildiğini ispatlayın. Bu neden sonlu ağaçlar üzerindeki açık oyunlar için olan teoremdir?
+Sonlu bir oyun ağacı, ya kazananı belirten bir yapraktır ya da sonlu sayıda, ama en az bir, sonraki ağacı olan bir düğümdür. Bu tipi Lean'de tanımlayın. Oyuncuların sırayla hamle yaptığı durumda, oyuncu I'in ya da oyuncu II'nin kazanmayı garantileyebilmesinin ne demek olduğunu tanımlayın. İkisinden yalnız birinin bunu yapabildiğini ispatlayın. Bu neden sonlu ağaçlar üzerindeki açık oyunlar için olan teoremdir?
 :::
 
 ## Konuşalım
 
-- *Bir arkadaşınıza açıklayın.* Oyuncu II'nin beş bitli oyunu neden kaybettiğini @fig:dsdt-opening ile açıklayın. Sonra oyunu Oyuncu II kazanacak şekilde değiştirin ve onun planını arkadaşınızın bulmasını isteyin.
+- *Bir arkadaşınıza açıklayın.* Oyuncu II'nin beş bitli oyunu neden kaybettiğini @fig:dsdt-opening ile açıklayın. Sonra oyunu oyuncu II kazanacak şekilde değiştirin ve onun planını arkadaşınızın bulmasını isteyin.
 - Biri şöyle diyor: “Seçim aksiyomu doğrudur ve belirlenmişlik aksiyomu yanlıştır, bu yüzden belirlenmişlik ilginç değildir.” Ne cevap verirsiniz? $\mathbf{L}(\mathbb{R})$ sınıfını kullanın.
 - *Öğretin.* Banach-Mazur oyununu çizilmiş bir doğru üzerinde aralıklarla oynayın. Oyuncu II bütün rasyonel sayılardan kaçınmak istiyor. Onun planını hangi cümle betimler?
 - Zorlama, Riemann hipotezini karara bağlayamaz ama CH'yi her iki yönde de karara bağlar. O hâlde CH gerçek bir şey hakkında bir soru mudur? “Evet” için bir, “hayır” için bir gerekçe bulun.

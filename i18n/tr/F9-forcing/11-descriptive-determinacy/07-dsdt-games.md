@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Stratejiler
 
 ::: definition def:dsdt-strategy (Oyunlar ve stratejiler)
-$X$ boş olmayan bir küme ve $A \subseteq X^\omega$ olsun. $G_X(A)$ ile gösterilen **sonsuz oyun**da (infinite game) iki oyuncu sırayla $X$'in elemanlarını seçer: I. oyuncu $x_0$'ı seçer, II. oyuncu $x_1$'i seçer, I. oyuncu $x_2$'yi seçer ve bu böyle sürer. $x = (x_0, x_1, x_2, \dots)$ dizisine *oynanış* denir. $x \in A$ ise oynanışı I. oyuncu kazanır, $x \notin A$ ise II kazanır. $X = \omega$ için $G(A)$ yazarız.
+$X$ boş olmayan bir küme ve $A \subseteq X^\omega$ olsun. $G_X(A)$ ile gösterilen **sonsuz oyun**da (infinite game) iki oyuncu sırayla $X$'in elemanlarını seçer: oyuncu I $x_0$'ı seçer, oyuncu II $x_1$'i seçer, oyuncu I $x_2$'yi seçer ve bu böyle sürer. $x = (x_0, x_1, x_2, \dots)$ dizisine *oynanış* denir. $x \in A$ ise oynanışı oyuncu I kazanır, $x \notin A$ ise II kazanır. $X = \omega$ için $G(A)$ yazarız.
 
 I'in bir *stratejisi*, çift uzunluktaki sonlu dizilerden $X$'e giden bir $\tau$ fonksiyonudur. Bütün $k$'ler için $x_{2k} = \tau(x \restriction 2k)$ ise oynanış $\tau$'ya *uyar*. II'nin bir stratejisi, tek uzunluktaki sonlu dizilerden $X$'e giden bir $\rho$ fonksiyonudur ve bütün $k$'ler için $x_{2k + 1} = \rho(x \restriction (2k + 1))$ ise oynanış $\rho$'ya uyar. Oyuncusu, kendisine uyan her oynanışı kazanan bir stratejiye **kazanma stratejisi** (winning strategy) denir. Oyunculardan birinin kazanma stratejisi varsa oyuna **belirlenmiş oyun** (determined game) denir.
 :::
@@ -24,7 +24,7 @@ Bir hamle yasaksa ilk yasak hamleyi yapan oyuncu kaybeder. Bunu $A$'nın içine 
 
 ## Açık oyunlar
 
-$X^\omega$ kümesinin topolojisi, $X = \omega$ için olduğu gibi, $[p] = \{x : p \subseteq x\}$ temel açık kümeleriyle verilir. I. oyuncu, açık bir $A$ kümesiyle oynanan bir oyunu $[p] \subseteq A$ olan bir $p$ konumuna ulaşırsa kazanır. Demek ki kazandığı her oynanış sonlu sayıda hamleden sonra kazanılmıştır. Bu, sondan geriye doğru gitmek için yeterlidir, ama adımlar artık ordinallerle sayılır.
+$X^\omega$ kümesinin topolojisi, $X = \omega$ için olduğu gibi, $[p] = \{x : p \subseteq x\}$ temel açık kümeleriyle verilir. Oyuncu I, açık bir $A$ kümesiyle oynanan bir oyunu $[p] \subseteq A$ olan bir $p$ konumuna ulaşırsa kazanır. Demek ki kazandığı her oynanış sonlu sayıda hamleden sonra kazanılmıştır. Bu, sondan geriye doğru gitmek için yeterlidir, ama adımlar artık ordinallerle sayılır.
 
 ::: theorem thm:dsdt-gale-stewart (Gale ve Stewart)
 $X$ iyi sıralaması olan bir küme, $A \subseteq X^\omega$ da açık veya kapalı olsun. O zaman $G_X(A)$ belirlenmiştir. Bu, ZF'nin bir teoremidir.
@@ -39,7 +39,7 @@ $A$ açık olsun. Ordinaller üzerinde özyinelemeyle konumlardan oluşan $W_\al
 
 $W = \bigcup_\alpha W_\alpha$ olsun. $p \in W$ konumunun *rankı*, $p \in W_\alpha$ olan en küçük $\alpha$'dır.
 
-*Durum 1: $\emptyset \in W$.* I. oyuncu şöyle oynar: $W$'nin rankı pozitif olan bir konumunda, daha küçük bir ranka götüren en küçük hamleyi yapar. II'nin $W$ içindeki pozitif ranklı bir konumdan yaptığı her hamle de daha küçük bir ranka götürür. Demek ki ranklar, sonlu sayıda hamleden sonra rank $0$ olana kadar azalır. Bundan sonra ne olursa olsun oynanış $A$ içindedir. Demek ki I'in kazanma stratejisi vardır.
+*Durum 1: $\emptyset \in W$.* Oyuncu I şöyle oynar: $W$'nin rankı pozitif olan bir konumunda, daha küçük bir ranka götüren en küçük hamleyi yapar. II'nin $W$ içindeki pozitif ranklı bir konumdan yaptığı her hamle de daha küçük bir ranka götürür. Demek ki ranklar, sonlu sayıda hamleden sonra rank $0$ olana kadar azalır. Bundan sonra ne olursa olsun oynanış $A$ içindedir. Demek ki I'in kazanma stratejisi vardır.
 
 *Durum 2: $\emptyset \notin W$.* $p \notin W$ ise ve hamle sırası I'de ise bütün $p^\frown m$ konumları $W$'nin dışındadır. $p \notin W$ ise ve hamle sırası II'de ise en az bir $p^\frown m$ konumu $W$'nin dışındadır. Aksi hâlde her $p^\frown m$ konumunun bir rankı olurdu ve $p$, bütün bu ranklardan büyük olan her $\alpha$ için $W_\alpha$ içinde olurdu. Bu yüzden II her zaman $W$'nin dışında kalan en küçük hamleyi yapar. $x$ böyle bir oynanış olsun ve $x \in A$ olduğunu varsayalım. $A$ açık olduğundan en az bir $n$ için $[x \restriction n] \subseteq A$ olur, dolayısıyla $x \restriction n \in W_0$ olur. Bu bir çelişkidir. Demek ki II'nin kazanma stratejisi vardır.
 
@@ -49,11 +49,11 @@ $W = \bigcup_\alpha W_\alpha$ olsun. $p \in W$ konumunun *rankı*, $p \in W_\alp
 Bu, **Gale-Stewart teoremi**dir (Gale-Stewart theorem). $X$'in iyi sıralaması en küçük iyi hamleyi seçer, bu yüzden seçim aksiyomuna ihtiyacımız yoktur.
 
 ::: example ex:dsdt-open-ranks (Sonsuz ranklı bir açık oyun)
-I. oyuncu anlamı olmayan bir ilk hamle yapar. Sonra II bir $n$ sayısı söyler. I. oyuncu, sonraki $n$ hamlesinin her biri $1$ ise kazanır. II ne yaparsa yapsın, I bunu yapabilir. Ranklar nedir? @fig:dsdt-open-game bunları gösteriyor.
+Oyuncu I anlamı olmayan bir ilk hamle yapar. Sonra II bir $n$ sayısı söyler. Oyuncu I, sonraki $n$ hamlesinin her biri $1$ ise kazanır. II ne yaparsa yapsın, I bunu yapabilir. Ranklar nedir? @fig:dsdt-open-game bunları gösteriyor.
 
 $r_k$, hamle sırasının I'de olduğu ve I'in hâlâ $k$ tane bir yazması gereken bir konumun rankı olsun. O zaman $r_0 = 0$ ve $r_1 = 1$ olur. $k \ge 2$ için I bir tane bir yazar, sonra II herhangi bir hamle yapar, sonra I'in $k - 1$ tane bire ihtiyacı kalır. Demek ki $r_k = r_{k - 1} + 2$ ve $k \ge 1$ için $r_k = 2k - 1$ olur. II'nin $n$'yi söylemesinden önceki konumda bütün $r_n$ sayıları ranktan küçük olmalıdır ve rank $\omega$'dır. Demek ki boş konumun rankı $\omega + 1$'dir.
 
-$\omega$ rankı şunu söyler: sonlu sayıda hamleden sonra kazanacağım, ama II konuşmadan önce kaç hamle olduğunu kimse bilmez.
+$\omega$ rankı şunu söyler: sonlu sayıda hamleden sonra kazanacağım, ama II konuşmadan önce bunun kaç hamle süreceğini kimse bilmez.
 :::
 
 ::: figure fig:dsdt-open-game {fig=f9-dsdt-open-game width=0.95}
@@ -107,7 +107,7 @@ Demek ki $\tau_\alpha$ stratejisi kazanma stratejisi değildir, çünkü I, $a_\
 Bu ispat $A$'nın bir tanımını vermez. $\mathbf{V} = \mathbf{L}$ ise seçimleri $<_{\mathbf{L}}$ sıralaması yapar ve o zaman düşük bir projektif düzeyden bir $A$ kümesi yeterlidir. Böyle bir varsayım olmadan $A$ ne kadar karmaşık olmalıdır?
 
 ::: check chk:dsdt-games
-1. I. oyuncu $x_1 = x_0 + 1$ ise kazanıyor. Boş konumun rankı nedir? Kim kazanır?
+1. Oyuncu I $x_1 = x_0 + 1$ ise kazanıyor. Boş konumun rankı nedir? Kim kazanır?
 2. $A \subseteq \mathcal{N}$ tek bir elemanı olan bir küme olsun. $G(A)$ oyununu hangi oyuncu kazanır? Stratejiyi verin.
 3. @thm:dsdt-gale-stewart ispatının hangi adımında $A$'nın açık olduğunu kullanıyoruz? Sonsuz sayıda bir içeren dizilerin kümesi için bu adımda ne ters gider?
 4. İki oyuncu, her oynanışın sonlu sayıda hamleden sonra bittiği ama uzunluk için bir sınırın olmadığı bir oyun oynuyor. Beraberlik yok. Oyunculardan birinin kazanma stratejisi var mıdır?

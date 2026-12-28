@@ -86,7 +86,7 @@ $$ c \wedge b \wedge \lVert \pi = \upsilon \rVert \le \bigvee_{(\xi, d) \in \rho
 
 *Madde 5.* Sol taraf, $\lVert \sigma = \tau \rVert \wedge a \wedge \lVert \rho = \pi \rVert$ elemanlarının $(\pi, a) \in \sigma$ üzerinden supremumudur. Burada $\lVert \sigma = \tau \rVert \wedge a \le \lVert \pi \in \tau \rVert$ eşitsizliği, $\lVert \sigma \subseteq \tau \rVert$ değerinin tanımı gereğince doğrudur. Madde 4 gereğince $\lVert \rho = \pi \rVert \wedge \lVert \pi \in \tau \rVert \le \lVert \rho \in \tau \rVert$ olur.
 
-*Madde 6.* Formül üzerinde tümevarım kullanırız. $e = \lVert \sigma = \tau \rVert$ olsun. $\bot$ formülünün değeri iki tarafta da $0$'dır. $x \in \rho$, $\rho \in x$, $x = \rho$ ve $\rho = x$ için iddia, 2 ile 5 arasındaki maddelerden biridir. $x \in x$ ve $x = x$ içinde yerleri birbiri ardınca değiştiririz.
+*Madde 6.* Formül üzerinde tümevarım kullanırız. $e = \lVert \sigma = \tau \rVert$ olsun. $\bot$ formülünün değeri iki tarafta da $0$'dır. $x \in \rho$, $\rho \in x$, $x = \rho$ ve $\rho = x$ için iddia 2, 3, 4 ve 5 numaralı maddelerden biridir. $x \in x$ ve $x = x$ içinde yerleri birbiri ardınca değiştiririz.
 
 $\varphi \to \psi$ için $c = e \wedge \lVert \varphi(\sigma) \to \psi(\sigma) \rVert$ olsun. $\varphi$ için hipotez, $\sigma$ ile $\tau$ yer değiştirmiş olarak, $c \wedge \lVert \varphi(\tau) \rVert \le \lVert \varphi(\sigma) \rVert$ verir. Dolayısıyla $c \wedge \lVert \varphi(\tau) \rVert \le \lVert \psi(\sigma) \rVert \wedge e \le \lVert \psi(\tau) \rVert$. Şimdi @eq:fpax-implies kuralını kullanın.
 

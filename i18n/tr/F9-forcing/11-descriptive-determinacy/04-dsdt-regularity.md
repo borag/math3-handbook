@@ -48,7 +48,7 @@ $\mathcal{I}$, $X$ üzerinde 1 ve 2 özelliklerini taşıyan bir σ-ideal olsun.
 :::
 
 ::: proof
-Zorn lemması gereğince, $\mathcal{I}$'de olmayan ve $A$ ile kesişmeyen, ikişer ikişer ayrık Borel kümelerinden oluşan bir maksimal aile vardır. Özellik 2 gereğince bu aile sayılabilirdir. $\hat{A}$, ailenin birleşiminin tümleyeni olsun. Bu, $A$'yı içeren bir Borel kümesidir. $B \supseteq A$ bir Borel kümesi olsun. $\hat{A} \setminus B$ kümesi Borel'dir, $A$ ile kesişmez ve ailenin bütün üyelerinden ayrıktır. $\mathcal{I}$'de olmasaydı onu aileye ekleyebilirdik.
+Zorn lemması gereğince, $\mathcal{I}$'de olmayan ve $A$ ile kesişmeyen, ikişer ikişer ayrık Borel kümelerinden oluşan bir maksimal aile vardır. Özellik 2 gereğince bu aile sayılabilirdir. $\hat{A}$, ailenin birleşiminin tümleyeni olsun. Bu, $A$'yı kapsayan bir Borel kümesidir. $B \supseteq A$ bir Borel kümesi olsun. $\hat{A} \setminus B$ kümesi Borel'dir, $A$ ile kesişmez ve ailenin bütün üyelerinden ayrıktır. $\mathcal{I}$'de olmasaydı onu aileye ekleyebilirdik.
 :::
 
 ::: theorem thm:dsdt-baire-property (Analitik kümeler düzenlidir)
@@ -64,7 +64,7 @@ O zaman $A_\emptyset = A$ ve $A_t \subseteq C_t$ olur. $C_t$ kümesi açık ve k
 $$ N_t = B_t \setminus \bigcup_{n \in \omega} B_{t^\frown n} $$ {#eq:dsdt-errors}
 $\mathcal{I}$'dedir. Yalnızca sayılabilir çoklukta $t$ vardır, bu yüzden $N = \bigcup_t N_t$ kümesi $\mathcal{I}$'dedir.
 
-*Başka hata yoktur.* $B_\emptyset \setminus N \subseteq A$ olduğunu iddia ediyoruz. $x \in B_\emptyset \setminus N$ olsun. $x \notin N_\emptyset$ olduğundan, $x \in B_{(y_0)}$ olan bir $y_0$ vardır. $x \notin N_{(y_0)}$ olduğundan, $x \in B_{(y_0, y_1)}$ olan bir $y_1$ vardır ve bu böyle sürer. Bu, bütün $n$'ler için $x \in B_{y \restriction n} \subseteq C_{y \restriction n}$ olacak şekilde bir $y \in \mathcal{N}$ verir; burada $y$ bütün $n$'ler için aynıdır. Demek ki bütün $n$'ler için $(x \restriction n, y \restriction n) \in T$ olur ve $x \in A$ elde edilir.
+*Başka hata yoktur.* $B_\emptyset \setminus N \subseteq A$ olduğunu iddia ediyoruz. $x \in B_\emptyset \setminus N$ olsun. $x \notin N_\emptyset$ olduğundan, $x \in B_{(y_0)}$ olan bir $y_0$ vardır. $x \notin N_{(y_0)}$ olduğundan, $x \in B_{(y_0, y_1)}$ olan bir $y_1$ vardır ve bu böyle sürer. Bu, öyle bir $y \in \mathcal{N}$ verir ki bütün $n$'ler için $x \in B_{y \restriction n} \subseteq C_{y \restriction n}$ olur. Demek ki bütün $n$'ler için $(x \restriction n, y \restriction n) \in T$ olur ve $x \in A$ elde edilir.
 
 Demek ki $B_\emptyset \setminus N \subseteq A \subseteq B_\emptyset$ olur ve $A$, $B_\emptyset$ Borel kümesinden $\mathcal{I}$'nin bir üyesi kadar farklıdır. Koanalitik kümeler için tümleyenleri alırız.
 :::

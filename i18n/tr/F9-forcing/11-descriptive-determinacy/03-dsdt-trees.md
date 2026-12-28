@@ -29,7 +29,7 @@ Bir $y$ gerçek sayısı, ancak ve ancak bütün $n$ için $(x \restriction n, y
 ::: example ex:dsdt-trees (İki ağaç)
 *Kapalı bir küme.* $F \subseteq \mathcal{C}$, ardışık iki bir içermeyen bit dizilerinin kümesi olsun. Bir dizinin $F$'de olmadığı sonlu sayıda bite bakarak görülür, bu yüzden $F$ kapalıdır. Ağacı, $1, 1$ bloğunu içermeyen sonlu dizilerden oluşur. $0$ ile $4$ arasındaki düzeylerde $1, 2, 3, 5, 8$ düğümü vardır. Bunlar Fibonacci sayılarıdır: $0$ ile biten bir düğümün iki çocuğu, $1$ ile biten bir düğümün bir çocuğu vardır.
 
-*Sonsuz çoklukta bir.* @ex:dsdt-infinitely-many içindeki $P$ kümesi kapalı değildir. Tanıklara ihtiyacımız var. $y$, bir bulunan yerlerin bir listesi olsun: $y_0 < y_1 < \dots$ ve bütün $i$ için $x(y_i) = 1$. $T$ ağacı, uzunluğu $n$ olan bir $(s, t)$ ikilisini, $t_0 < t_1 < \dots < t_{n - 1}$ ise ve $t_i < n$ olan her $i$ için $s(t_i) = 1$ ise içerir. $x$'te sonsuz çoklukta bir varsa $T_x$'in bir dalı vardır. $x$'te $m$ yerinden sonra hiç bir yoksa $T_x$'in hiçbir $y$ dalı yoktur, çünkü $y_{m + 1} > m$ yanlış olan bir iddiadır. Ama $T_x$ sonsuzdur. Her $n$ için $(n, n + 1, \dots, 2n - 1)$ dizisini içerir, çünkü bu iddialar $n$ uzunluğunda henüz kontrol edilmemiştir. Demek ki $P$'nin dışındaki bir noktanın üzerindeki ağacın keyfî uzunlukta düğümleri olabilir ve ağaç yine de iyi temelli olabilir.
+*Sonsuz çoklukta bir.* @ex:dsdt-infinitely-many içindeki $P$ kümesi kapalı değildir. Tanıklara ihtiyacımız var. $y$, bir bulunan yerlerin bir listesi olsun: $y_0 < y_1 < \dots$ ve bütün $i$ için $x(y_i) = 1$. $T$ ağacı, uzunluğu $n$ olan bir $(s, t)$ ikilisini, $t_0 < t_1 < \dots < t_{n - 1}$ ise ve $t_i < n$ olan her $i$ için $s(t_i) = 1$ ise içerir. $x$'te sonsuz çoklukta bir varsa $T_x$'in bir dalı vardır. $x$'te $m$ yerinden sonra birler yoksa $T_x$'in hiçbir $y$ dalı yoktur, çünkü $y_{m + 1} > m$ yanlış olan bir iddiadır. Ama $T_x$ sonsuzdur. Her $n$ için $(n, n + 1, \dots, 2n - 1)$ dizisini içerir, çünkü bu iddialar $n$ uzunluğunda henüz kontrol edilmemiştir. Demek ki $P$'nin dışındaki bir noktanın üzerindeki ağacın keyfî uzunlukta düğümleri olabilir ve ağaç yine de iyi temelli olabilir.
 :::
 
 ## İyi temelli ağaçlar ve iyi sıralamalar
@@ -71,7 +71,7 @@ $A$ ve $B$ ayrık analitik gerçek sayı kümeleri olsun. O zaman $A \subseteq C
 ::: proof
 $A' \subseteq C$ ve $B' \cap C = \emptyset$ ise $C$, $A'$ kümesini $B'$ kümesinden *ayırır* deriz. $S$ ve $T$, @lem:dsdt-tree-form içindeki gibi $A$ ve $B$ için ağaçlar olsun. Aynı uzunluktaki $(s, u) \in \omega^{<\omega} \times \omega^{<\omega}$ için $A_{s, u}$, $S$'nin $u \subseteq y$ olan bir $(x, y)$ dalının bulunduğu $x \in [s]$ noktalarının kümesi olsun. $B_{s, u}$ kümesini $T$ ile aynı şekilde tanımlayın.
 
-*Parçalar.* $A' = \bigcup_i A'_i$ ve $B' = \bigcup_j B'_j$ sayılabilir birleşimler olsun ve bütün $i, j$ için bir $C_{i, j}$ Borel kümesi $A'_i$ kümesini $B'_j$ kümesinden ayırsın. O zaman $\bigcup_i \bigcap_j C_{i, j}$, $A'$ kümesini $B'$ kümesinden ayırır. Dolayısıyla hiçbir Borel kümesi $A'$ kümesini $B'$ kümesinden ayırmıyorsa, hiçbir Borel kümesi belli bir $A'_i$ kümesini belli bir $B'_j$ kümesinden ayırmaz.
+*Parçalar.* $A' = \bigcup_i A'_i$ ve $B' = \bigcup_j B'_j$ sayılabilir birleşimler olsun ve bütün $i, j$ için bir $C_{i, j}$ Borel kümesi $A'_i$ kümesini $B'_j$ kümesinden ayırsın. O zaman $\bigcup_i \bigcap_j C_{i, j}$, $A'$ kümesini $B'$ kümesinden ayırır. Dolayısıyla hiçbir Borel kümesi $A'$ kümesini $B'$ kümesinden ayırmıyorsa, öyle $i$ ve $j$ vardır ki hiçbir Borel kümesi $A'_i$ kümesini $B'_j$ kümesinden ayırmaz.
 
 *İki dal.* Hiçbir Borel kümesinin $A$'yı $B$'den ayırmadığını varsayalım. $A = A_{\emptyset, \emptyset}$ olur ve $A_{s, u}$, $k, m \in \omega$ için $A_{s^\frown k, u^\frown m}$ kümelerinin birleşimidir. Aynısı $B$ için de geçerlidir. Böylece adım adım öyle $x, y, x', y' \in \mathcal{N}$ buluruz ki her $n$ için hiçbir Borel kümesi $A_{x \restriction n, y \restriction n}$ kümesini $B_{x' \restriction n, y' \restriction n}$ kümesinden ayırmaz. Bu parçaların hiçbiri boş değildir, çünkü öyle olsaydı $\emptyset$ ya da $\mathcal{N}$ onları ayırırdı. Boş olmayan bir $A_{s, u}$ parçası için $(s, u) \in S$ olur. Bu yüzden $(x, y)$, $S$'nin bir dalıdır ve $x \in A$ olur. Aynı şekilde $x' \in B$ olur.
 
@@ -87,7 +87,7 @@ Bir gerçek sayı kümesi, ancak ve ancak hem analitik hem koanalitik ise Boreld
 :::
 
 ::: proof
-Bir Borel kümesi @prop:dsdt-closure gereğince $\boldsymbol{\Delta}^1_1$'dir. $A$ ve tümleyeni analitik olsun. Onları ayıran bir $C$ Borel kümesi $A$'yı içerir ve tümleyenin hiçbir noktasını içermez. Demek ki $C = A$ olur.
+Bir Borel kümesi @prop:dsdt-closure gereğince $\boldsymbol{\Delta}^1_1$'dir. $A$ ve tümleyeni analitik olsun. Onları ayıran bir $C$ Borel kümesi $A$'yı kapsar ve tümleyenin hiçbir noktasını içermez. Demek ki $C = A$ olur.
 :::
 
 Bu, **Suslin teoremi**dir (Suslin's theorem). Bir kümenin aşağıdan sayılabilir sayıda adımla betimlenmesi, biri “evet” ve biri “hayır” için olmak üzere iki tanık aramasıyla aynı şeydir. Bunu hesaplanabilir kümelerle karşılaştırın: bir sayı kümesi, ancak ve ancak küme ve tümleyeni programlarla listelenebiliyorsa hesaplanabilirdir.

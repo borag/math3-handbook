@@ -17,8 +17,8 @@ $$ x = s_0{}^\frown b_0{}^\frown s_1{}^\frown b_1{}^\frown s_2{}^\frown \cdots \
 ve $x \in A$ ise I kazanır. Yani yolun nereye gideceğine tekrar tekrar II karar verir.
 
 ::: theorem thm:dsdt-perfect-set-game (Mükemmel küme oyunu)
-1. Oyuncu I'in bir kazanma stratejisi vardır ancak ve ancak $A$'nın mükemmel bir alt kümesi varsa.
-2. Oyuncu II'nin bir kazanma stratejisi vardır ancak ve ancak $A$ sayılabilirse.
+1. Ancak ve ancak $A$'nın mükemmel bir alt kümesi varsa oyuncu I'in bir kazanma stratejisi vardır.
+2. Ancak ve ancak $A$ sayılabilirse oyuncu II'nin bir kazanma stratejisi vardır.
 :::
 
 ::: proof
@@ -42,8 +42,8 @@ $A$, içinde $0$'ın yalnızca sonlu kez geçtiği $x \in \mathcal{N}$ noktalar�
 :::
 
 ::: theorem thm:dsdt-banach-mazur (Banach ve Mazur)
-1. Oyuncu II'nin bir kazanma stratejisi vardır ancak ve ancak $A$ birinci kategoridense.
-2. Oyuncu I'in bir kazanma stratejisi vardır ancak ve ancak en az bir sonlu $s$ dizisi için $[s] \setminus A$ birinci kategoridense.
+1. Ancak ve ancak $A$ birinci kategoriden ise oyuncu II'nin bir kazanma stratejisi vardır.
+2. Ancak ve ancak en az bir sonlu $s$ dizisi için $[s] \setminus A$ birinci kategoriden ise oyuncu I'in bir kazanma stratejisi vardır.
 :::
 
 ::: proof
@@ -78,7 +78,7 @@ $\mathsf{AD}$ ile birlikte ZF şunları ispatlar:
 :::
 
 ::: proof
-Madde 1, @exr:dsdt-ad-choice alıştırmasıdır. Demek ki $\mathsf{AD}$ altında bu kısmın kullandığı sayılabilir seçim elimizdedir ve madde 2, @cor:dsdt-regularity-from-games ile verilir. Madde 3, @exr:dsdt-covering-game alıştırmasıdır: orada I, $A$'nın bir noktasını oynamaya çalışır, II ise noktaları küçük ölçülü açık kümelerle örter. Madde 4 için gerçek sayıların bir iyi sıralaması olduğunu varsayalım. O zaman @prop:dsdt-undetermined ispatındaki özyineleme çalışır, çünkü stratejiler gerçek sayılarla kodlanır ve her seçimde en küçük oynanış alınabilir. Demek ki belirlenmiş olmayan bir oyun vardır. Doğrudan kanıt @exr:dsdt-ad-no-wellorder alıştırmasındadır.
+Madde 1, @exr:dsdt-ad-choice alıştırmasıdır. Demek ki $\mathsf{AD}$ altında bu kısmın kullandığı sayılabilir seçim elimizdedir ve madde 2, @cor:dsdt-regularity-from-games ile verilir. Madde 3, @exr:dsdt-covering-game alıştırmasıdır: orada I, $A$'nın bir noktasını oynamaya çalışır, II ise noktaları küçük ölçülü açık kümelerle örter. Madde 4 için gerçek sayıların bir iyi sıralaması olduğunu varsayalım. O zaman @prop:dsdt-undetermined ispatındaki özyineleme çalışır, çünkü stratejiler gerçek sayılarla kodlanır ve her seçimde en küçük oynanış alınabilir. Demek ki belirlenmiş olmayan bir oyun vardır. Doğrudan akıl yürütme @exr:dsdt-ad-no-wellorder alıştırmasındadır.
 :::
 
 Madde 2'nin kardinaller için bir sonucu vardır. $\mathsf{AD}$ altında $\omega_1$'den gerçek sayılara birebir fonksiyon yoktur: görüntüsü sayılamaz olurdu, dolayısıyla mükemmel bir alt kümesi olurdu ve o zaman bütün gerçek sayıların bir iyi sıralaması olurdu. Demek ki $\omega_1$ ve $2^\omega$, karşılaştırılamayan iki sayılamaz kardinaldir.

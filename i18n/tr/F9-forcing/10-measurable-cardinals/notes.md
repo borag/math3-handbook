@@ -20,4 +20,4 @@ Kısım 11.9, analitik oyunların belirlenmiş olduğunu göstermek için normal
 
 [@kanamori2003, Kısım 2, 5 ve 7-9] kitabı büyük kardinaller üzerine standart metindir ve onların tarihini de anlatır. [@jech2003, Bölüm 10, 17 ve 18] bölümleri ölçülebilir kardinalleri, ultrakuvvetleri ve $0^\#$'ı ele alır.
 
-Mathlib'de ultrafiltreler `Ultrafilter`, $\kappa$'dan az sayıda kesişim altında kapalı filtreler `CardinalInterFilter`, erişilemez kardinaller de `Cardinal.IsInaccessible` adıyla vardır [@mathlib2026]. Dolayısıyla ölçülebilir kardinalin tanımı orada tek satırda ifade edilebilir. Mathlib'de ölçülebilir kardinallere ve Scott'ın bir teoremine rastlamadık.
+Mathlib'de ultrafiltreler `Ultrafilter`, $\kappa$'dan az sayıda kümenin kesişimi altında kapalı filtreler `CardinalInterFilter`, erişilemez kardinaller de `Cardinal.IsInaccessible` adıyla vardır [@mathlib2026]. Dolayısıyla ölçülebilir kardinalin tanımı orada tek satırda ifade edilebilir. Mathlib'de ölçülebilir kardinallere ve Scott'ın bir teoremine rastlamadık.

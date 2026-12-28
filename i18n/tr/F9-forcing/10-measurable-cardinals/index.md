@@ -13,7 +13,7 @@ Birinden öbürüne geçiş adımı, model teorisinden gelen bir inşadır. Bir 
 @fig:msbl-opening, bütün bunların kaynağı olan ölçü türünü gösteriyor.
 
 ::: figure fig:msbl-opening {fig=f9-msbl-opening width=0.95}
-Değerleri $0$ ve $1$ olan bir ölçü. $\kappa$ kümesini $\kappa$'dan az sayıda parçaya nasıl kesersek keselim, parçalardan tek birinin ölçüsü $1$'dir. Solda: birkaç parçaya bir kesim. Sağda: büyük parçayı yeniden, sonra yine yeniden keseriz ve her seferinde yine bir parça büyüktür.
+Değerleri $0$ ve $1$ olan bir ölçü. $\kappa$ kümesini $\kappa$'dan az sayıda parçaya nasıl kesersek keselim, parçalardan yalnız birinin ölçüsü $1$'dir. Solda: birkaç parçaya bir kesim. Sağda: büyük parçayı yeniden keseriz ve yine bir parça büyüktür.
 :::
 
 Kısım 10.1, Ulam'ın sorusunu ifade eder ve $\omega$'nın neden çok küçük olduğunu gösterir. Kısım 10.2, ölçülebilir kardinalleri tanımlar ve onların erişilemez olduğunu ispatlar. Kısım 10.3, ultrafiltreyi iyileştirir: normal bir ultrafiltre, sonlu kümelerin her boyamasını büyük bir küme üzerinde sabit yapar. Kısım 10.4, evrenin ultrakuvvetini kurar. Kısım 10.5, ultrafiltreleri $j : \mathbf{V} \to M$ gömmelerine, gömmeleri de ultrafiltrelere dönüştürür. Kısım 10.6, Scott teoremini ispatlamak için böyle bir gömme kullanır. Kısım 10.7, ölçülebilir bir kardinal varsa $\mathbf{L}$'nin $\mathbf{V}$'nin yanında ne kadar küçük olduğunu gösterir. Kısım 10.8, ölçülebilir kardinallerin CH hakkında ne söylediğini sorar ve onların üstündeki kardinallere bakar. Kısım 10.9'da bir program, sonlu kümelerde tek renkli kümeler bulur.

@@ -44,7 +44,7 @@ Demek ki Ulam'ın iki değer için sorusunun cevabı evet ise ölçülebilir bir
 
 ## Ölçülebilir bir kardinal erişilemezdir
 
-$\kappa$ üzerinde temel olmayan $\kappa$-tam bir $U$ ultrafiltresini sabit tutalım. Her $\{\xi\}$ kümesinin ölçüsü $0$'dır. $|A| < \kappa$ olan bir $A \subseteq \kappa$ kümesi, böyle kümelerden $\kappa$'dan az sayıda kümenin birleşimidir. Dolayısıyla onun da ölçüsü $0$'dır ve her büyük kümenin elemanlarının sayısı kesin olarak $\kappa$'dır.
+$\kappa$ üzerinde temel olmayan $\kappa$-tam bir $U$ ultrafiltresini sabit tutalım. Her $\{\xi\}$ kümesinin ölçüsü $0$'dır. $|A| < \kappa$ olan bir $A \subseteq \kappa$ kümesi, böyle kümelerden $\kappa$'dan az sayıda kümenin birleşimidir. Dolayısıyla onun da ölçüsü $0$'dır ve her büyük kümenin tam olarak $\kappa$ elemanı vardır.
 
 ::: theorem thm:msbl-inaccessible (Ölçülebilir kardinaller erişilemezdir)
 Her ölçülebilir kardinal erişilemezdir.
@@ -55,12 +55,12 @@ $\kappa$ ve $U$ yukarıdaki gibi olsun. Tanım gereği $\kappa$ sayılamazdır.
 
 *$\kappa$ düzenlidir.* Değilse, $\gamma < \kappa$ ve her $\alpha$ için $|A_\alpha| < \kappa$ olmak üzere $\kappa = \bigcup_{\alpha < \gamma} A_\alpha$ olur. Her $A_\alpha$ kümesinin ölçüsü $0$'dır. $U$ ultrafiltresi $\kappa$-tam olduğundan, sayısı $\kappa$'dan az olan bu kümelerin birleşimi olan $\kappa$'nın ölçüsü $0$'dır. Bu yanlıştır.
 
-*$\kappa$ güçlü limittir.* $\lambda < \kappa$ kardinalinin $2^\lambda \ge \kappa$ koşulunu sağladığını varsayalım. O zaman $\xi < \kappa$ için $\kappa$ tane farklı $s_\xi : \lambda \to 2$ fonksiyonu seçebiliriz. Her $\alpha < \lambda$ için $\kappa$ kümesi şu iki kümenin ayrık birleşimidir:
+*$\kappa$ güçlü limittir.* Bir $\lambda < \kappa$ kardinalinin $2^\lambda \ge \kappa$ koşulunu sağladığını varsayalım. O zaman $\xi < \kappa$ için $\kappa$ tane farklı $s_\xi : \lambda \to 2$ fonksiyonu seçebiliriz. Her $\alpha < \lambda$ için $\kappa$ kümesi şu iki kümenin ayrık birleşimidir:
 $$ \{\xi < \kappa : s_\xi(\alpha) = 0\} \quad \text{ve} \quad \{\xi < \kappa : s_\xi(\alpha) = 1\} . $$ {#eq:msbl-decision}
 Bunlardan yalnız biri büyüktür. Ona $A_\alpha$ diyelim ve $t(\alpha) \in \{0, 1\}$ onun değeri olsun. Bu, bir $t : \lambda \to 2$ fonksiyonu tanımlar. $A = \bigcap_{\alpha < \lambda} A_\alpha$ kümesi $\lambda < \kappa$ tane büyük kümenin kesişimidir, bu yüzden büyüktür. Ama $\xi \in A$ olması, bütün $\alpha < \lambda$ için $s_\xi(\alpha) = t(\alpha)$ demektir, yani $s_\xi = t$ olur. En çok bir $\xi$ bu özelliği taşır. Dolayısıyla $A$'nın en çok bir elemanı vardır ve ölçüsü $0$'dır. Bu bir çelişkidir.
 :::
 
-İkinci bölüm, uzunluğu en çok $\lambda$ olan bütün sıfır ve bir dizilerinin ağacında bir yürüyüştür. @fig:msbl-inaccessible bunu gösteriyor. Her düğümde sola mı sağa mı gideceğimize ultrafiltre karar verir. Yürüyüşün $\lambda$ adımı vardır ve bütün adımlardan sonra küme hâlâ büyüktür. Ama yalnızca bir daldan oluşur.
+İspatın ikinci kısmı, uzunluğu en çok $\lambda$ olan bütün sıfır ve bir dizilerinin ağacında bir yürüyüştür. @fig:msbl-inaccessible bunu gösteriyor. Her düğümde sola mı sağa mı gideceğimize ultrafiltre karar verir. Yürüyüşün $\lambda$ adımı vardır ve bütün adımlardan sonra küme hâlâ büyüktür. Ama yalnızca bir daldan oluşur.
 
 ::: figure fig:msbl-inaccessible {fig=f9-msbl-inaccessible width=0.75}
 Karar ağacının ilk düzeyleri. Her $\xi < \kappa$ bir $s_\xi$ dalıdır. Her adımda iki yarıdan biri büyüktür ve kalın $t$ yolu oraya gider. $\lambda < \kappa$ adımdan sonra hâlâ yolun üzerinde olan noktalar büyük bir küme oluşturur, ama hepsinin dalı aynıdır.

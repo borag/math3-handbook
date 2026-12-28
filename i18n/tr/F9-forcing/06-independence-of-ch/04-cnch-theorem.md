@@ -46,7 +46,7 @@ Bir $M[G]$ modeli elimizdeki bir kümedir. Cohen'in teoremi ise ispatlar hakkın
 *Madde 2.* ZF tutarlı olsun. @thm:gchl-consistency gereğince GCH ile birlikte ZFC tutarlıdır. CH, GCH'nin bir parçasıdır, bu yüzden ZFC $\neg$CH'yi ispatlamaz. Ayrıca ZFC tutarlıdır ve madde 1 gereğince $\neg$CH ile birlikte ZFC tutarlıdır. Bu yüzden ZFC, CH'yi ispatlamaz.
 :::
 
-Cildin dönüm noktası budur: **süreklilik hipotezinin bağımsızlığı** (independence of the continuum hypothesis). Varsayım atılamaz. ZF tutarsızsa her cümleyi ispatlar, CH'yi ve $\neg$CH'yi de ispatlar.
+Cildin kilometre taşı budur: **süreklilik hipotezinin bağımsızlığı** (independence of the continuum hypothesis). Varsayım atılamaz. ZF tutarsızsa her cümleyi ispatlar, CH'yi ve $\neg$CH'yi de ispatlar.
 
 @fig:cnch-milestone hikâyenin üç modelini gösteriyor. $\mathbf{L}$'de süreklilik $\aleph_1$'dir, çünkü $\mathbf{L}$'nin her gerçek sayısı sayılabilir bir aşamada ortaya çıkar. $M$'den yukarıya, $M[G]$'ye çıkarız ve $M$'de olmayan gerçek sayılar ekleriz.
 

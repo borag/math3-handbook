@@ -10,13 +10,13 @@ Artık kümeler teorisinin modellerini iki yolla kurabilirsiniz. Evrenin içinde
 
 ## F16 Büyük Kardinaller ve İç Modeller
 
-Bölüm 10 bir ölçülebilir kardinalde durdu. Kısım 10.8, Woodin kardinallerinin ve süperkompakt kardinallerin adını andı ve onlar hakkında hiçbir şey ispatlamadı. F16 bu merdiveni tırmanır ve alt basamaklar için $\mathbf{L}$'nin rolünü oynayan iç modeller kurar. Kilometre taşı Martin ve Steel'in teoremidir: sonsuz sayıda Woodin kardinali varsa, gerçek sayıların her projektif kümesi belirlenmiştir.
+Bölüm 10 tek bir ölçülebilir kardinalde durdu. Kısım 10.8, Woodin kardinallerinin ve süperkompakt kardinallerin adını andı ve onlar hakkında hiçbir şey ispatlamadı. F16 bu merdiveni tırmanır ve alt basamaklar için $\mathbf{L}$'nin rolünü oynayan iç modeller kurar. Kilometre taşı Martin ve Steel'in teoremidir: sonsuz sayıda Woodin kardinali varsa, gerçek sayıların her projektif kümesi belirlenmiştir.
 
 ## F17 Betimsel Kümeler Teorisi ve Borel Kombinatoriği
 
 Bölüm 11, Borel kümelerini ve projektif kümeleri tanımladı ve açık oyunların belirlenmiş olduğunu ispatladı. F17 bütün Borel oyunlarının belirlenmiş olduğunu ispatlar ve boyamanın Borel olması gerekirse çizgeler üzerine hangi teoremlerin ayakta kaldığını sorar. Kilometre taşı, Marks'ın $d + 1$ renk gerektiren $d$ dereceli Borel çizgeleri üzerine teoremidir. Ayrıca D3 ve N16 gerekir.
 
-## G43 Kümeler Teorisi Açısından Topoloji
+## G43 Küme Teorik Topoloji
 
 Kısım 3.7, $\mathbf{L}$ içinde bir Suslin doğrusu buldu ve Kısım 9.7, Suslin doğrusu olmayan bir model verdi. Topolojik uzaylar hakkındaki sorular sık sık böyle davranır. G43 bu tür soruları Bölüm 3 ve 9'un aksiyomları ve modelleriyle karara bağlar. Kilometre taşı Moore'un 2006 tarihli uzayıdır. Bu uzay, başka bir aksiyom olmadan ZFC'de vardır: regülerdir, kalıtsal Lindelöf'tür ve ayrılabilir değildir. Ayrıca G27 gerekir.
 
@@ -38,7 +38,7 @@ Kısım 9.9'dan sonraki Bağlantı kısmı, Shelah'ın Whitehead problemi üzeri
 
 ## Başka kitaplar
 
-Beş kitap, her biri kendi sırası ve zevkiyle, bu kitabın konularının büyük bir bölümünü kapsar.
+Beş kitap, her biri kendi sırası ve zevkiyle, bu kitabın konularının büyük bir kısmını kapsar.
 
 - K. Kunen, *Set Theory*, bu kitaba en yakın olanıdır. Modelleri, $\mathbf{L}$'yi, zorlamayı ve yinelemeli zorlamayı işler ve birçok alıştırma içerir. Onu Bölüm 1-9'un yanında okuyun.
 - T. Jech, *Set Theory*, büyük başvuru kitabıdır. Bu kitabın neredeyse tamamını ve F16'nın büyük bir kısmını içerir.

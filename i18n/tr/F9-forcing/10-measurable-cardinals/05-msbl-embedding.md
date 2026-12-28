@@ -11,12 +11,12 @@ reviewed_by: ""
 ## Gömmeler ve yerinden oynayan ilk ordinal
 
 ::: definition def:msbl-embedding (Evrenin elemanter gömmesi)
-$M$ geçişken bir sınıf ve $j : \mathbf{V} \to M$ bir sınıf fonksiyonu olsun; her ikisi de parametreli formüllerle verilmiş olsun. Her $\varphi$ formülü ve bütün $x_1, \dots, x_n$ kümeleri için
+$M$ geçişken bir sınıf ve $j : \mathbf{V} \to M$ bir sınıf fonksiyonu olsun; her ikisi de parametreli formüllerle verilmiş olsun. Her $\varphi$ formülü ve bütün $x_1, \dots, x_n$ kümeleri için şu denklik geçerli olsun:
 $$ \varphi(x_1, \dots, x_n) \iff \varphi^M(j(x_1), \dots, j(x_n)) . $$ {#eq:msbl-elementary-general}
-sağlanıyorsa $j$'ye $M$ içine bir **evrenin elemanter gömmesi** (elementary embedding of the universe) deriz. Birim fonksiyon değilse $j$ *aşikâr olmayan* bir gömmedir. $j(\alpha) \ne \alpha$ olan en küçük $\alpha$ ordinaline, $j$ için **elemanter gömmenin kritik noktası** (critical point of an elementary embedding) denir. Bunu $\operatorname{crit}(j)$ ile gösteririz.
+O zaman $j$'ye $M$ içine bir **evrenin elemanter gömmesi** (elementary embedding of the universe) deriz. Birim fonksiyon değilse $j$ *aşikâr olmayan* bir gömmedir. $j(\alpha) \ne \alpha$ olan en küçük $\alpha$ ordinaline, $j$ için **elemanter gömmenin kritik noktası** (critical point of an elementary embedding) denir. Bunu $\operatorname{crit}(j)$ ile gösteririz.
 :::
 
-“Her formül için” sözü bunu bir şema yapar. Böyle bir $j$ vardır dediğimizde her zaman belirli bir $j$'yi kastederiz ya da yalnızca sonlu sayıda $\varphi$ formülü kullanır ve bunu söyleriz. $x = y$ ve $x \in y$ formülleri, $j$'nin birebir olduğunu ve ancak ve ancak $j(x) \in j(y)$ ise $x \in y$ olduğunu gösterir. Ama $j(x)$ görüntüsünün genellikle $y \in x$ için $j(y)$ kümelerinden daha fazla elemanı vardır.
+“Her formül için” sözü bunu bir şema yapar. Böyle bir $j$ vardır dediğimizde her zaman belirli bir $j$'yi kastederiz ya da yalnızca sonlu sayıda $\varphi$ formülü kullanır ve bunu söyleriz. $x = y$ ve $x \in y$ formülleri, $j$'nin birebir olduğunu ve ancak ve ancak $j(x) \in j(y)$ ise $x \in y$ olduğunu gösterir. Ama $j(x)$ görüntüsünün genellikle, $y \in x$ için $j(y)$ kümelerinden başka elemanları da vardır.
 
 ::: lemma lem:msbl-critical (Yerinden oynayan bir ilk ordinal vardır)
 $j : \mathbf{V} \to M$ evrenin bir elemanter gömmesi olsun.
@@ -66,13 +66,13 @@ Madde 1, @eq:msbl-elementary, @thm:msbl-ultrapower-wf ve @prop:msbl-identity iç
 
 *Madde 2.* Fikir şudur. $\kappa$ ordinali $j(\kappa)$'nın bir elemanıdır ve $\alpha < \kappa$ olmak üzere $j(\alpha)$ biçiminde değildir. Dolayısıyla yeni bir noktadır ve bir $X$ kümesini, $j(X)$'in bu noktayı içerip içermediğini sorarak ölçeriz.
 
-Yalnızca $\Delta_0$ formülleri kullanırız ve @thm:absm-delta-zero gereğince bunlar $M$'de ve $\mathbf{V}$'de aynı anlama gelir. Dolayısıyla $j$, bir $\Delta_0$ tanımı olan her kavrama saygı gösterir: $j(X \cap Y) = j(X) \cap j(Y)$, $j(X \setminus Y) = j(X) \setminus j(Y)$ olur ve $X \subseteq Y$ olması $j(X) \subseteq j(Y)$ olmasını gerektirir. $f$, tanım kümesi $A$ olan bir fonksiyonsa, $j(f)$ tanım kümesi $j(A)$ olan bir fonksiyondur ve $a \in A$ için $j(f)(j(a)) = j(f(a))$ olur.
+Yalnızca $\Delta_0$ formülleri kullanırız ve @thm:absm-delta-zero gereğince bunlar $M$'de ve $\mathbf{V}$'de aynı anlama gelir. Dolayısıyla $j$, bir $\Delta_0$ tanımı olan her kavramı korur: $j(X \cap Y) = j(X) \cap j(Y)$, $j(X \setminus Y) = j(X) \setminus j(Y)$ olur ve $X \subseteq Y$ olması $j(X) \subseteq j(Y)$ olmasını gerektirir. $f$, tanım kümesi $A$ olan bir fonksiyonsa, $j(f)$ tanım kümesi $j(A)$ olan bir fonksiyondur ve $a \in A$ için $j(f)(j(a)) = j(f(a))$ olur.
 
 *$U_j$ bir ultrafiltredir.* $\kappa \in j(\kappa)$ olduğundan $\kappa \in U_j$ olur. $j(\emptyset) = \emptyset$ kümesi $\kappa$'yı içermez. Yukarıdaki kurallar $U_j$'nin üst kümeler ve kesişimler altında kapalı olduğunu gösterir. $X \subseteq \kappa$ için $\kappa$ ordinali, $j(X)$ ve $j(\kappa \setminus X) = j(\kappa) \setminus j(X)$ kümelerinden yalnız birindedir. Dolayısıyla $U_j$ bir ultrafiltredir. $\alpha < \kappa$ için $j(\{\alpha\}) = \{j(\alpha)\} = \{\alpha\}$ olur, dolayısıyla $\{\alpha\} \notin U_j$ olur.
 
 *$U_j$, $\kappa$'dan az sayıda kümenin kesişimi altında kapalıdır.* $\gamma < \kappa$ olsun ve $s$, tanım kümesi $\gamma$ ve değerleri $X_\alpha = s(\alpha) \in U_j$ olan bir fonksiyon olsun. $X = \bigcap_{\alpha < \gamma} X_\alpha$ olsun. O zaman $j(s)$, tanım kümesi $j(\gamma) = \gamma$ olan bir fonksiyondur. $\alpha < \gamma$ için $j(s)(\alpha) = j(s)(j(\alpha)) = j(X_\alpha)$ olur. “$X$, $s$'nin değerlerinin kesişimidir” önermesi $\Delta_0$'dır. Dolayısıyla $j(X) = \bigcap_{\alpha < \gamma} j(X_\alpha)$ olur. Bu kümelerin her biri $\kappa$'yı içerir, dolayısıyla $X \in U_j$ olur.
 
-*$\kappa$ sayılamaz bir kardinaldir.* Değilse $|\kappa| = \gamma < \kappa$ olur ve $\kappa$, bir elemanlı $\gamma$ tane kümenin birleşimidir. Bunların tümleyenleri $U_j$'dedir ve kesişimleri boştur; bu, son adımla çelişir. Dolayısıyla $\kappa$ bir kardinaldir ve $\kappa > \omega$ olduğundan sayılamazdır.
+*$\kappa$ sayılamaz bir kardinaldir.* Değilse $|\kappa| = \gamma < \kappa$ olur ve $\kappa$, bir elemanlı $\gamma$ tane kümenin birleşimidir. Bunların tümleyenleri $U_j$'dedir ve kesişimleri boştur; bu, bir önceki adımla çelişir. Dolayısıyla $\kappa$ bir kardinaldir ve $\kappa > \omega$ olduğundan sayılamazdır.
 
 *$U_j$ normaldir.* $f : \kappa \to \kappa$ ve $A = \{\alpha < \kappa : f(\alpha) < \alpha\} \in U_j$ olsun. O zaman $j(A) = \{\alpha < j(\kappa) : j(f)(\alpha) < \alpha\}$ kümesi $\kappa$'yı içerir. Dolayısıyla $\gamma = j(f)(\kappa) < \kappa$ olur. $B = \{\alpha < \kappa : f(\alpha) = \gamma\}$ olsun. O zaman $j(B) = \{\alpha < j(\kappa) : j(f)(\alpha) = j(\gamma)\}$ ve $j(\gamma) = \gamma$ olur. Dolayısıyla $\kappa \in j(B)$ ve $B \in U_j$ olur.
 :::

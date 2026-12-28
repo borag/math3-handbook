@@ -49,7 +49,7 @@ Bütün $k > n$ için $f_{n + 1}(k) < f_n(k)$ olur. Demek ki her $n$ için $\{k 
 Demek ki böyle bir küme üzerinde fonksiyonların sonsuz azalan dizileri yoktur. Bizim için ana özellik budur ve onu iki kez kullanacağız. Kısım 10.3'te bir en küçük fonksiyon verir. Kısım 10.4'te evrenin ultrakuvvetinin iyi temelli olduğunu gösterir.
 
 ::: check chk:msbl-opening
-1. $m$, $S$ üzerinde 1 ile 3 arasındaki özellikleri taşıyan bir fonksiyon olsun ve $f : S \to T$, her $t \in T$ için $m(f^{-1}(\{t\})) = 0$ olan bir dönüşüm olsun. $T$ üzerinde böyle bir fonksiyon bulun.
+1. $m$, $S$ üzerinde 1, 2 ve 3 numaralı özellikleri taşıyan bir fonksiyon olsun ve $f : S \to T$, her $t \in T$ için $m(f^{-1}(\{t\})) = 0$ olan bir dönüşüm olsun. $T$ üzerinde böyle bir fonksiyon bulun.
 2. $U$, $\langle \{5\} \rangle$ temel ultrafiltresi ise $\omega$ için verilen argüman nerede bozulur? @eq:msbl-descending ile verilen fonksiyonlardan hangileri bu $U$'daki bir küme üzerinde eşittir?
 3. $U$, $S$ üzerinde sayılabilir kesişimler altında kapalı olan bir ultrafiltre olsun ve $g : S \to \mathbb{N}$ bir fonksiyon olsun. $g$'nin $U$'daki bir küme üzerinde sabit olduğunu gösterin.
 :::

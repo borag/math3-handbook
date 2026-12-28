@@ -45,7 +45,7 @@ $U$, $\kappa$ üzerinde temel olmayan $\kappa$-tam bir ultrafiltre olsun. $V_{\k
 :::
 
 ::: exercise exr:msbl-principal-ult {level=2}
-$U$, $S$ üzerinde, $a$ noktasını içeren kümelerin temel ultrafiltresi olsun. $\operatorname{Ult}(\mathbf{V}, U)$ yapısının çöküşünün $[f]$'yi $f(a)$'ya gönderdiğini gösterin. Buna göre $M = \mathbf{V}$'dir ve $j$ özdeşliktir.
+$U$, $S$ üzerinde, $a$ noktasını içeren kümelerin temel ultrafiltresi olsun. $\operatorname{Ult}(\mathbf{V}, U)$ yapısının çöküşünün $[f]$'yi $f(a)$'ya gönderdiğini gösterin. Buna göre $M = \mathbf{V}$'dir ve $j$ birim fonksiyondur.
 :::
 
 ::: exercise exr:msbl-limits {level=2}

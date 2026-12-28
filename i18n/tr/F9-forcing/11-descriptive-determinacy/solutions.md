@@ -32,7 +32,7 @@ reviewed_by: ""
 ::: answer chk:dsdt-regularity
 1. $O = \mathcal{C}$ kümesi. $P$'nin tümleyeni sayılabilirdir, dolayısıyla birinci kategoridendir.
 2. Özellik 2. $z \in \mathcal{C}$ için $B_z$, bütün $n$ için $x_{2n} = z_n$ olan $x$'lerin kümesi olsun. Bu kümeler kapalı, ayrık ve sayılamazdır ve onlardan sayılamaz çoklukta vardır. Özellik 1 doğrudur, çünkü sayılabilir bir küme Borel kümesidir.
-3. $A^*$, $A$'yı içeren bir Borel kümesi olduğundan, $\hat{A}$ zarfının özelliği $\hat{A} \setminus A^* \in \mathcal{I}$ verir. Aynı yolla $A^* \setminus \hat{A} \in \mathcal{I}$.
+3. $A^*$, $A$'yı kapsayan bir Borel kümesi olduğundan, $\hat{A}$ zarfının özelliği $\hat{A} \setminus A^* \in \mathcal{I}$ verir. Aynı yolla $A^* \setminus \hat{A} \in \mathcal{I}$.
 4. İki yerde. $B_{t^\frown n}$ kümelerinin birleşimi bir Borel kümesi olmalıdır ve $N_t$ hatalarının $N$ birleşimi $\mathcal{I}$ içinde olmalıdır. Her ikisi de yalnızca sayılabilir çoklukta $t$ düğümü olmasını gerektirir.
 :::
 
@@ -54,7 +54,7 @@ reviewed_by: ""
 1. Oyuncu II kazanır: herhangi bir $x_1 \ne x_0 + 1$ yazar. Demek ki $\emptyset \notin W$ ve boş konumun rankı yoktur.
 2. Oyuncu II, $G(\{a\})$ oyununu kazanır. İlk hamlesi $x_1 = a(1) + 1$'dir ve öbür hamleleri serbesttir.
 3. Durum 2'nin sonunda: $x \in A$ olmasından $[x \restriction n] \subseteq A$ olan bir $n$ elde ederiz. Sonsuz sayıda bir içeren diziler için hiçbir sonlu konum kazanmayı garanti etmez. Bütün konumlar $W$'nin dışındadır ve yine de I kazanabilir.
-4. Evet. Bir oynanış bittikten sonra oyuncular anlamı olmayan hamleler yapsın. I'in kazandığı sonsuz oynanışların kümesi açıktır, çünkü gerçek oynanış bittiğinde kazanç kesindir. Olanaklı hamlelerin kümesinin bir iyi sıralamaya ihtiyacı vardır. O zaman @thm:dsdt-gale-stewart uygulanır. Her oynanış için kazanan, sonlu sayıda hamleden sonra bilinir, bu yüzden küme aynı zamanda kapalıdır.
+4. Evet. Bir oynanış bittikten sonra oyuncular anlamı olmayan hamleler yapsın. I'in kazandığı sonsuz oynanışların kümesi açıktır, çünkü gerçek oynanış bittiğinde I'in kazandığı kesindir. Olanaklı hamlelerin kümesinin bir iyi sıralamaya ihtiyacı vardır. O zaman @thm:dsdt-gale-stewart uygulanır. Her oynanış için kazanan, sonlu sayıda hamleden sonra bilinir, bu yüzden küme aynı zamanda kapalıdır.
 :::
 
 ::: answer chk:dsdt-determinacy
@@ -82,7 +82,7 @@ II başlasın. Yine kazanır ama başka bir planla. $0$ yazar, sonra I'in her bi
 ::: solution exr:dsdt-rationals
 Her $\{q\}$ kümesi kapalıdır ve $\mathbb{Q}$, böyle kümelerin sayılabilir bir birleşimidir. Demek ki $\mathbb{Q}$, $\boldsymbol{\Sigma}^0_2$'dir.
 
-$\mathbb{Q}$'nun $\boldsymbol{\Pi}^0_2$ olduğunu varsayalım. O zaman $F_i$ kapalı kümeleriyle $\mathbb{R} \setminus \mathbb{Q} = \bigcup_i F_i$ olur. Hiçbir $F_i$ bir aralık içermez, çünkü her aralık bir rasyonel sayı içerir. Demek ki her $F_i$ hiçbir yerde yoğun olmayan bir kümedir. $\{q\}$ kümeleriyle birlikte $F_i$ kümeleri $\mathbb{R}$'yi örter. Demek ki $\mathbb{R}$, hiçbir yerde yoğun olmayan kümelerin sayılabilir bir birleşimidir. Bu, @thm:baire-category ile çelişir.
+$\mathbb{Q}$'nun $\boldsymbol{\Pi}^0_2$ olduğunu varsayalım. O zaman $F_i$ kapalı kümeleriyle $\mathbb{R} \setminus \mathbb{Q} = \bigcup_i F_i$ olur. Hiçbir $F_i$ bir aralığı kapsamaz, çünkü her aralık bir rasyonel sayı içerir. Demek ki her $F_i$ hiçbir yerde yoğun olmayan bir kümedir. $\{q\}$ kümeleriyle birlikte $F_i$ kümeleri $\mathbb{R}$'yi örter. Demek ki $\mathbb{R}$, hiçbir yerde yoğun olmayan kümelerin sayılabilir bir birleşimidir. Bu, @thm:baire-category ile çelişir.
 :::
 
 ::: solution exr:dsdt-finite-win
@@ -114,7 +114,7 @@ $U$'nun böyle bir küme olduğunu varsayalım. $x \mapsto (x, x)$ dönüşümü
 :::
 
 ::: solution exr:dsdt-borel-continuum
-$B$ kümesi @prop:dsdt-closure gereğince analitiktir. @thm:dsdt-perfect-set gereğince mükemmel bir alt kümesi vardır ve bu küme, birebir bir $\mathcal{C} \to \mathcal{N}$ dönüşümünün görüntüsünü içerir. Demek ki $\mathcal{C}$'den $B$'ye birebir bir fonksiyon vardır. $\mathcal{N}$'den $\mathcal{C}$'ye birebir bir fonksiyon vardır: $x$'i $x_0$ tane bir, bir sıfır, $x_1$ tane bir, bir sıfır diye yazın ve böyle sürdürün. Demek ki $\mathcal{N}$'den $B$'ye birebir bir fonksiyon vardır ve $B \subseteq \mathcal{N}$'dir. Cantor, Schröder ve Bernstein teoremi gereğince birebir örten bir fonksiyon vardır.
+$B$ kümesi @prop:dsdt-closure gereğince analitiktir. @thm:dsdt-perfect-set gereğince mükemmel bir alt kümesi vardır ve bu küme, birebir bir $\mathcal{C} \to \mathcal{N}$ dönüşümünün görüntüsünü kapsar. Demek ki $\mathcal{C}$'den $B$'ye birebir bir fonksiyon vardır. $\mathcal{N}$'den $\mathcal{C}$'ye birebir bir fonksiyon vardır: $x$'i $x_0$ tane bir, bir sıfır, $x_1$ tane bir, bir sıfır diye yazın ve böyle sürdürün. Demek ki $\mathcal{N}$'den $B$'ye birebir bir fonksiyon vardır ve $B \subseteq \mathcal{N}$'dir. Cantor, Schröder ve Bernstein teoremi gereğince birebir örten bir fonksiyon vardır.
 
 *Borel kümelerinin sayısı.* Her analitik küme, $\omega \times \omega$ üzerindeki bir $T$ ağacı için $[T]$'nin izdüşümüdür. Böyle bir ağaç sayılabilir bir kümenin alt kümesidir, bu yüzden en çok $2^{\aleph_0}$ analitik küme ve en çok o kadar Borel kümesi vardır. Tek elemanlı kümeler, en az $2^{\aleph_0}$ tane olduğunu gösterir. Gerçek sayıların bütün kümelerinin sayısı $2^{|\mathcal{N}|} = 2^{2^{\aleph_0}}$'dır. Cantor teoremi gereğince bu sayı daha büyüktür. Demek ki gerçek sayı kümelerinin çoğu Borel kümesi değildir.
 :::
@@ -155,7 +155,7 @@ Son soru için $A = \{x : x_0 = 0\}$ olsun. Oyuncu I, $G(A)$ oyununu $x_0 = 0$ i
 :::
 
 ::: solution exr:dsdt-ad-no-wellorder
-Gerçek sayıların bir iyi sıralaması olduğunu varsayalım ve $\kappa$, $\mathcal{C}$ ile eşgüçlü olan en küçük ordinal olsun. Bir $P \subseteq \mathcal{C}$ mükemmel kümesi $[T]$ biçimindedir ve $T$ ağacı bir gerçek sayıyla kodlanabilir. Demek ki $\mathcal{C}$'nin bütün mükemmel alt kümelerinin bir $(P_\alpha)_{\alpha < \kappa}$ listesi vardır. Her $P_\alpha$, $\mathcal{C}$'nin birebir bir görüntüsünü içerir, bu yüzden $\kappa$ ile eşgüçlüdür.
+Gerçek sayıların bir iyi sıralaması olduğunu varsayalım ve $\kappa$, $\mathcal{C}$ ile eşgüçlü olan en küçük ordinal olsun. Bir $P \subseteq \mathcal{C}$ mükemmel kümesi $[T]$ biçimindedir ve $T$ ağacı bir gerçek sayıyla kodlanabilir. Demek ki $\mathcal{C}$'nin bütün mükemmel alt kümelerinin bir $(P_\alpha)_{\alpha < \kappa}$ listesi vardır. Her $P_\alpha$, $\mathcal{C}$'nin birebir bir görüntüsünü kapsar, bu yüzden $\kappa$ ile eşgüçlüdür.
 
 $\alpha < \kappa$ üzerinde özyinelemeyle $a_\alpha$, $P_\alpha$'nın verilen iyi sıralamaya göre, $\beta < \alpha$ olan bütün $a_\beta$ ve $b_\beta$'lardan farklı en küçük elemanı olsun. $b_\alpha$, $P_\alpha$'nın $a_\alpha$'dan ve $\beta < \alpha$ olan bütün $a_\beta$ ve $b_\beta$'lardan farklı en küçük elemanı olsun. Bu olanaklıdır, çünkü $\kappa$'dan az noktadan kaçınırız. $A = \{a_\alpha : \alpha < \kappa\}$ olsun. Hiçbir $b_\alpha$, $A$ içinde değildir.
 
@@ -188,7 +188,7 @@ ZFC'nin, bu $\varphi$ cümlesinin $\Sigma^1_2$ ya da $\Pi^1_2$ olan bir $\psi$ c
 3. $t \in \mathcal{C}$ olsun. $t$, bir cümlenin numarasında $1$ değerini alıyorsa bu cümleye *$t$-doğru* diyelim. Şu koşulları ele alalım:
 
    - (a) $t$, bir cümlenin numarası olmayan her sayıda $0$ değerini alır. $t$-doğru cümlelerin kümesi ispatlar altında kapalıdır ve her $\varphi$ cümlesi için $\varphi$ ile $\neg \varphi$'den yalnız birini içerir. $\sigma^+$'yı ve genişleme aksiyomunu içerir;
-   - (b) her $\varphi(v)$ formülü için “$\varphi(v)$ olan bir $v$ varsa, $\varphi(v)$ olan tek bir $\vartheta$'ya göre en küçük $v$ vardır” cümlesi $t$-doğrudur.
+   - (b) her $\varphi(v)$ formülü için “$\varphi(v)$ olan bir $v$ varsa, $\varphi(v)$ olan $v$'ler arasında $\vartheta$'ya göre en küçük olan tek bir $v$ vardır” cümlesi $t$-doğrudur.
 
    $t$ bunları sağlasın. “$\varphi(v)$ olan tek bir $v$ vardır” cümlesinin $t$-doğru olduğu $\varphi(v)$ formüllerini alın. “Aynı elemanı tanımlarlar” cümlesi $t$-doğruysa bunlardan ikisine eşit deyin ve her sınıftan numarası en küçük olan formülü alın. “$\varphi$'nin elemanı, $\psi$'nin elemanının bir elemanıdır” cümlesi $t$-doğruysa $\varphi \mathrel{E} \psi$ olsun. Bu, bir $H_t$ yapısı verir. Tanım kümesi sonsuzdur, çünkü her doğal sayı tanımlanabilirdir. Tanım kümesini numaralarız ve $\omega$ üzerinde $t$'ye göre aritmetik olan bir yapı elde ederiz. Formüller üzerinde tümevarımla, bazı elemanlar hakkındaki bir önerme $H_t$ içinde ancak ve ancak onların tanımlarından söz eden cümle $t$-doğruysa doğrudur. “Vardır” adımında (b) koşulu tanımlanabilir bir örnek verir. Demek ki $H_t$ içinde doğru olan cümleler $t$-doğru olanlardır ve $H_t$'nin her elemanı $H_t$ içinde tanımlanabilirdir.
 
@@ -221,7 +221,7 @@ ZFC'nin, bu $\varphi$ cümlesinin $\Sigma^1_2$ ya da $\Pi^1_2$ olan bir $\psi$ c
 
    Her $B' \supseteq A$ Borel kümesi $\mu(B') \ge \mu^*(A)$ eşitsizliğini sağlar, çünkü $B'$'yü ölçüsü neredeyse aynı olan açık kümelerle örtebiliriz. Demek ki $B$, @lem:dsdt-envelope içindeki gibi, sıfır ölçülü kümeler için $A$'nın bir zarfıdır. Onu Zorn lemması olmadan bulduk. Demek ki $\mathsf{AD}$ altında @thm:dsdt-baire-property için verilen ispat ölçü için de işler ve analitik kümeler ölçülebilirdir.
 
-   $Z \subseteq B \setminus A$'nın analitik olduğunu ve sıfır ölçülü bir küme olmadığını varsayalım. O zaman $Z$ ölçülebilirdir ve $\mu(C) > 0$ olan bir $C$ Borel kümesi içerir. $B \setminus C$ Borel kümesi $A$'yı içerir ve ölçüsü $\mu^*(A)$'dan küçüktür, bir çelişki.
+   $Z \subseteq B \setminus A$'nın analitik olduğunu ve sıfır ölçülü bir küme olmadığını varsayalım. O zaman $Z$ ölçülebilirdir ve $\mu(C) > 0$ olan bir $C$ Borel kümesini kapsar. $B \setminus C$ Borel kümesi $A$'yı kapsar ve ölçüsü $\mu^*(A)$'dan küçüktür, bir çelişki.
 
    Şimdi $B \setminus A$ kümesi ve herhangi bir rasyonel $\varepsilon > 0$ için örtme oyununu ele alalım. Madde 3 gereğince I'in kazanma stratejisi yoktur. $\mathsf{AD}$ gereğince II'nin bir kazanma stratejisi vardır ve madde 2 gereğince $\mu^*(B \setminus A) \le \varepsilon$. Demek ki $B \setminus A$ sıfır ölçülü bir kümedir ve $A$ ölçülebilirdir.
 :::
@@ -229,7 +229,7 @@ ZFC'nin, bu $\varphi$ cümlesinin $\Sigma^1_2$ ya da $\Pi^1_2$ olan bir $\psi$ c
 ::: solution exr:dsdt-delta-two
 1. Boş konum $S$ içindedir, çünkü $G(A)$ belirlenmiş değildir. $S$'nin bir elemanının her başlangıç dilimi $S$ içindedir. $p \in S$ olsun ve hamle sırası I'de olsun. I'in en az bir $m$ için $G(A, p^\frown m)$ içinde bir kazanma stratejisi olsaydı, $G(A, p)$ içinde de olurdu. II'nin bütün $m$ için $G(A, p^\frown m)$ içinde bir kazanma stratejisi olsaydı, $G(A, p)$ içinde de olurdu. Her ikisi de yanlıştır. Demek ki en az bir $m$ için $G(A, p^\frown m)$ oyunu belirlenmiş değildir ve $p^\frown m \in S$. $p^\frown m \notin S$ ise $p^\frown m$ konumundaki oyun belirlenmiştir ve onu I kazanmaz. Demek ki II kazanır. Aynı yolla, $p \in S$ konumunda hamle sırası II'deyse ve $p^\frown m \notin S$ ise $p^\frown m$ konumunda I kazanır.
 
-2. $[S]$ kümesi $\mathcal{N}$ içinde kapalıdır ve boş değildir, dolayısıyla bir tam metrik uzaydır. $A$, $\boldsymbol{\Delta}^0_2$ olduğundan hem $A$ hem de tümleyeni kapalı kümelerin sayılabilir birleşimleridir. Demek ki $[S]$, her biri $A$'nın ya da $A$'nın tümleyeninin içinde olan kapalı kümelerin sayılabilir bir birleşimidir. @thm:baire-category gereğince bunlardan biri $[S]$'nin boş olmayan açık bir alt kümesini içerir. Bu alt küme, en az bir $p \in S$ için $[S] \cap [p]$'yi içerir.
+2. $[S]$ kümesi $\mathcal{N}$ içinde kapalıdır ve boş değildir, dolayısıyla bir tam metrik uzaydır. $A$, $\boldsymbol{\Delta}^0_2$ olduğundan hem $A$ hem de tümleyeni kapalı kümelerin sayılabilir birleşimleridir. Demek ki $[S]$, her biri $A$'nın ya da $A$'nın tümleyeninin içinde olan kapalı kümelerin sayılabilir bir birleşimidir. @thm:baire-category gereğince bunlardan biri $[S]$'nin boş olmayan açık bir alt kümesini kapsar. Bu alt küme, en az bir $p \in S$ için $[S] \cap [p]$'yi kapsar.
 
 3. Konum $S$ içindeyken ve hamle sırası I'deyken I, $p'^\frown m \in S$ olan en küçük $m$'yi oynar. Oynanış sonsuza kadar $S$ içinde kalırsa sonuç $[S] \cap [p] \subseteq A$ içindedir ve I kazanır. II, $S$'den çıkan bir hamle yaparsa, adım 1 gereğince yeni $q$ konumunda I'in bir kazanma stratejisi vardır. O andan sonra I bu stratejiyi kullanır. (Yalnızca sayılabilir çoklukta $q$ konumu vardır. Oyundan önce her biri için bir kazanma stratejisi seçeriz.) Demek ki I, $G(A, p)$ oyununu kazanır. Ama $p \in S$, bu oyunun belirlenmiş olmadığını söyler.
 
@@ -298,7 +298,7 @@ theorem determined (b : Bool) (t : GameTree) :
 end GameTree
 ```
 
-`Fin (n + 1)` tipinin en az bir elemanı vardır, bu yüzden her düğümün bir sonraki ağacı vardır. `WinsI` ve `WinsII` fonksiyonlarının ilk argümanı, hamle sırasının oyuncu I'de olup olmadığını söyler. Ağaç üzerinde tümevarımla, “I kazanmayı zorlayamaz” ile “II kazanmayı zorlayabilir” aynı önermedir. “En az bir hamle için” ifadesinin değillemesi “bütün hamleler için değil” anlamındadır, yani hiçbir hamle için sağlanmaz ve tümevarım hipotezi sonraki ağaçları ele alır. Sonra üçüncü hâlin olmazlığı ilkesi iddiayı verir.
+`Fin (n + 1)` tipinin en az bir elemanı vardır, bu yüzden her düğümün bir sonraki ağacı vardır. `WinsI` ve `WinsII` fonksiyonlarının ilk argümanı, hamle sırasının oyuncu I'de olup olmadığını söyler. Ağaç üzerinde tümevarımla, “I kazanmayı garantileyemez” ile “II kazanmayı garantileyebilir” aynı önermedir. “En az bir hamle için sağlanır” ifadesinin değillemesi “hiçbir hamle için sağlanmaz” ifadesidir ve tümevarım hipotezi sonraki ağaçları ele alır. Sonra üçüncü hâlin olmazlığı ilkesi iddiayı verir.
 
 Oynanış sonlu bir ağaçtan çıktığında kazananın bilindiği sonsuz bir oyunu ele alalım. I'in kazandığı oynanışların kümesi açık ve kapalıdır. O zaman @thm:dsdt-gale-stewart için verilen ispatta bütün ranklar sonludur ve $W_\alpha$ kümeleri için özyineleme, ağaç üzerindeki özyinelemedir.
 :::

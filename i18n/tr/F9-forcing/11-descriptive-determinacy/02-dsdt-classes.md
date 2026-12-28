@@ -10,13 +10,13 @@ Gerçek sayı kümelerini, onları tanımlamak için neye ihtiyaç duyduğumuza 
 
 ## Uzaylar
 
-Doğal sayıların bütün dizilerinin $\mathcal{N} = \omega^\omega$ uzayını (@def:cplt-baire-sequence-space) ve bunun, bit dizilerinden oluşan kapalı alt kümesi $\mathcal{C} = 2^\omega$'yı, yani *Cantor uzayı*nı kullanırız. Bu bölümde $\mathcal{N}$'nin bir elemanına *gerçek sayı* denir. Doğal sayıların sonlu dizilerinin kümesi $\omega^{<\omega}$'dır. $s \in \omega^{<\omega}$ dizisinin uzunluğu $\operatorname{len}(s)$, $s$ dizisinin ardından $t$ gelince oluşan dizi $s^\frown t$ ve $x$'in ilk terimlerinden oluşan dizi $x \restriction n$ ile gösterilir; burada $n$ tane terim, $x$ dizisinden alınır. $s \in \omega^{<\omega}$ için şu küme,
+Doğal sayıların bütün dizilerinin $\mathcal{N} = \omega^\omega$ uzayını (@def:cplt-baire-sequence-space) ve bunun, bit dizilerinden oluşan kapalı alt kümesi $\mathcal{C} = 2^\omega$'yı, yani *Cantor uzayı*nı kullanırız. Bu bölümde $\mathcal{N}$'nin bir elemanına *gerçek sayı* denir. Doğal sayıların sonlu dizilerinin kümesi $\omega^{<\omega}$'dır. $s \in \omega^{<\omega}$ dizisinin uzunluğu $\operatorname{len}(s)$, $s$ dizisinin ardından $t$ gelince oluşan dizi $s^\frown t$ ile gösterilir; $x \restriction n$ ise, ilk $n$ terimin $x$'ten alınmasıyla oluşan dizidir. $s \in \omega^{<\omega}$ için şu küme,
 
 $$ [s] = \{x \in \mathcal{N} : s \subseteq x\} , $$
 
 $s$ ile başlayan bütün $x$'lerin kümesi olsun. Bu kümeler temel açık kümelerdir. $[s]$'nin tümleyeni başka temel açık kümelerin bir birleşimidir, bu yüzden her $[s]$ aynı zamanda kapalıdır.
 
-@thm:cplt-nn-irrationals gereğince $\mathcal{N}$ uzayı, $(0, 1)$ içindeki irrasyonel sayılara homeomorftur. Demek ki sayılabilir bir küme farkıyla doğrudan söz ediyoruz. $\mathcal{N}^k$ çarpımlarını da kullanırız. Bunlar $\mathcal{N}$'ye homeomorftur: iki $x$ ve $y$ dizisini tek bir $x_0, y_0, x_1, y_1, \dots$ dizisi olarak yazarız. Bir $m$ doğal sayısı $(m, 0, 0, \dots)$ dizisi sayılır. Aşağıda $X$ bu uzaylardan biridir.
+@thm:cplt-nn-irrationals gereğince $\mathcal{N}$ uzayı, $(0, 1)$ içindeki irrasyonel sayılara homeomorftur. Demek ki sayılabilir bir küme farkıyla gerçek doğru hakkında konuşuyoruz. $\mathcal{N}^k$ çarpımlarını da kullanırız. Bunlar $\mathcal{N}$'ye homeomorftur: iki $x$ ve $y$ dizisini tek bir $x_0, y_0, x_1, y_1, \dots$ dizisi olarak yazarız. Bir $m$ doğal sayısı $(m, 0, 0, \dots)$ dizisi sayılır. Aşağıda $X$ bu uzaylardan biridir.
 
 ## Borel kümeleri
 
@@ -49,7 +49,7 @@ Sınıflar. Her sınıf, sağındaki bütün sınıfların içindedir. Borel kü
 
 Bir $U \subseteq \mathcal{N} \times X$ kümesinin *kesitleri* $U_a = \{x \in X : (a, x) \in U\}$ kümeleridir. $U$ kümesi, bir $\Gamma$ küme sınıfının içindeyse ve kesitleri tam olarak $X$'in $\Gamma$ içinde olan alt kümeleriyse, bu sınıf için *evrensel*dir. Böyle bir küme, düzeylerin farklı olduğunu gösterir.
 
-$a \in \mathcal{N}$ için $(a)_i$, $m \mapsto a(\langle i, m \rangle)$ gerçek sayısı olsun; burada $\langle i, m \rangle$ ikililerin hesaplanabilir bir numaralandırmasıdır. Demek ki bir $a$ gerçek sayısı, gerçek sayıların bir $(a)_0, (a)_1, \dots$ dizisini kodlar.
+$a \in \mathcal{N}$ için $(a)_i$, $m \mapsto a(\langle i, m \rangle)$ gerçek sayısı olsun; burada $\langle i, m \rangle$ ikililerin hesaplanabilir bir numaralandırmasıdır. Demek ki tek bir $a$ gerçek sayısı, gerçek sayıların bir $(a)_0, (a)_1, \dots$ dizisini kodlar.
 
 ::: proposition prop:dsdt-borel-strict (Düzeyler farklıdır)
 $1 \le \alpha < \omega_1$ için $\boldsymbol{\Sigma}^0_\alpha$ sınıfının evrensel bir kümesi vardır ve gerçek sayıların en az bir $\boldsymbol{\Sigma}^0_\alpha$ kümesi $\boldsymbol{\Pi}^0_\alpha$ değildir.
@@ -77,11 +77,11 @@ Bir $A$ analitik kümesi, kapalı bir $F$ kümesinin gölgesidir. Bir $x$ noktas
 
 Kâğıt üzerindeki bir resim burada yanıltabilir: düzlemdeki kapalı ve *sınırlı* bir kümenin gölgesi kapalıdır. Ama $\mathcal{N}$ kompakt değildir.
 
-Birçok kitapta analitik küme, bir Polonya uzayının sürekli bir görüntüsüdür. Bu aynı şeydir. $A$ boş değilse ve sürekli bir $f$ için $A = f(\mathcal{N})$ ise, $f$'nin grafiği kapalıdır ve $A$ onun izdüşümüdür. Boş olmayan bir Polonya uzayı $\mathcal{N}$'nin sürekli bir görüntüsüdür (@thm:cplt-polish-image) ve kapalı $F$ kümesi, @eq:dsdt-projection içindeki hâliyle, bir Polonya uzayıdır.
+Birçok kitapta analitik küme, bir Polonya uzayının sürekli bir görüntüsüdür. Bu aynı şeydir. $A$ boş değilse ve sürekli bir $f$ için $A = f(\mathcal{N})$ ise, $f$'nin grafiği kapalıdır ve $A$ onun izdüşümüdür. Boş olmayan bir Polonya uzayı $\mathcal{N}$'nin sürekli bir görüntüsüdür (@thm:cplt-polish-image) ve @eq:dsdt-projection içindeki kapalı $F$ kümesi bir Polonya uzayıdır.
 
 ## Bir makinenin yazabileceği kodlar
 
-Kümeler teorisinin modelleri hakkındaki sorular için bir tanımın hangi *parametre*yi kullandığını bilmeliyiz. Bir $Z$ kümesi üzerinde bir *ağaç*, $Z$'nin elemanlarının sonlu dizilerinden oluşan ve her üyesinin her başlangıç dilimini içeren bir kümedir. Bir $T$ ağacının bir *dal*ı, bütün $n$'ler için $z \restriction n \in T$ koşulunu sağlayan sonsuz bir $z$ dizisidir; burada koşul her $n$ için istenir ve $[T]$ dalların kümesidir. İkililerin sonlu bir dizisini, aynı uzunlukta dizilerin bir $(s, t)$ ikilisi olarak yazarız. Demek ki $\omega \times \omega$ üzerindeki bir $T$ ağacı için şu geçerlidir:
+Kümeler teorisinin modelleri hakkındaki sorular için bir tanımın hangi *parametre*yi kullandığını bilmeliyiz. Bir $Z$ kümesi üzerinde bir *ağaç*, $Z$'nin elemanlarının sonlu dizilerinden oluşan ve her üyesinin her başlangıç dilimini içeren bir kümedir. Bir $T$ ağacının bir *dal*ı, her $n$ için $z \restriction n \in T$ koşulunu sağlayan sonsuz bir $z$ dizisidir; $[T]$ ise dalların kümesidir. İkililerin sonlu bir dizisini, aynı uzunlukta dizilerin bir $(s, t)$ ikilisi olarak yazarız. Demek ki $\omega \times \omega$ üzerindeki bir $T$ ağacı için şu geçerlidir:
 
 $$ [T] = \{(x, y) \in \mathcal{N}^2 : (x \restriction n, y \restriction n) \in T \text{ her sayı için: } n\} . $$ {#eq:dsdt-branches}
 
@@ -95,7 +95,7 @@ $a \in \mathcal{N}$ olsun. Bir $A \subseteq \mathcal{N}^k$ kümesi, $\omega^k \t
 
 $\omega \times \omega$ üzerindeki her ağaç en az bir $a$'dan karar verilebilirdir, çünkü bir gerçek sayı ağacın elemanlarını listeleyebilir. Demek ki bir küme ancak ve ancak en az bir $a$ için $\Sigma^1_n(a)$ ise $\boldsymbol{\Sigma}^1_n$ kümesidir. Ama yalnızca sayılabilir sayıda küme $\Sigma^1_n$ kümesidir, çünkü yalnızca sayılabilir sayıda program vardır.
 
-$x, y, \dots$ gerçek sayıları hakkındaki bir önermeyi, $x, y, \dots$ ve $a$ değerlerini kullanan bir programın karar verdiği bağıntılardan “ve”, “ya da”, “değil” ve doğal sayılar üzerindeki niceleyicilerle elde ediyorsak, bu önermeye *$a$'ya göre aritmetik* denir. @ex:dsdt-infinitely-many içindeki tanım bunlardan biridir: her $n$ için $x_m = 1$ olan bir $m > n$ vardır.
+$x, y, \dots$ gerçek sayıları hakkındaki bir önermeyi, $x, y, \dots$ ve $a$'nın değerlerini kullanan bir programın karar verdiği bağıntılardan “ve”, “ya da”, “değil” ve doğal sayılar üzerindeki niceleyicilerle elde ediyorsak, bu önermeye *$a$'ya göre aritmetik* denir. @ex:dsdt-infinitely-many içindeki tanım bunlardan biridir: her $n$ için $x_m = 1$ olan bir $m > n$ vardır.
 
 ::: proposition prop:dsdt-closure (Sınıflar için kurallar)
 $a \in \mathcal{N}$ ve $n \ge 1$ olsun.
@@ -114,15 +114,15 @@ Kurallar kalın yazılı sınıflar için de geçerlidir. Orada $f$ herhangi bir
 $$ x \in A \iff \exists y \, \forall k \ R(x, y, k) , $$ {#eq:dsdt-normal-form}
 burada bir program $R(x, y, k)$'ye, $k$'den ve $x$, $y$ ve $a$'nın değerlerinden karar verir. Her ağaç böyle bir $R$ verir. Tersine, programı aynı $n$ uzunluğunda dizilerin bir $(s, t)$ ikilisi üzerinde, her $k < n$ için ve en çok $n$ adım boyunca çalıştırın. $s$ ve $t$'nin dışında kalan bir terim sorarsa programı durdurun. $T$, programın hiçbir zaman “hayır” demediği ikililerin kümesi olsun. O zaman $T$, $a$'dan karar verilebilir bir ağaçtır. Bir $(x, y)$ ikilisi ancak ve ancak $R(x, y, k)$ bütün $k$'ler için geçerliyse bir daldır, çünkü bir “hayır” sonlu sayıda adımdan sonra gelirdi.
 
-*$n = 1$ durumu.* Niceleyicileri birleştiririz. “Bir $m$ vardır” için $m$'yi $y$'nin önüne yazarız. “Bir $z$ vardır” için $y$ ve $z$'yi bir gerçek sayıda kodlarız. “Bütün $m$ için” niceleyicisinde şunu kullanırız:
+*$n = 1$ durumu.* Niceleyicileri birleştiririz. “Bir $m$ vardır” için $m$'yi $y$'nin önüne yazarız. “Bir $z$ vardır” için $y$ ve $z$'yi tek bir gerçek sayıda kodlarız. “Bütün $m$ için” niceleyicisinde şunu kullanırız:
 $$ \forall m \, \exists y \, \forall k \ R(x, m, y, k) \iff \exists z \, \forall m \, \forall k \ R(x, m, (z)_m, k) , $$ {#eq:dsdt-skolem}
-burada sayılabilir seçim her $m$ için $y$'yi seçer ve bir $(m, k)$ ikilisinin kodu iki niceleyiciden bir niceleyici yapar. (Kural 1 için seçim gerekli değildir: $y$ bir doğal sayıdır ve en küçüğünü alırız.) “Ya da” ve “ve”, $m \in \{0, 1\}$ üzerindeki niceleyicilerdir. Hesaplanabilir bir $f(x)$'i $R$'ye koyarsak bir program ona yine karar verir. Demek ki 2 ile 4 arasındaki kurallar $\Sigma^1_1(a)$ için, tümleyenlerle de $\Pi^1_1(a)$ için geçerlidir. Bir programın karar verdiği bağıntılar her iki sınıftadır, bu yüzden kural 2 ile her aritmetik küme de öyledir.
+burada sayılabilir seçim her $m$ için $y$'yi seçer ve bir $(m, k)$ ikilisinin kodu iki niceleyiciden tek bir niceleyici yapar. (Kural 1 için seçim gerekli değildir: $y$ bir doğal sayıdır ve en küçüğünü alırız.) “Ya da” ve “ve”, $m \in \{0, 1\}$ üzerindeki niceleyicilerdir. Hesaplanabilir bir $f(x)$'i $R$'ye koyarsak bir program ona yine karar verir. Demek ki 2, 3 ve 4 numaralı kurallar $\Sigma^1_1(a)$ için, tümleyenlerle de $\Pi^1_1(a)$ için geçerlidir. Bir programın karar verdiği bağıntılar her iki sınıftadır, bu yüzden kural 2 ile her aritmetik küme de öyledir.
 
 *$n$'den $n + 1$'e adım.* Bir $\Sigma^1_{n + 1}(a)$ kümesi, $B$ kümesi $\Pi^1_n(a)$ içinde olmak üzere $\exists y \, B(x, y)$ biçimindedir ve $\Pi^1_n(a)$ kuralları sağlar. Aynı formüller bunları $\Sigma^1_{n + 1}(a)$ için ispatlar.
 
-*Kural 5.* Bir gerçek sayı üzerinde, formülde geçmeyen bir niceleyici ekleyebiliriz. Demek ki her $\Sigma^1_n(a)$ kümesi $\Pi^1_{n + 1}(a)$ kümesidir ve her $\Pi^1_n(a)$ kümesi $\Sigma^1_{n + 1}(a)$ kümesidir. $\forall k \, R$ kümesi aritmetiktir, bu yüzden $\Pi^1_1(a)$ kümesidir. Demek ki $\exists y \, \forall k \, R$ bir $\Sigma^1_2(a)$ kümesidir ve gerisi tümleyenler ve izdüşümlerle, tümevarımla çıkar.
+*Kural 5.* Formülde geçmeyen bir gerçek sayı üzerinde bir niceleyici ekleyebiliriz. Demek ki her $\Sigma^1_n(a)$ kümesi $\Pi^1_{n + 1}(a)$ kümesidir ve her $\Pi^1_n(a)$ kümesi $\Sigma^1_{n + 1}(a)$ kümesidir. $\forall k \, R$ kümesi aritmetiktir, bu yüzden $\Pi^1_1(a)$ kümesidir. Demek ki $\exists y \, \forall k \, R$ bir $\Sigma^1_2(a)$ kümesidir ve gerisi tümleyenler ve izdüşümlerle, tümevarımla çıkar.
 
-*Kalın yazılı sınıflar.* Sürekli bir dönüşüm en az bir $a$'dan hesaplanabilirdir: bir gerçek sayı, $f([s]) \subseteq [t]$ olan $(s, t)$ ikililerini listeleyebilir. Her $m$ için $A_m$ bir $\Sigma^1_n(a_m)$ kümesi olsun. Bir $a$ gerçek sayısı bütün $a_m$'leri ve programların numaralarını kodlar. O zaman $\{(m, x) : x \in A_m\}$ bir $\Sigma^1_n(a)$ kümesidir ve kural 2 uygulanır. Açık ve kapalı kümeler, @eq:dsdt-normal-form biçiminin $y$ içermeyen durumu gereğince analitiktir, bu yüzden bütün Borel kümeleri analitiktir. Tümleyenleri Borel kümesidir, bu yüzden onlar da analitiktir.
+*Kalın yazılı sınıflar.* Sürekli bir dönüşüm en az bir $a$'dan hesaplanabilirdir: bir gerçek sayı, $f([s]) \subseteq [t]$ olan $(s, t)$ ikililerini listeleyebilir. Her $m$ için $A_m$ bir $\Sigma^1_n(a_m)$ kümesi olsun. Tek bir $a$ gerçek sayısı bütün $a_m$'leri ve programların numaralarını kodlar. O zaman $\{(m, x) : x \in A_m\}$ bir $\Sigma^1_n(a)$ kümesidir ve kural 2 uygulanır. Açık ve kapalı kümeler, @eq:dsdt-normal-form biçiminin $y$ içermeyen durumu gereğince analitiktir, bu yüzden bütün Borel kümeleri analitiktir. Tümleyenleri Borel kümesidir, bu yüzden onlar da analitiktir.
 :::
 
 ## Borel olmayan bir analitik küme
@@ -132,7 +132,7 @@ Analitik kümeler için evrensel olan bir $\Sigma^1_1$ kümesi $U \subseteq \mat
 :::
 
 ::: proof
-$(s, t) \mapsto \langle s, t \rangle$, aynı uzunluktaki sonlu dizilerin ikililerinin hesaplanabilir bir numaralandırması olsun. $a \in \mathcal{N}$ için $T_a$, $(s, t)$ ikililerinden, $a(\langle s \restriction i, t \restriction i \rangle) = 0$ eşitliğini bütün $i \le \operatorname{len}(s)$ için sağlayanların kümesi olsun. Her $T_a$ bir ağaçtır ve her ağaç en az bir $a$ için $T_a$'dır. Şu küme verilsin:
+$(s, t) \mapsto \langle s, t \rangle$, aynı uzunluktaki sonlu dizilerin ikililerinin hesaplanabilir bir numaralandırması olsun. $a \in \mathcal{N}$ için $T_a$, $(s, t)$ ikililerinden, $a(\langle s \restriction i, t \restriction i \rangle) = 0$ eşitliğini bütün $i \le \operatorname{len}(s)$ için sağlayanların kümesi olsun. Her $T_a$ bir ağaçtır ve her ağaç en az bir $a$ için $T_a$'dır. Şu kümeyi tanımlayalım:
 $$ U = \{(a, x) : \exists y \, \forall i \ a(\langle x \restriction i, y \restriction i \rangle) = 0\} . $$ {#eq:dsdt-universal}
 Bu, @eq:dsdt-normal-form biçimindedir, bu yüzden $U$ bir $\Sigma^1_1$ kümesidir. Kesitleri $[T_a]$ kümelerinin izdüşümleridir. Bunlar gerçek sayıların bütün analitik kümeleridir.
 
@@ -146,6 +146,6 @@ Aynı ispat her düzey için işe yarar. $V$, $\boldsymbol{\Sigma}^1_n$ sınıf�
 ::: check chk:dsdt-classes
 1. Her sayının en çok sonlu kez geçtiği $x \in \mathcal{N}$ dizilerinin kümesi için tanım hangi düzeyi verir?
 2. Gerçek sayıların sayılabilir bir kümesi neden $\boldsymbol{\Sigma}^0_2$ kümesidir?
-3. $(x, y)$ ikililerinden, $y$'nin $x$'in bir yeniden düzenlemesi olduğu ikililerin kümesi: bunu gerçek sayılar üzerinde bir niceleyiciyle yazın. Onu böyle bir niceleyici olmadan da yazabilir misiniz?
+3. $(x, y)$ ikililerinden, $y$'nin $x$'in bir yeniden düzenlemesi olduğu ikililerin kümesi: bunu gerçek sayılar üzerinde tek bir niceleyiciyle yazın. Onu böyle bir niceleyici olmadan da yazabilir misiniz?
 4. @thm:dsdt-analytic-not-borel ispatında, tümleyeni yerine $D$'nin kendisi için neden bir çelişki elde etmeyiz?
 :::
