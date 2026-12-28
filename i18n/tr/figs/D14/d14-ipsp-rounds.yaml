@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-ipsp-rounds.py in Turkish.
+'verifier': 'doğrulayıcı'
+'prover': 'ispatlayıcı'
+'coins $r$': 'paralar $r$'
+'accept or reject': 'kabul ya da ret'

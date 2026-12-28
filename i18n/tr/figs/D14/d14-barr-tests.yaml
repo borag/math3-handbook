@@ -1,0 +1,11 @@
+# The labels of figs/D14/d14-barr-tests.py in Turkish.
+'proof': 'ispat'
+'oracle': 'kâhin'
+'polynomial': 'polinom'
+'table': 'tablo'
+'test': 'testi'
+'fails': 'geçmez'
+'an error': 'bir hata'
+'an error, or no': 'bir hata ya da'
+'such family': 'böyle aile yok'
+'read it': 'okuyun'
