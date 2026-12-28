@@ -38,7 +38,7 @@ Yarı ömrü 8.02 gün olan 80 mg iyot-131'in kütlesi. 8.02, 16.04, 24.06 ve 32
 Bölüm 1'de bir hastanın kanında 200 mg ilaç vardı ve vücut her saat bunun $\%30$'unu atıyordu (@ex:dbl-medicine). $t$ saat sonraki miktar $200 \cdot 0.7^t$ olur. Bunun yarı ömrü şudur:
 $$ H = \frac{\log 2}{\log \frac{1}{0.7}} \approx \frac{0.30103}{0.15490} \approx 1.94 \text{ saat}. $$
 
-::: pitfall pit:hlf-linear (Yarı ömür, $\%50$'yi $\%30$'a bölerek bulunmaz)
+::: pitfall pit:hlf-linear (Yarı ömür, %50'yi %30'a bölerek bulunmaz)
 “Her saat $\%30$ gidiyor, öyleyse $\%50$'nin gitmesi $\frac{50}{30} \approx 1.67$ saat sürer.” Bu akıl yürütme azalmayı doğrusal sayar. Vücut, kalanın $\%30$'unu atar ve kalan gittikçe küçülür. 1.67 saat sonra ilacın $0.7^{1.67} \approx 0.55$ kadarı hâlâ vücuttadır, bu da yarıdan fazladır. Doğru yarı ömür olan 1.94 saat daha uzundur.
 :::
 
