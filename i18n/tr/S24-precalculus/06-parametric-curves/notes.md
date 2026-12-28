@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/S24-precalculus/06-parametric-curves/notes.md
-source_hash: "c3da1aab"
+source_hash: "b454236b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Nathaniel Bowditch, 1815'te iki yönde salınan bir sarkaçla @sec:pmc-lissajous
 
 ## Buradan nereye
 
-Bölüm 7, eğrileri bir uzaklık ve bir açıyla tanımlar ve @exr:pmc-cardioid alıştırmasındaki kardioit orada yeniden karşımıza çıkar. Bölüm 9, @sec:pmc-speed kısmında hız vektörlerini bulduğumuz gibi, bir adımı küçülterek eğimleri bulur. N1, “yaklaşır” ifadesini limite, hız vektörünü $\big(x'(t), y'(t)\big)$ türevine, sikloidin alanını ve uzunluğunu da integrallere dönüştürür. Mekanikte bir cismin düzlemdeki her hareketi bir parametrik eğridir ve hız vektörü ile ivme onun ilk iki türevidir. D2 ve G3'te bir eğri, @def:pmc-curve tanımındaki gibi, bir aralıktan tanımlanan bir fonksiyon olarak tanımlanır ve şekli hız vektörü üzerinden incelenir.
+Bölüm 7, eğrileri bir uzaklık ve bir açıyla tanımlar ve @exr:pmc-cardioid alıştırmasındaki kardioit orada yeniden karşımıza çıkar. Bölüm 9, @sec:pmc-speed kısmında hız vektörlerini bulduğumuz gibi, bir adımı küçülterek eğimleri bulur. N1, “yaklaşır” ifadesini limite dönüştürür; N2 de hız vektörünü $\big(x'(t), y'(t)\big)$ türevine, sikloidin alanını ve uzunluğunu integrallere dönüştürür. Mekanikte bir cismin düzlemdeki her hareketi bir parametrik eğridir ve hız vektörü ile ivme onun ilk iki türevidir. N2 ve G3'te bir eğri, @def:pmc-curve tanımındaki gibi, bir aralıktan tanımlanan bir fonksiyon olarak tanımlanır ve şekli hız vektörü üzerinden incelenir.
 
 ## Başka kitaplar
 

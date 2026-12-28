@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/S20-sequences-and-series/08-proof-by-induction/notes.md
-source_hash: "fe5caead"
+source_hash: "4802443b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,4 +22,4 @@ Sominskii'nin kısa kitabı, bu bölümdekilere benzer toplamlar, bölünebilirl
 
 ## Buradan nereye
 
-Bölüm 9, $1^2 + 2^2 + \dots + n^2$ ve $1^3 + 2^3 + \dots + n^3$ toplamlarını bulur ve tümevarım bunları ispatlamanın bir yoludur. Bölüm 10 ve 11 sonu olmayan toplamları inceler ve @sec:dmn-divisibility kısmındakilere benzer, kuvvetler arasındaki eşitsizlikleri kullanır. S21 Sayma ve Olasılık, sıralama sayılarıyla ilgili sonuçları tümevarımla ispatlar. F1 İspatlar, tümevarımı, güçlü tümevarımı ve doğal sayı kümelerinin en küçük elemanını tam bir titizlikle inceler ve asal çarpanlara ayrılışın tek olduğunu ispatlar. D1 Ayrık Matematik, $M_{n + 1} = 2M_n + 1$ gibi kuralları genel olarak çözer ve N3 Gerçek Analiz, gerçek sayıları bu türden ispatlar üzerine kurar.
+Bölüm 9, $1^2 + 2^2 + \dots + n^2$ ve $1^3 + 2^3 + \dots + n^3$ toplamlarını bulur ve tümevarım bunları ispatlamanın bir yoludur. Bölüm 10 ve 11 sonu olmayan toplamları inceler ve @sec:dmn-divisibility kısmındakilere benzer, kuvvetler arasındaki eşitsizlikleri kullanır. S21 Sayma ve Olasılık, sıralama sayılarıyla ilgili sonuçları tümevarımla ispatlar. F1 İspatlar, tümevarımı, güçlü tümevarımı ve doğal sayı kümelerinin en küçük elemanını tam bir titizlikle inceler ve asal çarpanlara ayrılışın tek olduğunu ispatlar. D1 Ayrık Matematik, $M_{n + 1} = 2M_n + 1$ gibi kuralları genel olarak çözer ve F3 Kümeler Teorisi, tümevarım ilkesini küme aksiyomlarından ispatlar.

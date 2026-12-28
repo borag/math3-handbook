@@ -1,7 +1,7 @@
 ---
 title: Düzlemin hareketleri
 source: content/S12-geometry-and-transformations/04-slides-flips-turns/01-mov-moves.md
-source_hash: "f1134b45"
+source_hash: "2df0fbf4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Bu bölüm üç tür izometriyi inceler: ötelemeler, yansımalar ve dönmeler. 
 Bir öteleme, bir yansıma ve bir dönme izometridir. Ayrıca her açının ölçüsünü korurlar: bir hareket $A$, $B$, $C$ noktalarını $A'$, $B'$, $C'$ noktalarına götürürse, $A'B'C'$ açısı $ABC$ açısıyla aynı ölçüdedir.
 :::
 
-Bu bilgiyi ispatlamayız. Aydınger kâğıdındaki bir kopyanın gösterdiği şey budur: kopya, nereye koyarsak koyalım, altındaki sayfayla aynı uzunluklara ve açılara sahiptir. S16'da geometriyi kısa bir temel bilgiler listesinden kurarsınız ve bu, orada kullanabileceğiniz bilgilerden biridir. Bu bölümde onu başka bilgileri ispatlamak için kullanırız.
+Bu bilgiyi ispatlamayız. Aydınger kâğıdındaki bir kopyanın gösterdiği şey budur: kopya, nereye koyarsak koyalım, altındaki sayfayla aynı uzunluklara ve açılara sahiptir. S16'da geometriyi kısa bir aksiyom listesinden kurarsınız. Orada bu bilginin yerini üçgenlerle ilgili bir aksiyom, KAK kuralı alır. Bu bölümde onu başka bilgileri ispatlamak için kullanırız.
 
 ::: example ex:mov-fixed (Hangi noktalar yerinde kalır?)
 $(x, y) \mapsto (x, -y)$ hareketinin sabit noktalarını bulun.

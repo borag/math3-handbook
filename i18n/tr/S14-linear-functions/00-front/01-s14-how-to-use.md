@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/S14-linear-functions/00-front/01-s14-how-to-use.md
-source_hash: "9eb40c57"
+source_hash: "b90ca024"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,8 +45,6 @@ Her bölümün parçaları aynıdır, böylece nerede olduğunuzu her zaman bili
 9. Bölümün özeti.
 10. Üç düzeyde alıştırmalar. Bir yıldız (★) kısmın doğrudan uygulamasıdır. İki yıldız (★★) bir yöntem seçmeyi gerektirir. Üç yıldız (★★★) bir fikir gerektirir. Her alıştırmanın bölümün sonunda bir cevabı ya da tam çözümü vardır.
 11. “Konuşalım”: bir arkadaşla ya da bir grupla tartışılacak sorular, başkasına açıklanacak bir fikir ve başkalarına gösterilecek küçük bir proje.
-
-Bazı bölümlerde ayrıca “Bir bilgisayar bunu denetledi” adlı bir kutu vardır. Kitabın bir kuralının, ispatları sınayan bir bilgisayar programıyla denetlendiğini gösterir. Programı okumanız gerekmez. Kutu, metindeki gerekçenin eksiksiz olduğunu söyler.
 
 ## Kalem ve kareli kâğıtla okuyun
 

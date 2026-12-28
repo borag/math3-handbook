@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/S18-exponentials-and-logarithms/11-log-scales/exercises.md
-source_hash: "4d9a011f"
+source_hash: "ed849a69"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,6 +73,7 @@ $a, b > 0$ olsun. $\sqrt{ab} \le \frac{a + b}{2}$ olduğunu ve eşitliğin yaln�
 
 ::: exercise exr:lsc-quake-law {level=3}
 @fig:lsc-count içindeki yuvarlatılmış sayıları kullanın: her yıl büyüklüğü 5 ile 5.9 arasında yaklaşık $N = 1500$ deprem olur ve her üst sınıfta deprem sayısı, bir alttakinin onda biridir.
+
 1. Her yıl büyüklüğü 4 ile 4.9 arasında kaç deprem olduğunu tahmin edin.
 2. @prop:lsc-energy gereğince bir üst sınıftaki her depremin enerjisi, bir alt sınıftakinin yaklaşık 32 katıdır. Bir sınıfın toplam enerjisinin, bir alttaki sınıfın toplamının yaklaşık 3.2 katı olduğunu gösterin. Bir yılda en çok enerjiyi hangi sınıf açığa çıkarır?
 :::

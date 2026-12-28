@@ -1,7 +1,7 @@
 ---
 title: "Toplamlar ve çarpımlar"
 source: content/S24-precalculus/02-new-from-old/01-nfo-sums-products.md
-source_hash: "0dc63515"
+source_hash: "2b8b0574"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ $f$ ve $g$ fonksiyonlarının tanım kümeleri 0'a göre simetrik olsun.
 
 ::: proof
 İkinci ifadeyi ispatlarız; öbürleri benzerdir. $f(-x) = -f(x)$ ve $g(-x) = -g(x)$ ise şu eşitlikler vardır:
-$$ (f + g)(-x) = -f(x) - g(x) = -(f + g)(x), \qquad (fg)(-x) = (-f(x))(-g(x)) = f(x) g(x) = (fg)(x). $$
+$$ \begin{gathered} (f + g)(-x) = -f(x) - g(x) = -(f + g)(x), \\ (fg)(-x) = (-f(x))(-g(x)) = f(x) g(x) = (fg)(x). \end{gathered} $$
 Yani $f + g$ tektir ve $fg$ çifttir.
 :::
 

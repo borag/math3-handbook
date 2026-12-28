@@ -1,7 +1,7 @@
 ---
 title: Aileler ve öğretmenler için bir not
 source: content/S7-shapes-area-and-volume/00-front/03-s7-for-parents.md
-source_hash: "8c5631ca"
+source_hash: "e9b785af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bölüm 1-4 şekiller hakkındadır. Bölüm 1 açıyı, kollarının uzunluğu 
 
 Bölüm 5-11 ölçüler hakkındadır: çevre uzunluğu (Bölüm 5), bir dikdörtgenin metrekare cinsinden ve ondalık gösterimli kenarlarla alanı (Bölüm 6) ve paralelkenarın, üçgenin ve yamuğun alanları (Bölüm 7). Hiçbir formül nedensiz gelmez: şekli kesin, parçaların yerini değiştirin ve alanı bilinen bir şekil elde edin. Bölüm 8 ve 9'da çocuk yuvarlak nesneleri iple ölçer, çemberin uzunluğunun çapın 3 katından biraz fazla olduğunu bulur ve bir dairenin dilimlerini dikdörtgene yakın bir şekil olacak biçimde dizer. Bölüm 10 ve 11'de kutular küplerle doldurulur ve açılıp açınımlara dönüştürülür.
 
-$\pi$ sayısı bir ölçüm olarak girer ve yaklaşık 3.14'tür. Kitap, $\pi$ sayısının 3 ile 4 arasında olduğunu gösterir. Ancak aynı sayının her çember için geçerli olduğunun ispatı ve dairenin alanının ispatı S12 (Geometri ve Dönüşümler) kitabını bekler.
+$\pi$ sayısı bir ölçüm olarak girer ve yaklaşık 3.14'tür. Kitap, $\pi$ sayısının 3 ile 4 arasında olduğunu gösterir. Ancak aynı sayının her çember için geçerli olduğunun ispatı S12 (Geometri ve Dönüşümler) kitabını bekler. Dairenin alanının tam ispatı için ise analiz gerekir; bu ispatı N1 (Analiz) verir.
 
 Türkiye'de açı ölçme, üçgen çeşitleri, dikdörtgenin çevre uzunluğu ve alanı 5. sınıfta işlenir. Yamuğun ve dairenin alanı ile dikdörtgenler prizmasının açınımı, yüzey alanı ve hacmi 7. sınıf konularıdır.
 

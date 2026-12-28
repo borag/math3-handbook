@@ -1,7 +1,7 @@
 ---
 title: İki kat açı
 source: content/S19-trigonometry/10-double-half-angles/01-dha-double.md
-source_hash: "d00cbd11"
+source_hash: "290af0bf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ \tan 2a = \frac{2\tan a}{1 - \tan^2 a} . $$ {#eq:dha-tan-double}
 
 ::: proof
 @eq:afm-addition içinde $b = a$ koyun:
-$$ \sin 2a = \sin a \cos a + \cos a \sin a = 2\sin a \cos a , \qquad \cos 2a = \cos a \cos a - \sin a \sin a = \cos^2 a - \sin^2 a . $$
+$$ \begin{gathered} \sin 2a = \sin a \cos a + \cos a \sin a = 2\sin a \cos a , \\ \cos 2a = \cos a \cos a - \sin a \sin a = \cos^2 a - \sin^2 a . \end{gathered} $$
 $\sin^2 a$ yerine $1 - \cos^2 a$ yazarsanız $2\cos^2 a - 1$ elde edersiniz. $\cos^2 a$ yerine $1 - \sin^2 a$ yazarsanız $1 - 2\sin^2 a$ elde edersiniz. Tanjant için, @thm:afm-tangent içindeki $\tan(a + b)$ formülünde $b = a$ koyun.
 :::
 

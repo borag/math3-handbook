@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/S18-exponentials-and-logarithms/07-logarithms/notes.md
-source_hash: "ed95d65a"
+source_hash: "517d1d72"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Napier ve Briggs logaritmayı bir üs olarak düşünmedi, çünkü kesirli ve g
 
 Bölüm 8, $\log_b (xy) = \log_b x + \log_b y$ gibi logaritmanın özelliklerini ispatlar. Bu kural, Napier'in logaritmayı icat etme nedenidir: çarpımı toplama çevirir. Bölüm 8 ayrıca, herhangi bir logaritmayı $\log$ tuşuyla bulmayı sağlayan $\log_b y = \frac{\log y}{\log b}$ kuralını da ispatlar. Bölüm 9 üstel denklemleri logaritmayla çözer, Bölüm 10 yarı ömürleri ve ikiye katlanma sürelerini hesaplar, Bölüm 11 ise ses, deprem ve asitlik için onluk logaritma ölçeklerini inceler.
 
-N1 Analiz, doğal logaritmayı başka bir biçimde, $y = \frac{1}{t}$ eğrisinin altında 1'den $x$'e kadar olan alan olarak tanımlar ve $\ln x$ fonksiyonunun $x$ noktasındaki eğiminin $\frac{1}{x}$ olduğunu ispatlar. Böylece $y = b^x$ eğrisinin $(0, 1)$ noktasındaki eğiminin $\ln b$ olduğu, yalnızca @prop:logd-slope önermesindeki kirişlerle değil, $h$ sayısı 0'a nasıl yaklaşırsa yaklaşsın bütün kirişlerle ispatlanmış olur. @sec:logd-estimate kısmında $\log_2 3$'ü yakalayan kesirler, bir sayı teorisi konusu olan $\log_2 3$ sayısının sürekli kesrinden gelir.
+N1 Analiz, doğal logaritmayı $e^x$ fonksiyonunun tersi olarak tanımlar. $\ln x$ değerinin aynı zamanda $y = \frac{1}{t}$ eğrisinin altında 1'den $x$'e kadar olan alan olduğunu gösterir ve $\ln x$ fonksiyonunun $x$ noktasındaki eğiminin $\frac{1}{x}$ olduğunu ispatlar. Böylece $y = b^x$ eğrisinin $(0, 1)$ noktasındaki eğiminin $\ln b$ olduğu, yalnızca @prop:logd-slope önermesindeki kirişlerle değil, $h$ sayısı 0'a nasıl yaklaşırsa yaklaşsın bütün kirişlerle ispatlanmış olur. @sec:logd-estimate kısmında $\log_2 3$'ü yakalayan kesirler, bir sayı teorisi konusu olan $\log_2 3$ sayısının sürekli kesrinden gelir.
 
 ## Başka kitaplar
 

@@ -1,7 +1,7 @@
 ---
 title: Yol, hız ve zaman
 source: content/S9-ratio-and-rate/04-speed/02-distance-and-time.md
-source_hash: "967dc5aa"
+source_hash: "75f4244a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Sabit hızla yapılan bir yolculuğu, her saat için bir kutu olan eşit kutular
 ::: proposition prop:spd-three-facts (Yol, hız ve zaman)
 Sabit hızla yapılan bir yolculukta, hızın birimleri yolun ve zamanın birimleriyle uyumluysa:
 
-$$\text{yol} = \text{hız} \times \text{zaman}, \qquad \text{zaman} = \text{yol} \div \text{hız}, \qquad \text{hız} = \text{yol} \div \text{zaman}.$$
+$$ \begin{gathered} \text{yol} = \text{hız} \times \text{zaman}, \\ \text{zaman} = \text{yol} \div \text{hız}, \\ \text{hız} = \text{yol} \div \text{zaman}. \end{gathered} $$
 :::
 
 ::: proof

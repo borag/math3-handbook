@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/S13-data-and-chance/00-front/01-s13-how-to-use.md
-source_hash: "f8b04969"
+source_hash: "567ef35c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,8 +43,6 @@ Her bölümün parçaları aynıdır, böylece nerede olduğunuzu her zaman bili
 9. Bölümün özeti.
 10. Üç basamaklı bir merdiven üzerinde alıştırmalar. Bir yıldız (★) kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçmeyi gerektirir. Üç yıldız (★★★) bir fikir gerektirir. Her alıştırmanın bölüm sonunda bir cevabı ya da tam çözümü vardır.
 11. “Konuşalım”: bir arkadaşınızla ya da bir grupla tartışacağınız sorular, başka birine anlatacağınız bir fikir ve başkalarına göstereceğiniz küçük bir proje.
-
-Bazı bölümlerde “Bir bilgisayar bunu denetledi” adlı bir kutu da vardır. Kitabın bir kuralının, ispatları sınayan bir bilgisayar programıyla denetlendiğini gösterir. Programı okumanız gerekmez. Kutu, metindeki gerekçenin eksiksiz olduğunu söyler.
 
 ## Kalem, madenî para ve zarla okuyun
 

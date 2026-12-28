@@ -1,7 +1,7 @@
 ---
 title: "Sikloit"
 source: content/S24-precalculus/06-parametric-curves/03-pmc-cycloid.md
-source_hash: "f5707c95"
+source_hash: "a9074c6d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $$ \left(0.35\left(\frac{\pi}{2} - 1\right),\ 0.35\right) \approx (0.20,\ 0.35),
 yani yalnızca 20 santimetre ileridedir ama şimdiden 35 santimetre yukarıdadır. Kemer yolun yakınında diktir, tepeye yakın yerde ise düzdür.
 :::
 
-Sikloidin iki ünlü ölçüsü vardır. Bir kemerin altındaki alan $3\pi r^2$'dir, yani tekerleğin alanının üç katıdır. Bir kemerin uzunluğu ise $8r$'dir, yani çapın dört katıdır. Bunlar 1600'lerde bulundu. N1 ikisini de integrallerle ispatlar, notlar da hikâyeyi anlatır.
+Sikloidin iki ünlü ölçüsü vardır. Bir kemerin altındaki alan $3\pi r^2$'dir, yani tekerleğin alanının üç katıdır. Bir kemerin uzunluğu ise $8r$'dir, yani çapın dört katıdır. Bunlar 1600'lerde bulundu. N2 Çok Değişkenli Analiz ikisini de integrallerle bulur: uzunluğu 3. bölümünde, alanı 13. bölümünün bir alıştırmasında. Hikâyeyi notlar anlatır.
 
 ::: pitfall pit:pmc-radians ($t$ açısı radyan cinsindendir ve resimde görünmez)
 $OT = rt$ yuvarlanma koşulu, yalnızca $t$ radyan cinsinden olduğunda geçerlidir. Ayrıca $t$, tekerleğin döndüğü açıdır, yani @fig:pmc-cycloid-derive içinde $C$ noktasındaki açıdır. $O$'dan $P$'ye giden ışının açısı değildir ve yoldan okuyabileceğiniz bir açı da değildir.

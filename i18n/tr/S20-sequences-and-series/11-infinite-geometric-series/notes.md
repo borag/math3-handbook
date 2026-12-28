@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/S20-sequences-and-series/11-infinite-geometric-series/notes.md
-source_hash: "62079c5d"
+source_hash: "c71ca06e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ R. F. Kahn, yurt içi yatırım ve işsizlik üzerine makalesini Haziran 1931'de
 
 ## Buradan nereye
 
-Sonraki kitaplar çoğunlukla başka serileri geometrik serilerle karşılaştırır. S21 Sayma ve Olasılık, olasılıkları bulur ve bunların bazıları, @exr:igs-dice içindeki gibi, sonsuz listelerin toplamıdır. S23 Vektörler ve Karmaşık Sayılar, birim kökler gibi karmaşık sayıların geometrik dizilerini toplar. F1 İspatlar, $\varepsilon$ ve $N$ ile yapılan savlara özenli bir mantıksal biçim verir. D1 Ayrık Matematik, saymak için bir sayının kuvvetlerinin toplamlarını kullanır. N1 Analiz, bir dizinin limitini genel olarak tanımlar ve gerçek sayıların tam olduğunu ispatlar. @thm:inf-compare teoreminin yaptığı gibi, daha birçok seriyi geometrik serilerle karşılaştırır. Arşimet'in yaptığı gibi, ince parçaların toplamlarıyla alanları bulur ve $1 + x + x^2 + \dots = \frac{1}{1 - x}$ gibi kuvvet serilerini inceler.
+Sonraki kitaplar çoğunlukla başka serileri geometrik serilerle karşılaştırır. S21 Sayma ve Olasılık, olasılıkları bulur ve bunların bazıları, @exr:igs-dice içindeki gibi, sonsuz listelerin toplamıdır. S23 Vektörler ve Karmaşık Sayılar, birim kökler gibi karmaşık sayıların geometrik dizilerini toplar. F1 İspatlar, $\varepsilon$ ve $N$ ile yapılan savlara özenli bir mantıksal biçim verir. D1 Ayrık Matematik, saymak için bir sayının kuvvetlerinin toplamlarını kullanır. N1 Analiz, bir dizinin limitini genel olarak tanımlar ve gerçek sayıların tamlığından yola çıkar. @thm:inf-compare teoreminin yaptığı gibi, daha birçok seriyi geometrik serilerle karşılaştırır. Arşimet'in yaptığı gibi, ince parçaların toplamlarıyla alanları bulur ve $1 + x + x^2 + \dots = \frac{1}{1 - x}$ gibi kuvvet serilerini inceler.

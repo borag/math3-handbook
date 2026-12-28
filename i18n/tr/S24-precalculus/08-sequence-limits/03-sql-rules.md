@@ -1,7 +1,7 @@
 ---
 title: "Limit kuralları"
 source: content/S24-precalculus/08-sequence-limits/03-sql-rules.md
-source_hash: "66e8a6f8"
+source_hash: "fc252bbd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,7 @@ Her $\varepsilon$ için bir $N$ bulmak işe yarar ama yavaştır. Bu kısımda b
 
 ::: theorem thm:sql-rules (Limit kuralları)
 $a_n \to A$ ve $b_n \to B$ olsun ve $c$ bir sayı olsun. O hâlde
+
 1. $a_n + b_n \to A + B$ ve $a_n - b_n \to A - B$;
 2. $c\,a_n \to cA$;
 3. $a_n b_n \to AB$;

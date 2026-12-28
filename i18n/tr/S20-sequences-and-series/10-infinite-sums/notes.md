@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/S20-sequences-and-series/10-infinite-sums/notes.md
-source_hash: "a27f68a8"
+source_hash: "6b9a4e33"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,4 +24,4 @@ Abbott, analiz kitabına bu bölümün sorularıyla başlar ve bir serinin topla
 
 ## Buradan nereye
 
-Bölüm 11, toplamı olan her $a + ar + ar^2 + \dots$ geometrik serisinin toplamını bulur ve bunu devirli ondalık gösterimler ile sonsuza kadar süren ödemeler için kullanır. N1 Analiz, bir dizinin limitini @def:inf-sum tanımındaki hata payıyla tanımlar, @thm:inf-bounded teoreminin kullandığı gerçek sayıların tamlığını ispatlar ve seriler için başka testler verir. N3 Gerçek Analiz, bazı serilerin terimleri yeni bir sıraya konunca istenen herhangi bir toplamın elde edilebileceğini gösterir; @pit:inf-brackets bu tuhaf gerçeğe işaret eder.
+Bölüm 11, toplamı olan her $a + ar + ar^2 + \dots$ geometrik serisinin toplamını bulur ve bunu devirli ondalık gösterimler ile sonsuza kadar süren ödemeler için kullanır. N1 Analiz, bir dizinin limitini @def:inf-sum tanımındaki hata payıyla tanımlar, @thm:inf-bounded teoreminin kullandığı gerçek sayıların tamlığını aksiyom olarak alır ve seriler için başka testler verir. N1 ayrıca bazı serilerin terimleri yeni bir sıraya konunca istenen herhangi bir toplamın elde edilebileceğini gösterir; @pit:inf-brackets bu tuhaf gerçeğe işaret eder.

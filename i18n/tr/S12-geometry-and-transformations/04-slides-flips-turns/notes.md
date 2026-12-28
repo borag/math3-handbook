@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/S12-geometry-and-transformations/04-slides-flips-turns/notes.md
-source_hash: "1e7c5952"
+source_hash: "48a91688"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Biliyor musunuz? Öklid, I. Kitabın 4. önermesinde bir üçgeni hareket ettiri
 
 ## Buradan nereye
 
-Bölüm 5, bir izometri bir şekli öbürünün üzerine götürüyorsa iki şekle eş der. Eş üçgenlerin eşit kenarları ve eşit açıları o zaman @prop:mov-basic sonucundan gelir. Bölüm 6, izometri olmayan bir hareket ekler: bir noktadan büyütme. Bu hareket açıları korur ve bütün uzunlukları aynı oranda değiştirir. S14'te @prop:mov-quarter-turn içindeki $(x, y) \mapsto (-y, x)$ çeyrek dönüşü, dik doğrular için testi verir. S16, bu bölümün temel bilgisini aksiyomlardan ispatlar. S23'te bir öteleme bir vektörün eklenmesine dönüşür ve düzlemin hareketleri grupların ilk örnekleri olur.
+Bölüm 5, bir izometri bir şekli öbürünün üzerine götürüyorsa iki şekle eş der. Eş üçgenlerin eşit kenarları ve eşit açıları o zaman @prop:mov-basic sonucundan gelir. Bölüm 6, izometri olmayan bir hareket ekler: bir noktadan büyütme. Bu hareket açıları korur ve bütün uzunlukları aynı oranda değiştirir. S14'te @prop:mov-quarter-turn içindeki $(x, y) \mapsto (-y, x)$ çeyrek dönüşü, dik doğrular için testi verir. S16 hareketleri kullanmaz: bu bölümün temel bilgisi yerine, eş üçgenler için KAK kuralını aksiyom olarak alır. S23'te bir öteleme bir vektörün eklenmesine dönüşür ve düzlemin hareketleri grupların ilk örnekleri olur.
 
 ## Başka kitaplar
 

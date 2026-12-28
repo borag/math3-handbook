@@ -1,7 +1,7 @@
 ---
 title: Okları toplamak
 source: content/S23-vectors-and-complex-numbers/01-arrows-that-add/02-adding-arrows.md
-source_hash: "5c580476"
+source_hash: "bd215355"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $\overrightarrow{AB}$ vektörü $A$'yı $B$'ye, $\overrightarrow{BC}$ vektörü 
 ::: lean thm:triangle-rule
 :::
 
-Yukarıdaki kutu, üçgen kuralını Lean ispat asistanının ifade ettiği biçimde gösterir. Bu ifade, bu kitabın bir bilgisayarın denetlediği kütüphanesindendir. Okumaya devam etmek için ona ihtiyacınız yok; denemek isterseniz “Lean nasıl okunur” ekinde gösterim açıklanıyor.
+Yukarıdaki kutu, üçgen kuralını Lean ispat asistanının ifade ettiği biçimde gösterir. Bu ifade, bu kitabın bir bilgisayarın denetlediği kütüphanesindendir. Okumaya devam etmek için ona ihtiyacınız yok; denemek isterseniz F1 İspatlar kitabının 1.6 numaralı kısmı böyle bir ifadenin parçalarını açıklar.
 
 ## Paralelkenar kuralı
 

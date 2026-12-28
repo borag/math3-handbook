@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/S10-integers-and-rational-numbers/00-front/01-about-integers.md
-source_hash: "57cac320"
+source_hash: "41cedaa5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,8 +41,6 @@ Her bölümün parçaları aynıdır, böylece nerede olduğunuzu her zaman bili
 9. Bölümün özeti.
 10. Üç basamaklı bir merdiven üzerinde alıştırmalar. Bir yıldız (★) kısmın doğrudan uygulamasıdır. İki yıldız (★★) bir yöntem seçmeyi gerektirir. Üç yıldız (★★★) bir fikir gerektirir. Her alıştırmanın bölümün sonunda bir cevabı ya da tam çözümü vardır.
 11. “Konuşalım”: bir arkadaşınızla ya da bir grupla tartışmak için sorular, bir başkasına açıklanacak bir fikir ve başkalarına göstermek için küçük bir proje.
-
-Bazı bölümlerde ayrıca “Bir bilgisayar bunu denetledi” adlı bir kutu da vardır. Kitabın bir kuralının, ispatları sınayan bir bilgisayar programıyla denetlendiğini gösterir. Programı okumanız gerekmez. Kutu, metindeki gerekçenin eksiksiz olduğunu söyler.
 
 ## Kalemle okuyun
 

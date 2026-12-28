@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/S17-functions-and-graphs/07-dividing-polynomials/solutions.md
-source_hash: "1f4ddc4e"
+source_hash: "1da933ab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -159,6 +159,6 @@ Yani $u(x) = \frac{1}{2}$ ve $v(x) = -\frac{1}{2}(x - 1)$ uygundur.
 $x^3 - 1 = (x - 1)\left(x^2 + x + 1\right)$ ve $y^k - 1$ polinomu $y - 1$ polinomuna tam bölündüğü için her $x^{3k} - 1$, $x^2 + x + 1$ polinomuna tam bölünür. Şimdi şunu yazın:
 $$ x^{100} = x\left(x^{99} - 1\right) + x, \quad x^{50} = x^2\left(x^{48} - 1\right) + x^2, \quad x^{10} = x\left(x^9 - 1\right) + x. $$
 99, 48 ve 9 sayıları 3'ün katı olduğundan parantezler $x^2 + x + 1$ polinomuna tam bölünür. Yani
-$$ x^{100} + x^{50} + x^{10} + 1 = (\text{şu polinomun bir katı: } x^2 + x + 1) + x + x^2 + x + 1 = (\text{şu polinomun bir katı: } x^2 + x + 1) + \left(x^2 + x + 1\right) + x. $$
+$$ \begin{aligned} x^{100} + x^{50} + x^{10} + 1 &= (\text{şu polinomun bir katı: } x^2 + x + 1) + x + x^2 + x + 1 \\ &= (\text{şu polinomun bir katı: } x^2 + x + 1) + \left(x^2 + x + 1\right) + x. \end{aligned} $$
 Kalan $x$'tir, çünkü derecesi olan 1, 2'den küçüktür.
 :::

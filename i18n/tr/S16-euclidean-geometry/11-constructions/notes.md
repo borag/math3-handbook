@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/S16-euclidean-geometry/11-constructions/notes.md
-source_hash: "090780ae"
+source_hash: "bc4c8453"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Başka araç takımları da aynı noktaları verir. Georg Mohr 1672'de ve Lorenz
 
 ## Buradan nereye
 
-Bölüm 12 düzleme koordinat koyar. Bir doğru birinci dereceden bir denklem, bir çember ikinci dereceden bir denklem olur ve doğruların ile çemberlerin kesişme noktaları bu denklemler çözülerek bulunur. Bu, @thm:cns-field teoreminin karşıtının @rem:cns-only-these içinde özetlenen ispatının ilk aşamasıdır. İkinci aşama ve @thm:cns-impossible teoreminin ispatı, A5, Bölüm 3'te tanıtılan cisim genişlemesinin derecesini gerektirir. $\pi$ sayısının aşkın olduğunun ispatı analiz kullanır ve sayı teorisi kitaplarında yer alır.
+Bölüm 12 düzleme koordinat koyar. Bir doğru birinci dereceden bir denklem, bir çember ikinci dereceden bir denklem olur ve doğruların ile çemberlerin kesişme noktaları bu denklemler çözülerek bulunur. Bu, @thm:cns-field teoreminin karşıtının @rem:cns-only-these içinde özetlenen ispatının ilk aşamasıdır. İkinci aşama ve @thm:cns-impossible teoreminin ispatı, bir cisim genişlemesinin derecesini gerektirir. Bu kavramı A5, Bölüm 1 tanıtır, ispatları da A5, Bölüm 3 verir. $\pi$ sayısının aşkın olduğunun ispatı analiz kullanır ve sayı teorisi kitaplarında yer alır.
 
 @sec:cns-basic kısmındaki orta dikmeler ve açıortaylar, Bölüm 9'daki üçgenin özel noktalarına götürür. @prop:cns-sss-exists önermesindeki üçgen çizimi, Bölüm 2'deki eşlik kurallarını tamamlar: KKK kuralı üç kenarın üçgeni belirlediğini, Aksiyom 8 ise böyle bir üçgenin var olduğunu söyler.
 

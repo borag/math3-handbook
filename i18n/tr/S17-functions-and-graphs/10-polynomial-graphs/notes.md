@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/S17-functions-and-graphs/10-polynomial-graphs/notes.md
-source_hash: "e6d6e056"
+source_hash: "2a6162f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Thomas Harriot, $t$ noktasında 0 olan bir polinomun $x - t$ çarpanına sahip o
 
 ## Buradan nereye
 
-Bölüm 11 bölmeyi ekler: rasyonel fonksiyonların grafiklerinde bu bölümdeki uçlar ve kökler vardır, paydanın 0 olduğu yerlerde ise yeni özellikler ortaya çıkar. Bölüm 12, Kısım 3'teki işaret tablolarını eşitsizlikler için bir yönteme dönüştürür. N1'de türev, bir grafiğin tepe ve çukur noktalarını tam olarak bulur ve ara değer teoremi (@thm:intermediate-value) orada ispatlanır. S23, cebirin temel teoremini (@thm:fta-fundamental) ispatlar. Bu teorem, @exr:pgr-parity içinde kullanılan çarpanlara ayırmayı verir.
+Bölüm 11 bölmeyi ekler: rasyonel fonksiyonların grafiklerinde bu bölümdeki uçlar ve kökler vardır, paydanın 0 olduğu yerlerde ise yeni özellikler ortaya çıkar. Bölüm 12, Kısım 3'teki işaret tablolarını eşitsizlikler için bir yönteme dönüştürür. N1'de türev, bir grafiğin tepe ve çukur noktalarını tam olarak bulur ve ara değer teoremi (@thm:intermediate-value) orada ispatlanır. Cebirin temel teoremi (@thm:fta-fundamental), @exr:pgr-parity içinde kullanılan çarpanlara ayırmayı verir. S23 bu teoremi resimlerle açıklar, N5 de ispatlar.
 
 ## Başka kitaplar
 

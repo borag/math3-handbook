@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/S19-trigonometry/04-sine-cosine-laws/solutions.md
-source_hash: "54f6a6e7"
+source_hash: "996d36a7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ $1 - \cos C = \frac{2ab - a^2 - b^2 + c^2}{2ab} = \frac{c^2 - (a - b)^2}{2ab}$ y
 
 ::: solution exr:law-heron
 (a) @cor:law-cos-angle gereğince şu eşitlikler geçerlidir:
-$$ 1 - \cos C = \frac{c^2 - (a - b)^2}{2ab} = \frac{(c - a + b)(c + a - b)}{2ab}, \qquad 1 + \cos C = \frac{(a + b)^2 - c^2}{2ab} = \frac{(a + b - c)(a + b + c)}{2ab} . $$
+$$ \begin{gathered} 1 - \cos C = \frac{c^2 - (a - b)^2}{2ab} = \frac{(c - a + b)(c + a - b)}{2ab}, \\ 1 + \cos C = \frac{(a + b)^2 - c^2}{2ab} = \frac{(a + b - c)(a + b + c)}{2ab} . \end{gathered} $$
 Alan $\frac12 ab \sin C$ olduğundan $16 \cdot (\text{alan})^2 = 4a^2b^2 \sin^2 C = 4a^2b^2 (1 - \cos C)(1 + \cos C)$. $2ab$ çarpanları sadeleşir ve dört parantezin çarpımı kalır.
 
 (b) Dört parantezin her birini 2'ye bölün: bunlar $s$, $s - a$, $s - b$ ve $s - c$ olur ve $16 \cdot (\text{alan})^2 = 16 s(s - a)(s - b)(s - c)$ bulunur. 13, 14 ve 15 için $s = 21$ ve alan $\sqrt{21 \cdot 8 \cdot 7 \cdot 6} = \sqrt{7056} = 84$ olur.

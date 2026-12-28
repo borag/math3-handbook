@@ -1,7 +1,7 @@
 ---
 title: "Bir teleskopik toplamdan formül"
 source: content/S20-sequences-and-series/09-squares-and-cubes/03-sqc-telescoping.md
-source_hash: "5ffbbb09"
+source_hash: "3676751b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Her $n \ge 1$ doğal sayısı için $3P_n = (n + 1)^3 - (n + 1) - 3T_n$ olur, do
 
 ::: proof
 İlk eşitlik, yukarıdaki hesaptır; yalnızca $1 + n$ yerine $n + 1$ yazdık. Sağ tarafının her parçasında $n + 1$ çarpanı vardır:
-$$ (n + 1)^3 - (n + 1) - \frac{3n(n + 1)}{2} = (n + 1)\left((n + 1)^2 - 1 - \frac{3n}{2}\right) = (n + 1)\,\frac{2n^2 + 4n - 3n}{2} = \frac{(n + 1)\,n\,(2n + 1)}{2}. $$
+$$ \begin{aligned} (n + 1)^3 - (n + 1) - \frac{3n(n + 1)}{2} &= (n + 1)\left((n + 1)^2 - 1 - \frac{3n}{2}\right) \\ &= (n + 1)\,\frac{2n^2 + 4n - 3n}{2} = \frac{(n + 1)\,n\,(2n + 1)}{2}. \end{aligned} $$
 3'e bölün.
 :::
 

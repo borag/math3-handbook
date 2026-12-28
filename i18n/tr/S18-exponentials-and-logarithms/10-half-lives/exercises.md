@@ -1,13 +1,14 @@
 ---
 title: Alıştırmalar
 source: content/S18-exponentials-and-logarithms/10-half-lives/exercises.md
-source_hash: "394d6fca"
+source_hash: "61637aa2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ::: exercise exr:hlf-compute {level=1}
 Her modelin ikiye katlanma süresini ya da yarı ömrünü bulun. Burada $t$ saat cinsindendir.
+
 1. $Q(t) = 4 \cdot 1.2^t$
 2. $Q(t) = 1.07^t$
 3. $Q(t) = 2 \cdot 3^t$
@@ -34,6 +35,7 @@ Hesap makinesi kullanmadan, karbon-14'ünün $\frac12$, $\frac18$ ve $\frac{1}{1
 
 ::: exercise exr:hlf-caffeine {level=1}
 Bölümün açılışını kullanın. Kafeinin yarı ömrü 5 saattir.
+
 1. İlk fincandan 1 mg ne zaman kalır?
 2. Saat 13:00'te 100 mg'lık ikinci bir fincan içiyorsunuz. Saat 23:00'te vücudunuzda ne kadar kafein vardır?
 :::

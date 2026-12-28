@@ -135,246 +135,252 @@
 <path clip-rule="nonzero" d="M 288 2 L 304.54 2 L 304.54 37 L 288 37 Z M 288 2 "/>
 </clipPath>
 </defs>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 45.44 -48.79 L 60.29 -48.79 L 60.29 -33.93 L 45.44 -33.93 Z M 45.44 -48.79 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 45.44 -33.93 L 60.29 -33.93 L 66.36 -29.68 L 51.53 -29.68 Z M 45.44 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 60.29 -48.79 L 66.36 -44.53 L 66.36 -29.68 L 60.29 -33.93 Z M 60.29 -48.79 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 60.29 -48.79 L 75.12 -48.79 L 75.12 -33.93 L 60.29 -33.93 Z M 60.29 -48.79 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 60.29 -33.93 L 75.12 -33.93 L 81.21 -29.68 L 66.36 -29.68 Z M 60.29 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 75.12 -48.79 L 81.21 -44.53 L 81.21 -29.68 L 75.12 -33.93 Z M 75.12 -48.79 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 75.12 -48.79 L 89.97 -48.79 L 89.97 -33.93 L 75.12 -33.93 Z M 75.12 -48.79 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 75.12 -33.93 L 89.97 -33.93 L 96.04 -29.68 L 81.21 -29.68 Z M 75.12 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 89.97 -48.79 L 96.04 -44.53 L 96.04 -29.68 L 89.97 -33.93 Z M 89.97 -48.79 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 89.97 -48.79 L 104.83 -48.79 L 104.83 -33.93 L 89.97 -33.93 Z M 89.97 -48.79 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 89.97 -33.93 L 104.83 -33.93 L 110.89 -29.68 L 96.04 -29.68 Z M 89.97 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 104.83 -48.79 L 110.89 -44.53 L 110.89 -29.68 L 104.83 -33.93 Z M 104.83 -48.79 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 104.83 -48.79 L 119.65 -48.79 L 119.65 -33.93 L 104.83 -33.93 Z M 104.83 -48.79 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 104.83 -33.93 L 119.65 -33.93 L 125.74 -29.68 L 110.89 -29.68 Z M 104.83 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 119.65 -48.79 L 125.74 -44.53 L 125.74 -29.68 L 119.65 -33.93 Z M 119.65 -48.79 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 119.65 -48.79 L 134.5 -48.79 L 134.5 -33.93 L 119.65 -33.93 Z M 119.65 -48.79 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 119.65 -33.93 L 134.5 -33.93 L 140.57 -29.68 L 125.74 -29.68 Z M 119.65 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 134.5 -48.79 L 140.57 -44.53 L 140.57 -29.68 L 134.5 -33.93 Z M 134.5 -48.79 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 45.44 -33.93 L 60.29 -33.93 L 60.29 -19.08 L 45.44 -19.08 Z M 45.44 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 45.44 -19.08 L 60.29 -19.08 L 66.36 -14.83 L 51.53 -14.83 Z M 45.44 -19.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 60.29 -33.93 L 66.36 -29.68 L 66.36 -14.83 L 60.29 -19.08 Z M 60.29 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 60.29 -33.93 L 75.12 -33.93 L 75.12 -19.08 L 60.29 -19.08 Z M 60.29 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 60.29 -19.08 L 75.12 -19.08 L 81.21 -14.83 L 66.36 -14.83 Z M 60.29 -19.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 75.12 -33.93 L 81.21 -29.68 L 81.21 -14.83 L 75.12 -19.08 Z M 75.12 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 75.12 -33.93 L 89.97 -33.93 L 89.97 -19.08 L 75.12 -19.08 Z M 75.12 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 75.12 -19.08 L 89.97 -19.08 L 96.04 -14.83 L 81.21 -14.83 Z M 75.12 -19.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 89.97 -33.93 L 96.04 -29.68 L 96.04 -14.83 L 89.97 -19.08 Z M 89.97 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 89.97 -33.93 L 104.83 -33.93 L 104.83 -19.08 L 89.97 -19.08 Z M 89.97 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 89.97 -19.08 L 104.83 -19.08 L 110.89 -14.83 L 96.04 -14.83 Z M 89.97 -19.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 104.83 -33.93 L 110.89 -29.68 L 110.89 -14.83 L 104.83 -19.08 Z M 104.83 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 104.83 -33.93 L 119.65 -33.93 L 119.65 -19.08 L 104.83 -19.08 Z M 104.83 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 104.83 -19.08 L 119.65 -19.08 L 125.74 -14.83 L 110.89 -14.83 Z M 104.83 -19.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 119.65 -33.93 L 125.74 -29.68 L 125.74 -14.83 L 119.65 -19.08 Z M 119.65 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 119.65 -33.93 L 134.5 -33.93 L 134.5 -19.08 L 119.65 -19.08 Z M 119.65 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 119.65 -19.08 L 134.5 -19.08 L 140.57 -14.83 L 125.74 -14.83 Z M 119.65 -19.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 134.5 -33.93 L 140.57 -29.68 L 140.57 -14.83 L 134.5 -19.08 Z M 134.5 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 45.44 -19.08 L 60.29 -19.08 L 60.29 -4.25 L 45.44 -4.25 Z M 45.44 -19.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" d="M 44.77 6.55 L 59.59 6.55 L 65.64 2.31 L 50.85 2.31 Z M 44.77 6.55 "/>
+<g stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)">
+<path fill="#eddfef" d="M 45.44 -48.79 L 60.29 -48.79 L 60.29 -33.93 L 45.44 -33.93 Z"/>
+<path fill="#caa0d0" d="M 45.44 -33.93 L 60.29 -33.93 L 66.36 -29.68 L 51.53 -29.68 Z"/>
+<path fill="#dcc0df" d="M 60.29 -48.79 L 66.36 -44.53 L 66.36 -29.68 L 60.29 -33.93 Z"/>
+<path fill="#eddfef" d="M 60.29 -48.79 L 75.12 -48.79 L 75.12 -33.93 L 60.29 -33.93 Z"/>
+<path fill="#caa0d0" d="M 60.29 -33.93 L 75.12 -33.93 L 81.21 -29.68 L 66.36 -29.68 Z"/>
+<path fill="#dcc0df" d="M 75.12 -48.79 L 81.21 -44.53 L 81.21 -29.68 L 75.12 -33.93 Z"/>
+<path fill="#eddfef" d="M 75.12 -48.79 L 89.97 -48.79 L 89.97 -33.93 L 75.12 -33.93 Z"/>
+<path fill="#caa0d0" d="M 75.12 -33.93 L 89.97 -33.93 L 96.04 -29.68 L 81.21 -29.68 Z"/>
+<path fill="#dcc0df" d="M 89.97 -48.79 L 96.04 -44.53 L 96.04 -29.68 L 89.97 -33.93 Z"/>
+<path fill="#eddfef" d="M 89.97 -48.79 L 104.83 -48.79 L 104.83 -33.93 L 89.97 -33.93 Z"/>
+<path fill="#caa0d0" d="M 89.97 -33.93 L 104.83 -33.93 L 110.89 -29.68 L 96.04 -29.68 Z"/>
+<path fill="#dcc0df" d="M 104.83 -48.79 L 110.89 -44.53 L 110.89 -29.68 L 104.83 -33.93 Z"/>
+<path fill="#eddfef" d="M 104.83 -48.79 L 119.65 -48.79 L 119.65 -33.93 L 104.83 -33.93 Z"/>
+<path fill="#caa0d0" d="M 104.83 -33.93 L 119.65 -33.93 L 125.74 -29.68 L 110.89 -29.68 Z"/>
+<path fill="#dcc0df" d="M 119.65 -48.79 L 125.74 -44.53 L 125.74 -29.68 L 119.65 -33.93 Z"/>
+<path fill="#eddfef" d="M 119.65 -48.79 L 134.5 -48.79 L 134.5 -33.93 L 119.65 -33.93 Z"/>
+<path fill="#caa0d0" d="M 119.65 -33.93 L 134.5 -33.93 L 140.57 -29.68 L 125.74 -29.68 Z"/>
+<path fill="#dcc0df" d="M 134.5 -48.79 L 140.57 -44.53 L 140.57 -29.68 L 134.5 -33.93 Z"/>
+<path fill="#eddfef" d="M 45.44 -33.93 L 60.29 -33.93 L 60.29 -19.08 L 45.44 -19.08 Z"/>
+<path fill="#caa0d0" d="M 45.44 -19.08 L 60.29 -19.08 L 66.36 -14.83 L 51.53 -14.83 Z"/>
+<path fill="#dcc0df" d="M 60.29 -33.93 L 66.36 -29.68 L 66.36 -14.83 L 60.29 -19.08 Z"/>
+<path fill="#eddfef" d="M 60.29 -33.93 L 75.12 -33.93 L 75.12 -19.08 L 60.29 -19.08 Z"/>
+<path fill="#caa0d0" d="M 60.29 -19.08 L 75.12 -19.08 L 81.21 -14.83 L 66.36 -14.83 Z"/>
+<path fill="#dcc0df" d="M 75.12 -33.93 L 81.21 -29.68 L 81.21 -14.83 L 75.12 -19.08 Z"/>
+<path fill="#eddfef" d="M 75.12 -33.93 L 89.97 -33.93 L 89.97 -19.08 L 75.12 -19.08 Z"/>
+<path fill="#caa0d0" d="M 75.12 -19.08 L 89.97 -19.08 L 96.04 -14.83 L 81.21 -14.83 Z"/>
+<path fill="#dcc0df" d="M 89.97 -33.93 L 96.04 -29.68 L 96.04 -14.83 L 89.97 -19.08 Z"/>
+<path fill="#eddfef" d="M 89.97 -33.93 L 104.83 -33.93 L 104.83 -19.08 L 89.97 -19.08 Z"/>
+<path fill="#caa0d0" d="M 89.97 -19.08 L 104.83 -19.08 L 110.89 -14.83 L 96.04 -14.83 Z"/>
+<path fill="#dcc0df" d="M 104.83 -33.93 L 110.89 -29.68 L 110.89 -14.83 L 104.83 -19.08 Z"/>
+<path fill="#eddfef" d="M 104.83 -33.93 L 119.65 -33.93 L 119.65 -19.08 L 104.83 -19.08 Z"/>
+<path fill="#caa0d0" d="M 104.83 -19.08 L 119.65 -19.08 L 125.74 -14.83 L 110.89 -14.83 Z"/>
+<path fill="#dcc0df" d="M 119.65 -33.93 L 125.74 -29.68 L 125.74 -14.83 L 119.65 -19.08 Z"/>
+<path fill="#eddfef" d="M 119.65 -33.93 L 134.5 -33.93 L 134.5 -19.08 L 119.65 -19.08 Z"/>
+<path fill="#caa0d0" d="M 119.65 -19.08 L 134.5 -19.08 L 140.57 -14.83 L 125.74 -14.83 Z"/>
+<path fill="#dcc0df" d="M 134.5 -33.93 L 140.57 -29.68 L 140.57 -14.83 L 134.5 -19.08 Z"/>
+<path fill="#eddfef" d="M 45.44 -19.08 L 60.29 -19.08 L 60.29 -4.25 L 45.44 -4.25 Z"/>
+</g>
+<path fill="#caa0d0" d="M 44.77 6.55 L 59.59 6.55 L 65.64 2.31 L 50.85 2.31 Z"/>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 45.44 -4.25 L 60.29 -4.25 L 66.36 0 L 51.53 0 Z M 45.44 -4.25 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 45.44 -4.25 L 60.29 -4.25 L 66.36 0 L 51.53 0 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#dcc0df" d="M 59.59 21.34 L 65.64 17.1 L 65.64 2.31 L 59.59 6.55 Z M 59.59 21.34 "/>
+<path fill="#dcc0df" d="M 59.59 21.34 L 65.64 17.1 L 65.64 2.31 L 59.59 6.55 Z"/>
 <g clip-path="url(#clip-1)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 60.29 -19.08 L 66.36 -14.83 L 66.36 0 L 60.29 -4.25 Z M 60.29 -19.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 60.29 -19.08 L 66.36 -14.83 L 66.36 0 L 60.29 -4.25 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 60.29 -19.08 L 75.12 -19.08 L 75.12 -4.25 L 60.29 -4.25 Z M 60.29 -19.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" d="M 59.59 6.55 L 74.38 6.55 L 80.46 2.31 L 65.64 2.31 Z M 59.59 6.55 "/>
+<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 60.29 -19.08 L 75.12 -19.08 L 75.12 -4.25 L 60.29 -4.25 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="#caa0d0" d="M 59.59 6.55 L 74.38 6.55 L 80.46 2.31 L 65.64 2.31 Z"/>
 <g clip-path="url(#clip-2)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 60.29 -4.25 L 75.12 -4.25 L 81.21 0 L 66.36 0 Z M 60.29 -4.25 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 60.29 -4.25 L 75.12 -4.25 L 81.21 0 L 66.36 0 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#dcc0df" d="M 74.38 21.34 L 80.46 17.1 L 80.46 2.31 L 74.38 6.55 Z M 74.38 21.34 "/>
+<path fill="#dcc0df" d="M 74.38 21.34 L 80.46 17.1 L 80.46 2.31 L 74.38 6.55 Z"/>
 <g clip-path="url(#clip-3)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 75.12 -19.08 L 81.21 -14.83 L 81.21 0 L 75.12 -4.25 Z M 75.12 -19.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 75.12 -19.08 L 81.21 -14.83 L 81.21 0 L 75.12 -4.25 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 75.12 -19.08 L 89.97 -19.08 L 89.97 -4.25 L 75.12 -4.25 Z M 75.12 -19.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" d="M 74.38 6.55 L 89.2 6.55 L 95.25 2.31 L 80.46 2.31 Z M 74.38 6.55 "/>
+<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 75.12 -19.08 L 89.97 -19.08 L 89.97 -4.25 L 75.12 -4.25 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="#caa0d0" d="M 74.38 6.55 L 89.2 6.55 L 95.25 2.31 L 80.46 2.31 Z"/>
 <g clip-path="url(#clip-4)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 75.12 -4.25 L 89.97 -4.25 L 96.04 0 L 81.21 0 Z M 75.12 -4.25 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 75.12 -4.25 L 89.97 -4.25 L 96.04 0 L 81.21 0 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#dcc0df" d="M 89.2 21.34 L 95.25 17.1 L 95.25 2.31 L 89.2 6.55 Z M 89.2 21.34 "/>
+<path fill="#dcc0df" d="M 89.2 21.34 L 95.25 17.1 L 95.25 2.31 L 89.2 6.55 Z"/>
 <g clip-path="url(#clip-5)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 89.97 -19.08 L 96.04 -14.83 L 96.04 0 L 89.97 -4.25 Z M 89.97 -19.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 89.97 -19.08 L 96.04 -14.83 L 96.04 0 L 89.97 -4.25 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 89.97 -19.08 L 104.83 -19.08 L 104.83 -4.25 L 89.97 -4.25 Z M 89.97 -19.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" d="M 89.2 6.55 L 104.02 6.55 L 110.07 2.31 L 95.25 2.31 Z M 89.2 6.55 "/>
+<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 89.97 -19.08 L 104.83 -19.08 L 104.83 -4.25 L 89.97 -4.25 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="#caa0d0" d="M 89.2 6.55 L 104.02 6.55 L 110.07 2.31 L 95.25 2.31 Z"/>
 <g clip-path="url(#clip-6)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 89.97 -4.25 L 104.83 -4.25 L 110.89 0 L 96.04 0 Z M 89.97 -4.25 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 89.97 -4.25 L 104.83 -4.25 L 110.89 0 L 96.04 0 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#dcc0df" d="M 104.02 21.34 L 110.07 17.1 L 110.07 2.31 L 104.02 6.55 Z M 104.02 21.34 "/>
+<path fill="#dcc0df" d="M 104.02 21.34 L 110.07 17.1 L 110.07 2.31 L 104.02 6.55 Z"/>
 <g clip-path="url(#clip-7)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 104.83 -19.08 L 110.89 -14.83 L 110.89 0 L 104.83 -4.25 Z M 104.83 -19.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 104.83 -19.08 L 110.89 -14.83 L 110.89 0 L 104.83 -4.25 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 39.37 -53.04 L 54.2 -53.04 L 54.2 -38.18 L 39.37 -38.18 Z M 39.37 -53.04 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 39.37 -38.18 L 54.2 -38.18 L 60.29 -33.93 L 45.44 -33.93 Z M 39.37 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 54.2 -53.04 L 60.29 -48.79 L 60.29 -33.93 L 54.2 -38.18 Z M 54.2 -53.04 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 54.2 -53.04 L 69.05 -53.04 L 69.05 -38.18 L 54.2 -38.18 Z M 54.2 -53.04 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 54.2 -38.18 L 69.05 -38.18 L 75.12 -33.93 L 60.29 -33.93 Z M 54.2 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 69.05 -53.04 L 75.12 -48.79 L 75.12 -33.93 L 69.05 -38.18 Z M 69.05 -53.04 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 69.05 -53.04 L 83.88 -53.04 L 83.88 -38.18 L 69.05 -38.18 Z M 69.05 -53.04 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 69.05 -38.18 L 83.88 -38.18 L 89.97 -33.93 L 75.12 -33.93 Z M 69.05 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 83.88 -53.04 L 89.97 -48.79 L 89.97 -33.93 L 83.88 -38.18 Z M 83.88 -53.04 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 83.88 -53.04 L 98.73 -53.04 L 98.73 -38.18 L 83.88 -38.18 Z M 83.88 -53.04 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 83.88 -38.18 L 98.73 -38.18 L 104.83 -33.93 L 89.97 -33.93 Z M 83.88 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 98.73 -53.04 L 104.83 -48.79 L 104.83 -33.93 L 98.73 -38.18 Z M 98.73 -53.04 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 98.73 -53.04 L 113.59 -53.04 L 113.59 -38.18 L 98.73 -38.18 Z M 98.73 -53.04 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 98.73 -38.18 L 113.59 -38.18 L 119.65 -33.93 L 104.83 -33.93 Z M 98.73 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 113.59 -53.04 L 119.65 -48.79 L 119.65 -33.93 L 113.59 -38.18 Z M 113.59 -53.04 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 113.59 -53.04 L 128.41 -53.04 L 128.41 -38.18 L 113.59 -38.18 Z M 113.59 -53.04 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 113.59 -38.18 L 128.41 -38.18 L 134.5 -33.93 L 119.65 -33.93 Z M 113.59 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 128.41 -53.04 L 134.5 -48.79 L 134.5 -33.93 L 128.41 -38.18 Z M 128.41 -53.04 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 39.37 -38.18 L 54.2 -38.18 L 54.2 -23.36 L 39.37 -23.36 Z M 39.37 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 39.37 -23.36 L 54.2 -23.36 L 60.29 -19.08 L 45.44 -19.08 Z M 39.37 -23.36 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 54.2 -38.18 L 60.29 -33.93 L 60.29 -19.08 L 54.2 -23.36 Z M 54.2 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 54.2 -38.18 L 69.05 -38.18 L 69.05 -23.36 L 54.2 -23.36 Z M 54.2 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 54.2 -23.36 L 69.05 -23.36 L 75.12 -19.08 L 60.29 -19.08 Z M 54.2 -23.36 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 69.05 -38.18 L 75.12 -33.93 L 75.12 -19.08 L 69.05 -23.36 Z M 69.05 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 69.05 -38.18 L 83.88 -38.18 L 83.88 -23.36 L 69.05 -23.36 Z M 69.05 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 69.05 -23.36 L 83.88 -23.36 L 89.97 -19.08 L 75.12 -19.08 Z M 69.05 -23.36 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 83.88 -38.18 L 89.97 -33.93 L 89.97 -19.08 L 83.88 -23.36 Z M 83.88 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 83.88 -38.18 L 98.73 -38.18 L 98.73 -23.36 L 83.88 -23.36 Z M 83.88 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 83.88 -23.36 L 98.73 -23.36 L 104.83 -19.08 L 89.97 -19.08 Z M 83.88 -23.36 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 98.73 -38.18 L 104.83 -33.93 L 104.83 -19.08 L 98.73 -23.36 Z M 98.73 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 98.73 -38.18 L 113.59 -38.18 L 113.59 -23.36 L 98.73 -23.36 Z M 98.73 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 98.73 -23.36 L 113.59 -23.36 L 119.65 -19.08 L 104.83 -19.08 Z M 98.73 -23.36 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 113.59 -38.18 L 119.65 -33.93 L 119.65 -19.08 L 113.59 -23.36 Z M 113.59 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 113.59 -38.18 L 128.41 -38.18 L 128.41 -23.36 L 113.59 -23.36 Z M 113.59 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 113.59 -23.36 L 128.41 -23.36 L 134.5 -19.08 L 119.65 -19.08 Z M 113.59 -23.36 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 128.41 -38.18 L 134.5 -33.93 L 134.5 -19.08 L 128.41 -23.36 Z M 128.41 -38.18 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 39.37 -23.36 L 54.2 -23.36 L 54.2 -8.51 L 39.37 -8.51 Z M 39.37 -23.36 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" d="M 38.72 10.79 L 53.51 10.79 L 59.59 6.55 L 44.77 6.55 Z M 38.72 10.79 "/>
+<g stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)">
+<path fill="#eddfef" d="M 39.37 -53.04 L 54.2 -53.04 L 54.2 -38.18 L 39.37 -38.18 Z"/>
+<path fill="#caa0d0" d="M 39.37 -38.18 L 54.2 -38.18 L 60.29 -33.93 L 45.44 -33.93 Z"/>
+<path fill="#dcc0df" d="M 54.2 -53.04 L 60.29 -48.79 L 60.29 -33.93 L 54.2 -38.18 Z"/>
+<path fill="#eddfef" d="M 54.2 -53.04 L 69.05 -53.04 L 69.05 -38.18 L 54.2 -38.18 Z"/>
+<path fill="#caa0d0" d="M 54.2 -38.18 L 69.05 -38.18 L 75.12 -33.93 L 60.29 -33.93 Z"/>
+<path fill="#dcc0df" d="M 69.05 -53.04 L 75.12 -48.79 L 75.12 -33.93 L 69.05 -38.18 Z"/>
+<path fill="#eddfef" d="M 69.05 -53.04 L 83.88 -53.04 L 83.88 -38.18 L 69.05 -38.18 Z"/>
+<path fill="#caa0d0" d="M 69.05 -38.18 L 83.88 -38.18 L 89.97 -33.93 L 75.12 -33.93 Z"/>
+<path fill="#dcc0df" d="M 83.88 -53.04 L 89.97 -48.79 L 89.97 -33.93 L 83.88 -38.18 Z"/>
+<path fill="#eddfef" d="M 83.88 -53.04 L 98.73 -53.04 L 98.73 -38.18 L 83.88 -38.18 Z"/>
+<path fill="#caa0d0" d="M 83.88 -38.18 L 98.73 -38.18 L 104.83 -33.93 L 89.97 -33.93 Z"/>
+<path fill="#dcc0df" d="M 98.73 -53.04 L 104.83 -48.79 L 104.83 -33.93 L 98.73 -38.18 Z"/>
+<path fill="#eddfef" d="M 98.73 -53.04 L 113.59 -53.04 L 113.59 -38.18 L 98.73 -38.18 Z"/>
+<path fill="#caa0d0" d="M 98.73 -38.18 L 113.59 -38.18 L 119.65 -33.93 L 104.83 -33.93 Z"/>
+<path fill="#dcc0df" d="M 113.59 -53.04 L 119.65 -48.79 L 119.65 -33.93 L 113.59 -38.18 Z"/>
+<path fill="#eddfef" d="M 113.59 -53.04 L 128.41 -53.04 L 128.41 -38.18 L 113.59 -38.18 Z"/>
+<path fill="#caa0d0" d="M 113.59 -38.18 L 128.41 -38.18 L 134.5 -33.93 L 119.65 -33.93 Z"/>
+<path fill="#dcc0df" d="M 128.41 -53.04 L 134.5 -48.79 L 134.5 -33.93 L 128.41 -38.18 Z"/>
+<path fill="#eddfef" d="M 39.37 -38.18 L 54.2 -38.18 L 54.2 -23.36 L 39.37 -23.36 Z"/>
+<path fill="#caa0d0" d="M 39.37 -23.36 L 54.2 -23.36 L 60.29 -19.08 L 45.44 -19.08 Z"/>
+<path fill="#dcc0df" d="M 54.2 -38.18 L 60.29 -33.93 L 60.29 -19.08 L 54.2 -23.36 Z"/>
+<path fill="#eddfef" d="M 54.2 -38.18 L 69.05 -38.18 L 69.05 -23.36 L 54.2 -23.36 Z"/>
+<path fill="#caa0d0" d="M 54.2 -23.36 L 69.05 -23.36 L 75.12 -19.08 L 60.29 -19.08 Z"/>
+<path fill="#dcc0df" d="M 69.05 -38.18 L 75.12 -33.93 L 75.12 -19.08 L 69.05 -23.36 Z"/>
+<path fill="#eddfef" d="M 69.05 -38.18 L 83.88 -38.18 L 83.88 -23.36 L 69.05 -23.36 Z"/>
+<path fill="#caa0d0" d="M 69.05 -23.36 L 83.88 -23.36 L 89.97 -19.08 L 75.12 -19.08 Z"/>
+<path fill="#dcc0df" d="M 83.88 -38.18 L 89.97 -33.93 L 89.97 -19.08 L 83.88 -23.36 Z"/>
+<path fill="#eddfef" d="M 83.88 -38.18 L 98.73 -38.18 L 98.73 -23.36 L 83.88 -23.36 Z"/>
+<path fill="#caa0d0" d="M 83.88 -23.36 L 98.73 -23.36 L 104.83 -19.08 L 89.97 -19.08 Z"/>
+<path fill="#dcc0df" d="M 98.73 -38.18 L 104.83 -33.93 L 104.83 -19.08 L 98.73 -23.36 Z"/>
+<path fill="#eddfef" d="M 98.73 -38.18 L 113.59 -38.18 L 113.59 -23.36 L 98.73 -23.36 Z"/>
+<path fill="#caa0d0" d="M 98.73 -23.36 L 113.59 -23.36 L 119.65 -19.08 L 104.83 -19.08 Z"/>
+<path fill="#dcc0df" d="M 113.59 -38.18 L 119.65 -33.93 L 119.65 -19.08 L 113.59 -23.36 Z"/>
+<path fill="#eddfef" d="M 113.59 -38.18 L 128.41 -38.18 L 128.41 -23.36 L 113.59 -23.36 Z"/>
+<path fill="#caa0d0" d="M 113.59 -23.36 L 128.41 -23.36 L 134.5 -19.08 L 119.65 -19.08 Z"/>
+<path fill="#dcc0df" d="M 128.41 -38.18 L 134.5 -33.93 L 134.5 -19.08 L 128.41 -23.36 Z"/>
+<path fill="#eddfef" d="M 39.37 -23.36 L 54.2 -23.36 L 54.2 -8.51 L 39.37 -8.51 Z"/>
+</g>
+<path fill="#caa0d0" d="M 38.72 10.79 L 53.51 10.79 L 59.59 6.55 L 44.77 6.55 Z"/>
 <g clip-path="url(#clip-8)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 39.37 -8.51 L 54.2 -8.51 L 60.29 -4.25 L 45.44 -4.25 Z M 39.37 -8.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 39.37 -8.51 L 54.2 -8.51 L 60.29 -4.25 L 45.44 -4.25 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#dcc0df" d="M 53.51 25.61 L 59.59 21.34 L 59.59 6.55 L 53.51 10.79 Z M 53.51 25.61 "/>
+<path fill="#dcc0df" d="M 53.51 25.61 L 59.59 21.34 L 59.59 6.55 L 53.51 10.79 Z"/>
 <g clip-path="url(#clip-9)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 54.2 -23.36 L 60.29 -19.08 L 60.29 -4.25 L 54.2 -8.51 Z M 54.2 -23.36 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 54.2 -23.36 L 60.29 -19.08 L 60.29 -4.25 L 54.2 -8.51 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 54.2 -23.36 L 69.05 -23.36 L 69.05 -8.51 L 54.2 -8.51 Z M 54.2 -23.36 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" d="M 53.51 10.79 L 68.33 10.79 L 74.38 6.55 L 59.59 6.55 Z M 53.51 10.79 "/>
+<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 54.2 -23.36 L 69.05 -23.36 L 69.05 -8.51 L 54.2 -8.51 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="#caa0d0" d="M 53.51 10.79 L 68.33 10.79 L 74.38 6.55 L 59.59 6.55 Z"/>
 <g clip-path="url(#clip-10)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 54.2 -8.51 L 69.05 -8.51 L 75.12 -4.25 L 60.29 -4.25 Z M 54.2 -8.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 54.2 -8.51 L 69.05 -8.51 L 75.12 -4.25 L 60.29 -4.25 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#dcc0df" d="M 68.33 25.61 L 74.38 21.34 L 74.38 6.55 L 68.33 10.79 Z M 68.33 25.61 "/>
+<path fill="#dcc0df" d="M 68.33 25.61 L 74.38 21.34 L 74.38 6.55 L 68.33 10.79 Z"/>
 <g clip-path="url(#clip-11)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 69.05 -23.36 L 75.12 -19.08 L 75.12 -4.25 L 69.05 -8.51 Z M 69.05 -23.36 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 69.05 -23.36 L 75.12 -19.08 L 75.12 -4.25 L 69.05 -8.51 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 69.05 -23.36 L 83.88 -23.36 L 83.88 -8.51 L 69.05 -8.51 Z M 69.05 -23.36 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" d="M 68.33 10.79 L 83.12 10.79 L 89.2 6.55 L 74.38 6.55 Z M 68.33 10.79 "/>
+<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 69.05 -23.36 L 83.88 -23.36 L 83.88 -8.51 L 69.05 -8.51 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="#caa0d0" d="M 68.33 10.79 L 83.12 10.79 L 89.2 6.55 L 74.38 6.55 Z"/>
 <g clip-path="url(#clip-12)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 69.05 -8.51 L 83.88 -8.51 L 89.97 -4.25 L 75.12 -4.25 Z M 69.05 -8.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 69.05 -8.51 L 83.88 -8.51 L 89.97 -4.25 L 75.12 -4.25 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#dcc0df" d="M 83.12 25.61 L 89.2 21.34 L 89.2 6.55 L 83.12 10.79 Z M 83.12 25.61 "/>
+<path fill="#dcc0df" d="M 83.12 25.61 L 89.2 21.34 L 89.2 6.55 L 83.12 10.79 Z"/>
 <g clip-path="url(#clip-13)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 83.88 -23.36 L 89.97 -19.08 L 89.97 -4.25 L 83.88 -8.51 Z M 83.88 -23.36 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 83.88 -23.36 L 89.97 -19.08 L 89.97 -4.25 L 83.88 -8.51 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 83.88 -23.36 L 98.73 -23.36 L 98.73 -8.51 L 83.88 -8.51 Z M 83.88 -23.36 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" d="M 83.12 10.79 L 97.93 10.79 L 104.02 6.55 L 89.2 6.55 Z M 83.12 10.79 "/>
+<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 83.88 -23.36 L 98.73 -23.36 L 98.73 -8.51 L 83.88 -8.51 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="#caa0d0" d="M 83.12 10.79 L 97.93 10.79 L 104.02 6.55 L 89.2 6.55 Z"/>
 <g clip-path="url(#clip-14)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 83.88 -8.51 L 98.73 -8.51 L 104.83 -4.25 L 89.97 -4.25 Z M 83.88 -8.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 83.88 -8.51 L 98.73 -8.51 L 104.83 -4.25 L 89.97 -4.25 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#dcc0df" d="M 97.93 25.61 L 104.02 21.34 L 104.02 6.55 L 97.93 10.79 Z M 97.93 25.61 "/>
+<path fill="#dcc0df" d="M 97.93 25.61 L 104.02 21.34 L 104.02 6.55 L 97.93 10.79 Z"/>
 <g clip-path="url(#clip-15)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 98.73 -23.36 L 104.83 -19.08 L 104.83 -4.25 L 98.73 -8.51 Z M 98.73 -23.36 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 98.73 -23.36 L 104.83 -19.08 L 104.83 -4.25 L 98.73 -8.51 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 33.28 -57.29 L 48.13 -57.29 L 48.13 -42.43 L 33.28 -42.43 Z M 33.28 -57.29 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 33.28 -42.43 L 48.13 -42.43 L 54.2 -38.18 L 39.37 -38.18 Z M 33.28 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 48.13 -57.29 L 54.2 -53.04 L 54.2 -38.18 L 48.13 -42.43 Z M 48.13 -57.29 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 48.13 -57.29 L 62.96 -57.29 L 62.96 -42.43 L 48.13 -42.43 Z M 48.13 -57.29 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 48.13 -42.43 L 62.96 -42.43 L 69.05 -38.18 L 54.2 -38.18 Z M 48.13 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 62.96 -57.29 L 69.05 -53.04 L 69.05 -38.18 L 62.96 -42.43 Z M 62.96 -57.29 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 62.96 -57.29 L 77.81 -57.29 L 77.81 -42.43 L 62.96 -42.43 Z M 62.96 -57.29 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 62.96 -42.43 L 77.81 -42.43 L 83.88 -38.18 L 69.05 -38.18 Z M 62.96 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 77.81 -57.29 L 83.88 -53.04 L 83.88 -38.18 L 77.81 -42.43 Z M 77.81 -57.29 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 77.81 -57.29 L 92.67 -57.29 L 92.67 -42.43 L 77.81 -42.43 Z M 77.81 -57.29 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 77.81 -42.43 L 92.67 -42.43 L 98.73 -38.18 L 83.88 -38.18 Z M 77.81 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 92.67 -57.29 L 98.73 -53.04 L 98.73 -38.18 L 92.67 -42.43 Z M 92.67 -57.29 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 92.67 -57.29 L 107.49 -57.29 L 107.49 -42.43 L 92.67 -42.43 Z M 92.67 -57.29 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 92.67 -42.43 L 107.49 -42.43 L 113.59 -38.18 L 98.73 -38.18 Z M 92.67 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 107.49 -57.29 L 113.59 -53.04 L 113.59 -38.18 L 107.49 -42.43 Z M 107.49 -57.29 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 107.49 -57.29 L 122.35 -57.29 L 122.35 -42.43 L 107.49 -42.43 Z M 107.49 -57.29 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 107.49 -42.43 L 122.35 -42.43 L 128.41 -38.18 L 113.59 -38.18 Z M 107.49 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 122.35 -57.29 L 128.41 -53.04 L 128.41 -38.18 L 122.35 -42.43 Z M 122.35 -57.29 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 33.28 -42.43 L 48.13 -42.43 L 48.13 -27.61 L 33.28 -27.61 Z M 33.28 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 33.28 -27.61 L 48.13 -27.61 L 54.2 -23.36 L 39.37 -23.36 Z M 33.28 -27.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 48.13 -42.43 L 54.2 -38.18 L 54.2 -23.36 L 48.13 -27.61 Z M 48.13 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 48.13 -42.43 L 62.96 -42.43 L 62.96 -27.61 L 48.13 -27.61 Z M 48.13 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 48.13 -27.61 L 62.96 -27.61 L 69.05 -23.36 L 54.2 -23.36 Z M 48.13 -27.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 62.96 -42.43 L 69.05 -38.18 L 69.05 -23.36 L 62.96 -27.61 Z M 62.96 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 62.96 -42.43 L 77.81 -42.43 L 77.81 -27.61 L 62.96 -27.61 Z M 62.96 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 62.96 -27.61 L 77.81 -27.61 L 83.88 -23.36 L 69.05 -23.36 Z M 62.96 -27.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 77.81 -42.43 L 83.88 -38.18 L 83.88 -23.36 L 77.81 -27.61 Z M 77.81 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 77.81 -42.43 L 92.67 -42.43 L 92.67 -27.61 L 77.81 -27.61 Z M 77.81 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 77.81 -27.61 L 92.67 -27.61 L 98.73 -23.36 L 83.88 -23.36 Z M 77.81 -27.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 92.67 -42.43 L 98.73 -38.18 L 98.73 -23.36 L 92.67 -27.61 Z M 92.67 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 92.67 -42.43 L 107.49 -42.43 L 107.49 -27.61 L 92.67 -27.61 Z M 92.67 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 92.67 -27.61 L 107.49 -27.61 L 113.59 -23.36 L 98.73 -23.36 Z M 92.67 -27.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 107.49 -42.43 L 113.59 -38.18 L 113.59 -23.36 L 107.49 -27.61 Z M 107.49 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 107.49 -42.43 L 122.35 -42.43 L 122.35 -27.61 L 107.49 -27.61 Z M 107.49 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 107.49 -27.61 L 122.35 -27.61 L 128.41 -23.36 L 113.59 -23.36 Z M 107.49 -27.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 122.35 -42.43 L 128.41 -38.18 L 128.41 -23.36 L 122.35 -27.61 Z M 122.35 -42.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 33.28 -27.61 L 48.13 -27.61 L 48.13 -12.76 L 33.28 -12.76 Z M 33.28 -27.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 33.28 -12.76 L 48.13 -12.76 L 54.2 -8.51 L 39.37 -8.51 Z M 33.28 -12.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 48.13 -27.61 L 54.2 -23.36 L 54.2 -8.51 L 48.13 -12.76 Z M 48.13 -27.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 48.13 -27.61 L 62.96 -27.61 L 62.96 -12.76 L 48.13 -12.76 Z M 48.13 -27.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 48.13 -12.76 L 62.96 -12.76 L 69.05 -8.51 L 54.2 -8.51 Z M 48.13 -12.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 62.96 -27.61 L 69.05 -23.36 L 69.05 -8.51 L 62.96 -12.76 Z M 62.96 -27.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 62.96 -27.61 L 77.81 -27.61 L 77.81 -12.76 L 62.96 -12.76 Z M 62.96 -27.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 62.96 -12.76 L 77.81 -12.76 L 83.88 -8.51 L 69.05 -8.51 Z M 62.96 -12.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 77.81 -27.61 L 83.88 -23.36 L 83.88 -8.51 L 77.81 -12.76 Z M 77.81 -27.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 77.81 -27.61 L 92.67 -27.61 L 92.67 -12.76 L 77.81 -12.76 Z M 77.81 -27.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 77.81 -12.76 L 92.67 -12.76 L 98.73 -8.51 L 83.88 -8.51 Z M 77.81 -12.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 92.67 -27.61 L 98.73 -23.36 L 98.73 -8.51 L 92.67 -12.76 Z M 92.67 -27.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 27.21 -61.54 L 42.04 -61.54 L 42.04 -46.71 L 27.21 -46.71 Z M 27.21 -61.54 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 27.21 -46.71 L 42.04 -46.71 L 48.13 -42.43 L 33.28 -42.43 Z M 27.21 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 42.04 -61.54 L 48.13 -57.29 L 48.13 -42.43 L 42.04 -46.71 Z M 42.04 -61.54 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 42.04 -61.54 L 56.89 -61.54 L 56.89 -46.71 L 42.04 -46.71 Z M 42.04 -61.54 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 42.04 -46.71 L 56.89 -46.71 L 62.96 -42.43 L 48.13 -42.43 Z M 42.04 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 56.89 -61.54 L 62.96 -57.29 L 62.96 -42.43 L 56.89 -46.71 Z M 56.89 -61.54 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 56.89 -61.54 L 71.74 -61.54 L 71.74 -46.71 L 56.89 -46.71 Z M 56.89 -61.54 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 56.89 -46.71 L 71.74 -46.71 L 77.81 -42.43 L 62.96 -42.43 Z M 56.89 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 71.74 -61.54 L 77.81 -57.29 L 77.81 -42.43 L 71.74 -46.71 Z M 71.74 -61.54 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 71.74 -61.54 L 86.57 -61.54 L 86.57 -46.71 L 71.74 -46.71 Z M 71.74 -61.54 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 71.74 -46.71 L 86.57 -46.71 L 92.67 -42.43 L 77.81 -42.43 Z M 71.74 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 86.57 -61.54 L 92.67 -57.29 L 92.67 -42.43 L 86.57 -46.71 Z M 86.57 -61.54 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 86.57 -61.54 L 101.43 -61.54 L 101.43 -46.71 L 86.57 -46.71 Z M 86.57 -61.54 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 86.57 -46.71 L 101.43 -46.71 L 107.49 -42.43 L 92.67 -42.43 Z M 86.57 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 101.43 -61.54 L 107.49 -57.29 L 107.49 -42.43 L 101.43 -46.71 Z M 101.43 -61.54 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 101.43 -61.54 L 116.25 -61.54 L 116.25 -46.71 L 101.43 -46.71 Z M 101.43 -61.54 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 101.43 -46.71 L 116.25 -46.71 L 122.35 -42.43 L 107.49 -42.43 Z M 101.43 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 116.25 -61.54 L 122.35 -57.29 L 122.35 -42.43 L 116.25 -46.71 Z M 116.25 -61.54 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 27.21 -46.71 L 42.04 -46.71 L 42.04 -31.86 L 27.21 -31.86 Z M 27.21 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 27.21 -31.86 L 42.04 -31.86 L 48.13 -27.61 L 33.28 -27.61 Z M 27.21 -31.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 42.04 -46.71 L 48.13 -42.43 L 48.13 -27.61 L 42.04 -31.86 Z M 42.04 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 42.04 -46.71 L 56.89 -46.71 L 56.89 -31.86 L 42.04 -31.86 Z M 42.04 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 42.04 -31.86 L 56.89 -31.86 L 62.96 -27.61 L 48.13 -27.61 Z M 42.04 -31.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 56.89 -46.71 L 62.96 -42.43 L 62.96 -27.61 L 56.89 -31.86 Z M 56.89 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 56.89 -46.71 L 71.74 -46.71 L 71.74 -31.86 L 56.89 -31.86 Z M 56.89 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 56.89 -31.86 L 71.74 -31.86 L 77.81 -27.61 L 62.96 -27.61 Z M 56.89 -31.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 71.74 -46.71 L 77.81 -42.43 L 77.81 -27.61 L 71.74 -31.86 Z M 71.74 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 71.74 -46.71 L 86.57 -46.71 L 86.57 -31.86 L 71.74 -31.86 Z M 71.74 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 71.74 -31.86 L 86.57 -31.86 L 92.67 -27.61 L 77.81 -27.61 Z M 71.74 -31.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 86.57 -46.71 L 92.67 -42.43 L 92.67 -27.61 L 86.57 -31.86 Z M 86.57 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 86.57 -46.71 L 101.43 -46.71 L 101.43 -31.86 L 86.57 -31.86 Z M 86.57 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 86.57 -31.86 L 101.43 -31.86 L 107.49 -27.61 L 92.67 -27.61 Z M 86.57 -31.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 101.43 -46.71 L 107.49 -42.43 L 107.49 -27.61 L 101.43 -31.86 Z M 101.43 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 101.43 -46.71 L 116.25 -46.71 L 116.25 -31.86 L 101.43 -31.86 Z M 101.43 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 101.43 -31.86 L 116.25 -31.86 L 122.35 -27.61 L 107.49 -27.61 Z M 101.43 -31.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 116.25 -46.71 L 122.35 -42.43 L 122.35 -27.61 L 116.25 -31.86 Z M 116.25 -46.71 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 27.21 -31.86 L 42.04 -31.86 L 42.04 -17.01 L 27.21 -17.01 Z M 27.21 -31.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 27.21 -17.01 L 42.04 -17.01 L 48.13 -12.76 L 33.28 -12.76 Z M 27.21 -17.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 42.04 -31.86 L 48.13 -27.61 L 48.13 -12.76 L 42.04 -17.01 Z M 42.04 -31.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 42.04 -31.86 L 56.89 -31.86 L 56.89 -17.01 L 42.04 -17.01 Z M 42.04 -31.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 42.04 -17.01 L 56.89 -17.01 L 62.96 -12.76 L 48.13 -12.76 Z M 42.04 -17.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 56.89 -31.86 L 62.96 -27.61 L 62.96 -12.76 L 56.89 -17.01 Z M 56.89 -31.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 56.89 -31.86 L 71.74 -31.86 L 71.74 -17.01 L 56.89 -17.01 Z M 56.89 -31.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 56.89 -17.01 L 71.74 -17.01 L 77.81 -12.76 L 62.96 -12.76 Z M 56.89 -17.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 71.74 -31.86 L 77.81 -27.61 L 77.81 -12.76 L 71.74 -17.01 Z M 71.74 -31.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 71.74 -31.86 L 86.57 -31.86 L 86.57 -17.01 L 71.74 -17.01 Z M 71.74 -31.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 71.74 -17.01 L 86.57 -17.01 L 92.67 -12.76 L 77.81 -12.76 Z M 71.74 -17.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 86.57 -31.86 L 92.67 -27.61 L 92.67 -12.76 L 86.57 -17.01 Z M 86.57 -31.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<g stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)">
+<path fill="#eddfef" d="M 33.28 -57.29 L 48.13 -57.29 L 48.13 -42.43 L 33.28 -42.43 Z"/>
+<path fill="#caa0d0" d="M 33.28 -42.43 L 48.13 -42.43 L 54.2 -38.18 L 39.37 -38.18 Z"/>
+<path fill="#dcc0df" d="M 48.13 -57.29 L 54.2 -53.04 L 54.2 -38.18 L 48.13 -42.43 Z"/>
+<path fill="#eddfef" d="M 48.13 -57.29 L 62.96 -57.29 L 62.96 -42.43 L 48.13 -42.43 Z"/>
+<path fill="#caa0d0" d="M 48.13 -42.43 L 62.96 -42.43 L 69.05 -38.18 L 54.2 -38.18 Z"/>
+<path fill="#dcc0df" d="M 62.96 -57.29 L 69.05 -53.04 L 69.05 -38.18 L 62.96 -42.43 Z"/>
+<path fill="#eddfef" d="M 62.96 -57.29 L 77.81 -57.29 L 77.81 -42.43 L 62.96 -42.43 Z"/>
+<path fill="#caa0d0" d="M 62.96 -42.43 L 77.81 -42.43 L 83.88 -38.18 L 69.05 -38.18 Z"/>
+<path fill="#dcc0df" d="M 77.81 -57.29 L 83.88 -53.04 L 83.88 -38.18 L 77.81 -42.43 Z"/>
+<path fill="#eddfef" d="M 77.81 -57.29 L 92.67 -57.29 L 92.67 -42.43 L 77.81 -42.43 Z"/>
+<path fill="#caa0d0" d="M 77.81 -42.43 L 92.67 -42.43 L 98.73 -38.18 L 83.88 -38.18 Z"/>
+<path fill="#dcc0df" d="M 92.67 -57.29 L 98.73 -53.04 L 98.73 -38.18 L 92.67 -42.43 Z"/>
+<path fill="#eddfef" d="M 92.67 -57.29 L 107.49 -57.29 L 107.49 -42.43 L 92.67 -42.43 Z"/>
+<path fill="#caa0d0" d="M 92.67 -42.43 L 107.49 -42.43 L 113.59 -38.18 L 98.73 -38.18 Z"/>
+<path fill="#dcc0df" d="M 107.49 -57.29 L 113.59 -53.04 L 113.59 -38.18 L 107.49 -42.43 Z"/>
+<path fill="#eddfef" d="M 107.49 -57.29 L 122.35 -57.29 L 122.35 -42.43 L 107.49 -42.43 Z"/>
+<path fill="#caa0d0" d="M 107.49 -42.43 L 122.35 -42.43 L 128.41 -38.18 L 113.59 -38.18 Z"/>
+<path fill="#dcc0df" d="M 122.35 -57.29 L 128.41 -53.04 L 128.41 -38.18 L 122.35 -42.43 Z"/>
+<path fill="#eddfef" d="M 33.28 -42.43 L 48.13 -42.43 L 48.13 -27.61 L 33.28 -27.61 Z"/>
+<path fill="#caa0d0" d="M 33.28 -27.61 L 48.13 -27.61 L 54.2 -23.36 L 39.37 -23.36 Z"/>
+<path fill="#dcc0df" d="M 48.13 -42.43 L 54.2 -38.18 L 54.2 -23.36 L 48.13 -27.61 Z"/>
+<path fill="#eddfef" d="M 48.13 -42.43 L 62.96 -42.43 L 62.96 -27.61 L 48.13 -27.61 Z"/>
+<path fill="#caa0d0" d="M 48.13 -27.61 L 62.96 -27.61 L 69.05 -23.36 L 54.2 -23.36 Z"/>
+<path fill="#dcc0df" d="M 62.96 -42.43 L 69.05 -38.18 L 69.05 -23.36 L 62.96 -27.61 Z"/>
+<path fill="#eddfef" d="M 62.96 -42.43 L 77.81 -42.43 L 77.81 -27.61 L 62.96 -27.61 Z"/>
+<path fill="#caa0d0" d="M 62.96 -27.61 L 77.81 -27.61 L 83.88 -23.36 L 69.05 -23.36 Z"/>
+<path fill="#dcc0df" d="M 77.81 -42.43 L 83.88 -38.18 L 83.88 -23.36 L 77.81 -27.61 Z"/>
+<path fill="#eddfef" d="M 77.81 -42.43 L 92.67 -42.43 L 92.67 -27.61 L 77.81 -27.61 Z"/>
+<path fill="#caa0d0" d="M 77.81 -27.61 L 92.67 -27.61 L 98.73 -23.36 L 83.88 -23.36 Z"/>
+<path fill="#dcc0df" d="M 92.67 -42.43 L 98.73 -38.18 L 98.73 -23.36 L 92.67 -27.61 Z"/>
+<path fill="#eddfef" d="M 92.67 -42.43 L 107.49 -42.43 L 107.49 -27.61 L 92.67 -27.61 Z"/>
+<path fill="#caa0d0" d="M 92.67 -27.61 L 107.49 -27.61 L 113.59 -23.36 L 98.73 -23.36 Z"/>
+<path fill="#dcc0df" d="M 107.49 -42.43 L 113.59 -38.18 L 113.59 -23.36 L 107.49 -27.61 Z"/>
+<path fill="#eddfef" d="M 107.49 -42.43 L 122.35 -42.43 L 122.35 -27.61 L 107.49 -27.61 Z"/>
+<path fill="#caa0d0" d="M 107.49 -27.61 L 122.35 -27.61 L 128.41 -23.36 L 113.59 -23.36 Z"/>
+<path fill="#dcc0df" d="M 122.35 -42.43 L 128.41 -38.18 L 128.41 -23.36 L 122.35 -27.61 Z"/>
+<path fill="#eddfef" d="M 33.28 -27.61 L 48.13 -27.61 L 48.13 -12.76 L 33.28 -12.76 Z"/>
+<path fill="#caa0d0" d="M 33.28 -12.76 L 48.13 -12.76 L 54.2 -8.51 L 39.37 -8.51 Z"/>
+<path fill="#dcc0df" d="M 48.13 -27.61 L 54.2 -23.36 L 54.2 -8.51 L 48.13 -12.76 Z"/>
+<path fill="#eddfef" d="M 48.13 -27.61 L 62.96 -27.61 L 62.96 -12.76 L 48.13 -12.76 Z"/>
+<path fill="#caa0d0" d="M 48.13 -12.76 L 62.96 -12.76 L 69.05 -8.51 L 54.2 -8.51 Z"/>
+<path fill="#dcc0df" d="M 62.96 -27.61 L 69.05 -23.36 L 69.05 -8.51 L 62.96 -12.76 Z"/>
+<path fill="#eddfef" d="M 62.96 -27.61 L 77.81 -27.61 L 77.81 -12.76 L 62.96 -12.76 Z"/>
+<path fill="#caa0d0" d="M 62.96 -12.76 L 77.81 -12.76 L 83.88 -8.51 L 69.05 -8.51 Z"/>
+<path fill="#dcc0df" d="M 77.81 -27.61 L 83.88 -23.36 L 83.88 -8.51 L 77.81 -12.76 Z"/>
+<path fill="#eddfef" d="M 77.81 -27.61 L 92.67 -27.61 L 92.67 -12.76 L 77.81 -12.76 Z"/>
+<path fill="#caa0d0" d="M 77.81 -12.76 L 92.67 -12.76 L 98.73 -8.51 L 83.88 -8.51 Z"/>
+<path fill="#dcc0df" d="M 92.67 -27.61 L 98.73 -23.36 L 98.73 -8.51 L 92.67 -12.76 Z"/>
+<path fill="#eddfef" d="M 27.21 -61.54 L 42.04 -61.54 L 42.04 -46.71 L 27.21 -46.71 Z"/>
+<path fill="#caa0d0" d="M 27.21 -46.71 L 42.04 -46.71 L 48.13 -42.43 L 33.28 -42.43 Z"/>
+<path fill="#dcc0df" d="M 42.04 -61.54 L 48.13 -57.29 L 48.13 -42.43 L 42.04 -46.71 Z"/>
+<path fill="#eddfef" d="M 42.04 -61.54 L 56.89 -61.54 L 56.89 -46.71 L 42.04 -46.71 Z"/>
+<path fill="#caa0d0" d="M 42.04 -46.71 L 56.89 -46.71 L 62.96 -42.43 L 48.13 -42.43 Z"/>
+<path fill="#dcc0df" d="M 56.89 -61.54 L 62.96 -57.29 L 62.96 -42.43 L 56.89 -46.71 Z"/>
+<path fill="#eddfef" d="M 56.89 -61.54 L 71.74 -61.54 L 71.74 -46.71 L 56.89 -46.71 Z"/>
+<path fill="#caa0d0" d="M 56.89 -46.71 L 71.74 -46.71 L 77.81 -42.43 L 62.96 -42.43 Z"/>
+<path fill="#dcc0df" d="M 71.74 -61.54 L 77.81 -57.29 L 77.81 -42.43 L 71.74 -46.71 Z"/>
+<path fill="#eddfef" d="M 71.74 -61.54 L 86.57 -61.54 L 86.57 -46.71 L 71.74 -46.71 Z"/>
+<path fill="#caa0d0" d="M 71.74 -46.71 L 86.57 -46.71 L 92.67 -42.43 L 77.81 -42.43 Z"/>
+<path fill="#dcc0df" d="M 86.57 -61.54 L 92.67 -57.29 L 92.67 -42.43 L 86.57 -46.71 Z"/>
+<path fill="#eddfef" d="M 86.57 -61.54 L 101.43 -61.54 L 101.43 -46.71 L 86.57 -46.71 Z"/>
+<path fill="#caa0d0" d="M 86.57 -46.71 L 101.43 -46.71 L 107.49 -42.43 L 92.67 -42.43 Z"/>
+<path fill="#dcc0df" d="M 101.43 -61.54 L 107.49 -57.29 L 107.49 -42.43 L 101.43 -46.71 Z"/>
+<path fill="#eddfef" d="M 101.43 -61.54 L 116.25 -61.54 L 116.25 -46.71 L 101.43 -46.71 Z"/>
+<path fill="#caa0d0" d="M 101.43 -46.71 L 116.25 -46.71 L 122.35 -42.43 L 107.49 -42.43 Z"/>
+<path fill="#dcc0df" d="M 116.25 -61.54 L 122.35 -57.29 L 122.35 -42.43 L 116.25 -46.71 Z"/>
+<path fill="#eddfef" d="M 27.21 -46.71 L 42.04 -46.71 L 42.04 -31.86 L 27.21 -31.86 Z"/>
+<path fill="#caa0d0" d="M 27.21 -31.86 L 42.04 -31.86 L 48.13 -27.61 L 33.28 -27.61 Z"/>
+<path fill="#dcc0df" d="M 42.04 -46.71 L 48.13 -42.43 L 48.13 -27.61 L 42.04 -31.86 Z"/>
+<path fill="#eddfef" d="M 42.04 -46.71 L 56.89 -46.71 L 56.89 -31.86 L 42.04 -31.86 Z"/>
+<path fill="#caa0d0" d="M 42.04 -31.86 L 56.89 -31.86 L 62.96 -27.61 L 48.13 -27.61 Z"/>
+<path fill="#dcc0df" d="M 56.89 -46.71 L 62.96 -42.43 L 62.96 -27.61 L 56.89 -31.86 Z"/>
+<path fill="#eddfef" d="M 56.89 -46.71 L 71.74 -46.71 L 71.74 -31.86 L 56.89 -31.86 Z"/>
+<path fill="#caa0d0" d="M 56.89 -31.86 L 71.74 -31.86 L 77.81 -27.61 L 62.96 -27.61 Z"/>
+<path fill="#dcc0df" d="M 71.74 -46.71 L 77.81 -42.43 L 77.81 -27.61 L 71.74 -31.86 Z"/>
+<path fill="#eddfef" d="M 71.74 -46.71 L 86.57 -46.71 L 86.57 -31.86 L 71.74 -31.86 Z"/>
+<path fill="#caa0d0" d="M 71.74 -31.86 L 86.57 -31.86 L 92.67 -27.61 L 77.81 -27.61 Z"/>
+<path fill="#dcc0df" d="M 86.57 -46.71 L 92.67 -42.43 L 92.67 -27.61 L 86.57 -31.86 Z"/>
+<path fill="#eddfef" d="M 86.57 -46.71 L 101.43 -46.71 L 101.43 -31.86 L 86.57 -31.86 Z"/>
+<path fill="#caa0d0" d="M 86.57 -31.86 L 101.43 -31.86 L 107.49 -27.61 L 92.67 -27.61 Z"/>
+<path fill="#dcc0df" d="M 101.43 -46.71 L 107.49 -42.43 L 107.49 -27.61 L 101.43 -31.86 Z"/>
+<path fill="#eddfef" d="M 101.43 -46.71 L 116.25 -46.71 L 116.25 -31.86 L 101.43 -31.86 Z"/>
+<path fill="#caa0d0" d="M 101.43 -31.86 L 116.25 -31.86 L 122.35 -27.61 L 107.49 -27.61 Z"/>
+<path fill="#dcc0df" d="M 116.25 -46.71 L 122.35 -42.43 L 122.35 -27.61 L 116.25 -31.86 Z"/>
+<path fill="#eddfef" d="M 27.21 -31.86 L 42.04 -31.86 L 42.04 -17.01 L 27.21 -17.01 Z"/>
+<path fill="#caa0d0" d="M 27.21 -17.01 L 42.04 -17.01 L 48.13 -12.76 L 33.28 -12.76 Z"/>
+<path fill="#dcc0df" d="M 42.04 -31.86 L 48.13 -27.61 L 48.13 -12.76 L 42.04 -17.01 Z"/>
+<path fill="#eddfef" d="M 42.04 -31.86 L 56.89 -31.86 L 56.89 -17.01 L 42.04 -17.01 Z"/>
+<path fill="#caa0d0" d="M 42.04 -17.01 L 56.89 -17.01 L 62.96 -12.76 L 48.13 -12.76 Z"/>
+<path fill="#dcc0df" d="M 56.89 -31.86 L 62.96 -27.61 L 62.96 -12.76 L 56.89 -17.01 Z"/>
+<path fill="#eddfef" d="M 56.89 -31.86 L 71.74 -31.86 L 71.74 -17.01 L 56.89 -17.01 Z"/>
+<path fill="#caa0d0" d="M 56.89 -17.01 L 71.74 -17.01 L 77.81 -12.76 L 62.96 -12.76 Z"/>
+<path fill="#dcc0df" d="M 71.74 -31.86 L 77.81 -27.61 L 77.81 -12.76 L 71.74 -17.01 Z"/>
+<path fill="#eddfef" d="M 71.74 -31.86 L 86.57 -31.86 L 86.57 -17.01 L 71.74 -17.01 Z"/>
+<path fill="#caa0d0" d="M 71.74 -17.01 L 86.57 -17.01 L 92.67 -12.76 L 77.81 -12.76 Z"/>
+<path fill="#dcc0df" d="M 86.57 -31.86 L 92.67 -27.61 L 92.67 -12.76 L 86.57 -17.01 Z"/>
+</g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="61.407" y="73.67"/>
 </g>
@@ -410,240 +416,248 @@
 <use xlink:href="#glyph-1-4" x="82.652" y="92.264"/>
 <use xlink:href="#glyph-1-6" x="85.076" y="92.264"/>
 </g>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 208.41 -56.61 L 223.26 -56.61 L 223.26 -41.76 L 208.41 -41.76 Z M 208.41 -56.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 208.41 -41.76 L 223.26 -41.76 L 229.33 -37.5 L 214.5 -37.5 Z M 208.41 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 223.26 -56.61 L 229.33 -52.33 L 229.33 -37.5 L 223.26 -41.76 Z M 223.26 -56.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 223.26 -56.61 L 238.11 -56.61 L 238.11 -41.76 L 223.26 -41.76 Z M 223.26 -56.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 223.26 -41.76 L 238.11 -41.76 L 244.18 -37.5 L 229.33 -37.5 Z M 223.26 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 238.11 -56.61 L 244.18 -52.33 L 244.18 -37.5 L 238.11 -41.76 Z M 238.11 -56.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 238.11 -56.61 L 252.94 -56.61 L 252.94 -41.76 L 238.11 -41.76 Z M 238.11 -56.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 238.11 -41.76 L 252.94 -41.76 L 259.03 -37.5 L 244.18 -37.5 Z M 238.11 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 252.94 -56.61 L 259.03 -52.33 L 259.03 -37.5 L 252.94 -41.76 Z M 252.94 -56.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 252.94 -56.61 L 267.79 -56.61 L 267.79 -41.76 L 252.94 -41.76 Z M 252.94 -56.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 252.94 -41.76 L 267.79 -41.76 L 273.86 -37.5 L 259.03 -37.5 Z M 252.94 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 267.79 -56.61 L 273.86 -52.33 L 273.86 -37.5 L 267.79 -41.76 Z M 267.79 -56.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 267.79 -56.61 L 282.62 -56.61 L 282.62 -41.76 L 267.79 -41.76 Z M 267.79 -56.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 267.79 -41.76 L 282.62 -41.76 L 288.71 -37.5 L 273.86 -37.5 Z M 267.79 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 282.62 -56.61 L 288.71 -52.33 L 288.71 -37.5 L 282.62 -41.76 Z M 282.62 -56.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 282.62 -56.61 L 297.47 -56.61 L 297.47 -41.76 L 282.62 -41.76 Z M 282.62 -56.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" d="M 281.38 43.96 L 296.2 43.96 L 302.28 39.72 L 287.46 39.72 Z M 281.38 43.96 "/>
+<g stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)">
+<path fill="#eddfef" d="M 208.41 -56.61 L 223.26 -56.61 L 223.26 -41.76 L 208.41 -41.76 Z"/>
+<path fill="#caa0d0" d="M 208.41 -41.76 L 223.26 -41.76 L 229.33 -37.5 L 214.5 -37.5 Z"/>
+<path fill="#dcc0df" d="M 223.26 -56.61 L 229.33 -52.33 L 229.33 -37.5 L 223.26 -41.76 Z"/>
+<path fill="#eddfef" d="M 223.26 -56.61 L 238.11 -56.61 L 238.11 -41.76 L 223.26 -41.76 Z"/>
+<path fill="#caa0d0" d="M 223.26 -41.76 L 238.11 -41.76 L 244.18 -37.5 L 229.33 -37.5 Z"/>
+<path fill="#dcc0df" d="M 238.11 -56.61 L 244.18 -52.33 L 244.18 -37.5 L 238.11 -41.76 Z"/>
+<path fill="#eddfef" d="M 238.11 -56.61 L 252.94 -56.61 L 252.94 -41.76 L 238.11 -41.76 Z"/>
+<path fill="#caa0d0" d="M 238.11 -41.76 L 252.94 -41.76 L 259.03 -37.5 L 244.18 -37.5 Z"/>
+<path fill="#dcc0df" d="M 252.94 -56.61 L 259.03 -52.33 L 259.03 -37.5 L 252.94 -41.76 Z"/>
+<path fill="#eddfef" d="M 252.94 -56.61 L 267.79 -56.61 L 267.79 -41.76 L 252.94 -41.76 Z"/>
+<path fill="#caa0d0" d="M 252.94 -41.76 L 267.79 -41.76 L 273.86 -37.5 L 259.03 -37.5 Z"/>
+<path fill="#dcc0df" d="M 267.79 -56.61 L 273.86 -52.33 L 273.86 -37.5 L 267.79 -41.76 Z"/>
+<path fill="#eddfef" d="M 267.79 -56.61 L 282.62 -56.61 L 282.62 -41.76 L 267.79 -41.76 Z"/>
+<path fill="#caa0d0" d="M 267.79 -41.76 L 282.62 -41.76 L 288.71 -37.5 L 273.86 -37.5 Z"/>
+<path fill="#dcc0df" d="M 282.62 -56.61 L 288.71 -52.33 L 288.71 -37.5 L 282.62 -41.76 Z"/>
+<path fill="#eddfef" d="M 282.62 -56.61 L 297.47 -56.61 L 297.47 -41.76 L 282.62 -41.76 Z"/>
+</g>
+<path fill="#caa0d0" d="M 281.38 43.96 L 296.2 43.96 L 302.28 39.72 L 287.46 39.72 Z"/>
 <g clip-path="url(#clip-16)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 282.62 -41.76 L 297.47 -41.76 L 303.57 -37.5 L 288.71 -37.5 Z M 282.62 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 282.62 -41.76 L 297.47 -41.76 L 303.57 -37.5 L 288.71 -37.5 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#dcc0df" d="M 296.2 58.78 L 302.28 54.51 L 302.28 39.72 L 296.2 43.96 Z M 296.2 58.78 "/>
+<path fill="#dcc0df" d="M 296.2 58.78 L 302.28 54.51 L 302.28 39.72 L 296.2 43.96 Z"/>
 <g clip-path="url(#clip-17)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 297.47 -56.61 L 303.57 -52.33 L 303.57 -37.5 L 297.47 -41.76 Z M 297.47 -56.61 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 297.47 -56.61 L 303.57 -52.33 L 303.57 -37.5 L 297.47 -41.76 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 208.41 -41.76 L 223.26 -41.76 L 223.26 -26.9 L 208.41 -26.9 Z M 208.41 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 208.41 -26.9 L 223.26 -26.9 L 229.33 -22.65 L 214.5 -22.65 Z M 208.41 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 223.26 -41.76 L 229.33 -37.5 L 229.33 -22.65 L 223.26 -26.9 Z M 223.26 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 223.26 -41.76 L 238.11 -41.76 L 238.11 -26.9 L 223.26 -26.9 Z M 223.26 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 223.26 -26.9 L 238.11 -26.9 L 244.18 -22.65 L 229.33 -22.65 Z M 223.26 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 238.11 -41.76 L 244.18 -37.5 L 244.18 -22.65 L 238.11 -26.9 Z M 238.11 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 238.11 -41.76 L 252.94 -41.76 L 252.94 -26.9 L 238.11 -26.9 Z M 238.11 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 238.11 -26.9 L 252.94 -26.9 L 259.03 -22.65 L 244.18 -22.65 Z M 238.11 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 252.94 -41.76 L 259.03 -37.5 L 259.03 -22.65 L 252.94 -26.9 Z M 252.94 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 252.94 -41.76 L 267.79 -41.76 L 267.79 -26.9 L 252.94 -26.9 Z M 252.94 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 252.94 -26.9 L 267.79 -26.9 L 273.86 -22.65 L 259.03 -22.65 Z M 252.94 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 267.79 -41.76 L 273.86 -37.5 L 273.86 -22.65 L 267.79 -26.9 Z M 267.79 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 267.79 -41.76 L 282.62 -41.76 L 282.62 -26.9 L 267.79 -26.9 Z M 267.79 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 267.79 -26.9 L 282.62 -26.9 L 288.71 -22.65 L 273.86 -22.65 Z M 267.79 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 282.62 -41.76 L 288.71 -37.5 L 288.71 -22.65 L 282.62 -26.9 Z M 282.62 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 282.62 -41.76 L 297.47 -41.76 L 297.47 -26.9 L 282.62 -26.9 Z M 282.62 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" d="M 281.38 29.14 L 296.2 29.14 L 302.28 24.9 L 287.46 24.9 Z M 281.38 29.14 "/>
+<g stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)">
+<path fill="#eddfef" d="M 208.41 -41.76 L 223.26 -41.76 L 223.26 -26.9 L 208.41 -26.9 Z"/>
+<path fill="#caa0d0" d="M 208.41 -26.9 L 223.26 -26.9 L 229.33 -22.65 L 214.5 -22.65 Z"/>
+<path fill="#dcc0df" d="M 223.26 -41.76 L 229.33 -37.5 L 229.33 -22.65 L 223.26 -26.9 Z"/>
+<path fill="#eddfef" d="M 223.26 -41.76 L 238.11 -41.76 L 238.11 -26.9 L 223.26 -26.9 Z"/>
+<path fill="#caa0d0" d="M 223.26 -26.9 L 238.11 -26.9 L 244.18 -22.65 L 229.33 -22.65 Z"/>
+<path fill="#dcc0df" d="M 238.11 -41.76 L 244.18 -37.5 L 244.18 -22.65 L 238.11 -26.9 Z"/>
+<path fill="#eddfef" d="M 238.11 -41.76 L 252.94 -41.76 L 252.94 -26.9 L 238.11 -26.9 Z"/>
+<path fill="#caa0d0" d="M 238.11 -26.9 L 252.94 -26.9 L 259.03 -22.65 L 244.18 -22.65 Z"/>
+<path fill="#dcc0df" d="M 252.94 -41.76 L 259.03 -37.5 L 259.03 -22.65 L 252.94 -26.9 Z"/>
+<path fill="#eddfef" d="M 252.94 -41.76 L 267.79 -41.76 L 267.79 -26.9 L 252.94 -26.9 Z"/>
+<path fill="#caa0d0" d="M 252.94 -26.9 L 267.79 -26.9 L 273.86 -22.65 L 259.03 -22.65 Z"/>
+<path fill="#dcc0df" d="M 267.79 -41.76 L 273.86 -37.5 L 273.86 -22.65 L 267.79 -26.9 Z"/>
+<path fill="#eddfef" d="M 267.79 -41.76 L 282.62 -41.76 L 282.62 -26.9 L 267.79 -26.9 Z"/>
+<path fill="#caa0d0" d="M 267.79 -26.9 L 282.62 -26.9 L 288.71 -22.65 L 273.86 -22.65 Z"/>
+<path fill="#dcc0df" d="M 282.62 -41.76 L 288.71 -37.5 L 288.71 -22.65 L 282.62 -26.9 Z"/>
+<path fill="#eddfef" d="M 282.62 -41.76 L 297.47 -41.76 L 297.47 -26.9 L 282.62 -26.9 Z"/>
+</g>
+<path fill="#caa0d0" d="M 281.38 29.14 L 296.2 29.14 L 302.28 24.9 L 287.46 24.9 Z"/>
 <g clip-path="url(#clip-18)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 282.62 -26.9 L 297.47 -26.9 L 303.57 -22.65 L 288.71 -22.65 Z M 282.62 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 282.62 -26.9 L 297.47 -26.9 L 303.57 -22.65 L 288.71 -22.65 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#dcc0df" d="M 296.2 43.96 L 302.28 39.72 L 302.28 24.9 L 296.2 29.14 Z M 296.2 43.96 "/>
+<path fill="#dcc0df" d="M 296.2 43.96 L 302.28 39.72 L 302.28 24.9 L 296.2 29.14 Z"/>
 <g clip-path="url(#clip-19)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 297.47 -41.76 L 303.57 -37.5 L 303.57 -22.65 L 297.47 -26.9 Z M 297.47 -41.76 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 297.47 -41.76 L 303.57 -37.5 L 303.57 -22.65 L 297.47 -26.9 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 208.41 -26.9 L 223.26 -26.9 L 223.26 -12.08 L 208.41 -12.08 Z M 208.41 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 208.41 -12.08 L 223.26 -12.08 L 229.33 -7.82 L 214.5 -7.82 Z M 208.41 -12.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 223.26 -26.9 L 229.33 -22.65 L 229.33 -7.82 L 223.26 -12.08 Z M 223.26 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 223.26 -26.9 L 238.11 -26.9 L 238.11 -12.08 L 223.26 -12.08 Z M 223.26 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 223.26 -12.08 L 238.11 -12.08 L 244.18 -7.82 L 229.33 -7.82 Z M 223.26 -12.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 238.11 -26.9 L 244.18 -22.65 L 244.18 -7.82 L 238.11 -12.08 Z M 238.11 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 238.11 -26.9 L 252.94 -26.9 L 252.94 -12.08 L 238.11 -12.08 Z M 238.11 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 238.11 -12.08 L 252.94 -12.08 L 259.03 -7.82 L 244.18 -7.82 Z M 238.11 -12.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 252.94 -26.9 L 259.03 -22.65 L 259.03 -7.82 L 252.94 -12.08 Z M 252.94 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 252.94 -26.9 L 267.79 -26.9 L 267.79 -12.08 L 252.94 -12.08 Z M 252.94 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 252.94 -12.08 L 267.79 -12.08 L 273.86 -7.82 L 259.03 -7.82 Z M 252.94 -12.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 267.79 -26.9 L 273.86 -22.65 L 273.86 -7.82 L 267.79 -12.08 Z M 267.79 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#f0f1f2" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 267.79 -26.9 L 282.62 -26.9 L 282.62 -12.08 L 267.79 -12.08 Z M 267.79 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dadcdf" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 267.79 -12.08 L 282.62 -12.08 L 288.71 -7.82 L 273.86 -7.82 Z M 267.79 -12.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#e6e7e9" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 282.62 -26.9 L 288.71 -22.65 L 288.71 -7.82 L 282.62 -12.08 Z M 282.62 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#f0f1f2" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 282.62 -26.9 L 297.47 -26.9 L 297.47 -12.08 L 282.62 -12.08 Z M 282.62 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dadcdf" d="M 281.38 14.36 L 296.2 14.36 L 302.28 10.11 L 287.46 10.11 Z M 281.38 14.36 "/>
+<g stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)">
+<path fill="#eddfef" d="M 208.41 -26.9 L 223.26 -26.9 L 223.26 -12.08 L 208.41 -12.08 Z"/>
+<path fill="#caa0d0" d="M 208.41 -12.08 L 223.26 -12.08 L 229.33 -7.82 L 214.5 -7.82 Z"/>
+<path fill="#dcc0df" d="M 223.26 -26.9 L 229.33 -22.65 L 229.33 -7.82 L 223.26 -12.08 Z"/>
+<path fill="#eddfef" d="M 223.26 -26.9 L 238.11 -26.9 L 238.11 -12.08 L 223.26 -12.08 Z"/>
+<path fill="#caa0d0" d="M 223.26 -12.08 L 238.11 -12.08 L 244.18 -7.82 L 229.33 -7.82 Z"/>
+<path fill="#dcc0df" d="M 238.11 -26.9 L 244.18 -22.65 L 244.18 -7.82 L 238.11 -12.08 Z"/>
+<path fill="#eddfef" d="M 238.11 -26.9 L 252.94 -26.9 L 252.94 -12.08 L 238.11 -12.08 Z"/>
+<path fill="#caa0d0" d="M 238.11 -12.08 L 252.94 -12.08 L 259.03 -7.82 L 244.18 -7.82 Z"/>
+<path fill="#dcc0df" d="M 252.94 -26.9 L 259.03 -22.65 L 259.03 -7.82 L 252.94 -12.08 Z"/>
+<path fill="#eddfef" d="M 252.94 -26.9 L 267.79 -26.9 L 267.79 -12.08 L 252.94 -12.08 Z"/>
+<path fill="#caa0d0" d="M 252.94 -12.08 L 267.79 -12.08 L 273.86 -7.82 L 259.03 -7.82 Z"/>
+<path fill="#dcc0df" d="M 267.79 -26.9 L 273.86 -22.65 L 273.86 -7.82 L 267.79 -12.08 Z"/>
+<path fill="#f0f1f2" d="M 267.79 -26.9 L 282.62 -26.9 L 282.62 -12.08 L 267.79 -12.08 Z"/>
+<path fill="#dadcdf" d="M 267.79 -12.08 L 282.62 -12.08 L 288.71 -7.82 L 273.86 -7.82 Z"/>
+<path fill="#e6e7e9" d="M 282.62 -26.9 L 288.71 -22.65 L 288.71 -7.82 L 282.62 -12.08 Z"/>
+<path fill="#f0f1f2" d="M 282.62 -26.9 L 297.47 -26.9 L 297.47 -12.08 L 282.62 -12.08 Z"/>
+</g>
+<path fill="#dadcdf" d="M 281.38 14.36 L 296.2 14.36 L 302.28 10.11 L 287.46 10.11 Z"/>
 <g clip-path="url(#clip-20)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 282.62 -12.08 L 297.47 -12.08 L 303.57 -7.82 L 288.71 -7.82 Z M 282.62 -12.08 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 282.62 -12.08 L 297.47 -12.08 L 303.57 -7.82 L 288.71 -7.82 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#e6e7e9" d="M 296.2 29.14 L 302.28 24.9 L 302.28 10.11 L 296.2 14.36 Z M 296.2 29.14 "/>
+<path fill="#e6e7e9" d="M 296.2 29.14 L 302.28 24.9 L 302.28 10.11 L 296.2 14.36 Z"/>
 <g clip-path="url(#clip-21)">
-<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 297.47 -26.9 L 303.57 -22.65 L 303.57 -7.82 L 297.47 -12.08 Z M 297.47 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<path fill="none" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 297.47 -26.9 L 303.57 -22.65 L 303.57 -7.82 L 297.47 -12.08 Z" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
 </g>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 202.34 -60.86 L 217.17 -60.86 L 217.17 -46.01 L 202.34 -46.01 Z M 202.34 -60.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 202.34 -46.01 L 217.17 -46.01 L 223.26 -41.76 L 208.41 -41.76 Z M 202.34 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 217.17 -60.86 L 223.26 -56.61 L 223.26 -41.76 L 217.17 -46.01 Z M 217.17 -60.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 217.17 -60.86 L 232.02 -60.86 L 232.02 -46.01 L 217.17 -46.01 Z M 217.17 -60.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 217.17 -46.01 L 232.02 -46.01 L 238.11 -41.76 L 223.26 -41.76 Z M 217.17 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -60.86 L 238.11 -56.61 L 238.11 -41.76 L 232.02 -46.01 Z M 232.02 -60.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -60.86 L 246.87 -60.86 L 246.87 -46.01 L 232.02 -46.01 Z M 232.02 -60.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -46.01 L 246.87 -46.01 L 252.94 -41.76 L 238.11 -41.76 Z M 232.02 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 246.87 -60.86 L 252.94 -56.61 L 252.94 -41.76 L 246.87 -46.01 Z M 246.87 -60.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 246.87 -60.86 L 261.7 -60.86 L 261.7 -46.01 L 246.87 -46.01 Z M 246.87 -60.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 246.87 -46.01 L 261.7 -46.01 L 267.79 -41.76 L 252.94 -41.76 Z M 246.87 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 261.7 -60.86 L 267.79 -56.61 L 267.79 -41.76 L 261.7 -46.01 Z M 261.7 -60.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 261.7 -60.86 L 276.55 -60.86 L 276.55 -46.01 L 261.7 -46.01 Z M 261.7 -60.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 261.7 -46.01 L 276.55 -46.01 L 282.62 -41.76 L 267.79 -41.76 Z M 261.7 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 276.55 -60.86 L 282.62 -56.61 L 282.62 -41.76 L 276.55 -46.01 Z M 276.55 -60.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 276.55 -60.86 L 291.41 -60.86 L 291.41 -46.01 L 276.55 -46.01 Z M 276.55 -60.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 276.55 -46.01 L 291.41 -46.01 L 297.47 -41.76 L 282.62 -41.76 Z M 276.55 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 291.41 -60.86 L 297.47 -56.61 L 297.47 -41.76 L 291.41 -46.01 Z M 291.41 -60.86 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 202.34 -46.01 L 217.17 -46.01 L 217.17 -31.15 L 202.34 -31.15 Z M 202.34 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 202.34 -31.15 L 217.17 -31.15 L 223.26 -26.9 L 208.41 -26.9 Z M 202.34 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 217.17 -46.01 L 223.26 -41.76 L 223.26 -26.9 L 217.17 -31.15 Z M 217.17 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 217.17 -46.01 L 232.02 -46.01 L 232.02 -31.15 L 217.17 -31.15 Z M 217.17 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 217.17 -31.15 L 232.02 -31.15 L 238.11 -26.9 L 223.26 -26.9 Z M 217.17 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -46.01 L 238.11 -41.76 L 238.11 -26.9 L 232.02 -31.15 Z M 232.02 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -46.01 L 246.87 -46.01 L 246.87 -31.15 L 232.02 -31.15 Z M 232.02 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -31.15 L 246.87 -31.15 L 252.94 -26.9 L 238.11 -26.9 Z M 232.02 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 246.87 -46.01 L 252.94 -41.76 L 252.94 -26.9 L 246.87 -31.15 Z M 246.87 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 246.87 -46.01 L 261.7 -46.01 L 261.7 -31.15 L 246.87 -31.15 Z M 246.87 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 246.87 -31.15 L 261.7 -31.15 L 267.79 -26.9 L 252.94 -26.9 Z M 246.87 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 261.7 -46.01 L 267.79 -41.76 L 267.79 -26.9 L 261.7 -31.15 Z M 261.7 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 261.7 -46.01 L 276.55 -46.01 L 276.55 -31.15 L 261.7 -31.15 Z M 261.7 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 261.7 -31.15 L 276.55 -31.15 L 282.62 -26.9 L 267.79 -26.9 Z M 261.7 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 276.55 -46.01 L 282.62 -41.76 L 282.62 -26.9 L 276.55 -31.15 Z M 276.55 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 276.55 -46.01 L 291.41 -46.01 L 291.41 -31.15 L 276.55 -31.15 Z M 276.55 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 276.55 -31.15 L 291.41 -31.15 L 297.47 -26.9 L 282.62 -26.9 Z M 276.55 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 291.41 -46.01 L 297.47 -41.76 L 297.47 -26.9 L 291.41 -31.15 Z M 291.41 -46.01 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 202.34 -31.15 L 217.17 -31.15 L 217.17 -16.33 L 202.34 -16.33 Z M 202.34 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 202.34 -16.33 L 217.17 -16.33 L 223.26 -12.08 L 208.41 -12.08 Z M 202.34 -16.33 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 217.17 -31.15 L 223.26 -26.9 L 223.26 -12.08 L 217.17 -16.33 Z M 217.17 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 217.17 -31.15 L 232.02 -31.15 L 232.02 -16.33 L 217.17 -16.33 Z M 217.17 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 217.17 -16.33 L 232.02 -16.33 L 238.11 -12.08 L 223.26 -12.08 Z M 217.17 -16.33 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -31.15 L 238.11 -26.9 L 238.11 -12.08 L 232.02 -16.33 Z M 232.02 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -31.15 L 246.87 -31.15 L 246.87 -16.33 L 232.02 -16.33 Z M 232.02 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -16.33 L 246.87 -16.33 L 252.94 -12.08 L 238.11 -12.08 Z M 232.02 -16.33 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 246.87 -31.15 L 252.94 -26.9 L 252.94 -12.08 L 246.87 -16.33 Z M 246.87 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 246.87 -31.15 L 261.7 -31.15 L 261.7 -16.33 L 246.87 -16.33 Z M 246.87 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 246.87 -16.33 L 261.7 -16.33 L 267.79 -12.08 L 252.94 -12.08 Z M 246.87 -16.33 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 261.7 -31.15 L 267.79 -26.9 L 267.79 -12.08 L 261.7 -16.33 Z M 261.7 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#f0f1f2" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 261.7 -31.15 L 276.55 -31.15 L 276.55 -16.33 L 261.7 -16.33 Z M 261.7 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dadcdf" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 261.7 -16.33 L 276.55 -16.33 L 282.62 -12.08 L 267.79 -12.08 Z M 261.7 -16.33 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#e6e7e9" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 276.55 -31.15 L 282.62 -26.9 L 282.62 -12.08 L 276.55 -16.33 Z M 276.55 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#f0f1f2" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 276.55 -31.15 L 291.41 -31.15 L 291.41 -16.33 L 276.55 -16.33 Z M 276.55 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dadcdf" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 276.55 -16.33 L 291.41 -16.33 L 297.47 -12.08 L 282.62 -12.08 Z M 276.55 -16.33 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#e6e7e9" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 291.41 -31.15 L 297.47 -26.9 L 297.47 -12.08 L 291.41 -16.33 Z M 291.41 -31.15 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 196.24 -65.11 L 211.1 -65.11 L 211.1 -50.26 L 196.24 -50.26 Z M 196.24 -65.11 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 196.24 -50.26 L 211.1 -50.26 L 217.17 -46.01 L 202.34 -46.01 Z M 196.24 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 211.1 -65.11 L 217.17 -60.86 L 217.17 -46.01 L 211.1 -50.26 Z M 211.1 -65.11 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 211.1 -65.11 L 225.95 -65.11 L 225.95 -50.26 L 211.1 -50.26 Z M 211.1 -65.11 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 211.1 -50.26 L 225.95 -50.26 L 232.02 -46.01 L 217.17 -46.01 Z M 211.1 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 225.95 -65.11 L 232.02 -60.86 L 232.02 -46.01 L 225.95 -50.26 Z M 225.95 -65.11 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 225.95 -65.11 L 240.78 -65.11 L 240.78 -50.26 L 225.95 -50.26 Z M 225.95 -65.11 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 225.95 -50.26 L 240.78 -50.26 L 246.87 -46.01 L 232.02 -46.01 Z M 225.95 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 240.78 -65.11 L 246.87 -60.86 L 246.87 -46.01 L 240.78 -50.26 Z M 240.78 -65.11 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 240.78 -65.11 L 255.63 -65.11 L 255.63 -50.26 L 240.78 -50.26 Z M 240.78 -65.11 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 240.78 -50.26 L 255.63 -50.26 L 261.7 -46.01 L 246.87 -46.01 Z M 240.78 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 255.63 -65.11 L 261.7 -60.86 L 261.7 -46.01 L 255.63 -50.26 Z M 255.63 -65.11 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 255.63 -65.11 L 270.46 -65.11 L 270.46 -50.26 L 255.63 -50.26 Z M 255.63 -65.11 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 255.63 -50.26 L 270.46 -50.26 L 276.55 -46.01 L 261.7 -46.01 Z M 255.63 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 270.46 -65.11 L 276.55 -60.86 L 276.55 -46.01 L 270.46 -50.26 Z M 270.46 -65.11 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 270.46 -65.11 L 285.31 -65.11 L 285.31 -50.26 L 270.46 -50.26 Z M 270.46 -65.11 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 270.46 -50.26 L 285.31 -50.26 L 291.41 -46.01 L 276.55 -46.01 Z M 270.46 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 285.31 -65.11 L 291.41 -60.86 L 291.41 -46.01 L 285.31 -50.26 Z M 285.31 -65.11 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 196.24 -50.26 L 211.1 -50.26 L 211.1 -35.43 L 196.24 -35.43 Z M 196.24 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 196.24 -35.43 L 211.1 -35.43 L 217.17 -31.15 L 202.34 -31.15 Z M 196.24 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 211.1 -50.26 L 217.17 -46.01 L 217.17 -31.15 L 211.1 -35.43 Z M 211.1 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 211.1 -50.26 L 225.95 -50.26 L 225.95 -35.43 L 211.1 -35.43 Z M 211.1 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 211.1 -35.43 L 225.95 -35.43 L 232.02 -31.15 L 217.17 -31.15 Z M 211.1 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 225.95 -50.26 L 232.02 -46.01 L 232.02 -31.15 L 225.95 -35.43 Z M 225.95 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 225.95 -50.26 L 240.78 -50.26 L 240.78 -35.43 L 225.95 -35.43 Z M 225.95 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 225.95 -35.43 L 240.78 -35.43 L 246.87 -31.15 L 232.02 -31.15 Z M 225.95 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 240.78 -50.26 L 246.87 -46.01 L 246.87 -31.15 L 240.78 -35.43 Z M 240.78 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 240.78 -50.26 L 255.63 -50.26 L 255.63 -35.43 L 240.78 -35.43 Z M 240.78 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 240.78 -35.43 L 255.63 -35.43 L 261.7 -31.15 L 246.87 -31.15 Z M 240.78 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 255.63 -50.26 L 261.7 -46.01 L 261.7 -31.15 L 255.63 -35.43 Z M 255.63 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 255.63 -50.26 L 270.46 -50.26 L 270.46 -35.43 L 255.63 -35.43 Z M 255.63 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 255.63 -35.43 L 270.46 -35.43 L 276.55 -31.15 L 261.7 -31.15 Z M 255.63 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 270.46 -50.26 L 276.55 -46.01 L 276.55 -31.15 L 270.46 -35.43 Z M 270.46 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 270.46 -50.26 L 285.31 -50.26 L 285.31 -35.43 L 270.46 -35.43 Z M 270.46 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 270.46 -35.43 L 285.31 -35.43 L 291.41 -31.15 L 276.55 -31.15 Z M 270.46 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 285.31 -50.26 L 291.41 -46.01 L 291.41 -31.15 L 285.31 -35.43 Z M 285.31 -50.26 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 196.24 -35.43 L 211.1 -35.43 L 211.1 -20.58 L 196.24 -20.58 Z M 196.24 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 196.24 -20.58 L 211.1 -20.58 L 217.17 -16.33 L 202.34 -16.33 Z M 196.24 -20.58 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 211.1 -35.43 L 217.17 -31.15 L 217.17 -16.33 L 211.1 -20.58 Z M 211.1 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 211.1 -35.43 L 225.95 -35.43 L 225.95 -20.58 L 211.1 -20.58 Z M 211.1 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 211.1 -20.58 L 225.95 -20.58 L 232.02 -16.33 L 217.17 -16.33 Z M 211.1 -20.58 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 225.95 -35.43 L 232.02 -31.15 L 232.02 -16.33 L 225.95 -20.58 Z M 225.95 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 225.95 -35.43 L 240.78 -35.43 L 240.78 -20.58 L 225.95 -20.58 Z M 225.95 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 225.95 -20.58 L 240.78 -20.58 L 246.87 -16.33 L 232.02 -16.33 Z M 225.95 -20.58 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 240.78 -35.43 L 246.87 -31.15 L 246.87 -16.33 L 240.78 -20.58 Z M 240.78 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 240.78 -35.43 L 255.63 -35.43 L 255.63 -20.58 L 240.78 -20.58 Z M 240.78 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 240.78 -20.58 L 255.63 -20.58 L 261.7 -16.33 L 246.87 -16.33 Z M 240.78 -20.58 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 255.63 -35.43 L 261.7 -31.15 L 261.7 -16.33 L 255.63 -20.58 Z M 255.63 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#f0f1f2" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 255.63 -35.43 L 270.46 -35.43 L 270.46 -20.58 L 255.63 -20.58 Z M 255.63 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dadcdf" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 255.63 -20.58 L 270.46 -20.58 L 276.55 -16.33 L 261.7 -16.33 Z M 255.63 -20.58 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#e6e7e9" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 270.46 -35.43 L 276.55 -31.15 L 276.55 -16.33 L 270.46 -20.58 Z M 270.46 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#f0f1f2" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 270.46 -35.43 L 285.31 -35.43 L 285.31 -20.58 L 270.46 -20.58 Z M 270.46 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dadcdf" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 270.46 -20.58 L 285.31 -20.58 L 291.41 -16.33 L 276.55 -16.33 Z M 270.46 -20.58 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#e6e7e9" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 285.31 -35.43 L 291.41 -31.15 L 291.41 -16.33 L 285.31 -20.58 Z M 285.31 -35.43 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 190.18 -69.37 L 205 -69.37 L 205 -54.51 L 190.18 -54.51 Z M 190.18 -69.37 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 190.18 -54.51 L 205 -54.51 L 211.1 -50.26 L 196.24 -50.26 Z M 190.18 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 205 -69.37 L 211.1 -65.11 L 211.1 -50.26 L 205 -54.51 Z M 205 -69.37 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 205 -69.37 L 219.86 -69.37 L 219.86 -54.51 L 205 -54.51 Z M 205 -69.37 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 205 -54.51 L 219.86 -54.51 L 225.95 -50.26 L 211.1 -50.26 Z M 205 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 219.86 -69.37 L 225.95 -65.11 L 225.95 -50.26 L 219.86 -54.51 Z M 219.86 -69.37 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 219.86 -69.37 L 234.71 -69.37 L 234.71 -54.51 L 219.86 -54.51 Z M 219.86 -69.37 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 219.86 -54.51 L 234.71 -54.51 L 240.78 -50.26 L 225.95 -50.26 Z M 219.86 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 234.71 -69.37 L 240.78 -65.11 L 240.78 -50.26 L 234.71 -54.51 Z M 234.71 -69.37 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 234.71 -69.37 L 249.54 -69.37 L 249.54 -54.51 L 234.71 -54.51 Z M 234.71 -69.37 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 234.71 -54.51 L 249.54 -54.51 L 255.63 -50.26 L 240.78 -50.26 Z M 234.71 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 249.54 -69.37 L 255.63 -65.11 L 255.63 -50.26 L 249.54 -54.51 Z M 249.54 -69.37 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 249.54 -69.37 L 264.39 -69.37 L 264.39 -54.51 L 249.54 -54.51 Z M 249.54 -69.37 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 249.54 -54.51 L 264.39 -54.51 L 270.46 -50.26 L 255.63 -50.26 Z M 249.54 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 264.39 -69.37 L 270.46 -65.11 L 270.46 -50.26 L 264.39 -54.51 Z M 264.39 -69.37 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 264.39 -69.37 L 279.24 -69.37 L 279.24 -54.51 L 264.39 -54.51 Z M 264.39 -69.37 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 264.39 -54.51 L 279.24 -54.51 L 285.31 -50.26 L 270.46 -50.26 Z M 264.39 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 279.24 -69.37 L 285.31 -65.11 L 285.31 -50.26 L 279.24 -54.51 Z M 279.24 -69.37 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 190.18 -54.51 L 205 -54.51 L 205 -39.69 L 190.18 -39.69 Z M 190.18 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 190.18 -39.69 L 205 -39.69 L 211.1 -35.43 L 196.24 -35.43 Z M 190.18 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 205 -54.51 L 211.1 -50.26 L 211.1 -35.43 L 205 -39.69 Z M 205 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 205 -54.51 L 219.86 -54.51 L 219.86 -39.69 L 205 -39.69 Z M 205 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 205 -39.69 L 219.86 -39.69 L 225.95 -35.43 L 211.1 -35.43 Z M 205 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 219.86 -54.51 L 225.95 -50.26 L 225.95 -35.43 L 219.86 -39.69 Z M 219.86 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 219.86 -54.51 L 234.71 -54.51 L 234.71 -39.69 L 219.86 -39.69 Z M 219.86 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 219.86 -39.69 L 234.71 -39.69 L 240.78 -35.43 L 225.95 -35.43 Z M 219.86 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 234.71 -54.51 L 240.78 -50.26 L 240.78 -35.43 L 234.71 -39.69 Z M 234.71 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 234.71 -54.51 L 249.54 -54.51 L 249.54 -39.69 L 234.71 -39.69 Z M 234.71 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 234.71 -39.69 L 249.54 -39.69 L 255.63 -35.43 L 240.78 -35.43 Z M 234.71 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 249.54 -54.51 L 255.63 -50.26 L 255.63 -35.43 L 249.54 -39.69 Z M 249.54 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 249.54 -54.51 L 264.39 -54.51 L 264.39 -39.69 L 249.54 -39.69 Z M 249.54 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 249.54 -39.69 L 264.39 -39.69 L 270.46 -35.43 L 255.63 -35.43 Z M 249.54 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 264.39 -54.51 L 270.46 -50.26 L 270.46 -35.43 L 264.39 -39.69 Z M 264.39 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 264.39 -54.51 L 279.24 -54.51 L 279.24 -39.69 L 264.39 -39.69 Z M 264.39 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 264.39 -39.69 L 279.24 -39.69 L 285.31 -35.43 L 270.46 -35.43 Z M 264.39 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 279.24 -54.51 L 285.31 -50.26 L 285.31 -35.43 L 279.24 -39.69 Z M 279.24 -54.51 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 190.18 -39.69 L 205 -39.69 L 205 -24.83 L 190.18 -24.83 Z M 190.18 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 190.18 -24.83 L 205 -24.83 L 211.1 -20.58 L 196.24 -20.58 Z M 190.18 -24.83 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 205 -39.69 L 211.1 -35.43 L 211.1 -20.58 L 205 -24.83 Z M 205 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 205 -39.69 L 219.86 -39.69 L 219.86 -24.83 L 205 -24.83 Z M 205 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 205 -24.83 L 219.86 -24.83 L 225.95 -20.58 L 211.1 -20.58 Z M 205 -24.83 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 219.86 -39.69 L 225.95 -35.43 L 225.95 -20.58 L 219.86 -24.83 Z M 219.86 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 219.86 -39.69 L 234.71 -39.69 L 234.71 -24.83 L 219.86 -24.83 Z M 219.86 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 219.86 -24.83 L 234.71 -24.83 L 240.78 -20.58 L 225.95 -20.58 Z M 219.86 -24.83 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 234.71 -39.69 L 240.78 -35.43 L 240.78 -20.58 L 234.71 -24.83 Z M 234.71 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#eddfef" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 234.71 -39.69 L 249.54 -39.69 L 249.54 -24.83 L 234.71 -24.83 Z M 234.71 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#caa0d0" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 234.71 -24.83 L 249.54 -24.83 L 255.63 -20.58 L 240.78 -20.58 Z M 234.71 -24.83 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dcc0df" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 249.54 -39.69 L 255.63 -35.43 L 255.63 -20.58 L 249.54 -24.83 Z M 249.54 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#f0f1f2" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 249.54 -39.69 L 264.39 -39.69 L 264.39 -24.83 L 249.54 -24.83 Z M 249.54 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dadcdf" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 249.54 -24.83 L 264.39 -24.83 L 270.46 -20.58 L 255.63 -20.58 Z M 249.54 -24.83 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#e6e7e9" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 264.39 -39.69 L 270.46 -35.43 L 270.46 -20.58 L 264.39 -24.83 Z M 264.39 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#f0f1f2" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 264.39 -39.69 L 279.24 -39.69 L 279.24 -24.83 L 264.39 -24.83 Z M 264.39 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#dadcdf" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 264.39 -24.83 L 279.24 -24.83 L 285.31 -20.58 L 270.46 -20.58 Z M 264.39 -24.83 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
-<path fill="#e6e7e9" stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" d="M 279.24 -39.69 L 285.31 -35.43 L 285.31 -20.58 L 279.24 -24.83 Z M 279.24 -39.69 " transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)"/>
+<g stroke-width="0.548" stroke="#1f2328" stroke-miterlimit="10" transform="matrix(0.998, 0, 0, -0.998, -0.562, 2.308)">
+<path fill="#eddfef" d="M 202.34 -60.86 L 217.17 -60.86 L 217.17 -46.01 L 202.34 -46.01 Z"/>
+<path fill="#caa0d0" d="M 202.34 -46.01 L 217.17 -46.01 L 223.26 -41.76 L 208.41 -41.76 Z"/>
+<path fill="#dcc0df" d="M 217.17 -60.86 L 223.26 -56.61 L 223.26 -41.76 L 217.17 -46.01 Z"/>
+<path fill="#eddfef" d="M 217.17 -60.86 L 232.02 -60.86 L 232.02 -46.01 L 217.17 -46.01 Z"/>
+<path fill="#caa0d0" d="M 217.17 -46.01 L 232.02 -46.01 L 238.11 -41.76 L 223.26 -41.76 Z"/>
+<path fill="#dcc0df" d="M 232.02 -60.86 L 238.11 -56.61 L 238.11 -41.76 L 232.02 -46.01 Z"/>
+<path fill="#eddfef" d="M 232.02 -60.86 L 246.87 -60.86 L 246.87 -46.01 L 232.02 -46.01 Z"/>
+<path fill="#caa0d0" d="M 232.02 -46.01 L 246.87 -46.01 L 252.94 -41.76 L 238.11 -41.76 Z"/>
+<path fill="#dcc0df" d="M 246.87 -60.86 L 252.94 -56.61 L 252.94 -41.76 L 246.87 -46.01 Z"/>
+<path fill="#eddfef" d="M 246.87 -60.86 L 261.7 -60.86 L 261.7 -46.01 L 246.87 -46.01 Z"/>
+<path fill="#caa0d0" d="M 246.87 -46.01 L 261.7 -46.01 L 267.79 -41.76 L 252.94 -41.76 Z"/>
+<path fill="#dcc0df" d="M 261.7 -60.86 L 267.79 -56.61 L 267.79 -41.76 L 261.7 -46.01 Z"/>
+<path fill="#eddfef" d="M 261.7 -60.86 L 276.55 -60.86 L 276.55 -46.01 L 261.7 -46.01 Z"/>
+<path fill="#caa0d0" d="M 261.7 -46.01 L 276.55 -46.01 L 282.62 -41.76 L 267.79 -41.76 Z"/>
+<path fill="#dcc0df" d="M 276.55 -60.86 L 282.62 -56.61 L 282.62 -41.76 L 276.55 -46.01 Z"/>
+<path fill="#eddfef" d="M 276.55 -60.86 L 291.41 -60.86 L 291.41 -46.01 L 276.55 -46.01 Z"/>
+<path fill="#caa0d0" d="M 276.55 -46.01 L 291.41 -46.01 L 297.47 -41.76 L 282.62 -41.76 Z"/>
+<path fill="#dcc0df" d="M 291.41 -60.86 L 297.47 -56.61 L 297.47 -41.76 L 291.41 -46.01 Z"/>
+<path fill="#eddfef" d="M 202.34 -46.01 L 217.17 -46.01 L 217.17 -31.15 L 202.34 -31.15 Z"/>
+<path fill="#caa0d0" d="M 202.34 -31.15 L 217.17 -31.15 L 223.26 -26.9 L 208.41 -26.9 Z"/>
+<path fill="#dcc0df" d="M 217.17 -46.01 L 223.26 -41.76 L 223.26 -26.9 L 217.17 -31.15 Z"/>
+<path fill="#eddfef" d="M 217.17 -46.01 L 232.02 -46.01 L 232.02 -31.15 L 217.17 -31.15 Z"/>
+<path fill="#caa0d0" d="M 217.17 -31.15 L 232.02 -31.15 L 238.11 -26.9 L 223.26 -26.9 Z"/>
+<path fill="#dcc0df" d="M 232.02 -46.01 L 238.11 -41.76 L 238.11 -26.9 L 232.02 -31.15 Z"/>
+<path fill="#eddfef" d="M 232.02 -46.01 L 246.87 -46.01 L 246.87 -31.15 L 232.02 -31.15 Z"/>
+<path fill="#caa0d0" d="M 232.02 -31.15 L 246.87 -31.15 L 252.94 -26.9 L 238.11 -26.9 Z"/>
+<path fill="#dcc0df" d="M 246.87 -46.01 L 252.94 -41.76 L 252.94 -26.9 L 246.87 -31.15 Z"/>
+<path fill="#eddfef" d="M 246.87 -46.01 L 261.7 -46.01 L 261.7 -31.15 L 246.87 -31.15 Z"/>
+<path fill="#caa0d0" d="M 246.87 -31.15 L 261.7 -31.15 L 267.79 -26.9 L 252.94 -26.9 Z"/>
+<path fill="#dcc0df" d="M 261.7 -46.01 L 267.79 -41.76 L 267.79 -26.9 L 261.7 -31.15 Z"/>
+<path fill="#eddfef" d="M 261.7 -46.01 L 276.55 -46.01 L 276.55 -31.15 L 261.7 -31.15 Z"/>
+<path fill="#caa0d0" d="M 261.7 -31.15 L 276.55 -31.15 L 282.62 -26.9 L 267.79 -26.9 Z"/>
+<path fill="#dcc0df" d="M 276.55 -46.01 L 282.62 -41.76 L 282.62 -26.9 L 276.55 -31.15 Z"/>
+<path fill="#eddfef" d="M 276.55 -46.01 L 291.41 -46.01 L 291.41 -31.15 L 276.55 -31.15 Z"/>
+<path fill="#caa0d0" d="M 276.55 -31.15 L 291.41 -31.15 L 297.47 -26.9 L 282.62 -26.9 Z"/>
+<path fill="#dcc0df" d="M 291.41 -46.01 L 297.47 -41.76 L 297.47 -26.9 L 291.41 -31.15 Z"/>
+<path fill="#eddfef" d="M 202.34 -31.15 L 217.17 -31.15 L 217.17 -16.33 L 202.34 -16.33 Z"/>
+<path fill="#caa0d0" d="M 202.34 -16.33 L 217.17 -16.33 L 223.26 -12.08 L 208.41 -12.08 Z"/>
+<path fill="#dcc0df" d="M 217.17 -31.15 L 223.26 -26.9 L 223.26 -12.08 L 217.17 -16.33 Z"/>
+<path fill="#eddfef" d="M 217.17 -31.15 L 232.02 -31.15 L 232.02 -16.33 L 217.17 -16.33 Z"/>
+<path fill="#caa0d0" d="M 217.17 -16.33 L 232.02 -16.33 L 238.11 -12.08 L 223.26 -12.08 Z"/>
+<path fill="#dcc0df" d="M 232.02 -31.15 L 238.11 -26.9 L 238.11 -12.08 L 232.02 -16.33 Z"/>
+<path fill="#eddfef" d="M 232.02 -31.15 L 246.87 -31.15 L 246.87 -16.33 L 232.02 -16.33 Z"/>
+<path fill="#caa0d0" d="M 232.02 -16.33 L 246.87 -16.33 L 252.94 -12.08 L 238.11 -12.08 Z"/>
+<path fill="#dcc0df" d="M 246.87 -31.15 L 252.94 -26.9 L 252.94 -12.08 L 246.87 -16.33 Z"/>
+<path fill="#eddfef" d="M 246.87 -31.15 L 261.7 -31.15 L 261.7 -16.33 L 246.87 -16.33 Z"/>
+<path fill="#caa0d0" d="M 246.87 -16.33 L 261.7 -16.33 L 267.79 -12.08 L 252.94 -12.08 Z"/>
+<path fill="#dcc0df" d="M 261.7 -31.15 L 267.79 -26.9 L 267.79 -12.08 L 261.7 -16.33 Z"/>
+<path fill="#f0f1f2" d="M 261.7 -31.15 L 276.55 -31.15 L 276.55 -16.33 L 261.7 -16.33 Z"/>
+<path fill="#dadcdf" d="M 261.7 -16.33 L 276.55 -16.33 L 282.62 -12.08 L 267.79 -12.08 Z"/>
+<path fill="#e6e7e9" d="M 276.55 -31.15 L 282.62 -26.9 L 282.62 -12.08 L 276.55 -16.33 Z"/>
+<path fill="#f0f1f2" d="M 276.55 -31.15 L 291.41 -31.15 L 291.41 -16.33 L 276.55 -16.33 Z"/>
+<path fill="#dadcdf" d="M 276.55 -16.33 L 291.41 -16.33 L 297.47 -12.08 L 282.62 -12.08 Z"/>
+<path fill="#e6e7e9" d="M 291.41 -31.15 L 297.47 -26.9 L 297.47 -12.08 L 291.41 -16.33 Z"/>
+<path fill="#eddfef" d="M 196.24 -65.11 L 211.1 -65.11 L 211.1 -50.26 L 196.24 -50.26 Z"/>
+<path fill="#caa0d0" d="M 196.24 -50.26 L 211.1 -50.26 L 217.17 -46.01 L 202.34 -46.01 Z"/>
+<path fill="#dcc0df" d="M 211.1 -65.11 L 217.17 -60.86 L 217.17 -46.01 L 211.1 -50.26 Z"/>
+<path fill="#eddfef" d="M 211.1 -65.11 L 225.95 -65.11 L 225.95 -50.26 L 211.1 -50.26 Z"/>
+<path fill="#caa0d0" d="M 211.1 -50.26 L 225.95 -50.26 L 232.02 -46.01 L 217.17 -46.01 Z"/>
+<path fill="#dcc0df" d="M 225.95 -65.11 L 232.02 -60.86 L 232.02 -46.01 L 225.95 -50.26 Z"/>
+<path fill="#eddfef" d="M 225.95 -65.11 L 240.78 -65.11 L 240.78 -50.26 L 225.95 -50.26 Z"/>
+<path fill="#caa0d0" d="M 225.95 -50.26 L 240.78 -50.26 L 246.87 -46.01 L 232.02 -46.01 Z"/>
+<path fill="#dcc0df" d="M 240.78 -65.11 L 246.87 -60.86 L 246.87 -46.01 L 240.78 -50.26 Z"/>
+<path fill="#eddfef" d="M 240.78 -65.11 L 255.63 -65.11 L 255.63 -50.26 L 240.78 -50.26 Z"/>
+<path fill="#caa0d0" d="M 240.78 -50.26 L 255.63 -50.26 L 261.7 -46.01 L 246.87 -46.01 Z"/>
+<path fill="#dcc0df" d="M 255.63 -65.11 L 261.7 -60.86 L 261.7 -46.01 L 255.63 -50.26 Z"/>
+<path fill="#eddfef" d="M 255.63 -65.11 L 270.46 -65.11 L 270.46 -50.26 L 255.63 -50.26 Z"/>
+<path fill="#caa0d0" d="M 255.63 -50.26 L 270.46 -50.26 L 276.55 -46.01 L 261.7 -46.01 Z"/>
+<path fill="#dcc0df" d="M 270.46 -65.11 L 276.55 -60.86 L 276.55 -46.01 L 270.46 -50.26 Z"/>
+<path fill="#eddfef" d="M 270.46 -65.11 L 285.31 -65.11 L 285.31 -50.26 L 270.46 -50.26 Z"/>
+<path fill="#caa0d0" d="M 270.46 -50.26 L 285.31 -50.26 L 291.41 -46.01 L 276.55 -46.01 Z"/>
+<path fill="#dcc0df" d="M 285.31 -65.11 L 291.41 -60.86 L 291.41 -46.01 L 285.31 -50.26 Z"/>
+<path fill="#eddfef" d="M 196.24 -50.26 L 211.1 -50.26 L 211.1 -35.43 L 196.24 -35.43 Z"/>
+<path fill="#caa0d0" d="M 196.24 -35.43 L 211.1 -35.43 L 217.17 -31.15 L 202.34 -31.15 Z"/>
+<path fill="#dcc0df" d="M 211.1 -50.26 L 217.17 -46.01 L 217.17 -31.15 L 211.1 -35.43 Z"/>
+<path fill="#eddfef" d="M 211.1 -50.26 L 225.95 -50.26 L 225.95 -35.43 L 211.1 -35.43 Z"/>
+<path fill="#caa0d0" d="M 211.1 -35.43 L 225.95 -35.43 L 232.02 -31.15 L 217.17 -31.15 Z"/>
+<path fill="#dcc0df" d="M 225.95 -50.26 L 232.02 -46.01 L 232.02 -31.15 L 225.95 -35.43 Z"/>
+<path fill="#eddfef" d="M 225.95 -50.26 L 240.78 -50.26 L 240.78 -35.43 L 225.95 -35.43 Z"/>
+<path fill="#caa0d0" d="M 225.95 -35.43 L 240.78 -35.43 L 246.87 -31.15 L 232.02 -31.15 Z"/>
+<path fill="#dcc0df" d="M 240.78 -50.26 L 246.87 -46.01 L 246.87 -31.15 L 240.78 -35.43 Z"/>
+<path fill="#eddfef" d="M 240.78 -50.26 L 255.63 -50.26 L 255.63 -35.43 L 240.78 -35.43 Z"/>
+<path fill="#caa0d0" d="M 240.78 -35.43 L 255.63 -35.43 L 261.7 -31.15 L 246.87 -31.15 Z"/>
+<path fill="#dcc0df" d="M 255.63 -50.26 L 261.7 -46.01 L 261.7 -31.15 L 255.63 -35.43 Z"/>
+<path fill="#eddfef" d="M 255.63 -50.26 L 270.46 -50.26 L 270.46 -35.43 L 255.63 -35.43 Z"/>
+<path fill="#caa0d0" d="M 255.63 -35.43 L 270.46 -35.43 L 276.55 -31.15 L 261.7 -31.15 Z"/>
+<path fill="#dcc0df" d="M 270.46 -50.26 L 276.55 -46.01 L 276.55 -31.15 L 270.46 -35.43 Z"/>
+<path fill="#eddfef" d="M 270.46 -50.26 L 285.31 -50.26 L 285.31 -35.43 L 270.46 -35.43 Z"/>
+<path fill="#caa0d0" d="M 270.46 -35.43 L 285.31 -35.43 L 291.41 -31.15 L 276.55 -31.15 Z"/>
+<path fill="#dcc0df" d="M 285.31 -50.26 L 291.41 -46.01 L 291.41 -31.15 L 285.31 -35.43 Z"/>
+<path fill="#eddfef" d="M 196.24 -35.43 L 211.1 -35.43 L 211.1 -20.58 L 196.24 -20.58 Z"/>
+<path fill="#caa0d0" d="M 196.24 -20.58 L 211.1 -20.58 L 217.17 -16.33 L 202.34 -16.33 Z"/>
+<path fill="#dcc0df" d="M 211.1 -35.43 L 217.17 -31.15 L 217.17 -16.33 L 211.1 -20.58 Z"/>
+<path fill="#eddfef" d="M 211.1 -35.43 L 225.95 -35.43 L 225.95 -20.58 L 211.1 -20.58 Z"/>
+<path fill="#caa0d0" d="M 211.1 -20.58 L 225.95 -20.58 L 232.02 -16.33 L 217.17 -16.33 Z"/>
+<path fill="#dcc0df" d="M 225.95 -35.43 L 232.02 -31.15 L 232.02 -16.33 L 225.95 -20.58 Z"/>
+<path fill="#eddfef" d="M 225.95 -35.43 L 240.78 -35.43 L 240.78 -20.58 L 225.95 -20.58 Z"/>
+<path fill="#caa0d0" d="M 225.95 -20.58 L 240.78 -20.58 L 246.87 -16.33 L 232.02 -16.33 Z"/>
+<path fill="#dcc0df" d="M 240.78 -35.43 L 246.87 -31.15 L 246.87 -16.33 L 240.78 -20.58 Z"/>
+<path fill="#eddfef" d="M 240.78 -35.43 L 255.63 -35.43 L 255.63 -20.58 L 240.78 -20.58 Z"/>
+<path fill="#caa0d0" d="M 240.78 -20.58 L 255.63 -20.58 L 261.7 -16.33 L 246.87 -16.33 Z"/>
+<path fill="#dcc0df" d="M 255.63 -35.43 L 261.7 -31.15 L 261.7 -16.33 L 255.63 -20.58 Z"/>
+<path fill="#f0f1f2" d="M 255.63 -35.43 L 270.46 -35.43 L 270.46 -20.58 L 255.63 -20.58 Z"/>
+<path fill="#dadcdf" d="M 255.63 -20.58 L 270.46 -20.58 L 276.55 -16.33 L 261.7 -16.33 Z"/>
+<path fill="#e6e7e9" d="M 270.46 -35.43 L 276.55 -31.15 L 276.55 -16.33 L 270.46 -20.58 Z"/>
+<path fill="#f0f1f2" d="M 270.46 -35.43 L 285.31 -35.43 L 285.31 -20.58 L 270.46 -20.58 Z"/>
+<path fill="#dadcdf" d="M 270.46 -20.58 L 285.31 -20.58 L 291.41 -16.33 L 276.55 -16.33 Z"/>
+<path fill="#e6e7e9" d="M 285.31 -35.43 L 291.41 -31.15 L 291.41 -16.33 L 285.31 -20.58 Z"/>
+<path fill="#eddfef" d="M 190.18 -69.37 L 205 -69.37 L 205 -54.51 L 190.18 -54.51 Z"/>
+<path fill="#caa0d0" d="M 190.18 -54.51 L 205 -54.51 L 211.1 -50.26 L 196.24 -50.26 Z"/>
+<path fill="#dcc0df" d="M 205 -69.37 L 211.1 -65.11 L 211.1 -50.26 L 205 -54.51 Z"/>
+<path fill="#eddfef" d="M 205 -69.37 L 219.86 -69.37 L 219.86 -54.51 L 205 -54.51 Z"/>
+<path fill="#caa0d0" d="M 205 -54.51 L 219.86 -54.51 L 225.95 -50.26 L 211.1 -50.26 Z"/>
+<path fill="#dcc0df" d="M 219.86 -69.37 L 225.95 -65.11 L 225.95 -50.26 L 219.86 -54.51 Z"/>
+<path fill="#eddfef" d="M 219.86 -69.37 L 234.71 -69.37 L 234.71 -54.51 L 219.86 -54.51 Z"/>
+<path fill="#caa0d0" d="M 219.86 -54.51 L 234.71 -54.51 L 240.78 -50.26 L 225.95 -50.26 Z"/>
+<path fill="#dcc0df" d="M 234.71 -69.37 L 240.78 -65.11 L 240.78 -50.26 L 234.71 -54.51 Z"/>
+<path fill="#eddfef" d="M 234.71 -69.37 L 249.54 -69.37 L 249.54 -54.51 L 234.71 -54.51 Z"/>
+<path fill="#caa0d0" d="M 234.71 -54.51 L 249.54 -54.51 L 255.63 -50.26 L 240.78 -50.26 Z"/>
+<path fill="#dcc0df" d="M 249.54 -69.37 L 255.63 -65.11 L 255.63 -50.26 L 249.54 -54.51 Z"/>
+<path fill="#eddfef" d="M 249.54 -69.37 L 264.39 -69.37 L 264.39 -54.51 L 249.54 -54.51 Z"/>
+<path fill="#caa0d0" d="M 249.54 -54.51 L 264.39 -54.51 L 270.46 -50.26 L 255.63 -50.26 Z"/>
+<path fill="#dcc0df" d="M 264.39 -69.37 L 270.46 -65.11 L 270.46 -50.26 L 264.39 -54.51 Z"/>
+<path fill="#eddfef" d="M 264.39 -69.37 L 279.24 -69.37 L 279.24 -54.51 L 264.39 -54.51 Z"/>
+<path fill="#caa0d0" d="M 264.39 -54.51 L 279.24 -54.51 L 285.31 -50.26 L 270.46 -50.26 Z"/>
+<path fill="#dcc0df" d="M 279.24 -69.37 L 285.31 -65.11 L 285.31 -50.26 L 279.24 -54.51 Z"/>
+<path fill="#eddfef" d="M 190.18 -54.51 L 205 -54.51 L 205 -39.69 L 190.18 -39.69 Z"/>
+<path fill="#caa0d0" d="M 190.18 -39.69 L 205 -39.69 L 211.1 -35.43 L 196.24 -35.43 Z"/>
+<path fill="#dcc0df" d="M 205 -54.51 L 211.1 -50.26 L 211.1 -35.43 L 205 -39.69 Z"/>
+<path fill="#eddfef" d="M 205 -54.51 L 219.86 -54.51 L 219.86 -39.69 L 205 -39.69 Z"/>
+<path fill="#caa0d0" d="M 205 -39.69 L 219.86 -39.69 L 225.95 -35.43 L 211.1 -35.43 Z"/>
+<path fill="#dcc0df" d="M 219.86 -54.51 L 225.95 -50.26 L 225.95 -35.43 L 219.86 -39.69 Z"/>
+<path fill="#eddfef" d="M 219.86 -54.51 L 234.71 -54.51 L 234.71 -39.69 L 219.86 -39.69 Z"/>
+<path fill="#caa0d0" d="M 219.86 -39.69 L 234.71 -39.69 L 240.78 -35.43 L 225.95 -35.43 Z"/>
+<path fill="#dcc0df" d="M 234.71 -54.51 L 240.78 -50.26 L 240.78 -35.43 L 234.71 -39.69 Z"/>
+<path fill="#eddfef" d="M 234.71 -54.51 L 249.54 -54.51 L 249.54 -39.69 L 234.71 -39.69 Z"/>
+<path fill="#caa0d0" d="M 234.71 -39.69 L 249.54 -39.69 L 255.63 -35.43 L 240.78 -35.43 Z"/>
+<path fill="#dcc0df" d="M 249.54 -54.51 L 255.63 -50.26 L 255.63 -35.43 L 249.54 -39.69 Z"/>
+<path fill="#eddfef" d="M 249.54 -54.51 L 264.39 -54.51 L 264.39 -39.69 L 249.54 -39.69 Z"/>
+<path fill="#caa0d0" d="M 249.54 -39.69 L 264.39 -39.69 L 270.46 -35.43 L 255.63 -35.43 Z"/>
+<path fill="#dcc0df" d="M 264.39 -54.51 L 270.46 -50.26 L 270.46 -35.43 L 264.39 -39.69 Z"/>
+<path fill="#eddfef" d="M 264.39 -54.51 L 279.24 -54.51 L 279.24 -39.69 L 264.39 -39.69 Z"/>
+<path fill="#caa0d0" d="M 264.39 -39.69 L 279.24 -39.69 L 285.31 -35.43 L 270.46 -35.43 Z"/>
+<path fill="#dcc0df" d="M 279.24 -54.51 L 285.31 -50.26 L 285.31 -35.43 L 279.24 -39.69 Z"/>
+<path fill="#eddfef" d="M 190.18 -39.69 L 205 -39.69 L 205 -24.83 L 190.18 -24.83 Z"/>
+<path fill="#caa0d0" d="M 190.18 -24.83 L 205 -24.83 L 211.1 -20.58 L 196.24 -20.58 Z"/>
+<path fill="#dcc0df" d="M 205 -39.69 L 211.1 -35.43 L 211.1 -20.58 L 205 -24.83 Z"/>
+<path fill="#eddfef" d="M 205 -39.69 L 219.86 -39.69 L 219.86 -24.83 L 205 -24.83 Z"/>
+<path fill="#caa0d0" d="M 205 -24.83 L 219.86 -24.83 L 225.95 -20.58 L 211.1 -20.58 Z"/>
+<path fill="#dcc0df" d="M 219.86 -39.69 L 225.95 -35.43 L 225.95 -20.58 L 219.86 -24.83 Z"/>
+<path fill="#eddfef" d="M 219.86 -39.69 L 234.71 -39.69 L 234.71 -24.83 L 219.86 -24.83 Z"/>
+<path fill="#caa0d0" d="M 219.86 -24.83 L 234.71 -24.83 L 240.78 -20.58 L 225.95 -20.58 Z"/>
+<path fill="#dcc0df" d="M 234.71 -39.69 L 240.78 -35.43 L 240.78 -20.58 L 234.71 -24.83 Z"/>
+<path fill="#eddfef" d="M 234.71 -39.69 L 249.54 -39.69 L 249.54 -24.83 L 234.71 -24.83 Z"/>
+<path fill="#caa0d0" d="M 234.71 -24.83 L 249.54 -24.83 L 255.63 -20.58 L 240.78 -20.58 Z"/>
+<path fill="#dcc0df" d="M 249.54 -39.69 L 255.63 -35.43 L 255.63 -20.58 L 249.54 -24.83 Z"/>
+<path fill="#f0f1f2" d="M 249.54 -39.69 L 264.39 -39.69 L 264.39 -24.83 L 249.54 -24.83 Z"/>
+<path fill="#dadcdf" d="M 249.54 -24.83 L 264.39 -24.83 L 270.46 -20.58 L 255.63 -20.58 Z"/>
+<path fill="#e6e7e9" d="M 264.39 -39.69 L 270.46 -35.43 L 270.46 -20.58 L 264.39 -24.83 Z"/>
+<path fill="#f0f1f2" d="M 264.39 -39.69 L 279.24 -39.69 L 279.24 -24.83 L 264.39 -24.83 Z"/>
+<path fill="#dadcdf" d="M 264.39 -24.83 L 279.24 -24.83 L 285.31 -20.58 L 270.46 -20.58 Z"/>
+<path fill="#e6e7e9" d="M 279.24 -39.69 L 285.31 -35.43 L 285.31 -20.58 L 279.24 -24.83 Z"/>
+</g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="214.852" y="92.264"/>
 </g>

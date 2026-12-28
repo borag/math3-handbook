@@ -6,7 +6,6 @@
 'too small': 'çok küçük'
 'too big': 'çok büyük'
 'right': 'doğru'
-'(b)~each guess comes closer': '(b)~tahminler iki yandan'
 '$11\ \text{in all}$': '$\text{toplam}\ 11$'
 'pen': 'kalem'
 'notebook': 'defter'
@@ -15,3 +14,4 @@
 'I add 5.': 'Artı 5.'
 'I get 31.': 'Sonuç 31.'
 'Ben undoes:': 'Eren çözer:'
+'(b)~the guesses in order': '(b)~tahminlerin sırası'

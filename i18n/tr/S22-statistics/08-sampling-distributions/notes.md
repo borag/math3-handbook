@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/S22-statistics/08-sampling-distributions/notes.md
-source_hash: "f7d5ed55"
+source_hash: "5e9a661d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Pierre-Simon Laplace (1749-1827), 1812'de Théorie analytique des probabilités 
 
 ## Buradan nereye
 
-Bölüm 9, @prop:sdi-95 önermesini tersine çevirir. Bütün örneklemlerin %95'inde $\hat{p}$ ile $p$ arasındaki fark en çok $1.96\operatorname{SE}$ ise, bütün örneklemlerin %95'inde $p$ ile $\hat{p}$ arasındaki fark da en çok $1.96\operatorname{SE}$ olur. Bu, güven aralığını verir. Bölüm 10, bir örneklem sonucunun, iddia edilen bir değerden standart hata cinsinden ne kadar uzak olduğunu sorar. İki bölüm de bu bölümdeki standart hataya ihtiyaç duyar. P1'de bir toplamın varyansı, büyük sayılar yasası ve merkezî limit teoremi, genel rastgele değişkenler için eksiksiz ispatlarla gelir.
+Bölüm 9, @prop:sdi-95 önermesini tersine çevirir. Bütün örneklemlerin %95'inde $\hat{p}$ ile $p$ arasındaki fark en çok $1.96\operatorname{SE}$ ise, bütün örneklemlerin %95'inde $p$ ile $\hat{p}$ arasındaki fark da en çok $1.96\operatorname{SE}$ olur. Bu, güven aralığını verir. Bölüm 10, bir örneklem sonucunun, iddia edilen bir değerden standart hata cinsinden ne kadar uzak olduğunu sorar. İki bölüm de bu bölümdeki standart hataya ihtiyaç duyar. P1, bir toplamın varyansıyla ilgili kuralı ve büyük sayılar yasasını genel rastgele değişkenler için ispatlar. Merkezî limit teoremini de moment üreten fonksiyonlarla ilgili iki sonuçtan elde eder; P3 bu teoremi eksiksiz ispatlar.
 
 ## Başka kitaplar
 
