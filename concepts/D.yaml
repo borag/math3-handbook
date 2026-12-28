@@ -7567,45 +7567,53 @@
   term:
     en: probabilistic Turing machine
     vi: máy Turing xác suất
+    tr: olasılıksal Turing makinesi
   forms:
     en: [probabilistic Turing machines, probabilistic machine, probabilistic machines]
     vi: [các máy Turing xác suất]
+    tr: [olasılıksal makine]
   home: D14/05-randomized-classes/02-bppr-classes
   prerequisites: [ntime-class]
 - id: complexity-class-rp
   term:
     en: class RP
     vi: lớp RP
+    tr: RP sınıfı
   home: D14/05-randomized-classes/02-bppr-classes
   prerequisites: [probabilistic-turing-machine]
 - id: complexity-class-bpp
   term:
     en: class BPP
     vi: lớp BPP
+    tr: BPP sınıfı
   home: D14/05-randomized-classes/02-bppr-classes
   prerequisites: [probabilistic-turing-machine]
 - id: complexity-class-zpp
   term:
     en: class ZPP
     vi: lớp ZPP
+    tr: ZPP sınıfı
   home: D14/05-randomized-classes/02-bppr-classes
   prerequisites: [probabilistic-turing-machine]
 - id: complexity-class-pp
   term:
     en: class PP
     vi: lớp PP
+    tr: PP sınıfı
   home: D14/05-randomized-classes/02-bppr-classes
   prerequisites: [probabilistic-turing-machine]
 - id: error-reduction
   term:
     en: error reduction
     vi: giảm sai số
+    tr: hata azaltma
   home: D14/05-randomized-classes/03-bppr-amplify
   prerequisites: [complexity-class-bpp]
 - id: promise-problem
   term:
     en: promise problem
     vi: bài toán có hứa hẹn
+    tr: vaat problemi
   forms:
     en: [promise problems]
     vi: [các bài toán có hứa hẹn]
@@ -7615,39 +7623,46 @@
   term:
     en: polynomial identity testing
     vi: kiểm tra đồng nhất thức đa thức
+    tr: polinom özdeşliği testi
   home: D14/05-randomized-classes/04-bppr-identity
   prerequisites: [complexity-class-rp, schwartz-zippel-lemma]
 - id: undirected-connectivity-problem
   term:
     en: undirected path problem
     vi: bài toán đường đi trong đồ thị vô hướng
+    tr: yönsüz yol problemi
   home: D14/05-randomized-classes/06-bppr-walks
   prerequisites: [complexity-class-rp, complexity-class-nl]
 - id: spectral-expansion
   term:
     en: spectral expansion
     vi: độ giãn nở phổ
+    tr: spektral genişleme
   home: D14/05-randomized-classes/07-bppr-expanders
   prerequisites: [regular-graph, adjacency-matrix]
 - id: expander-graph
   term:
     en: expander graph
     vi: đồ thị giãn nở
+    tr: genişletici çizge
   forms:
     en: [expander graphs]
     vi: [các đồ thị giãn nở]
+    tr: [genişletici]
   home: D14/05-randomized-classes/07-bppr-expanders
   prerequisites: [spectral-expansion]
 - id: expander-mixing-lemma
   term:
     en: expander mixing lemma
     vi: bổ đề trộn của đồ thị giãn nở
+    tr: genişletici karışma lemması
   home: D14/05-randomized-classes/07-bppr-expanders
   prerequisites: [spectral-expansion]
 - id: gabber-galil-expander
   term:
     en: Gabber-Galil graph
     vi: đồ thị Gabber-Galil
+    tr: Gabber-Galil çizgesi
   forms:
     en: [Gabber-Galil graphs]
     vi: [các đồ thị Gabber-Galil]
@@ -7657,6 +7672,7 @@
   term:
     en: derandomization
     vi: khử ngẫu nhiên
+    tr: rastgelelikten arındırma
   home: D14/05-randomized-classes/09-bppr-coins
   prerequisites: [complexity-class-bpp]
 
@@ -7665,15 +7681,18 @@
   term:
     en: Boolean circuit
     vi: mạch Boole
+    tr: Boole devresi
   forms:
     en: [Boolean circuits]
     vi: [các mạch Boole]
+    tr: [devre]
   home: D14/06-circuits/02-ckts-classes
   prerequisites: [complexity-class-p]
 - id: circuit-size
   term:
     en: size of a circuit
     vi: cỡ của mạch
+    tr: devrenin büyüklüğü
   forms:
     en: [sizes of circuits]
   home: D14/06-circuits/02-ckts-classes
@@ -7682,6 +7701,7 @@
   term:
     en: depth of a circuit
     vi: độ sâu của mạch
+    tr: devrenin derinliği
   forms:
     en: [depths of circuits]
   home: D14/06-circuits/02-ckts-classes
@@ -7690,24 +7710,30 @@
   term:
     en: class P/poly
     vi: lớp P/poly
+    tr: P/poly sınıfı
   home: D14/06-circuits/02-ckts-classes
   prerequisites: [boolean-circuit, circuit-size]
 - id: advice-string
   term:
     en: advice
     vi: lời khuyên
+    tr: tavsiye
+  forms:
+    tr: [tavsiye dizgisi]
   home: D14/06-circuits/02-ckts-classes
   prerequisites: [complexity-class-p]
 - id: circuit-value-problem
   term:
     en: circuit value problem
     vi: bài toán giá trị của mạch
+    tr: devre değeri problemi
   home: D14/06-circuits/03-ckts-machines
   prerequisites: [boolean-circuit]
 - id: p-complete-problem
   term:
     en: P-complete
     vi: P-đầy đủ
+    tr: P-tam
   forms:
     en: [P-completeness]
     vi: [tính P-đầy đủ]
@@ -7717,24 +7743,28 @@
   term:
     en: Nisan-Wigderson generator
     vi: bộ sinh Nisan-Wigderson
+    tr: Nisan-Wigderson üreteci
   home: D14/06-circuits/03-ckts-machines
   prerequisites: [derandomization, circuit-size]
 - id: adleman-theorem
   term:
     en: Adleman's theorem
     vi: định lý Adleman
+    tr: Adleman teoremi
   home: D14/06-circuits/05-ckts-karp-lipton
   prerequisites: [complexity-class-bpp, error-reduction, p-poly-class]
 - id: karp-lipton-theorem
   term:
     en: Karp-Lipton theorem
     vi: định lý Karp-Lipton
+    tr: Karp-Lipton teoremi
   home: D14/06-circuits/05-ckts-karp-lipton
   prerequisites: [p-poly-class, polynomial-hierarchy]
 - id: nc-class
   term:
     en: class NC
     vi: lớp NC
+    tr: NC sınıfı
   forms:
     en: [classes NC]
   home: D14/06-circuits/07-ckts-depth
@@ -7743,12 +7773,14 @@
   term:
     en: class AC⁰
     vi: lớp AC⁰
+    tr: AC⁰ sınıfı
   home: D14/06-circuits/07-ckts-depth
   prerequisites: [circuit-depth]
 - id: branching-program
   term:
     en: branching program
     vi: chương trình rẽ nhánh
+    tr: dallanma programı
   forms:
     en: [branching programs]
     vi: [các chương trình rẽ nhánh]
@@ -7758,6 +7790,7 @@
   term:
     en: Barrington's theorem
     vi: định lý Barrington
+    tr: Barrington teoremi
   home: D14/06-circuits/08-ckts-barrington
   prerequisites: [branching-program, circuit-depth]
 
@@ -7765,21 +7798,25 @@
   term:
     en: permanent of a matrix
     vi: vĩnh thức của ma trận
+    tr: matrisin permanentı
   forms:
     en: [permanent]
     vi: [vĩnh thức]
+    tr: [permanent]
   home: D14/07-counting-complexity/01-shrp-opening
   prerequisites: [determinant]
 - id: sharp-p-class
   term:
     en: "class #P"
     vi: "lớp #P"
+    tr: "#P sınıfı"
   home: D14/07-counting-complexity/02-shrp-class
   prerequisites: [complexity-class-np]
 - id: parsimonious-reduction
   term:
     en: parsimonious reduction
     vi: phép quy dẫn bảo toàn số nghiệm
+    tr: sayıyı koruyan indirgeme
   forms:
     en: [parsimonious reductions]
     vi: [các phép quy dẫn bảo toàn số nghiệm]
@@ -7789,42 +7826,51 @@
   term:
     en: "#P-complete"
     vi: "#P-đầy đủ"
+    tr: "#P-tam"
   home: D14/07-counting-complexity/02-shrp-class
   prerequisites: [sharp-p-class, oracle-complexity-class]
 - id: valiant-permanent-theorem
   term:
     en: Valiant's theorem on the permanent
     vi: định lý Valiant về vĩnh thức
+    tr: permanent üzerine Valiant teoremi
+  forms:
+    tr: [Valiant teoremi]
   home: D14/07-counting-complexity/04-shrp-zero-one
   prerequisites: [matrix-permanent, sharp-p-complete]
 - id: downward-self-reducible
   term:
     en: downward self-reducible
     vi: tự quy dẫn xuống dưới
+    tr: aşağı doğru öz indirgenebilir
   home: D14/07-counting-complexity/04-shrp-zero-one
   prerequisites: [matrix-permanent, oracle-complexity-class]
 - id: valiant-vazirani-theorem
   term:
     en: Valiant-Vazirani theorem
     vi: định lý Valiant-Vazirani
+    tr: Valiant-Vazirani teoremi
   home: D14/07-counting-complexity/05-shrp-unique
   prerequisites: [parsimonious-reduction, complexity-class-rp]
 - id: parity-p-class
   term:
     en: class ⊕P
     vi: lớp ⊕P
+    tr: ⊕P sınıfı
   home: D14/07-counting-complexity/06-shrp-parity
   prerequisites: [sharp-p-class]
 - id: toda-theorem
   term:
     en: Toda's theorem
     vi: định lý Toda
+    tr: Toda teoremi
   home: D14/07-counting-complexity/07-shrp-toda
   prerequisites: [sharp-p-class, polynomial-hierarchy, parity-p-class]
 - id: approximation-scheme-counting
   term:
     en: fully polynomial randomized approximation scheme
     vi: sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ
+    tr: tam polinom zamanlı rastgele yaklaşım şeması
   forms:
     en: [fully polynomial randomized approximation schemes]
     vi: [các sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ]
@@ -7834,6 +7880,7 @@
   term:
     en: qubit
     vi: qubit
+    tr: kübit
   forms:
     en: [qubits]
   home: D14/08-quantum/02-bqpc-qubits
@@ -7842,6 +7889,7 @@
   term:
     en: quantum state
     vi: trạng thái lượng tử
+    tr: kuantum durumu
   forms:
     en: [quantum states]
     vi: [các trạng thái lượng tử]
@@ -7851,6 +7899,7 @@
   term:
     en: quantum measurement
     vi: phép đo lượng tử
+    tr: kuantum ölçümü
   forms:
     en: [quantum measurements]
     vi: [các phép đo lượng tử]
@@ -7860,6 +7909,7 @@
   term:
     en: entangled state
     vi: trạng thái vướng víu
+    tr: dolanık durum
   forms:
     en: [entangled states]
     vi: [các trạng thái vướng víu]
@@ -7869,12 +7919,14 @@
   term:
     en: no-cloning theorem
     vi: định lý không sao chép
+    tr: kopyalanamazlık teoremi
   home: D14/08-quantum/02-bqpc-qubits
   prerequisites: [quantum-state, entangled-state]
 - id: quantum-gate
   term:
     en: quantum gate
     vi: cổng lượng tử
+    tr: kuantum kapısı
   forms:
     en: [quantum gates]
     vi: [các cổng lượng tử]
@@ -7884,6 +7936,7 @@
   term:
     en: quantum circuit
     vi: mạch lượng tử
+    tr: kuantum devresi
   forms:
     en: [quantum circuits]
     vi: [các mạch lượng tử]
@@ -7893,12 +7946,14 @@
   term:
     en: class BQP
     vi: lớp BQP
+    tr: BQP sınıfı
   home: D14/08-quantum/04-bqpc-class
   prerequisites: [quantum-circuit, quantum-measurement, complexity-class-bpp]
 - id: quantum-query
   term:
     en: quantum query
     vi: câu hỏi lượng tử
+    tr: kuantum sorgusu
   forms:
     en: [quantum queries]
     vi: [các câu hỏi lượng tử]
@@ -7908,24 +7963,28 @@
   term:
     en: Simon's problem
     vi: bài toán Simon
+    tr: Simon problemi
   home: D14/08-quantum/06-bqpc-simon
   prerequisites: [quantum-query]
 - id: bbbv-theorem
   term:
     en: hybrid lower bound for quantum search
     vi: cận dưới lai cho tìm kiếm lượng tử
+    tr: kuantum araması için hibrit alt sınır
   home: D14/08-quantum/07-bqpc-search
   prerequisites: [quantum-query]
 - id: forrelation
   term:
     en: forrelation
     vi: tương quan Fourier
+    tr: forrelation
   home: D14/08-quantum/08-bqpc-beyond
   prerequisites: [quantum-query]
 - id: relativizing-proof
   term:
     en: proof that relativizes
     vi: chứng minh tương đối hóa được
+    tr: görelileştirilebilen ispat
   forms:
     en: [proofs that relativize]
     vi: [các chứng minh tương đối hóa được]
@@ -7935,12 +7994,14 @@
   term:
     en: relativization barrier
     vi: rào cản tương đối hóa
+    tr: görelileştirme engeli
   home: D14/09-barriers/02-barr-relativizing
   prerequisites: [relativizing-proof]
 - id: random-oracle-set
   term:
     en: random oracle
     vi: lời sấm ngẫu nhiên
+    tr: rastgele kâhin
   forms:
     en: [random oracles]
     vi: [các lời sấm ngẫu nhiên]
@@ -7950,6 +8011,7 @@
   term:
     en: natural proof
     vi: chứng minh tự nhiên
+    tr: doğal ispat
   forms:
     en: [natural proofs]
     vi: [các chứng minh tự nhiên]
@@ -7959,6 +8021,7 @@
   term:
     en: pseudorandom function family against circuits
     vi: họ hàm giả ngẫu nhiên đối với các mạch
+    tr: devrelere karşı sözde rastgele fonksiyon ailesi
   forms:
     en: [pseudorandom function families against circuits]
     vi: [các họ hàm giả ngẫu nhiên đối với các mạch]
@@ -7968,12 +8031,14 @@
   term:
     en: minimum circuit size problem
     vi: bài toán kích thước mạch nhỏ nhất
+    tr: en küçük devre büyüklüğü problemi
   home: D14/09-barriers/06-barr-mcsp
   prerequisites: [circuit-size]
 - id: low-degree-extension
   term:
     en: low-degree extension
     vi: mở rộng bậc thấp
+    tr: düşük dereceli genişletme
   forms:
     en: [low-degree extensions]
     vi: [các mở rộng bậc thấp]
@@ -7983,24 +8048,28 @@
   term:
     en: algebrization
     vi: đại số hóa lời sấm
+    tr: cebirselleştirme
   home: D14/09-barriers/07-barr-algebrization
   prerequisites: [low-degree-extension, oracle-complexity-class]
 - id: complexity-class-ip
   term:
     en: class IP
     vi: lớp IP
+    tr: IP sınıfı
   home: D14/10-interactive-proofs/02-ipsp-protocols
   prerequisites: [probabilistic-turing-machine, complexity-class-np, complexity-class-pspace]
 - id: graph-non-isomorphism-problem
   term:
     en: graph non-isomorphism problem
     vi: bài toán hai đồ thị không đẳng cấu
+    tr: çizgelerin izomorf olmaması problemi
   home: D14/10-interactive-proofs/03-ipsp-non-isomorphism
   prerequisites: [graph-isomorphism, complexity-class-ip]
 - id: public-coin-protocol
   term:
     en: protocol with public coins
     vi: giao thức với đồng xu công khai
+    tr: açık paralı protokol
   forms:
     en: [protocols with public coins]
     vi: [các giao thức với đồng xu công khai]
@@ -8010,18 +8079,21 @@
   term:
     en: class MA
     vi: lớp MA
+    tr: MA sınıfı
   home: D14/10-interactive-proofs/04-ipsp-public-coins
   prerequisites: [public-coin-protocol, complexity-class-bpp]
 - id: arthur-merlin-class
   term:
     en: class AM
     vi: lớp AM
+    tr: AM sınıfı
   home: D14/10-interactive-proofs/04-ipsp-public-coins
   prerequisites: [public-coin-protocol, polynomial-hierarchy]
 - id: set-lower-bound-protocol
   term:
     en: set lower bound protocol
     vi: giao thức cận dưới cho số phần tử
+    tr: küme alt sınırı protokolü
   forms:
     en: [set lower bound protocols]
     vi: [các giao thức cận dưới cho số phần tử]
@@ -8031,6 +8103,7 @@
   term:
     en: sum-check protocol
     vi: giao thức kiểm tra tổng
+    tr: toplam denetimi protokolü
   forms:
     en: [sum-check protocols]
     vi: [các giao thức kiểm tra tổng]
@@ -8040,12 +8113,14 @@
   term:
     en: arithmetization
     vi: số học hóa
+    tr: aritmetikleştirme
   home: D14/10-interactive-proofs/06-ipsp-sum-check
   prerequisites: [sum-check-protocol, sharp-p-class]
 - id: linearization-operator
   term:
     en: linearization operator
     vi: toán tử tuyến tính hóa
+    tr: doğrusallaştırma operatörü
   forms:
     en: [linearization operators]
     vi: [các toán tử tuyến tính hóa]
@@ -8055,12 +8130,14 @@
   term:
     en: Shamir's theorem
     vi: định lý Shamir
+    tr: Shamir teoremi
   home: D14/10-interactive-proofs/07-ipsp-shamir
   prerequisites: [linearization-operator, complexity-class-ip]
 - id: multi-prover-interactive-proof
   term:
     en: multi-prover interactive proof
     vi: chứng minh tương tác nhiều bên chứng minh
+    tr: çok ispatlayıcılı etkileşimli ispat
   forms:
     en: [multi-prover interactive proofs]
     vi: [các chứng minh tương tác nhiều bên chứng minh]
@@ -8070,6 +8147,7 @@
   term:
     en: PCP verifier
     vi: bộ kiểm chứng PCP
+    tr: PCP doğrulayıcısı
   forms:
     en: [PCP verifiers]
     vi: [các bộ kiểm chứng PCP]
@@ -8079,12 +8157,14 @@
   term:
     en: PCP theorem
     vi: định lý PCP
+    tr: PCP teoremi
   home: D14/11-pcp-theorem/02-pcpg-verifiers
   prerequisites: [pcp-verifier]
 - id: constraint-satisfaction-problem
   term:
     en: constraint satisfaction problem
     vi: bài toán thỏa mãn ràng buộc
+    tr: kısıt sağlama problemi
   forms:
     en: [constraint satisfaction problems]
     vi: [các bài toán thỏa mãn ràng buộc]
@@ -8094,6 +8174,7 @@
   term:
     en: gap problem
     vi: bài toán khoảng cách
+    tr: aralık problemi
   forms:
     en: [gap problems]
     vi: [các bài toán khoảng cách]
@@ -8103,6 +8184,7 @@
   term:
     en: constraint graph
     vi: đồ thị ràng buộc
+    tr: kısıt çizgesi
   forms:
     en: [constraint graphs]
     vi: [các đồ thị ràng buộc]
@@ -8112,6 +8194,7 @@
   term:
     en: unsat value
     vi: giá trị không thỏa mãn
+    tr: sağlanmama değeri
   forms:
     en: [unsat values]
     vi: [các giá trị không thỏa mãn]
@@ -8121,6 +8204,7 @@
   term:
     en: powering of a constraint graph
     vi: lũy thừa của đồ thị ràng buộc
+    tr: kısıt çizgesinin kuvveti
   forms:
     en: [powerings of constraint graphs]
     vi: [các lũy thừa của đồ thị ràng buộc]
@@ -8130,12 +8214,14 @@
   term:
     en: gap amplification
     vi: khuếch đại khoảng cách
+    tr: aralık büyütme
   home: D14/11-pcp-theorem/04-pcpg-powering
   prerequisites: [graph-powering, unsat-value, expander-graph]
 - id: linearity-test
   term:
     en: linearity test
     vi: phép kiểm tra tính tuyến tính
+    tr: doğrusallık testi
   forms:
     en: [linearity tests]
     vi: [các phép kiểm tra tính tuyến tính]
@@ -8144,12 +8230,14 @@
   term:
     en: Blum-Luby-Rubinfeld theorem
     vi: định lý Blum-Luby-Rubinfeld
+    tr: Blum-Luby-Rubinfeld teoremi
   home: D14/11-pcp-theorem/05-pcpg-linearity
   prerequisites: [linearity-test]
 - id: assignment-tester
   term:
     en: assignment tester
     vi: bộ kiểm tra phép gán
+    tr: atama sınayıcısı
   forms:
     en: [assignment testers]
     vi: [các bộ kiểm tra phép gán]
@@ -8159,6 +8247,7 @@
   term:
     en: alphabet reduction
     vi: thu nhỏ bảng chữ cái
+    tr: alfabe küçültme
   forms:
     en: [alphabet reductions]
     vi: [các phép thu nhỏ bảng chữ cái]
@@ -8168,6 +8257,7 @@
   term:
     en: NP optimization problem
     vi: bài toán tối ưu NP
+    tr: NP optimizasyon problemi
   forms:
     en: [NP optimization problems]
     vi: [các bài toán tối ưu NP]
@@ -8177,6 +8267,7 @@
   term:
     en: approximation algorithm
     vi: thuật toán xấp xỉ
+    tr: yaklaşım algoritması
   forms:
     en: [approximation algorithms]
     vi: [các thuật toán xấp xỉ]
@@ -8186,6 +8277,7 @@
   term:
     en: approximation ratio
     vi: tỉ số xấp xỉ
+    tr: yaklaşım oranı
   forms:
     en: [approximation ratios]
     vi: [các tỉ số xấp xỉ]
@@ -8195,6 +8287,7 @@
   term:
     en: polynomial-time approximation scheme
     vi: sơ đồ xấp xỉ thời gian đa thức
+    tr: polinom zamanlı yaklaşım şeması
   forms:
     en: [polynomial-time approximation schemes]
     vi: [các sơ đồ xấp xỉ thời gian đa thức]
@@ -8204,12 +8297,14 @@
   term:
     en: MAX-3SAT
     vi: MAX-3SAT
+    tr: MAX-3SAT
   home: D14/12-hardness-of-approximation/03-inap-gaps
   prerequisites: [optimization-problem-np, three-sat]
 - id: gap-preserving-reduction
   term:
     en: gap-preserving reduction
     vi: phép quy dẫn bảo toàn khoảng cách
+    tr: aralığı koruyan indirgeme
   forms:
     en: [gap-preserving reductions]
     vi: [các phép quy dẫn bảo toàn khoảng cách]
@@ -8219,12 +8314,14 @@
   term:
     en: APX-hard
     vi: APX-khó
+    tr: APX-zor
   home: D14/12-hardness-of-approximation/03-inap-gaps
   prerequisites: [max-three-sat, approximation-ratio]
 - id: label-cover-problem
   term:
     en: label cover problem
     vi: bài toán phủ nhãn
+    tr: etiket örtüsü problemi
   forms:
     en: [label cover problems]
     vi: [các bài toán phủ nhãn]
@@ -8234,24 +8331,28 @@
   term:
     en: parallel repetition theorem
     vi: định lý lặp song song
+    tr: paralel tekrar teoremi
   home: D14/12-hardness-of-approximation/05-inap-label-cover
   prerequisites: [label-cover-problem]
 - id: hastad-three-bit-theorem
   term:
     en: "Håstad's three-bit theorem"
     vi: định lý ba bit của Håstad
+    tr: "Håstad'ın üç bit teoremi"
   home: D14/12-hardness-of-approximation/07-inap-hastad
   prerequisites: [gap-problem, pcp-theorem]
 - id: goemans-williamson-algorithm
   term:
     en: Goemans-Williamson algorithm
     vi: thuật toán Goemans-Williamson
+    tr: Goemans-Williamson algoritması
   home: D14/12-hardness-of-approximation/08-inap-goemans-williamson
   prerequisites: [max-cut, semidefinite-program, approximation-ratio]
 - id: integrality-gap
   term:
     en: integrality gap
     vi: khe nguyên
+    tr: tam sayılılık aralığı
   forms:
     en: [integrality gaps]
     vi: [các khe nguyên]
@@ -8261,5 +8362,6 @@
   term:
     en: unique games conjecture
     vi: giả thuyết trò chơi duy nhất
+    tr: tek çözümlü oyunlar sanısı
   home: D14/12-hardness-of-approximation/09-inap-unique-games
   prerequisites: [label-cover-problem]

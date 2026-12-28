@@ -1,3 +1,4 @@
 # The labels of figs/C3/c3-bks-dot-error.py in Turkish.
 'by pairs': 'ikişerli'
 'left to right': 'soldan sağa'
+'$error$': '$\text{hata}$'

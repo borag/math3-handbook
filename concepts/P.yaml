@@ -5369,6 +5369,7 @@
   term:
     en: submodularity of entropy
     vi: tính dưới môđun của entropy
+    tr: entropinin altmodülerliği
   forms:
     en: []
     vi: []
@@ -5378,6 +5379,7 @@
   term:
     en: Han's inequality
     vi: bất đẳng thức Han
+    tr: Han eşitsizliği
   forms:
     en: []
     vi: []
@@ -5387,6 +5389,7 @@
   term:
     en: Shearer's inequality
     vi: bất đẳng thức Shearer
+    tr: Shearer eşitsizliği
   forms:
     en: []
     vi: []
@@ -5396,6 +5399,7 @@
   term:
     en: fractional edge cover
     vi: phủ cạnh phân số
+    tr: kesirli ayrıt örtüsü
   forms:
     en: [fractional edge covers]
     vi: []
@@ -5405,6 +5409,7 @@
   term:
     en: Kahn's bound for independent sets
     vi: cận Kahn cho tập độc lập
+    tr: bağımsız kümeler için Kahn sınırı
   forms:
     en: []
     vi: []
@@ -5414,6 +5419,7 @@
   term:
     en: Brègman's theorem
     vi: định lý Brègman
+    tr: Brègman teoremi
   forms:
     en: []
     vi: []
@@ -5423,6 +5429,7 @@
   term:
     en: entropic Ruzsa distance
     vi: khoảng cách Ruzsa theo entropy
+    tr: entropik Ruzsa uzaklığı
   forms:
     en: []
     vi: []
@@ -5432,6 +5439,7 @@
   term:
     en: non-Shannon inequality
     vi: bất đẳng thức không thuộc kiểu Shannon
+    tr: Shannon tipi olmayan eşitsizlik
   forms:
     en: [non-Shannon inequalities]
     vi: []
@@ -5441,15 +5449,18 @@
   term:
     en: asymptotic equipartition property
     vi: tính chất phân hoạch đều tiệm cận
+    tr: asimptotik eşbölüşüm özelliği
   forms:
     en: [equipartition property]
     vi: []
+    tr: [eşbölüşüm özelliği]
   home: P5/04-equipartition/02-aepr-theorem
   prerequisites: [shannon-entropy]
 - id: varentropy
   term:
     en: varentropy
     vi: phương sai thông tin
+    tr: varentropi
   forms:
     en: []
     vi: []
@@ -5459,6 +5470,7 @@
   term:
     en: typical set
     vi: tập điển hình
+    tr: tipik küme
   forms:
     en: [typical sets]
     vi: []
@@ -5468,15 +5480,18 @@
   term:
     en: type class of a word
     vi: lớp kiểu của một từ
+    tr: kelimenin tip sınıfı
   forms:
     en: [type class, type classes]
     vi: [lớp kiểu]
+    tr: [tip sınıfı]
   home: P5/04-equipartition/05-aepr-types
   prerequisites: [probability-mass-function]
 - id: entropy-rate
   term:
     en: entropy rate
     vi: tốc độ entropy
+    tr: entropi oranı
   forms:
     en: [entropy rates]
     vi: []
@@ -5486,6 +5501,7 @@
   term:
     en: ergodic source
     vi: nguồn ergodic
+    tr: ergodik kaynak
   forms:
     en: [ergodic sources]
     vi: []
@@ -5495,6 +5511,7 @@
   term:
     en: uniquely decodable code
     vi: mã giải mã được duy nhất
+    tr: tek türlü çözülebilen kod
   forms:
     en: [uniquely decodable codes, uniquely decodable]
     vi: [giải mã được duy nhất]
@@ -5504,6 +5521,7 @@
   term:
     en: Sardinas-Patterson test
     vi: phép thử Sardinas-Patterson
+    tr: Sardinas-Patterson testi
   forms:
     en: [test of Sardinas and Patterson]
     vi: []
@@ -5513,6 +5531,7 @@
   term:
     en: McMillan's inequality
     vi: bất đẳng thức McMillan
+    tr: McMillan eşitsizliği
   forms:
     en: [inequality of McMillan]
     vi: []
@@ -5522,6 +5541,7 @@
   term:
     en: Shannon code
     vi: mã Shannon
+    tr: Shannon kodu
   forms:
     en: [Shannon codes]
     vi: []
@@ -5531,6 +5551,7 @@
   term:
     en: Shannon-Fano-Elias code
     vi: mã Shannon-Fano-Elias
+    tr: Shannon-Fano-Elias kodu
   forms:
     en: [Shannon-Fano-Elias codes]
     vi: []
@@ -5540,9 +5561,11 @@
   term:
     en: arithmetic code
     vi: mã số học
+    tr: aritmetik kod
   forms:
     en: [arithmetic codes, arithmetic coding, arithmetic coder]
     vi: []
+    tr: [aritmetik kodlama, aritmetik kodlayıcı]
   home: P5/05-source-coding/07-srcd-arithmetic
   prerequisites: [shannon-fano-elias-code]
 
@@ -5551,6 +5574,7 @@
   term:
     en: universal code
     vi: mã phổ dụng
+    tr: evrensel kod
   forms:
     en: [universal codes]
     vi: []
@@ -5560,15 +5584,18 @@
   term:
     en: regret of a code
     vi: độ hối tiếc của một mã
+    tr: kodun pişmanlığı
   forms:
     en: [regret]
     vi: [độ hối tiếc]
+    tr: [pişmanlık]
   home: P5/06-universal-coding/02-lziv-redundancy
   prerequisites: [kullback-leibler-divergence]
 - id: krichevsky-trofimov-estimator
   term:
     en: Krichevsky-Trofimov estimator
     vi: ước lượng Krichevsky-Trofimov
+    tr: Krichevsky-Trofimov tahmin edicisi
   forms:
     en: [estimator of Krichevsky and Trofimov]
     vi: []
@@ -5578,6 +5605,7 @@
   term:
     en: Lempel-Ziv parsing
     vi: phép tách Lempel-Ziv
+    tr: Lempel-Ziv ayrıştırması
   forms:
     en: []
     vi: []
@@ -5589,6 +5617,7 @@
   term:
     en: discrete memoryless channel
     vi: kênh rời rạc không nhớ
+    tr: ayrık belleksiz kanal
   forms:
     en: [discrete memoryless channels]
     vi: []
@@ -5598,6 +5627,7 @@
   term:
     en: Z-channel
     vi: kênh Z
+    tr: Z kanalı
   forms:
     en: [Z-channels]
     vi: []
@@ -5607,15 +5637,18 @@
   term:
     en: channel capacity
     vi: dung lượng của kênh
+    tr: kanal kapasitesi
   forms:
     en: []
     vi: []
+    tr: [kapasite]
   home: P5/07-channel-capacity/03-cpty-capacity
   prerequisites: [discrete-memoryless-channel, mutual-information]
 - id: symmetric-channel
   term:
     en: symmetric channel
     vi: kênh đối xứng
+    tr: simetrik kanal
   forms:
     en: [symmetric channels]
     vi: []
@@ -5625,6 +5658,7 @@
   term:
     en: Blahut-Arimoto algorithm
     vi: thuật toán Blahut-Arimoto
+    tr: Blahut-Arimoto algoritması
   forms:
     en: []
     vi: []
@@ -5634,6 +5668,7 @@
   term:
     en: zero-error capacity
     vi: dung lượng không sai số
+    tr: sıfır hata kapasitesi
   forms:
     en: [zero-error capacities]
     vi: []
@@ -5643,6 +5678,7 @@
   term:
     en: redundancy-capacity theorem
     vi: định lý độ dư thừa và dung lượng
+    tr: fazlalık-kapasite teoremi
   forms:
     en: []
     vi: []
@@ -5652,6 +5688,7 @@
   term:
     en: Fano's inequality
     vi: bất đẳng thức Fano
+    tr: Fano eşitsizliği
   forms:
     en: []
     vi: []
@@ -5661,6 +5698,7 @@
   term:
     en: channel code
     vi: mã cho kênh
+    tr: kanal kodu
   forms:
     en: []
     vi: []
@@ -5670,6 +5708,7 @@
   term:
     en: maximal error of a code
     vi: sai số lớn nhất của một mã
+    tr: kodun en büyük hatası
   forms:
     en: [maximal error of the code]
     vi: [sai số lớn nhất của mã]
@@ -5679,6 +5718,7 @@
   term:
     en: achievable rate
     vi: tốc độ đạt được
+    tr: ulaşılabilir oran
   forms:
     en: []
     vi: []
@@ -5688,6 +5728,7 @@
   term:
     en: weak converse
     vi: phần đảo yếu
+    tr: zayıf karşıt
   forms:
     en: []
     vi: []
@@ -5697,6 +5738,7 @@
   term:
     en: feedback code
     vi: mã có phản hồi
+    tr: geri beslemeli kod
   forms:
     en: []
     vi: []
@@ -5706,6 +5748,7 @@
   term:
     en: strong converse
     vi: phần đảo mạnh
+    tr: güçlü karşıt
   forms:
     en: []
     vi: []
@@ -5715,6 +5758,7 @@
   term:
     en: Fano's method
     vi: phương pháp Fano
+    tr: Fano yöntemi
   forms:
     en: []
     vi: []
@@ -5724,6 +5768,7 @@
   term:
     en: jointly typical sequences
     vi: các dãy điển hình đồng thời
+    tr: ortak tipik diziler
   forms:
     en: []
     vi: []
@@ -5733,6 +5778,7 @@
   term:
     en: random coding
     vi: mã hóa ngẫu nhiên
+    tr: rastgele kodlama
   forms:
     en: []
     vi: []
@@ -5742,15 +5788,18 @@
   term:
     en: expurgation of a code
     vi: phép loại bỏ từ mã xấu
+    tr: kodun ayıklanması
   forms:
     en: []
     vi: []
+    tr: [ayıklama]
   home: P5/09-channel-coding/03-ccth-coding
   prerequisites: [maximal-error-code]
 - id: information-density
   term:
     en: information density
     vi: mật độ thông tin
+    tr: bilgi yoğunluğu
   forms:
     en: []
     vi: []
@@ -5760,6 +5809,7 @@
   term:
     en: channel dispersion
     vi: độ phân tán của kênh
+    tr: kanal saçılımı
   forms:
     en: []
     vi: []
@@ -5769,6 +5819,7 @@
   term:
     en: random coding exponent
     vi: số mũ của mã hóa ngẫu nhiên
+    tr: rastgele kodlama üssü
   forms:
     en: []
     vi: []
@@ -5778,6 +5829,7 @@
   term:
     en: channel polarization
     vi: sự phân cực kênh
+    tr: kanal kutuplaşması
   forms:
     en: []
     vi: []
@@ -5787,6 +5839,7 @@
   term:
     en: source-channel separation
     vi: sự tách mã nguồn và mã kênh
+    tr: kaynak-kanal ayrımı
   forms:
     en: []
     vi: []
@@ -5796,6 +5849,7 @@
   term:
     en: differential entropy
     vi: entropy vi phân
+    tr: diferansiyel entropi
   forms:
     en: []
     vi: []
@@ -5805,6 +5859,7 @@
   term:
     en: Gaussian channel
     vi: kênh Gauss
+    tr: Gauss kanalı
   forms:
     en: []
     vi: []
@@ -5814,6 +5869,7 @@
   term:
     en: power constraint
     vi: ràng buộc công suất
+    tr: güç kısıtı
   forms:
     en: []
     vi: []
@@ -5823,6 +5879,7 @@
   term:
     en: signal-to-noise ratio
     vi: tỉ số tín hiệu trên nhiễu
+    tr: sinyal-gürültü oranı
   forms:
     en: []
     vi: []
@@ -5832,6 +5889,7 @@
   term:
     en: entropy power inequality
     vi: bất đẳng thức công suất entropy
+    tr: entropi gücü eşitsizliği
   forms:
     en: []
     vi: []
@@ -5841,6 +5899,7 @@
   term:
     en: distortion function
     vi: hàm độ méo
+    tr: bozulma fonksiyonu
   forms:
     en: []
     vi: []
@@ -5850,6 +5909,7 @@
   term:
     en: rate distortion function
     vi: hàm tốc độ theo độ méo
+    tr: oran-bozulma fonksiyonu
   forms:
     en: []
     vi: []
@@ -5859,6 +5919,7 @@
   term:
     en: test channel
     vi: kênh thử
+    tr: test kanalı
   forms:
     en: [test channels]
     vi: []
@@ -5868,6 +5929,7 @@
   term:
     en: distortion typical pair
     vi: cặp điển hình theo độ méo
+    tr: bozulma tipik çift
   forms:
     en: []
     vi: []
@@ -5877,6 +5939,7 @@
   term:
     en: scalar quantizer
     vi: bộ lượng tử hóa vô hướng
+    tr: skaler niceleyici
   forms:
     en: [scalar quantizers]
     vi: []
@@ -5886,6 +5949,7 @@
   term:
     en: multiple access channel
     vi: kênh đa truy nhập
+    tr: çoklu erişim kanalı
   forms:
     en: []
     vi: []
@@ -5895,6 +5959,7 @@
   term:
     en: capacity region
     vi: miền dung lượng
+    tr: kapasite bölgesi
   forms:
     en: []
     vi: []
@@ -5904,6 +5969,7 @@
   term:
     en: time sharing
     vi: chia sẻ thời gian
+    tr: zaman paylaşımı
   forms:
     en: []
     vi: []
@@ -5913,6 +5979,7 @@
   term:
     en: successive decoding
     vi: giải mã lần lượt
+    tr: ardışık çözme
   forms:
     en: []
     vi: []
@@ -5922,6 +5989,7 @@
   term:
     en: broadcast channel
     vi: kênh quảng bá
+    tr: yayın kanalı
   forms:
     en: []
     vi: []
@@ -5931,6 +5999,7 @@
   term:
     en: degraded broadcast channel
     vi: kênh quảng bá suy giảm
+    tr: bozunmuş yayın kanalı
   forms:
     en: []
     vi: []
@@ -5940,6 +6009,7 @@
   term:
     en: superposition code
     vi: mã chồng chất
+    tr: süperpozisyon kodu
   forms:
     en: []
     vi: []
@@ -5949,6 +6019,7 @@
   term:
     en: "Mrs. Gerber's lemma"
     vi: bổ đề bà Gerber
+    tr: Bayan Gerber lemması
   forms:
     en: []
     vi: []
