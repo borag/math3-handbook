@@ -62,7 +62,7 @@ $$ \begin{aligned} FG(\alpha) \circ \varepsilon_{X \otimes Y, Z} \circ (\varepsi
 
 *Morfizmaların çarpımı.* $\theta \otimes \kappa$ dönüşümü, @def:fnt-horizontal tanımındaki yatay bileşkedir. @eq:mlch-module-morphism eşitliğini sağlar, çünkü
 $$ \begin{aligned} F'(\kappa_{X \otimes Y}) \circ \theta_{G(X \otimes Y)} \circ F(\delta_{X, Y}) \circ \gamma_{G(X), Y} &= F'(\kappa_{X \otimes Y} \circ \delta_{X, Y}) \circ \theta_{G(X) \otimes Y} \circ \gamma_{G(X), Y} \\ &= F'(\delta'_{X, Y}) \circ F'(\kappa_X \otimes 1) \circ \gamma'_{G(X), Y} \circ (\theta_{G(X)} \otimes 1) \\ &= F'(\delta'_{X, Y}) \circ \gamma'_{G'(X), Y} \circ \bigl( (F'(\kappa_X) \circ \theta_{G(X)}) \otimes 1 \bigr) . \end{aligned} $$
-Adımlar sırasıyla $\theta$'nın $\delta_{X, Y}$ için doğallığını, sonra $\kappa$ ve $\theta$ için @eq:mlch-module-morphism eşitliğini, sonra da $\gamma'$'nün $\kappa_X$ için doğallığını kullanır. $\otimes$'in bir funktör olması, @thm:fnt-interchange ile verilen değiş tokuş yasasıdır.
+Adımlar sırasıyla $\theta$'nın $\delta_{X, Y}$ için doğallığını, sonra $\kappa$ ve $\theta$ için @eq:mlch-module-morphism eşitliğini, sonra da $\gamma'$'nün $\kappa_X$ için doğallığını kullanır. $\otimes$'in bir funktör olması, @thm:fnt-interchange ile verilen yer değiştirme yasasıdır.
 
 *Katılık.* Funktörlerin bileşkesi birleşmelidir ve birimi birim funktördür; dönüşümlerin yatay bileşkesi için de aynısı geçerlidir. Üçüncü bir $(H, \zeta)$ ikilisi için, üçlü çarpımı oluşturmanın her iki yolu da $F(G(\zeta_{X, Y})) \circ F(\delta_{H(X), Y}) \circ \gamma_{GH(X), Y}$ verir. Dolayısıyla $\mathcal{E}(\mathcal{C})$'nin çarpımı katı biçimde birleşmelidir ve birim nesne katı bir birimdir.
 :::

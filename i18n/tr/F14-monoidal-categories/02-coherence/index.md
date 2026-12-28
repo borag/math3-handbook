@@ -22,7 +22,7 @@ F6 teoremi ifade eder ve yalnızca bir kısmını ispatlar (@thm:mcc-coherence).
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- parantezli bir sözcüğün düz sözcüğünü ve normal biçimini yazmak ve bir diyagramın formel olup olmadığına karar vermek;
+- parantezli bir sözcüğün yalın sözcüğünü ve normal biçimini yazmak ve bir diyagramın formel olup olmadığına karar vermek;
 - verilen bir monoidal kategoriye denk olan bir katı monoidal kategori kurmak;
 - tutarlılık teoremini ispatlamak ve formel morfizmalar arasındaki bir eşitliği onunla tek satırda ispatlamak;
 - değişmeli olmayan birleştirici diyagramları vermek ve teoremin neden uygulanamadığını söylemek;

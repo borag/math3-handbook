@@ -91,7 +91,7 @@ $\mathbb{Z}/2$ için $\chi(1)^2 = 1$ gerekir, dolayısıyla $\chi(1) = \pm 1$. B
 :::
 
 ::: solution exr:mnct-one-object
-1. Bir monoidal yapı varsa birim nesne $\ast$'dır ve $\operatorname{End}(\ast) = M$, @cor:mnct-scalars gereğince değişmelidir. Tersine, $M$ değişmeli olsun ve $m \otimes n = mn$ olsun. Değiş tokuş kuralı $(m' m)(n' n) = (m' n')(m n)$ der ve bu doğrudur. $\alpha = \lambda = \rho = 1$ ile bütün aksiyomlar sağlanır.
+1. Bir monoidal yapı varsa birim nesne $\ast$'dır ve $\operatorname{End}(\ast) = M$, @cor:mnct-scalars gereğince değişmelidir. Tersine, $M$ değişmeli olsun ve $m \otimes n = mn$ olsun. Yer değiştirme yasası $(m' m)(n' n) = (m' n')(m n)$ der ve bu doğrudur. $\alpha = \lambda = \rho = 1$ ile bütün aksiyomlar sağlanır.
 2. $a$, $\alpha$ elemanı olsun. O zaman $1 \otimes a = a = a \otimes 1$, dolayısıyla beşgen $a^3 = a^2$ der. $a$ tersinir olduğundan $a = 1$. Üçgen $\lambda = \rho$ der. Tersinir bir $u$ elemanı için $\lambda = \rho = u$ dönüşümleri doğaldır, çünkü $M$ değişmelidir, ve üçgen sağlanır.
 :::
 

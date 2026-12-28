@@ -64,7 +64,7 @@ $$ \varphi_{A, B}(x, y) = (x \otimes y) \circ \lambda_I^{-1} \colon I \to I \oti
 :::
 
 ::: proof
-Doğallık, değişim kuralıdır: $(f \otimes g) \circ (x \otimes y) = (f \circ x) \otimes (g \circ y)$. $x \colon I \to A$, $y \colon I \to B$ ve $z \colon I \to C$ olsun. @eq:mnct-lax-assoc eşitliğinin bir yanı $((x, y), z)$ elemanını şuna gönderir:
+Doğallık, yer değiştirme yasasıdır: $(f \otimes g) \circ (x \otimes y) = (f \circ x) \otimes (g \circ y)$. $x \colon I \to A$, $y \colon I \to B$ ve $z \colon I \to C$ olsun. @eq:mnct-lax-assoc eşitliğinin bir yanı $((x, y), z)$ elemanını şuna gönderir:
 $$ \alpha_{A, B, C} \circ ((x \otimes y) \otimes z) \circ (\lambda_I^{-1} \otimes 1_I) \circ \lambda_I^{-1} = (x \otimes (y \otimes z)) \circ \alpha_{I, I, I} \circ (\lambda_I^{-1} \otimes 1_I) \circ \lambda_I^{-1} , $$
 öbür yanı ise onu $(x \otimes (y \otimes z)) \circ (1_I \otimes \lambda_I^{-1}) \circ \lambda_I^{-1}$ morfizmasına gönderir. Üçgen ve $\rho_I = \lambda_I$ gereğince $(1_I \otimes \lambda_I) \circ \alpha_{I, I, I} = \lambda_I \otimes 1_I$ olur. Böylece $\alpha_{I, I, I} \circ (\lambda_I^{-1} \otimes 1_I) = 1_I \otimes \lambda_I^{-1}$ elde edilir ve iki yan eşittir. Birim için, $\lambda$'nın doğallığı gereğince $\lambda_A \circ (1_I \otimes y) \circ \lambda_I^{-1} = y$ olur. Aynı şekilde $\rho_A \circ (x \otimes 1_I) \circ \rho_I^{-1} = x$ olur ve yine $\rho_I = \lambda_I$'dır.
 :::

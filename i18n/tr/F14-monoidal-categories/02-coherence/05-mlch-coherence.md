@@ -66,7 +66,7 @@ Birleştirici için iddia. İki sütun, $v = (a \otimes b) \otimes c$ ve $w = a 
 ::: proof
 *@cor:mlch-diagrams için ispat.* @thm:mlch-coherence gereğince $\mathcal{F}(S)$ içinde $f = g$ olur, dolayısıyla $f(X) = \operatorname{ev}_X(f) = \operatorname{ev}_X(g) = g(X)$ olur. Bir formel diyagram, $\mathcal{F}(S)$ içindeki bir diyagramın görüntüsüdür ve orada kaynağı ve hedefi aynı olan herhangi iki bileşke eşittir.
 
-Madde 2 için $h_s \colon X_s \to Y_s$, $\mathcal{C}$'nin morfizmaları olsun. Bir $v$ sözcüğü için $v(h) \colon v(X) \to v(Y)$, her harfin yerine $h_s$ ve her $I$'nın yerine $1_I$ koyduğumuzda elde ettiğimiz morfizma olsun. $w(h) \circ f(X) = f(Y) \circ v(h)$ olduğunu göstermeliyiz. $f = \alpha$, $\lambda$ ya da $\rho$ için bu, bu dönüşümlerin $\mathcal{C}$'deki doğallığıdır. Bu özellik terslere, bileşkelere ve değiş tokuş yasası gereğince tensör çarpımlarına geçer.
+Madde 2 için $h_s \colon X_s \to Y_s$, $\mathcal{C}$'nin morfizmaları olsun. Bir $v$ sözcüğü için $v(h) \colon v(X) \to v(Y)$, her harfin yerine $h_s$ ve her $I$'nın yerine $1_I$ koyduğumuzda elde ettiğimiz morfizma olsun. $w(h) \circ f(X) = f(Y) \circ v(h)$ olduğunu göstermeliyiz. $f = \alpha$, $\lambda$ ya da $\rho$ için bu, bu dönüşümlerin $\mathcal{C}$'deki doğallığıdır. Bu özellik terslere, bileşkelere ve yer değiştirme yasası gereğince tensör çarpımlarına geçer.
 :::
 
 Bu, @thm:mlch-strictification ile birlikte, tutarlılık teoremini F6'nın ifade ettiği biçimde ispatlar (@thm:mcc-coherence). Beşgeni, üçgeni ve Kelly'nin teoremini kullandık, başka hiçbir şey kullanmadık.
