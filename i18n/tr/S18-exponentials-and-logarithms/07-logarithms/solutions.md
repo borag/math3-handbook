@@ -58,7 +58,7 @@ $x = 3^5 = 243$. $x^4 = 81$ ve $x > 0$ olduğundan $x = 3$. $x + 1 = 8$ olduğun
 :::
 
 ::: solution exr:logd-search
-$3^2 = 9 < 20 < 27 = 3^3$. Sonra $3^{2.7} \approx 19.42$ ve $3^{2.8} \approx 21.67$, bu yüzden $2.7 < x < 2.8$. Sonra $3^{2.72} \approx 19.85$ ve $3^{2.73} \approx 20.07$, bu yüzden $2.72 < x < 2.73$. Bölme işlemi $2.7268\ldots$ verir.
+$3^2 = 9 < 20 < 27 = 3^3$. Sonra $3^{2.7} \approx 19.42$ ve $3^{2.8} \approx 21.67$, bu yüzden $2.7 < x < 2.8$. Sonra $3^{2.72} \approx 19.85$ ve $3^{2.73} \approx 20.07$, bu yüzden $2.72 < x < 2.73$, yani $x = 2.72\ldots$'dir. Bölme işlemi $2.7268\ldots$ verir.
 :::
 
 ::: solution exr:logd-digits
@@ -78,11 +78,11 @@ $25 < 27 = 3^3$, bu yüzden $\log_3 25 < 3$ ve $10 > 8 = 2^3$, bu yüzden $\log_
 :::
 
 ::: solution exr:logd-irrational-log2
-$1 < 2 < 10$ olduğundan $0 < \log 2 < 1$. $\log 2 = \frac{p}{q}$ olsun; burada $p, q \ge 1$ doğal sayılardır. @prop:logd-estimate önermesine göre $10^p = 2^q$. 5 sayısı $10^p$'yi böler. Tek asal çarpanı 2 olan $2^q$'yu bölmez. Bu imkânsızdır.
+$1 < 2 < 10$ olduğundan $0 < \log 2 < 1$. $\log 2 = \frac{p}{q}$ olsun; burada $p, q \ge 1$ doğal sayılardır. @prop:logd-estimate önermesine göre $10^p = 2^q$. 5 sayısı $10^p$'yi böler. Ama $2^q$'yu bölmez, çünkü $2^q$'nun 2'den başka asal çarpanı yoktur. Bu imkânsızdır.
 :::
 
 ::: solution exr:logd-irrational-more
-$\log_2 5 = \frac{p}{q}$ ise $p \ge 1$ ve $2^p = 5^q$ olur; yani bir çift sayı bir tek sayıya eşit olur. $\log_3 2 = \frac{p}{q}$ ise $0 < \frac{p}{q} < 1$ ve $3^p = 2^q$ olur; yani bir tek sayı bir çift sayıya eşit olur. Ama $\log_4 8 = \frac{3}{2}$ bir kesirdir, çünkü $4^{3/2} = 8$.
+$\log_2 5 = \frac{p}{q}$ ise $p \ge 1$ ve $2^p = 5^q$ olur; yani bir çift sayı bir tek sayıya eşit olur. $\log_3 2 = \frac{p}{q}$ ise $0 < \frac{p}{q} < 1$ ve $3^p = 2^q$ olur; yani bir tek sayı bir çift sayıya eşit olur. Ama $\log_4 8 = \frac{3}{2}$ rasyonel bir sayıdır, çünkü $4^{3/2} = 8$.
 :::
 
 ::: solution exr:logd-slope-three
@@ -94,7 +94,7 @@ $2^x$ fonksiyonunun görüntü kümesi bütün pozitif sayılardır, bu yüzden 
 :::
 
 ::: solution exr:logd-bacteria
-$t$ dakika sonra kültür $2^{t/20}$ kat büyümüştür. $2^{t/20} = 1000$ eşitliğinden $t = 20 \log_2 1000 \approx 199.3$ bulunur. $9 < \log_2 1000 < 10$ olduğundan $180 < t < 200$.
+$t$ dakika sonra kültür $2^{t/20}$ katına çıkmıştır. $2^{t/20} = 1000$ eşitliğinden $t = 20 \log_2 1000 \approx 199.3$ bulunur. $9 < \log_2 1000 < 10$ olduğundan $180 < t < 200$.
 :::
 
 ::: hint exr:logd-first-digit

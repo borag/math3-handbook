@@ -8,7 +8,7 @@ reviewed_by: ""
 
 $4^x - 6 \cdot 2^x + 8 = 0$ denkleminde tabanları farklı iki kuvvet ve bir sabit var. Denklemi $b^s = b^t$ biçiminde yazamayız ve bir toplamda logaritma almak işe yaramaz. Ama $4^x = \left(2^2\right)^x = \left(2^x\right)^2$ olur. Yani denklem, $2^x$ sayısına göre ikinci dereceden bir denklemdir.
 
-## $u = b^x$ yerine koyması
+## $u = b^x$ değişken değiştirmesi
 
 ::: example ex:xeq-four-two
 $4^x - 6 \cdot 2^x + 8 = 0$ denklemini çözün.
@@ -34,7 +34,7 @@ Bu denklemin çözümleri, $b^x = u$ olan $x$ sayılarıdır. Burada $u$, $A u^2
 $b^{2x} = \left(b^x\right)^2$ olduğundan, bir $x$ sayısı denklemi ancak ve ancak $u = b^x$ sayısı $A u^2 + B u + C = 0$ denkleminin kökü olduğunda sağlar. $b^x$ değerleri pozitiftir, bu yüzden $u \le 0$ olan bir kök hiçbir zaman $b^x$ biçiminde olamaz. $u > 0$ olan bir kök için, @thm:expf-range gereğince $b^x = u$ olan tek bir $x$ vardır. İki farklı kök iki farklı $x$ sayısı verir, çünkü $x \mapsto b^x$ bir fonksiyondur.
 :::
 
-Demek ki denklemin en çok iki çözümü vardır: ikinci dereceden denklemin kaç pozitif kökü varsa o kadar. Aynı fikir, S15'teki $ax^4 + bx^2 + c = 0$ biçimindeki denklemleri $u = x^2$ ile çözmüştü (@def:qf-biquadratic). Orada $u$'nun negatif köklerini eledik, çünkü bir kare hiçbir zaman negatif olmaz. Burada onları eliyoruz, çünkü $b^x$ kuvveti hiçbir zaman negatif ya da sıfır olmaz.
+Demek ki denklemin en çok iki çözümü vardır: ikinci dereceden denklemin birbirinden farklı kaç pozitif kökü varsa o kadar. Aynı fikir, S15'teki $ax^4 + bx^2 + c = 0$ biçimindeki denklemleri $u = x^2$ ile çözmüştü (@def:qf-biquadratic). Orada $u$'nun negatif köklerini eledik, çünkü bir kare hiçbir zaman negatif olmaz. Burada onları eliyoruz, çünkü $b^x$ kuvveti hiçbir zaman negatif ya da sıfır olmaz.
 
 ::: example ex:xeq-reject
 $9^x - 3^x - 6 = 0$ denklemini çözün.
@@ -52,12 +52,12 @@ Eren, $4^x - 6 \cdot 2^x + 8 = 0$ denklemini çözüyor ve “çözümler 2 ile 
 
 ## Gizli biçimler
 
-Kuvvetler $b^x$ ve onun karesiyle yazılabildiği sürece yerine koyma işe yarar. $b^{2x}$, $b^{x + k} = b^k \cdot b^x$ ve $b^{-x} = \frac{1}{b^x}$ biçimlerini arayın.
+Kuvvetler $b^x$ ve onun karesiyle yazılabildiği sürece değişken değiştirme işe yarar. $b^{2x}$, $b^{x + k} = b^k \cdot b^x$ ve $b^{-x} = \frac{1}{b^x}$ biçimlerini arayın.
 
 ::: example ex:xeq-shifted
 $2^{2x + 1} - 5 \cdot 2^x + 2 = 0$ denklemini çözün.
 
-$2^{2x + 1} = 2 \cdot \left(2^x\right)^2$ olduğundan, $u = 2^x$ yerine koyması $2u^2 - 5u + 2 = (2u - 1)(u - 2) = 0$ verir. Yani $u = \frac{1}{2}$ ya da $u = 2$ olur, buradan $x = -1$ ya da $x = 1$ bulunur.
+$2^{2x + 1} = 2 \cdot \left(2^x\right)^2$ olduğundan, $u = 2^x$ değişken değiştirmesi $2u^2 - 5u + 2 = (2u - 1)(u - 2) = 0$ verir. Yani $u = \frac{1}{2}$ ya da $u = 2$ olur, buradan $x = -1$ ya da $x = 1$ bulunur.
 :::
 
 ::: example ex:xeq-reciprocal
@@ -65,7 +65,7 @@ $e^x + e^{-x} = 4$ denklemini çözün.
 
 $u = e^x$ ile $e^{-x} = \frac{1}{u}$ olur. $u + \frac{1}{u} = 4$ denklemini $u > 0$ ile çarpın: $u^2 - 4u + 1 = 0$. Kök formülü $u = 2 + \sqrt{3}$ ya da $u = 2 - \sqrt{3}$ verir. $\sqrt{3} < 2$ olduğundan ikisi de pozitiftir. Yani iki çözüm vardır: $x = \ln\left(2 + \sqrt{3}\right) \approx 1.317$ ve $x = \ln\left(2 - \sqrt{3}\right) \approx -1.317$.
 
-İki çözüm ters işaretli sayılardır, çünkü $\left(2 + \sqrt{3}\right)\left(2 - \sqrt{3}\right) = 1$. Bu bir rastlantı değildir: $x$ yerine $-x$ yazıldığında sol taraf değişmez. @fig:xeq-symmetric eğriyi gösteriyor.
+İki çözüm toplama işlemine göre birbirinin tersidir: biri $1.317\ldots$, öbürü $-1.317\ldots$'dir, çünkü $\left(2 + \sqrt{3}\right)\left(2 - \sqrt{3}\right) = 1$. Bu bir rastlantı değildir: $x$ yerine $-x$ yazıldığında sol taraf değişmez. @fig:xeq-symmetric eğriyi gösteriyor.
 :::
 
 ::: figure fig:xeq-symmetric {fig=s18-xeq-symmetric width=0.65}

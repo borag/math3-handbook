@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Limon suyu ekşidir, çünkü çok sayıda hidrojen iyonu içerir. Hidrojen iyonları, bir sıvıyı asit yapan $\mathrm{H}^+$ parçacıklarıdır. Kimyacılar bunları litre başına mol (mol/L) olarak sayar. Bu derişim için $[\mathrm{H}^+]$ yazarız. Limon suyunda $[\mathrm{H}^+]$ yaklaşık $0.005$ mol/L'dir. 25 °C'deki saf suda $10^{-7}$ mol/L, evde kullanılan çamaşır suyunda ise yaklaşık $3 \cdot 10^{-13}$ mol/L'dir. Bu değerler 10'dan fazla büyüklük mertebesini kapsar ve çoğu, çok sıfırlı küçük sayılardır. Logaritma bunları 0 ile 14 arasındaki sayılara dönüştürür.
+Limon suyu ekşidir, çünkü çok sayıda hidrojen iyonu içerir. Hidrojen iyonları, bir sıvıyı asit yapan $\mathrm{H}^+$ parçacıklarıdır. Kimyacılar bunları litre başına mol (mol/L) olarak sayar. Bu derişim için $[\mathrm{H}^+]$ yazarız. Limon suyunda $[\mathrm{H}^+]$ yaklaşık $0.005$ mol/L'dir. 25 °C'deki saf suda $10^{-7}$ mol/L, evde kullanılan çamaşır suyunda ise yaklaşık $3 \cdot 10^{-13}$ mol/L'dir. Bu değerler 10'dan fazla büyüklük mertebesini kapsar ve çoğu, çok sıfırlı küçük sayılardır. Logaritma bunları çoğunlukla 0 ile 14 arasında kalan sayılara dönüştürür.
 
 ## Tanım
 
@@ -15,16 +15,16 @@ $[\mathrm{H}^+]$, bir çözeltinin mol/L cinsinden hidrojen iyonu derişimi olsu
 $$ \mathrm{pH} = -\log [\mathrm{H}^+]. $$
 :::
 
-Eksi işareti, olağan değerleri pozitif yapar. @prop:logd-cancel gereğince tanım şuna denktir:
+Eksi işareti sayesinde sık görülen pH değerleri pozitif olur. @prop:logd-cancel gereğince tanım şuna denktir:
 $$ [\mathrm{H}^+] = 10^{-\mathrm{pH}}. $$
-Böylece saf suyun $\mathrm{pH} = -\log 10^{-7} = 7$, limon suyunun $\mathrm{pH} = -\log 0.005 \approx 2.3$ olur. $\mathrm{pH} < 7$ olan çözelti asit, $\mathrm{pH} > 7$ olan çözelti bazdır. @fig:lsc-ph-scale bazı sıvılar için yuvarlanmış değerleri gösteriyor.
+Böylece saf suyun $\mathrm{pH} = -\log 10^{-7} = 7$, limon suyunun $\mathrm{pH} = -\log 0.005 \approx 2.3$ olur. 25 °C'de $\mathrm{pH} < 7$ olan çözelti asidik, $\mathrm{pH} > 7$ olan çözelti baziktir. @fig:lsc-ph-scale bazı sıvılar için yuvarlanmış değerleri gösteriyor.
 
 ::: figure fig:lsc-ph-scale {fig=s18-lsc-ph-scale width=1}
-Yuvarlanmış değerlerle pH ölçeği. Her ikinci işaretin altında mol/L cinsinden $[\mathrm{H}^+] = 10^{-\mathrm{pH}}$ derişimi var. Asitler 7'nin solunda, bazlar sağındadır.
+Yuvarlanmış değerlerle pH ölçeği. Her ikinci işaretin altında mol/L cinsinden $[\mathrm{H}^+] = 10^{-\mathrm{pH}}$ derişimi var. Asidik çözeltiler 7'nin solunda, bazik çözeltiler sağındadır.
 :::
 
-::: proposition prop:lsc-ph-step (Bir adım 10 çarpanıdır)
-Bir çözeltinin pH'ı $d$ kadar düşerse $[\mathrm{H}^+]$, $10^d$ ile çarpılır. Özellikle pH'ı 3 olan çözeltinin litresinde, pH'ı 4 olan çözeltiye göre 10 kat, pH'ı 5 olan çözeltiye göre 100 kat fazla hidrojen iyonu vardır.
+::: proposition prop:lsc-ph-step (pH 1 azalınca derişim 10 katına çıkar)
+Bir çözeltinin pH'ı $d$ kadar düşerse $[\mathrm{H}^+]$, $10^d$ ile çarpılır. Özellikle pH'ı 3 olan çözeltinin litresindeki hidrojen iyonu sayısı, pH'ı 4 olan çözeltidekinin 10 katı, pH'ı 5 olan çözeltidekinin 100 katıdır.
 :::
 
 ::: proof
@@ -60,16 +60,16 @@ $$ [\mathrm{H}^+] = \frac{c}{2} + \sqrt{\frac{c^2}{4} + 10^{-14}} $$
 @fig:lsc-ph-dilute sonucu gösteriyor: pH yaklaşık 6'ya kadar 1'er adımla artar, sonra 7'ye doğru kıvrılır.
 
 ::: figure fig:lsc-ph-dilute {fig=s18-lsc-ph-dilute width=0.85}
-0.1 mol/L'lik hidroklorik asidin 10 çarpanıyla $k$ kez seyreltilmesinden sonraki pH'ı. Noktalı doğru $1 + k$ doğrusudur. Noktalar $k = 5$'e kadar onu izler, sonra $\mathrm{pH} = 7$ kesikli doğrusunun altında kalır.
+0.1 mol/L'lik hidroklorik asidin 10 çarpanıyla $k$ kez seyreltilmesinden sonraki pH'ı. Noktalı doğru $1 + k$ doğrusudur. Noktalar $k = 5$'e kadar onu izler, sonra $\mathrm{pH} = 7$ kesikli doğrusunun altında kalır: 6.98, 6.998, ... değerleri 7'ye çok yakın ama 7'den küçüktür.
 :::
 
 ::: pitfall pit:lsc-ph-mean
-Bir öğrenci pH'ı 2 olan bir sıvının 1 litresiyle pH'ı 4 olan bir sıvının 1 litresini karıştırır. İkisi de asittir. Öğrenci karışımın pH'ının 3 olduğunu söyler. Oysa pH değerleri değil, iyonlar toplanır. 2 litrede $0.01 + 0.0001 = 0.0101$ mol hidrojen iyonu vardır, bu yüzden $[\mathrm{H}^+] \approx 0.00505$ mol/L ve $\mathrm{pH} \approx 2.3$ olur. Daha güçlü asit hemen hemen her şeyi belirler, tıpkı @sec:lsc-decibels kısmında daha gürültülü kaynağın yaptığı gibi.
+Bir öğrenci pH'ı 2 olan bir sıvının 1 litresiyle pH'ı 4 olan bir sıvının 1 litresini karıştırır. İkisi de asittir. Öğrenci karışımın pH'ının 3 olduğunu söyler. Oysa pH değerleri değil, iyonlar toplanır. 2 litrede $0.01 + 0.0001 = 0.0101$ mol hidrojen iyonu vardır, bu yüzden $[\mathrm{H}^+] \approx 0.00505$ mol/L ve $\mathrm{pH} \approx 2.3$ olur. Daha güçlü asit hemen hemen her şeyi belirler, tıpkı @sec:lsc-decibels kısmında sesi daha yüksek olan kaynağın yaptığı gibi.
 :::
 
 ::: check chk:lsc-ph
 1. $[\mathrm{H}^+] = 10^{-4}$ ve $[\mathrm{H}^+] = 3 \cdot 10^{-9}$ mol/L için pH'ı bulun.
 2. pH'ı 6.5 olan bir çözelti için $[\mathrm{H}^+]$ değerini bulun.
 3. Sirkenin pH'ı 2.4, sütün pH'ı 6.6'dır. Hidrojen iyonu derişimlerini karşılaştırın.
-4. Bir temizlik maddesinin pOH'ı 3'tür. pH'ı kaçtır? Asit midir, baz mıdır?
+4. Bir temizlik maddesinin pOH'ı 3'tür. pH'ı kaçtır? Asidik midir, bazik midir?
 :::

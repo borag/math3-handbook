@@ -49,7 +49,7 @@ Bir nicelik sabit bir çarpanla büyüyor. 2 adım sonra 18, 5 adım sonra 486 o
 :::
 
 ::: exercise exr:dbl-offers {level=2}
-İki iş, ilk yıl ayda 2000 madenî para ödüyor. A işi her yıl aylık ücrete 100 madenî para ekliyor. B işi her yıl $\%4$ ekliyor. Her iş için $n + 1$. yıldaki aylık ücreti yazın. B işi hangi yılda ilk kez daha fazla ödüyor? Hesap makinesi kullanın.
+İki iş, ilk yıl ayda 40 000 lira ödüyor. A işi her yıl aylık ücrete 2000 lira ekliyor. B işi her yıl $\%4$ ekliyor. Her iş için $n + 1$. yıldaki aylık ücreti yazın. B işi hangi yılda ilk kez daha fazla ödüyor? Hesap makinesi kullanın.
 :::
 
 ::: exercise exr:dbl-up-down {level=2}
@@ -79,11 +79,11 @@ Hanoi kuleleri bulmacasında üç çubuk ve farklı büyüklükte $n$ disk vard�
 :::
 
 ::: exercise exr:dbl-equality {level=3}
-Hangi $r \ge -1$ sayıları ve $n \ge 0$ doğal sayıları için Bernoulli eşitsizliği bir eşitliktir, yani $(1 + r)^n = 1 + nr$ olur? Cevabınızı ispatlayın.
+Hangi $r \ge -1$ sayıları ve $n \ge 0$ doğal sayıları için Bernoulli eşitsizliği bir eşitliktir, yani $(1 + r)^n = 1 + nr$ olur? ($n = 0$ ise $r \ne -1$ olsun.) Cevabınızı ispatlayın.
 :::
 
 ::: exercise exr:dbl-slow-factor {level=3}
-@prop:dbl-wins önermesini kullanarak $1.01^n > 1000n$ olacak biçimde bir $n$ doğal sayısı verin. Bir bilgisayar, böyle ilk $n$'nin 1424 olduğunu bulur. Sizin $n$ sayınız neden bundan çok daha büyük?
+@prop:dbl-wins önermesini kullanarak $1.01^n > 1000n$ olacak biçimde pozitif bir $n$ doğal sayısı verin. Bir bilgisayar, $n \ge 1$ için böyle ilk $n$'nin 1424 olduğunu bulur. Sizin $n$ sayınız neden bundan çok daha büyük?
 :::
 
 ::: exercise exr:dbl-squaring {level=3 source=biruni1879}
@@ -98,7 +98,7 @@ Yaklaşık 1000 yılında el-Biruni, satranç tahtasındaki pirinci kare alarak 
 
 ## Konuşalım
 
-1. Haberler, bir şey hızlı büyüdüğünde sık sık onun “üstel büyüdüğünü” söyler. Hızlı büyüme, üstel büyüme ile aynı şey midir? Hızlı büyüyen ama sabit bir çarpanla büyümeyen bir nicelik ve sabit bir çarpanla büyüyen ama başta yavaş kalan bir nicelik bulun.
+1. Haberlerde, bir şey hızlı büyüdüğünde sık sık onun “katlanarak arttığı” söylenir. Hızlı büyüme, üstel büyüme ile aynı şey midir? Hızlı büyüyen ama sabit bir çarpanla büyümeyen bir nicelik ve sabit bir çarpanla büyüyen ama başta yavaş kalan bir nicelik bulun.
 2. Nilüferler bir gölü kaplıyor. Alanları her gün iki katına çıkıyor ve 30. günde gölün tamamını kaplıyorlar. Gölün yarısını hangi gün kaplamışlardı? Dörtte birini? Bu hikâye insanları neden şaşırtır?
 3. Proje: bir kâğıdı elinizden geldiğince çok katlayın ve her katlamadan sonra kalınlığı cetvelle ölçün. Sayılarınızı $0.1 \cdot 2^n$ mm ile karşılaştırın. Katlama neden durur?
-4. Hayatınızda sabit bir çarpanla azalan bir nicelik bulun: bir fincan çayın sıcaklığı, bir telefonun şarjı, ikinci el bir arabanın fiyatı. Kuralı verilerle nasıl kontrol edersiniz?
+4. Hayatınızda yaklaşık olarak sabit bir çarpanla azalan bir nicelik bulun: bir fincan çayın sıcaklığı ile oda sıcaklığı arasındaki fark, zıplayan bir topun ulaştığı yükseklik, ikinci el bir arabanın fiyatı. Kuralı verilerle nasıl kontrol edersiniz?

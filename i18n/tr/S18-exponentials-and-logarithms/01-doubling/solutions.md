@@ -12,7 +12,7 @@ reviewed_by: ""
 1. 10\. karede $2^9 = 512$ pirinç tanesi vardır. 1. kareden 10. kareye kadar toplam $2^{10} - 1 = 1023$ tane vardır.
 2. $1024 = 2^{10}$ olduğu için toplam $1 + 2 + \dots + 2^{10} = 2^{11} - 1 = 2047$ olur.
 3. $2^{30} = \left(2^{10}\right)^3 \approx 10^9$. $1024 > 1000$ olduğu için gerçek değer olan $1\,073\,741\,824$ daha büyüktür.
-4. $n$ gün sonra $2^n - 1$ madenî parası olur. $2^9 - 1 = 511$ ve $2^{10} - 1 = 1023$ olduğu için toplam 1000'i ilk kez 10. günde aşar.
+4. $n$ gün sonra $2^n - 1$ lirası olur. $2^9 - 1 = 511$ ve $2^{10} - 1 = 1023$ olduğu için para ilk kez 10. günde 1000 lirayı geçer.
 :::
 
 ::: answer chk:dbl-growth-factor
@@ -23,10 +23,10 @@ reviewed_by: ""
 :::
 
 ::: answer chk:dbl-halving
-1. Azalma çarpanı $0.85$'tir, bu yüzden değer $12\,000 \cdot 0.85^n$ olur.
+1. Azalma çarpanı $0.85$'tir, bu yüzden değer $1\,200\,000 \cdot 0.85^n$ lira olur.
 2. Oranlar $\frac{54}{81} = \frac{36}{54} = \frac{24}{36} = \frac23$'tür. Yani $Q_n = 81 \cdot \left(\frac23\right)^n$.
-3. $2^n > 1000$ olmalıdır. $2^9 = 512$ ve $2^{10} = 1024$ olduğu için on yarılama gerekir.
-4. $0.5$ çarpanı $2$ çarpanıyla geri alınır, bu da $\%100$'lük bir artıştır.
+3. $2^n > 1000$ olmalıdır. $2^9 = 512$ ve $2^{10} = 1024$ olduğu için on yarılanma gerekir.
+4. $0.5$ ile çarpmanın ters işlemi $2$ ile çarpmaktır; bu da $\%100$'lük bir artıştır.
 :::
 
 ::: answer chk:dbl-linear
@@ -40,7 +40,7 @@ reviewed_by: ""
 1. $640 \cdot 2^{-4} = 40$.
 2. $\left(\frac13\right)^{-2} = 9$ ve $3^{-2} = \frac19$.
 3. $1.02^{12} \approx 1.268$.
-4. İki saat, 30 dakikalık 4 adımdır, bu yüzden çarpan $3^4 = 81$'dir. 15 dakika için $c^2 = 3$ olmalıdır, yani $c = \sqrt3 \approx 1.732$.
+4. İki saat, 30 dakikalık 4 adımdır, bu yüzden çarpan $3^4 = 81$'dir. 15 dakika için $c^2 = 3$ olmalıdır; çarpan pozitif olduğundan $c = \sqrt3 \approx 1.732$.
 :::
 
 ## Alıştırmalar
@@ -82,7 +82,7 @@ $ab^2 = 18$ ve $ab^5 = 486$. Taraf tarafa bölünce $b^3 = 27$ olur, yani $b = 3
 :::
 
 ::: solution exr:dbl-offers
-$n + 1$. yılda A işi $2000 + 100n$, B işi $2000 \cdot 1.04^n$ öder. $n = 11$ için: $3100$ ve yaklaşık $3079$. $n = 12$ için: $3200$ ve yaklaşık $3202$. B işi ilk kez 13. yılda daha çok öder.
+$n + 1$. yılda A işi $40\,000 + 2000n$, B işi $40\,000 \cdot 1.04^n$ lira öder. $n = 11$ için: $62\,000$ ve yaklaşık $61\,578$. $n = 12$ için: $64\,000$ ve yaklaşık $64\,041$. B işi ilk kez 13. yılda daha çok öder.
 :::
 
 ::: solution exr:dbl-up-down
@@ -116,7 +116,7 @@ En büyük diski serbest bırakmak için öbür $n$ diskin hepsi başka bir çub
 :::
 
 ::: hint exr:dbl-slow-factor
-$b = 1.01$, $c = 0$ ve $d = 1000$ alın. İspat $r^3, r^4, \dots$ içeren terimleri atar ve $r = 0.01$ için bunlar yalnızca $n$ büyük olduğunda önem kazanır.
+$b = 1.01$, $c = 0$ ve $d = 1000$ alın. İspat $r^3, r^4, \dots$ içeren terimleri atar. $n$ büyüdüğünde ise asıl büyüklük bunlardan gelir: $n = 1424$ için $1 + nr + \frac{n(n - 1)}{2} r^2 \approx 117$ iken $1.01^n \approx 1\,424\,414$'tür.
 :::
 
 ::: hint exr:dbl-squaring

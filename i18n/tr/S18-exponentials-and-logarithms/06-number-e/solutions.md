@@ -17,13 +17,13 @@ reviewed_by: ""
 
 ::: answer chk:enum-limit
 1. $b_4 = \frac{3125}{1024} \approx 3.052$. Demek ki $e < 3.052$ olur.
-2. $2.594 < e < 2.853$, genişliği $0.259$ olan bir aralık.
+2. $2.594 < e < 2.853$, uzunluğu $0.259$ olan bir aralık.
 3. $a_{1000} \approx 2.7169$ ve $e > a_{1000} > 2.7$.
 4. $n \ge 30\,000$ için $\frac3n \le 0.0001$ olur. Demek ki $n = 30\,000$ işe yarar.
 :::
 
 ::: answer chk:enum-continuous
-1. $2000 e^{0.12} \approx 2254.99$.
+1. $2000 e^{0.12} \approx 2254.99$ lira.
 2. Bir yılın çarpanı $e^{0.1} \approx 1.105\,17$'dir, bu yüzden oran yaklaşık $\%10.517$'dir.
 3. $\frac{0.5}{n} = \frac{1}{2n} = \frac1m$ ve $n = \frac{m}{2}$, bu yüzden tutar $a_m^{0.5}$ olur.
 4. Aylık: $1.005^{12} \approx 1.061\,68$. Sürekli: $e^{0.059} \approx 1.060\,78$. $\%6$'lık teklif daha çok verir.
@@ -50,11 +50,11 @@ $a_5 \approx 2.488$, $b_5 \approx 2.986$, $a_6 \approx 2.522$ ve $b_6 \approx 2.
 :::
 
 ::: solution exr:enum-daily
-$\left(1 + \frac{1}{365}\right)^{365} \approx 2.714\,57$, yani $e$'den yaklaşık $0.0037$ azdır.
+$\left(1 + \frac{1}{365}\right)^{365} \approx 2.714\,57$ lira, yani $e$'den yaklaşık $0.0037$ azdır.
 :::
 
 ::: solution exr:enum-three-banks
-Üç aylık: $2500 \cdot 1.02^{12} \approx 3170.60$. Aylık: $2500 \left(1 + \frac{0.08}{12}\right)^{36} \approx 3175.59$. Sürekli: $2500 e^{0.24} \approx 3178.12$.
+Üç aylık: $2500 \cdot 1.02^{12} \approx 3170.60$ lira. Aylık: $2500 \left(1 + \frac{0.08}{12}\right)^{36} \approx 3175.59$ lira. Sürekli: $2500 e^{0.24} \approx 3178.12$ lira.
 :::
 
 ::: solution exr:enum-powers
@@ -66,7 +66,7 @@ $7! = 5040$ ve $s_7 \approx 2.718\,254$. $\frac{1}{5040 \cdot 7} \approx 0.000\,
 :::
 
 ::: solution exr:enum-present
-$5000 e^{-0.18} \approx 4176.35$.
+$5000 e^{-0.18} \approx 4176.35$ lira.
 :::
 
 ::: solution exr:enum-offers

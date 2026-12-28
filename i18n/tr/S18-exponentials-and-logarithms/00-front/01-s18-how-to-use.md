@@ -10,7 +10,7 @@ Bir kâğıdı ikiye katlayın: kalınlığı iki kat olur. Bir kez daha katlay�
 
 ## İki soru
 
-Kitap iki soruyu cevaplar ve her soru ötekini geri alır. İlk soru şudur: $2^x$ nedir? $x$ bir doğal sayı olduğunda cevabı S15'ten biliyorsunuz. Burada $2^{1/2}$, $2^{-0.7}$ ve $2^{\sqrt{2}}$ ifadelerine bir anlam veriyoruz. Böylece $y = 2^x$ bütün gerçek sayılar üzerinde bir fonksiyon olur. İkinci soru geriye gider: 10, 2'nin kaçıncı kuvvetidir? Cevap bir logaritmadır ve $\log_2 10$ diye yazılır. @fig:s18-front-curves iki fonksiyonu gösteriyor.
+Kitap, birbirinin tersi olan iki soruyu cevaplar. İlk soru şudur: $2^x$ nedir? $x$ bir doğal sayı olduğunda cevabı S15'ten biliyorsunuz. Burada $2^{1/2}$, $2^{-0.7}$ ve $2^{\sqrt{2}}$ ifadelerine bir anlam veriyoruz. Böylece $y = 2^x$ bütün gerçek sayılar üzerinde bir fonksiyon olur. İkinci soru geriye gider: 10, 2'nin kaçıncı kuvvetidir? Cevap bir logaritmadır ve $\log_2 10$ diye yazılır. @fig:s18-front-curves iki fonksiyonu gösteriyor.
 
 ::: figure fig:s18-front-curves {fig=s18-front-curves width=0.95}
 Kitabın iki sorusu. (a) $y = 2^x$ grafiği. Sağa doğru 1 birimlik bir adım yüksekliği iki katına çıkarır. (b) $y = \log_2 x$ grafiği, $y = 2^x$ grafiğinin $y = x$ doğrusuna göre yansımasıdır. $(10, \log_2 10)$ noktası “10, 2'nin kaçıncı kuvvetidir?” sorusunu cevaplar.
@@ -23,7 +23,7 @@ On bir bölüm dört grup oluşturur. Her bölüm kendinden öncekileri kulland�
 1. Kuvvetler. Bölüm 1 ikiye katlar ve yarıya böler, toplayarak büyümeyi çarparak büyümeyle karşılaştırır. Bölüm 2 kökleri ve kesirli üsleri tanımlar. Bölüm 3 ise herhangi bir gerçek sayı üssü olan kuvvetleri tanımlar.
 2. Büyüme. Bölüm 4, $y = a \cdot b^x$ üstel fonksiyonlarının grafiğini çizer. Bölüm 5 bunları faiz kazanan para için kullanır. Bölüm 6 ise faiz giderek daha sık eklendiğinde ortaya çıkan $e$ sayısını bulur.
 3. Logaritmalar. Bölüm 7 logaritmayı tanımlar, Bölüm 8 logaritmanın özelliklerini ispatlar, Bölüm 9 ise bu özellikleri $3 \cdot 2^x = 50$ gibi denklemleri çözmek için kullanır.
-4. Uygulamalar. Bölüm 10 ikiye katlanma sürelerini ve yarı ömürleri bulur. Bölüm 11, çarpılarak artan ölçekleri ele alır: desibel, pH ve depremlerin büyüklükleri.
+4. Uygulamalar. Bölüm 10 ikiye katlanma sürelerini ve yarı ömürleri bulur. Bölüm 11, logaritmik ölçekleri ele alır: desibel, pH ve depremlerin büyüklükleri.
 
 ## Bir bölüm nasıl ilerler
 
@@ -33,11 +33,11 @@ Alıştırmalar yıldızlıdır. Bir yıldız ★ rutin bir alıştırmayı, iki
 
 ## İspatlar
 
-Bu kitaptaki her önerme bir ispatla birlikte gelir. Kitaptaki bazı kurallar “logaritma bir çarpımı toplama çevirir” gibi, hile gibi görünür. İspatlar bunların hile olmadığını gösterir: her biri S15'teki bir üs kuralının yeni bir biçimde okunmasıdır. Bir alıştırmayı çözerken gerekçelerinizi de yazın.
+Bu kitaptaki önermelerin ispatları da verilir; ispatsız kabul ettiğimiz birkaç sonucu açıkça söyleriz. Kitaptaki bazı kurallar, örneğin “logaritma bir çarpımı toplama çevirir” kuralı, sihir gibi görünebilir. İspatlar bunların hile olmadığını gösterir: her biri S15'teki bir üs kuralının yeni bir biçimde okunmasıdır. Bir alıştırmayı çözerken gerekçelerinizi de yazın.
 
 ## Hesap makinesi
 
-$x^y$, $\log$ ve $\ln$ tuşları olan bir hesap makinesine ihtiyacınız var. Onu cevaplarınızı kontrol etmek ve gerçek verilerle hesap yapmak için kullanın. Bir gerekçenin yerine kullanmayın. Bu kitaptaki çoğu cevap $\log_2 10 = 1 + \log_2 5$ gibi kesin değerdir. Hesap makinesi ise yalnızca $3.3219$ gibi bir ondalık gösterim verir.
+$x^y$, $\log$ ve $\ln$ tuşları olan bir hesap makinesine ihtiyacınız var. Onu cevaplarınızı kontrol etmek ve gerçek verilerle hesap yapmak için kullanın. Bir gerekçenin yerine kullanmayın. Bu kitaptaki çoğu cevap $\log_2 10 = 1 + \log_2 5$ gibi tam değerdir. Hesap makinesi ise yalnızca $3.3219$ gibi bir ondalık gösterim verir.
 
 ## Başlamadan önce
 

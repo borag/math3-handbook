@@ -14,7 +14,7 @@ Bilinmeyen $x$'in bir logaritmanın argümanında ya da tabanında bulunduğu de
 
 ## Tek logaritma: kuvvete dönün
 
-Logaritmanın tanımı temel adımı verir. $b > 0$ ve $b \ne 1$ ise her $c$ sayısı için şu eşdeğerlik vardır:
+Logaritmanın tanımı temel adımı verir. $b > 0$ ve $b \ne 1$ ise her $c$ sayısı için şu eşdeğerlik geçerlidir:
 $$ \log_b y = c \iff y = b^c. $$
 Sağ taraf kendiliğinden pozitiftir, bu yüzden $y > 0$ koşulunu zaten içerir.
 
@@ -39,7 +39,7 @@ $\log_2 x + \log_2 (x - 2) = 3$ denklemini çözün.
 
 Tanım kümesi: logaritmalar için $x > 0$ ve $x - 2 > 0$ gerekir, yani $x > 2$.
 
-Bu tanım kümesinde çarpım özelliği $\log_2 \left(x(x - 2)\right) = 3$ verir, yani $x(x - 2) = 8$, ya da $x^2 - 2x - 8 = (x - 4)(x + 2) = 0$. Kökler $x = 4$ ve $x = -2$'dir.
+Bu tanım kümesinde çarpım özelliği $\log_2 \left(x(x - 2)\right) = 3$ verir, yani $x(x - 2) = 8$, başka bir deyişle $x^2 - 2x - 8 = (x - 4)(x + 2) = 0$. Kökler $x = 4$ ve $x = -2$'dir.
 
 Tanım kümesiyle karşılaştırın: $4 > 2$ ama $-2$ tanım kümesinde değil. Demek ki tek çözüm $x = 4$'tür. Kontrol edin: $\log_2 4 + \log_2 2 = 2 + 1 = 3$.
 :::
@@ -60,10 +60,10 @@ $x$'e bağlı ifadelerin logaritmalarını içeren bir denklemi çözmek için:
 :::
 
 ::: proof
-Adım 1'deki tanım kümesinde logaritmanın özellikleri doğrudur ve $\log_b y = c \iff y = b^c$ doğrudur. Bu yüzden tanım kümesindeki $x$ için Adım 2 ve 3'teki denklemler ilk denkleme denktir. Tanım kümesinin dışındaki bir kök çözüm değildir, çünkü ilk denklem orada tanımlı değildir.
+Tanım kümesinde ilk denklemdeki bütün argümanlar pozitiftir. Bu yüzden ayrı ayrı yazılmış logaritmaları özelliklerle birleştirebiliriz ve $\log_b y = c \iff y = b^c$ eşdeğerliğini kullanabiliriz. Demek ki tanım kümesindeki $x$ için 2 ve 3. adımlardaki denklemler ilk denkleme denktir. Tanım kümesinin dışındaki bir kök çözüm değildir, çünkü ilk denklem orada tanımlı değildir.
 :::
 
-Adım 4'teki kontrol çözümün bir parçasıdır, fazladan bir iş değildir. Onu atlarsak cevap yanlış olabilir.
+4. adımdaki kontrol çözümün bir parçasıdır, fazladan bir iş değildir. Onu atlarsak cevap yanlış olabilir.
 
 ::: example ex:xeq-natural-log
 $\ln (x + 1) - \ln x = 1$ denklemini çözün.
@@ -77,11 +77,11 @@ $\log (2x + 3) = \log (x^2)$ denklemini çözün.
 Tanım kümesi: $2x + 3 > 0$ ve $x^2 > 0$, yani $x > -\frac{3}{2}$ ve $x \ne 0$. Logaritma birebir olduğu için $2x + 3 = x^2$ olur, yani $x^2 - 2x - 3 = (x - 3)(x + 1) = 0$. Hem $x = 3$ hem $x = -1$ tanım kümesindedir, bu yüzden ikisi de çözümdür. $x = -1$'i kontrol edin: iki tarafta da $\log 1 = 0$.
 :::
 
-@ex:xeq-equal-logs negatif bir kökün her zaman yanlış olmadığını gösterir. Ölçüt kökün işareti değil, tanım kümesidir.
+@ex:xeq-equal-logs negatif bir kökün her zaman yanlış olmadığını gösterir. Ölçüt kökün işareti değil, tanım kümesidir. Bu örnekte $\log (x^2)$ yerine $2 \log x$ yazmayın: $2 \log x$ yalnızca $x > 0$ için tanımlıdır, bu yüzden $x = -1$ çözümü kaybolur. Her $x \ne 0$ için $\log (x^2) = 2 \log |x|$ olur.
 
 ## $\log x$ cinsinden ikinci dereceden denklem
 
-@sec:xeq-quadratic kısmındaki yerine koyma, logaritmalarla da işe yarar. Burada $u$'nun her gerçek değerine izin verilir, çünkü $\log x$ her gerçek değeri alır.
+@sec:xeq-quadratic kısmındaki değişken değiştirme, logaritmalarla da işe yarar. Burada $u$'nun her gerçek değerine izin verilir, çünkü $\log x$ her gerçek değeri alır.
 
 ::: example ex:xeq-log-quadratic
 $\left(\log x\right)^2 - 3 \log x + 2 = 0$ denklemini çözün.

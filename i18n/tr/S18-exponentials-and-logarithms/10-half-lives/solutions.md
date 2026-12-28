@@ -23,10 +23,10 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hlf-rule-of-70
-1. Kural: 35, 10 ve 5 yıl. Kesin değerler: 35.0, 10.24 ve 5.29 yıl.
+1. Kural: 35, 10 ve 5 yıl. Formülle bulunan değerler yaklaşık 35.0, 10.24 ve 5.29 yıldır.
 2. Yaklaşık $\frac{70}{1.2} \approx 58$ yıl.
-3. Kural: $\%7$. Kesin değer: yüzde $2^{0.1} - 1 \approx 7.18$.
-4. $1.98 < T < 2.67$. Kesin değer 2.31'dir.
+3. Kural: $\%7$. Formülle bulunan değer: $100 \cdot \left(2^{0.1} - 1\right) \approx 7.18$, yani yaklaşık $\%7.18$.
+4. $1.98 < T < 2.67$. Formülle bulunan değer yaklaşık 2.31'dir.
 :::
 
 ::: answer chk:hlf-dating
@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hlf-semi-log
-1. $\log 3 \approx 0.477$ ve $\log 30 \approx 1.477$ adım.
+1. $\log 3 \approx 0.477$ ve $\log 30 \approx 1.477$ birim.
 2. 5 birimde 16 çarpanı 4 ikiye katlanmadır, bu yüzden $T = 1.25$ ve $Q(t) = 40 \cdot 2^{t/1.25}$.
 3. $Q(t) = 1000 \cdot 10^{-0.15t} \approx 1000 \cdot 0.708^t$ ve $H = \frac{0.301}{0.15} \approx 2.0$.
 4. Küçük $t$ için grafik $\log 101$ civarında neredeyse yataydır, büyük $t$ için $t \log 2$ doğrusuna yaklaşır.
@@ -58,7 +58,7 @@ $T = \frac{\log 2}{\log 1.26} \approx 3.00$, bu yüzden $Q(t) \approx 5 \cdot 2^
 :::
 
 ::: solution exr:hlf-mental
-Kural: 70, 20, 10 ve 2 yıl. Kesin değerler: 69.66, 20.15, 10.24 ve 2.31 yıl. $\%35$'te hata $\%13$'tür.
+Kural: 70, 20, 10 ve 2 yıl. Formülle bulunan değerler yaklaşık 69.66, 20.15, 10.24 ve 2.31 yıldır. $\%35$'te hata $\%13$'tür.
 :::
 
 ::: solution exr:hlf-carbon-quick
@@ -87,7 +87,7 @@ Tümevarım: $A_1 = D$ ve $A_{n+1} = q A_n + D = D(1 + q + \cdots + q^n)$. $S = 
 :::
 
 ::: solution exr:hlf-continuous
-$e^{0.02T} = 2$ eşitliği $T = \frac{\ln 2}{0.02} \approx 34.66$ yıl verir. 70 kuralı 35 yıl verir, 69.3 kuralı ise kesin sonuç verir.
+$e^{0.02T} = 2$ eşitliği $T = \frac{\ln 2}{0.02} \approx 34.66$ yıl verir. 70 kuralı 35 yıl, 69.3 kuralı 34.65 yıl verir; ikisi de tam değer değildir, ama ikincisi çok daha yakındır.
 :::
 
 ::: solution exr:hlf-cloth
@@ -107,9 +107,9 @@ $L = \frac{100 \ln 2}{p}$ alın ve $\frac{72 - 69.31}{p} < 0.693$ olduğunda $L 
 :::
 
 ::: hint exr:hlf-uranium
-$t$ milyon yıl geriye gitmek her miktarı $2^{t/H}$ ile çarpar. Bu yüzden oran $2^{t/704 - t/4470}$ ile çarpılır. $2^{t/704 - t/4470} = \frac{3}{0.72}$ denklemini çözün. Cevap yaklaşık 1700 milyon yıl öncesidir.
+$t$ milyon yıl geriye gitmek her miktarı $2^{t/H}$ ile çarpar. Bu yüzden oran $2^{t/704 - t/4470}$ ile çarpılır. $2^{t/704 - t/4470} = \frac{3}{0.72}$ denklemini çözün. Cevap yaklaşık 1700 milyon (1.7 milyar) yıl öncesidir.
 :::
 
 ::: hint exr:hlf-not-converse
-$n \le t < n + 1$ ise $n + 1 \le t + 1 < n + 2$ olur. Üstel bir model artandır, ama $Q$ her saat boyunca sabittir. Teorem, bir modelin ikiye katlanma süresi olduğunu söyler. İkiye katlanma süresi olan her fonksiyonun bir model olduğunu söylemez.
+$n \le t < n + 1$ ise $n + 1 \le t + 1 < n + 2$ olur. $Q$ her saat boyunca sabittir. $b > 1$ olan üstel bir model ise artandır, $0 < b < 1$ ise azalandır; hiçbir aralıkta sabit kalmaz. Teorem, bir modelin ikiye katlanma süresi olduğunu söyler. İkiye katlanma süresi olan her fonksiyonun bir model olduğunu söylemez.
 :::

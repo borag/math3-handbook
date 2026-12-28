@@ -26,7 +26,7 @@ reviewed_by: ""
 1. $u^2 - 3u + 2 = 0$ denkleminden $u = 1$ ya da $u = 2$ bulunur, bu yüzden $x = 0$ ya da $x = 1$.
 2. $u = 5^x$ için $(u + 2)(u - 1) = 0$. Yalnızca $u = 1$ pozitiftir, bu yüzden $x = 0$.
 3. $u = 3^x$ ile: $u + \frac{9}{u} = 10$, bu yüzden $u^2 - 10u + 9 = 0$ ve $u = 1$ ya da $u = 9$. Yani $x = 0$ ya da $x = 2$.
-4. $u = 2^x$ ile: $u^2 - u = k$. $k \ge 0$ için tek bir pozitif kök vardır. $-\frac{1}{4} < k < 0$ için iki tane vardır. $k = -\frac{1}{4}$ için $u = \frac{1}{2}$ kökü çift katlıdır. Yani cevap $k \ge 0$ ya da $k = -\frac{1}{4}$.
+4. $u = 2^x$ ile: $u^2 - u = k$. $k \ge 0$ için tek bir pozitif kök vardır. $-\frac{1}{4} < k < 0$ için iki tane vardır. $k = -\frac{1}{4}$ için $u = \frac{1}{2}$ iki katlı köktür. Yani cevap $k \ge 0$ ya da $k = -\frac{1}{4}$.
 :::
 
 ::: answer chk:xeq-log-equations
@@ -90,7 +90,7 @@ Ayşe tanım kümesini kontrol etmedi. Logaritmalar için $x > 1$ gerekir, bu y�
 :::
 
 ::: solution exr:xeq-overtake
-$1000 \cdot 1.06^t > 1500 \cdot 1.04^t$ eşitsizliği gerekir, bu yüzden $\left(\frac{1.06}{1.04}\right)^t > 1.5$. Taban 1'den büyüktür, bu yüzden $t > \frac{\log 1.5}{\log \frac{1.06}{1.04}} \approx 21.29$. 22 yıl sonra A'daki para B'dekinden fazladır: yaklaşık 3604'e karşı 3555.
+$1000 \cdot 1.06^t > 1500 \cdot 1.04^t$ eşitsizliği gerekir, bu yüzden $\left(\frac{1.06}{1.04}\right)^t > 1.5$. Taban 1'den büyüktür, bu yüzden $t > \frac{\log 1.5}{\log \frac{1.06}{1.04}} \approx 21.29$. 22 yıl sonra A'daki para B'dekinden fazladır: yaklaşık 3604 liraya karşı 3555 lira.
 :::
 
 ::: solution exr:xeq-rule-70

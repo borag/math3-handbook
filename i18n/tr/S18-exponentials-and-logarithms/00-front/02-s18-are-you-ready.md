@@ -15,9 +15,9 @@ Bu kitap S15'teki üsleri ve karekökleri, S17'deki fonksiyonları ve ters fonks
 3. $0.00042$ ve $3\,500\,000$ sayılarını bilimsel gösterimle yazın.
 4. $\sqrt{72}$ ve $\sqrt{3} \cdot \sqrt{12}$ ifadelerini sadeleştirin.
 5. $x^2 = 20$ denklemini çözün.
-6. 80 olan bir fiyat $\%15$ artıyor. Yeni fiyat nedir? Eski fiyatı hangi sayıyla çarparsanız yeni fiyatı bulursunuz?
+6. Fiyatı 80 lira olan bir ürüne $\%15$ zam yapılıyor. Yeni fiyat nedir? Eski fiyatı hangi sayıyla çarparsanız yeni fiyatı bulursunuz?
 7. Bir fiyat $\%20$ azalıyor, sonra $\%20$ artıyor. Son fiyat ilk fiyata eşit midir? Açıklayın.
-8. 1000 tutarındaki bir para yılda $\%5$ faiz kazanıyor ve faiz her yılın sonunda paraya ekleniyor. 2 yıl sonra ne kadar para olur?
+8. 1000 lira yıllık $\%5$ faiz getiriyor ve faiz her yılın sonunda paraya ekleniyor. 2 yıl sonra kaç lira olur?
 9. $f(x) = 3x - 2$ olsun. $f(4)$ değerini bulun ve $f(x) = 10$ olacak şekilde $x$ sayısını bulun.
 10. $f(x) = 3x - 2$ fonksiyonunun tersini bulun ve cevabınızı kontrol edin.
 11. Tanım kümesi bütün gerçek sayılar olan $f(x) = x^2$ fonksiyonu birebir midir? Nedenini söyleyin.
@@ -35,7 +35,7 @@ Bu kitap S15'teki üsleri ve karekökleri, S17'deki fonksiyonları ve ters fonks
 5. $x = 2\sqrt{5}$ ya da $x = -2\sqrt{5}$. Negatif çözümü unutmayın. Bkz. S15, Bölüm 2.
 6. $80 \cdot 1.15 = 92$. Değişim çarpanı $1.15$'tir. Bkz. S9, Bölüm 7.
 7. Hayır. Son fiyat, ilk fiyatın $0.8 \cdot 1.2 = 0.96$ katıdır, yani $\%4$ daha düşüktür. Bkz. S9, Bölüm 7.
-8. $1000 \cdot 1.05 \cdot 1.05 = 1102.5$. Bkz. S9, Bölüm 8.
+8. $1000 \cdot 1.05 \cdot 1.05 = 1102.5$ lira. Bkz. S9, Bölüm 8.
 9. $f(4) = 10$ ve $3x - 2 = 10$ denkleminden $x = 4$ bulunur. Bkz. S17, Bölüm 1.
 10. $y = 3x - 2$ denkleminden $x = \frac{y + 2}{3}$ bulunur, yani $f^{-1}(x) = \frac{x + 2}{3}$. Kontrol: $f\left(\frac{x + 2}{3}\right) = x + 2 - 2 = x$. Bkz. S17, Bölüm 6.
 11. Hayır: $f(-1) = f(1) = 1$, yani iki girdi aynı çıktıyı verir. Bkz. S17, Bölüm 6.

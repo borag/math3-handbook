@@ -27,8 +27,8 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 3. $b^{\log_b y} = y$ ve $\log_b b^x = x$ kurallarını kullanmak;
 4. onluk ve doğal logaritmayı hesap makinesinde kullanmak ve büyük bir kuvvetin basamak sayısını bulmak;
 5. bir logaritma fonksiyonunun grafiğini tanım kümesi, görüntü kümesi ve asimptotuyla birlikte çizmek;
-6. hesap makinesi olmadan bir logaritmayı iki kesir arasına almak ve $\log_2 3$ sayısının bir kesir olmadığını ispatlamak.
+6. hesap makinesi olmadan bir logaritmayı iki kesir arasına almak ve $\log_2 3$ sayısının rasyonel olmadığını ispatlamak.
 
 ## Başlamadan önce
 
-Bölüm 3'ten [[real-exponent|gerçek sayı üsleri]], sıralama kuralı (@prop:rexp-order-real) ve üs kuralları (@thm:rexp-laws) gerekir. Bölüm 4'ten [[exp-function|üstel fonksiyon]] ve görüntü kümesi (@thm:expf-range) gerekir. Bölüm 6'dan [[number-e|e sayısı]] ve [[natural-exponential|doğal üstel fonksiyon]] gerekir. S17, Bölüm 6'dan [[one-to-one-function|birebir fonksiyonun]] [[inverse-of-function|tersi]] ve $y = x$ doğrusuna göre ayna görüntüsü (@thm:finv-mirror) gerekir. S15, Bölüm 1'den [[scientific-notation|bilimsel gösterim]] gerekir.
+Bölüm 3'ten [[real-exponent|gerçek sayı üsleri]], sıralama kuralı (@prop:rexp-order-real) ve üs kuralları (@thm:rexp-laws) gerekir. Bölüm 4'ten [[exp-function|üstel fonksiyon]] ve görüntü kümesi (@thm:expf-range) gerekir. Bölüm 6'dan [[number-e|e sayısı]] ve [[natural-exponential|doğal üstel fonksiyon]] gerekir. S17, Bölüm 6'dan [[one-to-one-function|birebir fonksiyonun]] [[inverse-of-function|tersi]] ve grafiklerin $y = x$ doğrusuna göre simetrisi (@thm:finv-mirror) gerekir. S15, Bölüm 1'den [[scientific-notation|bilimsel gösterim]] gerekir.

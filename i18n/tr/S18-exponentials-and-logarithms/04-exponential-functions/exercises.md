@@ -31,7 +31,7 @@ Her grafiğin asimptotunu, görüntü kümesini ve $y$-kesenini yazın.
 ::: exercise exr:expf-percent {level=1}
 Bir üstel model yazın ve modelin 5 yıl sonraki değerini bulun.
 
-(a) 400 olan bir fiyat her yıl $\%4$ artıyor. (b) Alanı 50 $\text{km}^2$ olan bir göl her yıl $\%6$ küçülüyor.
+(a) Fiyatı 400 lira olan bir ürün her yıl $\%4$ artıyor. (b) Alanı 50 $\text{km}^2$ olan bir göl her yıl $\%6$ küçülüyor.
 :::
 
 ::: exercise exr:expf-tables {level=1}
@@ -56,7 +56,7 @@ Her tablonun doğrusal bir modele mi, üstel bir modele mi uyduğuna karar verin
 :::
 
 ::: exercise exr:expf-halving {level=2}
-@thm:expf-range teoreminin ispatındaki ikiye bölme yöntemini kullanarak $2^x = 10$ denkleminin çözümünü genişliği $\frac{1}{8}$ olan bir aralığa hapsedin. $[3, 4]$ ile başlayın ve kuvvetler için hesap makinesi kullanın.
+@thm:expf-range teoreminin ispatındaki ikiye bölme yöntemini kullanarak $2^x = 10$ denkleminin çözümünü genişliği $\frac{1}{8}$ olan bir aralığa sıkıştırın. $[3, 4]$ ile başlayın ve kuvvetler için hesap makinesi kullanın.
 :::
 
 ::: exercise exr:expf-colony {level=2}

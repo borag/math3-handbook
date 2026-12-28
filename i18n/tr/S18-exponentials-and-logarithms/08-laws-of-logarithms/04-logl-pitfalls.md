@@ -14,15 +14,15 @@ Logaritmanın özellikleri kısadır ve diğer işlemlerin kurallarına benzer. 
 “$\log(a + b) = \log a + \log b$.” Bu yanlıştır. $a = b = 10$ için sol taraf $\log 20 \approx 1.301$, sağ taraf $1 + 1 = 2$'dir. Çarpım kuralı $\log(ab)$ hakkındadır, $\log(a + b)$ hakkında değil.
 :::
 
-Logaritma çarpımları toplamlara dönüştürür. Toplamlar için hiçbir kuralı yoktur. $\log(a + b)$ sayısı, $\log a$ ve $\log b$ cinsinden basit bir ifade değildir. Ama bir toplam bazen çarpıma dönüştürülebilir: $a + b = a\left(1 + \frac{b}{a}\right)$ olduğu için $\log(a + b) = \log a + \log\left(1 + \frac{b}{a}\right)$ olur.
+Logaritma çarpımları toplamlara dönüştürür. Toplamlar için hiçbir kuralı yoktur. $\log(a + b)$ sayısı, $\log a$ ve $\log b$ cinsinden basit bir ifade değildir. Ama bir toplam çarpıma dönüştürülebilir: $a > 0$ ve $b > 0$ için $a + b = a\left(1 + \frac{b}{a}\right)$ olduğundan $\log(a + b) = \log a + \log\left(1 + \frac{b}{a}\right)$ olur.
 
 Yanlış kural ile doğru kural aynı sayıyı yalnızca $a + b = ab$ olduğunda verir. @fig:logl-sum, $\log(x + 2)$ ile $\log x + \log 2 = \log(2x)$ ifadelerini karşılaştırır. İki grafik tek bir noktada, $x = 2$ noktasında kesişir. Orada $2 + 2 = 2 \cdot 2$ olur.
 
 ::: figure fig:logl-sum {fig=s18-logl-sum width=0.75}
-$y = \log(x + 2)$ ve $y = \log x + \log 2$ grafikleri. Yalnızca $x = 2$ noktasında kesişirler. Bu noktanın solunda yanlış kural çok küçük, sağında çok büyük bir değer verir.
+$y = \log(x + 2)$ ve $y = \log x + \log 2$ grafikleri. Yalnızca $x = 2$ noktasında kesişirler. Bu noktanın solunda yanlış kural gerçek değerden küçük, sağında gerçek değerden büyük bir sonuç verir.
 :::
 
-Bununla ilgili bir hata da $\log(ab) = \log a \cdot \log b$ yazmaktır. $a = b = 10$ için sol taraf 2, sağ taraf 1'dir. Bir çarpımın logaritması bir toplamdır, hiçbir zaman bir çarpım değildir.
+Bununla ilgili bir hata da $\log(ab) = \log a \cdot \log b$ yazmaktır. $a = b = 10$ için sol taraf 2, sağ taraf 1'dir. Bir çarpımın logaritması, logaritmaların toplamıdır; genel olarak logaritmaların çarpımına eşit değildir.
 
 ## Bir logaritmanın karesi
 
@@ -32,10 +32,10 @@ $(\log x)^2$ ve $\log(x^2)$ ifadeleri farklıdır. Birincisi logaritmanın kares
 “$(\log x)^2 = 2 \log x$.” Bu genel olarak yanlıştır. $x = 1000$ için $(\log x)^2 = 9$ ve $2 \log x = 6$'dır.
 :::
 
-İki ifade, $t = \log x$ için $t^2 = 2t$ olduğunda, yani $t = 0$ ya da $t = 2$ olduğunda eşittir. Bu, $x = 1$ ya da $x = 100$ demektir. Bu iki sayının arasında $(\log x)^2 < 2\log x$ olur. Bunların dışında $(\log x)^2 > 2\log x$ olur. @fig:logl-square iki grafiği gösterir.
+İki ifade, $t = \log x$ için $t^2 = 2t$ olduğunda, yani $t = 0$ ya da $t = 2$ olduğunda eşittir. Bu, $x = 1$ ya da $x = 100$ demektir. Bu iki sayının arasında $(\log x)^2 < 2\log x$ olur. $0 < x < 1$ ve $x > 100$ için $(\log x)^2 > 2\log x$ olur. @fig:logl-square iki grafiği gösterir.
 
 ::: figure fig:logl-square {fig=s18-logl-square width=0.85}
-$y = (\log x)^2$ ve $y = \log(x^2) = 2 \log x$ grafikleri: $x = 1$ yakınında (solda) ve $x = 400$'e kadar (sağda). $x = 1$ ve $x = 100$ noktalarında kesişirler. Bir logaritmanın karesi hiçbir zaman negatif değildir, ama $x < 1$ için $2\log x < 0$ olur.
+$y = (\log x)^2$ ve $y = \log(x^2) = 2 \log x$ grafikleri: $x = 1$ yakınında (solda) ve $x = 400$'e kadar (sağda). $x = 1$ ve $x = 100$ noktalarında kesişirler. Bir logaritmanın karesi hiçbir zaman negatif değildir, ama $0 < x < 1$ için $2\log x < 0$ olur.
 :::
 
 ## İki logaritmanın bölümü
@@ -44,7 +44,9 @@ $y = (\log x)^2$ ve $y = \log(x^2) = 2 \log x$ grafikleri: $x = 1$ yakınında (
 “$\frac{\log a}{\log b} = \log \frac{a}{b}$” ve “$\frac{\log a}{\log b} = \log a - \log b$.” İkisi de yanlıştır. $a = 100$ ve $b = 10$ için $\frac{\log a}{\log b} = \frac21 = 2$, ama $\log \frac{a}{b} = \log 10 = 1$'dir.
 :::
 
-$\frac{\log a}{\log b}$ bölümünün bir anlamı vardır, ama başka bir anlamı: taban değiştirmeye göre bu, $\log_b a$'dır. Yani $\frac{\log 100}{\log 10} = \log_{10} 100 = 2$ ve $\frac{\log 8}{\log 2} = \log_2 8 = 3$'tür. Aynı biçimde, kuvvet kuralı bir bölümdeki logaritmayı sadeleştiremez: $\frac{\log 8}{\log 2}$ sayısı 3'tür, 4 değil.
+$a > 0$, $b > 0$ ve $b \ne 1$ için $\frac{\log a}{\log b}$ bölümünün de bir anlamı vardır, ama bu başka bir anlamdır: taban değiştirme kuralına göre bu bölüm $\log_b a$'ya eşittir. Yani $\frac{\log 100}{\log 10} = \log_{10} 100 = 2$ ve $\frac{\log 8}{\log 2} = \log_2 8 = 3$'tür. Payda ve paydadaki “log” da sadeleştirilemez: $\frac{\log 8}{\log 2} = 3$'tür, $\frac82 = 4$ değildir.
+
+Tabloda $a > 0$ ve $b > 0$'dır; dördüncü satırda ayrıca $b \ne 1$'dir.
 
 | İfade | Eşittir | Neden |
 |:--|:--|:--|
@@ -59,7 +61,7 @@ $\frac{\log a}{\log b}$ bölümünün bir anlamı vardır, ama başka bir anlam�
 Kurallar pozitif sayılar için geçerlidir. Bu koşulu unutursak yanlış ifadeler yazabiliriz. $\log(x^2)$ ifadesi her $x \ne 0$ için tanımlıdır, ama $2 \log x$ yalnızca $x > 0$ için tanımlıdır.
 
 ::: proposition prop:logl-abs (Bir karenin logaritması)
-Her gerçek sayı $x \ne 0$ ve her taban $b$ için $\log_b(x^2) = 2 \log_b |x|$ olur.
+$b > 0$, $b \ne 1$ ve $x \ne 0$ bir gerçek sayı olsun. O zaman $\log_b(x^2) = 2 \log_b |x|$ olur.
 :::
 
 ::: proof

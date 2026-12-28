@@ -27,7 +27,7 @@ $[\mathrm{H}^+] = 10^{-3}$, $2 \cdot 10^{-4}$ ve $6.3 \cdot 10^{-9}$ mol/L için
 :::
 
 ::: exercise exr:lsc-tomato {level=1}
-Domates suyunun pH değeri yaklaşık 4.2, sütün pH değeri yaklaşık 6.6'dır. Hangisinde litre başına daha çok hidrojen iyonu vardır ve kaç kat fazladır?
+Domates suyunun pH değeri yaklaşık 4.2, sütün pH değeri yaklaşık 6.6'dır. Hangisinde litre başına daha çok hidrojen iyonu vardır ve bu sayı öbüründekinin kaç katıdır?
 :::
 
 ::: exercise exr:lsc-quakes {level=1}
@@ -35,11 +35,11 @@ Büyüklüğü 6.3 olan bir depremi büyüklüğü 4.8 olan bir depremle genlik 
 :::
 
 ::: exercise exr:lsc-star-ratios {level=1}
-Vega'nın kadiri 0.0'dır. Kadiri 5 olan bir yıldızdan kaç kat daha parlaktır? Kadiri $-4.6$ olan Venüs, kadiri $-1.5$ olan Sirius'tan kaç kat daha parlaktır?
+Vega'nın kadiri 0.0'dır. Parlaklığı, kadiri 5 olan bir yıldızın parlaklığının kaç katıdır? Kadiri $-4.6$ olan Venüs, kadiri $-1.5$ olan Sirius ile karşılaştırılıyor: Venüs'ün parlaklığı Sirius'un parlaklığının kaç katıdır?
 :::
 
 ::: exercise exr:lsc-choir {level=2}
-Bir şarkıcı, bir dinleyicinin bulunduğu yerde 70 dB verir. Bu şarkıcıyla aynı düzeyde ses veren kaç şarkıcı birlikte 80 dB verir? Kaç şarkıcı 90 dB verir? 50 kişilik bir koronun neden tek bir şarkıcıdan 50 kat daha gür duyulmadığını açıklayın.
+Bir şarkıcı, bir dinleyicinin bulunduğu yerde 70 dB verir. Bu şarkıcıyla aynı düzeyde ses veren kaç şarkıcı birlikte 80 dB verir? Kaç şarkıcı 90 dB verir? 50 kişilik bir koronun sesinin neden tek bir şarkıcının sesinin 50 katı gürlükte duyulmadığını açıklayın.
 :::
 
 ::: exercise exr:lsc-distance {level=2}
@@ -72,9 +72,9 @@ $a, b > 0$ olsun. $\sqrt{ab} \le \frac{a + b}{2}$ olduğunu ve eşitliğin yaln�
 :::
 
 ::: exercise exr:lsc-quake-law {level=3}
-@fig:lsc-count içindeki yuvarlatılmış sayıları kullanın: her yıl büyüklüğü 5 ile 5.9 arasında yaklaşık $N = 1500$ deprem olur ve bir üst sınıfa çıktıkça 10 kat daha az deprem olur.
+@fig:lsc-count içindeki yuvarlatılmış sayıları kullanın: her yıl büyüklüğü 5 ile 5.9 arasında yaklaşık $N = 1500$ deprem olur ve her üst sınıfta deprem sayısı, bir alttakinin onda biridir.
 1. Her yıl büyüklüğü 4 ile 4.9 arasında kaç deprem olduğunu tahmin edin.
-2. @prop:lsc-energy gereğince bir üst sınıftaki her depremin enerjisi yaklaşık 32 kat fazladır. Bir sınıfın toplam enerjisinin, bir alttaki sınıfın toplamının yaklaşık 3.2 katı olduğunu gösterin. Bir yılda en çok enerjiyi hangi sınıf açığa çıkarır?
+2. @prop:lsc-energy gereğince bir üst sınıftaki her depremin enerjisi, bir alt sınıftakinin yaklaşık 32 katıdır. Bir sınıfın toplam enerjisinin, bir alttaki sınıfın toplamının yaklaşık 3.2 katı olduğunu gösterin. Bir yılda en çok enerjiyi hangi sınıf açığa çıkarır?
 :::
 
 ::: exercise exr:lsc-weak-acid {level=3}
@@ -85,4 +85,4 @@ Bir öğrenci şöyle diyor: “$10^{-8}$ mol/L'lik hidroklorik asidin pH değer
 
 1. Pek çok kişi “büyüklüğü 8 olan bir deprem” ifadesini “büyüklüğü 4 olan”dan iki kat kötü diye okur. Haberlerde bir logaritmik ölçeğin bildirildiği başka bir yer bulun ve haberin bunu iyi açıklayıp açıklamadığına karar verin.
 2. Kulak ve göz neden farkları değil oranları değerlendirir? Sesler $10^{-12}$ ile $10\ \mathrm{W/m^2}$ arasında değişen bir dünyada, farkları değerlendirselerdi neyin ters gideceğini söyleyin.
-3. Desibel $10 \log$, pH $-\log$, yıldız ölçeği ise $-2.5 \log$ kullanır. Ölçebileceğiniz bir şey için, örneğin kentlerin nüfusu ya da evlerin fiyatı için, bir logaritmik ölçek uydurun. Başvuru değerini ve adımını seçin ve nedenini söyleyin.
+3. Desibel $10 \log$, pH $-\log$, yıldız ölçeği ise $-2.5 \log$ kullanır. Ölçebileceğiniz bir şey için, örneğin kentlerin nüfusu ya da evlerin fiyatı için, bir logaritmik ölçek uydurun. Referans değerini ve adımını seçin ve nedenini söyleyin.

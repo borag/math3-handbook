@@ -11,7 +11,7 @@ Tahtadaki pirinç bir kareden ötekine iki katına çıkar. Pek çok nicelik ayn
 ## Büyüme çarpanı ve başlangıç değeri
 
 ::: definition def:dbl-growth (Sabit bir çarpanla büyüme)
-Bir nicelik adım adım değişir ve değerleri $Q_0, Q_1, Q_2, \dots$ olur. Her değer kendinden önceki değerin $b$ katı ise, yani her $n$ için $Q_{n+1} = b \cdot Q_n$ ise, nicelik $b > 1$ sabit çarpanıyla büyür. $b$ sayısına **büyüme çarpanı**, ilk değer olan $a = Q_0$'a **başlangıç değeri** denir.
+Bir nicelik adım adım değişir ve değerleri $Q_0, Q_1, Q_2, \dots$ olur. Başlangıç değeri pozitif ve her değer kendinden önceki değerin $b$ katı ise, yani $Q_0 > 0$ ve her $n$ için $Q_{n+1} = b \cdot Q_n$ ise, nicelik $b > 1$ sabit çarpanıyla büyür. $b$ sayısına **büyüme çarpanı**, ilk değer olan $a = Q_0$'a **başlangıç değeri** denir.
 :::
 
 Adımlar saatler, yıllar, bir tahtanın kareleri ya da bir kâğıdın katlanmaları olabilir. Pirinçte adımlar karelerdir, başlangıç değeri 1'dir ve büyüme çarpanı 2'dir.
@@ -25,10 +25,10 @@ $$ Q_n = a \cdot b^n. $$
 $Q_{n+1} = b \cdot Q_n$ kuralı önce $Q_1 = a \cdot b$, sonra $Q_2 = b \cdot Q_1 = a \cdot b^2$, sonra $Q_3 = a \cdot b^3$ verir. Her adım bir $b$ çarpanı daha ekler, başka bir şey eklemez. $n$ adım sonra $n$ tane $b$ çarpanı vardır, bu yüzden $Q_n = a \cdot b^n$ olur.
 :::
 
-Bu biçimdeki bir nicelik **üstel büyüme** gösterir: adım sayısı $n$, [[exponent|üste]] bulunur. “Üstel” sözcüğü değişkenin nerede durduğunu söyler, niceliğin başlangıçta ne kadar hızlı büyüdüğünü söylemez.
+Bu biçimdeki bir nicelik **üstel büyüme** gösterir: değişken olan $n$ adım sayısı, [[exponent|üs]] konumundadır. “Üstel” sözcüğü değişkenin nerede olduğunu söyler, niceliğin başlangıçta ne kadar hızlı büyüdüğünü söylemez.
 
 ::: example ex:dbl-bacteria
-Bir kültürde öğlen 100 bakteri var ve her bakteri her saat ikiye bölünüyor. Öğleden sonra saat 6'da kaç bakteri vardır?
+Bir kültürde öğlen 100 bakteri var ve her bakteri her saat ikiye bölünüyor. Akşam saat 6'da kaç bakteri vardır?
 
 Başlangıç değeri $a = 100$, büyüme çarpanı $b = 2$ ve adım bir saattir. 6 adım sonra $100 \cdot 2^6 = 6400$ bakteri vardır. @fig:dbl-bacteria sayıları gösterir.
 :::
@@ -41,7 +41,7 @@ Başlangıç değeri $a = 100$, büyüme çarpanı $b = 2$ ve adım bir saattir.
 
 Bir tabloda bir çarpanla büyümeyi nasıl anlarız? Her değeri kendinden önceki değere böleriz.
 
-::: proposition prop:dbl-ratio-test (Oran testi)
+::: proposition prop:dbl-ratio-test (Sabit oran koşulu)
 $Q_0, Q_1, Q_2, \dots$ pozitif değerler olsun. Bu değerler, ancak ve ancak $\frac{Q_{n+1}}{Q_n}$ oranı her $n$ için aynı $b$ sayısı ise $Q_n = a \cdot b^n$ biçimindedir. Bu durumda $a = Q_0$ olur.
 :::
 
@@ -49,7 +49,7 @@ $Q_0, Q_1, Q_2, \dots$ pozitif değerler olsun. Bu değerler, ancak ve ancak $\f
 $Q_n = a \cdot b^n$ ise, [[laws-of-exponents|üslerin]] bölme kuralına göre her $n$ için $\frac{Q_{n+1}}{Q_n} = \frac{a \cdot b^{n+1}}{a \cdot b^n} = b$ olur. Tersine, her oran $b$ ise her $n$ için $Q_{n+1} = b \cdot Q_n$ olur ve @prop:dbl-formula bize $Q_n = Q_0 \cdot b^n$ verir.
 :::
 
-Doğrusal bir kuralda farklar eşittir: adımdan adıma aynı sayı eklenir. Bir çarpanla büyümede oranlar eşittir: adımdan adıma aynı sayıyla çarpılır. @fig:dbl-ratios iki testi tek bir sayı dizisinde gösterir.
+Doğrusal bir kuralda farklar eşittir: adımdan adıma aynı sayı eklenir. Bir çarpanla büyümede oranlar eşittir: adımdan adıma aynı sayıyla çarpılır. @fig:dbl-ratios iki koşulu tek bir sayı dizisinde gösterir.
 
 ::: figure fig:dbl-ratios {fig=s18-dbl-ratios width=0.9}
 3, 6, 12, 24, 48 dizisi. Üstündeki oranların hepsi 2'dir, bu yüzden dizi 2 çarpanıyla büyür. Altındaki farklar 3, 6, 12 ve 24'tür, eşit değildir, bu yüzden dizi doğrusal değildir.
@@ -74,7 +74,7 @@ Bir kasabanın nüfusu 20 000 kişidir ve her yıl $\%3$ artıyor. $n$ yıl sonr
 :::
 
 ::: pitfall pit:dbl-add-percents (Yüzdeler toplanmaz)
-“Kasaba yılda $\%10$ büyüyor, o hâlde üç yılda $\%30$ büyür.” Bu yanlıştır. Üç yıl için çarpan $1.1^3 = 1.331$'dir, yani büyüme $\%33.1$'dir. Her yıl, bir önceki yıldan daha büyük bir sayının $\%10$'unu ekler (@fig:dbl-percents). Birkaç adımın büyümeleri çarpılır, toplanmaz.
+“Kasaba yılda $\%10$ büyüyor, o hâlde üç yılda $\%30$ büyür.” Bu yanlıştır. Üç yıl için çarpan $1.1^3 = 1.331$'dir, yani büyüme $\%33.1$'dir. Her yıl, bir önceki yıldan daha büyük bir sayının $\%10$'unu ekler (@fig:dbl-percents). Birkaç adımın büyüme çarpanları çarpılır; büyüme yüzdeleri ise toplanmaz.
 :::
 
 ::: figure fig:dbl-percents {fig=s18-dbl-percents width=0.75}

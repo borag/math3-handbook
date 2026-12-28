@@ -6,18 +6,18 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İki nokta bir doğruyu belirler. Bu kısımda, yükseklikleri pozitif olan iki noktanın bir $y = a \cdot b^x$ eğrisini de belirlediğini göstereceğiz ve bu tür eğrilerle dünyadaki büyümeyi ve azalmayı anlatacağız.
+İki nokta bir doğruyu belirler. Bu kısımda, $x$ değerleri farklı ve yükseklikleri pozitif olan iki noktanın bir $y = a \cdot b^x$ eğrisini de belirlediğini göstereceğiz ve bu tür eğrilerle gerçek hayattaki büyümeyi ve azalmayı anlatacağız.
 
 ## Büyüme ve azalma modelleri
 
 ::: definition def:expf-model (Üstel model)
-Zamanla ($t$) değişen bir $Q$ niceliğinin **üstel model**i şu kuraldır:
+$t$ zamanına bağlı bir $Q$ niceliği için yazılan şu kurala **üstel model** denir:
 $$ Q(t) = a \cdot b^t \qquad \text{burada } a > 0,\ b > 0,\ b \ne 1. $$
 :::
 
-İki sayının da bir anlamı vardır. $t = 0$ için model $Q(0) = a$ verir, bu [[initial-value|başlangıç değeridir]]. Her zaman biriminde nicelik $b$ ile çarpılır, çünkü $Q(t + 1) = b \cdot Q(t)$ olur. $b > 1$ için $b$ sayısı Bölüm 1'deki [[growth-factor|büyüme çarpanıdır]] ve model [[exponential-growth|üstel büyümeyi]] gösterir. $b < 1$ için $b$ sayısı [[decay-factor|azalma çarpanıdır]] ve model [[exponential-decay|üstel azalmayı]] gösterir.
+İki sayının da bir anlamı vardır. $t = 0$ için model $Q(0) = a$ verir, bu [[initial-value|başlangıç değeridir]]. Birim zamanda nicelik $b$ ile çarpılır, çünkü $Q(t + 1) = b \cdot Q(t)$ olur. $b > 1$ için $b$ sayısı Bölüm 1'deki [[growth-factor|büyüme çarpanıdır]] ve model [[exponential-growth|üstel büyümeyi]] gösterir. $b < 1$ için $b$ sayısı [[decay-factor|azalma çarpanıdır]] ve model [[exponential-decay|üstel azalmayı]] gösterir.
 
-Her zaman biriminde $\%p$ büyüme $b = 1 + \frac{p}{100}$ çarpanını, $\%p$ azalma ise $b = 1 - \frac{p}{100}$ çarpanını verir. Yılda $\%3$ büyüyen 20 000 kişilik bir kasabanın modeli $Q(t) = 20\,000 \cdot 1.03^t$ olur. Burada $t$ yıl cinsindendir.
+Birim zamanda $\%p$ büyüme $b = 1 + \frac{p}{100}$ çarpanını, $\%p$ azalma ise $b = 1 - \frac{p}{100}$ çarpanını verir. Yılda $\%3$ büyüyen 20 000 kişilik bir kasabanın modeli $Q(t) = 20\,000 \cdot 1.03^t$ olur. Burada $t$ yıl cinsindendir.
 
 ## İki nokta eğriyi belirler
 
@@ -51,14 +51,14 @@ $Q(t) = a \cdot b^t$ olsun. O zaman $b^3 = \frac{1920}{240} = 8$ olduğundan $b 
 :::
 
 ::: example ex:expf-car
-Bir araba sıfır iken 20 000, 2 yıl sonra 12 800 değerindedir. Değeri her yıl aynı yüzdeyle düşüyor. Modeli ve yüzdeyi bulun.
+Bir araba sıfırken 2 000 000 lira, 2 yıl sonra 1 280 000 lira değerindedir. Değeri her yıl aynı yüzdeyle düşüyor. Modeli ve yüzdeyi bulun.
 
-$b^2 = \frac{12\,800}{20\,000} = 0.64$ olduğundan $b = 0.8$ ve $V(t) = 20\,000 \cdot 0.8^t$ olur. Değer her yıl $\%20$ düşer. 5 yıl sonra değer $20\,000 \cdot 0.8^5 = 6553.6$ olur. Bölüm 5 bu tür değer kaybına yeniden döner.
+$b^2 = \frac{1\,280\,000}{2\,000\,000} = 0.64$ olduğundan $b = 0.8$ ve $V(t) = 2\,000\,000 \cdot 0.8^t$ olur. Değer her yıl $\%20$ düşer. 5 yıl sonra değer $2\,000\,000 \cdot 0.8^5 = 655\,360$ lira olur. Bölüm 5 bu tür değer kaybına yeniden döner.
 :::
 
 ## Doğrusal mı, üstel mi?
 
-Veriler hangi modeli kullanacağımızı nadiren söyler. Bölüm 1'deki test yardımcı olur: zamanda eşit adımlarda eşit farklar doğrusal modeli, eşit oranlar üstel modeli gerektirir (@prop:dbl-ratio-test).
+Veriler hangi modeli kullanacağımızı nadiren söyler. Bölüm 1'deki sabit oran koşulu yardımcı olur: zamanda eşit adımlarda eşit farklar doğrusal modeli, eşit oranlar üstel modeli gerektirir (@prop:dbl-ratio-test).
 
 ::: example ex:expf-which
 İki tablo bir niceliği 0, 1, 2, 3 ve 4 zamanlarında verir.
@@ -72,10 +72,10 @@ $A$ için farkların hepsi 35'tir, bu yüzden $A(t) = 100 + 35t$ olur. $B$ için
 :::
 
 ::: figure fig:expf-data {fig=s18-expf-data width=0.92}
-@ex:expf-which örneğindeki tablolar. (a) $A$'nın verileri bir doğru üzerindedir ve yukarı doğru adımlar eşittir. (b) $B$'nin verileri $y = 100 \cdot 1.35^t$ eğrisi üzerindedir ve yukarı doğru her adım bir önceki adımın 1.35 katıdır. (c) $t = 10$'a kadar iki model: eğri doğruyu çok geride bırakır.
+@ex:expf-which örneğindeki tablolar. (a) $A$'nın verileri bir doğru üzerindedir ve yukarı doğru adımlar eşittir. (b) $B$'nin verileri $y = 100 \cdot 1.35^t$ eğrisinin çok yakınındadır ve yukarı doğru her adım bir önceki adımın yaklaşık 1.35 katıdır. (c) $t = 10$'a kadar iki model: eğri doğruyu çok geride bırakır.
 :::
 
-Model bir araçtır, doğa yasası değildir. Hiçbir koloni sonsuza kadar ikiye katlanmaz, çünkü besin ve yer tükenir. Birkaç veri noktasına uydurulmuş bir model bu noktaların yakınında iyidir ama onlardan uzakta başarısız olabilir. Alıştırmalar sizden modelleri gerçek veriler üzerinde denemenizi ister.
+Model bir araçtır, doğa yasası değildir. Hiçbir koloni sonsuza kadar ikiye katlanmaz, çünkü besin ve yer tükenir. Birkaç veri noktasına göre bulunan bir model, bu noktaların yakınında iyi sonuç verir ama onlardan uzakta yanlış sonuç verebilir. Alıştırmalar sizden modelleri gerçek veriler üzerinde denemenizi ister.
 
 ::: check chk:expf-two-points
 1. $(0, 5)$ ve $(2, 45)$ noktalarından geçen $y = a \cdot b^x$ eğrisini bulun.

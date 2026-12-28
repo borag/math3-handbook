@@ -19,12 +19,12 @@ Yan yana iki dünya düşünün. Sayılar dünyasında çarparız. Üsler dünya
 Logaritma ters yöne gider, bu yüzden çarpımları toplamlara çevirmelidir. İşte kesin ifade.
 
 ::: theorem thm:logl-product (Çarpım kuralı)
-$b > 0$ ve $b \ne 1$ olsun, ayrıca $x > 0$ ve $y > 0$ olsun. O zaman şu eşitlik vardır:
+$b > 0$ ve $b \ne 1$ olsun, ayrıca $x > 0$ ve $y > 0$ olsun. O zaman şu eşitlik geçerlidir:
 $$ \log_b (xy) = \log_b x + \log_b y. $$
 :::
 
 ::: proof
-$m = \log_b x$ ve $n = \log_b y$ olsun. Logaritmanın tanımına göre $b^m = x$ ve $b^n = y$ olur. Gerçek sayı üsler için çarpım kuralına (@thm:rexp-laws) göre şu eşitlik vardır:
+$m = \log_b x$ ve $n = \log_b y$ olsun. Logaritmanın tanımına göre $b^m = x$ ve $b^n = y$ olur. Gerçek sayı üsler için çarpım kuralına (@thm:rexp-laws) göre şu eşitlik geçerlidir:
 $$ xy = b^m \cdot b^n = b^{m + n}. $$
 Yani $m + n$, $b$ tabanından $xy$'yi veren üstür. Logaritmanın tanımına göre $\log_b (xy) = m + n = \log_b x + \log_b y$ olur.
 :::
@@ -39,9 +39,9 @@ Sol tarafta $9 \cdot 27 = 243 = 3^5$ olduğundan $\log_3 243 = 5$ olur. Sağ tar
 
 ## İkiden çok çarpanlı kural
 
-Çarpım kuralı ikiden fazla çarpan için de geçerlidir. Üç pozitif çarpan için şu eşitlik vardır:
+Çarpım kuralı ikiden fazla çarpan için de geçerlidir. Üç pozitif çarpan için şu eşitlik geçerlidir:
 $$ \log_b (xyz) = \log_b (xy) + \log_b z = \log_b x + \log_b y + \log_b z. $$
-Kuralı iki kez kullandık: önce $xy$ ve $z$ çarpanları için, sonra $x$ ve $y$ için. Aynı biçimde, $k$ pozitif çarpanın çarpımının logaritması, onların $k$ logaritmasının toplamıdır.
+Kuralı iki kez kullandık: önce $xy$ ve $z$ çarpanları için, sonra $x$ ve $y$ için. Aynı biçimde, $k$ tane pozitif sayının çarpımının logaritması, bu sayıların logaritmalarının toplamıdır.
 
 ::: example ex:logl-split (Bir sayıyı parçalamak)
 $\log 2 \approx 0.3010$ ve $\log 3 \approx 0.4771$ verilmiş. Hesap makinesi kullanmadan $\log 6$, $\log 18$ ve $\log 600$ değerlerini bulun.
@@ -61,7 +61,7 @@ Son örnek, onluk logaritmanın bir özelliğini gösterir. Bir sayıyı 10 ile 
 
 Bu cetveldeki işaretler eşit aralıklı değildir. 1 ile 2 arasındaki boşluk, 9 ile 10 arasındakinden geniştir. Ama eşit oranlar eşit boşluklar verir: 1'den 2'ye, 2'den 4'e ve 4'ten 8'e boşluk aynıdır, 3.01 cm, çünkü her adım 2 ile çarpar. Bölüm 11 bu türden ölçekleri ses ve depremler için kullanır.
 
-## 1'in ve bir çarpmaya göre tersin logaritması
+## 1'in ve bir sayının çarpmaya göre tersinin logaritması
 
 Çarpım kuralından iki özel durum çıkar. $b^0 = 1$ olduğundan $\log_b 1 = 0$'dır. Şimdi çarpım kuralında $y = \frac{1}{x}$ alın:
 $$ \log_b x + \log_b \frac{1}{x} = \log_b \left(x \cdot \frac{1}{x}\right) = \log_b 1 = 0. $$

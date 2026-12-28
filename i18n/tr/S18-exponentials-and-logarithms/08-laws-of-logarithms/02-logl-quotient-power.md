@@ -11,15 +11,15 @@ Bir çarpım toplama dönüşür. Aynı şekilde bir bölüm farka, bir kuvvet d
 ## Bölüm kuralı
 
 ::: theorem thm:logl-quotient (Bölüm kuralı)
-$b > 0$ ve $b \ne 1$ olsun, ayrıca $x > 0$ ve $y > 0$ olsun. O zaman şu eşitlik vardır:
+$b > 0$ ve $b \ne 1$ olsun, ayrıca $x > 0$ ve $y > 0$ olsun. O zaman şu eşitlik geçerlidir:
 $$ \log_b \frac{x}{y} = \log_b x - \log_b y. $$
 :::
 
 ::: proof
-$x = \frac{x}{y} \cdot y$ yazın. İki çarpan da pozitiftir, bu yüzden çarpım kuralı (@thm:logl-product) $\log_b x = \log_b \frac{x}{y} + \log_b y$ verir. Her iki taraftan $\log_b y$ çıkarın.
+$x = \frac{x}{y} \cdot y$ yazın. İki çarpan da pozitiftir, bu yüzden çarpım kuralı (@thm:logl-product) $\log_b x = \log_b \frac{x}{y} + \log_b y$ verir. İki taraftan da $\log_b y$ çıkarın.
 :::
 
-İkinci bir ispat @sec:logl-product kısmındaki gibi gider. $m = \log_b x$ ve $n = \log_b y$ olsun. O zaman @thm:rexp-laws teoremine göre $\frac{x}{y} = \frac{b^m}{b^n} = b^{m - n}$ olur, bu yüzden $\log_b \frac{x}{y} = m - n$ bulunur.
+Kuralı, @sec:logl-product kısmındaki gibi, doğrudan da ispatlayabiliriz. $m = \log_b x$ ve $n = \log_b y$ olsun. O zaman @thm:rexp-laws teoremine göre $\frac{x}{y} = \frac{b^m}{b^n} = b^{m - n}$ olur, bu yüzden $\log_b \frac{x}{y} = m - n$ bulunur.
 
 ::: example ex:logl-quotient (Bir bölüm)
 $\log_2 96 - \log_2 3$ değerini hesap makinesi kullanmadan hesaplayın.
@@ -32,12 +32,12 @@ Bölüm kuralına göre $\log_2 96 - \log_2 3 = \log_2 \frac{96}{3} = \log_2 32 
 Üçüncü kural, bir üssü logaritmanın önüne indirir.
 
 ::: theorem thm:logl-power (Kuvvet kuralı)
-$b > 0$ ve $b \ne 1$ olsun, $x > 0$ olsun ve $r$ bir gerçek sayı olsun. O zaman şu eşitlik vardır:
+$b > 0$ ve $b \ne 1$ olsun, $x > 0$ olsun ve $r$ bir gerçek sayı olsun. O zaman şu eşitlik geçerlidir:
 $$ \log_b \left(x^r\right) = r \log_b x. $$
 :::
 
 ::: proof
-$m = \log_b x$ olsun, yani $b^m = x$. Gerçek sayı üsler için kuvvetin kuvveti kuralına (@thm:rexp-laws) göre şu eşitlik vardır:
+$m = \log_b x$ olsun, yani $b^m = x$. Gerçek sayı üsler için kuvvetin kuvveti kuralına (@thm:rexp-laws) göre şu eşitlik geçerlidir:
 $$ x^r = \left(b^m\right)^r = b^{rm}. $$
 Demek ki $rm$, $b$ tabanından $x^r$ sayısını veren üstür ve $\log_b \left(x^r\right) = rm = r \log_b x$ olur.
 :::
@@ -91,7 +91,7 @@ Kuvvet kuralı, hesap makinesi için fazla büyük olan sayılarla ilgili sorula
 ::: example ex:logl-digits (Kaç basamaklı?)
 $2^{100}$ sayısı kaç basamaklıdır? Hangi rakamla başlar?
 
-Kuvvet kuralına göre $\log 2^{100} = 100 \log 2 \approx 30.103$. Yani $2^{100} = 10^{30.103} = 10^{0.103} \cdot 10^{30}$. $10^{0.103} \approx 1.27$ olduğundan sayı yaklaşık $1.27 \cdot 10^{30}$ eder. 31 basamaklıdır ve ilk rakamı 1'dir.
+Kuvvet kuralına göre $\log 2^{100} = 100 \log 2 \approx 30.103$. Yani $2^{100} \approx 10^{30.103} = 10^{0.103} \cdot 10^{30}$. $10^{0.103} \approx 1.27$ olduğundan sayı yaklaşık $1.27 \cdot 10^{30}$ eder. 31 basamaklıdır ve ilk rakamı 1'dir.
 :::
 
 Bölüm 1'de satranç tahtasında $2^{64} - 1$ pirinç tanesi vardı. Aynı yöntem $\log 2^{64} = 64 \log 2 \approx 19.27$ verir, yani $2^{64} \approx 1.8 \cdot 10^{19}$ olur ve bu sayı 20 basamaklıdır.

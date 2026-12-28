@@ -12,10 +12,10 @@ $y = x^2$ ve $y = 2^x$ eğrilerini aynı eksen takımında çizin. $x = 2$ nokta
 $-2.5 \le x \le 5$ için $y = x^2$ ve $y = 2^x$ eğrileri. Yaklaşık $x = -0.767$, $x = 2$ ve $x = 4$ noktalarında kesişirler. Solda $2^x$ eğrisi $x$ eksenine yakın ilerler.
 :::
 
-Bölüm 3, her $b > 0$ tabanı ve her $x$ gerçek sayı üssü için $b^x$ ifadesine bir anlam verdi. Böylece $x \mapsto b^x$ bütün gerçek sayılar üzerinde tanımlı bir fonksiyondur. Bu bölümde onu bir fonksiyon olarak, S17'nin araçlarıyla inceleyeceğiz: tanım kümesi ve görüntü kümesi, grafiği, dönüşümleri ve tersi. Grafiğin eksenle hiç kesişmediğini, her pozitif yüksekliğe yalnızca bir kez ulaştığını ve sonunda her parabolü geçtiğini ispatlayacağız. Ayrıca üstel eğrileri verilere uyduracağız.
+Bölüm 3, her $b > 0$ tabanı ve her $x$ gerçek sayı üssü için $b^x$ ifadesine bir anlam verdi. Böylece $x \mapsto b^x$ bütün gerçek sayılar üzerinde tanımlı bir fonksiyondur. Bu bölümde onu bir fonksiyon olarak, S17'nin araçlarıyla inceleyeceğiz: tanım kümesi ve görüntü kümesi, grafiği, dönüşümleri ve tersi. Grafiğin $x$ ekseniyle hiç kesişmediğini, her pozitif yüksekliğe yalnızca bir kez ulaştığını ve taban 1'den büyükse sonunda $x$'in her kuvvetini geçtiğini ispatlayacağız. Ayrıca üstel eğrileri verilere uyduracağız.
 
 ::: note {for=teachers}
-@sec:expf-definition üstel fonksiyonu tanımlar ve Bölüm 1'deki noktaları bir eğriye dönüştürür. @sec:expf-properties grafiğin biçimini ispatlar. Görüntü kümesinin bütün pozitif sayılar olduğunun ispatı bir aralığı tekrar tekrar ikiye böler ve Bölüm 3'teki gerçek sayıların tamlığını kullanır; Bölüm 7'deki logaritmaya hazırlık yapar. @sec:expf-moving, $b^x$ fonksiyonunun ötelemesinin bir uzatma olduğunu ve bütün tabanların tek bir biçim verdiğini gösterir; asimptotla ilgili tuzak burada en sık görülen hatadır. @sec:expf-two-points iki noktadan geçen $a \cdot b^x$ eğrisini uydurur ve doğrusal ile üstel modelleri karşılaştırır. @sec:expf-vs-powers, $x \ge 5$ için $2^x > x^2$ olduğunu ve tabanı 1'den büyük her üstel fonksiyonun her kuvveti geçtiğini ispatlar. @sec:expf-vs-powers kısmındaki gerçek doğruyla ilgili kısım ilk okumada atlanabilir.
+@sec:expf-definition üstel fonksiyonu tanımlar ve Bölüm 1'deki noktaları bir eğriye dönüştürür. @sec:expf-properties grafiğin biçimini ispatlar. Görüntü kümesinin bütün pozitif sayılar olduğunun ispatı bir aralığı tekrar tekrar ikiye böler ve Bölüm 3'teki gerçek sayıların tamlığını kullanır; Bölüm 7'deki logaritmaya hazırlık yapar. @sec:expf-moving, $b^x$ fonksiyonunun ötelemesinin bir uzatma olduğunu ve bütün tabanların tek bir biçim verdiğini gösterir; burada en sık görülen hata asimptotla ilgilidir. @sec:expf-two-points iki noktadan geçen $a \cdot b^x$ eğrisini uydurur ve doğrusal ile üstel modelleri karşılaştırır. @sec:expf-vs-powers, $x \ge 5$ için $2^x > x^2$ olduğunu ve tabanı 1'den büyük her üstel fonksiyonun her kuvveti geçtiğini ispatlar. @sec:expf-vs-powers kısmındaki gerçek sayılarla ilgili kısım ilk okumada atlanabilir.
 :::
 
 ## Hedefler
@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 1. bir üstel fonksiyonu tanımak ve grafiğini bir tablodan çizmek;
 2. $y = b^x$ için tanım kümesini, görüntü kümesini, sıralamayı ve asimptotu, hem $b > 1$ hem de $0 < b < 1$ durumunda söylemek ve ispatlamak;
-3. $y = b^x$ grafiğini ötelemek ve yeni asimptotu, görüntü kümesini ve kesişimlerini bulmak;
+3. $y = b^x$ grafiğini ötelemek ve yeni asimptotu, görüntü kümesini ve $x$-kesenini ve $y$-kesenini bulmak;
 4. iki noktadan geçen $y = a \cdot b^x$ eğrisini bulmak ve doğrusal ile üstel model arasında karar vermek;
 5. $n \ge 5$ için $2^n > n^2$ olduğunu ve tabanı 1'den büyük her üstel fonksiyonun $x$'in her kuvvetini geçtiğini ispatlamak.
 

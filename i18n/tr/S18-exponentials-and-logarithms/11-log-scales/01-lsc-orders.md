@@ -17,20 +17,20 @@ Metre cinsinden altı uzunluk, iki ölçekte. (a) 0'dan 13 milyon metreye kadar 
 ## Logaritmik ölçek
 
 ::: definition def:lsc-scale (Logaritmik ölçek)
-$k > 0$ olan bir uzunluk seçin. Her $x > 0$ sayısını 1 sayısının işaretinden $k \log x$ uzaklığa koyan ölçeğe **logaritmik ölçek** denir. 1'den büyük sayılar sağa, 0 ile 1 arasındaki sayılar sola gider.
+$k > 0$ olan bir uzunluk seçin. 1 sayısının işareti 0 konumunda olmak üzere, her $x > 0$ sayısının işaretini $k \log x$ konumuna koyan ölçeğe **logaritmik ölçek** denir. 1'den büyük sayılar sağa, 0 ile 1 arasındaki sayılar sola gider.
 :::
 
 Bölüm 7 bu ölçeği @fig:logd-common içindeki resimde çizdi, Bölüm 8 ise hesap cetveli için kullandı. $1, 10, 100, 1000$ işaretleri $0, k, 2k, 3k$ uzaklıklarında durur. $0.1$ işareti $-k$ yerindedir. 0 için ya da negatif sayılar için işaret yoktur, çünkü $\log x$ yalnızca $x > 0$ için vardır.
 
 ::: proposition prop:lsc-ratios (Eşit oranlar, eşit uzaklıklar)
-$k$ uzunluklu bir logaritmik ölçekte, $x$ işaretinden $y$ işaretine uzaklık, her $x, y > 0$ için $k \log \frac{y}{x}$'tir. Bu yüzden oranı aynı olan iki sayı çifti aynı uzaklıktadır ve bir sayıyı 10 ile çarpmak onun işaretini $k$ kadar kaydırır.
+$k$ uzunluklu bir logaritmik ölçekte, $0 < x \le y$ için $x$ işareti ile $y$ işareti arasındaki uzaklık $k \log \frac{y}{x}$'tir. Bu yüzden oranı aynı olan iki sayı çifti aynı uzaklıktadır ve bir sayıyı 10 ile çarpmak onun işaretini $k$ kadar kaydırır.
 :::
 
 ::: proof
 $y$ işareti $k \log y$ yerindedir, $x$ işareti $k \log x$ yerindedir. Uzaklık, bölüm kuralına (@thm:logl-quotient) göre $k \log y - k \log x = k \log \frac{y}{x}$ olur. Bu yalnızca $\frac{y}{x}$ oranına bağlıdır. $y = 10x$ için $k \log 10 = k$ olur.
 :::
 
-Sıradan bir doğruda eşit adımlar aynı sayıyı toplar. Logaritmik bir ölçekte eşit adımlar aynı sayıyla çarpar. Bölümün başlığının anlamı budur.
+Sıradan bir doğruda eşit adımlar aynı sayıyı ekler. Logaritmik bir ölçekte eşit adımlar aynı sayıyla çarpar. Bu bölümün ana fikri budur.
 
 ## Büyüklük mertebesi
 
@@ -66,7 +66,7 @@ Büyüklük mertebesi 3 olan sayılar, $10^{2.5} \approx 316$ ile $10^{3.5} \app
 ::: example ex:lsc-heartbeats (Kalp atışı tahmini)
 Bir kalp dakikada yaklaşık 70 kez atar. 80 yıllık bir ömürde yaklaşık kaç kez atar?
 
-Çarparız: $70 \cdot 60 \cdot 24 \cdot 365 \cdot 80 \approx 2.9 \cdot 10^9$. $\log(2.9 \cdot 10^9) \approx 9.47$ olduğundan büyüklük mertebesi 9'dur. 60 yıllık bir ömür $9.34$ logaritmasını ve aynı mertebeyi verir. Ama $9.47$, $9.5$'teki sınıra yakındır: 95 yıllık bir ömür $9.54$ verir ve büyüklük mertebesi 10 olur. Üç sayının hepsi 2 milyar ile 4 milyar arasındadır, bu yüzden bir sınırın yakınında sayının kendisi, mertebesinden daha çok şey söyler.
+Çarparız: $70 \cdot 60 \cdot 24 \cdot 365 \cdot 80 \approx 2.94 \cdot 10^9$. $\log(2.94 \cdot 10^9) \approx 9.47$ olduğundan büyüklük mertebesi 9'dur. 60 yıllık bir ömür $9.34$ logaritmasını ve aynı mertebeyi verir. Ama $9.47$, $9.5$'teki sınıra yakındır: 95 yıllık bir ömür $9.54$ verir ve büyüklük mertebesi 10 olur. Üç sayının hepsi 2 milyar ile 4 milyar arasındadır, bu yüzden bir sınırın yakınında sayının kendisi, mertebesinden daha çok şey söyler.
 :::
 
 ## Logaritmik ölçeğin ortası
@@ -78,7 +78,7 @@ $a, b > 0$ olsun. Logaritmik ölçekte $a$ ve $b$ işaretlerinin tam ortasındak
 :::
 
 ::: proof
-Orta nokta $\frac{k \log a + k \log b}{2}$ uzaklığındadır. Logaritmanın özelliklerine (@thm:logl-product ve @thm:logl-power) göre
+Orta noktanın konumu $\frac{k \log a + k \log b}{2}$'dir. Logaritmanın özelliklerine (@thm:logl-product ve @thm:logl-power) göre
 $$ \frac{\log a + \log b}{2} = \frac12 \log(ab) = \log (ab)^{1/2} = \log \sqrt{ab}. $$
 Yani orta nokta $\sqrt{ab}$ işaretidir.
 :::

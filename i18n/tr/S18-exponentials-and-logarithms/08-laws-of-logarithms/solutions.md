@@ -24,7 +24,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:logl-change-base
-1. $\log_7 100 = \frac{2}{\log 7} \approx 2.367$ ve $7^{2.367} \approx 100.0$.
+1. $\log_7 100 = \frac{2}{\log 7} \approx 2.367$ ve $7^{2.367} \approx 100.1$.
 2. $\log_{27} 3 = \frac13$, çünkü $27^{1/3} = 3$. Sonra, $\log_9 27 = \frac{\log_3 27}{\log_3 9} = \frac32$.
 3. $\log_{25} x = \frac{\log_5 x}{\log_5 25} = \frac12 \log_5 x$.
 4. $\frac{\ln 5}{\ln 2} \cdot \frac{\ln 8}{\ln 5} = \frac{\ln 8}{\ln 2} = \log_2 8 = 3$.
@@ -34,7 +34,7 @@ reviewed_by: ""
 1. Hayır. $\log 2 + \log 3 = \log 6 \approx 0.778$ ve $\log 5 \approx 0.699$.
 2. $(\log 0.01)^2 = (-2)^2 = 4$ ve $\log(0.01^2) = \log 10^{-4} = -4$.
 3. Taban değiştirme ile $\frac{\log 81}{\log 3} = 4 = \log_3 81$ ve $\log 27 \approx 1.431$.
-4. Her $x > 0$ için. $x < 0$ için sağ tarafın bir değeri yoktur.
+4. Her $x > 0$ için. $x < 0$ için sağ taraf tanımsızdır.
 :::
 
 ::: answer chk:logl-tables
@@ -113,7 +113,7 @@ Denklem $a + b = ab$ olduğunda, yani $b(a - 1) = a$ olduğunda sağlanır. $a \
 :::
 
 ::: solution exr:logl-bounds
-$2^{10} > 10^3$ ifadesi $10 \log 2 > 3$ verir ve $2^{13} < 10^4$ ifadesi $13 \log 2 < 4$ verir. $\log_2 10 = \frac{1}{\log 2}$ olduğu için $3.25 < \log_2 10 < \frac{10}{3}$ buluruz.
+$2^{10} > 10^3$ eşitsizliğinden $10 \log 2 > 3$, $2^{13} < 10^4$ eşitsizliğinden $13 \log 2 < 4$ bulunur. $\log_2 10 = \frac{1}{\log 2}$ olduğu için $3.25 < \log_2 10 < \frac{10}{3}$ buluruz.
 :::
 
 ::: hint exr:logl-not-fraction

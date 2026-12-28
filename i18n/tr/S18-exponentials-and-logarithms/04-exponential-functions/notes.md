@@ -14,7 +14,7 @@ reviewed_by: ""
 
 ## Buradan nereye
 
-Bölüm 5, bu bölümdeki üstel modelleri bileşik faiz ve değer kaybı için, Bölüm 10 ise yarı ömürler ve ikiye katlanma süreleri için kullanır. Bölüm 6 $e$ tabanını bulur, Bölüm 7 de $x \mapsto b^x$ fonksiyonunun tersini, yani logaritmayı. Logaritmayla, ikiye bölerek yakaladığımız $2^x = 5$ denkleminin çözümü bir ad kazanır: $\log_2 5$.
+Bölüm 5, bu bölümdeki üstel modelleri bileşik faiz ve değer kaybı için, Bölüm 10 ise yarı ömürler ve ikiye katlanma süreleri için kullanır. Bölüm 6'da $e$ tabanını, Bölüm 7'de ise $x \mapsto b^x$ fonksiyonunun tersini, yani logaritmayı bulacaksınız. Logaritmayla, ikiye bölerek yakaladığımız $2^x = 5$ denkleminin çözümü bir ad kazanır: $\log_2 5$.
 
 S20 Diziler ve Seriler kitabı, $a, ab, ab^2, \ldots$ geometrik dizilerini, yani bir üstel modelin doğal sayılardaki değerlerini ve bunların toplamlarını inceler. N1 Analiz, $b^x$ fonksiyonunun sürekli olduğunu ispatlar ve eğimini bulur. $b^x$ fonksiyonunun her noktadaki eğimi, $b^x$'in kendisinin sabit bir katıdır ve $e$ tabanı bu katı 1'e eşit yapar.
 

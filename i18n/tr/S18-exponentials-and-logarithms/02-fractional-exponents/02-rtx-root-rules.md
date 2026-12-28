@@ -6,18 +6,18 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ayrıtı $s$ ve hacmi $V = s^3$ olan bir küp alın. Her ayrıtı iki kat uzatın. Yeni küp, @fig:rtx-scale ile gösterildiği gibi eskisinin 8 kopyasından oluşur, bu yüzden hacmi $8V$ olur. Ayrıtı $2s$'dir. Demek ki $\sqrt[3]{8V} = 2\sqrt[3]{V} = \sqrt[3]{8} \cdot \sqrt[3]{V}$ olur. Bir çarpımın küpkökü, küpköklerin çarpımıdır. Bu kısımda bu kuralı ve üç kuralı daha ispatlayacağız.
+Ayrıtı $s$ ve hacmi $V = s^3$ olan bir küp alın. Her ayrıtın uzunluğunu 2 katına çıkarın. Yeni küp, @fig:rtx-scale ile gösterildiği gibi eskisinin 8 kopyasından oluşur, bu yüzden hacmi $8V$ olur. Ayrıtı $2s$'dir. Demek ki $\sqrt[3]{8V} = 2\sqrt[3]{V} = \sqrt[3]{8} \cdot \sqrt[3]{V}$ olur. Bir çarpımın küpkökü, küpköklerin çarpımıdır. Bu kısımda bu kuralı ve üç kuralı daha ispatlayacağız.
 
 ::: figure fig:rtx-scale {fig=s18-rtx-scale width=0.85}
 (a) Ayrıtı $s$ ve hacmi $V$ olan bir küp. (b) Ayrıtı $2s$ olan küp 8 kopyadan oluşur, bu yüzden hacmi $8V$ ve $\sqrt[3]{8V} = 2\sqrt[3]{V}$ olur.
 :::
 
-Bütün ispatlar tek bir fikre dayanır. Bir $x$ sayısının $\sqrt[n]{a}$ olduğunu göstermek için $x^n = a$ olduğunu, $n$ çift ise ayrıca $x \ge 0$ olduğunu kontrol edin. @prop:rtx-power-order gereğince başka hiçbir sayı bu testi geçemez. Bu kısımda, çift dereceli bir kök işaretinin altındaki sayılar 0 ya da pozitiftir.
+Bütün ispatlar tek bir fikre dayanır. Bir $x$ sayısının $\sqrt[n]{a}$ olduğunu göstermek için $x^n = a$ olduğunu, $n$ çift ise ayrıca $x \ge 0$ olduğunu kontrol edin. @prop:rtx-power-order gereğince başka hiçbir sayı bu koşulları sağlamaz. Bu kısımda, çift dereceli bir kök işaretinin altındaki sayılar 0 ya da pozitiftir.
 
 ## Çarpımlar ve bölümler
 
 ::: proposition prop:rtx-product (Çarpımın kökü)
-$n \ge 2$ olsun. $a \ge 0$ ve $b \ge 0$ için, $n$ tek sayı ise bütün $a$ ve $b$ gerçek sayıları için şu eşitlik vardır:
+$n \ge 2$ olsun. $a \ge 0$ ve $b \ge 0$ için, $n$ tek sayı ise bütün $a$ ve $b$ gerçek sayıları için şu eşitlik geçerlidir:
 
 $$\sqrt[n]{ab} = \sqrt[n]{a} \cdot \sqrt[n]{b}.$$
 :::
@@ -48,15 +48,15 @@ Bunlar, S15'teki @prop:surd-product ve @prop:surd-quotient önermelerinin her de
 (d) $\sqrt[3]{16} = 2\sqrt[3]{2}$ ve $\sqrt[3]{54} = 3\sqrt[3]{2}$. Bunlar benzer köklü ifadelerdir: dereceleri ve kökün altındaki sayılar aynıdır. Bu yüzden toplam $5\sqrt[3]{2}$ olur.
 :::
 
-S15'teki gibi, bir köklü ifade, kök işaretinin altında 1 dışında $n$. kuvvet olan bir çarpan kalmadığında ve paydada kök bulunmadığında en sade biçimdedir.
+S15'teki gibi, bir köklü ifade şu üç koşulu sağlıyorsa en sade biçimdedir: kök içindeki sayının, 1'den büyük bir doğal sayının $n$. kuvveti olan bir çarpanı yoktur; paydada kök yoktur; kökün derecesi küçültülemez.
 
 ::: example ex:rtx-denominator
-$\dfrac{6}{\sqrt[3]{2}}$ ifadesini paydasında kök kalmayacak biçimde yazın.
+$\dfrac{6}{\sqrt[3]{2}}$ ifadesini paydasında kök kalmayacak biçimde yazın (paydayı rasyonel yapın).
 
 Paydada kökün altında bir küp elde etmemiz gerekir. Payı ve paydayı $\sqrt[3]{4}$ ile çarpın: o zaman $\sqrt[3]{2} \cdot \sqrt[3]{4} = \sqrt[3]{8} = 2$ olur. Demek ki $\dfrac{6}{\sqrt[3]{2}} = \dfrac{6\sqrt[3]{4}}{2} = 3\sqrt[3]{4}$ olur. $\sqrt[3]{2}$ ile çarpmak yetmez, çünkü $\sqrt[3]{2} \cdot \sqrt[3]{2} = \sqrt[3]{4}$ bir doğal sayı değildir.
 :::
 
-## Bir kökün kökü ve bir kökün kuvveti
+## Bir kökün kökü (iç içe kökler) ve bir kökün kuvveti
 
 81'in karekökünün karekökü kaçtır? $\sqrt{9} = 3$ olur, bu da $\sqrt[4]{81}$'e eşittir. @fig:rtx-root-root bunu arka arkaya iki makine olarak gösterir.
 
@@ -80,7 +80,7 @@ $n \ge 2$ bir doğal sayı ve $m$ bir tam sayı olsun. $a \ge 0$ olsun, $m \le 0
 $x = \left(\sqrt[n]{a}\right)^m$ olsun. O zaman $x \ge 0$ olur ve tam sayı üsler için $\left(u^m\right)^n = u^{mn} = \left(u^n\right)^m$ kuralına göre $x^n = \left(\left(\sqrt[n]{a}\right)^n\right)^m = a^m$ olur. Demek ki $x$, $a^m$ sayısının $n$. dereceden köküdür.
 :::
 
-Böylece $\left(\sqrt[3]{8}\right)^2 = 2^2 = 4$ ve $\sqrt[3]{8^2} = \sqrt[3]{64} = 4$ olur. Elle hesaplarken ilk yol daha kolaydır: sayı küçükken önce kökü alın.
+Böylece $\left(\sqrt[3]{8}\right)^2 = 2^2 = 4$ ve $\sqrt[3]{8^2} = \sqrt[3]{64} = 4$ olur. Elle hesaplarken ilk yol daha kolaydır: önce kökü alın, böylece küçük sayılarla çalışırsınız.
 
 ## Toplamlar farklıdır
 

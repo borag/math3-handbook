@@ -1,5 +1,5 @@
 ---
-title: "Daha büyük üs, daha büyük kuvvet verir"
+title: "Taban 1'den büyükse büyük üs, büyük kuvvet verir"
 source: content/S18-exponentials-and-logarithms/03-real-exponents/01-rexp-order.md
 source_hash: "6d53bc04"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -16,9 +16,9 @@ Bölüm 2'de her $b > 0$ tabanı ve her rasyonel $r$ üssü için $b^r$ ifadesin
 $k = -4$ ile $8$ arasında $2^{k/4}$ kuvvetleri, sütunlar olarak. Her sütun, solundaki sütunun $2^{1/4} \approx 1.189$ katıdır. Dört adım yüksekliği iki katına çıkarır: 0, 1 ve 2 konumundaki sütunların yükseklikleri 1, 2 ve 4'tür.
 :::
 
-Resim kuralı düşündürür. İspat için iki adım gerekir. Önce, 1'den büyük bir tabanın pozitif rasyonel kuvvetinin 1'den büyük olduğunu gösteririz. Sonra iki kuvveti bölümleriyle karşılaştırırız.
+Resim kuralı düşündürür. İspat için iki adım gerekir. Önce, 1'den büyük bir tabanın üssü pozitif ve rasyonel olan her kuvvetinin 1'den büyük olduğunu gösteririz. Sonra iki kuvveti bölümleriyle karşılaştırırız.
 
-::: proposition prop:rexp-above-one (1'den büyük bir tabanın pozitif kuvvetleri)
+::: proposition prop:rexp-above-one (1'den büyük bir tabanın üssü pozitif olan kuvvetleri)
 $b > 1$ olsun ve $q > 0$ rasyonel bir sayı olsun. O zaman $b^q > 1$ olur.
 :::
 
@@ -37,7 +37,7 @@ $s - r$ sayısı rasyonel ve pozitiftir, bu yüzden @prop:rexp-above-one gereği
 @fig:rexp-order-proof ispatı bir resim olarak gösterir. $r$ üssünden daha büyük $s$ üssüne geçmek için yüksekliği, 1'den büyük olan $b^{s - r}$ çarpanıyla çarparız.
 
 ::: figure fig:rexp-order-proof {fig=s18-rexp-order-proof width=0.7}
-$b = 2$, $r = \frac{1}{2}$ ve $s = \frac{3}{2}$ için @prop:rexp-order ispatı. $s$ konumundaki nokta, $r$ konumundaki noktanın $2^{s - r} = 2$ katı yüksekliktedir.
+$b = 2$, $r = \frac{1}{2}$ ve $s = \frac{3}{2}$ için @prop:rexp-order ispatı. $s$ üssündeki noktanın yüksekliği, $r$ üssündeki noktanın yüksekliğinin $2^{s - r} = 2$ katıdır.
 :::
 
 S17'nin diliyle kural şunu söyler: $b > 1$ olduğunda rasyonel sayılar üzerinde $r \mapsto b^r$ fonksiyonu [[increasing-function|artandır]].
@@ -68,7 +68,7 @@ $-2$ ile $2$ arasındaki $r = \frac{k}{4}$ değerleri için $(r, b^r)$ noktalar�
 Canan şöyle diyor: “$0.5^3$, $0.5^2$'den büyüktür, çünkü 3, 2'den büyüktür.” Ama $0.5^3 = 0.125$ ve $0.5^2 = 0.25$ olur. “Daha büyük üs, daha büyük kuvvet” kuralı, 1'den büyük bir taban ister. 0 ile 1 arasındaki bir tabanda daha büyük üs, daha küçük kuvvet verir.
 :::
 
-## Eşit kuvvetlerin üsleri eşittir
+## Tabanı aynı olan eşit kuvvetlerin üsleri eşittir
 
 Sıralama kuralının yararlı bir sonucu vardır. Taban 1 olmadığı sürece, birbirinden farklı iki rasyonel üs birbirinden farklı iki kuvvet verir.
 

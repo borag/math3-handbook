@@ -9,48 +9,48 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:cmpd-yearly
-1. $2500 \cdot 1.03^8 \approx 3166.93$.
-2. $20\,000 \cdot 1.05^{-6} \approx 14\,924.31$.
+1. $2500 \cdot 1.03^8 \approx 3166.93$ lira.
+2. $20\,000 \cdot 1.05^{-6} \approx 14\,924.31$ lira.
 3. $(1 + r)^5 = \frac{5000}{4000} = 1.25$ olduğundan $1 + r = 1.25^{1/5} \approx 1.0456$ olur ve faiz oranı yaklaşık $\%4.56$'dır.
-4. Bileşik faizli hesap her yıl kendi tutarının $r$ katı kadar faiz kazanır. @prop:cmpd-beats-simple gereğince bu tutar, en az $P$ olan basit faizli tutardan büyüktür. Basit faizli hesap ise yalnızca $rP$ kazanır. Yani bileşik faizli hesap her yıl daha çok kazanır ve aradaki fark büyür.
+4. Bileşik faizli hesap her yıl kendi tutarının $r$ katı kadar faiz kazanır. @prop:cmpd-beats-simple gereğince bu tutar, en az $P$ olan basit faizli tutardan büyüktür. Basit faizli hesap ise yalnızca $rP$ kazanır. Yani bileşik faizli hesap ikinci yıldan başlayarak her yıl daha çok faiz kazanır ve aradaki fark büyür.
 :::
 
 ::: answer chk:cmpd-periods
-1. $8000 \cdot 1.005^{24} \approx 9017.28$.
+1. $8000 \cdot 1.005^{24} \approx 9017.28$ lira.
 2. Bir dönemin faiz oranı $\%2.5$'tir ve 4 yılda 8 dönem vardır.
 3. @prop:cmpd-split önermesinde $r = 0.12$, $n = 6$ ve $k = 2$ alın: $1.01^{12} > 1.02^6$. Hesap makinesi $1.01^{12} \approx 1.12683$ ve $1.02^6 \approx 1.12616$ verir.
-4. Küçük bir $s$ için $s^2$ karesi $s$'den çok daha küçüktür. Örneğin $s = 0.01$ için $\frac{s^2}{4} = 0.000025$ olur ve bu, $s$'den 400 kat küçüktür.
+4. Küçük bir $s$ için $s^2$ karesi $s$'den çok daha küçüktür. Örneğin $s = 0.01$ için $\frac{s^2}{4} = 0.000025$ olur ve bu, $s$'nin 400'de 1'idir.
 :::
 
 ::: answer chk:cmpd-effective
 1. $1.02^4 - 1 \approx 0.0824$, yani $\%8.24$.
-2. $\left(1 + \frac{0.049}{12}\right)^{12} \approx 1.05012$. Demek ki aylık eklenen $\%4.9$ daha iyidir, ama fark küçüktür.
+2. $\left(1 + \frac{0.049}{12}\right)^{12} \approx 1.05012$. Demek ki faizin aylık eklendiği yıllık $\%4.9$ daha iyidir, ama fark küçüktür.
 3. $1.015^{12} - 1 \approx 0.1956$, yani $\%19.56$.
-4. 9 ay, yılın $\frac34$'üdür: $2000 \cdot 1.06^{3/4} \approx 2089.34$.
+4. 9 ay, yılın $\frac34$'üdür: $2000 \cdot 1.06^{3/4} \approx 2089.34$ lira.
 :::
 
 ::: answer chk:cmpd-saving
 1. $\frac{3^8 - 1}{3 - 1} = \frac{6560}{2} = 3280$.
-2. $500 \cdot \frac{1.03^6 - 1}{0.03} \approx 3234.20$.
-3. $R = \frac{4000 \cdot 0.06 \cdot 1.06^3}{1.06^3 - 1} \approx 1496.44$.
+2. $500 \cdot \frac{1.03^6 - 1}{0.03} \approx 3234.20$ lira.
+3. $R = \frac{4000 \cdot 0.06 \cdot 1.06^3}{1.06^3 - 1} \approx 1496.44$ lira.
 4. Her yılın faizi, borcun $r$ katıdır. Borç azalır, bu yüzden faiz de azalır ve aynı ödemenin daha büyük bir kısmı borca gider.
 :::
 
 ::: answer chk:cmpd-depreciation
-1. $600 \cdot 0.75^3 = 253.125 \approx 253.13$.
+1. $30\,000 \cdot 0.75^3 = 12\,656.25$ lira.
 2. $0.88^5 \approx 0.5277$, yani yaklaşık $\%52.77$.
-3. $1000 \cdot 1.02^{-10} \approx 820.35$.
+3. $1000 \cdot 1.02^{-10} \approx 820.35$ lira.
 4. $1.1^{10} \approx 2.5937$. Evet, $2.4414$ ile $2.6130$ arasındadır. @prop:cmpd-split bunu ispatlamaz, çünkü 10, 4'ün katı değildir ve 12, 10'un katı değildir.
 :::
 
 ## Alıştırmalar
 
 ::: solution exr:cmpd-amounts
-(a) $3000 \cdot 1.04^6 \approx 3795.96$. (b) $3000 \cdot 1.01^{24} \approx 3809.20$. (c) $3000 \cdot \left(1 + \frac{0.04}{12}\right)^{72} \approx 3812.23$.
+(a) $3000 \cdot 1.04^6 \approx 3795.96$ lira. (b) $3000 \cdot 1.01^{24} \approx 3809.20$ lira. (c) $3000 \cdot \left(1 + \frac{0.04}{12}\right)^{72} \approx 3812.23$ lira.
 :::
 
 ::: solution exr:cmpd-present-values
-$\%3$'te: $15\,000 \cdot 1.03^{-10} \approx 11\,161.41$. $\%6$'da: $15\,000 \cdot 1.06^{-10} \approx 8375.92$. Faiz oranı yüksek olunca daha küçük bir tutar aynı 15 000'e ulaşır.
+$\%3$'te: $15\,000 \cdot 1.03^{-10} \approx 11\,161.41$. $\%6$'da: $15\,000 \cdot 1.06^{-10} \approx 8375.92$. Faiz oranı yüksek olunca daha küçük bir tutar aynı 15 000 liraya ulaşır.
 :::
 
 ::: solution exr:cmpd-effective-rates
@@ -62,11 +62,11 @@ $\%3$'te: $15\,000 \cdot 1.03^{-10} \approx 11\,161.41$. $\%6$'da: $15\,000 \cdo
 :::
 
 ::: solution exr:cmpd-laptop
-1, 2, 3 ve 4 yıl sonra değerler 1050, 735, 514.50 ve 360.15'tir. 5 yıl sonra değer yaklaşık 252.10'dur, yani değer ilk kez 5 yıl sonra 300'ün altına düşer.
+1, 2, 3 ve 4 yıl sonra değerler 21 000, 14 700, 10 290 ve 7203 liradır. 5 yıl sonra değer 5042.10 liradır, yani değer ilk kez 5 yıl sonra 6000 liranın altına düşer.
 :::
 
 ::: solution exr:cmpd-simple-compound
-Basit faiz: $5000 \cdot 1.7 = 8500$. Bileşik faiz: $5000 \cdot 1.07^{10} \approx 9835.76$. Faizin faizi yaklaşık 1335.76'dır.
+Basit faiz: $5000 \cdot 1.7 = 8500$. Bileşik faiz: $5000 \cdot 1.07^{10} \approx 9835.76$. Faizin faizi yaklaşık 1335.76 liradır.
 :::
 
 ::: solution exr:cmpd-double-rate
@@ -82,15 +82,15 @@ A: $\%7$. B: $\left(1 + \frac{0.068}{12}\right)^{12} - 1 \approx \%7.016$. C: $\
 :::
 
 ::: solution exr:cmpd-monthly-plan
-@prop:cmpd-savings önermesiyle dönem olarak ayları kullanın: $D = 100$, oran $0.005$ ve $n = 60$. O zaman $S = 100 \cdot \frac{1.005^{60} - 1}{0.005} \approx 6977.00$. Yatırılan para 6000'dir, bu yüzden faiz yaklaşık 977.00 olur.
+@prop:cmpd-savings önermesiyle dönem olarak ayları kullanın: $D = 100$, oran $0.005$ ve $n = 60$. O zaman $S = 100 \cdot \frac{1.005^{60} - 1}{0.005} \approx 6977.00$ lira olur. Yatırılan para 6000 liradır, bu yüzden faiz yaklaşık 977.00 liradır.
 :::
 
 ::: solution exr:cmpd-car-loan
-Dönem olarak aylar, $m = 1.005$ ve $n = 36$ ile: $R = \frac{15\,000 \cdot 0.005 \cdot 1.005^{36}}{1.005^{36} - 1} \approx 456.33$. Ödemelerin toplamı yaklaşık $36 \cdot 456.33 = 16\,427.88$ eder, yani faiz yaklaşık 1428'dir.
+Dönem olarak aylar, $m = 1.005$ ve $n = 36$ ile: $R = \frac{1\,500\,000 \cdot 0.005 \cdot 1.005^{36}}{1.005^{36} - 1} \approx 45\,632.91$ lira olur. Ödemelerin toplamı yaklaşık $36 \cdot 45\,632.91 = 1\,642\,784.76$ lira eder, yani faiz yaklaşık 142 784.76 liradır.
 :::
 
 ::: solution exr:cmpd-real-growth
-Bir yılda birikim 1.04 çarpanıyla, fiyatlar 1.025 çarpanıyla büyür. Böylece gerçek değer $\frac{1.04}{1.025} \approx 1.0146$ çarpanıyla, yani yılda yaklaşık $\%1.46$ büyür. 10 yıl sonra: $10\,000 \cdot \left(\frac{1.04}{1.025}\right)^{10} \approx 11\,563.64$.
+Bir yılda birikim 1.04 çarpanıyla, fiyatlar 1.025 çarpanıyla büyür. Böylece reel değer $\frac{1.04}{1.025} \approx 1.0146$ çarpanıyla, yani yılda yaklaşık $\%1.46$ büyür. 10 yıl sonra: $10\,000 \cdot \left(\frac{1.04}{1.025}\right)^{10} \approx 11\,563.64$ lira.
 :::
 
 ::: solution exr:cmpd-half-value
@@ -98,11 +98,11 @@ $0.85^4 \approx 0.522$ ve $0.85^5 \approx 0.444$, bu yüzden değer ilk kez 5 y�
 :::
 
 ::: solution exr:cmpd-start-of-year
-$m = 1 + r$ olsun. $k$. yılın başındaki para $n - k + 1$ yıl faiz kazanır, bu yüzden $D m^{n-k+1}$ olur. Toplam, @prop:cmpd-sum gereğince $D(m + m^2 + \dots + m^n) = D m (1 + m + \dots + m^{n-1}) = D(1 + r) \cdot \frac{(1 + r)^n - 1}{r}$ eder. Her para, @prop:cmpd-savings önermesindekinden bir yıl önce yatırıldığı için toplam $1 + r$ kat daha büyüktür.
+$m = 1 + r$ olsun. $k$. yılın başındaki para $n - k + 1$ yıl faiz kazanır, bu yüzden $D m^{n-k+1}$ olur. Toplam, @prop:cmpd-sum gereğince $D(m + m^2 + \dots + m^n) = D m (1 + m + \dots + m^{n-1}) = D(1 + r) \cdot \frac{(1 + r)^n - 1}{r}$ eder. Her para, @prop:cmpd-savings önermesindekinden bir yıl önce yatırıldığı için toplam, oradaki toplamın $1 + r$ katıdır.
 :::
 
 ::: solution exr:cmpd-two-accounts
-B'de $6000 \cdot 1.06^t$, A'da $10\,000 \cdot 1.03^t$ vardır. Oranları $0.6 \cdot \left(\frac{1.06}{1.03}\right)^t$ olur. $\frac{1.06}{1.03} > 1$ çarpanı bu oranı her sınırın üstüne çıkarır, bu yüzden oran 1'i geçer. 17 yıl sonra B'de yaklaşık 16 156.64, A'da yaklaşık 16 528.48 vardır. 18 yıl sonra B'de yaklaşık 17 126.03, A'da yaklaşık 17 024.33 vardır. Yani B'deki para ilk kez 18. yılda daha çok olur.
+B'de $6000 \cdot 1.06^t$, A'da $10\,000 \cdot 1.03^t$ vardır. Oranları $0.6 \cdot \left(\frac{1.06}{1.03}\right)^t$ olur. $\frac{1.06}{1.03} > 1$ çarpanı bu oranı her sınırın üstüne çıkarır, bu yüzden oran 1'i geçer. 17 yıl sonra B'de yaklaşık 16 156.64 lira, A'da yaklaşık 16 528.48 lira vardır. 18 yıl sonra B'de yaklaşık 17 126.03 lira, A'da yaklaşık 17 024.33 lira vardır. Yani B'deki para ilk kez 18. yılın sonunda daha çok olur.
 :::
 
 ::: hint exr:cmpd-loan-present
@@ -110,7 +110,7 @@ $\frac{R}{m}$ çarpanını dışarı alın ve @prop:cmpd-sum önermesini $\frac1
 :::
 
 ::: hint exr:cmpd-forever
-$B_k = \left(L - \frac{R}{r}\right) m^k + \frac{R}{r}$ yazın. $L - \frac{R}{r}$ ifadesinin işareti üç durumu belirler ve @prop:dbl-bernoulli gereğince $m^k \ge 1 + kr$ olur. Ödül fonu için $\frac{5000}{0.04} = 125\,000$ gerekir.
+$B_k = \left(L - \frac{R}{r}\right) m^k + \frac{R}{r}$ yazın. $L - \frac{R}{r}$ ifadesinin işareti üç durumu belirler ve @prop:dbl-bernoulli gereğince $m^k \ge 1 + kr$ olur. Ödül fonu için $\frac{5000}{0.04} = 125\,000$ lira gerekir.
 :::
 
 ::: hint exr:cmpd-ceiling

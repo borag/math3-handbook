@@ -6,21 +6,21 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$2^x = 10$ eşitliğini sağlayan $x$ sayısı vardır ve tektir; @thm:logd-exists teoremi bunu gösterir. Bu sayıyı kökler ve kesirlerle yazamayız, bu yüzden bir ada layıktır. Adı, 10'un 2 tabanına göre logaritmasıdır.
+$2^x = 10$ eşitliğini sağlayan $x$ sayısı vardır ve tektir; @thm:logd-exists teoremi bunu gösterir. Bu sayıyı kökler ve kesirlerle yazamayız, bu yüzden ona bir ad vereceğiz. Adı, 10'un 2 tabanına göre logaritmasıdır.
 
 ## Tanım
 
 ::: definition def:logd-log (Logaritma)
-$b > 0$ ve $b \ne 1$ olsun, $y > 0$ olsun. $y$'nin $b$ tabanına göre **logaritma**sı, $b^x = y$ eşitliğini sağlayan tek gerçek sayı $x$'tir. Bunu $\log_b y$ diye yazarız. Yani şu iki eşitlik aynı anlama gelir:
-$$\log_b y = x \quad \text{şu demektir:} \quad b^x = y.$$
+$b > 0$ ve $b \ne 1$ olsun, $y > 0$ olsun. $y$'nin $b$ tabanına göre **logaritma**sı, $b^x = y$ eşitliğini sağlayan tek gerçek sayı $x$'tir. Bunu $\log_b y$ diye yazarız. Yani şu iki eşitlik aynı şeyi söyler:
+$$\log_b y = x \quad \text{ile} \quad b^x = y.$$
 :::
 
-$b$ sayısı, kuvvetin tabanı olduğu gibi aynı zamanda **logaritmanın tabanı**dır. Logaritmanın kendisi bir üstür: $\log_b y$, $b$'yi $y$ yapan üstür. $\log_2 10$ ifadesini “10'un 2 tabanına göre logaritması” ya da “2 tabanında log 10” diye okuyun.
+$b$ sayısı, kuvvetin tabanı olduğu gibi aynı zamanda **logaritmanın tabanı**dır. Logaritmanın kendisi bir üstür: $\log_b y$, $b$'yi $y$ yapan üstür. $\log_2 10$ ifadesini “10'un 2 tabanına göre logaritması” ya da “logaritma 2 tabanında 10” diye okuyun.
 
 @fig:logd-scales tanımı iki ölçek olarak gösteriyor. Üst ölçekte $2^x$ kuvvetleri durur. Alt ölçekte bunların üsleri durur. 2 tabanına göre logaritma, üst ölçekteki bir sayıyı okur ve onun altındaki sayıyı verir.
 
 ::: figure fig:logd-scales {fig=s18-logd-scales width=1}
-İki ölçek. Üst ölçek $\frac{1}{4}, \frac{1}{2}, 1, 2, 4, 8, 16$ kuvvetlerini, alt ölçek de bunların üslerini, yani $-2, -1, 0, 1, 2, 3, 4$ sayılarını gösterir. 2 tabanına göre logaritma aşağı iner: $\log_2 8 = 3$ ve $\log_2 \frac{1}{4} = -2$. 10 sayısı $\log_2 10 \approx 3.32$ değerinin üstünde durur.
+İki ölçek. Üst ölçek $\frac{1}{4}, \frac{1}{2}, 1, 2, 4, 8, 16$ kuvvetlerini, alt ölçek de bunların üslerini, yani $-2, -1, 0, 1, 2, 3, 4$ sayılarını gösterir. 2 tabanına göre logaritma aşağı iner: $\log_2 8 = 3$ ve $\log_2 \frac{1}{4} = -2$. 10 sayısının tam altında $\log_2 10 \approx 3.32$ değeri bulunur.
 :::
 
 ::: example ex:logd-compute
@@ -41,11 +41,11 @@ Her logaritmayı hesaplayın. Her durumda sayıyı tabanın bir kuvveti olarak y
 
 Logaritma, bir kuvvet hakkındaki cümleyi bir üs hakkındaki cümleye çevirir: $2^5 = 32$ ile $\log_2 32 = 5$ aynı şeyi söyler. $b^0 = 1$ ve $b^1 = b$ olduğundan her taban için $\log_b 1 = 0$ ve $\log_b b = 1$ olur.
 
-## Birbirini geri alan iki kural
+## Üs alma ile logaritma birbirinin tersidir: iki kural
 
-Tanım, hemen iki kural verir. Bu kurallar kuvvetin ve logaritmanın birbirini geri aldığını söyler.
+Tanım, hemen iki kural verir. Bu kurallar, üstel fonksiyon ile logaritma fonksiyonunun birbirinin tersi olduğunu söyler.
 
-::: proposition prop:logd-cancel (Kuvvet ve logaritma birbirini geri alır)
+::: proposition prop:logd-cancel (Üstel fonksiyon ile logaritma fonksiyonu birbirinin tersidir)
 $b > 0$ ve $b \ne 1$ olsun.
 
 (a) Her $y > 0$ için $b^{\log_b y} = y$.
@@ -59,10 +59,10 @@ $b > 0$ ve $b \ne 1$ olsun.
 (b) $b^x$ sayısı pozitiftir, bu yüzden logaritması vardır. @def:logd-log gereğince $\log_b b^x$, $b^t = b^x$ eşitliğini sağlayan tek $t$ üssüdür. $t = x$ sayısı bu özelliğe sahiptir ve @thm:logd-exists gereğince böyle tek bir sayı vardır. Yani $\log_b b^x = x$.
 :::
 
-@fig:logd-machines iki kuralı arka arkaya iki makine olarak gösteriyor. İlk makine $b$'yi girdinin kuvvetine yükseltir. İkincisi $b$ tabanına göre logaritma alır. İkisi birlikte, hangi sırayla olursa olsun, girdiyi geri verir.
+@fig:logd-machines iki kuralı arka arkaya iki makine olarak gösteriyor. İlk makine, $b$'nin üssüne girdiyi yazar: $x$ girerse $b^x$ çıkar. İkincisi $b$ tabanına göre logaritma alır. İkisi birlikte, hangi sırayla olursa olsun, girdiyi geri verir.
 
 ::: figure fig:logd-machines {fig=s18-logd-machines width=1}
-Kuvvet ve logaritma birbirini geri alır. (a) 3 girdisi “2'nin kuvveti” makinesine girer ve 8 çıkar. “$\log_2$” makinesi 8'i yeniden 3'e çevirir. (b) Öbür sırayla, 10 sayısı $\log_2 10 \approx 3.32$ olur ve $2^{3.32\ldots}$ yine 10'dur.
+Üstel fonksiyon ile logaritma fonksiyonu birbirinin tersidir. (a) 3 girdisi “2 üzeri” makinesine girer ve 8 çıkar. “$\log_2$” makinesi 8'i yeniden 3'e çevirir. (b) Öbür sırayla, 10 sayısı $\log_2 10 \approx 3.32$ olur ve $2^{3.32\ldots}$ yine 10'dur.
 :::
 
 ::: example ex:logd-cancel

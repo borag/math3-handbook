@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$2^{100}$ mü daha büyük, $3^{60}$ mı? $2^{\sqrt{3}}$ mü daha büyük, $3^{\sqrt{2}}$ mi? İkinci soruyu bir hesap makinesi cevaplar ama daha büyük sayılarda makine taşar. Bu bölümün kuralları her iki soruyu da hesap makinesi olmadan cevaplar. İki araç var: tabanları aynı olan kuvvetleri üslerine göre karşılaştırın, üsleri aynı olan kuvvetleri tabanlarına göre karşılaştırın.
+$2^{100}$ mü daha büyük, $3^{60}$ mı? $2^{\sqrt{3}}$ mü daha büyük, $3^{\sqrt{2}}$ mi? İkinci soruyu hesap makinesiyle cevaplayabiliriz ama çok büyük sayılarda makine hata verir. Bu bölümün kuralları her iki soruyu da hesap makinesi olmadan cevaplar. İki araç var: tabanları aynı olan kuvvetleri üslerine göre karşılaştırın, üsleri aynı olan kuvvetleri tabanlarına göre karşılaştırın.
 
 ## Taban aynı olduğunda
 
-Taban aynı olduğunda @prop:rexp-order-real karar verir. Taban 1'den büyükse büyük üs kazanır, taban 1'den küçükse küçük üs kazanır.
+Taban aynı olduğunda gerçek üsler için sıralama kuralı karar verir: $b > 1$ için @prop:rexp-order-real, $0 < b < 1$ için Kısım 3.4'teki ters sıralama. Taban 1'den büyükse büyük üs kazanır, taban 1'den küçükse küçük üs kazanır.
 
 ::: example ex:rexp-same-base
 (a) $2^{\sqrt{3}}$ mü, $2^{1.8}$ mi? $1.8^2 = 3.24 > 3$ olduğu için $\sqrt{3} < 1.8$ olur. Taban 2, 1'den büyüktür, bu yüzden $2^{\sqrt{3}} < 2^{1.8}$ olur.
@@ -31,7 +31,7 @@ $\frac{c}{a}$ sayısı 1'den büyüktür. Tabanların çarpımı kuralına göre
 @fig:rexp-cross içindeki resim, önermeyi $y = 2^x$ ve $y = 3^x$ grafikleri üzerinde gösterir. Grafikler $(0, 1)$ noktasında kesişir. Sağ tarafta büyük taban daha yüksek grafiği verir, sol tarafta daha alçak grafiği verir.
 
 ::: figure fig:rexp-cross {fig=s18-rexp-cross width=0.75}
-$y = 2^x$ ve $y = 3^x$ grafikleri $(0, 1)$ noktasında kesişir. $x = 1.5$ için $3^x$ grafiği $2^x$ grafiğinin üstündedir. $x = -1.5$ için altındadır.
+$y = 2^x$ ve $y = 3^x$ grafikleri $(0, 1)$ noktasında kesişir. $x = 1.5$ için $3^x$ grafiği $2^x$ grafiğinin yukarısındadır. $x = -1.5$ için aşağısındadır.
 :::
 
 ::: pitfall pit:rexp-larger-base (Büyük taban her zaman büyük kuvvet verir)
@@ -53,7 +53,7 @@ $32 > 27$ ve 20 üssü pozitif olduğu için $2^{100} > 3^{60}$ olur. @fig:rexp-
 :::
 
 ::: example ex:rexp-roots-race
-$2^{\sqrt{3}}$ ile $3^{\sqrt{2}}$ sayılarını karşılaştırın. İkisinin de pozitif $\sqrt{3}$ kuvvetini alın. @prop:rexp-base-order bunun sıralamayı koruduğunu söyler. Kuvvetin kuvveti kuralına göre şunu buluruz:
+$2^{\sqrt{3}}$ ile $3^{\sqrt{2}}$ sayılarını karşılaştırın. İki sayının da $\sqrt{3}$ üslü kuvvetini alın. $\sqrt{3} > 0$ olduğu için @prop:rexp-base-order önermesine göre sıralama değişmez. Kuvvetin kuvveti kuralına göre şunu buluruz:
 $$\left(2^{\sqrt{3}}\right)^{\sqrt{3}} = 2^3 = 8, \qquad \left(3^{\sqrt{2}}\right)^{\sqrt{3}} = 3^{\sqrt{6}}.$$
 $6 > 4$ olduğu için $\sqrt{6} > 2$ olur, bu yüzden $3^{\sqrt{6}} > 3^2 = 9 > 8$ bulunur. Demek ki $3^{\sqrt{2}} > 2^{\sqrt{3}}$ olur. Hesap makinesi de aynı sonucu verir: $3^{\sqrt{2}} \approx 4.73$ ve $2^{\sqrt{3}} \approx 3.32$.
 :::

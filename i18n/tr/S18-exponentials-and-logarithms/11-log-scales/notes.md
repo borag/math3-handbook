@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Bu bölümün en eski ölçeği yıldızların ölçeğidir. Antik çağın gökbilimcileri gözle görülen yıldızları gözle altı kadire ayırıyordu. 1856'da Norman Pogson, Oxford'daki Radcliffe Gözlemevi'nde asistandı. 36 küçük gezegenin parlaklığını yayımladı ve birinci kadirden bir yıldızın, altıncı kadirden bir yıldızdan tam 100 kat parlak olduğunu önerdi [@pogson1856]. $100^{1/5} \approx 2.512$ oranı, ölçeğin kuralı olarak bugün de geçerlidir.
+Bu bölümün en eski ölçeği yıldızların ölçeğidir. Antik çağın gökbilimcileri gözle görülen yıldızları gözle altı kadire ayırıyordu. 1856'da Norman Pogson, Oxford'daki Radcliffe Gözlemevi'nde asistandı. 36 küçük gezegenin parlaklığını yayımladı ve birinci kadirden bir yıldızın parlaklığının, altıncı kadirden bir yıldızın parlaklığının tam 100 katı olmasını önerdi [@pogson1856]. $100^{1/5} \approx 2.512$ oranı, ölçeğin kuralı olarak bugün de geçerlidir.
 
 1909'da Danimarkalı kimyager Søren Sørensen, Kopenhag'daki Carlsberg Laboratuvarı'nın kimya bölümünün başındaydı. Enzimlerin hızının bir çözeltinin asitliğine nasıl bağlı olduğunu inceledi. Hidrojen iyonlarının derişimini bir elektrotla ölçtü ve bu derişimin negatif onluk logaritmasına hidrojen iyonu üssü adını verdi [@sorensen1909, s. 133]. Bunu H indisli bir p ile yazdı, biz bugün pH yazıyoruz. Üzerinde çalıştığı değerlerin hepsi 1'den çok küçüktü, bu yüzden logaritma ona kullanışlı sayılar verdi.
 

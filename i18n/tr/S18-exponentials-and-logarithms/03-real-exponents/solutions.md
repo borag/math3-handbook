@@ -32,8 +32,8 @@ reviewed_by: ""
 ::: answer chk:rexp-bases
 1. $\left(\frac{1}{3}\right)^{\pi} = 3^{-\pi}$. Taban $\frac{1}{3}$, 1'den küçüktür ve $\pi > 3$ olduğu için $\left(\frac{1}{3}\right)^{\pi} < \left(\frac{1}{3}\right)^3$.
 2. $(0, 1)$ ve $(-1, 2)$ grafiğin üzerindedir. $(1, 2)$ noktası grafikte değildir, çünkü $\left(\frac{1}{2}\right)^1 = \frac{1}{2}$.
-3. $\sqrt[3]{-2} \approx -1.26$, eksenin altındadır. $\left(\sqrt[3]{-2}\right)^2 \approx 1.59$, üstündedir. $(-2)^1 = -2$, altındadır.
-4. $\sqrt{2}$ üssünün yakınında, paydası tek sayı olan $-3$ kuvvetleri hem $3^{\sqrt{2}}$'ye hem de $-3^{\sqrt{2}}$'ye yaklaşır, bu yüzden sıkıştırma olmaz. @prop:rexp-no-negative önermesindeki gibi üs kuralları da bozulurdu.
+3. $\sqrt[3]{-2} \approx -1.26$, eksenin altındadır. $\left(\sqrt[3]{-2}\right)^2 \approx 1.59$, yukarısındadır. $(-2)^1 = -2$, aşağısındadır.
+4. $\sqrt{2}$'ye yakın ve paydası tek sayı olan üslerde $-3$'ün kuvvetlerinin bir bölümü $3^{\sqrt{2}}$'ye, bir bölümü $-3^{\sqrt{2}}$'ye yaklaşır; bu yüzden sıkıştırma olmaz. @prop:rexp-no-negative önermesindeki gibi üs kuralları da bozulurdu.
 :::
 
 ::: answer chk:rexp-compare
@@ -86,7 +86,7 @@ $\sqrt{2}^{\,\sqrt{3}} = 2^{\sqrt{3}/2}$ ve $\sqrt{3}^{\,\sqrt{2}} = 3^{\sqrt{2}
 :::
 
 ::: solution exr:rexp-width
-Bir satırın üsleri $r$ ve $s = r + \frac{1}{10^k}$ olsun, $r < 1.5$. Genişliği, @prop:rexp-root-bound önermesine göre $3^r\left(3^{1/10^k} - 1\right) \le 3^{1.5} \cdot \frac{2}{10^k}$ olur. $3^{1.5} = 3\sqrt{3} < 5.2$ olduğundan genişlik $\frac{10.4}{10^k} < \frac{11}{10^k}$'ten küçüktür. $k = 5$ için bu $0.00011 < 0.001$ olur, yani 5 ondalık basamak yeter.
+Bir satırın üsleri $r$ ve $s = r + \frac{1}{10^k}$ olsun, $r < 1.5$. Genişliği, @prop:rexp-root-bound önermesine göre $3^r\left(3^{1/10^k} - 1\right) \le 3^{1.5} \cdot \frac{2}{10^k}$ olur. $3^{1.5} = 3\sqrt{3} < 5.2$ olduğundan genişlik $10.4/10^k$ sayısından, dolayısıyla $11/10^k$ sayısından da küçüktür. $k = 5$ için bu $0.00011 < 0.001$ olur, yani 5 ondalık basamak yeter.
 :::
 
 ::: solution exr:rexp-solve-real

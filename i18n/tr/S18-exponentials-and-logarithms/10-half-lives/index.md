@@ -12,7 +12,7 @@ Bir fincan kahvede yaklaşık 100 mg kafein vardır. Vücut kafeini yavaş yava�
 Bir fincan kahvedeki kafeinin vücuttaki miktarı; yarı ömür 5 saattir. Her 5 saatte miktar yarıya düşer: 100, 50, 25, 12.5 ve 6.25 mg. İlk 5 saatte vücut 50 mg atar, saat 23:00 ile 4:00 arasında ise yalnızca 6.25 mg atar.
 :::
 
-Yalnızca 10 mg, yani fincanın onda biri ne zaman kalır? Grafik şunu söylüyor: 15 saatten sonra ve 20 saatten önce. Peki tam olarak ne zaman? Ayrıca vücut ilk adımda 50 mg, dördüncü adımda yaklaşık 6 mg atarken, 5 saatlik adımlar başta ve sonda neden eşit? Bu bölümde iki soruyu da cevaplıyoruz. İlk sorunun cevabı $5 \log_2 10 \approx 16.6$ saattir, yani ertesi gece saat 0:36 civarı.
+Yalnızca 10 mg, yani fincanın onda biri ne zaman kalır? Grafik şunu söylüyor: 15 saatten sonra ve 20 saatten önce. Peki tam olarak ne zaman? Ayrıca vücut ilk adımda 50 mg, dördüncü adımda yaklaşık 6 mg atarken, 5 saatlik adımlar başta ve sonda neden eşit? Bu bölümde iki soruyu da cevaplıyoruz. İlk sorunun cevabı $5 \log_2 10 \approx 16.6$ saattir, yani o gece, gece yarısını biraz geçe, 0:37 civarı.
 
 ::: note {for=teachers}
 @sec:hlf-doubling-time ve @sec:hlf-half-life bölümün çekirdeğidir. İki ispat da $b^{t + s} = b^t b^s$ eşitliğinden gelir ve öğrenciler başlangıç anı $t$'nin sadeleştiğini görmelidir. @sec:hlf-rule-of-70, 70 kuralını $\ln(1 + r)$ için sınırlarla ispatlar ve $e^x > 1 + x$ eşitsizliğini N1 Analiz cildinden alır. @sec:hlf-dating, yarı ömrü karbon-14 ile yaş tayinine uygular. @sec:hlf-semi-log için yarı logaritmik kâğıtla ya da bir hesap tablosuyla yapılacak bir ders gerekir. @ex:hlf-dice örneğindeki zarlar iyi bir sınıf deneyi olur.
@@ -22,7 +22,7 @@ Yalnızca 10 mg, yani fincanın onda biri ne zaman kalır? Grafik şunu söylüy
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-1. bir üstel modelin her başlangıçtan aynı sürede ikiye katlandığını ya da yarıya indiğini ispatlamak ve bu süreyi logaritmalarla hesaplamak;
+1. bir üstel modelde niceliğin, hangi andan başlarsak başlayalım, aynı sürede ikiye katlandığını ya da yarıya indiğini ispatlamak ve bu süreyi logaritmalarla hesaplamak;
 2. bir modeli $a \cdot 2^{t/T}$ ya da $a \left(\frac12\right)^{t/H}$ biçiminde yazmak ve iki ölçümden $T$ ya da $H$ değerini bulmak;
 3. 70 kuralını kullanmak, neden işe yaradığını açıklamak ve hatası için bir sınır vermek;
 4. bir örneğin yaşını karbon-14 oranından bulmak;

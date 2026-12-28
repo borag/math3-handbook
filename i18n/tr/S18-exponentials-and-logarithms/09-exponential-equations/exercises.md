@@ -11,7 +11,7 @@ Her iki tarafı tek bir tabanla yazarak çözün. (a) $2^{x + 1} = 32$. (b) $3^x
 :::
 
 ::: exercise exr:xeq-one-power {level=1}
-Çözün. Kesin cevabı ve üç ondalık basamaklı bir yaklaşımı verin. (a) $2^x = 10$. (b) $5 \cdot 3^x = 60$. (c) $e^{2x} = 7$.
+Çözün. Tam cevabı ve üç ondalık basamaklı bir yaklaşımı verin. (a) $2^x = 10$. (b) $5 \cdot 3^x = 60$. (c) $e^{2x} = 7$.
 :::
 
 ::: exercise exr:xeq-no-solution {level=1}
@@ -31,7 +31,7 @@ Her denklem için $u = 2^x$ olmak üzere $u$ cinsinden ikinci dereceden denklemi
 :::
 
 ::: exercise exr:xeq-two-powers {level=2}
-$3^{x + 1} = 5^x$ denklemini çözün. Kesin cevabı ve ondalık bir yaklaşımı verin.
+$3^{x + 1} = 5^x$ denklemini çözün. Tam cevabı ve ondalık bir yaklaşımı verin.
 :::
 
 ::: exercise exr:xeq-quad-a {level=2}
@@ -51,7 +51,7 @@ Ayşe, $\log_2 (x + 1) + \log_2 (x - 1) = 3$ denklemini çözüyor. $x^2 - 1 = 8
 :::
 
 ::: exercise exr:xeq-overtake {level=2}
-A hesabına yıllık $\%6$ faizle 1000 yatırılıyor. B hesabına yıllık $\%4$ faizle 1500 yatırılıyor. Kaç tam yıl sonra A hesabındaki para B hesabındakinden fazla olur?
+A hesabına yıllık $\%6$ faizle 1000 lira yatırılıyor. B hesabına yıllık $\%4$ faizle 1500 lira yatırılıyor. Kaç tam yıl sonra A hesabındaki para B hesabındakinden fazla olur?
 :::
 
 ::: exercise exr:xeq-rule-70 {level=2}
@@ -67,7 +67,7 @@ $\log_x 27 = 3$ ve $\log_x 8 = -3$ denklemlerini çözün. Tabanın neden poziti
 :::
 
 ::: exercise exr:xeq-count-k {level=3}
-$k$ sayısının hangi değerleri için $4^x - 2^{x + 1} = k$ denkleminin çözümü yoktur, tek bir çözümü vardır, iki çözümü vardır?
+$4^x - 2^{x + 1} = k$ denkleminin $k$'nin hangi değerleri için çözümü yoktur, hangi değerleri için tek bir çözümü vardır, hangi değerleri için iki çözümü vardır?
 :::
 
 ::: exercise exr:xeq-power-log {level=3}
@@ -85,5 +85,5 @@ $3 \cdot 4^x + 2 \cdot 9^x = 5 \cdot 6^x$ denklemini çözün.
 ## Konuşalım
 
 1. Sam şöyle diyor: “Bir denklemin iki tarafının logaritmasını her zaman alabiliriz.” Bu ne zaman yanlıştır? Bir örnek verin.
-2. Neden yalnızca 4.059 ondalık yaklaşımını değil, $\log_2 \frac{50}{3}$ kesin cevabını da veriyoruz?
+2. Neden yalnızca 4.059 ondalık yaklaşımını değil, $\log_2 \frac{50}{3}$ tam cevabını da veriyoruz?
 3. $2^x = x^2$ denkleminin çözümleri 2 ve 4'tür, ayrıca $-1$ ile 0 arasında üçüncü bir çözümü vardır. Hiçbir logaritma üçüncü çözümü vermez. Onu iki ondalık basamağa kadar nasıl bulabilirsiniz?

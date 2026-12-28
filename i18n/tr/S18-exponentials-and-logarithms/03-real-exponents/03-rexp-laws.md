@@ -10,7 +10,7 @@ $b^x$ ifadesini gerçek $x$ için, sıralama kuralı doğru kalacak biçimde kur
 
 ## Gerçek üsler için sıralama kuralı
 
-Sayı doğrusu hakkında bir olguya ihtiyacımız var: birbirinden farklı iki gerçek sayının arasında her zaman bir rasyonel sayı vardır. $x < y$ için $y$'nin ondalık yazılışını yeterince basamak sonra kesin. Kesilen sayı bir kesirdir, $y$'den büyük değildir ve kesme yeterince geç yapılırsa $x$'ten büyüktür.
+Sayı doğrusunun bir özelliğine ihtiyacımız var: birbirinden farklı iki gerçek sayının arasında her zaman bir rasyonel sayı vardır. $x < y$ için ikisinin tam ortasındaki $m = \frac{x + y}{2}$ sayısını alın ve $m$'nin ondalık yazılışını $k$ basamak sonra kesin. Kesilen sayı bir kesirdir ve $m$'den farkı $\frac{1}{10^k}$ sayısından küçüktür. $k$ yeterince büyükse bu sayı $x$ ile $y$ arasında kalır.
 
 ::: proposition prop:rexp-order-real (Gerçek üsler için sıralama kuralı)
 $b > 1$ olsun ve $x < y$ gerçek sayılar olsun. O zaman $b^x < b^y$ olur.
@@ -25,16 +25,16 @@ Demek ki $b > 1$ için bütün gerçek sayılar üzerinde $x \mapsto b^x$ fonksi
 ## Çarpım kuralı
 
 ::: theorem thm:rexp-laws (Gerçek üsler için üs kuralları)
-$a > 0$ ve $b > 0$ olsun, $x$ ve $y$ gerçek sayılar olsun. O zaman şu eşitlikler vardır:
+$a > 0$ ve $b > 0$ olsun, $x$ ve $y$ gerçek sayılar olsun. O zaman şu eşitlikler ve $\left(\frac{a}{b}\right)^x = \frac{a^x}{b^x}$ geçerlidir:
 $$b^x \cdot b^y = b^{x + y}, \qquad \frac{b^x}{b^y} = b^{x - y}, \qquad \left(b^x\right)^y = b^{xy}, \qquad (ab)^x = a^x b^x.$$
 :::
 
-Birinci kuralı $b > 1$ için tam olarak, ikinci ve üçüncüyü onun ardından ispatlayacağız. Dördüncü kuralın aynı türden bir ispatı @exr:rexp-product-bases alıştırmasındadır. $0 < b < 1$ durumu, @sec:rexp-bases kısmındaki gibi $\frac{1}{b} > 1$ durumundan çıkar.
+Birinci kuralı $b > 1$ için bütün ayrıntılarıyla, ikinci ve üçüncüyü onun ardından ispatlayacağız. Dördüncü kuralın aynı türden bir ispatı @exr:rexp-product-bases alıştırmasındadır. $0 < b < 1$ durumu, @sec:rexp-bases kısmındaki gibi $\frac{1}{b} > 1$ durumundan çıkar. Dördüncü kuralda tabanlardan biri 1'den büyük, öbürü küçük olabilir. Örneğin $a > 1 > b$ ve $ab > 1$ ise $a = (ab) \cdot \frac{1}{b}$ yazarız: $a^x = (ab)^x \cdot \left(\frac{1}{b}\right)^x$, yani $a^x b^x = (ab)^x$. Öbür durumlar da böyle çıkar. $a = \frac{a}{b} \cdot b$ yazınca $\left(\frac{a}{b}\right)^x = \frac{a^x}{b^x}$ bulunur.
 
 ::: proof
 $\varepsilon$ küçük bir pozitif sayı olsun. Daha sonra belirleyeceğimiz bir $n$ doğal sayısı için $s - r \le \frac{1}{n}$ ve $s' - r' \le \frac{1}{n}$ olacak biçimde $r \le x \le s$ ve $r' \le y \le s'$ rasyonel sayılarını seçin. Tanım gereği şunlar vardır:
 $$b^r \le b^x \le b^s \quad \text{ve} \quad b^{r'} \le b^y \le b^{s'}.$$
-Bu sayıların hepsi pozitiftir, bu yüzden iki satırı çarpabiliriz: rasyonel üsler için kural gereği $b^{r + r'} \le b^x b^y \le b^{s + s'}$ olur. Ayrıca $r + r' \le x + y \le s + s'$ olduğundan sıralama kuralı gereği $b^{r + r'} \le b^{x + y} \le b^{s + s'}$ olur. Böylece hem $b^x b^y$ hem de $b^{x + y}$ sayıları, $b^{r + r'}$ ile $b^{s + s'}$ arasındaki aralıkta bulunur. Bu aralığın genişliği için şu eşitsizlik vardır:
+Bu sayıların hepsi pozitiftir, bu yüzden iki satırı çarpabiliriz: rasyonel üsler için kural gereği $b^{r + r'} \le b^x b^y \le b^{s + s'}$ olur. Ayrıca $r + r' \le x + y \le s + s'$ olduğundan sıralama kuralı gereği $b^{r + r'} \le b^{x + y} \le b^{s + s'}$ olur. Böylece hem $b^x b^y$ hem de $b^{x + y}$ sayıları, $b^{r + r'}$ ile $b^{s + s'}$ arasındaki aralıkta bulunur. Bu aralığın genişliği için şu eşitsizlik geçerlidir:
 $$b^{s + s'} - b^{r + r'} = b^{r + r'}\left(b^{(s - r) + (s' - r')} - 1\right) \le b^{s + s'}\left(b^{2/n} - 1\right) \le b^{s + s'} \cdot \frac{b^2 - 1}{n},$$
 burada sıralama kuralını ve $b^2$ tabanı için @prop:rexp-root-bound önermesini kullandık. Ayrıca $s + s' \le x + y + 2$ olduğundan $b^{s + s'}$ çarpanı belirli bir sayının altında kalır. Örneğin $t \ge x + y + 2$ olan bir $t$ doğal sayısı için $b^t$ sayısının altında kalır. Bu yüzden büyük $n$ için genişlik $\varepsilon$'dan küçüktür. Her küçük genişlikteki aralıklarda bulunan iki sayı, @sec:rexp-squeeze kısmındaki gibi eşittir. Demek ki $b^x b^y = b^{x + y}$ olur.
 :::
@@ -54,11 +54,11 @@ Ayrıca $rr' \le xy \le ss'$ olduğundan $b^{rr'} \le b^{xy} \le b^{ss'}$ olur. 
 ## Kuralları kullanmak
 
 ::: example ex:rexp-root-two-twice
-$\left(2^{\sqrt{2}}\right)^{\sqrt{2}} = 2^{\sqrt{2} \cdot \sqrt{2}} = 2^2 = 4$. İki kez uygulanan irrasyonel bir üs, bir doğal sayı verir. @fig:rexp-two-steps iki adımı gösterir.
+$\left(2^{\sqrt{2}}\right)^{\sqrt{2}} = 2^{\sqrt{2} \cdot \sqrt{2}} = 2^2 = 4$. Burada irrasyonel bir üs iki kez uygulanınca bir doğal sayı elde edildi. @fig:rexp-two-steps iki adımı gösterir.
 :::
 
 ::: figure fig:rexp-two-steps {fig=s18-rexp-two-steps width=0.85}
-$\sqrt{2}$ kuvvetinin iki adımı. Birinci adım 2'yi $2^{\sqrt{2}} \approx 2.665$ sayısına götürür. İkinci adım $2^{\sqrt{2}}$ sayısını $\left(2^{\sqrt{2}}\right)^{\sqrt{2}} = 2^2 = 4$ sayısına götürür.
+$\sqrt{2}$ üslü kuvveti art arda iki kez almak. Birinci adımda 2'den $2^{\sqrt{2}} \approx 2.665$ elde edilir. İkinci adım $2^{\sqrt{2}}$ sayısını $\left(2^{\sqrt{2}}\right)^{\sqrt{2}} = 2^2 = 4$ sayısına götürür.
 :::
 
 ::: example ex:rexp-simplify

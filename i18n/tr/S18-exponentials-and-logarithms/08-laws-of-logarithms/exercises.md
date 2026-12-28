@@ -31,7 +31,7 @@ Tek bir logaritma olarak yazın. Bütün harfler pozitif sayılardır.
 :::
 
 ::: exercise exr:logl-calculator {level=1}
-Bir hesap makinesi ve taban değiştirme ile $\log_5 17$, $\log_{0.5} 10$ ve $\log_{12} 1000$ değerlerini üç ondalık basamakla hesaplayın. Her cevabı $x^y$ düğmesiyle kontrol edin.
+Bir hesap makinesi ve taban değiştirme ile $\log_5 17$, $\log_{0.5} 10$ ve $\log_{12} 1000$ değerlerini üç ondalık basamakla hesaplayın. Her cevabı $x^y$ tuşuyla kontrol edin.
 :::
 
 ::: exercise exr:logl-swap {level=1}
@@ -52,11 +52,11 @@ $\log 2 \approx 0.30103$ ve $\log 7 \approx 0.84510$ değerlerini kullanarak $7^
 :::
 
 ::: exercise exr:logl-paper-rule {level=1}
-İki milimetrik kâğıt şeritten bir hesap cetveli yapın. Onluk logaritmanın bir birimi için 10 cm kullanın ve her şeride 1, 1.5, 2, 3, ..., 10 sayılarını işaretleyin. Cetveli kullanarak $1.5 \cdot 4$, $2.5 \cdot 3$ ve $\frac{8}{2.5}$ işlemlerini hesaplayın.
+İki milimetrik kâğıt şeritten bir hesap cetveli yapın. Onluk logaritmanın bir birimi için 10 cm kullanın ve her şeride 1, 1.5, 2, 2.5, 3, 4, 5, ..., 10 sayılarını işaretleyin. Cetveli kullanarak $1.5 \cdot 4$, $2.5 \cdot 3$ ve $\frac{8}{2.5}$ işlemlerini hesaplayın.
 :::
 
 ::: exercise exr:logl-chain {level=2}
-$a$, $b$ ve $c$ hepsi 1'den farklı pozitif sayılar olsun. $\log_a b \cdot \log_b c \cdot \log_c a = 1$ olduğunu ispatlayın.
+$a$, $b$ ve $c$, 1'den farklı pozitif sayılar olsun. $\log_a b \cdot \log_b c \cdot \log_c a = 1$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:logl-power-base {level=2}
@@ -72,7 +72,7 @@ Bölüm kuralını, çarpım kuralından ve @prop:logl-reciprocal önermesinden,
 :::
 
 ::: exercise exr:logl-sum-true {level=2}
-$\log(a + b) = \log a + \log b$ eşitliğini sağlayan bütün pozitif $a$ ve $b$ sayı ikililerini bulun. Her ikili için $a > 1$ ve $b > 1$ olduğunu gösterin ve iki ikili verin.
+$\log(a + b) = \log a + \log b$ eşitliğini sağlayan bütün $(a, b)$ pozitif sayı ikililerini bulun. Her ikili için $a > 1$ ve $b > 1$ olduğunu gösterin ve iki ikili verin.
 :::
 
 ::: exercise exr:logl-bounds {level=2}
@@ -80,11 +80,11 @@ $2^{10} = 1024$ ve $2^{13} = 8192$ eşitliklerini kullanarak $0.3 < \log 2 < \fr
 :::
 
 ::: exercise exr:logl-not-fraction {level=3}
-$\log_2 3$ sayısının, doğal sayılardan oluşan bir $\frac{p}{q}$ kesri olmadığını ispatlayın. Sonra $\log 2$ sayısının da bir kesir olmadığını ispatlayın.
+$\log_2 3$ sayısının rasyonel olmadığını, yani $p$ ve $q$ doğal sayı olmak üzere $\frac{p}{q}$ biçiminde yazılamadığını ispatlayın. Sonra $\log 2$ sayısının da rasyonel olmadığını ispatlayın.
 :::
 
 ::: exercise exr:logl-squares-scale {level=3}
-Birçok hesap cetvelinde D ölçeğinin üstünde bir A ölçeği vardır. A ölçeği, D ölçeğinin 1'den 10'a gittiği uzunlukta 1'den 100'e gider. D ölçeğinin her $x$ işaretinin, A ölçeğinin $x^2$ işaretinin altında olduğunu gösterin. İki ölçekle $\sqrt{20}$ sayısını nasıl bulacağınızı ve $\sqrt{2}$ ile $\sqrt{20}$ sayılarının A ölçeğinin neden farklı yarılarında olduğunu açıklayın.
+Birçok hesap cetvelinde D ölçeğinin üstünde bir A ölçeği vardır. A ölçeği, D ölçeğinin 1'den 10'a gittiği uzunlukta 1'den 100'e gider. D ölçeğinin her $x$ işaretinin, A ölçeğinin $x^2$ işaretinin altında olduğunu gösterin. İki ölçekle $\sqrt{20}$ sayısını nasıl bulacağınızı ve $\sqrt{2}$ ile $\sqrt{20}$'yi bulmak için 2 ile 20 sayılarını neden A ölçeğinin farklı yarılarında aradığımızı açıklayın.
 :::
 
 ::: exercise exr:logl-product-base {level=3}

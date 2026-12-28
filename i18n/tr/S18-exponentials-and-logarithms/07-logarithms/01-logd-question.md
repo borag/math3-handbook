@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$2^x = 10$ olacak şekilde bir $x$ sayısı arıyoruz. Böyle bir sayı var mı? Yalnızca bir tane mi var? Ondalıklarını nasıl buluruz? Bu kısımda, 1 dışındaki her pozitif taban için bu üç soruyu Bölüm 3 ve 4'ün araçlarıyla cevaplıyoruz.
+$2^x = 10$ olacak şekilde bir $x$ sayısı arıyoruz. Böyle bir sayı var mı? Yalnızca bir tane mi var? Ondalık basamaklarını nasıl buluruz? Bu kısımda, 1 dışındaki her pozitif taban için bu üç soruyu Bölüm 3 ve 4'ün araçlarıyla cevaplıyoruz.
 
-## Ondalıklarla bir arama
+## Ondalık basamakları adım adım aramak
 
-$2^3 = 8 < 10 < 16 = 2^4$ olduğundan, sıralama kuralı (@prop:rexp-order-real) üssün 3 ile 4 arasında olduğunu söyler. Şimdi bir hesap makinesiyle $3.1$, $3.2$ gibi üsleri deneyin. $2^{3.3} \approx 9.85 < 10$ ve $2^{3.4} \approx 10.56 > 10$ bulunur, yani üs $3.3$ ile $3.4$ arasındadır. Bir ondalık daha: $2^{3.32} \approx 9.987 < 10$ ve $2^{3.33} \approx 10.056 > 10$. Tablo ilk adımları gösteriyor.
+$2^3 = 8 < 10 < 16 = 2^4$ olduğundan, sıralama kuralı (@prop:rexp-order-real) üssün 3 ile 4 arasında olduğunu söyler. Şimdi bir hesap makinesiyle $3.1$, $3.2$ gibi üsleri deneyin. $2^{3.3} \approx 9.85 < 10$ ve $2^{3.4} \approx 10.56 > 10$ bulunur, yani üs $3.3$ ile $3.4$ arasındadır. Bir ondalık basamak daha bulalım: $2^{3.32} \approx 9.987 < 10$ ve $2^{3.33} \approx 10.056 > 10$. Tablo ilk adımları gösteriyor.
 
-| üsler | alt kuvvet | üst kuvvet |
+| üsler | küçük üssün kuvveti | büyük üssün kuvveti |
 |---|---|---|
 | 3 ve 4 | 8 | 16 |
 | 3.3 ve 3.4 | 9.849 | 10.556 |
@@ -20,7 +20,7 @@ $2^3 = 8 < 10 < 16 = 2^4$ olduğundan, sıralama kuralı (@prop:rexp-order-real)
 | 3.321 ve 3.322 | 9.9936 | 10.0005 |
 | 3.3219 ve 3.3220 | 9.99981 | 10.00050 |
 
-Her satır üssün bir ondalığını daha belirler: $x = 3.3219\ldots$ Bu, Bölüm 3'teki sıkıştırmanın tersine işletilmiş hâlidir. Orada üssü biliyorduk ve kuvveti yakalıyorduk. Burada kuvveti biliyoruz ve üssü yakalıyoruz. @fig:logd-search ilk üç adımı gösteriyor.
+Her satır üssün bir ondalık basamağını daha belirler: $x = 3.3219\ldots$ Bu, Bölüm 3'teki sıkıştırmanın tersine işletilmiş hâlidir. Orada üssü biliyorduk ve kuvveti yakalıyorduk. Burada kuvveti biliyoruz ve üssü yakalıyoruz. @fig:logd-search ilk üç adımı gösteriyor.
 
 ::: figure fig:logd-search {fig=s18-logd-search width=1}
 $2^x = 10$ olacak şekilde $x$ üssünün aranması. (a) $y = 2^x$ grafiğinde $y = 10$ doğrusu eğriyle $x = 3$ ile $x = 4$ arasında kesişir. (b) $[3, 4]$, $[3.3, 3.4]$ ve $[3.32, 3.33]$ üs aralıkları; her biri bir öncekinin içindedir.
@@ -38,7 +38,7 @@ $b > 0$ ve $b \ne 1$ olsun. $y > 0$ ise $b^x = y$ olacak şekilde tek bir $x$ ge
 $y > 0$ için bu, @thm:expf-range teoremidir. İspatı üssü iç içe aralıklarla yakalar ve gerçek sayıların tamlığı (@rem:rexp-complete) hepsinin içinde bir sayı verir. $y \le 0$ için, $b > 0$ olan her $b^x$ kuvveti pozitiftir ($b > 1$ için @thm:expf-shape, $0 < b < 1$ için @def:rexp-small-base). Bu yüzden hiçbir kuvvet $y$'ye eşit değildir.
 :::
 
-Teorem grafikte şunu söyler: $x$ ekseninin üstündeki her yatay doğru $y = b^x$ eğrisiyle yalnızca bir kez kesişir, eksen üzerindeki ya da altındaki bir doğru ise eğriyle hiç kesişmez (@fig:expf-hline). 1 tabanı dışarıda bırakılır, çünkü her $x$ için $1^x = 1$ olur. $1^x = 1$ denkleminin çözümü her gerçek sayıdır, $1^x = 2$ denkleminin ise çözümü yoktur.
+Teorem grafikte şunu söyler: $x$ ekseninin yukarısındaki her yatay doğru $y = b^x$ eğrisiyle yalnızca bir kez kesişir, eksen üzerindeki ya da altındaki bir doğru ise eğriyle hiç kesişmez (@fig:expf-hline). 1 tabanı dışarıda bırakılır, çünkü her $x$ için $1^x = 1$ olur. $1^x = 1$ denkleminin çözümü her gerçek sayıdır, $1^x = 2$ denkleminin ise çözümü yoktur.
 
 ## Her adım doğal sayıların bir karşılaştırmasıdır
 
@@ -49,7 +49,7 @@ $b > 0$ ve $y > 0$ olsun; $p$ ve $q$ tam sayı, $q \ge 1$ olsun. O zaman ancak v
 :::
 
 ::: proof
-$u$ ve $v$ pozitif sayıları için “$u < v$ ise $u^q < v^q$” kuralı, $u < v$ eşitsizliğini kendisiyle $q$ kez çarparak bulunur. Karşıtı da doğrudur: $u \ge v$ ise $u^q \ge v^q$. Demek ki ancak ve ancak $u^q < v^q$ ise $u < v$ olur; $>$ ve $=$ için de durum aynıdır. Bunu $u = b^{p/q}$ ve $v = y$ için uygulayın. Kuvvetin kuvveti kuralına (@thm:rexp-laws) göre $u^q = b^{(p/q) \cdot q} = b^p$ olur.
+$u$ ve $v$ pozitif sayıları için “$u < v$ ise $u^q < v^q$” kuralı, $q$ tane $u < v$ eşitsizliği taraf tarafa çarpılarak bulunur; iki taraf da pozitif olduğu için bunu yapabiliriz. Karşıtı da doğrudur: $u \ge v$ ise $u^q \ge v^q$. Demek ki ancak ve ancak $u^q < v^q$ ise $u < v$ olur; $>$ ve $=$ için de durum aynıdır. Bunu $u = b^{p/q}$ ve $v = y$ için uygulayın. Kuvvetin kuvveti kuralına (@thm:rexp-laws) göre $u^q = b^{(p/q) \cdot q} = b^p$ olur.
 :::
 
 ::: example ex:logd-compare
@@ -73,7 +73,7 @@ Her durumda $x$ üssünü bulun.
 :::
 
 ::: pitfall pit:logd-negative-power
-Bir öğrenci şöyle yazar: “$2^x = -4$, öyleyse $x = -2$.” Oysa $2^{-2} = \frac{1}{4}$ pozitif bir sayıdır. Negatif bir üs küçük bir pozitif kuvvet verir, hiçbir zaman negatif bir kuvvet vermez. Her cevabı denklemde yerine koyarak kontrol edin.
+Bir öğrenci şöyle yazar: “$2^x = -4$, öyleyse $x = -2$.” Oysa $2^{-2} = \frac{1}{4}$ pozitif bir sayıdır. Pozitif bir tabanın kuvveti, üs negatif olsa da her zaman pozitiftir. Taban 1'den büyükse negatif bir üs 0 ile 1 arasında bir sayı verir. Her cevabı denklemde yerine koyarak kontrol edin.
 :::
 
 ::: check chk:logd-question

@@ -11,7 +11,7 @@ $\sqrt[3]{343}$, $\sqrt[3]{-0.125}$, $\sqrt[4]{\frac{1}{625}}$, $\sqrt[5]{100\,0
 :::
 
 ::: exercise exr:rtx-meaning {level=1}
-Bunlardan hangilerinin gerçek sayılar arasında bir anlamı vardır? Anlamı olanları hesaplayın.
+Bunlardan hangileri gerçek sayı belirtir? Gerçek sayı belirtenleri hesaplayın.
 
 (a) $\sqrt[3]{-216}$ (b) $\sqrt[4]{-81}$ (c) $\sqrt[5]{-243}$ (d) $\sqrt[6]{0}$ (e) $\sqrt{-0.04}$
 :::
@@ -85,21 +85,21 @@ Her satırda bir hata var. Hatayı bulun ve doğru bir satır yazın.
 
 (b) Küp biçimindeki bir kutunun hacmi 3 katına çıkarılıyor. Ayrıtı hangi çarpanla büyür? Yüzey alanı hangi çarpanla büyür? Her iki çarpanı da 3'ün kuvveti olarak yazın.
 
-(c) Bir küpü boyamak için gereken boya 12 tutuyor. Hacmi 8 katı olan bir küp için boya ne kadar tutar?
+(c) Bir küpü boyamak için gereken boya 120 lira tutuyor. Hacmi 8 katı olan bir küp için boya ne kadar tutar?
 :::
 
 ::: exercise exr:rtx-kepler {level=2}
-Kepler'in üçüncü yasasına göre, Güneş'in çevresinde ortalama $d$ uzaklığında (Dünya'nın ortalama uzaklığı birim alınarak) dolanan bir gezegen, bir tur için $T = d^{3/2}$ yıl harcar.
+Kepler'in üçüncü yasasına göre, Güneş'in çevresinde ortalama $d$ uzaklığında (Dünya'nın ortalama uzaklığı birim alınarak) dolanan bir gezegen, bir turunu $T = d^{3/2}$ yılda tamamlar.
 
 (a) Mars için $d \approx 1.52$ olur. $T$ değerini iki ondalık basamakla bulun.
 
-(b) Küçük bir gezegen bir tur için 8 yıl harcıyor. Hesap makinesi kullanmadan $d$ uzaklığını bulun.
+(b) Küçük bir gezegen bir turunu 8 yılda tamamlıyor. Hesap makinesi kullanmadan $d$ uzaklığını bulun.
 
 (c) $d = T^{2/3}$ olduğunu gösterin.
 :::
 
 ::: exercise exr:rtx-music {level=2}
-Piyanonun olağan akordunda her adım frekansı $2^{1/12}$ ile çarpar.
+Piyanonun bugün yaygın olan akordunda her adım frekansı $2^{1/12}$ ile çarpar.
 
 (a) Dört adım frekansı $2^{1/3}$ ile çarpar. Bunu dört ondalık basamakla hesaplayın ve $\frac{5}{4}$ ile karşılaştırın.
 
@@ -109,7 +109,7 @@ Piyanonun olağan akordunda her adım frekansı $2^{1/12}$ ile çarpar.
 :::
 
 ::: exercise exr:rtx-irrational {level=3}
-$\sqrt[3]{2}$ sayısının bir kesir olmadığını ispatlayın. S15'teki @thm:surd-root2 teoreminin ispatını izleyin.
+$\sqrt[3]{2}$ sayısının rasyonel olmadığını ispatlayın. S15'teki @thm:surd-root2 teoreminin ispatını izleyin.
 :::
 
 ::: exercise exr:rtx-nested {level=3}

@@ -1,3 +1,7 @@
 # The labels of figs/S18/s18-enum-rates.py in Turkish.
 '$\text{growth}$': '$\text{artış}$'
-'$\text{cont.}$': '$\text{sür.}$'
+'$\text{cont.}$': '$\text{sürekli}$'
+'$5\,\%$': '$\%5$'
+'$5.05\,\%$': '$\%5.05$'
+'$5.10\,\%$': '$\%5.10$'
+'$5.127\,\%$': '$\%5.127$'

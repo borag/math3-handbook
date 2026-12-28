@@ -31,7 +31,7 @@ $y = \log_2 (x + 4)$, $y = \log (5 - x)$ ve $y = \ln (2x - 6)$ fonksiyonlarını
 :::
 
 ::: exercise exr:logd-bounds {level=2}
-$2 < \log_3 10 < 2.1$ olduğunu ispatlayın. @prop:logd-estimate önermesiyle birlikte $3^2 < 10$ ve $3^{21} = 10\,460\,353\,203$ eşitsizliklerini kullanın.
+$2 < \log_3 10 < 2.1$ olduğunu ispatlayın. @prop:logd-estimate ile birlikte $3^2 < 10$ eşitsizliğini ve $3^{21} = 10\,460\,353\,203$ eşitliğini kullanın.
 :::
 
 ::: exercise exr:logd-compare-logs {level=2}
@@ -39,11 +39,11 @@ Hesap makinesi kullanmadan $\log_2 10$, $\log_3 25$ ve $3$ sayılarını sırala
 :::
 
 ::: exercise exr:logd-irrational-log2 {level=2}
-$\log 2$ sayısının bir kesir olmadığını ispatlayın. @prop:logd-irrational önermesinin ispatını izleyin.
+$\log 2$ sayısının rasyonel olmadığını ispatlayın. @prop:logd-irrational önermesinin ispatını izleyin.
 :::
 
 ::: exercise exr:logd-irrational-more {level=2}
-$\log_2 5$ ve $\log_3 2$ sayılarının kesir olmadığını ispatlayın. $\log_4 8$ bir kesir midir?
+$\log_2 5$ ve $\log_3 2$ sayılarının rasyonel olmadığını ispatlayın. $\log_4 8$ rasyonel midir?
 :::
 
 ::: exercise exr:logd-slope-three {level=2}
@@ -59,11 +59,11 @@ Bir bakteri kültürü her 20 dakikada ikiye katlanıyor. Kaç dakika sonra kül
 :::
 
 ::: exercise exr:logd-first-digit {level=3}
-$n \ge 1$ bir doğal sayı olsun ve $f$, $\log n$ sayısının ondalık noktadan sonraki kısmı olsun. Yani $\log n = k + f$ olsun; burada $k$ bir doğal sayıdır ve $0 \le f < 1$'dir. $n$ sayısının ilk rakamının $\log d \le f < \log (d + 1)$ koşulunu sağlayan $d$ rakamı olduğunu ispatlayın. Bunu ve $\log 2^{100} = 30.103$ değerini kullanarak $2^{100}$ sayısının ilk rakamını bulun.
+$n \ge 1$ bir doğal sayı olsun ve $f$, $\log n$ sayısının ondalık noktadan sonraki kısmı olsun. Yani $\log n = k + f$ olsun; burada $k$ bir doğal sayıdır ve $0 \le f < 1$'dir. $n$ sayısının ilk rakamının $\log d \le f < \log (d + 1)$ koşulunu sağlayan $d$ rakamı olduğunu ispatlayın. Bunu ve $\log 2^{100} \approx 30.103$ değerini kullanarak $2^{100}$ sayısının ilk rakamını bulun.
 :::
 
 ::: exercise exr:logd-not-power {level=3}
-$n \ge 2$ bir doğal sayı olsun. $\log_2 n$ sayısının yalnızca $n$ sayısı 2'nin bir kuvveti olduğunda bir kesir olduğunu ispatlayın.
+$n \ge 2$ bir doğal sayı olsun. $\log_2 n$ sayısının ancak $n$ sayısı 2'nin bir doğal sayı kuvvetiyse ($2, 4, 8, \dots$) rasyonel olduğunu ispatlayın.
 :::
 
 ::: exercise exr:logd-slower {level=3}
@@ -73,6 +73,6 @@ Her $x > 0$ için $\log_2 x < x$ olduğunu ispatlayın. Önce, $x$ sayısının 
 ## Konuşalım
 
 1. Bir arkadaşınız şöyle diyor: “Logaritma bir kuvvettir.” Bu doğru mu? $\log_2 8 = 3$ örneğiyle kuvvet ile üs arasındaki farkı açıklayın.
-2. Bir hesap makinesinde neden $\log$ için ve $\ln$ için bir düğme var da her taban için bir düğme yok? 7 tabanı için düğme olmadan $\log_7 100$ değerini bulmak için ne yapardınız?
+2. Bir hesap makinesinde neden $\log$ için ve $\ln$ için bir tuş var da her taban için bir tuş yok? 7 tabanı için tuşu olmadan $\log_7 100$ değerini bulmak için ne yapardınız?
 3. Depremler, ses düzeyi ve suyun asitliği, onluk logaritma ölçekleriyle ölçülür. Bu ölçeklerden birini bulun ve ölçekte 1'lik bir adımın ne anlama geldiğini açıklayın.
 4. Proje: $q \le 60$ olan ve $3^q$ ile $2^p$ sayılarının birbirine yakın olduğu $(p, q)$ ikililerini sıralayın. Hangi $\frac{p}{q}$ kesirleri $\log_2 3$ sayısına en çok yaklaşır? Müziğin neden 12 nota kullandığını ve bazı müzik teorilerinin oktavı neden 53 adıma böldüğünü açıklayın.

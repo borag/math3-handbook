@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 1'de bir nicelik her adımda iki katına çıkıyordu: satranç tahtasındaki pirinç taneleri ya da her 20 dakikada bir bölünen bir bakteri kültürü. Doğadaki çoğu nicelik her zaman biriminde başka bir çarpanla büyür, örneğin bir saatte 1.15 ya da bir yılda 1.05 ile. Bu nicelikler yine iki katına çıkar ama bunun için geçen süreyi hesaplamamız gerekir. Bu sürenin başlangıca bağlı olmadığını ispatlayacağız.
+Bölüm 1'de bir nicelik her adımda iki katına çıkıyordu: satranç tahtasındaki pirinç taneleri ya da her 20 dakikada bir bölünen bir bakteri kültürü. Üstel büyüyen niceliklerin çoğunda ise bir zaman birimindeki çarpan 2 değildir; örneğin bir saatte 1.15 ya da bir yılda 1.05 olabilir. Bu nicelikler yine iki katına çıkar ama bunun için geçen süreyi hesaplamamız gerekir. Bu sürenin başlangıca bağlı olmadığını ispatlayacağız.
 
-## Her başlangıçtan aynı süre
+## Hangi andan başlarsak başlayalım aynı süre
 
 $a > 0$ [[initial-value|başlangıç değeri]] ve $b > 1$ [[growth-factor|büyüme çarpanı]] ile bir [[exponential-model|üstel model]] $Q(t) = a \cdot b^t$ alın. Böylece $Q$ [[exponential-growth|üstel büyüme]] gösterir. Bir $t$ anında, $Q(t)$ miktarıyla başlayın. Ne kadar süre sonra miktar iki katına çıkar?
 
@@ -20,7 +20,7 @@ $$ T = \log_b 2 = \frac{\log 2}{\log b} = \frac{\ln 2}{\ln b}. $$
 ::: proof
 Bir $t$ anını sabitleyin ve $s$ bir gerçek sayı olsun. Üslerin toplamı kuralına (@thm:rexp-laws) göre $Q(t + s) = a \, b^{t + s} = a \, b^t \, b^s = Q(t) \, b^s$ olur. $Q(t) = a \, b^t$ sayısı pozitiftir, bu yüzden ona bölebiliriz:
 $$ Q(t + s) = 2\,Q(t) \quad \text{ancak ve ancak} \quad b^s = 2. $$
-$b^s = 2$ [[exponential-equation|üstel denklemi]] $t$ içermez. @thm:xeq-solve gereğince bu denklemin tek bir çözümü vardır: $s = \log_b 2$, yani 2'nin $b$ tabanına göre [[logarithm|logaritması]]. $2 > 1 = b^0$ olduğundan ve $x \mapsto b^x$ artan olduğundan (@thm:expf-shape) $s > 0$ olur. Taban değiştirme (@thm:logl-change) iki bölümü verir.
+$b^s = 2$ [[exponential-equation|üstel denklemi]] $t$ içermez. @thm:xeq-solve gereğince bu denklemin tek bir çözümü vardır: $s = \log_b 2$, yani 2'nin $b$ tabanına göre [[logarithm|logaritması]]. $2 > 1 = b^0$ olduğundan ve $x \mapsto b^x$ artan olduğundan (@thm:expf-shape) $s > 0$ olur. Taban değiştirme (@thm:logl-change) öbür iki biçimi, yani $\frac{\log 2}{\log b}$ ve $\frac{\ln 2}{\ln b}$ kesirlerini verir.
 :::
 
 ::: definition def:hlf-doubling-time (İkiye katlanma süresi)
@@ -44,7 +44,7 @@ Aynı adımlar paranın ikiye katlanma süresini de verir. Yılda $\%5$ kazanan 
 ## İkiye katlanma süresi ve 2 tabanı
 
 ::: proposition prop:hlf-base-two (2 tabanlı model)
-$a > 0$, $b > 1$ ve ikiye katlanma süresi $T$ olmak üzere $Q(t) = a \cdot b^t$ olsun. O zaman şu eşitlik vardır:
+$a > 0$, $b > 1$ ve ikiye katlanma süresi $T$ olmak üzere $Q(t) = a \cdot b^t$ olsun. O zaman şu eşitlik geçerlidir:
 $$ Q(t) = a \cdot 2^{t/T} \qquad \text{her gerçek sayı için: } t. $$
 :::
 
@@ -52,7 +52,7 @@ $$ Q(t) = a \cdot 2^{t/T} \qquad \text{her gerçek sayı için: } t. $$
 @thm:hlf-doubling gereğince $b^T = 2$ olur. Her iki tarafın $\frac1T$ kuvvetini alın ve kuvvetin kuvveti kuralını (@thm:rexp-laws) kullanın: $b = \left(b^T\right)^{1/T} = 2^{1/T}$. Böylece $b^t = \left(2^{1/T}\right)^t = 2^{t/T}$ ve $Q(t) = a \cdot 2^{t/T}$ olur.
 :::
 
-$\frac{t}{T}$ üssü, $t$ süresindeki ikiye katlanmaların sayısını verir. @ex:hlf-culture örneğindeki kültür 10 saatte $\frac{10}{4.96} \approx 2.02$ kez iki katına çıkar ve $2^{2.02} \approx 4.05$ çarpanıyla büyür.
+$\frac{t}{T}$ üssü, $t$ süresindeki ikiye katlanmaların sayısını verir. @ex:hlf-culture örneğindeki kültür 10 saatte $\frac{10}{4.96} \approx 2.02$ kez iki katına çıkar ve $1.15^{10} \approx 4.05$ çarpanıyla büyür.
 
 ## İki ölçümden ikiye katlanma süresi
 
@@ -70,7 +70,7 @@ Aynı fikir üç katına çıkma süresini de verir: bu süre $T \log_2 3 \appro
 
 ::: check chk:hlf-doubling-time
 1. $t$ yıl cinsinden olmak üzere $Q(t) = 7 \cdot 1.08^t$ modelinin ikiye katlanma süresini bulun.
-2. Bir kasaba 6 yılda 20 000 kişiden 26 000 kişiye çıkıyor. Büyümenin üstel olduğunu varsayın. İkiye katlanma süresini bulun.
+2. Bir kasabanın nüfusu 6 yılda 20 000'den 26 000'e çıkıyor. Büyümenin üstel olduğunu varsayın. İkiye katlanma süresini bulun.
 3. Bir modelin ikiye katlanma süresi 3 gündür. Nicelik 12 günde hangi çarpanla büyür? 1 günde?
 4. 8 çarpanıyla büyümek için geçen sürenin üç ikiye katlanma süresi olduğunu gösterin.
 :::

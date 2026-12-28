@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:expf-definition
-1. $y = 4^x$ ve $y = 0.3^x$. $x^4$ kuvvetinde değişken tabandadır, taban 1 dışarıda bırakılır ve $(-2)^x$ çoğu $x$ için anlamsızdır.
+1. $y = 4^x$ ve $y = 0.3^x$. $x^4$ kuvvetinde değişken tabandadır, 1 tabanı dışarıda bırakılır ve $(-2)^x$ çoğu $x$ için tanımsızdır.
 2. $\frac{1}{9}$, $\frac{1}{3}$, $1$, $3$ ve $27$.
 3. $Q(1.25) = 500 \cdot 2^{5/4} = 1000 \cdot 2^{1/4} \approx 1189$.
 4. $y$ ekseninin solunda küçük olan taban daha yüksek eğriyi verir. Gerçekten de $1.5^{-2} = \frac{4}{9} \approx 0.44$ ve $5^{-2} = 0.04$, yani $1.5^{-2}$ daha büyüktür.
@@ -24,9 +24,9 @@ reviewed_by: ""
 
 ::: answer chk:expf-moving
 1. $3^h = 5$. $3 < 5 < 9$ olduğundan $h$, 1 ile 2 arasındadır.
-2. Asimptot $y = -1$, görüntü kümesi $y > -1$ ve grafik $y$ eksenini $2^3 - 1 = 7$ yüksekliğinde keser.
+2. Asimptot $y = -1$, görüntü kümesi $y > -1$ ve $y$-keseni $2^3 - 1 = 7$.
 3. $y$ eksenine göre yansıma, çünkü $\left(\frac{1}{4}\right)^x = 4^{-x}$. Ve 2 çarpanıyla yatay uzatma, çünkü $2^x = 4^{x/2}$.
-4. $\left(\frac{1}{2}\right)^x$ fonksiyonunun grafiğinin $x$ eksenine göre yansıtılıp 1 birim yukarı ötelenmiş hâli. Sağda asimptot $y = 1$'dir, görüntü kümesi $y < 1$'dir ve grafik $x$ ekseniyle $(0, 0)$ noktasında kesişir.
+4. $\left(\frac{1}{2}\right)^x$ fonksiyonunun grafiğinin $x$ eksenine göre yansıtılıp 1 birim yukarı ötelenmiş hâlidir. Sağda asimptot $y = 1$'dir, görüntü kümesi $y < 1$'dir ve grafik $x$ ekseniyle $(0, 0)$ noktasında kesişir.
 :::
 
 ::: answer chk:expf-two-points
@@ -46,7 +46,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:expf-which
-(a) taban 7, (c) taban $\frac{1}{3}$, (d) taban $\frac{1}{2}$, çünkü $2^{-x} = \left(\frac{1}{2}\right)^x$, (e) taban $\pi$. $x^7$ üstel fonksiyon değildir, $(-3)^x$ çoğu $x$ için anlamsızdır ve $1^x$ sabittir.
+(a) taban 7, (c) taban $\frac{1}{3}$, (d) taban $\frac{1}{2}$, çünkü $2^{-x} = \left(\frac{1}{2}\right)^x$, (e) taban $\pi$. $x^7$ üstel fonksiyon değildir, $(-3)^x$ çoğu $x$ için tanımsızdır ve $1^x$ sabittir.
 :::
 
 ::: solution exr:expf-values
@@ -54,7 +54,7 @@ $f$ fonksiyonu $\frac{1}{16}$, $\frac{1}{2}$, $1$, $2$ ve $8$ değerlerini verir
 :::
 
 ::: solution exr:expf-moves
-(a) $y = 3$, görüntü kümesi $y > 3$, $y$ ekseninde 4. (b) $y = 5$, görüntü kümesi $y < 5$, $y$ ekseninde 4. (c) $y = 0$, görüntü kümesi $y < 0$, $y$ ekseninde $-2$. (d) $y = -4$, görüntü kümesi $y > -4$, $y$ ekseninde $-3$.
+(a) $y = 3$, görüntü kümesi $y > 3$, $y$-keseni 4. (b) $y = 5$, görüntü kümesi $y < 5$, $y$-keseni 4. (c) $y = 0$, görüntü kümesi $y < 0$, $y$-keseni $-2$. (d) $y = -4$, görüntü kümesi $y > -4$, $y$-keseni $-3$.
 :::
 
 ::: solution exr:expf-through
@@ -94,11 +94,11 @@ $b^2 = \frac{4800}{1200} = 4$, yani $b = 2$ ve $a = \frac{1200}{2^3} = 150$. Mod
 :::
 
 ::: solution exr:expf-paper
-$0.1 \cdot 2^x > 1000$ ifadesi $2^x > 10^4$ demektir. $2^{13} = 8192$ ve $2^{14} = 16\,384$ olduğundan 14 katlama gerekir. 100 km $= 10^8$ mm için $2^x > 10^9$ gerekir ve $2^{29} \approx 5.4 \cdot 10^8$ iken $2^{30} \approx 1.07 \cdot 10^9$'dur. Yani 30 katlama gerekir. Model, her katlamanın kâğıdın uzunluğunu yarıya indirdiğini unutur. Kısa sürede kâğıt uzunluğundan daha kalın olur ve bükülemez.
+$0.1 \cdot 2^x > 1000$ ifadesi $2^x > 10^4$ demektir. $2^{13} = 8192$ ve $2^{14} = 16\,384$ olduğundan 14 katlama gerekir. 100 km $= 10^8$ mm için $2^x > 10^9$ gerekir ve $2^{29} \approx 5.4 \cdot 10^8$ iken $2^{30} \approx 1.07 \cdot 10^9$'dur. Yani 30 katlama gerekir. Model, her katlamanın kâğıdın uzunluğunu yarıya indirdiğini unutur. Kısa sürede kâğıdın kalınlığı uzunluğunu geçer ve kâğıt artık bükülemez.
 :::
 
 ::: solution exr:expf-world
-$b^{37} = 2$, yani $b = 2^{1/37} \approx 1.0189$ ve $P(t) = 2.5 \cdot 2^{t/37}$ milyar. 2022 için $t = 72$ ve $P(72) \approx 9.6$ milyardır. Model yaklaşık $\%20$ fazla çıkar. Nüfusun büyüme çarpanı sabit kalmadı: 1960'lardan sonra düştü.
+$b^{37} = 2$, yani $b = 2^{1/37} \approx 1.0189$ ve $P(t) = 2.5 \cdot 2^{t/37}$ milyar. 2022 için $t = 72$ ve $P(72) \approx 9.6$ milyardır. Modelin verdiği değer, gerçek değerden yaklaşık $\%20$ fazladır. Nüfusun büyüme çarpanı sabit kalmadı: 1960'lardan sonra düştü.
 :::
 
 ::: hint exr:expf-three

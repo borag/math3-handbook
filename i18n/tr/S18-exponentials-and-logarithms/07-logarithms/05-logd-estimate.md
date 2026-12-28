@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Hesap makinelerinden önce insanlar logaritmaları kuvvetleri karşılaştırarak buluyordu. Bu yöntem bir hesap makinesini kontrol etmenin hâlâ en hızlı yoludur ve bazı logaritmaların kesir olmadığının ispatına götürür.
+Logaritmaları, kuvvetleri karşılaştırarak hesap makinesi olmadan da yaklaşık olarak bulabiliriz. Bu yöntem bir hesap makinesini kontrol etmenin hâlâ en hızlı yoludur ve bazı logaritmaların rasyonel olmadığının ispatına götürür.
 
 ## Bir logaritmayı iki kesir arasına almak
 
@@ -45,17 +45,17 @@ $\log_2 3 = 1.58496\ldots$ çevresindeki kesirler. (a) İlk sınırlar: $3^2 > 2
 $\log_2 3$ için sınırlar giderek yaklaşır ama hiçbir kesir ona eşit olmaz.
 
 ::: proposition prop:logd-irrational (3'ün 2 tabanına göre logaritması irrasyoneldir)
-$\log_2 3$ sayısı bir kesir değildir.
+$\log_2 3$ sayısı rasyonel değildir.
 :::
 
 ::: proof
-$\log_2 3 = \frac{p}{q}$ olduğunu varsayalım; burada $p$ ve $q \ge 1$ doğal sayılardır. $2 < 3$ olduğundan @prop:logd-estimate önermesi $\log_2 3 > 1$ sonucunu verir, yani $p > q \ge 1$. @prop:logd-estimate önermesini $=$ işaretiyle kullanırsak $2^p = 3^q$ buluruz. $p \ge 1$ olduğundan sol taraf çift sayıdır. Sağ taraf tek sayıların çarpımı olduğundan tek sayıdır. Çift sayı hiçbir zaman tek sayıya eşit olmaz. Bu yüzden varsayım yanlıştır ve $\log_2 3$ bir kesir değildir.
+$\log_2 3 = \frac{p}{q}$ olduğunu varsayalım; burada $p$ ve $q \ge 1$ doğal sayılardır. $2 < 3$ olduğundan @prop:logd-estimate önermesi $\log_2 3 > 1$ sonucunu verir, yani $p > q \ge 1$. @prop:logd-estimate önermesini $=$ işaretiyle kullanırsak $2^p = 3^q$ buluruz. $p \ge 1$ olduğundan sol taraf çift sayıdır. Sağ taraf tek sayıların çarpımı olduğundan tek sayıdır. Çift sayı hiçbir zaman tek sayıya eşit olmaz. Bu yüzden varsayım yanlıştır ve $\log_2 3$ rasyonel değildir.
 :::
 
-Aynı ispat birçok logaritma için işler. Örneğin $\log 2$ bir kesir değildir: $\log 2 = \frac{p}{q}$ olsaydı $p \ge 1$ olmak üzere $10^p = 2^q$ çıkardı. 5 sol tarafı böler ama sağ tarafı bölmez (@exr:logd-irrational-log2).
+Aynı ispat birçok logaritma için işler. Örneğin $\log 2$ rasyonel değildir: $\log 2 = \frac{p}{q}$ olsaydı $p \ge 1$ olmak üzere $10^p = 2^q$ çıkardı. 5 sol tarafı böler ama sağ tarafı bölmez (@exr:logd-irrational-log2).
 
 ::: pitfall pit:logd-calculator-fraction
-Bir öğrenci şöyle diyor: “Hesap makinem $\log_2 3 = 1.584962501$ gösteriyor. Bu, $\frac{1\,584\,962\,501}{1\,000\,000\,000}$ kesridir, yani $\log_2 3$ bir kesirdir.” Ekran yuvarlanmış bir değer gösterir. @prop:logd-irrational önermesine göre gerçek sayının sonsuz sayıda ondalık basamağı vardır ve bunlar hiçbir zaman tekrar etmez. Ekrandaki kesir $\log_2 3$ sayısına yakındır ama ona eşit değildir.
+Bir öğrenci şöyle diyor: “Hesap makinem $\log_2 3 = 1.584962501$ gösteriyor. Bu, $\frac{1\,584\,962\,501}{1\,000\,000\,000}$ kesridir, yani $\log_2 3$ rasyonel bir sayıdır.” Ekran yuvarlanmış bir değer gösterir. @prop:logd-irrational önermesine göre $\log_2 3$'ün ondalık gösterimi sonsuza kadar gider ve devirli değildir. Ekrandaki kesir $\log_2 3$ sayısına yakındır ama ona eşit değildir.
 :::
 
 ## Beşliler ve oktavlar
@@ -65,7 +65,7 @@ Müzikte, bir oktav arayla duran iki notanın frekansları $2 : 1$ oranındadır
 $m$. beşli için $t_m$, $2^{t_m} = \left(\frac{3}{2}\right)^m$ koşulunu sağlayan üs olsun. O zaman $t_m$, $m$ beşlinin kaç oktavı kapladığını sayar. @fig:logd-fifths, $t_0, t_1, \ldots, t_{12}$ sayılarını bir sayı doğrusu üzerinde gösteriyor. $t_{12} \approx 7.02$ noktası 7'nin biraz ilerisindedir.
 
 ::: figure fig:logd-fifths {fig=s18-logd-fifths width=1}
-On iki beşli ve yedi oktav. Doğrunun üstündeki işaretler, $m = 0, 1, \ldots, 12$ için $2^{t_m} = \left(\frac{3}{2}\right)^m$ olan $t_m$ üslerini yaklaşık $0.585$ adımlarla gösterir. Doğrunun altındaki işaretler $0, 1, \ldots, 7$ oktavlarını gösterir. On ikinci beşli yaklaşık $7.02$ noktasına, yedinci oktavın biraz ilerisine düşer.
+On iki beşli ve yedi oktav. Doğrunun yukarısındaki işaretler, $m = 0, 1, \ldots, 12$ için $2^{t_m} = \left(\frac{3}{2}\right)^m$ olan $t_m$ üslerini yaklaşık $0.585$ adımlarla gösterir. Doğrunun altındaki işaretler $0, 1, \ldots, 7$ oktavlarını gösterir. On ikinci beşli yaklaşık $7.02$ noktasına, yedinci oktavın biraz ilerisine düşer.
 :::
 
 $m \ge 1$ tane beşli, $n$ bir doğal sayı olmak üzere tam $n$ oktavı kaplayabilir mi? O zaman $\left(\frac{3}{2}\right)^m = 2^n$ olur, yani $3^m = 2^{m + n}$. Yine sol taraf tek, sağ taraf çifttir. Demek ki hiçbir beşli zinciri tam olarak kapanmaz. Piyanolar oktavı $2^{1/12}$ oranlı 12 eşit adıma böler ve beşli olan $1.5$ yerine 7 adımı, yani $2^{7/12} \approx 1.4983$ değerini kullanır. Küçük hata, 12 notalık kapalı bir çemberin bedelidir.
@@ -73,6 +73,6 @@ $m \ge 1$ tane beşli, $n$ bir doğal sayı olmak üzere tam $n$ oktavı kaplaya
 ::: check chk:logd-estimate
 1. $\log_2 5$ için bir sınır vermek üzere $5^2 = 25 < 32 = 2^5$ eşitsizliğini kullanın. Bu alt sınır mı, üst sınır mı?
 2. $\log 3$ için bir sınır vermek üzere $3^4 = 81 < 100 = 10^2$ eşitsizliğini kullanın.
-3. $\log_2 8$ neden bir kesirdir de $\log_2 3$ değildir?
+3. $\log_2 8$ neden rasyoneldir de $\log_2 3$ değildir?
 4. $\left(\frac{3}{2}\right)^{12}$ sayısı $2^7$ sayısından büyük mü, küçük mü? $3^{12}$ ile $2^{19}$ sayılarını karşılaştırın.
 :::

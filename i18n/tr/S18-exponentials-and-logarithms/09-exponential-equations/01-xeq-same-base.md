@@ -1,5 +1,5 @@
 ---
-title: "İki yanda aynı taban"
+title: "İki tarafta aynı taban"
 source: content/S18-exponentials-and-logarithms/09-exponential-equations/01-xeq-same-base.md
 source_hash: "96a98d37"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -27,7 +27,7 @@ $$ b^s = b^t \quad \text{ancak ve ancak} \quad s = t. $$
 $s = t$ ise $b^s = b^t$ olur. Tersine, $b > 1$ için $x \mapsto b^x$ fonksiyonu @thm:expf-shape gereğince birebirdir, bu yüzden $b^s = b^t$ eşitliğinden $s = t$ çıkar. $0 < b < 1$ için $\frac{1}{b} > 1$ ve $b^x = \left(\frac{1}{b}\right)^{-x}$ olur. Böylece $b^s = b^t$ eşitliğinden $\left(\frac{1}{b}\right)^{-s} = \left(\frac{1}{b}\right)^{-t}$, sonra $-s = -t$ ve dolayısıyla $s = t$ çıkar.
 :::
 
-1 tabanı boşuna dışarıda bırakılmadı: her $s$ ve $t$ için $1^s = 1^t$ olur. Yöntem şudur. İki yanı da $b \ne 1$ olan tek bir tabanın kuvveti olarak yazın, sonra üsleri eşitleyin. Her adım denk bir denklem verir, bu yüzden hiçbir çözümü kaybetmeyiz ve fazladan çözüm kazanmayız.
+1 tabanı boşuna dışarıda bırakılmadı: her $s$ ve $t$ için $1^s = 1^t$ olur. Yöntem şudur. İki tarafı da aynı $b$ tabanının ($b > 0$ ve $b \ne 1$) kuvveti olarak yazın, sonra üsleri eşitleyin. Her adım denk bir denklem verir, bu yüzden hiçbir çözümü kaybetmeyiz ve fazladan çözüm kazanmayız.
 
 ::: example ex:xeq-four-eight
 $4^{x + 1} = 8^x$ denklemini çözün.
@@ -60,7 +60,7 @@ $y = 2^{x^2 - 3x}$ eğrisi ve $y = \frac{1}{4}$ doğrusu. $x = 1$ ve $x = 2$ nok
 :::
 
 ::: pitfall pit:xeq-different-bases (Farklı tabanların üsleri)
-Canan, $4^{x + 1} = 8^x$ denklemini şöyle çözer: “İki yan eşit, o hâlde üsler eşit: $x + 1 = x$. Bu yanlış, yani denklemin çözümü yok.” Ama @prop:xeq-compare iki yanda aynı tabanı ister. 4 ve 8 tabanları farklıdır ve $4^3 = 8^2$ eşitliği, eşit olmayan üslerin eşit kuvvetler verebileceğini gösterir. Önce @ex:xeq-four-eight içindeki gibi iki yanı da 2 tabanıyla yazın.
+Canan, $4^{x + 1} = 8^x$ denklemini şöyle çözer: “İki taraf eşit, o hâlde üsler eşit: $x + 1 = x$. Bu yanlış, yani denklemin çözümü yok.” Ama @prop:xeq-compare iki tarafta aynı tabanı ister. 4 ve 8 tabanları farklıdır ve $4^3 = 8^2$ eşitliği, eşit olmayan üslerin eşit kuvvetler verebileceğini gösterir. Önce @ex:xeq-four-eight içindeki gibi iki tarafı da 2 tabanıyla yazın.
 :::
 
 ## Kuvvetlerin çarpımları ve toplamları
@@ -70,13 +70,13 @@ Canan, $4^{x + 1} = 8^x$ denklemini şöyle çözer: “İki yan eşit, o hâlde
 ::: example ex:xeq-product
 $2^x \cdot 4^{x - 1} = 32$ denklemini çözün.
 
-Sol yan, çarpım kuralına göre $2^x \cdot 2^{2x - 2} = 2^{3x - 2}$ olur. Sağ yan $2^5$'tir. Böylece $3x - 2 = 5$ ve $x = \frac{7}{3}$.
+Sol taraf, çarpım kuralına göre $2^x \cdot 2^{2x - 2} = 2^{3x - 2}$ olur. Sağ taraf $2^5$'tir. Böylece $3x - 2 = 5$ ve $x = \frac{7}{3}$.
 :::
 
 ::: example ex:xeq-common-factor
 $3^{x + 2} + 3^x = 90$ denklemini çözün.
 
-Burada solda kuvvetlerin bir toplamı var ve çarpım kuralı toplama uygulanmaz. Ama $3^{x + 2} = 9 \cdot 3^x$, bu yüzden sol yan $9 \cdot 3^x + 3^x = 10 \cdot 3^x$ olur. Denklem $10 \cdot 3^x = 90$ olur, yani $3^x = 9 = 3^2$ ve $x = 2$.
+Burada solda kuvvetlerin bir toplamı var ve çarpım kuralı toplama uygulanmaz. Ama $3^{x + 2} = 9 \cdot 3^x$, bu yüzden sol taraf $9 \cdot 3^x + 3^x = 10 \cdot 3^x$ olur. Denklem $10 \cdot 3^x = 90$ olur, yani $3^x = 9 = 3^2$ ve $x = 2$.
 :::
 
 Her denklem bu yöntemle çözülmez. $2^x = 5$ denklemi, 2'yi 5'e çeviren üssü sorar ve 2'nin hiçbir basit kuvveti 5'e eşit değildir. @thm:expf-range gereğince tek bir çözüm vardır ve bu çözüm 2 ile 3 arasındadır. Sonraki kısım ona bir ad verir.

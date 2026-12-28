@@ -95,6 +95,6 @@ $n \ge 1$ bir doğal sayı olsun ve $-\frac{1}{n} \le x \le \frac{1}{n}$ olsun. 
 ## Konuşalım
 
 1. Bir arkadaşınız şöyle diyor: “$2^{\sqrt{2}}$, 2'nin kendisiyle $\sqrt{2}$ kez çarpılması demektir.” Bu cümlenin nesi yanlış? $2^{\sqrt{2}}$ sayısının anlamını iki dakikada nasıl açıklarsınız?
-2. Bu bölümde gerçek sayıların tamlığı ispatsız kabul edilir. Bir olguyu ispatsız kabul etmek makul müdür? Başka hangi olguları bu şekilde kabul ettiniz?
+2. Bu bölümde gerçek sayıların tamlığı ispatsız kabul edilir. Bir bilgiyi ispatsız kabul etmek makul müdür? Başka hangi bilgileri bu şekilde kabul ettiniz?
 3. Hesap makineleri neden $(-8)^{0.5}$ için hata verir ama $(-8)^{3}$ için cevap verir? Birkaç hesap makinesi deneyin ve karşılaştırın.
 4. Proje. $3^{\sqrt{2}}$ ya da $2^{\pi}$ gibi bir sayı seçin. Sıkıştırmasının tablosunu bir elektronik tabloyla 6 ondalık basamağa kadar oluşturun ve ilk üç aralığı @fig:rexp-nested içindeki gibi bir sayı doğrusu üzerinde çizin.

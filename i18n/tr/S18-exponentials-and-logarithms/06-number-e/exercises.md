@@ -11,11 +11,11 @@ $a_5$, $b_5$, $a_6$ ve $b_6$ sayılarını üç ondalık basamağa kadar hesapla
 :::
 
 ::: exercise exr:enum-daily {level=1}
-Açılış örneğindeki banka yılda $\%100$ faiz öder ve faizi her gün ekler. Yatırılan 1, bir yıl sonra kaç olur? Bu tutar $e$ sayısından ne kadar uzaktır?
+Açılış örneğindeki banka yılda $\%100$ faiz öder ve faizi her gün ekler. Yatırılan 1 lira bir yıl sonra kaç lira olur? Bu tutar $e$ sayısından ne kadar uzaktır?
 :::
 
 ::: exercise exr:enum-three-banks {level=1}
-Yıllık $\%8$ faizle bir bankaya 3 yıl için 2500 yatırıyorsunuz. Banka faizi her üç ayda bir, her ay ve sürekli olarak eklerse tutarı hesaplayın.
+Yıllık $\%8$ faizle bir bankaya 3 yıllığına 2500 lira yatırıyorsunuz. Banka faizi her üç ayda bir, her ay ve sürekli olarak eklerse tutarı hesaplayın.
 :::
 
 ::: exercise exr:enum-powers {level=1}
@@ -27,7 +27,7 @@ $7!$ ve $s_7 = 1 + 1 + \frac{1}{2!} + \dots + \frac{1}{7!}$ değerlerini hesapla
 :::
 
 ::: exercise exr:enum-present {level=1}
-Yıllık $\%3$ sürekli bileşik faizle 6 yıl sonra 5000 elde etmek için bugün bir bankaya ne kadar para yatırmalısınız?
+Yıllık $\%3$ sürekli bileşik faizle 6 yıl sonra 5000 lira elde etmek için bugün bir bankaya ne kadar para yatırmalısınız?
 :::
 
 ::: exercise exr:enum-offers {level=1}
@@ -70,17 +70,17 @@ $h = \frac1k$ olsun ve $k \ge 2$ olsun. $y = e^x$ eğrisinin $(-h, e^{-h})$ nokt
 :::
 
 ::: exercise exr:enum-doubling-time {level=2}
-Para yılda $\%5$ oranında, sürekli bileşik faizle büyüyor. $e^{0.65}$ ve $e^{0.7}$ değerlerini hesaplayın ve paranın 13. yıl ile 14. yıl arasında iki katına çıktığını gösterin. $\%p$ oranında para neden yaklaşık $\frac{70}{p}$ yıl sonra iki katına çıkar?
+Para yılda $\%5$ oranında, sürekli bileşik faizle büyüyor. $e^{0.65}$ ve $e^{0.7}$ değerlerini hesaplayın ve paranın 13 yıldan sonra, 14 yıl dolmadan iki katına çıktığını gösterin. $\%p$ oranında para neden yaklaşık $\frac{70}{p}$ yıl sonra iki katına çıkar?
 :::
 
 ::: exercise exr:enum-not-fraction {level=3}
-$e$ sayısının bir kesir olmadığını ispatlayın. $e = \frac{p}{q}$ olduğunu varsayın; burada $p$ ve $q \ge 2$ doğal sayılardır. @thm:enum-series teoremini $j = q$ ile kullanın ve $q!$ ile çarpın.
+$e$ sayısının rasyonel sayı olmadığını ispatlayın. $e = \frac{p}{q}$ olduğunu varsayın; burada $p$ ve $q \ge 2$ doğal sayılardır. @thm:enum-series teoremini $j = q$ ile kullanın ve $q!$ ile çarpın.
 :::
 
 ::: exercise exr:enum-factorial-bounds {level=3}
 (a) $a_1 a_2 \cdots a_{n-1} = \frac{n^n}{n!}$ ve $b_1 b_2 \cdots b_{n-1} = \frac{n^n}{(n-1)!}$ olduğunu gösterin.
 
-(b) @prop:enum-between önermesiyle $n \ge 2$ için $e \left(\frac{n}{e}\right)^n < n! < e\,n \left(\frac{n}{e}\right)^n$ olduğunu ispatlayın. Sınırları $n = 5$ ve $n = 10$ için kontrol edin.
+(b) @prop:enum-between önermesindeki diziler ve $a_k < e < b_k$ eşitsizlikleriyle $n \ge 2$ için $e \left(\frac{n}{e}\right)^n < n! < e\,n \left(\frac{n}{e}\right)^n$ olduğunu ispatlayın. Sınırları $n = 5$ ve $n = 10$ için kontrol edin.
 :::
 
 ::: exercise exr:enum-pi {level=3}
@@ -89,7 +89,7 @@ $e^\pi$ ve $\pi^e$ sayılarından hangisi daha büyüktür? Her gerçek $x \ne 0
 
 ## Konuşalım
 
-1. Bankalar iki oran gösterir: duyurdukları oran ve yıllık efektif oran. İkisi neden vardır? İki gerçek teklif bulun ve karşılaştırın.
-2. Açılış örneği, daha çok ödemenin daha çok para getirdiğini ama bunun sonsuza kadar sürmediğini gösteriyor. Nedenini bir arkadaşınıza formülsüz açıklayın.
-3. Rakamlarımızın tabanı 10 iken matematikçiler $e$ sayısına neden doğal diyor? Cevabınızda @sec:enum-natural-exp kısmındaki eğimleri kullanın.
+1. Bankalar iki oran gösterir: duyurdukları oran ve yıllık efektif oran. Neden iki ayrı oran gösterilir? İki gerçek teklif bulun ve karşılaştırın.
+2. Açılış örneği, faizin daha sık eklenmesinin daha çok para getirdiğini ama tutarın sınırsız büyümediğini gösteriyor. Nedenini bir arkadaşınıza formülsüz açıklayın.
+3. Sayıları 10 tabanında yazdığımız hâlde matematikçiler neden $e$'ye doğal taban diyor? Cevabınızda @sec:enum-natural-exp kısmındaki eğimleri kullanın.
 4. Proje: bir hesap tablosunda $n, j = 1, \dots, 30$ için $a_n$, $b_n$ ve $s_j$ değerlerini üç sütunda hesaplayın. Her sütun $e$ sayısının kaç ondalık basamağını veriyor? Hangi sütun en hızlıdır ve neden?

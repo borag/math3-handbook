@@ -25,7 +25,7 @@ $Q(t) = 5 \cdot 1.26^t$ modelini $a \cdot 2^{t/T}$ biçiminde, $R(t) = 80 \cdot 
 :::
 
 ::: exercise exr:hlf-mental {level=1}
-70 kuralını kullanarak yıllık $\%1$, $\%3.5$, $\%7$ ve $\%35$ için ikiye katlanma süresini tahmin edin. Kesin değerleri hesaplayın ve kuralın nerede iyi sonuç verdiğini söyleyin.
+70 kuralını kullanarak yıllık $\%1$, $\%3.5$, $\%7$ ve $\%35$ için ikiye katlanma süresini tahmin edin. Değerleri formülle de hesaplayın ve kuralın nerede iyi sonuç verdiğini söyleyin.
 :::
 
 ::: exercise exr:hlf-carbon-quick {level=1}
@@ -47,7 +47,7 @@ $T$, bir modelin ikiye katlanma süresi olsun. $k > 1$ çarpanı kadar büyümek
 :::
 
 ::: exercise exr:hlf-transistors {level=2}
-1971'deki ilk mikroişlemcide yaklaşık 2300 transistör vardı. 2021'deki büyük bir çipte yaklaşık 57 000 milyon transistör vardı. Büyümenin üstel olduğunu varsayın. İkiye katlanma süresini bulun.
+1971'deki ilk mikroişlemcide yaklaşık 2300 transistör vardı. 2021'deki büyük bir çipte yaklaşık 57 milyar transistör vardı. Büyümenin üstel olduğunu varsayın. İkiye katlanma süresini bulun.
 :::
 
 ::: exercise exr:hlf-any-interval {level=2}
@@ -55,7 +55,7 @@ Bir hasta her $\tau$ saatte bir $D$ dozunda ilaç alıyor. $\tau$ saatte miktar 
 :::
 
 ::: exercise exr:hlf-continuous {level=2}
-Bir nüfus $P(t) = P_0 \, e^{0.02t}$ biçiminde büyüyor. Burada $t$ yıl cinsindendir. İkiye katlanma süresini kesin olarak bulun ve $\%2$ için 70 kuralıyla karşılaştırın.
+Bir nüfus $P(t) = P_0 \, e^{0.02t}$ biçiminde büyüyor. Burada $t$ yıl cinsindendir. İkiye katlanma süresinin tam değerini bulun ve $\%2$ için 70 kuralıyla karşılaştırın.
 :::
 
 ::: exercise exr:hlf-cloth {level=2}
@@ -71,7 +71,7 @@ Yarı logaritmik bir grafikte azalan bir niceliğin doğrusu, $t = 2$ için 800 
 :::
 
 ::: exercise exr:hlf-seventy-two {level=3}
-$p \ge 4$ olduğunda $\%p$ için ikiye katlanma süresi $T$'nin $\frac{72}{p}$ değerinden $\ln 2$'den az farklı olduğunu ispatlayın. Hangi $p$ değerleri için $\frac{69.3}{p} + 0.35$ tahmini, @thm:hlf-seventy-bounds sınırlarının arasında kalır?
+$p \ge 4$ olduğunda, $\%p$ için ikiye katlanma süresi $T$ ile $\frac{72}{p}$ arasındaki farkın $\ln 2$'den küçük olduğunu ispatlayın. Hangi $p$ değerleri için $\frac{69.3}{p} + 0.35$ tahmini, @thm:hlf-seventy-bounds sınırlarının arasında kalır?
 :::
 
 ::: exercise exr:hlf-uranium {level=3}

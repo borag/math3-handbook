@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:rtx-nth-roots
 1. $5$, $-1$, $-\frac{4}{3}$ ve $0.1$.
-2. $\sqrt[4]{-1}$ ifadesinin bir anlamı yoktur. $\sqrt[7]{-1} = -1$ ve $\sqrt[8]{0} = 0$.
+2. $\sqrt[4]{-1}$ gerçek sayı belirtmez. $\sqrt[7]{-1} = -1$ ve $\sqrt[8]{0} = 0$.
 3. $x = \pm 5$; $x = -0.2$; çözüm yok.
 4. $\sqrt[6]{x^6} = |x|$ ve $\sqrt[5]{x^5} = x$.
 :::
@@ -75,7 +75,7 @@ $7$, $-0.5$, $\frac{1}{5}$, $10$ ve $2$.
 :::
 
 ::: solution exr:rtx-compare
-30\. kuvvetler $2^{15} = 32\,768$, $3^{10} = 59\,049$ ve $5^{6} = 15\,625$'tir. Sayılar pozitiftir ve @prop:rtx-power-order kuvvetlerin sırasını korur. Demek ki $5^{1/5} < 2^{1/2} < 3^{1/3}$ olur.
+30\. kuvvetler $2^{15} = 32\,768$, $3^{10} = 59\,049$ ve $5^{6} = 15\,625$'tir. Sayılar pozitiftir; @prop:rtx-power-order önermesine göre kuvvetlerin sırası, sayıların sırasıyla aynıdır. Demek ki $5^{1/5} < 2^{1/2} < 3^{1/3}$ olur.
 :::
 
 ::: solution exr:rtx-equations-rational
@@ -83,11 +83,11 @@ $7$, $-0.5$, $\frac{1}{5}$, $10$ ve $2$.
 :::
 
 ::: solution exr:rtx-wrong
-(a) $x < 0$ için yanlıştır: $\sqrt[4]{(-1)^4} = 1$. Doğrusu: $\sqrt[4]{x^4} = |x|$. (b) Bir toplamın küpkökü, küpköklerin toplamı değildir: $a = b = 1$ için $\sqrt[3]{2} \ne 2$. (c) Rasyonel üsler için taban pozitif olmalıdır. Doğrusu: $\sqrt[3]{-27} = -3$. (d) Tabanlar farklıdır, bu yüzden üsler toplanamaz. Doğrusu: $2^{1/2} \cdot 3^{1/3} = 2^{3/6} \cdot 3^{2/6} = \sqrt[6]{8 \cdot 9} = \sqrt[6]{72}$.
+(a) $x < 0$ için yanlıştır: $\sqrt[4]{(-1)^4} = 1$. Doğrusu: $\sqrt[4]{x^4} = |x|$. (b) Bir toplamın küpkökü, genel olarak küpköklerin toplamı değildir: $a = b = 1$ için $\sqrt[3]{2} \ne 2$. Doğrusu: $\sqrt[3]{(a + b)^3} = a + b$. (c) Rasyonel üsler için taban pozitif olmalıdır. Doğrusu: $\sqrt[3]{-27} = -3$. (d) Tabanlar farklıdır, bu yüzden üsler toplanamaz. Doğrusu: $2^{1/2} \cdot 3^{1/3} = 2^{3/6} \cdot 3^{2/6} = \sqrt[6]{8 \cdot 9} = \sqrt[6]{72}$.
 :::
 
 ::: solution exr:rtx-volume-scale
-(a) $\sqrt[3]{40/5} = \sqrt[3]{8} = 2$ kat. (b) Ayrıt $3^{1/3}$ kat, yüzey $\left(3^{1/3}\right)^2 = 3^{2/3}$ kat büyür. (c) Ayrıt iki katına çıkar, yüzey 4 kat büyür ve boyanın maliyeti 48 olur.
+(a) $\sqrt[3]{40/5} = \sqrt[3]{8} = 2$ kat. (b) Ayrıt $3^{1/3}$ katına, yüzey alanı $\left(3^{1/3}\right)^2 = 3^{2/3}$ katına çıkar. (c) Ayrıt 2 katına, yüzey alanı 4 katına çıkar; boya 480 lira tutar.
 :::
 
 ::: solution exr:rtx-kepler

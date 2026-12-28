@@ -10,10 +10,10 @@ Eski bir ocaktan bir parça kömür, bir kemik ya da ahşap bir alet: ne kadar e
 
 ## Canlılardaki saat
 
-Karbon atomlarının çoğu kararlı olan karbon-12'dir. Havanın yüksek katmanlarında uzaydan gelen ışınlar az sayıda karbon-14 atomu üretir ve bu atomlar radyoaktiftir. Bitkiler havadan karbon alır, hayvanlar bitkileri yer. Bu yüzden her canlıda karbon-14 oranı havadakine yakındır: milyon milyon atomda yaklaşık bir. Bitki ya da hayvan ölünce yeni karbon almaz. O andan sonra karbon-14'ü yaklaşık 5730 yıllık yarı ömürle bozunur [@godwin1962], karbon-12 ise kalır (@fig:hlf-carbon-cycle).
+Karbon atomlarının çoğu kararlı olan karbon-12'dir. Havanın yüksek katmanlarında uzaydan gelen ışınlar az sayıda karbon-14 atomu üretir ve bu atomlar radyoaktiftir. Bitkiler havadan karbon alır, hayvanlar bitkileri yer. Bu yüzden her canlıda karbon-14 oranı havadakine yakındır: bir trilyon atomda yaklaşık bir. Bitki ya da hayvan ölünce yeni karbon almaz. O andan sonra karbon-14'ü yaklaşık 5730 yıllık yarı ömürle bozunur [@godwin1962], karbon-12 ise kalır (@fig:hlf-carbon-cycle).
 
 ::: figure fig:hlf-carbon-cycle {fig=s18-hlf-carbon-cycle width=0.85}
-Uzaydan gelen ışınlar havada karbon-14 üretir. Bitkiler onu alır, hayvanlar bitkileri yer. Bu yüzden canlılardaki karbon-14 oranı havadakiyle aynıdır. Ölümden sonra alım durur ve karbon-14, 5730 yıllık yarı ömürle bozunur.
+Uzaydan gelen ışınlar havada karbon-14 üretir. Bitkiler onu alır, hayvanlar bitkileri yer. Bu yüzden canlılardaki karbon-14 oranı havadakine çok yakındır. Ölümden sonra alım durur ve karbon-14, 5730 yıllık yarı ömürle bozunur.
 :::
 
 Bir laboratuvar, örnekte hâlâ bulunan karbon-14'ün $f$ oranını canlı maddeyle karşılaştırarak ölçer. $H = 5730$ yıl için $t$ yıl sonraki oran, @thm:hlf-half-life gereğince $f = \left(\frac12\right)^{t/5730}$ olur. Bu denklemi $t$ için çözeriz.
@@ -36,7 +36,7 @@ Burada $\frac1f = \frac{1}{0.3}$ ve $t = 5730 \cdot \frac{\log 3.333}{\log 2} \a
 @fig:hlf-carbon-curve, $f$'nin yaşa göre grafiğini gösteriyor.
 
 ::: figure fig:hlf-carbon-curve {fig=s18-hlf-carbon-curve width=0.7}
-$t$ yıl sonra kalan karbon-14 oranı. Yarıya inme adımları 5730, 11 460, 17 190 ve 22 920 yıldadır. Kesikli doğrular, @ex:hlf-charcoal örneğindeki kömürün yaşını okur: 0.30 yüksekliği 9950 yıllık yaşa karşılık gelir.
+$t$ yıl sonra kalan karbon-14 oranı. Yarıya inme adımları 5730, 11 460, 17 190 ve 22 920 yıldadır. Kesikli çizgiler, @ex:hlf-charcoal örneğindeki kömürün yaşını gösterir: 0.30 değeri 9950 yıllık yaşa karşılık gelir.
 :::
 
 ## Yaş ne kadar kesindir?
@@ -57,10 +57,10 @@ $e = 0.01$ için hata $5730 \cdot \frac{\log 1.01}{\log 2} \approx 82$ yıldır.
 “Karbon-14 ile yaş tayini, bir dinozor kemiğinin 66 milyon yıllık olduğunu gösteriyor.” Bu yanlıştır. 50 000 yıl sonra oran $\left(\frac12\right)^{50\,000/5730} \approx 0.0024$ olur, yani $\%0.25$'ten azdır. 66 milyon yıl sonra $\left(\frac12\right)^{11\,500}$ o kadar küçüktür ki tek bir karbon-14 atomu bile kalmaz. Karbon-14 ile yaş tayini yaklaşık 50 000 yıla kadar işe yarar.
 :::
 
-Daha eski şeyler için bilim insanları yarı ömrü daha uzun atomlar kullanır. Uranyum-238'in yarı ömrü 4470 milyon yıl, potasyum-40'ın yarı ömrü 1250 milyon yıldır. Jeologlar bunlarla kayaların yaşını bulur. Dünya yaklaşık 4500 milyon yıl yaşındadır. @fig:hlf-isotopes, yarı ömürleri 10'un kuvvetleriyle kurulmuş bir ölçekte gösteriyor.
+Daha eski şeyler için bilim insanları yarı ömrü daha uzun atomlar kullanır. Uranyum-238'in yarı ömrü 4.47 milyar yıl, potasyum-40'ın yarı ömrü 1.25 milyar yıldır. Jeologlar bunlarla kayaların yaşını bulur. Dünya yaklaşık 4.5 milyar yıl yaşındadır. @fig:hlf-isotopes, yarı ömürleri 10'un kuvvetleriyle kurulmuş bir ölçekte gösteriyor.
 
 ::: figure fig:hlf-isotopes {fig=s18-hlf-isotopes width=1}
-Bazı radyoaktif atomların yarı ömürleri, saniye cinsinden zamanın her adımda 10 kat arttığı bir ölçekte. Yarı ömürler polonyum-214'ten (saniyenin 164 milyonda biri) uranyum-238'e (4470 milyon yıl) uzanır.
+Bazı radyoaktif atomların yarı ömürleri; ölçekte her adımda, saniye cinsinden zaman 10 katına çıkar. Yarı ömürler polonyum-214'ten (saniyenin milyonda 164'ü, yani 0.000164 saniye) uranyum-238'e (4.47 milyar yıl) uzanır.
 :::
 
 ::: remark rem:hlf-calibration (Hava her zaman aynı değildi)

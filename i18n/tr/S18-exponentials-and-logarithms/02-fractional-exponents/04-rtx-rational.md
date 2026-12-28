@@ -30,7 +30,7 @@ $n = 1$ için bu, S15'teki $a^m$ kuvvetidir. $m = 1$ için ise Kısım 3'teki $a
 (d) $0.4 = \frac{2}{5}$ olduğundan $32^{0.4} = \left(\sqrt[5]{32}\right)^2 = 2^2 = 4$.
 :::
 
-## Tek kesir, birçok ad
+## Bir kesrin farklı yazılışları
 
 $\frac{2}{3}$ kesri aynı zamanda $\frac{4}{6}$ ve $\frac{-6}{-9}$ kesridir. $m$ ve $n$ kullanan bir tanım, kesrin her adı için aynı kuvveti vermelidir. Yoksa $8^{2/3}$ iki değer alırdı.
 
@@ -66,7 +66,7 @@ Fikir, her kuvveti tek bir kökün tam sayı kuvveti olarak yazmak ve sonra tam 
 5. Aynı ispat, @prop:rtx-quotient önermesiyle yapılır.
 :::
 
-Böylece S15'teki bütün kurallar doğru kalır. Bu kuralları köklü ifadeleri sadeleştirmek için kullanırız.
+Böylece S15'teki bütün kurallar, taban pozitif olmak üzere rasyonel üsler için de geçerli kalır. Bu kuralları köklü ifadeleri sadeleştirmek için kullanırız.
 
 ::: example ex:rtx-laws
 $x > 0$ için şunları sadeleştirin: (a) $\sqrt{x} \cdot \sqrt[3]{x}$, (b) $\dfrac{x^{3/4}}{x^{1/4}}$, (c) $\left(x^{2/3}\right)^{9}$ ve (d) $\sqrt[3]{x\sqrt{x}}$.
@@ -82,7 +82,7 @@ $x > 0$ için şunları sadeleştirin: (a) $\sqrt{x} \cdot \sqrt[3]{x}$, (b) $\d
 
 ## Kâğıt boyutları
 
-Bir A4 kâğıdı yaklaşık 210 mm ile 297 mm boyutlarındadır. A0, A1, A2 gibi boyutlar iki kurala uyar. A0'ın alanı $1 \text{ m}^2$'dir. Bir kâğıdı uzun kenarının ortasından keserek iki eşit yarıya bölmek bir sonraki boyutu verir ve yarılar kâğıtla aynı şekle sahiptir. @fig:rtx-paper kesimleri gösterir.
+Bir A4 kâğıdı $210 \text{ mm} \times 297 \text{ mm}$ boyutlarındadır. A0, A1, A2 gibi boyutlar iki kurala uyar. A0'ın alanı $1 \text{ m}^2$'dir. Bir kâğıdı uzun kenarının ortasından keserek iki eş parçaya ayırmak bir sonraki boyutu verir ve yarılar kâğıda benzerdir. @fig:rtx-paper kesimleri gösterir.
 
 ::: figure fig:rtx-paper {fig=s18-rtx-paper width=0.75}
 A1, A2, A3, A4 ve A5 olarak kesilmiş bir A0 kâğıdı. Her kesim alanı yarıya indirir ve şekli korur: uzun kenar, kısa kenarın $\sqrt{2}$ katıdır.
@@ -91,7 +91,7 @@ A1, A2, A3, A4 ve A5 olarak kesilmiş bir A0 kâğıdı. Her kesim alanı yarıy
 ::: example ex:rtx-paper
 A0 ve A4 kâğıtlarının kenarlarını bulun.
 
-Bir kâğıdın kenarları $x$ ve $y$ olsun, $y > x$. Kâğıdın yarısının kenarları $\frac{y}{2}$ ve $x$'tir ve aynı şekil olması $\frac{y}{x} = \frac{x}{y/2}$ demektir. Buradan $y^2 = 2x^2$ ve $y = 2^{1/2} x$ bulunur. A0 için $xy = 2^{1/2}x^2 = 1$, yani $x^2 = 2^{-1/2}$ olur ve şunu buluruz:
+Bir kâğıdın kenarları $x$ ve $y$ olsun, $y > x$. Kâğıdın yarısının kenarları $\frac{y}{2}$ ve $x$'tir ve benzer olmaları $\frac{y}{x} = \frac{x}{y/2}$ demektir. Buradan $y^2 = 2x^2$ ve $y = 2^{1/2} x$ bulunur. A0 için $xy = 2^{1/2}x^2 = 1$, yani $x^2 = 2^{-1/2}$ olur ve şunu buluruz:
 
 $$x = 2^{-1/4} \approx 0.841 \text{ m}, \qquad y = 2^{1/2} \cdot 2^{-1/4} = 2^{1/4} \approx 1.189 \text{ m}.$$
 
@@ -110,11 +110,11 @@ $(-8)^{1/3} = \sqrt[3]{-8} = -2$ yazmak cazip gelir. Ama $\frac{1}{3} = \frac{2}
 $-8$ sayısından çıkan iki yol. Üstte küpkök $-2$ verir. Altta kare 64 verir ve altıncı dereceden kök 2 verir. $\frac{1}{3}$ ve $\frac{2}{6}$ üsleri eşittir ama yollar farklı sayılarda biter.
 :::
 
-Birçok hesap makinesi $(-8)^{1/3}$ için hata verir, bazıları S23'te karşılaşacağınız bir karmaşık sayı verir. İki cevap da bu kısmın kuralına uyar.
+Hesap makineleri $(-8)^{1/3}$ için farklı cevaplar verir: bazıları hata, bazıları $-2$, bazıları da S23'te karşılaşacağınız bir karmaşık sayı. Bu kitapta $(-8)^{1/3}$ yazımını kullanmıyoruz; $-8$'in küpkökünü $\sqrt[3]{-8}$ diye yazıyoruz.
 
 ## Bir eğri üzerindeki noktalar
 
-Taban 2 için artık her rasyonel $x$ değerinde $2^x$ değerini biliyoruz. @fig:rtx-points, $x$ değerleri $\frac{1}{4}$'lük adımlarla giderken $(x, 2^x)$ noktalarını gösterir. Noktalar düzgün, yükselen bir eğri üzerinde durur. Aralarında, $x = \sqrt{2}$ gibi irrasyonel sayılarda boşluklar vardır. Bölüm 3 bu boşlukları doldurur.
+Taban 2 için artık her rasyonel $x$ değerinde $2^x$ değerini biliyoruz. @fig:rtx-points, $x$ değerleri $\frac{1}{4}$'lük adımlarla giderken $(x, 2^x)$ noktalarını gösterir. Noktalar düzgün, yükselen bir eğri üzerinde bulunur. Aralarında, $x = \sqrt{2}$ gibi irrasyonel sayılarda boşluklar vardır. Bölüm 3 bu boşlukları doldurur.
 
 ::: figure fig:rtx-points {fig=s18-rtx-points width=0.8}
 $x = -2, -\frac{7}{4}, \ldots, 3$ için $\frac{1}{4}$'lük adımlarla $\left(x, 2^x\right)$ noktaları. Büyük noktaların üsleri tam sayıdır. İki nokta arasındaki $x = \sqrt{2}$ değerinde $2^x$ nedir?

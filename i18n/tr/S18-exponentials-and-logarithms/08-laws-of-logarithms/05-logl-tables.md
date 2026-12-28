@@ -16,13 +16,13 @@ reviewed_by: ""
 2. Bunları toplayın.
 3. Logaritması bu toplam olan sayıyı bulun.
 
-Toplama, uzun çarpmadan çok daha hızlıdır ve daha az hataya yol açar. Bölme bir çıkarma kullanır, kök de bir bölme kullanır: $\log \sqrt[n]{x} = \frac{1}{n} \log x$.
+Toplama, yazılı çarpmadan çok daha hızlıdır ve daha az hataya yol açar. Bölme yerine çıkarma, kök alma yerine bölme yaparız: $\log \sqrt[n]{x} = \frac{1}{n} \log x$.
 
 ## Kısa bir tablo neden yeter
 
-Bir [[common-logarithm|onluk logaritma]] tablosu yalnızca 1 ile 10 arasındaki sayıların logaritmasını verir. Diğer her pozitif sayı, 1 ile 10 arasındaki bir sayının 10'un bir kuvvetiyle çarpımıdır. Çarpım kuralına göre bu sayının logaritması, bir tam sayı ile tablodaki bir logaritmanın toplamıdır:
+Bir [[common-logarithm|onluk logaritma]] tablosunun yalnızca $1 \le x < 10$ sayılarının logaritmalarını vermesi yeter. Diğer her pozitif sayı, 1 ile 10 arasındaki bir sayının 10'un bir kuvvetiyle çarpımıdır. Çarpım kuralına göre bu sayının logaritması, bir tam sayı ile tablodaki bir logaritmanın toplamıdır:
 $$ \log 28.6 = \log(10 \cdot 2.86) = 1 + \log 2.86 \approx 1 + 0.4564 = 1.4564. $$
-Tam sayı basamakları sayar, ondalık kısmı tablo verir. Eski kitaplar tam sayıya karakteristik, ondalık kısma mantis der. 1'den küçük bir sayı için karakteristik negatiftir: $\log 0.0286 = -2 + 0.4564$. Briggs 10 tabanını bu nedenle seçti. Başka bir tabanda her sayının kendi ondalık kısmı gerekirdi. @fig:logl-table böyle bir tablonun bir parçasını gösteriyor.
+Tam sayı basamakları sayar, ondalık kısmı tablo verir. Eski kitaplar tam sayıya karakteristik, ondalık kısma mantis der. 1'den küçük pozitif bir sayı için karakteristik negatiftir: $\log 0.0286 \approx -2 + 0.4564$. Briggs 10 tabanını bu nedenle seçti. Başka bir tabanda, örneğin 2 tabanında, 2.86 ile 28.6 sayılarının logaritmalarının ondalık kısımları farklı olurdu. @fig:logl-table böyle bir tablonun bir parçasını gösteriyor.
 
 ::: figure fig:logl-table {fig=s18-logl-table width=1}
 Dört ondalık basamaklı bir onluk logaritma tablosunun bir parçası. 2.4 satırı ile 7 sütunu $\log 2.47 \approx 0.3927$ değerini verir. 2.8 satırı ile 6 sütunu $\log 2.86 \approx 0.4564$ değerini verir.
@@ -31,7 +31,7 @@ Dört ondalık basamaklı bir onluk logaritma tablosunun bir parçası. 2.4 sat�
 ::: example ex:logl-table-product (Tabloyla bir çarpım)
 $2.47 \cdot 28.6$ çarpımını @fig:logl-table içindeki tabloyla hesaplayın.
 
-Tablo $\log 2.47 \approx 0.3927$ ve $\log 28.6 \approx 1.4564$ değerlerini verir. Toplam $1.8491$ olur. Çarpım $10^{1.8491} = 10 \cdot 10^{0.8491}$ eder. Tablonun 7 satırı $\log 7.06 \approx 0.8488$ ve $\log 7.07 \approx 0.8494$ değerlerini verir, dolayısıyla $10^{0.8491} \approx 7.065$ olur. Çarpım yaklaşık $70.65$'tir. Kesin çarpım $70.642$'dir.
+Tablo $\log 2.47 \approx 0.3927$ ve $\log 28.6 \approx 1.4564$ değerlerini verir. Toplam $1.8491$ olur. Çarpım $10^{1.8491} = 10 \cdot 10^{0.8491}$ eder. Tam tablonun 7.0 satırı $\log 7.06 \approx 0.8488$ ve $\log 7.07 \approx 0.8494$ değerlerini verir, dolayısıyla $10^{0.8491} \approx 7.065$ olur. (Bu satır resimdeki tabloda yoktur.) Çarpım yaklaşık $70.65$'tir. Çarpımın tam değeri $70.642$'dir.
 :::
 
 ::: example ex:logl-table-root (Tabloyla bir küpkök)
@@ -70,11 +70,11 @@ Birimi $k$ olan iki ölçekte, C ölçeğinin 1 işaretini D ölçeğinin $x$ i�
 C ölçeğinin $y$ işareti, D ölçeğinin 1 işaretinden $k \log x + k \log y$ uzaklıktadır. Çarpım kuralına göre bu uzaklık $k \log(xy)$ olur ve bu, $xy$ işaretinin D ölçeğindeki konumudur.
 :::
 
-Bir hesap cetveli üç basamak verir ve kullanıcı ondalık noktayı doğru yere koyar. $20 \cdot 350$ için cetvel 7'yi gösterir ve kaba bir tahmin 7000 verir. Aynı ayar bölme de yapar: D ölçeği $3.5$'in altında $7$'yi gösterir, yani $\frac{7}{3.5} = 2$ olur ve bu, C ölçeğinin 1'inin altındaki sayıdır. Mühendisler hesap cetvellerini, elektronik hesap makineleri onların yerini alana kadar, 1970'lere dek kullandı. Bir hesap makinesi tablo kullanmaz ama programlarında yine logaritmanın özelliklerinden yararlanır.
+Bir hesap cetveli yaklaşık üç anlamlı basamak verir; ondalık noktanın yerini kullanıcı belirler. $20 \cdot 350$ için cetvel 7'yi gösterir ve kaba bir tahmin 7000 verir. Aynı ayar bölme de yapar: D ölçeği $3.5$'in altında $7$'yi gösterir, yani $\frac{7}{3.5} = 2$ olur ve bu, C ölçeğinin 1'inin altındaki sayıdır. Mühendisler hesap cetvellerini, elektronik hesap makineleri onların yerini alana kadar, 1970'lere dek kullandı. Bir hesap makinesi tablo kullanmaz ama programlarında yine logaritmanın özelliklerinden yararlanır.
 
 ::: check chk:logl-tables
 1. @fig:logl-table içindeki tabloyla $\log 2.93$ ve $\log 0.0293$ değerlerini bulun.
 2. Tabloyu kullanarak $\log 2.2 + \log 2.5$ toplamını hesaplayın. Toplamı $\log 5.5 \approx 0.7404$ ile karşılaştırın ve sonucu açıklayın.
 3. Bir hesap cetvelinde C ölçeğinin 1'i, D ölçeğinin 3'ünün üstündedir. C ölçeğinin 2.5'inin altında D ölçeğinin hangi sayısı vardır?
-4. Bir hesap cetvelinin ölçeği neden düzgün değildir, yani 1 ile 2 arasındaki işaretler neden 9 ile 10 arasındakilerden daha geniştir?
+4. Bir hesap cetvelinin ölçeği neden eşit aralıklı değildir, yani 1 ile 2 arasındaki uzaklık neden 9 ile 10 arasındakinden büyüktür?
 :::

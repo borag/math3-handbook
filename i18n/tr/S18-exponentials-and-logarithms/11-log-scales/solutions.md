@@ -19,14 +19,14 @@ reviewed_by: ""
 1. 30 dB, $10 \log 50 \approx 17$ dB ve $-30$ dB.
 2. $10^{-12} \cdot 10^{4.5} \approx 3.2 \cdot 10^{-8}\ \mathrm{W/m^2}$.
 3. $55 - 10 \log 3 \approx 50$ dB.
-4. Şiddet 16 kat azalır, bu yüzden düzey $90 - 10 \log 16 \approx 78$ dB olur.
+4. Şiddet on altıda birine iner, bu yüzden düzey $90 - 10 \log 16 \approx 78$ dB olur.
 :::
 
 ::: answer chk:lsc-ph
 1. 4 ve $-\log(3 \cdot 10^{-9}) \approx 8.5$.
 2. $10^{-6.5} \approx 3.2 \cdot 10^{-7}$ mol/L.
-3. Sirkede $10^{6.6 - 2.4} = 10^{4.2} \approx 16\,000$ kat daha fazla vardır.
-4. $\mathrm{pH} = 14 - 3 = 11$, yani bazdır.
+3. Sirkedeki derişim, sütteki derişimin $10^{6.6 - 2.4} = 10^{4.2} \approx 16\,000$ katıdır.
+4. $\mathrm{pH} = 14 - 3 = 11$, yani çözelti baziktir.
 :::
 
 ::: answer chk:lsc-earthquakes
@@ -37,8 +37,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lsc-stars-music
-1. Vega, $10^{0.4 \cdot 5} = 100$ çarpanıyla.
-2. Venüs, $10^{0.4 \cdot 3.1} \approx 17$ kat daha parlaktır.
+1. Vega; parlaklığı ötekinin parlaklığının $10^{0.4 \cdot 5} = 100$ katıdır.
+2. Venüs'ün parlaklığı, Sirius'un parlaklığının $10^{0.4 \cdot 3.1} \approx 17$ katıdır.
 3. $12 \log_2 1.5 \approx 7.02$, yaklaşık 7 yarım ses.
 4. $440 \cdot 2^{3/12} \approx 523$ Hz.
 :::
@@ -66,7 +66,7 @@ pH değerleri 3, yaklaşık 3.7 ve yaklaşık 8.2'dir. Sonra, $10^{-4.5} \approx
 :::
 
 ::: solution exr:lsc-tomato
-Domates suyu, $10^{6.6 - 4.2} = 10^{2.4} \approx 250$ çarpanıyla.
+Domates suyu; bu sayı sütteki sayının $10^{6.6 - 4.2} = 10^{2.4} \approx 250$ katıdır.
 :::
 
 ::: solution exr:lsc-quakes
@@ -74,23 +74,23 @@ Fark 1.5'tir. Genlik oranı $10^{1.5} \approx 32$, enerji oranı $10^{2.25} \app
 :::
 
 ::: solution exr:lsc-star-ratios
-$10^{0.4 \cdot 5} = 100$. Venüs, Sirius'tan $10^{0.4 \cdot 3.1} \approx 17$ kat daha parlaktır.
+$10^{0.4 \cdot 5} = 100$. Venüs'ün parlaklığı, Sirius'un parlaklığının $10^{0.4 \cdot 3.1} \approx 17$ katıdır.
 :::
 
 ::: solution exr:lsc-choir
-10 şarkıcı 10 dB, 100 şarkıcı 20 dB ekler. 50 kişilik bir koro $70 + 10 \log 50 \approx 87$ dB verir. Şiddet 50 kat büyüktür, ama kulak oranı değerlendirir ve düzey yalnızca 17 dB artar.
+10 şarkıcı 10 dB, 100 şarkıcı 20 dB ekler. 50 kişilik bir koro $70 + 10 \log 50 \approx 87$ dB verir. Şiddet 50 katına çıkar, ama kulak oranı değerlendirir ve düzey yalnızca 17 dB artar.
 :::
 
 ::: solution exr:lsc-distance
-20 m'de uzaklık 10 kat büyüktür, bu yüzden düzey $100 - 20 = 80$ dB olur. 8 m'de çarpan 4'tür, yani $100 - 10 \log 16 \approx 88$ dB. 20 m'de düzey 80 dB'dir.
+20 m'de uzaklık 10 katına çıkar, bu yüzden düzey $100 - 20 = 80$ dB olur. 8 m'de çarpan 4'tür, yani $100 - 10 \log 16 \approx 88$ dB. 20 m'de düzey 80 dB'dir.
 :::
 
 ::: solution exr:lsc-safe
-Her 3 dB süreyi yarıya indirir ve $L - 85$ dB, böyle $\frac{L - 85}{3}$ adımdır. 100 dB'de $t = 8 \cdot 2^{-5} = 0.25$ saat, yani 15 dakikadır. 94 dB'de $t = 8 \cdot 2^{-3} = 1$ saattir. 2 dakika için $\frac{1}{30} = 8 \cdot 2^{-(L - 85)/3}$ [[exponential-equation|üstel denklemini]] çözün: $L = 85 + 3 \log_2 240 \approx 108.7$ dB.
+Her 3 dB süreyi yarıya indirir; $L - 85$ dB'de böyle $\frac{L - 85}{3}$ adım vardır. 100 dB'de $t = 8 \cdot 2^{-5} = 0.25$ saat, yani 15 dakikadır. 94 dB'de $t = 8 \cdot 2^{-3} = 1$ saattir. 2 dakika için $\frac{1}{30} = 8 \cdot 2^{-(L - 85)/3}$ [[exponential-equation|üstel denklemini]] çözün: $L = 85 + 3 \log_2 240 \approx 108.7$ dB.
 :::
 
 ::: solution exr:lsc-dilute
-pH'ı 1 artırmak için hacim 10 kat büyük olmalıdır: 9 litre ekleyin. 2 artırmak için hacim 100 litre olmalıdır: 99 litre ekleyin.
+pH'ı 1 artırmak için hacim 10 katına çıkmalıdır: 9 litre ekleyin. 2 artırmak için hacim 100 litre olmalıdır: 99 litre ekleyin.
 :::
 
 ::: solution exr:lsc-mix
@@ -103,7 +103,7 @@ pH'ı 1 artırmak için hacim 10 kat büyük olmalıdır: 9 litre ekleyin. 2 art
 :::
 
 ::: solution exr:lsc-cents
-$1200 \log_2 1.25 \approx 386$ sent, yani 4 yarım sesin 400 sentinden yaklaşık 14 sent azdır. 440 Hz'den 1000 Hz'e $12 \log_2 \frac{1000}{440} \approx 14.2$ yarım ses vardır.
+$1200 \log_2 1.25 \approx 386$ sent, yani 4 yarım sesin 400 sentinden yaklaşık 14 sent azdır. 440 Hz'ten 1000 Hz'e $12 \log_2 \frac{1000}{440} \approx 14.2$ yarım ses vardır.
 :::
 
 ::: solution exr:lsc-mean
@@ -111,7 +111,7 @@ $1200 \log_2 1.25 \approx 386$ sent, yani 4 yarım sesin 400 sentinden yaklaşı
 :::
 
 ::: solution exr:lsc-quake-law
-İpucu: 1. madde için 1500'den bir adım aşağı inin. 2. madde için sayıya ait $\frac{1}{10}$ çarpanını, her depremin enerjisine ait $10^{1.5}$ çarpanıyla çarpın. En büyük sınıf kazanır.
+İpucu: 1. madde için 1500'den bir adım aşağı inin. 2. madde için sayıya ait $\frac{1}{10}$ çarpanını, her depremin enerjisine ait $10^{1.5}$ çarpanıyla çarpın. En çok enerjiyi, büyüklüğü en fazla olan depremlerin sınıfı açığa çıkarır.
 :::
 
 ::: solution exr:lsc-weak-acid
