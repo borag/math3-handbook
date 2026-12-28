@@ -33,7 +33,7 @@ Burada @eq:mutu-markov-information gereğince $I(X; Z \mid Y) = 0$ olur. Dolayı
 $Z \to Y \to X$ de bir Markov üçlüsü olduğundan $I(X; Z) \le I(Z; Y)$ de geçerlidir. İki uç arasındaki bilgi, en çok iki halkanın her birindeki bilgi kadardır.
 
 ::: example ex:mutu-ten-copies (On gürültülü kopya)
-$X_0$ adil bir bit olsun. $X_k$ da $X_{k-1}$'in, daha önceki her şeyden bağımsız olarak $p$ olasılıkla yanlış olan bir kopyası olsun. $X_k \ne X_0$ olmasının olasılığı $p_k$, $p_0 = 0$ olmak üzere $p_k = p_{k-1} * p$ eşitliğini sağlar. $*$ işleminin tanımından şunu elde ederiz:
+$X_0$ hilesiz bir bit olsun. $X_k$ da $X_{k-1}$'in, daha önceki her şeyden bağımsız olarak $p$ olasılıkla yanlış olan bir kopyası olsun. $X_k \ne X_0$ olmasının olasılığı $p_k$, $p_0 = 0$ olmak üzere $p_k = p_{k-1} * p$ eşitliğini sağlar. $*$ işleminin tanımından şunu elde ederiz:
 $$ 1 - 2(a * b) = (1 - 2a)(1 - 2b) . $$ {#eq:mutu-star}
 Dolayısıyla $1 - 2p_k = (1 - 2p)^k$ olur ve @eq:mutu-noisy-bit gereğince $I(X_0; X_k) = 1 - h(p_k)$ olur.
 
@@ -69,7 +69,7 @@ Son iddia için $W$, $x$'i $x \in A$ ise $1$'e, değilse $0$'a göndersin. O zam
 :::
 
 ::: example ex:mutu-die-groups (Hileli bir zar)
-$p$, olasılıkları $0.1, 0.1, 0.1, 0.1, 0.1, 0.5$ olan zar, $q$ da adil zar olsun. O zaman $D(p \,\Vert\, q) = 0.4240$. Yalnızca sayının çift olup olmadığını gördüğümüzü varsayalım. O zaman olasılıklar $0.7$ ve $0.5$ olur ve $d(0.7 \,\Vert\, 0.5) = 0.1187$. Yalnızca sayının altı olup olmadığını görürsek $d(0.5 \,\Vert\, \frac16) = 0.4240$ olur ve hiçbir şey kaybolmaz.
+$p$, olasılıkları $0.1, 0.1, 0.1, 0.1, 0.1, 0.5$ olan zar, $q$ da hilesiz zar olsun. O zaman $D(p \,\Vert\, q) = 0.4240$. Yalnızca sayının çift olup olmadığını gördüğümüzü varsayalım. O zaman olasılıklar $0.7$ ve $0.5$ olur ve $d(0.7 \,\Vert\, 0.5) = 0.1187$. Yalnızca sayının altı olup olmadığını görürsek $d(0.5 \,\Vert\, \frac16) = 0.4240$ olur ve hiçbir şey kaybolmaz.
 
 Bu, log-toplam eşitsizliğindeki eşitlik durumundan çıkar. $q$ pozitif olduğunda iki $x$ noktası, ancak ve ancak aynı $p(x)/q(x)$ oranına sahipse kayıpsız olarak birleştirilebilir. $1$ ile $5$ arasındaki yüzlerin hepsinin oranı $0.6$'dır.
 :::

@@ -38,7 +38,7 @@ $i$ aralığının *kaydı*, $i$ aralığının *sonundaki* şu veriler olsun:
 
 Bir konum, mutlak değeri en çok $t + n + 1$ olan bir tam sayıdır, bu yüzden kayıt $O(b + \log t)$ uzunluğunda bir kelimedir.
 
-$i$ aralığının kaydını hesaplamak için hangi verilere ihtiyacımız var? Önce aralığın başındaki durum ve konumlar. Bunlar $i - 1$'in kaydındadır. Sonra her $j$ şeridinin üç bloğunun aralığın başındaki içerikleri. Bunlardan birini, $e \in \{-1, 0, 1\}$ olmak üzere $r = q_j(i) + e$ bloğunu alalım. $i' < i$, $|q_j(i') - r| \leq 1$ koşulunu sağlayan son önceki aralık olsun. $i'$'den sonra ve $i$'den önce kafa $r$ bloğunda hiç bulunmadı. Demek ki bloğun içeriği $i'$'nin kaydındadır. Böyle bir $i'$ yoksa $r$ bloğuna hiçbir kafa hiç uğramamıştır ve bloğun bütün hücreleri boştur. Son olarak girdinin harflerine ihtiyacımız var ve makine bunları kendi girdi şeridinden okur. Makine bütün bunlarla $M$'nin $b$ adımını benzetir ve yeni kaydı yazar.
+$i$ aralığının kaydını hesaplamak için hangi verilere ihtiyacımız var? Önce aralığın başındaki durum ve konumlar. Bunlar $i - 1$'in kaydındadır. Sonra her $j$ şeridinin üç bloğunun aralığın başındaki içerikleri. Bunlardan birini, $e \in \{-1, 0, 1\}$ olmak üzere $r = q_j(i) + e$ bloğunu alalım. $i' < i$, $|q_j(i') - r| \leq 1$ koşulunu sağlayan son önceki aralık olsun. $i'$'den sonra ve $i$'den önce kafa $r$ bloğunda hiç bulunmadı. Demek ki bloğun içeriği $i'$'nin kaydındadır. Böyle bir $i'$ yoksa $r$ bloğuna hiçbir kafa hiç uğramamıştır ve bloğun bütün hücreleri boştur. Son olarak girdinin harflerine ihtiyacımız var ve makine bunları kendi girdi şeridinden okur. Makine bütün bunlarla $M$'nin $b$ adımını simüle eder ve yeni kaydı yazar.
 
 Demek ki $i$'nin kaydı, en çok $3k + 1$ önceki kaydın bir fonksiyonudur. $1$ aralığı başka hiçbir kayda ihtiyaç duymaz.
 
@@ -61,7 +61,7 @@ Demek ki $i$'nin kaydı, en çok $3k + 1$ önceki kaydın bir fonksiyonudur. $1$
 
 - bir çocuğun değeri $\bot$ ise ya da doğru biçimde bir kayıt değilse, değer $\bot$ olur;
 - en az bir $j$ için $j$ şeridinin kafası $i - 1$'in kaydında $q_j(i)$ bloğunda değilse, değer $\bot$ olur;
-- aksi hâlde $i - 1$'in kaydındaki durum ve konumlardan ve yukarıdaki gibi blokların içeriklerinden başlayarak $b$ adımı benzetir;
+- aksi hâlde $i - 1$'in kaydındaki durum ve konumlardan ve yukarıdaki gibi blokların içeriklerinden başlayarak $b$ adımı simüle eder;
 - $i < B$ ise ve en az bir $j$ için $j$ şeridinin kafası sonda $q_j(i) + g_j(i)$ bloğunda değilse, değer $\bot$ olur;
 - aksi hâlde değer yeni kayıttır.
 
@@ -71,7 +71,7 @@ Bir yaprak aynı şeyi başlangıç konfigürasyonundan yapar. $G$ gerçekteki h
 
 Böylece tek bir tablo kökte $\bot$ olmayan bir değer verir. Bu değerdeki durum, $M$'nin $Bb \geq t$ adımdan sonraki durumudur ve makine $M$ ile aynı cevabı verir.
 
-*Alan.* @thm:spcx-cook-mertz gereğince ağacın verileri için bir $F$ makinesine ihtiyacımız var. $G$ tablosu ile $b$ ve $B$ sayıları kendilerine ait bir şeritte durur. $F$, bir köşenin adından yola çıkarak, o anki aralık için bir sayaçla kökten aşağıya iner. Yol üzerindeki her köşede çocuğu $G$'den, toplamlar ve aralıklar için sayaçlarla, $O(\log t)$ hücrede bulur. $f_u$'yu hesaplamak için $3k$ bloğu tutar ve $b$ adımı $O(b + \log t)$ alanda benzetir. Demek ki $\sigma = O(b + B + \log t)$. Değerlerin uzunluğu $O(b + \log t)$'dir, $d$ sayısı bir sabittir ve $h \leq B$. $b \geq \log t$ ise bütün alan şudur:
+*Alan.* @thm:spcx-cook-mertz gereğince ağacın verileri için bir $F$ makinesine ihtiyacımız var. $G$ tablosu ile $b$ ve $B$ sayıları kendilerine ait bir şeritte durur. $F$, bir köşenin adından yola çıkarak, o anki aralık için bir sayaçla kökten aşağıya iner. Yol üzerindeki her köşede çocuğu $G$'den, toplamlar ve aralıklar için sayaçlarla, $O(\log t)$ hücrede bulur. $f_u$'yu hesaplamak için $3k$ bloğu tutar ve $b$ adımı $O(b + \log t)$ alanda simüle eder. Demek ki $\sigma = O(b + B + \log t)$. Değerlerin uzunluğu $O(b + \log t)$'dir, $d$ sayısı bir sabittir ve $h \leq B$. $b \geq \log t$ ise bütün alan şudur:
 $$ O(b + B \log b + \sigma) = O\Bigl( b + \Bigl( \frac tb + 1 \Bigr) \log b \Bigr) . $$ {#eq:spcx-balance}
 
 *$b$'nin seçimi.* $b$, $b^2 \geq t \, \ell(t)$ koşulunu sağlayan en küçük doğal sayı olsun. $t \geq \ell(t)$ olduğundan $b \geq \ell(t) \geq \log t$ olur. Ayrıca $b \leq \sqrt{t \, \ell(t)} + 1$ ve $t / b \leq \sqrt{t / \ell(t)}$, bir de $\log b = O(\log t)$ olur. Demek ki her iki terim de $O(\sqrt{t \log t}) = O(\sqrt{T \log T})$ olur, çünkü $t = c \, T(n)$. Makine, varsayım gereğince, $\operatorname{bin}(T(n))$ değerini izin verilen alanda hesaplar, sonra da $t$, $b$ ve $B$ sayılarını $O(\log t)$ basamaklı sayılarla hesaplar. Girdi kafasının konumu $\ell(n + 1) = O(\log t)$ hücre gerektirir, çünkü $T(n) \geq n$.

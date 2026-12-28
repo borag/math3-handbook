@@ -14,7 +14,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:mutu-three-bits-sum {level=1}
-$X_1, X_2, X_3$ bağımsız adil bitler ve $S = X_1 + X_2 + X_3$ olsun. $I(X_1; S)$, $I(X_1, X_2; S)$ ve $I(X_1; S \mid X_2)$ değerlerini hesaplayın.
+$X_1, X_2, X_3$ bağımsız hilesiz bitler ve $S = X_1 + X_2 + X_3$ olsun. $I(X_1; S)$, $I(X_1, X_2; S)$ ve $I(X_1; S \mid X_2)$ değerlerini hesaplayın.
 :::
 
 ::: exercise exr:mutu-infinite {level=1}
@@ -90,11 +90,11 @@ $p \ne q$ dağılımları $\mathcal{X}$'in her yerinde pozitif olsun ve $0 \le \
 :::
 
 ::: exercise exr:mutu-best-constant {level=3}
-$U$ ve $X$, $\mathbb{P}(X = U) = \frac12 + \delta$ koşulunu sağlayan adil bitler olsun ve $Y$, $X$'in $p$ gürültülü ikili simetrik kanaldan geçtikten sonraki hâli olsun. $\delta \to 0$ limitinde $I(U; Y)/I(U; X)$ oranını bulun. Buradan, @thm:mutu-contraction içindeki $(1 - 2p)^2$ yerine daha küçük bir sayı konamayacağı sonucunu çıkarın.
+$U$ ve $X$, $\mathbb{P}(X = U) = \frac12 + \delta$ koşulunu sağlayan hilesiz bitler olsun ve $Y$, $X$'in $p$ gürültülü ikili simetrik kanaldan geçtikten sonraki hâli olsun. $\delta \to 0$ limitinde $I(U; Y)/I(U; X)$ oranını bulun. Buradan, @thm:mutu-contraction içindeki $(1 - 2p)^2$ yerine daha küçük bir sayı konamayacağı sonucunu çıkarın.
 :::
 
 ::: exercise exr:mutu-tree {level=4 source=evansschulman1999}
-Bir ağacın her düğümünün $b$ çocuğu vardır. Kökte adil bir $S$ biti bulunur. Diğer her düğümde ebeveyninin biti bulunur, ama bu bit $p$ olasılıkla ters çevrilmiştir ve bütün bu gürültüler bağımsızdır. $L_n$, $n$ derinliğindeki bütün bitlerin kelimesi olsun. $L_n$, $S$ hakkında ne kadar şey söyler?
+Bir ağacın her düğümünün $b$ çocuğu vardır. Kökte hilesiz bir $S$ biti bulunur. Diğer her düğümde ebeveyninin biti bulunur, ama bu bit $p$ olasılıkla ters çevrilmiştir ve bütün bu gürültüler bağımsızdır. $L_n$, $n$ derinliğindeki bütün bitlerin kelimesi olsun. $L_n$, $S$ hakkında ne kadar şey söyler?
 
 1. $S'$, kökün bir çocuğunun biti ve $L'$, bu çocuğun altında $n$ derinliğindeki bitlerin kelimesi olsun. $L' \to S' \to S$ olduğunu, $S$'nin $S'$'nün gürültülü bir kopyası olduğunu ve $I(S; L') \le (1 - 2p)^2 I(S'; L')$ olduğunu gösterin.
 2. $I(S; L_n) \le (b (1 - 2p)^2)^n$ olduğunu gösterin. @thm:mutu-contraction-many bunu neden vermez?
@@ -102,7 +102,7 @@ Bir ağacın her düğümünün $b$ çocuğu vardır. Kökte adil bir $S$ biti b
 :::
 
 ::: exercise exr:mutu-four-bits {level=2 compute=true}
-$n = 4$ adil bit ve $\{0, 1\}$ kümesine giden $2^{16} = 65\,536$ $f$ fonksiyonunun hepsini alın.
+$n = 4$ hilesiz bit ve $\{0, 1\}$ kümesine giden $2^{16} = 65\,536$ $f$ fonksiyonunun hepsini alın.
 
 1. $I(f(X^4); Y^4)$ değerini $0.01$, $0.05$, $0.1$, $0.25$ ve $0.4$ gürültüleri için hesaplayın. En büyük değeri hangi fonksiyonlar alır?
 2. Her gürültü için ikinci en büyük değeri ve bu değeri alan bir fonksiyon bulun.

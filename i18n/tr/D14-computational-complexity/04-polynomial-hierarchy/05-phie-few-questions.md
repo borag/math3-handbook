@@ -71,7 +71,7 @@ Her ikisi de $\mathrm{NP}$'dedir: bir sertifika, $s$ tane farklı $j$ indisini, 
 $u_j$ kelimelerinin tam $t$ tanesi $B$'de olduğundan, $s = t$ için $B_2$'nin tanımındaki $a$ kelimesi doğru cevapların kelimesidir. Dolayısıyla $\langle x, t \rangle \in B_2$ ancak ve ancak $x \in A$ ise doğrudur. Makine, bir $c$ sabiti için, en çok $\lceil \log (p(n) + 1) \rceil + 1 \leq c \log (n + 2)$ soru sorar.
 :::
 
-Dolayısıyla $\mathrm{NP} \subseteq \mathrm{DP} \subseteq \mathrm{P}^{\mathrm{NP}[\log]} \subseteq \mathrm{P}^{\mathrm{NP}} = \Delta_2^p$ olur. 25 Aralık 2026 tarihinde, bu kapsamalardan herhangi birinin öz kapsama olup olmadığını kimse bilmiyor.
+Dolayısıyla $\mathrm{NP} \subseteq \mathrm{DP} \subseteq \mathrm{P}^{\mathrm{NP}[\log]} \subseteq \mathrm{P}^{\mathrm{NP}} = \Delta_2^p$ olur. 25 Aralık 2026 tarihinde, bu kapsamalardan herhangi birinin kesin kapsama olup olmadığını kimse bilmiyor.
 
 ::: check chk:phie-few-questions
 1. $\alpha(G) \neq k$ olan $\langle G, k \rangle$ ikililerinin kümesinin $\mathrm{P}_{\parallel}^{\mathrm{NP}}$'de olduğunu gösterin. Bu küme $\mathrm{DP}$'de midir?

@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bir kutuda iki madenî para duruyor. Birincisi 0.1 olasılıkla, ikincisi 0.9 olasılıkla tura gelir. Bakmadan birini alın ve atın. Sonuç adil bir atıştır: turanın olasılığı $\frac12 \cdot 0.1 + \frac12 \cdot 0.9 = \frac12$ olur. Paraların her birinin entropisi 0.469'dur, ama karışımın entropisi 1'dir. Karıştırmak bir dağılımı daha az kesin yapar. Bu kısım bunun her zaman böyle olduğunu ispatlar ve artışı sınırlar.
+Bir kutuda iki madenî para duruyor. Birincisi 0.1 olasılıkla, ikincisi 0.9 olasılıkla tura gelir. Bakmadan birini alın ve atın. Sonuç hilesiz bir atıştır: turanın olasılığı $\frac12 \cdot 0.1 + \frac12 \cdot 0.9 = \frac12$ olur. Paraların her birinin entropisi 0.469'dur, ama karışımın entropisi 1'dir. Karıştırmak bir dağılımı daha az kesin yapar. Bu kısım bunun her zaman böyle olduğunu ispatlar ve artışı sınırlar.
 
 $\mathcal{X}$ üzerindeki iki $p$ ve $q$ dağılımı ile bir $\lambda \in [0, 1]$ sayısı için $\lambda p + (1 - \lambda) q$ karışımı, olasılıkları $\lambda p(x) + (1 - \lambda) q(x)$ olan dağılımdır. Bu dağılıma sahip bir harfi iki adımda elde edersiniz: bir $J$ parası $p$ ile $q$ arasında seçim yapar, sonra harf seçilen dağılımdan çekilir.
 

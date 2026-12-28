@@ -25,7 +25,7 @@ $f$ ve $g$ logaritmik alanda hesaplanabilir olsun. O zaman $x \mapsto g(f(x))$ d
 :::
 
 ::: proof
-$F$ makinesi $f$'yi, $G$ makinesi $g$'yi hesaplasın. Yeni bir $H$ makinesinin girdisi $x$'tir ve bu makine $G$'nin $f(x)$ girdisi üzerindeki çalışmasını benzetir; $f(x)$'i hiçbir zaman yazmaz.
+$F$ makinesi $f$'yi, $G$ makinesi $g$'yi hesaplasın. Yeni bir $H$ makinesinin girdisi $x$'tir ve bu makine $G$'nin $f(x)$ girdisi üzerindeki çalışmasını simüle eder; $f(x)$'i hiçbir zaman yazmaz.
 
 *Şeritler.* $H$'nin, $F$'nin ve $G$'nin çalışma şeritleri ile iki sayacı vardır. Birinci sayaç, $G$'nin girdi kafasının $f(x)$ kelimesi üzerindeki $i$ konumunu ikili yazımla tutar. İkincisi, $F$'nin verdiği harfleri sayar.
 
@@ -52,9 +52,9 @@ $$ x \in A \iff V \text{ şunu kabul eder: } (x, y) \text{, en az bir } y \text{
 :::
 
 ::: proof
-$N$, $A$'ya logaritmik alanda karar versin. Bir $p$ polinomu için, $N$'nin bir yolunun en çok $p(n)$ adımı vardır. $y$, yolun seçimlerinin kelimesi olsun. $V$, $N$'yi benzetir ve her adım için $y$'nin bir harfini okur. Kelime çok erken biterse $V$ reddeder.
+$N$, $A$'ya logaritmik alanda karar versin. Bir $p$ polinomu için, $N$'nin bir yolunun en çok $p(n)$ adımı vardır. $y$, yolun seçimlerinin kelimesi olsun. $V$, $N$'yi simüle eder ve her adım için $y$'nin bir harfini okur. Kelime çok erken biterse $V$ reddeder.
 
-Tersine, $V$ verilmiş olsun. Nondeterministik bir $N$ makinesi $V$'yi benzetir. $y$'nin her harfini, $V$'nin kafasını o harfe götürdüğü anda tahmin eder ve durumunda yalnızca bu harfi tutar. Kelimenin burada bittiğini de tahmin edebilir; o zaman sonraki bütün harfler boşluktur. Bir sayaç $|y| \leq p(n)$ olmasını sağlar. $V$ makinesi eski bir harfe hiçbir zaman geri dönmez, bu yüzden $N$'nin onu hatırlaması gerekmez.
+Tersine, $V$ verilmiş olsun. Nondeterministik bir $N$ makinesi $V$'yi simüle eder. $y$'nin her harfini, $V$'nin kafasını o harfe götürdüğü anda tahmin eder ve durumunda yalnızca bu harfi tutar. Kelimenin burada bittiğini de tahmin edebilir; o zaman sonraki bütün harfler boşluktur. Bir sayaç $|y| \leq p(n)$ olmasını sağlar. $V$ makinesi eski bir harfe hiçbir zaman geri dönmez, bu yüzden $N$'nin onu hatırlaması gerekmez.
 :::
 
 $V$, $y$ üzerindeki kafayı her iki yönde hareket ettirebilirse sertifikalar tam olarak $\mathrm{NP}$'yi verir. Böyle bir $V$ yine polinom zamanda çalışır, bu yüzden kümeler $\mathrm{NP}$ içindedir. Tersine, $N$, $A$'ya polinom zamanda karar versin. $y$, kabul eden bir yolun konfigürasyonlarının listesi olsun; hepsi aynı uzunlukta yazılsın. Birkaç sayacı olan bir makine komşu konfigürasyonlar arasında gidip gelir ve onları hücre hücre karşılaştırır. Böylece listeyi logaritmik alanda denetler.

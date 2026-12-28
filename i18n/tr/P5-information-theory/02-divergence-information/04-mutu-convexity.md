@@ -43,9 +43,9 @@ $$ I(p, W) = H(pW) - \sum_{x \in \mathcal{X}} p(x) H(W_x) $$ {#eq:mutu-ipw}
 ::: example ex:mutu-mixtures (İki karışım)
 İkili simetrik kanalları ve @eq:mutu-noisy-bit eşitliğini alın.
 
-Adil bir girdi biti ile $0.1$ gürültüsü $0.531$ bit, $0.3$ gürültüsü ise $0.119$ bit verir. Ortalama $0.325$'tir. $\lambda = \frac12$ ile karışım, gürültüsü $0.2$ olan kanaldır ve $0.278$ bit verir. Fark, hangi kanalın kullanıldığını bilmenin değeridir.
+Hilesiz bir girdi biti ile $0.1$ gürültüsü $0.531$ bit, $0.3$ gürültüsü ise $0.119$ bit verir. Ortalama $0.325$'tir. $\lambda = \frac12$ ile karışım, gürültüsü $0.2$ olan kanaldır ve $0.278$ bit verir. Fark, hangi kanalın kullanıldığını bilmenin değeridir.
 
-Şimdi $0.1$ gürültüsünü sabit tutalım. Olasılıkları $0.1$ ve $0.9$ olan dağılımların her biri $0.211$ bit verir. Karışımları adil bittir ve $0.531$ bit verir.
+Şimdi $0.1$ gürültüsünü sabit tutalım. Olasılıkları $0.1$ ve $0.9$ olan dağılımların her biri $0.211$ bit verir. Karışımları hilesiz bittir ve $0.531$ bit verir.
 :::
 
 İki maddenin kullanımları farklıdır. Bir gönderici $p$ üzerinden en büyük değeri arar ve içbükey bir fonksiyonun sahte tepeleri yoktur. Bölüm 7 bu maksimumu bulur. Verinin yalnızca kaba bir kopyasını saklayabilen biri ise $W$ üzerinden en küçük değeri arar ve orada dışbükeylik yardımcı olur. Bölüm 11 buna geri döner.
@@ -66,5 +66,5 @@ Bu, sıfırları olan dağılımları da kapsar. Iraksama bu kadar iyi davranmaz
 
 ::: check chk:mutu-convexity
 1. $p_1, p_2$ dağılımlar, $\lambda \in (0, 1)$ ve $p = \lambda p_1 + (1 - \lambda) p_2$ olsun. @eq:mutu-mean-divergence ile $\lambda D(p_1 \,\Vert\, p) + (1 - \lambda) D(p_2 \,\Vert\, p) \le h(\lambda)$ olduğunu gösterin.
-2. $W$ ve $V$ kanalları bir $x$ bitini sırasıyla $x$'e ve $1 - x$'e gönderir. Adil bir girdi için $I(p, W)$, $I(p, V)$ ve $I(p, \frac12 W + \frac12 V)$ değerlerini bulun.
+2. $W$ ve $V$ kanalları bir $x$ bitini sırasıyla $x$'e ve $1 - x$'e gönderir. Hilesiz bir girdi için $I(p, W)$, $I(p, V)$ ve $I(p, \frac12 W + \frac12 V)$ değerlerini bulun.
 :::

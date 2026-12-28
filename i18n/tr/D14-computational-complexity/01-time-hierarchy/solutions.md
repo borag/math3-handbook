@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:tihi-universal
 1. Tur $5$'ten sonra $1, 0, 1$ olurlar. Tur $6$'dan sonra $0, 1, 1$, tur $7$'den sonra $1, 1, 1$ ve tur $8$'den sonra $0, 0, 0$ olurlar. Tur $8$'de üç elde vardır ve $e_3$, $1$ olur.
 2. Her yanda $6(1 + 2 + 4 + 8 + 16) = 186$, birlikte $372$.
-3. Aşama 1 başarısız olur, çünkü makine ne zaman duracağını bilmez. $Z$ makinesi $M$'yi yine bölgelerle benzetir ve kafaları aynı uzunluktaki bütün girdiler için aynı biçimde hareket eder. $M$ durduğunda o da durursa, adım sayısı $x$'e bağlı olabilir.
+3. Aşama 1 başarısız olur, çünkü makine ne zaman duracağını bilmez. $Z$ makinesi $M$'yi yine bölgelerle simüle eder ve kafaları aynı uzunluktaki bütün girdiler için aynı biçimde hareket eder. $M$ durduğunda o da durursa, adım sayısı $x$'e bağlı olabilir.
 :::
 
 ::: answer chk:tihi-hierarchy
@@ -139,11 +139,11 @@ Aralık teoremi, $t$'nin hesaplanabilir olduğunu ve $t(n) \geq n + 1$ olduğunu
 :::
 
 ::: solution exr:tihi-cook-padding
-1. $n = |x|$ olsun. Uzunluğu $n^3$ olan $2^{n^3}$ seçim kelimesinin hepsini birbiri ardına deneyin ve her biri boyunca $N_x$'i $x$ üzerinde en çok $n^3$ adım benzetin. @prop:tihi-exp-complete ispatındaki gibi, her benzetim $n$'ye göre polinom zaman alır. Bu yüzden toplam $2^{O(n^3)}$'tür.
+1. $n = |x|$ olsun. Uzunluğu $n^3$ olan $2^{n^3}$ seçim kelimesinin hepsini birbiri ardına deneyin ve her biri boyunca $N_x$'i $x$ üzerinde en çok $n^3$ adım simüle edin. @prop:tihi-exp-complete ispatındaki gibi, her simülasyon $n$'ye göre polinom zaman alır. Bu yüzden toplam $2^{O(n^3)}$'tür.
 
 2. $R$'nin kabul ettiği kelimelerin $B$ kümesi, saat sayesinde $\mathrm{NTIME}(n^3)$ içindedir. $z(\alpha, x, N)$ biçiminde olmayan kelimeler reddedilir. İkinci durumda $R$, $z(\alpha, x, 2N)$ kelimesini yazar, bu $O(N)$ adım alır, ve @lem:tihi-two-tape-ntime içindeki $V$ makinesini çalıştırır. Uzunluk, en az $2^{|x|^4}$ olmadan önce en çok $|x|^4$ kez iki katına çıkar.
 
-3. $N_\beta$, $B$'ye $c \max(n^2, n + 1)$ zamanında karar versin. İddiamız şudur: bütün uzun $x$'ler ve kelimenin var olduğu bütün $N$'ler için $z(\beta, x, N) \in B$, ancak ve ancak $x \in D_0$ ise doğrudur. Birinci durumda, yani $N \geq 2^{|x|^4}$ iken, deterministik karar uzun $x$ için $2^{O(|x|^3)} \leq N$ adım alır. Bu yüzden saat yeterince uzundur ve iddia geçerlidir. İkinci durumda $R$, $N_\beta$'yı uzunluğu $2N$ olan bir kelime üzerinde benzetir. $N_\beta$'nın kabul eden bir yolunun en çok $4cN^2$ adımı vardır, bu yüzden $V$'nin $O(N^2)$ adımlık bir kabul eden yolu vardır ve buradaki sabit yalnızca $\beta$'ya bağlıdır. Uzun $x$ için bu, $N^3$'ten küçüktür ve saat yine yeterince uzundur. Bu yüzden $z(\beta, x, N) \in B$, ancak ve ancak $N_\beta$, $z(\beta, x, 2N)$'yi kabul ederse, yani ancak ve ancak $z(\beta, x, 2N) \in B$ ise doğrudur. En çok $|x|^4$ böyle adımdan sonra birinci durumdayız. Bu, iddiayı ispatlar.
+3. $N_\beta$, $B$'ye $c \max(n^2, n + 1)$ zamanında karar versin. İddiamız şudur: bütün uzun $x$'ler ve kelimenin var olduğu bütün $N$'ler için $z(\beta, x, N) \in B$, ancak ve ancak $x \in D_0$ ise doğrudur. Birinci durumda, yani $N \geq 2^{|x|^4}$ iken, deterministik karar uzun $x$ için $2^{O(|x|^3)} \leq N$ adım alır. Bu yüzden saat yeterince uzundur ve iddia geçerlidir. İkinci durumda $R$, $N_\beta$'yı uzunluğu $2N$ olan bir kelime üzerinde simüle eder. $N_\beta$'nın kabul eden bir yolunun en çok $4cN^2$ adımı vardır, bu yüzden $V$'nin $O(N^2)$ adımlık bir kabul eden yolu vardır ve buradaki sabit yalnızca $\beta$'ya bağlıdır. Uzun $x$ için bu, $N^3$'ten küçüktür ve saat yine yeterince uzundur. Bu yüzden $z(\beta, x, N) \in B$, ancak ve ancak $N_\beta$, $z(\beta, x, 2N)$'yi kabul ederse, yani ancak ve ancak $z(\beta, x, 2N) \in B$ ise doğrudur. En çok $|x|^4$ böyle adımdan sonra birinci durumdayız. Bu, iddiayı ispatlar.
 
 $j = 0$ olan en kısa $z(\beta, x, N)$ kelimesini alın. O zaman $N = O(|x|)$ olur. $x \in D_0$ olup olmadığına karar vermek için bu kelimeyi yazın ve $N_\beta$'yı onun üzerinde çalıştırın. Bu $O(|x|^2)$ adım alır ve sonlu sayıdaki kısa $x$ bir tabloya konur. Bu yüzden bir makine $D_0$'a $c' \max(n^2, n + 1)$ zamanında karar verir. $x$, bu makinenin $c' |x|^2 \leq |x|^3$ ve $|x| \geq 2$ koşullarını sağlayan bir kodu olsun. $D_0$'ın tanımı gereğince $x \in D_0$, ancak ve ancak $N_x$, $x$'i $|x|^3$ adım içinde kabul etmezse doğrudur. Ama $N_x$'in $x$ üzerindeki bütün yolları bu süre içinde durur, bu yüzden $x \in D_0$, ancak ve ancak $N_x$, $x$'i kabul etmezse doğrudur. Oysa $N_x$, $D_0$'a karar verir. Bu bir çelişkidir.
 :::

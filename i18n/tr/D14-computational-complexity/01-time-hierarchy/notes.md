@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Bu alanı J. Hartmanis ve R. E. Stearns 1965 tarihli bir makaleyle kurdu [@hartmanis1965]. Makale zaman sınıflarını tanımlar, doğrusal hızlanma teoremini ispatlar ve bir ilk hiyerarşi teoremi verir; bu teoremde büyük sınır, küçük sınırın karesi mertebesindedir. Aynı yıl F. C. Hennie, tek şeritli makinelerin bazı basit kümeler için $n^2$ mertebesinde zamana ihtiyaç duyduğunu ispatladı [@hennie1965]. Hennie ve Stearns'ün 1966 tarihli benzetimi kareyi bir logaritmaya indirdi [@henniestearns1966]. A. Cobham 1965'te, polinom zamanda hesaplanabilen fonksiyonların sınıfını incelemeyi önerdi [@cobham1965].
+Bu alanı J. Hartmanis ve R. E. Stearns 1965 tarihli bir makaleyle kurdu [@hartmanis1965]. Makale zaman sınıflarını tanımlar, doğrusal hızlanma teoremini ispatlar ve bir ilk hiyerarşi teoremi verir; bu teoremde büyük sınır, küçük sınırın karesi mertebesindedir. Aynı yıl F. C. Hennie, tek şeritli makinelerin bazı basit kümeler için $n^2$ mertebesinde zamana ihtiyaç duyduğunu ispatladı [@hennie1965]. Hennie ve Stearns'ün 1966 tarihli simülasyonu kareyi bir logaritmaya indirdi [@henniestearns1966]. A. Cobham 1965'te, polinom zamanda hesaplanabilen fonksiyonların sınıfını incelemeyi önerdi [@cobham1965].
 
 M. Blum bütün maliyet ölçülerini iki aksiyomla aynı anda ele aldı ve hızlanma teoremini bu çerçevede ispatladı [@blum1967].
 

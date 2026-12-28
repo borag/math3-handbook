@@ -20,7 +20,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - $\mathrm{DTIME}(T)$ sınıfını tanımlamak ve bu sınıfta sabit çarpanların önemli olmadığını ispatlamak;
 - bir makineye saat eklemek;
-- çok sayıda şeridi, bir logaritma bedeliyle ve girdiye bağlı olmayan kafa hareketleriyle iki şerit üzerinde benzetmek;
+- çok sayıda şeridi, bir logaritma bedeliyle ve girdiye bağlı olmayan kafa hareketleriyle iki şerit üzerinde simüle etmek;
 - zaman hiyerarşisi teoremini ispatlamak ve ondan $\mathrm{P} \neq \mathrm{EXP}$ olduğunu çıkarmak;
 - nondeterministik zaman için hiyerarşi teoremini ispatlamak;
 - bu teoremlerin neden bir makinenin hesaplayabileceği bir sınıra ihtiyaç duyduğunu açıklamak;

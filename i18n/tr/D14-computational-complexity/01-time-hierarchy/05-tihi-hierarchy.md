@@ -31,7 +31,7 @@ Bu, bütün büyük $n$ değerleri için böyledir. $C$ sabiti $u$'ya ve $c_0$'a
 Seçimlerin sırası önemlidir. Önce $M$ makinesi ile $c_u$ ve $c_0$ sabitleri gelir. Ondan sonra aynı makinenin uzun bir kodunu alırız. Yalnızca bir kod olsaydı saat fazla kısa kalabilirdi.
 
 ::: example ex:tihi-own-code (Köşegen makinesi kendi kodu üzerinde)
-$D$ de bir makinedir, dolayısıyla kendisinin de $w = u10^j$ kodları vardır. $D$ böyle bir kelimede ne yapar? $U$ makinesi $D$'yi $w$ üzerinde benzetmeye başlar. $U$ saatin süresi içinde bir cevapla bitirseydi $D$ makinesi $w$ üzerinde karşıt cevabı verirdi. Ama $U$, $D$'nin $w$ üzerinde verdiği cevabı verir. Demek ki saatin süresi her $j$ için dolar ve $D$ kendi kodlarının hepsini reddeder. Nedeni basittir: $D$, $U$'yu çalıştırmak için yaklaşık $g(n)$ adım harcar, bu yüzden $U$'nun $D$'yi benzetmek için $g(n)$ adımdan fazlasına ihtiyacı vardır.
+$D$ de bir makinedir, dolayısıyla kendisinin de $w = u10^j$ kodları vardır. $D$ böyle bir kelimede ne yapar? $U$ makinesi $D$'yi $w$ üzerinde simüle etmeye başlar. $U$ saatin süresi içinde bir cevapla bitirseydi $D$ makinesi $w$ üzerinde karşıt cevabı verirdi. Ama $U$, $D$'nin $w$ üzerinde verdiği cevabı verir. Demek ki saatin süresi her $j$ için dolar ve $D$ kendi kodlarının hepsini reddeder. Nedeni basittir: $D$, $U$'yu çalıştırmak için yaklaşık $g(n)$ adım harcar, bu yüzden $U$'nun $D$'yi simüle etmek için $g(n)$ adımdan fazlasına ihtiyacı vardır.
 :::
 
 Örneğin son sınırı kurulabilir bir sınıra yuvarlarsak $\mathrm{DTIME}(n^2) \neq \mathrm{DTIME}(n^{2.01})$ olur. Demek ki $\mathrm{P}$ içinde en büyük üs yoktur (@exr:tihi-p-not-fixed).
@@ -62,7 +62,7 @@ EXP-tamdır ve $\mathrm{P}$ içinde değildir.
 :::
 
 ::: proof
-*Küme $\mathrm{EXP}$ içindedir.* $m$ girdinin uzunluğu olsun. O zaman $t < 2^m$ ve $|\alpha| \leq m$ olur. Bir makine $M_\alpha$'yı $x$ üzerinde $t$ adım boyunca doğrudan benzetir. $M_\alpha$'nın bütün şeritlerini, her birini $M_\alpha$'nın ulaşabileceği $2t + 1$ hücreyle, bir çalışma şeridinde art arda tutar. Bir adım için bu hücrelerin üzerinden her şerit için bir kez geçer ve $\alpha$ tablosuna bakar. Bu, bir $p$ polinomu için en çok $p(m) \, t$ adım tutar. Demek ki benzetmenin tamamı en çok $p(m) \, t^2 \leq p(m) \, 4^m$ adım tutar ve küme $\mathrm{E}$ içinde bile yer alır.
+*Küme $\mathrm{EXP}$ içindedir.* $m$ girdinin uzunluğu olsun. O zaman $t < 2^m$ ve $|\alpha| \leq m$ olur. Bir makine $M_\alpha$'yı $x$ üzerinde $t$ adım boyunca doğrudan simüle eder. $M_\alpha$'nın bütün şeritlerini, her birini $M_\alpha$'nın ulaşabileceği $2t + 1$ hücreyle, bir çalışma şeridinde art arda tutar. Bir adım için bu hücrelerin üzerinden her şerit için bir kez geçer ve $\alpha$ tablosuna bakar. Bu, bir $p$ polinomu için en çok $p(m) \, t$ adım tutar. Demek ki simüle etmenin tamamı en çok $p(m) \, t^2 \leq p(m) \, 4^m$ adım tutar ve küme $\mathrm{E}$ içinde bile yer alır.
 
 *$\mathrm{EXP}$ içindeki her küme ona indirgenir.* $M_\alpha$ makinesi $A$'ya $c \, 2^{n^k}$ zamanda karar versin. $2^a \geq c$ olacak şekilde bir $a$ tam sayısı seçin ve $q(n) = n^k + a$ olsun. $x \mapsto \langle \langle \alpha, x \rangle, 1 \, 0^{q(|x|)} \rangle$ dönüşümünün ikinci parçası $2^{q(n)} \geq c \, 2^{n^k}$ sayısının ikili yazımıdır. Demek ki $x \in A$ ancak ve ancak görüntü $K_{\mathrm{EXP}}$ içinde ise doğrudur. Bu yazımın yalnızca $q(n) + 1$ basamağı vardır, dolayısıyla bir makine görüntüyü polinom zamanda yazar.
 
@@ -76,11 +76,11 @@ F5'teki sınırlı durma probleminde (@prop:pnp-bounded-halting-decidable) süre
 @thm:tihi-time-hierarchy için verilen ispat, makineler hakkında dört olgu kullanır.
 
 1. Bütün makinelerin bir listesi vardır ve her makine bu listede her büyük uzunlukta kodlarla bulunur.
-2. Bir $U$ makinesi bunların hepsini @eq:tihi-universal-cost sınırı içinde benzetir ve $c_u$ sabiti bir makinenin bütün kodları için aynıdır.
+2. Bir $U$ makinesi bunların hepsini @eq:tihi-universal-cost sınırı içinde simüle eder ve $c_u$ sabiti bir makinenin bütün kodları için aynıdır.
 3. $g$ sınırı kendi süresi içinde hesaplanabilir, dolayısıyla bir saat vardır.
 4. Bir makinenin cevabı karşıtına çevrilebilir: $q_{\mathrm{acc}}$ ile $q_{\mathrm{rej}}$ durumlarının yerini değiştirin.
 
-$f$ ile $g$ arasındaki uzaklık ikinci olgudan gelir. Bellek için bir benzetme yalnızca sabit bir çarpan tutar ve Bölüm 3'te $f = o(g)$ koşulu yeterlidir. Üçüncü olgu @sec:tihi-gap gereğince atılamaz, dördüncüsü ise tahmin eden makineler için yanlıştır.
+$f$ ile $g$ arasındaki uzaklık ikinci olgudan gelir. Bellek için bir simülasyon yalnızca sabit bir çarpan tutar ve Bölüm 3'te $f = o(g)$ koşulu yeterlidir. Üçüncü olgu @sec:tihi-gap gereğince atılamaz, dördüncüsü ise tahmin eden makineler için yanlıştır.
 
 İspat $M$ makinesini çalıştırır ve içine bakmaz. Bu yüzden bütün makineler aynı kâhini alırsa ispat doğru kalır ve Bölüm 9, bu türden hiçbir ispatın $\mathrm{P} = \mathrm{NP}$ olup olmadığını karara bağlayamayacağını gösterir.
 

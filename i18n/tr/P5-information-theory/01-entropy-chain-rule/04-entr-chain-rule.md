@@ -76,13 +76,13 @@ Kartlar bağımsız olmaktan çok uzaktır. Son kart $\log 1 = 0$ ekler: 51 kart
 ::: example ex:entr-switch (Hatırlayan bir lamba)
 Bir lamba ya açık ya kapalıdır ve 1. günde her birinin olasılığı $\frac12$'dir. Lamba her gece, önceki her şeyden bağımsız olarak, 0.1 olasılıkla durumunu değiştirir. $X_i$, lambanın $i$ numaralı gündeki durumu olsun. O zaman $H(X_1) = 1$ olur. Geçmiş $x^{i-1}$ verildiğinde $X_i$ durumu $x_{i-1}$'den 0.1 olasılıkla farklıdır, bu yüzden $H(X_i \mid X^{i-1}) = h(0.1)$ eşitliği $i \ge 2$ için geçerlidir. Dolayısıyla
 $$ H(X^n) = 1 + (n - 1) \, h(0.1) = 1 + 0.469 \, (n - 1) . $$
-Her $X_i$, ötekiler olmadan bakıldığında, bir bitlik adil bir para atışıdır. Ama 1000 günlük bir kayıtta 1000 değil, yalnızca 469.5 bit vardır. Bölüm 4 böyle kaynakları inceler.
+Her $X_i$, ötekiler olmadan bakıldığında, bir bitlik hilesiz bir para atışıdır. Ama 1000 günlük bir kayıtta 1000 değil, yalnızca 469.5 bit vardır. Bölüm 4 böyle kaynakları inceler.
 :::
 
 $\infty$ değerine izin verirsek tanım ve üç maddenin hepsi sayılabilir alfabeler için de geçerlidir. İspattaki bütün terimler en az 0'dır, bu yüzden toplamlar gruplar hâlinde ve her sırada alınabilir. Sol taraf ancak ve ancak sağdaki bir terim $\infty$ ise $\infty$ olur. Bir terimi yalnızca sonluysa çıkarın.
 
 ::: check chk:entr-chain-rule
-1. $X$ adil bir zarın sonucu olsun, $Y$ de sonucun çift olup olmadığını söylesin. $H(X, Y)$, $H(Y \mid X)$ ve $H(X \mid Y)$ değerlerini hesaplayın.
+1. $X$ hilesiz bir zarın sonucu olsun, $Y$ de sonucun çift olup olmadığını söylesin. $H(X, Y)$, $H(Y \mid X)$ ve $H(X \mid Y)$ değerlerini hesaplayın.
 2. $H(X, Y) \ge H(X)$ her zaman doğru mudur? Teoremin hangi maddesi bunu söyler?
 3. @ex:entr-switch içinde lamba her gece kesin olarak durumunu değiştirirse $H(X^n)$ kaçtır?
 :::

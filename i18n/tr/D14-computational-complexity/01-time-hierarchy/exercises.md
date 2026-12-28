@@ -29,7 +29,7 @@ $S$ ve $T$ zaman kurulabilir olsun. $T(S(n))$ fonksiyonunun zaman kurulabilir ol
 ::: exercise exr:tihi-to-and-fro {level=2}
 $M$'nin bir kafası, $T$ adım boyunca sırayla bir sağa bir sola gidiyor.
 
-1. Bölgelerle yapılan benzetimin, kendi izi üzerinde $2T$ sembol taşıdığını gösterin.
+1. Bölgelerle yapılan simülasyonun, kendi izi üzerinde $2T$ sembol taşıdığını gösterin.
 2. Daha genel olarak, kafa başlangıcından hiçbir zaman $2^q$ hücreden daha uzakta olmasın. $q$ bölgesinden sonraki bölgelerin hiç değişmediğini ve @ex:tihi-zones içindeki gibi sayıldığında en çok $2(q + 1)T$ sembolün taşındığını gösterin. Kafanın başlangıcına uzaklığını $e_i$ sayılarıyla karşılaştırın.
 :::
 
@@ -69,7 +69,7 @@ $t$, @thm:tihi-gap teoreminin $r(m) = m \, 2^m$ için verdiği fonksiyon olsun. 
 $\mathrm{NTIME}(n^2) \neq \mathrm{NTIME}(n^3)$ olduğunu, @thm:tihi-ntime-hierarchy olmadan, Cook'un yöntemiyle ispatlayın. İki sınıfın eşit olduğunu varsayın. $D_0$, nondeterministik $N_x$ makinesinin $x$'i en çok $|x|^3$ adımlık bir yol üzerinde kabul etmediği bütün $x$ kelimelerinin kümesi olsun.
 
 1. Deterministik bir makinenin $D_0$'a $2^{O(n^3)}$ zamanda karar verdiğini gösterin.
-2. $\alpha$ ve $x$ kelimeleri için $z(\alpha, x, N)$, uzunluğu $N$ olan $\langle \langle \alpha, x \rangle, 1^j \rangle$ kelimesi olsun. $R$, $z(\alpha, x, N)$ üzerinde şöyle çalışan makine olsun. $N \geq 2^{|x|^4}$ ise $x \in D_0$ olup olmadığına tahmin yapmadan karar verir. Değilse $N_\alpha$'yı $z(\alpha, x, 2N)$ üzerinde benzetir. Bütün bunların $N^3$ adımlık bir saati vardır. $R$'nin bir $B \in \mathrm{NTIME}(n^3)$ kümesine karar verdiğini gösterin. İlk durum geçerli olmadan önce uzunluk en çok kaç kez iki katına çıkar?
+2. $\alpha$ ve $x$ kelimeleri için $z(\alpha, x, N)$, uzunluğu $N$ olan $\langle \langle \alpha, x \rangle, 1^j \rangle$ kelimesi olsun. $R$, $z(\alpha, x, N)$ üzerinde şöyle çalışan makine olsun. $N \geq 2^{|x|^4}$ ise $x \in D_0$ olup olmadığına tahmin yapmadan karar verir. Değilse $N_\alpha$'yı $z(\alpha, x, 2N)$ üzerinde simüle eder. Bütün bunların $N^3$ adımlık bir saati vardır. $R$'nin bir $B \in \mathrm{NTIME}(n^3)$ kümesine karar verdiğini gösterin. İlk durum geçerli olmadan önce uzunluk en çok kaç kez iki katına çıkar?
 3. Varsayım gereği bir $N_\beta$ makinesi $B$'ye $O(n^2)$ zamanda karar verir. Bütün uzun $x$'ler ve bütün $N$'ler için, $x \in D_0$ olmasının ancak ve ancak $z(\beta, x, N) \in B$ ise geçerli olduğunu gösterin. Buradan $D_0 \in \mathrm{NTIME}(n^2)$ sonucunu çıkarın ve çelişkiyi bulun.
 :::
 

@@ -33,9 +33,9 @@ Tabloya yeniden bakın. Olasılığı $\frac12$ olan bir at bir soru, olasılı�
 $$ \sum_{x} p(x) \log \frac1{p(x)} , $$
 burada toplam atlar üzerinden alınır. Bu, Shannon'ın entropi adını verdiği formüldür. Formül her olasılık listesi için anlamlıdır, $\log(1/p(x))$ sayıları tam sayı olmadığında da.
 
-Yöntem B'nin bir özelliği daha vardır. Her soruda iki cevap eşit olasılıklıdır. Örneğin ilk hayırdan sonra, geriye kalan $\frac12$ toplamı içinde at 2'nin olasılığı $\frac14$'tür. Demek ki her cevap adil bir madenî paranın atılması gibidir ve hiçbir cevap tahmin edilemez. Bu, hiçbir sorunun boşa gitmediğini düşündürür ama hiçbir şey ispatlamaz. @ex:entr-no-fewer içinde, her yöntem ve her olasılık listesi için ortalama soru sayısının en az yukarıdaki toplam kadar olduğunu ispatlıyoruz. Olasılıkları eşit sekiz at için toplam $\log 8 = 3$ olur ve yöntem A bu değere ulaşır.
+Yöntem B'nin bir özelliği daha vardır. Her soruda iki cevap eşit olasılıklıdır. Örneğin ilk hayırdan sonra, geriye kalan $\frac12$ toplamı içinde at 2'nin olasılığı $\frac14$'tür. Demek ki her cevap hilesiz bir madenî paranın atılması gibidir ve hiçbir cevap tahmin edilemez. Bu, hiçbir sorunun boşa gitmediğini düşündürür ama hiçbir şey ispatlamaz. @ex:entr-no-fewer içinde, her yöntem ve her olasılık listesi için ortalama soru sayısının en az yukarıdaki toplam kadar olduğunu ispatlıyoruz. Olasılıkları eşit sekiz at için toplam $\log 8 = 3$ olur ve yöntem A bu değere ulaşır.
 
-Yöntem B'nin ikinci bir okunuşu vardır ve bu okunuş bu bölümün son kısmına götürür. Cevapları adil bir madenî para versin. O zaman soru ağacı bir at seçer ve her atı tam olarak yarıştaki olasılığıyla seçer. Ortalama atış sayısı 2'dir. Demek ki 2 sayısı iki şeyi ölçer: kazananı öğrenmenin maliyetini ve bir kazanan üretmenin maliyetini.
+Yöntem B'nin ikinci bir okunuşu vardır ve bu okunuş bu bölümün son kısmına götürür. Cevapları hilesiz bir madenî para versin. O zaman soru ağacı bir at seçer ve her atı tam olarak yarıştaki olasılığıyla seçer. Ortalama atış sayısı 2'dir. Demek ki 2 sayısı iki şeyi ölçer: kazananı öğrenmenin maliyetini ve bir kazanan üretmenin maliyetini.
 
 ::: check chk:entr-opening
 1. Olasılığı düşük dört at hiç koşmuyor ve öbür olasılıklar $\frac12$, $\frac14$, $\frac18$, $\frac18$. Bulabildiğiniz en iyi yöntemin ortalama soru sayısı kaçtır ve toplamın değeri kaçtır?

@@ -28,4 +28,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 1'den çok şeritli makinelere (@sec:tihi-machines), saatlere (@sec:tihi-clocks), bölgelerle yapılan benzetime (@sec:tihi-universal) ve nondeterministik zamana (@sec:tihi-ntime) ihtiyacınız vardır. D12'den Bölüm 11 ve 12'ye, F1'den de Schröder-Bernstein teoremine (Bölüm 10) ve bir asal modülüne göre aritmetiğe (Bölüm 9) ihtiyacınız vardır.
+Bölüm 1'den çok şeritli makinelere (@sec:tihi-machines), saatlere (@sec:tihi-clocks), bölgelerle yapılan simülasyona (@sec:tihi-universal) ve nondeterministik zamana (@sec:tihi-ntime) ihtiyacınız vardır. D12'den Bölüm 11 ve 12'ye, F1'den de Schröder-Bernstein teoremine (Bölüm 10) ve bir asal modülüne göre aritmetiğe (Bölüm 9) ihtiyacınız vardır.

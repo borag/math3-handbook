@@ -44,7 +44,7 @@ Entropiler $H(X) = 1$, $H(Y) = 1.5813$ ve $H(X, Y) = 2.3660$'tır. Böylece $I(X
 :::
 
 ::: example ex:mutu-two-bits (İki bit ve toplamları)
-$X$ ve $Y$ bağımsız adil bitler ve $S = X + Y$ olsun. $S$'nin $\{0, 1, 2\}$ üzerindeki dağılımı $(\frac14, \frac12, \frac14)$'dir, bu yüzden $H(S) = 1.5$. $X$ biliniyorsa $S$'de hâlâ $Y$'nin belirsizliği vardır, bu da $1$ bittir. Böylece $I(X; S) = 1.5 - 1 = 0.5$.
+$X$ ve $Y$ bağımsız hilesiz bitler ve $S = X + Y$ olsun. $S$'nin $\{0, 1, 2\}$ üzerindeki dağılımı $(\frac14, \frac12, \frac14)$'dir, bu yüzden $H(S) = 1.5$. $X$ biliniyorsa $S$'de hâlâ $Y$'nin belirsizliği vardır, bu da $1$ bittir. Böylece $I(X; S) = 1.5 - 1 = 0.5$.
 
 Bunu öbür taraftan kontrol edebiliriz. $S = 0$ ya da $S = 2$ için $X$'i biliriz, $S = 1$ için ise onun hakkında hiçbir şey bilmeyiz. Dolayısıyla $H(X \mid S) = \frac12$ ve $I(X; S) = 1 - \frac12$. $(X, Y)$ ikilisi $S$'yi belirler, bu yüzden $I(X, Y; S) = H(S) = 1.5$.
 :::
@@ -52,7 +52,7 @@ Bunu öbür taraftan kontrol edebiliriz. $S = 0$ ya da $S = 2$ için $X$'i bilir
 ::: example ex:mutu-noisy-bit (Bir bitin gürültülü kopyası)
 $X$, $\mathbb{P}(X = 1) = a$ olan bir bit, $Y$ de gürültüsü $p$ olan ikili simetrik kanalın çıktısı olsun. $X$ verildiğinde $Y$'nin dağılımının entropisi her iki girdi için de $h(p)$'dir. Çıktı $a * p$ olasılıkla $1$'dir. Böylece
 $$ I(X; Y) = h(a * p) - h(p) . $$ {#eq:mutu-noisy-bit}
-$p = 0.1$ için bu değer adil bir bitte $1 - 0.469 = 0.531$, $a = 0.1$ için ise $h(0.18) - h(0.1) = 0.211$'dir.
+$p = 0.1$ için bu değer hilesiz bir bitte $1 - 0.469 = 0.531$, $a = 0.1$ için ise $h(0.18) - h(0.1) = 0.211$'dir.
 :::
 
 ## Üçüncü bir değişken verildiğinde bilgi
@@ -85,15 +85,15 @@ Bu bölümdeki ispatların büyük kısmı bu iki satırdan başlar. Sonuçlarda
 @ex:mutu-two-bits örneğinde $I(X, Y; S) = I(X; S) + I(Y; S \mid X)$. Birinci terim $0.5$'tir. $X$ biliniyorsa $S$, $Y$'yi kesin olarak söyler, bu yüzden ikinci terim $1$'dir. Toplam, önceki gibi $1.5$'tir.
 
 ::: pitfall pit:mutu-condition (Bir koşul bilgiyi artırabilir ya da azaltabilir)
-@thm:entr-conditioning gereğince bir koşul entropiyi ortalamada hiçbir zaman artırmaz. Bilgi için böyle bir kural yoktur. $X$ ve $Y$ bağımsız adil bitler ve $2$ modülünde $Z = X + Y$ olsun. O zaman $I(X; Y) = 0$. Ama $Z$ biliniyorsa $Y$, $X$'i verir, bu yüzden $I(X; Y \mid Z) = 1$. Koşul bilgi yaratır.
+@thm:entr-conditioning gereğince bir koşul entropiyi ortalamada hiçbir zaman artırmaz. Bilgi için böyle bir kural yoktur. $X$ ve $Y$ bağımsız hilesiz bitler ve $2$ modülünde $Z = X + Y$ olsun. O zaman $I(X; Y) = 0$. Ama $Z$ biliniyorsa $Y$, $X$'i verir, bu yüzden $I(X; Y \mid Z) = 1$. Koşul bilgi yaratır.
 
-Şimdi $X = Y = Z$ bir adil bit olsun. O zaman $I(X; Y) = 1$. $Z$ biliniyorsa öğrenilecek bir şey kalmaz, bu yüzden $I(X; Y \mid Z) = 0$. Burada koşul bilgiyi yok eder.
+Şimdi $X = Y = Z$ bir hilesiz bit olsun. O zaman $I(X; Y) = 1$. $Z$ biliniyorsa öğrenilecek bir şey kalmaz, bu yüzden $I(X; Y \mid Z) = 0$. Burada koşul bilgiyi yok eder.
 :::
 
 @fig:mutu-xor iki durumu karşılaştırıyor. Birçok kitap entropileri örtüşen üç disk olarak çizer. Üç diskin hepsine ait olan bölgenin büyüklüğü $I(X; Y) - I(X; Y \mid Z)$ olurdu. İlk üçlü için bu $-1$'dir. Demek ki noktalardan oluşan üç kümeyle çizilen hiçbir resim bütün üçlüler için doğru değildir.
 
 ::: figure fig:mutu-xor {fig=p5-mutu-xor width=1.0 panels=2}
-Adil bitlerden oluşan iki üçlü için, $X$ ile $Y$ arasındaki bilgi, $Z$ koşulu olmadan ve $Z$ koşuluyla. Sol: $2$ modülünde $Z = X + Y$. Bilgi $0$'dan $1$'e çıkar. Sağ: $X = Y = Z$. Bilgi $1$'den $0$'a iner.
+Hilesiz bitlerden oluşan iki üçlü için, $X$ ile $Y$ arasındaki bilgi, $Z$ koşulu olmadan ve $Z$ koşuluyla. Sol: $2$ modülünde $Z = X + Y$. Bilgi $0$'dan $1$'e çıkar. Sağ: $X = Y = Z$. Bilgi $1$'den $0$'a iner.
 :::
 
 Bir koşul ne zaman bilgiyi yalnızca artırır? $X$ ile $Z$ bağımsız ise @eq:mutu-two-expansions şunu verir:
@@ -102,5 +102,5 @@ $$ I(X; Y) \le I(X; Y, Z) = I(X; Z) + I(X; Y \mid Z) = I(X; Y \mid Z) . $$ {#eq:
 ::: check chk:mutu-information
 1. $X$, $\{1, 2, 3, 4\}$ üzerinde düzgün dağılımlı olsun; $Y$ de $X$ çift ise $1$, değilse $0$ olsun. $I(X; Y)$'yi bulun.
 2. Bir özet fonksiyonu her parolayı $20$ bitlik bir kelimeye gönderiyor. $X$, $H(X) = 30$ olan rastgele bir parola, $Y$ de onun özet değeri olsun. $I(X; Y)$ en çok ne kadar büyük olabilir?
-3. $X_1, X_2, X_3$ bağımsız adil bitler ve $2$ modülünde $Y = X_1 + X_2 + X_3$ olsun. @eq:mutu-chain-rule eşitliğinin üç terimini bulun.
+3. $X_1, X_2, X_3$ bağımsız hilesiz bitler ve $2$ modülünde $Y = X_1 + X_2 + X_3$ olsun. @eq:mutu-chain-rule eşitliğinin üç terimini bulun.
 :::

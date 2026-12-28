@@ -121,7 +121,7 @@ $w$, uzunluğu $n$ olan ve $M$'nin $\emptyset$ kâhiniyle $1^n$ üzerinde sormad
 ::: solution exr:phie-simulation
 (a) $\mathrm{PSPACE} = \mathrm{P}^{\mathrm{TQBF}}$'nin her kümesi, nicelenen kelimeleri göz ardı eden bir matrisle $\Sigma_k^{p, \mathrm{TQBF}}$ içindedir. Tersine, $A \in \Sigma_k^{p, \mathrm{TQBF}}$ ve matrisi $\mathrm{P}^{\mathrm{TQBF}} = \mathrm{PSPACE}$ içinde olsun (@thm:phie-baker-gill-solovay). @exr:phie-ph-pspace içindeki makine, nicelenen kelimelerin bütün değerlerini dolaşır ve matrise polinom alanda karar verir. Demek ki $A \in \mathrm{PSPACE}$ olur.
 
-(b) Görelileşen bir ispat, her $X$ kâhini için $\Sigma_2^{p, X} \neq \Sigma_1^{p, X}$ olduğunu gösterir. $X = \mathrm{TQBF}$ için iki sınıf da (a) gereğince $\mathrm{PSPACE}$'dir. Demek ki böyle bir ispat yoktur. Bir benzetim, bir makineyi adım adım çalıştırır ve her soruyu tek bir adım sayar; bu yüzden her kâhinle işler. Aynısı, makinelerin bir listesi üzerinde köşegenleştirme için de geçerlidir.
+(b) Görelileşen bir ispat, her $X$ kâhini için $\Sigma_2^{p, X} \neq \Sigma_1^{p, X}$ olduğunu gösterir. $X = \mathrm{TQBF}$ için iki sınıf da (a) gereğince $\mathrm{PSPACE}$'dir. Demek ki böyle bir ispat yoktur. Bir simülasyon, bir makineyi adım adım çalıştırır ve her soruyu tek bir adım sayar; bu yüzden her kâhinle işler. Aynısı, makinelerin bir listesi üzerinde köşegenleştirme için de geçerlidir.
 :::
 
 ::: solution exr:phie-root-two

@@ -1,5 +1,5 @@
 ---
-title: İki şeritte evrensel benzetim
+title: İki şeritte evrensel simülasyon
 source: content/D14-computational-complexity/01-time-hierarchy/04-tihi-universal.md
 source_hash: "3e99b598"
 translator: agent:tr-claude-opus-5-6-2026-12
@@ -19,7 +19,7 @@ Böylece daha önceki bir adımın yazdığını hangi adımın okuduğunu önce
 $T$ zaman kurulabilir olsun ve $M$, $A$'ya en çok $b = c \, T(n)$ adımda karar versin. Habersiz bir makine $M$'nin bütün şeritlerini, birkaç *izi* olan bir çalışma şeridine koyar: bir hücre, $M$'nin her şeridi için bir sembol ve orada bulunan kafalar için işaretler tutar. $M$'nin her adımı için $-b, \dots, b$ hücreleri üzerinde bir gidiş ve dönüş taraması, işaretlerin bulunduğu yerlerdeki sembolleri toplar. İkinci bir tarama yeni sembolleri yazar ve işaretleri hareket ettirir. Taramalar $b$ adım yapılana kadar sürer, $M$ daha önce dursa bile. Bütün bunlar $O(T(n)^2)$ adım tutar. Makine önce $T(n)$'yi hesaplar ve bunun için $x$'in her harfini $1$ olarak okur. @fig:tihi-oblivious sonucu gösteriyor.
 
 ::: figure fig:tihi-oblivious {fig=d14-tihi-oblivious width=0.95}
-Bir çalışma şeridinin kafası, zamana karşı. Solda, girdinin her $0$'ı için sağa ve her $1$'i için sola giden bir makine, $00110101$ ve $11100010$ üzerinde. Sağda, bu makinenin dokuz adımının basit habersiz benzetimi, $b = 9$ ile. İzlediği yol, uzunluğu $8$ olan her girdi için aynıdır.
+Bir çalışma şeridinin kafası, zamana karşı. Solda, girdinin her $0$'ı için sağa ve her $1$'i için sola giden bir makine, $00110101$ ve $11100010$ üzerinde. Sağda, bu makinenin dokuz adımının basit habersiz simülasyonu, $b = 9$ ile. İzlediği yol, uzunluğu $8$ olan her girdi için aynıdır.
 :::
 
 Yürüyüşün büyük kısmı boşa gider, çünkü $M$'nin bir adımı her şeridin yalnızca bir hücresini değiştirir.
@@ -30,16 +30,16 @@ F. C. Hennie ve R. E. Stearns 1966'da daha iyi bir yol buldu [@henniestearns1966
 
 $M$'nin $k$ çalışma şeridi olsun. Girdi şeridiyle birlikte $K = k + 1$ şerit vardır ve bunları yeni $Z$ makinesinin birinci çalışma şeridinin $K$ izine koyarız. $0$ hücresi, $M$'nin kafalarının altındaki $K$ sembolü tutar. Bu hücrenin her iki yanında $0, 1, 2, \dots$ *bölgeleri* vardır. $i$ bölgesi, her biri $2^i$ hücrelik altı *blok*tan oluşur. Sağ tarafta $6(2^i - 1) + 1$ hücresinden $6(2^{i+1} - 1)$ hücresine kadar olan hücreleri doldurur, sol taraf ise bunun ayna görüntüsüdür. Her izde bir blok ya *dolu*dur, ve o zaman hücrelerinin her biri $M$'nin bir sembolünü tutar, ya da *boş*tur. Başlangıçta her bölgenin üç bloğu doludur.
 
-$l_i$ ve $r_i$, bir izin sol ve sağ $i$ bölgesindeki dolu bloklarının sayıları olsun. Benzetim iki özelliği korur.
+$l_i$ ve $r_i$, bir izin sol ve sağ $i$ bölgesindeki dolu bloklarının sayıları olsun. Simülasyon iki özelliği korur.
 
 1. Bir bölgenin dolu blokları $0$ hücresine en yakın olanlardır ve $l_i + r_i = 6$ olur.
 2. Dolu bloklar ve $0$ hücresi, boş bloklar atlanarak soldan sağa okunduğunda, $M$'nin şeridinin bağlantılı bir parçasıdır ve $M$'nin kafası $0$ hücresindedir.
 
 $e_i = l_i - 3 = 3 - r_i$ sayısı $i$ bölgesinin *fazlalığı*dır. Başlangıçta $0$'dır.
 
-Benzetim, $M$'nin her adımı için bir tane olmak üzere $t = 1, 2, 3, \dots$ turlarıyla ilerler. $\nu(t)$, $2^\nu$ sayısı $t$'yi bölecek şekildeki en büyük $\nu$ olsun.
+Simülasyon, $M$'nin her adımı için bir tane olmak üzere $t = 1, 2, 3, \dots$ turlarıyla ilerler. $\nu(t)$, $2^\nu$ sayısı $t$'yi bölecek şekildeki en büyük $\nu$ olsun.
 
-::: algorithm alg:tihi-zones (Bölgelerle benzetimin $t$ turu)
+::: algorithm alg:tihi-zones (Bölgelerle simülasyonun $t$ turu)
 1. *Adım.* $0$ hücresindeki $K$ sembolü okuyun, $M$'nin ne yaptığını $M$'nin tablosunda bulun ve yeni sembolleri oraya yazın.
 2. *Hareket.* Kafası sağa giden her izde $0$ hücresinin sembolünü sol $0$ bölgesinin önüne koyun. Sonra sağ $0$ bölgesinin ilk sembolünü $0$ hücresine alın. Böylece $e_0$, $1$ artar. Kafa sola gidiyorsa ayna görüntüsünü yapın; o zaman $e_0$, $1$ azalır.
 3. *Aktarma.* $i = 0, 1, \dots, \nu(t) - 1$ için her izde şunu yapın. $e_i \geq 2$ ise sol $i$ bölgesinin en dıştaki iki dolu bloğunu alın ve bunları sol $i + 1$ bölgesinin iç bloğu yapın. Sağ $i + 1$ bölgesinin iç bloğunu alın ve onu sağ $i$ bölgesinin en dıştaki iki dolu bloğu yapın. Böylece $e_i$, $2$ azalır ve $e_{i+1}$, $1$ artar. $e_i \leq -2$ ise ayna görüntüsünü yapın. Aksi hâlde hiçbir şeyi değiştirmeyin.
@@ -81,7 +81,7 @@ Bir izdeki sembolleri sayarız. $v$ bölgesi bir turda değişen son bölgeyse, 
 *İleri geri.* Kafa sırayla sağa ve sola gider. O zaman $e_0$, $1, 0, 1, 0, \dots$ olur ve hiçbir aktarma yapılmaz. Her tur $2$ sembol taşır, hepsi birlikte $2048$ eder.
 :::
 
-`examples/D14/zones` paketi benzetimi bir iz için yapar, her turdan sonra onu düz bir şeritle karşılaştırır ve örnekteki her iki sayıyı da sayar. Aşağıdaki kodda `z.Left[i]`, sol $i$ bölgesinin dolu bloklarındaki sembolleri tutar ve $0$ hücresine en yakın sembol ilk semboldür. `TrailingZeros`, $\nu(t)$'yi verir.
+`examples/D14/zones` paketi simülasyonu bir iz için yapar, her turdan sonra onu düz bir şeritle karşılaştırır ve örnekteki her iki sayıyı da sayar. Aşağıdaki kodda `z.Left[i]`, sol $i$ bölgesinin dolu bloklarındaki sembolleri tutar ve $0$ hücresine en yakın sembol ilk semboldür. `TrailingZeros`, $\nu(t)$'yi verir.
 
 ```go file=examples/D14/zones/zones.go region=tape
 // Move does one round: the head moves by d, which is -1, 0 or 1, and then come the carries.
@@ -115,7 +115,7 @@ func (z *Tape) Move(d int) {
 
 $Z$'nin kafaları bölgeleri bulmalı ve bütün girdiler için aynı biçimde hareket etmelidir. İkinci çalışma şeridi her ikisine de yardım eder.
 
-::: lemma lem:tihi-zones (Bölgelerle benzetim) {lean="none: Mathlib has no such simulation"}
+::: lemma lem:tihi-zones (Bölgelerle simülasyon) {lean="none: Mathlib has no such simulation"}
 Öyle bir $c$ sabiti vardır ki her $M$ makinesi için, $M$ için @alg:tihi-zones ile verilen algoritmayı $1, 2, 3, \dots$ turlarında sonu olmadan yapan, iki çalışma şeritli bir $Z$ makinesi vardır. $s$ turundan sonra $Z$'nin durumu, $M$'nin $s$ adımdan sonraki durumunu ya da $M$ durmuşsa $M$'nin cevabını tutar. Her $s \geq 1$ için ilk $s$ tur en çok $c \, s (1 + \log s)$ adım sürer ve $Z$'nin kafalarının verilen sayıda adımdan sonraki konumları yalnızca bu sayıya ve $n$'ye bağlıdır.
 :::
 
@@ -144,7 +144,7 @@ $T$ zaman kurulabilir olsun ve $M$, herhangi sayıda çalışma şeridi olan ve 
 ::: proof
 *Aşama 1: durma zamanı.* $C$, $\operatorname{bin}(T(n))$'yi $O(T(n))$ adımda hesaplayan bir makine olsun. @lem:tihi-zones içindeki $Z$ makinesini $C$ için, $C$'nin çıktı şeridini bir şerit daha sayarak çalıştıralım ve girdinin her harfini $1$ olarak okuyalım. $C$ durduğunda $T(n)$'nin $\ell = \ell(T(n))$ basamağı bir izin bölgelerindedir. Birinci kafa bölgelerin üzerinden bir kez geçer. Her basamak için ikinci kafa kendine ait bir ize bir $1$ yazar ve $0$ hücresinden bir hücre uzaklaşır. Bunlara $a$ tane daha 1 ekler; burada $a$, $2^a \geq c_0$ olan bir sabittir. Böylece ikinci şerit $0$ hücresinin yanında $1^{\ell + a}$ kelimesini tutar. Makine geri kalan her şeyi siler ve bütün kafaları geri getirir. Lemma gereğince Aşama 1, $O(T(n) \log T(n))$ adım sürer.
 
-*Aşama 2: benzetim.* $Z$'yi $M$ için $x$ üzerinde çalıştıralım. Her yeni bölge kurulduğunda bir işaret $1^{\ell + a}$ kelimesi boyunca bir hücre ilerler ve bu, $v$ bölgesi için $O(v)$ adım sürer. $\ell + a$ bölgesinin kurulması gerektiğinde makine $M$'nin cevabıyla durur. Bu, $2^{\ell + a}$ turunda olur. Demek ki $2^{\ell + a} - 1 \geq 2^a (2^\ell - 1) \geq c_0 \, T(n)$ tur tamamlanmıştır. O zamana kadar $M$ durmuştur ve $Z$'nin durumu cevabı tutar. $2^\ell \leq 2 \, T(n)$ olduğundan $O(T(n))$ tur vardır ve Aşama 2, $O(T(n) \log T(n))$ adım sürer.
+*Aşama 2: simülasyon.* $Z$'yi $M$ için $x$ üzerinde çalıştıralım. Her yeni bölge kurulduğunda bir işaret $1^{\ell + a}$ kelimesi boyunca bir hücre ilerler ve bu, $v$ bölgesi için $O(v)$ adım sürer. $\ell + a$ bölgesinin kurulması gerektiğinde makine $M$'nin cevabıyla durur. Bu, $2^{\ell + a}$ turunda olur. Demek ki $2^{\ell + a} - 1 \geq 2^a (2^\ell - 1) \geq c_0 \, T(n)$ tur tamamlanmıştır. O zamana kadar $M$ durmuştur ve $Z$'nin durumu cevabı tutar. $2^\ell \leq 2 \, T(n)$ olduğundan $O(T(n))$ tur vardır ve Aşama 2, $O(T(n) \log T(n))$ adım sürer.
 
 Aşama 1'deki hareket ve $\ell$ sayısı yalnızca $n$'ye bağlıdır. @lem:tihi-zones ile birlikte bütün makine habersizdir.
 :::
@@ -159,7 +159,7 @@ Kurulabilirlik yalnızca Aşama 1'de kullanılır. Bölüm 2'nin hareket hakkın
 Bir $t$ turu, her $i \leq \nu(t)$ için sabit sayıda geçişten oluşur. Her geçiş bir parçanın bir ucundan başka bir uca gider ve bütün uçlar, $a$ ve $b$ sonlu bir listeden olmak üzere $a \, 2^i + b$ sayılarıdır. Aşama 2'de her $t = 2^v$ turunda ayrıca $1^{\ell + a}$ kelimesi üzerindeki işaret için sabit sayıda geçiş vardır ve bunların uzunlukları $v$ cinsinden açıktır. Demek ki $t$ turunun uzunluğu, $\nu(t)$'ye ve $t$'nin $2$'nin bir kuvveti olup olmadığına bağlı açık bir sayıdır. İlk $t$ tur arasında $\nu = i$ olan $\lfloor t / 2^i \rfloor - \lfloor t / 2^{i+1} \rfloor$ tur vardır. Demek ki ilk $t$ turun toplam uzunluğu $O(\log t)$ terimli açık bir toplamdır. $s$ adımını içeren turu bir aralığı yarıya bölerek, sonra bu turdaki geçişi, sonra da konumları bulalım. Girdi kafasının konumu da aynı biçimde açıktır.
 :::
 
-@lem:tihi-zones ispatı, $M$'nin sonraki adımının biricik olduğunu hiçbir yerde kullanmaz. Bu yüzden $Z$, iki geçiş fonksiyonu olan bir makineyi de her turda $M$ ile aynı seçimi yaparak benzetebilir. Bölüm 2 bunu kullanır.
+@lem:tihi-zones ispatı, $M$'nin sonraki adımının biricik olduğunu hiçbir yerde kullanmaz. Bu yüzden $Z$, iki geçiş fonksiyonu olan bir makineyi de her turda $M$ ile aynı seçimi yaparak simüle edebilir. Bölüm 2 bunu kullanır.
 
 ## Evrensel makine
 
@@ -176,7 +176,7 @@ $g$ zaman kurulabilirse, uzunluğu $N$ olan her girdi üzerinde $U$'yu en çok $
 ::: proof
 $U$, $\alpha$'yı okur ve $u$ betimlemesini üçüncü çalışma şeridine kopyalar. $\alpha$, $u$ bir betimleme olmak üzere $u10^j$ biçiminde değilse reddeder. Bütün bunlar $O(|\alpha|)$ adım ve $u$'nun test edilmesi için $u$'ya bağlı bir sabit kadar adım sürer. Girdi kafası şimdi $x$'in başındadır.
 
-Şimdi $U$, $M_\alpha$ için $Z$ makinesinin yaptığını yapar. $Z$'nin durumlarını ve sembollerini kelimeler olarak yazar. $Z$'nin bir hücresi, birinci ya da ikinci çalışma şeridinde $B$ hücrelik bir kayıt olur; burada $B$ yalnızca $u$'ya bağlıdır. $M_\alpha$'nın durumu, kafalarının altındaki semboller ve bir aktarma adımının dolu parçalarının listesi, üçüncü şeritte $u$'nun yanında duran kelimelerdir. Dördüncü şerit, kayıtları ölçmek için $1^B$ kelimesini ve küçük sayaçları tutar. $Z$'nin bir adımı için $U$ makinesi sabit sayıda kayıt okur ve yazar, bir kayıt kadar hareket eder ve üçüncü şeridin üzerinden geçer. Bunun süresi yalnızca $u$'ya bağlıdır. $M_\alpha$'nın bir çıktı şeridi, benzetilen bir şerit daha demektir. $M_\alpha$ durduğunda $U$ bölgelerin üzerinden bir kez geçer ve çıktıyı kendi çıktı şeridine, sabit tutulan $u$ için $O(t)$ adımda kopyalar. @lem:tihi-zones ile @eq:tihi-universal-cost sınırını elde ederiz. Girdi kafası, $x$ kelimesinin içinde $Z$'nin girdi kafası gibi hareket eder.
+Şimdi $U$, $M_\alpha$ için $Z$ makinesinin yaptığını yapar. $Z$'nin durumlarını ve sembollerini kelimeler olarak yazar. $Z$'nin bir hücresi, birinci ya da ikinci çalışma şeridinde $B$ hücrelik bir kayıt olur; burada $B$ yalnızca $u$'ya bağlıdır. $M_\alpha$'nın durumu, kafalarının altındaki semboller ve bir aktarma adımının dolu parçalarının listesi, üçüncü şeritte $u$'nun yanında duran kelimelerdir. Dördüncü şerit, kayıtları ölçmek için $1^B$ kelimesini ve küçük sayaçları tutar. $Z$'nin bir adımı için $U$ makinesi sabit sayıda kayıt okur ve yazar, bir kayıt kadar hareket eder ve üçüncü şeridin üzerinden geçer. Bunun süresi yalnızca $u$'ya bağlıdır. $M_\alpha$'nın bir çıktı şeridi, simüle edilen bir şerit daha demektir. $M_\alpha$ durduğunda $U$ bölgelerin üzerinden bir kez geçer ve çıktıyı kendi çıktı şeridine, sabit tutulan $u$ için $O(t)$ adımda kopyalar. @lem:tihi-zones ile @eq:tihi-universal-cost sınırını elde ederiz. Girdi kafası, $x$ kelimesinin içinde $Z$'nin girdi kafası gibi hareket eder.
 
 Son iddia, $U$ makinesi için @lem:tihi-clock ile verilen lemmadır.
 :::

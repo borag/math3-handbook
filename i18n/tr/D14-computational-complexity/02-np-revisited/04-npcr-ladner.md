@@ -35,7 +35,7 @@ $\Pi$, $S$'yi hesapladığı ve $S$, $H$ ile tanımlandığı hâlde bu bir kıs
 ::: proof
 1. $\Pi$'nin aşaması hiçbir zaman düşmez.
 
-2. $H(0), H(1), \dots, H(n)$ değerlerini bu sırayla hesaplayın ve bir tabloda tutun. $H(k)$ için $\Pi$'nin $k$ adımını yürütün. $\Pi$, $H$'nin daha önceki bir değerine ihtiyaç duyduğunda değeri tablodan alır. Böylece bu $k$ adımın benzetimi, $k$'ye ve tablonun büyüklüğüne göre polinom zamanda yapılır. $k \leq n$ üzerinden toplam, $n$'ye göre polinomdur.
+2. $H(0), H(1), \dots, H(n)$ değerlerini bu sırayla hesaplayın ve bir tabloda tutun. $H(k)$ için $\Pi$'nin $k$ adımını yürütün. $\Pi$, $H$'nin daha önceki bir değerine ihtiyaç duyduğunda değeri tablodan alır. Böylece bu $k$ adımın simülasyonu, $k$'ye ve tablonun büyüklüğüne göre polinom zamanda yapılır. $k \leq n$ üzerinden toplam, $n$'ye göre polinomdur.
 
 3. $w$ verildiğinde son $0$'ı, ondan önceki $\varphi$ kelimesini ve ondan sonraki birlerin sayısı olan $e$'yi bulun. $h = H(|\varphi|)$ değerini hesaplayın ve $e$'yi $|\varphi|^h$ ile karşılaştırın; burada çarpma, sonuç $e$'yi aşar aşmaz durur. Sonra $\varphi$ için bir atama tahmin edin ve onu kontrol edin. Bunların hepsi $|w|$'ye göre polinom zaman alır.
 

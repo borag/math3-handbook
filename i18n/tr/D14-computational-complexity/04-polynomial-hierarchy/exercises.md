@@ -59,7 +59,7 @@ Deterministik bir kâhinli makine $M$, her $X$ kâhiniyle, $1^n$ girdisi üzerin
 :::
 
 ::: exercise exr:phie-simulation {level=3}
-(a) Her $k \geq 1$ için $\Sigma_k^{p, \mathrm{TQBF}} = \mathrm{PSPACE}$ olduğunu gösterin. (b) Buradan, $\Sigma_2^p \neq \Sigma_1^p$ önermesinin bir ispatının görelileşemeyeceği sonucunu çıkarın. Yalnızca benzetim ve köşegenleştirme kullanan ispatlar görelileşir.
+(a) Her $k \geq 1$ için $\Sigma_k^{p, \mathrm{TQBF}} = \mathrm{PSPACE}$ olduğunu gösterin. (b) Buradan, $\Sigma_2^p \neq \Sigma_1^p$ önermesinin bir ispatının görelileşemeyeceği sonucunu çıkarın. Yalnızca simülasyon ve köşegenleştirme kullanan ispatlar görelileşir.
 :::
 
 ::: exercise exr:phie-root-two {level=3}

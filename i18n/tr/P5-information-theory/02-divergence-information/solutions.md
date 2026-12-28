@@ -22,18 +22,18 @@ reviewed_by: ""
 ::: answer chk:mutu-information
 1. $Y$, $X$'in bir fonksiyonudur, bu yüzden $H(Y \mid X) = 0$ ve $I(X; Y) = H(Y) = 1$.
 2. @thm:entr-bounds gereğince $I(X; Y) \le H(Y) \le 20$ bittir. Özet değeri $20$ bitlik kelimeler üzerinde düzgün dağılmışsa $20$'dir.
-3. $I(X_1; Y) = 0$ ve $I(X_2; Y \mid X_1) = 0$, çünkü $X_1$ ve $X_2$ ne olursa olsun $X_3$, $Y$'yi adil bir bit yapar. $X_1$ ve $X_2$ biliniyorsa $Y$, $X_3$'ü verir, bu yüzden $I(X_3; Y \mid X_1, X_2) = 1$. Bilginin tamamı son bitle gelir.
+3. $I(X_1; Y) = 0$ ve $I(X_2; Y \mid X_1) = 0$, çünkü $X_1$ ve $X_2$ ne olursa olsun $X_3$, $Y$'yi hilesiz bir bit yapar. $X_1$ ve $X_2$ biliniyorsa $Y$, $X_3$'ü verir, bu yüzden $I(X_3; Y \mid X_1, X_2) = 1$. Bilginin tamamı son bitle gelir.
 :::
 
 ::: answer chk:mutu-convexity
 1. $U$, $\mathbb{P}(U = 1) = \lambda$ olan bir bit olsun; $X$'in dağılımı $U = 1$ ise $p_1$, $U = 0$ ise $p_2$ olsun. O zaman $X$'in dağılımı $p$'dir. @eq:mutu-mean-divergence gereğince sol taraf $I(U; X)$'tir ve $I(U; X) \le H(U) = h(\lambda)$.
-2. Her iki kanal da $1$ bit verir, çünkü girdi çıktıdan bulunabilir. Karışımın her girdi için adil bir çıktı biti vardır, bu yüzden bilgisi $0$'dır.
+2. Her iki kanal da $1$ bit verir, çünkü girdi çıktıdan bulunabilir. Karışımın her girdi için hilesiz bir çıktı biti vardır, bu yüzden bilgisi $0$'dır.
 :::
 
 ::: answer chk:mutu-data-processing
 1. $0$ ile $0.1$ arasındadır. En çok iki sayının küçüğü kadardır ve $0$ olabilir.
 2. $k + 1$ adımdan sonraki iki dağılım $p_k W$ ve $q_k W$'dir; burada $W$ bir adımın kanalıdır. @thm:mutu-divergence-processing şunu verir: $D(p_{k+1} \,\Vert\, q_{k+1}) \le D(p_k \,\Vert\, q_k)$.
-3. $X$ ve $R$ bağımsız adil bitler, $Y = (X, R)$ ve $Z = g(Y) = X$ olsun. Her iki sayı da $1$'dir. $Y$'nin $R$ parçası $X$ hakkında hiçbir şey söylemez.
+3. $X$ ve $R$ bağımsız hilesiz bitler, $Y = (X, R)$ ve $Z = g(Y) = X$ olsun. Her iki sayı da $1$'dir. $Y$'nin $R$ parçası $X$ hakkında hiçbir şey söylemez.
 :::
 
 ::: answer chk:mutu-contraction
@@ -68,7 +68,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:mutu-three-bits-sum
-$S$'nin dağılımı $(\frac18, \frac38, \frac38, \frac18)$'dir ve $H(S) = 1.811$. $X_1$ biliniyorsa $S - X_1$, iki adil bitin toplamıdır ve entropisi $1.5$'tir. Buna göre $I(X_1; S) = 0.311$. $X_1$ ve $X_2$ biliniyorsa geriye bir adil bit kalır, bu yüzden $I(X_1, X_2; S) = 0.811$. $X_2$ verildiğinde $S$ toplamı $X_1 + X_3$ ile aynı şeyi söyler, bu yüzden @ex:mutu-two-bits gereğince $I(X_1; S \mid X_2) = 0.5$. Bu, zincir kuralıyla uyuşur: $I(X_2; S) + I(X_1; S \mid X_2) = 0.311 + 0.5$.
+$S$'nin dağılımı $(\frac18, \frac38, \frac38, \frac18)$'dir ve $H(S) = 1.811$. $X_1$ biliniyorsa $S - X_1$, iki hilesiz bitin toplamıdır ve entropisi $1.5$'tir. Buna göre $I(X_1; S) = 0.311$. $X_1$ ve $X_2$ biliniyorsa geriye bir hilesiz bit kalır, bu yüzden $I(X_1, X_2; S) = 0.811$. $X_2$ verildiğinde $S$ toplamı $X_1 + X_3$ ile aynı şeyi söyler, bu yüzden @ex:mutu-two-bits gereğince $I(X_1; S \mid X_2) = 0.5$. Bu, zincir kuralıyla uyuşur: $I(X_2; S) + I(X_1; S \mid X_2) = 0.311 + 0.5$.
 :::
 
 ::: solution exr:mutu-infinite
@@ -151,11 +151,11 @@ $0.5$ ve $0.6$ madenî paraları için $C = 0.0073$ buluruz. Bu, $D(p \,\Vert\, 
 :::
 
 ::: solution exr:mutu-best-constant
-$U$ verildiğinde $X$ bitinin olasılıkları $\frac12 \pm \delta$, @eq:mutu-star gereğince $Y$'nin olasılıkları $\frac12 \pm (1 - 2p) \delta$ olur. $X$ ve $Y$ adildir. Buna göre $I(U; X) = d(\frac12 + \delta \,\Vert\, \frac12)$ ve $I(U; Y) = d(\frac12 + (1 - 2p) \delta \,\Vert\, \frac12)$. @thm:mutu-pinsker ispatının son adımı gereğince $d(\frac12 + \varepsilon \,\Vert\, \frac12)/\varepsilon^2 \to \frac2{\ln 2}$. Buna göre oran $(1 - 2p)^2$'ye yakınsar ve daha küçük hiçbir çarpan bütün $\delta$'lar için geçerli değildir.
+$U$ verildiğinde $X$ bitinin olasılıkları $\frac12 \pm \delta$, @eq:mutu-star gereğince $Y$'nin olasılıkları $\frac12 \pm (1 - 2p) \delta$ olur. $X$ ve $Y$ hilesizdir. Buna göre $I(U; X) = d(\frac12 + \delta \,\Vert\, \frac12)$ ve $I(U; Y) = d(\frac12 + (1 - 2p) \delta \,\Vert\, \frac12)$. @thm:mutu-pinsker ispatının son adımı gereğince $d(\frac12 + \varepsilon \,\Vert\, \frac12)/\varepsilon^2 \to \frac2{\ln 2}$. Buna göre oran $(1 - 2p)^2$'ye yakınsar ve daha küçük hiçbir çarpan bütün $\delta$'lar için geçerli değildir.
 :::
 
 ::: solution exr:mutu-tree
-$\eta = (1 - 2p)^2$ olsun. Derinlik üzerinden tümevarımla, ağacın bütün bitleri adildir.
+$\eta = (1 - 2p)^2$ olsun. Derinlik üzerinden tümevarımla, ağacın bütün bitleri hilesizdir.
 
 1. $2$ modülüne göre $S' = S + N$ olsun; $N$ gürültüsü $S$'den bağımsızdır. Bütün $s', z$ için $\mathbb{P}(S' = s', N = z) = \mathbb{P}(S = s' + z) \, \mathbb{P}(N = z) = \frac12 \mathbb{P}(N = z)$ olur; burada $s' + z$, $2$ modülüne göredir. Buna göre $N$, $S'$'den bağımsızdır ve $S = S' + N$, $S'$'nin gürültülü bir kopyasıdır. $L'$ kelimesi $S'$'den ve çocuğun altındaki gürültülerden oluşur. Bu gürültüler $(S', N)$'den bağımsızdır, bu yüzden $N$, $(S', L')$'den bağımsızdır. Dolayısıyla $L' \to S' \to S$ olur; burada ikinci adım ikili simetrik kanaldır. $U = L'$, $X = S'$ ve $Y = S$ ile @thm:mutu-contraction şunu verir: $I(S; L') \le \eta \, I(S'; L')$.
 
@@ -165,7 +165,7 @@ bu, @cor:entr-subadditivity ve entropi için zincir kuralı gereğincedir. Madde
 
    @thm:mutu-contraction-many gürültüden önce bağımsız bitler gerektirir. $n - 1$ derinliğindeki bitler bağımsız değildir, çünkü aynı kökten gelirler. $b$ çocuklu bir düğüm gürültüden önce $b$ eşit bit verir. $1$ derinliği ve $b = 2$ için bu, @sec:mutu-contraction kısmındaki iki gürültülü bakış örneğidir; orada $\eta$ çarpanı fazla küçüktür.
 
-3. $I(S; L_n)$, $(S, L_n)$'nin ortak dağılımının, marjinallerinin çarpımından ıraksamasıdır. $\{(s, l) : g(l) = s\}$ olayının çarpım altındaki olasılığı $\frac12$'dir, çünkü orada $S$, $L_n$'den bağımsız adil bir bittir. @thm:mutu-pinsker gereğince $I(S; L_n) \ge \frac2{\ln 2} \big( \mathbb{P}(g(L_n) = S) - \frac12 \big)^2$ olur, bu da iddiadır. $b \eta < 1$ için bilgi $0$'a yakınsar ve her tahmin en çok $\frac12 + o(1)$ olasılıkla doğrudur. Yaprakların sayısı artar, ama kök kaybolur. Örneğin $b = 2$ ve $p = 0.2$, $b \eta = 0.72$ verir ve $n = 10$ için her tahmin en çok $0.614$ olasılıkla doğrudur.
+3. $I(S; L_n)$, $(S, L_n)$'nin ortak dağılımının, marjinallerinin çarpımından ıraksamasıdır. $\{(s, l) : g(l) = s\}$ olayının çarpım altındaki olasılığı $\frac12$'dir, çünkü orada $S$, $L_n$'den bağımsız hilesiz bir bittir. @thm:mutu-pinsker gereğince $I(S; L_n) \ge \frac2{\ln 2} \big( \mathbb{P}(g(L_n) = S) - \frac12 \big)^2$ olur, bu da iddiadır. $b \eta < 1$ için bilgi $0$'a yakınsar ve her tahmin en çok $\frac12 + o(1)$ olasılıkla doğrudur. Yaprakların sayısı artar, ama kök kaybolur. Örneğin $b = 2$ ve $p = 0.2$, $b \eta = 0.72$ verir ve $n = 10$ için her tahmin en çok $0.614$ olasılıkla doğrudur.
 :::
 
 ::: solution exr:mutu-four-bits

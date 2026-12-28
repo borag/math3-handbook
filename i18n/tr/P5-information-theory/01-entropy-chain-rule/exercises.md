@@ -11,7 +11,7 @@ Hileli bir zar $\frac12$ olasılıkla 6, diğer sayıların her birini de $\frac
 :::
 
 ::: exercise exr:entr-heads {level=1}
-$K$, adil bir madenî paranın iki atışındaki tura sayısı olsun. $H(K)$ değerini hesaplayın. Aynısını üç atış için yapın. Sonuçların neden 2'nin ve 3'ün altında olduğunu açıklayın.
+$K$, hilesiz bir madenî paranın iki atışındaki tura sayısı olsun. $H(K)$ değerini hesaplayın. Aynısını üç atış için yapın. Sonuçların neden 2'nin ve 3'ün altında olduğunu açıklayın.
 :::
 
 ::: exercise exr:entr-function-equality {level=1}
@@ -19,7 +19,7 @@ $X$, $\{-2, -1, 0, 1, 2\}$ üzerinde düzgün dağılımlı olsun. $H(X^3)$, $H(
 :::
 
 ::: exercise exr:entr-sum-pair {level=1}
-$X$ ve $Y$ bağımsız olsun ve değerlerini sonlu sayı kümelerinde alsın. $H(X, X + Y) = H(X) + H(Y)$ olduğunu gösterin. İki adil zar için $H(X \mid X + Y)$ değerini bundan çıkarın.
+$X$ ve $Y$ bağımsız olsun ve değerlerini sonlu sayı kümelerinde alsın. $H(X, X + Y) = H(X) + H(Y)$ olduğunu gösterin. İki hilesiz zar için $H(X \mid X + Y)$ değerini bundan çıkarın.
 :::
 
 ::: exercise exr:entr-submodular {level=2}
@@ -103,10 +103,10 @@ Bir ağaç $p$ dağılımını üretsin ve $c_k(x)$, bu ağacın $k$ derinliğin
 ::: exercise exr:entr-unknown-bias {level=4 source=elias1972}
 Bir madenî para bilinmeyen bir $p$ olasılığıyla tura gösteriyor; burada $0 < p < 1$ ve atışlar bağımsızdır. Aşağıdaki bütün yöntemler her $p$ için değiştirilmeden çalışmalıdır.
 
-1. (John von Neumann [@vonneumann1951]) Parayı iki kez atın. Önce tura, sonra yazı gelirse 0 yazın, önce yazı, sonra tura gelirse 1 yazın, diğer durumlarda yeniden iki kez atın. Yazılan harfin adil bir bit olduğunu ve ortalama atış sayısının $\frac1{p(1-p)}$ olduğunu gösterin.
+1. (John von Neumann [@vonneumann1951]) Parayı iki kez atın. Önce tura, sonra yazı gelirse 0 yazın, önce yazı, sonra tura gelirse 1 yazın, diğer durumlarda yeniden iki kez atın. Yazılan harfin hilesiz bir bit olduğunu ve ortalama atış sayısının $\frac1{p(1-p)}$ olduğunu gösterin.
 2. $n \ge 2$ olsun. 1 olasılıkla sona eren ve $n$ harfli bir alfabeden düzgün dağılımlı bir harf veren bir yöntem betimleyin.
-3. Parayı $N$ kez atın ve $K$ tura sayısı olsun. $K = k$ verildiğinde $\binom Nk$ kelimenin hepsi eşit olasılıklıdır. $\binom Nk$ sayısını 2'nin farklı kuvvetlerinin toplamı olarak yazın, kelimeleri bu büyüklüklerde bloklara ayırın ve kelime $2^j$ büyüklüğündeki blokta yer alıyorsa $j$ bit yazın. Bitlerin sayısı $J$ verildiğinde, bitlerin adil ve bağımsız olduğunu gösterin.
-4. $N h(p) - \log (N + 1) - 2 \le \mathbb{E}[J] \le N h(p)$ olduğunu ispatlayın. Demek ki $N$ büyük olduğunda yöntem her atıştan yaklaşık $h(p)$ adil bit elde eder. *İpucu:* $K = k$ verildiğinde $J$'nin entropisi en çok 2'dir ve $H(K) \le \log(N + 1)$ olur.
+3. Parayı $N$ kez atın ve $K$ tura sayısı olsun. $K = k$ verildiğinde $\binom Nk$ kelimenin hepsi eşit olasılıklıdır. $\binom Nk$ sayısını 2'nin farklı kuvvetlerinin toplamı olarak yazın, kelimeleri bu büyüklüklerde bloklara ayırın ve kelime $2^j$ büyüklüğündeki blokta yer alıyorsa $j$ bit yazın. Bitlerin sayısı $J$ verildiğinde, bitlerin hilesiz ve bağımsız olduğunu gösterin.
+4. $N h(p) - \log (N + 1) - 2 \le \mathbb{E}[J] \le N h(p)$ olduğunu ispatlayın. Demek ki $N$ büyük olduğunda yöntem her atıştan yaklaşık $h(p)$ hilesiz bit elde eder. *İpucu:* $K = k$ verildiğinde $J$'nin entropisi en çok 2'dir ve $H(K) \le \log(N + 1)$ olur.
 :::
 
 ::: exercise exr:entr-text {level=2 compute=true}

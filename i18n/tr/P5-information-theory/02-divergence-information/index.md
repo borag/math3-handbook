@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Adil bir bit, her seferinde bir önceki kopyadan olmak üzere on kez kopyalanıyor. Her kopya, biti $0.1$ olasılıkla ters çevirir. Son kopya ilk bit hakkında hâlâ ne kadar bilgi verir? @fig:mutu-processing her adım için cevabı veriyor. Bir kopya $0.531$ bit, iki kopya $0.320$ bit, onuncu kopya ise $0.008$ bit korur.
+Hilesiz bir bit, her seferinde bir önceki kopyadan olmak üzere on kez kopyalanıyor. Her kopya, biti $0.1$ olasılıkla ters çevirir. Son kopya ilk bit hakkında hâlâ ne kadar bilgi verir? @fig:mutu-processing her adım için cevabı veriyor. Bir kopya $0.531$ bit, iki kopya $0.320$ bit, onuncu kopya ise $0.008$ bit korur.
 
 ::: figure fig:mutu-processing {fig=p5-mutu-processing width=1.0}
 İlk bit $X_0$ hakkında $X_k$ kopyasında kalan bilgi, $k = 0, \ldots, 10$ için. Her kopya $0.1$ olasılıkla yanlıştır. Sütunlar kesin değerlerdir. Çizgi, bu bölümdeki $0.64^k$ sınırıdır.
