@@ -33,7 +33,7 @@ eşitliği her $x$ için doğrudur. Ama $-x - 2$, $x - 2$'ye bölmenin kalanı d
 @fig:pdiv-graphs kalanı iki grafik arasındaki fark olarak gösteriyor. $p = d\,q + r$ ise $p$'nin grafiği, her $x$ sayısı üzerinde, $d\,q$'nun grafiğinin $r(x)$ kadar yukarısındadır ($r(x) < 0$ ise altındadır).
 
 ::: figure fig:pdiv-graphs {fig=s17-pdiv-graphs width=1}
-(a) $p(x) = x^3 - 2x^2 - 5x + 6$ ve $(x - 2)\left(x^2 - 5\right)$ grafikleri. Kalan $-4$'tür, bu yüzden birinci grafik, ikincinin 4 birim aşağı ötelenmiş hâlidir. (b) $2x^3 - 3x^2 + 4$ ve $\left(x^2 + 1\right)(2x - 3)$ grafikleri. Kalan $7 - 2x$'tir, bu yüzden fark $x$ ile değişir: $x = -1$ için 9, $x = 2$ için 3'tür.
+(a) $p(x) = x^3 - 2x^2 - 5x + 6$ ve $(x - 2)\left(x^2 - 5\right)$ grafikleri. Kalan $-4$'tür, bu yüzden birinci grafik, ikincinin 4 birim aşağı ötelenmiş hâlidir. (b) $2x^3 - 3x^2 + 4$ ve $\left(x^2 + 1\right)(2x - 3)$ grafikleri. Kalan $7 - 2x$'tir, bu yüzden fark $x$ ile değişir: $x = -0.5$ için 8, $x = 2$ için 3'tür.
 :::
 
 ## Bölme teoremi
