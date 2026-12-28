@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir aritmetik dizide her terim, iki komşusunun aritmetik ortalamasıdır. Bir geometrik dizide ise [[mean]] başka bir biçim alır.
+Bir aritmetik dizide her terim, iki komşusunun aritmetik ortalamasıdır. Terimleri pozitif olan bir geometrik dizide ise [[mean|aritmetik ortalamanın]] yerini geometrik ortalama alır.
 
 ## Geometrik ortalama
 
@@ -18,7 +18,7 @@ $a$, $b$, $c$ sıfırdan farklı sayılar olsun. O zaman $a, b, c$ sayıları, a
 $a, b, c$ oranı $r$ olan ardışık terimlerse $b = ar$ ve $c = ar^2$ olur, bu yüzden $b^2 = a^2 r^2 = a \cdot ar^2 = ac$. Tersine, $b^2 = ac$ olsun ve $r = \frac{b}{a}$ alın. O zaman $ar = b$ ve $br = \frac{b^2}{a} = \frac{ac}{a} = c$ olur. Demek ki $a, b, c$ oranı $r$ olan ardışık üç terimdir. Pozitif sayılar için $b^2 = ac$ ve $b > 0$ koşulları $b = \sqrt{ac}$ verir.
 :::
 
-$\sqrt{ac}$ sayısı, S17'den bildiğiniz $a$ ile $c$ sayılarının [[geometric-mean|geometrik ortalamasıdır]]. Yani terimleri pozitif olan bir geometrik dizide her terim, komşularının geometrik ortalamasıdır. Ad buradan gelir. Bu sayı, $a$ çarpı $c$ boyutlarındaki bir dikdörtgenle aynı alana sahip karenin kenarıdır: 4 çarpı 9 boyutlarındaki dikdörtgenin ve 6 çarpı 6 boyutlarındaki karenin alanı da 36'dır.
+$\sqrt{ac}$ sayısı, S17'den bildiğiniz $a$ ile $c$ sayılarının [[geometric-mean|geometrik ortalamasıdır]]. Yani terimleri pozitif olan bir geometrik dizide her terim, komşularının geometrik ortalamasıdır. Ad buradan gelir. Bu sayı, $a$ çarpı $c$ boyutlarındaki bir dikdörtgenle aynı alana sahip karenin kenarıdır: $4 \times 9$ boyutlarındaki dikdörtgenin ve $6 \times 6$ boyutlarındaki karenin alanı da 36'dır.
 
 Öklid'in *Elemanlar* adlı eserinin VIII. kitabı, iki kare sayı arasında tek bir orta orantılı sayı bulunduğunu ispatlar [@joyce1996viii11]. Bizim sözlerimizle: $c$ ve $d$ doğal sayıları için $c^2$, $cd$, $d^2$ sayıları oranı $\frac{d}{c}$ olan bir geometrik dizi oluşturur.
 
@@ -59,7 +59,7 @@ Liste, $ar^k$ terimine kadar her adımda $r$ oranına sahiptir ve $ar^k \cdot r 
 :::
 
 ::: figure fig:gsq-insert {fig=s20-gsq-insert width=1}
-2 ile 162 arasındaki üç sayı. Doğrunun üstünde: aralıkları eşit olan 42, 82, 122 aritmetik ortalamaları. Doğrunun altında: aralıkları 3 çarpanıyla büyüyen 6, 18, 54 geometrik ortalamaları.
+2 ile 162 arasındaki üç sayı. Doğrunun yukarısında: aralıkları eşit olan 42, 82, 122 aritmetik ortalamaları. Doğrunun aşağısında: aralıkları 3 çarpanıyla büyüyen 6, 18, 54 geometrik ortalamaları.
 :::
 
 ## İki ortalamanın karşılaştırılması
@@ -74,7 +74,7 @@ Yarım kiriş neden $\sqrt{ac}$ olur? Çapı bir kenar kabul eden ve bir köşes
 
 Bir geometrik dizi için bu eşitsizlik, bir orta terimin komşularının aritmetik ortalamasından büyük olmadığını söyler.
 
-::: proposition prop:gsq-below-mean (Komşuların ortalamasının altında)
+::: proposition prop:gsq-below-mean (Komşuların ortalamasından büyük değil)
 $a_n$ terimleri pozitif bir geometrik dizi olsun. O zaman her $n \ge 2$ için $a_n \le \frac{a_{n-1} + a_{n+1}}{2}$ olur ve eşitlik yalnızca oran 1 olduğunda sağlanır.
 :::
 
@@ -82,7 +82,7 @@ $a_n$ terimleri pozitif bir geometrik dizi olsun. O zaman her $n \ge 2$ için $a
 @prop:gsq-middle gereğince $a_n = \sqrt{a_{n-1} a_{n+1}}$ olur. @prop:mm-mean gereğince bu sayı en çok $\frac{a_{n-1} + a_{n+1}}{2}$ kadardır ve eşitlik ancak ve ancak $a_{n-1} = a_{n+1}$ ise sağlanır. Pozitif terimler için bu, $r^2 = 1$ yani $r = 1$ demektir.
 :::
 
-Böylece pozitif bir geometrik dizinin $(n, a_n)$ noktaları yukarı doğru bükülür: her nokta, komşularını birleştiren doğru parçasının üzerinde ya da altında bulunur.
+Böylece pozitif bir geometrik dizinin $(n, a_n)$ noktaları yukarı doğru bükülür: her nokta, komşularını birleştiren doğru parçasının üzerinde ya da aşağısında bulunur.
 
 ::: check chk:gsq-middle
 1. $3, x, 27$ bir geometrik dizi olacak biçimde pozitif $x$ sayısını bulun.

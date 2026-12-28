@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şu dört diziye ve komşu terimlerin oranlarına, yani her terimin kendinden önceki terime bölümüne bakın.
+Şu dört diziye ve ardışık terimlerin oranlarına, yani her terimin kendinden önceki terime bölümüne bakın.
 
 | dizi | oranlar |
 |---|---|
@@ -18,24 +18,24 @@ reviewed_by: ""
 İlk üç dizide her terim, kendinden önceki terimin sabit bir sayıyla çarpımıdır: 2 ile, $\frac13$ ile, $-2$ ile çarpım. Son satırda sabit bir çarpan yok, sabit bir adım var. @fig:gsq-factors ilk iki satırı gösteriyor.
 
 ::: figure fig:gsq-factors {fig=s20-gsq-factors width=0.85}
-Sabit çarpanlı iki dizi. (a) $3, 6, 12, 24, 48$: her ok 2 ile çarpar. (b) $81, 27, 9, 3, 1$: her ok $\frac13$ ile çarpar. Çubuklar her terimin büyüklüğünü gösterir.
+Sabit çarpanlı iki dizi. (a) $3, 6, 12, 24, 48$: her ok 2 ile çarpar. (b) $81, 27, 9, 3, 1$: her ok $\frac13$ ile çarpar. Çubuklar her terimin mutlak değerini gösterir.
 :::
 
 ## Tanım
 
 ::: definition def:gsq-sequence (Geometrik dizi)
-$a_1 \ne 0$ ise ve şu eşitliği sağlayan bir $r \ne 0$ sayısı varsa, $a_1, a_2, a_3, \dots$ dizisine **geometrik dizi** denir:
-$$ a_{n+1} = r \cdot a_n \quad \text{şu değerler için: } n \ge 1. $$
-$r$ sayısı dizinin **ortak oran**ıdır.
+$a_1 \ne 0$ ise ve her $n \ge 1$ için şu eşitliği sağlayan bir $r \ne 0$ sayısı varsa, $a_1, a_2, a_3, \dots$ dizisine **geometrik dizi** denir:
+$$ a_{n+1} = r \cdot a_n \quad \text{koşul: } n \ge 1. $$
+$r$ sayısı dizinin **ortak oran**ıdır; buna ortak çarpan da denir.
 :::
 
 Hiçbir terim 0 olmasın diye $a_1 \ne 0$ ve $r \ne 0$ koşullarını koyarız. Böylece her terime bölebiliriz ve her $n$ için $r = \frac{a_{n+1}}{a_n}$ olur.
 
 Bir geometrik dizi, ilk terimi $a_1$ ve ortak oranı $r$ ile belirlenir. S18 pozitif bir oranı [[growth-factor|büyüme çarpanı]] olarak adlandırmıştı. Burada oran negatif de olabilir ve o zaman terimlerin işaretleri her adımda değişir.
 
-Bölüm 2, aritmetik dizileri farklarla test etti. Geometrik dizi testi ise bölümleri kullanır.
+Bölüm 2, aritmetik dizileri farklarla inceledi. Geometrik diziler için ölçüt ise bölümleri kullanır.
 
-::: proposition prop:gsq-ratio-test (Oran testi)
+::: proposition prop:gsq-ratio-test (Oran ölçütü)
 0 olmayan sayılardan oluşan bir dizi, ancak ve ancak her $n \ge 1$ için $\frac{a_{n+1}}{a_n}$ bölümü aynı sayı ise geometriktir. Bu sayı ortak orandır.
 :::
 
@@ -43,9 +43,9 @@ Bölüm 2, aritmetik dizileri farklarla test etti. Geometrik dizi testi ise böl
 Dizi $r$ oranlı geometrik ise $a_{n+1} = r a_n$ olur ve $a_n \ne 0$ olduğundan bölme her $n$ için $\frac{a_{n+1}}{a_n} = r$ verir. Tersine, her $n$ için $\frac{a_{n+1}}{a_n} = r$ ise her $n$ için $a_{n+1} = r a_n$ olur. Burada varsayıma göre $a_1 \ne 0$'dır ve $a_2 \ne 0$ olduğundan $r = \frac{a_2}{a_1} \ne 0$'dır.
 :::
 
-Bölüm 2'deki gibi, birkaç terimle yapılan bir test yalnızca bir dizinin geometrik olmadığını gösterebilir. Geometrik olduğunu göstermek için $\frac{a_{n+1}}{a_n}$ bölümünü $n$ harfiyle hesaplarız.
+Bölüm 2'deki gibi, birkaç terime bakmak yalnızca bir dizinin geometrik olmadığını gösterebilir. Geometrik olduğunu göstermek için $\frac{a_{n+1}}{a_n}$ bölümünü $n$ harfiyle hesaplarız.
 
-::: example ex:gsq-tests (Üç test)
+::: example ex:gsq-tests (Üç dizi)
 Bu dizilerden hangileri geometriktir?
 
 (a) $a_n = 5 \cdot 3^n$. (b) $a_n = (-1)^n \cdot 4$. (c) $a_n = n \cdot 2^n$.
@@ -91,7 +91,7 @@ ve $\frac{c \, a_{n+1}}{c \, a_n} = r$ olur. @prop:gsq-ratio-test gereğince bu 
 
 İki geometrik dizinin toplamı çoğunlukla geometrik değildir. $1, 2, 4, 8, \dots$ ve $1, 3, 9, 27, \dots$ dizileri toplanınca $2, 5, 13, 35, \dots$ olur. Oranlar $\frac52$ ve $\frac{13}{5}$'tir ve birbirinden farklıdır.
 
-$7, 7, 7, \dots$ sabit dizisi, farkı 0 olan aritmetik bir dizidir ve oranı 1 olan geometrik bir dizidir. Başka örnek yoktur.
+$7, 7, 7, \dots$ sabit dizisi, farkı 0 olan aritmetik bir dizidir ve oranı 1 olan geometrik bir dizidir. 0'dan farklı sabit dizilerden başka örnek yoktur.
 
 ::: proposition prop:gsq-both (Aritmetik ve geometrik)
 Hem aritmetik hem geometrik olan bir dizi sabittir.

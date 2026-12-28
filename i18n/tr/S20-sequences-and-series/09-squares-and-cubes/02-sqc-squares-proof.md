@@ -27,7 +27,7 @@ Bu sayı, $n$ katlı bir piramitteki top sayısıdır. Bu piramitte üstten $k$.
 ## Tümevarımla bir ispat
 
 ::: theorem thm:sqc-squares (İlk n karenin toplamı)
-Her $n \ge 1$ doğal sayısı için şu eşitlik vardır:
+Her $n \ge 1$ doğal sayısı için şu eşitlik geçerlidir:
 
 $$ 1^2 + 2^2 + \dots + n^2 = \frac{n(n + 1)(2n + 1)}{6}. $$
 :::
@@ -79,7 +79,7 @@ Her yerde $A + B + C = i + n - i + j + n - j + 1 = 2n + 1$ olur. Yani üç üçg
 Formül ve @prop:sig-split içindeki bölme kuralıyla, doğal sayıların herhangi bir aralığındaki kareleri toplayabiliriz.
 
 ::: example ex:sqc-part-range (11'den 20'ye kadar kareler)
-@prop:sig-split önermesine göre şu eşitlik vardır:
+@prop:sig-split önermesine göre şu eşitlik geçerlidir:
 
 $$ \sum_{k=11}^{20} k^2 = P_{20} - P_{10} = 2870 - 385 = 2485. $$
 
@@ -87,19 +87,19 @@ $$ \sum_{k=11}^{20} k^2 = P_{20} - P_{10} = 2870 - 385 = 2485. $$
 :::
 
 ::: example ex:sqc-pile-top (Tepesi olmayan bir yığın)
-Canan'ın bir portakal yığını var. Yığının en alt katı 12'ye 12'lik bir kare, en üst katı 5'e 5'lik bir kare. Piramidin tepesi, yani 1'e 1'likten 4'e 4'lüğe kadar olan katlar eksik. Yığında $P_{12} - P_4 = \frac{12 \cdot 13 \cdot 25}{6} - 30 = 650 - 30 = 620$ portakal var.
+Canan'ın bir portakal yığını var. Yığının en alt katı $12 \times 12$, en üst katı $5 \times 5$ portakaldan oluşan bir kare. Piramidin tepesi, yani $1 \times 1$'den $4 \times 4$'e kadar olan katlar eksik. Yığında $P_{12} - P_4 = \frac{12 \cdot 13 \cdot 25}{6} - 30 = 650 - 30 = 620$ portakal var.
 :::
 
 ## Kare olan bir piramit
 
-Bir kare piramidin topları yeniden dizilip tek bir düz kare yapılabilir mi? $n = 1$ için evet: bir top. $n = 24$ için şu eşitlik vardır:
+Bir kare piramidin topları yeniden dizilip tek bir düz kare yapılabilir mi? $n = 1$ için evet: bir top. $n = 24$ için şu eşitlik geçerlidir:
 
 $$ P_{24} = \frac{24 \cdot 25 \cdot 49}{6} = 4 \cdot 25 \cdot 49 = 4900 = 70^2. $$
 
-Yani 24 katlı bir piramitte, 70'e 70'lik bir karedeki kadar top var. @fig:sqc-cannonball içindeki resim, 30'a kadar başka hiçbir $n$ değerinin bunu sağlamadığını gösteriyor. Édouard Lucas 1875'te başka $n$ değerleri olup olmadığını sordu ve cevap hayırdır. İspatı bu kitabın çok ötesindedir: ilk eksiksiz ispatı 1918'de G. N. Watson verdi [@pletser2014].
+Yani 24 katlı bir piramitte, $70 \times 70$ boyutlarında bir karedeki kadar top var. @fig:sqc-cannonball içindeki resim, 30'a kadar başka hiçbir $n$ değerinin bunu sağlamadığını gösteriyor. Édouard Lucas 1875'te başka $n$ değerleri olup olmadığını sordu ve cevap hayırdır. İspatı bu kitabın çok ötesindedir: ilk eksiksiz ispatı 1918'de G. N. Watson verdi [@pletser2014].
 
 ::: figure fig:sqc-cannonball {fig=s20-sqc-cannonball width=0.8}
-$n = 1$ ile $30$ arasında $\sqrt{P_n}$ sayısının noktadan sonraki kısmı. Örneğin $\sqrt{P_2} = \sqrt5 = 2.236\dots$ olduğundan $n = 2$ için sütunun yüksekliği $0.236\dots$'dir. Bu kısım yalnızca $n = 1$ ve $n = 24$ için 0'dır, bu değerlerde $P_n$ bir kare sayıdır.
+$n = 1$ ile $30$ arasında $\sqrt{P_n}$ sayısının noktadan sonraki kısmı. Örneğin $\sqrt{P_2} = \sqrt5 = 2.236\dots$ olduğundan $n = 2$ için sütunun yüksekliği $0.236\dots$'dir. Bu kısım yalnızca $n = 1$ ve $n = 24$ için 0'dır, bu değerlerde $P_n$ bir tam karedir.
 :::
 
 ::: check chk:sqc-squares-proof

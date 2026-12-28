@@ -38,8 +38,8 @@ Toplamı, @fig:gau-rows içindeki gibi, bir kez düz, bir kez ters sırayla iki 
 $1 + 2 + \dots + 9$ toplamı düz ve ters sırayla yazılmış. 9 sütunun her birinin toplamı 10'dur, bu yüzden iki satırın toplamı $9 \cdot 10 = 90$ eder ve bir satır 45 eder.
 :::
 
-::: proposition prop:gau-first-n (İlk $n$ doğal sayının toplamı)
-Her $n \ge 1$ doğal sayısı için şu eşitlik vardır:
+::: proposition prop:gau-first-n (İlk $n$ sayma sayısının toplamı)
+Her $n \ge 1$ doğal sayısı için şu eşitlik geçerlidir:
 $$ 1 + 2 + 3 + \dots + n = \frac{n(n + 1)}{2}. $$
 :::
 

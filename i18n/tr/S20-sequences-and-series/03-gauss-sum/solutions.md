@@ -86,7 +86,7 @@ $a_1 = S_1 = 3$, $a_2 = S_2 - S_1 = 4$ ve $a_3 = S_3 - S_2 = 6$. Ardışık fark
 :::
 
 ::: solution exr:gau-pass
-$S_n = \frac{n(4 + 3(n - 1))}{2} = \frac{n(3n + 1)}{2}$. $3n^2 + n - 2000 = 0$ denkleminden pozitif kök $\frac{-1 + \sqrt{24\,001}}{6} \approx 25.6$ bulunur. Bu yüzden $n = 26$: $S_{25} = 950$ ve $S_{26} = 1027$.
+$S_n = \frac{n(4 + 3(n - 1))}{2} = \frac{n(3n + 1)}{2}$. $3n^2 + n - 2000 = 0$ denkleminden pozitif kök $\frac{-1 + \sqrt{24\,001}}{6} \approx 25.7$ bulunur. Bu yüzden $n = 26$: $S_{25} = 950$ ve $S_{26} = 1027$.
 :::
 
 ::: solution exr:gau-saving

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Fibonacci sayıları yalnızca tavşanları saymaz. Bir şeyi 1 ve 2 büyüklüğündeki parçalardan kurmanın yollarını da sayarlar. Yöntem her seferinde aynıdır: ilk parçaya bakın ve daha küçük şeyler için bulunan sayıları kullanın.
+Fibonacci sayıları yalnızca tavşanları saymaz. Bir şeyi 1 ve 2 birimlik parçalardan kurmanın yollarını da sayarlar. Yöntem her seferinde aynıdır: ilk parçaya bakın ve daha küçük şeyler için bulunan sayıları kullanın.
 
 ## Merdiven çıkmak
 
@@ -27,12 +27,12 @@ Bir basamağın bir yolu vardır, bu yüzden $c_1 = 1$. İki basamağın iki yol
 Demek ki 10 basamaklı bir merdivenin $F_{11} = 89$ yolu, 20 basamaklı bir merdivenin $F_{21} = 10\,946$ yolu vardır.
 
 ::: pitfall pit:rcs-order (Sıra önemlidir)
-1+2 ve 2+1 tırmanışları iki farklı yoldur, çünkü adımlar farklı sırayla gelir. Her büyüklükte kaç adım olduğunu saymakla yetinirseniz başka bir cevap bulursunuz. Dört basamak için böyle üç seçenek vardır (dört tane 1, iki tane 1 ve bir tane 2, iki tane 2), beş değil.
+1+2 ve 2+1 tırmanışları iki farklı yoldur, çünkü adımlar farklı sırayla gelir. Her uzunlukta kaç adım olduğunu saymakla yetinirseniz başka bir cevap bulursunuz. Dört basamak için böyle üç seçenek vardır (dört tane 1, iki tane 1 ve bir tane 2, iki tane 2), beş değil.
 :::
 
 ## Kareler ve dominolar
 
-Aynı sayı bir döşeme probleminde de karşımıza çıkar. Bir şerit 1 birim yüksekliğinde ve $n$ birim uzunluğundadır. Onu $1 \times 1$ büyüklüğünde karelerle ve $1 \times 2$ büyüklüğünde dominolarla, boşluk ve üst üste binme olmadan kaplıyorsunuz. Her döşeme soldan sağa $n$ basamaklık bir tırmanış olarak okunur: bir kare 1'lik adımdır, bir domino 2'lik adımdır. Böylece şeridin $F_{n+1}$ döşemesi vardır. @fig:rcs-tilings uzunluğu 5 olan bir şeridin sekiz döşemesini gösteriyor.
+Aynı sayı bir döşeme probleminde de karşımıza çıkar. Bir şerit 1 birim yüksekliğinde ve $n$ birim uzunluğundadır. Onu $1 \times 1$ boyutlarında karelerle ve $1 \times 2$ boyutlarında dominolarla, boşluk ve üst üste binme olmadan kaplıyorsunuz. Her döşeme soldan sağa $n$ basamaklık bir tırmanış olarak okunur: bir kare 1'lik adımdır, bir domino 2'lik adımdır. Böylece şeridin $F_{n+1}$ döşemesi vardır. @fig:rcs-tilings uzunluğu 5 olan bir şeridin sekiz döşemesini gösteriyor.
 
 ::: figure fig:rcs-tilings {fig=s20-rcs-tilings width=0.65}
 $1 \times 5$ şeridin kareler ve dominolarla $F_6 = 8$ döşemesi. Soldaki beşi bir kareyle, sağdaki üçü bir dominoyla başlar.
@@ -44,14 +44,14 @@ Döşemeler bazı özdeşlikleri görmeyi kolaylaştırır. Uzunluğu $m + n$ ol
 Uzunluğu $m + n$ olan bir şerit, burada $m = 4$ ve $n = 3$. Solda: $m$ noktasındaki kesim iki karonun arasındadır. Sağda: bir domino $m$ ve $m + 1$ hücrelerini kaplar.
 :::
 
-İlk durumda döşeme, uzunluğu $m$ olan bir döşemenin ardından uzunluğu $n$ olan bir döşemedir. Bunların sayısı $F_{m+1} F_{n+1}$'dir. İkinci durumda bir domino $m$ ve $m + 1$ hücrelerini kaplar, öncesinde uzunluğu $m - 1$ olan bir döşeme, sonrasında uzunluğu $n - 1$ olan bir döşeme bulunur. Bunların sayısı $F_m F_n$'dir. Uzunluğu $m + n$ olan bütün döşemelerin sayısı $F_{m+n+1}$ olduğundan şu eşitlik vardır:
+İlk durumda döşeme, uzunluğu $m$ olan bir döşemenin ardından uzunluğu $n$ olan bir döşemedir. Bunların sayısı $F_{m+1} F_{n+1}$'dir. İkinci durumda bir domino $m$ ve $m + 1$ hücrelerini kaplar, öncesinde uzunluğu $m - 1$ olan bir döşeme, sonrasında uzunluğu $n - 1$ olan bir döşeme bulunur. Bunların sayısı $F_m F_n$'dir. Uzunluğu $m + n$ olan bütün döşemelerin sayısı $F_{m+n+1}$ olduğundan şu eşitlik geçerlidir:
 $$ F_{m+n+1} = F_{m+1} F_{n+1} + F_m F_n. $$
 
 ::: example ex:rcs-split (Kesim özdeşliğini deneyin)
 $m = 4$ ve $n = 3$ alın. Sol taraf $F_8 = 21$'dir. Sağ taraf $F_5 F_4 + F_4 F_3 = 5 \cdot 3 + 3 \cdot 2 = 15 + 6 = 21$'dir. $m = n = 5$ alın: o zaman $F_{11} = 89$ ve $F_6^2 + F_5^2 = 64 + 25 = 89$'dur.
 :::
 
-$m = n$ için özdeşlik $F_{2n+1} = F_{n+1}^2 + F_n^2$ der. Yani iki komşu Fibonacci sayısının karelerinin toplamı yine bir Fibonacci sayısıdır.
+$m = n$ için özdeşlik $F_{2n+1} = F_{n+1}^2 + F_n^2$ der. Yani ardışık iki Fibonacci sayısının karelerinin toplamı yine bir Fibonacci sayısıdır.
 
 ## Uzun ve kısa heceler
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bugün bir kutuya 1 madenî para koyun, yarın 2, öbür gün 3 madenî para koyun ve bunu 100 gün sürdürün. Sonunda kutuda kaç madenî para olur? Şimdi yeniden 1 madenî parayla başlayın ve her gün sayıyı ikiye katlayın. Kutuda ne zaman bir milyon madenî para olur? Bir kurala uyan sayı listelerine dizi, bunların toplamlarına seri denir. Birikim planları, krediler, bir gülle piramidinin katları ve bir nüfusun büyümesi hep bunlara uyar.
+Bugün bir kutuya 1 lira koyun, yarın 2, öbür gün 3 lira koyun ve bunu 100 gün sürdürün. Sonunda kutuda kaç lira olur? Şimdi yeniden 1 lirayla başlayın ve her gün sayıyı ikiye katlayın. Kutuda ne zaman bir milyon lira olur? Bir kurala uyan sayı listelerine dizi, bunların toplamlarına seri denir. Birikim planları, krediler, bir gülle piramidinin katları ve bir nüfusun büyümesi hep bunlara uyar.
 
 ## İki tür toplam
 
@@ -22,7 +22,7 @@ On bir bölüm dört grup oluşturur. Bölümleri bu sırayla okuyun, çünkü h
 
 1. Adımı sabit olan diziler. Bölüm 1 bir sayı örüntüsünün kuralını bulur. Bölüm 2 her adımda aynı sayıyı ekleyen dizileri inceler, Bölüm 3 de genç Gauss'un yaptığı gibi bunların terimlerini toplar.
 2. Çarpanı sabit olan diziler. Bölüm 4 her adımda aynı sayıyla çarpan dizileri inceler. Bölüm 5 bunların terimlerini toplar ve bu toplamı birikim ve kredi hesaplarında kullanır.
-3. Araçlar. Bölüm 6 uzun toplamları $\sum$ işaretiyle kısa biçimde yazar. Bölüm 7, Fibonacci sayılarında olduğu gibi, bir diziyi bir terimden sonrakine geçiş adımıyla tanımlar. Bölüm 8 bir önermeyi her $n$ doğal sayısı için tümevarımla ispatlar, Bölüm 9 da tümevarımı karelerin ve küplerin toplamları için kullanır.
+3. Araçlar. Bölüm 6 uzun toplamları $\sum$ işaretiyle kısa biçimde yazar. Bölüm 7, Fibonacci sayılarında olduğu gibi, bir diziyi bir terimden sonrakine geçiş adımıyla tanımlar. Bölüm 8 bir önermeyi her $n$ pozitif tam sayısı için tümevarımla ispatlar, Bölüm 9 da tümevarımı karelerin ve küplerin toplamları için kullanır.
 4. Sonsuz toplamlar. Bölüm 10 bir sonsuz toplamın ne zaman bir değeri olduğunu sorar, Bölüm 11 de değeri olan her sonsuz geometrik serinin değerini bulur.
 
 ## Bir bölüm nasıl ilerler

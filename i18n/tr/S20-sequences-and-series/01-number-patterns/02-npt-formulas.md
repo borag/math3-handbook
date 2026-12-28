@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Canan'ın 5 madenî parası var ve her hafta 3 madenî para ekliyor. “5'ten başlayın ve 3 ekleyin” adım kuralı 5, 8, 11, 14, ... sayılarını verir. 100. haftanın terimini bulmak için adım kuralı 99 toplama ister. Bir formül ise bunu tek satırda verir.
+Canan'ın kumbarasında 5 lira var ve Canan her hafta 3 lira ekliyor. “5'ten başlayın ve 3 ekleyin” adım kuralı 5, 8, 11, 14, ... sayılarını verir. 100. haftanın terimini bulmak için adım kuralı 99 toplama ister. Bir formül ise bunu tek satırda verir.
 
 ## Formüller
 
-Bir $a_n$ terimini $n$ indisinden veren formüle **genel terim** formülü denir. Canan'ın madenî paraları için $a_n = 3n + 2$ olur. Her adım 3 ekler ve $3 \cdot 1 + 2 = 5$ ilk terimdir. Böylece önceki terimlere hiç ihtiyaç duymadan $a_{100} = 302$ bulunur.
+Bir $a_n$ terimini $n$ indisinden veren formüle **genel terim** formülü denir. Canan'ın kumbarası için $a_n = 3n + 2$ olur. Her adım 3 ekler ve $3 \cdot 1 + 2 = 5$ ilk terimdir. Böylece önceki terimlere hiç ihtiyaç duymadan $a_{100} = 302$ bulunur.
 
-Bir formül, S8'in [[general-rule]] kavramıdır ve $n$ indisiyle yazılır. İşte bazı formüller ve ilk terimleri.
+Formül, S8'deki [[general-rule|genel kuraldır]]; burada $n$ indisiyle yazılır. İşte bazı formüller ve ilk terimleri.
 
 | formül | $a_1$ | $a_2$ | $a_3$ | $a_4$ | $a_5$ |
 |---|---|---|---|---|---|
@@ -40,7 +40,7 @@ Her dizinin $n$. terimi için bir formül bulun.
 
 ## Bir dizinin grafiği
 
-Bir dizi bir fonksiyondur, bu yüzden bir grafiği vardır. $(a_n)$ dizisinin grafiği, $(n, a_n)$ noktalarının kümesidir. Her doğal sayı $n$ için tek bir nokta vardır, bu yüzden grafik bir doğru ya da eğri değil, ayrı ayrı noktalardan oluşan bir sıradır.
+Bir dizi bir fonksiyondur, bu yüzden bir grafiği vardır. $(a_n)$ dizisinin grafiği, $(n, a_n)$ noktalarının kümesidir. Her pozitif tam sayı $n$ için tek bir nokta vardır, bu yüzden grafik bir doğru ya da eğri değil, ayrı ayrı noktalardan oluşan bir sıradır.
 
 ::: example ex:npt-dots
 $a_n = n^2 - 6n + 10$ dizisini $n = 1, \dots, 7$ için çizin.
@@ -56,7 +56,7 @@ S15'in parabolü, bütün gerçek sayılar üzerinde tanımlı bir fonksiyonun g
 
 ## Bir sayı terim midir?
 
-Bir formül ters soruyu da cevaplar: bir sayı verildiğinde bu sayı dizinin bir terimi midir? $c$ sayısı, $a_n = c$ denkleminin $1, 2, 3, \dots$ gibi bir doğal sayı olan $n$ çözümü varsa bir terimdir.
+Bir formül ters soruyu da cevaplar: bir sayı verildiğinde bu sayı dizinin bir terimi midir? $c$ sayısı, $a_n = c$ denkleminin pozitif tam sayı olan bir $n$ çözümü varsa bir terimdir.
 
 ::: example ex:npt-is-term-linear
 100 ve 101, $a_n = 3n + 2$ dizisinin terimleri midir?
@@ -65,7 +65,7 @@ $3n + 2 = 100$ denklemi $n = \frac{98}{3}$ verir ve bu bir doğal sayı değildi
 :::
 
 ::: figure fig:npt-term-test {fig=s20-npt-term-test width=0.9}
-$a_n = 3n + 2$ dizisinin $a_{28} = 86$ ile $a_{34} = 104$ arasındaki terimleri bir sayı doğrusunda. Aralarında 3 birim vardır. 100'deki açık nokta iki terimin arasında durur, bu yüzden 100 bir terim değildir.
+$a_n = 3n + 2$ dizisinin $a_{28} = 86$ ile $a_{34} = 104$ arasındaki terimleri bir sayı doğrusunda. Aralarında 3 birim vardır. 100'deki içi boş nokta iki terimin arasında durur, bu yüzden 100 bir terim değildir.
 :::
 
 İkinci dereceden bir formülde denklem, $n$ cinsinden bir [[quadratic-equation]] olur. İki çözümü olabilir ve yalnızca $n \ge 1$ olan bir doğal sayı çözümü bir konumdur.
@@ -85,6 +85,6 @@ $a_n = n^2$ için Kenji $a_{n+1} = n^2 + 1$ yazıyor. Bu yanlıştır. $a_{n+1}$
 ::: check chk:npt-formulas
 1. $a_n = 5n - 3$ ve $b_n = \frac{(-1)^n}{n^2}$ dizilerinin ilk dört terimini yazın.
 2. $6, 11, 16, 21, \dots$ dizisinin ve $\frac12, \frac14, \frac18, \frac1{16}, \dots$ dizisinin $n$. terimi için bir formül bulun.
-3. 200, $a_n = 4n - 3$ dizisinin bir terimi midir? Ya 201?
+3. 200 sayısı, $a_n = 4n - 3$ dizisinin bir terimi midir? Ya 201?
 4. $a_n = n^2 - n$ olsun. $a_{n+1}$ ve $a_{2n}$ ifadelerini $n$ cinsinden formüller olarak yazın.
 :::

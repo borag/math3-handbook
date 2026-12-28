@@ -44,11 +44,11 @@ Bir toplamın terimleri birden fazla biçimde numaralandırılabilir. @fig:sig-s
 $3, 5, 7, 9, 11$ terimleri ve iki numaralandırma. Üst satırda indis $k = 1$ ile 5 arasındadır ve terim $2k + 1$'dir. Alt satırda indis $j = k - 1 = 0$ ile 4 arasındadır ve terim $2j + 3$'tür.
 :::
 
-$k$ indisi 1'den 5'e giderken terim $2k + 1$'dir. Yeni indis $j = k - 1$ ile $k = j + 1$ olur, bu yüzden terim $2(j + 1) + 1 = 2j + 3$ olur ve $j$, $1 - 1 = 0$ ile $5 - 1 = 4$ arasında değişir. Buna göre şu eşitlik vardır:
+$k$ indisi 1'den 5'e giderken terim $2k + 1$'dir. Yeni indis $j = k - 1$ ile $k = j + 1$ olur, bu yüzden terim $2(j + 1) + 1 = 2j + 3$ olur ve $j$, $1 - 1 = 0$ ile $5 - 1 = 4$ arasında değişir. Buna göre şu eşitlik geçerlidir:
 $$ \sum_{k=1}^{5} (2k + 1) = \sum_{j=0}^{4} (2j + 3). $$
 
 ::: proposition prop:sig-shift (İndisin kaydırılması)
-Her $p$ tam sayısı için şu eşitlik vardır:
+Her $p$ tam sayısı için şu eşitlik geçerlidir:
 $$ \sum_{k=m}^{n} a_k = \sum_{j=m-p}^{n-p} a_{j+p}. $$
 :::
 
@@ -71,7 +71,7 @@ Kenji $\sum_{k=1}^{10} k^2 = \sum_{k=0}^{9} k^2$ yazıyor. Sınırları kaydırm
 Bir toplamın terimlerini başka bir sırayla toplarsak toplam değişmez. Toplam sembolüyle yazılan bir toplamda tersine çevirme, $k$ yerine $n + 1 - k$ koyar. $k$, 1'den $n$'ye doğru artarken yeni konum $n + 1 - k$, $n$'den 1'e doğru azalır.
 
 ::: proposition prop:sig-reverse (Tersine çevirme)
-Her $n \ge 1$ doğal sayısı için şu eşitlik vardır:
+Her $n \ge 1$ doğal sayısı için şu eşitlik geçerlidir:
 $$ \sum_{k=1}^{n} a_k = \sum_{k=1}^{n} a_{n+1-k}. $$
 :::
 
@@ -79,7 +79,7 @@ $$ \sum_{k=1}^{n} a_k = \sum_{k=1}^{n} a_{n+1-k}. $$
 Sağ taraf $a_n + a_{n-1} + \dots + a_1$'dir. Bunlar sol taraftaki terimlerdir ve sıraları farklıdır. Toplama sıraya bağlı değildir.
 :::
 
-Bu, @thm:gau-sum teoremindeki iki satırla kısa yolun işaretle yazılmış hâlidir. Toplamın iki biçimini toplayın ve @sec:sig-rules kısmındaki iki toplamın toplamı kuralını kullanın:
+Bu, @thm:gau-sum teoreminde iki satırla yapılan kısa yolun $\sum$ işaretiyle yazılmış hâlidir. Toplamın iki biçimini toplayın ve @sec:sig-rules kısmındaki iki toplamın toplamı kuralını kullanın:
 $$ 2\sum_{k=1}^{n} a_k = \sum_{k=1}^{n} \left(a_k + a_{n+1-k}\right). $$
 @fig:sig-reverse, $\sum_{k=1}^{6} k$ için çiftleri gösteriyor. Her $k + (7 - k)$ çifti 7 eder, bu yüzden sağ taraf $6 \cdot 7 = 42$ olur ve toplam 21'dir.
 

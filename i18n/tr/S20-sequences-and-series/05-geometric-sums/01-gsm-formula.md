@@ -19,13 +19,13 @@ Listedeki her sayı kendisinden önceki sayının 7 katıdır. Bu yüzden liste,
 ::: definition def:gsm-geometric-series (Geometrik seri)
 Bir geometrik dizinin ilk $n$ teriminin toplamına **geometrik seri** denir:
 $$ S_n = a + ar + ar^2 + \dots + ar^{n-1}. $$
-İlk terim $a$, oran $r$, son terim $ar^{n-1}$'dir. Son terimin üssü $n - 1$'dir, yani terim sayısından bir eksiktir.
+İlk terim $a$, oran $r$, son terim $ar^{n-1}$'dir. Son terimin üssü $n - 1$'dir, yani terim sayısından bir eksiktir. Okul kitapları bu toplama geometrik dizinin ilk $n$ teriminin toplamı der.
 :::
 
 S18'de $m \ne 1$ için $1 + m + m^2 + \dots + m^{n-1} = \frac{m^n - 1}{m - 1}$ toplamını ispatlamıştınız (@prop:cmpd-sum). Geometrik seri, böyle bir toplamın $a$ katıdır.
 
 ::: theorem thm:gsm-sum (Bir geometrik serinin toplamı)
-$a$ ile $r$ birer sayı, $n \ge 1$ bir doğal sayı olsun. $r \ne 1$ ise şu eşitlik vardır:
+$a$ ile $r$ birer sayı, $n \ge 1$ bir doğal sayı olsun. $r \ne 1$ ise şu eşitlik geçerlidir:
 $$ a + ar + \dots + ar^{n-1} = a \cdot \frac{r^n - 1}{r - 1} = a \cdot \frac{1 - r^n}{1 - r}. $$
 $r = 1$ ise toplam $na$'dır.
 :::
@@ -40,7 +40,7 @@ S18'deki ispat, toplamı oranla çarpar ve çıkarır. @fig:gsm-shift bunun nede
 Üst satırda $S_5 = 3 + 6 + 12 + 24 + 48$ toplamı, alt satırda $2S_5$. $2S_5$'in her terimi $S_5$'in bir sonraki terimidir, bu yüzden satırların dört terimi ortaktır. Çıkardığımızda yalnızca $96$ ile $3$ kalır ve $2S_5 - S_5 = 96 - 3 = 93$ olur.
 :::
 
-Sözle söylersek: toplam, ilk terim çarpı “oranın terim sayısı kadar kuvveti eksi 1”, bölü “oran eksi 1”dir. $r > 1$ iken $r^n - 1$ içeren biçimi, $r < 1$ iken $1 - r^n$ içeren biçimi kullanın. O zaman pay ve payda ikisi de pozitif olur.
+Sözle söylersek: toplam, ilk terim çarpı “oranın terim sayısı kadar kuvveti eksi 1”, bölü “oran eksi 1”dir. $r > 1$ iken $r^n - 1$ içeren biçimi, $0 < r < 1$ iken $1 - r^n$ içeren biçimi kullanın. O zaman hem pay hem payda pozitif olur.
 
 ::: example ex:gsm-rhind (Yazmanın sayıları)
 79 numaralı problem için $a = 7$, $r = 7$ ve $n = 5$'tir. Toplam $7 \cdot \frac{7^5 - 1}{6} = 7 \cdot \frac{16\,806}{6} = 7 \cdot 2801 = 19\,607$ olur.
@@ -63,7 +63,7 @@ Tom, $1536 = 3 \cdot 2^9$ eşitliğini görür ve formülde $n = 9$ alır. $3(2^
 
 ## Toplamlar nasıl büyür
 
-Bir geometrik dizinin $S_1, S_2, S_3, \dots$ toplamları yeni bir dizi oluşturur. @fig:gsm-sums iki durumu karşılaştırıyor. $r = 2$ için $1, 3, 7, 15, \dots$ toplamları iki katına çıkar ve sınırsız büyür. $r = \frac12$ için $1, 1.5, 1.75, 1.875, \dots$ toplamları da büyür, ama 2'nin altında kalır. Formül nedenini gösterir: $S_n = 2\left(1 - \frac{1}{2^n}\right)$ ve parantez 1'den küçüktür. Bölüm 11, böyle bir dizinin bütün terimlerini toplarsak ne olacağını sorar.
+Bir geometrik dizinin $S_1, S_2, S_3, \dots$ toplamları yeni bir dizi oluşturur. @fig:gsm-sums iki durumu karşılaştırıyor. $r = 2$ için $1, 3, 7, 15, \dots$ toplamlarının her biri bir öncekinin iki katından 1 fazladır ve toplamlar sınırsız büyür. $r = \frac12$ için $1, 1.5, 1.75, 1.875, \dots$ toplamları da büyür, ama 2'nin altında kalır. Formül nedenini gösterir: $S_n = 2\left(1 - \frac{1}{2^n}\right)$ ve parantez 1'den küçüktür. Bölüm 11, böyle bir dizinin bütün terimlerini toplarsak ne olacağını sorar.
 
 ::: figure fig:gsm-sums {fig=s20-gsm-sums width=0.9}
 $n = 1$ ile 6 arasında $S_n$ toplamları. (a) Oranı 2 olan $1, 2, 4, \dots$ dizisi: $2^n - 1$ toplamları gitgide daha hızlı büyür. (b) Oranı $\frac12$ olan $1, \frac12, \frac14, \dots$ dizisi: $2 - \frac{1}{2^{n-1}}$ toplamları 2'deki kesikli çizgiye doğru yavaşça tırmanır ve onun altında kalır.

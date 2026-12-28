@@ -27,7 +27,7 @@ Kenji bir topu 1.8 m yükseklikten bırakıyor. Top her sıçramadan sonra düş
 :::
 
 ::: exercise exr:igs-perpetuity {level=1}
-Sonsuza dek her yıl ödenen 1200'ün bugünkü değerini yıllık $\%3$ ve yıllık $\%6$ faiz oranıyla bulun. Oran iki katına çıkınca değere ne olur?
+Sonsuza dek her yıl ödenen 1200 liranın bugünkü değerini yıllık $\%3$ ve yıllık $\%6$ faiz oranıyla bulun. Oran iki katına çıkınca değere ne olur?
 :::
 
 ::: exercise exr:igs-dose {level=1}
@@ -55,15 +55,15 @@ Bir top 1.25 m yükseklikten düşüyor ve her düşüşün $\%64$'ü kadar yük
 :::
 
 ::: exercise exr:igs-growing {level=2}
-Bir ödeme ilk dönemin sonunda $P$'dir ve her dönem $1 + g$ çarpanıyla sonsuza kadar büyür. $0 \le g < i$ olsun. $i$ oranındaki bugünkü değerin $\frac{P}{i - g}$ olduğunu ispatlayın. Gelecek yıl 3 olan ve yılda $\%2$ büyüyen bir ödemenin, yıllık $\%7$ faiz oranıyla değerini bulun.
+Bir ödeme ilk dönemin sonunda $P$'dir ve her dönem $1 + g$ çarpanıyla sonsuza kadar büyür. $0 \le g < i$ olsun. $i$ oranındaki bugünkü değerin $\frac{P}{i - g}$ olduğunu ispatlayın. Gelecek yıl 3 lira olan ve her yıl $\%2$ artan bir ödemenin, yıllık $\%7$ faiz oranıyla değerini bulun.
 :::
 
 ::: exercise exr:igs-later {level=2}
-Bir sürekli anüite yılda 1000 ödüyor ve ilk ödemesi 10. yılın sonunda geliyor. Yıllık $\%5$ faiz oranıyla bugünkü değerini bulun.
+Bir sürekli anüite yılda 1000 lira ödüyor ve ilk ödemesi 10. yılın sonunda geliyor. Yıllık $\%5$ faiz oranıyla bugünkü değerini bulun.
 :::
 
 ::: exercise exr:igs-rounds {level=2}
-50 000'lik ilk bir harcama, $c = 0.6$ ile harcama turlarını başlatıyor. Toplamı bulun. Kaç turdan sonra harcama toplamın $\%99$'una ulaşır?
+50 000 liralık ilk bir harcama, $c = 0.6$ ile harcama turlarını başlatıyor. Toplamı bulun. Kaç turdan sonra harcama toplamın $\%99$'una ulaşır?
 :::
 
 ::: exercise exr:igs-holes {level=2}

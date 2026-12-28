@@ -15,7 +15,7 @@ Tiyatronun ilk beş sırası, yukarıdan görünüşle. Her sırada, önündeki 
 Sıra sıra sayabilirsiniz: 20, 22, 24 ve böyle 29 kez devam edersiniz. Ama daha kısa bir yol var. 1. sıradan 30. sıraya gitmek için 29 adım atarız ve her adım 2 koltuk ekler. Böylece 30. sırada $20 + 29 \cdot 2 = 78$ koltuk vardır. Bu bölümde böyle dizileri inceleyeceğiz: her terimin, kendinden önceki terim ile aynı sayının toplamı olduğu diziler. Bunlar, sabit dizilerden sonra gelen en basit dizilerdir ve her yerdedir: koltuklarda, merdivenlerde, takvimlerde, çitlerde ve basit faizli birikimlerde.
 
 ::: note {for=teachers}
-@sec:ari-same-step, bir aritmetik diziyi adım kuralıyla tanımlar, farklar dizisiyle test eder ve birkaç eşit farkın hiçbir şeyi ispatlamadığı konusunda uyarır. @sec:ari-nth-term, $a_n = a_1 + (n - 1)d$ formülünü ispatlar ve bu formülü terimleri bulmak, bir sayının terim olup olmadığını anlamak ve bir listenin terimlerini saymak için kullanır. $\frac{q - p}{d} + 1$ sayımı, öğrencilerin en çok bir eksik saydığı yerdir. @sec:ari-graphs, bir dizinin ancak ve ancak $a_n = pn + q$ ise aritmetik olduğunu ispatlar. Bu durumda noktaları eğimi $d$ olan bir doğru üzerindedir. @sec:ari-middle, her terimin komşularının aritmetik ortalaması olduğunu ve $m + n = p + q$ iken $a_m + a_n = a_p + a_q$ olduğunu ispatlar. Bu son bilgi, Bölüm 3'teki toplamlara hazırlık yapar. @sec:ari-uses, fikirleri bardaklara, basit faize, takvimlere ve kalanlara uygular. Her önermenin bir ispatı vardır ve ispatlar yalnızca S14 ve S15'teki cebiri kullanır.
+@sec:ari-same-step, bir aritmetik diziyi adım kuralıyla tanımlar, farklar dizisiyle kontrol eder ve birkaç eşit farkın hiçbir şeyi ispatlamadığı konusunda uyarır. @sec:ari-nth-term, $a_n = a_1 + (n - 1)d$ formülünü ispatlar ve bu formülü terimleri bulmak, bir sayının terim olup olmadığını anlamak ve bir listenin terimlerini saymak için kullanır. $\frac{q - p}{d} + 1$ sayımı, öğrencilerin en çok bir eksik saydığı yerdir. @sec:ari-graphs, bir dizinin ancak ve ancak $a_n = pn + q$ ise aritmetik olduğunu ispatlar. Bu durumda noktaları eğimi $d$ olan bir doğru üzerindedir. @sec:ari-middle, ikinciden başlayarak her terimin, komşularının aritmetik ortalaması olduğunu ve $m + n = p + q$ iken $a_m + a_n = a_p + a_q$ olduğunu ispatlar. Bu son bilgi, Bölüm 3'teki toplamlara hazırlık yapar. @sec:ari-uses, fikirleri bardaklara, basit faize, takvimlere ve kalanlara uygular. Her önermenin bir ispatı vardır ve ispatlar yalnızca S14 ve S15'teki cebiri kullanır.
 :::
 
 ## Hedefler
@@ -26,7 +26,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 2. bir aritmetik dizinin herhangi bir terimini, ilk teriminden ve ortak farkından ya da iki teriminden bulmak;
 3. bir sayının terim olup olmadığına karar vermek ve $13, 17, 21, \dots, 405$ gibi bir listenin terimlerini bir birimlik hata yapmadan saymak;
 4. bir aritmetik diziyi $n$'nin doğrusal fonksiyonu olarak tanımlamak ve $d$'yi grafiğinin eğimi olarak okumak;
-5. her terimin komşularının aritmetik ortalaması olduğu bilgisini kullanmak ve iki sayı arasına sayılar yerleştirerek bir aritmetik dizi oluşturmak;
+5. ikinciden başlayarak her terimin, komşularının aritmetik ortalaması olduğu bilgisini kullanmak ve iki sayı arasına sayılar yerleştirerek bir aritmetik dizi oluşturmak;
 6. yığınları, merdivenleri, takvimleri ve basit faizi aritmetik dizilerle modellemek.
 
 ## Başlamadan önce

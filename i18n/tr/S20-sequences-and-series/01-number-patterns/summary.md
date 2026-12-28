@@ -14,5 +14,5 @@ reviewed_by: ""
 6. $pn^2 + qn + r$ dizisinin ikinci farklarının hepsi $2p$'dir. Tersine, sabit $s$ ikinci farkları $\frac s2 n^2 + qn + r$ biçiminde bir formül verir. O zaman üç terim $q$ ve $r$'yi belirler.
 7. Sonlu bir başlangıç kuralı hiçbir zaman belirlemez. Her $c$ sayısı için, ilk $k$ terime uyan ve sonraki terim olarak $c$'yi veren bir formül vardır: $t(n - 1)(n - 2)\cdots(n - k)$ ekleyin.
 8. Kirişlerle kesilen bir dairenin bölge sayıları $1, 2, 4, 8, 16$ ve sonra 31 olarak gider. İlk terimlerdeki bir örüntü bir tahmindir ve onu ancak bir ispat kesin bilgiye dönüştürür.
-9. Her $n$ için $a_{n+1} > a_n$ ise dizi artandır, her $n$ için $a_{n+1} < a_n$ ise dizi azalandır. Fark testi $a_{n+1} - a_n$ farkının işaretine bakar. Terimleri pozitif olan diziler için oran testi $\frac{a_{n+1}}{a_n}$ oranını 1 ile karşılaştırır.
-10. İlk birkaç terim, bir dizinin artan olup olmadığını göstermez. Bazı diziler yön değiştirir, bazıları iki yöne sırayla gidip gelir, bazıları da $\frac{n + 1}{n}$ dizisinin 1 yakınında yerleşmesi gibi bir sayının yakınında yerleşir.
+9. Her $n$ için $a_{n+1} > a_n$ ise dizi artandır, her $n$ için $a_{n+1} < a_n$ ise dizi azalandır. Fark ölçütü $a_{n+1} - a_n$ farkının işaretine bakar. Terimleri pozitif olan diziler için oran ölçütü $\frac{a_{n+1}}{a_n}$ oranını 1 ile karşılaştırır.
+10. İlk birkaç terim, bir dizinin artan olup olmadığını göstermez. Bazı diziler yön değiştirir, bazıları iki yöne sırayla gidip gelir, bazıları da $\frac{n + 1}{n}$ dizisinin 1'e yaklaşması gibi bir sayıya yaklaşır.

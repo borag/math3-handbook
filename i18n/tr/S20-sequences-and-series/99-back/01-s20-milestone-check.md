@@ -11,7 +11,7 @@ Bu kontrol kitabın son testidir. 15 sorusu vardır ve her bölümden en az bir 
 ## Sorular
 
 1. Bir dizi 2, 6, 12, 20, 30 ile başlıyor. Bu dizinin farklar dizisini ve ikinci farklarını yazın. Genel terim için bir formül bulun ve 20. terimi hesaplayın.
-2. Bir aritmetik dizide $a_3 = 11$ ve $a_{10} = 39$. İlk terimi, ortak farkı ve $a_n$ için bir formülü bulun. 2026, bu dizinin bir terimi midir? 100 ile 1000 arasında dizinin kaç terimi vardır?
+2. Bir aritmetik dizide $a_3 = 11$ ve $a_{10} = 39$. İlk terimi, ortak farkı ve $a_n$ için bir formülü bulun. 2026 sayısı, bu dizinin bir terimi midir? 100 ile 1000 arasında dizinin kaç terimi vardır?
 3. $1 + 2 + 3 + \dots + 200$ ve $7 + 11 + 15 + \dots + 399$ toplamlarını hesaplayın.
 4. $1 + 2 + 3 + \dots$ toplamının 1000'i geçmesi için kaç terim gerekir?
 5. Bir geometrik dizi $3, -6, 12$ ile başlıyor. Genel terimi için bir formül bulun ve 10. terimi hesaplayın. Hangi pozitif $b$ sayısı için $4, b, 25$ bir geometrik dizi olur?
@@ -22,6 +22,6 @@ Bu kontrol kitabın son testidir. 15 sorusu vardır ve her bölümden en az bir 
 10. Her $n \ge 1$ için $1 \cdot 2 + 2 \cdot 3 + \dots + n(n + 1) = \dfrac{n(n + 1)(n + 2)}{3}$ olduğunu ve $5^n - 1$ sayısının 4'e bölündüğünü tümevarımla ispatlayın.
 11. $1^2 + 2^2 + \dots + 20^2$ ve $1^3 + 2^3 + \dots + 10^3$ toplamlarını hesaplayın.
 12. $1 + \frac12 + \frac13 + \frac14 + \dots$ serisinin kısmi toplamlarının neden sınırsız büyüdüğünü açıklayın. $1 - 1 + 1 - 1 + \dots$ serisinin bir toplamı var mıdır? Bir gerekçe verin.
-13. Bir birikim planı, 5 yıl boyunca her ayın sonunda bir hesaba 200 yatırıyor. Hesap ayda $\%0.5$ faiz veriyor. Son ödemenin yapıldığı gün, bu ödeme dâhil, hesapta ne kadar para vardır?
-14. 10 000'lik bir kredi, her ayın sonunda yapılan 12 eşit taksitle geri ödeniyor. Faiz ayda $\%1$'dir. Taksiti ve toplam faizi bulun.
+13. Bir birikim planı, 5 yıl boyunca her ayın sonunda bir hesaba 200 lira yatırıyor. Hesap ayda $\%0.5$ faiz veriyor. Son ödemenin yapıldığı gün, bu ödeme dâhil, hesapta ne kadar para vardır?
+14. 10 000 liralık bir kredi, her ayın sonunda yapılan 12 eşit taksitle geri ödeniyor. Faiz ayda $\%1$'dir. Taksiti ve toplam faizi bulun.
 15. $8 + 4 + 2 + 1 + \dots$ toplamını hesaplayın ve $0.\overline{45}$ sayısını bir kesir olarak yazın. Bir top 2 m yükseklikten düşüyor ve her sıçramadan sonra bir önceki yüksekliğin $\frac34$'üne çıkıyor. Top yukarı ve aşağı toplam ne kadar yol alır?

@@ -11,8 +11,8 @@ reviewed_by: ""
 ::: answer chk:inf-zeno
 1. $\frac12, \frac34, \frac78, \frac{15}{16}, \frac{31}{32}$.
 2. $2^n > 10\,000$ olmalıdır. $2^{13} = 8192$ ve $2^{14} = 16\,384$ olduğundan, fark $n = 14$'ten başlayarak $0.0001$'den küçüktür.
-3. Aşamalar $2$ s, $0.2$ s ve $0.02$ s sürer. @thm:gsm-sum ile ilk $n$ aşama $\frac{20}{9}\left(1 - \frac1{10^n}\right)$ s sürer ve bu süre $\frac{20}{9}$ s'nin yakınında yerleşir. Kontrol: $10t = 20 + t$ eşitliğinden $t = \frac{20}{9} \approx 2.22$ s bulunur.
-4. $2, 0, 2, 0, 2, 0$. Sayılar 2 ile 0 arasında sıçrar ve yerleşmez.
+3. Aşamalar $2$ s, $0.2$ s ve $0.02$ s sürer. @thm:gsm-sum ile ilk $n$ aşama $\frac{20}{9}\left(1 - \frac1{10^n}\right)$ s sürer ve bu süre $\frac{20}{9}$ s'ye yaklaşır. Kontrol: $10t = 20 + t$ eşitliğinden $t = \frac{20}{9} \approx 2.22$ s bulunur.
+4. $2, 0, 2, 0, 2, 0$. Sayılar 2 ile 0 arasında sıçrar ve hiçbir sayıya yaklaşmaz.
 :::
 
 ::: answer chk:inf-partial-sums
@@ -26,13 +26,13 @@ reviewed_by: ""
 1. $S_n = 2n$. Her $M$ sayısı için $n > \frac M2$ olduğunda $S_n > M$ olur, yani kısmi toplamlar her sayıyı aşar.
 2. @thm:gau-sum ile $S_n = \frac{n(3n + 7)}{2}$. $S_{24} = 948$ ve $S_{25} = 1025$ olduğundan, kısmi toplamlar $n = 25$'ten başlayarak 1000'i geçer.
 3. $m = 11$ ile $H_{2048} \ge 1 + \frac{11}{2} = 6.5 > 6$ olur. (Aslında $H_n > 6$ koşulu $n = 227$'den başlayarak zaten sağlanır.)
-4. Hayır. 0'ın yakınında yerleşen terimler bir toplam vermez: harmonik seri @thm:inf-harmonic gereğince ıraksaktır.
+4. Hayır. Terimlerin 0'a yaklaşması yetmez: harmonik seri @thm:inf-harmonic gereğince ıraksaktır.
 :::
 
 ::: answer chk:inf-no-sum
 1. $2, -1, 1, -2, 0, -3$. $S_{2m} = -m$ olduğundan kısmi toplamlar her sayının altına iner, bu yüzden serinin toplamı yoktur. Terimler @thm:inf-term-test teoreminin koşulunu da sağlamaz.
-2. $\frac{2k}{k + 3} = 2 - \frac6{k + 3}$ ve bu terimler 0'ın değil, 2'nin yakınında yerleşir. Dolayısıyla seri ıraksaktır.
-3. Hayır. 0'ın yakınında yerleşen terimler bir toplamı ispatlamaz (@pit:inf-converse). Serinin toplamı vardır ama gerekçesi @ex:inf-squares örneğindedir.
+2. $\frac{2k}{k + 3} = 2 - \frac6{k + 3}$ ve bu terimler 0'a değil, 2'ye yaklaşır. Dolayısıyla seri ıraksaktır.
+3. Hayır. Terimlerin 0'a yaklaşması bir toplamın varlığını ispatlamaz (@pit:inf-converse). Serinin toplamı vardır ama gerekçesi @ex:inf-squares örneğindedir.
 4. $1 + (-1 + 1) + (-1 + 1) + \dots$ gruplaması, hepsi 1 olan $S_1, S_3, S_5, \dots$ kısmi toplamlarını korur.
 :::
 
@@ -46,7 +46,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:inf-first-sums
-(a) $0.1, 0.11, 0.111, 0.1111$: $0.111\dots = \frac19$ sayısının yakınında yerleşiyor gibi görünür. (b) $1, 3, 6, 10$: büyürler. (c) $1, -1, 2, -2$: sıçrarlar ve birbirinden uzaklaşırlar. Yalnızca (a) yerleşiyor gibi görünür.
+(a) $0.1, 0.11, 0.111, 0.1111$: $0.111\dots = \frac19$ sayısına yaklaşıyor gibi görünür. (b) $1, 3, 6, 10$: büyürler. (c) $1, -1, 2, -2$: sıçrarlar ve birbirinden uzaklaşırlar. Yalnızca (a) bir sayıya yaklaşıyor gibi görünür.
 :::
 
 ::: solution exr:inf-tolerance
@@ -62,7 +62,7 @@ $0.5 + 0.05 + \dots$ için $S_n = \frac59\left(1 - \frac1{10^n}\right)$ olur, do
 :::
 
 ::: solution exr:inf-which-test
-(a) $1 + \frac1k$ terimleri 1'in yakınında yerleşir, dolayısıyla seri ıraksaktır. (b) Her $k$ için $|a_k| = 3$ olduğundan seri ıraksaktır. (c) Terimler 0'ın yakınında yerleşir, bu yüzden test bir şey söylemez. Kısmi toplamlar $H_{n+5} - H_5$ olduğundan seri aslında ıraksaktır.
+(a) $1 + \frac1k$ terimleri 1'e yaklaşır, dolayısıyla seri ıraksaktır. (b) Her $k$ için $|a_k| = 3$ olduğundan seri ıraksaktır. (c) Terimler 0'a yaklaşır, bu yüzden koşul bir şey söylemez. Kısmi toplamlar $H_{n+5} - H_5$ olduğundan seri aslında ıraksaktır.
 :::
 
 ::: solution exr:inf-down
@@ -98,7 +98,7 @@ $\sum \frac1{2k}$ serisinin bir $A$ toplamı olsaydı, @prop:inf-rules ile $\sum
 :::
 
 ::: solution exr:inf-decide
-(a) Evet: $\frac1{k \cdot 2^k} \le \frac1{2^k}$ ve toplam en çok 1'dir. (b) Hayır: $2k + 1 \le 3k$ olduğundan $\frac1{2k + 1} \ge \frac13 \cdot \frac1k$ olur ve $\sum \frac13 \cdot \frac1k$, @exr:inf-odd-harmonic içindeki gibi ıraksaktır. (c) Hayır: $k^2 + 1 \le 2k^2$ olduğundan $\frac{k}{k^2 + 1} \ge \frac1{2k}$ olur. (d) Hayır: terimler 0'ın değil, 1'in yakınında yerleşir.
+(a) Evet: $\frac1{k \cdot 2^k} \le \frac1{2^k}$ ve toplam en çok 1'dir. (b) Hayır: $2k + 1 \le 3k$ olduğundan $\frac1{2k + 1} \ge \frac13 \cdot \frac1k$ olur ve $\sum \frac13 \cdot \frac1k$, @exr:inf-odd-harmonic içindeki gibi ıraksaktır. (c) Hayır: $k^2 + 1 \le 2k^2$ olduğundan $\frac{k}{k^2 + 1} \ge \frac1{2k}$ olur. (d) Hayır: terimler 0'a değil, 1'e yaklaşır.
 :::
 
 ::: hint exr:inf-root-sum
@@ -106,7 +106,7 @@ $n$ terimin her biri en az $\frac1{\sqrt n}$ olduğundan toplam en az $n \cdot \
 :::
 
 ::: hint exr:inf-five-thirds
-Sağ taraf $\frac1{k^2 - \frac14}$ ifadesidir ve bu, $\frac1{k^2}$'den büyüktür. Sağ tarafın $k = 2$'den $n$'ye toplamı katlanır ve $\frac23 - \frac1{n + \frac12} < \frac23$ olur. Böylece $S_n < 1 + \frac23 = \frac53 \approx 1.667$ olur ve gerçekten de $\frac{\pi^2}{6} \approx 1.645 < \frac53$.
+Sağ taraf $\frac1{k^2 - \frac14}$ ifadesidir ve bu, $\frac1{k^2}$'den büyüktür. Sağ tarafın $k = 2$'den $n$'ye toplamında ara terimler birbirini götürür ve toplam $\frac23 - \frac1{n + \frac12} < \frac23$ olur. Böylece $S_n < 1 + \frac23 = \frac53 \approx 1.667$ olur ve gerçekten de $\frac{\pi^2}{6} \approx 1.645 < \frac53$.
 :::
 
 ::: hint exr:inf-squares-of-terms

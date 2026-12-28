@@ -23,7 +23,7 @@ Bir aritmetik dizide $a_3 = 14$ ve $a_8 = 39$. $a_1$, $d$ ve $a_{20}$ değerleri
 :::
 
 ::: exercise exr:ari-is-term {level=1}
-100, $2, 9, 16, 23, \dots$ dizisinin bir terimi midir? 300 bir terim midir? Bir sayı terimse kaçıncı terim olduğunu söyleyin.
+100 sayısı, $2, 9, 16, 23, \dots$ dizisinin bir terimi midir? 300 bir terim midir? Bir sayı terimse kaçıncı terim olduğunu söyleyin.
 :::
 
 ::: exercise exr:ari-count {level=1}
@@ -63,7 +63,7 @@ $a_n$ ve $b_n$ aritmetik diziler olsun. (a) Bir örnekle $a_n b_n$ dizisinin ari
 :::
 
 ::: exercise exr:ari-plans {level=2}
-Bir spor salonu üyelik için 30, her giriş için 12 alıyor. İkinci bir salon üyelik için hiçbir şey almıyor, her giriş için 15 alıyor. Her salon için $n$ girişin maliyetini yazın. Kaç girişte birinci salon daha ucuzdur?
+Bir spor salonu üyelik için 600 lira, her giriş için 240 lira alıyor. İkinci bir salon üyelik için hiçbir şey almıyor, her giriş için 300 lira alıyor. Her salon için $n$ girişin maliyetini yazın. Kaç girişte birinci salon daha ucuzdur?
 :::
 
 ::: exercise exr:ari-swap {level=3}
@@ -81,5 +81,5 @@ Bir dik üçgenin kenarları bir aritmetik dizi oluşturuyor. Kenarların oranı
 ## Konuşalım
 
 1. Tanım, aynı $d$ değerinin “her $n$ için” geçerli olmasını ister. Farkları eşit olan on terimlik bir tablonun bir dizinin aritmetik olduğunu neden ispatlamadığını, ama $a_n = 4n - 3$ formülünün neden ispatladığını bir arkadaşınıza açıklayın.
-2. Günlük hayatta direkleri, sayfaları, günleri ya da katları nerede sayarsınız ve bir eksik sayarsınız? Üç örnek toplayın ve @prop:ari-count önermesinin bu hatadan nasıl kaçındığını söyleyin.
+2. Günlük hayatta direk, sayfa, gün ya da kat sayarken nerelerde yanlışlıkla bir eksik sayabilirsiniz? Üç örnek toplayın ve @prop:ari-count önermesinin bu hatadan nasıl kaçındığını söyleyin.
 3. Bir telefon tarifesinde ve bir taksi ücretinde sabit bir kısım ve her birim için ayrı bir kısım vardır. Bunlar neden aritmetik dizi verir? Aritmetik dizi vermeyen gerçek bir fiyat bulun ve nedenini söyleyin.

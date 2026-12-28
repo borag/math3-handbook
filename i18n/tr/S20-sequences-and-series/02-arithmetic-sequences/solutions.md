@@ -102,7 +102,7 @@ Her $k$ için $a_{2k+1} - a_{2k-1} = (a_{2k+1} - a_{2k}) + (a_{2k} - a_{2k-1}) =
 :::
 
 ::: solution exr:ari-plans
-Maliyetler $30 + 12n$ ve $15n$'dir. Birinci spor salonu, $30 + 12n < 15n$ olduğunda, yani $n > 10$ olduğunda daha ucuzdur. 10 girişte ikisi de 150 tutar.
+Maliyetler $600 + 240n$ ve $300n$'dir. Birinci spor salonu, $600 + 240n < 300n$ olduğunda, yani $n > 10$ olduğunda daha ucuzdur. 10 girişte ikisi de 3000 lira tutar.
 :::
 
 ::: hint exr:ari-swap

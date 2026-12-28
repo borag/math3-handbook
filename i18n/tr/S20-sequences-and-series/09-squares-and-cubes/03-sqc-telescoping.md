@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Katlanan küpler
 
-[[cube-of-sum|Toplamın küpü]] özdeşliğine göre her $k$ doğal sayısı için şu eşitlik vardır:
+[[cube-of-sum|Toplamın küpü]] özdeşliğine göre her $k$ doğal sayısı için şu eşitlik geçerlidir:
 $$ (k + 1)^3 - k^3 = 3k^2 + 3k + 1. $$
 @fig:sqc-cube-shell içindeki resim bunu $k = 3$ için gösteriyor. Küçük küplerden oluşan, kenarı $k + 1$ olan bir küp alın. İçinde kenarı $k$ olan bir küp vardır. Geri kalan parçalar şunlardır: $k \times k \times 1$ boyutunda üç plaka, iki plakanın buluştuğu yerde $k \times 1 \times 1$ boyutunda üç çubuk ve üçünün birden buluştuğu köşede bir küçük küp.
 
@@ -18,7 +18,7 @@ $$ (k + 1)^3 - k^3 = 3k^2 + 3k + 1. $$
 Kenarı 4 olan küp, parçalarına ayrılmış: kenarı 3 olan bir küp, her biri $3 \cdot 3$ küçük küpten oluşan üç plaka, her biri 3 küçük küpten oluşan üç çubuk ve bir küçük küp. Yani $4^3 = 3^3 + 3 \cdot 3^2 + 3 \cdot 3 + 1$, başka bir deyişle $64 = 27 + 27 + 9 + 1$.
 :::
 
-Şimdi bu eşitliği $k = 1, 2, \dots, n$ için yazıp toplayın. Sol taraf teleskopik bir toplamdır. $b_k = k^3$ ile @thm:sig-telescope gereğince şu eşitlik vardır:
+Şimdi bu eşitliği $k = 1, 2, \dots, n$ için yazıp toplayın. Sol taraf teleskopik bir toplamdır. $b_k = k^3$ ile @thm:sig-telescope gereğince şu eşitlik geçerlidir:
 $$ \sum_{k=1}^{n} \left((k + 1)^3 - k^3\right) = (n + 1)^3 - 1. $$
 Sağ taraf, @prop:sig-add, @prop:sig-factor ve @prop:sig-constant toplam kurallarıyla ayrılır:
 $$ \sum_{k=1}^{n} \left(3k^2 + 3k + 1\right) = 3\sum_{k=1}^{n} k^2 + 3\sum_{k=1}^{n} k + n = 3P_n + 3T_n + n. $$
@@ -51,12 +51,12 @@ $$ \sum_{k=1}^{n} k^4 = \frac{n(n + 1)(2n + 1)(3n^2 + 3n - 1)}{30}, $$
 Formül $P_n = \frac{n^3}{3} + \frac{n^2}{2} + \frac{n}{6}$ eşitliğini verir. Büyük bir $n$ için ilk kısım diğer ikisinden çok daha büyüktür. Tabanı kenarı $n$ olan bir kare ve yüksekliği $n$ olan bir piramidin hacmi, S12'deki [[volume-of-pyramid|piramidin hacmi]] formülüne göre $\frac13 n^2 \cdot n = \frac{n^3}{3}$ olur. Yani $n$ katlı bir top yığınında yaklaşık olarak, içi dolu piramitteki birim küp sayısı kadar top vardır.
 
 ::: proposition prop:sqc-bounds (Toplam iki piramit arasında kalır)
-Her $n \ge 1$ doğal sayısı için şu eşitsizlik vardır:
+Her $n \ge 1$ doğal sayısı için şu eşitsizlik geçerlidir:
 $$ \frac{n^3}{3} < P_n < \frac{(n + 1)^3}{3}. $$
 :::
 
 ::: proof
-@thm:sqc-squares gereğince $P_n - \frac{n^3}{3} = \frac{n^2}{2} + \frac{n}{6} > 0$ olur. Ayrıca $\frac{(n + 1)^3}{3} = \frac{n^3}{3} + n^2 + n + \frac13$ olduğundan şu eşitsizlik vardır:
+@thm:sqc-squares gereğince $P_n - \frac{n^3}{3} = \frac{n^2}{2} + \frac{n}{6} > 0$ olur. Ayrıca $\frac{(n + 1)^3}{3} = \frac{n^3}{3} + n^2 + n + \frac13$ olduğundan şu eşitsizlik geçerlidir:
 $$ \frac{(n + 1)^3}{3} - P_n = \frac{n^2}{2} + \frac{5n}{6} + \frac13 > 0. $$
 :::
 
@@ -66,7 +66,7 @@ $$ \frac{(n + 1)^3}{3} - P_n = \frac{n^2}{2} + \frac{5n}{6} + \frac13 > 0. $$
 Yükseklikleri $1, 4, 9, 16, 25, 36$ olan sütunlar ve $y = x^2$ eğrisi. (a) resminde sütunlar 0'dan 6'ya kadar olan aralıkların üzerinde durur ve eğrinin üstüne taşar. (b) resminde 1'den 7'ye kadar olan aralıkların üzerinde durur ve eğrinin altında kalır.
 :::
 
-Arşimet, doğru parçalarıyla yazılmış kareler toplamı formülünü spirallerin alanlarını ve cisimlerin hacimlerini bulmak için kullandı [@heath1897, s. 107 ile 109 arası ve 162]. Onun sınırları da @prop:sqc-bounds önermesindeki türdendi.
+Arşimet, doğru parçalarıyla yazılmış kareler toplamı formülünü spirallerin alanlarını ve cisimlerin hacimlerini bulmak için kullandı [@heath1897, s. 107-109 ve 162]. Onun sınırları da @prop:sqc-bounds önermesindeki türdendi.
 
 ::: check chk:sqc-telescoping
 1. $(k + 1)^3 - k^3 = 3k^2 + 3k + 1$ eşitliğini $k = 5$ için kontrol edin.

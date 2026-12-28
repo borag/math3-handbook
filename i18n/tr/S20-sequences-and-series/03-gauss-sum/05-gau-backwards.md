@@ -15,13 +15,13 @@ $1 + 2 + 3 + \dots$ toplamının en az 1000 olması için kaç terim toplamamız
 
 $\frac{n(n + 1)}{2} \ge 1000$ olmalıdır, yani $n^2 + n - 2000 \ge 0$. $n^2 + n - 2000 = 0$ denkleminin pozitif kökü şudur:
 $$ n = \frac{-1 + \sqrt{1 + 8000}}{2} = \frac{-1 + \sqrt{8001}}{2} \approx 44.2, $$
-Bu kökü [[quadratic-formula]] verir. Toplamlar $n$ ile birlikte büyür, bu yüzden kökten sonraki ilk doğal sayı cevaptır: $n = 45$. Kontrol edin: $T_{44} = 990$ çok küçüktür, $T_{45} = 1035$ yeterince büyüktür.
+bu kökü [[quadratic-formula]] verir. Toplamlar $n$ ile birlikte büyür, bu yüzden kökten sonraki ilk doğal sayı cevaptır: $n = 45$. Kontrol edin: $T_{44} = 990$ çok küçüktür, $T_{45} = 1035$ yeterince büyüktür.
 :::
 
 ::: example ex:gau-exact (Değeri bilinen bir toplam)
 $3 + 7 + 11 + \dots$ toplamının 820 olması için kaç terim gerekir?
 
-Burada $a_1 = 3$ ve $d = 4$ olduğundan @thm:gau-sum gereğince şu eşitlik vardır:
+Burada $a_1 = 3$ ve $d = 4$ olduğundan @thm:gau-sum gereğince şu eşitlik geçerlidir:
 $$ S_n = \frac{n\left(6 + 4(n - 1)\right)}{2} = n(2n + 1). $$
 $2n^2 + n - 820 = 0$ denklemini çözeriz. Diskriminant $1 + 8 \cdot 820 = 6561 = 81^2$ olur, yani $n = \frac{-1 \pm 81}{4}$, bu da 20 ya da $-20.5$ eder. Terim sayısı en az 1 olan bir doğal sayıdır, bu yüzden $n = 20$. Kontrol edin: $a_{20} = 3 + 19 \cdot 4 = 79$ ve $\frac{20(3 + 79)}{2} = 820$.
 :::
@@ -33,13 +33,13 @@ Denklemin bir kökü, ancak $n \ge 1$ olan bir doğal sayıysa ve terimler anlam
 ::: example ex:gau-logs (Bir kütük yığını)
 Kenji 200 kütüğü bir yığın hâlinde üst üste dizer. @fig:gau-logs içindeki gibi, en alt sırada 20 kütük vardır ve her sıra altındaki sıradan bir kütük azdır. Kaç sıra vardır?
 
-Sıralar $a_1 = 20$ ve $d = -1$ olan bir aritmetik dizi oluşturur, bu yüzden şu eşitlik vardır:
+Sıralar $a_1 = 20$ ve $d = -1$ olan bir aritmetik dizi oluşturur, bu yüzden şu eşitlik geçerlidir:
 $$ S_n = \frac{n\left(40 - (n - 1)\right)}{2} = \frac{n(41 - n)}{2}. $$
 $S_n = 200$ eşitliğinden $n^2 - 41n + 400 = 0$ bulunur, yani $(n - 16)(n - 25) = 0$. İki kök de doğal sayıdır. Ama 25 sıralı bir yığının en üst sırasında $20 - 24 = -4$ kütük gerekir, bu mümkün değildir. Demek ki yığında 16 sıra vardır ve en üst sırada $20 - 15 = 5$ kütük bulunur.
 :::
 
 ::: figure fig:gau-logs {fig=s20-gau-logs width=0.7}
-Aynı türden daha küçük bir yığın: en alt sırada 8 kütük ve yukarıdaki her sırada bir kütük az. 4 sırası $8 + 7 + 6 + 5 = \frac{4(8 + 5)}{2} = 26$ kütük taşır.
+Aynı türden daha küçük bir yığın: en alt sırada 8 kütük ve yukarıdaki her sırada bir kütük az. 4 sırasında $8 + 7 + 6 + 5 = \frac{4(8 + 5)}{2} = 26$ kütük vardır.
 :::
 
 ## El sıkışmalar

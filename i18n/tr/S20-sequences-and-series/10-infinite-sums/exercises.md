@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:inf-first-sums {level=1}
-Her serinin $S_1, S_2, S_3, S_4$ kısmi toplamlarını yazın. Hangilerinin bir sayının yakınında yerleşiyor gibi göründüğünü söyleyin. (a) $\frac1{10} + \frac1{100} + \frac1{1000} + \dots$ (b) $1 + 2 + 3 + 4 + \dots$ (c) $1 - 2 + 3 - 4 + \dots$
+Her serinin $S_1, S_2, S_3, S_4$ kısmi toplamlarını yazın. Hangilerinin bir sayıya yaklaşıyor gibi göründüğünü söyleyin. (a) $\frac1{10} + \frac1{100} + \frac1{1000} + \dots$ (b) $1 + 2 + 3 + 4 + \dots$ (c) $1 - 2 + 3 - 4 + \dots$
 :::
 
 ::: exercise exr:inf-tolerance {level=1}

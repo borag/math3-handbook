@@ -1,36 +1,36 @@
 ---
-title: "Her terim, komşularının aritmetik ortalamasıdır"
+title: "İkinciden başlayarak her terim, komşularının aritmetik ortalamasıdır"
 source: content/S20-sequences-and-series/02-arithmetic-sequences/04-ari-middle.md
 source_hash: "4a8919dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir aritmetik dizinin $11, 15, 19$ gibi yan yana üç terimini alın. Ortadaki terim, diğer ikisinin tam ortasındadır: $15 = \frac{11 + 19}{2}$. Bu, her aritmetik dizide doğrudur ve bize ikinci bir test verir.
+Bir aritmetik dizinin $11, 15, 19$ gibi ardışık üç terimini alın. Ortadaki terim, diğer ikisinin tam ortasındadır: $15 = \frac{11 + 19}{2}$. Bu, her aritmetik dizide doğrudur ve bize ikinci bir ölçüt verir.
 
 ## Ortadaki terim
 
 ::: proposition prop:ari-mean (Ortadaki terim)
-$a, b, c$ sayıları, ancak ve ancak şu eşitlik sağlanıyorsa bu sırayla bir aritmetik dizinin yan yana üç terimidir:
+$a, b, c$ sayıları, ancak ve ancak şu eşitlik sağlanıyorsa bu sırayla bir aritmetik dizinin ardışık üç terimidir:
 $$ b = \frac{a + c}{2}. $$
 :::
 
 ::: proof
-$a, b, c$ sayıları, ancak ve ancak iki adım eşit olduğunda, yani $b - a = c - b$ olduğunda bir aritmetik dizinin yan yana terimleridir. Her iki tarafa $a + b$ ekleyin: bu, $2b = a + c$ demektir, yani $b = \frac{a + c}{2}$ demektir.
+$a, b, c$ sayıları, ancak ve ancak iki adım eşit olduğunda, yani $b - a = c - b$ olduğunda bir aritmetik dizinin ardışık terimleridir. Her iki tarafa $a + b$ ekleyin: bu, $2b = a + c$ demektir, yani $b = \frac{a + c}{2}$ demektir.
 :::
 
 Demek ki ortadaki terim, iki komşusunun [[mean|ortalamasıdır]]. İki sayının ortalamasına aritmetik ortalama da denir ve bu ad, dizinin adına uyar. Sayı doğrusunda $b$, @fig:ari-mean (a) içindeki gibi $a$ ile $c$'nin orta noktasıdır.
 
 ::: figure fig:ari-mean {fig=s20-ari-mean width=1}
-(a) Bir sayı doğrusunda yan yana üç terim $a, b, c$: $b$ orta noktadır ve her iki yanında $d$ kadar bir adım vardır. (b) $2, 3.5, 5, 6.5, 8, 9.5$ terimlerinin iki uçtan başlayarak ikişerli eşleştirilmesi. Her çift üst üste konunca aynı 11.5 yüksekliğini verir.
+(a) Bir sayı doğrusunda ardışık üç terim $a, b, c$: $b$ orta noktadır ve her iki yanında $d$ kadar bir adım vardır. (b) $2, 3.5, 5, 6.5, 8, 9.5$ terimlerinin iki uçtan başlayarak ikişerli eşleştirilmesi. Her çift üst üste konunca aynı 11.5 yüksekliğini verir.
 :::
 
-@prop:ari-mean ile bütün bir dizi için bir test elde ederiz: bir dizi, ancak ve ancak ikinci terimden başlayarak her terim iki komşusunun ortalaması ise aritmetiktir. Gerçekten de $a_n = \frac{a_{n-1} + a_{n+1}}{2}$ eşitliği $a_n - a_{n-1} = a_{n+1} - a_n$ demektir, yani bütün farklar eşittir.
+@prop:ari-mean ile bütün bir dizi için bir ölçüt elde ederiz: bir dizi, ancak ve ancak ikinci terimden başlayarak her terim iki komşusunun ortalaması ise aritmetiktir. Gerçekten de $a_n = \frac{a_{n-1} + a_{n+1}}{2}$ eşitliği $a_n - a_{n-1} = a_{n+1} - a_n$ demektir, yani bütün farklar eşittir.
 
 ::: example ex:ari-three-numbers (Üç sayı)
 Üç sayı bir aritmetik dizi oluşturuyor. Toplamları 27, çarpımları 585. Bu sayıları bulun.
 
-Ortadaki sayıya $a$, adıma $d$ deyin. O zaman sayılar $a - d, a, a + d$ olur. Bu seçim toplamı kolaylaştırır: $(a - d) + a + (a + d) = 3a = 27$, yani $a = 9$. Çarpım $(9 - d) \cdot 9 \cdot (9 + d) = 9(81 - d^2) = 585$ olur. Buradan $81 - d^2 = 65$, $d^2 = 16$ ve $d = 4$ ya da $d = -4$ bulunur. İkisi de $5, 9, 13$ sayılarını verir, yalnızca sıraları farklıdır.
+Ortadaki sayıya $a$, ortak farka $d$ deyin. O zaman sayılar $a - d, a, a + d$ olur. Bu seçim toplamı kolaylaştırır: $(a - d) + a + (a + d) = 3a = 27$, yani $a = 9$. Çarpım $(9 - d) \cdot 9 \cdot (9 + d) = 9(81 - d^2) = 585$ olur. Buradan $81 - d^2 = 65$, $d^2 = 16$ ve $d = 4$ ya da $d = -4$ bulunur. İkisi de $5, 9, 13$ sayılarını verir, yalnızca sıraları farklıdır.
 :::
 
 ## İki uçtan eşleştirilen terimler
@@ -42,12 +42,12 @@ Bir aritmetik dizide $m + n = k + l$ ise $a_m + a_n = a_k + a_l$ olur. Özel ola
 :::
 
 ::: proof
-@prop:ari-nth gereğince şu eşitlik vardır:
+@prop:ari-nth gereğince şu eşitlik geçerlidir:
 $$ a_m + a_n = 2a_1 + (m - 1)d + (n - 1)d = 2a_1 + (m + n - 2)d. $$
 Sağ taraf yalnızca $m + n$ değerine bağlıdır. Bu yüzden $k + l = m + n$ olduğunda $a_k + a_l = 2a_1 + (k + l - 2)d$ aynı sayıdır. İkinci iddia için $n - j$ ve $n + j$ indislerinin toplamının $n + n$ olduğuna dikkat edin.
 :::
 
-$a_1, a_2, \dots, a_N$ listesinde $a_1 + a_N$, $a_2 + a_{N-1}$, $a_3 + a_{N-2}$ gibi bütün çiftlerin toplamı aynıdır, çünkü indislerinin toplamı $N + 1$ eder. Bölüm 3 bu olguyu, bütün bir listeyi hızlıca toplamanın bir yoluna çevirir.
+$a_1, a_2, \dots, a_N$ listesinde $a_1 + a_N$, $a_2 + a_{N-1}$, $a_3 + a_{N-2}$ gibi bütün çiftlerin toplamı aynıdır, çünkü indislerinin toplamı $N + 1$ eder. Bölüm 3 bu özelliği, bütün bir listeyi hızlıca toplamak için kullanır.
 
 ## Aradaki sayılar
 
@@ -67,7 +67,7 @@ Bir kattan 315 cm daha yüksekteki öbür kata çıkan, 18 eşit basamaklı bir 
 
 ::: check chk:ari-middle
 1. $7, x, 21$ sayılarının bir aritmetik dizinin parçası olması için $x$'i bulun.
-2. $\frac13, \frac12, \frac23$ sayıları bir aritmetik dizinin yan yana terimleri midir?
+2. $\frac13, \frac12, \frac23$ sayıları bir aritmetik dizinin ardışık terimleri midir?
 3. Bir aritmetik dizide $a_3 + a_{15} = 50$. $a_9$ ve $a_7 + a_{11}$ değerlerini bulun.
 4. $-2$ ile 10 arasına 3 sayı koyarak bir aritmetik dizi oluşturun.
 :::

@@ -15,7 +15,7 @@ Açılış sorusundaki top. 2 m yükseklikten düşer, sonra 1.5 m, 1.125 m, 0.8
 Yükseklikler $2, 1.5, 1.125, 0.84375, \dots$ metredir. Farkları eşit değildir, bu yüzden bir aritmetik dizi oluşturmazlar. Ama her yükseklik, kendinden öncekinin aynı $\frac34$ sayısıyla çarpımıdır. 10 sıçramadan sonra top $2 \cdot \left(\frac34\right)^{10} \approx 0.113$ m yüksekliğe çıkar. Bu bölümde her teriminin, kendinden önceki terimin aynı çarpanla çarpımı olduğu dizileri inceleyeceğiz. Bu diziler sıçramaları, kâğıt boyutlarını, müzik notalarını ve birikimleri anlatır.
 
 ::: note {for=teachers}
-S18, pozitif değerlerle sabit bir çarpanla büyümeyi tanıttı. Bu bölüm fikri bir diziye dönüştürür: ilk terim herhangi bir sayı, oran da 0 dışındaki herhangi bir sayı olabilir. Ana araçlar $a_n = a_1 r^{n-1}$ formülü, bir düzeyi aşan ilk terim için logaritmalar ve $r^n$'nin büyüklüğü için Bernoulli eşitsizliğidir. $|r| < 1$ için $r^n$'nin 0'a yaklaşması, Bölüm 10 ve 11'de yeniden karşımıza çıkar. Geometrik dizilerin toplamları Bölüm 5'i bekler.
+S18, pozitif değerlerle sabit bir çarpanla büyümeyi tanıttı. Bu bölüm fikri bir diziye dönüştürür: ilk terim herhangi bir sayı, oran da 0 dışındaki herhangi bir sayı olabilir. Ana araçlar $a_n = a_1 r^{n-1}$ formülü, bir düzeyi aşan ilk terim için logaritmalar ve $r^n$'nin mutlak değeri için Bernoulli eşitsizliğidir. $|r| < 1$ için $r^n$'nin 0'a yaklaşması, Bölüm 10 ve 11'de yeniden karşımıza çıkar. Geometrik dizilerin toplamları Bölüm 5'te ele alınır.
 :::
 
 ## Hedefler
@@ -24,9 +24,9 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 1. bir dizinin geometrik olup olmadığına karar vermek ve ortak oranını bulmak;
 2. bir geometrik dizinin herhangi bir terimini ilk teriminden ve oranından, ya da iki teriminden bulmak;
-3. bir sayının dizinin terimi olup olmadığına karar vermek ve bir düzeyin üstündeki ya da altındaki ilk terimi bulmak için logaritma kullanmak;
-4. oranın her türü için terimlerin nasıl davrandığını anlatmak: pozitif ya da negatif, büyüklükçe 1'den büyük ya da küçük;
-5. her terimin karesinin komşularının çarpımına eşit olduğunu kullanmak ve iki sayı arasına geometrik ortalamalar yerleştirmek;
+3. bir sayının dizinin terimi olup olmadığına karar vermek ve bir düzeyi aşan ya da bir düzeyin altına düşen ilk terimi bulmak için logaritma kullanmak;
+4. oranın her türü için terimlerin nasıl davrandığını anlatmak: pozitif ya da negatif, mutlak değeri 1'den büyük ya da küçük;
+5. ikinciden başlayarak her terimin karesinin, komşularının çarpımına eşit olduğunu kullanmak ve iki sayı arasına geometrik ortalamalar yerleştirmek;
 6. kâğıt boyutlarını, müzik gamlarını, sıçramaları ve bileşik faizi geometrik dizilerle modellemek.
 
 ## Başlamadan önce

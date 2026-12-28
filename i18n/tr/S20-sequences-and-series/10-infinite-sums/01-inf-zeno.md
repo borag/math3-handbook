@@ -22,7 +22,7 @@ $$ S_n = \frac12 + \frac14 + \dots + \frac1{2^n} = 1 - \frac1{2^n}. $$
 | $S_n$ | $0.5$ | $0.75$ | $0.875$ | $0.9375$ | $0.99902\dots$ | $0.99999904\dots$ |
 | fark $1 - S_n$ | $\frac12$ | $\frac14$ | $\frac18$ | $\frac1{16}$ | $\frac{1}{1024}$ | $\frac{1}{1\,048\,576}$ |
 
-Hiçbir $S_n$ toplamı 1'e eşit değildir, çünkü $\frac1{2^n}$ farkı asla 0 olmaz. Ama fark her adımda yarıya iner. 10 parçadan sonra binde birden küçüktür, 20 parçadan sonra milyonda birden küçüktür. $S_n$ toplamları, Bölüm 1'deki anlamıyla 1'in yakınında yerleşir: 1'in çevresindeki her şerit için, şerit ne kadar dar olursa olsun, toplamlar şeride girer ve sonra içinde kalır.
+Hiçbir $S_n$ toplamı 1'e eşit değildir, çünkü $\frac1{2^n}$ farkı asla 0 olmaz. Ama fark her adımda yarıya iner. 10 parçadan sonra binde birden küçüktür, 20 parçadan sonra milyonda birden küçüktür. $S_n$ toplamları, Bölüm 1'deki anlamıyla 1'e yaklaşır: 1'in çevresindeki her şerit için, şerit ne kadar dar olursa olsun, toplamlar şeride girer ve sonra içinde kalır.
 
 ## Aşil ve kaplumbağa
 
@@ -34,26 +34,26 @@ $$ 1 + 0.1 + 0.01 + 0.001 + \dots $$
 ::: example ex:inf-achilles (Kovalamacanın süresi)
 İlk $n$ aşama, $a = 1$ ve $r = \frac1{10}$ olan bir geometrik seri oluşturur. @thm:gsm-sum gereğince bu aşamalar şu kadar sürer:
 $$ S_n = 1 \cdot \frac{1 - 0.1^n}{1 - 0.1} = \frac{10}{9}\left(1 - \frac1{10^n}\right) \text{ s}. $$
-Yani $S_1 = 1$, $S_2 = 1.1$, $S_3 = 1.11$ ve $S_4 = 1.111$. $\frac{10}{9} - S_n = \frac{10}{9 \cdot 10^n}$ farkı her aşamada 10'a bölünür, bu yüzden toplamlar $\frac{10}{9}$ s'nin yakınında yerleşir.
+Yani $S_1 = 1$, $S_2 = 1.1$, $S_3 = 1.11$ ve $S_4 = 1.111$. $\frac{10}{9} - S_n = \frac{10}{9 \cdot 10^n}$ farkı her aşamada 10'a bölünür, bu yüzden toplamlar $\frac{10}{9}$ s'ye yaklaşır.
 
 Cebir aynı süreyi tek satırda verir. $t$ saniye sonra Aşil $10t$ m'de, kaplumbağa $10 + t$ m'dedir. $10t = 10 + t$ olduğunda karşılaşırlar. Yani $t = \frac{10}{9}$ s $\approx 1.11$ s anında, $\frac{100}{9}$ m $\approx 11.1$ m noktasında karşılaşırlar (@fig:inf-achilles).
 :::
 
 ::: figure fig:inf-achilles {fig=s20-inf-achilles width=0.65}
-Aşil'in (dik doğru) ve kaplumbağanın (yatık doğru) zamana göre konumları. Noktalar, ilk aşamaların bittiği $1$, $1.1$ ve $1.11$ s anlarını işaretler. Noktalar, $t = \frac{10}{9}$ s'deki buluşma noktasına doğru yığılır.
+Aşil'in (eğimi büyük olan doğru) ve kaplumbağanın (eğimi küçük olan doğru) zamana göre konumları. Noktalar, ilk aşamaların bittiği $1$, $1.1$ ve $1.11$ s anlarını işaretler. Noktalar, $t = \frac{10}{9}$ s'deki buluşma noktasına doğru yığılır.
 :::
 
 @fig:inf-achilles içindeki resim, Zenon'un savının Aşil'i neden durdurmadığını gösterir. Sonsuz sayıdaki aşamanın hepsi $\frac{10}{9}$ s anından önce gerçekleşir.
 
 ## Sonsuz bir toplam ne demektir?
 
-Şimdi iki sonsuz toplamla karşılaştık: $\frac12 + \frac14 + \dots$ ve $1 + 0.1 + 0.01 + \dots$. Bütün terimleri toplayamayız, çünkü son terim yoktur. Ama her $n$ için ilk $n$ terimi toplayabilir ve bu sonlu toplamların listesine bakabiliriz. Her iki örnekte de liste tek bir sayının yakınında yerleşir ve bu sayı, koşunun uzunluğu ya da kovalamacanın süresidir.
+Şimdi iki sonsuz toplamla karşılaştık: $\frac12 + \frac14 + \dots$ ve $1 + 0.1 + 0.01 + \dots$. Bütün terimleri toplayamayız, çünkü son terim yoktur. Ama her $n$ için ilk $n$ terimi toplayabilir ve bu sonlu toplamların listesine bakabiliriz. Her iki örnekte de listedeki sayılar tek bir sayıya istenildiği kadar yaklaşır ve bu sayı, koşunun uzunluğu ya da kovalamacanın süresidir.
 
-Her sonsuz toplam böyle davranmaz. $1 + 1 + 1 + \dots$ toplamı her sayıyı aşacak kadar büyür. $1 - 1 + 1 - 1 + \dots$ toplamı $1, 0, 1, 0, \dots$ sonlu toplamlarını verir ve bunlar hiçbir zaman yerleşmez. Sonraki kısım, “sonlu toplamlar bir sayının yakınında yerleşir” fikrini bir tanıma çevirir; sonraki kısımlar da yerleşmediği durumları inceler.
+Her sonsuz toplam böyle davranmaz. $1 + 1 + 1 + \dots$ toplamı her sayıyı aşacak kadar büyür. $1 - 1 + 1 - 1 + \dots$ toplamı $1, 0, 1, 0, \dots$ sonlu toplamlarını verir ve bunlar hiçbir sayıya yaklaşmaz. Sonraki kısım, “sonlu toplamlar bir sayıya yaklaşır” fikrini bir tanıma çevirir; sonraki kısımlar da hiçbir sayıya yaklaşmadıkları durumları inceler.
 
 ::: check chk:inf-zeno
 1. $\frac12 + \frac14 + \frac18 + \dots$ toplamı için ilk beş toplamı, yani $S_1, \dots, S_5$ toplamlarını kesir olarak yazın.
 2. $1 - S_n$ farkı hangi $n$'den başlayarak $0.0001$'den küçük olur?
 3. Bir kaplumbağa, $10$ m/s hızla koşan Minh'in $20$ m önünde başlıyor. Kaplumbağa $1$ m/s hızla ilerliyor. Kovalamacanın ilk üç aşamasının sürelerini yazın ve Minh'in kaplumbağayı yakaladığı anı bulun.
-4. $2 - 2 + 2 - 2 + \dots$ toplamının ilk altı sonlu toplamını yazın. Bunlar tek bir sayının yakınında yerleşiyor mu?
+4. $2 - 2 + 2 - 2 + \dots$ toplamının ilk altı sonlu toplamını yazın. Bunlar tek bir sayıya yaklaşıyor mu?
 :::

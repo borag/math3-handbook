@@ -23,9 +23,9 @@ Tom'un 7 posta pulu var ve her ay 5 pul daha alıyor. Pullarının dizisinin ilk
 :::
 
 ::: exercise exr:npt-is-term {level=1}
-(a) 150, $a_n = 4n + 2$ dizisinin bir terimi midir? 152 bir terim midir?
+(a) 150 sayısı, $a_n = 4n + 2$ dizisinin bir terimi midir? 152 bir terim midir?
 
-(b) 72, $b_n = n^2 - n$ dizisinin bir terimi midir? 80 bir terim midir?
+(b) 72 sayısı, $b_n = n^2 - n$ dizisinin bir terimi midir? 80 bir terim midir?
 :::
 
 ::: exercise exr:npt-table {level=1}
@@ -69,7 +69,7 @@ Yuvarlak bir krepin üzerinden geçen düz kesimler, 1, 2, 3 ve 4 kesim için en
 :::
 
 ::: exercise exr:npt-big-term {level=2}
-990, $a_n = n^2 - 3n$ dizisinin bir terimi midir? 1000 bir terim midir? Bulduğunuz her terimin konumunu verin.
+990 sayısı, $a_n = n^2 - 3n$ dizisinin bir terimi midir? 1000 bir terim midir? Bulduğunuz her terimin konumunu verin.
 :::
 
 ::: exercise exr:npt-towards-two {level=2}
@@ -83,7 +83,7 @@ $a_n = \frac{2n + 1}{n + 3}$ olsun.
 :::
 
 ::: exercise exr:npt-ratios {level=2}
-Oran testini kullanın. Her dizi hangi konumdan itibaren azalır?
+Oran ölçütünü kullanın. Her dizi hangi konumdan itibaren azalır?
 
 (a) $\frac{n}{3^n}$ (b) $\frac{2^n}{n!}$, burada $n! = 1 \cdot 2 \cdots n$
 :::
@@ -106,6 +106,6 @@ $(a_n)$ dizisinin farkları sabit olsun ve $S_n = a_1 + a_2 + \dots + a_n$ ilk $
 
 ## Konuşalım
 
-1. Bir bilmece $2, 4, 6, \dots$ dizisinin sonraki terimini soruyor. Bir arkadaşınız 10 diyor ve uyan bir kural veriyor. Arkadaşınız yanlış mı? Böyle bir bilmeceye verilen cevabı iyi yapan nedir?
+1. Bir bulmaca $2, 4, 6, \dots$ dizisinin sonraki terimini soruyor. Bir arkadaşınız 10 diyor ve uyan bir kural veriyor. Arkadaşınız yanlış mı? Böyle bir bulmacaya verilen cevabı iyi yapan nedir?
 2. $1, 2, 4, 8, 16, 31$ terimlerini oeis.org adresindeki Tam Sayı Dizileri Çevrimiçi Ansiklopedisi'nde arayın. Hangi problemler bu diziye götürür?
 3. Proje. Karolardan ya da noktalardan kendi örüntünüzü yapın. İlk beş şekli sayın, farklarla bir formül bulun ve formülü, bu bölümdeki karolar için satranç tahtası renklerinin yaptığı gibi, bir resimle ispatlayın.

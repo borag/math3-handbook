@@ -39,7 +39,7 @@ $2^{32} + 1 = 4\,294\,967\,297$ sayısı 641'e bölünebilir.
 :::
 
 ::: proof
-641 sayısının iki biçimi vardır: $641 = 5 \cdot 2^7 + 1 = 640 + 1$ ve $641 = 5^4 + 2^4$. İkinci biçimden $2^4 = 641 - 5^4$ olur. Böylece şu eşitlik vardır:
+641 sayısının iki biçimi vardır: $641 = 5 \cdot 2^7 + 1 = 640 + 1$ ve $641 = 5^4 + 2^4$. İkinci biçimden $2^4 = 641 - 5^4$ olur. Böylece şu eşitlik geçerlidir:
 $$ 2^{32} = 2^4 \cdot 2^{28} = 641 \cdot 2^{28} - 5^4 \cdot 2^{28} = 641 \cdot 2^{28} - (5 \cdot 2^7)^4 = 641 \cdot 2^{28} - 640^4. $$
 O hâlde $2^{32} + 1 = 641 \cdot 2^{28} - (640^4 - 1)$ olur. İki kare farkı özdeşliğine göre $640^4 - 1 = (640^2 - 1)(640^2 + 1) = 639 \cdot 641 \cdot (640^2 + 1)$ eder. Her iki parça da 641'in katıdır, bu yüzden farkları olan $2^{32} + 1$ de 641'in katıdır.
 :::
@@ -52,7 +52,7 @@ Diğer çarpan $6\,700\,417$'dir ve $641 \cdot 6\,700\,417 = 4\,294\,967\,297$ e
 $$ 1 = 1^2,\quad 1 + 3 = 2^2,\quad 1 + 3 + 5 = 3^2,\quad 1 + 3 + 5 + 7 = 4^2. $$
 Bölüm 3, ilk $n$ tek sayının toplamının $n^2$ olduğunu (@prop:gau-odd) bir resimle ve aritmetik serinin formülüyle ispatladı. Bir milyon satırlık bir tablo bunu ispatlamazdı. Bölüm 1'deki @fig:npt-circles içindeki daireler altıncı satırda, Fermat sayıları altıncıda, Euler'in asal sayıları kırk birinci satırda bozulur. Hiçbir tablo bize bir sonraki satırın da uyduğunu söylemez.
 
-Bir ispat, bütün doğal sayılarla sonlu sayıda adımda ilgilenmelidir. Bir sonraki kısım, “her $n$ doğal sayısı için” biçimindeki birçok ifade için bir yöntem verir.
+Bir ispat, bütün doğal sayılarla sonlu sayıda adımda ilgilenmelidir. Bir sonraki kısım, “her $n$ doğal sayısı için” biçimindeki birçok önerme için bir yöntem verir.
 
 ::: check chk:dmn-patterns
 1. $p(n) = n^2 + n + 41$ ifadesini $n = 10$ ve $n = 11$ için hesaplayın.

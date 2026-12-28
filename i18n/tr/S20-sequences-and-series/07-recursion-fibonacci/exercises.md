@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:rcs-first-terms {level=1}
-Her dizinin ilk beş terimini yazın. (a) $a_1 = 3$ ve $a_{n+1} = 2a_n - 1$. (b) $a_1 = 1$ ve $a_{n+1} = a_n + 2n$. (c) $a_1 = 1$ ve $a_{n+1} = \frac{1}{1 + a_n}$. (c) şıkkındaki kesirlerde ne görüyorsunuz?
+Her dizinin ilk beş terimini yazın. (a) $a_1 = 3$ ve $a_{n+1} = 2a_n - 1$. (b) $a_1 = 1$ ve $a_{n+1} = a_n + 2n$. (c) $a_1 = 1$ ve $a_{n+1} = \frac{1}{1 + a_n}$. (c) maddesindeki kesirlerde ne görüyorsunuz?
 :::
 
 ::: exercise exr:rcs-to-rule {level=1}
@@ -71,7 +71,7 @@ $d_n = F_{n+1} - \phi F_n$ olsun. $\phi + \psi = 1$ ve $\phi\psi = -1$ eşitlikl
 :::
 
 ::: exercise exr:rcs-gcd {level=3}
-Yan yana iki Fibonacci sayısı $F_n$ ile $F_{n+1}$ için 1'den büyük bir ortak bölen olmadığını gösterin.
+Ardışık iki Fibonacci sayısı $F_n$ ile $F_{n+1}$ için 1'den büyük bir ortak bölen olmadığını gösterin.
 :::
 
 ::: exercise exr:rcs-pell {level=3}
@@ -81,5 +81,5 @@ Uzunluğu $n$ olan bir şerit domino ve karelerle döşeniyor ve her kare kırm�
 ## Konuşalım
 
 1. İndirgeme bağıntısı ile açık formül aynı diziyi verebilir. Bağıntı ne zaman, formül ne zaman daha kolaydır? Bir hesap tablosunu ve bir hesap makinesini düşünün.
-2. İnsanlar altın oranın çiçeklerde, deniz kabuklarında ve ünlü yapılarda bulunduğunu sık sık söyler. Böyle bir iddiayı bir cetvelle ve sayılarla nasıl test ederdiniz? Neyi kanıt sayardınız?
+2. İnsanlar altın oranın çiçeklerde, deniz kabuklarında ve ünlü yapılarda bulunduğunu sık sık söyler. Böyle bir iddiayı bir cetvelle ve sayılarla nasıl sınardınız? Neyi kanıt sayardınız?
 3. Fibonacci sayıları, Leonardo'dan çok önce Hindistan'da biliniyordu (notlara bakın). Sizce bu sayılar neden onun adını taşıyor?

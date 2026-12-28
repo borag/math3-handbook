@@ -11,7 +11,7 @@ reviewed_by: ""
 ## $x^n - 1$ ifadesini çarpanlarına ayırmak
 
 ::: proposition prop:gsm-factor ($x^n - 1$ ifadesinin çarpanları)
-Her $x$ sayısı ve her $n \ge 1$ doğal sayısı için şu eşitlik vardır:
+Her $x$ sayısı ve her $n \ge 1$ doğal sayısı için şu eşitlik geçerlidir:
 $$ x^n - 1 = (x - 1)\left(x^{n-1} + x^{n-2} + \dots + x + 1\right). $$
 :::
 
@@ -22,7 +22,7 @@ Sağ tarafı çarpın. $x$ çarpanı parantezi $x^n + x^{n-1} + \dots + x$ yapar
 $n = 2$ için bu, S15'teki [[difference-of-squares]] ifadesidir: $x^2 - 1 = (x - 1)(x + 1)$. $n = 3$ için $x^3 - 1 = (x - 1)(x^2 + x + 1)$ olur. İspat, @thm:gsm-sum ispatının aynısıdır ama bölme yapmaz, bu yüzden $x = 1$ için de geçerlidir.
 
 ::: proposition prop:gsm-difference ($x^n - y^n$ ifadesinin çarpanları)
-Her $x$ ve $y$ sayısı ve her $n \ge 1$ doğal sayısı için şu eşitlik vardır:
+Her $x$ ve $y$ sayısı ve her $n \ge 1$ doğal sayısı için şu eşitlik geçerlidir:
 $$ x^n - y^n = (x - y)\left(x^{n-1} + x^{n-2}y + \dots + xy^{n-2} + y^{n-1}\right). $$
 Parantezin her teriminde iki üssün toplamı $n - 1$'dir.
 :::
@@ -58,7 +58,7 @@ $k \ge 2$ olduğundan ilk çarpan en az 3'tür. $m \ge 2$ olduğundan ikinci ça
 ::: example ex:gsm-negative (Değişen işaretler)
 (a) $1 - 3 + 9 - 27 + 81$ toplamını bulun. Burada $a = 1$, $r = -3$ ve $n = 5$ olur:
 $$ S_5 = \frac{1 - (-3)^5}{1 - (-3)} = \frac{1 + 243}{4} = 61. $$
-(b) $n$ terimli $1 - \frac12 + \frac14 - \frac18 + \dots$ toplamını bulun. Burada $r = -\frac12$ olduğundan şu eşitlik vardır:
+(b) $n$ terimli $1 - \frac12 + \frac14 - \frac18 + \dots$ toplamını bulun. Burada $r = -\frac12$ olduğundan şu eşitlik geçerlidir:
 $$ S_n = \frac{1 - \left(-\frac12\right)^n}{1 + \frac12} = \frac23\left(1 - \left(-\frac12\right)^n\right). $$
 :::
 

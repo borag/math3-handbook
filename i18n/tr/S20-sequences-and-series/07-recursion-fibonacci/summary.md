@@ -14,6 +14,6 @@ reviewed_by: ""
 6. Pisalı Leonardo, tavşan problemini 1202 tarihli Liber Abaci'de sordu. Hintli bilginler aynı sayıları daha önce, kısa ve uzun hecelerin ritimleri olarak saymıştı.
 7. $n$ basamaklı bir merdiveni 1 ve 2 basamaklık adımlarla çıkmanın ya da $n$ uzunluğundaki bir şeridi karelerle ve dominolarla döşemenin yollarının sayısı $F_{n+1}$'dir. Böyle bir sayıyı bulmak için ilk adıma ya da ilk parçaya bakın.
 8. Teleskopik toplamlar $F_1 + \dots + F_n = F_{n+2} - 1$ ve $F_1^2 + \dots + F_n^2 = F_n F_{n+1}$ sonuçlarını verir. Her üçüncü Fibonacci sayısı çifttir.
-9. Cassini özdeşliği $F_{n+1}F_{n-1} - F_n^2 = (-1)^n$, 64'lük karenin ve 65'lik dikdörtgenin bilmecesini açıklar. Bölüm 8 bunu ispatlar.
-10. $F_{n+1} / F_n$ oranları, $x^2 = x + 1$ denkleminin pozitif kökü olan $\phi = \frac{1 + \sqrt5}{2} \approx 1.618$ altın oranının yakınına yerleşir. Sırayla $\phi$'nin üstünde ve altında kalırlar.
+9. Cassini özdeşliği $F_{n+1}F_{n-1} - F_n^2 = (-1)^n$, 64'lük karenin ve 65'lik dikdörtgenin bulmacasını açıklar. Bölüm 8 bunu ispatlar.
+10. $F_{n+1} / F_n$ oranları, $x^2 = x + 1$ denkleminin pozitif kökü olan $\phi = \frac{1 + \sqrt5}{2} \approx 1.618$ altın oranına yaklaşır. Sırayla $\phi$'den büyük ve küçük olurlar.
 11. Binet formülü, $\psi = \frac{1 - \sqrt5}{2}$ olmak üzere $F_n = \frac{\phi^n - \psi^n}{\sqrt5}$'tir. Bu yüzden $F_n$, $\frac{\phi^n}{\sqrt5}$ sayısına en yakın doğal sayıdır.

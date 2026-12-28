@@ -14,23 +14,23 @@ $a_n = 3n + 5$ dizisinin $(n, a_n)$ noktaları. Noktalar $y = 3x + 5$ doğrusu �
 
 ## Noktalar bir doğru üzerindedir
 
-Son kısımdaki $a_n = dn + (a_1 - d)$ genel kuralı, $n$ cinsinden birinci dereceden bir ifadedir. Sonraki teorem, aritmetik dizilerin, kuralı birinci dereceden olan dizilerin ta kendisi olduğunu söyler.
+Önceki kısımdaki $a_n = dn + (a_1 - d)$ genel kuralı, $d \ne 0$ ise $n$ cinsinden birinci dereceden bir ifadedir. Sonraki teorem, bir dizinin ancak ve ancak kuralı doğrusal ($pn + q$ biçiminde) ise aritmetik olduğunu söyler.
 
 ::: theorem thm:ari-linear (Aritmetik diziler doğrusaldır)
-$a_1, a_2, \dots$ dizisi, ancak ve ancak şu eşitliği sağlayan $p$ ve $q$ sayıları varsa aritmetiktir:
-$$ a_n = pn + q \quad \text{şu değerler için: } n \ge 1. $$
+$a_1, a_2, \dots$ dizisi, ancak ve ancak her $n \ge 1$ için şu eşitliği sağlayan $p$ ve $q$ sayıları varsa aritmetiktir:
+$$ a_n = pn + q \quad \text{koşul: } n \ge 1. $$
 Bu durumda $p = d$ ortak farktır ve $q = a_1 - d$'dir.
 :::
 
 ::: proof
 Dizinin ortak farkı $d$ olan aritmetik bir dizi olduğunu varsayalım. @prop:ari-nth gereğince $a_n = a_1 + (n - 1)d = dn + (a_1 - d)$ olur. Yani $p = d$ ve $q = a_1 - d$ işe yarar.
 
-Şimdi her $n$ için $a_n = pn + q$ olduğunu varsayalım. O zaman her $n$ için şu eşitlik vardır:
+Şimdi her $n$ için $a_n = pn + q$ olduğunu varsayalım. O zaman her $n$ için şu eşitlik geçerlidir:
 $$ a_{n+1} - a_n = p(n + 1) + q - (pn + q) = p $$
 Demek ki dizi aritmetiktir ve ortak farkı $p$'dir. Son olarak $a_1 = p + q$ olduğundan $q = a_1 - p = a_1 - d$ bulunur.
 :::
 
-Böylece bir aritmetik dizi, S14'teki $f(x) = dx + (a_1 - d)$ [[linear-function|doğrusal fonksiyonunun]] yalnızca $x = 1, 2, 3, \dots$ doğal sayılarında kullanılmış hâlidir. Noktaları $f$ fonksiyonunun grafiği üzerinde durur. Bu grafik, [[slope-of-line|eğimi]] $d$ olan bir doğrudur. Sağa doğru 1 birimlik adım 1 birim yatay değişimdir ve düşey değişim $a_{n+1} - a_n = d$'dir.
+Böylece bir aritmetik dizi, S14'teki $f(x) = dx + (a_1 - d)$ [[linear-function|doğrusal fonksiyonunun]] yalnızca $x = 1, 2, 3, \dots$ pozitif tam sayılarında kullanılmış hâlidir. Noktaları $f$ fonksiyonunun grafiği üzerinde durur. Bu grafik, [[slope-of-line|eğimi]] $d$ olan bir doğrudur. Sağa doğru 1 birimlik adım 1 birim yatay değişimdir ve düşey değişim $a_{n+1} - a_n = d$'dir.
 
 ::: pitfall pit:ari-dots (Dizi noktalardır, doğru değil)
 Noktalardan geçen doğru diziyi görmemize yardım eder ama dizinin noktalar arasında terimi yoktur. @fig:ari-line içinde doğru $(2.5, 12.5)$ noktasından geçer, ama $a_{2.5}$ diye bir terim yoktur. $3n + 5 = 13$ gibi bir denklemi çözüp $n = \frac83$ bulduğumuzda cevap “terim yok” demektir, “$\frac83$. terim” demek değildir.
@@ -61,13 +61,13 @@ $n > 1 + \frac{M - a_1}{d}$ ise $n - 1 > \frac{M - a_1}{d}$ olur. $d > 0$ ile ç
 İki aritmetik dizi, noktalardan oluşan iki doğrudur. Eğimleri aynı değilse doğruları bir noktada kesişir. Bu nokta, yalnızca birinci koordinatı bir doğal sayı olduğunda bir konum verir.
 
 ::: example ex:ari-meet (Canan ve Minh para biriktiriyor)
-Canan'ın 200'ü var ve her hafta 15 biriktiriyor. Minh'in 90'ı var ve her hafta 35 biriktiriyor. $n$ hafta sonra Canan'ın $L_n = 200 + 15n$, Minh'in $M_n = 90 + 35n$ parası olur. Minh'in parası Canan'ınkinden ilk ne zaman fazla olur?
+Canan'ın 200 lirası var ve her hafta 15 lira biriktiriyor. Minh'in 90 lirası var ve her hafta 35 lira biriktiriyor. $n$ hafta sonra Canan'ın $C_n = 200 + 15n$, Minh'in $M_n = 90 + 35n$ lirası olur. Minh'in parası Canan'ınkinden ilk ne zaman fazla olur?
 
-Minh'in parası $90 + 35n > 200 + 15n$ olduğunda, yani $20n > 110$, yani $n > 5.5$ olduğunda fazladır. @fig:ari-meet içinde de görüldüğü gibi, ilk tam hafta $n = 6$'dır. O zaman Minh'in 300'ü, Canan'ın 290'ı olur. 5. haftadan sonra Canan'ın parası hâlâ fazladır: 275'e karşı 265.
+Minh'in parası $90 + 35n > 200 + 15n$ olduğunda, yani $20n > 110$, yani $n > 5.5$ olduğunda fazladır. @fig:ari-meet içinde de görüldüğü gibi, ilk tam hafta $n = 6$'dır. O zaman Minh'in 300 lirası, Canan'ın 290 lirası olur. 5. haftadan sonra Canan'ın parası hâlâ fazladır: 275 liraya karşı 265 lira.
 :::
 
 ::: figure fig:ari-meet {fig=s20-ari-meet width=0.72}
-Canan'ın (yavaş doğru) ve Minh'in (hızlı doğru) $n$ hafta sonraki parası. Kesikli doğrular $n = 5.5$ noktasında birbirini keser ve bu bir hafta değildir. 5. haftada Canan önde, 6. haftada Minh öndedir.
+Canan'ın (eğimi küçük olan doğru) ve Minh'in (eğimi büyük olan doğru) $n$ hafta sonraki parası. Kesikli doğrular $n = 5.5$ noktasında birbirini keser ve bu bir hafta değildir. 5. haftada Canan önde, 6. haftada Minh öndedir.
 :::
 
 ::: check chk:ari-graphs

@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:rcs-golden
-1. $\frac{233}{144} \approx 1.6181$. Bu değer $\phi \approx 1.6180$'in üstündedir: $n$ çiftken $F_{n+1} / F_n$ oranları $\phi$'nin üstünde kalır.
+1. $\frac{233}{144} \approx 1.6181$. Bu değer $\phi \approx 1.6180$'den büyüktür: $n$ çiftken $F_{n+1} / F_n$ oranları $\phi$'den büyüktür.
 2. $\left(\frac{1 + \sqrt5}{2}\right)^2 = \frac{1 + 2\sqrt5 + 5}{4} = \frac{6 + 2\sqrt5}{4} = \frac{3 + \sqrt5}{2} = 1 + \frac{1 + \sqrt5}{2}$.
 3. $\phi^3 = \phi \cdot \phi^2 = \phi^2 + \phi = 2\phi + 1$ ve $\phi^4 = 2\phi^2 + \phi = 3\phi + 2$.
 4. $\phi^{20} / \sqrt5 \approx 6765.00003$, bu yüzden $F_{20} = 6765$.
@@ -46,7 +46,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:rcs-first-terms
-(a) 3, 5, 9, 17, 33. (b) 1, 3, 7, 13, 21. (c) $1, \frac12, \frac23, \frac35, \frac58$. (c) şıkkındaki kesirler $\frac{F_n}{F_{n+1}}$ kesirleridir; yani @sec:rcs-golden kısmındaki oranların ters çevrilmişleridir.
+(a) 3, 5, 9, 17, 33. (b) 1, 3, 7, 13, 21. (c) $1, \frac12, \frac23, \frac35, \frac58$. (c) maddesindeki kesirler $\frac{F_n}{F_{n+1}}$ kesirleridir; yani @sec:rcs-golden kısmındaki oranların ters çevrilmişleridir.
 :::
 
 ::: solution exr:rcs-to-rule

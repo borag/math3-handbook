@@ -72,6 +72,6 @@ Birbirinden farklı üç asal sayının, bir geometrik dizinin ardışık üç t
 
 ## Konuşalım
 
-1. Bölüm 2 bir diziyi farklarla, bu bölüm oranlarla test eder. İki bölümün karşılıklı özelliklerinden bir tablo yapın: tanım, $n$. terim, orta terim, grafik.
+1. Bölüm 2 bir diziyi farklarla, bu bölüm oranlarla kontrol eder. İki bölümün karşılıklı özelliklerinden bir tablo yapın: tanım, $n$. terim, orta terim, grafik.
 2. Açılıştaki top modelde sonsuza kadar sıçrar ama gerçek bir top durur. Geometrik dizili bir modelin bir süre iyi çalışıp sonra başarısız olduğu başka nerede görülür?
 3. Bir dükkân “fiyatlar $\%10$ arttı, sonra $\%10$ azaldı” diyor. Fiyat başladığı yere döner mi? 1.1 ve 0.9 oranlarıyla açıklayın.

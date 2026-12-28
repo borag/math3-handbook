@@ -11,7 +11,7 @@ Bölüm 1'de bir diziyi, $a_n = n^2$ gibi bir genel terim formülüyle vermişti
 ## Bir diziyi vermenin iki yolu
 
 ::: definition def:rcs-recursive (İndirgeme bağıntısı)
-Bir $(a_n)$ dizisinin bir ya da daha fazla ilk terimini ve sonraki her terimi kendinden önceki terimlerden hesaplayan bir kuralı veren tanıma **indirgeme bağıntısı** denir. $a_n$ terimini doğrudan $n$ indisinden veren formüle ise **açık formül** denir.
+Bir $(a_n)$ dizisinin bir ya da daha fazla ilk terimini ve sonraki her terimi kendinden önceki terimlerden hesaplayan bir kuralı veren tanıma **indirgeme bağıntısı** denir. $a_n$ terimini doğrudan $n$ indisinden veren formüle ise **açık formül** denir. İndirgeme bağıntısıyla verilen diziye okul kitaplarında indirgemeli dizi de denir.
 :::
 
 $a_1 = 5$, $a_{n+1} = a_n + 3$ kuralı bir indirgeme bağıntısıdır. Terimleri 5, 8, 11, 14 diye birbiri ardından verir. Bununla $a_{100}$'ü bulmak için önce ondan önceki 99 terimi hesaplamamız gerekir. $a_n = 3n + 2$ formülü ise açıktır. Aynı diziyi verir ve $a_{100} = 302$ değerini hemen verir.
@@ -36,7 +36,7 @@ $$ M_1 = 1, \qquad M_{n+1} = 2M_n + 1. $$
 $n + 1$ disk için plan. (a) Başlangıç. (b) $M_n$ hamleden sonra üstteki $n$ disk ortadaki çubuktadır. (c) Bir hamle en büyük diski üçüncü çubuğa taşır. (d) $M_n$ hamle daha sonra $n$ disk en büyük diskin üstünde durur.
 :::
 
-Altı terimden yapılan bir tahmin ispat değildir. Ama burada tahmini, indirgeme bağıntıları hakkındaki genel bir olguyla ispatlayabiliriz.
+Altı terimden yapılan bir tahmin ispat değildir. Ama burada tahmini, indirgeme bağıntılarının genel bir özelliğiyle ispatlayabiliriz.
 
 ::: proposition prop:rcs-same-start (Aynı başlangıç ve aynı kural)
 Bir kural, $n + 1$ indisli terimi $n$ ve $n$ indisli terimden hesaplasın. $(a_n)$ ve $(b_n)$ dizilerinin ikisi de bu kurala uyuyorsa ve $a_1 = b_1$ ise her $n \ge 1$ için $a_n = b_n$ olur.
@@ -49,7 +49,7 @@ Bir $n$ indisi için $a_n = b_n$ olsun. Kural $a_{n+1}$'i $n$ ve $a_n$'den, $b_{
 Bir açık formülü ispatlamak için iki şeyi kontrol ederiz: formül doğru ilk terimi verir ve formül kurala uyar.
 
 ::: example ex:rcs-hanoi-proof (Kuleler için formül)
-$b_n = 2^n - 1$ olsun. O zaman $b_1 = 1 = M_1$ olur. Ayrıca her $n$ için şu eşitlik vardır:
+$b_n = 2^n - 1$ olsun. O zaman $b_1 = 1 = M_1$ olur. Ayrıca her $n$ için şu eşitlik geçerlidir:
 $$ 2b_n + 1 = 2(2^n - 1) + 1 = 2^{n+1} - 1 = b_{n+1}, $$
 yani $(b_n)$ dizisi $b_{n+1} = 2b_n + 1$ kuralına uyar. @prop:rcs-same-start gereğince her $n$ için $M_n = 2^n - 1$'dir. 10 diskli bulmaca $2^{10} - 1 = 1023$ hamle ister. $2^n - 1$ sayısı aynı zamanda Bölüm 5'teki $1 + 2 + 4 + \dots + 2^{n-1}$ [[geometric-sum|geometrik serisidir]].
 :::
@@ -63,8 +63,8 @@ yani $(b_n)$ dizisi $b_{n+1} = 2b_n + 1$ kuralına uyar. @prop:rcs-same-start ge
 Kulelerin kuralı, $r$ ve $c$ sabit sayılar olmak üzere $a_{n+1} = r a_n + c$ kuralının bir örneğidir. Her adımda $f(x) = rx + c$ doğrusal fonksiyonu çalışır. $r \ne 1$ için S17'deki @thm:fcomp-linear-iterate, $f$'nin yinelemelerini $p = \frac{c}{1 - r}$ [[fixed-point-of-function|sabit noktası]] çevresinde verir. Bu teorem dizilerin diliyle şunu söyler.
 
 ::: proposition prop:rcs-linear ($a_{n+1} = r a_n + c$ kuralı)
-$r \ne 1$ olsun, $p = \frac{c}{1 - r}$ olsun ve her $n \ge 1$ için $a_{n+1} = r a_n + c$ olsun. O zaman şu eşitlik vardır:
-$$ a_n = p + r^{n-1}(a_1 - p) \quad \text{şu değerler için: } n \ge 1. $$
+$r \ne 1$ olsun, $p = \frac{c}{1 - r}$ olsun ve her $n \ge 1$ için $a_{n+1} = r a_n + c$ olsun. O zaman her $n \ge 1$ için şu eşitlik geçerlidir:
+$$ a_n = p + r^{n-1}(a_1 - p) \quad \text{koşul: } n \ge 1. $$
 :::
 
 ::: proof
@@ -76,7 +76,7 @@ Yani $(b_n)$ dizisinin başlangıcı ve kuralı $(a_n)$ ile aynıdır ve @prop:r
 Kuleler için $r = 2$ ve $c = 1$ olduğundan $p = -1$ ve yine $M_n = -1 + 2^{n-1}(1 + 1) = 2^n - 1$ bulunur. S18'deki @prop:cmpd-loan önermesinde bir kredinin bakiyesi de aynı biçimde bir kurala uyar.
 
 ::: example ex:rcs-pond (Bir göletteki balıklar)
-Bir gölette 500 kg balık var. Her yıl balıkçılar balığın %20'sini alıyor, sonra yavru balıklar 300 kg ekliyor. $a_n$, $n$. yılın başındaki balık kütlesi olsun (kg cinsinden). O zaman $a_1 = 500$ ve $a_{n+1} = 0.8 a_n + 300$ olur. Burada $p = \frac{300}{0.2} = 1500$ olduğundan şu eşitlik vardır:
+Bir gölette 500 kg balık var. Her yıl balıkçılar balığın %20'sini alıyor, sonra yavru balıklar 300 kg ekliyor. $a_n$, $n$. yılın başındaki balık kütlesi olsun (kg cinsinden). O zaman $a_1 = 500$ ve $a_{n+1} = 0.8 a_n + 300$ olur. Burada $p = \frac{300}{0.2} = 1500$ olduğundan şu eşitlik geçerlidir:
 $$ a_n = 1500 - 1000 \cdot 0.8^{n-1}. $$
 Kütleler 500, 700, 860, 988 diye gider. $0.8^{n-1}$ giderek küçüldüğünden kütle 1500 kg'a gittikçe yaklaşır ama onun altında kalır (@fig:rcs-pond). 1500 kg balığı olan bir gölet 1500 kg'da kalır: balıkçılar 300 kg alır, yavru balıklar 300 kg ekler.
 :::

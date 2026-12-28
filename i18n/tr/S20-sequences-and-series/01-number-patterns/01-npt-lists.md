@@ -41,13 +41,13 @@ Resim hemen bir adım kuralı verir. $n + 1$. örüntü, $n$. örüntüye $n + 1
 
 ## Dizi bir fonksiyondur
 
-@fig:npt-arrows, kareleri konumlardan terimlere giden oklar olarak çiziyor. Her $n = 1, 2, 3, \dots$ konumu tek bir $a_n$ terimi alır. Bu, S17'deki bir [[function-machine|fonksiyon]] koşuludur (@def:dom-function): her girdi için tek bir çıktı.
+@fig:npt-arrows, kareleri konumlardan terimlere giden oklar olarak çiziyor. Her $n = 1, 2, 3, \dots$ konumu tek bir $a_n$ terimi alır. Bu, S17'deki [[function-machine|fonksiyon]] tanımının koşuludur (@def:dom-function): her girdi için tek bir çıktı.
 
 ::: figure fig:npt-arrows {fig=s20-npt-arrows width=0.8}
 Kare sayılar dizisi bir fonksiyon olarak. Üst satırdaki her $n$ konumu, alt satırdaki $a_n = n^2$ terimine bir ok gönderir.
 :::
 
-Demek ki sonsuz bir dizi, tanım kümesi $1, 2, 3, \dots$ doğal sayıları kümesi olan bir fonksiyondur. $a_n$ terimi bu fonksiyonun $n$'deki değeridir. $a(n)$ değil $a_n$ yazarız ama anlam aynıdır. $k$ terimli sonlu bir dizi, tanım kümesi $1, 2, \dots, k$ olan bir fonksiyondur.
+Demek ki sonsuz bir dizi, tanım kümesi $1, 2, 3, \dots$ pozitif tam sayıları (sayma sayıları) kümesi olan bir fonksiyondur. $a_n$ terimi bu fonksiyonun $n$'deki değeridir. $a(n)$ değil $a_n$ yazarız ama anlam aynıdır. $k$ terimli sonlu bir dizi, tanım kümesi $1, 2, \dots, k$ olan bir fonksiyondur.
 
 Bazı diziler indisi 0'dan başlayarak daha kolay yazılır. 2'nin kuvvetleri $1, 2, 4, 8, \dots$ biçimindedir ve $a_0 = 1$ ile $a_n = 2^n$ buluruz. $a_1 = 1$ ile $a_n = 2^{n-1}$ buluruz. İkisi de doğrudur. İndisin nereden başladığını her zaman söyleyin.
 

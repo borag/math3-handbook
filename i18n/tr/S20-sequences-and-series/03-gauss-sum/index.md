@@ -12,7 +12,7 @@ Bir öğretmen sınıftan 1'den 100'e kadar bütün doğal sayıları toplaması
 1'den 100'e kadar sayılar bir sırada. İlk sayı ile son sayı bir çift oluşturur, ikinci sayı ile sondan ikinci sayı bir çift oluşturur ve böyle sürer. 50 çiftin her biri 101 eder.
 :::
 
-Kısa yol @fig:gau-opening içindeki resimde görülüyor. Sayıları sırayla toplamayın. Onları iki uçtan çiftler hâlinde toplayın: $1 + 100 = 101$, $2 + 99 = 101$, $3 + 98 = 101$ ve böyle devam ederek $50 + 51 = 101$. 50 çift var, bu yüzden toplam $50 \cdot 101 = 5050$ olur. Bu bölümde bu kısa yolu her aritmetik dizi için çalışır hâle getiriyoruz. Onu bir tiyatrodaki koltuklar, düşen bir taş ve tokalaşmalar için kullanıyoruz. Sonra tersine çevirip hangi sayıda terimin verilen toplamı verdiğini buluyoruz.
+Kısa yol @fig:gau-opening içindeki resimde görülüyor. Sayıları sırayla toplamayın. Onları iki uçtan çiftler hâlinde toplayın: $1 + 100 = 101$, $2 + 99 = 101$, $3 + 98 = 101$ ve böyle devam ederek $50 + 51 = 101$. 50 çift var, bu yüzden toplam $50 \cdot 101 = 5050$ olur. Bu bölümde bu kısa yolu her aritmetik dizi için çalışır hâle getiriyoruz. Onu bir tiyatrodaki koltuklar, düşen bir taş ve tokalaşmalar için kullanıyoruz. Sonra soruyu tersine çevirip kaç terimin toplamının verilen sayıya eşit olduğunu buluyoruz.
 
 ::: note {for=teachers}
 @sec:gau-story, Gauss'un okul hikâyesini en eski kaynağıyla anlatır ve çift kurma kısa yolunu, tek sayıda terim için de işleyen iki satır yöntemine dönüştürür. @sec:gau-triangular, S8'deki üçgensel sayılar için $\frac{n(n + 1)}{2}$ formülünü cebirle ve resimlerle ispatlar. @sec:gau-arith-series, bir dizinin ilk $n$ teriminin toplamını tanımlar ve aritmetik seri için iki formülü ispatlar. Ayrıca bir aritmetik dizinin toplamlarının ikinci dereceden bir kurala uyduğunu gösterir. @sec:gau-odd tek sayıları ve çift sayıları toplar. @sec:gau-backwards, ikinci dereceden bir denklemle toplamdan terim sayısını bulur. Bölümün olağan hatası terimleri bir eksik ya da fazla saymaktır: öğrencilerden formül kullanmadan önce terim sayısını yüksek sesle söylemelerini isteyin.
@@ -23,7 +23,7 @@ Kısa yol @fig:gau-opening içindeki resimde görülüyor. Sayıları sırayla t
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 1. 1'den $n$'ye kadar doğal sayıları bir resimle ve bir formülle toplamak;
-2. bir aritmetik dizinin ilk $n$ teriminin toplamını, ilk ve son terimlerinden ya da ilk terimi ve adımından bulmak;
+2. bir aritmetik dizinin ilk $n$ teriminin toplamını, ilk ve son terimlerinden ya da ilk terimi ve ortak farkından bulmak;
 3. bir aritmetik dizinin terimlerini bir birimlik hata yapmadan saymak;
 4. tek sayıları ve çift sayıları toplamak, sonuçları resimlerle açıklamak;
 5. verilen bir toplamı veren terim sayısını ikinci dereceden bir denklemle bulmak.

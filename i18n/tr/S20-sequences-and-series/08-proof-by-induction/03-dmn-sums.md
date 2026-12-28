@@ -15,7 +15,7 @@ Her $n \ge 1$ doğal sayısı için $1 + 3 + 5 + \dots + (2n - 1) = n^2$.
 :::
 
 ::: proof
-$P(n)$ bu ifade olsun.
+$P(n)$ bu önerme olsun.
 
 Başlangıç adımı. $n = 1$ için iki taraf da 1'dir.
 
@@ -35,7 +35,7 @@ $n = 4$ için tek sayıların tümevarım adımı. $4^2 = 16$ olan açık renkli
 Bölüm 5, [[geometric-sum|geometrik serinin]] toplamını $r$ ile çarpıp çıkararak bulmuştu (@thm:gsm-sum). Tümevarım ikinci bir ispat verir.
 
 ::: proposition prop:dmn-geometric (Tümevarımla geometrik serinin toplamı)
-$r \ne 1$ olsun. Her $n \ge 1$ doğal sayısı için şu eşitlik vardır:
+$r \ne 1$ olsun. Her $n \ge 1$ doğal sayısı için şu eşitlik geçerlidir:
 $$ 1 + r + r^2 + \dots + r^{n - 1} = \frac{r^n - 1}{r - 1}. $$
 :::
 
@@ -82,12 +82,12 @@ $S_n = \frac1{1 \cdot 3} + \frac1{3 \cdot 5} + \frac1{5 \cdot 7} + \dots + \frac
 
 Başlangıç adımı. $S_1 = \frac13 = \frac{1}{2 \cdot 1 + 1}$.
 
-Tümevarım adımı. Bir $n \ge 1$ için $S_n = \frac{n}{2n + 1}$ olduğunu varsayalım. $S_{n + 1} = \frac{n + 1}{2n + 3}$ olduğunu göstermeliyiz. $S_{n + 1}$'in son terimi $\frac1{(2n + 1)(2n + 3)}$'tür. Tümevarım hipotezine göre şu eşitlik vardır:
+Tümevarım adımı. Bir $n \ge 1$ için $S_n = \frac{n}{2n + 1}$ olduğunu varsayalım. $S_{n + 1} = \frac{n + 1}{2n + 3}$ olduğunu göstermeliyiz. $S_{n + 1}$'in son terimi $\frac1{(2n + 1)(2n + 3)}$'tür. Tümevarım hipotezine göre şu eşitlik geçerlidir:
 $$ S_{n + 1} = \frac{n}{2n + 1} + \frac1{(2n + 1)(2n + 3)} = \frac{n(2n + 3) + 1}{(2n + 1)(2n + 3)} = \frac{2n^2 + 3n + 1}{(2n + 1)(2n + 3)}. $$
 Pay $(2n + 1)(n + 1)$ olarak çarpanlarına ayrılır, bu yüzden $S_{n + 1} = \frac{n + 1}{2n + 3}$ olur. Tümevarımla her $n \ge 1$ için $S_n = \frac{n}{2n + 1}$'dir.
 :::
 
-Aynı toplam teleskopik olarak da hesaplanır, çünkü her terim $\frac12\left(\frac1{2k - 1} - \frac1{2k + 1}\right)$'dir (@thm:sig-telescope). @prop:sig-guess önermesindeki tahmin edilen formülün kontrolü, kılık değiştirmiş bir tümevarımdır: bir başlangıç değerini ve $k - 1$'den $k$'ye bir adımı kontrol eder.
+Aynı toplam teleskopik olarak da hesaplanır, çünkü her terim $\frac12\left(\frac1{2k - 1} - \frac1{2k + 1}\right)$'dir (@thm:sig-telescope). @prop:sig-guess önermesindeki tahmin edilen formülün kontrolü, aslında bir tümevarımdır: bir başlangıç değerini ve $k - 1$'den $k$'ye bir adımı kontrol eder.
 
 ## Kule bulmacası
 
@@ -96,7 +96,7 @@ Bölüm 7, kule bulmacasındaki en az hamle sayısı için $M_1 = 1$ ve $M_{n + 
 - Başlangıç adımı: $M_1 = 1 = 2^1 - 1$.
 - Tümevarım adımı: $M_n = 2^n - 1$ ise $M_{n + 1} = 2(2^n - 1) + 1 = 2^{n + 1} - 1$.
 
-@prop:rcs-same-start önermesindeki olgunun, yani eşit terimlerin her indisten bir sonrakine geçtiği olgusunun arkasında @thm:dmn-principle ilkesi vardır.
+@prop:rcs-same-start önermesindeki sonucun, yani eşit terimlerin her indisten bir sonrakine geçtiği sonucunun arkasında @thm:dmn-principle ilkesi vardır.
 
 20 diskli bir kule için $2^{20} - 1 = 1\,048\,575$ hamle gerekir. Saniyede bir hamle ile bu, ara vermeden 12 günden fazla sürer.
 

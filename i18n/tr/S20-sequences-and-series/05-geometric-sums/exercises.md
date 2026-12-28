@@ -19,19 +19,19 @@ Chace'in 79 numaralı problemin yanında verdiği eski bir tekerlemede [@chace19
 :::
 
 ::: exercise exr:gsm-annuity-values {level=1}
-Canan, 15 yıl boyunca her ay bir plana 150 yatırıyor. Aylık faiz oranı %0.35. Planın 15 yıl sonraki değerini bulun: (a) her ayın sonunda yatırırsa, (b) her ayın başında yatırırsa. (a) şıkkındaki tutarın ne kadarı faizdir?
+Canan, 15 yıl boyunca her ay bir plana 150 lira yatırıyor. Aylık faiz oranı %0.35. Planın 15 yıl sonraki değerini bulun: (a) her ayın sonunda yatırırsa, (b) her ayın başında yatırırsa. (a) maddesindeki tutarın ne kadarı faizdir?
 :::
 
 ::: exercise exr:gsm-present-values {level=1}
-Bir ödül, 8 yıl boyunca her yılın sonunda 2000 ödüyor. Yıllık %4 faizle ödülün bugünkü değerini bulun. Yalnızca son ödemenin bugünkü değerini bulun.
+Bir ödül, 8 yıl boyunca her yılın sonunda 2000 lira ödüyor. Yıllık %4 faizle ödülün bugünkü değerini bulun. Yalnızca son ödemenin bugünkü değerini bulun.
 :::
 
 ::: exercise exr:gsm-loan-payment {level=1}
-Aylık %0.6 faizle alınan 15 000'lik bir kredi, 48 eşit aylık ödemeyle geri ödeniyor. Ödemeyi ve toplam faizi bulun.
+Aylık %0.6 faizle alınan 15 000 liralık bir kredi, 48 eşit aylık ödemeyle geri ödeniyor. Ödemeyi ve toplam faizi bulun.
 :::
 
 ::: exercise exr:gsm-table {level=1}
-Yıllık %8 faizle alınan 6000'lik bir kredi, 3 eşit yıllık ödemeyle geri ödeniyor. Ödemeyi bulun ve geri ödeme tablosunu yapın.
+Yıllık %8 faizle alınan 6000 liralık bir kredi, 3 eşit yıllık ödemeyle geri ödeniyor. Ödemeyi bulun ve geri ödeme tablosunu yapın.
 :::
 
 ::: exercise exr:gsm-factor-numbers {level=2}
@@ -53,7 +53,7 @@ Her $n \ge 1$ doğal sayısı için şunları gösterin: (a) 6, $7^n - 1$ sayıs
 :::
 
 ::: exercise exr:gsm-pension {level=2}
-Kenji, çalışmayı bıraktıktan sonra 20 yıl boyunca her ayın sonunda 1500 almak istiyor. Para aylık %0.3 faiz getiriyor.
+Kenji, çalışmayı bıraktıktan sonra 20 yıl boyunca her ayın sonunda 30 000 lira almak istiyor. Para, bankada aylık %0.3 faiz getiriyor.
 
 (a) Çalışmayı bıraktığında ne kadar parası olmalıdır?
 
@@ -61,11 +61,11 @@ Kenji, çalışmayı bıraktıktan sonra 20 yıl boyunca her ayın sonunda 1500 
 :::
 
 ::: exercise exr:gsm-how-long-loan {level=2}
-Aylık %0.5 faizle alınan 12 000'lik bir kredi, ayda 400 ile geri ödeniyor. Bunun için kaç ödeme gerekir? Ayda 250 ile kaç ödeme gerekir? 1.6 kat büyük bir ödeme, süreyi neden $\frac{1}{1.6}$ katına indirmez?
+Aylık %0.5 faizle alınan 12 000 liralık bir kredi, ayda 400 lira ile geri ödeniyor. Bunun için kaç ödeme gerekir? Ayda 250 lira ile kaç ödeme gerekir? Ödemenin 1.6 katına çıkması, süreyi neden $\frac{1}{1.6}$ katına indirmez?
 :::
 
 ::: exercise exr:gsm-phone {level=2}
-Bir telefon için ya şimdi 900 ödenir ya da 24 ay boyunca her ayın sonunda 40 ödenir. Aylık %1 faizle hangi teklif daha ucuzdur? Aylık ödemelerin toplamı kaçtır ve karşılaştırmada bu sayıyı kullanmak neden yanlıştır?
+Bir telefon için ya şimdi 45 000 lira ödenir ya da 24 ay boyunca her ayın sonunda 2000 lira ödenir. Aylık %1 faizle hangi teklif daha ucuzdur? Aylık ödemelerin toplamı kaçtır ve karşılaştırmada bu sayıyı kullanmak neden yanlıştır?
 :::
 
 ::: exercise exr:gsm-perfect {level=3}
@@ -77,7 +77,7 @@ $x \ne 1$ olsun. $T = 1 + 2x + 3x^2 + \dots + nx^{n-1}$ için kısa bir formül 
 :::
 
 ::: exercise exr:gsm-bound {level=3}
-Faiz oranı $i > 0$ iken $n$ tane $P$ ödemesinin bugünkü değerinin $n$ ile arttığını ama her $n$ için $\frac{P}{i}$ değerinin altında kaldığını gösterin. Yılda 1000'lik ödemeler ve %5 faiz için bu sınırı bulun ve onu yalnızca faizini ödeyen bir fonla açıklayın.
+Faiz oranı $i > 0$ iken $n$ tane $P$ ödemesinin bugünkü değerinin $n$ ile arttığını ama her $n$ için $\frac{P}{i}$ değerinin altında kaldığını gösterin. Yılda 1000 liralık ödemeler ve %5 faiz için bu sınırı bulun ve onu yalnızca faizini ödeyen bir fonla açıklayın.
 :::
 
 ## Konuşalım

@@ -24,7 +24,7 @@ Son sütun açılıştaki soruyu cevaplıyor: 10 katlı piramitte 385 portakal v
 
 ## Üçgensel sayılara bölün
 
-Her kareler toplamı, altındaki üçgensel sayıdan büyüktür. Ne kadar büyük? Bölelim:
+$n \ge 2$ için her kareler toplamı, altındaki üçgensel sayıdan büyüktür. Ne kadar büyük? Bölelim:
 $$ \frac{P_1}{T_1} = 1, \quad \frac{P_2}{T_2} = \frac53, \quad \frac{P_3}{T_3} = \frac{14}{6} = \frac73, \quad \frac{P_4}{T_4} = \frac{30}{10} = 3 = \frac93, \quad \frac{P_5}{T_5} = \frac{55}{15} = \frac{11}{3}. $$
 Hepsini paydası 3 olan kesirler olarak yazın: $\frac33, \frac53, \frac73, \frac93, \frac{11}{3}$. Paylar $3, 5, 7, 9, 11$ tek sayılarıdır ve $n$ için pay $2n + 1$'dir. Diğer sütunlar da uyuyor: $\frac{P_{10}}{T_{10}} = \frac{385}{55} = 7 = \frac{21}{3}$. @fig:sqc-ratio içinde on oranın hepsi tek bir doğru üzerinde duruyor.
 
@@ -49,7 +49,7 @@ $P_0, P_1, \dots, P_7$ için farklar tablosu. Her sayı, üstündeki iki sayın�
 ::: example ex:sqc-fit-cubic (Üçüncü dereceden ifadeyi uydurun)
 $P_n = \frac13 n^3 + bn^2 + cn + d$ olsun. $P_0 = 0$ olduğundan $d = 0$ bulunur. $P_1 = 1$ ve $P_2 = 5$ değerlerinden şunu elde ederiz:
 $$ \tfrac13 + b + c = 1, \qquad \tfrac83 + 4b + 2c = 5. $$
-Böylece $b + c = \frac23$ ve $4b + 2c = \frac73$ olur. İkinci denklemden birinci denklemin iki katını çıkarın: $2b = 1$, yani $b = \frac12$ ve $c = \frac16$. O zaman şu eşitlik vardır:
+Böylece $b + c = \frac23$ ve $4b + 2c = \frac73$ olur. İkinci denklemden birinci denklemin iki katını çıkarın: $2b = 1$, yani $b = \frac12$ ve $c = \frac16$. O zaman şu eşitlik geçerlidir:
 $$ P_n = \frac{n^3}{3} + \frac{n^2}{2} + \frac{n}{6} = \frac{2n^3 + 3n^2 + n}{6} = \frac{n(n + 1)(2n + 1)}{6}, $$
 çünkü $(n + 1)(2n + 1) = 2n^2 + 3n + 1$ olur. Bu, oranlardan bulduğumuz formülün aynısıdır.
 :::

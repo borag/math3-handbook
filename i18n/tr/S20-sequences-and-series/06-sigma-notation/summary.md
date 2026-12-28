@@ -15,5 +15,5 @@ reviewed_by: ""
 7. Bir aralık bölünür: $\sum_{k=p+1}^{n} a_k = \sum_{k=1}^{n} a_k - \sum_{k=1}^{p} a_k$. İkinci toplam, başlangıçtan bir önce durur.
 8. Çarpımlar, kareler ve bölümler için bir kural yoktur: $\sum a_k b_k$ toplamı $\left(\sum a_k\right)\left(\sum b_k\right)$ değildir.
 9. Bilinen toplamlar $\sum_{k=1}^{n} k = \frac{n(n + 1)}{2}$, $\sum_{k=1}^{n} (2k - 1) = n^2$ ve $r \ne 1$ için $\sum_{k=0}^{n-1} r^k = \frac{r^n - 1}{r - 1}$ toplamlarıdır. Kurallarla birlikte, her birinci dereceden terimin toplamını verirler.
-10. Teleskopik bir toplam katlanır: $\sum_{k=1}^{n} (b_{k+1} - b_k) = b_{n+1} - b_1$. Örneğin, $\sum_{k=1}^{n} \frac{1}{k(k + 1)} = 1 - \frac{1}{n + 1}$.
-11. Toplamlar ve farklar birbirini geri alır. $F(0) = 0$ ise ve her $k \ge 1$ için $F(k) - F(k - 1) = a_k$ ise $\sum_{k=1}^{n} a_k = F(n)$ olur.
+10. Teleskopik bir toplamda ara terimler birbirini götürür: $\sum_{k=1}^{n} (b_{k+1} - b_k) = b_{n+1} - b_1$. Örneğin, $\sum_{k=1}^{n} \frac{1}{k(k + 1)} = 1 - \frac{1}{n + 1}$.
+11. Toplam alma ile fark alma birbirinin tersidir. $F(0) = 0$ ise ve her $k \ge 1$ için $F(k) - F(k - 1) = a_k$ ise $\sum_{k=1}^{n} a_k = F(n)$ olur.

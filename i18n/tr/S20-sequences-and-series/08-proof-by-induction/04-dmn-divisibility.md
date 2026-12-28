@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tümevarım yalnızca toplamlar için değildir. Bütün doğal sayılar hakkındaki her ifade, her ifade bir sonrakine götürüyorsa, bir domino sırası olabilir. Bu kısımda bölünebilirlik hakkındaki olguları ve kuvvetler arasındaki eşitsizlikleri ispatlayacağız.
+Tümevarım yalnızca toplamlar için değildir. Bütün doğal sayılar hakkındaki her önerme, her durum bir sonrakine götürüyorsa, bir domino sırası olabilir. Bu kısımda bölünebilme özelliklerini ve kuvvetler arasındaki eşitsizlikleri ispatlayacağız.
 
 ## Bölünebilirlik
 
@@ -23,7 +23,7 @@ Tümevarım adımı. Bir $n \ge 1$ için $n^3 + 2n$ sayısının 3'e bölünebil
 $$ (n + 1)^3 + 2(n + 1) = n^3 + 3n^2 + 3n + 1 + 2n + 2 = (n^3 + 2n) + 3(n^2 + n + 1). $$
 Birinci parça tümevarım hipotezine göre 3'e bölünebilir, ikinci parça ise bir doğal sayının 3 katıdır. Bu yüzden toplam 3'e bölünebilir.
 
-Tümevarımla, ifade her $n \ge 1$ için doğrudur.
+Tümevarımla, önerme her $n \ge 1$ için doğrudur.
 :::
 
 ::: proposition prop:dmn-five (5'in kuvvetleri)
@@ -33,23 +33,23 @@ $n \ge 1$ olan her doğal sayı $n$ için $5^n - 1$ sayısı 4'e bölünebilir.
 ::: proof
 Başlangıç adımı. $5^1 - 1 = 4$.
 
-Tümevarım adımı. Bir $n \ge 1$ için $5^n - 1$ sayısının 4'e bölünebildiğini varsayalım. O zaman şu eşitlik vardır:
+Tümevarım adımı. Bir $n \ge 1$ için $5^n - 1$ sayısının 4'e bölünebildiğini varsayalım. O zaman şu eşitlik geçerlidir:
 $$ 5^{n + 1} - 1 = 5 \cdot 5^n - 5 + 4 = 5(5^n - 1) + 4. $$
-İki parça da 4'e bölünebilir, bu yüzden $5^{n + 1} - 1$ sayısı 4'e bölünebilir. Tümevarımla, ifade her $n \ge 1$ için doğrudur.
+İki parça da 4'e bölünebilir, bu yüzden $5^{n + 1} - 1$ sayısı 4'e bölünebilir. Tümevarımla, önerme her $n \ge 1$ için doğrudur.
 :::
 
 İkinci bir ispat [[geometric-sum|geometrik seriyi]] kullanır: $5^n - 1 = (5 - 1)(5^{n - 1} + \dots + 5 + 1)$ ve ilk çarpan 4'tür.
 
 ## Daha geç başlayan bir sıra
 
-Bazı ifadeler küçük $n$ değerleri için yanlıştır ve belli bir noktadan sonra doğrudur. O zaman domino sırası daha sonraki bir dominodan başlar.
+Bazı önermeler küçük $n$ değerleri için yanlıştır ve belli bir noktadan sonra doğrudur. O zaman domino sırası daha sonraki bir dominodan başlar.
 
 ::: theorem thm:dmn-from-m (Bir başlangıç değerinden tümevarım)
-$m$ bir doğal sayı olsun ve $n \ge m$ olan her doğal sayı $n$ için $P(n)$ bir ifade olsun. $P(m)$ doğruysa ve her $n \ge m$ için $P(n)$ ifadesi $P(n + 1)$ ifadesini gerektiriyorsa, $P(n)$ her $n \ge m$ için doğrudur.
+$m$ bir doğal sayı olsun ve $n \ge m$ olan her doğal sayı $n$ için $P(n)$ bir açık önerme olsun. $P(m)$ doğruysa ve her $n \ge m$ için $P(n)$ önermesi $P(n + 1)$ önermesini gerektiriyorsa, $P(n)$ her $n \ge m$ için doğrudur.
 :::
 
 ::: proof
-$k \ge 1$ için $Q(k)$, $P(m + k - 1)$ ifadesi olsun. O zaman $Q(1)$, $P(m)$ olur ve bu doğrudur. $Q(k)$ doğruysa $P(m + k - 1)$ doğrudur, dolayısıyla $P(m + k)$ doğrudur ve bu $Q(k + 1)$ ifadesidir. @thm:dmn-principle uyarınca $Q(k)$ her $k \ge 1$ için doğrudur, bu yüzden $P(n)$ her $n \ge m$ için doğrudur.
+$k \ge 1$ için $Q(k)$, $P(m + k - 1)$ önermesi olsun. O zaman $Q(1)$, $P(m)$ olur ve bu doğrudur. $Q(k)$ doğruysa $P(m + k - 1)$ doğrudur, dolayısıyla $P(m + k)$ doğrudur ve bu $Q(k + 1)$ önermesidir. @thm:dmn-principle uyarınca $Q(k)$ her $k \ge 1$ için doğrudur, bu yüzden $P(n)$ her $n \ge m$ için doğrudur.
 :::
 
 Başlangıç değeri 0 olabilir. S18'deki Bernoulli eşitsizliği, yani $r \ge -1$ için $(1 + r)^n \ge 1 + nr$, bu yöntemle $n = 0$'dan başlayarak ispatlandı (@prop:dbl-bernoulli). O ispata yeniden bakın: bir başlangıç adımı, bir tümevarım hipotezi ve bir tümevarım adımı vardır.
@@ -66,7 +66,7 @@ $2^n$ ve $n^2$ sayılarından hangisi daha büyüktür? @fig:dmn-race ilk değer
 Kuvvet $n = 1$'de kazanır, $n = 2$'de berabere kalır, $n = 3$'te kaybeder, $n = 4$'te berabere kalır, sonra tablodaki her $n$ için kazanır. Tablo bize $n = 1000$ hakkında bir şey söyleyemez ama $m = 5$'ten başlayan tümevarım söyleyebilir.
 
 ::: figure fig:dmn-race {fig=s20-dmn-race width=0.55}
-$n = 1$ ile $8$ arasında $2^n$ değerleri (noktalar) ve $n^2$ değerleri (halkalar). $n = 5$'ten itibaren noktalar halkaların üstündedir ve aradaki fark büyür.
+$n = 1$ ile $8$ arasında $2^n$ değerleri (noktalar) ve $n^2$ değerleri (halkalar). $n = 5$'ten itibaren noktalar halkaların yukarısındadır ve aradaki fark büyür.
 :::
 
 ::: proposition prop:dmn-race (2'nin kuvvetleri kareleri geçer)
@@ -81,7 +81,7 @@ Tümevarım adımı. Bir $n \ge 5$ için $2^n > n^2$ olduğunu varsayalım. $2^{
 @thm:dmn-from-m uyarınca $2^n > n^2$ her $n \ge 5$ için doğrudur.
 :::
 
-Adım $n \ge 3$ için işler ama ifade $n = 3$ ve $n = 4$ için yanlıştır. Doğru bir başlangıç adımı olmayan bir adım hiçbir şey ispatlamaz. Başlangıç adımı başlangıç değerinde kontrol edilmelidir ve adım oradan sonra işlemelidir.
+Adım $n \ge 3$ için işler ama önerme $n = 3$ ve $n = 4$ için yanlıştır. Doğru bir başlangıç adımı olmayan bir adım hiçbir şey ispatlamaz. Başlangıç adımı başlangıç değerinde kontrol edilmelidir ve adım oradan sonra işlemelidir.
 
 ## Çarpımlara karşı kuvvetler
 

@@ -55,7 +55,7 @@ $7 + 49 + 343 + 2401 = 7 \cdot \frac{7^4 - 1}{6} = 2800$. Bu, $2801 - 1$ demekti
 :::
 
 ::: solution exr:gsm-annuity-values
-(a) $150 \cdot \frac{1.0035^{180} - 1}{0.0035} \approx 37\,523.42$. (b) $1.0035 \cdot 37\,523.42 \approx 37\,654.75$. Canan $180 \cdot 150 = 27\,000$ öder, bu yüzden (a) şıkkındaki 10 523.42 faizdir.
+(a) $150 \cdot \frac{1.0035^{180} - 1}{0.0035} \approx 37\,523.42$. (b) $1.0035 \cdot 37\,523.42 \approx 37\,654.75$. Canan $180 \cdot 150 = 27\,000$ öder, bu yüzden (a) maddesindeki 10 523.42 faizdir.
 :::
 
 ::: solution exr:gsm-present-values
@@ -87,15 +87,15 @@ $S_n = 1 \cdot \left(4^n - 1\right)$ olduğu için, @prop:gsm-sums-rule ile $c =
 :::
 
 ::: solution exr:gsm-pension
-(a) Emekli maaşının bugünkü değeri: $1500 \cdot \frac{1 - 1.003^{-240}}{0.003} \approx 256\,361.41$. (b) $P \cdot \frac{1.004^{420} - 1}{0.004} = 256\,361.41$ eşitliğinden $P \approx 235.86$ bulunur, yani ayda 235.86.
+(a) Emekli maaşının bugünkü değeri: $30\,000 \cdot \frac{1 - 1.003^{-240}}{0.003} \approx 5\,127\,228.18$. (b) $P \cdot \frac{1.004^{420} - 1}{0.004} = 5\,127\,228.18$ eşitliğinden $P \approx 4717.29$ bulunur, yani ayda 4717.29 lira.
 :::
 
 ::: solution exr:gsm-how-long-loan
-İlk ayın faizi 60'tır. 400 ile: $n = -\frac{\log 0.85}{\log 1.005} \approx 32.6$, yani 33 ödeme. 250 ile: $n = -\frac{\log 0.76}{\log 1.005} \approx 55.0$, yani 56 ödeme. Başlangıçta borcu yalnızca faizin üstündeki kısım kapatır: 340'a karşılık 190, yani neredeyse iki katı.
+İlk ayın faizi 60'tır. 400 ile: $n = -\frac{\log 0.85}{\log 1.005} \approx 32.6$, yani 33 ödeme. 250 ile: $n = -\frac{\log 0.76}{\log 1.005} \approx 55.0$, yani 56 ödeme. Başlangıçta borcu yalnızca faizi aşan kısım kapatır: 340 liraya karşılık 190 lira, yani neredeyse iki katı.
 :::
 
 ::: solution exr:gsm-phone
-Ödemelerin bugünkü değeri $40 \cdot \frac{1 - 1.01^{-24}}{0.01} \approx 849.74$'tür ve bu 900'den azdır, yani aylık ödemek daha ucuzdur. Ödemelerin toplamı 960'tır ama bu hesap, paranın her ödeme gününe kadar kazandığı faizi hesaba katmaz.
+Ödemelerin bugünkü değeri $2000 \cdot \frac{1 - 1.01^{-24}}{0.01} \approx 42\,486.77$ liradır ve bu 45 000 liradan azdır, yani aylık ödemek daha ucuzdur. Ödemelerin toplamı 48 000 liradır ama bu hesap, paranın her ödeme gününe kadar kazandığı faizi hesaba katmaz.
 :::
 
 ::: hint exr:gsm-perfect

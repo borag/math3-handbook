@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:sig-telescoping
-1. Toplam katlanarak $\sqrt{21} - \sqrt{1} = \sqrt{21} - 1 \approx 3.58$ olur.
+1. Ara terimler birbirini götürür ve toplam $\sqrt{21} - \sqrt{1} = \sqrt{21} - 1 \approx 3.58$ olur.
 2. $1 - \frac{1}{10} = \frac{9}{10}$.
 3. $\frac{1}{(k + 1)(k + 2)} = \frac{1}{k + 1} - \frac{1}{k + 2}$, bu yüzden toplam $\frac12 - \frac{1}{n + 2} = \frac{n}{2(n + 2)}$ olur.
 4. $F(n) = n^2 + n$ olsun. O zaman $F(0) = 0$ ve $F(k) - F(k - 1) = k^2 + k - (k^2 - k) = 2k$ olur.

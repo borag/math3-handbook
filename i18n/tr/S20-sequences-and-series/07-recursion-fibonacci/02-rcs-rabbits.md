@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Fibonacci diye de bilinen Pisalı Leonardo, hesap kitabı Liber Abaci'yi 1202'de yazdı. Bu kitap, 0'dan 9'a kadar olan rakamları ve bunlarla hesap yapma yöntemlerini Avrupalı okurlara getirdi [@oconnor1998fi]. Kitabın pek çok problemi arasında tavşanlarla ilgili bir problem de vardır. Problem şu sözlerle başlar: “Bir adamın, belli bir çevrili yerde bir çift tavşanı vardı” [@sigler2002, s. 404 ve 405]. Soru, açılıştaki sorudur: bir yıl sonra kaç çift tavşan olur?
+Fibonacci diye de bilinen Pisalı Leonardo, hesap kitabı Liber Abaci'yi 1202'de yazdı. Bu kitap, 0'dan 9'a kadar olan rakamları ve bunlarla hesap yapma yöntemlerini Avrupalı okurlara getirdi [@oconnor1998fi]. Kitabın pek çok problemi arasında tavşanlarla ilgili bir problem de vardır. Problem şu sözlerle başlar: “Bir adamın, belli bir çevrili yerde bir çift tavşanı vardı” [@sigler2002, s. 404 ve 405]. Soru, açılıştakine benzer: bir yıl sonra kaç çift tavşan olur?
 
 ## Çiftleri sayın
 
-@fig:rcs-opening içindeki resimde olduğu gibi sayarız. 1. ayda bir yavru çift vardır. $n$. aydaki yetişkin çift sayısına $A_n$, yavru çift sayısına $Y_n$ deyin ve bütün çiftlerin sayısını $T_n = A_n + Y_n$ ile gösterin. İki olgu, bir aydan sonrakine geçişi verir.
+@fig:rcs-opening içindeki resimde olduğu gibi sayarız. 1. ayda bir yavru çift vardır. $n$. aydaki yetişkin çift sayısına $A_n$, yavru çift sayısına $Y_n$ deyin ve bütün çiftlerin sayısını $T_n = A_n + Y_n$ ile gösterin. İki gözlem, bir aydan sonrakine geçişi verir.
 
 1. Her yetişkin çiftin bir yavru çifti olur, bu yüzden $Y_{n+1} = A_n$.
 2. $n$. aydaki her çift $n + 1$. ayda yetişkindir, bu yüzden $A_{n+1} = A_n + Y_n = T_n$.
@@ -21,7 +21,7 @@ Fibonacci diye de bilinen Pisalı Leonardo, hesap kitabı Liber Abaci'yi 1202'de
 | yavru çiftler $Y_n$ | 1 | 0 | 1 | 1 | 2 | 3 | 5 | 8 |
 | bütün çiftler $T_n$ | 1 | 1 | 2 | 3 | 5 | 8 | 13 | 21 |
 
-Şimdi iki ay ileriye bakın. İki olguya göre şu eşitlik vardır:
+Şimdi iki ay ileriye bakın. Bu iki gözleme göre şu eşitlik geçerlidir:
 $$ T_{n+2} = A_{n+2} + Y_{n+2} = T_{n+1} + A_{n+1} = T_{n+1} + T_n. $$
 Sözle söylersek: $n + 2$. aydaki çiftler, $n + 1$. aydaki çiftler (hepsi yerinde kalır) ile yeni doğan çiftlerdir. Yeni doğan çiftlerden $n$. aydaki her çift için bir tane vardır. Böylece son satırdaki her sayı, kendinden önceki iki sayının toplamıdır.
 
@@ -29,7 +29,7 @@ Sözle söylersek: $n + 2$. aydaki çiftler, $n + 1$. aydaki çiftler (hepsi yer
 
 ::: definition def:rcs-fibonacci (Fibonacci dizisi)
 Şu indirgeme bağıntısıyla verilen $(F_n)$ dizisine **Fibonacci dizisi** denir:
-$$ F_1 = 1, \qquad F_2 = 1, \qquad F_{n+2} = F_{n+1} + F_n \quad \text{şu değerler için: } n \ge 1. $$
+$$ F_1 = 1, \qquad F_2 = 1, \qquad F_{n+2} = F_{n+1} + F_n \quad \text{koşul: } n \ge 1. $$
 Terimlerine Fibonacci sayıları denir.
 :::
 
@@ -41,7 +41,7 @@ Her Fibonacci sayısı, kendinden önceki iki sayının toplamıdır. İlk yirmi
 | $n$ | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 | $F_n$ | 89 | 144 | 233 | 377 | 610 | 987 | 1597 | 2584 | 4181 | 6765 |
 
-Tavşan probleminde $T_n = F_n$ olur, bu yüzden 12. ayda 144 çift vardır. Leonardo başka bir yolla saydı. İlk çifti hemen yavru verebiliyordu, bu yüzden sayıları 2, 3, 5, 8 diye gider. On iki ay sonra 377 çifti olur ve bu $F_{14}$'tür. Sayılarını sayfanın kenarına yazdı ve “ilk sayıyı ikinciye ekledik” diye açıkladı [@sigler2002, s. 404 ve 405]. @fig:rcs-margin onun listesini gösteriyor.
+Tavşan probleminde $T_n = F_n$ olur, bu yüzden 12. ayda 144, tam bir yıl sonra, yani 13. ayda ise 233 çift vardır. Leonardo başka bir yolla saydı. İlk çifti hemen yavru verebiliyordu, bu yüzden sayıları 2, 3, 5, 8 diye gider. On iki ay sonra 377 çifti olur ve bu $F_{14}$'tür. Sayılarını sayfanın kenarına yazdı ve “ilk sayıyı ikinciye ekledik” diye açıkladı [@sigler2002, s. 404 ve 405]. @fig:rcs-margin onun listesini gösteriyor.
 
 ::: figure fig:rcs-margin {fig=s20-rcs-margin width=0.85}
 Leonardo'nun on iki ayın her birinin başındaki ve sonundaki çift sayıları. Her sayı, kendinden önceki iki sayının toplamıdır. Bir sayıdan başlayıp komşusunun üzerinden geçerek ikisinin toplamına giden bir yay vardır: $2 + 3 = 5$, $3 + 5 = 8$ ve böyle devam ederek $144 + 233 = 377$'ye kadar.
@@ -54,7 +54,7 @@ $(a_n)$ ve $(b_n)$ dizilerinin ikisi de her $n \ge 1$ için $x_{n+2} = x_{n+1} +
 :::
 
 ::: proof
-Komşu terimlerin $(a_n, a_{n+1})$ ikililerine bakın. Kural, bir sonraki $(a_{n+1}, a_{n+2}) = (a_{n+1}, a_{n+1} + a_n)$ ikilisini bir önceki ikiliden hesaplar ve $(b_n, b_{n+1})$ ikilileri için de aynısını yapar. İlk ikililer eşittir. Bu yüzden ikililerin dizilerine @prop:rcs-same-start önermesini uygularsak her $n$ için $(a_n, a_{n+1}) = (b_n, b_{n+1})$ olur. Özel olarak $a_n = b_n$ olur.
+Ardışık terimlerin $(a_n, a_{n+1})$ ikililerine bakın. Kural, bir sonraki $(a_{n+1}, a_{n+2}) = (a_{n+1}, a_{n+1} + a_n)$ ikilisini bir önceki ikiliden hesaplar ve $(b_n, b_{n+1})$ ikilileri için de aynısını yapar. İlk ikililer eşittir. Bu yüzden ikililerin dizilerine @prop:rcs-same-start önermesini uygularsak her $n$ için $(a_n, a_{n+1}) = (b_n, b_{n+1})$ olur. Özel olarak $a_n = b_n$ olur.
 :::
 
 ::: pitfall pit:rcs-one-start (Tek başlangıç yetmez)

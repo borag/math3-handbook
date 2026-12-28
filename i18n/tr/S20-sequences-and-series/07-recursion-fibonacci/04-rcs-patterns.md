@@ -15,12 +15,12 @@ $$ 1, \quad 1 + 1 = 2, \quad 1 + 1 + 2 = 4, \quad 4 + 3 = 7, \quad 7 + 5 = 12, \
 1, 2, 4, 7, 12, 20 toplamlarının her biri bir Fibonacci sayısından bir eksiktir: 2, 3, 5, 8, 13, 21.
 
 ::: proposition prop:rcs-sum (Fibonacci sayılarının toplamı)
-Her $n \ge 1$ için şu eşitlik vardır:
+Her $n \ge 1$ için şu eşitlik geçerlidir:
 $$ \sum_{k=1}^{n} F_k = F_{n+2} - 1. $$
 :::
 
 ::: proof
-Kuralı $F_k = F_{k+2} - F_{k+1}$ biçiminde yazın. $b_k = F_{k+1}$ alınca her terim $F_k = b_{k+1} - b_k$ olur. @thm:sig-telescope gereğince şu eşitlik vardır:
+Kuralı $F_k = F_{k+2} - F_{k+1}$ biçiminde yazın. $b_k = F_{k+1}$ alınca her terim $F_k = b_{k+1} - b_k$ olur. @thm:sig-telescope gereğince şu eşitlik geçerlidir:
 $$ \sum_{k=1}^{n} F_k = b_{n+1} - b_1 = F_{n+2} - F_2 = F_{n+2} - 1. $$
 :::
 
@@ -37,12 +37,12 @@ Kenarları 1, 1, 2, 3, 5 ve 8 olan kareler $8 \times 13$ boyutunda bir dikdörtg
 Dikdörtgenin alanı, karelerin alanlarının toplamıdır. Yani resim $F_1^2 + F_2^2 + \dots + F_n^2 = F_n F_{n+1}$ olduğunu söyler. Bir teleskopik toplam bunu her $n$ için ispatlar.
 
 ::: proposition prop:rcs-squares (Karelerin toplamı)
-Her $n \ge 1$ için şu eşitlik vardır:
+Her $n \ge 1$ için şu eşitlik geçerlidir:
 $$ \sum_{k=1}^{n} F_k^2 = F_n F_{n+1}. $$
 :::
 
 ::: proof
-$F_0 = 0$ alın. Her $k \ge 1$ için kural $F_{k+1} - F_{k-1} = F_k$ verir, dolayısıyla şu eşitlik vardır:
+$F_0 = 0$ alın. Her $k \ge 1$ için kural $F_{k+1} - F_{k-1} = F_k$ verir, dolayısıyla şu eşitlik geçerlidir:
 $$ F_k F_{k+1} - F_{k-1} F_k = F_k \left(F_{k+1} - F_{k-1}\right) = F_k^2. $$
 $b_k = F_{k-1} F_k$ alınca her terim $F_k^2 = b_{k+1} - b_k$ olur. @thm:sig-telescope gereğince toplam $b_{n+1} - b_1 = F_n F_{n+1} - F_0 F_1 = F_n F_{n+1}$ olur.
 :::
@@ -52,7 +52,7 @@ $b_k = F_{k-1} F_k$ alınca her terim $F_k^2 = b_{k+1} - b_k$ olur. @thm:sig-tel
 Çift Fibonacci sayılarını işaretleyin: 2, 8, 34, 144, 610 ve 2584. Bunlar $F_3, F_6, F_9, F_{12}, F_{15}$ ve $F_{18}$'dir. @fig:rcs-parity örüntüyü gösteriyor.
 
 ::: figure fig:rcs-parity {fig=s20-rcs-parity width=0.8}
-$F_1$'den $F_{18}$'e kadar Fibonacci sayıları altışarlı satırlarda. Dolu nokta çift sayıyı, boş nokta tek sayıyı gösterir. Tek, tek, çift örüntüsü tekrarlanır, bu yüzden çift sayılar üçüncü ve altıncı sütunu doldurur.
+$F_1$'den $F_{18}$'e kadar Fibonacci sayıları altışarlı satırlarda. İçi dolu nokta çift sayıyı, içi boş nokta tek sayıyı gösterir. Tek, tek, çift örüntüsü tekrarlanır, bu yüzden çift sayılar üçüncü ve altıncı sütunu doldurur.
 :::
 
 ::: proposition prop:rcs-parity (Her üçüncü Fibonacci sayısı çifttir)
@@ -70,7 +70,7 @@ $$ F_2 F_4 = 1 \cdot 3 = F_3^2 - 1, \qquad F_3 F_5 = 2 \cdot 5 = F_4^2 + 1, \qqu
 Fark her zaman 1'dir ve işareti her adımda değişir.
 
 ::: theorem thm:rcs-cassini (Cassini özdeşliği)
-Her $n \ge 1$ için şu eşitlik vardır:
+Her $n \ge 1$ için şu eşitlik geçerlidir:
 $$ F_{n+1} F_{n-1} - F_n^2 = (-1)^n. $$
 :::
 

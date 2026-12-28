@@ -31,7 +31,7 @@ Genişlikler $\frac{M - S_1}{2^j}$'dir ve 0'a kadar küçülür. @rem:rexp-compl
 ::: example ex:inf-squares (Kareler için bir sınır)
 $1 + \frac14 + \frac19 + \frac1{16} + \dots = \sum_{k=1}^{\infty} \frac1{k^2}$ serisini alın. $k \ge 2$ için $k^2 > k(k - 1)$ olduğundan
 $$ \frac1{k^2} < \frac1{k(k - 1)} = \frac1{k - 1} - \frac1k. $$
-Sağ taraf iki komşu sayının farkıdır, bu yüzden toplamı @thm:sig-telescope gereğince katlanır. @fig:inf-squares içindeki resim iki tür terimi karşılaştırıyor. $n \ge 2$ için şu eşitsizlik vardır:
+Sağ taraf ardışık iki sayının farkıdır, bu yüzden toplamda @thm:sig-telescope gereğince ara terimler birbirini götürür. @fig:inf-squares içindeki resim iki tür terimi karşılaştırıyor. $n \ge 2$ için şu eşitsizlik geçerlidir:
 $$ S_n = 1 + \sum_{k=2}^{n} \frac1{k^2} < 1 + \sum_{k=2}^{n} \left(\frac1{k - 1} - \frac1k\right) = 1 + 1 - \frac1n = 2 - \frac1n < 2. $$
 Terimler pozitiftir, bu yüzden @thm:inf-bounded gereğince serinin bir toplamı vardır ve bu toplam en çok 2'dir.
 :::
@@ -51,14 +51,14 @@ $$ 1 + \frac14 + \frac19 + \frac1{16} + \dots = \frac{\pi^2}{6} \approx 1.6449. 
 @fig:inf-basel içindeki resim, $n$'nin ilk 20 değeri için kısmi toplamları ve sınırları gösteriyor.
 
 ::: figure fig:inf-basel {fig=s20-inf-basel width=0.65}
-$n = 1, \dots, 20$ için $\sum \frac1{k^2}$ serisinin kısmi toplamları (koyu noktalar) ve $2 - \frac1n$ sınırları (içi boş noktalar). Koyu noktalar $\frac{\pi^2}{6} \approx 1.645$ değerindeki kesikli çizgiye doğru yükselir, sınırlar ise 2'ye doğru yükselir.
+$n = 1, \dots, 20$ için $\sum \frac1{k^2}$ serisinin kısmi toplamları (içi dolu noktalar) ve $2 - \frac1n$ sınırları (içi boş noktalar). İçi dolu noktalar $\frac{\pi^2}{6} \approx 1.645$ değerindeki kesikli çizgiye doğru yükselir, sınırlar ise 2'ye doğru yükselir.
 :::
 
 ## e sayısının serisi
 
-S18'de pozitif terimli başka bir seriyle karşılaşılmıştı. $s_j = 1 + 1 + \frac1{2!} + \dots + \frac1{j!}$ olsun. @thm:enum-series gereğince $s_j < e \le s_j + \frac{1}{j! \cdot j}$ olur. Böylece $|s_j - e| \le \frac1{j! \cdot j} \le \frac1j$ olur ve kısmi toplamlar $e$'nin yakınında yerleşir:
+S18'de pozitif terimli başka bir seriyle karşılaşılmıştı. $s_j = 1 + 1 + \frac1{2!} + \dots + \frac1{j!}$ olsun. @thm:enum-series gereğince $s_j < e \le s_j + \frac{1}{j! \cdot j}$ olur. Böylece $|s_j - e| \le \frac1{j! \cdot j} \le \frac1j$ olur ve kısmi toplamlar $e$'ye yakınsar:
 $$ 1 + 1 + \frac1{2!} + \frac1{3!} + \frac1{4!} + \dots = e. $$
-Kısmi toplamlar hızla yerleşir. $\frac1{10!}$'e kadar on bir terim, $e$'yi yedi ondalık basamakla verir: $2.7182818$.
+Kısmi toplamlar hızla yakınsar. $\frac1{10!}$'e kadar on bir terim, $e$'yi yedi ondalık basamakla verir: $2.7182818$.
 
 ## Karşılaştırma testi
 

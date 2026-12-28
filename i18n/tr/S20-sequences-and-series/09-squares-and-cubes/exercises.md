@@ -39,11 +39,11 @@ Her $n \ge 1$ için $1^2 + 3^2 + \dots + (2n - 1)^2 = \frac{n(2n - 1)(2n + 1)}{3
 :::
 
 ::: exercise exr:sqc-rect-pile {level=2}
-Bir kutu yığınında her kat bir dikdörtgendir. En üst kat 1'e 2 kutu, sonraki kat 2'ye 3 kutu ve böyle devam eder. $k$. kat $k$'ye $k + 1$ kutudur. (a) $n$ katlı bir yığında kaç kutu vardır? (b) En alt katı 5'e 6 olan bir yığında kaç kutu vardır?
+Bir kutu yığınında her kat bir dikdörtgendir. En üst kat $1 \times 2$ kutu, sonraki kat $2 \times 3$ kutu ve böyle devam eder. $k$. kat $k \times (k + 1)$ kutudur. (a) $n$ katlı bir yığında kaç kutu vardır? (b) En alt katı $5 \times 6$ olan bir yığında kaç kutu vardır?
 :::
 
 ::: exercise exr:sqc-chessboard {level=2}
-$n$'ye $n$ birim kareden oluşan bir tahtada her boyuttan toplam kaç kare bulabilirsiniz? Önce kenarı $k$ olan kareleri sayın. 8'e 8'lik bir satranç tahtasında kaç kare vardır?
+$n \times n$ birim kareden oluşan bir tahtada her boyuttan toplam kaç kare bulabilirsiniz? Önce kenarı $k$ olan kareleri sayın. $8 \times 8$ boyutlarındaki bir satranç tahtasında kaç kare vardır?
 :::
 
 ::: exercise exr:sqc-odd-cubes {level=2}
@@ -71,7 +71,7 @@ $(k + 1)^5 - k^5$ ifadesini ve @sec:sqc-telescoping kısmındaki yöntemi kullan
 :::
 
 ::: exercise exr:sqc-rectangles {level=3}
-$n$'ye $n$ birim kareden oluşan bir ızgara, $n + 1$ yatay ve $n + 1$ düşey doğruyla çizilmiştir. Izgarada her boyuttan kaç dikdörtgen vardır? Cevabın $1^3 + 2^3 + \dots + n^3$ olduğunu gösterin.
+$n \times n$ birim kareden oluşan bir ızgara, $n + 1$ yatay ve $n + 1$ düşey doğruyla çizilmiştir. Izgarada her boyuttan kaç dikdörtgen vardır? Cevabın $1^3 + 2^3 + \dots + n^3$ olduğunu gösterin.
 :::
 
 ::: exercise exr:sqc-spread {level=3}

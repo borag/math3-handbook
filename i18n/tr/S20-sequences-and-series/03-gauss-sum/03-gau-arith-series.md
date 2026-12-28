@@ -19,7 +19,7 @@ Yani $S_1 = a_1$, $S_2 = a_1 + a_2$, $S_3 = a_1 + a_2 + a_3$ ve böyle devam ede
 $1, 2, 3, \dots$ dizisinin toplamları, @sec:gau-triangular kısmındaki 1, 3, 6, 10, ... üçgensel sayılarıdır.
 
 ::: definition def:gau-arith-series (Aritmetik seri)
-$3 + 5 + 7 + \dots + 13$ gibi, bir aritmetik dizinin terimlerinin toplamına **aritmetik seri** denir. Bu bölümde serinin bir son terimi vardır. Son terimi olmayan bir toplamın ne anlama geldiğini Bölüm 10 sorar.
+$3 + 5 + 7 + \dots + 13$ gibi, bir aritmetik dizinin terimlerinin toplamına **aritmetik seri** denir. Okul kitapları bu toplama dizinin ilk $n$ teriminin toplamı der ve $S_n$ ile gösterir. Bu bölümde serinin bir son terimi vardır. Son terimi olmayan bir toplamın ne anlama geldiğini Bölüm 10 sorar.
 :::
 
 ## İki formül
@@ -31,7 +31,7 @@ $3, 5, 7, 9, 11, 13$ çubukları koyu, baş aşağı çevrilmiş kopyası açık
 :::
 
 ::: theorem thm:gau-sum (Aritmetik serinin toplamı)
-$a_1, a_2, \dots$, adımı $d$ olan bir aritmetik dizi olsun. Her $n \ge 1$ doğal sayısı için şu eşitlik vardır:
+$a_1, a_2, \dots$, ortak farkı $d$ olan bir aritmetik dizi olsun. Her $n \ge 1$ doğal sayısı için şu eşitlik geçerlidir:
 $$ S_n = \frac{n(a_1 + a_n)}{2} = \frac{n\left(2a_1 + (n - 1)d\right)}{2}. $$
 :::
 
@@ -43,15 +43,15 @@ $$ a_k + a_{n + 1 - k} = a_1 + (k - 1)d + a_1 + (n - k)d = 2a_1 + (n - 1)d = a_1
 Böylece $n$ sütunun her birinin toplamı $a_1 + a_n$ olur ve $2S_n = n(a_1 + a_n)$ elde ederiz. İkinci biçim için ilkinde $a_n = a_1 + (n - 1)d$ yazın.
 :::
 
-İlk ve son terimi biliyorsanız birinci biçimi, ilk terimi ve adımı biliyorsanız ikinci biçimi kullanın. $a_1 = 1$ ve $d = 1$ için iki biçim de @prop:gau-first-n içindeki $\frac{n(n + 1)}{2}$ formülünü verir.
+İlk ve son terimi biliyorsanız birinci biçimi, ilk terimi ve ortak farkı biliyorsanız ikinci biçimi kullanın. $a_1 = 1$ ve $d = 1$ için iki biçim de @prop:gau-first-n içindeki $\frac{n(n + 1)}{2}$ formülünü verir.
 
-@prop:gau-first-n kullanan ikinci bir ispat da var. Her terim, $a_1$ ile $d$ büyüklüğündeki bazı adımların toplamıdır:
+@prop:gau-first-n kullanan ikinci bir ispat da var. Her terim, $a_1$ ile her biri $d$ olan adımların toplamıdır:
 $$ S_n = n a_1 + d\left(0 + 1 + 2 + \dots + (n - 1)\right) = n a_1 + d \cdot \frac{(n - 1)n}{2}. $$
 Bu yine ikinci biçimdir.
 
 ## Terimlerin aritmetik ortalaması
 
-Birinci formülü $n$'ye bölün: $n$ terimin [[mean|aritmetik ortalaması]] $\frac{S_n}{n} = \frac{a_1 + a_n}{2}$ olur. Yani bütün terimlerin ortalaması, ilk ve son terimin ortalamasıdır. @fig:gau-balance nedenini gösteriyor. Terimler, ortalamanın altında ve üstünde eşit uzaklıklarda çiftler hâlinde durur, bu yüzden uzaklıklar birbirini götürür. Sözle söylersek, toplam terim sayısı çarpı ilk ve son terimin ortalamasıdır.
+Birinci formülü $n$'ye bölün: $n$ terimin [[mean|aritmetik ortalaması]] $\frac{S_n}{n} = \frac{a_1 + a_n}{2}$ olur. Yani bütün terimlerin ortalaması, ilk ve son terimin ortalamasıdır. @fig:gau-balance nedenini gösteriyor. Terimler, ortalamanın iki yanında, ona eşit uzaklıklarda, çiftler hâlinde durur, bu yüzden uzaklıklar birbirini götürür. Sözle söylersek, toplam terim sayısı çarpı ilk ve son terimin ortalamasıdır.
 
 ::: figure fig:gau-balance {fig=s20-gau-balance width=0.85}
 $4, 7, 10, 13, 16, 19, 22$ terimleri nokta olarak. Kesikli çizgi $\frac{4 + 22}{2} = 13$ ortalamasındadır. İlk ve son terim ondan 9, ikinci ve sondan ikinci terim 6 uzaktadır ve böyle sürer. Toplam $7 \cdot 13 = 91$'dir.
@@ -88,7 +88,7 @@ $p$ ve $q$ sayı olsun. Bir dizinin toplamları her $n \ge 1$ için $S_n = pn^2 
 :::
 
 ::: proof
-Önce $a_1 = S_1 = p + q$. $n \ge 2$ için şu eşitlik vardır:
+Önce $a_1 = S_1 = p + q$. $n \ge 2$ için şu eşitlik geçerlidir:
 $$ a_n = S_n - S_{n - 1} = pn^2 + qn - p(n - 1)^2 - q(n - 1) = 2pn - p + q. $$
 Bu, $n = 1$ için de $a_1 = p + q$ verir. O zaman her $n$ için $a_{n + 1} - a_n = 2p(n + 1) - 2pn = 2p$ olur, yani dizi $2p$ adımlı aritmetik bir dizidir.
 :::
@@ -98,7 +98,7 @@ Bu, $n = 1$ için de $a_1 = p + q$ verir. O zaman her $n$ için $a_{n + 1} - a_n
 ::: example ex:gau-largest (Toplam ne zaman en büyüktür?)
 $19, 17, 15, \dots$ dizisinde $a_1 = 19$ ve $d = -2$'dir. Toplamları şudur:
 $$ S_n = \frac{n\left(38 - 2(n - 1)\right)}{2} = n(20 - n) = 20n - n^2. $$
-Terimler $a_{10} = 1$'e kadar pozitiftir, $a_{11} = -1$'den sonra negatiftir. Yani toplamlar $S_{10}$'a kadar artar, sonra azalır. En büyük toplam $S_{10} = 10 \cdot 10 = 100$'dür. $S_{20} = 0$ olduğu için 20 terim, $19 + (-19)$ gibi çiftler hâlinde birbirini götürür. @fig:gau-parabola toplamları bir parabol üzerinde noktalar olarak gösteriyor.
+Terimler $a_{10} = 1$'e kadar pozitif, $a_{11} = -1$'den başlayarak negatiftir. Yani toplamlar $S_{10}$'a kadar artar, sonra azalır. En büyük toplam $S_{10} = 10 \cdot 10 = 100$'dür. $S_{20} = 0$ olduğu için 20 terim, $19 + (-19)$ gibi çiftler hâlinde birbirini götürür. @fig:gau-parabola toplamları bir parabol üzerinde noktalar olarak gösteriyor.
 :::
 
 ::: figure fig:gau-parabola {fig=s20-gau-parabola width=0.85}

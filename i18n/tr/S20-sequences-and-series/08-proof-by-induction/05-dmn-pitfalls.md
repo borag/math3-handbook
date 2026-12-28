@@ -10,7 +10,7 @@ Tümevarımla ispat iki parçaya da ihtiyaç duyar. Bu kısım, parçalardan bir
 
 ## Başlangıcı olmayan bir adım
 
-$P(n)$, “$n^2 + n$ tek sayıdır” ifadesi olsun. Adım işler. $n^2 + n$ tek sayı ise
+$P(n)$, “$n^2 + n$ tek sayıdır” önermesi olsun. Adım işler. $n^2 + n$ tek sayı ise
 $$ (n + 1)^2 + (n + 1) = (n^2 + n) + 2(n + 1) $$
 sayısı tek sayı ile çift sayının toplamıdır, yani tek sayıdır. Ama $P(1)$ “2 tek sayıdır” der ve bu yanlıştır. Gerçekte $n^2 + n = n(n + 1)$ her zaman çifttir, çünkü ardışık iki sayıdan biri çifttir. Bu, @fig:dmn-dominoes içindeki resmin (b) parçasıdır: sıra hazırdır ama hiçbir domino devrilmez.
 
@@ -32,14 +32,14 @@ Adım, iki grupta da bulunan bir at kullanır. @fig:dmn-horses içindeki (b) res
 
 ## Daha güçlü bir adım
 
-Bazen $P(n + 1)$, $P(n)$'den çıkmaz ama daha önceki ifadelerden çıkar. Örneğin $360 = 8 \cdot 45$ olur. 360'ı asal çarpanlarına ayırmak için 8'i ve 45'i ayırırız ve bunlar 359'dan çok uzaktır.
+Bazen $P(n + 1)$, $P(n)$'den çıkmaz ama daha önceki önermelerden çıkar. Örneğin $360 = 8 \cdot 45$ olur. 360'ı asal çarpanlarına ayırmak için 8'i ve 45'i ayırırız ve bunlar 359'dan çok uzaktır.
 
 ::: theorem thm:dmn-strong (Daha önceki bütün durumlarla tümevarım)
-Her $n \ge m$ doğal sayısı için $P(n)$ bir ifade olsun. $P(m)$'nin doğru olduğunu ve her $n \ge m$ için $P(m), P(m + 1), \dots, P(n)$ ifadelerinin hepsi doğruysa $P(n + 1)$'in de doğru olduğunu varsayın. O zaman her $n \ge m$ için $P(n)$ doğrudur.
+Her $n \ge m$ doğal sayısı için $P(n)$ bir açık önerme olsun. $P(m)$'nin doğru olduğunu ve her $n \ge m$ için $P(m), P(m + 1), \dots, P(n)$ önermelerinin hepsi doğruysa $P(n + 1)$'in de doğru olduğunu varsayın. O zaman her $n \ge m$ için $P(n)$ doğrudur.
 :::
 
 ::: proof
-$Q(n)$, “$P(m), P(m + 1), \dots, P(n)$ ifadelerinin hepsi doğrudur” ifadesi olsun. O zaman $Q(m)$, $P(m)$'dir ve doğrudur. $Q(n)$ doğruysa varsayıma göre $P(n + 1)$ doğrudur, dolayısıyla $Q(n + 1)$ de doğrudur. @thm:dmn-from-m gereğince $Q(n)$ her $n \ge m$ için doğrudur, $P(n)$ de öyle.
+$Q(n)$, “$P(m), P(m + 1), \dots, P(n)$ önermelerinin hepsi doğrudur” önermesi olsun. O zaman $Q(m)$, $P(m)$'dir ve doğrudur. $Q(n)$ doğruysa varsayıma göre $P(n + 1)$ doğrudur, dolayısıyla $Q(n + 1)$ de doğrudur. @thm:dmn-from-m gereğince $Q(n)$ her $n \ge m$ için doğrudur, $P(n)$ de öyle.
 :::
 
 Bu biçime güçlü tümevarım denir. İspatladığı şey bakımından daha güçlü değildir ama hipotezi kullanılacak daha fazla şey verir.
@@ -83,7 +83,7 @@ Tümevarımla özdeşlik her $n \ge 1$ için doğrudur.
 Adım, $n$ için olan ifadeyi $n + 1$ için olan ifadeye dönüştürür ve bu sırada işaret tersine döner. Bölüm 7'deki tabloda işaretin değişmesinin nedeni budur.
 
 ::: check chk:dmn-pitfalls
-1. $P(n)$, “$n = n + 1$” ifadesi olsun. $P(n)$'nin $P(n + 1)$'i gerektirdiğini gösterin. $P(n)$ neden yanlıştır?
+1. $P(n)$, “$n = n + 1$” önermesi olsun. $P(n)$'nin $P(n + 1)$'i gerektirdiğini gösterin. $P(n)$ neden yanlıştır?
 2. Atlarla ilgili ispatta adım hangi $n$ için işe yarar?
 3. 84 için bir çarpan ağacı çizin.
 4. Cassini özdeşliğini $n = 9$ için $F_8 = 21$, $F_9 = 34$ ve $F_{10} = 55$ ile kontrol edin.

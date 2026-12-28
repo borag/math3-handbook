@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S8'de tek sayıları noktalarla toplamıştınız: $1 + 3 = 4$, $1 + 3 + 5 = 9$, $1 + 3 + 5 + 7 = 16$. Toplamlar kare sayılara benziyordu. Şimdi bunların her zaman kare sayı olduğunu ispatlayabiliriz, çünkü tek sayılar adımı 2 olan bir aritmetik dizi oluşturur.
+S8'de tek sayıları noktalarla toplamıştınız: $1 + 3 = 4$, $1 + 3 + 5 = 9$, $1 + 3 + 5 + 7 = 16$. Toplamlar kare sayılara benziyordu. Şimdi bunların her zaman kare sayı olduğunu ispatlayabiliriz, çünkü tek sayılar ortak farkı 2 olan bir aritmetik dizi oluşturur.
 
 ## Tek sayıların toplamı
 
 Tek sayılar $1, 3, 5, 7, \dots$ biçimindedir ve $n$. tek sayı $1 + (n - 1) \cdot 2 = 2n - 1$ olur.
 
 ::: proposition prop:gau-odd (İlk $n$ tek sayının toplamı)
-Her $n \ge 1$ doğal sayısı için şu eşitlik vardır:
+Her $n \ge 1$ doğal sayısı için şu eşitlik geçerlidir:
 $$ 1 + 3 + 5 + \dots + (2n - 1) = n^2. $$
 :::
 
@@ -24,7 +24,7 @@ Bu toplam, $n$ terimli bir aritmetik seridir. İlk terimi 1, son terimi $2n - 1$
 @fig:gau-gnomons (a) nedeni bir resimle gösteriyor. Bir kareyle başlayın. Ondan sonra gelen her tek sayı, bir önceki karenin çevresini saran bir L şeklidir. Kenarı $k$ olan bir karenin çevresindeki L şeklinde üstte $k$ kare, yanda $k$ kare ve köşede 1 kare vardır: $2k + 1$ kare. Böylece her L şekli bir kareyi bir sonraki kareye dönüştürür.
 
 ::: figure fig:gau-gnomons {fig=s20-gau-gnomons width=1}
-(a) 1, 3, 5, 7 ve 9 kareli L şekilleri kenarı 5 olan bir kareyi doldurur, yani $1 + 3 + 5 + 7 + 9 = 25$. (b) 2, 4, 6 ve 8 kareli L şekilleri 4'e 5 boyutunda bir dikdörtgeni doldurur, yani $2 + 4 + 6 + 8 = 20$.
+(a) 1, 3, 5, 7 ve 9 kareli L şekilleri kenarı 5 olan bir kareyi doldurur, yani $1 + 3 + 5 + 7 + 9 = 25$. (b) 2, 4, 6 ve 8 kareli L şekilleri $4 \times 5$ boyutlarında bir dikdörtgeni doldurur, yani $2 + 4 + 6 + 8 = 20$.
 :::
 
 ## Çift sayıların toplamı
@@ -32,7 +32,7 @@ Bu toplam, $n$ terimli bir aritmetik seridir. İlk terimi 1, son terimi $2n - 1$
 $2, 4, 6, \dots, 2n$ çift sayıları, $1, 2, 3, \dots, n$ sayılarının iki katıdır. Bu yüzden toplamları bir üçgensel sayının iki katıdır.
 
 ::: proposition prop:gau-even (İlk $n$ çift sayının toplamı)
-Her $n \ge 1$ doğal sayısı için şu eşitlik vardır:
+Her $n \ge 1$ doğal sayısı için şu eşitlik geçerlidir:
 $$ 2 + 4 + 6 + \dots + 2n = n(n + 1). $$
 :::
 
@@ -42,7 +42,7 @@ $$ 2 + 4 + 6 + \dots + 2n = n(n + 1). $$
 
 @fig:gau-gnomons (b) içinde çift sayıların L şekilleri kare yerine dikdörtgenler oluşturur. $k$'ye $k + 1$ kareli dikdörtgen, $2(k + 1)$ kare eklediğimizde $k + 1$'e $k + 2$ kareli dikdörtgene dönüşür.
 
-İki toplam birbirine uyar. İlk $2n$ doğal sayı, ilk $n$ tek sayıdan ve ilk $n$ çift sayıdan oluşur, bu yüzden $n^2 + n(n + 1) = T_{2n}$ olur. Kontrol edin: $n^2 + n^2 + n = 2n^2 + n = \frac{2n(2n + 1)}{2}$.
+İki toplam birbirine uyar. İlk $2n$ sayma sayısı, ilk $n$ tek sayıdan ve ilk $n$ pozitif çift sayıdan oluşur, bu yüzden $n^2 + n(n + 1) = T_{2n}$ olur. Kontrol edin: $n^2 + n^2 + n = 2n^2 + n = \frac{2n(2n + 1)}{2}$.
 
 ## Bloklar hâlinde tek sayılar
 
@@ -61,7 +61,7 @@ Her $n \ge 1$ doğal sayısı için, ilk $n$ tek sayının toplamı, sonraki $n$
 :::
 
 ::: example ex:gau-falling (Düşen bir taş)
-Bir taş durgun hâlden düşüyor ve havanın etkisini yok sayıyoruz. İlk saniyede yaklaşık 4.9 m düşer. Sonraki her saniyede, bir önceki saniyeden 9.8 m daha fazla düşer. Böylece her saniyede alınan yollar 4.9 m, 14.7 m, 24.5 m, 34.3 m diye gider: 4.9 m çarpı 1, 3, 5, 7 tek sayıları.
+Bir taş durgun hâlden düşüyor ve hava direncini yok sayıyoruz. İlk saniyede yaklaşık 4.9 m düşer. Sonraki her saniyede, bir önceki saniyeden 9.8 m daha fazla düşer. Böylece her saniyede alınan yollar 4.9 m, 14.7 m, 24.5 m, 34.3 m diye gider: 4.9 m çarpı 1, 3, 5, 7 tek sayıları.
 
 $n$ saniye sonra taş, @prop:gau-odd gereğince $4.9 \cdot \left(1 + 3 + \dots + (2n - 1)\right) = 4.9n^2$ metre düşmüş olur. 3 saniye sonra bu $4.9 \cdot 9 = 44.1$ m eder. @fig:gau-falling ilk 4 saniyeyi gösteriyor. @prop:gau-third gereğince taş, 3. ve 4. saniyelerde, 1. ve 2. saniyelerde düştüğünün 3 katı kadar yol alır.
 :::

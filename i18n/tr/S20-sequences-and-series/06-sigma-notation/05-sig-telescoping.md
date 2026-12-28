@@ -17,11 +17,11 @@ Birinci parantezdeki $+2^2$, ikinci parantezdeki $-2^2$'yi götürür. $+3^2$, $
 ::: definition def:sig-telescoping (Teleskopik toplam)
 Şu biçimdeki bir toplama **teleskopik toplam** denir:
 $$ \sum_{k=1}^{n} \left(b_{k+1} - b_k\right), $$
-burada her terim, tek bir $(b_k)$ dizisinin iki komşu teriminin farkıdır.
+burada her terim, tek bir $(b_k)$ dizisinin ardışık iki teriminin farkıdır.
 :::
 
-::: theorem thm:sig-telescope (Teleskopik toplam katlanır)
-Her $(b_k)$ dizisi ve her $n \ge 1$ doğal sayısı için şu eşitlik vardır:
+::: theorem thm:sig-telescope (Teleskopik toplamın değeri)
+Her $(b_k)$ dizisi ve her $n \ge 1$ doğal sayısı için şu eşitlik geçerlidir:
 $$ \sum_{k=1}^{n} \left(b_{k+1} - b_k\right) = b_{n+1} - b_1. $$
 :::
 
@@ -44,7 +44,7 @@ Teoremi kullanmak için $a_k$ terimini $b_{k+1} - b_k$ farkı olarak görmemiz g
 ::: example ex:sig-unit-fractions (Katlanan kesirler)
 $\sum_{k=1}^{n} \frac{1}{k(k + 1)}$ toplamını hesaplayın. Her $k \ge 1$ için
 $$ \frac1k - \frac{1}{k + 1} = \frac{(k + 1) - k}{k(k + 1)} = \frac{1}{k(k + 1)}. $$
-Demek ki terim, $b_k = \frac1k$ olmak üzere $b_k - b_{k+1}$'dir. Bu, @thm:sig-telescope içindeki biçimin eksi işaretlisidir, dolayısıyla şu eşitlik vardır:
+Demek ki terim, $b_k = \frac1k$ olmak üzere $b_k - b_{k+1}$'dir. Bu, @thm:sig-telescope içindeki biçimin eksi işaretlisidir, dolayısıyla şu eşitlik geçerlidir:
 $$ \sum_{k=1}^{n} \frac{1}{k(k + 1)} = -\left(b_{n+1} - b_1\right) = 1 - \frac{1}{n + 1} = \frac{n}{n + 1}. $$
 $n = 4$ için: $\frac12 + \frac16 + \frac{1}{12} + \frac{1}{20} = \frac{30 + 10 + 5 + 3}{60} = \frac{48}{60} = \frac45$.
 :::
@@ -56,13 +56,13 @@ $n = 4$ için: $\frac12 + \frac16 + \frac{1}{12} + \frac{1}{20} = \frac{30 + 10 
 :::
 
 ::: example ex:sig-again-gauss (Gauss dördüncü kez)
-Her $k$ için $(k + 1)^2 - k^2 = 2k + 1$. Bu yüzden $b_k = k^2$ ile @thm:sig-telescope gereğince şu eşitlik vardır:
+Her $k$ için $(k + 1)^2 - k^2 = 2k + 1$. Bu yüzden $b_k = k^2$ ile @thm:sig-telescope gereğince şu eşitlik geçerlidir:
 $$ \sum_{k=1}^{n} (2k + 1) = (n + 1)^2 - 1 = n^2 + 2n. $$
 Kurallara göre sol taraf $2\sum_{k=1}^{n} k + n$'dir. Demek ki $2\sum_{k=1}^{n} k = n^2 + n$ ve bir kez daha $\sum_{k=1}^{n} k = \frac{n(n + 1)}{2}$ bulunur. Bölüm 9, karelerin toplamını bulmak için aynı fikri $(k + 1)^3 - k^3$ ile kullanır.
 :::
 
-::: example ex:sig-powers-fold (Kuvvetlerin toplamı katlanarak)
-$r \ne 1$ olsun. O zaman $r^{k+1} - r^k = r^k(r - 1)$ olur. $b_k = r^k$ ve indis 0'dan başlamak üzere @thm:sig-telescope gereğince şu eşitlik vardır:
+::: example ex:sig-powers-fold (Kuvvetlerin teleskopik toplamı)
+$r \ne 1$ olsun. O zaman $r^{k+1} - r^k = r^k(r - 1)$ olur. $b_k = r^k$ ve indis 0'dan başlamak üzere @thm:sig-telescope gereğince şu eşitlik geçerlidir:
 $$ (r - 1)\sum_{k=0}^{n-1} r^k = \sum_{k=0}^{n-1} \left(r^{k+1} - r^k\right) = r^n - 1. $$
 $r - 1$'e bölün, @prop:cmpd-sum önermesini yeniden elde edersiniz. S18'deki “$r$ ile çarpın ve çıkarın” ispatı da aynı sadeleşmedir.
 :::
@@ -71,9 +71,9 @@ $r - 1$'e bölün, @prop:cmpd-sum önermesini yeniden elde edersiniz. S18'deki �
 Ayşe, $\sum_{k=1}^{n} \left(\frac1k - \frac{1}{k + 2}\right)$ toplamını hesaplıyor ve $1 - \frac{1}{n + 2}$ yazıyor. Oysa terimler iki adım uzaktan birbirini götürür. Hepsini yazın: $\left(1 - \frac13\right) + \left(\frac12 - \frac14\right) + \left(\frac13 - \frac15\right) + \dots$. Başta iki terim kalır, $1 + \frac12$, sonda da iki terim kalır, $-\frac{1}{n + 1} - \frac{1}{n + 2}$. Sadeleştirmeden önce ilk üç terimi ve son üç terimi yazın.
 :::
 
-## Toplamlar farkları geri alır
+## Toplam ve fark alma birbirinin ters işlemidir
 
-Her toplam bir teleskopik toplamdır. $S_0 = 0$ olmak üzere $S_n = \sum_{k=1}^{n} a_k$, bir dizinin toplamları olsun. Bölüm 3'te $a_k = S_k - S_{k-1}$ olduğunu gördük. Yani $a_k$ terimi iki komşu toplamın farkıdır ve @thm:sig-telescope bize $S_n - S_0 = S_n$'yi geri verir.
+Her toplam bir teleskopik toplamdır. $S_0 = 0$ olmak üzere $S_n = \sum_{k=1}^{n} a_k$, bir dizinin toplamları olsun. Bölüm 3'te $a_k = S_k - S_{k-1}$ olduğunu gördük. Yani $a_k$ terimi ardışık iki toplamın farkıdır ve @thm:sig-telescope bize $S_n - S_0 = S_n$'yi geri verir.
 
 Bunun bir yararı var. Toplamlar için bir $F(n)$ formülü tahmin edebilirsek onu farklarla kontrol edebiliriz.
 
@@ -82,17 +82,17 @@ $F(0) = 0$ olsun ve her $k \ge 1$ için $F(k) - F(k - 1) = a_k$ olsun. O zaman h
 :::
 
 ::: proof
-$b_k = F(k - 1)$ ile @thm:sig-telescope gereğince şu eşitlik vardır:
+$b_k = F(k - 1)$ ile @thm:sig-telescope gereğince şu eşitlik geçerlidir:
 $$ \sum_{k=1}^{n} a_k = \sum_{k=1}^{n} \left(F(k) - F(k - 1)\right) = F(n) - F(0) = F(n). $$
 :::
 
 ::: example ex:sig-test-guess (Bir tahmini kontrol edin)
-Minh, $\sum_{k=1}^{n} (3k^2 - 3k + 1) = n^3$ olduğunu tahmin ediyor. $F(n) = n^3$ olsun. O zaman $F(0) = 0$ olur ve şu eşitlik vardır:
+Minh, $\sum_{k=1}^{n} (3k^2 - 3k + 1) = n^3$ olduğunu tahmin ediyor. $F(n) = n^3$ olsun. O zaman $F(0) = 0$ olur ve şu eşitlik geçerlidir:
 $$ F(k) - F(k - 1) = k^3 - (k^3 - 3k^2 + 3k - 1) = 3k^2 - 3k + 1. $$
 Demek ki tahmin her $n$ için doğrudur. $n = 3$ için: $1 + 7 + 19 = 27$.
 :::
 
-Bölüm 1'de bir dizinin farklar dizisini aldık. Burada bir diziyi toplayıp toplamlarını bulduk. Bu iki işlem, çıkarmanın toplamayı geri alması gibi birbirini geri alır: toplamların farkları terimleri geri verir, farkların toplamı da başlangıçtan sona olan değişimi geri verir.
+Bölüm 1'de bir dizinin farklar dizisini aldık. Burada bir diziyi toplayıp toplamlarını bulduk. Bu iki işlem, toplama ile çıkarma gibi, birbirinin tersidir: toplamların farkları terimleri geri verir, farkların toplamı da başlangıçtan sona olan değişimi geri verir.
 
 ::: check chk:sig-telescoping
 1. $\sum_{k=1}^{20} \left(\sqrt{k + 1} - \sqrt{k}\right)$ toplamını hesaplayın.

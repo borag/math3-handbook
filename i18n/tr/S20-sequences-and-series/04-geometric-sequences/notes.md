@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Bölüm 2'deki eski Mısır parşömeni olan Rhind papirüsünde de bir geometrik dizi vardır. 79. problem, ilk terimi 7 ve ortak oranı 7 olan 7, 49, 343, 2401 ve 16 807 olmak üzere beş terimi sıralar. Papirüste ev, kedi, fare, kılçıklı buğday ve hekat sözcükleri terimlerin yanında yer alır [@chace1927, s. 112]. Bir okumaya göre 7 evin her birinde 7 kedi vardır, her kedi 7 fare yer ve böyle devam eder. Yazıcı beş terimi toplar. Bunu yapmanın kısa bir yolunu Bölüm 5 gösterir.
+Bölüm 2'deki eski Mısır metni olan Rhind papirüsünde de bir geometrik dizi vardır. 79. problem, ilk terimi 7 ve ortak oranı 7 olan 7, 49, 343, 2401 ve 16 807 olmak üzere beş terimi sıralar. Papirüste ev, kedi, fare, kavılca ve hekat sözcükleri terimlerin yanında yer alır [@chace1927, s. 112]. Bir okumaya göre 7 evin her birinde 7 kedi vardır, her kedi 7 fare yer ve böyle devam eder. Yazman beş terimi toplar. Bunu yapmanın kısa bir yolunu Bölüm 5 gösterir.
 
 Öklid, *Elemanlar* adlı eserinin VIII. ve IX. kitaplarında “sürekli orantı” içindeki sayıları, yani bizim geometrik dizilerimizi inceledi. Örneğin VIII. kitap, iki kare sayı arasında tek bir orta orantılı sayı bulunduğunu ispatlar [@joyce1996viii11]. Bu, @prop:gsq-middle önermesinin $c^2, cd, d^2$ durumudur.
 

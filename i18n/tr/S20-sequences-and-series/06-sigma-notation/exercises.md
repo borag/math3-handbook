@@ -83,5 +83,5 @@ $S = \sum_{k=1}^{n} k \cdot 2^k$ olsun. $2S$'yi bir toplam olarak yazın, indisi
 ## Konuşalım
 
 1. $\sum_{k=1}^{10} k^2$, $1 + 4 + 9 + \dots + 100$ yazımından daha kolay okunuyor mu? Üç noktayı ne zaman, $\sum$ işaretini ne zaman kullanırsınız?
-2. Euler fark için $\Delta$, toplam için $\Sigma$ yazdı (notlara bakın). S ve D harflerinin Yunanca biçimleri neden iyi seçimlerdir (İngilizcede “sum” toplam, “difference” fark demektir)? Matematikte bir sözcüğün ilk harfinden gelen başka işaretler bulun.
+2. Euler fark için $\Delta$, toplam için $\Sigma$ yazdı (notlara bakın). S ve D harflerinin Yunanca biçimleri neden iyi seçimlerdir (Latincede “summa” toplam, “differentia” fark demektir)? Matematikte bir sözcüğün ilk harfinden gelen başka işaretler bulun.
 3. Teleskopik bir toplam, bir teleskop gibi katlanır. Bunun için başka bir resim bulabilir misiniz? Örneğin bir el merdiveninden, bir merdivenden ya da bir yürüyüşten.

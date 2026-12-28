@@ -11,7 +11,7 @@ Uzun bir toplam çoğu zaman bildiğimiz daha basit toplamlardan oluşur. Bu kı
 ## Sabitler ve çarpanlar
 
 ::: proposition prop:sig-constant (Sabit terim)
-Her $c$ sayısı ve her $n \ge 1$ doğal sayısı için şu eşitlik vardır:
+Her $c$ sayısı ve her $n \ge 1$ doğal sayısı için şu eşitlik geçerlidir:
 $$ \sum_{k=1}^{n} c = nc. $$
 :::
 
@@ -20,7 +20,7 @@ $$ \sum_{k=1}^{n} c = nc. $$
 :::
 
 ::: proposition prop:sig-factor (Ortak çarpan)
-Her $c$ sayısı için şu eşitlik vardır:
+Her $c$ sayısı için şu eşitlik geçerlidir:
 $$ \sum_{k=m}^{n} c\,a_k = c \sum_{k=m}^{n} a_k. $$
 :::
 
@@ -47,11 +47,11 @@ Sol taraf $(a_m + b_m) + (a_{m+1} + b_{m+1}) + \dots + (a_n + b_n)$'dir. Toplama
 Beş sütun. $k$. sütunda koyu bir $a_k = k$ parçası ve üstünde açık renkli bir $b_k = 2$ parçası var. Toplam alan $\sum_{k=1}^{5} (k + 2) = 25$'tir. Koyu parçalar $\sum_{k=1}^{5} k = 15$, açık parçalar $\sum_{k=1}^{5} 2 = 10$ verir.
 :::
 
-Bu üç kural birlikte toplamın doğrusal olduğunu söyler: $c$ ve $d$ sayıları için şu eşitlik vardır:
+Bu üç kural birlikte toplamın doğrusal olduğunu söyler: $c$ ve $d$ sayıları için şu eşitlik geçerlidir:
 $$ \sum_{k=m}^{n} \left(c\,a_k + d\,b_k\right) = c\sum_{k=m}^{n} a_k + d\sum_{k=m}^{n} b_k. $$
 
 ::: example ex:sig-linear (Kuralları kullanın)
-$\sum_{k=1}^{20} (3k + 2)$ toplamını hesaplayın. Kurallara göre şu eşitlik vardır:
+$\sum_{k=1}^{20} (3k + 2)$ toplamını hesaplayın. Kurallara göre şu eşitlik geçerlidir:
 $$ \sum_{k=1}^{20} (3k + 2) = 3 \sum_{k=1}^{20} k + \sum_{k=1}^{20} 2 = 3 \cdot \frac{20 \cdot 21}{2} + 20 \cdot 2 = 630 + 40 = 670. $$
 @thm:gau-sum ile kontrol edin: terimler 5'ten 62'ye gider, bu yüzden toplam $\frac{20(5 + 62)}{2} = 670$'tir.
 :::
@@ -59,7 +59,7 @@ $$ \sum_{k=1}^{20} (3k + 2) = 3 \sum_{k=1}^{20} k + \sum_{k=1}^{20} 2 = 3 \cdot 
 ## Aralığı bölün
 
 ::: proposition prop:sig-split (Aralığı bölün)
-$m \le p < n$ olan doğal sayılar için şu eşitlik vardır:
+$m \le p < n$ olan doğal sayılar için şu eşitlik geçerlidir:
 $$ \sum_{k=m}^{n} a_k = \sum_{k=m}^{p} a_k + \sum_{k=p+1}^{n} a_k. $$
 :::
 
@@ -88,10 +88,10 @@ Kurallar toplamlar ve sabit çarpanlar hakkındadır. Terimlerin çarpımı, bir
 Sara $\sum_{k=1}^{3} k^2 = \left(\sum_{k=1}^{3} k\right)^2$ yazıyor. Sol taraf $1 + 4 + 9 = 14$'tür ama sağ taraf $6^2 = 36$'dır. Aynı şekilde $\sum a_k b_k$, $\left(\sum a_k\right)\left(\sum b_k\right)$ değildir ve $\sum \frac{1}{a_k}$, $\frac{1}{\sum a_k}$ değildir. Bir kuralın yanlış olduğunu göstermek için bir [[counterexample|karşı örnek]] yeter.
 :::
 
-@fig:sig-product nedenini gösteriyor. $(a_1 + a_2 + a_3)(b_1 + b_2 + b_3)$ çarpımını açın. Her $a_i$ her $b_j$ ile buluşur, bu yüzden çarpımda 3'e 3'lük bir ızgaranın her hücresi için bir tane olmak üzere 9 terim vardır. $a_1 b_1 + a_2 b_2 + a_3 b_3$ toplamında ise köşegendeki yalnızca 3 hücre vardır. Diğer 6 hücre eksiktir.
+@fig:sig-product nedenini gösteriyor. $(a_1 + a_2 + a_3)(b_1 + b_2 + b_3)$ çarpımını açın. Her $a_i$ her $b_j$ ile buluşur, bu yüzden çarpımda $3 \times 3$'lük bir tablonun her hücresi için bir tane olmak üzere 9 terim vardır. $a_1 b_1 + a_2 b_2 + a_3 b_3$ toplamında ise köşegendeki yalnızca 3 hücre vardır. Diğer 6 hücre eksiktir.
 
 ::: figure fig:sig-product {fig=s20-sig-product width=0.6}
-$(a_1 + a_2 + a_3)(b_1 + b_2 + b_3)$ çarpımı, 9 hücreli bir ızgara olarak. $i$. satır ve $j$. sütundaki hücre $a_i b_j$'dir. Köşegendeki koyu hücreler $\sum_{k=1}^{3} a_k b_k$ toplamını oluşturur ve 9 hücrenin yalnızca 3'üdür.
+$(a_1 + a_2 + a_3)(b_1 + b_2 + b_3)$ çarpımı, 9 hücreli bir tablo olarak. $i$. satır ve $j$. sütundaki hücre $a_i b_j$'dir. Köşegendeki koyu hücreler $\sum_{k=1}^{3} a_k b_k$ toplamını oluşturur ve 9 hücrenin yalnızca 3'üdür.
 :::
 
 ::: check chk:sig-rules

@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun on birinci yılındaki, yaklaşık 16 ya da 17 yaşındaki öğrenciler içindir. S18'den sonra gelir, bu yüzden öğrenciler üsleri, logaritmaları ve bileşik faizi bilir. S17'den fonksiyonları, S15'ten ikinci dereceden denklemlerin çözümünü bilirler.
+Bu kitap, 11 ve 12. sınıf öğrencileri içindir. Okulda diziler 12. sınıfta işlenir; bu kitap okul programından daha ileri gider. S18'den sonra gelir, bu yüzden öğrenciler üsleri, logaritmaları ve bileşik faizi bilir. S17'den fonksiyonları, S15'ten ikinci dereceden denklemlerin çözümünü bilirler.
 
 ## Kitap ne öğretiyor
 
-Kitap bir diziyi, doğal sayılar üzerinde tanımlı bir fonksiyon olarak ele alır. Bölüm 1 ile 5 arası en basit iki tür incelenir: farkı sabit olan diziler ve oranı sabit olan diziler. Bu dizilerin toplamları için kapalı formüller bulunur. İspatlar klasik olanlardır: aritmetik seri için toplamın baştan sona ve sondan başa yazılması, geometrik seri için toplamın oranla çarpılıp çıkarılması. Bölüm 5 geometrik toplamı birikim planlarına ve kredilere uygular ve S18'deki bileşik faize dayanır.
+Kitap bir diziyi, pozitif tam sayılar üzerinde tanımlı bir fonksiyon olarak ele alır. Bölüm 1'den 5'e kadar en basit iki tür incelenir: farkı sabit olan diziler ve oranı sabit olan diziler. Bu dizilerin toplamları için kapalı formüller bulunur. İspatlar klasik olanlardır: aritmetik seri için toplamın baştan sona ve sondan başa yazılması, geometrik seri için toplamın oranla çarpılıp çıkarılması. Bölüm 5 geometrik toplamı birikim planlarına ve kredilere uygular ve S18'deki bileşik faize dayanır.
 
 Bölüm 6 ile 9 arası, ayrık matematik üzerine bir ilk dersin araçlarını verir: $\sum$ işareti, indirgeme bağıntısıyla tanımlanan diziler ve tümevarımla ispat. Bölüm 8 kitabın merkezidir. Önce bir tablodaki örüntünün ispat olmadığını, sonra tümevarımın böyle bir örüntüyü ispata dönüştürdüğünü gösterir. Bölüm 9, karelerin ve küplerin toplamları için tümevarımı ve bir teleskopik toplamı kullanır.
 
@@ -32,7 +32,7 @@ Bir tümevarım adımı yanlış bir önerme için de doğru olabilir. Örneğin
 
 ### Oranı 1 ya da daha büyük olan geometrik seri
 
-Bir öğrenci $\frac{a}{1 - r}$ formülünü $r = 2$ için kullanırsa $1 + 2 + 4 + 8 + \dots = -1$ bulur. Bölüm 11, formülün neden $|r| < 1$ koşulunu istediğini gösterir: diğer oranlarda terimler küçülmez ve kısmi toplamlar bir değere yerleşmez. Öğrencilerden her seferinde önce oranın büyüklüğünü kontrol etmelerini isteyin.
+Bir öğrenci $\frac{a}{1 - r}$ formülünü $r = 2$ için kullanırsa $1 + 2 + 4 + 8 + \dots = -1$ bulur. Bölüm 11, formülün neden $|r| < 1$ koşulunu istediğini gösterir: diğer oranlarda terimler küçülmez ve kısmi toplamlar bir değere yaklaşmaz. Öğrencilerden her seferinde önce oranın mutlak değerini kontrol etmelerini isteyin.
 
 ## Hesap makineleri ve veriler
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap S14'teki doğrusal fonksiyonları, S15'teki ikinci dereceden denklemleri, S17'deki fonksiyonları ve S18'deki kuvvetleri, logaritmaları ve bileşik faizi kullanır. Başlamadan önce bu 15 soruyu kâğıt üzerinde çözün, sonra cevaplarınızı aşağıdaki cevaplarla karşılaştırın. Her cevap, fikri öğreten bölümü belirtir. Üçten fazla soruyu kaçırırsanız, devam etmeden önce o bölümleri yeniden okuyun.
+Bu kitap S14'teki doğrusal fonksiyonları, S15'teki ikinci dereceden denklemleri, S17'deki fonksiyonları ve S18'deki kuvvetleri, logaritmaları ve bileşik faizi kullanır. Başlamadan önce bu 15 soruyu kâğıt üzerinde çözün, sonra cevaplarınızı aşağıdaki cevaplarla karşılaştırın. Her cevap, fikri öğreten bölümü belirtir. Üçten fazla soruyu yanlış yaparsanız, devam etmeden önce o bölümleri yeniden okuyun.
 
 ## Sorular
 
@@ -16,11 +16,11 @@ Bu kitap S14'teki doğrusal fonksiyonları, S15'teki ikinci dereceden denklemler
 4. $(n + 1)^2$ ve $(n + 1)^3$ ifadelerini açın.
 5. $n^3 - n$ ifadesini tamamen çarpanlarına ayırın.
 6. $n^2 + n - 210 = 0$ denklemini çözün. Hangi çözüm 0'dan büyük bir doğal sayıdır?
-7. $\dfrac{n(n + 1)}{2} + (n + 1)$ ifadesini tek bir kesre sadeleştirin ve payı çarpanlarına ayırın.
+7. $\dfrac{n(n + 1)}{2} + (n + 1)$ ifadesini tek bir kesir olarak yazın ve payı çarpanlarına ayırın.
 8. $2^{10}$, $3^{-2}$ ve $\left(\frac{1}{2}\right)^{5}$ değerlerini hesaplayın.
 9. $x \ne 0$ için $\dfrac{x^{n+1}}{x^{n}}$ ve $x^{n} \cdot x^{2}$ ifadelerini sadeleştirin.
 10. $2^x = 1000$ denklemini çözün. Tam cevabı bir logaritmayla, ondalık değerini de iki ondalık basamakla verin.
-11. 5000 tutarındaki bir para yılda $\%4$ faiz kazanıyor ve faiz her yılın sonunda ekleniyor. $t$ yıl sonraki tutarı bir formülle yazın ve $t = 10$ için hesaplayın.
+11. Bankadaki 5000 lira, yıllık $\%4$ faiz getiriyor ve faiz her yılın sonunda ekleniyor. $t$ yıl sonraki tutarı bir formülle yazın ve $t = 10$ için hesaplayın.
 12. $1 + 2 + 4 + \dots + 2^{9} = 2^{10} - 1$ olduğunu gösterin.
 13. $0.\overline{3}$ ve $0.\overline{27}$ sayılarını kesir olarak yazın.
 14. $\left(1 + \frac{1}{n}\right)^n$ değeri $n$ ile birlikte büyür. Hangi sayıya yaklaşır?

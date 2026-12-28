@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:dmn-pitfalls
-1. $n = n + 1$ ise iki tarafa 1 ekleyin: $n + 1 = n + 2$, bu da $P(n + 1)$'dir. Ama $P(1)$ ifadesi $1 = 2$ der, yani başlangıç adımı yoktur.
+1. $n = n + 1$ ise iki tarafa 1 ekleyin: $n + 1 = n + 2$, bu da $P(n + 1)$'dir. Ama $P(1)$ önermesi $1 = 2$ der, yani başlangıç adımı yoktur.
 2. $n \ge 2$ için, $n + 1 \ge 3$ atlık grupta ortada bir at olduğunda.
 3. $84 = 4 \cdot 21$, $4 = 2 \cdot 2$, $21 = 3 \cdot 7$, dolayısıyla $84 = 2 \cdot 2 \cdot 3 \cdot 7$.
 4. $F_{10} F_8 - F_9^2 = 55 \cdot 21 - 34^2 = 1155 - 1156 = -1$ ve $(-1)^9 = -1$.
@@ -58,7 +58,7 @@ $2 \cdot \frac32 \cdot \frac43 = 4$. Tahmin: $n$ çarpanlı çarpım $n + 1$'dir
 :::
 
 ::: solution exr:dmn-find-error
-Linh, göstermesi gereken $P(n + 1)$'den başlıyor ve $P(n)$'ye ulaşıyor. Bu, “$P(n + 1)$, $P(n)$'yi gerektirir” ifadesini ispatlar ve yön yanlıştır. Doğru adım, tümevarım hipotezine göre şudur: $2 + \dots + 2n + 2(n + 1) = n(n + 1) + 2(n + 1) = (n + 1)(n + 2)$.
+Linh, göstermesi gereken $P(n + 1)$'den başlıyor ve $P(n)$'ye ulaşıyor. Bu, “$P(n + 1)$, $P(n)$'yi gerektirir” önermesini ispatlar ve yön yanlıştır. Doğru adım, tümevarım hipotezine göre şudur: $2 + \dots + 2n + 2(n + 1) = n(n + 1) + 2(n + 1) = (n + 1)(n + 2)$.
 :::
 
 ::: solution exr:dmn-neighbours
@@ -98,7 +98,7 @@ Başlangıç adımı: $1 = 2^0$. Adım: $2^k$, 2'nin $2^k \le n + 1$ koşulunu s
 :::
 
 ::: hint exr:dmn-fib-add
-$m = 3$, $n = 4$ için: $F_7 = 13 = 1 \cdot 3 + 2 \cdot 5$. Başlangıç adımları: $n = 1$ için $F_{m + 1} = F_{m - 1} + F_m$, $n = 2$ için $F_{m + 2} = F_{m - 1} + 2F_m = F_{m + 1} + F_m$. Adım: $n$ ve $n + 1$ için ifadeleri toplayın.
+$m = 3$, $n = 4$ için: $F_7 = 13 = 1 \cdot 3 + 2 \cdot 5$. Başlangıç adımları: $n = 1$ için $F_{m + 1} = F_{m - 1} + F_m$, $n = 2$ için $F_{m + 2} = F_{m - 1} + 2F_m = F_{m + 1} + F_m$. Adım: $n$ ve $n + 1$ için eşitlikleri toplayın.
 :::
 
 ::: hint exr:dmn-all-equal
@@ -106,5 +106,5 @@ $n = 1$, $a = 2$ ve $b = 1$ deneyin. O zaman $b - 1 = 0$ olur ve bu sayı $\ge 1
 :::
 
 ::: hint exr:dmn-squares-bound
-“$< 2$” ifadesinden adım yalnızca “$< 2 + \frac1{(n + 1)^2}$” sonucunu verir. Daha güçlü ifade için $2 - \frac1n + \frac1{(n + 1)^2} \le 2 - \frac1{n + 1}$ olduğunu gösterin. Bu, $n^2 + 2n \le (n + 1)^2$ eşitsizliğine iner.
+“$< 2$” önermesinden adım yalnızca “$< 2 + \frac1{(n + 1)^2}$” sonucunu verir. Daha güçlü önerme için $2 - \frac1n + \frac1{(n + 1)^2} \le 2 - \frac1{n + 1}$ olduğunu gösterin. Bu, $n^2 + 2n \le (n + 1)^2$ eşitsizliğine iner.
 :::

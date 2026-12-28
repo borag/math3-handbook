@@ -15,17 +15,17 @@ Bir domino sırası. Bir itiş ilk dominoyu başlatır. Devrilen her domino sonr
 Önceki bölümlerde birçok formülü bir tablodan bulduk: tek sayıların toplamı, bir geometrik serinin toplamı, bir kuralın terimleri. Bir tablo yalnızca birkaç durumu kontrol eder, bir formül ise bütün doğal sayılar hakkında konuşur. Bu bölüm, @fig:dmn-opening içindeki dominoların yaptığı gibi, hepsini iki adımla kontrol eden bir yöntem veriyor. Bu yöntem tümevarımla ispattır.
 
 ::: note {for=teachers}
-@sec:dmn-patterns, 40 durumda ya da 5 durumda doğru olup sonra bozulan örüntüleri gösterir, böylece öğrenciler ispata duyulan gereksinimi hisseder. @sec:dmn-principle ilkeyi ifade eder, başlangıç adımını, tümevarım adımını ve tümevarım hipotezini adlandırır ve yazılı ispat için sabit bir biçim verir. @sec:dmn-sums toplam formüllerini ve indirgeme bağıntısı olan bir kural için bir formülü ispatlar. @sec:dmn-divisibility bölünebilirlik özelliklerini ve eşitsizlikleri ispatlar, bazılarını 1'den başka bir sayıdan başlatarak. @sec:dmn-pitfalls yanlış ispatları gösterir ve ilkenin daha güçlü bir biçimini verir. Sık görülen hatalar, $n + 1$ için ifadeyi ispatlamadan önce kullanan bir tümevarım adımı ve unutulan bir başlangıç adımıdır. Öğrencilerden her adımda “Varsayalım” ve “Göstermeliyiz” ifadelerini iki ayrı satıra yazmalarını isteyin.
+@sec:dmn-patterns, 40 durumda ya da 5 durumda doğru olup sonra bozulan örüntüleri gösterir, böylece öğrenciler ispata duyulan gereksinimi hisseder. @sec:dmn-principle ilkeyi ifade eder, başlangıç adımını, tümevarım adımını ve tümevarım hipotezini adlandırır ve yazılı ispat için sabit bir biçim verir. @sec:dmn-sums toplam formüllerini ve indirgeme bağıntısı olan bir kural için bir formülü ispatlar. @sec:dmn-divisibility bölünebilirlik özelliklerini ve eşitsizlikleri ispatlar, bazılarını 1'den başka bir sayıdan başlatarak. @sec:dmn-pitfalls yanlış ispatları gösterir ve ilkenin daha güçlü bir biçimini verir. Sık görülen hatalar, $n + 1$ için olan önermeyi ispatlamadan önce kullanan bir tümevarım adımı ve unutulan bir başlangıç adımıdır. Öğrencilerden her adımda “Varsayalım” ve “Göstermeliyiz” ifadelerini iki ayrı satıra yazmalarını isteyin.
 :::
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-1. bir durum tablosunun, bütün doğal sayılar hakkındaki bir ifadeyi neden ispatlamadığını açıklamak;
+1. bir durum tablosunun, bütün doğal sayılar hakkındaki bir önermeyi neden ispatlamadığını açıklamak;
 2. tümevarım ilkesini ifade etmek ve iki adımını adlandırmak;
 3. toplam formüllerini, bölünebilirlik özelliklerini ve eşitsizlikleri tümevarımla ispatlamak;
-4. ifade gerektiriyorsa tümevarıma 1'den başka bir sayıda başlamak;
+4. önerme gerektiriyorsa tümevarıma 1'den başka bir sayıda başlamak;
 5. yanlış bir tümevarım ispatındaki hatayı bulmak.
 
 ## Başlamadan önce

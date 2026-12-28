@@ -28,12 +28,12 @@ Aynı model üst üste konan sandalyeler, bir yığındaki tabaklar ve bir tiyat
 
 S9'da [[simple-interest|basit faiz]] hesapladınız. Yıllık yüzde $r$ faizle yatırılan bir $P$ anaparası her yıl aynı faizi, yani $P \cdot \frac{r}{100}$ getirir. $t$ yıl sonra tutar şudur:
 $$ A_t = P + P \cdot \frac{r}{100} \cdot t. $$
-@thm:ari-linear gereğince $A_1, A_2, A_3, \dots$ tutarları, ortak farkı $d = P \cdot \frac{r}{100}$ olan, yani bir yıllık faize eşit olan bir aritmetik dizi oluşturur. $\%4$ faizle yatırılan 2000 için tutarlar $2080, 2160, 2240, \dots$ olur ve $d = 80$ eder.
+@thm:ari-linear gereğince $A_1, A_2, A_3, \dots$ tutarları, ortak farkı $d = P \cdot \frac{r}{100}$ olan, yani bir yıllık faize eşit olan bir aritmetik dizi oluşturur. $\%4$ faizle yatırılan 2000 lira için tutarlar $2080, 2160, 2240, \dots$ olur ve $d = 80$ eder.
 
 Bileşik faizde S18'deki tutarlar $2000 \cdot 1.04^t$ olur. Her yıl tutara 80 eklenmez, tutar $1.04$ ile çarpılır. @fig:ari-interest bu iki türü gösteriyor. Basit faizli tutarlar bir doğru üzerinde yer alır, bileşik faizli tutarlar ise yukarı doğru kıvrılır. Bölüm 4, her adımda aynı çarpanın kullanıldığı dizileri inceler.
 
 ::: figure fig:ari-interest {fig=s20-ari-interest width=0.72}
-Yıllık $\%4$ faizle 15 yıl boyunca 2000. Basit faizde tutarlar her yıl 80 artar ve bir doğru üzerinde yer alır; 15 yıl sonra 3200'e ulaşır. Bileşik faizde tutarlar yukarı doğru kıvrılır ve yaklaşık 3601.89'a ulaşır.
+Yıllık $\%4$ faizle 15 yıl boyunca 2000 lira. Basit faizde tutarlar her yıl 80 artar ve bir doğru üzerinde yer alır; 15 yıl sonra 3200'e ulaşır. Bileşik faizde tutarlar yukarı doğru kıvrılır ve yaklaşık 3601.89'a ulaşır.
 :::
 
 ## Haftanın günleri
@@ -60,7 +60,7 @@ $1, 2, \dots, 1000$ sayılarından kaç tanesi 7'ye bölündüğünde 3 kalanın
 Bu sayılar $3, 10, 17, \dots$ biçimindedir. 1000'e kadar olan en büyüğü $997 = 7 \cdot 142 + 3$'tür. Demek ki liste $3, 10, \dots, 997$'dir ve $\frac{997 - 3}{7} + 1 = 142 + 1 = 143$ terimi vardır.
 :::
 
-Doğal sayılardan oluşan bazı aritmetik diziler çok sayıda asal sayıyla başlar. $5, 11, 17, 23, 29$ dizisi $d = 6$ ile art arda 5 asal sayı içerir. $7, 37, 67, 97, 127, 157$ dizisi ise $d = 30$ ile 6 asal sayı içerir. Ama asal sayıların böyle art arda gelmesi her zaman bir yerde biter: @exr:ari-primes, $d \ge 1$ olan ve doğal sayılardan oluşan bir aritmetik dizinin yalnızca asal sayılardan oluşamayacağını ispatlamanızı ister. Notlar, bu dizilerdeki asal sayılar hakkında bilinenleri anlatır.
+Doğal sayılardan oluşan bazı aritmetik diziler çok sayıda asal sayıyla başlar. $5, 11, 17, 23, 29$ dizisi $d = 6$ ile art arda 5 asal sayı içerir. $7, 37, 67, 97, 127, 157$ dizisi ise $d = 30$ ile 6 asal sayı içerir. Ama asal sayıların böyle art arda gelmesi her zaman bir yerde biter: @exr:ari-primes, $d \ge 1$ olan ve doğal sayılardan oluşan sonsuz bir aritmetik dizinin yalnızca asal sayılardan oluşamayacağını ispatlamanızı ister. Notlar, bu dizilerdeki asal sayılar hakkında bilinenleri anlatır.
 
 ::: check chk:ari-uses
 1. Plastik sandalyeler 80 cm yüksekliğindedir ve yığına eklenen her sandalye 6 cm ekler. 10 sandalyelik bir yığın ne kadar yüksektir?

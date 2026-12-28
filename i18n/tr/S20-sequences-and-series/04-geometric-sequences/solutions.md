@@ -24,7 +24,7 @@ reviewed_by: ""
 
 ::: answer chk:gsq-ratio-sign
 1. $a_1 = -6 < 0$ ve $r = 2 > 1$, yani dizi azalandır: $-6, -12, -24, \dots$.
-2. $a_n$ dizisinin terimleri her adımda işaret değiştirir ve büyüklükleri her düzeyi aşar. $b_n$ dizisinin terimleri her adımda işaret değiştirir ve büyüklükleri istediğimiz kadar 0'a yaklaşır.
+2. $a_n$ dizisinin terimleri her adımda işaret değiştirir ve mutlak değerleri her düzeyi aşar. $b_n$ dizisinin terimleri her adımda işaret değiştirir ve mutlak değerleri istediğimiz kadar 0'a yaklaşır.
 3. $n > \frac{\log 0.01}{\log 0.95} \approx 89.8$, yani $n = 90$'dan itibaren.
 4. $r = \frac34$ ve $a_{100} = 4 \cdot 0.75^{99} \approx 1.7 \cdot 10^{-12}$, bu da 0.0001'den çok küçüktür.
 :::
@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:gsq-uses
 1. A3, A0'dan üç kez yarıya bölünmüş hâldedir, yani alanı $\frac18 \text{ m}^2$'dir. Kenarları $2^{-7/4} \approx 0.297$ m ve $2^{-5/4} \approx 0.420$ m'dir, yani 297 mm ile 420 mm.
-2. $2^{k/12} = 2^{1/3}$ denkleminden $k = 4$ yarım ton bulunur.
+2. $2^{k/12} = 2^{1/3}$ denkleminden $k = 4$ yarım ses bulunur.
 3. $50\,000 \cdot 1.02^n$. Oranı 1.02 olan bir geometrik dizidir.
 4. Canan'ın $1000 + 50 \cdot 40 = 3000$ parası olur, Minh'in ise $1000 \cdot 1.05^{40} \approx 7039.99$.
 :::

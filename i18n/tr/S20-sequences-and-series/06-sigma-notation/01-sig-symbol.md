@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Büyük Yunan harfi $\Sigma$, sigma, Yunanca S'dir. S, İngilizcede “sum” (toplam) sözcüğünün baş harfidir. Bu kısımda işaretin nasıl çalıştığı ve sesli nasıl okunduğu anlatılıyor.
+Büyük Yunan harfi $\Sigma$, sigma, Yunanca S'dir. S, Latince “summa” (toplam) sözcüğünün baş harfidir. Bu kısımda işaretin nasıl çalıştığı ve sesli nasıl okunduğu anlatılıyor.
 
 ## İşaretin parçaları
 
@@ -16,7 +16,7 @@ $$ \sum_{k=m}^{n} a_k = a_m + a_{m+1} + a_{m+2} + \dots + a_n. $$
 Bir toplamı bu biçimde yazmaya **toplam sembolü** ile gösterim denir. $k$ harfine **toplam indisi** denir. İşaretin altındaki $m$ sayısı alt sınır, işaretin üstündeki $n$ sayısı üst sınırdır.
 :::
 
-$\sum_{k=1}^{20} k^2$ ifadesini “$k$, 1'den 20'ye kadar giderken $k^2$'lerin toplamı” diye okuyun. @fig:sig-parts parçaları adlandırıyor. Toplamı hesaplamak için $k$'nin $m, m + 1, m + 2, \dots, n$ değerlerini sırayla almasına izin verin. Her değer için terimi hesaplayın. Sonra bütün terimleri toplayın.
+$\sum_{k=1}^{20} k^2$ ifadesini “$k$, 1'den 20'ye kadar giderken $k^2$'lerin toplamı” diye okuyun. @fig:sig-parts parçaları adlandırıyor. Toplamı hesaplamak için $k$'ye sırayla $m, m + 1, m + 2, \dots, n$ değerlerini verin. Her değer için terimi hesaplayın. Sonra bütün terimleri toplayın.
 
 ::: figure fig:sig-parts {fig=s20-sig-parts width=0.65}
 $\sum_{k=1}^{6} (2k - 1)$ ifadesinin parçaları. $k$ indisi alt sınır 1'den başlar ve üst sınır 6'da durur. $2k - 1$ kuralı her $k$ için terimi verir.
@@ -32,7 +32,7 @@ $\sum_{k=1}^{6} (2k - 1)$ ifadesinin parçaları. $k$ indisi alt sınır 1'den b
 (d) $\displaystyle\sum_{k=1}^{4} \frac{1}{k} = 1 + \frac12 + \frac13 + \frac14 = \frac{25}{12}$.
 :::
 
-@fig:sig-unfold içindeki resim, (b) şıkkındaki işlemi bir makine olarak gösteriyor. İndis, üst satırda değerlerini sırayla alır. Terimin kuralı her değeri alt satırdaki bir terime dönüştürür. İşaret alt satırı toplar. Kural, Bölüm 1'deki [[nth-term|genel terim]] formülüdür; yalnızca $n$ yerine $k$ harfi kullanılır.
+@fig:sig-unfold içindeki resim, (b) maddesindeki işlemi bir makine olarak gösteriyor. İndis, üst satırda değerlerini sırayla alır. Terimin kuralı her değeri alt satırdaki bir terime dönüştürür. İşaret alt satırı toplar. Kural, Bölüm 1'deki [[nth-term|genel terim]] formülüdür; yalnızca $n$ yerine $k$ harfi kullanılır.
 
 ::: figure fig:sig-unfold {fig=s20-sig-unfold width=0.7}
 $\sum_{k=3}^{7} k^2$ nasıl hesaplanır. İndis 3'ten 7'ye kadar değerler alır, $k^2$ kuralı her değeri bir terime dönüştürür ve işaret beş terimi toplayıp 135 bulur.
@@ -63,12 +63,12 @@ Bir toplamı işaretle yazmak için, her terimi konumundan veren bir kural bulun
 
 (c) $\frac12 + \frac23 + \frac34 + \dots + \frac{9}{10}$. Terimler $k = 1$'den 9'a kadar $\frac{k}{k + 1}$'dir, bu yüzden toplam $\sum_{k=1}^{9} \frac{k}{k + 1}$'dir.
 
-(d) $1 - 2 + 3 - 4 + \dots - 10$. Büyüklükler $k$'dir ve işaretler değişir. $(-1)^{k+1}$ çarpanı tek $k$ için $+1$, çift $k$ için $-1$'dir. Demek ki toplam $\sum_{k=1}^{10} (-1)^{k+1} k$'dir ve değeri $-5$'tir.
+(d) $1 - 2 + 3 - 4 + \dots - 10$. Mutlak değerler $k$'dir ve işaretler değişir. $(-1)^{k+1}$ çarpanı tek $k$ için $+1$, çift $k$ için $-1$'dir. Demek ki toplam $\sum_{k=1}^{10} (-1)^{k+1} k$'dir ve değeri $-5$'tir.
 :::
 
-Birden fazla doğru cevap vardır. (b) şıkkı, indisi 0'dan 19'a giden $\sum_{k=0}^{19} (3k + 5)$ olarak da yazılabilir. @sec:sig-counting bir biçimden diğerine nasıl geçileceğini gösteriyor.
+Birden fazla doğru cevap vardır. (b) maddesi, indisi 0'dan 19'a giden $\sum_{k=0}^{19} (3k + 5)$ olarak da yazılabilir. @sec:sig-counting bir biçimden diğerine nasıl geçileceğini gösteriyor.
 
-$\sum$ işareti toplamak için yeni bir yöntem vermez. Hangi sayıların toplanacağını söylemenin kısa ve kesin bir yoludur. Üç nokta okuyucudan kuralı tahmin etmesini ister; işaret ise kuralı açıkça söyler.
+$\sum$ işareti toplamak için yeni bir yöntem vermez. Hangi sayıların toplanacağını kısaca ve hatasız söyler. Üç nokta okuyucudan kuralı tahmin etmesini ister; işaret ise kuralı açıkça söyler.
 
 ::: check chk:sig-symbol
 1. $\sum_{k=2}^{6} (10 - k)$ toplamının terimlerini tek tek yazın ve toplamı hesaplayın.

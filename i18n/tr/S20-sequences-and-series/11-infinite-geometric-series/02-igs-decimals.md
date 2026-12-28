@@ -17,7 +17,7 @@ Bölüm 10, kısmi toplamlarla @ex:inf-thirds örneğinde $0.333\ldots = \frac13
 Pek çok kişi başlangıçta $0.\overline{9} = 1$ eşitliğine inanmaz. @pit:inf-reach, “ondalık gösterim 1'e hiç ulaşmaz” itirazını cevaplar. İşte iki itiraz daha ve cevapları.
 
 1. “$0.\overline{9}$, 1'den önceki son sayıdır.” 1'den önce son bir sayı yoktur. $x < 1$ ise $\frac{x + 1}{2}$ sayısı $x$ ile 1 arasında yer alır.
-2. “Bir sayının iki ondalık gösterimi olamaz.” Olabilir. Sonlu olan her ondalık gösterimin dokuzlarla biten ikinci bir biçimi vardır: $0.5 = 0.4\overline{9}$ ve $2.37 = 2.36\overline{9}$.
+2. “Bir sayının iki ondalık gösterimi olamaz.” Olabilir. 0'dan farklı her sonlu ondalık gösterimin dokuzlarla biten ikinci bir biçimi vardır: $0.5 = 0.4\overline{9}$ ve $2.37 = 2.36\overline{9}$.
 
 Bazıları da $0.\overline{9}$ sayısının 1'e “gitgide yaklaştığını” söyler. Kısmi toplamlar hareket eder, ama toplam sabit tek bir sayıdır; tıpkı $\frac13$ gibi sabittir. “Kısmi toplamlar 1'e yaklaşır ve toplam 1'dir” deyin.
 
@@ -36,20 +36,20 @@ $0.1\overline{6}$ sayısında 1 rakamı tekrarlanmaz. Ondalık gösterimi ayır�
 :::
 
 ::: theorem thm:igs-fraction (Devirli ondalık gösterimler kesirdir)
-$x = 0.A\overline{B}$ olsun. Burada $A$, bir kez gelen $m \ge 0$ rakamlık bir blok, $B$ ise tekrar eden $k \ge 1$ rakamlık bir bloktur. $A$ ve $B$ bloklarını birer doğal sayı olarak okuyun. O zaman şu eşitlik vardır:
+$x = 0.A\overline{B}$ olsun. Burada $A$, bir kez gelen $m \ge 0$ rakamlık bir blok, $B$ ise tekrar eden $k \ge 1$ rakamlık bir bloktur. $A$ ve $B$ bloklarını birer doğal sayı olarak okuyun. O zaman şu eşitlik geçerlidir:
 $$ x = \frac{A}{10^m} + \frac{B}{10^m\left(10^k - 1\right)}, $$
 yani $x$, iki doğal sayının bölümü olan bir kesirdir.
 :::
 
 ::: proof
-$A$ bloğu $\frac{A}{10^m}$ verir. $B$'nin ilk kopyası noktadan sonraki $m + 1$. basamaktan $m + k$. basamağa kadar olan basamakları doldurur, bu yüzden $\frac{B}{10^{m+k}}$ verir. Sonraki her kopya $k$ basamak daha ileridedir, bu yüzden $10^k$ kat daha az verir. $B$'nin kopyaları, $a = \frac{B}{10^{m+k}}$ ve $r = \frac{1}{10^k}$ olan bir geometrik seri oluşturur ve $|r| < 1$'dir. @thm:igs-sum gereğince bu kopyaların toplamı şudur:
+$A$ bloğu $\frac{A}{10^m}$ verir. $B$'nin ilk kopyası noktadan sonraki $m + 1$. basamaktan $m + k$. basamağa kadar olan basamakları doldurur, bu yüzden $\frac{B}{10^{m+k}}$ verir. Sonraki her kopya $k$ basamak daha ileridedir, bu yüzden değeri bir öncekinin $\frac{1}{10^k}$'sıdır. $B$'nin kopyaları, $a = \frac{B}{10^{m+k}}$ ve $r = \frac{1}{10^k}$ olan bir geometrik seri oluşturur ve $|r| < 1$'dir. @thm:igs-sum gereğince bu kopyaların toplamı şudur:
 $$ \frac{B/10^{m+k}}{1 - 1/10^k} = \frac{B}{10^{m+k} - 10^m} = \frac{B}{10^m\left(10^k - 1\right)}. $$
 Buna $\frac{A}{10^m}$ sayısını ekleyin. İki kısım da doğal sayıların bölümü olan kesirlerdir, bu yüzden $x$ de öyledir.
 :::
 
 $0.\overline{12}$ için $m = 0$, $B = 12$ ve $k = 2$ olduğundan $x = \frac{12}{99}$ bulunur. Noktadan hemen sonra tekrarlanmaya başlayan $k$ rakamlık bir blok, $k$ tane dokuzdan oluşan $99\ldots9$ paydasını verir.
 
-S6 diğer yönü ispatladı: bir kesrin uzun bölmesi ya sona erer ya da tekrarlanır (@prop:rep-repeat). İki sonuç birlikte şunu söyler: kesirler, tam olarak sona eren ya da tekrarlanan ondalık gösterimlerdir. Demek ki ne sona eren ne de tekrarlanan bir ondalık gösterim kesir değildir. Bir örnek, birler arasındaki sıfır sayısının her seferinde bir arttığı $0.101001000100001\ldots$ sayısıdır.
+S6 diğer yönü ispatladı: bir kesrin uzun bölmesi ya sona erer ya da tekrarlanır (@prop:rep-repeat). İki sonuç birlikte şunu söyler: bir sayı, ancak ve ancak ondalık gösterimi sonlu ya da devirli ise bir kesirdir (rasyonel sayıdır). Demek ki ne sonlu ne de devirli olan bir ondalık gösterim kesir değildir. Bir örnek, birler arasındaki sıfır sayısının her seferinde bir arttığı $0.101001000100001\ldots$ sayısıdır.
 
 ::: check chk:igs-decimals
 1. $0.\overline{7}$ ve $0.\overline{27}$ sayılarını en sade biçimde kesir olarak yazın.

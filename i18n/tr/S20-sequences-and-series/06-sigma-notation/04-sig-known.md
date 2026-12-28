@@ -46,7 +46,7 @@ Birinci toplam $2 + 4 + \dots + 1024 = 2\sum_{k=0}^{9} 2^k = 2(2^{10} - 1) = 204
 
 ## Cevabı ikinci dereceden olan toplamlar
 
-Bölüm 3'te @prop:gau-quadratic önermesi, bir aritmetik dizinin toplamlarının $S_n = pn^2 + qn$ kuralına uyduğunu göstermişti. Kurallar aynı gerçeği tek satırda verir. $a_k = ck + e$ ise şu eşitlik vardır:
+Bölüm 3'te @prop:gau-quadratic önermesi, bir aritmetik dizinin toplamlarının $S_n = pn^2 + qn$ kuralına uyduğunu göstermişti. Kurallar aynı gerçeği tek satırda verir. $a_k = ck + e$ ise şu eşitlik geçerlidir:
 $$ \sum_{k=1}^{n} (ck + e) = c \cdot \frac{n(n + 1)}{2} + en = \frac{c}{2} n^2 + \left(\frac{c}{2} + e\right) n. $$
 
 ::: example ex:sig-find-n (Kaç terim?)
@@ -55,7 +55,7 @@ Hangi $n$ için $\sum_{k=1}^{n} (2k + 3) = 165$ olur? Kurallara göre toplam $n(
 160 toplamı için denklem $n^2 + 4n - 160 = 0$ olur ve kökleri $-2 \pm \sqrt{164}$ sayılarıdır. Bunlar doğal sayı değildir, bu yüzden hiçbir $n$ için toplam 160 olmaz. Toplamlar $n = 10$ için 140'tan $n = 11$ için 165'e atlar.
 :::
 
-Tabloda $\sum k^2$ ya da $\sum k^3$ için henüz bir satır yok. Bu toplamları Bölüm 9 bulur. O zaman kurallar, $k$'nin her polinomunun toplamını verir.
+Tabloda $\sum k^2$ ya da $\sum k^3$ için henüz bir satır yok. Bu toplamları Bölüm 9 bulur. O zaman kurallar, $k$'ye göre derecesi en çok 3 olan her polinomun toplamını verir.
 
 ::: check chk:sig-known
 1. $\sum_{k=1}^{40} (5k - 2)$ toplamını hesaplayın.

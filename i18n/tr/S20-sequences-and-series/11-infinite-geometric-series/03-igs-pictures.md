@@ -23,11 +23,11 @@ Bitmeyen yakalamalar listesi sonlu bir zaman alır, çünkü süreler oranı 1'd
 ## Toplanan alanlar
 
 ::: example ex:igs-triangle (Bir üçgenin üçte biri)
-Kenarlarının orta noktalarını birleştirerek bir üçgeni dört eş üçgene bölün. Sol alttakini koyu, ortadakini gri, sağ alttakini beyaz yapın. Üstteki üçgeni aynı biçimde yeniden bölün ve bunu sonsuza kadar sürdürün (@fig:igs-triangle). Koyu parçalar $\frac14 + \frac{1}{16} + \frac{1}{64} + \dots = \frac{1/4}{3/4} = \frac13$ olarak toplanır. Resim bunu formülsüz gösterir. Her adımda koyu, gri ve beyaz üçgenler eştir. Üstteki üçgenler bir noktaya kadar küçülür, bu yüzden koyu, gri ve beyaz parçaların alanları eşittir ve her biri bütünün üçte biridir.
+Kenarlarının orta noktalarını birleştirerek bir üçgeni dört eş üçgene bölün. Sol alttakini koyu, ortadakini açık renkli, sağ alttakini beyaz yapın. Üstteki üçgeni aynı biçimde yeniden bölün ve bunu sonsuza kadar sürdürün (@fig:igs-triangle). Koyu parçalar $\frac14 + \frac{1}{16} + \frac{1}{64} + \dots = \frac{1/4}{3/4} = \frac13$ olarak toplanır. Resim bunu formülsüz gösterir. Her adımda koyu, açık renkli ve beyaz üçgenler eştir. Üstteki üçgenler bir noktaya kadar küçülür, bu yüzden koyu, açık renkli ve beyaz parçaların alanları eşittir ve her biri bütünün üçte biridir.
 :::
 
 ::: figure fig:igs-triangle {fig=s20-igs-triangle width=0.55}
-Her adımda dört parçaya bölünen bir üçgen. Her düzeyde bir küçük üçgen koyu, biri gri, biri beyazdır ve üstteki yeniden bölünür. Koyu parçalar bütünün $\frac14 + \frac1{16} + \frac1{64} + \dots$ kadarıdır.
+Her adımda dört parçaya bölünen bir üçgen. Her düzeyde bir küçük üçgen koyu, biri açık renkli, biri beyazdır ve üstteki yeniden bölünür. Koyu parçalar bütünün $\frac14 + \frac1{16} + \frac1{64} + \dots$ kadarıdır.
 :::
 
 ## Bir parabolün alanı
@@ -35,7 +35,7 @@ Her adımda dört parçaya bölünen bir üçgen. Her düzeyde bir küçük üç
 Arşimet, bir parabol ile bir kiriş arasındaki alanı buldu. Parabolün Kareleştirilmesi adlı eserinde alanı üçgenlerle doldurur (@fig:igs-parabola). Biz de aynısını $y = x^2$ parabolü için yapalım.
 
 ::: figure fig:igs-parabola {fig=s20-igs-parabola width=0.9}
-$y = x^2$ parabolü ve $x = -1$ ile $x = 1$ arasındaki kiriş. (a) İlk üçgenin üst köşesi, kirişin ortası olan $x = 0$ noktasındadır. (b) İki yeni üçgen, kalan iki parçayı doldurur. Her birinin köşesi kendi kirişinin ortasındadır. Alanları $1$ ve $\frac18 + \frac18 = \frac14$ olur.
+$y = x^2$ parabolü ve $x = -1$ ile $x = 1$ arasındaki kiriş. (a) İlk üçgenin üçüncü köşesi, kirişin orta noktasının tam altında, parabolün $x = 0$ noktasındadır. (b) İki yeni üçgen, kalan iki parçayı doldurur. Her birinin üçüncü köşesi, kendi kirişinin orta noktasının tam altındadır. Alanları $1$ ve $\frac18 + \frac18 = \frac14$ olur.
 :::
 
 ::: theorem thm:igs-parabola (Parabol dilimi)
@@ -52,7 +52,7 @@ $$ P_n = T\left(1 + \frac14 + \dots + \frac{1}{4^{n-1}}\right) = \frac43\,T\left
 burada $T$ aynı zamanda $T$ üçgeninin alanını da gösterir. Geriye her biri $\frac{w}{2^n}$ genişliğinde $2^n$ parça kalır ve paralelkenar sayesinde her birinin alanı en çok $\frac{1}{4}\left(\frac{w}{2^n}\right)^3$ olur. Böylece bölgenin $U$ alanı için $P_n \le U \le P_n + \frac{2T}{4^n}$ olur. İki sınır da $\frac43 T$'den en çok $\frac{4T}{3 \cdot 4^n}$ kadar farklıdır, $U$ da öyle. Bu her $n$ için doğrudur ve bu sayılar her pozitif sayıdan küçük hâle gelir. Demek ki $U = \frac43 T = \frac{w^3}{6}$ olur.
 :::
 
-@fig:igs-parabola içindeki resimde kiriş $x = -1$ ile $x = 1$ arasındadır, bu yüzden $T$'nin alanı 1 ve bölgenin alanı $\frac43$ olur. Arşimet sonsuz bir seri toplamadı. 23. önermesi sonlu bir özdeşliktir: $A, B, C, \dots, Z$ alanlarının her biri bir sonrakinin dört katıysa $A + B + C + \dots + Z + \frac13 Z = \frac43 A$ olur. Ardından 24. önermesi, olmayana ergi yoluyla iki ispatla, alanın $\frac43 A$'dan ne büyük ne de küçük olabileceğini gösterir [@heath1897, s. 249 ile 252 arası]. $\frac13 Z$ terimi, $r = \frac14$ için @sec:igs-formula içindeki $\frac{ar^n}{1 - r}$ farkıdır.
+@fig:igs-parabola içindeki resimde kiriş $x = -1$ ile $x = 1$ arasındadır, bu yüzden $T$'nin alanı 1 ve bölgenin alanı $\frac43$ olur. Arşimet sonsuz bir seri toplamadı. 23. önermesi sonlu bir özdeşliktir: $A, B, C, \dots, Z$ alanlarının her biri bir sonrakinin dört katıysa $A + B + C + \dots + Z + \frac13 Z = \frac43 A$ olur. Ardından 24. önermesi, olmayana ergi yoluyla iki ispatla, alanın $\frac43 A$'dan ne büyük ne de küçük olabileceğini gösterir [@heath1897, s. 249-252]. $\frac13 Z$ terimi, $r = \frac14$ için @sec:igs-formula içindeki $\frac{ar^n}{1 - r}$ farkıdır.
 
 ## Uzunluğu sonsuz bir eğri
 

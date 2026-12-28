@@ -16,7 +16,7 @@ $$ a_n = a_1 + (n - 1)d. $$
 :::
 
 ::: proof
-$a_n - a_1$ farkını, komşu terimlerin farklarının toplamı olarak yazın:
+$a_n - a_1$ farkını, ardışık terimlerin farklarının toplamı olarak yazın:
 $$ a_n - a_1 = (a_2 - a_1) + (a_3 - a_2) + \dots + (a_n - a_{n-1}). $$
 Sağ tarafta $a_1$ ve $a_n$ dışındaki her terim bir kez artı işaretiyle, bir kez eksi işaretiyle gelir, bu yüzden birbirini götürür. Sağ tarafta $n - 1$ fark vardır ve her biri $d$'dir. Böylece $a_n - a_1 = (n - 1)d$ olur. $n = 1$ için toplam boştur ve iki taraf da 0'dır.
 :::
@@ -38,7 +38,7 @@ Tiyatronun $n$. sırasında $2n + 18$ koltuk vardır. $2n + 18 = 50$ denkleminde
 :::
 
 ::: example ex:ari-term-403
-403, $7, 11, 15, \dots$ dizisinin bir terimi mi? 500 bir terim mi?
+403 sayısı, $7, 11, 15, \dots$ dizisinin bir terimi midir? 500 bir terim mi?
 
 Burada $a_n = 7 + 4(n - 1) = 4n + 3$ olur. $4n + 3 = 403$ denkleminden $n = 100$ buluruz, yani 403 dizinin 100. terimidir. $4n + 3 = 500$ denkleminden $n = 124.25$ buluruz ve bu bir doğal sayı değildir. Demek ki 500 bir terim değildir. Bunu kalanlardan da görebilirsiniz: her terim 4'e bölündüğünde 3 kalanını verir, 500 ise 0 kalanını verir.
 :::
@@ -64,7 +64,7 @@ Bir aritmetik dizinin 4. terimi 17, 10. terimi 35'tir. $a_1$, $d$ ve $a_n$ değe
 :::
 
 ::: figure fig:ari-two-terms {fig=s20-ari-two-terms width=1}
-Verilen $a_4 = 17$ ve $a_{10} = 35$ terimleri (dolu noktalar). Aralarındaki 6 eşit sıçramanın her biri 3'tür ve $a_4$'ten 3 sıçrama geriye gitmek $a_1 = 8$ verir.
+Verilen $a_4 = 17$ ve $a_{10} = 35$ terimleri (içi dolu noktalar). Aralarındaki 6 eşit sıçramanın her biri 3'tür ve $a_4$'ten 3 sıçrama geriye gitmek $a_1 = 8$ verir.
 :::
 
 ## Kaç terim var?
@@ -80,14 +80,14 @@ $$ \frac{q - p}{d} + 1 \text{ terim vardır.} $$
 Listede $k$ terim olsun. Son terim $k$. terimdir, bu yüzden @prop:ari-nth gereğince $q = p + (k - 1)d$ olur. O zaman $k - 1 = \frac{q - p}{d}$ ve $k = \frac{q - p}{d} + 1$ bulunur.
 :::
 
-$13, 17, \dots, 405$ için $\frac{405 - 13}{4} + 1 = 98 + 1 = 99$ terim buluruz. $\frac{q - p}{d}$ sayısı terimler arasındaki boşlukları sayar ve terim sayısı boşluk sayısından bir fazladır. @fig:ari-fence aynı gerçeği bir çitle gösteriyor.
+$13, 17, \dots, 405$ için $\frac{405 - 13}{4} + 1 = 98 + 1 = 99$ terim buluruz. $\frac{q - p}{d}$ sayısı terimler arasındaki aralıkları sayar ve terim sayısı aralık sayısından bir fazladır. @fig:ari-fence aynı gerçeği bir çitle gösteriyor.
 
 ::: figure fig:ari-fence {fig=s20-ari-fence width=0.85}
-Her 10 m'de bir direği olan, ilk metreden son metreye kadar uzanan 50 m'lik bir çit. Direkler $0, 10, 20, 30, 40, 50$ noktalarında durur: 5 boşluk ama 6 direk.
+Başından sonuna kadar her 10 m'de bir direği olan 50 m'lik bir çit. Direkler $0, 10, 20, 30, 40, 50$ noktalarında durur: 5 aralık ama 6 direk.
 :::
 
 ::: pitfall pit:ari-off-by-one (Bir birimlik hata)
-Bir kitabın 23. sayfasından 57. sayfasına kadar, iki sayfa da dahil, kaç sayfa vardır? $57 - 23 = 34$ cevabı yanlıştır. Bu, sayfalar arasındaki boşlukları sayar. Sayfalar $23, 24, \dots, 57$ olur ve @prop:ari-count ile $\frac{57 - 23}{1} + 1 = 35$ bulunur. @fig:ari-fence içindeki resim yüzünden buna çit direği hatası deriz.
+Bir kitabın 23. sayfasından 57. sayfasına kadar, iki sayfa da dahil, kaç sayfa vardır? $57 - 23 = 34$ cevabı yanlıştır. Bu, sayfalar arasındaki aralıkları sayar. Sayfalar $23, 24, \dots, 57$ olur ve @prop:ari-count ile $\frac{57 - 23}{1} + 1 = 35$ bulunur. @fig:ari-fence içindeki resimden dolayı buna çit direği hatası deriz.
 :::
 
 ::: example ex:ari-multiples-of-7 (7'nin katları)
@@ -99,6 +99,6 @@ En küçüğü $105 = 7 \cdot 15$, en büyüğü $994 = 7 \cdot 142$'dir. Katlar
 ::: check chk:ari-nth-term
 1. $-6, -1, 4, 9, \dots$ aritmetik dizisi için $a_{25}$ değerini bulun.
 2. Bir aritmetik dizide $a_3 = 10$ ve $a_7 = 30$. $a_1$, $d$ ve $a_{20}$ değerlerini bulun.
-3. 200, $2, 9, 16, 23, \dots$ dizisinin bir terimi mi? 205 bir terim mi?
+3. 200 sayısı, $2, 9, 16, 23, \dots$ dizisinin bir terimi midir? 205 bir terim midir?
 4. $100, 97, 94, \dots, 1$ listesinde kaç terim vardır?
 :::
