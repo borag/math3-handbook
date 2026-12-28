@@ -6,12 +6,12 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$30^\circ$ ve $45^\circ$ açılarının oranlarını biliyoruz. Bu açıların yarısının oranlarını bulabilir miyiz? Araç, bir ikizkenar üçgendir. Dik üçgenin bir açısını yarısı kadar bir açıya çevirir ve bütün uzunlukları tam olarak korur.
+$30^\circ$ ve $45^\circ$ açılarının oranlarını biliyoruz. Bu açıların yarısının oranlarını bulabilir miyiz? Bunu bir ikizkenar üçgenle yaparız. Dik üçgenin bir açısını yarısı kadar bir açıya çevirir ve bütün uzunlukları tam olarak korur.
 
-## Bir açıyı ikizkenar üçgenle yarıya bölmek
+## İkizkenar üçgenle bir açının yarısını elde etmek
 
-::: lemma lem:spa-half (Bir açıyı yarıya bölmek)
-$ABC$, dik açısı $C$'de ve dar açısı $A$ olan bir üçgen olsun. $CA$ dik kenarını $A$'nın ötesine, $AD = AB$ olacak biçimde bir $D$ noktasına kadar uzatın. O zaman $\angle ADB = \frac{A}{2}$ olur ve şu eşitlik vardır:
+::: lemma lem:spa-half (Bir açının yarısı)
+$ABC$, dik açısı $C$'de ve dar açısı $A$ olan bir üçgen olsun. $CA$ dik kenarını $A$'nın ötesine, $AD = AB$ olacak biçimde bir $D$ noktasına kadar uzatın. O zaman $\angle ADB = \frac{A}{2}$ olur ve şu eşitlik geçerlidir:
 $$ \tan \frac{A}{2} = \frac{BC}{AB + AC} = \frac{\sin A}{1 + \cos A} . $$
 :::
 
@@ -50,7 +50,7 @@ $75^\circ$ açısı $15^\circ$ açısının tümleridir, bu yüzden oranlarını
 
 Hesap makinesiyle kontrol: $\frac{\sqrt6 - \sqrt2}{4} \approx \frac{2.4495 - 1.4142}{4} \approx 0.2588$ ve $\sin 15^\circ \approx 0.2588$.
 
-::: pitfall pit:spa-roots (Kökler toplam üzerinden ayrılmaz)
+::: pitfall pit:spa-roots (Toplamın karekökü, kareköklerin toplamı değildir)
 $\sqrt{8 + 4\sqrt3}$ ifadesi $\sqrt8 + \sqrt{4\sqrt3}$ değildir ve $\sqrt{a + b}$ ifadesi $\sqrt a + \sqrt b$ değildir (@prop:surd-sum). $\sqrt{8 + 4\sqrt3} = \sqrt6 + \sqrt2$ gibi bir iddiayı denemek için sağ tarafın karesini alın ve karşılaştırın. İki tarafın da pozitif olması gerekir.
 :::
 
@@ -60,7 +60,7 @@ Yarım kareyle aynı çizim, $45^\circ$ açısının yarısını verir. @fig:spa
 $$ \tan 22.5^\circ = \frac{1}{1 + \sqrt2} = \frac{\sqrt2 - 1}{(\sqrt2 + 1)(\sqrt2 - 1)} = \sqrt2 - 1 \approx 0.4142 . $$ {#eq:spa-tan-22}
 Hipotenüs $DB = \sqrt{1 + (1 + \sqrt2)^2} = \sqrt{4 + 2\sqrt2}$'dir. Bu kökün daha sade bir biçimi yoktur ve sinüs ile kosinüs, kök içinde kök olarak çıkar:
 $$ \sin 22.5^\circ = \frac{\sqrt{2 - \sqrt2}}{2}, \qquad \cos 22.5^\circ = \frac{\sqrt{2 + \sqrt2}}{2} . $$ {#eq:spa-sin-22}
-@exr:spa-twenty-two ile bunları ispatlamanız istenir. Bunları $\cos 45^\circ = \frac{\sqrt2}{2}$ ile karşılaştırın: bir kez daha yarıya bölmek, içeriye bir kök daha koyar. Nedenini @exr:spa-half-cos açıklar.
+@exr:spa-twenty-two ile bunları ispatlamanız istenir. Bunları $\cos 45^\circ = \frac{\sqrt2}{2}$ ile karşılaştırın: açının bir kez daha yarısını almak, içeriye bir kök daha koyar. Nedenini @exr:spa-half-cos açıklar.
 
 ## On iki kenarlı düzgün bir çokgen
 
@@ -72,7 +72,7 @@ $O$ noktasını 12 köşeyle birleştirin. Bu, çokgeni 12 ikizkenar üçgene ay
 Bir $OPQ$ üçgeninin alanı için $OP$'yi taban alın. $Q$'dan $OP$ doğrusuna inen yükseklik, hipotenüsü $OQ = 1$ olan bir dik üçgende $30^\circ$ açısının karşısındaki dik kenardır, yani $\sin 30^\circ = \frac12$'dir. Bir üçgenin alanı $\frac12 \cdot 1 \cdot \frac12 = \frac14$'dir ve çokgenin alanı $12 \cdot \frac14 = 3$'tür.
 :::
 
-Yarıçapı 1 olan çemberin uzunluğu $2\pi \approx 6.283$, alanı $\pi \approx 3.142$'dir. 12 kenarlı çokgen çembere yakındır, bu yüzden çevre uzunluğu ve alanı bu sayılara yakındır. Arşimet, $\pi$ için sınırları bu türden çokgenlerle buldu ve açıyı tekrar tekrar yarıya bölerek 96 kenara kadar çıktı.
+Yarıçapı 1 olan çemberin uzunluğu $2\pi \approx 6.283$, alanı $\pi \approx 3.142$'dir. 12 kenarlı çokgen çembere yakındır, bu yüzden çevre uzunluğu ve alanı bu sayılara yakındır. Arşimet, $\pi$ için sınırları bu türden çokgenlerle buldu ve açının tekrar tekrar yarısını alarak 96 kenara kadar çıktı.
 
 ::: check chk:spa-half
 1. @lem:spa-half lemmasını 3, 4, 5 üçgeniyle kullanarak 3 uzunluğundaki kenarın karşısındaki açının yarısının tanjantını bulun.

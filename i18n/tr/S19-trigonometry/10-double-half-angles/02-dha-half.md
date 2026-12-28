@@ -11,7 +11,7 @@ $\cos 2a = 2\cos^2 a - 1$ formülü, $\cos a$ değerinden $\cos 2a$ değerini ve
 ## Kuvvet indirgeme
 
 ::: proposition prop:dha-power (Sinüsün ve kosinüsün kareleri)
-Her $a$ açısı için şu eşitlikler vardır:
+Her $a$ açısı için şu eşitlikler geçerlidir:
 $$ \cos^2 a = \frac{1 + \cos 2a}{2} , \qquad \sin^2 a = \frac{1 - \cos 2a}{2} . $$ {#eq:dha-power}
 :::
 
@@ -38,7 +38,7 @@ $\cos 4x$ değeri $-1$ ile 1 arasında değişir. Bu yüzden ifade $\frac12$ ile
 Şimdi @eq:dha-power içinde $a = \frac{x}{2}$ alın. O zaman $\cos^2 \frac{x}{2} = \frac{1 + \cos x}{2}$ olur. $\cos\frac{x}{2}$ değerini bulmak için karekök alırız ve işaretini seçmemiz gerekir.
 
 ::: theorem thm:dha-half (Yarım açı formülleri)
-Her $x$ açısı için şu eşitlikler vardır:
+Her $x$ açısı için şu eşitlikler geçerlidir:
 $$ \cos\frac{x}{2} = \pm\sqrt{\frac{1 + \cos x}{2}} , \qquad \sin\frac{x}{2} = \pm\sqrt{\frac{1 - \cos x}{2}} . $$ {#eq:dha-half}
 İşaret, $\cos\frac{x}{2}$ ya da $\sin\frac{x}{2}$ değerinin işaretidir. $\frac{x}{2}$ açısının çemberin hangi bölgesinde olduğuna bağlıdır.
 :::
@@ -58,7 +58,7 @@ Bölüm 2 (@prop:spa-fifteen) ve Bölüm 9 (@ex:afm-cos-15) $\cos 15^\circ = \fr
 ::: example ex:dha-sign (İşareti seçmek)
 $\pi < x < \frac{3\pi}{2}$ olmak üzere $\cos x = -\frac{7}{25}$ olsun. $\sin\frac{x}{2}$ ve $\cos\frac{x}{2}$ değerlerini bulun.
 
-Sınırları ikiye bölün: $\frac{\pi}{2} < \frac{x}{2} < \frac{3\pi}{4}$. Yani $\frac{x}{2}$ ikinci bölgede olur ve orada sinüs pozitif, kosinüs negatiftir:
+Sınırları 2'ye bölün: $\frac{\pi}{2} < \frac{x}{2} < \frac{3\pi}{4}$. Yani $\frac{x}{2}$ ikinci bölgede olur ve orada sinüs pozitif, kosinüs negatiftir:
 $$ \sin\frac{x}{2} = \sqrt{\frac{1 + \frac{7}{25}}{2}} = \sqrt{\frac{16}{25}} = \frac45 , \qquad \cos\frac{x}{2} = -\sqrt{\frac{1 - \frac{7}{25}}{2}} = -\sqrt{\frac{9}{25}} = -\frac35 . $$
 Kontrol edin: $2\cos^2\frac{x}{2} - 1 = \frac{18}{25} - 1 = -\frac{7}{25}$.
 :::
@@ -72,7 +72,7 @@ $\cos x$ değeri, $\cos\frac{x}{2}$ değerinin işaretini belirlemez. $x = 60^\c
 Bir açının yarısının tanjantı için, karekök içermeyen ve işaret seçmeyi gerektirmeyen bir formül vardır.
 
 ::: proposition prop:dha-tan-half (Yarım açının tanjantı)
-$\cos\frac{x}{2} \ne 0$ ise şu eşitlik vardır:
+$\cos\frac{x}{2} \ne 0$ ise şu eşitlik geçerlidir:
 $$ \tan\frac{x}{2} = \frac{\sin x}{1 + \cos x} . $$ {#eq:dha-tan-half}
 Ayrıca $\sin x \ne 0$ ise $\tan\frac{x}{2} = \frac{1 - \cos x}{\sin x}$ olur.
 :::

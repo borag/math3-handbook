@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:idn-prove-fractions
-(a) Tanım kümesi $\cos x \ne 0$ koşuluyla verilir: bu durumda $\sin^2 x < 1$ olur, yani $\sin x \ne 1$ ve iki payda da 0 değildir. Böyle $x$ için şu eşitlik vardır:
+(a) Tanım kümesi $\cos x \ne 0$ koşuluyla verilir: bu durumda $\sin^2 x < 1$ olur, yani $\sin x \ne 1$ ve iki payda da 0 değildir. Böyle $x$ için şu eşitlik geçerlidir:
 $$ \frac{\cos x}{1 - \sin x} = \frac{\cos^2 x}{(1 - \sin x)\cos x} = \frac{(1 - \sin x)(1 + \sin x)}{(1 - \sin x)\cos x} = \frac{1 + \sin x}{\cos x} . $$
 (b) Tanım kümesi $\cos x \ne 0$ koşuluyla verilir. @eq:idn-tangent uyarınca sol taraf $\tan x\cos^2 x = \frac{\sin x}{\cos x}\cos^2 x = \sin x\cos x$ olur.
 

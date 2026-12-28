@@ -14,7 +14,7 @@ $$ h(t) = 12 + 10\sin\frac{\pi t}{4} $$
 Dolaptaki bir koltuğun yüksekliği. 12 m'den 22 m'ye çıkar, 2 m'ye düşer ve 8 dakikada yeniden 12 m'ye gelir. Sonra aynı dalga tekrarlanır.
 :::
 
-Grafik bir dalgadır. Her 8 dakikada bir tekrarlanır, $h = 12$ doğrusunun 10 m üstüne ve altına salınır ve $y = \sin x$ grafiğiyle aynı biçimdedir. Bu bölümde sinüsün, kosinüsün ve tanjantın grafiklerini çizeceğiz ve özelliklerini ispatlayacağız. Sonra S17'deki gibi sinüsün grafiğini uzatıp öteleyeceğiz ve bu türden her dalgayı elde edeceğiz. Bu biçimdeki dalgalar gelgitleri, gündüz süresini, sesi ve alternatif akımı anlatır.
+Grafik bir dalgadır. Her 8 dakikada bir tekrarlanır, $h = 12$ doğrusunun 10 m yukarısına ve aşağısına salınır ve $y = \sin x$ grafiğiyle aynı biçimdedir. Bu bölümde sinüsün, kosinüsün ve tanjantın grafiklerini çizeceğiz ve özelliklerini ispatlayacağız. Sonra S17'deki gibi sinüsün grafiğini uzatıp öteleyeceğiz ve bu türden her dalgayı elde edeceğiz. Bu biçimdeki dalgalar gelgitleri, gündüz süresini, sesi ve alternatif akımı anlatır.
 
 ::: note {for=teachers}
 Kısım 1, $y = \sin x$ ve $y = \cos x$ grafiklerini birim çemberden çizer, periyodik fonksiyonları tanımlar ve $2\pi$'nin en küçük periyot olduğunu, değerlerin $[-1, 1]$ aralığını doldurduğunu ispatlar. Kısım 2, genliği $|A|$ ve periyodu $\frac{2\pi}{B}$ olan $y = A\sin Bx$ fonksiyonunu inceler. Kısım 3 ötelemeleri ekler ve bir grafikten formül okur. Kısım 4 tanjantı çizer ve düşey asimptotları S17'deki tanımla ispatlar. Kısım 5 verilerden modeller kurar. En sık görülen hata $\sin(Bx - c)$ ifadesinin faz kaymasıdır: grafik $c$ kadar değil, $\frac{c}{B}$ kadar kayar. Öğrencilerden her formülü grafiğin iki noktasında kontrol etmelerini isteyin.

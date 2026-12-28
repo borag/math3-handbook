@@ -94,7 +94,7 @@ Sekizgen, eşit kenarları 1 ve merkezdeki açısı $45^\circ$ olan 8 ikizkenar 
 :::
 
 ::: solution exr:spa-order
-$\cos 15^\circ$ 0 ile 1 arasındadır ve $\tan 15^\circ = \frac{\sin 15^\circ}{\cos 15^\circ}$'dir. Pozitif bir sayıyı 1'den küçük bir sayıya bölmek onu büyütür, bu yüzden $\sin 15^\circ < \tan 15^\circ$ olur. Sonra $\tan 15^\circ = 2 - \sqrt3 < 2 - 1.7 = 0.3$ olur ve @prop:rtt-increasing ile $\cos 15^\circ > \cos 30^\circ = \frac{\sqrt3}{2} > 0.8$ olur. Son olarak $\cos 15^\circ < 1 < 2 + \sqrt3 = \tan 75^\circ$ olur.
+$\cos 15^\circ$ değeri 0 ile 1 arasındadır ve $\tan 15^\circ = \frac{\sin 15^\circ}{\cos 15^\circ}$'dir. Pozitif bir sayıyı 1'den küçük bir sayıya bölmek onu büyütür, bu yüzden $\sin 15^\circ < \tan 15^\circ$ olur. Sonra $\tan 15^\circ = 2 - \sqrt3 < 2 - 1.7 = 0.3$ olur ve @prop:rtt-increasing ile $\cos 15^\circ > \cos 30^\circ = \frac{\sqrt3}{2} > 0.8$ olur. Son olarak $\cos 15^\circ < 1 < 2 + \sqrt3 = \tan 75^\circ$ olur.
 :::
 
 ::: solution exr:spa-product

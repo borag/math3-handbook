@@ -45,7 +45,7 @@ $t = \tan\frac{x}{2}$ alıp $1 + t^2$ ile çarpın:
 $$ 4t - (1 - t^2) = 1 + t^2 , $$
 buradan $4t = 2$ ve $t = \frac12$ bulunur. Sonra $\frac{x}{2} = \arctan\frac12 + k\pi$ olur ve $x = 2\arctan\frac12 + 2k\pi \approx 0.9273 + 2k\pi$ elde edilir.
 
-$x = \pi$ değeri için $t$ yoktur, bu yüzden onu ayrıca deneriz (@pit:dha-lost-pi): $2\sin\pi - \cos\pi = 0 + 1 = 1$. Demek ki $x = \pi + 2k\pi$ değerleri de çözümdür. Genel çözüm $x = 2\arctan\frac12 + 2k\pi$ ya da $x = \pi + 2k\pi$ olur.
+$x = \pi$ için $t$ tanımsızdır, bu yüzden $\pi$ sayısını ayrıca deneriz (@pit:dha-lost-pi): $2\sin\pi - \cos\pi = 0 + 1 = 1$. Demek ki $x = \pi + 2k\pi$ değerleri de çözümdür. Genel çözüm $x = 2\arctan\frac12 + 2k\pi$ ya da $x = \pi + 2k\pi$ olur.
 :::
 
 Bu örnekte $t$ cinsinden denklem birinci dereceden çıktı, çünkü $t^2$ terimleri sadeleşti. Bu terimler, ancak ve ancak $x = \pi$ bir çözüm ise sadeleşir. Genel olarak $t$ cinsinden denklem ikinci derecedendir ve 0, 1 ya da 2 kökü olur.

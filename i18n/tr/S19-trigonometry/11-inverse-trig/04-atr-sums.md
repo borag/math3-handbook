@@ -13,7 +13,7 @@ $a = \arctan x$ ve $b = \arctan y$ alırsak, iki arktanjantın toplamı için bi
 ## Toplam için kural
 
 ::: theorem thm:atr-arctan-sum (Arktanjantların toplamı)
-$x$ ve $y$, $xy < 1$ olan gerçek sayılar olsun. O zaman şu eşitlik vardır:
+$x$ ve $y$, $xy < 1$ olan gerçek sayılar olsun. O zaman şu eşitlik geçerlidir:
 $$ \arctan x + \arctan y = \arctan\frac{x + y}{1 - xy} . $$ {#eq:atr-arctan-sum}
 :::
 

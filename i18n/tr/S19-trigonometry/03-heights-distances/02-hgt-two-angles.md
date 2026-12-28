@@ -17,7 +17,7 @@ Yüksekliği $h$ olan bir cismin tepesi $P$, düz zemindeki dibi $F$. $A$ ve $B$
 :::
 
 ::: proposition prop:hgt-two-angles (İki açıdan bir yükseklik)
-@fig:hgt-two-angles içinde, $0^\circ < \alpha < \beta < 90^\circ$ iken şu eşitlik vardır:
+@fig:hgt-two-angles içinde, $0^\circ < \alpha < \beta < 90^\circ$ iken şu eşitlik geçerlidir:
 $$ h = \frac{d \tan \alpha \tan \beta}{\tan \beta - \tan \alpha} . $$ {#eq:hgt-two-angles}
 :::
 
@@ -50,7 +50,7 @@ Bazen iki açı tek bir noktadan, biri ötekinin üstünde duran iki nesneye bak
 ::: example ex:hgt-flagpole (Bir binanın üstündeki bayrak direği)
 Bir binanın çatısında bir bayrak direği duruyor. Binadan 40 m uzaktaki bir noktadan binanın tepesinin yükselme açısı $35^\circ$, bayrak direğinin tepesinin yükselme açısı $41^\circ$'dir. Bayrak direği kaç metre uzunluğundadır?
 
-İki tepe de aynı dibin üstündedir ve yatay uzaklık 40 m'dir. Binanın tepesi gözün $40 \tan 35^\circ$ kadar üstündedir, direğin tepesi ise gözün $40 \tan 41^\circ$ kadar üstündedir. Direk bu ikisinin farkıdır:
+İki tepe de aynı dibin üstündedir ve yatay uzaklık 40 m'dir. Binanın tepesi gözün $40 \tan 35^\circ$ kadar yukarısındadır, direğin tepesi ise gözün $40 \tan 41^\circ$ kadar yukarısındadır. Direk bu ikisinin farkıdır:
 $$ 40 (\tan 41^\circ - \tan 35^\circ) \approx 40 (0.8693 - 0.7002) \approx 6.76 \text{ m}. $$
 Gözün yüksekliği burada önem taşımaz, çünkü sadeleşir.
 :::
@@ -63,7 +63,7 @@ Bir klinometre bir açıyı yaklaşık bir derece duyarlıkla ölçer. Yüksekli
 |---|---|---|---|
 | $h$ (m) | 19.46 | 21.77 | 24.50 |
 
-Bir derecelik hata yüksekliği $\%10$'dan fazla değiştirir. Nedeni @eq:hgt-two-angles denkleminin paydasındadır. İki açı birbirine yakın olduğunda $\tan \beta - \tan \alpha$ farkı küçüktür ve küçük bir sayıdaki küçük bir hata, bölümünde büyük bir hata olur.
+Bir derecelik hata yüksekliği $\%10$'dan fazla değiştirir. Nedeni @eq:hgt-two-angles denkleminin paydasındadır. İki açı birbirine yakın olduğunda $\tan \beta - \tan \alpha$ farkı küçüktür ve payda çok küçükken paydadaki küçük bir hata, bölümde büyük bir hataya yol açar.
 
 ::: pitfall pit:hgt-close-angles (Birbirine çok yakın noktalar)
 $A$ ve $B$ birbirine yakınsa iki açı neredeyse eşit olur ve sonuç güvenilmez çıkar. Noktaları, açılar en az $10^\circ$ farklı olacak biçimde seçin. Her açıyı birkaç kez ölçün ve aritmetik ortalamayı kullanın.

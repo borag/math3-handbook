@@ -19,7 +19,7 @@ Bir dik üçgenin hipotenüsü 25, bir dik kenarı 7'dir. 7 uzunluğundaki dik k
 :::
 
 ::: exercise exr:rtt-calc {level=1}
-Derece kipinde bir hesap makinesi kullanın ve dört basamağa yuvarlayın.
+Derece kipinde bir hesap makinesi kullanın ve dört ondalık basamağa yuvarlayın.
 
 (a) $\sin 25^\circ$, $\cos 63^\circ$ ve $\tan 78^\circ$ değerlerini bulun.
 
@@ -37,7 +37,7 @@ Bir $A$ dar açısı için $\tan A = \frac{7}{24}$'dir. $\sin A$ ve $\cos A$ de�
 :::
 
 ::: exercise exr:rtt-shadow-angle {level=2}
-Boyu 1.8 m olan bir kişinin gölgesi 2.5 m uzunluğundadır. Güneşin yerden yüksekliğini gösteren açıyı bulun. Aynı anda bir bayrak direğinin gölgesi 15 m uzunluğundadır. Bayrak direği kaç metre yüksekliğindedir? İkinci soru için açıya ihtiyacınız var mı?
+Boyu 1.8 m olan bir kişinin gölgesi 2.5 m uzunluğundadır. Güneş ışınlarının yerle yaptığı açıyı bulun. Aynı anda bir bayrak direğinin gölgesi 15 m uzunluğundadır. Bayrak direği kaç metre yüksekliğindedir? İkinci soru için açıya ihtiyacınız var mı?
 :::
 
 ::: exercise exr:rtt-ladder-rule {level=2}
@@ -116,5 +116,5 @@ $ABC$ dik üçgeninin dik açısı $C$'dedir ve $A$ bir dar açıdır. $A$ açı
 
 1. Güneş neden bir çubuk ve bir ağaç için aynı açıyı verir, ama burada duran bir çubuk ile 800 km kuzeydeki bir çubuk için aynı açıyı vermez? Birbirinden uzak iki çubukla neyi ölçebilirsiniz?
 2. Bir açının sinüsü iki uzunluğun oranıdır. Birimi var mıdır? Üçgeni santimetre yerine inç ile ölçerseniz $\sin A$'ya ne olur?
-3. Bir arkadaşınız, açı iki kat büyük olduğu için $60^\circ$'nin sinüsünün $30^\circ$'nin sinüsünün iki katı olduğunu söylüyor. Bunun yanlış olduğuna arkadaşınızı bir çizimle ve bir hesap makinesiyle nasıl ikna edersiniz?
-4. Proje. Kendi tanjant tablonuzu yapın. $10^\circ$, $20^\circ$, ..., $80^\circ$ açılarını açıölçerle çizin, her birinde komşu kenar 10 cm olsun ve karşı kenarları ölçün. Değerlerinizi hesap makinesiyle karşılaştırın ve hataların bir listesini yapın. Bir çizim hangi açılarda en az doğrudur ve neden?
+3. Bir arkadaşınız, $60^\circ$, $30^\circ$'nin iki katı olduğu için $60^\circ$'nin sinüsünün de $30^\circ$'nin sinüsünün iki katı olduğunu söylüyor. Bunun yanlış olduğuna arkadaşınızı bir çizimle ve bir hesap makinesiyle nasıl ikna edersiniz?
+4. Proje. Kendi tanjant tablonuzu yapın. $10^\circ$, $20^\circ$, ..., $80^\circ$ açılarını açıölçerle çizin, her birinde komşu kenar 10 cm olsun ve karşı kenarları ölçün. Değerlerinizi hesap makinesiyle karşılaştırın ve hataların bir listesini yapın. Bir çizimde hata hangi açılarda en büyüktür ve neden?

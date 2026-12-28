@@ -13,5 +13,5 @@ reviewed_by: ""
 5. Yarım açının tanjantı için işarete gerek yoktur: $\tan\frac{x}{2} = \frac{\sin x}{1 + \cos x} = \frac{1 - \cos x}{\sin x}$.
 6. Üç kat açı formülleri: $\sin 3a = 3\sin a - 4\sin^3 a$ ve $\cos 3a = 4\cos^3 a - 3\cos a$.
 7. $a = 36^\circ$ için $\sin 3a = \sin 2a$ eşitliğinden: Bölüm 2'deki gibi $\cos 36^\circ = \frac{1 + \sqrt5}{4}$ ve $\sin 18^\circ = \frac{\sqrt5 - 1}{4}$ bulunur. $\cos 20^\circ$ için denklem üçüncü derecedendir ve $\cos 20^\circ$ için karekökler içeren bir formül yoktur.
-8. $t = \tan\frac{x}{2}$ ile: $\sin x = \frac{2t}{1 + t^2}$ ve $\cos x = \frac{1 - t^2}{1 + t^2}$. $x = \pi$ değeri için $t$ yoktur.
+8. $t = \tan\frac{x}{2}$ ile: $\sin x = \frac{2t}{1 + t^2}$ ve $\cos x = \frac{1 - t^2}{1 + t^2}$. $x = \pi$ için $t$ tanımsızdır.
 9. Birim çemberin, $(-1, 0)$ dışında, koordinatları rasyonel olan noktaları, $t$ rasyonel olmak üzere $\left(\frac{1 - t^2}{1 + t^2}, \frac{2t}{1 + t^2}\right)$ noktalarıdır. $t = \frac{n}{m}$ ile bu noktalar $m^2 - n^2$, $2mn$, $m^2 + n^2$ Pisagor üçlülerini verir.

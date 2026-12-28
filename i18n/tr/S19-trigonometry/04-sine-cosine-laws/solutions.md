@@ -69,7 +69,7 @@ $AB^2 = 420^2 + 380^2 - 2 \cdot 420 \cdot 380 \cos 65^\circ \approx 185900$ olur
 :::
 
 ::: solution exr:law-circumradius
-$c = 9$ olsun. O zaman $\cos C = \frac{49 + 64 - 81}{112} = \frac27$ ve $\sin C = \sqrt{1 - \frac{4}{49}} = \frac{3\sqrt5}{7}$. @thm:law-sines-circle gereğince şu eşitlik vardır:
+$c = 9$ olsun. O zaman $\cos C = \frac{49 + 64 - 81}{112} = \frac27$ ve $\sin C = \sqrt{1 - \frac{4}{49}} = \frac{3\sqrt5}{7}$. @thm:law-sines-circle gereğince şu eşitlik geçerlidir:
 $$ R = \frac{c}{2 \sin C} = \frac{9 \cdot 7}{6\sqrt5} = \frac{21}{2\sqrt5} = \frac{21\sqrt5}{10} \approx 4.70 . $$
 :::
 
@@ -91,7 +91,7 @@ $$ \frac12 a \cdot \frac{a \sin B}{\sin A} \cdot \sin C = \frac{a^2 \sin B \sin 
 :::
 
 ::: solution exr:law-projection
-@cor:law-cos-angle gereğince şu eşitlik vardır:
+@cor:law-cos-angle gereğince şu eşitlik geçerlidir:
 $$ b \cos C + c \cos B = \frac{a^2 + b^2 - c^2}{2a} + \frac{c^2 + a^2 - b^2}{2a} = \frac{2a^2}{2a} = a . $$
 $B$ ve $C$ dar açı olduğunda, $A$'dan inen yüksekliğin ayağı $H$ noktası $B$ ile $C$ arasında kalır. O zaman $CH = b \cos C$ ve $HB = c \cos B$ olur ve toplamları $a$'dır.
 :::
@@ -101,7 +101,7 @@ $1 - \cos C = \frac{2ab - a^2 - b^2 + c^2}{2ab} = \frac{c^2 - (a - b)^2}{2ab}$ y
 :::
 
 ::: solution exr:law-heron
-(a) @cor:law-cos-angle gereğince şu eşitlikler vardır:
+(a) @cor:law-cos-angle gereğince şu eşitlikler geçerlidir:
 $$ 1 - \cos C = \frac{c^2 - (a - b)^2}{2ab} = \frac{(c - a + b)(c + a - b)}{2ab}, \qquad 1 + \cos C = \frac{(a + b)^2 - c^2}{2ab} = \frac{(a + b - c)(a + b + c)}{2ab} . $$
 Alan $\frac12 ab \sin C$ olduğundan $16 \cdot (\text{alan})^2 = 4a^2b^2 \sin^2 C = 4a^2b^2 (1 - \cos C)(1 + \cos C)$. $2ab$ çarpanları sadeleşir ve dört parantezin çarpımı kalır.
 
@@ -113,7 +113,7 @@ $AMB$ ve $AMC$ açıları bütünler açılardır, bu yüzden kosinüsleri ters 
 :::
 
 ::: solution exr:law-median
-$\theta = \angle AMB$ olsun. O zaman $\angle AMC = 180^\circ - \theta$ ve $BM = MC = \frac{a}{2}$. Kosinüs teoremi gereğince şu eşitlikler vardır:
+$\theta = \angle AMB$ olsun. O zaman $\angle AMC = 180^\circ - \theta$ ve $BM = MC = \frac{a}{2}$. Kosinüs teoremi gereğince şu eşitlikler geçerlidir:
 $$ c^2 = m^2 + \frac{a^2}{4} - am \cos \theta, \qquad b^2 = m^2 + \frac{a^2}{4} + am \cos \theta . $$
 Toplayın: $b^2 + c^2 = 2m^2 + \frac{a^2}{2}$. Bu yüzden $m^2 = \frac{2b^2 + 2c^2 - a^2}{4}$.
 :::

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bilinmeyenin sinüsün, kosinüsün ya da tanjantın içinde göründüğü bir denkleme **trigonometrik denklem** denir. $\sin x = 0.3$ ve $\cos 2x = \sin x$ birer trigonometrik denklemdir. Bu kısımda üç temel denklemi çözeceğiz:
 $$ \sin x = a , \qquad \cos x = a , \qquad \tan x = a . $$
-Bu bölümde $x$ radyan cinsindendir ve $k$ her zaman bir tam sayının yerine geçer: $k = 0, \pm1, \pm2, \ldots$
+Bu bölümde $x$ radyan cinsindendir ve $k$ her zaman bir tam sayıyı gösterir: $k = 0, \pm1, \pm2, \ldots$
 
 ## Sinüs
 
@@ -30,7 +30,7 @@ $a > 1$ ya da $a < -1$ ise denklemin çözümü yoktur.
 Şimdi $x$ herhangi bir çözüm olsun. $y = x - 2k\pi$ sayısı $\left[-\frac{\pi}{2}, \frac{3\pi}{2}\right)$ aralığında kalacak şekilde bir $k$ tam sayısı vardır ve $\sin y = a$ olur. $y \le \frac{\pi}{2}$ ise arksinüsün tanımı gereği $y = \alpha$ olur. $y > \frac{\pi}{2}$ ise $\pi - y$ sayısı $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ aralığındadır ve $\sin(\pi - y) = \sin y = a$ olur. Böylece $\pi - y = \alpha$ ve $y = \pi - \alpha$ bulunur. Her iki durumda da $x = y + 2k\pi$, @eq:teq-sine içindeki biçimdedir.
 :::
 
-İki çözüm listesi birlikte denklemin **genel çözüm**ünü oluşturur: bir $k$ tam sayısı içeren, her çözümü veren ve başka hiçbir şey vermeyen tek bir formül.
+İki çözüm listesi birlikte denklemin **genel çözüm**ünü oluşturur: $k$ bir tam sayı olmak üzere bütün çözümleri, yalnızca çözümleri verir. Bu çözümlerin kümesine denklemin çözüm kümesi denir.
 
 ::: example ex:teq-half ($\sin x = \frac12$ denklemi)
 Burada $\alpha = \arcsin\frac12 = \frac{\pi}{6}$ olur. Böylece genel çözüm şudur:
@@ -56,7 +56,7 @@ Kosinüsü $a$ olan açıların noktaları $x = a$ doğrusu üzerindedir. Bu do�
 ::: theorem thm:teq-cosine ($\cos x = a$ denkleminin bütün çözümleri)
 $-1 \le a \le 1$ olsun ve $\beta = \arccos a$ olsun. O zaman $\cos x = a$ eşitliği, ancak ve ancak bir $k$ tam sayısı için şu eşitliklerden biri doğru ise sağlanır:
 $$ x = \beta + 2k\pi \qquad \text{ya da} \qquad x = -\beta + 2k\pi , $$ {#eq:teq-cosine}
-Bunu $x = \pm\beta + 2k\pi$ diye yazarız. $a > 1$ ya da $a < -1$ ise denklemin çözümü yoktur.
+bunu $x = \pm\beta + 2k\pi$ diye yazarız. $a > 1$ ya da $a < -1$ ise denklemin çözümü yoktur.
 :::
 
 ::: proof

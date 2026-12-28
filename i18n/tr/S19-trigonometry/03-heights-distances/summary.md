@@ -9,7 +9,7 @@ reviewed_by: ""
 1. Bir cismin yükselme açısı, yatay ile o cisme yukarı doğru görüş doğrusu arasındaki açıdır. Alçalma açısı, yatay ile aşağı doğru görüş doğrusu arasındaki açıdır.
 2. $B$'nin $A$'dan alçalma açısı, $A$'nın $B$'den yükselme açısına eşittir, çünkü iki yatay doğru paraleldir.
 3. Dik üçgen göz yüksekliğinden başlar. Bu yüksekliği sonda ekleyin.
-4. Bir $d$ uzaklığı ve ayaktaki bir $\alpha$ açısı verildiğinde yükseklik $d \tan \alpha$ olur.
+4. Cismin dibine uzaklığı $d$ olan bir noktadan yükselme açısı $\alpha$ ise cismin yüksekliği, o noktanın (gözün) düzeyinden ölçüldüğünde, $d \tan \alpha$ olur.
 5. Cisme doğru bir doğru üzerinde, birbirinden $d$ uzaklıktaki iki noktadan $\alpha < \beta$ iki açı ölçüldüğünde yükseklik $\frac{d \tan \alpha \tan \beta}{\tan \beta - \tan \alpha}$ olur.
 6. Birbirine yakın iki açı çıkarıldığında, açılardaki küçük hatalar sonuçta büyük hatalara yol açar. Açıların birbirinden iyice farklı olduğu noktaları seçin.
 7. Yön açısı kuzeyden saat yönünde ölçülür ve üç rakamla yazılır. Geri dönüş yön açısı, yön açısına $180^\circ$ eklenerek ya da yön açısından $180^\circ$ çıkarılarak bulunur.

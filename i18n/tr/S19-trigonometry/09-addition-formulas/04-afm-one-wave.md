@@ -1,5 +1,5 @@
 ---
-title: İki dalga bir dalga eder
+title: Aynı periyotlu iki dalganın toplamı
 source: content/S19-trigonometry/09-addition-formulas/04-afm-one-wave.md
 source_hash: "908671eb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -13,13 +13,13 @@ Aynı perdeden ses veren iki diyapazon aynı anda çalıyor. Her biri havayı ay
 @fig:afm-waves içindeki $y = 3\sin x + 4\cos x$ grafiğine bakın. Grafik, genliği 5 olan ve biraz sola kaymış bir sinüs dalgasına benziyor. Şimdi bunun tam olarak böyle bir dalga olduğunu ispatlayalım.
 
 ::: figure fig:afm-waves {fig=s19-afm-waves width=1}
-$y = 3\sin x$ ve $y = 4\cos x$ grafikleri (noktalı) ve bunların toplamı olan $y = 3\sin x + 4\cos x$ grafiği (düz çizgi). Toplam, genliği 5 ve periyodu $2\pi$ olan bir dalgadır. En yüksek noktası $x = \frac{\pi}{2} - \varphi \approx 0.64$ noktasındadır. Burada $\cos\varphi = \frac35$ ve $\sin\varphi = \frac45$'tir.
+$y = 3\sin x$ ve $y = 4\cos x$ grafikleri (noktalı) ve bunların toplamı olan $y = 3\sin x + 4\cos x$ grafiği (düz çizgi). Toplam, genliği 5 ve periyodu $2\pi$ olan bir dalgadır. En yüksek noktası $x = \frac{\pi}{2} - \varphi \approx 0.64$ noktasındadır. Burada $\cos\varphi = \frac35$ ve $\sin\varphi = \frac45$'tür.
 :::
 
 ::: theorem thm:afm-harmonic (İki dalgadan bir dalga)
 $a$ ve $b$ ikisi birden 0 olmayan sayılar olsun ve $R = \sqrt{a^2 + b^2}$ olsun. Şu koşulları sağlayan bir $\varphi$ açısı vardır:
 $$ \cos\varphi = \frac{a}{R} \quad \text{ve} \quad \sin\varphi = \frac{b}{R} , $$
-ve her $x$ için şu eşitlik vardır:
+ve her $x$ için şu eşitlik geçerlidir:
 $$ a\sin x + b\cos x = R\sin(x + \varphi) . $$ {#eq:afm-harmonic}
 :::
 
@@ -43,7 +43,7 @@ $x = 0$ için kontrol edin: sol taraf $-1$'dir ve sağ taraf $2\sin\left(-\frac{
 ## En büyük ve en küçük değer
 
 ::: proposition prop:afm-max ($a\sin x + b\cos x$ ifadesinin görüntü kümesi)
-$a$ ve $b$ ikisi birden 0 olmayan sayılar olsun. $a\sin x + b\cos x$ ifadesinin değerleri, tam olarak $-\sqrt{a^2 + b^2}$ ile $\sqrt{a^2 + b^2}$ arasındaki sayılardır.
+$a$ ve $b$ ikisi birden 0 olmayan sayılar olsun. $a\sin x + b\cos x$ ifadesinin görüntü kümesi $\left[-\sqrt{a^2 + b^2}, \sqrt{a^2 + b^2}\right]$ aralığıdır.
 :::
 
 ::: proof

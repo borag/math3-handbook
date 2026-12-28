@@ -13,7 +13,7 @@ Bir ağacın yüksekliğini bulmak için ağaçtan bilinen bir uzaklıkta durun 
 Bir gözlemcinin gözünden bir cisme giden doğruya görüş doğrusu denir. Gözden geçen yatay doğru, zeminle paraleldir. Cisim gözden yüksekteyse gözlemci yukarı bakar. Cisim gözden alçaktaysa gözlemci aşağı bakar.
 
 ::: definition def:hgt-elevation (Yükselme açısı ve alçalma açısı)
-$E$ bir gözlemcinin gözü, $T$ bir cisim olsun. $T$, $E$'den geçen yatay doğrunun üstündeyse bu yatay doğru ile $ET$ görüş doğrusu arasındaki açı, $T$'nin $E$'den **yükselme açısı**dır. $T$ yatay doğrunun altındaysa bu açı, $T$'nin $E$'den **alçalma açısı**dır.
+$E$ bir gözlemcinin gözü, $T$ bir cisim olsun. $T$, $E$'den geçen yatay doğrunun yukarısındaysa bu yatay doğru ile $ET$ görüş doğrusu arasındaki açı, $T$'nin $E$'den **yükselme açısı**dır. $T$ yatay doğrunun aşağısındaysa bu açı, $T$'nin $E$'den **alçalma açısı**dır.
 :::
 
 İki açı da yataydan ölçülür, hiçbir zaman düşeyden ölçülmez. İkisi de $0^\circ$ ile $90^\circ$ arasındadır. @fig:hgt-elevation ikisini de gösteriyor.
@@ -25,14 +25,14 @@ $E$ bir gözlemcinin gözü, $T$ bir cisim olsun. $T$, $E$'den geçen yatay doğ
 ::: example ex:hgt-tree (Bir ağacın yüksekliği)
 Bir kişi düz zeminde bir ağaçtan 25 m uzakta duruyor ve ağacın tepesini $32^\circ$ yükselme açısıyla görüyor. Kişinin gözü yerden 1.6 m yüksekte. Ağaç kaç metre yüksekliğindedir?
 
-@fig:hgt-elevation (a) içindeki resme bakın. Gözden geçen yatay doğru ağaca yerden 1.6 m yükseklikte değer. Bu doğrunun üstündeki dik üçgenin bir açısı $32^\circ$, komşu kenarı 25 m'dir. Karşı kenarı $25 \tan 32^\circ \approx 15.62$ m'dir. Ağaç yaklaşık $15.62 + 1.6 = 17.22$ m yüksekliğindedir.
+@fig:hgt-elevation (a) içindeki resme bakın. Gözden geçen yatay doğru ağaca yerden 1.6 m yükseklikte değer. Bu doğrunun yukarısındaki dik üçgenin bir açısı $32^\circ$, komşu kenarı 25 m'dir. Karşı kenarı $25 \tan 32^\circ \approx 15.62$ m'dir. Ağaç yaklaşık $15.62 + 1.6 = 17.22$ m yüksekliğindedir.
 :::
 
 ::: pitfall pit:hgt-eye (Gözün yüksekliği)
 Açı gözde ölçülür, ayakta değil. Bu yüzden dik üçgen gözün yüksekliğinden başlar ve sonunda bu yüksekliği eklemeniz gerekir. @ex:hgt-tree örneğinde bunu unutursanız cevap 1.6 m eksik çıkar.
 :::
 
-## Yükselme ve alçalma açıları eşittir
+## Karşılıklı yükselme ve alçalma açıları eşittir
 
 ::: proposition prop:hgt-equal (Yükselme ve alçalma)
 $A$ ve $B$ iki nokta olsun ve $A$, $B$'den yüksekte olsun. $B$'nin $A$'dan alçalma açısı, $A$'nın $B$'den yükselme açısına eşittir.

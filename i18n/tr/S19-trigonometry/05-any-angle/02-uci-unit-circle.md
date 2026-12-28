@@ -18,11 +18,11 @@ Standart konumdaki bir $\theta$ açısının bitiş kenarı, $O$ noktasından ç
 
 ::: definition def:uci-sin-cos (Herhangi bir açının sinüsü, kosinüsü ve tanjantı)
 $P(\theta) = (x, y)$, $\theta$ açısının bitiş kenarının birim çemberle kesiştiği nokta olsun. Bu durumda şunlar tanımlanır:
-$$ \cos\theta = x, \qquad \sin\theta = y, \qquad \tan\theta = \frac{y}{x} \quad \text{eğer } x \ne 0. $$
+$$ \cos\theta = x, \qquad \sin\theta = y, \qquad \tan\theta = \frac{y}{x} \quad \text{koşul: } x \ne 0. $$
 Yani $P(\theta) = (\cos\theta, \sin\theta)$. $x = 0$ olduğunda $\theta$ açısının tanjantı tanımsızdır.
 :::
 
-$\theta$ açısının **kosinüs**ü $P(\theta)$ noktasının birinci koordinatıdır, **sinüs**ü ikinci koordinatıdır. **Tanjant** bunların bölümüdür: $\tan\theta = \frac{\sin\theta}{\cos\theta}$. @fig:uci-unit-circle içindeki resim $\theta = 140^\circ$ için bu noktayı gösteriyor. Birinci koordinatı negatiftir, yani $\cos 140^\circ < 0$. İkinci koordinatı pozitiftir, yani $\sin 140^\circ > 0$.
+$\theta$ açısının **kosinüs**ü $P(\theta)$ noktasının birinci koordinatı, yani apsisi, **sinüs**ü ise ikinci koordinatı, yani ordinatıdır. **Tanjant** bunların bölümüdür: $\tan\theta = \frac{\sin\theta}{\cos\theta}$. @fig:uci-unit-circle içindeki resim $\theta = 140^\circ$ için bu noktayı gösteriyor. Birinci koordinatı negatiftir, yani $\cos 140^\circ < 0$. İkinci koordinatı pozitiftir, yani $\sin 140^\circ > 0$.
 
 ::: figure fig:uci-unit-circle {fig=s19-uci-unit-circle width=0.55}
 $\theta = 140^\circ$ için birim çember üzerindeki $P(\theta)$ noktası. Koordinatları $\cos\theta$ ve $\sin\theta$'dır.
@@ -44,7 +44,7 @@ $0^\circ$ ile $180^\circ$ arasındaki açılar için tanım, bitiş kenarı üze
 
 ## Eksenler üzerindeki ve aralarındaki değerler
 
-Dört eksen açısı eksenler üzerinde noktalar verir ve değerlerini resimden okuyabiliriz:
+Dört eksen açısının birim çemberdeki noktaları eksenlerin üzerindedir. Bu açıların değerlerini şekilden okuyabiliriz:
 
 | $\theta$ | $0^\circ$ | $90^\circ$ | $180^\circ$ | $270^\circ$ |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ Dört bölgede sinüsün, kosinüsün ve tanjantın işaretleri. Birinci bölged
 :::
 
 ::: pitfall pit:uci-tan-ninety (90 derecenin tanjantı)
-$P(90^\circ) = (0, 1)$ ve $\frac{1}{0}$ bölümünün bir değeri yoktur. Bu yüzden $\tan 90^\circ$ yoktur. $\tan 270^\circ$ ve bunlarla esas ölçüleri eşit olan açıların tanjantları da yoktur. Hesap makinesi $\tan 90$ için hata gösterir. Bu, tanjantın “sonsuz” olduğu anlamına gelmez: orada bir değeri yoktur.
+$P(90^\circ) = (0, 1)$ ve $\frac{1}{0}$ tanımsızdır. Bu yüzden $\tan 90^\circ$ tanımsızdır. $\tan 270^\circ$ ve esas ölçüsü $90^\circ$ ya da $270^\circ$ olan bütün açıların tanjantları da tanımsızdır. Hesap makinesi $\tan 90$ için hata gösterir. Bu, tanjantın $90^\circ$'de “sonsuz” olduğu anlamına gelmez: tanjant orada tanımsızdır.
 :::
 
 ::: check chk:uci-unit-circle

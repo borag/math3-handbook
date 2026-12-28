@@ -26,7 +26,7 @@ Yarıçapı $r$ ve açısı $\theta$ olan bir daire dilimi. Yayın uzunluğu $s 
 :::
 
 ::: example ex:rad-pendulum (Sarkaç)
-@fig:rad-opening içindeki sarkaçta $r = 1$ m ve $\theta = 20^\circ = \frac{\pi}{9}$ olur. Sarkaç ağırlığı en alt noktadan sağ uca kadar $s = 1 \cdot \frac{\pi}{9} \approx 0.349$ m yol alır. Sol uçtan sağ uca kadar bir tam salınımda $2 \cdot 0.349 \approx 0.698$ m yol alır.
+@fig:rad-opening içindeki sarkaçta $r = 1$ m ve $\theta = 20^\circ = \frac{\pi}{9}$ olur. Sarkaç ağırlığı en alt noktadan sağ uca kadar $s = 1 \cdot \frac{\pi}{9} \approx 0.349$ m yol alır. Sol uçtan sağ uca giderken, yani yarım salınımda, $2 \cdot 0.349 \approx 0.698$ m yol alır.
 :::
 
 ::: example ex:rad-pizza (Bir dilim pizza)
@@ -36,7 +36,7 @@ Bir pizzanın yarıçapı 15 cm ve bir dilimin merkezdeki açısı 0.8 olsun. Di
 Kural tersine de çalışır: yarıçapı $r$ olan bir çember üzerindeki $s$ yayı, $\theta = \frac{s}{r}$ açısına karşılık gelir.
 
 ::: example ex:rad-earth (Dünya üzerinde uzaklıklar)
-Dünya, yarıçapı 6371 km olan bir küreye yakındır. Hanoi $21^\circ$ kuzey enlemindedir. Hanoi ile aynı meridyen üzerindeki ekvator noktası arasındaki, Dünya'nın merkezindeki açı $21^\circ = \frac{21\pi}{180}$ olur. Yani Hanoi, meridyen boyunca ekvatordan yaklaşık $6371 \cdot \frac{21\pi}{180} \approx 2335$ km uzaklıktadır. Bir derecelik enlem yaklaşık $6371 \cdot \frac{\pi}{180} \approx 111$ km eder.
+Dünya, yarıçapı 6371 km olan bir küreye yakındır. Ankara yaklaşık $40^\circ$ kuzey enlemindedir. Ankara ile aynı meridyen üzerindeki ekvator noktası arasındaki, Dünya'nın merkezindeki açı $40^\circ = \frac{40\pi}{180}$ olur. Yani Ankara, meridyen boyunca ekvatordan yaklaşık $6371 \cdot \frac{40\pi}{180} \approx 4448$ km uzaklıktadır. Bir derecelik enlem yaklaşık $6371 \cdot \frac{\pi}{180} \approx 111$ km eder.
 
 Bir yolun virajı, yarıçapı 200 m olan bir çemberin yayıdır. Yayın uzunluğu 150 m olsun. Yol $\frac{150}{200} = 0.75$ açısı kadar döner, bu da yaklaşık $42.97^\circ$ eder.
 :::
@@ -68,7 +68,7 @@ Bir bisiklet tekerleğinin yarıçapı 0.35 m olsun ve tekerlek saniyede 3 tur a
 :::
 
 ::: example ex:rad-rotation (Dönen Dünya)
-Dünya kendi ekseni etrafında yaklaşık 24 saatte bir kez döner, yani $\omega = \frac{2\pi}{24} \approx 0.262$ radyan/saattir. Ekvator üzerindeki bir nokta yarıçapı 6371 km olan bir çember üzerinde saatte $6371 \cdot \frac{2\pi}{24} \approx 1668$ km hızla hareket eder. Hanoi daha küçük bir çember üzerinde hareket eder. @prop:uci-point gereğince eksene uzaklığı $6371\cos 21^\circ$ olur, bu yüzden hızı saatte yaklaşık $6371 \cos 21^\circ \cdot \frac{2\pi}{24} \approx 1557$ km olur.
+Dünya kendi ekseni etrafında yaklaşık 24 saatte bir kez döner, yani $\omega = \frac{2\pi}{24} \approx 0.262$ radyan/saattir. Ekvator üzerindeki bir nokta yarıçapı 6371 km olan bir çember üzerinde saatte $6371 \cdot \frac{2\pi}{24} \approx 1668$ km hızla hareket eder. Ankara daha küçük bir çember üzerinde hareket eder. @prop:uci-point gereğince eksene uzaklığı $6371\cos 40^\circ$ olur, bu yüzden hızı saatte yaklaşık $6371 \cos 40^\circ \cdot \frac{2\pi}{24} \approx 1278$ km olur.
 :::
 
 @fig:rad-gears içindeki gibi iki tekerleği birbirine bağlayan bir zincir ya da kayış tek bir $v$ hızıyla hareket eder. Her tekerlek, kenarındaki noktalar bu hızla hareket edecek biçimde döner. Yani $r_1\omega_1 = r_2\omega_2 = v$ olur ve küçük tekerlek daha hızlı döner.

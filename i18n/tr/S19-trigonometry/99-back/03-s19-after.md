@@ -10,7 +10,7 @@ Artık herhangi bir üçgenin kenarlarını ve açılarını bulabilir, ulaşama
 
 ## S23 Vektörler ve Karmaşık Sayılar
 
-Bölüm 3, bir yön açısı boyunca yapılan yolculuğu doğu kısmına ve kuzey kısmına ayırmıştı. S23 böyle bir yolculuğa vektör der ve vektörleri parça parça toplar. Bölüm 4'teki kosinüs teoremi, iki vektör arasındaki açıyı bulan iç çarpım olur. Karmaşık sayı düzlemin bir noktasıdır ve kutupsal biçim onu bir uzunluk ve bir açıyla yazar. Sonra Bölüm 9'daki toplam formülleri şunu söyler: iki karmaşık sayıyı çarpmak için uzunlukları çarpar, açıları toplarsınız. De Moivre formülü bundan çıkar ve onunla birlikte düzgün bir çokgenin köşelerinde duran birim kökler de çıkar.
+Bölüm 3, bir yön açısı boyunca yapılan yolculuğu doğu ve kuzey bileşenlerine ayırmıştı. S23 böyle bir yolculuğa vektör der ve vektörleri bileşen bileşen toplar. Bölüm 4'teki kosinüs teoremi, iki vektör arasındaki açıyı bulmaya yarayan iç çarpıma götürür. Karmaşık sayı düzlemin bir noktasıdır ve kutupsal biçim onu bir uzunluk ve bir açıyla yazar. Sonra Bölüm 9'daki toplam formülleri şunu söyler: iki karmaşık sayıyı çarpmak için uzunlukları çarpar, açıları toplarsınız. De Moivre formülü bundan çıkar ve onunla birlikte düzgün bir çokgenin köşelerinde duran, 1'in $n$. dereceden kökleri de çıkar.
 
 ## S24 Önkalkülüs
 

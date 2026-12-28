@@ -16,9 +16,9 @@ $$ \sin A = \frac{\text{karşı kenar}}{\text{hipotenüs}}, \qquad \cos A = \fra
 $\sin A$ ifadesini “$A$'nın sinüsü”, $\cos A$ ifadesini “$A$'nın kosinüsü”, $\tan A$ ifadesini “$A$'nın tanjantı” diye okuruz.
 :::
 
-$A$ açısının **sinüs**ü, **kosinüs**ü ve **tanjant**ı, @thm:rtt-ratios gereği seçtiğimiz üçgene bağlı değildir. $A$ açısına sahip her dik üçgen aynı üç sayıyı verir. Tanımın geçerli olmasının nedeni budur: her dar açı için tek bir değer verir.
+$A$ açısının **sinüs**ü, **kosinüs**ü ve **tanjant**ı, @thm:rtt-ratios gereği seçtiğimiz üçgene bağlı değildir. $A$ açısına sahip her dik üçgen aynı üç sayıyı verir. Tanımın geçerli olmasının nedeni budur: her dar açı için tek bir değer verir. Bazı kitaplarda komşu kenarın karşı kenara oranı da kullanılır. Buna $A$'nın kotanjantı denir ve $\cot A$ diye yazılır: $\cot A = \frac{1}{\tan A}$.
 
-$C$ köşesinde dik açı bulunan bir $ABC$ üçgeninde, olağan $a$, $b$ ve $c$ harfleriyle şu eşitlikler vardır:
+$C$ köşesinde dik açı bulunan bir $ABC$ üçgeninde, alışılmış $a$, $b$ ve $c$ harfleriyle şu eşitlikler geçerlidir:
 $$ \sin A = \frac{a}{c}, \quad \cos A = \frac{b}{c}, \quad \tan A = \frac{a}{b}, \qquad \sin B = \frac{b}{c}, \quad \cos B = \frac{a}{c}, \quad \tan B = \frac{b}{a} . $$ {#eq:rtt-abc}
 
 ::: example ex:rtt-345 (3, 4, 5 üçgeni)
@@ -27,7 +27,7 @@ Dik kenarları $a = 3$ ve $b = 4$ olan dik üçgenin hipotenüsü $c = 5$'tir. @
 
 ## Hesap makinesinden değerler
 
-Bir hesap makinesi her açı için üç oranı verir. Önce makineyi derece kipine ayarlayın. Çoğu hesap makinesi derece kipinde ekranda DEG gösterir. Tablo, bazı açıların değerlerini dört basamağa yuvarlanmış olarak verir.
+Bir hesap makinesi her açı için üç oranı verir. Önce makineyi derece kipine ayarlayın. Çoğu hesap makinesi derece kipinde ekranda DEG gösterir. Tablo, bazı açıların değerlerini dört ondalık basamağa yuvarlanmış olarak verir.
 
 | $A$ | $10^\circ$ | $20^\circ$ | $30^\circ$ | $40^\circ$ | $50^\circ$ | $60^\circ$ | $70^\circ$ | $80^\circ$ |
 |---|---|---|---|---|---|---|---|---|
@@ -35,7 +35,7 @@ Bir hesap makinesi her açı için üç oranı verir. Önce makineyi derece kipi
 | $\cos A$ | 0.9848 | 0.9397 | 0.8660 | 0.7660 | 0.6428 | 0.5000 | 0.3420 | 0.1736 |
 | $\tan A$ | 0.1763 | 0.3640 | 0.5774 | 0.8391 | 1.1918 | 1.7321 | 2.7475 | 5.6713 |
 
-Hesap makinesi çizimleri ölçmez. Değerleri, sonraki kitaplarda karşılaşacağınız formüllerle hesaplar. Şimdilik bir hesap makinesi değeri, @ex:rtt-measure içindeki gibi özenli bir çizimle kontrol edebileceğiniz bir olgudur: tablo $\tan 35^\circ \approx 0.7002$ verir, çizim de 0.70 vermişti.
+Hesap makinesi çizimleri ölçmez. Değerleri, sonraki kitaplarda karşılaşacağınız formüllerle hesaplar. Şimdilik hesap makinesinin verdiği değeri, @ex:rtt-measure içindeki gibi özenli bir çizimle kontrol edebilirsiniz: hesap makinesi $\tan 35^\circ \approx 0.7002$ verir, çizim de 0.70 vermişti.
 
 ::: pitfall pit:rtt-sin-times (Sinüs bir çarpım değildir)
 $\sin A$ tek bir sayıdır, yani $A$ açısının sinüsüdür. “sin” ile $A$'nın çarpımı değildir ve açısız “sin” hiçbir şey ifade etmez. Bu yüzden sadeleştirme yapamazsınız: $\frac{\sin A}{A}$ ifadesi “sin” değildir ve $\sin 2A$, $2 \sin A$ değildir. Örneğin $\sin 60^\circ \approx 0.866$, ama $2 \sin 30^\circ = 1$.
@@ -43,7 +43,7 @@ $\sin A$ tek bir sayıdır, yani $A$ açısının sinüsüdür. “sin” ile $A
 
 ## Hipotenüsü 1 olan üçgen
 
-Hipotenüs 1 olduğunda tanım kısalır: karşı kenar $\sin A$, komşu kenar $\cos A$ olur. Hipotenüsü $c$ olan bir üçgen $c$ kat büyüktür, bu yüzden dik kenarlar $c \sin A$ ve $c \cos A$'dır. @fig:rtt-unit her iki üçgeni gösteriyor. Bu uzunlukları kitap boyunca kullanırız.
+Hipotenüs 1 olduğunda tanım kısalır: karşı kenar $\sin A$, komşu kenar $\cos A$ olur. Hipotenüsü $c$ olan benzer üçgenin kenarları bunların $c$ katıdır, bu yüzden dik kenarlar $c \sin A$ ve $c \cos A$'dır. @fig:rtt-unit her iki üçgeni gösteriyor. Bu uzunlukları kitap boyunca kullanırız.
 
 ::: figure fig:rtt-unit {fig=s19-rtt-unit width=1}
 (a) Hipotenüsü 1 ve dar açısı $A$ olan bir dik üçgenin dik kenarları $\sin A$ ve $\cos A$'dır. (b) Hipotenüsü $c$ ve açısı $A$ olan bir dik üçgenin dik kenarları $c \sin A$ ve $c \cos A$'dır.
@@ -51,11 +51,11 @@ Hipotenüs 1 olduğunda tanım kısalır: karşı kenar $\sin A$, komşu kenar $
 
 $\text{karşı kenar} = c \sin A$, $\text{komşu kenar} = c \cos A$ ve $\text{karşı kenar} = \text{komşu kenar} \cdot \tan A$ kuralları, üç tanımın çarpılarak yazılmış hâlidir.
 
-## Oranlar hakkında üç olgu
+## Oranların üç özelliği
 
 $(\sin A)^2$ yerine $\sin^2 A$, $(\cos A)^2$ yerine $\cos^2 A$ yazarız. Bu, trigonometri kitaplarının hepsinde kullanılan bir yazım kuralıdır.
 
-::: proposition prop:rtt-basic (Üç olgu)
+::: proposition prop:rtt-basic (Üç özellik)
 Her $A$ dar açısı için:
 
 (a) $0 < \sin A < 1$ ve $0 < \cos A < 1$, ayrıca $\tan A > 0$;

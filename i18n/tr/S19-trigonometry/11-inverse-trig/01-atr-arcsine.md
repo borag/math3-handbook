@@ -25,7 +25,7 @@ $\arcsin\frac12 = \frac{\pi}{6}$, çünkü $\sin\frac{\pi}{6} = \frac12$ ve $\fr
 
 $\arcsin\left(-\frac{\sqrt2}{2}\right) = -\frac{\pi}{4}$, çünkü $\sin\left(-\frac{\pi}{4}\right) = -\frac{\sqrt2}{2}$. Cevap negatiftir. $\frac{5\pi}{4}$ açısının sinüsü aynıdır ama bu açı aralıkta değildir.
 
-$\arcsin 1 = \frac{\pi}{2}$, $\arcsin 0 = 0$ ve $\arcsin(-1) = -\frac{\pi}{2}$. $\arcsin 2$ sayısı yoktur, çünkü hiçbir sinüs 1'den büyük değildir.
+$\arcsin 1 = \frac{\pi}{2}$, $\arcsin 0 = 0$ ve $\arcsin(-1) = -\frac{\pi}{2}$. $\arcsin 2$ tanımsızdır, çünkü hiçbir açının sinüsü 1'den büyük değildir.
 :::
 
 ## Hesap makinesi tuşu
@@ -60,9 +60,9 @@ $x = \arcsin y$ olsun. O zaman $-x$ de $\left[-\frac{\pi}{2}, \frac{\pi}{2}\righ
 
 ## Sadeleştirme kuralları
 
-@prop:finv-cancel gereğince bir fonksiyon ile tersi birbirini geri alır. Arksinüs için bu şunu söyler:
+@prop:finv-cancel gereğince bir fonksiyon ile tersinin bileşkesi birim fonksiyondur. Arksinüs için bu şunu söyler:
 $$ \sin(\arcsin y) = y \quad \text{eğer } -1 \le y \le 1 , \qquad \arcsin(\sin x) = x \quad \text{eğer } -\frac{\pi}{2} \le x \le \frac{\pi}{2} . $$ {#eq:atr-cancel}
-Birinci kural, $\arcsin y$ değerinin var olduğu her $y$ için geçerlidir. İkinci kural yalnızca kısıtlanmış tanım kümesinde geçerlidir.
+Birinci kural, $\arcsin y$ ifadesinin tanımlı olduğu her $y$ için geçerlidir. İkinci kural yalnızca kısıtlanmış tanım kümesinde geçerlidir.
 
 ::: example ex:atr-outside (Aralığın dışında)
 $\arcsin\left(\sin\frac{5\pi}{6}\right)$ değerini bulun.
@@ -70,7 +70,7 @@ $\arcsin\left(\sin\frac{5\pi}{6}\right)$ değerini bulun.
 $\frac{5\pi}{6}$ açısı $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ içinde değildir, bu yüzden cevap $\frac{5\pi}{6}$ değildir. $\sin\frac{5\pi}{6} = \frac12$ ve $\arcsin\frac12 = \frac{\pi}{6}$ olur. Demek ki $\arcsin\left(\sin\frac{5\pi}{6}\right) = \frac{\pi}{6}$.
 :::
 
-::: pitfall pit:atr-cancel (Arksinüs sinüsü her zaman geri almaz)
+::: pitfall pit:atr-cancel ($\arcsin(\sin x)$ her zaman $x$'e eşit değildir)
 $\arcsin(\sin x) = x$ kuralı yalnızca $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ içindeki $x$ için geçerlidir. Diğer $x$ değerleri için $\arcsin(\sin x)$, bu aralıkta sinüsü $x$'inkiyle aynı olan açıdır.
 :::
 

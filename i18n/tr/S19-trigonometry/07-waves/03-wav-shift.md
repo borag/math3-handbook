@@ -11,7 +11,7 @@ Dönme dolabın dalgası eksen çevresinde değil, $h = 12$ doğrusu çevresinde
 ## Sinüzoitler
 
 ::: definition def:wav-sinusoid (Sinüzoit, orta çizgi ve faz kayması)
-$A \ne 0$, $B > 0$, $h$ ve $D$ birer sayı olsun. Şu biçimdeki bir fonksiyona **sinüzoit** denir:
+$A \ne 0$, $B > 0$, $h$ ve $D$ birer sayı olsun. Şu biçimdeki bir fonksiyona **sinüzoit** (grafiğine sinüs eğrisi) denir:
 $$ f(x) = A\sin\big(B(x - h)\big) + D $$
 $y = D$ doğrusu onun **orta çizgi**sidir ve $h$ sayısı $f$ fonksiyonunun bir **faz kayması**dır.
 :::
@@ -33,12 +33,12 @@ $A \ne 0$ ve $B > 0$ olmak üzere $f(x) = A\sin\big(B(x - h)\big) + D$ olsun. O 
 ::: proof
 $g(x) = A\sin Bx$ olsun, böylece $f(x) = g(x - h) + D$ olur. (a) için, bir $p > 0$ sayısının $f$'nin periyodu olması, her $x$ için $g(x - h + p) = g(x - h)$ olmasıyla aynıdır. $x - h$ bütün gerçek sayıları dolaştığından bu, $p$'nin $g$'nin periyodu olduğunu söyler. Demek ki $f$ ve $g$'nin periyotları aynıdır ve en küçüğünü @thm:wav-stretch verir.
 
-\(b) için, @thm:wav-stretch gereğince $g$'nin değerleri $[-|A|, |A|]$ aralığını doldurur. $D$ eklemek her değeri $D$ kadar yukarı öteler. (c) buradan çıkar: $\frac{(D + |A|) + (D - |A|)}{2} = D$. (d) için $f(h) = A\sin 0 + D = D$ olur. $h < x < h + \frac{\pi}{B}$ için $B(x - h)$ sayısı 0 ile $\pi$ arasındadır. Bu yüzden $\sin B(x - h) > 0$ olur ve $A > 0$ iken $f(x) > D$ olur. Grafik $h$ noktasında orta çizgi üzerindedir ve $h$'nin sağında onun üstündedir.
+\(b) için, @thm:wav-stretch gereğince $g$'nin değerleri $[-|A|, |A|]$ aralığını doldurur. $D$ eklemek her değeri $D$ kadar yukarı öteler. (c) buradan çıkar: $\frac{(D + |A|) + (D - |A|)}{2} = D$. (d) için $f(h) = A\sin 0 + D = D$ olur. $h < x < h + \frac{\pi}{B}$ için $B(x - h)$ sayısı 0 ile $\pi$ arasındadır. Bu yüzden $\sin B(x - h) > 0$ olur ve $A > 0$ iken $f(x) > D$ olur. Grafik $h$ noktasında orta çizgi üzerindedir, $h$'nin sağında onun yukarısındadır. $h - \frac{\pi}{B} < x < h$ için aynı biçimde $\sin B(x - h) < 0$ olur, yani grafik $h$'nin solunda onun aşağısındadır.
 :::
 
 Faz kayması tek değildir. $h$ ve $h + \frac{2\pi}{B}$ sayıları aynı fonksiyonu verir, çünkü $\sin$ fonksiyonunun periyodu $2\pi$'dir. Genellikle $|h|$ değeri en küçük olan faz kaymasını seçeriz.
 
-Kosinüs dalgası da bir sinüzoittir. @prop:rad-symmetry önermesinin (e) kuralına göre $\cos u = \sin\left(u + \frac{\pi}{2}\right)$ olduğundan şu eşitlik vardır:
+Kosinüs dalgası da bir sinüzoittir. @prop:rad-symmetry önermesinin (e) kuralına göre $\cos u = \sin\left(u + \frac{\pi}{2}\right)$ olduğundan şu eşitlik geçerlidir:
 $$ A\cos\big(B(x - h)\big) + D = A\sin\left(B\left(x - h + \frac{\pi}{2B}\right)\right) + D . $$
 Bu sinüzoidin faz kayması $h - \frac{\pi}{2B}$'dir. Uygulamada dalgayı, daha sade bir $h$ veren sinüsle ya da kosinüsle yazarız.
 

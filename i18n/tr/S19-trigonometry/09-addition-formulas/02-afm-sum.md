@@ -10,7 +10,7 @@ $\cos(a - b)$ formülü elimizdeyken diğer formüllerin her biri yalnızca birk
 
 ## Sinüs tek fonksiyondur
 
-Önce $\sin(-x)$ için kurala ihtiyacımız var. Bölüm 5 bunu $x$ eksenindeki bir aynadan buldu. Burada formülden çıkar.
+Önce $\sin(-x)$ için kurala ihtiyacımız var. Bölüm 5 bunu $x$ eksenine göre simetriden buldu. Burada formülden çıkar.
 
 ::: proposition prop:afm-sine-odd (Sinüs tek fonksiyondur)
 Her $x$ açısı için $\sin(-x) = -\sin x$.
@@ -22,20 +22,20 @@ Her $x$ açısı için $\sin(-x) = -\sin x$.
 
 ## Formüller
 
-::: theorem thm:afm-addition (Toplam formülleri)
-Bütün $a$ ve $b$ açıları için şu eşitlikler vardır:
+::: theorem thm:afm-addition (Toplam ve fark formülleri)
+Bütün $a$ ve $b$ açıları için şu eşitlikler geçerlidir:
 $$ \begin{aligned} \cos(a + b) &= \cos a \cos b - \sin a \sin b , \\ \cos(a - b) &= \cos a \cos b + \sin a \sin b , \\ \sin(a + b) &= \sin a \cos b + \cos a \sin b , \\ \sin(a - b) &= \sin a \cos b - \cos a \sin b . \end{aligned} $$ {#eq:afm-addition}
 :::
 
 ::: proof
 İkinci satır @thm:afm-cos-difference ile aynıdır. Birinci satır için $a + b = a - (-b)$ yazın ve ikinci satırı $-b$ ile kullanın. Şunu buluruz:
 $$ \cos(a + b) = \cos a \cos(-b) + \sin a \sin(-b) = \cos a \cos b - \sin a \sin b , $$
-Burada @prop:afm-even-complement (a) ve @prop:afm-sine-odd kullanıldı. Üçüncü satır için @prop:afm-even-complement (b) iki kez kullanılır:
+burada @prop:afm-even-complement (a) ve @prop:afm-sine-odd kullanıldı. Üçüncü satır için @prop:afm-even-complement (b) iki kez kullanılır:
 $$ \sin(a + b) = \cos\left(\left(\tfrac{\pi}{2} - a\right) - b\right) = \cos\left(\tfrac{\pi}{2} - a\right)\cos b + \sin\left(\tfrac{\pi}{2} - a\right)\sin b = \sin a \cos b + \cos a \sin b . $$
 Son satır için üçüncü satırı $b$ yerine $-b$ yazarak kullanın ve iki simetriyi yine uygulayın.
 :::
 
-Bu dört formüle **toplam formülleri** denir. Onları ikişer ikişer öğrenin. Kosinüs formüllerinde kosinüsler bir arada, sinüsler bir arada durur ve ortadaki işaret, açıdaki işaretin tersidir. Sinüs formüllerinde bir sinüs bir kosinüsle karışır ve ortadaki işaret, açıdaki işaretle aynıdır.
+Bu dört formüle **toplam ve fark formülleri**, kısaca toplam formülleri denir. Onları ikişer ikişer öğrenin. Kosinüs formüllerinde kosinüsler bir arada, sinüsler bir arada durur ve ortadaki işaret, açıdaki işaretin tersidir. Sinüs formüllerinde bir sinüs bir kosinüsle karışır ve ortadaki işaret, açıdaki işaretle aynıdır.
 
 ::: example ex:afm-sin-75 ($75^\circ$'nin sinüsü)
 Üçüncü formül şunu verir:
@@ -44,7 +44,7 @@ Bu, @ex:afm-cos-15 içindeki $\cos 15^\circ$ ile aynı sayıdır. Öyle olması 
 :::
 
 ::: example ex:afm-shift-pi ($\pi$ ve $\frac{\pi}{2}$ kadar ötelemeler)
-Her $x$ için şu eşitlikler vardır:
+Her $x$ için şu eşitlikler geçerlidir:
 $$ \sin(x + \pi) = \sin x \cos\pi + \cos x \sin\pi = -\sin x , \qquad \cos\left(x + \tfrac{\pi}{2}\right) = \cos x \cdot 0 - \sin x \cdot 1 = -\sin x . $$
 İkinci kural şunu söyler: kosinüsün grafiği $\frac{\pi}{2}$ kadar sola ötelenirse, sinüsün grafiğinin $x$ eksenine göre yansıması olur. Bunu Bölüm 7'deki grafiklerde kontrol edebilirsiniz.
 :::

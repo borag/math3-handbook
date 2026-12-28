@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:rtt-sides
 1. Hipotenüs, dik açının karşısındaki $PR$'dir. $P$'nin karşısındaki kenar $QR$'dir. $R$'nin komşu kenarı $QR$ dik kenarıdır, çünkü $RP$ hipotenüstür.
-2. Yükseklik ile gölge oranı ikisi için de $\frac{2}{3}$'dür, bu yüzden binanın yüksekliği $\frac23 \cdot 27 = 18$ m'dir.
+2. Yüksekliğin gölgeye oranı ikisi için de $\frac{2}{3}$'dir, bu yüzden binanın yüksekliği $\frac23 \cdot 27 = 18$ m'dir.
 3. @thm:rtt-ratios gereği karşı kenarın hipotenüse oranı iki üçgende de $\frac34$'tür. Bu yüzden kenar $\frac34 \cdot 10 = 7.5$'tir.
 :::
 
@@ -91,7 +91,7 @@ Tepe köşesinden inen yükseklik üçgeni, hipotenüsü 8 ve tepedeki açısı 
 :::
 
 ::: solution exr:rtt-pentagon
-Merkezdeki beş üçgen ikizkenardır ve merkezdeki açıları $\frac{360^\circ}{5} = 72^\circ$'dir. Bunlardan birinin yüksekliği onu, merkezdeki açısı $36^\circ$ ve karşı kenarı 5 olan iki dik üçgene ayırır. Bu yüzden bir kenara uzaklık $\frac{5}{\tan 36^\circ} \approx 6.88$'dir. Alan $5 \cdot \frac12 \cdot 10 \cdot 6.88 \approx 172.0$'dir.
+Merkezdeki beş üçgen ikizkenardır ve merkezdeki açıları $\frac{360^\circ}{5} = 72^\circ$'dir. Bunlardan birinin yüksekliği onu, merkezdeki açısı $36^\circ$ ve karşı kenarı 5 olan iki dik üçgene ayırır. Bu yüzden bir kenara uzaklık $\frac{5}{\tan 36^\circ} \approx 6.88$'dir. Alan $5 \cdot \frac12 \cdot 10 \cdot 6.88 \approx 172.0$'dır.
 :::
 
 ::: solution exr:rtt-square-sum
@@ -131,7 +131,7 @@ Ayrıca $(s - c)^2 = 1 - 2sc \ge 0$ olduğundan $2sc \le 1$ ve $(s + c)^2 = 1 + 
 :::
 
 ::: hint exr:rtt-chord
-$OPQ$ üçgeni ikizkenardır. $O$'dan inen yüksekliği, kirişi ve $O$'daki açıyı yarıya böler.
+$OPQ$ üçgeni ikizkenardır. $O$'dan inen yükseklik kirişi ortalar ve $O$'daki açının açıortayıdır.
 :::
 
 ::: solution exr:rtt-chord

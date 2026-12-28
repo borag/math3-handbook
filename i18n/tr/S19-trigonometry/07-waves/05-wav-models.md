@@ -34,38 +34,38 @@ Koltuk, $\cos\frac{\pi t}{4} < -\frac12$ olduğunda 17 m'nin üstündedir. Bir t
 
 ## Gelgit
 
-Denizdeki bir limanda su günde yaklaşık iki kez yükselir ve alçalır. Bir yüksek sudan bir sonrakine geçen süre yaklaşık 12 saat 25 dakikadır. Gelgit Ay'ı izler ve Ay aynı yerin üstüne her gün biraz daha geç gelir.
+Denizdeki bir limanda su günde yaklaşık iki kez yükselir ve alçalır (kabarma ve çekilme). Suyun en yüksek olduğu bir andan bir sonrakine geçen süre yaklaşık 12 saat 25 dakikadır. Gelgit Ay'ı izler ve Ay aynı yerin üstüne her gün biraz daha geç gelir.
 
 ::: example ex:wav-tide (Gelgit modeli)
-Bir limanda yüksek su saat tam 3'te olur ve suyun derinliği 4.6 m'dir. Bir sonraki alçak su saat 9'u 12 geçe olur ve derinlik 0.8 m'dir. Bir model bulun ve öğle vaktindeki derinliği hesaplayın.
+Bir limanda su, saat 3'te en yüksek düzeyine ulaşır ve derinlik 4.6 m olur. Sonra saat 9'u 12 geçe en alçak düzeyine iner ve derinlik 0.8 m olur. Bir model bulun ve öğle vaktindeki derinliği hesaplayın.
 
-$t$, gece yarısından sonraki saat olsun. O zaman $M = 4.6$ ve $m = 0.8$ olur, yani $A = 1.9$ ve $D = 2.7$. Yüksek sudan alçak suya kadar geçen süre yarım periyottur, $6.2$ saat. Böylece $T = 12.4$ ve $B = \frac{2\pi}{12.4}$ olur. Derinlik $t = 3$ anında en büyüktür, bu yüzden $h = 3$ ile kosinüsü kullanırız:
+$t$, gece yarısından sonraki saat olsun. O zaman $M = 4.6$ ve $m = 0.8$ olur, yani $A = 1.9$ ve $D = 2.7$. En yüksek düzeyden en alçak düzeye kadar geçen süre yarım periyottur, $6.2$ saat. Böylece $T = 12.4$ ve $B = \frac{2\pi}{12.4}$ olur. Derinlik $t = 3$ anında en büyüktür, bu yüzden $h = 3$ ile kosinüsü kullanırız:
 $$ d(t) = 2.7 + 1.9\cos\frac{2\pi(t - 3)}{12.4} . $$
-Öğle vaktinde $t = 12$ olur ve hesap makinesi $d(12) \approx 2.7 + 1.9 \cdot (-0.152) \approx 2.41$ m verir. Su yükselmektedir: alçak su saat 9'u 12 geçe olmuştu ve bir sonraki yüksek su gece yarısından $15.4$ saat sonra, yani öğleden sonra saat 3'ü 24 geçe olur. @fig:wav-tide içindeki resim modeli bir gün için gösteriyor.
+Öğle vaktinde $t = 12$ olur ve hesap makinesi $d(12) \approx 2.7 + 1.9 \cdot (-0.151) \approx 2.41$ m verir. Su yükselmektedir: en alçak düzeyine saat 9'u 12 geçe inmişti ve bir sonraki en yüksek düzeyine gece yarısından $15.4$ saat sonra, yani öğleden sonra saat 3'ü 24 geçe ulaşır. @fig:wav-tide içindeki resim modeli bir gün için gösteriyor.
 :::
 
 ::: figure fig:wav-tide {fig=s19-wav-tide width=0.85}
 Suyun derinliğinin $d(t) = 2.7 + 1.9\cos\frac{2\pi(t - 3)}{12.4}$ modeli. Orta çizgi $d = 2.7$ kesikli çizgiyle gösterilmiştir.
 :::
 
-2 m suya ihtiyaç duyan bir tekne ancak $d(t) \ge 2$ olduğu sürece limana girebilir. Grafikte bu, dalganın $d = 2$ doğrusunun üstünde kaldığı yerdir. Tam zamanları bulmak için kosinüslü bir denklem çözmemiz gerekir. Bu, Bölüm 12'nin konusudur. Şimdilik yaklaşık zamanları grafikten okuyabiliriz.
+2 m suya ihtiyaç duyan bir tekne ancak $d(t) \ge 2$ olduğu sürece limana girebilir. Grafikte bu, dalganın $d = 2$ doğrusunun yukarısında kaldığı yerdir. Bu zamanları hesapla bulmak için kosinüslü bir denklem çözmemiz gerekir. Bu, Bölüm 12'nin konusudur. Şimdilik yaklaşık zamanları grafikten okuyabiliriz.
 
 ## Gündüz süresi
 
 Ekvatordan uzakta günler yazın uzun, kışın kısadır. Günün uzunluğu her yıl tekrar eder ve yıl boyunca grafiği, periyodu 365 gün olan bir sinüzoide yakındır.
 
 ::: example ex:wav-daylight (Gündüz süresi)
-$21^\circ$ kuzey enleminde en uzun gün 20 Haziran civarındadır ve bu günde yaklaşık 13.3 saat gün ışığı vardır. En kısa gün ise 21 Aralık civarında yaklaşık 10.7 saattir. Ekinoks günlerinde, 21 Mart ve 23 Eylül civarında, gündüz de gece de yaklaşık 12'şer saattir.
+$21^\circ$ kuzey enleminde en uzun gün 21 Haziran civarındadır ve bu günde yaklaşık 13.3 saat gün ışığı vardır. En kısa gün ise 21 Aralık civarında yaklaşık 10.7 saattir. Ekinoks günlerinde, 21 Mart ve 23 Eylül civarında, gündüz de gece de yaklaşık 12'şer saattir.
 
 $t$, yılın kaçıncı günü olduğunu göstersin ve 1 Ocak için $t = 1$ olsun. O zaman $A = 1.3$, $D = 12$ ve $B = \frac{2\pi}{365}$ olur. Gün uzunluğu 21 Mart'ta, yani 80. günde, 12 saattir ve artmaktadır. Bu yüzden $h = 80$ ile sinüs şunu verir:
 $$ L(t) = 12 + 1.3\sin\frac{2\pi(t - 80)}{365} . $$
-En büyük değerini çeyrek yıl sonra, $t = 80 + 91.25 \approx 171$ gününde, yani 20 Haziran'da alır. 15 Mayıs'ta, 135. günde, model $L(135) \approx 12 + 1.3 \cdot 0.81 \approx 13.1$ saat verir.
+En büyük değerini çeyrek yıl sonra, $t = 80 + 91.25 \approx 171$ gününde, yani 20 Haziran'da alır; bu, gerçek günden bir gün öncedir. 15 Mayıs'ta, 135. günde, model $L(135) \approx 12 + 1.3 \cdot 0.81 \approx 13.1$ saat verir.
 :::
 
 Bu modelin sayıları yaklaşıktır ama ana özellikleri gösterir: gün uzunluğu en hızlı ekinoksların yakınında, yani sinüzoidin orta çizgiyi kestiği yerde değişir ve en yavaş en uzun ve en kısa günlerin yakınında değişir.
 
 ::: check chk:wav-models
-1. @ex:wav-tide örneğinde öğleden sonra saat 3'ü 24 geçe yüksek su vardır. Ondan sonraki alçak su saat kaçtadır? O zaman derinlik kaçtır?
+1. @ex:wav-tide örneğinde su öğleden sonra saat 3'ü 24 geçe en yüksek düzeyindedir. Bundan sonra en alçak düzeyine saat kaçta iner? O zaman derinlik kaçtır?
 2. Bir yay, bir ağırlığı 20 cm ile 50 cm yükseklikleri arasında aşağı yukarı hareket ettiriyor ve saniyede 3 tam salınım yapıyor. $t = 0$ anında ağırlık en üsttedir. Yüksekliğini saniye cinsinden $t$'nin bir fonksiyonu olarak yazın.
 3. @ex:wav-daylight örneğinde model, 355. gün olan 21 Aralık için ne veriyor?
 :::

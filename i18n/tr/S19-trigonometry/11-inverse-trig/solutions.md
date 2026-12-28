@@ -61,7 +61,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:atr-reciprocal-pair
-$x > 0$ ve $a = \arctan x$ olsun, yani $0 < a < \frac{\pi}{2}$. O hâlde $0 < \frac{\pi}{2} - a < \frac{\pi}{2}$ olur ve şu eşitlik vardır:
+$x > 0$ ve $a = \arctan x$ olsun, yani $0 < a < \frac{\pi}{2}$. O hâlde $0 < \frac{\pi}{2} - a < \frac{\pi}{2}$ olur ve şu eşitlik geçerlidir:
 $$ \tan\left(\frac{\pi}{2} - a\right) = \frac{\cos a}{\sin a} = \frac{1}{\tan a} = \frac1x . $$
 Yani $\frac{\pi}{2} - a = \arctan\frac1x$. $x < 0$ için bunu $-x > 0$ sayısına uygulayın ve arktanjantın tek fonksiyon olduğunu kullanın: $\arctan x + \arctan\frac1x = -\left(\arctan(-x) + \arctan\frac{1}{-x}\right) = -\frac{\pi}{2}$.
 :::
@@ -115,7 +115,7 @@ Eğim 1: $\frac{\pi}{4} = 45^\circ$. Eğim $-1$: $\pi - \frac{\pi}{4} = \frac{3\
 ::: solution exr:atr-three-squares-again
 (a) @ex:atr-grid gereğince $\arctan\frac12 + \arctan\frac13 = \frac{\pi}{4} = \arctan 1$. Yani üçünün toplamı $\frac{\pi}{2}$'dir.
 
-(b) @eq:atr-reciprocal gereğince $\arctan 1 = \frac{\pi}{2} - \arctan 1$, $\arctan 2 = \frac{\pi}{2} - \arctan\frac12$ ve $\arctan 3 = \frac{\pi}{2} - \arctan\frac13$. Üç eşitliği toplayın ve (a) şıkkını kullanın: toplam $\frac{3\pi}{2} - \frac{\pi}{2} = \pi$'dir.
+(b) @eq:atr-reciprocal gereğince $\arctan 1 = \frac{\pi}{2} - \arctan 1$, $\arctan 2 = \frac{\pi}{2} - \arctan\frac12$ ve $\arctan 3 = \frac{\pi}{2} - \arctan\frac13$. Üç eşitliği toplayın ve (a) maddesini kullanın: toplam $\frac{3\pi}{2} - \frac{\pi}{2} = \pi$'dir.
 :::
 
 ::: hint exr:atr-half-seventh
@@ -165,9 +165,9 @@ $a = \arctan x$ ve $b = \arctan y$ olsun. İkisi de $\left(0, \frac{\pi}{2}\righ
 :::
 
 ::: solution exr:atr-telescoping
-(a) Burada $xy = -\frac{1}{n(n + 1)} < 1$ olur ve şu eşitlik vardır:
+(a) Burada $xy = -\frac{1}{n(n + 1)} < 1$ olur ve şu eşitlik geçerlidir:
 $$ \frac{\frac1n - \frac{1}{n + 1}}{1 + \frac{1}{n(n + 1)}} = \frac{\frac{1}{n(n + 1)}}{\frac{n(n + 1) + 1}{n(n + 1)}} = \frac{1}{n^2 + n + 1} . $$
-(b) Terimler $n = 1, 2, \ldots, N$ için değerlerdir. (a) şıkkına göre toplam şudur:
+(b) Terimler $n = 1, 2, \ldots, N$ için değerlerdir. (a) maddesine göre toplam şudur:
 $$ \left(\arctan 1 - \arctan\frac12\right) + \left(\arctan\frac12 - \arctan\frac13\right) + \cdots + \left(\arctan\frac1N - \arctan\frac{1}{N + 1}\right) . $$
 Aradaki bütün terimler birbirini götürür ve toplam $\frac{\pi}{4} - \arctan\frac{1}{N + 1}$ olur.
 

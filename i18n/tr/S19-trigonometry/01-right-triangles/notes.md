@@ -12,9 +12,9 @@ Yunan yazarlara kadar uzanan bir hikâyeye göre Miletoslu Tales, yaklaşık MÖ
 
 Yunan gökbilimciler sinüsü kullanmadı. MÖ ikinci yüzyılda Hipparkhos ve MS ikinci yüzyılda Batlamyus kiriş tabloları hazırladı: merkezdeki verilen bir açıya karşılık gelen, bir çemberin kirişinin uzunluğu. @exr:rtt-chord ile gösterildiği gibi, $2A$ açısına karşılık gelen kiriş $2r \sin A$ olduğundan, kiriş tablosu başka bir biçimde yazılmış bir sinüs tablosudur. Batlamyus'un Almagest'teki tablosu yarım derecelik adımlarla ilerler [@maor1998; @oconnor1996tr].
 
-Hintli gökbilimciler, yaklaşık MS 500'den itibaren, kirişin yerine yarısını kullandı ve bu bizim sinüsümüzdür. Aryabhata ona ardha-jya, yani “yarım kiriş”, ya da jya dedi. Arap bilginler sözcüğü jiba diye yazdı ve sonraki okurlar onu, kıvrım ya da cep anlamına gelen Arapça jaib sözcüğü sandı. On ikinci yüzyılda aynı anlama gelen sinus olarak Latinceye çevrildi ve bu bizim “sinüs”ümüz oldu [@maor1998; @oconnor1996tr].
+Hintli gökbilimciler, yaklaşık MS 500'den itibaren, kirişin yerine yarısını kullandı ve bu bizim sinüsümüzdür. Aryabhata ona ardha-jya, yani “yarım kiriş”, ya da jya dedi. Arap bilginler sözcüğü ciba diye yazdı ve sonraki okurlar onu, kıvrım ya da cep anlamına gelen Arapça ceyb sözcüğü sandı. On ikinci yüzyılda aynı anlama gelen sinus olarak Latinceye çevrildi ve bu bizim “sinüs”ümüz oldu [@maor1998; @oconnor1996tr].
 
-“Tanjant” sözcüğü, “dokunmak” anlamına gelen Latince tangere sözcüğünden gelir: $\tan A$, Bölüm 5'in gösterdiği gibi, bir çembere dokunan bir doğru parçasının uzunluğudur. Thomas Fincke bu adı 1583'te kullandı. Kosinüs önce “tümlerin sinüsü” idi ve Edmund Gunter bunu 1620'de co.sinus diye kısalttı. sin, cos ve tan kısaltmaları sonraki iki yüzyılda yaygınlaştı [@maor1998; @oconnor1996tr].
+“Tanjant” sözcüğü, “dokunmak” anlamına gelen Latince tangere sözcüğünden gelir: $\tan A$, Bölüm 6'da göreceğiniz gibi, birim çembere teğet olan bir doğru parçasının uzunluğudur. Thomas Fincke bu adı 1583'te kullandı. Kosinüs önce “tümlerin sinüsü” idi ve Edmund Gunter bunu 1620'de co.sinus diye kısalttı. sin, cos ve tan kısaltmaları sonraki iki yüzyılda yaygınlaştı [@maor1998; @oconnor1996tr].
 
 ## Buradan nereye
 

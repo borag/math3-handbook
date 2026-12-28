@@ -51,7 +51,7 @@ Bir eşkenar dörtgenin kenarı 4 ve bir açısı $60^\circ$'dir. Köşegenlerin
 :::
 
 ::: exercise exr:spa-trapezoid {level=2}
-Bir ikizkenar yamukun paralel kenarları 10 ve 4'tür ve uzun kenardaki açıları $60^\circ$'dir. Diğer iki kenarı, yüksekliği ve alanı tam olarak bulun.
+Bir ikizkenar yamuğun tabanları 10 ve 4, uzun tabanındaki açıları $60^\circ$'dir. Diğer iki kenarı, yüksekliği ve alanı tam olarak bulun.
 :::
 
 ::: exercise exr:spa-test-formula {level=2}
@@ -87,7 +87,7 @@ $\sin 18^\circ \cdot \cos 36^\circ = \frac14$ olduğunu ispatlayın.
 
 (b) $\cos \frac{A}{2} = \sqrt{\dfrac{1 + \cos A}{2}}$ ve $\sin \frac{A}{2} = \sqrt{\dfrac{1 - \cos A}{2}}$ olduğunu ispatlayın.
 
-(c) $\cos 11.25^\circ$ değerini tam olarak bulun. $45^\circ$'nin her yarıya bölünmesinin neden içeriye bir kök daha koyduğunu açıklayın.
+(c) $\cos 11.25^\circ$ değerini tam olarak bulun. $45^\circ$'den başlayarak açının yarısını her alışın neden içeriye bir kök daha koyduğunu açıklayın.
 :::
 
 ::: exercise exr:spa-star {level=3}

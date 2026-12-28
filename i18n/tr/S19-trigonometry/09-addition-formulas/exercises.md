@@ -35,7 +35,7 @@ $a$ ve $b$ dar açılar olsun ve $\tan a = \frac12$, $\tan b = \frac13$ olsun. $
 :::
 
 ::: exercise exr:afm-harmonic-basic {level=1}
-$R > 0$ olmak üzere $R\sin(x + \varphi)$ biçiminde yazın. (c) şıkkında $\varphi$ değerini radyan cinsinden iki ondalık basamakla verin.
+$R > 0$ olmak üzere $R\sin(x + \varphi)$ biçiminde yazın. (c) maddesinde $\varphi$ değerini radyan cinsinden iki ondalık basamakla verin.
 
 (a) $\sin x + \sqrt3 \cos x$ (b) $2\sin x - 2\cos x$ (c) $6\sin x + 8\cos x$
 :::
@@ -109,7 +109,7 @@ $$ (x\cos\varphi - y\sin\varphi, \; x\sin\varphi + y\cos\varphi) . $$
 :::
 
 ::: exercise exr:afm-three-phase {level=3}
-Elektrik akımı çoğu zaman genlikleri eşit üç dalga olarak gelir ve her dalga bir öncekinden bir periyodun üçte biri kadar geridedir. Her $x$ için şunu ispatlayın:
+Elektrik akımı çoğu zaman genlikleri eşit üç dalga olarak gelir ve ardışık iki dalga arasında periyodun üçte biri kadar faz farkı vardır. Her $x$ için şunu ispatlayın:
 $$ \sin x + \sin\left(x + \tfrac{2\pi}{3}\right) + \sin\left(x + \tfrac{4\pi}{3}\right) = 0 . $$
 :::
 
@@ -125,7 +125,7 @@ $$ \sin x + \sin\left(x + \tfrac{2\pi}{3}\right) + \sin\left(x + \tfrac{4\pi}{3}
 
 ## Konuşalım
 
-1. @thm:afm-cos-difference ispatı bir dönmeyi, uzaklık formülünü ve $\sin^2 x + \cos^2 x = 1$ özdeşliğini kullanır. @fig:afm-rectangle içindeki resimli ispat bu olgulardan hangilerini kullanır? Resimli ispat neden daha azını ispatlar?
+1. @thm:afm-cos-difference ispatı bir dönmeyi, uzaklık formülünü ve $\sin^2 x + \cos^2 x = 1$ özdeşliğini kullanır. @fig:afm-rectangle içindeki resimli ispat bu özelliklerden hangilerini kullanır? Resimli ispat neden daha azını ispatlar?
 2. Arkadaşınız $\sin 2x = 2\sin x$ yazıyor. Hatayı gösteren bir sayı bulun ve böyle sayıları çabuk bulmanın yolunu açıklayın.
 3. Aynı periyotlu iki dalganın toplamının aynı periyotlu bir dalga olması neden doğaldır? Periyotları farklı iki dalgada ne olabilir?
 4. Proje. $0^\circ, 3^\circ, 6^\circ, \ldots, 90^\circ$ için tam değerlerle ya da dört ondalık basamaklı değerlerle bir sinüs tablosu yapın. $\sin 18^\circ = \frac{\sqrt5 - 1}{4}$ (Bölüm 10 bunu ispatlar), $\sin 15^\circ$ ve toplam formüllerinden başlayın. Batlamyus kiriş tablosunu bu yolla yapmıştır.

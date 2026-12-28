@@ -43,7 +43,7 @@ $\tan \alpha = \frac{4}{6.5}$, yani $\alpha \approx 31.61^\circ$.
 :::
 
 ::: solution exr:hgt-building
-Göz hizasının üstündeki kısım $60 \tan 35^\circ \approx 42.01$ m'dir. Binanın yüksekliği yaklaşık $42.01 + 1.5 = 43.51$ m'dir.
+Göz hizasının yukarısındaki kısım $60 \tan 35^\circ \approx 42.01$ m'dir. Binanın yüksekliği yaklaşık $42.01 + 1.5 = 43.51$ m'dir.
 :::
 
 ::: solution exr:hgt-exact
@@ -63,7 +63,7 @@ Güney doğrusuyla yaptığı dar açı $180^\circ - 125^\circ = 55^\circ$'dir. 
 :::
 
 ::: solution exr:hgt-two-buildings
-Yüksek binanın dibinin alçalma açısı $35^\circ$'dir ve birinci binanın tepesi yerden 40 m yüksektedir. Bu yüzden uzaklık $d = \frac{40}{\tan 35^\circ} \approx 57.13$ m'dir. Yüksek binanın tepesi, birinci tepenin $d \tan 25^\circ \approx 26.64$ m üstündedir. Yani yüksekliği yaklaşık $40 + 26.64 = 66.64$ m'dir.
+Yüksek binanın dibinin alçalma açısı $35^\circ$'dir ve birinci binanın tepesi yerden 40 m yüksektedir. Bu yüzden uzaklık $d = \frac{40}{\tan 35^\circ} \approx 57.13$ m'dir. Yüksek binanın tepesi, birinci tepenin $d \tan 25^\circ \approx 26.64$ m yukarısındadır. Yani yüksekliği yaklaşık $40 + 26.64 = 66.64$ m'dir.
 :::
 
 ::: solution exr:hgt-approach
@@ -93,7 +93,7 @@ Zeminin köşegeni $\sqrt{5^2 + 4^2} = \sqrt{41} \approx 6.403$ m'dir. İp, bu k
 :::
 
 ::: solution exr:hgt-window
-Pencereden kuleye olan uzaklığa $d$ deyin. Kulenin dibi pencerenin $a$ altındadır, yani $\tan \beta = \frac{a}{d}$ ve $d = \frac{a}{\tan \beta}$. Tepe, pencerenin $d \tan \alpha$ üstündedir. Bu yüzden yükseklik şudur:
+Pencereden kuleye olan uzaklığa $d$ deyin. Kulenin dibi pencerenin $a$ aşağısındadır, yani $\tan \beta = \frac{a}{d}$ ve $d = \frac{a}{\tan \beta}$. Tepe, pencerenin $d \tan \alpha$ yukarısındadır. Bu yüzden yükseklik şudur:
 $$ a + d \tan \alpha = a + \frac{a \tan \alpha}{\tan \beta} = a \, \frac{\tan \beta + \tan \alpha}{\tan \beta} . $$
 :::
 
@@ -102,7 +102,7 @@ Ağacın dibinin kişiden yatay olarak ne kadar uzakta ve kişinin ne kadar yuka
 :::
 
 ::: solution exr:hgt-slope
-Ağacın dibi kişiden yatay olarak $30 \cos 10^\circ \approx 29.54$ m uzaktadır ve $30 \sin 10^\circ \approx 5.21$ m daha yüksektedir. Ağacın tepesi kişinin $29.54 \tan 35^\circ \approx 20.69$ m üstündedir. Yani ağacın boyu yaklaşık $20.69 - 5.21 = 15.48$ m'dir.
+Ağacın dibi kişiden yatay olarak $30 \cos 10^\circ \approx 29.54$ m uzaktadır ve $30 \sin 10^\circ \approx 5.21$ m daha yüksektedir. Ağacın tepesi kişinin $29.54 \tan 35^\circ \approx 20.69$ m yukarısındadır. Yani ağacın boyu yaklaşık $20.69 - 5.21 = 15.48$ m'dir.
 :::
 
 ::: hint exr:hgt-south-west
@@ -110,7 +110,7 @@ Kulenin ayağına $F$ deyin. $FA$ ve $FB$'yi $h$ ile bulun ve güney ile batı a
 :::
 
 ::: solution exr:hgt-south-west
-(a) @ex:hgt-tower-space içindeki gibi $FA = \frac{h}{\tan \alpha}$ ve $FB = \frac{h}{\tan \beta}$'dır. Güney ve batı, $F$'de bir dik açı oluşturur, bu yüzden şu eşitlik vardır:
+(a) @ex:hgt-tower-space içindeki gibi $FA = \frac{h}{\tan \alpha}$ ve $FB = \frac{h}{\tan \beta}$'dır. Güney ve batı, $F$'de bir dik açı oluşturur, bu yüzden şu eşitlik geçerlidir:
 $$ d^2 = FA^2 + FB^2 = h^2 \left( \frac{1}{\tan^2 \alpha} + \frac{1}{\tan^2 \beta} \right) . $$
 Parantezin değerine bölün ve karekökünü alın.
 

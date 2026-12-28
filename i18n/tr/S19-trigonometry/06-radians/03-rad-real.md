@@ -10,10 +10,10 @@ Her gerçek sayı, standart konumdaki tek bir açının radyan ölçüsüdür; b
 
 ## Sayı doğrusunu sarmak
 
-$A = (1, 0)$ noktasında birim çembere değen $x = 1$ düşey doğrusunu alın ve üzerine 0'ı $A$'da olacak biçimde bir sayı doğrusu koyun. @fig:rad-wrap içindeki resimde olduğu gibi, doğruyu bir makaraya iplik sarar gibi çemberin etrafına sarın. Pozitif yarı saat yönünün tersine, negatif yarı saat yönüne doğru gider. $t$ sayısı, çember boyunca $A$'dan $|t|$ uzaklıktaki $P(t)$ noktasına düşer. @def:rad-radian uyarınca bu nokta, radyan cinsinden $t$ açısının noktasıdır.
+$A = (1, 0)$ noktasında birim çembere teğet olan $x = 1$ düşey doğrusunu alın ve üzerine 0'ı $A$'da olacak biçimde bir sayı doğrusu koyun. @fig:rad-wrap içindeki resimde olduğu gibi, doğruyu bir makaraya iplik sarar gibi çemberin etrafına sarın. Pozitif yarı saat yönünün tersine, negatif yarı saat yönüne doğru gider. $t$ sayısı, çember boyunca $A$'dan $|t|$ uzaklıktaki $P(t)$ noktasına düşer. @def:rad-radian uyarınca bu nokta, radyan cinsinden $t$ açısının noktasıdır.
 
 ::: figure fig:rad-wrap {fig=s19-rad-wrap width=0.45}
-$x = 1$ sayı doğrusu birim çembere sarılmış. 1, 2 ve 3 sayıları birinci, ikinci ve ikinci bölgeye düşer. $-1$ sayısı dördüncü bölgeye düşer.
+$x = 1$ sayı doğrusu birim çembere sarılmış. 1 sayısı birinci bölgeye, 2 ve 3 sayıları ikinci bölgeye düşer. $-1$ sayısı dördüncü bölgeye düşer.
 :::
 
 Çemberin çevre uzunluğu $2\pi \approx 6.28$'dir. Bu yüzden $t$ ve $t + 2\pi$ sayıları aynı noktaya düşer. 3 sayısı, $\pi \approx 3.14$ sayısının noktası olan $(-1, 0)$'dan biraz önce düşer.
@@ -39,7 +39,7 @@ Sinüs ve kosinüs her gerçek sayı için tanımlıdır. Kosinüs yalnızca $(0
 Radyanda tam dönüş $2\pi$, yarım dönüş $\pi$, çeyrek dönüş $\frac{\pi}{2}$'dir. Bu değerlerle Bölüm 5'teki kurallar şöyle okunur.
 
 ::: proposition prop:rad-repeat (Tekrar)
-Her $t$ gerçek sayısı ve her $k$ tam sayısı için şu eşitlikler vardır:
+Her $t$ gerçek sayısı ve her $k$ tam sayısı için şu eşitlikler geçerlidir:
 $$ \sin(t + 2k\pi) = \sin t, \qquad \cos(t + 2k\pi) = \cos t , $$
 ve $\tan t$'nin tanımlı olduğu her yerde $\tan(t + k\pi) = \tan t$ olur.
 :::
@@ -66,9 +66,9 @@ Her $t$ gerçek sayısı için:
 \(a) ile (d) arasındaki kurallar @thm:uci-symmetry kurallarıdır; (e) kuralı ise @prop:uci-quarter önermesidir. Yalnızca $180^\circ = \pi$ ve $90^\circ = \frac{\pi}{2}$ yazılır.
 :::
 
-\(a) kuralı, sinüsün tek fonksiyon (@def:eo-odd), kosinüsün çift fonksiyon (@def:eo-even) olduğunu söyler. Tanım kümeleri olan bütün gerçek sayılar kümesi simetriktir. Bölüm 7 bu gerçekleri grafikler üzerinde gösterir.
+\(a) kuralı, sinüsün tek fonksiyon (@def:eo-odd), kosinüsün çift fonksiyon (@def:eo-even) olduğunu söyler. Tanım kümeleri olan bütün gerçek sayılar kümesi simetriktir. Bölüm 7 bu özellikleri grafikler üzerinde gösterir.
 
-::: proposition prop:rad-turn (Bir dönüş noktaları çember boyunca hareket ettirir)
+::: proposition prop:rad-turn (Dönme, noktaları çember üzerinde taşır)
 $O$ etrafında $\varphi$ açısı kadar dönme, bütün $t$ ve $\varphi$ gerçek sayıları için $P(t)$ noktasını $P(t + \varphi)$ noktasına götürür.
 :::
 

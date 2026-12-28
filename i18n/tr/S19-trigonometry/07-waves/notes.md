@@ -10,11 +10,11 @@ reviewed_by: ""
 
 Uzun süre sinüs, bir çemberin içindeki bir uzunluktu ve tablolarda listelenirdi. 1630'larda Fransız matematikçi Gilles Personne de Roberval, sikloidin bir kemerinin altındaki alanı buldu. Sikloit, yuvarlanan bir tekerlek üzerindeki bir noktanın izlediği yoldur [@oconnor2008ro]. Roberval, sikloidin arkadaşı adını verdiği ikinci bir eğriden yararlandı. Bugünün gözüyle bu arkadaş eğri, ötelenmiş ve uzatılmış bir sinüs eğrisidir [@dennis2010]. Çalışması ancak 1693'te, ölümünden sonra basıldı [@oconnor2008ro].
 
-1807'de Joseph Fourier, ısının yayılması üzerine yazdığı bir tezi Paris Enstitüsü'ne gönderdi. Periyodik bir fonksiyonun, $T$, $\frac{T}{2}$, $\frac{T}{3}$ ve benzeri periyotları olan sinüzoitlerin toplamı olduğunu ileri sürdü. 1808'de Lagrange ve Laplace bu iddiaya itiraz etti [@oconnor1997fo]. Fourier teorisini 1822'de bastırdı [@fourier1822]. Bugün onun toplamları fizikte ve mühendislikte başlıca araçlardan biridir.
+1807'de Joseph Fourier, ısının yayılması üzerine yazdığı bir incelemeyi Paris Enstitüsü'ne gönderdi. Periyodik bir fonksiyonun, $T$, $\frac{T}{2}$, $\frac{T}{3}$ ve benzeri periyotları olan sinüzoitlerin toplamı olduğunu ileri sürdü. 1808'de Lagrange ve Laplace bu iddiaya itiraz etti [@oconnor1997fo]. Fourier teorisini 1822'de bastırdı [@fourier1822]. Bugün onun toplamları fizikte ve mühendislikte başlıca araçlardan biridir.
 
 ## Buradan nereye
 
-Bölüm 9'da toplam formülleri, $a\sin x + b\cos x$ ifadesinin genliği $R = \sqrt{a^2 + b^2}$ olan tek bir $R\sin(x + \varphi)$ sinüzoidi olduğunu gösterir (@thm:afm-harmonic). Bölüm 12, $\sin x = c$ ve $\cos x < -\frac12$ gibi denklemleri çözer. Bu bölüm, bunların her periyotta bir ya da iki tane olmak üzere neden sonsuz sayıda çözümü olduğunu gösterir. N1'de sinüs grafiğinin $x$ noktasındaki eğiminin $\cos x$ olduğu ortaya çıkar ve sinüzoitler bir yayın denkleminin çözümleri olur.
+Bölüm 9'da toplam formülleri, $a\sin x + b\cos x$ ifadesinin genliği $R = \sqrt{a^2 + b^2}$ olan tek bir $R\sin(x + \varphi)$ sinüzoidi olduğunu gösterir (@thm:afm-harmonic). Bölüm 12, $\sin x = c$ ve $\cos x = -\frac12$ gibi denklemleri çözer. Bu bölüm, bunların $-1 \le c \le 1$ için neden her periyotta bir ya da iki, toplamda sonsuz sayıda çözümü olduğunu gösterir. N1'de sinüs grafiğinin $x$ noktasındaki eğiminin $\cos x$ olduğu ortaya çıkar ve sinüzoitler, yaya asılı bir ağırlığın hareket denkleminin çözümleri olarak karşımıza çıkar.
 
 ## Başka kitaplar
 

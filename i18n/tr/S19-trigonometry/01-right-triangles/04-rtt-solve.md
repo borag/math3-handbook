@@ -39,12 +39,12 @@ Yarı genişlik $32^\circ$ açısının komşu kenarıdır. Yükseklik karşı k
 
 İki kenar verildiğinde üçüncü kenar Pisagor bağıntısından gelir. İki kenarın oranı da bir açının sinüsünü, kosinüsünü ya da tanjantını verir. Sonra açının kendisine ihtiyacımız olur. @cor:rtt-one-angle uyarınca, 0 ile 1 arasında verilen bir sinüse sahip tek bir dar açı vardır. Dolayısıyla sorunun tek bir cevabı vardır.
 
-Hesap makinesi bu açıyı sin düğmesinin ikinci işleviyle bulur. Aynı biçimde cos ve tan düğmelerinin ikinci işlevleri, verilen bir kosinüse ya da tanjanta sahip dar açıyı verir. Bu düğmelerin üzerindeki yazılar, Bölüm 11'de açıklanan bir gösterimi kullanır. Burada düğmeleri yalnızca bir orandan açıya geri dönmek için kullanıyoruz.
+Hesap makinesi bu açıyı sin tuşunun ikinci işleviyle bulur. Aynı biçimde cos ve tan tuşlarının ikinci işlevleri, verilen bir kosinüse ya da tanjanta sahip dar açıyı verir. Bu tuşların üzerindeki yazılar, Bölüm 11'de açıklanan bir gösterimi kullanır. Burada tuşları yalnızca bir orandan açıya geri dönmek için kullanıyoruz.
 
 ::: example ex:rtt-ramp (Bir rampa)
 @fig:rtt-ramp içindeki gibi, tekerlekli sandalyeler için bir rampa 6 m'lik yatay yol boyunca 0.5 m yükseliyor. Açısını ve uzunluğunu bulun.
 
-Yükseklik, rampanın $A$ açısının karşısındadır, yatay yol ise komşudur. Böylece $\tan A = \frac{0.5}{6} \approx 0.08333$ olur. Tanjantın ikinci işlevi $A \approx 4.76^\circ$ verir. Uzunluk $\sqrt{6^2 + 0.5^2} = \sqrt{36.25} \approx 6.02$ m'dir. Birçok yapı kuralı yatayda her 12 birim için en çok 1 birim yükselme ister ve bu rampanın yükselmesi tam olarak budur: $\frac{0.5}{6} = \frac{1}{12}$.
+Yükseklik, rampanın $A$ açısının karşısındadır, yatay yol ise komşudur. Böylece $\tan A = \frac{0.5}{6} \approx 0.08333$ olur. Tanjantın ikinci işlevi $A \approx 4.76^\circ$ verir. Uzunluk $\sqrt{6^2 + 0.5^2} = \sqrt{36.25} \approx 6.02$ m'dir. Birçok yapı kuralı, yatayda her 12 birim için en çok 1 birim yükselmeye izin verir ve bu rampanın eğimi tam bu kadardır: $\frac{0.5}{6} = \frac{1}{12}$.
 :::
 
 ::: figure fig:rtt-ramp {fig=s19-rtt-ramp width=0.9}
@@ -60,7 +60,7 @@ Eşit iki kenarın arasındaki köşeden inen yükseklik, üçgeni hipotenüsü 
 ## Hesap makinesinde iki tuzak
 
 ::: pitfall pit:rtt-mode (Derece mi radyan mı)
-Bir hesap makinesi açıları derece ya da radyan cinsinden ölçer. Radyan, Bölüm 6'da göreceğiniz bir birimdir. Radyan kipinde sin düğmesi ve ardından 70 yaklaşık 0.774 verir, 0.940 değil. Hesap makinesi hiçbir uyarı vermez. Her hesaptan önce kipi bildiğiniz bir değerle kontrol edin: derece kipinde $\sin 30^\circ = 0.5$ olmalıdır.
+Bir hesap makinesi açıları derece ya da radyan cinsinden ölçer. Radyan, Bölüm 6'da göreceğiniz bir birimdir. Radyan kipinde sin tuşu ve ardından 70 yaklaşık 0.774 verir, 0.940 değil. Hesap makinesi hiçbir uyarı vermez. Her hesaptan önce kipi bildiğiniz bir değerle kontrol edin: derece kipinde $\sin 30^\circ = 0.5$ olmalıdır.
 :::
 
 ::: pitfall pit:rtt-rounding (Yuvarlamayı sonda yapın)

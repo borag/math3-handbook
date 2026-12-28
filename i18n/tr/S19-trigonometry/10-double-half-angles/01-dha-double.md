@@ -11,9 +11,9 @@ Toplam formülleri bütün $a$ ve $b$ açıları için geçerlidir, $b = a$ oldu
 ## Formüller
 
 ::: theorem thm:dha-double (İki kat açı formülleri)
-Her $a$ açısı için şu eşitlikler vardır:
+Her $a$ açısı için şu eşitlikler geçerlidir:
 $$ \sin 2a = 2\sin a \cos a , \qquad \cos 2a = \cos^2 a - \sin^2 a = 2\cos^2 a - 1 = 1 - 2\sin^2 a . $$ {#eq:dha-double}
-$\tan a$ ve $\tan 2a$ ikisi de varsa şu eşitlik de vardır:
+$\tan a$ ile $\tan 2a$ tanımlı ise şu eşitlik de geçerlidir:
 $$ \tan 2a = \frac{2\tan a}{1 - \tan^2 a} . $$ {#eq:dha-tan-double}
 :::
 
@@ -23,7 +23,7 @@ $$ \sin 2a = \sin a \cos a + \cos a \sin a = 2\sin a \cos a , \qquad \cos 2a = \
 $\sin^2 a$ yerine $1 - \cos^2 a$ yazarsanız $2\cos^2 a - 1$ elde edersiniz. $\cos^2 a$ yerine $1 - \sin^2 a$ yazarsanız $1 - 2\sin^2 a$ elde edersiniz. Tanjant için, @thm:afm-tangent içindeki $\tan(a + b)$ formülünde $b = a$ koyun.
 :::
 
-Bunlar **iki kat açı formülleri**dir. Bölümün girişinde ilk formül alanlarla ispatlanmıştı, ama yalnızca $0 < 2a < \pi$ için. Buradaki ispat her açı için geçerlidir, negatif açılar ve tam dönüşten büyük açılar için de.
+Bunlar **iki kat açı formülleri**dir. Bazı okul kitapları bu formüllere yarım açı formülleri der. Bölümün girişinde ilk formül alanlarla ispatlanmıştı, ama yalnızca $0 < 2a < \pi$ için. Buradaki ispat her açı için geçerlidir, negatif açılar ve tam dönüşten büyük açılar için de.
 
 İki kat açının kosinüsünün üç biçimi vardır. Verilere uyan biçimi seçin. Yalnızca $\cos a$ biliyorsanız $2\cos^2 a - 1$ biçimini kullanın. Yalnızca $\sin a$ biliyorsanız $1 - 2\sin^2 a$ biçimini kullanın. Öbür fonksiyona ihtiyacınız olmaz, onun işaretine de ihtiyacınız olmaz.
 
@@ -36,7 +36,7 @@ $$ \sin 2a = 2 \cdot \frac35 \cdot \left(-\frac45\right) = -\frac{24}{25} , \qqu
 :::
 
 ::: example ex:dha-square-sum (Bir toplamın karesi)
-Her $x$ için şu eşitlik vardır:
+Her $x$ için şu eşitlik geçerlidir:
 $$ (\sin x + \cos x)^2 = \sin^2 x + 2\sin x \cos x + \cos^2 x = 1 + \sin 2x . $$
 Yani $\sin x + \cos x = \frac12$ ise $1 + \sin 2x = \frac14$ ve $\sin 2x = -\frac34$ olur. $x$'i bulmadan $\sin 2x$'i bulduk.
 :::

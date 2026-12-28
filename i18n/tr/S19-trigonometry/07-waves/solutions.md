@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:wav-tangent
 1. $\tan x = 0$ olur: $x = k\pi$ için. $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ aralığında $\tan x = -\sqrt3$ yalnızca $x = -\frac{\pi}{3}$ için olur, bu yüzden bütün çözümler $x = -\frac{\pi}{3} + k\pi$'dir.
 2. Periyot $\frac{\pi}{3}$'dir. Asimptotlar $3x = \frac{\pi}{2} + k\pi$ olan yerlerdedir, yani $x = \frac{\pi}{6} + \frac{k\pi}{3}$.
-3. Tanjant tek fonksiyon olduğu ve $\left(0, \frac{\pi}{2}\right)$ üzerinde pozitif olduğu için $\tan 1.5 > 0 > \tan(-1.5)$. 1.6 sayısı $\frac{\pi}{2} \approx 1.571$'den büyüktür, bu yüzden tanjantın büyük negatif değerlerden başladığı bir sonraki kola düşer. Dolayısıyla $\tan 1.5 \approx 14.1$, $\tan 1.6 \approx -34.2$'den büyüktür.
+3. Tanjant tek fonksiyon olduğu ve $\left(0, \frac{\pi}{2}\right)$ üzerinde pozitif olduğu için $\tan 1.5 > 0 > \tan(-1.5)$. 1.6 sayısı $\frac{\pi}{2} \approx 1.571$'den büyüktür, bu yüzden tanjantın, mutlak değeri çok büyük negatif değerlerden başladığı bir sonraki kola düşer. Dolayısıyla $\tan 1.5 \approx 14.1$, $\tan 1.6 \approx -34.2$'den büyüktür.
 :::
 
 ::: answer chk:wav-models

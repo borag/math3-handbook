@@ -13,7 +13,7 @@ Ters fonksiyonlar, sinüsün, kosinüsün ve tanjantın kurallarından gelen kur
 $x = \frac12$ için $\arcsin\frac12 = \frac{\pi}{6}$ ve $\arccos\frac12 = \frac{\pi}{3}$ olur. Toplamları $\frac{\pi}{2}$'dir. Bu, her $x$ için doğrudur.
 
 ::: theorem thm:atr-complement (Tümler açılar)
-$[-1, 1]$ aralığındaki her $x$ için şu eşitlik vardır:
+$[-1, 1]$ aralığındaki her $x$ için şu eşitlik geçerlidir:
 $$ \arcsin x + \arccos x = \frac{\pi}{2} . $$ {#eq:atr-complement}
 :::
 
@@ -60,7 +60,7 @@ $\sin(\arccos x) = \sqrt{1 - x^2}$ eşitliğinde kök, $x$ negatif olduğunda da
 
 ## Bir sayının çarpmaya göre tersinin arktanjantı
 
-$x > 0$ için dik kenarları 1 ve $x$ olan bir dik üçgen çizin. Dar açıları $\arctan x$ ve $\arctan\frac1x$ olur ve toplamları $\frac{\pi}{2}$'dir. Böylece şu eşitlik vardır:
+$x > 0$ için dik kenarları 1 ve $x$ olan bir dik üçgen çizin. Dar açıları $\arctan x$ ve $\arctan\frac1x$ olur ve toplamları $\frac{\pi}{2}$'dir. Böylece şu eşitlik geçerlidir:
 $$ \arctan x + \arctan\frac1x = \frac{\pi}{2} \qquad (x > 0) . $$ {#eq:atr-reciprocal}
 $x < 0$ için toplam $-\frac{\pi}{2}$'dir, çünkü arktanjant tek fonksiyondur. @exr:atr-reciprocal-pair, üçgen kullanmadan bir ispat ister.
 

@@ -13,13 +13,13 @@ Her açıyı standart konumda çizin ve açının bulunduğu bölgeyi ya da durd
 :::
 
 ::: exercise exr:uci-coterminal-find {level=1}
-Her açı ile esas ölçüleri eşit olan, $0^\circ$ ile $360^\circ$ arasındaki açıyı bulun ve esas ölçüleri eşit iki açı daha verin: biri pozitif, biri negatif olsun.
+Her açının esas ölçüsünü bulun ve esas ölçüsü aynı olan iki açı daha verin: biri pozitif, biri negatif olsun.
 
 (a) $725^\circ$ (b) $-45^\circ$ (c) $-810^\circ$ (d) $1234^\circ$
 :::
 
 ::: exercise exr:uci-axes-values {level=1}
-Her açının sinüsünü, kosinüsünü ve tanjantını bulun ya da değerin var olmadığını söyleyin.
+Her açının sinüsünü, kosinüsünü ve tanjantını bulun ya da tanımsız olduğunu söyleyin.
 
 (a) $360^\circ$ (b) $-180^\circ$ (c) $540^\circ$ (d) $-270^\circ$
 :::
@@ -47,11 +47,11 @@ $Q$ noktasının koordinatlarını bulun.
 :::
 
 ::: exercise exr:uci-from-point {level=2}
-$\theta$ açısının bitiş kenarı $(-8, -6)$ noktasından geçiyor. $\sin\theta$, $\cos\theta$ ve $\tan\theta$ değerlerini ve $\theta$ açısını, $0^\circ$ ile $360^\circ$ arasında ve iki ondalık basamağa kadar bulun.
+$\theta$ açısının bitiş kenarı $(-8, -6)$ noktasından geçiyor. $\sin\theta$, $\cos\theta$ ve $\tan\theta$ değerlerini ve $\theta$ açısını, $0^\circ$ ile $360^\circ$ arasında, iki ondalık basamağa yuvarlayarak bulun.
 :::
 
 ::: exercise exr:uci-calculator {level=2}
-Hesap makinesini derece kipinde kullanın ve $\theta = 37^\circ$ alın. @thm:uci-symmetry içindeki dört kuralı bu açı için üç ondalık basamağa kadar kontrol edin. Sonra tek bir açıyla yapılan kontrolün neden bir kuralı ispatlamadığını açıklayın.
+Hesap makinesini derece kipinde kullanın ve $\theta = 37^\circ$ alın. @thm:uci-symmetry içindeki dört kuralı bu açı için değerleri üç ondalık basamağa yuvarlayarak kontrol edin. Sonra tek bir açıyla yapılan kontrolün neden bir kuralı ispatlamadığını açıklayın.
 :::
 
 ::: exercise exr:uci-simplify-sym {level=2}
@@ -61,7 +61,7 @@ Hesap makinesini derece kipinde kullanın ve $\theta = 37^\circ$ alın. @thm:uci
 :::
 
 ::: exercise exr:uci-inclination {level=2}
-Her doğrunun eğim açısını bulun: bulabildiğiniz yerde tam değer, bulamadığınız yerde iki ondalık basamağa kadar yaklaşık değer verin.
+Her doğrunun eğim açısını bulun: bulabildiğiniz yerde tam değer, bulamadığınız yerde iki ondalık basamağa yuvarlanmış değer verin.
 
 (a) $y = x$ (b) $y = -2x + 1$ (c) $y = \frac{\sqrt3}{3}x$ (d) $3x + 4y = 12$ (e) $x = 5$
 :::
@@ -133,9 +133,9 @@ $\sin 1^\circ + \sin 2^\circ + \sin 3^\circ + \cdots + \sin 359^\circ = 0$ oldu�
 ::: exercise exr:uci-lines-angle {level=3}
 $y = 2x$ ve $y = \frac{x}{3}$ doğruları $O$ noktasında kesişir.
 
-(a) Eğim açılarını iki ondalık basamağa kadar ve doğrular arasındaki açıyı bulun.
+(a) Eğim açılarını iki ondalık basamağa yuvarlayarak ve doğrular arasındaki açıyı bulun.
 
-(b) (a) şıkkının cevabı kesin bir açı gibi görünüyor. $(1, 2)$ ve $(3, 1)$ noktalarıyla ve uzaklık formülüyle bunu ispatlayın.
+(b) (a) maddesinin cevabı tam $45^\circ$ gibi görünüyor. $(1, 2)$ ve $(3, 1)$ noktalarıyla ve uzaklık formülüyle bunu ispatlayın.
 :::
 
 ::: exercise exr:uci-tan-product {level=4}
@@ -148,5 +148,5 @@ $y = 2x$ ve $y = \frac{x}{3}$ doğruları $O$ noktasında kesişir.
 
 1. Bu bölümden önce “açı”, iki ışın arasındaki açıklık demekti ve $0^\circ$ ile $360^\circ$ arasındaydı. Şimdi bir açı $-90^\circ$ ya da $720^\circ$ olabilir. Günlük hayatta bu türden açılarla nerede karşılaşırsınız? Eski anlam hâlâ işe yarıyor mu?
 2. Sinüsün tanımı Bölüm 1 ile bu bölüm arasında değişti. Kitap neden @prop:uci-agree önermesini ispatlamak zorundaydı? Bu ispat olmasaydı ne ters giderdi?
-3. Bazı öğrenciler @fig:uci-signs içindeki işaretleri, birinci bölgeden başlayarak İngilizcede “All Students Take Calculus” (Bütün öğrenciler analiz dersi alır) gibi bir cümleyle öğrenir. Bu türden bir cümle işe yarar mı, yoksa birim çemberin resmi yeterli midir?
-4. Proje. Bir kâğıda yarıçapı 10 cm olan büyük bir birim çember çizin. Açıölçerle $\theta = 0^\circ, 15^\circ, 30^\circ, \ldots, 345^\circ$ için $P(\theta)$ noktalarını işaretleyin ve koordinatlarını cetvelle ölçün. 10'a bölün ve bir hesap makinesiyle karşılaştırın. Değerlerinizden hangileri en az doğrudur? Neden?
+3. @fig:uci-signs içindeki işaretleri akılda tutmak için kısa bir Türkçe cümle uydurun: birinci bölgede hepsi, ikincide sinüs, üçüncüde tanjant, dördüncüde kosinüs pozitiftir. Böyle bir cümle mi daha çok işe yarar, yoksa birim çemberin resmi mi?
+4. Proje. Bir kâğıda yarıçapı 10 cm olan büyük bir birim çember çizin. Açıölçerle $\theta = 0^\circ, 15^\circ, 30^\circ, \ldots, 345^\circ$ için $P(\theta)$ noktalarını işaretleyin ve koordinatlarını cetvelle ölçün. 10'a bölün ve bir hesap makinesiyle karşılaştırın. Hangi değerlerinizde hata en büyüktür? Neden?

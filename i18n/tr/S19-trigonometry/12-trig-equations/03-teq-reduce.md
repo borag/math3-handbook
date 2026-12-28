@@ -18,7 +18,7 @@ $s = \sin x$ olsun. O zaman $2s^2 - s - 1 = 0$ olur, buradan $(2s + 1)(s - 1) = 
 
 İkinci dereceden denklemin bir $s$ kökü, yalnızca $-1 \le s \le 1$ ise $x$ çözümleri verir. Örneğin $\sin^2 x + \sin x - 2 = 0$ denkleminden $(s + 2)(s - 1) = 0$ bulunur. $s = -2$ kökü hiçbir çözüm vermez ve çözümler $x = \frac{\pi}{2} + 2k\pi$ olur.
 
-Bir denklem iki fonksiyon içeriyorsa, bir özdeşlik bunlardan birini yok edebilir. Bölüm 8, bu türden bir denklemi @ex:idn-equation ile çözdü. $\cos^2 x = 1 - \sin^2 x$ kuralı ve @eq:dha-double içindeki $\cos 2x$'in üç biçimi olağan araçlardır.
+Bir denklem iki fonksiyon içeriyorsa, bir özdeşlik bunlardan birini yok edebilir. Bölüm 8, bu türden bir denklemi @ex:idn-equation ile çözdü. $\cos^2 x = 1 - \sin^2 x$ kuralı ve @eq:dha-double içindeki $\cos 2x$'in üç biçimi en sık kullanılan araçlardır.
 
 ::: example ex:teq-cos2x ($\cos 2x = \sin x$ denklemi)
 $\cos 2x = 1 - 2\sin^2 x$ yazın. $s = \sin x$ ile denklem $1 - 2s^2 = s$ olur, yani $2s^2 + s - 1 = 0$. Buradan $(2s - 1)(s + 1) = 0$, yani $s = \frac12$ ya da $s = -1$ bulunur. Genel çözüm şudur:

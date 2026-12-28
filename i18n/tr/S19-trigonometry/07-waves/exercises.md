@@ -113,7 +113,7 @@ $\sin x = \frac{x}{10}$ denkleminin kaç çözümü vardır? Her çözümün $|x
 :::
 
 ::: exercise exr:wav-cot {level=3}
-$f(x) = \frac{\cos x}{\sin x}$ olsun, burada $x$, $\pi$'nin katı olmayan her sayıdır. $x = \pi$ doğrusunun $f$ grafiğinin bir düşey asimptotu olduğunu ispatlayın. @thm:wav-asymptote teoreminin ispatını izleyin.
+$f(x) = \frac{\cos x}{\sin x}$ olsun, burada $x$, $\pi$'nin katı olmayan her sayıdır. Bu fonksiyona kotanjant denir. $x = \pi$ doğrusunun $f$ grafiğinin bir düşey asimptotu olduğunu ispatlayın. @thm:wav-asymptote teoreminin ispatını izleyin.
 :::
 
 ::: exercise exr:wav-multiples {level=4}
@@ -123,7 +123,7 @@ $f$, en küçük pozitif periyodu $T$ olan periyodik bir fonksiyon olsun.
 
 (b) $f$ fonksiyonunun her periyodunun $T$'nin bir pozitif tam sayı katı olduğunu ispatlayın.
 
-(c) (b) şıkkını ve @thm:wav-period teoremini kullanarak sinüsün bütün periyotlarını bulun.
+(c) (b) maddesini ve @thm:wav-period teoremini kullanarak sinüsün bütün periyotlarını bulun.
 :::
 
 ::: exercise exr:wav-sin-square {level=4}
@@ -135,4 +135,4 @@ $f(x) = \sin(x^2)$ fonksiyonunun periyodik olmadığını ispatlayın. $k \ge 0$
 1. Kosinüs grafiğinin neden sinüs grafiğinin sağa değil sola ötelenmiş hâli olduğunu bir arkadaşınıza açıklayın. Birim çemberi kullanın.
 2. Bir sinüzoidin birçok faz kayması vardır. Bir örnekte yine de belirli bir sayıyı “faz kayması” diye anmak neden yararlıdır?
 3. Tanjantın genliği yoktur. Genliğin tanımı ona neden uygulanamaz?
-4. Proje. Kasabanız için bir yıllık gün doğumu ve gün batımı saatlerinin bir tablosunu ya da bir liman için gelgit tablosunu bulun. Gündüz sürelerini ya da derinlikleri hesaplayın ve bir sinüzoit uydurun. Model nerede iyi uyuyor, nerede başarısız oluyor?
+4. Proje. Kasabanız için bir yıllık gün doğumu ve gün batımı saatlerinin bir tablosunu ya da bir liman için gelgit tablosunu bulun. Gündüz sürelerini ya da derinlikleri hesaplayın ve bir sinüzoit uydurun. Model verilere nerede iyi uyuyor, nerede uymuyor?

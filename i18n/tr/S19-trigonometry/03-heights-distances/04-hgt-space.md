@@ -13,7 +13,7 @@ Yükseklik ve uzaklık problemlerinin çoğu tek bir düzlemde değildir. Bir ku
 Düşey bir kule düz bir zemin üzerinde duruyor. Zemindeki bir $A$ noktasından kulenin tepesi $P$'ye giden doğru eğik bir doğrudur. Kulenin ayağı $F$, zeminde $P$'nin altındaki noktadır. $P$'nin $A$'dan yükselme açısı, $PAF$ açısıdır.
 
 ::: definition def:hgt-line-plane (Bir doğru ile bir düzlem arasındaki açı)
-Bir doğru bir düzlemi $A$ noktasında kessin ve $P$ doğrunun başka bir noktası olsun. $F$, $P$'den düzleme indirilen dikmenin ayağı olsun. $F \ne A$ ise $PAF$ açısı, doğrunun düzlemle yaptığı açıdır; kısaca doğrunun **düzlemle yaptığı açı**dır. $F = A$ ise doğru düzleme diktir ve açı $90^\circ$'dir.
+Bir doğru bir düzlemi $A$ noktasında kessin ve $P$ doğrunun başka bir noktası olsun. $F$, $P$'den düzleme indirilen dikmenin ayağı olsun. $F \ne A$ ise $PAF$ açısına doğrunun **düzlemle yaptığı açı** denir. $F = A$ ise doğru düzleme diktir ve açı $90^\circ$'dir.
 :::
 
 Açı, $P$'nin doğru üzerindeki seçimine bağlı değildir. Başka bir $P'$ noktası, $AF$ doğrusu üzerinde bir $F'$ ayağı verir ve $AFP$ ile $AF'P'$ dik üçgenleri benzerdir. Yani bir yükselme açısı, görüş doğrusu ile yatay düzlem arasındaki açıdır.
@@ -39,7 +39,7 @@ Bir kulenin ayağı $F$'nin 50 m tam güneyindeki $A$ noktasından, tepe $P$'nin
 ## Bir piramidin yüzleri ve ayrıtları
 
 ::: example ex:hgt-pyramid (Büyük Piramit)
-Bir piramidin tabanı kenarı 230 m olan bir karedir ve tepesi $P$, tabanın $O$ merkezinin 146 m üstündedir. Bir yüz ile taban arasındaki açıyı ve bir ayrıt ile taban arasındaki açıyı bulun.
+Bir piramidin tabanı kenarı 230 m olan bir karedir ve tepesi $P$, tabanın $O$ merkezinin 146 m yukarısındadır. Bir yüz ile taban arasındaki açıyı ve bir ayrıt ile taban arasındaki açıyı bulun.
 
 $M$, tabanın bir kenarının orta noktası olsun. O zaman $OM = 115$ m olur. $PM$ doğrusu yüz üzerinde kenara dik olarak yukarı çıkar ve yüzdeki en dik doğrudur. Bu doğru ile taban arasındaki açıyı, yüz ile taban arasındaki açı olarak alırız. Bu, $POM$ dik üçgenindeki $PMO$ açısıdır. Böylece $\tan \angle PMO = \frac{146}{115}$ olur ve açı yaklaşık $51.77^\circ$'dir.
 
@@ -67,7 +67,7 @@ $h$, $R$'nin yanında küçük olduğunda $h^2$ terimi çok küçüktür ve $MH 
 Ufuk, Dünya'yı ölçmenin bir yolunu da verir. Bir dağın tepesi $M$'den ufuk, yataydan biraz aşağıdadır. Bu $\theta$ açısı, ufkun alçalma açısıdır.
 
 ::: example ex:hgt-earth (Bir dağdan Dünya'nın yarıçapı)
-$M$'deki yatay doğru $OM$'ye diktir ve $MH$ de $OH$'ye diktir. Bu yüzden $M$'deki iki doğru arasındaki açı, merkezdeki $MOH$ açısına eşittir: ikisi de $90^\circ - \angle OMH$'dır. $OHM$ dik üçgeninde şu eşitlik vardır:
+$M$'deki yatay doğru $OM$'ye diktir ve $MH$ de $OH$'ye diktir. Bu yüzden $M$'deki iki doğru arasındaki açı, merkezdeki $MOH$ açısına eşittir: ikisi de $90^\circ - \angle OMH$'dır. $OHM$ dik üçgeninde şu eşitlik geçerlidir:
 $$ \cos \theta = \frac{OH}{OM} = \frac{R}{R + h} . $$
 $R$ için çözelim: $R \cos \theta + h \cos \theta = R$, buradan şu bulunur:
 $$ R = \frac{h \cos \theta}{1 - \cos \theta} . $$

@@ -23,7 +23,7 @@ Bir ifadeyi sadeleştirmek için onu mümkün olduğunca az trigonometrik fonksi
 ## Bir fonksiyonun görüntü kümesi
 
 ::: proposition prop:idn-fourth (Dördüncü kuvvetlerin toplamı)
-Her $x$ için şu eşitlik vardır:
+Her $x$ için şu eşitlik geçerlidir:
 $$ \sin^4 x + \cos^4 x = 1 - 2\sin^2 x\cos^2 x , $$
 ve $\sin^4 x + \cos^4 x$ değerleri $\frac12$ ile 1 arasındadır. $\frac12$ değerine $x = \frac{\pi}{4}$ noktasında, 1 değerine $x = 0$ noktasında ulaşılır.
 :::
@@ -31,7 +31,7 @@ ve $\sin^4 x + \cos^4 x$ değerleri $\frac12$ ile 1 arasındadır. $\frac12$ de�
 ::: proof
 Pisagor özdeşliğinin karesini alın:
 $$ 1 = (\sin^2 x + \cos^2 x)^2 = \sin^4 x + 2\sin^2 x\cos^2 x + \cos^4 x . $$
-Bu, formülü verir. Şimdi $s = \sin^2 x$ olsun. O zaman $\cos^2 x = 1 - s$ ve $0 \le s \le 1$ olur. Buradan $\sin^2 x\cos^2 x = s(1 - s)$ bulunur. Bu negatif değildir. Ayrıca şu eşitlik vardır:
+Bu, formülü verir. Şimdi $s = \sin^2 x$ olsun. O zaman $\cos^2 x = 1 - s$ ve $0 \le s \le 1$ olur. Buradan $\sin^2 x\cos^2 x = s(1 - s)$ bulunur. Bu negatif değildir. Ayrıca şu eşitlik geçerlidir:
 $$ \frac14 - s(1 - s) = s^2 - s + \frac14 = \left(s - \frac12\right)^2 \ge 0 . $$
 Yani $0 \le \sin^2 x\cos^2 x \le \frac14$ ve $\frac12 \le 1 - 2\sin^2 x\cos^2 x \le 1$ olur. $x = \frac{\pi}{4}$ için $s = \frac12$ ve değer $\frac12$'dir. $x = 0$ için $s = 0$ ve değer 1'dir.
 :::
@@ -49,9 +49,9 @@ Düzlemde hareket eden bir nokta, $t$ zamanının iki fonksiyonuyla tanımlanabi
 ::: example ex:idn-ellipse (Oval bir yol)
 Bir nokta, $t$ anında $(3\cos t, 2\sin t)$ noktasında olacak biçimde hareket ediyor. Yolunun denklemini bulun.
 
-$\frac{x}{3} = \cos t$ ve $\frac{y}{2} = \sin t$ olur. @eq:idn-pythagorean uyarınca şu eşitlik vardır:
+$\frac{x}{3} = \cos t$ ve $\frac{y}{2} = \sin t$ olur. @eq:idn-pythagorean uyarınca şu eşitlik geçerlidir:
 $$ \frac{x^2}{9} + \frac{y^2}{4} = \cos^2 t + \sin^2 t = 1 . $$
-Tersine, $(x, y)$ bu denklemi sağlasın. O zaman $\left(\frac{x}{3}\right)^2 + \left(\frac{y}{2}\right)^2 = 1$ olur ve @prop:idn-converse önermesi $\frac{x}{3} = \cos t$ ve $\frac{y}{2} = \sin t$ olan bir $t$ verir. Yani yol, $\frac{x^2}{9} + \frac{y^2}{4} = 1$ eşitliğini sağlayan noktaların kümesinin ta kendisidir. @fig:idn-ellipse içindeki gibi, bu birim çemberin $x$ ekseni doğrultusunda 3 kat, $y$ ekseni doğrultusunda 2 kat uzatılmış hâlidir. Bu eğri bir elipstir. Konik kesitlerin incelenmesinde onunla yeniden karşılaşacaksınız.
+Tersine, $(x, y)$ bu denklemi sağlasın. O zaman $\left(\frac{x}{3}\right)^2 + \left(\frac{y}{2}\right)^2 = 1$ olur ve @prop:idn-converse önermesi $\frac{x}{3} = \cos t$ ve $\frac{y}{2} = \sin t$ olan bir $t$ verir. Yani yol, $\frac{x^2}{9} + \frac{y^2}{4} = 1$ eşitliğini sağlayan noktaların kümesidir; ne eksik ne fazla. @fig:idn-ellipse içindeki gibi, bu eğri, birim çemberin $x$ ekseni doğrultusunda 3 katına, $y$ ekseni doğrultusunda 2 katına uzatılmış hâlidir. Bu eğri bir elipstir. Konik kesitlerin incelenmesinde onunla yeniden karşılaşacaksınız.
 :::
 
 ::: figure fig:idn-ellipse {fig=s19-idn-ellipse width=0.55}

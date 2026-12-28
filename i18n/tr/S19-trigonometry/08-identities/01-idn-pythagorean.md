@@ -6,17 +6,17 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Aynı sayının sinüsü ile kosinüsü birbirinden bağımsız değildir. Birini biliyorsanız, ötekini işaretine kadar bilirsiniz. Bu kısımda ikisini birbirine bağlayan denklemi ve ondan çıkan iki denklemi ispatlayacağız.
+Aynı sayının sinüsü ile kosinüsü birbirinden bağımsız değildir. Birini biliyorsanız, ötekinin mutlak değerini de bilirsiniz; yalnızca işareti belirsiz kalır. Bu kısımda ikisini birbirine bağlayan denklemi ve ondan çıkan iki denklemi ispatlayacağız.
 
 ## Sinüs ve kosinüs birlikte
 
 ::: theorem thm:idn-pythagorean (Pisagor özdeşliği)
-Her $t$ gerçek sayısı için şu eşitlik vardır:
+Her $t$ gerçek sayısı için şu eşitlik geçerlidir:
 $$ \sin^2 t + \cos^2 t = 1 . $$ {#eq:idn-pythagorean}
 :::
 
 ::: proof
-@def:rad-trig uyarınca $P(t) = (\cos t, \sin t)$ noktası birim çember üzerindedir. Bu yüzden $O = (0, 0)$ noktasına uzaklığı 1'dir. Uzaklık formülüne (@eq:pyt-distance) göre şu eşitlik vardır:
+@def:rad-trig uyarınca $P(t) = (\cos t, \sin t)$ noktası birim çember üzerindedir. Bu yüzden $O = (0, 0)$ noktasına uzaklığı 1'dir. Uzaklık formülüne (@eq:pyt-distance) göre şu eşitlik geçerlidir:
 $$ 1 = OP(t) = \sqrt{(\cos t - 0)^2 + (\sin t - 0)^2} = \sqrt{\cos^2 t + \sin^2 t} . $$
 Her iki tarafın karesini alın.
 :::
@@ -36,7 +36,7 @@ $$ \sin^2 t = 1 - \cos^2 t, \qquad \cos^2 t = 1 - \sin^2 t, \qquad (1 - \cos t)(
 Özdeşliği $\cos^2 t$ ifadesine bölün. Bu, $\cos t \ne 0$ olan yerlerde, yani $\tan t$ tanımlı olan yerlerde yapılabilir.
 
 ::: corollary cor:idn-tangent (Tanjant ve kosinüs)
-$\cos t \ne 0$ olan her $t$ gerçek sayısı için şu eşitlik vardır:
+$\cos t \ne 0$ olan her $t$ gerçek sayısı için şu eşitlik geçerlidir:
 $$ 1 + \tan^2 t = \frac{1}{\cos^2 t} . $$ {#eq:idn-tangent}
 :::
 
@@ -47,7 +47,8 @@ $$ \frac{\sin^2 t}{\cos^2 t} + 1 = \frac{1}{\cos^2 t} . $$
 :::
 
 Demek ki büyük bir tanjant, küçük bir kosinüsle birlikte gelir. Örneğin $\tan t = 3$ için $\cos^2 t = \frac{1}{10}$ ve $|\cos t| = \frac{1}{\sqrt{10}} \approx 0.316$ bulunur. Aynı biçimde, $\sin t \ne 0$ olan yerlerde $\sin^2 t$ ifadesine bölmek şunu verir:
-$$ \frac{1}{\tan^2 t} + 1 = \frac{1}{\sin^2 t} \quad \text{burada } \sin t \ne 0 \text{ ve } \cos t \ne 0 . $$
+$$ \frac{1}{\tan^2 t} + 1 = \frac{1}{\sin^2 t} \quad \text{koşul: } \sin t \ne 0 \text{ ve } \cos t \ne 0 . $$
+Okul kitaplarında $\frac{1}{\cos t}$ yerine $\sec t$ (sekant), $\frac{1}{\sin t}$ yerine $\operatorname{cosec} t$ (kosekant), $\frac{\cos t}{\sin t}$ yerine $\cot t$ (kotanjant) da yazılır. Bu dille iki eşitlik $1 + \tan^2 t = \sec^2 t$ ve $1 + \cot^2 t = \operatorname{cosec}^2 t$ olur.
 
 ## Çemberin her noktası
 

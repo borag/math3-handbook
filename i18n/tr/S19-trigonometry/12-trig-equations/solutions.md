@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:teq-basic
 1. $\cos x = \frac{\sqrt2}{2}$ denkleminden $x = \pm\frac{\pi}{4} + 2k\pi$, $\tan x = \sqrt3$ denkleminden $x = \frac{\pi}{3} + k\pi$ bulunur.
 2. Burada $\alpha = -\frac{\pi}{3}$ olduğu için $x = -\frac{\pi}{3} + 2k\pi$ ya da $x = \frac{4\pi}{3} + 2k\pi$ olur. $[0, 2\pi)$ aralığında: $\frac{4\pi}{3}$ ve $\frac{5\pi}{3}$.
-3. Kosinüs yalnızca $-1$ ile 1 arasındaki değerleri alır. $y = 1.5$ doğrusu kosinüs grafiğinin üstünde kalır ve grafikle hiç kesişmez.
+3. Kosinüs yalnızca $-1$ ile 1 arasındaki değerleri alır. $y = 1.5$ doğrusu kosinüs grafiğinin yukarısında kalır ve grafikle hiç kesişmez.
 :::
 
 ::: answer chk:teq-interval
@@ -141,7 +141,7 @@ Karesini aldıktan sonra $\sin^2 x = 1 - \cos^2 x$ yazın ve $\cos x$ içinde ik
 ::: solution exr:teq-squaring
 (a) $(1 + \cos x)^2 = 3 - 3\cos^2 x$ denkleminden $2\cos^2 x + \cos x - 1 = 0$ bulunur, yani $\cos x = \frac12$ ya da $\cos x = -1$. Bu, $x = \pm\frac{\pi}{3} + 2k\pi$ ve $x = \pi + 2k\pi$ verir. Kontrol: $x = \frac{\pi}{3}$ için iki taraf da $\frac32$ olur, $x = \pi$ için iki taraf da 0'dır. $x = -\frac{\pi}{3}$ için sol taraf $\frac32$, sağ taraf $-\frac32$ olur, bu yüzden bu liste bir çözüm listesi değildir.
 
-(b) Denklem $\sqrt3\sin x - \cos x = 1$ biçimindedir. Burada $R = 2$ ve $\varphi = -\frac{\pi}{6}$ olduğundan $\sin\left(x - \frac{\pi}{6}\right) = \frac12$ olur. O zaman (a) şıkkındaki gibi $x = \frac{\pi}{3} + 2k\pi$ ya da $x = \pi + 2k\pi$.
+(b) Denklem $\sqrt3\sin x - \cos x = 1$ biçimindedir. Burada $R = 2$ ve $\varphi = -\frac{\pi}{6}$ olduğundan $\sin\left(x - \frac{\pi}{6}\right) = \frac12$ olur. O zaman (a) maddesindeki gibi $x = \frac{\pi}{3} + 2k\pi$ ya da $x = \pi + 2k\pi$.
 :::
 
 ::: hint exr:teq-fourth-powers
@@ -153,7 +153,7 @@ $2\sin^2 x\cos^2 x$ ifadesini $\sin 2x$ ile yazın.
 :::
 
 ::: hint exr:teq-cos-product
-\(b) şıkkında, @exr:dha-cos-product içindeki gibi $2\sin u\cos u = \sin 2u$ özdeşliğini üç kez kullanın.
+\(b) maddesinde, @exr:dha-cos-product içindeki gibi $2\sin u\cos u = \sin 2u$ özdeşliğini üç kez kullanın.
 :::
 
 ::: solution exr:teq-cos-product

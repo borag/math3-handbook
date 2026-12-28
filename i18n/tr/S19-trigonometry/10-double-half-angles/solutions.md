@@ -83,7 +83,7 @@ Kontrol edin: $\frac{529}{729} + \frac{200}{729} = 1$.
 
 (b) Aynı yolla $\sin^4 x = \frac{3 - 4\cos 2x + \cos 4x}{8}$.
 
-(c) (a) ile (b) arasındaki fark $\frac{8\cos 2x}{8} = \cos 2x$ olur. Bu, @exr:dha-identities alıştırmasının (b) şıkkıyla aynıdır.
+(c) (a) ile (b) arasındaki fark $\frac{8\cos 2x}{8} = \cos 2x$ olur. Bu, @exr:dha-identities alıştırmasının (b) maddesiyle aynıdır.
 :::
 
 ::: solution exr:dha-range
@@ -129,7 +129,7 @@ Kontrol edin: $\frac{529}{729} + \frac{200}{729} = 1$.
 :::
 
 ::: solution exr:dha-cos-product
-$p = \cos 20^\circ \cos 40^\circ \cos 80^\circ$ olsun. O zaman şu eşitlik vardır:
+$p = \cos 20^\circ \cos 40^\circ \cos 80^\circ$ olsun. O zaman şu eşitlik geçerlidir:
 $$ 8p\sin 20^\circ = 4\sin 40^\circ \cos 40^\circ \cos 80^\circ = 2\sin 80^\circ \cos 80^\circ = \sin 160^\circ = \sin 20^\circ . $$
 $\sin 20^\circ \ne 0$ olduğundan $8p = 1$ ve $p = \frac18$.
 :::
@@ -139,7 +139,7 @@ $\sin\left(60^\circ - a\right)\sin\left(60^\circ + a\right)$ çarpımını topla
 :::
 
 ::: solution exr:dha-three-sines
-(a) @eq:afm-addition gereğince şu eşitlik vardır:
+(a) @eq:afm-addition gereğince şu eşitlik geçerlidir:
 $$ \sin\left(60^\circ - a\right)\sin\left(60^\circ + a\right) = \sin^2 60^\circ \cos^2 a - \cos^2 60^\circ \sin^2 a = \frac34\left(1 - \sin^2 a\right) - \frac14 \sin^2 a = \frac34 - \sin^2 a . $$
 $\sin a$ ile çarpın: çarpım $\frac34\sin a - \sin^3 a = \frac14\left(3\sin a - 4\sin^3 a\right) = \frac14\sin 3a$ olur.
 
@@ -189,7 +189,7 @@ $$ \cos 140^\circ + \cos 260^\circ = 2\cos 200^\circ \cos 60^\circ = \cos 200^\c
 ::: solution exr:dha-viete
 (a) $n = 1$ için formül $\sin x = 2\sin\frac{x}{2}\cos\frac{x}{2}$ olur. $n$ için doğruysa $\sin\frac{x}{2^n} = 2\sin\frac{x}{2^{n + 1}}\cos\frac{x}{2^{n + 1}}$ yazın. Bu, $n + 1$ için formülü verir.
 
-(b) $x = \frac{\pi}{2}$ için sol taraf 1 olur ve kosinüsler $\cos\frac{\pi}{4}, \ldots, \cos\frac{\pi}{2^{n + 1}}$ olur. @exr:dha-nested-roots alıştırmasının (b) şıkkına göre bunlar çarpımın çarpanlarıdır. Böylece ilk $n$ çarpanın çarpımı $\frac{1}{2^n \sin\frac{\pi}{2^{n + 1}}}$ olur. @exr:dha-nested-roots alıştırmasının (c) şıkkına göre, $k = n + 1$ için $2^{n + 1}\sin\frac{\pi}{2^{n + 1}}$ sayısı, birim çemberdeki $2^{n + 1}$ kenarlı bir çokgenin çevresinin yarısıdır. Bu sayı $\pi$'ye gittikçe yaklaşır. Bu yüzden $2^n\sin\frac{\pi}{2^{n + 1}}$ sayısı $\frac{\pi}{2}$'ye yaklaşır ve çarpım $\frac{2}{\pi}$'ye yaklaşır.
+(b) $x = \frac{\pi}{2}$ için sol taraf 1 olur ve kosinüsler $\cos\frac{\pi}{4}, \ldots, \cos\frac{\pi}{2^{n + 1}}$ olur. @exr:dha-nested-roots alıştırmasının (b) maddesine göre bunlar çarpımın çarpanlarıdır. Böylece ilk $n$ çarpanın çarpımı $\frac{1}{2^n \sin\frac{\pi}{2^{n + 1}}}$ olur. @exr:dha-nested-roots alıştırmasının (c) maddesine göre, $k = n + 1$ için $2^{n + 1}\sin\frac{\pi}{2^{n + 1}}$ sayısı, birim çemberdeki $2^{n + 1}$ kenarlı bir çokgenin çevresinin yarısıdır. Bu sayı $\pi$'ye gittikçe yaklaşır. Bu yüzden $2^n\sin\frac{\pi}{2^{n + 1}}$ sayısı $\frac{\pi}{2}$'ye yaklaşır ve çarpım $\frac{2}{\pi}$'ye yaklaşır.
 
 (c) Çarpanlar yaklaşık $0.70711$, $0.92388$, $0.98079$ ve $0.99518$'dir ve çarpımları yaklaşık $0.6376$ eder. Karşılaştırın: $\frac{2}{\pi} \approx 0.6366$.
 :::

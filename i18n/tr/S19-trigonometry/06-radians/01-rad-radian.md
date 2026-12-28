@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir çemberin merkezindeki açı, çemberden bir yay keser. Daha büyük bir açı daha uzun bir yay keser, aynı açı daha büyük bir çemberde de daha uzun bir yay keser. Bu kısımda kesin kuralı buluyoruz ve açıları yaylarla ölçmek için kullanıyoruz.
+Bir çemberin merkezindeki açı, çemberden bir yay keser. Daha büyük bir açı daha uzun bir yay keser, aynı açı daha büyük bir çemberde de daha uzun bir yay keser. Bu kısımda bunun kuralını buluyoruz ve açıları yaylarla ölçmek için kullanıyoruz.
 
 ## Yaylar ve açılar
 
@@ -62,10 +62,10 @@ $\pi$'yi bir yarım dönüş olarak düşünmek işe yarar. O zaman $\frac{\pi}{
 
 Bundan sonra radyan ölçüsünü birimsiz yazacağız. $\frac{\pi}{2}$ açısı, $\frac{\pi}{2}$ radyanlık açıdır ve $\sin 2$, 2 radyanlık açının sinüsüdür. Derece cinsinden bir açı her zaman $^\circ$ işaretini taşır. Yani $\sin 30^\circ = \frac12$ olur, ama $\sin 30$, 30 radyanlık açının sinüsüdür ve yaklaşık $-0.988$'dir.
 
-İki açı, tam dönüşlerin bir tam sayı katı kadar farklıysa esas ölçüleri eşit açılardır. Radyanda bu, $2\pi$'nin bir katıdır. Örneğin $\frac{13\pi}{6} = \frac{\pi}{6} + 2\pi$ olduğundan $\frac{13\pi}{6}$ ve $\frac{\pi}{6}$ esas ölçüleri eşit açılardır.
+İki açı, tam dönüşlerin bir tam sayı katı kadar farklıysa esas ölçüleri eşit açılardır. Radyanda bu, $2\pi$'nin bir katıdır. Örneğin $\frac{13\pi}{6} = \frac{\pi}{6} + 2\pi$ olduğundan $\frac{13\pi}{6}$ açısının esas ölçüsü $\frac{\pi}{6}$'dır.
 
 ::: example ex:rad-coterminal (10 açısı)
-10 açısının bitiş kenarı nerededir? $\frac{10}{2\pi} \approx 1.59$ olduğundan açı bir tam dönüş ve ek olarak $10 - 2\pi \approx 3.717$ kadardır. Bu, $\pi \approx 3.142$'den büyük ve $\frac{3\pi}{2} \approx 4.712$'den küçüktür. Bu yüzden bitiş kenarı üçüncü bölgededir. Derece cinsinden $10 \approx 572.96^\circ$ olur ve bu açı yaklaşık $212.96^\circ$ ile esas ölçüleri eşittir.
+10 açısının bitiş kenarı nerededir? $\frac{10}{2\pi} \approx 1.59$ olduğundan açı bir tam dönüş ve ek olarak $10 - 2\pi \approx 3.717$ kadardır. Bu, $\pi \approx 3.142$'den büyük ve $\frac{3\pi}{2} \approx 4.712$'den küçüktür. Bu yüzden bitiş kenarı üçüncü bölgededir. Derece cinsinden 10 radyan yaklaşık $572.96^\circ$ olur ve bu açının esas ölçüsü yaklaşık $212.96^\circ$'dir.
 :::
 
 ::: pitfall pit:rad-mode (Hesap makinesinin kipi)

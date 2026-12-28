@@ -16,7 +16,7 @@ François Viète 1593'te @exr:dha-viete içindeki çarpımı yayımladı. Bu, $\
 
 Bir çarpan farkıyla $m^2 - n^2$, $2mn$, $m^2 + n^2$ üçlüsüne denk olan Pisagor üçlüleri kuralı, *Elemanlar*'ın X. Kitabındadır [@joyce1996x29]. Diofantos, büyük olasılıkla üçüncü yüzyılda, bir kareyi iki kareye bölerken bir yerine koyma kullandı. Bu yerine koymayı bugün bilinen bir noktadan geçen bir doğru olarak okuyoruz, @fig:dha-rational içindeki gibi [@bashmakova1997].
 
-@ex:dha-cubic örneğinin uzun bir tarihi vardır. Pierre Wantzel 1837'de $8x^3 - 6x - 1 = 0$ denkleminin köklerinin cetvel ve pergelle çizilemeyeceğini ispatladı. Bu yüzden $60^\circ$ açı cetvel ve pergelle üç eşit parçaya bölünemez ve açıyı üç eşit parçaya bölme sorunu denen eski problemin çözümü yoktur [@wantzel1837; @oconnor1997wa]. S16, cetvel ve pergelle çizilebilen uzunlukları anlatır (@thm:cns-field).
+@ex:dha-cubic örneğinin uzun bir tarihi vardır. Pierre Wantzel 1837'de $8x^3 - 6x - 1 = 0$ denkleminin köklerinin cetvel ve pergelle çizilemeyeceğini ispatladı. Bu yüzden $60^\circ$'lik açı cetvel ve pergelle üç eş parçaya bölünemez ve açıyı üç eş parçaya bölme sorunu denen eski problemin çözümü yoktur [@wantzel1837; @oconnor1997wa]. S16, cetvel ve pergelle çizilebilen uzunlukları anlatır (@thm:cns-field).
 
 ## Buradan nereye
 

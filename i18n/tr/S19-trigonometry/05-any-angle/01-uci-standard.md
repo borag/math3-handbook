@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir saatin yelkovanı bir saatte $360^\circ$, iki saatte $720^\circ$ döner. Çeyrek tur geri çevirdiğiniz bir vida ters yönde $90^\circ$ ilerler. Bu örneklerde açı, yönü olan bir dönme miktarıdır. Bir üçgenin açısı hiçbir zaman $180^\circ$'den büyük olmaz ama dönme miktarı herhangi bir derece olabilir. Bu kısımda böyle açıları koordinat düzlemine yerleştiririz.
+Bir saatin yelkovanı bir saatte $360^\circ$, iki saatte $720^\circ$ döner. Çeyrek tur geri çevirdiğiniz bir vida ters yönde $90^\circ$ döner. Bu örneklerde açı, yönü olan bir dönme miktarıdır. Bir üçgenin açısı hiçbir zaman $180^\circ$'den büyük olmaz ama dönme miktarının bir sınırı yoktur. Bu kısımda böyle açıları koordinat düzlemine yerleştiririz.
 
 ## Standart konum
 
 Her açıyı sabit bir ışından ölçeriz: pozitif $x$ ekseninden. Orijinden çıkıp orijin etrafında dönen bir ışın, bu ışının üzerinde başlar ve başka bir ışının üzerinde durur.
 
 ::: definition def:uci-standard (Standart konumdaki açı)
-Köşesi orijin $O$ olan ve pozitif $x$ ekseninden başlayan açı **standart konum**dadır. Pozitif $x$ ekseni açının başlangıç kenarıdır. Dönmenin durduğu ışın bitiş kenarıdır. Pozitif açı saat yönünün tersine, negatif açı saat yönüne döner.
+Köşesi orijin $O$ olan ve pozitif $x$ ekseninden başlayan açı **standart konum**dadır. Pozitif $x$ ekseni açının başlangıç kenarıdır. Dönmenin durduğu ışın bitiş kenarıdır. Pozitif açı saat yönünün tersine, negatif açı saat yönüne döner. Yönü böyle belirtilmiş açıya yönlü açı denir.
 :::
 
 İşaret kuralı S12'deki kuraldır: pozitif bir açıyla dönme saat yönünün tersinedir (@def:mov-turn). @fig:uci-standard standart konumda üç açı gösteriyor. $120^\circ$ açısı saat yönünün tersine döner, pozitif $y$ eksenini geçer ve ikinci bölgede durur. $-45^\circ$ açısı saat yönüne döner ve dördüncü bölgede durur. $405^\circ$ açısı bir tam dönüş yapar, sonra $45^\circ$ daha döner.
@@ -26,7 +26,7 @@ Standart konumdaki bir açının bitiş kenarı bir bölgedeyse açı o bölgede
 
 ## Bitiş kenarı aynı olan açılar
 
-$45^\circ$ ve $405^\circ$ açıları aynı ışının üzerinde durur. $-45^\circ$ ve $315^\circ$ açıları da öyledir: $45^\circ$ saat yönünde dönmek, $315^\circ$ saat yönünün tersine dönmekle aynı yerde biter, çünkü $45 + 315 = 360$.
+$45^\circ$ ve $405^\circ$ açıları aynı ışının üzerinde durur. $-45^\circ$ ve $315^\circ$ açıları da öyledir: $45^\circ$ saat yönünde dönmek, $315^\circ$ saat yönünün tersine dönmekle aynı yerde biter, çünkü $45 + 315 = 360$. Bitiş kenarı aynı olan açılardan yalnızca biri $0^\circ \le \theta < 360^\circ$ koşulunu sağlar. Bu $\theta$ değerine açının esas ölçüsü denir: $405^\circ$ açısının esas ölçüsü $45^\circ$, $-45^\circ$ açısının esas ölçüsü $315^\circ$'dir.
 
 ::: definition def:uci-coterminal (Esas ölçüleri eşit açılar)
 Standart konumdaki iki açının bitiş kenarı aynıysa bu açılar **esas ölçüleri eşit açılar**dır.
@@ -39,10 +39,10 @@ $\alpha$ ve $\beta$ açılarının esas ölçüleri, ancak ve ancak bir $k$ tam 
 ::: proof
 $360^\circ$ ya da $-360^\circ$ ile bir tam dönüş her ışını kendisine geri getirir. Bu yüzden $\beta = \alpha + k \cdot 360^\circ$ ise $\beta$ açısı, $\alpha$ açısının ardından $|k|$ tam dönüştür ve aynı ışının üzerinde durur.
 
-Tersine, $\alpha$ ve $\beta$ esas ölçüleri eşit olsun ve $\gamma = \beta - \alpha$ diyelim. $\alpha$ kadar dönmenin ardından $\gamma$ kadar dönmek, $\beta$ kadar dönmektir. Demek ki $\gamma$ kadar dönme, $\alpha$ açısının bitiş kenarını kendisine götürür. $\gamma$'yı 360'a kalanlı bölelim: bir $k$ tam sayısı ve $0 \le \rho < 360^\circ$ için $\gamma = k \cdot 360^\circ + \rho$. Tam dönüşler ışını oynatmaz, bu yüzden $\rho$ kadar dönme de ışını kendisine götürür. $0^\circ$ ile $360^\circ$ arasında olan (bu iki değere eşit olmayan) bir açıyla dönmek, orijinden çıkan her ışını başka bir ışına götürür. Öyleyse $\rho = 0$ ve $\beta = \alpha + k \cdot 360^\circ$.
+Tersine, $\alpha$ ve $\beta$ açılarının esas ölçüleri eşit olsun ve $\gamma = \beta - \alpha$ diyelim. $\alpha$ kadar dönmenin ardından $\gamma$ kadar dönmek, $\beta$ kadar dönmektir. Demek ki $\gamma$ kadar dönme, $\alpha$ açısının bitiş kenarını kendisine götürür. $\gamma$'yı 360'a kalanlı bölelim: bir $k$ tam sayısı ve $0 \le \rho < 360^\circ$ için $\gamma = k \cdot 360^\circ + \rho$. Tam dönüşler ışını oynatmaz, bu yüzden $\rho$ kadar dönme de ışını kendisine götürür. $0^\circ$ ile $360^\circ$ arasında olan (bu iki değere eşit olmayan) bir açıyla dönmek, orijinden çıkan her ışını başka bir ışına götürür. Öyleyse $\rho = 0$ ve $\beta = \alpha + k \cdot 360^\circ$.
 :::
 
-Her açı için $0^\circ \le \theta < 360^\circ$ aralığında, esas ölçüsü ona eşit olan tek bir açı vardır. Bu açıyı bulmak için sonuç bu aralığa girene kadar $360^\circ$ ekleyin ya da çıkarın.
+Demek ki her açı için, bitiş kenarı aynı olan ve $0^\circ \le \theta < 360^\circ$ koşulunu sağlayan tek bir $\theta$ açısı, yani tek bir esas ölçü vardır. Esas ölçüyü bulmak için sonuç bu aralığa girene kadar $360^\circ$ ekleyin ya da çıkarın.
 
 ::: example ex:uci-coterminal (Esas ölçüleri eşit açıları bulmak)
 (a) $1000^\circ = 2 \cdot 360^\circ + 280^\circ$ olduğundan $1000^\circ$ ile $280^\circ$ açılarının esas ölçüleri eşittir ve dördüncü bölgededir.
@@ -53,7 +53,7 @@ Her açı için $0^\circ \le \theta < 360^\circ$ aralığında, esas ölçüsü 
 :::
 
 ::: pitfall pit:uci-negative-quadrant (Negatif açıyı yanlış bölgeye koymak)
-$-120^\circ$ açısı ikinci bölgede değildir. Pozitif $x$ ekseninden saat yönüne döner, negatif $y$ eksenini geçer ve üçüncü bölgede durur. $0^\circ$ ile $360^\circ$ arasındaki, esas ölçüsü ona eşit olan açı $-120^\circ + 360^\circ = 240^\circ$ olur. Bu da bunu doğrular. Bölgeyi söylemeden önce dönmeyi çizin.
+$-120^\circ$ açısı ikinci bölgede değildir. Pozitif $x$ ekseninden saat yönüne döner, negatif $y$ eksenini geçer ve üçüncü bölgede durur. $-120^\circ$ açısının esas ölçüsü $-120^\circ + 360^\circ = 240^\circ$'dir. Bu da bunu doğrular. Bölgeyi söylemeden önce dönmeyi çizin.
 :::
 
 ## Dönmek ve saymak
@@ -66,6 +66,6 @@ Saat tam 3'te saatin yelkovanı 12'yi gösterir. Saatin merkezini orijine, 3'ü 
 
 ::: check chk:uci-standard
 1. Her açı hangi bölgededir: $200^\circ$, $-30^\circ$, $480^\circ$, $-400^\circ$?
-2. $-1000^\circ$ ile esas ölçüsü eşit olan, $0^\circ$ ile $360^\circ$ arasındaki açıyı bulun.
+2. $-1000^\circ$ açısının esas ölçüsünü bulun.
 3. $-75^\circ$ ve $645^\circ$ açılarının esas ölçüleri eşit midir? Nedenini açıklayın.
 :::

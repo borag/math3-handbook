@@ -29,7 +29,7 @@ Kosinüs teoremine göre $a^2 = 64 + 25 - 80 \cos 110^\circ \approx 89 + 27.36 =
 
 ## İki kenar ve birinin karşısındaki açı
 
-KKA diye bir eşlik kuralı yoktur ve nedeni @fig:law-ssa içinde görülür. $A$ açısı ile $b = CA$ ve $a = CB$ kenarları verilsin. $A$ açısını çizin ve bir kenarı üzerinde $A$'dan $b$ uzaklıkta $C$ noktasını işaretleyin. $B$ noktası açının öbür kenarı üzerindedir ve $C$'ye $a$ uzaklıktadır. Yani $B$, merkezi $C$ ve yarıçapı $a$ olan çember üzerindedir. Bu çember açının kenarını iki noktada, tek bir noktada ya da hiç kesmeyebilir.
+KKA diye bir eşlik kuralı yoktur ve nedeni @fig:law-ssa içinde görülür. $A$ açısı ile $b = CA$ ve $a = CB$ kenarları verilsin. $A$ açısını çizin ve bir kenarı üzerinde $A$'dan $b$ uzaklıkta $C$ noktasını işaretleyin. $B$ noktası açının öbür kenarı üzerindedir ve $C$'ye $a$ uzaklıktadır. Yani $B$, merkezi $C$ ve yarıçapı $a$ olan çember üzerindedir. Bu çember açının kenarını iki noktada ya da tek bir noktada kesebilir, ya da hiç kesmeyebilir.
 
 ::: figure fig:law-ssa {fig=s19-law-ssa width=0.9}
 $A = 30^\circ$ açısı, $b = CA = 10$ ve $a = 6$. $C$'den inen yükseklik 5'tir. Merkezi $C$, yarıçapı 6 olan çember açının öbür kenarını $B_1$ ve $B_2$ noktalarında keser, yani bu elemanlara sahip iki üçgen vardır.
@@ -47,7 +47,7 @@ Açının ilk kenarı, $A$ orijinde olmak üzere, $A$'dan pozitif $x$ ekseni boy
 
 $a < h$ ise denklemin çözümü yoktur. $a = h$ ise tek çözümü $x = p$ vardır ve $B$'deki açı diktir. $a > h$ ise $k = \sqrt{a^2 - h^2}$ olmak üzere $x = p \pm k$ biçiminde iki çözümü vardır. Büyük olan, $p + k > 0$ olduğunda pozitiftir, küçük olan ise $p - k > 0$ olduğunda pozitiftir.
 
-$A$ dar olsun; o zaman $p > 0$ olur. Ayrıca $a > h$ olsun. O zaman $p + k > 0$ olur, yani en az bir üçgen vardır. Ayrıca $p - k > 0$, $k < p$ demektir, yani $a^2 - h^2 < p^2$, ya da $a^2 < p^2 + h^2 = b^2$. Demek ki ikinci çözüm, tam olarak $a < b$ olduğunda ikinci bir üçgen verir.
+$A$ dar olsun; o zaman $p > 0$ olur. Ayrıca $a > h$ olsun. O zaman $p + k > 0$ olur, yani en az bir üçgen vardır. Ayrıca $p - k > 0$, $k < p$ demektir, yani $a^2 - h^2 < p^2$, ya da $a^2 < p^2 + h^2 = b^2$. Demek ki ikinci çözüm, ancak ve ancak $a < b$ ise ikinci bir üçgen verir.
 
 $A$ dik ya da geniş olsun, yani $p \le 0$ olsun. O zaman $p - k < 0$ olur ve $p + k > 0$, $k > -p \ge 0$ demektir, yani $a^2 - h^2 > p^2$, ya da $a > b$.
 :::
@@ -69,7 +69,7 @@ Burada $a \ge b$ olduğundan bir üçgen vardır. Sinüs teoremi $\sin B = \frac
 :::
 
 ::: pitfall pit:law-ssa-calculator (Hesap makinesi tek bir açı gösterir)
-KKA durumunda hesap makinesi yalnızca dar $B$ açısını verir. Geniş $180^\circ - B$ açısını da her zaman deneyin: $A + (180^\circ - B) < 180^\circ$ olduğunda, yani $B > A$ olduğunda ikinci bir üçgen verir. $\sin B > 1$ ise hiç üçgen yoktur.
+KKA durumunda hesap makinesi yalnızca dar $B$ açısını verir. Geniş $180^\circ - B$ açısını da her zaman deneyin: $A + (180^\circ - B) < 180^\circ$ ise, yani dar $B$ açısı $A$'dan büyükse ikinci bir üçgen verir. $\sin B = 1$ ise iki açı da $90^\circ$'dir ve tek üçgen vardır. $\sin B > 1$ ise hiç üçgen yoktur.
 :::
 
 ::: check chk:law-solving

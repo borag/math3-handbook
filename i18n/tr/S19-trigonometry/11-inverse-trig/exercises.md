@@ -19,7 +19,7 @@ Tam değerleri bulun.
 :::
 
 ::: exercise exr:atr-domain {level=1}
-Bu sayılardan hangileri vardır? Nedenini söyleyin.
+Bu ifadelerden hangileri tanımlıdır? Nedenini söyleyin.
 
 (a) $\arcsin 1.2$ (b) $\arccos\sqrt2$ (c) $\arcsin\frac{\pi}{4}$ (d) $\arctan 1000$
 :::
@@ -65,7 +65,7 @@ Grafikleri çizin ve her fonksiyonun tanım kümesini ve görüntü kümesini ya
 
 (a) $y = \arcsin\frac{x}{2}$ (b) $y = \arccos x - \frac{\pi}{2}$ (c) $y = 2\arctan x$
 
-\(b) şıkkında grafiği arksinüsün grafiğiyle karşılaştırın. Sonucu @thm:atr-complement ile açıklayın.
+\(b) maddesinde grafiği arksinüsün grafiğiyle karşılaştırın. Sonucu @thm:atr-complement ile açıklayın.
 :::
 
 ::: exercise exr:atr-solve {level=2}
@@ -95,7 +95,7 @@ Bölüm 9'daki @exr:afm-three-squares alıştırması, yan yana üç kareyle $\a
 
 (a) Bunu @thm:atr-arctan-sum ile yeniden ispatlayın.
 
-(b) $\arctan 1 + \arctan 2 + \arctan 3 = \pi$ olduğunu gösterin. (a) şıkkını ve @eq:atr-reciprocal bağıntısını kullanın.
+(b) $\arctan 1 + \arctan 2 + \arctan 3 = \pi$ olduğunu gösterin. (a) maddesini ve @eq:atr-reciprocal bağıntısını kullanın.
 :::
 
 ::: exercise exr:atr-half-seventh {level=3}
@@ -117,7 +117,7 @@ $x > 0$ ve $y > 0$ olsun.
 
 (b) $xy > 1$ ise $\arctan x + \arctan y = \pi + \arctan\frac{x + y}{1 - xy}$ olduğunu gösterin.
 
-(c) (b) şıkkını kullanarak $\arctan 2 + \arctan 3$ değerini bulun.
+(c) (b) maddesini kullanarak $\arctan 2 + \arctan 3$ değerini bulun.
 :::
 
 ::: exercise exr:atr-telescoping {level=4}

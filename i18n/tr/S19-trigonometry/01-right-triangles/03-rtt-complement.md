@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kısım 2'deki tabloya yeniden bakın. Kosinüs satırı, sinüs satırının sağdan sola okunmuş hâlidir: $\cos 20^\circ = \sin 70^\circ$ ve $\cos 40^\circ = \sin 50^\circ$. Ayrıca sinüs soldan sağa doğru büyür, kosinüs ise azalır. Bu kısımda bu iki olguyu da ispatlıyoruz. İkincisi bize bir dar açının sinüsüyle belirlendiğini söyler. Kısım 4'te açıları bulmak için buna ihtiyacımız var.
+Kısım 2'deki tabloya yeniden bakın. Kosinüs satırı, sinüs satırının sağdan sola okunmuş hâlidir: $\cos 20^\circ = \sin 70^\circ$ ve $\cos 40^\circ = \sin 50^\circ$. Ayrıca sinüs soldan sağa doğru artar, kosinüs ise azalır. Bu kısımda bu iki özelliği de ispatlıyoruz. İkincisi bize bir dar açının sinüsüyle belirlendiğini söyler. Kısım 4'te açıları bulmak için buna ihtiyacımız var.
 
 ## Tümler açılar
 
 Bir dik üçgenin iki dar açısının toplamı $90^\circ$'dir, çünkü üç açının toplamı $180^\circ$'dir (@thm:pll-angle-sum). Yani bu iki açı [[complementary-angles|tümler açılardır]].
 
 ::: proposition prop:rtt-complement (Tümler açıların oranları)
-Her dar $A$ açısı için şu eşitlikler vardır:
+Her dar $A$ açısı için şu eşitlikler geçerlidir:
 $$ \sin(90^\circ - A) = \cos A, \qquad \cos(90^\circ - A) = \sin A, \qquad \tan(90^\circ - A) = \frac{1}{\tan A} . $$
 :::
 
@@ -23,7 +23,7 @@ $$ \sin B = \frac{b}{c} = \cos A, \qquad \cos B = \frac{a}{c} = \sin A, \qquad \
 $B$ açısının karşı kenarı, $A$ açısının komşu kenarıdır ve ispat bundan ibarettir.
 :::
 
-“Kosinüs” adı bu olgudan gelir: $A$ açısının kosinüsü, $A$'nın tümlerinin sinüsüdür. Bölümün sonundaki notlar tarihçeyi verir.
+“Kosinüs” adı bu özellikten gelir: $A$ açısının kosinüsü, $A$'nın tümlerinin sinüsüdür. Bölümün sonundaki notlar tarihçeyi verir.
 
 ::: example ex:rtt-forty-five ($45^\circ$'nin sinüsü)
 $45^\circ$'nin tümleri $45^\circ$'dir, bu yüzden @prop:rtt-complement bize $\sin 45^\circ = \cos 45^\circ$ verir. $s = \sin 45^\circ$ deyin. @prop:rtt-basic gereğince $s^2 + s^2 = 1$ olur, yani $s^2 = \frac12$. $s > 0$ olduğundan şunlar bulunur:
@@ -31,10 +31,10 @@ $$ \sin 45^\circ = \cos 45^\circ = \frac{1}{\sqrt 2} = \frac{\sqrt 2}{2} \approx
 Hesap makinesi ve çizim olmadan bir tam değer bulduk. Bölüm 2 bu türden daha fazla değer bulur.
 :::
 
-## Oranlar açıyla birlikte büyür ya da azalır
+## Oranlar açıyla birlikte artar ya da azalır
 
 ::: proposition prop:rtt-increasing (Büyük açı, büyük sinüs)
-$A$ ve $B$, $A < B$ olan dar açılar olsun. O zaman şu eşitsizlikler vardır:
+$A$ ve $B$, $A < B$ olan dar açılar olsun. O zaman şu eşitsizlikler geçerlidir:
 $$ \tan A < \tan B, \qquad \sin A < \sin B, \qquad \cos A > \cos B . $$
 :::
 
@@ -49,7 +49,7 @@ ve aynısı $B$ için de geçerlidir. Şimdi $0 < \tan A < \tan B$ olduğundan $
 :::
 
 ::: figure fig:rtt-growth {fig=s19-rtt-growth width=1}
-(a) $A < B$ açılarındaki ışınlar $\ell$ doğrusunu $P$ ve $Q$ noktalarında keser ve $XP = \tan A < XQ = \tan B$ olur. (b) Açı $0^\circ$'den $90^\circ$'ye giderken sinüs (sürekli çizgi) büyür, kosinüs (kesikli çizgi) azalır. İki eğri $45^\circ$'de, $\frac{\sqrt2}{2} \approx 0.71$ yüksekliğinde kesişir.
+(a) $A < B$ açılarındaki ışınlar $\ell$ doğrusunu $P$ ve $Q$ noktalarında keser ve $XP = \tan A < XQ = \tan B$ olur. (b) Açı $0^\circ$'den $90^\circ$'ye giderken sinüs (düz çizgi) artar, kosinüs (kesikli çizgi) azalır. İki eğri $45^\circ$'de, $\frac{\sqrt2}{2} \approx 0.71$ yüksekliğinde kesişir.
 :::
 
 ::: corollary cor:rtt-one-angle (Tek bir oran açıyı belirler)
@@ -63,7 +63,7 @@ $\sin A = \sin B$ olsun. $A < B$ ise @prop:rtt-increasing gereğince $\sin A < \
 Yani $0 < s < 1$ olan bir $s$ sayısı için sinüsü $s$ olan en çok bir dar açı vardır. En az bir tane de vardır: hipotenüsü 1 ve bir dik kenarı $s$ olan bir dik üçgen çizin ve bu dik kenarın karşısındaki açıya bakın. Kısım 4'te gösterildiği gibi, bu açıyı bizim için hesap makinesi bulur.
 
 ::: pitfall pit:rtt-not-proportional (Sinüs açıyla orantılı değildir)
-Sinüs açıyla birlikte büyür ama sabit bir hızla büyümez. Açıyı iki katına çıkarmak sinüsü iki katına çıkarmaz: $\sin 30^\circ = 0.5$ ama $\sin 60^\circ \approx 0.866$, yani 1 değil. @fig:rtt-growth (b) içinde sinüs eğrisi bükülür ve orijinden geçen bir doğru değildir.
+Sinüs açıyla birlikte artar ama sabit bir hızla artmaz. Açıyı iki katına çıkarmak sinüsü iki katına çıkarmaz: $\sin 30^\circ = 0.5$ ama $\sin 60^\circ \approx 0.866$, yani 1 değil. @fig:rtt-growth (b) içinde sinüs eğrisi bükülür ve orijinden geçen bir doğru değildir.
 :::
 
 ::: example ex:rtt-compare (Hesap makinesi olmadan karşılaştırma)

@@ -96,9 +96,9 @@ $\tan(a + b) = \frac{\frac12 + \frac13}{1 - \frac16} = 1$. $0^\circ < a + b < 18
 :::
 
 ::: solution exr:afm-triangle
-(a) $C = 180^\circ - (A + B)$ olur, bu yüzden @exr:afm-reduce (a) şıkkına göre $\sin C = \sin(A + B) = \sin A \cos B + \cos A \sin B$.
+(a) $C = 180^\circ - (A + B)$ olur, bu yüzden @exr:afm-reduce (a) maddesine göre $\sin C = \sin(A + B) = \sin A \cos B + \cos A \sin B$.
 
-(b) $C = 75^\circ$ olur. (a) şıkkına göre $\sin C = \frac{\sqrt2}{2} \cdot \frac12 + \frac{\sqrt2}{2} \cdot \frac{\sqrt3}{2} = \frac{\sqrt2 + \sqrt6}{4}$. Aynı şekilde $\cos C = -\cos(A + B) = -\frac{\sqrt2}{4} + \frac{\sqrt6}{4} = \frac{\sqrt6 - \sqrt2}{4}$.
+(b) $C = 75^\circ$ olur. (a) maddesine göre $\sin C = \frac{\sqrt2}{2} \cdot \frac12 + \frac{\sqrt2}{2} \cdot \frac{\sqrt3}{2} = \frac{\sqrt2 + \sqrt6}{4}$. Aynı şekilde $\cos C = -\cos(A + B) = -\frac{\sqrt2}{4} + \frac{\sqrt6}{4} = \frac{\sqrt6 - \sqrt2}{4}$.
 :::
 
 ::: solution exr:afm-cos-picture
@@ -124,9 +124,9 @@ $c = \pi - (a + b)$ yazın, bu durumda $\tan c = -\tan(a + b)$ olur.
 :::
 
 ::: solution exr:afm-tan-triangle
-$c \ne \frac{\pi}{2}$ olduğundan $\cos(a + b) = -\cos c \ne 0$, bu yüzden $\tan(a + b)$ vardır ve $\tan c = \tan(\pi - (a + b)) = -\tan(a + b)$. @thm:afm-tangent gereğince şu eşitlik vardır:
+$c \ne \frac{\pi}{2}$ olduğundan $\cos(a + b) = -\cos c \ne 0$, bu yüzden $\tan(a + b)$ tanımlıdır ve $\tan c = \tan(\pi - (a + b)) = -\tan(a + b)$. @thm:afm-tangent gereğince şu eşitlik geçerlidir:
 $$ \tan c = -\frac{\tan a + \tan b}{1 - \tan a \tan b} , $$
-Bu eşitlikte payda 0 değildir. Paydayla çarpın: $\tan c - \tan a \tan b \tan c = -\tan a - \tan b$. Kural budur. Eşkenar üçgen için iki taraf da $3\sqrt3$'tür.
+bu eşitlikte payda 0 değildir. Paydayla çarpın: $\tan c - \tan a \tan b \tan c = -\tan a - \tan b$. Kural budur. Eşkenar üçgen için iki taraf da $3\sqrt3$'tür.
 :::
 
 ::: hint exr:afm-three-squares
@@ -156,7 +156,7 @@ Dönme $r$ uzaklığını korur ve $\theta$ açısına $\varphi$ ekler.
 ::: solution exr:afm-three-phase
 Sol taraf şudur:
 $$ \sin x\left(1 + \cos\tfrac{2\pi}{3} + \cos\tfrac{4\pi}{3}\right) + \cos x\left(\sin\tfrac{2\pi}{3} + \sin\tfrac{4\pi}{3}\right) . $$
-Burada $\cos\frac{2\pi}{3} = \cos\frac{4\pi}{3} = -\frac12$, $\sin\frac{2\pi}{3} = \frac{\sqrt3}{2}$ ve $\sin\frac{4\pi}{3} = -\frac{\sqrt3}{2}$'dir. İki parantez de 0'dır.
+Burada $\cos\frac{2\pi}{3} = \cos\frac{4\pi}{3} = -\frac12$, $\sin\frac{2\pi}{3} = \frac{\sqrt3}{2}$ ve $\sin\frac{4\pi}{3} = -\frac{\sqrt3}{2}$'tür. İki parantez de 0'dır.
 :::
 
 ::: hint exr:afm-regiomontanus

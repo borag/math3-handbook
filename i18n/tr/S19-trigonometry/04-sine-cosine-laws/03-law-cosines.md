@@ -11,13 +11,13 @@ Sinüs teoremi bir açıya ve onun karşısındaki kenara ihtiyaç duyar. @fig:l
 ## Düzeltmeli Pisagor bağıntısı
 
 ::: theorem thm:law-cosines (Kosinüs teoremi)
-Her $ABC$ üçgeninde şu eşitlik vardır:
+Her $ABC$ üçgeninde şu eşitlik geçerlidir:
 $$ c^2 = a^2 + b^2 - 2ab \cos C . $$ {#eq:law-cosines}
 Aynı biçimde $a^2 = b^2 + c^2 - 2bc \cos A$ ve $b^2 = c^2 + a^2 - 2ca \cos B$ olur.
 :::
 
 ::: proof
-Üçgeni bir koordinat düzlemine yerleştirin: $C$ orijinde, $B = (a, 0)$ pozitif $x$ ekseni üzerinde ve $A$ noktası $x$ ekseninin üstünde olsun (@fig:law-cosines). $C$ açısının köşesi orijindedir, bir kenarı pozitif $x$ ekseni üzerindedir ve ikinci kenarı üzerinde, $b$ uzaklığında $A$ noktası vardır. Bu yüzden @def:law-obtuse gereği, $A = (x, y)$ için $\cos C = \frac{x}{b}$ ve $\sin C = \frac{y}{b}$ olur. Yani $A = (b \cos C, b \sin C)$. Bu, $C$ açısı dar, dik ya da geniş olsun, geçerlidir. Uzaklık formülüne (@cor:pyt-distance) göre şu eşitlik vardır:
+Üçgeni bir koordinat düzlemine yerleştirin: $C$ orijinde, $B = (a, 0)$ pozitif $x$ ekseni üzerinde ve $A$ noktası $x$ ekseninin yukarısında olsun (@fig:law-cosines). $C$ açısının köşesi orijindedir, bir kenarı pozitif $x$ ekseni üzerindedir ve ikinci kenarı üzerinde, $b$ uzaklığında $A$ noktası vardır. Bu yüzden @def:law-obtuse gereği, $A = (x, y)$ için $\cos C = \frac{x}{b}$ ve $\sin C = \frac{y}{b}$ olur. Yani $A = (b \cos C, b \sin C)$. Bu, $C$ açısı dar, dik ya da geniş olsun, geçerlidir. Uzaklık formülüne (@cor:pyt-distance) göre şu eşitlik geçerlidir:
 $$ c^2 = (b \cos C - a)^2 + (b \sin C)^2 = b^2 \cos^2 C - 2ab \cos C + a^2 + b^2 \sin^2 C . $$
 $\cos^2 C + \sin^2 C = 1$ olduğundan bu, $a^2 + b^2 - 2ab \cos C$ eder.
 :::
@@ -26,7 +26,7 @@ $\cos^2 C + \sin^2 C = 1$ olduğundan bu, $a^2 + b^2 - 2ab \cos C$ eder.
 $C$ köşesi orijinde ve $B = (a, 0)$. $A$ köşesi $(b \cos C, b \sin C)$ noktasıdır. (a) $C$ dar açı olduğunda birinci koordinatı pozitiftir. (b) $C$ geniş açı olduğunda negatiftir.
 :::
 
-**Kosinüs teoremi** Pisagor bağıntısını içerir. $C = 90^\circ$ ise $\cos C = 0$ olur ve $c^2 = a^2 + b^2$ elde edilir. Diğer açılarda $-2ab \cos C$ terimi, $a^2 + b^2$ toplamını düzeltir. $C$ dar açıysa $\cos C > 0$ olur ve $c^2$, $a^2 + b^2$'den küçüktür. $C$ geniş açıysa $\cos C < 0$ olur ve $c^2$, $a^2 + b^2$'den büyüktür. Bu, S16'daki dar, dik ve geniş açılı üçgenler testidir (@thm:pyt-acute-obtuse), şimdi tam bir miktarla.
+**Kosinüs teoremi** Pisagor bağıntısını içerir. $C = 90^\circ$ ise $\cos C = 0$ olur ve $c^2 = a^2 + b^2$ elde edilir. Diğer açılarda $-2ab \cos C$ terimi, $a^2 + b^2$ toplamını düzeltir. $C$ dar açıysa $\cos C > 0$ olur ve $c^2$, $a^2 + b^2$'den küçüktür. $C$ geniş açıysa $\cos C < 0$ olur ve $c^2$, $a^2 + b^2$'den büyüktür. Bu, S16'daki dar, dik ve geniş açılı üçgenlerin kenar koşuludur (@thm:pyt-acute-obtuse); artık farkın ne kadar olduğunu da biliyoruz.
 
 ::: example ex:law-lake (Gölün karşısına)
 @fig:law-opening içinde $a = CB = 320$ m, $b = CA = 250$ m ve $C = 72^\circ$ olsun. O zaman şunu buluruz:
@@ -39,11 +39,11 @@ yani gölün karşısındaki uzaklık $c \approx 339.8$ m olur.
 @eq:law-cosines denklemini $\cos C$ için çözün:
 
 ::: corollary cor:law-cos-angle (Kenarlardan açılar)
-Her $ABC$ üçgeninde şu eşitlikler vardır:
+Her $ABC$ üçgeninde şu eşitlikler geçerlidir:
 $$ \cos C = \frac{a^2 + b^2 - c^2}{2ab}, \qquad \cos A = \frac{b^2 + c^2 - a^2}{2bc}, \qquad \cos B = \frac{c^2 + a^2 - b^2}{2ca} . $$
 :::
 
-@prop:law-cosine-fixes gereği kosinüs açıyı belirler. Yani üç kenar üç açıyı belirler. S16'daki KKK eşlik kuralı bunu vaat etmişti (@thm:cgr-sss). Artık açıları hesaplayabiliriz.
+@prop:law-cosine-fixes gereği kosinüs açıyı belirler. Yani üç kenar üç açıyı belirler. Bunu S16'daki KKK eşlik kuralından biliyorduk (@thm:cgr-sss). Artık açıları hesaplayabiliriz.
 
 ::: example ex:law-sss (Kenarları 4, 5 ve 6 olan üçgen)
 $a = 4$, $b = 5$ ve $c = 6$ olsun. O zaman şunlar bulunur:

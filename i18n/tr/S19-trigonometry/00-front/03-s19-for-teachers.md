@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun onuncu ve on birinci yıllarındaki, yaklaşık 15-17 yaşındaki öğrenciler içindir. S16 ve S17'nin devamıdır. Öğrenciler benzer üçgenler hakkındaki önermeleri ispatlayabilir, Pisagor bağıntısını kullanabilir, bir fonksiyonun grafiğini öteleyebilir, uzatabilir ve ters çevirebilir. Henüz bir açıyla bir fonksiyonun girdisi olarak karşılaşmamışlardır.
+Bu kitap, 10 ve 11. sınıf öğrencileri, yaklaşık 15-17 yaşındakiler içindir. S16 ve S17'nin devamıdır. Öğrenciler benzer üçgenler hakkındaki önermeleri ispatlayabilir, Pisagor bağıntısını kullanabilir, bir fonksiyonun grafiğini öteleyebilir, uzatabilir ve ters çevirebilir. Henüz bir açıyla bir fonksiyonun girdisi olarak karşılaşmamışlardır.
 
 ## Kitap ne öğretiyor
 
@@ -16,7 +16,7 @@ Kitabın sonunda öğrenci, her üçgeni, onu belirleyen üç elemanından çöz
 
 ## Bu düzeyde ispatlar
 
-Kitaptaki her önermenin eksiksiz bir ispatı vardır. İlk dört bölümdeki ispatlar benzer üçgenleri, alanları ve Pisagor bağıntısını kullanır. Bölüm 5'ten itibaren birim çember üzerindeki $(\cos\theta, \sin\theta)$ noktası ispatları taşır ve S16'daki uzaklık formülü, açılar hakkındaki bir önermeyi bir hesaba dönüştürür. Bölüm 9'daki toplam formüllerinin ispatı kitabın doruk noktasıdır. Tek bir fikre dayanır: merkez etrafındaki bir dönme, bir kirişin uzunluğunu değiştirmez.
+Kitaptaki her önermenin eksiksiz bir ispatı vardır. İlk dört bölümdeki ispatlar benzer üçgenleri, alanları ve Pisagor bağıntısını kullanır. Bölüm 5'ten itibaren ispatlar, birim çemberin $(\cos\theta, \sin\theta)$ noktasına dayanır ve S16'daki uzaklık formülü, açılar hakkındaki bir önermeyi bir hesaba dönüştürür. Kitabın en önemli ispatı, Bölüm 9'daki toplam formüllerinin ispatıdır. Tek bir fikre dayanır: merkez etrafındaki bir dönme, bir kirişin uzunluğunu değiştirmez.
 
 Kitap analiz kullanmaz. $0 < x < \frac{\pi}{2}$ için $\sin x < x < \tan x$ eşitsizliği Bölüm 6'da alanlarla ispatlanır. Notlar, $\frac{\sin x}{x} \to 1$ limitini sonraki kitapların konusu olarak gösterir.
 
@@ -32,11 +32,11 @@ Bu, S15 ve S17'deki hatanın yeni bir biçimidir: öğrenci her parantezi “aç
 
 ### $\sin^{-1} x$ ifadesini $\frac{1}{\sin x}$ diye okumak
 
-$\sin^2 x$ içindeki üs bir kare anlamına gelir, bu yüzden öğrenciler $-1$ üssünün bir çarpmaya göre ters anlamına geldiğini bekler. Bu kitapta ters fonksiyon $\arcsin x$ diye yazılır ve $\sin^{-1} x$ gösterimi yalnızca Bölüm 11'de, hesap makinesi tuşlarının etiketi olarak geçer. S17'de olduğu gibi, bir ters fonksiyon fonksiyonu geri alır çarpmaya göre ters ise yeni bir fonksiyondur. Bir sayıyla kontrol edin: $\arcsin 1 = \frac{\pi}{2}$, ama $\frac{1}{\sin 1} \approx 1.19$.
+$\sin^2 x$ içindeki üs bir kare anlamına gelir, bu yüzden öğrenciler $-1$ üssünün çarpmaya göre ters anlamına geldiğini sanır. Bu kitapta ters fonksiyon $\arcsin x$ diye yazılır ve $\sin^{-1} x$ gösterimi yalnızca hesap makinesi tuşlarının etiketi olarak geçer. S17'de olduğu gibi, ters fonksiyon değerden açıya geri götürür, çarpmaya göre ters ise $\frac{1}{\sin x}$ sayısıdır. Bir sayıyla kontrol edin: $\arcsin 1 = \frac{\pi}{2}$, ama $\frac{1}{\sin 1} \approx 1.19$.
 
 ### İlk periyodun dışında kaybolan çözümler ve KKA durumunun iki üçgeni
 
-Bir hesap makinesi sinüsün her değeri için tek bir açı verir. $\sin x = \frac{1}{2}$ gibi bir denklemin sonsuz çoklukta çözümü vardır ve bunlardan ikisi $0$ ile $2\pi$ arasındadır. Bölüm 12, öğrencilerin kaç çözüm bekleyeceklerini görmesi için hesaptan önce grafiğin ve $y = \frac{1}{2}$ doğrusunun kabaca çizilmesini ister. Aynı hata Bölüm 4'te de görülür: iki kenar ve bunlardan birinin karşısındaki bir açı iki üçgen verebilir, çünkü $0^\circ$ ile $180^\circ$ arasındaki iki açının sinüsü aynıdır. Öğrencilerden hesaplamadan önce iki üçgeni pergelle çizmelerini isteyin.
+Bir hesap makinesi sinüsün her değeri için tek bir açı verir. $\sin x = \frac{1}{2}$ gibi bir denklemin sonsuz sayıda çözümü vardır ve bunlardan ikisi $0$ ile $2\pi$ arasındadır. Bölüm 12, öğrencilerin kaç çözüm bekleyeceklerini görmesi için hesaptan önce grafiğin ve $y = \frac{1}{2}$ doğrusunun kabaca çizilmesini ister. Aynı hata Bölüm 4'te de görülür: iki kenar ve bunlardan birinin karşısındaki bir açı iki üçgen verebilir, çünkü bütünler iki açının sinüsleri eşittir. Öğrencilerden hesaplamadan önce iki üçgeni pergelle çizmelerini isteyin.
 
 ## Kitabı sınıfta nasıl kullanmalı
 

@@ -31,7 +31,7 @@ Alışılmış harfleri kullanırız: $a = BC$, $b = CA$ ve $c = AB$. Böylece h
 $35^\circ$'lik bir dar açıya sahip iki dik üçgen çizin: biri küçük, biri büyük olsun. Kenarları aynı değildir ama şekilleri aynıdır. Sıradaki teorem, kenar oranlarının eşit olduğunu söyler.
 
 ::: theorem thm:rtt-ratios (Oranlar yalnızca açıya bağlıdır)
-$ABC$ ve $A'B'C'$, $C$ ve $C'$ köşelerinde dik açıları olan üçgenler olsun ve $\angle A = \angle A'$ olsun. O zaman şu eşitlikler vardır:
+$ABC$ ve $A'B'C'$, $C$ ve $C'$ köşelerinde dik açıları olan üçgenler olsun ve $\angle A = \angle A'$ olsun. O zaman şu eşitlikler geçerlidir:
 $$ \frac{BC}{AB} = \frac{B'C'}{A'B'}, \qquad \frac{AC}{AB} = \frac{A'C'}{A'B'}, \qquad \frac{BC}{AC} = \frac{B'C'}{A'C'} . $$
 :::
 
@@ -44,9 +44,9 @@ Böylece $\frac{B'C'}{A'B'} = \frac{k \cdot BC}{k \cdot AB} = \frac{BC}{AB}$ olu
 Sözle söylersek: $A$ açısına sahip bütün dik üçgenlerde karşı kenarın hipotenüse oranı aynıdır. Aynısı komşu kenarın hipotenüse oranı ve karşı kenarın komşu kenara oranı için de geçerlidir. Bu oranlar üçgene değil, açıya aittir.
 
 ::: example ex:rtt-measure ($35^\circ$'nin oranlarını ölçmek)
-Bir $A$ noktasından bir ışın çizin, sonra $A$'dan ona $35^\circ$'lik açı yapan ikinci bir ışın çizin. Birinci ışın üzerinde $A$'dan 2 cm, 4 cm ve 6 cm uzaklıklarda, @fig:rtt-similar içindeki gibi ikinci ışına kadar dikmeler çizin. Dikkatli bir çizim 1.4 cm, 2.8 cm ve 4.2 cm yüksekliklerini verir. Üç dik üçgenin her birinde şu eşitlik vardır:
+Bir $A$ noktasından bir ışın çizin, sonra $A$'dan ona $35^\circ$'lik açı yapan ikinci bir ışın çizin. Birinci ışın üzerinde $A$'dan 2 cm, 4 cm ve 6 cm uzaklıklarda, @fig:rtt-similar içindeki gibi ikinci ışına kadar dikmeler çizin. Dikkatli bir çizim 1.4 cm, 2.8 cm ve 4.2 cm yüksekliklerini verir. Üç dik üçgenin her birinde şu eşitlik geçerlidir:
 $$ \frac{\text{karşı}}{\text{komşu}} = \frac{1.4}{2} = \frac{2.8}{4} = \frac{4.2}{6} = 0.70 . $$
-@thm:rtt-ratios uyarınca bu eşitlik çizimin şanslı bir tesadüfü değildir. $35^\circ$'lik açıya sahip her dik üçgenin bu oranı yaklaşık 0.70'tir.
+@thm:rtt-ratios uyarınca bu eşitlik bir rastlantı değildir. $35^\circ$'lik açıya sahip her dik üçgenin bu oranı yaklaşık 0.70'tir.
 :::
 
 ::: figure fig:rtt-similar {fig=s19-rtt-similar width=0.9}

@@ -91,7 +91,7 @@ $a$, $b$ ve $c$ sayıları için her $x$'te $a\sin x + b\cos x = c$ olsun. $a = 
 ::: exercise exr:idn-rational {level=3}
 $m$ bir rasyonel sayı olsun ve şu sayıları alın:
 $$ x = \frac{1 - m^2}{1 + m^2}, \qquad y = \frac{2m}{1 + m^2} . $$
-(a) $x^2 + y^2 = 1$ olduğunu ispatlayın. (b) $\cos t = x$ ve $\sin t = y$ olacak şekilde bir $t$ sayısı bulunduğunu ve ikisinin de rasyonel olduğunu sonuç olarak çıkarın. (c) $m = \frac12$, $m = \frac23$ ve $m = \frac14$ için noktaları ve bunların verdiği Pisagor üçlülerini bulun.
+(a) $x^2 + y^2 = 1$ olduğunu ispatlayın. (b) $\cos t = x$ ve $\sin t = y$ olacak şekilde bir $t$ sayısı bulunduğu ve ikisinin de rasyonel olduğu sonucuna varın. (c) $m = \frac12$, $m = \frac23$ ve $m = \frac14$ için noktaları ve bunların verdiği Pisagor üçlülerini bulun.
 :::
 
 ::: exercise exr:idn-tan-symmetry {level=3}
@@ -107,7 +107,7 @@ $a$ ve $b$ birer sayı olsun.
 
 (a) $(a\sin x + b\cos x)^2 + (a\cos x - b\sin x)^2 = a^2 + b^2$ özdeşliğini ispatlayın.
 
-(b) Her $x$ için $|a\sin x + b\cos x| \le \sqrt{a^2 + b^2}$ olduğunu sonuç olarak çıkarın.
+(b) Her $x$ için $|a\sin x + b\cos x| \le \sqrt{a^2 + b^2}$ olduğu sonucuna varın.
 
 (c) $a$ ve $b$ ikisi birden 0 değilken eşitliğin sağlandığı bir $x$ bulmak için @prop:idn-converse önermesini kullanın.
 :::
@@ -117,4 +117,4 @@ $a$ ve $b$ birer sayı olsun.
 1. Bir denklemin yüz sayıda kontrol edilmesinin bir özdeşliği ispatlamadığını, tek bir sayıda kontrol edilmesinin ise onu çürütebileceğini bir arkadaşınıza açıklayın.
 2. Pisagor özdeşliği adını Pisagor'dan alır. $t$ sayısı $2$ ya da $-5$ olduğunda bunun dik üçgenlerle ne ilgisi var?
 3. $\sin t$ değerinden $\cos t$ değerini bulmak için neden bölgeyi bilmemiz gerekir? Bölgenin gerekmediği bir durum var mı?
-4. Proje. $x = a\cos t$, $y = b\sin t$ yollarını birkaç $a$ ve $b$ sayısı için bir grafik çizicisiyle çizin. Sonra $x = \cos t$, $y = \sin 2t$ ve $x = \cos 3t$, $y = \sin 2t$ yollarını deneyin. Hangi yolların denklemini bu bölümün özdeşlikleriyle bulabilirsiniz?
+4. Proje. $x = a\cos t$, $y = b\sin t$ yollarını birkaç $a$ ve $b$ sayısı için grafik çizen bir programla çizin. Sonra $x = \cos t$, $y = \sin 2t$ ve $x = \cos 3t$, $y = \sin 2t$ yollarını deneyin. Hangi yolların denklemini bu bölümün özdeşlikleriyle bulabilirsiniz?

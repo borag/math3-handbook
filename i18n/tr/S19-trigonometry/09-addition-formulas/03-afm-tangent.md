@@ -11,14 +11,14 @@ Bölüm 2'de bir çizim $\tan 15^\circ = 2 - \sqrt3$ sonucunu verdi. Bu sayıyı
 ## Formül
 
 ::: theorem thm:afm-tangent (Toplamın ve farkın tanjantı)
-$a$ ve $b$ açıları için $\tan a$, $\tan b$ ve $\tan(a + b)$ var olsun. O zaman $1 - \tan a \tan b \ne 0$ olur ve şu eşitlik vardır:
+$a$ ve $b$, $\tan a$, $\tan b$ ve $\tan(a + b)$ değerlerinin tanımlı olduğu açılar olsun. O zaman $1 - \tan a \tan b \ne 0$ olur ve şu eşitlik geçerlidir:
 $$ \tan(a + b) = \frac{\tan a + \tan b}{1 - \tan a \tan b} . $$ {#eq:afm-tan-sum}
-$\tan a$, $\tan b$ ve $\tan(a - b)$ var ise $1 + \tan a \tan b \ne 0$ olur ve şu eşitlik vardır:
+$\tan a$, $\tan b$ ve $\tan(a - b)$ tanımlı ise $1 + \tan a \tan b \ne 0$ olur ve şu eşitlik geçerlidir:
 $$ \tan(a - b) = \frac{\tan a - \tan b}{1 + \tan a \tan b} . $$ {#eq:afm-tan-difference}
 :::
 
 ::: proof
-Tanjantlar var olduğu için $\cos a \ne 0$, $\cos b \ne 0$ ve $\cos(a + b) \ne 0$ olur. @thm:afm-addition gereğince şunu yazabiliriz:
+Tanjantlar tanımlı olduğu için $\cos a \ne 0$, $\cos b \ne 0$ ve $\cos(a + b) \ne 0$ olur. @thm:afm-addition gereğince şunu yazabiliriz:
 $$ \tan(a + b) = \frac{\sin a \cos b + \cos a \sin b}{\cos a \cos b - \sin a \sin b} . $$
 Pay ve paydayı 0 olmayan $\cos a \cos b$ ile bölün:
 $$ \tan(a + b) = \frac{\frac{\sin a}{\cos a} + \frac{\sin b}{\cos b}}{1 - \frac{\sin a}{\cos a} \cdot \frac{\sin b}{\cos b}} = \frac{\tan a + \tan b}{1 - \tan a \tan b} . $$
@@ -31,11 +31,11 @@ $$ \tan 15^\circ = \frac{1 - \frac{1}{\sqrt3}}{1 + \frac{1}{\sqrt3}} = \frac{\sq
 Bu, Bölüm 2'deki değerdir.
 :::
 
-$\tan a \tan b = 1$ olduğunda formülün paydası 0 olur. O zaman $\cos(a + b) = 0$ olur, yani $\tan(a + b)$ yoktur. Örneğin $\tan 30^\circ \tan 60^\circ = \frac{1}{\sqrt3} \cdot \sqrt3 = 1$ ve $30^\circ + 60^\circ = 90^\circ$.
+$\tan a \tan b = 1$ olduğunda formülün paydası 0 olur. O zaman $\cos(a + b) = 0$ olur, yani $\tan(a + b)$ tanımsızdır. Örneğin $\tan 30^\circ \tan 60^\circ = \frac{1}{\sqrt3} \cdot \sqrt3 = 1$ ve $30^\circ + 60^\circ = 90^\circ$.
 
 ## İki doğru arasındaki açı
 
-Bölüm 5'e göre, pozitif $x$ ekseniyle $\theta$ açısı yapan bir doğrunun eğimi $m = \tan\theta$ olur. $\theta$ açısını $-90^\circ$ ile $90^\circ$ arasında alırız. Düşey bir doğrunun eğimi yoktur. Paralel olmayan iki doğru kesişir ve iki çift açı oluşturur. İki açının toplamı $180^\circ$ olduğu için biri en çok $90^\circ$ olur. Bu açıya **iki doğru arasındaki açı** deriz. @fig:afm-lines içindeki resim bir örnek gösterir.
+Bölüm 5'e göre, pozitif $x$ ekseniyle $\theta$ açısı yapan bir doğrunun eğimi $m = \tan\theta$ olur. $\theta$ açısını, Bölüm 5'teki eğim açısı gibi, $0^\circ \le \theta < 180^\circ$ olacak biçimde alırız. Düşey bir doğrunun eğimi tanımsızdır. Paralel olmayan iki doğru kesişir ve iki çift açı oluşturur. İki açının toplamı $180^\circ$ olduğu için biri en çok $90^\circ$ olur. Bu açıya **iki doğru arasındaki açı** deriz. @fig:afm-lines içindeki resim bir örnek gösterir.
 
 ::: figure fig:afm-lines {fig=s19-afm-lines width=0.75}
 $y = 3x$ doğrusu $x$ ekseniyle $\theta_1$ açısı, $y = \frac12 x$ doğrusu ise $\theta_2$ açısı yapar. Doğrular arasındaki açı $\theta_1 - \theta_2 = 45^\circ$ olur.
@@ -47,7 +47,7 @@ $$ \tan\varphi = \left| \frac{m_1 - m_2}{1 + m_1 m_2} \right| . $$ {#eq:afm-angl
 :::
 
 ::: proof
-Doğruların $x$ ekseniyle yaptığı açılar $\theta_1$ ve $\theta_2$ olsun, yani $m_1 = \tan\theta_1$ ve $m_2 = \tan\theta_2$. Öteleme açıları değiştirmez, bu yüzden @fig:afm-lines içindeki gibi iki doğruyu da orijinden geçecek biçimde öteleyebiliriz. İkinci doğrudan birinciye olan açı $\theta_1 - \theta_2$ olur ve @eq:afm-tan-difference gereğince şu eşitlik vardır:
+Doğruların $x$ ekseniyle yaptığı açılar $\theta_1$ ve $\theta_2$ olsun, yani $m_1 = \tan\theta_1$ ve $m_2 = \tan\theta_2$. Öteleme açıları değiştirmez, bu yüzden @fig:afm-lines içindeki gibi iki doğruyu da orijinden geçecek biçimde öteleyebiliriz. İkinci doğrudan birinciye olan açı $\theta_1 - \theta_2$ olur ve @eq:afm-tan-difference gereğince şu eşitlik geçerlidir:
 $$ \tan(\theta_1 - \theta_2) = \frac{m_1 - m_2}{1 + m_1 m_2} . $$
 $\theta_1 - \theta_2$ açısı $-180^\circ$ ile $180^\circ$ arasındadır. Doğrular arasındaki açılar $|\theta_1 - \theta_2|$ ve $180^\circ - |\theta_1 - \theta_2|$ olur. Tanjantları $\pm\tan(\theta_1 - \theta_2)$ olur, çünkü $\tan(-x) = -\tan x$ ve $\tan(180^\circ - x) = -\tan x$. En çok $90^\circ$ olan $\varphi$ açısının tanjantı en az 0'dır. Bu yüzden $\tan\varphi$ bu kesrin mutlak değeridir.
 :::
@@ -56,10 +56,10 @@ $\theta_1 - \theta_2$ açısı $-180^\circ$ ile $180^\circ$ arasındadır. Doğr
 @fig:afm-lines içindeki $y = 3x$ ve $y = \frac12 x$ doğruları için $\tan\varphi = \left| \frac{3 - \frac12}{1 + \frac32} \right| = 1$ olur. Yani aralarındaki açı $45^\circ$'dir.
 :::
 
-$m_1 m_2 = -1$ olursa ne olur? O zaman formülün paydası 0 olur ve $\tan\varphi$ yoktur. Demek ki $\varphi = 90^\circ$ olur: doğrular diktir. Bu, S14'teki kuraldır (@thm:ppl-perp); şimdi yeni bir ispatı vardır.
+$m_1 m_2 = -1$ olursa ne olur? O zaman formülün paydası 0 olur ve $\tan\varphi$ tanımsızdır. Demek ki $\varphi = 90^\circ$ olur: doğrular diktir. Bu, S14'teki kuraldır (@thm:ppl-perp); şimdi yeni bir ispatı vardır.
 
 ::: pitfall pit:afm-tan-sum (Toplamın tanjantı)
-$\tan(a + b) = \tan a + \tan b$ kuralı yanlıştır. $a = b = 30^\circ$ için sol taraf $\tan 60^\circ = \sqrt3 \approx 1.73$, sağ taraf $\frac{2}{\sqrt3} \approx 1.15$ olur. İnsanların unuttuğu kısım $1 - \tan a \tan b$ paydasıdır.
+$\tan(a + b) = \tan a + \tan b$ kuralı yanlıştır. $a = b = 30^\circ$ için sol taraf $\tan 60^\circ = \sqrt3 \approx 1.73$, sağ taraf $\frac{2}{\sqrt3} \approx 1.15$ olur. Sık unutulan kısım $1 - \tan a \tan b$ paydasıdır.
 :::
 
 ::: check chk:afm-tangent

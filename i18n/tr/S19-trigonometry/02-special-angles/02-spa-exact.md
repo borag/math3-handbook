@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\frac{\sqrt3}{2}$ gibi bir sayı tamdır, 0.8660 gibi bir sayı ise yuvarlanmıştır. Bu kısımda Kısım 1'deki tam değerlerle hesap yapacağız. İfadeleri sadeleştireceğiz, üçgenleri çözeceğiz ve formülleri deneyeceğiz.
+$\frac{\sqrt3}{2}$ bir tam değerdir, 0.8660 ise yuvarlanmış bir değerdir. Bu kısımda Kısım 1'deki tam değerlerle hesap yapacağız. İfadeleri sadeleştireceğiz, üçgenleri çözeceğiz ve formülleri deneyeceğiz.
 
 ## Tam değerler ve yaklaşık değerler
 
-Tam sayılarla, kesirlerle ve köklerle yazılmış, yuvarlanmamış bir sayıya **tam değer** denir. $\frac12$, $\sqrt3$ ve $\frac{\sqrt2}{2}$ sayıları tam değerlerdir. 0.8660 gibi bir ondalık gösterim, $\frac{\sqrt3}{2}$ sayısının yaklaşık değeridir: tam değerle dört basamağa kadar aynıdır ve hata 0.00005'ten küçüktür.
+Tam sayılarla, kesirlerle, köklerle (Bölüm 6'dan sonra $\pi$ ile de) yazılmış, yuvarlanmamış bir sayıya **tam değer** denir. $\frac12$, $\sqrt3$ ve $\frac{\sqrt2}{2}$ sayıları tam değerlerdir. 0.8660 gibi bir ondalık gösterim, $\frac{\sqrt3}{2}$ sayısının yaklaşık değeridir: tam değerle dört basamağa kadar aynıdır ve hata 0.00005'ten küçüktür.
 
 Tam değerler, S15'teki karekök kurallarına uyar. Örneğin $\left(\frac{\sqrt3}{2}\right)^2 = \frac{3}{4}$ tam olarak doğrudur, ama $0.8660^2 = 0.74995600$ sayısı $\frac34$ değildir. Yaklaşık değerlerle hesap yaparsak yuvarlama hataları büyür. Tam değerlerde böyle hatalar olmaz. Ondalık gösterim gerekiyorsa yalnızca bir kez, en sonda yuvarlarız.
 
@@ -23,10 +23,10 @@ Tam değerleri bulun.
 
 (c) $\dfrac{\sin 60^\circ}{1 + \cos 60^\circ} = \dfrac{\sqrt3 / 2}{3/2} = \dfrac{\sqrt3}{3}$.
 
-\(c) şıkkının cevabı $\tan 30^\circ$ değeridir. Bu, @exr:rtt-half-tangent ile verilen $\tan \frac{A}{2} = \frac{\sin A}{1 + \cos A}$ kuralının $A = 60^\circ$ için sonucudur.
+\(c) maddesinin cevabı $\tan 30^\circ$ değeridir. Bu, @exr:rtt-half-tangent ile verilen $\tan \frac{A}{2} = \frac{\sin A}{1 + \cos A}$ kuralının $A = 60^\circ$ için sonucudur.
 :::
 
-\(a) ve (c) şıklarında olduğu gibi, cevaplar çoğu zaman sorulardan daha sadedir. (a) şıkkının neden 1 verdiğini Bölüm 9 açıklar.
+\(a) ve (c) maddelerinde olduğu gibi, cevaplar çoğu zaman sorulardan daha sadedir. (a) maddesinin neden 1 verdiğini Bölüm 9 açıklar.
 
 ## Paydayı rasyonel yapmak
 
@@ -54,7 +54,7 @@ Bir düzgün altıgenin kenarı 2'dir. Karşılıklı iki kenar arasındaki uzak
 Merkezden altı köşeye çizilen doğru parçaları altıgeni altı üçgene ayırır. Her üçgenin merkezdeki açısı $\frac{360^\circ}{6} = 60^\circ$'dir ve iki kenarı eşittir, bu yüzden diğer iki açısı da $60^\circ$'dir (@thm:cgr-base-angles ve @thm:pll-angle-sum). Demek ki altı üçgen de kenarı 2 olan eşkenar üçgendir. Her birinin yüksekliği $2 \sin 60^\circ = \sqrt3$'tür. Karşılıklı iki kenar arasındaki uzaklık bu yüksekliklerden ikisidir: $2\sqrt3$. Alan $6 \cdot \frac12 \cdot 2 \cdot \sqrt3 = 6\sqrt3 \approx 10.39$ olur.
 :::
 
-Sıradaki örnek, ikizkenar üçgeni yeni bir biçimde kullanır. Kısım 3 aynı fikri bir açıyı ikiye bölmek için kullanır.
+Sıradaki örnek, ikizkenar üçgeni yeni bir biçimde kullanır. Kısım 3 aynı fikri bir açının yarısını almak için kullanır.
 
 ::: example ex:spa-two-angles (İki açı, bir uzunluk)
 $ABC$ üçgeninde dik açı $C$ köşesindedir ve $\angle A = 30^\circ$'dir. $CA$ dik kenarı üzerindeki bir $D$ noktası için $\angle BDC = 60^\circ$ ve $AD = 20$'dir. $BC$ uzunluğunu bulun.

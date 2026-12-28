@@ -15,13 +15,13 @@ reviewed_by: ""
 :::
 
 ::: answer chk:uci-unit-circle
-1. $180^\circ$ için: $\sin = 0$, $\cos = -1$, $\tan = 0$. $-90^\circ$ için: $\sin = -1$, $\cos = 0$ ve tanjant yoktur. $450^\circ$ açısının esas ölçüsü $90^\circ$ ile eşittir, bu yüzden $\sin = 1$, $\cos = 0$ ve tanjant yoktur.
+1. $180^\circ$ için: $\sin = 0$, $\cos = -1$, $\tan = 0$. $-90^\circ$ için: $\sin = -1$, $\cos = 0$ ve tanjant tanımsızdır. $450^\circ$ açısının esas ölçüsü $90^\circ$'dir, bu yüzden $\sin = 1$, $\cos = 0$ olur ve tanjant tanımsızdır.
 2. Üçüncü bölge. Kosinüs ikinci ve üçüncü bölgelerde negatiftir, tanjant ise birinci ve üçüncü bölgelerde pozitiftir.
 3. $\frac{25}{169} + \frac{144}{169} = 1$ olduğundan nokta birim çember üzerindedir. O zaman $\cos\theta = -\frac{5}{13}$, $\sin\theta = -\frac{12}{13}$ ve $\tan\theta = \frac{12}{5}$ olur.
 :::
 
 ::: answer chk:uci-reference
-1. $20^\circ$, $50^\circ$ ve $20^\circ$. $520^\circ$ açısının esas ölçüsü $160^\circ$ ile eşittir ve $180^\circ - 160^\circ = 20^\circ$.
+1. $20^\circ$, $50^\circ$ ve $20^\circ$. $520^\circ$ açısının esas ölçüsü $160^\circ$'dir ve $180^\circ - 160^\circ = 20^\circ$.
 2. $\cos 150^\circ = -\frac{\sqrt3}{2}$, $\sin 315^\circ = -\frac{\sqrt2}{2}$ ve $\tan 240^\circ = \sqrt3$.
 3. $\sin 160^\circ \approx 0.342$, $\sin 200^\circ \approx -0.342$, $\sin(-20^\circ) \approx -0.342$ ve $\cos 70^\circ = \sin 20^\circ \approx 0.342$.
 :::
@@ -43,11 +43,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:uci-axes-values
-(a) $P(360^\circ) = (1, 0)$: $\sin = 0$, $\cos = 1$, $\tan = 0$. (b) $P(-180^\circ) = (-1, 0)$: $\sin = 0$, $\cos = -1$, $\tan = 0$. (c) $540^\circ$ açısının esas ölçüsü $180^\circ$ ile eşittir, bu yüzden değerler (b)'dekilerle aynıdır. (d) $-270^\circ$ açısının esas ölçüsü $90^\circ$ ile eşittir, bu yüzden $P = (0, 1)$: $\sin = 1$, $\cos = 0$ ve tanjant yoktur.
+(a) $P(360^\circ) = (1, 0)$: $\sin = 0$, $\cos = 1$, $\tan = 0$. (b) $P(-180^\circ) = (-1, 0)$: $\sin = 0$, $\cos = -1$, $\tan = 0$. (c) $540^\circ$ açısının esas ölçüsü $180^\circ$'dir, bu yüzden değerler (b)'dekilerle aynıdır. (d) $-270^\circ$ açısının esas ölçüsü $90^\circ$'dir, bu yüzden $P = (0, 1)$: $\sin = 1$, $\cos = 0$ ve tanjant tanımsızdır.
 :::
 
 ::: solution exr:uci-exact-values
-(a) $\frac{\sqrt2}{2}$ (b) $-\frac{\sqrt3}{2}$ (c) $-\frac{\sqrt3}{3}$ (d) $-\frac{\sqrt3}{2}$ (e) $\frac12$ (f) $1$ (g) $-\frac12$ (h) $480^\circ$ açısının esas ölçüsü $120^\circ$ ile eşittir, bu yüzden $\cos 480^\circ = -\frac12$.
+(a) $\frac{\sqrt2}{2}$ (b) $-\frac{\sqrt3}{2}$ (c) $-\frac{\sqrt3}{3}$ (d) $-\frac{\sqrt3}{2}$ (e) $\frac12$ (f) $1$ (g) $-\frac12$ (h) $480^\circ$ açısının esas ölçüsü $120^\circ$'dir, bu yüzden $\cos 480^\circ = -\frac12$.
 :::
 
 ::: solution exr:uci-signs-which
@@ -105,7 +105,7 @@ Bir kural her açı hakkında bir şey söyler, bir kontrol ise tek bir açıyı
 :::
 
 ::: hint exr:uci-flip-minus
-Bu yansıma $P(\theta) = (\cos\theta, \sin\theta)$ noktasını birim çember üzerindeki $(-\sin\theta, -\cos\theta)$ noktasına götürür. $\theta = 0^\circ$ ile deneyin: $(1, 0)$ noktasının görüntüsü $(0, -1) = P(270^\circ)$'dir. Bir yansıma dönme yönünü tersine çevirir, bu yüzden $P(\theta)$'nın görüntüsü $P(270^\circ - \theta)$'dır. Kural $\cos(270^\circ - \theta) = -\sin\theta$ ve $\sin(270^\circ - \theta) = -\cos\theta$'dır. Bu, @exr:uci-more-rules içindeki (b) şıkkıdır.
+Bu yansıma $P(\theta) = (\cos\theta, \sin\theta)$ noktasını birim çember üzerindeki $(-\sin\theta, -\cos\theta)$ noktasına götürür. $\theta = 0^\circ$ ile deneyin: $(1, 0)$ noktasının görüntüsü $(0, -1) = P(270^\circ)$'dir. Bir yansıma dönme yönünü tersine çevirir, bu yüzden $P(\theta)$'nın görüntüsü $P(270^\circ - \theta)$'dır. Kural $\cos(270^\circ - \theta) = -\sin\theta$ ve $\sin(270^\circ - \theta) = -\cos\theta$'dır. Bu, @exr:uci-more-rules içindeki (b) maddesidir.
 :::
 
 ::: hint exr:uci-hexagon

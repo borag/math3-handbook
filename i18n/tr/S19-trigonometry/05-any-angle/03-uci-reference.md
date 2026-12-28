@@ -37,7 +37,7 @@ $P(\theta) = (x, y)$ olsun. Yani $x = \cos\theta$ ve $y = \sin\theta$ olur.
 
 (c) $O$ etrafındaki yarım dönüş $180^\circ$'lik bir dönmedir, bu yüzden $\theta$ açısının bitiş kenarını $180^\circ + \theta$ açısının bitiş kenarına götürür. @prop:mov-half-turn uyarınca $P(180^\circ + \theta) = (-x, -y)$ olur.
 
-(d) $y = x$ doğrusuna göre yansıma, @prop:mov-flip-diagonal uyarınca $(x, y)$ noktasını $(y, x)$ noktasına götürür. Pozitif $x$ eksenini, $90^\circ$ açısının bitiş kenarı olan pozitif $y$ eksenine götürür ve dönmelerin yönünü tersine çevirir. (b) şıkkındaki gibi, $\theta$ açısının bitiş kenarını $90^\circ - \theta$ açısının bitiş kenarına götürür. Bu yüzden $P(90^\circ - \theta) = (y, x)$ olur.
+(d) $y = x$ doğrusuna göre yansıma, @prop:mov-flip-diagonal uyarınca $(x, y)$ noktasını $(y, x)$ noktasına götürür. Pozitif $x$ eksenini, $90^\circ$ açısının bitiş kenarı olan pozitif $y$ eksenine götürür ve dönmelerin yönünü tersine çevirir. (b) maddesindeki gibi, $\theta$ açısının bitiş kenarını $90^\circ - \theta$ açısının bitiş kenarına götürür. Bu yüzden $P(90^\circ - \theta) = (y, x)$ olur.
 
 Her durumda sinüsü ve kosinüsü görüntünün koordinatlarından okuruz.
 :::
@@ -58,7 +58,7 @@ S17'nin diliyle, (a) kuralı kosinüsün çift fonksiyon, sinüsün tek fonksiyo
 $\theta$, standart konumda olan ve bir bölgede bulunan bir açı olsun. Bu açının **referans açı**sı, bitiş kenarı ile $x$ ekseni arasındaki dar açıdır.
 :::
 
-$0^\circ$ ile $360^\circ$ arasındaki bir $\theta$ için referans açı $\theta'$, birinci bölgede $\theta$, ikinci bölgede $180^\circ - \theta$, üçüncü bölgede $\theta - 180^\circ$ ve dördüncü bölgede $360^\circ - \theta$ olur. Diğer açılar için önce $0^\circ$ ile $360^\circ$ arasındaki esas ölçüleri eşit açıyı bulun.
+$0^\circ$ ile $360^\circ$ arasındaki bir $\theta$ için referans açı $\theta'$, birinci bölgede $\theta$, ikinci bölgede $180^\circ - \theta$, üçüncü bölgede $\theta - 180^\circ$ ve dördüncü bölgede $360^\circ - \theta$ olur. Diğer açılar için önce esas ölçüyü bulun.
 
 ::: proposition prop:uci-reference (Referans açıdan değerler)
 $\theta$ bir bölgede bulunsun ve referans açısı $\theta'$ olsun. O zaman $\sin\theta = \pm\sin\theta'$, $\cos\theta = \pm\cos\theta'$ ve $\tan\theta = \pm\tan\theta'$ olur. Burada her işaret, fonksiyonun $\theta$ açısının bölgesindeki işaretidir.

@@ -57,7 +57,7 @@ $-1 \le c \le 1$ olan her $c$ sayısı için $-\frac{\pi}{2} \le t \le \frac{\pi
 $Q = \left(\sqrt{1 - c^2}, c\right)$ olsun. Uzaklık formülüyle $OQ = \sqrt{1 - c^2 + c^2} = 1$ olur, yani $Q$ birim çember üzerindedir. Birinci koordinatı negatif değildir, bu yüzden $Q$, çemberin $(0, -1)$ ile $(0, 1)$ arasındaki sağ yarısındadır. $(1, 0)$ noktasından $Q$'ya giden yayın uzunluğu en çok $\frac{\pi}{2}$'dir. $c \ge 0$ ise saat yönünün tersine, $c < 0$ ise saat yönünde gidin. Bu, $|t| \le \frac{\pi}{2}$ ve $P(t) = Q$ olan bir $t$ sayısı verir, yani $\sin t = c$ olur. Kosinüs için çemberin üst yarısındaki $\left(c, \sqrt{1 - c^2}\right)$ noktasını kullanın. Bu nokta, $0 \le s \le \pi$ olan bir $s$ için $P(s)$'dir.
 :::
 
-@prop:uci-bounds gereğince değerler hiçbir zaman $[-1, 1]$ aralığının dışına çıkmaz. Yani sinüsün değer kümesi $[-1, 1]$ aralığıdır, kosinüsün değer kümesi de öyle.
+@prop:uci-bounds gereğince değerler hiçbir zaman $[-1, 1]$ aralığının dışına çıkmaz. Yani sinüsün görüntü kümesi $[-1, 1]$ aralığıdır, kosinüsün görüntü kümesi de öyle.
 
 ::: proposition prop:wav-zeros (Sıfırlar ve uç değerler)
 $k$ herhangi bir tam sayı olsun.
@@ -70,7 +70,7 @@ $k$ herhangi bir tam sayı olsun.
 :::
 
 ::: proof
-(a) $\sin x = 0$ eşitliği ancak ve ancak $P(x)$ noktası $x$ ekseni üzerindeyse sağlanır, yani $P(x) = (1, 0)$ ya da $P(x) = (-1, 0)$ olmalıdır. Bunlar $2k\pi$ ve $\pi + 2k\pi$ açılarının noktalarıdır ve birlikte $\pi$'nin katlarıdır. Kosinüs, $\frac{\pi}{2} + 2k\pi$ ve $-\frac{\pi}{2} + 2k\pi$ açılarının $(0, \pm 1)$ noktalarında 0'dır ve bu açılar birlikte $\frac{\pi}{2} + k\pi$ olur. (b) ve (c) şıkları, $(0, 1)$, $(0, -1)$, $(1, 0)$ ve $(-1, 0)$ noktalarından ve her birinin esas ölçüleri eşit açılarından gelir.
+(a) $\sin x = 0$ eşitliği ancak ve ancak $P(x)$ noktası $x$ ekseni üzerindeyse sağlanır, yani $P(x) = (1, 0)$ ya da $P(x) = (-1, 0)$ olmalıdır. Bunlar $2k\pi$ ve $\pi + 2k\pi$ açılarının noktalarıdır ve birlikte $\pi$'nin katlarıdır. Kosinüs, $\frac{\pi}{2} + 2k\pi$ ve $-\frac{\pi}{2} + 2k\pi$ açılarının $(0, \pm 1)$ noktalarında 0'dır ve bu açılar birlikte $\frac{\pi}{2} + k\pi$ olur. (b) ve (c) maddeleri, $(0, 1)$, $(0, -1)$, $(1, 0)$ ve $(-1, 0)$ noktalarından ve her birinin esas ölçüleri eşit açılarından gelir.
 :::
 
 ## Sinüsün arttığı yer
@@ -80,16 +80,16 @@ $-\frac{\pi}{2} \le a < b \le \frac{\pi}{2}$ ise $\sin a < \sin b$ olur.
 :::
 
 ::: proof
-Önce $0 \le a < b \le \frac{\pi}{2}$ olsun. $0 < a$ ve $b < \frac{\pi}{2}$ ise ikisi de dar açıdır ve @prop:rtt-increasing, $\sin a < \sin b$ verir. $a = 0$ ise $\sin a = 0 < \sin b$ olur, çünkü $P(b)$, $x$ ekseninin üstündedir. $b = \frac{\pi}{2}$ ise $\sin b = 1$ olur ve @prop:wav-zeros gereğince $\sin a < 1$ olur. Demek ki sinüs, $\left[0, \frac{\pi}{2}\right]$ üzerinde artar.
+Önce $0 \le a < b \le \frac{\pi}{2}$ olsun. $0 < a$ ve $b < \frac{\pi}{2}$ ise ikisi de dar açıdır ve @prop:rtt-increasing, $\sin a < \sin b$ verir. $a = 0$ ise $\sin a = 0 < \sin b$ olur, çünkü $P(b)$, $x$ ekseninin yukarısındadır. $b = \frac{\pi}{2}$ ise $\sin b = 1$ olur ve @prop:wav-zeros gereğince $\sin a < 1$ olur. Demek ki sinüs, $\left[0, \frac{\pi}{2}\right]$ üzerinde artar.
 
 Şimdi $-\frac{\pi}{2} \le a < b \le 0$ olsun. O zaman $0 \le -b < -a \le \frac{\pi}{2}$ olur, yani $\sin(-b) < \sin(-a)$ bulunur. @prop:rad-symmetry gereğince sinüs tek fonksiyondur, bu yüzden $-\sin b < -\sin a$ ve $\sin a < \sin b$ olur. Son olarak $a < 0 < b$ ise $\sin a < 0 < \sin b$ olur.
 :::
 
-$\sin(\pi - x) = \sin x$ kuralına göre $\left[\frac{\pi}{2}, \frac{3\pi}{2}\right]$ üzerindeki grafik, $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ üzerindeki grafiğin $x = \frac{\pi}{2}$ doğrusuna göre aynadaki görüntüsüdür. Yani sinüs orada 1'den $-1$'e azalır. Bir periyotta sinüs yarım periyot boyunca yükselir ve yarım periyot boyunca düşer.
+$\sin(\pi - x) = \sin x$ kuralına göre $\left[\frac{\pi}{2}, \frac{3\pi}{2}\right]$ üzerindeki grafik, $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ üzerindeki grafiğin $x = \frac{\pi}{2}$ doğrusuna göre simetriğidir. Yani sinüs orada 1'den $-1$'e azalır. Bir periyotta sinüs yarım periyot boyunca yükselir ve yarım periyot boyunca düşer.
 
 ## Kosinüsün grafiği
 
-@prop:rad-symmetry içindeki (e) kuralına göre her $x$ için $\cos x = \sin\left(x + \frac{\pi}{2}\right)$ olur. Bu, $h = -\frac{\pi}{2}$ için $\sin(x - h)$'dir. @thm:tr-horizontal gereğince kosinüsün grafiği, @fig:wav-cosine içindeki gibi sinüsün grafiğinin $\frac{\pi}{2}$ sola ötelenmiş hâlidir. Yani iki grafiğin biçimi aynıdır. Sinüs için ispatladığımız her şey kosinüse geçer: kosinüs $[0, \pi]$ üzerinde 1'den $-1$'e azalır ve $[\pi, 2\pi]$ üzerinde artar.
+@prop:rad-symmetry içindeki (e) kuralına göre her $x$ için $\cos x = \sin\left(x + \frac{\pi}{2}\right)$ olur. Bu, $h = -\frac{\pi}{2}$ için $\sin(x - h)$'dir. @thm:tr-horizontal gereğince kosinüsün grafiği, @fig:wav-cosine içindeki gibi sinüsün grafiğinin $\frac{\pi}{2}$ sola ötelenmiş hâlidir. Yani iki grafiğin biçimi aynıdır. Sinüsün periyodu, görüntü kümesi ve dalga biçimi kosinüste de aynıdır; sıfırlar, en büyük değerler ve artan olduğu aralıklar $\frac{\pi}{2}$ kadar sola kayar: kosinüs $[0, \pi]$ üzerinde 1'den $-1$'e azalır ve $[\pi, 2\pi]$ üzerinde artar.
 
 ::: figure fig:wav-cosine {fig=s19-wav-cosine width=0.95}
 $y = \cos x$ grafiği (düz çizgi), $y = \sin x$ grafiğinin (kesikli çizgi) $\frac{\pi}{2}$ sola ötelenmiş hâlidir.

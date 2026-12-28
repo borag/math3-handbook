@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Derece eskidir. Batlamyus'un kiriş tablosu, milattan sonra ikinci yüzyılda, 360 dereceye bölünmüş ve çapı 120 parça olan bir çember kullandı [@maor1998; @oconnor1996tr]. Birimlerin büyüklüğünün yayın uzunluğuyla bir ilgisi yoktu.
+Derece çok eski bir birimdir. Batlamyus'un kiriş tablosu, milattan sonra ikinci yüzyılda, 360 dereceye bölünmüş ve çapı 120 parça olan bir çember kullandı [@maor1998; @oconnor1996tr]. Birimlerin büyüklüğünün yayın uzunluğuyla bir ilgisi yoktu.
 
 On sekizinci yüzyılın matematikçileri açıları yarıçapı 1 olan bir çemberin yaylarıyla ölçtü. Euler sinüs ve kosinüs üzerine çalışmasında böyle yaptı [@maor1998]. Ad çok sonra geldi. “Radyan” sözcüğü basılı olarak ilk kez 5 Haziran 1873'te, James Thomson'ın Belfast'taki Queen's College için hazırladığı sınav sorularında göründü. Matematikçi Thomas Muir da “rad”, “radial” ve “radian” arasında bir süre kararsız kaldıktan sonra bu sözcüğü seçti [@miller2026r].
 

@@ -19,7 +19,7 @@ $a$ ve $b$ herhangi iki açı olsun. Birim çember üzerinde $a$ açısının no
 Bütün şekli $O$ orijini etrafında $-b$ açısı kadar döndürün. Bölüm 5'e göre bu dönme, $b$ açısının noktasını $b - b = 0$ açısının noktasına, yani $A = (1, 0)$ noktasına götürür. $a$ açısının noktasını da $a - b$ açısının noktasına, yani $P' = \left(\cos(a - b), \sin(a - b)\right)$ noktasına götürür. Dönme bir izometridir, bu yüzden uzaklıkları korur (@def:mov-rigid). Böylece $PQ$ kirişi ile $P'A$ kirişi aynı uzunluktadır.
 
 ::: theorem thm:afm-cos-difference (Farkın kosinüsü)
-Bütün $a$ ve $b$ açıları için şu eşitlik vardır:
+Bütün $a$ ve $b$ açıları için şu eşitlik geçerlidir:
 $$ \cos(a - b) = \cos a \cos b + \sin a \sin b . $$ {#eq:afm-cos-difference}
 :::
 

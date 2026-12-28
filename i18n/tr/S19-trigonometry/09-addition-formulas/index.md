@@ -1,5 +1,5 @@
 ---
-title: Toplam formülleri
+title: Toplam ve fark formülleri
 source: content/S19-trigonometry/09-addition-formulas/index.md
 source_hash: "154065c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -12,7 +12,7 @@ Bölüm 2'den $30^\circ$, $45^\circ$ ve $60^\circ$ açılarının sinüs ve kosi
 $30^\circ$, $45^\circ$ ve $75^\circ$ açılarının birim çember üzerindeki noktaları. $75^\circ$ açısının noktasının yüksekliği $\sin 75^\circ \approx 0.966$ olur. Bu değer 1'den küçüktür ve $\sin 45^\circ + \sin 30^\circ \approx 1.21$ değerinden çok daha küçüktür.
 :::
 
-Bir toplamın sinüsü, sinüslerin toplamı değildir. Ama bunun için bir kural vardır, toplamın kosinüsü için de bir kural vardır. Bunlar toplam formülleridir. Trigonometrideki özdeşliklerin çoğu bu formüllerden çıkar: Bölüm 10'daki iki kat ve yarım açı formülleri, Bölüm 12'deki birçok adım ve daha sonra S23'teki karmaşık sayı kuralları hep onlardan gelir. Bu bölümde formülleri tek bir gerçekten ispatlayacağız: bir çemberin merkezi etrafında yapılan bir dönme, bir kirişin uzunluğunu değiştirmez.
+Bir toplamın sinüsü, sinüslerin toplamı değildir. Ama bunun için bir kural vardır, toplamın kosinüsü için de bir kural vardır. Bunlar toplam formülleridir. Trigonometrideki özdeşliklerin çoğu bu formüllerden çıkar: Bölüm 10'daki iki kat ve yarım açı formülleri, Bölüm 12'deki birçok adım ve daha sonra S23'teki karmaşık sayı kuralları hep onlardan gelir. Bu bölümde formülleri tek bir özellikten yola çıkarak ispatlayacağız: bir çemberin merkezi etrafında yapılan bir dönme, bir kirişin uzunluğunu değiştirmez.
 
 ::: note {for=teachers}
 Kısım 1, $\cos(a - b)$ formülünü uzaklık formülü ve bir dönme ile bütün açılar için bir kerede ispatlar; bölgelere göre ayrı durumlar yoktur. Kısım 2, diğer üç formülü bundan $0$ ve $\frac{\pi}{2}$ değerlerini kullanarak çıkarır ve $\sin(a + b)$ formülünü dar açılar için bir resimle kontrol eder. Kısım 3, $\tan(a + b)$ formülünü ve iki doğru arasındaki açıyı verir. Kısım 4, $a\sin x + b\cos x$ ifadesini tek bir dalga olan $R\sin(x + \varphi)$ biçiminde yazar. $\sin(a + b) = \sin a + \sin b$ hatası sık görülür; öğrencilerden her yeni formülü değerlerini bildikleri iki açıyla denemelerini isteyin.

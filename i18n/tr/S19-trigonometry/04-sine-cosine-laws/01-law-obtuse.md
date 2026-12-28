@@ -10,11 +10,11 @@ Bölüm 1'de bir açının sinüsü, bir dik üçgenin iki kenarının oranıyd�
 
 ## İkinci kenar üzerinde bir nokta
 
-$\theta$ açısını, köşesi $O$ orijininde ve bir kenarı pozitif $x$ ekseni üzerinde olacak biçimde yerleştirin. Öbür kenarı saat yönünün tersine, $x$ ekseninin üstünde kalacak şekilde döndürün. $P = (x, y)$, bu ikinci kenar üzerinde, $O$'ya uzaklığı $r = OP > 0$ olan bir nokta olsun.
+$\theta$ açısını, köşesi $O$ orijininde ve bir kenarı pozitif $x$ ekseni üzerinde olacak biçimde yerleştirin. Öbür kenarı saat yönünün tersine, $x$ ekseninin yukarısında kalacak şekilde döndürün. $P = (x, y)$, bu ikinci kenar üzerinde, $O$'ya uzaklığı $r = OP > 0$ olan bir nokta olsun.
 
 ::: definition def:law-obtuse (Sinüs, kosinüs ve tanjant, $180^\circ$'ye kadar)
 $0^\circ < \theta < 180^\circ$ olsun ve $P = (x, y)$, yukarıdaki gibi $\theta$ açısının ikinci kenarı üzerinde, $r = OP$ olan bir nokta olsun. O zaman sinüs, kosinüs ve tanjant şöyle tanımlanır:
-$$ \sin \theta = \frac{y}{r}, \qquad \cos \theta = \frac{x}{r}, \qquad \tan \theta = \frac{y}{x} \quad \text{eğer } x \ne 0 . $$
+$$ \sin \theta = \frac{y}{r}, \qquad \cos \theta = \frac{x}{r}, \qquad \tan \theta = \frac{y}{x} \quad \text{koşul: } x \ne 0 . $$
 :::
 
 Değerler $P$'nin seçimine bağlı değildir. Aynı kenarın başka bir noktası $k > 0$ olmak üzere $P' = (kx, ky)$'dir ve uzaklığı $kr$'dir. $k$ çarpanı her oranda sadeleşir.
@@ -23,7 +23,7 @@ Dar açı için bu tanım, Bölüm 1'deki oranları verir. $Q = (x, 0)$ olsun. $
 
 $\theta = 90^\circ$ için ikinci kenar pozitif $y$ eksenidir ve $P = (0, 1)$ alabiliriz. Böylece $\sin 90^\circ = 1$ ve $\cos 90^\circ = 0$ olur. $90^\circ$'nin tanjantı tanımlı değildir.
 
-Geniş açıda $P$, $y$ ekseninin solundadır, yani $x < 0$ olur (@fig:law-obtuse). Nokta hâlâ $x$ ekseninin üstündedir, yani $y > 0$ olur.
+Geniş açıda $P$, $y$ ekseninin solundadır, yani $x < 0$ olur (@fig:law-obtuse). Nokta hâlâ $x$ ekseninin yukarısındadır, yani $y > 0$ olur.
 
 ::: figure fig:law-obtuse {fig=s19-law-obtuse width=0.6}
 Geniş bir $\theta$ açısı ve ikinci kenarı üzerinde $x < 0$ olan bir $P(x, y)$ noktası. $P'(-x, y)$ noktası, yani $P$'nin $y$ eksenine göre yansıması, $180^\circ - \theta$ dar açısının ikinci kenarı üzerindedir.
@@ -40,7 +40,7 @@ Böylece $0^\circ$ ile $180^\circ$ arasındaki her açı için:
 @fig:law-obtuse içindeki yansıma, geniş bir açının değerlerini dar bir açının değerlerinden verir.
 
 ::: proposition prop:law-supplement (Bütünler açılar)
-$0^\circ < \theta < 180^\circ$ için şu eşitlikler vardır:
+$0^\circ < \theta < 180^\circ$ için şu eşitlikler geçerlidir:
 $$ \sin(180^\circ - \theta) = \sin \theta, \qquad \cos(180^\circ - \theta) = -\cos \theta , $$
 ve $\theta \ne 90^\circ$ iken $\tan(180^\circ - \theta) = -\tan \theta$.
 :::
@@ -73,7 +73,7 @@ Bir üçgende $\sin B = 0.8$ ise $B \approx 53.13^\circ$ ya da $B \approx 126.87
 
 Kosinüste böyle bir sorun yoktur.
 
-::: proposition prop:law-cosine-fixes (Kosinüs açıyı belirler)
+::: proposition prop:law-cosine-fixes (Üçgenin bir açısını kosinüsü belirler)
 $0^\circ < \alpha < \beta < 180^\circ$ ise $\cos \alpha > \cos \beta$ olur. Bu yüzden $0^\circ$ ile $180^\circ$ arasındaki iki farklı açının kosinüsleri farklıdır.
 :::
 

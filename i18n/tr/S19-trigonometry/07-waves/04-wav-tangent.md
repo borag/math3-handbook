@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\tan x = \frac{\sin x}{\cos x}$ tanjantı, $\cos x = 0$ olan noktalarda, yani $x = \frac{\pi}{2} + k\pi$ için tanımsızdır. Bu noktaların yakınında kosinüs küçüktür ve tanjant büyüktür. Bu kısımda grafiği çizeriz ve S17'deki tanımla grafiğin düşey asimptotları olduğunu ispatlarız.
+$\tan x = \frac{\sin x}{\cos x}$ tanjantı, $\cos x = 0$ olan noktalarda, yani $x = \frac{\pi}{2} + k\pi$ için tanımsızdır. Bu noktaların yakınında kosinüs 0'a yakındır ve tanjantın mutlak değeri çok büyüktür. Bu kısımda grafiği çizeriz ve S17'deki tanımla grafiğin düşey asimptotları olduğunu ispatlarız.
 
 ## Periyot, sıfırlar ve simetri
 
@@ -31,14 +31,14 @@ Demek ki tanjant, sinüsün iki katı sıklıkta kendini tekrar eder. Grafiğini
 :::
 
 ::: proof
-(a) $0 < a < b$ ise ikisi de dar açıdır ve @prop:rtt-increasing ile $\tan a < \tan b$ olur. $a = 0$ ise $\sin b > 0$ ve $\cos b > 0$ olduğundan $\tan b > 0 = \tan a$ olur. $a < b \le 0$ için @prop:wav-increasing önermesinin ispatındaki gibi tek olma özelliğini kullanın. $a < 0 < b$ ise $\tan a < 0 < \tan b$ olur.
+(a) $0 < a < b$ ise ikisi de dar açıdır ve @prop:rtt-increasing ile $\tan a < \tan b$ olur. $a = 0$ ise $\sin b > 0$ ve $\cos b > 0$ olduğundan $\tan b > 0 = \tan a$ olur. $a < b \le 0$ için, @prop:wav-increasing önermesinin ispatındaki gibi, tanjantın tek fonksiyon olmasını kullanın. $a < 0 < b$ ise $\tan a < 0 < \tan b$ olur.
 
-(b) $r = \sqrt{1 + m^2}$ ve $Q = \left(\frac{1}{r}, \frac{m}{r}\right)$ olsun. Uzaklık formülüyle $OQ = \frac{\sqrt{1 + m^2}}{r} = 1$ olur. Yani $Q$ birim çember üzerindedir ve birinci koordinatı pozitiftir. @prop:wav-range önermesinin ispatındaki gibi, $-\frac{\pi}{2} < t < \frac{\pi}{2}$ olan bir $t$ sayısı için $Q = P(t)$ olur. O zaman $\tan t = \frac{m/r}{1/r} = m$ olur. (a) şıkkına göre aralıktaki iki farklı sayının tanjantları farklıdır, bu yüzden $t$ tektir.
+(b) $r = \sqrt{1 + m^2}$ ve $Q = \left(\frac{1}{r}, \frac{m}{r}\right)$ olsun. Uzaklık formülüyle $OQ = \frac{\sqrt{1 + m^2}}{r} = 1$ olur. Yani $Q$ birim çember üzerindedir ve birinci koordinatı pozitiftir. @prop:wav-range önermesinin ispatındaki gibi, $-\frac{\pi}{2} < t < \frac{\pi}{2}$ olan bir $t$ sayısı için $Q = P(t)$ olur. O zaman $\tan t = \frac{m/r}{1/r} = m$ olur. (a) maddesine göre aralıktaki iki farklı sayının tanjantları farklıdır, bu yüzden $t$ tektir.
 :::
 
-\(b) şıkkı @prop:uci-slope önermesinden de çıkar: orijinden geçen $y = mx$ doğrusunun $-\frac{\pi}{2}$ ile $\frac{\pi}{2}$ arasında bir eğim açısı $t$ vardır ve eğimi $m$, $\tan t$'ye eşittir. Yani tanjantın değerleri, sinüsün ve kosinüsün değerlerinden farklı olarak, bütün sayı doğrusunu doldurur.
+\(b) maddesi @prop:uci-slope önermesinden de çıkar: orijinden geçen $y = mx$ doğrusunun eğim açısı $\alpha$ için $m = \tan\alpha$'dır. $\alpha < \frac{\pi}{2}$ ise $t = \alpha$, $\alpha > \frac{\pi}{2}$ ise $t = \alpha - \pi$ alınır. Yani tanjantın değerleri, sinüsün ve kosinüsün değerlerinden farklı olarak, bütün sayı doğrusunu doldurur.
 
-Derece cinsinden (a) şıkkı, tanjantın $(-90^\circ, 90^\circ)$ aralığında arttığını söyler. Bölüm 9'da bu, bu aralıktaki iki açıyı tanjantlarıyla karşılaştırmamızı sağlar.
+Derece cinsinden (a) maddesi, tanjantın $(-90^\circ, 90^\circ)$ aralığında arttığını söyler. Bölüm 9'da bu, bu aralıktaki iki açıyı tanjantlarıyla karşılaştırmamızı sağlar.
 
 ## Asimptotlar
 
@@ -51,12 +51,12 @@ Her $k$ tam sayısı için $x = \frac{\pi}{2} + k\pi$ doğrusu, $y = \tan x$ gra
 
 Önce $\sin x > \frac12$ olur. $\frac{\pi}{6} < x \le \frac{\pi}{2}$ için bu, $\sin\frac{\pi}{6} = \frac12$ olduğundan @prop:wav-increasing ile doğrudur. $\frac{\pi}{2} < x < \frac{5\pi}{6}$ için $\sin x = \sin(\pi - x)$ eşitliğini kullanın; burada $\pi - x$, $\frac{\pi}{6}$ ile $\frac{\pi}{2}$ arasındadır.
 
-İkinci olarak, @prop:rad-symmetry ile $\cos x = \sin\left(\frac{\pi}{2} - x\right)$ olur. Böylece @cor:rad-sin-bound ile $|\cos x| \le |x - a|$ olur ve $\cos x \ne 0$ olur. Dolayısıyla şu eşitsizlik vardır:
+İkinci olarak, @prop:rad-symmetry ile $\cos x = \sin\left(\frac{\pi}{2} - x\right)$ olur. Böylece @cor:rad-sin-bound ile $|\cos x| \le |x - a|$ olur ve $\cos x \ne 0$ olur. Dolayısıyla şu eşitsizlik geçerlidir:
 $$ |\tan x| = \frac{\sin x}{|\cos x|} > \frac{1}{2|x - a|} . $$
 Şimdi $M > 0$ olsun ve $\delta$, $\frac{\pi}{3}$ ile $\frac{1}{2M}$ sayılarından küçüğü olsun. $0 < |x - a| < \delta$ ise $|\tan x| > \frac{1}{2\delta} \ge M$ olur. Bu, @def:rfn-vertical tanımıdır.
 :::
 
-$\frac{\pi}{2}$'nin solunda kosinüs pozitiftir, bu yüzden tanjant büyük ve pozitiftir. Sağında ise büyük ve negatiftir. @fig:wav-tangent içindeki resim grafiğin üç kolunu gösteriyor. Her kol, solundaki asimptottan sağındaki asimptota doğru yükselir ve merkezinde bir sıfırdan geçer.
+$x$, $\frac{\pi}{2}$'ye soldan yaklaşırken kosinüs pozitiftir ve tanjant istenildiği kadar büyür. Sağdan yaklaşırken tanjant negatiftir ve mutlak değeri istenildiği kadar büyür. @fig:wav-tangent içindeki resim grafiğin üç kolunu gösteriyor. Her kol, solundaki asimptottan sağındaki asimptota doğru yükselir ve merkezinde bir sıfırdan geçer.
 
 ::: figure fig:wav-tangent {fig=s19-wav-tangent width=0.7}
 $-\frac{3\pi}{2} < x < \frac{3\pi}{2}$ için $y = \tan x$ grafiği; asimptotlar kesikli çizgiyle gösterilmiştir. Üç kol, $\pi$ kadar ötelenmiş birbirinin kopyalarıdır.
@@ -69,7 +69,7 @@ $\tan x = 1$ olan bütün $x$ değerlerini bulun.
 :::
 
 ::: pitfall pit:wav-tan-connect (Kolları birleştirmeyin)
-Bir grafik çizici $x = \frac{\pi}{2}$ noktasında, bir kolun tepesinden sonraki kolun dibine kadar neredeyse düşey bir doğru çizebilir. Bu doğru grafiğin parçası değildir. Tanjantın $\frac{\pi}{2}$ noktasında değeri yoktur ve orada büyük pozitif değerlerden büyük negatif değerlere sıçrar.
+Grafik çizen bir program $x = \frac{\pi}{2}$ noktasında, bir kolun tepesinden sonraki kolun dibine kadar neredeyse düşey bir doğru çizebilir. Bu doğru grafiğin parçası değildir. Tanjant $\frac{\pi}{2}$ noktasında tanımsızdır ve orada çok büyük pozitif değerlerden, mutlak değeri çok büyük negatif değerlere geçer.
 :::
 
 ::: check chk:wav-tangent

@@ -51,7 +51,7 @@ Bu özdeşlikleri ispatlayın. Her biri, iki tarafın da tanımlı olduğu yerle
 
 (b) $\sin^4 x$ için aynı türden bir formül bulun.
 
-(c) Cevaplarınızı @exr:dha-identities alıştırmasının (b) şıkkıyla kontrol edin.
+(c) Cevaplarınızı @exr:dha-identities alıştırmasının (b) maddesiyle kontrol edin.
 :::
 
 ::: exercise exr:dha-range {level=2}
@@ -131,7 +131,7 @@ $c = \cos 36^\circ$ ve $d = \cos 72^\circ$ yazın. Bu alıştırma, $c$ ve $d$ d
 ::: exercise exr:dha-nested-roots {level=3}
 (a) $0 \le x \le \pi$ için $2\cos\frac{x}{2} = \sqrt{2 + 2\cos x}$ olduğunu gösterin.
 
-(b) (a) şıkkını kullanarak $2\cos\frac{\pi}{8} = \sqrt{2 + \sqrt2}$ ve $2\cos\frac{\pi}{16} = \sqrt{2 + \sqrt{2 + \sqrt2}}$ olduğunu gösterin.
+(b) (a) maddesini kullanarak $2\cos\frac{\pi}{8} = \sqrt{2 + \sqrt2}$ ve $2\cos\frac{\pi}{16} = \sqrt{2 + \sqrt{2 + \sqrt2}}$ olduğunu gösterin.
 
 (c) Arşimet, bir çemberin içindeki düzgün çokgenin kenar sayısını tekrar tekrar ikiye katladı. Birim çemberdeki $2^k$ kenarlı düzgün çokgenin çevre uzunluğu $2^{k + 1}\sin\frac{\pi}{2^k}$ değerindedir. $k = 3$ ve $k = 4$ için çevre uzunluğunun yarısını dört ondalık basamakla bulun ve $\pi$ ile karşılaştırın.
 :::
@@ -140,7 +140,7 @@ $c = \cos 36^\circ$ ve $d = \cos 72^\circ$ yazın. Bu alıştırma, $c$ ve $d$ d
 (a) Her $n \ge 1$ doğal sayısı ve her $x$ açısı için şu eşitliği ispatlayın:
 $$ \sin x = 2^n \sin\frac{x}{2^n} \cos\frac{x}{2} \cos\frac{x}{4} \cdots \cos\frac{x}{2^n} . $$
 
-\(b) $x = \frac{\pi}{2}$ alın. @exr:dha-nested-roots alıştırmasının (c) şıkkını kullanarak, daha çok çarpan alındıkça şu çarpımın neden $\frac{2}{\pi}$ değerine gittikçe yaklaştığını açıklayın:
+\(b) $x = \frac{\pi}{2}$ alın. @exr:dha-nested-roots alıştırmasının (c) maddesini kullanarak, daha çok çarpan alındıkça şu çarpımın neden $\frac{2}{\pi}$ değerine gittikçe yaklaştığını açıklayın:
 $$ \frac{\sqrt2}{2} \cdot \frac{\sqrt{2 + \sqrt2}}{2} \cdot \frac{\sqrt{2 + \sqrt{2 + \sqrt2}}}{2} \cdots $$
 
 (c) İlk dört çarpanın çarpımını dört ondalık basamakla hesaplayın ve $\frac{2}{\pi}$ ile karşılaştırın.

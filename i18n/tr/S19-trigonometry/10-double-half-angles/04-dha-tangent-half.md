@@ -6,12 +6,12 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir açının sinüsü ile kosinüsü $\sin^2 x + \cos^2 x = 1$ ile birbirine bağlıdır ve birini ötekinden bulmak için bir karekök alırız. Bu kısımda ikisini de karekök kullanmadan tek bir $t$ sayısıyla yazacağız. Sonra bunu, kenar uzunlukları doğal sayı olan bütün dik üçgenleri bulmak için kullanacağız.
+Bir açının sinüsü ile kosinüsü $\sin^2 x + \cos^2 x = 1$ ile birbirine bağlıdır ve birini ötekinden bulmak için bir karekök alırız. Bu kısımda ikisini de karekök kullanmadan tek bir $t$ sayısıyla yazacağız. Sonra bununla, kenar uzunlukları doğal sayı olan her dik üçgenin benzerini veren bir kural bulacağız.
 
 ## Sinüs ve kosinüs, $t$ cinsinden kesirler olarak
 
 ::: theorem thm:dha-t ($t$ cinsinden sinüs ve kosinüs)
-$x$, $\cos\frac{x}{2} \ne 0$ olan bir açı olsun ve $t = \tan\frac{x}{2}$ olsun. O zaman şu eşitlikler vardır:
+$x$, $\cos\frac{x}{2} \ne 0$ olan bir açı olsun ve $t = \tan\frac{x}{2}$ olsun. O zaman şu eşitlikler geçerlidir:
 $$ \sin x = \frac{2t}{1 + t^2} , \qquad \cos x = \frac{1 - t^2}{1 + t^2} , $$ {#eq:dha-t}
 ve ayrıca $\cos x \ne 0$ ise $\tan x = \frac{2t}{1 - t^2}$ olur.
 :::
@@ -31,7 +31,7 @@ Hiç karekök gerekmedi ve hiçbir işaret seçmek gerekmedi.
 :::
 
 ::: pitfall pit:dha-lost-pi ($t$'nin kaçırdığı açı)
-$t = \tan\frac{x}{2}$ değeri $x = \pi$ için yoktur. Bu yüzden $t$ ile çalışan bir yöntem, bir denklemin $x = \pi$ çözümünü bulamaz. Örneğin $\sin x + \cos x = -1$ denklemi $2t + 1 - t^2 = -1 - t^2$ olur, yani $t = -1$ ve $x = -\frac{\pi}{2}$ bulunur. Ama $x = \pi$ da bir çözümdür. $x = \pi$ değerini her zaman ayrıca deneyin.
+$t = \tan\frac{x}{2}$ değeri $x = \pi$ için tanımsızdır. Bu yüzden $t$ ile çalışan bir yöntem, bir denklemin $x = \pi$ çözümünü bulamaz. Örneğin $\sin x + \cos x = -1$ denklemi $2t + 1 - t^2 = -1 - t^2$ olur, yani $t = -1$ ve $x = -\frac{\pi}{2}$ bulunur. Ama $x = \pi$ da bir çözümdür. $x = \pi$ değerini her zaman ayrıca deneyin.
 :::
 
 ## Koordinatları rasyonel olan çember noktaları

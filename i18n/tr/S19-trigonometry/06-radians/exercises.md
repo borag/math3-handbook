@@ -13,7 +13,7 @@ Radyana çevirin, sonucu $\pi$ cinsinden tam olarak yazın.
 :::
 
 ::: exercise exr:rad-to-degrees {level=1}
-Dereceye çevirin. Cevap tam değilse iki ondalık basamağa kadar yazın.
+Dereceye çevirin. Cevap tam değilse iki ondalık basamağa yuvarlayarak yazın.
 
 (a) $\frac{\pi}{9}$ (b) $\frac{5\pi}{4}$ (c) $-\frac{2\pi}{3}$ (d) $\frac{11\pi}{6}$ (e) $0.5$ (f) $4$
 :::
@@ -49,11 +49,11 @@ Bir saatin yelkovanı 12 cm uzunluğundadır.
 :::
 
 ::: exercise exr:rad-latitude {level=2}
-Ho Chi Minh Şehri yaklaşık $10.8^\circ$ kuzey enleminde, Hanoi ise yaklaşık $21.0^\circ$ kuzey enlemindedir. İki şehrin aynı meridyen üzerinde olduğunu ve Dünya'nın yarıçapının 6371 km olduğunu alın. İki şehir arasındaki uzaklığı meridyen boyunca bulun.
+Antakya yaklaşık $36.2^\circ$ kuzey enleminde, Samsun ise yaklaşık $41.3^\circ$ kuzey enlemindedir. İki şehrin aynı meridyen üzerinde olduğunu ve Dünya'nın yarıçapının 6371 km olduğunu alın. İki şehir arasındaki uzaklığı meridyen boyunca bulun.
 :::
 
 ::: exercise exr:rad-eratosthenes {level=2}
-Yazın bir günü öğle vakti Güneş, Syene kasabasının tam tepesindeydi. Aynı anda, 5000 stadion kuzeyde bulunan İskenderiye'de Güneş ışınları, düşey bir çubukla tam dönüşün $\frac{1}{50}$'i kadar bir açı yaptı. Güneş ışınları paraleldir. Dünya'nın çevresini stadion cinsinden, açıyı da derece ve radyan cinsinden bulun.
+Yaz gün dönümünde öğle vakti Güneş, Syene kasabasının tam tepesindeydi. Aynı anda, 5000 stadion kuzeyde bulunan İskenderiye'de Güneş ışınları, düşey bir çubukla tam dönüşün $\frac{1}{50}$'i kadar bir açı yaptı. Güneş ışınları paraleldir. Dünya'nın çevresini stadion cinsinden, açıyı da derece ve radyan cinsinden bulun.
 :::
 
 ::: exercise exr:rad-chain {level=2}
@@ -67,7 +67,7 @@ Bir bisikletin ön dişlisinin yarıçapı 10 cm, arka dişlisinin yarıçapı 4
 :::
 
 ::: exercise exr:rad-calculator {level=2}
-Önce bölgeyi ve işaretleri bulun. Sonra hesap makinesini radyan kipinde kullanarak değerleri üç ondalık basamağa kadar bulun.
+Önce bölgeyi ve işaretleri bulun. Sonra hesap makinesini radyan kipinde kullanarak değerleri üç ondalık basamağa yuvarlayarak bulun.
 
 (a) $\sin 5$, $\cos 5$ ve $\tan 5$ (b) $\cos(-2.5)$
 :::
@@ -129,7 +129,7 @@ Yarıçapı $r$ olan bir çemberin bir kirişi, bir daire parçasını, yani kir
 
 (b) $r = 10$ ve $\theta = \frac{\pi}{3}$ için alanı bulun.
 
-(c) (a) şıkkındaki alanın neden pozitif olduğunu @thm:rad-squeeze teoremiyle açıklayın.
+(c) (a) maddesindeki alanın neden pozitif olduğunu @thm:rad-squeeze teoremiyle açıklayın.
 :::
 
 ::: exercise exr:rad-lipschitz {level=4}

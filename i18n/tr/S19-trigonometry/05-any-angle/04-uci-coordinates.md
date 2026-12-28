@@ -11,10 +11,10 @@ Birim çemberin yarıçapı 1'dir ama dönme dolabın koltuğu yarıçapı 10 ol
 ## Bir uzaklık ve bir açıyla verilen nokta
 
 ::: proposition prop:uci-point (Bir uzaklık ve bir açıdan koordinatlar)
-$Q$, $\theta$ açısının bitiş kenarı üzerinde, $O$'ya $r > 0$ uzaklığında bir nokta olsun. Bu durumda şu eşitlik vardır:
+$Q$, $\theta$ açısının bitiş kenarı üzerinde, $O$'ya $r > 0$ uzaklığında bir nokta olsun. Bu durumda şu eşitlik geçerlidir:
 $$ Q = (r\cos\theta, r\sin\theta). $$
-Tersine, $Q = (x, y) \ne O$ ise ve $\theta$, bitiş kenarı $OQ$ ışını olan bir açı ise $r = \sqrt{x^2 + y^2}$ olur ve şu eşitlikler vardır:
-$$ \cos\theta = \frac{x}{r}, \qquad \sin\theta = \frac{y}{r}, \qquad \tan\theta = \frac{y}{x} \quad \text{eğer } x \ne 0. $$
+Tersine, $Q = (x, y) \ne O$ ise ve $\theta$, bitiş kenarı $OQ$ ışını olan bir açı ise $r = \sqrt{x^2 + y^2}$ olur ve şu eşitlikler geçerlidir:
+$$ \cos\theta = \frac{x}{r}, \qquad \sin\theta = \frac{y}{r}, \qquad \tan\theta = \frac{y}{x} \quad \text{koşul: } x \ne 0. $$
 :::
 
 ::: proof
@@ -33,7 +33,7 @@ $Q(-3, 4)$ noktası $O$'ya $r = 5$ uzaklığındadır. $OQ$ ışını birim çem
 (b) $Q = (-3, 4)$ için $r = 5$, $\cos\theta = -\frac35$, $\sin\theta = \frac45$ ve $\tan\theta = -\frac43$ bulunur. Açı ikinci bölgededir. $\tan\theta' = \frac43$ olan dar açı yaklaşık $53.13^\circ$'dir, dolayısıyla $\theta \approx 180^\circ - 53.13^\circ = 126.87^\circ$ olur.
 :::
 
-Şimdi bölümün sorusunu cevaplayabiliriz. @fig:uci-opening içindeki koltuk, merkezden 10 uzaklıktadır ve $\theta$'nın bitiş kenarı üzerindedir. Bu yüzden merkezin $10\sin\theta$ kadar üstündedir ve her $\theta$ açısı için yerden $12 + 10\sin\theta$ yüksektedir. $150^\circ$'lik dönüşten sonra yükseklik $12 + 10 \cdot \frac12 = 17$ m, $270^\circ$'lik dönüşten sonra ise $12 - 10 = 2$ m olur. Bu en alçak noktadır.
+Şimdi bölümün sorusunu cevaplayabiliriz. @fig:uci-opening içindeki koltuk, merkezden 10 uzaklıktadır ve $\theta$'nın bitiş kenarı üzerindedir. Bu yüzden merkezin $10\sin\theta$ kadar yukarısındadır ve her $\theta$ açısı için yerden $12 + 10\sin\theta$ yüksektedir. $150^\circ$'lik dönüşten sonra yükseklik $12 + 10 \cdot \frac12 = 17$ m, $270^\circ$'lik dönüşten sonra ise $12 - 10 = 2$ m olur. Bu en alçak noktadır.
 
 ## Bir doğrunun eğimi
 
@@ -44,7 +44,7 @@ Bir doğrunun **eğim açısı**, $0^\circ \le \alpha < 180^\circ$ olacak şekil
 :::
 
 ::: proposition prop:uci-slope (Eğim ve eğim açısı)
-Eğim açısı $\alpha$ olan düşey olmayan bir doğrunun eğimi $m = \tan\alpha$'dır. Düşey bir doğru için $\alpha = 90^\circ$'dir ve eğimi yoktur.
+Eğim açısı $\alpha$ olan düşey olmayan bir doğrunun eğimi $m = \tan\alpha$'dır. Düşey bir doğru için $\alpha = 90^\circ$'dir ve eğim tanımsızdır.
 :::
 
 ::: proof
@@ -71,7 +71,7 @@ Her $\theta$ açısı için $\cos(\theta + 90^\circ) = -\sin\theta$ ve $\sin(\th
 $O$ etrafında saat yönünün tersine çeyrek dönüş, $\theta$'nın bitiş kenarını $\theta + 90^\circ$'nin bitiş kenarına götürür. Dolayısıyla $P(\theta) = (\cos\theta, \sin\theta)$ noktasını $P(\theta + 90^\circ)$ noktasına götürür. @prop:mov-quarter-turn önermesine göre bu dönüş $(x, y)$ noktasını $(-y, x)$ noktasına götürür, dolayısıyla $P(\theta + 90^\circ) = (-\sin\theta, \cos\theta)$ olur.
 :::
 
-Bu önerme, S14, Bölüm 5'teki bir olgunun ikinci bir ispatını verir: dik doğruların eğimlerinin çarpımı $-1$'dir. Bir doğrunun eğim açısı $0^\circ < \alpha < 90^\circ$ olacak biçimde $\alpha$ ise, ona dik doğrunun açısı $\alpha + 90^\circ$'dir. Eğimi $\frac{\sin(\alpha + 90^\circ)}{\cos(\alpha + 90^\circ)} = \frac{\cos\alpha}{-\sin\alpha} = -\frac{1}{\tan\alpha}$ olur.
+Bu önerme, S14, Bölüm 5'teki bir sonucun ikinci bir ispatını verir: dik doğruların eğimlerinin çarpımı $-1$'dir. Bir doğrunun eğim açısı $0^\circ < \alpha < 90^\circ$ olacak biçimde $\alpha$ ise, ona dik doğrunun açısı $\alpha + 90^\circ$'dir. Eğimi $\frac{\sin(\alpha + 90^\circ)}{\cos(\alpha + 90^\circ)} = \frac{\cos\alpha}{-\sin\alpha} = -\frac{1}{\tan\alpha}$ olur.
 
 ::: pitfall pit:uci-arctan-quadrant (Hesap makinesi tek bir açı verir)
 $Q = (-3, -4)$ için $\tan\theta = \frac{-4}{-3} = \frac43$ olur ve hesap makinesinin ters tanjant tuşu yaklaşık $53.13^\circ$ verir. Ama $Q$ üçüncü bölgededir, dolayısıyla $\theta \approx 180^\circ + 53.13^\circ = 233.13^\circ$ olur. Tanjant değeri iki bölgeyi birbirinden ayıramaz, çünkü $\tan(180^\circ + \theta) = \tan\theta$. Önce $x$ ve $y$'nin işaretlerine bakın.

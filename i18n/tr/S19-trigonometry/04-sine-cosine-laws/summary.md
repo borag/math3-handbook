@@ -8,7 +8,7 @@ reviewed_by: ""
 
 1. $0^\circ < \theta < 180^\circ$ için açıyı orijine, bir kenarı pozitif $x$ ekseni üzerinde olacak şekilde yerleştirin ve ikinci kenarı üzerinde orijine uzaklığı $r$ olan bir $(x, y)$ noktası alın. O zaman $\sin \theta = \frac{y}{r}$, $\cos \theta = \frac{x}{r}$ ve $\tan \theta = \frac{y}{x}$ olur. Dar açılar için bunlar Bölüm 1'deki oranlardır.
 2. $\sin(180^\circ - \theta) = \sin \theta$ ve $\cos(180^\circ - \theta) = -\cos \theta$. Geniş açının kosinüsü negatiftir ve $\sin 90^\circ = 1$, $\cos 90^\circ = 0$.
-3. Bir üçgenin iki açısının sinüsü aynı olabilir: $\theta$ ve $180^\circ - \theta$. Farklı açıların kosinüsleri farklıdır.
+3. $0^\circ$ ile $180^\circ$ arasındaki iki farklı açının sinüsü aynı olabilir: $\theta$ ve $180^\circ - \theta$. Bu aralıktaki farklı açıların kosinüsleri ise farklıdır.
 4. Bir üçgenin alanı $\frac12 ab \sin C$ ile bulunur: iki kenar ile aralarındaki açının sinüsünün çarpımının yarısı.
 5. Sinüs teoremi: $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = 2R$. Burada $R$, çevrel çemberin yarıçapıdır.
 6. Kosinüs teoremi: $c^2 = a^2 + b^2 - 2ab \cos C$. $C = 90^\circ$ için bu, Pisagor bağıntısıdır.

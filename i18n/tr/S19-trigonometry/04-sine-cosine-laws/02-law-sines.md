@@ -38,10 +38,10 @@ Düzgün bir sekizgenin sekiz köşesi yarıçapı 1 olan bir çember üzerinded
 
 ## Sinüs teoremi
 
-Alanın üç biçimi birbirine eşittir. Bu basit olgu ilk teoremi verir.
+Alanın üç biçimi birbirine eşittir. Bu basit sonuç ilk teoremi verir.
 
 ::: theorem thm:law-sines (Sinüs teoremi)
-Her $ABC$ üçgeninde şu eşitlik vardır:
+Her $ABC$ üçgeninde şu eşitlik geçerlidir:
 $$ \frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} . $$ {#eq:law-sines}
 :::
 
@@ -49,7 +49,7 @@ $$ \frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} . $$ {#eq:law-sines}
 @prop:law-area uyarınca $\frac12 bc \sin A = \frac12 ca \sin B = \frac12 ab \sin C$ olur. Her terimi $\frac12 abc$ ile bölün. Bu, $\frac{\sin A}{a} = \frac{\sin B}{b} = \frac{\sin C}{c}$ eşitliğini verir. Bu sayıların hepsi pozitiftir, bu yüzden tersleri alabiliriz.
 :::
 
-**Sinüs teoremi**, bir üçgenin kenarlarının, karşılarındaki açıların sinüsleriyle aynı oranda olduğunu söyler. Daha büyük bir açının karşısındaki kenar da daha büyüktür, S16 bunu ispatlamıştı (@thm:iso-larger-side), ama kenarlar açıların oranında değildir. Sinüslerin oranındadırlar.
+**Sinüs teoremi**, bir üçgenin kenarlarının, karşılarındaki açıların sinüsleriyle orantılı olduğunu söyler. Daha büyük bir açının karşısındaki kenar da daha büyüktür, S16 bunu ispatlamıştı (@thm:iso-larger-side), ama kenarlar açılarla değil, açıların sinüsleriyle orantılıdır.
 
 ::: example ex:law-asa (İki açı ve bir kenar)
 Bir üçgende $A = 40^\circ$, $B = 65^\circ$ ve $c = 12$'dir. Diğer kenarları bulun.
@@ -69,7 +69,7 @@ $T$ köşesindeki açı $180^\circ - 52^\circ - 71^\circ = 57^\circ$'dir. $ABT$ 
 $\frac{a}{\sin A}$ ortak oranının bir anlamı vardır. Her üçgenin bir çevrel çemberi, yani üç köşesinden geçen çemberi vardır (@def:ctr-circumcentre). Yarıçapı $R$ olsun.
 
 ::: theorem thm:law-sines-circle (Ortak oran çapa eşittir)
-Çevrel çemberinin yarıçapı $R$ olan her $ABC$ üçgeninde şu eşitlik vardır:
+Çevrel çemberinin yarıçapı $R$ olan her $ABC$ üçgeninde şu eşitlik geçerlidir:
 $$ \frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = 2R . $$
 :::
 

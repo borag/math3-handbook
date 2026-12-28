@@ -12,7 +12,7 @@ reviewed_by: ""
 Uzunluğu 5 m olan bir merdiven, yerle $70^\circ$'lik açı yaparak bir duvara dayanmıştır. Merdiven, duvar ve zemin bir dik üçgen oluşturur. $h$ yüksekliği bilinmiyor.
 :::
 
-$70^\circ$'lik bir açısı olan her dik üçgenin şekli aynıdır. Yalnızca büyüklüğü değişir. Bu yüzden merdivenin ulaştığı yükseklik, uzunluğunun sabit bir kesridir ve bu kesir $70^\circ$'lik açıya aittir. Bu bölümde bu kesirlere ad veriyoruz: bir açının sinüsü, kosinüsü ve tanjantı. Bir hesap makinesi bunları her açı için bilir. Bunlarla bir dik üçgenin bütün kenarlarını ve açılarını, iki parçasından yola çıkarak bulabiliriz.
+$70^\circ$'lik bir açısı olan her dik üçgenin şekli aynıdır. Yalnızca büyüklüğü değişir. Bu yüzden merdivenin ulaştığı yüksekliğin uzunluğuna oranı sabittir ve bu oran $70^\circ$'lik açıya aittir. Bu bölümde bu oranlara ad veriyoruz: bir açının sinüsü, kosinüsü ve tanjantı. Bir hesap makinesi bunları her açı için bilir. Bunlarla bir dik üçgenin bütün kenarlarını ve açılarını, biri kenar olan iki elemanından bulabiliriz.
 
 ::: note {for=teachers}
 Kısım 1, bir dik üçgenin kenarlarını bir dar açıdan bakarak adlandırır ve S16'daki AA benzerlik kuralıyla kenar oranlarının yalnızca açıya bağlı olduğunu ispatlar. Kısım 2 bir dar açının sinüsünü, kosinüsünü ve tanjantını tanımlar ve $\sin^2 A + \cos^2 A = 1$ eşitliğini Pisagor bağıntısından ispatlar. Kısım 3 bir açının ve onun tümlerinin oranlarını ilişkilendirir, sinüsün ve tanjantın açıyla birlikte arttığını ispatlar. Böylece bir dar açı, oranlarından herhangi biriyle belirlenir. Kısım 4 dik üçgenleri, derece kipindeki bir hesap makinesiyle çözer. Buradaki tanımlar yalnızca dar açılar içindir. Bölüm 4 bunları geniş açılara, Bölüm 5 bütün açılara genişletir ve bu sonraki tanımlar buradakilerle uyumludur.
@@ -26,7 +26,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 2. kenar oranlarının neden yalnızca açıya bağlı olduğunu benzer üçgenlerle açıklamak;
 3. bir dar açının sinüsünü, kosinüsünü ve tanjantını kenarlardan bulmak, diğer iki oranı da bunlardan birinden bulmak;
 4. $\sin(90^\circ - A) = \cos A$ eşitliğini kullanmak ve iki açının oranlarını hesap makinesi olmadan karşılaştırmak;
-5. bir dik üçgeni, bir kenardan ve bir parçadan daha yola çıkarak, derece kipindeki bir hesap makinesiyle çözmek.
+5. bir dik üçgeni, bir kenardan ve bir elemandan daha yola çıkarak, derece kipindeki bir hesap makinesiyle çözmek.
 
 ## Başlamadan önce
 

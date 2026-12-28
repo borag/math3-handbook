@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 7'de bir limandaki suyun metre cinsinden derinliği için gece yarısından $t$ saat sonrasını veren bir model bulduk:
+Bölüm 7'de, bir limandaki suyun gece yarısından $t$ saat sonraki derinliğini metre cinsinden veren bir model bulduk:
 $$ d(t) = 2.7 + 1.9\cos\frac{2\pi(t - 3)}{12.4} . $$
-Bir teknenin 2 m derinliğe ihtiyacı var. Tekne limana hangi saatlerde girebilir? @fig:teq-tide içindeki resim cevabı grafik üzerinde gösterir: dalga $d = 2$ doğrusunun üstünde olduğu sürece tekne girebilir. Kesin saatleri bulmak için $d(t) = 2$ denklemini çözmemiz gerekir. Bu denklem şudur:
+Bir teknenin 2 m derinliğe ihtiyacı var. Tekne limana hangi saatlerde girebilir? @fig:teq-tide içindeki resim cevabı grafik üzerinde gösterir: dalga $d = 2$ doğrusunun yukarısında olduğu sürece tekne girebilir. Saatleri hesapla bulmak için $d(t) = 2$ denklemini çözmemiz gerekir. Bu denklem şudur:
 $$ \cos\frac{2\pi(t - 3)}{12.4} = -\frac{0.7}{1.9} . $$
 
 ::: figure fig:teq-tide {fig=s19-teq-tide width=0.9}

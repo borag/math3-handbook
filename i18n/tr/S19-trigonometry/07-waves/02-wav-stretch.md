@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Dönme dolabın dalgası orta çizgisinin 10 m üstünde ve altında salınır ve her 8 dakikada bir tekrarlanır. $y = \sin x$ dalgası 1 birim salınır ve her $2\pi$'de bir tekrarlanır. Bu kısımda bu iki sayıyı S17'deki uzatmalarla değiştiriyoruz.
+Dönme dolabın dalgası orta çizgisinin 10 m yukarısında ve aşağısında salınır ve her 8 dakikada bir tekrarlanır. $y = \sin x$ dalgası 1 birim salınır ve her $2\pi$'de bir tekrarlanır. Bu kısımda bu iki sayıyı S17'deki uzatmalarla değiştiriyoruz.
 
 ## Genlik
 
@@ -56,7 +56,7 @@ La notasını veren bir diyapazon, kulağın yakınındaki hava basıncını san
 
 ## Bir periyodu çizmek
 
-$A > 0$ ve $B > 0$ olmak üzere $y = A\sin Bx$ grafiğini çizmek için $T = \frac{2\pi}{B}$ periyodunu bulun. $[0, T]$ aralığını dört eşit parçaya bölün. $0$, $\frac{T}{4}$, $\frac{T}{2}$, $\frac{3T}{4}$ ve $T$ noktalarında fonksiyon sırasıyla $0$, $A$, $0$, $-A$, $0$ değerlerini alır. Bu noktaları sinüsün biçimiyle birleştirin ve parçayı tekrarlayın. $y = A\cos Bx$ için beş değer $A$, $0$, $-A$, $0$, $A$'dır.
+$A > 0$ ve $B > 0$ olmak üzere $y = A\sin Bx$ grafiğini çizmek için $T = \frac{2\pi}{B}$ periyodunu bulun. $[0, T]$ aralığını dört eş parçaya bölün. $0$, $\frac{T}{4}$, $\frac{T}{2}$, $\frac{3T}{4}$ ve $T$ noktalarında fonksiyon sırasıyla $0$, $A$, $0$, $-A$, $0$ değerlerini alır. Bu noktaları sinüsün biçimiyle birleştirin ve parçayı tekrarlayın. $y = A\cos Bx$ için beş değer $A$, $0$, $-A$, $0$, $A$'dır.
 
 ::: example ex:wav-five (Beş nokta)
 $y = 4\cos\frac{\pi x}{3}$ için periyot $T = \frac{2\pi}{\pi/3} = 6$'dır. Beş nokta $(0, 4)$, $(1.5, 0)$, $(3, -4)$, $(4.5, 0)$ ve $(6, 4)$'tür.

@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:rad-small
 1. $\sin 0.02 \approx 0.02$, $\tan 0.03 \approx 0.03$ ve $\cos 0.1 \approx 1 - 0.005 = 0.995$. Hesap makinesi 0.019999, 0.030009 ve 0.995004 verir.
-2. $2^\circ = \frac{\pi}{90} \approx 0.0349$ olduğundan yükseklik yaklaşık $1000 \cdot 0.0349 = 34.9$ m'dir. Tam değer olan $1000\tan 2^\circ$ yaklaşık 34.92 m'dir.
+2. $2^\circ = \frac{\pi}{90} \approx 0.0349$ olduğundan yükseklik yaklaşık $1000 \cdot 0.0349 = 34.9$ m'dir. Yaklaşım kullanmadan $1000\tan 2^\circ \approx 34.92$ m bulunur.
 3. @cor:rad-sin-bound ile her $x \ne 0$ için $|\sin x| < |x|$ olur. Hesap makinesi $\sin 1 \approx 0.841$, $\sin 2 \approx 0.909$ ve $\sin 10 \approx -0.544$ verir.
 :::
 
@@ -63,7 +63,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rad-latitude
-Dünya'nın merkezindeki açı $21.0^\circ - 10.8^\circ = 10.2^\circ = \frac{10.2\pi}{180}$'dir. Uzaklık yaklaşık $6371 \cdot \frac{10.2\pi}{180} \approx 1134$ km'dir.
+Dünya'nın merkezindeki açı $41.3^\circ - 36.2^\circ = 5.1^\circ = \frac{5.1\pi}{180}$'dir. Uzaklık yaklaşık $6371 \cdot \frac{5.1\pi}{180} \approx 567$ km'dir.
 :::
 
 ::: solution exr:rad-eratosthenes
@@ -109,7 +109,7 @@ Açısal hız saatte $\frac{2\pi}{24}$ radyandır. Hız saatte $42\,164 \cdot \f
 :::
 
 ::: hint exr:rad-polygons
-(a) Her kenar, iki kenarı 1 ve $O$'daki açısı $\frac{2\pi}{n}$ olan bir ikizkenar üçgenin tabanıdır. Bu açının açıortayı kenarı $\sin\frac{\pi}{n}$ uzunluğunda iki yarıya böler. (b) $\sin\frac{\pi}{n} < \frac{\pi}{n}$ olduğundan $2n\sin\frac{\pi}{n} < 2\pi$. (c) (b)'yi 2'ye bölün ve $n \ge 3$ için @thm:rad-squeeze içindeki $\frac{\pi}{n} < \tan\frac{\pi}{n}$ eşitsizliğini kullanın. Sınırlar $n = 6$ için 3 ve 3.4641, $n = 12$ için 3.1058 ve 3.2154, $n = 96$ için 3.1410 ve 3.1427'dir.
+(a) Her kenar, iki kenarı 1 ve $O$'daki açısı $\frac{2\pi}{n}$ olan bir ikizkenar üçgenin tabanıdır. Bu açının açıortayı kenarı $\sin\frac{\pi}{n}$ uzunluğunda iki eş parçaya ayırır. (b) $\sin\frac{\pi}{n} < \frac{\pi}{n}$ olduğundan $2n\sin\frac{\pi}{n} < 2\pi$. (c) (b)'yi 2'ye bölün ve $n \ge 3$ için @thm:rad-squeeze içindeki $\frac{\pi}{n} < \tan\frac{\pi}{n}$ eşitsizliğini kullanın. Sınırlar $n = 6$ için 3 ve 3.4641, $n = 12$ için 3.1058 ve 3.2154, $n = 96$ için 3.1410 ve 3.1427'dir.
 :::
 
 ::: hint exr:rad-sin-lower

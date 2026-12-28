@@ -32,17 +32,17 @@ Her bölümün parçaları aynıdır.
 1. Bir soru ve bir resim. Bölüm bu soruyu cevaplar.
 2. Öğretmenler için bir not, sonra bölümün hedefleri ve önceki bölümlerden ve kitaplardan neye ihtiyacınız olduğunun bir listesi.
 3. Kısımlar. Her kısım bir örnekle başlar, sonra bir tanım, önermeler ve ispatları, ayrıca çözümlü örnekler verir. Her kısmın sonunda, devam etmeden önce “Kendinizi sınayın” başlığı altındaki soruları deneyin. Cevapları bölümün sonundadır.
-4. “Dikkat” adlı kutular. Bu kutular, birçok öğrencinin yaptığı bir hatadır. Hatayı bildiğinizde ondan sakınabilirsiniz.
+4. “Dikkat” adlı kutular. Bu kutular, birçok öğrencinin yaptığı bir hatayı gösterir. Hatayı bildiğinizde ondan sakınabilirsiniz.
 5. Notlar. Fikirlerin tarihçesini ve bu fikirlerin sonraki kitaplarda nereye vardığını anlatırlar.
 6. Bir özet ve yeni sembollerin bir tablosu.
-7. Alıştırmalar. Bir yıldız ★ alışılmış bir alıştırmayı, iki yıldız ★★ biraz düşünmeyi gerektiren bir alıştırmayı gösterir. Üç yıldız ★★★ bir fikir isteyen bir problemi gösterir. Dört yıldız ★★★★ çoğunlukla bir yarışmadan ya da klasik bir kitaptan alınmış bir zorluğu gösterir. Bütün alıştırmaların çözümleri bölümün sonundadır; ★★★ ve ★★★★ alıştırmalarda çözümden önce bir ipucu vardır.
+7. Alıştırmalar. Bir yıldız ★ alışılmış bir alıştırmayı, iki yıldız ★★ biraz düşünmeyi gerektiren bir alıştırmayı gösterir. Üç yıldız ★★★ bir fikir isteyen bir problemi gösterir. Dört yıldız ★★★★ çoğunlukla bir yarışmadan ya da klasik bir kitaptan alınmış zor bir soruyu gösterir. Bütün alıştırmaların çözümleri bölümün sonundadır; ★★★ ve ★★★★ alıştırmaların çoğunda çözümden önce bir ipucu bulunur, bazılarında ise ipucu çözümün kendisidir.
 8. Konuşalım. Bir arkadaşınızla ya da sınıfta konuşmak için sorular ve küçük bir proje.
 
 ## İspatlar
 
-Bu kitaptaki her önerme bir ispatla gelir. İlk bölümlerde ispatlar benzer üçgenleri ve S16'daki Pisagor bağıntısını kullanır. Daha sonra, koordinatları $(\cos\theta, \sin\theta)$ olan bir çember noktası ispatları taşır ve S16'daki uzaklık formülü bir resmi bir hesaba çevirir. İspatlayabildiğiniz bir formülü hatırlamanız gerekmez: unutursanız onu yeniden bulabilirsiniz.
+Bu kitaptaki her önerme bir ispatla gelir. İlk bölümlerde ispatlar benzer üçgenleri ve S16'daki Pisagor bağıntısını kullanır. Daha sonra, ispatlar, birim çemberin $(\cos\theta, \sin\theta)$ noktasına dayanır ve S16'daki uzaklık formülü bir resmi bir hesaba çevirir. İspatlayabildiğiniz bir formülü hatırlamanız gerekmez: unutursanız onu yeniden bulabilirsiniz.
 
-Özdeşlik, bütün açılar için geçerli bir önermedir. Açının iki ya da üç değeri bir formülün yanlış olduğunu gösterebilir ama doğru olduğunu asla göstermez. Bunu yalnızca bir ispat yapar.
+Özdeşlik, iki tarafının da tanımlı olduğu bütün açılar için sağlanan bir eşitliktir. Açının iki ya da üç değeri bir formülün yanlış olduğunu gösterebilir ama doğru olduğunu asla göstermez. Bunu yalnızca bir ispat yapar.
 
 ## Elinizin altında neler olmalı
 
@@ -55,4 +55,4 @@ Sonraki sayfalardaki “Hazır mısınız?” testini yapın. Bu test, önceki k
 
 ## Kitabın sonunda
 
-Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte, cevaplarıyla birlikte bir kitap sonu değerlendirmesi vardır. Kitap sonu değerlendirmesini geçerseniz S23 Vektörler ve Karmaşık Sayılar kitabına ve S24 Önkalkülüs kitabına hazırsınız demektir. Her iki kitapta da sinüs ve kosinüs her adımda geri gelir.
+Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte, cevaplarıyla birlikte bir kitap sonu değerlendirmesi vardır. Kitap sonu değerlendirmesini geçerseniz S20 Diziler ve Seriler kitabından sonra S23 Vektörler ve Karmaşık Sayılar ile S24 Önkalkülüs kitaplarına hazırsınız demektir. S23 ve S24'te sinüs ve kosinüs her adımda geri gelir.

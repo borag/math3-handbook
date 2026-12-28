@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kısım 3'teki yarıya bölme işlemi $30^\circ$ ya da $45^\circ$ ile başlar. Düzgün beşgenin açıları olan $36^\circ$ ve $72^\circ$'ye hiç ulaşmaz. Bu açılar için yeni bir üçgene ihtiyacımız var. Bir doğru bu üçgeni, kendisinin daha küçük bir kopyasına ve bir ikizkenar üçgene ayırır.
+Kısım 3'teki yarı açı bulma yöntemi $30^\circ$ ya da $45^\circ$ ile başlar. Düzgün beşgenin köşegenleriyle ortaya çıkan $36^\circ$ ve $72^\circ$'lik açılara hiç ulaşmaz. Bu açılar için yeni bir üçgene ihtiyacımız var. Bir doğru bu üçgeni, kendisinin daha küçük bir kopyasına ve bir ikizkenar üçgene ayırır.
 
 ## Kendi kopyasını içeren üçgen
 
@@ -26,7 +26,7 @@ $$ x = \frac{\sqrt5 - 1}{2} \approx 0.618 . $$
 
 $ABD$ üçgeninde $A$ ve $B$ köşelerindeki açıların ikisi de $36^\circ$'dir. Bu yüzden $AD = BD$ olur (@thm:iso-converse).
 
-$BCD$ üçgeninde $B$ köşesindeki açı $36^\circ$, $C$ köşesindeki açı $72^\circ$'dir. Bu yüzden $D$ köşesindeki açı $180^\circ - 36^\circ - 72^\circ = 72^\circ$ olur. $C$ ve $D$ köşelerindeki açılar eşit olduğundan $BD = BC = x$ bulunur. Son adımla birlikte $AD = x$ ve $DC = 1 - x$ olur.
+$BCD$ üçgeninde $B$ köşesindeki açı $36^\circ$, $C$ köşesindeki açı $72^\circ$'dir. Bu yüzden $D$ köşesindeki açı $180^\circ - 36^\circ - 72^\circ = 72^\circ$ olur. $C$ ve $D$ köşelerindeki açılar eşit olduğundan $BD = BC = x$ bulunur. Bir önceki adımda $AD = BD$ bulmuştuk; öyleyse $AD = x$ ve $DC = 1 - x$ olur.
 
 $ABC$ ve $BCD$ üçgenlerinin açıları aynıdır: $36^\circ$, $72^\circ$ ve $72^\circ$. Bu yüzden AA benzerlik kuralıyla benzerdirler (@thm:smr-aa). $ABC$ üçgeninde tabanın eşit kenara oranı $\frac{x}{1}$'tir. $BCD$ üçgeninde taban, $36^\circ$'lik açının karşısındaki $DC$ kenarıdır ve eşit kenarlar $BC = BD = x$'tir. Böylece şu eşitlikler bulunur:
 $$ \frac{x}{1} = \frac{1 - x}{x}, \qquad x^2 = 1 - x, \qquad x^2 + x - 1 = 0 . $$
@@ -76,7 +76,7 @@ Köşegen, kenarın altın oranla çarpımıdır. Bunu görmenin ikinci bir yolu
 
 ## Hangi açıların tam değeri var
 
-Artık $0^\circ$ ile $90^\circ$ arasında $15^\circ$'nin ve $18^\circ$'nin bütün katları için ve ayrıca $22.5^\circ$ ile $67.5^\circ$ için tam değerlerimiz var. Bölüm 9 bir farkın sinüsü için bir kural verir. Onunla $\sin 3^\circ = \sin(18^\circ - 15^\circ)$ de karekökler içeren bir tam değere sahip olur ve $3^\circ$'nin her katı da öyle. $1^\circ$ ise farklıdır: sinüsünün tam sayılar ve karekökler içeren bir ifadesi yoktur. Böyle açılar için tek kullanışlı değeri hesap makinesi verir.
+Artık $0^\circ$ ile $90^\circ$ arasında $15^\circ$'nin ve $18^\circ$'nin bütün katları için ve ayrıca $22.5^\circ$ ile $67.5^\circ$ için tam değerlerimiz var. Bölüm 9 bir farkın sinüsü için bir kural verir. Onunla $\sin 3^\circ = \sin(18^\circ - 15^\circ)$ de karekökler içeren bir tam değere sahip olur ve $3^\circ$'nin her katı da öyle. $1^\circ$ ise farklıdır: sinüsü, tam sayılar, dört işlem ve kareköklerle yazılamaz. Böyle açılar için tek kullanışlı değeri hesap makinesi verir.
 
 ::: check chk:spa-golden
 1. Bir altın üçgenin taban açıları neden $72^\circ$'dir?
