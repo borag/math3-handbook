@@ -39,7 +39,7 @@ Bir uçakta 50 koltuk var. Havayolu 52 bilet satıyor, çünkü her yolcu, birbi
 :::
 
 ::: exercise exr:bdi-series {level=2}
-İki takım bir seri oynuyor ve 4 maç kazanan ilk takım seriyi kazanıyor. A takımı her maçı, birbirinden bağımsız olarak, 0.6 olasılıkla kazanıyor. 7 maçın hepsi oynansaydı, A'nın seriyi kazanma olasılığının A'nın 7 maçın en az 4'ünü kazanma olasılığıyla aynı olduğunu açıklayın. Bu olasılığı bulun.
+İki takım bir seri oynuyor ve 4 maç kazanan ilk takım seriyi kazanıyor. A takımı her maçı, birbirinden bağımsız olarak, 0.6 olasılıkla kazanıyor. A'nın seriyi kazanma olasılığının, 7 maçın hepsi oynandığında en az 4 maç kazanma olasılığına neden eşit olduğunu açıklayın. Bu olasılığı bulun.
 :::
 
 ::: exercise exr:bdi-mirror {level=2}
@@ -55,7 +55,7 @@ $X$ değişkeni $\operatorname{Bin}(20, p)$ dağılımına sahip olsun. $p$'nin 
 :::
 
 ::: exercise exr:bdi-six-tosses {level=2}
-Bir madenî para 6 atışta 5 kez tura geliyor. Adil bir para için, sonucun 3'ten her iki yönde de en az bu kadar uzak olma olasılığını bulun. Paradan şüphelenir misiniz? 6 atışta kaç tura gelirse paradan şüphelenirdiniz?
+Bir madenî para 6 atışta 5 kez tura geliyor. Hilesiz bir para için, sonucun 3'ten her iki yönde de en az bu kadar uzak olma olasılığını bulun. Paradan şüphelenir misiniz? 6 atışta kaç tura gelirse paradan şüphelenirdiniz?
 :::
 
 ::: exercise exr:bdi-even {level=3}
@@ -73,7 +73,7 @@ $X$, $m + n$ Bernoulli denemesinin ilk $m$ tanesindeki başarı sayısı, $Y$ is
 :::
 
 ::: exercise exr:bdi-points {level=4}
-İki oyuncu turlardan oluşan bir oyun oynuyor ve her turu her oyuncu $\frac{1}{2}$ olasılıkla kazanıyor. Belirli sayıda tur kazanan ilk oyuncu bahsi alıyor. Oyun, A oyuncusunun 2 tur, B oyuncusunun 3 tur daha kazanması gerektiği anda duruyor. (a) Oyunun neden en çok 4 tur daha sürdüğünü açıklayın. (b) A'nın kazanma olasılığını bulun ve 32 madenî paralık bahsi adil biçimde paylaştırın. (c) A'nın $a$ tur, B'nin $b$ tur daha kazanması gerektiğinde A'nın kazanma olasılığı için bir formül bulun.
+İki oyuncu turlardan oluşan bir oyun oynuyor ve her turu her oyuncu $\frac{1}{2}$ olasılıkla kazanıyor. Belirli sayıda tur kazanan ilk oyuncu bahsi alıyor. Oyun, A oyuncusunun 2 tur, B oyuncusunun 3 tur daha kazanması gerektiği anda duruyor. (a) Oyunun neden en çok 4 tur daha sürdüğünü açıklayın. (b) A'nın kazanma olasılığını bulun ve 32 liralık bahsi hakça paylaştırın. (c) A'nın $a$ tur, B'nin $b$ tur daha kazanması gerektiğinde A'nın kazanma olasılığı için bir formül bulun.
 :::
 
 ::: exercise exr:bdi-how-many {level=4}
@@ -86,5 +86,5 @@ $$ P\left(\left|\frac{X}{n} - p\right| \ge 0.1\right) \le \frac{p(1 - p)}{0.01\,
 
 1. Bir hava tahmini, önümüzdeki 10 günün her biri için “$\%70$ yağmur olasılığı” diyor. Yağmurlu gün sayısı binom dağılımlı bir rastgele değişken midir? @sec:bdi-trials kısmındaki üç koşulu tartışın.
 2. 100 atışta en olası tura sayısının olasılığı yalnızca 0.08'dir. Bir değer nasıl hem en olası değer hem de olasılığı düşük bir değer olabilir?
-3. 20 atışta 16 tura geldikten sonra bir arkadaşınız “paranın adil olma olasılığı 0.012” diyor. Bu cümlenin nesi yanlış?
-4. Proje. Her öğrenci bir madenî parayı 20 kez atsın ve tura sayısını not etsin. Sınıfın sayılarını bir sütun grafiğinde toplayın ve @fig:bdi-tail ile karşılaştırın. Sayıların ortalamasını ve standart sapmasını bulun, bunları 10 ve $\sqrt{5} \approx 2.24$ ile karşılaştırın. Sayıların hangi bölümü 8 ile 12 arasındadır? Binom dağılımı yaklaşık 0.74 verir.
+3. 20 atışta 16 tura geldikten sonra bir arkadaşınız “paranın hilesiz olma olasılığı 0.012” diyor. Bu cümlenin nesi yanlış?
+4. Proje. Her öğrenci bir madenî parayı 20 kez atsın ve tura sayısını not etsin. Sınıfın sayılarını bir sütun grafiğinde toplayın ve @fig:bdi-tail ile karşılaştırın. Sayıların ortalamasını ve standart sapmasını bulun, bunları 10 ve $\sqrt{5} \approx 2.24$ ile karşılaştırın. Sayıların hangi bölümü 8'den 12'ye kadar olan sayılardır? Binom dağılımı yaklaşık 0.74 verir.

@@ -22,7 +22,7 @@ Bir Bernoulli denemesini $n$ kez tekrarlarız ve tekrarlardan üç şey isteriz:
 2. her denemenin başarı olasılığı aynı $p$'dir;
 3. denemeler bağımsızdır: bir denemenin sonucu, diğerlerinin sonuçlarının olasılıklarını değiştirmez.
 
-Bölüm 9'da [[independent-trials|bağımsız denemeler]], her sonuç dizisinin olasılığının tek tek sonuçların olasılıklarının çarpımı olduğu denemelerdir. Bu üç özelliği taşıyan denemelere, 1713 tarihli kitabında onları inceleyen Jacob Bernoulli'nin adıyla Bernoulli denemeleri denir [@bernoulli1713]. $n$ denemenin bir sonucu, her başarı için bir $S$ ve her başarısızlık için bir $F$ içeren $SFFS$ gibi bir dizidir. Çarpma yoluyla sayma ilkesine göre böyle $2^n$ dizi vardır.
+Bölüm 9'da [[independent-trials|bağımsız denemeler]], her sonuç dizisinin olasılığının tek tek sonuçların olasılıklarının çarpımı olduğu denemelerdir. Bu üç özelliği taşıyan denemelere, 1713 tarihli kitabında onları inceleyen Jacob Bernoulli'nin adıyla Bernoulli denemeleri denir [@bernoulli1713]. $n$ denemenin bir sonucu, her başarı için bir $1$ ve her başarısızlık için bir $0$ içeren $1001$ gibi bir dizidir. Çarpma yoluyla sayma ilkesine göre böyle $2^n$ dizi vardır.
 
 ::: example ex:bdi-which (Bernoulli denemesi olanlar ve olmayanlar)
 (a) On madenî para atılıyor ve tura başarı sayılıyor. Bunlar $p = \frac{1}{2}$ olan 10 Bernoulli denemesidir.
@@ -42,15 +42,15 @@ $$ p^k q^{n-k}, \qquad q = 1 - p. $$
 :::
 
 ::: proof
-Denemeler bağımsızdır, bu yüzden dizinin olasılığı, $n$ sonucunun olasılıklarının çarpımıdır. Çarpımda her $S$ için bir $p$ çarpanı ve her $F$ için bir $q$ çarpanı vardır. Böylece çarpanların sırası ne olursa olsun çarpım $p^k q^{n-k}$ olur.
+Denemeler bağımsızdır, bu yüzden dizinin olasılığı, $n$ sonucunun olasılıklarının çarpımıdır. Çarpımda her $1$ için bir $p$ çarpanı ve her $0$ için bir $q$ çarpanı vardır. Böylece çarpanların sırası ne olursa olsun çarpım $p^k q^{n-k}$ olur.
 :::
 
 Olasılık yalnızca başarıların sayısına bağlıdır, yerlerine bağlı değildir. $k$ başarı içeren her dizinin olasılığı aynıdır.
 
 ::: example ex:bdi-sequence (Dört atışta iki altı)
-Bir zarı 4 kez atın ve altıyı başarı sayın. $SFFS$ dizisi “altı, altı değil, altı değil, altı” sonucudur. Olasılığı şudur:
+Bir zarı 4 kez atın ve altıyı başarı sayın. $1001$ dizisi “altı, altı değil, altı değil, altı” sonucudur. Olasılığı şudur:
 $$ \frac{1}{6} \cdot \frac{5}{6} \cdot \frac{5}{6} \cdot \frac{1}{6} = \left(\frac{1}{6}\right)^2 \left(\frac{5}{6}\right)^2 = \frac{25}{1296}. $$
-$SSFF$ ve $FSFS$ dizilerinin olasılığı da aynıdır: $\frac{25}{1296}$.
+$1100$ ve $0101$ dizilerinin olasılığı da aynıdır: $\frac{25}{1296}$.
 :::
 
 ::: example ex:bdi-all (Hepsi ve hiçbiri)
@@ -58,12 +58,12 @@ Açılış sorusundaki oyuncu 10 serbest atışın hepsini $0.7^{10} \approx 0.0
 :::
 
 ::: pitfall pit:bdi-not-back (Torbayı değiştiren çekilişler)
-Bir torbadan çekilişler, ancak her bilye bir sonraki çekilişten önce geri konursa Bernoulli denemeleridir. Bilye geri konmazsa başarı olasılığı çekilişten çekilişe değişir, @ex:bdi-which örneğinin (c) şıkkında olduğu gibi. Büyük bir evren ve küçük bir örneklem için değişim küçüktür. Bir ülkeden 1000 kişilik anketler bu gerçeği kullanır. Ama küçük bir torba için değişim önemlidir.
+Bir torbadan çekilişler, ancak her bilye bir sonraki çekilişten önce geri konursa Bernoulli denemeleridir. Bilye geri konmazsa başarı olasılığı çekilişten çekilişe değişir, @ex:bdi-which örneğinin (c) maddesinde olduğu gibi. Büyük bir evren ve küçük bir örneklem için değişim küçüktür. Bir ülkede 1000 kişiyle yapılan anketler buna dayanır. Ama küçük bir torba için değişim önemlidir.
 :::
 
 ::: check chk:bdi-trials
 1. Hangileri Bernoulli denemeleridir? (a) Büyük bir kentten rastgele seçilen 20 kişiye solak olup olmadıkları soruluyor. (b) İki zar 5 kez atılıyor ve iki zarın aynı sayıyı göstermesi başarı sayılıyor. (c) Bir desteden 4 as tek tek alınıyor ve kupa asının gelmesi başarı sayılıyor.
 2. Bir madenî para 6 kez atılıyor. $TTYTYY$ dizisinin ve $TTTTTT$ dizisinin olasılığını bulun.
 3. Bir zar 3 kez atılıyor. İlk iki atışın altı, üçüncü atışın altı olmama olasılığını bulun.
-4. $p = 0.2$ olan 5 Bernoulli denemesinde $SFSFF$ dizisinin olasılığını bulun. Kaç dizinin olasılığı aynıdır?
+4. $p = 0.2$ olan 5 Bernoulli denemesinde $10100$ dizisinin olasılığını bulun. Kaç dizinin olasılığı aynıdır?
 :::

@@ -19,11 +19,11 @@ $A$ ve $B$ olayları bağımsızdır, $P(A) = 0.4$ ve $P(B) = 0.5$ olur. $P(A \c
 :::
 
 ::: exercise exr:idp-check-table {level=1}
-100 öğrencilik bir okulda 40 öğrenci bir çalgı çalıyor, 30 öğrenci bir spor yapıyor, 12 öğrenci ikisini de yapıyor. Dört grubu gösteren bir tablo yapın. Rastgele seçilen bir öğrenci için “çalgı” ve “spor” bağımsız mıdır? $P(\text{spor} \mid \text{çalgı})$ ve $P(\text{spor} \mid \text{çalgı yok})$ değerlerini bulun.
+100 öğrencilik bir okulda 40 öğrenci bir çalgı çalıyor, 30 öğrenci bir spor yapıyor, 12 öğrenci ikisini de yapıyor. Dört grubu gösteren bir tablo yapın. Rastgele seçilen bir öğrenci için “çalgı” ve “spor” bağımsız mıdır? $P(\text{spor} \mid \text{çalgı})$ ve $P(\text{spor} \mid \text{çalgı çalmıyor})$ değerlerini bulun.
 :::
 
 ::: exercise exr:idp-three-coins {level=1}
-Üç adil madenî para atılıyor. (a) üçünün de tura gelmesi, (b) en az birinin tura gelmesi, (c) tam olarak ikisinin tura gelmesi olasılıklarını bulun.
+Üç hilesiz madenî para atılıyor. (a) üçünün de tura gelmesi, (b) en az birinin tura gelmesi, (c) tam olarak ikisinin tura gelmesi olasılıklarını bulun.
 :::
 
 ::: exercise exr:idp-exclusive-or {level=1}
@@ -67,7 +67,7 @@ Dört parçanın her biri, birbirinden bağımsız olarak 0.9 olasılıkla çal�
 :::
 
 ::: exercise exr:idp-first-six {level=3}
-Ayşe ve Eren sırayla bir zar atıyor ve ilk atışı Ayşe yapıyor. İlk altı atan oyuncu kazanıyor. Ayşe'nin kazanma olasılığını bulun.
+Ayşe ve Eren sırayla bir zar atıyor ve ilk atışı Ayşe yapıyor. Altıyı ilk atan oyuncu kazanıyor. Ayşe'nin kazanma olasılığını bulun.
 :::
 
 ::: exercise exr:idp-best-of-five {level=3}
@@ -80,7 +80,7 @@ $A_1, A_2, \ldots, A_n$ karşılıklı bağımsız olsun. (a) $A_1^{c}, A_2, \ld
 
 ## Konuşalım
 
-1. Bir piyango, uzun zamandır çıkmayan sayıları gösteriyor. Bazı oyuncular bu sayıları “sırası geldiği” için seçiyor. Bazıları ise sık çıkan sayıları seçiyor. Her grubun neye inandığını ve bağımsızlığın ne söylediğini açıklayın.
+1. Bir loto sitesi, uzun zamandır çıkmayan sayıları gösteriyor. Bazı oyuncular bu sayıları “sırası geldiği” için seçiyor. Bazıları ise sık çıkan sayıları seçiyor. Her grubun neye inandığını ve bağımsızlığın ne söylediğini açıklayın.
 2. Bir ailedeki çocukların cinsiyetleri bağımsız mıdır? Bir günün yağmuru, ertesi günün yağmurundan bağımsız mıdır? Bunu verilerden nasıl öğrenebilirsiniz?
 3. Bir uçağın iki motoru var ve her biri bir uçuşta küçük bir olasılıkla arızalanıyor. İkisinin birden arızalanma olasılığı neden çarpımdan çok daha büyük olabilir? Ortak neden için örnekler verin.
 4. Proje. Bir madenî parayı 100 kez atın ve sonuçları yazın. Turadan hemen sonra gelen turaları ve yazıdan hemen sonra gelen turaları sayın. İki oranı karşılaştırın. Aynısını bir sınıf arkadaşınızın madenî para kullanmadan yazdığı 100 sonuçluk bir listeyle yapın. Hangi listenin madenî paradan geldiğini söyleyebilir misiniz?

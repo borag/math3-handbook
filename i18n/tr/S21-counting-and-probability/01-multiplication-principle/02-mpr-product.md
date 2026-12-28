@@ -37,13 +37,13 @@ S20'deki gibi $k$ üzerinden tümevarım kullanırız. $k = 1$ için ispatlanaca
 :::
 
 ::: example ex:mpr-codes (Kapıdaki şifreler)
-Bir kapı kilidi, 095 ya da 777 gibi 3 rakamlı bir şifreyle açılıyor. Her rakam 0 ile 9 arasındaki 10 rakamdan herhangi biri olabilir, bu yüzden şifre $10 \cdot 10 \cdot 10 = 1000$ yolla seçilebilir. Bunlar 000 ile 999 arasındaki sayılardır.
+Bir kapı kilidi, 095 ya da 777 gibi 3 rakamlı bir şifreyle açılıyor. Her rakam, 0'dan 9'a kadar olan 10 rakamdan herhangi biri olabilir, bu yüzden şifre $10 \cdot 10 \cdot 10 = 1000$ yolla seçilebilir. Bunlar 000'dan 999'a kadar olan dizgilerdir.
 
 Üç rakam farklı olmak zorundaysa ilk rakamın 10, ikinci rakamın 9, üçüncü rakamın 8 seçeneği vardır. Seçeneklerin kendisi değişse bile, önceki rakamların her seçimi için seçenek sayısı aynıdır. Bu yüzden $10 \cdot 9 \cdot 8 = 720$ şifre vardır.
 :::
 
 ::: example ex:mpr-three-digit (Üç rakamı birbirinden farklı sayılar)
-100 ile 999 arasındaki doğal sayılardan kaçının üç rakamı birbirinden farklıdır?
+100'den 999'a kadar olan doğal sayılardan kaçının üç rakamı birbirinden farklıdır?
 
 İlk rakam 0 olamaz, bu yüzden 9 seçeneği vardır. İkinci rakam 0 olabilir ama ilk rakamdan farklı olmalıdır: 9 seçenek. Üçüncü rakam ikisinden de farklı olmalıdır: 8 seçenek. Bu yüzden böyle $9 \cdot 9 \cdot 8 = 648$ sayı vardır.
 :::
@@ -51,7 +51,7 @@ Bir kapı kilidi, 095 ya da 777 gibi 3 rakamlı bir şifreyle açılıyor. Her r
 En güçlü koşulu olan adımla başlayın. @ex:mpr-three-digit örneğinde ilk rakam 0 olamaz. Son rakamla başlasaydık, ilk rakamın seçenek sayısı son rakamın 0 olup olmadığına bağlı olurdu ve çarpma yoluyla sayma ilkesi doğrudan uygulanamazdı.
 
 ::: pitfall pit:mpr-depends (Seçenek sayısı önceki bir adıma bağlıdır)
-100 ile 999 arasında, üç rakamı birbirinden farklı sayılardan kaçı çifttir? Tom şöyle diyor: “Son rakamın 5 seçeneği var: 0, 2, 4, 6 ya da 8. İlk rakamın 8 seçeneği var, 0 olmayacak ve son rakam olmayacak. Ortadaki rakamın da 8 seçeneği var. Demek ki $5 \cdot 8 \cdot 8 = 320$ sayı var.” Ama son rakam 0 olduğunda ilk rakamın 8 değil 9 seçeneği vardır. Seçenek sayısı önceki adıma bağlıdır, bu yüzden çarpım yanlıştır. Sonraki kısım, sayımı durumlara nasıl ayıracağınızı gösterir. Doğru sayı 328'dir.
+100'den 999'a kadar olan ve üç rakamı birbirinden farklı olan sayılardan kaçı çifttir? Tom şöyle diyor: “Son rakamın 5 seçeneği var: 0, 2, 4, 6 ya da 8. İlk rakamın 8 seçeneği var, 0 olmayacak ve son rakam olmayacak. Ortadaki rakamın da 8 seçeneği var. Demek ki $5 \cdot 8 \cdot 8 = 320$ sayı var.” Ama son rakam 0 olduğunda ilk rakamın 8 değil 9 seçeneği vardır. Seçenek sayısı önceki adıma bağlıdır, bu yüzden çarpım yanlıştır. Sonraki kısım, sayımı durumlara nasıl ayıracağınızı gösterir. Doğru sayı 328'dir.
 :::
 
 ::: check chk:mpr-product

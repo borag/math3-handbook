@@ -25,7 +25,7 @@ Yan yana iki çubuk, bir çocuğa hiç elma düşmediği anlamına gelir. Her pa
 ::: theorem thm:cmb-stars (Eş nesneleri paylaştırmak)
 $n \ge 0$ ve $k \ge 1$ olsun. $n$ eş nesneyi $k$ farklı kişi arasında, bir kişiye hiç nesne düşmeyebilecek biçimde paylaştırmanın yollarının sayısı şudur:
 $$ \binom{n + k - 1}{k - 1}. $$
-Bu sayı aynı zamanda $x_1 + x_2 + \dots + x_k = n$ denkleminin $x_1, \dots, x_k \ge 0$ doğal sayılarıyla çözümlerinin sayısıdır.
+Bu sayı aynı zamanda $x_1 + x_2 + \dots + x_k = n$ denkleminin $x_1, \dots, x_k \ge 0$ doğal sayılarıyla çözümlerinin sayısıdır. Aynı çeşitten birden fazla nesne alınabilen bu seçimlere tekrarlı kombinasyon da denir.
 :::
 
 ::: proof
@@ -49,9 +49,9 @@ $x + y + z = 10$ denkleminin $x, y, z \ge 0$ doğal sayılarıyla kaç çözüm�
 :::
 
 ::: example ex:cmb-ice-cream (Tekrarlı dondurma seçimi)
-Bir dükkânda 4 çeşit dondurma var. 6 kase alıyorsunuz ve iki kase aynı çeşitten olabilir. Kaseleri kaç farklı biçimde seçebilirsiniz?
+Bir dükkânda 4 çeşit dondurma var. 6 kâse alıyorsunuz ve iki kâse aynı çeşitten olabilir. Kâseleri kaç farklı biçimde seçebilirsiniz?
 
-Aynı çeşitteki kaseler eştir ve kaselerin sırası önemli değildir. Bu yüzden bir seçim, her çeşitten kaç kase alındığıyla belirlenir. Bu sayılar, toplamı 6 olan doğal sayılardır. 6 kaseyi 4 çeşit arasında paylaştırın: $\binom{6 + 3}{3} = \binom{9}{3} = 84$ yol vardır.
+Aynı çeşitteki kâseler eştir ve kâselerin sırası önemli değildir. Bu yüzden bir seçim, her çeşitten kaç kâse alındığıyla belirlenir. Bu sayılar, toplamı 6 olan doğal sayılardır. 6 kâseyi 4 çeşit arasında paylaştırın: $\binom{6 + 3}{3} = \binom{9}{3} = 84$ yol vardır.
 :::
 
 ::: pitfall pit:cmb-stars-different (Yıldızlar eş nesnelerdir)

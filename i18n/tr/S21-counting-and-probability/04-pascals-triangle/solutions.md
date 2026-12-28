@@ -101,19 +101,19 @@ $$ \binom{2}{2} + \binom{3}{2} + \dots + \binom{11}{2} = \binom{12}{3} = \frac{1
 :::
 
 ::: solution exr:pas-increase
-@thm:cmb-formula gereğince şu eşitlik vardır:
+@thm:cmb-formula gereğince şu eşitlik geçerlidir:
 $$ \frac{\binom{n}{k}}{\binom{n}{k - 1}} = \frac{n!}{k! \, (n - k)!} \cdot \frac{(k - 1)! \, (n - k + 1)!}{n!} = \frac{(n - k + 1)!}{(n - k)!} \cdot \frac{(k - 1)!}{k!} = \frac{n - k + 1}{k}. $$
 Bölüm, $n - k + 1 > k$ olduğunda, yani $k < \frac{n + 1}{2}$ olduğunda 1'den büyüktür. O zaman $\binom{n}{k} > \binom{n}{k - 1}$ olur ve satır artar. $k > \frac{n + 1}{2}$ olduğunda bölüm 1'den küçüktür ve satır azalır. $n$ tek sayı ve $k = \frac{n + 1}{2}$ olduğunda ortadaki iki sayı eşittir.
 :::
 
 ::: hint exr:pas-squares
-\(b) şıkkında, (a) şıkkındaki denklemleri $m = 2, \dots, n$ için toplayın ve $1^2 = 1$'i ayrıca ele alın.
+\(b) maddesinde, (a) maddesindeki denklemleri $m = 2, \dots, n$ için toplayın ve $1^2 = 1$'i ayrıca ele alın.
 :::
 
 ::: solution exr:pas-squares
 (a) $2 \binom{m}{2} + \binom{m}{1} = m (m - 1) + m = m^2$.
 
-(b) (a) şıkkındaki denklemleri $m = 2, \dots, n$ için toplayın ve $1^2 = 1$'i ekleyin:
+(b) (a) maddesindeki denklemleri $m = 2, \dots, n$ için toplayın ve $1^2 = 1$'i ekleyin:
 $$ 1^2 + 2^2 + \dots + n^2 = 1 + 2 \Bigl(\binom{2}{2} + \dots + \binom{n}{2}\Bigr) + \Bigl(\binom{2}{1} + \dots + \binom{n}{1}\Bigr). $$
 Hokey sopası özdeşliğiyle ilk toplam $\binom{n + 1}{3}$ olur. Ayrıca $1 + \binom{2}{1} + \dots + \binom{n}{1} = \binom{n + 1}{2}$ olur. Böylece toplam $2 \binom{n + 1}{3} + \binom{n + 1}{2}$ olur. Formülle şu eşitlik elde edilir:
 $$ 2 \cdot \frac{(n + 1) n (n - 1)}{6} + \frac{(n + 1) n}{2} = \frac{n (n + 1)}{6} \bigl(2 (n - 1) + 3\bigr) = \frac{n (n + 1) (2n + 1)}{6}. $$
@@ -122,7 +122,7 @@ $$ 2 \cdot \frac{(n + 1) n (n - 1)}{6} + \frac{(n + 1) n}{2} = \frac{n (n + 1)}{
 :::
 
 ::: hint exr:pas-fibonacci
-\(b) şıkkında, $i < 0$ ya da $i > m$ olduğunda $\binom{m}{i} = 0$ olsun. O zaman Pascal kuralının bütün $i$ tam sayıları ve bütün $m \ge 1$ için doğru olduğunu kontrol edin. Kuralı $f(n)$'nin her terimine uygulayın.
+\(b) maddesinde, $i < 0$ ya da $i > m$ olduğunda $\binom{m}{i} = 0$ olsun. O zaman Pascal kuralının bütün $i$ tam sayıları ve bütün $m \ge 1$ için doğru olduğunu kontrol edin. Kuralı $f(n)$'nin her terimine uygulayın.
 :::
 
 ::: solution exr:pas-fibonacci

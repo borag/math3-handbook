@@ -21,7 +21,7 @@ Finalin sonuçları, 8 koşucudan oluşan kümenin 3 nesnelik permütasyonlarıd
 ::: theorem thm:pmn-some (Permütasyonların sayısı)
 $0 \le k \le n$ olsun. $n$ nesneden oluşan bir kümenin $k$ nesnelik permütasyonlarının sayısı şudur:
 $$ n \cdot (n - 1) \cdots (n - k + 1) = \frac{n!}{(n - k)!}. $$
-Soldaki çarpımda $k$ çarpan vardır. $k = 0$ için bu, değeri 1 olan boş çarpımdır.
+Soldaki çarpımda $k$ çarpan vardır. $k = 0$ için bu, değeri 1 olan boş çarpımdır. Okul kitaplarında bu sayı $P(n, k)$ ile gösterilir.
 :::
 
 ::: proof
@@ -57,6 +57,6 @@ Bir sayı, 9 rakamdan 4 rakamın bir permütasyonudur. Demek ki $9 \cdot 8 \cdot
 ::: check chk:pmn-some
 1. 5 koşucunun katıldığı bir yarışta, beraberlik olmadan ilk iki yer kaç farklı biçimde doldurulabilir?
 2. 10 nesneden 2 nesnenin ve 10 nesneden 10 nesnenin permütasyonlarının sayısını hesaplayın.
-3. A'dan Z'ye kadar olan 26 harften, birbirinden farklı 3 harfli kaç dizgi vardır?
+3. Alfabemizin 29 harfinden, birbirinden farklı 3 harfli kaç dizgi vardır?
 4. Bu sayımlardan hangisi permütasyon kullanır: (a) bir kilit için rakamları farklı 4 rakamlı şifreler, (b) bir sınıftan 3 oyunculu takımlar?
 :::

@@ -14,11 +14,11 @@ $$ \binom{n}{0}, \ \binom{n}{1}, \ \binom{n}{2}, \ \dots, \ \binom{n}{n}. $$
 $n$. satırın $k$. yerindeki sayı $\binom{n}{k}$ olur. Her satırı kendinden önceki satırın altına yazarız ve bütün satırların ortası tek bir düşey doğru üzerinde olur.
 :::
 
-Buna göre 0. satır $\binom{0}{0} = 1$'dir, 1. satır $1, 1$'dir ve 4. satır $\binom{4}{0}, \dots, \binom{4}{4} = 1, 4, 6, 4, 1$'dir. @fig:pas-opening 0 ile 7 arasındaki satırları gösteriyor. O resimde satırları toplamlarla oluşturduk. @sec:pas-rule kısmında toplamların binom katsayılarını verdiği ispatlanır.
+Buna göre 0. satır $\binom{0}{0} = 1$'dir, 1. satır $1, 1$'dir ve 4. satır $\binom{4}{0}, \dots, \binom{4}{4} = 1, 4, 6, 4, 1$'dir. @fig:pas-opening 0'dan 7'ye kadar olan satırları gösteriyor. O resimde satırları toplamlarla oluşturduk. @sec:pas-rule kısmında toplamların binom katsayılarını verdiği ispatlanır.
 
 ## Satırlar neyi gösterir
 
-Bölüm 3'teki olgular satırlarda örüntülere dönüşür.
+Bölüm 3'teki sonuçlar satırlarda örüntülere dönüşür.
 
 1. Her satır 1 ile başlar ve 1 ile biter, çünkü $\binom{n}{0} = \binom{n}{n} = 1$. Hiçbir şey seçmenin tek bir yolu vardır ve bütün nesneleri seçmenin de tek bir yolu vardır.
 2. Her satır soldan sağa ve sağdan sola aynıdır, çünkü $\binom{n}{k} = \binom{n}{n - k}$ (@thm:cmb-symmetry). Tepeden geçen düşey doğru, üçgenin bir simetri doğrusudur.
@@ -27,7 +27,7 @@ Bölüm 3'teki olgular satırlarda örüntülere dönüşür.
 5. $n$. satırın toplamı $2^n$'dir (@cor:cmb-sum).
 
 ::: example ex:pas-row-sums (Satır toplamları)
-0 ile 6 arasındaki satırların toplamları şunlardır:
+0'dan 6'ya kadar olan satırların toplamları şunlardır:
 $$ 1, \quad 1 + 1 = 2, \quad 1 + 2 + 1 = 4, \quad 8, \quad 16, \quad 32, \quad 1 + 6 + 15 + 20 + 15 + 6 + 1 = 64. $$
 Her toplam, kendinden öncekinin iki katıdır. @sec:pas-rule bunu açıklar: bir satırın her sayısı, sonraki satırın iki sayısına girer.
 :::

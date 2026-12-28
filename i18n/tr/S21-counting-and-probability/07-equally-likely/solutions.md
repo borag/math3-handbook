@@ -24,7 +24,7 @@ reviewed_by: ""
 
 ::: answer chk:eql-counting
 1. $\frac{\binom{13}{5}}{\binom{52}{5}} = \frac{1287}{2\,598\,960} \approx 0.0005$.
-2. Eş olasılıklı $26 \cdot 25 \cdot 24 = 15\,600$ dizilim vardır ve bunlardan biri CAT dizilimidir. Olasılık $\frac{1}{15\,600}$ olur.
+2. Eş olasılıklı $29 \cdot 28 \cdot 27 = 21\,924$ dizilim vardır ve bunlardan biri KAR dizilimidir. Olasılık $\frac{1}{21\,924}$ olur.
 3. $\frac{\binom{5}{2}}{\binom{8}{2}} = \frac{10}{28} = \frac{5}{14}$.
 4. $\frac{365 \cdot 364 \cdot 363 \cdot 362}{365^4} \approx 0.984$.
 :::
@@ -47,7 +47,7 @@ $P(\mathrm{A}) = \frac{3}{6} = \frac{1}{2}$, $P(\mathrm{N}) = \frac{2}{6} = \fra
 :::
 
 ::: solution exr:eql-card-rules
-(a) Ayrık olaylar: $\frac{4 + 4}{52} = \frac{2}{13}$. (b) 26 kırmızı kart ve 12 resimli kart vardır, bunların 6'sı kırmızıdır: $\frac{26 + 12 - 6}{52} = \frac{32}{52} = \frac{8}{13}$. (c) $1 - \frac{13}{52} = \frac{3}{4}$. (d) Kupa ya da as gelmesinin olasılığı $\frac{13 + 4 - 1}{52} = \frac{16}{52}$ olur, bu yüzden cevap $\frac{36}{52} = \frac{9}{13}$ olur.
+(a) Ayrık olaylar: $\frac{4 + 4}{52} = \frac{2}{13}$. (b) 26 kırmızı kart ve 12 resimli kart vardır, bunların 6'sı kırmızıdır: $\frac{26 + 12 - 6}{52} = \frac{32}{52} = \frac{8}{13}$. (c) $1 - \frac{13}{52} = \frac{3}{4}$. (d) Kupa veya as gelmesinin olasılığı $\frac{13 + 4 - 1}{52} = \frac{16}{52}$ olur, bu yüzden cevap $\frac{36}{52} = \frac{9}{13}$ olur.
 :::
 
 ::: solution exr:eql-two-dice
@@ -71,11 +71,11 @@ Yalnızca öğrenciler: $\frac{\binom{7}{3}}{\binom{12}{3}} = \frac{35}{220} = \
 :::
 
 ::: solution exr:eql-two-pairs
-İki çiftin değerlerini bir küme olarak $\binom{13}{2} = 78$ yolla, her çiftin iki kartını $\binom{4}{2}^2 = 36$ yolla, beşinci kartı da diğer değerlerin 44 kartı arasından seçin. Bu, $78 \cdot 36 \cdot 44 = 123\,552$ el verir ve olasılık $\frac{123\,552}{2\,598\,960} \approx 0.048$'dir. Soruda verilen sayım bir birinci çift ve bir ikinci çift seçer. İki papaz ve iki beşli olan eli bir kez papazlar önce, bir kez beşliler önce gelecek biçimde sayar, bu yüzden iki kat fazladır.
+İki çiftin değerlerini bir küme olarak $\binom{13}{2} = 78$ yolla, her çiftin iki kartını $\binom{4}{2}^2 = 36$ yolla, beşinci kartı da diğer değerlerin 44 kartı arasından seçin. Bu, $78 \cdot 36 \cdot 44 = 123\,552$ el verir ve olasılık $\frac{123\,552}{2\,598\,960} \approx 0.048$'dir. Soruda verilen sayım bir birinci çift ve bir ikinci çift seçer. İki papaz ve iki beşli olan eli bir kez papazlar önce, bir kez beşliler önce gelecek biçimde sayar, bu yüzden doğru sayının iki katını verir.
 :::
 
 ::: solution exr:eql-letter
-Harfleri hepsi farklı olacak biçimde adlandırın: $6! = 720$ sıralama vardır. $\mathrm{T}_1$ ile $\mathrm{T}_2$'yi bir blokta birleştirin. Blok ve diğer 4 harfin $5!$ sıralaması vardır, blokun kendi içinde 2 sıralaması vardır, bu yüzden T'lerin yan yana olduğu 240 sıralama vardır. Olasılık $\frac{240}{720} = \frac{1}{3}$ olur. Aynı cevap, iki T için 15 yer çiftinden 5'inin yan yana olmasından da çıkar.
+Harfleri hepsi farklı olacak biçimde adlandırın: $6! = 720$ sıralama vardır. $\mathrm{A}_1$ ile $\mathrm{A}_2$'yi bir blokta birleştirin. Blok ve diğer 4 harfin $5!$ sıralaması vardır, bloğun kendi içinde 2 sıralaması vardır, bu yüzden A'ların yan yana olduğu 240 sıralama vardır. Olasılık $\frac{240}{720} = \frac{1}{3}$ olur. Aynı cevap, iki A için 15 yer çiftinden 5'inin yan yana olmasından da çıkar.
 :::
 
 ::: solution exr:eql-round-table
@@ -91,7 +91,7 @@ $A$, $B$ ve $C$, 2, 3 ve 5'in katları olsun. O zaman $|A| = 50$, $|B| = 33$, $|
 :::
 
 ::: solution exr:eql-lower-bound
-@thm:eql-union teoremine göre $P(A \cap B) = P(A) + P(B) - P(A \cup B)$ ve $P(A \cup B) \le 1$ olur. Bu yüzden $P(A \cap B) \ge P(A) + P(B) - 1$ olur. Anket için en az $0.7 + 0.6 - 1 = 0.3$ olur, yani öğrencilerin en az $\%30$'u ikisini de sever. Bu mümkündür: bütün öğrenciler müziği ya da sporu seviyorsa tam $\%30$'u ikisini de sever.
+@thm:eql-union teoremine göre $P(A \cap B) = P(A) + P(B) - P(A \cup B)$ ve $P(A \cup B) \le 1$ olur. Bu yüzden $P(A \cap B) \ge P(A) + P(B) - 1$ olur. Anket için en az $0.7 + 0.6 - 1 = 0.3$ olur, yani öğrencilerin en az $\%30$'u ikisini de sever. Bu mümkündür: bütün öğrenciler müziği veya sporu seviyorsa tam $\%30$'u ikisini de sever.
 :::
 
 ::: hint exr:eql-socks
@@ -123,5 +123,5 @@ Ayşe'nin Bob'dan bir madenî parası fazladır. “Ayşe'nin tura sayısı Bob'
 :::
 
 ::: solution exr:eql-more-heads
-Ayşe'nin $a$, Bob'un $b$ turası olsun. O zaman Ayşe'nin $n + 1 - a$, Bob'un $n - b$ yazısı vardır. Ayşe'nin yazısı ancak ve ancak $n + 1 - a > n - b$ olduğunda, yani $a \le b$ olduğunda daha fazladır. Bu yüzden “daha çok tura” ($a > b$) ve “daha çok yazı” ($a \le b$) birbirinin tümleyenidir: tam biri gerçekleşir. Şimdi $2n + 1$ madenî paranın hepsinde her turayı yazıyla, her yazıyı turayla değiştirin. Bu, çıktıları birebir eşleştirir ve madenî paralar adil olduğundan eşleşen çıktıların olasılıkları aynıdır. Ayşe'nin daha çok tura attığı her çıktıyı daha çok yazı attığı bir çıktıya götürür ve tersini de yapar. Bu yüzden iki olayın olasılığı aynıdır ve olaylar tümleyen olduğundan her birinin olasılığı $\frac{1}{2}$ olur.
+Ayşe'nin $a$, Bob'un $b$ turası olsun. O zaman Ayşe'nin $n + 1 - a$, Bob'un $n - b$ yazısı vardır. Ayşe'nin yazısı ancak ve ancak $n + 1 - a > n - b$ olduğunda, yani $a \le b$ olduğunda daha fazladır. Bu yüzden “daha çok tura” ($a > b$) ve “daha çok yazı” ($a \le b$) birbirinin tümleyenidir: tam biri gerçekleşir. Şimdi $2n + 1$ madenî paranın hepsinde her turayı yazıyla, her yazıyı turayla değiştirin. Bu, çıktıları birebir eşleştirir ve madenî paralar hilesiz olduğundan eşleşen çıktıların olasılıkları aynıdır. Ayşe'nin daha çok tura attığı her çıktıyı daha çok yazı attığı bir çıktıya götürür ve tersini de yapar. Bu yüzden iki olayın olasılığı aynıdır ve olaylar tümleyen olduğundan her birinin olasılığı $\frac{1}{2}$ olur.
 :::

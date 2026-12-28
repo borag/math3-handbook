@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-52 kartlık bir desteden bir kart çekiliyor. Kupa gelme olasılığı $\frac{13}{52}$, siyah papaz gelme olasılığı $\frac{2}{52}$'dir. Kupa ya da siyah papaz gelme olasılığı kaçtır? Hiçbir kart ikisi birden değildir, bu yüzden toplayabiliriz: $\frac{15}{52}$. Kupa ya da papaz gelme olasılığı kaçtır? Burada bir kart, kupa papazı, ikisi birden olur ve $\frac{13}{52}$ ile $\frac{4}{52}$'nin toplamı onu iki kez sayar. Bu kısım bu iki durumu kurala dönüştürür ve kuralları sayımlardan ispatlar.
+52 kartlık bir desteden bir kart çekiliyor. Kupa gelme olasılığı $\frac{13}{52}$, siyah papaz gelme olasılığı $\frac{2}{52}$'dir. Kupa veya siyah papaz gelme olasılığı kaçtır? Hiçbir kart ikisi birden değildir, bu yüzden toplayabiliriz: $\frac{15}{52}$. Kupa veya papaz gelme olasılığı kaçtır? Burada bir kart, kupa papazı, ikisi birden olur ve $\frac{13}{52}$ ile $\frac{4}{52}$'nin toplamı onu iki kez sayar. Bu kısım bu iki durumu kurala dönüştürür ve kuralları sayımlardan ispatlar.
 
 ## Birlikte gerçekleşemeyen olaylar
 
@@ -17,7 +17,7 @@ $A$ ve $B$ olayları birlikte gerçekleşemiyorsa, yani $A \cap B = \varnothing$
 “Kupa gelmesi” ile “siyah papaz gelmesi” ayrıktır. “Kupa gelmesi” ile “papaz gelmesi” ayrık değildir. Bir olay ile onun tümleyeni her zaman ayrıktır. Ayrık sözü, ortak elemanı olmayan iki küme için de kullanılır.
 
 ::: theorem thm:eql-addition (Toplama kuralı)
-$A$ ve $B$ ayrık olaylarsa şu eşitlik vardır:
+$A$ ve $B$ ayrık olaylarsa şu eşitlik geçerlidir:
 $$ P(A \cup B) = P(A) + P(B). $$
 Daha genel olarak, $A_1, \dots, A_k$ ayrıksa $P(A_1 \cup \dots \cup A_k) = P(A_1) + \dots + P(A_k)$ olur.
 :::
@@ -51,7 +51,7 @@ Dört atışta en az bir altıya bahis oynayan bir oyuncu, kaybettiğinden biraz
 ## Birlikte gerçekleşebilen olaylar
 
 ::: theorem thm:eql-union (Birleşimin olasılığı)
-Herhangi iki $A$ ve $B$ olayı için şu eşitlik vardır:
+Herhangi iki $A$ ve $B$ olayı için şu eşitlik geçerlidir:
 $$ P(A \cup B) = P(A) + P(B) - P(A \cap B). $$
 :::
 
@@ -65,7 +65,7 @@ Bölüm 6'daki iki küme için içerme-dışlama ilkesine göre $|A \cup B| = |A
 $\Omega$ örnek uzayında $A$ ve $B$ olayları, bir dikdörtgenin içinde iki daire olarak. Ortadaki mercek $A \cap B$'dir. İki dairenin toplamı merceği iki kez kapsar.
 :::
 
-::: example ex:eql-heart-king (Kupa ya da papaz)
+::: example ex:eql-heart-king (Kupa veya papaz)
 52 karttan bir kart için $H$ “kupa gelmesi”, $K$ “papaz gelmesi” olsun. O zaman $P(H) = \frac{13}{52}$, $P(K) = \frac{4}{52}$ olur ve $H \cap K$ kupa papazıdır, yani $P(H \cap K) = \frac{1}{52}$ olur. @thm:eql-union teoremine göre şunu buluruz:
 $$ P(H \cup K) = \frac{13 + 4 - 1}{52} = \frac{16}{52} = \frac{4}{13}. $$
 Bir sayımla kontrol edin: 13 kupa ve kupa olmayan 3 papaz 16 kart eder.
@@ -74,7 +74,7 @@ Bir sayımla kontrol edin: 13 kupa ve kupa olmayan 3 papaz 16 kart eder.
 Yukarıdaki kurallardan iki kural daha çıkar.
 
 ::: proposition prop:eql-subset (Daha küçük olay daha az olasıdır)
-$A \subseteq B$ ise $P(A) \le P(B)$ olur ve $P(B) - P(A)$, $B$'nin gerçekleştiği ama $A$'nın gerçekleşmediği olasılıktır.
+$A \subseteq B$ ise $P(A) \le P(B)$ olur ve $P(B) - P(A)$, $B$'nin gerçekleşip $A$'nın gerçekleşmeme olasılığıdır.
 :::
 
 ::: proof
@@ -89,15 +89,15 @@ Herhangi iki olay için $P(A \cup B) \le P(A) + P(B)$ olur.
 @thm:eql-union teoremine göre $P(A) + P(B) - P(A \cup B) = P(A \cap B)$ olur ve $P(A \cap B) \ge 0$ olur.
 :::
 
-Böylece $P(A) + P(B)$ toplamı, “$A$ ya da $B$” olasılığı için hızlı bir üst sınırdır. Olaylar ayrık olduğunda toplam tam değeri verir.
+Böylece $P(A) + P(B)$ toplamı, “$A$ veya $B$” olasılığı için hızlı bir üst sınırdır. Olaylar ayrık olduğunda toplam tam değeri verir.
 
 ::: pitfall pit:eql-add-always (Kesişen olayların olasılıklarını toplamak)
 Mai şöyle diyor: “Cumartesi yağmur yağma olasılığı 0.5, pazar günü de 0.5. O hâlde hafta sonu kesinlikle yağmur yağar, çünkü $0.5 + 0.5 = 1$.” “Cumartesi yağmur yağması” ve “pazar yağmur yağması” olayları birlikte gerçekleşebilir, bu yüzden toplama kuralı uygulanmaz. @prop:eql-at-most yalnızca olasılığın en çok 1 olduğunu söyler ve gerçek değer kesişime bağlıdır. İki olasılığı toplamadan önce şunu sorun: iki olay birlikte gerçekleşebilir mi?
 :::
 
 ::: check chk:eql-rules
-1. 52 karttan bir kart çekiliyor. Kırmızı kart ya da as gelme olasılığını bulun.
-2. “Kırmızı kart” ile “sinek” ayrık mıdır? Kırmızı kart ya da sinek gelme olasılığını bulun.
+1. 52 karttan bir kart çekiliyor. Kırmızı kart veya as gelme olasılığını bulun.
+2. “Kırmızı kart” ile “sinek” ayrık mıdır? Kırmızı kart veya sinek gelme olasılığını bulun.
 3. $P(A) = 0.6$, $P(B) = 0.5$ ve $P(A \cup B) = 0.8$ olsun. $P(A \cap B)$ değerini bulun.
 4. Üç madenî para atılıyor. Tümleyeni kullanarak en az bir tura gelme olasılığını bulun.
 :::

@@ -23,7 +23,7 @@ Küçük bir $A$ olayı ve büyük bir $B$ olayı. $A$'nın çoğu $B$'nin için
 :::
 
 ::: theorem thm:cnd-swap (Koşulu ters çevirmek)
-$P(A) > 0$ ve $P(B) > 0$ olsun. O zaman şu eşitlik vardır:
+$P(A) > 0$ ve $P(B) > 0$ olsun. O zaman şu eşitlik geçerlidir:
 $$ P(A \mid B) \cdot P(B) = P(B \mid A) \cdot P(A). $$
 Buna göre ancak ve ancak $P(A) = P(B)$ ya da $P(A \cap B) = 0$ ise $P(A \mid B) = P(B \mid A)$ olur.
 :::

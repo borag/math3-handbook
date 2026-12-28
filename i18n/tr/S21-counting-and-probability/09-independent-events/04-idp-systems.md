@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir makine parçalardan oluşur ve her parça bozulabilir. Mühendisler şunu sorar: her parçanın ne kadar güvenilir olduğunu biliyorsak makine ne kadar güvenilirdir? Parçalar birbirinden bağımsız bozulduğunda bu soruyu çarpma kuralı cevaplar. Bu kısım parçaları birleştirmenin en basit iki yolunu ele alır.
+Bir makine parçalardan oluşur ve her parça bozulabilir. Mühendisler şunu sorar: her parçanın ne kadar güvenilir olduğunu biliyorsak makine ne kadar güvenilirdir? Parçalar birbirinden bağımsız bozulduğunda bu soruyu bağımsız olayların çarpım kuralı cevaplar. Bu kısım parçaları birleştirmenin en basit iki yolunu ele alır.
 
 ## Seri ve paralel
 

@@ -23,8 +23,8 @@ Dağılımı çoğu zaman iki satırlı bir tablo olarak yazarız ya da her $x$ 
 1, 4, 6, 4 ve 1 payları, Pascal üçgeninin 4. satırıdır.
 
 ::: example ex:rvr-dice-table (İki zarın toplamı)
-İki zarın toplamı $S$, 2 ile 12 arasındaki değerleri alır. $s$ değeri, iki sayısı da 1 ile 6 arasında olan $(r, s - r)$ çıktılarından gelir. $s \le 7$ için bunlardan $s - 1$ tane, $s \ge 7$ için $13 - s$ tane vardır. Buna göre şu eşitlik vardır:
-$$ P(S = s) = \frac{6 - |s - 7|}{36} \quad \text{şu değerler için: } s = 2, 3, \dots, 12. $$
+İki zarın toplamı $S$, 2'den 12'ye kadar olan değerleri alır. $s$ değeri, iki sayısı da 1'den 6'ya kadar olan $(r, s - r)$ çıktılarından gelir. $s \le 7$ için bunlardan $s - 1$ tane, $s \ge 7$ için $13 - s$ tane vardır. Buna göre şu eşitlik geçerlidir:
+$$ P(S = s) = \frac{6 - |s - 7|}{36} \quad \text{koşul: } s = 2, 3, \dots, 12. $$
 @fig:rvr-dice sütunları gösterir. Sütunlar $\frac{1}{36}$'den $s = 7$ için $\frac{6}{36}$'ya kadar yükselir, sonra yine alçalır.
 :::
 
@@ -33,7 +33,7 @@ $$ P(S = s) = \frac{6 - |s - 7|}{36} \quad \text{şu değerler için: } s = 2, 3
 :::
 
 ::: theorem thm:rvr-sum-one (Olasılıkların toplamı 1'dir)
-$X$, birbirinden farklı $x_1, \dots, x_k$ değerlerini alan bir rastgele değişken olsun. O zaman her $P(X = x_i)$ en az 0'dır ve şu eşitlik vardır:
+$X$, birbirinden farklı $x_1, \dots, x_k$ değerlerini alan bir rastgele değişken olsun. O zaman her $P(X = x_i)$ en az 0'dır ve şu eşitlik geçerlidir:
 $$ P(X = x_1) + P(X = x_2) + \dots + P(X = x_k) = 1. $$
 :::
 
@@ -58,8 +58,8 @@ Kontrol: $1128 + 192 + 6 = 1326$.
 $X \ge 3$ ya da “$X$ çifttir” gibi bir olayın olasılığı, olayı gerçekleştiren değerlerin olasılıklarının toplamıdır. Dört madenî para için $P(X \ge 3) = \frac{4}{16} + \frac{1}{16} = \frac{5}{16}$ ve $P(X \text{ çift}) = \frac{1 + 6 + 1}{16} = \frac{1}{2}$ bulunur. İki zarın toplamı için $P(S \le 4) = \frac{1 + 2 + 3}{36} = \frac{1}{6}$ olur.
 
 ::: example ex:rvr-max (Büyük olan sayı)
-İki zar için $M$, iki sayıdan büyük olan olsun ve $M(r, r) = r$ olsun. $M \le m$ olayı iki sayının da en çok $m$ olduğunu söyler, bu yüzden $m^2$ çıktısı vardır. $M = m$ olayı, $M \le m$ olayından $M \le m - 1$ olayı çıkarılarak elde edilir. Buna göre şu eşitlik vardır:
-$$ P(M = m) = \frac{m^2 - (m - 1)^2}{36} = \frac{2m - 1}{36} \quad \text{şu değerler için: } m = 1, \dots, 6. $$
+İki zar için $M$, iki sayıdan büyük olan olsun ve $M(r, r) = r$ olsun. $M \le m$ olayı iki sayının da en çok $m$ olduğunu söyler, bu yüzden $m^2$ çıktısı vardır. $M = m$ olayı, $M \le m$ olayından $M \le m - 1$ olayı çıkarılarak elde edilir. Buna göre şu eşitlik geçerlidir:
+$$ P(M = m) = \frac{m^2 - (m - 1)^2}{36} = \frac{2m - 1}{36} \quad \text{koşul: } m = 1, \dots, 6. $$
 Olasılıklar $\frac{1}{36}, \frac{3}{36}, \frac{5}{36}, \frac{7}{36}, \frac{9}{36}$ ve $\frac{11}{36}$ olur ve payların toplamı $36$'dır.
 :::
 
@@ -68,7 +68,7 @@ Dört madenî para için tura sayısı $X$ ile yazı sayısı $Y = 4 - X$ aynı 
 :::
 
 ::: check chk:rvr-distribution
-1. Bir zar iki kez atılıyor ve $N$, altı sayısıdır. $N$'nin dağılım tablosunu yapın ve olasılıkların toplamının 1 olduğunu kontrol edin.
+1. Bir zar iki kez atılıyor ve $N$, altı gelen atışların sayısıdır. $N$'nin dağılım tablosunu yapın ve olasılıkların toplamının 1 olduğunu kontrol edin.
 2. $X$ rastgele değişkeni 1, 2, 3 ve 4 değerlerini 0.1, 0.3, 0.4 ve $p$ olasılıklarıyla alıyor. $p$'yi ve $P(X \ge 2)$'yi bulun.
 3. @ex:rvr-dice-table örneğindeki tabloyu kullanarak $P(S \text{ asal sayı})$ değerini bulun.
 4. İki zar için $L$, iki sayıdan küçük olan olsun. $m = 1, \dots, 6$ için önce $P(L \ge m)$'yi, sonra $P(L = m)$'yi bulun.

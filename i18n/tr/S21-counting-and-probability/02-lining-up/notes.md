@@ -12,7 +12,7 @@ Levi ben Gerson, *Art of Calculation* adlı kitabını 1321'de yazdı. Kitap, ba
 
 Marin Mersenne, matematik üzerine olmayan bazı eserlerinde permütasyonlara ve kombinasyonlara baktı. Yayımlamadığı ve şimdi Paris'te bulunan bir el yazmasında 8 notanın 40 320 permütasyonunu verdi [@oconnor2005me]. Bu sayı $8!$ sayısıdır.
 
-$n!$ işareti, fikirden daha gençtir. $n!$ yazan ilk kişi Christian Kramp oldu. Bunu 1808'de Köln'de yayımlanan *Éléments d'arithmétique universelle* adlı kitabında yaptı [@oconnor2012kr].
+$n!$ işareti, bu düşüncenin kendisinden daha yenidir. $n!$ yazan ilk kişi Christian Kramp oldu. Bunu 1808'de Köln'de yayımlanan *Éléments d'arithmétique universelle* adlı kitabında yaptı [@oconnor2012kr].
 
 ## Buradan nereye
 

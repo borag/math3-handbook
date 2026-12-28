@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Kural
 
 ::: theorem thm:bay-rule (Bayes kuralı)
-$A$ ve $B$, $0 < P(A) < 1$ ve $P(B) > 0$ olan iki olay olsun. O zaman şu eşitlik vardır:
+$A$ ve $B$, $0 < P(A) < 1$ ve $P(B) > 0$ olan iki olay olsun. O zaman şu eşitlik geçerlidir:
 $$ P(A \mid B) = \frac{P(B \mid A) \cdot P(A)}{P(B \mid A) \cdot P(A) + P(B \mid A^{c}) \cdot P(A^{c})}. $$
 :::
 
@@ -49,7 +49,7 @@ Sağlıklı yetişkinlerin genel taramasında temel oran düşüktür ve pozitif
 @fig:bay-rate eğrinin tamamını gösterir. Eğri küçük temel oranlarda dik yükselir, sonra daha yavaş yükselir.
 
 ::: figure fig:bay-rate {fig=s21-bay-rate width=0.85}
-Duyarlılığı $\%90$ ve özgüllüğü $\%95$ olan test için, pozitif sonuçtan sonra hastalık olasılığı $P(I \mid T)$, 0 ile 0.5 arasındaki temel orana karşı. Temel oran $\%1$ iken yaklaşık 0.154, $\%10$ iken $\frac{2}{3}$ olur.
+Duyarlılığı $\%90$ ve özgüllüğü $\%95$ olan test için, pozitif sonuçtan sonra hastalık olasılığı $P(I \mid T)$, temel oranın 0 ile 0.5 arasındaki değerlerine göre. Temel oran $\%1$ iken yaklaşık 0.154, $\%10$ iken $\frac{2}{3}$ olur.
 :::
 
 ::: example ex:bay-casscells (Doktorlara bir soru)

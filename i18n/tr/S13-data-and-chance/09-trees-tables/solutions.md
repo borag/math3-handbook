@@ -95,7 +95,7 @@ Hilesiz zarlarda yaklaşık $\tfrac{6}{36} \times 180 = 30$ tane 7 toplamı ve $
 :::
 
 ::: solution exr:tre-plates
-$29 \times 29 \times 10 \times 10 \times 10 = 841 \times 1000 = 841\,000$ plaka.
+$23 \times 23 \times 10 \times 10 \times 10 = 529 \times 1000 = 529\,000$ plaka.
 :::
 
 ::: solution exr:tre-at-least-six

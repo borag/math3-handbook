@@ -25,14 +25,14 @@ reviewed_by: ""
 ::: answer chk:pmn-some
 1. $5 \cdot 4 = 20$.
 2. $10 \cdot 9 = 90$ ve $10! = 3\,628\,800$.
-3. $26 \cdot 25 \cdot 24 = 15\,600$.
+3. $29 \cdot 28 \cdot 27 = 21\,924$.
 4. (a) permütasyon kullanır, çünkü rakamların sırası önemlidir: $10 \cdot 9 \cdot 8 \cdot 7 = 5040$ şifre vardır. (b) kullanmaz, çünkü bir takımın sırası yoktur.
 :::
 
 ::: answer chk:pmn-repeats
-1. LEVEL kelimesinde iki L, iki E ve bir V var, bu yüzden $\frac{5!}{2! \, 2! \, 1!} = 30$.
+1. KAYAK kelimesinde iki K, iki A ve bir Y var, bu yüzden $\frac{5!}{2! \, 2! \, 1!} = 30$.
 2. AABBB, ABABB, ABBAB, ABBBA, BAABB, BABAB, BABBA, BBAAB, BBABA, BBBAA. 10 tane vardır ve $\frac{5!}{2! \, 3!} = 10$.
-3. COFFEE kelimesinde bir C, bir O, iki F ve iki E var, bu yüzden $\frac{6!}{2! \, 2!} = 180$.
+3. SÜTSÜZ kelimesinde iki S, iki Ü, bir T ve bir Z var, bu yüzden $\frac{6!}{2! \, 2!} = 180$.
 4. $\frac{7!}{3! \, 2! \, 2!} = \frac{5040}{24} = 210$.
 :::
 
@@ -58,11 +58,11 @@ $12 \cdot 11 \cdot 10 = 1320$.
 :::
 
 ::: solution exr:pmn-triangle
-TRIANGLE kelimesinin 8 harfi de birbirinden farklıdır, bu yüzden $8! = 40\,320$ sıralama vardır. Bunların $7! = 5040$ tanesi T ile başlar.
+KOMŞULAR kelimesinin 8 harfi de birbirinden farklıdır, bu yüzden $8! = 40\,320$ sıralama vardır. Bunların $7! = 5040$ tanesi K ile başlar.
 :::
 
 ::: solution exr:pmn-statistics
-STATISTICS kelimesi 10 harflidir: üç S, üç T, iki I, bir A ve bir C. Bu yüzden $\frac{10!}{3! \, 3! \, 2!} = \frac{3\,628\,800}{72} = 50\,400$ sıralama vardır.
+İSTATİSTİK kelimesi 10 harflidir: üç İ, üç T, iki S, bir A ve bir K. Bu yüzden $\frac{10!}{3! \, 3! \, 2!} = \frac{3\,628\,800}{72} = 50\,400$ sıralama vardır.
 :::
 
 ::: solution exr:pmn-round
@@ -110,7 +110,7 @@ $k \cdot k! = (k + 1)! - k!$ olduğunu gösterin. Sonra toplamın her terimini b
 :::
 
 ::: solution exr:pmn-telescope
-Her $k \ge 1$ için $(k + 1)! - k! = (k + 1) \cdot k! - k! = k \cdot k!$ olur. Bu yüzden şu eşitlik vardır:
+Her $k \ge 1$ için $(k + 1)! - k! = (k + 1) \cdot k! - k! = k \cdot k!$ olur. Bu yüzden şu eşitlik geçerlidir:
 $$ 1 \cdot 1! + 2 \cdot 2! + \dots + n \cdot n! = (2! - 1!) + (3! - 2!) + \dots + \bigl((n + 1)! - n!\bigr). $$
 $2!$'den $n!$'e kadar her faktöriyel bir kez $+$ ile, bir kez $-$ ile görünür, bu yüzden toplam $(n + 1)! - 1! = (n + 1)! - 1$ olur. $n$ üzerinden tümevarımla ispat da işe yarar.
 :::
@@ -128,7 +128,7 @@ Bir sıralamada $A$ ile $B$ harflerinin yerini değiştirin. “$A$, $B$'nin sol
 :::
 
 ::: solution exr:pmn-consecutive
-@thm:pmn-some gereğince $n (n - 1) \cdots (n - k + 1) = \frac{n!}{(n - k)!}$ olur. Bu yüzden şu eşitlik vardır:
+@thm:pmn-some gereğince $n (n - 1) \cdots (n - k + 1) = \frac{n!}{(n - k)!}$ olur. Bu yüzden şu eşitlik geçerlidir:
 $$ \frac{n (n - 1) \cdots (n - k + 1)}{k!} = \frac{n!}{k! \, (n - k)!}. $$
 @thm:pmn-repeats gereğince sağ taraf, $k$ tane A ve $n - k$ tane B harfinin farklı sıralamalarının sayısıdır. Bu sayı bir doğal sayıdır, bu yüzden $k!$ çarpımı böler.
 :::

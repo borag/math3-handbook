@@ -18,4 +18,4 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\binom{n}{k}$ | “$n$'nin $k$'lı kombinasyonu” diye okunan binom katsayısı; $n$ elemanlı bir kümenin $k$ elemanlı alt kümelerinin sayısı | @sec:cmb-formula |
+| $\binom{n}{k}$ | “$n$'nin $k$'li kombinasyonu” diye okunan binom katsayısı; $n$ elemanlı bir kümenin $k$ elemanlı alt kümelerinin sayısı | @sec:cmb-formula |

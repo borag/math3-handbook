@@ -76,4 +76,4 @@ Başkanı olan kurulları, kurulun büyüklüğü herhangi bir sayı olabilecek 
 
 1. $\frac{n!}{k! \, (n - k)!}$ formülü bir kesirdir. $\binom{n}{k}$ neden her zaman bir doğal sayıdır? İki neden verin.
 2. Günlük hayatta “kombinasyon” ya da “seçim” denilen üç şey bulun. @sec:cmb-order kısmındaki testi bunların her birine uygulayın.
-3. Proje. Ülkenizdeki ya da yakın bir ülkedeki bir piyangonun kurallarını bulun. Farklı işaretlere sahip biletleri sayın. Bir kişi her hafta bir bilet alırsa, büyük ikramiyeyi kazanması ortalama kaç yıl sürer?
+3. Proje. Ülkenizdeki ya da yakın bir ülkedeki bir lotonun kurallarını bulun. Farklı işaretlere sahip biletleri sayın. Bir kişi her hafta bir bilet alırsa, büyük ikramiyeyi kazanması ortalama kaç yıl sürer?

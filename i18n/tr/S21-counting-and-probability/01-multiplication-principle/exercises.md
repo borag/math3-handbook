@@ -31,7 +31,7 @@ $\{1, 2, 3, 4, 5, 6\}$ kümesinin kaç alt kümesi vardır? Bunların kaçı 1 e
 :::
 
 ::: exercise exr:mpr-odd-even {level=2}
-1000 ile 9999 arasındaki kaç sayının dört rakamı birbirinden farklıdır? Bunların kaçı çifttir?
+1000'den 9999'a kadar olan kaç sayının dört rakamı birbirinden farklıdır? Bunların kaçı çifttir?
 :::
 
 ::: exercise exr:mpr-routes {level=2}
@@ -55,7 +55,7 @@ Bir şehrin 5 milyon araç plakasına ihtiyacı var. 3 harf ve 3 rakamdan oluşa
 :::
 
 ::: exercise exr:mpr-palindromes {level=3}
-Bir palindrom, 12321 gibi, baştan ve sondan okunduğunda aynıdır. 10 000 ile 99 999 arasındaki sayılar arasında kaç palindrom vardır? 100 000 ile 999 999 arasındaki sayılar arasında kaç palindrom vardır?
+Bir palindrom, 12321 gibi, baştan ve sondan okunduğunda aynıdır. Beş basamaklı kaç palindrom vardır? Altı basamaklı kaç palindrom vardır?
 :::
 
 ::: exercise exr:mpr-dominoes {level=3}

@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-30 öğrencilik bir sınıf bir oyun oynuyor. Her öğrenci adını bir karta yazıyor. Öğretmen 30 kartı karıştırıyor ve her öğrenciye bir kart veriyor. Kaç öğrenci kendi kartını alır? Cevap, her dağıtımda değişir. Bazen kimse kendi kartını almaz, bazen bir öğrenci alır, uzun zamanda bir de beş öğrenci alır. Peki ortalama olarak kaç öğrenci kendi kartını alır? Cevap tam olarak 1'dir ve 5 öğrencilik ya da 500 öğrencilik bir sınıf için de 1'dir.
+30 öğrencilik bir sınıf bir oyun oynuyor. Her öğrenci adını bir karta yazıyor. Öğretmen 30 kartı karıştırıyor ve her öğrenciye bir kart veriyor. Kaç öğrenci kendi kartını alır? Cevap, her dağıtımda değişir. Bazen kimse kendi kartını almaz, bazen bir öğrenci alır, çok seyrek olarak da beş öğrenci alır. Peki ortalama olarak kaç öğrenci kendi kartını alır? Cevap tam olarak 1'dir ve 5 öğrencilik ya da 500 öğrencilik bir sınıf için de 1'dir.
 
 ::: figure fig:rvr-opening {fig=s21-rvr-opening width=0.85}
-30 öğrenciden tam olarak $k$ tanesinin kendi kartını alma olasılığı, $k = 0$ ile 6 arasında. $k = 0$ ve $k = 1$ için sütunların ikisi de yaklaşık 0.368'dir. Öğrenci sayısının bu olasılıklarla ağırlıklandırılmış ortalaması tam olarak 1'dir.
+30 öğrenciden tam olarak $k$ tanesinin kendi kartını alma olasılığı, $k = 0$'dan 6'ya kadar. $k = 0$ ve $k = 1$ için sütunların ikisi de yaklaşık 0.368'dir. Öğrenci sayısının bu olasılıklarla ağırlıklandırılmış ortalaması tam olarak 1'dir.
 :::
 
 @fig:rvr-opening her öğrenci sayısı için olasılıkları gösterir. Bunları bulmak için Bölüm 6'daki düzensiz sıralamalar ve uzun bir toplam gerekir. Ortalamayı bulmak için ise yalnızca kısa bir akıl yürütme yeter ve bu bölüm onu @sec:rvr-linearity kısmında verir. Kendi kartını alan öğrenci sayısı, rastlantıdan gelen bir sayıdır. Böyle bir sayıya rastgele değişken deriz. S13'te bir oyunun ortalama kazancı olarak tanıştığınız beklenen değer, rastgele değişkenin değerlerinin ortalamada nerede toplandığını söyler. Standart sapması ise değerlerin ne kadar yayıldığını söyler.

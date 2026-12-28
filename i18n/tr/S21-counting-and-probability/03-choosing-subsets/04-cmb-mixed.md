@@ -16,8 +16,8 @@ Bir kulüpte 6 kadın ve 4 erkek var. 4 üyeli bir kurulda tam 2 kadın ve 2 erk
 Önce kadınları seçin: $\binom{6}{2} = 15$ yol. Kadınların her seçimi için erkekleri seçin: $\binom{4}{2} = 6$ yol. @thm:mpr-product gereğince $15 \cdot 6 = 90$ kurul vardır.
 :::
 
-::: example ex:cmb-full-house (Full)
-Full, bir değerden üç kart ve başka bir değerden iki kart içeren 5 kartlık bir eldir, örneğin üç papaz ve iki yedili. Bir destede 13 değer vardır ve her değerden 4 kart bulunur. Kaç el fulldür?
+::: example ex:cmb-full-house (Ful)
+Ful, bir değerden üç kart ve başka bir değerden iki kart içeren 5 kartlık bir eldir, örneğin üç papaz ve iki yedili. Bir destede 13 değer vardır ve her değerden 4 kart bulunur. Kaç el fuldür?
 
 Üç kartın değerini seçin: 13 yol. Bu değerin 4 kartından üçünü seçin: $\binom{4}{3} = 4$ yol. İki kartın değerini diğer 12 değer arasından seçin: 12 yol. Bu değerin 4 kartından ikisini seçin: $\binom{4}{2} = 6$ yol. Böylece $13 \cdot 4 \cdot 12 \cdot 6 = 3744$ full vardır. İki değer burada sıralı seçilir, çünkü rolleri farklıdır: üç papaz ve iki yedili, üç yedili ve iki papazla aynı el değildir.
 :::
@@ -33,7 +33,7 @@ Birinci yol: önce kurulu seçin, $\binom{10}{4} = 210$ yol, sonra 4 üyesi aras
 @ex:cmb-chair örneğindeki iki yol, her $n$ ve $k$ için bir özdeşlik verir.
 
 ::: proposition prop:cmb-chair (Başkanlı kurullar)
-$1 \le k \le n$ olsun. O zaman şu eşitlik vardır:
+$1 \le k \le n$ olsun. O zaman şu eşitlik geçerlidir:
 $$ k \binom{n}{k} = n \binom{n - 1}{k - 1}. $$
 :::
 

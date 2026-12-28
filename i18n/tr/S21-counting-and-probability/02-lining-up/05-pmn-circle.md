@@ -19,7 +19,7 @@ Dört arkadaşın yuvarlak bir masadaki 6 farklı oturma düzeni. Her düzende $
 :::
 
 ::: theorem thm:pmn-circle (Yuvarlak masada oturma düzenleri)
-$n \ge 1$ olsun. $n$ kişi ve $n$ sandalyeli yuvarlak bir masa var ve masanın döndürülmesiyle birbirinden farklı olan iki oturma düzeni aynı sayılıyor. O zaman $(n - 1)!$ farklı oturma düzeni vardır.
+$n \ge 1$ olsun. $n$ kişi ve $n$ sandalyeli yuvarlak bir masa var ve masanın döndürülmesiyle birbirinden farklı olan iki oturma düzeni aynı sayılıyor. O zaman $(n - 1)!$ farklı oturma düzeni vardır. Bu düzenlere dönel (dairesel) permütasyon da denir.
 :::
 
 ::: proof

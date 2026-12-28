@@ -15,7 +15,7 @@ Her tıbbi test iki tür hata yapar. Hastalığı olan bir kişide hastalığı 
 ::: definition def:bay-test-words (Bir test için sözcükler) {lean="none: school names for P(T | I), P(T^c | I^c) and P(I) in a finite probability space"}
 $I$ olayı “kişide hastalık var”, $T$ olayı “test pozitif” olsun.
 
-1. $P(I)$ değerine, yani grubun hastalığı olan kısmının payına hastalığın **temel oran**ı denir.
+1. $P(I)$ değerine, yani grubun hastalığı olan kısmının payına hastalığın **temel oran**ı denir. Tıpta buna yaygınlık da denir.
 2. $P(T \mid I)$ değerine, yani hastalığı olan bir kişide testin pozitif çıkma olasılığına **duyarlılık** denir.
 3. $P(T^{c} \mid I^{c})$ değerine, yani hastalığı olmayan bir kişide testin negatif çıkma olasılığına **özgüllük** denir.
 4. Hastalığı olmayan bir kişi için çıkan pozitif sonuca **yanlış pozitif** denir. Hastalığı olan bir kişi için çıkan negatif sonuca ise yanlış negatif denir.

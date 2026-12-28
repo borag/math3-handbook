@@ -13,7 +13,7 @@ Bir zar, bir perdenin arkasında atılıyor. Altı gelme olasılığı $\frac{1}
 Bir $B$ olayının gerçekleştiğini öğrendiğimizde, $B$'nin dışındaki çıktılar artık mümkün değildir. $B$'deki çıktılar kalır ve haberde bunlardan birini ötekinden daha olası yapan hiçbir şey yoktur. Bu yüzden $\Omega$'nın çıktıları eş olasılıklı ise $B$'nin çıktıları da eş olasılıklıdır ve $B$ yeni örnek uzay olur.
 
 Bir $A$ olayı, çıktı hem $A$'da hem $B$'de olduğunda gerçekleşmiş olur. Bu, eş olasılıklı çıktılar için şu kuralı verir:
-$$ P(A \text{, bilinen: } B) = \frac{|A \cap B|}{|B|}. $$
+$$ P(A \text{; koşul: } B) = \frac{|A \cap B|}{|B|}. $$
 $|\Omega|$'ya değil $|B|$'ye böleriz, çünkü yeni örnek uzay $B$'dir.
 
 ::: example ex:cnd-dice (Toplam 8 iken iki zarın aynı gelmesi)
@@ -45,7 +45,7 @@ Aynı kural, insanları sayan bir tablo için de geçerlidir. Bir gruptan rastge
 ::: example ex:cnd-revision (Tekrar kursu ve sınav)
 Bir okul, bir sınavdan önce tekrar kursu açtı. Sınava giren 200 öğrenciden 80'i kursa gitti. Tablo sonuçları gösteriyor.
 
-| | Kurs | Kurs yok | Toplam |
+| | Kursa gitti | Kursa gitmedi | Toplam |
 |---|---:|---:|---:|
 | Geçti | 72 | 48 | 120 |
 | Kaldı | 8 | 72 | 80 |
@@ -54,7 +54,7 @@ Bir okul, bir sınavdan önce tekrar kursu açtı. Sınava giren 200 öğrencide
 Rastgele bir öğrenci seçiliyor. Öğrencinin geçmiş olma olasılığı $\frac{120}{200} = 0.6$'dır. Öğrencinin kursa gittiğini öğrenirsek yalnızca 80 öğrencilik sütun sayılır ve bunların 72'si geçmiştir. Yani olasılık $\frac{72}{80} = 0.9$'dur. Öğrencinin kursa gitmediğini öğrenirsek olasılık $\frac{48}{120} = 0.4$'tür.
 :::
 
-Tablo, kursun öğrencileri geçirdiğini ispatlamaz. Belki kursu seçen öğrenciler bütün derslerinde daha çok çalışmıştır. Bir sıklık tablosu, iki olayın birlikte nasıl gittiğini gösterir. Neyin neye yol açtığını göstermez.
+Tablo, kursun öğrencileri geçirdiğini ispatlamaz. Belki kursu seçen öğrenciler bütün derslerinde daha çok çalışmıştır. Bir sıklık tablosu, iki olayın ne sıklıkla birlikte görüldüğünü gösterir. Neyin neye yol açtığını göstermez.
 
 ::: pitfall pit:cnd-older (Haber ve geliş biçimi)
 Baştaki $\frac{1}{3}$ cevabı, haberin tam olarak ne olduğuna bağlıdır. Bunun yerine “büyük çocuk bir kız” haberini öğrendiğimizi varsayın. O zaman yeni örnek uzay $\{\mathrm{KE}, \mathrm{KK}\}$ kümesidir ve iki kız olma olasılığı $\frac{1}{2}$'dir. “En az biri kız” haberi üç aileyi tutar. “Büyük olan kız” haberi yalnızca ikisini tutar. Her seferinde yeni örnek uzayı yazın ve sözcüklerden tahmin yürütmeyin.

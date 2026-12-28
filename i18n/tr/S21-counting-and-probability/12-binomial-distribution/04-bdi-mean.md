@@ -10,17 +10,17 @@ Açılış sorusundaki oyuncu, $10 \cdot 0.7 = 7$ hesabından beklediğimiz gibi
 
 ## Başarı sayısı bir toplam olarak
 
-$X$, $n$ Bernoulli denemesindeki başarı sayısı olsun. $j = 1, \dots, n$ için $I_j$, “$j$ numaralı deneme başarılıdır” olayının [[indicator-of-event|gösterge değişkeni]] olsun. Her çıktıda $I_1 + I_2 + \dots + I_n$ toplamı her başarı için 1, her başarısızlık için 0 ekler. Böylece şu eşitlik vardır:
+$X$, $n$ Bernoulli denemesindeki başarı sayısı olsun. $j = 1, \dots, n$ için $I_j$, “$j$ numaralı deneme başarılıdır” olayının [[indicator-of-event|gösterge değişkeni]] olsun. Her çıktıda $I_1 + I_2 + \dots + I_n$ toplamı her başarı için 1, her başarısızlık için 0 ekler. Böylece şu eşitlik geçerlidir:
 $$ X = I_1 + I_2 + \dots + I_n. $$
 Her $I_j$, $p$ olasılıkla 1 ve $q$ olasılıkla 0 değerini alır. Bu yüzden $E(I_j) = p$ ve $\operatorname{Var}(I_j) = p(1 - p)$ olur, @sec:rvr-spread kısmındaki gibi.
 
 ::: theorem thm:bdi-mean (Binom dağılımının ortalaması ve varyansı)
-$X$ rastgele değişkeni $\operatorname{Bin}(n, p)$ dağılımına sahipse şu eşitlikler vardır:
+$X$ rastgele değişkeni $\operatorname{Bin}(n, p)$ dağılımına sahipse şu eşitlikler geçerlidir:
 $$ E(X) = np, \qquad \operatorname{Var}(X) = np(1 - p), \qquad \sigma = \sqrt{np(1 - p)}. $$
 :::
 
 ::: proof
-[[linearity-of-expectation|Beklenen değerin doğrusallığına]] (@thm:rvr-linearity) göre şu eşitlik vardır:
+[[linearity-of-expectation|Beklenen değerin doğrusallığına]] (@thm:rvr-linearity) göre şu eşitlik geçerlidir:
 $$ E(X) = E(I_1) + \dots + E(I_n) = p + \dots + p = np. $$
 Denemeler bağımsızdır, bu yüzden göstergelerin herhangi ikisi bağımsız rastgele değişkenlerdir. @thm:rvr-independent teoreminden sonraki kural bu durumda şunu verir:
 $$ \operatorname{Var}(X) = \operatorname{Var}(I_1) + \dots + \operatorname{Var}(I_n) = np(1 - p). $$
@@ -36,21 +36,21 @@ ve $np = 4 \cdot \frac{1}{6} = \frac{2}{3}$ olur. Ayrıca $E(X^2) = \frac{500 + 
 :::
 
 ::: example ex:bdi-free-mean (Serbest atışlar)
-$n = 10$ ve $p = 0.7$ için: $E(X) = 7$, $\operatorname{Var}(X) = 10 \cdot 0.7 \cdot 0.3 = 2.1$ ve $\sigma \approx 1.45$. Oyunların yaklaşık $\%70$'inde 6, 7 ya da 8 basket yapar. Bu, ortalamaya bir standart sapma kadar yakın değerlerdir.
+$n = 10$ ve $p = 0.7$ için: $E(X) = 7$, $\operatorname{Var}(X) = 10 \cdot 0.7 \cdot 0.3 = 2.1$ ve $\sigma \approx 1.45$. Maçların yaklaşık $\%70$'inde 6, 7 ya da 8 basket yapar. Bu, ortalamaya bir standart sapma kadar yakın değerlerdir.
 :::
 
 ::: example ex:bdi-hundred (Yüz atış)
-Adil bir parayı 100 kez atın. Tura sayısının ortalaması 50, standart sapması $\sqrt{100 \cdot \frac{1}{2} \cdot \frac{1}{2}} = 5$ olur. Formülün bilgisayarla toplanması $P(40 \le X \le 60) \approx 0.965$ verir. Demek ki tura sayısı, böyle 100 serinin yaklaşık 96'sında ortalamaya 2 standart sapmadan daha yakındır.
+Hilesiz bir parayı 100 kez atın. Tura sayısının ortalaması 50, standart sapması $\sqrt{100 \cdot \frac{1}{2} \cdot \frac{1}{2}} = 5$ olur. Formülün bilgisayarla toplanması $P(40 \le X \le 60) \approx 0.965$ verir. Demek ki böyle 100 serinin yaklaşık 96'sında tura sayısının ortalamaya uzaklığı en çok 2 standart sapmadır.
 :::
 
 ## Başarı oranı
 
 $n$ denemede başarı oranı $\frac{X}{n}$'dir. @prop:rvr-linear ve @prop:rvr-var-linear ile $a = \frac{1}{n}$ alınırsa şu eşitlikler çıkar:
 $$ E\left(\frac{X}{n}\right) = \frac{np}{n} = p, \qquad \operatorname{Var}\left(\frac{X}{n}\right) = \frac{np(1 - p)}{n^2} = \frac{p(1 - p)}{n}. $$
-Böylece oranın standart sapması $\sqrt{\frac{p(1 - p)}{n}}$ olur. $n$ büyüdükçe küçülür, ama yavaş küçülür: deneme sayısı 4 katına çıkınca yarıya iner. Adil bir para için 100 atışta 0.05, 10 000 atışta 0.005 olur.
+Böylece oranın standart sapması $\sqrt{\frac{p(1 - p)}{n}}$ olur. $n$ büyüdükçe küçülür, ama yavaş küçülür: deneme sayısı 4 katına çıkınca yarıya iner. Hilesiz bir para için 100 atışta 0.05, 10 000 atışta 0.005 olur.
 
 ::: figure fig:bdi-grow {fig=s21-bdi-grow width=0.95}
-Adil bir paranın $n$ atışındaki tura oranı $\frac{X}{n}$ değişkeninin dağılımı, $n = 10$, $n = 40$ ve $n = 160$ için. $n$ için çizilen grafiğin her sütunu $\frac{k}{n}$ noktasındadır ve yüksekliği $n\,P(X = k)$ olur, böylece üç grafiğin alanı aynıdır. $n$ büyüdükçe grafik $\frac{1}{2}$ çevresinde daralır ve çan biçimini alır.
+Hilesiz bir paranın $n$ atışındaki tura oranı $\frac{X}{n}$ değişkeninin dağılımı, $n = 10$, $n = 40$ ve $n = 160$ için. $n$ için çizilen grafiğin her sütunu $\frac{k}{n}$ noktasındadır ve yüksekliği $n\,P(X = k)$ olur, böylece üç grafiğin alanı aynıdır. $n$ büyüdükçe grafik $\frac{1}{2}$ çevresinde daralır ve çan biçimini alır.
 :::
 
 @fig:bdi-grow oranı üç $n$ değeri için gösterir. Grafik $p$ çevresinde daralır. Uzun bir deneme serisinin $p$'yi ölçebilmesinin nedeni budur. Grafik ayrıca çan biçimini, yani S22'deki normal eğriyi alır.

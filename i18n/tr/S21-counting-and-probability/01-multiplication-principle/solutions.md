@@ -78,7 +78,7 @@ Bir yönde $4 \cdot 3 + 2 = 14$ güzergâh vardır, bu yüzden $14 \cdot 14 = 19
 :::
 
 ::: solution exr:mpr-plates-safe
-$26^3 \cdot 10^3 = 17\,576\,000$, yani yeterlidir. 3 harf ve 2 rakamla yalnızca $1\,757\,600$ plaka olur, bu yüzden 3 harfe 3 rakam gerekir. 3 rakam ve 2 harfle $676\,000$ plaka, 3 harfle $17\,576\,000$ plaka olur, bu yüzden 3 rakama 3 harf gerekir.
+$23^3 \cdot 10^3 = 12\,167\,000$, yani yeterlidir. 3 harf ve 2 rakamla yalnızca $1\,216\,700$ plaka olur, bu yüzden 3 harfe 3 rakam gerekir. 3 rakam ve 2 harfle $529\,000$ plaka, 3 harfle $12\,167\,000$ plaka olur, bu yüzden 3 rakama 3 harf gerekir.
 :::
 
 ::: solution exr:mpr-at-least-one

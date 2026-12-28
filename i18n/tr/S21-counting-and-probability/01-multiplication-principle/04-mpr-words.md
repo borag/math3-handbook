@@ -27,11 +27,11 @@ Dizginin simgelerini birbiri ardına seçin. $n$ yerin her biri, önceki yerler 
 :::
 
 ::: example ex:mpr-passwords (8 karakterlik parolalar)
-Bir web sitesi 8 karakterlik bir parola kabul ediyor. Her karakter bir küçük harf, bir büyük harf ya da bir rakamdır. Bu yüzden alfabede $26 + 26 + 10 = 62$ simge vardır. @thm:mpr-strings uyarınca
+Bir web sitesi 8 karakterlik bir parola kabul ediyor. Her karakter İngiliz alfabesinin (ç, ğ, ı, ö, ş, ü olmayan) bir küçük harfi, bir büyük harfi ya da bir rakamdır. Bu yüzden alfabede $26 + 26 + 10 = 62$ simge vardır. @thm:mpr-strings uyarınca
 $$ 62^8 = 218\,340\,105\,584\,896 $$
-parola vardır, yani iki yüz milyon milyondan fazla. Yalnızca küçük harflerle $26^8 = 208\,827\,064\,576$ parola vardır, bu yaklaşık bin kat daha azdır.
+parola vardır, yani 200 trilyondan fazla. Yalnızca küçük harflerle $26^8 = 208\,827\,064\,576$ parola vardır, bu, öncekinin yaklaşık binde biridir.
 
-Her saniye bin milyon (bir milyar) parola deneyen bir bilgisayarın hepsini denemesi için yaklaşık $62^8 / 10^9 \approx 218\,000$ saniye gerekir, yani yaklaşık iki buçuk gün. Yalnızca küçük harflerle dört dakikadan az gerekir.
+Saniyede bir milyar parola deneyen bir bilgisayarın hepsini denemesi için yaklaşık $62^8 / 10^9 \approx 218\,000$ saniye gerekir, yani yaklaşık iki buçuk gün. Yalnızca küçük harflerle dört dakikadan az gerekir.
 :::
 
 ## Alt kümeler
@@ -40,12 +40,12 @@ Her saniye bin milyon (bir milyar) parola deneyen bir bilgisayarın hepsini dene
 $A$ bir küme olsun. $B$ kümesinin her elemanı $A$'nın da elemanıysa $B$, $A$'nın bir **alt küme**sidir. Boş küme $\{\ \}$ ve $A$'nın kendisi, $A$'nın alt kümeleridir.
 :::
 
-Bir pizzacıda 3 malzeme var: jambon ($h$), zeytin ($o$) ve mantar ($m$). Bir pizza, hiçbiri olmasından üçünün de olmasına kadar, malzemelerin herhangi bir seçimini taşıyabilir. Her seçim $\{h, o, m\}$ kümesinin bir alt kümesidir. Kaç tane vardır?
+Bir pizzacıda 3 malzeme var: sucuk ($s$), zeytin ($z$) ve mantar ($m$). Bir pizza, hiçbiri olmasından üçünün de olmasına kadar, malzemelerin herhangi bir seçimini taşıyabilir. Her seçim $\{s, z, m\}$ kümesinin bir alt kümesidir. Kaç tane vardır?
 
-Malzemeleri tek tek gözden geçirin ve “pizzada var mı?” sorusunu evet için E, hayır için H ile cevaplayın. Her pizza, $\{\text{E}, \text{H}\}$ kümesinden 3 uzunluğunda bir dizgi verir: jambonlu ve mantarlı pizza EHE verir, sade pizza HHH verir. @fig:mpr-subsets hepsini gösteriyor.
+Malzemeleri tek tek gözden geçirin ve “pizzada var mı?” sorusunu evet için E, hayır için H ile cevaplayın. Her pizza, $\{\text{E}, \text{H}\}$ kümesinden 3 uzunluğunda bir dizgi verir: sucuklu ve mantarlı pizza EHE verir, sade pizza HHH verir. @fig:mpr-subsets hepsini gösteriyor.
 
 ::: figure fig:mpr-subsets {fig=s21-mpr-subsets width=1}
-$\{h, o, m\}$ kümesinin 8 alt kümesi, her biri kendi E ve H dizgisinin üstünde. Dizginin ilk harfi “$h$ alt kümede mi?” sorusunu cevaplar, ikincisi $o$'yu, üçüncüsü $m$'yi sorar.
+$\{s, z, m\}$ kümesinin 8 alt kümesi, her biri kendi E ve H dizgisinin üstünde. Dizginin ilk harfi “$s$ alt kümede mi?” sorusunu cevaplar, ikincisi $z$'yi, üçüncüsü $m$'yi sorar.
 :::
 
 Her alt küme tek bir dizgi verir. Her dizgi de tek bir alt küme geri verir: E olan malzemeleri alın. Böylece alt kümeler ve dizgiler birebir eşleşir ve alt küme sayısı dizgi sayısına eşittir: $2^3 = 8$.
@@ -69,12 +69,12 @@ $72 = 2^3 \cdot 3^2$ sayısının kaç pozitif böleni vardır? Bir bölen, $a$ 
 :::
 
 ::: pitfall pit:mpr-power-order (Hangi sayı üs olur?)
-“8 malzemeli pizzalar için $8^2 = 64$ pizza vardır.” Bu, iki sayıyı birbirine karıştırır. 8 malzemenin her birinin 2 seçeneği vardır: içinde ya da dışında. Bu yüzden sayım $2 \cdot 2 \cdots 2 = 2^8$ olur. $k^n$ ifadesinde yerlerin sayısı olan $n$ üs, her yerdeki seçeneklerin sayısı olan $k$ ise tabandır.
+“8 malzemeyle $8^2 = 64$ farklı pizza yapılır.” Bu, iki sayıyı birbirine karıştırır. 8 malzemenin her birinin 2 seçeneği vardır: içinde ya da dışında. Bu yüzden sayım $2 \cdot 2 \cdots 2 = 2^8$ olur. $k^n$ ifadesinde yerlerin sayısı olan $n$ üs, her yerdeki seçeneklerin sayısı olan $k$ ise tabandır.
 :::
 
 ::: check chk:mpr-words
 1. A, B ve C harflerinden 5 uzunluğunda kaç dizgi yapabilirsiniz?
-2. 10 rakamdan 6 karakterlik kaç parola vardır? 26 küçük harften kaç parola vardır?
+2. 10 rakamdan 6 karakterlik kaç parola vardır? İngiliz alfabesinin 26 küçük harfinden kaç parola vardır?
 3. $\{1, 2\}$ kümesinin alt kümelerini listeleyin ve her birinin dizgisini yazın.
 4. Bir kümenin 1024 alt kümesi var. Kaç elemanı vardır?
 :::

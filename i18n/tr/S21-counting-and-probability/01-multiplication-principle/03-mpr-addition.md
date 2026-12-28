@@ -21,7 +21,7 @@ Nesneleri grup grup sayın. Her nesne kendi grubunda sayılır ve başka hiçbir
 Bu kurala **toplama yoluyla sayma ilkesi** denir. Koşulu, her nesnenin tek bir grupta olmasıdır. Gruplar çakışmamalıdır ve birlikte bütün nesneleri içermelidir. Böyle gruplara sayımın durumları diyoruz.
 
 ::: example ex:mpr-even (Üç farklı rakamlı çift sayılar)
-@pit:mpr-depends kutusunda başladığımız sayımı bitiriyoruz. 100 ile 999 arasındaki, üç farklı rakamlı çift sayıları son rakama göre iki duruma ayırın.
+@pit:mpr-depends kutusunda başladığımız sayımı bitiriyoruz. 100'den 999'a kadar olan, üç farklı rakamlı çift sayıları son rakama göre iki duruma ayırın.
 
 - Son rakam 0'dır. Birinci rakamın 1'den 9'a kadar 9 seçeneği vardır, ortadaki rakamın 8 seçeneği vardır. Bu durumda $9 \cdot 8 = 72$ sayı vardır.
 - Son rakam 2, 4, 6 ya da 8'dir. Bu adımın 4 seçeneği vardır. Birinci rakam 0 değildir ve son rakam da değildir, bu yüzden 8 seçeneği vardır. Ortadaki rakam ikisinden de farklıdır, bu yüzden 8 seçeneği vardır. Bu durumda $4 \cdot 8 \cdot 8 = 256$ sayı vardır.
@@ -46,9 +46,9 @@ Bir güzergâh ya $B$'den geçer ya da doğrudan gider. $B$ üzerinden çarpma y
 :::
 
 ::: example ex:mpr-plates (Araç plakaları)
-Bir ülkede araç plakası, AB 123 gibi 2 harf ve ardından 3 rakamdan ya da ABC 12 gibi 3 harf ve ardından 2 rakamdan oluşur. 26 harf vardır. Kaç plaka vardır?
+Bir ülkede araç plakası, AB 123 gibi 2 harf ve ardından 3 rakamdan ya da ABC 12 gibi 3 harf ve ardından 2 rakamdan oluşur. Plakalarda Ç, Ğ, İ, Ö, Ş ve Ü kullanılmaz, geriye alfabemizin 23 harfi kalır. Kaç plaka vardır?
 
-Birinci türde $26^2 \cdot 10^3 = 676\,000$ plaka vardır. İkinci türde $26^3 \cdot 10^2 = 1\,757\,600$ plaka vardır. Birinci türdeki bir plakanın üçüncü yerinde rakam, ikinci türdeki bir plakanın orada harf vardır, bu yüzden hiçbir plaka iki türden birden değildir. Toplam $676\,000 + 1\,757\,600 = 2\,433\,600$ eder.
+Birinci türde $23^2 \cdot 10^3 = 529\,000$ plaka vardır. İkinci türde $23^3 \cdot 10^2 = 1\,216\,700$ plaka vardır. Birinci türdeki bir plakanın üçüncü yerinde rakam, ikinci türdeki bir plakanın orada harf vardır, bu yüzden hiçbir plaka iki türden birden değildir. Toplam $529\,000 + 1\,216\,700 = 1\,745\,700$ eder.
 :::
 
 ::: pitfall pit:mpr-overlap (Çakışan gruplar)
@@ -58,6 +58,6 @@ Birinci türde $26^2 \cdot 10^3 = 676\,000$ plaka vardır. İkinci türde $26^3 
 ::: check chk:mpr-addition
 1. Bir öğrenci 6 romandan, 4 şiir kitabından ve 5 tarih kitabından birini seçiyor. Kaç farklı biçimde seçebilir?
 2. @fig:mpr-roads içindeki haritada $B$'den $C$'ye yeni bir yol yapılıyor. Şimdi $A$'dan $C$'ye kaç güzergâh gider?
-3. 10 ile 99 arasında kaç sayının iki rakamı birbirinden farklıdır? Çarpma yoluyla sayma ilkesiyle sayın, sonra bir de iki basamaklı tüm sayılardan iki rakamı eşit olanları çıkararak sayın.
-4. 100 ile 999 arasında kaç tek sayının üç rakamı birbirinden farklıdır?
+3. 10'dan 99'a kadar olan kaç sayının iki rakamı birbirinden farklıdır? Çarpma yoluyla sayma ilkesiyle sayın, sonra bir de iki basamaklı tüm sayılardan iki rakamı eşit olanları çıkararak sayın.
+4. 100'den 999'a kadar olan kaç tek sayının üç rakamı birbirinden farklıdır?
 :::

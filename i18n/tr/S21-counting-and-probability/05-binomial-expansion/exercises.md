@@ -23,7 +23,7 @@ $(x - 2)^{10}$ açılımının üçüncü terimini bulun.
 :::
 
 ::: exercise exr:bnt-estimate-two {level=1}
-Bir açılımın ilk terimlerini kullanarak $1.01^8$ ve $0.98^5$ değerlerini dört ondalık basamağa kadar tahmin edin. Sonra hesap makinesiyle kontrol edin.
+Bir açılımın ilk terimlerini kullanarak $1.01^8$ ve $0.98^5$ değerlerini on binde birler basamağına yuvarlayarak tahmin edin. Sonra hesap makinesiyle kontrol edin.
 :::
 
 ::: exercise exr:bnt-hundred-one {level=1}
@@ -90,4 +90,4 @@ Her $n \ge 1$ için $\left(2 + \sqrt{3}\right)^n + \left(2 - \sqrt{3}\right)^n$ 
 2. Bu bölüm binom teoremini iki kez ispatlıyor: dizgileri sayarak ve tümevarımla. Hangi ispat formülü hatırlamanıza daha çok yardım ediyor? Uzunluğu 3 olan dizgilerle sayma ispatını bir arkadaşınıza anlatın.
 3. Bir arkadaşınız “üs parantezin içine girer” diyerek $(a + b)^2 = a^2 + b^2$ yazıyor. Onu ikna etmek için sayılarla hangi örneği ve hangi resmi kullanırsınız?
 
-Proje: $1.05^n \approx 1 + 0.05n + \frac{n(n - 1)}{2} 0.05^2$ tahmini, binom teoreminin ilk üç terimini kullanır. $n = 1, 2, \dots, 20$ için tahmini ve hesap makinesinden gelen değeri gösteren bir tablo yapın. Hangi $n$ değerinden sonra tahminin hatası $\%1$'den fazladır? Tahminin neden her zaman çok küçük kaldığını açıklayın.
+Proje: $1.05^n \approx 1 + 0.05n + \frac{n(n - 1)}{2} 0.05^2$ tahmini, binom teoreminin ilk üç terimini kullanır. $n = 1, 2, \dots, 20$ için tahmini ve hesap makinesinden gelen değeri gösteren bir tablo yapın. Hangi $n$ değerinden sonra tahminin hatası $\%1$'den fazladır? $n \ge 3$ için tahminin neden her zaman gerçek değerden küçük olduğunu açıklayın.

@@ -9,7 +9,7 @@ reviewed_by: ""
 Şimdi yılbaşı çekilişine dönüyoruz. Beş arkadaşı 1'den 5'e kadar numaralandırın ve kartlardaki adları da aynı biçimde numaralandırın. Bir çekiliş, 5 kartın bir sıralamasıdır: 1 numaralı arkadaş bir kart alır, 2 numaralı arkadaş başka bir kart alır ve böyle devam eder. Bir $i$ numaralı arkadaş $i$ numaralı kartı alırsa çekiliş başarısız olur.
 
 ::: definition def:inx-derangement (Düzensiz sıralama)
-$1, 2, \dots, n$ nesnelerinin, hiçbir nesnenin kendi yerinde olmadığı ve $1, 2, \dots, n$ yerlerine yapılan bir sıralamasına bu nesnelerin **düzensiz sıralama**sı denir. $n$ nesnenin düzensiz sıralamalarının sayısını $D_n$ ile yazarız.
+$1, 2, \dots, n$ nesnelerinin $1, 2, \dots, n$ yerlerine, hiçbir nesne kendi yerine gelmeyecek biçimde dizilmesine bu nesnelerin bir **düzensiz sıralama**sı denir. $n$ nesnenin düzensiz sıralamalarının sayısını $D_n$ ile yazarız.
 :::
 
 Yılbaşı çekilişinde başarısız olmayan çekilişler, 5 nesnenin düzensiz sıralamalarıdır. Küçük durumlar listelenebilir. Tek nesnenin düzensiz sıralaması yoktur, çünkü nesne kendi yerine gitmek zorundadır. Bu yüzden $D_1 = 0$ olur. İki nesnenin bir düzensiz sıralaması vardır: 2 1. Bu yüzden $D_2 = 1$ olur. Üç nesne için sıralamayı 1, 2 ve 3 yerlerindeki nesnelerin listesi olarak yazın. $3! = 6$ sıralamadan yalnızca 2 3 1 ve 3 1 2 her nesneyi yerinden oynatır. Bu yüzden $D_3 = 2$ olur. Daha büyük $n$ için liste uzar ve işi içerme-dışlama görür.
@@ -17,7 +17,7 @@ Yılbaşı çekilişinde başarısız olmayan çekilişler, 5 nesnenin düzensiz
 ## Düzensiz sıralamaların sayısı
 
 ::: theorem thm:inx-derange (Düzensiz sıralamaların sayısı)
-Her $n \ge 1$ için şu eşitlik vardır:
+Her $n \ge 1$ için şu eşitlik geçerlidir:
 $$ D_n = n!\left(1 - \frac{1}{1!} + \frac{1}{2!} - \frac{1}{3!} + \dots + (-1)^n \frac{1}{n!}\right). $$
 :::
 
@@ -39,7 +39,7 @@ Bir sekreter 4 mektubu, adresleri yazılı 4 zarfa rastgele koyuyor. Hiçbir mek
 @thm:inx-derange teoremine göre $D_4 = 24 - 24 + 12 - 4 + 1 = 9$ olur. Bir liste bunu doğrular. 1 2 3 4 sıralamasının 2 ile başlayan düzensiz sıralamaları 2 1 4 3, 2 3 4 1 ve 2 4 1 3'tür. 3 ile başlayanlar 3 1 4 2, 3 4 1 2 ve 3 4 2 1'dir. 4 ile başlayanlar 4 1 2 3, 4 3 1 2 ve 4 3 2 1'dir.
 :::
 
-## Durulan bir sayı
+## Oranlar bir sayıya yaklaşır
 
 Tablo, $D_n$ değerlerini ve sıralamaların düzensiz olanlarının oranı $\frac{D_n}{n!}$ değerlerini veriyor.
 
@@ -48,10 +48,10 @@ Tablo, $D_n$ değerlerini ve sıralamaların düzensiz olanlarının oranı $\fr
 | $D_n$ | 0 | 1 | 2 | 9 | 44 | 265 | 1854 | 14 833 |
 | $\frac{D_n}{n!}$ | 0 | 0.5 | 0.3333 | 0.375 | 0.3667 | 0.3681 | 0.3679 | 0.3679 |
 
-Oranlar inip çıkar ve @fig:inx-ratio ile gösterildiği gibi hızla 0.3679 dolayında durulur. @thm:inx-derange içindeki toplamın her yeni terimi bir öncekinden küçüktür ve işaretler dönüşümlü gelir. Bu yüzden toplamlar, giderek küçülen adımlarla bir limitin çevresinde salınır. Limit $\frac{1}{e} = 0.367879\ldots$ değeridir. Burada $e$, S18'de tanıtılan [[number-e]] olur. N1 Analiz bunu $e^x$ serisiyle ispatlar. Yani yılbaşı çekilişini 5 arkadaş da yapsa 500 arkadaş da yapsa, çekiliş yaklaşık 100 seferde 37 kez başarılı olur.
+Oranlar inip çıkar ve @fig:inx-ratio ile gösterildiği gibi hızla 0.3679 değerine yaklaşır. @thm:inx-derange içindeki toplamın her yeni terimi bir öncekinden küçüktür ve işaretler dönüşümlü gelir. Bu yüzden toplamlar, giderek küçülen adımlarla bir limitin çevresinde salınır. Limit $\frac{1}{e} = 0.367879\ldots$ değeridir. Burada $e$, S18'de tanıtılan [[number-e]] olur. N1 Analiz bunu $e^x$ serisiyle ispatlar. Yani yılbaşı çekilişini 5 arkadaş da yapsa 500 arkadaş da yapsa, çekiliş yaklaşık 100 seferde 37 kez başarılı olur.
 
 ::: figure fig:inx-ratio {fig=s21-inx-ratio width=0.8}
-$n$ nesnenin her nesneyi yerinden oynatan sıralamalarının oranı $\frac{D_n}{n!}$, $n = 1$ ile 10 arasında. Noktalar, $\frac{1}{e} \approx 0.3679$ düzeyindeki kesikli çizginin altında ve üstünde inip çıkar. $n = 6$'dan başlayarak noktalar çizgiye 0.0002'den daha yakındır.
+$n$ nesnenin her nesneyi yerinden oynatan sıralamalarının oranı $\frac{D_n}{n!}$, $n = 1$'den 10'a kadar. Noktalar, $\frac{1}{e} \approx 0.3679$ düzeyindeki kesikli çizginin altında ve üstünde inip çıkar. $n = 6$'dan başlayarak noktalar çizgiye 0.0002'den daha yakındır.
 :::
 
 ## Bazı nesneler kendi yerlerinde
@@ -69,7 +69,7 @@ Kendi yerlerinde kalan $k$ nesneyi $\binom{n}{k}$ yolla seçin. Öbür $n - k$ n
 5 arkadaş için tam olarak 0, 1, 2, 3, 4 ve 5 kendi adını çeken çekilişlerin sayıları 44, 45, 20, 10, 0 ve 1'dir. Toplamları 120'dir, olması gerektiği gibi. Hiçbir çekiliş tam olarak 4 arkadaşa kendi adını vermez: 4 arkadaşın kendi adı varsa son kart beşinci arkadaşın adıdır.
 
 ::: pitfall pit:inx-each-avoids (Her arkadaş bir karttan kaçınır)
-Eren şöyle diyor: “5 arkadaşın her biri bir karttan kaçınmalı, yani her birinin 4 seçeneği var ve $4^5 = 1024$ iyi çekiliş var.” Bu sayı 120 çekilişin tümünden fazladır. Seçimler serbest değildir: arkadaşlar aynı beş karttan çeker ve her kart tam olarak bir arkadaşa gider. Çarpma yoluyla sayma ilkesi, öncesinde ne olursa olsun her adımda aynı sayıda seçenek ister. Burada ise kalan seçenekler önceki çekilişlere bağlıdır.
+Eren şöyle diyor: “5 arkadaşın her biri bir karttan kaçınmalı, yani her birinin 4 seçeneği var ve $4^5 = 1024$ iyi çekiliş var.” Bu sayı 120 çekilişin tümünden fazladır. Seçimler serbest değildir: arkadaşlar aynı beş karttan çeker ve her kart tam olarak bir arkadaşa gider. Çarpma yoluyla sayma ilkesi, öncesinde ne olursa olsun her adımda aynı sayıda seçenek ister. Burada ise kalan seçenekler, arkadaşların daha önce çektiği kartlara bağlıdır.
 :::
 
 ::: check chk:inx-derange

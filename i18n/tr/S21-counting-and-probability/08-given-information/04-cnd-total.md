@@ -17,12 +17,12 @@ $B_1, B_2, \dots, B_k$ olayları ayrık olduğunda ve birleşimleri $\Omega$ old
 Üç makine bir parçalanış verir: her cıvata tam olarak bir makineden gelir. Bir $B$ olayı ve onun tümleyeni $B^{c}$, her zaman $k = 2$ olan bir parçalanış verir.
 
 ::: theorem thm:cnd-total (Toplam olasılık kuralı)
-$B_1, \dots, B_k$, $\Omega$'nın bir parçalanışı olsun ve her $i$ için $P(B_i) > 0$ olsun. O zaman her $A$ olayı için şu eşitlik vardır:
+$B_1, \dots, B_k$, $\Omega$'nın bir parçalanışı olsun ve her $i$ için $P(B_i) > 0$ olsun. O zaman her $A$ olayı için şu eşitlik geçerlidir:
 $$ P(A) = P(B_1) \cdot P(A \mid B_1) + P(B_2) \cdot P(A \mid B_2) + \dots + P(B_k) \cdot P(A \mid B_k). $$
 :::
 
 ::: proof
-$A$'nın her çıktısı tam olarak bir $B_i$ içinde bulunur. Bu yüzden $A$, $A \cap B_1, \dots, A \cap B_k$ olaylarının birleşimidir ve $B_i$ olayları ayrık olduğu için bu olaylar da ayrıktır. Toplama kuralına göre şu eşitlik vardır:
+$A$'nın her çıktısı tam olarak bir $B_i$ içinde bulunur. Bu yüzden $A$, $A \cap B_1, \dots, A \cap B_k$ olaylarının birleşimidir ve $B_i$ olayları ayrık olduğu için bu olaylar da ayrıktır. Toplama kuralına göre şu eşitlik geçerlidir:
 $$ P(A) = P(A \cap B_1) + \dots + P(A \cap B_k). $$
 Çarpma kuralına göre her $i$ için $P(A \cap B_i) = P(B_i) \cdot P(A \mid B_i)$ olur.
 :::
@@ -63,7 +63,7 @@ Bu sayı, @ex:eql-second-card örneğinin simetriyle bulduğu gibi, birinci kart
 :::
 
 ::: pitfall pit:cnd-plain-mean (Ağırlıksız ortalama)
-Üç makinenin kusurlu payları $\%2$, $\%3$ ve $\%5$'tir. Bunların sade ortalaması $\frac{2 + 3 + 5}{3} \approx 3.3\%$'tür ama doğru cevap $\%2.9$'dur. Sade ortalama, üç makinenin aynı sayıda cıvata yaptığını varsayar. Toplam olasılık kuralı her payı kendi parçasının olasılığıyla ağırlıklandırır. Sade ortalama yalnızca parçalar eş olasılıklı olduğunda doğrudur.
+Üç makinenin kusurlu payları $\%2$, $\%3$ ve $\%5$'tir. Bunların aritmetik ortalaması $\frac{2 + 3 + 5}{3} \approx \%3.3$'tür ama doğru cevap $\%2.9$'dur. Aritmetik ortalama, üç makinenin aynı sayıda cıvata yaptığını varsayar. Toplam olasılık kuralı her payı kendi parçasının olasılığıyla ağırlıklandırır. Aritmetik ortalama yalnızca parçalar eş olasılıklı olduğunda doğrudur.
 :::
 
 ::: check chk:cnd-total

@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun on birinci ve on ikinci yıllarındaki, yaklaşık 16-18 yaşındaki öğrenciler içindir. S20'nin devamıdır. Öğrenciler kesirlerle ve yüzdelerle çalışabilir, polinomları açıp çarpanlarına ayırabilir, sonlu bir toplamı toplam sembolüyle toplayabilir ve bir ifadeyi tümevarımla ispatlayabilir. S13'ten, eş olasılıklı az sayıda çıktısı olan olasılığı, iki aşamalı ağaç şemalarını ve tabloları, bir oyunun beklenen değerini bilirler.
+Bu kitap 10, 11 ve 12. sınıf öğrencileri içindir. S20'nin devamıdır. Öğrenciler kesirlerle ve yüzdelerle çalışabilir, polinomları açıp çarpanlarına ayırabilir, sonlu bir toplamı toplam sembolüyle toplayabilir ve bir ifadeyi tümevarımla ispatlayabilir. S13'ten, eş olasılıklı az sayıda çıktısı olan olasılığı, iki aşamalı ağaç şemalarını ve tabloları, bir oyunun beklenen değerini bilirler.
 
 ## Kitap ne öğretiyor
 
-Kitap iki yarıdan oluşur. Bölüm 1 ile 6 arası sayar. Bu bölümler çarpma yoluyla sayma ilkesinden ve toplama yoluyla sayma ilkesinden yola çıkar, permütasyonları, kombinasyonları, Pascal üçgenini, binom teoremini ve içerme-dışlama ilkesini kurar. Bölüm 7 ile 12 arası bu sayımları olasılık için kullanır. Bu bölümler koşullu olasılığı ve bağımsızlığı tanımlar, Bayes kuralını ispatlar ve rastgele değişkenler, beklenen değer, varyans ve binom dağılımıyla biter.
+Kitap iki yarıdan oluşur. Bölüm 1-6'da sayma konusu işlenir. Bu bölümler çarpma yoluyla sayma ilkesinden ve toplama yoluyla sayma ilkesinden yola çıkar, permütasyonları, kombinasyonları, Pascal üçgenini, binom teoremini ve içerme-dışlama ilkesini kurar. Bölüm 7-12'de bu sayımlar olasılık için kullanılır. Bu bölümler koşullu olasılığı ve bağımsızlığı tanımlar, Bayes kuralını ispatlar ve rastgele değişkenler, beklenen değer, varyans ve binom dağılımıyla biter.
 
 Kitap saymayı iyi bir eşleme bulma sanatı olarak kurar. Bir kümeyi saymak için, aynı büyüklükte ve sayması daha kolay başka bir küme bulun ve iki kümeyi birebir eşleştirin. 10 kişiden 3 kişilik bir seçim, üç E ve yedi H içeren 10 harfli bir dizgiyle eşleşir. Bir kafes üzerindeki bir yol, sağa ve yukarı adımlardan oluşan bir dizgiyle eşleşir. Kitap olasılığı, ana aracı koşullu olasılık olacak biçimde kurar. Çarpma kuralı, toplam olasılık kuralı, bağımsızlık ve Bayes kuralı, tek bir tanımdan, yani $P(A \mid B) = \frac{P(A \cap B)}{P(B)}$ tanımından çıkar.
 
@@ -18,9 +18,9 @@ Kitabın sonunda öğrenci, nesnelerin sıralamalarını ve seçimlerini sayabil
 
 ## Bu düzeyde ispatlar
 
-Kitaptaki her önermenin eksiksiz bir ispatı vardır. Bölüm 1 ile 6 arasındaki ispatların çoğu bir kümeyi iki yolla sayar ya da iki kümeyi birebir eşleştirir. Örneğin Pascal kuralı, $n + 1$ nesneden $k$ nesnelik seçimleri, sabit bir nesneyi içerip içermemesine göre ayırdığımızda ortaya çıkar. Kitap cebirle yapılan ispatları da verir, böylece öğrenciler iki ispatın aynı sonucu verdiğini görür. S20'deki tümevarım, binom teoremini ve Pascal üçgeninin bazı örüntülerini ispatlar.
+Kitaptaki her önermenin eksiksiz bir ispatı vardır. Bölüm 1-6'daki ispatların çoğu bir kümeyi iki yolla sayar ya da iki kümeyi birebir eşleştirir. Örneğin Pascal kuralı, $n + 1$ nesneden $k$ nesnelik seçimleri, sabit bir nesneyi içerip içermemesine göre ayırdığımızda ortaya çıkar. Kitap cebirle yapılan ispatları da verir, böylece öğrenciler iki ispatın aynı sonucu verdiğini görür. S20'deki tümevarım, binom teoremini ve Pascal üçgeninin bazı örüntülerini ispatlar.
 
-Kitaptaki olasılık sonludur. Örnek uzay sonlu bir çıktılar kümesidir ve olay onun bir alt kümesidir. Bir olayın olasılığı, çıktılarının olasılıklarının toplamıdır. Bu çerçevede olasılığın her kuralının kısa bir ispatı vardır ve limit ya da integral gerekmez. Sonsuz örnek uzaylar ve sürekli dağılımlar P1'i bekler.
+Kitaptaki olasılık sonludur. Örnek uzay sonlu bir çıktılar kümesidir ve olay onun bir alt kümesidir. Bir olayın olasılığı, çıktılarının olasılıklarının toplamıdır. Bu çerçevede olasılığın her kuralının kısa bir ispatı vardır ve limit ya da integral gerekmez. Sonsuz örnek uzaylar ve sürekli dağılımlar P1'de ele alınır.
 
 ## Dört sık güçlük
 

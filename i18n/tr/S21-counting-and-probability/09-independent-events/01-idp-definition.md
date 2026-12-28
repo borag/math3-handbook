@@ -30,7 +30,7 @@ Demek ki bağımsızlık şu anlama gelir: $B$'nin olduğu haberi $A$'nın olas�
 
 ## Bağımsızlığı sınamak
 
-İki olayı sınamak için $P(A)$, $P(B)$ ve $P(A \cap B)$ sayılarını hesaplayın ve $P(A \cap B)$ değerini çarpımla karşılaştırın. Hikâyeye dair hissimiz bir sınama değildir. Birbirine bağlı görünen bazı olaylar bağımsızdır, ayrı görünen bazıları ise değildir.
+İki olayı sınamak için $P(A)$, $P(B)$ ve $P(A \cap B)$ sayılarını hesaplayın ve $P(A \cap B)$ değerini çarpımla karşılaştırın. Hikâyeden edindiğimiz izlenim, sınamanın yerini tutmaz. Birbirine bağlı görünen bazı olaylar bağımsızdır, ayrı görünen bazıları ise değildir.
 
 ::: example ex:idp-red-blue (İki zar)
 $A$ “kırmızı zar 6 geldi”, $B$ “mavi zar 6 geldi” olayı olsun. O zaman $P(A) = P(B) = \frac{6}{36} = \frac{1}{6}$ ve $A \cap B = \{(6, 6)\}$ olduğundan $P(A \cap B) = \frac{1}{36} = \frac{1}{6} \cdot \frac{1}{6}$. Olaylar bağımsızdır.
@@ -63,7 +63,7 @@ Yani $E$ ve $L$ tek bir atıştan gelseler de bağımsızdır. “En çok 3” $
 Bir sıklık tablosunda sınama, bir hücrenin payını satırının ve sütununun paylarının çarpımıyla karşılaştırır.
 
 ::: example ex:idp-table (Gözlük ve sol el)
-200 öğrencili bir okulda 60 öğrenci gözlük takıyor, 20 öğrenci solak ve 6 öğrenci hem gözlük takıyor hem solak. Rastgele bir öğrenci seçiliyor. O zaman şu eşitlik vardır:
+200 öğrencili bir okulda 60 öğrenci gözlük takıyor, 20 öğrenci solak ve 6 öğrenci hem gözlük takıyor hem solak. Rastgele bir öğrenci seçiliyor. O zaman şu eşitlik geçerlidir:
 $$ P(\text{gözlük}) \cdot P(\text{solak}) = \frac{60}{200} \cdot \frac{20}{200} = 0.3 \cdot 0.1 = 0.03 = \frac{6}{200} = P(\text{gözlük} \cap \text{solak}). $$
 İki olay bağımsızdır. Sözle: solak öğrencilerin $\%30$'u gözlük takıyor, bu da bütün okuldaki payla aynıdır.
 :::
@@ -84,8 +84,8 @@ $$ P(A \cap B^{c}) = P(A) - P(A \cap B) = P(A) - P(A) \cdot P(B) = P(A) \cdot (1
 Yani $A$ ve $B^{c}$ bağımsızdır. Aynı akıl yürütme, $A$ ile $B$'nin rolleri değiştirilince, $A^{c}$ ve $B$'nin bağımsız olduğunu gösterir. İlk adımı bağımsız $A^{c}$ ve $B$ ikilisine uygulayın: $A^{c}$ ve $B^{c}$ de bağımsızdır.
 :::
 
-::: pitfall pit:idp-story (Bağımsızlık sayılarla ilgili bir olgudur)
-“Olaylar farklı zarlardan geliyor, bu yüzden bağımsızdır” bir model seçmek için iyi bir gerekçedir. Ama verilen bir modelde bağımsızlık üç sayıyla ilgili bir olgudur ve yalnızca sınama bunu belirler. @ex:idp-sum-seven ve @ex:idp-one-die, birbirine bağlı görünen bağımsız olayları gösterir. Bir problem size olasılıkları veriyorsa onları sınayın. Bir problem olayların bağımsız olduğunu söylüyorsa çarpabilirsiniz.
+::: pitfall pit:idp-story (Bağımsızlık sayılarla ilgili bir özelliktir)
+“Olaylar farklı zarlardan geliyor, bu yüzden bağımsızdır” bir model seçmek için iyi bir gerekçedir. Ama verilen bir modelde bağımsızlık üç sayıyla ilgili bir özelliktir ve yalnızca sınama bunu belirler. @ex:idp-sum-seven ve @ex:idp-one-die, birbirine bağlı görünen bağımsız olayları gösterir. Bir problem size olasılıkları veriyorsa onları sınayın. Bir problem olayların bağımsız olduğunu söylüyorsa çarpabilirsiniz.
 :::
 
 ::: check chk:idp-definition

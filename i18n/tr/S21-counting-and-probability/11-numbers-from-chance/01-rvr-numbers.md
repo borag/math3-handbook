@@ -14,7 +14,7 @@ Bir kırmızı ve bir mavi zar atın. Bölüm 7'deki örnek uzay $\Omega$, 36 ta
 $\Omega$ bir deneyin örnek uzayı olsun. $\Omega$ içindeki her $\omega$ çıktısına bir $X(\omega)$ sayısı veren bir $X$ kuralına **rastgele değişken** denir.
 :::
 
-Rastgele değişkenleri $X$, $Y$ ve $S$ gibi büyük harflerle yazarız. İki zar için toplam, $S(r, b) = r + b$ olan $S$ rastgele değişkenidir. Aynı örnek uzaydaki başka rastgele değişkenler şunlardır: büyük sayı $M(r, b) = \max(r, b)$, fark $D(r, b) = |r - b|$ ve altı sayısı.
+Rastgele değişkenleri $X$, $Y$ ve $S$ gibi büyük harflerle yazarız. İki zar için toplam, $S(r, b) = r + b$ olan $S$ rastgele değişkenidir. Aynı örnek uzaydaki başka rastgele değişkenler şunlardır: iki sayının büyüğü $M(r, b) = \max(r, b)$, fark $D(r, b) = |r - b|$ ve altı gelen zarların sayısı.
 
 Bu ad iyi seçilmiş değildir. Rastgele değişken ne rastgeledir ne de değişkendir. Sabit bir kuraldır, yani $\Omega$ üzerinde bir fonksiyondur. Yalnızca çıktı rastgeledir. Zarları her attığımızda şans $\omega$ çıktısını seçer ve kural $X(\omega)$ sayısını verir.
 
@@ -39,7 +39,7 @@ Aynı biçimde “$X \ge 3$” olayı $\{\omega : X(\omega) \ge 3\}$, “$X$ tek
 Aynı örnek uzaydaki rastgele değişkenler, çıktı çıktı toplanabilir ve çarpılabilir. $X$ ve $Y$, $\Omega$ üzerinde rastgele değişkenler ise $X + Y$, $\omega$ noktasında $X(\omega) + Y(\omega)$ değerini alan rastgele değişkendir. Aynı biçimde $3X$, $X - 2$, $X^2$ ve $XY$ de rastgele değişkenlerdir. Zarlar için $R(r, b) = r$ kırmızı zardaki sayı, $B(r, b) = b$ mavi zardaki sayı olsun. O zaman $S = R + B$ olur.
 
 ::: example ex:rvr-game (Panayırda bir oyun)
-Panayırdaki bir tezgâh oynamak için 3 alıyor. Oyuncu iki zar atıyor ve toplam en az 10 ise 10 kazanıyor. $W$ kazanç, $G$ ise kazançtan fiyatın çıkarılmasıyla bulunan kâr olsun. O zaman toplamı 10, 11 ya da 12 olan 6 çıktıda $W = 10$, diğer 30 çıktıda $W = 0$ olur. Kâr, $G = W - 3$ rastgele değişkenidir. 6 çıktıda 7, 30 çıktıda $-3$ değerini alır.
+Panayırdaki bir tezgâh oynamak için 3 lira alıyor. Oyuncu iki zar atıyor ve toplam en az 10 ise 10 lira kazanıyor. $W$ lira olarak kazanç, $G$ ise kazançtan fiyatın çıkarılmasıyla bulunan kâr olsun. O zaman toplamı 10, 11 ya da 12 olan 6 çıktıda $W = 10$, diğer 30 çıktıda $W = 0$ olur. Kâr, $G = W - 3$ rastgele değişkenidir. 6 çıktıda 7, 30 çıktıda $-3$ değerini alır.
 :::
 
 ::: pitfall pit:rvr-value (Bir değer bir çıktı değildir)

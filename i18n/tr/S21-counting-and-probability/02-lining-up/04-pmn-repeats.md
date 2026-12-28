@@ -25,7 +25,7 @@ Etiketler kaldırılınca BANANA kelimesini veren 12 etiketli sıralama. A harfl
 Böylece 720 etiketli sıralama, her kelime için bir tane olmak üzere 12'lik gruplara ayrılır. Kelime sayısı $\frac{720}{12} = 60$ olur.
 
 ::: theorem thm:pmn-repeats (Tekrar eden nesnelerle sıralamalar)
-$r$ çeşit $n$ nesne var: birinci çeşitten $n_1$, ikinci çeşitten $n_2$ nesne ve böyle devam ederek son çeşitten $n_r$ nesne vardır; $n_1 + n_2 + \dots + n_r = n$ olur. Aynı çeşitten nesneler birbirine eşittir. O zaman $n$ nesnenin farklı sıralamalarının sayısı şudur:
+$r$ çeşit $n$ nesne var: birinci çeşitten $n_1$, ikinci çeşitten $n_2$ nesne ve böyle devam ederek son çeşitten $n_r$ nesne vardır; $n_1 + n_2 + \dots + n_r = n$ olur. Aynı çeşitten nesneler birbirine eşittir. Böyle sıralamalara tekrarlı permütasyon da denir. O zaman $n$ nesnenin farklı sıralamalarının sayısı şudur:
 $$ \frac{n!}{n_1! \, n_2! \cdots n_r!}. $$
 :::
 
@@ -56,8 +56,8 @@ Altı kişi bir sıraya oturuyor ve bunlardan ikisi ikiz. Jo, “ikizler birbiri
 :::
 
 ::: check chk:pmn-repeats
-1. LEVEL kelimesinin kaç farklı sıralaması vardır?
+1. KAYAK kelimesinin kaç farklı sıralaması vardır?
 2. $A, A, B, B, B$ harflerinin farklı sıralamalarını listeleyin ve listenizi @thm:pmn-repeats ile kontrol edin.
-3. COFFEE kelimesinin kaç farklı sıralaması vardır?
+3. SÜTSÜZ kelimesinin kaç farklı sıralaması vardır?
 4. 1, 1, 1, 2, 2, 3, 3 rakamlarını kullanan 7 rakamlı kaç dizgi vardır?
 :::

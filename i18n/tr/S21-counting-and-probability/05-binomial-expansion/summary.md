@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1. Bu bölümün başında $11^2 = 121$, $11^3 = 1331$ ve $11^4 = 14641$ kuvvetleri Pascal üçgeninin satırlarını gösteriyordu. Bunun nedeni $11^n = (1 + 10)^n$ olmasıdır. $11^5 = 161\,051$ içinde örüntü yalnızca eldeler yüzünden gizlenir.
+1. Bu bölümün başında $11^2 = 121$, $11^3 = 1331$ ve $11^4 = 14\,641$ kuvvetleri Pascal üçgeninin satırlarını gösteriyordu. Bunun nedeni $11^n = (1 + 10)^n$ olmasıdır. $11^5 = 161\,051$ içinde örüntü yalnızca eldeler yüzünden gizlenir.
 2. $(a + b)^n$ ifadesini açmak için her parantezden bir harf alın ve bunu olabilecek her biçimde yapın. Her biçim, a ve b harflerinden oluşan $n$ harfli bir dizgidir. $k$ tane b harfi olan bir dizgi $a^{n-k} b^k$ verir.
 3. Binom teoremi: $(a + b)^n = \sum_{k=0}^{n} \binom{n}{k} a^{n-k} b^k$. Katsayılar Pascal üçgeninin $n$. satırıdır. Bir ispat dizgileri sayar, bir diğeri tümevarımı ve Pascal kuralını kullanır.
 4. Özel durumlar: $(1 + x)^n = \sum_{k} \binom{n}{k} x^k$ ve $(a - b)^n$ içinde $k$ tek sayı olan terimler negatiftir.

@@ -6,12 +6,12 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1'den 300'e kadar olan sayılardan kaçı 2'ye, 3'e ya da 5'e bölünür? $A$, $B$ ve $C$, 2'nin, 3'ün ve 5'in katlarının kümeleri olsun. O zaman $|A| = 150$, $|B| = 100$ ve $|C| = 60$ olur. $150 + 100 + 60 = 310$ toplamı 300'den büyüktür, yani bazı sayıları birden fazla kez sayar. İki kümede birden bulunan sayıları, yani 6'nın, 10'un ve 15'in katlarını çıkaralım. Bunların sayıları 50, 30 ve 20'dir. Bu, $310 - 100 = 210$ verir. Ama şimdi üç kümede de bulunan 30'un katları kayboldu. Bunların her biri üç kez eklendi ve üç kez çıkarıldı. Bu yüzden onları bir kez geri ekleriz. Bunlardan 10 tane var ve cevap $210 + 10 = 220$ olur.
+1'den 300'e kadar olan sayılardan kaçı 2'ye, 3'e veya 5'e bölünür? $A$, $B$ ve $C$, 2'nin, 3'ün ve 5'in katlarının kümeleri olsun. O zaman $|A| = 150$, $|B| = 100$ ve $|C| = 60$ olur. $150 + 100 + 60 = 310$ toplamı 300'den büyüktür, yani bazı sayıları birden fazla kez sayar. İki kümede birden bulunan sayıları, yani 6'nın, 10'un ve 15'in katlarını çıkaralım. Bunların sayıları 50, 30 ve 20'dir. Bu, $310 - 100 = 210$ verir. Ama şimdi üç kümede de bulunan 30'un katları kayboldu. Bunların her biri üç kez eklendi ve üç kez çıkarıldı. Bu yüzden onları bir kez geri ekleriz. Bunlardan 10 tane var ve cevap $210 + 10 = 220$ olur.
 
 ## Üç küme için kural
 
 ::: theorem thm:inx-three (Üç küme için içerme-dışlama)
-$A$, $B$ ve $C$ sonlu kümeler olsun. O zaman şu eşitlik vardır:
+$A$, $B$ ve $C$ sonlu kümeler olsun. O zaman şu eşitlik geçerlidir:
 $$ |A \cup B \cup C| = |A| + |B| + |C| - |A \cap B| - |A \cap C| - |B \cap C| + |A \cap B \cap C|. $$
 :::
 
@@ -46,7 +46,7 @@ Böylece $243 - 93 = 150$ dizgi üç harfin hepsini kullanır.
 Aynı fikir herhangi sayıda küme için işler. $A_1, A_2, \dots, A_n$ kümeleri için $S_k$, kümelerden $k$ tanesinin bütün kesişimlerinin eleman sayılarının toplamı olsun. Yani $S_1 = |A_1| + |A_2| + \dots + |A_n|$ olur ve $S_2$, bütün $i < j$ çiftleri üzerinden $|A_i \cap A_j|$ değerlerinin toplamıdır. $S_k$ toplamında $\binom{n}{k}$ terim vardır, $k$ küme seçiminin her biri için bir terim. $S_1, S_2, S_3, \dots$ önündeki işaretler $+, -, +, \dots$ biçimindedir.
 
 ::: theorem thm:inx-principle ($n$ küme için içerme-dışlama)
-$A_1, A_2, \dots, A_n$ sonlu kümeler olsun. O zaman şu eşitlik vardır:
+$A_1, A_2, \dots, A_n$ sonlu kümeler olsun. O zaman şu eşitlik geçerlidir:
 $$ |A_1 \cup A_2 \cup \dots \cup A_n| = S_1 - S_2 + S_3 - \dots + (-1)^{n-1} S_n. $$
 :::
 
@@ -72,7 +72,7 @@ Toplam $4^6 = 4096$ dizgi vardır, yani $4096 - 2536 = 1560$ dizgi dört harfin 
 :::
 
 ::: pitfall pit:inx-stop (Çok erken durmak)
-Kim, 1'den 300'e kadar olan ve 2'ye, 3'e ya da 5'e bölünen sayıları $150 + 100 + 60 - 50 - 30 - 20 = 210$ diye sayar. Son terimi unutur. 30'un katları üç kez eklendi ve üç kez çıkarıldı, bu yüzden onun sayımında bunlar eksiktir. Kuralda kesişimin her büyüklüğü için, 1 kümeden bütün kümelere kadar, bir terim vardır ve işaretler sona kadar dönüşümlü gider.
+Kim, 1'den 300'e kadar olan ve 2'ye, 3'e veya 5'e bölünen sayıları $150 + 100 + 60 - 50 - 30 - 20 = 210$ diye sayar. Son terimi unutur. 30'un katları üç kez eklendi ve üç kez çıkarıldı, bu yüzden onun sayımında bunlar eksiktir. Kuralda kesişimin her büyüklüğü için, 1 kümeden bütün kümelere kadar, bir terim vardır ve işaretler sona kadar dönüşümlü gider.
 :::
 
 ::: check chk:inx-three

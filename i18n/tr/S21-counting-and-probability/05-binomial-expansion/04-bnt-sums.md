@@ -11,7 +11,7 @@ Binom teoremi her $a$ ve $b$ sayısı için geçerlidir. $a = b = 1$ gibi özel 
 ## Bir satırın toplamı
 
 ::: proposition prop:bnt-row-sum (Bir satırın toplamı)
-Her $n \ge 0$ doğal sayısı için şu eşitlik vardır:
+Her $n \ge 0$ doğal sayısı için şu eşitlik geçerlidir:
 $$ \binom{n}{0} + \binom{n}{1} + \binom{n}{2} + \dots + \binom{n}{n} = 2^n. $$
 :::
 
@@ -19,12 +19,12 @@ $$ \binom{n}{0} + \binom{n}{1} + \binom{n}{2} + \dots + \binom{n}{n} = 2^n. $$
 @thm:bnt-binomial içinde $a = b = 1$ alın. Sol taraf $(1 + 1)^n = 2^n$ olur ve sağ taraftaki her terim $\binom{n}{k} \cdot 1 \cdot 1$ olur.
 :::
 
-Sayarak yapılan ispat, $n$ elemanlı bir kümeye bakar. Bölüm 1'e göre bu kümenin $2^n$ alt kümesi vardır. Alt kümeleri eleman sayılarına göre ayırın. Tam olarak $k$ elemanlı $\binom{n}{k}$ alt küme vardır ve her alt kümenin 0 ile $n$ arasında tam olarak bir büyüklüğü vardır. Bu yüzden $\binom{n}{k}$ sayılarının toplamı bütün alt kümelerin sayısıdır, yani $2^n$. Örneğin @fig:bnt-row-ten içindeki 10. satırın toplamı $2^{10} = 1024$ eder.
+Sayarak yapılan ispat, $n$ elemanlı bir kümeye bakar. Bölüm 1'e göre bu kümenin $2^n$ alt kümesi vardır. Alt kümeleri eleman sayılarına göre ayırın. Tam olarak $k$ elemanlı $\binom{n}{k}$ alt küme vardır ve her alt kümenin tam olarak bir büyüklüğü vardır ve bu, 0'dan $n$'ye kadar bir sayıdır. Bu yüzden $\binom{n}{k}$ sayılarının toplamı bütün alt kümelerin sayısıdır, yani $2^n$. Örneğin @fig:bnt-row-ten içindeki 10. satırın toplamı $2^{10} = 1024$ eder.
 
 ## Çift ve tek
 
 ::: proposition prop:bnt-alternating (İşaretleri değişen toplam)
-Her $n \ge 1$ doğal sayısı için şu eşitlik vardır:
+Her $n \ge 1$ doğal sayısı için şu eşitlik geçerlidir:
 $$ \binom{n}{0} - \binom{n}{1} + \binom{n}{2} - \dots + (-1)^n \binom{n}{n} = 0. $$
 Yani $n \ge 1$ elemanlı bir kümenin, çift sayıda elemanlı alt kümelerinin sayısı tek sayıda elemanlı alt kümelerinin sayısına eşittir. Her türden $2^{n-1}$ tane vardır.
 :::
@@ -38,7 +38,7 @@ $n = 3$ için $\{1, 2, 3\}$ kümesinin çift sayıda elemanı olan alt kümeleri
 ## Başkanlı bir kurul
 
 ::: proposition prop:bnt-chair (Her katsayı kendi $k$ değeriyle çarpılır)
-Her $n \ge 1$ doğal sayısı için şu eşitlik vardır:
+Her $n \ge 1$ doğal sayısı için şu eşitlik geçerlidir:
 $$ 1 \cdot \binom{n}{1} + 2 \cdot \binom{n}{2} + 3 \cdot \binom{n}{3} + \dots + n \cdot \binom{n}{n} = n \cdot 2^{n-1}. $$
 :::
 
@@ -54,7 +54,7 @@ $n = 4$ için: $1 \cdot 4 + 2 \cdot 6 + 3 \cdot 4 + 4 \cdot 1 = 32 = 4 \cdot 2^3
 
 ## 11'in kuvvetleri
 
-Artık bölümün başındaki soruyu cevaplayabiliriz. $x = 10$ ile @cor:bnt-special gereğince şu eşitlik vardır:
+Artık bölümün başındaki soruyu cevaplayabiliriz. $x = 10$ ile @cor:bnt-special gereğince şu eşitlik geçerlidir:
 $$ 11^n = (1 + 10)^n = \binom{n}{0} + \binom{n}{1} 10 + \binom{n}{2} 10^2 + \dots + \binom{n}{n} 10^n. $$
 Yani $11^n$ sayısı, soldan okunan “rakamları” $\binom{n}{n}, \dots, \binom{n}{1}, \binom{n}{0}$ olan sayıdır. $n \le 4$ için bütün katsayılar 10'dan küçüktür, bu yüzden gerçek rakamlardır ve $11^4 = 14641$ olur. 5. satırda 10 sayıları tek bir basamağa sığmaz ve eldeyi aktarmamız gerekir:
 $$ 11^5 = 1 \cdot 10^5 + 5 \cdot 10^4 + 10 \cdot 10^3 + 10 \cdot 10^2 + 5 \cdot 10 + 1 = 161\,051. $$

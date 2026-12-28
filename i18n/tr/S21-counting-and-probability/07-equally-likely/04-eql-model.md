@@ -6,20 +6,20 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İki zar atılıyor ve toplamlarına bakıyoruz. Toplam, 2 ile 12 arasındaki 11 sayıdan biridir. $P(\text{toplam } 7) = \frac{1}{11}$ midir? Hayır: 11 toplamın listesi bir örnek uzaydır ama çıktıları eş olasılıklı değildir. 2 toplamı için $(1, 1)$ gerekir, 7 toplamı için ise altı çift vardır. $\frac{|A|}{|\Omega|}$ formülü, çıktıların eş olasılıklı olduğu savı kadar iyidir. Bu kısım bu savı nasıl kontrol edeceğinizi ve sav tutmadığında ne yapacağınızı gösterir.
+İki zar atılıyor ve toplamlarına bakıyoruz. Toplam, 2'den 12'ye kadar olan 11 sayıdan biridir. $P(\text{toplam } 7) = \frac{1}{11}$ midir? Hayır: 11 toplamın listesi bir örnek uzaydır ama çıktıları eş olasılıklı değildir. 2 toplamı için $(1, 1)$ gerekir, 7 toplamı için ise altı çift vardır. $\frac{|A|}{|\Omega|}$ formülü, ancak çıktılar gerçekten eş olasılıklıysa doğru sonuç verir. Bu kısım çıktıların eş olasılıklı olup olmadığını nasıl kontrol edeceğinizi ve olmadıklarında ne yapacağınızı gösterir.
 
 ## Eş olasılıklı çıktılar simetriden gelir
 
-Bu bölümdeki her deneyde çıktılar bir simetri yüzünden eş olasılıklıdır. Bir zarın altı yüzü aynı şekildedir, bu yüzden hiçbir yüz öne geçmez. İyi karıştırılmış bir destedeki kartlar rastgele bir sıradadır, bu yüzden hiçbir el öne geçmez. İki zarın 36 çifti eş olasılıklıdır, çünkü kırmızı zarın her yüzü eş olasılıklıdır ve mavi zar kırmızı zarı umursamaz. Bu son gerekçeyi Bölüm 9 kesinleştirir.
+Bu bölümdeki her deneyde çıktılar simetri nedeniyle eş olasılıklıdır. Bir zarın altı yüzü aynı şekildedir, bu yüzden hiçbir yüzün ötekilere üstünlüğü yoktur. İyi karıştırılmış bir destedeki kartlar rastgele bir sıradadır, bu yüzden hiçbir elin de ötekilere üstünlüğü yoktur. İki zarın 36 çifti eş olasılıklıdır, çünkü kırmızı zarın her yüzü eş olasılıklıdır ve mavi zarın sonucu kırmızı zara bağlı değildir. Bu son gerekçeyi Bölüm 9 kesinleştirir.
 
 Toplamlar eş olasılıklı değildir. @fig:eql-sums her toplam için çiftleri sayar. $s$ toplamının $6 - |s - 7|$ çifti vardır, bu yüzden olasılıklar 2 için $\frac{1}{36}$ değerinden 7 için $\frac{6}{36}$ değerine çıkar ve 12 için yeniden $\frac{1}{36}$ değerine iner.
 
 ::: figure fig:eql-sums {fig=s21-eql-sums width=0.85}
-İki zarın 2 ile 12 arasındaki her toplam için çift sayısı, bir sütun grafiği olarak. Sütunlar 1'den 6'ya çıkar ve yeniden 1'e iner. 11 toplam eş olasılıklı değildir.
+İki zarın 2'den 12'ye kadar olan her toplam için çift sayısı, bir sütun grafiği olarak. Sütunlar 1'den 6'ya çıkar ve yeniden 1'e iner. 11 toplam eş olasılıklı değildir.
 :::
 
 ::: example ex:eql-three-dice (Üç zarla dokuz ya da on)
-Üç zar atılıyor. 9 toplamı, 1 ile 6 arasındaki üç sayının toplamı olarak, terimler azalan sırada olmak üzere altı biçimde yazılabilir: $6 + 2 + 1$, $5 + 3 + 1$, $5 + 2 + 2$, $4 + 4 + 1$, $4 + 3 + 2$ ve $3 + 3 + 3$. 10 toplamı da altı biçimde yazılabilir: $6 + 3 + 1$, $6 + 2 + 2$, $5 + 4 + 1$, $5 + 3 + 2$, $4 + 4 + 2$ ve $4 + 3 + 3$. 9 ve 10 eş olasılıklı mıdır?
+Üç zar atılıyor. 9 toplamı, her biri 1, 2, 3, 4, 5 ya da 6 olan üç sayının toplamı olarak, terimler azalan sırada olmak üzere altı biçimde yazılabilir: $6 + 2 + 1$, $5 + 3 + 1$, $5 + 2 + 2$, $4 + 4 + 1$, $4 + 3 + 2$ ve $3 + 3 + 3$. 10 toplamı da altı biçimde yazılabilir: $6 + 3 + 1$, $6 + 2 + 2$, $5 + 4 + 1$, $5 + 3 + 2$, $4 + 4 + 2$ ve $4 + 3 + 3$. 9 ve 10 eş olasılıklı mıdır?
 
 Hayır. Eş olasılıklı çıktılar, $6^3 = 216$ sıralı üçlüdür. $6 + 2 + 1$ yolu $3! = 6$ üçlüden, $5 + 2 + 2$ yolu 3 üçlüden, $3 + 3 + 3$ ise 1 üçlüden gelir. 9 toplamı için sayılar $6 + 6 + 3 + 3 + 6 + 1 = 25$ eder. 10 için $6 + 3 + 6 + 6 + 3 + 3 = 27$ eder. Böylece $P(9) = \frac{25}{216}$ ve $P(10) = \frac{27}{216}$ olur. Üç zarı çok kez atan oyuncular, 10'un 9'dan biraz daha sık geldiğini görebilir.
 :::
@@ -53,7 +53,7 @@ Böylece @sec:eql-rules içindeki kurallar eş olasılıklı çıktılara bağl�
 Bir zar, altı gelme olasılığı 0.25 olacak biçimde hileli yapılmıştır; diğer beş yüz eş olasılıklıdır. O hâlde diğer her yüzün olasılığı $\frac{1 - 0.25}{5} = 0.15$ olur. Çift sayı gelme olasılığı $p(2) + p(4) + p(6) = 0.15 + 0.15 + 0.25 = 0.55$ ve en çok 4 olan bir sayı gelme olasılığı $4 \cdot 0.15 = 0.6$ olur.
 :::
 
-## Simetri bir sayımı kurtarır
+## Simetri bizi uzun bir sayımdan kurtarır
 
 ::: example ex:eql-second-card (İkinci kart)
 Karıştırılmış bir desteden iki kart dağıtılıyor. İkinci kartın as olma olasılığı kaçtır?
@@ -68,6 +68,6 @@ Kısa yol çoğu zaman insanları şaşırtır. Birinci kart görülmediği içi
 ::: check chk:eql-model
 1. İki madenî para atılıyor. 4 çıktılı bir örnek uzayla tam olarak bir tura gelme olasılığını bulun.
 2. İki zarın toplamının 4 olma olasılığını ve en az 10 olma olasılığını bulun.
-3. Bir çarkıfelek 1'i 0.5, 2'yi 0.3 ve 3'ü 0.2 olasılıkla gösteriyor. Tek sayı gelme olasılığını bulun.
+3. Bir çark 1'i 0.5, 2'yi 0.3 ve 3'ü 0.2 olasılıkla gösteriyor. Tek sayı gelme olasılığını bulun.
 4. Karıştırılmış bir desteden on kart dağıtılıyor. Onuncu kartın kupa olma olasılığını bulun.
 :::

@@ -11,11 +11,11 @@ Bir madenî para ve bir zar atılıyor. Örnek uzayı $(\mathrm{T}, 3)$ gibi iki
 :::
 
 ::: exercise exr:eql-banana {level=1}
-BANANA sözcüğünün altı harfi altı karta yazılıyor ve rastgele bir kart çekiliyor. A, N ve B için olasılığı bulun. A için cevap neden $\frac{1}{3}$ değildir?
+BANANA kelimesinin altı harfi altı karta yazılıyor ve rastgele bir kart çekiliyor. A, N ve B için olasılığı bulun. A için cevap neden $\frac{1}{3}$ değildir?
 :::
 
 ::: exercise exr:eql-card-rules {level=1}
-52 kartlık bir desteden bir kart çekiliyor. Resimli kart, vale, kız ya da papazdır. Şunların olasılığını bulun: (a) papaz ya da kız, (b) kırmızı kart ya da resimli kart, (c) kupa olmayan kart, (d) ne kupa ne de as.
+52 kartlık bir desteden bir kart çekiliyor. Resimli kart, vale, kız ya da papazdır. Şunların olasılığını bulun: (a) papaz veya kız, (b) kırmızı kart veya resimli kart, (c) kupa olmayan kart, (d) ne kupa ne de as.
 :::
 
 ::: exercise exr:eql-two-dice {level=1}
@@ -43,7 +43,7 @@ Full, 5 kartlık bir eldir: aynı değerde üç kart ve başka bir değerde iki 
 :::
 
 ::: exercise exr:eql-letter {level=2}
-LETTER sözcüğünün altı harfi rastgele bir sırayla yan yana diziliyor. İki T harfinin yan yana olma olasılığını bulun.
+BARDAK kelimesinin altı harfi rastgele bir sırayla yan yana diziliyor. İki A harfinin yan yana olma olasılığını bulun.
 :::
 
 ::: exercise exr:eql-round-table {level=2}
@@ -55,7 +55,7 @@ Beş kişi doğdukları ayı söylüyor. 12 ayın eş olasılıklı olduğunu va
 :::
 
 ::: exercise exr:eql-divisible {level=2}
-1 ile 100 arasından rastgele bir sayı seçiliyor. Sayının 2'ye, 3'e ya da 5'e bölünme olasılığını bulun.
+1'den 100'e kadar olan sayılardan rastgele bir sayı seçiliyor. Sayının 2'ye, 3'e veya 5'e bölünme olasılığını bulun.
 :::
 
 ::: exercise exr:eql-lower-bound {level=2}
@@ -75,12 +75,12 @@ Bir odada başka kaç kişi olmalıdır ki en az birinin sizinle aynı gün doğ
 :::
 
 ::: exercise exr:eql-more-heads {level=4}
-Ayşe $n + 1$ adil madenî para atıyor, Bob ise $n$ adil madenî para atıyor. Ayşe'nin Bob'dan daha fazla tura atma olasılığının tam olarak $\frac{1}{2}$ olduğunu ispatlayın.
+Ayşe $n + 1$ hilesiz madenî para atıyor, Bob ise $n$ hilesiz madenî para atıyor. Ayşe'nin Bob'dan daha fazla tura atma olasılığının tam olarak $\frac{1}{2}$ olduğunu ispatlayın.
 :::
 
 ## Konuşalım
 
 1. Bir hava tahmini “yarın yağmur olasılığı $\%70$” diyor. Örnek uzay ne olabilir? Çıktıları eş olasılıklı mı? Bu olasılık, bir zarda altı gelme olasılığından nasıl farklıdır?
 2. Doğum günü problemi, 365 günün hepsinin eş olasılıklı doğum günü olduğunu varsayar. Oysa bazı aylarda diğerlerinden daha fazla çocuk doğar ve ikizlerin doğum günü aynıdır. Bu durumlar ortak bir doğum gününü daha olası mı yoksa daha az olası mı kılar? Neden?
-3. 49 sayıdan 6 sayı seçilen bir piyangoda 1, 2, 3, 4, 5, 6 bileti diğer her bilet kadar olasılığa sahiptir. Neden az kişi onu seçer? İkramiyeyi diğer kazananlarla paylaşmak zorundaysanız onu seçmemek için bir neden var mı?
+3. 49 sayıdan 6 sayı seçilen bir lotoda 1, 2, 3, 4, 5, 6 bileti diğer her bilet kadar olasılığa sahiptir. Neden az kişi onu seçer? İkramiyeyi diğer kazananlarla paylaşmak zorundaysanız onu seçmemek için bir neden var mı?
 4. Proje. 23 kişilik ya da daha büyük birkaç grup bulun: sınıflar, spor takımları, bir futbol maçının oyuncuları. Doğum günlerini araştırın ya da sorun ve ortak doğum günü olan grupları sayın. Bu grupların oranını $p_{23} \approx 0.507$ ile ve gruplarınızın büyüklükleri için @fig:eql-opening içindeki değerlerle karşılaştırın.

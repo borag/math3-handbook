@@ -25,7 +25,7 @@ $n!$ sayısı $n$'nin **faktöriyel**idir. Bu sembolle @thm:pmn-orders, $n$ nesn
 Her faktöriyel, bir önceki faktöriyelin bir çarpan daha eklenmiş hâlidir. Bu kural, tabloyu doldurmanın en hızlı yoludur.
 
 ::: proposition prop:pmn-step (Bir faktöriyelden sonrakine)
-Her $n \ge 1$ doğal sayısı için şu eşitlik vardır:
+Her $n \ge 1$ doğal sayısı için şu eşitlik geçerlidir:
 $$ n! = n \cdot (n - 1)!. $$
 :::
 
@@ -38,7 +38,7 @@ $0! = 1$ neden iyi bir seçimdir? İki nedeni var. Birincisi, @prop:pmn-step ön
 ## Büyük sayılar
 
 ::: example ex:pmn-guests (Sırada on konuk)
-Bölümün başında on konuk, bir sıradaki on sandalyeye oturuyor. @thm:pmn-orders gereğince $10! = 3\,628\,800$ sıralama vardır. Konuklar her akşam bir kez buluşur ve her seferinde yeni bir sıralama kullanırsa 3 628 800 akşama ihtiyaç duyarlar. Bu, 9900 yıldan fazladır.
+Bölümün başında on konuk, bir sıradaki on sandalyeye oturuyor. @thm:pmn-orders gereğince $10! = 3\,628\,800$ sıralama vardır. Konuklar her akşam bir kez buluşur ve her seferinde yeni bir sıralama kullanırsa 3 628 800 akşam gerekir. Bu, 9900 yıldan fazladır.
 :::
 
 Faktöriyeller, sabit bir sayının kuvvetlerinden daha hızlı büyür. Örneğin $10! > 10^6$ ve $20!$ yaklaşık $2.4 \cdot 10^{18}$'dir. 52 oyun kartından oluşan bir destenin $52!$ sıralaması vardır. $52!$ yaklaşık $8.07 \cdot 10^{67}$'dir ve 68 basamaklı bir sayıdır.

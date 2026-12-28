@@ -9,7 +9,7 @@ reviewed_by: ""
 @fig:pas-opening içindeki resimde, bir satırın içindeki her sayı, üstündeki iki sayının toplamıdır. Binom katsayılarıyla söylersek, $n$. satırın $k$. yerinin üstündeki iki sayı, $n - 1$. satırın $k - 1$. ve $k$. yerlerindedir. Bu üç sayının eşitliğine **Pascal kuralı** denir.
 
 ::: theorem thm:pas-rule (Pascal kuralı)
-$n$ ve $k$, $1 \le k \le n - 1$ koşulunu sağlayan doğal sayılar olsun. O zaman şu eşitlik vardır:
+$n$ ve $k$, $1 \le k \le n - 1$ koşulunu sağlayan doğal sayılar olsun. O zaman şu eşitlik geçerlidir:
 $$ \binom{n}{k} = \binom{n - 1}{k - 1} + \binom{n - 1}{k}. $$
 :::
 
@@ -24,14 +24,14 @@ Her alt küme tek bir gruptadır. Toplama yoluyla sayma ilkesine (@thm:mpr-addit
 
 Şimdi cebirle bir ispat yapalım. @thm:cmb-formula ile ve $k! = k \cdot (k - 1)!$ ve $(n - k)! = (n - k) \cdot (n - k - 1)!$ eşitlikleriyle şunları buluruz:
 $$ \binom{n - 1}{k - 1} = \frac{(n - 1)!}{(k - 1)! \, (n - k)!} = \frac{(n - 1)! \cdot k}{k! \, (n - k)!}, \qquad \binom{n - 1}{k} = \frac{(n - 1)!}{k! \, (n - k - 1)!} = \frac{(n - 1)! \cdot (n - k)}{k! \, (n - k)!}. $$
-İki kesrin paydası aynıdır, bu yüzden şu eşitlik vardır:
+İki kesrin paydası aynıdır, bu yüzden şu eşitlik geçerlidir:
 $$ \binom{n - 1}{k - 1} + \binom{n - 1}{k} = \frac{(n - 1)! \cdot (k + n - k)}{k! \, (n - k)!} = \frac{(n - 1)! \cdot n}{k! \, (n - k)!} = \frac{n!}{k! \, (n - k)!} = \binom{n}{k}. $$
 :::
 
 Sayarak yapılan ispat kuralın neden doğru olduğunu söyler. Cebirle yapılan ispat kuralı formülle kontrol eder.
 
-::: example ex:pas-committee (Ayşe'li ya da Ayşe'siz bir kurul)
-Bir kulübün 10 üyesi var ve Ayşe bunlardan biri. 4 üyeli bir kurul ya Ayşe'yi içerir ya da içermez. Ayşe'li kurulda diğer 9 üyeden 3 üye daha seçeriz ve bunu $\binom{9}{3} = 84$ yolla yaparız. Ayşe'siz kurulda 4 üyenin hepsini diğer 9 üyeden seçeriz ve bunu $\binom{9}{4} = 126$ yolla yaparız. Böylece $84 + 126 = 210$ kurul vardır ve gerçekten $\binom{10}{4} = 210$ olur.
+::: example ex:pas-committee (Ayşe'nin bulunduğu ya da bulunmadığı bir kurul)
+Bir kulübün 10 üyesi var ve Ayşe bunlardan biri. 4 üyeli bir kurul ya Ayşe'yi içerir ya da içermez. Ayşe'nin bulunduğu kurulda diğer 9 üyeden 3 üye daha seçeriz ve bunu $\binom{9}{3} = 84$ yolla yaparız. Ayşe'nin bulunmadığı kurulda 4 üyenin hepsini diğer 9 üyeden seçeriz ve bunu $\binom{9}{4} = 126$ yolla yaparız. Böylece $84 + 126 = 210$ kurul vardır ve gerçekten $\binom{10}{4} = 210$ olur.
 :::
 
 ## Toplamlar üçgeni

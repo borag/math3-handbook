@@ -12,7 +12,7 @@ S13'te olasılıkla 0 ile 1 arasında bir sayı olarak tanıştınız. Bir zarı
 
 ## Kitabın sonunda neler yapabilirsiniz
 
-Kitabı bitirdiğinizde sıranın önemli olup olmadığına karar verebilir, nesnelerin sıralamalarını ve seçimlerini sayabilirsiniz. $\binom{52}{5}$ gibi sayıları hesaplayabilir ve Pascal üçgenini kullanabilirsiniz. Binom teoremiyle her $n$ için $(a + b)^n$ ifadesini açabilirsiniz. İstemediğiniz durumları sayabilir, örtüşen kümelerin birleşimini sayabilirsiniz. Bir olayın olasılığını, başka bir olay bilindiğinde bir olayın olasılığını ve pozitif bir testin doğru olma olasılığını hesaplayabilirsiniz. Rastgele bir sayının beklenen değerini ve yayılımını, $n$ denemede $k$ başarı olasılığını bulabilirsiniz.
+Kitabı bitirdiğinizde sıranın önemli olup olmadığına karar verebilir, nesnelerin sıralamalarını ve seçimlerini sayabilirsiniz. $\binom{52}{5}$ gibi sayıları hesaplayabilir ve Pascal üçgenini kullanabilirsiniz. Binom teoremiyle her $n$ için $(a + b)^n$ ifadesini açabilirsiniz. İstemediğiniz durumları sayabilir, kesişen kümelerin birleşimini sayabilirsiniz. Bir olayın olasılığını, başka bir olay bilindiğinde bir olayın olasılığını ve pozitif bir testin doğru olma olasılığını hesaplayabilirsiniz. Rastgele bir sayının beklenen değerini ve yayılımını, $n$ denemede $k$ başarı olasılığını bulabilirsiniz.
 
 ## Kitapta izlenecek yol
 
@@ -22,7 +22,7 @@ On iki bölüm üç grup oluşturur.
 2. Sayımlardaki örüntüler. Bölüm 4 binom katsayılarını Pascal üçgenine yerleştirir ve örüntülerini ispatlar. Bölüm 5 binom teoremini ispatlar. Bölüm 6 bir kümenin tümleyenini sayar ve bir birleşimi içerme-dışlama ilkesiyle sayar.
 3. Olasılık. Bölüm 7 bütün çıktılar eş olasılıklı olduğunda olasılıkları bulmak için saymayı kullanır. Bölüm 8 koşullu olasılığı, Bölüm 9 da bağımsız olayları tanımlar. Bölüm 10 bir koşullu olasılığı Bayes kuralıyla tersine çevirir ve tıbbi testi açıklar. Bölüm 11 her çıktıya bir sayı verir, bu sayının beklenen değerini ve varyansını bulur. Bölüm 12 tekrarlanan denemelerdeki başarıları binom dağılımıyla sayar.
 
-Bölümleri bu sırayla okuyun. Olasılık bölümlerinden yalnızca Bölüm 12, Bölüm 4 ve 5'e ihtiyaç duyar. Bu yüzden acelesi olan bir okur önce Bölüm 1, 2, 3, 6 ve 7'yi okuyabilir, Bölüm 12'den önce de Bölüm 4 ve 5'e dönebilir.
+Bölümleri bu sırayla okuyun. Olasılık bölümlerinden yalnızca Bölüm 12, Bölüm 4 ve 5'e ihtiyaç duyar. Bu yüzden acelesi olan bir okur önce Bölüm 1, 2, 3, 6 ve 7'yi okuyabilir, Bölüm 12'den önce de Bölüm 4 ve 5'e dönebilir. Bu durumda Kısım 6.3'teki genel ispatı atlayın; o ispat Bölüm 5'teki binom teoremini kullanır.
 
 ## Bir bölüm nasıl ilerler
 

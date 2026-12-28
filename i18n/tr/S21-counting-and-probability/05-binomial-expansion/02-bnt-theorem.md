@@ -13,7 +13,7 @@ $a + b$, $x + 2$ ya da $2x - 3$ gibi iki terimli bir toplama binom denir. Bu kı
 @prop:bnt-strings önermesine göre $(a + b)^n$ içinde $a^{n-k} b^k$ teriminin katsayısı, tam olarak $k$ tane b harfi bulunan, uzunluğu $n$ olan dizgilerin sayısıdır. Böyle bir dizgi, $n$ yerden hangi $k$ tanesinde b harfi olduğunu bildiğimizde belirlenir. Bu seçimleri Bölüm 3 sayar: sayıları $\binom{n}{k}$ olur.
 
 ::: theorem thm:bnt-binomial (Binom teoremi)
-Her $n \ge 0$ doğal sayısı ve bütün $a$ ve $b$ sayıları için şu eşitlik vardır:
+Her $n \ge 0$ doğal sayısı ve bütün $a$ ve $b$ sayıları için şu eşitlik geçerlidir:
 $$ (a + b)^n = \sum_{k=0}^{n} \binom{n}{k} a^{n-k} b^k = a^n + \binom{n}{1} a^{n-1} b + \binom{n}{2} a^{n-2} b^2 + \dots + \binom{n}{n-1} a b^{n-1} + b^n. $$
 :::
 
@@ -60,7 +60,7 @@ $x = 1$ ile deneyin: sol taraf $(-1)^4 = 1$, sağ taraf $16 - 96 + 216 - 216 + 8
 İki özel durum o kadar sık kullanılır ki onları ayrıca yazıyoruz.
 
 ::: corollary cor:bnt-special (İki özel durum)
-Her $n \ge 0$ doğal sayısı ve bütün $a$, $b$ ve $x$ sayıları için şu eşitlikler vardır:
+Her $n \ge 0$ doğal sayısı ve bütün $a$, $b$ ve $x$ sayıları için şu eşitlikler geçerlidir:
 $$ (1 + x)^n = \sum_{k=0}^{n} \binom{n}{k} x^k \quad \text{ve} \quad (a - b)^n = \sum_{k=0}^{n} (-1)^k \binom{n}{k} a^{n-k} b^k. $$
 :::
 

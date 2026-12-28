@@ -40,7 +40,7 @@ Kırmızı bir zar ve mavi bir zarın 36 çıktısı. “Toplam 8” olayı olan
 
 ## Veya, ve, değil
 
-Olayları birleştiren sözcükler kümeler üzerinde işlemlere dönüşür. $A$ ve $B$ birer olay olsun.
+Olayları birleştiren sözcükler, kümeler üzerinde işlemlere dönüşür. $A$ ve $B$ birer olay olsun.
 
 - “$A$ veya $B$” olayı, $A$ gerçekleştiğinde, $B$ gerçekleştiğinde ya da ikisi birden gerçekleştiğinde gerçekleşir. Bu olay $A \cup B$ birleşimidir.
 - “$A$ ve $B$” olayı, ikisi de gerçekleştiğinde gerçekleşir. Bu olay $A \cap B$ kesişimidir.
@@ -69,14 +69,14 @@ $\Omega$, çıktıları eş olasılıklı bir örnek uzay ve $A$ bir olay olsun.
 $A$ olayı $\Omega$'nın bir alt kümesidir, bu yüzden $0 \le |A| \le |\Omega|$ olur. Pozitif olan $|\Omega|$ ile bölelim: $0 \le P(A) \le 1$ olur. Ayrıca $|\varnothing| = 0$ olduğundan $P(\varnothing) = 0$ olur ve $P(\Omega) = \frac{|\Omega|}{|\Omega|} = 1$ bulunur.
 :::
 
-::: example ex:eql-letters (PROBABILITY sözcüğünden bir kart)
-PROBABILITY sözcüğünün 11 harfi 11 karta yazılmıştır ve rastgele bir kart çekilir. $V$ olayı “ünlü harf”, $B$ olayı “B harfi” olsun.
+::: example ex:eql-letters (OLASILIK kelimesinden bir kart)
+OLASILIK kelimesinin 8 harfi 8 karta yazılmıştır ve rastgele bir kart çekilir. $V$ olayı “ünlü harf”, $L$ olayı “L harfi” olsun.
 
-Örnek uzay 9 farklı harfin kümesi değil, 11 kartın kümesidir. Çünkü kartlar eş olasılıklıdır, harfler değildir. Ünlü harfler O, A, I, I olduğundan $|V| = 4$ ve $P(V) = \frac{4}{11}$ olur. B harfi 2 kartın üzerindedir, bu yüzden $P(B) = \frac{2}{11}$ olur. İki olayın ortak kartı yoktur, bu yüzden $V \cap B = \varnothing$ ve $P(V \cap B) = 0$ olur.
+Örnek uzay 6 farklı harfin kümesi değil, 8 kartın kümesidir. Çünkü kartlar eş olasılıklıdır, harfler değildir. Ünlü harfler O, A, I, I olduğundan $|V| = 4$ ve $P(V) = \frac{4}{8} = \frac{1}{2}$ olur. L harfi 2 kartın üzerindedir, bu yüzden $P(L) = \frac{2}{8} = \frac{1}{4}$ olur. İki olayın ortak kartı yoktur, bu yüzden $V \cap L = \varnothing$ ve $P(V \cap L) = 0$ olur.
 :::
 
 ::: pitfall pit:eql-letters (Farklı harfler çıktı değildir)
-Leo şöyle yazıyor: “PROBABILITY sözcüğünde 9 farklı harf var: P, R, O, B, A, I, L, T ve Y. Bunlardan biri B. O hâlde $P(B) = \frac{1}{9}$.” Bu 9 harf eş olasılıklı değildir, çünkü B ve I'nın her biri iki kartın üzerindedir. Önce çıktıları eş olasılıklı yapın: S13 içindeki sayma pullarında olduğu gibi, B yazan iki karta $\mathrm{B}_1$ ve $\mathrm{B}_2$ adlarını verin.
+Leo şöyle yazıyor: “OLASILIK kelimesinde 6 farklı harf var: O, L, A, S, I ve K. Bunlardan biri L. O hâlde $P(L) = \frac{1}{6}$.” Bu 6 harf eş olasılıklı değildir, çünkü L ve I'nın her biri iki kartın üzerindedir. Önce çıktıları eş olasılıklı yapın: S13 içindeki sayma pullarında olduğu gibi, L yazan iki karta $\mathrm{L}_1$ ve $\mathrm{L}_2$ adlarını verin.
 :::
 
 ::: check chk:eql-space

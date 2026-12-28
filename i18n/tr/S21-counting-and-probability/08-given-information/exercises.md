@@ -63,7 +63,7 @@ $A \subseteq B$ ve $P(B) > 0$ olsun. $P(A \mid B) = \frac{P(A)}{P(B)}$ olduğunu
 :::
 
 ::: exercise exr:cnd-simpson {level=3}
-İki okulda bir temel ders ve bir ileri ders veriliyor. Tabloda geçen öğrenciler verilmiştir. A okulunda temel dersi 100 öğrenciden 80'i, ileri dersi 20 öğrenciden 10'u geçti. B okulunda temel dersi 20 öğrenciden 17'si, ileri dersi 100 öğrenciden 60'ı geçti. B okulunun geçme oranının her derste daha yüksek olduğunu, ama genel olarak A okulunun geçme oranının daha yüksek olduğunu gösterin. Bunu toplam olasılık kuralıyla açıklayın.
+İki okulda bir temel ders ve bir ileri ders veriliyor. A okulunda temel dersi 100 öğrenciden 80'i, ileri dersi 20 öğrenciden 10'u geçti. B okulunda temel dersi 20 öğrenciden 17'si, ileri dersi 100 öğrenciden 60'ı geçti. B okulunun geçme oranının her derste daha yüksek olduğunu, ama genel olarak A okulunun geçme oranının daha yüksek olduğunu gösterin. Bunu toplam olasılık kuralıyla açıklayın.
 :::
 
 ::: exercise exr:cnd-three-cards {level=3}
