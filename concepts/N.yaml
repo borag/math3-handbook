@@ -16863,6 +16863,7 @@
   term:
     en: Volterra equation of the first kind
     vi: phương trình Volterra loại một
+    tr: birinci tür Volterra denklemi
   forms:
     en: [Volterra equations of the first kind]
     vi: [các phương trình Volterra loại một]
@@ -16873,6 +16874,7 @@
   term:
     en: resolvent kernel
     vi: nhân giải
+    tr: rezolvent çekirdeği
   forms:
     en: [resolvent kernels]
     vi: [các nhân giải]
@@ -16883,6 +16885,7 @@
   term:
     en: iterated kernel
     vi: nhân lặp
+    tr: yinelenmiş çekirdek
   forms:
     en: [iterated kernels]
     vi: [các nhân lặp]
@@ -16893,6 +16896,7 @@
   term:
     en: Volterra kernel with a weak singularity
     vi: nhân Volterra kỳ dị yếu
+    tr: zayıf tekilliği olan Volterra çekirdeği
   forms:
     en: [Volterra kernels with a weak singularity]
     vi: [các nhân Volterra kỳ dị yếu]
@@ -16903,6 +16907,7 @@
   term:
     en: Mittag-Leffler function
     vi: hàm Mittag-Leffler
+    tr: Mittag-Leffler fonksiyonu
   forms:
     en: [Mittag-Leffler functions, function of Mittag-Leffler]
     vi: [các hàm Mittag-Leffler]
@@ -16913,6 +16918,7 @@
   term:
     en: comparison principle for Volterra equations
     vi: nguyên lý so sánh cho phương trình Volterra
+    tr: Volterra denklemleri için karşılaştırma ilkesi
   forms:
     en: []
     vi: []
@@ -16923,6 +16929,7 @@
   term:
     en: Paley-Wiener theorem for Volterra equations
     vi: định lý Paley-Wiener về phương trình Volterra
+    tr: Volterra denklemleri için Paley-Wiener teoremi
   forms:
     en: []
     vi: []
@@ -16933,6 +16940,7 @@
   term:
     en: renewal density
     vi: mật độ đổi mới
+    tr: yenileme yoğunluğu
   forms:
     en: [renewal densities]
     vi: [các mật độ đổi mới]
@@ -16943,6 +16951,7 @@
   term:
     en: degenerate kernel
     vi: nhân suy biến
+    tr: dejenere çekirdek
   forms:
     en: [degenerate kernels]
     vi: []
@@ -16953,6 +16962,7 @@
   term:
     en: characteristic value of a kernel
     vi: giá trị đặc trưng của một nhân
+    tr: çekirdeğin karakteristik değeri
   forms:
     en: [characteristic value, characteristic values]
     vi: [giá trị đặc trưng]
@@ -16963,6 +16973,7 @@
   term:
     en: kernel with a weak singularity
     vi: nhân kỳ dị yếu
+    tr: zayıf tekilliği olan çekirdek
   forms:
     en: [kernels with a weak singularity, weakly singular kernel, weakly singular kernels]
     vi: []
@@ -16973,6 +16984,7 @@
   term:
     en: transposed kernel
     vi: nhân chuyển vị
+    tr: devrik çekirdek
   forms:
     en: [transposed kernels]
     vi: []
@@ -16983,6 +16995,7 @@
   term:
     en: "Hadamard's inequality for determinants"
     vi: bất đẳng thức Hadamard cho định thức
+    tr: determinantlar için Hadamard eşitsizliği
   forms:
     en: ["Hadamard's inequality", inequality of Hadamard]
     vi: [bất đẳng thức Hadamard]
@@ -16993,6 +17006,7 @@
   term:
     en: Fredholm determinant
     vi: định thức Fredholm
+    tr: Fredholm determinantı
   forms:
     en: [Fredholm determinants]
     vi: []
@@ -17003,6 +17017,7 @@
   term:
     en: "Fredholm's first minor"
     vi: định thức con thứ nhất của Fredholm
+    tr: "Fredholm'ün birinci minörü"
   forms:
     en: [first minor]
     vi: [định thức con thứ nhất]
@@ -17013,6 +17028,7 @@
   term:
     en: regularized determinant
     vi: định thức chính quy hóa
+    tr: düzenlileştirilmiş determinant
   forms:
     en: [regularized determinants]
     vi: []
@@ -17023,6 +17039,7 @@
   term:
     en: determinant of the identity plus a trace class operator
     vi: định thức của toán tử đồng nhất cộng một toán tử lớp vết
+    tr: birim operatör ile iz sınıfı bir operatörün toplamının determinantı
   forms:
     en: [determinant for trace class operators, determinant of the identity plus the trace class operator]
     vi: []
@@ -17165,7 +17182,7 @@
   term:
     en: Stokes phenomenon
     vi: hiện tượng Stokes
-    tr: Stokes olgusu
+    tr: Stokes olayı
   forms:
     en: []
     vi: []
@@ -17176,6 +17193,7 @@
   term:
     en: singular value expansion of a kernel
     vi: khai triển của một nhân theo giá trị kỳ dị
+    tr: çekirdeğin tekil değer açılımı
   forms:
     en: [singular value expansion, singular value expansions]
     vi: [khai triển theo giá trị kỳ dị]
@@ -17186,6 +17204,7 @@
   term:
     en: best degenerate approximation
     vi: xấp xỉ suy biến tốt nhất
+    tr: dejenere çekirdeklerle en iyi yaklaşım
   forms:
     en: [best degenerate approximations]
     vi: [các xấp xỉ suy biến tốt nhất]
@@ -17196,6 +17215,7 @@
   term:
     en: approximation number
     vi: số xấp xỉ
+    tr: yaklaşım sayısı
   forms:
     en: [approximation numbers, approximation number of an operator]
     vi: [các số xấp xỉ, số xấp xỉ của một toán tử]
@@ -17206,6 +17226,7 @@
   term:
     en: "Weyl's multiplicative inequality"
     vi: bất đẳng thức Weyl dạng tích
+    tr: "Weyl'in çarpımsal eşitsizliği"
   forms:
     en: ["Weyl's inequality between eigenvalues and singular values", "Weyl's inequality for the products"]
     vi: [bất đẳng thức Weyl giữa trị riêng và giá trị kỳ dị]
@@ -17216,6 +17237,7 @@
   term:
     en: integral equation of the first kind
     vi: phương trình tích phân loại một
+    tr: birinci tür integral denklemi
   forms:
     en: [integral equations of the first kind, equation of the first kind, equations of the first kind]
     vi: [các phương trình tích phân loại một, phương trình loại một]
@@ -17226,6 +17248,7 @@
   term:
     en: "Picard's criterion"
     vi: tiêu chuẩn Picard
+    tr: Picard ölçütü
   forms:
     en: [criterion of Picard]
     vi: []
@@ -17236,6 +17259,7 @@
   term:
     en: source condition
     vi: điều kiện nguồn
+    tr: kaynak koşulu
   forms:
     en: [source conditions]
     vi: [các điều kiện nguồn]
@@ -17246,6 +17270,7 @@
   term:
     en: "Jentzsch's theorem"
     vi: định lý Jentzsch
+    tr: Jentzsch teoremi
   forms:
     en: [theorem of Jentzsch]
     vi: []
@@ -17256,6 +17281,7 @@
   term:
     en: "Abel's equation with a general kernel"
     vi: phương trình Abel với nhân tổng quát
+    tr: genel çekirdekli Abel denklemi
   forms:
     en: []
     vi: []
@@ -17266,6 +17292,7 @@
   term:
     en: tautochrone
     vi: đường đẳng thời
+    tr: eş zaman eğrisi
   forms:
     en: [tautochrones]
     vi: []
@@ -17276,6 +17303,7 @@
   term:
     en: line transform of a radial function
     vi: biến đổi theo đường thẳng của hàm xuyên tâm
+    tr: radyal fonksiyonun doğru integrali dönüşümü
   forms:
     en: [line transforms of radial functions]
     vi: []
@@ -17286,6 +17314,7 @@
   term:
     en: "Radon's inversion formula"
     vi: công thức nghịch đảo Radon
+    tr: Radon ters çevirme formülü
   forms:
     en: ["Radon's formula"]
     vi: []
@@ -17296,6 +17325,7 @@
   term:
     en: "Cormack's formula"
     vi: công thức Cormack
+    tr: Cormack formülü
   forms:
     en: []
     vi: []
@@ -17306,6 +17336,7 @@
   term:
     en: support theorem for the Radon transform
     vi: định lý về giá cho biến đổi Radon
+    tr: Radon dönüşümü için destek teoremi
   forms:
     en: []
     vi: []
@@ -17316,6 +17347,7 @@
   term:
     en: moment conditions for the Radon transform
     vi: điều kiện mômen cho biến đổi Radon
+    tr: Radon dönüşümü için moment koşulları
   forms:
     en: []
     vi: []
@@ -17327,6 +17359,7 @@
   term:
     en: Cauchy integral of a density
     vi: tích phân Cauchy của một mật độ
+    tr: yoğunluğun Cauchy integrali
   forms:
     en: [Cauchy integral of the density, Cauchy integrals of densities]
     vi: []
@@ -17337,6 +17370,7 @@
   term:
     en: singular Cauchy operator
     vi: toán tử Cauchy kỳ dị
+    tr: tekil Cauchy operatörü
   forms:
     en: [singular Cauchy operators]
     vi: []
@@ -17347,6 +17381,7 @@
   term:
     en: Sokhotski-Plemelj formulas
     vi: các công thức Sokhotski-Plemelj
+    tr: Sokhotski-Plemelj formülleri
   forms:
     en: [Plemelj formulas, formulas of Sokhotski and Plemelj]
     vi: [công thức Sokhotski-Plemelj]
@@ -17357,6 +17392,7 @@
   term:
     en: "Privalov's theorem"
     vi: định lý Privalov
+    tr: Privalov teoremi
   forms:
     en: [theorem of Privalov]
     vi: []
@@ -17367,6 +17403,7 @@
   term:
     en: Poincaré-Bertrand formula
     vi: công thức Poincaré-Bertrand
+    tr: Poincaré-Bertrand formülü
   forms:
     en: [formula of Poincaré and Bertrand]
     vi: []
@@ -17377,6 +17414,7 @@
   term:
     en: Hilbert kernel
     vi: nhân Hilbert
+    tr: Hilbert çekirdeği
   forms:
     en: [Hilbert kernels]
     vi: []
@@ -17388,6 +17426,7 @@
   term:
     en: Riemann-Hilbert problem
     vi: bài toán Riemann-Hilbert
+    tr: Riemann-Hilbert problemi
   forms:
     en: [Riemann-Hilbert problems]
     vi: [các bài toán Riemann-Hilbert]
@@ -17398,6 +17437,7 @@
   term:
     en: index of the coefficient of a Riemann-Hilbert problem
     vi: chỉ số của hệ số trong bài toán Riemann-Hilbert
+    tr: Riemann-Hilbert probleminin katsayısının indeksi
   forms:
     en: [index of the coefficient]
     vi: [chỉ số của hệ số]
@@ -17408,6 +17448,7 @@
   term:
     en: canonical solution of a Riemann-Hilbert problem
     vi: nghiệm chính tắc của bài toán Riemann-Hilbert
+    tr: Riemann-Hilbert probleminin kanonik çözümü
   forms:
     en: [canonical solution of the Riemann-Hilbert problem]
     vi: []
@@ -17418,6 +17459,7 @@
   term:
     en: "Hilbert's boundary value problem"
     vi: bài toán biên Hilbert
+    tr: Hilbert sınır değer problemi
   forms:
     en: ["Hilbert's boundary value problems"]
     vi: []
@@ -17428,6 +17470,7 @@
   term:
     en: Birkhoff factorization
     vi: phân tích Birkhoff
+    tr: Birkhoff çarpanlara ayırması
   forms:
     en: [Birkhoff factorizations]
     vi: []
@@ -17438,6 +17481,7 @@
   term:
     en: partial indices
     vi: các chỉ số riêng
+    tr: kısmi indeksler
   forms:
     en: []
     vi: [chỉ số riêng]
@@ -17449,6 +17493,7 @@
   term:
     en: Wiener-Hopf operator
     vi: toán tử Wiener-Hopf
+    tr: Wiener-Hopf operatörü
   forms:
     en: [Wiener-Hopf operators]
     vi: [các toán tử Wiener-Hopf]
@@ -17459,6 +17504,7 @@
   term:
     en: symbol of a Wiener-Hopf operator
     vi: ký hiệu của toán tử Wiener-Hopf
+    tr: Wiener-Hopf operatörünün sembolü
   forms:
     en: [symbols of Wiener-Hopf operators]
     vi: []
@@ -17469,6 +17515,7 @@
   term:
     en: Wiener-Hopf factorization
     vi: phân tích Wiener-Hopf
+    tr: Wiener-Hopf çarpanlara ayırması
   forms:
     en: [Wiener-Hopf factorizations]
     vi: []
@@ -17479,6 +17526,7 @@
   term:
     en: "Krein's theorem on the half-line"
     vi: định lý Krein trên nửa đường thẳng
+    tr: yarı doğru üzerindeki denklemler için Krein teoremi
   forms:
     en: []
     vi: []
@@ -17489,6 +17537,7 @@
   term:
     en: Wiener-Hopf technique
     vi: kỹ thuật Wiener-Hopf
+    tr: Wiener-Hopf tekniği
   forms:
     en: []
     vi: []
@@ -17499,6 +17548,7 @@
   term:
     en: Milne problem
     vi: bài toán Milne
+    tr: Milne problemi
   forms:
     en: []
     vi: []
@@ -17509,6 +17559,7 @@
   term:
     en: "Hopf's constant"
     vi: hằng số Hopf
+    tr: Hopf sabiti
   forms:
     en: []
     vi: []
@@ -17519,6 +17570,7 @@
   term:
     en: finite section method
     vi: phương pháp cắt hữu hạn
+    tr: sonlu kesit yöntemi
   forms:
     en: []
     vi: []
@@ -17530,6 +17582,7 @@
   term:
     en: Toeplitz determinant
     vi: định thức Toeplitz
+    tr: Toeplitz determinantı
   forms:
     en: [Toeplitz determinants]
     vi: []
@@ -17540,6 +17593,7 @@
   term:
     en: Hardy space of the circle
     vi: không gian Hardy của đường tròn
+    tr: çemberin Hardy uzayı
   forms:
     en: [Hardy spaces of the circle]
     vi: []
@@ -17550,6 +17604,7 @@
   term:
     en: outer function
     vi: hàm ngoài
+    tr: dış fonksiyon
   forms:
     en: [outer functions]
     vi: []
@@ -17560,6 +17615,7 @@
   term:
     en: Toeplitz operator
     vi: toán tử Toeplitz
+    tr: Toeplitz operatörü
   forms:
     en: [Toeplitz operators]
     vi: []
@@ -17570,6 +17626,7 @@
   term:
     en: symbol of a Toeplitz operator
     vi: ký hiệu của toán tử Toeplitz
+    tr: Toeplitz operatörünün sembolü
   forms:
     en: [symbol of the Toeplitz operator, symbols of Toeplitz operators]
     vi: []
@@ -17580,6 +17637,7 @@
   term:
     en: Hankel operator
     vi: toán tử Hankel
+    tr: Hankel operatörü
   forms:
     en: [Hankel operators]
     vi: []
@@ -17590,6 +17648,7 @@
   term:
     en: "Nehari's theorem"
     vi: định lý Nehari
+    tr: Nehari teoremi
   forms:
     en: [theorem of Nehari]
     vi: []
@@ -17600,6 +17659,7 @@
   term:
     en: first limit theorem of Szegő
     vi: định lý giới hạn thứ nhất của Szegő
+    tr: "Szegő'nün birinci limit teoremi"
   forms:
     en: ["Szegő's first limit theorem"]
     vi: []
@@ -17610,6 +17670,7 @@
   term:
     en: strong limit theorem of Szegő
     vi: định lý giới hạn mạnh của Szegő
+    tr: "Szegő'nün güçlü limit teoremi"
   forms:
     en: ["Szegő's strong limit theorem"]
     vi: []
@@ -17620,6 +17681,7 @@
   term:
     en: Fisher-Hartwig symbol
     vi: ký hiệu Fisher-Hartwig
+    tr: Fisher-Hartwig sembolü
   forms:
     en: [Fisher-Hartwig symbols]
     vi: []
@@ -17631,6 +17693,7 @@
   term:
     en: "Atkinson's theorem"
     vi: định lý Atkinson
+    tr: Atkinson teoremi
   forms:
     en: []
     vi: []
@@ -17641,6 +17704,7 @@
   term:
     en: Calkin algebra
     vi: đại số Calkin
+    tr: Calkin cebiri
   forms:
     en: [Calkin algebras]
     vi: []
@@ -17651,6 +17715,7 @@
   term:
     en: Toeplitz algebra
     vi: đại số Toeplitz
+    tr: Toeplitz cebiri
   forms:
     en: []
     vi: []
@@ -17661,6 +17726,7 @@
   term:
     en: Gohberg-Krein index theorem
     vi: định lý chỉ số Gohberg-Krein
+    tr: Gohberg-Krein indeks teoremi
   forms:
     en: []
     vi: []
@@ -17671,6 +17737,7 @@
   term:
     en: "Coburn's lemma"
     vi: bổ đề Coburn
+    tr: Coburn lemması
   forms:
     en: []
     vi: []
@@ -17681,6 +17748,7 @@
   term:
     en: trace formula for the index
     vi: công thức vết cho chỉ số
+    tr: indeks için iz formülü
   forms:
     en: []
     vi: []
@@ -17691,6 +17759,7 @@
   term:
     en: "Noether's index theorem"
     vi: định lý chỉ số Noether
+    tr: Noether indeks teoremi
   forms:
     en: []
     vi: []
@@ -17701,6 +17770,7 @@
   term:
     en: matrix symbol
     vi: ký hiệu ma trận
+    tr: matris değerli sembol
   forms:
     en: [matrix symbols]
     vi: []
@@ -17712,6 +17782,7 @@
   term:
     en: Nyström method
     vi: phương pháp Nyström
+    tr: Nyström yöntemi
   forms:
     en: ["Nyström's method"]
     vi: [phương pháp của Nyström]
@@ -17722,6 +17793,7 @@
   term:
     en: collectively compact
     vi: compact chung
+    tr: topluca kompakt
   forms:
     en: []
     vi: []
@@ -17732,6 +17804,7 @@
   term:
     en: product integration
     vi: cầu phương theo tích
+    tr: çarpım integrasyonu
   forms:
     en: []
     vi: []
@@ -17742,6 +17815,7 @@
   term:
     en: quadrature for a logarithmic kernel
     vi: cầu phương cho nhân lôgarit
+    tr: logaritmik çekirdek için kuadratür
   forms:
     en: []
     vi: []
@@ -17752,6 +17826,7 @@
   term:
     en: graded mesh
     vi: lưới phân bậc
+    tr: dereceli ağ
   forms:
     en: [graded meshes]
     vi: [các lưới phân bậc]
@@ -17762,6 +17837,7 @@
   term:
     en: local expansion
     vi: khai triển địa phương
+    tr: yerel açılım
   forms:
     en: [local expansions]
     vi: [các khai triển địa phương]
@@ -17772,6 +17848,7 @@
   term:
     en: quadrature by expansion
     vi: cầu phương bằng khai triển
+    tr: açılımla kuadratür
   forms:
     en: []
     vi: []
@@ -17782,6 +17859,7 @@
   term:
     en: multipole expansion
     vi: khai triển đa cực
+    tr: çokkutup açılımı
   forms:
     en: [multipole expansions]
     vi: [các khai triển đa cực]
@@ -17792,6 +17870,7 @@
   term:
     en: fast multipole method
     vi: phương pháp đa cực nhanh
+    tr: hızlı çokkutup yöntemi
   forms:
     en: [fast multipole methods]
     vi: []
@@ -17802,6 +17881,7 @@
   term:
     en: projection method
     vi: phương pháp chiếu
+    tr: izdüşüm yöntemi
   forms:
     en: [projection methods]
     vi: [các phương pháp chiếu]
@@ -17813,6 +17893,7 @@
   term:
     en: singular integral equation
     vi: phương trình tích phân kỳ dị
+    tr: tekil integral denklemi
   forms:
     en: [singular integral equations]
     vi: []
@@ -17823,6 +17904,7 @@
   term:
     en: regularizer of an operator
     vi: toán tử chính quy hóa của một toán tử
+    tr: operatörün düzenlileştiricisi
   forms:
     en: [regularizer, regularizers]
     vi: [toán tử chính quy hóa]
@@ -17833,6 +17915,7 @@
   term:
     en: transposed singular equation
     vi: phương trình kỳ dị chuyển vị
+    tr: devrik tekil denklem
   forms:
     en: [transposed equation, transposed singular equations]
     vi: []
@@ -17843,6 +17926,7 @@
   term:
     en: finite Hilbert transform
     vi: biến đổi Hilbert hữu hạn
+    tr: sonlu Hilbert dönüşümü
   forms:
     en: [finite Hilbert transforms]
     vi: []
@@ -17853,6 +17937,7 @@
   term:
     en: airfoil equation
     vi: phương trình cánh máy bay
+    tr: kanat profili denklemi
   forms:
     en: [airfoil equations, equation of the airfoil]
     vi: []
@@ -17863,6 +17948,7 @@
   term:
     en: "Symm's equation"
     vi: phương trình Symm
+    tr: Symm denklemi
   forms:
     en: [equation of Symm]
     vi: []
@@ -17873,6 +17959,7 @@
   term:
     en: finite part integral
     vi: tích phân phần hữu hạn
+    tr: sonlu kısım integrali
   forms:
     en: [finite part integrals]
     vi: []
@@ -17883,6 +17970,7 @@
   term:
     en: hypersingular integral equation
     vi: phương trình tích phân siêu kỳ dị
+    tr: hipertekil integral denklemi
   forms:
     en: [hypersingular integral equations, hypersingular equation]
     vi: []
@@ -18590,6 +18678,7 @@
   term:
     en: double layer potential
     vi: thế vị lớp kép
+    tr: çift tabaka potansiyeli
   forms:
     en: [double layer potentials, potential of a double layer, double layer]
     vi: [các thế vị lớp kép, lớp kép]
@@ -18600,6 +18689,7 @@
   term:
     en: single layer potential
     vi: thế vị lớp đơn
+    tr: tek tabaka potansiyeli
   forms:
     en: [single layer potentials, potential of a single layer, single layer]
     vi: [các thế vị lớp đơn, lớp đơn]
@@ -18610,6 +18700,7 @@
   term:
     en: jump relations
     vi: các hệ thức bước nhảy
+    tr: sıçrama bağıntıları
   forms:
     en: [jump relation]
     vi: [hệ thức bước nhảy]
@@ -18620,6 +18711,7 @@
   term:
     en: boundary integral equation
     vi: phương trình tích phân biên
+    tr: sınır integral denklemi
   forms:
     en: [boundary integral equations]
     vi: [các phương trình tích phân biên]
@@ -18630,6 +18722,7 @@
   term:
     en: equilibrium density
     vi: mật độ cân bằng
+    tr: denge yoğunluğu
   forms:
     en: [equilibrium densities]
     vi: [các mật độ cân bằng]
@@ -18640,6 +18733,7 @@
   term:
     en: logarithmic capacity
     vi: dung lượng lôgarit
+    tr: logaritmik kapasite
   forms:
     en: [logarithmic capacities]
     vi: [các dung lượng lôgarit]
@@ -18650,6 +18744,7 @@
   term:
     en: Neumann-Poincaré operator
     vi: toán tử Neumann-Poincaré
+    tr: Neumann-Poincaré operatörü
   forms:
     en: [Neumann-Poincaré operators]
     vi: [các toán tử Neumann-Poincaré]
@@ -18660,6 +18755,7 @@
   term:
     en: "Plemelj's symmetrization"
     vi: phép đối xứng hóa Plemelj
+    tr: Plemelj simetrileştirmesi
   forms:
     en: [symmetrization of Plemelj]
     vi: []
@@ -18670,6 +18766,7 @@
   term:
     en: polydisc
     vi: đa đĩa
+    tr: polidisk
   forms:
     en: [polydiscs, bidisc, bidiscs]
     vi: [các đa đĩa]
@@ -18680,6 +18777,7 @@
   term:
     en: distinguished boundary
     vi: biên đặc biệt
+    tr: ayrıcalıklı sınır
   forms:
     en: [distinguished boundaries]
     vi: []
@@ -18690,6 +18788,7 @@
   term:
     en: holomorphic function of several variables
     vi: hàm chỉnh hình nhiều biến
+    tr: çok değişkenli holomorf fonksiyon
   forms:
     en: [holomorphic functions of several variables]
     vi: [các hàm chỉnh hình nhiều biến]
@@ -18700,6 +18799,7 @@
   term:
     en: biholomorphic domains
     vi: các miền song chỉnh hình với nhau
+    tr: biholomorf bölgeler
   forms:
     en: []
     vi: []
@@ -18710,6 +18810,7 @@
   term:
     en: 'form of type $(p, q)$'
     vi: 'dạng kiểu $(p, q)$'
+    tr: $(p, q)$ tipinde form
   forms:
     en: ["forms of type $(p, q)$"]
     vi: ["các dạng kiểu $(p, q)$"]
@@ -18720,6 +18821,7 @@
   term:
     en: '$\bar\partial$-equation'
     vi: 'phương trình $\bar\partial$'
+    tr: $\bar\partial$-denklemi
   forms:
     en: ['$\bar\partial$-equations']
     vi: []
@@ -18730,6 +18832,7 @@
   term:
     en: "Cartan's uniqueness theorem"
     vi: định lý duy nhất Cartan
+    tr: Cartan teklik teoremi
   forms:
     en: [uniqueness theorem of Cartan]
     vi: [định lý duy nhất của Cartan]
@@ -18740,6 +18843,7 @@
   term:
     en: circular domain
     vi: miền tròn
+    tr: çembersel simetrik bölge
   forms:
     en: [circular domains]
     vi: [các miền tròn]
@@ -18750,6 +18854,7 @@
   term:
     en: ring of germs of holomorphic functions
     vi: vành các mầm hàm chỉnh hình
+    tr: holomorf fonksiyon filizlerinin halkası
   forms:
     en: [rings of germs of holomorphic functions]
     vi: [các vành mầm hàm chỉnh hình]
@@ -18760,6 +18865,7 @@
   term:
     en: germ regular in a variable
     vi: mầm chính quy theo một biến
+    tr: bir değişkene göre düzenli filiz
   forms:
     en: [germs regular in a variable]
     vi: [các mầm chính quy theo một biến]
@@ -18770,6 +18876,7 @@
   term:
     en: Weierstrass polynomial
     vi: đa thức Weierstrass
+    tr: Weierstrass polinomu
   forms:
     en: [Weierstrass polynomials]
     vi: [các đa thức Weierstrass]
@@ -18780,6 +18887,7 @@
   term:
     en: Weierstrass preparation theorem
     vi: định lý chuẩn bị Weierstrass
+    tr: Weierstrass hazırlık teoremi
   forms:
     en: [preparation theorem]
     vi: [định lý chuẩn bị]
@@ -18790,6 +18898,7 @@
   term:
     en: Weierstrass division for germs
     vi: phép chia Weierstrass cho mầm
+    tr: filizler için Weierstrass bölmesi
   forms:
     en: [division for germs]
     vi: [phép chia cho mầm]
@@ -18800,6 +18909,7 @@
   term:
     en: Puiseux series
     vi: chuỗi Puiseux
+    tr: Puiseux serisi
   forms:
     en: [convergent Puiseux series]
     vi: [các chuỗi Puiseux]
@@ -18809,6 +18919,7 @@
   term:
     en: Hartogs figure
     vi: hình Hartogs
+    tr: Hartogs şekli
   forms:
     en: [Hartogs figures]
     vi: [các hình Hartogs]
@@ -18819,6 +18930,7 @@
   term:
     en: Reinhardt domain
     vi: miền Reinhardt
+    tr: Reinhardt bölgesi
   forms:
     en: [Reinhardt domains]
     vi: [các miền Reinhardt]
@@ -18829,6 +18941,7 @@
   term:
     en: logarithmically convex Reinhardt domain
     vi: miền Reinhardt lồi lôgarit
+    tr: logaritmik dışbükey Reinhardt bölgesi
   forms:
     en: [logarithmically convex Reinhardt domains, logarithmically convex]
     vi: [lồi lôgarit]
@@ -18839,6 +18952,7 @@
   term:
     en: Cauchy-Pompeiu formula
     vi: công thức Cauchy-Pompeiu
+    tr: Cauchy-Pompeiu formülü
   forms:
     en: [formula of Cauchy and Pompeiu]
     vi: [công thức Cauchy và Pompeiu]
@@ -18849,6 +18963,7 @@
   term:
     en: Cauchy transform of a function on the plane
     vi: biến đổi Cauchy của hàm trên mặt phẳng
+    tr: düzlemdeki fonksiyonun Cauchy dönüşümü
   forms:
     en: [Cauchy transform, Cauchy transforms]
     vi: [biến đổi Cauchy]
@@ -18859,6 +18974,7 @@
   term:
     en: "Hartogs' extension theorem"
     vi: định lý thác triển Hartogs
+    tr: Hartogs genişletme teoremi
   forms:
     en: ["Hartogs' theorem on compact holes"]
     vi: [định lý Hartogs về lỗ compact]
@@ -18869,6 +18985,7 @@
   term:
     en: Dolbeault-Grothendieck lemma
     vi: bổ đề Dolbeault-Grothendieck
+    tr: Dolbeault-Grothendieck lemması
   forms:
     en: [lemma of Dolbeault and Grothendieck]
     vi: [bổ đề của Dolbeault và Grothendieck]
@@ -18879,6 +18996,7 @@
   term:
     en: complex analytic set
     vi: tập giải tích phức
+    tr: karmaşık analitik küme
   forms:
     en: [complex analytic sets, analytic set, analytic sets]
     vi: [tập giải tích, các tập giải tích]
@@ -18889,6 +19007,7 @@
   term:
     en: irreducible germ of an analytic set
     vi: mầm bất khả quy của tập giải tích
+    tr: analitik kümenin indirgenemez filizi
   forms:
     en: [irreducible germ, irreducible germs]
     vi: [mầm bất khả quy, các mầm bất khả quy]
@@ -18899,6 +19018,7 @@
   term:
     en: regular point of an analytic set
     vi: điểm chính quy của tập giải tích
+    tr: analitik kümenin düzenli noktası
   forms:
     en: [regular points of an analytic set]
     vi: [các điểm chính quy của tập giải tích]
@@ -18909,6 +19029,7 @@
   term:
     en: local parametrization theorem
     vi: định lý tham số hóa địa phương
+    tr: yerel parametreleme teoremi
   forms:
     en: [local parametrization]
     vi: [tham số hóa địa phương]
@@ -18919,6 +19040,7 @@
   term:
     en: Rückert's Nullstellensatz
     vi: định lý không điểm Rückert
+    tr: "Rückert Nullstellensatz'ı"
   forms:
     en: []
     vi: []
@@ -18929,6 +19051,7 @@
   term:
     en: dimension of an analytic set
     vi: số chiều của tập giải tích
+    tr: analitik kümenin boyutu
   forms:
     en: []
     vi: []
@@ -18939,6 +19062,7 @@
   term:
     en: finite holomorphic map
     vi: ánh xạ chỉnh hình hữu hạn
+    tr: sonlu holomorf dönüşüm
   forms:
     en: [finite holomorphic maps]
     vi: [các ánh xạ chỉnh hình hữu hạn]
@@ -18949,6 +19073,7 @@
   term:
     en: Chow's theorem on analytic sets
     vi: định lý Chow về tập giải tích
+    tr: analitik kümeler üzerine Chow teoremi
   forms:
     en: []
     vi: []
@@ -18959,6 +19084,7 @@
   term:
     en: domain of holomorphy
     vi: miền chỉnh hình
+    tr: holomorfluk bölgesi
   forms:
     en: [domains of holomorphy]
     vi: []
@@ -18969,6 +19095,7 @@
   term:
     en: domain of existence
     vi: miền tồn tại
+    tr: varlık bölgesi
   forms:
     en: []
     vi: []
@@ -18979,6 +19106,7 @@
   term:
     en: holomorphically convex hull
     vi: bao lồi chỉnh hình
+    tr: holomorf dışbükey örtü
   forms:
     en: []
     vi: []
@@ -18989,6 +19117,7 @@
   term:
     en: holomorphically convex domain
     vi: miền lồi chỉnh hình
+    tr: holomorf dışbükey bölge
   forms:
     en: []
     vi: []
@@ -18999,6 +19128,7 @@
   term:
     en: Cartan-Thullen theorem
     vi: định lý Cartan-Thullen
+    tr: Cartan-Thullen teoremi
   forms:
     en: []
     vi: []
@@ -19009,6 +19139,7 @@
   term:
     en: analytic polyhedron
     vi: khối đa diện giải tích
+    tr: analitik çokyüzlü
   forms:
     en: [analytic polyhedra]
     vi: []
@@ -19019,6 +19150,7 @@
   term:
     en: Hartogs triangle
     vi: tam giác Hartogs
+    tr: Hartogs üçgeni
   forms:
     en: []
     vi: []
@@ -19029,6 +19161,7 @@
   term:
     en: polynomially convex set
     vi: tập lồi đa thức
+    tr: polinomlara göre dışbükey küme
   forms:
     en: []
     vi: []
@@ -19039,6 +19172,7 @@
   term:
     en: plurisubharmonic function
     vi: hàm đa điều hòa dưới
+    tr: çoklu alt harmonik fonksiyon
   forms:
     en: []
     vi: []
@@ -19049,6 +19183,7 @@
   term:
     en: Levi form
     vi: dạng Levi
+    tr: Levi formu
   forms:
     en: []
     vi: []
@@ -19059,6 +19194,7 @@
   term:
     en: Hartogs' theorem on separate analyticity
     vi: định lý Hartogs về tính giải tích theo từng biến
+    tr: ayrı ayrı analitiklik üzerine Hartogs teoremi
   forms:
     en: []
     vi: []
@@ -19069,6 +19205,7 @@
   term:
     en: pseudoconvex domain
     vi: miền giả lồi
+    tr: sözde dışbükey bölge
   forms:
     en: []
     vi: []
@@ -19079,6 +19216,7 @@
   term:
     en: plurisubharmonic hull
     vi: bao đa điều hòa dưới
+    tr: çoklu alt harmonik örtü
   forms:
     en: []
     vi: []
@@ -19089,6 +19227,7 @@
   term:
     en: continuity principle for discs
     vi: nguyên lý liên tục cho các đĩa
+    tr: diskler için süreklilik ilkesi
   forms:
     en: []
     vi: []
@@ -19099,6 +19238,7 @@
   term:
     en: defining function of a boundary
     vi: hàm xác định của biên
+    tr: sınırın tanımlayıcı fonksiyonu
   forms:
     en: [defining function of the boundary]
     vi: []
@@ -19109,6 +19249,7 @@
   term:
     en: strongly pseudoconvex domain
     vi: miền giả lồi mạnh
+    tr: güçlü sözde dışbükey bölge
   forms:
     en: []
     vi: []
@@ -19119,6 +19260,7 @@
   term:
     en: tube domain
     vi: miền ống
+    tr: tüp bölge
   forms:
     en: []
     vi: []
@@ -19129,6 +19271,7 @@
   term:
     en: Hartogs domain of a function
     vi: miền Hartogs của một hàm
+    tr: fonksiyonun Hartogs bölgesi
   forms:
     en: [Hartogs domain of the function]
     vi: [miền Hartogs của hàm]
@@ -19139,6 +19282,7 @@
   term:
     en: 'weighted $L^2$ space of forms'
     vi: 'không gian $L^2$ có trọng của các dạng'
+    tr: ağırlıklı $L^2$ form uzayı
   forms:
     en: ['weighted $L^2$ spaces of forms']
     vi: []
@@ -19149,6 +19293,7 @@
   term:
     en: 'minimal solution of the $\bar\partial$-equation'
     vi: 'nghiệm có chuẩn nhỏ nhất của phương trình $\bar\partial$'
+    tr: $\bar\partial$-denkleminin minimal çözümü
   forms:
     en: []
     vi: []
@@ -19159,6 +19304,7 @@
   term:
     en: Friedrichs' lemma on commutators
     vi: bổ đề Friedrichs về hoán tử
+    tr: komütatörler üzerine Friedrichs lemması
   forms:
     en: []
     vi: []
@@ -19169,6 +19315,7 @@
   term:
     en: 'basic identity for the $\bar\partial$-complex'
     vi: 'đồng nhất thức cơ bản cho phức $\bar\partial$'
+    tr: $\bar\partial$-kompleksi için temel özdeşlik
   forms:
     en: []
     vi: []
@@ -19179,6 +19326,7 @@
   term:
     en: 'Hörmander''s $L^2$ theorem'
     vi: 'định lý $L^2$ của Hörmander'
+    tr: Hörmander $L^2$ teoremi
   forms:
     en: []
     vi: []
@@ -19188,6 +19336,7 @@
   term:
     en: sheaf of relations
     vi: bó các quan hệ
+    tr: bağıntılar demeti
   forms:
     en: []
     vi: []
@@ -19198,6 +19347,7 @@
   term:
     en: coherent analytic sheaf
     vi: bó giải tích mạch lạc
+    tr: koherent analitik demet
   forms:
     en: []
     vi: []
@@ -19208,6 +19358,7 @@
   term:
     en: Oka's coherence theorem
     vi: định lý mạch lạc Oka
+    tr: Oka koherentlik teoremi
   forms:
     en: []
     vi: []
@@ -19218,6 +19369,7 @@
   term:
     en: ideal sheaf of an analytic set
     vi: bó iđêan của tập giải tích
+    tr: analitik kümenin ideal demeti
   forms:
     en: []
     vi: []
@@ -19228,6 +19380,7 @@
   term:
     en: Cartan's coherence theorem
     vi: định lý mạch lạc Cartan
+    tr: Cartan koherentlik teoremi
   forms:
     en: []
     vi: []
@@ -19238,6 +19391,7 @@
   term:
     en: complex space
     vi: không gian phức
+    tr: karmaşık analitik uzay
   forms:
     en: []
     vi: []
@@ -19248,6 +19402,7 @@
   term:
     en: complex manifold
     vi: đa tạp phức
+    tr: karmaşık manifold
   forms:
     en: []
     vi: []
@@ -19258,6 +19413,7 @@
   term:
     en: Stein manifold
     vi: đa tạp Stein
+    tr: Stein manifoldu
   forms:
     en: []
     vi: []
@@ -19268,6 +19424,7 @@
   term:
     en: Dolbeault cohomology
     vi: đối đồng điều Dolbeault
+    tr: Dolbeault kohomolojisi
   forms:
     en: []
     vi: []
@@ -19278,6 +19435,7 @@
   term:
     en: Cartan's lemma on holomorphic matrices
     vi: bổ đề Cartan về ma trận chỉnh hình
+    tr: holomorf matrisler üzerine Cartan lemması
   forms:
     en: []
     vi: []
@@ -19288,6 +19446,7 @@
   term:
     en: Cartan's theorem A
     vi: định lý A của Cartan
+    tr: Cartan A teoremi
   forms:
     en: []
     vi: []
@@ -19298,6 +19457,7 @@
   term:
     en: Cartan's theorem B
     vi: định lý B của Cartan
+    tr: Cartan B teoremi
   forms:
     en: []
     vi: []
@@ -19308,6 +19468,7 @@
   term:
     en: Oka principle
     vi: nguyên lý Oka
+    tr: Oka ilkesi
   forms:
     en: []
     vi: []
@@ -19317,6 +19478,7 @@
   term:
     en: Levi problem
     vi: bài toán Levi
+    tr: Levi problemi
   forms:
     en: []
     vi: []
@@ -19327,6 +19489,7 @@
   term:
     en: Behnke-Stein theorem on unions
     vi: định lý Behnke-Stein về hợp tăng
+    tr: birleşimler üzerine Behnke-Stein teoremi
   forms:
     en: []
     vi: []
@@ -19337,6 +19500,7 @@
   term:
     en: Oka-Weil theorem
     vi: định lý Oka-Weil
+    tr: Oka-Weil teoremi
   forms:
     en: []
     vi: []
@@ -19347,6 +19511,7 @@
   term:
     en: Runge pair of domains
     vi: cặp miền Runge
+    tr: Runge bölge çifti
   forms:
     en: []
     vi: []
@@ -19357,6 +19522,7 @@
   term:
     en: first Cousin problem
     vi: bài toán Cousin thứ nhất
+    tr: birinci Cousin problemi
   forms:
     en: []
     vi: []
@@ -19367,6 +19533,7 @@
   term:
     en: second Cousin problem
     vi: bài toán Cousin thứ hai
+    tr: ikinci Cousin problemi
   forms:
     en: []
     vi: []
@@ -19377,6 +19544,7 @@
   term:
     en: logarithmic capacity with respect to a point
     vi: dung lượng lôgarit đối với một điểm
+    tr: noktaya göre logaritmik kapasite
   forms:
     en: [capacity with respect to a point]
     vi: []
@@ -19387,6 +19555,7 @@
   term:
     en: Ohsawa-Takegoshi theorem
     vi: định lý Ohsawa-Takegoshi
+    tr: Ohsawa-Takegoshi teoremi
   forms:
     en: []
     vi: []
@@ -19397,6 +19566,7 @@
   term:
     en: Suita conjecture
     vi: giả thuyết Suita
+    tr: Suita sanısı
   forms:
     en: ["Suita's conjecture"]
     vi: []
@@ -19407,6 +19577,7 @@
   term:
     en: Lelong number
     vi: số Lelong
+    tr: Lelong sayısı
   forms:
     en: [Lelong numbers]
     vi: []
@@ -19417,6 +19588,7 @@
   term:
     en: Demailly's approximation
     vi: xấp xỉ Demailly
+    tr: Demailly yaklaşım teoremi
   forms:
     en: []
     vi: []
@@ -19427,6 +19599,7 @@
   term:
     en: Siu's semicontinuity theorem
     vi: định lý nửa liên tục Siu
+    tr: Siu yarı süreklilik teoremi
   forms:
     en: []
     vi: []
@@ -19437,6 +19610,7 @@
   term:
     en: multiplier ideal sheaf
     vi: bó iđêan nhân tử
+    tr: çarpan ideali demeti
   forms:
     en: [multiplier ideal sheaves]
     vi: []
@@ -19446,6 +19620,7 @@
   term:
     en: Bergman space
     vi: không gian Bergman
+    tr: Bergman uzayı
   forms:
     en: []
     vi: []
@@ -19456,6 +19631,7 @@
   term:
     en: Bergman kernel
     vi: nhân Bergman
+    tr: Bergman çekirdeği
   forms:
     en: [Bergman kernels]
     vi: []
@@ -19466,6 +19642,7 @@
   term:
     en: Bergman projection
     vi: phép chiếu Bergman
+    tr: Bergman izdüşümü
   forms:
     en: []
     vi: []
@@ -19476,6 +19653,7 @@
   term:
     en: Bergman metric
     vi: mêtric Bergman
+    tr: Bergman metriği
   forms:
     en: []
     vi: []
@@ -19486,6 +19664,7 @@
   term:
     en: real hypersurface with its CR structure
     vi: siêu mặt thực với cấu trúc CR
+    tr: CR yapısıyla gerçek hiperyüzey
   forms:
     en: []
     vi: []
@@ -19496,6 +19675,7 @@
   term:
     en: CR function
     vi: hàm CR
+    tr: CR fonksiyonu
   forms:
     en: [CR functions]
     vi: []
@@ -19506,6 +19686,7 @@
   term:
     en: tangential Cauchy-Riemann equations
     vi: phương trình Cauchy-Riemann tiếp xúc
+    tr: teğetsel Cauchy-Riemann denklemleri
   forms:
     en: []
     vi: []
@@ -19516,6 +19697,7 @@
   term:
     en: Lewy's extension theorem
     vi: định lý thác triển Lewy
+    tr: Lewy genişletme teoremi
   forms:
     en: []
     vi: []
