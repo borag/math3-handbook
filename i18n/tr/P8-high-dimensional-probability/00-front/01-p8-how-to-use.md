@@ -41,7 +41,7 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
 ## Bu kitap kimler için
 
-Kitap, P3 Olasılık Teorisi ve N7 Fonksiyonel Analiz ciltlerini bitirmiş olan, lisansüstü programın ilk yılındaki öğrenciler içindir. Kendi başına öğrenen yetişkinler için de uygundur. P9 Rastgele Matrisler, P15 Yüksek Boyutlu İstatistik, C12 Makine Öğrenmesinin Matematiği ve C26 Rastgeleleştirilmiş Sayısal Doğrusal Cebir bu kitaptan yola çıkar. Yüksek boyutta dışbükey cisimler üzerine iki cilt de bu kitaptan yola çıkar: N46 ve G42.
+Kitap, P3 Olasılık Teorisi ve N7 Fonksiyonel Analiz ciltlerini bitirmiş olan, lisansüstü programın ilk yılındaki öğrenciler içindir. Kendi başına öğrenen yetişkinler için de uygundur. P9 Rastgele Matrisler, P15 Yüksek Boyutlu İstatistik, C12 Makine Öğrenmesinin Matematiği ve C26 Rastgele Sayısal Doğrusal Cebir bu kitaptan yola çıkar. Yüksek boyutta dışbükey cisimler üzerine iki cilt de bu kitaptan yola çıkar: N46 ve G42.
 
 İstatistik, öğrenme teorisi, dışbükey optimizasyon ya da stokastik kalkülüs bilmeniz gerekmez. Önceki kitapların şu parçalarına ihtiyacınız vardır.
 
@@ -123,6 +123,6 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır. Her yol, k
 - C12 Makine Öğrenmesinin Matematiği cildine giden yol: Bölüm 1 ve Kısım 2.1-2.4, 3.1-3.4, 5.1-5.6 ve 6.1-6.3. Sonra Kısım 8.1'i, Bölüm 9'u ve Kısım 10.1-10.7'yi okuyun.
 - P9 Rastgele Matrisler cildine giden yol: Bölüm 1-3, Kısım 5.1-5.6, Bölüm 6 ve 7 ve Kısım 8.1-8.6.
 - P15 Yüksek Boyutlu İstatistik cildine giden yol: Bölüm 1-3, Kısım 5.1-5.6, Bölüm 6-8 ve Bölüm 11.
-- C26 Rastgeleleştirilmiş Sayısal Doğrusal Cebir cildine giden yol: Bölüm 1 ve 2, Kısım 3.1-3.7 ve Bölüm 6 ve 7.
+- C26 Rastgele Sayısal Doğrusal Cebir cildine giden yol: Bölüm 1 ve 2, Kısım 3.1-3.7 ve Bölüm 6 ve 7.
 - Dışbükey cisimler üzerine N46 ve G42 ciltlerine giden yol: Bölüm 1-3, Kısım 5.1-5.6 ve 6.1-6.4 ve Bölüm 8. Sonra Kısım 10.1-10.4, 10.8 ve 12.1-12.7'yi okuyun.
 - Bir yarıyıllık bir ders: Bölüm 1-3 ve Kısım 5.1-5.6, 6.1-6.4 ve 7.1-7.6. Sonra Kısım 8.1-8.4, 9.1-9.5 ve 10.1-10.4'ü okuyun. Bölüm 12 bir proje olarak kullanılabilir.

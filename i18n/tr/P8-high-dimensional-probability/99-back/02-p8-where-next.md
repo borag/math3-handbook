@@ -20,7 +20,7 @@ Bölüm 11 az sayıda ölçümden seyrek bir vektör buldu. P15, bilinmeyenlerin
 
 Bir makine, yeni verilerdeki hatası örneklemdeki hatasına yakın olduğunda öğrenir. Bölüm 9 bu farkı, VC boyutu sonlu olan sınıflar için sınırladı. C12 öğrenme teorisini bu noktadan başlayarak marjlar, çekirdekler ve sinir ağlarıyla kurar. Bunun için C5 Veri Analizi de gerekir.
 
-## C26 Rastgeleleştirilmiş Sayısal Doğrusal Cebir
+## C26 Rastgele Sayısal Doğrusal Cebir
 
 Büyük bir matrisin yerine onun küçük, rastgele bir taslağı konabilir. Bölüm 6 ve 7'deki sınırlar taslağın ne kadar küçük olabileceğini söyler. C26 bunu en küçük kareler, tekil değerler ve düşük ranklı yaklaşım için kullanır. Bunun için C3 Sayısal Doğrusal Cebir de gerekir.
 
