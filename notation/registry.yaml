@@ -1714,6 +1714,8 @@ symbols:
         meaning: 'the master key of the authority in identity-based encryption'
       - scope: C9/09-zero-knowledge
         meaning: the secret point of the setup, which must be destroyed
+      - scope: D15/04-fingerprints-identity-testing
+        meaning: 'the size of a circuit, its number of gates'
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -4046,6 +4048,8 @@ symbols:
         meaning: 'the ellipsoid \{ x : (x - z)^{\mathsf T} Q^{-1} (x - z) \le 1 \}, as E(z, Q)'
       - scope: D13/09-geometric-lattices
         meaning: 'the set of the edges whose two ends lie in one block of a partition, as E(\sigma)'
+      - scope: D15/04-fingerprints-identity-testing
+        meaning: 'the Edmonds matrix of a bipartite graph G, as E(G)'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -5502,6 +5506,8 @@ symbols:
         meaning: 'the mean width of a convex body K, as w(K)'
       - scope: D13/03-order-dimension
         meaning: 'the width of a poset P, the largest size of an antichain, as w(P)'
+      - scope: D15/04-fingerprints-identity-testing
+        meaning: 'the weight of a set S, the sum of the weights w(x) of its elements, as w(S)'
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -6210,6 +6216,8 @@ symbols:
         meaning: 'a nondegenerate alternating or Hermitian form, or the polar form of a quadratic form'
       - scope: D15/03-randomized-hashing
         meaning: 'the number of bits that a filter writes'
+      - scope: D15/04-fingerprints-identity-testing
+        meaning: 'the matrix with B_{ij} = 2^{w(ij)} on the edges'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -6817,6 +6825,8 @@ symbols:
         meaning: 'the vertices that are still open at the end of the algorithm for the independent set I, as A(I)'
       - scope: P5/11-rate-distortion
         meaning: 'the least value of I(p, W) + s d(p, W) over all test channels W, as A(s)'
+      - scope: D15/04-fingerprints-identity-testing
+        meaning: 'the polynomial \sum_i a_i z^{n-i} of a string a of n bits, as A(z)'
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -13474,6 +13484,8 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the sum of the weights w_i of k dates'
         concept: inverse-variance-weighted-mean
+      - scope: D15/04-fingerprints-identity-testing
+        meaning: 'the weight of the unique perfect matching of minimum weight'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -23569,3 +23581,8 @@ symbols:
   - latex: '\operatorname{At}_x'
     meaning: 'the set of the atoms a of a finite lattice with a \le x'
     volume: D13
+  # D15 Randomized Algorithms, Chapter 4
+  - latex: '\mathrm{EQ}(., .)'
+    meaning: '1 if x = y and 0 otherwise, the equality function EQ(x, y) of two strings'
+    concept: fingerprinting-for-equality
+    volume: D15
