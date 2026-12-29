@@ -1,0 +1,10 @@
+# The labels of figs/F8/f8-mstr-spectra.py in Turkish.
+'infinite sets': 'sonsuz kümeler'
+'$1 \quad\text{and}\quad 1$': '$1 \quad\text{ve}\quad 1$'
+'$\aleph_0 \quad\text{and}\quad 1$': '$\aleph_0 \quad\text{ve}\quad 1$'
+'$1 \quad\text{and}\quad 2^{\aleph_1}$': '$1 \quad\text{ve}\quad 2^{\aleph_1}$'
+'$\aleph_0 \quad\text{and}\quad \aleph_0$': '$\aleph_0 \quad\text{ve}\quad \aleph_0$'
+'one of size $\aleph_0$': '$\aleph_0$ büyüklüğünde bir'
+'one of size $\aleph_1$': '$\aleph_1$ büyüklüğünde bir'
+'many of size $\aleph_0$': '$\aleph_0$ büyüklüğünde birçok'
+'many of size $\aleph_1$': '$\aleph_1$ büyüklüğünde birçok'

@@ -1,0 +1,7 @@
+# The labels of figs/F8/f8-cpct-steps.py in Turkish.
+'new symbols': 'yeni semboller'
+'sentences': 'cümleler'
+'a finite part': 'sonlu bir parça'
+'a model of it': 'onun bir modeli'
+'$\text{only } c_v \text{ with } v \in W, \quad W \subseteq V \text{ finite}$': '$\text{yalnızca } v \in W \text{ olan } c_v\text{''ler}, \quad W \subseteq V \text{ sonlu}$'
+'$\text{a } k\text{-coloring of the finite graph on } W$': '$W \text{ üzerindeki sonlu çizgenin } k \text{ renkle bir boyaması}$'

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Sturm, denklemlerin sayısal çözümü hakkındaki incelemesini 1829'da Paris Akademisi'nde okudu ve inceleme 1835'te yayımlandı [@sturm1835]. İnceleme, bir polinomun bir aralıktaki gerçek köklerini bir polinomlar dizisinin işaret değişimleriyle sayar. Bu, @thm:rcfm-sturm teoremidir ve dizi onun adını taşır.
 
-Hilbert 1888'de, pozitif yarı tanımlı formların, formların karelerinin toplamı olarak gösterilmesi üzerine yazdı [@hilbert1888]. @prop:rcfm-motzkin önermesindeki Motzkin polinomu, bu türden, polinomların karelerinin toplamı olmayan tanımlı bir polinomdur. Hilbert'in on yedinci problemi, rasyonel fonksiyonların karelerinin yetip yetmediğini sorar.
+Hilbert 1888'de, pozitif yarı tanımlı formların, formların karelerinin toplamı olarak gösterilmesi üzerine yazdı [@hilbert1888]. @prop:rcfm-motzkin önermesindeki Motzkin polinomu, bu türden, polinomların karelerinin toplamı olmayan, pozitif yarı tanımlı bir polinomdur. Hilbert'in on yedinci problemi, rasyonel fonksiyonların karelerinin yetip yetmediğini sorar.
 
 Artin ile Schreier 1927'de gerçek cisimlerin cebirsel inşası üzerine yazdı [@artinschreier1927]. Kısım 6.2-6.5 bu konuyu ele alır. Aynı ciltte Artin, pozitif yarı tanımlı fonksiyonların karelere ayrılması üzerine yazdı [@artin1927b] ve @thm:rcfm-hilbert onun teoremidir. Artin ile Schreier'in aynı ciltteki ikinci bir makalesinin başlığı, gerçek kapalı cisimlerin bir karakterizasyonunu anar [@artinschreier1927b]. @exr:rcfm-artin-schreier, gerçek kapalı cisimlerin bir karakterizasyonunu ispatlar.
 
