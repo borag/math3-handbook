@@ -72,7 +72,7 @@ $$ g(x) = x + 1 + \sum_{z \le x} \bigl( \operatorname{next}(z) + N(o(\operatorna
 $h_i$'nin $z$ kodunun en çok $g^{(i)}(m)$ olduğunu varsayalım. Bu, $i = 0$ için doğrudur. $h_{i + 1}$'in kodu ve ordinalinin normu, $g(z)$ toplamının iki terimidir. Demek ki ikisi de en çok $g(z) \le g^{(i + 1)}(m)$'dir.
 :::
 
-Demek ki $o(h) > o(h_1) > o(h_2) > \dots$, $g$ ve $m$ için denetimli bir azalan dizidir. Lemmanın ispatı yine merdivendir. Yeni olan, ordinalin düşmesi dışında hiçbir şeyin olmadığı tekrarlardır. Kesmeli bir addan elde edilen kesmesiz bir adda bunlardan çok sayıda vardır.
+Demek ki $o(h) > o(h_1) > o(h_2) > \dots$, $g$ ve $m$ için denetimli bir azalan dizidir. Lemmanın ispatı yine merdivendir. Yeni olan, ordinalin düşmesi dışında hiçbir şeyin olmadığı yinelemelerdir. Kesmeli bir addan elde edilen kesmesiz bir adda bunlardan çok sayıda vardır.
 
 ## Bir teorem ve adı
 
@@ -88,7 +88,7 @@ $\mathsf{PA}$, @eq:ptot-half cümlesini $x$ üzerinde tümevarımla ispatlar. $x
 
 *Girdi.* Şimdiye kadar girdi yoktu. $n$ girdisi için, $C$ olarak @eq:ptot-half formülüyle $h = \mathsf{I}^n_C(g_0)$ terslenmesini alırız. Son sekuenti $\exists y \, (n = 2 \cdot y \vee n = S(2 \cdot y))$'dir ve hepsi budur. Demek ki $h$, $n$ için iyidir. Bir terslenme ordinali değiştirmez. Bu yüzden $o(h)$ bütün $n$ için aynı kuledir ve $n$ ile yalnızca $h$'nin kodu büyür.
 
-*Yol.* Yanlışlar yolunu bir programla izleriz. $n = 0, 1, \dots, 6$ için yolda $16 n + 23$ ad vardır. Sonuncudan önceki bütün kurallar tekrardır, son kural da $\lfloor n / 2 \rfloor$ sayısıyla bir $\exists$ adımıdır. $n = 6$ için 119 addan sonra 3 tanığını elde ederiz. İş, tekrarların içinde gizlidir. Bunların sayısı $n$ ile büyür, çünkü tarağın $n$ numaralı dişi, tümevarım adımını $n$ kez kullanır.
+*Yol.* Yanlışlar yolunu bir programla izleriz. $n = 0, 1, \dots, 6$ için yolda $16 n + 23$ ad vardır. Sonuncudan önceki bütün kurallar yinelemedir, son kural da $\lfloor n / 2 \rfloor$ sayısıyla bir $\exists$ adımıdır. $n = 6$ için 119 addan sonra 3 tanığını elde ederiz. İş, yinelemelerin içinde gizlidir. Bunların sayısı $n$ ile büyür, çünkü tarağın $n$ numaralı dişi, tümevarım adımını $n$ kez kullanır.
 :::
 
 Program, fonksiyonun yarıya bölme olduğunu bilmez. Elinde yalnızca ad ve parçaların kuralları vardır. Aynı biçimde, bir $\forall x \, \exists y \, \theta$ cümlesinin $\mathsf{PA}$ içindeki her ispatı bir fonksiyon için bir programdır. Ordinal onun çalışma süresini sınırlar.
