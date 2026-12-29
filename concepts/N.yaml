@@ -16603,6 +16603,7 @@
   term:
     en: log-convex function
     vi: hàm lồi loga
+    tr: logaritmik dışbükey fonksiyon
   forms:
     en: [log-convex functions, log-convex]
     vi: []
@@ -16613,6 +16614,7 @@
   term:
     en: Bohr-Mollerup theorem
     vi: định lý Bohr-Mollerup
+    tr: Bohr-Mollerup teoremi
   home: N23/01-gamma-and-beta/02-gmfn-bohr-mollerup
   prerequisites: [log-convex-function, gamma-function]
   mathlib: Real.eq_Gamma_of_log_convex
@@ -16620,6 +16622,7 @@
   term:
     en: digamma function
     vi: hàm digamma
+    tr: digama fonksiyonu
   home: N23/01-gamma-and-beta/03-gmfn-digamma
   prerequisites: [gamma-function, euler-constant]
   mathlib: Complex.digamma
@@ -16627,6 +16630,7 @@
   term:
     en: polygamma function
     vi: hàm polygamma
+    tr: poligama fonksiyonu
   forms:
     en: [polygamma functions]
     vi: [các hàm polygamma]
@@ -16637,6 +16641,7 @@
   term:
     en: Gauss multiplication formula
     vi: công thức nhân Gauss
+    tr: Gauss çarpma formülü
   home: N23/01-gamma-and-beta/04-gmfn-multiplication
   prerequisites: [gamma-function, bohr-mollerup-theorem]
   mathlib: none
@@ -16644,6 +16649,7 @@
   term:
     en: Gauss's digamma theorem
     vi: định lý Gauss về hàm digamma
+    tr: Gauss digama teoremi
   home: N23/01-gamma-and-beta/05-gmfn-gauss-digamma
   prerequisites: [digamma-function]
   mathlib: none
@@ -16651,6 +16657,7 @@
   term:
     en: Dirichlet's simplex integral
     vi: tích phân Dirichlet trên đơn hình
+    tr: Dirichlet simpleks integrali
   home: N23/01-gamma-and-beta/06-gmfn-dirichlet
   prerequisites: [beta-function]
   mathlib: none
@@ -16658,6 +16665,7 @@
   term:
     en: Hankel contour
     vi: chu tuyến Hankel
+    tr: Hankel konturu
   forms:
     en: [Hankel contours]
     vi: [các chu tuyến Hankel]
@@ -16668,6 +16676,7 @@
   term:
     en: incomplete gamma function
     vi: hàm gamma không đầy đủ
+    tr: tam olmayan gama fonksiyonu
   forms:
     en: [incomplete gamma functions]
     vi: [các hàm gamma không đầy đủ]
@@ -16678,6 +16687,7 @@
   term:
     en: Pochhammer symbol
     vi: ký hiệu Pochhammer
+    tr: Pochhammer sembolü
   forms:
     en: [Pochhammer symbols]
     vi: []
@@ -16688,6 +16698,7 @@
   term:
     en: error function
     vi: hàm sai số
+    tr: hata fonksiyonu
   forms:
     en: [error functions]
     vi: [các hàm sai số]
@@ -16698,6 +16709,7 @@
   term:
     en: Bernoulli polynomial
     vi: đa thức Bernoulli
+    tr: Bernoulli polinomu
   forms:
     en: [Bernoulli polynomials]
     vi: [các đa thức Bernoulli]
@@ -16708,6 +16720,7 @@
   term:
     en: Euler-Maclaurin summation
     vi: phép lấy tổng Euler-Maclaurin
+    tr: Euler-Maclaurin toplama formülü
   forms:
     en: []
     vi: []
@@ -16718,6 +16731,7 @@
   term:
     en: Stirling series
     vi: chuỗi Stirling
+    tr: Stirling serisi
   forms:
     en: []
     vi: []
@@ -16728,6 +16742,7 @@
   term:
     en: "Binet's function"
     vi: hàm Binet
+    tr: Binet fonksiyonu
   forms:
     en: []
     vi: []
@@ -16738,6 +16753,7 @@
   term:
     en: Abel-Plana formula
     vi: công thức Abel-Plana
+    tr: Abel-Plana formülü
   forms:
     en: []
     vi: []
@@ -16748,6 +16764,7 @@
   term:
     en: summability method
     vi: phương pháp khả tổng
+    tr: toplanabilme yöntemi
   forms:
     en: [summability methods]
     vi: [các phương pháp khả tổng]
@@ -16758,6 +16775,7 @@
   term:
     en: regular summability method
     vi: phương pháp khả tổng chính quy
+    tr: düzenli toplanabilme yöntemi
   forms:
     en: [regular summability methods, regular method, regular matrix, regular matrices]
     vi: [các phương pháp khả tổng chính quy]
@@ -16768,6 +16786,7 @@
   term:
     en: Silverman-Toeplitz theorem
     vi: định lý Silverman-Toeplitz
+    tr: Silverman-Toeplitz teoremi
   forms:
     en: []
     vi: []
@@ -16778,6 +16797,7 @@
   term:
     en: Cesàro mean of order $k$
     vi: trung bình Cesàro cấp $k$
+    tr: $k$. mertebeden Cesàro ortalaması
   forms:
     en: [Cesàro means of order $k$, Cesàro mean of order k, Cesàro means of order k]
     vi: [các trung bình Cesàro cấp $k$]
@@ -16788,6 +16808,7 @@
   term:
     en: Borel sum
     vi: tổng Borel
+    tr: Borel toplamı
   forms:
     en: [Borel sums]
     vi: [các tổng Borel]
@@ -16798,6 +16819,7 @@
   term:
     en: Euler sum
     vi: tổng Euler
+    tr: Euler toplamı
   forms:
     en: [Euler sums]
     vi: [các tổng Euler]
@@ -16808,6 +16830,7 @@
   term:
     en: Lambert summability
     vi: tính khả tổng Lambert
+    tr: Lambert toplanabilmesi
   forms:
     en: []
     vi: []
@@ -16818,6 +16841,7 @@
   term:
     en: Nörlund mean
     vi: trung bình Nörlund
+    tr: Nörlund ortalaması
   forms:
     en: [Nörlund means]
     vi: [các trung bình Nörlund]
@@ -16828,6 +16852,7 @@
   term:
     en: smooth cutoff sum
     vi: tổng với hàm cắt trơn
+    tr: pürüzsüz kesmeli toplam
   forms:
     en: [smooth cutoff sums]
     vi: [các tổng với hàm cắt trơn]
@@ -17009,6 +17034,7 @@
   term:
     en: Tauberian theorem
     vi: định lý Tauber
+    tr: Tauber teoremi
   forms:
     en: [Tauberian theorems]
     vi: [các định lý Tauber]
@@ -17019,6 +17045,7 @@
   term:
     en: slowly decreasing function
     vi: hàm giảm chậm
+    tr: yavaş azalan fonksiyon
   forms:
     en: [slowly decreasing functions]
     vi: [các hàm giảm chậm]
@@ -17029,6 +17056,7 @@
   term:
     en: Hardy-Littlewood Tauberian theorem
     vi: định lý Tauber của Hardy-Littlewood
+    tr: Hardy-Littlewood Tauber teoremi
   forms:
     en: []
     vi: []
@@ -17039,6 +17067,7 @@
   term:
     en: "Wiener's division lemma"
     vi: bổ đề chia của Wiener
+    tr: Wiener bölme lemması
   forms:
     en: []
     vi: []
@@ -17049,6 +17078,7 @@
   term:
     en: "Wiener's Tauberian theorem"
     vi: định lý Tauber của Wiener
+    tr: Wiener Tauber teoremi
   forms:
     en: []
     vi: []
@@ -17059,6 +17089,7 @@
   term:
     en: "Pitt's theorem"
     vi: định lý Pitt
+    tr: Pitt teoremi
   forms:
     en: []
     vi: []
@@ -17069,6 +17100,7 @@
   term:
     en: Wiener-Ikehara theorem
     vi: định lý Wiener-Ikehara
+    tr: Wiener-Ikehara teoremi
   forms:
     en: []
     vi: []
@@ -17078,6 +17110,7 @@
   term:
     en: asymptotic scale
     vi: thang tiệm cận
+    tr: asimptotik ölçek
   forms:
     en: [asymptotic scales]
     vi: [các thang tiệm cận]
@@ -17088,6 +17121,7 @@
   term:
     en: asymptotic expansion
     vi: khai triển tiệm cận
+    tr: asimptotik açılım
   forms:
     en: [asymptotic expansions]
     vi: [các khai triển tiệm cận]
@@ -17098,6 +17132,7 @@
   term:
     en: Borel-Ritt theorem
     vi: định lý Borel-Ritt
+    tr: Borel-Ritt teoremi
   forms:
     en: []
     vi: []
@@ -17108,6 +17143,7 @@
   term:
     en: "Watson's lemma"
     vi: bổ đề Watson
+    tr: Watson lemması
   forms:
     en: []
     vi: []
@@ -17118,6 +17154,7 @@
   term:
     en: optimal truncation
     vi: ngắt tối ưu
+    tr: en uygun kesme
   forms:
     en: []
     vi: []
@@ -17128,6 +17165,7 @@
   term:
     en: Stokes phenomenon
     vi: hiện tượng Stokes
+    tr: Stokes olgusu
   forms:
     en: []
     vi: []
@@ -17855,6 +17893,7 @@
   term:
     en: "Laplace's method"
     vi: phương pháp Laplace
+    tr: Laplace yöntemi
   forms:
     en: [method of Laplace]
     vi: []
@@ -17865,6 +17904,7 @@
   term:
     en: stationary phase expansion
     vi: khai triển pha dừng
+    tr: durağan faz açılımı
   forms:
     en: []
     vi: []
@@ -17875,6 +17915,7 @@
   term:
     en: saddle point of a holomorphic function
     vi: điểm yên ngựa của hàm chỉnh hình
+    tr: holomorf fonksiyonun eyer noktası
   forms:
     en: [saddle points of a holomorphic function]
     vi: []
@@ -17885,6 +17926,7 @@
   term:
     en: path of steepest descent
     vi: đường dốc nhất
+    tr: en dik iniş yolu
   forms:
     en: [paths of steepest descent]
     vi: []
@@ -17895,6 +17937,7 @@
   term:
     en: method of steepest descent for integrals
     vi: phương pháp đường dốc nhất cho tích phân
+    tr: integraller için en dik iniş yöntemi
   forms:
     en: []
     vi: []
@@ -17905,6 +17948,7 @@
   term:
     en: uniform asymptotic expansion
     vi: khai triển tiệm cận đều
+    tr: düzgün asimptotik açılım
   forms:
     en: [uniform asymptotic expansions]
     vi: []
@@ -17916,6 +17960,7 @@
   term:
     en: hypergeometric function
     vi: hàm siêu bội
+    tr: hipergeometrik fonksiyon
   forms:
     en: [hypergeometric functions, hypergeometric series]
     vi: [các hàm siêu bội, chuỗi siêu bội]
@@ -17926,6 +17971,7 @@
   term:
     en: contiguous relation
     vi: hệ thức kề
+    tr: bitişik fonksiyonlar bağıntısı
   forms:
     en: [contiguous relations]
     vi: [các hệ thức kề]
@@ -17936,6 +17982,7 @@
   term:
     en: connection formula
     vi: công thức nối
+    tr: bağlantı formülü
   forms:
     en: [connection formulas]
     vi: [các công thức nối]
@@ -17946,6 +17993,7 @@
   term:
     en: quadratic transformation
     vi: phép biến đổi bậc hai
+    tr: karesel dönüşüm
   forms:
     en: [quadratic transformations]
     vi: [các phép biến đổi bậc hai]
@@ -17956,6 +18004,7 @@
   term:
     en: confluent hypergeometric function
     vi: hàm siêu bội hợp lưu
+    tr: konfluent hipergeometrik fonksiyon
   forms:
     en: [confluent hypergeometric functions]
     vi: [các hàm siêu bội hợp lưu]
@@ -17966,6 +18015,7 @@
   term:
     en: Mellin-Barnes integral
     vi: tích phân Mellin-Barnes
+    tr: Mellin-Barnes integrali
   forms:
     en: [Mellin-Barnes integrals]
     vi: [các tích phân Mellin-Barnes]
@@ -17976,6 +18026,7 @@
   term:
     en: generalized hypergeometric series
     vi: chuỗi siêu bội tổng quát
+    tr: genelleştirilmiş hipergeometrik seri
   forms:
     en: []
     vi: [các chuỗi siêu bội tổng quát]
@@ -17986,6 +18037,7 @@
   term:
     en: orthonormal polynomials of a measure
     vi: đa thức trực chuẩn của một độ đo
+    tr: ölçüye göre ortonormal polinomlar
   forms:
     en: [orthonormal polynomial of a measure]
     vi: []
@@ -17996,6 +18048,7 @@
   term:
     en: Christoffel-Darboux formula
     vi: công thức Christoffel-Darboux
+    tr: Christoffel-Darboux formülü
   forms:
     en: []
     vi: []
@@ -18006,6 +18059,7 @@
   term:
     en: Christoffel function
     vi: hàm Christoffel
+    tr: Christoffel fonksiyonu
   forms:
     en: [Christoffel functions]
     vi: []
@@ -18016,6 +18070,7 @@
   term:
     en: Jacobi matrix
     vi: ma trận Jacobi ba đường chéo
+    tr: üç köşegenli Jacobi matrisi
   forms:
     en: [Jacobi matrices]
     vi: []
@@ -18026,6 +18081,7 @@
   term:
     en: Gauss rule of a measure
     vi: quy tắc Gauss của một độ đo
+    tr: ölçü için Gauss kuadratür kuralı
   forms:
     en: [Gauss rules of a measure]
     vi: []
@@ -18036,6 +18092,7 @@
   term:
     en: "Favard's theorem"
     vi: định lý Favard
+    tr: Favard teoremi
   forms:
     en: [theorem of Favard]
     vi: []
@@ -18046,6 +18103,7 @@
   term:
     en: moment problem
     vi: bài toán mômen
+    tr: moment problemi
   forms:
     en: [problem of moments]
     vi: []
@@ -18056,6 +18114,7 @@
   term:
     en: Jacobi polynomial
     vi: đa thức Jacobi
+    tr: Jacobi polinomu
   forms:
     en: [Jacobi polynomials]
     vi: []
@@ -18066,6 +18125,7 @@
   term:
     en: Gegenbauer polynomial
     vi: đa thức Gegenbauer
+    tr: Gegenbauer polinomu
   forms:
     en: [Gegenbauer polynomials]
     vi: []
@@ -18076,6 +18136,7 @@
   term:
     en: Laguerre polynomial
     vi: đa thức Laguerre
+    tr: Laguerre polinomu
   forms:
     en: [Laguerre polynomials]
     vi: []
@@ -18086,6 +18147,7 @@
   term:
     en: Mehler-Heine formula
     vi: công thức Mehler-Heine
+    tr: Mehler-Heine formülü
   forms:
     en: []
     vi: []
@@ -18097,6 +18159,7 @@
   term:
     en: Hankel function
     vi: hàm Hankel
+    tr: Hankel fonksiyonu
   forms:
     en: [Hankel functions]
     vi: [các hàm Hankel]
@@ -18107,6 +18170,7 @@
   term:
     en: McMahon expansion
     vi: khai triển McMahon
+    tr: McMahon açılımı
   forms:
     en: [McMahon's expansion]
     vi: []
@@ -18117,6 +18181,7 @@
   term:
     en: modified Bessel function
     vi: hàm Bessel biến dạng
+    tr: modifiye Bessel fonksiyonu
   forms:
     en: [modified Bessel functions]
     vi: [các hàm Bessel biến dạng]
@@ -18127,6 +18192,7 @@
   term:
     en: Fourier-Bessel series
     vi: chuỗi Fourier-Bessel
+    tr: Fourier-Bessel serisi
   forms:
     en: []
     vi: [các chuỗi Fourier-Bessel]
@@ -18137,6 +18203,7 @@
   term:
     en: spherical Bessel function
     vi: hàm Bessel cầu
+    tr: küresel Bessel fonksiyonu
   forms:
     en: [spherical Bessel functions]
     vi: [các hàm Bessel cầu]
@@ -18148,6 +18215,7 @@
   term:
     en: abscissa of convergence of a Laplace transform
     vi: hoành độ hội tụ của biến đổi Laplace
+    tr: Laplace dönüşümünün yakınsaklık apsisi
   forms:
     en: [abscissa of convergence of the transform, abscissas of convergence of Laplace transforms]
     vi: []
@@ -18158,6 +18226,7 @@
   term:
     en: "Lerch's theorem"
     vi: định lý Lerch
+    tr: Lerch teoremi
   forms:
     en: [theorem of Lerch]
     vi: []
@@ -18168,6 +18237,7 @@
   term:
     en: Bromwich integral
     vi: tích phân Bromwich
+    tr: Bromwich integrali
   forms:
     en: [Bromwich integrals, integral of Bromwich]
     vi: []
@@ -18178,6 +18248,7 @@
   term:
     en: Post-Widder formula
     vi: công thức Post-Widder
+    tr: Post-Widder formülü
   forms:
     en: [formula of Post and Widder]
     vi: []
@@ -18188,6 +18259,7 @@
   term:
     en: completely monotone function
     vi: hàm đơn điệu hoàn toàn
+    tr: tümüyle monoton fonksiyon
   forms:
     en: [completely monotone functions, completely monotone]
     vi: []
@@ -18198,6 +18270,7 @@
   term:
     en: operational calculus
     vi: phép tính toán tử
+    tr: operatör hesabı
   forms:
     en: []
     vi: []
@@ -18208,6 +18281,7 @@
   term:
     en: fractional integral
     vi: tích phân phân thứ
+    tr: kesirli mertebeden integral
   forms:
     en: [fractional integrals]
     vi: []
@@ -18218,6 +18292,7 @@
   term:
     en: "Abel's integral equation"
     vi: phương trình tích phân Abel
+    tr: Abel integral denklemi
   forms:
     en: ["Abel's equation"]
     vi: []
@@ -18228,6 +18303,7 @@
   term:
     en: Titchmarsh convolution theorem
     vi: định lý tích chập Titchmarsh
+    tr: Titchmarsh evrişim teoremi
   forms:
     en: [theorem of Titchmarsh on convolutions]
     vi: []
@@ -18238,6 +18314,7 @@
   term:
     en: "Talbot's method"
     vi: phương pháp Talbot
+    tr: Talbot yöntemi
   forms:
     en: [method of Talbot]
     vi: []
@@ -18248,6 +18325,7 @@
   term:
     en: Mellin transform
     vi: biến đổi Mellin
+    tr: Mellin dönüşümü
   forms:
     en: [Mellin transforms, transform of Mellin]
     vi: [các biến đổi Mellin]
@@ -18258,6 +18336,7 @@
   term:
     en: fundamental strip
     vi: dải cơ bản
+    tr: temel şerit
   forms:
     en: [fundamental strips]
     vi: [các dải cơ bản]
@@ -18268,6 +18347,7 @@
   term:
     en: Mellin inversion theorem
     vi: định lý nghịch đảo Mellin
+    tr: Mellin ters dönüşüm teoremi
   forms:
     en: [inversion theorem of Mellin, inversion theorem for the Mellin transform]
     vi: []
@@ -18278,6 +18358,7 @@
   term:
     en: harmonic sum
     vi: tổng điều hòa
+    tr: harmonik toplam
   forms:
     en: [harmonic sums]
     vi: [các tổng điều hòa]
@@ -18288,6 +18369,7 @@
   term:
     en: "Ramanujan's master theorem"
     vi: định lý bậc thầy Ramanujan
+    tr: Ramanujan ana teoremi
   forms:
     en: [master theorem of Ramanujan]
     vi: []
@@ -18298,6 +18380,7 @@
   term:
     en: Hankel transform
     vi: biến đổi Hankel
+    tr: Hankel dönüşümü
   forms:
     en: [Hankel transforms, transform of Hankel]
     vi: [các biến đổi Hankel]
@@ -18309,6 +18392,7 @@
   term:
     en: Haar space
     vi: không gian Haar
+    tr: Haar uzayı
   forms:
     en: [Haar spaces]
     vi: [các không gian Haar]
@@ -18319,6 +18403,7 @@
   term:
     en: Kolmogorov criterion
     vi: tiêu chuẩn Kolmogorov
+    tr: Kolmogorov ölçütü
   forms:
     en: ["Kolmogorov's criterion", criterion of Kolmogorov]
     vi: []
@@ -18329,6 +18414,7 @@
   term:
     en: alternation theorem for Haar spaces
     vi: định lý luân phiên cho không gian Haar
+    tr: Haar uzayları için alternasyon teoremi
   forms:
     en: []
     vi: []
@@ -18339,6 +18425,7 @@
   term:
     en: strong uniqueness
     vi: tính duy nhất mạnh
+    tr: güçlü teklik
   forms:
     en: [theorem on strong uniqueness]
     vi: []
@@ -18349,6 +18436,7 @@
   term:
     en: exchange method
     vi: phương pháp thay điểm
+    tr: değişim yöntemi
   forms:
     en: [exchange methods]
     vi: []
@@ -18359,6 +18447,7 @@
   term:
     en: type of a rational function
     vi: kiểu của hàm hữu tỉ
+    tr: rasyonel fonksiyonun tipi
   forms:
     en: []
     vi: []
@@ -18369,6 +18458,7 @@
   term:
     en: "Newman's theorem on rational approximation"
     vi: định lý Newman về xấp xỉ hữu tỉ
+    tr: rasyonel yaklaşım üzerine Newman teoremi
   forms:
     en: []
     vi: []
@@ -18379,6 +18469,7 @@
   term:
     en: second modulus of continuity
     vi: môđun liên tục bậc hai
+    tr: ikinci süreklilik modülü
   forms:
     en: [second moduli of continuity, second modulus]
     vi: []
@@ -18389,6 +18480,7 @@
   term:
     en: Zygmund class
     vi: lớp Zygmund
+    tr: Zygmund sınıfı
   forms:
     en: []
     vi: []
@@ -18399,6 +18491,7 @@
   term:
     en: Favard's inequality
     vi: bất đẳng thức Favard
+    tr: Favard eşitsizliği
   forms:
     en: []
     vi: []
@@ -18409,6 +18502,7 @@
   term:
     en: Jackson's theorem
     vi: định lý Jackson
+    tr: Jackson teoremi
   forms:
     en: []
     vi: []
@@ -18419,6 +18513,7 @@
   term:
     en: interpolation formula of M. Riesz
     vi: công thức nội suy M. Riesz
+    tr: M. Riesz interpolasyon formülü
   forms:
     en: [formula of M. Riesz]
     vi: []
@@ -18429,6 +18524,7 @@
   term:
     en: Bernstein's inequality for trigonometric polynomials
     vi: bất đẳng thức Bernstein cho đa thức lượng giác
+    tr: trigonometrik polinomlar için Bernstein eşitsizliği
   forms:
     en: []
     vi: []
@@ -18439,6 +18535,7 @@
   term:
     en: Markov brothers' inequality
     vi: bất đẳng thức anh em Markov
+    tr: Markov kardeşler eşitsizliği
   forms:
     en: []
     vi: []
@@ -18449,6 +18546,7 @@
   term:
     en: inverse theorem of approximation
     vi: định lý ngược của lý thuyết xấp xỉ
+    tr: ters yaklaşım teoremi
   forms:
     en: [inverse theorems of approximation]
     vi: []
@@ -18459,6 +18557,7 @@
   term:
     en: saturation class
     vi: lớp bão hòa
+    tr: doygunluk sınıfı
   forms:
     en: [saturation classes]
     vi: []
@@ -18469,6 +18568,7 @@
   term:
     en: lethargy theorem
     vi: định lý về sự hội tụ chậm tùy ý
+    tr: uyuşukluk teoremi
   forms:
     en: []
     vi: []
@@ -18479,6 +18579,7 @@
   term:
     en: Bernstein constant
     vi: hằng số Bernstein
+    tr: Bernstein sabiti
   forms:
     en: ["Bernstein's constant"]
     vi: []

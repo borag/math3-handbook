@@ -8662,6 +8662,7 @@
   term:
     en: Hilbert's program
     vi: chương trình Hilbert
+    tr: Hilbert programı
   forms:
     en: []
   home: F13/01-hilberts-program/02-hilp-program
@@ -8670,6 +8671,7 @@
   term:
     en: finitary proof
     vi: chứng minh hữu hạn luận
+    tr: sonlucu ispat
   forms:
     en: [finitary proofs]
   home: F13/01-hilberts-program/02-hilp-program
@@ -8678,6 +8680,7 @@
   term:
     en: primitive recursive arithmetic
     vi: số học đệ quy nguyên thủy
+    tr: ilkel özyinelemeli aritmetik
   forms:
     en: []
   home: F13/01-hilberts-program/03-hilp-pra
@@ -8686,6 +8689,7 @@
   term:
     en: conservative extension
     vi: mở rộng bảo toàn
+    tr: korunumlu genişleme
   forms:
     en: [conservative extensions]
   home: F13/01-hilberts-program/06-hilp-relative
@@ -8694,6 +8698,7 @@
   term:
     en: speed-up of proofs
     vi: sự rút ngắn chứng minh
+    tr: ispatların kısalması
   forms:
     en: []
   home: F13/01-hilberts-program/07-hilp-speedup
@@ -8928,6 +8933,7 @@
   term:
     en: one-sided sequent calculus
     vi: phép tính dãy suy diễn một phía
+    tr: tek yanlı sekuent hesabı
   forms:
     en: [one-sided calculus, one-sided sequents]
     vi: [phép tính một phía, dãy suy diễn một phía]
@@ -8937,6 +8943,7 @@
   term:
     en: negation normal form
     vi: dạng chuẩn phủ định
+    tr: değilleme normal biçimi
   forms:
     en: [negation normal forms]
     vi: [các dạng chuẩn phủ định]
@@ -8946,6 +8953,7 @@
   term:
     en: cut rank
     vi: hạng cắt
+    tr: kesme rankı
   forms:
     en: [cut ranks]
     vi: [các hạng cắt]
@@ -8955,6 +8963,7 @@
   term:
     en: Herbrand's theorem
     vi: định lý Herbrand
+    tr: Herbrand teoremi
   forms:
     en: [theorem of Herbrand, Herbrand disjunction, Herbrand disjunctions]
     vi: [phép tuyển Herbrand]
@@ -8964,6 +8973,7 @@
   term:
     en: Herbrand normal form
     vi: dạng chuẩn Herbrand
+    tr: Herbrand normal biçimi
   forms:
     en: [Herbrand normal forms]
     vi: [các dạng chuẩn Herbrand]
@@ -8973,6 +8983,7 @@
   term:
     en: Skolemization
     vi: phép Skolem hóa
+    tr: Skolemleştirme
   forms:
     en: [Skolem function symbol, Skolem function symbols, Skolem axiom, Skolem axioms]
     vi: [ký hiệu hàm Skolem, tiên đề Skolem]
@@ -8982,6 +8993,7 @@
   term:
     en: midsequent theorem
     vi: định lý dãy suy diễn giữa
+    tr: orta sekuent teoremi
   forms:
     en: [midsequent, midsequents]
     vi: [dãy suy diễn giữa]
@@ -8991,6 +9003,7 @@
   term:
     en: ordinal notation
     vi: hệ ký hiệu số thứ tự
+    tr: ordinal gösterimi
   forms:
     en: [ordinal notations]
   home: F13/03-ordinal-notations/02-onot-codes
@@ -8999,6 +9012,7 @@
   term:
     en: natural sum
     vi: tổng tự nhiên
+    tr: doğal toplam
   forms:
     en: [natural sums]
   home: F13/03-ordinal-notations/03-onot-natural-sum
@@ -9007,6 +9021,7 @@
   term:
     en: norm of an ordinal notation
     vi: chuẩn của một ký hiệu số thứ tự
+    tr: ordinal gösteriminin normu
   forms:
     en: [norms of ordinal notations]
   home: F13/03-ordinal-notations/04-onot-norm
@@ -9015,6 +9030,7 @@
   term:
     en: fundamental sequence
     vi: dãy cơ bản
+    tr: temel dizi
   forms:
     en: [fundamental sequences]
   home: F13/03-ordinal-notations/05-onot-fundamental
@@ -9023,6 +9039,7 @@
   term:
     en: schema of transfinite induction
     vi: lược đồ quy nạp siêu hạn
+    tr: sonlu ötesi tümevarım şeması
   forms:
     en: [transfinite induction schema]
   home: F13/03-ordinal-notations/06-onot-arithmetic
@@ -9031,6 +9048,7 @@
   term:
     en: multiset order
     vi: thứ tự trên các đa tập
+    tr: çoklu küme sıralaması
   forms:
     en: [multiset orders]
   home: F13/03-ordinal-notations/08-onot-multisets
@@ -9039,6 +9057,7 @@
   term:
     en: ω-rule
     vi: quy tắc ω
+    tr: ω-kuralı
   forms:
     en: [ω-rules]
   home: F13/04-gentzen/03-gent-omega-rule
@@ -9047,6 +9066,7 @@
   term:
     en: infinitary derivation
     vi: phép suy dẫn vô hạn
+    tr: sonsuz dallı türetim
   forms:
     en: [infinitary derivations]
   home: F13/04-gentzen/03-gent-omega-rule
@@ -9055,6 +9075,7 @@
   term:
     en: boundedness theorem
     vi: định lý về tính bị chặn
+    tr: sınırlılık teoremi
   forms:
     en: [boundedness theorems]
   home: F13/04-gentzen/06-gent-boundedness
@@ -9063,6 +9084,7 @@
   term:
     en: proof-theoretic ordinal
     vi: số thứ tự chứng minh
+    tr: ispat teorisi ordinali
   forms:
     en: [proof-theoretic ordinals]
   home: F13/04-gentzen/06-gent-boundedness
@@ -9071,6 +9093,7 @@
   term:
     en: Gentzen jump
     vi: bước nhảy Gentzen
+    tr: Gentzen sıçraması
   forms:
     en: [Gentzen jumps]
   home: F13/04-gentzen/07-gent-jump
@@ -9079,6 +9102,7 @@
   term:
     en: provably total function
     vi: hàm toàn phần chứng minh được
+    tr: ispatlanabilir biçimde tam fonksiyon
   forms:
     en: [provably total functions]
   home: F13/05-provably-total/02-ptot-definition
@@ -9087,6 +9111,7 @@
   term:
     en: fast-growing hierarchy
     vi: hệ thống phân cấp tăng nhanh
+    tr: hızlı büyüyen hiyerarşi
   forms:
     en: [fast-growing hierarchies]
   home: F13/05-provably-total/03-ptot-fast
@@ -9095,6 +9120,7 @@
   term:
     en: Hardy hierarchy
     vi: hệ thống phân cấp Hardy
+    tr: Hardy hiyerarşisi
   forms:
     en: [Hardy hierarchies]
   home: F13/05-provably-total/04-ptot-hardy
@@ -9103,6 +9129,7 @@
   term:
     en: controlled descending sequence
     vi: dãy giảm có kiểm soát
+    tr: denetimli azalan dizi
   forms:
     en: [controlled descending sequences]
   home: F13/05-provably-total/06-ptot-controlled
@@ -9111,6 +9138,7 @@
   term:
     en: reflection principle for a theory
     vi: nguyên lý phản xạ của một lý thuyết
+    tr: teori için yansıma ilkesi
   forms:
     en: [reflection principles for a theory]
   home: F13/05-provably-total/08-ptot-reflection
@@ -9119,6 +9147,7 @@
   term:
     en: independence result
     vi: kết quả độc lập
+    tr: bağımsızlık sonucu
   forms:
     en: [independence results]
   home: F13/06-indp-unprovable/03-indp-goodstein
@@ -9127,12 +9156,14 @@
   term:
     en: hydra game
     vi: trò chơi hydra
+    tr: hidra oyunu
   home: F13/06-indp-unprovable/04-indp-hydra
   prerequisites: [rooted-tree, natural-sum]
 - id: relatively-large-set
   term:
     en: relatively large set
     vi: tập lớn tương đối
+    tr: görece büyük küme
   forms:
     en: [relatively large sets]
   home: F13/06-indp-unprovable/06-indp-ramsey
@@ -9141,18 +9172,21 @@
   term:
     en: Paris-Harrington principle
     vi: nguyên lý Paris-Harrington
+    tr: Paris-Harrington ilkesi
   home: F13/06-indp-unprovable/06-indp-ramsey
   prerequisites: [relatively-large-set, konig-lemma]
 - id: heyting-arithmetic
   term:
     en: Heyting arithmetic
     vi: số học Heyting
+    tr: Heyting aritmetiği
   home: F13/07-dialectica/02-dial-heyting
   prerequisites: [peano-arithmetic, intuitionistic-logic, negative-translation]
 - id: realizability
   term:
     en: realizability
     vi: tính hiện thực hóa được
+    tr: gerçeklenebilirlik
   forms:
     en: [realizes]
   home: F13/07-dialectica/03-dial-realizability
@@ -9161,108 +9195,126 @@
   term:
     en: Friedman translation
     vi: phép dịch Friedman
+    tr: Friedman çevirisi
   home: F13/07-dialectica/04-dial-friedman
   prerequisites: [heyting-arithmetic]
 - id: markov-principle
   term:
     en: "Markov's principle"
     vi: nguyên lý Markov
+    tr: Markov ilkesi
   home: F13/07-dialectica/04-dial-friedman
   prerequisites: [heyting-arithmetic]
 - id: modified-realizability
   term:
     en: modified realizability
     vi: tính hiện thực hóa được cải biên
+    tr: değiştirilmiş gerçeklenebilirlik
   home: F13/07-dialectica/05-dial-modified
   prerequisites: [realizability, system-t]
 - id: dialectica-interpretation
   term:
     en: Dialectica interpretation
     vi: phép diễn giải Dialectica
+    tr: Dialectica yorumu
   home: F13/07-dialectica/06-dial-interpretation
   prerequisites: [modified-realizability, system-t]
 - id: no-counterexample-interpretation
   term:
     en: no-counterexample interpretation
     vi: phép diễn giải không phản ví dụ
+    tr: karşı örneksizlik yorumu
   home: F13/07-dialectica/09-dial-computing
   prerequisites: [dialectica-interpretation, negative-translation]
 - id: sigma-n-induction
   term:
     en: Σₙ induction
     vi: quy nạp Σₙ
+    tr: Σₙ tümevarımı
   home: F13/08-fragments/02-frag-principles
   prerequisites: [peano-arithmetic, arithmetical-hierarchy]
 - id: least-number-principle-schema
   term:
     en: least number principle for a class
     vi: nguyên lý số nhỏ nhất
+    tr: sınıf için en küçük sayı ilkesi
   home: F13/08-fragments/02-frag-principles
   prerequisites: [sigma-n-induction]
 - id: collection-schema
   term:
     en: collection schema
     vi: lược đồ thu thập
+    tr: koleksiyon şeması
   home: F13/08-fragments/02-frag-principles
   prerequisites: [sigma-n-induction]
 - id: free-cut
   term:
     en: free cut
     vi: phép cắt tự do
+    tr: serbest kesme
   home: F13/08-fragments/04-frag-free-cut
   prerequisites: [cut-elimination, sigma-n-induction]
 - id: witnessing-method
   term:
     en: witnessing method
     vi: phương pháp nhân chứng
+    tr: tanık yöntemi
   home: F13/08-fragments/05-frag-parsons
   prerequisites: [free-cut, primitive-recursive-function]
 - id: bounded-arithmetic
   term:
     en: bounded arithmetic
     vi: số học bị chặn
+    tr: sınırlı aritmetik
   home: F13/09-bounded-arithmetic/01-barm-opening
   prerequisites: [peano-arithmetic, delta-zero-formula]
 - id: parikh-theorem
   term:
     en: "Parikh's theorem"
     vi: định lý Parikh
+    tr: Parikh teoremi
   home: F13/09-bounded-arithmetic/02-barm-parikh
   prerequisites: [bounded-arithmetic, compactness-theorem]
 - id: smash-function
   term:
     en: smash function
     vi: hàm thăng
+    tr: smash fonksiyonu
   home: F13/09-bounded-arithmetic/03-barm-smash
   prerequisites: [bounded-arithmetic]
 - id: bounded-recursion-on-notation
   term:
     en: bounded recursion on notation
     vi: đệ quy bị chặn theo ký hiệu
+    tr: gösterim üzerinde sınırlı özyineleme
   home: F13/09-bounded-arithmetic/04-barm-cobham
   prerequisites: [smash-function, polynomial-time, primitive-recursive-function]
 - id: polynomial-induction
   term:
     en: polynomial induction
     vi: quy nạp đa thức
+    tr: polinom tümevarımı
   home: F13/09-bounded-arithmetic/06-barm-theories
   prerequisites: [bounded-arithmetic, bounded-recursion-on-notation]
 - id: second-order-arithmetic
   term:
     en: second-order arithmetic
     vi: số học bậc hai
+    tr: ikinci mertebeden aritmetik
   home: F13/10-second-order-arithmetic/02-soar-language
   prerequisites: [peano-arithmetic, arithmetical-hierarchy]
 - id: recursive-comprehension
   term:
     en: recursive comprehension
     vi: tiên đề nội hàm đệ quy
+    tr: özyinelemeli kavrama
   home: F13/10-second-order-arithmetic/02-soar-language
   prerequisites: [second-order-arithmetic, sigma-n-induction]
 - id: omega-model
   term:
     en: ω-model
     vi: ω-mô hình
+    tr: ω-modeli
   forms:
     en: [ω-models]
   home: F13/10-second-order-arithmetic/03-soar-omega-models
@@ -9271,6 +9323,7 @@
   term:
     en: Turing ideal
     vi: iđêan Turing
+    tr: Turing ideali
   forms:
     en: [Turing ideals]
   home: F13/10-second-order-arithmetic/03-soar-omega-models
@@ -9279,24 +9332,28 @@
   term:
     en: arithmetical comprehension
     vi: tiên đề nội hàm số học
+    tr: aritmetiksel kavrama
   home: F13/10-second-order-arithmetic/04-soar-aca
   prerequisites: [recursive-comprehension, turing-jump]
 - id: reverse-mathematics
   term:
     en: reverse mathematics
     vi: toán học đảo ngược
+    tr: tersine matematik
   home: F13/10-second-order-arithmetic/04-soar-aca
   prerequisites: [recursive-comprehension, arithmetical-comprehension]
 - id: weak-konig-lemma
   term:
     en: "weak König's lemma"
     vi: bổ đề König yếu
+    tr: zayıf König lemması
   home: F13/10-second-order-arithmetic/05-soar-wkl
   prerequisites: [konig-lemma, recursive-comprehension]
 - id: low-set
   term:
     en: low set
     vi: tập bậc thấp
+    tr: düşük küme
   forms:
     en: [low sets]
   home: F13/10-second-order-arithmetic/06-soar-low-basis
@@ -9305,12 +9362,14 @@
   term:
     en: low basis theorem
     vi: định lý cơ sở bậc thấp
+    tr: düşük kümeler taban teoremi
   home: F13/10-second-order-arithmetic/06-soar-low-basis
   prerequisites: [low-set, string-tree]
 - id: veblen-function
   term:
     en: Veblen function
     vi: hàm Veblen
+    tr: Veblen fonksiyonu
   forms:
     en: [Veblen functions]
   home: F13/11-predicativity/02-pdic-veblen
@@ -9320,6 +9379,7 @@
   term:
     en: Γ₀
     vi: Γ₀
+    tr: Γ₀
   home: F13/11-predicativity/02-pdic-veblen
   prerequisites: [veblen-function]
   mathlib: Ordinal.gamma
@@ -9327,6 +9387,7 @@
   term:
     en: well-ordering principle for an ordinal function
     vi: nguyên lý thứ tự tốt cho một hàm số thứ tự
+    tr: ordinal fonksiyonu için iyi sıralılığı koruma ilkesi
   forms:
     en: [well-ordering principle for the ordinal function]
   home: F13/11-predicativity/04-pdic-girard-hirst
@@ -9335,12 +9396,14 @@
   term:
     en: ramified analysis
     vi: giải tích phân tầng
+    tr: dallandırılmış analiz
   home: F13/11-predicativity/05-pdic-ramified
   prerequisites: [infinitary-derivation, second-order-arithmetic]
 - id: predicativity
   term:
     en: predicativity
     vi: tính vị từ
+    tr: yüklemsellik
   forms:
     en: [predicative]
   home: F13/11-predicativity/05-pdic-ramified
@@ -9349,6 +9412,7 @@
   term:
     en: well-quasi-order
     vi: tựa thứ tự tốt
+    tr: iyi ön sıralama
   forms:
     en: [well-quasi-orders]
   home: F13/11-predicativity/08-pdic-kruskal
@@ -9358,6 +9422,7 @@
   term:
     en: "Higman's lemma"
     vi: bổ đề Higman
+    tr: Higman lemması
   forms:
     en: [lemma of Higman]
   home: F13/11-predicativity/08-pdic-kruskal
@@ -9367,6 +9432,7 @@
   term:
     en: "Kruskal's tree theorem"
     vi: định lý cây Kruskal
+    tr: Kruskal ağaç teoremi
   forms:
     en: [theorem of Kruskal]
   home: F13/11-predicativity/08-pdic-kruskal
@@ -9375,6 +9441,7 @@
   term:
     en: inductive definition
     vi: định nghĩa quy nạp
+    tr: tümevarımsal tanım
   forms:
     en: [inductive definitions]
   home: F13/12-beyond-predicativity/02-impd-inductive
@@ -9384,12 +9451,14 @@
   term:
     en: theory of one inductive definition
     vi: lý thuyết một định nghĩa quy nạp
+    tr: tek tümevarımsal tanım teorisi
   home: F13/12-beyond-predicativity/02-impd-inductive
   prerequisites: [inductive-definition, peano-arithmetic]
 - id: accessible-part
   term:
     en: accessible part
     vi: phần đạt tới được
+    tr: erişilebilir kısım
   forms:
     en: [accessible parts]
   home: F13/12-beyond-predicativity/02-impd-inductive
@@ -9398,6 +9467,7 @@
   term:
     en: ordinal collapsing function
     vi: hàm thu gọn số thứ tự
+    tr: ordinal çökertme fonksiyonu
   forms:
     en: [ordinal collapsing functions, collapsing function, collapsing functions]
     vi: [hàm thu gọn]
@@ -9407,12 +9477,14 @@
   term:
     en: Bachmann-Howard ordinal
     vi: số thứ tự Bachmann-Howard
+    tr: Bachmann-Howard ordinali
   home: F13/12-beyond-predicativity/03-impd-collapsing
   prerequisites: [collapsing-function]
 - id: pi11-comprehension
   term:
     en: Π¹₁ comprehension
     vi: tiên đề nội hàm Π¹₁
+    tr: Π¹₁ kavraması
   home: F13/12-beyond-predicativity/07-impd-pi11
   prerequisites: [second-order-arithmetic, inductive-definition]
 - id: orderable-group
