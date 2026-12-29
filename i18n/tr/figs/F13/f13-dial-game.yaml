@@ -1,0 +1,8 @@
+# The labels of figs/F13/f13-dial-game.py in Turkish.
+'opponent': 'rakip'
+'you': 'siz'
+'I claim $A$. My witness is $u$.': '$A$''yı öne sürüyorum. Tanığım $u$.'
+'Then $B$ holds, with the witness $V u$.': 'O zaman $B$, $V u$ tanığıyla sağlanır.'
+'I attack $V u$ with the challenge $y$.': '$V u$''ya $y$ itirazıyla saldırıyorum.'
+'Then I attack your $u$ with $X u y$.': 'O zaman $u$''nuza $X u y$ ile saldırıyorum.'
+'You win if $u$ fails at $X u y$ or $V u$ holds at $y$.': '$u$, $X u y$''de bozulursa ya da $V u$, $y$''de sağlanırsa kazanırsınız.'

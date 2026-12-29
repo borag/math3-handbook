@@ -1,0 +1,7 @@
+# The labels of figs/F13/f13-frag-map.py in Turkish.
+'$\text{bounded by } F_\alpha, \ \alpha < \varepsilon_0$': '$\text{sınırı } F_\alpha, \ \alpha < \varepsilon_0$'
+'$\text{bounded by } F_\alpha, \ \alpha < \omega^{\omega^\omega}$': '$\text{sınırı } F_\alpha, \ \alpha < \omega^{\omega^\omega}$'
+'$\text{bounded by } F_\alpha, \ \alpha < \omega^\omega$': '$\text{sınırı } F_\alpha, \ \alpha < \omega^\omega$'
+'$\text{the primitive recursive ones}$': '$\text{ilkel özyinelemeli olanlar}$'
+'$\text{bounded by polynomials, } 2^x \text{ is not one}$': '$\text{polinomlarla sınırlı, } 2^x \text{ değil}$'
+'proves consistent': '\shortstack[l]{tutarlılığını\\ispatlar}'

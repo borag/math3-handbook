@@ -1,0 +1,12 @@
+# The labels of figs/F13/f13-dial-friedman.py in Turkish.
+'before': 'önce'
+'after': 'sonra'
+'Suppose: no $d$ satisfies $P$.': 'Varsayım: hiçbir $d$, $P$''yi sağlamaz.'
+'No $d$ with $2 \leq d \leq k$ divides $n$,': '$2 \leq d \leq k$ olan hiçbir $d$, $n$''yi bölmez,'
+'by induction on $k$.': '$k$ üzerinde tümevarımla.'
+'But $n$ divides $n$:': 'Ama $n$, $n$''yi böler:'
+'Theorem: if $P(d)$, then $C$.': 'Teorem: $P(d)$ ise $C$.'
+'Each $d$ with $2 \leq d \leq k$ that divides $n$': '$2 \leq d \leq k$ olan ve $n$''yi bölen her $d$,'
+'gives $C$, by induction on $k$.': '$k$ üzerinde tümevarımla $C$''yi verir.'
+'And $n$ divides $n$:': 'Ve $n$, $n$''yi böler:'
+'The program for 60:': '60 için program:'

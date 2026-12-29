@@ -1,0 +1,13 @@
+# The labels of figs/F13/f13-frag-opening.py in Turkish.
+'theorem': 'teorem'
+'induction formula': 'tümevarım formülü'
+'quantifiers': 'niceleyiciler'
+'addition commutes': 'toplama değişmelidir'
+'division with remainder': 'kalanlı bölme'
+'powers of two exist': '2''nin kuvvetleri vardır'
+'the function of': 'Ackermann fonksiyonunun'
+'Ackermann has values': 'değerleri vardır'
+'none': 'yok'
+'two, with bounds': 'iki, sınırlı'
+'one, without a bound': 'bir, sınırsız'
+'two, without a bound': 'iki, sınırsız'

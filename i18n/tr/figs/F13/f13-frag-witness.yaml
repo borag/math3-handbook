@@ -1,0 +1,5 @@
+# The labels of figs/F13/f13-frag-witness.py in Turkish.
+'line 6': 'satır 6'
+'$\text{line 4: } \ \forall v \, \neg P(0, v), \ \exists w \, P(x, w)$': '$\text{satır 4: } \ \forall v \, \neg P(0, v), \ \exists w \, P(x, w)$'
+'line 3, the step': 'satır 3, adım'
+'$x \text{ times}$': '$x \text{ kez}$'
