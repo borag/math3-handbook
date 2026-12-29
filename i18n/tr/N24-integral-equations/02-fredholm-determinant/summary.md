@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - $N$ terimli dejenere bir çekirdeği olan bir integral denklemi, $N$ bilinmeyenli doğrusal bir sistemdir ve karakteristik değerleri $\det(I - \lambda A)$'nın sıfırlarıdır (@prop:fdet-degenerate).
-- Zayıf tekilliği olan bir çekirdek, $C(X)$ üzerinde ve $L^2(X)$ üzerinde kompakt bir operatör verir (@thm:fdet-weak-compact). Sürekli verili, $L^2(X)$'teki bir çözüm süreklidir (@lem:fdet-regularity).
+- Zayıf tekilliği olan bir çekirdek, $C(X)$ üzerinde ve $L^2(X)$ üzerinde kompakt bir operatör verir (@thm:fdet-weak-compact). Verisi sürekli olan, $L^2(X)$'teki bir çözüm süreklidir (@lem:fdet-regularity).
 - Ancak ve ancak $v = K^{\mathsf T} v$'nin her $v$ çözümü için $\int_X g v = 0$ ise $u - Ku = g$'nin bir çözümü vardır. $u = Ku$'nun ve $v = K^{\mathsf T} v$'nin çözüm uzaylarının boyutu aynıdır ve sonludur (@thm:fdet-alternative). Devrik çekirdekte karmaşık eşlenik yoktur (@pit:fdet-transpose-adjoint).
 - $|a_{ij}| \le M$ olan karmaşık bir matris için $|\det A| \le M^n n^{n/2}$'dir (@thm:fdet-hadamard-inequality). Demek ki $D(\lambda)$ serisi her $\lambda$ için yakınsar ve $D(\lambda)$, $I - \lambda K_n$ matrislerinin determinantlarının limitidir (@thm:fdet-limit).
 - $D$'nin mertebesi en çok 2'dir; $k$, bir değişkende $\alpha$ üslü bir Hölder koşulunu sağlarsa en çok $\frac{2}{1 + 2\alpha}$'dır (@prop:fdet-order).

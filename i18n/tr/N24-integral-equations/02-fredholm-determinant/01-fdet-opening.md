@@ -18,7 +18,7 @@ Matrisi $I - K_n$'dir; burada $K_n$'nin elemanları $\frac1n k(x_i, x_j)$'dir. $
 | $\det(I - K_n)$ | 1 | .875 | .84955 | .84347 | .84197 |
 
 ::: figure fig:fdet-matrices {fig=n24-fdet-matrices width=0.86}
-$n = 4$ (solda) ve $n = 16$ (sağda) için $K_n$ matrisleri. Daha koyu bir kare, $nK_n$'nin 0'dan (beyaz) $\frac14$'e kadar daha büyük bir elemanıdır.
+$n = 4$ (solda) ve $n = 16$ (sağda) için $K_n$ matrisleri. Kare ne kadar koyuysa $nK_n$'nin karşılık gelen elemanı o kadar büyüktür; değerler 0'dan (beyaz) $\frac14$'e kadardır.
 :::
 
 Matrisler büyür ve determinantların bir limiti var gibi görünür. Bir çarpım formülü onu bulur.

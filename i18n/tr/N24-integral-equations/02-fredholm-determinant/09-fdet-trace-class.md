@@ -21,7 +21,7 @@ $\langle e_n, ABe_n \rangle = \langle A^*e_n, Be_n \rangle$'dir. Cauchy-Schwarz 
 
 $(f_m)$, $H_2$'nin bir ortonormal tabanı olsun. Parseval özdeşliği gereğince
 $$ \langle A^*e_n, Be_n \rangle = \sum_m \langle A^*e_n, f_m \rangle \langle f_m, Be_n \rangle = \sum_m \langle B^*f_m, e_n \rangle \langle e_n, Af_m \rangle . $$
-$n$ ve $m$ üzerinden çift katlı seri mutlak yakınsar, çünkü $\sum_{n,m} |\langle e_n, Af_m \rangle|^2 = \lVert A \rVert_{\mathrm{HS}}^2$'dir ve aynısı $B$ için de geçerlidir. Demek ki önce $n$ üzerinden toplayabiliriz. Bu, $\sum_m \langle B^*f_m, Af_m \rangle = \sum_m \langle f_m, BAf_m \rangle$ verir ve buradan
+$n$ ve $m$ üzerinden çift seri mutlak yakınsar, çünkü $\sum_{n,m} |\langle e_n, Af_m \rangle|^2 = \lVert A \rVert_{\mathrm{HS}}^2$'dir ve aynısı $B$ için de geçerlidir. Demek ki önce $n$ üzerinden toplayabiliriz. Bu, $\sum_m \langle B^*f_m, Af_m \rangle = \sum_m \langle f_m, BAf_m \rangle$ verir ve buradan
 $$ \sum_n \langle e_n, ABe_n \rangle = \sum_m \langle f_m, BAf_m \rangle . $$
 Sağ taraf $(e_n)$'yi içermez, dolayısıyla sol taraf her taban için aynıdır. Bu, $\operatorname{tr} AB = \operatorname{tr} BA$'dır.
 :::
@@ -41,7 +41,7 @@ sayısı **birim operatör ile iz sınıfı bir operatörün toplamının determ
 $T$'nin rankı sonluysa bu, $\det_2$'nin tanımı gereğince, bildiğimiz determinanttır. Sağdaki iki çarpan yalnızca $T$'ye bağlıdır. Demek ki değer, $T$'yi yazdığımız $AB$ çarpımına bağlı değildir.
 
 ::: theorem thm:fdet-trace-class-determinant (Determinant için kurallar) {lean="none: the library has no determinants of operators on spaces of infinite dimension"}
-$S$ ve $T = AB$ iki Hilbert-Schmidt operatörünün çarpımları olsun.
+$S$ ve $T = AB$'nin her biri iki Hilbert-Schmidt operatörünün çarpımı olsun.
 
 1. Hilbert-Schmidt normunda $A_n \to A$ ve $B_n \to B$ ise $\det(I + A_nB_n) \to \det(I + AB)$'dir. Özel olarak $\Pi_n$, bir ortonormal tabanın ilk $n$ vektörü olan $e_1, \dots, e_n$'nin gerdiği uzay üzerine ortogonal izdüşümse
 $$ \det \big( \delta_{ij} + \langle e_i, T e_j \rangle \big)_{i, j \le n} = \det(I + \Pi_n T \Pi_n) \to \det(I + T) . $$

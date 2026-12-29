@@ -28,7 +28,7 @@ $r = 0.5$, $1$ ve $2$ için $|z| = r$ çemberleri üzerinde, $z = re^{i\theta}$'
 
 ## Sonlu ranklı operatörler
 
-$H$ ayrılabilir bir karmaşık Hilbert uzayı olsun. Bir Hilbert-Schmidt operatörünün (@def:cst-hilbert-schmidt) normu $\lVert A \rVert_{\mathrm{HS}}$'dir ve $\lVert A \rVert \le \lVert A \rVert_{\mathrm{HS}}$'dir. $A$'nın rankı sonlu olsun ve $V$, $A$'nın görüntü kümesini içeren sonlu boyutlu bir alt uzay olsun. $\det(I - A)$ ve $\operatorname{tr} A$'yı, $V$'ye kısıtlanmaların determinantı ve izi olarak tanımlarız. Daha büyük bir $V$ aynı sayıları verir: küçük uzayın bir tabanıyla başlayan bir tabanda $A$'nın yeni satırları 0'dır. Sonlu sayıda operatör için hepsine ortak bir $V$ alabiliriz. O zaman matrisler için kurallar geçerlidir. Şöyle koyun:
+$H$ ayrılabilir bir karmaşık Hilbert uzayı olsun. Bir Hilbert-Schmidt operatörünün (@def:cst-hilbert-schmidt) normu $\lVert A \rVert_{\mathrm{HS}}$'dir ve $\lVert A \rVert \le \lVert A \rVert_{\mathrm{HS}}$'dir. $A$'nın rankı sonlu olsun ve $V$, $A$'nın görüntü kümesini içeren sonlu boyutlu bir alt uzay olsun. $\det(I - A)$ ve $\operatorname{tr} A$'yı, $V$'ye kısıtlamaların determinantı ve izi olarak tanımlarız. Daha büyük bir $V$ aynı sayıları verir: küçük uzayın bir tabanıyla başlayan bir tabanda $A$'nın yeni satırları 0'dır. Sonlu sayıda operatör için hepsine ortak bir $V$ alabiliriz. O zaman matrisler için kurallar geçerlidir. Şöyle koyun:
 $$ \det\nolimits_2(I - A) = \det(I - A) \, e^{\operatorname{tr} A} = \prod_j (1 - \mu_j) \, e^{\mu_j} . $$
 
 ::: theorem thm:fdet-regularized (Düzenlileştirilmiş determinant) {lean="none: the library has no determinant for Hilbert-Schmidt operators"}

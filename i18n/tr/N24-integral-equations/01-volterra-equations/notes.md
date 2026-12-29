@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Vito Volterra teorisini 1896'da dört notta yayımladı. İlki, köşegen üzerinde 0 olmayan sürekli bir çekirdekli bir integralin tersini bulmaktan başlar. @thm:volt-first-kind teoremindeki gibi birinci tür denklemi ikinci tür bir denkleme dönüştürür. Sonra bu denklemi yinelenmiş çekirdeklerle ve onların toplamıyla çözer. İkinci not, $0 < \lambda < 1$ ile $(x - y)^{-\lambda}$ çarpanı olan çekirdekleri ele alır; son ikisi ise çekirdeğin köşegenin bir noktasında sıfır olmasına izin verir. 1897 tarihli bir makale onları sürdürür [@volterra1897]. Hermann Brunner bu makaleleri anlatır. “Birinci tür Volterra integral denklemi” adının izini Traian Lalesco'nun 1908 tarihli bir eserine kadar sürer [@brunner2017].
+Vito Volterra teorisini 1896'da dört notta yayımladı. İlki, köşegen üzerinde 0 olmayan sürekli bir çekirdeği olan bir integralin tersini bulmakla başlar. @thm:volt-first-kind teoremindeki gibi birinci tür denklemi ikinci tür bir denkleme dönüştürür. Sonra bu denklemi yinelenmiş çekirdeklerle ve onların toplamıyla çözer. İkinci not, $0 < \lambda < 1$ ile $(x - y)^{-\lambda}$ çarpanı olan çekirdekleri ele alır; son ikisi ise çekirdeğin köşegenin bir noktasında sıfır olmasına izin verir. 1897 tarihli bir makale onları sürdürür [@volterra1897]. Hermann Brunner bu makaleleri anlatır. “Birinci tür Volterra integral denklemi” adının izini Traian Lalesco'nun 1908 tarihli bir eserine kadar sürer [@brunner2017].
 
 Gösta Mittag-Leffler, $E_\alpha(x)$ fonksiyonunu 1903 tarihli bir notta yeni bir fonksiyon olarak sundu. Einar Hille ve Jacob Tamarkin 1930'da onun, çekirdeği $(t - s)^{\beta - 1}$ olan denklemi çözdüğünü buldu [@gorenflomainardi1997].
 

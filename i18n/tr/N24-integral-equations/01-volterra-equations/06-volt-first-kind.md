@@ -40,7 +40,7 @@ $k(t, t) \ne 0$ koşulu olmadan hem varlık hem teklik geçerli olmayabilir.
 *$f$ üzerinde daha çok koşul.* $k(t, s) = t - s$ olsun. @prop:volt-from-ode önermesinin ispatı gereğince $u \in C[0, T]$ için $(Ku)'' = u$ ve $(Ku)(0) = (Ku)'(0) = 0$'dır. Demek ki $Ku = f$'nin $C[0, T]$'de ancak ve ancak $f \in C^2[0, T]$ ve $f(0) = f'(0) = 0$ ise bir çözümü vardır. Çözüm $u = f''$'dür. 0'da bir koşul yerine iki koşul vardır ve bir $\varepsilon (1 - \cos nt)$ hatası için çözüm $\varepsilon n^2 \cos nt$'dir. @fig:volt-first-kind, bir $f$ için iki çekirdeği karşılaştırır.
 
 ::: figure fig:volt-first-kind {fig=n24-volt-first-kind width=1}
-(a) $f(t) = \frac{t^2}{2} + 0.01 \sin^2 10t$ verisi. Dalgacığın yüksekliği 0.01'dir. (b) $k = 1$ için $Ku = f$'nin çözümü. Dalgacığın yüksekliği 0.1'dir. (c) $k(t, s) = t - s$ için çözüm, başka bir ölçekte. Dalgacığın yüksekliği 2'dir ve $\frac{t^2}{2}$'ye karşılık gelen 1 fonksiyonunu gizler.
+(a) $f(t) = \frac{t^2}{2} + 0.01 \sin^2 10t$ verisi. Dalgalanmanın yüksekliği 0.01'dir. (b) $k = 1$ için $Ku = f$'nin çözümü. Dalgalanmanın yüksekliği 0.1'dir. (c) $k(t, s) = t - s$ için çözüm, başka bir ölçekte. Dalgalanmanın yüksekliği 2'dir ve $\frac{t^2}{2}$'ye karşılık gelen 1 fonksiyonunu gizler.
 :::
 
 *Teklik yoktur.* $k(t, s) = t - 2s$ olsun, dolayısıyla $k(t, t) = 0$ yalnızca bir noktada, $t = 0$'da olur. O zaman her $t$ için $\int_0^t (t - 2s) \, ds = 0$'dır. Demek ki $u = 1$, $f = 0$ için bir çözümdür ve bu çekirdek için @eq:volt-first-kind denkleminin hiçbir çözümü tek değildir.

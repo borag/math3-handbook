@@ -32,7 +32,7 @@ $$ \int_0^T \int_0^t |a(t, s)| |u(s)| \, ds \, dt = \int_0^T |u(s)| \int_s^T |a(
 Demek ki $(Au)(t)$ hemen her $t$ için vardır ve $A$ sınırlıdır. $u \in C[0, T]$ için $s = t\tau$ değişken değiştirmesi $(Au)(t) = t^\alpha \int_0^1 m_1(t, t\tau) \, u(t\tau) \, (1 - \tau)^{\alpha - 1} \, d\tau$ verir ve bu, $[0, T]$ üzerinde süreklidir. Her yerde mutlak değer alırsak $ABu$, $A$ ve $B$ için bulunan sınır gereğince hemen her yerde sonludur. Demek ki Fubini teoremi, @lem:volt-composition lemmasındaki gibi, integrallerin sırasını değiştirmemize izin verir. Bir $s < t$ noktasında birleşme özelliği de aynı biçimde çıkar, çünkü mutlak değerlerle alınan üç katlı integral @eq:volt-beta-integral gereğince sonludur.
 :::
 
-::: theorem thm:volt-weak-resolvent (Zayıf tekil çekirdekler) {lean="none: Mathlib has no Volterra equations"}
+::: theorem thm:volt-weak-resolvent (Zayıf tekilliği olan çekirdekler) {lean="none: Mathlib has no Volterra equations"}
 $k$, $0 < \beta < 1$ ile @eq:volt-weak-kernel içindeki gibi olsun ve $k_1 = k$ ve $k_{n+1} = k \circ k_n$ olsun.
 
 1. $s < t$ ve $n \ge 1$ için

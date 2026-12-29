@@ -13,7 +13,7 @@ $$ \text{ölçü: } \{ y : |x - y| < \rho \} \le c \, \rho^d \qquad \text{şunla
 Bir aralık için $d = 1$'dir. Yay uzunluğuyla pürüzsüz kapalı bir eğri için $d = 1$, alanıyla pürüzsüz kapalı bir yüzey için $d = 2$'dir. @eq:fdet-balls gereğince her noktanın ölçüsü 0'dır.
 
 ::: definition def:fdet-weak (Zayıf tekilliği olan çekirdekler)
-$X$'te $x \ne y$ için tanımlı ve sürekli olan bir $k(x, y)$ fonksiyonu için, $x \ne y$ iken $|k(x, y)| \le \dfrac{M}{|x - y|^\alpha}$ olan $M$ ve $0 \le \alpha < d$ sayıları varsa $k$'ye **zayıf tekilliği olan çekirdek** (kernel with a weak singularity) denir. $\alpha$'ya $k$'nin bir üssü deriz. **Devrik çekirdek** (transposed kernel) $k^{\mathsf T}(x, y) = k(y, x)$'tir. Operatörler şunlardır:
+$X$'te $x \ne y$ için tanımlı ve sürekli olan bir $k(x, y)$ fonksiyonu için, $x \ne y$ iken $|k(x, y)| \le \dfrac{M}{|x - y|^\alpha}$ olan $M$ ve $0 \le \alpha < d$ sayıları varsa $k$'ye **zayıf tekilliği olan çekirdek** (kernel with a weak singularity) denir. $\alpha$'ya $k$'nin bir üssü deriz. $k^{\mathsf T}(x, y) = k(y, x)$ fonksiyonuna $k$'nin **devrik çekirdek**i (transposed kernel) denir. Operatörler şunlardır:
 $$ (Ku)(x) = \int_X k(x, y) \, u(y) \, dy , \qquad (K^{\mathsf T}u)(x) = \int_X k(y, x) \, u(y) \, dy . $$
 :::
 
@@ -23,7 +23,7 @@ Sürekli bir çekirdeğin üssü $0$'dır ve $k^{\mathsf T}$'nin üsleri $k$'nin
 $$ \int_{|x - y| < r} \frac{dy}{|x - y|^\alpha} \le C \, r^{d - \alpha} \qquad \text{şunların hepsi için: } x \in X , \; r > 0 . $$ {#eq:fdet-ball-integral}
 Bunu ispatlamak için yuvarı $j \ge 0$ ile $2^{-j-1} r \le |x - y| < 2^{-j} r$ kabuklarına bölün. @eq:fdet-balls gereğince $j$ kabuğu en çok $(2^{-j-1}r)^{-\alpha} \, c \, (2^{-j} r)^d = 2^\alpha c \, r^{d - \alpha} \, 2^{-j(d - \alpha)}$ verir. $j$ üzerinden toplam bir geometrik seridir ve $\alpha < d$ olduğundan yakınsar.
 
-::: theorem thm:fdet-weak-compact (Zayıf tekil çekirdekler kompakt operatörler verir) {lean="none: the library has no theory of integral operators with weakly singular kernels"}
+::: theorem thm:fdet-weak-compact (Zayıf tekilliği olan çekirdekler kompakt operatörler verir) {lean="none: the library has no theory of integral operators with weakly singular kernels"}
 $k$, $X$ üzerinde zayıf tekilliği olan bir çekirdek olsun. O zaman $K$, $C(X)$ üzerinde ve $L^2(X)$ üzerinde kompakt bir operatördür.
 :::
 
@@ -49,7 +49,7 @@ $$ \gamma = \alpha + \beta - d \ \text{, eğer } \alpha + \beta > d , \qquad \ga
 :::
 
 ::: proof
-*Sınır.* $x \ne y$, $r = |x - y|$ olsun ve $R$, $X$'in çapı olsun. $\alpha + \beta = d$ ise $\beta$'yı küçük bir $\varepsilon$ kadar büyütün. $|z - y|^{-\beta} \le R^\varepsilon |z - y|^{-\beta - \varepsilon}$ olduğundan buna izin vardır ve bu, $\gamma = \varepsilon$ ile birinci duruma götürür. Demek ki $\alpha + \beta \ne d$ olsun. $\int |x - z|^{-\alpha} |z - y|^{-\beta} dz$ için bir sınıra ihtiyacımız var.
+*Sınır.* $x \ne y$, $r = |x - y|$ olsun ve $R$, $X$'in çapı olsun. $\alpha + \beta = d$ ise $\beta$'yı küçük bir $\varepsilon$ kadar büyütün. $|z - y|^{-\beta} \le R^\varepsilon |z - y|^{-\beta - \varepsilon}$ olduğundan buna izin vardır ve bu, $\gamma = \varepsilon$ ile birinci duruma götürür. Artık $\alpha + \beta \ne d$ olsun. $\int |x - z|^{-\alpha} |z - y|^{-\beta} dz$ için bir sınıra ihtiyacımız var.
 
 - $|x - z| < \frac r2$ olan yerde $|z - y| > \frac r2$'dir. @eq:fdet-ball-integral gereğince bu parça en çok $(\frac r2)^{-\beta} \, C (\frac r2)^{d - \alpha} = C (\frac r2)^{d - \alpha - \beta}$'dır. $|z - y| < \frac r2$ olan parçanın sınırı da aynı biçimdedir.
 - Her iki uzaklığın en az $\frac r2$ olduğu yerde $|x - z| \le r + |z - y| \le 3|z - y|$'dir. Demek ki fonksiyon en çok $3^\beta |x - z|^{-\alpha - \beta}$'dır. $\alpha + \beta < d$ için bunun $X$ üzerindeki integrali @eq:fdet-ball-integral gereğince sınırlıdır. $\alpha + \beta > d$ için $j \ge 0$ ile $2^j \frac r2 \le |x - z| < 2^{j+1} \frac r2$ kabuklarını kullanın. Bunlar en çok, ortak çarpanı $2^{d - \alpha - \beta} < 1$ olan bir geometrik seriyi, $\sum_j (2^j \frac r2)^{-\alpha - \beta} \, c \, (2^{j+1} \frac r2)^d = C' \, r^{d - \alpha - \beta}$'yı verir.
@@ -104,7 +104,7 @@ $k$, $X$ üzerinde zayıf tekilliği olan bir çekirdek olsun.
 ::: proof
 *$L^2(X)$'te.* $v \in L^2(X)$ için $f_v(u) = \int uv$ olsun. $\bar v$ ile kullanılan @thm:hilb-riesz-frechet gereğince, doğrusal $v \mapsto f_v$ dönüşümü $L^2(X)$'ten onun dual uzayına birebir örten bir dönüşümdür. $K'$ dual operatörü $(K'f)(u) = f(Ku)$ ile tanımlanır ve @eq:fdet-transpose, $K' f_v = f_{K^{\mathsf T}v}$ der. Demek ki ancak ve ancak $v = K^{\mathsf T}v$ ise $f_v = K' f_v$'dir. $K$ operatörü @thm:fdet-weak-compact gereğince kompakttır. Demek ki $z = 1$ ile @thm:fred-alternative boyutların eşitliğini ve 3. maddeyi, @prop:fred-solvability ise 2. maddeyi verir.
 
-*$L^2(X)$'ten $C(X)$'e.* $k$ ve $k^{\mathsf T}$ çekirdeklerinin ikisi de zayıf tekildir. $g = 0$ ile @lem:fdet-regularity gereğince, $u = Ku$'nun ya da $v = K^{\mathsf T}v$'nin $L^2(X)$'teki her çözümünün sürekli bir temsilcisi vardır. Yalnız bir temsilcisi vardır, çünkü bir noktada farklı olan iki sürekli fonksiyon boş olmayan bir açık küme üzerinde farklıdır ve bu kümenin ölçüsü pozitiftir. Hemen her yerde $u = Ku$ olan sürekli bir $u$, aynı nedenle bunu her yerde sağlar. Demek ki $L^2(X)$'teki ve $C(X)$'teki uzaylar aynıdır ve 1. madde çıkar.
+*$L^2(X)$'ten $C(X)$'e.* $k$ ve $k^{\mathsf T}$ çekirdeklerinin ikisinin de zayıf tekilliği vardır. $g = 0$ ile @lem:fdet-regularity gereğince, $u = Ku$'nun ya da $v = K^{\mathsf T}v$'nin $L^2(X)$'teki her çözümünün sürekli bir temsilcisi vardır. Yalnız bir temsilcisi vardır, çünkü bir noktada farklı olan iki sürekli fonksiyon boş olmayan bir açık küme üzerinde farklıdır ve bu kümenin ölçüsü pozitiftir. Hemen her yerde $u = Ku$ olan sürekli bir $u$, aynı nedenle bunu her yerde sağlar. Demek ki $L^2(X)$'teki ve $C(X)$'teki uzaylar aynıdır ve 1. madde çıkar.
 
 $g \in C(X)$ olsun. $u - Ku = g$'nin $L^2(X)$'te bir çözümü varsa bu çözüm @lem:fdet-regularity gereğince süreklidir. Demek ki $C(X)$ için 2. madde, $L^2(X)$ için 2. maddeden çıkar. 3\. madde, $C(X)$ üzerindeki kompakt $K$ operatörü için @thm:fred-alternative teoremidir.
 :::

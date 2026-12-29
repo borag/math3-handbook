@@ -10,7 +10,7 @@ reviewed_by: ""
 $$ \sum_{n=1}^\infty \frac{1}{n^2 \pi^2} = \frac16 = \int_0^1 (x - x^2) \, dx . $$ {#eq:fdet-basel}
 Bu, Euler'in $\sum \frac{1}{n^2} = \frac{\pi^2}{6}$ toplamıdır, bir köşegenden okunmuştur. Böyle bir formülün ne zaman doğru olduğunu soruyoruz.
 
-$k_n(x, y)$, $K^n$'nin çekirdeği olsun: $k_1 = k$ ve $k_{n+1}(x, y) = \int_a^b k(x, z) \, k_n(z, y) \, dz$. $\int_a^b k_n(x, x) \, dx$ sayıları $k$'nin *izleridir*.
+$k_n(x, y)$, $K^n$'nin çekirdeği olsun: $k_1 = k$ ve $k_{n+1}(x, y) = \int_a^b k(x, z) \, k_n(z, y) \, dz$. $\int_a^b k_n(x, x) \, dx$ sayıları $k$'nin *izleri*dir.
 
 ::: proposition prop:fdet-log (Determinantın logaritması) {lean="none: the library has no Fredholm determinants"}
 $k$, $[a, b]^2$ üzerinde $|k| \le M$ ile sürekli olsun ve $|\lambda| < \frac{1}{M(b - a)}$ olsun. O zaman $D(\lambda) \ne 0$'dır ve $D$'nin, $\lambda = 0$'da değeri 0 olan logaritması şudur:
@@ -65,7 +65,7 @@ $T$, ayrılabilir bir karmaşık Hilbert uzayı üzerinde, $\sum_n s_n(T) < \inf
 $$ \sum_n \langle e_n, T e_n \rangle = \sum_j \mu_j . $$
 :::
 
-İspat için bkz. [@simon2005, Bölüm 3]. Öz-eşlenik bir $T$ için özvektörlerden oluşan bir ortonormal taban vardır ve bu tabanda iki toplam aynıdır. Genel olarak, @ex:fdet-zero-corner örneğindeki gibi, özvektörler çok az olabilir.
+İspat için bkz. [@simon2005, Bölüm 3]. Öz-eşlenik bir $T$ için özvektörlerden oluşan bir ortonormal taban vardır ve bu tabanda iki toplam aynıdır. Genel olarak, @ex:fdet-zero-corner örneğindeki gibi, yeterince özvektör olmayabilir.
 
 Lidskii teoremi, her sürekli çekirdek için @eq:fdet-trace-formula eşitliğinin $n = 2$ durumunu da verir. $K^2$ operatörü iki Hilbert-Schmidt operatörünün çarpımıdır, dolayısıyla tekil değerlerinin toplamı sonludur (@sec:fdet-trace-class). 0'dan farklı özdeğerleri $\mu_j^2$'lerdir. Bu durumu kullanmıyoruz.
 

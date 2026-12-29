@@ -32,7 +32,7 @@ $k$, $0 \le y \le x \le 1$ üçgeni üzerinde sürekli olsun ve $[0, 1]$ üzerin
 $[0, 1]$ üzerinde $k(x, y) = |x - y|$ olsun.
 
 1. Sürekli bir $u$'nun, ancak ve ancak $u'' = 2\lambda u$, $u'(0) + u'(1) = 0$ ve $u(0) + u(1) = u'(1)$ ise $u = \lambda K u$'yu çözdüğünü gösterin.
-2. $u$'yu $\frac12$ noktasına göre çift ve tek parçalarına ayırın ve bütün karakteristik değerleri bulun. Bunlardan tam olarak birinin pozitif olduğunu gösterin.
+2. $u$'yu $\frac12$ noktasına göre çift ve tek kısımlarına ayırın ve bütün karakteristik değerleri bulun. Bunlardan tam olarak birinin pozitif olduğunu gösterin.
 :::
 
 ::: exercise exr:fdet-min-determinant {level=2}
@@ -90,7 +90,7 @@ $[0, 1]$ üzerinde $k(x, y) = e^{-(x - y)^2}$ olsun. @alg:fdet-matrix algoritmas
 ::: exercise exr:fdet-real-kernel {level=3}
 $k$, $X$ üzerinde, zayıf tekilliği olan gerçek bir çekirdek olsun.
 
-1. $u = Ku$'nun karmaşık çözümlerinin gerçek fonksiyonlardan oluşan bir tabanı olduğunu gösterin. @thm:fdet-alternative teoreminin 2. maddesinde, $g$ karmaşık olsa da, $g$'yi gerçek $v$ fonksiyonlarıyla sınamanın yettiğini gösterin.
+1. $u = Ku$'nun karmaşık çözümlerinin gerçek fonksiyonlardan oluşan bir tabanı olduğunu gösterin. @thm:fdet-alternative teoreminin 2. maddesinde, $g$ karmaşık olsa da, $g$'yi gerçek $v$ fonksiyonlarıyla test etmenin yettiğini gösterin.
 2. Şimdi $k$, $[0, 1]^2$ üzerinde sürekli ve $\lambda = \lambda_1 + i\lambda_2$ olsun. $u - \lambda K u = g$'yi, $u$'nun gerçek kısmı ve sanal kısmı için gerçek bir sistem olarak yazın. @exr:fdet-two-intervals alıştırmasındaki gibi, bu sistemin determinantının $|D(\lambda)|^2$ olduğunu gösterin.
 :::
 

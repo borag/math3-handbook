@@ -45,7 +45,7 @@ Adımı $\frac{b-a}{n}$ olan toplamlar, $W = b - a$ ile, böyle kurallardır. Ga
 $k$, $[a, b]^2$ üzerinde $|k| \le M$ ile sürekli olsun.
 
 1. @eq:fdet-series serisi her $\lambda \in \mathbb{C}$ için yakınsar ve $D$ bir tam fonksiyondur.
-2. Bir yakınsak kural dizisi verilsin ve $k_n$, $k_n \to k$ düzgün yakınsayan sürekli çekirdekler olsun. O zaman
+2. Bir yakınsak kural dizisi verilsin ve $k_n$, düzgün olarak $k_n \to k$ olan sürekli çekirdekler olsun. O zaman
 $$ \det \big( I - \lambda \, ( k_n(x_{n,i}, x_{n,j}) \, w_{n,j} )_{i, j \le N_n} \big) \to D_k(\lambda) $$
 yakınsaması, $\lambda$ sayılarının her sınırlı kümesi üzerinde düzgündür.
 3. Düzgün olarak $k_n \to k$ ise her sınırlı küme üzerinde düzgün olarak $D_{k_n} \to D_k$'dir.
@@ -116,7 +116,7 @@ $$ \frac{|c_n|}{n!} \le \Big( \frac{C}{n^s} \Big)^n , \qquad s = \frac12 + \alph
 
 *Katsayılardan büyümeye.* $|\lambda| \leq r$ ve $r \ge 1$ olsun. $n^s \ge 2Cr$ olan terimlerin büyüklüğü en çok $2^{-n}$'dir, dolayısıyla toplamları en çok 1'dir. Geri kalan $n \ge 1$ değerlerinden en çok $(2Cr)^{1/s}$ tane vardır. $t > 0$ için $t \log(Cr) - st \log t$ fonksiyonunun maksimumu $\log t = \frac1s \log(Cr) - 1$'dedir ve bu maksimum $st = \frac se (Cr)^{1/s}$'dir. Demek ki
 $$ |D(\lambda)| \le 2 + (2Cr)^{1/s} \, \exp\Big( \frac se \, (Cr)^{1/s} \Big) . $$
-Her $\varepsilon > 0$ için bu, büyük $r$ için $\exp(r^{1/s + \varepsilon})$'den küçüktür. Demek ki mertebe en çok $\frac1s = \frac{2}{1 + 2\alpha}$'dır. $y$'ye göre koşul için sütunları çıkarın.
+Her $\varepsilon > 0$ için bu, büyük $r$ için $\exp(r^{1/s + \varepsilon})$'den küçüktür. Demek ki mertebe en çok $\frac1s = \frac{2}{1 + 2\alpha}$'dır. $y$'ye göre koşul için sütunları birbirinden çıkarın.
 :::
 
 Bir Lipschitz çekirdeği ($\alpha = 1$) için mertebe en çok $\frac23$'tür. $\min(x, y) - xy$ çekirdeği Lipschitz'dir ve $\frac{\sin\sqrt\lambda}{\sqrt\lambda}$ determinantının mertebesi $\frac12$'dir. Sınır burada kesin değildir, ama 1'den küçüktür ve @sec:fdet-traces kısmının ihtiyaç duyduğu budur. @fig:fdet-coefficients pürüzsüz bir çekirdeği pürüzsüz olmayan bir çekirdekle karşılaştırır.

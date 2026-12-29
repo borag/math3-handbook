@@ -53,7 +53,7 @@ $\beta_i$ fonksiyonları süreklidir. Demek ki $A = PK$'nin, sürekli fonksiyonl
 *Adım 3.* Her $\lambda$ için $(I - \lambda A)(I - \lambda B) = I - \lambda A - \lambda B + \lambda^2 AB = I - \lambda K$'dir. @thm:fdet-product gereğince
 $$ D_k(\lambda) = D_a(\lambda) \, D_b(\lambda) . $$
 
-*Adım 4.* @eq:fdet-degenerate-determinant gereğince, $A'_{ij} = \int \beta_i e_j = f_i(Ke_j)$ matrisiyle $D_a(\lambda) = \det(I - \lambda A')$'dür. Bu, $e_1, \dots, e_m$ tabanında, $K$'nin $N$'ye kısıtlanmasının matrisidir. $N$ üzerinde $(I - \lambda_0 K)^p = 0$'dır, dolayısıyla $A'$'nün tek özdeğeri $\frac1{\lambda_0}$'dır ve $D_a(\lambda) = (1 - \lambda/\lambda_0)^m$'dir.
+*Adım 4.* @eq:fdet-degenerate-determinant gereğince, $A'_{ij} = \int \beta_i e_j = f_i(Ke_j)$ matrisiyle $D_a(\lambda) = \det(I - \lambda A')$'dür. Bu, $e_1, \dots, e_m$ tabanında, $K$'nin $N$'ye kısıtlamasının matrisidir. $N$ üzerinde $(I - \lambda_0 K)^p = 0$'dır, dolayısıyla $A'$'nün tek özdeğeri $\frac1{\lambda_0}$'dır ve $D_a(\lambda) = (1 - \lambda/\lambda_0)^m$'dir.
 
 $D_b(\lambda_0) = 0$ olduğunu varsayalım. @thm:fdet-zeros gereğince $u = \lambda_0 B u = \lambda_0 (I - P)Ku$ olan bir $u \ne 0$ vardır. Demek ki $u$, $I - P$'nin görüntü kümesindedir; bu küme $R$'dir ve $Pu = 0$'dır. O zaman $PKu = KPu = 0$ ve $u = \lambda_0 K u$'dur. Demek ki $u \in N \cap R = \{0\}$'dır ve bu bir çelişkidir. Buradan $D_b(\lambda_0) \ne 0$'dır ve $D_k$'nin $\lambda_0$ sıfırının mertebesi $m$'dir.
 :::

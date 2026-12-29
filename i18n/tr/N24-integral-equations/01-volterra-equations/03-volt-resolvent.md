@@ -106,7 +106,7 @@ Bir program, integralin yerine, adımı $d = T/m$ olan $t_i = i d$ ızgara nokta
 $$ u_i = \frac{1}{1 - \frac d2 k(t_i, t_i)} \Big( g(t_i) + d \, \Big( \frac12 k(t_i, 0) u_0 + \sum_{j=1}^{i-1} k(t_i, t_j) u_j \Big) \Big) . $$
 :::
 
-Adım 2, $\int_0^{t_i} k(t_i, s) u(s) \, ds$ için yamuk kuralının, son bilinmeyeni olan $u_i$ için çözülmüş hâlidir. Demek ki hiçbir denklem sistemini çözmek gerekmez ve iş, $k$'nin yaklaşık $m^2/2$ değeridir. Go paketi `examples/N24/volterra` içindeki `Solve` fonksiyonu algoritmayı satır satır izler.
+Adım 2, $\int_0^{t_i} k(t_i, s) u(s) \, ds$ için yamuk kuralının, son bilinmeyeni olan $u_i$ için çözülmüş hâlidir. Demek ki hiçbir denklem sistemini çözmek gerekmez ve yapılacak iş, $k$'nin yaklaşık $m^2/2$ değerini hesaplamaktır. Go paketi `examples/N24/volterra` içindeki `Solve` fonksiyonu algoritmayı satır satır izler.
 
 ```go file=examples/N24/volterra/volterra.go region=solve
 func Solve(g func(float64) float64, k Kernel, T float64, m int) []float64 {
