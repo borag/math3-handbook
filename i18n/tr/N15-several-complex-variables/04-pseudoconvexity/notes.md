@@ -18,11 +18,11 @@ Oka 1941'de bir çözüm duyurdu ve $\mathbb{C}^2$ için tam makale 1942'de çı
 
 Bölüm 5, $\bar\partial u = f$ denklemini sözde dışbükey bir bölge üzerinde, ağırlıklı uzaylarda çözer. Ağırlık @thm:plsh-exhaustion teoremindeki fonksiyondan kurulur ve Levi formu ana kestirimi verir. Bölüm 6, @thm:plsh-holomorphy teoreminin karşıtını çıkarır.
 
-Bir sınırın Levi formu Kısım 6.7'de ve Bölüm 11'de geri döner; orada konu, holomorf fonksiyonların gerçek bir hiperyüzeye kısıtlanışlarıdır. Hartogs lemması ve $-\log d_\Omega$ fonksiyonu, $\log \lvert f \rvert$ ile ve $-\infty$ değerini alan ağırlıklarla yapılan daha sonraki ispatların örnekleridir.
+Bir sınırın Levi formu Kısım 6.7'de ve Bölüm 11'de geri döner; orada konu, holomorf fonksiyonların gerçek bir hiperyüzeye kısıtlamalarıdır. Hartogs lemması ve $-\log d_\Omega$ fonksiyonu, $\log \lvert f \rvert$ ile ve $-\infty$ değerini alan ağırlıklarla yapılan daha sonraki ispatlar için birer modeldir.
 
 ## Bağlantı: gerçek analizde alt harmonik fonksiyonlar
 
-$\mathbb{R}^n$'de çember ortalamasının yerini bir küre üzerindeki ortalama alır ve $C^2$ sınıfından bir fonksiyon, Laplasyeni $\ge 0$ ise alt harmoniktir. N9 cildinde bu teori, Laplasyenli denklemler için, aynı maksimum ilkesiyle bulunur. G6 cildi Riemann yüzeyleri üzerinde alt harmonik fonksiyonları kullanır ve harmonik fonksiyonları, Perron'un yöntemiyle, supremumlar olarak bulur. $n \ge 2$ için $\mathbb{C}^n$ üzerindeki her çoklu alt harmonik fonksiyon $\mathbb{R}^{2n}$ üzerinde alt harmoniktir, çünkü Laplasyen, Levi matrisinin izinin 4 katıdır. Karşıtı yanlıştır: $2 \lvert z \rvert^2 - \lvert w \rvert^2$'yi alın. Büyük olan sınıf biholomorf dönüşümler altında değişmez değildir.
+$\mathbb{R}^n$'de çember ortalamasının yerini bir küre üzerindeki ortalama alır ve $C^2$ sınıfından bir fonksiyon, Laplasyeni $\ge 0$ ise alt harmoniktir. N9 cildinde bu teori, Laplasyenli denklemler için, aynı maksimum ilkesiyle bulunur. G6 cildi Riemann yüzeyleri üzerinde alt harmonik fonksiyonları kullanır ve harmonik fonksiyonları, Perron yöntemiyle, supremumlar olarak bulur. $n \ge 2$ için $\mathbb{C}^n$ üzerindeki her çoklu alt harmonik fonksiyon $\mathbb{R}^{2n}$ üzerinde alt harmoniktir, çünkü Laplasyen, Levi matrisinin izinin 4 katıdır. Karşıtı yanlıştır: $2 \lvert z \rvert^2 - \lvert w \rvert^2$'yi alın. Büyük olan sınıf biholomorf dönüşümler altında değişmez değildir.
 
 ## Başka kitaplar
 

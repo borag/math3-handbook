@@ -64,7 +64,7 @@ $$ \varphi_t(\zeta) = (a + \zeta b , \ t \, e^{-f(\zeta)}) , \qquad 0 \le t \le 
 disklerinin sınırları $G_v$'nin içindedir, çünkü $e^{-g_k(\theta)} < e^{-v(a + e^{i\theta} b)}$'dir ve $\varphi_0(\overline\Delta) \subset G_v$'dir. Süreklilik ilkesi gereğince $\varphi_1(0) \in G_v$'dir. Bu, $v(a) < f(0)$ demektir ve $f(0)$, $g_k$'nin ortalamasıdır. $k \to \infty$ iken $g_k$'lerin ortalamaları, monoton yakınsaklık gereğince, $v$'nin ortalamasına yaklaşır. Bu, @eq:plsh-psh-mean eşitsizliğidir.
 :::
 
-Örneğin $B_2$ yuvarı, $G = \Delta$ ve $v(z) = -\frac12 \log(1 - \lvert z \rvert^2)$ için $G_v$'dir. Koordinatlar değiştirildiğinde Hartogs üçgeninde $G = \Delta \setminus \{0\}$ ve $v(w) = -\log \lvert w \rvert$'dir; bu fonksiyon harmoniktir.
+Örneğin $B_2$ yuvarı, $G = \Delta$ ve $v(z) = -\frac12 \log(1 - \lvert z \rvert^2)$ için $G_v$'dir. Koordinatların yerleri değiştirildiğinde Hartogs üçgeninde $G = \Delta \setminus \{0\}$ ve $v(w) = -\log \lvert w \rvert$'dir; bu fonksiyon harmoniktir.
 
 ::: check chk:plsh-tubes
 1. Hangi $\omega \subset \mathbb{R}$ aralıkları için $T_\omega$ sözde dışbükeydir? $\mathbb{C}$'deki açık kümeler için olan sonuçla karşılaştırın.

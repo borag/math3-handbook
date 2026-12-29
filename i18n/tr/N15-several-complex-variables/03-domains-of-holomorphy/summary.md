@@ -9,7 +9,7 @@ reviewed_by: ""
 - $\mathcal{O}(\Omega)$'daki bütün fonksiyonların aracılığıyla genişlediği hiçbir $V$, $W$ çifti yoksa $\Omega$ açık kümesi bir holomorfluk bölgesidir (@def:dhol-domain). Düzlemin açık kümeleri holomorfluk bölgeleridir; holomorfluk bölgelerinin çarpımları da öyledir (@prop:dhol-first).
 - $\hat K_\Omega$ örtüsü, $\mathcal{O}(\Omega)$'daki hiçbir fonksiyonun $K$ üzerindeki maksimumundan daha büyük olmadığı noktaların kümesidir. Sınırlıdır ve $\Omega$ içinde kapalıdır. Ancak ve ancak sınırdan uzak kalırsa kompakttır (@prop:dhol-hull).
 - Örtünün her noktasında bütün fonksiyonların, yarıçapı yalnızca $K$'ye bağlı olan bir polidisk üzerinde Taylor serileri vardır (@lem:dhol-radius). Demek ki bir holomorfluk bölgesinde örtünün tümleyene uzaklığı $K$'ninkiyle aynıdır (@cor:dhol-radius).
-- Cartan ile Thullen'in teoremi: $\Omega$, ancak ve ancak holomorf dışbükeyse ve ancak ve ancak bir tek fonksiyon sınırın tamamında duruyorsa bir holomorfluk bölgesidir (@thm:dhol-cartan-thullen).
+- Cartan ile Thullen'in teoremi: $\Omega$, ancak ve ancak holomorf dışbükeyse ve ancak ve ancak sınırın tamamında duran bir fonksiyon varsa bir holomorfluk bölgesidir (@thm:dhol-cartan-thullen).
 - Dışbükey açık kümeler, sonlu kesişimler, ters görüntüler ve analitik çokyüzlüler holomorfluk bölgeleridir (@prop:dhol-operations). Birleşimlerin öyle olması gerekmez.
 - Kendi örtüsü olan kompakt bir kümenin çevresinde küçük analitik çokyüzlüler vardır (@cor:dhol-polyhedra).
 - Hartogs üçgeni bir holomorfluk bölgesidir, ama kapanışının yakınında holomorf olan her fonksiyon $\Delta^2$'ye genişler (@ex:dhol-triangle).

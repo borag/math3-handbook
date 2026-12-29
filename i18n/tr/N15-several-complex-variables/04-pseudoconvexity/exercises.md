@@ -95,7 +95,7 @@ $a > -2$ için $D_a = \{ (z, w) \in \mathbb{C}^2 : \lvert z \rvert^4 + \lvert w 
 :::
 
 ::: exercise exr:plsh-removable {level=3}
-$\Omega \subseteq \mathbb{C}^n$ açık olsun, $g \in \mathcal{O}(\Omega)$ hiçbir bileşen üzerinde her yerde 0 olmasın ve $E = \{ g = 0 \}$ olsun. $v \in \operatorname{PSH}(\Omega \setminus E)$ olsun ve $E$'nin her noktasının, $v$'nin $N \setminus E$ üzerinde üstten sınırlı olduğu bir $N$ komşuluğu bulunduğunu varsayın. $\Omega \setminus E$ üzerinde $V = v$ koyun ve $a \in E$ için $V(a)$, $z \in \Omega \setminus E$ ile $z \to a$ iken $v(z)$'nin üst limiti olsun.
+$\Omega \subseteq \mathbb{C}^n$ açık olsun, $g \in \mathcal{O}(\Omega)$ hiçbir bileşen üzerinde özdeş olarak 0 olmasın ve $E = \{ g = 0 \}$ olsun. $v \in \operatorname{PSH}(\Omega \setminus E)$ olsun ve $E$'nin her noktasının, $v$'nin $N \setminus E$ üzerinde üstten sınırlı olduğu bir $N$ komşuluğu bulunduğunu varsayın. $\Omega \setminus E$ üzerinde $V = v$ koyun ve $a \in E$ için $V(a)$, $z \in \Omega \setminus E$ ile $z \to a$ iken $v(z)$'nin üst limiti olsun.
 
 1. $V \in \operatorname{PSH}(\Omega)$ olduğunu gösterin. $a \notin E$ noktaları için $v + \frac1j \log \lvert g \rvert$ fonksiyonlarını, $a \in E$ noktaları için bir $a_k \to a$ limitini kullanın.
 2. $\operatorname{PSH}(\Omega)$'da, $\Omega \setminus E$ üzerinde $v$'ye eşit olan başka bir fonksiyon bulunmadığını gösterin.
@@ -110,7 +110,7 @@ $\Omega \subset \mathbb{C}^2$'nin sınırı $C^2$ sınıfından olsun ve $\varph
 :::
 
 ::: exercise exr:plsh-worm {level=4 source=krantzpeloso2007}
-*Diederich ve Fornaess'in solucan bölgesi.* $\mu > 0$ olsun ve $\eta \colon \mathbb{R} \to [0, \infty)$, $C^\infty$ sınıfından, çift ve dışbükey olsun ve ancak ve ancak $\lvert x \rvert \le \mu$ için $\eta(x) = 0$ olsun. Şunu tanımlayın:
+*Diederich ve Fornaess'in solucan bölgesi.* $\mu > 0$ olsun ve $\eta \colon \mathbb{R} \to [0, \infty)$, $C^\infty$ sınıfından, çift ve dışbükey bir fonksiyon olsun ve ancak ve ancak $\lvert x \rvert \le \mu$ için $\eta(x) = 0$ olsun. Şunu tanımlayın:
 $$ W = \Bigl\{ (z, w) \in \mathbb{C}^2 : w \ne 0 , \ \bigl\lvert z - e^{i \log \lvert w \rvert^2} \bigr\rvert^2 < 1 - \eta \bigl( \log \lvert w \rvert^2 \bigr) \Bigr\} . $$
 Sabit $w$ için bu, $z$ düzleminde bir disktir ve $\lvert w \rvert$ büyürken merkezi 0'ın çevresinde döner.
 

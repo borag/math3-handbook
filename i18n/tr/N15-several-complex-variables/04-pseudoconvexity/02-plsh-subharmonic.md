@@ -112,7 +112,7 @@ $$ \pi (r + \delta)^2 \, v_k(z) \le \int_{D(z, r + \delta)} v_k \, d\lambda \le 
 $\delta \to 0$ iken $(c + \frac\varepsilon2) \frac{r^2}{(r + \delta)^2}$ sayısı $c + \frac\varepsilon2$'ye yaklaşır. Demek ki bir $\delta$ için en çok $c + \varepsilon$'dur ve $\lvert z - a \rvert < \delta$ olan her $z$ ve her $k \ge k_a$ için $v_k(z) \le c + \varepsilon$'dur.
 :::
 
-::: example ex:plsh-lemma (Lemma bütün fonksiyonlar için doğru değildir)
+::: example ex:plsh-lemma (Lemma keyfi fonksiyonlar için doğru değildir)
 $U = \mathbb{C}$ üzerinde $v_k(z) = \frac1k \log \lvert z \rvert$ olsun. O zaman $z \ne 0$ için $v_k(z) \to 0$'dır ve $v_k(0) = -\infty$'dur. Lemma $c = 0$ ile geçerlidir: $\lvert z \rvert \le R$ ve $R > 1$ için $v_k \le \frac1k \log R$'dir. Aşağıdan yakınsama düzgün değildir ve lemma bunu iddia etmez.
 
 Şimdi $u_k(z) = \max(0, 1 - k \lvert z - \frac1k \rvert)$ olsun. Her $z$ için $u_k(z) \to 0$'dır, ama $u_k(\frac1k) = 1$'dir. Bu fonksiyonlar süreklidir ve değerleri $[0, 1]$'dedir. Alt harmonik değildirler, çünkü $u_k(\frac1k)$, $\frac1k$'nin çevresindeki her ortalamadan büyüktür.

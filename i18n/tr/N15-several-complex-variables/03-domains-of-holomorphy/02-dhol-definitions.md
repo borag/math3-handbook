@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$\Omega$ üzerindeki bir fonksiyon, daha büyük bir küme üzerinde bir $g$ fonksiyonu varsa daha ileri gidebilir. $\Omega$'yı içeren bir açık küme üzerinde bir fonksiyon istemek çekici görünür. Ama bu, fazla bir istektir. Bir sınır noktasının yakınında $\Omega$'nın iki yanı olabilir ve $g$, $f$ ile yalnızca bir yanda uyuşabilir. @fig:dhol-definition içinde $V$ diski $\Omega$ ile iki parçada kesişir. Bu yüzden tanımda iki küme vardır: $g$'nin yaşadığı $V$ ile $g$ ve $f$'nin uyuştuğu $W$.
+$\Omega$ üzerindeki bir fonksiyon, daha büyük bir küme üzerinde bir $g$ fonksiyonu varsa daha ileri gidebilir. $\Omega$'yı içeren bir açık küme üzerinde bir fonksiyon istemek çekici görünür. Ama bu, fazla bir istektir. Bir sınır noktasının yakınında $\Omega$'nın iki yanı olabilir ve $g$, $f$ ile yalnızca bir yanda uyuşabilir. @fig:dhol-definition içinde $V$ diski $\Omega$ ile iki parçada kesişir. Bu yüzden tanımda iki küme vardır: $g$'nin tanımlı olduğu $V$ ile $g$ ve $f$'nin uyuştuğu $W$.
 
 ::: figure fig:dhol-definition {fig=n15-dhol-definition width=0.95 panels=2}
 Solda: bir $\Omega$ bölgesi ve $\Omega$ ile iki parçada kesişen bir $V$ diski. $V$ üzerindeki $g$ fonksiyonunun $f$ ile yalnızca küçük $W$ kümesi üzerinde uyuşması gerekir; o zaman $f$ ile $C$ parçası üzerinde uyuşur. Sağda: yarıklı disk. $\sqrt z$ fonksiyonu yarığın üst yanından $V$'ye genişler, alt yanından da genişler, ama iki yandan aynı anda genişlemez.
@@ -20,7 +20,7 @@ $\Omega \subseteq \mathbb{C}^n$ açık olsun. Şu iki özelliği olan $V, W \sub
 
 Her $f \in \mathcal{O}(\Omega)$ için $W$ üzerinde $g = f$ olan bir $g \in \mathcal{O}(V)$ bulunacak biçimde, bu türden $V$ ve $W$ yoksa $\Omega$ kümesine **holomorfluk bölgesi** (domain of holomorphy) denir.
 
-$f \in \mathcal{O}(\Omega)$ olsun. Yalnızca bu $f$ fonksiyonu için, $W$ üzerinde $g = f$ olan bir $g \in \mathcal{O}(V)$ bulunacak biçimde, bu türden $V$ ve $W$ yoksa $\Omega$ kümesine $f$'nin **varlık bölgesi** (domain of existence) denir.
+$f \in \mathcal{O}(\Omega)$ olsun. Bu $f$ fonksiyonunun kendisi için, $W$ üzerinde $g = f$ olan bir $g \in \mathcal{O}(V)$ bulunacak biçimde, bu türden $V$ ve $W$ yoksa $\Omega$ kümesine $f$'nin **varlık bölgesi** (domain of existence) denir.
 :::
 
 “Bölge” sözcüğüne karşın burada $\Omega$'nın bağlantılı olması gerekmez. Boş küme ve $\mathbb{C}^n$ holomorfluk bölgeleridir, çünkü onlar için hiçbir $V$ ve $W$ yoktur. $\Omega$ bir fonksiyonun varlık bölgesiyse bir holomorfluk bölgesidir. Karşıtı hiç de açık değildir: ilk tanımda, genişlemesi olmayan fonksiyon her $V, W$ çifti için başka olabilir. Kısım 3.5 karşıtını ispatlar.

@@ -18,7 +18,7 @@ $(1, 0)$ noktasının yakınında, $\operatorname{Re} z$ ve $\operatorname{Re} w
 
 İlk adım bir fonksiyon sınıfıdır: bir diskin merkezindeki değeri, sınır çemberi üzerindeki ortalamayı aşmayan çoklu alt harmonik fonksiyonlar. $f$ holomorf olmak üzere bütün $\log \lvert f \rvert$'leri içerirler. Ama kurulmaları çok daha kolaydır, çünkü maksimum alabilir ve yapıştırabiliriz. Bir bölgenin, sınırda $\infty$'a giden böyle bir fonksiyonu varsa bölge sözde dışbükeydir.
 
-Dört koşulun aynı olduğu ortaya çıkar: biri sınıra uzaklık üzerine, biri fonksiyonlar üzerine, biri kompakt kümeler üzerine, biri de hareket eden diskler üzerine bir koşuldur. Pürüzsüz bir sınır için bir beşincisi vardır: Levi'nin koşulu. Bu, ikinci türevlerden oluşan bir matrisin, boyutu $n - 1$ olan bir karmaşık uzay üzerindeki işaretidir ve hesaplanabilir. Her holomorfluk bölgesi sözde dışbükeydir. Karşıtı Levi problemidir ve onu Bölüm 6 çözer.
+Dört koşulun aynı olduğu ortaya çıkar: biri sınıra uzaklık üzerine, biri fonksiyonlar üzerine, biri kompakt kümeler üzerine, biri de hareket eden diskler üzerine bir koşuldur. Pürüzsüz bir sınır için bir beşincisi vardır: Levi koşulu. Bu, ikinci türevlerden oluşan bir matrisin, boyutu $n - 1$ olan bir karmaşık uzay üzerindeki işaretidir ve hesaplanabilir. Her holomorfluk bölgesi sözde dışbükeydir. Karşıtı Levi problemidir ve onu Bölüm 6 çözer.
 
 Yol üzerinde bir sonuç daha vardır. Alt harmonik fonksiyonlar üzerine Hartogs lemması Bölüm 1'den kalan bir boşluğu kapatır: her değişkene göre holomorf olan bir fonksiyon holomorftur.
 

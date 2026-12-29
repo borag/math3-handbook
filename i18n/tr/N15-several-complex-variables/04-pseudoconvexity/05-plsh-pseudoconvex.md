@@ -45,7 +45,7 @@ $\Omega = \mathbb{C}^n$ için (2), (3) ve (4) ifadeleri doğrudur.
 ::: proof
 **(1), (2)'yi gerektirir.** $p(z) = \lvert z \rvert^2 - \log d_\Omega(z)$ olsun. Bu fonksiyon sürekli ve çoklu alt harmoniktir. Bir $q \notin \Omega$ noktası sabitleyin. O zaman $d_\Omega(z) \le \lvert z \rvert + \lvert q \rvert$'dur, dolayısıyla şu geçerlidir:
 $$ p(z) \ge \lvert z \rvert^2 - \log(\lvert z \rvert + \lvert q \rvert) . $$ {#eq:plsh-exhaustion-bound}
-$c \in \mathbb{R}$ olsun. Bu sınır gereğince $\{ p \le c \}$ kümesi sınırlıdır. Üzerinde $-\log d_\Omega \le c$'dir, dolayısıyla $d_\Omega \ge e^{-c}$'dir. Kümenin bir limit noktasının $\Omega$'nın tümleyenine uzaklığı en az $e^{-c}$'dir, dolayısıyla bu nokta $\Omega$'dadır. $p$ sürekli olduğundan küme $\mathbb{C}^n$ içinde kapalıdır ve bu yüzden kompakttır.
+$c \in \mathbb{R}$ olsun. Bu sınır gereğince $\{ p \le c \}$ kümesi sınırlıdır. Üzerinde $-\log d_\Omega \le c$'dir, dolayısıyla $d_\Omega \ge e^{-c}$'dir. Kümenin bir yığılma noktasının $\Omega$'nın tümleyenine uzaklığı en az $e^{-c}$'dir, dolayısıyla bu nokta $\Omega$'dadır. $p$ sürekli olduğundan küme $\mathbb{C}^n$ içinde kapalıdır ve bu yüzden kompakttır.
 
 **(2), (3)'ü gerektirir.** $p$, @def:plsh-pseudoconvex tanımındaki gibi bir tüketme fonksiyonu olsun. $K \ne \emptyset$ için $c = \max_K p$ olsun. $v = p$ ile örtünün tanımı $\hat K_\Omega^{\mathrm{psh}} \subseteq \{ p \le c \}$ verir.
 
@@ -143,6 +143,6 @@ Demek ki her $\Omega \ne \mathbb{C}^n$ holomorfluk bölgesi için $-\log d_\Omeg
 
 ::: check chk:plsh-pseudoconvex
 1. @thm:plsh-pseudoconvex neden (1) ifadesinde $\mathbb{C}^n$'yi dışlar?
-2. (4) ifadesinde $\varphi_0(\overline\Delta) \subset \Omega$ koşulunu atın. Yeni ifadenin sözde dışbükey bölgeler için yanlış olduğunu gösteren, $\mathbb{C}$'de bir açık küme ve bir tek disk verin.
+2. (4) ifadesinde $\varphi_0(\overline\Delta) \subset \Omega$ koşulunu atın. Yeni ifadenin sözde dışbükey bölgeler için yanlış olduğunu gösteren, $\mathbb{C}$'de bir açık küme ve bir disk verin.
 3. $f_1, \ldots, f_m \in \mathcal{O}(\mathbb{C}^n)$ olsun. $\lvert f_1(z) \rvert^2 + \cdots + \lvert f_m(z) \rvert^2 < 1$ olan bütün $z$'lerin kümesi neden sözde dışbükeydir?
 :::

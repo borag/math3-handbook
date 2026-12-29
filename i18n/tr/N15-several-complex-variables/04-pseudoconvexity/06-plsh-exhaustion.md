@@ -19,7 +19,7 @@ $\Omega \subseteq \mathbb{C}^n$ sözde dışbükey bir bölge, $K \subseteq \Ome
 $K$ ve $U$ kümeleri boş olabilir ve $U$, $\Omega$'nın sınırına kadar gelebilir. @fig:plsh-exhaustion içinde bir düzlem bölgesi için alt düzey kümelerini görüyoruz.
 
 ::: figure fig:plsh-exhaustion {fig=n15-plsh-exhaustion width=0.7}
-$\lvert z \rvert < 2$ ve $\lvert z - 1 \rvert > \frac12$ olan bütün $z \in \mathbb{C}$'lerin $\Omega$ bölgesi ve $p(z) = \lvert z \rvert^2 - \log d_\Omega(z)$'nin dört değer için düzey eğrileri. Değer ne kadar büyükse eğri iki sınır çemberine de o kadar yaklaşır.
+$\lvert z \rvert < 2$ ve $\lvert z - 1 \rvert > \frac12$ olan bütün $z \in \mathbb{C}$'lerin $\Omega$ bölgesi ve $p(z) = \lvert z \rvert^2 - \log d_\Omega(z)$'nin dört değer için seviye eğrileri. Değer ne kadar büyükse eğri iki sınır çemberine de o kadar yaklaşır.
 :::
 
 İspatın 1. adımı, 2. ve 3. özellikleri taşıyan sürekli bir fonksiyon bulur. 2\. adım onu, dışbükey fonksiyonlardan oluşan bir toplamla, gittikçe büyüyen kümeler üzerinde pürüzsüz yapar.

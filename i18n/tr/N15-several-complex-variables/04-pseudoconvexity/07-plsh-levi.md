@@ -111,7 +111,7 @@ $\rho = \lvert z \rvert^2 + \lvert w \rvert^4 - 1$ ile $E = \{ (z, w) \in \mathb
 $$ \bar z s + 2 \lvert w \rvert^2 \bar w t = 0 , \qquad \text{dolayısıyla} \quad (s, t) = \lambda \, (-2 \lvert w \rvert^2 \bar w , \bar z) . $$
 $x = \lvert w \rvert^2$ olsun; böylece $\lvert z \rvert^2 = 1 - x^2$ olur. $\lambda = 1$ için form $4x^3 + 4x(1 - x^2) = 4x$'tir ve uzunluğun karesi $1 - x^2 + 4x^3$'tür. Demek ki birim vektörlerde şu geçerlidir:
 $$ L_\rho = \frac{4x}{1 - x^2 + 4x^3} , \qquad 0 \le x \le 1 . $$ {#eq:plsh-ellipsoid}
-Bu, ancak ve ancak $x = 0$ için 0'dır. $\lvert z \rvert = 1$ olan $(z, 0)$ noktaları güçlü sözde dışbükey değildir, öteki bütün sınır noktaları ise öyledir. @fig:plsh-ellipsoid şekline bakın.
+Bu, ancak ve ancak $x = 0$ için 0'dır. $\lvert z \rvert = 1$ olan $(z, 0)$ noktaları güçlü sözde dışbükey değildir, öteki bütün sınır noktaları ise öyledir. @fig:plsh-ellipsoid içindeki resme bakın.
 :::
 
 ::: figure fig:plsh-ellipsoid {fig=n15-plsh-ellipsoid width=0.95 panels=2}
@@ -124,7 +124,7 @@ Solda: $\lvert z \rvert$ ve $\lvert w \rvert$ düzleminde $\lvert z \rvert^2 + \
 
 ## İspatsız iki sonuç
 
-Zayıf bir noktada @prop:plsh-narasimhan geçersiz olabilir. Kohn ve Nirenberg 1973'te bir örneği inceledi [@kohnnirenberg1973]. Kolář'ın biçiminde [@kolar2007] örnek şudur:
+Zayıf bir noktada @prop:plsh-narasimhan geçerli olmayabilir. Kohn ve Nirenberg 1973'te bir örneği inceledi [@kohnnirenberg1973]. Kolář'ın biçiminde [@kolar2007] örnek şudur:
 $$ D = \Bigl\{ (z, w) \in \mathbb{C}^2 : \operatorname{Im} w > \lvert z \rvert^8 + \tfrac{15}{7} \lvert z \rvert^2 \operatorname{Re} z^6 \Bigr\} . $$ {#eq:plsh-kohn-nirenberg}
 Teğet vektörlerdeki Levi formu $\bigl( 16 \lvert z \rvert^6 + 15 \operatorname{Re} z^6 \bigr) \lvert s \rvert^2 \ge \lvert z \rvert^6 \lvert s \rvert^2$'dir, dolayısıyla $D$ sözde dışbükeydir ve yalnızca $z = 0$ olan noktalar zayıftır. *Yalnızca ifade*: 0 yakınında holomorf olan ve sıfır kümesi $\overline D$ ile yalnızca 0 noktasında kesişen bir $h$ fonksiyonu yoktur. Demek ki hiçbir biholomorf koordinat değişikliği $D$'yi 0 yakınında kesin dışbükey yapmaz.
 

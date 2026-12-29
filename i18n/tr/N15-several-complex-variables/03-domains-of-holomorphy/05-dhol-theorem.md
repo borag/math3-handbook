@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-@cor:dhol-radius gereğince bir holomorfluk bölgesi örtülerini sınırdan uzak tutar. Bu kısmın teoremi bu özelliğin yeterli olduğunu ve o zaman bir tek fonksiyonun sınırın tamamında durduğunu söyler.
+@cor:dhol-radius gereğince bir holomorfluk bölgesi örtülerini sınırdan uzak tutar. Bu kısmın teoremi bu özelliğin yeterli olduğunu ve o zaman sınırın tamamında duran bir fonksiyon bulunduğunu söyler.
 
 ::: theorem thm:dhol-cartan-thullen (Cartan ve Thullen) {lean="none: not in Mathlib"}
 Bir $\Omega \subseteq \mathbb{C}^n$ açık kümesi için şu ifadeler denktir.
@@ -72,7 +72,7 @@ Teorem, $V$ ve $W$ kümeleriyle verilen, sınır üzerindeki bir koşulu içerid
 Teorem Kısım 3.1'in sorularını da cevaplar. $B_n$ yuvarı dışbükeydir ve bir $K \subset B_n$ kompakt kümesinin kapalı dışbükey örtüsü daha küçük bir yuvarın içindedir. Demek ki $B_n$ holomorf dışbükeydir ve üzerinde, kürenin her noktasında duran bir fonksiyon vardır. Her fonksiyonun genişlediği, ama hepsinin aynı yere genişlemediği üçüncü tür küme yoktur. Hiçbir fonksiyon sınırın tamamında durmuyorsa (5) yanlıştır, dolayısıyla (1) yanlıştır ve bütün fonksiyonlar için iş gören $V$ ve $W$ vardır.
 
 ::: remark rem:dhol-boundary (Hâlâ eksik olan)
-Örtü, $\mathcal{O}(\Omega)$'daki bütün fonksiyonlarla tanımlanır. Bu yüzden teorem, $\Omega$'nın bir holomorfluk bölgesi olup olmadığını sınırın biçiminden söylemez. Levi'nin problemi budur. Bölüm 4, (3)'ten çıkan geometrik bir koşul bulur ve Bölüm 6 bunun yeterli olduğunu ispatlar.
+Örtü, $\mathcal{O}(\Omega)$'daki bütün fonksiyonlarla tanımlanır. Bu yüzden teorem, $\Omega$'nın bir holomorfluk bölgesi olup olmadığını sınırın biçiminden söylemez. Levi problemi budur. Bölüm 4, (3)'ten çıkan geometrik bir koşul bulur ve Bölüm 6 bunun yeterli olduğunu ispatlar.
 :::
 
 ::: check chk:dhol-theorem

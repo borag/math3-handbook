@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Hartogs 1906'da, bazı bölgelerin sınırda duran hiçbir fonksiyonu olmadığını buldu [@hartogs1906]. Cartan ile Thullen 1932'de, holomorfluk bölgelerinin holomorf dışbükey bölgeler olduğunu ispatladı [@cartanthullen1932]. Buradaki tarihçe, başka türlü söylenmediği yerde, Noguchi'nin kronolojisini izler [@noguchi2018]. Behnke ile Thullen 1934'te teorinin bir derlemesini yazdı ve bu derleme üç açık problem sayar: Levi'nin problemi, Cousin'in problemleri ve fonksiyonların yaklaştırılması. Oka onları 1936 ile 1953 arasındaki makalelerde çözdü. Kronolojiye göre ispatları 1943'te, yayımlamadığı raporlarda elindeydi. Holomorf dışbükeylik araçlarından biriydi.
+Hartogs 1906'da, bazı bölgelerin sınırda duran hiçbir fonksiyonu olmadığını buldu [@hartogs1906]. Cartan ile Thullen 1932'de, holomorfluk bölgelerinin holomorf dışbükey bölgeler olduğunu ispatladı [@cartanthullen1932]. Buradaki tarihçe, başka türlü söylenmediği yerde, Noguchi'nin kronolojisini izler [@noguchi2018]. Behnke ile Thullen 1934'te teorinin bir derlemesini yazdı ve bu derleme üç açık problem sayar: Levi problemi, Cousin problemleri ve fonksiyonların yaklaştırılması. Oka onları 1936 ile 1953 arasındaki makalelerde çözdü. Kronolojiye göre ispatları 1943'te, yayımlamadığı raporlarda elindeydi. Holomorf dışbükeylik araçlarından biriydi.
 
 Merker ile Porten'in derlemesi, @lem:dhol-radius lemmasındaki gibi Cauchy kestirimleriyle $K$'den örtüye geçişe Cartan ile Thullen'in akıl yürütmesi adını verir [@merkerporten2006].
 

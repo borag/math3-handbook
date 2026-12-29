@@ -128,6 +128,6 @@ theorem mem_closure_convexHull_of_norm_le {E : Type*} [NormedAddCommGroup E]
 
 ## Konuşalım
 
-- Bir arkadaşınız şöyle diyor: “Holomorfluk bölgesi, üzerindeki bir fonksiyonun her sınır noktasında bir tekilliği olan bölgedir, dolayısıyla $V$ ve $W$ gerekli değildir.” Yarıklı disk ne söylüyor?
+- Bir arkadaşınız şöyle diyor: “Holomorfluk bölgesi, üzerindeki bir fonksiyon için her sınır noktasının bir tekil nokta olduğu bölgedir, dolayısıyla $V$ ve $W$ gerekli değildir.” Yarıklı disk ne söylüyor?
 - Daha çok fonksiyon varsa örtü küçülür. Gerçek afin fonksiyonları, polinomları ve $\mathcal{O}(\Omega)$'yı karşılaştırın. Her anlamda hangi kümeler dışbükeydir?
 - @thm:dhol-cartan-thullen içinde (3) ifadesi $\Omega$'nın içindeki kompakt kümelerden, (5) ise sınırdaki bir fonksiyondan söz eder. Bir kümenin holomorfluk bölgesi olduğunun ispatı için hangisini, olmadığının ispatı için hangisini kullanırdınız?

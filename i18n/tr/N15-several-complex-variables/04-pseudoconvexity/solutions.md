@@ -40,7 +40,7 @@ reviewed_by: ""
 ::: answer chk:plsh-exhaustion
 1. Bir $x \in L'$ noktası $U$'da değildir, dolayısıyla örtüde değildir. Bu, $v(x) > \max_K v$ olan $v$ fonksiyonunu verir.
 2. $p(z) = \lvert z \rvert^2 - 2$ alın. Levi formu $\lvert w \rvert^2$'dir ve alt düzey kümeleri kapalı yuvarlardır. $K$ üzerinde $p \le -1$, $U$'nun dışında $p \ge 2$'dir.
-3. $\mathbb{C}^n$'nin tamamında tanımlı olan, desteği sınırlı ve sınırlı bir fonksiyonu yumuşattık. Demek ki $v_j \in C^\infty(\Omega)$'dır. Yalnızca kestirim ve çoklu alt harmonik olma özelliği $K_j$'nin bir komşuluğuyla sınırlıdır.
+3. $\mathbb{C}^n$'nin tamamında tanımlı, sınırlı ve desteği sınırlı olan bir fonksiyonu yumuşattık. Demek ki $v_j \in C^\infty(\Omega)$'dır. Yalnızca kestirim ve çoklu alt harmonik olma özelliği $K_j$'nin bir komşuluğuyla sınırlıdır.
 :::
 
 ::: answer chk:plsh-levi
@@ -125,7 +125,7 @@ $\mathbb{C} \setminus \{0\}$ üzerinde $\log \lvert z \rvert = \operatorname{Re}
 $$ 1 - \lvert \zeta_1 \rvert^2 - \lvert \zeta_2 \rvert^2 = \frac{\lvert w + 1 \rvert^2 - \lvert w - 1 \rvert^2 - 4 \lvert z \rvert^2}{\lvert w + 1 \rvert^2} = \frac{4 (\operatorname{Re} w - \lvert z \rvert^2)}{\lvert w + 1 \rvert^2} . $$
 $D$ üzerinde $\operatorname{Re} w > 0$'dır, dolayısıyla $w \ne -1$'dir. Bu yüzden $F$ dönüşümü $D$'yi $B_2$'nin içine götürür. $w + 1 = \frac{2}{1 - \zeta_2}$ olduğundan tersi $w = \frac{1 + \zeta_2}{1 - \zeta_2}$, $z = \frac{\zeta_1}{1 - \zeta_2}$'dir. $B_2$ üzerinde $\zeta_2 \ne 1$'dir ve yukarıdaki formül görüntünün $D$'nin içinde olduğunu gösterir.
 
-@eq:plsh-ball gereğince $u = -\log(1 - \lvert \zeta \rvert^2)$ fonksiyonu $B_2$'nin kesin çoklu alt harmonik bir tüketme fonksiyonudur. Demek ki $u \circ F$, $D$'nin bir tüketme fonksiyonudur. $F'(z)$ tersinir olduğundan @eq:plsh-levi-map gereğince kesin çoklu alt harmoniktir. $-\log 4$ sabiti dışında şuna eşittir:
+@eq:plsh-ball gereğince $u = -\log(1 - \lvert \zeta \rvert^2)$ fonksiyonu $B_2$'nin kesin çoklu alt harmonik bir tüketme fonksiyonudur. Demek ki $u \circ F$, $D$'nin bir tüketme fonksiyonudur. $F'(z)$ tersinir olduğundan @eq:plsh-levi-map gereğince kesin çoklu alt harmoniktir. $-\log 4$ sabiti farkıyla şuna eşittir:
 $$ -\log(\operatorname{Re} w - \lvert z \rvert^2) + 2 \log \lvert w + 1 \rvert . $$
 :::
 
@@ -198,7 +198,7 @@ $b \in B \setminus E$ olsun ve $\lvert \tau \rvert \le 1$ için $b + \tau w \in 
 $$ V(a) \le \limsup_{k \to \infty} \frac{1}{2\pi} \int_0^{2\pi} V(a_k + e^{i\theta} w) \, d\theta \le \frac{1}{2\pi} \int_0^{2\pi} \limsup_{k \to \infty} V(a_k + e^{i\theta} w) \, d\theta . $$
 $V$ üstten yarı sürekli olduğundan son integrant en çok $V(a + e^{i\theta} w)$'dir.
 
-*Madde 2.* $V' \in \operatorname{PSH}(\Omega)$, $E$'nin dışında $V' = v$ olan bir fonksiyon olsun ve $a \in E$ olsun. @thm:hsev-identity gereğince $g$, $a$'nın çevresindeki bir yuvar üzerinde her yerde 0 değildir. Demek ki $a$'dan geçen ve üzerinde $g$'nin $a$ yakınında her yerde 0 olmadığı bir karmaşık doğru vardır. $g$'nin bu doğru üzerindeki sıfırları yalıtıktır. Demek ki bu doğruda $a$'nın çevresindeki bütün küçük çemberler $E$ ile kesişmez ve üzerlerinde $V' = V$'dir. @prop:plsh-subharmonic önermesinin 3. maddesi gereğince bu çemberler üzerindeki ortalamalar $V'(a)$'ya ve $V(a)$'ya yaklaşır. Demek ki $V'(a) = V(a)$'dır.
+*Madde 2.* $V' \in \operatorname{PSH}(\Omega)$, $E$'nin dışında $V' = v$ olan bir fonksiyon olsun ve $a \in E$ olsun. @thm:hsev-identity gereğince $g$, $a$'nın çevresindeki bir yuvar üzerinde özdeş olarak 0 değildir. Demek ki $a$'dan geçen ve üzerinde $g$'nin $a$ yakınında özdeş olarak 0 olmadığı bir karmaşık doğru vardır. $g$'nin bu doğru üzerindeki sıfırları yalıtılmıştır. Demek ki bu doğruda $a$'nın çevresindeki küçük çemberlerin hiçbiri $E$ ile kesişmez ve üzerlerinde $V' = V$'dir. @prop:plsh-subharmonic önermesinin 3. maddesi gereğince bu çemberler üzerindeki ortalamalar $V'(a)$'ya ve $V(a)$'ya yaklaşır. Demek ki $V'(a) = V(a)$'dır.
 
 *Madde 3.* $\Omega = \mathbb{C}$, $g(z) = z$ ve $v(z) = -\log \lvert z \rvert$ olsun. Bu fonksiyon 0'ın dışında harmoniktir. 0'da $\infty$'a gider, dolayısıyla değerleri $[-\infty, \infty)$'da olan üstten yarı sürekli bir genişlemesi yoktur.
 :::
