@@ -24,7 +24,7 @@ Kısım 3.7, $\mathbf{L}$ içinde bir Suslin doğrusu buldu ve Kısım 9.7, Susl
 
 Bölüm 12 her cümleye bir tam Boole cebirinde bir değer verdi. F10 cebirin yerine bir demetler kategorisi koyar ve Cohen'in teoreminin böyle bir kategori hakkında bir olgu olduğunu gösterir. Ayrıca F6 Kategori Teorisi gerekir.
 
-## F13 İspat Teorisi ve F20 Ters Matematik
+## F13 İspat Teorisi ve F20 Tersine Matematik
 
 Bu kitap ZFC'nin neyi ispatlayamayacağını sordu. F13 ispatların kendilerini inceler ve bir teorinin gücünü bir ordinalle ölçer. F20, ZFC'den çok daha zayıf teoriler için, gündelik matematiğin bir teoreminin hangi aksiyomlara ihtiyaç duyduğunu sorar. Kısım 6.8'dekiler gibi kümeleri kısıtlanmış modellerin orada akrabaları vardır.
 
