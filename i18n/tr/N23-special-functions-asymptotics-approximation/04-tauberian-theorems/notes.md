@@ -22,6 +22,6 @@ Olasılıkta @exr:taub-stieltjes, bir Laplace dönüşümünün 0 yakınındaki 
 
 ## Başka kitaplar
 
-[@korevaar2004, Bölüm 1-3] Tauber'in, Hardy ve Littlewood'un ve Wiener'in teoremlerini birçok çeşidiyle ele alır. [@hardy1949, Bölüm 7] kuvvet serileri üzerine teoremleri içerir ve oradaki Bölüm 12 Wiener teoremi hakkındadır. Hata terimleriyle asal sayı teoremi için bakınız [@montgomeryvaughan2007].
+[@korevaar2004, Bölüm 1-3] Tauber'in, Hardy ve Littlewood'un ve Wiener'in teoremlerini birçok varyantıyla ele alır. [@hardy1949, Bölüm 7] kuvvet serileri üzerine teoremleri içerir ve oradaki Bölüm 12 Wiener teoremi hakkındadır. Hata terimleriyle asal sayı teoremi için bakınız [@montgomeryvaughan2007].
 
 Mathlib'de [@mathlib2026] asal sayı teoremi birkaç biçimde bulunur: $\psi$ için `Chebyshev.tendsto_psi_div_atTop`, $\ln p$'nin toplamı için `Chebyshev.isEquivalent_theta_id` ve $\pi$ için `Nat.isEquivalent_primeCounting`. @lem:taub-chebyshev sınırı `Chebyshev.psi_le_const_mul_self`'tir ve `riemannZeta_ne_zero_of_one_le_re`, $\zeta$'nın $\operatorname{Re} s \ge 1$ olan bir sıfırı olmadığını söyler. `WienerIkehara.tendsto_sum_div` teoremi, ek varsayım olarak toplamlar için bir sınırla, Dirichlet serileri için olan biçimdir. Riemann-Lebesgue lemması `Real.zero_at_infty_fourier`'dir. Mathlib'de Tauber'in, Karamata'nın, Hardy ve Littlewood'un, Wiener'in ya da Pitt'in bir teoremi yoktur. @thm:taub-tauber-first teoreminin Lean'deki bir ispatı @exr:taub-lean alıştırmasının çözümündedir.

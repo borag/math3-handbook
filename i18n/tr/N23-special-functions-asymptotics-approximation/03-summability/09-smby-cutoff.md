@@ -65,7 +65,7 @@ $$ \sum_{n=0}^{\infty} (n + 1) \, \eta \Big( \frac nN \Big) = N^2 \int_0^\infty 
 
 Daha akıllıca bir yöntem $1 + 2 + 3 + \cdots$ serisine $-\frac{1}{12}$ toplamını verebilir mi? @sec:smby-opening kısmındaki isteklere dönüyoruz ve şimdi yöntemin tanım kümesini de hesaba katıyoruz.
 
-Topladığı seriler bir vektör uzayı oluşturuyorsa ve toplamı bu uzay üzerinde doğrusal bir fonksiyonsa, bir $M$ toplanabilme yöntemine *doğrusal* denir. Her seri için, $M$ yöntemi $a_0 + a_1 + a_2 + \cdots$ serisini ancak ve ancak $a_1 + a_2 + a_3 + \cdots$ serisini $s - a_0$'a topluyorsa $s$'ye topluyorsa, $M$'ye *kararlı* denir. Tanım gereğince bir yöntem bir seriye en çok bir toplam verir.
+Topladığı seriler bir vektör uzayı oluşturuyorsa ve toplamı bu uzay üzerinde doğrusal bir fonksiyonsa, bir $M$ toplanabilme yöntemine *doğrusal* denir. Her seri için şu geçerliyse $M$'ye *kararlı* denir: $M$, $a_0 + a_1 + a_2 + \cdots$ serisini ancak ve ancak $a_1 + a_2 + a_3 + \cdots$ serisini $s - a_0$'a topluyorsa $s$'ye toplar. Tanım gereğince bir yöntem bir seriye en çok bir toplam verir.
 
 ::: proposition prop:smby-no-sum (1 + 2 + 3 + ... için toplam yoktur) {lean="none: Mathlib has no summability methods for divergent series"}
 $M$ doğrusal ve kararlı bir toplanabilme yöntemi olsun. O zaman $M$, $1 + 1 + 1 + \cdots$ serisine de $1 + 2 + 3 + \cdots$ serisine de bir toplam vermez.

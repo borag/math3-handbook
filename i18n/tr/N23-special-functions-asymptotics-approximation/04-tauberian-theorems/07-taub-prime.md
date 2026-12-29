@@ -156,7 +156,7 @@ Bir elek, bütün $n \le 10^6$'lar için $\pi(n)$ ve $\psi(n)$'yi hesaplar.
 | $10^3$ | $168$ | $1.161$ | $0.9967$ |
 | $10^4$ | $1229$ | $1.132$ | $1.0013$ |
 | $10^5$ | $9592$ | $1.104$ | $1.0005$ |
-| $10^6$ | $78498$ | $1.084$ | $0.9996$ |
+| $10^6$ | $78\,498$ | $1.084$ | $0.9996$ |
 
 Son sütun 1'e yakındır. Limiti aynı olduğu hâlde üçüncü sütun öyle değildir. Nedeni ispatın 3. adımındadır: $x^\alpha$ yakınındaki asallar $\psi$'de $\ln p$ ağırlığıyla, $\pi(x) \ln x$'te $\ln x$ ağırlığıyla sayılır. İki sütunun farkı büyük $x$ için $\frac{1}{\ln x}$'e yakındır. $x = 10^6$ için bu $0.072$'dir, fark ise $0.085$'tir.
 
@@ -179,7 +179,7 @@ for n := 2; n <= N; n++ {
 }
 ```
 
-Aynı paket @eq:taub-kernel-transform eşitliğini, $K(v) e^{-2\pi i v \xi}$'nin $0 \le v \le \ln 10^8$ üzerindeki sayısal integraliyle sınar. @eq:taub-kernel-decay gereğince integralin geri kalanı en çok $6.9 \cdot 10^{-8}$'dir. $\xi = 0$ için program $2.4142136$ verir.
+Aynı paket @eq:taub-kernel-transform eşitliğini, $K(v) e^{-2\pi i v \xi}$'nin $0 \le v \le \ln 10^8$ üzerindeki sayısal integraliyle test eder. @eq:taub-kernel-decay gereğince integralin geri kalanı en çok $6.9 \cdot 10^{-8}$'dir. $\xi = 0$ için program $2.4142136$ verir.
 :::
 
 ::: check chk:taub-prime

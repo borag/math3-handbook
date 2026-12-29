@@ -12,7 +12,7 @@ reviewed_by: ""
 
 ## Denk bir ifade
 
-$\psi(x) \sim x$'ten birçok ifade çıkar. En iyi bilineni Möbius fonksiyonu hakkındadır. $\mu(1) = 1$ olsun; $n$ birbirinden farklı $r$ asalın çarpımıysa $\mu(n) = (-1)^r$, bir asalın karesi $n$'yi bölüyorsa $\mu(n) = 0$ olsun. Değerlerinin toplamı, asal çarpanlarının sayısı çift olan karesiz sayıların, tek olanlar kadar sık olup olmadığını gösterir.
+$\psi(x) \sim x$'ten birçok ifade çıkar. En iyi bilineni Möbius fonksiyonu hakkındadır. $\mu(1) = 1$ olsun; $n$ birbirinden farklı $r$ asalın çarpımıysa $\mu(n) = (-1)^r$, bir asalın karesi $n$'yi bölüyorsa $\mu(n) = 0$ olsun. Değerlerinin toplamı, asal çarpanlarının sayısı çift sayı olan karesiz sayıların, tek sayı olanlar kadar sık olup olmadığını gösterir.
 
 ::: proposition prop:taub-mobius (Möbius fonksiyonunun toplamı) {lean="none: Mathlib has no bound for the sums of the Möbius function"}
 $M(x) = \sum_{n \le x} \mu(n)$ olsun. O zaman $x \to \infty$ iken $M(x)/x \to 0$ olur.
@@ -63,6 +63,6 @@ $\beta < 1$ olan bir $\sigma > \beta$ yarı düzleminde sıfır yoksa her $\vare
 
 ::: check chk:taub-remainder
 1. @eq:taub-mobius-identity eşitliğini $n = 6$, $n = 12$ ve $n = 8$ için kontrol edin.
-2. $Q(x)$, karesiz $n \le x$ sayılarının sayısı olsun. @prop:taub-mobius ve @ex:taub-squarefree yardımıyla, asal çarpanlarının sayısı çift olan karesiz $n \le x$ sayılarının sayısının $(\frac{3}{\pi^2} + o(1)) x$ olduğunu çıkarın.
+2. $Q(x)$, karesiz $n \le x$ sayılarının sayısı olsun. @prop:taub-mobius ve @ex:taub-squarefree yardımıyla, asal çarpanlarının sayısı çift sayı olan karesiz $n \le x$ sayılarının sayısının $(\frac{3}{\pi^2} + o(1)) x$ olduğunu çıkarın.
 3. Bütün $y \ge Y$'ler için $|\psi(y) - y| \le \varepsilon y$ olduğunu varsayın. $x \to \infty$ iken ispattan $|M(x)|/x$ için hangi sınır çıkar?
 :::

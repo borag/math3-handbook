@@ -11,11 +11,11 @@ reviewed_by: ""
 $\sigma_n$ Cesàro ortalaması, $s_0, \dots, s_n$ sayılarının $\frac{1}{n + 1}$ katsayılarıyla bir birleşimidir. Şimdi her katsayı tablosuna izin veriyoruz. Bir yöntem $(s_n)$ *dizisi* üzerinde etki eder. Yöntem $s_n = a_0 + \dots + a_n$ kısmi toplamlarının dizisini topluyorsa $\sum a_n$ *serisini* topladığını söyleriz. Bir serinin terimleri için her zaman tek indisli $a_n$, bir matrisin elemanları için iki indisli $a_{nk}$ yazarız.
 
 ::: definition def:smby-method (Toplanabilme yöntemi) {lean="none: Mathlib has no summability methods for divergent series"}
-Karmaşık dizilerin belli bir kümesinin, yani *tanım kümesinin*, her dizisine bir $s = M\text{-}\lim s_n$ sayısı veren bir $M$ kuralına **toplanabilme yöntemi** (summability method) denir. Tanım kümesindeki bir dizi, $M$ ile $s$'ye *toplanabilirdir*. Tanım kümesinde her yakınsak dizi bulunan ve bu dizilerin her biri için $M\text{-}\lim s_n = \lim s_n$ olan bir yönteme **düzenli toplanabilme yöntemi** (regular summability method) denir.
+Karmaşık dizilerin belli bir kümesinin, yani *tanım kümesinin*, her dizisine bir $s = M\text{-}\lim s_n$ sayısı veren bir $M$ kuralına **toplanabilme yöntemi** (summability method) denir. Tanım kümesindeki bir dizi, $M$ ile $s$'ye *toplanabilirdir*. Tanım kümesinde her yakınsak dizi bulunan ve bu dizilerin her biri için $M\text{-}\lim s_n = \lim s_n$ olan bir yönteme **düzenli toplanabilme yöntemi** (regular summability method; regüler) denir.
 
 $A = (a_{nk})_{n, k \ge 0}$ sonsuz bir karmaşık matris olsun. $A$'nın yöntemi, aşağıdaki seri her $n \ge 0$ için yakınsıyorsa ve $n \to \infty$ iken $t_n \to s$ oluyorsa $(s_k)$ dizisini $s$'ye toplar:
 $$ t_n = \sum_{k=0}^{\infty} a_{nk} s_k $$ {#eq:smby-transform}
-Yöntemi düzenli olan bir $A$ matrisine de *düzenli* (regüler) deriz.
+Yöntemi düzenli olan bir $A$ matrisine de *düzenli* deriz.
 :::
 
 Bu türden bir yöntem doğrusaldır, çünkü toplamlar ve limitler doğrusaldır. Cesàro ortalamalarının matrisinde $k \le n$ için $a_{nk} = \frac{1}{n + 1}$, $k > n$ için $a_{nk} = 0$'dır. Köşegenin üstünde sıfırlar bulunan böyle bir matrise *üçgensel* denir; o zaman @eq:smby-transform sonlu bir toplamdır.

@@ -151,4 +151,4 @@ Bu alıştırma, @eq:taub-kernel-transform formülüyle, $|\xi| \le 20$ için $|
 
 - Bir termometre, sıcaklığın son bir saatteki ortalamasını gösteriyor. Tek bir dakika hakkında bir şey söyleyebilmek için sıcaklık hakkında ne bilmelisiniz? Cevabınızı @sec:taub-opening kısmındaki iki engelle karşılaştırın.
 - Hardy ve Littlewood'un teoreminin polinomlarla ve Fourier dönüşümleriyle birer ispatı vardır. Yeni bir toplama yöntemi için hangisini, neden kullanacağınızı bir arkadaşınıza açıklayın.
-- Asal sayı teoreminin ispatımızda $\zeta$'nın $\operatorname{Re} s = 1$ doğrusu üzerinde sıfırı olmadığını biliyoruz ve büyüklüğü için hiçbir sınır kullanmıyoruz. İşin geri kalanını ispatın hangi parçası yapar?
+- Asal sayı teoremi için verdiğimiz ispatta $\zeta$'nın $\operatorname{Re} s = 1$ doğrusu üzerinde sıfırı olmadığını biliyoruz ve büyüklüğü için hiçbir sınır kullanmıyoruz. İşin geri kalanını ispatın hangi parçası yapar?

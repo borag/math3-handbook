@@ -58,7 +58,7 @@ reviewed_by: ""
 
 ::: answer chk:taub-remainder
 1. $n = 6$ için: $\mu(3) \ln 2 + \mu(2) \ln 3 = -\ln 6$ ve $-\mu(6) \ln 6 = -\ln 6$. $n = 12$ için: $\Lambda(\frac nd) \ne 0$ olan bölenler $d = 6, 3, 4$'tür ve $\mu(6) \ln 2 + \mu(3) \ln 2 + \mu(4) \ln 3 = 0$'dır. $n = 8$ için: $(\mu(4) + \mu(2) + \mu(1)) \ln 2 = 0$.
-2. $E(x)$ asal çarpanlarının sayısı çift olanların, $U(x)$ asal çarpanlarının sayısı tek olanların sayısı olsun. O zaman $E + U = Q$ ve $E - U = M$'dir. Demek ki $E = \frac12 (Q + M) = \frac12 \big( \frac{6}{\pi^2} + o(1) \big) x$'tir.
+2. $E(x)$ asal çarpanlarının sayısı çift sayı olanların, $U(x)$ asal çarpanlarının sayısı tek sayı olanların sayısı olsun. O zaman $E + U = Q$ ve $E - U = M$'dir. Demek ki $E = \frac12 (Q + M) = \frac12 \big( \frac{6}{\pi^2} + o(1) \big) x$'tir.
 3. $R(y) = \psi(y) - \lfloor y \rfloor$ fonksiyonu $y \ge Y$ için mutlak değerce en çok $\varepsilon y + 1$'dir. Demek ki $d \le \frac xY$ olan terimlerin toplamı en çok $\varepsilon x (1 + \ln x) + \frac xY$'dir. $x \ln x$'e böler ve $|M(x)|/x$'in üst limitinin en çok $\varepsilon$ olduğunu görürüz.
 :::
 
