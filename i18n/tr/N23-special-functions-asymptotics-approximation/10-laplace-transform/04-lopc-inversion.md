@@ -28,7 +28,7 @@ $v = 0$ için oran $T$ demektir. Şunu öne sürüyoruz:
 $$ \frac1\pi \int_0^\infty g(t + v) \, \frac{\sin Tv}{v} \, dv \to \frac12 g(t+) \qquad (T \to \infty) . $$ {#eq:lopc-half-line}
 $g(t - v)$ fonksiyonu için aynı iddia integralin öteki yarısını verir. Birlikte $e^{ct} \cdot \frac12 (g(t+) + g(t-))$ verirler ve bu, @eq:lopc-bromwich eşitliğidir.
 
-*0'dan uzakta.* Her $\eta > 0$ için $\frac{g(t + v)}{v}$ fonksiyonu $v \ge \eta$ üzerinde integrallenebilirdir. $\sin Tv$ ile çarpımının integrali, Fourier dönüşümünün $\pm \frac{T}{2\pi}$'deki iki değerinin doğrusal bir birleşimidir. @thm:ftr-riemann-lebesgue gereğince 0'a yakınsar. Demek ki her $\eta > 0$ için yalnızca $0 < v < \eta$ önemlidir.
+*0'dan uzakta.* Her $\eta > 0$ için $\frac{g(t + v)}{v}$ fonksiyonu $v \ge \eta$ üzerinde integrallenebilirdir. $\sin Tv$ ile çarpımının integrali, Fourier dönüşümünün $\pm \frac{T}{2\pi}$'deki iki değerinin doğrusal bir bileşimidir. @thm:ftr-riemann-lebesgue gereğince 0'a yakınsar. Demek ki her $\eta > 0$ için yalnızca $0 < v < \eta$ önemlidir.
 
 *Monoton bir fonksiyona indirgeme.* $[t, t + a]$ üzerinde $g$ fonksiyonu sınırlı değişimlidir, çünkü $f$ öyledir ve $e^{-cu}$ pürüzsüzdür, sınırlı değişimli iki fonksiyonun çarpımı da sınırlı değişimlidir (@exr:bv-algebra). Jordan ayrışımı (@thm:bv-jordan) gereğince $g(t + v)$'nin $[0, a]$ üzerindeki gerçek kısmı ve sanal kısmı, artan iki fonksiyonun farklarıdır. Demek ki @eq:lopc-half-line iddiasını, $g(t + v)$ yerine $[0, a]$ üzerinde artan gerçek bir $h$ fonksiyonu için, integral $[0, a]$ üzerinde olmak üzere, ispatlamak yeter. $h$'yi 0 noktasında değiştirmek hiçbir integrali değiştirmez, dolayısıyla $h(0) = h(0+)$ varsayabiliriz.
 

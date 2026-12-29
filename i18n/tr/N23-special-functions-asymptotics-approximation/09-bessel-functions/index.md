@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - $J_\nu$'yü üç yolla bir integral olarak yazmak ve bir problemin gerektirdiği integrali seçmek;
 - $\mathbb{R}^d$'de radyal bir fonksiyonun Fourier dönüşümünü bulmak;
 - büyük $z$ için $J_\nu(z)$'nin Hankel açılımını vermek ve gerçek $\nu$ ile $x > 0$ için hatasını sınırlamak;
-- $\nu > -1$ için $J_\nu$'nün sıfırlarının gerçek ve basit olduğunu ispatlamak, onları saymak ve onlara yaklaşmak;
+- $\nu > -1$ için $J_\nu$'nün sıfırlarının gerçek ve basit olduğunu ispatlamak, onları saymak ve yaklaşık değerlerini bulmak;
 - çarpımdan, sıfırlar üzerindeki toplamları hesaplamak;
 - $I_\nu$ ve $K_\nu$'yü kullanmak ve Airy fonksiyonunu $K_{1/3}$ ile yazmak;
 - bir fonksiyonu bir Fourier-Bessel serisine açmak;
@@ -39,4 +39,4 @@ N5'ten Cauchy teoremi (@thm:cint-simply-connected), [[identity-theorem]] (@thm:c
 
 Bu cildin Bölüm 1'inden pozitif tam sayılarda [[digamma-function]], bir yarı doğru üzerindeki holomorf integraller (@lem:gmfn-parameter) ve Hankel integrali (@thm:gmfn-hankel) gerekir. Bölüm 5'ten [[asymptotic-expansion]] kavramı gerekir. Hiçbir ispat Bölüm 2, 3, 4, 6, 7 ya da 8'i kullanmaz.
 
-$x > 0$ için $\ln x$ doğal logaritmadır. Karmaşık $z \ne 0$ için $\operatorname{Log} z = \ln |z| + i \operatorname{Arg} z$, $-\pi < \operatorname{Arg} z \le \pi$ ile esas logaritmadır ve $z^s = e^{s \operatorname{Log} z}$'dir. *Yarıklı düzlem* $\mathbb{C} \setminus (-\infty, 0]$'dır ve $\sqrt z = z^{1/2}$'dir. $j_{\nu,k}$ sayısı $J_\nu$'nün $k$ numaralı pozitif sıfırıdır ve $H_m = 1 + \frac12 + \dots + \frac1m$ bir harmonik sayıdır. Tek indisli $j_n$ fonksiyonu bir küresel Bessel fonksiyonudur (@def:bsfn-spherical).
+$x > 0$ için $\ln x$ doğal logaritmadır. Karmaşık $z \ne 0$ için $\operatorname{Log} z = \ln |z| + i \operatorname{Arg} z$, $-\pi < \operatorname{Arg} z \le \pi$ ile esas logaritmadır ve $z^s = e^{s \operatorname{Log} z}$'dir. *Yarıklı düzlem* $\mathbb{C} \setminus (-\infty, 0]$'dır ve $\sqrt z = z^{1/2}$'dir. $j_{\nu,k}$ sayısı $J_\nu$'nün $k$ numaralı pozitif sıfırıdır ve $H_m = 1 + \frac12 + \dots + \frac1m$ bir harmonik sayıdır. Bir indisli $j_n$ fonksiyonu bir küresel Bessel fonksiyonudur (@def:bsfn-spherical).

@@ -30,7 +30,7 @@ Dönüşüm $s_0$'da yakınsasın ve şöyle olsun:
 $$ \rho(t) = \int_t^\infty e^{-s_0 u} f(u) \, du . $$ {#eq:lopc-rest}
 Bu fonksiyon süreklidir, $t \to \infty$ iken 0'a yakınsar ve hemen hemen her yerde $\rho' = -e^{-s_0 t} f(t)$'dir. $w = s - s_0$ ve $0 \le T < T'$ için şunu elde ederiz:
 $$ \int_T^{T'} e^{-st} f(t) \, dt = e^{-wT} \rho(T) - e^{-wT'} \rho(T') - w \int_T^{T'} e^{-wt} \rho(t) \, dt . $$ {#eq:lopc-parts}
-Burada kısmi integrasyona izin vardır, çünkü $\rho$ ve $e^{-wt}$ fonksiyonları $[T, T']$ üzerinde mutlak süreklidir, dolayısıyla çarpımları da öyledir (gerçek ve sanal kısım için @thm:ldiff-ftc). Formülde $\rho$'nun yalnızca küçük olan değerleri vardır. $f$ fonksiyonunun kendisi yok olmuştur.
+Burada kısmi integrasyona izin vardır, çünkü $\rho$ ve $e^{-wt}$ fonksiyonları $[T, T']$ üzerinde mutlak süreklidir, dolayısıyla çarpımları da öyledir (gerçek ve sanal kısım için @thm:ldiff-ftc). Formülde yalnızca $\rho$'nun değerleri vardır ve bunlar küçüktür. $f$ fonksiyonunun kendisi yok olmuştur.
 
 $0 < \delta < \frac\pi2$ için $S_\delta$, $s_0$'dan ve $|\operatorname{Arg}(s - s_0)| \le \frac\pi2 - \delta$ olan bütün $s \ne s_0$ noktalarından oluşan kapalı sektör olsun. @fig:lopc-half-plane onu gösteriyor.
 

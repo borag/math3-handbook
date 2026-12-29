@@ -37,5 +37,5 @@ reviewed_by: ""
 | $\beta_{\nu,k}$ | $j_{\nu,k}$'nin $(k + \frac\nu2 - \frac14)\pi$ ilk yaklaşımı | @sec:bsfn-zeros |
 | $I_\nu$, $K_\nu$ | modifiye Bessel fonksiyonları | @sec:bsfn-modified |
 | $c_k$ | bir Fourier-Bessel serisinin katsayıları | @sec:bsfn-fourier-bessel |
-| $j_n(z)$ | tek indisli, küresel Bessel fonksiyonu | @sec:bsfn-addition |
+| $j_n(z)$ | bir indisli, küresel Bessel fonksiyonu | @sec:bsfn-addition |
 | $S_N$ | Miller algoritmasında çarpanı veren toplam | @sec:bsfn-computing |

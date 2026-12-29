@@ -37,9 +37,9 @@ $D$ türev ve $I$ 0'dan başlayan integral olsun. O zaman sürekli bir $f$ için
 
 ## Her mertebeden integraller
 
-$\frac1s$'li kural yeniden kullanılabilir. $s^{-n} F(s)$ fonksiyonu $n$ kez yinelenen integrale aittir. $s^{-1/2} F(s)$'ye ne aittir? Dönüşümü $s^{-\alpha}$ olan bir fonksiyon gerekir. $\alpha > 0$ ve $s > 0$ için $w = st$ değişken değiştirmesi şunu verir:
+$\frac1s$'li kural yeniden kullanılabilir. $s^{-n} F(s)$ fonksiyonu $n$ kez alınan ardışık integrale aittir. $s^{-1/2} F(s)$'ye ne aittir? Dönüşümü $s^{-\alpha}$ olan bir fonksiyon gerekir. $\alpha > 0$ ve $s > 0$ için $w = st$ değişken değiştirmesi şunu verir:
 $$ \frac{1}{\Gamma(\alpha)} \int_0^\infty t^{\alpha - 1} e^{-st} \, dt = s^{-\alpha} . $$ {#eq:lopc-power}
-Sol taraf $\operatorname{Re} s > 0$ için mutlak yakınsar ve orada holomorftur (@thm:lopc-abscissa). Aynısı, esas dal ile $s^{-\alpha}$ için, $s^{-\alpha} = e^{-\alpha \operatorname{Log} s}$, doğrudur. Özdeşlik teoremi gereğince @eq:lopc-power $\operatorname{Re} s > 0$ için geçerlidir. Bu, sonraki tanıma götürür.
+Sol taraf $\operatorname{Re} s > 0$ için mutlak yakınsar ve orada holomorftur (@thm:lopc-abscissa). Aynısı, esas dal ile alınan $s^{-\alpha}$ için de doğrudur: $s^{-\alpha} = e^{-\alpha \operatorname{Log} s}$. Özdeşlik teoremi gereğince @eq:lopc-power $\operatorname{Re} s > 0$ için geçerlidir. Bu, sonraki tanıma götürür.
 
 ::: definition def:lopc-fractional (Kesirli mertebeden integral) {lean="none: Mathlib has no integral of fractional order"}
 $\alpha > 0$ ve $T > 0$ olsun ve $f \in L^1[0, T]$ olsun. $f$'nin $\alpha$ mertebesi için **kesirli mertebeden integral**i (fractional integral), integralin mutlak yakınsadığı her $t \in [0, T]$ için

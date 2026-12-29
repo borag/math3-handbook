@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:lopc-uniqueness
 1. Evet. Teoremi $\ell = 2$ ve $s_0 = 2$ ile $f - g$'ye uygularız. $f - g$'nin dönüşümü @thm:lopc-abscissa gereğince 2'de yakınsar ve $4, 6, 8, \dots$'de 0'dır.
-2. Hayır. Bu fonksiyon $1, 2, 3, \dots$'te 0'dır ve her yerde 0 değildir. $s > 0$ için yakınsayan ve bu noktalarda 0 olan bir dönüşüm 0'dır.
+2. Hayır. Bu fonksiyon $1, 2, 3, \dots$'te 0'dır ve özdeş olarak 0 değildir. $s > 0$ için yakınsayan ve bu noktalarda 0 olan bir dönüşüm 0'dır.
 3. $\Phi$ fonksiyonu $s_0$ ile kurulur. İspat, $[0, 1]$ üzerindeki fonksiyonun 0'da sürekli olması için, $\Phi(t)$'nin sınırlı olmasını ve $t \to \infty$ iken bir limitinin bulunmasını gerektirir. Dönüşüm yalnızca $s_0 + \ell$'de yakınsıyorsa $s_0$'ın yerine bu nokta alınabilir ve teorem yine geçerlidir. Demek ki varsayım bir kayıp değildir.
 :::
 
@@ -186,7 +186,7 @@ Birinci terim $\frac{t^{-\alpha}}{\Gamma(1 - \alpha)}$'dır ve 0 değildir. $f$ 
 
 ::: solution exr:lopc-square-zero
 1. @thm:lopc-convolution gereğince $\operatorname{Re} s \ge c$ için $F(s)^2 = 0$'dır. Demek ki orada $F(s) = 0$'dır ve @thm:lopc-lerch gereğince hemen hemen her yerde $f = 0$'dır.
-2. $g \ne 0$, kompakt destekli ve sürekli olsun. $G$ dönüşümü bir tam fonksiyondur ve @thm:lopc-lerch gereğince her yerde 0 değildir. $f * g = g$'den $\operatorname{Re} s > c$ için $F G = G$ elde ederiz. Demek ki yalıtılmış noktalar dışında $F(s) = 1$'dir ve süreklilik gereğince bütün gerçek $s > c$ için $F = 1$'dir. Ama bir dönüşüm $s \to +\infty$ iken 0'a yakınsar (@eq:lopc-by-parts ve @prop:lopc-limits gereğince). Demek ki evrişimin fonksiyonlar arasında bir birimi yoktur. Birim, 0'daki nokta kütlesi olurdu.
+2. $g \ne 0$, kompakt destekli ve sürekli olsun. $G$ dönüşümü bir tam fonksiyondur ve @thm:lopc-lerch gereğince özdeş olarak 0 değildir. $f * g = g$'den $\operatorname{Re} s > c$ için $F G = G$ elde ederiz. Demek ki yalıtılmış noktalar dışında $F(s) = 1$'dir ve süreklilik gereğince bütün gerçek $s > c$ için $F = 1$'dir. Ama bir dönüşüm $s \to +\infty$ iken 0'a yakınsar (@eq:lopc-by-parts ve @prop:lopc-limits gereğince). Demek ki evrişimin fonksiyonlar arasında bir birimi yoktur. Birim, 0'daki nokta kütlesi olurdu.
 :::
 
 ::: solution exr:lopc-hausdorff

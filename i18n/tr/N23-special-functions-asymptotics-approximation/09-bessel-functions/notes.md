@@ -16,7 +16,7 @@ James McMahon büyük sıfırlar için ilk terimleri 1894'te hesapladı [@mcmaho
 
 George Neville Watson büyük incelemesini 1922'de yayımladı [@watson1922]. Kitap tablolarla birlikte yaklaşık 800 sayfadır ve hâlâ kullanılıyor.
 
-Sıfırlar üzerine araştırma sürüyor. Dimitrov ve Lun 2025'te, $\nu > n - 1$ için $J_\nu$'nün $n$ mertebeli türevinin pozitif sıfırlarının $\nu$ ile arttığını ispatladı [@dimitrovlun2025]. Pólya sanısı ve 2026'nın sonundan iki ön baskı @sec:bsfn-computing kısmındadır.
+Sıfırlar üzerine araştırma sürüyor. Dimitrov ve Lun 2025'te, $\nu > n - 1$ için $J_\nu$'nün $n$. mertebeden türevinin pozitif sıfırlarının $\nu$ ile arttığını ispatladı [@dimitrovlun2025]. Pólya sanısı ve 2026'nın sonundan iki ön baskı @sec:bsfn-computing kısmındadır.
 
 ## Buradan nereye
 

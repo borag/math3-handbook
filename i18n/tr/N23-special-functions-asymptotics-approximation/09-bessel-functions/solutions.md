@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:bsfn-zeros
 1. $J_{-1/2}(x) = \sqrt{2/(\pi x)} \cos x$'tir. $\nu = -\frac12$ için $\beta = (k - \frac12)\pi$, $\nu = \frac12$ için $\beta = k\pi$'dir. İki durumda da $4\nu^2 - 1 = 0$'dır ve $\beta$ sıfırın kendisidir.
 2. Toplam $\frac{1}{4 \cdot 2} = \frac18$'dir. İlk terimi toplamdan küçüktür, dolayısıyla $j_{1,1}^2 > 8$ ve $j_{1,1} > 2.828$'dir.
-3. Onu Hurwitz teoremi için kullanırız. Limit fonksiyonunun birim çember üzerinde sıfırı olamaz. Olsaydı, $G_{\mu_i}$ fonksiyonlarının bir sıfırı çemberi geçebilirdi.
+3. Onu Hurwitz teoremi için kullanırız. Limit fonksiyonunun birim çember üzerinde sıfırı olmamalıdır. Olsaydı, $G_{\mu_i}$ fonksiyonlarının bir sıfırı çemberi geçebilirdi.
 :::
 
 ::: answer chk:bsfn-modified

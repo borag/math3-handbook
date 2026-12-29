@@ -6,14 +6,14 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Dalgalar içeren bir problemde radyal denklem $u'' + \frac1r u' + \big( 1 - \frac{\nu^2}{r^2} \big) u = 0$'dır. Bir çubuktan sızan ısı ya da tuzlu suda bir elektrik alanı için 1'in işareti ötekidir. Çözümler artık salınmaz: büyür ya da azalırlar. Bunlar sanal argümanlı Bessel fonksiyonlarıdır, ama onlar için gerçek fonksiyonların olması iyidir.
+Dalgalar içeren bir problemde radyal denklem $u'' + \frac1r u' + \big( 1 - \frac{\nu^2}{r^2} \big) u = 0$'dır. Bir çubuktan sızan ısı ya da tuzlu suda bir elektrik alanı için 1'in işareti terstir. Çözümler artık salınmaz: büyür ya da azalırlar. Bunlar sanal argümanlı Bessel fonksiyonlarıdır, ama onlar için gerçek fonksiyonların olması iyidir.
 
 ## Tanım
 
 ::: definition def:bsfn-modified (Modifiye Bessel fonksiyonları) {lean="none: Mathlib has no modified Bessel function"}
-$\nu \in \mathbb{C}$ olsun ve $z$ yarıklı düzlemde olsun. Birinci türden **modifiye Bessel fonksiyonu** (modified Bessel function) şudur:
+$\nu \in \mathbb{C}$ olsun ve $z$ yarıklı düzlemde olsun. Birinci tür **modifiye Bessel fonksiyonu** (modified Bessel function) şudur:
 $$ I_\nu(z) = \sum_{m=0}^{\infty} \frac{1}{m! \, \Gamma(\nu + m + 1)} \Big( \frac z2 \Big)^{\nu + 2m} . $$ {#eq:bsfn-i-series}
-İkinci türden olanı, $\nu$ tam sayı değilse,
+İkinci tür olanı, $\nu$ tam sayı değilse,
 $$ K_\nu(z) = \frac\pi2 \, \frac{I_{-\nu}(z) - I_\nu(z)}{\sin \nu\pi} $$ {#eq:bsfn-k-definition}
 ve bir $n$ tam sayısı için $K_n(z) = \lim_{\nu \to n} K_\nu(z)$'dir.
 :::

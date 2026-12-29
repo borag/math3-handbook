@@ -11,7 +11,7 @@ Büyük $x$ için $J_0$'ın grafiği, yüksekliği $x^{-1/2}$ gibi azalan bir da
 ## $e^{\pm iz}$ gibi davranan iki çözüm
 
 ::: definition def:bsfn-hankel-function (Hankel fonksiyonları) {lean="none: Mathlib has no Hankel function"}
-$\nu \in \mathbb{C}$ ve yarıklı düzlemdeki $z$ için birinci türden **Hankel fonksiyonu** (Hankel function) ve ikinci türden olanı şunlardır:
+$\nu \in \mathbb{C}$ ve yarıklı düzlemdeki $z$ için birinci tür **Hankel fonksiyonu** (Hankel function) ve ikinci tür olanı şunlardır:
 $$ H_\nu^{(1)}(z) = J_\nu(z) + i \, Y_\nu(z) , \qquad H_\nu^{(2)}(z) = J_\nu(z) - i \, Y_\nu(z) . $$ {#eq:bsfn-hankel-function}
 :::
 
@@ -48,7 +48,7 @@ $$ J_\nu(x) = \tfrac12 \big( h_{1,\nu}(x) + h_{2,\nu}(x) \big) \qquad (\operator
 
 *Adım 2: $-\nu$ mertebesi.* $|\operatorname{Re} \nu| < \frac12$ olsun. $\operatorname{Re} w > 0$ ve $\operatorname{Re} b > 0$ için $\Gamma(b) \, w^{-b} = \int_0^\infty e^{-sw} s^{b-1} ds$'dir: $w > 0$ için bu Euler integralidir ve iki taraf da $w$'ye göre holomorftur (@lem:gmfn-parameter). $w = 1 + \frac{iu}{2x}$ ve $b = \frac12 - \nu$ ile, $h_{1,\nu}$'deki integral bölü $\Gamma(\nu + \frac12)$ şuna dönüşür:
 $$ \frac{1}{\Gamma(\frac12 + \nu) \, \Gamma(\frac12 - \nu)} \int_0^\infty \int_0^\infty e^{-u - s - ius/(2x)} \, u^{\nu - 1/2} \, s^{-\nu - 1/2} \, ds \, du . $$
-Çift integral mutlak yakınsar, dolayısıyla integrasyon sırası serbesttir (@thm:fub-fubini). $u$ ve $s$ adlarının yerini değiştirirsek, $\nu$ yerine $-\nu$ ile aynı ifadeyi elde ederiz. Demek ki ifade $\nu$'ye göre çifttir. $h_{1,\nu}$'de geriye $e^{i\omega}$ çarpanı kalır ve $\omega_{-\nu} = \omega_\nu + \nu\pi$'dir. Demek ki
+Çift katlı integral mutlak yakınsar, dolayısıyla integrasyon sırası serbesttir (@thm:fub-fubini). $u$ ve $s$ adlarının yerini değiştirirsek, $\nu$ yerine $-\nu$ ile aynı ifadeyi elde ederiz. Demek ki ifade $\nu$'nün çift bir fonksiyonudur. $h_{1,\nu}$'de geriye $e^{i\omega}$ çarpanı kalır ve $\omega_{-\nu} = \omega_\nu + \nu\pi$'dir. Demek ki
 $$ h_{1,-\nu} = e^{i\nu\pi} h_{1,\nu} , \qquad h_{2,-\nu} = e^{-i\nu\pi} h_{2,\nu} . $$
 
 *Adım 3: özdeşleştirme.* $|\operatorname{Re} \nu| < \frac12$ ve $\nu \ne 0$ olsun. Adım 2'yi, $-\nu$ için @eq:bsfn-hankel-halves içine koyarız:
@@ -62,7 +62,7 @@ $$ J_{-\nu} - e^{-i\nu\pi} J_\nu = \tfrac12 \big( e^{i\nu\pi} h_{1,\nu} + e^{-i\
 
 $a_0(\nu) = 1$ ve $k \ge 1$ için şöyle olsun:
 $$ a_k(\nu) = \frac{(4\nu^2 - 1^2)(4\nu^2 - 3^2) \cdots (4\nu^2 - (2k - 1)^2)}{k! \; 8^k} . $$ {#eq:bsfn-ak}
-Bu sayılar $\nu$'ye göre çifttir. $\nu = 0$ için $1, -\frac18, \frac{9}{128}, -\frac{75}{1024}, \dots$ sayılarıdır.
+Bu sayılar $\nu$'nün çift fonksiyonlarıdır. $\nu = 0$ için $1, -\frac18, \frac{9}{128}, -\frac{75}{1024}, \dots$ sayılarıdır.
 
 ::: theorem thm:bsfn-hankel-expansion (Hankel açılımı) {lean="none: Mathlib has no Hankel function"}
 $\nu \in \mathbb{C}$, $0 < \delta < \pi$ ve $\ell \ge 1$ olsun. Yalnızca $\nu$, $\delta$ ve $\ell$'ye bağlı öyle bir $C$ sabiti vardır ki $|z| \ge 1$ ve $|\operatorname{Arg} z| \le \pi - \delta$ için
@@ -86,7 +86,7 @@ $$ \binom{\nu - \frac12}{k} \frac{(\nu + \frac12)_k}{2^k} = \frac{1}{k! \, 2^k} 
 $$ |R_\ell(z)| \le \frac{C}{|z|^\ell} \int_0^\infty e^{-r \sin(\delta/2)} \, r^{\operatorname{Re} \nu - 1/2 + \ell} \, dr = \frac{C'}{|z|^\ell} . $$
 Daha küçük bir $\ell$ için bir $\ell' \ge \operatorname{Re} \nu - \frac12$ alın. İki toplamın farkının, $k \ge \ell$ olan $a_k(\nu) z^{-k}$ terimleri vardır ve $|z| \ge 1$ için $|z|^{-k} \le |z|^{-\ell}$'dir.
 
-*Adım 4: öteki durumlar.* $\operatorname{Re} \nu \le -\frac12$ ise $-\nu$ için açılımı kullanın. @eq:bsfn-hankel-reflection gereğince $H_\nu^{(1)} = e^{-i\nu\pi} H_{-\nu}^{(1)}$ ve $e^{-i\nu\pi} e^{i\omega_{-\nu}} = e^{i\omega_\nu}$'dür. $a_k$ sayıları $\nu$'ye göre çifttir. Demek ki $-\nu$ için formül, $\nu$ için formüldür. Sektör simetrik olduğundan $H_\nu^{(2)}$ durumu @eq:bsfn-hankel-conjugate eşitliğinden çıkar.
+*Adım 4: öteki durumlar.* $\operatorname{Re} \nu \le -\frac12$ ise $-\nu$ için açılımı kullanın. @eq:bsfn-hankel-reflection gereğince $H_\nu^{(1)} = e^{-i\nu\pi} H_{-\nu}^{(1)}$ ve $e^{-i\nu\pi} e^{i\omega_{-\nu}} = e^{i\omega_\nu}$'dür. $a_k$ sayıları $\nu$'nün çift fonksiyonlarıdır. Demek ki $-\nu$ için formül, $\nu$ için formüldür. Sektör simetrik olduğundan $H_\nu^{(2)}$ durumu @eq:bsfn-hankel-conjugate eşitliğinden çıkar.
 :::
 
 Bölüm 5'in dilinde, parantezin [[asymptotic-expansion|asimptotik açılımı]] $\sum i^k a_k(\nu) z^{-k}$'dir. Hiçbir $a_k(\nu)$ 0 değilse $|a_{k+1}/a_k|$, $\frac k2$ gibi büyür, dolayısıyla seri bütün $z$'ler için ıraksar. Toplayarak $J_\nu$ ve $Y_\nu$'nün açılımlarını elde ederiz. Şöyle olsun:
@@ -149,6 +149,6 @@ $|a_\ell(0)| x^{-\ell}$ terimleri, $\ell$ yaklaşık $2x$'ten küçük olduğu s
 
 ::: check chk:bsfn-hankel
 1. $H_{1/2}^{(1)}(z)$'yi kapalı biçimde yazın.
-2. @prop:bsfn-hankel-bound, $\nu = 4$ için açılımın en az kaç terimini gerektirir ve ispatımızla daha az terim için neden geçerli değildir?
+2. @prop:bsfn-hankel-bound, $\nu = 4$ için açılımın en az kaç terimini gerektirir ve ispatımız onu daha az terim için neden vermez?
 3. $H_0^{(1)}(iy)$ ve $H_0^{(2)}(iy)$ fonksiyonlarından hangisi $y \to \infty$ iken 0'a gider?
 :::

@@ -8,10 +8,10 @@ reviewed_by: ""
 
 ## Bir aritmetik dizideki sıfırlar
 
-0 olmayan holomorf bir fonksiyonun sonsuz sayıda sıfırı olabilir, ama bunların bölgesinde yığılma noktası yoktur. Bir dönüşüm çok daha güçlü bir kurala uymak zorundadır. Bir $\ell > 0$ adımıyla $s_0 + \ell$, $s_0 + 2\ell$, $s_0 + 3\ell$ ve sonraki noktalarda sıfır olursa her yerde 0'dır ve fonksiyonu hemen hemen her yerde 0'dır. @fig:lopc-lerch noktaları gösteriyor.
+0 olmayan holomorf bir fonksiyonun sonsuz sayıda sıfırı olabilir, ama fonksiyonun bölgesinde bunların yığılma noktası yoktur. Bir dönüşüm çok daha güçlü bir kurala uymak zorundadır. Bir $\ell > 0$ adımıyla $s_0 + \ell$, $s_0 + 2\ell$, $s_0 + 3\ell$ ve sonraki noktalarda sıfır olursa her yerde 0'dır ve fonksiyonu hemen hemen her yerde 0'dır. @fig:lopc-lerch noktaları gösteriyor.
 
 ::: figure fig:lopc-lerch {fig=n23-lopc-lerch width=0.95}
-Solda: $s_0$ noktası ve $n = 1, \dots, 6$ için $s_0 + n\ell$ noktalarıyla $s$ düzlemi. Dönüşüm boyalı yarı düzlemde yakınsar. Sağda: $x = e^{-\ell t}$ dönüşümü $t \ge 0$ yarı doğrusunu $(0, 1]$ aralığına götürür; $t = \infty$, $x = 0$'dadır. $e^{-n\ell t}$ fonksiyonu $x^n$ kuvveti olur, burada $n = 1, 2, 3, 6$ için.
+Solda: $s_0$ noktası ve $n = 1, \dots, 6$ için $s_0 + n\ell$ noktalarıyla $s$ düzlemi. Dönüşüm boyalı yarı düzlemde yakınsar. Sağda: $x = e^{-\ell t}$ değişken değiştirmesi $t \ge 0$ yarı doğrusunu $(0, 1]$ aralığına götürür; $t = \infty$, $x = 0$'dadır. $e^{-n\ell t}$ fonksiyonu $x^n$ kuvveti olur, burada $n = 1, 2, 3, 6$ için.
 :::
 
 ::: theorem thm:lopc-lerch (Lerch) {lean="none: Mathlib has no uniqueness theorem for Laplace transforms of locally integrable functions"}
@@ -20,7 +20,7 @@ $$ F(s_0 + n\ell) = 0 \qquad \text{şunlar için: } n = 1, 2, 3, \dots , $$
 ise hemen hemen her $t \ge 0$ için $f(t) = 0$'dır.
 :::
 
-Fikir bir tek değişken değiştirmesidir. $x = e^{-\ell t}$ ile $F(s_0 + n\ell)$ değerleri $[0, 1]$ üzerindeki bir fonksiyonun momentleri olur. $f$ yalnızca yerel integrallenebilirse bu fonksiyon kötü olabilir. Bu yüzden önce sürekli olan ve sonsuzda limiti bulunan $\Phi$ integraline geçeriz.
+Fikir yalnızca bir değişken değiştirmesidir. $x = e^{-\ell t}$ ile $F(s_0 + n\ell)$ değerleri $[0, 1]$ üzerindeki bir fonksiyonun momentleri olur. $f$ yalnızca yerel integrallenebilirse bu fonksiyon kötü olabilir. Bu yüzden önce sürekli olan ve sonsuzda limiti bulunan $\Phi$ integraline geçeriz.
 
 ::: proof
 @eq:lopc-phi içindeki gibi $\Phi(t) = \int_0^t e^{-s_0 u} f(u) \, du$ olsun. $[0, \infty)$ üzerinde süreklidir ve $t \to \infty$ iken $\Phi(t) \to F(s_0)$'dır. $s - s_0 = n\ell$ ile @eq:lopc-by-parts gereğince
@@ -62,7 +62,7 @@ Bu, bütün $s > 1$'ler için $\frac\pi2 e^{-t}$'nin dönüşümüdür. İki fon
 
 ## Teorem neleri dışlar
 
-Teorem, $s$'nin bazı fonksiyonlarının dönüşüm olmadığını söyler. $\sin \pi s$ fonksiyonu $1, 2, 3, \dots$'te 0'dır, dolayısıyla $G$ bir $\operatorname{Re} s > a$ yarı düzleminde holomorfsa ve her yerde 0 değilse hiçbir $G(s) \sin \pi s$ çarpımı bir dönüşüm değildir. $e^{-s^2}$ fonksiyonunun sıfırı yoktur, ama o da, başka bir nedenle, bir dönüşüm değildir. @eq:lopc-by-parts gereğince bir dönüşüm, yarı düzleminin içindeki her $\operatorname{Re} s = c$ doğrusu üzerinde $O(|s|)$'dir. $e^{-s^2}$'nin $s = c + iy$'deki modülü $e^{y^2 - c^2}$'dir ve çok daha hızlı büyür.
+Teorem, $s$'nin bazı fonksiyonlarının dönüşüm olmadığını söyler. $\sin \pi s$ fonksiyonu $1, 2, 3, \dots$'te 0'dır, dolayısıyla $G$ bir $\operatorname{Re} s > a$ yarı düzleminde holomorfsa ve özdeş olarak 0 değilse hiçbir $G(s) \sin \pi s$ çarpımı bir dönüşüm değildir. $e^{-s^2}$ fonksiyonunun sıfırı yoktur, ama o da, başka bir nedenle, bir dönüşüm değildir. @eq:lopc-by-parts gereğince bir dönüşüm, yarı düzleminin içindeki her $\operatorname{Re} s = c$ doğrusu üzerinde $O(|s|)$'dir. $e^{-s^2}$'nin $s = c + iy$'deki modülü $e^{y^2 - c^2}$'dir ve çok daha hızlı büyür.
 
 ::: pitfall pit:lopc-vertical-zeros (Adımın yönü önemlidir)
 $[0, 1]$ üzerinde $f = 1$ ve $(1, \infty)$ üzerinde $f = 0$ olan fonksiyonun dönüşümü $F(s) = \frac{1 - e^{-s}}{s}$'dir. $n = 1, 2, 3, \dots$ için $2\pi i n$'de sıfır olur ve $f \ne 0$'dır. Bu bir çelişki değildir, çünkü $2\pi i$ adımı pozitif bir sayı değildir. Sanal bir adım için $x = e^{-\ell t}$ değişken değiştirmesi yarı doğruyu bir çemberin çevresine sarar.

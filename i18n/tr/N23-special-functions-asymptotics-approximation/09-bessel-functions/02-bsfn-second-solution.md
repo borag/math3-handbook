@@ -46,7 +46,7 @@ $$ c = \frac{-\nu - \nu}{\Gamma(1 + \nu) \, \Gamma(1 - \nu)} = - \frac{2 \nu}{\G
 Yansıma formülü (@thm:gz-reflection) gereğince $\Gamma(1 + \nu) \Gamma(1 - \nu) = \nu \, \Gamma(\nu) \Gamma(1 - \nu) = \frac{\nu\pi}{\sin \nu\pi}$'dir. Bu, $c = -\frac{2 \sin \nu\pi}{\pi}$ verir.
 :::
 
-Demek ki $\nu$ tam sayı değilse $J_\nu$ ve $J_{-\nu}$ bütün çözümleri verir. Bir tam sayı için bunlar birbirinin katıdır ve bir çözüm eksiktir. İkisinin, $1/\sin \nu\pi$ çarpanlı bir birleşimi bunu onarır.
+Demek ki $\nu$ tam sayı değilse $J_\nu$ ve $J_{-\nu}$ bütün çözümleri verir. Bir tam sayı için bunlar birbirinin katıdır ve bir çözüm eksiktir. İkisinin, $1/\sin \nu\pi$ çarpanlı bir doğrusal bileşimi bunu onarır.
 
 ## İkinci tür Bessel fonksiyonları
 
@@ -67,7 +67,7 @@ $$ W(J_\nu, Y_\nu)(z) = \frac{2}{\pi z} . $$ {#eq:bsfn-second-wronskian}
 ::: proof
 *Madde 1.* $z$ sabit olsun. @eq:bsfn-second ifadesinin payı $\nu$'nün bir tam fonksiyonudur. $\nu = n$'de pay, @eq:bsfn-minus-n gereğince $(-1)^n J_n(z) - J_{-n}(z) = 0$'dır. $\sin \nu\pi$ fonksiyonunun tam sayılarda basit sıfırları vardır ve başka sıfırı yoktur. Demek ki oranın yalnızca kaldırılabilir tekillikleri vardır (@prop:cif-factor) ve limitler değer olarak alındığında oran tam fonksiyondur.
 
-*Madde 2.* $\nu$ tam sayı olmasın. O zaman $Y_\nu$ iki çözümün bir birleşimidir, dolayısıyla bir çözümdür. @prop:bsfn-wronskian gereğince
+*Madde 2.* $\nu$ tam sayı olmasın. O zaman $Y_\nu$ iki çözümün bir doğrusal bileşimidir, dolayısıyla bir çözümdür. @prop:bsfn-wronskian gereğince
 $$ W(J_\nu, Y_\nu) = - \frac{W(J_\nu, J_{-\nu})}{\sin \nu\pi} = \frac{2}{\pi z} . $$
 Şimdi $\nu = n$ bir tam sayı olsun. Madde 1 ve $\nu$ değişkeninde Cauchy integral formülü (@thm:cif-integral-formula) gereğince, $|\nu - n| < \frac12$ için
 $$ Y_\nu(z) = \frac{1}{2\pi i} \oint_{|\mu - n| = 1/2} \frac{Y_\mu(z)}{\mu - \nu} \, d\mu . $$

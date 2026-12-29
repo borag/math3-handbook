@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Abel, verilen bir iniş süresine ait eğriyi 1823'te sordu [@oconnor1998ab] ve 1826'da bunu Almanca kısa bir makale izledi. Makale çekirdekte 0 ile 1 arasındaki her kuvvete izin verir, dolayısıyla @eq:lopc-abel denklemi orada tam olarak vardır [@abel1826c].
+Abel, verilen bir iniş süresine ait eğriyi 1823'te sordu [@oconnor1998ab] ve 1826'da bunu Almanca kısa bir makale izledi. Makale çekirdekte 0 ile 1 arasındaki her kuvvete izin verir, dolayısıyla @eq:lopc-abel denklemi orada bütün genelliğiyle vardır [@abel1826c].
 
 Oliver Heaviside $p = \frac{d}{dt}$ ile bir sayıyla hesaplar gibi hesapladı. 1893'te fizikteki böyle operatörler üzerine, her $m$ için $p^m$ kuvvetleriyle ve ıraksak serilerle, bir makale yayımladı [@heaviside1893]. O zamanın tanıtım yazısı, böyle bir hesabın haklılığının ancak sonradan, sonucun doğruluğundan gelebileceğini söyler. Thomas John I'Anson Bromwich 1917'de bir gerekçe verdi. Başlangıç verileri belli olan doğrusal sistemleri karmaşık düzlemdeki integrallerle çözdü ve yönteminin Heaviside'ın operatörlerine denk olduğunu söyledi. Cauchy'nin böyle çözümleri çok önce önermiş olduğunu ekledi [@bromwich1917]. Dönüşümün çağdaş biçimi sanılabileceğinden daha gençtir. Heaviside'ın hesabından sonra mühendislerin olağan aracı oldu ve Deakin'in makaleleri bunun nasıl olduğunu anlatır [@deakin1982; @deakin1992].
 

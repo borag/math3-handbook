@@ -28,13 +28,13 @@ $e^{ia \sin \varphi} = \sum_n J_n(a) \, e^{in\varphi}$ ve $e^{-ib \sin(\varphi -
 
 $n$, $a$ ve $b$'den büyük olur olmaz yakınsama hızlıdır. $a = 2$, $b = 1$ ve $\theta = \frac\pi3$ için $\rho = \sqrt3$ ve $J_0(\sqrt3) = 0.379439$'dur. Son biçimin $n = 0, \dots, 4$ terimleri $0.171321$, $0.253788$, $-0.040542$, $-0.005045$ ve $-0.000084$, toplamları $0.379438$'dir.
 
-Bütün mertebeler için, Graf'a ait bir biçimi vardır. $0 < b < a$ olsun, $\theta$ gerçek olsun ve $\psi \in (-\frac\pi2, \frac\pi2)$, $a - b \cos \theta = \rho \cos \psi$ ve $b \sin \theta = \rho \sin \psi$ olan açı olsun. O zaman her karmaşık $\nu$ için ve hem $C = J$ hem de $C = Y$ için
+Teoremin bütün mertebeler için, Graf'a ait bir biçimi vardır. $0 < b < a$ olsun, $\theta$ gerçek olsun ve $\psi \in (-\frac\pi2, \frac\pi2)$, $a - b \cos \theta = \rho \cos \psi$ ve $b \sin \theta = \rho \sin \psi$ olan açı olsun. O zaman her karmaşık $\nu$ için ve hem $C = J$ hem de $C = Y$ için
 $$ C_\nu(\rho) \, e^{i\nu\psi} = \sum_{n=-\infty}^{\infty} C_{\nu + n}(a) \, J_n(b) \, e^{in\theta} . $$ {#eq:bsfn-graf}
 İspat [@watson1922, Kısım 11.3] içindedir. Formülü bu ciltte hiçbir yerde kullanmayız. Birkaç yuvarlak engelin saçtığı dalgalar için araç budur, çünkü bir dalganın merkezini bir engelden bir başkasına taşır.
 
 ## Küresel Bessel fonksiyonları
 
-Uzaydaki dalgalar için $n + \frac12$ mertebeleri, $z^{-1/2}$ çarpanıyla ortaya çıkar. @eq:bsfn-series içinde bu çarpan tek kökü yok eder, dolayısıyla bütün düzlem üzerinde fonksiyonlar elde ederiz.
+Uzaydaki dalgalar için $n + \frac12$ mertebeleri, $z^{-1/2}$ çarpanıyla ortaya çıkar. @eq:bsfn-series içinde bu çarpan formüldeki biricik karekökü yok eder, dolayısıyla bütün düzlem üzerinde fonksiyonlar elde ederiz.
 
 ::: definition def:bsfn-spherical (Küresel Bessel fonksiyonları) {lean="none: Mathlib has no spherical Bessel functions"}
 $n \ge 0$ bir tam sayı olsun. $j_n$ **küresel Bessel fonksiyonu** (spherical Bessel function) şu tam fonksiyondur:
@@ -42,13 +42,13 @@ $$ j_n(z) = \frac{\sqrt\pi}{2} \sum_{m=0}^{\infty} \frac{(-1)^m}{m! \, \Gamma(n 
 Yarıklı düzlemde bu, $j_n(z) = \sqrt{\pi/(2z)} \; J_{n+1/2}(z)$'dir.
 :::
 
-$z = 0$'da seri $j_0(0) = 1$ ve $n \ge 1$ için $j_n(0) = 0$ verir. $j$ harfinin artık iki kullanımı vardır. Tek indisle $j_n(z)$ bir fonksiyondur. İki indisle $j_{\nu,k}$ bir sayıdır, $J_\nu$'nün bir sıfırıdır. Örneğin $j_0$ fonksiyonunun pozitif sıfırları $j_{1/2,k} = k\pi$ sayılarıdır.
+$z = 0$'da seri $j_0(0) = 1$ ve $n \ge 1$ için $j_n(0) = 0$ verir. $j$ harfinin artık iki kullanımı vardır. Bir indisle $j_n(z)$ bir fonksiyondur. İki indisle $j_{\nu,k}$ bir sayıdır, $J_\nu$'nün bir sıfırıdır. Örneğin $j_0$ fonksiyonunun pozitif sıfırları $j_{1/2,k} = k\pi$ sayılarıdır.
 
 @eq:bsfn-half gereğince $j_0(z) = \frac{\sin z}{z}$'dir. @eq:bsfn-derivative içindeki ikinci formül, $\nu = n + \frac12$ ile ve $z$'ye bölünmüş olarak şudur:
 $$ \Big( \frac1z \frac{d}{dz} \Big) \big( z^{-n} j_n(z) \big) = - z^{-n-1} \, j_{n+1}(z) . $$
 $n$ üzerinden tümevarımla bu şunu verir:
 $$ j_n(z) = (-z)^n \Big( \frac1z \frac{d}{dz} \Big)^n \, \frac{\sin z}{z} . $$ {#eq:bsfn-spherical-rayleigh}
-Demek ki her $j_n$, katsayıları $\frac1z$'nin polinomları olan bir $\sin z$ ve $\cos z$ birleşimidir. İlkleri şunlardır:
+Demek ki her $j_n$, katsayıları $\frac1z$'nin polinomları olan bir $\sin z$ ve $\cos z$ bileşimidir. İlkleri şunlardır:
 $$ j_1(z) = \frac{\sin z}{z^2} - \frac{\cos z}{z} , \qquad j_2(z) = \Big( \frac{3}{z^3} - \frac1z \Big) \sin z - \frac{3}{z^2} \cos z . $$
 Küçük $z$ için büyük terimler birbirini götürür ve orada seri daha iyi formüldür. @eq:bsfn-equation denkleminden $z^2 j_n'' + 2z \, j_n' + (z^2 - n(n + 1)) \, j_n = 0$ denklemini elde ederiz.
 
@@ -73,7 +73,7 @@ Birinci eşitlik için $P_n(t) = \frac{1}{2^n n!} \frac{d^n}{dt^n} (t^2 - 1)^n$ 
 $$ |j_n(r)| \le \frac12 \cdot \frac{r^n}{2^n \, n!} \cdot \frac{2^{2n+1} (n!)^2}{(2n + 1)!} = \frac{r^n}{1 \cdot 3 \cdot 5 \cdots (2n + 1)} . $$ {#eq:bsfn-spherical-bound}
 Rodrigues formülü ve $(t - 1)^n (t + 1)^n$ için Leibniz kuralı $P_n(t) = 2^{-n} \sum_k \binom nk^2 (t - 1)^{n-k} (t + 1)^k$ verir. $|t| \le 1$ için iki çarpanın da modülü en çok 2'dir. Demek ki $|P_n(t)| \le \sum_k \binom nk^2 = \binom{2n}{n} \le 4^n$'dir. $r \le R$ için serinin terimleri en çok $(2n + 1) \, (4R)^n / (1 \cdot 3 \cdots (2n + 1))$'dir ve bu sayıların toplamı sonludur. Demek ki seri düzgün yakınsar ve sabit $r$ için toplamı $S(t)$, $[-1, 1]$ üzerinde süreklidir.
 
-*Adım 3: toplam.* Düzgün yakınsama sayesinde $S$'yi $P_m$ ile çarpıp terim terim integral alabiliriz. @thm:frob-legendre-orthogonal ve @eq:frob-legendre-norm gereğince yalnızca $n = m$ terimi kalır ve $\int_{-1}^1 S(t) P_m(t) \, dt = 2 i^m j_m(r)$'dir. Demek ki $g(t) = e^{irt} - S(t)$, bütün $m \ge 0$ için $\int_{-1}^1 g(t) P_m(t) \, dt = 0$ eşitliğini sağlar. $P_m$ polinomunun derecesi $m$'dir, dolayısıyla her $t^k$ kuvveti $P_0, \dots, P_k$'nin bir birleşimidir. Demek ki $g$'nin gerçek kısmının ve sanal kısmının bütün momentleri 0'dır. @prop:sw-moments gereğince $g = 0$'dır.
+*Adım 3: toplam.* Düzgün yakınsaklık sayesinde $S$'yi $P_m$ ile çarpıp terim terim integral alabiliriz. @thm:frob-legendre-orthogonal ve @eq:frob-legendre-norm gereğince yalnızca $n = m$ terimi kalır ve $\int_{-1}^1 S(t) P_m(t) \, dt = 2 i^m j_m(r)$'dir. Demek ki $g(t) = e^{irt} - S(t)$, bütün $m \ge 0$ için $\int_{-1}^1 g(t) P_m(t) \, dt = 0$ eşitliğini sağlar. $P_m$ polinomunun derecesi $m$'dir, dolayısıyla her $t^k$ kuvveti $P_0, \dots, P_k$'nin bir bileşimidir. Demek ki $g$'nin gerçek kısmının ve sanal kısmının bütün momentleri 0'dır. @prop:sw-moments gereğince $g = 0$'dır.
 :::
 
 Toplama kaç terim gerekir? @eq:bsfn-spherical-bound gereğince, $1 \cdot 3 \cdots (2n + 1)$ çarpımı $r^n$'yi yener yenmez terimler küçülür. Bu, $r$'den biraz büyük $n$ için olur. Demek ki yarıçapı $r$ olan bir yuvar, dalga sayısı 1 olan bir düzlem dalganın yaklaşık $r$ farklı terimini “görür”. Fizikte $n = 0, 1, 2$ olan terimlerin adları $s$, $p$ ve $d$ dalgalarıdır. Küçük bir topa rastlayan yavaş bir parçacık için $r$ küçüktür ve top neredeyse yalnızca $s$ dalgasını saçar.

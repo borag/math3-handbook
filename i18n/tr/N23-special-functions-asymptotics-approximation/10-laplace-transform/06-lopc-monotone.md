@@ -15,7 +15,7 @@ Her mertebeden türevi olan bir $F : (0, \infty) \to \mathbb{R}$ fonksiyonu şun
 $$ (-1)^n F^{(n)}(s) \ge 0 \qquad \text{şunların hepsi için: } s > 0 \text{ ve } n = 0, 1, 2, \dots $$ {#eq:lopc-completely-monotone}
 :::
 
-Demek ki $F$ negatif değildir, azalandır ve konvekstir, $-F'$ fonksiyonu da bu özellikleri taşır ve bu böyle sürer. $\frac1s$, $e^{-s}$ ve $\ge 0$ olan her sabit örnektir. @fig:lopc-monotone $\frac{1}{s + 1}$'i gösteriyor. $\frac1s$ fonksiyonu 1 sabit fonksiyonunun dönüşümüdür. $e^{-s}$ fonksiyonu ve pozitif sabitler, aşağıdaki biricikliğin gösterdiği gibi, $f \ge 0$ fonksiyonlarının dönüşümü değildir, ama $e^{-st}$'nin bir ölçüye göre integralleridir. $t = 1$'deki nokta kütlesi için integral $e^{-s}$, $t = 0$'daki nokta kütlesi için 1'dir.
+Demek ki $F$ negatif değildir, azalandır ve dışbükeydir, $-F'$ fonksiyonu da bu özellikleri taşır ve bu böyle sürer. $\frac1s$, $e^{-s}$ ve $\ge 0$ olan her sabit örnektir. @fig:lopc-monotone $\frac{1}{s + 1}$'i gösteriyor. $\frac1s$ fonksiyonu 1 sabit fonksiyonunun dönüşümüdür. $e^{-s}$ fonksiyonu ve pozitif sabitler, aşağıdaki biricikliğin gösterdiği gibi, $f \ge 0$ fonksiyonlarının dönüşümü değildir, ama $e^{-st}$'nin bir ölçüye göre integralleridir. $t = 1$'deki nokta kütlesi için integral $e^{-s}$, $t = 0$'daki nokta kütlesi için 1'dir.
 
 ::: figure fig:lopc-monotone {fig=n23-lopc-monotone width=0.8}
 $0 \le s \le 3$ için $F(s) = \frac{1}{s + 1}$ tümüyle monoton fonksiyonu ve ilk üç türevi: $F'(s) = -\frac{1}{(s+1)^2}$, $F''(s) = \frac{2}{(s+1)^3}$ ve $F'''(s) = -\frac{6}{(s+1)^4}$. İşaretler dönüşümlüdür ve eğrilerin her biri yön değiştirmeden 0'a yaklaşır.
@@ -86,7 +86,7 @@ $F(s) = \ln\big( 1 + \frac1s \big)$ fonksiyonunun yoğunluğu $\frac{1 - e^{-t}}
 $e^{-s^2}$ fonksiyonu $(0, \infty)$ üzerinde pozitif ve azalandır, ama tümüyle monoton değildir. İlk yanlış işaret ikinci türevdedir: $(4s^2 - 2) e^{-s^2}$, $s < \frac{1}{\sqrt2}$ için negatiftir. $s = \frac12$'de $-e^{-1/4} = -0.7788$'dir.
 :::
 
-Bernstein teoremi, işaretlerin hemen göstermediği özellikleri de verir. Tümüyle monoton bir fonksiyon, karmaşık $s$ ile integral altında aynı türev alma gereğince, $\operatorname{Re} s > 0$ için holomorf olan bir fonksiyonun kısıtlamasıdır. Bir $s > 0$ noktasında 0 ise $\mu = 0$'dır, dolayısıyla her yerde $F = 0$'dır. $\int t e^{-st} \, d\mu$ için Cauchy-Schwarz eşitsizliği de $F'(s)^2 \le F(s) F''(s)$ verir, dolayısıyla $F \ne 0$ ise $\ln F$ konvekstir. $e^{-s^2}$ fonksiyonu bu son testi hiçbir noktada geçemez.
+Bernstein teoremi, işaretlerin hemen göstermediği özellikleri de verir. Tümüyle monoton bir fonksiyon, karmaşık $s$ ile integral altında aynı türev alma gereğince, $\operatorname{Re} s > 0$ için holomorf olan bir fonksiyonun kısıtlamasıdır. Bir $s > 0$ noktasında 0 ise $\mu = 0$'dır, dolayısıyla her yerde $F = 0$'dır. $\int t e^{-st} \, d\mu$ için Cauchy-Schwarz eşitsizliği de $F'(s)^2 \le F(s) F''(s)$ verir, dolayısıyla $F \ne 0$ ise $\ln F$ dışbükeydir. $e^{-s^2}$ fonksiyonu bu son testi hiçbir noktada geçemez.
 
 ::: pitfall pit:lopc-finitely-many-signs (Sonlu sayıda işaret yetmez)
 İşaretler bütün mertebelerde doğru olmalıdır. $F(s) = \big( (1 - s)_+ \big)^{5}$ fonksiyonunun 4 mertebesine kadar sürekli türevleri vardır ve hepsinin işareti doğrudur. Ama tümüyle monoton değildir, çünkü 5. mertebeden türevi $s = 1$'de sıçrar. $s = 1$'in yakınında hiçbir onarım yardım etmez: $F$, $s \ge 1$ için 0'dır ve bir noktada 0 olan tümüyle monoton bir fonksiyon her yerde 0'dır.

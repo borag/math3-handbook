@@ -46,7 +46,7 @@ $$ j_{\nu,k} < j_{\nu+1,k} < j_{\nu,k+1} . $$
 ::: proof
 $\nu \ge 0$ için bu, @ex:frob-interlace örneğidir ve akıl yürütme $\nu > -1$ için de geçerlidir. @eq:bsfn-derivative gereğince
 $$ (x^{-\nu} J_\nu)' = -x^{-\nu} J_{\nu+1} , \qquad (x^{\nu+1} J_{\nu+1})' = x^{\nu+1} J_\nu . $$ {#eq:bsfn-two-derivatives}
-$J_\nu$'nün sıfırları basit olduğundan, birinci formül gereğince $J_\nu$ ve $J_{\nu+1}$'in ortak pozitif sıfırı yoktur. Rolle teoremi gereğince $J_\nu$'nün ardışık iki sıfırı arasında $J_{\nu+1}$'in bir sıfırı vardır. $x^{\nu+1} J_{\nu+1}(x)$ fonksiyonu, $x^{2\nu+2}$ çarpı sürekli bir fonksiyondur, dolayısıyla $\nu > -1$ için 0'da 0'dır. İkinci formül gereğince $J_\nu$'nün 0 ile $j_{\nu+1,1}$ arasında bir sıfırı ve $J_{\nu+1}$'in ardışık iki sıfırı arasında bir sıfırı vardır. Demek ki sıfırlar almaşık sıralanır ve ilki $j_{\nu,1}$'dir.
+$J_\nu$'nün sıfırları basit olduğundan, birinci formül gereğince $J_\nu$ ve $J_{\nu+1}$'in ortak pozitif sıfırı yoktur. Rolle teoremi gereğince $J_\nu$'nün ardışık iki sıfırı arasında $J_{\nu+1}$'in bir sıfırı vardır. $x^{\nu+1} J_{\nu+1}(x)$ fonksiyonu, $x^{2\nu+2}$ çarpı sürekli bir fonksiyondur, dolayısıyla $\nu > -1$ için 0'da 0'dır. İkinci formül gereğince $J_\nu$'nün 0 ile $j_{\nu+1,1}$ arasında bir sıfırı ve $J_{\nu+1}$'in ardışık iki sıfırı arasında bir sıfırı vardır. Demek ki sıfırlar dönüşümlü olarak sıralanır ve ilki $j_{\nu,1}$'dir.
 :::
 
 ## $k$ numaralı sıfır nerededir?

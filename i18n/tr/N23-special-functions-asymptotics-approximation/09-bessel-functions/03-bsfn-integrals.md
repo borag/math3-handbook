@@ -26,7 +26,7 @@ $$ \sqrt\pi \; \Gamma(\nu + \tfrac12) \sum_{m=0}^{\infty} \frac{(-1)^m}{m! \, \G
 ve integralin önündeki çarpan bunu $J_\nu(z)$'nin serisine dönüştürür.
 :::
 
-$t = \cos \theta$ ile ve $e^{izt}$'nin tek kısmının integrali 0 olduğundan, teorem şunu söyler:
+$t = \cos \theta$ ile ve $e^{izt}$'nin tek fonksiyon olan kısmının integrali 0 olduğundan, teorem şunu söyler:
 $$ J_\nu(z) = \frac{(z/2)^\nu}{\sqrt\pi \, \Gamma(\nu + \frac12)} \int_{-1}^1 e^{izt} (1 - t^2)^{\nu - 1/2} \, dt . $$ {#eq:bsfn-poisson-line}
 Demek ki $z^{-\nu} J_\nu(z)$, $[-1, 1]$ üzerindeki basit bir fonksiyonun Fourier dönüşümüdür. Gerçek $\nu > -\frac12$ için $|e^{izt}| \le e^{|\operatorname{Im} z|}$'dir ve $z = 0$'da integral $\sqrt\pi \, \Gamma(\nu + \frac12)/\Gamma(\nu + 1)$'dir. Bu, sık sık kullandığımız bir sınır verir:
 $$ |J_\nu(z)| \le \frac{|z/2|^\nu}{\Gamma(\nu + 1)} \, e^{|\operatorname{Im} z|} \qquad (\nu > -\tfrac12) . $$ {#eq:bsfn-bound}
@@ -37,7 +37,7 @@ N4'te $x > 0$ için üreteç fonksiyonu vardır (@eq:frob-generating). Bu formü
 $$ e^{z(t - 1/t)/2} = \sum_{n=-\infty}^{\infty} J_n(z) \, t^n . $$ {#eq:bsfn-generating}
 İspat için $e^{zt/2}$ ve $e^{-z/(2t)}$ serilerini çarparız. İkisi de mutlak yakınsar, dolayısıyla çift seri de mutlak yakınsar. Birinci seriden $t^{n+m}$'li ve ikincisinden $t^{-m}$'li terimler, $t^n$'nin katsayısı olarak şunu verir:
 $$ \sum_{m \ge \max(0, -n)} \frac{(-1)^m}{m! \, (n + m)!} \Big( \frac z2 \Big)^{n + 2m} = J_n(z) $$
-Burada $n + m < 0$ için $1/\Gamma(n + m + 1) = 0$'dır.
+çünkü $n + m < 0$ için $1/\Gamma(n + m + 1) = 0$'dır.
 
 $t = e^{i\theta}$ için $\frac12(t - \frac1t) = i \sin \theta$'dır ve @eq:bsfn-generating bir Fourier serisidir:
 $$ e^{iz \sin \theta} = \sum_{n=-\infty}^{\infty} J_n(z) \, e^{in\theta} , \qquad J_n(z) = \frac{1}{2\pi} \int_{-\pi}^{\pi} e^{i(z \sin \theta - n\theta)} \, d\theta . $$ {#eq:bsfn-fourier}
