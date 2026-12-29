@@ -1,0 +1,5 @@
+# The labels of figs/N23/n23-gmfn-erfc.py in Turkish.
+'$\text{upper bound}$': '$\text{üst sınır}$'
+'$\text{lower bound}$': '$\text{alt sınır}$'
+'(a)~$\operatorname{erfc}$ and its bounds': '(a)~$\operatorname{erfc}$ ve sınırları'
+'(b)~the bounds divided by $\operatorname{erfc}$': '(b)~sınırlar bölü $\operatorname{erfc}$'
