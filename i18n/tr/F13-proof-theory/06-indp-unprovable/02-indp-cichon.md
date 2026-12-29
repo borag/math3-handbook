@@ -94,7 +94,7 @@ Eşitliğin iki tarafından hiçbirinin tanımı öbürünü gerektirmez. Solda 
 $m = 19$ için $19 = 2^{2^2} + 2 + 1$ ve $H_{\omega + 1}(2) = 7$ eşitliklerini kullandık. 4'ten başlayarak tablodaki sayılar, ilki dışında, hesaplanabilecek bütün sayıların ötesindedir.
 :::
 
-Teorem yol hakkındaki soruları da cevaplar. 4'ten başlayan dizinin ordinali ne zaman $\omega^2$'ye eşittir? $(\omega^\omega, 2)$'den başlayan yürüyüş $(\omega^3, 2)$'den geçerek $(\omega^2 \cdot 3, 2)$'ye gider. @thm:ptot-hardy teoreminin 1. maddesi gereğince $\omega^2 \cdot 2$ kodundaki sayı $F_2(2) = 23$, $\omega^2$'deki sayı $F_2(23) = 402\,653\,183$'tür. Bunlar son kısımdaki tabanlardır.
+Teorem yol hakkındaki soruları da cevaplar. 4'ten başlayan dizinin ordinali ne zaman $\omega^2$'ye eşittir? $(\omega^\omega, 2)$'den başlayan yürüyüş $(\omega^3, 2)$'den geçerek $(\omega^2 \cdot 3, 2)$'ye gider. @thm:ptot-hardy teoreminin 1. maddesi gereğince $\omega^2 \cdot 2$ kodundaki sayı $F_2(2) = 23$, $\omega^2$'deki sayı $F_2(23) = 402\,653\,183$'tür. Bunlar önceki kısımdaki tabanlardır.
 
 ::: pitfall pit:indp-start-with-base (Sayı tabanın yerine geçer)
 Hardy fonksiyonu argüman olarak tabanı alır ve Goodstein dizisi 2 tabanıyla başlar. Demek ki son taban, her $m$ başlangıcı için, 2 argümanındaki bir değerdir. Başlangıç, ordinal yoluyla girer. $m$ büyüyünce ordinal yükselir, argüman ise aynı kalır.

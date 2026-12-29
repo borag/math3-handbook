@@ -40,7 +40,7 @@ $2 = b_0 \le b_1 \le b_2 \le \dots$, azalmayan herhangi bir taban dizisi olsun. 
 
 ::: exercise exr:indp-hardy-omega-one {level=2}
 
-1. $H_{\omega + 1}(2)$'yi hesaplayan yürüyüşün bütün durumlarını (kod ve sayı) yazın. 3'ten başlayan Goodstein dizisinin terimlerine ait durumları işaretleyin. Hangi durum artar ve neden?
+1. $H_{\omega + 1}(2)$'yi hesaplayan yürüyüşün bütün durumlarını (kod ve sayı) yazın. 3'ten başlayan Goodstein dizisinin terimlerine ait durumları işaretleyin. Hangi durum geriye kalır ve neden?
 2. $a, c < b$ ve $m = a b + c$ olsun. $b$ tabanında $m$'den başlayan dizinin son tabanının $2^a (b + c + 1) - 1$ olduğunu gösterin.
 3. 10 tabanında 99'dan başlayan dizinin adım sayısını bulun.
 :::

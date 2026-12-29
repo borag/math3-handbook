@@ -66,7 +66,7 @@ Her ifade için yalnızca üçüncü madde yeni bir fikir gerektirir.
 
 İkinci bir soru vardır ve onu ilkiyle karıştırmak kolaydır. Bir başlangıç alın, diyelim ki 4. $\exists k \; g(\bar{4}, k) = 0$ cümlesi doğrudur. $\mathsf{PA}$ onu ispatlar mı?
 
-İspatlar, hem de gülünç bir nedenle. $k = 3 \cdot 2^{402\,653\,211} - 3$ sayısı bir tanıktır ve kapalı terimler arasındaki doğru bir eşitlik, iki tarafı hesaplayarak ispatlanabilir. Bu ispat yazılamayacak kadar uzundur. Ama başka bir ispat vardır ve o kısadır. $\alpha$, $\varepsilon_0$'dan küçük sabit bir kodsa, $\mathsf{PA}$ $\alpha$'dan küçük kodlar boyunca sonlu ötesi tümevarımı bilir. 4'ten başlayan dizi için, hatta ordinali $\alpha$'dan küçük olan bütün diziler için böyle bir $\alpha$ yeter.
+İspatlar, hem de gülünç bir nedenle. $k = 3 \cdot 2^{402\,653\,211} - 3$ sayısı bir tanıktır ve kapalı terimler arasındaki doğru bir eşitlik, iki tarafı hesaplayarak ispatlanabilir. Bu ispat yazılamayacak kadar uzundur. Ama başka bir ispat vardır ve o kısadır. $\alpha$, $\varepsilon_0$'dan küçük sabit bir kodsa, $\mathsf{PA}$, $\alpha$'dan küçük kodlar boyunca sonlu ötesi tümevarımı bilir. 4'ten başlayan dizi için, hatta ordinali $\alpha$'dan küçük olan bütün diziler için böyle bir $\alpha$ yeter.
 
 $G(b, m, j)$, $b$ tabanında $m$'den başlayan dizinin $j$ numaralı terimi için fonksiyon sembolü olsun. Demek ki $G(b, m, 0) = m$, $G(b, m, j + 1) = B_{b + j}(G(b, m, j)) \mathbin{\dot{-}} 1$ ve $g(m, k) = G(2, m, k)$. $\hat{o}(b, m)$, $o_b(m)$'nin kodu için fonksiyon sembolü olsun.
 

@@ -68,7 +68,7 @@ Hidra bu adımda $r$ kopya çıkarsın; burada $r$ herhangi bir doğal sayıdır
 
 *Büyük ebeveynde.* $p$'nin ebeveyni $q$ olsun ve $\sigma$, $q$'nun öbür çocuklarına ait kuvvetlerin doğal toplamı olsun. $q$'nun ordinali $\sigma \oplus \omega^{\rho \oplus 1}$'di. Şimdi $\sigma \oplus \omega^\rho \cdot (r + 1)$'dir, çünkü $r + 1$ eşit dal $r + 1$ eşit terim verir. $\rho < \rho \oplus 1$'den $\omega^\rho < \omega^{\rho \oplus 1}$ elde ederiz. @prop:onot-natural-sum önermesinin 4. maddesi gereğince, $\omega^{\rho \oplus 1}$'den küçük sonlu sayıda ordinalin doğal toplamı $\omega^{\rho \oplus 1}$'den küçüktür. Demek ki $\omega^\rho \cdot (r + 1) < \omega^{\rho \oplus 1}$. Önermenin 2. maddesi gereğince $q$'nun ordinali küçülür.
 
-*Daha aşağıda.* Bir $z$ düğümünün, ordinali $\eta$'dan $\eta' < \eta$'ya inmiş bir $y$ çocuğu olsun ve $z$'de başka hiçbir şey değişmesin. $z$'nin ordinali $\sigma \oplus \omega^\eta$'dan $\sigma \oplus \omega^{\eta'}$'ne gitti; burada $\sigma$ öbür çocuklara aittir. O da küçüldü. Bunu $q$'dan köke kadarki düğümler için kullanırız. Demek ki hidranın ordinali küçülür.
+*Daha aşağıda.* Bir $z$ düğümünün, ordinali $\eta$'dan $\eta' < \eta$'ya inmiş bir $y$ çocuğu olsun ve $z$'de başka hiçbir şey değişmesin. $z$'nin ordinali $\sigma \oplus \omega^\eta$ iken $\sigma \oplus \omega^{\eta'}$ oldu; burada $\sigma$ öbür çocuklara aittir. O da küçüldü. Bunu $q$'dan köke kadarki düğümler için kullanırız. Demek ki hidranın ordinali küçülür.
 
 Sonsuz bir savaş, ordinallerin sonsuz bir azalan dizisini verirdi ve böyle bir dizi yoktur. Demek ki her savaş biter. Ancak hiç baş kalmayınca bitebilir ve o zaman yalnızca kök vardır.
 :::

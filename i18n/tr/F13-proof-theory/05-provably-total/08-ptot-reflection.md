@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$\mathsf{PA}$'nın belirli bir programın durduğunu ispatladığını varsayalım. Program durur mu? Buna son kısmın sonunda cevap verdik: evet, çünkü $\mathsf{PA}$'nın aksiyomları doğrudur. Ama bu cevap dışarıdan, elimizde $\mathbb{N}$ kümesiyle verildi. Bir aritmetik teorisi bunu kendisi söyleyebilir mi? Söylemesine izin verilirse ne kazanır?
+$\mathsf{PA}$'nın belirli bir programın durduğunu ispatladığını varsayalım. Program durur mu? Buna önceki kısmın sonunda cevap verdik: evet, çünkü $\mathsf{PA}$'nın aksiyomları doğrudur. Ama bu cevap dışarıdan, elimizde $\mathbb{N}$ kümesiyle verildi. Bir aritmetik teorisi bunu kendisi söyleyebilir mi? Söylemesine izin verilirse ne kazanır?
 
 ## İlke
 

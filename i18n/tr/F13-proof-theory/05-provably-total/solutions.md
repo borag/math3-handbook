@@ -56,7 +56,7 @@ reviewed_by: ""
 ::: answer chk:ptot-classification
 
 1. 1 numaralı öncülü. $z < 1$ parçası $z = 0$ için doğru, $z = 1$ için yanlıştır ve $1 < 3$'tür.
-2. $n$ sayısı bir ters çevirmeyle girer ve bir ters çevirme, bir adın ordinalini değiştirmez. Adın kodunu değiştirir, bu yüzden $n$ sınıra $m(n)$ sayısıyla girer.
+2. $n$ sayısı bir terslenmeyle girer ve bir terslenme, bir adın ordinalini değiştirmez. Adın kodunu değiştirir, bu yüzden $n$ sınıra $m(n)$ sayısıyla girer.
 3. Bu, verilenlerden belli olmaz. Teorem gereğince $\mathsf{PA}$, $f$ için *en az bir* programın tam olduğunu ispatlar. @prop:ptot-other-program gereğince $f$ için bazı programların ispatı yoktur ve bunların da bir zaman sınırı olabilir.
 4. Hayır. Öyle olsaydı $f$ için en az bir programın bir $F_\alpha(n + 1)$ zaman sınırı olurdu ve $F_{\varepsilon_0}$ bu fonksiyona baskındır.
 :::

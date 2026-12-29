@@ -17,20 +17,20 @@ Bunun için en iyisi kesmesiz bir türetimdir. İşte küçük bir tanesi.
 ::: example ex:ptot-ladder (Merdiven nerede biter?)
 0 sayısı 2'den küçüktür, 5 sayısı değildir. Demek ki $x < 2$ olan ve $x + 1 < 2$ olmayan bir $x$ vardır. Sekuent olarak bu şudur:
 $$ \neg \, 0 < 2 , \quad \exists x \, (x < 2 \wedge \neg \, x + 1 < 2) , \quad 5 < 2 . $$
-Bunu, @lem:gent-induction lemmasındaki tarağın bir dişi türetir. Bu dişte $\exists$ için, aşağıdan yukarıya 4, 3, 2, 1, 0 sayılarıyla beş adım vardır. $m$ sayılı adımdan sonra, parçaları $m < 2$ ve $\neg \, m + 1 < 2$ olan bir konjonksiyon gelir.
+Bunu, @lem:gent-induction lemmasındaki tarağın bir dişi türetir. Bu dişte $\exists$ için, aşağıdan yukarıya 4, 3, 2, 1, 0 sayılarıyla beş adım vardır. $m$ sayılı adımdan sonra, parçaları $m < 2$ ve $\neg \, m + 1 < 2$ olan bir tümel evetleme gelir.
 
 Son sekuentten yukarı çıkar ve doğruyu ararız. Birinci ve üçüncü formül yanlıştır, demek ki neden ikincide olmalıdır. Son adım “$x = 4$ alın” der. $4 < 2 \wedge \neg \, 5 < 2$ doğru mudur? Hayır, ilk parçası yanlıştır. Bu yüzden $4 < 2$ içeren öncüle gideriz. Orada son adım “3 alın” der ve ilk parça olan $3 < 2$ yine yanlıştır. Aynı biçimde 2'yi de geride bırakırız. Sonra adım “1 alın” der ve $1 < 2 \wedge \neg \, 2 < 2$ doğrudur. 1 tanığıyla dururuz. @fig:ptot-false-path yolu gösterir.
 :::
 
 ::: figure fig:ptot-false-path {fig=f13-ptot-false-path width=1.0}
-@ex:ptot-ladder içindeki dişin aşağıdan yukarıya geçilen yolu. Her kutuda, bütün sekuentlerde bulunmayan formüller ve kutunun ordinali vardır. Soldaki kutular varlık formülü için adımlar, sağdaki kutular bir parçası yanlış olan konjonksiyonlardır. En üstteki kutuda, örneğin doğru olduğu 1 sayısı vardır.
+@ex:ptot-ladder içindeki dişin aşağıdan yukarıya geçilen yolu. Her kutuda, bütün sekuentlerde bulunmayan formüller ve kutunun ordinali vardır. Soldaki kutular varlık formülü için adımlar, sağdaki kutular bir parçası yanlış olan tümel evetlemelerdir. En üstteki kutuda, örneğin doğru olduğu 1 sayısı vardır.
 :::
 
 Bunu işleten neydi? Her sekuentte, $\exists x$ içeren dışında bütün formüller yanlıştı. Bir kuralın altında yanlış bir formül varsa, yeni formülün de yanlış olduğu bir öncülü vardır. Demek ki her zaman devam edebiliriz. Bir aksiyoma varamayız, çünkü bir aksiyom doğru bir formül içerir. Ordinaller de düşer, bu yüzden sonsuza kadar devam edemeyiz. Tek çıkış yolu, uygun bir sayıyla $\exists x$ için bir adımdır.
 
 ## Yanlışlar yolu
 
-Şimdi bunu adlar için kesin hâle getiriyoruz. @def:gent-names tanımından, bir $h$ adının sonsuz bir türetim için sonlu bir kod olduğunu hatırlayın. $h$'den son kuralı $\operatorname{rule}(h)$, son sekuenti $\operatorname{End}(h)$, bir $o(h)$ ordinali, yalnızca hiç kesme yoksa 0 olan bir $c(h)$ sayısı ve öncüllerin $h[j]$ adları hesaplanır.
+Şimdi bunu adlar için kesin hâle getiriyoruz. @def:gent-names tanımından, bir $h$ adının sonsuz dallı bir türetim için sonlu bir kod olduğunu hatırlayın. $h$'den son kuralı $\operatorname{rule}(h)$, son sekuenti $\operatorname{End}(h)$, bir $o(h)$ ordinali, yalnızca hiç kesme yoksa 0 olan bir $c(h)$ sayısı ve öncüllerin $h[j]$ adları hesaplanır.
 
 $\mathcal{L}_A$'nın, başka serbest değişkeni olmayan, değilleme normal biçimindeki sınırlı bir $\theta(x, y)$ formülünü sabitleyin. Sınırlı bir $\forall z < t$ niceleyicisi $\forall z \, (\neg \, z < t \vee \dots)$ yerine, $\exists z < t$ de $\exists z \, (z < t \wedge \dots)$ yerine geçer. *Küçük formül* ile, $\theta$'nın bir alt formülünde serbest değişkenlerin yerine sayılar koyarak elde edilen, değer biçimindeki kapalı bir formülü kastediyoruz. Sonlu sayıda alt formül vardır ve bunların her biri, sayılar arasında bir bağıntı olarak okunduğunda ilkel özyinelemelidir. Demek ki küçük bir formülün doğru olup olmadığına, kodundan, ilkel özyinelemeli bir fonksiyon karar verir.
 
@@ -54,15 +54,15 @@ $h$, $n$ için iyi olsun.
 
 ::: proof
 
-1. $h_i$, $n$ için iyi olsun ve yolun $h_i$'de bitmediğini varsayalım. Kuralları tek tek ele alır ve @thm:gent-names teoremini kullanırız. $\operatorname{End}(h_i[j])$'nin formülleri, yan formül dışında, $\operatorname{End}(h_i)$'dedir. Demek ki yalnızca bu formüle bakmamız gerekir.
+1. $h_i$, $n$ için iyi olsun ve yolun $h_i$'de bitmediğini varsayalım. Kuralları tek tek ele alır ve @thm:gent-names teoremini kullanırız. $\operatorname{End}(h_i[j])$'nin formülleri, yardımcı formül dışında, $\operatorname{End}(h_i)$'dedir. Demek ki yalnızca bu formüle bakmamız gerekir.
 
    - *Aksiyom.* Bu olanaksızdır. Burada $X$ yoktur, bu yüzden bir aksiyom doğru bir literal içerir. $\exists y \, \theta(n, y)$ formülü bir literal değildir ve öbür bütün formüller yanlıştır.
    - *Kesme.* $c(h_i) = 0$ olduğundan bu olanaksızdır.
-   - *Tekrar.* Yan formül yoktur.
+   - *Tekrar.* Yardımcı formül yoktur.
    - *$\vee$.* Esas formül $A \vee B$ yanlış bir küçük formüldür. Demek ki $A$ ve $B$ yanlıştır ve küçüktür.
    - *$\wedge$.* Esas formül $A \wedge B$ yanlıştır. Demek ki $A$ ya da $B$ yanlıştır ve $\operatorname{next}$, yanlış olanı içeren bir öncülü alır.
-   - *$\exists$.* Esas formül yanlış bir küçük formülse onun her örneği yanlış bir küçük formüldür. Esas formül, $k$ sayısıyla $\exists y \, \theta(n, y)$ ise yan formül $\theta(n, k)$'dir. Bu, küçük bir formüldür ve yol burada bitmediği için yanlıştır.
-   - *ω-kuralı.* Esas formül, yanlış bir küçük formül olan $\forall z \, (\neg \, z < t \vee A(z))$'dir. Demek ki $A(j)$'nin yanlış olduğu bir $j < t$ vardır. O zaman $\neg \, j < t \vee A(j)$ yanlış bir küçük formüldür ve $j$ numaralı öncülün yan formülüdür.
+   - *$\exists$.* Esas formül yanlış bir küçük formülse onun her örneği yanlış bir küçük formüldür. Esas formül, $k$ sayısıyla $\exists y \, \theta(n, y)$ ise yardımcı formül $\theta(n, k)$'dir. Bu, küçük bir formüldür ve yol burada bitmediği için yanlıştır.
+   - *ω-kuralı.* Esas formül, yanlış bir küçük formül olan $\forall z \, (\neg \, z < t \vee A(z))$'dir. Demek ki $A(j)$'nin yanlış olduğu bir $j < t$ vardır. O zaman $\neg \, j < t \vee A(j)$ yanlış bir küçük formüldür ve $j$ numaralı öncülün yardımcı formülüdür.
 
    Her durumda $h_{i + 1}$, $h_i$'nin bir parçasıdır, $n$ için iyidir ve ordinali daha küçüktür. Kodlar iyi sıralıdır, bu yüzden yol sonludur. Yalnızca bir tanıkla bitebilir.
 
@@ -86,7 +86,7 @@ $\mathsf{PA}$, @eq:ptot-half cümlesini $x$ üzerinde tümevarımla ispatlar. $x
 
 *Kesmesiz ad.* Öne yedi $\mathsf{E}$ işareti koyarız. $g_0 = \mathsf{E}^7 g$ adı için $c(g_0) = 0$'dır ve ordinali, en üstünde $\omega + 9$ olan, $\omega$'nın yedi kuvvetinden oluşan bir kuledir.
 
-*Girdi.* Şimdiye kadar girdi yoktu. $n$ girdisi için, $C$ olarak @eq:ptot-half formülüyle $h = \mathsf{I}^n_C(g_0)$ ters çevirmesini alırız. Son sekuenti $\exists y \, (n = 2 \cdot y \vee n = S(2 \cdot y))$'dir ve hepsi budur. Demek ki $h$, $n$ için iyidir. Bir ters çevirme ordinali değiştirmez. Bu yüzden $o(h)$ bütün $n$ için aynı kuledir ve $n$ ile yalnızca $h$'nin kodu büyür.
+*Girdi.* Şimdiye kadar girdi yoktu. $n$ girdisi için, $C$ olarak @eq:ptot-half formülüyle $h = \mathsf{I}^n_C(g_0)$ terslenmesini alırız. Son sekuenti $\exists y \, (n = 2 \cdot y \vee n = S(2 \cdot y))$'dir ve hepsi budur. Demek ki $h$, $n$ için iyidir. Bir terslenme ordinali değiştirmez. Bu yüzden $o(h)$ bütün $n$ için aynı kuledir ve $n$ ile yalnızca $h$'nin kodu büyür.
 
 *Yol.* Yanlışlar yolunu bir programla izleriz. $n = 0, 1, \dots, 6$ için yolda $16 n + 23$ ad vardır. Sonuncudan önceki bütün kurallar tekrardır, son kural da $\lfloor n / 2 \rfloor$ sayısıyla bir $\exists$ adımıdır. $n = 6$ için 119 addan sonra 3 tanığını elde ederiz. İş, tekrarların içinde gizlidir. Bunların sayısı $n$ ile büyür, çünkü tarağın $n$ numaralı dişi, tümevarım adımını $n$ kez kullanır.
 :::
@@ -110,7 +110,7 @@ Bir ispattan bir sınıra giden yolun beş adımı vardır:
 
 1. $\mathrm{Tot}(\bar{e})$'nin $\mathsf{PA}$ içinde bir ispatı;
 2. onun için kesmesiz bir ad;
-3. bu adın $n$ girdisi için ters çevrilmesi;
+3. bu adın $n$ girdisi için terslenmesi;
 4. yeni adın, denetimli ordinalleriyle birlikte yanlışlar yolu;
 5. bu yolun uzunluğu için sınır ve ondan çalışma süresi için bir sınır.
 
@@ -127,7 +127,7 @@ $$ h(n) = \mathsf{I}_C^n(g_0) . $$
 $$ l(n) \le F_\beta(m(n) + 1) . $$ {#eq:ptot-path-length}
 Yoldaki son adın kodu en çok $G(l(n), m(n))$'dir; burada $G(i, m) = g^{(i)}(m)$, $i$ ve $m$'nin ilkel özyinelemeli bir fonksiyonudur. $k(n)$ tanığı son kuralın bir parçasıdır ve bu adın koduna ilkel özyinelemeli olarak bağlıdır. Son olarak, çalışmayı kodlayan bir $s \le k(n)$ vardır ve çalışmanın uzunluğu $s$'nin ilkel özyinelemeli bir fonksiyonudur. Demek ki çalışma süresi, $t(k) = \max \{ \operatorname{lh}(s) : s \le k \}$ ilkel özyinelemeli fonksiyonu için en çok $t(k(n))$'dir. Çalışma süresi için, ilkel özyinelemeli fonksiyonlardan ve $F_\beta$'nın bir kullanımından oluşan bir bileşke olan bir sınır bulduk. (Buradaki her ilkel özyinelemeli fonksiyonun yerine, bütün argümanlarda artan daha büyük birini koyun.) @lem:ptot-bounds gereğince bunun, $\alpha < \varepsilon_0$ olmak üzere bir $F_\alpha(n + 1)$ sınırı vardır.
 
-*Bir sınırdan bir ispata.* $e$, $f$'yi en çok $F_\alpha(n + 1)$ çalışma süresiyle hesaplasın. @prop:ptot-other-program gereğince $\mathsf{PA}$ $\mathrm{Tot}(\bar{e})$'yi ispatlamıyor olabilir. Bu yüzden $f$ için başka bir program alırız. Bu programın bir saati vardır. $n$ girdisinde önce, @eq:ptot-hardy-step kuralıyla, $(\omega^\alpha, n + 1)$'den kod 0 olana kadar yürür. $b$ sondaki sayı olsun. Sonra $e$'yi $n$ üzerinde $b$ adım çalıştırır. $e$ o zamana kadar durmuşsa $e$'nin çıktısını, durmamışsa 0 yazdırır.
+*Bir sınırdan bir ispata.* $e$, $f$'yi en çok $F_\alpha(n + 1)$ çalışma süresiyle hesaplasın. @prop:ptot-other-program gereğince $\mathsf{PA}$, $\mathrm{Tot}(\bar{e})$'yi ispatlamıyor olabilir. Bu yüzden $f$ için başka bir program alırız. Bu programın bir saati vardır. $n$ girdisinde önce, @eq:ptot-hardy-step kuralıyla, $(\omega^\alpha, n + 1)$'den kod 0 olana kadar yürür. $b$ sondaki sayı olsun. Sonra $e$'yi $n$ üzerinde $b$ adım çalıştırır. $e$ o zamana kadar durmuşsa $e$'nin çıktısını, durmamışsa 0 yazdırır.
 
 @thm:ptot-hardy gereğince $b = F_\alpha(n + 1)$. Demek ki süre her zaman yeterince uzundur ve yeni program $f$'yi hesaplar. Bu, @lem:ptot-search lemmasının şunlar için arama programıdır:
 $$ R(n, i) \colon \; \operatorname{cd}(\hat{\omega}^{\bar{\alpha}}, n + 1, i) = 0 , \qquad u(n, i) = \text{çıktı; program } e \text{, girdi } n \text{, adım sayısı } \operatorname{nb}(\hat{\omega}^{\bar{\alpha}}, n + 1, i) \text{; çıktı yoksa } 0 . $$

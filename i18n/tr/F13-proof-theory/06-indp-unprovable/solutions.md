@@ -92,7 +92,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:indp-small-ordinals
-$5 = 2^2 + 1$, $\omega^\omega + 1$'i, $6 = 2^2 + 2$, $\omega^\omega + \omega$'yı verir. $7$, $\omega^\omega + \omega + 1$'i verir. $8 = 2^{2 + 1}$, $\omega^{\omega + 1}$'i, $9$, $\omega^{\omega + 1} + 1$'i ve $10$, $\omega^{\omega + 1} + \omega$'yı verir. 6, 8 ve 10 çift sayıları limit verir.
+$5 = 2^2 + 1$ sayısı $\omega^\omega + 1$ verir; $6 = 2^2 + 2$ sayısı $\omega^\omega + \omega$ verir. $7$ sayısı $\omega^\omega + \omega + 1$ verir. $8 = 2^{2 + 1}$ sayısı $\omega^{\omega + 1}$ verir; $9$ sayısı $\omega^{\omega + 1} + 1$ ve $10$ sayısı $\omega^{\omega + 1} + \omega$ verir. 6, 8 ve 10 çift sayıları limit verir.
 :::
 
 ::: solution exr:indp-two-heads
@@ -119,7 +119,7 @@ En küçük eleman 1 ise bütün kümeler sayılır: 16. En küçük eleman 2 is
 
 ::: solution exr:indp-hardy-omega-one
 
-1. $(\omega + 1, 2) \to (\omega, 3) \to (4, 3) \to (3, 4) \to (2, 5) \to (1, 6) \to (0, 7)$. Dizinin terimleri, 2'den 7'ye kadarki tabanlarda $\omega + 1$, $\omega$, $3$, $2$, $1$, $0$'dır. $(4, 3)$ durumu artar. 3 tabanından 4 tabanına giden adımda çıkarmayı yalnızca hazırlayan limit adımından gelir.
+1. $(\omega + 1, 2) \to (\omega, 3) \to (4, 3) \to (3, 4) \to (2, 5) \to (1, 6) \to (0, 7)$. Dizinin terimleri, 2'den 7'ye kadarki tabanlarda $\omega + 1$, $\omega$, $3$, $2$, $1$, $0$'dır. $(4, 3)$ durumu geriye kalır. 3 tabanından 4 tabanına giden adımda çıkarmayı yalnızca hazırlayan limit adımından gelir.
 2. $o_b(m) = \omega \cdot a + c$'dir. @thm:indp-cichon gereğince son taban, $H_c(b) = b + c$ olmak üzere $H_{\omega \cdot a}(H_c(b))$'dir. $H_\omega(x) + 1 = 2(x + 1)$ olduğundan $H_{\omega \cdot a}$ fonksiyonu $x + 1$'i $a$ kez iki katına çıkarır. Demek ki son taban $2^a (b + c + 1) - 1$'dir.
 3. $a = c = 9$ ve $b = 10$, son taban olarak $2^9 \cdot 20 - 1 = 10\,239$ verir. Adım sayısı $10\,229$'dur.
 :::
@@ -136,16 +136,16 @@ $$ \sum_{i = 1}^c (n_i + 2) = 3 (2^c - 1) = 3 \cdot 2^c - 3 . $$
 ::: solution exr:indp-stupid
 
 1. İlk kesim zorunludur. 2 numaralı aşamada iki boyun verir ve 2 numaralı aşamada yalnızca boyunlar üzerinde başlar vardır. Demek ki @exr:indp-star-hydra alıştırmasının gösterimiyle $n_1 = 2$'dir ve bu kesimden sonra kökte üç baş ve bir boyun vardır. İkinci boyun, başların 0, 1, 2 ya da 3'ünden sonra, $n_2 \in \{3, 4, 5, 6\}$ numaralı aşamada kesilir. Adım sayısı $1 + (n_1 + 2) + (n_2 + 2) = n_2 + 7$'dir. Demek ki uzunluklar 10, 11, 12 ve 13'tür. En uzun savaş için bir boyuna dokunmadan önce kökü temizler.
-2. İlk kesimden sonra $s + 1$ numaralı aşamada $s + 1$ boyun vardır. Son alıştırmanın formülü, $n_1 = s + 1$ ile $1 + \sum_{i = 1}^{s + 1} (n_i + 2)$ olur. En kısa savaşta $n_i = s + i$'dir ve adım sayısı şudur:
+2. İlk kesimden sonra $s + 1$ numaralı aşamada $s + 1$ boyun vardır. Önceki alıştırmanın formülü, $n_1 = s + 1$ ile $1 + \sum_{i = 1}^{s + 1} (n_i + 2)$ olur. En kısa savaşta $n_i = s + i$'dir ve adım sayısı şudur:
 $$ 1 + (s + 1)(s + 2) + \frac{(s + 1)(s + 2)}{2} = 1 + \frac{3 (s + 1)(s + 2)}{2} . $$
-En uzun savaş için son alıştırmanın sınırı $n_i + 2 \le (s + 3) 2^{i - 1}$ olur; her zaman önce kökü temizlerse eşitlik vardır. Sayı şudur:
+En uzun savaş için önceki alıştırmanın sınırı $n_i + 2 \le (s + 3) 2^{i - 1}$ olur; her zaman önce kökü temizlerse eşitlik vardır. Sayı şudur:
 $$ 1 + (s + 3)(2^{s + 1} - 1) = 2^{s + 1}(s + 3) - s - 2 = B_{\omega^2}(s) - s . $$
 $s = 1$ için bu 10 ve 13 verir. En kısa savaş 2. dereceden bir polinom gibi, en uzunu ise $2^s$'den daha hızlı büyür.
 :::
 
 ::: solution exr:indp-embedding
 
-1. $S$'nin düğüm sayısı üzerinde tümevarım kullanırız. $S$'nin bir düğümü varsa ordinali 0'dır. $S$'nin kökü $r$ ve dalları $S_1, \dots, S_k$ olsun, $f$ gömme olsun ve $t = f(r)$ olsun. $S$'nin bir $x$ düğümü için $r \wedge x = r$, demek ki $t \wedge f(x) = t$. Böylece $f(x)$, $t$'nin üstündedir ya da $t$'dir. $x$ ve $y$ farklı dallardaysa $f(x) \wedge f(y) = f(x \wedge y) = t$ olur. Demek ki $f(x)$ ve $f(y)$, $t$'deki farklı dallardadır. Aynı daldaysalar $x \wedge y \ne r$ ve $f(x) \wedge f(y) \ne t$ olur, demek ki görüntüleri aynı daldadır. Demek ki $f$, $S_i$ ağaçlarını $t$'deki farklı $T_1, \dots, T_k$ dallarına gömer. $\operatorname{ord}$ ordinali göstermek üzere, hipotez gereğince $\operatorname{ord}(S_i) \le \operatorname{ord}(T_i)$ olur. Doğal toplam her yerde artandır, demek ki
+1. $S$'nin düğüm sayısı üzerinde tümevarım kullanırız. $S$'nin bir düğümü varsa ordinali 0'dır. $S$'nin kökü $r$ ve dalları $S_1, \dots, S_k$ olsun, $f$ gömme olsun ve $t = f(r)$ olsun. $S$'nin bir $x$ düğümü için $r \wedge x = r$, demek ki $t \wedge f(x) = t$. Böylece $f(x)$, $t$'nin üstündedir ya da $t$'dir. $x$ ve $y$ farklı dallardaysa $f(x) \wedge f(y) = f(x \wedge y) = t$ olur. Demek ki $f(x)$ ve $f(y)$, $t$'deki farklı dallardadır. Aynı daldaysalar $x \wedge y \ne r$ ve $f(x) \wedge f(y) \ne t$ olur, demek ki görüntüleri aynı daldadır. Demek ki $f$, $S_i$ ağaçlarını $t$'deki farklı $T_1, \dots, T_k$ dallarına gömer. $\operatorname{ord}$ ordinali göstermek üzere, hipotez gereğince $\operatorname{ord}(S_i) \le \operatorname{ord}(T_i)$ olur. Doğal toplam her teriminde artandır, demek ki
 $$ \operatorname{ord}(S) = \omega^{\operatorname{ord}(S_1)} \oplus \dots \oplus \omega^{\operatorname{ord}(S_k)} \le \omega^{\operatorname{ord}(T_1)} \oplus \dots \oplus \omega^{\operatorname{ord}(T_k)} \le \beta , $$
    burada $\beta$, $t$ düğümünün $T$'deki ordinalidir. $y$, $x$'in ordinali $\eta$ olan bir çocuğuysa $x$'in ordinali en az $\omega^\eta \ge \eta$'dır. Demek ki $t$'den köke kadar ordinaller düşmez ve $\beta \le \operatorname{ord}(T)$ olur.
 2. $S$ iki başlı bir kök, $T$ de üç düğümlü ve kökü bir ucunda olan bir yol olsun. Ordinaller $2$ ve $\omega$'dır. $T$'de hiçbir düğümün iki dalı yoktur, demek ki $S$ gömülemez.
@@ -159,7 +159,7 @@ $$ \operatorname{ord}(S) = \omega^{\operatorname{ord}(S_1)} \oplus \dots \oplus 
 :::
 
 ::: solution exr:indp-pigeonhole-formulas
-$\mathsf{PA}$ içinde çalışın. Hipotezlerin geçerli olduğunu ve hiçbir $i < c$ için $A(x) \wedge F(x, i)$ formülünün sınırsız olmadığını varsayın. Demek ki her $i < c$ için, hiçbir $x > y$ $A(x) \wedge F(x, i)$'yi sağlamayacak biçimde bir $y$ vardır. $j$ üzerinde tümevarımla şunu gösteririz: *$j \le c$ ise öyle ortak bir $y$ vardır ki bütün $i < j$ için hiçbir $x > y$ $A(x) \wedge F(x, i)$'yi sağlamaz.* $j = 0$ için $y = 0$ alın. $j$'den $j + 1$'e geçerken $j$ için olan $y$ ile yalnızca $i = j$ için olan $y$'nin büyüğünü alın.
+$\mathsf{PA}$ içinde çalışın. Hipotezlerin geçerli olduğunu ve hiçbir $i < c$ için $A(x) \wedge F(x, i)$ formülünün sınırsız olmadığını varsayın. Demek ki her $i < c$ için, hiçbir $x > y$ için $A(x) \wedge F(x, i)$ sağlanmayacak biçimde bir $y$ vardır. $j$ üzerinde tümevarımla şunu gösteririz: *$j \le c$ ise öyle ortak bir $y$ vardır ki bütün $i < j$ için hiçbir $x > y$ için $A(x) \wedge F(x, i)$ sağlanmaz.* $j = 0$ için $y = 0$ alın. $j$'den $j + 1$'e geçerken $j$ için olan $y$ ile yalnızca $i = j$ için olan $y$'nin büyüğünü alın.
 
 $j = c$ için, bütün $i < c$ için iş gören bir $y$ vardır. $A$ sınırsız olduğundan $A(x)$'i sağlayan bir $x > y$ vardır. Bunun, $F(x, i)$ olan bir $i < c$'si vardır ve bu bir çelişkidir.
 

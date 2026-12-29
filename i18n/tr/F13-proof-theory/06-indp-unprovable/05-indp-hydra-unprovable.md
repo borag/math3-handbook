@@ -54,7 +54,7 @@ $$ B_\lambda(n) = B_{\lambda[n]}(n + 1) \ge H_{\lambda[n]}(n + 1) > H_{\lambda[n
 
 Bir hidra, kod numarası olan sonlu bir nesnedir; sonlu sayıda adımı olan bir savaş da öyledir. Bir kesim, kod numaraları üzerinde ilkel özyinelemeli bir işlemdir. Demek ki “$h$'den 1 numaralı aşamada başlayan, sağdaki başla yapılan savaş $k$ adım sonra bitmiştir” ifadesi, $\mathsf{PRA}$'nın niceleyicisiz bir $r(h, k) = 0$ formülüdür.
 $$ \forall h \, \exists k \; r(h, k) = 0 $$ {#eq:indp-hydra-right}
-cümlesi, Herkül'ün 1 numaralı aşamadan başlayan bütün savaşları bu stratejiyle kazandığını söyler. Bütün stratejiler için birlikte, son kısmın sonlu sınırını kullanırız. *Her $h$ hidrası için öyle bir $k$ sayısı vardır ki $h$'den 1 numaralı aşamada başlayan her savaş en çok $k$ adım sonra bitmiştir*. Bu da bir aritmetik cümlesidir, çünkü $k$ adımlı savaşlar sonlu sayıda sonlu nesnedir.
+cümlesi, Herkül'ün 1 numaralı aşamadan başlayan bütün savaşları bu stratejiyle kazandığını söyler. Bütün stratejiler için birlikte, önceki kısmın sonlu sınırını kullanırız. *Her $h$ hidrası için öyle bir $k$ sayısı vardır ki $h$'den 1 numaralı aşamada başlayan her savaş en çok $k$ adım sonra bitmiştir*. Bu da bir aritmetik cümlesidir, çünkü $k$ adımlı savaşlar sonlu sayıda sonlu nesnedir.
 
 ::: theorem thm:indp-hydra-unprovable (Hidra ve $\mathsf{PA}$) {lean="none: Mathlib has no Peano arithmetic with its proofs"}
 $h_n$, kodu $e_{n + 1} + n$ olan sıralı hidra olsun: $n + 3$ ayrıtlı bir yol ve onun sağında, kökte $n$ baş. $h_n$'den 1 numaralı aşamada başlayan, sağdaki başla yapılan savaş, $F_{\varepsilon_0}(n)$'den büyük bir aşamada biter.

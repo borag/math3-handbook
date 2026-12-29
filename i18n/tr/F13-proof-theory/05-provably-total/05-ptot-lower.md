@@ -10,9 +10,9 @@ $F_{\omega^\omega}(5)$, hiçbir makinenin asla yazdıramayacağı bir sayıdır.
 
 ## Bir formül olarak grafik
 
-$F_\alpha$'nın tanımı ordinaller boyunca bir özyinelemedir ve bir aritmetik formülü kendisine gönderme yapamaz. Ama bir formül sonlu bir hesaplamadan söz edebilir. Son kısmın yürüyüşleri böyle hesaplamalardır ve adımları basittir.
+$F_\alpha$'nın tanımı ordinaller boyunca bir özyinelemedir ve bir aritmetik formülü kendisine gönderme yapamaz. Ama bir formül sonlu bir hesaplamadan söz edebilir. Önceki kısmın yürüyüşleri böyle hesaplamalardır ve adımları basittir.
 
-$\mathsf{PRA}$'da kodlar sayılardır; $a[n]$ elemanı, toplam ve kuvvet de fonksiyon sembolleridir (@prop:onot-arithmetization). @eq:ptot-hardy-step kuralı bir $(a, n)$ durumundan sonraki durumu yapar. Kural $(0, n)$ durumlarını olduğu gibi bıraksın. Bu, ikililer üzerinde ilkel özyinelemeli bir fonksiyondur, yinelemesi de öyledir. Dolayısıyla öyle $\operatorname{cd}$ ve $\operatorname{nb}$ fonksiyon sembolleri vardır ki
+$\mathsf{PRA}$'da kodlar sayılardır; $a[n]$ elemanı, toplam ve kuvvet de fonksiyon sembolleridir (@prop:onot-arithmetization). @eq:ptot-hardy-step kuralı bir $(a, n)$ durumundan sonraki durumu verir. Kural $(0, n)$ durumlarını olduğu gibi bıraksın. Bu, ikililer üzerinde ilkel özyinelemeli bir fonksiyondur, yinelemesi de öyledir. Dolayısıyla öyle $\operatorname{cd}$ ve $\operatorname{nb}$ fonksiyon sembolleri vardır ki
 $$ \bigl( \operatorname{cd}(a, n, i), \; \operatorname{nb}(a, n, i) \bigr) \quad \text{ikilisi şu durumdur: } i \text{ adım sonrası, başlangıç } (a, n) . $$ {#eq:ptot-states}
 Örneğin @ex:ptot-hardy-walk içindeki yürüyüşte $\operatorname{cd}(\omega^2, 1, 4) = \omega$ ve $\operatorname{nb}(\omega^2, 1, 4) = 3$'tür. Şimdi şu kısaltmaları kullanırız:
 $$ \begin{aligned} H_a(n) = y \quad &\text{şunun kısaltmasıdır:} \quad \exists i \, \bigl( \operatorname{cd}(a, n, i) = 0 \wedge \operatorname{nb}(a, n, i) = y \bigr) , \\ F_a(n) = y \quad &\text{şunun kısaltmasıdır:} \quad H_{\hat{\omega}^a}(n) = y . \end{aligned} $$ {#eq:ptot-graph}
@@ -56,7 +56,7 @@ $\varepsilon_0$'dan küçük her $\alpha$ kodu için $\mathsf{PA} \vdash D(\bar{
 *$D$ ilerleyicidir.* $\mathsf{PA}$ içinde çalışırız. $a$, bütün $b \prec a$ için $D(b)$'nin geçerli olduğu bir kod olsun. $D(a)$'yı gösteririz; bunun için $n$ verilsin.
 
 - $a = 0$ ise $i = 0$ iş görür.
-- $a = b + 1$ ise sonraki durum $(b, n + 1)$'dir. $n + 1$ sayısı için $D(b)$ gereğince oradan başlayan yürüyüş bir $i$ adım sonra biter. Demek ki $(a, n)$'den başlayan yürüyüş $i + 1$ adım sonra biter.
+- $a = b + 1$ ise sonraki durum $(b, n + 1)$'dir. $n + 1$ sayısı için $D(b)$ gereğince oradan başlayan yürüyüş, bir $i$ sayısı için, $i$ adım sonra biter. Demek ki $(a, n)$'den başlayan yürüyüş $i + 1$ adım sonra biter.
 - $a$ bir limitse sonraki durum, $a[n] \prec a$ olmak üzere $(a[n], n)$'dir. $n$ sayısı için $D(a[n])$ gereğince yürüyüş yine biter.
 
 Demek ki @def:onot-ti-schema anlamında $\mathsf{PA} \vdash \mathrm{Prog}(D)$.
@@ -66,7 +66,7 @@ Demek ki @def:onot-ti-schema anlamında $\mathsf{PA} \vdash \mathrm{Prog}(D)$.
 *Bir program.* $R(n, i)$, $\operatorname{cd}(\hat{\omega}^{\bar\alpha}, n, i) = 0$ formülü olsun ve $u(n, i) = \operatorname{nb}(\hat{\omega}^{\bar\alpha}, n, i)$ olsun. @lem:ptot-search lemmasının $e$ programı, kod 0 olana kadar yürür ve sayıyı yazdırır. @thm:ptot-hardy gereğince $F_\alpha$'yı hesaplar. Lemma ve ispatın ilk kısmı gereğince $\mathsf{PA} \vdash \mathrm{Tot}(\bar{e})$. $H_\alpha$ için $\hat{\omega}^{\bar\alpha}$ yerine $\bar\alpha$ alın.
 :::
 
-Asıl iş nerededir? $D(a)$ formülü bütün $\alpha$ için aynıdır ve kısadır: bir $\forall$ ve bir $\exists$. $D$'nin ilerleyici olduğu birkaç satırdır. Asıl iş $\mathrm{TI}(\beta + 1, D)$'dedir. Bunun Bölüm 4'teki ispatı $D$'nin yerine önce $D'$ sıçramasını, sonra $D''$'yü koyar ve böyle devam eder. Her sıçrama tümevarım formülüne niceleyiciler ekler. Daha yüksek bir kuvvet kulesi olan bir $\alpha$ için daha çok sıçrama gerekir. Demek ki her $\alpha$ için bir ispat vardır ve bu ispatlardaki niceleyiciler için ortak bir sınır yoktur. $\forall a \, D(a)$ cümlesinin bir ispatını elde etmeyiz ve @sec:ptot-classification kısmında hiç olmadığını göreceğiz.
+Asıl iş nerededir? $D(a)$ formülü bütün $\alpha$ için aynıdır ve kısadır: bir $\forall$ ve bir $\exists$. $D$'nin ilerleyici olduğunun ispatı birkaç satırdır. Asıl iş $\mathrm{TI}(\beta + 1, D)$'dedir. Bunun Bölüm 4'teki ispatı $D$'nin yerine önce $D'$ sıçramasını, sonra $D''$'yü koyar ve böyle devam eder. Her sıçrama tümevarım formülüne niceleyiciler ekler. Daha yüksek bir kuvvet kulesi olan bir $\alpha$ için daha çok sıçrama gerekir. Demek ki her $\alpha$ için bir ispat vardır ve bu ispatlardaki niceleyiciler için ortak bir sınır yoktur. $\forall a \, D(a)$ cümlesinin bir ispatını elde etmeyiz ve @sec:ptot-classification kısmında hiç olmadığını göreceğiz.
 
 ## Aynı şey, kodlar olmadan
 

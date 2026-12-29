@@ -91,7 +91,7 @@ func fit(v *big.Int, bits int) (*big.Int, error) {
 }
 ```
 
-Testler neleri kapsar? Normu en çok 5 olan kodlar için $F_\alpha(n)$'yi hesaplamanın üç yolunu karşılaştırırlar: `Fast` fonksiyonu, tanımın üç denklemi ve $\omega^\alpha$'dan başlayan Hardy yürüyüşü. Sonlu $\alpha$ için $n \le 13$, öbür kodlar için $n \le 3$ ve sınır olarak 5000 denklemle, karşılaştırılacak 73 $(\alpha, n)$ ikilisi vardır. Üç yolun hepsi bunların tümünde uyuşur. $\alpha \ge 3$ ve en çok 6 olan bir norm için, $1 \le n \le 2$ olan yalnızca dört değerin en çok $2^{30}$ ikili basamağı vardır: $F_3(1)$, $F_3(2)$, $F_\omega(1)$ ve $F_\omega(2)$. Program $F_3(2)$'yi bütün basamaklarıyla hesaplar ve @eq:ptot-f3-of-2 ile karşılaştırır.
+Testler neleri kapsar? Normu en çok 5 olan kodlar için $F_\alpha(n)$'yi hesaplamanın üç yolunu karşılaştırırlar: `Fast` fonksiyonu, tanımın üç denklemi ve $\omega^\alpha$'dan başlayan Hardy yürüyüşü. Sonlu $\alpha$ için $n \le 13$, öbür kodlar için $n \le 3$ ve sınır olarak 5000 denklemle, karşılaştırılacak 73 $(\alpha, n)$ ikilisi vardır. Üç yolun hepsi bunların tümünde uyuşur. Normu en çok 6 olan $\alpha \ge 3$ kodları için, $1 \le n \le 2$ olan yalnızca dört değerin en çok $2^{30}$ ikili basamağı vardır: $F_3(1)$, $F_3(2)$, $F_\omega(1)$ ve $F_\omega(2)$. Program $F_3(2)$'yi bütün basamaklarıyla hesaplar ve @eq:ptot-f3-of-2 ile karşılaştırır.
 
 Bu, hiyerarşinin çok küçük bir parçasıdır. @thm:ptot-domination teoreminin testi, normu en çok 5 olan kodları, $n \le 8$'i ve en çok 5000 ikili basamaklı değerleri alır. Geriye 28 karşılaştırma kalır. $\alpha \ge \omega + 1$ ve $n \ge 1$ için hiçbir test $F_\alpha$'nın bir değerine dokunmaz. Bir bilgisayarın yardım ettiği yer $F_\alpha$'nın tablosu değildir. Bilgisayar yürüyüşlerde yardım eder.
 
