@@ -1,0 +1,8 @@
+# The labels of figs/F13/f13-ptot-false-path.py in Turkish.
+'step for $\exists$': '$\exists$ için adım'
+'step for $\wedge$, first part false': '$\wedge$ için adım, ilk parça yanlış'
+'take $x = 4$': '$x = 4$ alın'
+'take $x = 3$': '$x = 3$ alın'
+'take $x = 2$': '$x = 2$ alın'
+'take $x = 1$': '$x = 1$ alın'
+'$1 < 2 \; \wedge \; \neg \, 2 < 2 \; \text{ is true}$': '$1 < 2 \; \wedge \; \neg \, 2 < 2 \; \text{ doğru}$'

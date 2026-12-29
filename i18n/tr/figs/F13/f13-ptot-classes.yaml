@@ -1,0 +1,5 @@
+# The labels of figs/F13/f13-ptot-classes.py in Turkish.
+'total and computable': 'tam ve hesaplanabilir'
+'provably total in $\mathsf{PA}$': '$\mathsf{PA}$''da ispatlanabilir tam'
+'time bound below $\omega^\omega$': 'zaman sınırı $< \omega^\omega$'
+'primitive recursive': 'ilkel özyinelemeli'
