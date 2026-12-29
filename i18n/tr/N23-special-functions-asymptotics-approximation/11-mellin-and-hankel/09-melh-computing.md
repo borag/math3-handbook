@@ -48,7 +48,7 @@ $x = e^u$ ve $y = e^w$ olsun. O zaman
 $$ \mathcal{H}_\nu f(e^w) = \int_{-\infty}^\infty f(e^u) \, e^{2u} \, J_\nu(e^{u + w}) \, du . $$ {#eq:melh-correlation}
 Çekirdek yalnızca $u + w$'ye bağlıdır. $0 \le j, k < N$ için $u_j = u_0 + jh$ ve $w_k = w_0 + kh$ ile yamuk kuralı şunu verir:
 $$ \mathcal{H}_\nu f(e^{w_k}) \approx \sum_{j=0}^{N-1} a_j \, b_{j+k} , \qquad a_j = h \, f(e^{u_j}) \, e^{2u_j} , \quad b_m = J_\nu(e^{u_0 + w_0 + mh}) . $$ {#eq:melh-discrete-hankel}
-$J_\nu$'nün $N^2$ değil, yalnızca $2N - 1$ değeri gerekir. $a_j$'yi çevrimsel bir dizinin $-j$ yerine koyarsak toplam çevrimsel bir evrişim olur ve üç Fourier dönüşümü onu hesaplar. Dizinin en az $2N - 1$ yeri olmalı, boş yerler sıfırlarla doldurulmalıdır; böylece hiçbir indis başa dönüp yanlış bir değere rastlamaz.
+$J_\nu$'nün $N^2$ değil, yalnızca $2N - 1$ değeri gerekir. $a_j$'yi dairesel bir dizinin $-j$ yerine koyarsak toplam bir dairesel evrişim olur ve üç Fourier dönüşümü onu hesaplar. Dizinin en az $2N - 1$ yeri olmalı, boş yerler sıfırlarla doldurulmalıdır; böylece hiçbir indis başa dönüp yanlış bir değere rastlamaz.
 
 ```go file=examples/N23/mellin/grid.go region=hankel
 size := 1

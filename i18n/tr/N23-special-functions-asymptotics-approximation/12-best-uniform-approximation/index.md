@@ -12,9 +12,9 @@ Bir programın $-1 \le x \le 1$ için $e^x$'i iki çarpma işlemiyle hesaplamas�
 $[-1, 1]$ üzerinde, 2. dereceden iki $p$ polinomu için $e^x - p(x)$ hatası. Kesikli eğri $1 + x + \frac{x^2}{2}$'ye aittir ve $0.2183$'te biter. Düz çizgili eğri en iyi polinoma aittir. İşaretli dört noktada, $-1$, $-0.4370$, $0.5601$ ve $1$'de, dönüşümlü işaretlerle $\pm 0.04502$ değerlerini alır.
 :::
 
-En iyi polinomun hatası, iki yatay seviyeye dönüşümlü işaretlerle dört kez değer. Chebyshev bu düzeni polinomlar için buldu ve N3'te bunun bir ispatı vardır. Bu bölüm, düzenin nereye kadar geçerli olduğunu sorar. Hangi fonksiyon uzaylarında her sürekli fonksiyonun tam olarak bir en iyi yaklaşımı vardır? Cevap, sıfırların sayısı üzerine bir koşuldur ve böyle uzaylarda dönüşümlü işaretler geri gelir.
+En iyi polinomun hatası, iki yatay seviyeye dönüşümlü işaretlerle dört kez değer. Chebyshev bu örüntüyü polinomlar için buldu ve N3'te bunun bir ispatı vardır. Bu bölüm, örüntünün nereye kadar geçerli olduğunu sorar. Hangi fonksiyon uzaylarında her sürekli fonksiyonun tam olarak bir en iyi yaklaşımı vardır? Cevap, sıfırların sayısı üzerine bir koşuldur ve böyle uzaylarda dönüşümlü işaretler geri gelir.
 
-Bu düzen, en iyi yaklaşımı betimlemekten fazlasını yapar. Bütün öteki yaklaşımların hatası için bir alt sınır verir, ayrıca geometrik bir seri gibi yakınsayan bir yöntem verir. $[-1, 1]$ üzerinde küçük olan bir polinomun dışarıda neden bir Chebyshev polinomundan daha hızlı büyüyemeyeceğini açıklar. Bölümün sonunda polinomların yerine polinomların oranlarını koyarız. O zaman $|x|$ için hata, $\frac1n$ büyüklüğünden $3 e^{-\sqrt n}$'den küçük bir değere düşer.
+Bu örüntü, en iyi yaklaşımı betimlemekten fazlasını yapar. Bütün öteki yaklaşımların hatası için bir alt sınır verir, ayrıca geometrik bir seri gibi yakınsayan bir yöntem verir. $[-1, 1]$ üzerinde küçük olan bir polinomun dışarıda neden bir Chebyshev polinomundan daha hızlı büyüyemeyeceğini açıklar. Bölümün sonunda polinomların yerine polinomların oranlarını koyarız. O zaman $|x|$ için hata, $\frac1n$ büyüklüğünden $3 e^{-\sqrt n}$'den küçük bir değere düşer.
 
 ## Hedefler
 

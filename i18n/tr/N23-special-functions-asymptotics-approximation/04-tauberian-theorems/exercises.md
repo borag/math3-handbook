@@ -63,8 +63,8 @@ $f$, $[-\pi, \pi]$ üzerinde sınırlı $V$ değişimli karmaşık bir fonksiyon
 ::: exercise exr:taub-closure-l2 {level=2}
 $k \in L^2(\mathbb{R})$ olsun ve $\hat k$, $L^2(\mathbb{R})$'deki Fourier dönüşümü olsun (@thm:plch-plancherel).
 
-1. $k(\cdot - y)$, $y \in \mathbb{R}$, ötelemelerinin sonlu doğrusal birleşimlerinin ancak ve ancak hemen her $\xi$ için $\hat k(\xi) \ne 0$ ise $L^2(\mathbb{R})$'de yoğun olduğunu gösterin. Bütün ötelemelere dik olan bir $g$ fonksiyonu kullanın.
-2. $k$, $[0, 1]$'in gösterge fonksiyonu olsun. Ötelemelerinin doğrusal birleşimleri $L^2(\mathbb{R})$'de yoğun mudur? $L^1(\mathbb{R})$'de yoğun mudur?
+1. $k(\cdot - y)$, $y \in \mathbb{R}$, ötelemelerinin sonlu doğrusal bileşimlerinin ancak ve ancak hemen her $\xi$ için $\hat k(\xi) \ne 0$ ise $L^2(\mathbb{R})$'de yoğun olduğunu gösterin. Bütün ötelemelere dik olan bir $g$ fonksiyonu kullanın.
+2. $k$, $[0, 1]$'in gösterge fonksiyonu olsun. Ötelemelerinin doğrusal bileşimleri $L^2(\mathbb{R})$'de yoğun mudur? $L^1(\mathbb{R})$'de yoğun mudur?
 :::
 
 ::: exercise exr:taub-pi-psi {level=2}

@@ -26,6 +26,6 @@ Bir Hilbert uzayında en iyi yaklaşım ortogonal izdüşümdür. Doğrusaldır 
 
 ## Başka kitaplar
 
-Cheney'in kitabı [@cheney1966], doğrusal ailelere ve rasyonel fonksiyonlara, algoritmalarla birlikte, klasik bir giriştir. Trefethen'in kitabı [@trefethen2019] aynı hikâyeyi hesap yönünden anlatır. Bu kitabın Bölüm 10'u en iyi yaklaşım, Bölüm 23 ile 25 arası ise rasyonel fonksiyonlar hakkındadır. Doğrudan ve ters teoremleri ve spline'ları içeren sistematik bir teori için bkz. [@devorelorentz1993].
+Cheney'in kitabı [@cheney1966], doğrusal ailelere ve rasyonel fonksiyonlara, algoritmalarla birlikte, klasik bir giriştir. Trefethen'in kitabı [@trefethen2019] aynı hikâyeyi hesap yönünden anlatır. Bu kitabın Bölüm 10'u en iyi yaklaşım, Bölüm 23-25 ise rasyonel fonksiyonlar hakkındadır. Doğrudan ve ters teoremleri ve spline'ları içeren sistematik bir teori için bkz. [@devorelorentz1993].
 
 Mathlib'de [@mathlib2026] sıfırları ve ekstrem noktalarıyla Chebyshev polinomları, baş katsayı için sınır (`Polynomial.Chebyshev.leadingCoeff_le_of_forall_abs_le_one`) ve bütün aralıkta sınırlı olan gerçek polinomlar için @thm:chba-growth sınırı (`Polynomial.Chebyshev.eval_iterate_derivative_le_of_forall_abs_le_one`) vardır. Haar uzayı, alternasyon üzerine bir teorem ve rasyonel yaklaşım üzerine bir teorem bulamadık.

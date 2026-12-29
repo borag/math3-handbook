@@ -16,7 +16,7 @@ Hata $-1$, $t$, $1$ noktalarında $d$, $-d$, $d$ değerlerini alır ve $-d$ ile 
 
 Başka bir $q$ doğrusu daha iyi olabilir mi? $p(x) = c + sx$ olsun ve üç noktada $|e^x - q(x)| < d$ olduğunu varsayalım. O zaman $q - p = (e^x - p) - (e^x - q)$, orada $e^x - p$'nin işaretlerini, yani $+$, $-$, $+$ işaretlerini alır. Bir doğru bunu yapamaz. Demek ki $p$ en iyi doğrudur ve $E_1(e^x) = 0.278802$'dir.
 
-Bu kısa ispat üç olgu kullandı: üç noktada dönüşümlü işaretli bir hata, hatanın oradaki büyüklüğü ve doğruların bir özelliği. 0 olmayan bir doğrunun en çok bir sıfırı vardır. $\mathcal{P}_n$ için aynı ispat $n + 2$ noktayla geçerlidir. @fig:chba-exponential şeklindeki dört noktayla $E_2(e^x) = 0.0450174$ verir.
+Bu kısa ispat üç olgu kullandı: üç noktada dönüşümlü işaretli bir hata, hatanın oradaki büyüklüğü ve doğruların bir özelliği. 0 olmayan bir doğrunun en çok bir sıfırı vardır. $\mathcal{P}_n$ için aynı ispat $n + 2$ noktayla geçerlidir. @fig:chba-exponential içindeki dört noktayla $E_2(e^x) = 0.0450174$ verir.
 
 ## Sorduklarımız
 

@@ -56,11 +56,11 @@ $\cos 2\pi x$ gerçek kısmı sınırlıdır ve düzgün süreklidir, dolayısı
 Teoremin $h$ içermeyen, denk bir biçimi vardır. Bir fonksiyonun $k(\cdot - y)$ ötelemeleri hakkındadır.
 
 ::: theorem thm:taub-closure (Ötelemeler üzerine Wiener teoremi) {lean="none: Mathlib has no theorem of Wiener on the closed span of translates in L^1"}
-$k \in L^1(\mathbb{R})$ olsun. $k(\cdot - y)$, $y \in \mathbb{R}$, ötelemelerinin karmaşık katsayılı sonlu doğrusal birleşimleri ancak ve ancak bütün $\xi \in \mathbb{R}$ için $\hat k(\xi) \ne 0$ ise $L^1(\mathbb{R})$'de yoğundur.
+$k \in L^1(\mathbb{R})$ olsun. $k(\cdot - y)$, $y \in \mathbb{R}$, ötelemelerinin karmaşık katsayılı sonlu doğrusal bileşimleri ancak ve ancak bütün $\xi \in \mathbb{R}$ için $\hat k(\xi) \ne 0$ ise $L^1(\mathbb{R})$'de yoğundur.
 :::
 
 ::: proof
-*Bir sıfır yoğunluğu engeller.* $\hat k(\xi_0) = 0$ olsun. $k(\cdot - y)$'nin dönüşümü $e^{-2\pi i y \xi} \hat k(\xi)$'dir, dolayısıyla her $v$ doğrusal birleşiminin dönüşümü $\xi_0$'da 0'dır. $g(x) = e^{2\pi i x \xi_0} F_1(x)$ için $\hat g(\xi_0) = 1$'dir. Demek ki her $v$ için $1 = |\hat g(\xi_0) - \hat v(\xi_0)| \le \lVert g - v \rVert_1$'dir.
+*Bir sıfır yoğunluğu engeller.* $\hat k(\xi_0) = 0$ olsun. $k(\cdot - y)$'nin dönüşümü $e^{-2\pi i y \xi} \hat k(\xi)$'dir, dolayısıyla her $v$ doğrusal bileşiminin dönüşümü $\xi_0$'da 0'dır. $g(x) = e^{2\pi i x \xi_0} F_1(x)$ için $\hat g(\xi_0) = 1$'dir. Demek ki her $v$ için $1 = |\hat g(\xi_0) - \hat v(\xi_0)| \le \lVert g - v \rVert_1$'dir.
 
 *Sıfır yoksa birleşimler yoğundur.* $g \in L^1(\mathbb{R})$ ve $\varepsilon > 0$ olsun. @eq:taub-fejer-approximation ve @lem:taub-division gereğince $\lVert g - k * u \rVert_1 \le \varepsilon$ olan bir $u \in L^1(\mathbb{R})$ vardır. @thm:lsp-dense gereğince $\lVert u - v \rVert_1 \le \varepsilon$ olan bir $v$ basamak fonksiyonu vardır ve o zaman $\lVert k * u - k * v \rVert_1 \le \varepsilon \lVert k \rVert_1$'dir. Demek ki bir $[a, b)$ aralığının $v$ gösterge fonksiyonu için $k * v$'ye yaklaşmak yeter. Aralığı $\frac{b - a}{n}$ uzunluğunda $n$ tane $[y_{j-1}, y_j)$ aralığına bölün. O zaman şu geçerlidir:
 $$ (k * v)(x) - \sum_{j=1}^{n} \frac{b - a}{n} \, k(x - y_j) = \sum_{j=1}^{n} \int_{y_{j-1}}^{y_j} \big( k(x - y) - k(x - y_j) \big) \, dy . $$
@@ -97,5 +97,5 @@ $a_n = (-1)^n n$ ve $s(t) = \sum_{0 \le n \le t} a_n$ ile $h(u) = s(e^u)$ olsun.
 ::: check chk:taub-wiener
 1. $h$ sınırlı ve ölçülebilir olsun ve $x \to \infty$ iken $\int_{\mathbb{R}} e^{-|x - y|} h(y) \, dy \to 6$ olsun. $\int_x^{x+1} h(y) \, dy$'nin limiti nedir?
 2. $h$ sınırlı ve düzgün sürekli olsun. Ortalamalardan $h(x) \to c$'ye gitmek için “yavaş azalan” gibi bir koşul yine de gerekir mi?
-3. $\mathbf{1}_{[0, 1]}$'in ötelemelerinin doğrusal birleşimlerinin yoğun olmadığını @thm:taub-closure teoreminin hangi yarısı gösterir?
+3. $\mathbf{1}_{[0, 1]}$'in ötelemelerinin doğrusal bileşimlerinin yoğun olmadığını @thm:taub-closure teoreminin hangi yarısı gösterir?
 :::

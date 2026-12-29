@@ -13,7 +13,7 @@ Bir $f \colon (0, \infty) \to \mathbb{C}$ fonksiyonu ölçülebilirse ve $0 < \a
 ::: definition def:melh-transform (Mellin dönüşümü) {lean="none: Mathlib has the transform as mellin and its convergence as MellinConvergent; the tie comes with the Lean file of the volume"}
 $f$, $(0, \infty)$ üzerinde yerel integrallenebilir olsun. Onun **Mellin dönüşümü** (Mellin transform) şudur:
 $$ f^*(s) = \int_0^\infty f(x) \, x^{s-1} \, dx $$ {#eq:melh-transform}
-Bu, integralin mutlak yakınsadığı her $s \in \mathbb{C}$ için tanımlıdır. Bir $a < \operatorname{Re} s < b$ açık şeridinin bütün noktaları bu türdense ve burada $-\infty \le a < b \le \infty$ ise, böyle en büyük şeride $f$'nin **temel şerit**i (fundamental strip) denir.
+Bu, integralin mutlak yakınsadığı her $s \in \mathbb{C}$ için tanımlıdır. Bir $a < \operatorname{Re} s < b$ açık şeridinin bütün noktaları bu türdense ve burada $-\infty \le a < b \le \infty$ ise, böyle en büyük şeride $f$ için **temel şerit** (fundamental strip) denir.
 :::
 
 Buradaki yıldız, dönüşümün adının bir parçasıdır. Bir eşlenik değildir, bir eşlenik operatör de değildir. $|x^{s-1}| = x^{\operatorname{Re} s - 1}$ olduğundan mutlak yakınsaklık yalnızca $\sigma = \operatorname{Re} s$'ye bağlıdır. $\sigma_1 \le \sigma \le \sigma_2$ için

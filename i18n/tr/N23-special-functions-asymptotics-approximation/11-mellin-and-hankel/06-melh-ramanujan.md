@@ -35,7 +35,7 @@ Fonksiyon $c$'ye bağlı değildir. $0 < c < c' < \delta$ için iki doğru aras�
 
 *Adım 2.* $0 < x < e^{-P}$ olsun ve $N \ge 0$ bir tam sayı olsun. Doğruyu $\operatorname{Re} s = -N - \frac12$'ye kaydırırız. Yatay kenarlar üzerindeki integraller önceki gibi 0'a yakınsar. Doğruların arasındaki kutuplar $0, -1, \dots, -N$'dir ve $F(s) x^{-s}$'nin $-k$'deki rezidüsü $(-1)^k \varphi(k) x^k$'dir. Yeni doğru üzerinde @eq:melh-sine gereğince $|\sin \pi s| = \cosh \pi t$'dir, dolayısıyla
 $$ \Big| \Phi(x) - \sum_{k=0}^{N} \varphi(k) (-x)^k \Big| \le \big( x e^P \big)^{N + 1/2} \, \frac{C}{2} \int_{-\infty}^\infty \frac{e^{A|t|}}{\cosh \pi t} \, dt . $$
-$A < \pi$ olduğundan integral sonludur ve $N$'ye bağlı değildir. $x e^P < 1$ olduğundan sağ taraf 0'a yakınsar. Demek ki $\Phi$, $(0, e^{-P})$ üzerinde serinin toplamıdır. [[identity-theorem]] (@thm:cif-identity) gereğince sektöre devam eden tek fonksiyondur.
+$A < \pi$ olduğundan integral sonludur ve $N$'ye bağlı değildir. $x e^P < 1$ olduğundan sağ taraf 0'a yakınsar. Demek ki $\Phi$, $(0, e^{-P})$ üzerinde serinin toplamıdır. [[identity-theorem]] (@thm:cif-identity) gereğince bu toplamın sektöre başka hiçbir holomorf devamı yoktur.
 
 *Adım 3.* $0 < \operatorname{Re} s < \delta$ olsun ve $0 < c' < \operatorname{Re} s < c'' < \delta$ olsun. @eq:melh-ramanujan-size gereğince $x \to 0+$ iken $\Phi(x) = O(x^{-c'})$ ve $x \to \infty$ iken $\Phi(x) = O(x^{-c''})$'dür. Demek ki @prop:melh-strip gereğince $\Phi^*(s)$ mutlak yakınsar. $c = \operatorname{Re} s$, $k(\xi) = F(c + 2\pi i \xi)$ ve $h(u) = \Phi(e^{-u}) e^{-cu}$ olsun. $t = 2\pi\xi$ ile @eq:melh-ramanujan-line şunu söyler:
 $$ h(u) = \int_{-\infty}^\infty k(\xi) \, e^{2\pi i u \xi} \, d\xi = \hat k(-u) . $$

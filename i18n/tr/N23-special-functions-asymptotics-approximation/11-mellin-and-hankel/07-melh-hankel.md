@@ -65,7 +65,7 @@ Demek ki bütün $m$'ler için $\int_0^\infty h(y) \, \psi_m(y) \, y \, dy = 0$'
 $$ \int_0^\infty |H|^2 \, w_1 \, du = 2 \int_0^\infty |h(y)|^2 e^{-y^2/2} \, y \, dy < \infty , \qquad \int_0^\infty H(u) \, u^m \, w_1(u) \, du = 2 \int_0^\infty h \, \psi_m \, y \, dy = 0 . $$
 Yine @thm:opol-complete gereğince hemen her yerde $H = 0$'dır. Demek ki hemen her yerde $\mathcal{H}_\nu f = U f$'dir.
 
-*Son.* Bu, 1. maddeyi ispatlar. $(0, \infty)$ içinde kompakt destekli sürekli fonksiyonlar $L^2((0, \infty), x \, dx)$'te yoğundur. $\sqrt x \, f(x)$ ve $dx$ ölçüsü için bu, @thm:lsp-dense ve 0 yakınında bir kesmedir. Demek ki $U$ tek sınırlı genişlemedir ve 2. madde ispatlanmıştır.
+*Son.* Bu, 1. maddeyi ispatlar. $(0, \infty)$ içinde kompakt destekli sürekli fonksiyonlar $L^2((0, \infty), x \, dx)$'te yoğundur. $\sqrt x \, f(x)$ ve $dx$ ölçüsü için bu, @thm:lsp-dense ve 0 yakınında bir kesmedir. Demek ki $U$'dan başka sınırlı genişleme yoktur ve 2. madde ispatlanmıştır.
 
 Madde 3 için önce $f$'nin desteği $[\frac1N, N]$ içinde olsun. Destekleri $[\frac{1}{2N}, 2N]$ içinde olan ve $L^2(x \, dx)$'te $f_j \to f$ olan sürekli $f_j$'ler vardır. Sabit $y$ için $J_\nu(xy)$ fonksiyonu $[\frac{1}{2N}, 2N]$ üzerinde sınırlıdır. Demek ki Cauchy-Schwarz eşitsizliği gereğince $f_j(x) J_\nu(xy) x$'in integralleri $f$ için olan integrale yakınsar. Bunlar $L^2$'de $U f$'ye de yakınsar, dolayısıyla integral hemen her $y$ için $U f(y)$'dir. Genel $f$ için $f \cdot 1_{[1/N, N]}$ fonksiyonları $L^2(x \, dx)$'te $f$'ye yakınsar ve $U$ süreklidir. $f$ için integral $y$'de mutlak yakınsıyorsa, $[\frac1N, N]$ üzerindeki integrallerin limitidir. $L^2$'de yakınsayan bir dizinin, hemen her yerde aynı fonksiyona yakınsayan bir alt dizisi vardır. Demek ki iki limit aynıdır.
 :::

@@ -28,7 +28,7 @@ Girdi: $f \notin V$ olmak üzere $f \in C[a, b]$, $x_0 < \dots < x_n$ noktaları
 1. $p$ ve $h$'yi @eq:chba-leveled denklemlerinden bulun ve $e = f - p$ alın.
 2. $|e(t)| = M = \lVert e \rVert$ olan bir $t \in [a, b]$ noktası bulun. $M \le (1 + \tau) |h|$ ise durun.
 3. $t$'yi noktalar kümesine alın ve bir noktayı çıkarın:
-   - $x_j < t < x_{j+1}$ ise $x_j$, $x_{j+1}$ noktalarından, $e$'nin $e(t)$ ile aynı işaretli olduğunu çıkarın;
+   - $x_j < t < x_{j+1}$ ise $x_j$, $x_{j+1}$ noktalarından, $e$'nin $e(t)$ ile aynı işaretli olduğu noktayı çıkarın;
    - $t < x_0$ ise, $e(x_0)$, $e(t)$ ile aynı işaretliyse $x_0$'ı, değilse $x_n$'yi çıkarın;
    - $t > x_n$ ise, $e(x_n)$, $e(t)$ ile aynı işaretliyse $x_n$'yi, değilse $x_0$'ı çıkarın.
 4. Yeni noktaları sırayla numaralayın ve 1. adıma gidin.

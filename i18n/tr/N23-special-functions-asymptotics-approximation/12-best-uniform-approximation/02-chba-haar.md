@@ -19,7 +19,7 @@ $B = \{ v \in V : \lVert v \rVert \le 2 \lVert f \rVert \}$ yuvarı $V$ içinde 
 :::
 
 ::: example ex:chba-many ($x$'in katları)
-$K = [0, 1]$, $V = \{ \lambda x : \lambda \in \mathbb{R} \}$ ve $f = 1$ olsun. $x = 0$'da $V$'nin her fonksiyonu 0'dır, dolayısıyla her $\lambda$ için $\lVert 1 - \lambda x \rVert \ge 1$'dir. $0 \le \lambda \le 2$ için $[0, 1]$ üzerinde $|1 - \lambda x| \le 1$'dir. Demek ki uzaklık 1'dir ve $0 \le \lambda \le 2$ olan bütün $\lambda x$ fonksiyonları en iyi yaklaşımdır. @fig:chba-haar şeklinin sol yanı bunlardan dördünü gösteriyor.
+$K = [0, 1]$, $V = \{ \lambda x : \lambda \in \mathbb{R} \}$ ve $f = 1$ olsun. $x = 0$'da $V$'nin her fonksiyonu 0'dır, dolayısıyla her $\lambda$ için $\lVert 1 - \lambda x \rVert \ge 1$'dir. $0 \le \lambda \le 2$ için $[0, 1]$ üzerinde $|1 - \lambda x| \le 1$'dir. Demek ki uzaklık 1'dir ve $0 \le \lambda \le 2$ olan bütün $\lambda x$ fonksiyonları en iyi yaklaşımdır. @fig:chba-haar içindeki resmin sol yanı bunlardan dördünü gösteriyor.
 :::
 
 Uzayın boyutu 1'dir ve fonksiyonlarının bir sıfırı vardır. Göreceğimiz gibi neden budur. Sıfırdan farklı bir sabitin hiç sıfırı yoktur ve tam olarak bir en iyi sabit vardır: $f$'nin en büyük ve en küçük değerlerinin ortalamasıdır.
@@ -82,11 +82,11 @@ Demek ki $|\lambda| \le 1$ olan bütün $\lambda v$ fonksiyonları $f$'ye en iyi
 :::
 
 ::: figure fig:chba-haar {fig=n23-chba-haar width=1}
-Birden fazla en iyi yaklaşımı olan iki uzay. (a) 1 fonksiyonu (düz) ve $\lambda = 0.5, 1, 1.5, 2$ için $\lambda x$ katları (kesikli). Her birinin $x = 0$'daki hatası 1'dir ve hiçbirinin daha büyük bir hatası yoktur. (b) $f = \sin \pi x \, (1 - |\cos \pi x|)$ fonksiyonu (düz) ve 1 ile $\cos \pi x$'in gerdiği uzaydan $\pm \cos \pi x$ en iyi yaklaşımları (kesikli). İşaretli $\pm\frac12$ noktalarındaki hatalar, bu gergi uzayının ikisi arasında kalan her fonksiyonu için $\pm 1$'dir.
+Birden fazla en iyi yaklaşımı olan iki uzay. (a) 1 fonksiyonu (düz) ve $\lambda = 0.5, 1, 1.5, 2$ için $\lambda x$ katları (kesikli). Her birinin $x = 0$'daki hatası 1'dir ve hiçbirinin daha büyük bir hatası yoktur. (b) $f = \sin \pi x \, (1 - |\cos \pi x|)$ fonksiyonu (düz) ve 1 ile $\cos \pi x$'in gerdiği uzaydan $\pm \cos \pi x$ en iyi yaklaşımları (kesikli). İşaretli $\pm\frac12$ noktalarındaki hatalar, bu gerilen uzayın ikisi arasında kalan her fonksiyonu için $\pm 1$'dir.
 :::
 
 ::: example ex:chba-cosine (Boyutu 2 olan bir uzay)
-$K = [-1, 1]$ olsun ve $V$, $1$ ile $\cos \pi x$'in gerdiği uzay olsun. $v = \cos \pi x$ fonksiyonunun $\pm \frac12$ biçiminde iki sıfırı vardır, dolayısıyla $V$ bir Haar uzayı değildir. Her $u \in V$ çift fonksiyondur, dolayısıyla @eq:chba-dependence $u(\frac12) - u(-\frac12) = 0$'dır. $g = \sin \pi x$ ile ispat $f = \sin \pi x \, (1 - |\cos \pi x|)$ verir. $|\lambda| \le 1$ olan bütün $\lambda \cos \pi x$ fonksiyonları $f$'ye en iyi yaklaşımlardır ve uzaklık 1'dir. @fig:chba-haar şeklinin sağ yanı bunlardan ikisini gösteriyor.
+$K = [-1, 1]$ olsun ve $V$, $1$ ile $\cos \pi x$'in gerdiği uzay olsun. $v = \cos \pi x$ fonksiyonunun $\pm \frac12$ biçiminde iki sıfırı vardır, dolayısıyla $V$ bir Haar uzayı değildir. Her $u \in V$ çift fonksiyondur, dolayısıyla @eq:chba-dependence $u(\frac12) - u(-\frac12) = 0$'dır. $g = \sin \pi x$ ile ispat $f = \sin \pi x \, (1 - |\cos \pi x|)$ verir. $|\lambda| \le 1$ olan bütün $\lambda \cos \pi x$ fonksiyonları $f$'ye en iyi yaklaşımlardır ve uzaklık 1'dir. @fig:chba-haar içindeki resmin sağ yanı bunlardan ikisini gösteriyor.
 :::
 
 ::: pitfall pit:chba-one-function (Bir fonksiyon yetmez)

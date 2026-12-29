@@ -47,7 +47,7 @@ $D(-q)$'nun birinci terimi zıt işaretli olduğundan, @eq:chba-mean her $q \in 
 
 Bunu varsayalım ve $u \in V$ ve $q = u - p$ olsun. $Z$ dışında $|e - q| \ge (e - q) \operatorname{sgn} e = |e| - q \operatorname{sgn} e$, $Z$ üzerinde ise $|e - q| = |q|$'dur. Demek ki $\lVert f - u \rVert_1 = \lVert e - q \rVert_1 \ge \lVert e \rVert_1 + D(q) \ge \lVert e \rVert_1$'dir.
 
-Tersine, $p$ en iyisi ve $q \in V$ olsun. $0 < t \le 1$ için $\frac{|e - tq| - |e|}{t}$ bölümünün mutlak değeri en çok $|q|$'dur. $t \to 0$ iken bu bölüm $Z$ dışında $-q \operatorname{sgn} e$'ye, $Z$ üzerinde $|q|$'ya yakınsar. Baskın yakınsaklık (@thm:mct-dominated) gereğince
+Tersine, $p$ en iyisi ve $q \in V$ olsun. $0 < t \le 1$ için $\frac{|e - tq| - |e|}{t}$ fark bölümünün mutlak değeri en çok $|q|$'dur. $t \to 0$ iken bu fark bölümü $Z$ dışında $-q \operatorname{sgn} e$'ye, $Z$ üzerinde $|q|$'ya yakınsar. Baskın yakınsaklık (@thm:mct-dominated) gereğince
 $$ 0 \le \frac{\lVert e - tq \rVert_1 - \lVert e \rVert_1}{t} \to D(q) \qquad (t \to 0+) . $$
 :::
 
@@ -63,7 +63,7 @@ $$ \lVert f - p \rVert_1 = \Big| \int_{-1}^1 f \, \operatorname{sgn} U_{n+1} \, 
 :::
 
 ::: proof
-*Madde 1.* $N = n + 2$ ve $x = \cos \theta$ olsun. İntegral, $S(\theta) = \operatorname{sgn} \sin N\theta$ ile $\int_0^\pi q(\cos \theta) \sin \theta \, S(\theta) \, d\theta$'dır. $2 \cos m\theta \sin \theta = \sin (m+1)\theta - \sin (m-1)\theta$ olduğundan, $q(\cos \theta) \sin \theta$ fonksiyonu, $1 \le j \le n + 1 = N - 1$ olan $\sin j\theta$'ların bir doğrusal birleşimidir. $\sin j\theta \, S(\theta)$ fonksiyonları çift fonksiyondur, dolayısıyla $0 < j < N$ için $I_j = \int_{-\pi}^\pi e^{ij\theta} S(\theta) \, d\theta$'nın 0 olduğunu göstermek yeter. $\theta$'yı $\frac\pi N$ kadar kaydırırız. $S(\theta + \frac\pi N) = - S(\theta)$ olduğundan ve bütün fonksiyonların periyodu $2\pi$ olduğundan $I_j = - e^{ij\pi/N} I_j$ elde ederiz. Çarpan 1 değildir, çünkü $0 < \frac{j\pi}{N} < \pi$'dir. Demek ki $I_j = 0$'dır.
+*Madde 1.* $N = n + 2$ ve $x = \cos \theta$ olsun. İntegral, $S(\theta) = \operatorname{sgn} \sin N\theta$ ile $\int_0^\pi q(\cos \theta) \sin \theta \, S(\theta) \, d\theta$'dır. $2 \cos m\theta \sin \theta = \sin (m+1)\theta - \sin (m-1)\theta$ olduğundan, $q(\cos \theta) \sin \theta$ fonksiyonu, $1 \le j \le n + 1 = N - 1$ olan $\sin j\theta$'ların bir doğrusal bileşimidir. $\sin j\theta \, S(\theta)$ fonksiyonları çift fonksiyondur, dolayısıyla $0 < j < N$ için $I_j = \int_{-\pi}^\pi e^{ij\theta} S(\theta) \, d\theta$'nın 0 olduğunu göstermek yeter. $\theta$'yı $\frac\pi N$ kadar kaydırırız. $S(\theta + \frac\pi N) = - S(\theta)$ olduğundan ve bütün fonksiyonların periyodu $2\pi$ olduğundan $I_j = - e^{ij\pi/N} I_j$ elde ederiz. Çarpan 1 değildir, çünkü $0 < \frac{j\pi}{N} < \pi$'dir. Demek ki $I_j = 0$'dır.
 
 *Madde 2.* Sonlu bir küme dışında $\operatorname{sgn}(f - p) = \sigma \operatorname{sgn} U_{n+1}$ olan bir $\sigma$ işareti vardır. 1. madde gereğince @eq:chba-mean koşulunun sol tarafı her $q \in \mathcal{P}_n$ için 0'dır. Demek ki $p$ en iyisidir. Ayrıca $\lVert f - p \rVert_1 = \sigma \int (f - p) \operatorname{sgn} U_{n+1} \, dx$'tir ve 1. madde gereğince $p$'li terim 0'dır.
 

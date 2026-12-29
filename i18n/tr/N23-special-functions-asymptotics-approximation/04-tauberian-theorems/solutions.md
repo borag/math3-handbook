@@ -125,7 +125,7 @@ Burada $\frac{n + 1}{m - n} \to \frac{1}{\lambda - 1}$ sınırlı kalır ve $\si
 :::
 
 ::: solution exr:taub-closure-l2
-1. $T$, doğrusal birleşimler kümesinin kapanışı olsun. @thm:hilb-decomposition gereğince ancak ve ancak bütün ötelemelere dik olan tek $g \in L^2(\mathbb{R})$ 0 ise $T = L^2(\mathbb{R})$'dir. $k(\cdot - y)$'nin dönüşümü $e^{-2\pi i y \xi} \hat k(\xi)$'dir. @thm:plch-plancherel gereğince $g$'nin $k(\cdot - y)$ ile iç çarpımı şudur:
+1. $T$, doğrusal bileşimler kümesinin kapanışı olsun. @thm:hilb-decomposition gereğince ancak ve ancak bütün ötelemelere dik olan tek $g \in L^2(\mathbb{R})$ 0 ise $T = L^2(\mathbb{R})$'dir. $k(\cdot - y)$'nin dönüşümü $e^{-2\pi i y \xi} \hat k(\xi)$'dir. @thm:plch-plancherel gereğince $g$'nin $k(\cdot - y)$ ile iç çarpımı şudur:
 $$ \int_{\mathbb{R}} \hat g(\xi) \, \overline{\hat k(\xi)} \, e^{2\pi i y \xi} \, d\xi . $$
 $H = \hat g \, \overline{\hat k}$ fonksiyonu $L^1(\mathbb{R})$'dedir ve integral $\hat H(-y)$'dir. Demek ki $g$ ancak ve ancak $\hat H = 0$ ise, yani hemen her yerde $H = 0$ ise (@cor:ftr-injective) bütün ötelemelere diktir. Hemen her yerde $\hat k \ne 0$ ise hemen her yerde $\hat g = 0$ ve $g = 0$'dır. Pozitif ölçülü bir kümede $\hat k = 0$ ise onun sonlu pozitif ölçülü bir $B$ alt kümesini alın ve $g$, $\hat g = \mathbf{1}_B$ olan fonksiyon olsun. Bu fonksiyon bütün ötelemelere diktir ve 0 değildir.
 2. @ex:taub-zero gereğince dönüşüm yalnızca $\xi \ne 0$ tam sayılarında 0'dır ve bunlar 0 ölçülü bir kümedir. Demek ki birleşimler $L^2(\mathbb{R})$'de yoğundur. @thm:taub-closure gereğince $L^1(\mathbb{R})$'de yoğun değildir.

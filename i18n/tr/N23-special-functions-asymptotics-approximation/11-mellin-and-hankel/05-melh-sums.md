@@ -59,7 +59,7 @@ $G(x) = \sum_{n \ge 1} e^{-n^2 x}$ olsun. Burada $g(x) = e^{-x}$, $\lambda_n = 1
 $$ G^*(s) = \Gamma(s) \, \zeta(2s) \qquad (\operatorname{Re} s > \tfrac12) . $$
 $\zeta(2s)$ çarpanının $\frac12$'de, rezidüsü $\frac12$ olan bir kutbu vardır. $\Gamma(s)$ çarpanının $0, -1, -2, \dots$'de kutupları vardır, ama $\zeta(-2) = \zeta(-4) = \dots = 0$'dır, dolayısıyla yalnızca $s = 0$ kalır. Sınırlar, her $M$ için, son ispattaki gibidir. $\Gamma(\frac12) = \sqrt\pi$ ve $\zeta(0) = -\frac12$ ile
 $$ \sum_{n=1}^\infty e^{-n^2 x} = \frac12 \sqrt{\frac{\pi}{x}} - \frac12 + O(x^M) \qquad \text{şunların her biri için: } M > 0 . $$ {#eq:melh-theta}
-Sonraki bütün terimler 0'dır. $x = \frac12$ için toplam $0.7533141440$'tır ve iki terim $0.7533141373$ verir. Neyin eksik olduğunu tetanın dönüşümü (@prop:gz-theta) söyler: $\theta(\frac x\pi) = 1 + 2 G(x)$ ile hata $\sqrt{\pi/x} \, \sum_{n \ge 1} e^{-\pi^2 n^2/x}$'tir. $x = \frac12$ için bu $6.7 \cdot 10^{-9}$'dur. $x$'in her kuvvetinden küçüktür ve hiçbir kutup onu gösteremez.
+Sonraki bütün terimler 0'dır. $x = \frac12$ için toplam $0.7533141440$'tır ve iki terim $0.7533141373$ verir. Neyin eksik olduğunu teta fonksiyonunun dönüşümü (@prop:gz-theta) söyler: $\theta(\frac x\pi) = 1 + 2 G(x)$ ile hata $\sqrt{\pi/x} \, \sum_{n \ge 1} e^{-\pi^2 n^2/x}$'tir. $x = \frac12$ için bu $6.7 \cdot 10^{-9}$'dur. $x$'in her kuvvetinden küçüktür ve hiçbir kutup onu gösteremez.
 :::
 
 *Pürüzsüz kesmeler.* @thm:smby-smooth-cutoff içindeki $-\frac{1}{12}$ sayısının kökeni aynıdır. $\eta$, $[0, \infty)$ üzerinde kompakt destekli ve $\eta(0) = 1$ olan pürüzsüz bir fonksiyon olsun ve $x = \frac1N$ olsun. $\sum n \, \eta(nx)$ toplamının dönüşümü $\operatorname{Re} s > 2$ için $\zeta(s - 1) \, \eta^*(s)$'dir. $\zeta(s - 1)$'in 2'deki kutbu $\eta^*(2) \, x^{-2} = N^2 \int_0^\infty y \, \eta(y) \, dy$ verir. @thm:melh-direct gereğince $\eta^*$'ın $s = -k$'de, rezidüsü $\frac{\eta^{(k)}(0)}{k!}$ olan basit bir kutbu vardır. Demek ki $0$'daki kutup $\zeta(-1) = -\frac{1}{12}$, $-1$'deki kutup $\zeta(-2) \, \eta'(0) \, x = 0$ ve $-2$'deki kutup $\zeta(-3) \, \frac{\eta''(0)}{2} \, x^2 = \frac{\eta''(0)}{240 N^2}$ verir. Bunlar Bölüm 3'teki teoremin terimleridir. Her terim bir kutba aittir.
@@ -89,7 +89,7 @@ $P$ fonksiyonunun periyodu 1, ortalama değeri 0'dır. $\Gamma$'nın sıfırı o
 :::
 
 ::: figure fig:melh-periodic {fig=n23-melh-periodic width=0.85}
-$16 \le x \le 128$ için $B(x) - \log_2 x - \frac{\gamma}{\ln 2} - \frac12$ farkı, $\log_2 x$'e göre. Bir periyot, $x$'te bir 2 çarpanıdır. Genlik $1.57 \cdot 10^{-6}$'dır. Noktalar @eq:melh-binary-sum toplamından hesaplanmıştır, eğri ise $P$'nin $j = \pm 1$ olan terimidir.
+$16 \le x \le 128$ için $B(x) - \log_2 x - \frac{\gamma}{\ln 2} - \frac12$ farkı, $\log_2 x$'e göre. Bir periyot, $x$'in 2 katına çıkmasına karşılık gelir. Genlik $1.57 \cdot 10^{-6}$'dır. Noktalar @eq:melh-binary-sum toplamından hesaplanmıştır, eğri ise $P$'nin $j = \pm 1$ olan terimidir.
 :::
 
 Toplamın olasılıkta bir anlamı vardır. Oyuncu sayısı, ortalaması $x$ olan bir Poisson değişkeni olsun ve her oyuncu hilesiz bir parayı ilk yazıya kadar atsın. $k$'den çok atış yapan oyuncuların sayısı, ortalaması $x/2^k$ olan Poisson dağılımlıdır. Demek ki en uzun oyunda $k$'den çok atış olmasının olasılığı $1 - e^{-x/2^k}$'dir ve $B(x)$ en uzun oyunun ortalama uzunluğudur.

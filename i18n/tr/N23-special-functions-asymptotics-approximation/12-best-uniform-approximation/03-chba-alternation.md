@@ -130,7 +130,7 @@ verir. @thm:chba-alternation gereğince bu bir en iyi yaklaşımdır ve @thm:chb
 :::
 
 ::: check chk:chba-alternation
-1. 3. dereceden bir polinomun hatası, en büyük mutlak değeri olan $0.1$'i beş noktada $+$, $-$, $-$, $+$, $-$ işaretleriyle alıyor. Bu polinom 3. dereceden en iyi polinom mudur?
+1. Derecesi 3 olan bir polinomun hatası, en büyük mutlak değeri olan $0.1$'i beş noktada $+$, $-$, $-$, $+$, $-$ işaretleriyle alıyor. Bu polinom 3. dereceden en iyi polinom mudur?
 2. Çember üzerinde $f(\theta) = \cos 3\theta$ olsun. Derecesi en çok 2 olan trigonometrik polinomlarla buna en iyi yaklaşım nedir ve alternasyon nedir?
 3. $0 < \lambda < 2$ olan $\lambda x$'in $[0, 1]$ üzerinde 1'e bir en iyi yaklaşım olduğunu hangi noktalar ve $\lambda_i$ sayıları gösterir?
 :::
