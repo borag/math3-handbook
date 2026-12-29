@@ -65,7 +65,7 @@ $\pi = \frac12$ olsun. Açık bir cevabın varyansı $\frac14$, mahrem bir cevab
 :::
 
 ::: figure fig:mnlb-privacy {fig=p7-mnlb-privacy width=0.8}
-Logaritmik bir eksende $\frac12$ oranı için mahremiyetin bedeli. Düz çizgili eğri, rastgeleleştirilmiş yanıttan elde edilen kestiricinin varyansının $n$ katıdır. Noktalı doğru, açık cevaplar için $\frac14$ değeridir. Kesikli eğri $\frac{4}{27 (e^\varepsilon - 1)^2}$'dir. Bu, @prop:mnlb-private-mean önermesinin, bütün oranlar üzerinden en büyük hata için verdiği alt sınırın $n$ katıdır.
+Logaritmik bir eksende $\frac12$ oranı için mahremiyetin bedeli. Düz çizgili eğri, rastgeleleştirilmiş yanıttan elde edilen kestiricinin varyansının $n$ katıdır. Noktalı doğru, açık cevaplar için $\frac14$ değeridir. Kesikli eğri $\frac{4}{27 (e^\varepsilon - 1)^2}$'dir. Bu, @prop:mnlb-private-mean önermesinin, bütün oranlar üzerinden en kaba hata için verdiği alt sınırın $n$ katıdır.
 :::
 
 ::: check chk:mnlb-privacy

@@ -42,7 +42,7 @@ $n \ge 6$ olsun. 0 kasabası merkezdir ve $1, \dots, n - 1$ kasabaları onun çe
 :::
 
 ::: exercise exr:trsp-upper-bound {level=2}
-$n \ge 3$ olsun ve $x$, alt tur gevşetmesinin bir çözümü olsun. Her $e$ ayrıtı için $x_e \le 1$ olduğunu gösterin. Sonra $n = 5$ olsun. Derece denklemlerinin ve $0 \le x_e \le 1$'in bütün kesim eşitsizliklerini gerektirdiğini gösterin.
+$n \ge 3$ olsun ve $x$, alt tur eleme gevşetmesinin bir çözümü olsun. Her $e$ ayrıtı için $x_e \le 1$ olduğunu gösterin. Sonra $n = 5$ olsun. Derece denklemlerinin ve $0 \le x_e \le 1$'in bütün kesim eşitsizliklerini gerektirdiğini gösterin.
 :::
 
 ::: exercise exr:trsp-half-matching {level=2}
@@ -112,7 +112,7 @@ $G$, her köşesinde üç ayrıt olan ve hiçbir ayrıtı köprü olmayan, $n$ k
 :::
 
 ::: exercise exr:trsp-random {level=2 compute=true}
-Kenarı 1000 olan bir karede 60 rastgele nokta alın. En iyi tur için üç alt sınır hesaplayın: en ucuz kapsayan ağaç, 1-ağaçlarla tırmanış ve alt tur gevşetmesi. Bunları, @alg:trsp-christofides turunun, ikişer çift değiştirilmeden önceki ve değiştirildikten sonraki biçimiyle karşılaştırın. En iyi turu bulmadan onun hakkında ne söyleyebilirsiniz?
+Kenarı 1000 olan bir karede 60 rastgele nokta alın. En iyi tur için üç alt sınır hesaplayın: en ucuz kapsayan ağaç, 1-ağaçlarla tırmanış ve alt tur eleme gevşetmesi. Bunları, @alg:trsp-christofides turunun, ikişer çift değiştirilmeden önceki ve değiştirildikten sonraki biçimiyle karşılaştırın. En iyi turu bulmadan onun hakkında ne söyleyebilirsiniz?
 :::
 
 ::: exercise exr:trsp-lean-shortcut {level=2 lean=true}

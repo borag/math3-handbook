@@ -44,7 +44,7 @@ $$ r(S) + r(T) \ge \lvert B \cap S \rvert + \lvert B \cap T \rvert = \lvert B \r
 Bağımsız kümelerin, $r(S) = \lvert S \rvert$ olan kümeler olduğunu da gördük. Demek ki rank fonksiyonu bu olan matroid tektir. Karşıtı, yani üç özelliğin bir matroid verdiği, @exr:mati-rank-to-independent alıştırmasıdır. O zamana kadar yalnızca burada ispatlanan yönü kullanırız.
 :::
 
-Üçüncü özelliği taşıyan bir fonksiyona *alt modüler* denir. Eşitlik olabilir, kesin eşitsizlik de olabilir. Açılış çizgesinde $S = \{b, c\}$ ve $T = \{b, h\}$ olsun. O zaman $b, c, h$ bir döngü oluşturduğundan $r(S \cup T) + r(S \cap T) = 2 + 1$ ve $r(S) + r(T) = 2 + 2$'dir. İki küme birlikte yeni bir şey kazandırmaz.
+Üçüncü özelliği taşıyan bir fonksiyona *altmodüler* denir. Eşitlik olabilir, kesin eşitsizlik de olabilir. Açılış çizgesinde $S = \{b, c\}$ ve $T = \{b, h\}$ olsun. O zaman $b, c, h$ bir döngü oluşturduğundan $r(S \cup T) + r(S \cap T) = 2 + 1$ ve $r(S) + r(T) = 2 + 2$'dir. İki küme birlikte yeni bir şey kazandırmaz.
 
 ::: pitfall pit:mati-maximal (İki matroid için maksimal, en büyük demek değildir)
 Bir matroidde $S$'nin her maksimal bağımsız alt kümesi bir en büyük bağımsız alt kümedir. İki matroid için bu yanlıştır. Kısım 8.1'in $\{a, b, c, d\}$ kümesi maksimal bir ortak bağımsız kümedir ve $\{c, e, f, g, h\}$ daha büyüktür.

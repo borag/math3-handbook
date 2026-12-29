@@ -22,7 +22,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - akış problemini ve dualini yazmak ve kesirli bir kesimi ondan daha pahalı olmayan bir kesime dönüştürmek;
 - bir akışı en çok $m$ yola ve döngüye ayırmak;
-- it-yeniden etiketle algoritmasını elle çalıştırmak ve $O(n^2 m)$ sınırını ispatlamak;
+- itme-yeniden etiketleme algoritmasını elle çalıştırmak ve $O(n^2 m)$ sınırını ispatlamak;
 - bir akışın maliyetinin en küçük olduğunu fiyatlarla ispatlamak ya da akışı bir negatif döngü boyunca iyileştirmek;
 - ardışık en kısa yollarla ve en küçük ortalamalı döngülerle en ucuz akışları bulmak ve her biri için hangi sınırın geçerli olduğunu söylemek;
 - $n - 1$ akış hesabıyla, herhangi iki köşe arasında bir en küçük kesimi gösteren bir ağaç kurmak;

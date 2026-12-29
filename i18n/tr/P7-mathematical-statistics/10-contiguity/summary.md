@@ -14,7 +14,7 @@ reviewed_by: ""
 - Ki-kare istatistiklerinin merkezî olmayan bir limit dağılımı vardır (@prop:cgla-noncentral).
 - Bir istatistiğin bütün yerel alternatifler altındaki limit dağılımları, $N(h, I^{-1})$'den tek bir gözlem için tek bir rastgeleleştirilmiş kuralın dağılımlarıdır (@thm:cgla-representation).
 - Tek yönlü bir hipotez için, $\theta_0$ yakınında $\alpha$ düzeyini koruyan hiçbir testin limit gücü tek yönlü Wald testininkinden büyük değildir (@thm:cgla-power-bound).
-- Bir düzgün dağılımın ucunda hız $n$'dir ve limit deney üsteldir (@prop:cgla-uniform).
+- Bir düzgün dağılımın ucunda hız $n$'dir ve limit deneyi üsteldir (@prop:cgla-uniform).
 
 ## Semboller
 

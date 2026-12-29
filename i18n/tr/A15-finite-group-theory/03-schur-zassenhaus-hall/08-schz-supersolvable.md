@@ -1,5 +1,5 @@
 ---
-title: Baş seriler ve süperçözülebilir gruplar
+title: Ana seriler ve süperçözülebilir gruplar
 source: content/A15-finite-group-theory/03-schur-zassenhaus-hall/08-schz-supersolvable.md
 source_hash: "6e7a5b89"
 translator: agent:tr-claude-opus-5-6-2026-12
@@ -8,13 +8,13 @@ reviewed_by: ""
 
 Bu bölümün ispatları minimal normal alt gruplar üzerinden yukarı çıktı. Bunu $G$'ye ulaşana kadar yaparsak, her üyesi bütün grupta normal olan bir seri elde ederiz. Adımlarının büyüklükleri çözülebilir grupları sınıflandırır. Bütün adımlar olabildiğince küçükse maksimal alt gruplar olabildiğince büyüktür.
 
-## Baş seriler
+## Ana seriler
 
-::: definition def:schz-chief (Baş seri) {lean="none: not in Mathlib"}
-Sonlu bir $G$ grubunun **baş seri**si (chief series), $G$'nin normal alt gruplarından oluşan öyle bir $1 = G_0 < G_1 < \dots < G_n = G$ serisidir ki $G$'nin, $G_{i-1}$ ile $G_i$ arasında ikisinden de farklı hiçbir normal alt grubu yoktur. $G_i/G_{i-1}$ bölüm gruplarına serinin *baş çarpanları* denir.
+::: definition def:schz-chief (Ana seri) {lean="none: not in Mathlib"}
+Sonlu bir $G$ grubunun **ana seri**si (chief series), $G$'nin normal alt gruplarından oluşan öyle bir $1 = G_0 < G_1 < \dots < G_n = G$ serisidir ki $G$'nin, $G_{i-1}$ ile $G_i$ arasında ikisinden de farklı hiçbir normal alt grubu yoktur. $G_i/G_{i-1}$ bölüm gruplarına serinin *ana çarpanları* denir.
 :::
 
-Demek ki $G_i/G_{i-1}$, $G/G_{i-1}$'in bir minimal normal alt grubudur. @thm:prim-minimal-normal gereğince bir baş çarpan, birbirine izomorf basit grupların bir çarpımıdır. Çözülebilir bir grupta elemanter değişmeli bir $p$-grubudur. $G$ sonlu olduğundan $G$'nin normal alt gruplarının her serisi bir baş seriye inceltilebilir. Bir bileşim serisinde $G_{i-1}$ yalnızca $G_i$'de normaldir, dolayısıyla çarpanları daha küçük olabilir. $S_4$ için $1 < V_4 < A_4 < S_4$, çarpanları $V_4$, $\mathbb{Z}/3$ ve $\mathbb{Z}/2$ olan bir baş seridir. Bir bileşim serisinin çarpanları ise $\mathbb{Z}/2$, $\mathbb{Z}/2$, $\mathbb{Z}/3$ ve $\mathbb{Z}/2$'dir. Jordan-Hölder teoremi baş seriler için de geçerlidir, dolayısıyla $G$'nin iki baş serisinin çarpanları, sıra ve izomorfizma farkıyla aynıdır [@huppert1967, Bölüm I]. Buna ihtiyacımız yoktur.
+Demek ki $G_i/G_{i-1}$, $G/G_{i-1}$'in bir minimal normal alt grubudur. @thm:prim-minimal-normal gereğince bir ana çarpan, birbirine izomorf basit grupların bir çarpımıdır. Çözülebilir bir grupta elemanter değişmeli bir $p$-grubudur. $G$ sonlu olduğundan $G$'nin normal alt gruplarının her serisi bir ana seriye inceltilebilir. Bir bileşim serisinde $G_{i-1}$ yalnızca $G_i$'de normaldir, dolayısıyla çarpanları daha küçük olabilir. $S_4$ için $1 < V_4 < A_4 < S_4$, çarpanları $V_4$, $\mathbb{Z}/3$ ve $\mathbb{Z}/2$ olan bir ana seridir. Bir bileşim serisinin çarpanları ise $\mathbb{Z}/2$, $\mathbb{Z}/2$, $\mathbb{Z}/3$ ve $\mathbb{Z}/2$'dir. Jordan-Hölder teoremi ana seriler için de geçerlidir, dolayısıyla $G$'nin iki ana serisinin çarpanları, sıra ve izomorfizma farkıyla aynıdır [@huppert1967, Bölüm I]. Buna ihtiyacımız yoktur.
 
 ## Süperçözülebilir gruplar
 
@@ -24,12 +24,12 @@ Sonlu bir $G$ grubunun, $G$'nin normal alt gruplarından oluşan ve her $G_i/G_{
 
 Çözülebilir gruplardan farkı yaratan, her $G_i$'nin yalnızca $G_{i+1}$'de değil $G$'de normal olması koşuludur. Süperçözülebilir grupların bölüm grupları, serinin görüntüleriyle, süperçözülebilirdir.
 
-::: proposition prop:schz-chief-prime (Küçük baş çarpanlar) {lean="none: not in Mathlib"}
-Sonlu bir $G$ grubu, ancak ve ancak $G$'nin her baş serisindeki her baş çarpanın mertebesi asalsa süperçözülebilirdir.
+::: proposition prop:schz-chief-prime (Küçük ana çarpanlar) {lean="none: not in Mathlib"}
+Sonlu bir $G$ grubu, ancak ve ancak $G$'nin her ana serisindeki her ana çarpanın mertebesi asalsa süperçözülebilirdir.
 :::
 
 ::: proof
-Bir baş serinin çarpanlarının mertebeleri asalsa $G$, tanım gereği süperçözülebilirdir. Tersine $G$, tanımdaki gibi bir $G_0, \dots, G_n$ serisiyle süperçözülebilir olsun. $G$'nin bölüm grupları süperçözülebilirdir, dolayısıyla $G$'nin bir $N$ minimal normal alt grubunun mertebesinin asal olduğunu göstermek yeter. $i$, $N \cap G_i \ne 1$ olan en küçük indeks olsun. $N \cap G_i$ grubu $G$'de normaldir, dolayısıyla $N$'dir ve $N \le G_i$ olur. $N \cap G_{i-1} = 1$ olduğundan $N$ grubu $G_i/G_{i-1}$'in bir alt grubuna izomorftur. Demek ki $N$ devirlidir. $|N|$'yi bölen bir $p$ asalı için $N$'nin mertebesi $p$ olan alt grubu $N$'de karakteristiktir. Demek ki $G$'de normaldir ve $N$'dir.
+Bir ana serinin çarpanlarının mertebeleri asalsa $G$, tanım gereği süperçözülebilirdir. Tersine $G$, tanımdaki gibi bir $G_0, \dots, G_n$ serisiyle süperçözülebilir olsun. $G$'nin bölüm grupları süperçözülebilirdir, dolayısıyla $G$'nin bir $N$ minimal normal alt grubunun mertebesinin asal olduğunu göstermek yeter. $i$, $N \cap G_i \ne 1$ olan en küçük indeks olsun. $N \cap G_i$ grubu $G$'de normaldir, dolayısıyla $N$'dir ve $N \le G_i$ olur. $N \cap G_{i-1} = 1$ olduğundan $N$ grubu $G_i/G_{i-1}$'in bir alt grubuna izomorftur. Demek ki $N$ devirlidir. $|N|$'yi bölen bir $p$ asalı için $N$'nin mertebesi $p$ olan alt grubu $N$'de karakteristiktir. Demek ki $G$'de normaldir ve $N$'dir.
 :::
 
 Her nilpotent grup süperçözülebilirdir. Böyle bir grubun merkezî bir serisi vardır ve merkezî bir serinin iki komşu üyesi arasındaki her alt grup $G$'de normaldir. Demek ki seri, adımlarının mertebesi asal olacak biçimde inceltilebilir. @fig:schz-supersolvable, grup sınıflarını her boşluk için bir örnekle gösterir.
@@ -81,7 +81,7 @@ $S_4$'ün maksimal alt grupları, indeksi 2 olan $A_4$, indeksi 3 olan üç $D_4
 :::
 
 ::: check chk:schz-supersolvable
-1. $\mathrm{SL}_2(3)$'ün bir baş serisini bulun. Bu grup süperçözülebilir midir?
+1. $\mathrm{SL}_2(3)$'ün bir ana serisini bulun. Bu grup süperçözülebilir midir?
 2. $p < q$ asalları için mertebesi $pq$ olan her grubun süperçözülebilir olduğunu gösterin.
 3. $G$ süperçözülebilir olsun ve $p$, $|G|$'yi bölen en büyük asal olsun. $G$'nin mertebesi $p$ olan bir normal alt grubu olduğunu gösterin.
 :::

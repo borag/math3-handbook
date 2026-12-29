@@ -70,25 +70,25 @@ Küçük durumlara bakmaya değer. $l = 1$ için grup $H$'nin kendisidir ve düz
 
 ## Tip
 
-$H$'nin, kaidesi değişmeli olmayan ve düzenli olmayan ilkel bir grup olduğunu varsayalım. $H \wr K$'nin çarpım etkisinde $\operatorname{Soc}(H)^l$ normal alt grubu vardır ve bir noktanın onun içindeki sabitleyeni, $l$ eşit grubun bir çarpımıdır. $\operatorname{Soc}(H)^l$ ile $H \wr S_l$ arasındaki daha küçük birçok grup da ilkeldir. Bu yüzden tipi bir gömmeyle tanımlarız.
+$H$'nin, sokulu değişmeli olmayan ve düzenli olmayan ilkel bir grup olduğunu varsayalım. $H \wr K$'nin çarpım etkisinde $\operatorname{Soc}(H)^l$ normal alt grubu vardır ve bir noktanın onun içindeki sabitleyeni, $l$ eşit grubun bir çarpımıdır. $\operatorname{Soc}(H)^l$ ile $H \wr S_l$ arasındaki daha küçük birçok grup da ilkeldir. Bu yüzden tipi bir gömmeyle tanımlarız.
 
 ::: definition def:onan-product-type (Çarpım tipi) {lean="none: not in Mathlib"}
-$l \ge 2$ olsun ve $H \le \operatorname{Sym}(Y)$, kaidesi $Y$ üzerinde düzenli olmayan, hemen hemen basit ya da köşegen tipli ilkel bir grup olsun. İlkel bir $G$ grubu, böyle bir $l$ ve $H$ için, $Y^l$ üzerindeki çarpım etkisinde şunu sağlayan bir $G'$ grubuna permütasyon izomorfsa *çarpım tiplidir*:
+$l \ge 2$ olsun ve $H \le \operatorname{Sym}(Y)$, sokulu $Y$ üzerinde düzenli olmayan, hemen hemen basit ya da köşegen tipli ilkel bir grup olsun. İlkel bir $G$ grubu, böyle bir $l$ ve $H$ için, $Y^l$ üzerindeki çarpım etkisinde şunu sağlayan bir $G'$ grubuna permütasyon izomorfsa *çarpım tiplidir*:
 $$
 \operatorname{Soc}(H)^l \le G' \le H \wr S_l
 $$ {#eq:onan-product-type}
 ve $\operatorname{Soc}(G') = \operatorname{Soc}(H)^l$'dir.
 :::
 
-Köşegen tipli bir grubun kaidesi hiçbir zaman düzenli değildir, çünkü onun içindeki nokta sabitleyeni $D \cong T$'dir. Hemen hemen basit $H$ için koşul, @thm:onan-almost-simple teoreminden sonra söylediğimiz gibi, burada açık bir noktadır. @thm:onan-product gereğince $K$ geçişli olduğunda $H \wr K$ grubunun kendisi çarpım tiplidir. Kaide için, @prop:onan-embedding gereğince $C_H(\operatorname{Soc}(H)) = 1$ olduğuna, dolayısıyla $\operatorname{Soc}(H)^l$'nin $H \wr K$ içindeki merkezleyeninin aşikâr olduğuna dikkat edin. $\operatorname{Soc}(H)^l$'nin içinde olmayan bir minimal normal alt grup onu merkezlerdi. Demek ki $H \wr K$'nin kaidesi, $\operatorname{Soc}(H)^l$'nin basit çarpanlarının bir çarpımıdır. Geriye kalan çarpanların çarpımı da normaldir, bu yüzden geriye hiçbir çarpan kalmaz.
+Köşegen tipli bir grubun sokulu hiçbir zaman düzenli değildir, çünkü onun içindeki nokta sabitleyeni $D \cong T$'dir. Hemen hemen basit $H$ için koşul, @thm:onan-almost-simple teoreminden sonra söylediğimiz gibi, burada açık bir noktadır. @thm:onan-product gereğince $K$ geçişli olduğunda $H \wr K$ grubunun kendisi çarpım tiplidir. Sokul için, @prop:onan-embedding gereğince $C_H(\operatorname{Soc}(H)) = 1$ olduğuna, dolayısıyla $\operatorname{Soc}(H)^l$'nin $H \wr K$ içindeki merkezleyeninin aşikâr olduğuna dikkat edin. $\operatorname{Soc}(H)^l$'nin içinde olmayan bir minimal normal alt grup onu merkezlerdi. Demek ki $H \wr K$'nin sokulu, $\operatorname{Soc}(H)^l$'nin basit çarpanlarının bir çarpımıdır. Geriye kalan çarpanların çarpımı da normaldir, bu yüzden geriye hiçbir çarpan kalmaz.
 
 ::: example ex:onan-degree-3600 (Derecesi aynı olan iki tip)
 $A_{3600}$ ve $S_{3600}$'ün yanında, derecesi $3600 = 60^2$ olan ilkel grupların iki türü daha şunlardır.
 
-- @ex:onan-cube örneğindeki $A_5^3 \rtimes \mathbb{Z}/3$ grubu köşegen tiplidir. Noktaları, $A_5$'in elemanlarının $(x, y)$ ikilileridir. Kaide $A_5^3$'tür ve bir noktanın kaidedeki sabitleyeni $A_5$'e izomorftur.
-- $H = A_5 \times A_5$, $A_5$'in 60 elemanı üzerinde alınsın. İlkeldir ve düzenli değildir, bu yüzden $H \wr S_2$ 3600 nokta üzerinde ilkeldir. Çarpım tiplidir. Kaide $A_5^4$'tür ve bir noktanın kaidedeki sabitleyeni $A_5 \times A_5$'e izomorftur.
+- @ex:onan-cube örneğindeki $A_5^3 \rtimes \mathbb{Z}/3$ grubu köşegen tiplidir. Noktaları, $A_5$'in elemanlarının $(x, y)$ ikilileridir. Sokul $A_5^3$'tür ve bir noktanın sokuldaki sabitleyeni $A_5$'e izomorftur.
+- $H = A_5 \times A_5$, $A_5$'in 60 elemanı üzerinde alınsın. İlkeldir ve düzenli değildir, bu yüzden $H \wr S_2$ 3600 nokta üzerinde ilkeldir. Çarpım tiplidir. Sokul $A_5^4$'tür ve bir noktanın sokuldaki sabitleyeni $A_5 \times A_5$'e izomorftur.
 
-İki kaide de aynı $(x, y)$ ikilileri kümesi üzerinde etki eder. İkincisinin dört çarpanı $x \mapsto ax$, $x \mapsto xb^{-1}$, $y \mapsto cy$ ve $y \mapsto yd^{-1}$ ile etki eder. Birinci grup, iki koordinatı aynı $s$ ile hareket ettiren $(x, y) \mapsto (xs^{-1}, ys^{-1})$ dönüşümlerini içerir. Birinci grup $H \wr S_2$'nin içinde değildir: üç çarpanın devri iki koordinatı korumaz.
+İki sokul de aynı $(x, y)$ ikilileri kümesi üzerinde etki eder. İkincisinin dört çarpanı $x \mapsto ax$, $x \mapsto xb^{-1}$, $y \mapsto cy$ ve $y \mapsto yd^{-1}$ ile etki eder. Birinci grup, iki koordinatı aynı $s$ ile hareket ettiren $(x, y) \mapsto (xs^{-1}, ys^{-1})$ dönüşümlerini içerir. Birinci grup $H \wr S_2$'nin içinde değildir: üç çarpanın devri iki koordinatı korumaz.
 :::
 
 ::: check chk:onan-product

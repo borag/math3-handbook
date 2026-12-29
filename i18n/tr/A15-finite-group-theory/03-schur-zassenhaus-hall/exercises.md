@@ -19,7 +19,7 @@ $n \ge 3$ tek sayı olsun. $D_n$'deki dönmeler grubunun bütün tümleyenlerini
 :::
 
 ::: exercise exr:schz-chief-factors {level=1}
-$S_4$'ün tam olarak bir baş serisi olduğunu gösterin ve çarpanlarını bulun. $S_4$'ün kaç bileşim serisi vardır? Sonra mertebesi 12 olan $D_6$ grubunun bütün baş serilerini bulun.
+$S_4$'ün tam olarak bir ana serisi olduğunu gösterin ve çarpanlarını bulun. $S_4$'ün kaç bileşim serisi vardır? Sonra mertebesi 12 olan $D_6$ grubunun bütün ana serilerini bulun.
 :::
 
 ::: exercise exr:schz-normal-hall {level=2}
@@ -94,5 +94,5 @@ $N$, bir $G$ grubunun mertebesi 4 ve indeksi 3 olan bir normal alt grubu olsun. 
 
 - *Öğretin.* @fig:schz-averaging içindeki tabloyu çizin ve birine her sütunda bir dönüşüm seçtirin. Üç satırın ortalamasını hesaplayın ve ortaya çıkan tümleyeni gösterin. Hangi seçimler aynı tümleyeni verir?
 - Tek bir asal söz konusu olduğunda her grubun bir Sylow alt grubu vardır. İki asal söz konusu olduğunda ise bir grupta bir Hall alt grubu eksik olabilir. $p$'nin yerine iki asallı bir küme koyarsanız Sylow teoreminin bir ispatı nerede bozulur?
-- Tümleyenlerin eşlenikliği bütün durumlarda geçerlidir, ama bir durum tek mertebe teoremini gerektirir. Teoremi çözülebilirlik varsayımıyla mı yoksa onsuz mu ifade ederdiniz? Bir okurun neyi bilmesi gerekir?
+- Tümleyenlerin eşlenikliği bütün durumlarda geçerlidir, ama bir durum tek mertebeli gruplar teoremini gerektirir. Teoremi çözülebilirlik varsayımıyla mı yoksa onsuz mu ifade ederdiniz? Bir okurun neyi bilmesi gerekir?
 - Proje: @sec:schz-computing kısmının programı bir tümleyen bulur. Onu, bütün tümleyenleri listeleyecek ve eşleme altındaki sınıflara ayıracak biçimde genişletin. Küçük bir grubun hangi normal alt grubunun en çok tümleyen sınıfı vardır? Sınıfların büyüklüklerinin ortak yanı nedir?

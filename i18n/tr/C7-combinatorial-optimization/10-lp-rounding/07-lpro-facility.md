@@ -16,8 +16,8 @@ Bir mağaza zincirinin altı dükkânı var ve zincir onlara mal sağlayan depol
 
 Yerlerin boş olmayan yedi kümesi vardır, dolayısıyla hepsini deneyebilirsiniz. En iyisi 2 ve 3 numaralı yerleri açar ve maliyeti $6 + 20 = 26$'dır.
 
-::: definition def:lpro-facility (Tesis yerleştirme) {lean="none: Mathlib has no location problems"}
-Açma maliyetleri $f_i \ge 0$ olan $1, \dots, m$ yerleri, $1, \dots, n$ müşterileri ve $d_{ij} \ge 0$ uzaklıkları verilsin; burada $m, n \ge 1$'dir. **Tesis yerleştirme problemi** (facility location problem), şu değeri en küçük olan, boş olmayan bir $O$ yer kümesi arar:
+::: definition def:lpro-facility (Tesis yeri seçimi) {lean="none: Mathlib has no location problems"}
+Açma maliyetleri $f_i \ge 0$ olan $1, \dots, m$ yerleri, $1, \dots, n$ müşterileri ve $d_{ij} \ge 0$ uzaklıkları verilsin; burada $m, n \ge 1$'dir. **Tesis yeri seçimi problemi** (facility location problem), şu değeri en küçük olan, boş olmayan bir $O$ yer kümesi arar:
 $$ \sum_{i \in O} f_i + \sum_{j=1}^{n} \min_{i \in O} d_{ij} . $$
 Bütün $i, i'$ yerleri ve bütün $j, j'$ müşterileri için şu geçerliyse problem *metriktir*:
 $$ d_{ij} \le d_{ij'} + d_{i'j'} + d_{i'j} . $$ {#eq:lpro-detour}

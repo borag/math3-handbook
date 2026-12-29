@@ -63,28 +63,28 @@ $F^*(G) = E(G)$ ve $Z(E(G)) \le F(G) = 1$'dir. @thm:gfit-layer teoreminin 3. mad
 $N$, $G$'nin bir minimal normal alt grubu olsun. $F(G) = 1$ olduğundan $N$ değişmeli değildir. Demek ki basit bileşenlerin bir çarpımıdır ve $N \le E(G)$ olur. Böylece $\operatorname{Soc}(G) \le E(G)$ olur. Öteki yönde $K$ bir bileşen ve $N$, onun bütün eşleniklerinin çarpımı olsun. O zaman $N$, $G$'de normaldir ve $1$ değildir, dolayısıyla $G$'nin bir $N_0$ minimal normal alt grubunu içerir. Yukarıda gördüğümüz gibi $N_0$, $G$'nin bileşenlerinin bir çarpımıdır. Böyle bir $L \le N$ bileşeni değişmeli değildir, dolayısıyla $K$'nin bütün eşlenikleriyle birden değişmeli değildir. @thm:gfit-layer gereğince bunlardan biridir. Demek ki $N_0$, $K$'nin bir eşleniğini, o zaman da hepsini içerir. Böylece $K \le N = N_0 \le \operatorname{Soc}(G)$ olur.
 :::
 
-## Baş çarpanlar üzerinde iç otomorfizmalar
+## Ana çarpanlar üzerinde iç otomorfizmalar
 
-@thm:gfit-chief, $F(G)$'yi baş çarpanlar üzerindeki etkiyle betimler: elemanları bunların hepsi üzerinde birim dönüşüm olarak etki eder. $F^*(G)$ için biraz daha fazlasına izin veriyoruz. $H/K$, $G$'nin bir baş çarpanı olsun. Bütün $x \in H$ için $gxg^{-1}K = hxh^{-1}K$ olan bir $h \in H$ varsa bir $g \in G$ elemanı $H/K$ üzerinde bir [[inner-automorphism|iç otomorfizma]] olarak etki eder. Bu, $h^{-1}g$'nin $H/K$'yi merkezlemesi demektir. $C_G(H/K)$, $H/K$'yi merkezleyen elemanların grubu ise koşul şudur:
+@thm:gfit-chief, $F(G)$'yi ana çarpanlar üzerindeki etkiyle betimler: elemanları bunların hepsi üzerinde birim dönüşüm olarak etki eder. $F^*(G)$ için biraz daha fazlasına izin veriyoruz. $H/K$, $G$'nin bir ana çarpanı olsun. Bütün $x \in H$ için $gxg^{-1}K = hxh^{-1}K$ olan bir $h \in H$ varsa bir $g \in G$ elemanı $H/K$ üzerinde bir [[inner-automorphism|iç otomorfizma]] olarak etki eder. Bu, $h^{-1}g$'nin $H/K$'yi merkezlemesi demektir. $C_G(H/K)$, $H/K$'yi merkezleyen elemanların grubu ise koşul şudur:
 $$
 g \in H \cdot C_G(H/K) .
 $$ {#eq:gfit-inner}
 Değişmeli bir çarpan için iç otomorfizmalar aşikârdır ve koşul $g \in C_G(H/K)$'dir.
 
-$G = S_5$'i $1 < A_5 < S_5$ baş serisiyle alın. Tek olan bir permütasyon, $A_5$ üzerinde $A_5$'in bir elemanıyla eşleme olarak etki etmez. Çift olanlar eder. Demek ki bütün çarpanlar için koşul $A_5 = F^*(S_5)$ verir.
+$G = S_5$'i $1 < A_5 < S_5$ ana serisiyle alın. Tek olan bir permütasyon, $A_5$ üzerinde $A_5$'in bir elemanıyla eşleme olarak etki etmez. Çift olanlar eder. Demek ki bütün çarpanlar için koşul $A_5 = F^*(S_5)$ verir.
 
-::: theorem thm:gfit-inner (Bütün baş çarpanlar üzerindeki etki) {lean="none: Mathlib has no chief factors"}
-$G$ sonlu bir grup olsun. O zaman $F^*(G)$, $G$'nin her baş çarpanı üzerinde bir iç otomorfizma olarak etki eden $G$ elemanlarının kümesidir.
+::: theorem thm:gfit-inner (Bütün ana çarpanlar üzerindeki etki) {lean="none: Mathlib has no chief factors"}
+$G$ sonlu bir grup olsun. O zaman $F^*(G)$, $G$'nin her ana çarpanı üzerinde bir iç otomorfizma olarak etki eden $G$ elemanlarının kümesidir.
 :::
 
 İspatın ikinci yarısı için böyle bir elemanı, $E(G)$'nin bir elemanı ile $E(G)$'yle değişmeli olan bir $c$ elemanının çarpımı olarak yazıyoruz. Sonra bütün bu $c$ elemanlarının nilpotent bir grup oluşturduğunu gösteriyoruz.
 
 ::: proof
-$I$, @eq:gfit-inner içindeki $H \cdot C_G(H/K)$ gruplarının, $G$'nin bütün $H/K$ baş çarpanları üzerinden kesişimi olsun. $H$ ve $C_G(H/K)$'nin ikisi de $G$'de normaldir, dolayısıyla $I$, $G$'nin bir normal alt grubudur. $I = F^*(G)$ olduğunu göstermeliyiz. $E = E(G)$ ve $F = F(G)$ olsun.
+$I$, @eq:gfit-inner içindeki $H \cdot C_G(H/K)$ gruplarının, $G$'nin bütün $H/K$ ana çarpanları üzerinden kesişimi olsun. $H$ ve $C_G(H/K)$'nin ikisi de $G$'de normaldir, dolayısıyla $I$, $G$'nin bir normal alt grubudur. $I = F^*(G)$ olduğunu göstermeliyiz. $E = E(G)$ ve $F = F(G)$ olsun.
 
-*Adım 1: $F^*(G) \le I$.* @thm:gfit-chief gereğince $F$ grubu bütün $C_G(H/K)$'lerin içindedir. $L$, $G$'nin bir bileşeni ve $H/K$ bir baş çarpan olsun. $LK/K$ görüntüsü $G/K$'de altnormaldir. @lem:gfit-quasisimple gereğince $1$ ya da kuazi basittir, dolayısıyla $1$ ya da $G/K$'nin bir bileşenidir. @thm:gfit-layer teoreminin 1. maddesini $G/K$'de bu bileşene ve $H/K$ normal alt grubuna uyguluyoruz. Ya $LK/K \le H/K$'dir ve o zaman $L \le H$ olur. Ya da $LK/K$, $H/K$ ile değişmelidir ve o zaman $L \le C_G(H/K)$ olur. İki durumda da $L \le H \cdot C_G(H/K)$'dir.
+*Adım 1: $F^*(G) \le I$.* @thm:gfit-chief gereğince $F$ grubu bütün $C_G(H/K)$'lerin içindedir. $L$, $G$'nin bir bileşeni ve $H/K$ bir ana çarpan olsun. $LK/K$ görüntüsü $G/K$'de altnormaldir. @lem:gfit-quasisimple gereğince $1$ ya da kuazi basittir, dolayısıyla $1$ ya da $G/K$'nin bir bileşenidir. @thm:gfit-layer teoreminin 1. maddesini $G/K$'de bu bileşene ve $H/K$ normal alt grubuna uyguluyoruz. Ya $LK/K \le H/K$'dir ve o zaman $L \le H$ olur. Ya da $LK/K$, $H/K$ ile değişmelidir ve o zaman $L \le C_G(H/K)$ olur. İki durumda da $L \le H \cdot C_G(H/K)$'dir.
 
-*Adım 2: $I = E \cdot C_I(E)$.* $g \in I$ olsun. $E/Z(E)$ grubu, değişmeli olmayan basit $T_1, \dots, T_n$ gruplarının bir direkt çarpımıdır ve $G$ bunları permüte eder. $G$'nin bu küme üzerindeki bir yörüngesi için $H_j/Z(E)$, bu yörüngedeki $T_i$'lerin çarpımı olsun. $H_j/Z(E)$'nin bir normal alt grubu, şu argüman gereğince $T_i$'lerin bazılarının bir çarpımıdır. $T_i$'de bir $m_i \ne 1$ parçası olan bir $m$ elemanı içeriyorsa bütün $t \in T_i$ için $[m, t] = [m_i, t]$'yi içerir. $Z(T_i) = 1$ olduğundan bunların en az biri $1$'den farklıdır. Demek ki $T_i$ basit grubuyla yalnızca $1$'de kesişmez ve $T_i$'yi içerir. Alt grup $G/Z(E)$'de de normalse bütün yörüngeyi içerir. Demek ki $H_j/Z(E)$, $G$'nin bir baş çarpanıdır.
+*Adım 2: $I = E \cdot C_I(E)$.* $g \in I$ olsun. $E/Z(E)$ grubu, değişmeli olmayan basit $T_1, \dots, T_n$ gruplarının bir direkt çarpımıdır ve $G$ bunları permüte eder. $G$'nin bu küme üzerindeki bir yörüngesi için $H_j/Z(E)$, bu yörüngedeki $T_i$'lerin çarpımı olsun. $H_j/Z(E)$'nin bir normal alt grubu, şu argüman gereğince $T_i$'lerin bazılarının bir çarpımıdır. $T_i$'de bir $m_i \ne 1$ parçası olan bir $m$ elemanı içeriyorsa bütün $t \in T_i$ için $[m, t] = [m_i, t]$'yi içerir. $Z(T_i) = 1$ olduğundan bunların en az biri $1$'den farklıdır. Demek ki $T_i$ basit grubuyla yalnızca $1$'de kesişmez ve $T_i$'yi içerir. Alt grup $G/Z(E)$'de de normalse bütün yörüngeyi içerir. Demek ki $H_j/Z(E)$, $G$'nin bir ana çarpanıdır.
 
 Varsayım gereğince $g$, $H_j/Z(E)$ üzerinde bir $h_j \in H_j$ elemanı gibi etki eder. $e$, $h_j$'lerin bütün yörüngeler üzerinden çarpımı olsun. $i \ne j$ için $H_i/Z(E)$ ile $H_j/Z(E)$ birbiriyle değişmeli olduğundan $e \in E$ elemanı $E/Z(E)$'nin tamamı üzerinde $g$ gibi etki eder. Demek ki $c = e^{-1}g$, $E/Z(E)$'yi merkezler. O zaman $x \mapsto cxc^{-1}x^{-1}$, $E$'yi $Z(E)$'ye gönderir. Değerleri merkezî olduğundan bu dönüşüm bir homomorfizmadır:
 $$
@@ -92,7 +92,7 @@ cxyc^{-1}(xy)^{-1} = cxc^{-1} \cdot (cyc^{-1}y^{-1}) \cdot x^{-1} = cxc^{-1}x^{-
 $$ {#eq:gfit-central-map}
 $E$ mükemmel grubundan değişmeli bir gruba bir homomorfizma aşikârdır. Demek ki $c$, $E$'yi merkezler. Adım 1 gereğince $e \in I$'dır, dolayısıyla $c \in C_I(E)$ olur.
 
-*Adım 3: $C = C_I(E)$ nilpotenttir.* $C$ grubu $G$'de normaldir. $G$'nin normal alt gruplarından oluşan ve her $C_i/C_{i-1}$'in bir baş çarpan olduğu bir $1 = C_0 < C_1 < \dots < C_r = C$ zinciri alın. Bütün bu çarpanlar değişmeliyse $C \le I$'nın elemanları onlar üzerinde birim dönüşüm olarak etki eder. Demek ki zincir $C$'nin bir merkezî serisidir ve $C$ nilpotenttir.
+*Adım 3: $C = C_I(E)$ nilpotenttir.* $C$ grubu $G$'de normaldir. $G$'nin normal alt gruplarından oluşan ve her $C_i/C_{i-1}$'in bir ana çarpan olduğu bir $1 = C_0 < C_1 < \dots < C_r = C$ zinciri alın. Bütün bu çarpanlar değişmeliyse $C \le I$'nın elemanları onlar üzerinde birim dönüşüm olarak etki eder. Demek ki zincir $C$'nin bir merkezî serisidir ve $C$ nilpotenttir.
 
 En az bir çarpanın değişmeli olmadığını varsayalım ve $H/A = C_i/C_{i-1}$ bunların en alttakisi olsun. O zaman $A$ çözülebilirdir ve $H \le I$, $A$'nın altındaki çarpanlar üzerinde birim dönüşüm olarak etki eder. $D$, $H$'nin türetilmiş serisinin son terimi olsun, dolayısıyla $D = [D, D]$'dir. $H/A$ bölüm grubu değişmeli olmayan basit grupların bir çarpımıdır ve mükemmeldir. Demek ki $H$'nin türetilmiş serisinin her teriminin $H/A$'daki görüntüsü $H/A$'nın tamamıdır ve $H = DA$ olur.
 
@@ -107,10 +107,10 @@ Böylece $d \mapsto [d, x]^{-1}$, $D$'den çözülebilir $C_{j-1}$ grubuna bir h
 *Sonuç.* $C$ nilpotent normal alt grubu $F$'nin içindedir. Adım 2 gereğince $I = EC \le EF = F^*(G)$ elde ederiz.
 :::
 
-Çözülebilir bir grup için bütün baş çarpanlar değişmelidir ve teorem, @thm:gfit-chief ile aynı şeyi söyler. $F^*(G)$'nin $G/N$'deki görüntüsü her zaman $F^*(G/N)$'nin içindedir, çünkü $G/N$'nin her baş çarpanı $G$'nin bir baş çarpanıdır.
+Çözülebilir bir grup için bütün ana çarpanlar değişmelidir ve teorem, @thm:gfit-chief ile aynı şeyi söyler. $F^*(G)$'nin $G/N$'deki görüntüsü her zaman $F^*(G/N)$'nin içindedir, çünkü $G/N$'nin her ana çarpanı $G$'nin bir ana çarpanıdır.
 
 ::: check chk:gfit-generalized
 1. $F^*(S_5 \times S_3)$'ü ve mertebesini bulun.
 2. $G$ sonlu bir grup ve $F^*(G) = \mathbb{Z}/3$ olsun. $G$ hangi iki grup olabilir?
-3. $S_6$'nın bir transpozisyonu $A_6$ baş çarpanı üzerinde bir iç otomorfizma olarak etki eder mi?
+3. $S_6$'nın bir transpozisyonu $A_6$ ana çarpanı üzerinde bir iç otomorfizma olarak etki eder mi?
 :::

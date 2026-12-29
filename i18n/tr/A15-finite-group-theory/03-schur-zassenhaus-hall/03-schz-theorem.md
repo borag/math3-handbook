@@ -54,7 +54,7 @@ $N_1 = N \cap J$ alın. $H \le J$ olduğundan @lem:schz-dedekind $J = N_1H$ ve a
 
 İki teoreme birlikte **Schur-Zassenhaus teoremi** denir.
 
-@thm:schz-conjugacy teoremindeki çözülebilirlik varsayımı her zaman sağlanır, ama bunun nedeni, ispatı 250 sayfadan uzun olan bir teoremdir. $|N|$ ve $|G : N|$ sayıları aralarında asaldır, dolayısıyla ikisinden biri tek sayıdır. Feit ve Thompson'ın tek mertebe teoremi gereğince mertebesi tek sayı olan her grup çözülebilirdir [@feitthompson1963]. A3 bu teoremi @thm:solv-feit-thompson olarak ifade eder ve biz onu bu kitapta ispatlamıyoruz. Bu yüzden, onu gerektiren her ifadede “$N$ ya da $G/N$ çözülebilirdir” varsayımını tutuyoruz. Varlık için bu varsayım gerekmez.
+@thm:schz-conjugacy teoremindeki çözülebilirlik varsayımı her zaman sağlanır, ama bunun nedeni, ispatı 250 sayfadan uzun olan bir teoremdir. $|N|$ ve $|G : N|$ sayıları aralarında asaldır, dolayısıyla ikisinden biri tek sayıdır. Feit ve Thompson'ın tek mertebeli gruplar teoremi gereğince mertebesi tek sayı olan her grup çözülebilirdir [@feitthompson1963]. A3 bu teoremi @thm:solv-feit-thompson olarak ifade eder ve biz onu bu kitapta ispatlamıyoruz. Bu yüzden, onu gerektiren her ifadede “$N$ ya da $G/N$ çözülebilirdir” varsayımını tutuyoruz. Varlık için bu varsayım gerekmez.
 
 Mertebelerin aralarında asal olması gereklidir. $\mathbb{Z}/4$'te mertebesi 2 olan alt grubun tümleyeni yoktur. $\mathbb{Z}/2 \times \mathbb{Z}/2$'de birinci çarpanın iki tümleyeni vardır ve bunlar eşlenik değildir.
 

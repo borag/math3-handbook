@@ -46,7 +46,7 @@ $k = 1$ için iki değer de 6'dır: prizmanın çizgesinde bir tur vardır. $k =
 
 ## Sanı
 
-Demek ki alt tur gevşetmesinin tam sayılılık aralığı en az $\frac43$'tür ve @thm:trsp-milestone gereğince en çok $\frac32$'dir. Nerededir? *4/3 sanısı* onun $\frac43$ olduğunu söyler. 27 Aralık 2026'da hakemli literatürde bu soru açıktı. En iyi üst sınır $\frac32$'nin yalnızca çok küçük bir sayı kadar altındadır (Kısım 12.9).
+Demek ki alt tur eleme gevşetmesinin tam sayılılık aralığı en az $\frac43$'tür ve @thm:trsp-milestone gereğince en çok $\frac32$'dir. Nerededir? *4/3 sanısı* onun $\frac43$ olduğunu söyler. 27 Aralık 2026'da hakemli literatürde bu soru açıktı. En iyi üst sınır $\frac32$'nin yalnızca çok küçük bir sayı kadar altındadır (Kısım 12.9).
 
 Bazı durumlar bilinmektedir. Her köşesinde üç ayrıt olan ve hiçbir ayrıtı köprü olmayan birim uzunluklu çizgeler için en çok $\frac43 n$ adımlık bir tur vardır [@boydsitters2014; @momkesvensson2016]. Bunu @exr:trsp-cubic alıştırmasında ispatlarsınız. Sanı, gevşetmenin bir en iyi çözümünün 0 olmayan en çok $n + 6$ elemanı varsa da doğrudur [@villa2026]. $G_k$ çizgesi için $x$ çözümünün böyle $3k + 6 = n + 3$ elemanı vardır, dolayısıyla bu durum örneğimizi içerir.
 

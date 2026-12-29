@@ -8,8 +8,8 @@ reviewed_by: ""
 
 - P $\neq$ NP ise, üçgen eşitsizliği olmadan hiçbir polinom zamanlı algoritmanın bir oranı, $2^n$ bile, yoktur (@prop:trsp-no-ratio). Bu eşitsizlikle kestirmeler bir kapalı yürüyüşü hiçbir zaman uzatmaz (@lem:trsp-shortcut).
 - İki kat alınmış bir en ucuz kapsayan ağaç 2 oranını verir (@thm:trsp-double-tree). İkinci kopyanın yerine derecesi tek sayı olan köşeler üzerinde bir en ucuz mükemmel eşleme $\frac32$ verir (@thm:trsp-christofides).
-- Alt tur gevşetmesi her köşede 2 derecesini ve her kesimde en az 2 ayrıt ister (@def:trsp-subtour-lp). Sağlanmayan bir eşitsizliği bir en küçük kesim bulur (@prop:trsp-separation).
-- *Dönüm noktası:* algoritmanın turu en çok, gevşetmenin değerinin $\frac32 - \frac1n$ katına mal olur (@thm:trsp-milestone). İspat $\frac{n-1}{n} x$'i kapsayan ağaç politopuna, $\frac12 x$'i $T$-birleşimi çokyüzlüsüne koyar.
+- Alt tur eleme gevşetmesi her köşede 2 derecesini ve her kesimde en az 2 ayrıt ister (@def:trsp-subtour-lp). Sağlanmayan bir eşitsizliği bir en küçük kesim bulur (@prop:trsp-separation).
+- *Dönüm noktası:* algoritmanın turu en çok, gevşetmenin değerinin $\frac32 - \frac1n$ katına mal olur (@thm:trsp-milestone). İspat $\frac{n-1}{n} x$'i kapsayan ağaç politopuna, $\frac12 x$'i $T$-bağı çokyüzlüsüne koyar.
 - Köşelerde en iyi fiyatlarla 1-ağaçlar, gevşetmeyle aynı sınırı verir (@thm:trsp-held-karp). Bir tırmanış böyle fiyatları yalnızca kapsayan ağaçlarla bulur (@alg:trsp-ascent).
 - Üç uzun yollu iki üçgenin $\operatorname{opt} / \operatorname{sub}$ oranları $\frac43$'e yaklaşır (@prop:trsp-gap-example). Bunun en kötü durum olup olmadığı açıktır. Bir şerit, algoritmanın $\frac32$ oranının olanaklı en iyi oran olduğunu gösterir (@prop:trsp-tight).
 - İki ucu verilmiş bir yol için aynı yöntem $\frac53$ oranını verir (@thm:trsp-path). Yönlü maliyetler için döngü örtüleri $\lfloor \log_2 n \rfloor$ verir (@thm:trsp-asymmetric).
@@ -25,7 +25,7 @@ reviewed_by: ""
 | $T$, $M$ | bir en ucuz kapsayan ağaç ve onun derecesi tek sayı olan köşeleri üzerinde bir en ucuz mükemmel eşleme | @sec:trsp-christofides |
 | $S$ | $T$'de derecesi tek sayı olan köşelerin kümesi | @sec:trsp-christofides |
 | $x(\delta(U))$ | bir $x$ vektörünün $x_e$ koordinatlarının, $\delta(U)$ kesiminin $e$ elemanları üzerinden toplamı | @sec:trsp-subtour |
-| $\operatorname{sub}$ | alt tur gevşetmesinin değeri | @sec:trsp-subtour |
+| $\operatorname{sub}$ | alt tur eleme gevşetmesinin değeri | @sec:trsp-subtour |
 | $p_v$ | $v$ köşesinin fiyatı | @sec:trsp-subtour |
 | $y_U$ | $\delta(U)$ kesiminin dual değişkeni, bir hendeğin genişliği | @sec:trsp-subtour |
 | $L(p)$ | $p$ fiyatları için bir en ucuz 1-ağacın sınırı | @sec:trsp-held-karp |

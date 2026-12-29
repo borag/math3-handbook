@@ -36,7 +36,7 @@ $n \ge 5$ için $A_n$ ve $S_n$ grupları hemen hemen basittir. $A_5 \times \math
 
 ## Basit bir grubun kuvvetleri
 
-@cor:gfit-socle gereğince $F(G) = 1$ olan bir grubun kaidesi basit grupların bir çarpımıdır. Bu yüzden $T^k = T \times \dots \times T$'nin otomorfizmalarını da istiyoruz. Bazıları açıktır: her koordinata $T$'nin bir otomorfizmasını uygulayabilir ve koordinatları permüte edebiliriz.
+@cor:gfit-socle gereğince $F(G) = 1$ olan bir grubun sokulu basit grupların bir çarpımıdır. Bu yüzden $T^k = T \times \dots \times T$'nin otomorfizmalarını da istiyoruz. Bazıları açıktır: her koordinata $T$'nin bir otomorfizmasını uygulayabilir ve koordinatları permüte edebiliriz.
 
 ::: theorem thm:gfit-power (Bir kuvvetin otomorfizmaları) {lean="none: not in Mathlib"}
 $T$, değişmeli olmayan sonlu bir basit grup ve $k \ge 1$ olsun. O zaman

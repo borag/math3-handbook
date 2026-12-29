@@ -18,7 +18,7 @@ $C_G(A)$, her $a \in A$ için $a(g) = g$ olan $g \in G$ elemanlarının alt grub
 Sonlu bir $A$ grubunun sonlu bir $G$ grubu üzerinde otomorfizmalarla, $|A|$ ile $|G|$ aralarında asal olacak biçimdeki bir etkisine **aralarında asal etki** (coprime action) denir. Ayrıca $A$ ya da $G$ çözülebilirse buna *çözülebilir aralarında asal etki* deriz.
 :::
 
-Tek mertebe teoremi gereğince aralarında asal her etki çözülebilirdir, çünkü $|A|$ ya da $|G|$ tek sayıdır [@feitthompson1963]. Önceki kısımdaki gibi bunu kullanmıyoruz. Uygulamaların çoğunda $A$ devirlidir ya da bir $p$-grubudur ve varsayım bu teorem olmadan da sağlanır.
+Tek mertebeli gruplar teoremi gereğince aralarında asal her etki çözülebilirdir, çünkü $|A|$ ya da $|G|$ tek sayıdır [@feitthompson1963]. Önceki kısımdaki gibi bunu kullanmıyoruz. Uygulamaların çoğunda $A$ devirlidir ya da bir $p$-grubudur ve varsayım bu teorem olmadan da sağlanır.
 
 ## Glauberman lemması
 

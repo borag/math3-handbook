@@ -47,7 +47,7 @@ Sınır ne kadar iyi olabilir? $L$'nin en büyük değerine **Held-Karp sınır�
 ::: theorem thm:trsp-held-karp (Held ve Karp) {lean="none: needs the spanning tree polytope and the duality theorem for the integer hull"}
 $n \ge 3$ olsun, $s$ herhangi bir özel köşe ve $c$ herhangi maliyetler olsun. O zaman
 $$ \max_{p \in \mathbb{R}^V} L(p) = \operatorname{sub} . $$
-Demek ki Held-Karp sınırı alt tur gevşetmesinin değerine eşittir ve $s$'ye bağlı değildir.
+Demek ki Held-Karp sınırı alt tur eleme gevşetmesinin değerine eşittir ve $s$'ye bağlı değildir.
 :::
 
 ::: proof

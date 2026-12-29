@@ -22,7 +22,7 @@ $$ \max \{ \lvert I \rvert : I \text{, şunlarda bağımsız: } M_1 \text{ ve } 
 Bir sertifika. Düz çizgili ayrıtlar $S = \{a, b, c, e, h\}$, kesikli ayrıtlar rengi 4 olan bütün ayrıtlardır. Düz çizgili ayrıtlar geriye üç parça bırakır, dolayısıyla $r_1(S) = 6 - 3 = 3$'tür. Kesikli ayrıtların bir rengi vardır, dolayısıyla $r_2(E \setminus S) = 1$'dir. Renkleri farklı bir ağaç yoktur ve maksimum dört ayrıttır.
 :::
 
-İspat bir elemanı iki yolla, silmeyle ve daraltmayla çıkarır ve iki sonucu alt modülerlikle birleştirir.
+İspat bir elemanı iki yolla, silmeyle ve daraltmayla çıkarır ve iki sonucu altmodülerlikle birleştirir.
 
 ::: proof
 $\le$ eşitsizliği @eq:mati-weak eşitsizliğidir. $\lvert E \rvert$ üzerinden tümevarımla, bir ortak bağımsız küme ile bir $S$ için sayıların aynı olduğunu gösteririz. $E = \emptyset$ için iki sayı da 0'dır.
@@ -38,7 +38,7 @@ $$ r_1(S) + r_2(E' \setminus S) \le k - 1 . $$
 $$ \big( r_1(T + e) - 1 \big) + \big( r_2((E' \setminus T) + e) - 1 \big) \le k - 2 . $$
 $(E' \setminus T) + e = E \setminus T$ olduğundan bu, $r_1(T + e) + r_2(E \setminus T) \le k$ der.
 
-*Birlikte.* İki sonucu toplayın. $r_1$ için $S$ ve $T + e$ kümeleriyle, $r_2$ için $E' \setminus S$ ve $E \setminus T$ kümeleriyle alt modülerlik şunu verir:
+*Birlikte.* İki sonucu toplayın. $r_1$ için $S$ ve $T + e$ kümeleriyle, $r_2$ için $E' \setminus S$ ve $E \setminus T$ kümeleriyle altmodülerlik şunu verir:
 $$ \big[ r_1(S \cap T) + r_2(E \setminus (S \cap T)) \big] + \big[ r_1((S \cup T) + e) + r_2(E \setminus ((S \cup T) + e)) \big] \le 2k - 1 . $$
 Gerçekten, $S \cap (T + e) = S \cap T$ ve $S \cup (T + e) = (S \cup T) + e$'dir. $E' \setminus S$ ile $E \setminus T$'nin birleşimi $E \setminus (S \cap T)$, kesişimi $E' \setminus (S \cup T)$'dir. Ama $k$'nin seçimi gereğince iki köşeli parantezin her biri en az $k$'dir. Bu bir çelişkidir.
 :::

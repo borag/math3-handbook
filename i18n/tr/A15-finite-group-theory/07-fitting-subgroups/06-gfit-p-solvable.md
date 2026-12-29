@@ -20,7 +20,7 @@ $$ {#eq:gfit-p-series}
 burada her $G_i/G_{i-1}$ bölüm grubu bir $p$-grubu ya da bir $p'$-grubudur.
 :::
 
-Her çözülebilir grup her $p$ için $p$-çözülebilirdir: bir baş seri alın. $A_5 \times \mathbb{Z}/7$ grubu $7$-çözülebilirdir ve çözülebilir değildir. $S_5$ grubu $2$-çözülebilir değildir, çünkü $A_5$'in bir adım olması gerekirdi. Seriyi bir alt grupla kesiştirirsek ya da bir bölüm grubundaki görüntüsünü alırsak adımlar $p$-grubu ya da $p'$-grubu kalır. Demek ki $p$-çözülebilir grupların alt grupları ve bölüm grupları $p$-çözülebilirdir. Alt gruplar için $H$ ile kesiştiririz ve $H \cap G_i$, $H$'de normaldir.
+Her çözülebilir grup her $p$ için $p$-çözülebilirdir: bir ana seri alın. $A_5 \times \mathbb{Z}/7$ grubu $7$-çözülebilirdir ve çözülebilir değildir. $S_5$ grubu $2$-çözülebilir değildir, çünkü $A_5$'in bir adım olması gerekirdi. Seriyi bir alt grupla kesiştirirsek ya da bir bölüm grubundaki görüntüsünü alırsak adımlar $p$-grubu ya da $p'$-grubu kalır. Demek ki $p$-çözülebilir grupların alt grupları ve bölüm grupları $p$-çözülebilirdir. Alt gruplar için $H$ ile kesiştiririz ve $H \cap G_i$, $H$'de normaldir.
 
 $N$, $p$-çözülebilir bir $G$ grubunun bir minimal normal alt grubu olsun. $i$, $N \cap G_i \ne 1$ olan en küçük indis olsun. O zaman $N \cap G_i = N$ ve $N \cap G_{i-1} = 1$ olur, dolayısıyla $N$, $G_i/G_{i-1}$'e gömülür. Demek ki
 $$

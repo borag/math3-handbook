@@ -18,7 +18,7 @@ $\sqrt n \, (\bar X - \theta)$ sayısının dağılımı $N(0, 1)$'dir. Demek ki
 - $\theta = 0$ ise $\lvert \bar X \rvert < n^{-1/4}$, $\lvert \sqrt n \bar X \rvert < n^{1/4}$ demektir. Bunun olasılığı $1$'e gider, dolayısıyla olasılıkta $\sqrt n \, T_n \to 0$ olur.
 - $\theta \ne 0$ ise $\lvert \bar X \rvert < n^{-1/4}$ olasılığı $0$'a gider. Demek ki ortalama için olduğu gibi $\sqrt n \, (T_n - \theta) \Rightarrow N(0, 1)$ olur.
 
-$\theta = 0$'da limit dağılımı, $0$ noktasındaki $1$ kütlesidir. $\theta$, bilgisi $I(\theta)$ olan bir parametre olsun. $\sqrt n \, (T_n - \theta_0)$'ın $\theta_0$ altında, kare ortalaması $I(\theta_0)^{-1}$'den küçük olan bir limit dağılımı varsa $T_n$'ye $\theta_0$'da bir **süper etkin kestirici** (superefficient estimator) denir. $I(\theta_0)^{-1}$, Bölüm 5'in koşulları altında [[maximum-likelihood-estimator|en çok olabilirlik kestiricisinin]] limit dağılımındaki varyanstır. Burada $I(\theta) = 1$'dir ve $T_n$, $0$'da süper etkindir.
+$\theta = 0$'da limit dağılımı, $0$ noktasındaki $1$ kütlesidir. $\theta$, bilgisi $I(\theta)$ olan bir parametre olsun. $\sqrt n \, (T_n - \theta_0)$'ın $\theta_0$ altında, kare ortalaması $I(\theta_0)^{-1}$'den küçük olan bir limit dağılımı varsa $T_n$'ye $\theta_0$'da bir **süperetkin kestirici** (superefficient estimator) denir. $I(\theta_0)^{-1}$, Bölüm 5'in koşulları altında [[maximum-likelihood-estimator|en çok olabilirlik kestiricisinin]] limit dağılımındaki varyanstır. Burada $I(\theta) = 1$'dir ve $T_n$, $0$'da süperetkindir.
 
 Demek ki şu iddia yanlıştır: “$\sqrt n \, (T_n - \theta)$'nın her $\theta$ için normal bir limit dağılımı varsa varyansı her $\theta$ için en az $I(\theta)^{-1}$'dir”.
 
@@ -51,5 +51,5 @@ Kalın çerçeveler içinde duran iki ana teoremin ispatları. Bir ok, ikinci so
 ::: check chk:cvlm-opening
 1. $n = 100$ için ortalama $0.31$'dir. $T_n$ nedir? $\bar X = 0.32$ için nedir?
 2. Kesim noktasını $n^{-1/2}$ yapın. $\theta = 0$'da olasılıkta $\sqrt n \, T_n \to 0$ olur mu?
-3. Her zaman $5$ diyen kestirici bir $\theta$'da süper etkin midir?
+3. Her zaman $5$ diyen kestirici bir $\theta$'da süperetkin midir?
 :::

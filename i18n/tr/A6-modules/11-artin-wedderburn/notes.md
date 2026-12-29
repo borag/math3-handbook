@@ -20,4 +20,4 @@ Mathlib'de [@mathlib2026] `IsSimpleRing`, @def:artw-simple-ring tanımıdır. `I
 
 ## Başka kitaplar
 
-[@lam2001], Wedderburn ve Artin-Wedderburn teoremlerini Kısım 3'te, Brauer lemması ve birçok örnekle birlikte ispatlar. [@andersonfuller1992], teoremi modül yöntemleriyle, kaide ve yarı basit modüllerin endomorfizma halkalarıyla ele alır.
+[@lam2001], Wedderburn ve Artin-Wedderburn teoremlerini Kısım 3'te, Brauer lemması ve birçok örnekle birlikte ispatlar. [@andersonfuller1992], teoremi modül yöntemleriyle, sokul ve yarı basit modüllerin endomorfizma halkalarıyla ele alır.

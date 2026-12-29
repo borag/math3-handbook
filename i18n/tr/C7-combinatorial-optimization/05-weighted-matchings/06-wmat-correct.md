@@ -71,7 +71,7 @@ Teorem ayrıca şunu söyler: $G$'nin bir mükemmel eşlemesi varsa @eq:wmat-pri
 
 Elle yapılan çalıştırmada bütün sayılar $1/2$'nin katlarıydı ve bunun bir nedeni var.
 
-::: proposition prop:wmat-half-integral (Yarı tam sayılı dual çözümler) {lean="none: the proof follows the steps of the algorithm"}
+::: proposition prop:wmat-half-integral (Yarım tam sayılı dual çözümler) {lean="none: the proof follows the steps of the algorithm"}
 Bütün maliyetler tam sayı olsun. O zaman bütün $y_v$ ve $y_S$ değişkenleri, @alg:wmat-weighted-blossom algoritmasının her adımında $\frac12$'nin katlarıdır. Demek ki $G$'nin bir mükemmel eşlemesi varsa her $y_v$'nin ve her $y_S$'nin $\frac12$'nin bir katı olduğu bir optimal dual çözüm vardır.
 :::
 

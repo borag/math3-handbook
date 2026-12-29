@@ -21,7 +21,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $G^{+}$ | $G$'nin bir geçişli genişletmesi | @def:cfsg-transitive-extension |
+| $G^{+}$ | $G$'nin bir geçişli genişlemesi | @def:cfsg-transitive-extension |
 | $\infty_1$, $\infty_2$, $\infty_3$ | iki zincirde eklenen noktalar | 11.3 |
 | $M_9$, $M_{10}$ | küçük zincirin, mertebeleri 72 ve 720 olan ilk iki grubu | 11.3 |
 | $M_{11}$, $M_{12}$, $M_{22}$, $M_{23}$, $M_{24}$ | Mathieu grupları | @thm:cfsg-mathieu |

@@ -22,7 +22,7 @@ Bütün metrik örnekler için bilinen en iyi $\frac32 - \varepsilon$ oranındak
 
 ## Bir harita, bir ispatla
 
-Bir oran bütün haritalar için bir vaattir. Belirli bir haritanız varsa en iyi turu ve bir ispat istersiniz. Alt tur gevşetmesi, sık sık $\%1$ yakınlığında olan bir alt sınır verir. Kalanı dal ve kesme yöntemi kapatır (@alg:tuni-branch-and-cut).
+Bir oran bütün haritalar için bir vaattir. Belirli bir haritanız varsa en iyi turu ve bir ispat istersiniz. Alt tur eleme gevşetmesi, sık sık $\%1$ yakınlığında olan bir alt sınır verir. Kalanı dal ve kesme yöntemi kapatır (@alg:tuni-branch-and-cut).
 
 ::: algorithm alg:trsp-branch-and-cut (Turlar için dal ve kesme yöntemi) {lean="none: checked by the Go tests"}
 Girdi: maliyetleri tam sayı olan metrik bir örnek ve herhangi bir $C$ turu. Bir *düğüm*, kullanılması gereken çiftlerin bir kümesi, kullanılmaması gereken çiftlerin bir kümesi ve şimdiye kadar bulunan kesim eşitsizlikleridir.
@@ -35,7 +35,7 @@ Girdi: maliyetleri tam sayı olan metrik bir örnek ve herhangi bir $C$ turu. Bi
 6. $x_e$'si kesirli olan bir $e$ çifti seçin. Düğümün iki kopyasını listeye koyun: biri $e$'yi kullanmak zorundadır, öbürü onu kullanmamalıdır. 2'ye gidin.
 :::
 
-Bu, alt tur gevşetmesinin kesimleriyle Kısım 7.9'un yöntemidir ve @prop:tuni-branch-correct gereğince doğrudur. Bütün maliyetler tam sayıdır, dolayısıyla $c(C) - 1$'in üstündeki bir değer, düğümün hiçbir turunun $C$'den kısa olmadığı anlamına gelir. 5 numaralı adımın her uygulanışı $C$'yi en az 1 kısaltır.
+Bu, alt tur eleme gevşetmesinin kesimleriyle Kısım 7.9'un yöntemidir ve @prop:tuni-branch-correct gereğince doğrudur. Bütün maliyetler tam sayıdır, dolayısıyla $c(C) - 1$'in üstündeki bir değer, düğümün hiçbir turunun $C$'den kısa olmadığı anlamına gelir. 5 numaralı adımın her uygulanışı $C$'yi en az 1 kısaltır.
 
 Ama programa inanmak zorunda mıyız? Onda bir simpleks yöntemi, bir en küçük kesim ve kopyaları olan bir liste vardır. Bunların birindeki bir yanlış, bir düğümü çok erken kapatabilir. Bu yüzden program bir ispat yazar ve ikinci bir küçük program onu okur. İspat, düğümlerden oluşan bir ikili ağaçtır. Çocuğu olmayan her düğüm için, @eq:trsp-dual içindeki gibi, $p_v$ fiyatları ve $y_U \ge 0$ genişlikleri vardır.
 
@@ -107,7 +107,7 @@ Kenarı 1000 olan bir karede 40 rastgele nokta alıyoruz. Uzaklıklar tam sayıl
 | @alg:trsp-christofides turu | 5469 |
 | ikişer çift değiştirildikten sonra | 5339 |
 | tırmanışın sınırı, 150 yineleme | 5075.14 |
-| alt tur gevşetmesinin değeri | 5075.5 |
+| alt tur eleme gevşetmesinin değeri | 5075.5 |
 | en iyi tur | 5127 |
 
 Arama 5339'luk turla başlar ve 9 düğüm ile 73 kesim gerektirir. 780 çiftten yalnızca 154'üne, her noktanın en yakınlarıyla çiftlerine, bakar. Sonra ispat 780 çiftin hepsini hesaba katar ve $r_e$'si negatif olan çiftler yeni bir başlangıç için programa girer. Bu bir kez oldu. Çocuğu olmayan bir düğümün en küçük sınırı 5126.5'tir. Demek ki hiçbir tur 5127'den azına mal olmaz ve ikinci program bunu doğrular. Ondan 5128'i doğrulamasını istersek hayır der.

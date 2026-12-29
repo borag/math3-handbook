@@ -6,28 +6,28 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-İlkel grupların ilk iki türü, kaidesi değişmeli ya da basit olanlardır. Bölüm 1 birinci türü bütünüyle ele aldı.
+İlkel grupların ilk iki türü, sokulu değişmeli ya da basit olanlardır. Bölüm 1 birinci türü bütünüyle ele aldı.
 
 ## Afin tip
 
-Kaidesi değişmeli olan ilkel bir $G$ grubu *afin tiplidir*. O zaman @thm:prim-two-minimal ve @thm:prim-affine gereğince $V$ kaidesi, mertebesi $p^d$ olan elemanter değişmeli düzenli bir gruptur. Noktalar $V$'nin vektörleridir ve $\mathrm{GL}_d(p)$'nin indirgenemez bir $G_0$ alt grubuyla $G = V \rtimes G_0$'dır. Tersine, her indirgenemez alt grup böyle bir grup verir. Demek ki afin tipli ilkel gruplar, asal cisimler üzerindeki indirgenemez doğrusal gruplarla aynı şeydir.
+Sokulu değişmeli olan ilkel bir $G$ grubu *afin tiplidir*. O zaman @thm:prim-two-minimal ve @thm:prim-affine gereğince $V$ sokulu, mertebesi $p^d$ olan elemanter değişmeli düzenli bir gruptur. Noktalar $V$'nin vektörleridir ve $\mathrm{GL}_d(p)$'nin indirgenemez bir $G_0$ alt grubuyla $G = V \rtimes G_0$'dır. Tersine, her indirgenemez alt grup böyle bir grup verir. Demek ki afin tipli ilkel gruplar, asal cisimler üzerindeki indirgenemez doğrusal gruplarla aynı şeydir.
 
 Bu, @lem:onan-maximal-invariant ile uyumludur. $V$ grubu düzenlidir, bu yüzden $G$ ancak ve ancak $V$'nin $G_0$-değişmez alt grupları yalnızca $0$ ve $V$ ise ilkeldir.
 
 ## Hemen hemen basit tip
 
-::: theorem thm:onan-almost-simple (Kaidesi basit olan ilkel gruplar) {lean="none: not in Mathlib"}
+::: theorem thm:onan-almost-simple (Sokulu basit olan ilkel gruplar) {lean="none: not in Mathlib"}
 
 1. $G \le \operatorname{Sym}(X)$ ilkel olsun ve $T = \operatorname{Soc}(G)$, değişmeli olmayan bir basit grup olsun. O zaman eşleme, $G$'den $\operatorname{Inn}(T)$ ile $\operatorname{Aut}(T)$ arasındaki bir gruba bir izomorfizma verir. Demek ki $G$ hemen hemen basittir. $G_x$ nokta sabitleyeni, $G$'nin $T$'yi içermeyen maksimal bir alt grubudur ve $|X| = |T : T \cap G_x|$'tir.
-2. Tersine, değişmeli olmayan bir $T$ basit grubu için $\operatorname{Inn}(T) \le G \le \operatorname{Aut}(T)$ olsun ve $M$, $G$'nin $\operatorname{Inn}(T)$'yi içermeyen maksimal bir alt grubu olsun. O zaman $G$'nin $M$'nin yan kümeleri üzerindeki etkisi sadık ve ilkeldir, kaidesi de $\operatorname{Inn}(T)$'dir.
+2. Tersine, değişmeli olmayan bir $T$ basit grubu için $\operatorname{Inn}(T) \le G \le \operatorname{Aut}(T)$ olsun ve $M$, $G$'nin $\operatorname{Inn}(T)$'yi içermeyen maksimal bir alt grubu olsun. O zaman $G$'nin $M$'nin yan kümeleri üzerindeki etkisi sadık ve ilkeldir, sokulu de $\operatorname{Inn}(T)$'dir.
 :::
 
 ::: proof
-1. $T$ grubu $G$'de normaldir ve $1$ ile kendisinden başka normal alt grubu yoktur, bu yüzden bir minimal normal alt gruptur. İkinci bir tanesi $T$ kaidesinin içinde olurdu. Demek ki tek minimal normal alt grup $T$'dir ve @prop:onan-embedding gereğince $C_G(T) = 1$'dir. Dolayısıyla $G \to \operatorname{Aut}(T)$ birebirdir ve $T$'yi $\operatorname{Inn}(T)$ üzerine gönderir. @cor:prim-maximal gereğince $G_x$ grubu $G$'de maksimaldir. $T$ grubu geçişlidir, bu yüzden $G_x$'in içinde değildir ve $|X| = |T : T_x|$'tir.
-2. $G/M$ üzerindeki etki @cor:prim-maximal gereğince ilkeldir. $R \ne 1$, $G$'nin bir normal alt grubu olsun. $R \cap \operatorname{Inn}(T) = 1$ ise @lem:sdp-commute gereğince $R$, $\operatorname{Inn}(T)$'yi merkezler. @eq:gfit-inner-conjugate gereğince, bütün $c_t$'lerle değişmeli olan bir otomorfizma $c_{\alpha(t)} = c_t$'yi, dolayısıyla bütün $t$'ler için $\alpha(t) = t$'yi sağlar. Bu $R = 1$ verir ve bir çelişkidir. Demek ki $R \cap \operatorname{Inn}(T) \ne 1$'dir ve $R$, $\operatorname{Inn}(T)$ basit grubunu içerir. Dolayısıyla $\operatorname{Inn}(T)$ tek minimal normal alt gruptur ve kaidedir. Etkinin çekirdeği $M$'nin içinde bir normal alt gruptur. $\operatorname{Inn}(T)$'yi içermez, bu yüzden $1$'dir.
+1. $T$ grubu $G$'de normaldir ve $1$ ile kendisinden başka normal alt grubu yoktur, bu yüzden bir minimal normal alt gruptur. İkinci bir tanesi $T$ sokulunun içinde olurdu. Demek ki tek minimal normal alt grup $T$'dir ve @prop:onan-embedding gereğince $C_G(T) = 1$'dir. Dolayısıyla $G \to \operatorname{Aut}(T)$ birebirdir ve $T$'yi $\operatorname{Inn}(T)$ üzerine gönderir. @cor:prim-maximal gereğince $G_x$ grubu $G$'de maksimaldir. $T$ grubu geçişlidir, bu yüzden $G_x$'in içinde değildir ve $|X| = |T : T_x|$'tir.
+2. $G/M$ üzerindeki etki @cor:prim-maximal gereğince ilkeldir. $R \ne 1$, $G$'nin bir normal alt grubu olsun. $R \cap \operatorname{Inn}(T) = 1$ ise @lem:sdp-commute gereğince $R$, $\operatorname{Inn}(T)$'yi merkezler. @eq:gfit-inner-conjugate gereğince, bütün $c_t$'lerle değişmeli olan bir otomorfizma $c_{\alpha(t)} = c_t$'yi, dolayısıyla bütün $t$'ler için $\alpha(t) = t$'yi sağlar. Bu $R = 1$ verir ve bir çelişkidir. Demek ki $R \cap \operatorname{Inn}(T) \ne 1$'dir ve $R$, $\operatorname{Inn}(T)$ basit grubunu içerir. Dolayısıyla $\operatorname{Inn}(T)$ tek minimal normal alt gruptur ve sokuldur. Etkinin çekirdeği $M$'nin içinde bir normal alt gruptur. $\operatorname{Inn}(T)$'yi içermez, bu yüzden $1$'dir.
 :::
 
-Kaidesi değişmeli olmayan bir basit grup olan ilkel bir grup *hemen hemen basit tiplidir*. Teorem, bu grupların aranmasını hemen hemen basit grupların maksimal alt gruplarının aranmasına çevirir. Bir liste vermez. Tek bir basit grup için bu uzun bir çalışma olabilir ve Bölüm 11 cevabı yalnızca indeksi bir asalın kuvveti olan alt gruplar için verir.
+Sokulu değişmeli olmayan bir basit grup olan ilkel bir grup *hemen hemen basit tiplidir*. Teorem, bu grupların aranmasını hemen hemen basit grupların maksimal alt gruplarının aranmasına çevirir. Bir liste vermez. Tek bir basit grup için bu uzun bir çalışma olabilir ve Bölüm 11 cevabı yalnızca indeksi bir asalın kuvveti olan alt gruplar için verir.
 
 2\. madde, $M$'nin $\operatorname{Inn}(T)$'yi içermemesini gerektirir. $M = A_5$ grubu $S_5$'te maksimaldir, ama $S_5$'in onun iki yan kümesi üzerindeki etkisi sadık değildir.
 
@@ -56,7 +56,7 @@ Mertebe ve derece tipi belirlemez. $\mathrm{A\Gamma L}_1(8)$ ve $\mathrm{PSL}_2(
 
 ## İki minimal normal alt grup
 
-@thm:prim-two-minimal teoreminin 3. durumunda kaidenin iki parçası vardır. Sıradaki önerme bu durumda $N_x$ sabitleyenini bulur.
+@thm:prim-two-minimal teoreminin 3. durumunda sokulun iki parçası vardır. Sıradaki önerme bu durumda $N_x$ sabitleyenini bulur.
 
 ::: proposition prop:onan-two-minimal (İki minimal normal alt grup) {lean="none: not in Mathlib"}
 $G$, $M$ ve $C$ olmak üzere iki minimal normal alt grubu olan ilkel bir grup ve $N = \operatorname{Soc}(G) = M \times C$ olsun. O zaman bir $\theta \colon M \to C$ izomorfizması için $N_x$ şudur:

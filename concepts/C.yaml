@@ -8435,7 +8435,7 @@
   term:
     en: push-relabel algorithm
     vi: thuật toán đẩy và gán nhãn lại
-    tr: it-yeniden etiketle algoritması
+    tr: itme-yeniden etiketleme algoritması
   forms:
     en: [push and relabel, push-relabel algorithms]
     vi: [đẩy và gán nhãn lại]
@@ -8588,7 +8588,7 @@
   term:
     en: odd cut
     vi: lát cắt lẻ
-    tr: tek kesim
+    tr: tek pariteli kesim
   forms:
     en: [odd cuts]
     vi: [các lát cắt lẻ]
@@ -8607,7 +8607,7 @@
   term:
     en: T-join
     vi: T-nối
-    tr: T-birleşimi
+    tr: T-bağı
   forms:
     en: [T-joins]
     vi: [các T-nối]
@@ -8679,7 +8679,7 @@
   term:
     en: T-join polyhedron
     vi: tập đa diện T-nối
-    tr: T-birleşimi çokyüzlüsü
+    tr: T-bağı çokyüzlüsü
   forms:
     en: [T-join polyhedra]
     vi: [các tập đa diện T-nối]
@@ -8765,7 +8765,7 @@
   term:
     en: cutting-plane method
     vi: phương pháp mặt phẳng cắt
-    tr: kesen düzlem yöntemi
+    tr: kesme düzlemi yöntemi
   forms:
     en: [cutting-plane methods]
     vi: [các phương pháp mặt phẳng cắt]
@@ -8922,7 +8922,7 @@
   term:
     en: submodular function
     vi: hàm dưới môđun
-    tr: alt modüler fonksiyon
+    tr: altmodüler fonksiyon
   forms:
     en: [submodular functions]
     vi: [các hàm dưới môđun]
@@ -8966,7 +8966,7 @@
   term:
     en: submodular function minimization
     vi: cực tiểu hóa hàm dưới môđun
-    tr: alt modüler fonksiyon en küçüklemesi
+    tr: altmodüler fonksiyon en küçüklemesi
   home: C7/09-submodular-functions/05-subm-minimization
   prerequisites: [submodular-function, base-polytope]
   mathlib: none
@@ -9004,7 +9004,7 @@
   term:
     en: half-integrality
     vi: tính nửa nguyên
-    tr: yarı tam sayılılık
+    tr: yarım tam sayılılık
   forms:
     en: []
     vi: []
@@ -9081,7 +9081,7 @@
   term:
     en: facility location problem
     vi: bài toán đặt cơ sở phục vụ
-    tr: tesis yerleştirme problemi
+    tr: tesis yeri seçimi problemi
   forms:
     en: [facility location problems, facility location]
     vi: [các bài toán đặt cơ sở phục vụ]
@@ -9159,7 +9159,7 @@
   term:
     en: subtour relaxation
     vi: bài toán nới lỏng theo lộ trình con
-    tr: alt tur gevşetmesi
+    tr: alt tur eleme gevşetmesi
   forms:
     en: [subtour relaxations]
     vi: []

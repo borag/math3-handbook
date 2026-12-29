@@ -84,7 +84,7 @@ $P$ bir Sylow $p$-alt grubu olsun. $G$ grubunun $K$ normal $p$-tümleyeni yoktur
 @thm:tnsf-burnside gereğince $N_G(P) \ne C_G(P)$ olur. Demek ki $|N_G(P) : C_G(P)|$'yi bölen bir $q$ asalı vardır. Bu asal $p$ değildir, dolayısıyla $q > p$'dir ve $q$, $(p-1)^2(p+1)$'i böler. O zaman $q$, $p + 1$'i böler ve $q = p + 1$ olur. Ardışık iki sayının ikisi birden yalnızca $p = 2$ ve $q = 3$ için asaldır. Demek ki 4 ve 3, $|G|$'yi böler.
 :::
 
-$A_5$'in mertebesi $60 = 4 \cdot 15$'tir ve 8'e bölünmez. $\mathrm{GL}_3(2)$'nin mertebesi $168 = 8 \cdot 21$'dir. Tek mertebe teoremi gereğince değişmeli olmayan bir basit grubun mertebesi her zaman çift sayıdır [@feitthompson1963], ama bunu burada kullanmıyoruz.
+$A_5$'in mertebesi $60 = 4 \cdot 15$'tir ve 8'e bölünmez. $\mathrm{GL}_3(2)$'nin mertebesi $168 = 8 \cdot 21$'dir. Tek mertebeli gruplar teoremi gereğince değişmeli olmayan bir basit grubun mertebesi her zaman çift sayıdır [@feitthompson1963], ama bunu burada kullanmıyoruz.
 
 ::: example ex:tnsf-order-495 (495 mertebesi)
 $|G| = 495 = 9 \cdot 5 \cdot 11$ olsun. Sylow 11-alt gruplarının sayısı 45'i böler ve 11 modülünde 1'dir, dolayısıyla 1 ya da 45'tir. İkinci durumda bir $P$ Sylow 11-alt grubu için $|N_G(P)| = 11$ olur, dolayısıyla $N_G(P) = P$ değişmelidir. @thm:tnsf-burnside gereğince mertebesi 45 olan bir normal alt grup vardır. İki durumda da $G$ basit değildir. Burnside teoremi olmadan saymak gerekir: mertebesi 11 olan 45 alt grup, mertebesi 11 olan 450 eleman içerir ve geriye yalnızca 45 eleman kalır. Sayım bunların bir alt grup oluşturduğunu göstermez. Bunu teorem gösterir.

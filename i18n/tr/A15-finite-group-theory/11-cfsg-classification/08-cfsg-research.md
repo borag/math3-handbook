@@ -71,7 +71,7 @@ Yalnızca polinom sayıda adım gerektiren bir algoritma bilmiyoruz, böyle bir 
 Bir $G$ permütasyon grubunun bir *tabanı*, hepsini birden yalnızca $1$'in sabit bıraktığı bir noktalar kümesidir. Bir sabitleyen zincirinde bir tabanın noktalarını birbiri ardından sabit bırakırız. $S_n$ için bir taban $n - 1$ nokta gerektirir. Cameron, öbür ilkel grupların çoğunun birkaç noktalı tabanları olduğunu bir sanı olarak öne sürdü.
 
 ::: theorem thm:cfsg-base (Tabanların büyüklükleri) {lean="none: stated without proof, it needs the classification"}
-$G$, kaidesi $T$ olan, hemen hemen basit ve ilkel bir grup olsun. *Standart* etkileri dışarıda bırakın: bunlar $T = A_m$'nin harf kümeleri ya da $m$ harfin eşit parçalara bölüntüleri üzerindeki etkileri ile klasik grupların alt uzaylar üzerindeki etkileri ve birkaç yakın akrabalarıdır. O zaman sınıflandırma gereğince $G$'nin en çok yedi noktalı bir tabanı vardır. 7 sayısı yalnızca 24 nokta üzerindeki $M_{24}$ için gereklidir.
+$G$, sokulu $T$ olan, hemen hemen basit ve ilkel bir grup olsun. *Standart* etkileri dışarıda bırakın: bunlar $T = A_m$'nin harf kümeleri ya da $m$ harfin eşit parçalara bölüntüleri üzerindeki etkileri ile klasik grupların alt uzaylar üzerindeki etkileri ve birkaç yakın akrabalarıdır. O zaman sınıflandırma gereğince $G$'nin en çok yedi noktalı bir tabanı vardır. 7 sayısı yalnızca 24 nokta üzerindeki $M_{24}$ için gereklidir.
 :::
 
 İspat, 2007'den 2011'e kadar dört makaleye yayılmıştır [@burness2007; @burness2009; @burness2010; @burnessguralnicksaxl2011]. Bunların birincisi standart etkilerin kesin listesini içerir.

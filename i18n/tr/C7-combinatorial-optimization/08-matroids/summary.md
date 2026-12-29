@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-- Bir matroidin rank fonksiyonu, bağımsız bir alt kümenin en büyük büyüklüğünü verir (@def:mati-rank). Böyle fonksiyonları üç aksiyom betimler ve üçüncüsü alt modülerliktir (@thm:mati-rank-axioms).
+- Bir matroidin rank fonksiyonu, bağımsız bir alt kümenin en büyük büyüklüğünü verir (@def:mati-rank). Böyle fonksiyonları üç aksiyom betimler ve üçüncüsü altmodülerliktir (@thm:mati-rank-axioms).
 - Bağımsız bir küme artı bir eleman en çok bir devre içerir. Bu devrenin elemanları, değiştirebileceğimiz elemanlardır (@lem:mati-unique-circuit).
 - Tabanların tümleyenleri dual matroidin tabanlarıdır (@thm:mati-dual). Bağlantılı bir düzlem çizgesi için bu, dual çizgenin matroididir (@prop:mati-planar-dual).
 - $x \ge 0$ ve $x(S) \le r(S)$ eşitsizlikleri matroid politopunu betimler ve açgözlü algoritma tam sayılı bir dual çözüm verir (@thm:mati-polytope).

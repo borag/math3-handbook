@@ -20,4 +20,4 @@ Mathlib'de [@mathlib2026] `IsSimpleModule`, @def:ssm-simple-module tanımıdır.
 
 ## Başka kitaplar
 
-[@lam2001], yarı basit modülleri ve halkaları Schur lemmasıyla birlikte ele alır ve Maschke teoremini Kısım 6'da (6.1) olarak ispatlar. [@andersonfuller1992], yarı basit modülleri, kaideyi ve izotipik bileşenleri ele alır.
+[@lam2001], yarı basit modülleri ve halkaları Schur lemmasıyla birlikte ele alır ve Maschke teoremini Kısım 6'da (6.1) olarak ispatlar. [@andersonfuller1992], yarı basit modülleri, sokulu ve izotipik bileşenleri ele alır.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-`examples/C7/matching` paketinde bu bölüm için programlar vardır: Macar yöntemi, tablolarıyla çiçek algoritması, Edmonds algoritması, ayrıt örtüleri, T-birleşimleri ve postacı. Çiçekli bir programda çok sayıda durum vardır ve hata yapmak kolaydır. Cevabına nasıl güvenebiliriz? Güvenmemiz gerekmez. Program bir eşleme ve bir dual çözüm verir, ikinci bir program da ikisini kontrol eder.
+`examples/C7/matching` paketinde bu bölüm için programlar vardır: Macar yöntemi, tablolarıyla çiçek algoritması, Edmonds algoritması, ayrıt örtüleri, T-bağları ve postacı. Çiçekli bir programda çok sayıda durum vardır ve hata yapmak kolaydır. Cevabına nasıl güvenebiliriz? Güvenmemiz gerekmez. Program bir eşleme ve bir dual çözüm verir, ikinci bir program da ikisini kontrol eder.
 
 ## Yalnızca tam sayılar
 

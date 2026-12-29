@@ -63,7 +63,7 @@ Bütün elemanları $\frac13$ olan $3 \times 3$ matris; $\operatorname{id}$, $1 
 
 ## İki parçalı bir çizgenin eşlemeleri
 
-Bir permütasyon matrisi, bir tarafında satırlar, öbür tarafında sütunlar olan tam iki parçalı çizgenin bir mükemmel eşlemesidir. Demek ki teorem bu çizgenin mükemmel eşleme politopunu hiçbir tek kesim olmadan betimler. Aynısı her iki parçalı çizge için ve mükemmel olmayan eşlemeler için de doğrudur.
+Bir permütasyon matrisi, bir tarafında satırlar, öbür tarafında sütunlar olan tam iki parçalı çizgenin bir mükemmel eşlemesidir. Demek ki teorem bu çizgenin mükemmel eşleme politopunu hiçbir tek pariteli kesim olmadan betimler. Aynısı her iki parçalı çizge için ve mükemmel olmayan eşlemeler için de doğrudur.
 
 ::: definition def:mpol-matching (Eşleme politopu) {lean="none: Mathlib has matchings of simple graphs, but not the hull of their incidence vectors"}
 Bir $G = (V, E)$ çizgesinin bütün eşlemelerinin geliş vektörlerinin $\mathbb{R}^E$'deki dışbükey örtüsüne $G$'nin **eşleme politopu** (matching polytope) denir. Onu $\operatorname{M}(G)$ ile gösteririz.

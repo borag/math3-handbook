@@ -57,6 +57,6 @@ Bir para için bir aralığın kapsaması, tura sayısı üzerinden sonlu bir to
 $n \to \infty$ iken bütün bu sayılar $0.95$'e gider. $0$ yakınında Bob'un aralığı kötüdür, çünkü hiç tura yoksa uzunluğu $0$'dır.
 
 ::: check chk:brvm-computing
-1. Yürüyüşün programının neden $\int L_n \, d\pi$ kanıtına ihtiyacı yoktur?
+1. Yürüyüşün programının neden $\int L_n \, d\pi$ marjinal olabilirliğine ihtiyacı yoktur?
 2. $\theta_0 = 0.05$ ve $n = 20$ için, hiç tura gelmemesi olasılığı Bob'un kapsamasını nasıl sınırlar?
 :::

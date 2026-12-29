@@ -19,7 +19,7 @@ Küçük bir mahallenin sokakları $2 \times 3$ kare bloktan oluşan bir ızgara
 :::
 
 ::: exercise exr:wmat-no-join {level=1}
-$G$'nin köşeleri $a, b, c, d$, iki ayrıtı da $ab$ ve $cd$ olsun. $\lvert T \rvert$ çift olmasına karşın $T = \{a, c\}$ için $T$-birleşimi olmadığını gösterin. Hangi $T$ kümeleri için $T$-birleşimi vardır ve kaç tanedir?
+$G$'nin köşeleri $a, b, c, d$, iki ayrıtı da $ab$ ve $cd$ olsun. $\lvert T \rvert$ çift olmasına karşın $T = \{a, c\}$ için $T$-bağı olmadığını gösterin. Hangi $T$ kümeleri için $T$-bağı vardır ve kaç tanedir?
 :::
 
 ::: exercise exr:wmat-price-change {level=2}
@@ -40,11 +40,11 @@ $f(k)$, tam olarak $k$ ayrıtı olan bir eşlemenin en büyük ağırlığı ols
 :::
 
 ::: exercise exr:wmat-undirected-path {level=2}
-Yönsüz bir çizgenin maliyeti negatif olan ayrıtları var, ama maliyeti negatif olan döngüsü yok. $s \ne t$ aynı bileşende olsun. Her en ucuz $\{s, t\}$-birleşiminin $s$'den $t$'ye giden bir en ucuz yol içerdiğini gösterin. Onu nasıl hesaplarsınız?
+Yönsüz bir çizgenin maliyeti negatif olan ayrıtları var, ama maliyeti negatif olan döngüsü yok. $s \ne t$ aynı bileşende olsun. Her en ucuz $\{s, t\}$-bağının $s$'den $t$'ye giden bir en ucuz yol içerdiğini gösterin. Onu nasıl hesaplarsınız?
 :::
 
 ::: exercise exr:wmat-join-exists {level=2}
-$G$'nin ancak ve ancak $G$'nin her bileşeninde $T$'nin çift sayıda köşesi varsa bir $T$-birleşimi olduğunu gösterin. Bir ağacın en çok bir $T$-birleşimi olduğunu gösterin ve bu birleşimin ayrıtlarını betimleyin.
+$G$'nin ancak ve ancak $G$'nin her bileşeninde $T$'nin çift sayıda köşesi varsa bir $T$-bağı olduğunu gösterin. Bir ağacın en çok bir $T$-bağı olduğunu gösterin ve bu birleşimin ayrıtlarını betimleyin.
 :::
 
 ::: exercise exr:wmat-directed-postman {level=2}
@@ -63,8 +63,8 @@ Bir kasabanın bütün sokakları tek yönlüdür ve her kavşaktan her başka k
 ::: exercise exr:wmat-negative-join {level=3}
 Maliyetler her işaretten olabilir.
 
-1. @eq:wmat-join-negative eşitliğini ve metindeki yöntemin bir en ucuz $T$-birleşimi bulduğunu ispatlayın.
-2. Bir $J$ $T$-birleşiminin, ancak ve ancak her $C$ döngüsü için $c(C \cap J) \le c(C \setminus J)$ ise en ucuz olduğunu gösterin.
+1. @eq:wmat-join-negative eşitliğini ve metindeki yöntemin bir en ucuz $T$-bağı bulduğunu ispatlayın.
+2. Bir $J$ $T$-bağının, ancak ve ancak her $C$ döngüsü için $c(C \cap J) \le c(C \setminus J)$ ise en ucuz olduğunu gösterin.
 :::
 
 ::: exercise exr:wmat-triangle-inequality {level=3}
@@ -76,7 +76,7 @@ $G = (V, E)$, $w$ ağırlıklarının işareti ne olursa olsun, bağlantılı bi
 
 1. $F \subseteq E$ kümesinin, ancak ve ancak $G$'nin her döngüsünün $F$'de çift sayıda ayrıtı varsa bir kesim olduğunu gösterin.
 2. Bunun, ancak ve ancak $\{ e^* : e \in F \}$ kümesinin her yüzdeki derecesi çiftse geçerli olduğunu gösterin; burada bir ilmek iki kez sayılır.
-3. $T$, $G^*$'da derecesi tek sayı olan yüzlerin kümesi olsun. $\max_U w(\delta(U)) = w(E) - \min \{ w(J) : J^* \text{ bir } T\text{-birleşimi, çizge: } G^* \}$ olduğunu gösterin. Demek ki ağırlığı en büyük olan bir kesim polinom zamanda bulunabilir.
+3. $T$, $G^*$'da derecesi tek sayı olan yüzlerin kümesi olsun. $\max_U w(\delta(U)) = w(E) - \min \{ w(J) : J^* \text{ bir } T\text{-bağı, çizge: } G^* \}$ olduğunu gösterin. Demek ki ağırlığı en büyük olan bir kesim polinom zamanda bulunabilir.
 4. Haritada toplam uzunluğu en büyük olan bir kesim bulun.
 :::
 

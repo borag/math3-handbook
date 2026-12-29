@@ -6,18 +6,18 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Artık beş tipimiz var: afin, hemen hemen basit, köşegen, çarpım ve burulmuş çelenk. Her biri, ilkel bir grup için, grubun kaidesi ve etkisiyle tanımlandı. Bu kısımda her sonlu ilkel grubun tam olarak bir tipi olduğunu ispatlıyoruz.
+Artık beş tipimiz var: afin, hemen hemen basit, köşegen, çarpım ve burulmuş çelenk. Her biri, ilkel bir grup için, grubun sokulu ve etkisiyle tanımlandı. Bu kısımda her sonlu ilkel grubun tam olarak bir tipi olduğunu ispatlıyoruz.
 
 ## Çarpım olan bir sabitleyenden koordinatlar
 
 Hâlâ bir adım eksiktir. $N_x$, $N$'nin parçalarının alt gruplarının bir çarpımıysa $X$ üzerinde koordinatlar bulmak istiyoruz. Kısım 10.1'in tahtası bunun nasıl olduğunu gösterir. Orada $N_x = A_4 \times A_4$'tür ve bir hücrenin birinci koordinatı, $A_4$'ün birinci $A_5$ çarpanındaki bir yan kümesidir. Bu koordinat üzerinde etki eden grup $A_5$'ten büyüktür. $G$'nin birinci çarpana yaptığı her şeyden oluşur.
 
 ::: lemma lem:onan-coordinates (Koordinatlar) {lean="none: not in Mathlib"}
-$G \le \operatorname{Sym}(X)$, kaidesi değişmeli olmayan $N$ olan ilkel bir grup ve $x \in X$ olsun. $l \ge 2$ ile $N = M_1 \times \dots \times M_l$ olduğunu, $G$ ile eşlemenin $M_1, \dots, M_l$'yi geçişli olarak permüte ettiğini ve şunun geçerli olduğunu varsayalım:
+$G \le \operatorname{Sym}(X)$, sokulu değişmeli olmayan $N$ olan ilkel bir grup ve $x \in X$ olsun. $l \ge 2$ ile $N = M_1 \times \dots \times M_l$ olduğunu, $G$ ile eşlemenin $M_1, \dots, M_l$'yi geçişli olarak permüte ettiğini ve şunun geçerli olduğunu varsayalım:
 $$
 N_x = S_1 \times \dots \times S_l , \qquad S_i \le M_i , \qquad 1 \ne S_1 \ne M_1 .
 $$ {#eq:onan-stabilizer-product}
-$H$ ve $Q$, $N_G(M_1)$ ve $N_{G_x}(M_1)$'in eşleme altında $\operatorname{Aut}(M_1)$'deki görüntüleri ve $Y = H/Q$ olsun. O zaman $H$, $Y$ üzerinde sadık ve ilkel olarak etki eder. Kaidesi $\operatorname{Inn}(M_1) \cong M_1$'dir ve $Q$ noktasının bu kaidedeki sabitleyeni $S_1$'in görüntüsüdür. $G$ grubu, $Y^l$ üzerindeki çarpım etkisinde $\operatorname{Soc}(H)^l \le G' \le H \wr S_l$ ve $\operatorname{Soc}(G') = \operatorname{Soc}(H)^l$ olan bir $G'$ grubuna permütasyon izomorftur.
+$H$ ve $Q$, $N_G(M_1)$ ve $N_{G_x}(M_1)$'in eşleme altında $\operatorname{Aut}(M_1)$'deki görüntüleri ve $Y = H/Q$ olsun. O zaman $H$, $Y$ üzerinde sadık ve ilkel olarak etki eder. Sokulu $\operatorname{Inn}(M_1) \cong M_1$'dir ve $Q$ noktasının bu sokuldaki sabitleyeni $S_1$'in görüntüsüdür. $G$ grubu, $Y^l$ üzerindeki çarpım etkisinde $\operatorname{Soc}(H)^l \le G' \le H \wr S_l$ ve $\operatorname{Soc}(G') = \operatorname{Soc}(H)^l$ olan bir $G'$ grubuna permütasyon izomorftur.
 :::
 
 İspatın iki kısmı vardır. Birincisi, @lem:onan-maximal-invariant lemmasını önce $G$, sonra yine $H$ için kullanarak $H$'yi inceler. İkincisi gömmeyi yazar. Bunun için $G_x$'in, $M_1$'i öbür $M_i$'lere götüren elemanlarını seçeriz.
@@ -37,7 +37,7 @@ $\pi \colon N_G(M_1) \to H$, $M_1$ üzerindeki etki olsun. $M_1$'in merkezi $1$'
 
 *Adım 5: $H$, $Y$ üzerinde ilkel ve sadıktır.* $H = M_1Q$ olduğundan $M_1$ normal alt grubu $Y$ üzerinde geçişlidir. $Q$ noktasının $M_1$ içindeki sabitleyeni Adım 4 gereğince $S_1$'dir. Adım 2 ve @lem:onan-maximal-invariant gereğince $H$ ilkeldir. $R$ etkinin çekirdeği olsun. O zaman $R \cap M_1$, $H$'de normaldir ve $S_1$'in içindedir, bu yüzden Adım 3 gereğince $1$'dir. Dolayısıyla $R$, $M_1$ ile değişmelidir (@lem:sdp-commute). $M_1$'in, bütün $c_t$'lerle değişmeli olan bir $\alpha$ otomorfizması @eq:gfit-inner-conjugate gereğince $c_{\alpha(t)} = c_t$'yi sağlar, bu yüzden $\alpha = 1$'dir. Demek ki $C_H(M_1) = 1$ ve $R = 1$'dir.
 
-*Adım 6: $\operatorname{Soc}(H) = M_1$.* $H$'nin, $M_1$'in içinde olmayan bir minimal normal alt grubu $M_1$ ile değişmeli olurdu ve $C_H(M_1) = 1$'dir. Demek ki $\operatorname{Soc}(H) \le M_1$'dir. $M_1$'in bir normal alt grubu olarak, $M_1$'in bazı basit çarpanlarının bir çarpımıdır. Öbür çarpanların çarpımı da $H$'de normaldir. $1$ olmasaydı $H$'nin, kaidenin dışında bir minimal normal alt grubunu içerirdi. Demek ki $\operatorname{Soc}(H) = M_1$'dir.
+*Adım 6: $\operatorname{Soc}(H) = M_1$.* $H$'nin, $M_1$'in içinde olmayan bir minimal normal alt grubu $M_1$ ile değişmeli olurdu ve $C_H(M_1) = 1$'dir. Demek ki $\operatorname{Soc}(H) \le M_1$'dir. $M_1$'in bir normal alt grubu olarak, $M_1$'in bazı basit çarpanlarının bir çarpımıdır. Öbür çarpanların çarpımı da $H$'de normaldir. $1$ olmasaydı $H$'nin, sokulun dışında bir minimal normal alt grubunu içerirdi. Demek ki $\operatorname{Soc}(H) = M_1$'dir.
 
 *Adım 7: gömme.* $g \in G$ için $\sigma \in S_l$, $gM_ig^{-1} = M_{\sigma(i)}$ olan permütasyon olsun. Şu eleman
 $$
@@ -53,7 +53,7 @@ g_i^{-1} \, g \, g_{\sigma^{-1}(i)} \cdot g_{\sigma^{-1}(i)}^{-1} \, h \, g_{\rh
 $$
 Demek ki $\Phi$ bir homomorfizmadır. $\Phi(g) = 1$ ise $\sigma = 1$'dir ve her $g_i^{-1}gg_i$, $M_1$'i merkezler. Demek ki $g$ bütün $M_i$'leri merkezler ve @prop:onan-embedding gereğince $g \in C_G(N) = 1$'dir. Dolayısıyla $\Phi$ birebirdir. $m_i \in M_i$ olan $n = m_1 \cdots m_l$ için $i$ yerindeki terim $g_i^{-1}m_ig_i \in M_1$'dir. Demek ki $\Phi(N) = M_1^l = \operatorname{Soc}(H)^l$'dir.
 
-*Adım 8: etki.* $G' = \Phi(G)$ ve $y = (Q, \dots, Q) \in Y^l$ olsun. $g \in G_x$ için bütün $u_i(g)$'ler $N_{G_x}(M_1)$'dedir, bu yüzden $\Phi(g)$, $y$'yi sabit bırakır. $\Phi(N) = M_1^l$ grubu $Y^l$ üzerinde geçişlidir ve $|Y| \ge 2$'dir. Demek ki $y$'nin $G'$ içindeki sabitleyeni $G'$ değildir ve $\Phi(G_x)$'i içerir. $G_x$, $G$'de maksimal olduğundan sabitleyen $\Phi(G_x)$'tir. @prop:prim-cosets gereğince $G$'nin $X$ üzerindeki etkisi ve $G'$'nün $Y^l$ üzerindeki etkisi, ikisi de $G_x$'in yan kümeleri üzerindeki etkidir. Demek ki denktirler ve $G'$'nün kaidesi $\Phi(N)$'dir.
+*Adım 8: etki.* $G' = \Phi(G)$ ve $y = (Q, \dots, Q) \in Y^l$ olsun. $g \in G_x$ için bütün $u_i(g)$'ler $N_{G_x}(M_1)$'dedir, bu yüzden $\Phi(g)$, $y$'yi sabit bırakır. $\Phi(N) = M_1^l$ grubu $Y^l$ üzerinde geçişlidir ve $|Y| \ge 2$'dir. Demek ki $y$'nin $G'$ içindeki sabitleyeni $G'$ değildir ve $\Phi(G_x)$'i içerir. $G_x$, $G$'de maksimal olduğundan sabitleyen $\Phi(G_x)$'tir. @prop:prim-cosets gereğince $G$'nin $X$ üzerindeki etkisi ve $G'$'nün $Y^l$ üzerindeki etkisi, ikisi de $G_x$'in yan kümeleri üzerindeki etkidir. Demek ki denktirler ve $G'$'nün sokulu $\Phi(N)$'dir.
 :::
 
 Adım 4, $S_1 \ne 1$'i kullanır. Düzenli bir $N$ için kuruluş yine bir $H$ grubu verir, ama $Q \cap M_1$ bütün $M_1$ olabilir. Bu, @ex:onan-twisted-a6 örneğinde olur; orada $H = Q$'dur ve $Y$ tek bir noktadır.
@@ -63,7 +63,7 @@ Adım 4, $S_1 \ne 1$'i kullanır. Düzenli bir $N$ için kuruluş yine bir $H$ g
 ::: theorem thm:onan-scott (O'Nan-Scott) {lean="none: not in Mathlib"}
 $X$ sonlu bir küme, $G \le \operatorname{Sym}(X)$ ilkel bir grup, $N = \operatorname{Soc}(G)$ ve $x \in X$ olsun. O zaman $G$'nin tipi, tablodaki beş tipten tam olarak biridir.
 
-| Tip | $N$ kaidesi | $N_x$ sabitleyeni | $\lvert X \rvert$ derecesi |
+| Tip | $N$ sokulu | $N_x$ sabitleyeni | $\lvert X \rvert$ derecesi |
 | --- | --- | --- | --- |
 | 1. Afin | $(\mathbb{Z}/p)^d$ | $1$ | $p^d$ |
 | 2. Hemen hemen basit | $T$ | $T_x \ne T$ | $\lvert T : T_x \rvert$ |
@@ -71,7 +71,7 @@ $X$ sonlu bir küme, $G \le \operatorname{Sym}(X)$ ilkel bir grup, $N = \operato
 | 4. Çarpım | $T^k$, $k = lm$, $l \ge 2$ | $S^l$; burada $1 \ne S < T^m$ | $\lvert T^m : S \rvert^l$ |
 | 5. Burulmuş çelenk | $T^k$, $k \ge 2$ | $1$ | $\lvert T \rvert^k$ |
 
-Burada $T$, değişmeli olmayan bir basit gruptur. Tip 4'te $S$ grubu, ilkel bir $H$ grubunun $T^m$ kaidesinde bir noktanın sabitleyenidir. Bu $H$ grubu $m = 1$ ise hemen hemen basit tipli, $m \ge 2$ ise köşegen tiplidir.
+Burada $T$, değişmeli olmayan bir basit gruptur. Tip 4'te $S$ grubu, ilkel bir $H$ grubunun $T^m$ sokulunda bir noktanın sabitleyenidir. Bu $H$ grubu $m = 1$ ise hemen hemen basit tipli, $m \ge 2$ ise köşegen tiplidir.
 
 Schreier sanısını varsayın. O zaman ayrıca tip 2'de $T_x \ne 1$, tip 5'te $k \ge 6$'dır.
 :::
@@ -83,26 +83,26 @@ $N$ değişmeliyse $G$ tanım gereği afin tiplidir ve $N$ düzenlidir. Bundan s
 
 *Durum A: $N_x = 1$.* O zaman $G$ tanım gereği burulmuş çelenk tiplidir.
 
-*Durum B: $N_x \ne 1$ ve en az bir $i$ için $R_i \ne T_i$.* $G$'nin iki minimal normal alt grubu olsaydı @prop:onan-two-minimal gereğince bütün $R_i$'ler $T_i$'ye eşit olurdu. Demek ki $N$ bir minimal normal alt gruptur ve $G$ çarpanları geçişli olarak permüte eder. Kısım 10.2 gereğince bütün $i$'ler için $1 \ne R_i \ne T_i$ olmak üzere $N_x = R_1 \times \dots \times R_k$'dir. @lem:onan-coordinates lemmasını $l = k$, $M_i = T_i$ ve $S_i = R_i$ ile uygularız. $H$ grubunun kaidesi $T_1$'dir, bu yüzden hemen hemen basit tiplidir. Kaidedeki $R_1$ sabitleyeni $1$ değildir, bu yüzden kaide düzenli değildir. Dolayısıyla $G$, $m = 1$ ile çarpım tiplidir.
+*Durum B: $N_x \ne 1$ ve en az bir $i$ için $R_i \ne T_i$.* $G$'nin iki minimal normal alt grubu olsaydı @prop:onan-two-minimal gereğince bütün $R_i$'ler $T_i$'ye eşit olurdu. Demek ki $N$ bir minimal normal alt gruptur ve $G$ çarpanları geçişli olarak permüte eder. Kısım 10.2 gereğince bütün $i$'ler için $1 \ne R_i \ne T_i$ olmak üzere $N_x = R_1 \times \dots \times R_k$'dir. @lem:onan-coordinates lemmasını $l = k$, $M_i = T_i$ ve $S_i = R_i$ ile uygularız. $H$ grubunun sokulu $T_1$'dir, bu yüzden hemen hemen basit tiplidir. Sokuldaki $R_1$ sabitleyeni $1$ değildir, bu yüzden sokul düzenli değildir. Dolayısıyla $G$, $m = 1$ ile çarpım tiplidir.
 
 *Durum C: bütün $i$'ler için $R_i = T_i$.* O zaman $N_x$ bir alt direkt çarpımdır. @lem:onan-scott gereğince çarpanların, $D_j$ tam köşegen alt gruplarıyla $N_x = D_1 \times \dots \times D_r$ olacak biçimde $\Delta_1, \dots, \Delta_r$ bloklarına tek bir bölüntüsü vardır. Bölüntü tektir, bu yüzden $G_x$ blokları permüte eder. Bu etki geçişlidir: $N$ bir minimal normal alt grupsa $G_x$ çarpanlar üzerinde bile geçişlidir, değilse bunu @prop:onan-two-minimal söyler. Demek ki bütün blokların eleman sayısı aynı $m$'dir ve $k = rm$'dir. $N_x \ne N$ olduğundan $m \ge 2$'dir.
 
 *Durum C1: $r = 1$.* O zaman $N_x$, $\alpha_i \colon T \to T_i$ izomorfizmalarıyla $(\alpha_1(t), \dots, \alpha_k(t))$ elemanlarından oluşur. $\alpha_i$'leri $N$'yi $T^k$ ile özdeşleştirmek için kullanırız ve $N_x$, $D$ standart köşegeni olur. $N$ geçişli olduğundan $X$'i $T^k/D$ ile özdeşleştirebiliriz. $G$ grubu $N$'yi normaller, bu yüzden @prop:onan-normalizer gereğince $G \le W(T, k)$'dir. Dolayısıyla $G$ köşegen tiplidir.
 
-*Durum C2: $r \ge 2$.* $M_j$, $i \in \Delta_j$ olan $T_i$'lerin çarpımı olsun. @lem:onan-coordinates lemmasını $l = r$ ve $S_j = D_j$ ile uygularız. Burada $D_1 \ne 1$'dir ve $m \ge 2$ olduğundan $D_1 \ne M_1$'dir. Lemma, kaidesi $M_1 \cong T^m$ olan ilkel bir $H$ grubu verir ve kaidedeki sabitleyen $D_1$ tam köşegen alt grubudur. Durum C1 gereğince $H$ grubu köşegen tiplidir. Demek ki $G$ çarpım tiplidir.
+*Durum C2: $r \ge 2$.* $M_j$, $i \in \Delta_j$ olan $T_i$'lerin çarpımı olsun. @lem:onan-coordinates lemmasını $l = r$ ve $S_j = D_j$ ile uygularız. Burada $D_1 \ne 1$'dir ve $m \ge 2$ olduğundan $D_1 \ne M_1$'dir. Lemma, sokulu $M_1 \cong T^m$ olan ilkel bir $H$ grubu verir ve sokuldaki sabitleyen $D_1$ tam köşegen alt grubudur. Durum C1 gereğince $H$ grubu köşegen tiplidir. Demek ki $G$ çarpım tiplidir.
 
-*En çok bir tip.* Kaidesi değişmeli olan tek tip tip 1'dir; $N$'nin değişmeli olmadığı ve $k = 1$ olan tek tip tip 2'dir. Öbürleri için $N_x$'e bakarız. Tip 5'te $1$'dir. Tip 3'te $T$'ye izomorftur. Tip 4'te bir noktanın $\operatorname{Soc}(H)^l$ içindeki sabitleyenidir ve bu, $\operatorname{Soc}(H)$ içindeki $S$ sabitleyeni için $S^l$'dir. Burada $S \ne 1$'dir, çünkü $\operatorname{Soc}(H)$ düzenli değildir. Demek ki $N_x$, aşikâr olmayan $l \ge 2$ grubun bir direkt çarpımıdır ve basit değildir.
+*En çok bir tip.* Sokulu değişmeli olan tek tip tip 1'dir; $N$'nin değişmeli olmadığı ve $k = 1$ olan tek tip tip 2'dir. Öbürleri için $N_x$'e bakarız. Tip 5'te $1$'dir. Tip 3'te $T$'ye izomorftur. Tip 4'te bir noktanın $\operatorname{Soc}(H)^l$ içindeki sabitleyenidir ve bu, $\operatorname{Soc}(H)$ içindeki $S$ sabitleyeni için $S^l$'dir. Burada $S \ne 1$'dir, çünkü $\operatorname{Soc}(H)$ düzenli değildir. Demek ki $N_x$, aşikâr olmayan $l \ge 2$ grubun bir direkt çarpımıdır ve basit değildir.
 
 Dereceler $|N : N_x|$'tir. Teoremin son cümlesi @prop:onan-inner önermesidir.
 :::
 
 ::: figure fig:onan-types {fig=a15-onan-types width=0.95}
-İspatın soruları bir karar ağacı olarak. Her soru $N \cong T^k$ kaidesi ve $N_x$ sabitleyeni üzerinedir. Sol dal her zaman evet cevabıdır. Beş yaprak beş tiptir.
+İspatın soruları bir karar ağacı olarak. Her soru $N \cong T^k$ sokulu ve $N_x$ sabitleyeni üzerinedir. Sol dal her zaman evet cevabıdır. Beş yaprak beş tiptir.
 :::
 
 Sonlu basit grupların sınıflandırılması nerede işe karışır? Yalnızca Schreier sanısı yoluyla, ifadenin son cümlesinde. Beş tipin listesi onu gerektirmez.
 
-$M$ ve $C$ olmak üzere iki minimal normal alt grubu olan bir grupta $N_x$'in bloklarının eleman sayısı 2'dir (@prop:onan-two-minimal). $M$ basitse bir blok vardır ve $G$, $k = 2$ ve $1$ üst grubuyla köşegen tiplidir. Değilse birkaç blok vardır ve $G$ çarpım tiplidir. O durumda $H$, kaidesi $T^2$ olan köşegen tipli bir gruptur.
+$M$ ve $C$ olmak üzere iki minimal normal alt grubu olan bir grupta $N_x$'in bloklarının eleman sayısı 2'dir (@prop:onan-two-minimal). $M$ basitse bir blok vardır ve $G$, $k = 2$ ve $1$ üst grubuyla köşegen tiplidir. Değilse birkaç blok vardır ve $G$ çarpım tiplidir. O durumda $H$, sokulu $T^2$ olan köşegen tipli bir gruptur.
 
 ## Hangi tipler hangi derecelerde ortaya çıkar
 
@@ -122,6 +122,6 @@ $n$ ne bir asal, ne $l \ge 2$ olan bir $m^l$ kuvveti, ne de bir basit grubun mer
 
 ::: check chk:onan-theorem
 1. Derecesi 60 olan ilkel bir grup için hangi tipler olanaklıdır? Derecesi 49 olan için hangileri?
-2. Derecesi $3600$ olan ilkel bir grubun kaidesi $A_5^4$'tür. Tipini ve $k$, $l$ ve $m$ sayılarını bulun.
+2. Derecesi $3600$ olan ilkel bir grubun sokulu $A_5^4$'tür. Tipini ve $k$, $l$ ve $m$ sayılarını bulun.
 3. Çözülebilir ilkel bir grubun tipi hangileri olabilir?
 :::

@@ -58,7 +58,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:wmat-t-join
-1. Yol 1, 2, 3, 4 olsun. Tek $T$-birleşimi $\{12, 23\}$'tür.
+1. Yol 1, 2, 3, 4 olsun. Tek $T$-bağı $\{12, 23\}$'tür.
 2. A'dan $x$'e giden bir yürüyüşte iki kez kullanılan ayrıtlar, $T \mathbin{\triangle} \{A, x\}$ için bir birleşim oluşturur. En iyi bitişler, EH yolunun iki kez kullanıldığı D ile DE yolunun iki kez kullanıldığı H'dir. İki yürüyüş de $57 + 4 = 61$ km'dir.
 3. $c(J) \le d(N)$ adımında ve $J'$'nün yolların dışındaki ayrıtlarının dışarıda bırakıldığı yerde.
 4. $G$ çizgesi bağlantılıdır ve yalnızca ayrıt ekleriz.
@@ -91,7 +91,7 @@ $(0,1)$ ile $(3,1)$ noktalarının arası 3'tür ve her birinin öbür dört nok
 :::
 
 ::: solution exr:wmat-no-join
-Bir $T$-birleşimi varsa $a$ ve $b$'nin bulunduğu bileşen, @lem:wmat-join-paths gereğince $T$'nin çift sayıda köşesini içerir. $T = \{a, c\}$ için bir tane içerir. Dört ayrıt kümesi vardır. Bunlar $\emptyset$, $\{a, b\}$, $\{c, d\}$ ve $\{a, b, c, d\}$ için $T$-birleşimleridir. Demek ki bu dört kümenin her biri için tam olarak bir $T$-birleşimi vardır, öbürleri için hiç yoktur.
+Bir $T$-bağı varsa $a$ ve $b$'nin bulunduğu bileşen, @lem:wmat-join-paths gereğince $T$'nin çift sayıda köşesini içerir. $T = \{a, c\}$ için bir tane içerir. Dört ayrıt kümesi vardır. Bunlar $\emptyset$, $\{a, b\}$, $\{c, d\}$ ve $\{a, b, c, d\}$ için $T$-bağlarıdır. Demek ki bu dört kümenin her biri için tam olarak bir $T$-bağı vardır, öbürleri için hiç yoktur.
 :::
 
 ::: solution exr:wmat-price-change
@@ -116,15 +116,15 @@ $M$, $k - 1$ ayrıtlı bir en iyi eşleme, $M'$ de $k + 1$ ayrıtlı bir en iyi 
 :::
 
 ::: solution exr:wmat-undirected-path
-Sonlu sayıda $\{s, t\}$-birleşimi vardır ve en az biri vardır, bu yüzden bir en ucuz $J$ birleşimi vardır. @lem:wmat-join-paths gereğince $s$'den $t$'ye giden bir $P$ yolu içerir. $J \setminus P$'de her derece çifttir, bu yüzden bu küme ortak ayrıtı olmayan döngülerden oluşur. Her döngünün maliyeti en az 0'dır, bu yüzden $c(P) \le c(J)$ olur. $s$'den $t$'ye giden herhangi bir $Q$ yolunun ayrıtları bir $\{s, t\}$-birleşimi oluşturur. Demek ki $c(P) \le c(J) \le c(Q)$ olur ve $P$ bir en ucuz yoldur.
+Sonlu sayıda $\{s, t\}$-bağı vardır ve en az biri vardır, bu yüzden bir en ucuz $J$ birleşimi vardır. @lem:wmat-join-paths gereğince $s$'den $t$'ye giden bir $P$ yolu içerir. $J \setminus P$'de her derece çifttir, bu yüzden bu küme ortak ayrıtı olmayan döngülerden oluşur. Her döngünün maliyeti en az 0'dır, bu yüzden $c(P) \le c(J)$ olur. $s$'den $t$'ye giden herhangi bir $Q$ yolunun ayrıtları bir $\{s, t\}$-bağı oluşturur. Demek ki $c(P) \le c(J) \le c(Q)$ olur ve $P$ bir en ucuz yoldur.
 
-$J$'yi hesaplamak için @eq:wmat-join-negative eşitliğini kullanın: maliyeti negatif olan ayrıtların $E^-$ kümesini alın, @thm:wmat-t-join ile $\lvert c_e \rvert$ maliyetleri için bir en ucuz $(\{s, t\} \mathbin{\triangle} T^-)$-birleşimi bulun ve onun $E^-$ ile simetrik farkını alın. Sonra $J$'nin ayrıtlarını $s$'den $t$'ye ulaşana kadar izleyin ve yolun her kapalı parçasını dışarıda bırakın.
+$J$'yi hesaplamak için @eq:wmat-join-negative eşitliğini kullanın: maliyeti negatif olan ayrıtların $E^-$ kümesini alın, @thm:wmat-t-join ile $\lvert c_e \rvert$ maliyetleri için bir en ucuz $(\{s, t\} \mathbin{\triangle} T^-)$-bağı bulun ve onun $E^-$ ile simetrik farkını alın. Sonra $J$'nin ayrıtlarını $s$'den $t$'ye ulaşana kadar izleyin ve yolun her kapalı parçasını dışarıda bırakın.
 :::
 
 ::: solution exr:wmat-join-exists
-Bir $T$-birleşimi varsa sayılar @lem:wmat-join-paths gereğince çifttir. Şimdi sayılar çift olsun. Her bileşende $T$'nin köşelerini çiftlere ayırın ve her çift için bir yol seçin. @eq:wmat-join-sum gereğince bütün bu yolların simetrik farkı bir $T$-birleşimidir.
+Bir $T$-bağı varsa sayılar @lem:wmat-join-paths gereğince çifttir. Şimdi sayılar çift olsun. Her bileşende $T$'nin köşelerini çiftlere ayırın ve her çift için bir yol seçin. @eq:wmat-join-sum gereğince bütün bu yolların simetrik farkı bir $T$-bağıdır.
 
-$G$ bir ağaç, $J$ bir $T$-birleşimi ve $e$ bir ayrıt olsun. $e$ olmadan ağacın iki parçası vardır. $K$ bunlardan biri olsun. $(V, J)$'deki derecelerin $K$'nin köşeleri üzerinden toplamı, $J$'nin $K$ içindeki her ayrıtını iki kez, $e \in J$ ise $e$'yi bir kez sayar. Toplamın paritesi $\lvert T \cap K \rvert$'ninkiyle aynıdır. Demek ki ancak ve ancak $\lvert T \cap K \rvert$ tek sayıysa $e \in J$'dir. Bu, $J$'yi bütünüyle betimler, bu yüzden en çok bir tane vardır.
+$G$ bir ağaç, $J$ bir $T$-bağı ve $e$ bir ayrıt olsun. $e$ olmadan ağacın iki parçası vardır. $K$ bunlardan biri olsun. $(V, J)$'deki derecelerin $K$'nin köşeleri üzerinden toplamı, $J$'nin $K$ içindeki her ayrıtını iki kez, $e \in J$ ise $e$'yi bir kez sayar. Toplamın paritesi $\lvert T \cap K \rvert$'ninkiyle aynıdır. Demek ki ancak ve ancak $\lvert T \cap K \rvert$ tek sayıysa $e \in J$'dir. Bu, $J$'yi bütünüyle betimler, bu yüzden en çok bir tane vardır.
 :::
 
 ::: solution exr:wmat-directed-postman
@@ -162,9 +162,9 @@ Bu pozitiftir, çünkü $r \notin R \cup S$'dir.
 ::: solution exr:wmat-negative-join
 1. Bir $e$ ayrıtına bakın. $c_e \ge 0$ ise $e \notin E^-$'dir. $e \in J$ ise sol tarafta $c_e$ sayılır ve sağ tarafta ayrıt aynı durumda $J \mathbin{\triangle} E^-$'dedir. $c_e < 0$ ise $c(E^-)$, $c_e$'yi içerir. $e \in J$ ise $e \notin J \mathbin{\triangle} E^-$'dir ve iki tarafta da $c_e$ vardır. $e \notin J$ ise $e \in J \mathbin{\triangle} E^-$'dir ve iki tarafta da $c_e + \lvert c_e \rvert = 0$ vardır. Bütün ayrıtlar üzerinden toplam @eq:wmat-join-negative eşitliğidir.
 
-$J \mapsto J \mathbin{\triangle} E^-$ dönüşümü $T$-birleşimlerini $(T \mathbin{\triangle} T^-)$-birleşimlerine götürür ve aynı dönüşüm onları geri götürür. $c(E^-)$ sayısı sabittir. Demek ki $J$, ancak ve ancak $J \mathbin{\triangle} E^-$ öbür küme ve $\lvert c_e \rvert$ maliyetleri için bir en ucuz birleşimse $c$ için bir en ucuz $T$-birleşimidir. Bu maliyetler negatif değildir ve @thm:wmat-t-join böyle bir birleşim bulur.
+$J \mapsto J \mathbin{\triangle} E^-$ dönüşümü $T$-bağlarını $(T \mathbin{\triangle} T^-)$-bağlarına götürür ve aynı dönüşüm onları geri götürür. $c(E^-)$ sayısı sabittir. Demek ki $J$, ancak ve ancak $J \mathbin{\triangle} E^-$ öbür küme ve $\lvert c_e \rvert$ maliyetleri için bir en ucuz birleşimse $c$ için bir en ucuz $T$-bağıdır. Bu maliyetler negatif değildir ve @thm:wmat-t-join böyle bir birleşim bulur.
 
-2. $J$ bir en ucuz $T$-birleşimi ve $C$ bir döngü olsun. @eq:wmat-join-sum gereğince $J \mathbin{\triangle} C$ kümesi bir $T$-birleşimidir. Maliyeti $c(J) - c(C \cap J) + c(C \setminus J)$'dir ve bu en az $c(J)$'dir. Şimdi koşul her döngü için geçerli ve $J'$ herhangi bir $T$-birleşimi olsun. $J \mathbin{\triangle} J'$'de her derece çifttir. Bu yüzden ortak ayrıtı olmayan $C_1, \dots, C_k$ döngülerinden oluşur. $C_i$'de $J$'nin dışındaki ayrıtlar $J'$'nün ayrıtlarıdır. Demek ki
+2. $J$ bir en ucuz $T$-bağı ve $C$ bir döngü olsun. @eq:wmat-join-sum gereğince $J \mathbin{\triangle} C$ kümesi bir $T$-bağıdır. Maliyeti $c(J) - c(C \cap J) + c(C \setminus J)$'dir ve bu en az $c(J)$'dir. Şimdi koşul her döngü için geçerli ve $J'$ herhangi bir $T$-bağı olsun. $J \mathbin{\triangle} J'$'de her derece çifttir. Bu yüzden ortak ayrıtı olmayan $C_1, \dots, C_k$ döngülerinden oluşur. $C_i$'de $J$'nin dışındaki ayrıtlar $J'$'nün ayrıtlarıdır. Demek ki
 $$ c(J') - c(J) = \sum_{i=1}^{k} \bigl( c(C_i \setminus J) - c(C_i \cap J) \bigr) \ge 0 . $$
 :::
 
@@ -181,7 +181,7 @@ Bu ayrıt iki dış düğümü birleştirir, bu yüzden sınır 2, $\varepsilon 
 
 2. Bir $f$ yüzünün $F^* = \{ e^* : e \in F \}$'deki derecesi, $F$'nin ayrıtlarının $f$'de bulunan yanlarının sayısıdır. $f$'nin sınırı $G$'de tek bir kapalı yürüyüştür, çünkü $G$ bağlantılıdır ve yürüyüş her ayrıtı $f$'deki her yanı için bir kez kullanır. $F = \delta(U)$ ise bu yürüyüş $U$'nun içi ile dışı arasında çift sayıda kez geçer, bu yüzden derece çifttir. Şimdi bütün dereceler çift ve $C$ bir döngü olsun. $C$'nin içindeki bütün yüzlerin derecelerini toplayın. $F$'nin $C$'nin içindeki her ayrıtı iki kez, $C$ üzerindeki her ayrıtı bir kez sayılır. Toplam çifttir, bu yüzden $\lvert F \cap C \rvert$ çifttir.
 
-3. $J = E \setminus F$ olsun. Her yüzde $F^*$'daki ve $J^*$'daki derecelerin toplamı $G^*$'daki derecedir. Demek ki ancak ve ancak $J^*$'da derecesi tek sayı olan yüzler tam olarak $T$'nin yüzleriyse $F^*$'daki bütün dereceler çifttir. Bu, $J^*$'ın bir $T$-birleşimi olduğunu söyler. Bir ilmek iki kez sayılır ve parite için önemi yoktur. $w(F) = w(E) - w(J)$ olduğundan bir en büyük kesim bir en ucuz $T$-birleşimine karşılık gelir.
+3. $J = E \setminus F$ olsun. Her yüzde $F^*$'daki ve $J^*$'daki derecelerin toplamı $G^*$'daki derecedir. Demek ki ancak ve ancak $J^*$'da derecesi tek sayı olan yüzler tam olarak $T$'nin yüzleriyse $F^*$'daki bütün dereceler çifttir. Bu, $J^*$'ın bir $T$-bağı olduğunu söyler. Bir ilmek iki kez sayılır ve parite için önemi yoktur. $w(F) = w(E) - w(J)$ olduğundan bir en büyük kesim bir en ucuz $T$-bağına karşılık gelir.
 
 Onu hesaplamak için $G^*$'ın her ilmeğini, ağırlığı negatifse $J$'ye koyun, değilse dışarıda bırakın. Öbür ayrıtlar için @eq:wmat-join-negative ve @thm:wmat-t-join kullanın. $G^*$ çizgesinin en çok $m + 1$ köşesi ve $m$ ayrıtı vardır, bu yüzden süre polinomdur.
 

@@ -58,7 +58,7 @@ reviewed_by: ""
 
 ::: answer chk:gfit-computing
 1. $a = (1\ 2\ 3\ 4)$ ve $b = (1\ 2)$ olsun. $axa^{-1}$ elemanı ancak ve ancak $x$, $a^{-1}(4) = 3$'ü sabit bırakıyorsa 4'ü sabit bırakır. $bxb^{-1}$ elemanı her $x \in H$ için 4'ü sabit bırakır. Demek ki ilk tur 3'ü ve 4'ü sabit bırakan elemanları, yani $1$ ve $(1\ 2)$'yi bırakır. İkinci tur $(1\ 2)$'yi çıkarır, çünkü $a(1\ 2)a^{-1} = (2\ 3)$ artık kümede değildir. Öz $1$'dir.
-2. @cor:gfit-socle gereğince $G$'nin kaidesidir ve değişmeli olmayan basit grupların bir direkt çarpımıdır.
+2. @cor:gfit-socle gereğince $G$'nin sokuludur ve değişmeli olmayan basit grupların bir direkt çarpımıdır.
 3. İlk iki satırda. Bu satırlarda $|R(G)| = |G|$'dir.
 :::
 

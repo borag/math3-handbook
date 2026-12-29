@@ -35,15 +35,15 @@ $$ \begin{aligned} \alpha^m + m \int_\alpha^1 u^{m - 1} \, \frac{(m - 1) \, \alp
 
 ## En büyük p-değerinden başlayan kurallar
 
-::: definition def:mltp-step-up (Yukarı adımlı yöntem)
-$0 \le c_1 \le \cdots \le c_m$ kritik sayılar olsun. Bu sayılarla **yukarı adımlı yöntem** (step-up procedure), $p_{(k)} \le c_k$ olan en büyük $k$'yi bulur ve en küçük $k$ p-değerinin hipotezlerini reddeder. Böyle bir $k$ yoksa hiçbir şeyi reddetmez.
+::: definition def:mltp-step-up (Artan aşamalı yöntem)
+$0 \le c_1 \le \cdots \le c_m$ kritik sayılar olsun. Bu sayılarla **artan aşamalı yöntem** (step-up procedure), $p_{(k)} \le c_k$ olan en büyük $k$'yi bulur ve en küçük $k$ p-değerinin hipotezlerini reddeder. Böyle bir $k$ yoksa hiçbir şeyi reddetmez.
 :::
 
-Holm yöntemi en küçük p-değerinden başlar ve ilk başarısızlıkta durur; yukarı adımlı bir yöntem en büyüğünden başlar. Eşit p-değerleri sorun çıkarmaz: $R \ge 1$ en büyük $k$ ise, reddedilen hipotezler tam olarak şu koşulu sağlayanlardır:
+Holm yöntemi en küçük p-değerinden başlar ve ilk başarısızlıkta durur; artan aşamalı bir yöntem en büyüğünden başlar. Eşit p-değerleri sorun çıkarmaz: $R \ge 1$ en büyük $k$ ise, reddedilen hipotezler tam olarak şu koşulu sağlayanlardır:
 $$ p_i \le c_R . $$ {#eq:mltp-cut}
 Gerçekten de $k > R$ ve $p_{(k)} \le c_R$ olsaydı $p_{(k)} \le c_k$ olurdu ve $R$ en büyük indis olmazdı.
 
-Holm'un kritik sayılarıyla, yani $c_k = \frac{\alpha}{m - k + 1}$ ile yukarı adımlı yönteme **Hochberg yöntemi** (Hochberg's procedure) denir [@hochberg1988]. Doğru p-değerleri için Simes eşitsizliğine ihtiyaç duyar. $p^0_{(1)} \le \cdots \le p^0_{(m_0)}$ sıralanmış doğru p-değerleri olsun. Koşul, $m_0 \ge 1$ olan her $P \in \mathcal{P}$ için şudur:
+Holm'un kritik sayılarıyla, yani $c_k = \frac{\alpha}{m - k + 1}$ ile artan aşamalı yönteme **Hochberg yöntemi** (Hochberg's procedure) denir [@hochberg1988]. Doğru p-değerleri için Simes eşitsizliğine ihtiyaç duyar. $p^0_{(1)} \le \cdots \le p^0_{(m_0)}$ sıralanmış doğru p-değerleri olsun. Koşul, $m_0 \ge 1$ olan her $P \in \mathcal{P}$ için şudur:
 $$ P \Big( p^0_{(j)} \le \frac{j \alpha}{m_0} \ \text{ olan bir } j \le m_0 \Big) \le \alpha . $$ {#eq:mltp-simes-true}
 @thm:mltp-simes gereğince bu, doğru p-değerleri geçerli ve bağımsızsa sağlanır.
 
@@ -56,7 +56,7 @@ Yöntemin en az bir doğru hipotezi reddettiğini varsayın. $k$ retlerin sayıs
 $$ p^0_{(j)} \le c \le \frac{\alpha}{m - k + 1} \le \frac{\alpha}{m_0 - j + 1} \le \frac{j \alpha}{m_0} . $$
 Son eşitsizlik, $j (m_0 - j + 1) - m_0 = (j - 1)(m_0 - j) \ge 0$ olduğu için geçerlidir. Demek ki @eq:mltp-simes-true içindeki olay gerçekleşir ve olasılığı en çok $\alpha$'dır.
 
-Holm yöntemi $j$ hipotez reddediyorsa $p_{(j)} \le \frac{\alpha}{m - j + 1}$'dir. Demek ki yukarı adımlı yöntemin en büyük indisi en az $j$'dir.
+Holm yöntemi $j$ hipotez reddediyorsa $p_{(j)} \le \frac{\alpha}{m - j + 1}$'dir. Demek ki artan aşamalı yöntemin en büyük indisi en az $j$'dir.
 :::
 
 @ex:mltp-closure içinde Hochberg kuralı önce $0.04 \le 0.05$ olduğunu görür ve üç hipotezin hepsini reddeder. @eq:mltp-fifteen içindeki on beş p-değeri için iki kural da üç sonuç bırakır. Ama Holm kuralı her bağımlılık altında geçerlidir (@prop:hyt-holm), Hochberg'inki değildir.

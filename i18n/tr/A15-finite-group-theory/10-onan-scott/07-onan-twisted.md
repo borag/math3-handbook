@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Sabitleyenin bir biçimi kaldı: $N_x = 1$. İlkel bir grubun $T^k$ kaidesi düzenli olabilir mi? @lem:onan-maximal-invariant gereğince, $T^k$ üzerinde etki eden ve $1$ ile $T^k$ dışında hiçbir alt grubu yerinde bırakmayan bir $K = G_x$ grubu gerekir. Bu çok şey istemektir ve tiplerin yayımlanan ilk listeleri bunun olabileceğini gözden kaçırdı. Kuruluş B. H. Neumann'a dayanır [@neumann1963].
+Sabitleyenin bir biçimi kaldı: $N_x = 1$. İlkel bir grubun $T^k$ sokulu düzenli olabilir mi? @lem:onan-maximal-invariant gereğince, $T^k$ üzerinde etki eden ve $1$ ile $T^k$ dışında hiçbir alt grubu yerinde bırakmayan bir $K = G_x$ grubu gerekir. Bu çok şey istemektir ve tiplerin yayımlanan ilk listeleri bunun olabileceğini gözden kaçırdı. Kuruluş B. H. Neumann'a dayanır [@neumann1963].
 
 ## Kuruluş
 
@@ -66,10 +66,10 @@ Demek ki $G = N \rtimes K$'den $N' \rtimes K$'ye $na \mapsto f_na$ dönüşümü
 
 2\. maddede $L$ ve $\varphi(L)$ üzerine koşullar varsayımdır. İlkel her burulmuş çelenk çarpımın birincisini sağladığını iddia etmiyoruz. $L$, $K$'de maksimal değilse daha büyük bloklu bölüntüler ortaya çıkabilir ve daha çok değişmez alt grubu test etmek gerekir.
 
-2\. madde $N$'nin bütün kaide olduğunu da söylemez. $k \ge 2$ ile $K = T \wr S_k$ olsun ve $T_1$, $K$'nin taban grubunun birinci çarpanı olsun. $L = N_K(T_1)$ ve $\varphi$, $L$'nin $T_1$ üzerindeki etkisi olsun. O zaman $T \wr_\varphi K$, 2. madde gereğince ilkeldir, ama kaidesinin $T^{2k}$ olduğu gösterilebilir.
+2\. madde $N$'nin bütün sokul olduğunu da söylemez. $k \ge 2$ ile $K = T \wr S_k$ olsun ve $T_1$, $K$'nin taban grubunun birinci çarpanı olsun. $L = N_K(T_1)$ ve $\varphi$, $L$'nin $T_1$ üzerindeki etkisi olsun. O zaman $T \wr_\varphi K$, 2. madde gereğince ilkeldir, ama sokulunun $T^{2k}$ olduğu gösterilebilir.
 
 ::: definition def:onan-twisted-type (Burulmuş çelenk tipi) {lean="none: not in Mathlib"}
-Kaidesi, değişmeli olmayan bir $T$ basit grubu ve $k \ge 2$ ile düzenli bir $N \cong T^k$ grubu olan ilkel bir grup *burulmuş çelenk tiplidir*.
+Sokulu, değişmeli olmayan bir $T$ basit grubu ve $k \ge 2$ ile düzenli bir $N \cong T^k$ grubu olan ilkel bir grup *burulmuş çelenk tiplidir*.
 :::
 
 Böyle bir grubun yalnızca bir minimal normal alt grubu vardır. İki tane olsaydı çarpımları olan $N$'nin mertebesi $|X|^2$ olurdu ve $N$ düzenli olmazdı. Demek ki $G$ çarpanları geçişli olarak permüte eder ve 3. madde $G$'nin bir burulmuş çelenk çarpım olduğunu gösterir.
@@ -77,7 +77,7 @@ Böyle bir grubun yalnızca bir minimal normal alt grubu vardır. İki tane olsa
 ::: example ex:onan-twisted-a6 ($A_6$ ve $A_5$ ile kurulan grup)
 $T = A_5$, $K = A_6$ olsun ve $L \cong A_5$, $6$ noktasının sabitleyeni olsun. $\varphi(b) = c_b$, $T = L$ üzerinde $b \in L$ ile eşleme olsun. Varsayımları kontrol edelim. $A_6$, 6 nokta üzerinde ilkel olduğundan $L$ grubu $K$'de maksimaldir. $\varphi(L) = \operatorname{Inn}(T)$ ve $\ker \varphi = 1$'dir. Bir $\psi \colon A_6 \to \operatorname{Aut}(A_5)$ homomorfizmasının çekirdeği $1$ ya da $A_6$'dır. Çekirdek $1$ değildir, çünkü $\operatorname{Aut}(A_5)$'in yalnızca 120 elemanı vardır. Demek ki $\psi$ aşikârdır ve $\varphi$'yi genişletmez. Dolayısıyla $G = A_5 \wr_\varphi A_6$ ilkeldir. Etki 1. madde gereğince sadıktır.
 
-$N$ taban grubu bütün kaide midir? $K$ çarpanları geçişli olarak permüte ettiğinden $N$ bir minimal normal alt gruptur. İkinci bir tane olsaydı @thm:prim-two-minimal gereğince $|G| \ge |N|^2 = 60^{12}$ olurdu. Ama $|G| = 60^6 \cdot 360$'tır. Demek ki $N$ kaidedir ve $G$ burulmuş çelenk tiplidir. Derecesi ve mertebesi şunlardır:
+$N$ taban grubu bütün sokul midir? $K$ çarpanları geçişli olarak permüte ettiğinden $N$ bir minimal normal alt gruptur. İkinci bir tane olsaydı @thm:prim-two-minimal gereğince $|G| \ge |N|^2 = 60^{12}$ olurdu. Ama $|G| = 60^6 \cdot 360$'tır. Demek ki $N$ sokuldur ve $G$ burulmuş çelenk tiplidir. Derecesi ve mertebesi şunlardır:
 $$
 60^6 = 46656000000 \qquad \text{ve} \qquad 60^6 \cdot 360 = 16796160000000 .
 $$ {#eq:onan-smallest-twisted}
@@ -111,18 +111,18 @@ func (w *TwistedWreath) Mul(x, y Elem) Elem {
 }
 ```
 
-## Düzenli bir kaide altı çarpan gerektirir
+## Düzenli bir sokul altı çarpan gerektirir
 
 Örnekte $k = 6$'dır. Şimdi, [[schreier-conjecture|Schreier sanısını]] kullanabiliyorsak, daha az çarpanın olanaksız olduğunu gösteriyoruz. Aynı akıl yürütme Kısım 10.4'ün sorusunu bir çarpan için cevaplar.
 
-::: proposition prop:onan-inner (Düzenli kaideler) {lean="none: not in Mathlib"}
+::: proposition prop:onan-inner (Düzenli sokullar) {lean="none: not in Mathlib"}
 Schreier sanısını, yani her sonlu $T$ basit grubu için $\operatorname{Out}(T)$'nin çözülebilir olduğunu varsayın. $G \le \operatorname{Sym}(X)$ ilkel olsun ve $N = \operatorname{Soc}(G) = T_1 \times \dots \times T_k$'nin değişmeli olmadığını ve düzenli olduğunu varsayalım. $K = G_x$, $L = N_K(T_1)$ ve $\varphi \colon L \to \operatorname{Aut}(T_1)$ eşlemeyle etki olsun. O zaman $\operatorname{Inn}(T_1) \le \varphi(L)$ ve $k \ge 6$'dır.
 :::
 
 $\varphi(L)$, $1$'den başka iç otomorfizma içermiyorsa sanı $\varphi(L)$'yi çözülebilir kılar. O zaman aralarında asal etki, değişmez bir Sylow alt grubu verir ve ilkel bir grup buna izin vermez. Bundan sonra, bir nokta sabitleyeninde $T$'yi içermesi için bir permütasyon grubunun ne kadar büyük olması gerektiğini sayarız.
 
 ::: proof
-@def:onan-twisted-type tanımından sonra gördüğümüz gibi, düzenli bir kaide, $k = 1$ için de, $G$'nin bir minimal normal alt grubudur. Demek ki $K$ çarpanları geçişli olarak permüte eder.
+@def:onan-twisted-type tanımından sonra gördüğümüz gibi, düzenli bir sokul, $k = 1$ için de, $G$'nin bir minimal normal alt grubudur. Demek ki $K$ çarpanları geçişli olarak permüte eder.
 
 *Adım 1: $T_1$'in $\varphi(L)$-değişmez alt grupları yalnızca $1$ ve $T_1$'dir.* $R$ bir başkası olsun. $a \in K$ için $aRa^{-1}$ grubu yalnızca $aL$ yan kümesine bağlıdır. Bu $k$ grubun çarpımı $N$'nin $K$-değişmez bir alt grubudur ve ne $1$ ne $N$'dir. Bu, @lem:onan-maximal-invariant lemmasının 3. maddesiyle çelişir.
 
@@ -137,9 +137,9 @@ $s$, $|T_1|$'in bir asal böleni olsun. @thm:schz-coprime-action teoreminin 1. m
 *Adım 4: $k \ge 6$.* Adım 2 gereğince $L$'nin bir bölüm grubunun $T_1$'e izomorf bir alt grubu vardır, bu yüzden $L$ çözülebilir değildir. Ayrıca $B \le L$'dir ve Adım 3 gereğince $L/B$ çözülebilir değildir (@thm:solv-closure). $L/B$ grubu $T_1, \dots, T_k$ çarpanları üzerinde sadık olarak etki eder ve $T_1$'i sabit bırakır. Demek ki $S_{k-1}$'in bir alt grubudur. @thm:solv-sn gereğince $m \le 4$ olan $S_m$ grupları çözülebilirdir. Dolayısıyla $k - 1 \ge 5$'tir.
 :::
 
-Demek ki Schreier sanısı altında burulmuş çelenk tipli ilkel bir grubun derecesi en az $60^6$'dır, çünkü $60$, değişmeli olmayan bir basit grubun en küçük mertebesidir (@prop:syl-not-simple). @ex:onan-twisted-a6 gereğince bu sınıra ulaşılır. $k = 1$ durumu da dışlanır: hemen hemen basit tipli ilkel bir grubun kaidesi düzenli değildir.
+Demek ki Schreier sanısı altında burulmuş çelenk tipli ilkel bir grubun derecesi en az $60^6$'dır, çünkü $60$, değişmeli olmayan bir basit grubun en küçük mertebesidir (@prop:syl-not-simple). @ex:onan-twisted-a6 gereğince bu sınıra ulaşılır. $k = 1$ durumu da dışlanır: hemen hemen basit tipli ilkel bir grubun sokulu düzenli değildir.
 
-$N$'nin bütün kaide olduğu varsayımı gereklidir. 60 nokta üzerindeki $A_5 \times A_5$'te iki çarpanın her biri düzenli bir minimal normal alt gruptur ve her biri tek bir basit gruptur.
+$N$'nin bütün sokul olduğu varsayımı gereklidir. 60 nokta üzerindeki $A_5 \times A_5$'te iki çarpanın her biri düzenli bir minimal normal alt gruptur ve her biri tek bir basit gruptur.
 
 ::: check chk:onan-twisted
 1. @def:onan-twisted tanımında $\varphi(b) = c_b$ ile $T = A_5$, $K = S_5$ ve $L = A_5$ alın. $60^2$ nokta üzerindeki etki neden ilkel değildir?

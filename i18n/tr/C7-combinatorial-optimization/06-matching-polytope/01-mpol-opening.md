@@ -41,16 +41,16 @@ Bu, @def:pldy-polytope-of-problem anlamında bir problemin politopudur. Demek ki
 
 Tek sayıda köşesi olan bir $U \subseteq V$ kümesine kısaca *köşe sayısı tek olan küme* deriz. Her mükemmel eşleme şu sistemin bir çözümünü verir:
 $$ x_e \ge 0 \ (e \in E), \qquad x(\delta(v)) = 1 \ (v \in V), \qquad x(\delta(U)) \ge 1 \ (U \subseteq V \text{, köşe sayısı tek}) . $$ {#eq:mpol-system}
-Sistemin üçüncü parçasında her $\delta(U)$ [[odd-cut|tek kesimi]] için bir eşitsizlik vardır. Ona $U$'nun *tek kesim eşitsizliği* deriz.
+Sistemin üçüncü parçasında her $\delta(U)$ [[odd-cut|tek pariteli kesimi]] için bir eşitsizlik vardır. Ona $U$'nun *tek pariteli kesim eşitsizliği* deriz.
 
 Eşitsizliklerin bazıları yeni bir şey söylemez:
 
 - $U = \{v\}$ ise eşitsizlik $v$'nin denkleminden çıkar.
-- $n$ çift sayıysa $U$ ile $V \setminus U$'nun ikisinin de köşe sayısı tektir ve kesimleri aynıdır. Bu yüzden $n = 4$ için her tek kesim bir köşenin yıldızıdır ve yeni bir şey yoktur.
+- $n$ çift sayıysa $U$ ile $V \setminus U$'nun ikisinin de köşe sayısı tektir ve kesimleri aynıdır. Bu yüzden $n = 4$ için her tek pariteli kesim bir köşenin yıldızıdır ve yeni bir şey yoktur.
 - $n$ tek sayıysa $U = V$'nin köşe sayısı tektir ve kesimi boştur. Eşitsizlik $0 \ge 1$ der. Demek ki sistemin çözümü yoktur ve bu doğrudur: çizgenin mükemmel eşlemesi yoktur.
 
 ::: example ex:mpol-k4 (Dört köşe)
-1, 2, 3, 4 üzerindeki $K_4$ tam çizgesinin üç mükemmel eşlemesi vardır: $\{12, 34\}$, $\{13, 24\}$ ve $\{14, 23\}$. Üç $\chi^M$ noktası bir doğru üzerinde değildir. Demek ki $\operatorname{PM}(K_4)$, $\mathbb{R}^6$ uzayında bir üçgendir; bunu @ex:pldy-k4 de bulmuştu. 1 ve 2'deki denklemlerden 3 ve 4'tekileri çıkarın. Bu $2 x_{12} = 2 x_{34}$ verir. Aynı yoldan $x_{13} = x_{24}$ ve $x_{14} = x_{23}$ olur. $x \ge 0$ ve $x_{12} + x_{13} + x_{14} = 1$ denklemiyle bu, bir tek kesimin hiçbir yardımı olmadan, o üçgendir.
+1, 2, 3, 4 üzerindeki $K_4$ tam çizgesinin üç mükemmel eşlemesi vardır: $\{12, 34\}$, $\{13, 24\}$ ve $\{14, 23\}$. Üç $\chi^M$ noktası bir doğru üzerinde değildir. Demek ki $\operatorname{PM}(K_4)$, $\mathbb{R}^6$ uzayında bir üçgendir; bunu @ex:pldy-k4 de bulmuştu. 1 ve 2'deki denklemlerden 3 ve 4'tekileri çıkarın. Bu $2 x_{12} = 2 x_{34}$ verir. Aynı yoldan $x_{13} = x_{24}$ ve $x_{14} = x_{23}$ olur. $x \ge 0$ ve $x_{12} + x_{13} + x_{14} = 1$ denklemiyle bu, bir tek pariteli kesimin hiçbir yardımı olmadan, o üçgendir.
 :::
 
 ::: pitfall pit:mpol-convex (Bir karışım bir seçim değildir)
@@ -60,6 +60,6 @@ $h$ noktası her oyuncuya “ortalama olarak” bir eş verir. Yine de hiçbir �
 ::: check chk:mpol-opening
 1. Çift piramidin $p = q = r = \frac13$ olan noktasını bulun. Öbür altı değer nedir? Bu nokta dört eşlemenin bir karışımı mıdır?
 2. Üçgenlerdeki ayrıtların maliyeti 1, aralarındaki ayrıtların maliyeti 0. $x \ge 0$ ile denklemlerin en küçük maliyeti ve mükemmel eşlemelerin en küçük maliyeti nedir?
-3. İki üçgeni yalnızca bir ayrıtla birleştirin. Tek kesim eşitsizliği bu ayrıt hakkında ne söyler?
+3. İki üçgeni yalnızca bir ayrıtla birleştirin. Tek pariteli kesim eşitsizliği bu ayrıt hakkında ne söyler?
 4. Bir çizgenin köşeleri $a, b, c, d, e, f, g$ ve bazı ayrıtları var. @eq:mpol-system sisteminin neden çözümü yoktur?
 :::

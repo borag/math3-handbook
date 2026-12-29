@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Kısım 12.3'ün algoritması hiçbir zaman bir doğrusal program çözmez. Bir ağaç ve bir eşleme bulur. Şimdi, turunun alt tur gevşetmesinin $\operatorname{sub}$ değerine yakın olduğunu gösteriyoruz. Bu, $\operatorname{opt}$ ile bir karşılaştırmadan daha güçlüdür, çünkü $\operatorname{sub} \le \operatorname{opt}$'tur. Programın kendisi hakkında da bir şey söyler: değeri hiçbir zaman gerçek değerden uzak değildir.
+Kısım 12.3'ün algoritması hiçbir zaman bir doğrusal program çözmez. Bir ağaç ve bir eşleme bulur. Şimdi, turunun alt tur eleme gevşetmesinin $\operatorname{sub}$ değerine yakın olduğunu gösteriyoruz. Bu, $\operatorname{opt}$ ile bir karşılaştırmadan daha güçlüdür, çünkü $\operatorname{sub} \le \operatorname{opt}$'tur. Programın kendisi hakkında da bir şey söyler: değeri hiçbir zaman gerçek değerden uzak değildir.
 
 Kısım 12.3'te bir en iyi turu parçalarına ayırdık. Bize bir ağaç ve iki eşleme verdi. Gevşetmenin bir $x$ çözümü bir tur değildir ve kesirleri olabilir. $x$'i parçalarına ayırmanın iki başka yoluna ihtiyacımız var. İkisi de daha önce ispatladığımız, politoplar hakkındaki teoremlerden gelir.
 
@@ -29,7 +29,7 @@ Karışımı elle kontrol edebilirsiniz. Üçgenler arasındaki üç ayrıtın h
 ## Teorem
 
 ::: theorem thm:trsp-milestone (Wolsey 1980, Shmoys ve Williamson 1990) {lean="none: Mathlib has no spanning tree polytope and no T-joins; the Go tests check the bound for random points"}
-$c$, $n \ge 3$ köşeli bir metrik gezgin satıcı problemi örneğinin maliyetleri ve $\operatorname{sub}$ onun alt tur gevşetmesinin değeri olsun. @alg:trsp-christofides algoritmasının turu en çok şuna mal olur:
+$c$, $n \ge 3$ köşeli bir metrik gezgin satıcı problemi örneğinin maliyetleri ve $\operatorname{sub}$ onun alt tur eleme gevşetmesinin değeri olsun. @alg:trsp-christofides algoritmasının turu en çok şuna mal olur:
 $$ \Bigl( \frac32 - \frac1n \Bigr) \operatorname{sub} . $$ {#eq:trsp-milestone}
 Demek ki $\operatorname{sub} \le \operatorname{opt} \le ( \frac32 - \frac1n ) \operatorname{sub}$'dur.
 :::
@@ -46,16 +46,16 @@ $$ 2 x(E[U]) + x(\delta(U)) = 2 \lvert U \rvert \qquad \text{her küme için: } 
 
 Demek ki $z$, kapsayan ağaçların geliş vektörlerinin bir dışbükey birleşimidir. @prop:pldy-linear-over-hull gereğince en az bir kapsayan ağacın maliyeti en çok $cz$'dir. Algoritmanın $T$ ağacı bir en ucuz ağaçtır, dolayısıyla $c(T) \le cz = \frac{n-1}{n} \, cx$'tir.
 
-*Adım 2: eşleme en çok $\frac12 cx$'e mal olur.* $S$, $T$'de derecesi tek sayı olan köşelerin kümesi olsun. Hangi küme olduğunu bilmiyoruz ve bilmemiz de gerekmiyor. $\frac12 x$ noktası negatif değildir ve $\emptyset \neq U \subsetneq V$ olan her $U$ için $\frac12 x(\delta(U)) \ge 1$'dir. $\lvert U \cap S \rvert$ tek sayıysa $U$ boş değildir ve $\lvert S \rvert$ çift sayı olduğundan $U \neq V$'dir. Demek ki $\frac12 x$, $T$'nin yerinde $S$ kümesiyle @eq:mpol-join-system sistemini sağlar. Şimdi $c \ge 0$'dır ve @thm:mpol-t-join, $c(J) \le \frac12 cx$ olan bir $J$ $S$-birleşimi verir.
+*Adım 2: eşleme en çok $\frac12 cx$'e mal olur.* $S$, $T$'de derecesi tek sayı olan köşelerin kümesi olsun. Hangi küme olduğunu bilmiyoruz ve bilmemiz de gerekmiyor. $\frac12 x$ noktası negatif değildir ve $\emptyset \neq U \subsetneq V$ olan her $U$ için $\frac12 x(\delta(U)) \ge 1$'dir. $\lvert U \cap S \rvert$ tek sayıysa $U$ boş değildir ve $\lvert S \rvert$ çift sayı olduğundan $U \neq V$'dir. Demek ki $\frac12 x$, $T$'nin yerinde $S$ kümesiyle @eq:mpol-join-system sistemini sağlar. Şimdi $c \ge 0$'dır ve @thm:mpol-t-join, $c(J) \le \frac12 cx$ olan bir $J$ $S$-bağı verir.
 
-Geriye birleşimi $M$ eşlemesiyle karşılaştırmak kalır. @thm:wmat-t-join gereğince bir en ucuz $S$-birleşimi, $G$'nin $d(s, t)$ uzaklıkları maliyet olarak alındığında, $S$ üzerinde bir en ucuz mükemmel eşleme kadara mal olur. Üçgen eşitsizliği, $G$'de $s$'den $t$'ye hiçbir yolun $st$ ayrıtından ucuz olmadığını söyler, dolayısıyla $d(s, t) = c(st)$'dir. Demek ki $M$ böyle bir eşlemedir ve $c(M) \le c(J) \le \frac12 cx$'tir.
+Geriye birleşimi $M$ eşlemesiyle karşılaştırmak kalır. @thm:wmat-t-join gereğince bir en ucuz $S$-bağı, $G$'nin $d(s, t)$ uzaklıkları maliyet olarak alındığında, $S$ üzerinde bir en ucuz mükemmel eşleme kadara mal olur. Üçgen eşitsizliği, $G$'de $s$'den $t$'ye hiçbir yolun $st$ ayrıtından ucuz olmadığını söyler, dolayısıyla $d(s, t) = c(st)$'dir. Demek ki $M$ böyle bir eşlemedir ve $c(M) \le c(J) \le \frac12 cx$'tir.
 
 *Adım 3: birlikte.* Euler devresi $c(T) + c(M)$'ye mal olur ve kestirmeler onu daha pahalı yapmaz (@lem:trsp-shortcut). Demek ki tur en çok şuna mal olur:
 $$ \frac{n-1}{n} \, cx + \frac12 \, cx = \Bigl( \frac32 - \frac1n \Bigr) \operatorname{sub} . $$
 Tur ayrıca en az $\operatorname{opt}$'a mal olur. Bu, son satırı ispatlar.
 :::
 
-Bu, cildin dönüm noktasıdır. İspatın ne kullandığına bakın. Kapsayan ağaç politopu Bölüm 3'teki açgözlü algoritmadan geldi. $T$-birleşimi çokyüzlüsünün ispatı, Bölüm 6'daki mükemmel eşlemelerin politopununkiyle aynıdır: bir kesim büzülür. Eşlemenin kendisi Bölüm 5'teki Edmonds algoritmasından, Euler devresi D1'den gelir. Her parça kolay bir problem hakkındadır ve birlikte zor bir problemi ölçerler.
+Bu, cildin dönüm noktasıdır. İspatın ne kullandığına bakın. Kapsayan ağaç politopu Bölüm 3'teki açgözlü algoritmadan geldi. $T$-bağı çokyüzlüsünün ispatı, Bölüm 6'daki mükemmel eşlemelerin politopununkiyle aynıdır: bir kesim büzülür. Eşlemenin kendisi Bölüm 5'teki Edmonds algoritmasından, Euler devresi D1'den gelir. Her parça kolay bir problem hakkındadır ve birlikte zor bir problemi ölçerler.
 
 ## İspatın yapmadığı
 

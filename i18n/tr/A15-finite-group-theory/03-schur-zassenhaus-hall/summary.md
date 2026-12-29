@@ -8,13 +8,13 @@ reviewed_by: ""
 
 - $N \trianglelefteq G$ değişmeli olsun ve $|N|$ ile $|G : N|$ aralarında asal olsun. Yan kümeler üzerinden alınan bir ortalama bir tümleyen verir ve bütün tümleyenler $N$'nin elemanlarıyla eşleniktir (@thm:schz-abelian).
 - Değişmeli normal bir $p$-alt grubunun $G$'de bir tümleyeni, ancak ve ancak $G$'nin bir Sylow $p$-alt grubunda bir tümleyeni varsa vardır (@thm:schz-gaschutz).
-- $|N|$ ile $|G : N|$ aralarında asal olan her $N$ normal alt grubunun bir tümleyeni vardır. $N$ ya da $G/N$ çözülebilirse bütün tümleyenler eşleniktir. Tek mertebe teoremi gereğince bu varsayım her zaman sağlanır (@thm:schz-existence, @thm:schz-conjugacy).
+- $|N|$ ile $|G : N|$ aralarında asal olan her $N$ normal alt grubunun bir tümleyeni vardır. $N$ ya da $G/N$ çözülebilirse bütün tümleyenler eşleniktir. Tek mertebeli gruplar teoremi gereğince bu varsayım her zaman sağlanır (@thm:schz-existence, @thm:schz-conjugacy).
 - $A$, $G$ üzerinde aralarında asal bir etkiyle etki etsin ve $A$ ya da $G$ çözülebilir olsun. O zaman $A$, uyumlu her geçişli $G$-kümesinde bir noktayı sabit bırakır ve $A$-değişmez Sylow alt grupları vardır. Sabit noktalar bölüm gruplarından yukarı kaldırılır ve $G = [G, A]\,C_G(A)$ olur (@lem:schz-glauberman, @thm:schz-coprime-action, @cor:schz-abelian-split).
 - Çözülebilir bir grupta her $\pi$ için Hall $\pi$-alt grupları vardır. Bunlar eşleniktir ve her $\pi$-alt grubu bunlardan birinin içindedir (@thm:schz-hall).
 - Her $p$ asalı için bir $p$-tümleyeni olan bir grup çözülebilirdir (@lem:schz-three-subgroups, @thm:schz-converse).
 - Çözülebilir bir grubun, her $i$ ve $j$ için $P_iP_j = P_jP_i$ olan bir $P_i$ Sylow alt grupları sistemi vardır ve böyle iki sistem eşleniktir. Ayrıca kendi normalleyeni olan nilpotent alt gruplarının tek bir sınıfı vardır (@thm:schz-sylow-system, @thm:schz-carter).
-- Bir grup, ancak ve ancak baş çarpanlarının mertebeleri asalsa ve ancak ve ancak maksimal alt gruplarının indeksleri asalsa süperçözülebilirdir (@prop:schz-chief-prime, @thm:schz-huppert).
-- Elemanter değişmeli bir normal alt grubun tümleyenleri, $\mathbb{F}_p$ üzerinde bir doğrusal sistemin çözümleridir. Her baş çarpan için bir sistem çözmek bir Hall alt grubu verir (@prop:schz-linear, @alg:schz-hall).
+- Bir grup, ancak ve ancak ana çarpanlarının mertebeleri asalsa ve ancak ve ancak maksimal alt gruplarının indeksleri asalsa süperçözülebilirdir (@prop:schz-chief-prime, @thm:schz-huppert).
+- Elemanter değişmeli bir normal alt grubun tümleyenleri, $\mathbb{F}_p$ üzerinde bir doğrusal sistemin çözümleridir. Her ana çarpan için bir sistem çözmek bir Hall alt grubu verir (@prop:schz-linear, @alg:schz-hall).
 
 ## Semboller
 

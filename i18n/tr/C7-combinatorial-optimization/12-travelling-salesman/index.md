@@ -18,7 +18,7 @@ Birincisi bir vaattir. 1976'dan bir algoritma, hiçbir zaman en kısa turun bir 
 
 İkincisi, belirli bir harita için bir ispattır. Bir sayı, yani bir alt sınır, ve uzunluğu bu sayı olan bir tur ararız. O zaman bu tur en iyisidir ve bunu herkes kontrol edebilir. Böyle sınırlar, her kasaba kümesi için bir eşitsizliği olan bir doğrusal programdan ya da kasabalara fiyat konmuş kapsayan ağaçlardan gelir. İki yol da aynı sınıra götürür.
 
-İki şey bu cildin dönüm noktasında buluşur. 1976 algoritmasının turu en çok, doğrusal programın değerinin $\frac32 - \frac1n$ katına mal olur. İspat, bir noktayı iki çokyüzlüye koyar: Bölüm 3'ün kapsayan ağaçlarının politopuna ve Bölüm 6'nın $T$-birleşimlerinin çokyüzlüsüne.
+İki şey bu cildin dönüm noktasında buluşur. 1976 algoritmasının turu en çok, doğrusal programın değerinin $\frac32 - \frac1n$ katına mal olur. İspat, bir noktayı iki çokyüzlüye koyar: Bölüm 3'ün kapsayan ağaçlarının politopuna ve Bölüm 6'nın $T$-bağlarının çokyüzlüsüne.
 
 ## Hedefler
 
@@ -35,4 +35,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bu ciltten oranlar ve gevşetmeler (@def:gopt-ratio, @def:gopt-relaxation), kapalı yürüyüşler ve turlar (@prop:gopt-metric-closure), eşitsizliklerin ayrılması (@def:pldy-separation-problem) ve bir çizgenin en küçük kesimi (@thm:fcut-stoer-wagner) gerekir. Dönüm noktası, kapsayan ağaç politopunu (@thm:spst-tree-polytope), en ucuz mükemmel eşlemeleri ve $T$-birleşimlerini (@thm:wmat-edmonds-weighted, @thm:wmat-t-join) ve $T$-birleşimi çokyüzlüsünü (@thm:mpol-t-join) kullanır. Kısım 12.6 denklemler için fiyatları kullanır (@thm:tuni-geoffrion). D1'den Euler teoremi (@thm:euler-trail), D12'den [[np-hard|NP-zor]] problemler (@thm:ckl-hamiltonian) gerekir.
+Bu ciltten oranlar ve gevşetmeler (@def:gopt-ratio, @def:gopt-relaxation), kapalı yürüyüşler ve turlar (@prop:gopt-metric-closure), eşitsizliklerin ayrılması (@def:pldy-separation-problem) ve bir çizgenin en küçük kesimi (@thm:fcut-stoer-wagner) gerekir. Dönüm noktası, kapsayan ağaç politopunu (@thm:spst-tree-polytope), en ucuz mükemmel eşlemeleri ve $T$-bağlarını (@thm:wmat-edmonds-weighted, @thm:wmat-t-join) ve $T$-bağı çokyüzlüsünü (@thm:mpol-t-join) kullanır. Kısım 12.6 denklemler için fiyatları kullanır (@thm:tuni-geoffrion). D1'den Euler teoremi (@thm:euler-trail), D12'den [[np-hard|NP-zor]] problemler (@thm:ckl-hamiltonian) gerekir.

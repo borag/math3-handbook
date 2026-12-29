@@ -58,11 +58,11 @@ $n = 2$ için indeks $q + 1$'dir ve $q$ ile $q + 1$'in ikisinin de asal kuvvet o
 $q = 7$ için mertebesi 168 olan grubun, mertebesi 21 ve indeksi 8 olan bir alt grubu vardır. Aynı grup $\mathrm{PSL}_3(2)$'dir. Orada 2. madde, indeksi 7 olan nokta ve doğru sabitleyenlerini verir. Grubun, indeksi asal kuvvet olan başka has alt grubu yoktur.
 :::
 
-Böyle listeler bütün sonlu gruplar üzerine soruları cevaplar. Örneğin $M$, $G$'nin indeksi bir asalın kuvveti olan bir maksimal alt grubu olsun. O zaman $G$, $M$'nin yan kümeleri üzerinde ilkel bir grup olarak etki eder. Bu grup hemen hemen basitse teorem onun kaidesini birkaç aileyle sınırlar.
+Böyle listeler bütün sonlu gruplar üzerine soruları cevaplar. Örneğin $M$, $G$'nin indeksi bir asalın kuvveti olan bir maksimal alt grubu olsun. O zaman $G$, $M$'nin yan kümeleri üzerinde ilkel bir grup olarak etki eder. Bu grup hemen hemen basitse teorem onun sokulunu birkaç aileyle sınırlar.
 
 ## Yüksek geçişli gruplar
 
-2 kat geçişli bir grup afin tiptendir ya da hemen hemen basit tiptendir (@exr:onan-two-transitive). İkinci durumda kaide listededir ve onun, ikililer üzerinde geçişli olan bütün etkileri aranabilir. Birinci durumda sıfırdan farklı vektörler üzerinde geçişli olan doğrusal gruplar gerekir [@hering1985]. Böylece bütün 2 kat geçişli gruplar bilinmektedir [@cameron1981; @dixon1996, Bölüm 7]. Listenin yalnızca sonunu ifade ediyoruz.
+2 kat geçişli bir grup afin tiptendir ya da hemen hemen basit tiptendir (@exr:onan-two-transitive). İkinci durumda sokul listededir ve onun, ikililer üzerinde geçişli olan bütün etkileri aranabilir. Birinci durumda sıfırdan farklı vektörler üzerinde geçişli olan doğrusal gruplar gerekir [@hering1985]. Böylece bütün 2 kat geçişli gruplar bilinmektedir [@cameron1981; @dixon1996, Bölüm 7]. Listenin yalnızca sonunu ifade ediyoruz.
 
 ::: theorem thm:cfsg-multiply (4 kat geçişli gruplar) {lean="none: stated without proof, it needs the classification"}
 $G$, $n$ nokta üzerinde, $A_n$'yi içermeyen 4 kat geçişli bir permütasyon grubu olsun. O zaman sınıflandırma gereğince $G$, sırasıyla $n = 11$, $12$, $23$ ve $24$ olmak üzere $M_{11}$, $M_{12}$, $M_{23}$ ve $M_{24}$ gruplarından biridir.
@@ -90,7 +90,7 @@ Bir makalede kullanım gizli olabilir. Alıntılanan tek bir lemmada durabilir. 
 - İspat 2 kat geçişli grupların listesini, basit grupların maksimal alt gruplarını ya da Schreier sanısını alıntılar.
 - Teoremin, içinde sporadik gruplar bulunan kısa bir istisnalar listesi vardır.
 
-Burnside'ın, mertebesi $p^aq^b$ olan gruplar üzerine teoremi ona dayanmaz. Tek mertebe teoremi ve Bölüm 1-10'da tam ispatı bulunan bütün sonuçlar da dayanmaz.
+Burnside'ın, mertebesi $p^aq^b$ olan gruplar üzerine teoremi ona dayanmaz. Tek mertebeli gruplar teoremi ve Bölüm 1-10'da tam ispatı bulunan bütün sonuçlar da dayanmaz.
 
 ::: check chk:cfsg-uses
 1. Hangi asal kuvvetler $\mathrm{PSL}_2(8)$'in bir has alt grubunun indeksidir? @thm:cfsg-guralnick teoremini kullanın.

@@ -26,8 +26,8 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - Schur-Zassenhaus teoremini ispatlamak ve hangi parçasının çözülebilir bir grup gerektirdiğini söylemek;
 - bir grubu aralarında asal bir etki altında sabit noktalara ve komütatörlere ayırmak ve değişmez Sylow alt gruplarını bulmak;
 - çözülebilir bir grubun Hall alt gruplarını bulmak ve bir grubun çözülebilir olmadığını göstermek için eksik Hall alt gruplarını kullanmak;
-- süperçözülebilir bir grubu baş çarpanlarından ya da maksimal alt gruplarından tanımak;
-- tümleyenleri doğrusal denklemlerden, bir Hall alt grubunu da bir baş seri boyunca hesaplamak.
+- süperçözülebilir bir grubu ana çarpanlarından ya da maksimal alt gruplarından tanımak;
+- tümleyenleri doğrusal denklemlerden, bir Hall alt grubunu da bir ana seri boyunca hesaplamak.
 
 ## Ön koşullar
 

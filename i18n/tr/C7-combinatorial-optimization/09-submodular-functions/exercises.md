@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:subm-three-elements {level=1}
-$\{1, 2, 3\}$'ün alt kümeleri üzerindeki iki fonksiyonun değerleri şunlardır. Hangisi alt modülerdir?
+$\{1, 2, 3\}$'ün alt kümeleri üzerindeki iki fonksiyonun değerleri şunlardır. Hangisi altmodülerdir?
 
 | $S$ | $\emptyset$ | 1 | 2 | 12 | 3 | 13 | 23 | 123 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ $\{1, 2, 3\}$'ün alt kümeleri üzerindeki iki fonksiyonun değerleri şunlard�
 :::
 
 ::: exercise exr:subm-concave-size {level=1}
-$n \ge 1$ olmak üzere $g(0), \dots, g(n)$ sayılar olsun ve $S \subseteq \{1, \dots, n\}$ için $f(S) = g(\lvert S \rvert)$ olsun. $f$'nin ancak ve ancak $g(i + 1) - g(i)$ farkları hiçbir zaman büyümüyorsa alt modüler olduğunu gösterin.
+$n \ge 1$ olmak üzere $g(0), \dots, g(n)$ sayılar olsun ve $S \subseteq \{1, \dots, n\}$ için $f(S) = g(\lvert S \rvert)$ olsun. $f$'nin ancak ve ancak $g(i + 1) - g(i)$ farkları hiçbir zaman büyümüyorsa altmodüler olduğunu gösterin.
 :::
 
 ::: exercise exr:subm-two-corners {level=1}
@@ -28,15 +28,15 @@ $f(S) = \lvert S \rvert$'nin ve $f(S) = \min(1, \lvert S \rvert)$'nin Lovász ge
 :::
 
 ::: exercise exr:subm-minimizers {level=2}
-$S$ ve $T$, alt modüler bir $f$ fonksiyonunun değeri en küçük olan kümeleri olsun. $S \cup T$ ve $S \cap T$'nin de değerinin en küçük olduğunu gösterin.
+$S$ ve $T$, altmodüler bir $f$ fonksiyonunun değeri en küçük olan kümeleri olsun. $S \cup T$ ve $S \cap T$'nin de değerinin en küçük olduğunu gösterin.
 :::
 
 ::: exercise exr:subm-entropy {level=2}
-$e \in E$ için $X_e$'ler, aynı olasılık uzayı üzerinde sonlu sayıda değer alan rastgele değişkenler olsun. @ex:subm-families içindeki $H(S)$ entropisinin, $H(\emptyset) = 0$ olan alt modüler bir fonksiyon olduğunu gösterin. $\log t \le t - 1$'i kullanın.
+$e \in E$ için $X_e$'ler, aynı olasılık uzayı üzerinde sonlu sayıda değer alan rastgele değişkenler olsun. @ex:subm-families içindeki $H(S)$ entropisinin, $H(\emptyset) = 0$ olan altmodüler bir fonksiyon olduğunu gösterin. $\log t \le t - 1$'i kullanın.
 :::
 
 ::: exercise exr:subm-largest-entries {level=2}
-$1 \le k \le n$ olsun ve $s_k(w)$, $w \in \mathbb{R}^n$'nin en büyük $k$ elemanının toplamı olsun. $s_k$'nin alt modüler bir fonksiyonun Lovász genişlemesi olduğunu gösterin. $s_k$'nin dışbükey olduğu sonucunu çıkarın ve onu doğrusal fonksiyonların bir maksimumu olarak yazın.
+$1 \le k \le n$ olsun ve $s_k(w)$, $w \in \mathbb{R}^n$'nin en büyük $k$ elemanının toplamı olsun. $s_k$'nin altmodüler bir fonksiyonun Lovász genişlemesi olduğunu gösterin. $s_k$'nin dışbükey olduğu sonucunu çıkarın ve onu doğrusal fonksiyonların bir maksimumu olarak yazın.
 :::
 
 ::: exercise exr:subm-uniform {level=2}
@@ -48,7 +48,7 @@ $r$, $E$ üzerindeki bir matroidin rank fonksiyonu olsun. $B(r)$'nin, $B$ tabanl
 :::
 
 ::: exercise exr:subm-symmetric {level=2}
-Bütün $S$'ler için $f(S) = f(E \setminus S)$ ise bir fonksiyon *simetriktir*. Simetrik alt modüler bir $f$ için $f(S) \ge f(\emptyset)$ olduğunu gösterin. Böyle bir $f$ hakkındaki hangi soru yine de ilginçtir?
+Bütün $S$'ler için $f(S) = f(E \setminus S)$ ise bir fonksiyon *simetriktir*. Simetrik altmodüler bir $f$ için $f(S) \ge f(\emptyset)$ olduğunu gösterin. Böyle bir $f$ hakkındaki hangi soru yine de ilginçtir?
 :::
 
 ::: exercise exr:subm-pair-order {level=2}
@@ -56,20 +56,20 @@ Bütün $S$'ler için $f(S) = f(E \setminus S)$ ise bir fonksiyon *simetriktir*.
 :::
 
 ::: exercise exr:subm-costs {level=2}
-$f$, $f(\emptyset) = 0$ olan monoton ve alt modüler bir fonksiyon olsun. Her $e$'nin bir $c_e > 0$ maliyeti vardır ve en çok $b$ harcayabiliriz; burada bütün $c_e \le b$'dir. $S = \emptyset$ ile başlayın. Ek değerinin maliyetine oranı en büyük olan bir eleman alın, bütçe izin veriyorsa ekleyin, vermiyorsa eleyin ve kalan elemanlarla bunu yineleyin. Sonucu en iyi tek elemanla karşılaştırın ve daha iyi olanı döndürün. Bunun optimumun en az $\tfrac12 (1 - \tfrac1e)$ katına ulaştığını gösterin. Tek eleman neden gereklidir?
+$f$, $f(\emptyset) = 0$ olan monoton ve altmodüler bir fonksiyon olsun. Her $e$'nin bir $c_e > 0$ maliyeti vardır ve en çok $b$ harcayabiliriz; burada bütün $c_e \le b$'dir. $S = \emptyset$ ile başlayın. Ek değerinin maliyetine oranı en büyük olan bir eleman alın, bütçe izin veriyorsa ekleyin, vermiyorsa eleyin ve kalan elemanlarla bunu yineleyin. Sonucu en iyi tek elemanla karşılaştırın ve daha iyi olanı döndürün. Bunun optimumun en az $\tfrac12 (1 - \tfrac1e)$ katına ulaştığını gösterin. Tek eleman neden gereklidir?
 :::
 
 ::: exercise exr:subm-lattice {level=3}
 $\mathcal{F}$, $E$'nin boş olmayan alt kümelerinden oluşan ve $S \cap T \neq \emptyset$ olan bütün $S, T \in \mathcal{F}$ için $S \cup T$ ve $S \cap T$'yi de içeren bir aile olsun. $f : \mathcal{F} \to \mathbb{R}$ bu ikililer için $f(S) + f(T) \ge f(S \cup T) + f(S \cap T)$ koşulunu sağlasın. $\mathcal{L}$, $\emptyset$'yi ve $\mathcal{F}$'nin ayrık üyelerinin bütün birleşimlerini içersin. $S \in \mathcal{L}$ için $g(S)$, $S$'nin, parçaları $\mathcal{F}$'nin $S_i$ üyeleri olan bütün bölüntüleri üzerinden en küçük $\sum_i f(S_i)$ ve $g(\emptyset) = 0$ olsun.
 
-1. $\mathcal{L}$'nin birleşim ve kesişim altında kapalı olduğunu ve $g$'nin $\mathcal{L}$ üzerinde alt modüler olduğunu gösterin.
+1. $\mathcal{L}$'nin birleşim ve kesişim altında kapalı olduğunu ve $g$'nin $\mathcal{L}$ üzerinde altmodüler olduğunu gösterin.
 2. $E$ bir çizgenin ayrıt kümesi olsun ve $F \neq \emptyset$ için $f(F)$, $F$'deki ayrıtların uçlarının sayısı eksi 1 olsun. $g$ nedir?
 :::
 
 ::: exercise exr:subm-random-quarter {level=3}
-$f \ge 0$, monoton olması gerekmeyen alt modüler bir fonksiyon olsun. Rastgele bir $R$ kümesi her $e \in E$'yi $\tfrac12$ olasılıkla ve bağımsız olarak içerir.
+$f \ge 0$, monoton olması gerekmeyen altmodüler bir fonksiyon olsun. Rastgele bir $R$ kümesi her $e \in E$'yi $\tfrac12$ olasılıkla ve bağımsız olarak içerir.
 
-1. $h$, $A$'nın alt kümeleri üzerinde alt modüler olsun ve $A(p)$, $A$'nın her elemanını $p$ olasılıkla ve bağımsız olarak içersin. $h(A(p))$'nin ortalamasının en az $(1 - p) h(\emptyset) + p \, h(A)$ olduğunu gösterin.
+1. $h$, $A$'nın alt kümeleri üzerinde altmodüler olsun ve $A(p)$, $A$'nın her elemanını $p$ olasılıkla ve bağımsız olarak içersin. $h(A(p))$'nin ortalamasının en az $(1 - p) h(\emptyset) + p \, h(A)$ olduğunu gösterin.
 2. $f(R)$'nin ortalamasının en az $\tfrac14 \max f$ olduğunu ve $\tfrac14$'ün daha büyük olamayacağını gösterin.
 :::
 
@@ -78,7 +78,7 @@ $G = (V, E)$ bir çizge ve $d(v) \ge 0$ her köşe için bir tam sayı olsun. Ay
 :::
 
 ::: exercise exr:subm-queyranne {level=4 source=queyranne1998}
-$f$, $n \ge 2$ elemanlı $E$'nin alt kümeleri üzerinde simetrik alt modüler bir fonksiyon olsun. $\emptyset \neq S \neq E$ olan ve değeri en küçük olan bir $S$ kümesi arıyoruz. Elemanları @exr:subm-pair-order alıştırmasındaki gibi sıralayın: $v_1$ keyfîdir ve $v_i$'nin $f(W_{i-1} + v) - f(\{v\})$ sayısı en küçüktür.
+$f$, $n \ge 2$ elemanlı $E$'nin alt kümeleri üzerinde simetrik altmodüler bir fonksiyon olsun. $\emptyset \neq S \neq E$ olan ve değeri en küçük olan bir $S$ kümesi arıyoruz. Elemanları @exr:subm-pair-order alıştırmasındaki gibi sıralayın: $v_1$ keyfîdir ve $v_i$'nin $f(W_{i-1} + v) - f(\{v\})$ sayısı en küçüktür.
 
 1. Ayrık kümeler için $h(S, T) = f(S) + f(T) - f(S \cup T)$ koyun. $T \subseteq T'$ için $h(S, T) \le h(S, T')$ olduğunu gösterin.
 2. $W_0 = \emptyset$ olmak üzere, $1 \le i < n$, $u \notin W_i$ ve $X \subseteq W_{i-1}$ için $f(W_i) + f(\{u\}) \le f(W_i \setminus X) + f(X + u)$ olduğunu ispatlayın. $i$ üzerinden tümevarım kullanın.

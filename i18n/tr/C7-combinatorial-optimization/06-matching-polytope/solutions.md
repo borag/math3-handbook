@@ -45,8 +45,8 @@ reviewed_by: ""
 
 ::: answer chk:mpol-t-join
 1. $a$ üzerinden giden yolun ağırlığı $\frac23$, $b$ üzerinden giden yolun ağırlığı $\frac13$'tür.
-2. $c \ge 0$ için $s$'den $t$'ye giden bir en kısa yolun uzunluğu, $s$'yi içeren ve $t$'yi içermeyen her $U$ kümesi için $x(\delta(U)) \ge 1$ olan bütün $x \ge 0$'lar üzerinden $cx$'in minimumudur. $T = \{s, t\}$ olan bir $T$-birleşimi böyle bir yol içerir.
-3. Ancak ve ancak yaprakların sayısı çiftse. O zaman her $T$-kesimi bir ayrıt içerir, çünkü ağaç bağlantılıdır. Sayı tekse $T$-birleşimi yoktur ve sistemin çözümü yoktur.
+2. $c \ge 0$ için $s$'den $t$'ye giden bir en kısa yolun uzunluğu, $s$'yi içeren ve $t$'yi içermeyen her $U$ kümesi için $x(\delta(U)) \ge 1$ olan bütün $x \ge 0$'lar üzerinden $cx$'in minimumudur. $T = \{s, t\}$ olan bir $T$-bağı böyle bir yol içerir.
+3. Ancak ve ancak yaprakların sayısı çiftse. O zaman her $T$-kesimi bir ayrıt içerir, çünkü ağaç bağlantılıdır. Sayı tekse $T$-bağı yoktur ve sistemin çözümü yoktur.
 4. Mükemmel eşlemeler için @thm:mpol-edmonds teoreminin sistemi.
 :::
 
@@ -68,7 +68,7 @@ reviewed_by: ""
 1. Programın bir köşesidir ve $\operatorname{PM}(G)$'dedir. İki ya da daha çok mükemmel eşlemenin bir karışımı köşe değildir.
 2. Satır 1 ve sütun 2 olmadan yalnızca $B_{21} = 8$ kalır. Demek ki sayı $4 \cdot 8 / 4 = 8$'dir. Bu çifttir ve 12 en hafif eşlemede değildir.
 3. O zaman $\det B = 4 - 4 = 0$'dır. İki eşlemenin ağırlığı aynıdır ve terimleri birbirini götürür.
-4. Hayır. Son turdan sonra bütün tek kesim eşitsizlikleri geçerlidir, bu yüzden nokta $\operatorname{PM}(G)$'nin bir köşesidir.
+4. Hayır. Son turdan sonra bütün tek pariteli kesim eşitsizlikleri geçerlidir, bu yüzden nokta $\operatorname{PM}(G)$'nin bir köşesidir.
 :::
 
 ## Alıştırmalar
@@ -119,7 +119,7 @@ Bileşenin bir köşesinin $G^+$'da yalnızca bir $uv$ ayrıtı varsa $x_{uv} = 
 
 ::: solution exr:mpol-two-forms
 1. Denklemleri $U$ üzerinden toplayın. $U$'nun içindeki her ayrıt iki kez, kesimin her ayrıtı bir kez sayılır: $\lvert U \rvert = 2 x(E[U]) + x(\delta(U))$. Demek ki $x(\delta(U)) \ge 1$, $2 x(E[U]) \le \lvert U \rvert - 1$ ile aynı anlama gelir.
-2. Şimdi yalnızca $2 x(E[U]) + x(\delta(U)) \le \lvert U \rvert$ geçerlidir. Demek ki $x(\delta(U)) \ge 1$ çiçek eşitsizliğini gerektirir. Öbür yön yanlıştır: $x = 0$ her çiçek eşitsizliğini sağlar, ama hiçbir tek kesim eşitsizliğini sağlamaz.
+2. Şimdi yalnızca $2 x(E[U]) + x(\delta(U)) \le \lvert U \rvert$ geçerlidir. Demek ki $x(\delta(U)) \ge 1$ çiçek eşitsizliğini gerektirir. Öbür yön yanlıştır: $x = 0$ her çiçek eşitsizliğini sağlar, ama hiçbir tek pariteli kesim eşitsizliğini sağlamaz.
 :::
 
 ::: solution exr:mpol-edge-cover
@@ -139,9 +139,9 @@ $e$ dışındaki bütün elemanların ağırlıklarını sabit tutun. $p$, $\mat
 :::
 
 ::: solution exr:mpol-join-from-matching
-@thm:mpol-t-join ispatındaki gibi, yalnızca bir $x$ çözümünün $T$-birleşimlerinin bir karışımının üstünde olduğunu göstermemiz gerekir. Böyle bir $N$ vardır, çünkü $x$'in sonlu sayıda elemanı vardır. $d(v)$, $G$'de $v$'deki ayrıtların sayısı olsun. Ayrıtı olmayan bir köşe $T$'de değildir, çünkü kesimi boştur; $C_v$ kümesi de boştur. Bütün öbürleri için $D = \lvert C_v \rvert$ koyun. Bu, $N d(v) \ge 4$'tür; $v \in T$ ise buna 1 eklenir.
+@thm:mpol-t-join ispatındaki gibi, yalnızca bir $x$ çözümünün $T$-bağlarının bir karışımının üstünde olduğunu göstermemiz gerekir. Böyle bir $N$ vardır, çünkü $x$'in sonlu sayıda elemanı vardır. $d(v)$, $G$'de $v$'deki ayrıtların sayısı olsun. Ayrıtı olmayan bir köşe $T$'de değildir, çünkü kesimi boştur; $C_v$ kümesi de boştur. Bütün öbürleri için $D = \lvert C_v \rvert$ koyun. Bu, $N d(v) \ge 4$'tür; $v \in T$ ise buna 1 eklenir.
 
-1. $M$, $G'$'nün bir mükemmel eşlemesi olsun. $C_v$'nin, bir ayrıtın bir kopyasıyla örtülmeyen köşeleri $C_v$'nin içinde eşleşir. Demek ki $M$'deki, $C_v$'de biten kopyaların sayısının paritesi $\lvert C_v \rvert$'ninkidir. $N$ çift olduğundan bu sayı ancak ve ancak $v \in T$ ise tek sayıdır. $J$, $G$'nin, $M$'de tek sayıda kopyası olan $e$ ayrıtlarının kümesi olsun. O zaman $v$'nin $J$'deki derecesi ancak ve ancak $v \in T$ ise tek sayıdır, bu yüzden $J$ bir $T$-birleşimidir.
+1. $M$, $G'$'nün bir mükemmel eşlemesi olsun. $C_v$'nin, bir ayrıtın bir kopyasıyla örtülmeyen köşeleri $C_v$'nin içinde eşleşir. Demek ki $M$'deki, $C_v$'de biten kopyaların sayısının paritesi $\lvert C_v \rvert$'ninkidir. $N$ çift olduğundan bu sayı ancak ve ancak $v \in T$ ise tek sayıdır. $J$, $G$'nin, $M$'de tek sayıda kopyası olan $e$ ayrıtlarının kümesi olsun. O zaman $v$'nin $J$'deki derecesi ancak ve ancak $v \in T$ ise tek sayıdır, bu yüzden $J$ bir $T$-bağıdır.
 2. $\varepsilon = \max_e x_e / N \le \frac1{16}$ olsun. $C_v$'nin içindeki ayrıtlar, $e$'nin bir kopyasının $p$ ucuna $b_p = 1 - x_e/N$ toplamını ve $b_{v^*} = 1$ toplamını vermelidir. Bütün bu sayılar $1 - \varepsilon$ ile 1 arasındadır. $b$ onların ortalaması olsun ve $pq$ ayrıtına $\alpha + \beta_p + \beta_q$ değerini verin; burada katsayılar şunlardır:
 $$ \alpha = \frac{b}{D - 1}, \qquad \beta_p = \frac{b_p - b}{D - 2} . $$
 $\beta_p$ sayılarının toplamı 0'dır. Demek ki $p$'deki toplam $(D - 1) \alpha + (D - 1) \beta_p - \beta_p = b + (b_p - b) = b_p$'dir. Her değer en az $\frac{1 - \varepsilon}{D - 1} - \frac{2 \varepsilon}{D - 2}$'dir. $D \ge 4$ olduğundan $\frac{1}{D-2} \le \frac{3/2}{D - 1}$'dir, bu yüzden değer en az $\frac{1 - 4 \varepsilon}{D - 1} > 0$'dır.
@@ -149,7 +149,7 @@ $\beta_p$ sayılarının toplamı 0'dır. Demek ki $p$'deki toplam $(D - 1) \alp
 $$ \frac{2 (D - 2)(1 - 4 \varepsilon)}{D - 1} \ge \frac43 \cdot \frac34 = 1 . $$
 Değilse $W$ bir $C_v$ kümesini yalnızca, bir tarafta tek bir $p$ köşesi kalacak biçimde böler. $C_v$'nin $p$'deki ayrıtlarının toplamı $b_p \ge 1 - \varepsilon$'dur. İki küme bölünüyorsa kesimin değeri en az $2 - 2 \varepsilon \ge 1$'dir. Hiçbir küme bölünmüyorsa $W$, bir $U \subseteq V$ için $u \in U$ olan $C_u$ kümelerinin birleşimidir. Paritesi $\lvert U \cap T \rvert$'ninkidir. Demek ki bu sayı tek sayıdır ve kesimin değeri $x(\delta(U)) \ge 1$'dir. Son olarak tam olarak bir $C_v$ kümesi, tek bir $p$ köşesiyle, bölünsün. Gerekirse $W$'nin yerine tümleyenini koyun, öyle ki $p \in W$ ve $C_v$'nin geri kalanı dışarıda olsun. (Kesim aynı kalır.) $p = v^*$ ise değer en az $b_p = 1$'dir. $p$, $e = uv$'nin bir kopyasının ucu olsun. $C_v$'deki ayrıtlar $1 - x_e / N$ verir. Bu kopyanın öbür ucu $W$'nin dışındaysa kopya $x_e / N$ ekler. $W$'deyse $C_u$'nun tamamı $W$'dedir ve $e$'nin öbür $N - 1$ kopyası kesimdedir. İki durumda da değer en az 1'dir.
 
-Son durum için, $e$'nin bütün kopyalarının $C_u$'da ve $C_v$'de bittiğine ve $v$ tarafında yalnızca $p$'nin $W$'de olduğuna dikkat edin. Demek ki yeni $x'$ noktası, @thm:mpol-edmonds gereğince, $\operatorname{PM}(G')$'dedir. Burada $G'$'nün köşe sayısı çifttir, çünkü öyle olmasaydı bütün köşelerin kümesi $C_u$ kümelerinin bir birleşimi olurdu ve $U = V$ için 3. madde $0 \ge 1$ verirdi. $x' = \sum_M \lambda_M \chi^M$ yazın ve $J_M$, $M$'nin $T$-birleşimi olsun. $x'$'nün $e$'nin kopyaları üzerinden toplamı $x_e$'dir ve bu, $e$'nin $M$'deki kopyalarının ortalama sayısıdır. $e \in J_M$ için bu sayı en az 1'dir. Demek ki $\sum_M \lambda_M \chi^{J_M} \le x$'tir.
+Son durum için, $e$'nin bütün kopyalarının $C_u$'da ve $C_v$'de bittiğine ve $v$ tarafında yalnızca $p$'nin $W$'de olduğuna dikkat edin. Demek ki yeni $x'$ noktası, @thm:mpol-edmonds gereğince, $\operatorname{PM}(G')$'dedir. Burada $G'$'nün köşe sayısı çifttir, çünkü öyle olmasaydı bütün köşelerin kümesi $C_u$ kümelerinin bir birleşimi olurdu ve $U = V$ için 3. madde $0 \ge 1$ verirdi. $x' = \sum_M \lambda_M \chi^M$ yazın ve $J_M$, $M$'nin $T$-bağı olsun. $x'$'nün $e$'nin kopyaları üzerinden toplamı $x_e$'dir ve bu, $e$'nin $M$'deki kopyalarının ortalama sayısıdır. $e \in J_M$ için bu sayı en az 1'dir. Demek ki $\sum_M \lambda_M \chi^{J_M} \le x$'tir.
 :::
 
 ::: solution exr:mpol-tree-extension

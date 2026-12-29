@@ -12,7 +12,7 @@ Eski tarihlerin çoğu için, tamamını okuduğumuz iki derlemeyi izliyoruz: So
 
 Miller başlangıçta $M_{24}$ hakkında kuşkuluydu ve 1900'de kendini düzeltti [@miller1900]. Witt 1938'de bugün kullanılan kurulumları verdi [@witt1938a; @witt1938].
 
-Brauer ve Fowler teoremlerini 1955'te yayımladı [@brauerfowler1955]. Tek mertebe teoremi 1963'te geldi [@feitthompson1963]. İki yıl sonra Janko birinci grubunu duyurdu [@hiss2003; @janko1966]. Son sporadik grup, keşif mi yoksa basım mı sayıldığına göre, 1974'te ya da 1976'da bulundu.
+Brauer ve Fowler teoremlerini 1955'te yayımladı [@brauerfowler1955]. Tek mertebeli gruplar teoremi 1963'te geldi [@feitthompson1963]. İki yıl sonra Janko birinci grubunu duyurdu [@hiss2003; @janko1966]. Son sporadik grup, keşif mi yoksa basım mı sayıldığına göre, 1974'te ya da 1976'da bulundu.
 
 Lyons grubunun mertebesini 1972'de hesapladı ve Sims grubu 1973'te kurdu [@lyons1972; @sims1973].
 

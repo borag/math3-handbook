@@ -68,9 +68,9 @@ Kısım 6.9'un yalıtma lemmasını ispatlayın. Bir $e$ elemanı için bütün 
 ::: exercise exr:mpol-join-from-matching {level=3}
 @thm:mpol-t-join teoremini @thm:mpol-edmonds teoreminden türetin. $x$, @eq:mpol-join-system sistemini sağlasın ve $N \ge 4$, her $e$ için $x_e \le N/16$ olan bir çift sayı olsun. Her $uv$ ayrıtının yerine, yeni köşeler arasında, hiçbirinin ortak ucu olmayan $N$ ayrıt koyun. $G$'nin her $v$ köşesi için $C_v$, $v$'deki yeni uçların kümesi olsun; $v \in T$ ise buna bir $v^*$ köşesi daha ekleyin. $C_v$'nin bütün köşe çiftlerini birer ayrıtla birleştirin. Yeni çizgeye $G'$ deyin.
 
-1. $G'$'nün her mükemmel eşlemesinin $G$'nin öyle bir $J$ $T$-birleşimini verdiğini gösterin ki $J$'nin her ayrıtının $N$ kopyasından en az biri eşlemede olsun.
+1. $G'$'nün her mükemmel eşlemesinin $G$'nin öyle bir $J$ $T$-bağını verdiğini gösterin ki $J$'nin her ayrıtının $N$ kopyasından en az biri eşlemede olsun.
 2. $e$'nin her kopyasına $x_e / N$ değerini verin. $C_v$'nin içindeki ayrıtlar için, $G'$'nün her köşesindeki toplam 1 olacak biçimde pozitif değerler bulun. ($pq$ ayrıtı için $\alpha + \beta_p + \beta_q$'yu deneyin.)
-3. Yeni noktanın $G'$'nün bütün tek kesim eşitsizliklerini sağladığını gösterin ve ispatı bitirin.
+3. Yeni noktanın $G'$'nün bütün tek pariteli kesim eşitsizliklerini sağladığını gösterin ve ispatı bitirin.
 :::
 
 ::: exercise exr:mpol-tree-extension {level=3}

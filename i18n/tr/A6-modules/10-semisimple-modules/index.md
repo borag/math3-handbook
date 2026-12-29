@@ -20,7 +20,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir modülün yarı basit olup olmadığına, birbirine denk üç biçiminin her biriyle karar vermek;
 - bir matrisin yarı basit bir modül verip vermediğine minimal polinomundan karar vermek;
 - devirli bir grubun grup cebirini basit toplam terimlerine ayırmak ve karakteristiğin mertebeyi böldüğü durumda bunun neden bozulduğunu görmek;
-- bir modülün izotipik bileşenlerini, endomorfizma halkasını ve kaidesini bulmak;
+- bir modülün izotipik bileşenlerini, endomorfizma halkasını ve sokulunu bulmak;
 - yarı basit halkaları tanımak ve bütün modüllerinin yarı basit ve projektif olduğunu kullanmak.
 
 ## Ön koşullar

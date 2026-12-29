@@ -20,7 +20,7 @@ Doğrusal program aynı farkı görür. @fig:wmat-triangles içindeki sol resimd
 Sol: her düz ayrıtın değeri 1/2'dir ve maliyet 3'tür. Üçgenler arasındaki noktalı ayrıtların her birinin maliyeti 10'dur. Sağ: her köyün yarıçapı 1/2 olan bir çemberi vardır ve genişliği 9 olan bir hendek üçgenlerden birini çevreler. Kalın ayrıtlar, maliyeti 12 olan bir eşlemedir. Resim ölçekli değildir.
 :::
 
-Yarımlı çözüm neyi yanlış yapıyor? Hiçbir çift $S = \{a, b, c\}$ vadisinden çıkmıyor. Bir mükemmel eşleme bunu yapamaz. O, $S$'nin üç köyünü örter ve $S$'nin içindeki her çift bunlardan ikisini örter. Bu yüzden $S$ ile kalanlar arasındaki ayrıtlarının sayısı tek sayıdır, dolayısıyla en az 1'dir. Genel olarak, bir $S$ köşe kümesi için, tam olarak bir ucu $S$'de olan ayrıtların kümesine $\delta(S)$ yazarız. Bu küme $S$'nin *kesimi*dir. $\lvert S \rvert$ tek sayıysa $\delta(S)$'ye **tek kesim** (odd cut) denir. Her $M$ mükemmel eşlemesi şunu sağlar:
+Yarımlı çözüm neyi yanlış yapıyor? Hiçbir çift $S = \{a, b, c\}$ vadisinden çıkmıyor. Bir mükemmel eşleme bunu yapamaz. O, $S$'nin üç köyünü örter ve $S$'nin içindeki her çift bunlardan ikisini örter. Bu yüzden $S$ ile kalanlar arasındaki ayrıtlarının sayısı tek sayıdır, dolayısıyla en az 1'dir. Genel olarak, bir $S$ köşe kümesi için, tam olarak bir ucu $S$'de olan ayrıtların kümesine $\delta(S)$ yazarız. Bu küme $S$'nin *kesimi*dir. $\lvert S \rvert$ tek sayıysa $\delta(S)$'ye **tek pariteli kesim** (odd cut) denir. Her $M$ mükemmel eşlemesi şunu sağlar:
 $$ \lvert M \cap \delta(S) \rvert \ge 1 \qquad \text{şu kümeler için: } S \text{ (köşe sayısı tek sayı)} . $$ {#eq:wmat-odd-cut}
 
 Primal programın yeni bir kısıtı, dual programın yeni bir bilinmeyenidir. $S$ kümesinin bilinmeyeni bir $y_S \ge 0$ sayısıdır. Onu bir *hendeğin* genişliği olarak görebilirsiniz: $S$'nin bütün köylerini ve çemberlerini çevreleyen bir su halkası. $S$'nin içindeki bir yol hendeği geçmez. $S$'den çıkan bir yol onu geçmek zorundadır, bu yüzden iki yarıçapın toplamından $y_S$ kadar daha uzundur.
@@ -58,7 +58,7 @@ $e$ ayrıtının kısıtını $x_e \ge 0$ ile çarpın ve bütün ayrıtlar üze
 $$ \sum_e c_e x_e \ge \sum_e x_e \Bigl( \sum_{v \in e} y_v + \sum_{S : e \in \delta(S)} y_S \Bigr) = \sum_v y_v\, x(\delta(v)) + \sum_S y_S\, x(\delta(S)) . $$
 Burada $x(\delta(v)) = 1$'dir. Ayrıca $x(\delta(S)) \ge 1$ ve $y_S \ge 0$'dır. Demek ki sağ taraf en az $\sum_v y_v + \sum_S y_S$'dir.
 
-$M$ bir mükemmel eşleme olsun. Geliş vektörü (@def:pldy-incidence-vector) $x(\delta(v)) = 1$ koşulunu, @eq:wmat-odd-cut gereğince de tek kesimlerin kısıtlarını sağlar. Demek ki eşitsizlik $M$ için geçerlidir. İlk adım, ancak ve ancak $x_e = 1$ olan her ayrıt sıkıysa eşitliktir. Son adım, ancak ve ancak $y_S > 0$ olan her $S$ için $x(\delta(S)) = 1$ ise eşitliktir. İki değer eşitse hiçbir mükemmel eşleme $M$'den daha ucuz değildir ve hiçbir dual çözümün değeri $y$'ninkinden büyük değildir.
+$M$ bir mükemmel eşleme olsun. Geliş vektörü (@def:pldy-incidence-vector) $x(\delta(v)) = 1$ koşulunu, @eq:wmat-odd-cut gereğince de tek pariteli kesimlerin kısıtlarını sağlar. Demek ki eşitsizlik $M$ için geçerlidir. İlk adım, ancak ve ancak $x_e = 1$ olan her ayrıt sıkıysa eşitliktir. Son adım, ancak ve ancak $y_S > 0$ olan her $S$ için $x(\delta(S)) = 1$ ise eşitliktir. İki değer eşitse hiçbir mükemmel eşleme $M$'den daha ucuz değildir ve hiçbir dual çözümün değeri $y$'ninkinden büyük değildir.
 :::
 
 Demek ki aynı değerde bir dual çözümle birlikte bir mükemmel eşleme tam bir ispattır ve kontrolü kolaydır. Kısım 5.9'daki denetleyici için gereken yalnızca budur. Önerme, böyle bir ikilinin her zaman var olduğunu söylemez. Bunu Edmonds teoremi söyler ve sonraki kısmın algoritması onun ispatıdır.
@@ -83,7 +83,7 @@ Bir $z$ köşesinin üç komşusu $a, b, c$ olsun ve başka ayrıt olmasın. Bü
 
 ::: check chk:wmat-dual
 1. İki üçgenin de $s$ ve $t$ genişliğinde birer hendeği var ve bütün yarıçaplar $1/2$. Bu, hangi $s$ ve $t$ için bir optimal dual çözümdür?
-2. İki üçgenin ayrıtlarına $x_e = 1/2$ koyun. Bu $x$ hangi tek kesim kısıtlarını ihlal eder?
+2. İki üçgenin ayrıtlarına $x_e = 1/2$ koyun. Bu $x$ hangi tek pariteli kesim kısıtlarını ihlal eder?
 3. $n = 4$ olsun. Üç köşeli kümeler dualde neden işe yaramaz?
 4. İki parçalı bir çizgede Kısım 5.2'nin yöntemi bir optimal dual çözüm bulur. Bu çözümde hangi $S$ kümeleri için $y_S > 0$'dır?
 :::

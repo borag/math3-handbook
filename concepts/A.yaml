@@ -5357,7 +5357,7 @@
   term:
     en: socle
     vi: đế
-    tr: kaide
+    tr: sokul
   forms:
     en: [socles]
     vi: [các đế]
@@ -10227,7 +10227,7 @@
   term:
     en: socle of a group
     vi: đế của nhóm
-    tr: grubun kaidesi
+    tr: grubun sokulu
   forms:
     en: [socles of groups]
     vi: [các đế của nhóm]
@@ -10357,7 +10357,7 @@
   term:
     en: coclass
     vi: đối lớp
-    tr: eş sınıf
+    tr: kosınıf
   forms:
     en: [coclasses]
     vi: [các đối lớp]
@@ -10421,7 +10421,7 @@
   term:
     en: chief series
     vi: dãy chính
-    tr: baş seri
+    tr: ana seri
   home: A15/03-schur-zassenhaus-hall/08-schz-supersolvable
   prerequisites: [minimal-normal-subgroup, composition-series]
 - id: supersolvable-group
@@ -10643,7 +10643,7 @@
   term:
     en: odd order theorem
     vi: định lý cấp lẻ
-    tr: tek mertebe teoremi
+    tr: tek mertebeli gruplar teoremi
   home: A15/06-frobenius-groups/08-frbg-exceptional
   prerequisites: [solvable-group]
 - id: p-core
@@ -10915,7 +10915,7 @@
   term:
     en: graph automorphism
     vi: tự đẳng cấu đồ thị
-    tr: çizge otomorfizması
+    tr: diyagram otomorfizması
   forms:
     en: [graph automorphisms]
     vi: [các tự đẳng cấu đồ thị]
@@ -11032,7 +11032,7 @@
   term:
     en: transitive extension
     vi: mở rộng bắc cầu
-    tr: geçişli genişletme
+    tr: geçişli genişleme
   forms:
     en: [transitive extensions]
     vi: [các mở rộng bắc cầu]
@@ -11082,7 +11082,7 @@
   term:
     en: group of characteristic 2 type
     vi: nhóm kiểu đặc số 2
-    tr: karakteristiği 2 tipli grup
+    tr: karakteristik 2 tipli grup
   forms:
     en: [groups of characteristic 2 type]
     vi: [các nhóm kiểu đặc số 2]

@@ -1,5 +1,5 @@
 ---
-title: Limit deney
+title: Limit deneyi
 source: content/P7-mathematical-statistics/10-contiguity/08-cgla-representation.md
 source_hash: "c2f84759"
 translator: agent:tr-claude-opus-5-6-2026-12
@@ -12,7 +12,7 @@ $I$, özdeğerleri pozitif olan simetrik bir $k \times k$ matris olsun. $N(h, I^
 $$ \frac{dN(h, I^{-1})}{dN(0, I^{-1})}(x) = \exp \big( h^{\mathsf T} I x - \tfrac12 h^{\mathsf T} I h \big) . $$ {#eq:cgla-gauss-ratio}
 Bu, $\Delta_n$ yerine $I X$ ile ve hatasız olarak, @eq:cgla-lan açılımıdır.
 
-$H$'deki bütün $h_0, \ldots, h_J$ için aşağıdaki koşul sağlanıyorsa, $(P_{n,h} : h \in H)$ deneyleri $(P_h : h \in H)$ deneyine *yakınsar*. $P_{n, h_0}$ altında $dP_{n, h_j}/dP_{n, h_0}$ oranlarının vektörü, dağılımda, $P_{h_0}$ altındaki $dP_{h_j}/dP_{h_0}$'ların vektörüne yakınsar. O zaman $(P_h)$ **limit deney**dir (limit experiment).
+$H$'deki bütün $h_0, \ldots, h_J$ için aşağıdaki koşul sağlanıyorsa, $(P_{n,h} : h \in H)$ deneyleri $(P_h : h \in H)$ deneyine *yakınsar*. $P_{n, h_0}$ altında $dP_{n, h_j}/dP_{n, h_0}$ oranlarının vektörü, dağılımda, $P_{h_0}$ altındaki $dP_{h_j}/dP_{h_0}$'ların vektörüne yakınsar. O zaman $(P_h)$ **limit deneyi**dir (limit experiment).
 
 Modelin, tersinir bir $I$ ile, $\theta_0$'da yerel asimptotik normalliği olsun. O zaman $(P^n_{\theta_0 + h/\sqrt n} : h \in \mathbb{R}^k)$ deneyleri Gauss öteleme deneyine yakınsar. @fig:cgla-limit-experiment parayı gösterir. Bunu ispatlamak için @eq:cgla-lan biçimindeki iki oranı bölün. Hata $\theta_0 + h_0/\sqrt n$ altında $o_P(1)$ olarak kalır, çünkü dağılımlar bitişiktir. Ayrıca @cor:cgla-linear gereğince orada $\Delta_n \Rightarrow N(I h_0, I)$ olur. Bu, $X \sim N(h_0, I^{-1})$ için $I X$'in dağılımıdır.
 

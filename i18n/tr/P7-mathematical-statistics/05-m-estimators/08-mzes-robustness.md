@@ -12,7 +12,7 @@ Birkaç yanlış değer bir kestirimi ne kadar değiştirebilir? Bundan sonra $\
 
 $T$, dağılımlardan sayılara bir dönüşüm olsun. Örneğin $T(P)$, $P$'nin ortancasıdır. Kestirim $T(P_n)$'dir. $T$'nin $P$'deki **etki fonksiyonu** (influence function), var olduğu yerde, şu türevdir:
 $$ \operatorname{IF}(x) = \lim_{t \downarrow 0} \frac{T((1 - t) P + t \delta_x) - T(P)}{t} , $$ {#eq:mzes-influence}
-burada $\delta_x$, bütün kütlesi $x$'te olan dağılımdır. Mutlak değerinin en büyüğüne, yani $\sup_x \lvert \operatorname{IF}(x) \rvert$'e, **büyük hata duyarlılığı** (gross error sensitivity) denir. Bu eğriyi Frank Hampel ortaya koydu [@hampel1974].
+burada $\delta_x$, bütün kütlesi $x$'te olan dağılımdır. Mutlak değerinin en büyüğüne, yani $\sup_x \lvert \operatorname{IF}(x) \rvert$'e, **kaba hata duyarlılığı** (gross error sensitivity) denir. Bu eğriyi Frank Hampel ortaya koydu [@hampel1974].
 
 $T(P)$, $P \psi_\theta$'nın bir $\theta_0$ sıfırı olsun. $(1 - t) P \psi_\theta + t \psi_\theta(x)$'in $\theta(t)$ sıfırını arıyoruz. $P \psi_\theta$ ve $\psi_\theta(x)$, $\theta_0$ yakınında $\theta$'ya göre sürekli türevlenebilirse ve $V \ne 0$ ise, kapalı fonksiyon teoremi (@thm:implicit-function), $-V \theta'(0) + \psi_{\theta_0}(x) = 0$ olan türevlenebilir bir $\theta(t)$ verir. Demek ki $\operatorname{IF}(x) = V^{-1} \psi_{\theta_0}(x)$'tir. Bu, @eq:mzes-linear içindeki fonksiyondur. Bu yüzden Kısım 5.4'teki kestiriciler için limit dağılımının varyansı $P \operatorname{IF}^2$'dir. Aşağıdaki tabloya göre bu, standart normal dağılımda ortanca ve Huber kestiricisi için de geçerlidir. Genel bir $T$ dönüşümü için etki fonksiyonu bir limit dağılımını ispatlamaz.
 

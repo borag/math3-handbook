@@ -27,7 +27,7 @@ reviewed_by: ""
 | $\lambda_a$, $\rho_b$ | bir grubun sol ve sağ ötelemeleri | @sec:prim-actions |
 | $\operatorname{Hol}(G)$ | $G$'nin holomorfu | @sec:prim-actions |
 | $\Delta$ | bir orbital, yani $G$'nin sıralı nokta ikilileri üzerindeki bir yörüngesi | @sec:prim-orbitals |
-| $\operatorname{Soc}(G)$ | $G$'nin kaidesi | @sec:prim-minimal-normal |
+| $\operatorname{Soc}(G)$ | $G$'nin sokulu | @sec:prim-minimal-normal |
 | $\mathrm{AGL}(V)$ | $V$ vektör uzayının afin dönüşümlerinin grubu | @sec:prim-minimal-normal |
 | $\mathrm{PGL}_2(q)$ | $q$ elemanlı cisim üzerindeki kesirli doğrusal dönüşümlerin grubu | @sec:prim-multiple |
 | $\beta(n)$ | testte uzun bir asal devri olan elemanların oranı | @sec:prim-computing |

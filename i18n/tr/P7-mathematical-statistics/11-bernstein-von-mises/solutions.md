@@ -49,7 +49,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:brvm-computing
-1. Yürüyüş yalnızca $f(y) - f(x)$ farkını kullanır ve kanıtın logaritması $f$'nin içinde bir sabittir.
+1. Yürüyüş yalnızca $f(y) - f(x)$ farkını kullanır ve marjinal olabilirliğin logaritması $f$'nin içinde bir sabittir.
 2. Bu olasılık $0.95^{20} = 0.358$'dir. O zaman Bob'un aralığı $0$ noktasıdır ve $0.05$'i içermez. Demek ki kapsama en çok $0.642$'dir.
 :::
 
@@ -108,9 +108,9 @@ $D_j$ sonluysa $1$ olasılıkla $\frac1n S_j \to -D_j$ olur (@prop:slaw-iid-trun
 :::
 
 ::: solution exr:brvm-jeffreys
-*Madde 1.* $\pi(\hat\theta_n)/\sqrt{\det I} = \frac1C \sqrt{\det I(\hat\theta_n)/\det I(\theta_0)}$'dır ve bu $\frac1C$'ye gider. Demek ki kanıt şudur:
+*Madde 1.* $\pi(\hat\theta_n)/\sqrt{\det I} = \frac1C \sqrt{\det I(\hat\theta_n)/\det I(\theta_0)}$'dır ve bu $\frac1C$'ye gider. Demek ki marjinal olabilirlik şudur:
 $$ \frac1C \Big( \frac{2\pi}{n} \Big)^{k/2} L_n(\hat\theta_n) \, (1 + o_P(1)) . $$
-Bilgi ortadan kalkmıştır. Kanıttaki sabit her $\theta_0$'da aynıdır.
+Bilgi ortadan kalkmıştır. Marjinal olabilirlikteki sabit her $\theta_0$'da aynıdır.
 
 *Madde 2.* Bir para için $C = \int_0^1 (\theta (1 - \theta))^{-1/2} \, d\theta = \pi$'dir; bu, $\pi$ sayısıdır. En büyük olabilirliğin $2^{-100}$'e bölümünün logaritması $36 \ln 0.72 + 64 \ln 1.28 = 3.9729$'dur. Demek ki $\ln B_{10}$ yaklaşık $3.9729 + \frac12 \ln \frac{2\pi}{100} - \ln \pi = 1.4445$'tir. $\operatorname{Beta}(\frac12, \frac12)$ önseliyle kesin değer $1.4419$'dur.
 

@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:onan-theorem
 1. 60 için: hemen hemen basit ve köşegen. 49 için: afin, hemen hemen basit ve çarpım, örneğin $S_7 \wr S_2$.
 2. $k = 4$ ve $|N_x| = 60^4/60^2 = 60^2$'dir. Bu ne 1 ne 60'tır, dolayısıyla tip çarpımdır. $l = 4$ için derece bir dördüncü kuvvet olurdu ve 3600 öyle değildir. Demek ki $l = 2$ ve $m = 2$'dir.
-3. Yalnızca afin tip, çünkü öbür tiplerde kaide çözülebilir değildir.
+3. Yalnızca afin tip, çünkü öbür tiplerde sokul çözülebilir değildir.
 :::
 
 ::: answer chk:onan-uses
@@ -65,7 +65,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:onan-natural-types
-1. $n = 2, 3, 4$ için tip afindir ve kaideler $S_2$, $A_3$ ve $V_4$'tür. $n \ge 5$ için kaide $A_n$'dir ve tip hemen hemen basittir.
+1. $n = 2, 3, 4$ için tip afindir ve sokullar $S_2$, $A_3$ ve $V_4$'tür. $n \ge 5$ için sokul $A_n$'dir ve tip hemen hemen basittir.
 2. Grup @prop:prim-pgl2 gereğince 2 kat geçişlidir, dolayısıyla ilkeldir. 8 derecesi 60'tan küçüktür, bu yüzden köşegen tip ve burulmuş tip olanaksızdır. $l \ge 2$ ile $8 = |Y|^l$ ise $|Y| = 2$'dir, ama çarpım tipi $|Y| \ge 5$ gerektirir. Tipin afin olduğunu varsayalım. O zaman bir noktanın sabitleyeni $\mathbb{F}_2^3$'ün doğrusal dönüşümlerinden oluşan bir grup olarak etki eder. $x \mapsto -x$ dönüşümünün mertebesi 2'dir ve $0$ ile $\infty$ noktalarını sabit bırakır, başka hiçbir noktayı sabit bırakmaz, çünkü $2x = 0$ yalnızca $x = 0$ için geçerlidir. $A$, $\mathbb{F}_2^3$'ün $A^2 = 1$ olan bir doğrusal dönüşümü olsun. O zaman $(A - 1)^2 = 0$'dır, bu yüzden $A - 1$'in görüntüsü çekirdeğinin içindedir ve çekirdeğin boyutu en az 2'dir. Demek ki $A$ en az 4 vektörü sabit bırakır ve bu bir çelişkidir. Dolayısıyla tip hemen hemen basittir.
 :::
 
@@ -78,7 +78,7 @@ Derece $m^3$, mertebe $6h^3$'tür ve bir nokta sabitleyeninin mertebesi $6(h/m)^
 :::
 
 ::: solution exr:onan-solvable
-Afin tip dışındaki bütün tiplerde kaide, değişmeli olmayan bir basit grup içerir. Çözülebilir bir grubun böyle bir alt grubu yoktur (@thm:solv-closure). 4 derecesi için en büyük grup, mertebesi 24 olan $S_4$'tür. 7 derecesi için mertebesi 42 olan $\mathrm{AGL}_1(7)$'dir, çünkü derecesi 7 olan bir afin grup onun içindedir.
+Afin tip dışındaki bütün tiplerde sokul, değişmeli olmayan bir basit grup içerir. Çözülebilir bir grubun böyle bir alt grubu yoktur (@thm:solv-closure). 4 derecesi için en büyük grup, mertebesi 24 olan $S_4$'tür. 7 derecesi için mertebesi 42 olan $\mathrm{AGL}_1(7)$'dir, çünkü derecesi 7 olan bir afin grup onun içindedir.
 :::
 
 ::: solution exr:onan-goursat-count
@@ -119,7 +119,7 @@ $G$ 2 kat geçişli, dolayısıyla ilkel olsun. Üç tipi dışlarız. Her durum
 
 Öbür iki tip için $|T|$'nin iki farklı asal böleni olduğunu kullanırız, çünkü mertebesi bir asal kuvveti olan bir grup hem basit hem de değişmeli olmayan bir grup olamaz. Demek ki $T$'nin, mertebeleri iki farklı asal olan $t$ ve $u$ elemanları vardır.
 
-*Burulmuş çelenk tipi.* $N$ kaidesi düzenlidir ve $X$'i $N$ ile, $x$'i $1$ ile özdeşleştiririz. O zaman $G_x$, $N$ üzerinde otomorfizmalarla etki eder ve bunlar elemanların mertebelerini korur.
+*Burulmuş çelenk tipi.* $N$ sokulu düzenlidir ve $X$'i $N$ ile, $x$'i $1$ ile özdeşleştiririz. O zaman $G_x$, $N$ üzerinde otomorfizmalarla etki eder ve bunlar elemanların mertebelerini korur.
 
 *Köşegen tip.* $x = [1, \dots, 1]$ olsun. $(a, \sigma) \in \operatorname{Aut}(T) \times S_k$'nin $[t, 1, \dots, 1]$'i $[u, 1, \dots, 1]$'e gönderdiğini varsayalım. Birinci nokta, $j = \sigma(1)$ yerinde $a(t)$ ve başka yerlerde $1$ olan noktaya gider. Demek ki öyle bir $s \in T$ vardır ki bu terimler $us, s, \dots, s$'dir. $j = 1$ ise $s = 1$ ve $u = a(t)$'dir. $j \ne 1$ olsun. O zaman $s = a(t)$ ve $us = 1$'dir, bu yüzden $u = a(t)^{-1}$ olur. İki durumda da $t$ ile $u$'nun mertebesi aynıdır ve bu bir çelişkidir.
 :::
@@ -129,7 +129,7 @@ $G$ 2 kat geçişli, dolayısıyla ilkel olsun. Üç tipi dışlarız. Her durum
 :::
 
 ::: solution exr:onan-degree-two-p
-$2p$ sayısı karesizdir ve asal değildir. @exr:onan-squarefree gereğince tip hemen hemen basittir. Demek ki kaide, değişmeli olmayan bir basit gruptur ve $G$ çözülebilir değildir. $p = 2$ için bu yanlıştır: $S_4$ ve $A_4$, derecesi 4 olan çözülebilir ilkel gruplardır.
+$2p$ sayısı karesizdir ve asal değildir. @exr:onan-squarefree gereğince tip hemen hemen basittir. Demek ki sokul, değişmeli olmayan bir basit gruptur ve $G$ çözülebilir değildir. $p = 2$ için bu yanlıştır: $S_4$ ve $A_4$, derecesi 4 olan çözülebilir ilkel gruplardır.
 :::
 
 ::: solution exr:onan-diagonal-stabilizer
@@ -143,7 +143,7 @@ $T = A_5$ ve $k = 2$ ile $N = T_1 \times T_2$ olsun. @thm:onan-scott gereğince 
 
 *Köşegen tip.* @ex:onan-a5-sixty gereğince derecesi 60 olan beş grup vardır.
 
-*Burulmuş çelenk tipi.* Bu olanaksızdır. @prop:onan-inner ispatı sanıyı yalnızca kaidenin $T$ grubu için kullanır. $T = A_5$ için sanı doğrudur, çünkü $\operatorname{Out}(A_5)$'in mertebesi 2'dir (@thm:gfit-aut-symmetric, @exr:gfit-aut-a5). Demek ki düzenli bir kaide için $k \ge 6$ olurdu.
+*Burulmuş çelenk tipi.* Bu olanaksızdır. @prop:onan-inner ispatı sanıyı yalnızca sokulun $T$ grubu için kullanır. $T = A_5$ için sanı doğrudur, çünkü $\operatorname{Out}(A_5)$'in mertebesi 2'dir (@thm:gfit-aut-symmetric, @exr:gfit-aut-a5). Demek ki düzenli bir sokul için $k \ge 6$ olurdu.
 
 *Çarpım tipi.* Burada $l = 2$ ve $m = 1$'dir. $H$ grubu $A_5$ ya da $S_5$'tir ve $A_5 \not\le Q$ olan maksimal bir $Q$ alt grubunun yan kümeleri üzerinde etki eder. $S = Q \cap A_5$ gerekir. Hemen hemen basit tipli, derecesi 5 olan ilkel bir grubun en az 60 elemanı vardır, bu yüzden $A_5$'i içerir. Demek ki @cor:onan-maximal-symmetric gereğince $Q$, $H \cap S_4$, $H \cap (S_2 \times S_3)$ ya da $H \cap \mathrm{AGL}_1(5)$'in bir eşleniğidir. Dolayısıyla $S$, $A_4$, mertebesi 6 olan bir grup ya da $D_5$'tir. Demek ki $|Y|$ 5, 10 ya da 6'dır ve derece 25, 100 ya da 36'dır.
 
@@ -161,7 +161,7 @@ Demek ki $5 + 3 \cdot 4 = 17$ grup vardır: 25, 36 ve 100 derecelerinin her biri
 
 *$g^l$ kuvveti.* $(b_1, \dots, b_l)$ biçimindedir. $g$ ile $g^l$ değişmeli olduğundan $b_{\sigma(i)} = h_{\sigma(i)}b_ih_{\sigma(i)}^{-1}$ elde ederiz. Demek ki bütün $b_i$'lerin devir tipi aynıdır. $g$ tek bir devir olduğundan $g^l$'nin $Y^l$ üzerinde en çok $l$ yörüngesi vardır. $b_1$'in $Y$ üzerinde en az iki yörüngesi olduğunu varsayalım. O zaman her $b_i$ için böyledir ve $g^l$'nin en az $2^l > l$ yörüngesi vardır; bu bir çelişkidir. Demek ki bütün $b_i$'ler $m$-devirdir. O zaman $g^l$'nin mertebesi $m$'dir ve en az $m^l/m \ge 3^{l-1} > l$ yörüngesi vardır; bu yine bir çelişkidir.
 
-2. Çarpım tipli bir grup, $|Y| \ge 5$ ve $l \ge 2$ ile $\operatorname{Sym}(Y) \wr S_l$'nin içindedir, bu yüzden 1. madde uygulanır. Burulmuş çelenk tipi için $X$'i, $k \ge 2$ olmak üzere düzenli $T^k$ kaidesiyle özdeşleştirin. @thm:prim-holomorph ve @thm:gfit-power gereğince $G$'nin elemanları, $a_i \in \operatorname{Aut}(T)$ olmak üzere $(t_i) \mapsto (n_ia_i(t_{\sigma^{-1}(i)}))$ biçimindedir. Demek ki $G$, çarpım etkisindeki $\operatorname{Sym}(T) \wr S_k$'nin içindedir ve 1. madde $m = |T|$ ile uygulanır.
+2. Çarpım tipli bir grup, $|Y| \ge 5$ ve $l \ge 2$ ile $\operatorname{Sym}(Y) \wr S_l$'nin içindedir, bu yüzden 1. madde uygulanır. Burulmuş çelenk tipi için $X$'i, $k \ge 2$ olmak üzere düzenli $T^k$ sokuluyla özdeşleştirin. @thm:prim-holomorph ve @thm:gfit-power gereğince $G$'nin elemanları, $a_i \in \operatorname{Aut}(T)$ olmak üzere $(t_i) \mapsto (n_ia_i(t_{\sigma^{-1}(i)}))$ biçimindedir. Demek ki $G$, çarpım etkisindeki $\operatorname{Sym}(T) \wr S_k$'nin içindedir ve 1. madde $m = |T|$ ile uygulanır.
 
 3. Grup 2 kat geçişliyse @exr:onan-two-transitive alıştırmasını kullanın. Derece bir asalsa @exr:onan-squarefree alıştırmasını kullanın. Varsayım yalnızca köşegen tip için gerekir.
 :::

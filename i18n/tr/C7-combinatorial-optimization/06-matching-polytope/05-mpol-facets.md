@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Altı oyuncu artık her çifti oluşturabilir, yani çizge $K_6$'dır. $5 \cdot 3 \cdot 1 = 15$ mükemmel eşleme vardır. Bunların kaçında 12 çifti yoktur? 12 çifti bunların üçündedir; öbür dört oyuncuyu eşleştirmenin her yolu için bir tane. Demek ki 12 eşlemede o çift yoktur. Kaçının $\{1, 2, 3\}$ ile $\{4, 5, 6\}$ arasında tam olarak bir ayrıtı vardır? Bu ayrıtı $3 \cdot 3 = 9$ yolla seçin; o zaman öbür iki ayrıt bellidir. Öbür altı eşlemenin böyle üç ayrıtı vardır.
 
-Demek ki $x_{12} \ge 0$ eşitsizliği $\operatorname{PM}(K_6)$'nın 12 köşesinde, $\{1, 2, 3\}$'ün tek kesim eşitsizliği ise 9 köşesinde sıkıdır. Bu yüzler faset olacak kadar büyük mü? Önce politopun boyutuna ihtiyacımız var.
+Demek ki $x_{12} \ge 0$ eşitsizliği $\operatorname{PM}(K_6)$'nın 12 köşesinde, $\{1, 2, 3\}$'ün tek pariteli kesim eşitsizliği ise 9 köşesinde sıkıdır. Bu yüzler faset olacak kadar büyük mü? Önce politopun boyutuna ihtiyacımız var.
 
 ::: proposition prop:mpol-dimension (Boyut) {lean="none: Mathlib has no polytopes of matchings"}
 $n \ge 4$ çift olsun. O zaman $\dim \operatorname{PM}(K_n) = \binom n2 - n$'dir.

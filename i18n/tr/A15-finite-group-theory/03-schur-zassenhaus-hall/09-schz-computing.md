@@ -45,12 +45,12 @@ $N$, $\mathrm{SL}_2(3)$'ün mertebesi 2 olan merkezi olsun. Bölüm grubu $A_4 =
 
 $p$, $|Q|$'yu bölmüyorsa sistemin her zaman bir çözümü vardır ve herhangi iki çözümden biri, öbüründen $N$'nin bir elemanıyla yapılan eşlemeyle elde edilir. Bu, @thm:schz-abelian teoremidir. $p$, $|Q|$'yu bölüyorsa, örneklerin gösterdiği gibi, iki ifade de geçerliliğini yitirebilir.
 
-## Bir baş seri boyunca aşağı
+## Bir ana seri boyunca aşağı
 
 ::: algorithm alg:schz-hall (Çözülebilir bir grubun bir Hall alt grubu) {lean="none: checked by the Go tests"}
 Girdi: sonlu bir çözülebilir $G$ grubu ve bir $\pi$ asallar kümesi. Çıktı: $G$'nin bir Hall $\pi$-alt grubu.
 
-1. Bir $1 = G_0 < G_1 < \dots < G_n = G$ baş serisi hesaplayın. $K = G$ ve $i = n$ alın.
+1. Bir $1 = G_0 < G_1 < \dots < G_n = G$ ana serisi hesaplayın. $K = G$ ve $i = n$ alın.
 2. $i = 0$ ise $K$ cevabıyla durun.
 3. $p$, $G_i/G_{i-1}$ bir $p$-grubu olacak biçimdeki asal olsun. $p \in \pi$ ise $K$'yi koruyun. Değilse $G_i/G_{i-1}$'in $K/G_{i-1}$'deki bir $H/G_{i-1}$ tümleyeni için doğrusal sistemi çözün ve $K$'nin yerine $H$'yi koyun.
 4. $i$'yi 1 azaltın ve 2. adıma gidin.
@@ -72,7 +72,7 @@ return k
 ```
 
 ::: example ex:schz-algorithm ($S_4$'te iki çalıştırma)
-$1 < V_4 < A_4 < S_4$ baş serisini alın. Tablo her adımdan sonra $K$'nin mertebesini gösterir.
+$1 < V_4 < A_4 < S_4$ ana serisini alın. Tablo her adımdan sonra $K$'nin mertebesini gösterir.
 
 | adım | çarpan | $\pi = \{2\}$ | $K$'nin mertebesi | $\pi = \{3\}$ | $K$'nin mertebesi |
 | --- | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-@sec:mpol-opening içindeki oyuncuları bir döngüden geçirin. İlk programda yalnızca $x \ge 0$ ve denklemler vardır. Altı yarımla 3 avro cevabını verir. Tek kesim araması, üçgenler arasındaki kesimi 0 değeriyle döndürür. Onun eşitsizliğini ekleyin ve yeniden çözün: 12 avro olur ve bütün değerler tam sayıdır. Döngüye, sistemdeki on eşitsizlikten biri yetti.
+@sec:mpol-opening içindeki oyuncuları bir döngüden geçirin. İlk programda yalnızca $x \ge 0$ ve denklemler vardır. Altı yarımla 3 avro cevabını verir. Tek pariteli kesim araması, üçgenler arasındaki kesimi 0 değeriyle döndürür. Onun eşitsizliğini ekleyin ve yeniden çözün: 12 avro olur ve bütün değerler tam sayıdır. Döngüye, sistemdeki on eşitsizlikten biri yetti.
 
 ## Döngü
 
@@ -47,7 +47,7 @@ Döngü durur mu? Her tur, son noktanın ihlal ettiği en az bir eşitsizlik ekl
 
 Tablo için kenarı 1000 olan bir karede $n$ rastgele nokta alıyoruz. $K_n$'nin bir ayrıtının maliyeti, bir tam sayıya yukarı yuvarlanmış uzaklıktır.
 
-| $n$ | tek kesimlerin eşitsizlikleri | onlarsız değer | turlar | eklenen eşitsizlikler | pivotlar | sondaki değer |
+| $n$ | tek pariteli kesimlerin eşitsizlikleri | onlarsız değer | turlar | eklenen eşitsizlikler | pivotlar | sondaki değer |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 10 | 246 | 1693 | 1 | 0 | 12 | 1693 |
 | 20 | 262 124 | 1814 | 1 | 0 | 20 | 1814 |

@@ -71,7 +71,7 @@ Her bölümün parçaları aynıdır.
 Matematik kitaplarının çoğunda her teoremin o kitapta ya da önceki bir kitapta bir ispatı vardır. Bu konu buna izin vermez ve kitap ifadelerini üç türe ayırır.
 
 - Teoremlerin çoğunun burada tam bir ispatı vardır.
-- Bazı teoremler ispatsız ifade edilir. Metin bunları “ifade” sözcüğüyle işaretler ve kaynağı belirtir. Sonlu basit grupların sınıflandırılması ile Feit ve Thompson'ın tek mertebe teoremi bunların en önemlileridir.
+- Bazı teoremler ispatsız ifade edilir. Metin bunları “ifade” sözcüğüyle işaretler ve kaynağı belirtir. Sonlu basit grupların sınıflandırılması ile Feit ve Thompson'ın tek mertebeli gruplar teoremi bunların en önemlileridir.
 - Bazı teoremler, burada yalnızca ifade edilen bir sonucu varsayar. Varsayım teoremin içinde, sözcüklerle durur. O'Nan-Scott teoreminin, Schreier sanısını varsaymanızı isteyen cümlesi buna örnektir.
 
 Hiçbir ispat, yalnızca ifade edilen bir teoremi sessizce kullanmaz. Demek ki bir teoremin sınıflandırmaya dayanıp dayanmadığını size zaten onun ifadesi söyler. Yalnızca ön baskı olarak var olan bir sonuca iddia denir. Metin onun tarihini verir ve hiçbir ispat onu kullanmaz.
@@ -97,7 +97,7 @@ Metin başka bir şey söylemedikçe bu kitaptaki bütün gruplar sonludur. Bir 
 
 Sonlu gruplar üzerine birçok kitap etkileri sağdan yazar. Orada $x^g$, $x$'in görüntüsüdür, aynı zamanda $g^{-1}xg$ eşleniğidir ve komütatör $a^{-1}b^{-1}ab$'dir. Böyle bir kitabın bir formülünü çevirmek için elemanları olduğu gibi bırakın ve her çarpımı tersten okuyun. O zaman $g^{-1}xg$, $gxg^{-1}$ olur ve o kitabın $[a, b]$ komütatörü bizim $[b, a]$'mız olur.
 
-$p$ ve $q$ harfleri asallardır. Bölüm 8, 9 ve 11'de $q$, $p$ asalının bir kuvvetidir. Bir asallar kümesi $\pi$'dir ve $\pi'$, öbür bütün asalların kümesidir. $O_p(G)$ en büyük normal $p$-alt grup, $O_{p'}(G)$ ise mertebesi $p$ ile aralarında asal olan en büyük normal alt gruptur. $\Phi(G)$ Frattini alt grubu, $F(G)$ Fitting alt grubu, $E(G)$ katman ve $F^*(G) = E(G)F(G)$ genelleştirilmiş Fitting alt grubudur. $\operatorname{Soc}(G)$ kaidedir. Bölüm 10'da $T$, değişmeli olmayan bir basit grup, $T^k$ ise onun $k$ kopyasının bir çarpımıdır.
+$p$ ve $q$ harfleri asallardır. Bölüm 8, 9 ve 11'de $q$, $p$ asalının bir kuvvetidir. Bir asallar kümesi $\pi$'dir ve $\pi'$, öbür bütün asalların kümesidir. $O_p(G)$ en büyük normal $p$-alt grup, $O_{p'}(G)$ ise mertebesi $p$ ile aralarında asal olan en büyük normal alt gruptur. $\Phi(G)$ Frattini alt grubu, $F(G)$ Fitting alt grubu, $E(G)$ katman ve $F^*(G) = E(G)F(G)$ genelleştirilmiş Fitting alt grubudur. $\operatorname{Soc}(G)$ sokuldur. Bölüm 10'da $T$, değişmeli olmayan bir basit grup, $T^k$ ise onun $k$ kopyasının bir çarpımıdır.
 
 $D_n$, A3'teki gibi, $2n$ elemanlı dihedral gruptur. $Q_{2^n}$ ve $SD_{2^n}$ için indis mertebedir. $q$ elemanlı cisim $\mathbb{F}_q$'dur ve $\mathrm{GL}_n(q)$, $\mathrm{GL}_n(\mathbb{F}_q)$ yerine yazılır. $\mathrm{GU}_n(q)$ üniter grubunun matrislerinin elemanları $\mathbb{F}_{q^2}$'dedir. “A3, Kısım 5.3” gibi bir gönderme A3'ün bir kısmını gösterir.
 

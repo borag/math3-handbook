@@ -12,11 +12,11 @@ Son kısımdaki grupların çoğunun sınıfı 2'dir. Şimdi karşı uca bakıyo
 
 $P$'nin mertebesi, $n \ge 2$ olmak üzere $p^n$ ve sınıfı $c$ olsun. $P' \le \Phi(P)$ olduğundan, $P$ devirli olmadıkça $P/P'$ bölüm grubu devirli değildir. Demek ki $|P : P'| \ge p^2$'dir. Öbür $\gamma_2 > \gamma_3 > \dots > \gamma_{c+1} = 1$ adımlarının her birinin indeksi en az $p$'dir. Dolayısıyla $n \ge 2 + (c - 1)$ ve $c \le n - 1$ olur.
 
-::: definition def:pgrp-maximal-class (Maksimal sınıf, eş sınıf) {lean="none: not in Mathlib"}
-$P$, mertebesi $n \ge 2$ olmak üzere $p^n$ ve sınıfı $c$ olan bir grup olsun. $n - c$ sayısına $P$'nin **eş sınıf**ı (coclass) denir. $n \ge 3$ ve $c = n - 1$ ise $P$'ye **maksimal sınıflı p-grubu** (p-group of maximal class) denir.
+::: definition def:pgrp-maximal-class (Maksimal sınıf, kosınıf) {lean="none: not in Mathlib"}
+$P$, mertebesi $n \ge 2$ olmak üzere $p^n$ ve sınıfı $c$ olan bir grup olsun. $n - c$ sayısına $P$'nin **kosınıf**ı (coclass) denir. $n \ge 3$ ve $c = n - 1$ ise $P$'ye **maksimal sınıflı p-grubu** (p-group of maximal class) denir.
 :::
 
-Demek ki maksimal sınıflı bir grubun eş sınıfı 1'dir, $|P : P'| = p^2$'dir ve alt merkezî serisinin öbür bütün adımlarının indeksi $p$'dir. Bu, az serbestlik bırakır. $N$, indeksi $i \ge 2$ olmak üzere $p^i$ olan normal bir alt grupsa $P/N$'nin sınıfı en çok $i - 1$'dir, dolayısıyla $\gamma_i(P) \le N$ olur. İkisinin de indeksi $p^i$'dir, dolayısıyla $N = \gamma_i(P)$'dir. Maksimal sınıflı bir grupta, $p^{n-2}$'ye kadar her mertebeden yalnızca bir normal alt grup vardır. @fig:pgrp-class, 32 mertebesi için üç sınıfı karşılaştırır.
+Demek ki maksimal sınıflı bir grubun kosınıfı 1'dir, $|P : P'| = p^2$'dir ve alt merkezî serisinin öbür bütün adımlarının indeksi $p$'dir. Bu, az serbestlik bırakır. $N$, indeksi $i \ge 2$ olmak üzere $p^i$ olan normal bir alt grupsa $P/N$'nin sınıfı en çok $i - 1$'dir, dolayısıyla $\gamma_i(P) \le N$ olur. İkisinin de indeksi $p^i$'dir, dolayısıyla $N = \gamma_i(P)$'dir. Maksimal sınıflı bir grupta, $p^{n-2}$'ye kadar her mertebeden yalnızca bir normal alt grup vardır. @fig:pgrp-class, 32 mertebesi için üç sınıfı karşılaştırır.
 
 ::: figure fig:pgrp-class {fig=a15-pgrp-class width=0.95}
 Mertebesi 32 olan üç grubun alt merkezî serisi. Her düzey, mertebede 2 çarpanıdır. Maksimal sınıflı bir grup olan $D_{16}$'da ilk adım iki düzey, öbür her adım bir düzeydir, dolayısıyla sınıf 4'tür. $D_8 \times \mathbb{Z}/2$ grubunun sınıfı 3'tür. $M_{32}$ grubunun sınıfı 2'dir ve ilk adımı dört düzeydir.
@@ -67,16 +67,16 @@ Artık mertebesi 16 olan bütün grupları ayırmaya yetecek kadar değişmezimi
 
 $D_4 \circ \mathbb{Z}/4$'te $\mathbb{Z}/4$'ün mertebesi 2 olan alt grubu $Z(D_4)$'e yapıştırılır. $\mathbb{Z}/4 \rtimes \mathbb{Z}/4$'te bir üreteç $r \mapsto r^{-1}$ ile etki eder. $(\mathbb{Z}/2)^2 \rtimes \mathbb{Z}/4$'te bir üreteç iki taban vektörünün yerlerini değiştirir. Hiçbir iki satır aynı değildir, dolayısıyla 14 grup ikişer ikişer farklıdır. Bu bölümün Go paketi hepsini kurar ve tabloyu kontrol eder. Başka grup olmadığını göstermek sonlu bir hesaptır ve onu burada yapmıyoruz [@besche2002].
 
-## Eş sınıf
+## Kosınıf
 
-Maksimal sınıflı grupların eş sınıfı 1'dir. Ya sabit bir $r$ eş sınıfı için ne olur? $p = 2$ ve $r = 1$ için, mertebesi ne olursa olsun, her grubun indeksi 2 olan devirli bir alt grubu vardır. Leedham-Green ve Newman 1980'de, her sabit eş sınıf için grupların, sınırlı bir parça dışında, şimdi kesinleştireceğimiz bir anlamda değişmeli olduğunu öne sürdü [@leedhamgreennewman1980]. Bu sanı artık bir teoremdir; 1994'te Leedham-Green ve Shalev tarafından ispatlandı [@leedhamgreen1994; @shalev1994].
+Maksimal sınıflı grupların kosınıfı 1'dir. Ya sabit bir $r$ kosınıfı için ne olur? $p = 2$ ve $r = 1$ için, mertebesi ne olursa olsun, her grubun indeksi 2 olan devirli bir alt grubu vardır. Leedham-Green ve Newman 1980'de, her sabit kosınıf için grupların, sınırlı bir parça dışında, şimdi kesinleştireceğimiz bir anlamda değişmeli olduğunu öne sürdü [@leedhamgreennewman1980]. Bu sanı artık bir teoremdir; 1994'te Leedham-Green ve Shalev tarafından ispatlandı [@leedhamgreen1994; @shalev1994].
 
-Öyle bir $f(p, r)$ fonksiyonu vardır ki eş sınıfı $r$ olan her $P$ $p$-grubunun, sınıfı en çok 2 ve $|P : N| \le f(p, r)$ olan normal bir $N$ alt grubu vardır. $p = 2$ için $N$ alt grubu değişmeli seçilebilir.
+Öyle bir $f(p, r)$ fonksiyonu vardır ki kosınıfı $r$ olan her $P$ $p$-grubunun, sınıfı en çok 2 ve $|P : N| \le f(p, r)$ olan normal bir $N$ alt grubu vardır. $p = 2$ için $N$ alt grubu değişmeli seçilebilir.
 
-Bunu burada ispatlamıyoruz. Mertebesi büyük, eş sınıfı küçük olan bir $p$-grubunun, üstünde sınırlı bir parça bulunan, değişmeli bir gruba yakın olduğunu söyler. Demek ki iki sayı, $n$ ve $c$, $p$-gruplarının dünyasını böler. $n - c$'nin küçük olduğu yerde bir yapı teorisi vardır. $c$'nin küçük ve $n$'nin büyük olduğu yerde o kadar çok grup vardır ki yalnızca sayılabilirler.
+Bunu burada ispatlamıyoruz. Mertebesi büyük, kosınıfı küçük olan bir $p$-grubunun, üstünde sınırlı bir parça bulunan, değişmeli bir gruba yakın olduğunu söyler. Demek ki iki sayı, $n$ ve $c$, $p$-gruplarının dünyasını böler. $n - c$'nin küçük olduğu yerde bir yapı teorisi vardır. $c$'nin küçük ve $n$'nin büyük olduğu yerde o kadar çok grup vardır ki yalnızca sayılabilirler.
 
 ::: check chk:pgrp-maximal-class
-1. $\mathbb{Z}/p^n$'nin ve mertebesi $p^{1+2n}$ olan ekstra özel bir grubun eş sınıfı kaçtır?
+1. $\mathbb{Z}/p^n$'nin ve mertebesi $p^{1+2n}$ olan ekstra özel bir grubun kosınıfı kaçtır?
 2. Bir $P$ 2-grubunda $P/P' \cong \mathbb{Z}/2 \times \mathbb{Z}/2$'dir ve mertebesi 2 olan tam olarak beş eleman vardır. Hangi gruplar olanaklıdır?
 3. Mertebesi $2^n$ olan maksimal sınıflı bir 2-grubunun kaç normal alt grubu vardır?
 :::

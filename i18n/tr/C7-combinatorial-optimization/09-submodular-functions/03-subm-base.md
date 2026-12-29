@@ -11,7 +11,7 @@ Kısım 9.1'deki üç projenin yöneticileri bütün projeleri yapmaya karar ver
 Bir tanesini bulmanın bir yolu şudur. Yöneticiler birbiri ardına gelir ve her biri *ek* maliyeti öder. 1, 2, 3 sırasında 10, 0 ve 5 öderler. 3, 2, 1 sırasında üçüncü proje 9, ikincisi 6 öder, birincisi ise hiçbir şey ödemez. İki paylaşımın da adil olduğunu kontrol edin: her grup için toplam, en çok makinelerinin maliyeti kadardır. Ek maliyetler düşer ve göreceğimiz gibi bunun nedeni budur.
 
 ::: definition def:subm-base-polytope (Taban politopu ve polimatroid)
-$f$, sonlu $E$ kümesinin alt kümeleri üzerinde, $f(\emptyset) = 0$ olan alt modüler bir fonksiyon olsun. Şöyle koyun:
+$f$, sonlu $E$ kümesinin alt kümeleri üzerinde, $f(\emptyset) = 0$ olan altmodüler bir fonksiyon olsun. Şöyle koyun:
 $$ P(f) = \{x \in \mathbb{R}^E : x(S) \le f(S) \text{, her küme için: } S \subseteq E\}, \qquad B(f) = \{x \in P(f) : x(E) = f(E)\} . $$ {#eq:subm-base}
 $B(f)$ kümesine $f$'nin **taban politopu** (base polytope) denir. $f$ ayrıca monotonsa $\{x \in P(f) : x \ge 0\}$ kümesine $f$'nin **polimatroid**i (polymatroid) denir.
 :::
@@ -29,7 +29,7 @@ $$ x_{e_i} = f(E_i) - f(E_{i-1}) \qquad (i = 1, \dots, n) . $$ {#eq:subm-greedy}
 Demek ki her $i$ için $x(E_i) = f(E_i)$'dir: ilk $i$ eleman tam olarak kendi maliyetini öder.
 
 ::: theorem thm:subm-greedy (Edmonds: taban politopu için açgözlü algoritma) {lean="none: Mathlib has no base polytopes; checked by the Go tests"}
-$f$, $E$'nin alt kümeleri üzerinde, $f(\emptyset) = 0$ olan alt modüler bir fonksiyon ve $\lvert E \rvert = n \ge 1$ olsun. $w \in \mathbb{R}^E$ olsun ve elemanları $w_{e_1} \ge \dots \ge w_{e_n}$ olacak biçimde sıralayın. $x$, bu sıranın açgözlü vektörü olsun.
+$f$, $E$'nin alt kümeleri üzerinde, $f(\emptyset) = 0$ olan altmodüler bir fonksiyon ve $\lvert E \rvert = n \ge 1$ olsun. $w \in \mathbb{R}^E$ olsun ve elemanları $w_{e_1} \ge \dots \ge w_{e_n}$ olacak biçimde sıralayın. $x$, bu sıranın açgözlü vektörü olsun.
 
 1. $x$ vektörü $B(f)$'dedir ve $wx = \sum_e w_e x_e$'yi $B(f)$ üzerinde maksimize eder. Maksimum şudur:
 $$ \sum_{i=1}^{n-1} (w_{e_i} - w_{e_{i+1}}) f(E_i) + w_{e_n} f(E) . $$ {#eq:subm-greedy-value}
@@ -39,7 +39,7 @@ $w \ge 0$ ise $x$, $wx$'i $P(f)$ üzerinde de maksimize eder.
 :::
 
 ::: proof
-*$x$ vektörü $B(f)$'dedir.* $x(E) = f(E)$'dir. $x(S) \le f(S)$ olduğunu $\lvert S \rvert$ üzerinden tümevarımla gösteriyoruz. $S = \emptyset$ için iki yan da 0'dır. $S \neq \emptyset$ için $e_j$, $S$'nin sırada en son gelen elemanı olsun. O zaman $S \cup E_{j-1} = E_j$ ve $S \cap E_{j-1} = S - e_j$ olur. $S$ ve $E_{j-1}$ için alt modülerlik şunu verir:
+*$x$ vektörü $B(f)$'dedir.* $x(E) = f(E)$'dir. $x(S) \le f(S)$ olduğunu $\lvert S \rvert$ üzerinden tümevarımla gösteriyoruz. $S = \emptyset$ için iki yan da 0'dır. $S \neq \emptyset$ için $e_j$, $S$'nin sırada en son gelen elemanı olsun. O zaman $S \cup E_{j-1} = E_j$ ve $S \cap E_{j-1} = S - e_j$ olur. $S$ ve $E_{j-1}$ için altmodülerlik şunu verir:
 $$ x_{e_j} = f(E_j) - f(E_{j-1}) \le f(S) - f(S - e_j) . $$
 Tümevarımla $x(S - e_j) \le f(S - e_j)$'dir. İki eşitsizliğin toplamı $x(S) \le f(S)$'dir.
 
@@ -59,7 +59,7 @@ Gri bölge, iki eleman üzerindeki bir fonksiyon için $P(f)$'nin bir parçasıd
 :::
 
 ::: example ex:subm-hexagon (Bir altıgen)
-$E = \{1, 2, 3\}$ ve $g = 0, 3, 5, 6$ olmak üzere $f(S) = g(\lvert S \rvert)$ olsun. $g$'nin adımları 3, 2, 1'dir. Düşerler, dolayısıyla $f$ alt modülerdir. Bir sıranın birinci elemanı 3, ikincisi 2, sonuncusu 1 alır. Demek ki $B(f)$'nin köşeleri 3, 2, 1 sayılarının altı sırasıdır. Politop $x_1 + x_2 + x_3 = 6$ düzlemindedir. Eşitsizlikleri $x_e \le 3$ ve $x_e + x_{e'} \le 5$'tir; ikinci tür, üçüncü elemanın en az 1 olduğunu söyler. @fig:subm-hexagon altıgeni gösterir.
+$E = \{1, 2, 3\}$ ve $g = 0, 3, 5, 6$ olmak üzere $f(S) = g(\lvert S \rvert)$ olsun. $g$'nin adımları 3, 2, 1'dir. Düşerler, dolayısıyla $f$ altmodülerdir. Bir sıranın birinci elemanı 3, ikincisi 2, sonuncusu 1 alır. Demek ki $B(f)$'nin köşeleri 3, 2, 1 sayılarının altı sırasıdır. Politop $x_1 + x_2 + x_3 = 6$ düzlemindedir. Eşitsizlikleri $x_e \le 3$ ve $x_e + x_{e'} \le 5$'tir; ikinci tür, üçüncü elemanın en az 1 olduğunu söyler. @fig:subm-hexagon altıgeni gösterir.
 
 $5x_1 + x_2 + 4x_3$'ü maksimize edelim. Ağırlıklar 1, 3, 2 sırasında azalır. Demek ki $x = (3, 1, 2)$'dir ve maksimum $15 + 1 + 8 = 24$'tür. @eq:subm-greedy-value formülü aynı sayıyı verir: $(5 - 4) \cdot 3 + (4 - 1) \cdot 5 + 1 \cdot 6 = 24$.
 :::
@@ -83,6 +83,6 @@ Bir köşe $n$ soruya mal olur, çünkü $f(\emptyset) = 0$ bilinir. Demek ki $B
 ::: check chk:subm-base
 1. Makineler için gereken 15'in hangi paylaşımı 2, 1, 3 sırasına aittir?
 2. $5x_1 + x_2 + 4x_3$'ü altıgen üzerinde minimize edin.
-3. $f(\emptyset) = 0$ olan hangi alt modüler $f$ fonksiyonları için $B(f)$'nin yalnızca bir noktası vardır?
+3. $f(\emptyset) = 0$ olan hangi altmodüler $f$ fonksiyonları için $B(f)$'nin yalnızca bir noktası vardır?
 4. $f$, $f(\emptyset) = 0$ olan monoton bir fonksiyon olsun ve bazı ağırlıklar negatif olsun. Polimatroidin hangi vektörü $wx$'i maksimize eder? Açgözlü vektörü değiştirin.
 :::

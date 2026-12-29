@@ -32,9 +32,9 @@ $n$ bağımsız gözlem için $I$ yerine $nI$ koyun. Gerçek bir $\theta$ için 
 Tersine, sabit olmayan gerçek değerli bir $T$ bir aralığın her noktasında alt sınıra ulaşıyorsa, model $T$ istatistikli bir üstel ailedir (@exr:unbi-equality-family).
 :::
 
-## Bir rahatsızlık parametresinin bedeli
+## Bir rahatsız edici parametrenin bedeli
 
-Sık sık parametrenin yalnızca bir $\theta_1$ parçası ilgimizi çeker, ama geri kalan $\theta_2$ de bilinmez. O zaman $\theta_2$'ye **rahatsızlık parametresi** (nuisance parameter) denir.
+Sık sık parametrenin yalnızca bir $\theta_1$ parçası ilgimizi çeker, ama geri kalan $\theta_2$ de bilinmez. O zaman $\theta_2$'ye **rahatsız edici parametre** (nuisance parameter) denir.
 
 $\theta = (\theta_1, \theta_2)$, $\theta_1 \in \mathbb{R}^{l}$ ve $1 \le l < k$ olsun. Skoru aynı biçimde $s_1$ ve $s_2$ parçalarına ayırın ve $I_{ij} = E_\theta \, s_i s_j^{\mathsf T}$, $I(\theta)$'nın blokları olsun. $I(\theta)$ tersinir olsun. O zaman pozitif tanımlıdır, $I_{11}$ ve $I_{22}$ de öyledir. $s_1$'in $s_2$ ile açıklanmayan parçası *etkin skor*dur:
 $$ \tilde s_1 = s_1 - I_{12} I_{22}^{-1} s_2 . $$ {#eq:unbi-efficient-score}

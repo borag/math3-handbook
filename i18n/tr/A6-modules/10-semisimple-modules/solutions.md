@@ -54,7 +54,7 @@ reviewed_by: ""
 
 ::: solution exr:ssm-z12
 1. $\mathbb{Z}/12 \cong \mathbb{Z}/4 \oplus \mathbb{Z}/3$. $\mathbb{Z}/4$ grubunun tek bir minimal alt grubu vardır: $(2)$. $0$'dan farklı iki toplam terimi olsaydı ikisi de onu içerirdi, bu yüzden kesişimleri $0$ olmazdı.
-2. Yarı basit değildir, çünkü $\mathbb{Z}/4$ değildir. Kaide, @prop:ssm-socle-zn gereğince $(2)$'dir. $(6)$'nın bir tümleyeninin mertebesi $6$ olur ve mertebesi $6$ olan tek alt grup $(6)$'yı içeren $(2)$'dir.
+2. Yarı basit değildir, çünkü $\mathbb{Z}/4$ değildir. Sokul, @prop:ssm-socle-zn gereğince $(2)$'dir. $(6)$'nın bir tümleyeninin mertebesi $6$ olur ve mertebesi $6$ olan tek alt grup $(6)$'yı içeren $(2)$'dir.
 3. Bunlar, $\mathbb{Z}/12$'nin $(2)$ ve $(3)$ maksimal ideallerine göre bölüm modülleridir (@prop:ssm-simple-cyclic), yani $\mathbb{Z}/2$ ve $\mathbb{Z}/3$.
 :::
 
@@ -81,7 +81,7 @@ $\operatorname{soc}(\mathbb{Z}/36) = (6) = (18) \oplus (12)$, bileşenlerinin me
 ::: solution exr:ssm-q-c4
 1. $x^4 - 1 = (x - 1)(x + 1)(x^2 + 1)$ olduğundan $\mathbb{Q}[C_4] \cong \mathbb{Q} \times \mathbb{Q} \times \mathbb{Q}(i)$ olur ve boyutlar $1, 1, 2$'dir.
 2. $x^2 + 1$ polinomunun mod $3$ kökü yoktur, bu yüzden $\mathbb{F}_3[C_4] \cong \mathbb{F}_3^2 \times \mathbb{F}_9$. Mod $5$'te $x^4 - 1$ polinomunun $1, 2, 3, 4$ olmak üzere dört kökü vardır, bu yüzden $\mathbb{F}_5[C_4] \cong \mathbb{F}_5^4$.
-3. Karakteristik $2$'de $x^4 - 1 = (x + 1)^4$ olur. @prop:ssm-socle-zn gereğince kaide, $(x + 1)^3$ ile gerilen doğrudur.
+3. Karakteristik $2$'de $x^4 - 1 = (x + 1)^4$ olur. @prop:ssm-socle-zn gereğince sokul, $(x + 1)^3$ ile gerilen doğrudur.
 :::
 
 ::: solution exr:ssm-f2-dim3
@@ -115,11 +115,11 @@ $\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$ ve benzeri olduğundan $M 
 
 ::: solution exr:ssm-c2xc2
 1. $\mathbb{F}_3$ içinde $2$ tersinir elemandır. $s = \pm 1$ için $u_s = (1 + sa)/2$ elemanı $u_s^2 = u_s$, $u_1 + u_{-1} = 1$ ve $u_1 u_{-1} = 0$ koşullarını sağlar. Aynısı $v_t = (1 + tb)/2$ için de geçerlidir. Böylece $u_s v_t = (1 + sa)(1 + tb)/4$ biçimindeki dört çarpım, toplamı $1$ ve çarpımları $0$ olan idempotent elemanlardır. Her $u_s v_t$, üzerinde $a$'nın $s$, $b$'nin $t$ olarak etki ettiği bir doğru gerer. Dolayısıyla $\mathbb{F}_3[G] \cong \mathbb{F}_3^4$.
-2. $S$ basit bir alt modül olsun. $(1 + a)^2 = 0$ olduğundan $1 + a$'nın $S$ üzerindeki çekirdeği $0$'dan farklı bir alt modüldür, yani $S$'nin kendisidir. Aynısı $1 + b$ için de geçerlidir. Dolayısıyla $S$, $G$'nin sabit vektörleri içinde yer alır ve bunlar $1 + a + b + ab = (1 + a)(1 + b)$'nin doğrusunu oluşturur. Bu doğru kaidedir. Bu doğru $\mathbb{F}_2[G]$'nin tamamı değildir, bu yüzden $\mathbb{F}_2[G]$ yarı basit değildir.
+2. $S$ basit bir alt modül olsun. $(1 + a)^2 = 0$ olduğundan $1 + a$'nın $S$ üzerindeki çekirdeği $0$'dan farklı bir alt modüldür, yani $S$'nin kendisidir. Aynısı $1 + b$ için de geçerlidir. Dolayısıyla $S$, $G$'nin sabit vektörleri içinde yer alır ve bunlar $1 + a + b + ab = (1 + a)(1 + b)$'nin doğrusunu oluşturur. Bu doğru sokuldur. Bu doğru $\mathbb{F}_2[G]$'nin tamamı değildir, bu yüzden $\mathbb{F}_2[G]$ yarı basit değildir.
 :::
 
 ::: solution exr:ssm-socle-essential
-$N \neq 0$ alt modülü sonlu uzunluklu olduğundan, $N$'nin $0$'dan farklı en kısa uzunluklu bir alt modülü basittir. Bu alt modül $N \cap \operatorname{soc}(M)$ içinde yer alır. $f$ kaide üzerinde birebir ve $\ker f \neq 0$ ise $\ker f$, kaide ile $0$'dan farklı bir alt modülde kesişir ve bu bir çelişkidir. $\mathbb{Z}$-modülü $\mathbb{Z}$'nin kaidesi $0$'dır, çünkü her $n\mathbb{Z} \neq 0$ alt grubu $2n\mathbb{Z}$'yi içerir.
+$N \neq 0$ alt modülü sonlu uzunluklu olduğundan, $N$'nin $0$'dan farklı en kısa uzunluklu bir alt modülü basittir. Bu alt modül $N \cap \operatorname{soc}(M)$ içinde yer alır. $f$ sokul üzerinde birebir ve $\ker f \neq 0$ ise $\ker f$, sokul ile $0$'dan farklı bir alt modülde kesişir ve bu bir çelişkidir. $\mathbb{Z}$-modülü $\mathbb{Z}$'nin sokulu $0$'dır, çünkü her $n\mathbb{Z} \neq 0$ alt grubu $2n\mathbb{Z}$'yi içerir.
 :::
 
 ::: solution exr:ssm-tensor-split

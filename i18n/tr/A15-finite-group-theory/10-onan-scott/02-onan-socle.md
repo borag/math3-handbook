@@ -1,5 +1,5 @@
 ---
-title: Kaide belirler
+title: Sokul belirler
 source: content/A15-finite-group-theory/10-onan-scott/02-onan-socle.md
 source_hash: "c548a81c"
 translator: agent:tr-claude-opus-5-6-2026-12
@@ -44,19 +44,19 @@ Genel olarak $N_x$, $N$'nin maksimal bir alt grubu değildir. Düzenli bir $N$ i
 
 $N$'nin geçişli olduğu varsayımı gereklidir. Bu, ilkel bir grubun her $N \ne 1$ normal alt grubu için sağlanır (@thm:prim-normal-transitive). Bir grubun ilkel olduğunu ispatlamak istediğimizde ise önce onu kontrol etmeliyiz.
 
-## Kaidesinin otomorfizmaları içindeki grup
+## Sokulunun otomorfizmaları içindeki grup
 
 $G$ ilkel olsun ve $N = \operatorname{Soc}(G)$ değişmeli olmasın. @thm:prim-two-minimal gereğince iki durum vardır. Ya $N$ tek minimal normal alt gruptur ya da izomorf iki minimal normal alt grupla $N = M \times C$'dir. İki durumda da $N = T_1 \times \dots \times T_k$'dir ve bütün $T_i$'ler değişmeli olmayan bir $T$ basit grubuna izomorftur. Bölümün geri kalanında $T$ ve $k$'nin anlamı budur.
 
-::: proposition prop:onan-embedding (Kaide grubu denetler) {lean="none: not in Mathlib"}
-$G$, kaidesi değişmeli olmayan $N \cong T^k$ olan ilkel bir grup olsun. O zaman $C_G(N) = 1$'dir. Eşleme, $G$'yi $\operatorname{Aut}(N) \cong \operatorname{Aut}(T) \wr S_k$ grubuna gömer. Demek ki $|G| \le |\operatorname{Aut}(T)|^k \, k!$'dir.
+::: proposition prop:onan-embedding (Sokul grubu denetler) {lean="none: not in Mathlib"}
+$G$, sokulu değişmeli olmayan $N \cong T^k$ olan ilkel bir grup olsun. O zaman $C_G(N) = 1$'dir. Eşleme, $G$'yi $\operatorname{Aut}(N) \cong \operatorname{Aut}(T) \wr S_k$ grubuna gömer. Demek ki $|G| \le |\operatorname{Aut}(T)|^k \, k!$'dir.
 :::
 
 ::: proof
 $N$ tek minimal normal alt grupsa, $N$ değişmeli olmadığından, @thm:prim-two-minimal gereğince $C_G(N) = 1$'dir. $M$ ve $C$ olmak üzere iki tane varsa $C_G(M) = C$ ve $C_G(C) = M$'dir. Demek ki $C_G(N) = C \cap M = 1$'dir. $G \to \operatorname{Aut}(N)$'nin çekirdeği $C_G(N)$'dir. $\operatorname{Aut}(N)$'nin yapısı @thm:gfit-power teoremidir.
 :::
 
-Demek ki verilen bir kaide için, $X$ kümesi ne olursa olsun, yalnızca sonlu sayıda grup vardır. 25 hücre örneğinde $\operatorname{Aut}(T) = S_5$ ve $k = 2$'dir ve $G = S_5 \wr S_2$ olabilecek en büyük gruptur.
+Demek ki verilen bir sokul için, $X$ kümesi ne olursa olsun, yalnızca sonlu sayıda grup vardır. 25 hücre örneğinde $\operatorname{Aut}(T) = S_5$ ve $k = 2$'dir ve $G = S_5 \wr S_2$ olabilecek en büyük gruptur.
 
 ## Sabitleyenin üç biçimi
 
@@ -71,5 +71,5 @@ $p_i \colon N \to T_i$, $T_i$ çarpanına izdüşüm olsun ve $R_i = p_i(N_x)$ o
 ::: check chk:onan-socle
 1. $G = S_4$, 4 nokta üzerinde etki etsin ve $N = V_4$ olsun. $N$'nin hangi alt grupları $G_x$-değişmezdir?
 2. $n \ge 5$ nokta üzerinde $G = A_n$ ve $N = G$ olsun. @lem:onan-maximal-invariant lemmasının 2. maddesi bu durumda ne söyler?
-3. İlkel bir grubun kaidesi $A_5 \times A_5$'tir. Mertebesi için @prop:onan-embedding önermesinden bir üst sınır verin.
+3. İlkel bir grubun sokulu $A_5 \times A_5$'tir. Mertebesi için @prop:onan-embedding önermesinden bir üst sınır verin.
 :::

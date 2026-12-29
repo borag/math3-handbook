@@ -94,7 +94,7 @@ $$ \liminf_{n \to \infty} \, n E_{\theta_0} \big( u^{\mathsf T} (T_n - \psi(\the
 
 ## Düzenlilik olmadan
 
-Hodges kestiricisi yalnızca bir noktada süper etkindir. Sıradaki teorem bunun rastlantı olmadığını gösterir. Onu ispatsız ifade ediyoruz [@vandervaart1997, Kısım 27.3; @vandervaart1998, Kısım 8.6]; @exr:cvlm-almost-all onu tek bir parametre için ispatlar.
+Hodges kestiricisi yalnızca bir noktada süperetkindir. Sıradaki teorem bunun rastlantı olmadığını gösterir. Onu ispatsız ifade ediyoruz [@vandervaart1997, Kısım 27.3; @vandervaart1998, Kısım 8.6]; @exr:cvlm-almost-all onu tek bir parametre için ispatlar.
 
 ::: theorem thm:cvlm-almost-all (Hemen hemen bütün parametreler) {lean="none: not in Mathlib"}
 $\Theta \subseteq \mathbb{R}^k$ açık olsun, $p_\theta(x)$ yoğunlukları iki değişkene birlikte göre ölçülebilir olsun ve model her $\theta$'da, tersinir bir $I(\theta)$ ile, karesel ortalamada türevlenebilir olsun. $\psi$, $\Theta$ üzerinde türevlenebilir olsun. Her $\theta \in \Theta$ için $\theta$ altında $\sqrt n \, (T_n - \psi(\theta)) \Rightarrow L_\theta$ olsun. O zaman hemen her $\theta$ için $L_\theta = N(0, \Sigma_\theta) * M_\theta$ olan bir $M_\theta$ dağılımı vardır; burada $\Sigma_\theta$, @eq:cvlm-sigma matrisinin $\theta$'daki değeridir.

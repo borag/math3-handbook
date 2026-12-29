@@ -20,7 +20,7 @@ Bir $(a, b) \in S_5 \times S_5$ ikilisi $(i, j)$ hücresini $(a(i), b(j))$'ye g�
 
 İki gruptan hiçbiri gizli bir biçimde öbürünün bir parçası değildir. 12 000 mertebesi 28 800'ü bölmez, bu yüzden $G_2$, $G_1$'in bir alt grubuna izomorf değildir. Öbür yön olanaksızdır, çünkü $G_1$ daha büyüktür.
 
-## İki kaide
+## İki sokul
 
 Bölüm 1 bize minimal normal alt gruplara bakmamızı söyler. $G_2$'de ötelemeler, mertebesi 25 olan değişmeli bir $V$ normal alt grubu oluşturur. Bu düzenlidir ve @thm:prim-two-minimal gereğince tek minimal normal alt gruptur.
 
@@ -29,9 +29,9 @@ $G_1$'de $N = A_5 \times A_5$ grubu normaldir. İki çarpanı basittir ve $s$ bu
 | | $G_1$ | $G_2$ |
 | --- | --- | --- |
 | mertebe | 28 800 | 12 000 |
-| kaide | $A_5 \times A_5$, değişmeli değil | $(\mathbb{Z}/5)^2$, değişmeli |
-| kaidenin mertebesi | 3600 | 25 |
-| bir noktanın kaidedeki sabitleyeni | $A_4 \times A_4$ | $1$ |
+| sokul | $A_5 \times A_5$, değişmeli değil | $(\mathbb{Z}/5)^2$, değişmeli |
+| sokulun mertebesi | 3600 | 25 |
+| bir noktanın sokuldaki sabitleyeni | $A_4 \times A_4$ | $1$ |
 | rank | 3 | 2 |
 
 Rank, bir nokta sabitleyeninin yörüngelerinin sayısıdır. $(0, 0)$'ın $G_1$ içindeki sabitleyeninin yörüngeleri $\{(0, 0)\}$, 0. satırdaki ya da 0. sütundaki öbür 8 hücre ve geriye kalan 16 hücredir. $G_2$ içindeki sabitleyen, $0$'dan farklı her vektörü $0$'dan farklı her vektöre götürür.
@@ -40,18 +40,18 @@ Rank, bir nokta sabitleyeninin yörüngelerinin sayısıdır. $(0, 0)$'ın $G_1$
 
 Derecesi 25 olan 28 ilkel grup vardır [@coutts2011; @oeisa000019]. Burada ve bütün bölümde iki permütasyon grubunu, yalnızca noktaların adları farklıysa, bir kez sayarız. Bunu tam olarak söylemek için $G \le \operatorname{Sym}(X)$ ve $H \le \operatorname{Sym}(Y)$ olsun. $fGf^{-1} = H$ olan birebir örten bir $f \colon X \to Y$ dönüşümü varsa iki grup *permütasyon izomorftur*. $X = Y$ için bu, $G$ ile $H$'nin $\operatorname{Sym}(X)$'te eşlenik olduğu anlamına gelir.
 
-Bu bölümün programlarının `TestPlane` testi, $\mathrm{GL}_2(5)$'in alt gruplarını eşlenik olma farkıyla listeler. 22 indirgenemez alt grup bulur, dolayısıyla 22 ilkel grubun kaidesi $(\mathbb{Z}/5)^2$'dir. Dört ilkel grubun kaidesi, $G_1$'in etkisindeki $A_5 \times A_5$'tir, bkz. @exr:onan-socle-five. Öbür ikisi $A_{25}$ ve $S_{25}$'tir. Bu $22 + 4 + 2 = 28$ verir ve yayımlanmış sayıyla aynıdır.
+Bu bölümün programlarının `TestPlane` testi, $\mathrm{GL}_2(5)$'in alt gruplarını eşlenik olma farkıyla listeler. 22 indirgenemez alt grup bulur, dolayısıyla 22 ilkel grubun sokulu $(\mathbb{Z}/5)^2$'dir. Dört ilkel grubun sokulu, $G_1$'in etkisindeki $A_5 \times A_5$'tir, bkz. @exr:onan-socle-five. Öbür ikisi $A_{25}$ ve $S_{25}$'tir. Bu $22 + 4 + 2 = 28$ verir ve yayımlanmış sayıyla aynıdır.
 
 Demek ki 25 derecesi üç tür ilkel grup gösterir:
 
-1. $G_2$'deki gibi kaide değişmeli ve düzenlidir.
-2. $A_{25}$ ve $S_{25}$'teki gibi kaide, değişmeli olmayan bir basit gruptur.
-3. $G_1$'deki gibi kaide, değişmeli olmayan birkaç basit grubun çarpımıdır. Noktalar bir kare ya da daha yüksek boyutlu bir küp oluşturur ve kaide her koordinat üzerinde etki eder.
+1. $G_2$'deki gibi sokul değişmeli ve düzenlidir.
+2. $A_{25}$ ve $S_{25}$'teki gibi sokul, değişmeli olmayan bir basit gruptur.
+3. $G_1$'deki gibi sokul, değişmeli olmayan birkaç basit grubun çarpımıdır. Noktalar bir kare ya da daha yüksek boyutlu bir küp oluşturur ve sokul her koordinat üzerinde etki eder.
 
-Hepsi bu mu? Hayır. $A_5 \times A_5$ grubu, @ex:prim-two-minimal gereğince, $A_5$'in 60 elemanı üzerinde $(a, b)x = axb^{-1}$ ile ilkel olarak etki eder. Noktalar bir kare oluşturmaz, çünkü 60 bir tam kare değildir. Demek ki değişmeli olmayan birkaç çarpanı olan bir kaide farklı biçimlerde etki edebilir. Fark, bir noktanın kaidedeki $N_x$ sabitleyeninde olmalıdır. Bu, birinci örnekte $A_4 \times A_4$'tür, ikincisinde ise $A_5$'in, iki çarpan boyunca çapraz duran bir kopyasıdır. Sonraki kısımlarda $N_x$ için bütün olanakları buluyoruz.
+Hepsi bu mu? Hayır. $A_5 \times A_5$ grubu, @ex:prim-two-minimal gereğince, $A_5$'in 60 elemanı üzerinde $(a, b)x = axb^{-1}$ ile ilkel olarak etki eder. Noktalar bir kare oluşturmaz, çünkü 60 bir tam kare değildir. Demek ki değişmeli olmayan birkaç çarpanı olan bir sokul farklı biçimlerde etki edebilir. Fark, bir noktanın sokuldaki $N_x$ sabitleyeninde olmalıdır. Bu, birinci örnekte $A_4 \times A_4$'tür, ikincisinde ise $A_5$'in, iki çarpan boyunca çapraz duran bir kopyasıdır. Sonraki kısımlarda $N_x$ için bütün olanakları buluyoruz.
 
 ::: check chk:onan-opening
 1. Yansıma olmadan $S_5 \times S_5$ grubu 25 hücre üzerinde ilkel midir? Değilse bir blok verin.
-2. Derecesi 25 olan ilkel bir grubun mertebesi 1200'dür. Kaidesi $A_5 \times A_5$ olabilir mi?
-3. Hangi $n \le 30$ sayıları, kaidesi değişmeli olan ilkel bir grubun derecesidir?
+2. Derecesi 25 olan ilkel bir grubun mertebesi 1200'dür. Sokulu $A_5 \times A_5$ olabilir mi?
+3. Hangi $n \le 30$ sayıları, sokulu değişmeli olan ilkel bir grubun derecesidir?
 :::

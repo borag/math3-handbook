@@ -49,7 +49,7 @@ $n > 1$ karesiz olsun. Derecesi $n$ olan ilkel bir grubun ya hemen hemen basit t
 :::
 
 ::: exercise exr:onan-degree-two-p {level=2}
-$p$, tek sayı olan bir asal olsun. Derecesi $2p$ olan ilkel bir grubun çözülebilir olmadığını ve kaidesinin değişmeli olmayan bir basit grup olduğunu gösterin. Bu, $p = 2$ için doğru mudur?
+$p$, tek sayı olan bir asal olsun. Derecesi $2p$ olan ilkel bir grubun çözülebilir olmadığını ve sokulunun değişmeli olmayan bir basit grup olduğunu gösterin. Bu, $p = 2$ için doğru mudur?
 :::
 
 ::: exercise exr:onan-diagonal-stabilizer {level=2}
@@ -61,7 +61,7 @@ $W = W(T, k)$ ve $x = [1, \dots, 1]$ olsun. @prop:onan-normalizer gereğince $W_
 :::
 
 ::: exercise exr:onan-socle-five {level=3}
-Permütasyon izomorfizması farkıyla, kaidesi $A_5 \times A_5$ olan bütün ilkel grupları bulun. Her derece için kaç tane vardır?
+Permütasyon izomorfizması farkıyla, sokulu $A_5 \times A_5$ olan bütün ilkel grupları bulun. Her derece için kaç tane vardır?
 :::
 
 ::: exercise exr:onan-cyclic-regular {level=3}

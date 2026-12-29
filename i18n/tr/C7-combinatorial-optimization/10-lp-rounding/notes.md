@@ -12,11 +12,11 @@ Küme örtüsü için açgözlü algoritma üzerine ilk makaleler 1974 ve 1975't
 
 Raghavan ve Thompson bir ağdaki yollar için rastgele yuvarlamayı ortaya koydu [@raghavanthompson1987], Raghavan da paranın nasıl kaldırılacağını gösterdi [@raghavan1988]. İki paranın iyisiyle elde edilen $\frac34$ oranı Goemans ve Williamson'a aittir [@goemanswilliamson1994].
 
-Agrawal, Klein ve Ravi, Steiner ormanı için büyüyen hendekleri buldu [@agrawalkleinravi1995]. Goemans ve Williamson bundan genel bir yöntem çıkardı [@goemanswilliamson1995a]. Tesis yerleştirmenin iki evresi Jain ve Vazirani'ye aittir [@jainvazirani2001]. Makinelerdeki işler için köşeler Lenstra, Shmoys ve Tardos'a [@lenstrashmoystardos1990], yinelemeli yuvarlama Jain'e aittir [@jain2001].
+Agrawal, Klein ve Ravi, Steiner ormanı için büyüyen hendekleri buldu [@agrawalkleinravi1995]. Goemans ve Williamson bundan genel bir yöntem çıkardı [@goemanswilliamson1995a]. Tesis yeri seçiminin iki evresi Jain ve Vazirani'ye aittir [@jainvazirani2001]. Makinelerdeki işler için köşeler Lenstra, Shmoys ve Tardos'a [@lenstrashmoystardos1990], yinelemeli yuvarlama Jain'e aittir [@jain2001].
 
 ## Buradan nereye
 
-Bu ciltte Bölüm 11, doğrusal programın yerine vektörlü bir program koyar ve para yerine rastgele bir düzlemle yuvarlar. Bölüm 12, Kısım 10.6'nın kesimlerini sağ yanı 2 olarak gezgin satıcı problemi için kullanır. D14 cildinde sınırların teorisi vardır. OpenAI'nin Eylül 2026 tarihli iki metni bu konuya aittir ve ikisi de hakem incelemesinden geçmemiş iddialardır. Biri, P ve NP farklıysa köşe örtüsünün 2'nin altında hiçbir oranı olmadığını iddia eder [@openai2026az]. Öbürü, tesis yerleştirmeye yakın olan metrik $k$-ortanca problemi için kesin $1 + \frac2e$ eşiğini iddia eder [@openai2026median].
+Bu ciltte Bölüm 11, doğrusal programın yerine vektörlü bir program koyar ve para yerine rastgele bir düzlemle yuvarlar. Bölüm 12, Kısım 10.6'nın kesimlerini sağ yanı 2 olarak gezgin satıcı problemi için kullanır. D14 cildinde sınırların teorisi vardır. OpenAI'nin Eylül 2026 tarihli iki metni bu konuya aittir ve ikisi de hakem incelemesinden geçmemiş iddialardır. Biri, P ve NP farklıysa köşe örtüsünün 2'nin altında hiçbir oranı olmadığını iddia eder [@openai2026az]. Öbürü, tesis yeri seçimine yakın olan metrik $k$-ortanca problemi için kesin $1 + \frac2e$ eşiğini iddia eder [@openai2026median].
 
 ## Başka kitaplar
 

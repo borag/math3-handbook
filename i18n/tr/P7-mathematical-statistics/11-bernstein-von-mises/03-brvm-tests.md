@@ -13,7 +13,7 @@ Burada $\theta$, $\Theta$'yı dolaşır ve boş küme üzerinden bir supremum $0
 ::: lemma lem:brvm-tests (Zayıf testlerden güçlü testlere) {lean="none: needs differentiability in quadratic mean"}
 $\theta_0$ ayrılmış olsun.
 
-1. Her $\varepsilon > 0$ için $\{ r \ge \varepsilon \}$'a karşı hataları üstel küçük testler vardır.
+1. Her $\varepsilon > 0$ için $\{ r \ge \varepsilon \}$'a karşı hata olasılıkları üstel hızla küçülen testler vardır.
 2. Model ayrıca $\theta_0$ iç noktasında, bilgisi tersinir bir $I$ olmak üzere, karesel ortalamada türevlenebilir olsun. O zaman şu özelliği olan bir $c > 0$ sabiti vardır. Her $M_n \to \infty$ dizisi için, değerleri $\{0, 1\}$'de olan ve $E_0 \phi_n \to 0$ koşulunu sağlayan öyle $\phi_n$ testleri vardır ki bütün büyük $n$'ler için şu geçerlidir:
 $$ E_\theta (1 - \phi_n) \le \exp ( {-c} \, n \min ( r^2, 1 ) ) \quad \text{eğer } r \ge \frac{M_n}{\sqrt n} . $$ {#eq:brvm-tests}
 :::

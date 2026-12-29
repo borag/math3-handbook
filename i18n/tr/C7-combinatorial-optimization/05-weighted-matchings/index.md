@@ -27,7 +27,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - en büyük eşlemeyi bulan çiçek algoritmasının adımlarını saymak;
 - Edmonds algoritmasını küçük bir çizgede çalıştırmak: ağaçlar büyütmek, dual çözümü değiştirmek, çiçekleri büzmek ve açmak;
 - algoritmanın bir en ucuz mükemmel eşleme bulduğunu ya da böyle bir eşlemenin olmadığını gösterdiğini ispatlamak;
-- en ağır eşlemeler, ayrıt örtüleri, T-birleşimleri ve bir postacının yürüyüşü hakkındaki soruları mükemmel eşlemeler hakkındaki sorulara dönüştürmek.
+- en ağır eşlemeler, ayrıt örtüleri, T-bağları ve bir postacının yürüyüşü hakkındaki soruları mükemmel eşlemeler hakkındaki sorulara dönüştürmek.
 
 ## Ön koşullar
 

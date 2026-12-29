@@ -18,7 +18,7 @@ Sylvester sintematik totalleri 1844'te saydı [@sylvester1844]. $n \ne 6$ için 
 
 ## Buradan nereye
 
-Bölüm 10, basit bir grubun $T^k$ kuvvetlerini ilkel permütasyon gruplarının kaideleri olarak kullanır. Bölüm 11'in konusu olan sonlu basit grupların sınıflandırılmasında, bir involüsyonun merkezleyeninin $F^*$'ına bakılır. Orada bir bileşen, bilinen bir basit grubun ilk izidir.
+Bölüm 10, basit bir grubun $T^k$ kuvvetlerini ilkel permütasyon gruplarının sokulları olarak kullanır. Bölüm 11'in konusu olan sonlu basit grupların sınıflandırılmasında, bir involüsyonun merkezleyeninin $F^*$'ına bakılır. Orada bir bileşen, bilinen bir basit grubun ilk izidir.
 
 ## Başka kitaplar
 

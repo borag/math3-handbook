@@ -12,7 +12,7 @@ reviewed_by: ""
 - Yanlış bir modelde en çok olabilirlik en yakın dağılımı kestirir ve sandviçi veri verir (@prop:mzes-sandwich-consistent).
 - Hatası $1/\sqrt n$ mertebesinde olan bir başlangıçtan Newton yönteminin bir adımı, sıfırla aynı limit dağılımını verir (@thm:mzes-one-step).
 - Dışbükey bir ölçütün her $x$'te türevi olması gerekmez (@thm:mzes-convex-normal). Kantiller ve mutlak hatalar buna örnektir.
-- Tek bir yanlış değer ortalamayı bozabilir. Ortanca, MAD ve Huber'in kestirimi yanlış verilerin neredeyse yarısına dayanır (@prop:mzes-breakdown). Simetrik bulaşmalar üzerinden en büyük varyansı en küçük olan Huber kestiricisidir (@thm:mzes-huber-minimax).
+- Tek bir yanlış değer ortalamayı bozabilir. Ortanca, MAD ve Huber'in kestirimi yanlış verilerin neredeyse yarısına dayanır (@prop:mzes-breakdown). Simetrik kirlenmelar üzerinden en büyük varyansı en küçük olan Huber kestiricisidir (@thm:mzes-huber-minimax).
 - Yalnızca sonlu bir varyansla, ortalamaların ortancasının hatası, en az $1 - e^{-K/8}$ olasılıkla, en çok $2 \sigma \sqrt{K/n}$'dir (@thm:mzes-median-of-means).
 
 ## Semboller
@@ -23,5 +23,5 @@ reviewed_by: ""
 | $m_\theta$, $\psi_\theta$, $\rho$ | ölçüt, kestirim fonksiyonu, kayıp | @sec:mzes-definition |
 | $V$, $S$ | $-P \dot\psi_{\theta_0}$, $P \psi_{\theta_0} \psi_{\theta_0}^{\mathsf T}$ | @sec:mzes-normality |
 | $\operatorname{IF}(x)$ | etki fonksiyonu | @sec:mzes-robustness |
-| $\mathcal{P}_\varepsilon$ | bulaşma komşuluğu | @sec:mzes-huber |
+| $\mathcal{P}_\varepsilon$ | kirlenme komşuluğu | @sec:mzes-huber |
 | $K$ | blokların sayısı | @sec:mzes-heavy-tails |

@@ -1,5 +1,5 @@
 ---
-title: "Alt modüler fonksiyonlar"
+title: "Altmodüler fonksiyonlar"
 source: content/C7-combinatorial-optimization/09-submodular-functions/index.md
 source_hash: "598337a7"
 translator: agent:tr-claude-opus-5-6-2026-12
@@ -12,15 +12,15 @@ Bir atölye üç proje alabilir. Projeler 8, 5 ve 4 bin kron getirir. Ama atöly
 $s$'den çıkan yaylarda getirileri yazılı üç proje ve $t$'ye giren yaylarda maliyetleri yazılı üç makine. Bir projeden bir makineye giden yay “gerektirir” anlamına gelir. Dolu köşeler en iyi seçimdir: 1 ve 2 numaralı projeler ile A ve B makineleri. Kalın yaylar ona karşılık gelen kesimi oluşturur.
 :::
 
-Doğru değildi. 1 ve 2 numaralı projeler A makinesini paylaşır. Birlikte 13 getirir ve 10'a mal olurlar. Bir makineyi kullanan ikinci proje onu bedavaya alır. Bütün bölümün konusu olan özellik budur: *zaten ne kadar çok şey varsa, bir şey daha eklemenin ek maliyeti o kadar azdır*. Kümeler üzerinde bu özelliği olan bir fonksiyona alt modüler denir.
+Doğru değildi. 1 ve 2 numaralı projeler A makinesini paylaşır. Birlikte 13 getirir ve 10'a mal olurlar. Bir makineyi kullanan ikinci proje onu bedavaya alır. Bütün bölümün konusu olan özellik budur: *zaten ne kadar çok şey varsa, bir şey daha eklemenin ek maliyeti o kadar azdır*. Kümeler üzerinde bu özelliği olan bir fonksiyona altmodüler denir.
 
-Böyle fonksiyonlar bu ciltte her yerdedir. Bir kesimin kapasitesi bunlardan biridir, bir matroidin rankı da bir başkasıdır. Gerçek doğru üzerindeki fonksiyonlarda, eğimin yalnızca büyümesi fonksiyonu dışbükey yapar ve dışbükey fonksiyonların, en küçük değerleri üzerine bir teorisi vardır. Alt modüler fonksiyonların, kümeler üzerindeki fonksiyonlar arasında dışbükey fonksiyonların yerini tuttuğunu göreceğiz. Bir algoritma onları küçültebilir ve daha küçüğünün olmadığına dair kısa bir ispat verir. Onları büyütmek zordur, ama açgözlü bir seçim optimuma yaklaşır.
+Böyle fonksiyonlar bu ciltte her yerdedir. Bir kesimin kapasitesi bunlardan biridir, bir matroidin rankı da bir başkasıdır. Gerçek doğru üzerindeki fonksiyonlarda, eğimin yalnızca büyümesi fonksiyonu dışbükey yapar ve dışbükey fonksiyonların, en küçük değerleri üzerine bir teorisi vardır. Altmodüler fonksiyonların, kümeler üzerindeki fonksiyonlar arasında dışbükey fonksiyonların yerini tuttuğunu göreceğiz. Bir algoritma onları küçültebilir ve daha küçüğünün olmadığına dair kısa bir ispat verir. Onları büyütmek zordur, ama açgözlü bir seçim optimuma yaklaşır.
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- sonlu bir kümenin alt kümeleri üzerindeki bir fonksiyonun alt modüler olup olmadığına karar vermek;
+- sonlu bir kümenin alt kümeleri üzerindeki bir fonksiyonun altmodüler olup olmadığına karar vermek;
 - taban politopunun köşelerini açgözlü algoritmayla bulmak;
 - bir fonksiyonu bir küpün köşelerinden bütün küpe genişletmek ve bu genişlemenin ne zaman dışbükey olduğunu söylemek;
 - hiçbir kümenin daha küçük bir değeri olmadığını bir vektörle ispatlamak;

@@ -138,7 +138,7 @@ Demek ki “bu merkezleyeni olan bütün basit grupları bulun”, her $H$ için
 
 İkinci adımın birden çok cevabı olabilir. $H = \mathrm{GL}_2(3)$, mertebesi 48 olan bir grup olsun. $\mathrm{PSL}_3(3)$ grubunun, hepsi eşlenik olan ve merkezleyeni $H$'ye izomorf olan $5616/48 = 117$ involüsyonu vardır. $M_{11}$ grubunun aynı özellikte $7920/48 = 165$ involüsyonu vardır. Program iki grubu da `TestSameCentralizer` içinde test eder. Brauer 1954'te böyle bir sonuç duyurdu: $\mathrm{PSL}_3(q)$ gruplarının ve $M_{11}$'in, bir involüsyonun merkezleyeniyle bir karakterizasyonu [@solomon2001].
 
-Plan yalnızca, değişmeli olmayan bir basit grubun bir involüsyonu varsa işleyebilir. Başka bir deyişle grubun mertebesi çift sayı olmalıdır. Miller ve Burnside bunu 1900 dolaylarında bekliyordu [@solomon2001]. Bu, Feit ve Thompson'ın tek mertebe teoremidir ve Kısım 6.8 onu ispatsız ifade eder.
+Plan yalnızca, değişmeli olmayan bir basit grubun bir involüsyonu varsa işleyebilir. Başka bir deyişle grubun mertebesi çift sayı olmalıdır. Miller ve Burnside bunu 1900 dolaylarında bekliyordu [@solomon2001]. Bu, Feit ve Thompson'ın tek mertebeli gruplar teoremidir ve Kısım 6.8 onu ispatsız ifade eder.
 
 ::: check chk:cfsg-involutions
 1. $A_5$'in hangi $u$ ve $v$ elemanları, iki involüsyonun çarpımının mertebesinin 5 olabileceğini gösterir? Bir ikili verin.

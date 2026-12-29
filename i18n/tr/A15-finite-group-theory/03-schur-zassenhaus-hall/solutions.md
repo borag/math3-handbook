@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:schz-supersolvable
-1. $Z = \{1, -1\}$ olmak üzere $1 < Z < Q_8 < \mathrm{SL}_2(3)$ bir baş seridir. Mertebesi 3 olan bir eleman, $Q_8$'in mertebesi 4 olan üç alt grubunu bir devirle permüte eder, dolayısıyla $Z$ ile $Q_8$ arasında bir normal alt grup yoktur. $Q_8/Z$ çarpanının mertebesi 4'tür, dolayısıyla grup süperçözülebilir değildir.
+1. $Z = \{1, -1\}$ olmak üzere $1 < Z < Q_8 < \mathrm{SL}_2(3)$ bir ana seridir. Mertebesi 3 olan bir eleman, $Q_8$'in mertebesi 4 olan üç alt grubunu bir devirle permüte eder, dolayısıyla $Z$ ile $Q_8$ arasında bir normal alt grup yoktur. $Q_8/Z$ çarpanının mertebesi 4'tür, dolayısıyla grup süperçözülebilir değildir.
 2. Sylow $q$-alt grubu normaldir, çünkü sayısı $p < q$'yu böler ve $q$ modülünde 1'dir. $1 < \mathbb{Z}/q < G$ serisinin çarpanları devirlidir.
 3. @thm:schz-huppert gereğince her maksimal alt grubun indeksi asaldır. İspatının Adım 1'i gereğince $P$ Sylow $p$-alt grubu $G$'de normaldir. $N \le P$, $G$'nin bir minimal normal alt grubu olsun. @prop:schz-chief-prime gereğince mertebesi bir asaldır, dolayısıyla $p$'dir.
 :::
@@ -59,7 +59,7 @@ reviewed_by: ""
 ::: answer chk:schz-computing
 1. Bölüm grubu $\langle x \mid x^2 \rangle$'dir. $\mathbb{Z}/4$'te $g = 1$ alın. O zaman $g + g = 2$, 1 vektörüdür ve denklem $\mathbb{F}_2$'de $2v + 1 = 0$'dır; çözümü yoktur. $\mathbb{Z}/2 \times \mathbb{Z}/2$'de $g = (0, 1)$ alın. Denklem $2v = 0$'dır ve iki $v$ de çözümdür.
 2. $g_1^2 = 1$ olduğundan @eq:schz-linear-rules gereğince $(v_1g_1)^2 = v_1 + g_1 \cdot v_1$ olur. Bu, ancak ve ancak $g_1$, $v_1$'i sabit bırakıyorsa 0'dır. Demek ki $v_1$, 1 ya da $(1\ 2)(3\ 4)$'tür.
-3. Bir baş serinin mertebesi 3 olan bir, mertebesi 5 olan bir ve mertebesi 2 olan iki çarpanı vardır. Yalnızca mertebesi 3 olan çarpanda asal, $\pi$'de değildir. O adımda $K$'nin mertebesi 60'tan 20'ye iner.
+3. Bir ana serinin mertebesi 3 olan bir, mertebesi 5 olan bir ve mertebesi 2 olan iki çarpanı vardır. Yalnızca mertebesi 3 olan çarpanda asal, $\pi$'de değildir. O adımda $K$'nin mertebesi 60'tan 20'ye iner.
 :::
 
 ## Alıştırmalar
@@ -86,9 +86,9 @@ $r$ dönmeleri üretsin ve $s$ bir yansıma olsun. Bir tümleyenin mertebesi 2'd
 :::
 
 ::: solution exr:schz-chief-factors
-$S_4$'ün normal alt grupları $1$, $V_4$, $A_4$ ve $S_4$'tür. Bunlar bir zincir oluşturur, dolayısıyla çarpanları $V_4$, $\mathbb{Z}/3$ ve $\mathbb{Z}/2$ olan tek bir baş seri vardır. Bir bileşim serisinde indeksi 2 olan üye $A_4$'tür. $A_4$'te indeksi asal olan tek normal alt grup $V_4$'tür. Sonra $V_4$'ün mertebesi 2 olan üç alt grubundan biri gelir. Demek ki üç bileşim serisi vardır.
+$S_4$'ün normal alt grupları $1$, $V_4$, $A_4$ ve $S_4$'tür. Bunlar bir zincir oluşturur, dolayısıyla çarpanları $V_4$, $\mathbb{Z}/3$ ve $\mathbb{Z}/2$ olan tek bir ana seri vardır. Bir bileşim serisinde indeksi 2 olan üye $A_4$'tür. $A_4$'te indeksi asal olan tek normal alt grup $V_4$'tür. Sonra $V_4$'ün mertebesi 2 olan üç alt grubundan biri gelir. Demek ki üç bileşim serisi vardır.
 
-$r$, $D_6$'da mertebesi 6 olan bir dönme olsun. Bir yansıma içeren bir normal alt grup, onun üç yansımadan oluşan sınıfını, dolayısıyla $r^2$'yi içerir. Bu, $\langle r^2, s \rangle$, $\langle r^2, rs \rangle$ ve $D_6$'yı verir. Öbürleri $1$, $\langle r^3 \rangle$, $\langle r^2 \rangle$ ve $\langle r \rangle$'dir. Demek ki minimal normal alt gruplar, mertebesi 2 olan $\langle r^3 \rangle$ ve mertebesi 3 olan $\langle r^2 \rangle$'dir. $\langle r^3 \rangle$'ün üstünde yalnızca $\langle r \rangle$ vardır. $\langle r^2 \rangle$'nin üstünde mertebesi 6 olan üç normal alt grup vardır. Demek ki $D_6$'nın dört baş serisi vardır. Çarpanlarının mertebeleri birincisi için 2, 3, 2 ve öbür üçü için 3, 2, 2'dir.
+$r$, $D_6$'da mertebesi 6 olan bir dönme olsun. Bir yansıma içeren bir normal alt grup, onun üç yansımadan oluşan sınıfını, dolayısıyla $r^2$'yi içerir. Bu, $\langle r^2, s \rangle$, $\langle r^2, rs \rangle$ ve $D_6$'yı verir. Öbürleri $1$, $\langle r^3 \rangle$, $\langle r^2 \rangle$ ve $\langle r \rangle$'dir. Demek ki minimal normal alt gruplar, mertebesi 2 olan $\langle r^3 \rangle$ ve mertebesi 3 olan $\langle r^2 \rangle$'dir. $\langle r^3 \rangle$'ün üstünde yalnızca $\langle r \rangle$ vardır. $\langle r^2 \rangle$'nin üstünde mertebesi 6 olan üç normal alt grup vardır. Demek ki $D_6$'nın dört ana serisi vardır. Çarpanlarının mertebeleri birincisi için 2, 3, 2 ve öbür üçü için 3, 2, 2'dir.
 :::
 
 ::: solution exr:schz-normal-hall
@@ -114,7 +114,7 @@ $k$ üzerinde tümevarım kullanıyoruz. İspatın Adım 1'i gereğince $T_1$ Sy
 
 $G$ süperçözülebilir olsun. @thm:schz-huppert gereğince maksimal alt gruplarının indeksi asaldır. $|G|$ tek sayı ise bütün elemanların mertebesi tek sayıdır. Değilse $p_k = 2$'dir, $T_{k-1}$'in mertebesi tek sayıdır ve $G/T_{k-1}$ bir 2-grubudur. Mertebesi tek sayı olan bir elemanın bu bölüm grubundaki görüntüsü aşikârdır, dolayısıyla eleman $T_{k-1}$'dedir. Demek ki $T_{k-1}$, mertebesi tek sayı olan elemanların kümesidir.
 
-Son soru için $\mathbb{Z}/3$'ün bir $g$ üreteci $V = (\mathbb{Z}/5)^2$ üzerinde, $g^2 + g + 1 = 0$ ve $g^3 = 1$ eşitliklerini sağlayan $\begin{pmatrix} 0 & -1 \\ 1 & -1 \end{pmatrix}$ matrisiyle etki etsin. $X^2 + X + 1$ polinomunun $\mathbb{F}_5$'te kökü yoktur: 0, 1, 2, 3, 4'teki değerleri 1, 3, 2, 3, 1'dir. Demek ki değişmez bir doğru yoktur ve $V$, $V \rtimes \mathbb{Z}/3$'ün bir minimal normal alt grubudur. Grubun mertebesi 75'tir ve $1 < V < G$ serisi vardır. Ama mertebesi 25 olan bir baş çarpanı vardır, dolayısıyla süperçözülebilir değildir.
+Son soru için $\mathbb{Z}/3$'ün bir $g$ üreteci $V = (\mathbb{Z}/5)^2$ üzerinde, $g^2 + g + 1 = 0$ ve $g^3 = 1$ eşitliklerini sağlayan $\begin{pmatrix} 0 & -1 \\ 1 & -1 \end{pmatrix}$ matrisiyle etki etsin. $X^2 + X + 1$ polinomunun $\mathbb{F}_5$'te kökü yoktur: 0, 1, 2, 3, 4'teki değerleri 1, 3, 2, 3, 1'dir. Demek ki değişmez bir doğru yoktur ve $V$, $V \rtimes \mathbb{Z}/3$'ün bir minimal normal alt grubudur. Grubun mertebesi 75'tir ve $1 < V < G$ serisi vardır. Ama mertebesi 25 olan bir ana çarpanı vardır, dolayısıyla süperçözülebilir değildir.
 :::
 
 ::: solution exr:schz-transitive-automorphisms

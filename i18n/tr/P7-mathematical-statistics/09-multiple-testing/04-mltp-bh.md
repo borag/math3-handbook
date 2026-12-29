@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bu kısmın oranı, yanlış sonuçların ortalama payını ölçer ve yukarı adımlı bir yöntem onu denetler.
+Bu kısmın oranı, yanlış sonuçların ortalama payını ölçer ve artan aşamalı bir yöntem onu denetler.
 
 ## Yanlış sonuçların payı
 
@@ -26,7 +26,7 @@ Girdi: $p_1, \ldots, p_m$ p-değerleri ve bir $0 < q \le 1$ düzeyi. Çıktı: r
 3. En küçük $k$ p-değerinin hipotezlerini reddedin.
 :::
 
-$c_k = \frac{q k}{m}$ ile, yani Simes testindeki sayılarla yukarı adımlı yönteme **Benjamini-Hochberg yöntemi** (Benjamini-Hochberg procedure) denir. @eq:mltp-cut gereğince $p_i \le \frac{q R}{m}$ olan hipotezleri reddeder.
+$c_k = \frac{q k}{m}$ ile, yani Simes testindeki sayılarla artan aşamalı yönteme **Benjamini-Hochberg yöntemi** (Benjamini-Hochberg procedure) denir. @eq:mltp-cut gereğince $p_i \le \frac{q R}{m}$ olan hipotezleri reddeder.
 
 On beş p-değeri ve $q = 0.05$ için dördüncü kritik sayı $0.0133$'tür ve $0.0095$ onun altındadır (@fig:mltp-fifteen). Sonraki bütün p-değerleri kendi kritik sayılarının üstündedir, örneğin $0.0201 > 0.0167$'dir. Demek ki kural dört sonuç bırakır.
 
@@ -67,7 +67,7 @@ $M_n = \frac{V(u_n)}{u_n}$ olsun. $\mathcal{F}_n$ verildiğinde, en çok $u_n$ o
 $$ E[V(u_{n+1}) \mid \mathcal{F}_n] = \frac{u_{n+1}}{u_n} \, V(u_n) , \qquad E[M_{n+1} \mid \mathcal{F}_n] = M_n . $$
 Demek ki $(M_n)$ bir martingaldir. $\tau$, $R(u_n) \ge m + 1 - n$ olan ilk $n \ge 1$ olsun; böyle bir $n$ yoksa $\tau = m$ olsun. Bu, $\tau \le m$ olan bir durma zamanıdır.
 
-$R \ge 1$ ise, yukarı adımlı yöntemin tanımı gereğince $\tau = m + 1 - R$ ve $u_\tau = \frac{q R}{m}$'dir. Demek ki $V = V(u_\tau)$'dur ve şu sağlanır:
+$R \ge 1$ ise, artan aşamalı yöntemin tanımı gereğince $\tau = m + 1 - R$ ve $u_\tau = \frac{q R}{m}$'dir. Demek ki $V = V(u_\tau)$'dur ve şu sağlanır:
 $$ \frac{V}{\max(R, 1)} = \frac{q}{m} \cdot \frac{V(u_\tau)}{u_\tau} = \frac{q}{m} \, M_\tau . $$
 $R = 0$ ise $u_m = \frac{q}{m}$'yi aşmayan p-değeri yoktur ve iki taraf da $0$'dır. @thm:mart-optional-stopping teoreminin 1. maddesi gereğince $E M_\tau = E M_0 = m_0$'dır.
 :::

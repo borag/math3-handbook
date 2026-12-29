@@ -47,7 +47,7 @@ $G$ hemen hemen basitse (f) geçerlidir.
 
 $G$ köşegen tipliyse $G \le M = W(T, k)$'dir. Bu grubun, $k \ge 2$ ile $T^k$ normal alt grubu vardır. Bu, ne $A_n$ ne $S_n$'dir: basit değildir ve kendi komütatör alt grubuna eşittir, $S_n$ ise eşit değildir. Demek ki $G = A \cap M$'dir ve bu (d)'dir.
 
-$G$ çarpım tipliyse $m = |Y|$ olmak üzere $G \le H \wr S_l \le M = \operatorname{Sym}(Y) \wr S_l$'dir. $H$'nin kaidesi çözülebilir değildir, bu yüzden $m \ge 5$'tir (@thm:solv-sn). $\operatorname{Alt}(Y)^l$ grubu $M$'de normaldir ve ölçüt önceki gibi uygulanır. Bu (e)'dir.
+$G$ çarpım tipliyse $m = |Y|$ olmak üzere $G \le H \wr S_l \le M = \operatorname{Sym}(Y) \wr S_l$'dir. $H$'nin sokulu çözülebilir değildir, bu yüzden $m \ge 5$'tir (@thm:solv-sn). $\operatorname{Alt}(Y)^l$ grubu $M$'de normaldir ve ölçüt önceki gibi uygulanır. Bu (e)'dir.
 
 $G$ burulmuş çelenk tipliyse $N = \operatorname{Soc}(G) \cong T^k$ düzenlidir. $X$'i, $N$ sol ötelemelerle etki edecek biçimde $N$ ile özdeşleştiririz. $M$, $N$'nin $\operatorname{Sym}(X)$ içindeki normalleyeni olsun. O zaman $G \le M$'dir ve $R = N$ ile ölçüt $G = A \cap M$ verir. @thm:prim-holomorph gereğince $M$, sağ ötelemelerin $C$ grubunu içerir. Bu, $N$'ye izomorftur ve $N$'yi merkezler. $C$, değişmeli olmayan bir basit grubun bir kuvveti olduğundan kendi komütatör alt grubuna eşittir, bu yüzden $C \le A_n \le A$'dır. Dolayısıyla $C \le G$'dir. Bu, @prop:onan-embedding önermesindeki $C_G(N) = 1$ ile çelişir. Demek ki bu tip ortaya çıkmaz.
 :::
@@ -77,12 +77,12 @@ Harfler İngilizce adların kısaltmasıdır. Yukarıdan aşağıya bunlar deği
 
 $1$'den farklı her normal alt grubu geçişli olan geçişli bir gruba **kuazi ilkel grup** (quasiprimitive group) denir. @thm:prim-normal-transitive gereğince her ilkel grup kuazi ilkeldir. Karşıtı yanlıştır: @pit:prim-quasiprimitive, bir yirmiyüzlünün 12 köşesi üzerinde $A_5$'i gösterir. Aynı biçimde, basit bir grubun her geçişli etkisi kuazi ilkeldir.
 
-Bu daha zayıf koşul neden? $G$, bir çizgenin köşeleri üzerinde geçişli olarak etki etsin. Bir normal alt grubun yörüngeleri, üzerinde $G$'nin yine etki ettiği daha küçük bir çizge oluşturur. $G$ kuazi ilkelse $1$'den başka hiçbir normal alt grup, birden çok köşesi olan daha küçük bir çizge vermez. Praeger bu gruplar için O'Nan-Scott türünden bir teorem ispatladı [@praeger1993]. Onu [@fawcett2021] içindeki biçimiyle ifade ediyoruz ve burada ispatlamıyoruz. Sonlu bir kuazi ilkel grubun en çok iki minimal normal alt grubu vardır, bu yüzden kaidesi yine $T^k$'dir. Tipler, daha zayıf koşullarla, aynıdır:
+Bu daha zayıf koşul neden? $G$, bir çizgenin köşeleri üzerinde geçişli olarak etki etsin. Bir normal alt grubun yörüngeleri, üzerinde $G$'nin yine etki ettiği daha küçük bir çizge oluşturur. $G$ kuazi ilkelse $1$'den başka hiçbir normal alt grup, birden çok köşesi olan daha küçük bir çizge vermez. Praeger bu gruplar için O'Nan-Scott türünden bir teorem ispatladı [@praeger1993]. Onu [@fawcett2021] içindeki biçimiyle ifade ediyoruz ve burada ispatlamıyoruz. Sonlu bir kuazi ilkel grubun en çok iki minimal normal alt grubu vardır, bu yüzden sokulu yine $T^k$'dir. Tipler, daha zayıf koşullarla, aynıdır:
 
 - hemen hemen basit tipte $T$ düzenli olabilir;
 - köşegen tipte üst grup $k$ çarpan üzerinde yalnızca geçişlidir ya da $k = 2$'dir ve üst grup $1$'dir;
 - çarpım tipinde $H$ yalnızca kuazi ilkeldir ve hemen hemen basit $H$ için etki, çarpım etkisi olmak zorunda değildir;
-- burulmuş çelenk tipinde kaide düzenlidir ve $G_x$, $k \ge 2$ çarpan üzerinde yalnızca geçişlidir.
+- burulmuş çelenk tipinde sokul düzenlidir ve $G_x$, $k \ge 2$ çarpan üzerinde yalnızca geçişlidir.
 
 ## Tipi bir programla bulmak
 
@@ -125,9 +125,9 @@ func Find(g *fitting.Group) (t Type, k int) {
 }
 ```
 
-$N$'nin basit çarpanları, Bölüm 7'deki anlamda $G$'nin bileşenleridir. Bunun nedeni $C_G(N) = 1$ olması, dolayısıyla $G$'nin $1$'den başka çözülebilir normal alt grubunun olmamasıdır. Testler programı @ex:onan-small içindeki bütün gruplar, @ex:onan-a5-sixty içindeki beş grup ve kaidesi $A_5 \times A_5$, derecesi 25 ve 36 olan gruplar üzerinde çalıştırır.
+$N$'nin basit çarpanları, Bölüm 7'deki anlamda $G$'nin bileşenleridir. Bunun nedeni $C_G(N) = 1$ olması, dolayısıyla $G$'nin $1$'den başka çözülebilir normal alt grubunun olmamasıdır. Testler programı @ex:onan-small içindeki bütün gruplar, @ex:onan-a5-sixty içindeki beş grup ve sokulu $A_5 \times A_5$, derecesi 25 ve 36 olan gruplar üzerinde çalıştırır.
 
-Büyük dereceler için kimse elemanları listelemez. İyi programlar önce, @thm:prim-minimal-block teoremindeki yöntemlerle ve rastgele elemanlarla, kaidenin üreteçlerini bulur. Tip sonra, yukarıdaki gibi, alt grupların mertebelerinden çıkar.
+Büyük dereceler için kimse elemanları listelemez. İyi programlar önce, @thm:prim-minimal-block teoremindeki yöntemlerle ve rastgele elemanlarla, sokulun üreteçlerini bulur. Tip sonra, yukarıdaki gibi, alt grupların mertebelerinden çıkar.
 
 ::: check chk:onan-uses
 1. $n = 7$ ve $A = S_7$ için (a)'dan (f)'ye kadar olan grupların hangileri vardır? (f)'yi dışarıda bırakın.

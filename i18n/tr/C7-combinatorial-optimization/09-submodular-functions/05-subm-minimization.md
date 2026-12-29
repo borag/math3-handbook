@@ -10,12 +10,12 @@ Atölyede $\{1, 2\}$ kümesinin değeri $-3$'tür. Atölye sahibi, daha iyi bir 
 $$ x = (-2, -1, 1) = \tfrac13 (2, -5, 1) + \tfrac23 (-4, 1, 1) . $$
 Bu, $B(f)$'nin iki köşesinin bir ortalamasıdır, dolayısıyla $x \in B(f)$'dir. Her $S$ kümesi için $f(S) \ge x(S)$'dir. $x(S)$ de en az bütün negatif elemanların toplamı, yani $-2 - 1 = -3$ kadardır. Bu, hiçbir değerin $-3$'ün altında olmadığını ispatlar. Ortak, her biri için üç soruyla iki açgözlü vektörü, bir ortalamayı ve bir toplamı kontrol eder.
 
-Bir $x \in \mathbb{R}^E$ vektörü ve bir $S$ kümesi için $x^-(S) = \sum_{e \in S} \min(x_e, 0)$, $S$'deki negatif elemanların toplamı olsun. $f$, $f(\emptyset) = 0$ olan alt modüler bir fonksiyon olsun. Her $x \in B(f)$ ve her $S \subseteq E$ için
+Bir $x \in \mathbb{R}^E$ vektörü ve bir $S$ kümesi için $x^-(S) = \sum_{e \in S} \min(x_e, 0)$, $S$'deki negatif elemanların toplamı olsun. $f$, $f(\emptyset) = 0$ olan altmodüler bir fonksiyon olsun. Her $x \in B(f)$ ve her $S \subseteq E$ için
 $$ x^-(E) \le x^-(S) \le x(S) \le f(S) . $$ {#eq:subm-easy-half}
-Demek ki taban politopunun her noktası $f$'nin bütün değerleri için bir alt sınır verir. Değeri en küçük olan bir küme bulma görevine **alt modüler fonksiyon en küçüklemesi** (submodular function minimization) denir. Sonraki teorem, en iyi alt sınırın kesin olduğunu söyler.
+Demek ki taban politopunun her noktası $f$'nin bütün değerleri için bir alt sınır verir. Değeri en küçük olan bir küme bulma görevine **altmodüler fonksiyon en küçüklemesi** (submodular function minimization) denir. Sonraki teorem, en iyi alt sınırın kesin olduğunu söyler.
 
 ::: theorem thm:subm-min-max (En küçük değer ve taban politopu) {lean="none: Mathlib has no base polytopes; checked by the Go tests"}
-$f$, sonlu bir $E$ kümesinin alt kümeleri üzerinde, $f(\emptyset) = 0$ olan alt modüler bir fonksiyon olsun. O zaman
+$f$, sonlu bir $E$ kümesinin alt kümeleri üzerinde, $f(\emptyset) = 0$ olan altmodüler bir fonksiyon olsun. O zaman
 $$ \min \{f(S) : S \subseteq E\} = \max \{x^-(E) : x \in B(f)\} . $$ {#eq:subm-min-max}
 $f$'nin bütün değerleri tam sayıysa maksimuma bir $x$ tam sayı noktasında ulaşılır.
 :::
@@ -23,7 +23,7 @@ $f$'nin bütün değerleri tam sayıysa maksimuma bir $x$ tam sayı noktasında 
 İspat, $x$'in hiç yer bırakmadığı kümelere bakar. $x \in P(f)$ için $x(S) = f(S)$ ise $S$'ye *sıkı* deriz.
 
 ::: lemma lem:subm-tight (Sıkı kümeler) {lean="none: serves the proofs of this chapter"}
-$f$, $f(\emptyset) = 0$ olan alt modüler bir fonksiyon ve $x \in B(f)$ olsun.
+$f$, $f(\emptyset) = 0$ olan altmodüler bir fonksiyon ve $x \in B(f)$ olsun.
 
 1. $S$ ve $T$ sıkıysa $S \cup T$ ve $S \cap T$ de sıkıdır.
 2. $A \subseteq E$ olsun. Her $e \in A$ ve her $a \in E \setminus A$ için $e$'yi içeren ve $a$'yı içermeyen bir sıkı küme varsa $A$ sıkıdır.
@@ -49,7 +49,7 @@ $x_e < 0$ olan $e$'yi sabitleyin. $x_a > 0$ olan bütün $a$'lar için bu sıkı
 ::: example ex:subm-certificate (Bir sertifikayı okumak)
 Kısım 9.4'teki yolu alın ve elemanları $1, -3, 1$ olan modüler fonksiyonu ekleyin. $\emptyset$, 1, 2, 3 için değerler $0, 2, -1, 2$'dir; 12, 13, 23, 123 için ise $-1, 4, -1, -1$'dir. $x = (0, -1, 0)$ vektörünün toplamı $-1 = f(E)$'dir ve sekiz kümenin hepsi için $x(S) \le f(S)$ olduğunu kontrol edebilirsiniz. Demek ki $x \in B(f)$'dir ve $x^-(E) = -1$ en küçük değerdir.
 
-@eq:subm-easy-half içinde nerede eşitlik vardır? Bir $S$ kümesinin değeri ancak ve ancak $S$, $x$'in bütün negatif elemanlarını içeriyor, hiçbir pozitif elemanını içermiyor ve sıkı ise en küçüktür. Burada bunlar $\{2\}$, $\{1, 2\}$, $\{2, 3\}$ ve $\{1, 2, 3\}$ dört kümesidir. Birleşim ve kesişim altında kapalıdırlar; her alt modüler fonksiyonun en küçük kümeleri de öyledir (@exr:subm-minimizers).
+@eq:subm-easy-half içinde nerede eşitlik vardır? Bir $S$ kümesinin değeri ancak ve ancak $S$, $x$'in bütün negatif elemanlarını içeriyor, hiçbir pozitif elemanını içermiyor ve sıkı ise en küçüktür. Burada bunlar $\{2\}$, $\{1, 2\}$, $\{2, 3\}$ ve $\{1, 2, 3\}$ dört kümesidir. Birleşim ve kesişim altında kapalıdırlar; her altmodüler fonksiyonun en küçük kümeleri de öyledir (@exr:subm-minimizers).
 :::
 
 Bir sertifika ne kadar uzundur? $B(f)$'nin bir noktası köşelerin bir ortalamasıdır. Politop bir hiperdüzlemdedir, dolayısıyla Carathéodory teoremi (@thm:cvxs-caratheodory) gereğince $n$ köşe yeter. Demek ki çarpanlarıyla birlikte $n$ sıra alt sınırı ispatlar ve $n^2$ soru onları kontrol eder.
@@ -59,11 +59,11 @@ Bir sertifika ne kadar uzundur? $B(f)$'nin bir noktası köşelerin bir ortalama
 Bir sertifika bir şeydir, kümeyi bulmanın hızlı bir yolu başka bir şeydir. İlk polinom zamanlı algoritma elipsoit yönteminden geldi [@grotschellovaszschrijver1981]. Onu, Kısım 2.8'in ispatsız ifade ettiği @thm:pldy-gls teoreminden türetiyoruz.
 
 ::: proposition prop:subm-polynomial (Polinom zamanda bir en küçük küme) {lean="none: rests on a theorem that is stated with its source"}
-$f$, $E$'nin alt kümeleri üzerinde, değerleri tam sayı olan ve $f(\emptyset) = 0$ olan alt modüler bir fonksiyon olsun. $F \ge 1$, bütün $S$'ler için $\lvert f(S) \rvert \le F$ olan bilinen bir tam sayı olsun. Bir soru bir adım sayılırsa, değeri en küçük olan bir küme, $\lvert E \rvert$'ye ve $F$'nin basamak sayısına göre polinom olan bir zamanda bulunabilir.
+$f$, $E$'nin alt kümeleri üzerinde, değerleri tam sayı olan ve $f(\emptyset) = 0$ olan altmodüler bir fonksiyon olsun. $F \ge 1$, bütün $S$'ler için $\lvert f(S) \rvert \le F$ olan bilinen bir tam sayı olsun. Bir soru bir adım sayılırsa, değeri en küçük olan bir küme, $\lvert E \rvert$'ye ve $F$'nin basamak sayısına göre polinom olan bir zamanda bulunabilir.
 :::
 
 ::: proof
-*Bir çokyüzlü ailesi.* $0 \le q \le F$ olan bir $q$ tam sayısı için $f_q(\emptyset) = 0$ ve $S \neq \emptyset$ için $f_q(S) = f(S) + q$ olsun. Bu fonksiyon alt modülerdir. $S$ ve $T$ boş değilse @eq:subm-submodular eşitsizliğinin sağ yanı $2q$, sol yanı en çok $2q$ büyür. İkisinden biri boşsa eşitlik vardır. $P(f_q)$'nun eşitsizliklerinin katsayıları 0 ve 1'dir, sağ yanları ise mutlak değeri en çok $2F$ olan tam sayılardır.
+*Bir çokyüzlü ailesi.* $0 \le q \le F$ olan bir $q$ tam sayısı için $f_q(\emptyset) = 0$ ve $S \neq \emptyset$ için $f_q(S) = f(S) + q$ olsun. Bu fonksiyon altmodülerdir. $S$ ve $T$ boş değilse @eq:subm-submodular eşitsizliğinin sağ yanı $2q$, sol yanı en çok $2q$ büyür. İkisinden biri boşsa eşitlik vardır. $P(f_q)$'nun eşitsizliklerinin katsayıları 0 ve 1'dir, sağ yanları ise mutlak değeri en çok $2F$ olan tam sayılardır.
 
 *Optimizasyon.* $c$ rasyonel bir satır olsun. Bir $e$ için $c_e < 0$ ise $cx$'in $P(f_q)$ üzerinde maksimumu yoktur, çünkü $x_e$ sınırsızca düşebilir. Aksi hâlde açgözlü vektör @thm:subm-greedy gereğince optimaldir. Demek ki @thm:pldy-gls teoreminin 2. maddesi bu çokyüzlü sınıfı için geçerlidir. Teorem gereğince 1. madde de geçerlidir: rasyonel bir $y$ noktasının $P(f_q)$'da olup olmadığını polinom zamanda test edebiliriz.
 

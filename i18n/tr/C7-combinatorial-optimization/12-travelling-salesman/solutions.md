@@ -141,7 +141,7 @@ Demek ki $x_e \le 1$'dir.
 :::
 
 ::: solution exr:trsp-half-matching
-*Madde 1.* Bu, $S$'nin nereden geldiğini hiç kullanmayan, @thm:trsp-milestone teoreminin ispatındaki 2 numaralı adımdır. $S = \emptyset$ için gösterilecek bir şey yoktur. $x$, gevşetmenin bir en iyi çözümü olsun. $\lvert U \cap S \rvert$ tek sayıysa, $\lvert S \rvert$ çift sayı olduğundan $\emptyset \neq U \subsetneq V$'dir. Demek ki $\frac12 x(\delta(U)) \ge 1$'dir. @thm:mpol-t-join gereğince $c(J) \le \frac12 cx$ olan bir $J$ $S$-birleşimi vardır. $J$, $S$'nin köşelerini çiftler hâlinde birleştiren, ortak ayrıtı olmayan $\lvert S \rvert / 2$ yol içerir (@lem:wmat-join-paths). Üçgen eşitsizliği gereğince uç çiftleri, $S$ üzerinde maliyeti en çok $c(J)$ olan bir mükemmel eşleme oluşturur.
+*Madde 1.* Bu, $S$'nin nereden geldiğini hiç kullanmayan, @thm:trsp-milestone teoreminin ispatındaki 2 numaralı adımdır. $S = \emptyset$ için gösterilecek bir şey yoktur. $x$, gevşetmenin bir en iyi çözümü olsun. $\lvert U \cap S \rvert$ tek sayıysa, $\lvert S \rvert$ çift sayı olduğundan $\emptyset \neq U \subsetneq V$'dir. Demek ki $\frac12 x(\delta(U)) \ge 1$'dir. @thm:mpol-t-join gereğince $c(J) \le \frac12 cx$ olan bir $J$ $S$-bağı vardır. $J$, $S$'nin köşelerini çiftler hâlinde birleştiren, ortak ayrıtı olmayan $\lvert S \rvert / 2$ yol içerir (@lem:wmat-join-paths). Üçgen eşitsizliği gereğince uç çiftleri, $S$ üzerinde maliyeti en çok $c(J)$ olan bir mükemmel eşleme oluşturur.
 
 *Madde 2.* Bütün maliyetler 1 ve $S = V$ olsun. O zaman $c(M) = \frac n2$ ve $\operatorname{opt} = n$'dir.
 
@@ -193,7 +193,7 @@ $T_i$ birinci türden bir diş olsun. O zaman $C$'nin $T_i$ içindeki ayrıtlar�
 $$ a + 2a + 4 (s - a) = 4s - a \ge 3s . $$
 Sol yan çift sayıların bir toplamıdır, dolayısıyla çift sayıdır. Ama $3s$ tek sayıdır. Demek ki sol yan en az $3s + 1$'dir.
 
-*Madde 2.* $H = \{a_1, a_2, a_3\}$ bir üçgen olsun. $i = 1, 2, 3$ için $T_i$, $a_i$'yi ve $P_i$ yolundaki sonraki köşeyi içersin. $k = 1$ için bu sonraki köşe $b_i$'dir. Dişler ayrıktır ve her birinin $H$ içinde bir, dışında bir köşesi vardır. $x(\delta(H)) = 3$'tür, çünkü üç yolun ilk ayrıtlarının değeri 1'dir. Her dişin içinde değeri 1 olan bir ayrıt vardır, dolayısıyla $x(\delta(T_i)) = 2 + 2 - 2 = 2$'dir. Toplam $3 + 6 = 9$'dur, eşitsizlik ise $3 \cdot 3 + 1 = 10$ ister. Demek ki eşitsizlik $x$'i kesip atar. Bütün tarak eşitsizlikleriyle birlikte gevşetme, alt tur gevşetmesinden güçlüdür.
+*Madde 2.* $H = \{a_1, a_2, a_3\}$ bir üçgen olsun. $i = 1, 2, 3$ için $T_i$, $a_i$'yi ve $P_i$ yolundaki sonraki köşeyi içersin. $k = 1$ için bu sonraki köşe $b_i$'dir. Dişler ayrıktır ve her birinin $H$ içinde bir, dışında bir köşesi vardır. $x(\delta(H)) = 3$'tür, çünkü üç yolun ilk ayrıtlarının değeri 1'dir. Her dişin içinde değeri 1 olan bir ayrıt vardır, dolayısıyla $x(\delta(T_i)) = 2 + 2 - 2 = 2$'dir. Toplam $3 + 6 = 9$'dur, eşitsizlik ise $3 \cdot 3 + 1 = 10$ ister. Demek ki eşitsizlik $x$'i kesip atar. Bütün tarak eşitsizlikleriyle birlikte gevşetme, alt tur eleme gevşetmesinden güçlüdür.
 :::
 
 ::: solution exr:trsp-one-end
@@ -245,7 +245,7 @@ En az bir $M$ eşlemesi için sayı en çok budur. Dördüncü madde gereğince 
 | --- | --- |
 | en ucuz kapsayan ağaç | 5315 |
 | 1-ağaçlarla tırmanış, 150 yineleme | 6167.92 |
-| alt tur gevşetmesi | 6168.5 |
+| alt tur eleme gevşetmesi | 6168.5 |
 | ikişer çift değiştirildikten sonraki tur | 6317 |
 | @alg:trsp-christofides turu | 6683 |
 

@@ -1,5 +1,5 @@
 ---
-title: Alt tur gevşetmesi
+title: Alt tur eleme gevşetmesi
 source: content/C7-combinatorial-optimization/12-travelling-salesman/04-trsp-subtour.md
 source_hash: "be78b550"
 translator: agent:tr-claude-opus-5-6-2026-12
@@ -18,8 +18,8 @@ AH, BE, CF ve DG çiftleri için $x_e = 2$, kalanlar için $x_e = 0$ ile 36 mali
 
 Bunlarda yanlış olan nedir? Kimse $U = \{A, B, E, H\}$ kümesinden hiçbir zaman çıkmaz. Bir tur ondan çıkmak ve geri gelmek zorundadır, dolayısıyla $\delta(U)$ kesiminin en az iki ayrıtını kullanır. Bu, bir doğrusal eşitsizlik daha demektir ve her kasaba kümesi için böyle bir eşitsizlik vardır.
 
-::: definition def:trsp-subtour-lp (Alt tur gevşetmesi) {lean="none: Mathlib has no linear programs over graphs"}
-$V$, $n \ge 3$ köşeli bir küme, $E$, $V$'nin bütün çiftlerinin kümesi olsun ve $c \in \mathbb{R}^E$ olsun. Şu doğrusal programa **alt tur gevşetmesi** (subtour relaxation) denir:
+::: definition def:trsp-subtour-lp (Alt tur eleme gevşetmesi) {lean="none: Mathlib has no linear programs over graphs"}
+$V$, $n \ge 3$ köşeli bir küme, $E$, $V$'nin bütün çiftlerinin kümesi olsun ve $c \in \mathbb{R}^E$ olsun. Şu doğrusal programa **alt tur eleme gevşetmesi** (subtour relaxation) denir:
 $$ \min cx \quad \text{kısıtlar:} \quad x(\delta(v)) = 2 \ (v \in V), \qquad x(\delta(U)) \ge 2 \ (\emptyset \neq U \subsetneq V), \qquad x \ge 0 . $$ {#eq:trsp-subtour}
 Değeri $\operatorname{sub}$'dur ve çözümlerinin kümesi *alt tur politopudur*.
 :::
@@ -50,11 +50,11 @@ Genel olarak fiyatlar negatif olabilir ve o zaman disklerle resim işlemez. Bir�
 
 40 kasaba için $5 \cdot 10^{11}$'den çok kesim eşitsizliği vardır. Hiçbir bilgisayar hepsini yazmaz. Ama yazması da gerekmez. Bütün derece denklemlerini sağlayan bir $x \ge 0$ vektörü alın. $x_e$'yi $e$ ayrıtının kapasitesi olarak düşünün. O zaman kesimlerin eşitsizlikleri tek bir şey söyler: *kapasiteleri $x$ olan çizgenin en küçük kesimi en az 2'dir.* Bölüm 4 bir en küçük kesimi hızla bulur.
 
-::: proposition prop:trsp-separation (Alt tur gevşetmesi için ayırma) {lean="none: rests on a theorem that is stated with its source"}
+::: proposition prop:trsp-separation (Alt tur eleme gevşetmesi için ayırma) {lean="none: rests on a theorem that is stated with its source"}
 $n \ge 3$ ve $x \in \mathbb{Q}^E$ olsun.
 
 1. $O(n^3)$ adımlık bir algoritma ya $x$'in alt tur politopunda olduğunu söyler ya da @eq:trsp-subtour programının $x$'in sağlamadığı bir kısıtını döndürür.
-2. Rasyonel maliyetler için alt tur gevşetmesinin bir en iyi çözümü ve değeri polinom zamanda bulunabilir.
+2. Rasyonel maliyetler için alt tur eleme gevşetmesinin bir en iyi çözümü ve değeri polinom zamanda bulunabilir.
 :::
 
 ::: proof

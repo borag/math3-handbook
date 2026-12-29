@@ -29,7 +29,7 @@ Girdi: ilmeksiz ve $u \ge 0$ sonlu kapasiteleri olan bir $D = (V, A)$ yönlü ç
 3. $f$'yi döndürün.
 :::
 
-Bu algoritmaya **it-yeniden etiketle algoritması** (push-relabel algorithm) denir. İlmekler hiçbir zaman yardım etmez, bu yüzden onları dışarıda bırakırız. Yayın boşluğunun tamamını kullanan bir itme *dolduran* bir itmedir.
+Bu algoritmaya **itme-yeniden etiketleme algoritması** (push-relabel algorithm) denir. İlmekler hiçbir zaman yardım etmez, bu yüzden onları dışarıda bırakırız. Yayın boşluğunun tamamını kullanan bir itme *dolduran* bir itmedir.
 
 ::: example ex:fcut-push-run (Dokuz adım)
 @sec:fcut-program kısmının başındaki ağı $u(sa) = 4$, $u(sb) = 2$, $u(ab) = 2$, $u(at) = 1$ ve $u(bt) = 3$ ile alın. Burada $n = 4$'tür. Başlangıç $sa$ ve $sb$'yi doldurur. Her zaman en uzun süredir etkin olan köşeyi alırız.

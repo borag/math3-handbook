@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:mati-rank
 1. $r(S) = \min \{\lvert S \rvert, k\}$. Devreler, $k + 1$ elemanlı bütün kümelerdir. $k = n$ için devre yoktur.
 2. Devre $\{a, c, d, f\}$, yani $1, 2, 3, 5$ döngüsüdür. Ormanlar $I - a + f$, $I - c + f$ ve $I - d + f$'dir.
-3. $e \notin T$ ise $S + e$ ve $T$ için alt modülerlik gereğince $r(T + e) + r(S) \le r(S + e) + r(T)$'dir. Demek ki $r(T + e) \le r(T)$'dir.
+3. $e \notin T$ ise $S + e$ ve $T$ için altmodülerlik gereğince $r(T + e) + r(S) \le r(S + e) + r(T)$'dir. Demek ki $r(T + e) \le r(T)$'dir.
 4. Her bağımlı küme bir devre içerir. Demek ki $E$'nin bütün alt kümeleri bağımsızdır.
 :::
 
@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:mati-intersection
 1. $S = E$, $r_1(E) + r_2(\emptyset) = 5$ verir. Beş renk olduğundan $S = \emptyset$ de işler.
-2. Maksimum $r(E)$'dir ve minimuma $S = E$ ve $S = \emptyset$ için ulaşılır. Öbür kümeler için $r(S) + r(E \setminus S) \ge r(E)$ alt modülerliktir.
+2. Maksimum $r(E)$'dir ve minimuma $S = E$ ve $S = \emptyset$ için ulaşılır. Öbür kümeler için $r(S) + r(E \setminus S) \ge r(E)$ altmodülerliktir.
 3. Bir ortak $B$ tabanı $M_1$'in bir tabanıdır ve $M_1^*$'ın bir tabanı olarak bir tabanın tümleyenidir. Demek ki $B$ ve $E \setminus B$'nin ikisi de $M_1$'in tabanlarıdır.
 4. 4 rengiyle $k = 1$: çıkarma geriye $3 > 2$ parça bırakır.
 :::

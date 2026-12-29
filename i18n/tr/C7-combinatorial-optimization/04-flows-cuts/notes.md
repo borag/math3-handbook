@@ -12,7 +12,7 @@ Ford ve Fulkerson en büyük akış ve en küçük kesim teoremini 1956'da ispat
 
 ## Buradan nereye
 
-Atama problemi Bölüm 5'te geri gelir ve orada eşlemelerle çözülür. Bölüm 6, bir tarafındaki köşe sayısı tek sayı olan en küçük kesimlere gerek duyar ve onları bir Gomory-Hu ağacında bulur. @lem:fcut-cut-submodular eşitsizlikleri, Bölüm 9'daki alt modüler fonksiyonların örnek aldığı modeldir. Bölüm 12'de bir program, gezgin satıcı probleminin eksik eşitsizliklerini bir global en küçük kesimle bulur.
+Atama problemi Bölüm 5'te geri gelir ve orada eşlemelerle çözülür. Bölüm 6, bir tarafındaki köşe sayısı tek sayı olan en küçük kesimlere gerek duyar ve onları bir Gomory-Hu ağacında bulur. @lem:fcut-cut-submodular eşitsizlikleri, Bölüm 9'daki altmodüler fonksiyonların örnek aldığı modeldir. Bölüm 12'de bir program, gezgin satıcı probleminin eksik eşitsizliklerini bir global en küçük kesimle bulur.
 
 Parçalarının büyüklüğüne göre küçük olan bir kesim için ne söylenebilir? Böyle *en seyrek kesimler* ve bunların bulunmadığı çizgeler, yani genişletici çizgeler, sözde rastgelelik ve spektral çizge teorisi ciltlerinin konusudur.
 

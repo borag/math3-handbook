@@ -11,7 +11,7 @@ $1, 2, 4, 5, 18$ verilerinin ortalamasını, ortancasını ve $\alpha = \frac15$
 :::
 
 ::: exercise exr:mzes-variance-influence {level=1}
-Ortalaması $\mu$ ve varyansı $\sigma^2$ olan bir dağılımda varyansın etki fonksiyonunu bulun. Varyansın büyük hata duyarlılığı nedir?
+Ortalaması $\mu$ ve varyansı $\sigma^2$ olan bir dağılımda varyansın etki fonksiyonunu bulun. Varyansın kaba hata duyarlılığı nedir?
 :::
 
 ::: exercise exr:mzes-gamma-shape {level=1}

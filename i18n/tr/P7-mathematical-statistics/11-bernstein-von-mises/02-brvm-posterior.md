@@ -32,11 +32,11 @@ $\%30$ tura gösteren bir para için iki sonsal dağılımın yoğunlukları: $\
 $$ K_\varepsilon = \{ \theta \in \Theta : D(P_{\theta_0} \Vert P_\theta) < \varepsilon \} $$ {#eq:brvm-kl}
 kümesine $\theta_0$'ın bir **Kullback-Leibler komşuluğu** (Kullback-Leibler neighbourhood) denir. Tonelli teoremi gereğince ölçülebilirdir.
 
-Bir $\phi_n = \phi_n(X_1, \ldots, X_n)$ test fonksiyonunun değerleri $[0, 1]$'dedir. $\theta_0$'ı içermeyen bir $B \subseteq \Theta$ kümesi için, şunu sağlayan $C, c > 0$ sabitleri varsa **hataları üstel küçük testler**den (tests with exponentially small errors) söz ederiz:
+Bir $\phi_n = \phi_n(X_1, \ldots, X_n)$ test fonksiyonunun değerleri $[0, 1]$'dedir. $\theta_0$'ı içermeyen bir $B \subseteq \Theta$ kümesi için, şunu sağlayan $C, c > 0$ sabitleri varsa **hata olasılıkları üstel hızla küçülen testler**den (tests with exponentially small errors) söz ederiz:
 $$ E_{\theta_0} \phi_n \le C e^{-cn} , \qquad \sup_{\theta \in B} E_\theta (1 - \phi_n) \le C e^{-cn} \qquad (n \ge 1) . $$ {#eq:brvm-exponential}
 
 ::: theorem thm:brvm-schwartz (Schwartz) {lean="none: not in Mathlib"}
-Her $\varepsilon > 0$ için $\pi(K_\varepsilon) > 0$ olsun ve her $\varepsilon > 0$ için $\{ \lvert \theta - \theta_0 \rvert \ge \varepsilon \}$'a karşı hataları üstel küçük testler bulunsun. O zaman sonsal dağılım $\theta_0$'da güçlü tutarlıdır.
+Her $\varepsilon > 0$ için $\pi(K_\varepsilon) > 0$ olsun ve her $\varepsilon > 0$ için $\{ \lvert \theta - \theta_0 \rvert \ge \varepsilon \}$'a karşı hata olasılıkları üstel hızla küçülen testler bulunsun. O zaman sonsal dağılım $\theta_0$'da güçlü tutarlıdır.
 :::
 
 ::: proof

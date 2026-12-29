@@ -16,7 +16,7 @@ Atkinson bloklar için algoritmayı 1975'te üç sayfada yayımladı [@atkinson1
 
 ## Buradan nereye
 
-Bölüm 6, iki noktayı yalnızca birim elemanın sabit bıraktığı geçişli grupları inceler. Bölüm 8, $\mathrm{PSL}_n(q)$'nun basit olduğunu, doğrular üzerindeki 2 kat geçişli etkisiyle ispatlar. Bölüm 10, @thm:prim-two-minimal teoremini sürdürür: bütün ilkel grupları kaidelerinin biçimiyle betimler. Bölüm 11, iki karıştırmanın grubuna döner ve ona bir ad verir. D5'te aynı grup, on iki nokta üzerindeki bir blok tasarımının simetrilerinin grubu olarak geri gelir.
+Bölüm 6, iki noktayı yalnızca birim elemanın sabit bıraktığı geçişli grupları inceler. Bölüm 8, $\mathrm{PSL}_n(q)$'nun basit olduğunu, doğrular üzerindeki 2 kat geçişli etkisiyle ispatlar. Bölüm 10, @thm:prim-two-minimal teoremini sürdürür: bütün ilkel grupları sokullarının biçimiyle betimler. Bölüm 11, iki karıştırmanın grubuna döner ve ona bir ad verir. D5'te aynı grup, on iki nokta üzerindeki bir blok tasarımının simetrilerinin grubu olarak geri gelir.
 
 ## Başka kitaplar
 

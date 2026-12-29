@@ -61,7 +61,7 @@ Haritada ağaç için sınır $31 \le \frac78 \cdot 38 = 33.25$, eşleme için s
 
 İspat eşitsizliği iki yerde kullanır ve her biri @lem:trsp-shortcut lemmasının bir kullanımıdır. Birinci yer, Euler devresinin bir tura dönüştüğü, algoritmanın sonudur. İkinci yer, en iyi turun $S$ üzerinde bir kapalı yürüyüşe dönüştüğü, eşleme hakkındaki ispattır. Algoritmanın kendisi bu ikinci yürüyüşü hiçbir zaman görmez.
 
-Maliyetler eksik yolları olan bir çizgeden geliyorsa $M$'nin ne yaptığını söylemenin ikinci bir yolu vardır. AH ve FG çiftleri en kısa yolların yerini tutar ve bu yolların ayrıtları $S$ kümesi için bir en ucuz $T$-birleşimi oluşturur (@thm:wmat-t-join). Buna Kısım 12.5'te geri döneceğiz. Orada bir eşleme bir doğrusal programla karşılaştırılır ve bunu $T$-birleşimleri mümkün kılar.
+Maliyetler eksik yolları olan bir çizgeden geliyorsa $M$'nin ne yaptığını söylemenin ikinci bir yolu vardır. AH ve FG çiftleri en kısa yolların yerini tutar ve bu yolların ayrıtları $S$ kümesi için bir en ucuz $T$-bağı oluşturur (@thm:wmat-t-join). Buna Kısım 12.5'te geri döneceğiz. Orada bir eşleme bir doğrusal programla karşılaştırılır ve bunu $T$-bağları mümkün kılar.
 
 ::: pitfall pit:trsp-matching-all (Eşleme bütün kasabalar için değildir)
 Sekiz kasabanın hepsi üzerinde bir en ucuz mükemmel eşlemenin yolları AH, BE, CF ve DG'dir, toplam 18 km. Bu işe yaramaz. Ağaçla birlikte 2, 5, 3, 3, 3, 2, 2, 2 derecelerini verir ve hiçbir Euler devresi yoktur. Yalnızca derecesi tek sayı olan kasabalar bir ayrıt alır ve bunların sayısı $n$ tek sayı olduğunda da çift sayıdır.

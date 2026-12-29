@@ -14,10 +14,10 @@ Gomory algoritmasını 1958'de duyurdu [@gomory1958]. Chvátal'ın 1973 tarihli 
 
 ## Buradan nereye
 
-C33, kesmeler ve turlar teorisini ve dal ve kesme yöntemini sürdürür. Kafesleri ve bilinmeyen sayısı sabitken Lenstra'nın algoritmasını da içerir. D24 kesen düzlemleri ispatlar olarak inceler: yuvarlanmış eşitsizliklerle bir ispat ne kadar uzun olmak zorundadır? Bu ciltte Bölüm 8, iki matroidin kesişimi için iki küme zincirinin matrisini kullanır. Kısım 12.6, Lagrange fiyatlarını turlara uygular: kolay problem, bir ayrıtı fazla olan bir kapsayan ağaçtır ve her köşenin bir fiyatı vardır. Kısım 12.9, turları dal ve kesme yöntemiyle çözer.
+C33, kesmeler ve turlar teorisini ve dal ve kesme yöntemini sürdürür. Kafesleri ve bilinmeyen sayısı sabitken Lenstra'nın algoritmasını da içerir. D24 kesme düzlemlerini ispatlar olarak inceler: yuvarlanmış eşitsizliklerle bir ispat ne kadar uzun olmak zorundadır? Bu ciltte Bölüm 8, iki matroidin kesişimi için iki küme zincirinin matrisini kullanır. Kısım 12.6, Lagrange fiyatlarını turlara uygular: kolay problem, bir ayrıtı fazla olan bir kapsayan ağaçtır ve her köşenin bir fiyatı vardır. Kısım 12.9, turları dal ve kesme yöntemiyle çözer.
 
 ## Başka kitaplar
 
-[@schrijver1986] tümüyle unimodülerliği Bölüm 19-21'de, kesen düzlemleri Bölüm 23'te, dal ve sınır yöntemi ile Lagrange gevşetmesini Bölüm 24'te işler. [@kortevygen2018] tümüyle unimodülerliği, kesen düzlemleri ve Lagrange gevşetmesini Bölüm 5'te içerir. Wolsey'in kitabı, Bölüm 7-10'da dal ve sınır yöntemini, kesen düzlemleri, güçlü eşitsizlikleri ve Lagrange dualitesini, uygulamadan birçok modelle kapsar [@wolsey2020].
+[@schrijver1986] tümüyle unimodülerliği Bölüm 19-21'de, kesme düzlemlerini Bölüm 23'te, dal ve sınır yöntemi ile Lagrange gevşetmesini Bölüm 24'te işler. [@kortevygen2018] tümüyle unimodülerliği, kesme düzlemlerini ve Lagrange gevşetmesini Bölüm 5'te içerir. Wolsey'in kitabı, Bölüm 7-10'da dal ve sınır yöntemini, kesme düzlemlerini, güçlü eşitsizlikleri ve Lagrange dualitesini, uygulamadan birçok modelle kapsar [@wolsey2020].
 
 Mathlib'de `Matrix.IsTotallyUnimodular` tanımı ve @lem:tuni-operations içindeki işlemler vardır, örneğin `Matrix.IsTotallyUnimodular.transpose` ve `Matrix.fromRows_one_isTotallyUnimodular_iff` [@mathlib2026]. Bulabildiğimiz kadarıyla Hoffman ve Kruskal teoremi ile Ghouila-Houri teoremi orada yoktur.

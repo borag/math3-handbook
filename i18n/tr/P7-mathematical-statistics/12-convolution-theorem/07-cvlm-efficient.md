@@ -49,7 +49,7 @@ Yuvardaki bir en çok olabilirlik kestiricisi $P_n s_{\hat\theta_n} = 0$ eşitli
 
 *Bayes kestiricileri.* @thm:brvm-bayes-estimators teoreminin koşulları altında, $\mathbb{R}^k$'de sabit bir $b \ne 0$ vektörü için, $b^{\mathsf T} \theta$'nın sonsal ortancası @eq:cvlm-efficient eşitliğini sağlar. Önselin ortalaması sonluysa sonsal ortalama da onu sağlar. Demek ki bu kestiriciler $\theta_0$'da asimptotik etkindir.
 
-## Bir rahatsızlık parametresinin bedeli
+## Bir rahatsız edici parametrenin bedeli
 
 $\theta = (\theta_1, \theta_2)$ ve ilgilenilen parametre $\theta_1$ olsun. Demek ki $\psi(\theta) = \theta_1$ ve bloklarla $\dot\psi = (1, 0)$'dır. $s = (s_1, s_2)$ ve $I$'yı aynı bloklarla yazın. $\theta_1$ için **etkin skor** (efficient score), @eq:unbi-efficient-score içindeki $\tilde s_1$ fonksiyonudur:
 $$ \tilde s_1 = s_1 - I_{12} I_{22}^{-1} s_2 , \qquad E_{\theta_0} \, \tilde s_1 \tilde s_1^{\mathsf T} = I_{11 \cdot 2} . $$ {#eq:cvlm-efficient-score}

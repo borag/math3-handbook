@@ -20,7 +20,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - düzenli bir kestiricinin limit dağılımını en iyi normal dağılıma ve bağımsız gürültüye ayırmak;
 - dağılımları her çanak biçimli kayıp için Anderson lemmasıyla karşılaştırmak;
 - bir noktanın yakınındaki en büyük riski bütün kestiriciler için alttan sınırlamak;
-- etkin etki fonksiyonunu, bir rahatsızlık parametresi varken de, bulmak;
+- etkin etki fonksiyonunu, bir rahatsız edici parametre varken de, bulmak;
 - bir kestiricinin bir noktadaki kazanç için ne ödediğini söylemek.
 
 ## Ön koşullar

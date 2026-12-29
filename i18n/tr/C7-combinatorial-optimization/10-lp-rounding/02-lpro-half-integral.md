@@ -16,12 +16,12 @@ Beş köşeli döngüyü 1 ağırlıklarıyla alın. Her köşeye $\frac12$ koyu
 
 $\frac12$ bu döngünün özel bir niteliği midir? Programın bir köşesinin $\frac13$ olan bir elemanının bulunduğu bir çizge bulmaya çalışın.
 
-## Çokyüzlünün her köşesi yarı tam sayılıdır
+## Çokyüzlünün her köşesi yarım tam sayılıdır
 
 ::: theorem thm:lpro-half-integral (Yarımlar) {lean="none: Mathlib has no corners of linear programs over graphs; checked by the Go tests"}
 $G = (V, E)$ ilmeksiz sonlu bir çizge ve $P$, @eq:lpro-cover-program programının çözümlerinin kümesi olsun.
 
-1. $P$'nin her köşesinin bütün elemanları $\{0, \frac12, 1\}$ kümesindendir. Bu özelliğe **yarı tam sayılılık** (half-integrality) denir.
+1. $P$'nin her köşesinin bütün elemanları $\{0, \frac12, 1\}$ kümesindendir. Bu özelliğe **yarım tam sayılılık** (half-integrality) denir.
 2. $w \ge 0$ olsun. Programın, elemanları $\{0, \frac12, 1\}$'den olan bir optimal çözümü vardır. Böyle her $x$ çözümü için $S = \{v : x_v \ge \frac12\}$ kümesi, $L$ programın değeri olmak üzere, $w(S) \le 2L$ olan bir köşe örtüsüdür.
 :::
 

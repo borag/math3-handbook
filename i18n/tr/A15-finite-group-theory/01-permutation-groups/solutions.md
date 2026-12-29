@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:prim-minimal-normal
-1. Dönmeler, mertebesi 6 olan devirli bir $\langle \rho \rangle$ grubu oluşturur. $\langle \rho^2 \rangle$ ve $\langle \rho^3 \rangle$ alt grupları normaldir ve mertebeleri asaldır. Bir $\sigma$ yansımasını içeren normal bir alt grup $\rho\sigma\rho^{-1}\sigma^{-1} = \rho^2$'yi de içerir, bu yüzden minimal değildir. Dolayısıyla iki minimal normal alt grup vardır ve kaide $\langle \rho \rangle$'dur. @thm:prim-two-minimal gereğince, değişmeli bir minimal normal alt grubu olan ilkel bir grubun yalnızca bir minimal normal alt grubu vardır. Demek ki $D_6$'nın sadık ve ilkel bir etkisi yoktur.
+1. Dönmeler, mertebesi 6 olan devirli bir $\langle \rho \rangle$ grubu oluşturur. $\langle \rho^2 \rangle$ ve $\langle \rho^3 \rangle$ alt grupları normaldir ve mertebeleri asaldır. Bir $\sigma$ yansımasını içeren normal bir alt grup $\rho\sigma\rho^{-1}\sigma^{-1} = \rho^2$'yi de içerir, bu yüzden minimal değildir. Dolayısıyla iki minimal normal alt grup vardır ve sokul $\langle \rho \rangle$'dur. @thm:prim-two-minimal gereğince, değişmeli bir minimal normal alt grubu olan ilkel bir grubun yalnızca bir minimal normal alt grubu vardır. Demek ki $D_6$'nın sadık ve ilkel bir etkisi yoktur.
 2. Normal alt gruplar üç çarpanın bazılarının çarpımlarıdır, dolayısıyla $2^3 = 8$ tane vardır.
 3. Beş nokta ve on çift üzerindeki $S_5$ için $N = A_5$ ve $C = 1$'dir; bu, 1. durumdur. $S_3$ için $N = A_3$ alt grubu kendi merkezleyenidir; bu, 2. durumdur.
 :::

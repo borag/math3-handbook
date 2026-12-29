@@ -9,7 +9,7 @@ reviewed_by: ""
 - Yansız bir kestirici ancak ve ancak sıfırın $\theta_0$ noktasında sonlu varyanslı her kestiricisiyle o noktada korelasyonsuzsa $\theta_0$ noktasında en iyidir (@thm:unbi-zero-covariance). Tam ve yeterli bir istatistiğin yansız bir fonksiyonu her dışbükey kayıp için en iyidir (@thm:unbi-convex-loss).
 - $(-2)^X$ gibi, işe yaramaz olabilir (@ex:unbi-useless).
 - Bilgi koşulları altında (@def:unbi-regular) türevler integralin içine girer (@lem:unbi-interchange). Bir istatistik, skorun ortalama koşullu kovaryansını kaybeder (@thm:unbi-information-loss).
-- $T$'nin kovaryans matrisi en az $\dot\psi I^{-1} \dot\psi^{\mathsf T}$'dir (@thm:unbi-cramer-rao). Bilinmeyen bir rahatsızlık parametresi bilgiyi $I_{11 \cdot 2}$'ye düşürür (@prop:unbi-nuisance).
+- $T$'nin kovaryans matrisi en az $\dot\psi I^{-1} \dot\psi^{\mathsf T}$'dir (@thm:unbi-cramer-rao). Bilinmeyen bir rahatsız edici parametre bilgiyi $I_{11 \cdot 2}$'ye düşürür (@prop:unbi-nuisance).
 - İki dağılım, türev kullanmayan bir sınır verir (@thm:unbi-hcr).
 - Bir önselle bütün kestiriciler için bir sınır (@thm:unbi-van-trees) ve büyük $n$ için yerel bir sınır vardır (@cor:unbi-local).
 - Yalnızca bir yoğunluk varsayılıyorsa U-istatistikleri en iyi yansızdır (@thm:unbi-u-best). Büyük $n$ için varyansları yaklaşık $r^2 \zeta_1/n$'dir (@thm:unbi-u-variance).

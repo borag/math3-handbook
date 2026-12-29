@@ -16,7 +16,7 @@ Khachiyan 1979'da, elipsoit yöntemiyle, tam sayı verili doğrusal programları
 
 ## Buradan nereye
 
-Bölüm 3 bu bölümü rotalara ve ağaçlara, Bölüm 6 ise eşlemelere uygular. Bölüm 7, $Ax \le b$'nin *her* tam sayılı $b$ için tam sayılı bir çokyüzlü verdiği $A$ matrislerini ve yeni eşitsizlikler bulmanın genel yollarını inceler. Bölüm 6 ve 8 eşlemeler ve matroidler için tümüyle dual tam sayılılığı ispatlar, Bölüm 9 ise alt modüler fonksiyonlara geçer. C33 Tam Sayılı Programlama cildi kesen düzlemleri ve tam sayı zarfını genel olarak ele alır.
+Bölüm 3 bu bölümü rotalara ve ağaçlara, Bölüm 6 ise eşlemelere uygular. Bölüm 7, $Ax \le b$'nin *her* tam sayılı $b$ için tam sayılı bir çokyüzlü verdiği $A$ matrislerini ve yeni eşitsizlikler bulmanın genel yollarını inceler. Bölüm 6 ve 8 eşlemeler ve matroidler için tümüyle dual tam sayılılığı ispatlar, Bölüm 9 ise altmodüler fonksiyonlara geçer. C33 Tam Sayılı Programlama cildi kesme düzlemlerini ve tam sayı zarfını genel olarak ele alır.
 
 Elipsoit yönteminin adım sayısı, verilerdeki sayıların büyüklüğüne bağlıdır. Güçlü polinom zamanlı bir algoritmada (@def:gopt-strongly-polynomial) adım sayısı yalnızca $m$ ve $n$'ye göre bir polinomla sınırlıdır. Hakem incelemesinden geçmiş hiçbir makalede, doğrusal programlar için güçlü polinom zamanlı bir algoritma bilinmemektedir. 24 Kasım 2026 tarihli bir ön baskı böyle bir algoritma bulduğunu iddia ediyor [@openai2026stronglp]. Sayfası ayrıca rasyonel veriler için Lean ile bir ispat bildiriyor; bunu kontrol etmedik. Sayfasına 27 Aralık 2026'da baktık. İddia hakem incelemesinden geçmemiştir ve bu ciltte hiçbir şey onu kullanmaz.
 

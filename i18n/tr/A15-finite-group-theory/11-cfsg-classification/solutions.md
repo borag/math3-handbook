@@ -33,9 +33,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cfsg-outline
-1. Karakteristik 2 tipi üzerine olan parça. 2-rankı büyük olan böyle bir grup için, onun karakteristiği 2 tipli olduğu gösterilir.
+1. Karakteristik 2 tipi üzerine olan parça. 2-rankı büyük olan böyle bir grup için, onun karakteristik 2 tipli olduğu gösterilir.
 2. Hayır. $N_G(\langle z \rangle) = C_G(z)$ alt grubu 2-yereldir ve $5, \dots, 10$ harfleri üzerinde bir $A_6$ normal alt grubu vardır. Bu bir bileşendir, dolayısıyla 2-yerel alt grubun $F^*$'ı bir 2-grubu değildir.
-3. Tek mertebe teoremi. Kuazi ince gruplar üzerine ciltler ve sporadik gruplar hakkındaki temel olgular da doğru cevaplardır.
+3. Tek mertebeli gruplar teoremi. Kuazi ince gruplar üzerine ciltler ve sporadik gruplar hakkındaki temel olgular da doğru cevaplardır.
 :::
 
 ::: answer chk:cfsg-sporadic
@@ -133,7 +133,7 @@ Hesapları `TestTwoEleven` yapar.
 :::
 
 ::: solution exr:cfsg-four-three
-$G$, değişmeli olmayan sonlu bir basit grup olsun. O zaman $G' = G \ne 1$'dir, dolayısıyla $G$ çözülebilir değildir. Tek mertebe teoremi gereğince $|G|$ çift sayıdır. @cor:tnsf-eight-or-twelve gereğince $|G|$, 8'e ya da 12'ye bölünür, dolayısıyla 4'e bölünür. $|G|$'yi en çok iki asal bölüyorsa $|G| = p^aq^b$'dir ve $G$, Burnside teoremi (@thm:bpq-burnside) gereğince çözülebilirdir. Bu bir çelişkidir. Demek ki A8'in bir sonucunu ve Bölüm 4'ün bir sonucunu kullanırız. Tek mertebe teoremini yalnızca birinci iddia gerektirir.
+$G$, değişmeli olmayan sonlu bir basit grup olsun. O zaman $G' = G \ne 1$'dir, dolayısıyla $G$ çözülebilir değildir. Tek mertebeli gruplar teoremi gereğince $|G|$ çift sayıdır. @cor:tnsf-eight-or-twelve gereğince $|G|$, 8'e ya da 12'ye bölünür, dolayısıyla 4'e bölünür. $|G|$'yi en çok iki asal bölüyorsa $|G| = p^aq^b$'dir ve $G$, Burnside teoremi (@thm:bpq-burnside) gereğince çözülebilirdir. Bu bir çelişkidir. Demek ki A8'in bir sonucunu ve Bölüm 4'ün bir sonucunu kullanırız. Tek mertebeli gruplar teoremini yalnızca birinci iddia gerektirir.
 :::
 
 ::: solution exr:cfsg-solvable-maximal

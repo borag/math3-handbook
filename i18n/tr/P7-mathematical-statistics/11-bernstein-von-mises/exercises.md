@@ -52,7 +52,7 @@ $\Theta = \{ \theta_0, \ldots, \theta_m \}$ olsun, $m + 1$ dağılım birbirinde
 ::: exercise exr:brvm-jeffreys {level=2}
 @thm:brvm-laplace teoreminin koşulları $\frac1C \sqrt{\det I(\theta)}$ önsel yoğunluğu ve sonlu bir $C$ sabitiyle sağlansın ve $I(\theta)$ sürekli ve tersinir olsun.
 
-1. @eq:brvm-laplace kanıt için hangi formülü verir?
+1. @eq:brvm-laplace marjinal olabilirlik için hangi formülü verir?
 2. $100$ atışta $36$ tura için, bunun hilesiz bir paraya karşı $\ln B_{10}$ değerini kesin $1.4419$ değeriyle karşılaştırın.
 3. Bu önsel @thm:brvm-main teoreminin limit dağılımını değiştirir mi?
 :::

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu kısımda $T$ sonlu ve değişmeli olmayan bir basit grup, $k \ge 2$ ve $N = T^k$'dir. $N$'nin bir tam köşegen alt grubunu nokta sabitleyeni olarak alıyor ve hangi daha büyük grupların ilkel olduğunu soruyoruz.
 
-## Noktalar ve kaide
+## Noktalar ve sokul
 
 $D = \{(t, \dots, t) : t \in T\}$ standart köşegen ve $X = N/D$ onun yan kümelerinin kümesi olsun. $(t_1, \dots, t_k)D$ yan kümesi için $[t_1, \dots, t_k]$ yazarız. Demek ki
 $$
@@ -35,7 +35,7 @@ $$ {#eq:onan-diagonal-action}
 $X$'in bütün @eq:onan-diagonal-action permütasyonlarının grubu *en büyük köşegen gruptur* ve $W(T, k)$ ile gösterilir. $T$, sonlu ve değişmeli olmayan bir basit grup ve $k \ge 2$ olsun. $T^k$ ile $W(T, k)$ arasındaki bir gruba permütasyon izomorf olan ilkel bir $G$ grubuna **köşegen tipli ilkel grup** (primitive group of diagonal type) denir. $G$'nin köşegen tipli olduğunu da söyleriz.
 :::
 
-::: proposition prop:onan-normalizer (Kaidenin normalleyeni) {lean="none: not in Mathlib"}
+::: proposition prop:onan-normalizer (Sokulun normalleyeni) {lean="none: not in Mathlib"}
 
 1. $N = T^k$ grubu $X$ üzerinde sadık olarak etki eder ve $\operatorname{Sym}(X)$ içindeki merkezleyeni $1$'dir.
 2. $W(T, k)$, $N$'nin $\operatorname{Sym}(X)$ içindeki normalleyenidir.
@@ -48,7 +48,7 @@ $X$'in bütün @eq:onan-diagonal-action permütasyonlarının grubu *en büyük 
 3. 2\. maddenin ispatı gereğince sabitleyen $(a, \sigma)$ ikililerinden oluşur. Farklı ikililer $N$ üzerinde farklı biçimlerde etki eder ve $a$ ile $\sigma$ değişmelidir. Demek ki sabitleyen $\operatorname{Aut}(T) \times S_k$'dir. $W(T, k)$'nin mertebesi $|X|$ ile onun mertebesinin çarpımı, yani $|T|^{k-1}|\operatorname{Aut}(T)| \, k!$'dir ve $|\operatorname{Aut}(T)| = |T| \cdot |\operatorname{Out}(T)|$'dir. $D$, sabitleyenin içinde $\operatorname{Inn}(T)$ grubudur. $W(T, k) = NW(T, k)_x$ olduğundan bölüm grubu $(\operatorname{Aut}(T) \times S_k)/\operatorname{Inn}(T)$'dir.
 :::
 
-Demek ki kaidesi ve etkisi bu olan bir grubu, küçük $\operatorname{Out}(T) \times S_k$ grubunun bir alt grubu belirler. Ne zaman ilkeldir?
+Demek ki sokulu ve etkisi bu olan bir grubu, küçük $\operatorname{Out}(T) \times S_k$ grubunun bir alt grubu belirler. Ne zaman ilkeldir?
 
 ## Hangi köşegen gruplar ilkeldir
 
@@ -79,7 +79,7 @@ $$ {#eq:onan-partition-group}
 
 *2. durum.* $P$ geçişli olmasın. $k = 2$ için $P = 1$'dir ve $\{1, 2\}$'nin yalnızca iki aşikâr bölüntüsü vardır. Demek ki $G$ ilkeldir. $k \ge 3$ için $P$'nin koruduğu, aşikâr olmayan bir bölüntü veririz. $P$'nin en az iki noktalı bir $O$ yörüngesi varsa $O$ bloğunu, geri kalanında tek tek noktaları alın. $O$ bütün küme olmadığından bu aşikâr değildir. Bütün yörüngeler tek noktalıysa $P = 1$'dir ve $\{1, 2\}$'yi, geri kalanında tek tek noktaları alırız.
 
-*Kaide.* @prop:onan-normalizer önermesinin 1. maddesi gereğince $C_G(N) = 1$'dir. 1. durumda $P$ grubu geçişlidir. $G$'nin $N$ içindeki bir normal alt grubu bazı çarpanların çarpımıdır (@thm:prim-minimal-normal), bu yüzden $1$ ya da $N$'dir. Dolayısıyla $N$ bir minimal normal alt gruptur. Bir başkası $N$'yi merkezlerdi, bu yüzden yoktur. 2. durumda iki çarpan da $G$'de normaldir ve basittir, dolayısıyla minimal normal alt gruplardır. @thm:prim-two-minimal gereğince en çok iki tane vardır.
+*Sokul.* @prop:onan-normalizer önermesinin 1. maddesi gereğince $C_G(N) = 1$'dir. 1. durumda $P$ grubu geçişlidir. $G$'nin $N$ içindeki bir normal alt grubu bazı çarpanların çarpımıdır (@thm:prim-minimal-normal), bu yüzden $1$ ya da $N$'dir. Dolayısıyla $N$ bir minimal normal alt gruptur. Bir başkası $N$'yi merkezlerdi, bu yüzden yoktur. 2. durumda iki çarpan da $G$'de normaldir ve basittir, dolayısıyla minimal normal alt gruplardır. @thm:prim-two-minimal gereğince en çok iki tane vardır.
 :::
 
 İki nokta üzerindeki aşikâr grup geçişli değildir, bu yüzden 2. durum 1. duruma gerçek bir istisnadır. İki nokta üzerindeki $S_2$ grubu ilkeldir, dolayısıyla $k = 2$ için $T^2$ ile $W(T, 2)$ arasındaki her $G$ grubu ilkeldir. $k = 3$ için $P$ grubu $A_3$ ya da $S_3$ olmalıdır. $k = 4$ için $A_4$ ya da $S_4$ olmalıdır. $k$ sayısı asal olmak zorunda değildir.
@@ -98,7 +98,7 @@ $T = A_5$ ve $k = 2$ olsun; demek ki $|X| = 60$'tır. Noktalar $A_5$'in elemanla
 Rank, $1$ noktasının sabitleyeninin yörüngelerinin sayısıdır. $N$ için bunlar $A_5$'in eşlenik sınıflarıdır: birim eleman, mertebesi 2 olan 15, mertebesi 3 olan 20 eleman ve mertebesi 5 olan 12'şer elemanlı iki sınıf. $\tau$ dönüşümü son ikisinin yerlerini değiştirir. $A_5$'in her elemanı tersiyle eşleniktir, bu yüzden $\iota$ her sınıfı kendisine gönderir. Beş gruptan herhangi ikisi permütasyon izomorf değildir. Böyle bir izomorfizma $N$'yi normallerdi, dolayısıyla $W(A_5, 2)$'de olurdu. Ama $W(A_5, 2)/N$ bölüm grubu değişmelidir ve onun içinde eşleme her alt grubu kendisine gönderir. Program, mertebeleri, rankları ve tipleri `TestDiagonalPairs` içinde doğrular.
 :::
 
-::: example ex:onan-cube (Kaidesi $A_5^3$ olan gruplar)
+::: example ex:onan-cube (Sokulu $A_5^3$ olan gruplar)
 $k = 3$ için derece $60^2 = 3600$'dür. $T^3$ grubu ilkel değildir, iki çarpanın yer değiştirmesiyle birlikte de ilkel değildir. Üç çarpanın bir devri onu ilkel yapar. Bu türden en küçük ilkel grup, mertebesi $216\,000 \cdot 3 = 648\,000$ olan $T^3 \rtimes \mathbb{Z}/3$'tür. `TestDegree3600` testi bu ifadeleri Bölüm 1'in iki yöntemiyle kontrol eder.
 :::
 

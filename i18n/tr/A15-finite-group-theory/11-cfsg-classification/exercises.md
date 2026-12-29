@@ -64,7 +64,7 @@ $H$, $M_{24}$'ün, iki noktalı bir kümeyi kendisine götüren alt grubu olsun.
 :::
 
 ::: exercise exr:cfsg-four-three {level=2}
-Kısım 6.8'deki tek mertebe teoremini varsayın. Değişmeli olmayan sonlu bir basit grubun mertebesinin 4'e ve en az üç farklı asala bölündüğünü gösterin. A8'in ve Bölüm 4'ün hangi sonuçlarını kullanıyorsunuz?
+Kısım 6.8'deki tek mertebeli gruplar teoremini varsayın. Değişmeli olmayan sonlu bir basit grubun mertebesinin 4'e ve en az üç farklı asala bölündüğünü gösterin. A8'in ve Bölüm 4'ün hangi sonuçlarını kullanıyorsunuz?
 :::
 
 ::: exercise exr:cfsg-solvable-maximal {level=2}
@@ -72,7 +72,7 @@ $M$, sonlu bir $G$ grubunun çözülebilir bir maksimal alt grubu olsun. $G$ ç�
 :::
 
 ::: exercise exr:cfsg-agl-no-extension {level=3}
-$\mathrm{AGL}_3(2)$ grubu $\mathbb{F}_2^3$'ün 8 vektörü üzerinde 3 kat geçişli olarak etki eder ve üç vektörün sabitleyeninin mertebesi 4'tür. $G$'nin onun 9 nokta üzerinde bir geçişli genişletmesi olduğunu varsayın.
+$\mathrm{AGL}_3(2)$ grubu $\mathbb{F}_2^3$'ün 8 vektörü üzerinde 3 kat geçişli olarak etki eder ve üç vektörün sabitleyeninin mertebesi 4'tür. $G$'nin onun 9 nokta üzerinde bir geçişli genişlemesi olduğunu varsayın.
 
 1. $\mathrm{AGL}_3(2)$'nin verilen üç vektörü sabit bırakan alt grubunun tam olarak dört vektörü sabit bıraktığını gösterin.
 2. $G$'nin verilen dört noktayı sabit bırakan alt grubunun tam olarak beş noktayı sabit bıraktığını gösterin. Beş noktalı bu kümelerin, dört noktalı her kümeyi tam olarak bir kez içerdiği sonucunu çıkarın.

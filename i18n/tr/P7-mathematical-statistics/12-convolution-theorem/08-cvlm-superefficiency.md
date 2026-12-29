@@ -1,5 +1,5 @@
 ---
-title: Süper etkinliğin bedeli
+title: Süperetkinliğin bedeli
 source: content/P7-mathematical-statistics/12-convolution-theorem/08-cvlm-superefficiency.md
 source_hash: "b24188c9"
 translator: agent:tr-claude-opus-5-6-2026-12
@@ -56,7 +56,7 @@ Son iddia için $t > 0$ ile $h = t \dot\psi^{\mathsf T}$ alın. $\theta_0 + h/\s
 | $1$ | $0.801$ | $1.261$ | $1.73$ |
 | $2$ | $0.261$ | $2.538$ | $2.19$ |
 
-İki kural da $0$'da süper etkindir. En büyük değerleri $1$'in üstündedir. @thm:cvlm-minimax gereğince $1$'in altında olamaz.
+İki kural da $0$'da süperetkindir. En büyük değerleri $1$'in üstündedir. @thm:cvlm-minimax gereğince $1$'in altında olamaz.
 
 ## James ve Stein'ın kuralı
 
@@ -74,7 +74,7 @@ $\bar X$'in riski her $h$ için $3$'tür. Demek ki $\bar X$ asimptotik etkin old
 - $\lvert x \rvert^2$ kaybı için minimaks sınırı $E \lvert Z \rvert^2 = 3$'tür. @eq:cvlm-stein riskinin $h$ üzerinden supremumu da $3$'tür.
 - Tek bir koordinat için sınır $1$'dir ve üçünün her biri için geçerlidir.
 
-Sabit bir $\theta \ne 0$'da çarpan $\bar X$'i yalnızca $\frac1n$ mertebesinde bir terim kadar değiştirir, dolayısıyla $T_n$ yalnızca $0$'da kazanır. Model üzerinde @thm:cvlm-almost-all teoreminin koşulları altında, tek bir parametrenin her $\theta$'da limit dağılımı olan bir kestiricisi en çok, ölçüsü $0$ olan bir küme üzerinde süper etkindir.
+Sabit bir $\theta \ne 0$'da çarpan $\bar X$'i yalnızca $\frac1n$ mertebesinde bir terim kadar değiştirir, dolayısıyla $T_n$ yalnızca $0$'da kazanır. Model üzerinde @thm:cvlm-almost-all teoreminin koşulları altında, tek bir parametrenin her $\theta$'da limit dağılımı olan bir kestiricisi en çok, ölçüsü $0$ olan bir küme üzerinde süperetkindir.
 
 ::: check chk:cvlm-superefficiency
 1. $n = 100$ olsun. @eq:cvlm-hodges-risk ifadesinin $\mu = 10$'daki değeri $1$'e yakındır. Neden?

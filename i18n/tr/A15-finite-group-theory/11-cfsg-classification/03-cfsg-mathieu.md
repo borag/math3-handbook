@@ -25,10 +25,10 @@ $G$, $\mathbb{F}_q$ cismi üzerinde $a \ne 0$ olan $y \mapsto ay + b$ dönüşü
 Genel olarak $X$ üzerinde bir $G$ permütasyon grubuyla ve $X$'te olmayan bir $\infty$ sembolüyle başlayın. $G$'yi, $X \cup \{\infty\}$'un $\infty$'u sabit bırakan permütasyonlarının bir grubu olarak görüyoruz.
 
 ::: definition def:cfsg-transitive-extension (Geçişli genişletme) {lean="none: not in Mathlib"}
-$X \cup \{\infty\}$ üzerinde, $\infty$'un sabitleyeni $G$ olan geçişli bir $G^{+}$ permütasyon grubuna $G$'nin bir **geçişli genişletme**si (transitive extension) denir.
+$X \cup \{\infty\}$ üzerinde, $\infty$'un sabitleyeni $G$ olan geçişli bir $G^{+}$ permütasyon grubuna $G$'nin bir **geçişli genişleme**si (transitive extension) denir.
 :::
 
-Yörünge-sabitleyen teoremi gereğince $|G^{+}| = (|X| + 1)\,|G|$'dir. Grupların çoğunun geçişli genişletmesi yoktur ve @exr:cfsg-agl-no-extension buna bir örnek verir. $\infty$'u yerinden oynatan bir $h$ permütasyonu eklersek $\langle G, h \rangle$ grubu geçişli olur. Tehlike, grubun fazla büyük olması, yani $\infty$'u $G$'nin elemanlarından başka elemanların da sabit bırakmasıdır. Örnekteki üç özellik bunu dışlar.
+Yörünge-sabitleyen teoremi gereğince $|G^{+}| = (|X| + 1)\,|G|$'dir. Grupların çoğunun geçişli genişlemesi yoktur ve @exr:cfsg-agl-no-extension buna bir örnek verir. $\infty$'u yerinden oynatan bir $h$ permütasyonu eklersek $\langle G, h \rangle$ grubu geçişli olur. Tehlike, grubun fazla büyük olması, yani $\infty$'u $G$'nin elemanlarından başka elemanların da sabit bırakmasıdır. Örnekteki üç özellik bunu dışlar.
 
 ::: lemma lem:cfsg-extension (Bir nokta daha) {lean="none: the tie to MulAction.IsMultiplyPretransitive is not made yet"}
 $G$, sonlu bir $X$ kümesi üzerinde, $k \ge 2$ olmak üzere $k$ kat geçişli bir permütasyon grubu ve $\infty \notin X$ olsun. $h$, $X \cup \{\infty\}$'un $h(\infty) = x \in X$ olan bir permütasyonu olsun. Şunları varsayın:

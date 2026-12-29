@@ -65,24 +65,24 @@ dolayısıyla $Q \cong Q_8$'dir. $F(\mathrm{GL}_2(3))$'ün $S_4$'teki görüntü
 
 Dört örneğin hepsinde $F(G)$, $1$ değildir. Bu, her çözülebilir $G \ne 1$ grubu için böyledir: $G$'nin bir minimal normal alt grubu elemanter değişmeli bir $p$-grubudur (@thm:prim-minimal-normal) ve $F(G)$'nin içindedir. Genel bir grup için, ancak ve ancak $G$'nin $1$'den başka değişmeli normal alt grubu yoksa $F(G) = 1$'dir. Gerçekten de $F(G) \ne 1$ ise $Z(F(G)) \ne 1$, $G$'nin değişmeli bir normal alt grubudur.
 
-## Baş çarpanlar üzerindeki etki
+## Ana çarpanlar üzerindeki etki
 
-Bir $1 = G_0 < G_1 < \dots < G_n = G$ [[chief-series|baş serisi]], $G$'yi $G_i/G_{i-1}$ baş çarpanlarına ayırır (@def:schz-chief). $G$ grubu bunların her biri üzerinde eşlemeyle etki eder. Bütün $x \in H$ için $gxg^{-1}x^{-1} \in K$ ise bir $g$ elemanı $H/K$ çarpanını merkezler.
+Bir $1 = G_0 < G_1 < \dots < G_n = G$ [[chief-series|ana serisi]], $G$'yi $G_i/G_{i-1}$ ana çarpanlarına ayırır (@def:schz-chief). $G$ grubu bunların her biri üzerinde eşlemeyle etki eder. Bütün $x \in H$ için $gxg^{-1}x^{-1} \in K$ ise bir $g$ elemanı $H/K$ çarpanını merkezler.
 
 $S_4$'e $1 < V_4 < A_4 < S_4$ ile bakın. Birinci çarpan olan $V_4$'ü merkezleyen elemanlar $V_4$'ü oluşturur. $A_4/V_4$ çarpanının mertebesi 3, merkezleyeni $A_4$'tür. En üstteki çarpanın mertebesi 2'dir ve $S_4$'ün tamamı onu merkezler. $V_4 \cap A_4 \cap S_4$ kesişimi $V_4 = F(S_4)$'tür.
 
-::: theorem thm:gfit-chief (Baş çarpanlar) {lean="none: Mathlib has no chief series and no Fitting subgroup"}
-$1 = G_0 < G_1 < \dots < G_n = G$, sonlu bir $G$ grubunun bir baş serisi ve $C_i$, $G_i/G_{i-1}$'i merkezleyen elemanların grubu olsun. O zaman
+::: theorem thm:gfit-chief (Ana çarpanlar) {lean="none: Mathlib has no chief series and no Fitting subgroup"}
+$1 = G_0 < G_1 < \dots < G_n = G$, sonlu bir $G$ grubunun bir ana serisi ve $C_i$, $G_i/G_{i-1}$'i merkezleyen elemanların grubu olsun. O zaman
 $$
 F(G) = \bigcap_{i=1}^{n} C_i .
 $$ {#eq:gfit-chief}
-Özel olarak $F(G)$, $G$'nin her baş çarpanını merkezler.
+Özel olarak $F(G)$, $G$'nin her ana çarpanını merkezler.
 :::
 
 ::: proof
 $G = 1$ için çarpan yoktur ve iki yan da $1$'dir. $G \ne 1$ ve $F = F(G)$ olsun.
 
-*$F$, her $H/K$ baş çarpanını merkezler.* $[H, F]K$ alt grubu $G$'de normaldir ve $K$ ile $H$ arasındadır. Demek ki $K$ ya da $H$'dir. Birinci durumda $F$, istediğimiz gibi, $H/K$'yi merkezler. $H = [H, F]K$ olduğunu varsayalım. $F$'nin alt merkezî serisiyle, her $m \ge 1$ için $H \le \gamma_m(F)K$ olduğunu tümevarımla gösteriyoruz. $m = 1$ için bu doğrudur, çünkü $[H, F] \le F = \gamma_1(F)$'dir. $m$ için doğruysa $K$ modülünde $[H, F] \le [\gamma_m(F), F] = \gamma_{m+1}(F)$ olur. Demek ki $H = [H, F]K \le \gamma_{m+1}(F)K$ olur. $F$ nilpotent olduğundan $\gamma_m(F)$'lerden biri $1$'dir ve $H \le K$ elde ederiz. Bu bir çelişkidir.
+*$F$, her $H/K$ ana çarpanını merkezler.* $[H, F]K$ alt grubu $G$'de normaldir ve $K$ ile $H$ arasındadır. Demek ki $K$ ya da $H$'dir. Birinci durumda $F$, istediğimiz gibi, $H/K$'yi merkezler. $H = [H, F]K$ olduğunu varsayalım. $F$'nin alt merkezî serisiyle, her $m \ge 1$ için $H \le \gamma_m(F)K$ olduğunu tümevarımla gösteriyoruz. $m = 1$ için bu doğrudur, çünkü $[H, F] \le F = \gamma_1(F)$'dir. $m$ için doğruysa $K$ modülünde $[H, F] \le [\gamma_m(F), F] = \gamma_{m+1}(F)$ olur. Demek ki $H = [H, F]K \le \gamma_{m+1}(F)K$ olur. $F$ nilpotent olduğundan $\gamma_m(F)$'lerden biri $1$'dir ve $H \le K$ elde ederiz. Bu bir çelişkidir.
 
 *Kesişim $F$'nin içindedir.* $C = \bigcap C_i$ olsun. Her $C_i$, $G$'nin $G_i/G_{i-1}$ üzerindeki etkisinin çekirdeğidir, dolayısıyla $C$, $G$'de normaldir. $D_i = C \cap G_i$ alın. $1 = D_0 \le D_1 \le \dots \le D_n = C$ grupları $C$'de normaldir. $C \le C_i$ olduğundan $[C, D_i] \le C \cap G_{i-1} = D_{i-1}$ olur. Demek ki bu, $C$'nin bir merkezî serisidir ve $C$ nilpotenttir. Böylece $C \le F$ olur.
 :::

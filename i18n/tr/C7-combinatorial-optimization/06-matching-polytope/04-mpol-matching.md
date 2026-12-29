@@ -34,7 +34,7 @@ Beş köşeli bir çizgenin iki kopyası ve her köşe ile kopyası arasında ke
 ::: proof
 Her eşleme sistemi sağlar, eşlemelerin her karışımı da öyle. Şimdi $x$ sistemi sağlasın. $\widehat{G}$; $G$'den, her $v$ için bir $v'$ köşesi ve her $e$ için bir $e'$ ayrıtı olan bir $G'$ kopyasından ve bütün $v \in V$ için $vv'$ ayrıtlarından oluşsun. Şunları koyun:
 $$ \widehat x_e = \widehat x_{e'} = x_e, \qquad \widehat x_{vv'} = 1 - x(\delta(v)) . $$
-Hiçbir değer negatif değildir ve $\widehat{G}$'nin her köşesindeki toplam 1'dir. Tek kesimleri kontrol edelim. $\widehat{G}$'nin köşe sayısı tek olan bir kümesi, $A, B \subseteq V$ ve $\lvert A \rvert + \lvert B \rvert$ tek sayı olmak üzere $W = A \cup B'$ biçimindedir. $v$ köşesi $A$ ve $B$'den tam olarak birindeyse $vv'$ ayrıtı bu kümenin kesimindedir. Demek ki
+Hiçbir değer negatif değildir ve $\widehat{G}$'nin her köşesindeki toplam 1'dir. Tek pariteli kesimleri kontrol edelim. $\widehat{G}$'nin köşe sayısı tek olan bir kümesi, $A, B \subseteq V$ ve $\lvert A \rvert + \lvert B \rvert$ tek sayı olmak üzere $W = A \cup B'$ biçimindedir. $v$ köşesi $A$ ve $B$'den tam olarak birindeyse $vv'$ ayrıtı bu kümenin kesimindedir. Demek ki
 $$ \widehat x(\delta(W)) = x(\delta(A)) + x(\delta(B)) + \sum_{v \in A \mathbin{\triangle} B} \bigl( 1 - x(\delta(v)) \bigr) . $$ {#eq:mpol-two-cuts}
 $A \setminus B$ ve $B \setminus A$ kümelerinden birinin köşe sayısı tektir, çünkü büyüklüklerinin toplamı tek sayıdır. Ona $C$ diyelim. $\delta(C)$'deki her ayrıt $\delta(A)$'dadır ya da $\delta(B)$'dedir. Bunu görmek için $C = A \setminus B$ olsun ve $pq$, $p \in C$ ve $q \notin C$ olan bir ayrıt olsun. $q \notin A$ ise ayrıt $\delta(A)$'dadır. $q \in A$ ise $q \in B$ ve $p \notin B$'dir, bu yüzden ayrıt $\delta(B)$'dedir. $C = B \setminus A$ durumu aynıdır. @eq:mpol-two-cuts içindeki toplamda yalnızca $C$'nin terimlerini tutarız. Bu şunu verir:
 $$ \widehat x(\delta(W)) \ge x(\delta(C)) + \lvert C \rvert - \sum_{v \in C} x(\delta(v)) = \lvert C \rvert - 2 x(E[C]) \ge 1 . $$
@@ -74,7 +74,7 @@ $P$, ayrıt kümesi $M \mathbin{\triangle} N$ olan çizgede $t$'nin bileşeni ol
 @thm:pldy-tdi gereğince, sağ tarafı tam sayılı olan tümüyle dual tam sayılı bir sistemin yalnızca tam sayılı köşeleri vardır. Demek ki bu ispat @thm:mpol-matching-polytope teoremini iki kopya olmadan ikinci kez verir.
 
 ::: pitfall pit:mpol-which-system (Teorem tek bir biçim hakkındadır)
-Aynı politop için farklı bir sistemin bu özelliği olmayabilir. @eq:mpol-system içindeki tek kesimlerle *mükemmel* eşlemeler için, tam sayı olan maliyetler dualde yarımları zorunlu kılabilir. Oyuncular için bir üçgenin üç ayrıtı her optimal dual çözümde sıkıdır, bu yüzden her köşenin sayısı $\frac12$'dir. Ayrıca @eq:mpol-matching-dual programının optimal çözümlerinin hepsi tam sayılı değildir: ağırlığı 1 olan tek bir ayrıt için $y = (\frac12, \frac12)$ da optimaldir.
+Aynı politop için farklı bir sistemin bu özelliği olmayabilir. @eq:mpol-system içindeki tek pariteli kesimlerle *mükemmel* eşlemeler için, tam sayı olan maliyetler dualde yarımları zorunlu kılabilir. Oyuncular için bir üçgenin üç ayrıtı her optimal dual çözümde sıkıdır, bu yüzden her köşenin sayısı $\frac12$'dir. Ayrıca @eq:mpol-matching-dual programının optimal çözümlerinin hepsi tam sayılı değildir: ağırlığı 1 olan tek bir ayrıt için $y = (\frac12, \frac12)$ da optimaldir.
 :::
 
 ## Tutte-Berge formülü

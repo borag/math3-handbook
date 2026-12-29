@@ -10,7 +10,7 @@ Verinin $\varepsilon$ kadarlık bir payı yanlışsa hangi denklem en iyisidir? 
 
 ## Oyun
 
-$Y_i$'ler bağımsız ve dağılımları $F$ olmak üzere $X_i = \theta_0 + Y_i$ olsun. Ölçek bilinmektedir. Normal dağılımın $\varepsilon \in (0, 1)$ paylı **bulaşma komşuluğu** (contamination neighbourhood) şudur:
+$Y_i$'ler bağımsız ve dağılımları $F$ olmak üzere $X_i = \theta_0 + Y_i$ olsun. Ölçek bilinmektedir. Normal dağılımın $\varepsilon \in (0, 1)$ paylı **kirlenme komşuluğu** (contamination neighbourhood) şudur:
 $$ \mathcal{P}_\varepsilon = \{ (1 - \varepsilon) \Phi + \varepsilon G : G \text{ dağılımdır, uzayı } \mathbb{R}, \text{ simetri merkezi } 0 \} . $$ {#eq:mzes-neighbourhood}
 $N(0, 1)$ dağılımı için de $\Phi$ yazarız. İstatistikçi ölçülebilir bir $\psi$ tek fonksiyonu seçer ve $\sum_i \psi(X_i - \theta) = 0$ denklemini çözer. Sonra doğa $G$'yi seçer. $\lambda_F(s) = E_F \, \psi(Y - s)$ olmak üzere bedel şudur:
 $$ v(\psi, F) = \frac{E_F \, \psi(Y)^2}{\lambda_F'(0)^2} , $$ {#eq:mzes-price}
@@ -44,7 +44,7 @@ Bu, **Huber'in minimaks teoremi**dir (Huber's minimax theorem) ve @fig:mzes-leas
 *Sonuç.* Her $\psi$ için $\sup_F v(\psi, F) \ge v(\psi, F_0) \ge 1/I_0 = \sup_F v(\psi_k, F)$ elde ederiz.
 :::
 
-Adım 4'te, $G([-k, k]) = 0$ ise iki sınıra da ulaşılır. Demek ki $[-k, k]$ dışındaki bütün bulaşmalar, yakın ya da uzak, Huber kestiricisi için eşit derecede kötüdür.
+Adım 4'te, $G([-k, k]) = 0$ ise iki sınıra da ulaşılır. Demek ki $[-k, k]$ dışındaki bütün kirlenmelar, yakın ya da uzak, Huber kestiricisi için eşit derecede kötüdür.
 
 ::: figure fig:mzes-least-favorable {fig=p7-mzes-least-favorable width=0.8}
 $\varepsilon = 0.1$ için en elverişsiz $f_0$ yoğunluğu (düz çizgi) ve $N(0, 1)$'in yoğunluğu (kesikli), logaritmik ölçekte. $\pm k = \pm 1.140$'taki işaretlerin arasında düz çizgili eğri, kesikli eğrinin $0.9$ katıdır. Dışarıda, bu ölçekte bir doğrudur.

@@ -16,10 +16,10 @@ Daha hızlı algoritmaların arayışı sürüyor. @sec:wmat-computing içindeki
 
 ## Buradan nereye
 
-Bölüm 6, @thm:wmat-edmonds-weighted teoremini ters çevirir ve ondan mükemmel eşlemelerin politopunu okur; $T$-birleşimleri için de aynı türden bir sonuç bulur. Bölüm 10'da çemberler ve hendekler, hızlı ve kesin bir algoritmanın bilinmediği problemler için büyür ve dual çözüm, cevabın en iyisinden ne kadar uzak olduğunu gösterir. Bölüm 12'de bir ağacın derecesi tek sayı olan köşeleri üzerindeki bir en ucuz mükemmel eşleme, bütün şehirlerden geçen kısa bir tur bulmaya yardım eder.
+Bölüm 6, @thm:wmat-edmonds-weighted teoremini ters çevirir ve ondan mükemmel eşlemelerin politopunu okur; $T$-bağları için de aynı türden bir sonuç bulur. Bölüm 10'da çemberler ve hendekler, hızlı ve kesin bir algoritmanın bilinmediği problemler için büyür ve dual çözüm, cevabın en iyisinden ne kadar uzak olduğunu gösterir. Bölüm 12'de bir ağacın derecesi tek sayı olan köşeleri üzerindeki bir en ucuz mükemmel eşleme, bütün şehirlerden geçen kısa bir tur bulmaya yardım eder.
 
 ## Başka kitaplar
 
-[@schrijver2003, Bölüm 17] atama problemini, aynı kitabın Bölüm 26'sı Edmonds'ın ağırlıklı algoritmasını, Bölüm 29'u $T$-birleşimlerini ve postacıyı ele alır. [@kortevygen2018, Bölüm 11] içinde ağırlıklı algoritmanın $O(n^3)$ adımlık bir sürümü, [@kortevygen2018, Bölüm 12] içinde $T$-birleşimleri vardır. [@cookcunningham1998, Bölüm 5] de eşlemeler hakkındadır.
+[@schrijver2003, Bölüm 17] atama problemini, aynı kitabın Bölüm 26'sı Edmonds'ın ağırlıklı algoritmasını, Bölüm 29'u $T$-bağlarını ve postacıyı ele alır. [@kortevygen2018, Bölüm 11] içinde ağırlıklı algoritmanın $O(n^3)$ adımlık bir sürümü, [@kortevygen2018, Bölüm 12] içinde $T$-bağları vardır. [@cookcunningham1998, Bölüm 5] de eşlemeler hakkındadır.
 
 Mathlib'de mükemmel eşlemeler `SimpleGraph.Subgraph.IsPerfectMatching`, Tutte teoremi ise `SimpleGraph.tutte` adıyla vardır [@mathlib2026]. Orada maliyetli eşlemeler bulamadık.

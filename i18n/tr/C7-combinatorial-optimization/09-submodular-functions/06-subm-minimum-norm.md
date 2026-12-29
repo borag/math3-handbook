@@ -15,7 +15,7 @@ Atölyenin taban politopu kendi düzleminde. $O$ noktası, orijinden bu düzleme
 :::
 
 ::: theorem thm:subm-minimum-norm (Fujishige: en kısa vektör en küçük kümeleri bilir) {lean="none: Mathlib has no base polytopes; checked by the Go tests"}
-$f$, sonlu bir $E$ kümesinin alt kümeleri üzerinde, $f(\emptyset) = 0$ olan alt modüler bir fonksiyon ve $x^*$, $B(f)$'nin en küçük normlu noktası olsun. Şöyle koyun:
+$f$, sonlu bir $E$ kümesinin alt kümeleri üzerinde, $f(\emptyset) = 0$ olan altmodüler bir fonksiyon ve $x^*$, $B(f)$'nin en küçük normlu noktası olsun. Şöyle koyun:
 $$ S^- = \{e : x^*_e < 0\}, \qquad S^0 = \{e : x^*_e \le 0\} . $$
 İki kümenin de değeri $f$'nin en küçük değeridir. Değeri en küçük olan her $S$ kümesi $S^- \subseteq S \subseteq S^0$ koşulunu sağlar.
 :::
@@ -49,7 +49,7 @@ $$ \tfrac12 \lVert x_k \rVert^2 - \tfrac12 \lVert x^* \rVert^2 \le \frac{2 D^2}{
 $x^*$'a yakın bir nokta $x^*$ değildir. Küçük elemanlarının işareti yanlış olabilir, dolayısıyla $S^-$'yi ondan okuyamayız. Ama elemanları sıralayabilir ve verdikleri $n$ kümenin değerlerini sorabiliriz. En iyisi ne kadar iyidir? $x$'in ne kadar iyi olduğunu, @eq:gdes-fw-gap içinde kullanılan boşlukla ölçeriz.
 
 ::: proposition prop:subm-rounding (Boşluktan bir kümeye) {lean="none: Mathlib has no base polytopes; checked by the Go tests"}
-$f$, $f(\emptyset) = 0$ olan alt modüler bir fonksiyon ve $\lvert E \rvert = n \ge 1$ olsun. $x \in B(f)$ için
+$f$, $f(\emptyset) = 0$ olan altmodüler bir fonksiyon ve $\lvert E \rvert = n \ge 1$ olsun. $x \in B(f)$ için
 $$ \varepsilon = \max \{x (x - s) : s \in B(f)\} $$ {#eq:subm-gap}
 sayısı, $\tfrac12 \lVert x \rVert^2$'nin $x$'teki dualite boşluğu olsun. Elemanları $x_{e_1} \le \dots \le x_{e_n}$ olacak biçimde sıralayın. O zaman $E_0 = \emptyset, E_1, \dots, E_n$ kümelerinden biri şunu sağlar:
 $$ f(E_i) \le x^-(E) + \sqrt{n \varepsilon / 2} \le \min f + \sqrt{n \varepsilon / 2} . $$ {#eq:subm-rounding}

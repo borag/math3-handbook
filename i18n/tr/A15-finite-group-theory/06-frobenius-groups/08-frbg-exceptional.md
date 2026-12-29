@@ -1,5 +1,5 @@
 ---
-title: "İstisnai karakterler ve tek mertebe"
+title: "İstisnai karakterler ve mertebesi tek sayı olan gruplar"
 source: content/A15-finite-group-theory/06-frobenius-groups/08-frbg-exceptional.md
 source_hash: "abd44ec6"
 translator: agent:tr-claude-opus-5-6-2026-12
@@ -80,7 +80,7 @@ $D_5$'in $\alpha$ ve $\beta$ sınıf fonksiyonları (solda) ve $A_5$'in bunlarda
 
 *Kuaterniyon Sylow alt grupları.* Brauer ve Suzuki 1959'da, bir Sylow 2-alt grubu genelleştirilmiş kuaterniyon grubu olan sonlu bir grubun basit olmadığını ispatladı [@brauersuzuki1959]. Daha kesin olarak, $K$ onun mertebesi tek sayı olan en büyük normal alt grubu olsun. O zaman $G/K$'nin merkezinin mertebesi 2'dir.
 
-*Tek mertebe.* Feit ve Thompson'ın **tek mertebe teoremi** (odd order theorem), mertebesi tek sayı olan her sonlu grubun çözülebilir olduğunu söyler [@feitthompson1963]. Makale 255 sayfadır. Bir bilgisayar biçimsel bir ispatı doğrulamıştır [@gonthier2013]. Bölüm 11 bu teoremin sonlu basit grupların sınıflandırılmasındaki yerini açıklar.
+*Mertebesi tek sayı olan gruplar.* Feit ve Thompson'ın **tek mertebeli gruplar teoremi** (odd order theorem), mertebesi tek sayı olan her sonlu grubun çözülebilir olduğunu söyler [@feitthompson1963]. Makale 255 sayfadır. Bir bilgisayar biçimsel bir ispatı doğrulamıştır [@gonthier2013]. Bölüm 11 bu teoremin sonlu basit grupların sınıflandırılmasındaki yerini açıklar.
 
 ## Suzuki'nin ispatının ana hatları
 
@@ -92,7 +92,7 @@ Belirli türden hiçbir grup olmadığı nasıl ispatlanabilir? Birinci teoremin
 
 *Çelişki.* Bu ailelerin ortak bir karakteri olmadığı gösterilir. $1_G$ ile birlikte bunlar $G$'nin bütün indirgenemez karakterleridir. Mertebe tek sayı iken, derecelerinin karelerinin toplamı bölüntüdeki parçaların büyüklüklerine uymaz. Hesap için [@suzuki1957] makalesine bakın.
 
-Tek mertebe teoreminde merkezleyenler değişmeli olmak zorunda değildir ve maksimal alt grupların incelenmesi makalenin büyük bölümünü alır.
+Tek mertebeli gruplar teoreminde merkezleyenler değişmeli olmak zorunda değildir ve maksimal alt grupların incelenmesi makalenin büyük bölümünü alır.
 
 ::: check chk:frbg-exceptional
 1. $S_4$'ün şu alt gruplarından hangileri TI alt grubudur: $\langle (1\ 2\ 3) \rangle$, $V_4$, bir Sylow 2-alt grubu?

@@ -1,5 +1,5 @@
 ---
-title: İzotipik bileşenler ve kaide
+title: İzotipik bileşenler ve sokul
 source: content/A6-modules/10-semisimple-modules/06-ssm-isotypic.md
 source_hash: "ab78c59a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -70,35 +70,35 @@ $S_1 \not\cong S_2$ olmak üzere $M = S_1^2 \oplus S_2$ modülü ve bir endomorf
 
 @fig:ssm-isotypic matrislerin biçimini gösteriyor. Örneğin $\mathbb{Q}$ üzerinde $A = \operatorname{diag}(2, 2, 3)$ olsun. O zaman $S_1 = \mathbb{Q}[x]/(x - 2)$ ve $S_2 = \mathbb{Q}[x]/(x - 3)$ için $V_A \cong S_1^2 \oplus S_2$ ve $D_1 = D_2 = \mathbb{Q}$ olur. Teorem, $A$ ile değişmeli olan matrislerin $5$ boyutlu $M_2(\mathbb{Q}) \times \mathbb{Q}$ halkasını oluşturduğunu söyler. Bunlar, keyfî bir $2 \times 2$ bloğu ve bir $1 \times 1$ bloğu olan blok köşegen matrislerdir ve doğrudan bir hesap bunu doğrular.
 
-## Kaide
+## Sokul
 
 Yarı basit olmayan bir modülün de en büyük yarı basit alt modülü vardır.
 
-::: definition def:ssm-socle (Kaide)
-Bir $M$ sol $R$-modülünün **kaide**si (socle) $\operatorname{soc}(M)$, $M$ içindeki bütün basit alt modüllerin toplamıdır; hiç basit alt modül yoksa $0$'dır.
+::: definition def:ssm-socle (Sokul)
+Bir $M$ sol $R$-modülünün **sokul**u (socle) $\operatorname{soc}(M)$, $M$ içindeki bütün basit alt modüllerin toplamıdır; hiç basit alt modül yoksa $0$'dır.
 :::
 
 ::: lean def:ssm-socle
 :::
 
-Kaide, tanımı gereği yarı basittir ve her yarı basit alt modül onun içinde yer alır. Bu yüzden $M$, ancak ve ancak $\operatorname{soc}(M) = M$ ise yarı basittir. $R$-doğrusal bir $f : M \to N$ dönüşümü her basit alt modülü $0$'a ya da bir basit alt modüle gönderir, dolayısıyla $f(\operatorname{soc} M) \subseteq \operatorname{soc} N$.
+Sokul, tanımı gereği yarı basittir ve her yarı basit alt modül onun içinde yer alır. Bu yüzden $M$, ancak ve ancak $\operatorname{soc}(M) = M$ ise yarı basittir. $R$-doğrusal bir $f : M \to N$ dönüşümü her basit alt modülü $0$'a ya da bir basit alt modüle gönderir, dolayısıyla $f(\operatorname{soc} M) \subseteq \operatorname{soc} N$.
 
-::: proposition prop:ssm-socle-zn (Devirli bir grubun kaidesi) {lean="none: the proof needs the simple subgroups of a finite cyclic group, a long argument that is not in Lean yet"}
+::: proposition prop:ssm-socle-zn (Devirli bir grubun sokulu) {lean="none: the proof needs the simple subgroups of a finite cyclic group, a long argument that is not in Lean yet"}
 $n \geq 2$ olsun ve $r$, $n$'yi bölen farklı asalların çarpımı olsun. O zaman $\operatorname{soc}(\mathbb{Z}/n)$, $n/r$ ile üretilen alt gruptur ve mertebesi $r$ olan devirli bir gruptur. Yani $\mathbb{Z}/n$, ancak ve ancak $n$ kare çarpan içermiyorsa yarı basittir. Aynı biçimde, bir $k$ cismi ve sabit olmayan $f \in k[x]$ için $\operatorname{soc}(k[x]/(f)) = (f/r)/(f)$ olur; burada $r$, $f$'nin farklı monik indirgenemez çarpanlarının çarpımıdır.
 :::
 
 ::: proof
-$\mathbb{Z}/n$ içindeki bir basit alt modül, $p \mid n$ olmak üzere mertebesi bir $p$ asalı olan alt gruptur. Devirli $\mathbb{Z}/n$ grubunun, $n$'yi bölen her mertebe için tek bir alt grubu vardır ve $p$ mertebeli olan $n/p$ ile üretilir. Böylece kaide, $p \mid n$ olan $n/p$ elemanlarıyla üretilen alt gruptur; bu da onların en büyük ortak böleni ile üretilir. $q^e$, $q$ asalının $n$ içindeki tam kuvveti ise, $n/p$ sayıları arasında $q$'nün en küçük kuvveti $q^{e-1}$'dir. Dolayısıyla en büyük ortak bölen $n/r$'dir ve onun ürettiği alt grubun mertebesi $r$'dir. Bu alt grup, ancak ve ancak $r = n$ ise $\mathbb{Z}/n$'nin tamamıdır. $k[x]/(f)$ için ispat aynıdır: alt modüller, $f$'nin monik bölenleri $g$ için $(g)/(f)$ olur ve mertebe yerine, monik indirgenemez bir $h$ için $\dim k[x]/(h) = \deg h$ kullanılır.
+$\mathbb{Z}/n$ içindeki bir basit alt modül, $p \mid n$ olmak üzere mertebesi bir $p$ asalı olan alt gruptur. Devirli $\mathbb{Z}/n$ grubunun, $n$'yi bölen her mertebe için tek bir alt grubu vardır ve $p$ mertebeli olan $n/p$ ile üretilir. Böylece sokul, $p \mid n$ olan $n/p$ elemanlarıyla üretilen alt gruptur; bu da onların en büyük ortak böleni ile üretilir. $q^e$, $q$ asalının $n$ içindeki tam kuvveti ise, $n/p$ sayıları arasında $q$'nün en küçük kuvveti $q^{e-1}$'dir. Dolayısıyla en büyük ortak bölen $n/r$'dir ve onun ürettiği alt grubun mertebesi $r$'dir. Bu alt grup, ancak ve ancak $r = n$ ise $\mathbb{Z}/n$'nin tamamıdır. $k[x]/(f)$ için ispat aynıdır: alt modüller, $f$'nin monik bölenleri $g$ için $(g)/(f)$ olur ve mertebe yerine, monik indirgenemez bir $h$ için $\dim k[x]/(h) = \deg h$ kullanılır.
 :::
 
-$n = 72 = 2^3 \cdot 3^2$ için $r = 6$ bulunur ve $\operatorname{soc}(\mathbb{Z}/72)$, $12$ ile üretilen, mertebesi $6$ olan alt gruptur (@fig:ssm-socle). Onun iki basit alt modülü $36$ ve $24$ ile üretilir ve mertebeleri $2$ ve $3$'tür. $f = x^n$ için $r = x$ bulunur ve $k[x]/(x^n)$ modülünün kaidesi, $x^{n-1}$ ile gerilen doğrudur. Operatör dilinde bu, nilpotent Jordan bloğunun çekirdeğidir; bir doğrudur, oysa modülün boyutu $n$'dir.
+$n = 72 = 2^3 \cdot 3^2$ için $r = 6$ bulunur ve $\operatorname{soc}(\mathbb{Z}/72)$, $12$ ile üretilen, mertebesi $6$ olan alt gruptur (@fig:ssm-socle). Onun iki basit alt modülü $36$ ve $24$ ile üretilir ve mertebeleri $2$ ve $3$'tür. $f = x^n$ için $r = x$ bulunur ve $k[x]/(x^n)$ modülünün sokulu, $x^{n-1}$ ile gerilen doğrudur. Operatör dilinde bu, nilpotent Jordan bloğunun çekirdeğidir; bir doğrudur, oysa modülün boyutu $n$'dir.
 
 ::: figure fig:ssm-socle {fig=a6-ssm-socle width=0.9}
-$\mathbb{Z}/72$ grubunun on iki alt grubu, içermeye göre sıralanmış; $(d)$, $d$ ile üretilen alt gruptur. Mertebeleri $2$ ve $3$ olan iki basit alt grup $(36)$ ve $(24)$ ile bunların toplamı olan, mertebesi $6$ olan $(12)$ kaidesi vurgu renginde gösterilmiştir.
+$\mathbb{Z}/72$ grubunun on iki alt grubu, içermeye göre sıralanmış; $(d)$, $d$ ile üretilen alt gruptur. Mertebeleri $2$ ve $3$ olan iki basit alt grup $(36)$ ve $(24)$ ile bunların toplamı olan, mertebesi $6$ olan $(12)$ sokulu vurgu renginde gösterilmiştir.
 :::
 
 ::: check chk:ssm-isotypic
 1. $\mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/3$ modülünün izotipik bileşenlerini ve endomorfizma halkasını bulun.
-2. $\operatorname{soc}(\mathbb{Z}/100)$ ve $\operatorname{soc}(\mathbb{Z}/4 \oplus \mathbb{Z}/2)$ kaidelerini bulun.
+2. $\operatorname{soc}(\mathbb{Z}/100)$ ve $\operatorname{soc}(\mathbb{Z}/4 \oplus \mathbb{Z}/2)$ sokullarını bulun.
 3. $\operatorname{diag}(1, 1, 1, 2)$ ile değişmeli olan matrislerin boyutu kaçtır?
 :::

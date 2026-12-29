@@ -8,15 +8,15 @@ reviewed_by: ""
 
 Kısım 7.7'de dış otomorfizma grubu, basit bir grubun hemen üzerinde kaç grup bulunduğunu ölçüyordu. $\mathrm{PSL}_n(q)$ için, iç olmayan otomorfizmaların üç doğal türü vardır.
 
-::: definition def:pslq-automorphisms (Köşegen, cisim ve çizge otomorfizmaları) {lean="none: not in Mathlib"}
+::: definition def:pslq-automorphisms (Köşegen, cisim ve diyagram otomorfizmaları) {lean="none: not in Mathlib"}
 $q = p^f$ ve $\varphi(x) = x^p$ olsun. Aşağıdaki dönüşümler $\mathrm{SL}_n(q)$ grubunun otomorfizmalarıdır. Skaler matrisleri skaler matrislere gönderirler, dolayısıyla $\mathrm{PSL}_n(q)$ grubunun otomorfizmalarını verirler.
 
 1. *Köşegen otomorfizma*, bir $h \in \mathrm{GL}_n(q)$ köşegen matrisiyle $g \mapsto hgh^{-1}$ dönüşümüdür.
 2. $g$'nin bütün elemanlarına bir $\varphi^j$ kuvvetini uygulayan dönüşüme **cisim otomorfizması** (field automorphism) denir.
-3. $g^T$ devrik matris olmak üzere $g \mapsto (g^T)^{-1}$ dönüşümüne **çizge otomorfizması** (graph automorphism) denir.
+3. $g^T$ devrik matris olmak üzere $g \mapsto (g^T)^{-1}$ dönüşümüne **diyagram otomorfizması** (graph automorphism) denir.
 :::
 
-Köşegen matrisler ve $\mathrm{SL}_n(q)$, $\mathrm{GL}_n(q)$ grubunu üretir. Demek ki köşegen ve iç otomorfizmalar, $\mathrm{PGL}_n(q)$ grubunun elemanlarıyla eşlemelerin grubunu üretir. Çizge otomorfizması bir noktanın sabitleyenini, $n - 1$ boyutlu bir alt uzayın sabitleyenine gönderir. *Çizge* sözcüğü, gruba bağlanan ve yan yana $n - 1$ köşesi olan bir diyagramın bir simetrisini anlatır. $n = 2$ için yeni bir şey elde etmeyiz:
+Köşegen matrisler ve $\mathrm{SL}_n(q)$, $\mathrm{GL}_n(q)$ grubunu üretir. Demek ki köşegen ve iç otomorfizmalar, $\mathrm{PGL}_n(q)$ grubunun elemanlarıyla eşlemelerin grubunu üretir. Diyagram otomorfizması bir noktanın sabitleyenini, $n - 1$ boyutlu bir alt uzayın sabitleyenine gönderir. *Çizge* sözcüğü, gruba bağlanan ve yan yana $n - 1$ köşesi olan bir diyagramın bir simetrisini anlatır. $n = 2$ için yeni bir şey elde etmeyiz:
 $$
 (g^T)^{-1} = JgJ^{-1} \quad\text{burada } J = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} \text{ ve } g \in \mathrm{SL}_2(q) .
 $$ {#eq:pslq-inverse-transpose}
@@ -78,7 +78,7 @@ $\mathrm{PSL}_2(9)$ ile $\mathrm{P}\Gamma\mathrm{L}_2(9)$ arasındaki gruplar. H
 
 ## Genel durum
 
-$n \ge 3$ için çizge otomorfizması öteki türlerin bir çarpımı değildir (@exr:pslq-inverse-transpose). Schreier ve van der Waerden başka bir şey olmadığını ispatladı: $\mathrm{PSL}_n(q)$ grubunun her otomorfizması bir iç, bir köşegen, bir cisim ve bir çizge otomorfizmasının çarpımıdır [@schreierwaerden1928]. Demek ki $d = \gcd(n, q - 1)$ olmak üzere $\operatorname{Aut}/\operatorname{Inn}$ bölüm grubunun mertebesi $2df$'dir. Bunu burada ispatlamıyoruz. İki izomorfizmayla test edebiliriz: $\mathrm{PSL}_3(2) \cong \mathrm{PSL}_2(7)$ için ve $\mathrm{PSL}_4(2) \cong A_8$ için iki yan da 2 der.
+$n \ge 3$ için diyagram otomorfizması öteki türlerin bir çarpımı değildir (@exr:pslq-inverse-transpose). Schreier ve van der Waerden başka bir şey olmadığını ispatladı: $\mathrm{PSL}_n(q)$ grubunun her otomorfizması bir iç, bir köşegen, bir cisim ve bir diyagram otomorfizmasının çarpımıdır [@schreierwaerden1928]. Demek ki $d = \gcd(n, q - 1)$ olmak üzere $\operatorname{Aut}/\operatorname{Inn}$ bölüm grubunun mertebesi $2df$'dir. Bunu burada ispatlamıyoruz. İki izomorfizmayla test edebiliriz: $\mathrm{PSL}_3(2) \cong \mathrm{PSL}_2(7)$ için ve $\mathrm{PSL}_4(2) \cong A_8$ için iki yan da 2 der.
 
 $\mathrm{PSL}_n(q)$ grubunun [[schur-multiplier|Schur çarpanı]] da bilinir. $\mathrm{PSL}_n(q)$ basit ise $\mathrm{SL}_n(q)$, onun, çekirdeğinin mertebesi $d$ olan mükemmel bir merkezî genişlemesidir. Çoğu durumda bu en büyüğüdür, dolayısıyla çarpan, mertebesi $d$ olan devirli bir gruptur. $n$ ve $q$'nun küçük olduğu, çarpanın daha büyük olduğu birkaç istisna vardır [@wilson2009, Bölüm 3]. $n = 2$ için bu sorunun incelenmesi Schur'a kadar gider [@schur1907]. Bu olguları burada ispatlamıyoruz. $\mathrm{PSL}_2(5) \cong A_5$ için $d = 2$'dir ve bu, @prop:tnsf-a5-cover ile uyuşur. Aynı grup, $d = 1$ olan $\mathrm{PSL}_2(4)$'tür. Demek ki $q = 4$ istisnalardan biridir.
 

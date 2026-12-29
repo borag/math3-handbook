@@ -82,7 +82,7 @@ func (g *Group) Radical() Set {
 }
 ```
 
-Katman 5. adımı izler. `Minimal` yöntemi $M$ alt gruplarını döndürür ve $N = 1$ ve $C = G$ ile bunların çarpımı $G$'nin kaidesidir.
+Katman 5. adımı izler. `Minimal` yöntemi $M$ alt gruplarını döndürür ve $N = 1$ ve $C = G$ ile bunların çarpımı $G$'nin sokuludur.
 
 ```go file=examples/A15/fitting/fitting.go region=star
 // Layer returns E(G), the derived subgroup of S, where S/Z is the product of

@@ -208,7 +208,7 @@ $\mu = \sqrt n \, \theta$ ile risk, @eq:cvlm-hodges-risk içindeki $r(\mu, c)$'d
 
 $n^{-1/4}$ kesim noktası ve $n = 10^4$ için Kısım 12.1'in tablosunda aynı $68.9$ sayısı vardır. Risk $n$'ye yalnızca $c$ ve $\mu$ aracılığıyla bağlıdır ve $(10^6)^{1/6} = 10 = (10^4)^{1/4}$'tür.
 
-$c \to \infty$ olduğundan bu kestirici de $0$'da süper etkindir. Kesim noktası daha küçüktür, dolayısıyla aynı $n$ için $0$'da daha az kazanır ve $0$'ın yakınında daha az öder. @prop:cvlm-price gereğince en büyük riski yine $\infty$'a gider.
+$c \to \infty$ olduğundan bu kestirici de $0$'da süperetkindir. Kesim noktası daha küçüktür, dolayısıyla aynı $n$ için $0$'da daha az kazanır ve $0$'ın yakınında daha az öder. @prop:cvlm-price gereğince en büyük riski yine $\infty$'a gider.
 :::
 
 ::: solution exr:cvlm-interval-lean

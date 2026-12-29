@@ -20,7 +20,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - en iyi yansız kestiriciyi bulmak ya da böyle bir kestiricinin olmadığını göstermek;
 - bir modeldeki ve bir istatistikteki bilgiyi hesaplamak;
-- birden çok parametre için Cramér-Rao alt sınırını ispatlamak ve bir rahatsızlık parametresinin bedelini hesaplamak;
+- birden çok parametre için Cramér-Rao alt sınırını ispatlamak ve bir rahatsız edici parametrenin bedelini hesaplamak;
 - bir varyansı türev kullanmadan, her kestiricinin hatasını ise bir önselle alttan sınırlamak;
 - bir U-istatistiğinin varyansını hesaplamak;
 - partiler arasındaki varyansı kestirmek.

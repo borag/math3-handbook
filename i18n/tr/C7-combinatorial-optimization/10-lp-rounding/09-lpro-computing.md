@@ -44,12 +44,12 @@ Ne kadar ileri gidilebilir? Her problem için iki soru vardır: polinom zamanlı
 | 3 literalli tümceler | $\frac78$ (@exr:lpro-three-literals) | $\frac78 + \varepsilon$ [@hastad2001] | P $\neq$ NP |
 | Steiner ağacı | $\ln 4 + \varepsilon < 1.39$ [@byrka2013] | $\frac{96}{95}$ [@chlebikchlebikova2008] | P $\neq$ NP |
 | Steiner ormanı | $2 - 10^{-11}$ [@ahmadi2025] | ağaç için olan | P $\neq$ NP |
-| Tesis yerleştirme, metrik | 1.488 [@li2013] | 1.463 [@guhakhuller1999] | P $\neq$ NP'den güçlü |
+| Tesis yeri seçimi, metrik | 1.488 [@li2013] | 1.463 [@guhakhuller1999] | P $\neq$ NP'den güçlü |
 | Makinelerdeki işler | 2 (@thm:lpro-scheduling) | $\frac32$ [@lenstrashmoystardos1990] | P $\neq$ NP |
 
-$\frac78 + \varepsilon$ sınırı, tam olarak üç literalli tümceler içindir. Orada daha büyük bir oran daha iyidir ve polinom zamanlı hiçbir algoritma sınıra ulaşmaz. Tabloda $\varepsilon$ herhangi bir pozitif sayıdır. Köşe örtüsü için eski sınır 1.36'ydı [@dinursafra2005]. Tek çözümlü oyunlar sanısı altında köşe örtüsünün hiçbir $2 - \varepsilon$ oranı yoktur [@khotregev2008]. Tesis yerleştirme için varsayım, NP'de $n^{O(\log \log n)}$ adımda çözülemeyen problemler bulunduğudur. D14 cildi böyle sınırları açıklar.
+$\frac78 + \varepsilon$ sınırı, tam olarak üç literalli tümceler içindir. Orada daha büyük bir oran daha iyidir ve polinom zamanlı hiçbir algoritma sınıra ulaşmaz. Tabloda $\varepsilon$ herhangi bir pozitif sayıdır. Köşe örtüsü için eski sınır 1.36'ydı [@dinursafra2005]. Tek çözümlü oyunlar sanısı altında köşe örtüsünün hiçbir $2 - \varepsilon$ oranı yoktur [@khotregev2008]. Tesis yeri seçimi için varsayım, NP'de $n^{O(\log \log n)}$ adımda çözülemeyen problemler bulunduğudur. D14 cildi böyle sınırları açıklar.
 
-Üç iddia, bu bölüm yazılmadan önceki son haftalardandır. Onlara 27 Aralık 2026'da yeniden baktık. Hakem incelemesinden geçmemiş ön baskılardı ve bu bölümde hiçbir şey onları kullanmaz. 14 Aralık 2026 tarihli bir metin, Steiner ağacı için $\ln 4$'ün biraz altında bir oran iddia eder [@hajiaghayi2026]. 17 Aralık tarihli bir başkası aynı problem için 1.288 iddia eder [@lizeng2026]. 25 Kasım tarihli bir metin, tesis yerleştirme için, tablodaki 1.463 sınırına inen bir oran iddia eder [@hajiaghayimahdian2026].
+Üç iddia, bu bölüm yazılmadan önceki son haftalardandır. Onlara 27 Aralık 2026'da yeniden baktık. Hakem incelemesinden geçmemiş ön baskılardı ve bu bölümde hiçbir şey onları kullanmaz. 14 Aralık 2026 tarihli bir metin, Steiner ağacı için $\ln 4$'ün biraz altında bir oran iddia eder [@hajiaghayi2026]. 17 Aralık tarihli bir başkası aynı problem için 1.288 iddia eder [@lizeng2026]. 25 Kasım tarihli bir metin, tesis yeri seçimi için, tablodaki 1.463 sınırına inen bir oran iddia eder [@hajiaghayimahdian2026].
 
 ::: check chk:lpro-computing
 1. İlk tabloda, satın alınan bütün ayrıtların ortalaması teoremle çelişmeden neden $2 - \frac2k$'den büyük olabilir?

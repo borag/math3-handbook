@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pgrp-maximal-class
-1. Devirli bir grubun sınıfı 1'dir, dolayısıyla $n \ge 2$ için eş sınıfı $n - 1$'dir. Ekstra özel grubun sınıfı 2, mertebesi $p^{1 + 2n}$'dir, dolayısıyla eş sınıfı $2n - 1$'dir.
+1. Devirli bir grubun sınıfı 1'dir, dolayısıyla $n \ge 2$ için kosınıfı $n - 1$'dir. Ekstra özel grubun sınıfı 2, mertebesi $p^{1 + 2n}$'dir, dolayısıyla kosınıfı $2n - 1$'dir.
 2. @thm:pgrp-maximal-class gereğince $P$ dihedral, yarı dihedral ya da genelleştirilmiş kuaterniyondur, ya da değişmelidir. Bu bölüm grubu olan değişmeli bir grup, mertebesi 2 olan üç elemanı olan $\mathbb{Z}/2 \times \mathbb{Z}/2$'dir. $D_{2^{n-1}}$ için $2^{n-1} + 1 = 5$, yani $n = 3$ gerekir. $SD_{2^n}$ için $2^{n-2} + 1 = 5$, yani $n = 4$ gerekir. Demek ki $P$, $D_4$ ya da $SD_{16}$'dır. İkisi arasında mertebe karar verir.
 3. Her $1, 2, \dots, 2^{n-2}$ mertebesinden bir normal alt grup, sonra üç maksimal alt grup ve $P$ vardır. Bunlar birlikte $(n - 1) + 3 + 1 = n + 3$ eder.
 :::

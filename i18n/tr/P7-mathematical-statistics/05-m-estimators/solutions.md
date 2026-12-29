@@ -91,7 +91,7 @@ Dağılımı $(1 - t) P + t \delta_x$ olan bir değişkenin ortalaması $\mu + t
 $$ (1 - t) \sigma^2 + t x^2 - t^2 x^2 = (1 - t) \sigma^2 + t (1 - t) x^2 . $$
 Genel olarak $x$'in yerini $x - \mu$ alır. $t = 0$'daki türev şudur:
 $$ \operatorname{IF}(x) = (x - \mu)^2 - \sigma^2 . $$
-Bunun bir sınırı yoktur, dolayısıyla büyük hata duyarlılığı $\infty$'dur.
+Bunun bir sınırı yoktur, dolayısıyla kaba hata duyarlılığı $\infty$'dur.
 :::
 
 ::: solution exr:mzes-gamma-shape

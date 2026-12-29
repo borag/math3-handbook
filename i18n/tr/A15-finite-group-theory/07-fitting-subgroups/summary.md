@@ -7,10 +7,10 @@ reviewed_by: ""
 ---
 
 - Nilpotent iki normal alt grubun çarpımı nilpotenttir (@thm:gfit-fitting). Demek ki her sonlu grubun bir en büyük nilpotent normal alt grubu $F(G)$ vardır ve bu, $O_p(G)$ $p$-özlerinin çarpımıdır.
-- $F(G)$, bütün baş çarpanları merkezleyen elemanların kümesidir (@thm:gfit-chief). Çözülebilir bir grupta kendi merkezleyenini içerir (@thm:gfit-solvable). Ayrıca $F(G/\Phi(G)) = F(G)/\Phi(G)$'dir (@prop:gfit-frattini).
+- $F(G)$, bütün ana çarpanları merkezleyen elemanların kümesidir (@thm:gfit-chief). Çözülebilir bir grupta kendi merkezleyenini içerir (@thm:gfit-solvable). Ayrıca $F(G/\Phi(G)) = F(G)/\Phi(G)$'dir (@prop:gfit-frattini).
 - İki altnormal alt grup, altnormal bir alt grup üretir (@thm:gfit-join). Baer teoremi: ancak ve ancak $x$ ile $x$'in her eşleniği nilpotent bir grup üretiyorsa $x \in F(G)$'dir (@thm:gfit-baer).
 - Farklı bileşenler birbiriyle değişmelidir ve $E(G)$ onların çarpımıdır (@thm:gfit-layer).
-- $F^*(G) = E(G)F(G)$, her sonlu grupta kendi merkezleyenini içerir (@thm:gfit-bender). Her baş çarpan üzerinde bir iç otomorfizma olarak etki eden elemanların kümesidir (@thm:gfit-inner).
+- $F^*(G) = E(G)F(G)$, her sonlu grupta kendi merkezleyenini içerir (@thm:gfit-bender). Her ana çarpan üzerinde bir iç otomorfizma olarak etki eden elemanların kümesidir (@thm:gfit-inner).
 - $G$, $p$-çözülebilir ve $O_{p'}(G) = 1$ ise $C_G(O_p(G)) \le O_p(G)$'dir (@thm:gfit-hall-higman). $p$-çözülebilir bir $G$ grubunun bir $R$ $p$-alt grubu için $O_{p'}(N_G(R)) \le O_{p'}(G)$'dir (@thm:gfit-local-core).
 - $G$, ancak ve ancak $F^*(G)$ değişmeli olmayan basit bir grup ise hemen hemen basittir (@prop:gfit-almost-simple). Değişmeli olmayan sonlu bir basit $T$ grubu için $\operatorname{Aut}(T^k) \cong \operatorname{Aut}(T) \wr S_k$'dir (@thm:gfit-power).
 - $n \ne 2, 6$ için $S_n$'nin her otomorfizması içtir ve $\operatorname{Aut}(S_n) \cong S_n$'dir (@thm:gfit-aut-symmetric). $n = 6$ için altı total bir dış otomorfizma verir ve $|\operatorname{Aut}(S_6)| = 1440$'tır (@thm:gfit-s6).

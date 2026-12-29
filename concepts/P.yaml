@@ -6554,7 +6554,7 @@
   term:
     en: nuisance parameter
     vi: tham số phiền nhiễu
-    tr: rahatsızlık parametresi
+    tr: rahatsız edici parametre
   forms:
     en: [nuisance parameters]
     vi: []
@@ -7078,7 +7078,7 @@
   term:
     en: gross error sensitivity
     vi: độ nhạy với sai số thô
-    tr: büyük hata duyarlılığı
+    tr: kaba hata duyarlılığı
   forms:
     en: [gross error sensitivities]
     vi: []
@@ -7088,7 +7088,7 @@
   term:
     en: contamination neighbourhood
     vi: lân cận nhiễm bẩn
-    tr: bulaşma komşuluğu
+    tr: kirlenme komşuluğu
   forms:
     en: [contamination neighbourhoods]
     vi: []
@@ -7552,7 +7552,7 @@
   term:
     en: step-up procedure
     vi: thủ tục bước lên
-    tr: yukarı adımlı yöntem
+    tr: artan aşamalı yöntem
   forms:
     en: []
     vi: []
@@ -7763,7 +7763,7 @@
   term:
     en: limit experiment
     vi: thí nghiệm giới hạn
-    tr: limit deney
+    tr: limit deneyi
   forms:
     en: [limit experiments]
     vi: []
@@ -7804,7 +7804,7 @@
   term:
     en: tests with exponentially small errors
     vi: kiểm định có sai lầm nhỏ theo hàm mũ
-    tr: hataları üstel küçük testler
+    tr: hata olasılıkları üstel hızla küçülen testler
   forms:
     en: []
     vi: []
@@ -7824,7 +7824,7 @@
   term:
     en: Laplace approximation of the evidence
     vi: xấp xỉ Laplace của bằng chứng
-    tr: kanıtın Laplace yaklaşımı
+    tr: marjinal olabilirliğin Laplace yaklaşımı
   forms:
     en: []
     vi: []
@@ -7835,7 +7835,7 @@
   term:
     en: superefficient estimator
     vi: ước lượng siêu hiệu quả
-    tr: süper etkin kestirici
+    tr: süperetkin kestirici
   forms:
     en: []
     vi: []

@@ -16,8 +16,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:subm-submodular
-1. Yalnızca $n \le 2$ için. $n = 1$ için her fonksiyon alt modülerdir ve $n = 2$ için $1 + 1 \ge 0 + 0$'dır. $n \ge 3$ için eşitsizlik $\{1, 2\}$ ve $\{2, 3\}$'te geçersizdir: $0 + 0 < 1 + 1$.
-2. Birincisi ve üçüncüsü. İkincisi süpermodülerdir ve yalnızca $f$ modüler ise alt modülerdir.
+1. Yalnızca $n \le 2$ için. $n = 1$ için her fonksiyon altmodülerdir ve $n = 2$ için $1 + 1 \ge 0 + 0$'dır. $n \ge 3$ için eşitsizlik $\{1, 2\}$ ve $\{2, 3\}$'te geçersizdir: $0 + 0 < 1 + 1$.
+2. Birincisi ve üçüncüsü. İkincisi süpermodülerdir ve yalnızca $f$ modüler ise altmodülerdir.
 3. $f(S \cup T) \le f(S) + f(T) - f(\emptyset) \le f(S) + f(T)$'dir.
 4. $\emptyset$, 1, 2, 12 üzerindeki değerleri $0, 1, 0, 1$ ve $0, 0, 1, 1$ olan modüler fonksiyonları alın. Minimum $0, 0, 0, 1$'dir ve $0 + 0 < 1 + 0$'dır.
 :::
@@ -52,9 +52,9 @@ reviewed_by: ""
 
 ::: answer chk:subm-two
 1. $(2, 1)$ vektörüne izin verilir ve toplamı 3'tür. $S = \{1\}$ için $f_1(\{1\}) + f_2(\{2\}) = 2 + 1 = 3$'tür, dolayısıyla hiçbir toplam daha büyük değildir.
-2. $x(E)$'nin $P(f)$ üzerindeki maksimumu $f(E)$'dir. Sağ yan en küçük $f(S) + f(E \setminus S)$'dir ve alt modülerlik gereğince en az $f(E) + f(\emptyset) = f(E)$'dir.
+2. $x(E)$'nin $P(f)$ üzerindeki maksimumu $f(E)$'dir. Sağ yan en küçük $f(S) + f(E \setminus S)$'dir ve altmodülerlik gereğince en az $f(E) + f(\emptyset) = f(E)$'dir.
 3. $x_1 = x_2 = a$ ile $1 \le a \le 2$ ve $3 \le 2a \le 4$ gerekir. Demek ki $\tfrac32 \le a \le 2$ olan bütün $a$'lar koşulları sağlar ve $(2, 2)$ tam sayılıdır.
-4. Kesişim teoremi, $f$ ve $h$'nin alt modüler olmasını gerektirir. $g$ süpermodüler olduğu için $h$ fonksiyonu alt modülerdir.
+4. Kesişim teoremi, $f$ ve $h$'nin altmodüler olmasını gerektirir. $g$ süpermodüler olduğu için $h$ fonksiyonu altmodülerdir.
 :::
 
 ::: answer chk:subm-maximization
@@ -74,7 +74,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:subm-three-elements
-@prop:subm-diminishing önermesinin 3. maddesini kullanın. $f$ ve $A = \emptyset$ için üç eşitsizlik $3 + 2 \ge 4$, $3 + 2 \ge 4$ ve $2 + 2 \ge 3$'tür. $A = \{1\}$, $\{2\}$, $\{3\}$ için $4 + 4 \ge 4 + 3$, $4 + 3 \ge 4 + 2$ ve $4 + 3 \ge 4 + 2$'dir. Demek ki $f$ alt modülerdir. $g$ fonksiyonu değildir: $A = \{3\}$ için $3 + 3 < 5 + 2$'dir.
+@prop:subm-diminishing önermesinin 3. maddesini kullanın. $f$ ve $A = \emptyset$ için üç eşitsizlik $3 + 2 \ge 4$, $3 + 2 \ge 4$ ve $2 + 2 \ge 3$'tür. $A = \{1\}$, $\{2\}$, $\{3\}$ için $4 + 4 \ge 4 + 3$, $4 + 3 \ge 4 + 2$ ve $4 + 3 \ge 4 + 2$'dir. Demek ki $f$ altmodülerdir. $g$ fonksiyonu değildir: $A = \{3\}$ için $3 + 3 < 5 + 2$'dir.
 :::
 
 ::: solution exr:subm-concave-size
@@ -101,7 +101,7 @@ $$ \sum_{p(z) > 0} \sum_{x, y} \frac{p(x, z) \, p(y, z)}{p(z)} - 1 = \sum_{p(z) 
 :::
 
 ::: solution exr:subm-largest-entries
-$f(S) = \min(k, \lvert S \rvert)$ olsun. @exr:subm-concave-size gereğince alt modülerdir, çünkü farklar $k$'ye kadar 1, sonra 0'dır. $w$'nin azalan bir sırasında ilk $k$ elemanın ek değeri 1, öbürlerininki 0'dır. Demek ki $\hat f(w) = s_k(w)$'dir; bu, negatif elemanlar için de geçerlidir. @thm:subm-convex gereğince dışbükeydir. $B(f)$'nin köşeleri $\lvert K \rvert = k$ olan $\chi^K$ vektörleridir, dolayısıyla @eq:subm-support $s_k(w) = \max \{w(K) : \lvert K \rvert = k\}$ der.
+$f(S) = \min(k, \lvert S \rvert)$ olsun. @exr:subm-concave-size gereğince altmodülerdir, çünkü farklar $k$'ye kadar 1, sonra 0'dır. $w$'nin azalan bir sırasında ilk $k$ elemanın ek değeri 1, öbürlerininki 0'dır. Demek ki $\hat f(w) = s_k(w)$'dir; bu, negatif elemanlar için de geçerlidir. @thm:subm-convex gereğince dışbükeydir. $B(f)$'nin köşeleri $\lvert K \rvert = k$ olan $\chi^K$ vektörleridir, dolayısıyla @eq:subm-support $s_k(w) = \max \{w(K) : \lvert K \rvert = k\}$ der.
 :::
 
 ::: solution exr:subm-uniform
@@ -149,7 +149,7 @@ Listenin maksimal kümelerini alın; bir küme iki kez geçiyorsa yalnızca bir 
 
 *Madde 2.* $O$ değeri en büyük olan bir küme olsun. $X = R \cap O$ ve $Y = R \setminus O$ kümeleri bağımsızdır. Sabit bir $Y$ için madde 1'i, $O$'nun alt kümeleri üzerinde $h(X) = f(X \cup Y)$'ye uygulayın. $f \ge 0$ olduğundan ortalama en az $\tfrac12 f(Y) + \tfrac12 f(O \cup Y) \ge \tfrac12 f(O \cup Y)$'dir. Şimdi madde 1'i, $E \setminus O$'nun alt kümeleri üzerinde $h(Y) = f(O \cup Y)$'ye uygulayın. $f(O \cup Y)$'nin ortalaması en az $\tfrac12 f(O) + \tfrac12 f(E) \ge \tfrac12 f(O)$'dur. Birlikte bu, $\tfrac14 f(O)$ verir.
 
-$a$'dan $b$'ye bir yay için $a \in S$ ve $b \notin S$ ise $f(S) = 1$, aksi hâlde $f(S) = 0$ olsun. Bu alt modülerdir, maksimum 1'dir ve ortalama $\tfrac14$'tür.
+$a$'dan $b$'ye bir yay için $a \in S$ ve $b \notin S$ ise $f(S) = 1$, aksi hâlde $f(S) = 0$ olsun. Bu altmodülerdir, maksimum 1'dir ve ortalama $\tfrac14$'tür.
 :::
 
 ::: hint exr:subm-orientation
@@ -161,7 +161,7 @@ Ayrıtlar yönlendirilmişse her yay bir köşeye girer, dolayısıyla $d(V) = \
 
 Tersine, her ayrıt ve her köşe için bir düğümü ve her ayrıttan uçlarının her birine kapasitesi 1 olan bir yayı bulunan bir yönlü çizge kurun. Her ayrıta $-1$ talebini, her $v$ köşesine $d(v)$ talebini verin. Bütün taleplerin toplamı 0'dır. @prop:flw-circulation gereğince, bütün $U \subseteq V$ ve $F \subseteq E$ için $d(U) - \lvert F \rvert$ sayısı en çok $E \setminus F$'den $U$'ya giden yayların sayısı kadarsa tam sayılı bir dolaşım vardır. $k(U)$, en az bir ucu $U$'da olan ayrıtların sayısı olsun. Bunların her biri ya $F$'dedir ya da $E \setminus F$'den $U$'ya bir yayı vardır. Demek ki $\lvert F \rvert$ artı bu yayların sayısı en az $k(U)$'dur ve $d(U) \le k(U)$ olduğunu bilmek yeter. Ama $k(U) = \lvert E \rvert - \lvert E[V \setminus U] \rvert$ ve $d(U) = \lvert E \rvert - d(V \setminus U)$'dur, dolayısıyla bu, $V \setminus U$ için olan koşuldur. Dolaşım her ayrıttan uçlarından birine bir birim gönderir. Ayrıt bu uca girsin.
 
-$k$ bir kapsama fonksiyonudur, dolayısıyla alt modülerdir. Koşullar $d(U) \le k(U)$ ve $d(V) = k(V)$'dir. Demek ki $d$ vektörleri $B(k)$'nin tam sayı noktalarıdır.
+$k$ bir kapsama fonksiyonudur, dolayısıyla altmodülerdir. Koşullar $d(U) \le k(U)$ ve $d(V) = k(V)$'dir. Demek ki $d$ vektörleri $B(k)$'nin tam sayı noktalarıdır.
 :::
 
 ::: hint exr:subm-queyranne
@@ -181,7 +181,7 @@ $v_i$'nin seçimi gereğince $f(W_i) + f(\{u\}) \le f(W_{i-1} + u) + f(\{v_i\})$
 
 *Madde 3.* $i = n - 1$ ve $u = v_n$ alın. O zaman $W_{n-1}$, $\{v_n\}$'nin tümleyeni ve $W_{n-1} \setminus X$, $X + v_n$'nin tümleyenidir. $f$ simetrik olduğundan iddia, bütün $X \subseteq W_{n-2}$ için $2f(\{v_n\}) \le 2f(X + v_n)$ demektir. Bu $X + v_n$'ler, $v_n$'yi içeren ve $v_{n-1}$'i içermeyen bütün kümelerdir.
 
-Algoritma sırayı bulur ve $f(\{v_n\})$'yi not eder. $v_{n-1}$ ile $v_n$'yi ayıran kümeler arasında en iyi değer budur, çünkü bir küme ile tümleyeninin değeri aynıdır. Öbür kümeler için iki elemanı bir elemanda birleştirebiliriz. Yeni fonksiyon yine simetrik ve alt modülerdir. Bir eleman kalana kadar bunu yineleyin ve not edilen en küçük değeri döndürün. $m$ elemanın bir sırası $O(m^2)$ soru gerektirir ve $n - 1$ sıra vardır, dolayısıyla $O(n^3)$ soru yeter.
+Algoritma sırayı bulur ve $f(\{v_n\})$'yi not eder. $v_{n-1}$ ile $v_n$'yi ayıran kümeler arasında en iyi değer budur, çünkü bir küme ile tümleyeninin değeri aynıdır. Öbür kümeler için iki elemanı bir elemanda birleştirebiliriz. Yeni fonksiyon yine simetrik ve altmodülerdir. Bir eleman kalana kadar bunu yineleyin ve not edilen en küçük değeri döndürün. $m$ elemanın bir sırası $O(m^2)$ soru gerektirir ve $n - 1$ sıra vardır, dolayısıyla $O(n^3)$ soru yeter.
 
 *Madde 4.* Bir çizgenin kesim fonksiyonu için bu, @exr:subm-pair-order gereğince @thm:fcut-stoer-wagner teoreminin algoritmasıdır. Orada $u(W, v)$ sayısı soru sorulmadan güncel tutulur, dolayısıyla her sıra daha az adım gerektirir.
 :::

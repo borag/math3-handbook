@@ -125,7 +125,7 @@ Algoritmanın maliyetinin optimuma oranı $\frac{2m(k-1)}{k(m+1)} = \bigl( 2 - \
 ::: solution exr:lpro-nonmetric
 Küme örtüsünün bir örneği verilsin. Her $S_i$ kümesi, açma maliyeti $c_i$ olan bir yer, her eleman bir müşteri olur. $M = 1 + \sum_i c_i$ olmak üzere, $j \in S_i$ ise $d_{ij} = 0$, değilse $d_{ij} = M$ koyun. Bir $I$ örtüsü, maliyeti $c(I)$ olan bir açık yerler kümesidir, çünkü her müşterinin uzaklığı 0'dır. Öbür yönde, bir müşterinin uzaklığının $M$ olduğu bir planın maliyeti en az $M$'dir ve bu, bütün yerleri açık olan planınkinden fazladır. Demek ki maliyeti $M$'nin altında olan bir plan, maliyeti aynı olan bir örtüdür. İki problemin optimumu aynıdır.
 
-Tesis yerleştirme için bir algoritmanın oranı $n$ müşteri için $\rho(n)$ olsun. Onu yeni örnek üzerinde çalıştırın. Planın maliyeti en az $M$ ise yerine, daha ucuz olan bütün yerleri alın. Maliyeti optimumun en çok $\rho(n)$ katı olan bir örtü elde ederiz. Bütün adımlar polinom zamanlıdır. P $\neq$ NP ise küme örtüsünün $(1 - \varepsilon) \ln n$ oranlı polinom zamanlı bir algoritması yoktur [@dinursteurer2014]. Demek ki metriksiz tesis yerleştirmenin de yoktur.
+Tesis yeri seçimi için bir algoritmanın oranı $n$ müşteri için $\rho(n)$ olsun. Onu yeni örnek üzerinde çalıştırın. Planın maliyeti en az $M$ ise yerine, daha ucuz olan bütün yerleri alın. Maliyeti optimumun en çok $\rho(n)$ katı olan bir örtü elde ederiz. Bütün adımlar polinom zamanlıdır. P $\neq$ NP ise küme örtüsünün $(1 - \varepsilon) \ln n$ oranlı polinom zamanlı bir algoritması yoktur [@dinursteurer2014]. Demek ki metriksiz tesis yeri seçiminin de yoktur.
 :::
 
 ::: solution exr:lpro-dicut

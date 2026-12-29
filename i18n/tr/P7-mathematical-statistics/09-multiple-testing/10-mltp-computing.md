@@ -10,9 +10,9 @@ Düzeltilmiş p-değerleri, bir kuralın bütün düzeyler için sonuçlarını 
 
 ## Düzeltilmiş p-değerleri
 
-Bir hipotezin bir kural altında *düzeltilmiş p-değeri*, kuralın onu reddettiği en küçük düzeydir; $1$'in altında böyle bir düzey yoksa $1$'dir. Bu bölümün yukarı adımlı kuralları $w_k \, p_{(k)}$'yi düzeyle karşılaştırır; burada $w_k$ çarpanı $k$'ye göre artmaz. Bu çarpan Bonferroni için $m$, Hochberg için $m - k + 1$, Benjamini ve Hochberg için $\frac mk$'dir. Benjamini ve Yekutieli için $\frac{m s_m}{k}$, Storey için $\frac{\hat\pi m}{k}$'dir.
+Bir hipotezin bir kural altında *düzeltilmiş p-değeri*, kuralın onu reddettiği en küçük düzeydir; $1$'in altında böyle bir düzey yoksa $1$'dir. Bu bölümün artan aşamalı kuralları $w_k \, p_{(k)}$'yi düzeyle karşılaştırır; burada $w_k$ çarpanı $k$'ye göre artmaz. Bu çarpan Bonferroni için $m$, Hochberg için $m - k + 1$, Benjamini ve Hochberg için $\frac mk$'dir. Benjamini ve Yekutieli için $\frac{m s_m}{k}$, Storey için $\frac{\hat\pi m}{k}$'dir.
 
-::: algorithm alg:mltp-adjusted (Yukarı adımlı bir kuralın düzeltilmiş p-değerleri)
+::: algorithm alg:mltp-adjusted (Artan aşamalı bir kuralın düzeltilmiş p-değerleri)
 Girdi: $p_1, \ldots, p_m$ p-değerleri ve $w_1 \ge \cdots \ge w_m$ çarpanları. Çıktı: düzeltilmiş p-değerleri.
 
 1. p-değerlerini sıralayın ve $a = 1$ koyun.

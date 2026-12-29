@@ -64,7 +64,7 @@ $$ \lfloor yA \rfloor \bar x = \lfloor rA \rfloor \bar x - \lfloor r \rfloor (b 
 $x_v$'nin satırında temel bilinmeyenlerin katsayıları $x_v$ için 1, öbürleri için 0'dır ve yuvarlama bunları değiştirmez. Temel olmayan bilinmeyenler 0'dır. Demek ki parantezin değeri $\bar x_v$'dir. Bu, $\lfloor \bar x_v \rfloor$'den büyüktür, dolayısıyla kesme ihlal edilir.
 :::
 
-Bu kesmelerle kurulan @alg:pldy-cutting-loop döngüsüne **kesen düzlem yöntemi** (cutting-plane method) denir: gevşetmeyi çözün, çözüm tam sayılıysa durun, değilse bir kesme ekleyin ve çözümü C4'ün dual simpleks yöntemiyle onarın. Atölye için satırın seçimi önemlidir. $y$'nin satırından bir kesme yeter. $x$'in satırından program üç kesme gerektirir:
+Bu kesmelerle kurulan @alg:pldy-cutting-loop döngüsüne **kesme düzlemi yöntemi** (cutting-plane method) denir: gevşetmeyi çözün, çözüm tam sayılıysa durun, değilse bir kesme ekleyin ve çözümü C4'ün dual simpleks yöntemiyle onarın. Atölye için satırın seçimi önemlidir. $y$'nin satırından bir kesme yeter. $x$'in satırından program üç kesme gerektirir:
 
 | şimdiye kadarki kesmeler | değer |
 | --- | --- |

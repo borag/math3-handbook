@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ::: exercise exr:ssm-z12 {level=1}
 1. $\mathbb{Z}/12$ modülünü ayrışmaz $\mathbb{Z}$-modüllerinin toplamı olarak yazın. $\mathbb{Z}/4$ modülünün ayrışmaz olduğunu gösterin.
-2. $\mathbb{Z}/12$ yarı basit midir? Kaidesini bulun ve $(6)$ için $\mathbb{Z}/12$ içinde bir tümleyen olmadığını gösterin.
+2. $\mathbb{Z}/12$ yarı basit midir? Sokulunu bulun ve $(6)$ için $\mathbb{Z}/12$ içinde bir tümleyen olmadığını gösterin.
 3. Basit $\mathbb{Z}/12$-modüllerini izomorfizma farkıyla bulun.
 :::
 
@@ -17,7 +17,7 @@ $k$ bir cisim olsun ve $M = k[x]/(x^2 - 1)$ bir $k[x]$-modülü olarak alınsın
 :::
 
 ::: exercise exr:ssm-z36 {level=1}
-$\mathbb{Z}/36$ ve $\mathbb{Z}/6 \oplus \mathbb{Z}/36$ modüllerinin kaidesini bulun. Her kaideyi izotipik bileşenlerin toplamı olarak yazın.
+$\mathbb{Z}/36$ ve $\mathbb{Z}/6 \oplus \mathbb{Z}/36$ modüllerinin sokulunu bulun. Her sokulu izotipik bileşenlerin toplamı olarak yazın.
 :::
 
 ::: exercise exr:ssm-which-simple {level=1}
@@ -39,7 +39,7 @@ $\mathbb{H}$ gerçek kuaterniyonlar olsun ve $R = M_2(\mathbb{H})$ alınsın.
 ::: exercise exr:ssm-q-c4 {level=2}
 1. $\mathbb{Q}[C_4]$ halkasını cisimlerin çarpımı olarak yazın ve basit modüllerinin boyutlarını bulun.
 2. Aynısını $\mathbb{F}_3[C_4]$ ve $\mathbb{F}_5[C_4]$ için yapın.
-3. $\mathbb{F}_2[C_4] \cong \mathbb{F}_2[x]/((x+1)^4)$ olduğunu gösterin ve kaidesini bulun.
+3. $\mathbb{F}_2[C_4] \cong \mathbb{F}_2[x]/((x+1)^4)$ olduğunu gösterin ve sokulunu bulun.
 :::
 
 ::: exercise exr:ssm-f2-dim3 {level=2}
@@ -75,11 +75,11 @@ $S_1 = \mathbb{R}[x]/(x^2 + 1)$ ve $S_2 = \mathbb{R}[x]/(x - 1)$ olsun, $M = S_1
 $G = C_2 \times C_2$ olsun ve üreteçleri $a$ ile $b$ olsun.
 
 1. Halkalar olarak $\mathbb{F}_3[G] \cong \mathbb{F}_3^4$ olduğunu gösterin. $(1 \pm a)(1 \pm b)/4$ elemanlarını kullanın.
-2. $\mathbb{F}_2[G]$ halkasının yarı basit olmadığını ve kaidesinin $(1 + a)(1 + b)$ elemanının gerdiği doğru olduğunu gösterin.
+2. $\mathbb{F}_2[G]$ halkasının yarı basit olmadığını ve sokulunun $(1 + a)(1 + b)$ elemanının gerdiği doğru olduğunu gösterin.
 :::
 
 ::: exercise exr:ssm-socle-essential {level=3}
-$M$ sonlu uzunluklu bir modül olsun. $M$'nin $0$ olmayan her $N$ alt modülünün, $\operatorname{soc}(M)$ ile kesişiminin $0$'dan farklı bir alt modül olduğunu gösterin. Bir $f : M \to M'$ dönüşümünün $\operatorname{soc}(M)$ üzerine kısıtlaması birebir ise $f$'nin birebir olduğunu sonuçlandırın. Kaidesi $0$ olan $M \neq 0$ bir $\mathbb{Z}$-modülü bulun.
+$M$ sonlu uzunluklu bir modül olsun. $M$'nin $0$ olmayan her $N$ alt modülünün, $\operatorname{soc}(M)$ ile kesişiminin $0$'dan farklı bir alt modül olduğunu gösterin. Bir $f : M \to M'$ dönüşümünün $\operatorname{soc}(M)$ üzerine kısıtlaması birebir ise $f$'nin birebir olduğunu sonuçlandırın. Sokulu $0$ olan $M \neq 0$ bir $\mathbb{Z}$-modülü bulun.
 :::
 
 ::: exercise exr:ssm-tensor-split {level=3}

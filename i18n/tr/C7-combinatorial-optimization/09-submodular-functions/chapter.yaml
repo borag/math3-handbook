@@ -1,4 +1,4 @@
-title: Alt modüler fonksiyonlar
+title: Altmodüler fonksiyonlar
 budget: 36
 concepts: [submodular-function, base-polytope, polymatroid, lovasz-extension, submodular-function-minimization, minimum-norm-point, discrete-separation-theorem]
 figures: [c7-subm-opening, c7-subm-diminishing, c7-subm-greedy, c7-subm-hexagon, c7-subm-level-sets, c7-subm-extension, c7-subm-norm, c7-subm-separation, c7-subm-greedy-max]

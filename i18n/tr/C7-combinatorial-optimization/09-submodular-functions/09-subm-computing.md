@@ -41,7 +41,7 @@ $$ \frac{z_k + (k + 1) s_k}{T_{k+1}} = \frac{k}{k + 2} \cdot \frac{z_k}{T_k} + \
 Demek ki $z$ tam sayı vektörünü ve $T$ tam sayısını tutar ve hatasız hesaplarız.
 
 ::: algorithm alg:subm-minimum-norm (Sertifikalı bir en küçük küme) {lean="none: checked by the Go tests"}
-Girdi: $E$'nin alt kümeleri üzerinde, değerleri tam sayı ve $f(\emptyset) = 0$ olan alt modüler bir $f$, $\lvert E \rvert = n \ge 1$ ve bir $N$ üst sınırı.
+Girdi: $E$'nin alt kümeleri üzerinde, değerleri tam sayı ve $f(\emptyset) = 0$ olan altmodüler bir $f$, $\lvert E \rvert = n \ge 1$ ve bir $N$ üst sınırı.
 
 Çıktı: değeri en küçük olan bir $S$ kümesi ve $B(f)$'nin bunu ispatlayan bir $z/T$ noktası ya da “bitmedi”.
 

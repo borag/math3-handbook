@@ -28,7 +28,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 - “en büyük, en küçüğe eşittir” biçimindeki bir teoremi bir doğrusal programın dualinden okumak;
 - en küçük maliyetli akışları, bir ağın bütün en küçük kesimlerini ve ispatıyla birlikte bir en ucuz mükemmel eşlemeyi bulmak;
 - her sokaktan yürümek zorunda olan bir postacının turunu planlamak ve bütün kasabalardan geçen turun neden çok daha zor olduğunu açıklamak;
-- iki matroidde bağımsız olan bir küme bulmak ve alt modüler bir fonksiyonu minimize etmek;
+- iki matroidde bağımsız olan bir küme bulmak ve altmodüler bir fonksiyonu minimize etmek;
 - bir doğrusal programın ya da bir yarı tanımlı programın çözümünü yuvarlamak ve ne kadar kaybettiğinizi ispatlamak;
 - yeterince ödenene kadar fiyatları yükselten bir yaklaşıklık algoritması kurmak;
 - tur için 3/2 oranını ispatlamak ve 3/2'nin altında tam olarak ne bilindiğini söylemek;
@@ -57,7 +57,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
 4. Kısımlar. Genel bir kavram önce küçük bir çizge üzerinde görülür. Sonra tanımlar, tam ispatlarıyla teoremler ve başka örnekler gelir. Uzun bir ispat, sözcüklerle anlatılan planıyla başlar. “Dikkat” adlı bir kutu, kolayca yapılan bir hatayı belirtir.
 5. Algoritmalar. Her algoritma, durduğunun bir ispatı, cevabının doğru ya da en iyiye yakın olduğunun bir ispatı ve süresi için bir sınırla birlikte gelir. Her bölümde ana algoritmalar için Go dilinde programlar vardır. Programlar kitabın kaynağındaki `examples/C7` klasöründedir ve sayılarını kontrol eden testleri vardır.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de matroidler, eşlemeler, unimodüler matrisler ve Birkhoff teoremi vardır. Akışlar, bir alt modüler fonksiyonlar teorisi ve yaklaşıklık algoritmaları yoktur, dolayısıyla bu kitabın birçok teoremi orada hâlâ biçimsel bir ispat bekliyor. Her bölümde Lean'de bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de matroidler, eşlemeler, unimodüler matrisler ve Birkhoff teoremi vardır. Akışlar, bir altmodüler fonksiyonlar teorisi ve yaklaşıklık algoritmaları yoktur, dolayısıyla bu kitabın birçok teoremi orada hâlâ biçimsel bir ispat bekliyor. Her bölümde Lean'de bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular ve cevapları bölümün sonunda.
 8. Notlar: fikirlerin tarihçesi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.
@@ -91,7 +91,7 @@ $G = (V, E)$, $n$ köşeli ve $m$ ayrıtlı bir çizgedir; $D = (V, A)$, yaylar�
 
 Maliyetler $c$, kapasiteler $u$, ağırlıklar $w$'dir. D12 kapasiteler için $c$ yazar, bu yüzden iki kitabı karşılaştırırken dikkat edin. Primal çözüm $x$, dual çözüm $y$'dir; ikinci bir harf gerekirse $z$'dir. Bir $P$ çokyüzlüsü için $P_I$, onun koordinatları tam sayı olan noktalarının dışbükey zarfıdır.
 
-$\nu(G)$ bir eşlemenin en büyük ayrıt sayısı, $\beta(G)$ bir köşe örtüsünün en küçük köşe sayısı ve $\alpha(G)$ bağımsız köşelerin en büyük sayısıdır. Bir matroid, rank fonksiyonu $r$ olan $M = (E, \mathcal{I})$'dir ve $M^*$ onun dualidir. Alt modüler bir $f$ fonksiyonu için $B(f)$ taban politopu, $\hat{f}$ ise Lovász genişlemesidir. $X \succeq 0$, simetrik $X$ matrisinin pozitif yarı tanımlı olduğunu söyler; $\langle C, X \rangle$ ise elemanların çarpımlarının toplamıdır.
+$\nu(G)$ bir eşlemenin en büyük ayrıt sayısı, $\beta(G)$ bir köşe örtüsünün en küçük köşe sayısı ve $\alpha(G)$ bağımsız köşelerin en büyük sayısıdır. Bir matroid, rank fonksiyonu $r$ olan $M = (E, \mathcal{I})$'dir ve $M^*$ onun dualidir. Altmodüler bir $f$ fonksiyonu için $B(f)$ taban politopu, $\hat{f}$ ise Lovász genişlemesidir. $X \succeq 0$, simetrik $X$ matrisinin pozitif yarı tanımlı olduğunu söyler; $\langle C, X \rangle$ ise elemanların çarpımlarının toplamıdır.
 
 Bir yaklaşıklık algoritmasının oranı, bir minimum problemi için en az 1, bir maksimum problemi için en çok 1'dir. “D12, Kısım 9.3” gibi bir gönderme D12'nin bir kısmını gösterir.
 
@@ -103,7 +103,7 @@ Bölüm 3 ve 4'ten oluşan Kesim II klasik algoritmalara yeniden bakar. Bölüm 
 
 Bölüm 5 ve 6'dan oluşan Kesim III eşlemeler üzerinedir. Bölüm 5'te bir en ucuz mükemmel eşleme için Edmonds algoritması ve postacı problemi vardır. Bölüm 6, bu algoritmanın eşitsizliklerinin eşleme politopunu betimlediğini ispatlar.
 
-Bölüm 7-9'dan oluşan Kesim IV, bir doğrusal programın köşelerinin koordinatlarının ne zaman tam sayı olduğunu sorar. Bölüm 7'de unimodüler matrisler ve bunun gerçekleşmediği durum için ilk kesen düzlemleri vardır. Bölüm 8 bir matroid üzerinde ve iki matroidin kesişimi üzerinde optimize eder. Bölüm 9, kümeler için dışbükey fonksiyonların rolünü oynayan alt modüler fonksiyonları ele alır.
+Bölüm 7-9'dan oluşan Kesim IV, bir doğrusal programın köşelerinin koordinatlarının ne zaman tam sayı olduğunu sorar. Bölüm 7'de unimodüler matrisler ve bunun gerçekleşmediği durum için ilk kesme düzlemleri vardır. Bölüm 8 bir matroid üzerinde ve iki matroidin kesişimi üzerinde optimize eder. Bölüm 9, kümeler için dışbükey fonksiyonların rolünü oynayan altmodüler fonksiyonları ele alır.
 
 Bölüm 10-12'den oluşan Kesim V, en iyisine yakın bir cevabı kabul eder. Bölüm 10 doğrusal programları yuvarlar ve fiyatları yükseltir. Bölüm 11 vektörleri rastgele bir düzlemle yuvarlar ve kesimi ortalama olarak en büyük kesimin $\%87$'sinden çoktur. Bölüm 12'de gezgin satıcı problemi ve dönüm noktası vardır.
 
@@ -114,7 +114,7 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır. Her yol, k
 - Dönüm noktasına en kısa yol: Kısım 1.1-1.4, 1.6, 1.7, 2.1-2.4, 2.6 ve 2.8. Sonra Kısım 3.5, 4.1, 4.2, 4.7, 4.8, 5.1-5.6 ve 5.8 gelir. Son olarak Kısım 6.1-6.3, 6.6 ve 12.1-12.5 gelir.
 - Yaklaşıklık: Kısım 1.1-1.4, 1.6, 1.7, 2.1-2.3, 3.1-3.3 ve 5.1-5.6. Sonra Bölüm 10 ve 11 ile Kısım 12.1-12.3 gelir.
 - Eşlemeler: Kısım 1.1-1.4, 1.6 ve 1.7, Bölüm 2 ve Kısım 3.5, 4.1, 4.2 ve 4.7. Sonra Bölüm 5 ve 6 gelir.
-- Matroidler ve alt modüler fonksiyonlar: Kısım 1.1-1.4, 1.6, 2.1-2.4 ve 2.6-2.8. Sonra Kısım 3.5, 4.1, 4.2, 4.7, 7.1, 7.3 ve 7.5 ile Bölüm 8 ve 9 gelir.
+- Matroidler ve altmodüler fonksiyonlar: Kısım 1.1-1.4, 1.6, 2.1-2.4 ve 2.6-2.8. Sonra Kısım 3.5, 4.1, 4.2, 4.7, 7.1, 7.3 ve 7.5 ile Bölüm 8 ve 9 gelir.
 - C32 Yarı Tanımlı Programlama ve Kareler Toplamları'na giden yol: Kısım 1.1-1.4 ve 1.6 ile Bölüm 2. Sonra Kısım 3.5, 5.1-5.6, 6.1-6.3, 6.8, 10.1 ve 10.4 ile Bölüm 11 gelir.
 - C33 Tam Sayılı Programlama'ya giden yol: Kısım 1.1-1.4, 1.6 ve 1.7 ile Bölüm 2. Sonra Kısım 3.5, 4.1, 4.2, 4.7, 4.8, 5.1-5.6, 5.8, 5.9, 6.1-6.4, 6.6 ve 6.7 gelir. Son olarak Bölüm 7 ile Kısım 12.1-12.6 ve 12.9 gelir.
 - C34 Mekanizma Tasarımı'na giden yol: Kısım 1.1-1.4, 1.6, 2.1-2.4 ve 2.6-2.8. Sonra Kısım 3.1, 3.2, 3.5, 4.1, 4.2, 4.4, 4.5, 4.7, 5.1 ve 5.2 gelir. Son olarak Kısım 7.1, 7.3, 7.5, 8.1, 8.2, 8.4-8.6 ve 8.8 ile Bölüm 9 gelir.

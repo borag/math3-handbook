@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bir mağaza zinciri iki dükkân açabilir. A dükkânı 1 ve 2, B dükkânı 1 ve 3, C dükkânı 2 ve 4 numaralı bloklara hizmet ederdi. Hangi iki dükkân en çok bloka hizmet eder? Zincir önce en iyi dükkânı alır. Üçü de iki bloka hizmet eder, dolayısıyla bu A olsun. O zaman B ve C'nin her biri bir blok ekler ve sonuç üç bloktur. Ama B ve C birlikte dört blokun hepsine hizmet eder. Açgözlü seçim optimumun $\tfrac34$'üne ulaşır.
 
-Bu kötü şans mıdır, yoksa daha kötüsü de olabilir mi? Genel olarak $f$, $f(\emptyset) = 0$ olan monoton alt modüler bir fonksiyon ve $k \ge 1$ bir tam sayı olsun. En çok $k$ elemanlı ve değeri en büyük olan bir küme arıyoruz. Hizmet edilen blokların sayısı @ex:subm-families gereğince böyle bir fonksiyondur. Her alt modüler fonksiyon için en küçük değeri hızlı bulabiliriz. En büyük değer ise başka bir konudur.
+Bu kötü şans mıdır, yoksa daha kötüsü de olabilir mi? Genel olarak $f$, $f(\emptyset) = 0$ olan monoton altmodüler bir fonksiyon ve $k \ge 1$ bir tam sayı olsun. En çok $k$ elemanlı ve değeri en büyük olan bir küme arıyoruz. Hizmet edilen blokların sayısı @ex:subm-families gereğince böyle bir fonksiyondur. Her altmodüler fonksiyon için en küçük değeri hızlı bulabiliriz. En büyük değer ise başka bir konudur.
 
 ::: proposition prop:subm-coverage-hard (Kapsama zordur) {lean="none: needs the NP-completeness of the vertex cover problem"}
 Sonlu $C_1, \dots, C_n$ kümeleri ile $k$ ve $t$ tam sayıları verildiğinde, kümelerden birleşiminin en az $t$ elemanı olan $k$ tanesi var mıdır? Bu karar problemi [[np-complete|NP-tamdır]].
@@ -21,7 +21,7 @@ Problem NP'dedir, çünkü $k$ küme, sayarak kontrol ettiğimiz bir sertifikad�
 Bu yüzden Kısım 1.6'daki gibi, optimumun ispatlanmış bir payına ulaşan bir küme isteriz. *Açgözlü seçim* $S_0 = \emptyset$ ile başlar. $i$ numaralı adımda $S_{i-1}$'e, $f(S_{i-1} + e)$'si en büyük olan bir $e \notin S_{i-1}$ elemanı ekler ve sonuca $S_i$ der. $k$ adımdan sonra ya da hiçbir eleman kalmadıysa daha önce durur.
 
 ::: theorem thm:subm-greedy-max (Nemhauser, Wolsey ve Fisher: açgözlü seçim) {lean="none: not in Mathlib; checked by the Go tests"}
-$f$, $E$'nin alt kümeleri üzerinde, $f(\emptyset) = 0$ olan monoton alt modüler bir fonksiyon ve $\lvert E \rvert = n$ olsun. $1 \le k \le n$ ve $\operatorname{opt}$, $\lvert S \rvert \le k$ olan en büyük $f(S)$ olsun. Açgözlü seçim şunu sağlar:
+$f$, $E$'nin alt kümeleri üzerinde, $f(\emptyset) = 0$ olan monoton altmodüler bir fonksiyon ve $\lvert E \rvert = n$ olsun. $1 \le k \le n$ ve $\operatorname{opt}$, $\lvert S \rvert \le k$ olan en büyük $f(S)$ olsun. Açgözlü seçim şunu sağlar:
 $$ \operatorname{opt} - f(S_i) \le \Bigl( 1 - \frac1k \Bigr)^i \operatorname{opt} \qquad (0 \le i \le k) . $$ {#eq:subm-greedy-rate}
 Özellikle $f(S_k) \ge \bigl( 1 - (1 - \tfrac1k)^k \bigr) \operatorname{opt} \ge (1 - \tfrac1e) \operatorname{opt}$'tur. Seçim en çok $kn$ soru sorar ve her soru için sabit sayıda başka adım yapar.
 :::

@@ -58,7 +58,7 @@ Durum 3'te $x$'in bir köşe olduğunu kullandık. Durum 2'de $x^1$ ve $x^2$ nok
 
 ## Teorem ne verir?
 
-Teorem, bir eşlemenin varlığı hakkındaki bir soruyu bir nokta aramaya dönüştürür. Örneğin her köşenin $r$ ayrıtı olsun, $n$ çift olsun ve her tek kesimin en az $r$ ayrıtı olsun. Her ayrıtta $\frac1r$ olan nokta sistemi sağlar. Demek ki çizgenin bir mükemmel eşlemesi vardır; hatta her ayrıt bir mükemmel eşlemededir (@exr:mpol-regular). Bu, @exr:mpol-cubic alıştırmasında Petersen'in bir teoremini ispatlar.
+Teorem, bir eşlemenin varlığı hakkındaki bir soruyu bir nokta aramaya dönüştürür. Örneğin her köşenin $r$ ayrıtı olsun, $n$ çift olsun ve her tek pariteli kesimin en az $r$ ayrıtı olsun. Her ayrıtta $\frac1r$ olan nokta sistemi sağlar. Demek ki çizgenin bir mükemmel eşlemesi vardır; hatta her ayrıt bir mükemmel eşlemededir (@exr:mpol-regular). Bu, @exr:mpol-cubic alıştırmasında Petersen'in bir teoremini ispatlar.
 
 ::: pitfall pit:mpol-even-sets (Köşe sayısı çift olan kümeler için eşitsizlik yoktur)
 $x(\delta(U)) \ge 1$ eşitsizliği köşe sayısı çift olan kümeler için yanlıştır. $K_4$'te $\{12, 34\}$ mükemmel eşlemesinin $\{1, 2\}$'nin kesiminde ayrıtı yoktur. Bu yüzden ihlal edilen kesimleri ekleyen bir program, tarafın paritesine bakmak zorundadır. *Bütün* kesimler arasında bir en küçük kesimin taraflarının köşe sayısı sık sık çifttir ve o zaman kesim işe yaramaz.
@@ -68,5 +68,5 @@ $x(\delta(U)) \ge 1$ eşitsizliği köşe sayısı çift olan kümeler için yan
 1. Durum 2'de $U$ kümesinin neden en az üç ve en çok $n - 3$ köşesi olmalıdır?
 2. Dört köşeli döngünün her ayrıtında $x_e = \frac12$ var. Bu, $Q(G)$'nin bir köşesi midir? İspatın hangi durumu ona uygulanmaz ve neden?
 3. $n = 6$ olan bir çizge ve çizgenin mükemmel eşlemesi olmadığı hâlde bütün denklemleri ve $x \ge 0$'ı sağlayan bir nokta bulun.
-4. İkinci ispat, $x$'in sıkı olmayan tek kesim eşitsizliklerini sağladığını nerede kullanır?
+4. İkinci ispat, $x$'in sıkı olmayan tek pariteli kesim eşitsizliklerini sağladığını nerede kullanır?
 :::

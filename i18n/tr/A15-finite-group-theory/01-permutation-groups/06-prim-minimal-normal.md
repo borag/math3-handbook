@@ -63,13 +63,13 @@ Plan, $G$'nin değil $N$'nin minimal normal bir $T$ alt grubunu almak ve çarpı
 
 Madde 2, değişmeli $N$ için geçerli değildir. $V_4 = \mathbb{Z}/2 \times \mathbb{Z}/2$ grubunun mertebesi 2 olan üç alt grubu vardır ve bunların herhangi ikisi bir ayrışım verir. Değişmeli olmayan basit çarpanlar için ise ayrışım, bir alt gruplar kümesi olarak tektir.
 
-## Kaide
+## Sokul
 
-::: definition def:prim-socle (Kaide) {lean="none: Mathlib has the socle of a module only"}
-$G$ bir grup olsun. $G$'nin bütün minimal normal alt gruplarının birlikte ürettiği $\operatorname{Soc}(G)$ alt grubuna bu **grubun kaidesi** (socle of a group) denir.
+::: definition def:prim-socle (Sokul) {lean="none: Mathlib has the socle of a module only"}
+$G$ bir grup olsun. $G$'nin bütün minimal normal alt gruplarının birlikte ürettiği $\operatorname{Soc}(G)$ alt grubuna bu **grubun sokulu** (socle of a group) denir.
 :::
 
-Kaide normal, hatta karakteristik bir alt gruptur. $G \ne 1$ ise kaide $1$ değildir. A6 bir modülün [[socle|kaidesini]] aynı fikirle, basit alt modüllerinin toplamı olarak tanımlar. Farklı iki minimal normal alt grup $1$'de kesişir, bu yüzden birbiriyle değişmelidir. Son ispattaki gibi, kaide minimal normal alt grupların bazılarının direkt çarpımıdır. Örneğin $\operatorname{Soc}(S_4) = V_4$'tür ve @cor:alt-normal-sn gereğince $n \ge 5$ için $\operatorname{Soc}(S_n) = A_n$'dir.
+Sokul normal, hatta karakteristik bir alt gruptur. $G \ne 1$ ise sokul $1$ değildir. A6 bir modülün [[socle|sokulunu]] aynı fikirle, basit alt modüllerinin toplamı olarak tanımlar. Farklı iki minimal normal alt grup $1$'de kesişir, bu yüzden birbiriyle değişmelidir. Son ispattaki gibi, sokul minimal normal alt grupların bazılarının direkt çarpımıdır. Örneğin $\operatorname{Soc}(S_4) = V_4$'tür ve @cor:alt-normal-sn gereğince $n \ge 5$ için $\operatorname{Soc}(S_n) = A_n$'dir.
 
 ## İlkel gruplarda en çok iki tane vardır
 
@@ -140,7 +140,7 @@ $N$, çözülebilir ve ilkel $G$ grubunun minimal normal bir alt grubu olsun. @t
 Bu olguyu Galois buldu. Onun diliyle: bir denklem köklerle çözülebiliyorsa ve grubu ilkelse derecesi bir asal kuvvetidir. Örneğin $S_4$, $\{1, 2, 3, 4\}$'ün 6 nokta çifti üzerinde geçişli olarak etki eder. $S_4$ çözülebilirdir ve 6 bir asal kuvveti değildir. Demek ki etki ilkel olamaz.
 
 ::: check chk:prim-minimal-normal
-1. $D_6$'nın minimal normal alt gruplarını ve kaidesini bulun. $D_6$'nın sadık ve ilkel bir etkisi var mıdır?
+1. $D_6$'nın minimal normal alt gruplarını ve sokulunu bulun. $D_6$'nın sadık ve ilkel bir etkisi var mıdır?
 2. $T$, değişmeli olmayan basit bir grup olsun. $T \times T \times T$'nin kaç normal alt grubu vardır?
 3. @thm:prim-two-minimal teoreminin üç durumundan hangisi, beş nokta üzerindeki $S_5$ için, üç nokta üzerindeki $S_3$ için ve yine ilkel olduğu on çift üzerindeki $S_5$ için geçerlidir?
 :::

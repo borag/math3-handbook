@@ -52,7 +52,7 @@ $k \ge 3$ ve $m \ge 3$ tam sayılar olsun. $1, \dots, k$ terminalleri, her ayrı
 :::
 
 ::: exercise exr:lpro-nonmetric {level=2}
-Küme örtüsünün her örneğinin, optimumu aynı olan ve metrik olmayan bir tesis yerleştirme problemi olarak yazılabileceğini gösterin. Elemanlar müşterilerdir. Kısım 10.9'daki küme örtüsü sınırıyla şu sonuca varın: P $\neq$ NP ve $\varepsilon > 0$ ise bütün tesis yerleştirme problemleri için polinom zamanlı hiçbir algoritmanın oranı $n$ müşteri için $(1 - \varepsilon) \ln n$ değildir.
+Küme örtüsünün her örneğinin, optimumu aynı olan ve metrik olmayan bir tesis yeri seçimi problemi olarak yazılabileceğini gösterin. Elemanlar müşterilerdir. Kısım 10.9'daki küme örtüsü sınırıyla şu sonuca varın: P $\neq$ NP ve $\varepsilon > 0$ ise bütün tesis yeri seçimi problemleri için polinom zamanlı hiçbir algoritmanın oranı $n$ müşteri için $(1 - \varepsilon) \ln n$ değildir.
 :::
 
 ::: exercise exr:lpro-dicut {level=2}
@@ -82,7 +82,7 @@ Uzaklıkları üçgen eşitsizliğini sağlayan $n$ nokta ve bir $k \le n$ sayı
 :::
 
 ::: exercise exr:lpro-facility-coins {level=4 source=chudakshmoys2003}
-Bu alıştırma, metrik tesis yerleştirme için $1 + \frac2e$ oranını ispatlar. $(x, z)$ ve $(\alpha, \beta)$, @eq:lpro-facility-program ve @eq:lpro-facility-dual programlarının optimal çözümleri olsun. $C_j = \sum_i d_{ij} x_{ij}$ olsun ve her $j$ için $\sum_i x_{ij} = 1$ olduğunu varsayın.
+Bu alıştırma, metrik tesis yeri seçimi için $1 + \frac2e$ oranını ispatlar. $(x, z)$ ve $(\alpha, \beta)$, @eq:lpro-facility-program ve @eq:lpro-facility-dual programlarının optimal çözümleri olsun. $C_j = \sum_i d_{ij} x_{ij}$ olsun ve her $j$ için $\sum_i x_{ij} = 1$ olduğunu varsayın.
 
 1. Bir yerin, $z_i$'nin parçalarıyla aynı noktada birkaç yere, bütün ikililer için $x_{ij} \in \{0, z_i\}$ olacak biçimde bölünebileceğini gösterin. Değer değişmez. $x_{ij} > 0$'ın $d_{ij} \le \alpha_j$'yi gerektirdiğini gösterin. $N(j)$, $x_{ij} > 0$ olan $i$'lerin kümesi olsun.
 2. *Önderler* seçin: $\alpha_j + C_j$'si en küçük olan $j$ müşterisini alın, $N(j') \cap N(j) \neq \emptyset$ olan bütün $j'$ müşterilerini silin ve yineleyin. Her $j$ önderi için $N(j)$'de tam olarak bir yer açın; $i$ yeri $x_{ij}$ olasılıkla açılsın. Bu kümelerin dışındaki her yeri $z_i$ olasılıkla açın. Bütün bu seçimler bağımsızdır. Beklenen açma maliyeti nedir?

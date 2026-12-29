@@ -6,9 +6,9 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-@eq:brvm-posterior paydasındaki $\int L_n \, d\pi$ sayısı, modelin önseliyle birlikte *kanıtı*dır. Bir Bayes faktörü (@def:conj-bayes-factor) böyle iki sayının oranıdır. $\ell_n = \ln L_n$ ve $J_n(\theta) = - P_n \dot s_\theta$ yazarız, dolayısıyla $-n J_n(\theta)$, $\ell_n$'nin ikinci türevlerinin matrisidir.
+@eq:brvm-posterior paydasındaki $\int L_n \, d\pi$ sayısı, modelin önseliyle birlikte *marjinal olabilirliği*dir. Bir Bayes faktörü (@def:conj-bayes-factor) böyle iki sayının oranıdır. $\ell_n = \ln L_n$ ve $J_n(\theta) = - P_n \dot s_\theta$ yazarız, dolayısıyla $-n J_n(\theta)$, $\ell_n$'nin ikinci türevlerinin matrisidir.
 
-::: theorem thm:brvm-laplace (Kanıt için Laplace yöntemi) {lean="none: not in Mathlib"}
+::: theorem thm:brvm-laplace (Marjinal olabilirlik için Laplace yöntemi) {lean="none: not in Mathlib"}
 Veri $P_{\theta_0}$'dan gelsin ve şunları varsayın:
 
 1. $s_\theta = \nabla_\theta \ln p_\theta$ skoru, $V = I = I(\theta_0)$ ile $\theta_0$'da klasik koşulları (@def:mzes-classical) sağlar;
@@ -20,7 +20,7 @@ O zaman şu geçerlidir:
 $$ \int_\Theta L_n \, d\pi = \Big( \frac{2\pi}{n} \Big)^{k/2} \, \frac{L_n(\hat\theta_n) \, \pi(\hat\theta_n)}{\sqrt{\det I}} \, ( 1 + o_P(1) ) . $$ {#eq:brvm-laplace}
 :::
 
-Son çarpanı olmadan sağ taraf **kanıtın Laplace yaklaşımı**dır (Laplace approximation of the evidence) (@fig:brvm-laplace). Uygulamada $I$'nın yerini $J_n(\hat\theta_n)$ alır; @eq:brvm-curvature gereğince buna izin vardır.
+Son çarpanı olmadan sağ taraf **marjinal olabilirliğin Laplace yaklaşımı**dır (Laplace approximation of the evidence) (@fig:brvm-laplace). Uygulamada $I$'nın yerini $J_n(\hat\theta_n)$ alır; @eq:brvm-curvature gereğince buna izin vardır.
 
 ::: proof
 3\. koşul gereğince olasılıkta $\hat\theta_n \to \theta_0$ olur. $0 < \tau < \frac12$ olsun. Simetrik matrisler için, $B - A$'nın negatif özdeğeri yoksa $A \le B$ yazarız.
@@ -46,7 +46,7 @@ Bir paranın en büyük değerine bölünmüş olabilirliği (düz) ve Laplace y
 
 ## Bir parametrenin bedeli
 
-$M_0$ ve $M_1$, önselleri olan ve parametre kümeleri $\Theta_j \subseteq \mathbb{R}^{k_j}$, $k_0 < k_1$ olan modeller olsun. Bir $g \colon \Theta_0 \to \Theta_1$ dönüşümü için $M_0$'ın $\beta$'daki yoğunluğu $M_1$'in $g(\beta)$'daki yoğunluğu ise $M_0$, $M_1$'in *içindedir*. $\hat\ell_j$, $\ell_n$'nin $M_j$ üzerindeki supremumu olsun ve $B_{10}$, $M_1$'in kanıtının $M_0$'ınkine bölümü olsun. $k_0 = 0$ için $M_0$ modeli, $\theta_1 \in \Theta_1$ olmak üzere tek bir $P_{\theta_1}$ dağılımıdır; kanıtı $L_n(\theta_1)$'dir ve $g(\Theta_0) = \{ \theta_1 \}$'dir.
+$M_0$ ve $M_1$, önselleri olan ve parametre kümeleri $\Theta_j \subseteq \mathbb{R}^{k_j}$, $k_0 < k_1$ olan modeller olsun. Bir $g \colon \Theta_0 \to \Theta_1$ dönüşümü için $M_0$'ın $\beta$'daki yoğunluğu $M_1$'in $g(\beta)$'daki yoğunluğu ise $M_0$, $M_1$'in *içindedir*. $\hat\ell_j$, $\ell_n$'nin $M_j$ üzerindeki supremumu olsun ve $B_{10}$, $M_1$'in marjinal olabilirliğinin $M_0$'ınkine bölümü olsun. $k_0 = 0$ için $M_0$ modeli, $\theta_1 \in \Theta_1$ olmak üzere tek bir $P_{\theta_1}$ dağılımıdır; marjinal olabilirliği $L_n(\theta_1)$'dir ve $g(\Theta_0) = \{ \theta_1 \}$'dir.
 
 ::: corollary cor:brvm-bic (Schwarz ölçütü) {lean="none: rests on thm:brvm-laplace"}
 $M_0$, $M_1$'in içinde olsun ve $M_1$, $\theta_0 \in \Theta_1$ gerçek parametresinde @thm:brvm-laplace teoreminin koşullarını sağlasın.
@@ -58,17 +58,17 @@ Demek ki olasılıkta $B_{10} \to 0$ olur.
 :::
 
 ::: proof
-@eq:brvm-laplace gereğince $M_1$'in kanıtının logaritması $\hat\ell_1 - \frac{k_1}{2} \ln n + O_P(1)$'dir.
+@eq:brvm-laplace gereğince $M_1$'in marjinal olabilirliğinin logaritması $\hat\ell_1 - \frac{k_1}{2} \ln n + O_P(1)$'dir.
 
 *Madde 1.* Aynısı $M_0$ için de geçerlidir ve fark @eq:brvm-bic eşitliğidir. $\hat\ell_1 \ge \hat\ell_0 \ge \ell_n(\theta_0)$'dır. $\theta = \theta_0$ ile @eq:brvm-taylor gereğince $\hat\ell_1 - \ell_n(\theta_0)$ farkı, $1$'e giden bir olasılıkla, en çok $n (\hat\theta_n - \theta_0)^{\mathsf T} I (\hat\theta_n - \theta_0)$'dır. @thm:mzes-asymptotic-normal gereğince bu $O_P(1)$'dir.
 
-*Madde 2.* $\delta > 0$, en çok bu uzaklık kadar ve 3. koşul onun için geçerli olacak kadar küçük olsun. @eq:brvm-peak gereğince $1$'e giden bir olasılıkla $\hat\ell_0 \le \hat\ell_1 - n \eta$ olur. $M_0$'ın kanıtı en çok $e^{\hat\ell_0}$'dır, dolayısıyla $\ln B_{10} \ge n \eta - \frac{k_1}{2} \ln n + O_P(1)$ olur.
+*Madde 2.* $\delta > 0$, en çok bu uzaklık kadar ve 3. koşul onun için geçerli olacak kadar küçük olsun. @eq:brvm-peak gereğince $1$'e giden bir olasılıkla $\hat\ell_0 \le \hat\ell_1 - n \eta$ olur. $M_0$'ın marjinal olabilirliği en çok $e^{\hat\ell_0}$'dır, dolayısıyla $\ln B_{10} \ge n \eta - \frac{k_1}{2} \ln n + O_P(1)$ olur.
 :::
 
 *Schwarz ölçütü*, $\hat\ell_j - \frac{k_j}{2} \ln n$'si en büyük olan modeli alır. Sonucun koşulları altında, iç içe iki modelden doğru olanı $1$'e giden bir olasılıkla alır. Gideon Schwarz onu Bayes çözümünün baş kısmı olarak buldu [@schwarz1978].
 
 ::: example ex:brvm-coin-evidence ($100$ atışta $36$ tura)
-$M_0$ hilesiz para olsun ve $M_1$'in önseli düzgün olsun. $M_1$'in kanıtı $\int_0^1 \theta^{36} (1 - \theta)^{64} \, d\theta$'dır; bu bir beta fonksiyonudur. Bu, $\ln B_{10} = 1.8481$ verir. $I$ yerine $J_n(\hat\theta_n) = \frac{1}{0.36 \cdot 0.64}$ ile Laplace yöntemi $1.8553$ verir. Ölçüt $1.6703$ verir, çünkü $\frac12 \ln \frac{2\pi}{J_n}$ sabitini atar.
+$M_0$ hilesiz para olsun ve $M_1$'in önseli düzgün olsun. $M_1$'in marjinal olabilirliği $\int_0^1 \theta^{36} (1 - \theta)^{64} \, d\theta$'dır; bu bir beta fonksiyonudur. Bu, $\ln B_{10} = 1.8481$ verir. $I$ yerine $J_n(\hat\theta_n) = \frac{1}{0.36 \cdot 0.64}$ ile Laplace yöntemi $1.8553$ verir. Ölçüt $1.6703$ verir, çünkü $\frac12 \ln \frac{2\pi}{J_n}$ sabitini atar.
 
 $\frac12$ önsel olasılıkları için hilesiz paranın sonsal olasılığı $1/(1 + e^{1.8481}) = 0.1361$'dir. Kesin iki yönlü p-değeri $0.0066$'dır.
 :::
