@@ -51,7 +51,7 @@ Kompakt bir $K \subset \mathbb{C}$ kümesi ancak ve ancak $\mathbb{C} \setminus 
 :::
 
 ::: proof
-İkinci ifade Oka-Weil teoremidir. $K = \emptyset$ için iki koşul da doğrudur. Bu yüzden $K \ne \emptyset$ olsun. Polinomlara göre dışbükey bir kümenin tümleyeninin bağlantılı olduğunu @sec:dhol-polynomial kısmında gördük. Şimdi $\mathbb{C} \setminus K$ bağlantılı olsun. @fig:lvpb-runge içinde soldaki gibi, bir kutbu çok uzaktan verilen her noktaya taşıyoruz.
+İkinci ifade Oka-Weil teoremidir. $K = \emptyset$ için iki koşul da doğrudur. Bu yüzden $K \ne \emptyset$ olsun. Polinomlara göre dışbükey bir kümenin tümleyeninin bağlantılı olduğunu @sec:dhol-polynomial kısmında gördük. Şimdi $\mathbb{C} \setminus K$ bağlantılı olsun. @fig:lvpb-runge içinde soldaki gibi, bir kutbu, çok uzaktan başlayarak, verilen her noktaya taşıyoruz.
 
 *$A$ kümesi.* $A$, $K$ üzerinde $\frac{1}{z - a}$'nın polinomların düzgün limiti olduğu bütün $a \in \mathbb{C} \setminus K$'lerin kümesi olsun. O zaman $\frac{1}{z - a}$'nın kuvvetleri de böyle limitlerdir. $d_K(a)$, $a$'nın $K$'ye uzaklığı olsun.
 

@@ -40,7 +40,7 @@ Son adımda $\lvert \bar\partial_j f_k \rvert^2$ ve $\lvert \bar\partial_k f_j \
 :::
 
 ::: example ex:dbar-identity-two ($\mathbb{C}^2$ üzerinde bir form için iki taraf)
-$n = 2$, $\varphi = \lvert z \rvert^2$ ve $a, b \in \mathbb{C}$ ile $f = a \bar z_2 \, d\bar z_1 + b \bar z_1 \, d\bar z_2$ olsun. Form kompakt destekli değildir, ama ağırlığa karşı sonsuzda sınır terimi yoktur. $\int \lvert z_j \rvert^2 e^{-\lvert z \rvert^2} d\lambda = \int \lvert z_1 z_2 \rvert^2 e^{-\lvert z \rvert^2} d\lambda = \pi^2$ eşitliğini kullanıyoruz.
+$n = 2$, $\varphi = \lvert z \rvert^2$ ve $a, b \in \mathbb{C}$ ile $f = a \bar z_2 \, d\bar z_1 + b \bar z_1 \, d\bar z_2$ olsun. Form kompakt destekli değildir, ama ağırlık nedeniyle sonsuzda sınır terimi yoktur. $\int \lvert z_j \rvert^2 e^{-\lvert z \rvert^2} d\lambda = \int \lvert z_1 z_2 \rvert^2 e^{-\lvert z \rvert^2} d\lambda = \pi^2$ eşitliğini kullanıyoruz.
 
 $\delta_1(\bar z_2) = - \bar z_1 \bar z_2$ ve $\delta_2(\bar z_1) = - \bar z_1 \bar z_2$'dir. Demek ki birinci terim $\lvert a + b \rvert^2 \pi^2$'dir. Sonra $\bar\partial f = (b - a) \, d\bar z_1 \wedge d\bar z_2$'dir ve ikinci terim $\lvert a - b \rvert^2 \pi^2$'dir. Sağda $\bar\partial_2 f_1 = a$ ve $\bar\partial_1 f_2 = b$ türevleri $(\lvert a \rvert^2 + \lvert b \rvert^2) \pi^2$ verir. Levi formu $\lvert f \rvert^2$'dir ve yine aynı sayıyı verir. Demek ki özdeşlik, paralelkenar yasasıdır:
 $$ \lvert a + b \rvert^2 + \lvert a - b \rvert^2 = 2 \lvert a \rvert^2 + 2 \lvert b \rvert^2 . $$
@@ -49,7 +49,7 @@ $a = 2$ ve $b = i$ için dört terimin hepsi $5 \pi^2$'dir. $a = b$ için form k
 
 ## Üç ağırlıkla kestirim
 
-$T^* f$ ve $S f$'nin @eq:dbar-three-weights ağırlıklarıyla normları için kestirime ihtiyacımız var. O zaman $\psi$ fonksiyonu birinci türevleriyle işe girer. $\lvert \partial \psi \rvert^2 = \sum_j \lvert \partial_j \psi \rvert^2$ olsun.
+$T^* f$ ve $S f$'nin @eq:dbar-three-weights ağırlıklarıyla normları için kestirime ihtiyacımız var. O zaman $\psi$ fonksiyonu birinci türevleriyle devreye girer. $\lvert \partial \psi \rvert^2 = \sum_j \lvert \partial_j \psi \rvert^2$ olsun.
 
 ::: corollary cor:dbar-estimate (Temel kestirim) {lean="none: not in Mathlib"}
 $\Omega \subseteq \mathbb{C}^n$ açık ve $\varphi \in C^\infty(\Omega)$ gerçek olsun. $\eta_\nu$ ve $\psi$, @lem:dbar-cutoffs içindeki gibi olsun, $T$ ve $S$, $q = 1$ ve $\varphi_1 = \varphi - 2\psi$, $\varphi_2 = \varphi - \psi$, $\varphi_3 = \varphi$ ağırlıkları için olan operatörler olsun ve $\varepsilon > 0$ olsun.
@@ -70,7 +70,7 @@ olur ve $e^{2 \psi - \varphi} = e^{-\varphi_1}$'dir. İntegral alır, @prop:dbar
 Madde 2. Kompakt destekli pürüzsüz $f$ için bu, 1. maddedir. $f \in \operatorname{dom} T^* \cap \operatorname{dom} S$ için @prop:dbar-density içindeki $g_i$ formlarını alalım. @thm:lsp-riesz-fischer gereğince bir alt dizi hemen her yerde $f$'ye yakınsar ve o zaman $A(z; g_i(z)) \to A(z; f(z))$ olur. Bu fonksiyonlar $\ge 0$'dır, dolayısıyla Fatou lemması, @thm:mct-fatou, gereğince $f$ için sol taraf, en çok $g_i$'ler için olan sol tarafların alt limitidir. Sağ taraflar @eq:dbar-graph-norm gereğince yakınsar.
 :::
 
-Genel bir $f$ için @eq:dbar-estimate içindeki son integral sonsuz olabilir; bu yüzden 2. maddede bu terim sol taraftadır. Hörmander teoreminin ispatında $\varphi$'yi sınırın yakınında, $A \ge 0$ olacak kadar dışbükey yapacağız. Sözde dışbükeylik orada işe girer.
+Genel bir $f$ için @eq:dbar-estimate içindeki son integral sonsuz olabilir; bu yüzden 2. maddede bu terim sol taraftadır. Hörmander teoreminin ispatında $\varphi$'yi sınırın yakınında, $A \ge 0$ olacak kadar dışbükey yapacağız. Sözde dışbükeylik orada devreye girer.
 
 ::: check chk:dbar-identity
 1. @eq:dbar-identity eşitliğini $n = 1$ için yazın ve @lem:dbar-identity-one ile karşılaştırın.

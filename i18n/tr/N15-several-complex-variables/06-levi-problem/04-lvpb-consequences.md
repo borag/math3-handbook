@@ -56,7 +56,7 @@ Ters yönün yararlı bir durumu: her $\Omega$ holomorfluk bölgesi, $p$ @thm:pl
 
 ## Tüpler ve başka testler
 
-Tüpler için yeni bir şeye gerek yoktur. @thm:plsh-tube, $T_\omega$'nın ancak ve ancak bağlantılı açık $\omega$ kümesi dışbükeyse bir holomorfluk bölgesi olduğunu söyler. Dışbükey $\omega$ için bu, yalnızca doğrusal fonksiyonlar kullandı. Demek ki bu bölge sınıfında Levi problemi bu bölümden önce çözülmüştü. @thm:dhol-reinhardt gereğince aynısı tam Reinhardt bölgeleri için de doğrudur. Düzlemdeki açık bir $G$ kümesi üzerinde bir $\lvert w \rvert < e^{-v(z)}$ Hartogs bölgesi farklıdır: orada $v$ herhangi bir alt harmonik fonksiyondur ve teoreme ihtiyacımız vardı.
+Tüpler için yeni bir şeye gerek yoktur. @thm:plsh-tube, $T_\omega$'nın ancak ve ancak bağlantılı açık $\omega$ kümesi dışbükeyse bir holomorfluk bölgesi olduğunu söyler. Dışbükey $\omega$ için bunda yalnızca doğrusal fonksiyonlar kullanılmıştı. Demek ki bu bölge sınıfında Levi problemi bu bölümden önce çözülmüştü. @thm:dhol-reinhardt gereğince aynısı tam Reinhardt bölgeleri için de doğrudur. Düzlemdeki açık bir $G$ kümesi üzerinde bir $\lvert w \rvert < e^{-v(z)}$ Hartogs bölgesi farklıdır: orada $v$ herhangi bir alt harmonik fonksiyondur ve teoreme ihtiyacımız vardı.
 
 $\bar\partial u = f$'nin çözümünün kendisinden gelen bir test daha vardır. Bu denklemin $\Omega \subseteq \mathbb{C}^2$ üzerinde her pürüzsüz kapalı $f$ için pürüzsüz bir çözümü varsa $\Omega$ bir holomorfluk bölgesidir. Bu, @prop:lvpb-converse önermesidir. Onu Kısım 6.6'da ispatlıyoruz, çünkü ispat bir fonksiyonu karmaşık bir doğrudan genişletir.
 

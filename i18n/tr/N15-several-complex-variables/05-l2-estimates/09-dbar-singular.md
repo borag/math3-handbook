@@ -110,5 +110,5 @@ Demek ki teoremler $\Omega$ üzerine bir varsayım gerektirir ve $D$ sözde dı�
 ::: check chk:dbar-singular
 1. $\Delta$ üzerinde $\varphi = s \log \lvert z \rvert^2$, hangi gerçek $s$'ler için, $\int_\Delta \lvert u \rvert^2 e^{-\varphi} \, d\lambda < \infty$ olan her sürekli $u$ için $u(0) = 0$ olmasını zorunlu kılar?
 2. $\Omega = \mathbb{C}$, $\varphi = 0$ ve $g \in C^\infty_c(\mathbb{C})$ ile $f = g \, d\bar z$ olsun. @thm:dbar-smooth ne verir? Çözümün kompakt destekli olması zorunlu mudur?
-3. @thm:dbar-singular teoreminin ispatında $\varphi$ ağırlığıyla @cor:wtop-lower-semicontinuous sonucunu neden hemen kullanamayız?
+3. @thm:dbar-singular teoreminin ispatında $\varphi$ ağırlığıyla @cor:wtop-lower-semicontinuous sonucunu neden doğrudan kullanamayız?
 :::

@@ -15,7 +15,7 @@ $$ (g, f)_\varphi = \int_D \bar g \, f \, e^{-\varphi} \, d\lambda . $$
 
 $C^1$ sınıfından bir $\alpha$ fonksiyonu için şu tanımı yapalım:
 $$ \delta \alpha = e^{\varphi} \, \partial (e^{-\varphi} \alpha) = \partial \alpha - (\partial \varphi) \, \alpha . $$ {#eq:dbar-delta-one}
-$v$ ve $\alpha$, $D$ üzerinde $C^1$ sınıfından olsun ve biri kompakt destekli olsun. $\bar\partial(\bar\alpha \, v \, e^{-\varphi})$'nin integrali 0'dır ve $\bar\partial(\bar\alpha \, e^{-\varphi})$, $\partial(\alpha e^{-\varphi}) = e^{-\varphi} \delta \alpha$'nın eşleniğidir. Buradan şu çıkar:
+$v$ ve $\alpha$, $D$ üzerinde $C^1$ sınıfından olsun ve biri kompakt destekli olsun. $\bar\partial(\bar\alpha \, v \, e^{-\varphi})$'nin integrali 0'dır ve $\bar\partial(\bar\alpha \, e^{-\varphi})$, $\partial(\alpha e^{-\varphi}) = e^{-\varphi} \delta \alpha$'nın karmaşık eşleniğidir. Buradan şu çıkar:
 $$ (\alpha, \bar\partial v)_\varphi = - (\delta \alpha, v)_\varphi . $$ {#eq:dbar-parts-one}
 $\varphi = \lvert z \rvert^2$ için bu, $- \delta \alpha = \bar z \alpha - \partial \alpha$'dır. Ağırlıkla çarpımları yeterince hızlı azalan $\alpha = 1$ ve $v = \bar z$ ile @eq:dbar-parts-one eşitliğinin iki tarafı da $\pi$'dir: sol taraf $\int e^{-\lvert z \rvert^2}$, sağ taraf ise $\int \lvert z \rvert^2 e^{-\lvert z \rvert^2}$'dir.
 
@@ -30,7 +30,7 @@ $$ \int_D \lvert \delta \alpha \rvert^2 e^{-\varphi} \, d\lambda = \int_D \lvert
 ::: proof
 Önce $v = \delta \alpha$ ile @eq:dbar-parts-one, sonra @eq:dbar-commutator-one gereğince sol taraf şudur:
 $$ (\delta \alpha, \delta \alpha)_\varphi = - (\alpha, \bar\partial \delta \alpha)_\varphi = - (\alpha, \delta \bar\partial \alpha)_\varphi + (\alpha, \varphi_{z \bar z} \, \alpha)_\varphi . $$
-@eq:dbar-parts-one eşitliğinin eşleniği, $\alpha$ yerine $\bar\partial \alpha$ ve $v = \alpha$ ile, $(\bar\partial \alpha, \bar\partial \alpha)_\varphi = - (\alpha, \delta \bar\partial \alpha)_\varphi$'dir.
+@eq:dbar-parts-one eşitliğinin karmaşık eşleniği, $\alpha$ yerine $\bar\partial \alpha$ ve $v = \alpha$ ile, $(\bar\partial \alpha, \bar\partial \alpha)_\varphi = - (\alpha, \delta \bar\partial \alpha)_\varphi$'dir.
 :::
 
 $\varphi_{z \bar z} > 0$ ise sağdaki iki terim de $\ge 0$'dır.
@@ -56,7 +56,7 @@ $$ \lvert (f, \alpha)_\varphi \rvert^2 = \left\lvert \int_D \frac{\bar f}{\sqrt{
 
 *Fonksiyonel.* $\int \lvert u \rvert^2 e^{-\varphi} d\lambda < \infty$ olan ölçülebilir $u$ fonksiyonlarının $H$ Hilbert uzayında (@thm:lsp-riesz-fischer) $V$, $\alpha \in C^\infty_c(D)$ olan bütün $- \delta \alpha$'ların uzayı olsun. Dual eşitsizlik gereğince $\ell(- \delta \alpha) = (f, \alpha)_\varphi$, $V$ üzerinde $\lvert \ell(h) \rvert \le N \, \lVert h \rVert_\varphi$ olan iyi tanımlı bir doğrusal fonksiyoneldir. $V$'nin kapanışına genişler. @thm:hilb-riesz-frechet gereğince $\lVert u \rVert_\varphi \le N$ olan ve bütün $\alpha$'lar için $(u, - \delta \alpha)_\varphi = (f, \alpha)_\varphi$'yi sağlayan bir $u \in H$ vardır.
 
-*Denklem.* $\beta \in C^\infty_c(D)$ verilmiş olsun. $\alpha = \bar\beta \, e^{\varphi}$ koyalım. O zaman $\bar\alpha \, e^{-\varphi} = \beta$'dır ve $e^{-\varphi} \delta \alpha = \partial \bar\beta$'nın eşleniği $\bar\partial \beta$'dır. Son denklemin eşleniği $(- \delta \alpha, u)_\varphi = (\alpha, f)_\varphi$'dir ve bu, @eq:dbar-weak-one denklemidir.
+*Denklem.* $\beta \in C^\infty_c(D)$ verilmiş olsun. $\alpha = \bar\beta \, e^{\varphi}$ koyalım. O zaman $\bar\alpha \, e^{-\varphi} = \beta$'dır ve $e^{-\varphi} \delta \alpha = \partial \bar\beta$'nın karmaşık eşleniği $\bar\partial \beta$'dır. Son denklemin karmaşık eşleniği $(- \delta \alpha, u)_\varphi = (\alpha, f)_\varphi$'dir ve bu, @eq:dbar-weak-one denklemidir.
 :::
 
 @sec:dbar-opening kısmındaki örnek, @eq:dbar-one-bound içinde 1'den küçük hiçbir sabitin olanaklı olmadığını gösterir. $D = \mathbb{C}$, $\varphi = \lvert z \rvert^2$ ve $f = 1$ için sağ taraf $\pi$'dir. Aşağıdaki @lem:dbar-weyl gereğince her çözüm, $h$ bir tam fonksiyon olmak üzere, $\bar z + h$'dir ve @eq:dbar-pythagoras gereğince normunun karesi en az $\pi$'dir.

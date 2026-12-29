@@ -40,7 +40,7 @@ reviewed_by: ""
 ::: answer chk:lvpb-cousin
 1. $g$ formunun $1/z_n$ çarpanı vardır. Yalnızca $E_1$ üzerinde $\chi = 1$ ise $\bar\partial\chi / z_n$'nin $E_1$ yakınında sınırlı ya da pürüzsüz olması gerekmez. $E_1$ yakınında $\chi = 1$ ise orada $g = 0$'dır.
 2. Mittag-Leffler teoremi. $a_j$'ler kutuplar, yani yığılma noktası olmayan bir küme, $q_j$ de $a_j$'deki esas kısım olsun. $U_j$, $a_j$ dışındaki bütün kutupların $\mathbb{C}$'den çıkarılmasıyla kalan küme ve $U_j$ üzerinde $m_j = q_j$ olsun.
-3. Ağırlık $\lvert (z, w) \rvert^{-6}$'dır. @lem:lvpb-jet gereğince fonksiyon ve birinci türevleri başlangıç noktasında 0 olmalıdır; @eq:lvpb-jet-sum bunun yeterli olduğunu gösterir. Demek ki integral yalnızca $zw$ ve $w^2$ için sonludur.
+3. Ağırlık $\lvert (z, w) \rvert^{-6}$'dır. @lem:lvpb-jet gereğince fonksiyon ve birinci türevleri orijinde 0 olmalıdır; @eq:lvpb-jet-sum bunun yeterli olduğunu gösterir. Demek ki integral yalnızca $zw$ ve $w^2$ için sonludur.
 4. $g$ formu her $a_j$'nin yakınında 0'dır ve kompakt kümede yalnızca sonlu sayıda $a_j$ vardır. Bu komşulukların dışında $e^{-\psi}$ süreklidir.
 :::
 
@@ -178,7 +178,7 @@ Burada $1 + \frac1\beta = \frac{\alpha}{\alpha - 1}$'dir. Bu, $q = 1$ için @eq:
 ::: solution exr:lvpb-three
 Alıştırma bizimdir. @cor:hart-isolated sonucunun 2. maddesi gereğince $\mathcal{O}(\Omega)$'daki her fonksiyon $\mathbb{C}^3$'e genişler, dolayısıyla $\Omega$ bir holomorfluk bölgesi değildir.
 
-1. $U_1 \cap U_2$ kümesi bir Reinhardt bölgesidir ve $z_3 = 0$ olan noktalar içerir. Demek ki @thm:hart-laurent teoreminin 2. maddesi gereğince $g_{12}$'nin serisinde yalnızca $\nu_3 \ge 0$ olan üsler vardır. Aynı yolla $g_{23}$'te yalnızca $\nu_1 \ge 0$ olan, $g_{31}$'de yalnızca $\nu_2 \ge 0$ olan üsler vardır. Katsayılar için $c_\nu(g)$ yazalım. $U_1 \cap U_2 \cap U_3$ üzerinde üç fonksiyonun toplamı 0'dır, dolayısıyla teoremin 4. maddesi gereğince bütün $\nu$'ler için $c_\nu(g_{12}) + c_\nu(g_{23}) + c_\nu(g_{31}) = 0$'dır. $\nu$ için $\nu_1 < 0$ ve $\nu_2 < 0$ olsun. O zaman ikinci ve üçüncü katsayı 0'dır, dolayısıyla $c_\nu(g_{12}) = 0$'dır. Aynı gerekçe $g_{23}$ ve $g_{31}$ için de işler.
+1. $U_1 \cap U_2$ kümesi bir Reinhardt bölgesidir ve $z_3 = 0$ olan noktalar içerir. Demek ki @thm:hart-laurent teoreminin 2. maddesi gereğince $g_{12}$'nin serisinde yalnızca $\nu_3 \ge 0$ olan üsler vardır. Aynı yolla $g_{23}$'te yalnızca $\nu_1 \ge 0$ olan, $g_{31}$'de yalnızca $\nu_2 \ge 0$ olan üsler vardır. Katsayılar için $c_\nu(g)$ yazalım. $U_1 \cap U_2 \cap U_3$ üzerinde üç fonksiyonun toplamı 0'dır, dolayısıyla teoremin 4. maddesi gereğince bütün $\nu$'ler için $c_\nu(g_{12}) + c_\nu(g_{23}) + c_\nu(g_{31}) = 0$'dır. $\nu$ için $\nu_1 < 0$ ve $\nu_2 < 0$ olsun. O zaman ikinci ve üçüncü katsayı 0'dır, dolayısıyla $c_\nu(g_{12}) = 0$'dır. Aynı akıl yürütme $g_{23}$ ve $g_{31}$ için de işler.
 2. Bir $g$ Laurent serisi için $g^j$, $\nu_j < 0$ olan ve öteki iki üssü $\ge 0$ olan terimlerinin toplamı, $g^0$ ise bütün üsleri $\ge 0$ olan terimlerinin toplamı olsun. 1\. madde gereğince şu geçerlidir:
 $$ g_{12} = g_{12}^0 + g_{12}^1 + g_{12}^2 , \qquad g_{23} = g_{23}^0 + g_{23}^2 + g_{23}^3 , \qquad g_{31} = g_{31}^0 + g_{31}^3 + g_{31}^1 . $$
 Üçünün toplamı 0'dır, dolayısıyla $g_{12}^1 = - g_{31}^1$, $g_{23}^2 = - g_{12}^2$, $g_{31}^3 = - g_{23}^3$ ve $g_{12}^0 + g_{23}^0 + g_{31}^0 = 0$'dır. Şu tanımı yapalım:

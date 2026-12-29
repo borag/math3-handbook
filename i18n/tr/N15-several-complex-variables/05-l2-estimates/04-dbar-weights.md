@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Uzaylar ve operatörler
 
-$\Omega$ üzerinde bir $(0, q)$-form, bir $f = \sum_{\lvert J \rvert = q}' f_J \, d\bar z_J$ toplamıdır. Üs işareti, $J = (j_1, \ldots, j_q)$'nun yalnızca artan çoklu indisleri taradığını belirtir. Her noktada şu tanımı yapalım:
+$\Omega$ üzerinde bir $(0, q)$-form, bir $f = \sum_{\lvert J \rvert = q}' f_J \, d\bar z_J$ toplamıdır. Kesme işareti, $J = (j_1, \ldots, j_q)$'nun yalnızca artan çoklu indisleri taradığını belirtir. Her noktada şu tanımı yapalım:
 $$ \lvert f \rvert^2 = {\sum_{\lvert J \rvert = q}}' \lvert f_J \rvert^2 , \qquad \text{özel olarak} \quad \lvert f \rvert^2 = \sum_{j=1}^n \lvert f_j \rvert^2 \ \text{ şunun için: } f = \sum_{j=1}^n f_j \, d\bar z_j . $$ {#eq:dbar-pointwise}
 
 Katsayılar kompakt kümeler üzerinde integrallenebilirse distribüsyondurlar. O zaman $\bar\partial f$, alışılmış formülden distribüsyon türevleriyle elde ettiğimiz, distribüsyonlardan oluşan $(0, q + 1)$-formdur. Demek ki bir $u$ fonksiyonu için $\bar\partial u = f$ denklemi, bütün $j$'ler için şu demektir:
@@ -43,7 +43,7 @@ Katsayıları $C^\infty_c(\Omega)$'da olan her form tanım kümesindedir. Bu for
 $f$, katsayıları $L^2_{\mathrm{loc}}(\Omega)$'da olan bir $(0, q)$-form olsun ve $\bar\partial u = f$'nin $L^2_{(0,q-1)}(\Omega, \varphi)$'de bir çözümü olduğunu varsayalım. $\varphi$ ağırlığı için **$\bar\partial$-denkleminin minimal çözümü** (minimal solution of the $\bar\partial$-equation), bu uzayda olup $\bar\partial h = 0$ olan bütün $h \in L^2_{(0,q-1)}(\Omega, \varphi)$'lere ortogonal olan $u$ çözümüdür.
 :::
 
-Bu çözüm vardır ve başkası yoktur. $\bar\partial h = 0$ olan $h$ formları, son ispattaki gerekçeyle, kapalı bir $Z$ alt uzayı oluşturur. $v$ herhangi bir çözüm ve $P$, $Z$ üzerine izdüşüm ise $u = v - P v$, $Z$'ye ortogonal bir çözümdür. Bütün çözümler, $h \in Z$ olmak üzere, $u + h$'dir ve $\lVert u + h \rVert^2 = \lVert u \rVert^2 + \lVert h \rVert^2$'dir. Demek ki $Z$'ye ortogonal olan çözüm yalnızca $u$'dur ve en küçük normlu çözüm de odur. Bu norm, $v$'nin $Z$'ye uzaklığıdır. $q = 1$ için $Z$ uzayı, @lem:dbar-weyl gereğince, $L^2(\Omega, \varphi)$'deki holomorf fonksiyonlardan oluşur. $\varphi = \lvert z \rvert^2$ ile $\mathbb{C}$ üzerinde $\bar z$ fonksiyonu, $f = d\bar z$ için minimal çözümdür.
+Bu çözüm vardır ve başkası yoktur. $\bar\partial h = 0$ olan $h$ formları, son ispattaki akıl yürütmeyle, kapalı bir $Z$ alt uzayı oluşturur. $v$ herhangi bir çözüm ve $P$, $Z$ üzerine izdüşüm ise $u = v - P v$, $Z$'ye ortogonal bir çözümdür. Bütün çözümler, $h \in Z$ olmak üzere, $u + h$'dir ve $\lVert u + h \rVert^2 = \lVert u \rVert^2 + \lVert h \rVert^2$'dir. Demek ki $Z$'ye ortogonal olan çözüm yalnızca $u$'dur ve en küçük normlu çözüm de odur. Bu norm, $v$'nin $Z$'ye uzaklığıdır. $q = 1$ için $Z$ uzayı, @lem:dbar-weyl gereğince, $L^2(\Omega, \varphi)$'deki holomorf fonksiyonlardan oluşur. $\varphi = \lvert z \rvert^2$ ile $\mathbb{C}$ üzerinde $\bar z$ fonksiyonu, $f = d\bar z$ için minimal çözümdür.
 
 ## T'nin eşleniği
 
@@ -58,9 +58,9 @@ $$ T^*(\eta f) = \eta \, T^* f - e^{\varphi_1 - \varphi_2} \sum_{j=1}^n (\partia
 :::
 
 ::: proof
-Madde 1. $\beta \in C^\infty_c(\Omega)$ ve $u = \bar\beta$ olsun. $(T^* f, u)_{\varphi_1} = (f, T u)_{\varphi_2}$'nin eşleniği şudur:
+Madde 1. $\beta \in C^\infty_c(\Omega)$ ve $u = \bar\beta$ olsun. $(T^* f, u)_{\varphi_1} = (f, T u)_{\varphi_2}$'nin karmaşık eşleniği şudur:
 $$ \int_\Omega (T^* f) \, \beta \, e^{-\varphi_1} \, d\lambda = \sum_{j=1}^n \int_\Omega f_j \, (\partial_j \beta) \, e^{-\varphi_2} \, d\lambda , $$
-çünkü $\bar\partial_j \bar\beta$, $\partial_j \beta$'nın eşleniğidir. Sağ taraf, $- \sum \partial_j(e^{-\varphi_2} f_j)$ distribüsyonunun $\beta$'daki değeridir. İddia budur.
+çünkü $\bar\partial_j \bar\beta$, $\partial_j \beta$'nın karmaşık eşleniğidir. Sağ taraf, $- \sum \partial_j(e^{-\varphi_2} f_j)$ distribüsyonunun $\beta$'daki değeridir. İddia budur.
 
 Madde 2. $u \in \operatorname{dom} T$ olsun. $\beta_j = \bar f_j \, e^{-\varphi_2}$ fonksiyonları $C^1$ sınıfındandır ve kompakt desteklidir. Yumuşatılmış $\beta_j * \kappa_\varepsilon$ fonksiyonları, birinci türevleriyle birlikte, düzgün olarak $\beta_j$'ye yakınsar (@thm:lcvx-mollifier-density). Demek ki @eq:dbar-weak, $\beta_j$ için geçerlidir ve şu elde edilir:
 $$ (f, T u)_{\varphi_2} = \sum_{j=1}^n \int_\Omega \beta_j \, \bar\partial_j u \, d\lambda = - \int_\Omega u \sum_{j=1}^n \bar\partial_j \beta_j \, d\lambda . $$
@@ -68,7 +68,7 @@ Son integraldeki toplam sınırlıdır ve kompakt desteklidir, dolayısıyla int
 
 Madde 3. $u \in \operatorname{dom} T$ olsun. O zaman $\eta u \in \operatorname{dom} T$'dir, çünkü $\bar\partial(\eta u) = \eta \, \bar\partial u + u \, \bar\partial \eta$'dır ve $\eta$ kompakt desteklidir. Demek ki şu geçerlidir:
 $$ (\eta f, T u)_{\varphi_2} = (f, T(\eta u))_{\varphi_2} - (f, u \, \bar\partial \eta)_{\varphi_2} = (\eta \, T^* f, u)_{\varphi_1} - \int_\Omega \sum_{j=1}^n \bar f_j \, (\bar\partial_j \eta) \, u \, e^{-\varphi_2} \, d\lambda . $$
-$\bar\partial_j \eta$ fonksiyonu, $\partial_j \eta$'nın eşleniğidir. Demek ki son integral, $e^{\varphi_1 - \varphi_2} \sum (\partial_j \eta) f_j$ ile $u$'nun $L^2(\Omega, \varphi_1)$'deki çarpımıdır. $\eta$ kompakt destekli olduğundan bu fonksiyonun normu sonludur.
+$\bar\partial_j \eta$ fonksiyonu, $\partial_j \eta$'nın karmaşık eşleniğidir. Demek ki son integral, $e^{\varphi_1 - \varphi_2} \sum (\partial_j \eta) f_j$ ile $u$'nun $L^2(\Omega, \varphi_1)$'deki çarpımıdır. $\eta$ kompakt destekli olduğundan bu fonksiyonun normu sonludur.
 :::
 
 Formül gerekli bir koşuldur, yeterli değildir. @eq:dbar-adjoint-formula eşitliğinin sağ tarafı $L^2(\Omega, \varphi_1)$'de olan bir formun $\operatorname{dom} T^*$'da olması gerekmez.

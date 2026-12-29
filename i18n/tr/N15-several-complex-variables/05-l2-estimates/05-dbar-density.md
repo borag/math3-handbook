@@ -19,7 +19,7 @@ $\Omega \subseteq \mathbb{C}^n$ açık ve $K \subset \Omega$ kompakt olsun. Şu 
 :::
 
 ::: proof
-@lem:pou-compact-exhaustion içindeki gibi, $\Omega$'da, birleşimi $\Omega$ olan ve her biri bir sonrakinin iç noktalarından oluşan kompakt $K = K_0, K_1, K_2, \ldots$ kümeleri vardır. @prop:pou-cutoff gereğince, $\nu \ge 1$ için, $0 \le \eta_\nu \le 1$ olan ve $K_\nu$'nün bir komşuluğunda $\eta_\nu = 1$ olan bir $\eta_\nu \in C^\infty_c(\Omega)$ seçelim.
+@lem:pou-compact-exhaustion içindeki gibi, $\Omega$'da, birleşimi $\Omega$ olan ve her biri bir sonrakinin iç noktaları kümesinin içinde kalan kompakt $K = K_0, K_1, K_2, \ldots$ kümeleri vardır. @prop:pou-cutoff gereğince, $\nu \ge 1$ için, $0 \le \eta_\nu \le 1$ olan ve $K_\nu$'nün bir komşuluğunda $\eta_\nu = 1$ olan bir $\eta_\nu \in C^\infty_c(\Omega)$ seçelim.
 
 $m \ge 2$ için $c_m$, $\nu < m$ olan $\lvert \bar\partial \eta_\nu \rvert^2$ fonksiyonlarının $\Omega$ üzerindeki maksimumu olsun. Bu fonksiyonlar kompakt destekli olduğundan $c_m$ sonludur. Değerleri $[0, 1]$'de olan, $K_{m-2}$ üzerinde $\theta_m = 0$ ve $K_{m-1}$'in iç noktaları kümesinin dışında $\theta_m = 1$ olan bir $\theta_m \in C^\infty(\Omega)$ seçelim. Şu tanımı yapalım:
 $$ \psi = \sum_{m=2}^\infty \theta_m \, \log(1 + c_m) . $$ {#eq:dbar-psi}

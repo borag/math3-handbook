@@ -14,7 +14,7 @@ Bir çember olarak ispat, adımları içeren kısımlarla birlikte. Yalnızca ka
 
 Araç, $\bar\partial u = f$'nin bir ağırlıkla çözümüdür. Sözde dışbükey bir $\Omega$'da kompakt bir $K$ kümesi ve çoklu alt harmonik bir fonksiyonun $K$'den ayırdığı bir $a$ noktası alın. 1 sabitini $a$ yakınında kesiyor ve hatayı düzeltiyoruz. Ağırlığın $a$'da bir kutbu varsa ve ağırlık hatanın olduğu yerde büyükse sonuç, şunu sağlayan bir $F \in \mathcal{O}(\Omega)$'dır:
 $$ F(a) = 1 \qquad \text{ve} \qquad \lvert F \rvert \le \varepsilon \text{, şu küme üzerinde: } K . $$ {#eq:lvpb-goal}
-Çözüm, bu bir tek lemmadan birkaç satırda çıkar.
+Çözüm, bu tek lemmadan birkaç satırda çıkar.
 
 Aynı üç adım aynı türden başka problemleri de çözer: yaklaşım, bir hiperdüzlemden genişletme ve kutupları ya da değerleri verilen fonksiyonlar. Sıfırlar verildiğinde $\Omega$'nın topolojisi bizi durdurabilir; bunun bir örneğini göreceğiz.
 

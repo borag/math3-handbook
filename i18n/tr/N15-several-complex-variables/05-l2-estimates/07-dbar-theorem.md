@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Şimdi bölge, tüketme fonksiyonuyla işe giriyor. Kestirimin sağ tarafıyla başlıyoruz.
+Şimdi bölge, tüketme fonksiyonuyla devreye giriyor. Kestirimin sağ tarafıyla başlıyoruz.
 
 ## f'nin büyüklüğü
 

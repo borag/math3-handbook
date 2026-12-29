@@ -12,7 +12,7 @@ McNeal ve Varolin'in giriş yazısını [@mcnealvarolin2015] izliyoruz. 1940'lar
 
 Spencer, $\bar\partial$-Neumann problemini tanımlamıştı. Bu problem, en küçük normlu çözümü ve onun sınıra kadar olan türevlerini sorar. Kohn bunu, Morrey'in çalışmalarının ardından, güçlü sözde dışbükey bölgeler üzerinde çözdü [@kohn1963; @kohn1964]. Kısa bir süre sonra Hörmander [@hormander1965] ve ondan bağımsız olarak Andreotti ile Vesentini ağırlıklı kestirimler buldu. Yöntemin her sözde dışbükey bölge üzerinde işlemesini ağırlıklar sağlar.
 
-Kısım 5.5'teki lemma, Friedrichs'in diferansiyel operatörlerin zayıf ve güçlü genişlemeleri üzerine bir makalesine dayanır [@friedrichs1944]. @exr:dbar-donnelly-fefferman alıştırmasındaki teorem 1980'lerdendir [@donnellyfefferman1983]. Ohsawa ve Takegoshi, tekniğini bir genişletme teoremine uyarladı [@mcnealvarolin2015]; Bölüm 12'nin konusu budur.
+Kısım 5.5'teki lemma, Friedrichs'in diferansiyel operatörlerin zayıf ve güçlü genişlemeleri üzerine bir makalesine dayanır [@friedrichs1944]. @exr:dbar-donnelly-fefferman alıştırmasındaki teorem 1980'lerdendir [@donnellyfefferman1983]. Ohsawa ve Takegoshi, bu teoremin tekniğini bir genişletme teoremine uyarladı [@mcnealvarolin2015]; Bölüm 12'nin konusu budur.
 
 ## Buradan nereye
 

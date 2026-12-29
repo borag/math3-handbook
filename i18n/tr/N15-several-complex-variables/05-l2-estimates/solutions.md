@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:dbar-opening
 1. $u = \bar z - 1$ alın. $\bar z$, 1 sabitine ortogonal olduğundan integral $\int \lvert z \rvert^2 e^{-\lvert z \rvert^2} d\lambda + \int e^{-\lvert z \rvert^2} d\lambda = 2\pi$'dir.
 2. $u = \lvert z \rvert^2$ için sol taraf $\int \lvert z \rvert^4 e^{-\lvert z \rvert^2} d\lambda = 2\pi$, sağ taraf ise $\int \lvert z \rvert^2 e^{-\lvert z \rvert^2} d\lambda = \pi$'dir. Demek ki eşitsizlik bu $u$ için yanlıştır. Bu, soruya bir cevap değildir, çünkü başka bir çözüm daha küçük olabilir. Örneğin $\lvert z \rvert^2 - 1$'in integrali $(2 - 2 + 1) \pi = \pi$'dir.
-3. Burada $T^* f = (f_1, 0)$ ve $\langle g, f \rangle = \bar f_2$'dir. Eşitsizlik, $\lvert f_2 \rvert > C \lvert f_1 \rvert$ olan her $f$ için geçerli değildir. $f = (0, 1)$ için hiçbir $C$ ile geçerli olmaz.
+3. Burada $T^* f = (f_1, 0)$ ve $\langle g, f \rangle = \bar f_2$'dir. Eşitsizlik, $\lvert f_2 \rvert > C \lvert f_1 \rvert$ olan hiçbir $f$ için geçerli değildir. $f = (0, 1)$ için hiçbir $C$ ile geçerli olmaz.
 :::
 
 ::: answer chk:dbar-operators
@@ -106,7 +106,7 @@ $$ \int_0^1 (\bar v \, u' + \overline{v'} \, u) \, dx = \overline{v(1)} \, u(1) 
 ::: solution exr:dbar-double-adjoint
 *Tanım kümesi yoğundur.* $g \in H_2$, $\operatorname{dom} T^*$'a ortogonal olsun. O zaman bütün $f \in \operatorname{dom} T^*$ için $(T^* f, 0) = 0 = (f, g)$'dir. @lem:dbar-double-adjoint lemmasının 2. maddesi gereğince, $u = 0$ ile, $g = T 0 = 0$ elde ederiz. Demek ki @thm:hilb-decomposition gereğince $\operatorname{dom} T^*$ yoğundur.
 
-*Eşitlik.* Artık $T^{**} = (T^*)^*$ tanımlıdır. $u \in \operatorname{dom} T$ ve $f \in \operatorname{dom} T^*$ için $(u, T^* f) = (T u, f)$'dir. Bu, mutlak değerce en çok $\lVert T u \rVert \, \lVert f \rVert$'dir, dolayısıyla $u \in \operatorname{dom} T^{**}$ ve $T^{**} u = T u$'dur. $u \in \operatorname{dom} T^{**}$ ve $g = T^{**} u$ ise bütün $f \in \operatorname{dom} T^*$ için $(g, f) = (u, T^* f)$'dir. Eşlenik alır ve lemmanın 2. maddesini kullanırız: $u \in \operatorname{dom} T$ ve $T u = g$'dir.
+*Eşitlik.* Artık $T^{**} = (T^*)^*$ tanımlıdır. $u \in \operatorname{dom} T$ ve $f \in \operatorname{dom} T^*$ için $(u, T^* f) = (T u, f)$'dir. Bu, mutlak değerce en çok $\lVert T u \rVert \, \lVert f \rVert$'dir, dolayısıyla $u \in \operatorname{dom} T^{**}$ ve $T^{**} u = T u$'dur. $u \in \operatorname{dom} T^{**}$ ve $g = T^{**} u$ ise bütün $f \in \operatorname{dom} T^*$ için $(g, f) = (u, T^* f)$'dir. Karmaşık eşlenik alır ve lemmanın 2. maddesini kullanırız: $u \in \operatorname{dom} T$ ve $T u = g$'dir.
 :::
 
 ::: solution exr:dbar-range-not-closed
@@ -116,9 +116,9 @@ Görüntü, $e_k$'lerin bütün sonlu toplamlarını içerir, dolayısıyla yoğ
 :::
 
 ::: solution exr:dbar-parts
-1. Gerçek $\varphi$ için $\partial_j(e^{-\varphi} v)$'nin eşleniği $\bar\partial_j(e^{-\varphi} \bar v)$'dir. Demek ki çarpım kuralı şunu verir:
+1. Gerçek $\varphi$ için $\partial_j(e^{-\varphi} v)$'nin karmaşık eşleniği $\bar\partial_j(e^{-\varphi} \bar v)$'dir. Demek ki çarpım kuralı şunu verir:
 $$ \bar\partial_j \big( \bar v \, w \, e^{-\varphi} \big) = \bar v \, (\bar\partial_j w) \, e^{-\varphi} + \overline{\delta_j v} \; w \, e^{-\varphi} . $$
-Soldaki fonksiyon, $C^1$ sınıfından kompakt destekli bir fonksiyonun türevidir, dolayısıyla integrali 0'dır. Bu, birinci formüldür. $v$ ile $w$'nin yerini değiştirir ve eşlenik alırız: $(\bar\partial_j v, w)_\varphi = - (v, \delta_j w)_\varphi$. Bu, ikinci formüldür.
+Soldaki fonksiyon, $C^1$ sınıfından kompakt destekli bir fonksiyonun türevidir, dolayısıyla integrali 0'dır. Bu, birinci formüldür. $v$ ile $w$'nin yerini değiştirir ve karmaşık eşlenik alırız: $(\bar\partial_j v, w)_\varphi = - (v, \delta_j w)_\varphi$. Bu, ikinci formüldür.
 2. $\eta \in C^\infty_c(\mathbb{C}^n)$ gerçek ve 0 yakınında $\eta = 1$ olsun; $\eta_R(z) = \eta(z / R)$ olsun. $\eta_R v$ ve $w$ için 1. madde şunu söyler:
 $$ (\eta_R v, \bar\partial_j w)_\varphi = - (\eta_R \, \delta_j v, w)_\varphi - ((\partial_j \eta_R) \, v, w)_\varphi . $$
 Buradaki bütün fonksiyonlar, polinomlarla sınırlı fonksiyonların çarpımıdır ve $\lvert \partial_j \eta_R \rvert \le C / R$'dir. Bir polinomla $e^{-\lvert z \rvert^2}$'nin çarpımı integrallenebilirdir. Demek ki $R \to \infty$ iken son terim 0'a yakınsar ve ötekiler @thm:mct-dominated gereğince yakınsar. İkinci formül aynı yolla çıkar.

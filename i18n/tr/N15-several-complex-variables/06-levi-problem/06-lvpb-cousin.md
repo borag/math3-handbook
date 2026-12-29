@@ -46,7 +46,7 @@ $H$, @eq:dhol-figure içindeki Hartogs şekli, yani $\lvert z \rvert < a$ ya da 
 Solda: $\lvert z \rvert$ ve $\lvert w \rvert$ düzleminde, $a = 0.4$ ve $b = 0.6$ olan Hartogs şekli. $w = 0$ dilimi kalın doğru parçasıdır ve $H$'de olmayan bir $(a, 0)$ noktasında biter. Sağda: @prop:lvpb-converse önermesinin ispatı. $v$'den $p$'ye giden doğru parçası $q$'da $\Omega$'dan çıkar. $v$ ve $q$'dan geçen doğru üzerindeki fonksiyonun kutbu $q$'dadır.
 :::
 
-Örnekteki gerekçe, holomorfluk bölgesi olmayan her açık küme için işler. Bu, Kısım 6.4'te sözünü ettiğimiz karşıttır.
+Örnekteki akıl yürütme, holomorfluk bölgesi olmayan her açık küme için işler. Bu, Kısım 6.4'te sözünü ettiğimiz karşıttır.
 
 ::: proposition prop:lvpb-converse (Denklemden bölgeye) {lean="none: not in Mathlib"}
 $\Omega \subseteq \mathbb{C}^2$ açık olsun ve (D)'yi sağlasın. O zaman $\Omega$ bir holomorfluk bölgesidir.
@@ -137,11 +137,11 @@ Pürüzsüz bir çözümü, her $a_j$'de doğru mertebeli bir kutbu olan bir ağ
 
 **Adım 1: küçük yuvarlar.** $4 r_j$; 1'in, $a_j$'nin öteki noktalara uzaklığının ve $a_j$'nin $\mathbb{C}^n \setminus \Omega$'ya uzaklığının en küçüğü olsun. O zaman $r_j > 0$'dır. Merkezi $a_j$ ve yarıçapı $r_j$ olan kapalı $B_j$ yuvarları $\Omega$'nın içindedir ve ayrıktır. Her kompakt $K \subset \Omega$ bunların yalnızca sonlu sayıda olanıyla kesişir. Aksi hâlde sonsuz sayıda $a_j$'nin $K$'ye uzaklığı en çok $r_j \le 1$'dir ve bunların bir $a \in \mathbb{C}^n$ yığılma noktası vardır. Varsayım gereğince $a \notin \Omega$'dır. Demek ki $a_j \to a$ olan bir dizi boyunca $r_j \to 0$'dır ve o zaman $a \in K$'dir; bu bir çelişkidir.
 
-**Adım 2: pürüzsüz bir çözüm.** $\theta_j$, kompakt desteği $B_j$'nin iç bölgesinde olan pürüzsüz bir fonksiyon olsun; $0 \le \theta_j \le 1$ ve $a_j$ yakınında $\theta_j = 1$ olsun. O zaman $G = \sum_j \theta_j P_j$, $\Omega$ üzerinde pürüzsüzdür ve @eq:lvpb-interpolation koşulunu sağlar. $g = \bar\partial G$ formu kapalıdır ve her $a_j$'nin yakınında 0'dır.
+**Adım 2: pürüzsüz bir çözüm.** $\theta_j$, kompakt desteği $B_j$'nin iç noktaları kümesinde olan pürüzsüz bir fonksiyon olsun; $0 \le \theta_j \le 1$ ve $a_j$ yakınında $\theta_j = 1$ olsun. O zaman $G = \sum_j \theta_j P_j$, $\Omega$ üzerinde pürüzsüzdür ve @eq:lvpb-interpolation koşulunu sağlar. $g = \bar\partial G$ formu kapalıdır ve her $a_j$'nin yakınında 0'dır.
 
 **Adım 3: ağırlık.** Şu tanımı yapalım:
 $$ \psi(z) = \sum_j 2 (n + k_j) \, \theta_j(z) \log \lvert z - a_j \rvert . $$ {#eq:lvpb-poles}
-Bu fonksiyon $a_j$ noktalarının dışında pürüzsüzdür ve $a_j$ yakınında $2(n + k_j) \log \lvert z - a_j \rvert$'ye eşittir. $\psi$'nin Levi formu, $a_j$ noktalarının yakınında, noktaların kendileri dışında, $\ge 0$'dır. Bu komşulukların dışında, sürekli bir $M \ge 0$ ile, $\ge -M(z) \lvert w \rvert^2$'dir. $p$, $K = \emptyset$ için @thm:plsh-exhaustion teoremindeki fonksiyon olsun. Bir minimumu vardır. @thm:dbar-hormander teoreminin 2. adımındaki gibi, dışbükey, artan ve pürüzsüz bir $\chi$'yi o kadar hızlı seçiyoruz ki şunlar sağlanır:
+Bu fonksiyon $a_j$ noktalarının dışında pürüzsüzdür ve $a_j$ yakınında $2(n + k_j) \log \lvert z - a_j \rvert$'ye eşittir. $\psi$'nin Levi formu, $a_j$ noktalarının yakınında, noktaların kendileri dışında, $\ge 0$'dır. Bu komşulukların dışında, sürekli bir $M \ge 0$ ile, $\ge -M(z) \lvert w \rvert^2$'dir. $p$, $K = \emptyset$ için @thm:plsh-exhaustion teoremindeki fonksiyon olsun. Bir minimumu vardır. @thm:dbar-hormander teoreminin 2. adımındaki gibi, dışbükey, artan ve pürüzsüz bir $\chi$'yi, o kadar hızlı büyüyecek biçimde seçiyoruz ki şunlar sağlanır:
 $$ \chi'(p) \, L_p(z; w) \ge M \lvert w \rvert^2 \qquad \text{ve} \qquad \int_\Omega \lvert g \rvert^2 e^{-\psi - \chi(p)} \, d\lambda < \infty . $$ {#eq:lvpb-fast}
 Bu yapılabilir, çünkü $M$, $\lvert g \rvert^2 e^{-\psi}$ ve $L_p$'nin en küçük özdeğerinin tersi, kompakt her $\{ p \le m \}$ kümesi üzerinde sınırlıdır. $\varphi = \psi + \chi(p)$ fonksiyonu $\Omega$ üzerinde çoklu alt harmoniktir: $a_j$'lerin dışında Levi formu nedeniyle, $a_j$ yakınında ise iki çoklu alt harmonik fonksiyonun toplamı olarak.
 
@@ -151,7 +151,7 @@ Bu yapılabilir, çünkü $M$, $\lvert g \rvert^2 e^{-\psi}$ ve $L_p$'nin en kü
 ::: example ex:lvpb-growth (Bir dizi boyunca hızlı büyüme)
 $m = 0, 1, 2, \ldots$ için $(m, 0) \in \mathbb{C}^2$ noktalarının yığılma noktası yoktur. Demek ki $\mathbb{C}^2$ üzerinde bütün $m$'ler için $F(m, 0) = m!$ olan bir $F$ tam fonksiyonu vardır. Böyle bir fonksiyon şudur:
 $$ F(z, w) = \frac{\sin \pi z}{\pi} \biggl( \frac1z + \sum_{m=1}^\infty \frac{(-1)^m \, m!}{z - m} \Bigl( \frac zm \Bigr)^{2m} \biggr) . $$ {#eq:lvpb-factorial}
-Bir $\lvert z \rvert \le R$ diski üzerinde $m! \, \lvert z/m \rvert^{2m} \le (R^2/m)^m$ çarpanı seriyi yakınsak yapar. $m \ge 0$ tam sayılarındaki kutupları sinüsün sıfırları kaldırır ve $z = m$ yakınında $\frac1\pi \sin \pi z \approx (-1)^m (z - m)$'dir. Demek ki $F(m, w) = m!$'dir. Tam sayılar arasında $\int_0^\infty t^z e^{-t} \, dt$ değildir: $F(\frac12, w) \approx 0.794$'tür, integral ise $z = \frac12$ için $\frac12 \sqrt\pi \approx 0.886$'dır.
+Bir $\lvert z \rvert \le R$ diski üzerinde $m! \, \lvert z/m \rvert^{2m} \le (R^2/m)^m$ çarpanı seriyi yakınsak yapar. $m \ge 0$ tam sayılarındaki kutupları sinüsün sıfırları kaldırır ve $z = m$ yakınında $\frac1\pi \sin \pi z \approx (-1)^m (z - m)$'dir. Demek ki $F(m, w) = m!$'dir. Tam sayılar arasında bu fonksiyon $\int_0^\infty t^z e^{-t} \, dt$ integraline eşit değildir: $F(\frac12, w) \approx 0.794$'tür, integral ise $z = \frac12$ için $\frac12 \sqrt\pi \approx 0.886$'dır.
 :::
 
 Teorem, $\Omega$'nın holomorf dışbükey olduğunun ikinci bir ispatını verir. $\hat K_\Omega$ kompakt olmasaydı $\Omega$'da yığılma noktası olmayan bir dizi içerirdi. Dizinin $j$. noktasındaki değeri $j$ olan bir fonksiyon örtü üzerinde sınırlı değildir, ama $K$ üzerinde sınırlıdır.

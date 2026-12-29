@@ -33,7 +33,7 @@ Bunların hangileri $\mathbb{C}$'de Runge bölge çiftidir?
 :::
 
 ::: exercise exr:lvpb-convex-hull {level=2}
-$\Omega \subseteq \mathbb{C}^n$ dışbükey ve açık, $K \subset \Omega$ kompakt olsun ve boş olmasın. $\hat K_\Omega$'nın polinom örtüsü $\hat K$ olduğunu gösterin. Demek ki $\hat K_\Omega$, $\Omega$'ya bağlı değildir.
+$\Omega \subseteq \mathbb{C}^n$ dışbükey ve açık, $K \subset \Omega$ kompakt olsun ve boş olmasın. $\hat K_\Omega$'nın, $\hat K$ polinom örtüsüne eşit olduğunu gösterin. Demek ki $\hat K_\Omega$, $\Omega$'ya bağlı değildir.
 :::
 
 ::: exercise exr:lvpb-two-functions {level=2}
@@ -133,4 +133,4 @@ theorem pole_in_hole {K U : Set ℂ} (hK : IsCompact K) (hU : IsOpen U)
 
 - Bu bölümün hangi ispatlarında ağırlık serbesttir, hangilerinde ana araçtır? Ağırlık her durumda ne yapar?
 - Bir arkadaşınız şöyle diyor: “İkinci Cousin problemi, logaritmalar için birinci problemdir; demek ki sözde dışbükey her bölge üzerinde bir çözümü vardır.” Hata nerededir?
-- $\bar\partial u = f$'nin $u$ çözümü tek değildir. Bu bize nerede yardım eder, nerede güçlük çıkarır?
+- $\bar\partial u = f$'nin $u$ çözümü tek türlü belirli değildir. Bu bize nerede yardım eder, nerede güçlük çıkarır?

@@ -123,4 +123,4 @@ theorem exists_solution (T : H₁ →L[ℂ] H₂) (S : H₂ →L[ℂ] H₃) (hST
 
 - Hörmander teoreminin ispatı bir çözüm verir, ama onun için bir formül vermez. Bunu Cauchy dönüşümüyle karşılaştırırsak ne kazanır, ne kaybederiz?
 - Bir arkadaşınız şöyle diyor: “Daha büyük bir $\varphi$ ağırlık fonksiyonu kestirimin sol tarafını küçültür, dolayısıyla onu büyük seçebiliriz.” Sağ tarafa ne olur ve Levi formu ne yapar?
-- İspatta ağırlıklar sınırın yakınında hızlı büyür. Bu büyümeyi hangi adım yeniden ortadan kaldırır ve sözde dışbükeylik nerede işe girer?
+- İspatta ağırlıklar sınırın yakınında hızlı büyür. Bu büyümeyi hangi adım yeniden ortadan kaldırır ve sözde dışbükeylik nerede devreye girer?

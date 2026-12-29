@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Levi probleminin 1910'dan 1954'e kadarki öyküsünü Bölüm 4'ün notları anlatır. Burada öteki parçaları var. Behnke ve Thullen'in 1934 tarihli kitabı üç ana problem adlandırdı: Levi'ninki, Cousin'in iki problemi ve yaklaşım [@noguchi2018]. Birinci Cousin problemini, düzlem bölgelerinin çarpımları için, 1895'te Cousin çözmüştü [@cousin1895; @norguet1954]. Oka'nın anlattığına göre, Weil'in 1935 tarihli bir formülü yeni bir yol verene kadar, uzun süre tek durum bu olarak kaldı [@oka1953].
+Levi probleminin 1910'dan 1954'e kadarki hikâyesini Bölüm 4'ün notları anlatır. Burada öteki parçaları var. Behnke ve Thullen'in 1934 tarihli kitabı üç ana problem adlandırdı: Levi'ninki, Cousin'in iki problemi ve yaklaşım [@noguchi2018]. Birinci Cousin problemini, düzlem bölgelerinin çarpımları için, 1895'te Cousin çözmüştü [@cousin1895; @norguet1954]. Oka'nın anlattığına göre, Weil'in 1935 tarihli bir formülü yeni bir yol verene kadar, uzun süre tek durum bu olarak kaldı [@oka1953].
 
 Oka, Cousin'in problemlerini ve yaklaşım problemini holomorfluk bölgeleri üzerinde, 1936-1939 yıllarının makalelerinde çözdü; ilk ikisi [@oka1936; @oka1937]'dir. Yöntemi, bölgeyi daha yüksek boyutlu bir polidiske gömer [@noguchi2018]. Levi probleminin bütün boyutlardaki çözümleri Oka, Bremermann ve Norguet'nindir [@oka1953; @bremermann1954; @norguet1954]. Bu bölümdeki yol daha gençtir: integral formüllerinin yerine ağırlıklar koyan, Hörmander'in yoludur [@hormander1965; @hormander1990].
 
@@ -22,7 +22,7 @@ N9'da Kısım 11.5, sabit katsayılı her $P \ne 0$ operatörü için $P(\partia
 
 ## Başka kitaplar
 
-Hörmander [@hormander1990] teoremi 4.2-4.4 kısımlarında ispatlar; Stein manifoldları için Cousin problemleri onun V. bölümündedir. Range [@range1986, Chapter VI] ve Krantz [@krantz2001, Chapter 5] başka ispatlar verir. Demailly'nin açık kitabı [@demailly2012] çözümü Skoda'nın bölme teoreminden de çıkarır.
+Hörmander [@hormander1990] teoremi Kısım 4.2-4.4'te ispatlar; Stein manifoldları için Cousin problemleri onun kitabının Bölüm V'indedir. Range [@range1986, Bölüm VI] ve Krantz [@krantz2001, Bölüm 5] başka ispatlar verir. Demailly'nin açık kitabı [@demailly2012] çözümü Skoda'nın bölme teoreminden de çıkarır.
 
 ## Lean
 

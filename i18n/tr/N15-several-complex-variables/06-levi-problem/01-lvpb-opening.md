@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bölüm 4 bir testle bitti. Sınırı $C^2$ sınıfından olan bir bölge için, her sınır noktasında bir tanımlayıcı fonksiyonun ikinci türevlerine bakar ve @eq:plsh-levi-condition içindeki işareti kontrol ederiz. Bu koşulu 1910'da E. E. Levi buldu [@levi1910]. @thm:plsh-holomorphy ve @thm:plsh-levi gereğince böyle bir sınırı olan her holomorfluk bölgesi testi geçer.
 
-Şimdi bir bölgenin testi geçtiğini varsayalım. Bu bölge bir holomorfluk bölgesi midir? Bölüm 3 ve 4 bunu cevaplamaz. Bir bölge testi geçtiği hâlde, üzerindeki her holomorf fonksiyon sınırın sabit bir parçasının ötesine genişleyebilirdi. Bu soru **Levi problemi**dir ve $n = 2$ için ilk çözümü Oka 1941'de duyurdu [@noguchi2018].
+Şimdi bir bölgenin testi geçtiğini varsayalım. Bu bölge bir holomorfluk bölgesi midir? Bölüm 3 ve 4 bunu cevaplamaz. Bir bölge testi geçtiği hâlde, üzerindeki her holomorf fonksiyon sınırın sabit bir parçasının ötesine genişleyebilirdi. Bu soru **Levi problemi**dir (Levi problem) ve $n = 2$ için ilk çözümü Oka 1941'de duyurdu [@noguchi2018].
 
 ## Bir sınır noktasının yakınında bir fonksiyon
 
@@ -28,7 +28,7 @@ Burada yerel fonksiyon baştan globaldi, çünkü $\rho$, 2. dereceden bir polin
 $$ \bar\partial u = g \, \bar\partial \chi $$ {#eq:lvpb-correct}
 denklemini, $p$ yakınında sınırlı bir $u$ fonksiyonuyla çözebilirsek $\chi g - u$, $\Omega$ üzerinde holomorftur ve $p$'de $\infty$'a gider.
 
-İki engel vardır. $u$ için bir sınır noktasının yakınında bir sınıra ihtiyacımız var, Bölüm 5'in kestirimleri ise $\Omega$ üzerinde integrallerdir. Ayrıca, @eq:plsh-kohn-nirenberg bölgesinin gösterdiği gibi, zayıf bir noktada bu türden hiçbir $g$ bulunmayabilir. Bu yüzden sınırda çalışmıyoruz. @thm:dhol-cartan-thullen gereğince $\Omega$'nın holomorf dışbükey olduğunu göstermek yeterlidir ve bu, $\Omega$'nın içindeki noktalar ve kompakt kümeler hakkında bir ifadedir.
+İki engel vardır. $u$ için bir sınır noktasının yakınında bir üst sınıra ihtiyacımız var, Bölüm 5'in kestirimleri ise $\Omega$ üzerinde integrallerdir. Ayrıca, @eq:plsh-kohn-nirenberg bölgesinin gösterdiği gibi, zayıf bir noktada bu türden hiçbir $g$ bulunmayabilir. Bu yüzden sınırda çalışmıyoruz. @thm:dhol-cartan-thullen gereğince $\Omega$'nın holomorf dışbükey olduğunu göstermek yeterlidir ve bu, $\Omega$'nın içindeki noktalar ve kompakt kümeler hakkında bir ifadedir.
 
 ## Bir yöntem, birçok problem
 
