@@ -1,0 +1,13 @@
+# The labels of figs/F13/f13-gent-square.py in Turkish.
+'transfinite induction': 'sonlu ötesi tümevarım'
+'consistency': 'tutarlılık'
+'each single case': 'tek tek her durum'
+'$\mathsf{PA}$ proves it': '$\mathsf{PA}$ ispatlar'
+'all in one sentence': 'hepsi tek cümlede'
+'$\mathsf{PA}$ does not prove it': '$\mathsf{PA}$ ispatlamaz'
+'$\mathrm{TI}(\alpha, A)$ for each': '$\mathrm{TI}(\alpha, A)$, bütün'
+'$\alpha < \varepsilon_0$ and each $A$': '$\alpha < \varepsilon_0$ ve $A$ için'
+'$p$ is not a proof of $0 = 1$,': '$p$, $0 = 1$''in ispatı değil,'
+'for each number $p$': 'her $p$ sayısı için'
+'the descent principle for $d$,': '$d$ için iniş ilkesi,'
+'and $\mathrm{TI}(\varepsilon_0, D)$': 've $\mathrm{TI}(\varepsilon_0, D)$'
