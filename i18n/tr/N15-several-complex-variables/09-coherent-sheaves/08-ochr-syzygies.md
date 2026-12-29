@@ -46,7 +46,7 @@ $$ 0 \longrightarrow \mathcal{O}_U^{p_n} \longrightarrow \dots \longrightarrow \
 :::
 
 ::: proof
-$M = \mathcal{F}_a$ için @eq:ochr-short-resolution dizisini alırız. Sonlu sayıdaki matrisinin elemanları $a$ yakınında holomorftur ve $\mathcal{F}_a$'nın üreteçleri $a$ yakınında kesitlerdir. Demek ki $a$'nın bir komşuluğu üzerinde demet homomorfizmalarımız vardır. Ardışık iki homomorfizmanın bileşkeleri $a$'da $0$'dır, dolayısıyla $a$ yakınında $0$'dır. Her yerde, çekirdeğin görüntüye göre bölüm demeti @cor:ochr-calculus gereğince koherenttir. Bunun $a$'daki sapı $0$'dır. @lem:ochr-near lemmasının 2. maddesi gereğince $a$ yakınında $0$'dır.
+$M = \mathcal{F}_a$ için @eq:ochr-short-resolution dizisini alırız. Sonlu sayıdaki matrisinin elemanları $a$ yakınında holomorftur ve $\mathcal{F}_a$'nın üreteçleri $a$ yakınında kesitlerdir. Demek ki $a$'nın bir komşuluğu üzerinde demet homomorfizmalarımız vardır. Ardışık iki homomorfizmanın bileşkeleri $a$'da $0$'dır, dolayısıyla $a$ yakınında $0$'dır. Dizinin her yerinde, çekirdeğin görüntüye göre bölüm demeti @cor:ochr-calculus gereğince koherenttir. Bunun $a$'daki sapı $0$'dır. @lem:ochr-near lemmasının 2. maddesi gereğince $a$ yakınında $0$'dır.
 :::
 
 ::: example ex:ochr-resolution (Üç tek terimlinin ideali)
@@ -57,7 +57,7 @@ rankları $1, 3, 2$ olan bir çözülümdür. Matrisin 2 boyutlu üç minörü $
 *Sayılar bir kez daha.* Program, her derecedeki bağıntıları doğrusal cebirle sayar. Üreteçlerin 1. dereceden 2 tek terimliyle çarpımları, 3. dereceden 4 tek terimliye göre $3 \cdot 2 = 6$ vektördür. Rank 4'tür, dolayısıyla $6 - 4 = 2$ doğrusal bağıntı vardır. Program, 6'ya kadar olan derecelerde yeni bağıntı bulmaz.
 :::
 
-Programda $e$ dereceli bir bağıntı, homojen polinomların bir vektörüdür. Sıradaki fonksiyon, derecesi daha küçük olan bağıntıların bileşimi olmayan bağıntıları sayar.
+Programda derecesi $e$ olan bir bağıntı, homojen polinomların bir vektörüdür. Sıradaki fonksiyon, derecesi daha küçük olan bağıntıların bileşimi olmayan bağıntıları sayar.
 
 ```go file=examples/N15/syzygies/syzygies.go region=betti
 // Syzygies finds generators of the relations between the vectors g[i] of

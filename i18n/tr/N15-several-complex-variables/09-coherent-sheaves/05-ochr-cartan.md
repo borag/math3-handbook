@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$A$, bir $X$ karmaşık manifoldunda analitik bir küme olsun (@def:aset-analytic). $A$ üzerinde sıfır olan fonksiyonlar bir idealler demeti, **analitik kümenin ideal demeti**ni (ideal sheaf of an analytic set) oluşturur:
+$A$, bir $X$ karmaşık manifoldunda analitik bir küme olsun (@def:aset-analytic). $A$ üzerinde sıfır olan fonksiyonlar bir ideal demeti oluşturur; buna **analitik kümenin ideal demeti** (ideal sheaf of an analytic set) denir:
 
 $$ \mathcal{I}_A(U) = \{f \in \mathcal{O}(U) : f = 0 \text{, şu küme üzerinde: } A \cap U\} . $$ {#eq:ochr-ideal-sheaf}
 
@@ -27,7 +27,7 @@ Bu, **Cartan koherentlik teoremi**dir (Cartan's coherence theorem). İspatta $A$
 ::: proof
 *İndirgeme.* İfade yereldir, dolayısıyla $a = 0 \in \mathbb{C}^n$ olsun ve $A$, $0$ yakınında analitik bir küme olsun. $0 \notin A$ ise $0$ yakınında $\mathcal{I}_A = \mathcal{O}$'dur. Aksi hâlde $A^1, \dots, A^s$, $0$ yakınında, $A_0$'ın indirgenemez bileşenlerini temsil eden analitik kümeler olsun. O zaman $0$ yakınında $A = A^1 \cup \dots \cup A^s$'dir, dolayısıyla $0$ yakınında $\mathcal{I}_A = \mathcal{I}_{A^1} \cap \dots \cap \mathcal{I}_{A^s}$'dir. @cor:ochr-calculus sonucunun 3. maddesi gereğince teoremi her $A^i$ için ispatlamak yeterlidir. Demek ki $A_0$ indirgenemez, $\mathfrak{p} = \mathcal{I}(A_0)$ ve $d = \dim \mathcal{O}_n/\mathfrak{p}$ olsun. $d = n$ için $\mathfrak{p} = 0$'dır, dolayısıyla $A$, $0$'ın bir komşuluğudur ve $0$ yakınında $\mathcal{I}_A = 0$'dır.
 
-$d < n$ olsun. Doğrusal bir koordinat değişiminden sonra @thm:aset-parametrization teoreminin $W_j$ ve $Q_j$ polinomları, $\delta$ diskriminantı ve bir $P = P' \times P''$ polidiski vardır. $k_j$, $W_j$'nin derecesi ve $k = k_{d + 1}$ olsun. $\mathcal{F} \subseteq \mathcal{O}_P$, şu fonksiyonların ürettiği idealler demeti olsun:
+$d < n$ olsun. Doğrusal bir koordinat değişiminden sonra @thm:aset-parametrization teoreminin $W_j$ ve $Q_j$ polinomları, $\delta$ diskriminantı ve bir $P = P' \times P''$ polidiski vardır. $k_j$, $W_j$'nin derecesi ve $k = k_{d + 1}$ olsun. $\mathcal{F} \subseteq \mathcal{O}_P$, şu fonksiyonların ürettiği ideal demeti olsun:
 
 $$ W_j(z', z_j) \quad (j > d) \qquad \text{ve} \qquad \delta(z') \, z_j - Q_j(z', z_{d + 1}) \quad (j > d + 1) . $$ {#eq:ochr-small-ideal}
 
@@ -37,11 +37,11 @@ $$ \mathcal{I}_A = (\mathcal{F} : \delta^N) \quad \text{şunun üzerinde: } P . 
 
 @cor:ochr-calculus sonucunun 6. maddesi gereğince bu, teoremi ispatlar. Teoremin son ifadesi @lem:ochr-near lemmasının 1. maddesidir.
 
-*$\supseteq$ kapsaması.* $x \in P$ olsun ve $f \in \mathcal{O}_x$ için $\delta^Nf \in \mathcal{F}_x$ olsun. O zaman $x$ yakınında $A$ üzerinde $\delta^Nf = 0$'dır, dolayısıyla $A$'nın $x$ yakınındaki, $\delta \ne 0$ olan bütün noktalarında $f = 0$'dır. @thm:aset-parametrization teoreminin 3. maddesi gereğince bu noktalar $A \cap P$'de yoğundur. Demek ki süreklilikle $x$ yakınında $A$ üzerinde $f = 0$'dır.
+*$\supseteq$ kapsaması.* $x \in P$ olsun ve $f \in \mathcal{O}_x$ için $\delta^Nf \in \mathcal{F}_x$ olsun. O zaman $x$ yakınında $A$ üzerinde $\delta^Nf = 0$'dır, dolayısıyla $A$'nın $x$ yakınındaki, $\delta \ne 0$ olan bütün noktalarında $f = 0$'dır. @thm:aset-parametrization teoreminin 3. maddesi gereğince bu noktalar $A \cap P$'de yoğundur. Demek ki süreklilik gereğince $x$ yakınında $A$ üzerinde $f = 0$'dır.
 
 *$\subseteq$ kapsaması.* $x = (x', x_{d + 1}, \dots, x_n) \in P$ ve $f \in \mathcal{I}(A_x)$ olsun. $R = \mathcal{O}_{d, x'}$ olsun. Bir $j$ için $W_j(x', x_j) \ne 0$ ise $W_j$, $x$'te tersinirdir ve $\mathcal{F}_x = \mathcal{O}_x$'tir. Demek ki bütün $j > d$'ler için $W_j(x', x_j) = 0$ olsun.
 
-*Adım 1. Polinomları ayırın.* @thm:ochr-oka teoreminin ispatının 3. adımındaki gibi $W_j = W'_jW''_j$ yazarız. Burada $W'_j$, $R$ üzerinde $z_j - x_j$'ye göre $k'_j \ge 1$ dereceli bir Weierstrass polinomu, $W''_j$ ise $R$ üzerinde $z_j$'ye göre, $W''_j(x', x_j) \ne 0$ olan, $k_j - k'_j$ dereceli monik bir polinomdur. $E = \prod_{j > d} W''_j$ olsun. Bu, $\mathcal{O}_x$'in bir tersinir elemanıdır.
+*Adım 1. Polinomları ayırın.* @thm:ochr-oka teoreminin ispatının 3. adımındaki gibi $W_j = W'_jW''_j$ yazarız. Burada $W'_j$, $R$ üzerinde $z_j - x_j$'ye göre derecesi $k'_j \ge 1$ olan bir Weierstrass polinomu, $W''_j$ ise $R$ üzerinde $z_j$'ye göre, $W''_j(x', x_j) \ne 0$ olan, derecesi $k_j - k'_j$ olan monik bir polinomdur. $E = \prod_{j > d} W''_j$ olsun. Bu, $\mathcal{O}_x$'in bir tersinir elemanıdır.
 
 *Adım 2. Bölün.* $f$'yi, $z_n$ değişkenine göre, $W'_n$'ye böleriz. Kalan, $z_n$'ye göre bir polinomdur. Katsayılarını, $z_{n - 1}$ değişkenine göre, $W'_{n - 1}$'e böleriz ve böyle devam ederiz (@thm:wprp-division). Bu şunu verir:
 
@@ -70,9 +70,9 @@ $$ W_2 = z_2^2 - z_1^3 , \quad W_3 = z_3^2 - z_1^5 , \quad \delta = 4z_1^3 , \qu
 
 Sonuncusu için $4t^6 \cdot t^5 = 4t^8 \cdot t^3$ olduğuna dikkat edin. İspat $N = k_3 - 1 = 1$ verir. Eğri üzerinde $z_3 = z_1z_2$ de geçerlidir. $\mathcal{I}_A = (z_2^2 - z_1^3, \; z_3 - z_1z_2)$ olduğunu iddia ediyoruz.
 
-Gerçekten de $z_3 - z_1z_2$ modülünde her filiz, $z_1, z_2$'ye göre bir filizdir. $z_2^2 = z_1^3$ sivri uçlu eğrisi üzerinde sıfır olmak zorundadır, dolayısıyla @thm:aset-hypersurface gereğince $z_2^2 - z_1^3$'ün bir katıdır. Bu akıl yürütme her noktada geçerlidir.
+Gerçekten de $z_3 - z_1z_2$ modülünde her filiz, $z_1, z_2$'ye göre bir filizdir. $z_2^2 = z_1^3$ sivri noktalı eğrisi üzerinde sıfır olmak zorundadır, dolayısıyla @thm:aset-hypersurface gereğince $z_2^2 - z_1^3$'ün bir katıdır. Bu akıl yürütme her noktada geçerlidir.
 
-$\mathcal{F}_0$ ideali daha küçüktür. Onu üreten, @eq:ochr-curve-equations içindeki üç fonksiyonun $0$ ya da $1$ mertebeli terimi yoktur; $z_3 - z_1z_2$'nin ise $z_3$ terimi vardır. Demek ki $z_3 - z_1z_2 \notin \mathcal{F}_0$'dır, ama $\delta \cdot (z_3 - z_1z_2) \in \mathcal{F}_0$'dır. $z_1 \ne 0$ olan bir noktada $\delta$ fonksiyonu tersinirdir ve $\mathcal{F} = \mathcal{I}_A$'dır.
+$\mathcal{F}_0$ ideali daha küçüktür. Onu üreten, @eq:ochr-curve-equations içindeki üç fonksiyonun mertebesi $0$ ya da $1$ olan terimi yoktur; $z_3 - z_1z_2$'nin ise $z_3$ terimi vardır. Demek ki $z_3 - z_1z_2 \notin \mathcal{F}_0$'dır, ama $\delta \cdot (z_3 - z_1z_2) \in \mathcal{F}_0$'dır. $z_1 \ne 0$ olan bir noktada $\delta$ fonksiyonu tersinirdir ve $\mathcal{F} = \mathcal{I}_A$'dır.
 
 *Farkı gören bir sayı.* $z_1 = c$ düzlemiyle keser ve $\mathcal{O}_{3, x}/(\mathcal{F}_x, z_1 - c)$'nin boyutlarını düzlemin $x$ noktaları üzerinden toplarız. $c = 0$ için yalnızca $x = 0$ sayılır ve boyutu 4 olan $\mathbb{C}\{z_2, z_3\}/(z_2^2, z_3^2)$'yi elde ederiz. $c \ne 0$ için $z_2 = \pm c^{3/2}$ olan iki nokta vardır ve toplam 2'dir. $\mathcal{I}_A$ için toplam bütün $c$'ler için 2'dir: $c = 0$'da $\mathbb{C}\{z_2, z_3\}/(z_2^2, z_3)$ vardır. @fig:ochr-cartan iki toplamı gösteriyor.
 :::
@@ -83,10 +83,10 @@ Solda: @ex:ochr-cartan içindeki eğri, $z_1, z_2$ koordinatlarında görüldü�
 
 *Şemsiye.* $A = \{x^2 = y^2z\} \subseteq \mathbb{C}^3$ Whitney şemsiyesi olsun (@ex:aset-umbrella). $f = x^2 - y^2z$ fonksiyonu $0$'da indirgenemezdir, dolayısıyla $\mathcal{I}(A_0) = (f)$'dir. Cartan koherentlik teoremi gereğince $f$, $\mathcal{I}_A$'yı $0$ yakınında üretir. $c \ne 0$ olan $(0, 0, c)$ noktalarında $f$'nin filizi artık indirgenemez değildir: $z$'nin $c$ yakınında holomorf bir köküyle $f = (x - y\sqrt{z})(x + y\sqrt{z})$'dir. İki çarpan farklı asal elemanlardır ve @thm:aset-hypersurface gereğince $(f)$ orada da idealin tamamıdır. @exr:ochr-real-umbrella alıştırmasının gösterdiği gibi, gerçek sayılar üzerinde bu geçerli değildir.
 
-$\mathcal{J} \subseteq \mathcal{O}_X$ bir idealler demeti olsun. $\sqrt{\mathcal{J}}$ *radikali*, her $x$ noktasındaki filizi $\sqrt{\mathcal{J}_x}$'te olan fonksiyonların demetidir. $\mathcal{J}$'nin *sıfır kümesi*, $\mathcal{J}_x \ne \mathcal{O}_x$ olan $x$ noktalarının $V(\mathcal{J})$ kümesidir. Koherent bir $\mathcal{J}$ için bu, $\mathcal{O}_X/\mathcal{J}$'nin desteğidir ve her noktanın yakınında $\mathcal{J}$'nin üreteçlerinin ortak sıfırlarının kümesidir.
+$\mathcal{J} \subseteq \mathcal{O}_X$ bir ideal demeti olsun. $\sqrt{\mathcal{J}}$ *radikali*, her $x$ noktasındaki filizi $\sqrt{\mathcal{J}_x}$'te olan fonksiyonların demetidir. $\mathcal{J}$'nin *sıfır kümesi*, $\mathcal{J}_x \ne \mathcal{O}_x$ olan $x$ noktalarının $V(\mathcal{J})$ kümesidir. Koherent bir $\mathcal{J}$ için bu, $\mathcal{O}_X/\mathcal{J}$'nin desteğidir ve her noktanın yakınında $\mathcal{J}$'nin üreteçlerinin ortak sıfırlarının kümesidir.
 
 ::: corollary cor:ochr-radical (Radikaller) {lean="none: rests on thm:ochr-cartan and thm:aset-nullstellensatz"}
-$\mathcal{J}$, $X$ üzerinde koherent bir idealler demeti ve $A = V(\mathcal{J})$ olsun. O zaman $\sqrt{\mathcal{J}} = \mathcal{I}_A$'dır ve bu demet koherenttir. Her noktanın, üzerinde bir $m$ için $(\mathcal{I}_A)^m \subseteq \mathcal{J}$ olan bir komşuluğu vardır.
+$\mathcal{J}$, $X$ üzerinde koherent bir ideal demeti ve $A = V(\mathcal{J})$ olsun. O zaman $\sqrt{\mathcal{J}} = \mathcal{I}_A$'dır ve bu demet koherenttir. Her noktanın, üzerinde bir $m$ için $(\mathcal{I}_A)^m \subseteq \mathcal{J}$ olan bir komşuluğu vardır.
 :::
 
 ::: proof
@@ -94,6 +94,6 @@ $x \in X$ olsun. $\mathcal{J}$'nin $x$ yakınındaki üreteçlerinin sıfır kü
 :::
 
 ::: check chk:ochr-cartan
-1. $\mathbb{C}^2$'deki $t \mapsto (t^2, t^3)$ sivri uçlu eğrisi için ispattaki $\mathcal{F}$'yi ve $N$'yi bulun. @eq:ochr-colon ne söyler?
+1. $\mathbb{C}^2$'deki $t \mapsto (t^2, t^3)$ sivri noktalı eğrisi için ispattaki $\mathcal{F}$'yi ve $N$'yi bulun. @eq:ochr-colon ne söyler?
 2. @ex:ochr-cartan içinde $z_3 - z_1z_2$'yi, $z_1 \ne 0$ olan bir noktanın yakınında, $\mathcal{F}$'nin üreteçlerinin bir bileşimi olarak yazın.
 :::

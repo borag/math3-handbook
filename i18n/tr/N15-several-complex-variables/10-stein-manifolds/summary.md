@@ -25,7 +25,7 @@ reviewed_by: ""
 | $\hat K_X$ | bir $X$ karmaşık manifoldundaki kompakt bir $K$ kümesinin holomorf dışbükey örtüsü | @sec:stei-stein |
 | $Q$ | $\mathbb{C}$'deki $\lvert\operatorname{Re}\zeta\rvert \le 1$, $\lvert\operatorname{Im}\zeta\rvert \le 1$ kapalı karesi | @sec:stei-stein |
 | $P_\nu$, $K_\nu$ | bir Stein manifoldunu tüketen açık ve kompakt çokyüzlüler | @sec:stei-stein |
-| $H^{p, q}(X)$ | $X$'in Dolbeault kohomolojisi: $(p, q)$ türünden $\bar\partial$-kapalı formların tam olanlara göre bölümü | @sec:stei-dolbeault |
+| $H^{p, q}(X)$ | $X$'in Dolbeault kohomolojisi: $(p, q)$ türünden $\bar\partial$-kapalı formların tam olanlara göre bölüm uzayı | @sec:stei-dolbeault |
 | $N_r(K)$ | kapalı bir $K$ kutusunun çevresinde, kenarları iki yönde de $r$ kadar daha uzun olan açık kutu | @sec:stei-matrices |
 | $H^q(K, \mathcal{F})$ | $H^q(U, \mathcal{F})$ gruplarının açık $U \supseteq K$ kümeleri üzerinden kolimiti | @sec:stei-box |
 | $\lvert s\rvert_\nu$ | $K_\nu$ yakınındaki bir $s$ kesitinin, sabit üreteçlere göre katsayılarıyla ölçülen büyüklüğü | @sec:stei-theorem-b |

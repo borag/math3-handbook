@@ -16,7 +16,7 @@ $\mathbb{C}$ üzerindeki şu $\mathcal{O}$-modülleri demetlerinden hangileri so
 1. $0$'daki sapı $\mathbb{C}$, başka yerlerdeki sapları $0$ olan ve $f$'nin $f(0)$ ile etki ettiği demet.
 2. Kutupları yalnızca $0$'da olan ve bu kutbun mertebesi en çok 2 olan meromorf fonksiyonlar.
 3. Kutupları yalnızca $0$'da olan, bu kutbun mertebesi ise herhangi bir sayı olabilen meromorf fonksiyonlar.
-4. $\frac1m$, $f$'nin tanım kümesinde olmak üzere, bütün $m \ge 1$ tam sayıları için $f(\frac1m) = 0$ olan $f$ holomorf fonksiyonları.
+4. $\frac1m$'nin $f$'nin tanım kümesinde olduğu bütün $m \ge 1$ tam sayıları için $f(\frac1m) = 0$ olan $f$ holomorf fonksiyonları.
 :::
 
 ::: exercise exr:ochr-line-and-point {level=1}
@@ -24,7 +24,7 @@ $\mathbb{C}^2$ üzerinde $\mathcal{F} = \mathcal{O}/(z^2, zw)$ olsun. $\mathcal{
 :::
 
 ::: exercise exr:ochr-row {level=1}
-$(z, w) : \mathcal{O}^2 \to \mathcal{O}$ satırının koçekirdeği için ve elemanları $z$ ve $w$ olan sütunun koçekirdeği için, $\mathbb{C}^2$'nin bütün noktalarında $\dim \mathcal{F}(x)$'i bulun. İkinci demetin bir idealler demetine izomorf olduğunu gösterin.
+$(z, w) : \mathcal{O}^2 \to \mathcal{O}$ satırının koçekirdeği için ve elemanları $z$ ve $w$ olan sütunun koçekirdeği için, $\mathbb{C}^2$'nin bütün noktalarında $\dim \mathcal{F}(x)$'i bulun. İkinci demetin bir ideal demetine izomorf olduğunu gösterin.
 :::
 
 ::: exercise exr:ochr-one-variable {level=2}

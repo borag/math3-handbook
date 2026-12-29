@@ -16,14 +16,14 @@ Sağdaki fonksiyonlar $\mathbb{R}$ üzerinde pürüzsüz fonksiyonlardır. $\psi
 
 Bir noktadaki holomorf fonksiyonlar için cebir sonlu bir liste verir, çünkü $\mathcal{O}_n$ halkası Noether halkasıdır. Ama bir fonksiyon bir açık küme üzerinde tanımlıdır. $0$ noktasında işe yarayan liste, yakındaki her noktada da işe yarar mı? Oka bunun doğru olduğunu ispatladı. Bu ifade noktaları birbirine bağlar ve bölümün geri kalanı onu tekrar tekrar kullanır.
 
-Üreteçler için ve bağıntılar için böyle sonlu listeleri olan bir demete koherent denir. Çekirdeklerin, bölümlerin ve sonlu dönüşümler altındaki direkt görüntülerin koherent kaldığını gösteririz. Analitik bir küme üzerinde sıfır olan fonksiyonlar hakkındaki Cartan teoremini ispatlarız. Onunla bir kümenin tekil noktalarını denklemlerle buluruz, karmaşık analitik uzayları tanımlarız ve bir lifin noktalarını katlılıklarıyla birlikte sayarız.
+Üreteçler için ve bağıntılar için böyle sonlu listeleri olan bir demete koherent denir. Çekirdeklerin, bölüm demetlerinin ve sonlu dönüşümler altındaki direkt görüntülerin koherent kaldığını gösteririz. Analitik bir küme üzerinde sıfır olan fonksiyonlar hakkındaki Cartan teoremini ispatlarız. Onunla bir kümenin tekil noktalarını denklemlerle buluruz, karmaşık analitik uzayları tanımlarız ve bir lifin noktalarını katlılıklarıyla birlikte sayarız.
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir modül demetinin sonlu tipli olup olmadığına ve koherent olup olmadığına karar vermek;
-- Oka teoremini ispatlamak ve verilen fonksiyonların bağıntılarını bir komşuluğun bütün noktalarının yakınında bulmak;
+- Oka koherentlik teoremini ispatlamak ve verilen fonksiyonların bağıntılarını bir komşuluğun bütün noktalarının yakınında bulmak;
 - iki terimi koherent olan bir tam diziden bir demetin koherent olduğunu göstermek;
 - koherent bir demetin desteğini ve yerel serbest olduğu noktaları bulmak;
 - analitik bir kümenin ideal demetinin koherent olduğunu ispatlamak ve tekil noktaları denklemlerle betimlemek;

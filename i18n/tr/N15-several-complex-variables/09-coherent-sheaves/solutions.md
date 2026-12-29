@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:ochr-opening
 1. İki bağıntı $(w, -z, 0)$ ve $(1, 1, -1)$'dir. $(a, b, e)$ bir noktada bir bağıntı olsun. O zaman $(a, b, e) + e \cdot (1, 1, -1) = (a + e, b + e, 0)$ bir bağıntıdır, dolayısıyla $(a + e, b + e)$, $(z, w)$ ikilisinin bir bağıntısıdır. @eq:ochr-pair gereğince $(w, -z)$'nin bir katıdır.
-2. $x \ne 0$ için $\psi(x) = 0$, süreklilikle de $\psi(0) = 0$ elde ederiz. Demek ki yalnızca $\psi = 0$ bir çözümdür. $x$ fonksiyonunun bir sıfırı vardır, @ex:ochr-smooth içindeki $\varphi$ fonksiyonu ise bir yarı doğru üzerinde $0$'dır ve orada $\psi$ serbesttir.
+2. $x \ne 0$ için $\psi(x) = 0$, süreklilik gereğince de $\psi(0) = 0$ elde ederiz. Demek ki yalnızca $\psi = 0$ bir çözümdür. $x$ fonksiyonunun bir sıfırı vardır, @ex:ochr-smooth içindeki $\varphi$ fonksiyonu ise bir yarı doğru üzerinde $0$'dır ve orada $\psi$ serbesttir.
 :::
 
 ::: answer chk:ochr-coherent
@@ -113,11 +113,11 @@ $I \ne 0$ bir ideal olsun. Bu ayrışım gereğince $I$, bütün sıfırları $\
 
 *Madde 2.* $0$ yakınında $f_i = 0$ ise $e_i$ bir bağıntıdır ve öteki bileşenler öteki fonksiyonların bir bağıntısını oluşturur. Demek ki hiçbir $f_i$'nin $0$ yakınında $0$ olmadığını varsayabiliriz.
 
-*Fonksiyonların biçimi.* $z$'nin en büyük kuvvetini dışarı alır ve $g_i(0, w) \not\equiv 0$ olan $f_i = z^{m_i}g_i$ elde ederiz. Bağıntıları değiştirmeden bütün $f_i$'leri $z$'nin aynı kuvvetine bölebiliriz. Demek ki $q$ son numara olmak üzere $m_q = 0$ varsayabiliriz. $g_i$'ler $w$'ye göre düzenlidir. @thm:wprp-preparation gereğince $0$ yakınında $g_i = u_iW_i$'dir; burada $u_i$'nin sıfırı yoktur ve $W_i$, $w$'ye göre $k_i$ dereceli bir Weierstrass polinomudur. $(a_i) \mapsto (u_ia_i)$ dönüşümü bağıntı modülleri arasında bir izomorfizmadır, dolayısıyla $f_i = z^{m_i}W_i$ ve $f_q = W_q$ varsayabiliriz. $k$, $k_i$'lerin en büyüğü olsun.
+*Fonksiyonların biçimi.* $z$'nin en büyük kuvvetini dışarı alır ve $g_i(0, w) \not\equiv 0$ olan $f_i = z^{m_i}g_i$ elde ederiz. Bağıntıları değiştirmeden bütün $f_i$'leri $z$'nin aynı kuvvetine bölebiliriz. Demek ki $q$ son numara olmak üzere $m_q = 0$ varsayabiliriz. $g_i$'ler $w$'ye göre düzenlidir. @thm:wprp-preparation gereğince $0$ yakınında $g_i = u_iW_i$'dir; burada $u_i$'nin sıfırı yoktur ve $W_i$, $w$'ye göre derecesi $k_i$ olan bir Weierstrass polinomudur. $(a_i) \mapsto (u_ia_i)$ dönüşümü bağıntı modülleri arasında bir izomorfizmadır, dolayısıyla $f_i = z^{m_i}W_i$ ve $f_q = W_q$ varsayabiliriz. $k$, $k_i$'lerin en büyüğü olsun.
 
 *Bidisk.* @lem:wprp-good gereğince öyle bir $\rho_0$ vardır ki her $\rho \le \rho_0$ için şu özelliği taşıyan bir $\delta > 0$ vardır. $|z| \le \delta$ için $W_i(z, \cdot)$'nin $k_i$ sıfırının hepsi $D = \{|w| < \rho\}$'dadır. $\rho < \rho_0$'ı istediğimiz kadar küçük alırız ve $K'$, merkezi $0$ ve yarıçapı $\delta$'dan küçük olan kapalı bir disk olmak üzere, $K = K' \times \bar D$ koyarız.
 
-*Bölme.* $a \in \mathcal{O}(K)^q$ bir bağıntı olsun. Bileşenleri $U' \times D_1$ üzerinde holomorftur; burada $U'$, $K'$'den biraz daha büyük bir disk, $D_1$ ise $\bar D$'den biraz daha büyük bir disktir. $z \in U'$ olan $W_q(z, \cdot)$'nin bütün sıfırları $D$'dedir, dolayısıyla $U' \times D_1$, $W_q$ için iyidir. @thm:wprp-division gereğince $W_q$'ya bölerek $i < q$ için $U' \times D_1$ üzerinde $a_i = q_iW_q + r_i$ elde ederiz. Burada $r_i$, $w$'ye göre derecesi $k_q$'dan küçük olan ve katsayıları $\mathcal{O}(U')$'de olan bir polinomdur. Şu vektörler bağıntıdır:
+*Bölme.* $a \in \mathcal{O}(K)^q$ bir bağıntı olsun. Bileşenleri $U' \times D_1$ üzerinde holomorftur; burada $U'$, $K'$'den biraz daha büyük bir disk, $D_1$ ise $\bar D$'den biraz daha büyük bir disktir. $z \in U'$ için $W_q(z, \cdot)$'nin bütün sıfırları $D$'dedir, dolayısıyla $U' \times D_1$, $W_q$ için iyidir. @thm:wprp-division gereğince $W_q$'ya bölerek $i < q$ için $U' \times D_1$ üzerinde $a_i = q_iW_q + r_i$ elde ederiz. Burada $r_i$, $w$'ye göre derecesi $k_q$'dan küçük olan ve katsayıları $\mathcal{O}(U')$'de olan bir polinomdur. Şu vektörler bağıntıdır:
 $$ T_i = W_qe_i - z^{m_i}W_ie_q \qquad (i < q) $$
 Demek ki $b = a - \sum_{i < q} q_iT_i$ de, $i < q$ için $b_i = r_i$ olan bir bağıntıdır. Son bileşen için şu geçerlidir:
 $$ b_qW_q = -\sum_{i < q} r_iz^{m_i}W_i . $$
@@ -139,7 +139,7 @@ Bir kesit, ancak ve ancak bütün filizleri saplar üzerindeki dönüşümlerin 
 ::: solution exr:ochr-no-zeros
 *Madde 1.* $x \in X$ olsun. En az bir $f_i$ için $f_i(x) \ne 0$'dır. Demek ki $f_i$, $\mathcal{O}_x$'te tersinirdir ve sapı üretir.
 
-*Madde 2.* Hayır. $\mathbb{C}^2 \setminus \{0\}$ üzerinde $z$ ve $w$ fonksiyonlarının ortak sıfırı yoktur. $g_1, g_2 \in \mathcal{O}(\mathbb{C}^2 \setminus \{0\})$ ile $g_1z + g_2w = 1$ olduğunu varsayalım. @thm:aset-riemann teoreminin 2. maddesi gereğince $g_1$ ve $g_2$, $\mathbb{C}^2$'ye genişler. Süreklilikle denklem $0$'da da geçerlidir. Ama orada $0 = 1$ der.
+*Madde 2.* Hayır. $\mathbb{C}^2 \setminus \{0\}$ üzerinde $z$ ve $w$ fonksiyonlarının ortak sıfırı yoktur. $g_1, g_2 \in \mathcal{O}(\mathbb{C}^2 \setminus \{0\})$ ile $g_1z + g_2w = 1$ olduğunu varsayalım. @thm:aset-riemann teoreminin 2. maddesi gereğince $g_1$ ve $g_2$, $\mathbb{C}^2$'ye genişler. Süreklilik gereğince denklem $0$'da da geçerlidir. Ama orada $0 = 1$ der.
 
 Demek ki elemanları $z$ ve $w$ olan $\mathcal{O}^2 \to \mathcal{O}$ homomorfizması, $\mathbb{C}^2 \setminus \{0\}$ üzerinde demet morfizması olarak örtendir, global kesitler üzerinde ise örten değildir.
 :::
@@ -224,7 +224,7 @@ Karmaşık noktalar için böyle bir $a$ yoktur: $(0, 0, c)$ yakınında karmaş
 
 $\theta : \mathcal{O}^2 \to F_\ast\mathcal{O}_{\mathbb{C}}$, $\theta(e_1) = 1$ ve $\theta(e_2) = -t$ olan homomorfizma, yani şu olsun:
 $$ \theta(a, b) = a(t^2, t^3) - t \, b(t^2, t^3) . $$
-@ex:ochr-support içinde $M$'nin $(w, z)$ ve $(z^2, w)$ sütunlarının çekirdekte olduğunu gördük. Her noktada $\theta$'nın örten olduğunu ve sütunların çekirdeğini ürettiğini gösterelim.
+@ex:ochr-support içinde $M$'nin $(w, z)$ ve $(z^2, w)$ sütunlarının çekirdekte olduğunu gördük. Her noktada $\theta$'nın örten olduğunu ve sütunların $\theta$'nın çekirdeğini ürettiğini gösterelim.
 
 *$A$'nın dışında.* Orada $\det M$ tersinirdir, dolayısıyla sütunlar $\mathcal{O}^2$'yi üretir ve direkt görüntü $0$'dır.
 
@@ -243,7 +243,7 @@ $R$'nin iki elemanı, $K$'yi içeren ortak bir açık bidisk üzerinde holomorft
 
 *Madde 1.* $R$ bir Noether halkası değilse, sonlu üreteçli ideallerin bir $I_1 \subsetneq I_2 \subsetneq \cdots$ zinciri vardır. Bu yüzden sonlu üreteçli ideallerin her $I_1 \subseteq I_2 \subseteq \dots$ zincirinin sonunda sabit olduğunu gösteriyoruz.
 
-$k_0$ alıştırmadaki gibi olsun ve $s_1, \dots, s_m$, $I_{k_0}$'ı üretsin. Bunlar $K$ yakınında bir $\mathcal{J}$ idealler demeti üretir ve bu, @cor:ochr-calculus gereğince koherenttir. $k \ge k_0$ ve $g \in I_k$ olsun. Her $x \in K$'de $g \in I_k\mathcal{O}_x = \mathcal{J}_x$'tir. Demek ki $g$, $K$'nin her noktasının yakınında, dolayısıyla $K$ yakınında, $\mathcal{J}$'nin bir kesitidir. Kullanabileceğimiz sonuç gereğince, $c_i \in R$ ile, $g = \sum_i c_is_i$'dir. Demek ki $g \in I_{k_0}$'dır ve $I_k = I_{k_0}$'dır.
+$k_0$ alıştırmadaki gibi olsun ve $s_1, \dots, s_m$, $I_{k_0}$'ı üretsin. Bunlar $K$ yakınında bir $\mathcal{J}$ ideal demeti üretir ve bu, @cor:ochr-calculus gereğince koherenttir. $k \ge k_0$ ve $g \in I_k$ olsun. Her $x \in K$'de $g \in I_k\mathcal{O}_x = \mathcal{J}_x$'tir. Demek ki $g$, $K$'nin her noktasının yakınında, dolayısıyla $K$ yakınında, $\mathcal{J}$'nin bir kesitidir. Kullanabileceğimiz sonuç gereğince, $c_i \in R$ ile, $g = \sum_i c_is_i$'dir. Demek ki $g \in I_{k_0}$'dır ve $I_k = I_{k_0}$'dır.
 
 Bütün $I_k$'ler $0$ ise ispatlanacak bir şey yoktur. Aksi hâlde ilk idealleri dışarıda bırakır ve $I_1 \ne 0$ varsayarız.
 
@@ -275,7 +275,7 @@ Burada $G(\sigma, \theta) = \frac{1}{2\sigma^e}\bigl(\varphi(\sigma e^{i\theta})
 
 *Madde 4.* $I_k \subseteq I_{k + 1}$'den $m_{k + 1}(x) \le m_k(x)$ elde ederiz. 2\. ve 3. maddeler gereğince $m_k$ fonksiyonlarının tanımlı olduğu bileşenlerin sayısı sonludur ve bu fonksiyonlar her bileşen üzerinde sabittir. $\ge 0$ tam sayılarının azalan bir dizisi sonunda sabit olur. Demek ki bütün $k \ge k_1$'ler için $(A \cap K) \setminus E$ üzerinde $m_k = m_{k_1}$ olan bir $k_1$ vardır.
 
-*Kötü noktalar.* $\mathcal{J}$, $I_{k_1}$'in üreteçlerinin, $K \subseteq U_1 \subseteq U$ olan açık bir $U_1$ bidiski üzerinde ürettiği koherent idealler demeti olsun. @prop:ochr-free gereğince $\mathcal{J}$'nin yerel serbest olmadığı noktalar $U_1$'de analitik bir $Z$ kümesi oluşturur. $A$'nın dışında $\mathcal{J} = \mathcal{O}$ olduğundan $Z \subseteq A$'dır. Bir $x \in A \setminus \operatorname{Sing} A$ noktasında $\mathcal{J}_x = t^m\mathfrak{a}$'dır ve $\mathfrak{a}$, $t$ ve $s$'nin kuvvetlerini içerir. Demek ki $x$ yakınında ve $x$ dışında $\mathfrak{a}$'daki fonksiyonlar $\mathcal{O}$'yu üretir ve $\mathcal{J} = (t^m)$ serbesttir. Buna göre $Z \setminus \operatorname{Sing} A$'nın noktaları $Z$'de yalıtılmıştır. $\operatorname{Sing} A$'nın noktaları da yalıtılmıştır. $Z$'nin bir noktadaki boyutu $\ge 1$ olsaydı $Z$, boyutu $\ge 1$ olan bir altmanifold içerirdi. Bunun, $\operatorname{Sing} A$'nın dışında, $Z$'de yalıtılmış olmayan bir noktası vardır. Demek ki $Z$'nin boyutu $0$'dır ve $Z \cap K$ sonludur.
+*Kötü noktalar.* $\mathcal{J}$, $I_{k_1}$'in üreteçlerinin, $K \subseteq U_1 \subseteq U$ olan açık bir $U_1$ bidiski üzerinde ürettiği koherent ideal demeti olsun. @prop:ochr-free gereğince $\mathcal{J}$'nin yerel serbest olmadığı noktalar $U_1$'de analitik bir $Z$ kümesi oluşturur. $A$'nın dışında $\mathcal{J} = \mathcal{O}$ olduğundan $Z \subseteq A$'dır. Bir $x \in A \setminus \operatorname{Sing} A$ noktasında $\mathcal{J}_x = t^m\mathfrak{a}$'dır ve $\mathfrak{a}$, $t$ ve $s$'nin kuvvetlerini içerir. Demek ki $x$ yakınında ve $x$ dışında $\mathfrak{a}$'daki fonksiyonlar $\mathcal{O}$'yu üretir ve $\mathcal{J} = (t^m)$ serbesttir. Buna göre $Z \setminus \operatorname{Sing} A$'nın noktaları $Z$'de yalıtılmıştır. $\operatorname{Sing} A$'nın noktaları da yalıtılmıştır. $Z$'nin bir noktadaki boyutu $\ge 1$ olsaydı $Z$, boyutu $\ge 1$ olan bir altmanifold içerirdi. Bunun, $\operatorname{Sing} A$'nın dışında, $Z$'de yalıtılmış olmayan bir noktası vardır. Demek ki $Z$'nin boyutu $0$'dır ve $Z \cap K$ sonludur.
 
 *Öteki noktalar.* $x \in (A \cap K) \setminus (E \cup Z)$ olsun. O zaman $\mathcal{J}_x = t^m\mathfrak{a}$ serbesttir, dolayısıyla bir $b$ için $\mathfrak{a} = (b)$'dir. Bu $b$, $t^{M - m}$'yi ve $t$'nin bölmediği $h$ elemanını böler. Demek ki $b$ tersinirdir ve $I_{k_1}\mathcal{O}_x = (t^m)$'dir. $k \ge k_1$ için şunu elde ederiz:
 $$ (t^m) = I_{k_1}\mathcal{O}_x \subseteq I_k\mathcal{O}_x \subseteq (t^{m_k(x)}) = (t^m) . $$

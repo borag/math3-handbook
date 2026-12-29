@@ -14,7 +14,7 @@ Oka ilkesinin ilk durumu daha eskidir. Oka 1939'da, holomorfluk bölgeleri için
 
 ## Buradan nereye
 
-@cor:stei-extension bir fonksiyonu bir hiperdüzlemden genişletir ve sonuç için bir üst sınır vermez. Bölüm 12 en iyi üst sınırı sorar. Orada bir ağırlıktan gelen koherent bir idealler demeti de vardır. Cebirsel geometride Stein manifoldlarının rolünü afin varyeteler üstlenir ve Serre'in afin şemalar üzerine teoremi, B teoreminin karşılığıdır. Bu teori G13 ve G14'tedir. Kähler formu olan kompakt bir manifold üzerinde $H^{p, q}(X)$ grupları genel olarak $0$ değildir ve topoloji hakkında çok şey söyler. Bu, G15'in bir konusudur.
+@cor:stei-extension bir fonksiyonu bir hiperdüzlemden genişletir ve sonuç için bir üst sınır vermez. Bölüm 12 en iyi üst sınırı sorar. Orada bir ağırlıktan gelen koherent bir ideal demeti de vardır. Cebirsel geometride Stein manifoldlarının rolünü afin varyeteler üstlenir ve Serre'in afin şemalar üzerine teoremi, B teoreminin karşılığıdır. Bu teori G13 ve G14'tedir. Kähler formu olan kompakt bir manifold üzerinde $H^{p, q}(X)$ grupları genel olarak $0$ değildir ve topoloji hakkında çok şey söyler. Bu, G15'in bir konusudur.
 
 ## Başka kitaplar
 

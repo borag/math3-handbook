@@ -26,7 +26,7 @@ reviewed_by: ""
 | $\operatorname{Ann}(\mathcal{F})$ | $\mathcal{F}$'yi sıfırlayan fonksiyonların demeti | @sec:ochr-calculus |
 | $\mathcal{F}(x)$ | $\mathcal{F}$ demetinin $x$'teki $\mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x$ lifi | @sec:ochr-calculus |
 | $\mathcal{I}_A$ | analitik $A$ kümesinin ideal demeti | @sec:ochr-cartan |
-| $V(\mathcal{I})$ | $\mathcal{I}$ idealler demetinin sıfır kümesi | @sec:ochr-cartan |
+| $V(\mathcal{I})$ | $\mathcal{I}$ ideal demetinin sıfır kümesi | @sec:ochr-cartan |
 | $F^{\#}$ | holomorf bir $F$ dönüşümünün $\mathcal{O}_Y \to F_\ast\mathcal{O}_X$ homomorfizması | @sec:ochr-spaces |
 | $F_\ast\mathcal{F}$ | $\mathcal{F}$'nin $F$ altındaki direkt görüntüsü | @sec:ochr-finite |
 | $\nu(y)$ | $y$ üzerindeki lifin, katlılıklarla sayılan sayısı | @sec:ochr-finite |

@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bir Stein manifoldu $K_\nu$ çokyüzlülerinin birleşimidir ve bunların her biri bir kutunun yakınında kapalı bir altmanifolddur. Demek ki önceki kısım iki teoremi de her $K_\nu$ yakınında verir. Bütün manifolda geçiş bir limittir. $K_\nu$ yakınındaki bir kesitin $K_{\nu + 1}$'e genişlemesi gerekmez. Ama ona, genişleyen kesitlerle yaklaşılabilir ve o zaman genişlemenin yerini yakınsak bir seri alır.
+Bir Stein manifoldu $K_\nu$ çokyüzlülerinin birleşimidir ve bunların her biri bir kutunun yakınında kapalı bir altmanifolddur. Demek ki önceki kısım iki teoremi de her $K_\nu$ yakınında verir. Bütün manifolda geçiş bir limittir. $K_\nu$ yakınındaki bir kesitin $K_{\nu + 1}$'e genişlemeyebilir. Ama ona, genişleyen kesitlerle yaklaşılabilir ve o zaman genişlemenin yerini yakınsak bir seri alır.
 
 Bu kısımda $X$ bir Stein manifoldu, $\mathcal{F}$ de $X$ üzerinde koherent bir demettir. Yani $\mathcal{F}$, her haritada koherent olan bir $\mathcal{O}_X$-modülleri demetidir. @prop:stei-polyhedra önermesindeki $P_\nu \subseteq K_\nu \subseteq P_{\nu + 1}$ kümelerini sabitleriz.
 
@@ -29,7 +29,7 @@ Açık $V \subseteq B$ için @prop:drvf-closed gereğince $H^q(V, \mathcal{G}) \
 
 ## Kesitler için bir norm
 
-Bir yaklaşımdan söz etmek için $\mathcal{F}$'nin kesitlerinin bir büyüklüğüne ihtiyacımız var. Her $\nu$ için, $\mathcal{F}$'yi $K_\nu$ yakınında üreten kesitlerin bir $t^{(\nu)} = (t_1, \dots, t_p)$ sıralısını sabitleriz. Burada $p$, $\nu$'ye bağlıdır. $K_\nu$ yakınındaki bir $s$ kesiti için şu tanımı yapalım:
+Bir yaklaşımdan söz etmek için $\mathcal{F}$'nin kesitlerinin bir büyüklüğüne ihtiyacımız var. Her $\nu$ için, $\mathcal{F}$'yi $K_\nu$ yakınında üreten kesitlerin bir $t^{(\nu)} = (t_1, \dots, t_p)$ sıralı listesini sabitleriz. Burada $p$, $\nu$'ye bağlıdır. $K_\nu$ yakınındaki bir $s$ kesiti için şu tanımı yapalım:
 $$ |s|_\nu = \inf \, \max_i \, \sup_{K_\nu}|c_i| , $$ {#eq:stei-norm}
 burada infimum, $K_\nu$ yakınında holomorf $c_i$'lerle, $K_\nu$ yakınındaki bütün $s = \sum_i c_it_i$ gösterimleri üzerinden alınır. @lem:stei-polyhedron lemmasının 3. maddesi gereğince böyle bir gösterim vardır. $|s + s'|_\nu \le |s|_\nu + |s'|_\nu$'dür. Sıradaki lemma, bu büyüklük hakkında ihtiyacımız olan her şeyi söyler. $|s|_\nu = 0$'ın $K_\nu$ üzerinde $s = 0$ verip vermediğini bilmemiz gerekmez.
 
@@ -44,7 +44,7 @@ burada infimum, $K_\nu$ yakınında holomorf $c_i$'lerle, $K_\nu$ yakınındaki 
 
 *Madde 2.* $\sum_k(|s_k|_\nu + 2^{-k})$ sonlu olduğundan seriler $K_\nu$ üzerinde düzgün yakınsar. Demek ki toplamlar açık $P_\nu$ kümesi üzerinde holomorftur. $\tilde t_1, \dots, \tilde t_r$, $\mathcal{F}$'yi açık bir $V \subseteq P_\nu$ kümesi üzerinde üreten başka kesitler olsun ve $V$ üzerinde $s_k = \sum_j \tilde c_{k, j}\tilde t_j$ olsun; burada $\tilde c_j = \sum_k \tilde c_{k, j}$ serileri $V$ üzerinde düzgün yakınsasın. $\mathcal{R}$, şu dönüşümün çekirdeği olsun:
 $$ \mathcal{O}^{p + r} \to \mathcal{F} , \qquad (g, \tilde g) \mapsto \sum_i g_it_i - \sum_j \tilde g_j\tilde t_j \qquad \text{şu küme üzerinde: } V . $$
-Her $n$ için bütün $c_i$ ve $\tilde c_j$'lerin $k = n$'ye kadar olan kısmi toplamlarının sıralısı $\mathcal{R}(V)$'dedir, çünkü iki bileşim de $s_1 + \dots + s_n$'dir. @thm:wprp-closure gereğince, filizleri $\mathcal{O}_x^{p + r}$'nin bir alt modülünde olan sıralıların yerel düzgün bir limitinin filizi bu alt modüldedir. Bunu her $x \in V$ noktasında bir haritada kullanırız. Demek ki limitlerin sıralısı $\mathcal{R}(V)$'dedir, yani $V$ üzerinde $\sum_i c_it_i = \sum_j \tilde c_j\tilde t_j$'dir.
+Her $n$ için bütün $c_i$ ve $\tilde c_j$'lerin $k = n$'ye kadar olan kısmi toplamlarının sıralı listesi $\mathcal{R}(V)$'dedir, çünkü iki bileşim de $s_1 + \dots + s_n$'dir. @thm:wprp-closure gereğince, filizleri $\mathcal{O}_x^{p + r}$'nin bir alt modülünde olan sıralı listelerin yerel düzgün bir limitinin filizi bu alt modüldedir. Bunu her $x \in V$ noktasında bir haritada kullanırız. Demek ki limitlerin sıralı listesi $\mathcal{R}(V)$'dedir, yani $V$ üzerinde $\sum_i c_it_i = \sum_j \tilde c_j\tilde t_j$'dir.
 
 *Madde 3.* Bu, $V = P_\nu$ ile ve $\tilde t$ ile $\tilde c$ yerine $t^{(\nu + 1)}$'in ve katsayılarının kısıtlamaları alınarak 2. maddedir.
 :::
@@ -54,7 +54,7 @@ $s$, $\mathcal{F}$'nin $K_\nu$ yakınında bir kesiti ve $\varepsilon > 0$ olsun
 :::
 
 ::: proof
-$t = t^{(\nu + 1)}$ sıralısı $\mathcal{F}$'yi daha küçük $K_\nu$ kümesinin yakınında da üretir. Demek ki @lem:stei-polyhedron gereğince $K_\nu$ yakınında $s = \sum_i c_it_i$'dir ve $Q^N$ yakınında holomorf $g_i$'lerle $c_i = g_i \circ F$'dir. Burada $F$, $K_\nu$'nün dönüşümüdür ve bileşenleri bütün $X$ üzerinde holomorftur. @lem:stei-polynomials gereğince $Q^N$ üzerinde $|h_i - g_i| \le \delta$ olan $h_i$ polinomları vardır. O zaman $h_i \circ F \in \mathcal{O}(X)$'tir ve $u = \sum_i(h_i \circ F)t_i$, $K_{\nu + 1}$ yakınında bir kesittir. $K_\nu$ yakınında $s - u = \sum_i(c_i - h_i \circ F)t_i$'dir ve $K_\nu$ üzerinde $|c_i - h_i \circ F| \le \delta$'dır. Son ispattaki gibi $t = t^{(\nu)}A$ ile $|s - u|_\nu \le C_\nu\delta$ elde ederiz. $\delta$'yı yeterince küçük seçin.
+$t = t^{(\nu + 1)}$ sıralı listesi $\mathcal{F}$'yi daha küçük $K_\nu$ kümesinin yakınında da üretir. Demek ki @lem:stei-polyhedron gereğince $K_\nu$ yakınında $s = \sum_i c_it_i$'dir ve $Q^N$ yakınında holomorf $g_i$'lerle $c_i = g_i \circ F$'dir. Burada $F$, $K_\nu$'nün dönüşümüdür ve bileşenleri bütün $X$ üzerinde holomorftur. @lem:stei-polynomials gereğince $Q^N$ üzerinde $|h_i - g_i| \le \delta$ olan $h_i$ polinomları vardır. O zaman $h_i \circ F \in \mathcal{O}(X)$'tir ve $u = \sum_i(h_i \circ F)t_i$, $K_{\nu + 1}$ yakınında bir kesittir. $K_\nu$ yakınında $s - u = \sum_i(c_i - h_i \circ F)t_i$'dir ve $K_\nu$ üzerinde $|c_i - h_i \circ F| \le \delta$'dır. Son ispattaki gibi $t = t^{(\nu)}A$ ile $|s - u|_\nu \le C_\nu\delta$ elde ederiz. $\delta$'yı yeterince küçük seçin.
 :::
 
 $X = \mathbb{C}$ ve $\mathcal{F} = \mathcal{O}$ için bu, holomorf fonksiyonlara bir kare üzerinde polinomlarla yaklaşımdır. Sıradaki ispat, her esas kısma seriyi yakınsak yapan bir polinomun eklendiği klasik Mittag-Leffler teoremi ispatını genişletir.
@@ -85,7 +85,7 @@ $$ 0 \to R^1\lim H^{q - 1}(P_\nu, \mathcal{F}) \to H^q(X, \mathcal{F}) \to \lim 
 
 *Adım 3.* @thm:drvf-lim gereğince türetilmiş limit, $\prod_\nu \mathcal{F}(P_\nu)$ üzerindeki $(x_\nu) \mapsto (x_\nu - x_{\nu + 1}|_{P_\nu})$ dönüşümünün koçekirdeğidir. Demek ki bütün $\nu$'ler için $y_\nu \in \mathcal{F}(P_\nu)$ verilsin. Şunu sağlayan $x_\nu \in \mathcal{F}(P_\nu)$'leri arıyoruz:
 $$ x_\nu - x_{\nu + 1} = y_\nu \qquad \text{şu küme üzerinde: } P_\nu . $$ {#eq:stei-lim-one}
-$y_\nu + y_{\nu + 1} + \cdots$ toplamı bir çözüm olurdu, ama yakınsaması gerekmez. $K_\nu \subseteq P_{\nu + 1}$ olduğundan $z_\nu = y_{\nu + 1}$ kesiti $K_\nu$ yakınında tanımlıdır. $K_\nu$ yakınındaki $v_\nu$ kesitlerini birbiri ardına seçeriz. $v_1 = 0$ olsun. $v_\nu$ biliniyorsa $s = v_\nu - z_\nu$ için @lem:stei-density, $K_{\nu + 1}$ yakınında şunu sağlayan bir $v_{\nu + 1}$ verir:
+$y_\nu + y_{\nu + 1} + \cdots$ toplamı bir çözüm olurdu, ama yakınsamayabilir. $K_\nu \subseteq P_{\nu + 1}$ olduğundan $z_\nu = y_{\nu + 1}$ kesiti $K_\nu$ yakınında tanımlıdır. $K_\nu$ yakınındaki $v_\nu$ kesitlerini birbiri ardına seçeriz. $v_1 = 0$ olsun. $v_\nu$ biliniyorsa $s = v_\nu - z_\nu$ için @lem:stei-density, $K_{\nu + 1}$ yakınında şunu sağlayan bir $v_{\nu + 1}$ verir:
 $$ e_\nu = z_\nu - v_\nu + v_{\nu + 1} \qquad \text{için} \qquad |e_\nu|_\mu \le 2^{-\nu} \text{, } \mu = 1, \dots, \nu . $$ {#eq:stei-small}
 Bunun için, @lem:stei-norm lemmasının 1. maddesi gereğince, $|e_\nu|_\nu$'nün küçük olması yeterlidir. Kesitleri @fig:stei-exhaustion içinde görüyorsunuz. $\mu$'yü sabitleyin. $k \ge \mu$ olan bütün $e_k$'ler $K_\mu$ yakınında kesitlerdir ve $\sum_{k \ge \mu}|e_k|_\mu < \infty$'dur. @lem:stei-norm gereğince $E_\mu = \sum_{k \ge \mu}e_k$ toplamı $P_\mu$ üzerinde bir kesittir ve $P_\mu$ üzerinde $E_\mu - E_{\mu + 1} = e_\mu$'dür. Şunu koyun:
 $$ x_\nu = y_\nu + v_\nu + E_\nu \in \mathcal{F}(P_\nu) . $$
@@ -93,7 +93,7 @@ $P_\nu$ üzerinde şunu elde ederiz:
 $$ x_\nu - x_{\nu + 1} = y_\nu - y_{\nu + 1} + v_\nu - v_{\nu + 1} + e_\nu = y_\nu - y_{\nu + 1} + z_\nu = y_\nu . $$
 Demek ki türetilmiş limit $0$'dır ve $H^1(X, \mathcal{F}) = 0$'dır.
 
-*Adım 4.* $x \in X$ ve $\mathfrak{m} \subseteq \mathcal{O}_X$, $x$'te sıfır olan fonksiyonların demeti olsun. $x$ çevresindeki bir haritada koordinatlarla üretilir, $x$'in dışında ise $\mathcal{O}_X$'tir. Demek ki $\mathfrak{m}\mathcal{F}$, $\mathcal{F}$'nin sonlu tipli bir alt demetidir ve @cor:ochr-calculus gereğince koherenttir. $\mathcal{F}/\mathfrak{m}\mathcal{F}$ bölümünün $x$'teki sapı $\mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x$, başka yerlerdeki sapları $0$'dır. Demek ki global kesitleri bu saptır. 1\. madde gereğince
+*Adım 4.* $x \in X$ ve $\mathfrak{m} \subseteq \mathcal{O}_X$, $x$'te sıfır olan fonksiyonların demeti olsun. $x$ çevresindeki bir haritada koordinatlarla üretilir, $x$'in dışında ise $\mathcal{O}_X$'tir. Demek ki $\mathfrak{m}\mathcal{F}$, $\mathcal{F}$'nin sonlu tipli bir alt demetidir ve @cor:ochr-calculus gereğince koherenttir. $\mathcal{F}/\mathfrak{m}\mathcal{F}$ bölüm demetinin $x$'teki sapı $\mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x$, başka yerlerdeki sapları $0$'dır. Demek ki global kesitleri bu saptır. 1\. madde gereğince
 $$ \mathcal{F}(X) \to \mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x \to H^1(X, \mathfrak{m}\mathcal{F}) = 0 $$ {#eq:stei-values}
 dizisi tamdır. Buna göre sonlu sayıda global kesit $\mathcal{F}_x$'i $\mathfrak{m}_x\mathcal{F}_x$ modülünde üretir. $\mathcal{O}_{X, x}$ halkası, maksimal ideali $\mathfrak{m}_x$ olan yerel bir halkadır ve $\mathcal{F}_x$ sonlu üreteçlidir. @cor:jrad-lift-generators gereğince bu kesitler $\mathcal{F}_x$'i üretir.
 :::

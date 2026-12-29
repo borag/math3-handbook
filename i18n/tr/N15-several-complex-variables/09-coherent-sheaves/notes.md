@@ -18,8 +18,8 @@ Bölüm 10 koherent demetlerin kohomolojisini hesaplar ve birçok bölge üzerin
 
 ## Başka kitaplar
 
-Grauert ve Remmert, kitaplarının ilk bölümlerinde koherent demetleri ve sonlu dönüşümleri ele alır [@grauertremmert1984]. Hörmander, yerel teori üzerine bölümünde Oka teoremini alt modüller için ispatlar [@hormander1990]. Demailly'nin ikinci bölümünde Oka'nın ve Cartan'ın teoremleri ile karmaşık analitik uzaylar vardır [@demailly2012].
+Grauert ve Remmert, kitaplarının ilk bölümlerinde koherent demetleri ve sonlu dönüşümleri ele alır [@grauertremmert1984]. Hörmander, yerel teori üzerine bölümünde Oka koherentlik teoremini alt modüller için ispatlar [@hormander1990]. Demailly'nin ikinci bölümünde Oka'nın ve Cartan'ın teoremleri ile karmaşık analitik uzaylar vardır [@demailly2012].
 
 ## Lean
 
-Mathlib'de, `SheafOfModules.IsFinitePresentation` ve `SheafOfModules.IsQuasicoherent` yüklemleriyle, bir halka demeti üzerindeki modül demetleri vardır [@mathlib2026]. Sonlu üreteçli modüller `Module.Finite`'tir. Orada, @def:ochr-coherent anlamında koherent demetlerin bir tanımını ve Oka teoreminin herhangi bir biçimini bilmiyoruz.
+Mathlib'de, `SheafOfModules.IsFinitePresentation` ve `SheafOfModules.IsQuasicoherent` yüklemleriyle, bir halka demeti üzerindeki modül demetleri vardır [@mathlib2026]. Sonlu üreteçli modüller `Module.Finite`'tir. Orada, @def:ochr-coherent anlamında koherent demetlerin bir tanımını ve Oka koherentlik teoreminin herhangi bir biçimini bilmiyoruz.

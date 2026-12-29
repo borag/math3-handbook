@@ -10,7 +10,7 @@ $\Omega$, $\mathbb{C}^n$'de bir açık küme olsun. Bölüm 6'da $\Omega$ üzeri
 
 1. *Kutuplar.* Bir açık örtünün $U_i$ kümeleri üzerinde $m_i$ meromorf fonksiyonları verilmiştir ve her $m_i - m_j$, $U_i \cap U_j$ üzerinde holomorftur. Bütün $m - m_i$'ler holomorf olacak biçimde $\Omega$ üzerinde meromorf bir $m$ fonksiyonu bulun.
 2. *Genişleme.* $A = \Omega \cap \{z_n = 0\}$ ve $g$, $A$ üzerinde holomorf bir fonksiyon olsun. $A$ üzerinde $f = g$ olan bir $f \in \mathcal{O}(\Omega)$ bulun.
-3. *Bölme.* $f_1, f_2 \in \mathcal{O}(\Omega)$'nın ortak sıfırı olmasın. $a_1f_1 + a_2f_2 = 1$ olan $a_1, a_2 \in \mathcal{O}(\Omega)$'yı bulun.
+3. *Bölme.* $f_1, f_2 \in \mathcal{O}(\Omega)$'nın ortak sıfırı olmasın. $a_1f_1 + a_2f_2 = 1$ olan $a_1, a_2 \in \mathcal{O}(\Omega)$ bulun.
 
 Bunların her biri bir noktanın yakınında kolaydır. İkincisinde $f$ olarak $g(z_1, \dots, z_{n - 1})$ fonksiyonunu alın. Üçüncüsünde en az bir $f_i$ o noktada $0$ değildir ve $a_i = 1/f_i$, öteki fonksiyon da $0$ alınırsa bir çözüm elde edilir. Problem, çözümleri birleştirmektir.
 
@@ -33,6 +33,6 @@ $z$ ile $w$ arasındaki her bağıntı $(w, -z)$'nin bir katıdır, dolayısıyl
 Demek ki soru, hangi $X$ uzayları ve hangi demetler için $H^1$ grubunun $0$ olduğudur. Bu bölüm soruyu koherent demetler için cevaplar. İki hazırlığa ihtiyacımız var: yeterince çok global fonksiyonu olan bir manifold sınıfı ve kohomoloji hesaplamak için araçlar.
 
 ::: check chk:stei-opening
-1. Şu problemin tam dizisini yazın. Ortak sıfırı olmayan $f_1, f_2, f_3 \in \mathcal{O}(\Omega)$ veriliyor. $\sum_i a_if_i = 1$ olan $a_1, a_2, a_3 \in \mathcal{O}(\Omega)$'yı bulun.
+1. Şu problemin tam dizisini yazın. Ortak sıfırı olmayan $f_1, f_2, f_3 \in \mathcal{O}(\Omega)$ veriliyor. $\sum_i a_if_i = 1$ olan $a_1, a_2, a_3 \in \mathcal{O}(\Omega)$ bulun.
 2. $\Omega = \mathbb{C}$ ve $0$ yakınında $m_1 = 1/z$, $\mathbb{C} \setminus \{0\}$ üzerinde $m_2 = 0$ kutupları için bir $m$ çözümü verin.
 :::

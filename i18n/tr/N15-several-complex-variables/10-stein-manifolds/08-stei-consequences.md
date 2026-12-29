@@ -20,7 +20,7 @@ $A$, bir $X$ Stein manifoldunda kapalı analitik bir küme olsun.
 :::
 
 ::: proof
-$\mathcal{I}_A$ demeti @thm:ochr-cartan gereğince koherenttir. Demek ki $\mathcal{O}(X) \to (\mathcal{O}_X/\mathcal{I}_A)(X) \to H^1(X, \mathcal{I}_A) = 0$ tamdır ve bu 1. maddedir. 2\. madde için: $\mathcal{I}_A$'nın $x \notin A$'daki sapı $\mathcal{O}_{X, x}$'tir. A teoremi gereğince bu sap, $\mathcal{I}_A$'nın global kesitlerinin filizleriyle üretilir. Bunların hepsi $x$'te sıfır değildir. Demek ki $x$'teki değeri $1$ olan bir kesit vardır. Kompakt bir $K$ için, $\mathcal{I}_A$'yı $K$'nin her noktasında üreten sonlu sayıda global kesit seçeriz (@lem:ochr-near). O zaman bunlar $K$ yakınında da üretir ve orada $A$, bunların ortak sıfırlarının kümesidir.
+$\mathcal{I}_A$ demeti @thm:ochr-cartan gereğince koherenttir. Demek ki $\mathcal{O}(X) \to (\mathcal{O}_X/\mathcal{I}_A)(X) \to H^1(X, \mathcal{I}_A) = 0$ tamdır ve bu 1. maddedir. 2\. madde için: $\mathcal{I}_A$'nın $x \notin A$'daki sapı $\mathcal{O}_{X, x}$'tir. A teoremi gereğince bu sap, $\mathcal{I}_A$'nın global kesitlerinin filizleriyle üretilir. Bunların en az biri $x$'te sıfır değildir. Demek ki $x$'teki değeri $1$ olan bir kesit vardır. Kompakt bir $K$ için, $\mathcal{I}_A$'yı $K$'nin her noktasında üreten sonlu sayıda global kesit seçeriz (@lem:ochr-near). O zaman bunlar $K$ yakınında da üretir ve orada $A$, bunların ortak sıfırlarının kümesidir.
 :::
 
 Analitik bir küme her noktanın yakınında denklemlerle tanımlanır (@def:aset-analytic). Bir Stein manifoldunda, dolayısıyla $\mathbb{C}^n$'deki her holomorfluk bölgesinde, global denklemler yeterlidir.
@@ -38,7 +38,7 @@ $X$ bir Stein manifoldu ve $f_1, \dots, f_m \in \mathcal{O}(X)$ olsun. $g \in \m
 :::
 
 ::: proof
-$\mathcal{J}$, $f_j$'lerin ürettiği idealler demeti, $\mathcal{R}$ de $\mathcal{O}_X^m \to \mathcal{J}$'nin çekirdeği olsun. İkisi de @cor:ochr-calculus gereğince koherenttir, dolayısıyla $H^1(X, \mathcal{R}) = 0$'dır ve $\mathcal{O}(X)^m \to \mathcal{J}(X)$ örtendir. Varsayım $g \in \mathcal{J}(X)$ olduğunu söyler. $f_j$'lerin ortak sıfırı yoksa $\mathcal{J} = \mathcal{O}_X$'tir ve $g = 1$ alabiliriz.
+$\mathcal{J}$, $f_j$'lerin ürettiği ideal demeti, $\mathcal{R}$ de $\mathcal{O}_X^m \to \mathcal{J}$'nin çekirdeği olsun. İkisi de @cor:ochr-calculus gereğince koherenttir, dolayısıyla $H^1(X, \mathcal{R}) = 0$'dır ve $\mathcal{O}(X)^m \to \mathcal{J}(X)$ örtendir. Varsayım $g \in \mathcal{J}(X)$ olduğunu söyler. $f_j$'lerin ortak sıfırı yoksa $\mathcal{J} = \mathcal{O}_X$'tir ve $g = 1$ alabiliriz.
 :::
 
 @lem:stei-polyhedron lemmasının 3. maddesi daha genel kompakt kümeler için de geçerlidir.
@@ -103,13 +103,13 @@ $D$ üzerinde $1$. mertebeden sıfırları olan ve başka sıfırı olmayan bir 
 $$ w - z - 1 = i\bigl(e^{\pi i/3}\beta - e^{2\pi i/3}\alpha\bigr) + \text{daha yüksek mertebeden terimler} , $$ {#eq:stei-oka-local}
 ve doğrusal kısım bir $\mathbb{R}^2 \to \mathbb{C}$ izomorfizmasıdır. Demek ki $f_1$'in küçük çember boyunca dolanım sayısı $1$ ya da $-1$'dir. Bu, $f$'nin kenar boyunca dolanım sayısının $0$ olmasıyla çelişir.
 
-Demek ki $D$'nin $H^2(X, \mathbb{Z}) \cong \mathbb{Z}$'deki sınıfı $0$ değildir ve holomorf bir çözüm de yoktur. $D$ üzerinde $k \ge 1$ mertebeli sıfırlar için dolanım sayıları $\pm k$ ve $0$'dır. Demek ki $D$'nin hiçbir katının çözümü yoktur.
+Demek ki $D$'nin $H^2(X, \mathbb{Z}) \cong \mathbb{Z}$'deki sınıfı $0$ değildir ve holomorf bir çözüm de yoktur. $D$ üzerinde mertebesi $k \ge 1$ olan sıfırlar için dolanım sayıları $\pm k$ ve $0$'dır. Demek ki $D$'nin hiçbir katının çözümü yoktur.
 :::
 
 ## Karmaşık katsayılar
 
 ::: corollary cor:stei-topology (Bir Stein manifoldunun topolojisi) {lean="none: rests on thm:stei-b"}
-$X$, $n$ boyutlu bir Stein manifoldu olsun. O zaman $H^q(X, \mathbb{C})$, $X$ üzerindeki kapalı holomorf $q$-formların grubunun, holomorf bir $\eta$ ile $d\eta$ olan tam formlara göre bölümüdür. Özel olarak $q > n$ için $H^q(X, \mathbb{C}) = 0$'dır.
+$X$, $n$ boyutlu bir Stein manifoldu olsun. O zaman $H^q(X, \mathbb{C})$, $X$ üzerindeki kapalı holomorf $q$-formların grubunun, holomorf bir $\eta$ ile $d\eta$ olan tam formlara göre bölüm grubudur. Özel olarak $q > n$ için $H^q(X, \mathbb{C}) = 0$'dır.
 :::
 
 ::: proof
@@ -123,7 +123,7 @@ Pürüzsüz bir manifold olarak $X$'in boyutu $2n$'dir ve derecelerin yalnızca 
 ## Karşıtı
 
 ::: theorem thm:stei-serre (Serre) {lean="none: Mathlib has neither Stein manifolds nor coherent analytic sheaves"}
-$X$, koherent her $\mathcal{I} \subseteq \mathcal{O}_X$ idealler demeti için $H^1(X, \mathcal{I}) = 0$ olan bir karmaşık manifold olsun. O zaman $X$ bir Stein manifoldudur.
+$X$, koherent her $\mathcal{I} \subseteq \mathcal{O}_X$ ideal demeti için $H^1(X, \mathcal{I}) = 0$ olan bir karmaşık manifold olsun. O zaman $X$ bir Stein manifoldudur.
 :::
 
 ::: proof

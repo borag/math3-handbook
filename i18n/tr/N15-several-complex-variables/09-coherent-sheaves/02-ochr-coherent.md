@@ -18,7 +18,7 @@ $\mathcal{F}$, $X$ üzerinde bir $\mathcal{A}$-modülleri demeti olsun.
 1. $X$'in her noktasının, açık bir $U$ komşuluğu ve $\mathcal{F}(U)$'da $\mathcal{F}$'yi $U$ üzerinde üreten sonlu sayıda kesit varsa $\mathcal{F}$ *sonlu tiplidir*.
 2. $s_1, \dots, s_p \in \mathcal{F}(U)$ olsun. $\mathcal{R}(s_1, \dots, s_p)$ **bağıntılar demeti** (sheaf of relations), $\mathcal{A}_U^p$'nin şu alt demetidir:
 $$ \mathcal{R}(s_1, \dots, s_p)(V) = \Bigl\{ (a_1, \dots, a_p) \in \mathcal{A}(V)^p : \sum_i a_is_i = 0 \text{, şurada: } \mathcal{F}(V) \Bigr\} $$ {#eq:ochr-relations}
-burada $V \subseteq U$ açıktır.
+burada $V \subseteq U$ herhangi bir açık kümedir.
 :::
 
 Bağıntılar demeti, $e_i \mapsto s_i$ olan $\mathcal{A}_U^p \to \mathcal{F}|_U$ homomorfizmasının çekirdeğidir. Demek ki $x$'teki sapı, $s_i$'lerin $x$'teki filizleri arasındaki bağıntıların modülüdür.
@@ -52,7 +52,7 @@ $\mathcal{F}$ bir $\mathcal{A}$-modülleri demeti ve $a \in X$ olsun.
 
 ::: proof
 1. $t_1, \dots, t_m$, $\mathcal{F}$'yi $a$'nın bir komşuluğu üzerinde üretsin. $a$'da, $a_{ji} \in \mathcal{A}_a$ filizleriyle, $t_j = \sum_i a_{ji}s_i$'dir. Bunlar filizler arasında sonlu sayıda denklemdir. Demek ki $a_{ji}$'ler $a$ yakınında kesitlerdir ve denklemlerin hepsi $a$'nın ortak bir $U$ komşuluğu üzerinde geçerlidir. $x \in U$'da $s_i$'lerin filizleri $t_j$'lerin filizlerini, dolayısıyla $\mathcal{F}_x$'i üretir.
-2. Bu, $p = 0$ ile 1. maddedir.
+2. Bu, 1. maddenin $p = 0$ durumudur.
 3. $t_1, \dots, t_m$, $\mathcal{G}$'yi $a$ yakınında üretsin. Bunların $a$'daki filizleri $\mathcal{H}_a$'dadır, dolayısıyla $t_j$'ler $a$'nın bir komşuluğu üzerinde $\mathcal{H}$'nin kesitleridir. Orada her $x$ için $\mathcal{G}_x \subseteq \mathcal{H}_x$'tir. Son ifade için iki kapsamayı da kullanın.
 :::
 

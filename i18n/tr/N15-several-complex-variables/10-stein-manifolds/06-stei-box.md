@@ -71,7 +71,7 @@ Planda dört adım vardır.
 
 *2\. maddeden 3. madde.* $B_d$ geçerli ve $K$'nin boyutu $d$ olsun. $s_i$'ler $K$ yakınında örten bir $\mathcal{O}^p \to \mathcal{F}$ dönüşümü tanımlar. Bunun $\mathcal{R}$ çekirdeği @cor:ochr-calculus gereğince koherenttir. $0 \to \mathcal{R} \to \mathcal{O}^p \to \mathcal{F} \to 0$ dizisi şu tam diziyi verir:
 $$ H^0(K, \mathcal{O}^p) \to H^0(K, \mathcal{F}) \to H^1(K, \mathcal{R}) = 0 . $$ {#eq:stei-lift}
-Demek ki $K$ yakınındaki her kesit bir $(c_1, \dots, c_p)$ sıralısından gelir.
+Demek ki $K$ yakınındaki her kesit bir $(c_1, \dots, c_p)$ sıralı listesinden gelir.
 
 *Planın 3. adımı.* $d \ge 1$ ve $K$'nin boyutu $d$ olsun. $K$'yi @lem:stei-slices lemmasının ispatındaki gibi bir $x$ koordinatıyla keseriz. $A_{d - 1}$ gereğince her $K_t$ diliminin yakınında üreteçler vardır, dolayısıyla bunlar dilimin çevresindeki bir levhanın yakınında üretir. Buna göre her birinin yakınında üreteçler bulunan $S_1, \dots, S_k$ levhalarını elde ederiz. $L_j = S_1 \cup \dots \cup S_j$ olsun. Sonlu sayıda kesitin $L_j$ yakınında ürettiğini $j$ üzerinden tümevarımla gösteririz. $j = k$ için bu $A_d$'dir.
 
@@ -81,7 +81,7 @@ Matrislerin kare ya da tersinir olması gerekmez. Bu yüzden iki tarafta da $p +
 $$ T = \begin{pmatrix} I & A \\ 0 & I \end{pmatrix}\begin{pmatrix} I & 0 \\ -B & I \end{pmatrix} = \begin{pmatrix} I - AB & A \\ -B & I \end{pmatrix} $$ {#eq:stei-trick}
 tersinirdir ve $s'AB = s''B = s'$ olduğundan $(s', 0)T = (s' - s'AB, s'A) = (0, s'')$'dir. @lem:stei-cartan gereğince, $K'$ yakınında tersinir bir $c'$ ve $K''$ yakınında tersinir bir $c''$ ile, $T = c'c''$'dir. Buna göre şu geçerlidir:
 $$ (s', 0)c' = (0, s'')(c'')^{-1} \qquad \text{şunun yakınında: } K' \cap K'' . $$
-Sol taraf $K'$ yakınında, sağ taraf $K''$ yakınında $p + r$ kesitin bir sıralısıdır. $q = 0$ için @lem:stei-near gereğince bunlar, $K' \cup K'' = L_j$ yakınındaki $p + r$ kesitin kısıtlamalarıdır. Bunlar $\mathcal{F}$'yi $K'$ yakınında üretir, çünkü $s'$ üretir ve $c'$ tersinirdir. Aynı şekilde onu $K''$ yakınında da üretirler.
+Sol taraf $K'$ yakınında, sağ taraf $K''$ yakınında $p + r$ kesitin bir sıralı listesidir. $q = 0$ için @lem:stei-near gereğince bunlar, $K' \cup K'' = L_j$ yakınındaki $p + r$ kesitin kısıtlamalarıdır. Bunlar $\mathcal{F}$'yi $K'$ yakınında üretir, çünkü $s'$ üretir ve $c'$ tersinirdir. Aynı şekilde onu $K''$ yakınında da üretirler.
 
 *Planın 4. adımı.* $K$'nin boyutu $d$ olsun. $q > d$ için, $K$ yakınındaki her koherent $\mathcal{G}$ için, @lem:stei-slices gereğince $H^q(K, \mathcal{G}) = 0$'dır. Şimdi $q \ge 1$ olsun ve $K$ yakınındaki her koherent $\mathcal{G}$ için $H^{q + 1}(K, \mathcal{G}) = 0$ olduğunu varsayalım. $A_d$ gereğince $K$ yakınında koherent demetlerin bir $0 \to \mathcal{R} \to \mathcal{O}^p \to \mathcal{F} \to 0$ tam dizisi vardır, dolayısıyla
 $$ H^q(K, \mathcal{O})^p \to H^q(K, \mathcal{F}) \to H^{q + 1}(K, \mathcal{R}) = 0 $$
@@ -92,6 +92,6 @@ tamdır. Açık $N_r(K)$ kutuları dışbükeydir, dolayısıyla sözde dışbü
 
 ::: check chk:stei-box
 1. Teoremi iç noktaları olan kutular için istediğimiz hâlde tümevarım neden uzunluğu $0$ olan kenarları bulunan kutuları kullanır?
-2. $\mathcal{F}$, $\mathbb{C}$ üzerinde, $\mathcal{O}/z\mathcal{O}$ bölümü olarak, $0$'daki sapı $\mathbb{C}$, başka yerlerdeki sapları $0$ olan demet olsun. $s' = s'' = 1$ olsun. $A$, $B$ ve $T$'yi bulun.
+2. $\mathcal{F}$, $\mathbb{C}$ üzerinde, $\mathcal{O}/z\mathcal{O}$ bölüm demeti olarak, $0$'daki sapı $\mathbb{C}$, başka yerlerdeki sapları $0$ olan demet olsun. $s' = s'' = 1$ olsun. $A$, $B$ ve $T$'yi bulun.
 3. İspatın hangi adımında demetin yalnızca her noktanın yakınında sonlu sayıda üreteci olmasına değil, koherent olmasına ihtiyaç duyarız?
 :::

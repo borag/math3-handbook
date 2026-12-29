@@ -14,10 +14,10 @@ $X$ bir karmaşık manifold ve $f_1, \dots, f_q \in \mathcal{O}(X)^p$ holomorf f
 
 Bu, **Oka koherentlik teoremi**dir (Oka's coherence theorem). Fonksiyonlar için olan $p = 1$ durumu, $\mathcal{O}_X$'in koherent olduğu ifadesidir. Yalnızca fonksiyonlar durumunu istesek bile ispat, vektörler durumunu gerektirir.
 
-İki değişkenli iki fonksiyonla, ispatın bütün durumları ele aldığı yolla başlıyoruz.
+İki değişkenli iki fonksiyonla, ispatın bütün durumlarda izlediği yolla başlıyoruz.
 
 ::: example ex:ochr-oka ($w$'ye göre iki polinomun bağıntıları)
-$\mathbb{C}^2$ üzerinde $W_1 = w^2 - z^2$ ve $W_2 = w^2 - zw$ olsun. İkisi de $w$'ye göre $k = 2$ dereceli Weierstrass polinomudur. Bir bağıntı her zaman vardır: aşikâr $T = (W_2, -W_1)$ bağıntısı.
+$\mathbb{C}^2$ üzerinde $W_1 = w^2 - z^2$ ve $W_2 = w^2 - zw$ olsun. İkisi de $w$'ye göre derecesi $k = 2$ olan bir Weierstrass polinomudur. Bir bağıntı her zaman vardır: aşikâr $T = (W_2, -W_1)$ bağıntısı.
 
 *Derecesi 2'den küçük olan bağıntılar.* $\alpha, \beta, \gamma, \varepsilon$, $z$'nin fonksiyonları olmak üzere $a_1 = \alpha + \beta w$ ve $a_2 = \gamma + \varepsilon w$ olsun. $a_1W_1 + a_2W_2 = 0$ eşitliğinde $w^3, w^2, w, 1$'in katsayılarını karşılaştırırız:
 
@@ -50,7 +50,7 @@ Doğrusal bir koordinat değişimi bağıntıları bağıntılara taşır. Demek
 
 $$ T_i = W_qe_i - W_ie_q \qquad (i = 1, \dots, q - 1) . $$ {#eq:ochr-trivial}
 
-*Adım 3. Bir noktada bölme.* $c = (c', c_n) \in P$ olsun ve $a = (a_1, \dots, a_q)$, $W_i$'lerin $c$'de bir bağıntısı olsun. $R = \mathcal{O}_{n - 1, c'}$ yazarız. $k'$, $W_q(c', \cdot)$'nun $c_n$'deki sıfırının mertebesi olsun; sıfır yoksa $k' = 0$'dır. $c$ noktasında @thm:wprp-preparation gereğince $W_q = W'W''$'dir; burada $W'$, $R$ üzerinde $z_n - c_n$'ye göre $k'$ dereceli bir Weierstrass polinomu, $W''$ ise $\mathcal{O}_{n, c}$'nin bir tersinir elemanıdır. @cor:wprp-polynomial-quotient gereğince $W''$, $R$ üzerinde $z_n$'ye göre bir polinomdur. $W_q$ ve $W'$ monik olduğundan $W''$ de moniktir ve derecesi $k - k'$'dir.
+*Adım 3. Bir noktada bölme.* $c = (c', c_n) \in P$ olsun ve $a = (a_1, \dots, a_q)$, $W_i$'lerin $c$'de bir bağıntısı olsun. $R = \mathcal{O}_{n - 1, c'}$ yazarız. $k'$, $W_q(c', \cdot)$'nun $c_n$'deki sıfırının mertebesi olsun; sıfır yoksa $k' = 0$'dır. $c$ noktasında @thm:wprp-preparation gereğince $W_q = W'W''$'dir; burada $W'$, $R$ üzerinde $z_n - c_n$'ye göre derecesi $k'$ olan bir Weierstrass polinomu, $W''$ ise $\mathcal{O}_{n, c}$'nin bir tersinir elemanıdır. @cor:wprp-polynomial-quotient gereğince $W''$, $R$ üzerinde $z_n$'ye göre bir polinomdur. $W_q$ ve $W'$ monik olduğundan $W''$ de moniktir ve derecesi $k - k'$'dir.
 
 $i < q$ için $W'$'ye böleriz (@thm:wprp-division): $a_i = q_iW' + r_i$; burada $r_i \in R[z_n]$'nin derecesi $k'$'den küçüktür. $W''$, $c$'de tersinir olduğundan şunu oluşturabiliriz:
 

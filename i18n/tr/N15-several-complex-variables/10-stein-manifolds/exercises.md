@@ -33,11 +33,11 @@ $R = \{z \in \mathbb{C} : 1 < |z| < 2\}$ olsun.
 :::
 
 ::: exercise exr:stei-line-times {level=2}
-$X = \mathbb{C} \times \mathbb{P}^1$ olsun. Bütün $q \ge 1$'ler için $H^q(X, \mathcal{O}) = 0$ olduğu hâlde $X$'in bir Stein manifoldu olmadığını gösterin. $\mathcal{O}(X)$'i ve $X$ üzerinde $H^1(X, \mathcal{I}) \ne 0$ olan koherent bir $\mathcal{I}$ idealler demetini bulun.
+$X = \mathbb{C} \times \mathbb{P}^1$ olsun. Bütün $q \ge 1$'ler için $H^q(X, \mathcal{O}) = 0$ olduğu hâlde $X$'in bir Stein manifoldu olmadığını gösterin. $\mathcal{O}(X)$'i ve $X$ üzerinde $H^1(X, \mathcal{I}) \ne 0$ olan koherent bir $\mathcal{I}$ ideal demetini bulun.
 :::
 
 ::: exercise exr:stei-hypersurface {level=2}
-$q$, $z_0, \dots, z_n$'ye göre $d \ge 1$ dereceli homojen bir polinom ve $q \ne 0$ olsun. $\mathbb{P}^n \setminus \{q = 0\}$'ın bir Stein manifoldu olduğunu gösterin.
+$q$, $z_0, \dots, z_n$'ye göre derecesi $d \ge 1$ olan homojen bir polinom ve $q \ne 0$ olsun. $\mathbb{P}^n \setminus \{q = 0\}$'ın bir Stein manifoldu olduğunu gösterin.
 :::
 
 ::: exercise exr:stei-taylor {level=2}

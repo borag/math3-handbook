@@ -45,10 +45,10 @@ Rankı, düzlemin düzenli noktalarında 1, doğrunun düzenli noktalarında 2 v
 
 ## Karmaşık analitik uzaylar
 
-Şimdiye kadar analitik bir $A$ kümesi üzerindeki fonksiyonlar, çevreleyen uzayın fonksiyonlarının kısıtlamalarıydı. @thm:ochr-cartan gereğince bunlar iyi bir $\mathcal{O}_X/\mathcal{I}_A$ demeti oluşturur. Başka koherent idealler demetleri de kullanabiliriz; o zaman bölüm demeti kümeden daha çok şey bilir.
+Şimdiye kadar analitik bir $A$ kümesi üzerindeki fonksiyonlar, çevreleyen uzayın fonksiyonlarının kısıtlamalarıydı. @thm:ochr-cartan gereğince bunlar iyi bir $\mathcal{O}_X/\mathcal{I}_A$ demeti oluşturur. Başka koherent ideal demetleri de kullanabiliriz; o zaman bölüm demeti kümeden daha çok şey bilir.
 
 ::: lemma lem:ochr-quotient (Bir bölüm demeti üzerindeki modüller) {lean="none: rests on cor:ochr-calculus"}
-$\mathcal{I} \subseteq \mathcal{O}_X$ koherent bir idealler demeti ve $\mathcal{F}$, $\mathcal{O}_X/\mathcal{I}$ üzerinde bir modül demeti olsun. O zaman $\mathcal{F}$, ancak ve ancak $\mathcal{O}_X$ üzerinde koherentse $\mathcal{O}_X/\mathcal{I}$ üzerinde koherenttir. Özel olarak $\mathcal{O}_X/\mathcal{I}$, kendi üzerinde koherent bir demettir.
+$\mathcal{I} \subseteq \mathcal{O}_X$ koherent bir ideal demeti ve $\mathcal{F}$, $\mathcal{O}_X/\mathcal{I}$ üzerinde bir modül demeti olsun. O zaman $\mathcal{F}$, ancak ve ancak $\mathcal{O}_X$ üzerinde koherentse $\mathcal{O}_X/\mathcal{I}$ üzerinde koherenttir. Özel olarak $\mathcal{O}_X/\mathcal{I}$, kendi üzerinde koherent bir demettir.
 :::
 
 ::: proof
@@ -58,7 +58,7 @@ Kesitler $\mathcal{F}$'yi bu halka demetlerinden biri üzerinde ancak ve ancak �
 $\mathcal{O}_X/\mathcal{I}$'nın $V = V(\mathcal{I})$ sıfır kümesinin dışındaki bütün sapları $0$'dır. $X$'in kapalı bir $V$ alt kümesi üzerindeki bir $\mathcal{G}$ demeti, $X$ üzerinde, $V$ dışındaki sapları $0$ olan bir demetle aynı şeydir: $\mathcal{G}$'ye $U$ üzerinde $\mathcal{G}(U \cap V)$ kesitlerini veririz. Bu, *sıfırla genişletme*dir. Demek ki $\mathcal{O}_X/\mathcal{I}$'ya $V$ üzerinde bir demet olarak bakabiliriz.
 
 ::: definition def:ochr-space (Karmaşık analitik uzay) {lean="none: rests on lem:ochr-quotient"}
-1. $U \subseteq \mathbb{C}^n$ açık ve $\mathcal{I} \subseteq \mathcal{O}_U$ koherent bir idealler demeti olsun. $\mathcal{I}$'nın *yerel modeli*, $V$ üzerindeki $\mathcal{O}_V = \mathcal{O}_U/\mathcal{I}$ halka demetiyle birlikte $V = V(\mathcal{I})$ kümesidir.
+1. $U \subseteq \mathbb{C}^n$ açık ve $\mathcal{I} \subseteq \mathcal{O}_U$ koherent bir ideal demeti olsun. $\mathcal{I}$'nın *yerel modeli*, $V$ üzerindeki $\mathcal{O}_V = \mathcal{O}_U/\mathcal{I}$ halka demetiyle birlikte $V = V(\mathcal{I})$ kümesidir.
 2. Bir **karmaşık analitik uzay** (complex space), *yapı demeti* denen bir $\mathcal{O}_X$ $\mathbb{C}$-cebirleri demetiyle birlikte bir $X$ Hausdorff uzayıdır. Her noktanın, demetiyle birlikte bir yerel modele izomorf olan açık bir komşuluğu vardır.
 3. Hiçbir $\mathcal{O}_{X, x}$ halkasının $0$'dan farklı bir nilpotent elemanı yoksa karmaşık analitik uzaya *indirgenmiş* denir.
 4. Karmaşık analitik uzayların bir *holomorf dönüşümü* $F : X \to Y$, $\mathbb{C}$-cebirleri demetlerinin bir $F^{\#} : \mathcal{O}_Y \to F_\ast\mathcal{O}_X$ homomorfizmasıyla birlikte sürekli bir dönüşümdür.

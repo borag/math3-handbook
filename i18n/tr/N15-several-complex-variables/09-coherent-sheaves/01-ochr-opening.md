@@ -34,7 +34,7 @@ Pürüzsüz fonksiyonlar, ispatlanacak bir şey olduğunu gösterir.
 ::: example ex:ochr-smooth (Çok fazla bağıntısı olan pürüzsüz bir fonksiyon)
 $x > 0$ için $\varphi(x) = e^{-1/x}$ ve $x \le 0$ için $\varphi(x) = 0$ olsun. Bu, $\mathbb{R}$ üzerinde pürüzsüz bir fonksiyondur. $\mathcal{E}_0$, $0$'daki pürüzsüz fonksiyon filizlerinin halkası olsun ve $J = \{\psi \in \mathcal{E}_0 : \psi\varphi = 0\}$, yalnızca $\varphi$ fonksiyonunun bağıntıları olsun. $x > 0$ için $\varphi(x) \ne 0$'dır. Demek ki $J$, bütün küçük $x > 0$'lar için $0$ olan filizlerden oluşur. Örneğin $\varphi(-x) \in J$'dir, dolayısıyla $J \ne 0$'dır.
 
-$\psi \in J$ olsun. Süreklilikle $\psi(0) = 0$'dır, dolayısıyla @prop:tgt-hadamard gereğince, pürüzsüz bir $g$ ile, $\psi = xg$'dir. Küçük $x > 0$'lar için $g(x) = 0$ da geçerlidir, dolayısıyla $g \in J$'dir. Buna göre $J = xJ$'dir. $x$ filizi yerel $\mathcal{E}_0$ halkasının maksimal idealindedir. $J$'nin sonlu sayıda üreteci olsaydı Nakayama lemması (@thm:jrad-nakayama) gereğince $J = 0$ olurdu. Demek ki $J$ sonlu üreteçli değildir.
+$\psi \in J$ olsun. Süreklilik gereğince $\psi(0) = 0$'dır, dolayısıyla @prop:tgt-hadamard gereğince, pürüzsüz bir $g$ ile, $\psi = xg$'dir. Küçük $x > 0$'lar için $g(x) = 0$ da geçerlidir, dolayısıyla $g \in J$'dir. Buna göre $J = xJ$'dir. $x$ filizi yerel $\mathcal{E}_0$ halkasının maksimal idealindedir. $J$'nin sonlu sayıda üreteci olsaydı Nakayama lemması (@thm:jrad-nakayama) gereğince $J = 0$ olurdu. Demek ki $J$ sonlu üreteçli değildir.
 :::
 
 @fig:ochr-relations içinde, sağdaki eğriler $\varphi$ ve $\varphi(-x)$'tir. $\psi \ne 0$'dan $\psi/x, \psi/x^2, \dots$ bağıntılarını elde ederiz ve bunların hiçbiri kendinden öncekilerin bir katı değildir.
