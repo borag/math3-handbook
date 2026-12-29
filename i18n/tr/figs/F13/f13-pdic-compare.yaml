@@ -1,0 +1,8 @@
+# The labels of figs/F13/f13-pdic-compare.py in Turkish.
+'compare $\varphi_{\alpha}(\beta)$ with $\varphi_{\gamma}(\delta)$': '$\varphi_{\alpha}(\beta)$ ile $\varphi_{\gamma}(\delta)$ karşılaştırılır'
+'compare $\beta \ \text{with}\ \varphi_{\gamma}(\delta)$': '$\beta$ ile $\varphi_{\gamma}(\delta)$'
+'compare $\beta \ \text{with}\ \delta$': '$\beta$ ile $\delta$'
+'compare $\varphi_{\alpha}(\beta) \ \text{with}\ \delta$': '$\varphi_{\alpha}(\beta)$ ile $\delta$'
+'since $5 < \varphi_2(0)$': 'çünkü $5 < \varphi_2(0)$'
+'since $5 > 2$': 'çünkü $5 > 2$'
+'since $\varepsilon_1 < \varepsilon_1 + 1$': 'çünkü $\varepsilon_1 < \varepsilon_1 + 1$'
