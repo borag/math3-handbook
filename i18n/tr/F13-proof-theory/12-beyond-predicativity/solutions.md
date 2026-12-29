@@ -74,7 +74,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:impd-three-five
-$\Phi(X) = \{ 0 \} \cup \{ n + 3 : n \in X \} \cup \{ n + 5 : n \in X \}$. 8, 9 ve 10 sayıları $I$'dadır, dolayısıyla daha büyük bütün sayılar da öyledir. $I$'da olmayanlar 1, 2, 4 ve 7'dir. Bir sayının aşaması, onu veren 3 ve 5 terimlerinin en küçük sayısıdır. $15 = 5 + 5 + 5$ için bu 3'tür.
+$\Phi(X) = \{ 0 \} \cup \{ n + 3 : n \in X \} \cup \{ n + 5 : n \in X \}$. 8, 9 ve 10 sayıları $I$'dadır, dolayısıyla daha büyük bütün sayılar da öyledir. $I$'da olmayanlar 1, 2, 4 ve 7'dir. Bir sayının aşaması, onu 3'lerin ve 5'lerin toplamı olarak yazmak için gereken en az terim sayısıdır. $15 = 5 + 5 + 5$ için bu 3'tür.
 :::
 
 ::: solution exr:impd-positive

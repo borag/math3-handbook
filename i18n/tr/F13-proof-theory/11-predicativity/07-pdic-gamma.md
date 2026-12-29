@@ -59,7 +59,7 @@ Bir kişi sonlu ispatlar yazar. Bir kodla verilen bir $\alpha$ ordinali için, $
 Yüklemsel olarak ispatlanabilir olmayan ilk ordinal $\Gamma_0$'dır.
 :::
 
-Bu burada ispatlanmaz. S. Feferman [@feferman1964] ve K. Schütte [@schutte1965] onu birbirinden bağımsız olarak buldu ve Schütte'nin kitabının VIII. bölümünde eksiksiz bir anlatım vardır [@schutte1977]. Bir yarısı, yukarıdaki gibi bir kesme elemesidir. Öbür yarısı, her $\alpha < \Gamma_0$ için, sistemlerin içinde daha ileri giden bir ispat gerektirir. @exr:pdic-epsilon-numbers böyle bir ispatın bizim modelimiz için nasıl olduğunu gösterir: Bu ispat $\varphi_2(0)$'ın altındaki bütün ordinallere ulaşır. Modelimiz için, $\Gamma_0$'ın altındaki her ordinalin ulaşılabilir olduğunu öne sürmüyoruz.
+Bu burada ispatlanmaz. S. Feferman [@feferman1964] ve K. Schütte [@schutte1965] onu birbirinden bağımsız olarak buldu ve Schütte'nin kitabının Bölüm VIII'inde eksiksiz bir anlatım vardır [@schutte1977]. Bir yarısı, yukarıdaki gibi bir kesme elemesidir. Öbür yarısı, her $\alpha < \Gamma_0$ için, sistemlerin içinde daha ileri giden bir ispat gerektirir. @exr:pdic-epsilon-numbers böyle bir ispatın bizim modelimiz için nasıl olduğunu gösterir: Bu ispat $\varphi_2(0)$'ın altındaki bütün ordinallere ulaşır. Modelimiz için, $\Gamma_0$'ın altındaki her ordinalin ulaşılabilir olduğunu iddia etmiyoruz.
 
 ::: theorem thm:pdic-atr (ATR₀'ın ordinali) {lean="none: stated without proof"}
 $\mathsf{ATR}_0$'ın ispat teorisi ordinali $\Gamma_0$'dır.

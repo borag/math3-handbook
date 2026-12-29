@@ -18,7 +18,7 @@ Söylentiyi duyan, 30'a kadar olan kişiler. Her satır bir turdur, her ok bir a
 
 Şimdi buna bir kez izin veriyoruz. Peano aritmetiğini alıyor ve bu türden her kural için, o kural altında kapalı olan en küçük küme için bir işaret ekliyoruz. Bu teorinin ordinali $\Gamma_0$'dan büyüktür. Ona ad vermek için, ulaşılamayacak kadar büyük bir $\Omega$ ordinali alır, onunla adlar kurar ve bir $\psi$ fonksiyonunun bu adları küçük ordinallerin adlarına dönüştürmesini sağlarız.
 
-Bu bölüm bir ana çizgiler anlatımıdır. Teorinin daha küçük her ordinale ulaştığı eksiksiz ispatlanır. Daha ileri gitmediği ise ispatın fikri ve kaynağıyla birlikte ifade edilir.
+Bu bölüm konuyu ana çizgileriyle anlatır. Teorinin daha küçük her ordinale ulaştığı eksiksiz ispatlanır. Daha ileri gitmediği ise ispatın fikri ve kaynağıyla birlikte ifade edilir.
 
 @sec:impd-opening ve @sec:impd-inductive, $\mathsf{ID}_1$ teorisine götürür. @sec:impd-collapsing $\psi$'yi tanımlar, @sec:impd-notation adları sonlu yapar. @sec:impd-upper üst sınır, @sec:impd-lower alt sınır hakkındadır. @sec:impd-pi11 daha güçlü bir teoriye bakar, @sec:impd-table bu kitabın teorilerini tek bir çizgiye koyar, programlar ise @sec:impd-computing kısmındadır.
 

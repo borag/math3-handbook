@@ -41,7 +41,7 @@ $Q$'nun bir $\le$ ön sıralaması olsun ve her $q \in Q$'nun, doğal sayılarda
 ::: proof
 *Seçim.* $q_0$, sonsuz kötü dizilerin birinci elemanları arasında en küçük boyutlu olsun. $q_0, \dots, q_{i-1}$ seçilmişse onlarla başlayan bütün sonsuz kötü dizilere bakın ve $q_i$'nin boyutu, $i$ yerinde geçen en küçük boyut olsun. $q_0, q_1, \dots$ dizisi kötüdür, çünkü her $q_i, q_j$ ikilisi kötü bir dizinin başlangıcında birlikte bulunur.
 
-*Parçalar.* $p_0, p_1, \dots$'nin $P$'de sonsuz bir kötü dizi olduğunu varsayalım. $p_j$, $q_{n(j)}$'nin bir parçası olsun. $n(j)$'si en küçük olan $j$'yi seçin ve $n = n(j)$ koyun. Şu dizinin kötü olduğunu öne sürüyoruz:
+*Parçalar.* $p_0, p_1, \dots$'nin $P$'de sonsuz bir kötü dizi olduğunu varsayalım. $p_j$, $q_{n(j)}$'nin bir parçası olsun. $n(j)$'si en küçük olan $j$'yi seçin ve $n = n(j)$ koyun. Şu dizinin kötü olduğunu iddia ediyoruz:
 $$ q_0, \dots, q_{n - 1}, \; p_j, p_{j + 1}, p_{j + 2}, \dots $$ {#eq:pdic-smaller-sequence}
 @fig:pdic-bad-sequence içinde bunu $n = 2$ için görürsünüz. $q$'lardan ikisi iyi bir ikili oluşturmaz, $p$'lerden ikisi de oluşturmaz. $i < n$ ve $l \ge j$ olmak üzere $q_i \le p_l$ ise, $q$'ların seçimine aykırı olarak, $q_i \le p_l \le q_{n(l)}$ ve $i < n \le n(l)$ olur. Demek ki dizi kötüdür. $q_0, \dots, q_{n-1}$ ile başlar ve $n$ yerinde $q_n$'den küçük olan $p_j$ vardır. Bu, $q_n$'nin seçimine aykırıdır.
 :::

@@ -15,7 +15,7 @@ $$ \forall x \, \bigl( \forall y < x \; F(y) \rightarrow F(x) \bigr) \rightarrow
 burada $x$ ve $y$ gösterimleri temsil eder.
 
 ::: theorem thm:impd-lower ($\mathsf{ID}_1$ içinde iyi sıralama ispatı) {lean="none: Mathlib has no Peano arithmetic with its proofs"}
-Her $t < \Omega$ gösterimi ve dilinin her $F(x)$ formülü için $\mathsf{ID}_1$, $F$ için $t$'ye kadar sonlu ötesi tümevarımı ispatlar. Demek ki $\mathsf{ID}_1$'in ispat teorisi ordinali en az $\psi(\varepsilon_{\Omega + 1})$'dir.
+Her $t < \Omega$ gösterimi ve $\mathsf{ID}_1$'in dilinin her $F(x)$ formülü için $\mathsf{ID}_1$, $F$ için $t$'ye kadar sonlu ötesi tümevarımı ispatlar. Demek ki $\mathsf{ID}_1$'in ispat teorisi ordinali en az $\psi(\varepsilon_{\Omega + 1})$'dir.
 :::
 
 İspat, gösterimler hakkında bazı olgular kullanır. $\mathsf{PRA}$ bunları @def:impd-notation içindeki kurallardan, boyut üzerinde tümevarımla ispatlar. $e$, $\Omega$ ya da $\psi(c)$ ise $\omega^e$'yi $e$ olarak okuruz.
@@ -57,7 +57,7 @@ Teorinin dışında, $n$ üzerinde tümevarım kullanırız. $F$, $M$ üzerinde 
 
 *$n = 0$.* $M$'nin $\Omega$'nın altındaki elemanları $W$'nin elemanlarıdır. Demek ki $F$ onlar için $W$ üzerinde tümevarımla, sonra $F$ ilerleyici olduğundan $\Omega$ için geçerlidir.
 
-*$n$'den $n + 1$'e.* @eq:gent-jump içindeki gibi, ama yalnızca $M$ üzerinde, $F'(\xi)$ şu formül olsun: Her $a \in M$ için, $F$, $M$'de $a$'nın altında geçerliyse $M$'de $a + \omega^\xi$'nin altında geçerlidir. $F'$'nün $M$ üzerinde ilerleyici olduğunu gösteririz. $\xi \in M$ olsun, $M$'deki bütün $\xi' < \xi$ için $F'(\xi')$ geçerli olsun ve $F$, $M$'de $a \in M$'nin altında geçerli olsun. $c < a + \omega^\xi$ olan bir $c \in M$ alın. $c < a$ ise iş bitmiştir. $c = a$ ise $F$ ilerleyici olduğundan $F(c)$ geçerlidir. Değilse $0 \ne d < \omega^\xi$ olmak üzere $c = a + d$'dir. $\omega^{\xi'}$, $d$'nin birinci terimi ve $k$, terimlerinin sayısından büyük olsun. O zaman $\xi' < \xi$ ve $d < \omega^{\xi'} \cdot k$'dir. $\omega^{\xi'}$, $c \in M$'nin bir terimi olduğundan $\xi' \in M$'dir. Demek ki $F'(\xi')$'yü $a$ için, sonra $a + \omega^{\xi'}$ için ve böylece sürdürerek kullanabiliriz. $k$ üzerinde olağan tümevarımla $F$, $M$'de $a + \omega^{\xi'} \cdot k$'nin altında geçerlidir. Bu, $F(c)$'yi verir.
+*$n$'den $n + 1$'e.* @eq:gent-jump içindeki gibi, ama yalnızca $M$ üzerinde, $F'(\xi)$ şu formül olsun: Her $a \in M$ için, $F$, $M$'de $a$'nın altında geçerliyse $M$'de $a + \omega^\xi$'nin altında geçerlidir. $F'$'nin $M$ üzerinde ilerleyici olduğunu gösteririz. $\xi \in M$ olsun, $M$'deki bütün $\xi' < \xi$ için $F'(\xi')$ geçerli olsun ve $F$, $M$'de $a \in M$'nin altında geçerli olsun. $c < a + \omega^\xi$ olan bir $c \in M$ alın. $c < a$ ise iş bitmiştir. $c = a$ ise $F$ ilerleyici olduğundan $F(c)$ geçerlidir. Değilse $0 \ne d < \omega^\xi$ olmak üzere $c = a + d$'dir. $\omega^{\xi'}$, $d$'nin birinci terimi ve $k$, terimlerinin sayısından büyük olsun. O zaman $\xi' < \xi$ ve $d < \omega^{\xi'} \cdot k$'dir. $\omega^{\xi'}$, $c \in M$'nin bir terimi olduğundan $\xi' \in M$'dir. Demek ki $F'(\xi')$'yü $a$ için, sonra $a + \omega^{\xi'}$ için ve böylece sürdürerek kullanabiliriz. $k$ üzerinde olağan tümevarımla $F$, $M$'de $a + \omega^{\xi'} \cdot k$'nin altında geçerlidir. Bu, $F(c)$'yi verir.
 
 $n$ için hipotez ve $F'$ formülü gereğince $M$'deki bütün $\xi < \Omega_n$ için $F'(\xi)$ geçerlidir. $\Omega_n \in M$ ve $F'$ ilerleyici olduğundan $F'(\Omega_n)$ de geçerlidir. $a = 0$ ile bu, $F$'nin $M$'de $\omega^{\Omega_n} = \Omega_{n + 1}$'in altında geçerli olduğunu söyler.
 :::
@@ -79,7 +79,7 @@ $c = \psi(b)$ olsun. O zaman sıralama kuralı gereğince $b < a$'dır. $K(b)$'n
 ::: proof {of=thm:impd-lower}
 $n$ bir sayı olsun. $n + 1$ için @lem:impd-m-induction ve @lem:impd-psi-w gereğince $G(\Omega_n)$ geçerlidir. $K(\Omega_n) = \emptyset$ olduğundan $\psi(\Omega_n)$ bir gösterimdir. Demek ki $\mathsf{ID}_1$, $\psi(\Omega_n) \in W$ olduğunu ispatlar.
 
-$t < \Omega$ bir gösterim olsun. $K(t)$'nin elemanları sonlu sayıda $\psi(b)$ terimidir. Her $b$ bir $\Omega_n$'nin altındadır, çünkü $\Omega_n$'lerin limiti $\varepsilon_{\Omega + 1}$'dir. Demek ki $K(t)$'nin bütün elemanlarının $\psi(\Omega_n)$'nin altında olduğu tek bir $n$ alınabilir. $\psi(\Omega_n)$ bir epsilon sayısıdır, dolayısıyla olgu 3 gereğince $t < \psi(\Omega_n)$ olur. @eq:impd-ti içindeki öncül geçerliyse $F$, $W$ üzerinde tümevarımla $W$ üzerinde, dolayısıyla bütün $y < t$ için geçerlidir.
+$t < \Omega$ bir gösterim olsun. $K(t)$'nin elemanları sonlu sayıda $\psi(b)$ terimidir. Her $b$ bir $\Omega_n$'nin altındadır, çünkü $\Omega_n$'lerin limiti $\varepsilon_{\Omega + 1}$'dir. Demek ki $K(t)$'nin bütün elemanlarının $\psi(\Omega_n)$'nin altında olduğu bir $n$ vardır. $\psi(\Omega_n)$ bir epsilon sayısıdır, dolayısıyla olgu 3 gereğince $t < \psi(\Omega_n)$ olur. @eq:impd-ti içindeki öncül geçerliyse $F$, $W$ üzerinde tümevarımla $W$ üzerinde, dolayısıyla bütün $y < t$ için geçerlidir.
 
 $X(x)$ formülü için bu, @thm:impd-notation gereğince, tipi $t$ olan bir sıralama verir. Bütün $t < \Omega$'ların supremumu $\psi(\varepsilon_{\Omega + 1})$'dir.
 :::

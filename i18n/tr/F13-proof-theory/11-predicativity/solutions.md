@@ -61,7 +61,7 @@ reviewed_by: ""
 
 1. Evet, iki yolla. Kök köke gitmelidir, çünkü başka hiçbir düğümün altında iki düğüm yoktur. O zaman öbür iki düğüm, sıralarıyla, iki daldan birine gider.
 2. Beş yapraklı bir kökün ordinali $F_4(0, 0) = \varphi_0(0) = 1$'dir. İkinci ağacın ordinali $1 + 1 = 2$'dir.
-3. $w_0, w_1, \dots$ sözcüklerinin harfleri farklı $T_i$ ağaçlarından gelir. Higman lemması, bütün bu harfleri içeren tek bir iyi ön sıralama gerektirir.
+3. $w_0, w_1, \dots$ sözcüklerinin harfleri farklı $T_i$ ağaçlarından gelir. Higman lemması, bütün bu harfleri içeren ortak bir iyi ön sıralama gerektirir.
 :::
 
 ::: answer chk:pdic-computing
@@ -171,7 +171,7 @@ $s_0$'da $\varepsilon_x$ işareti yoksa bütün $s_i$'ler Bölüm 3'ün kodları
 
 1. En büyük indisi $x$ olan $s$ ifadesi üzerinde tümevarımla. $\varepsilon_x$ işareti $\varepsilon_x + 1$'in altındadır, daha küçük bir işaret de öyledir. $s$, $\omega^t$ kuvvetlerinin bir toplamıysa hipotez gereğince bütün $t$'ler kulelerden birinin altındadır. Demek ki kuvvetler ve toplamları bir sonraki kulenin altındadır.
 2. $Y_0$, $\varepsilon_x + 1$'in altındaki bütün ifadelerin sıralaması, $Y_{k + 1}$ de $k + 1$ kuvvetli kulenin altındakilerin sıralaması olsun. $\varepsilon_y$'yi $\omega^{\varepsilon_y}$ olarak okursak $Y_{k + 1}$'in her elemanı, $t$'si $Y_k$'de olan $\omega^t$ kuvvetlerinin bir toplamıdır. Demek ki $Y_{k + 1}$, $\omega^{Y_k}$'dir. Dizimiz bir $Y_n$'nin içindedir. Önceki alıştırmanın $n$ kullanımından sonra $Y_0$'da azalan bir dizimiz olur. Birinci elemanı en çok $\varepsilon_x$'tir. Onu çıkarın. Öbürleri $\varepsilon_x$'in altındadır, dolayısıyla onlardaki bütün indisler $x$'ten küçüktür.
-3. $x_0 = x$ olsun ve kuruluşu yeni diziyle yineleyin. En büyük bir $x_1 < x_0$ indisi, sonra $x_2 < x_1$ elde ederiz ve bu böyle sürer. $X$'te azalan dizi budur. Hiç durmaz, çünkü başta gördüğümüz gibi, her dizide en az bir işaret geçmelidir. Önceki alıştırmanın her kullanımı bir Turing sıçraması gerektirir. Bir turdaki kullanımların sayısı sonludur, ama diziye bağlıdır. Demek ki $(s_i)$'nin Turing sıçramalarının hiçbir sabit sayısı bu kuruluş için yeterli değildir. Bütün sonlu Turing sıçramaları tek bir kümedeyse kuruluşun tamamını bir program yapabilir. Bu, @thm:pdic-well-ordering-principles içindeki madde 1'in kümesidir.
+3. $x_0 = x$ olsun ve kuruluşu yeni diziyle yineleyin. En büyük bir $x_1 < x_0$ indisi, sonra $x_2 < x_1$ elde ederiz ve bu böyle sürer. $X$'te azalan dizi budur. Hiç durmaz, çünkü başta gördüğümüz gibi, her dizide en az bir işaret geçmelidir. Önceki alıştırmanın her kullanımı bir Turing sıçraması gerektirir. Bir turdaki kullanımların sayısı sonludur, ama diziye bağlıdır. Demek ki $(s_i)$'nin Turing sıçramalarının hiçbir sabit sayısı bu kuruluş için yeterli değildir. Bütün sonlu Turing sıçramaları aynı kümedeyse kuruluşun tamamını bir program yapabilir. Bu, @thm:pdic-well-ordering-principles içindeki madde 1'in kümesidir.
 :::
 
 ::: solution exr:pdic-low-trees

@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 4'te bir türetimin kesmelerinin rankları sonluydu ve hepsi için tek bir $\rho$ sınırı vardı. En büyük ranklı kesmeleri kaldırdık, sonra bir küçük ranklıları, ve $\rho$ adımdan sonra hiç kesme kalmadı. Şimdi $\forall X^1$ içeren bir formül üzerindeki bir kesmenin rankı en az $\omega$'dır. Kesme rankları $0, 1, 2, \dots$ sayılarının hepsiyse, başlanacak bir en büyük rank yoktur. Nasıl başlarız?
+Bölüm 4'te bir türetimin kesmelerinin rankları sonluydu ve hepsi için ortak bir $\rho$ sınırı vardı. En büyük ranklı kesmeleri kaldırdık, sonra bir küçük ranklıları, ve $\rho$ adımdan sonra hiç kesme kalmadı. Şimdi $\forall X^1$ içeren bir formül üzerindeki bir kesmenin rankı en az $\omega$'dır. Kesme rankları $0, 1, 2, \dots$ sayılarının hepsiyse, başlanacak bir en büyük rank yoktur. Nasıl başlarız?
 
 ## Ordinal kesme ranklı hesap
 
@@ -76,7 +76,7 @@ $\vdash^{\omega}_{\rho} \Gamma$ olsun. Teorem, $\beta = 0$ ile, kesmesiz türeti
 Yüksekliği $\omega$ olan bir türetimden aşağı inen üç yol. Resim ölçekli değildir. Solda, kesme ranklarının ne kadar büyük olabileceği vardır. Bir ok, teoremin bir kullanımında hangi kesmelerin kaldırıldığını gösterir ve ucundaki kutuda yeni yükseklik vardır.
 :::
 
-$\mathsf{PA}$ için bu teorem Bölüm 4'ten azını verir. Orada bir türetimin bir $\omega + m$ yüksekliği ve kesme rankları için tek bir *sonlu* sınırı vardır ve sonlu sayıda adım $\varepsilon_0$'ın altında bir yüksekliğe götürür. Yalnızca bütün rankların $\omega$'nın altında olduğunu söylersek teorem $\varepsilon_{\omega + m}$ verir. $\varphi_1$ fonksiyonu, sonlu rankların ortak bir sonlu sınırının olmadığı türetimler içindir. Bunlar $\forall X^1$ içeren formüller üzerinde kesme yapıldığında ortaya çıkar, çünkü bir $\forall X^1$ adımının üstünde bütün sonlu ranklarda örnekler vardır.
+$\mathsf{PA}$ için bu teorem Bölüm 4'ten daha azını verir. Orada bir türetimin bir $\omega + m$ yüksekliği ve kesme rankları için ortak bir *sonlu* sınırı vardır ve sonlu sayıda adım $\varepsilon_0$'ın altında bir yüksekliğe götürür. Yalnızca bütün rankların $\omega$'nın altında olduğunu söylersek teorem $\varepsilon_{\omega + m}$ verir. $\varphi_1$ fonksiyonu, sonlu rankların ortak bir sonlu sınırının olmadığı türetimler içindir. Bunlar $\forall X^1$ içeren formüller üzerinde kesme yapıldığında ortaya çıkar, çünkü bir $\forall X^1$ adımının üstünde bütün sonlu ranklarda örnekler vardır.
 
 ::: check chk:pdic-elimination
 

@@ -98,7 +98,7 @@ func compareTerms(s, t Term) int {
 
 Kodları bilinen biçimde, bir kodun her parçasının numarası kodun numarasından küçük olacak biçimde numaralayın. O zaman bir sayının bir kodun numarası olup olmadığı ve $a < b$ olup olmadığı, daha küçük durumlar üzerinde özyinelemeyle bulunur. Demek ki iki soru da, Bölüm 3'ün kodları için olduğu gibi (@alg:onot-compare), ilkel özyinelemelidir.
 
-Dolayısıyla zayıf bir teori $\Gamma_0$'ın altındaki her ordinalden söz edebilir. Bu ordinal, bir karşılaştırma kuralı olan sonlu bir nesnedir. Sıralamanın doğrusal olması da sonlu nesneler hakkında bir ifadedir. Ama onun bir *iyi sıralama* olması, yani hiçbir sonsuz kod dizisinin azalmaması başka türden bir ifadedir. Bizim için bu, @thm:pdic-normal-form teoreminden çıkar, çünkü ordinaller iyi sıralıdır. Bir teorinin bunu ispatlamak için ne kadarına ihtiyacı vardır? Sonraki kısım bunu tek bir adım için, bir $X$ sıralamasından $\omega^X$'e geçiş için kesin olarak cevaplar.
+Dolayısıyla zayıf bir teori $\Gamma_0$'ın altındaki her ordinalden söz edebilir. Bu ordinal, bir karşılaştırma kuralı olan sonlu bir nesnedir. Sıralamanın doğrusal olması da sonlu nesneler hakkında bir ifadedir. Ama onun bir *iyi sıralama* olması, yani hiçbir sonsuz kod dizisinin azalmaması başka türden bir ifadedir. Bizim için bu, @thm:pdic-normal-form teoreminden çıkar, çünkü ordinaller iyi sıralıdır. Bunu ispatlamak için bir teorinin ne kadar güçlü olması gerekir? Sonraki kısım bunu tek bir adım için, bir $X$ sıralamasından $\omega^X$'e geçiş için kesin olarak cevaplar.
 
 ::: check chk:pdic-codes
 

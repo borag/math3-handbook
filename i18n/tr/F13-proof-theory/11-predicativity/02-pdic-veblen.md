@@ -43,7 +43,7 @@ Adım 1, @thm:tfr-fixed-point ispatının aynı anda birçok fonksiyon için yap
 $\varphi_0$, $\varphi_1$ ve $\varphi_2$ fonksiyonlarının değerleriyle üç doğru. Resim ölçekli değildir. Her doğru, üstündeki doğrunun yalnızca bazı noktalarını, üstündeki fonksiyonun yerinden oynatmadıklarını tutar. Kesikli bir çizgi iki sıradaki aynı ordinali birleştirir. Her noktanın altında, gri renkle, argümanı yazar.
 :::
 
-Her zaman üç olgu kullanacağız.
+Şu üç olguyu sürekli kullanacağız.
 
 $$ \varphi_{\gamma}(\varphi_{\alpha}(\beta)) = \varphi_{\alpha}(\beta) \quad \text{şunlar için: } \gamma < \alpha , \qquad \alpha \le \varphi_{\alpha}(0) , \quad \beta \le \varphi_{\alpha}(\beta) . $$ {#eq:pdic-two-facts}
 

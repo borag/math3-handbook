@@ -69,7 +69,7 @@ Her $\kappa > 0$ ordinali için şunu gösterin: Ancak ve ancak $\varphi_{\kappa
 ::: exercise exr:pdic-epsilon-descent {level=3}
 $X$ doğrusal bir sıralama ve $s_0 > s_1 > s_2 > \dots$, $\varepsilon_X$'te bir dizi olsun (@sec:pdic-girard-hirst). $X$'te azalan bir dizi istiyoruz.
 
-1. $x$, $s_0$'daki bir $\varepsilon_x$ işaretinin en büyük indisi olsun. $s_0$'ın, $\varepsilon_x + 1, \; \omega^{\varepsilon_x + 1}, \; \omega^{\omega^{\varepsilon_x + 1}}, \dots$ kulelerinden birinin altında olduğunu gösterin.
+1. $x$, $s_0$'da geçen $\varepsilon_x$ işaretlerinin en büyük indisi olsun. $s_0$'ın, $\varepsilon_x + 1, \; \omega^{\varepsilon_x + 1}, \; \omega^{\omega^{\varepsilon_x + 1}}, \dots$ kulelerinden birinin altında olduğunu gösterin.
 2. Hepsi $\varepsilon_x$'in altında olan ifadelerden oluşan azalan bir dizi elde etmek için @exr:onot-descent-back alıştırmasını birkaç kez kullanın. İndisleri hakkında ne biliyorsunuz?
 3. Bunu yineleyin. Kuruluşun tamamı $(s_i)$ dizisinin kaç Turing sıçramasını kullanır?
 :::

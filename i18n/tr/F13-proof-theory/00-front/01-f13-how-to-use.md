@@ -91,7 +91,7 @@ $A$, $B$ ve $C$ harfleri formüllerdir, $\Gamma$ ve $\Delta$ ise formüllerin so
 
 $\mathsf{PA}$ Peano aritmetiği, $\mathsf{Q}$ Robinson'ın küçük teorisi, $\mathsf{PRA}$ ilkel özyinelemeli aritmetik, $\mathsf{HA}$ ise sezgici mantıkla aritmetiktir. $\mathsf{I}\Sigma_n$'de yalnızca $\Sigma_n$ sınıfının formülleri için tümevarım vardır. $\mathrm{Con}_T$ cümlesi $T$'nin tutarlı olduğunu söyler.
 
-Ordinaller $\alpha$, $\beta$, $\gamma$, limitler $\lambda$ ile gösterilir. $\lambda$'dan aşağı $n$'inci adım $\lambda[n]$'dir. Hızlı büyüyen fonksiyonlar $F_{\alpha}$'lardır. Bunlar $n + 1$ kez yineler; öyle ki $F_{\alpha + 1}(n)$, $F_{\alpha}$'nın $n$ üzerinde $n + 1$ kez kullanılmasının sonucudur. Bazı kitaplar ve Mathlib $n$ kez yineler ve onların sayıları farklıdır. Karşılaştırırken dikkatli olun.
+Ordinaller $\alpha$, $\beta$, $\gamma$, limitler $\lambda$ ile gösterilir. $\lambda$'dan aşağı $n$. adım $\lambda[n]$'dir. Hızlı büyüyen fonksiyonlar $F_{\alpha}$'lardır. Bunlar $n + 1$ kez yineler; öyle ki $F_{\alpha + 1}(n)$, $F_{\alpha}$'nın $n$ üzerinde $n + 1$ kez kullanılmasının sonucudur. Bazı kitaplar ve Mathlib $n$ kez yineler ve onların sayıları farklıdır. Karşılaştırırken dikkatli olun.
 
 Latin harfli bir indisle $\varphi_e$, F5'teki gibi, $e$ programının hesapladığı fonksiyondur. Yunan harfli bir indisle $\varphi_{\alpha}$ ise ordinaller üzerinde bir Veblen fonksiyonudur ve yalnızca Bölüm 11 ve 12'de geçer. “F3, Kısım 5.6” gibi bir gönderme F3'ün bir kısmını gösterir.
 
