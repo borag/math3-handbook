@@ -15352,6 +15352,7 @@
   term:
     en: extension by zero
     vi: thác triển bởi 0
+    tr: sıfırla genişletme
   forms:
     en: [extensions by zero]
     vi: [các thác triển bởi 0]
@@ -15361,6 +15362,7 @@
   term:
     en: injective sheaf of modules
     vi: bó môđun nội xạ
+    tr: injektif $\mathcal{O}_X$-modülü
   forms:
     en: [injective sheaves of modules]
     vi: [các bó môđun nội xạ]
@@ -15370,6 +15372,7 @@
   term:
     en: sheaf of discontinuous sections
     vi: bó các lát cắt không liên tục
+    tr: süreksiz kesitler demeti
   forms:
     en: [sheaves of discontinuous sections]
     vi: [các bó các lát cắt không liên tục]
@@ -15379,12 +15382,14 @@
   term:
     en: "Grothendieck's vanishing theorem"
     vi: định lý triệt tiêu Grothendieck
+    tr: Grothendieck sıfırlanma teoremi
   home: G14/01-sheaf-cohomology/05-shfc-vanishing
   prerequisites: [sheaf-cohomology, noetherian-space, krull-dimension, extension-by-zero]
 - id: torsor-under-sheaf
   term:
     en: torsor under a sheaf of groups
     vi: torsor dưới một bó nhóm
+    tr: bir grup demetinin torsoru
   forms:
     en: [torsors under a sheaf of groups]
     vi: [các torsor dưới một bó nhóm]
@@ -15394,6 +15399,7 @@
   term:
     en: higher direct image
     vi: ảnh trực tiếp bậc cao
+    tr: yüksek direkt görüntü
   forms:
     en: [higher direct images]
     vi: [các ảnh trực tiếp bậc cao]
@@ -15403,12 +15409,14 @@
   term:
     en: Čech cohomology
     vi: đối đồng điều Čech
+    tr: Čech kohomolojisi
   home: G14/02-cech-cohomology/02-cech-complex
   prerequisites: [sheaf-cohomology, cech-complex-cover]
 - id: alternating-cochain
   term:
     en: alternating cochain
     vi: đối xích thay phiên
+    tr: alterne kozincir
   forms:
     en: [alternating cochains]
     vi: [các đối xích thay phiên]
@@ -15418,6 +15426,7 @@
   term:
     en: Čech complex of an affine cover
     vi: phức Čech của một phủ afin
+    tr: afin örtünün Čech kompleksi
   forms:
     en: [Čech complexes of affine covers]
     vi: [các phức Čech của các phủ afin]
@@ -15427,18 +15436,21 @@
   term:
     en: "Serre's criterion for affine schemes"
     vi: tiêu chuẩn Serre cho lược đồ afin
+    tr: afin şemalar için Serre ölçütü
   home: G14/02-cech-cohomology/05-cech-criterion
   prerequisites: [sheaf-cohomology, affine-scheme, quasi-coherent-sheaf]
 - id: flat-base-change
   term:
     en: flat base change
     vi: phép đổi cơ sở phẳng
+    tr: düz taban değişimi
   home: G14/02-cech-cohomology/07-cech-flat-base-change
   prerequisites: [higher-direct-image, flat-morphism, quasi-coherent-sheaf]
 - id: cup-product-sheaf
   term:
     en: cup product in sheaf cohomology
     vi: tích cup trong đối đồng điều của bó
+    tr: demet kohomolojisinde kup çarpımı
   forms:
     en: [cup products in sheaf cohomology]
     vi: [các tích cup trong đối đồng điều của bó]
@@ -15448,12 +15460,14 @@
   term:
     en: cohomology of projective space
     vi: đối đồng điều của không gian xạ ảnh
+    tr: projektif uzayın kohomolojisi
   home: G14/03-projective-space/02-cpsp-cohomology
   prerequisites: [sheaf-cohomology, cech-complex-scheme, twisting-sheaf]
 - id: trace-map-cohomology
   term:
     en: trace map
     vi: ánh xạ vết
+    tr: iz dönüşümü
   forms:
     en: [trace maps]
     vi: [các ánh xạ vết]
@@ -15463,6 +15477,7 @@
   term:
     en: projective complete intersection scheme
     vi: lược đồ giao đầy đủ xạ ảnh
+    tr: projektif tam kesişim şeması
   forms:
     en: [projective complete intersection schemes]
     vi: [các lược đồ giao đầy đủ xạ ảnh]
@@ -15472,12 +15487,14 @@
   term:
     en: "Bott's formula"
     vi: công thức Bott
+    tr: Bott formülü
   home: G14/03-projective-space/05-cpsp-bott
   prerequisites: [cohomology-of-projective-space, euler-sequence, koszul-complex]
 - id: splitting-type
   term:
     en: splitting type
     vi: kiểu phân rã
+    tr: parçalanma tipi
   forms:
     en: [splitting types]
     vi: [các kiểu phân rã]
@@ -15487,30 +15504,35 @@
   term:
     en: "Horrocks' criterion"
     vi: tiêu chuẩn Horrocks
+    tr: Horrocks ölçütü
   home: G14/03-projective-space/06-cpsp-bundles
   prerequisites: [splitting-type, cohomology-of-projective-space]
 - id: serre-finiteness-theorem
   term:
     en: "Serre's finiteness theorem"
     vi: định lý hữu hạn Serre
+    tr: Serre sonluluk teoremi
   home: G14/04-finiteness-and-vanishing/02-sfin-serre
   prerequisites: [cohomology-of-projective-space, coherent-sheaf]
 - id: serre-vanishing-theorem
   term:
     en: "Serre's vanishing theorem"
     vi: định lý triệt tiêu Serre
+    tr: Serre sıfırlanma teoremi
   home: G14/04-finiteness-and-vanishing/02-sfin-serre
   prerequisites: [cohomology-of-projective-space, twisting-sheaf]
 - id: projectively-normal
   term:
     en: projectively normal
     vi: chuẩn tắc xạ ảnh
+    tr: projektif olarak normal
   home: G14/04-finiteness-and-vanishing/03-sfin-graded
   prerequisites: [serre-vanishing-theorem, twisting-sheaf]
 - id: devissage
   term:
     en: dévissage of coherent sheaves
     vi: phép tháo gỡ bó mạch lạc
+    tr: "koherent demetlerin dévissage'ı"
   forms:
     en: [dévissage]
     vi: [phép tháo gỡ]
@@ -15520,6 +15542,7 @@
   term:
     en: Euler characteristic of a coherent sheaf
     vi: đặc trưng Euler của bó mạch lạc
+    tr: koherent demetin Euler karakteristiği
   forms:
     en: [Euler characteristics of coherent sheaves]
     vi: [các đặc trưng Euler của bó mạch lạc]
@@ -15529,6 +15552,7 @@
   term:
     en: arithmetic genus
     vi: giống số học
+    tr: aritmetik cins
   forms:
     en: [arithmetic genera]
     vi: [các giống số học]
@@ -15538,6 +15562,7 @@
   term:
     en: Castelnuovo-Mumford regularity
     vi: chỉ số chính quy Castelnuovo-Mumford
+    tr: Castelnuovo-Mumford düzenliliği
   home: G14/04-finiteness-and-vanishing/07-sfin-regularity
   prerequisites: [serre-vanishing-theorem, koszul-complex]
 
@@ -15545,6 +15570,7 @@
   term:
     en: Ext sheaf
     vi: bó Ext
+    tr: Ext demeti
   forms:
     en: [Ext sheaves]
     vi: [các bó Ext]
@@ -15555,6 +15581,7 @@
   term:
     en: local-to-global spectral sequence for Ext
     vi: dãy phổ từ địa phương đến toàn cục cho Ext
+    tr: Ext için yerelden globale spektral dizi
   home: G14/05-serre-duality/02-sdua-ext
   prerequisites: [sheaf-ext, sheaf-cohomology]
 
@@ -15562,6 +15589,7 @@
   term:
     en: dualizing sheaf
     vi: bó đối ngẫu hóa
+    tr: dualleyici demet
   forms:
     en: [dualizing sheaves]
     vi: [các bó đối ngẫu hóa]
@@ -15572,6 +15600,7 @@
   term:
     en: Cohen-Macaulay scheme
     vi: lược đồ Cohen-Macaulay
+    tr: Cohen-Macaulay şeması
   forms:
     en: [Cohen-Macaulay schemes]
     vi: [các lược đồ Cohen-Macaulay]
@@ -15582,6 +15611,7 @@
   term:
     en: Serre duality for projective schemes
     vi: đối ngẫu Serre cho lược đồ xạ ảnh
+    tr: projektif şemalar için Serre dualitesi
   home: G14/05-serre-duality/06-sdua-duality
   prerequisites: [dualizing-sheaf, cohen-macaulay-scheme]
 
@@ -15589,6 +15619,7 @@
   term:
     en: lemma of Enriques, Severi and Zariski
     vi: bổ đề Enriques-Severi-Zariski
+    tr: Enriques-Severi-Zariski lemması
   home: G14/05-serre-duality/06-sdua-duality
   prerequisites: [serre-duality-scheme]
 
@@ -15596,6 +15627,7 @@
   term:
     en: local complete intersection
     vi: giao đầy đủ địa phương
+    tr: yerel tam kesişim
   forms:
     en: [local complete intersections]
     vi: [các giao đầy đủ địa phương]
@@ -15606,6 +15638,7 @@
   term:
     en: trace of differentials
     vi: vết của vi phân
+    tr: diferansiyellerin izi
   home: G14/05-serre-duality/08-sdua-residues
   prerequisites: [field-trace, dualizing-sheaf]
 
@@ -15613,6 +15646,7 @@
   term:
     en: Grothendieck duality
     vi: đối ngẫu Grothendieck
+    tr: Grothendieck dualitesi
   home: G14/05-serre-duality/09-sdua-grothendieck
   prerequisites: [serre-duality-scheme]
 
@@ -15620,6 +15654,7 @@
   term:
     en: degree of an invertible sheaf on a curve
     vi: bậc của bó khả nghịch trên đường cong
+    tr: eğri üzerindeki tersinir demetin derecesi
   forms:
     en: [degree of an invertible sheaf, degrees of invertible sheaves on a curve]
     vi: [bậc của bó khả nghịch]
@@ -15630,6 +15665,7 @@
   term:
     en: degree of a vector bundle
     vi: bậc của phân thớ vectơ
+    tr: vektör demetinin derecesi
   forms:
     en: [degrees of vector bundles]
   home: G14/06-riemann-roch-curves/02-rrcv-degree
@@ -15639,6 +15675,7 @@
   term:
     en: Riemann-Roch theorem for sheaves on a curve
     vi: định lý Riemann-Roch cho bó trên đường cong
+    tr: eğri üzerindeki demetler için Riemann-Roch teoremi
   forms:
     en: [Riemann-Roch theorem for sheaves]
     vi: [định lý Riemann-Roch cho bó]
@@ -15649,6 +15686,7 @@
   term:
     en: nodal curve
     vi: đường cong có điểm nút
+    tr: düğümlü eğri
   forms:
     en: [nodal curves]
   home: G14/06-riemann-roch-curves/05-rrcv-singular
@@ -15658,6 +15696,7 @@
   term:
     en: ramification divisor of a separable map
     vi: ước phân nhánh của ánh xạ tách được
+    tr: ayrılabilir dönüşümün dallanma böleni
   home: G14/06-riemann-roch-curves/06-rrcv-hurwitz
   prerequisites: [degree-of-invertible-sheaf, canonical-sheaf]
 
@@ -15665,6 +15704,7 @@
   term:
     en: wild ramification
     vi: phân nhánh hoang dã
+    tr: vahşi dallanma
   home: G14/06-riemann-roch-curves/06-rrcv-hurwitz
   prerequisites: [different-divisor]
 
@@ -15672,6 +15712,7 @@
   term:
     en: Artin-Schreier curve
     vi: đường cong Artin-Schreier
+    tr: Artin-Schreier eğrisi
   forms:
     en: [Artin-Schreier curves]
   home: G14/06-riemann-roch-curves/06-rrcv-hurwitz
@@ -15681,6 +15722,7 @@
   term:
     en: special divisor
     vi: ước đặc biệt
+    tr: özel bölen
   forms:
     en: [special divisors]
   home: G14/06-riemann-roch-curves/07-rrcv-canonical
@@ -15690,6 +15732,7 @@
   term:
     en: hyperelliptic curve over a field
     vi: đường cong siêu eliptic trên một trường
+    tr: cisim üzerinde hipereliptik eğri
   forms:
     en: [hyperelliptic curves over a field]
   home: G14/06-riemann-roch-curves/07-rrcv-canonical
@@ -15699,6 +15742,7 @@
   term:
     en: Clifford's theorem for curves over a field
     vi: định lý Clifford cho đường cong trên một trường
+    tr: cisim üzerindeki eğriler için Clifford teoremi
   forms:
     en: [Clifford's theorem for curves]
     vi: [định lý Clifford cho đường cong]
@@ -15709,6 +15753,7 @@
   term:
     en: canonical curve in projective space
     vi: đường cong chính tắc trong không gian xạ ảnh
+    tr: projektif uzayda kanonik eğri
   forms:
     en: [canonical curves in projective space]
   home: G14/06-riemann-roch-curves/07-rrcv-canonical
@@ -15718,6 +15763,7 @@
   term:
     en: Petri's theorem
     vi: định lý Petri
+    tr: Petri teoremi
   home: G14/06-riemann-roch-curves/07-rrcv-canonical
   prerequisites: [canonical-curve]
 
@@ -15725,6 +15771,7 @@
   term:
     en: intersection number on a surface
     vi: số giao trên mặt
+    tr: yüzey üzerinde kesişim sayısı
   forms:
     en: [intersection numbers on a surface]
   home: G14/07-riemann-roch-surfaces/02-rrsf-intersection
@@ -15734,6 +15781,7 @@
   term:
     en: self-intersection number on a surface
     vi: số tự giao của một ước trên mặt
+    tr: yüzey üzerinde öz kesişim sayısı
   forms:
     en: [self-intersection numbers on a surface]
   home: G14/07-riemann-roch-surfaces/02-rrsf-intersection
@@ -15743,6 +15791,7 @@
   term:
     en: Riemann-Roch theorem for surfaces
     vi: định lý Riemann-Roch cho mặt
+    tr: yüzeyler için Riemann-Roch teoremi
   home: G14/07-riemann-roch-surfaces/03-rrsf-riemann-roch
   prerequisites: [intersection-number-surface, canonical-sheaf]
 
@@ -15750,6 +15799,7 @@
   term:
     en: irregularity
     vi: độ bất thường
+    tr: düzensizlik
   home: G14/07-riemann-roch-surfaces/03-rrsf-riemann-roch
   prerequisites: [euler-characteristic-of-sheaf]
 
@@ -15757,6 +15807,7 @@
   term:
     en: geometric genus of a surface
     vi: giống hình học của mặt
+    tr: yüzeyin geometrik cinsi
   home: G14/07-riemann-roch-surfaces/03-rrsf-riemann-roch
   prerequisites: [canonical-sheaf, arithmetic-genus]
 
@@ -15764,6 +15815,7 @@
   term:
     en: numerical equivalence
     vi: tương đương số
+    tr: sayısal denklik
   home: G14/07-riemann-roch-surfaces/06-rrsf-index
   prerequisites: [intersection-number-surface]
 
@@ -15771,6 +15823,7 @@
   term:
     en: Néron-Severi group
     vi: nhóm Néron-Severi
+    tr: Néron-Severi grubu
   forms:
     en: [Néron-Severi groups]
   home: G14/07-riemann-roch-surfaces/06-rrsf-index
@@ -15780,6 +15833,7 @@
   term:
     en: Hodge index theorem
     vi: định lý chỉ số Hodge
+    tr: Hodge indeks teoremi
   home: G14/07-riemann-roch-surfaces/06-rrsf-index
   prerequisites: [riemann-roch-theorem-surfaces, numerical-equivalence, ample-sheaf]
 
@@ -15787,6 +15841,7 @@
   term:
     en: Nakai-Moishezon criterion
     vi: tiêu chuẩn Nakai-Moishezon
+    tr: Nakai-Moishezon ölçütü
   home: G14/07-riemann-roch-surfaces/07-rrsf-nakai-moishezon
   prerequisites: [riemann-roch-theorem-surfaces, ample-sheaf]
 
@@ -15794,6 +15849,7 @@
   term:
     en: Castelnuovo-Severi inequality
     vi: bất đẳng thức Castelnuovo-Severi
+    tr: Castelnuovo-Severi eşitsizliği
   home: G14/07-riemann-roch-surfaces/08-rrsf-weil
   prerequisites: [hodge-index-theorem]
 
@@ -15801,6 +15857,7 @@
   term:
     en: Weil bound for curves
     vi: cận Weil cho đường cong
+    tr: eğriler için Weil sınırı
   home: G14/07-riemann-roch-surfaces/08-rrsf-weil
   prerequisites: [castelnuovo-severi-inequality]
 
@@ -15808,6 +15865,7 @@
   term:
     en: geometrically ruled surface
     vi: mặt kẻ hình học
+    tr: geometrik anlamda regle yüzey
   forms:
     en: [geometrically ruled surfaces]
   home: G14/07-riemann-roch-surfaces/09-rrsf-invariants
@@ -15817,6 +15875,7 @@
   term:
     en: Noether's formula
     vi: công thức Noether
+    tr: Noether formülü
   home: G14/07-riemann-roch-surfaces/09-rrsf-invariants
   prerequisites: [riemann-roch-theorem-surfaces, irregularity-of-surface, geometric-genus-surface]
 
@@ -15824,6 +15883,7 @@
   term:
     en: semicontinuity theorem
     vi: định lý nửa liên tục
+    tr: yarı süreklilik teoremi
   home: G14/08-base-change/03-cohb-semicontinuity
   prerequisites: [coherent-sheaf, flat-morphism, euler-characteristic-of-sheaf]
 
@@ -15831,6 +15891,7 @@
   term:
     en: cohomology and base change
     vi: đối đồng điều và phép đổi cơ sở
+    tr: kohomoloji ve taban değişimi
   home: G14/08-base-change/04-cohb-base-change
   prerequisites: [higher-direct-image, flat-morphism, semicontinuity-theorem]
 
@@ -15838,6 +15899,7 @@
   term:
     en: seesaw theorem
     vi: định lý bập bênh
+    tr: tahterevalli teoremi
   home: G14/08-base-change/05-cohb-seesaw
   prerequisites: [picard-group-of-scheme, cohomology-and-base-change]
 
@@ -15845,6 +15907,7 @@
   term:
     en: Kodaira-Spencer class
     vi: lớp Kodaira-Spencer
+    tr: Kodaira-Spencer sınıfı
   forms:
     en: [Kodaira-Spencer classes]
     vi: [các lớp Kodaira-Spencer]
@@ -15855,6 +15918,7 @@
   term:
     en: normal sheaf
     vi: bó pháp
+    tr: normal demet
   forms:
     en: [normal sheaves]
     vi: [các bó pháp]
@@ -15865,6 +15929,7 @@
   term:
     en: theorem on formal functions
     vi: định lý về hàm hình thức
+    tr: formal fonksiyonlar teoremi
   home: G14/08-base-change/07-cohb-formal-functions
   prerequisites: [higher-direct-image, coherent-sheaf]
 
@@ -15872,6 +15937,7 @@
   term:
     en: Zariski's connectedness theorem
     vi: định lý liên thông Zariski
+    tr: Zariski bağlantılılık teoremi
   home: G14/08-base-change/08-cohb-connectedness
   prerequisites: [formal-functions-theorem]
 
@@ -15879,6 +15945,7 @@
   term:
     en: Stein factorization
     vi: phân tích Stein
+    tr: Stein çarpanlara ayırması
   forms:
     en: [Stein factorizations]
     vi: [các phân tích Stein]
@@ -15889,6 +15956,7 @@
   term:
     en: Hilbert polynomial of a coherent sheaf
     vi: đa thức Hilbert của bó mạch lạc
+    tr: koherent demetin Hilbert polinomu
   forms:
     en: [Hilbert polynomials of coherent sheaves]
     vi: [các đa thức Hilbert của bó mạch lạc]
@@ -15899,6 +15967,7 @@
   term:
     en: numerical polynomial
     vi: đa thức nhận giá trị nguyên
+    tr: tam sayı değerli polinom
   forms:
     en: [numerical polynomials]
     vi: [các đa thức nhận giá trị nguyên]
@@ -15909,6 +15978,7 @@
   term:
     en: Snapper polynomial
     vi: đa thức Snapper
+    tr: Snapper polinomu
   forms:
     en: [Snapper polynomials]
     vi: [các đa thức Snapper]
@@ -15919,6 +15989,7 @@
   term:
     en: intersection number of line bundles
     vi: số giao của các phân thớ đường
+    tr: doğru demetlerinin kesişim sayısı
   forms:
     en: [intersection numbers of line bundles]
     vi: [các số giao của các phân thớ đường]
@@ -15929,6 +16000,7 @@
   term:
     en: Gröbner degeneration
     vi: suy biến Gröbner
+    tr: Gröbner yozlaşması
   forms:
     en: [Gröbner degenerations]
     vi: [các suy biến Gröbner]
@@ -15939,6 +16011,7 @@
   term:
     en: Gotzmann number
     vi: số Gotzmann
+    tr: Gotzmann sayısı
   forms:
     en: [Gotzmann numbers]
     vi: [các số Gotzmann]
@@ -15950,6 +16023,7 @@
   term:
     en: algebraic de Rham cohomology
     vi: đối đồng điều de Rham đại số
+    tr: cebirsel de Rham kohomolojisi
   home: G14/10-algebraic-de-rham/02-adrc-definition
   prerequisites: [sheaf-of-differentials, hyperderived-functor, cech-complex-scheme]
 
@@ -15957,6 +16031,7 @@
   term:
     en: Hodge cohomology
     vi: đối đồng điều Hodge
+    tr: Hodge kohomolojisi
   home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
   prerequisites: [sheaf-of-differentials, sheaf-cohomology]
 
@@ -15964,6 +16039,7 @@
   term:
     en: Hodge numbers
     vi: các số Hodge
+    tr: Hodge sayıları
   home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
   prerequisites: [hodge-cohomology]
 
@@ -15971,6 +16047,7 @@
   term:
     en: Hodge diamond
     vi: hình thoi Hodge
+    tr: Hodge elmas diyagramı
   forms:
     en: [Hodge diamonds]
     vi: [các hình thoi Hodge]
@@ -15981,6 +16058,7 @@
   term:
     en: Hodge-to-de Rham spectral sequence
     vi: dãy phổ từ Hodge đến de Rham
+    tr: Hodge-de Rham spektral dizisi
   home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
   prerequisites: [hodge-cohomology, algebraic-de-rham-cohomology, spectral-sequence-double-complex]
 
@@ -15988,6 +16066,7 @@
   term:
     en: first de Rham Chern class
     vi: lớp Chern de Rham thứ nhất
+    tr: birinci de Rham Chern sınıfı
   home: G14/10-algebraic-de-rham/05-adrc-duality
   prerequisites: [algebraic-de-rham-cohomology, invertible-sheaf]
 
@@ -15995,6 +16074,7 @@
   term:
     en: algebraic cycle
     vi: chu trình đại số
+    tr: cebirsel çevrim
   forms:
     en: [algebraic cycles]
     vi: [các chu trình đại số]
@@ -16005,6 +16085,7 @@
   term:
     en: fundamental cycle of a scheme
     vi: chu trình cơ bản của lược đồ
+    tr: şemanın temel çevrimi
   forms:
     en: [fundamental cycles of schemes]
     vi: [các chu trình cơ bản của lược đồ]
@@ -16015,6 +16096,7 @@
   term:
     en: rational equivalence
     vi: tương đương hữu tỉ
+    tr: rasyonel denklik
   forms:
     en: [rationally equivalent]
     vi: [tương đương hữu tỉ]
@@ -16025,6 +16107,7 @@
   term:
     en: Chow group
     vi: nhóm Chow
+    tr: Chow grubu
   forms:
     en: [Chow groups]
     vi: [các nhóm Chow]
@@ -16035,6 +16118,7 @@
   term:
     en: push-forward of cycles
     vi: phép đẩy tới chu trình
+    tr: çevrimlerin ileri itmesi
   forms:
     en: [push-forwards of cycles]
     vi: [các phép đẩy tới chu trình]
@@ -16045,6 +16129,7 @@
   term:
     en: degree of a zero-cycle
     vi: bậc của 0-chu trình
+    tr: sıfır boyutlu çevrimin derecesi
   forms:
     en: [degrees of zero-cycles]
     vi: [bậc của các 0-chu trình]
@@ -16055,6 +16140,7 @@
   term:
     en: flat pull-back of cycles
     vi: phép kéo lùi phẳng của chu trình
+    tr: çevrimlerin düz geri çekmesi
   forms:
     en: [flat pull-backs of cycles]
     vi: [các phép kéo lùi phẳng của chu trình]
@@ -16066,6 +16152,7 @@
   term:
     en: relative Frobenius morphism
     vi: cấu xạ Frobenius tương đối
+    tr: göreli Frobenius morfizması
   home: G14/11-characteristic-p/02-dgen-cartier
   prerequisites: [scheme]
 
@@ -16073,6 +16160,7 @@
   term:
     en: Cartier isomorphism
     vi: đẳng cấu Cartier
+    tr: Cartier izomorfizması
   home: G14/11-characteristic-p/02-dgen-cartier
   prerequisites: [relative-frobenius, algebraic-de-rham-cohomology]
 
@@ -16080,6 +16168,7 @@
   term:
     en: Witt vectors of length two
     vi: vectơ Witt cắt cụt độ dài hai
+    tr: uzunluğu 2 olan Witt vektörleri
   home: G14/11-characteristic-p/03-dgen-deligne-illusie
   prerequisites: [perfect-field]
 
@@ -16087,6 +16176,7 @@
   term:
     en: scheme liftable to $W_2$
     vi: lược đồ nâng được lên $W_2$
+    tr: "$W_2$'ye yükseltilebilir şema"
   home: G14/11-characteristic-p/03-dgen-deligne-illusie
   prerequisites: [witt-vectors-length-two, smooth-morphism-schemes]
 
@@ -16094,6 +16184,7 @@
   term:
     en: Kodaira-Akizuki-Nakano vanishing theorem
     vi: định lý triệt tiêu Kodaira-Akizuki-Nakano
+    tr: Kodaira-Akizuki-Nakano sıfırlanma teoremi
   home: G14/11-characteristic-p/04-dgen-degeneration
   prerequisites: [ample-sheaf, hodge-cohomology, liftable-scheme]
 
@@ -16101,6 +16192,7 @@
   term:
     en: Segre class
     vi: lớp Segre
+    tr: Segre sınıfı
   forms:
     en: [Segre classes]
     vi: [các lớp Segre]
@@ -16111,6 +16203,7 @@
   term:
     en: Chern class in Chow groups
     vi: lớp Chern trong nhóm Chow
+    tr: Chow gruplarında Chern sınıfı
   forms:
     en: [Chern classes in Chow groups]
     vi: [các lớp Chern trong nhóm Chow]
@@ -16121,6 +16214,7 @@
   term:
     en: Whitney sum formula
     vi: công thức tổng Whitney
+    tr: Whitney toplam formülü
   forms:
     en: [Whitney sum formulas]
     vi: [các công thức tổng Whitney]
@@ -16131,6 +16225,7 @@
   term:
     en: normal cone of a closed subscheme
     vi: nón pháp tuyến của lược đồ con đóng
+    tr: kapalı alt şemanın normal konisi
   forms:
     en: [normal cones of closed subschemes]
     vi: [các nón pháp tuyến của lược đồ con đóng]
@@ -16141,6 +16236,7 @@
   term:
     en: regular embedding
     vi: phép nhúng chính quy
+    tr: düzenli gömme
   forms:
     en: [regular embeddings]
     vi: [các phép nhúng chính quy]
@@ -16151,6 +16247,7 @@
   term:
     en: deformation to the normal cone
     vi: biến dạng về nón pháp tuyến
+    tr: normal koniye deformasyon
   forms:
     en: [deformations to the normal cone]
     vi: [các biến dạng về nón pháp tuyến]
@@ -16161,6 +16258,7 @@
   term:
     en: Gysin homomorphism
     vi: đồng cấu Gysin
+    tr: Gysin homomorfizması
   forms:
     en: [Gysin homomorphisms]
     vi: [các đồng cấu Gysin]
@@ -16171,6 +16269,7 @@
   term:
     en: intersection product of cycles
     vi: tích giao của chu trình
+    tr: çevrimlerin kesişim çarpımı
   forms:
     en: [intersection products of cycles]
     vi: [các tích giao của chu trình]
@@ -16181,6 +16280,7 @@
   term:
     en: Grothendieck-Riemann-Roch theorem
     vi: định lý Grothendieck-Riemann-Roch
+    tr: Grothendieck-Riemann-Roch teoremi
   home: G14/13-chern-classes/05-chrn-riemann-roch
   prerequisites: [chern-class-chow, push-forward-of-cycles]
 
