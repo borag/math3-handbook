@@ -18,7 +18,7 @@ Uzaktaki bir $z = \text{sabit}$ doğrusuna bakın. Bu doğru $f$'nin desteğiyle
 $f$'nin $\mathbb{C}^2$ içindeki desteği; $z$ için bir, $w$ için bir gerçek yönle çizilmiştir. Sağdaki düşey doğrular desteğe değmez, dolayısıyla onların üzerinde $u = 0$'dır. Desteğin dışında $u$ holomorftur ve 0 değeri bütün açık renkli bölgeye yayılır. Küçük delikte $u$, 0'dan farklı olabilir.
 :::
 
-Argüman momentler hakkında da bir şey söyler. Her sabit $z$ için $u(z, \cdot)$ fonksiyonu kompakt desteklidir. Demek ki her $z$ ve her $j$ için bütün $\int \zeta^j f_2(z, \zeta) \, d\lambda(\zeta)$ momentleri 0'dır. Bunu doğrudan da görebilirsiniz. $\frac{\partial f_2}{\partial \bar z} = \frac{\partial f_1}{\partial \bar w}$ gereğince moment, $z$'nin bir tam fonksiyonudur ve büyük $\lvert z \rvert$ için 0'dır. $\bar\partial f = 0$ koşulu bütün moment koşullarını içerir.
+Bu akıl yürütme momentler hakkında da bir şey söyler. Her sabit $z$ için $u(z, \cdot)$ fonksiyonu kompakt desteklidir. Demek ki her $z$ ve her $j$ için bütün $\int \zeta^j f_2(z, \zeta) \, d\lambda(\zeta)$ momentleri 0'dır. Bunu doğrudan da görebilirsiniz. $\frac{\partial f_2}{\partial \bar z} = \frac{\partial f_1}{\partial \bar w}$ gereğince moment, $z$'nin bir tam fonksiyonudur ve büyük $\lvert z \rvert$ için 0'dır. $\bar\partial f = 0$ koşulu bütün moment koşullarını içerir.
 
 ## Teorem
 
@@ -38,7 +38,7 @@ Son eşitlik, kompakt destekli ve $C^1$ sınıfından $f_j(z', \cdot)$ fonksiyon
 
 *Destek.* $\operatorname{supp} f \subseteq \overline{B}(0, R)$ olan bir $R$ seçin. $\{ \lvert z \rvert > R \}$ kümesi bağlantılıdır ve $\operatorname{supp} f$'nin tümleyeni içindedir. Demek ki bir $U$ bileşeninin içindedir. Öteki her bileşen $\overline{B}(0, R)$'nin bir alt kümesidir, dolayısıyla $U$ dışında sınırsız bileşen yoktur. $\operatorname{supp} f$ dışında $\bar\partial u = 0$ olduğundan $u$, $U$ bölgesi üzerinde holomorftur. $\lvert z' \rvert > R$ olan noktalar, $n \ge 2$ olduğundan boş olmayan bir açık küme oluşturur ve $U$ içindedir. Orada $f_n(z', \cdot) = 0$'dır, dolayısıyla $u = 0$'dır. @thm:hsev-identity gereğince $U$ üzerinde $u = 0$'dır. $U$'nun tümleyeni kapalıdır ve $\overline{B}(0, R)$ içindedir, dolayısıyla $u$ kompakt desteklidir.
 
-*Yalnız bir çözüm vardır.* Kompakt destekli ve $C^1$ sınıfından iki çözümün farkı $\mathbb{C}^n$ üzerinde holomorftur ve büyük $\lvert z \rvert$ için 0'dır. @thm:hsev-identity gereğince 0'dır.
+*Tam olarak bir çözüm vardır.* Kompakt destekli ve $C^1$ sınıfından iki çözümün farkı $\mathbb{C}^n$ üzerinde holomorftur ve büyük $\lvert z \rvert$ için 0'dır. @thm:hsev-identity gereğince 0'dır.
 :::
 
 $n \ge 2$ koşulu yalnızca bir yerde, $z'$'nün yuvarı terk ettiği yerde, kullanılır. $n = 1$ için $z'$ yoktur ve $m_0 \ne 0$ olan bir fonksiyonun Cauchy dönüşümü sonsuzun yakınında 0 değildir.

@@ -11,7 +11,7 @@ Düzlemde $\frac{xy}{x^2 + y^2}$ gerçek fonksiyonunu alın ve ona orijinde 0 de
 @fig:hsev-real sıçramanın nereden geldiğini gösterir. Fonksiyon, orijinden başlayan her yarı doğru üzerinde sabittir ve farklı yarı doğrularda farklı değerler alabilir. Demek ki iki gerçek değişkenli bir fonksiyon, her değişkene göre pürüzsüz olduğu hâlde sürekli bile olmayabilir.
 
 ::: figure fig:hsev-real {fig=n15-hsev-real width=0.8}
-$\frac{xy}{x^2 + y^2}$ fonksiyonunun seviye çizgileri, orijinde biten yarı doğrulardır. Kenardaki sayılar, fonksiyonun bunların üzerindeki değerleridir. İki eksen üzerinde değer 0'dır. Orijindeki değer de 0'dır, ama $-\frac12$ ile $\frac12$ arasındaki her sayı, uçlar dahil, orijine istediğiniz kadar yakın noktalarda değer olarak alınır.
+$\frac{xy}{x^2 + y^2}$ fonksiyonunun seviye eğrileri, orijinde biten yarı doğrulardır. Kenardaki sayılar, fonksiyonun bunların üzerindeki değerleridir. İki eksen üzerinde değer 0'dır. Orijindeki değer de 0'dır, ama $-\frac12$ ile $\frac12$ arasındaki her sayı, uçlar dahil, orijine istediğiniz kadar yakın noktalarda değer olarak alınır.
 :::
 
 Şimdi iki karmaşık değişkenli bir $f(z, w)$ fonksiyonu alın. Her sabit $w$ için $z$'ye göre, her sabit $z$ için de $w$'ye göre holomorf olsun. Aynı şeyi yapabilir mi? Bu bölüm, $f$ her noktanın yakınında sınırlıysa yapamayacağını ispatlar. Genel durum Kısım 4.3'ü bekler.

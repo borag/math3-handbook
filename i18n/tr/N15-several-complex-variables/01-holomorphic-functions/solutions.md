@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hsev-same
-1. Evet. $p \ne q$ kümenin iki noktası olsun. $p + \tau (q - p)$ karmaşık doğrusu üzerinde birinci koordinat $p_1 + \tau (q_1 - p_1)$'dir. Bu, en çok bir $\tau$ için 0'dır ve bu $\tau$, $\tau = 0$ ya da $\tau = 1$ değildir. Bir noktası çıkarılmış düzlem yol bağlantılıdır, dolayısıyla $\tau = 0$'dan $\tau = 1$'e, bu $\tau$'dan kaçınan bir yol vardır.
+1. Evet. $p \ne q$ kümenin iki noktası olsun. $p + \tau (q - p)$ karmaşık doğrusu üzerinde birinci koordinat $p_1 + \tau (q_1 - p_1)$'dir. Bu, en çok bir $\tau$ için 0'dır ve bu $\tau$ ne 0 ne de 1'dir. Bir noktası çıkarılmış düzlem yol bağlantılıdır, dolayısıyla $\tau = 0$'dan $\tau = 1$'e, bu $\tau$'dan kaçınan bir yol vardır.
 2. Hayır, $f(z, w) = w$ bir örnektir. İkinci cevap evettir: $\partial_1^k f(0)$, $z \mapsto f(z, 0) = 0$'ın 0'daki $k$. türevidir.
 3. $\Delta^2$ üzerinde evet, çünkü bütün $k$'ler için $\lvert f_k \rvert \le 1$'dir. $\mathbb{C}^2$ üzerinde hayır, çünkü $f_k(2, 1) = 2^k$'dir.
 :::
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:hsev-forms
 1. $\partial (z \bar z w) = \bar z w \, dz + z \bar z \, dw$ ve $\bar\partial (z \bar z w) = z w \, d\bar z$'dir.
-2. $(1, 1)$ tipinden $3 \cdot 3 = 9$ tane vardır. Derecesi 2 olan $\binom62 = 15$ taban formu vardır.
+2. $(1, 1)$ tipinde $3 \cdot 3 = 9$ tane vardır. Derecesi 2 olan $\binom62 = 15$ taban formu vardır.
 3. Evet, $u = w \bar z$ bir çözümdür.
 :::
 
@@ -108,7 +108,7 @@ $j > \alpha$ ise $S = 1$ alın ve $R \to \infty$ alın: o zaman $c_{jk} = 0$'dı
 ::: solution exr:hsev-ball-automorphisms
 *Üniter dönüşümler.* $U$ üniter ise $\lvert Uz \rvert = \lvert z \rvert$'dir ve aynısı $U^{-1}$ için de geçerlidir. Demek ki $U$, $B_n$'yi $B_n$ üzerine gönderir ve $U$ ile $U^{-1}$ doğrusaldır, dolayısıyla holomorftur.
 
-*Varlık.* $F$, $B_n$'nin bir otomorfizması olsun. $a = F^{-1}(0)$ ve $G = F \circ \varphi_a$ koyun. O zaman $G$, $G(0) = F(a) = 0$ olan bir otomorfizmadır. @cor:hsev-circular gereğince $G$, bir $U$ doğrusal dönüşümünün kısıtlamasıdır ve $U$ tersinirdir. $z \ne 0$ ve $0 < t < 1 / \lvert z \rvert$ olsun. O zaman $tz \in B_n$'dir, dolayısıyla $t \lvert Uz \rvert < 1$'dir. $t \to 1 / \lvert z \rvert$ alın: bu, $\lvert Uz \rvert \le \lvert z \rvert$ verir. Aynı argüman $G^{-1}$ için $\lvert U^{-1} z \rvert \le \lvert z \rvert$ verir. Demek ki bütün $z$'ler için $\lvert Uz \rvert = \lvert z \rvert$'dir ve @thm:cip-unitary-equivalent gereğince $U$ üniterdir. $\varphi_a \circ \varphi_a = \mathrm{id}$ olduğundan $F = U \circ \varphi_a$'dır.
+*Varlık.* $F$, $B_n$'nin bir otomorfizması olsun. $a = F^{-1}(0)$ ve $G = F \circ \varphi_a$ koyun. O zaman $G$, $G(0) = F(a) = 0$ olan bir otomorfizmadır. @cor:hsev-circular gereğince $G$, bir $U$ doğrusal dönüşümünün kısıtlamasıdır ve $U$ tersinirdir. $z \ne 0$ ve $0 < t < 1 / \lvert z \rvert$ olsun. O zaman $tz \in B_n$'dir, dolayısıyla $t \lvert Uz \rvert < 1$'dir. $t \to 1 / \lvert z \rvert$ alın: bu, $\lvert Uz \rvert \le \lvert z \rvert$ verir. Aynı akıl yürütme $G^{-1}$ için $\lvert U^{-1} z \rvert \le \lvert z \rvert$ verir. Demek ki bütün $z$'ler için $\lvert Uz \rvert = \lvert z \rvert$'dir ve @thm:cip-unitary-equivalent gereğince $U$ üniterdir. $\varphi_a \circ \varphi_a = \mathrm{id}$ olduğundan $F = U \circ \varphi_a$'dır.
 
 *Teklik.* $F = U \circ \varphi_a$ ise $F(a) = U0 = 0$'dır. Demek ki $a = F^{-1}(0)$'dır ve o zaman $B_n$ üzerinde $U = F \circ \varphi_a$'dır.
 :::
@@ -156,7 +156,7 @@ Bu, $\tau$'ya göre doğrusaldır, dolayısıyla holomorftur.
 :::
 
 ::: solution exr:hsev-torus
-*Madde 1, tek değişken.* $g$, $\lvert \zeta \rvert \le R$ diskini içeren bir açık küme üzerinde holomorf olsun ve bu disk üzerinde $\lvert g \rvert \le M$ olsun. $0 < r < R$ ve $\lvert z \rvert < r$ olsun; $q < 1$ de hem $\lvert z \rvert / r$'den hem $r / R$'den küçük olmasın. $z = ru$ yazın ve $\omega$, $\omega^N = 1$ olan $N$ sayıyı dolaşsın. O zaman
+*Madde 1, tek değişken.* $g$, $\lvert \zeta \rvert \le R$ diskini içeren bir açık küme üzerinde holomorf olsun ve bu disk üzerinde $\lvert g \rvert \le M$ olsun. $0 < r < R$ ve $\lvert z \rvert < r$ olsun; $q < 1$ sayısı da en az $\lvert z \rvert / r$ ve en az $r / R$ olsun. $z = ru$ yazın ve $\omega$, $\omega^N = 1$ olan $N$ sayıyı dolaşsın. O zaman
 $$ T_N g(z) = \frac1N \sum_\omega \frac{g(r\omega)}{1 - u / \omega} = \sum_{l=0}^\infty u^l \, \frac1N \sum_\omega \omega^{-l} g(r\omega) . $$
 $g = \zeta^m$ için içteki ortalama, $N$, $m - l$'yi bölüyorsa $r^m$'dir, bütün öteki $l$'ler için 0'dır. $s$, $m$'nin $N$'ye bölümünden kalan olsun. O zaman
 $$ T_N(\zeta^m)(z) = r^m (u^s + u^{s+N} + \cdots) = \frac{r^m u^s}{1 - u^N} . $$
@@ -171,7 +171,7 @@ $j$ numaralı terimde ilk $j - 1$ koordinat kendi çemberleri üzerindedir, son 
 
 Her $T_i$ bir sınırı en çok $\frac{1}{1 - q}$ ile çarpar, çünkü çember üzerinde $\lvert \zeta_i / (\zeta_i - z_i) \rvert \le \frac{1}{1 - q}$'dur. Demek ki $j$ numaralı terim en çok $\frac{3 M q^N}{(1 - q)^j (1 - q^N)}$'dir. $n$ terimi toplayın ve $(1 - q)^j \ge (1 - q)^n$ eşitsizliğini kullanın.
 
-*Madde 2.* $z = 0$'da toplam, $f$'nin ızgara üzerindeki ortalamasıdır. $\zeta^\nu$'nün ortalaması, $N$ hem $\nu_1$'i hem $\nu_2$'yi bölüyorsa 1, bölmüyorsa 0'dır. Demek ki hata, $(j, k) \ne (0, 0)$ olan $c_{(jN, kN)}$ katsayılarının toplamıdır; burada $c_{(j,k)} = \binom{j+k}{j} / 3^{j+k+1}$'dir. Kısım 1.3'ün `Value` fonksiyonu şunları verir:
+*Madde 2.* $z = 0$'da toplam, $f$'nin ızgara üzerindeki ortalamasıdır. $\zeta^\nu$'nün ortalaması, $N$ hem $\nu_1$'i hem $\nu_2$'yi bölüyorsa 1, aksi hâlde 0'dır. Demek ki hata, $(j, k) \ne (0, 0)$ olan $c_{(jN, kN)}$ katsayılarının toplamıdır; burada $c_{(j,k)} = \binom{j+k}{j} / 3^{j+k+1}$'dir. Kısım 1.3'ün `Value` fonksiyonu şunları verir:
 
 | $N$ | hata | $c_{(N,N)}$ | $c_{(N,0)} + c_{(0,N)}$ |
 | --- | --- | --- | --- |

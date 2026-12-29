@@ -14,7 +14,7 @@ $\Omega \ne \mathbb{C}$ düzlemde bir bölge ve $a$, sınırının bir noktası 
 
 *Bir oran.* $g(0, 0) = 0$ ise $\frac1g$ orijinde kötüdür. Ama $g$'nin yakında başka sıfırları vardır. Örneğin $g = z^2 + w^3$ için küçük her $w$, $z = \pm \sqrt{-w^3}$ gibi iki sıfır verir. @exr:hsev-hurwitz bunun her zaman olduğunu gösterir: $n \ge 2$ için holomorf bir fonksiyonun sıfırı hiçbir zaman yalıtılmış değildir.
 
-*Bir esaslı tekillik.* $e^{1/z}$ fonksiyonu bir kutuptan daha kötüdür, ama aynı $z = 0$ doğrusu üzerinde kötüdür.
+*Bir esaslı tekil nokta.* $e^{1/z}$ fonksiyonu bir kutuptan daha kötüdür, ama aynı $z = 0$ doğrusu üzerinde kötüdür.
 
 *Bir seri.* $\sum_{k \ge 1} 2^{-k} \frac{1}{z - k w}$ toplamının sonsuz çoklukta kutup doğrusu vardır ve bunların hepsi orijinden geçer.
 
@@ -35,5 +35,5 @@ Düzlemdeki $\frac1z$ için buna benzer bir şey olanaksızdır. Yalnızca bir d
 ::: check chk:hart-opening
 1. $\frac{1}{z^2 - w^2}$ fonksiyonu $B_2$ yuvarının neresinde tanımlı değildir?
 2. $z \ne 0$ için $f(z, w) = \frac{\sin z}{z}$ olsun. @eq:hart-slices içindeki $a_k(z)$ katsayısı hangi $k$'ler için 0 değildir? $z \to 0$ için limiti nedir?
-3. @eq:hart-slices ile yapılan argüman, $z = 0$ doğrusu çıkarılmış $B_2$ üzerindeki bir fonksiyon için neden işlemez?
+3. @eq:hart-slices ile yapılan akıl yürütme, $z = 0$ doğrusu çıkarılmış $B_2$ üzerindeki bir fonksiyon için neden işlemez?
 :::

@@ -14,7 +14,7 @@ Aynısını $z$ ve $w$ olmak üzere iki değişkenle deneyin. $\mathbb{C}^2$ üz
 Solda: düzlemde bir kutup bir deliğe sığar. Sağda: $\mathbb{C}^2$'nin gerçek kısmı ve $\frac1z$, $\frac{1}{z - w^2}$ ve $\frac{1}{z - w}$'nin kutupları. Bu eğrilerin her biri delikten geçer ve onu terk eder.
 :::
 
-Belki doğru formülü henüz bulmadık. Ya da belki öyle bir formül yoktur. Bu bölüm, olmadığını ispatlar. İki ya da daha çok değişkenli bir fonksiyon bir deliğin çevresinde holomorfsa deliğin içinde de holomorftur: çevredeki değerler tek türlü bir genişleme belirler. Hurwitz bunu 1897'de $\mathbb{C}^2 \setminus \{0\}$ için gösterdi, Hartogs ise 1906'da genelleştirdi.
+Belki doğru formülü henüz bulmadık. Ya da belki öyle bir formül yoktur. Bu bölüm, olmadığını ispatlar. İki ya da daha çok değişkenli bir fonksiyon bir deliğin çevresinde holomorfsa deliğin içinde de holomorftur: çevredeki değerler genişlemeyi tek türlü belirler. Hurwitz bunu 1897'de $\mathbb{C}^2 \setminus \{0\}$ için gösterdi, Hartogs ise 1906'da genelleştirdi.
 
 İlk ispat, deliğin çevresinden dolaşan çemberler üzerinde Cauchy formülünü kullanır. İkincisi $\bar\partial u = f$ denklemini kullanır. Düzlemde kompakt destekli bir çözüm enderdir. İki ya da daha çok değişkende, $f$ kompakt destekli olduğunda ve $\bar\partial f = 0$ koşulunu sağladığında böyle bir çözüm vardır. Bu fark deliği kapatır.
 
@@ -30,7 +30,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - $n \ge 2$ için $\bar\partial u = f$'yi kompakt destekle çözmek ve kompakt delikler üzerine teoremi bununla ispatlamak;
 - bir kümenin kaldırılıp kaldırılamayacağına karar vermek: bir nokta, kompakt bir küme, bir fonksiyonun sıfırları, iki denklem;
 - bir polidisk üzerindeki formlar için $\bar\partial u = f$'yi çözmek;
-- $\mathbb{C}^2 \setminus \{0\}$ üzerinde kapalı olan ama tam olmayan bir form vermek.
+- $\mathbb{C}^2 \setminus \{0\}$ üzerinde kapalı olan ama tam (exact) olmayan bir form vermek.
 
 ## Ön koşullar
 

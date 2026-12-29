@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Holomorf bir fonksiyonun sıfır kümesi, sınıra ulaşan bir deliktir. $\frac1z$ fonksiyonu, böyle bir kümenin her zaman kaldırılamayacağını gösterir. Ama sınırlı bir fonksiyon, tek değişkendeki gibi, onun üzerine genişler.
+Holomorf bir fonksiyonun sıfır kümesi, sınıra ulaşan bir deliktir. $\frac1z$ fonksiyonu, böyle bir kümenin her zaman kaldırılabilir olmadığını gösterir. Ama sınırlı bir fonksiyon, tek değişkendeki gibi, onun üzerine genişler.
 
 ## Sıfır kümeleri
 
@@ -41,7 +41,7 @@ $n \ge 1$ olsun, $\Omega \subseteq \mathbb{C}^n$ bir bölge ve $g \in \mathcal{O
 $A$ ve $B$ ayrık açık kümeler olmak üzere $\Omega \setminus Z = A \cup B$ olsun. $A$ üzerinde $f = 1$, $B$ üzerinde $f = 0$ olsun. Bu fonksiyon $\Omega \setminus Z$ üzerinde holomorf ve sınırlıdır, dolayısıyla @thm:hart-riemann gereğince bir $F \in \mathcal{O}(\Omega)$ genişlemesi vardır. $F(F - 1)$ fonksiyonu yoğun $\Omega \setminus Z$ kümesi üzerinde, dolayısıyla $\Omega$ üzerinde 0'dır. Demek ki sürekli $F$ fonksiyonu, bağlantılı $\Omega$ kümesi üzerinde yalnızca 0 ve 1 değerlerini alır. Sabittir ve $A$ ya da $B$ boştur.
 :::
 
-Gerçek bir doğru düzlemi iki parçaya keser. Holomorf bir fonksiyonun sıfır kümesinin gerçek boyutu uzayınkinden iki eksiktir ve çevresinden dolaşan bir yol vardır.
+Gerçek bir doğru düzlemi iki parçaya böler. Holomorf bir fonksiyonun sıfır kümesinin gerçek boyutu uzayınkinden iki eksiktir ve çevresinden dolaşan bir yol vardır.
 
 ::: example ex:hart-bounds (Ne kadar büyümeye izin var)
 $f$, $z = 0$ doğrusu çıkarılmış $\Delta^2$ üzerinde holomorf olsun. $f$ sınırlıysa genişler. $\lvert z f \rvert$ sınırlıysa $zf$ bir $h$ fonksiyonuna genişler ve $h \in \mathcal{O}(\Delta^2)$ ile $f = \frac hz$'dir. Demek ki $f$ ancak ve ancak bütün $w$'ler için $h(0, w) = 0$ ise genişler. $\lvert f \rvert \le \lvert z \rvert^{-1/2}$ ise bu olur, bkz. @exr:hart-root-bound. $\lvert f \rvert \le \lvert z \rvert^{-1}$ sınırı yetmez: $\frac1z$ onu sağlar.

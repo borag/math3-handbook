@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-- $n \ge 2$ için bir Hartogs şekli üzerindeki bir fonksiyon, tek değişkende çemberler üzerindeki Cauchy integraliyle bütün polidiske genişler (@thm:hart-figure). Demek ki yalıtılmış tekillik, yalıtılmış sıfır ve kabuklarda delik yoktur (@cor:hart-isolated).
+- $n \ge 2$ için bir Hartogs şekli üzerindeki bir fonksiyon, tek değişkende çemberler üzerindeki Cauchy integraliyle bütün polidiske genişler (@thm:hart-figure). Demek ki yalıtılmış tekil nokta, yalıtılmış sıfır ve kabuklarda delik yoktur (@cor:hart-isolated).
 - Bir Reinhardt bölgesi üzerindeki holomorf bir fonksiyonun, kompakt alt kümeler üzerinde normal yakınsayan bir Laurent serisi vardır (@thm:hart-laurent).
 - Bir kuvvet serisinin yakınsaklık bölgesi tamdır ve logaritmik dışbükeydir (@prop:hart-log-convex). Bir Reinhardt bölgesi bütün $z_j = 0$ düzlemleriyle kesişiyorsa fonksiyonları bu türden en küçük bölgeye genişler (@thm:hart-reinhardt).
 - Cauchy dönüşümü düzlemde $\frac{\partial u}{\partial \bar z} = f$'yi çözer (@prop:hart-transform). Çözüm, ancak ve ancak $f$'nin bütün momentleri 0 ise kompakt desteklidir (@cor:hart-moments).

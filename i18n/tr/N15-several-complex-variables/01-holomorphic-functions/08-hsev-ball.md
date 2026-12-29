@@ -88,7 +88,7 @@ $$ 1 = \tfrac12 \bigl( \lvert u + v \rvert^2 + \lvert u - v \rvert^2 \bigr) = \l
 Demek ki $L e_2 = 0$'dır ve $L$ tersinir değildir. Bu bir çelişkidir.
 :::
 
-İspat, bölgeleri neyin ayırdığını gösterir. Bidiskin sınırı $\{ (e^{i\alpha}, \tau) : \lvert \tau \rvert < 1 \}$ düz disklerini içerir. Yuvar kesin dışbükeydir, dolayısıyla sınırı hiçbir doğru parçası ve bir karmaşık doğrunun hiçbir diskini içermez. Bkz. @fig:hsev-boundary.
+İspat, bölgeleri neyin ayırdığını gösterir. Bidiskin sınırı $\{ (e^{i\alpha}, \tau) : \lvert \tau \rvert < 1 \}$ düz disklerini içerir. Yuvar kesin dışbükeydir, dolayısıyla sınırı ne bir doğru parçası ne de bir karmaşık doğrunun bir diskini içerir. Bkz. @fig:hsev-boundary.
 
 ::: figure fig:hsev-boundary {fig=n15-hsev-boundary width=0.95 panels=2}
 Solda: $\lvert z \rvert$ ve $\lvert w \rvert$ düzleminde bidiskin sınırı. Sağdaki kalın kenar, $z = e^{i\alpha}$, $\lvert w \rvert < 1$ düz disklerini temsil eder. Sağda: yuvarın sınırının düz parçası yoktur.

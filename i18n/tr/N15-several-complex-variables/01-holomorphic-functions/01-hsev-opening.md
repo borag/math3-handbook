@@ -24,9 +24,9 @@ Bunu @prop:hsev-osgood içinde ispatlarız. Sınır yalnızca $M$'ye bağlıdır
 
 İki birim diskin çarpımı üzerinde $\lvert f \rvert \le M$ olan bir $f(z, w)$ fonksiyonu alın ve $f$ her değişkene göre holomorf olsun. $(0, 0)$'dan $(z, w)$'ye iki adımda, önce $(z, 0)$'a, sonra $(z, w)$'ye gidin. Her adım bir değişkeni değiştirir ve @eq:hsev-slope onun için geçerlidir. Dolayısıyla
 $$ \lvert f(z, w) - f(0, 0) \rvert \le 2M \, (\lvert z \rvert + \lvert w \rvert) , $$ {#eq:hsev-two-steps}
-olur ve $f$ orijinde süreklidir. İki gerçek değişkenli sınırlı $g$ fonksiyonu bu argümanı bozar, çünkü eğimleri için ortak bir sınır yoktur. Sabit $y$ için $x = 0$'daki eğimi $\frac1y$'dir.
+olur ve $f$ orijinde süreklidir. İki gerçek değişkenli sınırlı $g$ fonksiyonu bu akıl yürütmeyi bozar, çünkü eğimleri için ortak bir sınır yoktur. Sabit $y$ için $x = 0$'daki eğimi $\frac1y$'dir.
 
-$f$'nin sınırlı olduğu bilinmiyorsa argüman ilk satırda durur. O zaman önce $f$'nin en az bir noktanın yakınında sınırlı olduğunu göstermek gerekir. Kısım 4.3 bunu yapar ve koşulu kaldırır. Bu bölümdeki hiçbir ispat o sonucu kullanmaz.
+$f$'nin sınırlı olduğu bilinmiyorsa akıl yürütme ilk satırda durur. O zaman önce $f$'nin en az bir noktanın yakınında sınırlı olduğunu göstermek gerekir. Kısım 4.3 bunu yapar ve koşulu kaldırır. Bu bölümdeki hiçbir ispat o sonucu kullanmaz.
 
 ::: check chk:hsev-opening
 1. $g(x, y) = \frac{x^2 y}{x^4 + y^2}$ fonksiyonuna orijinde 0 değerini verin. Her $y = tx$ doğrusu boyunca orijindeki limiti nedir? $y = x^2$ parabolü üzerindeki değeri nedir?

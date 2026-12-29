@@ -20,7 +20,7 @@ $f$ formu $\Omega = \mathbb{C}^2 \setminus \{0\}$ üzerinde pürüzsüzdür ve $
 $$ \bar\partial \Bigl( \frac{\bar w}{N} \Bigr) = \frac{N \, d\bar w - \bar w (z \, d\bar z + w \, d\bar w)}{N^2} = \frac{\lvert z \rvert^2 \, d\bar w - z \bar w \, d\bar z}{N^2} = z f , $$ {#eq:hart-first}
 $$ \bar\partial \Bigl( \frac{- \bar z}{N} \Bigr) = \frac{- N \, d\bar z + \bar z (z \, d\bar z + w \, d\bar w)}{N^2} = \frac{- \lvert w \rvert^2 \, d\bar z + w \bar z \, d\bar w}{N^2} = w f . $$ {#eq:hart-second}
 
-*Form kapalıdır.* @prop:hsev-dbar gereğince $z \, \bar\partial f = \bar\partial (z f) = \bar\partial\bar\partial (\bar w / N) = 0$'dır ve aynı biçimde $w \, \bar\partial f = 0$'dır. $\Omega$'nın her noktasında $z$ ve $w$'den biri 0 değildir, dolayısıyla $\bar\partial f = 0$'dır.
+*Form kapalıdır.* @prop:hsev-dbar gereğince $z \, \bar\partial f = \bar\partial (z f) = \bar\partial\bar\partial (\bar w / N) = 0$'dır ve aynı biçimde $w \, \bar\partial f = 0$'dır. $\Omega$'nın her noktasında $z$ ve $w$'den en az biri 0'dan farklıdır, dolayısıyla $\bar\partial f = 0$'dır.
 
 *Tam değildir.* $u \in C^1$ olduğunu ve $B(0, \varepsilon) \setminus \{0\}$ üzerinde $\bar\partial u = f$ olduğunu varsayın. $h = z u - \bar w / N$ koyun. @eq:hart-first gereğince $\bar\partial h = z f - z f = 0$'dır, dolayısıyla $h$, $B(0, \varepsilon) \setminus \{0\}$ üzerinde holomorftur. @cor:hart-isolated gereğince yuvara genişler, dolayısıyla 0 yakınında sınırlıdır. Ama $z = 0$ doğrusu üzerinde
 $$ h(0, w) = - \frac{\bar w}{\lvert w \rvert^2} = - \frac1w , $$

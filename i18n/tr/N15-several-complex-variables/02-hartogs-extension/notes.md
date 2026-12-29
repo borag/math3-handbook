@@ -18,11 +18,11 @@ Ehrenpreis, $\bar\partial$-denklemiyle yapılan kısa ispatı 1961'de buldu [@eh
 
 Bir Hartogs şekli üzerindeki her holomorf fonksiyon daha büyük bir kümeye genişler. Bölüm 3, en az bir fonksiyonun genişlemesinin olmadığı bölgeleri inceler. Bölüm 4 bunlara sınırın yakınında bakar ve Hartogs şekilleri orada geri gelir.
 
-Kısım 2.9, $\bar\partial$-denkleminin her zaman çözülemediği bir bölge gösterir. Bölüm 5 ve 6 bu denklemi, önce kestirimlerle, bütün holomorfluk bölgeleri üzerinde çözer. Bölüm 10, her noktanın yakınındaki çözümleri, başarısızlığı ölçen gruplarda bir araya getirir ve @ex:hart-one-over-zw bunun ilk örneğidir.
+Kısım 2.9, $\bar\partial$-denkleminin her zaman çözülebilir olmadığı bir bölge gösterir. Bölüm 5 ve 6 bu denklemi, önce kestirimlerle, bütün holomorfluk bölgeleri üzerinde çözer. Bölüm 10, her noktanın yakınındaki çözümleri, başarısızlığı ölçen gruplarda bir araya getirir ve @ex:hart-one-over-zw bunun ilk örneğidir.
 
 ## Bağlantı: bir karmaşık boyut
 
-Kısım 2.8'in lemması $\bar\partial u = f$'yi diskler üzerinde, $f$ üzerinde koşul olmadan çözer. Kompakt bir yüzey üzerinde koşullar olabilir: G6'nın 4.5 numaralı kısmı bunları @cor:hodg-dbar içinde bulur ve sayıları cinstir. Demek ki denklem her noktanın yakınında çözülebilir, ama her zaman bütün yüzey üzerinde çözülemez.
+Kısım 2.8'in lemması $\bar\partial u = f$'yi diskler üzerinde, $f$ üzerinde koşul olmadan çözer. Kompakt bir yüzey üzerinde koşullar olabilir: G6'nın 4.5 numaralı kısmı bunları @cor:hodg-dbar içinde bulur ve sayıları yüzeyin cinsine eşittir. Demek ki denklem her noktanın yakınında çözülebilir, ama bütün yüzey üzerinde her zaman çözülebilir değildir.
 
 ## Başka kitaplar
 

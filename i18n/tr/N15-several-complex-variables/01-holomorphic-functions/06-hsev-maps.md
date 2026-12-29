@@ -50,7 +50,7 @@ $$ F(z, w) = 0 \quad \text{ancak ve ancak şu koşulla:} \quad w = g(z) . $$ {#e
 
 *Madde 2.* $\Omega$ üzerinde $\Phi(z, w) = (z, F(z, w))$ olsun. $\Phi'(a, b)$ matrisinin blokları üstte $I$ ve $0$, altta $\partial F / \partial z$ ve $\partial F / \partial w$'dir, dolayısıyla determinantı $\det (\partial F / \partial w)(a, b) \ne 0$'dır. Madde 1 gereğince $\Phi$, $(a, b)$'yi içeren bir $U$ açık kümesi üzerinde birebirdir ve açık $\Phi(U)$ kümesi üzerinde holomorf bir tersi vardır. $(a, b) \in W_1 \times W \subseteq U$ olan $W_1$ ve $W$ açık kümelerini seçin. O zaman $\Phi(W_1 \times W)$ açıktır ve şu küme de açıktır:
 $$ W_0 = \{ z \in W_1 : (z, 0) \in \Phi(W_1 \times W) \} . $$
-$\Phi(a, b) = (a, 0)$ olduğundan bu küme $a$'yı içerir. $z \in W_0$ olsun. O zaman bir $(z_1, w) \in W_1 \times W$ için $(z, 0) = \Phi(z_1, w)$'dir, dolayısıyla $z_1 = z$ ve $F(z, w) = 0$'dır. $\Phi$ birebir olduğundan böyle yalnız bir $w \in W$ vardır. Ona $g(z)$ deyin. $g(z)$, $\Phi^{-1}(z, 0)$'ın son $k$ bileşeniyle verilir, dolayısıyla $g$ holomorftur.
+$\Phi(a, b) = (a, 0)$ olduğundan bu küme $a$'yı içerir. $z \in W_0$ olsun. O zaman bir $(z_1, w) \in W_1 \times W$ için $(z, 0) = \Phi(z_1, w)$'dir, dolayısıyla $z_1 = z$ ve $F(z, w) = 0$'dır. $\Phi$ birebir olduğundan böyle tam olarak bir $w \in W$ vardır. Ona $g(z)$ deyin. $g(z)$, $\Phi^{-1}(z, 0)$'ın son $k$ bileşeniyle verilir, dolayısıyla $g$ holomorftur.
 :::
 
 ::: definition def:hsev-biholomorphic (Biholomorf dönüşümler) {lean="none: not in Mathlib"}

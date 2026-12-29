@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$\bar\partial_j f = 0$ denklemleri birbirine aittir. Diferansiyel formlar onları bir denklemde toplar. Karmaşık katsayılı formlara izin veririz: $\omega_1, \omega_2$, N2'deki gibi gerçek formlar olmak üzere $\omega = \omega_1 + i \omega_2$. Kama çarpımları, $d$ ve geri çekmeler $\mathbb{C}$ üzerinde doğrusallıkla genişler ve @prop:df-wedge-rules, @prop:df-d-product, @thm:d-squared-zero ve @thm:pullback-commutes-d kuralları doğru kalır.
+$\bar\partial_j f = 0$ denklemleri bir bütün oluşturur. Diferansiyel formlar onları bir denklemde toplar. Karmaşık katsayılı formlara izin veririz: $\omega_1, \omega_2$, N2'deki gibi gerçek formlar olmak üzere $\omega = \omega_1 + i \omega_2$. Kama çarpımları, $d$ ve geri çekmeler $\mathbb{C}$ üzerinde doğrusallıkla genişler ve @prop:df-wedge-rules, @prop:df-d-product, @thm:d-squared-zero ve @thm:pullback-commutes-d kuralları doğru kalır.
 
 ## Tipler
 
@@ -14,7 +14,7 @@ $dz_j = dx_j + i \, dy_j$ ve $d\bar z_j = dx_j - i \, dy_j$ koyun. $\{1, \ldots,
 $$ \omega = \sum_{p + q = k} \; \sum_{\lvert J \rvert = p, \lvert K \rvert = q} f_{JK} \, dz_J \wedge d\bar z_K . $$ {#eq:hsev-form}
 
 ::: definition def:hsev-type ((p, q) tipinde formlar ve iki operatör) {lean="none: not in Mathlib"}
-$\Omega$ üzerinde bir **$(p, q)$ tipinde form** (form of type $(p, q)$), yalnızca bu bir $(p, q)$ çiftine ait terimleri olan bir @eq:hsev-form formudur. $C^1$ sınıfından bir form için şunları koyun:
+$\Omega$ üzerinde bir **$(p, q)$ tipinde form** (form of type $(p, q)$), yalnızca bu $(p, q)$ çiftine ait terimleri olan bir @eq:hsev-form formudur. $C^1$ sınıfından bir form için şunları koyun:
 $$ \partial \omega = \sum_{J, K} \sum_{j=1}^n \partial_j f_{JK} \, dz_j \wedge dz_J \wedge d\bar z_K , \qquad \bar\partial \omega = \sum_{J, K} \sum_{j=1}^n \bar\partial_j f_{JK} \, d\bar z_j \wedge dz_J \wedge d\bar z_K . $$ {#eq:hsev-two-operators}
 :::
 
@@ -69,6 +69,6 @@ $u$ bir çözümse, @prop:hsev-dbar önermesinin 4 numaralı maddesi gereğince,
 
 ::: check chk:hsev-forms
 1. $\lvert z \rvert^2 = z \bar z$ olmak üzere, $\mathbb{C}^2$ üzerinde $\lvert z \rvert^2 w$'nin $\partial$'si ve $\bar\partial$'si nedir?
-2. $\mathbb{C}^3$ üzerinde $(1, 1)$ tipinden kaç taban formu, kaç tane de taban 2-formu vardır?
+2. $\mathbb{C}^3$ üzerinde $(1, 1)$ tipinde kaç taban formu, kaç tane de taban 2-formu vardır?
 3. $\mathbb{C}^2$ üzerinde $f = w \, d\bar z$ için $\bar\partial u = f$'nin bir çözümü var mıdır? Bir çözüm verin ya da çözüm olmadığını gösterin.
 :::

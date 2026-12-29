@@ -79,9 +79,9 @@ Fikir, önce, her biri $a$'dan geçen bir karmaşık doğru içinde olan $a$ mer
 $$ I = \frac{1}{2\pi} \int_0^{2\pi} \int_E f(e^{i\theta} \zeta) \, d\lambda(\zeta) \, d\theta = \int_E \biggl( \frac{1}{2\pi} \int_0^{2\pi} f(e^{i\theta} \zeta) \, d\theta \biggr) d\lambda(\zeta) . $$
 $\zeta \in E$'yi sabitleyin. $\tau \mapsto f(\tau \zeta)$ fonksiyonu, $\lvert \tau \rvert \le 1$ kapalı diskini içeren bir açık küme üzerinde holomorftur. @prop:cif-mean-value gereğince içteki ortalama $f(0)$'dır. Demek ki $I = \lambda(E) f(0)$'dır.
 
-*Madde 2.* $E$ kümesinin ölçüsü sonludur, dolayısıyla $f \in L^2(E)$ integrallenebilirdir. Madde 1 ve 2 ile 2 üsleri için Hölder eşitsizliği, @thm:lsp-holder, gereğince
+*Madde 2.* $E$ kümesinin ölçüsü sonludur, dolayısıyla $f \in L^2(E)$ integrallenebilirdir. Madde 1 ve iki üssü de 2 olan Hölder eşitsizliği, @thm:lsp-holder, gereğince
 $$ \lambda(E) \lvert f(a) \rvert \le \int_E \lvert f \rvert \cdot 1 \, d\lambda \le \lambda(E)^{1/2} \Bigl( \int_E \lvert f \rvert^2 \, d\lambda \Bigr)^{1/2} . $$
-Kare alın ve $\lambda(E)$'ye bölün. *Madde 3*, hacmi $(\pi\delta^2)^n$ olan $z$ merkezli polidisk için madde 2'dir.
+İki yanın karesini alın ve $\lambda(E)$'ye bölün. *Madde 3*, hacmi $(\pi\delta^2)^n$ olan $z$ merkezli polidisk için madde 2'dir.
 :::
 
 Burada $f$, $E$'nin kapanışına genişlemek zorunda değildir. $\Delta^2$ üzerinde $f = 1 + zw$ için @eq:hsev-l2-mean eşitsizliğinin iki yanı $\pi^2$ ve $\pi^2 + \frac{\pi^2}{4}$'tür: serinin öteki terimleri integrale katkıda bulunur, ama merkezdeki değere bulunmaz.

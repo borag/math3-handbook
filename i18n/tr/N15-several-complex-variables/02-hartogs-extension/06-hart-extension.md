@@ -15,7 +15,7 @@ $n \ge 2$ olsun, $\Omega \subseteq \mathbb{C}^n$ açık olsun ve $K \subset \Ome
 Bu teoreme **Hartogs genişletme teoremi** (Hartogs' extension theorem) denir. İspattan önce @fig:hart-cutoff içindeki fikre bakın. $f$'yi, $K$ yakınında 0 ve $K$'den uzakta 1 olan pürüzsüz bir fonksiyonla çarpın. Çarpım bütün $\Omega$ üzerinde tanımlı ve pürüzsüzdür ve $K$'den uzakta $f$'ye eşittir. Holomorf değildir, ama $\bar\partial$ hatası kompakt desteklidir. @thm:hart-compact hatayı kaldırır ve dış sınırın yakınında hiçbir şeyi değiştirmez.
 
 ::: figure fig:hart-cutoff {fig=n15-hart-cutoff width=0.7}
-İspattaki kümeler. $K$ koyu renkli kümedir ve onun çevresindeki boyalı küme $\chi$'nin desteğidir. $f \bar\partial \chi$ formu, $0 < \chi < 1$'in olabildiği, iki eğri arasındaki halkada yaşar. $\Omega$'nın desteğin dışındaki açık renkli kısmında $\chi = 0$ ve $u = 0$'dır, dolayısıyla $F = f$'dir.
+İspattaki kümeler. $K$ koyu renkli kümedir ve onun çevresindeki boyalı küme $\chi$'nin desteğidir. $f \bar\partial \chi$ formu, $0 < \chi < 1$'in olabildiği, iki eğri arasındaki halkanın dışında 0'dır. $\Omega$'nın desteğin dışındaki açık renkli kısmında $\chi = 0$ ve $u = 0$'dır, dolayısıyla $F = f$'dir.
 :::
 
 ::: proof
@@ -29,9 +29,9 @@ $K$ boşsa $F = f$ alın. $K$ boş olmasın.
 $$ F = F_0 + u = (1 - \chi) f + u \qquad \text{şu küme üzerinde: } \Omega . $$ {#eq:hart-correction}
 O zaman $\bar\partial F = -g + g = 0$'dır, dolayısıyla @prop:hsev-dbar gereğince $F \in \mathcal{O}(\Omega)$'dır.
 
-*$f$'yi genişletir.* $S = \operatorname{supp} \chi$ olsun ve $V$, $\mathbb{C}^n \setminus S$'nin sınırsız bileşeni olsun. @thm:hart-compact ispatındaki gibi, böyle yalnız bir bileşen vardır. $u$ fonksiyonu $V$ üzerinde holomorftur ve büyük $\lvert z \rvert$ için 0'dır, dolayısıyla $V$ üzerinde $u = 0$'dır. $S$ boş olmadığından $V \ne \mathbb{C}^n$'dir ve $V$'nin bir $p$ sınır noktası vardır. $\mathbb{C}^n \setminus S$ açık kümesinin bir bileşeninin bir sınır noktası $\mathbb{C}^n \setminus S$ içinde değildir. Demek ki $p \in S \subset \Omega$'dır ve $\Omega$, $p$'nin bir komşuluğudur. Dolayısıyla $V \cap \Omega$ boş değildir. Açıktır ve $K \subseteq S$ ile kesişmez. $V \cap \Omega$ üzerinde $\chi = 0$ ve $u = 0$'dır, dolayısıyla $F = f$'dir. $\Omega \setminus K$ bağlantılı olduğundan, @thm:hsev-identity gereğince $\Omega \setminus K$ üzerinde $F = f$'dir.
+*$f$'yi genişletir.* $S = \operatorname{supp} \chi$ olsun ve $V$, $\mathbb{C}^n \setminus S$'nin sınırsız bileşeni olsun. @thm:hart-compact ispatındaki gibi, böyle tam olarak bir bileşen vardır. $u$ fonksiyonu $V$ üzerinde holomorftur ve büyük $\lvert z \rvert$ için 0'dır, dolayısıyla $V$ üzerinde $u = 0$'dır. $S$ boş olmadığından $V \ne \mathbb{C}^n$'dir ve $V$'nin bir $p$ sınır noktası vardır. $\mathbb{C}^n \setminus S$ açık kümesinin bir bileşeninin bir sınır noktası $\mathbb{C}^n \setminus S$ içinde değildir. Demek ki $p \in S \subset \Omega$'dır ve $\Omega$, $p$'nin bir komşuluğudur. Dolayısıyla $V \cap \Omega$ boş değildir. Açıktır ve $K \subseteq S$ ile kesişmez. $V \cap \Omega$ üzerinde $\chi = 0$ ve $u = 0$'dır, dolayısıyla $F = f$'dir. $\Omega \setminus K$ bağlantılı olduğundan, @thm:hsev-identity gereğince $\Omega \setminus K$ üzerinde $F = f$'dir.
 
-*Yalnız bir genişleme vardır.* Önce, $\Omega$ bağlantılıdır. Bağlantılı $\Omega \setminus K$ kümesi $\Omega$'nın bir bileşeni içindedir. Başka bir bileşen $K$'nin bir alt kümesi olurdu. $\Omega$ içinde kapalı olurdu, dolayısıyla $\mathbb{C}^n$'nin kompakt ve açık bir alt kümesi olurdu; böyle bir küme boştur. İki genişleme $\Omega \setminus K$ açık kümesi üzerinde eşittir, dolayısıyla $\Omega$ üzerinde eşittir.
+*Tam olarak bir genişleme vardır.* Önce, $\Omega$ bağlantılıdır. Bağlantılı $\Omega \setminus K$ kümesi $\Omega$'nın bir bileşeni içindedir. Başka bir bileşen $K$'nin bir alt kümesi olurdu. $\Omega$ içinde kapalı olurdu, dolayısıyla $\mathbb{C}^n$'nin kompakt ve açık bir alt kümesi olurdu; böyle bir küme boştur. İki genişleme $\Omega \setminus K$ açık kümesi üzerinde eşittir, dolayısıyla $\Omega$ üzerinde eşittir.
 :::
 
 Leon Ehrenpreis 1961'de bu türden bir ispat verdi. $u$ fonksiyonu $K$ yakınında 0 olmak zorunda değildir. Orada $F = u$'dur, dolayısıyla genişleme düzeltmenin kendisidir.
@@ -47,7 +47,7 @@ Leon Ehrenpreis 1961'de bu türden bir ispat verdi. $u$ fonksiyonu $K$ yakının
 ::: example ex:hart-line (Bir doğrusu eksik bir kabuk)
 $\Omega = \{ (z, w) \in B(0, 2) : z \ne 0 \}$ ve $K = \{ (z, w) \in \Omega : \lvert (z, w) \rvert \le 1 \}$ olsun. $\Omega \setminus K$ kümesi, $z = 0$ doğrusu çıkarılmış bir kabuktur. $f = \frac1z$ fonksiyonu onun üzerinde holomorftur ve $\Omega$'ya genişler. Ama $K$ kompakt değildir: $(\frac1m, 0)$ noktalarını içerir ve bunların limiti $\Omega$ içinde değildir. Demek ki teorem burada hiçbir şey söylemez.
 
-Şimdi $\Omega$ yerine $B(0, 2)$ yuvarını sorun. Doğrusu çıkarılmış kabuk, $K_1 = \overline{B}(0, 1) \cup \{ z = 0 \}$ ile, $B(0, 2) \setminus K_1$'dir. Bu küme $B(0, 2)$ içinde kapalıdır, ama o da kompakt değildir: $\lvert (z, w) \rvert = 2$ küresine ulaşır. $\frac1z$ fonksiyonunun yuvara genişlemesi yoktur.
+Şimdi aynı soruyu $\Omega$ yerine $B(0, 2)$ yuvarı için sorun. Doğrusu çıkarılmış kabuk, $K_1 = \overline{B}(0, 1) \cup \{ z = 0 \}$ ile, $B(0, 2) \setminus K_1$'dir. Bu küme $B(0, 2)$ içinde kapalıdır, ama o da kompakt değildir: $\lvert (z, w) \rvert = 2$ küresine ulaşır. $\frac1z$ fonksiyonunun yuvara genişlemesi yoktur.
 
 Doğrusu çıkarılmış kabuk üzerindeki sınırlı bir fonksiyon ise yuvara genişler. Kısım 2.7 doğruyu kapatır, sonra @cor:hart-isolated deliği kapatır.
 :::

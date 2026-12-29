@@ -67,7 +67,7 @@ Madde 2 fonksiyonları şimdiden genişletir. $\Omega$ her $z_j = 0$ düzlemiyle
 
 ## Bir kuvvet serisi nerede yakınsar
 
-Çok değişkende terimlerin sırası belirli değildir, dolayısıyla $\sum_\nu c_\nu z^\nu$'nün $z$'de *yakınsaması* $\sum_\nu \lvert c_\nu z^\nu \rvert < \infty$ demektir. Bir kuvvet serisinin *yakınsaklık bölgesi*, serinin yakınsadığı bütün noktaların kümesinin içidir. Boş olabilir.
+Çok değişkende terimlerin sırası belirli değildir, dolayısıyla $\sum_\nu c_\nu z^\nu$'nün $z$'de *yakınsaması* $\sum_\nu \lvert c_\nu z^\nu \rvert < \infty$ demektir. Bir kuvvet serisinin *yakınsaklık bölgesi*, serinin yakınsadığı bütün noktaların kümesinin içidir (iç noktalarının kümesidir). Bu bölge boş olabilir.
 
 ::: lemma lem:hart-abel (Abel lemması) {lean="none: Mathlib has only the case of one variable"}
 $\rho_j > 0$ ve bütün $\nu$'ler için $\lvert c_\nu \rvert \rho^\nu \le M$ olsun. O zaman $\sum_\nu c_\nu z^\nu$, $P(0, \rho)$'nun her kompakt alt kümesi üzerinde normal yakınsar.

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 William Osgood 1899'da, sınırlı bir fonksiyonun, her değişkene göre analitikse analitik olduğunu ispatladı. Sınırlılığın gerekli olup olmadığını açık bıraktı [@osgood1899]. Cevabı Kısım 4.3 verir.
 
-Henri Poincaré 1907'de, $\mathbb{C}^2$ içindeki iki bölgenin her zaman birbiri üzerine gönderilemeyeceğini gösterdi. Yuvarın grubunu da buldu [@poincare1907a]. Yöntemi, dönüşümlerin sınırda da düzenli olduğunu varsayar. Karl Reinhardt 1921'de buna dikkat çekti ve bu varsayım olmadan ilerledi. Reinhardt'ın makalesi yuvarı ve bidiski ayırır [@reinhardt1921].
+Henri Poincaré 1907'de, $\mathbb{C}^2$ içindeki iki bölgeden birinin öteki üzerine gönderilmesinin her zaman mümkün olmadığını gösterdi. Yuvarın grubunu da buldu [@poincare1907a]. Yöntemi, dönüşümlerin sınırda da düzenli olduğunu varsayar. Karl Reinhardt 1921'de buna dikkat çekti ve bu varsayım olmadan ilerledi. Reinhardt'ın makalesi yuvarı ve bidiski ayırır [@reinhardt1921].
 
 Henri Cartan'ın 1931 tarihli uzun makalesi, teklik teoremini yinelemelerle ispatlar ve ondan sınırlı çembersel simetrik bölgeler üzerine teoremi (@cor:hsev-circular) elde eder; ikisi de iki değişkenlidir. Bir dipnot, çembersel simetrik bölgeler için bu ispatın 1930 tarihli notunda zaten bulunduğunu söyler. Dipnot, Cartan teoremi duyurduğunda Heinrich Behnke'nin bu bölgelerin bir kısmı için bir ispat yayımladığını da ekler [@cartan1931].
 

@@ -49,7 +49,7 @@ $F \colon B_n \to B_m$, $F(0) = 0$ ile holomorf olsun. $B_n$ üzerinde $\lvert F
 :::
 
 ::: exercise exr:hsev-hurwitz {level=2}
-1. $\Omega \subseteq \mathbb{C}^n$ bir bölge olsun; $f_k \in \mathcal{O}(\Omega)$'ların sıfırı olmasın ve $f_k$'ler $f$'ye yerel düzgün yakınsasın. $f = 0$ olduğunu ya da $f$'nin sıfırı olmadığını gösterin.
+1. $\Omega \subseteq \mathbb{C}^n$ bir bölge olsun; $f_k \in \mathcal{O}(\Omega)$'ların sıfırı olmasın ve $f_k$'ler $f$'ye yerel düzgün yakınsasın. Şunu gösterin: $f = 0$'dır ya da $f$'nin sıfırı yoktur.
 2. $n \ge 2$ olsun, $f$, $a$ yakınında holomorf ve $f(a) = 0$ olsun. $a$'nın her komşuluğunun, $f$'nin $a$'dan başka bir sıfırını içerdiğini gösterin.
 :::
 
@@ -72,7 +72,7 @@ $$ \lvert T_N f(z) - f(z) \rvert \le \frac{3 n M q^N}{(1 - q)^n (1 - q^N)} . $$
 
 ::: exercise exr:hsev-cartan-fails {level=3}
 1. $\mathbb{C}^2$ üzerinde $F(z, w) = (z, w + z^2)$ olsun. $F^m$'yi hesaplayın ve bunun @thm:hsev-cartan ispatıyla neden çelişmediğini söyleyin.
-2. Ne $\mathbb{C}^2$'nin ne de $\Delta \times \mathbb{C}$'nin sınırlı bir bölgeye biholomorf olduğunu gösterin.
+2. $\mathbb{C}^2$'nin de $\Delta \times \mathbb{C}$'nin de sınırlı hiçbir bölgeye biholomorf olmadığını gösterin.
 :::
 
 ::: exercise exr:hsev-polydisc-automorphisms {level=3}

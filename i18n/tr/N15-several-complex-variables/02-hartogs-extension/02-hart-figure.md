@@ -39,7 +39,7 @@ $$ F(z', w) = \frac{1}{2\pi i} \int_{\lvert \zeta \rvert = c} \frac{f(z', \zeta)
 
 *$f$'yi genişletir.* $z' \in D_0$ olsun. O zaman $f(z', \cdot)$ bütün $D(0, R)$ diski üzerinde holomorftur ve @thm:cif-integral-formula, $F(z', w) = f(z', w)$ verir. Demek ki $D_0 \times D(0, R)$ üzerinde $F = f$'dir. $H$'nin geri kalanı $H_1 = D \times \{ b < \lvert w \rvert < R \}$ içindedir. Bu küme iki bölgenin çarpımıdır, dolayısıyla bir bölgedir. Onun $z' \in D_0$ olan açık parçası üzerinde $F = f$'dir. @thm:hsev-identity gereğince $H_1$ üzerinde, dolayısıyla bütün $H$ üzerinde $F = f$'dir.
 
-*Yalnız bir genişleme vardır.* $D \times D(0, R)$ kümesi bir bölgedir ve $H$ onun boş olmayan açık bir parçasıdır. @thm:hsev-identity teoremini yeniden kullanın. Son iddia için $D = \Delta^{n-1}$, $D_0 = P(0, (a, \ldots, a))$ ve $R = 1$ alın.
+*Tam olarak bir genişleme vardır.* $D \times D(0, R)$ kümesi bir bölgedir ve $H$ onun boş olmayan açık bir parçasıdır. @thm:hsev-identity teoremini yeniden kullanın. Son iddia için $D = \Delta^{n-1}$, $D_0 = P(0, (a, \ldots, a))$ ve $R = 1$ alın.
 :::
 
 İspatın küçük $\lvert z \rvert < a$ diskine yalnızca bir kez ihtiyacı vardır: orada $F = f$'dir. O olmadan integral yine holomorf bir fonksiyon verir, ama bu fonksiyon $f$'yi genişletmek zorunda değildir. Halka üzerinde $f = \frac1w$ için integral 0'dır.
@@ -92,7 +92,7 @@ $n \ge 2$ olsun.
 ::: proof
 *Madde 1.* $\lvert z' \rvert < R$ olan $z' \in \mathbb{C}^{n-1}$ için $J(z')$, $r^2 < \lvert z' \rvert^2 + c^2 < R^2$ olan bütün $c > 0$'ların aralığı olsun. Bu aralık boş değildir. $c \in J(z')$ için $\lvert \zeta \rvert = c$ olan $(z', \zeta)$ noktaları $S$ içindedir. $\lvert w \rvert < c$ için $F(z', w)$, @eq:hart-integral integrali olsun. Son ispattaki gibi, bu integral $c \in J(z')$'nin seçimine bağlı değildir. $\lvert z' \rvert^2 + \lvert w \rvert^2 < R^2$ olan her $w$ için $c > \lvert w \rvert$ olan bir $c \in J(z')$ vardır. Demek ki $F$, $B(0, R)$ üzerinde tanımlıdır. $c \in J(z')$ ise $z'$ yakınındaki bütün $\tilde z'$'ler için $c \in J(\tilde z')$'dür. Demek ki her noktanın yakınında aynı $c$'yi kullanabiliriz ve $F$, önceki gibi, holomorftur.
 
-$r < \lvert z' \rvert < R$ için $f(z', \cdot)$ fonksiyonu bütün $\lvert w \rvert^2 < R^2 - \lvert z' \rvert^2$ diski üzerinde holomorftur ve Cauchy formülü gereğince orada $F = f$'dir. Bu noktalar $S$'nin boş olmayan açık bir parçasını oluşturur. Kabuk bağlantılıdır, dolayısıyla $S$ üzerinde $F = f$'dir. Yuvar bağlantılıdır, dolayısıyla yalnız bir genişleme vardır.
+$r < \lvert z' \rvert < R$ için $f(z', \cdot)$ fonksiyonu bütün $\lvert w \rvert^2 < R^2 - \lvert z' \rvert^2$ diski üzerinde holomorftur ve Cauchy formülü gereğince orada $F = f$'dir. Bu noktalar $S$'nin boş olmayan açık bir parçasını oluşturur. Kabuk bağlantılıdır, dolayısıyla $S$ üzerinde $F = f$'dir. Yuvar bağlantılıdır, dolayısıyla tam olarak bir genişleme vardır.
 
 *Madde 2.* $B(a, \varepsilon) \subseteq \Omega$ olan bir $\varepsilon > 0$ seçin. $r = 0$ ve $R = \varepsilon$ ile, $a$ merkezine taşınan madde 1, $f$'yi $B(a, \varepsilon)$'a genişletir. $a$'daki değer $f$'nin $a$'daki limitidir, dolayısıyla tek türlü belirlidir.
 

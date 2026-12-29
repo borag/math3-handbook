@@ -51,8 +51,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hart-dolbeault
-1. Tip, $q + 1 \le 1$ ile $(p, q + 1)$'dir. Demek ki $q = 0$'dır ve $p = 0$ ya da $p = 1$'dir. $f = g \, d\bar z$ ya da $f = g \, d\bar z \wedge dz$ yazın ve $G$, bir $\psi$ kesme fonksiyonuyla $\psi g$'nin @eq:hart-transform dönüşümü olsun. O zaman $u = G$ ya da $u = G \, dz$ denklemi çözer.
-2. Son diferansiyel $d\bar w$'dir ve $f = d\bar w \wedge (- \bar w \, d\bar z)$'dir, dolayısıyla $g = - \bar w \, d\bar z$ ve $h = 0$'dır. Katsayı için $\frac{\partial G}{\partial \bar w} = - \bar w$ olan bir $G$ gerekir. $u = - \frac12 \bar w^2 \, d\bar z$ alın. O zaman $\bar\partial u = - \bar w \, d\bar w \wedge d\bar z = \bar w \, d\bar z \wedge d\bar w = f$'dir. Dönüşüm başka bir $G$ verirdi; bu, $w$'ye göre holomorf olan bir fonksiyon kadar farklıdır.
+1. Tip, $q + 1 \le 1$ ile $(p, q + 1)$'dir. Demek ki $q = 0$'dır ve $p = 0$ ya da $p = 1$'dir. $f = g \, d\bar z$ ya da $f = g \, d\bar z \wedge dz$ yazın ve $G$, bir $\psi$ kesme fonksiyonuyla $\psi g$'nin @eq:hart-transform Cauchy dönüşümü olsun. O zaman $u = G$ ya da $u = G \, dz$ denklemi çözer.
+2. Son diferansiyel $d\bar w$'dir ve $f = d\bar w \wedge (- \bar w \, d\bar z)$'dir, dolayısıyla $g = - \bar w \, d\bar z$ ve $h = 0$'dır. Katsayı için $\frac{\partial G}{\partial \bar w} = - \bar w$ olan bir $G$ gerekir. $u = - \frac12 \bar w^2 \, d\bar z$ alın. O zaman $\bar\partial u = - \bar w \, d\bar w \wedge d\bar z = \bar w \, d\bar z \wedge d\bar w = f$'dir. Cauchy dönüşümü başka bir $G$ verirdi; bu, $w$'ye göre holomorf olan bir fonksiyon kadar farklıdır.
 3. Her $v_m$ pek çok çözümden biridir. Bunlardan ikisi, $\bar\partial$'si 0'a eşit olan bir form kadar farklıdır ve bu form büyük olabilir. Demek ki $v_m$'ler yakınsamak zorunda değildir.
 :::
 
@@ -120,7 +120,7 @@ $n = 1$ için $r < \lvert z \rvert < R$ dairesel halkası üzerinde $f(z) = z$ o
 ::: solution exr:hart-triangle
 $\lvert T \rvert$ kümesi $0 \le \rho_1 < \rho_2 < 1$ ile verilir ve dışbükeydir. Demek ki $T$ bağlantılıdır ve bir Reinhardt bölgesidir.
 
-1. Tam olarak $j < 0$ için. $T$ bölgesi $z = 0$ olan noktalar içerir, dolayısıyla @thm:hart-laurent teoreminin 2 numaralı maddesi gereğince $j < 0$ için $c_{jk} = 0$'dır. $j \ge 0$ ve her $k \in \mathbb{Z}$ için $z^j w^k$ fonksiyonu, orada $w \ne 0$ olduğundan, $T$ üzerinde holomorftur ve katsayısı 1'dir.
+1. Ancak ve ancak $j < 0$ ise. $T$ bölgesi $z = 0$ olan noktalar içerir, dolayısıyla @thm:hart-laurent teoreminin 2 numaralı maddesi gereğince $j < 0$ için $c_{jk} = 0$'dır. $j \ge 0$ ve her $k \in \mathbb{Z}$ için $z^j w^k$ fonksiyonu, orada $w \ne 0$ olduğundan, $T$ üzerinde holomorftur ve katsayısı 1'dir.
 2. $\lvert f \rvert \le M$ olsun. $j \ge 0$ için @eq:hart-laurent formülünü, $0 < \rho < 1$ olmak üzere, $\frac{\rho}{2}$ ve $\rho$ yarıçaplarıyla alın. Şunu elde ederiz:
 $$ \lvert c_{jk} \rvert \le M \Bigl( \frac\rho2 \Bigr)^{-j} \rho^{-k} = 2^j M \rho^{-(j + k)} . $$
 $j + k < 0$ için sağ yan $\rho \to 0$ limitinde 0'a gider. Demek ki $c_{jk} = 0$'dır.
@@ -190,11 +190,11 @@ Tümevarım parametreler gerektirdiğinden, $q$ üzerinden tümevarımla daha g�
 
 Alıştırma, parametrenin olmadığı $m = 0$ durumudur.
 
-*$q = 1$ durumu.* $u$, $f_n$'nin $z_n$'ye göre dönüşümü olsun. @prop:hart-transform gereğince $(z, t)$'ye göre pürüzsüz ve $t$'ye göre holomorftur. Her $t$ için @thm:hart-compact ispatındaki fonksiyondur. Demek ki $\bar\partial u = f$'dir ve $\lvert z \rvert > R$ için $u = 0$'dır.
+*$q = 1$ durumu.* $u$, $f_n$'nin $z_n$'ye göre Cauchy dönüşümü olsun. @prop:hart-transform gereğince $(z, t)$'ye göre pürüzsüz ve $t$'ye göre holomorftur. Her $t$ için @thm:hart-compact ispatındaki fonksiyondur. Demek ki $\bar\partial u = f$'dir ve $\lvert z \rvert > R$ için $u = 0$'dır.
 
-*$q \ge 2$ için dönüşüm.* İddia $q - 1$ ve bütün boyutlar için doğru olsun. $w = z_n$ ile $z = (z', w)$ yazın ve $\bar\partial'$, $z'$ değişkenlerindeki $\bar\partial$ operatörü olsun. $g$ ve $h$, $d\bar w$ içermemek üzere, $f = d\bar w \wedge g + h$ yazın. $G$, katsayıları $g$'nin katsayılarının $w$'ye göre dönüşümleri olan form olsun. Tipi $(0, q - 1)$'dir; $(z, t)$'ye göre pürüzsüz, $t$'ye göre holomorftur ve $\lvert z' \rvert > R$ için 0'dır. Şunlar geçerlidir:
+*$q \ge 2$ için Cauchy dönüşümü.* İddia $q - 1$ ve bütün boyutlar için doğru olsun. $w = z_n$ ile $z = (z', w)$ yazın ve $\bar\partial'$, $z'$ değişkenlerindeki $\bar\partial$ operatörü olsun. $g$ ve $h$, $d\bar w$ içermemek üzere, $f = d\bar w \wedge g + h$ yazın. $G$, katsayıları $g$'nin katsayılarının $w$'ye göre Cauchy dönüşümleri olan form olsun. Tipi $(0, q - 1)$'dir; $(z, t)$'ye göre pürüzsüz, $t$'ye göre holomorftur ve $\lvert z' \rvert > R$ için 0'dır. Şunlar geçerlidir:
 $$ \bar\partial G = d\bar w \wedge g + \bar\partial' G , \qquad f - \bar\partial G = h - \bar\partial' G . $$
-$k = h - \bar\partial' G$ olsun. Bu form $\bar\partial$-kapalıdır ve $d\bar w$ içermez. $\bar\partial k$'nin $d\bar w$ içeren terimleri, $k$'nin katsayılarının bütün $w \in \mathbb{C}$ için $w$'ye göre holomorf olduğunu gösterir. Sabit $z'$ ve $t$ için bunlar $\lvert w \rvert \to \infty$ limitinde 0'a gider. Orada $h$ formu 0'dır. $\bar\partial' G$'nin katsayıları, @prop:hart-transform önermesinin 2 numaralı maddesi gereğince, kompakt destekli fonksiyonların dönüşümlerinin toplamlarıdır. Liouville teoremi gereğince $k = 0$'dır. Demek ki $\bar\partial G = f$'dir.
+$k = h - \bar\partial' G$ olsun. Bu form $\bar\partial$-kapalıdır ve $d\bar w$ içermez. $\bar\partial k$'nin $d\bar w$ içeren terimleri, $k$'nin katsayılarının bütün $w \in \mathbb{C}$ için $w$'ye göre holomorf olduğunu gösterir. Sabit $z'$ ve $t$ için bunlar $\lvert w \rvert \to \infty$ limitinde 0'a gider. Orada $h$ formu 0'dır. $\bar\partial' G$'nin katsayıları, @prop:hart-transform önermesinin 2 numaralı maddesi gereğince, kompakt destekli fonksiyonların Cauchy dönüşümlerinin toplamlarıdır. Liouville teoremi gereğince $k = 0$'dır. Demek ki $\bar\partial G = f$'dir.
 
 *Destek.* $G$ formu büyük $\lvert w \rvert$ için 0 olmak zorunda değildir. $\lvert w \rvert > R$ için $g = 0$ ve $h = 0$'dır. Demek ki $G$ orada $w$'ye göre holomorftur ve $\bar\partial' G = h - k = 0$'dır. Şimdi $q - 1$ için iddiayı $z' \in \mathbb{C}^{n-1}$ değişkenlerinde, $\{ \lvert w \rvert > R \} \times T$ içindeki $(w, t)$ parametreleriyle kullanın. $1 \le q - 1 < n - 1$ olduğundan buna izin vardır. Bir $R_1$ ve, $\lvert w \rvert > R$ için, $z'$ değişkeninde $(0, q - 2)$ tipinde, $\bar\partial' V = G$ olan bir $V$ formu elde ederiz. $w$ ve $t$'ye göre holomorftur ve $\lvert z' \rvert > R_1$ için 0'dır. Demek ki $\bar\partial V = G$ de geçerlidir.
 

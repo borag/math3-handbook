@@ -12,13 +12,13 @@ $\bar\partial f = 0$ koşulu, $\bar\partial u = f$'nin bir çözümünün olmas�
 $n \ge 1$ olsun, $D_1, \ldots, D_n$ düzlemde sınırlı açık kümeler ve $D = D_1 \times \cdots \times D_n$ olsun. $0 \le p \le n$ ve $q \ge 0$ olsun; $f$ de $\overline D$'yi içeren bir açık küme üzerinde $(p, q + 1)$ tipinde, $\bar\partial f = 0$ olan pürüzsüz bir form olsun. O zaman $\overline D$'yi içeren bir açık küme üzerinde, orada $\bar\partial u = f$ olan, $(p, q)$ tipinde pürüzsüz bir $u$ formu vardır.
 :::
 
-Bu, **Dolbeault-Grothendieck lemması**dır (Dolbeault-Grothendieck lemma). $q + 1 > n$ için tek form $f = 0$'dır ve $u = 0$ bir çözümdür.
+Bu, **Dolbeault-Grothendieck lemması**dır (Dolbeault-Grothendieck lemma). $q + 1 > n$ için $f = 0$ dışında form yoktur ve $u = 0$ bir çözümdür.
 
 İspatın planı dört adımdır. @fig:hart-induction bunları $n = 3$ için gösterir.
 
 1. $f$'nin terimlerini $d\bar z_1, \ldots, d\bar z_n$ diferansiyellerine göre sıralayın ve $d\bar z_k$ bunlardan görünenlerin sonuncusu olsun.
 2. $\bar\partial f = 0$ olduğundan $d\bar z_k$'nin yanındaki katsayılar sonraki $z_{k+1}, \ldots, z_n$ değişkenlerine göre holomorftur.
-3. $z_k$ değişkenindeki bir denklemi dönüşümle çözün. Sonraki değişkenler yalnızca parametredir, dolayısıyla çözüm onlara göre holomorf kalır.
+3. $z_k$ değişkenindeki bir denklemi Cauchy dönüşümüyle çözün. Sonraki değişkenler yalnızca parametredir, dolayısıyla çözüm onlara göre holomorf kalır.
 4. Çıkarın. Kalan yalnızca $d\bar z_1, \ldots, d\bar z_{k-1}$ içerir. Daha küçük bir açık küme üzerinde yineleyin.
 
 ::: figure fig:hart-induction {fig=n15-hart-induction width=0.9}
@@ -48,11 +48,11 @@ $$ \bar\partial G = \sum_{J, K} \sum_{j \le k} \bar\partial_j G_{JK} \, d\bar z_
 burada $h_1$, $j < k$ olan terimleri toplar ve yalnızca $d\bar z_1, \ldots, d\bar z_{k-1}$ içerir. Demek ki $D'$ üzerinde $f - \bar\partial G = h - h_1$'dir. Bu form yalnızca $d\bar z_1, \ldots, d\bar z_{k-1}$ içerir ve $\bar\partial$-kapalıdır. $D'$ açık kümesi $\overline D$'yi içerir. $S_{k-1}$ gereğince $\overline D$ yakınında $\bar\partial v = f - \bar\partial G$ olan pürüzsüz bir $v$ formu vardır. O zaman $u = v + G$, $\overline D$ yakınında $\bar\partial u = f$'yi sağlar ve $S_k$ ispatlanmıştır.
 :::
 
-$p = 0$, $q = 0$ ve $n = 2$ için ispat şöyle okunur. $f = f_1 \, d\bar z + f_2 \, d\bar w$ olsun. Her dönüşümden önce, üzerinden integral aldığımız tek değişkenin bir kesme fonksiyonuyla çarparız. Demek ki denklemler daha küçük bir çarpım üzerinde geçerlidir. $\frac{\partial G}{\partial \bar w} = f_2$'yi $w$'ye göre dönüşümle çözün. O zaman $f - \bar\partial G = h \, d\bar z$'dir ve bu form kapalı olduğundan $h$, $w$'ye göre holomorftur. $\frac{\partial v}{\partial \bar z} = h$'yi $z$'ye göre dönüşümle çözün. Bu, $\frac{\partial v}{\partial \bar w} = 0$'ı korur, dolayısıyla $u = G + v$'dir.
+$p = 0$, $q = 0$ ve $n = 2$ için ispat şöyle okunur. $f = f_1 \, d\bar z + f_2 \, d\bar w$ olsun. Her Cauchy dönüşümünden önce, yalnızca üzerinden integral aldığımız değişkene bağlı bir kesme fonksiyonuyla çarparız. Demek ki denklemler daha küçük bir çarpım üzerinde geçerlidir. $\frac{\partial G}{\partial \bar w} = f_2$'yi $w$'ye göre Cauchy dönüşümüyle çözün. O zaman $f - \bar\partial G = h \, d\bar z$'dir ve bu form kapalı olduğundan $h$, $w$'ye göre holomorftur. $\frac{\partial v}{\partial \bar z} = h$'yi $z$'ye göre Cauchy dönüşümüyle çözün. Bu, $\frac{\partial v}{\partial \bar w} = 0$'ı korur, dolayısıyla $u = G + v$'dir.
 
 ## Polidiskin tamamı
 
-Lemmanın çözümü, $f$'ninkinden daha küçük bir küme üzerinde yaşar. Bir polidisk üzerinde hiçbir şey kaybolmaz.
+Lemmanın çözümü, $f$'ninkinden daha küçük bir küme üzerinde tanımlıdır. Bir polidisk üzerinde hiçbir şey kaybolmaz.
 
 ::: corollary cor:hart-polydisc (Bir polidisk üzerinde denklem) {lean="none: not in Mathlib"}
 $0 < r_j \le \infty$ ile $P = \{ z \in \mathbb{C}^n : \lvert z_j - a_j \rvert < r_j \text{ bütün şu indisler için: } j \}$ olsun. Özel olarak $P = \mathbb{C}^n$ olabilir. $f$, $P$ üzerinde $(p, q + 1)$ tipinde, $q \ge 0$ ve $\bar\partial f = 0$ olan pürüzsüz bir form olsun. O zaman $P$ üzerinde $\bar\partial u = f$ olan, $(p, q)$ tipinde pürüzsüz bir $u$ formu vardır.

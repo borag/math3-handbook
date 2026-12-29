@@ -78,7 +78,7 @@ $\int \lvert f \rvert^2 \, d\lambda < \infty$ ile $f \in \mathcal{O}(\Delta^2 \s
 :::
 
 ::: exercise exr:hart-zero-q {level=3}
-$1 \le q < n$ olsun ve $f$, $\mathbb{C}^n$ üzerinde $(0, q)$ tipinde, kompakt destekli ve $\bar\partial f = 0$ olan pürüzsüz bir form olsun. $(0, q - 1)$ tipinde, kompakt destekli ve $\bar\partial u = f$ olan pürüzsüz bir $u$ formu bulunduğunu gösterin. İpucu: $f = d\bar z_n \wedge g + h$ yazın, $g$'nin $z_n$'ye göre $G$ dönüşümünü alın ve $\bar\partial G = f$ olduğunu gösterin. Sonra büyük $\lvert z_n \rvert$ için $q$ üzerinden tümevarım kullanın. $q = n$ için, böyle bir $u$'nun bulunmadığı bir $f$ verin.
+$1 \le q < n$ olsun ve $f$, $\mathbb{C}^n$ üzerinde $(0, q)$ tipinde, kompakt destekli ve $\bar\partial f = 0$ olan pürüzsüz bir form olsun. $(0, q - 1)$ tipinde, kompakt destekli ve $\bar\partial u = f$ olan pürüzsüz bir $u$ formu bulunduğunu gösterin. İpucu: $f = d\bar z_n \wedge g + h$ yazın, $g$'nin $z_n$'ye göre $G$ Cauchy dönüşümünü alın ve $\bar\partial G = f$ olduğunu gösterin. Sonra büyük $\lvert z_n \rvert$ için $q$ üzerinden tümevarım kullanın. $q = n$ için, böyle bir $u$'nun bulunmadığı bir $f$ verin.
 :::
 
 ::: exercise exr:hart-meromorphic {level=3}
