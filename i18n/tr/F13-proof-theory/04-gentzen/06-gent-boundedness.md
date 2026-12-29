@@ -33,7 +33,7 @@ ise $\Delta$'nın en az bir formülü $(\mathbb{N}, M_{\beta + 2^\alpha})$'da do
 :::
 
 ::: proof
-Bütün $\beta$, $\Delta$ ve $s_1, \dots, s_k$ için, $\alpha$ üzerinde tümevarım kullanırız. $\Sigma$, $\neg X(s_i)$ formüllerinin kümesi olsun. Bu ispatta “$\gamma$'ya kadar doğru”, $(\mathbb{N}, M_\gamma)$'da doğru demektir. Pozitif formüller hakkındaki not gereğince, $\Delta$'nın bir $\gamma \le \beta + 2^\alpha$'ya kadar doğru olan bir formülü $\beta + 2^\alpha$'ya kadar da doğrudur. Kesme yoktur.
+Bütün $\beta$, $\Delta$ ve $s_1, \dots, s_k$ için, $\alpha$ üzerinde tümevarım kullanırız. $\Sigma$, $\neg X(s_i)$ formüllerinin kümesi olsun. Bu ispatta “$\gamma$'ya kadar doğru”, $(\mathbb{N}, M_\gamma)$'da doğru demektir. Pozitif formüller hakkındaki açıklama gereğince, $\Delta$'nın bir $\gamma \le \beta + 2^\alpha$'ya kadar doğru olan bir formülü $\beta + 2^\alpha$'ya kadar da doğrudur. Kesme yoktur.
 
 *Aksiyomlar.* Sekuent $X$'siz bir doğru literal içeriyorsa bu literal $\Delta$ içindedir. Öbür durumda $X(n)$ ve $\neg X(n)$'yi içerir. $\Delta$'nın formülleri pozitiftir ve $\neg P$ bir literal değildir, dolayısıyla $\neg X(n)$, $\neg X(s_i)$'lerden biridir ve $X(n)$, $\Delta$ içindedir. $2^\alpha \ge 1$ olduğundan $|n| \le \beta < \beta + 2^\alpha$ olur. Demek ki $X(n)$, $\beta + 2^\alpha$'ya kadar doğrudur.
 
@@ -96,5 +96,5 @@ $X$ olmadan bu türden bir teorem yoktur. Aritmetiğin bütün doğru cümleleri
 1. $y \sqsubset x \leftrightarrow x = S(S(y))$ bağıntısı için 5'in yerini ve bu bağıntının tipini hesaplayın.
 2. $\neg P$'nin $\Delta$ içinde olmasına neden izin verilmez?
 3. $\neg P$ durumunda hipotez iki kez kullanılır. Her birinde $\beta$ nedir?
-4. $\mathsf{PA}(X)$, sayıların bilinen sıralaması için $\mathrm{TI}_<(X)$'i ispatlar. Bu, $\mathsf{PA}$'nın ordinali hakkında ne söyler?
+4. $\mathsf{PA}(X)$, sayıların olağan sıralaması için $\mathrm{TI}_<(X)$'i ispatlar. Bu, $\mathsf{PA}$'nın ordinali hakkında ne söyler?
 :::

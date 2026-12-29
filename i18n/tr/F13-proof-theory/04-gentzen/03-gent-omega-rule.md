@@ -27,10 +27,10 @@ Bu bölümün geri kalanında sonsuz dallı türetimlerdeki formüller, değer b
 2. *Ve.* $\Gamma, A$ ve $\Gamma, B$'den $\Gamma, A \wedge B$'yi çıkarın.
 3. *Veya.* $\Gamma, A$'dan $\Gamma, A \vee B$'yi, $\Gamma, B$'den de $\Gamma, A \vee B$'yi çıkarın.
 4. *Adı* **ω-kuralı** (ω-rule). Bütün $n \in \mathbb{N}$ için $\Gamma, A(n)$'den $\Gamma, \forall x \, A(x)$'i çıkarın.
-5. *Vardır.* Tek bir $n$ sayısı için $\Gamma, A(n)$'den $\Gamma, \exists x \, A(x)$'i çıkarın.
+5. *Vardır.* Bir $n$ sayısı için $\Gamma, A(n)$'den $\Gamma, \exists x \, A(x)$'i çıkarın.
 6. *Kesme.* $\Gamma, C$ ve $\Gamma, \neg C$'den $\Gamma$'yı çıkarın.
 
-Bir $\alpha$ ordinali ve bir $\rho$ sayısı için $\vdash^{\alpha}_{\rho} \Gamma$'yı $\alpha$ üzerinde özyinelemeyle tanımlarız. $\Gamma$ bir aksiyomsa geçerlidir. $\Gamma$, 2-6 kurallarından birinin sonucuysa ve her $\Gamma_i$ öncülünün $\vdash^{\alpha_i}_{\rho} \Gamma_i$ olan bir $\alpha_i < \alpha$ ordinali varsa yine geçerlidir. Bu kural bir kesmeyse kesme formülünün rankı $\rho$'dan küçük olmalıdır.
+Bir $\alpha$ ordinali ve bir $\rho$ sayısı için $\vdash^{\alpha}_{\rho} \Gamma$'yı $\alpha$ üzerinde özyinelemeyle tanımlarız. Bu, $\Gamma$ bir aksiyomsa geçerlidir. $\Gamma$, 2-6 kurallarından birinin sonucuysa ve her $\Gamma_i$ öncülünün $\vdash^{\alpha_i}_{\rho} \Gamma_i$ olan bir $\alpha_i < \alpha$ ordinali varsa yine geçerlidir. Bu kural bir kesmeyse kesme formülünün rankı $\rho$'dan küçük olmalıdır.
 :::
 
 $\vdash^{\alpha}_{\rho} \Gamma$'yı “$\Gamma$'nın, yüksekliği en çok $\alpha$, kesme rankı en çok $\rho$ olan bir türetimi vardır” diye okuruz. Esas formüller, yardımcı formüller ve kesme formülleri @def:focl-calculus içindeki gibi adlandırılır. @fig:gent-omega-rule, ω-kuralıyla bir adımı gösterir.

@@ -53,7 +53,7 @@ Birisi şöyle yazıyor: “$A(x)$, $X$'siz bir formül olsun. $\neg \mathrm{Pro
 :::
 
 ::: exercise exr:gent-pairs {level=2}
-Sayı ikililerini birinci bileşene göre, birinci bileşenler eşitse ikinci bileşene göre karşılaştırın: $c < a$ ise ya da $c = a$ ve $d < b$ ise $(c, d) < (a, b)$'dir. Bu sıralamanın tipi $\omega^2$'dir. $A(x, y)$ bir formül olsun. $\mathsf{PA}(X)$ içinde, kod ve sıçrama kullanmadan şunu ispatlayın:
+Sayı ikililerini birinci bileşene göre, birinci bileşenler eşitse ikinci bileşene göre karşılaştırın: $c < a$ ise ya da $c = a$ ve $d < b$ ise $(c, d) < (a, b)$'dir. Bu sıralamanın tipi $\omega^2$'dir. $A(x, y)$ bir formül olsun. $\mathsf{PA}(X)$ içinde, kod ve Gentzen sıçraması kullanmadan şunu ispatlayın:
 $$ \forall a \, \forall b \, \bigl( \forall c \, \forall d \, ( (c, d) < (a, b) \rightarrow A(c, d) ) \rightarrow A(a, b) \bigr) \rightarrow \forall a \, \forall b \, A(a, b) . $$
 Her tümevarımı ve formülünü belirtin. Aynı yöntem $k$ sayılık listeler için kaç tümevarım gerektirir?
 :::
@@ -61,7 +61,7 @@ Her tümevarımı ve formülünü belirtin. Aynı yöntem $k$ sayılık listeler
 ::: exercise exr:gent-jump-quantifiers {level=2}
 Bir $\Pi_n$ formülü, birincisi $\forall$ olmak üzere, eşit niceleyicilerden oluşan $n$ blokla başlar ve sonrasında yalnızca sınırlı niceleyicileri vardır. $\Sigma_n$ için birinci blok $\exists$'dir. $\mathsf{PA}$'nın, $\zeta \prec \eta$'nın bir $\Sigma_1$ formülüne ve bir $\Pi_1$ formülüne denk olduğunu ispatladığını kullanabilirsiniz.
 
-1. $A$, $n \ge 1$ olan bir $\Pi_n$ formülü olsun. $A'$ sıçramasının $\mathsf{PA}$ içinde bir $\Pi_{n + 1}$ formülüne denk olduğunu gösterin.
+1. $A$, $n \ge 1$ olan bir $\Pi_n$ formülü olsun. $A'$ Gentzen sıçramasının $\mathsf{PA}$ içinde bir $\Pi_{n + 1}$ formülüne denk olduğunu gösterin.
 2. $A$ bir $\Pi_1$ formülü olsun. @thm:gent-lower içindeki $\mathrm{TI}(e_k, A)$ ispatı hangi formüller için olağan tümevarımı kullanır? Yeterince büyük bir $\Pi_m$ sınıfı verin.
 :::
 
@@ -106,7 +106,7 @@ $d$, @thm:gent-consistency teoreminin fonksiyonu olsun.
 :::
 
 ::: exercise exr:gent-finite-derivations {level=4 source=takeuti1987}
-Gentzen'in 1938 tarihli ispatında sonsuz dallı türetim yoktur. Her sonlu türetime bir ordinal verir. Bu alıştırma ona bir kılavuzdur. @def:focl-calculus içindeki hesabı @eq:gent-induction-rule tümevarım kuralıyla alıyoruz. Aksiyom olarak, değişkenlerinin yerine hangi sayılar konursa konsun doğru olan her literal sekuentine de izin veriyoruz. Bir kesmenin ya da bir tümevarımın *derecesi*, formülünün rankıdır. Bir satırın *düzeyi*, altındaki bir kesmenin ya da tümevarımın en büyük derecesidir, hiç yoksa 0'dır. $0 = 1$ sekuentinin bir türetimi olduğunu varsayın. $0 = 1$'in $\mathsf{PA}$ içindeki bir ispatı böyle bir türetim verir: $\mathsf{PA}$ aksiyomlarını bu sekuentlerden ve tümevarım kuralından türetin ve onları kesin (@exr:gent-induction-rule ile karşılaştırın). $\mathsf{Q}$ aksiyomlarından yalnızca Q3 ve Q8 bu kurala ihtiyaç duyar.
+Gentzen'in 1938 tarihli ispatında sonsuz dallı türetim yoktur. Her sonlu türetime bir ordinal verir. Bu alıştırma ona bir kılavuzdur. @def:focl-calculus içindeki hesabı @eq:gent-induction-rule tümevarım kuralıyla alıyoruz. Aksiyom olarak, değişkenlerinin yerine hangi sayılar konursa konsun doğru olan her literal sekuentine de izin veriyoruz. Bir kesmenin ya da bir tümevarımın *derecesi*, formülünün rankıdır. Bir satırın *düzeyi*, altındaki kesmelerin ve tümevarımların derecelerinin en büyüğüdür, altında hiç yoksa 0'dır. $0 = 1$ sekuentinin bir türetimi olduğunu varsayın. $0 = 1$'in $\mathsf{PA}$ içindeki bir ispatı böyle bir türetim verir: $\mathsf{PA}$ aksiyomlarını bu sekuentlerden ve tümevarım kuralından türetin ve onları kesin (@exr:gent-induction-rule ile karşılaştırın). $\mathsf{Q}$ aksiyomlarından yalnızca Q3 ve Q8 bu kurala ihtiyaç duyar.
 
 1. *Bitiş kısmı*, son satıra yalnızca kesmelerden ve tümevarımlardan geçilerek inilen satırlardan oluşur. Bitiş kısmının, bir tümevarımın değişkeni olmayan serbest değişkenlerinin yerine 0 konabileceğini gösterin.
 2. Bitiş kısmında bir tümevarım olduğunu varsayın ve en aşağıdakilerden birini alın. Onun $t$ terimi kapalıdır. Tümevarımın yerine, $t$'nin değerinin söylediği sayıda kesme koyun.

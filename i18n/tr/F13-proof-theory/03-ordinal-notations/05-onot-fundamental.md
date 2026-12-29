@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Serbest oyunda oyuncu seçer. Bir program ya da oyunu betimleyen bir formül için sabit bir kural daha iyidir: $\alpha$ durumu ve bir $n$ sayısı bir sonraki durumu belirler. Bir $\alpha + 1$ ardılından sonraki durum $\alpha$'dır. $\omega^\omega$ gibi bir limitten küçük ordinallerin en büyüğü yoktur, bu yüzden her $n$ için birini belirlemeliyiz. Bu kısım, $\varepsilon_0$'ın altındaki bütün limitler için bir seçim yapar ve kitabın geri kalanı bu seçimi kullanır. Sonra bir soruyu cevaplar: Aşağı inerken hangi kodlara uğranır?
+Serbest oyunda oyuncu seçer. Bir program ya da oyunu betimleyen bir formül için sabit bir kural daha iyidir: $\alpha$ durumu ve bir $n$ sayısı bir sonraki durumu belirler. Durum bir $\alpha + 1$ ardılıysa sonraki durum $\alpha$'dır. $\omega^\omega$ gibi bir limitten küçük ordinallerin en büyüğü yoktur, bu yüzden her $n$ için birini belirlemeliyiz. Bu kısım, $\varepsilon_0$'ın altındaki bütün limitler için bir seçim yapar ve kitabın geri kalanı bu seçimi kullanır. Sonra bir soruyu cevaplar: Aşağı inerken hangi kodlara uğranır?
 
 ## Her limit için bir dizi
 

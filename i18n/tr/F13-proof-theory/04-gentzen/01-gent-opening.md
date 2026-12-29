@@ -27,7 +27,7 @@ Burada $y$ değişkeni $\Gamma$ içinde serbest değildir ve $A(x)$ içinde geç
 | Satır | Sekuent | Kural |
 | --- | --- | --- |
 | 1 | $D, \ 0 + 0 = 0$ | vardır, bir aksiyomdan |
-| 2 | $D, \ 0 + y \ne y, \ 0 + S(y) = S(y)$ | iki kez vardır, bir aksiyomdan |
+| 2 | $D, \ 0 + y \ne y, \ 0 + S(y) = S(y)$ | vardır (iki kez), bir aksiyomdan |
 | 3 | $D, \ 0 + z = z$ | tümevarım, satır 1 ve 2'den |
 | 4 | $0 + z \ne z, \ S(0 + z) = S(z)$ | aksiyom |
 | 5 | $D, \ S(0 + z) = S(z)$ | $0 + z = z$ üzerinde kesme, satır 3 ve 4'ten |

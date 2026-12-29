@@ -81,7 +81,7 @@ reviewed_by: ""
 ::: solution exr:gent-forall-exists
 $\overline{n + 1} = \overline{n + 1}$ literali doğrudur. $n + 1$ sayısıyla bir $\exists$ adımı $\exists y \, (y = \overline{n + 1})$'i verir ve bu, ω-kuralının $n$ numaralı öncülüdür. Yükseklik 2'dir.
 
-Son sekuentin tek bir formülü vardır ve bu bir literal değildir. Demek ki bir aksiyom değildir ve son kural ω-kuralıdır. $n$ numaralı öncül, $\forall x \, \exists y \, (y = S(x))$ ve $\exists y \, (y = \overline{n + 1})$ formüllerinden oluşan iki elemanlı kümenin içindedir. Bu da bir aksiyom değildir, dolayısıyla yüksekliği en az 1'dir. Bu yüzden sonucun yüksekliği en az 2'dir.
+Son sekuentin tek bir formülü vardır ve bu bir literal değildir. Demek ki bir aksiyom değildir ve son kural ω-kuralıdır. $n$ numaralı öncül, $\forall x \, \exists y \, (y = S(x))$ ve $\exists y \, (y = \overline{n + 1})$ formüllerinden oluşan iki elemanlı kümenin bir alt kümesidir. Bu da bir aksiyom değildir, dolayısıyla yüksekliği en az 1'dir. Bu yüzden sonucun yüksekliği en az 2'dir.
 :::
 
 ::: solution exr:gent-three-quantifiers
@@ -108,8 +108,8 @@ $2^{\omega \cdot 3 + 2} = (2^\omega)^3 \cdot 4 = \omega^3 \cdot 4$. İkinci adı
 $E = \exists x \, (A(x) \wedge \neg A(S(x)))$ olsun.
 
 1. $\Gamma = \neg A(0), E$ olsun. $\Gamma, A(0)$ sekuenti @lem:focl-identity gereğince türetilebilirdir. Aynı lemma $A(y), \neg A(y)$ ve $\neg A(S(y)), A(S(y))$'yi verir. Bir $\wedge$ adımı ve bir $\exists$ adımı $E, \neg A(y), A(S(y))$'yi verir. $y$ değişkeni $\Gamma$ içinde serbest değildir. Demek ki tümevarım kuralı, yeni bir $z$ değişkeniyle $\Gamma, A(z)$'yi, sonra $\Gamma, \forall x \, A(x)$'i verir. Dört $\vee$ adımı, @lem:gent-induction içindeki gibi, $J$'yi verir.
-2. $\Gamma, A(0)$ ve $\Gamma, \neg A(y), A(S(y))$ verilmiş olsun. İkinci sekuentten iki $\vee$ adımıyla $\Gamma, \neg A(y) \vee A(S(y))$'yi, sonra $\Gamma, \forall x \, (\neg A(x) \vee A(S(x)))$'i elde ederiz. Birinci sekuentle birlikte bir $\wedge$ adımı $\Gamma, A(0) \wedge \forall x \, (\neg A(x) \vee A(S(x)))$'i verir. $A(t), \exists x \, \neg A(x)$ de türetilebilirdir. Bir $\wedge$ adımı daha $\Gamma, A(t), \neg J$'yi verir, çünkü $\neg J$ bu iki formülün ve ile birleşimidir. $J$ ile bir kesme $\Gamma, A(t)$'yi verir.
-3. $A$ bir teorem olsun. @prop:gent-calculus gereğince, $B_i$'lerin bazılarının tümevarım aksiyomu olduğu bir $\neg B_1, \dots, \neg B_k, A$ sekuenti türetilebilirdir. Madde 1 gereğince bu $B_i$'ler, önlerindeki niceleyicilerle birlikte, kuralla türetilebilirdir. Kesmeler onları kaldırır. Karşıt olarak, kurallı bir türetim, madde 2 gereğince tümevarım aksiyomlarından bir türetime dönüşür. $J$'nin serbest değişkenleri için $J$'nin kapanışını kullanın. Demek ki türetilebilir her sekuent, $\mathsf{PA}(X)$ aksiyomlarının bir sonucudur.
+2. $\Gamma, A(0)$ ve $\Gamma, \neg A(y), A(S(y))$ verilmiş olsun. İkinci sekuentten iki $\vee$ adımıyla $\Gamma, \neg A(y) \vee A(S(y))$'yi, sonra $\Gamma, \forall x \, (\neg A(x) \vee A(S(x)))$'i elde ederiz. Birinci sekuentle birlikte bir $\wedge$ adımı $\Gamma, A(0) \wedge \forall x \, (\neg A(x) \vee A(S(x)))$'i verir. $A(t), \exists x \, \neg A(x)$ de türetilebilirdir. Bir $\wedge$ adımı daha $\Gamma, A(t), \neg J$'yi verir, çünkü $\neg J$ bu iki formülün tümel evetlemesidir. $J$ ile bir kesme $\Gamma, A(t)$'yi verir.
+3. $A$ bir teorem olsun. @prop:gent-calculus gereğince, $B_i$'lerin bazılarının tümevarım aksiyomu olduğu bir $\neg B_1, \dots, \neg B_k, A$ sekuenti türetilebilirdir. Madde 1 gereğince bu $B_i$'ler, önlerindeki niceleyicilerle birlikte, kuralla türetilebilirdir. Kesmeler onları kaldırır. Tersine, kurallı bir türetim, madde 2 gereğince tümevarım aksiyomlarından bir türetime dönüşür. $J$'nin serbest değişkenleri için $J$'nin kapanışını kullanın. Demek ki türetilebilir her sekuent, $\mathsf{PA}(X)$ aksiyomlarının bir sonucudur.
 :::
 
 ::: solution exr:gent-ti-height
@@ -118,7 +118,7 @@ $E = \exists x \, (A(x) \wedge \neg A(S(x)))$ olsun.
 2. Her $n$ için $|n| + 1 \le \sigma$'dır, dolayısıyla bütün bu yükseklikler en çok $c \cdot \sigma$'dır. ω-kuralı, yüksekliği $c \cdot \sigma + 1$ olan $\neg P, \forall x \, X(x)$'i verir. İki $\vee$ adımı cümleyi verir.
 3. $c \cdot \varepsilon_0 = \varepsilon_0$'dır ve $c \cdot (|n| + 1)$ yüksekliklerinin hepsi $\varepsilon_0$'ın altındadır. Demek ki ω-kuralı $\varepsilon_0$ yüksekliğini verir ve cümlenin yüksekliği $\varepsilon_0 + 2$'dir. Öbür yandan, yüksekliği $\alpha$ olan bir türetim bütün $n$ için $|n| < 2^\alpha$ verir. Demek ki $\varepsilon_0 \le 2^\alpha$ olur ve bu, $\alpha < \varepsilon_0$ için yanlıştır. $\varepsilon_0 + 2$'den başlayan yükseklikler olanaklıdır, $\varepsilon_0$'ın altındakiler değildir.
 
-   Daha fazlası söylenebilir: En küçük yükseklik $\varepsilon_0 + 1$'dir. Cümle bir veya formülüdür, dolayısıyla son adım bir $\vee$ adımıdır. Terslenme gereğince öncülü, her $n$ için $\neg P, X(n)$'nin aynı yükseklikte bir türetimini verir. Demek ki öncülün yüksekliği en az $\varepsilon_0$'dır. $\varepsilon_0 + 1$'e ulaşmak için, $\neg P$ parçasıyla $\vee$ adımını ω-kuralının altında değil, her öncülünde yapın.
+   Daha fazlası söylenebilir: En küçük yükseklik $\varepsilon_0 + 1$'dir. Cümle bir tikel evetlemedir, dolayısıyla son adım bir $\vee$ adımıdır. Terslenme gereğince öncülü, her $n$ için $\neg P, X(n)$'nin aynı yükseklikte bir türetimini verir. Demek ki öncülün yüksekliği en az $\varepsilon_0$'dır. $\varepsilon_0 + 1$'e ulaşmak için, $\neg P$ parçasıyla $\vee$ adımını ω-kuralının altında değil, her öncülünde yapın.
 :::
 
 ::: solution exr:gent-no-free-variable
@@ -129,15 +129,15 @@ $E = \exists x \, (A(x) \wedge \neg A(S(x)))$ olsun.
 :::
 
 ::: solution exr:gent-pairs
-Gerektirmenin öncülünü varsayalım ve ona ilerleyici diyelim. Dış tümevarım, $G(a) = \forall c < a \, \forall d \; A(c, d)$ formülü için $a$ üzerindedir. $G(0)$ geçerlidir. $G(a)$ geçerli olsun. İç tümevarım, $H(b) = \forall d < b \; A(a, d)$ formülü için $b$ üzerindedir. $H(0)$ geçerlidir. $H(b)$ geçerliyse $A(c, d)$, bütün $(c, d) < (a, b)$ için geçerlidir: $c < a$ için $G(a)$ gereğince, $c = a$ için $H(b)$ gereğince. Demek ki $A(a, b)$ geçerlidir ve bu, $H(b + 1)$'i verir. İç tümevarım $\forall b \, H(b)$'yi, dolayısıyla bütün $d$ için $A(a, d)$'yi verir ve bu, $G(a + 1)$'dir. Dış tümevarım, iddia olan $\forall a \, G(a)$'yı verir.
+Koşullu önermenin öncülünü varsayalım ve ona ilerleyici diyelim. Dış tümevarım, $G(a) = \forall c < a \, \forall d \; A(c, d)$ formülü için $a$ üzerindedir. $G(0)$ geçerlidir. $G(a)$ geçerli olsun. İç tümevarım, $H(b) = \forall d < b \; A(a, d)$ formülü için $b$ üzerindedir. $H(0)$ geçerlidir. $H(b)$ geçerliyse $A(c, d)$, bütün $(c, d) < (a, b)$ için geçerlidir: $c < a$ için $G(a)$ gereğince, $c = a$ için $H(b)$ gereğince. Demek ki $A(a, b)$ geçerlidir ve bu, $H(b + 1)$'i verir. İç tümevarım $\forall b \, H(b)$'yi, dolayısıyla bütün $d$ için $A(a, d)$'yi verir ve bu, $G(a + 1)$'dir. Dış tümevarım, iddia olan $\forall a \, G(a)$'yı verir.
 
 $k$ sayılık listeler için, her biri öbürünün içinde olan $k$ tümevarım gerekir. Bu, her $k$ için $\omega^k$'ye kadar sonlu ötesi tümevarımı ispatlar. $\omega^\omega$ için tümevarımların sayısı sabit olmazdı.
 :::
 
 ::: solution exr:gent-jump-quantifiers
 
-1. $A'(\xi)$, $\forall \eta \, \bigl( \exists \zeta \, (\zeta \prec \eta \wedge \neg A(\zeta)) \vee \forall \zeta \, (\zeta \prec \eta + \omega^\xi \rightarrow A(\zeta)) \bigr)$'ya denktir. Parantez içindeki birinci parça bir $\Sigma_n$ formülüne, ikincisi bir $\Pi_n$ formülüne denktir. İkisi de $\Pi_{n + 1}$ formüllerine denktir, veya ile birleşimleri de öyledir. Öndeki $\forall \eta$ niceleyicisi birinci bloka katılır.
-2. Madde 1 gereğince $k$. sıçrama olan $A^{(k)}$, bir $\Pi_{k + 1}$ formülüne denktir. $\mathrm{TI}(\omega, A^{(k)})$, “$A^{(k)}$, $n$'nin altında geçerlidir” için olağan tümevarımla ispatlanır. @lem:gent-jump, $j < k$ olmak üzere “$A^{(j)}$, $\eta + \omega^{\xi'} \cdot i$'nin altında geçerlidir” için olağan tümevarımı kullanır; burada değişken $i$'dir. Bunların hepsi $\Pi_{k + 1}$ formüllerine denktir. Demek ki $\Pi_{k + 1}$ formülleri için tümevarım yeterlidir.
+1. $A'(\xi)$, $\forall \eta \, \bigl( \exists \zeta \, (\zeta \prec \eta \wedge \neg A(\zeta)) \vee \forall \zeta \, (\zeta \prec \eta + \omega^\xi \rightarrow A(\zeta)) \bigr)$'ya denktir. Parantez içindeki birinci parça bir $\Sigma_n$ formülüne, ikincisi bir $\Pi_n$ formülüne denktir. İkisi de $\Pi_{n + 1}$ formüllerine denktir, tikel evetlemeleri de öyledir. Öndeki $\forall \eta$ niceleyicisi birinci bloka katılır.
+2. Madde 1 gereğince $k$. Gentzen sıçraması olan $A^{(k)}$, bir $\Pi_{k + 1}$ formülüne denktir. $\mathrm{TI}(\omega, A^{(k)})$, “$A^{(k)}$, $n$'nin altında geçerlidir” için olağan tümevarımla ispatlanır. @lem:gent-jump, $j < k$ olmak üzere “$A^{(j)}$, $\eta + \omega^{\xi'} \cdot i$'nin altında geçerlidir” için olağan tümevarımı kullanır; burada değişken $i$'dir. Bunların hepsi $\Pi_{k + 1}$ formüllerine denktir. Demek ki $\Pi_{k + 1}$ formülleri için tümevarım yeterlidir.
 :::
 
 ::: solution exr:gent-true-pi-one
@@ -176,7 +176,7 @@ $k$ sayılık listeler için, her biri öbürünün içinde olan $k$ tümevarım
 :::
 
 ::: solution exr:gent-finite-derivations
-İpuçları. Tam ispat, iki yanlı sekuentler için, Takeuti'nin kitabının 12. kısmındadır [@takeuti1987].
+İpuçları. Tam ispat, iki yanlı sekuentler için, Takeuti'nin kitabının Kısım 12'sindedir [@takeuti1987].
 
 1. Bitiş kısmında $\forall$ adımı yoktur, dolayısıyla orada, tümevarımlardakiler dışında, özdeğişken olarak hiçbir değişkene ihtiyaç yoktur.
 2. Öncüller $\Gamma, A(0)$ ve $\Gamma, \neg A(y), A(S(y))$'dir. $n$, $t$'nin değeri olmak üzere, ikinci türetimin kopyalarında $y$ yerine $0, 1, \dots, n - 1$ koyun. Bu, ordinalleri değiştirmez. $A(\bar{n})$'den $A(t)$'ye geçiş, ordinali bir doğal sayı olan tümevarımsız sonlu bir türetimdir.

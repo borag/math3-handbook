@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Peano aritmetiği $0 = 1$'i ispatlayabilir mi? Bunu kimse beklemez ve bir kümeler kuramcısının bunun için kısa bir argümanı vardır. Bütün aksiyomlar doğal sayılar için doğrudur, mantığın kuralları doğruluğu korur ve $0 = 1$ yanlıştır. Argüman doğrudur. Ama istenen sayıda niceleyici içeren cümlelerin doğruluğunu kullanır ve bu, $\mathsf{PA}$'nın kendisinin söz edebildiğinden fazladır. $\mathsf{PA}$'dan kuşku duyuyorsanız bu argüman size yardımcı olmaz.
+Peano aritmetiği $0 = 1$'i ispatlayabilir mi? Bunu kimse beklemez ve bir kümeler teorisi uzmanının bunun için kısa bir argümanı vardır. Bütün aksiyomlar doğal sayılar için doğrudur, mantığın kuralları doğruluğu korur ve $0 = 1$ yanlıştır. Argüman doğrudur. Ama istenen sayıda niceleyici içeren cümlelerin doğruluğunu kullanır ve bu, $\mathsf{PA}$'nın kendisinin söz edebildiğinden fazladır. $\mathsf{PA}$'dan kuşku duyuyorsanız bu argüman size yardımcı olmaz.
 
 G. Gentzen 1936'da başka bir ispat verdi. Bu ispat sonlu nesnelerle ve $\mathsf{PA}$'da bulunmayan tek bir ilkeyle çalışır: $\varepsilon_0$'ın altındaki kodlardan oluşan bir dizi sonsuza kadar azalmaz. Fikir, $0 = 1$'in bir ispatından Bölüm 2'deki kesmeleri kaldırmak ve bu işin her aşamasına küçülen bir ordinal vermektir. @fig:gent-opening, Bölüm 2'nin yönteminin neden yetmediğini gösterir. Tümevarım kuralı onu durdurur.
 

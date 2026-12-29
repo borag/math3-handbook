@@ -63,7 +63,7 @@ Limit olan bir $\alpha$ için $\omega^\alpha[n] = \omega^{\alpha[n]}$'dir. Demek
 Demek ki $F_\alpha(n) - n$, $\omega^\alpha$'dan aşağı inen bir yürüyüşteki ardıl adımlarının sayısıdır. Bu anlamda $F_\alpha$ sayar. Hesaplaması zor olan fonksiyon, bir yürüyüşün uzunluğundan başka bir şey değildir ve yürüyüşün nasıl ilerlediğini ordinal söyler.
 
 ::: pitfall pit:ptot-normal-sum (Yalnızca normal toplamlar için)
-1\. madde, hiçbir şeyin yutulmamasını gerektirir. $1 + \omega$ toplamı normal değildir ve $\omega$'ya eşittir. Bu yüzden $H_{1 + \omega}(3) = H_\omega(3) = 7$, ama $H_1(H_\omega(3)) = 8$'dir.
+1\. madde, hiçbir şeyin soğurulmamasını gerektirir. $1 + \omega$ toplamı normal değildir ve $\omega$'ya eşittir. Bu yüzden $H_{1 + \omega}(3) = H_\omega(3) = 7$, ama $H_1(H_\omega(3)) = 8$'dir.
 :::
 
 Hiyerarşinin $\omega$ ile $\omega^2$ arasındaki parçasının basit formülleri vardır. 1. madde gereğince $H_{\omega \cdot k}$, $n \mapsto 2n + 1$ fonksiyonunu $k$ kez yineler ve bu $H_{\omega \cdot k}(n) = 2^k (n + 1) - 1$ verir. $k = n + 1$ ile bu $H_{\omega^2}(n) = 2^{n + 1}(n + 1) - 1$ olur, yani $F_2$'nin formülüdür.

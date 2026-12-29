@@ -48,7 +48,7 @@ Madde 3'teki $q, q + 1, q + 2, \dots$ dizisi, sayan bir makinenin dizisidir. Ola
 
 ## Kodları doğal yapan nedir?
 
-Tuhaf sıralamanın tipi $\omega$'dır ve $\mathsf{PA}$ onun bir iyi sıralama olduğunu ispatlamaz, bunu bir dizi için bile ispatlamaz. Demek ki sıralamanın nasıl verildiğini söylemeden “bir teori $\omega$'nın bir iyi sıralama olduğunu ispatlar” diyemeyiz. “$\mathsf{PA}$'nın tutarlılığı $\varepsilon_0$ uzunluğunda bir tümevarım gerektirir” gibi bir cümle, yalnızca makul bir yolla verilmiş bir sıralama için doğrudur.
+Tuhaf sıralamanın tipi $\omega$'dır ve $\mathsf{PA}$ onun bir iyi sıralama olduğunu ispatlamaz, bunu belirli bir dizi için bile ispatlamaz. Demek ki sıralamanın nasıl verildiğini söylemeden “bir teori $\omega$'nın bir iyi sıralama olduğunu ispatlar” diyemeyiz. “$\mathsf{PA}$'nın tutarlılığı $\varepsilon_0$ uzunluğunda bir tümevarım gerektirir” gibi bir cümle, yalnızca makul bir yolla verilmiş bir sıralama için doğrudur.
 
 Makul olan nedir? $\sqsubset$'nin tanımı $\mathsf{PA}$ içindeki ispatlardan söz eder. Kodların tanımı hiçbir teoriden söz etmez. Kodların başka iyi özellikleri de vardır:
 

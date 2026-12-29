@@ -41,10 +41,10 @@ Ancak ve ancak $\sqsubset$, $\mathbb{N}$ üzerinde iyi temelli bir bağıntıysa
 :::
 
 ::: proof
-$\sqsubset$ iyi temelliyse ve $\mathrm{Prog}_\sqsubset(X)$, $M$ için doğruysa @prop:tfr-well-founded-induction gereğince $M = \mathbb{N}$ olur. Karşıt olarak, $\sqsubset$'nin iyi temelli olmadığını varsayalım. O zaman boş olmayan bir $Z$ kümesinin minimal elemanı yoktur. $M = \mathbb{N} \setminus Z$ olsun. $n$'nin bütün öncelleri $M$ içindeyse $n$, $Z$ içinde değildir, çünkü orada minimal olurdu. Demek ki $n \in M$ olur ve $\mathrm{Prog}_\sqsubset(X)$, $M$ için doğrudur. Ama $M \ne \mathbb{N}$'dir.
+$\sqsubset$ iyi temelliyse ve $\mathrm{Prog}_\sqsubset(X)$, $M$ için doğruysa @prop:tfr-well-founded-induction gereğince $M = \mathbb{N}$ olur. Tersine, $\sqsubset$'nin iyi temelli olmadığını varsayalım. O zaman boş olmayan bir $Z$ kümesinin minimal elemanı yoktur. $M = \mathbb{N} \setminus Z$ olsun. $n$'nin bütün öncelleri $M$ içindeyse $n$, $Z$ içinde değildir, çünkü orada minimal olurdu. Demek ki $n \in M$ olur ve $\mathrm{Prog}_\sqsubset(X)$, $M$ için doğrudur. Ama $M \ne \mathbb{N}$'dir.
 :::
 
-$X$'in yerinde bir $A(x)$ formülü varsa cümle daha az şey söyler: Yalnızca bir küme sınanır. $\mathsf{PA}(X)$, $\mathrm{TI}_\sqsubset(X)$'i ispatlarsa @prop:gent-substitution gereğince $\mathsf{PA}$ onu $X$'siz her $A$ formülü için ispatlar ve bütün bu ispatlar tek bir ispattan gelir. $X$'in serbest olduğu bir ispat, “$\mathsf{PA}$, $\sqsubset$'nin bir iyi sıralama olduğunu bilir” iddiasının bu dilin izin verdiği en güçlü biçimidir.
+$X$'in yerinde bir $A(x)$ formülü varsa cümle daha az şey söyler: Yalnızca bir küme test edilir. $\mathsf{PA}(X)$, $\mathrm{TI}_\sqsubset(X)$'i ispatlarsa @prop:gent-substitution gereğince $\mathsf{PA}$ onu $X$'siz her $A$ formülü için ispatlar ve bütün bu ispatlar tek bir ispattan gelir. $X$'in serbest olduğu bir ispat, “$\mathsf{PA}$, $\sqsubset$'nin bir iyi sıralama olduğunu bilir” iddiasının bu dilin izin verdiği en güçlü biçimidir.
 
 Bölüm 3'ün kodları için @def:onot-ti-schema tanımından, niceleyicileri kodlarla sınırlanmış $\mathrm{Prog}(X)$ ve $\mathrm{TI}(\alpha, X)$ elimizdedir. Bunlar @eq:gent-ti içine şöyle oturur. Bir $\alpha$ kodu için $y \prec_\alpha x$, $x$ ve $y$'nin $y \prec x$ ve $x \prec \alpha$ olan kodlar olduğunu söylesin. $\varepsilon_0$ için son koşulu atın. Bütün öbür sayıların önceli yoktur.
 

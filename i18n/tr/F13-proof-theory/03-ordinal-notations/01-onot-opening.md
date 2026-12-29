@@ -35,7 +35,7 @@ Bunlar 14 ordinal ve 13 adımdır. İlk ordinal bir limittir ve oyunun ne kadar 
 
 ## Düzeylerden kodlara
 
-Düzeyler doğal sayı olduğu için @eq:onot-state içindeki bütün ordinaller $\omega^\omega$'nın altındadır. Ama ispat yalnızca düzeylerin karşılaştırılabildiğini ve sonsuza kadar azalmadığını kullandı. Oyunun durumları da bu özelliği taşır, bu yüzden ikinci bir oyunda düzey olarak kullanılabilirler. İkinci oyunun bir kutusunun düzeyi $\omega^\omega$'nın altındaki bir ordinaldir ve bu oyunun bir durumu, $\omega^{\omega^\omega}$'nın altındaki bir ordinaldir. İkinci oyunun durumları üçüncü oyunun düzeyleridir ve bu böyle sürer. Bu sıradaki oyunların en az birinde ortaya çıkan ordinaller, $\varepsilon_0$'ın altındaki ordinallerdir.
+Düzeyler doğal sayı olduğu için @eq:onot-state içindeki bütün ordinaller $\omega^\omega$'nın altındadır. Ama ispat yalnızca düzeylerin karşılaştırılabildiğini ve sonsuza kadar azalmadığını kullandı. Oyunun durumları da bu özelliği taşır, bu yüzden ikinci bir oyunda düzey olarak kullanılabilirler. İkinci oyunun bir kutusunun düzeyi $\omega^\omega$'nın altındaki bir ordinaldir ve bu oyunun bir durumu, $\omega^{\omega^\omega}$'nın altındaki bir ordinaldir. İkinci oyunun durumları üçüncü oyunun düzeyleridir ve bu böyle sürer. Bu oyun dizisinin en az bir oyununda ortaya çıkan ordinaller, $\varepsilon_0$'ın altındaki ordinallerdir.
 
 Bu nesnelerin her biri sonludur: Bir kutu, kutulardan oluşan bir liste tutar; bu kutular da kutu listeleri tutar ve en içteki listeler boştur. Demek ki onları bir bilgisayara koyabiliriz. Bir sonraki kısım bunu yapar.
 

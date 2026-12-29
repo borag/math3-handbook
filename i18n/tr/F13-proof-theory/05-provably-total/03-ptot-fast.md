@@ -46,7 +46,7 @@ Parçalarına ayrılmış $F_3(1) = 2047$ değeri. Üst satırda $F_2$ iki kez u
 
 $\beta < \alpha$ için $F_\beta(n) < F_\alpha(n)$ olması beklenir. Tablo bunun küçük $n$ için yanlış olduğunu söyler. $3 < \omega$ olduğu hâlde $F_3(1) = 2047$ ve $F_\omega(1) = 7$'dir. Nedeni, $\omega[1] = 2$ olduğundan $F_\omega(1)$'in $F_2(1)$ olmasıdır. $n$ argümanı için $F_\alpha$ fonksiyonu yalnızca $\alpha$'dan $n$ sayısıyla yapılan yürüyüşteki kodları görür. $\alpha = \omega$ ve $n \ge 2$ ise 3 kodu bu yürüyüştedir.
 
-Demek ki karşılaştırma yürüyüşler boyunca yapılır. $\alpha$'dan $n$ sayısıyla yapılan yürüyüş $\beta$'ya uğruyorsa $\alpha \to_n \beta$ yazın. $\beta = \alpha$ da buna dâhildir. Kodların bir $\gamma + \xi$ toplamına, hiçbir şey yutulmuyorsa *normal* denir: ikisinden biri 0'dır ya da $\gamma$'nın son üssü en az $\xi$'nin ilk üssü kadardır.
+Demek ki karşılaştırma yürüyüşler boyunca yapılır. $\alpha$'dan $n$ sayısıyla yapılan yürüyüş $\beta$'ya uğruyorsa $\alpha \to_n \beta$ yazın. $\beta = \alpha$ da buna dâhildir. Kodların bir $\gamma + \xi$ toplamına, hiçbir şey soğurulmuyorsa *normal* denir: ikisinden biri 0'dır ya da $\gamma$'nın son üssü en az $\xi$'nin ilk üssü kadardır.
 
 ::: lemma lem:ptot-walks (Yürüyüşler hakkında olgular) {lean="none: planned in math3-lean with an own type of codes"}
 $n \in \mathbb{N}$ olsun.

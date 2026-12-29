@@ -21,7 +21,7 @@ $C$, $\operatorname{rk}(C) = \rho$ olan bir formül olsun. $\vdash^{\alpha}_{\rh
 ::: proof
 $C$, $X$'siz bir literalse $C$ ya da $\neg C$ yanlıştır. @lem:gent-inversion içindeki madde 5 onu kaldırır ve $\Gamma$'nın, yüksekliği $\alpha$ ya da $\beta$ olan bir türetimi vardır. İkisi de en çok $\alpha \oplus \beta$'dır.
 
-Öbür durumlarda lemma $C$ ve $\neg C$'ye göre simetriktir, çünkü $\alpha \oplus \beta = \beta \oplus \alpha$'dır. Demek ki $\neg C$'nin bir $\neg X(n)$ formülü, bir veya formülü ya da bir $\exists x \, \neg B(x)$ formülü olduğunu varsayabiliriz. Aynı anda bütün $\Gamma$'lar için, $\beta$ üzerinde tümevarım kullanırız.
+Öbür durumlarda lemma $C$ ve $\neg C$'ye göre simetriktir, çünkü $\alpha \oplus \beta = \beta \oplus \alpha$'dır. Demek ki $\neg C$'nin bir $\neg X(n)$ formülü, bir tikel evetleme ya da bir $\exists x \, \neg B(x)$ formülü olduğunu varsayabiliriz. Aynı anda bütün $\Gamma$'lar için, $\beta$ üzerinde tümevarım kullanırız.
 
 *Durum 1: $\Gamma, \neg C$ bir aksiyomdur.* Bunun için $\neg C$'ye gerek yoksa $\Gamma$ bir aksiyomdur. Gerek varsa $\neg C = \neg X(n)$'dir ve $X(n)$, $\Gamma$ içindedir. Bu, $C$ formülüdür. Demek ki $\Gamma, C$, $\Gamma$ sekuentidir ve yüksekliği $\alpha \le \alpha \oplus \beta$'dır.
 
@@ -29,7 +29,7 @@ $C$, $X$'siz bir literalse $C$ ya da $\neg C$ yanlıştır. @lem:gent-inversion 
 
 *Durum 3: esas formül $\neg C$'dir.* $\neg C = \exists x \, \neg B(x)$, dolayısıyla $C = \forall x \, B(x)$ olsun. Zayıflatma sayesinde öncül, bir $n$ için $\Gamma, \neg C, \neg B(n)$'dir ve yüksekliği bir $\beta' < \beta$'dır. Hipotez şunu verir:
 $$ \vdash^{\alpha \oplus \beta'}_{\rho} \Gamma, \neg B(n) . $$
-@lem:gent-inversion içindeki madde 3 gereğince $\vdash^{\alpha}_{\rho} \Gamma, B(n)$ elimizdedir. $B(n)$ üzerinde bir kesme $\Gamma$'yı verir. $B(n)$'nin rankı $\rho - 1$'dir, dolayısıyla kesmeye izin vardır. $0 \le \beta' < \beta$ olduğundan $\alpha$ ve $\alpha \oplus \beta'$ yüksekliklerinin ikisi de $\alpha \oplus \beta$'dan küçüktür. $\neg C$, bir $\neg B_0 \vee \neg B_1$ veya formülüyse öncülde $\neg B_0$ ya da $\neg B_1$ vardır ve terslenmede madde 3'ün yerini madde 2 alır.
+@lem:gent-inversion içindeki madde 3 gereğince $\vdash^{\alpha}_{\rho} \Gamma, B(n)$ elimizdedir. $B(n)$ üzerinde bir kesme $\Gamma$'yı verir. $B(n)$'nin rankı $\rho - 1$'dir, dolayısıyla kesmeye izin vardır. $0 \le \beta' < \beta$ olduğundan $\alpha$ ve $\alpha \oplus \beta'$ yüksekliklerinin ikisi de $\alpha \oplus \beta$'dan küçüktür. $\neg C$, bir $\neg B_0 \vee \neg B_1$ tikel evetlemesiyse öncülde $\neg B_0$ ya da $\neg B_1$ vardır ve terslenmede madde 3'ün yerini madde 2 alır.
 :::
 
 ::: example ex:gent-one-cut ($\forall x \, X(x)$ üzerinde bir kesme)

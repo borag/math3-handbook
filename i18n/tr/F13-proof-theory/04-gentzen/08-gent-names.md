@@ -22,7 +22,7 @@ Küçük bir hile aramayı durdurur. Sonsuz dallı hesapta bir kurala daha, *yin
 
 ## Adlar ve parçaları
 
-Bir ve formülü olan ya da $\forall$ ile başlayan bir $C$ formülü için $C_k$, $k$ numaralı parçası olsun: $C = C_0 \wedge C_1$ ise $k$, 0 ya da 1'dir; $C = \forall x \, B(x)$ ise $C_k = B(k)$'dir. O zaman $\neg C$ bir veya formülü ya da $\exists$ ile başlayan bir formüldür ve parçaları $\neg C_k$'lerdir.
+Bir tümel evetleme olan ya da $\forall$ ile başlayan bir $C$ formülü için $C_k$, $k$ numaralı parçası olsun: $C = C_0 \wedge C_1$ ise $k$, 0 ya da 1'dir; $C = \forall x \, B(x)$ ise $C_k = B(k)$'dir. O zaman $\neg C$ bir tikel evetleme ya da $\exists$ ile başlayan bir formüldür ve parçaları $\neg C_k$'lerdir.
 
 ::: definition def:gent-names (Adlar) {lean="none: the program in examples/F13/omegaproofs has the names as a Go type, and there is no version in Lean yet"}
 *Ad*, sonlu bir $h$ ifadesidir. Bir $\operatorname{End}(h)$ son sekuenti, bir $o(h)$ kodu ve kesme rankını sınırlayan bir $c(h)$ sayısı vardır. Esas formülü ya da kesme formülüyle birlikte bir $\operatorname{rule}(h)$ son kuralı ve bu kuralın öncülleri için $h[n]$ parçaları vardır. *Temel adlar* şu tablodadır.
@@ -41,8 +41,8 @@ $h_0$ ve $h_1$ adsa, bir kuralla atılan bir adım daha için $\mathsf{And}(h_0,
 
 Adlar üzerinde üç *işlem* vardır.
 
-1. *Terslenme* $\mathsf{I}_C^k(h)$; burada $C$ bir ve formülüdür ya da $\forall$ ile başlar. Son sekuentte $C_k$ ve $\operatorname{End}(h)$'nin $C$ dışındaki bütün formülleri vardır; $o$ ve $c$, $h$'ninkilerdir. $\operatorname{rule}(h)$'nin esas formülü $C$ ise son kural, parçası $\mathsf{I}_C^k(h[k])$ olan bir yinelemedir. Öbür bütün durumlarda son kural $\operatorname{rule}(h)$'dir ve parçaları $\mathsf{I}_C^k(h[n])$'lerdir.
-2. *İndirgeme* $\mathsf{R}_C(h_0, h_1)$; burada $C$ bir ve formülü, $\forall$ ile başlayan bir formül, bir $X(m)$ literali ya da $X$'siz bir doğru literaldir. Son sekuentinde $\operatorname{End}(h_0)$'ın $C$ dışındaki formülleri ve $\operatorname{End}(h_1)$'in $\neg C$ dışındaki formülleri vardır. Şöyle tanımlarız:
+1. *Terslenme* $\mathsf{I}_C^k(h)$; burada $C$ bir tümel evetlemedir ya da $\forall$ ile başlar. Son sekuentte $C_k$ ve $\operatorname{End}(h)$'nin $C$ dışındaki bütün formülleri vardır; $o$ ve $c$, $h$'ninkilerdir. $\operatorname{rule}(h)$'nin esas formülü $C$ ise son kural, parçası $\mathsf{I}_C^k(h[k])$ olan bir yinelemedir. Öbür bütün durumlarda son kural $\operatorname{rule}(h)$'dir ve parçaları $\mathsf{I}_C^k(h[n])$'lerdir.
+2. *İndirgeme* $\mathsf{R}_C(h_0, h_1)$; burada $C$ bir tümel evetleme, $\forall$ ile başlayan bir formül, bir $X(m)$ literali ya da $X$'siz bir doğru literaldir. Son sekuentinde $\operatorname{End}(h_0)$'ın $C$ dışındaki formülleri ve $\operatorname{End}(h_1)$'in $\neg C$ dışındaki formülleri vardır. Şöyle tanımlarız:
 $$ o = o(h_0) \oplus o(h_1) , \qquad c = \max \bigl( c(h_0), c(h_1), \operatorname{rk}(C) \bigr) . $$
 Son kural, şu durumlardan uygun olan ilkinden gelir.
 
@@ -138,7 +138,7 @@ Demek ki $\mathsf{PRA}$, $d$ için iniş ilkesiyle (@def:onot-descent) birlikte 
 :::
 
 ::: proof
-$p$, $0 = 1$'in $\mathsf{PA}$ içindeki bir ispatı olsun. @prop:gent-calculus sonrasındaki not gereğince ilkel özyinelemeli bir fonksiyon, $\mathsf{PA}$'nın $B_1, \dots, B_k$ aksiyomlarını ve $\neg B_1, \dots, \neg B_k, 0 = 1$'in sonlu bir $e$ türetimini bulur. $\sigma$, $e$ içinde geçen her serbest değişkenin yerine 0 koysun. @thm:gent-embedding ispatındaki gibi, $\mathsf{T}(B_j)$ ve $\mathsf{Ind}(B_j)$ adlarıyla aksiyomları birbiri ardından kesin. Bu, son sekuentinde $\bar{0} = \bar{1}$'den başka formül olmayan bir $g$ adı verir. Şimdi şöyle tanımlayın:
+$p$, $0 = 1$'in $\mathsf{PA}$ içindeki bir ispatı olsun. @prop:gent-calculus sonrasındaki açıklama gereğince ilkel özyinelemeli bir fonksiyon, $\mathsf{PA}$'nın $B_1, \dots, B_k$ aksiyomlarını ve $\neg B_1, \dots, \neg B_k, 0 = 1$'in sonlu bir $e$ türetimini bulur. $\sigma$, $e$ içinde geçen her serbest değişkenin yerine 0 koysun. @thm:gent-embedding ispatındaki gibi, $\mathsf{T}(B_j)$ ve $\mathsf{Ind}(B_j)$ adlarıyla aksiyomları birbiri ardından kesin. Bu, son sekuentinde $\bar{0} = \bar{1}$'den başka formül olmayan bir $g$ adı verir. Şimdi şöyle tanımlayın:
 $$ h_0 = \mathsf{E} \cdots \mathsf{E} \, g \;\; \text{burada } c(g) \text{ tane } \mathsf{E} , \qquad h_{i + 1} = h_i[0] , \qquad d(p, i) = o(h_i) . $$
 $p$, $0 = 1$'in bir ispatı değilse $d(p, i) = 0$ olsun. @thm:gent-names gereğince $d$ ilkel özyinelemelidir.
 

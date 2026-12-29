@@ -72,7 +72,7 @@ Demek ki kodlar, @def:onot-code içindeki sıralamayla, tipi $\varepsilon_0$ ola
 ::: proof
 Ordinaller hakkında bir olguya ihtiyacımız var. $\xi < \omega^\gamma$ ve $\eta < \omega^\gamma$ ise, @prop:oar-add-laws içindeki madde 3 ve @lem:oar-absorb gereğince $\xi + \eta < \xi + \omega^\gamma = \omega^\gamma$ olur. Dolayısıyla $\omega^\gamma$'nın altındaki ordinallerin sonlu bir toplamı $\omega^\gamma$'nın altındadır.
 
-*Madde 1.* $a < b$ ise $o(a) < o(b)$ olduğunu göstermek yeterlidir. O zaman $b < a$ ise $o(b) < o(a)$, $a = b$ ise $o(a) = o(b)$ olur. Her iki yanda da üç durumdan tam olarak biri geçerlidir, bu yüzden gerektirmeler tersine çevrilebilir.
+*Madde 1.* $a < b$ ise $o(a) < o(b)$ olduğunu göstermek yeterlidir. O zaman $b < a$ ise $o(b) < o(a)$, $a = b$ ise $o(a) = o(b)$ olur. Her iki yanda da üç durumdan tam olarak biri geçerlidir, bu yüzden koşullu önermeler tersine çevrilebilir.
 
 $a$ ve $b$ içindeki $\omega$ sembollerinin toplam sayısı üzerinde tümevarım kullanırız. $a < b$ olsun ve üsleri $a_1, \dots, a_k$ ve $b_1, \dots, b_l$ olsun.
 
@@ -90,7 +90,7 @@ bir koddur ve değeri $\alpha$'dır. Madde 1 gereğince başka hiçbir kodun de�
 Demek ki $o$, kodlardan $\varepsilon_0$'ın altındaki ordinaller üzerine birebir bir dönüşümdür ve sırayı korur.
 :::
 
-İspat, bir kodun üslerinin artmadığını kullandı. Bu koşul yalnızca teklik için gerekli değildir.
+İspat, bir kodun üslerinin artmadığını kullandı. Bu koşul yalnızca teklik için değil, başka nedenlerle de gereklidir.
 
 ::: pitfall pit:onot-falling (Bütün ifadeler)
 @def:onot-code içindeki sıralama, kod olmayanlar da dahil olmak üzere bütün ifadeleri karşılaştırır. Bütün ifadeler üzerinde yine bir doğrusal sıralamadır, ama bir iyi sıralama değildir:

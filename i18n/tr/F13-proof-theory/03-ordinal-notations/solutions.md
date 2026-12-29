@@ -224,7 +224,7 @@ $\pi$, @eq:rgm-pairing içindeki eşleme fonksiyonu olsun. Her tek sayı, tam ol
 - $P_e$, $e$ girdisinde tam olarak $t$ adımdan sonra duruyorsa $2 \pi(e, t) + 1$'in anahtarı $(e, 1)$'dir;
 - öbür bütün durumlarda $2s + 1$'in anahtarı $(s, 2)$'dir.
 
-Anahtarlar hesaplanabilirdir, çünkü $P_e$, $t$ adım çalıştırılabilir. İki sayının anahtarı hiçbir zaman aynı değildir: Bir program en çok bir $t$ adım sayısından sonra durur. $x$'in anahtarı, önce birinci bileşene, sonra ikincisine göre, $y$'nin anahtarından önce geliyorsa $x \sqsubset y$ olsun. Bu, hesaplanabilir bir doğrusal sıralamadır. Her $e$ için, birinci bileşeni $e$ olan en az bir, en çok üç anahtar vardır. Demek ki sıralamanın sonsuz sayıda elemanı vardır ve her elemandan önce yalnızca sonlu sayıda eleman gelir. Tip $\omega$'dır.
+Anahtarlar hesaplanabilirdir, çünkü $P_e$, $t$ adım çalıştırılabilir. İki sayının anahtarı hiçbir zaman aynı değildir: Bir program, en çok bir tane $t$ sayısı için tam olarak $t$ adımdan sonra durur. $x$'in anahtarı, önce birinci bileşene, sonra ikincisine göre, $y$'nin anahtarından önce geliyorsa $x \sqsubset y$ olsun. Bu, hesaplanabilir bir doğrusal sıralamadır. Her $e$ için, birinci bileşeni $e$ olan en az bir, en çok üç anahtar vardır. Demek ki sıralamanın sonsuz sayıda elemanı vardır ve her elemandan önce yalnızca sonlu sayıda eleman gelir. Tip $\omega$'dır.
 
 Bir programın sonraki elemanı bulduğunu varsayalım. $e$ verilsin. Program $2e$'den sonraki $y$ elemanını hesaplar, biz de $y$'nin anahtarını hesaplarız. $P_e$, $e$'de durursa bir sayının anahtarı $(e, 1)$'dir ve bu sayı $y$'dir. Durmazsa $y$'nin anahtarı $(e, 1)$ değildir. Demek ki $K$ kümesine karar verebilirdik ve bu, @thm:halt-halting ile çelişir.
 :::

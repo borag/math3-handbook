@@ -28,7 +28,7 @@ $\mathsf{PRA}$ bütün kodlar için şunları ispatlar:
 *Madde 3.* $\xi'$, $\delta$'nın birinci üssü olsun ve $n$, terim sayısının bir fazlası olsun. $\delta \prec \omega^\xi$'den $\xi' \prec \xi$ elde ederiz. $\delta$'nın hiçbir üssü $\xi'$'nün üstünde değildir. $\delta$ ile $\omega^{\xi'} \cdot n$'yi soldan başlayarak karşılaştırın. İlk farkta $\delta$'nın üssü daha küçüktür ya da $\delta$ bitmiştir.
 :::
 
-## Sıçrama
+## Gentzen sıçraması
 
 $A$'nın $\eta + \omega^\xi$'nin altında geçerli olduğunu ispatlamanın bilinen yolu, oraya $\eta$'dan adım adım gitmektir. Fikir, adımın kendisine bakmaktır. Hangi $\xi$ için her zaman $\omega^\xi$ uzunluğunda bir mesafe daha ilerleyebiliriz?
 
@@ -40,11 +40,11 @@ Bu $A'$ formülüne $A$'nın **Gentzen sıçraması** (Gentzen jump) denir. Şun
 $A'(\xi)$ formülü, herhangi bir $\eta$'dan $\eta + \omega^\xi$'ye bir sıçramaya izin verir. $A'(\xi)$'nin ispatı, $\eta + \omega^\xi$'nin altında bir $\zeta$ hedefi alır. Uzunluğu $\omega^{\xi'}$ olan $n$ sıçramanın hedefi geçtiği daha küçük bir $\xi'$ ve bir $n$ sayısı vardır.
 :::
 
-::: example ex:gent-jump-two (Küçük üsler için sıçrama)
+::: example ex:gent-jump-two (Küçük üsler için Gentzen sıçraması)
 $A'(0)$ şunu söyler: $A$, $\eta$'nın altındaki bütün kodlar için geçerliyse $\eta$ için de geçerlidir, çünkü $\omega^0 = 1$'dir. Bu, başka sözlerle $\mathrm{Prog}(A)$'dır. $A'(1)$ şunu söyler: $A$, $\eta$'nın altında geçerliyse $\eta + \omega$'nın altında, yani $\eta, \eta + 1, \eta + 2, \dots$ için de geçerlidir. $A'(2)$ şunu söyler: $A$, $\eta$'nın altında geçerliyse $\eta + \omega^2$'nin altında, yani uzunluğu $\omega$ olan sonsuz sayıda blok daha için de geçerlidir. $\eta$ kodu keyfîdir. Bu yüzden $A'(1)$, $\eta + \omega$ yerinde yeniden kullanılabilir ve $A'(1)$'den $A'(2)$'ye böyle varılır.
 :::
 
-::: lemma lem:gent-jump (Gentzen'in sıçraması) {lean="none: Mathlib has no Peano arithmetic with its proofs"}
+::: lemma lem:gent-jump (Gentzen sıçraması) {lean="none: Mathlib has no Peano arithmetic with its proofs"}
 $\mathcal{L}_A(X)$'in her $A(x)$ formülü için $\mathsf{PA}(X)$ teorisi şunları ispatlar:
 
 1. $\mathrm{Prog}(A) \rightarrow \mathrm{Prog}(A')$;
@@ -77,10 +77,10 @@ $e_0 = \omega$ ve $e_{k + 1} = \omega^{e_k}$ olsun. $\mathrm{TI}(e_k, A)$'nın h
 Her $\alpha$ kodu en az bir $e_k$'nin altındadır, çünkü $\varepsilon_0$, $e_k$'lerin supremumudur (@prop:oar-epsilon-zero). Teori, doğru ve kapalı $\alpha \prec e_k$ formülünü @lem:hilp-computes gereğince ispatlar. Sıralamanın geçişkenliği gereğince $\mathrm{TI}(e_k, A)$, $\mathrm{TI}(\alpha, A)$'yı gerektirir.
 :::
 
-Bu ispattaki $k$ üzerinde tümevarım bizimdir, $\mathsf{PA}$'nın içinde değildir. Her $k$ için $\mathsf{PA}$ içinde $\mathrm{TI}(e_k, A)$'nın bir ispatı vardır ve bu ispat, $k$ sıçramayla kurulan bir formül için olağan tümevarımı kullanır. Bu ispatların, $\mathsf{PA}$'nın bütün $k$ için tek bir cümlede söyleyebileceği ortak bir biçimi yoktur, çünkü $A, A', A'', \dots$ formülleri gittikçe karmaşıklaşır. $A$, $n \ge 1$ olan bir $\Pi_n$ formülüyse $A'$, bir $\Pi_{n + 1}$ formülüne denktir (@exr:gent-jump-quantifiers).
+Bu ispattaki $k$ üzerinde tümevarım bizimdir, $\mathsf{PA}$'nın içinde değildir. Her $k$ için $\mathsf{PA}$ içinde $\mathrm{TI}(e_k, A)$'nın bir ispatı vardır ve bu ispat, $k$ Gentzen sıçramasıyla kurulan bir formül için olağan tümevarımı kullanır. Bu ispatların, $\mathsf{PA}$'nın bütün $k$ için tek bir cümlede söyleyebileceği ortak bir biçimi yoktur, çünkü $A, A', A'', \dots$ formülleri gittikçe karmaşıklaşır. $A$, $n \ge 1$ olan bir $\Pi_n$ formülüyse $A'$, bir $\Pi_{n + 1}$ formülüne denktir (@exr:gent-jump-quantifiers).
 
 ::: example ex:gent-omega-square (Adım adım $\mathrm{TI}(\omega^2, A)$)
-Sıçrama sayesinde $A$ için $\omega^2$'ye kadar sonlu ötesi tümevarım, $A'$ için 2'ye kadar olandan çıkar. Yalnızca $A'(0)$, $A'(1)$ ve $A'(2)$'ye ihtiyacımız vardır. İspatı $\mathsf{PA}(X)$ içinde, genel lemmayı kullanmadan yazalım.
+Gentzen sıçraması sayesinde $A$ için $\omega^2$'ye kadar sonlu ötesi tümevarım, $A'$ için 2'ye kadar olandan çıkar. Yalnızca $A'(0)$, $A'(1)$ ve $A'(2)$'ye ihtiyacımız vardır. İspatı $\mathsf{PA}(X)$ içinde, genel lemmayı kullanmadan yazalım.
 
 1. $\mathrm{Prog}(A)$'yı varsayalım.
 2. *$A'(0)$.* $A$, $\eta$'nın altında geçerliyse adım 1 gereğince $A(\eta)$ geçerlidir. Demek ki $A$, $\eta + 1$'in altında geçerlidir.
@@ -99,12 +99,12 @@ $\mathsf{PA}(X)$'in ispat teorisi ordinali $\varepsilon_0$'dır. Tanımdaki supr
 @thm:gent-ordinal gereğince tanımdaki her sıralamanın tipi $\varepsilon_0$'ın altındadır. Demek ki ordinal en çok $\varepsilon_0$'dır ve $\varepsilon_0$ ise ona ulaşılmaz. Şimdi $\alpha$, $\alpha \ne 0$ olan bir kod olsun. $\prec_\alpha$ bağıntısı ilkel özyinelemelidir. $\alpha$'nın altındaki kodların bir iyi sıralamasıdır ve @thm:onot-order-type gereğince tipi $\alpha$'dır. @thm:gent-lower gereğince $\mathsf{PA}(X)$, $B(x) = (x \prec \alpha \rightarrow X(x))$ formülü için $\mathrm{TI}(\alpha, B)$'yi ispatlar. @lem:gent-two-forms gereğince $\mathrm{TI}_{\prec_\alpha}(X)$'i ispatlar. Demek ki $0 < \alpha < \varepsilon_0$ olan her $\alpha$ ordinali bu tiplerden biridir.
 :::
 
-İki yarı aralıksız birbirine uyar. Üst sınır, her kesme rankının bedelinin bir üstel ifade olduğu kesme elemesinden geldi. Alt sınır, her üstel ifadenin bedelinin, tümevarım formülünde bir niceleyici daha olduğu sıçramadan geldi. İki bedel aynı şeydir. @thm:gent-cut-elimination ve @thm:gent-boundedness gereğince $\mathrm{TI}(e_k, X)$'in bir ispatı, rankı $k$ ile büyüyen kesmeler gerektirir. Yukarıdaki ispatta bunlar vardır: Bunlar, $X$'ten $1, 2, \dots, k$ sıçramayla ortaya çıkan formüller üzerindeki kesmelerdir.
+İki yarı aralıksız birbirine uyar. Üst sınır, her kesme rankının bedelinin bir üstel ifade olduğu kesme elemesinden geldi. Alt sınır, her üstel ifadenin bedelinin, tümevarım formülünde bir niceleyici daha olduğu Gentzen sıçramasından geldi. İki bedel aynı şeydir. @thm:gent-cut-elimination ve @thm:gent-boundedness gereğince $\mathrm{TI}(e_k, X)$'in bir ispatı, rankı $k$ ile büyüyen kesmeler gerektirir. Yukarıdaki ispatta bunlar vardır: Bunlar, $X$'ten $1, 2, \dots, k$ Gentzen sıçramasıyla ortaya çıkan formüller üzerindeki kesmelerdir.
 
 ::: check chk:gent-jump
 
 1. $A'(1)$'i ve $\mathrm{TI}(1, A')$'nü sözle yazın. $A$ için sonlu ötesi tümevarımın hangi durumu çıkar?
 2. $A(x)$, $x = x$ formülü olsun. $A'(\xi)$ formüllerinden hangileri doğrudur?
-3. @thm:gent-lower ispatı $\alpha = \omega^{\omega^\omega} + 1$ için kaç sıçrama kullanır?
+3. @thm:gent-lower ispatı $\alpha = \omega^{\omega^\omega} + 1$ için kaç Gentzen sıçraması kullanır?
 4. @lem:gent-jump içindeki madde 1 olağan tümevarımı nerede ve hangi formül için kullanır?
 :::

@@ -12,7 +12,7 @@ reviewed_by: ""
 - $\mathsf{PA}(X)$'in her teoreminin, yüksekliği bir $\omega + m$ ve kesme rankı sonlu olan sonsuz dallı bir türetimi vardır (@thm:gent-embedding).
 - Kesme elemesinin bir adımı kesme rankını bir azaltır ve yüksekliği $\alpha$'dan $2^\alpha$'ya çıkarır (@thm:gent-cut-elimination). Demek ki her teoremin, yüksekliği $\varepsilon_0$'ın altında olan kesmesiz bir türetimi vardır (@cor:gent-below-epsilon).
 - Yüksekliği $\alpha$ olan kesmesiz bir türetim, bir sıralamada yalnızca $2^\alpha$'nın altındaki yerlere ulaşır (@thm:gent-boundedness). Demek ki $\mathsf{PA}(X)$'in ispatladığı iyi sıralamalar $\varepsilon_0$'dan kısadır (@thm:gent-ordinal).
-- Sıçrama sayesinde, daha karmaşık bir formül için $\alpha$'ya kadar tümevarım, basit bir formül için $\omega^\alpha$'ya kadar tümevarım verir (@lem:gent-jump). Demek ki $\mathsf{PA}$ her koda kadar sonlu ötesi tümevarımı ispatlar (@thm:gent-lower) ve ordinali $\varepsilon_0$'dır (@cor:gent-ordinal-of-pa).
+- Gentzen sıçraması sayesinde, daha karmaşık bir formül için $\alpha$'ya kadar tümevarım, basit bir formül için $\omega^\alpha$'ya kadar tümevarım verir (@lem:gent-jump). Demek ki $\mathsf{PA}$ her koda kadar sonlu ötesi tümevarımı ispatlar (@thm:gent-lower) ve ordinali $\varepsilon_0$'dır (@cor:gent-ordinal-of-pa).
 - Sonsuz dallı türetimlerin sonlu adları vardır. İlkel özyinelemeli bir fonksiyon bir adın son kuralını ve parçalarını hesaplar ve parçaların ordinalleri daha küçüktür (@thm:gent-names).
 - $\mathsf{PRA}$, $0 = 1$'in $\mathsf{PA}$ içindeki bir ispatının sonsuza kadar azalan bir kod dizisi vereceğini ispatlar. Demek ki tek bir iniş ilkesi $\mathrm{Con}_{\mathsf{PA}}$'yı gerektirir (@thm:gent-consistency) ve $\mathsf{PA}$, tutarlıysa bu ilkeyi ispatlamaz (@cor:gent-not-provable).
 

@@ -253,8 +253,8 @@ $$ \mathsf{PA} \vdash \forall x \, \exists s \, \bigl( \mathrm{Run}(\bar{e}, x, 
 
 ::: solution exr:ptot-one-program
 
-1. $e$, $x$'te duruyorsa çalışmanın kodu bir $s$ sayısıdır ve $\mathsf{PRA}$, bunun bir çalışmanın kodu olduğunu bir hesaplamayla ispatlar. Demek ki $\mathsf{PA}$, $A$'yı ve onunla birlikte $A$ ile biten her gerektirmeyi ispatlar. Öbür yön için $\mathsf{PA}$'nın $\Box_{\mathsf{PA}} A \rightarrow A$'yı ispatladığını varsayalım. Löb teoremi gereğince $\mathsf{PA}$, $A$'yı ispatlar. (F5'te ispatlanabilirlik için başka bir formül vardır. Ama oradaki ispat yalnızca köşegen lemmasını ve üç türetilebilirlik koşulunu gerektirir. $\Box_{\mathsf{PA}}$ için bunları @lem:hilp-diagonal ve @cor:hilp-derivability verir.) $\mathsf{PA}$'nın teoremleri doğrudur, demek ki $e$, $x$'te durur.
-2. Sonsuza kadar çalışan bir program ve 0 girdisini alın. 1. madde gereğince $\mathsf{PA}$ bu program için gerektirmeyi ispatlamaz. Ama gerektirme $\mathrm{Rfn}_{\mathsf{PA}}$'dan çıkar. Demek ki $\mathsf{PA}$, $\mathrm{Rfn}_{\mathsf{PA}}$'yı ispatlamaz. Burada ikinci eksiklik teoreminin yerini Löb teoremi alır.
+1. $e$, $x$'te duruyorsa çalışmanın kodu bir $s$ sayısıdır ve $\mathsf{PRA}$, bunun bir çalışmanın kodu olduğunu bir hesaplamayla ispatlar. Demek ki $\mathsf{PA}$, $A$'yı ve onunla birlikte $A$ ile biten her koşullu önermeyi ispatlar. Öbür yön için $\mathsf{PA}$'nın $\Box_{\mathsf{PA}} A \rightarrow A$'yı ispatladığını varsayalım. Löb teoremi gereğince $\mathsf{PA}$, $A$'yı ispatlar. (F5'te ispatlanabilirlik için başka bir formül vardır. Ama oradaki ispat yalnızca köşegen lemmasını ve üç türetilebilirlik koşulunu gerektirir. $\Box_{\mathsf{PA}}$ için bunları @lem:hilp-diagonal ve @cor:hilp-derivability verir.) $\mathsf{PA}$'nın teoremleri doğrudur, demek ki $e$, $x$'te durur.
+2. Sonsuza kadar çalışan bir program ve 0 girdisini alın. 1. madde gereğince $\mathsf{PA}$ bu program için koşullu önermeyi ispatlamaz. Ama koşullu önerme $\mathrm{Rfn}_{\mathsf{PA}}$'dan çıkar. Demek ki $\mathsf{PA}$, $\mathrm{Rfn}_{\mathsf{PA}}$'yı ispatlamaz. Burada ikinci eksiklik teoreminin yerini Löb teoremi alır.
 :::
 
 ::: solution exr:ptot-totality-consistency
