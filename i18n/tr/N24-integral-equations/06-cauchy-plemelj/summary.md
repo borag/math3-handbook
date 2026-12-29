@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-- $C^2$ sınıfından bir kapalı eğri üzerinde $|\tau - t|$ uzaklığı parametrelerin farkıyla, bir normal üzerindeki bir noktaya uzaklık ise $|\sigma - s| + |\rho|$ ile karşılaştırılabilir (@lem:plem-chord-arc). Demek ki $C^\alpha(\Gamma)$ sınıfı parametreden okunabilir. Çekirdeğinin zayıf tekilliği olan bir operatör, sınırlı fonksiyonları Hölder sürekli yapar (@prop:plem-weak-kernel).
+- $C^2$ sınıfından bir kapalı eğri üzerinde $|\tau - t|$ uzaklığı parametrelerin farkıyla, bir normal üzerindeki bir noktaya uzaklık ise $|\sigma - s| + |\rho|$ ile karşılaştırılabilir (@lem:plem-chord-arc). Demek ki $C^\alpha(\Gamma)$ sınıfı parametreden okunabilir. Çekirdeğinde zayıf tekillik olan bir operatör, sınırlı fonksiyonları Hölder sürekli yapar (@prop:plem-weak-kernel).
 - $\varphi \in C^\alpha(\Gamma)$ için, boşluk küçük hatalar farkıyla simetrikse $S\varphi(t) = \frac{1}{\pi i} \operatorname{PV} \int_\Gamma \frac{\varphi(\tau)}{\tau - t} \, d\tau$ integrali vardır ve $S1 = 1$'dir. Boşluğun iki tarafının uzunluklarının oranının limiti 1'den farklıysa $\varphi(t)$'li bir ek terim ortaya çıkar (@prop:plem-principal-value).
 - $\Phi = C\varphi$ Cauchy integralinin $\Gamma$ üzerinde iki taraftan limitleri vardır; $\Phi^+ - \Phi^- = \varphi$ ve $\Phi^+ + \Phi^- = S\varphi$'dir (@thm:plem-sokhotski-plemelj). İspat için $\varphi$'nin en yakın noktadaki değeri çıkarılır. Aynı çıkarma, $\Phi$'yi $\Gamma$'nın yakınında hesaplanabilir yapar (@alg:plem-near).
 - $0 < \alpha < 1$ için $S$ operatörü $C^\alpha(\Gamma)$'yı kendi içine gönderir ve $\Phi$ her tarafta $\Gamma$'ya kadar Hölder süreklidir (@thm:plem-privalov). $\alpha = 1$ için ve sürekli fonksiyonlar için bu yanlıştır.
