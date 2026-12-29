@@ -7227,7 +7227,7 @@ Terms that the plan homes, by chapter, with the other words that recur.
 
 These words were decided from the plan (docs/plan/92_c17.md) and compared with the registry and with the Vietnamese pages of C4 and N7. They hold for the whole volume. The words of those volumes stay: tập cực (polar set), nón đối ngẫu (dual cone), dưới gradient (subgradient), dưới vi phân (subdifferential), hàm liên hợp (conjugate), trên đồ thị (epigraph), hàm chỉ của một tập (indicator function), khe đối ngẫu (duality gap), đối ngẫu mạnh (strong duality), toán tử gần kề (proximal operator), bao Moreau (Moreau envelope), không giãn chặt (firmly nonexpansive), hàm chắn (barrier), tự tương hợp (self-concordant), đường trung tâm (central path), phương pháp bám đường (path-following method), độ giảm Newton (Newton decrement), quy hoạch nửa xác định (semidefinite program), nón tiếp xúc (tangent cone) and nón pháp tuyến (normal cone).
 
-These words have no firm source and wait for a native reader (#2560): infimal convolution, recession cone, quasi-relative interior, coderivative, metric regularity, epi-convergence, spindle, spectrahedron, facial reduction, exposing vector, nice cone, singularity degree, hyperbolicity cone, derivative cone, universal barrier, entropic barrier, self-scaled barrier, subreflexive, regularly convex and partially finite convex program.
+These words have no firm source and wait for a native reader (#2560): infimal convolution, recession cone, quasi-relative interior, coderivative, metric regularity, epi-convergence, spindle, spectrahedron, facial reduction, exposing vector, nice cone, singularity degree, hyperbolicity cone, derivative cone, universal barrier, entropic barrier, self-scaled barrier, subreflexive, regularly convex, partially finite convex program, hemicontinuous, demiclosedness principle and governing sequence.
 
 Words that need a choice:
 
@@ -7296,6 +7296,11 @@ Terms that the plan homes, by chapter.
 | 5 | resolvent of a monotone operator; Yosida approximation; Fejér monotone sequence | giải thức của toán tử đơn điệu; xấp xỉ Yosida; dãy đơn điệu Fejér |
 | 5 | averaged operator; Krasnosel'skiĭ-Mann iteration; proximal point algorithm | toán tử trung bình hóa; phép lặp Krasnosel'skiĭ-Mann; thuật toán điểm gần kề |
 | 5 | Douglas-Rachford splitting; gradient flow of a convex function | phép tách Douglas-Rachford; dòng gradient của hàm lồi |
+| 5 | hemicontinuous; locally bounded; single-valued | hemi-liên tục; bị chặn địa phương; đơn trị |
+| 5 | coercive operator; coercive function; inclusion $0 \in A x$; zero of an operator | toán tử cưỡng bức; hàm bức; bao hàm thức $0 \in A x$; không điểm của toán tử |
+| 5 | reflected resolvent; governing sequence; shadow sequence; merged sequence | giải thức phản xạ; dãy chính; dãy bóng; dãy trộn |
+| 5 | weak cluster point; demiclosedness principle; element of least norm | điểm tụ yếu; nguyên lý nửa đóng; phần tử có chuẩn nhỏ nhất |
+| 5 | explicit step; implicit step; ramp; to credit to | bước hiện; bước ẩn; hàm dốc; ghi công cho |
 | 6 | generalized directional derivative; Clarke subdifferential; Fréchet normal cone | đạo hàm theo hướng suy rộng; dưới vi phân Clarke; nón pháp tuyến Fréchet |
 | 6 | limiting normal cone; limiting subdifferential; extremal principle for closed sets | nón pháp tuyến giới hạn; dưới vi phân giới hạn; nguyên lý cực trị cho các tập đóng |
 | 6 | metric regularity; Lyusternik-Graves theorem; coderivative; epi-convergence | tính chính quy mêtric; định lý Lyusternik-Graves; đối đạo hàm; hội tụ trên đồ thị |
