@@ -41,7 +41,7 @@ Modülü her $T$ için en çok $2B\varepsilon$'dur. $k(v) \frac{\sin Tv}{v}$'nin
 
 Sınırlı değişim varsayımı yereldir, $f$'nin büyüklüğü üzerine olan varsayım ise bütün yarı doğru içindir. $F$ doğru üzerinde mutlak integrallenebilirse hiçbir yerel varsayım gerekmez. Fourier ters çevirmesi ($y = 2\pi\xi$ ile @thm:ftr-inversion) gereğince
 $$ f(t) = \frac{1}{2\pi i} \int_{c - i\infty}^{c + i\infty} e^{st} F(s) \, ds $$ {#eq:lopc-absolute-inversion}
-eşitliği hemen hemen her $t$ için ve $f$'nin sürekli olduğu her $t$'de geçerlidir.
+eşitliği hemen her $t$ için ve $f$'nin sürekli olduğu her $t$'de geçerlidir.
 
 ## Bir sıçramada
 

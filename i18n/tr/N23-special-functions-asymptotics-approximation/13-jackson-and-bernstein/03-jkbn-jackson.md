@@ -51,7 +51,7 @@ $$ \int_0^{2\pi} |B(t) - \tau(t)| \, dt = \frac{\pi^2}{2N} . $$
 *$B$ ile integral.* $s$ işareti $(\frac{2j\pi}{N}, \frac{(2j+1)\pi}{N})$ üzerinde $1$, aynı uzunluktaki sonraki aralıkta $-1$'dir. Orada $B$, $\frac{\pi}{2N}$ kadar küçüktür. $0 \le j < N$ üzerinden toplarız:
 $$ \int_0^{2\pi} B(t) \, s(t) \, dt = N \cdot \frac{\pi}{2N} \cdot \frac{\pi}{N} = \frac{\pi^2}{2N} . $$
 
-*$\tau$'nun seçimi.* $1 \le j \le n$ için $\frac{j\pi}{N}$'de $\tau = B$ olan bir $\tau(t) = \sum_{k=1}^n b_k \sin kt$ arıyoruz. $\tau(t) / \sin t$ bölümü, $\cos t$'ye göre derecesi en çok $n - 1$ olan herhangi bir polinom olabilir. Demek ki bu, $n$ farklı $\cos \frac{j\pi}{N}$ noktasında bir interpolasyondur ve $\tau$ vardır. $n = 0$ için $\tau = 0$ alırız.
+*$\tau$'nun seçimi.* $1 \le j \le n$ için $\frac{j\pi}{N}$'de $\tau = B$ olan bir $\tau(t) = \sum_{k=1}^n b_k \sin kt$ arıyoruz. $\tau(t) / \sin t$ oranı, $\cos t$'ye göre derecesi en çok $n - 1$ olan herhangi bir polinom olabilir. Demek ki bu, $n$ farklı $\cos \frac{j\pi}{N}$ noktasında bir interpolasyondur ve $\tau$ vardır. $n = 0$ için $\tau = 0$ alırız.
 
 *İşaretler.* $(0, 2\pi)$ üzerinde $g = B - \tau$ olsun. $g(2\pi - t) = -g(t)$ olduğundan $g$ fonksiyonu, $1 \le j \le 2n + 1$ olan $2n + 1$ tane $\frac{j\pi}{N}$ noktasında 0'dır. $g$'nin başka bir sıfırı olduğunu ya da bu sıfırlardan en az birinin basit olmadığını varsayalım. O zaman Rolle teoremi gereğince $g'$'nün $(0, 2\pi)$ içinde en az $2n + 1$ sıfırı vardır. Ama $g' = -\frac12 - \tau'$, $\mathcal{T}_n$ içindedir ve ortalaması $-\frac12$'dir. Demek ki 0 değildir ve en çok $2n$ sıfırı vardır; bu bir çelişkidir.
 

@@ -30,7 +30,7 @@ Bu $c_k$'lerle yazılan seriye $f$'nin **Fourier-Bessel serisi** (Fourier-Bessel
 ## Tamlık
 
 ::: theorem thm:bsfn-complete ($J_\nu(j_k r)$ fonksiyonları tamdır) {lean="none: Mathlib has no theorem on the zeros of Complex.besselJ"}
-$\nu > -1$ olsun. $f \in L^2((0, 1), r \, dr)$ ise ve bütün $k$'ler için $\int_0^1 f(r) \, J_\nu(j_k r) \, r \, dr = 0$ ise hemen hemen her yerde $f = 0$'dır. Demek ki bu uzaydaki her $f$, uzayın normunda, Fourier-Bessel serisinin toplamıdır ve
+$\nu > -1$ olsun. $f \in L^2((0, 1), r \, dr)$ ise ve bütün $k$'ler için $\int_0^1 f(r) \, J_\nu(j_k r) \, r \, dr = 0$ ise hemen her yerde $f = 0$'dır. Demek ki bu uzaydaki her $f$, uzayın normunda, Fourier-Bessel serisinin toplamıdır ve
 $$ \int_0^1 |f(r)|^2 \, r \, dr = \frac12 \sum_{k=1}^{\infty} |c_k|^2 \, J_{\nu+1}(j_k)^2 . $$ {#eq:bsfn-parseval}
 :::
 
@@ -56,12 +56,12 @@ ve bütün büyük $K$'ler. $\ell = 1$ ile @eq:bsfn-j-expansion gereğince $|\co
 
 *Adım 5: momentler.* $A$'nın 0'daki bütün türevleri 0'dır. İntegral işareti altında türev alabiliriz (@eq:gmfn-parameter) ve $G_\nu$'nün bütün katsayıları 0'dan farklıdır. Demek ki bütün $m \ge 0$ için $\int_0^1 f(r) \, r^{\nu+1} \, r^{2m} dr = 0$'dır. $s = r^2$ ile bu şunu söyler:
 $$ \int_0^1 h(s) \, s^m \, ds = 0 \quad (m \ge 0) , \qquad h(s) = \tfrac12 f(\sqrt s) \, s^{\nu/2} \in L^1(0, 1) . $$
-$H(s) = \int_0^s h$ olsun. Bu sürekli bir fonksiyondur ve $m = 0$'dan $H(1) = 0$'dır. Fubini teoremi gereğince bütün $m \ge 0$ için $\int_0^1 H(s) \, s^m ds = \int_0^1 h(t) \frac{1 - t^{m+1}}{m + 1} dt = 0$'dır. Gerçek ve sanal kısma uygulanan @prop:sw-moments gereğince $H = 0$'dır. Demek ki hemen hemen her yerde $h = H' = 0$'dır (@thm:ldiff-ftc) ve hemen hemen her yerde $f = 0$'dır.
+$H(s) = \int_0^s h$ olsun. Bu sürekli bir fonksiyondur ve $m = 0$'dan $H(1) = 0$'dır. Fubini teoremi gereğince bütün $m \ge 0$ için $\int_0^1 H(s) \, s^m ds = \int_0^1 h(t) \frac{1 - t^{m+1}}{m + 1} dt = 0$'dır. Gerçek ve sanal kısma uygulanan @prop:sw-moments gereğince $H = 0$'dır. Demek ki hemen her yerde $h = H' = 0$'dır (@thm:ldiff-ftc) ve hemen her yerde $f = 0$'dır.
 
 *Adım 6: seri.* @prop:bsfn-orthogonality gereğince $e_k = \frac{\sqrt2}{|J_{\nu+1}(j_k)|} J_\nu(j_k r)$ fonksiyonları ortonormaldir. Bunların hepsine yalnızca 0'ın ortogonal olduğunu gösterdik. Gerisi, $\langle e_k, f \rangle \, e_k = c_k J_\nu(j_k r)$ ile, @thm:hilb-parseval teoremidir.
 :::
 
-Birim disk üzerinde bunu, açıya göre Fourier serileriyle birleştirebiliriz. $n \in \mathbb{Z}$ ve $k \ge 1$ olan $J_{|n|}(j_{|n|,k} r) \, e^{in\theta}$ fonksiyonları diskin $L^2$ uzayında ortogonaldir ve tamdır. Çünkü $f(r, \theta)$ hepsine ortogonal olsun ve $f_n(r)$, $\theta \mapsto f(r, \theta)$'nın $n$ numaralı Fourier katsayısı olsun. O zaman teorem gereğince her $n$ için hemen hemen her yerde $f_n = 0$'dır, dolayısıyla hemen hemen bütün $r$'ler için bütün Fourier katsayıları 0'dır ve $f = 0$'dır. Demek ki @fig:bsfn-drum içindeki modlar, $\sin n\theta$'lı döndürülmüş modlarla birlikte, davulun her hareketini verir.
+Birim disk üzerinde bunu, açıya göre Fourier serileriyle birleştirebiliriz. $n \in \mathbb{Z}$ ve $k \ge 1$ olan $J_{|n|}(j_{|n|,k} r) \, e^{in\theta}$ fonksiyonları diskin $L^2$ uzayında ortogonaldir ve tamdır. Çünkü $f(r, \theta)$ hepsine ortogonal olsun ve $f_n(r)$, $\theta \mapsto f(r, \theta)$'nın $n$ numaralı Fourier katsayısı olsun. O zaman teorem gereğince her $n$ için hemen her yerde $f_n = 0$'dır, dolayısıyla hemen hemen bütün $r$'ler için bütün Fourier katsayıları 0'dır ve $f = 0$'dır. Demek ki @fig:bsfn-drum içindeki modlar, $\sin n\theta$'lı döndürülmüş modlarla birlikte, davulun her hareketini verir.
 
 ## Bir örnek
 
@@ -70,7 +70,7 @@ $\nu = 0$ ve $f(r) = 1 - r^2$ olsun. @eq:bsfn-two-derivatives gereğince $(r J_1
 $$ \int_0^1 (1 - r^2) \, J_0(jr) \, r \, dr = \frac2j \int_0^1 r^2 J_1(jr) \, dr = \frac{2 J_2(j)}{j^2} = \frac{4 J_1(j)}{j^3} . $$
 Son adım, $J_0(j) = 0$ ile @eq:bsfn-three-term bağıntısıdır. Demek ki $c_k = \frac{8}{j_{0,k}^3 J_1(j_{0,k})}$'dir ve
 $$ 1 - r^2 = 1.108022 \, J_0(j_{0,1} r) - 0.139778 \, J_0(j_{0,2} r) + 0.045476 \, J_0(j_{0,3} r) - \cdots . $$
-@eq:bsfn-uniform gereğince $|J_1(j_{0,k})| \ge c \, j_{0,k}^{-1/2}$ olduğundan $c_k = O(k^{-5/2})$'dir. Demek ki seri düzgün yakınsar, çünkü $|J_0| \le 1$'dir. Toplamı süreklidir ve hemen hemen her yerde, dolayısıyla her yerde $1 - r^2$'ye eşittir. @fig:bsfn-disc ilk toplamları gösteriyor. 1, 2 ve 3 terimli toplamların en büyük hataları $0.108$, $0.032$ ve $0.014$'tür ve hepsi $r = 0$'dadır.
+@eq:bsfn-uniform gereğince $|J_1(j_{0,k})| \ge c \, j_{0,k}^{-1/2}$ olduğundan $c_k = O(k^{-5/2})$'dir. Demek ki seri düzgün yakınsar, çünkü $|J_0| \le 1$'dir. Toplamı süreklidir ve hemen her yerde, dolayısıyla her yerde $1 - r^2$'ye eşittir. @fig:bsfn-disc ilk toplamları gösteriyor. 1, 2 ve 3 terimli toplamların en büyük hataları $0.108$, $0.032$ ve $0.014$'tür ve hepsi $r = 0$'dadır.
 
 @eq:bsfn-parseval Parseval formülü $\frac16 = \frac12 \sum_k \frac{64}{j_{0,k}^6}$ olduğunu söyler. Demek ki $\sum_k j_{0,k}^{-6} = \frac{1}{192}$'dir ve bu, bir Rayleigh toplamı daha verir.
 :::

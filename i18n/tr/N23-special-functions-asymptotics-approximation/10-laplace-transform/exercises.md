@@ -85,7 +85,7 @@ $t \ge 0$ için $\displaystyle \int_0^t \frac{f(u)}{\sqrt{t - u}} \, du = t^2$ d
 :::
 
 ::: exercise exr:lopc-mittag-leffler {level=3}
-$0 < \alpha < 1$ olsun. $[0, \infty)$ üzerinde, hemen hemen her yerde $f + I^\alpha f = 1$ olan yerel integrallenebilir bir $f$ arıyoruz.
+$0 < \alpha < 1$ olsun. $[0, \infty)$ üzerinde, hemen her yerde $f + I^\alpha f = 1$ olan yerel integrallenebilir bir $f$ arıyoruz.
 
 1. $f(t) = \sum_{n \ge 0} (-1)^n \frac{t^{\alpha n}}{\Gamma(\alpha n + 1)}$'in bir çözüm olduğunu ve ölçüsü 0 olan bir küme üzerindeki değerler dışında başka çözüm bulunmadığını gösterin.
 2. $\operatorname{Re} s > 0$ için $F(s) = \frac{s^{\alpha - 1}}{1 + s^\alpha}$ olduğunu ve bu fonksiyonun $|\operatorname{Arg} s| < \pi$ için holomorf olduğunu gösterin.
@@ -96,7 +96,7 @@ $0 < \alpha < 1$ olsun. $[0, \infty)$ üzerinde, hemen hemen her yerde $f + I^\a
 ::: exercise exr:lopc-square-zero {level=2}
 $f$, $[0, \infty)$ üzerinde yerel integrallenebilir olsun ve $\int_0^\infty |f(t)| \, e^{-ct} \, dt < \infty$ olan gerçek bir $c$ bulunsun.
 
-1. Titchmarsh teoremi olmadan şunu gösterin: hemen hemen her yerde $f * f = 0$ ise hemen hemen her yerde $f = 0$'dır.
+1. Titchmarsh teoremi olmadan şunu gösterin: hemen her yerde $f * f = 0$ ise hemen her yerde $f = 0$'dır.
 2. $[0, \infty)$'da kompakt destekli bütün sürekli $g$'ler için $f * g = g$'yi sağlayan böyle hiçbir $f$ fonksiyonunun bulunmadığını gösterin.
 :::
 

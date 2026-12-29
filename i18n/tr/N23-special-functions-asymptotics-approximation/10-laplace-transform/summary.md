@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Yerel integrallenebilir bir $f$'nin dönüşümü $[0, T]$ üzerindeki integrallerin bir limitidir. $s_0$'da yakınsarsa $\operatorname{Re} s > \operatorname{Re} s_0$ için, sektörlerde düzgün olarak, yakınsar ve $F$ orada holomorftur (@thm:lopc-abscissa). Yakınsaklık apsisi mutlak yakınsaklık apsisinden küçük olabilir (@ex:lopc-abscissa).
-- $F$, $s_0$'da yakınsıyorsa ve bir $\ell > 0$ ile bütün $n \ge 1$ için $F(s_0 + n\ell) = 0$ ise hemen hemen her yerde $f = 0$'dır (@thm:lopc-lerch). Demek ki bir dönüşüm fonksiyonunu belirler (@cor:lopc-unique).
+- $F$, $s_0$'da yakınsıyorsa ve bir $\ell > 0$ ile bütün $n \ge 1$ için $F(s_0 + n\ell) = 0$ ise hemen her yerde $f = 0$'dır (@thm:lopc-lerch). Demek ki bir dönüşüm fonksiyonunu belirler (@cor:lopc-unique).
 - Bir evrişim bir çarpıma gider (@thm:lopc-convolution). $f$'nin $\infty$'daki limiti $sF(s)$'nin 0'daki limitini, $f$'nin 0'daki limiti $sF(s)$'nin $\infty$'daki limitini verir (@prop:lopc-limits). Karşıtı, bir koşul olmadan yanlıştır.
 - $\frac{1}{2\pi i} e^{st} F(s)$'nin düşey bir doğru üzerindeki integrali, $f$ $t$ yakınında sınırlı değişimliyse, $f(t+)$ ve $f(t-)$'nin ortalamasını verir (@thm:lopc-bromwich). $F$ büyük yarım çemberler üzerinde küçükse $e^{st} F(s)$'nin rezidüleri $f$'yi verir (@prop:lopc-residues). Bir kesim, çevresinde bir integral verir (@ex:lopc-bessel-loop).
 - $\frac{(-1)^n}{n!} \big( \frac nt \big)^{n+1} F^{(n)}\big( \frac nt \big)$, $f$'nin sürekli olduğu yerde $f(t)$'ye yakınsar. Hata yaklaşık $\frac1n \big( t f'(t) + \frac{t^2}{2} f''(t) \big)$'dir (@thm:lopc-post-widder).

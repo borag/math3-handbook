@@ -110,7 +110,7 @@ $h = t^a * t^b$ olsun. $t^a$ ve $t^b$'nin dönüşümleri $s > 0$ için mutlak y
 $$ \mathcal{L}h(s) = \frac{\Gamma(a + 1) \, \Gamma(b + 1)}{s^{a + b + 2}} . $$
 $a + b + 1 > -1$ olduğundan bu, $\frac{\Gamma(a+1) \Gamma(b+1)}{\Gamma(a+b+2)} \, t^{a+b+1}$'in dönüşümüdür. $t > 0$ için $u = tw$ değişken değiştirmesi şunu verir:
 $$ h(t) = \int_0^t (t - u)^a u^b \, du = t^{a + b + 1} \int_0^1 (1 - w)^a w^b \, dw . $$
-Demek ki $h$, bir sabit çarpı $t^{a+b+1}$'dir. @cor:lopc-unique gereğince iki fonksiyon hemen hemen her yerde uyuşur, dolayısıyla sabitler de uyuşur:
+Demek ki $h$, bir sabit çarpı $t^{a+b+1}$'dir. @cor:lopc-unique gereğince iki fonksiyon hemen her yerde uyuşur, dolayısıyla sabitler de uyuşur:
 $$ \int_0^1 (1 - w)^a w^b \, dw = \frac{\Gamma(a + 1) \, \Gamma(b + 1)}{\Gamma(a + b + 2)} . $$
 İspat, gama fonksiyonu için Euler integralini, Fubini teoremine dayanan evrişim teoremini ve Lerch teoremini kullanır. Beta fonksiyonu için hiçbir formül kullanmaz.
 :::
@@ -174,7 +174,7 @@ $$ f(t) = \frac{1}{\sqrt\pi} \int_0^t \frac{2u}{\sqrt\pi \, \sqrt{t - u}} \, du 
 ::: solution exr:lopc-mittag-leffler
 1. Stirling formülü gereğince seri her $[0, T]$ üzerinde mutlak ve düzgün yakınsar, dolayısıyla $f$ süreklidir. @eq:lopc-power ve $I^\alpha$'nın kuralları gereğince ya da beta integrali gereğince $I^\alpha \big\{ \frac{t^{\alpha n}}{\Gamma(\alpha n + 1)} \big\} = \frac{t^{\alpha(n+1)}}{\Gamma(\alpha(n + 1) + 1)}$'dir. Düzgün yakınsaklık, $I^\alpha$'yı her terime uygulamamıza izin verir. Demek ki $I^\alpha f = 1 - f$'dir.
 
-   $d$, $[0, T]$ üzerinde iki çözümün farkı olsun. O zaman $d = -I^\alpha d$'dir ve @prop:lopc-fractional gereğince hemen hemen her yerde $d = (-1)^n I^{n\alpha} d$'dir. @eq:lopc-fractional-bound gereğince her $n$ için $\lVert d \rVert_1 \le \frac{T^{n\alpha}}{\Gamma(n\alpha + 1)} \lVert d \rVert_1$'dir. Çarpan 0'a yakınsar, dolayısıyla hemen hemen her yerde $d = 0$'dır.
+   $d$, $[0, T]$ üzerinde iki çözümün farkı olsun. O zaman $d = -I^\alpha d$'dir ve @prop:lopc-fractional gereğince hemen her yerde $d = (-1)^n I^{n\alpha} d$'dir. @eq:lopc-fractional-bound gereğince her $n$ için $\lVert d \rVert_1 \le \frac{T^{n\alpha}}{\Gamma(n\alpha + 1)} \lVert d \rVert_1$'dir. Çarpan 0'a yakınsar, dolayısıyla hemen her yerde $d = 0$'dır.
 2. $s > 1$ olsun. @eq:lopc-power gereğince $\int_0^\infty e^{-st} \frac{t^{\alpha n}}{\Gamma(\alpha n + 1)} \, dt = s^{-\alpha n - 1}$'dir ve $\sum_n s^{-\alpha n - 1} < \infty$'dur. Demek ki terim terim integral alabiliriz ve $F(s) = \frac1s \cdot \frac{1}{1 + s^{-\alpha}} = \frac{s^{\alpha - 1}}{1 + s^\alpha}$'dır. $|\operatorname{Arg} s| < \pi$ için $|\operatorname{Arg} s^\alpha| < \alpha\pi < \pi$'dir. Demek ki $s^\alpha$ hiçbir zaman $-1$ değildir ve fonksiyon yarıklı düzlemde holomorftur. Üçüncü madde gereğince $f$ sınırlıdır, dolayısıyla $F$, $\operatorname{Re} s > 0$ için yakınsar ve özdeşlik teoremi formülü orada verir.
 3. @thm:lopc-large-time teoremini herhangi bir $\eta \in (0, \frac\pi2)$ ile uygularız. Teorem yalnızca $F$'nin bir noktada yakınsamasını gerektirir. Kapalı sektörde $|\operatorname{Arg} s^\alpha| \le \alpha\pi$'dir, dolayısıyla bir $m$ sabitiyle $|1 + s^\alpha| \ge m > 0$ ve $|F(s)| = O(|s|^{\alpha - 1})$'dir. Bu, $|s| \to \infty$ iken 0'a yakınsar. $|s| < 1$ için
 $$ F(s) = \sum_{n=0}^\infty (-1)^n s^{\alpha(n + 1) - 1} , $$
@@ -185,7 +185,7 @@ Birinci terim $\frac{t^{-\alpha}}{\Gamma(1 - \alpha)}$'dır ve 0 değildir. $f$ 
 :::
 
 ::: solution exr:lopc-square-zero
-1. @thm:lopc-convolution gereğince $\operatorname{Re} s \ge c$ için $F(s)^2 = 0$'dır. Demek ki orada $F(s) = 0$'dır ve @thm:lopc-lerch gereğince hemen hemen her yerde $f = 0$'dır.
+1. @thm:lopc-convolution gereğince $\operatorname{Re} s \ge c$ için $F(s)^2 = 0$'dır. Demek ki orada $F(s) = 0$'dır ve @thm:lopc-lerch gereğince hemen her yerde $f = 0$'dır.
 2. $g \ne 0$, kompakt destekli ve sürekli olsun. $G$ dönüşümü bir tam fonksiyondur ve @thm:lopc-lerch gereğince özdeş olarak 0 değildir. $f * g = g$'den $\operatorname{Re} s > c$ için $F G = G$ elde ederiz. Demek ki yalıtılmış noktalar dışında $F(s) = 1$'dir ve süreklilik gereğince bütün gerçek $s > c$ için $F = 1$'dir. Ama bir dönüşüm $s \to +\infty$ iken 0'a yakınsar (@eq:lopc-by-parts ve @prop:lopc-limits gereğince). Demek ki evrişimin fonksiyonlar arasında bir birimi yoktur. Birim, 0'daki nokta kütlesi olurdu.
 :::
 
@@ -208,7 +208,7 @@ $$ \Big| \int_{[0,1]} x^i \, d\mu_N - c_i \Big| \le \frac{i^2}{N - i} \, c_0 \to
 $$ \int_{[0,1]} x^i \, d\mu_N = c_0 - \int_0^1 i v^{i-1} M_N(v) \, dv . $$
 $\mu$, $M(x+)$'nın Lebesgue-Stieltjes ölçüsü olsun (@thm:omeas-stieltjes). $[0, 1]$'in dışında kütlesi yoktur, toplam kütlesi $c_0$'dır ve sayılabilir çoklukta nokta dışında $\mu([0, v]) = M(v)$'dir. Demek ki aynı formül $\mu$ ve $M$ için geçerlidir. Baskın yakınsaklık gereğince $i \ge 1$ için $\int x^i \, d\mu = \lim_j \int x^i \, d\mu_{N_j} = c_i$'dir. $i = 0$ için iki taraf da $c_0$'dır.
 
-*Biriciklik.* $\mu$ ve $\nu$'nün momentleri aynı olsun ve $[0, 1]$ üzerindeki dağılım fonksiyonları $M$ ve $M'$ olsun. O zaman $M(1) = c_0 = M'(1)$'dir ve yukarıdaki formül bütün $i \ge 1$ için $\int_0^1 v^{i-1} (M - M')(v) \, dv = 0$ verir. $v = e^{-t}$ ve $h(t) = (M - M')(e^{-t}) \, e^{-t}$ koyarız. O zaman $n = 0, 1, 2, \dots$ için $\int_0^\infty e^{-nt} h(t) \, dt = 0$'dır, dolayısıyla @thm:lopc-lerch gereğince hemen hemen her yerde $h = 0$'dır. Demek ki $[0, 1]$ üzerinde hemen hemen her yerde $M = M'$'dür. İkisi de sağdan süreklidir, dolayısıyla eşittirler ve $\mu = \nu$'dür.
+*Biriciklik.* $\mu$ ve $\nu$'nün momentleri aynı olsun ve $[0, 1]$ üzerindeki dağılım fonksiyonları $M$ ve $M'$ olsun. O zaman $M(1) = c_0 = M'(1)$'dir ve yukarıdaki formül bütün $i \ge 1$ için $\int_0^1 v^{i-1} (M - M')(v) \, dv = 0$ verir. $v = e^{-t}$ ve $h(t) = (M - M')(e^{-t}) \, e^{-t}$ koyarız. O zaman $n = 0, 1, 2, \dots$ için $\int_0^\infty e^{-nt} h(t) \, dt = 0$'dır, dolayısıyla @thm:lopc-lerch gereğince hemen her yerde $h = 0$'dır. Demek ki $[0, 1]$ üzerinde hemen her yerde $M = M'$'dür. İkisi de sağdan süreklidir, dolayısıyla eşittirler ve $\mu = \nu$'dür.
 :::
 
 ::: solution exr:lopc-compute

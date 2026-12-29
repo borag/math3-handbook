@@ -46,7 +46,7 @@ ve bu, $t \in K$ için düzgün olarak 0'a yakınsar.
 
 *Sağ kısım.* $\rho$, @eq:lopc-rest içindeki gibi ve $R = \sup_{t \ge 0} |\rho(t)|$ olsun. Şöyle yazarız:
 $$ k_n(v) f(tv) = h(v) \, e^{-s_0 tv} f(tv) , \qquad h(v) = k_n(v) \, e^{s_0 tv} . $$
-$v \ge 1 + \eta$ için $\ln h$'nin türevi $\frac nv - n + s_0 t \le -\frac{n\eta}{1 + \eta} + s_0 t$'dir. Büyük $n$ için bu, bütün $t \in K$ için negatiftir. Demek ki $h$, $[1 + \eta, \infty)$ üzerinde azalır ve $v \to \infty$ iken $h(v) \to 0$'dır. $-\frac1t \rho(tv)$ fonksiyonunun türevi hemen hemen her yerde $e^{-s_0 tv} f(tv)$'dir. Kısmi integrasyon şunu verir:
+$v \ge 1 + \eta$ için $\ln h$'nin türevi $\frac nv - n + s_0 t \le -\frac{n\eta}{1 + \eta} + s_0 t$'dir. Büyük $n$ için bu, bütün $t \in K$ için negatiftir. Demek ki $h$, $[1 + \eta, \infty)$ üzerinde azalır ve $v \to \infty$ iken $h(v) \to 0$'dır. $-\frac1t \rho(tv)$ fonksiyonunun türevi hemen her yerde $e^{-s_0 tv} f(tv)$'dir. Kısmi integrasyon şunu verir:
 $$ \Big| \int_{1 + \eta}^\infty k_n(v) f(tv) \, dv \Big| \le \frac Rt \Big( h(1 + \eta) + \int_{1 + \eta}^\infty |h'(v)| \, dv \Big) = \frac{2R}{t} \, h(1 + \eta) . $$
 Sağ taraf en çok $\frac{2R}{t} \, n q^n e^{2 s_0 t}$'dir. Bu, $t \in K$ için düzgün olarak 0'a yakınsar.
 

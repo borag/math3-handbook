@@ -15,7 +15,7 @@ Bir toplam, bilmek istediğiniz şeyi gizleyebilir de. Bir milyona kadar 78 498 
 Wiener teoremi ve ondan çıkan asal sayı teoremi kitabın kilometre taşıdır. İkisinin de tam ispatı Bölüm 4'tedir. Onların çevresinde, bu tür soruları cevaplayan fonksiyonlar durur: gama fonksiyonu, hipergeometrik fonksiyonlar, ortogonal polinomlar ve Bessel fonksiyonları. İki bölüm dönüşümler üzerinedir, son iki bölüm ise polinomlarla yaklaşım üzerinedir. @fig:n23-chapter-graph yolu gösterir.
 
 ::: figure fig:n23-chapter-graph {fig=n23-front-chapter-graph width=0.95}
-Bu kitabın on üç bölümü, kısa başlıklarıyla, beş kesim için çizilen çerçevelerin içinde. Boyalı Bölüm 4 kilometre taşını içerir. Oku yoktur, çünkü başka hiçbir bölümü kullanmaz. Bir bölümden başka bir bölüme giden ok, ikinci bölümün birinciyi kullandığını söyler. Bir bölüm, kendisine bir ok yoluyla ulaşılan bölümleri de kullanabilir. Yalnızca oklardan oluşan başka hiçbir yolun vermediği oklar çizilmiştir. Çoğu zaman önceki bölümün yalnızca birkaç kısmı gerekir. Örneğin Bölüm 9'a, Bölüm 1'in yalnızca iki kısmı gerekir.
+Bu kitabın on üç bölümü, kısa başlıklarıyla, beş kesim için çizilen çerçevelerin içinde. Boyalı Bölüm 4 kilometre taşını içerir. Oku yoktur, çünkü başka hiçbir bölümü kullanmaz. Bir bölümden başka bir bölüme giden ok, ikinci bölümün birinciyi kullandığını söyler. Bir bölüm, kendisine oklardan oluşan bir yolla ulaşılan bölümleri de kullanabilir. Yalnızca, oklardan oluşan başka hiçbir yolun vermediği oklar çizilmiştir. Çoğu zaman önceki bölümün yalnızca birkaç kısmı gerekir. Örneğin Bölüm 9'a, Bölüm 1'in yalnızca iki kısmı gerekir.
 :::
 
 ## Neden okumalı
@@ -29,14 +29,14 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 - gama fonksiyonu için bir özdeşliği, fonksiyonel denkleminden ve büyüme ya da dışbükeylik hakkında tek bir özellikten ispatlamak;
 - bir toplamı bir integralle karşılaştırmak ve hatanın işaretiyle birlikte bir hata sınırı vermek;
 - bir toplanabilme yönteminin ne zaman düzenli olduğunu söylemek ve Abel, Borel ya da Euler yönteminin ıraksak bir seriye verdiği değeri hesaplamak;
-- Wiener'in Tauber teoremini ispatlamak ve ondan asal sayı teoremini çıkarmak;
+- Wiener Tauber teoremini ispatlamak ve ondan asal sayı teoremini çıkarmak;
 - bir asimptotik açılım yazmak, ne anlama geldiğini söylemek ve en iyi teriminde durmak;
 - büyük parametreli bir integralin büyüklüğünü Laplace, durağan faz ve en dik iniş yöntemleriyle bulmak;
 - bir hipergeometrik fonksiyonu dönüştürmek ve 1'in yakınındaki ve sonsuzun yakınındaki davranışını bulmak;
 - bir ölçünün ortogonal polinomlarının indirgeme bağıntısını, sıfırlarını ve Gauss kuralını bulmak;
 - Bessel fonksiyonlarını ve sıfırlarını küçük ve büyük argümanlar için hesaplamak;
 - bir Laplace, Mellin ya da Hankel dönüşümünü ters çevirmek ve bir fonksiyonun büyümesini dönüşümünün kutuplarından okumak;
-- bir polinomun bir fonksiyonun en iyi yaklaşımı olup olmadığına karar vermek ve en iyisini hesaplamak;
+- bir polinomun bir fonksiyona en iyi yaklaşım olup olmadığına karar vermek ve en iyisini hesaplamak;
 - verilen pürüzsüzlükte bir fonksiyon için en iyi yaklaşımın ne kadar hızlı yakınsadığını söylemek ve hızdan pürüzsüzlüğe geri dönmek.
 
 ## Bu kitap kimin için
@@ -100,7 +100,7 @@ Fourier dönüşümü, N8'deki gibi, $\hat f(\xi) = \int f(x) e^{-2\pi i x \xi} 
 
 $\sim$ işaretinin iki kullanımı vardır. İki fonksiyon arasında $f \sim g$, $\frac{f}{g}$'nin 1'e yakınsadığını söyler. Sağ tarafta bir seri olduğunda $f \sim \sum a_n \varphi_n$, serinin $f$'nin bir asimptotik açılımı olduğunu söyler. O zaman $N$ terimden sonraki hata her $N$ için $O(\varphi_N)$'dir ve serinin kendisi ıraksayabilir.
 
-$\psi$ harfi, $\frac{\Gamma'}{\Gamma}$ digama fonksiyonudur. Bölüm 4'te ise asal kuvvetleri üzerinden alınan Chebyshev toplamıdır ve metin bunu söyler. $P_n$, $P_n(1) = 1$ olan Legendre polinomudur; $p_n$ ise verilen bir ölçünün derecesi $n$ olan ortonormal polinomudur. Derecesi en çok $n$ olan bir polinomun, $f$'nin bir yaklaşımı olarak yapacağı en küçük hata $E_n(f)$'dir. “N5, Kısım 12.4” gibi bir gönderme N5'in bir kısmını gösterir.
+$\psi$ harfi, $\frac{\Gamma'}{\Gamma}$ digama fonksiyonudur. Bölüm 4'te ise asal kuvvetleri üzerinden alınan Chebyshev toplamıdır ve metin bunu söyler. $P_n$, $P_n(1) = 1$ olan Legendre polinomudur; $p_n$ ise verilen bir ölçünün derecesi $n$ olan ortonormal polinomudur. Derecesi en çok $n$ olan bir polinomun, $f$'ye bir yaklaşım olarak yapacağı en küçük hata $E_n(f)$'dir. “N5, Kısım 12.4” gibi bir gönderme N5'in bir kısmını gösterir.
 
 ## Beş kesim
 
@@ -112,7 +112,7 @@ Kesim III, Bölüm 7-9, özel fonksiyonlar üzerinedir. Bölüm 7'de hipergeomet
 
 Kesim IV, Bölüm 10 ve 11, dönüşümler üzerinedir. Bölüm 10, N4'ün ispatsız kullandığı bir olguyu, Laplace dönüşümünün fonksiyonu belirlediğini ispatlar ve dönüşümü düzlemde bir integralle ve gerçek doğru üzerinde türevlerle ters çevirir. Bölüm 11, bir Mellin dönüşümünün kutuplarının bir fonksiyonun 0'ın yakınındaki davranışını nasıl verdiğini gösterir. Hankel dönüşümüyle biter.
 
-Kesim V, Bölüm 12 ve 13, yaklaşım üzerinedir. Bölüm 12, bir fonksiyonun bir polinomla ya da daha genel bir uzayın bir fonksiyonuyla en iyi yaklaşımını sorar. En iyisinin tek olduğunu ispatlar ve nasıl hesaplanacağını gösterir. Bölüm 13'te derece büyür. Jackson ve Bernstein teoremleri, en iyi yaklaşımın hızı ile fonksiyonun pürüzsüzlüğünün birbirini belirlediğini söyler.
+Kesim V, Bölüm 12 ve 13, yaklaşım üzerinedir. Bölüm 12, bir fonksiyonun bir polinomla ya da daha genel bir uzayın bir fonksiyonuyla en iyi yaklaşımını sorar. En iyisinin biricik olduğunu ispatlar ve nasıl hesaplanacağını gösterir. Bölüm 13'te derece büyür. Jackson ve Bernstein teoremleri, en iyi yaklaşımın hızı ile fonksiyonun pürüzsüzlüğünün birbirini belirlediğini söyler.
 
 ## Okuma yolları
 

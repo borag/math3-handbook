@@ -52,15 +52,15 @@ $f$ ve $g$'yi negatif eksene 0 ile genişletirsek bu, N6'daki evrişimdir (@def:
 ::: theorem thm:lopc-convolution (Bir evrişimin dönüşümü) {lean="none: Mathlib has the convolution as MeasureTheory.convolution and no theorem on its Laplace transform"}
 $f$ ve $g$, $[0, \infty)$ üzerinde yerel integrallenebilir olsun.
 
-1. @eq:lopc-convolution integrali hemen hemen her $t \ge 0$ için mutlak yakınsar. $f * g$ fonksiyonu yerel integrallenebilirdir ve hemen hemen her yerde $f * g = g * f$'dir.
+1. @eq:lopc-convolution integrali hemen her $t \ge 0$ için mutlak yakınsar. $f * g$ fonksiyonu yerel integrallenebilirdir ve hemen her yerde $f * g = g * f$'dir.
 2. $f$ ve $g$'nin dönüşümleri $s \in \mathbb{C}$'de mutlak yakınsıyorsa $f * g$'nin dönüşümü de orada mutlak yakınsar ve
 $$ \mathcal{L}\{f * g\}(s) = F(s) \, G(s) . $$ {#eq:lopc-product}
 :::
 
 ::: proof
-*Madde 1.* $T > 0$'ı sabitleyelim. $f_T$ ve $g_T$, $[0, T]$ üzerinde $f$ ve $g$'ye eşit ve $\mathbb{R}$'nin geri kalanında 0 olsun. $\mathbb{R}$ üzerinde integrallenebilirdirler. @prop:fub-convolution-l1 gereğince $\int f_T(t - u) \, g_T(u) \, du$ integrali hemen hemen her $t$ için mutlak yakınsar ve $t$'nin integrallenebilir bir fonksiyonudur. $0 \le t \le T$ için integrand, $0 \le u \le t$ olmadıkça 0'dır ve orada $f_T$ ve $g_T$, $f$ ve $g$'ye eşittir. Demek ki hemen hemen her $t \in [0, T]$ için integral $(f * g)(t)$'dir ve $\int_0^T |f * g| \, dt < \infty$'dur. $T$ sayısı keyfîdir. $u \to t - u$ değişken değiştirmesi, integralin yakınsadığı her yerde $f * g = g * f$ verir.
+*Madde 1.* $T > 0$'ı sabitleyelim. $f_T$ ve $g_T$, $[0, T]$ üzerinde $f$ ve $g$'ye eşit ve $\mathbb{R}$'nin geri kalanında 0 olsun. $\mathbb{R}$ üzerinde integrallenebilirdirler. @prop:fub-convolution-l1 gereğince $\int f_T(t - u) \, g_T(u) \, du$ integrali hemen her $t$ için mutlak yakınsar ve $t$'nin integrallenebilir bir fonksiyonudur. $0 \le t \le T$ için integrand, $0 \le u \le t$ olmadıkça 0'dır ve orada $f_T$ ve $g_T$, $f$ ve $g$'ye eşittir. Demek ki hemen her $t \in [0, T]$ için integral $(f * g)(t)$'dir ve $\int_0^T |f * g| \, dt < \infty$'dur. $T$ sayısı keyfîdir. $u \to t - u$ değişken değiştirmesi, integralin yakınsadığı her yerde $f * g = g * f$ verir.
 
-*Madde 2.* $t \ge 0$ için $f_s(t) = e^{-st} f(t)$ ve $g_s(t) = e^{-st} g(t)$, $t < 0$ için 0 olsun. Varsayım gereğince ikisi de $\mathbb{R}$ üzerinde integrallenebilirdir. $e^{-s(t - u)} e^{-su} = e^{-st}$ olduğundan hemen hemen her $t \ge 0$ için $(f_s * g_s)(t) = e^{-st} (f * g)(t)$'dir. @prop:fub-convolution-l1 gereğince bu fonksiyon integrallenebilirdir ve integrali, $f_s$ ve $g_s$'nin integrallerinin çarpımıdır. Bu, @eq:lopc-product eşitliğidir.
+*Madde 2.* $t \ge 0$ için $f_s(t) = e^{-st} f(t)$ ve $g_s(t) = e^{-st} g(t)$, $t < 0$ için 0 olsun. Varsayım gereğince ikisi de $\mathbb{R}$ üzerinde integrallenebilirdir. $e^{-s(t - u)} e^{-su} = e^{-st}$ olduğundan hemen her $t \ge 0$ için $(f_s * g_s)(t) = e^{-st} (f * g)(t)$'dir. @prop:fub-convolution-l1 gereğince bu fonksiyon integrallenebilirdir ve integrali, $f_s$ ve $g_s$'nin integrallerinin çarpımıdır. Bu, @eq:lopc-product eşitliğidir.
 :::
 
 ::: example ex:lopc-bessel-convolution (Hesapsız bir integral)

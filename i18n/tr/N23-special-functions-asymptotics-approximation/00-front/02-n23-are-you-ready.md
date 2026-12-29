@@ -38,4 +38,4 @@ Bu test, bu kitabın N4 Adi Diferansiyel Denklemler, N5 Karmaşık Analiz, N6 Ö
 
 ## En iyi yaklaşım
 
-15. $p(x) = \frac34 x$'in, derecesi en çok 2 olan gerçek polinomlar arasında $[-1, 1]$ üzerinde $x^3$'ün bir en iyi yaklaşımı olduğunu gösterin. En büyük hata nedir? $-1, -\frac12, \frac12, 1$ noktalarına bakın.
+15. $p(x) = \frac34 x$'in, derecesi en çok 2 olan gerçek polinomlar arasında $[-1, 1]$ üzerinde $x^3$'e bir en iyi yaklaşım olduğunu gösterin. En büyük hata nedir? $-1, -\frac12, \frac12, 1$ noktalarına bakın.

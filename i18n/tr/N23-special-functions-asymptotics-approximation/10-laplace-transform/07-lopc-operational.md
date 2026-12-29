@@ -52,20 +52,20 @@ $\alpha = 1$ için bu, $\int_0^t f$ integralidir. $t$'deki değer yalnızca $[0,
 ::: proposition prop:lopc-fractional (Kesirli mertebeden integrallerin kuralları) {lean="none: Mathlib has no integral of fractional order"}
 $\alpha, \beta > 0$ ve $f \in L^1[0, T]$ olsun.
 
-1. $I^\alpha f(t)$ hemen hemen her $t \in [0, T]$ için vardır ve
+1. $I^\alpha f(t)$ hemen her $t \in [0, T]$ için vardır ve
 $$ \lVert I^\alpha f \rVert_1 \le \frac{T^\alpha}{\Gamma(\alpha + 1)} \, \lVert f \rVert_1 \qquad \text{uzay: } L^1[0, T] . $$ {#eq:lopc-fractional-bound}
-2. $[0, T]$ üzerinde hemen hemen her yerde $I^\alpha I^\beta f = I^{\alpha + \beta} f$'dir.
+2. $[0, T]$ üzerinde hemen her yerde $I^\alpha I^\beta f = I^{\alpha + \beta} f$'dir.
 3. $f$, $[0, \infty)$ üzerinde yerel integrallenebilir olsun ve dönüşümü $\operatorname{Re} s > 0$ olan bir $s$ noktasında mutlak yakınsasın. O zaman $I^\alpha f$'nin dönüşümü $s$'de mutlak yakınsar ve esas dal ile $s^{-\alpha} F(s)$'dir.
 :::
 
 ::: proof
 *Madde 1.* Tonelli teoremi (@thm:fub-tonelli) gereğince
 $$ \int_0^T \int_0^t (t - u)^{\alpha - 1} |f(u)| \, du \, dt = \int_0^T |f(u)| \, \frac{(T - u)^\alpha}{\alpha} \, du \le \frac{T^\alpha}{\alpha} \, \lVert f \rVert_1 . $$
-Demek ki içteki integral hemen hemen her $t$ için sonludur. $\alpha \Gamma(\alpha) = \Gamma(\alpha + 1)$ olduğundan $\Gamma(\alpha)$'ya bölmek sınırı verir.
+Demek ki içteki integral hemen her $t$ için sonludur. $\alpha \Gamma(\alpha) = \Gamma(\alpha + 1)$ olduğundan $\Gamma(\alpha)$'ya bölmek sınırı verir.
 
 *Madde 2.* Önce $f \ge 0$ olsun. Tonelli teoremi her $t$ için şunu verir:
 $$ I^\alpha I^\beta f(t) = \frac{1}{\Gamma(\alpha) \Gamma(\beta)} \int_0^t f(u) \int_u^t (t - v)^{\alpha - 1} (v - u)^{\beta - 1} \, dv \, du . $$
-İçteki integralde $v = u + (t - u) w$ koyarız. Bu integral $(t - u)^{\alpha + \beta - 1} \int_0^1 (1 - w)^{\alpha - 1} w^{\beta - 1} \, dw$'dir ve son çarpan, [[beta-function]] için formül (@prop:gz-beta-gamma) gereğince $\frac{\Gamma(\alpha) \Gamma(\beta)}{\Gamma(\alpha + \beta)}$'dır. Demek ki her $t$ için $I^\alpha I^\beta f(t) = I^{\alpha + \beta} f(t)$'dir; burada iki taraf da $\infty$ olabilir. Genel bir $f$ için, $|f|$'ye ait değerler birinci madde gereğince hemen hemen her $t$ için sonludur. Böyle $t$'lerde Fubini teoremi aynı hesaba $f$ için izin verir.
+İçteki integralde $v = u + (t - u) w$ koyarız. Bu integral $(t - u)^{\alpha + \beta - 1} \int_0^1 (1 - w)^{\alpha - 1} w^{\beta - 1} \, dw$'dir ve son çarpan, [[beta-function]] için formül (@prop:gz-beta-gamma) gereğince $\frac{\Gamma(\alpha) \Gamma(\beta)}{\Gamma(\alpha + \beta)}$'dır. Demek ki her $t$ için $I^\alpha I^\beta f(t) = I^{\alpha + \beta} f(t)$'dir; burada iki taraf da $\infty$ olabilir. Genel bir $f$ için, $|f|$'ye ait değerler birinci madde gereğince hemen her $t$ için sonludur. Böyle $t$'lerde Fubini teoremi aynı hesaba $f$ için izin verir.
 
 *Madde 3.* $I^\alpha f$ fonksiyonu, $f$ ile $\frac{t^{\alpha - 1}}{\Gamma(\alpha)}$'nın evrişimidir. İkinci fonksiyonun dönüşümü $\operatorname{Re} s > 0$ için mutlak yakınsar ve @eq:lopc-power gereğince $s^{-\alpha}$'dır. Demek ki iddia @thm:lopc-convolution teoremidir.
 :::
@@ -81,21 +81,21 @@ $$ F = s^\alpha G = s^{\alpha - 1} \cdot s G = s^{-(1 - \alpha)} \big( g(0) + \m
 ve bu, $g(0) \frac{t^{-\alpha}}{\Gamma(1 - \alpha)} + I^{1 - \alpha} g'$'nün dönüşümüdür. Teorem, bunun hiçbir dönüşümün gerekmediği sonlu bir aralıkta da doğru olduğunu söyler.
 
 ::: theorem thm:lopc-abel-equation (Abel denkleminin çözümü) {lean="none: Mathlib has no theorem on Abel's integral equation"}
-$0 < \alpha < 1$ ve $T > 0$ olsun ve $g$, $[0, T]$ üzerinde mutlak sürekli olsun. O zaman $[0, T]$ üzerinde hemen hemen her yerde $I^\alpha f = g$ olan, ölçüsü 0 olan bir küme üzerindeki değerler dışında, tam olarak bir $f \in L^1[0, T]$ vardır. Bu fonksiyon şudur:
+$0 < \alpha < 1$ ve $T > 0$ olsun ve $g$, $[0, T]$ üzerinde mutlak sürekli olsun. O zaman $[0, T]$ üzerinde hemen her yerde $I^\alpha f = g$ olan, ölçüsü 0 olan bir küme üzerindeki değerler dışında, tam olarak bir $f \in L^1[0, T]$ vardır. Bu fonksiyon şudur:
 $$ f(t) = \frac{1}{\Gamma(1 - \alpha)} \Big( g(0) \, t^{-\alpha} + \int_0^t (t - u)^{-\alpha} g'(u) \, du \Big) . $$ {#eq:lopc-abel-solution}
-Hemen hemen her yerde $I^{1 - \alpha} g$'nin türevidir de.
+Hemen her yerde $I^{1 - \alpha} g$'nin türevidir de.
 :::
 
 ::: proof
-*Biriciklik.* $f \in L^1[0, T]$ olsun ve hemen hemen her yerde $I^\alpha f = g$ olsun. İki tarafa $I^{1 - \alpha}$ uygularız. @prop:lopc-fractional gereğince hemen hemen her $t$ için
+*Biriciklik.* $f \in L^1[0, T]$ olsun ve hemen her yerde $I^\alpha f = g$ olsun. İki tarafa $I^{1 - \alpha}$ uygularız. @prop:lopc-fractional gereğince hemen her $t$ için
 $$ \int_0^t f(u) \, du = I^1 f(t) = I^{1 - \alpha} I^\alpha f(t) = I^{1 - \alpha} g(t) $$ {#eq:lopc-abel-step}
-eşitliği vardır. Sol taraf $t$'ye göre süreklidir ve türevi hemen hemen her $t$ için $f(t)$'dir (@thm:ldiff-ftc). $g$ sürekli ve $I^{1 - \alpha} g(t) = \frac{1}{\Gamma(1 - \alpha)} \int_0^t w^{-\alpha} g(t - w) \, dw$ olduğundan sağ taraf da süreklidir. Demek ki @eq:lopc-abel-step her $t$ için geçerlidir ve $g$, $f$'yi hemen hemen her yerde, $I^{1 - \alpha} g$'nin türevi olarak, belirler.
+eşitliği vardır. Sol taraf $t$'ye göre süreklidir ve türevi hemen her $t$ için $f(t)$'dir (@thm:ldiff-ftc). $g$ sürekli ve $I^{1 - \alpha} g(t) = \frac{1}{\Gamma(1 - \alpha)} \int_0^t w^{-\alpha} g(t - w) \, dw$ olduğundan sağ taraf da süreklidir. Demek ki @eq:lopc-abel-step her $t$ için geçerlidir ve $g$, $f$'yi hemen her yerde, $I^{1 - \alpha} g$'nin türevi olarak, belirler.
 
 *Varlık.* $f$, @eq:lopc-abel-solution içindeki fonksiyon olsun. $g' \in L^1[0, T]$ olduğundan ikinci terim $I^{1 - \alpha} g'$'dür ve @prop:lopc-fractional gereğince $L^1[0, T]$'dedir. $\alpha < 1$ olduğundan birinci terim integrallenebilirdir. $t > 0$ için $u = tw$ değişken değiştirmesi şunu verir:
 $$ I^\alpha \Big\{ \frac{u^{-\alpha}}{\Gamma(1 - \alpha)} \Big\}(t) = \frac{1}{\Gamma(\alpha) \Gamma(1 - \alpha)} \int_0^1 (1 - w)^{\alpha - 1} w^{-\alpha} \, dw = 1 , $$ {#eq:lopc-abel-one}
-çünkü integral @prop:gz-beta-gamma gereğince $\Gamma(\alpha) \Gamma(1 - \alpha)$'dır. @prop:lopc-fractional önermesinin ikinci maddesi gereğince hemen hemen her yerde $I^\alpha I^{1 - \alpha} g' = I^1 g'$'dür. Birlikte
+çünkü integral @prop:gz-beta-gamma gereğince $\Gamma(\alpha) \Gamma(1 - \alpha)$'dır. @prop:lopc-fractional önermesinin ikinci maddesi gereğince hemen her yerde $I^\alpha I^{1 - \alpha} g' = I^1 g'$'dür. Birlikte
 $$ I^\alpha f(t) = g(0) + \int_0^t g'(u) \, du = g(t) $$
-eşitliği, $g$ mutlak sürekli olduğundan (@thm:ldiff-ftc), hemen hemen her $t \in [0, T]$ için geçerlidir.
+eşitliği, $g$ mutlak sürekli olduğundan (@thm:ldiff-ftc), hemen her $t \in [0, T]$ için geçerlidir.
 :::
 
 ::: example ex:lopc-abel (Abel problemi)
@@ -138,11 +138,11 @@ N24 cildi böyle denklemleri başka çekirdeklerle ve mutlak sürekli olmayan ve
 
 ::: remark rem:lopc-titchmarsh (Sıfır böleni olmayan bir çarpım)
 İspatsız ifade ettiğimiz ve bu bölümde hiçbir şeyin bağlı olmadığı teorem **Titchmarsh evrişim teoremi** (Titchmarsh convolution theorem) adını taşır [@titchmarsh1926]. $T > 0$ ve $f, g \in L^1[0, T]$ olsun ve
-$$ \int_0^t f(t - u) \, g(u) \, du = 0 \qquad \text{hemen hemen her noktada, } t \in [0, T] . $$
-O zaman $\lambda + \mu \ge T$ olan öyle $\lambda, \mu \in [0, T]$ vardır ki $[0, \lambda]$ üzerinde hemen hemen her yerde $f = 0$ ve $[0, \mu]$ üzerinde hemen hemen her yerde $g = 0$'dır.
+$$ \int_0^t f(t - u) \, g(u) \, du = 0 \qquad \text{hemen her noktada, } t \in [0, T] . $$
+O zaman $\lambda + \mu \ge T$ olan öyle $\lambda, \mu \in [0, T]$ vardır ki $[0, \lambda]$ üzerinde hemen her yerde $f = 0$ ve $[0, \mu]$ üzerinde hemen her yerde $g = 0$'dır.
 :::
 
-Demek ki $f$ ve $g$, $[0, \infty)$ üzerinde yerel integrallenebilirse ve $f * g = 0$ ise bunlardan biri hemen hemen her yerde 0'dır. İkisinin de bir yerde mutlak yakınsayan bir dönüşümü varsa bu kolaydır: bir yarı düzlemde $F G = 0$'dır, dolayısıyla orada $F = 0$ ya da $G = 0$'dır. Teorem büyüme üzerine hiçbir koşul gerektirmez. $[0, \infty)$ üzerindeki sürekli fonksiyonların, çarpım olarak evrişimle, sıfır böleni olmayan bir halka oluşturduğunu söyler. Böyle bir halkanın bir kesirler cismi vardır. Bu cisimde integrasyon operatörüne bölünebilir ve $p$ sembolünün hiçbir dönüşüm olmadan bir anlamı vardır.
+Demek ki $f$ ve $g$, $[0, \infty)$ üzerinde yerel integrallenebilirse ve $f * g = 0$ ise bunlardan biri hemen her yerde 0'dır. İkisinin de bir yerde mutlak yakınsayan bir dönüşümü varsa bu kolaydır: bir yarı düzlemde $F G = 0$'dır, dolayısıyla orada $F = 0$ ya da $G = 0$'dır. Teorem büyüme üzerine hiçbir koşul gerektirmez. $[0, \infty)$ üzerindeki sürekli fonksiyonların, çarpım olarak evrişimle, sıfır böleni olmayan bir halka oluşturduğunu söyler. Böyle bir halkanın bir kesirler cismi vardır. Bu cisimde integrasyon operatörüne bölünebilir ve $p$ sembolünün hiçbir dönüşüm olmadan bir anlamı vardır.
 
 ::: check chk:lopc-operational
 1. $f = 1$ için $I^{1/2} I^{1/2} f$'yi, $I^{1/2} f$'yi hesaplamadan bulun.

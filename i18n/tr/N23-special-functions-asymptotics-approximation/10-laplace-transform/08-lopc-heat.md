@@ -54,7 +54,7 @@ $f$, $[0, \infty)$ üzerinde yerel integrallenebilir olsun ve $F$ dönüşümü 
 1. $|\operatorname{Arg} s| \le \pi - \eta$ için düzgün olarak, $|s| \to \infty$ iken $F(s) \to 0$'dır;
 2. $\lambda_0 < \lambda_1 < \cdots$ ve $\lambda_n \to \infty$ olan gerçek sayılarla, $|\operatorname{Arg} s| \le \pi - \eta$ için düzgün olarak, $s \to 0$ iken $F(s) \sim \sum_{n \ge 0} a_n s^{\lambda_n - 1}$'dir.
 
-O zaman $f$, $(0, \infty)$ üzerinde hemen hemen her yerde şu sürekli fonksiyonla uyuşur:
+O zaman $f$, $(0, \infty)$ üzerinde hemen her yerde şu sürekli fonksiyonla uyuşur:
 $$ J(t) = \frac{1}{2\pi i} \int_{H_{r,\eta}} e^{ts} F(s) \, ds \qquad (t > 0) , $$ {#eq:lopc-loop}
 burada $r > 0$ keyfîdir ve
 $$ J(t) \sim \sum_{n=0}^\infty \frac{a_n}{\Gamma(1 - \lambda_n)} \, t^{-\lambda_n} \qquad (t \to \infty) . $$ {#eq:lopc-large-time}
@@ -72,7 +72,7 @@ $$ \varphi(t) = \frac{1}{2\pi i} \int_{H_{r,\eta}} e^{ts} \, \frac{F(s)}{s^2} \,
 
 *İki türev.* İlmek üzerinde $|s| \ge r$'dir ve $F$, sürekli olduğundan ve sonsuzda 0'a yakınsadığından, bir $B$ sabitiyle sınırlıdır. İki ışın üzerinde $|e^{ts}| = e^{-t|s|\cos\eta}$'dır. $t \ge t_1 > 0$ olsun. İntegrandın $t$'ye göre 2 mertebesine kadar türevleri ışınlar üzerinde en çok $B (1 + r^{-2}) \, e^{-t_1 |s| \cos\eta}$'dır ve sınırlı $t$ için yay üzerinde sınırlıdır. Demek ki integral altında iki kez türev alabiliriz (@thm:mct-parameter-derivative) ve sonuç süreklidir. Bu, @eq:lopc-loop içindeki $J$ ile $(0, \infty)$ üzerinde $\varphi'' = J$ verir.
 
-*$f$ fonksiyonu.* $\varphi' = f_1$'dir ve $f_1$'in türevi hemen hemen her yerde $f$'dir (@thm:ldiff-ftc). Demek ki hemen hemen her yerde $f = J$'dir.
+*$f$ fonksiyonu.* $\varphi' = f_1$'dir ve $f_1$'in türevi hemen her yerde $f$'dir (@thm:ldiff-ftc). Demek ki hemen her yerde $f = J$'dir.
 
 *Açılım.* 1. varsayım gereğince $F$, kapalı sektörde $|s| \ge 1$ için sınırlıdır. Demek ki @thm:asxp-loop $c = 0$ ile $F$'ye uygulanır. $J(t)$'nin $r$'ye bağlı olmadığını söyler ve @eq:lopc-large-time açılımını verir.
 :::

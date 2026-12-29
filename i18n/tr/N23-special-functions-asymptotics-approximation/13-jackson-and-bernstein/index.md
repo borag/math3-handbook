@@ -9,7 +9,7 @@ reviewed_by: ""
 $[-1, 1]$ üzerinde iki sürekli fonksiyon alın, örneğin $|x|$ ve $|x|^3$. Weierstrass teoremi gereğince ikisinin de yakınında iyi polinomlar vardır. Ama 32. dereceden en iyi polinomun hatası $|x|$ için $0.0087$, $|x|^3$ için $0.000018$'dir. Dereceyi iki katına çıkarırsak birinci hata yaklaşık 2'ye, ikincisi yaklaşık 8'e bölünür. İki fonksiyonun da 0'da olmak üzere bir özel noktası vardır. Polinomların hissettiği, oradaki türevlerin sayısıdır. @fig:jkbn-rates bu hataları ve başka iki fonksiyonunkileri gösteriyor.
 
 ::: figure fig:jkbn-rates {fig=n23-jkbn-rates width=0.9}
-2 ile 32 arasındaki on çift $n$ sayısı için $E_n(f)$ en iyi hataları, logaritmik ölçeklerde. $n^{-1}$ hızındaki iki yatık doğru $|x|$'e (üstteki) ve $\sqrt{1 - x}$'e (alttaki), $n^{-3}$ hızındaki dik doğru $|x|^3$'e aittir. Kesikli eğri $\frac{1}{1 + 25x^2}$'ye aittir. Bütün doğruların üstünde başlar ve ilk ikisini $n = 17$ ve $n = 20$ yakınında keser.
+2'den 32'ye kadar on çift $n$ sayısı için $E_n(f)$ en iyi hataları, logaritmik ölçeklerde. $n^{-1}$ hızındaki iki yatık doğru $|x|$'e (üstteki) ve $\sqrt{1 - x}$'e (alttaki), $n^{-3}$ hızındaki dik doğru $|x|^3$'e aittir. Kesikli eğri $\frac{1}{1 + 25x^2}$'ye aittir. Bütün doğruların üstünde başlar ve ilk ikisini $n = 17$ ve $n = 20$ yakınında keser.
 :::
 
 Bu bölüm bu bağlantıyı kesinleştirir. Bir fonksiyon ne kadar pürüzsüzse en iyi hataları o kadar hızlı azalır (Jackson). Tersine, hataların hızı fonksiyonun ne kadar pürüzsüz olduğunu söyler (Bernstein). Bir çember üzerindeki fonksiyonlar için iki ifade birbirine boşluksuz uyar. Ters yön kendine özgü bir eşitsizlik gerektirir: değerleri $[-1, 1]$ içinde olan, $n$. dereceden bir trigonometrik polinomun eğimi en çok $n$'dir.
@@ -31,7 +31,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 12'den $E_n(f)$ sayılarına, bir en iyi yaklaşımın varlığına (@prop:chba-existence) ve dönüşümlü işaretlerle alt sınıra (@prop:chba-lower-bound) ihtiyacınız vardır. Metindeki hiçbir ispat 1'den 11'e kadar olan bölümleri kullanmaz.
+Bölüm 12'den $E_n(f)$ sayılarına, bir en iyi yaklaşımın varlığına (@prop:chba-existence) ve dönüşümlü işaretlerle alt sınıra (@prop:chba-lower-bound) ihtiyacınız vardır. Metindeki hiçbir ispat Bölüm 1-11'i kullanmaz.
 
 N1'den Bernstein polinomlarına (@def:bernstein-polynomial) ve momentlerine (@lem:fs-bernstein-moments), Peano kalanlı Taylor formülüne (@thm:taylor-peano) ve Rolle teoremine (@thm:rolle) ihtiyacınız vardır. N3'ten süreklilik modülü (@def:mcont-modulus) ve $T_n$ polinomları (@def:sw-chebyshev-polynomial) gerekir. N6'dan mutlak sürekli fonksiyonlar (@def:ldiff-absolutely-continuous) gerekir. Bunlar türevlerinin integralleridir (@thm:ldiff-ftc). N8'den Fejér çekirdeği (@prop:fejr-fejer-formula), Parseval formülü (@thm:ltwo-parseval-fejer) ve Fejér ortalamalarının yakınsaması gerekir. Holomorf fonksiyonlar üzerine olan kısım, N5'ten Laurent serilerini (@thm:laur-laurent), maksimum ilkesini (@cor:cif-maximum-boundary) ve özdeşlik teoremini (@thm:cif-identity) kullanır.
 

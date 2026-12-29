@@ -22,7 +22,7 @@ $$ u(x) = j_l(j_{l+1/2,k} \, r) \; Y\big( \tfrac xr \big) , \qquad -\Delta u = j
 
 *Bütün modlar.* $Y$, her derecenin küresel harmoniklerinin bir ortonormal tabanını dolaşsın. @eq:bsfn-ball-modes modlarının $L^2(B)$'de tam olduğunu gösteririz. $f \in L^2(B)$ hepsine ortogonal olsun ve derecesi $l$ olan bir $Y$ için $g(r) = \int_S f(r\omega) \, \overline{Y(\omega)} \, dS(\omega)$ koyalım. Cauchy-Schwarz eşitsizliği gereğince $\int_0^1 |g(r)|^2 r^2 \, dr < \infty$'dur, dolayısıyla $\sqrt r \, g(r)$, $L^2((0, 1), r \, dr)$'dedir. Her $k$ için, bir $c_k \ne 0$ sabitiyle,
 $$ 0 = \int_0^1 g(r) \, j_l(j_{l+1/2,k} r) \, r^2 \, dr = c_k \int_0^1 \sqrt r \, g(r) \; J_{l+1/2}(j_{l+1/2,k} r) \, r \, dr . $$
-$\nu = l + \frac12$ ile @thm:bsfn-complete gereğince hemen hemen her yerde $g = 0$'dır. Bu, sayılabilir sayıdaki $Y$'nin her biri için geçerlidir. Demek ki hemen hemen her $r$ için $f(r\omega)$ fonksiyonu bütün küresel harmoniklere ortogonaldir ve @thm:psv-spherical-harmonics gereğince $S$ üzerinde hemen hemen her yerde 0'dır. Demek ki $f = 0$'dır.
+$\nu = l + \frac12$ ile @thm:bsfn-complete gereğince hemen her yerde $g = 0$'dır. Bu, sayılabilir sayıdaki $Y$'nin her biri için geçerlidir. Demek ki hemen her $r$ için $f(r\omega)$ fonksiyonu bütün küresel harmoniklere ortogonaldir ve @thm:psv-spherical-harmonics gereğince $S$ üzerinde hemen her yerde 0'dır. Demek ki $f = 0$'dır.
 
 Demek ki sınırda $u = 0$ olan bir yuvarın tonları, $J_{l+1/2}$ fonksiyonlarının, her birinin katlılığı $2l + 1$ olan sıfırlarıdır:
 
