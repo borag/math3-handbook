@@ -125,7 +125,7 @@ Run the last steps of @alg:rsac-quadratic-sieve on $N = 1607329$ with $B = 13$, 
 
 1. Find the factor base.
 2. Five of the relations for $x = 1268, \ldots, 1327$ are
-$$ Q(1268) = 495, \quad Q(1273) = 13200, \quad Q(1279) = 28512, \quad Q(1313) = 116640, \quad Q(1327) = 153600 . $$
+$$ \begin{aligned} Q(1268) &= 495, & Q(1273) &= 13200, & Q(1279) &= 28512, \\ Q(1313) &= 116640, & Q(1327) &= 153600 . \end{aligned} $$
 Factor these values over the factor base and write their vectors modulo 2.
 3. Find all nonempty sets $S$ of these five relations whose vectors add to zero, by Gaussian elimination over $\mathbb{F}_2$.
 4. For each set, compute $X$ and $Y$ as in step 8 and $\gcd(X - Y, N)$. Which sets give a factor of $N$?
@@ -139,6 +139,16 @@ Let $(N, e)$ be an RSA key with $e = 3$, and use @prop:rsac-coppersmith as a too
 2. Now the unknown part is in the middle: $m = A + 2^j x_0$ with $A$ known and $0 \le x_0 < N^{1/3 - \epsilon}$. Make the polynomial monic and finish the attack.
 3. Why does this not contradict the RSA assumption, under which $m$ is hard to find from $m^3$?
 4. With $e = 65537$, how many unknown bits does the same method find for $N$ of 2048 bits?
+:::
+
+::: exercise exr:rsac-bleichenbacher {level=4 source=bleichenbacher1998}
+The attack of @alg:rsac-bleichenbacher [@bleichenbacher1998], in full. Let $N$ have $k \ge 12$ bytes and let $B = 256^{k-2}$, so that $N \ge 256 B$. The ciphertext $c = m^e \bmod N$ is honest, so $2B \le m < 3B$ and $s_0 = 1$.
+
+1. Show that no $s$ with $2 \le s \le N/(3B)$ makes $c\,s^e \bmod N$ conforming.
+2. Prove that $m$ lies in an interval of each $M_i$, and that the algorithm returns $m$ if it stops.
+3. Show that each interval of $M_i$ has at most $\lfloor (B-1)/s_i \rfloor + 1$ integers, and that step 2c gives $s_i \ge 2s_{i-1} - 1$. Suppose that the steps $t+1, \ldots, t+j$ all use step 2c. How large must $j$ be so that each interval of $M_{t+j}$ is a single number?
+4. Let $M_{i-1}$ be one interval $[a, b]$. Show that step 3 has at most $\lfloor (s_i (b - a) + B - 1)/N \rfloor + 1$ values of $r$. What does this give for $i = 1$?
+5. Use the heuristic model: $ms \bmod N$ is uniform modulo $N$, and the last $k - 2$ bytes of a number in the window are uniform. Show that a number in the window is a well formed block with probability $p = (255/256)^8 (1 - (255/256)^{k-10})$. Compute $p$ for $k = 32$ and $k = 128$. How many queries does step 2a need on average if $N/B = 53164$ and $k = 32$, and if $N/B = 2^{16}$ and $k = 128$? The run of @ex:rsac-bleichenbacher needed 61047 queries for $s_1$. Is this surprising?
 :::
 
 ::: exercise exr:rsac-order-compute {level=2 compute=true}

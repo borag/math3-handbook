@@ -26,6 +26,9 @@ $$ \mathcal{T} = \bigcap_{n \ge 1} \sigma(X_{n+1}, X_{n+2}, \ldots) . $$
 An event of $\mathcal{T}$ is a **tail event**, and a random variable with values in $[-\infty, \infty]$ that is measurable for $\mathcal{T}$ is a tail variable. For a sequence of σ-algebras $\mathcal{F}_1, \mathcal{F}_2, \ldots$ the tail σ-algebra is $\bigcap_n \sigma\big( \bigcup_{k > n} \mathcal{F}_k \big)$.
 :::
 
+::: lean def:indep-tail
+:::
+
 The intersection of σ-algebras is a σ-algebra, so $\mathcal{T}$ is one. Here are tail events and tail variables of a sequence of real random variables:
 
 1. $\{\lim_n X_n \text{ exists}\}$, and $\limsup_n X_n$ and $\liminf_n X_n$. For each $n$, $\limsup_k X_k = \limsup_k X_{n+k}$ is a function of $X_{n+1}, X_{n+2}, \ldots$.
@@ -53,12 +56,18 @@ The plan is to show that $\mathcal{T}$ is independent of itself. Then a tail eve
 For σ-algebras $\mathcal{F}_k$ the same proof works, with $\sigma(\mathcal{F}_1 \cup \cdots \cup \mathcal{F}_n)$ as $\mathcal{G}_n$.
 :::
 
+::: lean thm:indep-kolmogorov-01
+:::
+
 ::: proposition prop:indep-tail-constant (Tail variables are constant)
 Let $Y$ be a tail variable of an independent sequence, with values in $[-\infty, \infty]$. Then there is a constant $c \in [-\infty, \infty]$ with $Y = c$ almost surely.
 :::
 
 ::: proof
 For each $y \in \mathbb{R}$ the event $\{Y \le y\}$ is a tail event, so $F(y) = \mathbb{P}(Y \le y)$ is $0$ or $1$. The function $F$ is nondecreasing. Put $c = \inf\{y \in \mathbb{R} : F(y) = 1\}$, with $\inf \varnothing = \infty$. If $c$ is finite, then $F(y) = 0$ for $y < c$ and $F(y) = 1$ for $y > c$. So $\mathbb{P}(Y \le c - 1/k) = 0$ and $\mathbb{P}(Y \le c + 1/k) = 1$ for each $k$, and by continuity $\mathbb{P}(Y < c) = 0$ and $\mathbb{P}(Y \le c) = 1$. So $Y = c$ almost surely. If $c = \infty$, then $\mathbb{P}(Y \le k) = 0$ for each $k$, and $Y = \infty$ almost surely. If $c = -\infty$, then $\mathbb{P}(Y \le -k) = 1$ for each $k$, and $Y = -\infty$ almost surely.
+:::
+
+::: lean prop:indep-tail-constant
 :::
 
 For an independent sequence, $\limsup_n X_n$ and $\limsup_n \frac1n (X_1 + \cdots + X_n)$ are constants, possibly $\pm \infty$. For the tail variable $\lim_n L_n / \log_2 n$ of @prop:indep-longest-run, where the limit exists, @prop:indep-tail-constant says only that it is a constant, and the lemmas say that it is $1$.
@@ -103,6 +112,9 @@ $$ \sum_{n \ge 1} \mathbb{P}\big( |X_n| > e^{\varepsilon n} \big) = \sum_{n \ge 
 By the first lemma, $|X_n| \le e^{\varepsilon n}$ for all large $n$, almost surely, so $\limsup_n |X_n|^{1/n} \le e^{\varepsilon}$. Take $\varepsilon = 1/k$ for all $k$: the limsup is at most $1$. For the other bound, there is $\delta > 0$ with $p = \mathbb{P}(|X_1| > \delta) > 0$, since $X_1$ is not almost surely $0$. The events $\{|X_n| > \delta\}$ are independent with the sum of probabilities $\infty$. By the second lemma, $|X_n| > \delta$ for infinitely many $n$, and for these $n$, $|X_n|^{1/n} > \delta^{1/n} \to 1$. So the limsup is at least $1$.
 
 For part 2, fix $K > 0$ and put $Z = \log^+ |X_1| / K$. Then $\mathbb{E}[Z] = \infty$. Now $\mathbb{P}(Z > n) \ge \mathbb{P}(Z > t)$ for $t \ge n$, so $\sum_{n \ge 0} \mathbb{P}(Z > n) \ge \int_0^\infty \mathbb{P}(Z > t) \, dt = \infty$. By the second lemma, $|X_n| > e^{K n}$ for infinitely many $n$, almost surely. So $\limsup_n |X_n|^{1/n} \ge e^K$ for each $K$, and $R = 0$.
+:::
+
+::: lean prop:indep-radius
 :::
 
 The standard normal law has $\mathbb{E}[\log^+ |X_1|] \le \mathbb{E}|X_1| < \infty$, so $R = 1$, as the simulation shows. The Cauchy law also gives $R = 1$, although it has no mean. A law with the tail $\mathbb{P}(|X_1| > t) = 1 / \log t$ for $t \ge e$ gives $R = 0$ (@exr:indep-radius-laws).

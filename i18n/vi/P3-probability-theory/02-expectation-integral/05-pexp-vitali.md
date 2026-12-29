@@ -1,7 +1,7 @@
 ---
 title: Định lý Vitali và bổ đề Scheffé
 source: content/P3-probability-theory/02-expectation-integral/05-pexp-vitali.md
-source_hash: "bf6402dd"
+source_hash: "a9ac537d"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $$ \mathbb{E}|X_n - X| \le \varepsilon + \mathbb{E}\big[|X_n - X| \mathbf{1}_{A_
 Vì $X_n \to X$ theo xác suất nên $\mathbb{P}(A_n) < \delta$ với mọi $n$ đủ lớn, và khi đó vế phải nhỏ hơn $3\varepsilon$. Cuối cùng, $|\mathbb{E}[X_n] - \mathbb{E}[X]| \le \mathbb{E}|X_n - X|$.
 :::
 
+::: lean thm:pexp-vitali
+:::
+
 Định lý Vitali chứa định lý hội tụ bị trội, nhờ phần 2 của @prop:pexp-bounded-lp-ui, và nó chỉ cần hội tụ theo xác suất. Với các gai, $X_n \to 0$ hầu chắc chắn và $\mathbb{E}|X_n - 0| = 1$, nên họ này không khả tích đều, như @ex:pexp-ui-three-families đã cho thấy. Với các gai nhỏ hơn, $\mathbb{E}|X_n| = 1/\sqrt{n} \to 0$, đúng như định lý dự đoán.
 
 ::: pitfall pit:pexp-vitali-means (Kỳ vọng hội tụ không kéo theo tính khả tích đều)
@@ -63,6 +66,9 @@ $$ \sup_{A} |P_n(A) - P(A)| = \frac12 \int |f_n - f| \, d\mu \to 0 . $$ {#eq:pex
 1. Vì $|x| = 2x^+ - x$ nên $|X - X_n| = 2(X - X_n)^+ - (X - X_n)$. Biến $(X - X_n)^+$ tiến tới $0$ hầu chắc chắn và nằm giữa $0$ và $X$, một biến khả tích. Theo định lý hội tụ bị trội, $\mathbb{E}[(X - X_n)^+] \to 0$. Ngoài ra $\mathbb{E}[X - X_n] \to 0$ theo giả thiết. Vậy $\mathbb{E}|X - X_n| \to 0$.
 
 2. Khẳng định thứ nhất là phần 1 trên không gian đo $(S, \mu)$, với $\int f_n \, d\mu = \int f \, d\mu = 1$; chứng minh trên không dùng $\mu(S) = 1$, mà chỉ dùng việc $f$ khả tích. Với một biến cố $A$, $P_n(A) - P(A) = \int_A (f_n - f) \, d\mu$. Đại lượng này lớn nhất khi $A = \{f_n > f\}$, và khi đó nó bằng $\int (f_n - f)^+ \, d\mu$. Vì $\int (f_n - f) \, d\mu = 0$, phần dương và phần âm có tích phân bằng nhau, mỗi tích phân bằng $\frac12 \int |f_n - f| \, d\mu$. Cận tương tự cũng đúng cho $P(A) - P_n(A)$.
+:::
+
+::: lean prop:pexp-scheffe
 :::
 
 Vế trái của @eq:pexp-total-variation là [[total-variation-distance]] giữa $P_n$ và $P$, như trong P1, Chương 12. Nó kiểm soát xác suất của mọi biến cố cùng một lúc, nên nó mạnh hơn nhiều so với hội tụ theo phân phối, và hội tụ theo phân phối là tất cả những gì định lý giới hạn trung tâm cho ta.

@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F2-logic/00-front/01-f2-how-to-use.md
-source_hash: "08dcab49"
+source_hash: "8d669974"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Mỗi chương có cùng các phần.
 8. Một bản tóm tắt.
 9. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu và các cuốn sách kinh điển. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Nhiều định lý của sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, trong thư viện Lean của bộ sách. F1, Chương 12 dạy cách đọc Lean, còn Mục 3.9 và 6.8 so sánh các quy tắc của cuốn sách này với các quy tắc của Lean.
+Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Nhiều định lý của sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, trong thư viện Lean của bộ sách. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6. Mục 3.9 và 6.8 của cuốn sách này so sánh các quy tắc của nó với các quy tắc của Lean.
 
 ## Cách đọc
 
@@ -75,5 +75,5 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Lộ trình cốt lõi, cho một học kỳ: Chương 1, 3, 5 và 7, cùng Mục 4.1 đến 4.5, 6.1 đến 6.6, 8.1, 8.2 và 8.4 đến 8.6.
 - Lộ trình tới F5 Tính toán được: Chương 1, 3, 5 và 11, cùng Mục 6.1 đến 6.5, 7.1, 7.7 và 10.1 đến 10.3.
 - Lộ trình tới F7 Lý thuyết kiểu: Chương 1 và 3, Mục 4.1, và Mục 6.1 đến 6.5 và 6.8.
-- Lộ trình lý thuyết mô hình, tới F8 Lý thuyết mô hình: Chương 1, Mục 2.3 đến 2.6, Chương 5, 7, 8 và 9, và Mục 10.4 và 10.5.
+- Lộ trình lý thuyết mô hình, tới F8 Lý thuyết mô hình: Chương 1, và Mục 2.1, 2.3 đến 2.6, 3.1 đến 3.6 và 4.1 đến 4.6. Tiếp theo là Chương 5, Mục 6.1 đến 6.6, Chương 7, 8 và 9, và Mục 10.2 đến 10.6.
 - Lộ trình tính toán: Chương 1, Mục 2.1, 2.2, 2.7 và 2.8, Mục 3.8, 5.6 và 6.7, Mục 9.4 và Mục 11.1, cùng các chương trình Go.

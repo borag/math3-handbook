@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P6-stochastic-calculus/03-ito-formula/solutions.md
-source_hash: "caa4e275"
+source_hash: "48172ee7"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ vì $(2k)! = (2 \cdot 4 \cdots 2k) \cdot (1 \cdot 3 \cdots (2k - 1)) = 2^k k! \,
 ::: solution exr:itof-exp-bounded
 1. $Z_t = \exp(\int_0^t H \, dB - \frac12 \int_0^t H^2 \, ds)$, nên
 $$ Z_t^2 = \exp \Bigl( \int_0^t 2H \, dB - \frac12 \int_0^t 4H^2 \, ds \Bigr) \exp \Bigl( \int_0^t H^2 \, ds \Bigr) = \mathcal{E}(2 H \cdot B)_t \, e^{\int_0^t H_s^2 \, ds} \le e^{c^2 t} \, \mathcal{E}(2 H \cdot B)_t . $$
-Quá trình $\mathcal{E}(2 H \cdot B)$ là một martingale địa phương liên tục dương theo @thm:itof-exponential, do đó là một siêu martingale (@prop:qvs-supermartingale) có trung bình không quá $1$. Vậy $\mathbb{E} Z_t^2 \le e^{c^2 t}$.
+Quá trình $\mathcal{E}(2 H \cdot B)$ là một martingale địa phương liên tục dương theo @thm:itof-exponential, do đó là một martingale trên (@prop:qvs-supermartingale) có trung bình không quá $1$. Vậy $\mathbb{E} Z_t^2 \le e^{c^2 t}$.
 2. Theo @thm:itof-exponential, $Z = 1 + \int Z H \, dB$. Theo phần 1 và định lý Fubini, $\mathbb{E} \int_0^t Z_s^2 H_s^2 \, ds \le c^2 \int_0^t e^{c^2 s} \, ds < \infty$, nên $ZH$ thuộc $L^2$ trên $[0, t]$, và tích phân là một martingale trên $[0, t]$ theo @cor:itoi-isometry. Vì $t$ tùy ý, $Z$ là một martingale.
 :::
 
@@ -128,7 +128,7 @@ Cho $a \ge 1$ và $T_a = \inf \{ t : Z_t = a \}$; với $a = 1$, $T_a = 0$. Quá
 
 ::: solution exr:itof-taylor
 Cho $0 = t_0 < \dots < t_n = t$ có đường kính $\delta \to 0$, và viết $\Delta_k = B_{t_{k+1}} - B_{t_k}$, $h_k = t_{k+1} - t_k$ và $M = \sup \lvert f'' \rvert$. Công thức Taylor với một giá trị trung gian $\xi_k$ nằm giữa $B_{t_k}$ và $B_{t_{k+1}}$ cho $f(B_t) - f(B_0) = S_1 + \frac12 (S_2 + S_3 + S_4)$ với
-$$ S_1 = \sum_k f'(B_{t_k}) \Delta_k , \quad S_2 = \sum_k f''(B_{t_k}) h_k , \quad S_3 = \sum_k f''(B_{t_k}) (\Delta_k^2 - h_k) , \quad S_4 = \sum_k (f''(\xi_k) - f''(B_{t_k})) \Delta_k^2 . $$
+$$ \begin{aligned} S_1 &= \sum_k f'(B_{t_k}) \Delta_k , & S_2 &= \sum_k f''(B_{t_k}) h_k , \\ S_3 &= \sum_k f''(B_{t_k}) (\Delta_k^2 - h_k) , & S_4 &= \sum_k (f''(\xi_k) - f''(B_{t_k})) \Delta_k^2 . \end{aligned} $$
 $S_1 \to \int_0^t f'(B) \, dB$ theo xác suất, nhờ @prop:itoi-riemann, và $S_2 \to \int_0^t f''(B_s) \, ds$ với mọi quỹ đạo, vì là tổng Riemann của một hàm liên tục. Các số hạng $Y_k$ của $S_3$ trực giao: với $j < k$, $\mathbb{E}[Y_j Y_k] = \mathbb{E}[Y_j f''(B_{t_k}) \mathbb{E}[\Delta_k^2 - h_k \mid \mathcal{F}_{t_k}]] = 0$. Và $\mathbb{E} Y_k^2 \le M^2 \mathbb{E} (\Delta_k^2 - h_k)^2 = 2 M^2 h_k^2$. Vậy $\mathbb{E} S_3^2 \le 2 M^2 \sum_k h_k^2 \le 2 M^2 t \delta \to 0$. Với $S_4$, đặt $K = \max_{s \le t} \lvert B_s \rvert$ và $w(r) = \sup \{ \lvert f''(u) - f''(v) \rvert : \lvert u \rvert, \lvert v \rvert \le K, \lvert u - v \rvert \le r \}$. Khi đó $\lvert S_4 \rvert \le w(\max_k \lvert \Delta_k \rvert) \sum_k \Delta_k^2$. Quỹ đạo liên tục đều trên $[0, t]$ và $f''$ liên tục đều trên $[-K, K]$, nên nhân tử thứ nhất dần tới $0$ với mọi quỹ đạo, và $\sum_k \Delta_k^2 \to t$ theo xác suất (@thm:brown-quadratic-variation). Vậy $S_4 \to 0$ theo xác suất, và giới hạn của vế phải là @eq:itof-one. Tính bị chặn của $f''$ chỉ được dùng cho $S_3$; phép địa phương hóa giúp bỏ được điều kiện này, như trong Bước 2 của @thm:itof-ito.
 :::
 

@@ -27,7 +27,7 @@ This is the definition of N6 (@def:mct-uniformly-integrable) on a probability sp
 The largest tail mean $\sup_n \mathbb{E}[|X_n| \mathbf{1}\{|X_n| > K\}]$ against the level $K$. For the spikes $n \, \mathbf{1}\{U < 1/n\}$ it stays at $1$. For the smaller spikes $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$ it falls like $1/K$. For one exponential variable it is $(K + 1) e^{-K}$. The dots are the simulated values of @ex:pexp-ui-three-families.
 :::
 
-::: algorithm alg:pexp-ui-tail (The empirical tail mean)
+::: algorithm alg:pexp-ui-tail (The empirical tail mean) {lean="none: checked by the Go tests"}
 Input: a sample $x_1, \ldots, x_m$ of a random variable $X$ and a level $K \ge 0$.
 
 1. Put $s = 0$.
@@ -70,6 +70,9 @@ With $A = \Omega$ and a $K$ where the supremum of the tail means is at most $1$,
 Conversely, suppose 1 and 2, and let $C = \sup_i \mathbb{E}|X_i|$. Fix $\varepsilon > 0$ and take $\delta$ from part 2. By Markov's inequality, $\mathbb{P}(|X_i| > K) \le C / K < \delta$ for each $i$ when $K > C / \delta$. Part 2 with $A = \{|X_i| > K\}$ then gives a tail mean below $\varepsilon$ for each $i$.
 :::
 
+::: lean prop:pexp-ui-forms
+:::
+
 Part 1 is not enough without part 2: the spikes have $\mathbb{E}|X_n| = 1$ for each $n$. Part 2 fails for them, since $A = \{U < 1/n\}$ has the probability $1/n$ and $\mathbb{E}[X_n \mathbf{1}_A] = 1$.
 
 ## Sufficient conditions
@@ -83,6 +86,9 @@ Part 1 is not enough without part 2: the spikes have $\mathbb{E}|X_n| = 1$ for e
 ::: proof
 For one integrable $Y$, $Y \mathbf{1}\{Y > K\} \to 0$ almost surely as $K \to \infty$ and it is dominated by $Y$, so $\mathbb{E}[Y \mathbf{1}\{Y > K\}] \to 0$ by dominated convergence. This gives part 1, by a maximum over the finite family. For part 2, $|X_i| \mathbf{1}\{|X_i| > K\} \le Y \mathbf{1}\{Y > K\}$, so each tail mean is at most the tail mean of $Y$. For part 3, on the event $\{|X_i| > K\}$ we have $|X_i| \le |X_i|^p / K^{p - 1}$, so
 $$ \mathbb{E}\big[|X_i| \mathbf{1}\{|X_i| > K\}\big] \le \frac{\sup_j \mathbb{E}|X_j|^p}{K^{p - 1}} \to 0 . $$
+:::
+
+::: lean prop:pexp-bounded-lp-ui
 :::
 
 The smaller spikes have $\mathbb{E}[X_n^2] = n \cdot \frac1n = 1$, so part 3 applies with $p = 2$, and the bound is $1/K$, the rate in @fig:pexp-ui. The spikes are bounded in $L^1$ only, and $p = 1$ is not enough.
@@ -101,6 +107,9 @@ The function $G$ can be chosen convex and nondecreasing.
 We prove the "if" part. The "only if" part, with a convex $G$, is @exr:pexp-vallee-poussin-converse. Let $C = \sup_i \mathbb{E}[G(|X_i|)]$ and fix $M > 0$. Choose $K$ with $G(x) \ge M x$ for each $x > K$. On the event $\{|X_i| > K\}$, $|X_i| \le G(|X_i|)/M$, so
 $$ \mathbb{E}\big[|X_i| \mathbf{1}\{|X_i| > K\}\big] \le \frac{\mathbb{E}[G(|X_i|)]}{M} \le \frac{C}{M} $$
 for each $i$. As $M$ is arbitrary, the tail means tend to $0$ uniformly.
+:::
+
+::: lean thm:pexp-vallee-poussin
 :::
 
 @fig:pexp-vallee-poussin shows the test for the two families of spikes. For $G(x) = x \log(1 + x)$ the spikes $n \, \mathbf{1}\{U < 1/n\}$ give $\mathbb{E}[G(X_n)] = \log(1 + n)$, which is not bounded. The criterion says more: no function $G$ with $G(x)/x \to \infty$ has bounded means on this family. The smaller spikes pass with $G(x) = x^2$.

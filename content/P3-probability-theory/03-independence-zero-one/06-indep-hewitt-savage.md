@@ -56,6 +56,9 @@ A finite permutation of $\mathbb{N} = \{1, 2, \ldots\}$ is a bijection $\pi$ of 
 Let $X = (X_1, X_2, \ldots)$ be a sequence of real random variables, a random element of $\mathbb{R}^{\mathbb{N}}$ with the product σ-algebra. A set $B$ of the product σ-algebra is symmetric when $x \circ \pi \in B$ exactly when $x \in B$, for each finite permutation $\pi$ and each $x \in \mathbb{R}^{\mathbb{N}}$. An event $\{X \in B\}$ with a symmetric set $B$ is an exchangeable event. These events form the **exchangeable σ-algebra** of $X$.
 :::
 
+::: lean def:indep-exchangeable
+:::
+
 The symmetric sets form a σ-algebra, since the conditions are kept under complements and countable unions. So the exchangeable events form a σ-algebra. Each tail event is exchangeable. Indeed, for each $n$ a tail event $A$ has the form $\{X \in B_n\}$ with $B_n$ in $\sigma(x_{n+1}, x_{n+2}, \ldots)$, the σ-algebra of the coordinates after $n$. The set $B_n$ can change with $n$, so let $B = \limsup_n B_n$. Then $A = \limsup_n \{X \in B_n\} = \{X \in B\}$, and $B = \limsup_{n \ge m} B_n$ is in $\sigma(x_{m+1}, x_{m+2}, \ldots)$ for each $m$. A finite permutation $\pi$ fixes all places after some $m$, and $B$ depends only on these places. So $x \circ \pi \in B$ exactly when $x \in B$.
 
 The exchangeable σ-algebra is larger. Here are exchangeable events that are not tail events:
@@ -78,6 +81,9 @@ Let $\mathcal{G}$ be the class of the events $A$ with this property. It contains
 It contains $\Omega$. It is closed under complements, since $A^c \mathbin{\triangle} A_n^c = A \mathbin{\triangle} A_n$. Let $A^{(1)}, A^{(2)}, \ldots$ be in $\mathcal{G}$, with the union $A$. By continuity, there is $K$ with $\mathbb{P}\big(A \setminus \bigcup_{k \le K} A^{(k)}\big) < \varepsilon / 2$. For each $k \le K$ take $n_k$ and $B_k \in \mathcal{F}_{n_k}$ with $\mathbb{P}(A^{(k)} \mathbin{\triangle} B_k) < \varepsilon / (2K)$. Put $n = \max_k n_k$ and $B = \bigcup_{k \le K} B_k \in \mathcal{F}_n$. A point of $A \mathbin{\triangle} B$ lies in $A \setminus \bigcup_{k \le K} A^{(k)}$ or in some $A^{(k)} \mathbin{\triangle} B_k$, so $\mathbb{P}(A \mathbin{\triangle} B) < \varepsilon / 2 + K \cdot \varepsilon / (2K) = \varepsilon$.
 :::
 
+::: lean lem:indep-approximation
+:::
+
 Now we can prove the **Hewitt-Savage 0-1 law**, the 0-1 law for exchangeable events.
 
 ::: theorem thm:indep-hewitt-savage (Hewitt-Savage 0-1 law)
@@ -93,6 +99,9 @@ $$ \mathbb{P}(A \mathbin{\triangle} A'_n) = \mathbb{P}\big( \{X \circ \pi_n \in 
 where the middle step uses that the event is the same function of $X \circ \pi_n$ as the right side is of $X$.
 3. The events $A_n$ and $A'_n$ use the disjoint blocks $\{1, \ldots, n\}$ and $\{n + 1, \ldots, 2n\}$, so they are independent by @thm:indep-grouping, and they have the same probability. So $\mathbb{P}(A_n \cap A'_n) = \mathbb{P}(A_n)^2$.
 4. Now $|\mathbb{P}(A) - \mathbb{P}(A_n)| \le \varepsilon_n$ and $|\mathbb{P}(A) - \mathbb{P}(A_n \cap A'_n)| \le \mathbb{P}(A \mathbin{\triangle} A_n) + \mathbb{P}(A \mathbin{\triangle} A'_n) = 2 \varepsilon_n$. Let $n \to \infty$ in step 3: $\mathbb{P}(A) = \mathbb{P}(A)^2$.
+:::
+
+::: lean thm:indep-hewitt-savage
 :::
 
 The law needs one law for all the terms. In step 2 the permutation must not change the law of the sequence. @exr:indep-hewitt-savage-iid gives independent terms with different laws and an exchangeable event of probability $\frac12$.
@@ -113,6 +122,9 @@ Part 1 and the first claim of part 2 are @thm:indep-hewitt-savage, with @prop:in
 For the second claim of part 2, write $S_n = X_1 + S'_n$ with $S'_n = X_2 + \cdots + X_n$. The sequence $(X_2, X_3, \ldots)$ has the same law as $(X_1, X_2, \ldots)$, so $\limsup_n S'_n = c$ almost surely as well. If $c$ is finite, then $c = \limsup_n S_n = X_1 + c$, and $X_1 = 0$ almost surely. So $c$ is not finite.
 
 For part 3, the walk $-S_n$ has steps with the same law, so $\limsup_n (-S_n) = -\liminf_n S_n$ has the same constant value $c$. If $c = -\infty$, then $\liminf_n S_n = +\infty$, which is larger than $\limsup_n S_n = -\infty$. That is impossible, so $c = +\infty$, and $\liminf_n S_n = -c = -\infty$.
+:::
+
+::: lean prop:indep-walk-return-01
 :::
 
 For the [[simple-random-walk]] with steps $\pm 1$, part 3 says that the walk goes above each level and below each level infinitely often. A walk with steps $\pm 1$ cannot jump over $0$, so it visits $0$ infinitely often, with probability $1$. This is the recurrence of the walk of P1, Chapter 12, with a proof that does not count paths. For $p = 0.6$, the strong law gives $S_n / n \to 0.2$, so $S_n \to \infty$ and the walk visits $0$ only finitely often.

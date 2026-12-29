@@ -1,7 +1,7 @@
 ---
 title: Biến cố hoán đổi được và luật Hewitt-Savage
 source: content/P3-probability-theory/03-independence-zero-one/06-indep-hewitt-savage.md
-source_hash: "b8ec23dc"
+source_hash: "b1f7e246"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ Một hoán vị hữu hạn của $\mathbb{N} = \{1, 2, \ldots\}$ là một son
 Cho $X = (X_1, X_2, \ldots)$ là một dãy biến ngẫu nhiên thực, tức là một phần tử ngẫu nhiên của $\mathbb{R}^{\mathbb{N}}$ với σ-đại số tích. Một tập $B$ của σ-đại số tích là đối xứng nếu $x \circ \pi \in B$ khi và chỉ khi $x \in B$, với mọi hoán vị hữu hạn $\pi$ và mọi $x \in \mathbb{R}^{\mathbb{N}}$. Một biến cố $\{X \in B\}$ với $B$ là một tập đối xứng là một biến cố hoán đổi được. Các biến cố này lập thành **σ-đại số hoán đổi được** của $X$.
 :::
 
+::: lean def:indep-exchangeable
+:::
+
 Các tập đối xứng lập thành một σ-đại số, vì các điều kiện được bảo toàn qua phần bù và hợp đếm được. Do đó các biến cố hoán đổi được lập thành một σ-đại số. Mỗi biến cố đuôi đều hoán đổi được. Thật vậy, với mỗi $n$, một biến cố đuôi $A$ có dạng $\{X \in B_n\}$ với $B_n$ thuộc $\sigma(x_{n+1}, x_{n+2}, \ldots)$, σ-đại số của các tọa độ sau $n$. Tập $B_n$ có thể thay đổi theo $n$, nên ta đặt $B = \limsup_n B_n$. Khi đó $A = \limsup_n \{X \in B_n\} = \{X \in B\}$, và $B = \limsup_{n \ge m} B_n$ thuộc $\sigma(x_{m+1}, x_{m+2}, \ldots)$ với mỗi $m$. Một hoán vị hữu hạn $\pi$ giữ nguyên mọi vị trí sau một $m$ nào đó, và $B$ chỉ phụ thuộc vào các vị trí này. Do đó $x \circ \pi \in B$ khi và chỉ khi $x \in B$.
 
 σ-đại số hoán đổi được lớn hơn. Sau đây là các biến cố hoán đổi được không phải là biến cố đuôi:
@@ -82,6 +85,9 @@ Gọi $\mathcal{G}$ là lớp các biến cố $A$ có tính chất này. Nó ch
 Lớp này chứa $\Omega$. Nó đóng với phép lấy phần bù, vì $A^c \mathbin{\triangle} A_n^c = A \mathbin{\triangle} A_n$. Cho $A^{(1)}, A^{(2)}, \ldots$ thuộc $\mathcal{G}$, có hợp là $A$. Theo tính liên tục, có $K$ với $\mathbb{P}\big(A \setminus \bigcup_{k \le K} A^{(k)}\big) < \varepsilon / 2$. Với mỗi $k \le K$, lấy $n_k$ và $B_k \in \mathcal{F}_{n_k}$ với $\mathbb{P}(A^{(k)} \mathbin{\triangle} B_k) < \varepsilon / (2K)$. Đặt $n = \max_k n_k$ và $B = \bigcup_{k \le K} B_k \in \mathcal{F}_n$. Một điểm của $A \mathbin{\triangle} B$ nằm trong $A \setminus \bigcup_{k \le K} A^{(k)}$ hoặc trong một $A^{(k)} \mathbin{\triangle} B_k$ nào đó, nên $\mathbb{P}(A \mathbin{\triangle} B) < \varepsilon / 2 + K \cdot \varepsilon / (2K) = \varepsilon$.
 :::
 
+::: lean lem:indep-approximation
+:::
+
 Bây giờ ta có thể chứng minh **luật 0-1 Hewitt-Savage**, luật 0-1 cho các biến cố hoán đổi được.
 
 ::: theorem thm:indep-hewitt-savage (Luật 0-1 Hewitt-Savage)
@@ -97,6 +103,9 @@ $$ \mathbb{P}(A \mathbin{\triangle} A'_n) = \mathbb{P}\big( \{X \circ \pi_n \in 
 trong đó bước ở giữa dùng việc biến cố là cùng một hàm của $X \circ \pi_n$ như vế phải là hàm của $X$.
 3. Các biến cố $A_n$ và $A'_n$ dùng các khối rời nhau $\{1, \ldots, n\}$ và $\{n + 1, \ldots, 2n\}$, nên chúng độc lập theo @thm:indep-grouping, và chúng có cùng xác suất. Do đó $\mathbb{P}(A_n \cap A'_n) = \mathbb{P}(A_n)^2$.
 4. Ta có $|\mathbb{P}(A) - \mathbb{P}(A_n)| \le \varepsilon_n$ và $|\mathbb{P}(A) - \mathbb{P}(A_n \cap A'_n)| \le \mathbb{P}(A \mathbin{\triangle} A_n) + \mathbb{P}(A \mathbin{\triangle} A'_n) = 2 \varepsilon_n$. Cho $n \to \infty$ trong bước 3: $\mathbb{P}(A) = \mathbb{P}(A)^2$.
+:::
+
+::: lean thm:indep-hewitt-savage
 :::
 
 Luật này cần một phân phối chung cho mọi số hạng. Trong bước 2, hoán vị không được làm thay đổi phân phối của dãy. @exr:indep-hewitt-savage-iid đưa ra các số hạng độc lập với các phân phối khác nhau và một biến cố hoán đổi được có xác suất $\frac12$.
@@ -117,6 +126,9 @@ Phần 1 và khẳng định thứ nhất của phần 2 là @thm:indep-hewitt-s
 Với khẳng định thứ hai của phần 2, viết $S_n = X_1 + S'_n$ với $S'_n = X_2 + \cdots + X_n$. Dãy $(X_2, X_3, \ldots)$ có cùng phân phối với $(X_1, X_2, \ldots)$, nên cũng có $\limsup_n S'_n = c$ hầu chắc chắn. Nếu $c$ hữu hạn thì $c = \limsup_n S_n = X_1 + c$, và $X_1 = 0$ hầu chắc chắn. Do đó $c$ không hữu hạn.
 
 Với phần 3, bước ngẫu nhiên $-S_n$ có các bước với cùng phân phối, nên $\limsup_n (-S_n) = -\liminf_n S_n$ có cùng giá trị hằng $c$. Nếu $c = -\infty$ thì $\liminf_n S_n = +\infty$, lớn hơn $\limsup_n S_n = -\infty$. Điều này không thể xảy ra, nên $c = +\infty$, và $\liminf_n S_n = -c = -\infty$.
+:::
+
+::: lean prop:indep-walk-return-01
 :::
 
 Với [[simple-random-walk|bước ngẫu nhiên đơn giản]] có các bước $\pm 1$, phần 3 nói rằng bước ngẫu nhiên vượt lên trên mọi mức và xuống dưới mọi mức vô hạn lần. Một bước ngẫu nhiên với các bước $\pm 1$ không thể nhảy qua $0$, nên nó thăm $0$ vô hạn lần, với xác suất $1$. Đây là tính hồi quy của bước ngẫu nhiên trong P1, Chương 12, với một chứng minh không cần đếm đường đi. Với $p = 0.6$, luật mạnh cho $S_n / n \to 0.2$, nên $S_n \to \infty$ và bước ngẫu nhiên chỉ thăm $0$ hữu hạn lần.

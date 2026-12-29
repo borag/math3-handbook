@@ -1,7 +1,7 @@
 ---
 title: Định lý Yamada-Watanabe
 source: content/P6-stochastic-calculus/06-martingale-problem/03-wsol-yamada-watanabe.md
-source_hash: "e6a7682e"
+source_hash: "b40859cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Không gian trong chứng minh của @thm:wsol-yamada-watanabe. Mỗi nghiệm $
 Cho $X$ là một quá trình liên tục và thích nghi trong $\mathbb{R}^d$, $B$ là một chuyển động Brown trong $\mathbb{R}^m$ đối với $(\mathcal{F}_t)$, và $\sigma$ là một hàm Borel sao cho, hầu chắc chắn, $\int_0^t \lvert \sigma(X_s) \rvert^2 \, ds < \infty$ với mọi $t$. Khi đó có các ánh xạ Borel $\Phi_n \colon C^d \times C^m \to C^d$, chỉ phụ thuộc vào $\sigma$, sao cho $\rho(\Phi_n(X, B), \int_0^\cdot \sigma(X_s) \, dB_s) \to 0$ theo xác suất. Nói riêng:
 
 1. phân phối của bộ ba $(X, B, \int_0^\cdot \sigma(X_s) \, dB_s)$ chỉ phụ thuộc vào phân phối của cặp $(X, B)$;
-2. nếu $(X, B)$ là một nghiệm yếu của @eq:wsol-sde, và $(X', B')$ là một cặp cùng loại, có cùng phân phối, trên một không gian có bộ lọc khác, thì $(X', B')$ là một nghiệm yếu với cùng phân phối ban đầu.
+2. Giả sử $(X, B)$ là một nghiệm yếu của @eq:wsol-sde, và $(X', B')$ là một cặp cùng loại, có cùng phân phối, trên một không gian có bộ lọc khác. Khi đó $(X', B')$ là một nghiệm yếu với cùng phân phối ban đầu.
 :::
 
 ::: proof
@@ -46,7 +46,7 @@ $$ \mathbb{P}(dx^1, dx^2, dw) = \mathbb{W}(dw) \, Q^1(w, dx^1) \, Q^2(w, dx^2) .
 Bây giờ hai nghiệm đã được dán lại dọc theo $w$, và $(x^j, w)$ có phân phối của $(X^j, B^j)$.
 
 *Bước 2: $w$ là một chuyển động Brown đối với cả hai.* Cố định $t$ và đặt $\theta_t w = w(t + \cdot) - w(t)$. Trên không gian của $X^j$, cặp $(X^j_{\cdot \wedge t}, B^j_{\cdot \wedge t})$ đo được đối với $\mathcal{F}_t$, và $\theta_t B^j$ độc lập với $\mathcal{F}_t$. Kiểm tra trên các tập $\{B^j_{\cdot \wedge t} \in D, \theta_t B^j \in E\}$ và dùng @thm:salg-pi-lambda, ta được $\mathbb{P}(X^j \in A \mid B^j) = \mathbb{P}(X^j \in A \mid B^j_{\cdot \wedge t})$ với $A \in \mathcal{C}_t$. Vậy $Q^j(\cdot, A)$ trùng $\mathbb{W}$-hầu khắp nơi với một hàm $q_j$ đo được đối với $\mathcal{W}_t$. Dưới $\mathbb{W}$, quỹ đạo $\theta_t w$ độc lập với $\mathcal{W}_t$ và có phân phối $\mathbb{W}$ (@prop:brown-increments). Do đó, với $A_1, A_2 \in \mathcal{C}_t$, $D \in \mathcal{W}_t$ và một tập Borel $E$,
-$$ \mathbb{P}(x^1 \in A_1, x^2 \in A_2, w \in D, \theta_t w \in E) = \int \mathbf{1}_D \, q_1 \, q_2 \, \mathbf{1}_E(\theta_t w) \, d\mathbb{W} = \mathbb{P}(x^1 \in A_1, x^2 \in A_2, w \in D) \, \mathbb{W}(E) . $$
+$$ \begin{aligned} \mathbb{P}(x^1 \in A_1, x^2 \in A_2, w \in D, \theta_t w \in E) &= \int \mathbf{1}_D \, q_1 \, q_2 \, \mathbf{1}_E(\theta_t w) \, d\mathbb{W} \\ &= \mathbb{P}(x^1 \in A_1, x^2 \in A_2, w \in D) \, \mathbb{W}(E) . \end{aligned} $$
 Theo @thm:salg-pi-lambda, $\theta_t w$ độc lập với $\sigma(x^1(s), x^2(s), w(s) : s \le t)$. Gọi $(\mathcal{G}_t)$ là bộ lọc này sau khi được đầy đủ hóa và làm cho liên tục phải. Tính độc lập chuyển sang $\mathcal{G}_t$, vì các số gia sau $t + \varepsilon$ độc lập với $\mathcal{G}_t$ và $w$ liên tục. Vậy $w$ là một chuyển động Brown đối với $(\mathcal{G}_t)$, và $x^1$ và $x^2$ thích nghi.
 
 *Bước 3: tính duy nhất theo quỹ đạo.* Theo @lem:wsol-law, phần 2, mỗi $(x^j, w)$ là một nghiệm yếu xuất phát từ $x$ trên $(\Omega, (\mathcal{G}_t), \mathbb{P})$. Đây là hai nghiệm trên cùng một không gian với cùng một chuyển động Brown, nên $x^1 = x^2$ hầu chắc chắn. Khi đó $X^1$ và $X^2$ có phân phối của $x^1$ và của $x^2$, và hai phân phối này bằng nhau. Đây là phần 1.

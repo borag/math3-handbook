@@ -9,7 +9,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G1 | Topology | undergraduate | 2 | N3, F3 | 400 |
 | G2 | Classical Geometry | undergraduate | 2 | A2, A3, G24 | 350 |
 | G3 | Curves and Surfaces | undergraduate | 2 | N2, A2 | 413 |
-| G4 | Manifolds | undergraduate | 3 | G1, A2, N2 | 500 |
+| G4 | Manifolds | undergraduate | 3 | G1, A2, N2 | 556 |
 | G5 | Algebraic Topology | undergraduate | 3 | G1, A4 | 500 |
 | G6 | Riemann Surfaces | undergraduate | 4 | N5, G4, G5 | 400 |
 | G7 | Algebraic Varieties | undergraduate | 4 | A7, G1 | 467 |
@@ -19,7 +19,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G11 | Characteristic Classes | graduate | | G8 | 400 |
 | G12 | Lie Groups | graduate | | G4, G5, A9, N7 | 450 |
 | G13 | Schemes | graduate | | G7, F6 | 502 |
-| G14 | Cohomology of Schemes | graduate | | G13, A10 | 450 |
+| G14 | Cohomology of Schemes | graduate | | G13, A10 | 513 |
 | G15 | Complex Geometry | graduate | | G6, G11, N11 | 450 |
 | G16 | Symplectic Geometry | graduate | | G5, C8 | 450 |
 | G17 | Geometric Group Theory | graduate | | G3, G5, N7 | 400 |
@@ -29,7 +29,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G21 | Gauge Theory | research | | G11, G18, N11 | 450 |
 | G22 | Birational Geometry | research | | G14, G15 | 400 |
 | G23 | Stacks and Moduli | research | | G14, A11 | 450 |
-| G24 | Olympiad Geometry | high | | S24 | 350 |
+| G24 | Olympiad Geometry | high | | S24 | 354 |
 | G25 | Incidence Geometry and Buildings | graduate | | G2, A7 | 400 |
 | G26 | Convex Geometry | graduate | | N6 | 450 |
 | G27 | Dimension and Continua | graduate | | G5 | 350 |
@@ -51,7 +51,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G43 | Set-Theoretic Topology | research | | F9, G27 | 350 |
 | G44 | Minimal Surfaces and Scalar Curvature | research | | G8, N20 | 400 |
 
-Totals: 44 volumes, 18,789 pages; by level: high 1 volume, 350 pages; undergraduate 7 volumes, 3,030 pages (year 2: 3 volumes, 1,163 pages; year 3: 2 volumes, 1,000 pages; year 4: 2 volumes, 867 pages); graduate 17 volumes, 7,409 pages; research 19 volumes, 8,000 pages.
+Totals: 44 volumes, 18,912 pages; by level: high 1 volume, 354 pages; undergraduate 7 volumes, 3,086 pages (year 2: 3 volumes, 1,163 pages; year 3: 2 volumes, 1,056 pages; year 4: 2 volumes, 867 pages); graduate 17 volumes, 7,472 pages; research 19 volumes, 8,000 pages.
 
 ## High
 
@@ -64,9 +64,9 @@ slug: olympiad-geometry
 level: high
 grades: [10, 11, 12]
 prereqs: [S24]
-pages: 350
+pages: 354
 msc: [51M, 51N]
-status: planned
+status: writing
 ```
 
 **Why read it.** An olympiad problem asks you to prove that three points lie on one line, or that four points lie on one circle, in a figure where no school theorem gives the answer. This volume gives you the tools that solve such problems, from angle chasing to inversion, and teaches you to choose the right tool for the figure in front of you.
@@ -75,7 +75,7 @@ status: planned
 
 **Chapters.** 1 What the school course gives you, and directed angles; 2 Cyclic quadrilaterals and angle chasing; 3 The power of a point and the radical axis; 4 Ceva and Menelaus; 5 The circles of a triangle: the Euler line, the nine-point circle, the incircle, the excircles and the Simson line; 6 Homothety and spiral similarity; 7 Lengths by trigonometry: Ptolemy, Stewart and Ceva in sines; 8 Complex numbers as coordinates; 9 Barycentric coordinates; 10 Inversion; 11 Poles, polars, cross ratio and harmonic division; 12 Pascal, Brianchon and Feuerbach.
 
-**Concept homes.** The volume starts after S16 Euclidean Geometry, S19 Trigonometry and S23 Vectors and Complex Numbers (through S24) and does not teach their concepts again. Congruence, similarity, the Pythagorean theorem, the inscribed angle theorem, tangents to a circle, the concurrence of the medians, the altitudes, the angle bisectors and the perpendicular bisectors, the laws of sines and cosines, and the complex plane have their home on shelf S; chapter 1 recalls them in one list, with a problem for each. This volume is the home of directed angles, the power of a point as a signed quantity, the radical axis, the theorems of Ceva and Menelaus, the Euler line, the nine-point circle, the Simson line, the theorems of Ptolemy and Stewart, centres of homothety, spiral similarity, inversion, pole and polar, harmonic division, the cross ratio of real points, and barycentric coordinates. If S16 states the intersecting chords theorem or Ceva's theorem, that statement keeps its home on S, and chapter 3 or 4 starts from it. G2 takes inversion and the cross ratio from this volume.
+**Concept homes.** The volume starts after S16 Euclidean Geometry, S19 Trigonometry and S23 Vectors and Complex Numbers (through S24) and does not teach their concepts again. Congruence, similarity, the Pythagorean theorem, the inscribed angle theorem, tangents to a circle, the concurrence of the medians, the altitudes, the angle bisectors and the perpendicular bisectors, the laws of sines and cosines, and the complex plane have their home on shelf S; chapter 1 recalls them in one list, with a problem for each. The power of a point, the Euler line and the nine-point circle have their home in S16, and enlargements in S12. This volume is the home of directed angles and directed lengths, the radical axis, the theorems of Ceva, Menelaus, Ptolemy, Stewart and Brianchon, the excircles, the Simson line, the Miquel point, isogonal conjugates and symmedians. Homothety, spiral similarity, barycentric coordinates, inversion, pole and polar, harmonic points, the cross ratio of real points and Pascal's theorem have their home in G2 (rule 5 of graph.md); the reader meets them here first. The plan ([94_g24.md](../94_g24.md), section 2) has the full lists.
 
 **For teachers.** The volume suits a student who has finished school geometry with proof and wants the national and international olympiads. Each chapter ends with problems from real competitions, in order of difficulty, with hints for all and full solutions for most. The usual difficulties are a proof that depends on the configuration of the figure (directed angles cure it), a computation chosen before the geometry is understood, and an inversion with the wrong centre.
 
@@ -129,7 +129,7 @@ status: released
 
 **Chapters.** 1 Axioms from Euclid to Hilbert; 2 Isometries of the plane; 3 Isometries of space and the finite subgroups of SO(3), with the Platonic solids; 4 Frieze groups and the 17 wallpaper groups; 5 Affine geometry; 6 Conics and quadrics through quadratic forms; 7 Spherical geometry; 8 The real projective plane; 9 Projective maps, the cross ratio over any field, and the fundamental theorem; 10 The hyperboloid model and the group O(2,1); 11 The Poincaré disc and the half-plane, built with inversion; 12 Klein's Erlangen program.
 
-**Concept homes.** Inversion and the cross ratio of real points come from G24; chapter 9 extends the cross ratio to any field. Möbius transformations have their home in N5 (chapter 6); chapter 11 uses the group generated by inversions of the plane, defined here, and notes the link to N5 without a dependency.
+**Concept homes.** The reader meets inversion and the cross ratio of real points in G24. G2 defines both in full and is their home (rule 5 of graph.md): the cross ratio over any field in chapter 9, and inversion in chapter 11. Möbius transformations have their home in N5 (chapter 6); chapter 11 uses the group generated by inversions of the plane, defined here, and notes the link to N5 without a dependency.
 
 **Sources.** Stillwell, The Four Pillars of Geometry (2005); Berger, Geometry I and II (1987); Coxeter, Introduction to Geometry (1969); Brannan, Esplen and Gray, Geometry (2012).
 
@@ -170,7 +170,7 @@ slug: manifolds
 level: undergraduate
 year: 3
 prereqs: [G1, A2, N2]
-pages: 500
+pages: 556
 msc: [58A, 57R]
 status: released
 ```
@@ -417,16 +417,16 @@ title: Cohomology of Schemes
 slug: cohomology-of-schemes
 level: graduate
 prereqs: [G13, A10]
-pages: 450
+pages: 513
 msc: [14F, 14C]
-status: planned
+status: writing
 ```
 
 **Why read it.** Cohomology measures how far local solutions are from gluing to global ones. On a projective variety it is finite, and its dimensions give the invariants of classical geometry: the genus, Riemann-Roch, intersection numbers. This volume computes them and proves the duality that links them.
 
 **Milestone.** Serre duality on a projective Cohen-Macaulay scheme, with the Riemann-Roch theorems for curves and surfaces as its first uses.
 
-**Chapters.** 1 Derived functor cohomology of sheaves; 2 Čech cohomology; 3 The cohomology of projective space; 4 Serre's finiteness and vanishing theorems; 5 Serre duality; 6 Riemann-Roch for curves; 7 Riemann-Roch for surfaces; 8 Cohomology and base change, semicontinuity; 9 Hilbert polynomials; 10 Algebraic de Rham cohomology and the Hodge-to-de Rham spectral sequence; 11 Chow groups and intersection theory.
+**Chapters.** 1 Derived functor cohomology of sheaves; 2 Čech cohomology; 3 The cohomology of projective space; 4 Serre's finiteness and vanishing theorems; 5 Serre duality; 6 Riemann-Roch for curves; 7 Riemann-Roch for surfaces; 8 Cohomology and base change, semicontinuity; 9 Hilbert polynomials; 10 Algebraic de Rham cohomology and the Hodge-to-de Rham spectral sequence; 11 Characteristic p and the degeneration of the spectral sequence; 12 Chow groups and first Chern classes; 13 Chern classes and intersection theory.
 
 **Recent research.** Prismatic cohomology (Bhatt and Scholze, 2022), which joins de Rham, crystalline and étale cohomology in mixed characteristic; its home is T14. Counterexamples to the Hochschild-Kostant-Rosenberg theorem in characteristic p (Antieau, Bhatt and Mathew, 2021). Sheaf cohomology on a site in Mathlib.
 
@@ -594,7 +594,7 @@ level: graduate
 prereqs: [N6]
 pages: 450
 msc: [52A, 52B]
-status: planned
+status: writing
 ```
 
 **Why read it.** Of all bodies with a given volume, the ball has the least surface area. This volume proves that, and much more, from one idea: the sum of convex bodies. You will see volume behave like a polynomial whose coefficients obey inequalities.

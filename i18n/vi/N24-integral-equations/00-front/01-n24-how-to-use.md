@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N24-integral-equations/00-front/01-n24-how-to-use.md
-source_hash: "1f694dcd"
+source_hash: "66471afd"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,11 +49,12 @@ Cuốn sách dành cho sinh viên năm thứ nhất hoặc năm thứ hai cao h�
 Bạn không cần biết gì về phương trình tích phân. Bạn cần những phần sau của các cuốn sách trước.
 
 - Từ N7: Chương 2 và 3 về không gian Hilbert và toán tử bị chặn, Chương 5 về cận đều và nghịch đảo bị chặn, và Chương 8 về phổ. Mục 9.2 đến 9.8 nói về toán tử compact và chỉ số. Mục 10.2 đến 10.7 nói về định lý phổ và giá trị kỳ dị, và Mục 11.2 đến 11.4 nói về đại số Banach.
-- Từ N8: Mục 1.3 đến 1.6, 2.5 và 3.3 về chuỗi Fourier, và Mục 5.2, 5.3 và 5.6 về phép biến đổi Fourier. Bạn cũng cần Mục 6.3 và 6.6 về định lý Plancherel và biến đổi Hilbert.
+- Từ N8: Mục 1.3 đến 1.7, 2.4 đến 2.6, 3.2 và 3.3 về chuỗi Fourier, và Mục 5.2, 5.3 và 5.6 về phép biến đổi Fourier. Bạn cũng cần Mục 6.3 và 6.6 về định lý Plancherel và biến đổi Hilbert.
 - Từ N5: Mục 3.6 và 3.7 về số vòng quấn, Chương 4 về công thức Cauchy, và Chương 5 đến 7 về thặng dư và nguyên lý acgumen. Mục 8.2 đến 8.4 nói về hàm điều hòa. Mục 11.5 đến 11.7 về hàm nguyên cần cho Chương 2 và 10, và Mục 12.5 về hàm gamma và hàm beta cần cho Chương 1 và 4.
-- Từ N2: Mục 3.4 về độ cong, Mục 12.6 về góc và số vòng quấn, và Chương 13 về định lý Green.
+- Từ N2: Mục 3.4 về độ cong, Mục 8.3 và 8.5 về hàm ngược và hàm ẩn, Mục 12.6 về góc và số vòng quấn, và Chương 13 về định lý Green.
 - Từ N3: Chương 8 về ánh xạ co, nơi phương trình tích phân đầu tiên được giải. Bạn cũng cần Chương 10 về định lý Arzelà-Ascoli và Chương 14 về xấp xỉ bằng đa thức. Tích phân Lebesgue được dùng ở gần như mọi trang, theo cách N7 dùng nó.
 - Từ A2: Mục 9.1 về dạng tam giác của một ma trận.
+- Từ N1: Mục 13.5 và 13.6 về công thức hình thang và công thức Simpson, cùng khai triển của sai số. Chỉ Chương 12 cần hai mục này.
 
 Hãy làm bài kiểm tra @sec:n24-are-you-ready trước. Bài này mất khoảng 75 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
@@ -66,7 +67,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Trong đó có các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ tính với con số. Một chứng minh dài bắt đầu bằng kế hoạch của nó, nói bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc. Mục cuối có từ “Liên kết” trong tiêu đề.
 5. Thuật toán. Mỗi chương có các chương trình viết bằng ngôn ngữ Go. Ví dụ là một chương trình giải bài toán Dirichlet, một chương trình tính định thức Fredholm, và một phương pháp đa cực nhanh. Các chương trình nằm trong thư mục `examples/N24` của mã nguồn cuốn sách, cùng các phép thử kiểm tra những con số trong văn bản.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có các toán tử compact, định lý luân phiên Fredholm, và các toán tử Fredholm cùng chỉ số của chúng. Chúng tôi không tìm thấy trong đó thế vị lớp, toán tử tích phân kỳ dị trên một đường cong hay toán tử Toeplitz. Vì vậy phần lớn các định lý của cuốn sách này vẫn đang chờ một chứng minh trong Mathlib. Mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có các toán tử compact, định lý luân phiên Fredholm, và các toán tử Fredholm cùng chỉ số của chúng. Chúng tôi không tìm thấy trong đó thế vị lớp, toán tử tích phân kỳ dị trên một đường cong hay toán tử Toeplitz. Vì vậy phần lớn các định lý của cuốn sách này vẫn đang chờ một chứng minh trong Mathlib. Mỗi chương có một bài tập trong Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.
@@ -111,7 +112,7 @@ Trong chủ đề này, dấu gây ra nhiều lỗi hơn ý tưởng. Các quy t
 - Trong Chương 5, chữ $\Phi$ là hàm $\frac{1}{2\pi} \log \frac{1}{|x|}$, còn trong Chương 6 đến 8 chữ này là một hàm chỉnh hình ở ngoài $\Gamma$.
 - Chữ $S_0$ là toán tử của thế vị lớp đơn, còn $S$ không có chỉ số dưới là toán tử kỳ dị có nhân $\frac{1}{\pi i (\tau - t)}$.
 - Chỉ số của một toán tử $A$ là $\dim \ker A - \dim \operatorname{coker} A$. Chữ $\kappa$ là một số vòng quấn, còn trong Chương 5 thì $\kappa(t)$ là một độ cong.
-- Biến đổi Fourier của N8 có $e^{-2\pi i x \xi}$. Chương 9 dùng $e^{i \omega x}$, như các sách về chủ đề này, và khung đầu tiên của chương nói cách đi từ dạng này sang dạng kia.
+- Biến đổi Fourier của N8 có $e^{-2\pi i x \xi}$. Chương 9 dùng $e^{i \omega x}$, như các sách về chủ đề này, và @rem:whop-transform nói cách đi từ dạng này sang dạng kia.
 
 Các cụm từ “toán tử Hankel” và “ma trận Hankel” luôn được viết đầy đủ, vì tên Hankel cũng thuộc về một phép biến đổi và một hàm. Một tham chiếu như “N7, Mục 9.5” chỉ tới một mục của N7.
 
@@ -125,7 +126,7 @@ Phần III, Chương 6 đến 8, có các nhân với điểm kỳ dị như c�
 
 Phần IV, Chương 9 đến 11, có các tích chập trên nửa đường thẳng và các ma trận của chúng. Chương 9 giải các phương trình ấy bằng một phép phân tích thành nhân tử. Chương 10 nói về các ma trận Toeplitz và định thức của chúng, với cả hai định lý giới hạn của Szegő. Chương 11 chứng minh định lý Gohberg-Krein, và tìm lại các phép đếm trước đó như những trường hợp của định lý này.
 
-Phần V là Chương 12. Chương này biến lý thuyết thành chương trình, và chứng minh các sai số của chúng giảm nhanh đến đâu. Phương pháp cuối cùng của cuốn sách cộng các thế vị của $N$ điện tích tại mọi vị trí của chúng trong một thời gian tăng như $N$, chứ không như $N^2$.
+Phần V là Chương 12. Chương này biến lý thuyết thành chương trình, và chứng minh các sai số của chúng giảm nhanh đến đâu. Phương pháp đa cực nhanh trong chương này cộng các thế vị của $N$ điện tích tại mọi vị trí của chúng trong một thời gian tăng như $N$, chứ không như $N^2$.
 
 ## Các lộ trình đọc
 
@@ -135,7 +136,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Phương trình có nhớ: Mục 1.2 đến 1.9.
 - Định thức của nhân: Mục 2.2, 2.4 đến 2.9 và 12.2 đến 12.4.
 - Phương trình loại một và bài toán ngược: Mục 1.2 đến 1.4, 1.6, 3.2 đến 3.8 và 4.2 đến 4.9.
-- Một chương trình giải phương trình Laplace: Mục 2.2 đến 2.4, 5.2 đến 5.9, 6.2 đến 6.6, 7.5, 7.6 và 12.2 đến 12.9.
+- Một chương trình giải phương trình Laplace: Mục 2.2 đến 2.4, 5.2 đến 5.9, 6.2 đến 6.6, 7.2, 7.5, 7.6 và 12.2 đến 12.9.
 - Bài toán bước nhảy trong mặt phẳng: Mục 2.3, 6.2 đến 6.8, 7.2 đến 7.5, 7.7 và 8.2 đến 8.9. Đây là lộ trình tới cuốn Phương trình vi phân và sai phân trong miền phức, hiện còn trong kế hoạch.
 - Phương trình trên nửa đường thẳng: Mục 1.2, 1.3, 1.7, 1.8, 8.2 và 9.2 đến 9.8.
 - Định thức Toeplitz: Mục 2.2, 2.4, 2.5, 2.8, 2.9 và 10.2 đến 10.9.

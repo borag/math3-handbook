@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C7-combinatorial-optimization/00-front/01-c7-how-to-use.md
-source_hash: "36739191"
+source_hash: "4fcc5649"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,13 +57,13 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Một khái niệm tổng quát được gặp lần đầu trên một đồ thị nhỏ. Sau đó là các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài bắt đầu bằng kế hoạch của nó, nói bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi thuật toán đi kèm một chứng minh rằng nó dừng, một chứng minh rằng đáp án của nó đúng hoặc gần với đáp án tốt nhất, và một cận cho thời gian của nó. Mỗi chương có các chương trình viết bằng ngôn ngữ Go cho những thuật toán chính. Chúng nằm trong thư mục `examples/C7` của mã nguồn cuốn sách, cùng các phép thử kiểm tra các số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có matroid, cặp ghép, ma trận unimodular và định lý Birkhoff. Nó không có luồng, không có lý thuyết về hàm dưới môđun và không có thuật toán xấp xỉ, nên nhiều định lý của cuốn sách này vẫn đang chờ một chứng minh hình thức ở đó. Mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có matroid, cặp ghép, ma trận unimodular và định lý Birkhoff. Nó không có luồng, không có lý thuyết về hàm dưới môđun và không có thuật toán xấp xỉ, nên nhiều định lý của cuốn sách này vẫn đang chờ một chứng minh hình thức ở đó. Mỗi chương có một bài tập trong Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.
 10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, nhiều bài lấy từ các bài báo gốc. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần cả một cuốn sách riêng. Các kết quả về độ khó ở Chương 10 đến 12 và các cận dưới ở Mục 6.8 là ví dụ. Văn bản đánh dấu từng định lý như vậy và nói nơi tìm chứng minh của nó, và không chứng minh nào của cuốn sách này dùng chúng.
+Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần cả một cuốn sách riêng. Ví dụ là các kết quả về độ khó ở Chương 10 đến 12 và các cận dưới ở Mục 6.8. Văn bản đánh dấu từng định lý như vậy và cho biết có thể tìm chứng minh của nó ở đâu. Một vài chứng minh của cuốn sách này có dùng một định lý như thế, phần lớn để có một cận về thời gian, và lần nào văn bản cũng nói rõ điều đó. Chẳng hạn, đó là định lý về bài toán tách ở Mục 2.8 và các phương pháp cho bài toán quy hoạch nửa xác định ở Mục 11.5.
 
 Môn học này tiến rất nhanh, và một số kết quả còn mới hơn cuốn sách này. Ở đây, một kết quả mới chỉ có dưới dạng bản thảo được gọi là một tuyên bố. Văn bản cho ngày tháng và đường liên kết của nó, và nói rằng chưa có người phản biện nào kiểm tra nó. Không định lý nào của cuốn sách này là một tuyên bố như vậy, và không chứng minh nào dùng một tuyên bố như vậy.
 

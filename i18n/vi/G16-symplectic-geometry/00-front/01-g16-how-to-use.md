@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G16-symplectic-geometry/00-front/01-g16-how-to-use.md
-source_hash: "83d038ed"
+source_hash: "1f4a74d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,20 +58,20 @@ Hãy làm bài kiểm tra @sec:g16-are-you-ready trước. Bài này mất kho�
 
 Mỗi chương có cùng các phần.
 
-1. Một hình vẽ và một câu hỏi mà chương trả lời, trên một ví dụ với các con số.
+1. Một hình vẽ trên một ví dụ với các con số, và trong phần lớn các chương, một câu hỏi. Một số câu hỏi này chỉ được trả lời một phần, và văn bản nói rõ điều đó.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
-4. Các mục. Chúng có các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ có lời giải với các con số. Một chứng minh dài bắt đầu bằng kế hoạch của nó, nói bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
+4. Các mục. Chúng có các định nghĩa, các định lý, phần lớn có chứng minh đầy đủ, và các ví dụ có lời giải với các con số. Một số chứng minh dài bắt đầu bằng một kế hoạch nói bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương có các chương trình viết bằng ngôn ngữ Go. Ví dụ là dạng chuẩn của một ellipsoid, đa diện của một đa tạp toric, và một quỹ đạo tuần hoàn tìm được như một điểm tới hạn. Các chương trình nằm trong thư mục `examples/G16` của mã nguồn cuốn sách, cùng các phép thử kiểm tra các số của văn bản.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có nhóm các ma trận symplectic, bao lồi và đạo hàm ngoài của một dạng trên một không gian định chuẩn. Chúng tôi không tìm thấy trong đó đa tạp symplectic, ánh xạ mômen, dạng tiếp xúc hay dung lượng nào. Vì vậy phần lớn định lý của cuốn sách này vẫn đang chờ một chứng minh trong Mathlib. Mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean.
-7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có nhóm các ma trận symplectic, bao lồi và đạo hàm ngoài của một dạng trên một không gian định chuẩn. Chúng tôi không tìm thấy trong đó đa tạp symplectic, ánh xạ mômen, dạng tiếp xúc hay dung lượng nào. Vì vậy phần lớn định lý của cuốn sách này vẫn đang chờ một chứng minh trong Mathlib. Mỗi chương có một bài tập trong Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
+7. “Tự kiểm tra” ở cuối mỗi mục, trừ Mục 7.9: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.
-10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, nhiều bài lấy từ các bài báo gốc. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
+10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng. Bốn sao (★★★★) là các bài khó hơn, và mỗi bài như vậy lấy từ một bài báo, một cuốn sách hoặc một tập bài giảng mà nó nêu tên. Không phải chương nào cũng có bài bốn sao. Mỗi bài tập có lời giải ở cuối chương của nó.
 
-Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần các công cụ mà cuốn sách này không có. Hai trong số đó là định lý compact cho các đường cong chỉnh hình và định lý nói rằng qua mỗi điểm của một số đa tạp có một mặt cầu chỉnh hình. Văn bản đánh dấu từng định lý như vậy bằng cụm từ “được phát biểu” và nêu tên nguồn của nó. Một vài kết quả dựa trên một định lý được phát biểu, chẳng hạn chứng minh của chính Gromov trong Mục 10.3. Mỗi kết quả như vậy nêu tên định lý được phát biểu ngay trong những từ đầu tiên. Không chứng minh nào khác dựa trên một định lý như vậy.
+Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần các công cụ mà cuốn sách này không có. Hai trong số đó là định lý compact cho các đường cong chỉnh hình và định lý nói rằng qua mỗi điểm của một số đa tạp có một mặt cầu chỉnh hình. Với gần như mọi định lý như vậy, văn bản nêu nguồn, và trong phần lớn trường hợp, văn bản nói rằng định lý chỉ được phát biểu. Một vài kết quả dựa trên một định lý được phát biểu, chẳng hạn chứng minh của chính Gromov trong Mục 10.3 và hệ quả về các mặt trong $\mathbb{R}^4$ ở Mục 4.6. Một số chứng minh cũng dùng một định lý mà một cuốn sách trước phát biểu không kèm chứng minh, chẳng hạn công thức Künneth trong Mục 7.8.
 
-Khi văn bản nói rằng một câu hỏi còn mở, nó cho ngày tháng. Năm 2026 một số bản thảo tuyên bố đã trả lời các câu hỏi của lĩnh vực này. Một bản thảo mà chưa có người phản biện nào đọc được nêu tên cùng ngày tháng của nó, và không chứng minh nào của cuốn sách dùng nó.
+Khi văn bản nói rằng một câu hỏi còn mở, nó thường cho ngày tháng. Năm 2026 một số bản thảo tuyên bố đã trả lời các câu hỏi của lĩnh vực này. Một bản thảo năm 2026 được nêu tên cùng ngày tháng của nó, và không chứng minh nào của cuốn sách dùng nó.
 
 Hai mục cho thấy một chương gặp một cuốn sách khác ở đâu. Chúng có chữ “Liên kết” trong tiêu đề, và chúng nằm ở cuối Chương 7 và 12. Không mục nào về sau dùng chúng.
 
@@ -122,10 +122,10 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Chứng minh của chính Gromov: Mục 1.2 đến 1.5, 1.7, 1.8, 2.2, 9.2, 9.4 đến 9.8, 10.2 và 10.3.
 - Tính đối xứng: Mục 1.2 đến 1.4, 2.2, 2.4, 2.5, 2.7, 3.2, 3.5, 3.7, 4.2 và 4.3. Rồi đọc Mục 5.2 đến 5.8, 6.2 và 6.4 đến 6.8.
 - Đa tạp toric: Mục 1.2 đến 1.4, 2.2, 2.4, 2.5, 2.7, 3.2, 3.3, 3.5 và 3.7. Rồi đọc Mục 5.2 đến 5.5, 5.8, 6.2, 6.4, 6.8 và 7.2 đến 7.8.
-- Hình học tiếp xúc: Mục 1.2 đến 1.4, 2.2, 2.4, 2.5, 2.7, 3.2, 3.6 và 8.2 đến 8.8.
-- Cơ học: Mục 1.2 đến 1.5, 2.2, 2.4, 2.5, 2.7, 3.2, 3.3, 3.5 đến 3.8 và 4.2 đến 4.4. Rồi đọc Mục 5.2 đến 5.5, 5.8, 6.2, 6.4, 6.5, 8.2, 8.3 và 8.8.
+- Hình học tiếp xúc: Mục 1.2 đến 1.4, 2.2, 2.4, 2.5, 2.7, 3.2, 3.6 và 4.2 đến 4.4. Rồi đọc Mục 6.2 và 8.2 đến 8.8.
+- Cơ học: Mục 1.2 đến 1.5, 2.2, 2.4, 2.5, 2.7, 3.2, 3.3, 3.5 đến 3.8 và 4.2 đến 4.4. Rồi đọc Mục 5.2 đến 5.5, 5.8, 6.2, 6.4, 6.5, 8.2, 8.3, 8.5 và 8.8.
 - Điểm bất động: Mục 1.2 đến 1.4, 2.2, 2.4, 2.5, 2.7, 3.2 đến 3.4 và 4.2 đến 4.5. Rồi đọc Mục 12.2 đến 12.8.
-- Dung lượng: Mục 1.2 đến 1.4, 1.7 đến 1.9, 2.2, 2.4, 2.5, 2.8, 3.2, 3.3 và 3.6. Rồi đọc Mục 8.2, 8.3, 10.2, 10.4 đến 10.8 và 11.2 đến 11.9.
-- Một khóa học một học kỳ: Mục 1.2 đến 1.4, 1.7, 1.8, 2.2 đến 2.8, 3.2 đến 3.5 và 3.7. Rồi đọc Mục 4.2 đến 4.4, 5.2 đến 5.5, 5.8, 6.2, 6.4 và 6.5. Cuối cùng là Mục 7.2 đến 7.5, 8.2, 8.4, 8.5, 10.2, 10.4 đến 10.8 và 11.2.
-- Đường tới lý thuyết Floer: Mục 1.2 đến 1.8, 2.2, 2.4, 2.5, 2.8, 3.2 đến 3.4 và 3.6. Rồi đọc Mục 4.2, 4.3, 4.7, 4.8, 8.2, 8.3, 9.2, 9.4 và 9.6 đến 9.8. Cuối cùng là Mục 10.2, 10.4 đến 10.8, 11.2, 11.6, 11.7, 12.2 đến 12.5, 12.7 và 12.8.
+- Dung lượng: Mục 1.2 đến 1.4, 1.7 đến 1.9, 2.2, 2.4, 2.5, 2.8, 3.2, 3.3 và 3.6. Rồi đọc Mục 6.2, 8.2, 8.3, 10.2, 10.4 đến 10.8 và 11.2 đến 11.9.
+- Một khóa học một học kỳ: Mục 1.2 đến 1.4, 1.7, 1.8, 2.2 đến 2.8 và 3.2 đến 3.7. Rồi đọc Mục 4.2 đến 4.4, 5.2 đến 5.5, 5.8, 6.2, 6.4 và 6.5. Cuối cùng là Mục 7.2 đến 7.5, 8.2 đến 8.5, 10.2, 10.4 đến 10.8 và 11.2.
+- Đường tới lý thuyết Floer: Mục 1.2 đến 1.8, 2.2, 2.4, 2.5, 2.7, 2.8, 3.2 đến 3.4 và 3.6. Rồi đọc Mục 4.2 đến 4.5, 4.7, 4.8, 6.2, 8.2, 8.3, 9.2, 9.4 và 9.6 đến 9.8. Cuối cùng là Mục 10.2, 10.4 đến 10.8, 11.2, 11.6, 11.7, 12.2 đến 12.5, 12.7 và 12.8.
 - Đường tới hình học phức: Mục 1.2 đến 1.5, 2.2 đến 2.5, 2.7, 3.2, 3.3, 3.5 và 3.7. Rồi đọc Mục 4.2, 4.3, 5.2 đến 5.5, 5.8, 6.2, 6.4, 6.5 và 6.8. Cuối cùng là Mục 7.2 đến 7.4, 7.6 đến 7.8, 9.2 đến 9.4 và 9.6.

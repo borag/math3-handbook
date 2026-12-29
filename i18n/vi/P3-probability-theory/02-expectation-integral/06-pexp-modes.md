@@ -1,7 +1,7 @@
 ---
 title: Các kiểu hội tụ
 source: content/P3-probability-theory/02-expectation-integral/06-pexp-modes.md
-source_hash: "4a7487b8"
+source_hash: "1f84bb56"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $$ \mathbb{E}|X_n - X|^p \to 0 . $$
 Với $p = 1$, đây là **hội tụ theo trung bình**, và với $p = 2$, đây là hội tụ theo trung bình bình phương.
 :::
 
+::: lean def:pexp-convergence-mean
+:::
+
 Theo ngôn ngữ của N6, đây là sự hội tụ theo chuẩn của không gian $L^p$ của không gian xác suất. Trên một không gian xác suất, các kiểu hội tụ này có thứ tự: theo bất đẳng thức Lyapunov (@prop:pexp-lyapunov), hội tụ trong $L^p$ kéo theo hội tụ trong $L^q$ với mọi $q < p$.
 
 @fig:pexp-modes vẽ bốn kiểu hội tụ trong một sơ đồ, cùng với điều kiện cho mỗi chiều ngược lại và một phản ví dụ cho thấy điều kiện ấy là cần.
@@ -74,6 +77,9 @@ $$ \mathbb{P}(|X_n - c| > \varepsilon) \le F_n(c - \varepsilon) + 1 - F_n(c + \v
 Các phản ví dụ: các gai có $\mathbb{E}|X_n| = 1$, và chúng tiến tới $0$ hầu chắc chắn. Với dãy máy chữ, $\mathbb{E}|X_n|^p = 2^{-k} \to 0$, và mỗi điểm bị chạm đúng một lần trong mỗi khối $2^k \le n < 2^{k + 1}$, nên $X_n(\omega)$ không hội tụ với bất kỳ $\omega$ nào. Phép lật có $|X_n - X| = 1$ và $X_n$ có cùng phân phối với $X$.
 :::
 
+::: lean thm:pexp-modes
+:::
+
 @fig:pexp-typewriter vẽ dãy máy chữ thành một hình của không gian mẫu theo $n$.
 
 ::: figure fig:pexp-typewriter {fig=p3-pexp-typewriter width=1.0}
@@ -82,7 +88,7 @@ Dãy máy chữ với $n = 1, \ldots, 63$. Cột $n$ là khoảng các $\omega$ 
 
 Mô phỏng của @ex:pexp-four-sequences làm theo thuật toán dưới đây, vốn cần cả đường đi, vì hội tụ hầu chắc chắn là một tính chất của đường đi.
 
-::: algorithm alg:pexp-modes (Mô phỏng các kiểu hội tụ)
+::: algorithm alg:pexp-modes (Mô phỏng các kiểu hội tụ) {lean="none: được các phép thử Go kiểm tra"}
 Đầu vào: một cách rút một đường đi $n \mapsto X_n(\omega)$ cùng giới hạn $X(\omega)$ của nó, một chỉ số $n$, một số $m$ các đường đi và một dung sai $\varepsilon$.
 
 1. Đặt ba bộ đếm far, mean và settled bằng $0$.
@@ -134,6 +140,9 @@ Hội tụ theo xác suất không kéo theo hội tụ hầu chắc chắn, nh�
 2. Nếu $X_n \to X$ theo xác suất thì mọi dãy con cũng vậy, và phần 1 áp dụng được cho dãy con đó. Ngược lại, giả sử $X_n$ không tiến tới $X$ theo xác suất. Khi đó có $\varepsilon > 0$, $\eta > 0$ và một dãy con với $\mathbb{P}(|X_{n_j} - X| > \varepsilon) \ge \eta$ với mọi $j$. Một dãy con của dãy con này hội tụ hầu chắc chắn, do đó hội tụ theo xác suất theo phần 1 của @thm:pexp-modes, và điều này mâu thuẫn với cận $\eta$.
 :::
 
+::: lean prop:pexp-subsequence
+:::
+
 Với dãy máy chữ, dãy con $n_k = 2^k$ cho các khoảng $[0, 2^{-k})$, và $X_{2^k}(\omega) = 0$ ngay khi $2^{-k} \le \omega$. Vậy $X_{2^k} \to 0$ tại mọi $\omega > 0$.
 
 Hội tụ theo xác suất đến từ một khoảng cách.
@@ -146,6 +155,9 @@ Với các biến ngẫu nhiên $X$ và $Y$, đặt $d(X, Y) = \mathbb{E}\big[\m
 Hàm $t \mapsto \min(t, 1)$ không giảm và nửa cộng tính trên $[0, \infty)$, nên $\min(|X - Z|, 1) \le \min(|X - Y|, 1) + \min(|Y - Z|, 1)$, và lấy kỳ vọng hai vế ta được bất đẳng thức tam giác. Nếu $d(X, Y) = 0$ thì $X = Y$ hầu chắc chắn. Với $0 < \varepsilon < 1$,
 $$ \varepsilon \, \mathbb{P}(|X - Y| > \varepsilon) \le d(X, Y) \le \varepsilon + \mathbb{P}(|X - Y| > \varepsilon) . $$
 Bất đẳng thức bên trái là bất đẳng thức Markov cho $\min(|X - Y|, 1)$, còn bất đẳng thức bên phải có được bằng cách tách kỳ vọng theo biến cố $\{|X - Y| > \varepsilon\}$. Cả hai chiều của sự tương đương được suy ra từ đó.
+:::
+
+::: lean prop:pexp-metric-probability
 :::
 
 Không có khoảng cách như vậy cho hội tụ hầu chắc chắn. Trong một không gian mêtric, một dãy hội tụ khi mỗi dãy con của nó lại có một dãy con với cùng giới hạn. Vậy theo phần 2 của @prop:pexp-subsequence, một khoảng cách như vậy sẽ làm dãy máy chữ hội tụ hầu chắc chắn về $0$. @exr:pexp-metric-probability yêu cầu bạn làm chi tiết điều này.

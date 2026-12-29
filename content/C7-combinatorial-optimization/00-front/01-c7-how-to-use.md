@@ -53,13 +53,13 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. A general notion is first seen on a small graph. Then come the definitions, the theorems with full proofs, and more examples. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make.
 5. Algorithms. Each algorithm comes with a proof that it stops, a proof that its answer is correct or close to the best, and a bound on its time. Each chapter has programs in the language Go for its main algorithms. They are in the folder `examples/C7` of the source of the book, with tests that check their numbers.
-6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has matroids, matchings, unimodular matrices and the theorem of Birkhoff. It has no flows, no theory of submodular functions and no approximation algorithms, so many theorems of this book still wait for a formal proof there. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
+6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has matroids, matchings, unimodular matrices and the theorem of Birkhoff. It has no flows, no theory of submodular functions and no approximation algorithms, so many theorems of this book still wait for a formal proof there. Each chapter has one exercise in Lean. F1 teaches how to read Lean, from Section 1.6 on.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-Some theorems are stated without proof, because their proofs need a book of their own. The hardness results of Chapters 10 to 12 and the lower bounds of Section 6.8 are examples. The text marks each of them and says where to find its proof, and no proof of this book uses them.
+Some theorems are stated without proof, because their proofs need a book of their own. The hardness results of Chapters 10 to 12 and the lower bounds of Section 6.8 are examples. The text marks each of them and says where to find its proof. A few proofs of this book use such a theorem, mostly for a bound on the time, and each time the text says so. Examples are the theorem on separation in Section 2.8 and the methods for semidefinite programs in Section 11.5.
 
 This subject moves fast, and some results are younger than this book. A result that exists only as a preprint is called a claim here. The text gives its date and a link, and it says that no referee has checked it. No theorem of this book is such a claim, and no proof uses one.
 

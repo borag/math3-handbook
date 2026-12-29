@@ -1,7 +1,7 @@
 ---
 title: Phân phối trên đường thẳng
 source: content/P3-probability-theory/01-measure-foundations/05-pspace-line.md
-source_hash: "b55d7a30"
+source_hash: "0581d63c"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Cho $\mu$ là một độ đo hữu hạn trên các tập Borel của $\mathbb{
 Một xác suất thuộc loại thứ ba là một **phân phối liên tục kỳ dị**.
 :::
 
+::: lean def:pspace-singular-law
+:::
+
 Theo định lý Radon-Nikodym (N6, @thm:radn-radon-nikodym), $\mu$ liên tục tuyệt đối đúng khi nó có hàm mật độ: một hàm Borel $f \ge 0$ với $\mu(B) = \int_B f \, d\lambda$ với mọi tập Borel $B$. Hai loại đầu là các phân phối rời rạc và các phân phối liên tục của P1. Loại thứ ba là mới. Hàm phân phối của nó liên tục, nhưng nó không có hàm mật độ.
 
 ## Phân phối Cantor
@@ -50,7 +53,7 @@ Các chữ số tam phân của $C$ là $2 b_1, 2 b_2, \ldots$, nên chúng đ�
 Phân phối Cantor. (a) Hàm phân phối của nó là [[cantor-function|hàm Cantor]]: hàm này liên tục, tăng từ $0$ đến $1$, và là hằng trên mỗi khoảng một phần ba ở giữa bị bỏ đi. (b) Tổ chức đồ của $10000$ giá trị từ @alg:pspace-cantor, với hạt giống $4$ và $81$ khoảng chia có độ rộng $1/81$. Mọi giá trị đều rơi vào $16$ khoảng chia có giao với bước dựng thứ tư của [[cantor-set|tập Cantor]], mỗi khoảng chia chứa khoảng $625$ giá trị.
 :::
 
-::: algorithm alg:pspace-cantor (Lấy mẫu phân phối Cantor và tính hàm phân phối của nó)
+::: algorithm alg:pspace-cantor (Lấy mẫu phân phối Cantor và tính hàm phân phối của nó) {lean="none: được các phép thử Go kiểm tra"}
 1. Để rút một giá trị, tung $k$ đồng xu cân đối $b_1, \ldots, b_k$ và trả về $\sum_{j \le k} 2 b_j 3^{-j}$.
 2. Để tính $F(x)$ với $x$ trong $[0, 1)$, lần lượt đọc các chữ số tam phân $a_1, a_2, \ldots$ của $x$, bắt đầu với trọng số $w = 1/2$ và tổng $f = 0$.
 3. Gặp chữ số $0$, không cộng gì. Gặp chữ số $2$, cộng $w$ vào $f$. Trong cả hai trường hợp, chia đôi $w$ và đi tiếp.
@@ -123,6 +126,9 @@ Hàm Cantor $G$ thỏa mãn cùng ba phương trình đó, và chúng chính là
 Theo phần 1 và phần 2, phân phối Cantor không có nguyên tử và tập trung trên tập có độ đo không $K$, nên nó liên tục kỳ dị.
 :::
 
+::: lean prop:pspace-cantor-law
+:::
+
 ::: pitfall pit:pspace-continuous-not-density (Một hàm phân phối liên tục không nhất thiết có hàm mật độ)
 P1 gọi một phân phối là liên tục khi nó có hàm mật độ. Hàm phân phối liên tục thì chưa đủ cho điều đó. Hàm Cantor liên tục, và đạo hàm của nó bằng $0$ tại mỗi điểm ngoài $K$, tức là hầu khắp nơi. Nếu phân phối Cantor có một hàm mật độ $f$, thì $\mathbb{P}(C \in K) = \int_K f \, d\lambda = 0$, vì $\lambda(K) = 0$. Điều này mâu thuẫn với phần 1. Vậy ở đây bạn không thể lấy lại phân phối từ đạo hàm của $F$: tích phân của $F'$ bằng $0$, không phải $F$.
 :::
@@ -153,6 +159,9 @@ Ta chứng minh rằng các phần tồn tại. @exr:pspace-decomposition-unique
 *Phần liên tục tuyệt đối.* Đặt $\mu_{ac}(B) = \nu(B \setminus S)$. Cho $\lambda(B) = 0$ và $B' = B \setminus S$. Khi đó $\gamma(B') = 0$, và
 $$ \nu(B') = \int_{B'} h \, d\nu + \int_{B'} h \, d\gamma = \int_{B'} h \, d\nu . $$
 Vậy $\int_{B'} (1 - h) \, d\nu = 0$. Vì $1 - h > 0$ trên $B'$, điều này cho $\nu(B') = 0$. Vậy $\mu_{ac}$ liên tục tuyệt đối, và $\mu = \mu_d + \mu_{ac} + \mu_{sc}$.
+:::
+
+::: lean thm:pspace-lebesgue-decomposition-law
 :::
 
 Cùng chứng minh đó áp dụng được cho các phân phối trên $\mathbb{R}^n$, với phân phối chuẩn tắc của $\mathbb{R}^n$ đóng vai trò $\gamma$.

@@ -8,11 +8,11 @@ $\mathsf{PRA}$ cannot prove that $\mathsf{PA}$ is consistent. It can prove many 
 
 F2 defined an interpretation of one structure in another one (@def:dfn-interpretation). We need the same idea for theories, where proofs replace truth. Our version is simpler: exactly one object of $T$ plays the part of an object of $S$.
 
-::: definition def:hilp-theory-interpretation (Interpretation of a theory)
+::: definition def:hilp-theory-interpretation (Interpretation of a theory) {lean="none: Mathlib has maps between languages, but no interpretations of theories"}
 Let $S$ and $T$ be theories, and let the language of $S$ have finitely many signs. An *interpretation* $\iota$ of $S$ in $T$ consists of formulas of $T$. There is a formula $\delta(x)$ for the *domain*. There is a formula $R^{\iota}(\vec{x})$ for each relation sign $R$ of $S$, and a formula $f^{\iota}(\vec{x}, y)$ for each function sign or constant $f$ of $S$. The translation $A^{\iota}$ of a formula $A$ replaces the signs of $S$ by these formulas and restricts all quantifiers to $\delta$. Equality stays equality. The theory $T$ must prove:
 
 1. $\exists x \, \delta(x)$;
-2. for each $f$: if $\delta$ holds for all $\vec{x}$, then exactly one $y$ satisfies $\delta(y)$ and $f^{\iota}(\vec{x}, y)$;
+2. for each $f$: if $\delta$ holds for each component of $\vec{x}$, then exactly one $y$ satisfies $\delta(y)$ and $f^{\iota}(\vec{x}, y)$;
 3. $A^{\iota}$ for each axiom $A$ of $S$.
 :::
 
@@ -20,7 +20,7 @@ An atomic formula with a term inside another one is first written with new varia
 
 ::: example ex:hilp-even-numbers (Arithmetic on the even numbers)
 We interpret $\mathsf{PA}$ in $\mathsf{PA}$ with the even numbers as the domain. The number $2n$ plays the part of $n$. So let
-$$ \delta(x) \colon \exists z \; x = z + z , \qquad S^{\iota}(x, y) \colon y = S(S(x)) , \qquad {+}^{\iota}(x, z, y) \colon y = x + z , \qquad {\cdot}^{\iota}(x, z, y) \colon y + y = x \cdot z . $$
+$$ \begin{aligned} & \delta(x) \colon \exists z \; x = z + z , & & S^{\iota}(x, y) \colon y = S(S(x)) , \\ & {+}^{\iota}(x, z, y) \colon y = x + z , & & {\cdot}^{\iota}(x, z, y) \colon y + y = x \cdot z . \end{aligned} $$
 The constant 0 and the order stay. The product needs a correction: $m \cdot n$ is played by $2mn$, which is half of $2m \cdot 2n$. The true sentence $SS0 + SS0 = SSSS0$ becomes the statement $4 + 4 = 8$ about the numbers of $\mathsf{PA}$.
 
 $\mathsf{PA}$ proves the first two conditions by its laws for even numbers (@prop:pa-division). It proves the translations of the eight axioms of $\mathsf{Q}$. The axiom of induction for a formula $A(x)$ becomes
@@ -69,7 +69,7 @@ F7 used relative consistency to compare theories by strength (@sec:tstr-ways), w
 
 Consistency is about one formula, $\bot$. The same question makes sense for other formulas: does the larger theory prove anything new about the objects of the smaller one?
 
-::: definition def:hilp-conservative (Conservative extension)
+::: definition def:hilp-conservative (Conservative extension) {lean="none: Mathlib has no derivations for first-order logic"}
 Let the language of $S$ be a part of the language of $T$, and let $T$ prove every theorem of $S$. Let $\Phi$ be a set of sentences of $S$. The theory $T$ is *conservative over $S$ for $\Phi$* if $S$ proves each sentence of $\Phi$ that $T$ proves. If $\Phi$ is the set of all sentences of $S$, then $T$ is a **conservative extension** of $S$.
 :::
 
@@ -83,7 +83,7 @@ $\mathsf{PA}$ with the axiom $\mathrm{Con}_{\mathsf{PA}}$ is not a conservative 
 
 Now we can say what Hilbert wanted in another way. If $\mathsf{PRA}$ proved $\mathrm{Con}_T$, as he hoped, then $T$ would be conservative over $\mathsf{PRA}$ for real statements, by @exr:hilp-pi-one-reflection. Conversely, if $T$ is conservative over $\mathsf{PRA}$ for $\Pi_1$ sentences, then $T$ is consistent, since $\mathsf{PRA}$ does not prove $0 = 1$. So conservativity for real statements gives what Hilbert wanted from a consistency proof. Gödel's theorem shows that no theory $T$ that proves $\mathrm{Con}_{\mathsf{PRA}}$ has this property. But weaker theories can have it, and some of them contain infinite sets. The question that remains of the program is then:
 
-$$ \text{Which ideal methods are conservative over which finite methods, and for which real statements?} $$ {#eq:hilp-remaining-question}
+$$ \begin{gathered} \text{Which ideal methods are conservative over which finite methods,} \\ \text{and for which real statements?} \end{gathered} $$ {#eq:hilp-remaining-question}
 
 This book has several answers. $\mathsf{PA}$ and its intuitionistic version prove the same sentences of the form $\forall x \, \exists y \, \theta$ with bounded $\theta$ (Section 7.4). Arithmetic with induction for $\Sigma_1$ formulas proves no such sentence that $\mathsf{PRA}$ does not prove (Section 8.5). The same holds for a theory of infinite sets in which one can develop a good part of analysis (Section 10.8).
 

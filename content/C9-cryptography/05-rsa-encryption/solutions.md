@@ -164,7 +164,7 @@ and the advantage is $\frac12 - 2^{-\ell}$.
 Each of the four squares to $873854$ modulo $N$. The pairs $\pm x$ are $416384 + 786989 = N$ and $485873 + 717500 = N$.
 
 3. Write a root as $x = 1024 u + v$ with $0 \le v < 1024$. A message has $x < 2^{20}$ and $u = v$. The roots give
-$$ 416384 = 1024 \cdot 406 + 640, \quad 485873 = 1024 \cdot 474 + 497, \quad 717500 = 1024 \cdot 700 + 700, \quad 786989 = 1024 \cdot 768 + 557 . $$
+$$ \begin{aligned} 416384 &= 1024 \cdot 406 + 640, & 485873 &= 1024 \cdot 474 + 497, \\ 717500 &= 1024 \cdot 700 + 700, & 786989 &= 1024 \cdot 768 + 557 . \end{aligned} $$
 All four are below $2^{20} = 1048576$, but only $717500$ has equal halves. So $m = 717500$ and $m_0 = 700$. With $x = 717500$: the root $416384$ has the same residue $713$ modulo $1091$, so $\gcd(717500 - 416384, N) = \gcd(301116, N) = 1091$. The root $786989$ has the same residue $550$ modulo $1103$, so $\gcd(717500 - 786989, N) = 1103$. The root $485873 = N - 717500$ gives $\gcd(485873 - 717500, N) = \gcd(231627, N) = 1$, a trivial divisor. This is the rule after @thm:rsac-rabin: two roots that are not in one pair $\pm x$ give the factors.
 
 4. The messages are the numbers $1025 m_0$ with $0 \le m_0 < 1024$, so there are $1024$ of them, all below $N$. A uniform number modulo $N$ has the form with probability $1024/N \approx 1/1175$, and by the union bound, at least one of three such numbers has it with probability at most $3 \cdot 1024/N \approx 0.0026$. This is a heuristic, since the three wrong roots are not uniform and not independent: $m$ and the factors fix them. For some $N$ there may be messages whose wrong roots also have the form, and then the receiver cannot decide. The rule only makes this rare. With a pattern of $t$ bits in place of 10, the same heuristic gives about $3 \cdot 2^{-t}$.
@@ -222,6 +222,20 @@ So two of the three sets give the factor. This agrees with the remark after @alg
 2. Now $f(x) = (A + 2^j x)^3 - c$ has the leading coefficient $2^{3j}$. Since $N$ is odd, $u = 2^{-3j} \bmod N$ exists, and $g(x) = u f(x)$, reduced modulo $N$, is monic with the same roots modulo $N$. Part 1 applies to $g$.
 3. The RSA assumption is about a uniform unit. Here $m$ lies in a known set of fewer than $N^{1/3}$ elements, a fraction below $2N^{-2/3}$ of all units, since $\varphi(N) > N/2$, and this is negligible. The assumption says nothing about such a set.
 4. The bound is $N^{1/65537} < 2^{2048/65537} < 2^{0.04}$, so only $|x_0| \le 1$, less than two bits. The method finds nothing of use for a large $e$.
+:::
+
+::: solution exr:rsac-bleichenbacher
+1. The query is conforming only if $ms \bmod N$ lies in $\{2B, \ldots, 3B - 1\}$. Since $s \le N/(3B)$ and $m < 3B$, we have $ms < N$, so $ms \bmod N = ms$. Since $s \ge 2$ and $m \ge 2B$, we have $ms \ge 4B > 3B - 1$. So the query is not conforming.
+
+2. By induction on $i$. The number $m$ lies in $[2B, 3B - 1]$, the only interval of $M_0$. Let $m$ lie in $[a, b]$ in $M_{i-1}$. The factor $s_i$ was accepted, so $c\,s_i^e \bmod N$ is conforming, and $(c\,s_i^e)^d \equiv m s_i$ by @lem:rsac-carmichael. So @eq:rsac-conforming holds with $s = s_i$. By @lem:rsac-bleichenbacher, some $r$ in @eq:rsac-bleichenbacher-r gives an interval @eq:rsac-bleichenbacher-interval that contains $m$. It is not empty, so it is in $M_i$. The algorithm stops only when $M_i$ is one interval $[a, a]$. This interval contains $m$, so $a = m$, and $s_0 = 1$.
+
+3. An interval of $M_i$ lies in $[(2B + rN)/s_i, (3B - 1 + rN)/s_i]$, of length $(B - 1)/s_i$. A real interval of length $L$ holds at most $\lfloor L \rfloor + 1$ integers. In step 2c, $s_i \ge (2B + rN)/b$ and $rN \ge 2(b s_{i-1} - 2B)$. So $s_i \ge (2 b s_{i-1} - 2B)/b = 2 s_{i-1} - 2B/b$, and $2B/b \le 1$. Hence $s_i - 1 \ge 2(s_{i-1} - 1)$, and after $j$ such steps $s_{t+j} - 1 \ge 2^j (s_t - 1)$. An interval holds one number when $\lfloor (B-1)/s \rfloor = 0$, that is when $s \ge B$. This holds if $2^j (s_t - 1) \ge B - 1$. By part 1, $s_t \ge s_1 > N/(3B) > 85$, so $j = \lceil \log_2 ((B-1)/(s_t - 1)) \rceil$ steps are enough, fewer than $\log_2 B = 8(k-2)$. This says nothing about the number of intervals, but each of them is now one candidate.
+
+4. By @eq:rsac-bleichenbacher-r, $r$ lies in a real interval of length
+$$ \frac{(b s_i - 2B) - (a s_i - 3B + 1)}{N} = \frac{s_i (b - a) + B - 1}{N} , $$
+which gives the count. For $i = 1$ we have $b - a = B - 1$, so there are at most $\lfloor (s_1 + 1)(B-1)/N \rfloor + 1$ values of $r$, about $s_1 B/N + 1$. Each gives at most one interval. So the first factor can split the set into many pieces when $s_1$ is large, and then step 2b is needed.
+
+5. The block is well formed when the 8 bytes after $\texttt{00}\,\texttt{02}$ are not 0, and one of the other $k - 10$ bytes is 0. The bytes are independent and uniform, so the probability of the first event is $(255/256)^8$, that of the second is $1 - (255/256)^{k-10}$, and $p$ is their product. For $k = 32$, $p \approx 0.969 \cdot 0.0825 \approx 0.080$. For $k = 128$, $p \approx 0.969 \cdot 0.370 \approx 0.358$. In the model each query of step 2a is conforming with probability $q = pB/N$, so the number of queries has a geometric law with mean $1/q$. This is about $53164/0.080 \approx 665000$ in the first case and $65536/0.358 \approx 183000$ in the second. The probability of at most 61047 queries is $1 - (1 - q)^{61047} \approx 1 - e^{-61047/665000} \approx 0.09$. So the run was lucky, but not by a surprising amount.
 :::
 
 ::: solution exr:rsac-order-compute

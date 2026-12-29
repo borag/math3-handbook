@@ -45,11 +45,12 @@ The book is for students in the first or second year of a graduate program who h
 You do not need to know anything about integral equations. You need these parts of earlier books.
 
 - From N7: Chapters 2 and 3 on Hilbert spaces and bounded operators, Chapter 5 on uniform bounds and bounded inverses, and Chapter 8 on the spectrum. Sections 9.2 to 9.8 are on compact operators and the index. Sections 10.2 to 10.7 are on the spectral theorem and singular values, and Sections 11.2 to 11.4 on Banach algebras.
-- From N8: Sections 1.3 to 1.6, 2.5 and 3.3 on Fourier series, and Sections 5.2, 5.3 and 5.6 on the Fourier transform. Also Sections 6.3 and 6.6 on Plancherel's theorem and the Hilbert transform.
+- From N8: Sections 1.3 to 1.7, 2.4 to 2.6, 3.2 and 3.3 on Fourier series, and Sections 5.2, 5.3 and 5.6 on the Fourier transform. Also Sections 6.3 and 6.6 on Plancherel's theorem and the Hilbert transform.
 - From N5: Sections 3.6 and 3.7 on winding numbers, Chapter 4 on Cauchy's formula, and Chapters 5 to 7 on residues and the argument principle. Sections 8.2 to 8.4 are on harmonic functions. Sections 11.5 to 11.7 on entire functions are needed in Chapters 2 and 10, and Section 12.5 on the gamma and beta functions in Chapters 1 and 4.
-- From N2: Section 3.4 on curvature, Section 12.6 on the angle and the winding number, and Chapter 13 on Green's theorem.
+- From N2: Section 3.4 on curvature, Sections 8.3 and 8.5 on inverse and implicit functions, Section 12.6 on the angle and the winding number, and Chapter 13 on Green's theorem.
 - From N3: Chapter 8 on contractions, where the first integral equation is solved. Also Chapter 10 on the Arzelà-Ascoli theorem and Chapter 14 on approximation by polynomials. Lebesgue's integral is used on almost every page, as N7 uses it.
 - From A2: Section 9.1 on the triangular form of a matrix.
+- From N1: Sections 13.5 and 13.6 on the trapezoid rule and Simpson's rule, with the expansion of the error. Only Chapter 12 needs them.
 
 Take the test @sec:n24-are-you-ready first. It takes about 75 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
 
@@ -62,7 +63,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. They have the definitions, the theorems with full proofs, and worked examples with numbers. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make. The last section has the word "Link" in its heading.
 5. Algorithms. Each chapter has programs in the language Go. Examples are a solver for the Dirichlet problem, a program for Fredholm determinants, and a fast multipole method. The programs are in the folder `examples/N24` of the source of the book, with tests that check the numbers of the text.
-6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has compact operators, the alternative of Fredholm, and Fredholm operators with their index. We found no layer potential in it, no singular integral operator on a curve and no Toeplitz operator. So most theorems of this book still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
+6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has compact operators, the alternative of Fredholm, and Fredholm operators with their index. We found no layer potential in it, no singular integral operator on a curve and no Toeplitz operator. So most theorems of this book still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1 teaches how to read Lean, from Section 1.6 on.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.
@@ -107,7 +108,7 @@ Signs cause more errors in this subject than ideas. The rules of the book are th
 - In Chapter 5 the letter $\Phi$ is the function $\frac{1}{2\pi} \log \frac{1}{|x|}$, and in Chapters 6 to 8 it is a function that is holomorphic off $\Gamma$.
 - $S_0$ is the operator of the single layer potential, and $S$ without an index is the singular operator with the kernel $\frac{1}{\pi i (\tau - t)}$.
 - The index of an operator $A$ is $\dim \ker A - \dim \operatorname{coker} A$. The letter $\kappa$ is a winding number, and in Chapter 5 $\kappa(t)$ is a curvature.
-- The Fourier transform of N8 has $e^{-2\pi i x \xi}$. Chapter 9 uses $e^{i \omega x}$, as books on this subject do, and its first box says how to go from one to the other.
+- The Fourier transform of N8 has $e^{-2\pi i x \xi}$. Chapter 9 uses $e^{i \omega x}$, as books on this subject do, and @rem:whop-transform says how to go from one to the other.
 
 The words "Hankel operator" and "Hankel matrix" are always written in full, since Hankel's name also belongs to a transform and to a function. A reference such as "N7, Section 9.5" points to a section of N7.
 
@@ -121,7 +122,7 @@ Part III, Chapters 6 to 8, has kernels with a singularity like $\frac{1}{\tau - 
 
 Part IV, Chapters 9 to 11, has convolutions on a half-line and their matrices. Chapter 9 solves them with a factorization. Chapter 10 is on the matrices of Toeplitz and their determinants, with both limit theorems of Szegő. Chapter 11 proves the theorem of Gohberg and Krein, and it finds the earlier counts again as cases of it.
 
-Part V is Chapter 12. It makes programs from the theory, and it proves how fast their errors fall. The last method of the book adds the potentials of $N$ charges at all their places in a time that grows like $N$, and not like $N^2$.
+Part V is Chapter 12. It makes programs from the theory, and it proves how fast their errors fall. Its fast multipole method adds the potentials of $N$ charges at all their places in a time that grows like $N$, and not like $N^2$.
 
 ## Reading paths
 
@@ -131,7 +132,7 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Equations with a memory: Sections 1.2 to 1.9.
 - Determinants of kernels: Sections 2.2, 2.4 to 2.9 and 12.2 to 12.4.
 - Equations of the first kind and inverse problems: Sections 1.2 to 1.4, 1.6, 3.2 to 3.8 and 4.2 to 4.9.
-- A solver for the Laplace equation: Sections 2.2 to 2.4, 5.2 to 5.9, 6.2 to 6.6, 7.5, 7.6 and 12.2 to 12.9.
+- A solver for the Laplace equation: Sections 2.2 to 2.4, 5.2 to 5.9, 6.2 to 6.6, 7.2, 7.5, 7.6 and 12.2 to 12.9.
 - Jump problems in the plane: Sections 2.3, 6.2 to 6.8, 7.2 to 7.5, 7.7 and 8.2 to 8.9. This is the path to the planned volume Differential and Difference Equations in the Complex Domain.
 - Equations on the half-line: Sections 1.2, 1.3, 1.7, 1.8, 8.2 and 9.2 to 9.8.
 - Toeplitz determinants: Sections 2.2, 2.4, 2.5, 2.8, 2.9 and 10.2 to 10.9.

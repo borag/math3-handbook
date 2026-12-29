@@ -12,7 +12,7 @@ The space of the proof of @thm:wsol-yamada-watanabe. Each solution $(X^j, B^j)$ 
 Let $X$ be a continuous adapted process in $\mathbb{R}^d$ and $B$ an $(\mathcal{F}_t)$ Brownian motion in $\mathbb{R}^m$, and let $\sigma$ be Borel with $\int_0^t \lvert \sigma(X_s) \rvert^2 \, ds < \infty$ for all $t$, almost surely. There are Borel maps $\Phi_n \colon C^d \times C^m \to C^d$, which depend only on $\sigma$, with $\rho(\Phi_n(X, B), \int_0^\cdot \sigma(X_s) \, dB_s) \to 0$ in probability. In particular:
 
 1. the law of the triple $(X, B, \int_0^\cdot \sigma(X_s) \, dB_s)$ depends only on the law of the pair $(X, B)$;
-2. if $(X, B)$ is a weak solution of @eq:wsol-sde, and $(X', B')$ is a pair of the same kind on another filtered space with the same law, then $(X', B')$ is a weak solution with the same initial law.
+2. Let $(X, B)$ be a weak solution of @eq:wsol-sde, and let $(X', B')$ be a pair of the same kind on another filtered space with the same law. Then $(X', B')$ is a weak solution with the same initial law.
 :::
 
 ::: proof
@@ -42,7 +42,7 @@ $$ \mathbb{P}(dx^1, dx^2, dw) = \mathbb{W}(dw) \, Q^1(w, dx^1) \, Q^2(w, dx^2) .
 The two solutions are now glued along $w$, and $(x^j, w)$ has the law of $(X^j, B^j)$.
 
 *Step 2: $w$ is a Brownian motion for both.* Fix $t$ and let $\theta_t w = w(t + \cdot) - w(t)$. On the space of $X^j$, the pair $(X^j_{\cdot \wedge t}, B^j_{\cdot \wedge t})$ is $\mathcal{F}_t$-measurable and $\theta_t B^j$ is independent of $\mathcal{F}_t$. Checking on the sets $\{B^j_{\cdot \wedge t} \in D, \theta_t B^j \in E\}$ and using @thm:salg-pi-lambda, we get $\mathbb{P}(X^j \in A \mid B^j) = \mathbb{P}(X^j \in A \mid B^j_{\cdot \wedge t})$ for $A \in \mathcal{C}_t$. So $Q^j(\cdot, A)$ agrees $\mathbb{W}$-almost everywhere with a $\mathcal{W}_t$-measurable function $q_j$. Under $\mathbb{W}$ the path $\theta_t w$ is independent of $\mathcal{W}_t$ with the law $\mathbb{W}$ (@prop:brown-increments). Hence, for $A_1, A_2 \in \mathcal{C}_t$, $D \in \mathcal{W}_t$ and a Borel set $E$,
-$$ \mathbb{P}(x^1 \in A_1, x^2 \in A_2, w \in D, \theta_t w \in E) = \int \mathbf{1}_D \, q_1 \, q_2 \, \mathbf{1}_E(\theta_t w) \, d\mathbb{W} = \mathbb{P}(x^1 \in A_1, x^2 \in A_2, w \in D) \, \mathbb{W}(E) . $$
+$$ \begin{aligned} \mathbb{P}(x^1 \in A_1, x^2 \in A_2, w \in D, \theta_t w \in E) &= \int \mathbf{1}_D \, q_1 \, q_2 \, \mathbf{1}_E(\theta_t w) \, d\mathbb{W} \\ &= \mathbb{P}(x^1 \in A_1, x^2 \in A_2, w \in D) \, \mathbb{W}(E) . \end{aligned} $$
 By @thm:salg-pi-lambda, $\theta_t w$ is independent of $\sigma(x^1(s), x^2(s), w(s) : s \le t)$. Let $(\mathcal{G}_t)$ be this filtration, completed and made right-continuous. The independence passes to $\mathcal{G}_t$, since the increments after $t + \varepsilon$ are independent of $\mathcal{G}_t$ and $w$ is continuous. So $w$ is a $(\mathcal{G}_t)$ Brownian motion, and $x^1$ and $x^2$ are adapted.
 
 *Step 3: pathwise uniqueness.* By @lem:wsol-law, part 2, each $(x^j, w)$ is a weak solution from $x$ on $(\Omega, (\mathcal{G}_t), \mathbb{P})$. These are two solutions on one space with one Brownian motion, so $x^1 = x^2$ almost surely. Then $X^1$ and $X^2$ have the laws of $x^1$ and $x^2$, which are equal. This is part 1.

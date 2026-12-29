@@ -6920,6 +6920,69 @@
     vi: tương quan Fourier
   home: D14/08-quantum/08-bqpc-beyond
   prerequisites: [quantum-query]
+- id: relativizing-proof
+  term:
+    en: proof that relativizes
+    vi: chứng minh tương đối hóa được
+  forms:
+    en: [proofs that relativize]
+    vi: [các chứng minh tương đối hóa được]
+  home: D14/09-barriers/02-barr-relativizing
+  prerequisites: [oracle-complexity-class]
+- id: relativization-barrier
+  term:
+    en: relativization barrier
+    vi: rào cản tương đối hóa
+  home: D14/09-barriers/02-barr-relativizing
+  prerequisites: [relativizing-proof]
+- id: random-oracle-set
+  term:
+    en: random oracle
+    vi: lời sấm ngẫu nhiên
+  forms:
+    en: [random oracles]
+    vi: [các lời sấm ngẫu nhiên]
+  home: D14/09-barriers/03-barr-random-oracle
+  prerequisites: [oracle-complexity-class]
+- id: natural-proof
+  term:
+    en: natural proof
+    vi: chứng minh tự nhiên
+  forms:
+    en: [natural proofs]
+    vi: [các chứng minh tự nhiên]
+  home: D14/09-barriers/04-barr-natural
+  prerequisites: [circuit-size, p-poly-class]
+- id: pseudorandom-circuit-family
+  term:
+    en: pseudorandom function family against circuits
+    vi: họ hàm giả ngẫu nhiên đối với các mạch
+  forms:
+    en: [pseudorandom function families against circuits]
+    vi: [các họ hàm giả ngẫu nhiên đối với các mạch]
+  home: D14/09-barriers/05-barr-razborov-rudich
+  prerequisites: [circuit-size, p-poly-class]
+- id: circuit-minimization-problem
+  term:
+    en: minimum circuit size problem
+    vi: bài toán kích thước mạch nhỏ nhất
+  home: D14/09-barriers/06-barr-mcsp
+  prerequisites: [circuit-size]
+- id: low-degree-extension
+  term:
+    en: low-degree extension
+    vi: mở rộng bậc thấp
+  forms:
+    en: [low-degree extensions]
+    vi: [các mở rộng bậc thấp]
+  home: D14/09-barriers/07-barr-algebrization
+  prerequisites: [finite-field]
+- id: algebrization
+  term:
+    en: algebrization
+    vi: đại số hóa lời sấm
+  home: D14/09-barriers/07-barr-algebrization
+  prerequisites: [low-degree-extension, oracle-complexity-class]
 - id: complexity-class-ip
   term:
     en: class IP
@@ -6995,9 +7058,947 @@
 - id: multi-prover-interactive-proof
   term:
     en: multi-prover interactive proof
-    vi: chứng minh tương tác nhiều người chứng minh
+    vi: chứng minh tương tác nhiều bên chứng minh
   forms:
     en: [multi-prover interactive proofs]
-    vi: [các chứng minh tương tác nhiều người chứng minh]
+    vi: [các chứng minh tương tác nhiều bên chứng minh]
   home: D14/10-interactive-proofs/09-ipsp-many-provers
   prerequisites: [complexity-class-ip]
+- id: pcp-verifier
+  term:
+    en: PCP verifier
+    vi: bộ kiểm chứng PCP
+  forms:
+    en: [PCP verifiers]
+    vi: [các bộ kiểm chứng PCP]
+  home: D14/11-pcp-theorem/02-pcpg-verifiers
+  prerequisites: [complexity-class-np]
+- id: pcp-theorem
+  term:
+    en: PCP theorem
+    vi: định lý PCP
+  home: D14/11-pcp-theorem/02-pcpg-verifiers
+  prerequisites: [pcp-verifier]
+- id: constraint-satisfaction-problem
+  term:
+    en: constraint satisfaction problem
+    vi: bài toán thỏa mãn ràng buộc
+  forms:
+    en: [constraint satisfaction problems]
+    vi: [các bài toán thỏa mãn ràng buộc]
+  home: D14/11-pcp-theorem/02-pcpg-verifiers
+  prerequisites: [complexity-class-np]
+- id: gap-problem
+  term:
+    en: gap problem
+    vi: bài toán khoảng cách
+  forms:
+    en: [gap problems]
+    vi: [các bài toán khoảng cách]
+  home: D14/11-pcp-theorem/02-pcpg-verifiers
+  prerequisites: [constraint-satisfaction-problem, promise-problem]
+- id: constraint-graph
+  term:
+    en: constraint graph
+    vi: đồ thị ràng buộc
+  forms:
+    en: [constraint graphs]
+    vi: [các đồ thị ràng buộc]
+  home: D14/11-pcp-theorem/03-pcpg-constraint-graphs
+  prerequisites: [constraint-satisfaction-problem]
+- id: unsat-value
+  term:
+    en: unsat value
+    vi: giá trị không thỏa mãn
+  forms:
+    en: [unsat values]
+    vi: [các giá trị không thỏa mãn]
+  home: D14/11-pcp-theorem/03-pcpg-constraint-graphs
+  prerequisites: [constraint-graph]
+- id: graph-powering
+  term:
+    en: powering of a constraint graph
+    vi: lũy thừa của đồ thị ràng buộc
+  forms:
+    en: [powerings of constraint graphs]
+    vi: [các lũy thừa của đồ thị ràng buộc]
+  home: D14/11-pcp-theorem/04-pcpg-powering
+  prerequisites: [constraint-graph, regular-graph]
+- id: gap-amplification
+  term:
+    en: gap amplification
+    vi: khuếch đại khoảng cách
+  home: D14/11-pcp-theorem/04-pcpg-powering
+  prerequisites: [graph-powering, unsat-value, expander-graph]
+- id: linearity-test
+  term:
+    en: linearity test
+    vi: phép kiểm tra tính tuyến tính
+  forms:
+    en: [linearity tests]
+    vi: [các phép kiểm tra tính tuyến tính]
+  home: D14/11-pcp-theorem/05-pcpg-linearity
+- id: blr-theorem
+  term:
+    en: Blum-Luby-Rubinfeld theorem
+    vi: định lý Blum-Luby-Rubinfeld
+  home: D14/11-pcp-theorem/05-pcpg-linearity
+  prerequisites: [linearity-test]
+- id: assignment-tester
+  term:
+    en: assignment tester
+    vi: bộ kiểm tra phép gán
+  forms:
+    en: [assignment testers]
+    vi: [các bộ kiểm tra phép gán]
+  home: D14/11-pcp-theorem/07-pcpg-testers
+  prerequisites: [linearity-test, boolean-circuit]
+- id: alphabet-reduction
+  term:
+    en: alphabet reduction
+    vi: thu nhỏ bảng chữ cái
+  forms:
+    en: [alphabet reductions]
+    vi: [các phép thu nhỏ bảng chữ cái]
+  home: D14/11-pcp-theorem/08-pcpg-composition
+  prerequisites: [assignment-tester, constraint-graph]
+- id: optimization-problem-np
+  term:
+    en: NP optimization problem
+    vi: bài toán tối ưu NP
+  forms:
+    en: [NP optimization problems]
+    vi: [các bài toán tối ưu NP]
+  home: D14/12-hardness-of-approximation/02-inap-ratios
+  prerequisites: [complexity-class-np]
+- id: approximation-algorithm
+  term:
+    en: approximation algorithm
+    vi: thuật toán xấp xỉ
+  forms:
+    en: [approximation algorithms]
+    vi: [các thuật toán xấp xỉ]
+  home: D14/12-hardness-of-approximation/02-inap-ratios
+  prerequisites: [optimization-problem-np, polynomial-time]
+- id: approximation-ratio
+  term:
+    en: approximation ratio
+    vi: tỉ số xấp xỉ
+  forms:
+    en: [approximation ratios]
+    vi: [các tỉ số xấp xỉ]
+  home: D14/12-hardness-of-approximation/02-inap-ratios
+  prerequisites: [approximation-algorithm]
+- id: polynomial-time-approximation-scheme
+  term:
+    en: polynomial-time approximation scheme
+    vi: sơ đồ xấp xỉ thời gian đa thức
+  forms:
+    en: [polynomial-time approximation schemes]
+    vi: [các sơ đồ xấp xỉ thời gian đa thức]
+  home: D14/12-hardness-of-approximation/02-inap-ratios
+  prerequisites: [approximation-ratio]
+- id: max-three-sat
+  term:
+    en: MAX-3SAT
+    vi: MAX-3SAT
+  home: D14/12-hardness-of-approximation/03-inap-gaps
+  prerequisites: [optimization-problem-np, three-sat]
+- id: gap-preserving-reduction
+  term:
+    en: gap-preserving reduction
+    vi: phép quy dẫn bảo toàn khoảng cách
+  forms:
+    en: [gap-preserving reductions]
+    vi: [các phép quy dẫn bảo toàn khoảng cách]
+  home: D14/12-hardness-of-approximation/03-inap-gaps
+  prerequisites: [gap-problem, polynomial-time-reduction]
+- id: apx-hard
+  term:
+    en: APX-hard
+    vi: APX-khó
+  home: D14/12-hardness-of-approximation/03-inap-gaps
+  prerequisites: [max-three-sat, approximation-ratio]
+- id: label-cover-problem
+  term:
+    en: label cover problem
+    vi: bài toán phủ nhãn
+  forms:
+    en: [label cover problems]
+    vi: [các bài toán phủ nhãn]
+  home: D14/12-hardness-of-approximation/05-inap-label-cover
+  prerequisites: [gap-problem]
+- id: parallel-repetition-theorem
+  term:
+    en: parallel repetition theorem
+    vi: định lý lặp song song
+  home: D14/12-hardness-of-approximation/05-inap-label-cover
+  prerequisites: [label-cover-problem]
+- id: hastad-three-bit-theorem
+  term:
+    en: "Håstad's three-bit theorem"
+    vi: định lý ba bit của Håstad
+  home: D14/12-hardness-of-approximation/07-inap-hastad
+  prerequisites: [gap-problem, pcp-theorem]
+- id: goemans-williamson-algorithm
+  term:
+    en: Goemans-Williamson algorithm
+    vi: thuật toán Goemans-Williamson
+  home: D14/12-hardness-of-approximation/08-inap-goemans-williamson
+  prerequisites: [max-cut, semidefinite-program, approximation-ratio]
+- id: integrality-gap
+  term:
+    en: integrality gap
+    vi: khe nguyên
+  forms:
+    en: [integrality gaps]
+    vi: [các khe nguyên]
+  home: D14/12-hardness-of-approximation/08-inap-goemans-williamson
+  prerequisites: [approximation-ratio]
+- id: unique-games-conjecture
+  term:
+    en: unique games conjecture
+    vi: giả thuyết trò chơi duy nhất
+  home: D14/12-hardness-of-approximation/09-inap-unique-games
+  prerequisites: [label-cover-problem]
+# D9 Chapter 1 The Fourier expansion on the cube
+- id: boolean-cube
+  term:
+    en: Boolean cube
+    vi: hình lập phương Boole
+  forms:
+    en: [Boolean cubes]
+  home: D9/01-fourier-expansion/02-wcub-cube
+  prerequisites: [finite-probability-space, hypercube-graph]
+- id: character-of-cube
+  term:
+    en: character of the cube
+    vi: đặc trưng của hình lập phương Boole
+  forms:
+    en: [character, characters, characters of the cube]
+  home: D9/01-fourier-expansion/03-wcub-expansion
+  prerequisites: [boolean-cube]
+- id: fourier-expansion-cube
+  term:
+    en: Fourier expansion on the cube
+    vi: khai triển Fourier trên hình lập phương Boole
+  forms:
+    en: [Fourier expansion, Fourier expansions]
+  home: D9/01-fourier-expansion/03-wcub-expansion
+  prerequisites: [character-of-cube, orthonormal-basis]
+- id: fourier-weight
+  term:
+    en: Fourier weight
+    vi: trọng lượng Fourier
+  forms:
+    en: [Fourier weights]
+  home: D9/01-fourier-expansion/04-wcub-parseval
+  prerequisites: [fourier-expansion-cube]
+- id: convolution-on-cube
+  term:
+    en: convolution on the cube
+    vi: tích chập trên hình lập phương Boole
+  forms:
+    en: [convolution]
+  home: D9/01-fourier-expansion/05-wcub-restrictions
+  prerequisites: [fourier-expansion-cube]
+- id: random-restriction
+  term:
+    en: random restriction
+    vi: hạn chế ngẫu nhiên
+  forms:
+    en: [random restrictions]
+  home: D9/01-fourier-expansion/05-wcub-restrictions
+  prerequisites: [fourier-expansion-cube]
+- id: dictator-function
+  term:
+    en: dictator function
+    vi: hàm độc tài
+  forms:
+    en: [dictator, dictators, dictator functions]
+  home: D9/01-fourier-expansion/06-wcub-catalogue
+  prerequisites: [boolean-cube]
+- id: bent-function
+  term:
+    en: bent function
+    vi: hàm bent
+  forms:
+    en: [bent, bent functions]
+  home: D9/01-fourier-expansion/06-wcub-catalogue
+  prerequisites: [fourier-expansion-cube]
+- id: uncertainty-principle-cube
+  term:
+    en: uncertainty principle on the cube
+    vi: nguyên lý bất định trên hình lập phương Boole
+  home: D9/01-fourier-expansion/07-wcub-transform
+  prerequisites: [fourier-expansion-cube]
+# D9 Chapter 2 Influences and the Poincaré inequality
+- id: influence-of-coordinate
+  term:
+    en: influence of a coordinate
+    vi: độ ảnh hưởng của một tọa độ
+  forms:
+    en: [influence of the coordinate, influence, influences]
+  home: D9/02-influences/02-infl-influence
+  prerequisites: [boolean-cube]
+- id: pivotal-coordinate
+  term:
+    en: pivotal coordinate
+    vi: tọa độ then chốt
+  forms:
+    en: [pivotal coordinates]
+  home: D9/02-influences/02-infl-influence
+  prerequisites: [boolean-cube]
+- id: total-influence
+  term:
+    en: total influence
+    vi: tổng độ ảnh hưởng
+  home: D9/02-influences/02-infl-influence
+  prerequisites: [influence-of-coordinate]
+- id: discrete-derivative-cube
+  term:
+    en: discrete derivative on the cube
+    vi: đạo hàm rời rạc trên hình lập phương Boole
+  forms:
+    en: [discrete derivative, discrete derivatives]
+  home: D9/02-influences/03-infl-derivative
+  prerequisites: [fourier-expansion-cube]
+- id: poincare-inequality-cube
+  term:
+    en: Poincaré inequality on the cube
+    vi: bất đẳng thức Poincaré trên hình lập phương Boole
+  forms:
+    en: [inequality of Poincaré, Poincaré inequality]
+  home: D9/02-influences/04-infl-poincare
+  prerequisites: [total-influence, variance, fourier-weight]
+- id: edge-isoperimetric-inequality-cube
+  term:
+    en: edge isoperimetric inequality of the cube
+    vi: bất đẳng thức đẳng chu theo cạnh của hình lập phương Boole
+  forms:
+    en: [edge isoperimetric inequality]
+  home: D9/02-influences/06-infl-edges
+  prerequisites: [hypercube-graph, total-influence]
+- id: tribes-function
+  term:
+    en: tribes function
+    vi: hàm bộ lạc
+  forms:
+    en: [tribes functions]
+  home: D9/02-influences/07-infl-tribes
+  prerequisites: [boolean-cube, influence-of-coordinate]
+- id: boolean-decision-tree
+  term:
+    en: decision tree for a Boolean function
+    vi: cây quyết định của hàm Boole
+  forms:
+    en: [decision trees for Boolean functions]
+  home: D9/03-degree-and-sensitivity/02-dsen-trees
+  prerequisites: [decision-tree, boolean-function]
+- id: certificate-complexity
+  term:
+    en: certificate complexity
+    vi: độ phức tạp chứng chỉ
+  home: D9/03-degree-and-sensitivity/02-dsen-trees
+  prerequisites: [boolean-function]
+- id: sensitivity-of-function
+  term:
+    en: sensitivity of a Boolean function
+    vi: độ nhạy của hàm Boole
+  home: D9/03-degree-and-sensitivity/03-dsen-sensitivity
+  prerequisites: [boolean-function, hypercube-graph]
+- id: block-sensitivity
+  term:
+    en: block sensitivity
+    vi: độ nhạy theo khối
+  home: D9/03-degree-and-sensitivity/03-dsen-sensitivity
+  prerequisites: [sensitivity-of-function]
+- id: fourier-degree
+  term:
+    en: Fourier degree
+    vi: bậc Fourier
+  home: D9/03-degree-and-sensitivity/04-dsen-degree
+  prerequisites: [fourier-expansion-cube]
+- id: huang-sensitivity-theorem
+  term:
+    en: Huang's sensitivity theorem
+    vi: định lý độ nhạy của Huang
+  home: D9/03-degree-and-sensitivity/07-dsen-huang
+  prerequisites: [sensitivity-of-function, fourier-degree, hypercube-graph, eigenvalue]
+- id: correlated-inputs
+  term:
+    en: ρ-correlated inputs
+    vi: hai đầu vào tương quan với hệ số ρ
+  forms:
+    en: [correlated pair, correlated pairs, ρ-correlated pair]
+    vi: [cặp đầu vào tương quan]
+  home: D9/04-noise-stability/02-nstb-operator
+  prerequisites: [boolean-cube, correlation]
+- id: noise-operator
+  term:
+    en: noise operator
+    vi: toán tử nhiễu
+  forms:
+    en: [noise operators]
+  home: D9/04-noise-stability/02-nstb-operator
+  prerequisites: [correlated-inputs, fourier-expansion-cube]
+- id: noise-stability
+  term:
+    en: noise stability
+    vi: độ ổn định với nhiễu
+  home: D9/04-noise-stability/02-nstb-operator
+  prerequisites: [noise-operator, fourier-weight]
+- id: noise-sensitivity
+  term:
+    en: noise sensitivity
+    vi: độ nhạy với nhiễu
+  home: D9/04-noise-stability/02-nstb-operator
+  prerequisites: [noise-stability]
+- id: condorcet-paradox
+  term:
+    en: Condorcet paradox
+    vi: nghịch lý Condorcet
+  home: D9/04-noise-stability/04-nstb-condorcet
+  prerequisites: [noise-stability]
+- id: arrow-theorem-three-candidates
+  term:
+    en: Arrow's theorem for three candidates
+    vi: định lý Arrow cho ba ứng viên
+  forms:
+    en: [Arrow's theorem]
+    vi: [định lý Arrow]
+  home: D9/04-noise-stability/05-nstb-arrow
+  prerequisites: [condorcet-paradox, dictator-function]
+- id: linear-threshold-function
+  term:
+    en: linear threshold function
+    vi: hàm ngưỡng tuyến tính
+  forms:
+    en: [linear threshold functions, halfspace, halfspaces]
+    vi: [các hàm ngưỡng tuyến tính, nửa không gian, các nửa không gian]
+  home: D9/04-noise-stability/07-nstb-peres
+  prerequisites: [boolean-cube, noise-sensitivity]
+# D9 Chapter 5 Testing and learning
+- id: blr-test
+  term:
+    en: BLR test
+    vi: phép thử BLR
+  forms:
+    en: [BLR tests]
+  home: D9/05-testing-and-learning/02-tlrn-blr
+  prerequisites: [boolean-function, character-of-cube, randomized-algorithm]
+- id: self-correction
+  term:
+    en: self-correction
+    vi: phép tự sửa
+  home: D9/05-testing-and-learning/03-tlrn-correction
+  prerequisites: [blr-test]
+- id: dictator-test
+  term:
+    en: dictator test
+    vi: phép thử hàm độc tài
+  forms:
+    en: [dictator tests]
+  home: D9/05-testing-and-learning/04-tlrn-dictators
+  prerequisites: [blr-test, dictator-function]
+- id: spectral-concentration
+  term:
+    en: spectral concentration
+    vi: sự tập trung phổ
+  home: D9/05-testing-and-learning/05-tlrn-concentration
+  prerequisites: [fourier-weight]
+- id: uniform-distribution-learning
+  term:
+    en: learning under the uniform distribution
+    vi: học dưới phân phối đều
+  home: D9/05-testing-and-learning/06-tlrn-low-degree
+  prerequisites: [boolean-function, randomized-algorithm]
+- id: low-degree-algorithm
+  term:
+    en: low-degree algorithm
+    vi: thuật toán bậc thấp
+  home: D9/05-testing-and-learning/06-tlrn-low-degree
+  prerequisites: [uniform-distribution-learning, spectral-concentration]
+- id: dnf-width
+  term:
+    en: width of a DNF formula
+    vi: độ rộng của công thức DNF
+  forms:
+    en: [width of the DNF formula, DNF width]
+  home: D9/05-testing-and-learning/07-tlrn-classes
+  prerequisites: [boolean-function]
+- id: goldreich-levin-algorithm
+  term:
+    en: Goldreich-Levin algorithm
+    vi: thuật toán Goldreich-Levin
+  home: D9/05-testing-and-learning/08-tlrn-goldreich-levin
+  prerequisites: [fourier-weight, uniform-distribution-learning]
+- id: spectral-one-norm
+  term:
+    en: Fourier 1-norm
+    vi: 1-chuẩn Fourier
+  home: D9/05-testing-and-learning/09-tlrn-one-norm
+  prerequisites: [fourier-expansion-cube]
+- id: bonami-lemma
+  term:
+    en: lemma of Bonami
+    vi: bổ đề Bonami
+  forms:
+    en: [Bonami lemma, Bonami's lemma]
+    vi: [bổ đề của Bonami]
+  home: D9/06-hypercontractivity/02-hypc-bonami
+  prerequisites: [fourier-degree, lp-norm]
+- id: two-point-inequality
+  term:
+    en: two-point inequality
+    vi: bất đẳng thức hai điểm
+  home: D9/06-hypercontractivity/04-hypc-two-point
+  prerequisites: [noise-operator, lp-norm, minkowski-inequality, holder-inequality]
+- id: hypercontractive-inequality
+  term:
+    en: hypercontractive inequality
+    vi: bất đẳng thức siêu co
+  forms:
+    en: [hypercontractivity, hypercontractive inequalities]
+    vi: [tính siêu co]
+  home: D9/06-hypercontractivity/05-hypc-tensor
+  prerequisites: [two-point-inequality, noise-operator, correlated-inputs, minkowski-inequality]
+- id: small-set-expansion-cube
+  term:
+    en: small-set expansion
+    vi: tính nở của các tập nhỏ trên hình lập phương có nhiễu
+  forms:
+    en: [expansion of small sets, small-set expansion of the noisy cube]
+  home: D9/06-hypercontractivity/06-hypc-consequences
+  prerequisites: [hypercontractive-inequality, noise-stability, correlated-inputs]
+- id: level-k-inequality
+  term:
+    en: level-$k$ inequality
+    vi: bất đẳng thức mức k
+  forms:
+    en: [level-k inequality, level-$k$ inequalities, level-1 inequality]
+  home: D9/06-hypercontractivity/06-hypc-consequences
+  prerequisites: [small-set-expansion-cube, fourier-weight]
+- id: fkn-theorem
+  term:
+    en: theorem of Friedgut, Kalai and Naor
+    vi: định lý Friedgut-Kalai-Naor
+  forms:
+    en: [Friedgut-Kalai-Naor theorem, FKN theorem]
+  home: D9/06-hypercontractivity/07-hypc-fkn
+  prerequisites: [bonami-lemma, fourier-weight, dictator-function]
+- id: kahn-kalai-linial-theorem
+  term:
+    en: theorem of Kahn, Kalai and Linial
+    vi: định lý Kahn-Kalai-Linial
+  forms:
+    en: [Kahn-Kalai-Linial theorem, KKL theorem]
+  home: D9/07-influences-and-juntas/02-kkln-kkl
+  prerequisites: [influence-of-coordinate, hypercontractive-inequality, poincare-inequality-cube]
+- id: transitive-function
+  term:
+    en: transitive function
+    vi: hàm bắc cầu
+  forms:
+    en: [transitive functions]
+  home: D9/07-influences-and-juntas/02-kkln-kkl
+  prerequisites: [influence-of-coordinate]
+- id: talagrand-influence-inequality
+  term:
+    en: Talagrand's influence inequality
+    vi: bất đẳng thức Talagrand về độ ảnh hưởng
+  home: D9/07-influences-and-juntas/03-kkln-talagrand
+  prerequisites: [influence-of-coordinate, hypercontractive-inequality]
+- id: noise-sensitivity-theorem
+  term:
+    en: theorem of Benjamini, Kalai and Schramm
+    vi: định lý Benjamini-Kalai-Schramm
+  forms:
+    en: [Benjamini-Kalai-Schramm theorem]
+  home: D9/07-influences-and-juntas/04-kkln-noise
+  prerequisites: [noise-sensitivity, influence-of-coordinate]
+- id: junta
+  term:
+    en: junta
+    vi: junta
+  forms:
+    en: [juntas]
+  home: D9/07-influences-and-juntas/05-kkln-juntas
+  prerequisites: [boolean-cube]
+- id: friedgut-junta-theorem
+  term:
+    en: Friedgut's junta theorem
+    vi: định lý junta của Friedgut
+  forms:
+    en: [Friedgut's theorem]
+  home: D9/07-influences-and-juntas/06-kkln-friedgut
+  prerequisites: [junta, total-influence, spectral-concentration, hypercontractive-inequality]
+# D9 Chapter 8 Sharp thresholds
+- id: p-biased-fourier-basis
+  term:
+    en: $p$-biased Fourier basis
+    vi: cơ sở Fourier lệch p
+  forms:
+    en: [p-biased Fourier basis, biased Fourier basis]
+  home: D9/08-sharp-thresholds/02-shth-basis
+  prerequisites: [product-measure, influence-of-coordinate, total-influence]
+- id: margulis-russo-formula
+  term:
+    en: formula of Margulis and Russo
+    vi: công thức Margulis-Russo
+  forms:
+    en: [Margulis-Russo formula, Russo's formula]
+  home: D9/08-sharp-thresholds/03-shth-russo
+  prerequisites: [up-set, product-measure, influence-of-coordinate, total-influence]
+- id: friedgut-kalai-theorem
+  term:
+    en: theorem of Friedgut and Kalai
+    vi: định lý Friedgut-Kalai
+  forms:
+    en: [Friedgut-Kalai theorem]
+  home: D9/08-sharp-thresholds/05-shth-friedgut-kalai
+  prerequisites: [margulis-russo-formula, sharp-threshold, critical-probability, hypercontractive-inequality, mean-value-theorem]
+- id: coarse-threshold
+  term:
+    en: coarse threshold
+    vi: ngưỡng thô
+  forms:
+    en: [coarse thresholds]
+  home: D9/08-sharp-thresholds/05-shth-friedgut-kalai
+  prerequisites: [sharp-threshold, critical-probability, up-set]
+# D9 Chapter 9 Gaussian space and the invariance principle
+- id: gaussian-space
+  term:
+    en: Gaussian space
+    vi: không gian Gauss
+  forms:
+    en: [Gauss space]
+  home: D9/09-invariance-principle/02-gsip-space
+  prerequisites: [multivariate-normal-distribution, lp-norm]
+- id: gaussian-noise-operator
+  term:
+    en: Gaussian noise operator
+    vi: toán tử nhiễu Gauss
+  forms:
+    en: [Gaussian noise operators]
+  home: D9/09-invariance-principle/02-gsip-space
+  prerequisites: [gaussian-space, noise-operator, gaussian-random-vector]
+- id: hermite-expansion
+  term:
+    en: Hermite expansion
+    vi: khai triển Hermite
+  forms:
+    en: [Hermite expansions, Hermite coefficient, Hermite coefficients]
+  home: D9/09-invariance-principle/03-gsip-hermite
+  prerequisites: [gaussian-space, orthonormal-basis, characteristic-function]
+- id: gaussian-hypercontractivity
+  term:
+    en: Gaussian hypercontractivity
+    vi: tính siêu co Gauss
+  forms:
+    en: [hypercontractive inequality in Gaussian space]
+  home: D9/09-invariance-principle/04-gsip-hypercontractive
+  prerequisites: [gaussian-noise-operator, hypercontractive-inequality, lindeberg-feller-theorem, weak-convergence-of-measures]
+- id: multilinear-polynomial-influence
+  term:
+    en: influence in a multilinear polynomial
+    vi: độ ảnh hưởng trong một đa thức đa tuyến tính
+  forms:
+    en: [influences in a multilinear polynomial]
+  home: D9/09-invariance-principle/06-gsip-invariance
+  prerequisites: [influence-of-coordinate, fourier-weight]
+- id: invariance-principle-low-degree
+  term:
+    en: invariance principle for multilinear polynomials
+    vi: nguyên lý bất biến cho đa thức đa tuyến tính
+  forms:
+    en: [invariance principle, Mossel-O'Donnell-Oleszkiewicz invariance principle]
+  home: D9/09-invariance-principle/06-gsip-invariance
+  prerequisites: [multilinear-polynomial-influence, bonami-lemma, lindeberg-feller-theorem, berry-esseen-theorem, standard-normal-distribution]
+# D9 Chapter 10 Majority is stablest
+- id: gaussian-stability-of-halfspace
+  term:
+    en: Gaussian noise stability of a halfspace
+    vi: độ ổn định với nhiễu Gauss của một nửa không gian
+  forms:
+    en: [Gaussian noise stability of halfspaces, quadrant function]
+    vi: [hàm góc phần tư]
+  home: D9/10-majority-is-stablest/02-mjst-halfspaces
+  prerequisites: [bivariate-normal-distribution, gaussian-random-vector, noise-stability]
+- id: borell-noise-stability-theorem
+  term:
+    en: Borell's noise stability theorem
+    vi: định lý Borell về độ ổn định với nhiễu
+  forms:
+    en: [Borell's theorem, theorem of Borell]
+  home: D9/10-majority-is-stablest/04-mjst-borell
+  prerequisites: [gaussian-stability-of-halfspace, noise-operator, normal-distribution]
+- id: majority-is-stablest
+  term:
+    en: majority is stablest theorem
+    vi: định lý "hàm đa số là ổn định nhất"
+  forms:
+    en: [majority is stablest]
+  home: D9/10-majority-is-stablest/05-mjst-theorem
+  prerequisites: [borell-noise-stability-theorem, noise-stability, influence-of-coordinate, low-degree-influence]
+- id: low-degree-influence
+  term:
+    en: low-degree influence
+    vi: độ ảnh hưởng bậc thấp
+  forms:
+    en: [low-degree influences]
+  home: D9/10-majority-is-stablest/05-mjst-theorem
+  prerequisites: [influence-of-coordinate]
+- id: max-cut-dictator-test
+  term:
+    en: dictator test for maximum cut
+    vi: phép thử hàm độc tài cho lát cắt cực đại
+  forms:
+    en: [dictator tests for maximum cut, dictator test for the maximum cut]
+  home: D9/10-majority-is-stablest/07-mjst-max-cut
+  prerequisites: [max-cut, dictator-test, noise-stability, semidefinite-program]
+- id: poset-width
+  term:
+    en: width of a poset
+    vi: độ rộng của tập sắp thứ tự
+  forms:
+    en: [width]
+    vi: [độ rộng]
+  home: D13/01-chains-and-antichains/02-dlw-width
+  prerequisites: [antichain, partial-order]
+- id: poset-height
+  term:
+    en: height of a poset
+    vi: chiều cao của tập sắp thứ tự
+  forms:
+    en: [height]
+    vi: [chiều cao]
+  home: D13/01-chains-and-antichains/02-dlw-width
+  prerequisites: [poset-chain, partial-order]
+- id: chain-partition
+  term:
+    en: chain partition
+    vi: phân hoạch thành xích
+  forms:
+    en: [chain partitions]
+  home: D13/01-chains-and-antichains/02-dlw-width
+  prerequisites: [poset-chain, partial-order]
+- id: mirsky-theorem
+  term:
+    en: Mirsky's theorem
+    vi: định lý Mirsky
+  home: D13/01-chains-and-antichains/03-dlw-mirsky
+  prerequisites: [poset-height, antichain, chain-partition]
+- id: dilworth-theorem
+  term:
+    en: Dilworth's theorem
+    vi: định lý Dilworth
+  home: D13/01-chains-and-antichains/04-dlw-dilworth
+  prerequisites: [poset-width, chain-partition]
+- id: lattice-of-maximum-antichains
+  term:
+    en: lattice of maximum antichains
+    vi: dàn các phản xích cực đại
+  home: D13/01-chains-and-antichains/07-dlw-maximum
+  prerequisites: [poset-width, lattice-order, dilworth-theorem]
+- id: comparability-graph
+  term:
+    en: comparability graph
+    vi: đồ thị so sánh
+  forms:
+    en: [comparability graphs]
+  home: D13/01-chains-and-antichains/08-dlw-families
+  prerequisites: [partial-order, simple-graph]
+- id: greene-kleitman-theorem
+  term:
+    en: Greene-Kleitman theorem
+    vi: định lý Greene-Kleitman
+  home: D13/01-chains-and-antichains/08-dlw-families
+  prerequisites: [dilworth-theorem, mirsky-theorem]
+- id: linear-extension
+  term:
+    en: linear extension
+    vi: mở rộng tuyến tính
+  forms:
+    en: [linear extensions]
+  home: D13/02-linear-extensions/02-lnx-extensions
+  prerequisites: [partial-order, total-order]
+  mathlib: LinearExtension
+- id: ordinal-sum
+  term:
+    en: ordinal sum of posets
+    vi: tổng thứ tự
+  forms:
+    en: [ordinal sum, ordinal sums]
+  home: D13/02-linear-extensions/03-lnx-counting
+  prerequisites: [partial-order]
+- id: order-polynomial
+  term:
+    en: order polynomial
+    vi: đa thức thứ tự
+  forms:
+    en: [order polynomials]
+  home: D13/02-linear-extensions/05-lnx-order-polynomial
+  prerequisites: [partial-order, linear-extension, binomial-coefficient]
+- id: balance-constant
+  term:
+    en: balance constant
+    vi: hằng số cân bằng
+  home: D13/02-linear-extensions/06-lnx-balance
+  prerequisites: [linear-extension]
+- id: balanced-pair
+  term:
+    en: balanced pair
+    vi: cặp cân bằng
+  forms:
+    en: [balanced pairs]
+  home: D13/02-linear-extensions/06-lnx-balance
+  prerequisites: [linear-extension]
+- id: one-third-two-thirds-conjecture
+  term:
+    en: 1/3-2/3 conjecture
+    vi: giả thuyết 1/3-2/3
+  home: D13/02-linear-extensions/07-lnx-width-two
+  prerequisites: [balanced-pair, balance-constant]
+# D15 Randomized Algorithms
+# Chapter 1 Las Vegas and Monte Carlo: minimum cuts by contraction
+- id: las-vegas-algorithm
+  term:
+    en: Las Vegas algorithm
+    vi: thuật toán Las Vegas
+  forms:
+    en: [Las Vegas algorithms]
+  home: D15/01-min-cut-contraction/02-mcut-kinds
+  prerequisites: [randomized-algorithm, word-ram]
+- id: monte-carlo-algorithm
+  term:
+    en: Monte Carlo algorithm
+    vi: thuật toán Monte Carlo
+  forms:
+    en: [Monte Carlo algorithms]
+  home: D15/01-min-cut-contraction/02-mcut-kinds
+  prerequisites: [randomized-algorithm, word-ram]
+- id: amplification-by-repetition
+  term:
+    en: amplification by repetition
+    vi: khuếch đại bằng lặp lại
+  home: D15/01-min-cut-contraction/03-mcut-amplify
+  prerequisites: [monte-carlo-algorithm, independent-events]
+- id: near-minimum-cut
+  term:
+    en: near-minimum cut
+    vi: lát cắt gần nhỏ nhất
+  forms:
+    en: [near-minimum cuts]
+  home: D15/01-min-cut-contraction/05-mcut-count
+  prerequisites: [graph-cut, multigraph]
+- id: karger-stein-algorithm
+  term:
+    en: Karger-Stein algorithm
+    vi: thuật toán Karger-Stein
+  forms:
+    en: [algorithm of Karger and Stein]
+  home: D15/01-min-cut-contraction/06-mcut-karger-stein
+  prerequisites: [edge-contraction, monte-carlo-algorithm, amplification-by-repetition]
+# Chapter 2 Balls into bins and the power of two choices
+- id: balls-into-bins
+  term:
+    en: balls into bins
+    vi: mô hình bỏ bi vào hộp
+  home: D15/02-balls-into-bins/01-bins-opening
+  prerequisites: [binomial-distribution, hash-table]
+- id: maximum-load
+  term:
+    en: maximum load
+    vi: tải lớn nhất
+  forms:
+    en: [maximum loads]
+  home: D15/02-balls-into-bins/01-bins-opening
+  prerequisites: [balls-into-bins]
+- id: multiplicative-chernoff-bound
+  term:
+    en: multiplicative Chernoff bound
+    vi: cận Chernoff dạng nhân
+  forms:
+    en: [multiplicative Chernoff bounds]
+    vi: [các cận Chernoff dạng nhân]
+  home: D15/02-balls-into-bins/02-bins-chernoff
+  prerequisites: [moment-generating-function, binomial-distribution]
+- id: median-trick
+  term:
+    en: median trick
+    vi: mẹo trung vị
+  home: D15/02-balls-into-bins/03-bins-median
+  prerequisites: [median, randomized-algorithm]
+- id: poisson-approximation-balls
+  term:
+    en: Poisson approximation for balls and bins
+    vi: xấp xỉ Poisson cho bi và hộp
+  home: D15/02-balls-into-bins/05-bins-poisson
+  prerequisites: [balls-into-bins, poisson-distribution]
+- id: power-of-two-choices
+  term:
+    en: power of two choices
+    vi: sức mạnh của hai lựa chọn
+  home: D15/02-balls-into-bins/07-bins-two-choices
+  prerequisites: [balls-into-bins, maximum-load]
+- id: layered-induction
+  term:
+    en: layered induction
+    vi: quy nạp theo tầng
+  home: D15/02-balls-into-bins/07-bins-two-choices
+  prerequisites: [power-of-two-choices, multiplicative-chernoff-bound]
+- id: order-dimension
+  term:
+    en: dimension of a poset
+    vi: số chiều của tập sắp thứ tự
+  forms:
+    en: [order dimension]
+  home: D13/03-order-dimension/02-odm-realizers
+  prerequisites: [partial-order, linear-extension, realizer-of-poset]
+- id: realizer-of-poset
+  term:
+    en: realizer of a poset
+    vi: bộ hiện thực
+  forms:
+    en: [realizer, realizers]
+  home: D13/03-order-dimension/02-odm-realizers
+  prerequisites: [partial-order, linear-extension]
+- id: standard-example
+  term:
+    en: standard example
+    vi: ví dụ chuẩn
+  forms:
+    en: [standard examples]
+  home: D13/03-order-dimension/03-odm-standard
+  prerequisites: [partial-order, order-dimension]
+- id: critical-pair-of-poset
+  term:
+    en: critical pair of a poset
+    vi: cặp tới hạn
+  forms:
+    en: [critical pair, critical pairs]
+  home: D13/03-order-dimension/04-odm-critical
+  prerequisites: [partial-order, linear-extension]
+- id: alternating-cycle-of-poset
+  term:
+    en: alternating cycle of a poset
+    vi: chu trình xen kẽ
+  forms:
+    en: [alternating cycle, alternating cycles]
+  home: D13/03-order-dimension/04-odm-critical
+  prerequisites: [critical-pair-of-poset, linear-extension]
+- id: hiraguchi-theorem
+  term:
+    en: Hiraguchi's theorem
+    vi: định lý Hiraguchi
+  home: D13/03-order-dimension/06-odm-hiraguchi
+  prerequisites: [order-dimension, standard-example]
+- id: interval-order
+  term:
+    en: interval order
+    vi: thứ tự khoảng
+  forms:
+    en: [interval orders]
+  home: D13/03-order-dimension/08-odm-interval
+  prerequisites: [partial-order, interval-graph]

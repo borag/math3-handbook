@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N23-special-functions-asymptotics-approximation/00-front/01-n23-how-to-use.md
-source_hash: "7aeaee66"
+source_hash: "97db21a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Một tổng cũng có thể che mất điều bạn muốn biết. Có 78 498 s
 Định lý Wiener, cùng định lý số nguyên tố được suy ra từ nó, là cột mốc của cuốn sách. Cả hai có chứng minh đầy đủ ở Chương 4. Xung quanh chúng là các hàm trả lời những câu hỏi loại này: hàm gamma, các hàm siêu bội, các đa thức trực giao và các hàm Bessel. Hai chương nói về các phép biến đổi, và hai chương cuối nói về xấp xỉ bằng đa thức. @fig:n23-chapter-graph cho thấy con đường.
 
 ::: figure fig:n23-chapter-graph {fig=n23-front-chapter-graph width=0.95}
-Mười ba chương của cuốn sách này, với tên ngắn, trong các khung của năm phần. Chương 4, được tô nền, chứa cột mốc. Chương này không có mũi tên, vì nó không dùng chương nào khác. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng các chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ những mũi tên không thể thay bằng một đường đi khác theo các mũi tên. Thường thì chỉ cần vài mục của chương trước. Chẳng hạn, Chương 9 chỉ cần hai mục của Chương 8.
+Mười ba chương của cuốn sách này, với tên ngắn, trong các khung của năm phần. Chương 4, được tô nền, chứa cột mốc. Chương này không có mũi tên, vì nó không dùng chương nào khác. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng các chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ những mũi tên không thể thay bằng một đường đi khác theo các mũi tên. Thường thì chỉ cần vài mục của chương trước. Chẳng hạn, Chương 9 chỉ cần hai mục của Chương 1.
 :::
 
 ## Vì sao nên đọc
@@ -45,13 +45,13 @@ Cuốn sách dành cho sinh viên năm thứ nhất cao học đã học xong N4
 
 Về giải tích hàm, bạn chỉ cần vài sự kiện về không gian Hilbert, và bạn không cần lý thuyết số. Các sự kiện về số nguyên tố mà Chương 4 dùng được chứng minh ngay tại đó hoặc trong N5. Bạn cần những phần sau của các cuốn sách trước.
 
-- Từ N4: Mục 2.7 về phép biến đổi Laplace, Mục 5.3 và 5.4 về định thức Wronski, và Mục 6.2 đến 6.7 về nghiệm dạng chuỗi với các hàm Legendre, Hermite, Airy và Bessel. Bạn cũng cần Mục 8.3 về không điểm của các nghiệm.
-- Từ N5: Mục 2.6 và 2.7 về lôgarit và lũy thừa, Chương 4 về công thức tích phân Cauchy, và Chương 6 về thặng dư. Bạn cũng cần Mục 7.2 về nguyên lý acgumen, Mục 11.7 về định lý Hadamard, và Mục 12.4 đến 12.8 về hàm gamma và hàm zeta.
-- Từ N6: Chương 6 về hội tụ bị trội, Chương 7 về các định lý Tonelli và Fubini, và Mục 8.2 đến 8.6 về các không gian $L^p$.
-- Từ N8: Mục 2.4 đến 2.6 về các trung bình của một chuỗi Fourier, Mục 3.7 về các đa thức Bernoulli, Chương 5 về phép biến đổi Fourier, và Mục 7.3 và 7.4 về công thức tổng Poisson.
-- Từ N3: Chương 12 về các hàm có biến phân bị chặn, và Mục 14.6 và 14.7 về xấp xỉ bằng đa thức.
+- Từ N4: Mục 2.7 về phép biến đổi Laplace, Mục 5.1 đến 5.3 về hệ tuyến tính và định thức Wronski, và Mục 6.2 đến 6.7 về nghiệm dạng chuỗi với các hàm Legendre, Hermite, Airy và Bessel. Bạn cũng cần Mục 8.3 về không điểm của các nghiệm.
+- Từ N5: Mục 2.6 và 2.7 về lôgarit và lũy thừa, Mục 3.7 về định lý Cauchy, Chương 4 về công thức tích phân Cauchy, Mục 5.1 đến 5.3 về chuỗi Laurent, và Chương 6 về thặng dư. Bạn cũng cần Mục 7.2 đến 7.5 về không điểm của các hàm chỉnh hình, Mục 11.7 về định lý Hadamard, và Mục 12.4 đến 12.8 về hàm gamma và hàm zeta.
+- Từ N6: Mục 3.6 về các độ đo Lebesgue-Stieltjes, Chương 6 về hội tụ bị trội, Chương 7 về các định lý Tonelli và Fubini, Mục 8.2 đến 8.6 về các không gian $L^p$, và Mục 10.6 về các hàm liên tục tuyệt đối.
+- Từ N8: Mục 1.7 về chuỗi Fourier hội tụ tuyệt đối, Mục 2.4 đến 2.6 về các trung bình của một chuỗi Fourier, Mục 3.7 về các đa thức Bernoulli, Chương 5 về phép biến đổi Fourier, và Mục 7.3 và 7.4 về công thức tổng Poisson.
+- Từ N3: Mục 5.4 và 5.5 về các hàm liên tục trên không gian compact, Chương 12 về các hàm có biến phân bị chặn, và Mục 14.6 và 14.7 về xấp xỉ bằng đa thức.
 - Từ N7: Mục 2.5 về cơ sở trực chuẩn, và Mục 5.2 về định lý Banach-Steinhaus.
-- Từ N1: Mục 12.4 đến 12.7 về tích phân suy rộng và hàm gamma, và Mục 15.6 về định lý Abel.
+- Từ N1: Mục 12.4 đến 12.7 về tích phân suy rộng và hàm gamma, Mục 14.7 về các đa thức Bernstein, và Mục 15.6 về định lý Abel.
 
 Những cuốn sách mà cuốn này dựa vào, trực tiếp hay gián tiếp, còn có N2, A1, A2, G1, F1, F3, và các cuốn của bậc phổ thông. Hãy làm bài kiểm tra @sec:n23-are-you-ready trước. Bài này mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
@@ -64,13 +64,13 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Trong đó có các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ tính với con số. Một chứng minh dài bắt đầu bằng kế hoạch của nó, nói bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương có các chương trình viết bằng ngôn ngữ Go. Ví dụ là hàm zeta với một cận sai số, một quy tắc Gauss tính từ một ma trận, hệ thức truy hồi Miller cho các hàm Bessel, và phương pháp thay điểm để tìm đa thức tốt nhất. Các chương trình nằm trong thư mục `examples/N23` của mã nguồn cuốn sách, cùng các phép thử kiểm tra những con số trong văn bản.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có định lý Bohr-Mollerup, phép nghịch đảo của biến đổi Mellin, và định lý Wiener-Ikehara. Chúng tôi không tìm thấy trong đó định lý Wiener cho $L^1(\mathbb{R})$, bổ đề Watson, biến đổi Hankel hay định lý Jackson. Vì vậy nhiều định lý của cuốn sách này vẫn đang chờ một chứng minh trong Mathlib. Mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có định lý Bohr-Mollerup, phép nghịch đảo của biến đổi Mellin, và định lý Wiener-Ikehara. Chúng tôi không tìm thấy trong đó định lý Wiener cho $L^1(\mathbb{R})$, bổ đề Watson, biến đổi Hankel hay định lý Jackson. Vì vậy nhiều định lý của cuốn sách này vẫn đang chờ một chứng minh trong Mathlib. Mỗi chương có một bài tập trong Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.
 10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, nhiều bài lấy từ các bài báo gốc. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng dài hoặc cần những công cụ mà cuốn sách này không có. Hai định lý trong số đó là định lý tích chập Titchmarsh và định lý cộng Graf cho các hàm Bessel. Văn bản đánh dấu mỗi định lý như vậy bằng cụm từ “được phát biểu” và nêu tên nguồn. Không kết quả nào có chứng minh đầy đủ lại dựa vào một định lý như vậy.
+Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng dài hoặc cần những công cụ mà cuốn sách này không có. Hai định lý trong số đó là định lý tích chập Titchmarsh và định lý cộng Graf cho các hàm Bessel. Mỗi lần như vậy, văn bản nói rõ rằng nó không đưa ra chứng minh, và nêu một nguồn. Không kết quả nào có chứng minh đầy đủ lại dựa vào một định lý như vậy.
 
 Khi văn bản nói rằng một điều chưa ai biết, văn bản ghi rõ ngày. Một bản thảo chưa qua phản biện được nêu tên cùng với ngày của nó, và không chứng minh nào của cuốn sách dùng nó.
 
@@ -122,9 +122,9 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Số nguyên tố, với hai chứng minh của định lý: Mục 4.2, 4.4, 4.5 và 4.7 đến 4.9.
 - Chuỗi phân kỳ: Mục 1.3, 2.2, 2.3, 3.2 đến 3.9, 5.1, 5.2 và 5.8.
 - Tích phân có tham số lớn: Mục 1.3, 1.7, 5.1 đến 5.6, 5.8 và 6.2 đến 6.6.
-- Hàm đặc biệt: Mục 1.3, 1.7, 2.2, 2.3, 2.5, 5.2, 5.5, 5.6, 6.2, 6.3 và 6.5. Tiếp theo là Chương 7, 8 và 9.
-- Các phép biến đổi: Mục 1.3, 1.7, 1.8, 2.2 đến 2.5, 2.7, 5.2, 5.5, 5.6, 7.2, 8.2, 8.6 và 8.7. Tiếp theo là Mục 9.2, 9.3, 10.1 đến 10.5, 10.8, 10.9 và 11.2 đến 11.8.
+- Hàm đặc biệt: Mục 1.2 đến 1.4, 1.7, 2.2, 2.3, 2.5, 5.2, 5.3, 5.5, 5.6, 6.2, 6.3 và 6.5. Tiếp theo là Chương 7, 8 và 9.
+- Các phép biến đổi: Mục 1.2 đến 1.4, 1.7, 1.8, 2.2 đến 2.5, 2.7, 5.2, 5.5, 5.6, 7.2, 8.2, 8.6 và 8.7. Tiếp theo là Mục 9.2, 9.3, 10.1 đến 10.5, 10.8, 10.9 và 11.1 đến 11.8.
 - Xấp xỉ: Chương 12 và 13.
-- Lộ trình tới N25 Phương trình vi phân và sai phân trong miền phức: Mục 1.3, 1.7, 5.1 đến 5.8, 6.5, 6.6, 7.2 đến 7.5, 7.7 và 9.2 đến 9.4.
+- Lộ trình tới N25 Phương trình vi phân và sai phân trong miền phức: Mục 1.2 đến 1.4, 1.7, 2.2, 2.3, 2.5 và 5.1 đến 5.8. Tiếp theo là Mục 6.2, 6.5, 6.6, 7.2 đến 7.5, 7.7 và 9.2 đến 9.4.
 - Lộ trình tới N39 Xấp xỉ hữu tỉ: Chương 12, và Mục 13.2 đến 13.7 và 13.9.
-- Một khóa học một học kỳ: Mục 1.2, 1.3, 1.7, 2.2 đến 2.4, 3.2, 3.4, 4.2, 4.4, 4.5 và 4.7. Tiếp theo là Mục 5.2, 5.5, 5.6, 6.2, 6.5, 6.6, 7.2, 8.2 đến 8.4 và 8.7. Cuối cùng là Mục 9.2 đến 9.5, 12.2 đến 12.5, 13.2, 13.3, 13.5 và 13.6.
+- Một khóa học một học kỳ: Mục 1.2 đến 1.4, 1.7, 2.2 đến 2.5, 3.2, 3.4, 4.2, 4.4, 4.5 và 4.7. Tiếp theo là Mục 5.2, 5.3, 5.5, 5.6, 6.2, 6.5, 6.6, 7.2, 8.2 đến 8.4 và 8.7. Cuối cùng là Mục 9.2 đến 9.5, 12.2 đến 12.5, 13.2, 13.3, 13.5 và 13.6.

@@ -33,6 +33,9 @@ $$ \Big| \sum_{k \le n} w_k (u_{k-1} - u) \Big| \le \frac{b_K}{b_n} B + \varepsi
 and the right side is less than $2\varepsilon$ for large $n$, since $b_n \to \infty$.
 :::
 
+::: lean lem:slaw-kronecker
+:::
+
 The proof shows that a weighted average with weights $w_k$ keeps the limit, when the weight of each fixed term tends to $0$. This is **Kronecker's lemma**. The weights of @fig:slaw-kronecker are the case $b_k = k$, with $w_k = 1/n$.
 
 ## Kolmogorov's strong law
@@ -45,6 +48,9 @@ Then $\frac1n \sum_{k \le n} (X_k - \mathbb{E}[X_k]) \to 0$ almost surely.
 
 ::: proof
 The variables $(X_k - \mathbb{E}[X_k])/k$ are independent, with the mean $0$ and the variances $\operatorname{Var}(X_k)/k^2$. The sum of these variances is finite, so $\sum_k (X_k - \mathbb{E}[X_k])/k$ converges almost surely by @thm:slaw-variance-series. On this event, @lem:slaw-kronecker with $b_k = k$ and $x_k = X_k - \mathbb{E}[X_k]$ gives the claim.
+:::
+
+::: lean thm:slaw-kolmogorov
 :::
 
 This is **Kolmogorov's strong law**. It needs no common law, and the variances may grow.
@@ -79,6 +85,9 @@ $$ \sum_n \frac{\operatorname{Var}(Y_n)}{n^2} \le \sum_n \frac{\mathbb{E}[X_1^2 
 By @thm:slaw-kolmogorov, $\frac1n \sum_{k \le n} (Y_k - \mathbb{E}[Y_k]) \to 0$ almost surely.
 
 Step 3. $\mathbb{E}[Y_k] = \mathbb{E}[X_1 \mathbf{1}\{|X_1| \le k\}] \to \mu$ by dominated convergence (@thm:mct-dominated), with the bound $|X_1|$. So the averages $\frac1n \sum_{k \le n} \mathbb{E}[Y_k]$ also tend to $\mu$, by the same argument as the end of the proof of @lem:slaw-kronecker. The three steps give $S_n / n \to \mu$.
+:::
+
+::: lean prop:slaw-iid-truncation
 :::
 
 ::: example ex:slaw-pareto-means (A Pareto law with a finite mean)

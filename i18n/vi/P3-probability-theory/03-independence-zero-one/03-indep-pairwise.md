@@ -1,7 +1,7 @@
 ---
 title: Độc lập từng đôi không phải là độc lập toàn phần
 source: content/P3-probability-theory/03-independence-zero-one/03-indep-pairwise.md
-source_hash: "5345c536"
+source_hash: "2aadc89d"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ Y_S = \sum_{i \in S} B_i \bmod 2 . $$
 $2^k - 1$ bit $Y_S$ là họ độc lập từng đôi của $k$ bit. Với $k = 2$, đó là $B_1$, $B_2$ và $B_1 \oplus B_2$.
 :::
 
+::: lean def:indep-pairwise-family
+:::
+
 ::: proposition prop:indep-xor (Họ này độc lập từng đôi)
 1. Mỗi $Y_S$ là một bit cân đối.
 2. Với các tập khác rỗng phân biệt $S$ và $T$, các bit $Y_S$ và $Y_T$ độc lập.
@@ -44,9 +47,12 @@ Với phần 2, hai tập khác nhau, nên một trong hai tập có một phầ
 Với phần 3, mỗi $B_i$ với $i \in S \cap T$ xuất hiện hai lần trong $Y_S + Y_T$, nên $Y_S \oplus Y_T = Y_U$. Nếu $Y_S = Y_T = 1$ thì $Y_U = 0$. Tập $U$ khác rỗng, vì $S \ne T$.
 :::
 
+::: lean prop:indep-xor
+:::
+
 Chương trình kiểm tra phần 2, và do đó cả phần 1, bằng cách đếm các hạt giống, với $k = 2, \ldots, 6$. Nó kiểm tra phần 3 cho một bộ ba mặt nạ với $k = 3$. Với $k$ bit, nó dùng mặt nạ của $S$, một số từ $1$ đến $2^k - 1$, và tính chẵn lẻ của các bit của $x$ trong $S$.
 
-::: algorithm alg:indep-pairwise-bits (Các bit độc lập từng đôi)
+::: algorithm alg:indep-pairwise-bits (Các bit độc lập từng đôi) {lean="none: được các phép thử Go kiểm tra"}
 Đầu vào: một hạt giống $x \in \{0, 1\}^k$, được mã hóa thành một số từ $0$ đến $2^k - 1$, và một mặt nạ $s$ từ $1$ đến $2^k - 1$.
 
 1. Tính các bit của $x$ ở các vị trí của $s$: phép AND theo bit của $x$ và $s$.
@@ -71,6 +77,9 @@ $$ \operatorname{Var}(X_1 + \cdots + X_n) = \operatorname{Var}(X_1) + \cdots + \
 
 ::: proof
 Theo @thm:variance-of-sum, phương sai của tổng là $\sum_i \operatorname{Var}(X_i) + 2 \sum_{i < j} \operatorname{Cov}(X_i, X_j)$. Với $i \ne j$, các biến $X_i$ và $X_j$ độc lập, nên $\mathbb{E}[X_i X_j] = \mathbb{E}[X_i] \, \mathbb{E}[X_j]$ theo @prop:indep-mean-product, và mỗi hiệp phương sai bằng $0$.
+:::
+
+::: lean prop:indep-variance-pairwise
 :::
 
 Vậy bất đẳng thức Chebyshev, và cùng với nó luật yếu của P1 (@thm:weak-law), đúng cho các biến độc lập từng đôi. Năm 1981, Etemadi chứng minh rằng ngay cả luật mạnh cũng đúng cho các biến độc lập từng đôi có cùng một phân phối và kỳ vọng hữu hạn, và N6 trình bày chứng minh của ông (@thm:fub-strong-law).

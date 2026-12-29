@@ -12,7 +12,7 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 | C5 | Data Analysis | undergraduate | 3 | P2, C3, C4, D3 | 400 |
 | C6 | Signal Processing | undergraduate | 4 | N8, C3, P1, C4 | 350 |
 | C8 | Classical Mechanics | undergraduate | 4 | N4, G4 | 400 |
-| C9 | Cryptography | undergraduate | 4 | T4, P1 | 529 |
+| C9 | Cryptography | undergraduate | 4 | T4, P1 | 518 |
 | C7 | Combinatorial Optimization | graduate | | C4, D3, D12 | 450 |
 | C10 | Numerical PDE | graduate | | N11, C3 | 450 |
 | C12 | Mathematics of Machine Learning | graduate | | P8, C5 | 450 |
@@ -49,7 +49,7 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 | C43 | Celestial Mechanics | research | | C20, G16 | 400 |
 | C44 | Geophysical Fluid Dynamics | research | | C20, N22 | 400 |
 
-Totals: 42 volumes, 17,729 pages; by level: undergraduate 7 volumes, 2,929 pages (year 2: 1 volume, 400 pages; year 3: 3 volumes, 1,250 pages; year 4: 3 volumes, 1,279 pages); graduate 14 volumes, 6,200 pages; research 21 volumes, 8,600 pages.
+Totals: 42 volumes, 17,718 pages; by level: undergraduate 7 volumes, 2,918 pages (year 2: 1 volume, 400 pages; year 3: 3 volumes, 1,250 pages; year 4: 3 volumes, 1,268 pages); graduate 14 volumes, 6,200 pages; research 21 volumes, 8,600 pages.
 
 ## Undergraduate
 
@@ -206,9 +206,9 @@ slug: cryptography
 level: undergraduate
 year: 4
 prereqs: [T4, P1]
-pages: 529
+pages: 518
 msc: [94A, 11T, 68P]
-status: writing
+status: released
 ```
 
 **Why read it.** Cryptography turns hard problems of number theory and lattices into secure communication, and it states security as a theorem: breaking the scheme is as hard as solving a known hard problem. This volume teaches the definitions, the reductions and the standard schemes, up to the post-quantum standards of 2024.
@@ -233,7 +233,7 @@ level: graduate
 prereqs: [C4, D3, D12]
 pages: 450
 msc: [90C, 05C, 52B]
-status: writing
+status: released
 ```
 
 **Why read it.** Paths, flows, matchings, tours and schedules are discrete problems, but the best methods for them come from polyhedra and linear programming. This volume teaches the polyhedral method, the exact algorithms it gives, and the approximation algorithms for the problems that are NP-hard.
@@ -383,7 +383,7 @@ level: graduate
 prereqs: [C4, N7]
 pages: 450
 msc: [90C, 49J, 52A, 65K]
-status: planned
+status: writing
 ```
 
 **Why read it.** Convex analysis is the theory behind duality, nonsmooth optimization and interior point methods. This volume develops conjugate functions, subdifferentials and monotone operators, then conic programming and the theory of self-concordant barriers that gives polynomial-time algorithms.

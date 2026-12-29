@@ -6996,7 +6996,7 @@
     vi: tìm kiếm A*
   forms:
     en: [A* algorithm]
-    vi: [thuật toán A*]
+    vi: [thuật toán A*, tìm kiếm A sao]
   home: C7/03-paths-trees/02-spst-potentials
   prerequisites: [feasible-potential, shortest-path-weight]
   mathlib: none
@@ -7218,4 +7218,1074 @@
     vi: bài toán người đưa thư Trung Hoa
   home: C7/05-weighted-matchings/08-wmat-t-join
   prerequisites: [t-join, eulerian-trail]
+  mathlib: none
+# C7 Chapter 6 The matching polytope
+- id: perfect-matching-polytope
+  term:
+    en: perfect matching polytope
+    vi: đa diện cặp ghép hoàn hảo
+  forms:
+    en: [perfect matching polytopes]
+    vi: [các đa diện cặp ghép hoàn hảo]
+  home: C7/06-matching-polytope/01-mpol-opening
+  prerequisites: [polytope, incidence-vector, perfect-matching]
+  mathlib: none
+- id: doubly-stochastic-matrix
+  term:
+    en: doubly stochastic matrix
+    vi: ma trận ngẫu nhiên kép
+  forms:
+    en: [doubly stochastic matrices]
+    vi: [các ma trận ngẫu nhiên kép]
+  home: C7/06-matching-polytope/02-mpol-bipartite
+  prerequisites: []
+  mathlib: doublyStochastic
+- id: birkhoff-von-neumann-theorem
+  term:
+    en: Birkhoff-von Neumann theorem
+    vi: định lý Birkhoff-von Neumann
+  home: C7/06-matching-polytope/02-mpol-bipartite
+  prerequisites: [doubly-stochastic-matrix, extreme-point]
+  mathlib: doublyStochastic_eq_convexHull_permMatrix
+- id: matching-polytope
+  term:
+    en: matching polytope
+    vi: đa diện cặp ghép
+  forms:
+    en: [matching polytopes]
+    vi: [các đa diện cặp ghép]
+  home: C7/06-matching-polytope/02-mpol-bipartite
+  prerequisites: [polytope, incidence-vector, matching]
+  mathlib: none
+- id: blossom-inequality
+  term:
+    en: blossom inequality
+    vi: bất đẳng thức bông hoa
+  forms:
+    en: [blossom inequalities]
+    vi: [các bất đẳng thức bông hoa]
+  home: C7/06-matching-polytope/04-mpol-matching
+  prerequisites: [matching-polytope]
+  mathlib: none
+- id: t-join-polyhedron
+  term:
+    en: T-join polyhedron
+    vi: tập đa diện T-nối
+  forms:
+    en: [T-join polyhedra]
+    vi: [các tập đa diện T-nối]
+  home: C7/06-matching-polytope/06-mpol-t-join
+  prerequisites: [t-join, incidence-vector]
+  mathlib: none
+- id: extended-formulation
+  term:
+    en: extended formulation
+    vi: mô tả mở rộng
+  forms:
+    en: [extended formulations]
+    vi: [các mô tả mở rộng]
+  home: C7/06-matching-polytope/08-mpol-extension
+  prerequisites: [polytope]
+  mathlib: none
+- id: extension-complexity
+  term:
+    en: extension complexity
+    vi: độ phức tạp mở rộng
+  home: C7/06-matching-polytope/08-mpol-extension
+  prerequisites: [extended-formulation]
+  mathlib: none
+# C7 Chapter 7 Total unimodularity and integer programs
+- id: integer-linear-program
+  term:
+    en: integer linear program
+    vi: bài toán quy hoạch nguyên
+  forms:
+    en: [integer linear programs, integer program, integer programs]
+    vi: [các bài toán quy hoạch nguyên]
+  home: C7/07-total-unimodularity/02-tuni-integer-program
+  prerequisites: [linear-program, relaxation-of-a-problem]
+  mathlib: none
+- id: integer-hull
+  term:
+    en: integer hull
+    vi: bao nguyên
+  forms:
+    en: [integer hulls]
+    vi: [các bao nguyên]
+  home: C7/07-total-unimodularity/02-tuni-integer-program
+  prerequisites: [polyhedron-convex, convex-hull]
+  mathlib: none
+- id: totally-unimodular-matrix
+  term:
+    en: totally unimodular matrix
+    vi: ma trận unimodular hoàn toàn
+  forms:
+    en: [totally unimodular matrices, totally unimodular]
+    vi: [các ma trận unimodular hoàn toàn, unimodular hoàn toàn]
+  home: C7/07-total-unimodularity/03-tuni-unimodular
+  prerequisites: [determinant]
+  mathlib: Matrix.IsTotallyUnimodular
+- id: network-matrix
+  term:
+    en: network matrix
+    vi: ma trận mạng
+  forms:
+    en: [network matrices]
+    vi: [các ma trận mạng]
+  home: C7/07-total-unimodularity/05-tuni-network
+  prerequisites: [tree, totally-unimodular-matrix]
+  mathlib: none
+- id: chvatal-gomory-cut
+  term:
+    en: Chvátal-Gomory cut
+    vi: nhát cắt Chvátal-Gomory
+  forms:
+    en: [Chvátal-Gomory cuts]
+    vi: [các nhát cắt Chvátal-Gomory]
+  home: C7/07-total-unimodularity/06-tuni-chvatal-gomory
+  prerequisites: [integer-hull]
+  mathlib: none
+- id: cutting-plane-method
+  term:
+    en: cutting-plane method
+    vi: phương pháp mặt phẳng cắt
+  forms:
+    en: [cutting-plane methods]
+    vi: [các phương pháp mặt phẳng cắt]
+  home: C7/07-total-unimodularity/06-tuni-chvatal-gomory
+  prerequisites: [chvatal-gomory-cut]
+  mathlib: none
+- id: cover-inequality
+  term:
+    en: cover inequality
+    vi: bất đẳng thức phủ
+  forms:
+    en: [cover inequalities]
+    vi: [các bất đẳng thức phủ]
+  home: C7/07-total-unimodularity/07-tuni-valid
+  prerequisites: [knapsack-problem, facet]
+  mathlib: none
+- id: lagrangian-relaxation
+  term:
+    en: Lagrangian relaxation
+    vi: nới lỏng Lagrange
+  forms:
+    en: [Lagrangian relaxations]
+    vi: [các nới lỏng Lagrange]
+  home: C7/07-total-unimodularity/08-tuni-lagrangian
+  prerequisites: [relaxation-of-a-problem, integer-linear-program]
+  mathlib: none
+- id: branch-and-cut
+  term:
+    en: branch and cut
+    vi: nhánh và cắt
+  forms:
+    en: []
+    vi: []
+  home: C7/07-total-unimodularity/09-tuni-computing
+  prerequisites: [branch-and-bound, cutting-plane-method]
+  mathlib: none
+# C7 Chapter 8 Matroid optimization and matroid intersection
+- id: matroid-rank-function
+  term:
+    en: rank function of a matroid
+    vi: hàm hạng của matroid
+  forms:
+    en: [rank functions of matroids]
+    vi: [các hàm hạng của matroid]
+  home: C7/08-matroids/02-mati-rank
+  prerequisites: [matroid]
+  mathlib: Matroid.eRk
+- id: matroid-circuit
+  term:
+    en: circuit of a matroid
+    vi: mạch của matroid
+  forms:
+    en: [circuits of a matroid]
+    vi: [các mạch của matroid]
+  home: C7/08-matroids/02-mati-rank
+  prerequisites: [matroid]
+  mathlib: Matroid.IsCircuit
+- id: partition-matroid
+  term:
+    en: partition matroid
+    vi: matroid phân hoạch
+  forms:
+    en: [partition matroids]
+    vi: [các matroid phân hoạch]
+  home: C7/08-matroids/02-mati-rank
+  prerequisites: [matroid]
+  mathlib: none
+- id: dual-matroid
+  term:
+    en: dual matroid
+    vi: matroid đối ngẫu
+  forms:
+    en: [dual matroids]
+    vi: [các matroid đối ngẫu]
+  home: C7/08-matroids/03-mati-dual
+  prerequisites: [matroid-base, matroid-rank-function]
+  mathlib: Matroid.dual
+- id: matroid-minor
+  term:
+    en: minor of a matroid
+    vi: minor của matroid
+  forms:
+    en: [minors of a matroid]
+    vi: [các minor của matroid]
+  home: C7/08-matroids/03-mati-dual
+  prerequisites: [matroid-rank-function]
+  mathlib: Matroid.IsMinor
+- id: matroid-polytope
+  term:
+    en: matroid polytope
+    vi: đa diện matroid
+  forms:
+    en: [matroid polytopes]
+    vi: [các đa diện matroid]
+  home: C7/08-matroids/04-mati-polytope
+  prerequisites: [matroid-rank-function, total-dual-integrality]
+  mathlib: none
+- id: matroid-intersection
+  term:
+    en: matroid intersection
+    vi: giao của hai matroid
+  forms:
+    en: []
+    vi: []
+  home: C7/08-matroids/05-mati-intersection
+  prerequisites: [matroid-rank-function, matroid-minor]
+  mathlib: none
+- id: matroid-union
+  term:
+    en: matroid union
+    vi: hợp của các matroid
+  forms:
+    en: [matroid unions]
+    vi: []
+  home: C7/08-matroids/07-mati-union
+  prerequisites: [matroid-intersection, partition-matroid]
+  mathlib: none
+- id: arboricity
+  term:
+    en: arboricity
+    vi: số rừng phủ
+  forms:
+    en: [arboricities]
+    vi: []
+  home: C7/08-matroids/07-mati-union
+  prerequisites: [forest, matroid-union]
+  mathlib: none
+- id: weight-splitting
+  term:
+    en: weight splitting
+    vi: phép tách trọng số
+  forms:
+    en: [weight splittings]
+    vi: [các phép tách trọng số]
+  home: C7/08-matroids/08-mati-weighted
+  prerequisites: [matroid-intersection, matroid-base]
+  mathlib: none
+
+# C7 Chapter 9 Submodular functions
+- id: submodular-function
+  term:
+    en: submodular function
+    vi: hàm dưới môđun
+  forms:
+    en: [submodular functions]
+    vi: [các hàm dưới môđun]
+  home: C7/09-submodular-functions/02-subm-submodular
+  prerequisites: []
+  mathlib: none
+- id: base-polytope
+  term:
+    en: base polytope
+    vi: đa diện cơ sở
+  forms:
+    en: [base polytopes]
+    vi: [các đa diện cơ sở]
+  home: C7/09-submodular-functions/03-subm-base
+  prerequisites: [submodular-function, polytope]
+  mathlib: none
+- id: polymatroid
+  term:
+    en: polymatroid
+    vi: polymatroid
+  forms:
+    en: [polymatroids]
+    vi: [các polymatroid]
+  home: C7/09-submodular-functions/03-subm-base
+  prerequisites: [submodular-function]
+  mathlib: none
+- id: lovasz-extension
+  term:
+    en: Lovász extension
+    vi: mở rộng Lovász
+  forms:
+    en: [Lovász extensions]
+    vi: [các mở rộng Lovász]
+  home: C7/09-submodular-functions/04-subm-lovasz-extension
+  prerequisites: [submodular-function, convex-function-rn]
+  mathlib: none
+- id: submodular-function-minimization
+  term:
+    en: submodular function minimization
+    vi: cực tiểu hóa hàm dưới môđun
+  home: C7/09-submodular-functions/05-subm-minimization
+  prerequisites: [submodular-function, base-polytope]
+  mathlib: none
+- id: minimum-norm-point
+  term:
+    en: minimum norm point
+    vi: điểm có chuẩn nhỏ nhất
+  forms:
+    en: [minimum norm points]
+    vi: [các điểm có chuẩn nhỏ nhất]
+  home: C7/09-submodular-functions/06-subm-minimum-norm
+  prerequisites: [base-polytope]
+  mathlib: none
+- id: discrete-separation-theorem
+  term:
+    en: discrete separation theorem
+    vi: định lý tách rời rạc
+  home: C7/09-submodular-functions/07-subm-two
+  prerequisites: [submodular-function]
+# C7 Chapter 10 LP rounding and the primal-dual method
+- id: set-cover-problem
+  term:
+    en: set cover problem
+    vi: bài toán phủ tập hợp
+  forms:
+    en: [set cover problems]
+    vi: [các bài toán phủ tập hợp]
+  home: C7/10-lp-rounding/03-lpro-set-cover
+  prerequisites: [linear-program, np-hard]
+  mathlib: none
+- id: half-integrality
+  term:
+    en: half-integrality
+    vi: tính nửa nguyên
+  forms:
+    en: []
+    vi: []
+  home: C7/10-lp-rounding/02-lpro-half-integral
+  prerequisites: [vertex-cover, extreme-point]
+  mathlib: none
+- id: dual-fitting
+  term:
+    en: dual fitting
+    vi: phép khớp đối ngẫu
+  forms:
+    en: []
+    vi: []
+  home: C7/10-lp-rounding/03-lpro-set-cover
+  prerequisites: [set-cover-problem, weak-duality]
+  mathlib: none
+- id: randomized-rounding
+  term:
+    en: randomized rounding
+    vi: phép làm tròn ngẫu nhiên hóa
+  forms:
+    en: []
+    vi: []
+  home: C7/10-lp-rounding/04-lpro-random
+  prerequisites: [linear-program, expected-value]
+  mathlib: none
+- id: maximum-satisfiability
+  term:
+    en: maximum satisfiability problem
+    vi: bài toán thỏa được cực đại
+  forms:
+    en: [maximum satisfiability]
+    vi: []
+  home: C7/10-lp-rounding/04-lpro-random
+  prerequisites: [satisfiable-formula]
+  mathlib: none
+- id: primal-dual-method
+  term:
+    en: primal-dual method
+    vi: phương pháp gốc-đối ngẫu
+  forms:
+    en: [primal-dual methods]
+    vi: [các phương pháp gốc-đối ngẫu]
+  home: C7/10-lp-rounding/05-lpro-primal-dual
+  prerequisites: [complementary-slackness, weak-duality, vertex-cover]
+  mathlib: none
+- id: steiner-tree
+  term:
+    en: Steiner tree
+    vi: cây Steiner
+  forms:
+    en: [Steiner trees]
+    vi: [các cây Steiner]
+  home: C7/10-lp-rounding/06-lpro-steiner
+  prerequisites: [spanning-tree]
+  mathlib: none
+- id: steiner-forest
+  term:
+    en: Steiner forest
+    vi: rừng Steiner
+  forms:
+    en: [Steiner forests]
+    vi: [các rừng Steiner]
+  home: C7/10-lp-rounding/06-lpro-steiner
+  prerequisites: [steiner-tree, primal-dual-method]
+  mathlib: none
+- id: facility-location-problem
+  term:
+    en: facility location problem
+    vi: bài toán đặt cơ sở phục vụ
+  forms:
+    en: [facility location problems, facility location]
+    vi: [các bài toán đặt cơ sở phục vụ]
+  home: C7/10-lp-rounding/07-lpro-facility
+  prerequisites: [metric-space, primal-dual-method]
+  mathlib: none
+# C7 Chapter 11 Cuts and semidefinite programs
+- id: vector-program
+  term:
+    en: vector program
+    vi: bài toán quy hoạch vectơ
+  forms:
+    en: [vector programs]
+    vi: [các bài toán quy hoạch vectơ]
+  home: C7/11-semidefinite/02-sdpr-vectors
+  prerequisites: [semidefinite-program, positive-semidefinite]
+  mathlib: none
+- id: random-hyperplane-rounding
+  term:
+    en: random hyperplane rounding
+    vi: phép làm tròn bằng siêu phẳng ngẫu nhiên
+  forms:
+    en: [random hyperplane rounding]
+    vi: [phép làm tròn bằng siêu phẳng ngẫu nhiên]
+  home: C7/11-semidefinite/03-sdpr-rounding
+  prerequisites: [vector-program, standard-normal-distribution, expected-value]
+  mathlib: none
+- id: low-rank-solution
+  term:
+    en: low-rank solution
+    vi: nghiệm hạng thấp
+  forms:
+    en: [low-rank solutions]
+    vi: [các nghiệm hạng thấp]
+  home: C7/11-semidefinite/05-sdpr-solve
+  prerequisites: [semidefinite-program]
+  mathlib: none
+- id: vector-coloring
+  term:
+    en: vector coloring
+    vi: phép tô màu vectơ
+  forms:
+    en: [vector colorings]
+    vi: [các phép tô màu vectơ]
+  home: C7/11-semidefinite/08-sdpr-coloring
+  prerequisites: [vector-program, coloring]
+# C7 Chapter 12 The travelling salesman problem
+- id: metric-travelling-salesman-problem
+  term:
+    en: metric travelling salesman problem
+    vi: bài toán người du lịch mêtric
+  forms:
+    en: [metric traveling salesman problem, metric TSP]
+    vi: []
+  home: C7/12-travelling-salesman/02-trsp-first
+  prerequisites: [travelling-salesman-problem, triangle-inequality]
+  mathlib: none
+- id: christofides-serdyukov-algorithm
+  term:
+    en: Christofides-Serdyukov algorithm
+    vi: thuật toán Christofides-Serdyukov
+  forms:
+    en: [algorithm of Christofides and Serdyukov]
+    vi: [thuật toán của Christofides và Serdyukov]
+  home: C7/12-travelling-salesman/03-trsp-christofides
+  prerequisites: [metric-travelling-salesman-problem, minimum-spanning-tree, minimum-cost-perfect-matching, eulerian-circuit]
+  mathlib: none
+- id: subtour-relaxation
+  term:
+    en: subtour relaxation
+    vi: bài toán nới lỏng theo lộ trình con
+  forms:
+    en: [subtour relaxations]
+    vi: []
+  home: C7/12-travelling-salesman/04-trsp-subtour
+  prerequisites: [travelling-salesman-problem, relaxation-of-a-problem, linear-program]
+  mathlib: none
+- id: one-tree
+  term:
+    en: one-tree
+    vi: 1-cây
+  forms:
+    en: [one-trees]
+    vi: [các 1-cây]
+  home: C7/12-travelling-salesman/06-trsp-held-karp
+  prerequisites: [minimum-spanning-tree]
+  mathlib: none
+- id: held-karp-bound
+  term:
+    en: Held-Karp bound
+    vi: cận Held-Karp
+  forms:
+    en: [bound of Held and Karp]
+    vi: [cận của Held và Karp]
+  home: C7/12-travelling-salesman/06-trsp-held-karp
+  prerequisites: [one-tree, lagrangian-relaxation, travelling-salesman-problem]
+  mathlib: none
+- id: asymmetric-travelling-salesman-problem
+  term:
+    en: asymmetric travelling salesman problem
+    vi: bài toán người du lịch không đối xứng
+  forms:
+    en: [asymmetric traveling salesman problem, asymmetric TSP]
+    vi: []
+  home: C7/12-travelling-salesman/08-trsp-variants
+  prerequisites: [travelling-salesman-problem, triangle-inequality]
+  mathlib: none
+# C17 Convex Analysis, Chapter 1 Convex sets and separation in infinite dimension
+- id: dual-pair
+  term:
+    en: dual pair
+    vi: cặp đối ngẫu
+  forms:
+    en: [dual pairs]
+    vi: [các cặp đối ngẫu]
+  home: C17/01-separation/02-csep-dual-pairs
+  prerequisites: [locally-convex-space, weak-topology-normed]
+  mathlib: none
+- id: algebraic-interior
+  term:
+    en: algebraic interior
+    vi: phần trong đại số
+  forms:
+    en: [core of a set]
+    vi: [lõi của một tập]
+  home: C17/01-separation/03-csep-core
+  prerequisites: [convex-set]
+  mathlib: none
+- id: quasi-relative-interior
+  term:
+    en: quasi-relative interior
+    vi: phần trong tựa tương đối
+  forms:
+    en: [quasi-relative interiors]
+    vi: []
+  home: C17/01-separation/03-csep-core
+  prerequisites: [convex-set, convex-cone, locally-convex-space]
+  mathlib: none
+- id: bipolar-theorem
+  term:
+    en: bipolar theorem
+    vi: định lý song cực
+  forms:
+    en: []
+    vi: []
+  home: C17/01-separation/04-csep-polars
+  prerequisites: [dual-pair, polar-set, hahn-banach-separation]
+  mathlib: none
+- id: polar-cone
+  term:
+    en: polar cone
+    vi: nón cực
+  forms:
+    en: [polar cones]
+    vi: [các nón cực]
+  home: C17/01-separation/04-csep-polars
+  prerequisites: [dual-pair, dual-cone]
+  mathlib: none
+- id: recession-cone
+  term:
+    en: recession cone
+    vi: nón lùi xa
+  forms:
+    en: [recession cones, asymptotic cone]
+    vi: [các nón lùi xa]
+  home: C17/01-separation/05-csep-recession
+  prerequisites: [convex-set, convex-cone]
+  mathlib: none
+- id: support-point
+  term:
+    en: support point of a convex set
+    vi: điểm tựa của một tập lồi
+  forms:
+    en: [support point, support points]
+    vi: [điểm tựa]
+  home: C17/01-separation/06-csep-bishop-phelps
+  prerequisites: [supporting-hyperplane, normed-dual-space]
+  mathlib: none
+- id: bishop-phelps-theorem
+  term:
+    en: Bishop-Phelps theorem
+    vi: định lý Bishop-Phelps
+  forms:
+    en: [theorem of Bishop and Phelps]
+    vi: [định lý của Bishop và Phelps]
+  home: C17/01-separation/06-csep-bishop-phelps
+  prerequisites: [support-point, banach-space]
+  mathlib: none
+- id: krein-smulian-theorem
+  term:
+    en: Krein-Šmulian theorem
+    vi: định lý Krein-Šmulian
+  forms:
+    en: [theorem of Krein and Šmulian]
+    vi: [định lý của Krein và Šmulian]
+  home: C17/01-separation/07-csep-krein-smulian
+  prerequisites: [weak-star-topology, banach-alaoglu-theorem]
+  mathlib: none
+# C17 Convex Analysis, Chapter 2 Convex functions and conjugates
+- id: lower-semicontinuous-function
+  term:
+    en: lower semicontinuous function
+    vi: hàm nửa liên tục dưới
+  forms:
+    en: [lower semicontinuous, lower semicontinuous functions, lower semicontinuity]
+    vi: [nửa liên tục dưới, các hàm nửa liên tục dưới, tính nửa liên tục dưới]
+  home: C17/02-convex-functions-conjugates/02-lcvf-lsc
+  prerequisites: [topological-space, extended-real-line]
+  mathlib: LowerSemicontinuous
+- id: proper-convex-function
+  term:
+    en: proper convex function
+    vi: hàm lồi chính thường
+  forms:
+    en: [proper convex functions]
+    vi: [các hàm lồi chính thường]
+  home: C17/02-convex-functions-conjugates/02-lcvf-lsc
+  prerequisites: [convex-function, extended-real-line]
+  mathlib: none
+- id: fenchel-moreau-theorem
+  term:
+    en: Fenchel-Moreau theorem
+    vi: định lý Fenchel-Moreau
+  forms:
+    en: [theorem of Fenchel and Moreau]
+    vi: [định lý của Fenchel và Moreau]
+  home: C17/02-convex-functions-conjugates/04-lcvf-conjugate
+  prerequisites: [convex-conjugate, lower-semicontinuous-function, proper-convex-function, locally-convex-space]
+  mathlib: none
+- id: infimal-convolution
+  term:
+    en: infimal convolution
+    vi: tích chập infimum
+  forms:
+    en: [infimal convolutions, inf-convolution, epi-addition]
+    vi: [các tích chập infimum]
+  home: C17/02-convex-functions-conjugates/05-lcvf-infimal-convolution
+  prerequisites: [infimum, epigraph]
+  mathlib: none
+- id: recession-function
+  term:
+    en: recession function
+    vi: hàm lùi xa
+  forms:
+    en: [recession functions, horizon function]
+    vi: [các hàm lùi xa]
+  home: C17/02-convex-functions-conjugates/06-lcvf-recession
+  prerequisites: [proper-convex-function, epigraph]
+  mathlib: none
+- id: convex-integral-functional
+  term:
+    en: convex integral functional
+    vi: phiếm hàm tích phân lồi
+  forms:
+    en: [convex integral functionals, integral functional, integral functionals]
+    vi: [các phiếm hàm tích phân lồi, phiếm hàm tích phân]
+  home: C17/02-convex-functions-conjugates/08-lcvf-integral
+  prerequisites: [lebesgue-integral, lp-space, convex-conjugate]
+# C17 Convex Analysis, Chapter 3 Subdifferentials
+- id: epsilon-subdifferential
+  term:
+    en: '$\varepsilon$-subdifferential'
+    vi: '$\varepsilon$-dưới vi phân'
+  forms:
+    en: ['$\varepsilon$-subdifferentials', '$\varepsilon$-subgradient', '$\varepsilon$-subgradients', approximate subgradient, approximate subgradients]
+    vi: ['$\varepsilon$-dưới gradient', dưới gradient xấp xỉ]
+  home: C17/03-subdifferentials/04-cvsd-epsilon
+  prerequisites: [subdifferential, convex-conjugate]
+  mathlib: none
+- id: ekeland-variational-principle
+  term:
+    en: Ekeland's variational principle
+    vi: nguyên lý biến phân Ekeland
+  forms:
+    en: [Ekeland's principle, variational principle of Ekeland]
+    vi: [nguyên lý Ekeland]
+  home: C17/03-subdifferentials/05-cvsd-ekeland
+  prerequisites: [complete-metric-space]
+  mathlib: none
+- id: cyclically-monotone-set
+  term:
+    en: cyclically monotone set
+    vi: tập đơn điệu tuần hoàn
+  forms:
+    en: [cyclically monotone, cyclically monotone sets]
+    vi: [đơn điệu tuần hoàn, các tập đơn điệu tuần hoàn]
+  home: C17/03-subdifferentials/06-cvsd-cyclic
+  prerequisites: [subdifferential]
+  mathlib: none
+- id: asplund-space
+  term:
+    en: Asplund space
+    vi: không gian Asplund
+  forms:
+    en: [Asplund spaces]
+    vi: [các không gian Asplund]
+  home: C17/03-subdifferentials/07-cvsd-differentiability
+  prerequisites: [banach-space, frechet-derivative, g-delta-set]
+  mathlib: none
+- id: duality-mapping
+  term:
+    en: duality mapping
+    vi: ánh xạ đối ngẫu chuẩn tắc
+  forms:
+    en: [duality map, duality mappings]
+    vi: [các ánh xạ đối ngẫu chuẩn tắc]
+  home: C17/03-subdifferentials/08-cvsd-duality-mapping
+  prerequisites: [normed-dual-space, subdifferential]
+  mathlib: none
+# C17 Convex Analysis, Chapter 4 Fenchel-Rockafellar duality
+- id: perturbation-function
+  term:
+    en: perturbation function
+    vi: hàm nhiễu
+  forms:
+    en: [perturbation functions]
+    vi: [các hàm nhiễu]
+  home: C17/04-fenchel-rockafellar/02-frdl-perturbation
+  prerequisites: [convex-function, convex-conjugate, duality-gap]
+  mathlib: none
+- id: fenchel-rockafellar-duality
+  term:
+    en: Fenchel-Rockafellar duality
+    vi: đối ngẫu Fenchel-Rockafellar
+  forms:
+    en: [Fenchel-Rockafellar theorem, Fenchel-Rockafellar duality theorem]
+    vi: [định lý Fenchel-Rockafellar]
+  home: C17/04-fenchel-rockafellar/03-frdl-theorem
+  prerequisites: [fenchel-duality, perturbation-function, strong-duality]
+  mathlib: none
+- id: robinson-ursescu-theorem
+  term:
+    en: Robinson-Ursescu theorem
+    vi: định lý Robinson-Ursescu
+  forms:
+    en: [theorem of Robinson and Ursescu]
+    vi: [định lý của Robinson và Ursescu]
+  home: C17/04-fenchel-rockafellar/04-frdl-qualification
+  prerequisites: [banach-space, open-mapping-theorem, algebraic-interior]
+  mathlib: none
+- id: attouch-brezis-condition
+  term:
+    en: Attouch-Brezis condition
+    vi: điều kiện Attouch-Brezis
+  forms:
+    en: [Attouch-Brezis theorem]
+    vi: [định lý Attouch-Brezis]
+  home: C17/04-fenchel-rockafellar/04-frdl-qualification
+  prerequisites: [robinson-ursescu-theorem, fenchel-rockafellar-duality, infimal-convolution]
+  mathlib: none
+- id: sion-minimax-theorem
+  term:
+    en: Sion's minimax theorem
+    vi: định lý minimax Sion
+  forms:
+    en: [minimax theorem of Sion, Sion minimax theorem]
+    vi: [định lý minimax của Sion]
+  home: C17/04-fenchel-rockafellar/06-frdl-minimax
+  prerequisites: [minimax-theorem, quasiconvex-function, compact-set, topological-vector-space]
+  mathlib: Sion.exists_isSaddlePointOn
+- id: toland-duality
+  term:
+    en: Toland duality
+    vi: đối ngẫu Toland
+  forms:
+    en: [Toland's duality, duality of Toland]
+    vi: [đối ngẫu của Toland]
+  home: C17/04-fenchel-rockafellar/08-frdl-toland
+  prerequisites: [convex-conjugate, fenchel-moreau-theorem]
+  mathlib: none
+# C17 Convex Analysis, Chapter 5 Monotone operators and proximal maps
+- id: monotone-operator
+  term:
+    en: monotone operator
+    vi: toán tử đơn điệu
+  forms:
+    en: [monotone operators]
+    vi: [các toán tử đơn điệu]
+  home: C17/05-monotone-operators/02-mxmn-monotone
+  prerequisites: [hilbert-space]
+  mathlib: none
+- id: maximally-monotone-operator
+  term:
+    en: maximally monotone operator
+    vi: toán tử đơn điệu cực đại
+  forms:
+    en: [maximally monotone operators, maximally monotone, maximal monotone operator]
+    vi: [các toán tử đơn điệu cực đại, đơn điệu cực đại]
+  home: C17/05-monotone-operators/02-mxmn-monotone
+  prerequisites: [monotone-operator]
+  mathlib: none
+- id: fitzpatrick-function
+  term:
+    en: Fitzpatrick function
+    vi: hàm Fitzpatrick
+  forms:
+    en: [Fitzpatrick functions]
+    vi: [các hàm Fitzpatrick]
+  home: C17/05-monotone-operators/02-mxmn-monotone
+  prerequisites: [monotone-operator, lower-semicontinuous-function, convex-conjugate, fenchel-young-inequality]
+  mathlib: none
+- id: resolvent-monotone-operator
+  term:
+    en: resolvent of a monotone operator
+    vi: giải thức của toán tử đơn điệu
+  forms:
+    en: [resolvent, resolvents]
+    vi: [giải thức, các giải thức]
+  home: C17/05-monotone-operators/03-mxmn-resolvents
+  prerequisites: [maximally-monotone-operator, firmly-nonexpansive-map, proximal-operator]
+  mathlib: none
+- id: yosida-approximation
+  term:
+    en: Yosida approximation
+    vi: xấp xỉ Yosida
+  forms:
+    en: [Yosida approximations]
+    vi: [các xấp xỉ Yosida]
+  home: C17/05-monotone-operators/03-mxmn-resolvents
+  prerequisites: [resolvent-monotone-operator, lipschitz-map, moreau-envelope]
+  mathlib: none
+- id: fejer-monotone-sequence
+  term:
+    en: Fejér monotone sequence
+    vi: dãy đơn điệu Fejér
+  forms:
+    en: [Fejér monotone sequences, Fejér monotone]
+    vi: [các dãy đơn điệu Fejér, đơn điệu Fejér]
+  home: C17/05-monotone-operators/07-mxmn-fejer
+  prerequisites: [hilbert-space, weak-convergence-normed]
+  mathlib: none
+- id: averaged-operator
+  term:
+    en: averaged operator
+    vi: toán tử trung bình hóa
+  forms:
+    en: [averaged operators, averaged]
+    vi: [các toán tử trung bình hóa, trung bình hóa]
+  home: C17/05-monotone-operators/07-mxmn-fejer
+  prerequisites: [nonexpansive-map, firmly-nonexpansive-map]
+  mathlib: none
+- id: krasnoselskii-mann-iteration
+  term:
+    en: Krasnosel'skiĭ-Mann iteration
+    vi: phép lặp Krasnosel'skiĭ-Mann
+  forms:
+    en: [Krasnosel'skiĭ-Mann iterations]
+    vi: [các phép lặp Krasnosel'skiĭ-Mann]
+  home: C17/05-monotone-operators/07-mxmn-fejer
+  prerequisites: [averaged-operator, fixed-point, fejer-monotone-sequence]
+  mathlib: none
+- id: proximal-point-algorithm
+  term:
+    en: proximal point algorithm
+    vi: thuật toán điểm gần kề
+  forms:
+    en: [proximal point method, proximal point algorithms]
+    vi: [phương pháp điểm gần kề]
+  home: C17/05-monotone-operators/08-mxmn-splitting
+  prerequisites: [resolvent-monotone-operator, proximal-operator, fejer-monotone-sequence]
+  mathlib: none
+- id: douglas-rachford-splitting
+  term:
+    en: Douglas-Rachford splitting
+    vi: phép tách Douglas-Rachford
+  forms:
+    en: [Douglas-Rachford method, Douglas-Rachford algorithm]
+    vi: [phương pháp Douglas-Rachford, thuật toán Douglas-Rachford]
+  home: C17/05-monotone-operators/08-mxmn-splitting
+  prerequisites: [resolvent-monotone-operator, krasnoselskii-mann-iteration, maximally-monotone-operator]
+  mathlib: none
+- id: convex-gradient-flow
+  term:
+    en: convex gradient flow
+    vi: dòng gradient của hàm lồi
+  forms:
+    en: [convex gradient flows, gradient flow of a convex function]
+    vi: [các dòng gradient của hàm lồi]
+  home: C17/05-monotone-operators/09-mxmn-flow
+  prerequisites: [subdifferential, proper-convex-function, absolutely-continuous-function, maximally-monotone-operator]
+  mathlib: none
+# C17 Convex Analysis, Chapter 6 Nonsmooth and variational analysis
+- id: clarke-directional-derivative
+  term:
+    en: generalized directional derivative
+    vi: đạo hàm theo hướng suy rộng
+  forms:
+    en: [Clarke directional derivative, Clarke generalized directional derivative]
+    vi: [đạo hàm theo hướng Clarke]
+  home: C17/06-variational-analysis/02-vrnl-clarke
+  prerequisites: [locally-lipschitz, directional-derivative]
+  mathlib: none
+- id: clarke-subdifferential
+  term:
+    en: Clarke subdifferential
+    vi: dưới vi phân Clarke
+  forms:
+    en: [generalized gradient, Clarke generalized gradient, Clarke subgradient]
+    vi: [gradient suy rộng, dưới gradient Clarke]
+  home: C17/06-variational-analysis/02-vrnl-clarke
+  prerequisites: [clarke-directional-derivative, hahn-banach-theorem, subdifferential]
+  mathlib: none
+- id: frechet-normal-cone
+  term:
+    en: Fréchet normal cone
+    vi: nón pháp tuyến Fréchet
+  forms:
+    en: [regular normal cone, Fréchet normal]
+    vi: [pháp tuyến Fréchet]
+  home: C17/06-variational-analysis/03-vrnl-normals
+  prerequisites: [normal-cone, closed-set]
+  mathlib: none
+- id: frechet-subdifferential
+  term:
+    en: Fréchet subdifferential
+    vi: dưới vi phân Fréchet
+  forms:
+    en: [Fréchet subgradient, regular subdifferential]
+    vi: [dưới gradient Fréchet]
+  home: C17/06-variational-analysis/03-vrnl-normals
+  prerequisites: [frechet-normal-cone, epigraph]
+  mathlib: none
+- id: limiting-normal-cone
+  term:
+    en: limiting normal cone
+    vi: nón pháp tuyến giới hạn
+  forms:
+    en: [Mordukhovich normal cone, limiting normal]
+    vi: [nón pháp tuyến Mordukhovich, pháp tuyến giới hạn]
+  home: C17/06-variational-analysis/03-vrnl-normals
+  prerequisites: [frechet-normal-cone]
+  mathlib: none
+- id: limiting-subdifferential
+  term:
+    en: limiting subdifferential
+    vi: dưới vi phân giới hạn
+  forms:
+    en: [Mordukhovich subdifferential, limiting subgradient]
+    vi: [dưới vi phân Mordukhovich, dưới gradient giới hạn]
+  home: C17/06-variational-analysis/03-vrnl-normals
+  prerequisites: [limiting-normal-cone, epigraph, lower-semicontinuous-function]
+  mathlib: none
+- id: extremal-principle-variational
+  term:
+    en: extremal principle for closed sets
+    vi: nguyên lý cực trị cho các tập đóng
+  forms:
+    en: [extremal principle of Mordukhovich, locally extremal point]
+    vi: [nguyên lý cực trị Mordukhovich, điểm cực trị địa phương]
+  home: C17/06-variational-analysis/04-vrnl-extremal
+  prerequisites: [limiting-normal-cone, separating-hyperplane]
+  mathlib: none
+- id: metric-regularity
+  term:
+    en: metric regularity
+    vi: tính chính quy mêtric
+  forms:
+    en: [metrically regular, modulus of metric regularity]
+    vi: [chính quy mêtric, môđun chính quy mêtric]
+  home: C17/06-variational-analysis/05-vrnl-regularity
+  prerequisites: [metric-space, banach-open-mapping-theorem]
+  mathlib: none
+- id: lyusternik-graves-theorem
+  term:
+    en: Lyusternik-Graves theorem
+    vi: định lý Lyusternik-Graves
+  forms:
+    en: [theorem of Lyusternik and Graves, Lyusternik's tangent space theorem]
+    vi: [định lý Lyusternik và Graves, định lý không gian tiếp xúc của Lyusternik]
+  home: C17/06-variational-analysis/05-vrnl-regularity
+  prerequisites: [metric-regularity, strict-derivative, banach-open-mapping-theorem]
+  mathlib: none
+- id: coderivative
+  term:
+    en: coderivative
+    vi: đối đạo hàm
+  forms:
+    en: [Mordukhovich coderivative, Mordukhovich criterion]
+    vi: [đối đạo hàm Mordukhovich, tiêu chuẩn Mordukhovich]
+  home: C17/06-variational-analysis/06-vrnl-coderivative
+  prerequisites: [limiting-normal-cone, metric-regularity]
+  mathlib: none
+- id: epi-convergence
+  term:
+    en: epi-convergence
+    vi: hội tụ epi
+  forms:
+    en: [epi-limit, epi-converge, epi-converges, Wijsman's theorem]
+    vi: [giới hạn epi, định lý Wijsman]
+  home: C17/06-variational-analysis/07-vrnl-epi
+  prerequisites: [epigraph, lower-semicontinuous-function, moreau-envelope]
+  mathlib: none
+# C17 Convex Analysis, Chapter 7 Polyhedra and the complexity of linear programming
+- id: hirsch-conjecture
+  term:
+    en: Hirsch conjecture
+    vi: giả thuyết Hirsch
+  forms:
+    en: [Hirsch's conjecture]
+    vi: [giả thuyết của Hirsch]
+  home: C17/07-polyhedra-complexity/01-lpcx-opening
+  prerequisites: [polytope, facet, graph-distance]
+  mathlib: none
+- id: strict-complementarity
+  term:
+    en: strict complementarity
+    vi: tính bù chặt
+  forms:
+    en: [strictly complementary pair, strictly complementary pairs, strictly complementary]
+    vi: [cặp bù chặt, các cặp bù chặt]
+  home: C17/07-polyhedra-complexity/02-lpcx-faces
+  prerequisites: [linear-program, complementary-slackness, lp-duality-theorem]
+  mathlib: none
+- id: hoffman-bound
+  term:
+    en: Hoffman's error bound
+    vi: chặn sai số Hoffman
+  forms:
+    en: [Hoffman bound, Hoffman's bound]
+    vi: [chặn Hoffman]
+  home: C17/07-polyhedra-complexity/03-lpcx-hoffman
+  prerequisites: [polyhedron-convex, singular-value]
+  mathlib: none
+- id: bit-length-linear-program
+  term:
+    en: bit size of a linear program
+    vi: độ dài bit của quy hoạch tuyến tính
+  forms:
+    en: [bit size, bit length of a linear program]
+    vi: [độ dài bit]
+  home: C17/07-polyhedra-complexity/04-lpcx-bits
+  prerequisites: [linear-program, polynomial-time]
+  mathlib: none
+- id: spindle-polytope
+  term:
+    en: spindle
+    vi: đa diện con thoi
+  forms:
+    en: [spindles]
+    vi: [các đa diện con thoi]
+  home: C17/07-polyhedra-complexity/07-lpcx-spindles
+  prerequisites: [polytope, facet, hirsch-conjecture]
+  mathlib: none
+- id: smoothed-analysis
+  term:
+    en: smoothed analysis
+    vi: phân tích trơn hóa
+  forms:
+    en: [smoothed complexity]
+    vi: [độ phức tạp trơn hóa]
+  home: C17/07-polyhedra-complexity/08-lpcx-strongly-polynomial
+  prerequisites: [simplex-method, polynomial-time]
   mathlib: none
