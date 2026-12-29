@@ -2035,6 +2035,9 @@ symbols:
     meaning: the complex number \cos\theta + i\sin\theta on the unit circle
     concept: exponential-form
     volume: S23
+    local:
+      - scope: G24/08-complex-coordinates
+        meaning: '\cos\theta + i\sin\theta, with \theta in degrees'
   - latex: '\omega'
     meaning: the n-th root of unity \cos(2\pi/n) + i\sin(2\pi/n), in S23 Chapter 10
     concept: root-of-unity
@@ -2076,6 +2079,8 @@ symbols:
         meaning: 'the variable of the transform \hat f(\omega), real or in a half-plane'
       - scope: N15/06-levi-problem
         meaning: 'the slice \{ z'' : (z'', 0) \in \Omega \} of an open set by the hyperplane z_n = 0'
+      - scope: G24/08-complex-coordinates
+        meaning: 'the cube root of unity \cos 120^\circ + i\sin 120^\circ'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -15328,6 +15333,8 @@ symbols:
         meaning: 'a finite or countable partition'
       - scope: N23/06-steepest-descent
         meaning: 'the variable \frac23 x^{3/2} of the Airy functions'
+      - scope: G24/08-complex-coordinates
+        meaning: 'the root of unity e^{i360^\circ/n} in an exercise on a regular polygon'
   - latex: '\partial'
     meaning: the point outside S where the minimal chain is after \zeta
     concept: minimal-chain
@@ -22378,6 +22385,15 @@ symbols:
   - latex: '[ABC]'
     meaning: 'the signed area of the triangle ABC, positive when A, B, C run counterclockwise'
     concept: signed-area-of-triangle
+    volume: G24
+  # G24 Olympiad Geometry, Chapter 9
+  - latex: '(. : . : .)'
+    meaning: 'the point with barycentric coordinates x, y, z up to a common factor, as (x : y : z)'
+    concept: barycentric-coordinates
+    volume: G24
+  - latex: 'S_A'
+    meaning: 'the Conway number (b^2 + c^2 - a^2)/2 of a triangle ABC, and S_B, S_C in the same way'
+    concept: barycentric-coordinates
     volume: G24
   # D13 Posets, Lattices and Matroids, Chapter 1
   - latex: '. \lessdot .'

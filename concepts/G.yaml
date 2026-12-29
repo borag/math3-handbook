@@ -756,6 +756,7 @@
   home: G2/05-affine-geometry/01-afg-spaces
   prerequisites: [affine-combination, basis]
   mathlib: AffineBasis.coord
+  first_met: G24/09-barycentric/01-bry-areas
 - id: affine-subspace
   term:
     en: affine subspace
