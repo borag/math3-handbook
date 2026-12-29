@@ -18,7 +18,7 @@ H. Friedman 1974'teki bir konuşmasında, bir teoremin hangi aksiyomları gerekt
 
 ## Başka gelenekler
 
-König adı Kőnig biçiminde de yazılır. $\mathsf{PA}_2$ için yazarların çoğu $\mathsf{Z}_2$ yazar. Simpson'ın kitabında (Tanım I.8.1) bir reel sayının dizisi üzerindeki koşul, $\le$ yerine $<$ ile, bizimkiyle hemen hemen aynıdır. Onun açık küme ve sürekli fonksiyon kodları, @sec:soar-wkl kısmının aralıklarından ve alıştırmalarımızın fonksiyonlarından daha geneldir.
+König adı Kőnig biçiminde de yazılır. $\mathsf{PA}_2$ için yazarların çoğu $\mathsf{Z}_2$ yazar. Simpson'ın kitabında (Tanım I.8.1) bir gerçek sayının dizisi üzerindeki koşul, $\le$ yerine $<$ ile, bizimkiyle hemen hemen aynıdır. Onun açık küme ve sürekli fonksiyon kodları, @sec:soar-wkl kısmının aralıklarından ve alıştırmalarımızın fonksiyonlarından daha geneldir.
 
 Bir Turing ideali bazen kümelerin değil derecelerin bir ailesi olarak tanımlanır.
 

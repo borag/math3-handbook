@@ -63,7 +63,7 @@ Demek ki @eq:barm-composite bileşik sayıları NP'ye koyar. Gerçekte, M. Agraw
 Sonraki sınıflar da aynı biçimde davranır. Polinom hiyerarşisinin $\Sigma_i^p$ ve $\Pi_i^p$ düzeylerinde, P'deki bir kümenin önünde, polinom uzunlukta kelimeler üzerinde dönüşümlü $i$ niceleyici vardır (@def:phie-hierarchy). İspattaki kodlamayla, $\Sigma^b_i$'de olan bir serbest değişkenli bir formül $\Sigma_i^p$'de bir küme tanımlar ve her $i \ge 1$ için bu kümelerin hepsi bu yolla tanımlanır. Sınırlı niceleyiciler ile hiyerarşi arasındaki bu bağ L. Stockmeyer ve C. Wrathall'a dayanır [@stockmeyer1976; @wrathall1976]. @fig:barm-formulas iki merdiveni yan yana koyar.
 
 ::: figure fig:barm-formulas {fig=f13-barm-formulas width=0.95}
-Solda formül sınıfları, sağda tanımladıkları kümeler. Yukarı doğru bir çizgi, alttaki sınıfın üsttekinin içinde olduğu anlamına gelir. Sağdaki kapsamalardan herhangi birinin kesin olup olmadığı bilinmiyor.
+Solda formül sınıfları, sağda tanımladıkları kümeler. Yukarı doğru bir çizgi, alttaki sınıfın üsttekinin içinde olduğu anlamına gelir. Sağdaki kapsamalardan herhangi birinin kesin kapsama olup olmadığı bilinmiyor.
 :::
 
 Böylece P ve NP hakkındaki bir soru formüller hakkında bir soruya dönüşür: Her $\Sigma^b_1$ formülü açık bir formüle denk midir? Sonraki kısımda ispatlar hakkında benzer bir soru soracağız.

@@ -14,7 +14,7 @@ $A(\vec{x}, y)$, başka serbest değişkeni olmayan bir $\Sigma^b_1$ formülü o
 
 Teorem, $\mathsf{FP}$'deki her fonksiyon için bir sembolü olan bizim dilimizden söz eder. Bu, Buss'ın az sayıda sembolle tanımladığı teori için neyi değiştirir? Onun $\Sigma^b_1$ formüllerinde $|t|$ sınırlı niceleyiciler de bulunabilir. Onun $\mathsf{S}^1_2$ teorisi, bir sayı bütün $y$'leri kodlayacak biçimde, $\forall u \le |t|$'nin $\exists y \le s$'yi geçip içeri taşınabileceğini ispatlar [@buss1998fragments, Kısım 1.3.3 ve 1.3.8]. Orada açık bir formülün önünde durur ve onun yerini bir arama fonksiyonunun sembolü alır. Demek ki bizim $\mathsf{S}^1_2$'miz, onun $\Sigma^b_1$ formüllerinin her birinin bizimkilerden birine denk olduğunu ispatlar. Onun teoremlerinin her birini de ispatlar ve $f$ fonksiyonu onlar için de vardır.
 
-Tersi de doğrudur ve burada kolaydır. $f$, $\mathsf{FP}$'deyse bir sembolü vardır ve $\mathsf{BFP}$, $\forall \vec{x} \, \exists y \; y = f(\vec{x})$'i ispatlar. Demek ki $\mathsf{FP}$, var olduklarını $\mathsf{S}^1_2$'nin bu yolla ispatladığı fonksiyonların kümesinin ta kendisidir.
+Karşıtı da doğrudur ve burada kolaydır. $f$, $\mathsf{FP}$'deyse bir sembolü vardır ve $\mathsf{BFP}$, $\forall \vec{x} \, \exists y \; y = f(\vec{x})$'i ispatlar. Demek ki $\mathsf{FP}$, var olduklarını $\mathsf{S}^1_2$'nin bu yolla ispatladığı fonksiyonların kümesinin ta kendisidir.
 
 ## Bölüm 8'den ne alıyoruz
 
@@ -71,7 +71,7 @@ $x = 99$ için son üç ikili $(4, 3)$, $(7, 4)$ ve $(9, 7)$'dir. Bunlar 24, 49 
 :::
 
 ::: example ex:barm-gcd (En büyük ortak bölen)
-$\mathsf{S}^1_2$'de, $a \ge b$ olan bütün sayıların bir en büyük ortak böleni olduğunun bir ispatını istiyoruz. “Her ortak bölen $g$'yi böler” önermesinde bir evrensel niceleyici vardır. Bu yüzden daha çok tanık isteriz. Eğer
+$\mathsf{S}^1_2$'de, $a \ge b$ olan herhangi iki sayının bir en büyük ortak böleni olduğunun bir ispatını istiyoruz. “Her ortak bölen $g$'yi böler” önermesinde bir evrensel niceleyici vardır. Bu yüzden daha çok tanık isteriz. Eğer
 $$ a = p g , \quad b = p' g , \quad \text{ve} \quad q' a = q b + g \;\text{ ya da }\; q b = q' a + g , $$ {#eq:barm-gcd}
 ise $g$, $a$'yı ve $b$'yi böler, $a$ ile $b$'nin her ortak böleni de $g$'yi böler. Bu, $g, p, p', q, q'$ değişkenlerinde açık bir formüldür.
 

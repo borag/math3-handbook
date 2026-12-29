@@ -40,7 +40,7 @@ F5'ten hatırlayın: $Y \le_T X$, bir programın, $X$'in elemanları hakkında b
 @fig:soar-ideals bir ideali bir bölge olarak gösterir.
 
 ::: figure fig:soar-ideals {fig=f13-soar-ideals width=0.8}
-Bütün kümeler arasında bir Turing ideali. Bir küme, hesaplayabildiği bir kümenin üstünde durur. Hesaplanabilir kümeler en alttadır. Bölgedeki bir küme, altındaki her şeyi getirir; bölgedeki iki küme de birleşimlerini getirir. Bölgenin en yüksek bir noktası olmak zorunda değildir.
+Bütün kümeler arasında bir Turing ideali. Bir küme, hesaplayabildiği bir kümenin üstünde durur. Hesaplanabilir kümeler en alttadır. Bölgedeki bir küme, altındaki her şeyi getirir; bölgedeki iki küme de $\oplus$ birleşimlerini getirir. Bölgenin en yüksek bir noktası olmak zorunda değildir.
 :::
 
 ## Kavrama hesaplamadır
@@ -71,7 +71,7 @@ $\mathbb{N}$'nin alt kümelerinden oluşan bir $\mathcal{S}$ ailesi, ancak ve an
 ::: proof
 Yine teorilerin dışında akıl yürütüyoruz.
 
-*Bir ideal bir modeldir.* $\mathsf{Q}$'nun aksiyomları ve tümevarım aksiyomları her ω-modelinde doğrudur. Bir @eq:soar-delta-comprehension kavrama aksiyomunu ele alalım. Parametrelerine değerler verin; bunlar bazı sayılar ve $\mathcal{S}$'deki $X_1, \dots, X_r$ kümeleridir. $A(n)$ ve $B(n)$'nin bütün $n$'ler için uyuştuğunu varsayalım ve $Y$ onların tanımladığı küme olsun. $X = X_1 \oplus (X_2 \oplus \dots)$ parametrelerin birleşimi olsun. ($r = 0$ ise bir $X \in \mathcal{S}$ alın.) 2. özellik gereğince $X \in \mathcal{S}$'dir. Bir $t \in X_i$ atomik formülü $X$ hakkında bir önermedir, dolayısıyla $Y$, $X$'te $\Delta^0_1$'dir. @lem:soar-delta-computable gereğince $Y \le_T X$ ve 1. özellik gereğince $Y \in \mathcal{S}$'dir.
+*Bir ideal bir modeldir.* $\mathsf{Q}$'nun aksiyomları ve tümevarım aksiyomları her ω-modelinde doğrudur. Bir @eq:soar-delta-comprehension kavrama aksiyomunu ele alalım. Parametrelerine değerler verin; bunlar bazı sayılar ve $\mathcal{S}$'deki $X_1, \dots, X_r$ kümeleridir. $A(n)$ ve $B(n)$'nin bütün $n$'ler için uyuştuğunu varsayalım ve $Y$ onların tanımladığı küme olsun. $X = X_1 \oplus (X_2 \oplus \dots)$ parametrelerin $\oplus$ birleşimi olsun. ($r = 0$ ise bir $X \in \mathcal{S}$ alın.) 2. özellik gereğince $X \in \mathcal{S}$'dir. Bir $t \in X_i$ atomik formülü $X$ hakkında bir önermedir, dolayısıyla $Y$, $X$'te $\Delta^0_1$'dir. @lem:soar-delta-computable gereğince $Y \le_T X$ ve 1. özellik gereğince $Y \in \mathcal{S}$'dir.
 
 *Bir model bir idealdir.* $\mathcal{S}$, $\mathsf{RCA}_0$'ın bir ω-modeli olsun. Tanım gereği boş değildir. $X, Y \in \mathcal{S}$ ise şu sınırlı formül
 $$ \exists m \le n \, \bigl( ( n = m + m \wedge m \in X ) \vee ( n = S(m + m) \wedge m \in Y ) \bigr) $$
@@ -83,7 +83,7 @@ $X \oplus Y$'yi tanımlar, dolayısıyla $X \oplus Y \in \mathcal{S}$'dir. $X \i
 Artık @sec:soar-opening kısmının sorusu için aracımız var.
 
 ::: example ex:soar-no-limit (Limiti olmayan bir model)
-$\mathsf{RCA}_0$'ın $\mathrm{REC}$ ω-modelinde @eq:soar-specker içindeki $c_0, c_1, \dots$ dizisini alın. Dizi hesaplanabilirdir, dolayısıyla sayılardan rasyonel sayılara bir fonksiyon olarak modele aittir. Modelde, dizinin hiç azalmadığı ve 1'in altında kaldığı doğrudur. Modelin bir $x$ reel sayısının onun limiti olduğunu varsayalım. $x$'i temsil eden dizi hesaplanabilirdir, dolayısıyla $x$ hesaplanabilir bir reel sayı olurdu. Bu, @prop:soar-specker ile çelişir.
+$\mathsf{RCA}_0$'ın $\mathrm{REC}$ ω-modelinde @eq:soar-specker içindeki $c_0, c_1, \dots$ dizisini alın. Dizi hesaplanabilirdir, dolayısıyla sayılardan rasyonel sayılara bir fonksiyon olarak modele aittir. Modelde, dizinin hiç azalmadığı ve 1'in altında kaldığı doğrudur. Modelin bir $x$ gerçek sayısının onun limiti olduğunu varsayalım. $x$'i temsil eden dizi hesaplanabilirdir, dolayısıyla $x$ hesaplanabilir bir gerçek sayı olurdu. Bu, @prop:soar-specker ile çelişir.
 
 Demek ki “sınırlı ve artan her dizinin bir limiti vardır” cümlesi $\mathsf{RCA}_0$'ın bir modelinde yanlıştır ve $\mathsf{RCA}_0$ onu ispatlamaz.
 :::

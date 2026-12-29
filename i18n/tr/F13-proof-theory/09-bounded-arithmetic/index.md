@@ -18,7 +18,7 @@ $x$'in değeri 99 ise dört sayının kaçar ikili basamağı vardır? $x \cdot 
 
 Bölüm 8'de tümevarımlı bir ispat bir programa dönüştü. Program ilkel özyinelemeliydi ve böyle bir program, herhangi bir bilgisayarın var olduğu süreden daha uzun çalışabilir. Bu bölümde, ispatları *hızlı* programlar veren bir teori arıyoruz. Hesaplama teorisinde “hızlı” sözcüğünün kesin bir anlamı vardır: Adım sayısı en çok, girdinin basamak sayısının bir polinomu kadardır.
 
-Demek ki iki şeyi küçük tutmalıyız: sayıları ve tümevarımları. 0'dan $x$'e bir tümevarımın $x$ adımı vardır ve bu çok fazladır. Her adımda bir basamak ekleyen bir tümevarımın ise yalnızca $x$'in basamakları kadar adımı vardır. S. Buss bu tek değişikliğin yettiğini buldu. Doğru biçimdeki bir önermenin kısa tümevarımlı bir ispatından, polinom zamanda çalışan bir program okunabilir. Ve böyle her program bir ispattan gelir.
+Demek ki iki şeyi küçük tutmalıyız: sayıları ve tümevarımları. 0'dan $x$'e bir tümevarımın $x$ adımı vardır ve bu çok fazladır. Her adımda bir basamak ekleyen bir tümevarımın ise yalnızca $x$'in basamakları kadar adımı vardır. S. Buss bu tek değişikliğin yettiğini buldu. Uygun biçimdeki bir önermenin kısa tümevarımlı bir ispatından, polinom zamanda çalışan bir program okunabilir. Ve böyle her program bir ispattan gelir.
 
 Bu, ispatları P'nin NP'ye eşit olup olmadığı sorusuna bağlar. Bölüm bu soruyu cevaplamaz. Belli bir ispat türünün ne vereceğini gösterir.
 

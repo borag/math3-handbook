@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-İlk analiz dersinde, artan bir reel sayı dizisinin, bir sınırın altında kalıyorsa bir limiti olduğu ispatlanır. İspat, dizinin en az bir teriminin aştığı bütün sayıların kümesini alır ve bu kümenin ucunu arar. Bu işi bizim için bir program yapabilir mi? Ona diziyi veririz, o da bize limiti istediğimiz kesinlikte verir.
+İlk analiz dersinde, artan bir gerçek sayı dizisinin, bir sınırın altında kalıyorsa bir limiti olduğu ispatlanır. İspat, dizinin en az bir teriminin aştığı bütün sayıların kümesini alır ve bu kümenin ucunu arar. Bu işi bizim için bir program yapabilir mi? Ona diziyi veririz, o da bize limiti istediğimiz kesinlikte verir.
 
 Bu kısımda, hiçbir programın bunu yapamayacağı bir kesir dizisi vardır.
 
@@ -40,7 +40,7 @@ Toplamlar hiç azalmaz. 1'in altında kalırlar, çünkü $\frac{1}{2} + \frac{1
 
 Şimdi birinin bize limiti, burada $c = \frac{45}{64}$'ü verdiğini varsayalım. O zaman program 1 hakkında bilgi edinebiliriz. 3. aşamada toplam $\frac{5}{8} = \frac{40}{64}$'tür, dolayısıyla yalnızca $\frac{5}{64}$ eksiktir. Program 1 daha sonra dursaydı $\frac{1}{4}$ getirirdi ve toplam limiti aşardı. Demek ki 3. aşamaya kadar durmamış olan program 1 hiç durmaz.
 
-Bu, her program için yürür. Bir $c$ reel sayısının, bir program $k$'den $|c - q_k| \le 2^{-k}$ olan bir $q_k$ rasyonel sayısını hesaplıyorsa *hesaplanabilir* olduğunu hatırlayın (F5, @sec:kolm-prefix).
+Bu, her program için yürür. Bir $c$ gerçek sayısının, bir program $k$'den $|c - q_k| \le 2^{-k}$ olan bir $q_k$ rasyonel sayısını hesaplıyorsa *hesaplanabilir* olduğunu hatırlayın (F5, @sec:kolm-prefix).
 
 ::: proposition prop:soar-specker (Specker dizisi) {lean="none: the statement needs a numbering of programs with halting times, which this library has not stated yet"}
 Bir program, @eq:soar-specker içindeki $c_s$ rasyonel sayısını $s$'den hesaplar. Dizi hiç azalmaz ve bütün $s$'ler için $c_s < 1$'dir. Dizinin $c$ limiti hesaplanabilir değildir.

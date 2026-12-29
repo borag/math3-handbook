@@ -39,7 +39,7 @@ Bir formül, $\theta$ aritmetik bir formül olmak üzere $\forall Z \, \theta$ b
 $\mathsf{RCA}_0$ üzerinde aşağıdakiler geçerlidir.
 
 1. $\mathsf{WKL}_0$, Heine-Borel teoremine denktir.
-2. $\mathsf{ACA}_0$, “reel sayılardan oluşan sınırlı ve artan her dizinin bir limiti vardır” önermesine denktir.
+2. $\mathsf{ACA}_0$, “gerçek sayılardan oluşan sınırlı ve artan her dizinin bir limiti vardır” önermesine denktir.
 3. $\mathsf{ATR}_0$, “sayı kümelerinin herhangi iki iyi sıralamasından biri, öbürüne ya da onun bir başlangıç dilimine izomorfiktir” önermesine denktir.
 4. $\Pi^1_1\text{-}\mathsf{CA}_0$, “sayılabilir her değişmeli grup, bölünebilir bir grup ile $\{0\}$ dışında bölünebilir alt grubu olmayan bir grubun direkt toplamıdır” önermesine denktir.
 :::
@@ -60,7 +60,7 @@ Basamaklar olarak beş sistem. İlkinden sonraki her basamakta, yeni aksiyoma de
 | $\mathsf{ATR}_0$ | aritmetik kümeler | $\Gamma_0$ |
 | $\Pi^1_1\text{-}\mathsf{CA}_0$ | bkz. Simpson, Kısım I.11 | $\psi_0(\Omega_\omega)$ |
 
-Yalnızca $\varepsilon_0$ ordinalini ispatladık (@cor:soar-aca-ordinal). Öbürleri M. Rathjen ve W. Sieg'in bir derleme makalesinin 5.10 ve 5.13 numaralı teoremlerindedir [@rathjensieg2024]. Onları burada ispatlamıyoruz. İlk iki teori, @def:gent-proof-theoretic-ordinal tanımının istediği gibi $\mathsf{PA}(X)$'i içermez, ama hangi iyi sıralamaları ispatladıkları aynı biçimde ölçülebilir. Bölüm 11, $\Gamma_0$ ile ilgilidir. Son ordinal, Bölüm 12'nin tek bir tümevarımsal tanım için bulduğundan büyüktür.
+Yalnızca $\varepsilon_0$ ordinalini ispatladık (@cor:soar-aca-ordinal). Öbürleri M. Rathjen ve W. Sieg'in bir derleme makalesinin 5.10 ve 5.13 numaralı teoremlerindedir [@rathjensieg2024]. Onları burada ispatlamıyoruz. @def:gent-proof-theoretic-ordinal tanımı teorinin $\mathsf{PA}(X)$'i içermesini ister. İlk iki teori onu içermez, ama hangi iyi sıralamaları ispatladıkları aynı biçimde ölçülebilir. Bölüm 11, $\Gamma_0$ ile ilgilidir. Son ordinal, Bölüm 12'nin tek bir tümevarımsal tanım için bulduğundan büyüktür.
 
 ## Analizin ne kadarı sonludur?
 

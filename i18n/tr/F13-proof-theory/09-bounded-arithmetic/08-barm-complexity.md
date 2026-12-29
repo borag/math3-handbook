@@ -74,6 +74,6 @@ Aralık 2026'daki durum budur. Bu soruların hiçbirine hakem denetiminden geçm
 ::: check chk:barm-complexity
 
 1. Yalnızca $\forall x \, (A(x) \leftrightarrow B(x))$'in doğru olduğunu bilirsek @cor:barm-delta sonucunun ispatındaki hangi adım yürümez?
-2. Polinom hiyerarşisinin çökmediğini varsayalım. O zaman @eq:barm-ladder içindeki kapsamalardan hangileri kesindir?
+2. Polinom hiyerarşisinin çökmediğini varsayalım. O zaman @eq:barm-ladder içindeki kapsamalardan hangileri kesin kapsamadır?
 3. $\mathrm{P} = \mathrm{NP}$ ise bundan $\mathsf{S}^1_2 = \mathsf{T}^1_2$ çıkar mı?
 :::

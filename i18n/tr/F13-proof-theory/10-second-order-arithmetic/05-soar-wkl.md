@@ -57,7 +57,7 @@ Zayıf König lemması, @thm:soar-aca içindeki dördüncü önermenin özel bir
 
 ## Bir aralığı örtmek
 
-Analizin hangi teoremi bu aksiyomu gerektirir? $[0, 1]$ aralığını ve birlikte onu örten sonsuz sayıda açık aralığı düşünün. Heine-Borel teoremi bunlardan sonlu sayıda aralığın yettiğini söyler. $\mathcal{L}_2$'de bir *örtü*, $0 \le x \le 1$ olan her $x$ reel sayısı için $a_i < x < b_i$ olan bir $i$ bulunacak biçimde, uçları rasyonel olan bir $(a_i, b_i)$ açık aralıkları dizisidir.
+Analizin hangi teoremi bu aksiyomu gerektirir? $[0, 1]$ aralığını ve birlikte onu örten sonsuz sayıda açık aralığı düşünün. Heine-Borel teoremi bunlardan sonlu sayıda aralığın yettiğini söyler. $\mathcal{L}_2$'de bir *örtü*, $0 \le x \le 1$ olan her $x$ gerçek sayısı için $a_i < x < b_i$ olan bir $i$ bulunacak biçimde, uçları rasyonel olan bir $(a_i, b_i)$ açık aralıkları dizisidir.
 
 ::: theorem thm:soar-heine-borel (Heine-Borel) {lean="none: Mathlib has the theorem itself, but no theories of numbers and sets in two sorts"}
 $\mathsf{RCA}_0$ üzerinde aşağıdakiler denktir.
@@ -69,9 +69,9 @@ $\mathsf{RCA}_0$ üzerinde aşağıdakiler denktir.
 *Ağaçlardan örtülere.* $[0, 1]$'i tekrar tekrar ikiye böleriz. Sıfır ve birlerden oluşan, $k$ uzunluğundaki bir $\sigma$ dizisi, $2^{-k}$ uzunluğundaki bir kapalı $I_\sigma$ aralığına aittir: 0 basamağı sol yarıyı, 1 sağ yarıyı alır. Örneğin $I_{01} = [\frac{1}{4}, \frac{1}{2}]$'dir.
 
 ::: proof {of=thm:soar-heine-borel}
-*1'den 2'ye.* $\mathsf{WKL}_0$'da çalışıyoruz. Bir $(a_0, b_0), (a_1, b_1), \dots$ örtüsü verilsin. $T$, $I_\sigma$'nın, $i$, $\sigma$'nın uzunluğunun altında olmak üzere $(a_i, b_i)$ aralıklarından birinin içinde *olmadığı* bütün $\sigma$'ların kümesi olsun. Bu, sonlu sayıda kesrin karşılaştırılmasıdır, dolayısıyla $T$ vardır. $\rho$, $\sigma \in T$'nin bir başlangıç dilimiyse $I_\sigma \subseteq I_\rho$'dur ve $\rho$'nun test edeceği aralık daha azdır. Demek ki $\rho \in T$'dir ve $T$ bir ağaçtır.
+*1'den 2'ye.* $\mathsf{WKL}_0$'da çalışıyoruz. Bir $(a_0, b_0), (a_1, b_1), \dots$ örtüsü verilsin. $T$, $I_\sigma$'nın, $i$, $\sigma$'nın uzunluğunun altında olmak üzere $(a_i, b_i)$ aralıklarından hiçbirinin içinde *olmadığı* bütün $\sigma$'ların kümesi olsun. Bu, sonlu sayıda kesrin karşılaştırılmasıdır, dolayısıyla $T$ vardır. $\rho$, $\sigma \in T$'nin bir başlangıç dilimiyse $I_\sigma \subseteq I_\rho$'dur ve $\rho$'nun test edeceği aralık daha azdır. Demek ki $\rho \in T$'dir ve $T$ bir ağaçtır.
 
-$T$'nin sonsuz olduğunu varsayalım. O zaman bir $P$ yolu vardır. $k = 0, 1, 2, \dots$ için $I_{P(0) \dots P(k - 1)}$ aralıklarının sol uçları, bütün bu aralıklarda bulunan bir $x$ reel sayısı oluşturur. Elimizde bir örtü olduğundan bir $i$ için $a_i < x < b_i$'dir. Eşitsizlikler kesindir, dolayısıyla $(a_i, b_i)$, elemanı $x$ olan ve yeterince kısa olan her kapalı aralığı içerir. Demek ki bir $k > i$ için $I_{P(0) \dots P(k - 1)}$'i içerir. Bu, $P(0) \dots P(k - 1)$'in $T$'de olmasıyla çelişir.
+$T$'nin sonsuz olduğunu varsayalım. O zaman bir $P$ yolu vardır. $k = 0, 1, 2, \dots$ için $I_{P(0) \dots P(k - 1)}$ aralıklarının sol uçları, bütün bu aralıklarda bulunan bir $x$ gerçek sayısı oluşturur. Elimizde bir örtü olduğundan bir $i$ için $a_i < x < b_i$'dir. Eşitsizlikler kesindir, dolayısıyla $(a_i, b_i)$, elemanı $x$ olan ve yeterince kısa olan her kapalı aralığı içerir. Demek ki bir $k > i$ için $I_{P(0) \dots P(k - 1)}$'i içerir. Bu, $P(0) \dots P(k - 1)$'in $T$'de olmasıyla çelişir.
 
 Demek ki $T$ sonludur ve $T$'nin bir $n$ düzeyi boştur. O zaman, $n$ uzunluğundaki her $\sigma$ için $I_\sigma$, örtünün ilk $n$ aralığından birinin içindedir. $n$. düzeyin $I_\sigma$ aralıkları $[0, 1]$'i doldurur, dolayısıyla ilk $n$ aralık onu örter.
 :::
@@ -102,7 +102,7 @@ Küçük ağacın örtüsü. Yukarıda düğümlerin $J_\sigma$ aralıkları var
 ::: proof {of=thm:soar-heine-borel}
 *2'den 1'e.* 2. önermeyle birlikte $\mathsf{RCA}_0$'da çalışıyoruz. $T$, yolu olmayan bir 0-1 ağacı olsun. $T$'nin sonlu olduğunu gösteriyoruz.
 
-*Adım 1: boşluklar ve dış aralıklar $[0, 1]$'i örter.* $x$, $[0, 1]$'de, $q_0, q_1, \dots$ kesirleriyle verilen bir reel sayı olsun. $x$'in hiçbir boşlukta olmadığını varsayalım. $x$'i üçte birler boyunca izler ve $P(0), P(1), \dots$'i özyinelemeyle tanımlarız. $\sigma = P(0) \dots P(k - 1)$ ve $z$, $J_\sigma$'nın orta noktası olsun. $x$'in, hatası en çok $3^{-k - 2}$ olan $q$ kesrini alın. $q < z$ ise $P(k) = 0$, değilse $P(k) = 1$ olsun. Bu yalnızca kesirlerin karşılaştırılmasını ister, dolayısıyla $P$'yi @lem:soar-recursion verir.
+*Adım 1: boşluklar ve dış aralıklar $[0, 1]$'i örter.* $x$, $[0, 1]$'de, $q_0, q_1, \dots$ kesirleriyle verilen bir gerçek sayı olsun. $x$'in hiçbir boşlukta olmadığını varsayalım. $x$'i üçte birler boyunca izler ve $P(0), P(1), \dots$'i özyinelemeyle tanımlarız. $\sigma = P(0) \dots P(k - 1)$ ve $z$, $J_\sigma$'nın orta noktası olsun. $x$'in, hatası en çok $3^{-k - 2}$ olan $q$ kesrini alın. $q < z$ ise $P(k) = 0$, değilse $P(k) = 1$ olsun. Bu yalnızca kesirlerin karşılaştırılmasını ister, dolayısıyla $P$'yi @lem:soar-recursion verir.
 
 Her $k$ için $x \in J_{P(0) \dots P(k - 1)}$ olduğunu iddia ediyoruz. İddia bir $\Pi^0_1$ formülüdür ve @thm:frag-induction-least onun için tümevarıma izin verir. $k = 0$ için $0 \le x \le 1$ der. $\sigma$ yukarıdaki gibi olmak üzere $x \in J_\sigma$ ve $q < z$ olsun. Boşluğun uzunluğu $3^{-k - 1}$'dir, dolayısıyla sağ ucunun $z$'ye uzaklığı $3^{-k - 2}$'den büyüktür. Demek ki $x$, boşluğun sağ ucunun solundadır. $x$ boşlukta olmadığından soldaki üçte birdedir ve bu, $J_{\sigma 0}$'dır. $q \ge z$ durumu, sol ile sağın yerleri değiştirilerek aynıdır.
 
@@ -127,5 +127,5 @@ Birçok teorem zayıf König lemmasına denktir. Bunlardan biri, $[0, 1]$ üzeri
 1. Program 8, 4 adımdan sonra 1 çıktısıyla duruyorsa, @ex:soar-level-five içindeki ağacın 9. düzeyde kaç düğümü vardır?
 2. @thm:soar-heine-borel teoreminin ispatının ilk yarısında $k > i$'ye neden ihtiyacımız vardı?
 3. Düğümleri $\emptyset$, 0 ve 1 olan ağaç için hangi dış aralıklar vardır?
-4. Heine-Borel teoremi $[0, 1]$'deki *rasyonel* sayılar için yanlıştır. Hangi reel sayıları örtmeden bırakırdınız?
+4. Heine-Borel teoremi $[0, 1]$'deki *rasyonel* sayılar için yanlıştır. Hangi gerçek sayıları örtmeden bırakırdınız?
 :::

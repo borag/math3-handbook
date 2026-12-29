@@ -39,7 +39,7 @@ Bu aksiyomla birlikte $\mathsf{RCA}_0$'da çalışıyoruz.
 
 1. *$\Sigma^0_1$ formülleri için kavrama.* $A(n)$, $\theta$ sınırlı olmak üzere $\exists m \, \theta(n, m)$ olsun (birkaç değişken için tek bir $m$ sınırı yeter). Şöyle tanımlayın:
 $$ f(j) = \begin{cases} 2n + 1 & \text{eğer } j \text{ sayısı şu ikiliyi kodluyorsa: } (n, m) \text{ ve } m \text{ şunu sağlayan en küçük sayıysa: } \theta(n, m) , \\ 2j & \text{değilse.} \end{cases} $$
-Koşul sınırlı bir formüldür, dolayısıyla $f$ fonksiyonu vardır. Birebirdir. Çift bir $2j$ değeri yalnızca $j$'den gelir. Tek bir $2n + 1$ değeri yalnızca, en küçük $m$ ile $(n, m)$'nin kodundan gelir. $R$, $f$'nin görüntü kümesi olsun. $A(n)$ sağlanıyorsa $\theta(n, m)$'yi sağlayan bir en küçük $m$ vardır, dolayısıyla $2n + 1 \in R$'dir. $2n + 1 \in R$ ise $A(n)$ sağlanır. Demek ki $\{ n : A(n) \} = \{ n : 2n + 1 \in R \}$'dir ve bu küme, $R$ parametreli $\Delta^0_1$ kavraması gereğince vardır.
+Koşul sınırlı bir formüldür, dolayısıyla $f$ fonksiyonu vardır. Birebirdir. Çift sayı olan bir $2j$ değeri yalnızca $j$'den gelir. Tek sayı olan bir $2n + 1$ değeri yalnızca, en küçük $m$ ile $(n, m)$'nin kodundan gelir. $R$, $f$'nin görüntü kümesi olsun. $A(n)$ sağlanıyorsa $\theta(n, m)$'yi sağlayan bir en küçük $m$ vardır, dolayısıyla $2n + 1 \in R$'dir. $2n + 1 \in R$ ise $A(n)$ sağlanır. Demek ki $\{ n : A(n) \} = \{ n : 2n + 1 \in R \}$'dir ve bu küme, $R$ parametreli $\Delta^0_1$ kavraması gereğince vardır.
 
 2. *Bütün aritmetik formüller için kavrama.* Formülü, sınırlı olanlar da içinde olmak üzere, bütün niceleyicileri önde olacak biçimde yazın. Bu, koleksiyon değil yalnızca mantık kuralları kullanır ve niceleyicilerin arkasında niceleyicisiz bir formül bırakır. Yan yana duran, bir türden niceleyiciler bir blok oluşturur. Demek ki $k$ bloklu ve $\theta$'sı niceleyicisiz olan $\exists \vec{y}_1 \, \forall \vec{y}_2 \, \exists \vec{y}_3 \dots \theta$'yı ele almak yeter. Bir formül $\forall$ ile başlıyorsa, değillemesinin kümesinin tümleyenini alırız. $k$ üzerinde tümevarım kullanırız. Bu tümevarım bizimdir. Teorinin dışında yapılır ve her $k$ için teoride başka bir ispat verir. $k = 1$ durumu 1. adımdır. $A(n)$, $B$, $\forall$ ile başlayan ve $k$ bloğu olan bir formül olmak üzere $\exists \vec{y} \, B(n, \vec{y})$ olsun. $\neg B$ formülü için hipotez gereğince, $\neg B(n, \vec{y})$'yi sağlayan bütün $(n, \vec{y})$'lerin kodlarının $Y$ kümesi vardır. Demek ki $A(n)$, $\exists \vec{y} \; (n, \vec{y}) \notin Y$'ye denktir. Bu, $Y$ parametreli bir $\Sigma^0_1$ formülüdür ve 1. adım uygulanır.
 :::
@@ -55,7 +55,7 @@ $\mathsf{RCA}_0$ üzerinde aşağıdakiler denktir.
 
 1. $\mathsf{ACA}_0$.
 2. Birebir her fonksiyonun bir görüntü kümesi vardır.
-3. Reel sayılardan oluşan ve üst sınırı olan her $x_0 \le x_1 \le x_2 \le \dots$ dizisinin bir limiti vardır.
+3. Gerçek sayılardan oluşan ve üst sınırı olan her $x_0 \le x_1 \le x_2 \le \dots$ dizisinin bir limiti vardır.
 4. Her düğümünün yalnızca sonlu sayıda çocuğu olan her sonsuz ağacın bir yolu vardır.
 :::
 
@@ -73,8 +73,8 @@ Her adım, okun başındaki önermeyle birlikte $\mathsf{RCA}_0$'da yapılır.
 *Adım 2, 2'den 1'e.* Bu, @lem:soar-range lemmasıdır.
 
 *Adım 3, 1'den 3'e.* $b$, bütün $x_k$'lerin rasyonel bir üst sınırı olsun. Her $n$ için, bir $k$'de $i \cdot 2^{-n - 1} < x_k$ olan $i$ tam sayılarına bakın. Böyle tam sayılar vardır ve $i \cdot 2^{-n - 1} < b$ olduğundan üstten sınırlıdırlar. Aritmetik formüller için tümevarım gereğince en büyük bir tane vardır: $i(n)$. $n \mapsto i(n)$ fonksiyonunun aritmetik bir tanımı vardır, dolayısıyla fonksiyon vardır. $q_n = i(n) \cdot 2^{-n - 1}$ olsun. O zaman
-$$ q_n < x_k \; \text{ en az bir şu sayı için: } k , \qquad \text{ve} \qquad x_k \le q_n + 2^{-n - 1} \; \text{ bütün şu sayılar için: } k . $$ {#eq:soar-limit-steps}
-$n \le m$ olsun ve $k$'yi, $x_k$ hem $q_n$'yi hem $q_m$'yi aşacak kadar büyük alın. O zaman $q_n < x_k \le q_m + 2^{-m - 1}$ ve $q_m < x_k \le q_n + 2^{-n - 1}$'dir. Demek ki $|q_n - q_m| < 2^{-n - 1}$'dir. Bu, $q$'yu, $|x - q_n| \le 2^{-n - 1}$ olan bir $x$ reel sayısı yapar. @eq:soar-limit-steps gereğince, $x_k > q_n$ olur olmaz $|x_k - q_n| \le 2^{-n - 1}$'dir. Demek ki bir $k$'den sonra $|x - x_k| \le 2^{-n}$'dir. Dolayısıyla $x$ limittir.
+$$ q_n < x_k \; \text{ şu sayılardan en az biri için: } k , \qquad \text{ve} \qquad x_k \le q_n + 2^{-n - 1} \; \text{ şu sayıların hepsi için: } k . $$ {#eq:soar-limit-steps}
+$n \le m$ olsun ve $k$'yi, $x_k$ hem $q_n$'yi hem $q_m$'yi aşacak kadar büyük alın. O zaman $q_n < x_k \le q_m + 2^{-m - 1}$ ve $q_m < x_k \le q_n + 2^{-n - 1}$'dir. Demek ki $|q_n - q_m| < 2^{-n - 1}$'dir. Bu, $q$'yu, $|x - q_n| \le 2^{-n - 1}$ olan bir $x$ gerçek sayısı yapar. @eq:soar-limit-steps gereğince, $x_k > q_n$ olur olmaz $|x_k - q_n| \le 2^{-n - 1}$'dir. Demek ki bir $k$'den sonra $|x - x_k| \le 2^{-n}$'dir. Dolayısıyla $x$ limittir.
 
 *Adım 4, 3'ten 2'ye.* $f$ birebir olsun. @sec:soar-opening kısmındaki gibi, her değer için küçük bir sayı ekleriz:
 $$ c_k = \sum_{i \le k} 2^{-f(i) - 1} . $$

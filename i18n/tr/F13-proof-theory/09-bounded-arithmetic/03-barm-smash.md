@@ -10,7 +10,7 @@ $+$ ve $\cdot$ ile terimlerin değerlerinin uzunluğu, yaklaşık olarak $x$'in 
 
 ## Sabit bir çarpan neden yetmez?
 
-$n$ basamak alan ve, elle çarpma yaparken sizin yaptığınız gibi, $n$ satırlı ve $n$ sütunlu bir tablo yapan bir program düşünün. Tablonun tamamından tek sayı olarak söz etmek istersek bu sayının yaklaşık $n \cdot n$ basamağı olur. $+$ ve $\cdot$ ile yapılan hiçbir terim bu kadar büyük değildir, dolayısıyla Parikh teoremi gereğince $\mathsf{I}\Delta_0$ teorisi her $x$ için bir tablonun var olduğunu ispatlayamaz. *Uzunlukları* çarpan bir işleme ihtiyacımız vardır.
+$n$ basamak alan ve, elle çarpma yaparken sizin yaptığınız gibi, $n$ satırlı ve $n$ sütunlu bir tablo yapan bir program düşünün. Tablonun tamamından bir sayı olarak söz etmek istersek bu sayının yaklaşık $n \cdot n$ basamağı olur. $+$ ve $\cdot$ ile yapılan hiçbir terim bu kadar büyük değildir, dolayısıyla Parikh teoremi gereğince $\mathsf{I}\Delta_0$ teorisi her $x$ için bir tablonun var olduğunu ispatlayamaz. *Uzunlukları* çarpan bir işleme ihtiyacımız vardır.
 
 ## Uzunluklar ve yeni işlem
 

@@ -11,7 +11,7 @@ Kendi numaraları üzerinde, program 0, 4 adımdan sonra, program 1, 1 adımdan 
 :::
 
 ::: exercise exr:soar-primes {level=1}
-$\mathsf{RCA}_0$'ın, asal sayılar kümesinin var olduğunu ispatladığını gösterin. Sonra bir $Y$ kümesi verilsin. “$Y$'deki bütün asallar” ve “$Y$'deki bir asalın $n$'den büyük olduğu bütün $n$'ler” kümelerinden hangisini aynı biçimde elde edersiniz?
+$\mathsf{RCA}_0$'ın, asal sayılar kümesinin var olduğunu ispatladığını gösterin. Sonra bir $Y$ kümesi verilsin. “$Y$'deki bütün asallar” ve “$Y$'deki en az bir asalın $n$'den büyük olduğu bütün $n$'ler” kümelerinden hangisini aynı biçimde elde edersiniz?
 :::
 
 ::: exercise exr:soar-four-families {level=1}
@@ -36,11 +36,11 @@ $\mathsf{RCA}_0$'da şunu ispatlayın: $f$ ve $g$ fonksiyonlarsa, bütün $n$'le
 :::
 
 ::: exercise exr:soar-intermediate-value {level=2}
-Bu alıştırmada ve @exr:soar-maximum alıştırmasında, $[0, 1]$ üzerinde *sürekli bir $F$ fonksiyonu* iki şeyle verilir. Birincisi, $[0, 1]$'deki her rasyonel $a$ için bir $F(a)$ reel sayısıdır; bunların hepsi birlikte iki argümanlı tek bir fonksiyondur. İkincisi, aşağıdakini sağlayan bir $\mu$ fonksiyonudur:
+Bu alıştırmada ve @exr:soar-maximum alıştırmasında, $[0, 1]$ üzerinde *sürekli bir $F$ fonksiyonu* iki şeyle verilir. Birincisi, $[0, 1]$'deki her rasyonel $a$ için bir $F(a)$ gerçek sayısıdır; bunların hepsi birlikte iki argümanlı tek bir fonksiyondur. İkincisi, aşağıdakini sağlayan bir $\mu$ fonksiyonudur:
 
 $$ |a - b| \le 2^{-\mu(k)} \; \rightarrow \; |F(a) - F(b)| \le 2^{-k} . $$ {#eq:soar-modulus}
 
-(Simpson'ın sürekli fonksiyon kodları daha geneldir.) $[0, 1]$'deki bir $x$ reel sayısı için $F(x)$, bütün $k$'ler ve $|x - a| \le 2^{-\mu(k)}$ olan bütün rasyonel $a$'lar için $|y - F(a)| \le 2^{-k}$ olan $y$ reel sayısıdır. $\mathsf{RCA}_0$ onun var olduğunu ispatlar.
+(Simpson'ın sürekli fonksiyon kodları daha geneldir.) $[0, 1]$'deki bir $x$ gerçek sayısı için $F(x)$, bütün $k$'ler ve $|x - a| \le 2^{-\mu(k)}$ olan bütün rasyonel $a$'lar için $|y - F(a)| \le 2^{-k}$ olan $y$ gerçek sayısıdır. $\mathsf{RCA}_0$ onun var olduğunu ispatlar.
 
 $F(0) < 0 < F(1)$ olsun. Bir $x$ için $F(x) = 0$ olduğunu $\mathsf{RCA}_0$'da ispatlayın. *İpucu.* Önce bir rasyonel $a$ için $F(a) = 0$ olduğunu varsayın. Böyle değilse bir program her $F(a)$'nın işaretini bulabilir. Hangi durumda olduğunuzu size hiçbir program söylemez ve ispatın buna ihtiyacı yoktur.
 :::
@@ -62,7 +62,7 @@ $T$, tam olarak bir yolu olan, hesaplanabilir ve sonsuz bir 0-1 ağacı olsun. B
 :::
 
 ::: exercise exr:soar-least-upper-bound {level=2}
-$\mathsf{RCA}_0$ üzerinde $\mathsf{ACA}_0$ teorisinin şuna denk olduğunu gösterin: Reel sayılardan oluşan ve üst sınırı olan her dizinin bir en küçük üst sınırı vardır.
+$\mathsf{RCA}_0$ üzerinde $\mathsf{ACA}_0$ teorisinin şuna denk olduğunu gösterin: Gerçek sayılardan oluşan ve üst sınırı olan her dizinin bir en küçük üst sınırı vardır.
 :::
 
 ::: exercise exr:soar-low-sets {level=3}
@@ -78,15 +78,15 @@ $C$ hesaplanabilir olmayan bir küme, $T$ de hesaplanabilir ve sonsuz bir 0-1 a�
 :::
 
 ::: exercise exr:soar-quarters {level=3}
-Zayıf König lemmasını Heine-Borel teoreminden başka bir örtüyle ispatlayın. Her aralığı dört çeyreğe bölün. 0 basamağı ikinci çeyreği, 1 ise üçüncüyü alır. Örtüde, her düğümün aralığının ilk ve son çeyreği ile ağacın hemen dışındaki dizilerin aralıkları vardır. Bunların her biri iki yanda uzunluğunun dörtte biri kadar genişletilir. $T$'nin $m$. düzeyde bir düğümü varsa hangi nokta örtülmeden kalır? İkinci ve üçüncü çeyreğin ortak bir noktası vardır. O hâlde bir $x$ reel sayısını $\mathsf{RCA}_0$'da nasıl izlersiniz?
+Zayıf König lemmasını Heine-Borel teoreminden başka bir örtüyle ispatlayın. Her aralığı dört çeyreğe bölün. 0 basamağı ikinci çeyreği, 1 ise üçüncüyü alır. Örtüde, her düğümün aralığının ilk ve son çeyreği ile ağacın hemen dışındaki dizilerin aralıkları vardır. Bunların her biri iki yanda uzunluğunun dörtte biri kadar genişletilir. $T$'nin $m$. düzeyde bir düğümü varsa hangi nokta örtülmeden kalır? İkinci ve üçüncü çeyreğin ortak bir noktası vardır. O hâlde bir $x$ gerçek sayısını $\mathsf{RCA}_0$'da nasıl izlersiniz?
 :::
 
 ::: exercise exr:soar-maximum {level=4 source=simpson2009}
 $F$, @exr:soar-intermediate-value içindeki gibi verilen, $[0, 1]$ üzerinde sürekli bir fonksiyon olsun. Bütün $y$'ler için $F(y) \le F(x)$ olan bir $x$'in var olduğunu $\mathsf{WKL}_0$'da gösteriyoruz.
 
 1. $\mathsf{RCA}_0$'da $m_k$, $a = i \cdot 2^{-\mu(k)}$ olmak üzere en büyük $F(a)$ olsun. $m_k$'lerin $|M - m_k| \le 2^{-k}$ olan bir $M$ limiti olduğunu ve bütün $y$'ler için $F(y) \le M$ olduğunu gösterin.
-2. Bir $z$ reel sayısı için $z_j$, onun $j$ numaralı kesri olsun. $a_j$, $\rho$, $\sigma$'nın ilk $\mu(j)$ basamağından oluşmak üzere, $I_\rho$'nun sol ucu olsun. $T$, $\mu(j) \le |\sigma|$ olan bütün $j \le |\sigma|$'ler için $F(a_j)_j \ge M_j - 4 \cdot 2^{-j}$ olan bütün $\sigma$'ların kümesi olsun. $T$'nin sonsuz bir ağaç olduğunu gösterin.
-3. Bir yol alın ve onun $x$ reel sayısı için $F(x) = M$ olduğunu gösterin.
+2. Bir $z$ gerçek sayısı için $z_j$, onun $j$ numaralı kesri olsun. $a_j$, $\rho$, $\sigma$'nın ilk $\mu(j)$ basamağından oluşmak üzere, $I_\rho$'nun sol ucu olsun. $T$, $\mu(j) \le |\sigma|$ olan bütün $j \le |\sigma|$'ler için $F(a_j)_j \ge M_j - 4 \cdot 2^{-j}$ olan bütün $\sigma$'ların kümesi olsun. $T$'nin sonsuz bir ağaç olduğunu gösterin.
+3. Bir yol alın ve onun $x$ gerçek sayısı için $F(x) = M$ olduğunu gösterin.
 4. Şimdi, $\mathsf{RCA}_0$ üzerinde, maksimum hakkındaki teoremin zayıf König lemmasını gerektirdiğini gösterin. *İpucu.* $T$'nin yolu olmasın ve $(a_i, b_i)$, @thm:soar-heine-borel teoreminin ispatındaki örtü olsun. $\sum_i 2^{-i} \max(0, \min(x - a_i, b_i - x))$ fonksiyonu her yerde pozitiftir. $T$ sonsuzsa en küçük bir değeri yoktur.
 :::
 

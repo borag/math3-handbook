@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$\mathsf{ACA}_0$ teorisi reel sayılardan ve sonsuz ağaçlardan söz eder, $\mathsf{PA}$ etmez. Bu yüzden $\mathsf{ACA}_0$ çok daha güçlü görünür. Sayılar hakkında da daha çok şey bilir mi? Küme içermeyen bir cümle, örneğin asal sayılar hakkında bir iddia alın. Belki $\mathsf{ACA}_0$ onu kümeler üzerinden dolaylı bir yolla ispatlar, $\mathsf{PA}$ ise ispatlamaz.
+$\mathsf{ACA}_0$ teorisi gerçek sayılardan ve sonsuz ağaçlardan söz eder, $\mathsf{PA}$ etmez. Bu yüzden $\mathsf{ACA}_0$ çok daha güçlü görünür. Sayılar hakkında da daha çok şey bilir mi? Küme içermeyen bir cümle, örneğin asal sayılar hakkında bir iddia alın. Belki $\mathsf{ACA}_0$ onu kümeler üzerinden dolaylı bir yolla ispatlar, $\mathsf{PA}$ ise ispatlamaz.
 
 Bu olamaz. Nedeni birkaç satırlık bir kurmadır: $\mathsf{PA}$'nın verilen bir modeline kümeler ekleyebilir ve sayılarını olduğu gibi bırakabiliriz.
 
@@ -34,9 +34,9 @@ $M$, $\mathsf{PA}$'nın standart olmayan sayılar içeren bir modeli olsun. $0, 
 ::: proof {of=lem:soar-definable-sets}
 Modeller hakkında akıl yürütüyoruz. Her maddede $M$, $\mathsf{Q}$'nun bir modelidir. Demek ki kontrol edilecek iki şey vardır: kavrama ve $\mathcal{S}$'den parametreleri olan formüller için tümevarım.
 
-*2. ve 3. madde.* $A(n)$, $M$'den parametreleri ve $Z_1, \dots, Z_r \in \mathcal{S}$ küme parametreleri olan aritmetik bir formül olsun. $D_i$, $Z_i$'yi tanımlayan bir formül olsun. $A(n)$'deki her $t \in Z_i$ atomik formülünün yerine $D_i(t)$'yi koyun. Sonuç olan $A^*(n)$, $\mathcal{L}_A$'nın, 3. maddede $\mathcal{L}_A(X)$'in bir formülüdür. Örneğin $Z$, $M$'nin asallarının kümesi olsun. O zaman $\exists y \, ( y \in Z \wedge n = y + y )$, $D(y)$, “$y$ bir asal sayıdır” demek olmak üzere, $\exists y \, ( D(y) \wedge n = y + y )$ olur. $A^*(n)$ formülü, $A(n)$ ile aynı $n \in M$'ler için doğrudur. Demek ki $\{ n : A(n) \}$ kümesi $\mathcal{S}$'dedir ve bu, kavramadır. $A$ için tümevarım, $A^*$ için tümevarımla aynıdır ve bu, $\mathsf{PA}$'nın ya da $\mathsf{PA}(X)$'in bir aksiyomudur. 3. maddede $U$'yu $X(x)$ formülü tanımlar.
+*Madde 2 ve 3.* $A(n)$, $M$'den parametreleri ve $Z_1, \dots, Z_r \in \mathcal{S}$ küme parametreleri olan aritmetik bir formül olsun. $D_i$, $Z_i$'yi tanımlayan bir formül olsun. $A(n)$'deki her $t \in Z_i$ atomik formülünün yerine $D_i(t)$'yi koyun. Sonuç olan $A^*(n)$, $\mathcal{L}_A$'nın, 3. maddede $\mathcal{L}_A(X)$'in bir formülüdür. Örneğin $Z$, $M$'nin asallarının kümesi olsun. O zaman $\exists y \, ( y \in Z \wedge n = y + y )$, $D(y)$, “$y$ bir asal sayıdır” demek olmak üzere, $\exists y \, ( D(y) \wedge n = y + y )$ olur. $A^*(n)$ formülü, $A(n)$ ile aynı $n \in M$'ler için doğrudur. Demek ki $\{ n : A(n) \}$ kümesi $\mathcal{S}$'dedir ve bu, kavramadır. $A$ için tümevarım, $A^*$ için tümevarımla aynıdır ve bu, $\mathsf{PA}$'nın ya da $\mathsf{PA}(X)$'in bir aksiyomudur. 3. maddede $U$'yu $X(x)$ formülü tanımlar.
 
-*1. madde.* Aynı yerine koymayı kullanırız, ama şimdi formülün sınıfına dikkat etmeliyiz. Şunu iddia ediyoruz: $\mathcal{L}_2$'nin, $M$'den ve $\mathcal{S}$'den parametreleri olan her *sınırlı* $\theta$ formülü, $M$'de $\mathcal{L}_A$'nın hem bir $\Sigma_1$ formülüne hem bir $\Pi_1$ formülüne denktir. $\theta$ üzerinde tümevarım kullanırız.
+*Madde 1.* Aynı yerine koymayı kullanırız, ama şimdi formülün sınıfına dikkat etmeliyiz. Şunu iddia ediyoruz: $\mathcal{L}_2$'nin, $M$'den ve $\mathcal{S}$'den parametreleri olan her *sınırlı* $\theta$ formülü, $M$'de $\mathcal{L}_A$'nın hem bir $\Sigma_1$ formülüne hem bir $\Pi_1$ formülüne denktir. $\theta$ üzerinde tümevarım kullanırız.
 
 - Küme içermeyen atomik bir formül sınırlıdır, dolayısıyla iki sınıfa da aittir. $t \in Z$ için $Z$'yi tanımlayan iki formülü alın.
 - $\neg \theta$ için $\theta$'nın iki formülünü değilleyin. Bu, sınıfların yerini değiştirir.
@@ -63,9 +63,9 @@ $\mathsf{I}\Sigma_1$, $A$'yı ispatlıyorsa $\mathsf{RCA}_0$ da ispatlar, çünk
 :::
 
 ::: proof
-*1. madde.* $\mathsf{ACA}_0$'da her aritmetik formül için tümevarım vardır, dolayısıyla $\mathsf{PA}$'nın bütün aksiyomlarını ve onların bütün sonuçlarını ispatlar. $\mathsf{PA}$, $A$'yı ispatlamıyorsa $\mathsf{PA}$'nın, $A$'nın yanlış olduğu bir $M$ modelini alın. Lemmanın 2. maddesi gereğince $M$, tanımlanabilir alt kümeleriyle birlikte $\mathsf{ACA}_0$'ın bir modelidir. $A$ cümlesi yalnızca $M$'den söz eder, dolayısıyla hâlâ yanlıştır.
+*Madde 1.* $\mathsf{ACA}_0$'da her aritmetik formül için tümevarım vardır, dolayısıyla $\mathsf{PA}$'nın bütün aksiyomlarını ve onların bütün sonuçlarını ispatlar. $\mathsf{PA}$, $A$'yı ispatlamıyorsa $\mathsf{PA}$'nın, $A$'nın yanlış olduğu bir $M$ modelini alın. Lemmanın 2. maddesi gereğince $M$, tanımlanabilir alt kümeleriyle birlikte $\mathsf{ACA}_0$'ın bir modelidir. $A$ cümlesi yalnızca $M$'den söz eder, dolayısıyla hâlâ yanlıştır.
 
-*2. madde.* $\mathsf{ACA}_0$, $X$ parametreli bütün aritmetik formüller için tümevarımı, dolayısıyla $\mathsf{PA}(X)$'in aksiyomlarını ispatlar. Şimdi $\mathsf{PA}(X)$'in $A(X)$'i ispatlamadığını varsayalım. O zaman $\mathsf{PA}(X)$'in, onun yanlış olduğu bir $(M, U)$ modeli vardır. Lemmanın 3. maddesi, $\mathsf{ACA}_0$'ın $U \in \mathcal{S}$ olan bir $(M, \mathcal{S})$ modelini verir. Serbest $X$ değişkeninin değeri $U$ ise $A(X)$ bu modelde yanlıştır. Demek ki $\mathsf{ACA}_0$, $A(X)$'i ispatlamaz.
+*Madde 2.* $\mathsf{ACA}_0$, $X$ parametreli bütün aritmetik formüller için tümevarımı, dolayısıyla $\mathsf{PA}(X)$'in aksiyomlarını ispatlar. Şimdi $\mathsf{PA}(X)$'in $A(X)$'i ispatlamadığını varsayalım. O zaman $\mathsf{PA}(X)$'in, onun yanlış olduğu bir $(M, U)$ modeli vardır. Lemmanın 3. maddesi, $\mathsf{ACA}_0$'ın $U \in \mathcal{S}$ olan bir $(M, \mathcal{S})$ modelini verir. Serbest $X$ değişkeninin değeri $U$ ise $A(X)$ bu modelde yanlıştır. Demek ki $\mathsf{ACA}_0$, $A(X)$'i ispatlamaz.
 :::
 
 Hangi cümleler kapsanır? @thm:soar-rca-conservative teoreminde ve @thm:soar-aca-conservative teoreminin 1. maddesinde: serbest ya da bağlı küme değişkeni içermeyen *bütün* cümleler. Sayılar üzerindeki niceleyicilerin sayısı önemli değildir, dolayısıyla bu, $\Pi_2$ cümleleri üzerine bir teoremden fazlasıdır. Ama “sınırlı ve artan her dizinin bir limiti vardır” gibi, bir kümeden söz eden bir cümle kapsanmaz. $\mathsf{PA}$ onu yazamaz bile.

@@ -125,7 +125,7 @@ Birleşimlerine $\mathsf{S}_2$ ya da $\mathsf{T}_2$ denir. Onda dilimizin bütü
 Teorilerin merdiveni. $\mathsf{S}^i_2$'den $\mathsf{T}^i_2$'ye her adım formülleri olduğu gibi bırakır ve tümevarımı uzatır. $\mathsf{T}^i_2$'den $\mathsf{S}^{i + 1}_2$'ye her adım bir niceleyici ekler ve tümevarımı yeniden kısaltır. Hiçbir adım için, bir teorem ekleyip eklemediği bilinmiyor.
 :::
 
-Bölüm 8'deki $\mathsf{I}\Sigma_n$ merdiveninde her adım kesindir (@thm:frag-strict). Burada hiç kimse bunu hiçbir adım için bilmiyor ve @sec:barm-complexity buna nelerin bağlı olduğunu açıklar.
+Bölüm 8'deki $\mathsf{I}\Sigma_n$ merdiveninde her adım kesin kapsamadır (@thm:frag-strict). Burada hiç kimse bunu hiçbir adım için bilmiyor ve @sec:barm-complexity buna nelerin bağlı olduğunu açıklar.
 
 ::: check chk:barm-theories
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Kümeler hakkındaki iddiaları karşılaştırmak için, hepsinin yazılabildiği tek bir dile ihtiyacımız vardır. Bu dil sayılardan ve sayı kümelerinden söz etmeli, başka hiçbir şeyden söz etmemelidir. Fonksiyonlar, kesirler, reel sayılar ve ağaçlar kodlanacaktır.
+Kümeler hakkındaki iddiaları karşılaştırmak için, hepsinin yazılabildiği tek bir dile ihtiyacımız vardır. Bu dil sayılardan ve sayı kümelerinden söz etmeli, başka hiçbir şeyden söz etmemelidir. Fonksiyonlar, kesirler, gerçek sayılar ve ağaçlar kodlanacaktır.
 
 ## İki tür değişken
 
@@ -87,25 +87,25 @@ $\mathsf{RCA}_0$'da çalışalım ve $k$'yi sabitleyelim. Bir $c < 2^k$ sayısı
 $\forall n < k \, ( n \in D_c \rightarrow A(n) )$ ise $c < 2^k$ sayısına *güvenli* diyelim. Bu bir $\Sigma^0_1$ formülüdür, çünkü sınırlı bir niceleyici önde durabilir (@lem:frag-bounded). 0 sayısı güvenlidir. En büyük bir güvenli sayı vardır: @thm:frag-induction-least gereğince, $2^k - 1 - e$ güvenli olacak biçimdeki en küçük $e$'yi alın. $c$ en büyük güvenli sayı olsun. $A(n)$'yi sağlayan ve $n \notin D_c$ olan bir $n < k$ olsaydı, $c + 2^n$ güvenli ve daha büyük olurdu. Demek ki $D_c = \{ n < k : A(n) \}$'dir. $n \in D_c$ formülü, $c$ parametresiyle $\Delta^0_1$'dir, dolayısıyla küme vardır.
 :::
 
-## Reel sayılar
+## Gerçek sayılar
 
-Bir $\pm \frac{a}{b}$ kesri bir sayıyla kodlanır; kesirlerin toplamları, çarpımları ve karşılaştırmaları ilkel özyinelemelidir. Bir reel sayı sonsuz miktarda bilgi gerektirir. Ona sabit bir hızla yaklaşan bir kesir dizisi alırız.
+Bir $\pm \frac{a}{b}$ kesri bir sayıyla kodlanır; kesirlerin toplamları, çarpımları ve karşılaştırmaları ilkel özyinelemelidir. Bir gerçek sayı sonsuz miktarda bilgi gerektirir. Ona sabit bir hızla yaklaşan bir kesir dizisi alırız.
 
-::: definition def:soar-real (Reel sayılar) {lean="none: planned for the Lean module of this chapter, and not yet done"}
-Bir *reel sayı*, sayılardan rasyonel sayılara giden ve şunu sağlayan bir $q$ fonksiyonudur:
-$$ |q_k - q_i| \le 2^{-k} \quad \text{şu koşulla: } k \le i . $$
-$x$ ve $y$, $q$ ve $r$ ile verilen reel sayılar olsun. O zaman $x = y$, $\forall k \; |q_k - r_k| \le 2^{-k + 1}$ demektir ve $x < y$, $\exists k \; r_k - q_k > 2^{-k + 1}$ demektir. $\neg \, (y < x)$ için $x \le y$ yazarız. Bir $a$ rasyonel sayısı aynı zamanda sabit $a, a, a, \dots$ dizisidir.
+::: definition def:soar-real (Gerçek sayılar) {lean="none: planned for the Lean module of this chapter, and not yet done"}
+Bir *gerçek sayı*, sayılardan rasyonel sayılara giden ve şunu sağlayan bir $q$ fonksiyonudur:
+$$ |q_k - q_i| \le 2^{-k} \quad \text{bütün şu değerler için: } k \le i . $$
+$x$ ve $y$, $q$ ve $r$ ile verilen gerçek sayılar olsun. O zaman $x = y$, $\forall k \; |q_k - r_k| \le 2^{-k + 1}$ demektir ve $x < y$, $\exists k \; r_k - q_k > 2^{-k + 1}$ demektir. $\neg \, (y < x)$ için $x \le y$ yazarız. Bir $a$ rasyonel sayısı aynı zamanda sabit $a, a, a, \dots$ dizisidir.
 :::
 
 $q_k$'yi, hatası en çok $2^{-k}$ olan bir değer olarak düşünün. $q_k$ ve $r_k$ değerleri tek bir sayıya ait olsalar bile $2^{-k + 1}$ kadar farklı olabilir. Daha çok farklıysalar hangi sayının daha büyük olduğunu biliriz.
 
 Demek ki $x < y$ bir $\Sigma^0_1$ formülüdür. Doğruysa sonlu bir hesap bunu gösterir. Ama $x \le y$ ve $x = y$, $\Pi^0_1$'dir. İki dizinin hiçbir sonlu parçası onları ispatlamaz. $\mathsf{RCA}_0$'daki bir ispatın ne yapabileceğini bu fark belirleyecektir.
 
-::: example ex:soar-two-zeros (İki küme, bir reel sayı)
-$0, 0, 0, \dots$ dizisi bir reel sayıdır; $1, \frac{1}{2}, \frac{1}{4}, \dots, 2^{-k}, \dots$ dizisi de öyledir, çünkü $k \le i$ için $2^{-k} - 2^{-i} \le 2^{-k}$'dir. Bunlar farklı ikili kümeleridir. Reel sayı olarak eşittirler, çünkü $|0 - 2^{-k}| \le 2^{-k + 1}$'dir. Demek ki “eşit reel sayılar”, “eşit kümeler” anlamına gelmez.
+::: example ex:soar-two-zeros (İki küme, bir gerçek sayı)
+$0, 0, 0, \dots$ dizisi bir gerçek sayıdır; $1, \frac{1}{2}, \frac{1}{4}, \dots, 2^{-k}, \dots$ dizisi de öyledir, çünkü $k \le i$ için $2^{-k} - 2^{-i} \le 2^{-k}$'dir. Bunlar farklı ikili kümeleridir. Gerçek sayı olarak eşittirler, çünkü $|0 - 2^{-k}| \le 2^{-k + 1}$'dir. Demek ki “eşit gerçek sayılar”, “eşit kümeler” anlamına gelmez.
 :::
 
-Bir $x_0, x_1, \dots$ reel sayı dizisi, $(n, k)$'deki değeri $x_n$'nin $k$ numaralı kesri olan, iki argümanlı tek bir fonksiyondur. Her $k$ için, bütün $i \ge n$'lerde $|x - x_i| \le 2^{-k}$ olacak biçimde bir $n$ varsa dizinin *limiti* $x$'tir. @eq:soar-specker içindeki $c_0, c_1, \dots$ dizisi $\mathsf{RCA}_0$'da vardır. Limiti ise başka bir konudur ve bunu görmek için modellere ihtiyacımız vardır.
+Bir $x_0, x_1, \dots$ gerçek sayı dizisi, $(n, k)$'deki değeri $x_n$'nin $k$ numaralı kesri olan, iki argümanlı tek bir fonksiyondur. Her $k$ için, bütün $i \ge n$'lerde $|x - x_i| \le 2^{-k}$ olacak biçimde bir $n$ varsa dizinin *limiti* $x$'tir. @eq:soar-specker içindeki $c_0, c_1, \dots$ dizisi $\mathsf{RCA}_0$'da vardır. Limiti ise başka bir konudur ve bunu görmek için modellere ihtiyacımız vardır.
 
 ::: check chk:soar-language
 

@@ -10,7 +10,7 @@ $x$'ten başlar ve yalnızca toplayıp çarpabilirseniz bir sayı ne kadar büy�
 
 ## Uzunluklar
 
-Bu kısımda, kâğıt üzerindeki gibi, ondalık basamakları sayıyoruz. $x$'in beş basamağı olsun. O zaman $x \cdot x$'in en çok on basamağı vardır. $x \cdot x \cdot x$ çarpımının en çok on beş basamağı vardır ve iki sayının toplamının basamak sayısı, uzun olanınkinden en çok bir fazladır. Demek ki $x$'ten $+$ ve $\cdot$ ile yapılan bir terim, $x$'i en çok sabit bir çarpan ve bir sabit kadar uzatır. Sabitler terime bağlıdır, $x$'e bağlı değildir.
+Bu kısımda, kâğıt üzerindeki gibi, ondalık basamakları sayıyoruz. $x$'in beş basamağı olsun. O zaman $x \cdot x$'in en çok on basamağı vardır. $x \cdot x \cdot x$ çarpımının en çok on beş basamağı vardır ve iki sayının toplamının basamak sayısı, uzun olanınkinden en çok bir fazladır. Demek ki $x$'ten $+$ ve $\cdot$ ile yapılan bir terimin uzunluğu, en çok $x$'in uzunluğunun sabit bir katı artı bir sabittir. Sabitler terime bağlıdır, $x$'e bağlı değildir.
 
 Peki $2^x$? $x = 99\,999$ için 30 103 basamağı vardır. On basamaklı bir $x$ için üç milyardan fazla basamağı olabilir. Bunu hiçbir sabit çarpan açıklamaz.
 
