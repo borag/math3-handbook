@@ -12,7 +12,7 @@ $\Gamma$, $\gamma(s) = e^{is}$ ile birim çember olsun. $n \ge 0$ için $\tau^n$
 $$ S e^{ins} = \begin{cases} e^{ins} & \text{eğer } n \ge 0 , \\ -e^{ins} & \text{eğer } n < 0 . \end{cases} $$ {#eq:plem-circle}
 Burada çember üzerindeki fonksiyonları $s$'nin fonksiyonları olarak yazıyoruz. $S$, Fourier serileri üzerinde, değerleri 1 ve $-1$ olan bir çarpan olarak etki eder. $L^2$ normunu değiştirmez ve bu bize $L^2$ teorisini verecektir. Önce $S$'yi parametreyle yazalım. $\tau = e^{i\sigma}$ ve $t = e^{is}$ için
 $$ \frac{d\tau}{\tau - t} = \frac{i e^{i\sigma}}{e^{i\sigma} - e^{is}} \, d\sigma = \frac{i e^{i(\sigma - s)/2}}{e^{i(\sigma - s)/2} - e^{-i(\sigma - s)/2}} \, d\sigma = \frac12 \left( \cot \frac{\sigma - s}{2} + i \right) d\sigma . $$ {#eq:plem-cot}
-$\cot \frac{\sigma - s}{2}$ fonksiyonuna **Hilbert çekirdeği** (Hilbert kernel) denir. $\sigma - s$'ye göre periyodik ve tektir ve 0'ın yakınında $\frac{2}{\sigma - s}$ gibidir.
+$\cot \frac{\sigma - s}{2}$ fonksiyonuna **Hilbert çekirdeği** (Hilbert kernel) denir. $\sigma - s$'nin periyodik bir tek fonksiyonudur ve 0'ın yakınında $\frac{2}{\sigma - s}$ gibidir.
 
 ::: proposition prop:plem-hilbert-kernel (Hilbert çekirdeği) {lean="none: Mathlib has no principal value integrals"}
 $0 < \alpha \le 1$ olmak üzere $\varphi \in C^\alpha(\Gamma)$ ile $f(\sigma) = \varphi(\gamma(\sigma))$ olsun. Esas değerler $|\sigma - s| \le \varepsilon$ boşluğuyla alınır.
@@ -47,10 +47,10 @@ Solda: çemberin $\frac12 \cot \frac u2$ çekirdeği, $u = \sigma - s$'nin fonks
 
 ## Bir kuadratür kuralı
 
-Tekilliği tek fonksiyon gibi olan bir esas değeri, tekil noktanın çevresinde simetrik duran düğümlerle hesaplamak kolaydır: büyük terimler çiftler hâlinde birbirini götürür. $j - i$'nin tek olduğu $\sigma_j = \frac{2\pi j}{n}$ düğümleri $\sigma_i$ çevresinde simetrik durur ve $\sigma_i$ bunlardan biri değildir.
+Tekilliği tek fonksiyon gibi olan bir esas değeri, tekil noktanın çevresinde simetrik duran düğümlerle hesaplamak kolaydır: büyük terimler çiftler hâlinde birbirini götürür. $j - i$'nin tek sayı olduğu $\sigma_j = \frac{2\pi j}{n}$ düğümleri $\sigma_i$ çevresinde simetrik durur ve $\sigma_i$ bunlardan biri değildir.
 
 ::: algorithm alg:plem-singular (Eşit adımlarda tekil operatör)
-Girdi: `c` eğrisi, `phi` yoğunluğu ve bir $n$ çift sayısı. Çıktı: $n$ tane $\gamma \big( \frac{2\pi i}{n} \big)$ noktasında $S\varphi$'nin yaklaşık değerleri. Kural, $i$ noktası için, $j - i$'nin tek olduğu $j$ düğümlerini $\frac{4\pi}{n}$ ağırlığıyla kullanır. Bu, `examples/N24/cauchy` paketinin `S` fonksiyonudur.
+Girdi: `c` eğrisi, `phi` yoğunluğu ve bir $n$ çift sayısı. Çıktı: $n$ tane $\gamma \big( \frac{2\pi i}{n} \big)$ noktasında $S\varphi$'nin yaklaşık değerleri. Kural, $i$ noktası için, $j - i$'nin tek sayı olduğu $j$ düğümlerini $\frac{4\pi}{n}$ ağırlığıyla kullanır. Bu, `examples/N24/cauchy` paketinin `S` fonksiyonudur.
 
 ```go file=examples/N24/cauchy/cauchy.go region=singular
 h := 2 * math.Pi / float64(n)

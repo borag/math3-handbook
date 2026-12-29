@@ -35,7 +35,7 @@ burada $B$, $x$'e bağlı değildir. $u = yv$ değişken değiştirmesi birinci 
 
 *Madde 2.* $H_\varepsilon$, @prop:plch-principal-value içindeki operatör olsun. $\tau = x - y$ ile
 $$ H_\varepsilon \varphi(x) = \frac1\pi \int_{\varepsilon < |y| < 1/\varepsilon} \frac{\varphi(x - y)}{y} \, dy = -\frac1\pi \int_{\varepsilon < |\tau - x| < 1/\varepsilon} \frac{\varphi(\tau)}{\tau - x} \, d\tau \to -\frac1\pi \cdot \pi i \, (S\varphi)(x) = -i \, (S\varphi)(x) $$
-ve bu her $x$ için doğrudur. @prop:plch-principal-value gereğince $f \in L^1 \cap L^2$ için $L^2$'de $H_\varepsilon f \to Hf$'dir. İspatı, $H_\varepsilon$'un, Fourier dönüşümü 2 ile sınırlı olan integrallenebilir bir fonksiyonla konvolüsyon olduğunu gösterir. Demek ki bütün $f \in L^2(\mathbb{R})$'ler için $\lVert H_\varepsilon f \rVert_2 \le 2 \lVert f \rVert_2$'dir. $L^1 \cap L^2$ yoğun olduğundan her $f \in L^2(\mathbb{R})$ için $L^2$'de $H_\varepsilon f \to Hf$'dir. Bir alt dizi hemen hemen her yerde yakınsar, dolayısıyla hemen hemen her yerde $H\varphi = -i S\varphi$'dir. @thm:plch-hilbert-unitary gereğince $H$ üniterdir ve $H^2 = -I$'dır. Demek ki $iH$ üniterdir ve $(iH)^2 = I$'dır.
+ve bu her $x$ için doğrudur. @prop:plch-principal-value gereğince $f \in L^1 \cap L^2$ için $L^2$'de $H_\varepsilon f \to Hf$'dir. İspatı, $H_\varepsilon$'un, Fourier dönüşümü 2 ile sınırlı olan integrallenebilir bir fonksiyonla evrişim olduğunu gösterir. Demek ki bütün $f \in L^2(\mathbb{R})$'ler için $\lVert H_\varepsilon f \rVert_2 \le 2 \lVert f \rVert_2$'dir. $L^1 \cap L^2$ yoğun olduğundan her $f \in L^2(\mathbb{R})$ için $L^2$'de $H_\varepsilon f \to Hf$'dir. Bir alt dizi hemen hemen her yerde yakınsar, dolayısıyla hemen hemen her yerde $H\varphi = -i S\varphi$'dir. @thm:plch-hilbert-unitary gereğince $H$ üniterdir ve $H^2 = -I$'dır. Demek ki $iH$ üniterdir ve $(iH)^2 = I$'dır.
 :::
 
 Fourier tarafında $H$, $-i \operatorname{sgn} \xi$ ile çarpar ve dolayısıyla $S$, $\operatorname{sgn} \xi$ ile çarpar. Bu, $S$'nin katsayıları $n \ge 0$ için 1 ile, $n < 0$ için $-1$ ile çarptığı çember üzerindeki resmin aynısıdır.
@@ -46,14 +46,14 @@ $\psi \in L^2(\mathbb{R}) \cap C^\alpha(\mathbb{R})$ olsun, örneğin kompakt de
 $$ \lim_{\varepsilon \to 0+} \int_{-\infty}^\infty \frac{\psi(x)}{x \mp i\varepsilon} \, dx = \operatorname{PV} \int_{-\infty}^\infty \frac{\psi(x)}{x} \, dx \pm \pi i \, \psi(0) . $$ {#eq:plem-i-zero}
 Fizikçiler bunu çekirdekler arasında bir eşitlik olarak yazar:
 $$ \frac{1}{x \mp i0} = \operatorname{PV} \frac1x \pm \pi i \, \delta(x) . $$ {#eq:plem-dirac}
-Burada $\delta$, [[dirac-delta-distribution|Dirac delta]]sıdır. Eşitlik, böyle her $\psi$ fonksiyonu için @eq:plem-i-zero demektir, daha fazlası değil. @eq:plem-line-kernel içindeki resim iki terimi de gösterir. $\frac{1}{x - i\varepsilon}$'un gerçek kısmı tektir ve 0'dan uzakta $\frac1x$ gibi görünür. Sanal kısım, alanı $\pi$ olan bir tepedir (@fig:plem-line).
+Burada $\delta$, [[dirac-delta-distribution|Dirac delta]]sıdır. Eşitlik, böyle her $\psi$ fonksiyonu için @eq:plem-i-zero demektir, daha fazlası değil. @eq:plem-line-kernel içindeki resim iki terimi de gösterir. $\frac{1}{x - i\varepsilon}$'un gerçek kısmı bir tek fonksiyondur ve 0'dan uzakta $\frac1x$ gibi görünür. Sanal kısım, alanı $\pi$ olan bir tepedir (@fig:plem-line).
 
 ::: figure fig:plem-line {fig=n24-plem-line width=0.95}
 $\varepsilon = 0.4$, $0.2$ ve $0.1$ için $\frac{1}{x - i\varepsilon}$'un $\frac{x}{x^2 + \varepsilon^2}$ gerçek kısmı (solda) ve $\frac{\varepsilon}{x^2 + \varepsilon^2}$ sanal kısmı (sağda).
 :::
 
 ::: example ex:plem-gauss (Bir Gauss fonksiyonuna karşı)
-$\psi(x) = e^{-x^2}$ olsun. O zaman $\frac{\psi(x)}{x}$ tektir, dolayısıyla esas değeri 0'dır ve $\psi(0) = 1$'dir. Demek ki
+$\psi(x) = e^{-x^2}$ olsun. O zaman $\frac{\psi(x)}{x}$ bir tek fonksiyondur, dolayısıyla esas değeri 0'dır ve $\psi(0) = 1$'dir. Demek ki
 $$ \lim_{\varepsilon \to 0+} \int_{-\infty}^\infty \frac{e^{-x^2}}{x - i\varepsilon} \, dx = \pi i . $$
 $\varepsilon = 0.1$, $0.01$ ve $0.001$ için bir program $2.81630 i$, $3.10646 i$ ve $3.13805 i$ verir; $\pi = 3.14159$'dur. Hata $2 \sqrt\pi \, \varepsilon$'a yakındır.
 :::

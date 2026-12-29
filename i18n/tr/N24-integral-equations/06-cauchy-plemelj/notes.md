@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Yulian Sokhotski, 1873'te St. Petersburg'daki doktora tezinde Cauchy integrallerini inceledi ve orada, bir eğrinin iki tarafındaki limitleri için formülleri buldu [@oconnor2007so]. 1908'de Josip Plemelj formülleri kısa bir makalede yayımladı [@plemelj1908] ve onları, Riemann'ın diferansiyel denklemler üzerine bir problemi için kullandı. Bu yüzden formüller iki adı da taşır ve İngilizce kitapların çoğu onlara Plemelj formülleri der.
+Yulian Sokhotski, 1873'te St. Petersburg'daki doktora tezinde Cauchy integrallerini inceledi ve orada, bir eğrinin iki tarafındaki limitleri için formülleri buldu [@oconnor2007so]. 1908'de Josip Plemelj formülleri kısa bir makalede yayımladı [@plemelj1908] ve onları, Riemann'ın diferansiyel denklemler üzerine bir problemi için kullandı. Bu yüzden formüller iki adı da taşır ve birçok İngilizce kitap onlara Plemelj formülleri der.
 
 Ivan Privalov, Cauchy integrallerinin sınır değerleri üzerine sonuçlarını 1918'de çıkan “Cauchy İntegrali” adlı bir monografide topladı [@oconnor2010pr]. $S$'nin Hölder sınıflarını koruduğunu söyleyen teorem onun adını taşır.
 
@@ -20,7 +20,7 @@ Marcel Riesz 1928'de, eşlenik fonksiyonun $1 < p < \infty$ için $L^p$ üzerind
 
 $S^2 = I$ olan $S$ operatörü, Bölüm 7'deki $a\varphi + bS\varphi = f$ tekil integral denklemlerinin ana parçasıdır. $P_+$ ve $P_-$ izdüşümleri ve @sec:plem-circle kısmındaki kompakt farklar orada araçlardır. İnce kanat ve çatlaklar için eğri bir yaydır ve @sec:plem-arcs kısmındaki, uçlardaki davranış gerekir.
 
-Bölüm 8'de formüller sınır değer problemlerini çözer. Verilen bir sıçraması ya da $\Phi^+$ ile $\Phi^-$'nin verilen bir bölümü olan bir holomorf $\Phi$ fonksiyonu aranır. Logaritma ikinci problemi birincisine dönüştürür ve @thm:plem-sokhotski-plemelj çözümü verir.
+Bölüm 8'de formüller sınır değer problemlerini çözer. Verilen bir sıçraması ya da $\Phi^+$ ile $\Phi^-$'nin verilen bir oranı olan bir holomorf $\Phi$ fonksiyonu aranır. Logaritma ikinci problemi birincisine dönüştürür ve @thm:plem-sokhotski-plemelj çözümü verir.
 
 Fizikte $\frac{1}{x - i0} = \operatorname{PV} \frac1x + \pi i \delta$ formülü, küçük bir sönümün 0'a gittiği her yerde ortaya çıkar. O zaman @cor:plem-half-plane bir dağılma (dispersiyon) bağıntısı adını alır: ışığın kırılmasını soğurulmasından hesaplar.
 

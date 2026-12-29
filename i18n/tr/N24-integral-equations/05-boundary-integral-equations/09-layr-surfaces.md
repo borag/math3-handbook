@@ -79,7 +79,7 @@ Demek ki $|k(x, y)|$'nin $y$ üzerinden integrali, bütün $x$'ler için en çok
 $$ \frac{|n(x_0) - n(y)|}{4\pi |x - y|^2} \le \frac{C r}{\pi r^2} = \frac{C}{\pi r} . $$
 Sınırlı değildir, ama @eq:layr-surface-ball gereğince $r < \eta$ olan noktalar en çok bir sabit çarpı $\eta$ verir. İspatın kalanı aynıdır.
 
-*Madde 3.* Sınırlar, $|x| \ge 2 \max_\Gamma |y|$ için $\Phi(x - y) \le \frac{1}{2\pi|x|}$ ve $|\nabla\Phi(x - y)| \le \frac{1}{\pi |x|^2}$ olmasından çıkar. $D$'nin çekirdeği ve onun gradyanı, $\frac{1}{|x|}$ mertebesinden bir çarpan kadar daha küçüktür.
+*Madde 3.* Sınırlar, $|x| \ge 2 \max_\Gamma |y|$ için $\Phi(x - y) \le \frac{1}{2\pi|x|}$ ve $|\nabla\Phi(x - y)| \le \frac{1}{\pi |x|^2}$ olmasından çıkar. $D$'nin çekirdeği ve onun gradyanı, bunlara göre $\frac{1}{|x|}$ mertebesinden bir çarpan daha içerir.
 
 Uzayda bir [maksimum ilkesi]{.idx} gerekir. $W$ sınırlı ve açık olsun; $v$ gerçek, $W$'nin kapanışında sürekli ve $W$'de harmonik olsun. $\varepsilon > 0$ için $v + \varepsilon|x|^2$ fonksiyonunun Laplasyeni $6\varepsilon > 0$'dır. $W$'deki bir maksimumda eksenler yönündeki bütün ikinci türevler en çok 0 olurdu. Demek ki maksimumu sınırdadır ve $\varepsilon \to 0$ aynısını $v$ için verir. Özel olarak, sınırda $v = 0$ ise $v = 0$'dır. Aynısı, $\Omega'$'da olan, $\Gamma$ üzerinde 0 olan ve sonsuzda 0'a yakınsayan bir fonksiyon için de doğrudur: $\Omega'$'nın büyük bir yuvarın içindeki parçasını kullanın.
 
@@ -168,7 +168,7 @@ burada $\omega$, bu fonksiyonla çarpmayı gösterir.
 
 *Sıfır uzayı.* $\widetilde K\varphi = \frac12\varphi$ olsun. Çekirdek gerçektir, dolayısıyla $\varphi$'nin gerçek olduğunu varsayabiliriz. $M = \max|\varphi|$ olsun ve $M > 0$ olduğunu ve bir $x$'te $\varphi(x) = M$ olduğunu varsayın; değilse $-\varphi$'yi alın. Kare dışbükeydir, dolayısıyla $-2k(x, y) \ge 0$'dır. Önce $x$'in bir köşe olmadığını varsayın. O zaman
 $$ -M = -2(\widetilde K\varphi)(x) = \int_\Gamma \big( {-2k(x, y)} \big) \, \varphi(y) \, ds(y) $$
-$\varphi$'nin, öteki üç kenar üzerinde pozitif olan bir ağırlıkla ortalamasıdır. Demek ki bu üç kapalı kenar üzerinde $\varphi = -M$'dir. Şimdi karşı kenarın iç kısmında bir $x'$ noktası alın. $\varphi(x') = -M$'dir ve $-\varphi$ için aynı nedenle $\varphi$ fonksiyonu, ona komşu iki kenar üzerinde $M$'dir. Bu bir çelişkidir. $x = P$ bir köşeyse
+$\varphi$'nin, öteki üç kenar üzerinde pozitif olan bir ağırlıkla ortalamasıdır. Demek ki bu üç kapalı kenar üzerinde $\varphi = -M$'dir. Şimdi karşı kenarın iç kısmında bir $x'$ noktası alın. $\varphi(x') = -M$'dir ve $-\varphi$ için aynı nedenle $\varphi$ fonksiyonu, bu kenara komşu iki kenar üzerinde $M$'dir. Bu bir çelişkidir. $x = P$ bir köşeyse
 $$ -M = -2(\widetilde K\varphi)(P) = \tfrac12 \varphi(P) + \int_\Gamma \big( {-2k(P, y)} \big) \, \varphi(y) \, ds(y) \ge \tfrac12 M - \tfrac12 M = 0 , $$
 çünkü integraldeki ağırlığın toplamı $\frac12$'dir. Bu da bir çelişkidir. Demek ki $\varphi = 0$'dır.
 

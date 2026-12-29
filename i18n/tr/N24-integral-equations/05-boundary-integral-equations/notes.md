@@ -24,6 +24,6 @@ Lipschitz bölgelerinde maksimum normu ile $L^2(\Gamma)$ uzayı farklı davranı
 
 ## Başka kitaplar
 
-[@kress2014, Bölüm 6] potansiyel teorisi, [@kress2014, Bölüm 7] tekil sınır integral denklemleri üzerinedir. [@kellogg1929], uzaydaki potansiyeller için klasik kitaptır. 6. bölümünde potansiyellerin bir yüzeydeki limitleri, 11. bölümünde integral denklemleri vardır. [@kral1980], sınırı genel olan bölgeler üzerinedir.
+[@kress2014, Bölüm 6] potansiyel teorisi, [@kress2014, Bölüm 7] tekil sınır integral denklemleri üzerinedir. [@kellogg1929], uzaydaki potansiyeller için klasik kitaptır. Bu kitapta Bölüm 6'da potansiyellerin bir yüzeydeki limitleri, Bölüm 11'de integral denklemleri vardır. [@kral1980], sınırı genel olan bölgeler üzerinedir.
 
 Mathlib'de [@mathlib2026], bir kümenin bir komşuluğunda harmonik olan bir fonksiyon `InnerProductSpace.HarmonicOnNhd`'dir. Kompakt bir operatör için `IsCompactOperator.hasEigenvalue_or_mem_resolventSet`, bir $\lambda \ne 0$ sayısının bir özdeğer olduğunu ya da rezolvent kümesinde olduğunu söyler. Mathlib'de iç bölgesiyle birlikte kapalı eğriler, tabaka potansiyelleri ve sıçrama bağıntıları yoktur. Logaritmik kapasite de yoktur.

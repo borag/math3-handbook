@@ -63,7 +63,7 @@ Birinci kesir, $\infty$'daki değeri 0 olmak üzere dış bölgede, ikincisi $D$
 :::
 
 ::: pitfall pit:plem-infinity (Sonsuzdaki değer)
-1 sabiti, dış bölgedeki bir holomorf fonksiyonun sınır değeridir, ama $S1 = 1$'dir, $-1$ değildir. $\infty$'daki limitin 0 olması koşulu atılamaz. O olmadan $\varphi = \Phi^+ - \Phi^-$ ayrılışı, yalnızca iki fonksiyona da eklenen ortak bir sabit farkıyla tektir.
+1 sabiti, dış bölgedeki bir holomorf fonksiyonun sınır değeridir, ama $S1 = 1$'dir, $-1$ değildir. $\infty$'daki limitin 0 olması koşulu atılamaz. O olmadan $\varphi = \Phi^+ - \Phi^-$ ayrışımı, yalnızca iki fonksiyona da eklenen ortak bir sabit farkıyla tektir.
 :::
 
 ## Devrik operatör

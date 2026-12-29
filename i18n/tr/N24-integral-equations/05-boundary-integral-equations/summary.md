@@ -19,7 +19,7 @@ Bütün ifadelerde $\Gamma$, düzlemde $C^2$ sınıfından bir kapalı eğri, $n
 - $S_0K' = KS_0$'dır ve $K'$, integrali 0 olan yoğunluklar üzerinde $\int_\Gamma \varphi \, \overline{S_0\psi} \, ds$ iç çarpımı için simetriktir (@thm:layr-symmetrization).
 - $K$'nin özdeğerleri gerçektir ve $[-\frac12, \frac12)$'dedir; $-\frac12$ basittir (@thm:layr-spectrum). Bir elips için bunlar $-\frac12$ ve $n \ge 1$ için $\pm\frac12 \big( \frac{a - b}{a + b} \big)^n$'dir; $a = b$ için ayrıca 0'dır (@prop:layr-ellipse).
 - $m(f) = \int_\Gamma f\psi_0 \, ds$ ile çözüm $\varphi = -m(f) - 2\sum_{j \ge 0} (2K)^j (f - m(f))$'dir ve seri bir geometrik seri gibi yakınsar (@thm:layr-neumann-series).
-- $\mathbb{R}^3$'te $C^2$ sınıfından bir kapalı yüzey üzerinde aynı denklemler $\frac{1}{4\pi|x|}$ ile geçerlidir ve kapasite için bir ayrık durum yoktur (@thm:layr-surface). Bir eğrinin köşesinde $K$ kompakt değildir, ama bir kare için $\frac12 - \widetilde K$ hâlâ bir Fredholm operatörüdür ve tersinirdir (@prop:layr-square).
+- $\mathbb{R}^3$'te $C^2$ sınıfından bir kapalı yüzey üzerinde aynı denklemler $\frac{1}{4\pi|x|}$ ile geçerlidir ve kapasite için bir istisna yoktur (@thm:layr-surface). Bir eğrinin köşesinde $K$ kompakt değildir, ama bir kare için $\frac12 - \widetilde K$ hâlâ bir Fredholm operatörüdür ve tersinirdir (@prop:layr-square).
 
 ## Semboller
 

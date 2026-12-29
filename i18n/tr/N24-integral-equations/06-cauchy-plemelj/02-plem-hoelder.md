@@ -65,7 +65,7 @@ $$ \lVert \varphi \rVert_\alpha = \sup_{t} |\varphi(t)| + \sup_{t \ne \tau} \fra
 Demek ki bunlar $\Gamma$ üzerindeki [[holder-continuous|Hölder sürekli]] fonksiyonlardır. $\alpha = 1$ için Lipschitz fonksiyonlarıdır. Dikkat edin, burada $C^1(\Gamma)$, sürekli türevli fonksiyonların sınıfı değil, Lipschitz fonksiyonlarının sınıfıdır. Dört olguyu belirtelim.
 
 - @lem:plem-chord-arc gereğince $\varphi \in C^\alpha(\Gamma)$ olması için ancak ve ancak $f(s) = \varphi(\gamma(s))$ bir $B$ için $|f(s) - f(\sigma)| \le B \, |s - \sigma|^\alpha$'yı sağlamalıdır. Bu özellikteki en küçük $B$ ile $\sup |f|$ birlikte, $\lVert \varphi \rVert_\alpha$'ya denk bir norm verir. Özel olarak, sürekli bir $f'$ türevi olan bir fonksiyon $C^1(\Gamma)$'dadır.
-- $\varphi$ sınırlıysa, koşulu bir $\delta > 0$ ile $|t - \tau| \le \delta$ için kontrol etmek yeter. $|t - \tau| > \delta$ için bölüm en çok $2 \delta^{-\alpha} \sup |\varphi|$'dir.
+- $\varphi$ sınırlıysa, koşulu bir $\delta > 0$ ile $|t - \tau| \le \delta$ için kontrol etmek yeter. $|t - \tau| > \delta$ için oran en çok $2 \delta^{-\alpha} \sup |\varphi|$'dir.
 - $\alpha < \beta$ ise $C^\beta(\Gamma) \subseteq C^\alpha(\Gamma)$'dır, çünkü $\Gamma$'nın çapına bağlı bir $A'$ sayısıyla $|t - \tau|^\beta \le A' |t - \tau|^\alpha$'dır.
 - $\lVert \varphi\psi \rVert_\alpha \le \lVert \varphi \rVert_\alpha \lVert \psi \rVert_\alpha$'dır. Bu norm için bir Cauchy dizisi düzgün yakınsar ve limiti $C^\alpha(\Gamma)$'dadır, dolayısıyla $C^\alpha(\Gamma)$ bir Banach uzayıdır.
 
@@ -98,7 +98,7 @@ Son ifade için $\delta = |t - t'|$ ve $|t - \tau| \ge 2\delta$ olsun. $t = \gam
 
 @def:fdet-weak içindeki [[weakly-singular-kernel|zayıf tekilliği olan çekirdekler]] @eq:plem-weak-kernel içindeki birinci sınırı sağlar. $k(t, \tau) = \log |t - \tau|$ logaritması, $\lambda = 1$ ve her $\beta > 0$ ile iki sınırı da sağlar. Demek ki her $\mu < 1$ için $C^\mu(\Gamma)$'da fonksiyonlar verir.
 
-::: example ex:plem-commutator (Farkların bir bölümü)
+::: example ex:plem-commutator (İki farkın oranı)
 $0 < \alpha < 1$ ile $b \in C^\alpha(\Gamma)$ ve $k(t, \tau) = \frac{b(\tau) - b(t)}{\tau - t}$ olsun. O zaman $|k(t, \tau)| \le \lVert b \rVert_\alpha |\tau - t|^{\alpha - 1}$'dir, dolayısıyla $\beta = 1 - \alpha$'dır. İki $t$, $t'$ noktası için
 $$ k(t, \tau) - k(t', \tau) = \frac{b(t') - b(t)}{\tau - t} + (b(\tau) - b(t')) \, \frac{t - t'}{(\tau - t)(\tau - t')} . $$ {#eq:plem-commutator}
 $|\tau - t| \ge 2 |t - t'|$ olsun. O zaman $\frac12 |\tau - t| \le |\tau - t'| \le \frac32 |\tau - t|$'dir. Birinci terim en çok $\lVert b \rVert_\alpha \frac{|t - t'|^\alpha}{|\tau - t|}$'dir. İkincisi en çok $B \, \frac{|t - t'|}{|\tau - t|^{2 - \alpha}}$'dır ve bu da en çok $B \, \frac{|t - t'|^\alpha}{|\tau - t|}$'dir. Demek ki @eq:plem-weak-kernel içindeki ikinci sınır $\lambda = \alpha = 1 - \beta$ ile doğrudur. @prop:plem-weak-kernel gereğince $K$ operatörü, her $\mu < \alpha$ için, sınırlı fonksiyonları $C^\mu(\Gamma)$'ya gönderir. Bu çekirdek Bölüm 7'de gerekir.

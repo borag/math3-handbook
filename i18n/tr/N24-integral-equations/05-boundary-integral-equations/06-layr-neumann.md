@@ -76,7 +76,7 @@ $$ \int_\Gamma \psi \, ds = - \int_\Gamma g \, ds , \qquad u(x) = \frac{1}{2\pi}
 ::: proof
 *Madde 1.* $\psi = 2K'\psi$'nin yalnızca 0 çözümünün olduğunu gördük. Demek ki @thm:fdet-alternative, $\psi - 2K'\psi = -2g$'nin tam olarak bir $\psi$ çözümünü verir. Normal türev @eq:layr-single-jump ile bulunur. Denklemin $\Gamma$ üzerinde integralini @eq:layr-adjoint-charge ile alır ve $-\int_\Gamma \psi \, ds = \int_\Gamma g \, ds$ buluruz. O zaman @eq:layr-single-infinity son formülü verir.
 
-*Madde 2.* $\int_\Gamma g \, ds = 0$ ise $S_0\psi$, $\Omega'$'da sınırlıdır. Tersine, $v$ sınırlı ve $\partial_n^{\mathrm{ex}} v = g$ olsun. $v$'nin sınır değerleri için @thm:layr-exterior gereğince $v = D\varphi + c$ olan bir $\varphi$ ve bir $c$ sabiti vardır. Demek ki @eq:layr-double-decay gereğince $v - c$, @lem:layr-parallel içindeki madde 2'de sonsuzdaki sınırları sağlar. O lemmanın ikinci formülü $\int_\Gamma g \, ds = 0$ olduğunu söyler. $v$ iki çözümün farkıysa $g = 0$'dır ve birinci formül $v - c$'nin sabit olduğunu söyler.
+*Madde 2.* $\int_\Gamma g \, ds = 0$ ise $S_0\psi$, $\Omega'$'da sınırlıdır. Tersine, $v$ sınırlı ve $\partial_n^{\mathrm{ex}} v = g$ olsun. $v$'nin sınır değerleri için @thm:layr-exterior gereğince $v = D\varphi + c$ olan bir $\varphi$ ve bir $c$ sabiti vardır. Demek ki @eq:layr-double-decay gereğince $v - c$, @lem:layr-parallel içindeki madde 2'deki, sonsuzdaki sınırları sağlar. O lemmanın ikinci formülü $\int_\Gamma g \, ds = 0$ olduğunu söyler. $v$ iki çözümün farkıysa $g = 0$'dır ve birinci formül $v - c$'nin sabit olduğunu söyler.
 :::
 
 @fig:layr-diagram ve tablo sonuçları bir araya getiriyor. Dört operatör iki devrik operatör çiftidir ve her çift, bir problemi içeriden, bir problemi dışarıdan alır.

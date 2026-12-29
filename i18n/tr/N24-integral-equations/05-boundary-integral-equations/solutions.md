@@ -255,7 +255,7 @@ $\beta \ne 0$ olsun. Denklem $\big| x - y - \frac{n}{2\beta} \big|^2 = \frac{1}{
 :::
 
 ::: solution exr:layr-star
-**Madde 1.** `examples/N24/layers` paketiyle eğri `Star(.3, 5)`'tir. `TestStar` testi tablonun değerlerini denetler. Kesin değerler iki noktada 1.5751 ve 3.3201, $(0, 0)$'da 1'dir.
+**Madde 1.** `examples/N24/layers` paketiyle eğri `Star(.3, 5)`'tir. `TestStar` testi tablonun değerlerini kontrol eder. Kesin değerler iki noktada 1.5751 ve 3.3201, $(0, 0)$'da 1'dir.
 
 | $N$ | $(.5, .3)$'teki hata | $(1.2, 0)$'daki hata | $(0, 0)$'daki hata |
 | --- | --- | --- | --- |
@@ -271,7 +271,7 @@ $\beta \ne 0$ olsun. Denklem $\big| x - y - \frac{n}{2\beta} \big|^2 = \frac{1}{
 :::
 
 ::: solution exr:layr-lean
-$z \ne 0$ için $e^{i\arg z} = \frac{z}{|z|}$'dir. Bütün $\frac{w_{j+1}}{w_j}$ bölümlerinin çarpımı, çarpan sayısı üzerinden tümevarımla, $\frac{w_n}{w_0} = 1$'dir. Demek ki bütün açıların $\alpha$ toplamı için $e^{i\alpha} = 1$ ve $\alpha = 2\pi k$'dir. Üçgen için, her açı en çok $\pi$ olduğundan $0 < \alpha \le 3\pi$'dir. O zaman $k = 1$'dir. Köşeler, doğal sayılar üzerinde `w n = w 0` olan bir `w` fonksiyonunun değerleridir.
+$z \ne 0$ için $e^{i\arg z} = \frac{z}{|z|}$'dir. Bütün $\frac{w_{j+1}}{w_j}$ oranlarının çarpımı, çarpan sayısı üzerinden tümevarımla, $\frac{w_n}{w_0} = 1$'dir. Demek ki bütün açıların $\alpha$ toplamı için $e^{i\alpha} = 1$ ve $\alpha = 2\pi k$'dir. Üçgen için, her açı en çok $\pi$ olduğundan $0 < \alpha \le 3\pi$'dir. O zaman $k = 1$'dir. Köşeler, doğal sayılar üzerinde `w n = w 0` olan bir `w` fonksiyonunun değerleridir.
 
 ```lean
 import Mathlib.Analysis.SpecialFunctions.Complex.Log

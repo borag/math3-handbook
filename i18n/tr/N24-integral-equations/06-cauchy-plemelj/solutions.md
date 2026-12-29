@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:plem-hoelder
 1. $|e^{i\sigma} - e^{is}| = 2 |\sin \frac{\sigma - s}{2}|$'dir. $|\sigma - s| \le \pi$ için bu, $\frac2\pi |\sigma - s|$ ile $|\sigma - s|$ arasındadır ve $c = \frac2\pi$ ve $A = 1$ sabitlerinin ikisi de en iyi sabitlerdir: birincisine $|\sigma - s| = \pi$ için, ikincisine $\sigma \to s$ limitinde erişilir.
-2. Evet, çünkü $\big| |t - 1|^{1/2} - |\tau - 1|^{1/2} \big| \le \big| |t - 1| - |\tau - 1| \big|^{1/2} \le |t - \tau|^{1/2}$'dir. $\alpha > \frac12$ olan hiçbir $C^\alpha(\Gamma)$'da değildir, çünkü $\tau = 1$ için $\frac{|\varphi(t) - \varphi(1)|}{|t - 1|^\alpha} = |t - 1|^{1/2 - \alpha}$ bölümü sınırlı değildir.
+2. Evet, çünkü $\big| |t - 1|^{1/2} - |\tau - 1|^{1/2} \big| \le \big| |t - 1| - |\tau - 1| \big|^{1/2} \le |t - \tau|^{1/2}$'dir. $\alpha > \frac12$ olan hiçbir $C^\alpha(\Gamma)$'da değildir, çünkü $\tau = 1$ için $\frac{|\varphi(t) - \varphi(1)|}{|t - 1|^\alpha} = |t - 1|^{1/2 - \alpha}$ oranı sınırlı değildir.
 3. Eğrinin kendini kestiği noktada, farklı iki $s \ne \sigma$ parametresi için $\gamma(s) = \gamma(\sigma)$'dır. O zaman uzaklık 0'dır, ama $c \, |\sigma - s| > 0$'dır.
 :::
 
@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:plem-jump
-1. 3 sabiti $D$'de holomorftur; $\tau^{-2}$ ise, $\infty$'daki limiti 0 olmak üzere, dış bölgede holomorftur. Demek ki $D$'de $\Phi = 3$, dış bölgede $\Phi(z) = -z^{-2}$'dir. Limitlerin farkı $3 + t^{-2} = \varphi(t)$'dir. Toplam $3 - t^{-2}$'dir ve bu, aynı ayrılışla $S\varphi$'dir.
+1. 3 sabiti $D$'de holomorftur; $\tau^{-2}$ ise, $\infty$'daki limiti 0 olmak üzere, dış bölgede holomorftur. Demek ki $D$'de $\Phi = 3$, dış bölgede $\Phi(z) = -z^{-2}$'dir. Limitlerin farkı $3 + t^{-2} = \varphi(t)$'dir. Toplam $3 - t^{-2}$'dir ve bu, aynı ayrışımla $S\varphi$'dir.
 2. $\Phi^- = 0$'dır, dolayısıyla @eq:plem-jump $S\varphi = \varphi$ verir.
 3. $\frac{|z - t|}{|\tau - z|}$ çarpanı sınırlı olmalıdır. En yakın nokta için, bütün $\tau \in \Gamma$'lar için $|\tau - z| \ge |z - t|$'dir. Başka bir $t$ noktası için $|z - t|$ uzaklığı, $z$'nin $\Gamma$'ya uzaklığından çok daha büyük olabilir, örneğin $z$, $\Gamma$'ya teğet olan bir eğri boyunca $t$'ye yaklaşıyorsa.
 :::
@@ -105,7 +105,7 @@ ve bu, $S1 = 1$'dir.
 $$ \Phi(z) = \frac{1}{3(z - 2)} \quad (|z| < 1) , \qquad \Phi(z) = \frac{1}{3 \big( z - \frac12 \big)} \quad (|z| > 1) $$
 fonksiyonunun sıçraması $\varphi$, $\infty$'daki limiti 0'dır. $\Phi_1$ böyle başka bir fonksiyonsa $\Phi - \Phi_1$'in sıçraması yoktur, dolayısıyla @lem:plem-glue gereğince bir tam fonksiyona genişler. $\infty$'da 0'a yakınsar, dolayısıyla Liouville teoremi gereğince 0'dır.
 2. Böyle iki fonksiyonun $E$ farkı, $|E(z)| \le B'(1 + |z|)$ olan bir tam fonksiyondur. O zaman 0'daki değeri $E'(0)$ olan $\frac{E(z) - E(0)}{z}$ tam ve sınırlıdır, dolayısıyla sabittir. Demek ki bütün bu fonksiyonlar $c_0, c_1 \in \mathbb{C}$ ile $\Phi(z) + c_0 + c_1 z$'dir; burada $\Phi$, 1. maddedeki fonksiyondur.
-3. Hayır. 1. maddedeki fonksiyon tektir ve $\Phi(0) = -\frac16$'dır.
+3. Hayır. 1. maddedeki fonksiyondan başkası yoktur ve $\Phi(0) = -\frac16$'dır.
 :::
 
 ::: solution exr:plem-double-pole
@@ -158,7 +158,7 @@ $$ |f(\varrho e^{is})| \le |v| + |\log |L|| \le \frac\pi2 + |\log \log 2| + \log
 Bu biçimde bir sınır bütün $s$'ler için geçerlidir ve karesi integrallenebilirdir. $\varrho \to 1$ iken $s \ne 0$ için $f(\varrho e^{is}) \to f(e^{is})$'dir, dolayısıyla @thm:mct-dominated gereğince yakınsama $L^2(\Gamma)$'da geçerlidir. $\varrho < 1$ için $f(z) = \sum_{n \ge 0} c_n z^n$ kuvvet serisi, $f(\varrho e^{is})$'nin Fourier katsayılarının $n \ge 0$ için $c_n \varrho^n$, $n < 0$ için 0 olduğunu gösterir. Limitte $f$'nin katsayıları $c_n$ ve 0'dır.
 3. @thm:plem-l2 ve @eq:plem-circle gereğince $L^2(\Gamma)$'da $Sf = f$'dir. $\bar f$ fonksiyonunun $n = 0$ için katsayısı $\bar c_0$'dır ve ötekilerin hepsi $n < 0$ içindir. Demek ki $S(\bar f - \bar c_0) = -(\bar f - \bar c_0)$ ve $S\bar f = -\bar f + 2\bar c_0$'dır. Burada $c_0 = f(0) = \log \log 4$ gerçektir. $v = \frac{1}{2i} (f - \bar f)$ ile
 $$ Sv = \frac{1}{2i} \big( f + \bar f - 2c_0 \big) = \frac1i \big( u - f(0) \big) . $$
-$u$ fonksiyonu 1'in yakınında sınırlı değildir ve başka yerlerde süreklidir. Demek ki $v$ sürekli olduğu hâlde $Sv$, hemen hemen her yerde sınırlı bir fonksiyona eşit değildir.
+$u$ fonksiyonu 1'in yakınında sınırlı değildir ve başka yerlerde süreklidir. Demek ki $v$ sürekli olduğu hâlde $Sv$, hiçbir sınırlı fonksiyona hemen hemen her yerde eşit değildir.
 4. $P_+ v = \frac12 (v + Sv)$ fonksiyonu $\frac{1}{2i} (f - c_0)$'dır. $|z| < 1$ için $\frac{1}{\tau - z}$'yi bir geometrik seriye açın. Bu $(Cv)(z) = \sum_{n \ge 0} \hat v(n) z^n$ verir ve $\hat v(n)$, $n \ge 0$ için $P_+ v$'nin katsayısıdır. Demek ki diskte $(Cv)(z) = \frac{1}{2i} (f(z) - f(0))$'dır. Modülü $z \to 1$ iken $\infty$'a ıraksar.
 :::
 
@@ -220,11 +220,11 @@ $$ \Big( \frac{\sin \beta}{r} \Big)' = \frac{\cos \beta \; r\beta' - \sin \beta 
 | 0.001 | 256 | $0.22$ | $1.5 \cdot 10^{-4}$ | $6.0 \cdot 10^{-8}$ |
 | 0.001 | 1024 | $0.43$ | $2.8 \cdot 10^{-4}$ | $1.2 \cdot 10^{-7}$ |
 
-3. İlk iki terim $\tau$'ya göre bir polinomdur, dolayısıyla $\Gamma$'nın içinde Cauchy integralleri, $\varphi'(t) = -\frac{2t - 3}{t^2 (t - 3)^2}$ ile, $\varphi(t) + \varphi'(t)(z - t)$'dir. Hatalar son sütundadır. $d = 0.01$ ve $d = 0.001$ için her çıkarma hatayı yaklaşık $d$ çarpanı kadar küçültür. Hata $t$'ye yakın düğümlerden gelir ve kabaca, yoğunluğun $t$'ye $d$ uzaklığındaki büyüklüğü kadardır. Bu büyüklük $\varphi$ için 1, $\varphi - \varphi(t)$ için yaklaşık $d$ ve $\varphi_2$ için yaklaşık $d^2$'dir. Ama bu, türevini hesaplayabildiğimiz bir yoğunluk gerektirir.
+3. İlk iki terim $\tau$'ya göre bir polinomdur, dolayısıyla $\Gamma$'nın içinde Cauchy integralleri, $\varphi'(t) = -\frac{2t - 3}{t^2 (t - 3)^2}$ ile, $\varphi(t) + \varphi'(t)(z - t)$'dir. Hatalar son sütundadır. $d = 0.01$ ve $d = 0.001$ için her çıkarma hatayı yaklaşık $d$ çarpanıyla küçültür. Hata $t$'ye yakın düğümlerden gelir ve kabaca, yoğunluğun $t$'ye $d$ uzaklığındaki büyüklüğü kadardır. Bu büyüklük $\varphi$ için 1, $\varphi - \varphi(t)$ için yaklaşık $d$ ve $\varphi_2$ için yaklaşık $d^2$'dir. Ama bu, türevini hesaplayabildiğimiz bir yoğunluk gerektirir.
 :::
 
 ::: solution exr:plem-lean
-$|x| > \varepsilon$ kümesi $x \mapsto -x$ altında değişmez ve $\frac{f(x)}{x}$ tektir. Demek ki her $\varepsilon$ için integral, `integral_neg_eq_self` gereğince, kendi negatifine eşittir ve 0'dır. Bu, $\frac{f(x)}{x}$ integrallenebilir değilse de doğrudur, çünkü o zaman Mathlib integrale 0 değerini verir.
+$|x| > \varepsilon$ kümesi $x \mapsto -x$ altında değişmez ve $\frac{f(x)}{x}$ bir tek fonksiyondur. Demek ki her $\varepsilon$ için integral, `integral_neg_eq_self` gereğince, kendi negatifine eşittir ve 0'dır. Bu, $\frac{f(x)}{x}$ integrallenebilir değilse de doğrudur, çünkü o zaman Mathlib integrale 0 değerini verir.
 
 ```lean
 import Mathlib.MeasureTheory.Group.Integral
