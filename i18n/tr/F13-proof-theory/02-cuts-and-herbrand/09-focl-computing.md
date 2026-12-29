@@ -39,7 +39,7 @@ type Derivation struct {
 }
 ```
 
-`Check` fonksiyonu ağacı dolaşır ve her adımı @def:focl-calculus ile sınar. Esas formülü $A$, yardımcı formülü $M$ olan bir kural için $\Gamma$ sonucu verilir ve öncül, $A$ içinde olarak ya da olmadan $\Gamma, M$ olabilir. $\forall$ için, özdeğişkenin sonuçta serbest olmadığını sınar. Bir aksiyom için @lem:focl-axioms lemmasını kullanır. Testlerde aşağıdaki programların her sonucu `Check` ile denetlenir.
+`Check` fonksiyonu ağacı dolaşır ve her adımı @def:focl-calculus ile test eder. Esas formülü $A$, yardımcı formülü $M$ olan bir kural için $\Gamma$ sonucu verilir ve öncül, $A$ içinde olarak ya da olmadan $\Gamma, M$ olabilir. $\forall$ için, özdeğişkenin sonuçta serbest olmadığını test eder. Bir aksiyom için @lem:focl-axioms lemmasını kullanır. Testlerde aşağıdaki programların her sonucu `Check` ile denetlenir.
 
 ## Kesmeleri kaldırma
 
@@ -87,7 +87,7 @@ func Reduce(d, e *Derivation, c *Formula, s Sequent) *Derivation {
 }
 ```
 
-İlk sınama ispatta yoktur. Sonuç bir aksiyom olduğunda iş tasarrufu sağlar. Ortadaki durum, `e` türetiminin son adımının $\neg C$'yi yaptığı durum, ispatın 3. durumudur. Orada `up`, eski kesmeyi bir adım yukarıda içerir ve `CutOf` daha küçük formül üzerindeki yeni kesmeyi yapar. Öbür iki fonksiyon rankları dolaşır:
+İlk test ispatta yoktur. Sonuç bir aksiyom olduğunda iş tasarrufu sağlar. Ortadaki durum, `e` türetiminin son adımının $\neg C$'yi yaptığı durum, ispatın 3. durumudur. Orada `up`, eski kesmeyi bir adım yukarıda içerir ve `CutOf` daha küçük formül üzerindeki yeni kesmeyi yapar. Öbür iki fonksiyon rankları dolaşır:
 
 ```go file=examples/F13/cutelim/eliminate.go region=eliminate
 // Lower removes the cuts of rank r from a derivation whose cuts all have a rank of at most r. A height h becomes at
@@ -122,7 +122,7 @@ Girdi: $A$'sı niceleyicisiz $\exists \vec x \, A$ cümlelerinin sonlu bir $\Gam
 
 1. $k = 0, 1, \dots, N$ için 2-4 arasındaki adımları yapın.
 2. Derinliği en çok $k$ olan kapalı terimleri listeleyin. Bir sabitin derinliği $0$'dır.
-3. $\Gamma$'daki matrislerin bu terimlerle bütün örneklerini alın ve birlikte geçerli olup olmadıklarını @lem:focl-quantifier-free ile sınayın. Değillerse sonraki $k$ ile sürdürün.
+3. $\Gamma$'daki matrislerin bu terimlerle bütün örneklerini alın ve birlikte geçerli olup olmadıklarını @lem:focl-quantifier-free ile test edin. Değillerse sonraki $k$ ile sürdürün.
 4. Kalanlar hâlâ geçerliyse, örnekleri birer birer dışarıda bırakın. Kalanı döndürün.
 5. $N$ derinliğinin yetmediği cevabını döndürün.
 :::

@@ -59,7 +59,7 @@ Son satırda aksiyomun solunda $L = \neg (a \leq b)$ vardır, dolayısıyla $C =
 :::
 
 ::: figure fig:focl-interpolation {fig=f13-focl-interpolation width=1.0}
-@ex:focl-order içindeki iki cümlenin dilleri. $A$ formülü $P$ ve $\leq$'i, $B$ ise $Q$ ve $\leq$'i kullanır. Ara formüller yalnızca ortak parçayı kullanır. Bir ok, türetilebilen bir gerektirmedir.
+@ex:focl-order içindeki iki cümlenin dilleri. $A$ formülü $P$ ve $\leq$'i, $B$ ise $Q$ ve $\leq$'i kullanır. Ara formüller yalnızca ortak parçayı kullanır. Bir ok, türetilebilen bir koşullu önermedir.
 :::
 
 Eşitlik için @exr:focl-interpolation-equality, eşitliğin yasalarını aksiyom olarak alır. Craig teoremi, fonksiyon sembolü olmayan bir dil için eşitlikle birlikte ispatladı [@craig1957]. Teorem, eşitlikle birlikte, fonksiyon sembolleri olan diller için de geçerlidir. Bunlar özen ister, çünkü yanlardan yalnızca birinin sembolünü içeren bir terim ara formülde bulunabilir ve onun yerine niceleyicili bir değişken konmalıdır. Lyndon işaretlerin ayrı tutulabileceğini gösterdi [@lyndon1959]: Bir bağıntı sembolü $C$'de değillemesiz ancak hem $A$'da hem $B$'de öyle geçiyorsa geçer, değillemeli olarak da aynı durum geçerlidir. Yukarıdaki ispat bunu da verir, çünkü bir literal $C$'ye yalnızca aksiyomların son durumunda girer.

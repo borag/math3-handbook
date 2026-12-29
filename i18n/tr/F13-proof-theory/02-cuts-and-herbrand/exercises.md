@@ -87,7 +87,7 @@ formülünün geçerli olduğunu varsayın. Demek ki $A$ cümlesi $P$'yi *belirl
 ::: exercise exr:focl-complete {level=3}
 $\Gamma$, $=$ sembolü içermeyen bir sekuent olsun. Geçerliyse $\Gamma$'nın kesmesiz bir türetiminin bulunduğunu, kesme elemesi olmadan, doğrudan ispatlayın.
 
-1. $\Gamma$'dan yukarıya doğru bir ağaç kuran bir arama betimleyin. Her kural esas formülünü korur. Bir daldaki her formül yeniden yeniden ele alınır. $\vee$ için iki parça da eklenir, $\wedge$ için iki dal vardır. $\forall$ için yeni bir değişken kullanılır, $\exists$ için her terime sıra gelir.
+1. $\Gamma$'dan yukarıya doğru bir ağaç kuran bir arama betimleyin. Her kural esas formülünü korur. Bir daldaki her formül tekrar tekrar ele alınır. $\vee$ için iki parça da eklenir, $\wedge$ için iki dal vardır. $\forall$ için yeni bir değişken kullanılır, $\exists$ için her terime sıra gelir.
 2. Arama sona ermiyorsa @thm:psc-konig ile sonsuz bir dal bulun.
 3. Terimlerden, bu daldaki her formülün yanlış olduğu bir yapı kurun.
 :::

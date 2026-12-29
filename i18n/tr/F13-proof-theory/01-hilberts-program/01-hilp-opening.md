@@ -49,7 +49,7 @@ $t = u$ eşitliğinin sekiz kuraldan bir türetimi varsa, $t$ ve $u$ içindeki $
 ::: proof
 $|t|_S$, $t$ içindeki $S$ sembollerinin sayısı olsun. Türetimi satır satır izleriz ve her kuralın özelliği koruduğunu kontrol ederiz.
 
-$t = t$ eşitliği bu özelliği taşır. $|t|_S = |u|_S$ ise $|u|_S = |t|_S$. Buna ek olarak $|u|_S = |v|_S$ ise $|t|_S = |v|_S$. Diğer kurallar $|St|_S = |t|_S + 1$ ve $|t + v|_S = |t|_S + |v|_S$ eşitliklerini kullanır. $|t|_S = |u|_S$ ise $|St|_S = |Su|_S$ olur ve $t$ ile $u$'nun aynı yanına eklenen bir $v$ terimi ikisine de aynı sayıda sembol ekler. $0$ sembolünde $S$ yoktur, bu yüzden $|t + 0|_S = |t|_S$. $t + Su$ ve $S(t + u)$ içindeki $S$ sembolleri, $t$'dekiler, $u$'dakiler ve bir sembol daha.
+$t = t$ eşitliği bu özelliği taşır. $|t|_S = |u|_S$ ise $|u|_S = |t|_S$. Buna ek olarak $|u|_S = |v|_S$ ise $|t|_S = |v|_S$. Diğer kurallar $|St|_S = |t|_S + 1$ ve $|t + v|_S = |t|_S + |v|_S$ eşitliklerini kullanır. $|t|_S = |u|_S$ ise $|St|_S = |Su|_S$ olur ve $t$ ile $u$'nun aynı yanına eklenen bir $v$ terimi ikisine de aynı sayıda sembol ekler. $0$ sembolünde $S$ yoktur, bu yüzden $|t + 0|_S = |t|_S$. $t + Su$ ve $S(t + u)$ içinde, $t$'deki ve $u$'daki $S$ sembolleriyle birlikte bir $S$ daha vardır.
 
 Demek ki bir türetimin her satırı bu özelliği taşır. $0 = S0$ eşitliğinin sol yanında hiç $S$ yoktur, sağ yanında bir tane vardır.
 :::

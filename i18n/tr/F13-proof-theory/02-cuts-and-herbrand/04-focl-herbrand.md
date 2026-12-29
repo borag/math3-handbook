@@ -17,7 +17,7 @@ $\Gamma$ niceleyicisiz bir sekuent olsun. $\Gamma$'nın bir $A \vee B$ formülü
 :::
 
 ::: proof
-Her değiştirme, bir sekuentteki $\wedge$ ve $\vee$ sembollerinin sayısını azaltır, dolayısıyla süreç sona erer. Bir $\Gamma', A \vee B$ kümesi ancak ve ancak $\Gamma', A, B$ geçerliyse geçerlidir, çünkü bir yapıda $A, B$ formüllerinden biri tam olarak $A \vee B$ doğru olduğunda doğrudur. Aynı biçimde $\Gamma', A \wedge B$ ancak ve ancak hem $\Gamma', A$ hem $\Gamma', B$ geçerliyse geçerlidir. Literallerden oluşan bir sekuent ancak ve ancak bir aksiyomsa geçerlidir ve bunun nasıl kontrol edileceğini @lem:focl-axioms söyler.
+Her değiştirme, bir sekuentteki $\wedge$ ve $\vee$ sembollerinin sayısını azaltır, dolayısıyla süreç sona erer. Bir $\Gamma', A \vee B$ kümesi ancak ve ancak $\Gamma', A, B$ geçerliyse geçerlidir, çünkü bir yapıda $A, B$ formüllerinden biri ancak ve ancak $A \vee B$ doğruysa doğrudur. Aynı biçimde $\Gamma', A \wedge B$ ancak ve ancak hem $\Gamma', A$ hem $\Gamma', B$ geçerliyse geçerlidir. Literallerden oluşan bir sekuent ancak ve ancak bir aksiyomsa geçerlidir ve bunun nasıl kontrol edileceğini @lem:focl-axioms söyler.
 :::
 
 Sonraki lemma bu kısmın asıl işini yapar. Bütün niceleyicileri başta duran bir formül *prenex*tir (@def:fol-prenex). Niceleyicilerin arkasındaki parça onun *matris*idir.
@@ -81,7 +81,7 @@ Teoremin evrensel aksiyomlara ihtiyacı vardır. $U = \{\exists x \, P(x)\}$'ten
 
 ## Arama
 
-Teorem, elde hiçbir türetim yokken listeyi bulmak için bir yöntem verir. Bütün kapalı terimleri, küçük derinliktekilerden başlayarak listeleyin. $k = 0, 1, 2, \dots$ için $A$'nın ve her $\forall \vec y \, B$ aksiyomu için $\neg B$'nin, derinliği en çok $k$ olan terimlerle bütün örneklerini alın. Sonra bunların birlikte geçerli olup olmadığını @lem:focl-quantifier-free ile sınayın. $\exists \vec x \, A$ sonlu sayıda evrensel cümleden çıkıyorsa arama bir listeyle sona erer. Program @sec:focl-computing kısmındadır.
+Teorem, elde hiçbir türetim yokken listeyi bulmak için bir yöntem verir. Bütün kapalı terimleri, küçük derinliktekilerden başlayarak listeleyin. $k = 0, 1, 2, \dots$ için $A$'nın ve her $\forall \vec y \, B$ aksiyomu için $\neg B$'nin, derinliği en çok $k$ olan terimlerle bütün örneklerini alın. Sonra bunların birlikte geçerli olup olmadığını @lem:focl-quantifier-free ile test edin. $\exists \vec x \, A$ sonlu sayıda evrensel cümleden çıkıyorsa arama bir listeyle sona erer. Program @sec:focl-computing kısmındadır.
 
 $\exists \vec x \, A$ çıkmıyorsa, yalnızca sonlu sayıda kapalı terim olmadıkça arama sonsuza kadar sürer. Demek ki sonlu sayıda sabiti olan ve başka fonksiyon sembolü bulunmayan bir dil için arama bir karar yöntemidir. Genelde değildir ve @prop:focl-no-bound, terimlerin derinliğinin ne kadar büyük olması gerektiğini hiçbir programın önceden söyleyemeyeceğini gösterecektir.
 

@@ -54,7 +54,7 @@ $$ \mathsf{PRA} \vdash \mathrm{Con}_T \rightarrow G . $$ {#eq:hilp-con-implies-g
 
 Teoremi $T = \mathsf{PRA}$'ya, $\mathsf{PA}$'ya ve $0$ ile sonraki sayı için sembolleri olan bir kümeler teorisi sistemine uygulayın. Kümeler teorisinde değişkenler bütün kümeler üzerinde dolaşır. Bu yüzden $x$ sonlu bir ordinalse $S(x)$ sonraki sayı, değilse $S(0)$ olsun. Çeviri, sonlu ordinal olmayan her kümeyi, bir eşitliğin iki yanında da, 0 olarak okur. O zaman $\mathsf{PRA}$'nın yasaları bütün kümeler için geçerlidir. Bu teoriler tutarlıysa hiçbiri kendi tutarlılığını ispatlamaz. Dolayısıyla $\mathsf{PRA}$, $\mathrm{Con}_{\mathsf{PA}}$'yı ispatlamaz: İspatlasaydı $\mathsf{PA}$ da ispatlardı. Tait tezi doğruysa $\mathsf{PA}$'nın tutarlı olduğunun sonlucu bir ispatı yoktur, $\mathsf{PA}$'yı içeren hiçbir teori için de yoktur. Bu, programı ilk biçimiyle bitirir.
 
-Üç şey öne sürülmüyor.
+Üç şey iddia edilmiyor.
 
 - Teorem, $\mathsf{PA}$'nın tutarsız olabileceğini söylemez. Tutarlı olduğunu biliyoruz, çünkü doğal sayılar onun bir modelidir. Bu ispat, sonsuz $\mathbb{N}$ kümesini ve bütün formüllerin doğruluğunu kullanır ve $\mathsf{PRA}$ bunu yapamaz.
 - Teorem, $\mathrm{Con}_{\mathsf{PA}}$'nın her ispatının değersiz olduğunu söylemez. Böyle bir ispat, $\mathsf{PA}$'nın ispatlamadığı bir şey kullanmak zorundadır ve soru bunun ne olduğudur. Bölüm 4'te bu, $\varepsilon_0$ ordinaline kadar tek bir tümevarım ilkesi olacak ve ispattaki geri kalan her şey sonlucu olacaktır (Kısım 4.8).
@@ -84,7 +84,7 @@ $$ \mathrm{Prf}_{\mathsf{PA}}(\bar{k}, \overline{\ulcorner \neg (0 = 1) \urcorne
 
 Bu, @thm:hilp-second ile çelişmez. Türetilebilirlik koşullarının gerçekten gerekli hipotezler olduğunu gösterir. Birinci koşul $\mathrm{Prov}^{R}$ için sağlanır: $m$, $A$'nın $\mathsf{PA}$'da bir ispatının koduysa hiçbir $q \le m$, $\neg A$'nın bir ispatı değildir ve $\mathsf{PRA}$ bunu kontrol eder. İkinci ve üçüncü koşul da sağlansaydı teoremin ispatı $\mathrm{Prov}^{R}$ için iş görür ve $\mathsf{PA}$, önermedeki tutarlılık ifadesini ispatlamazdı. Demek ki iki koşuldan en az biri sağlanmaz. İspatımız hangisi olduğunu söylemez. Cevap kodlamanın ayrıntılarına bağlı olabilir. $\mathrm{Prov}^{R}$'nin ikinci koşulun sağlandığı biçimleri de, üçüncü koşulun sağlandığı biçimleri de vardır [@arai1990].
 
-Buradan çıkan ders, bir tutarlılık önermesinin sayılar hakkında doğru bir olgudan fazlası olduğudur. O bir formüldür ve formül, kastettiğimiz şeyi söylemelidir. “$p$ bir ispattır” önermesi, aksiyomların listesi boyunca adım adım denetlenir ve $\mathsf{PRA}$ bu denetlemeyi izleyebilir. “$p$ bir ispattır ve bozulmamıştır” başka bir kavramdır. Aynı kaplama sahip olması tutarlılığın bir sonucudur ve ispatlamak istediğimiz de budur. @exr:hilp-strange-axioms, püf noktasının aksiyomların listesinde olduğu ikinci bir örnek içerir. Bu örnek Feferman'a dayanır [@feferman1960].
+Buradan çıkan ders, bir tutarlılık önermesinin sayılar hakkında doğru bir olgudan fazlası olduğudur. O bir formüldür ve formül, kastettiğimiz şeyi söylemelidir. “$p$ bir ispattır” önermesi, aksiyomların listesi boyunca adım adım denetlenir ve $\mathsf{PRA}$ bu denetlemeyi izleyebilir. “$p$ bir ispattır ve bozulmamıştır” başka bir kavramdır. Aynı kaplama sahip olması tutarlılığın bir sonucudur, oysa ispatlamak istediğimiz şey tutarlılığın kendisidir. @exr:hilp-strange-axioms, püf noktasının aksiyomların listesinde olduğu ikinci bir örnek içerir. Bu örnek Feferman'a dayanır [@feferman1960].
 
 ::: check chk:hilp-second
 

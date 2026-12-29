@@ -6,7 +6,7 @@
 'for all': 'her'
 'exists': 'vardır'
 'cut': 'kesme'
-'literals valid together': 'literaller geçerli'
+'literals valid together': 'birlikte geçerli'
 '$y$ not free in $\Gamma, \forall x \, A$': '$y$ serbest değil: $\Gamma, \forall x \, A$'
 'for each term $t$': 'her $t$ terimi'
 'cut formula $C$': 'kesme formülü $C$'

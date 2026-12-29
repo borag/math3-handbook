@@ -106,7 +106,7 @@ $\Gamma$'nın kesmesiz bir türetiminde her formül, $\Gamma$'nın bir formülü
 :::
 
 ::: proof
-2-5 arasındaki kurallarda her yardımcı formül esas formülün bir alt formülüdür ve bir öncülün öbür formülleri sonuçtadır. Demek ki bir öncülün her formülü, sonucun bir formülünün alt formülüdür. Bir alt formülün alt formülü yine bir alt formül olduğundan, kökten yukarı doğru bir tümevarım ilk savı verir. 1. ve 2. maddeler hemen çıkar. Madde 3 için, boş sekuentin bir türetimi @thm:focl-cut-elimination gereğince kesmesiz bir türetime dönüşürdü. Ama boş küme bir aksiyom değildir ve kesme dışındaki her kuralın sonucunda bir esas formül vardır.
+2-5 arasındaki kurallarda her yardımcı formül esas formülün bir alt formülüdür ve bir öncülün öbür formülleri sonuçtadır. Demek ki bir öncülün her formülü, sonucun bir formülünün alt formülüdür. Bir alt formülün alt formülü yine bir alt formül olduğundan, kökten yukarı doğru bir tümevarım ilk iddiayı verir. 1. ve 2. maddeler hemen çıkar. Madde 3 için, boş sekuentin bir türetimi @thm:focl-cut-elimination gereğince kesmesiz bir türetime dönüşürdü. Ama boş küme bir aksiyom değildir ve kesme dışındaki her kuralın sonucunda bir esas formül vardır.
 :::
 
 Fonksiyon sembolleri 1. maddenin listesinde yoktur. Bir $\exists$ adımı, son sekuentte bulunmayan bir sembol içeren bir terim kullanabilir, örneğin $\exists x \, (P(x) \vee \neg P(x))$'te $g(c)$ terimiyle. Bunun zararı yoktur: Yeni bir sembolle başlayan en büyük terimlerin her birinin yerine aynı değişkeni koyabiliriz ve türetim doğru kalır. (Önce özdeğişkenleri yeniden adlandırın ki hiçbiri bu değişken olmasın.)

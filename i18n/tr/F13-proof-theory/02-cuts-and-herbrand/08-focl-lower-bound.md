@@ -8,7 +8,7 @@ reviewed_by: ""
 
 @thm:focl-cut-elimination teoreminin sınırı, kat sayısı kesmelerin rankıyla artan bir üstel kuledir. Bu yalnızca yöntemin bir zayıflığı mıdır? Bu kısım, her yöntemin bedel ödemek zorunda olduğunu gösterir. Tek bir kesme kullanan kısa türetimleri olan bir sekuent dizisi veririz. Bunların kesmesiz bir türetimi, bir aksiyomun en az $2_k$ örneğine ihtiyaç duyar ve bu sayının kendisi bir kuledir.
 
-## Uzunluğu ikinin x'inci kuvveti olan adımlar
+## Uzunluğu 2 üzeri x olan adımlar
 
 Dilde $0$ sabiti, bir $S$ fonksiyon sembolü ve bir $R$ bağıntı sembolü vardır. Doğal sayıları düşünün ve $R(y, x, z)$'yi $z = y + 2^x$ olarak okuyun. İki aksiyom alın:
 $$ \begin{aligned} \mathrm{Hyp}_1 &= \forall y \, R(y, 0, Sy), \\ \mathrm{Hyp}_2 &= \forall y \, \forall x \, \forall z \, \forall w \, \bigl( R(y, x, z) \wedge R(z, x, w) \to R(y, Sx, w) \bigr). \end{aligned} $$
@@ -64,7 +64,7 @@ $z_1$ noktası, sonraki adımın ihtiyaç duyduğu özellikle birlikte gelir. He
 ::: proof {of=thm:focl-lower-bound}
 *Madde 1.* Üç tür kesmesiz türetim kurar ve yüksekliklerini sayarız. Sonra tek bir kesme onları birleştirir.
 
-*İlerleme.* $p_i$, bir $a$ değişkeni için $\neg \mathrm{Hyp}_2, \neg A_i(a), A_i(Sa)$'nın bir türetiminin yüksekliği olsun. $p_i \leq 8i + 13$'ün olanaklı olduğunu öne sürüyoruz. Sözle akıl yürütme şöyledir: $b$ bir nokta olsun, $i > 0$ ise $A_{i-1}(b)$ de sağlansın. $A_i(a)$ gereğince $R(b, a, c)$ olan bir $c$, sonra $R(c, a, d)$ olan bir $d$ vardır ve $i > 0$ için $A_{i-1}(c)$ ile $A_{i-1}(d)$ de sağlanır. $\mathrm{Hyp}_2$ gereğince $R(b, Sa, d)$. Şimdi sayın.
+*İlerleme.* $p_i$, bir $a$ değişkeni için $\neg \mathrm{Hyp}_2, \neg A_i(a), A_i(Sa)$'nın bir türetiminin yüksekliği olsun. $p_i \leq 8i + 13$'ün olanaklı olduğunu iddia ediyoruz. Sözle akıl yürütme şöyledir: $b$ bir nokta olsun, $i > 0$ ise $A_{i-1}(b)$ de sağlansın. $A_i(a)$ gereğince $R(b, a, c)$ olan bir $c$, sonra $R(c, a, d)$ olan bir $d$ vardır ve $i > 0$ için $A_{i-1}(c)$ ile $A_{i-1}(d)$ de sağlanır. $\mathrm{Hyp}_2$ gereğince $R(b, Sa, d)$. Şimdi sayın.
 
 - $\mathrm{Hyp}_2$'nin kullanımı, dördü $\exists$ ve ikisi $\wedge$ için olmak üzere 6 adım alır.
 - $i = 0$ için, $d$ ile bir $\exists$ adımı, $A_0(a)$'nın iki kullanımının her biri için iki adım ve $b$ ile bir $\forall$ adımı vardır. Dolayısıyla $p_0 = 6 + 1 + 4 + 1 = 12$.
@@ -80,7 +80,7 @@ Tümevarımla $d_i \leq \max(8i + 4, \, 2k + 3 + 5i)$. $i = k$ için bu, $d_k \l
 :::
 
 ::: corollary cor:focl-no-fixed-tower (Üstellerin sabit bir sayısı yetmez) {lean="none: the calculus is not in Mathlib"}
-Hiçbir sabit $m$ için, yüksekliği $h$ olan bir türetimi bulunan her sekuentin, yüksekliği en çok $2_m(h)$ olan kesmesiz bir türetimi yoktur.
+Şu özelliği taşıyan sabit bir $m$ sayısı yoktur: Yüksekliği $h$ olan bir türetimi bulunan her sekuentin, yüksekliği en çok $2_m(h)$ olan kesmesiz bir türetimi vardır.
 :::
 
 ::: proof
@@ -97,7 +97,7 @@ Olsaydı @thm:focl-lower-bound teoreminin 1. maddesi gereğince $G_k$'nin kesmes
 | 1 | 18 | 39 | 2 | 2 | 11 | 16 |
 | 2 | 27 | 93 | 4 | 4 | 26 | 47 |
 | 3 | 33 | 195 | 16 | 16 | 104 | 186 |
-| 4 | 41 | 393 | 65536 | çalıştırılmadı | çalıştırılmadı | çalıştırılmadı |
+| 4 | 41 | 393 | 65 536 | çalıştırılmadı | çalıştırılmadı | çalıştırılmadı |
 
 Eleme, tam olarak teoremin istediği $2_k$ örneği bulur. $k \leq 2$ için kesmesiz türetim kesmeli olandan küçüktür. $k = 3$ için daha az sekuenti vardır, ama daha yüksektir. $k = 4$ için en az 65 536 $\exists$ adımı vardır, kesmeli türetimin ise 393 sekuenti vardır. @thm:focl-cut-elimination teoreminin üst sınırında daha çok kat vardır, çünkü kesme formülünün rankı $4k + 2$'dir: Sınır, $4k + 3$ üstelden oluşan bir kuledir.
 

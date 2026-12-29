@@ -42,7 +42,7 @@ $$ \varphi_e(e) = f(h(e)) = f(p) . $$
 
 *Kısa ispat yoktur.* $q \le f(p)$'nin, $A$'nın $\mathsf{PA}$'da bir ispatının kodu olduğunu varsayalım. $s$, $H(e, s)$'yi sağlayan sayı olsun, yani $U(s) = f(p)$. O zaman $C(\bar{e}, \bar{s}, \bar{q})$ doğrudur ve $\mathsf{PRA}$ onu @lem:hilp-computes gereğince ispatlar. Dolayısıyla $\mathsf{PRA}$, $\neg L(\bar{e})$'yi, $\mathsf{PA}$ da $\neg A$'yı ispatlar. O zaman $\mathsf{PA}$ tutarlı değildir. Ama $\mathsf{PA}$ tutarlıdır, dolayısıyla böyle bir $q$ yoktur.
 
-*Uzun bir ispat.* Son adım gereğince $\neg \mathrm{Prf}_{\mathsf{PA}}(\bar{q}, \overline{\ulcorner A \urcorner})$, sonlu sayıdaki $q \le f(p)$ değerlerinin her biri için doğrudur. $\mathsf{PRA}$ bu cümleleri, ayrıca $H(\bar{e}, \bar{s})$ ve $U(\bar{s}) = \overline{f(p)}$'yi ispatlar. Başka hiçbir $s$'nin $H(\bar{e}, s)$'yi sağlamadığını da ispatlar. @eq:hilp-speedup-formula gereğince $\mathsf{PRA}$, $L(\bar{e})$'yi, dolayısıyla $\mathsf{PA}$, $A$'yı ispatlar.
+*Uzun bir ispat.* Bir önceki adım gereğince $\neg \mathrm{Prf}_{\mathsf{PA}}(\bar{q}, \overline{\ulcorner A \urcorner})$, sonlu sayıdaki $q \le f(p)$ değerlerinin her biri için doğrudur. $\mathsf{PRA}$ bu cümleleri, ayrıca $H(\bar{e}, \bar{s})$ ve $U(\bar{s}) = \overline{f(p)}$'yi ispatlar. Başka hiçbir $s$'nin $H(\bar{e}, s)$'yi sağlamadığını da ispatlar. @eq:hilp-speedup-formula gereğince $\mathsf{PRA}$, $L(\bar{e})$'yi, dolayısıyla $\mathsf{PA}$, $A$'yı ispatlar.
 :::
 
 $f$ fonksiyonu, hesaplanabilir olduğu sürece istediğiniz kadar hızlı büyüyebilir. $\mathsf{PA}$'nın, $f$ için programın her zaman durduğunu ispatlaması gerekmez. İspat yalnızca programın tek bir girdide durduğunu kullanır ve bu sonlu bir hesaptır.
@@ -50,7 +50,7 @@ $f$ fonksiyonu, hesaplanabilir olduğu sürece istediğiniz kadar hızlı büyü
 ::: example ex:hilp-speedup-tower ($f(p) = 2^p$ için cümle)
 $f(p) = 2^p$ için $A$ cümlesi, $\mathsf{PA}$'da kodu en çok $2^p$ olan bir ispatının olmadığını söyler. Burada $p$ bir harf değil sabit bir sayıdır: $A$'nın $\mathsf{PA}^{+}$'daki bir ispatının kodu. $\mathrm{Con}_{\mathsf{PA}}$'ya güvenen birinin, kodu $p$ olan tek bir ispata ihtiyacı vardır. Yalnızca $\mathsf{PA}$'ya güvenen birinin ise kodu $2^p$'nin üstünde olan bir ispata ihtiyacı vardır.
 
-Daha hızlı fonksiyonlar vardır. Kuleler $2_0 = 1$ ve $2_{k + 1} = 2^{2_k}$ ile tanımlanır. Dolayısıyla $2_1 = 2$ ve $2_2 = 4$, sonra $2_3 = 16$ ve $2_4 = 65536$. $f(p) = 2_p$ fonksiyonu hesaplanabilirdir. Demek ki bir cümle ve onun $p$ kodu için, $\mathsf{PA}$'daki her ispatın kodu $p$ tane ikiden oluşan bir kulenin üstündedir (@fig:hilp-speedup). Hiçbir bilgisayar onu saklayamaz. Yine de teorem gereğince vardır.
+Daha hızlı fonksiyonlar vardır. Kuleler $2_0 = 1$ ve $2_{k + 1} = 2^{2_k}$ ile tanımlanır. Dolayısıyla $2_1 = 2$ ve $2_2 = 4$, sonra $2_3 = 16$ ve $2_4 = 65\,536$. $f(p) = 2_p$ fonksiyonu hesaplanabilirdir. Demek ki bir cümle ve onun $\mathsf{PA}^{+}$'daki ispatının $p$ kodu için, $\mathsf{PA}$'daki her ispatın kodu $p$ tane ikiden oluşan bir kulenin üstündedir (@fig:hilp-speedup). Hiçbir bilgisayar onu saklayamaz. Yine de teorem gereğince vardır.
 :::
 
 ::: figure fig:hilp-speedup {fig=f13-hilp-speedup width=1.0}

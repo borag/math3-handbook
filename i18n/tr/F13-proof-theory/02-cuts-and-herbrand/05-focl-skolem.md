@@ -81,12 +81,12 @@ $=$ sembolü varken terimlerin yerine değişken koymak başarısız olabilir. �
 
 ## Aramanın hesaplanabilir sınırı yoktur
 
-::: proposition prop:focl-no-bound (Terimlerde hesaplanabilir bir sınır yoktur) {lean="none: this undecidability result is not in Mathlib"}
+::: proposition prop:focl-no-bound (Terimler için hesaplanabilir bir sınır yoktur) {lean="none: this undecidability result is not in Mathlib"}
 $A$ niceleyicisiz olsun. $\exists \vec x \, A$ cümlesi için bir *derinlik sınırı*, şu özelliği taşıyan bir $N$ sayısıdır: $\exists \vec x \, A$ geçerliyse $A$'nın, derinliği en çok $N$ olan terimlerle sonlu sayıda kapalı örneği birlikte geçerlidir. Hiçbir program böyle her cümle için bir derinlik sınırı hesaplamaz.
 :::
 
 ::: proof
-Böyle bir programın bulunduğunu varsayalım. $\varphi$, @thm:henk-church teoreminin sonlu dilinde bir cümle olsun. $\varphi$'nin bir prenex biçimini ve onun $\exists \vec x \, A$ Herbrand normal biçimini hesaplayın ve program $N$'yi versin. Derinliği en çok $N$ olan sonlu sayıda kapalı terim vardır. $A$'nın bu terimlerle bütün örneklerinin birlikte geçerli olup olmadığını @lem:focl-quantifier-free ile sınayın. @thm:focl-herbrand-general gereğince cevap ancak ve ancak $\varphi$ geçerliyse “evet”tir. Dolayısıyla bir program bu dilin hangi cümlelerinin geçerli olduğuna karar verirdi ve @thm:henk-church bunu dışlar.
+Böyle bir programın bulunduğunu varsayalım. $\varphi$, @thm:henk-church teoreminin sonlu dilinde bir cümle olsun. $\varphi$'nin bir prenex biçimini ve onun $\exists \vec x \, A$ Herbrand normal biçimini hesaplayın ve program $N$'yi versin. Derinliği en çok $N$ olan sonlu sayıda kapalı terim vardır. $A$'nın bu terimlerle bütün örneklerinin birlikte geçerli olup olmadığını @lem:focl-quantifier-free ile test edin. @thm:focl-herbrand-general gereğince cevap ancak ve ancak $\varphi$ geçerliyse “evet”tir. Dolayısıyla bir program bu dilin hangi cümlelerinin geçerli olduğuna karar verirdi ve @thm:henk-church bunu dışlar.
 :::
 
 ## Skolem fonksiyonları
