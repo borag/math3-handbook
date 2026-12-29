@@ -24,7 +24,7 @@ $$ s_n(K) \le \frac{2 \sqrt2 \, \rho^2}{\rho - 1} \, \lVert M \rVert_{L^2(I)} \,
 ::: proof
 Plan şudur: $k(\cdot, y)$'nin Chebyshev katsayılarını bir Laurent serisiyle sınırlar, seriyi $N$ terimden sonra keser ve en iyi yaklaşımı kullanırız.
 
-*Adım 1: katsayılar.* Hipotezdeki gibi bir $y$'yi sabitleyin ve analitik devamın $z \in E_\rho$'daki değeri için $k(z, y)$ yazın. $F(w) = k(\frac12 (w + \frac1w), y)$ fonksiyonu $\frac1\rho < |w| < \rho$ halkasında holomorftur, $|F| \le M(y)$ ve $F(\frac1w) = F(w)$'dir. @thm:laur-laurent gereğince $F(w) = \sum_{n \in \mathbb{Z}} c_n w^n$'dir ve katsayılar tek olduğundan $c_{-n} = c_n$'dir. $c_n$'nin $|w| = r$ çemberi üzerindeki integral formülü, her $r < \rho$ için $|c_n| \le M(y) r^{-n}$ verir. Demek ki $n \ge 0$ için $|c_n| \le M(y) \rho^{-n}$'dir.
+*Adım 1: katsayılar.* Hipotezdeki gibi bir $y$'yi sabitleyin ve analitik devamın $z \in E_\rho$'daki değeri için $k(z, y)$ yazın. $F(w) = k(\frac12 (w + \frac1w), y)$ fonksiyonu $\frac1\rho < |w| < \rho$ dairesel halkasında holomorftur, $|F| \le M(y)$ ve $F(\frac1w) = F(w)$'dir. @thm:laur-laurent gereğince $F(w) = \sum_{n \in \mathbb{Z}} c_n w^n$'dir ve katsayılar tek olduğundan $c_{-n} = c_n$'dir. $c_n$'nin $|w| = r$ çemberi üzerindeki integral formülü, her $r < \rho$ için $|c_n| \le M(y) r^{-n}$ verir. Demek ki $n \ge 0$ için $|c_n| \le M(y) \rho^{-n}$'dir.
 
 $w = e^{i\theta}$ ve $x = \cos\theta$ alın. $T_n$ Chebyshev polinomu $T_n(\cos\theta) = \cos n\theta$ eşitliğini sağlar (@def:sw-chebyshev-polynomial). Demek ki şu geçerlidir:
 $$ k(x, y) = c_0 + \sum_{n \ge 1} c_n (e^{i n \theta} + e^{-i n \theta}) = c_0 + \sum_{n \ge 1} 2 c_n T_n(x) \qquad (-1 \le x \le 1) . $$ {#eq:hske-chebyshev}
@@ -33,7 +33,7 @@ $$ k(x, y) = c_0 + \sum_{n \ge 1} c_n (e^{i n \theta} + e^{-i n \theta}) = c_0 +
 
 *Adım 3: seriyi kesmek.* $N \ge 0$ olsun ve $h$, @eq:hske-chebyshev serisinin $n \le N - 1$ olan terimlerinin toplamı olsun. Bu, rankı en çok $N$ olan dejenere bir çekirdektir. $[-1, 1]$ üzerinde $|T_n| \le 1$ olduğundan $N \ge 1$ için
 $$ |k(x, y) - h(x, y)| \le \sum_{n \ge N} 2 M(y) \rho^{-n} = \frac{2 \rho}{\rho - 1} \, M(y) \, \rho^{-N} , $$
-olur; $|k| \le M(y)$ olduğundan $N = 0$ için de geçerlidir. Karenin $[-1, 1] \times I$ üzerinde integralini alırız. @lem:hske-approximation-numbers lemmasının 1. maddesi gereğince şu geçerlidir:
+olur; $|k| \le M(y)$ olduğundan $N = 0$ için de geçerlidir. Bu sınırın karesinin $[-1, 1] \times I$ üzerinde integralini alırız. @lem:hske-approximation-numbers lemmasının 1. maddesi gereğince şu geçerlidir:
 $$ s_{N+1}(K) \le \lVert K - H \rVert \le \lVert k - h \rVert \le \sqrt2 \, \frac{2 \rho}{\rho - 1} \, \lVert M \rVert \, \rho^{-N} . $$
 $n = N + 1$ ile bu, @eq:hske-analytic-bound sınırıdır.
 :::

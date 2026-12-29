@@ -18,7 +18,7 @@ $|\sigma|$ çarpanı, @thm:abeq-stability teoreminin $|\sigma|^{1/2}$ çarpanıy
 
 ## Kaç doğru? {#sec:abeq-link-sampling link=C6}
 
-$|x| > b$ için $f$ 0 olsun ve $|\xi| > N$ için $\hat f$ küçük olsun. Her açıda, frekansları $N$'ye kadar olan bir fonksiyon $d \le \frac{1}{2N}$ aralıklı örnekler gerektirir. @eq:abeq-slice gereğince $\varphi_k = \frac{\pi k}{M}$ açıları $\hat f$'yi 0'dan geçen $M$ doğru üzerinde verir. $|\xi| = N$ çemberi üzerinde iki komşu arasındaki uzaklık yaklaşık $\frac{\pi N}{M}$'dir. $f$, çapı $2b$ olan bir dairenin dışında 0 olduğundan $\hat f$'nin örnekleri arasındaki uzaklık en çok $\frac{1}{2b}$ olmalıdır. Bu, şu kuralı verir:
+$|x| > b$ için $f$ 0 olsun ve $|\xi| > N$ için $\hat f$ küçük olsun. Her açıda, frekansları $N$'ye kadar olan bir fonksiyon $d \le \frac{1}{2N}$ aralıklı örnekler gerektirir. @eq:abeq-slice gereğince $\varphi_k = \frac{\pi k}{M}$ açıları $\hat f$'yi 0'dan geçen $M$ doğru üzerinde verir. $|\xi| = N$ çemberi üzerinde iki komşu arasındaki uzaklık yaklaşık $\frac{\pi N}{M}$'dir. $f$, çapı $2b$ olan bir diskin dışında 0 olduğundan $\hat f$'nin örnekleri arasındaki uzaklık en çok $\frac{1}{2b}$ olmalıdır. Bu, şu kuralı verir:
 $$ M \ge 2\pi b N . $$ {#eq:abeq-angles}
 C6'daki resim için $b = 1$ ve $d = \frac{1}{64}$'tür, dolayısıyla $N = 32$ ve $2\pi b N \approx 201$'dir. C6 180 açı alır; bu biraz daha azdır. Kural bir teorem değil, büyüklük için bir yol göstericidir.
 

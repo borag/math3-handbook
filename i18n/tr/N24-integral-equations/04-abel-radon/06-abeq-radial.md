@@ -57,10 +57,10 @@ Sol yan $r$'ye göre süreklidir. Sağ yan için $p = \sqrt{r^2 + q^2}$ alın; o
 $p$ uzaklığındaki bir doğru $|x| < p$ olan noktalardan geçmez. Yine de @eq:abeq-radial-inversion gereğince $f(r)$ değeri, $p \ge r$ olan bütün $F(p)$'lere bağlıdır. Merkezden geçen doğrular $f(0)$ için yetmez, çünkü dışarıdaki her şeyin toplamını da taşırlar. Öteki doğrular ne kadar çıkarılacağını söyler.
 :::
 
-Daire için $r < 1$ ise $f = 1$ ve $r > 1$ ise $f = 0$'dır, dolayısıyla $f$, $C^1$'de değildir. Ama ispat onun için de bir sonuç verir. $f$, $\int_0^b |f(r)| \, r \, dr < \infty$ olan ve $r \ge b$ için $f(r) = 0$ olan bir Borel fonksiyonu olsun. $F$, her $a > 0$ için $[a, b]$ üzerinde mutlak sürekli ve $F(b) = 0$ olsun. O zaman @eq:abeq-radial-inversion hemen her $r > 0$ için geçerlidir. Gerçekten $u$, $L^1$'dedir ve Abel denklemini çözer ve $G$, $G(0) = 0$ ile her $[0, b^2 - a^2]$ aralığında mutlak süreklidir. Demek ki orada @cor:abeq-smooth-data uygulanabilir.
+Disk için $r < 1$ ise $f = 1$ ve $r > 1$ ise $f = 0$'dır, dolayısıyla $f$, $C^1$'de değildir. Ama ispat onun için de bir sonuç verir. $f$, $\int_0^b |f(r)| \, r \, dr < \infty$ olan ve $r \ge b$ için $f(r) = 0$ olan bir Borel fonksiyonu olsun. $F$, her $a > 0$ için $[a, b]$ üzerinde mutlak sürekli ve $F(b) = 0$ olsun. O zaman @eq:abeq-radial-inversion hemen her $r > 0$ için geçerlidir. Gerçekten $u$, $L^1$'dedir ve Abel denklemini çözer ve $G$, $G(0) = 0$ ile her $[0, b^2 - a^2]$ aralığında mutlak süreklidir. Demek ki orada @cor:abeq-smooth-data uygulanabilir.
 
 ::: example ex:abeq-radial-table (Dört fonksiyon)
-*Daire.* $p < 1$ uzaklığındaki doğrunun dairenin içindeki kirişinin uzunluğu $F(p) = 2\sqrt{1 - p^2}$'dir. Ters çevirmeyi kontrol etmek için $w = p^2$ alın:
+*Disk.* $p < 1$ uzaklığındaki doğrunun diskin içindeki kirişinin uzunluğu $F(p) = 2\sqrt{1 - p^2}$'dir. Ters çevirmeyi kontrol etmek için $w = p^2$ alın:
 $$ - \frac1\pi \int_r^1 \frac{F'(p) \, dp}{\sqrt{p^2 - r^2}} = \frac1\pi \int_r^1 \frac{2p \, dp}{\sqrt{(1 - p^2)(p^2 - r^2)}} = \frac1\pi \int_{r^2}^1 \frac{dw}{\sqrt{(1 - w)(w - r^2)}} = 1 . $$
 
 *Kuvvetler.* $m \ge 0$ bir tam sayı olmak üzere $r \le 1$ için $f(r) = (1 - r^2)^m$ ve dışarıda 0 olsun. $c = \sqrt{1 - p^2}$ ile şunu elde ederiz:
@@ -73,7 +73,7 @@ $m = 1, 2, 3$ için çarpan $\frac43, \frac{16}{15}, \frac{32}{35}$'tir. Demek k
 
 | $p$ | 0 | 0.25 | 0.5 | 0.75 |
 | --- | --- | --- | --- | --- |
-| daire | 2 | 1.9365 | 1.7321 | 1.3229 |
+| disk | 2 | 1.9365 | 1.7321 | 1.3229 |
 | $1 - r^2$ | 1.3333 | 1.2103 | 0.8660 | 0.3858 |
 | $e^{-\pi r^2}$ | 1 | 0.8217 | 0.4559 | 0.1708 |
 | gaz sütunu | 1.6762 | 1.6209 | 1.2619 | 0.4727 |
@@ -86,7 +86,7 @@ Son fonksiyonun merkezindeki çukur, 0'dan 1'e kadar azalan $F$'de görülemez.
 $h = \frac bn$ ile $i = 0, \dots, n - 1$ için $p_i = ih$ uzaklıklarında $F$'yi bildiğimizi varsayın. $f$'yi her $jh \le r < (j + 1)h$ halkasında sabit alırız. $p_i$ uzaklığındaki doğru $j < i$ olan halkalara rastlamaz. Demek ki en dıştaki halka son doğrudan, sonraki halka ondan önceki doğrudan çıkar ve merkeze kadar böyle sürer. Yöntemi kullananlar buna soğan soymak der [@cormack1979].
 
 ::: algorithm alg:abeq-rings (Dışarıdan merkeze doğru radyal bir fonksiyon)
-Girdi: $i = 0, \dots, n - 1$ için $\frac{ib}{n}$ uzaklıklarındaki doğru integralleri olan `F[i]` ve dışında $f$'nin 0 olduğu $b$ yarıçapı. Program bu yarıçapı `R` ile gösterir. Çıktı: $\frac{jb}{n}$ ile $\frac{(j + 1)b}{n}$ arasındaki halkadaki değer olan `f[j]`. $i$ doğrusunun $jh$ yarıçaplı daire içindeki kirişinin uzunluğu $2h\sqrt{j^2 - i^2}$'dir. Bu, `examples/N24/abel` paketinin `Rings` fonksiyonudur.
+Girdi: $i = 0, \dots, n - 1$ için $\frac{ib}{n}$ uzaklıklarındaki doğru integralleri olan `F[i]` ve dışında $f$'nin 0 olduğu $b$ yarıçapı. Program bu yarıçapı `R` ile gösterir. Çıktı: $\frac{jb}{n}$ ile $\frac{(j + 1)b}{n}$ arasındaki halkadaki değer olan `f[j]`. $i$ doğrusunun $jh$ yarıçaplı disk içindeki kirişinin uzunluğu $2h\sqrt{j^2 - i^2}$'dir. Bu, `examples/N24/abel` paketinin `Rings` fonksiyonudur.
 
 ```go file=examples/N24/abel/abel.go region=rings
 n := len(F)
@@ -118,7 +118,7 @@ Kesin veriyle daha çok doğru daha iyidir. Hatalarla daha çok doğru daha köt
 :::
 
 ::: figure fig:abeq-noise {fig=n24-abeq-noise width=0.9}
-80 doğrudan gaz sütunu. Eğri $f$'dir, noktalar @alg:abeq-rings algoritmasının değerleridir. (a) Kesin veri. (b) Hatası $F(0)$'ın en çok yüzde 1'i olan veri.
+80 doğrudan gaz sütunu. Eğri $f$'dir, noktalar @alg:abeq-rings algoritmasının değerleridir. (a) Kesin veri. (b) Hatası $F(0)$'ın en çok %1'i olan veri.
 :::
 
 ::: check chk:abeq-radial

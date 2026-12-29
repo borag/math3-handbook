@@ -51,7 +51,7 @@ $0 < \varepsilon < b$ olsun.
 :::
 
 ::: exercise exr:abeq-moment-test {level=2}
-1. $f$, merkezi $a$ ve yarıçapı $\rho$ olan daire üzerinde 1, dışarıda 0 olsun. @eq:abeq-moments formülünü $m = 0$ ve $m = 1$ için doğrudan $Rf$'den kontrol edin.
+1. $f$, merkezi $a$ ve yarıçapı $\rho$ olan disk üzerinde 1, dışarıda 0 olsun. @eq:abeq-moments formülünü $m = 0$ ve $m = 1$ için doğrudan $Rf$'den kontrol edin.
 2. Bir tarayıcı bir cisim için $Rf(0, p)$ ve $Rf(\frac\pi2, p)$'yi veriyor. Cismin kütlesini ve kütle merkezini nasıl bulursunuz?
 3. $e^{-\pi p^2} (1 + p \cos \varphi)$ ve $e^{-\pi p^2} (1 + p \cos 3\varphi)$ fonksiyonlarının hangisi bir $f$ Schwartz fonksiyonu için $Rf$ olamaz? İkisi de @eq:abeq-even eşitliğini sağlar.
 :::
@@ -119,7 +119,7 @@ $A$'nın $L^2(0, 1)$ üzerinde kompakt bir operatör ve bütün $n$'ler için $s
 ::: exercise exr:abeq-convex {level=4}
 $K$, düzlemde dışbükey kompakt bir küme olsun.
 
-1. Her $x \notin K$ noktası için, $K$'yi içeren ama $x$'i içermeyen kapalı bir daire olduğunu gösterin.
+1. Her $x \notin K$ noktası için, $K$'yi içeren ama $x$'i içermeyen kapalı bir disk olduğunu gösterin.
 2. $f$ kompakt destekli sürekli bir fonksiyon olsun ve $K$'yi kesmeyen her doğru üzerinden integrali 0 olsun. $K$'nin dışında $f = 0$ olduğunu gösterin.
 3. $f \in L^1(\mathbb{R}^2)$'nin kompakt desteği olsun ve doğrunun $K$'yi kesmediği hemen her $(\varphi, p)$ için $Rf(\varphi, p) = 0$ olsun. $K$'nin dışında hemen her yerde $f = 0$ olduğunu gösterin.
 4. 2\. maddenin sonucu her $K$ kompakt kümesi için doğru mudur?

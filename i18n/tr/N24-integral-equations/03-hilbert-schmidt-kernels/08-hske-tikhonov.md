@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Seriyi, önceki kısımdaki gibi, $m$ terimden sonra kesmek için tekil fonksiyonlar gerekir. Yalnızca bir tane ikinci tür doğrusal denklem gerektiren bir yedek vardır. $K f = g$'yi istemeyiz. $\lVert K f - g \rVert$'yi küçük yapan ve kendisi büyük olmayan bir fonksiyon ararız. $\alpha > 0$ için şöyle olsun:
+Seriyi, önceki kısımdaki gibi, $m$ terimden sonra kesmek için tekil fonksiyonlar gerekir. Yalnızca bir tane ikinci tür doğrusal denklem gerektiren bir yedek vardır. $K f = g$ olmasını istemeyiz. $\lVert K f - g \rVert$'yi küçük yapan ve kendisi büyük olmayan bir fonksiyon ararız. $\alpha > 0$ için şöyle olsun:
 $$ \Phi_\alpha(f) = \lVert K f - g \rVert^2 + \alpha \lVert f \rVert^2 \qquad (f \in L^2(I)) . $$ {#eq:hske-tikhonov-functional}
 Bu, *Tikhonov yöntemidir*. $\alpha$ sayısı, büyük bir $f$'nin bedelini belirler.
 

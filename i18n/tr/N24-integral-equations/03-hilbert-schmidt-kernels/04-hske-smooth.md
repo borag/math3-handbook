@@ -66,7 +66,7 @@ $\sum_j j^{2r} \cdot \frac{1}{j^{2r + 1} \log^2(j + 1)}$ toplamı sonludur, dola
 
 $a$ ve $b$, $[0, 1]$ üzerinde sürekli fonksiyonlar olsun ve
 $$ k(x, y) = a(x) \, \frac{(x - y)_+^r}{r!} \, b(y) + k_1(x, y) , \qquad (x - y)_+^r = \begin{cases} (x - y)^r & \text{eğer } y < x , \\ 0 & \text{eğer } y > x , \end{cases} $$
-olsun; burada $k_1$'in $x$'e göre $r + 1$. mertebeden türevi $L^2$'dedir. O zaman $a$ ve $k_1$ pürüzsüz ise $a(x) b(x)$, $\frac{\partial^r k}{\partial x^r}$'nin köşegenin $(x, x)$ noktasındaki sıçramasıdır ve şu geçerlidir:
+olsun; burada $k_1$'in $x$'e göre $r + 1$. mertebeden türevi $L^2$'dedir. $a$ ve $k_1$ pürüzsüz ise $a(x) b(x)$, $\frac{\partial^r k}{\partial x^r}$'nin köşegenin $(x, x)$ noktasındaki sıçramasıdır. Bu pürüzsüzlük koşulu olmadan da şu geçerlidir:
 $$ \lim_{n \to \infty} n^{r+1} s_n(K) = \Big( \frac1\pi \int_0^1 |a(x) b(x)|^{\frac{1}{r+1}} \, dx \Big)^{r+1} . $$ {#eq:hske-jump}
 
 Bu, Birman ve Solomyak'ın homojen tekillikli çekirdekler üzerine bir teoreminin özel durumudur [@birmansolomyak1970; @birmansolomyak1977]. Biz [@fournaissobolev2026, Teorem 7.7] içindeki biçimi alıyoruz; orada $a$ ve $b$ aralığın uçlarında 0'dır. Öteki veriler bizim araçlarımızla çıkar. Bu yalnızca bir taslaktır. @thm:hske-smooth gereğince $n^{r+1} s_n(K_1) \to 0$'dır. $x = \varepsilon x'$, $y = \varepsilon y'$ değişken değiştirmesi $V^{r+1}$'in tekil değerlerini $\varepsilon^{r+1}$ ile çarptığından, bir uçtaki $\varepsilon$ genişliğinde bir şeridin sayıları, $r + 1$ ranklı bir operatör dışında, $s_n = O(\varepsilon^{r+1} n^{-r-1})$'dir. Bu küçük parçaları @lem:hske-approximation-numbers lemmasının 2. maddesi toplar.

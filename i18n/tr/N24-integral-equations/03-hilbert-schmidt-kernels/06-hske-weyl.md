@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Son iki kısım tekil değerleri sınırladı. Bir $u - \lambda K u = g$ integral denklemi içinse özdeğerleri bilmek isteriz. $K$ öz-eşlenik, hatta yalnızca normal ise $s_n = |\mu_n|$'dir ve iki liste uyuşur. Genel bir çekirdek için listeler farklıdır. $V$ integral alma operatörünün tekil değerleri $\frac{1}{(n - \frac12) \pi}$'dir ve hiç özdeğeri yoktur. Demek ki tekil değerler özdeğerler için alt sınır vermez. Ama aşağıdaki anlamda bir üst sınır verirler.
+Önceki iki kısım tekil değerleri sınırladı. Bir $u - \lambda K u = g$ integral denklemi içinse özdeğerleri bilmek isteriz. $K$ öz-eşlenik, hatta yalnızca normal ise $s_n = |\mu_n|$'dir ve iki liste uyuşur. Genel bir çekirdek için listeler farklıdır. $V$ integral alma operatörünün tekil değerleri $\frac{1}{(n - \frac12) \pi}$'dir ve hiç özdeğeri yoktur. Demek ki tekil değerler özdeğerler için alt sınır vermez. Ama aşağıdaki anlamda bir üst sınır verirler.
 
 $H \ne \{0\}$ karmaşık bir Hilbert uzayı ve $T$, $H$ üzerinde kompakt bir operatör olsun. Her $\mu \ne 0$ özdeğeri için $\ker (\mu - T)^m$, $m = 1, 2, \dots$, uzayları sonlu boyutludur ve bir yerden sonra büyümez (@thm:fred-riesz, @prop:fred-chains). Birleşimleri olan $E(\mu)$'nün boyutu, $\mu$'nün [[algebraic-multiplicity|cebirsel katlılığıdır]]. $T$'nin sıfırdan farklı özdeğerlerini $|\mu_1| \ge |\mu_2| \ge \cdots$ olan bir $\mu_1, \mu_2, \dots$ listesine yazarız ve her özdeğer cebirsel katlılığı kadar tekrarlanır. Liste boş, sonlu ya da sonsuz olabilir; sonsuzsa $\mu_n \to 0$'dır (@thm:fred-spectrum).
 

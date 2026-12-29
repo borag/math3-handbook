@@ -1,12 +1,12 @@
 ---
-title: "Bir daireye değmeyen doğrular"
+title: "Bir diske değmeyen doğrular"
 source: content/N24-integral-equations/04-abel-radon/08-abeq-support.md
 source_hash: "6631ff36"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Güçlü bir soğurucu, örneğin bir metal parçası, içinden geçen doğruların üzerindeki her şeyi gizler. Çevresindeki yoğunluğu, ona değmeyen doğrulardan yine de bulabilir miyiz? @ex:abeq-interior gereğince ters görev olanaksızdır: bir daireyi kesen doğrular fonksiyonu dairenin içinde belirlemez. Bir daireye değmeyen doğrular için cevap evettir. Fikir, $f$'yi açıya göre bir Fourier serisine açmaktır. O zaman her katsayı Abel türünden kendi denklemini sağlar.
+Güçlü bir soğurucu, örneğin bir metal parçası, içinden geçen doğruların üzerindeki her şeyi gizler. Çevresindeki yoğunluğu, ona değmeyen doğrulardan yine de bulabilir miyiz? @ex:abeq-interior gereğince ters görev olanaksızdır: bir diski kesen doğrular fonksiyonu diskin içinde belirlemez. Bir diske değmeyen doğrular için cevap evettir. Fikir, $f$'yi açıya göre bir Fourier serisine açmaktır. O zaman her katsayı Abel türünden kendi denklemini sağlar.
 
 $|x| \ge b$ için $f(x) = 0$ olan sınırlı bir $f$ Borel fonksiyonu ve $l \in \mathbb{Z}$ için şöyle olsun:
 $$ f_l(r) = \frac{1}{2\pi} \int_0^{2\pi} f(r \cos \vartheta, r \sin \vartheta) \, e^{-il\vartheta} \, d\vartheta , \qquad g_l(p) = \frac{1}{2\pi} \int_0^{2\pi} Rf(\varphi, p) \, e^{-il\varphi} \, d\varphi . $$ {#eq:abeq-angle-coefficients}
@@ -30,39 +30,39 @@ Burada $\cos(l\psi) = \cos(|l|\psi) = T_{|l|}(\frac pr)$'dir. $r = \sqrt{p^2 + t
 @eq:abeq-even gereğince $Rf(\varphi, -p) = Rf(\varphi + \pi, p)$'dir. $g_l(-p)$'nin integralinde $\varphi$'nin yerine $\varphi - \pi$ koyun. $e^{il\pi} = (-1)^l$ çarpanı dışarı çıkar. $|p| \ge b$ olan bir doğru $|x| < b$ olan hiçbir noktadan geçmez.
 :::
 
-::: example ex:abeq-off-center (Merkezde olmayan bir daire)
-$c = 0.5$ ve $\rho = 0.3$ olmak üzere $f$, merkezi $(c, 0)$ ve yarıçapı $\rho < c$ olan daire üzerinde 1, dışarıda 0 olsun. $|x| = r$ çemberi daireyi $|r - c| < \rho$ ise, $\cos \beta = \frac{r^2 + c^2 - \rho^2}{2rc}$ olmak üzere $|\vartheta| < \beta$ olan noktalarda keser. Demek ki $l \ne 0$ için $f_l(r) = \frac{\sin l\beta}{l\pi}$'dir. Öte yandan merkezin doğruya uzaklığı $|p - c \cos \varphi|$'dir, dolayısıyla kökün içi pozitifse
+::: example ex:abeq-off-center (Merkezde olmayan bir disk)
+$c = 0.5$ ve $\rho = 0.3$ olmak üzere $f$, merkezi $(c, 0)$ ve yarıçapı $\rho < c$ olan disk üzerinde 1, dışarıda 0 olsun. $|x| = r$ çemberi diski $|r - c| < \rho$ ise, $\cos \beta = \frac{r^2 + c^2 - \rho^2}{2rc}$ olmak üzere $|\vartheta| < \beta$ olan noktalarda keser. Demek ki $l \ne 0$ için $f_l(r) = \frac{\sin l\beta}{l\pi}$'dir. Öte yandan merkezin doğruya uzaklığı $|p - c \cos \varphi|$'dir, dolayısıyla kökün içi pozitifse
 $$ Rf(\varphi, p) = 2 \sqrt{\rho^2 - (p - c \cos \varphi)^2} $$
-ve değilse 0'dır. @eq:abeq-cormack formülünün iki yanı, biri $r$ biri $\varphi$ üzerinden, iki farklı integraldir. Program ikisini de hesaplar ve tablonun bütün basamaklarında uyuşurlar.
+ve aksi hâlde 0'dır. @eq:abeq-cormack formülünün iki yanı, biri $r$ biri $\varphi$ üzerinden, iki farklı integraldir. Program ikisini de hesaplar ve tablonun bütün basamaklarında uyuşurlar.
 
 | $p$ | 0.1 | 0.3 | 0.5 | 0.7 |
 | --- | --- | --- | --- | --- |
 | $g_1(p)$ | 0.0442 | 0.1661 | 0.1586 | 0.0696 |
 | $g_2(p)$ | -0.1385 | 0.0055 | 0.0810 | 0.0590 |
 
-Dairede $r \ge 0.2$'dir, dolayısıyla $f_1(0.1) = f_2(0.1) = 0$'dır. Ama $g_1(0.1)$ ve $g_2(0.1)$ 0 değildir. 0'a uzaklığı $0.1$ olan doğru daha dışarıdaki noktalardan geçer.
+Diskte $r \ge 0.2$'dir, dolayısıyla $f_1(0.1) = f_2(0.1) = 0$'dır. Ama $g_1(0.1)$ ve $g_2(0.1)$ 0 değildir. 0'a uzaklığı $0.1$ olan doğru daha dışarıdaki noktalardan geçer.
 :::
 
 ::: theorem thm:abeq-support (Radon dönüşümü için destek teoremi) {lean="none: Mathlib has no Radon transform"}
 $f$, $\mathbb{R}^2$ üzerinde kompakt destekli sürekli bir fonksiyon ve $a \ge 0$ olsun. Bütün $\varphi$'ler ve $|p| > a$ olan bütün $p$'ler için $Rf(\varphi, p) = 0$ ise $|x| > a$ olan bütün $x$'ler için $f(x) = 0$'dır.
 :::
 
-Buna düzlemde **Radon dönüşümü için destek teoremi** (support theorem for the Radon transform) denir. $|p| > a$ olan doğrular, $|x| \le a$ kapalı dairesine değmeyen doğrulardır (@fig:abeq-hole). Açık daire için $|p| = a$ olan doğrular da vardır. $Rf$ sürekli olduğundan bu bir şey değiştirmez.
+Buna düzlemde **Radon dönüşümü için destek teoremi** (support theorem for the Radon transform) denir. $|p| > a$ olan doğrular, $|x| \le a$ kapalı diskine değmeyen doğrulardır (@fig:abeq-hole). Açık disk için $|p| = a$ olan doğrular da vardır. $Rf$ sürekli olduğundan bu bir şey değiştirmez.
 
 ::: figure fig:abeq-hole {fig=n24-abeq-hole width=0.62}
-Bir daire ve ona değmeyen doğrular. $f$ fonksiyonu açık renkli bölgede 0 değildir ve koyu dairede bilinmez. Daireye değmeyen doğrular $f$'yi dairenin dışında belirler.
+Bir disk ve ona değmeyen doğrular. $f$ fonksiyonu açık renkli bölgede 0 değildir ve koyu diskte bilinmez. Diske değmeyen doğrular $f$'yi diskin dışında belirler.
 :::
 
 ::: proof
 Planın üç adımı vardır. Birincisi, $p > a$ için her $g_l$ 0'dır, dolayısıyla @eq:abeq-cormack, $f_l$ için sağ yanı 0 olan bir denklemdir. İkincisi, @eq:abeq-outside ifadesindeki değişkenlerle bu, genel çekirdekli Abel denklemidir ve yalnızca 0 çözümü vardır. Üçüncüsü, bir çember üzerinde sürekli bir fonksiyon, bütün Fourier katsayıları 0 ise 0'dır.
 
-*Madde 1.* $|x| \ge b$ için $f(x) = 0$ olsun. $b \le a$ ise gösterilecek bir şey yoktur. Demek ki $b > a$ olsun ve $a < a' < b$ olan bir $a'$ seçin. $a' \le |x| \le b$ için $f(x) = 0$ olduğunu gösteririz. $a'$ keyfî olduğundan teorem budur.
+*Madde 1.* $|x| \ge b$ için $f(x) = 0$ olsun. $b \le a$ ise gösterilecek bir şey yoktur. Bu yüzden $b > a$ olsun ve $a < a' < b$ olan bir $a'$ seçin. $a' \le |x| \le b$ için $f(x) = 0$ olduğunu gösteririz. $a'$ keyfî olduğundan teorem budur.
 
 $l \in \mathbb{Z}$ olsun. @eq:abeq-angle-coefficients gereğince $p > a$ için $g_l(p) = 0$'dır. $f$ düzgün sürekli olduğundan $f_l$ fonksiyonu süreklidir.
 
 *Madde 2.* $s = b^2 - r^2$, $t = b^2 - p^2$, $T = b^2 - a'^2$ ve $u(s) = f_l(\sqrt{b^2 - s})$ alın. $a' \le p \le b$ için @eq:abeq-cormack formülü şu olur:
 $$ \int_0^t \frac{k(t, s)}{\sqrt{t - s}} \, u(s) \, ds = 0 , \qquad k(t, s) = T_{|l|} \left( \sqrt{\frac{b^2 - t}{b^2 - s}} \right) , \qquad 0 < t < T . $$ {#eq:abeq-support-kernel}
-$0 \le s \le t \le T$ için $b^2 - t$ ve $b^2 - s$ sayıları $a'^2$ ile $b^2$ arasındadır. Demek ki kökün altındaki bölüm $\frac{a'^2}{b^2} > 0$ ile 1 arasındadır. Buna göre $k$ ve $\partial_1 k$, kapalı üçgen üzerinde süreklidir. Köşegende $k(t, t) = T_{|l|}(1) = 1$'dir. $\alpha = \frac12$ ile @thm:abeq-general teoreminin 2. maddesi gereğince denklemin $L^1(0, T)$ içinde yalnızca bir çözümü vardır. Bu, $u = 0$'dır. Demek ki hemen her $r \in [a', b]$ için ve $f_l$ sürekli olduğundan böyle her $r$ için $f_l(r) = 0$'dır.
+$0 \le s \le t \le T$ için $b^2 - t$ ve $b^2 - s$ sayıları $a'^2$ ile $b^2$ arasındadır. Demek ki kökün altındaki oran $\frac{a'^2}{b^2} > 0$ ile 1 arasındadır. Buna göre $k$ ve $\partial_1 k$, kapalı üçgen üzerinde süreklidir. Köşegende $k(t, t) = T_{|l|}(1) = 1$'dir. $\alpha = \frac12$ ile @thm:abeq-general teoreminin 2. maddesi gereğince denklemin $L^1(0, T)$ içinde yalnızca bir çözümü vardır. Bu, $u = 0$'dır. Demek ki hemen her $r \in [a', b]$ için ve $f_l$ sürekli olduğundan böyle her $r$ için $f_l(r) = 0$'dır.
 
 *Madde 3.* $r \in [a', b]$'yi sabitleyin. $\vartheta \mapsto f(r \cos \vartheta, r \sin \vartheta)$ fonksiyonu süreklidir, periyodu $2\pi$'dir ve bütün $f_l(r)$ Fourier katsayıları 0'dır. Demek ki bütün Fejér ortalamaları 0'dır. Bunlar fonksiyona yakınsar (@thm:fejr-fejer), dolayısıyla fonksiyon 0'dır.
 :::
@@ -80,7 +80,7 @@ $z = x_1 + i x_2$ ve $k \ge 2$ bir tam sayı olsun. $p \ne 0$ olan bir doğru ü
 
 Fonksiyon 0'da tekildir, ama onu orada değiştirebiliriz. $a > 0$ için şöyle olsun:
 $$ f(z) = z^{-k} \quad \text{eğer } |z| \ge a , \qquad f(z) = \frac{\bar z^k}{a^{2k}} \quad \text{eğer } |z| < a . $$ {#eq:abeq-power-counterexample}
-$|z| = a$ üzerinde $\bar z = \frac{a^2}{z}$'dir, dolayısıyla $f$ süreklidir. $|z| \le a$ kapalı dairesine değmeyen her doğru üzerinden integrali 0'dır, ama bütün $z \ne 0$ için $f(z) \ne 0$'dır. Demek ki @thm:abeq-support, $f$'nin azalması üzerine bir koşul olmadan yanlıştır. $k$ ne kadar büyük olursa olsun $|f(z)| \le |z|^{-k}$ azalması yetmez.
+$|z| = a$ üzerinde $\bar z = \frac{a^2}{z}$'dir, dolayısıyla $f$ süreklidir. $|z| \le a$ kapalı diskine değmeyen her doğru üzerinden integrali 0'dır, ama bütün $z \ne 0$ için $f(z) \ne 0$'dır. Demek ki @thm:abeq-support, $f$'nin azalması üzerine bir koşul olmadan yanlıştır. $k$ ne kadar büyük olursa olsun $|f(z)| \le |z|^{-k}$ azalması yetmez.
 
 $z^{-2}$'nin integralleri 0'a ne kadar hızlı yakınsar? Bir doğrunun $|t| \le L$ parçası üzerinden integralin büyüklüğü $\frac{2L}{p^2 + L^2}$'dir. Tablo üç doğru için değerleri gösterir.
 

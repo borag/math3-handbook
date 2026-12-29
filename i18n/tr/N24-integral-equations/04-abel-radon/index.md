@@ -14,7 +14,7 @@ Bir sikloit yayı üzerinde üç boncuk, farklı yüksekliklerde durgun hâlden 
 
 Aynı denklem başka bir sorunun arkasında da vardır. Bir X ışını, bir yoğunluğun bir doğru üzerinden integralini ölçer. Bu integrallerden yoğunluğu nasıl buluruz? Yoğunluk yalnızca bir noktaya olan uzaklığa bağlıysa bu yine Abel denklemidir. Johann Radon 1917'de genel durumu bu duruma indirgedi ve bugün hastanelerdeki tarayıcılar böyle verilerden resimler hesaplar.
 
-Bu bölüm denklemi telden tarayıcıya kadar izler. Önce onu bir formülle çözer ve çözümün pürüzsüzlükten ne kadar yitirdiğini görürüz. Genel bir çekirdek için bir formülümüz yoktur, ama varlık ve teklik üzerine yine bir teoremimiz vardır. Sonra düzlemdeki fonksiyonlara geçeriz. Radon formülünü ispatlar ve bir daireye değmeyen doğruların, fonksiyonu dairenin dışında belirlediğini gösteririz. Son kısım verideki hataların nasıl büyüdüğünü ölçer.
+Bu bölüm denklemi telden tarayıcıya kadar izler. Önce onu bir formülle çözer ve çözümün pürüzsüzlükten ne kadar yitirdiğini görürüz. Genel bir çekirdek için bir formülümüz yoktur, ama varlık ve teklik üzerine yine bir teoremimiz vardır. Sonra düzlemdeki fonksiyonlara geçeriz. Radon formülünü ispatlar ve bir diske değmeyen doğruların, fonksiyonu diskin dışında belirlediğini gösteririz. Son kısım verideki hataların nasıl büyüdüğünü ölçer.
 
 ## Hedefler
 
@@ -26,7 +26,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir kaydırağın verilen bir iniş süresine sahip olduğu eğriyi bulmak ve sikloitte sürenin neden her yükseklikten aynı olduğunu açıklamak;
 - radyal bir fonksiyonu doğrular üzerinden integrallerinden, bir formülle ve bir programla, yeniden bulmak;
 - bir fonksiyonun bir noktadaki değerini, doğru integrallerinin ortalamalarından hesaplamak;
-- bir daireye değmeyen doğruların neyi belirlediğine karar vermek için açıya göre Fourier serilerini kullanmak;
+- bir diske değmeyen doğruların neyi belirlediğine karar vermek için açıya göre Fourier serilerini kullanmak;
 - verilen bir verinin, bir fonksiyonun doğru integralleri olup olamayacağını test etmek.
 
 ## Ön koşullar

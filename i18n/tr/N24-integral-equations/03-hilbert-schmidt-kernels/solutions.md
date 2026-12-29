@@ -107,7 +107,7 @@ $\mu \ne 0$ ve $f \ne 0$ ile $K f = \mu f$ ise bütün $n$'ler için $(\hat c(n)
 $$ k(x, y) = \sum_{\hat c(n) \ne 0} |\hat c(n)| \cdot \zeta_n \varphi_n(x) \cdot \overline{\varphi_n(y)} $$
 olur, çünkü iki yan da aynı operatöre aittir. $\zeta_n \varphi_n$ fonksiyonları ortonormaldir. Demek ki tekil değerleri @prop:hske-kernel-expansion önermesinin 2. maddesi verir.
 2. $K$, $(\varphi_n)$ sisteminde köşegendir. Demek ki ancak ve ancak bütün $\hat c(n)$'ler gerçek ise öz-eşleniktir. Bu, hemen her $t$ için $c(-t) = \overline{c(t)}$ demektir.
-3. Kısmi integral, $n \ne 0$ için $\hat c(n) = \frac{i}{2\pi n}$ ve $\hat c(0) = 0$ verir. Demek ki $s_{2m-1} = s_{2m} = \frac{1}{2\pi m}$ ve $n s_n \to \frac1\pi$'dir. Karede $y > x$ için $k(x, y) = x - y + \frac12$ ve $y < x$ için $x - y - \frac12$'dir. Demek ki sıçrama $-1$'dir ve $r = 0$, $a = -1$ ve $b = 1$ ile @eq:hske-jump de $\frac1\pi$ verir.
+3. Kısmi integrasyon, $n \ne 0$ için $\hat c(n) = \frac{i}{2\pi n}$ ve $\hat c(0) = 0$ verir. Demek ki $s_{2m-1} = s_{2m} = \frac{1}{2\pi m}$ ve $n s_n \to \frac1\pi$'dir. Karede $y > x$ için $k(x, y) = x - y + \frac12$ ve $y < x$ için $x - y - \frac12$'dir. Demek ki sıçrama $-1$'dir ve $r = 0$, $a = -1$ ve $b = 1$ ile @eq:hske-jump de $\frac1\pi$ verir.
 :::
 
 ::: solution exr:hske-abs
@@ -123,7 +123,7 @@ $$ s_{2n+1}(K) \le s_{2n-1}(2 W^2) \le 2 s_n(W)^2 = \frac{8}{(n - \frac12)^2 \pi
 
 ::: solution exr:hske-picard-volterra
 1. $(V^* h)(y) = \int_y^1 h(x) \, dx$'tir. Bu, bütün $y$'ler için 0 ise hemen her yerde $h = 0$'dır. Demek ki $N(V^*) = \{0\}$'dır ve @thm:hske-picard, toplamın ancak ve ancak $V f = g$'nin bir $f \in L^2[0, 1]$ çözümü varsa sonlu olduğunu söyler. Mutlak sürekli fonksiyonlar için temel teorem (@thm:ldiff-ftc) gereğince bu, $g$'nin, $g(0) = 0$ ve $g' = f \in L^2[0, 1]$ olan mutlak sürekli bir fonksiyona hemen her yerde eşit olduğu anlamına gelir. Ayrıca $N(V) = \{0\}$'dır. Demek ki çözüm $f^\dagger = g'$ ve toplam $\lVert f^\dagger \rVert^2 = \int_0^1 |g'|^2$'dir.
-2. $g = 1$ için $\langle \tilde e_n, g \rangle = \sqrt2 \, \frac{1 - \cos \omega_n}{\omega_n} = \frac{\sqrt2}{\omega_n}$'dir. Demek ki toplamın her terimi 2'dir ve toplam sonsuzdur: $g(0) \ne 0$'dır. $g = x$ için kısmi integral $\langle \tilde e_n, g \rangle = \sqrt2 \, \frac{\sin \omega_n}{\omega_n^2} = \pm \frac{\sqrt2}{\omega_n^2}$ verir. Terimler $\frac{2}{\omega_n^2}$'dir ve toplamları $\frac{8}{\pi^2} \sum \frac{1}{(2n - 1)^2} = 1 = \int_0^1 |g'|^2$'dir.
+2. $g = 1$ için $\langle \tilde e_n, g \rangle = \sqrt2 \, \frac{1 - \cos \omega_n}{\omega_n} = \frac{\sqrt2}{\omega_n}$'dir. Demek ki toplamın her terimi 2'dir ve toplam sonsuzdur: $g(0) \ne 0$'dır. $g = x$ için kısmi integrasyon $\langle \tilde e_n, g \rangle = \sqrt2 \, \frac{\sin \omega_n}{\omega_n^2} = \pm \frac{\sqrt2}{\omega_n^2}$ verir. Terimler $\frac{2}{\omega_n^2}$'dir ve toplamları $\frac{8}{\pi^2} \sum \frac{1}{(2n - 1)^2} = 1 = \int_0^1 |g'|^2$'dir.
 :::
 
 ::: solution exr:hske-tikhonov-unique

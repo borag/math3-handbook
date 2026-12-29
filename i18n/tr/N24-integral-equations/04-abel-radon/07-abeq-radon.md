@@ -60,7 +60,7 @@ $d = 0.1$, $0.05$ ve $0.025$ adımlarıyla program $0.420940$, $0.421641$ ve $0.
 ::: example ex:abeq-interior (Bir noktanın yakınındaki doğrular yetmez)
 $0 < \varepsilon < b$ olsun. $C^1(\mathbb{R}^2)$'de, $|x| \ge b$ için $f(x) = 0$ olan radyal bir $f$ fonksiyonu vardır ki 0'a uzaklığı $\varepsilon$'dan küçük olan her doğru üzerinden integrali 0'dır, ama yine de $f(0) \ne 0$'dır.
 
-Onu bulmak için önce doğru integrali dönüşümünü seçeriz. $F \ge 0$, $C^2[0, \infty)$'da, $\varepsilon < p < b$ için pozitif ve başka yerde 0 olan bir fonksiyon olsun, örneğin orada $F(p) = (p - \varepsilon)^3 (b - p)^3$. @eq:abeq-outside ifadesindeki $t$ değişkeniyle $G$, $C^2[0, b^2]$'dedir ve 0'da $G'$ ile birlikte 0'dır. @cor:abeq-smooth-data gereğince $u = \frac{1}{\sqrt\pi} J^{1/2} G'$ fonksiyonu, sağ yanı $G$ olan Abel denklemini çözer. $G'(0) = 0$ olduğundan $G' = J^1 G''$ ve $u = \frac{1}{\sqrt\pi} J^1 J^{1/2} G''$'dür, dolayısıyla $u \in C^1[0, b^2]$ ve $u(0) = u'(0) = 0$'dır. $|x| \le b$ için $f(x) = u(b^2 - |x|^2)$ ve dışarıda $f(x) = 0$ olsun. Bu, $C^1(\mathbb{R}^2)$'de bir fonksiyondur ve doğru integrali dönüşümü $F$'dir. @eq:abeq-center ve kısmi integral gereğince şu geçerlidir:
+Onu bulmak için önce doğru integrali dönüşümünü seçeriz. $F \ge 0$, $C^2[0, \infty)$'da, $\varepsilon < p < b$ için pozitif ve başka yerde 0 olan bir fonksiyon olsun, örneğin orada $F(p) = (p - \varepsilon)^3 (b - p)^3$. @eq:abeq-outside ifadesindeki $t$ değişkeniyle $G$, $C^2[0, b^2]$'dedir ve 0'da $G'$ ile birlikte 0'dır. @cor:abeq-smooth-data gereğince $u = \frac{1}{\sqrt\pi} J^{1/2} G'$ fonksiyonu, sağ yanı $G$ olan Abel denklemini çözer. $G'(0) = 0$ olduğundan $G' = J^1 G''$ ve $u = \frac{1}{\sqrt\pi} J^1 J^{1/2} G''$'dür, dolayısıyla $u \in C^1[0, b^2]$ ve $u(0) = u'(0) = 0$'dır. $|x| \le b$ için $f(x) = u(b^2 - |x|^2)$ ve dışarıda $f(x) = 0$ olsun. Bu, $C^1(\mathbb{R}^2)$'de bir fonksiyondur ve doğru integrali dönüşümü $F$'dir. @eq:abeq-center ve kısmi integrasyon gereğince şu geçerlidir:
 $$ f(0) = - \frac1\pi \int_\varepsilon^b \frac{F'(p)}{p} \, dp = - \frac1\pi \int_\varepsilon^b \frac{F(p)}{p^2} \, dp < 0 . $$
 
 Tıpta buna iç problem denir: vücudun küçük bir bölgesinden geçen ışınlar bu bölgedeki yoğunluğu belirlemez. Bölgeden geçmeyen ışınlar da gerekir.
@@ -69,5 +69,5 @@ Tıpta buna iç problem denir: vücudun küçük bir bölgesinden geçen ışın
 ::: check chk:abeq-radon
 1. $f(x) = e^{-\pi |x|^2}$ için @eq:abeq-center formülünü kullanın ve doğru integrali dönüşümünden $f(0)$'ı hesaplayın. Bu fonksiyonun kompakt desteği yoktur, ama formül onun için de geçerlidir.
 2. $|x| \ge b$ için $f(x) = 0$ olsun. Hangi $q$'lar için kesinlikle $F_x(q) = 0$'dır?
-3. $f$, $|x| < 1$ dairesi üzerinde 1 ve dışarıda 0 olan fonksiyon ve $|x| > 1$ olsun. O zaman $f(x) = 0$'dır. $F_x'(q)$'nun işareti hep aynı mıdır? @eq:abeq-radon ifadesindeki integral neden 0 olabilir?
+3. $f$, $|x| < 1$ diski üzerinde 1 ve dışarıda 0 olan fonksiyon ve $|x| > 1$ olsun. O zaman $f(x) = 0$'dır. $F_x'(q)$'nun işareti hep aynı mıdır? @eq:abeq-radon ifadesindeki integral neden 0 olabilir?
 :::

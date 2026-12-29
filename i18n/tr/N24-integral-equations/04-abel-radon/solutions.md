@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:abeq-radial
-1. Dairede $r^2 = 1 - (1 - r^2)$'dir ve dönüşüm doğrusaldır. Demek ki $p \le 1$ için $F(p) = 2\sqrt{1 - p^2} - \frac43 (1 - p^2)^{3/2}$'dir.
+1. Diskte $r^2 = 1 - (1 - r^2)$'dir ve dönüşüm doğrusaldır. Demek ki $p \le 1$ için $F(p) = 2\sqrt{1 - p^2} - \frac43 (1 - p^2)^{3/2}$'dir.
 2. @eq:abeq-radial-transform içinde $t = a\tau$ alın: $2 \int_0^\infty f \big( \frac1a \sqrt{p^2 + t^2} \big) \, dt = a \, F(\frac pa)$.
 3. $p \ge \frac12$ için. @eq:abeq-radial-inversion formülünde yalnızca $p \ge r$ olan uzaklıklar vardır.
 :::
@@ -79,7 +79,7 @@ Son integral, $\tau = \sin^2 \psi$ ile, $\int_0^{\pi/2} 2 \sin^2 \psi \, d\psi$'
 :::
 
 ::: solution exr:abeq-ring
-Halka, 2 yarıçaplı daireden 1 yarıçaplı dairenin çıkarılmışıdır. Demek ki $F(p)$ iki kirişin farkıdır:
+Halka, 2 yarıçaplı diskten 1 yarıçaplı diskin çıkarılmışıdır. Demek ki $F(p)$ iki kirişin farkıdır:
 $$ F(p) = 2\sqrt{4 - p^2} - 2\sqrt{1 - p^2} \quad (0 \le p \le 1) , \qquad F(p) = 2\sqrt{4 - p^2} \quad (1 \le p \le 2) , $$
 ve $p \ge 2$ için $F(p) = 0$'dır. $0 < p < 1$ için türev $2p \big( \frac{1}{\sqrt{1 - p^2}} - \frac{1}{\sqrt{4 - p^2}} \big) > 0$'dır ve $p > 1$ için fonksiyon azalır. En büyük değer, deliğe teğet olan doğrularda, $F(1) = 2\sqrt3 \approx 3.464$'tür. Merkezde $F(0) = 2$'dir.
 :::
@@ -90,7 +90,7 @@ Doğrunun $dy$ yüksekliğindeki bir parçasının uzunluğu $\frac{dy}{\sin \va
 
 ::: solution exr:abeq-beta-integral
 1. $\tau = \frac{1}{1 + w}$ alın. O zaman $1 - \tau = \frac{w}{1 + w}$ ve $|d\tau| = \frac{dw}{(1 + w)^2}$'dir ve $w$, $(0, \infty)$'u dolaşır. İntegralin altındaki fonksiyon $(1 + w)^\alpha \, w^{\alpha - 1} (1 + w)^{1 - \alpha} (1 + w)^{-2} = \frac{w^{\alpha - 1}}{1 + w}$ olur.
-2. $0 < \arg z < 2\pi$ ile $z^{\alpha - 1} = |z|^{\alpha - 1} e^{i(\alpha - 1) \arg z}$ olsun. İntegral yolu, pozitif eksenin üst yanı boyunca $\varepsilon$'dan $A$'ya, $|z| = A$ çemberi boyunca, alt yan boyunca geri ve $|z| = \varepsilon$ çemberi boyunca gider. Alt yanda fonksiyonun ek bir $e^{2\pi i(\alpha - 1)} = e^{2\pi i\alpha}$ çarpanı vardır. Büyük çember üzerinden integralin büyüklüğü en çok $2\pi A \cdot \frac{A^{\alpha - 1}}{A - 1}$'dir; bu, $\alpha < 1$ olduğundan $A \to \infty$ iken 0'a yakınsar. Küçük çember üzerinden integralin büyüklüğü en çok $2\pi\varepsilon \cdot \frac{\varepsilon^{\alpha - 1}}{1 - \varepsilon}$'dur; bu, $\alpha > 0$ olduğundan 0'a yakınsar. $-1 = e^{i\pi}$'deki rezidü $e^{i\pi(\alpha - 1)} = -e^{i\pi\alpha}$'dır. Demek ki $(1 - e^{2\pi i\alpha}) \, I = -2\pi i \, e^{i\pi\alpha}$'dır. $-e^{i\pi\alpha}$'ya bölün:
+2. $0 < \arg z < 2\pi$ ile $z^{\alpha - 1} = |z|^{\alpha - 1} e^{i(\alpha - 1) \arg z}$ olsun. Kontur, pozitif eksenin üst yanı boyunca $\varepsilon$'dan $A$'ya, $|z| = A$ çemberi boyunca, alt yan boyunca geri ve $|z| = \varepsilon$ çemberi boyunca gider. Alt yanda fonksiyonun ek bir $e^{2\pi i(\alpha - 1)} = e^{2\pi i\alpha}$ çarpanı vardır. Büyük çember üzerinden integralin büyüklüğü en çok $2\pi A \cdot \frac{A^{\alpha - 1}}{A - 1}$'dir; bu, $\alpha < 1$ olduğundan $A \to \infty$ iken 0'a yakınsar. Küçük çember üzerinden integralin büyüklüğü en çok $2\pi\varepsilon \cdot \frac{\varepsilon^{\alpha - 1}}{1 - \varepsilon}$'dur; bu, $\alpha > 0$ olduğundan 0'a yakınsar. $-1 = e^{i\pi}$'deki rezidü $e^{i\pi(\alpha - 1)} = -e^{i\pi\alpha}$'dır. Demek ki $(1 - e^{2\pi i\alpha}) \, I = -2\pi i \, e^{i\pi\alpha}$'dır. $-e^{i\pi\alpha}$'ya bölün:
 $$ I = \frac{2\pi i}{e^{i\pi\alpha} - e^{-i\pi\alpha}} = \frac{\pi}{\sin \pi\alpha} . $$
 Kesin olması için iki doğrusal parça, açıları $\pm\delta$ olan ışınlar üzerinde alınır ve $\delta \to 0$ limitine geçilir. Fonksiyon, eksenin her yanına kadar sürekli olduğundan buna izin vardır.
 :::
@@ -146,12 +146,12 @@ $$ \int_0^\infty \frac{dq}{(c^2 + q^2)^{3/2}} = \bigg[ \frac{q}{c^2 \sqrt{c^2 + 
 $$ \int_{p_1}^{p_2} |H(p)| \, dp \le \int_{p_1}^\infty |f'(r)| \int_{p_1}^m \frac{2p \, dp}{\sqrt{r^2 - p^2}} \, dr = \int_{p_1}^\infty |f'(r)| \, w(r) \, dr , $$
 $r \le p_2$ ise $w(r) = 2\sqrt{r^2 - p_1^2} \le 2\sqrt{p_2^2 - p_1^2}$'dir. $r > p_2$ ise $w$, $r$'ye göre azalır, dolayısıyla aynı sınır geçerlidir. $f'$ integrallenebilir olduğundan integral sonludur. Bu, $H(p)$'nin hemen her $p$ için var olduğunu da gösterir. Fubini teoremi gereğince $\int_{p_1}^{p_2} H(p) \, dp = \int_{p_1}^\infty f'(r) \, w(r) \, dr$'dir. Bu, $A \to \infty$ için şunun limitidir:
 $$ \int_{p_1}^A f'(r) \cdot 2\sqrt{r^2 - p_1^2} \, dr - \int_{p_2}^A f'(r) \cdot 2\sqrt{r^2 - p_2^2} \, dr . $$
-Kısmi integral alın. Birinci integral $2 f(A) \sqrt{A^2 - p_1^2} - \int_{p_1}^A f(r) \frac{2r}{\sqrt{r^2 - p_1^2}} \, dr$'dir ve $A f(A) \to 0$ olduğundan $-F(p_1)$'e yakınsar. Aynı biçimde ikincisi $-F(p_2)$'ye yakınsar. Fark $F(p_2) - F(p_1)$'dir.
+Kısmi integrasyon uygulayın. Birinci integral $2 f(A) \sqrt{A^2 - p_1^2} - \int_{p_1}^A f(r) \frac{2r}{\sqrt{r^2 - p_1^2}} \, dr$'dir ve $A f(A) \to 0$ olduğundan $-F(p_1)$'e yakınsar. Aynı biçimde ikincisi $-F(p_2)$'ye yakınsar. Fark $F(p_2) - F(p_1)$'dir.
 2. $w = p^2$ alın. $r > 0$ için integral $\frac12 \int_{r^2}^{\rho^2} \frac{dw}{\sqrt{(w - r^2)(\rho^2 - w)}} = \frac12 B(\frac12, \frac12) = \frac\pi2$'dir. $r = 0$ için $\int_0^\rho \frac{dp}{\sqrt{\rho^2 - p^2}} = \frac\pi2$'dir.
 3. Madde 1 gereğince @eq:abeq-radial-inversion formülünün sağ yanı şudur:
 $$ - \frac2\pi \int_r^\infty \frac{p}{\sqrt{p^2 - r^2}} \int_p^\infty \frac{f'(\rho)}{\sqrt{\rho^2 - p^2}} \, d\rho \, dp = - \frac2\pi \int_r^\infty f'(\rho) \int_r^\rho \frac{p \, dp}{\sqrt{(p^2 - r^2)(\rho^2 - p^2)}} \, d\rho . $$
 $f'$'nün yerinde $|f'|$ ile son çift katlı integral, işaret dışında, $\int_r^\infty |f'(\rho)| \, d\rho$'dur ve bu sonludur. Demek ki yer değiştirmeye izin vardır. Madde 2 gereğince sonuç, $f(\rho) \to 0$ olduğundan, $-\int_r^\infty f'(\rho) \, d\rho = f(r)$'dir.
-4. Gauss fonksiyonu, $\varepsilon = 1$ ile $\frac{1}{1 + r^2}$ fonksiyonu ve gaz sütunu. Sonuncunun türevi $r = 1$'de 0'dır, dolayısıyla fonksiyon $C^1$'dedir. Aynı nedenle $m \ge 2$ olan $(1 - r^2)^m$ fonksiyonları da $C^1$'dedir. Dairedeki $1 - r^2$ fonksiyonunun $r = 1$'de bir köşesi, dairenin ise orada bir sıçraması vardır. Bunlar $C^1$'de değildir.
+4. Gauss fonksiyonu, $\varepsilon = 1$ ile $\frac{1}{1 + r^2}$ fonksiyonu ve gaz sütunu. Sonuncunun türevi $r = 1$'de 0'dır, dolayısıyla fonksiyon $C^1$'dedir. Aynı nedenle $m \ge 2$ olan $(1 - r^2)^m$ fonksiyonları da $C^1$'dedir. Diskteki $1 - r^2$ fonksiyonunun $r = 1$'de bir köşesi, diskin ise orada bir sıçraması vardır. Bunlar $C^1$'de değildir.
 :::
 
 ::: solution exr:abeq-cosine-kernel
@@ -169,9 +169,9 @@ $$ \int_0^x u(s) \, ds = \frac2\pi \int_0^x \frac{t \, \cosh \big( c \sqrt{x^2 -
 ::: solution exr:abeq-three-space
 1. Düzlemin noktaları $y \perp \omega$ ile $p\omega + y$'dir ve 0'a uzaklıkları $r = \sqrt{p^2 + |y|^2}$'dir. Düzlemde kutupsal koordinatlarla $P(\omega, p) = 2\pi \int_0^\infty h(\sqrt{p^2 + \rho^2}) \, \rho \, d\rho = 2\pi \int_{|p|}^\infty h(r) \, r \, dr$'dir. $p > 0$ için bu, $\partial_p P = -2\pi p \, h(p)$ verir, dolayısıyla şu geçerlidir:
 $$ h(r) = - \frac{\partial_p P(\omega, r)}{2\pi r} \quad (r > 0) , \qquad h(0) = - \frac{1}{2\pi} \, \partial_p^2 P(\omega, 0) . $$
-2. Frekans için $\tau$ yazarız. @eq:abeq-slice eşitliğindeki gibi, Fubini teoremi $\int P(\omega, p) \, e^{-2\pi i p \tau} \, dp = \hat f(\tau\omega)$ verir. Önce $\hat f$'nin integrallenebilir olduğunu gösteririz. $f$ ve $\Delta f$ fonksiyonları kompakt destekli ve süreklidir, dolayısıyla $L^2$'dedir ve $(1 + 4\pi^2 |\xi|^2) \hat f(\xi)$, $f - \Delta f$'nin dönüşümüdür. Cauchy ile Schwarz'ın eşitsizliği gereğince $\int |\hat f| \le \lVert f - \Delta f \rVert_2 \, \big( \int (1 + 4\pi^2 |\xi|^2)^{-2} \, d\xi \big)^{1/2}$'dir. $\mathbb{R}^3$'te son integral sonludur. Ters çevirme formülü (@thm:ftr-inversion) ve kutupsal koordinatlar (@thm:cvar-polar) gereğince şu geçerlidir:
+2. Frekans için $\tau$ yazarız. @eq:abeq-slice eşitliğindeki gibi, Fubini teoremi $\int P(\omega, p) \, e^{-2\pi i p \tau} \, dp = \hat f(\tau\omega)$ verir. Önce $\hat f$'nin integrallenebilir olduğunu gösteririz. $f$ ve $\Delta f$ fonksiyonları kompakt destekli ve süreklidir, dolayısıyla $L^2$'dedir ve $(1 + 4\pi^2 |\xi|^2) \hat f(\xi)$, $f - \Delta f$'nin dönüşümüdür. Cauchy-Schwarz eşitsizliği gereğince $\int |\hat f| \le \lVert f - \Delta f \rVert_2 \, \big( \int (1 + 4\pi^2 |\xi|^2)^{-2} \, d\xi \big)^{1/2}$'dir. $\mathbb{R}^3$'te son integral sonludur. Ters çevirme formülü (@thm:ftr-inversion) ve kutupsal koordinatlar (@thm:cvar-polar) gereğince şu geçerlidir:
 $$ f(x) = \int_{S^2} \int_0^\infty \hat f(\tau\omega) \, e^{2\pi i \tau x \cdot \omega} \, \tau^2 \, d\tau \, d\sigma(\omega) = \frac12 \int_{S^2} \int_{-\infty}^\infty \tau^2 \hat f(\tau\omega) \, e^{2\pi i \tau x \cdot \omega} \, d\tau \, d\sigma(\omega) . $$
-$(\tau, \omega)$ ve $(-\tau, -\omega)$ aynı noktayı verdiğinden ikinci biçim geçerlidir. İntegralin altında türev alabildiğimizden $P(\omega, \cdot)$ fonksiyonu kompakt destekli ve $C^2$'dedir. İki kısmi integral, $\partial_p^2 P$'nin dönüşümünün $-4\pi^2 \tau^2 \hat f(\tau\omega)$ olduğunu gösterir. Hemen her $\omega$ için bu, $\tau$'ya göre integrallenebilirdir ve o zaman içteki integral, ters çevirme formülü gereğince $-\frac{1}{4\pi^2} \partial_p^2 P(\omega, x \cdot \omega)$'dır. $\partial_p^2 P$, $p$'ye göre sürekli olduğundan bu her noktada geçerlidir. Bu, @eq:abeq-three-space formülünü verir. Sabitin $f = e^{-\pi |x|^2}$ ve $x = 0$ ile kontrolü: burada $P = e^{-\pi p^2}$, $\partial_p^2 P(\omega, 0) = -2\pi$ ve $\frac{1}{8\pi^2} \cdot 4\pi \cdot 2\pi = 1$'dir.
+$(\tau, \omega)$ ve $(-\tau, -\omega)$ aynı noktayı verdiğinden ikinci biçim geçerlidir. İntegralin altında türev alabildiğimizden $P(\omega, \cdot)$ fonksiyonu kompakt destekli ve $C^2$'dedir. İki kısmi integrasyon, $\partial_p^2 P$'nin dönüşümünün $-4\pi^2 \tau^2 \hat f(\tau\omega)$ olduğunu gösterir. Hemen her $\omega$ için bu, $\tau$'ya göre integrallenebilirdir ve o zaman içteki integral, ters çevirme formülü gereğince $-\frac{1}{4\pi^2} \partial_p^2 P(\omega, x \cdot \omega)$'dır. $\partial_p^2 P$, $p$'ye göre sürekli olduğundan bu her noktada geçerlidir. Bu, @eq:abeq-three-space formülünü verir. Sabitin $f = e^{-\pi |x|^2}$ ve $x = 0$ ile kontrolü: burada $P = e^{-\pi p^2}$, $\partial_p^2 P(\omega, 0) = -2\pi$ ve $\frac{1}{8\pi^2} \cdot 4\pi \cdot 2\pi = 1$'dir.
 3. Yalnızca $x$'ten geçen düzlemler ve $x$'e yakın olanlar, çünkü ikinci bir türev yalnızca o yerin yakınındaki değerleri gerektirir. Düzlemde @eq:abeq-radon bütün doğruları gerektirir. Demek ki $\mathbb{R}^3$'te düzlemlerle olan problem, $\mathbb{R}^2$'de doğrularla olandan daha basittir.
 :::
 
@@ -186,18 +186,18 @@ Bu, başka bir sabitle @eq:abeq-square-modulus eşitsizliğidir. @thm:abeq-singu
 :::
 
 ::: solution exr:abeq-convex
-1. $K$ boşsa bu açıktır. Değilse $y$, $K$'nin $x$'e en yakın noktası, $\nu = \frac{x - y}{|x - y|}$ ve $e = \frac12 |x - y| > 0$ olsun. $z \in K$ için $y$'den $z$'ye doğru parçası $K$'nin içindedir. Hiçbir noktası $x$'e $y$'den daha yakın değildir, dolayısıyla $\nu \cdot (z - y) \le 0$'dır. $d$, $K$ üzerinde $|z - y|$'nin en büyük değeri ve $R > e$ olsun ve $R$ yarıçaplı, $m = y - (R - e)\nu$ merkezli kapalı daireyi alın. $z \in K$ için şu geçerlidir:
+1. $K$ boşsa bu açıktır. Değilse $y$, $K$'nin $x$'e en yakın noktası, $\nu = \frac{x - y}{|x - y|}$ ve $e = \frac12 |x - y| > 0$ olsun. $z \in K$ için $y$'den $z$'ye doğru parçası $K$'nin içindedir. Hiçbir noktası $x$'e $y$'den daha yakın değildir, dolayısıyla $\nu \cdot (z - y) \le 0$'dır. $d$, $K$ üzerinde $|z - y|$'nin en büyük değeri ve $R > e$ olsun ve $R$ yarıçaplı, $m = y - (R - e)\nu$ merkezli kapalı diski alın. $z \in K$ için şu geçerlidir:
 $$ |z - m|^2 = |z - y|^2 + 2(R - e) \, \nu \cdot (z - y) + (R - e)^2 \le d^2 + (R - e)^2 , $$
-$d^2 + e^2 \le 2Re$ ise bu en çok $R^2$'dir. Demek ki büyük $R$ için daire $K$'yi içerir. $x = y + 2e\nu$ noktasının $m$'ye uzaklığı $R + e$'dir, dolayısıyla bu nokta dairede değildir.
-2. $x \notin K$ olsun ve madde 1'den $m$ merkezli ve $R$ yarıçaplı bir $D$ dairesi alın. $D$'ye değmeyen bir doğru $K$'ye de değmez, dolayısıyla integrali 0'dır. $f(\cdot + m)$ fonksiyonu kompakt destekli ve süreklidir ve $|x| \le R$ kapalı dairesine değmeyen her doğru üzerinden integrali 0'dır. @thm:abeq-support gereğince bu dairenin dışında 0'dır. Demek ki $f(x) = 0$'dır.
+$d^2 + e^2 \le 2Re$ ise bu en çok $R^2$'dir. Demek ki büyük $R$ için disk $K$'yi içerir. $x = y + 2e\nu$ noktasının $m$'ye uzaklığı $R + e$'dir, dolayısıyla bu nokta diskte değildir.
+2. $x \notin K$ olsun ve madde 1'den $m$ merkezli ve $R$ yarıçaplı bir $D$ diski alın. $D$'ye değmeyen bir doğru $K$'ye de değmez, dolayısıyla integrali 0'dır. $f(\cdot + m)$ fonksiyonu kompakt destekli ve süreklidir ve $|x| \le R$ kapalı diskine değmeyen her doğru üzerinden integrali 0'dır. @thm:abeq-support gereğince bu diskin dışında 0'dır. Demek ki $f(x) = 0$'dır.
 3. $\eta$, $\mathbb{R}^2$ üzerinde bir yumuşatıcı (@def:lsp-mollifier) ve $\eta_\varepsilon(y) = \varepsilon^{-2} \eta(\frac y\varepsilon)$ olsun. Demek ki $\eta_\varepsilon \ge 0$ süreklidir, integrali 1'dir ve $|y| > \varepsilon$ için $\eta_\varepsilon(y) = 0$'dır. O zaman $f_\varepsilon = f * \eta_\varepsilon$ kompakt destekli ve süreklidir ve Fubini teoremi gereğince her $\varphi$ ve hemen her $p$ için
 $$ Rf_\varepsilon(\varphi, p) = \int_{\mathbb{R}^2} \eta_\varepsilon(y) \, Rf(\varphi, p - y \cdot \theta) \, dy $$
 olur. $K$'ye uzaklığı en çok $\varepsilon$ olan noktaların $K_\varepsilon$ kümesi dışbükey ve kompakttır. Bir doğru $K_\varepsilon$'a değmiyorsa ona uzaklığı en çok $\varepsilon$ olan paralel doğrular $K$'ye değmez. Hemen her $\varphi$ için, doğrunun $K$'ye değmediği hemen her $p'$ için $Rf(\varphi, p') = 0$'dır. Böyle bir $\varphi$ için integral, $(\varphi, p)$ doğrusunun $K_\varepsilon$'a değmediği hemen her $p$ için 0'dır. $K_\varepsilon$'a değmeyen doğrular açık bir $(\varphi, p)$ ikilileri kümesi oluşturur ve $Rf_\varepsilon$ süreklidir. Demek ki bu kümenin tamamında $Rf_\varepsilon = 0$'dır. Madde 2 gereğince $K_\varepsilon$'un dışında $f_\varepsilon = 0$'dır. $\varepsilon \to 0$ iken $L^1$ içinde $f_\varepsilon \to f$'dir (@prop:lsp-mollify) ve $K$'nin dışındaki her nokta küçük $\varepsilon$ için $K_\varepsilon$'un dışındadır. Demek ki $K$'nin dışında hemen her yerde $f = 0$'dır.
-4. Hayır. $K$, $|x| = 1$ çemberi olsun ve $f$ sürekli ve yalnızca $|x| < 1$ için $f \ne 0$ olsun. $K$'yi kesmeyen bir doğru dairenin dışında kalır, dolayısıyla integrali 0'dır. Ama $|x| < 1$ olan noktalar $K$'de olmadığından $f$'nin $K$'nin dışında 0'dan farklı değerleri vardır.
+4. Hayır. $K$, $|x| = 1$ çemberi olsun ve $f$ sürekli ve yalnızca $|x| < 1$ için $f \ne 0$ olsun. $K$'yi kesmeyen bir doğru diskin dışında kalır, dolayısıyla integrali 0'dır. Ama $|x| < 1$ olan noktalar $K$'de olmadığından $f$'nin $K$'nin dışında 0'dan farklı değerleri vardır.
 :::
 
 ::: solution exr:abeq-phantom
-1. Fantom üç dairenin toplamıdır: 1 yarıçaplı ve 1 değerli, 0.9 yarıçaplı ve $-0.6$ değerli, 0.35 yarıçaplı ve 0.3 değerli. $w < 0$ için $\sqrt w = 0$ sayarak şu geçerlidir:
+1. Fantom üç diskin toplamıdır: 1 yarıçaplı ve 1 değerli, 0.9 yarıçaplı ve $-0.6$ değerli, 0.35 yarıçaplı ve 0.3 değerli. $w < 0$ için $\sqrt w = 0$ sayarak şu geçerlidir:
 $$ F(p) = 2\sqrt{1 - p^2} - 1.2 \sqrt{0.81 - p^2} + 0.6 \sqrt{0.1225 - p^2} . $$
 2. Program şu sayıları verir. $r = 0.6$'daki değer, bu yarıçapı içeren halkanınkidir.
 

@@ -32,15 +32,15 @@ $Rf$'nin $p$'ye göre bir türevi $\hat g(\varphi, \sigma)$'yı $2\pi i \sigma$ 
 ::: example ex:abeq-wave (Az doğrunun gördüğü bir dalga)
 $N > 0$ ile $f(x) = e^{-\pi |x|^2} \cos 2\pi N x_1$ olsun. Bu, birim uzunlukta $N$ periyodu olan bir dalgadır ve en büyük değeri 1'dir. Dönüşümü, $e = (1, 0)$ ile, $\hat f(\xi) = \frac12 e^{-\pi |\xi - N e|^2} + \frac12 e^{-\pi |\xi + N e|^2}$'dir. @eq:abeq-slice ve $|\sigma\theta - Ne|^2 = (\sigma - N \cos \varphi)^2 + N^2 \sin^2 \varphi$ gereğince şunu elde ederiz:
 $$ Rf(\varphi, p) = e^{-\pi p^2} \, e^{-\pi N^2 \sin^2 \varphi} \, \cos(2\pi N p \cos \varphi) . $$ {#eq:abeq-wave}
-Onu yalnızca dalganın tepelerine neredeyse paralel olan, $\varphi$'si 0'a ya da $\pi$'ye yakın doğrular görür. Öteki bütün doğrularda tepeler çukurları götürür.
+Onu yalnızca dalganın tepelerine neredeyse paralel olan, $\varphi$'si 0'a ya da $\pi$'ye yakın doğrular görür. Öteki bütün doğrularda tepelerle çukurlar birbirini götürür.
 
 | $N$ | 1 | 4 | 16 | 64 |
 | --- | --- | --- | --- | --- |
 | $\lVert f \rVert_2$ | 0.5005 | 0.5000 | 0.5000 | 0.5000 |
 | $\lVert Rf \rVert$ | 0.5148 | 0.2503 | 0.1250 | 0.0625 |
-| bölüm | 0.9722 | 1.9975 | 3.9997 | 8.0000 |
+| oran | 0.9722 | 1.9975 | 3.9997 | 8.0000 |
 
-$\frac{\lVert f \rVert_2}{\lVert Rf \rVert}$ bölümü $\sqrt N$'ye yakındır. Demek ki @eq:abeq-band sınırının mertebesi doğrudur.
+$\frac{\lVert f \rVert_2}{\lVert Rf \rVert}$ oranı $\sqrt N$'ye yakındır. Demek ki @eq:abeq-band sınırının mertebesi doğrudur.
 :::
 
 ## Hangi fonksiyonlar doğru integralleridir?
@@ -64,12 +64,12 @@ $$ \int_{-\infty}^\infty p^m \, g(\varphi, p) \, dp = P_m(\cos \varphi, \sin \va
 :::
 
 ::: example ex:abeq-moments-disc (İlk iki test)
-@ex:abeq-off-center içindeki daire için kütle $0.09 \pi = 0.2827$ ve kütle merkezi $(0.5, 0)$'dır. Demek ki her açı için $\int Rf(\varphi, p) \, dp = 0.2827$ ve $\int p \, Rf(\varphi, p) \, dp = 0.1414 \cos \varphi$'dir. Cisim ölçüm sırasında hareket ederse birinci test yine sağlanır, ama ikincisi genel olarak sağlanmaz.
+@ex:abeq-off-center içindeki disk için kütle $0.09 \pi = 0.2827$ ve kütle merkezi $(0.5, 0)$'dır. Demek ki her açı için $\int Rf(\varphi, p) \, dp = 0.2827$ ve $\int p \, Rf(\varphi, p) \, dp = 0.1414 \cos \varphi$'dir. Cisim ölçüm sırasında hareket ederse birinci test yine sağlanır, ama ikincisi genel olarak sağlanmaz.
 :::
 
-Pürüzsüz fonksiyonlar için iki test görüntü kümesini tam olarak betimler. Teoremi Helgason ve Donald Ludwig buldu [@helgason1965; @ludwig1966]. $g$ sonsuz kez türevlenebilir ve $\varphi$'ye göre $2\pi$ periyotlu olsun. Türevlerinin her biri, $\varphi$'ye göre düzgün olarak, $\frac{1}{|p|}$'nin her kuvvetinden hızlı azalsın. O zaman bir $f$ Schwartz fonksiyonuyla $g = Rf$ olması için gerek ve yeter koşul, $g(\varphi + \pi, -p) = g(\varphi, p)$ olması ve $g$'nin moment koşullarını sağlamasıdır. Koşulların gerekli olduğunu ispatladık. Yeterli oldukları [@natterer2001, Bölüm 2] içinde ispatlanır ve bunu kullanmıyoruz.
+Pürüzsüz fonksiyonlar için iki test görüntü kümesini tam olarak betimler. Teoremi Helgason ve Donald Ludwig buldu [@helgason1965; @ludwig1966]. $g$ sonsuz kez türevlenebilir ve $\varphi$'ye göre $2\pi$ periyotlu olsun. Türevlerinin her biri, $\varphi$'ye göre düzgün olarak, $\frac{1}{|p|}$'nin her kuvvetinden hızlı azalsın. O zaman bir $f$ Schwartz fonksiyonuyla $g = Rf$'dir, ancak ve ancak $g(\varphi + \pi, -p) = g(\varphi, p)$ ise ve $g$ moment koşullarını sağlıyorsa. Koşulların gerekli olduğunu ispatladık. Yeterli oldukları [@natterer2001, Bölüm 2] içinde ispatlanır ve bunu kullanmıyoruz.
 
-Moment koşulları o ispatta ne işe yarar? $g$ çift ise $\hat g(\varphi, \sigma)$, $\sigma \ne 0$ için $\sigma\theta$ noktasının bir fonksiyonudur ve bu fonksiyon $\hat f$ olmalıdır. 0 noktasında bütün açılar buluşur. Moment koşulları fonksiyonun orada pürüzsüz olduğunu söyler.
+Moment koşulları o ispatta ne işe yarar? $g$ çift fonksiyon ise $\hat g(\varphi, \sigma)$, $\sigma \ne 0$ için $\sigma\theta$ noktasının bir fonksiyonudur ve bu fonksiyon $\hat f$ olmalıdır. 0 noktasında bütün açılar buluşur. Moment koşulları fonksiyonun orada pürüzsüz olduğunu söyler.
 
 ::: check chk:abeq-stability
 1. $f(x - a)$ fonksiyonunun doğru integralleri $Rf(\varphi, p - a \cdot \theta)$'dır. $\hat g(\varphi, \sigma)$ hangi çarpanı alır? @eq:abeq-stability değişir mi?

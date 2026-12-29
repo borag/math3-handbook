@@ -23,7 +23,7 @@ $\min(x, y)$ fonksiyonunun $x = y$ doğrusu üzerinde bir köşesi vardır, $e^{
 $$ \langle f, G f \rangle = \sum_{n=0}^\infty \frac{2^n}{n!} \, \Big| \int_0^1 y^n e^{-y^2} f(y) \, dy \Big|^2 \ge 0 . $$
 Genel bir çekirdek simetrik değildir ve hiç özdeğeri olmayabilir. Ama her zaman tekil değerleri vardır, dolayısıyla bu bölümün sayıları onlardır.
 
-Tekil değerlerin hızı iki ayrı soruyu belirler.
+Tekil değerlerin hızı iki ayrı sorunun cevabını belirler.
 
 1. *Kaç çarpım gerekir?* $k(x, y)$'nin yerine, karenin $L^2$'sinde en çok $10^{-6}$ hatayla, bir $a_1(x) b_1(y) + \dots + a_N(x) b_N(y)$ çarpımlar toplamı koymak istiyoruz. @thm:hske-schmidt en iyi hatanın $\big( \sum_{n > N} s_n^2 \big)^{1/2}$ olduğunu gösterir. $e^{-(x - y)^2}$ için $N = 5$ çarpım gerekir. $\min(x, y)$ için 1507 çarpım gerekir.
 2. *Ne kadar iyi geri gidebiliriz?* $g = Gf$'yi ölçtüğümüzü ve $f$'yi bulmak istediğimizi varsayın. Altıncı özfonksiyon olan $e_6$'nın yönünde $G$ operatörü $s_6 = 2.97 \cdot 10^{-7}$ ile çarpar. Demek ki $g$'nin bu yöndeki $10^{-6}$'lık bir hatası, $f$'de $10^{-6}/s_6 = 3.4$'lük bir hata olur.

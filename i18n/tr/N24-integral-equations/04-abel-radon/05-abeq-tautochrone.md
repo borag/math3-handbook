@@ -20,12 +20,12 @@ $g = 9.81$ için en küçük $c$, $0.4515$'tir. $c = 0.8$ için $S' = 1.7718$ ve
 $[0, H]$ üzerinde bir kaydırak için $T(h)$, bütün $h \in (0, H]$ için aynı sayıysa ona **eş zaman eğrisi** (tautochrone) denir.
 :::
 
-İngilizce “tautochrone” sözcüğü Yunancadır ve “aynı zaman” demektir.
+“Tautochrone” sözcüğü Yunancadan gelir ve “aynı zaman” demektir.
 
 ::: theorem thm:abeq-tautochrone (Eş zaman eğrisi bir sikloittir) {lean="none: Mathlib has no Abel equation"}
 $x$, $[0, H]$ üzerinde bir kaydırak ve $T_0 > 0$ olsun. $R = \frac{g T_0^2}{\pi^2}$ alın; o zaman $T_0 = \pi \sqrt{\frac Rg}$'dir.
 
-1. Bütün $h \in (0, H]$ için $T(h) = T_0$ olması için gerek ve yeter koşul şudur:
+1. Bütün $h \in (0, H]$ için $T(h) = T_0$ olur, ancak ve ancak şu geçerli ise:
 $$ S(y)^2 = \frac{8 g T_0^2}{\pi^2} \, y = 8Ry \qquad \text{şunun için: } 0 \le y \le H . $$ {#eq:abeq-tautochrone-length}
 Bu durumda $H \le 2R$'dir ve hemen her $y$ için $x'(y)^2 = \frac{2R - y}{y}$'dir.
 2. Ayrıca $x'$, $(0, H]$ üzerinde sürekliyse kaydırak, şu sikloidin bir yayıdır:

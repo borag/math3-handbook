@@ -35,7 +35,7 @@ $$ \int_0^x L(x, s) \, u(s) \, ds = g(x) \qquad \text{şunların hemen hepsi iç
 
 $Bu = f$ ise $\Gamma(\alpha) J^\alpha B u = \Gamma(\alpha) J^\alpha f$'dir ve bu, @eq:abeq-general-smooth denklemidir. Tersine, @eq:abeq-general-smooth hemen her yerde $J^\alpha (Bu - f) = 0$ olduğunu söyler. $J^{1 - \alpha}$'yı uygulayın: o zaman $J^1(Bu - f) = 0$'dır, dolayısıyla hemen her yerde $Bu = f$'dir.
 
-Şimdi $L$'nin $x$'e göre türevini alırız. $k(s + (x + h - s)\tau, s) - k(s + (x - s)\tau, s)$ farkı, $\partial_1 k(\cdot, s)$'nin $|h| \tau$ uzunluğunda bir aralık üzerinden integralidir. Onu $h$'ye bölün. Bölüm $\tau \, \partial_1 k(s + (x - s)\tau, s)$'ye yakınsar ve büyüklüğü en çok $\max |\partial_1 k|$'dir. Demek ki baskın yakınsaklık (@thm:mct-dominated) gereğince şu geçerlidir:
+Şimdi $L$'nin $x$'e göre türevini alırız. $k(s + (x + h - s)\tau, s) - k(s + (x - s)\tau, s)$ farkı, $\partial_1 k(\cdot, s)$'nin $|h| \tau$ uzunluğunda bir aralık üzerinden integralidir. Onu $h$'ye bölün. Fark bölümü $\tau \, \partial_1 k(s + (x - s)\tau, s)$'ye yakınsar ve büyüklüğü en çok $\max |\partial_1 k|$'dir. Demek ki baskın yakınsaklık (@thm:mct-dominated) gereğince şu geçerlidir:
 $$ \partial_1 L(x, s) = \int_0^1 \partial_1 k \big( s + (x - s) \tau, s \big) \, (1 - \tau)^{\alpha - 1} \tau^{1 - \alpha} \, d\tau . $$ {#eq:abeq-second-derivative}
 $x = s$ ve $x = T$'de bu, tek yanlı türevler için geçerlidir. $\partial_1 k$ fonksiyonu düzgün sürekli ve ağırlık integrallenebilir olduğundan $\partial_1 L$, $\Delta$ üzerinde süreklidir.
 
