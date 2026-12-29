@@ -22,7 +22,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - genişletme teoremini ifade etmek ve sabitini diskler ve dairesel halkalar için hesaplamak;
 - iki ağırlığın ve dilim üzerindeki kutbun ispattaki rolünü açıklamak;
-- bir Bergman çekirdeğine alttan bir sınır vermek;
+- bir Bergman çekirdeğine bir alt sınır vermek;
 - çoklu alt harmonik bir fonksiyona holomorf fonksiyonların logaritmalarıyla yaklaşmak ve Siu teoremini ispatlamak;
 - örneklerde Lelong sayılarını ve çarpan ideallerini bulmak;
 - sözde dışbükey bir kümenin dilimlerinin Bergman çekirdeklerinin çoklu alt harmonik biçimde değiştiğini göstermek.

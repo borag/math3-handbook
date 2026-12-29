@@ -20,7 +20,7 @@ $p$'deki gerçek teğet uzay $\{ v : \operatorname{Re} \sum_j \rho_j(p) v_j = 0 
 
 ::: definition def:berg-cr (Teğetsel denklemler, CR fonksiyonu) {lean="none: not in Mathlib"}
 $M$, $C^2$ sınıfından bir gerçek hiperyüzey olsun. $M$'nin açık bir parçası üzerinde bir teğetsel Cauchy-Riemann alanı, şöyle bir operatördür:
-$$ L = \sum_{j=1}^n a_j \, \frac{\partial}{\partial \bar z_j} \qquad \text{burada } a_j \text{, sınıfı: } C^1 \text{ ve } \sum_{j=1}^n a_j \, \rho_{\bar j} = 0 \text{, şunun üzerinde: } M . $$ {#eq:berg-field}
+$$ L = \sum_{j=1}^n a_j \, \frac{\partial}{\partial \bar z_j} \qquad \text{burada } a_j \text{, sınıfı: } C^1 \text{ ve } \sum_{j=1}^n a_j \, \rho_{\bar j} = 0 \text{, şu küme üzerinde: } M . $$ {#eq:berg-field}
 $f \in C^1(M)$ için, $f$'nin yerel bir $C^1$ genişlemesi olan $\tilde f$ ile, $M$ üzerinde $L f = \sum_j a_j \, \partial \tilde f / \partial \bar z_j$ olsun. Bütün böyle $L$'ler için $L f = 0$ denklemlerine **teğetsel Cauchy-Riemann denklemleri** (tangential Cauchy-Riemann equations) denir. $M$ üzerinde bir **CR fonksiyonu** (CR function), bu denklemleri sağlayan bir $f \in C^1(M)$ fonksiyonudur.
 :::
 

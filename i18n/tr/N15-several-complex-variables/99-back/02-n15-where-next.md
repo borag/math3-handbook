@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Artık $\bar\partial$-denklemini, seçtiğiniz bir sınırla çözebilirsiniz ve çözümün ne işe yaradığını biliyorsunuz. Birkaç fonksiyonun bir noktanın yakınındaki sıfırlarını okuyabilir ve demetlerle yerel olgulardan global olgulara geçebilirsiniz. Bu beceriler birkaç yol açar.
+Artık $\bar\partial$-denklemini, seçtiğiniz bir üst sınırla çözebilirsiniz ve çözümün ne işe yaradığını biliyorsunuz. Birkaç fonksiyonun bir noktanın yakınındaki sıfırlarını okuyabilir ve demetlerle yerel olgulardan global olgulara geçebilirsiniz. Bu beceriler birkaç yol açar.
 
 ## Karmaşık Geometri
 
@@ -14,7 +14,7 @@ Bölüm 10'da birçok holomorf fonksiyonu olan manifoldlar vardır. Kompakt ve b
 
 ## Çoklu Potansiyel Teorisi ve Karmaşık Monge-Ampère Denklemleri
 
-Çoklu alt harmonik bir $\varphi$ fonksiyonunun ikinci türevlerinden oluşan bir matrisi vardır ve bu matrisin determinantı verildiğinde böyle bir fonksiyon aranabilir. Bu, ikinci mertebeden bir denklemdir ve doğrusal değildir. N50 cildi onu pürüzsüz olmayan veriler için çözer. Bölüm 12'nin Lelong sayıları ve çarpan idealleri orada yeniden karşınıza çıkar. Kilometre taşı, Kołodziej'nin sınırlı ve sürekli çözümler üzerine bir teoremidir. N50 için bu kitap ve G15 gerekir.
+Çoklu alt harmonik bir $\varphi$ fonksiyonunun ikinci türevlerinden oluşan bir matrisi vardır ve bu matrisin determinantı verildiğinde böyle bir fonksiyon aranabilir. Bu, ikinci mertebeden bir denklemdir ve doğrusal değildir. N50 cildi onu pürüzsüz olmayan veriler için çözer. Bölüm 12'nin Lelong sayıları ve çarpan idealleri orada yeniden karşınıza çıkar. Kilometre taşı, Kołodziej'in sınırlı ve sürekli çözümler üzerine bir teoremidir. N50 için bu kitap ve G15 gerekir.
 
 ## Tekillikler
 

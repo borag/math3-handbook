@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Stefan Bergman doktora tezine 1920'de Berlin'de, Richard von Mises'in yanında başladı. Tez, harmonik fonksiyonların ortogonal fonksiyonlara açılımı üzerineydi ve 1922'de yayımlandı [@bergman1922; @sauer2026]. 1932'de, üniversite öğretmenliği sınavında, iki karmaşık değişken için ortogonal fonksiyonlar üzerine konuştu. 1933'te, Nasyonal Sosyalist hükûmetin yeni yasasıyla işini kaybetti [@sauer2026].
+Stefan Bergman doktora tezine 1920'de Berlin'de, Richard von Mises'in yanında başladı. Tez, harmonik fonksiyonların ortogonal fonksiyonlar cinsinden açılımı üzerineydi ve 1922'de yayımlandı [@bergman1922; @sauer2026]. 1932'de, üniversite öğretim üyeliği sınavında, iki karmaşık değişken için ortogonal fonksiyonlar üzerine konuştu. 1933'te, Nasyonal Sosyalist hükûmetin yeni yasasıyla işini kaybetti [@sauer2026].
 
 Bölümün ikinci yarısı için Range'in bir raporunu izliyoruz [@range2010]. Teğetsel denklemler Wirtinger'in 1926 tarihli bir makalesinde zaten vardır. Severi 1931'de gerçek analitik fonksiyonlar için bir genişletme teoremi ispatladı. Hellmuth Kneser 1936'da bir yana genişletmeyi, $\mathbb{C}^2$'de güçlü sözde dışbükey bir noktanın yakınındaki sürekli fonksiyonlar için buldu. Lewy bu teoremi yirmi yıl sonra yeniden ispatladı [@lewy1956] ve Kneser'in makalesini bilmiyordu. Bundan bir yıl sonra çözümü olmayan denklemi yayımladı [@lewy1957].
 
@@ -18,7 +18,7 @@ Fefferman'ın çekirdeğin sınırdaki davranışı üzerine teoremi 1974'tendir
 
 ## Buradan nereye
 
-Bölüm 12 ağırlıklı çekirdeği kullanır, @prop:berg-weight. Bir sınırı olan bir genişletme teoremi, $K_\varphi(z, z)$ için alttan kestirimler verir ve böyle kestirimler çoklu alt harmonik bir fonksiyonun kutuplarını betimler.
+Bölüm 12 ağırlıklı çekirdeği kullanır, @prop:berg-weight. Üst sınır veren bir genişletme teoremi, $K_\varphi(z, z)$ için alttan kestirimler verir ve böyle kestirimler çoklu alt harmonik bir fonksiyonun kutuplarını betimler.
 
 Sınırlı bir bölgenin, ayrık bir otomorfizmalar grubuyla kompakt bir bölüm uzayı varsa bölgenin ne kadar simetrisi olmak zorundadır? 24 Eylül 2026 tarihli bir ön baskı, böyle bir bölgenin, polinom eşitsizlikleriyle verilmişse, sınırlı ve simetrik bir bölgeye biholomorf olduğunu iddia ediyor [@openai2026semialgebraic]. 25 Eylül 2026 tarihli bir ön baskı, tam bir Kähler metriği olan, üç boyutlu, büzülebilir bir bölge üzerinedir. Metriğin bütün gerçek kesit eğrilikleri iki negatif sabitin arasındadır. Ön baskı, bu bölgenin sınırlı bir bölgeye biholomorf olmadığını iddia ediyor [@openai2026pinched]. İki ön baskı da hakem denetiminden geçmemiştir.
 

@@ -62,7 +62,7 @@ $h_T$, $h_T'' = h'' k + \mu b$ ve $(0, T]$ üzerinde $h_T = h$ olan fonksiyon ol
 *Madde 2.* $t \ge T$ için $h_T(t) \le h(T)$'dir. @lem:otex-ode lemmasının son iddiası gereğince $h(T) < T + 2 g(T) \le t + 2 g(T)$'dir.
 
 *Madde 3 ve 4.* Şunları alalım:
-$$ q = \mu \int_T^{T + \eta} b \, e^{h_T - 2 g(T)} \, dt , \qquad \chi_T(t) = \frac{\mu}{q} \int_T^t b \, e^{h_T - 2 g(T)} \, d\tau \ \text{şunun için: } t \ge T , $$
+$$ q = \mu \int_T^{T + \eta} b \, e^{h_T - 2 g(T)} \, dt , \qquad \chi_T(t) = \frac{\mu}{q} \int_T^t b \, e^{h_T - 2 g(T)} \, d\tau \ \text{, şunun için: } t \ge T , $$
 ve $(0, T]$ üzerinde $\chi_T = 0$ olsun. Bu fonksiyon pürüzsüzdür ve $(T, T + \eta)$ üzerinde $h_T'' \ge \mu b > 0$ olduğundan 3. madde geçerlidir. @eq:otex-tail içinde integrali alınan fonksiyon şunu sağlar:
 $$ \frac{\mu^2 b^2}{q^2 \, h_T''} \, e^{2 (h_T - 2 g(T))} \, e^{2 g(T) - h_T} \le \frac{\mu b}{q^2} \, e^{h_T - 2 g(T)} , $$
 ve integrali en çok $1/q$'dur. Demek ki $q \ge 1$ olması gerekir.
@@ -72,7 +72,7 @@ $$ q \ge \lvert h'(T + \eta) \rvert \, e^{- \eta \lvert h'(T) \rvert} \, e^{h(T)
 $\eta \to 0$ için sağ taraf $\lvert h'(T) \rvert \, e^{h(T) - 2 g(T)}$'ye yaklaşır. $T$'de bu, $\frac{s'}{s} \cdot \frac1s \cdot \frac{s^2}{(s')^2} = \frac{1}{s'(T)} = \frac{1}{1 - e^{-T}} > 1$'dir. Demek ki küçük $\eta$ için $q \ge 1$'dir.
 :::
 
-Büyük $T$ için $1/s'(T)$ sayısı 1'e yakındır. Demek ki @eq:otex-tail içindeki 1 sınırı neredeyse hiçbir şey kaybettirmez ve teoremin sabitinin keskin çıkmasının nedeni budur. $\chi_T$'nin seçimi neredeyse en iyi seçimdir. Cauchy-Schwarz eşitsizliği gereğince şu geçerlidir:
+Büyük $T$ için $1/s'(T)$ sayısı 1'e yakındır. Demek ki @eq:otex-tail içindeki 1 üst sınırı neredeyse hiçbir şey kaybettirmez ve teoremin sabitinin keskin çıkmasının nedeni budur. $\chi_T$'nin seçimi neredeyse en iyi seçimdir. Cauchy-Schwarz eşitsizliği gereğince şu geçerlidir:
 $$ 1 = \Bigl( \int \chi' \, dt \Bigr)^2 \le \int \frac{(\chi')^2}{h''} \, e^{2 g(T) - h} \, dt \cdot \int h'' \, e^{h - 2 g(T)} \, dt , $$
 ve $\chi'$, $h'' e^{h - 2 g(T)}$ ile orantılıysa eşitlik vardır. Küçük $\eta$ için $\mu b$ terimi, $h_T''$'nün $(T, T + \eta)$ üzerindeki integralinin neredeyse tamamını taşır ve bizim $\chi_T$'miz bu terimle yapılmıştır.
 

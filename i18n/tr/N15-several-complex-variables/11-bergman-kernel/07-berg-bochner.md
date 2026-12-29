@@ -22,20 +22,20 @@ $$ \bar\partial f_2 = \rho \beta_1 - h_2 \, \rho \, \bar\partial\rho - \tfrac12 
 :::
 
 ::: theorem thm:berg-bochner (Sınırdan genişletme) {lean="none: not in Mathlib"}
-$n \ge 2$ olsun ve $\Omega \subset \mathbb{C}^n$, sınırı $C^\infty$ sınıfından olan ve $\mathbb{C}^n \setminus \overline\Omega$'sı bağlantılı olan sınırlı bir açık küme olsun. $f$, $\partial\Omega$ üzerinde $C^\infty$ sınıfından bir CR fonksiyonu olsun. O zaman $\overline\Omega$ üzerinde sürekli, $\Omega$ üzerinde holomorf ve $\partial\Omega$ üzerinde $f$'ye eşit olan tam olarak bir $F$ fonksiyonu vardır.
+$n \ge 2$ olsun ve $\Omega \subset \mathbb{C}^n$, sınırı $C^\infty$ sınıfından olan sınırlı bir açık küme olsun ve $\mathbb{C}^n \setminus \overline\Omega$ bağlantılı olsun. $f$, $\partial\Omega$ üzerinde $C^\infty$ sınıfından bir CR fonksiyonu olsun. O zaman $\overline\Omega$ üzerinde sürekli, $\Omega$ üzerinde holomorf ve $\partial\Omega$ üzerinde $f$'ye eşit olan tam olarak bir $F$ fonksiyonu vardır.
 :::
 
 ::: proof
 *Teklik.* Böyle iki fonksiyonun farkı $\partial\Omega$ üzerinde 0'dır, dolayısıyla @thm:hsev-maximum gereğince 0'dır.
 
-*Kompakt destekli bir form.* $\partial\Omega$'nın bir komşuluğu üzerinde, her sınır noktasının yakınında tanımlayıcı fonksiyon olan ortak bir $\rho$ $C^\infty$ fonksiyonu vardır: yerel tanımlayıcı fonksiyonları bir birimin ayrışımıyla toplayın. $f_2$'yi @lem:berg-flat lemmasından alın ve $\partial\Omega$ yakınında 1 olan bir kesme fonksiyonuyla çarpın. Bu, $\partial\Omega$ üzerinde $g = f$ ve $\partial\Omega$ yakınında $\bar\partial g = \rho^2 \beta$ olan bir $g \in C_c^\infty(\mathbb{C}^n)$ verir. Şunu alın:
-$$ \alpha = \bar\partial g \ \text{ şunun üzerinde: } \Omega , \qquad \alpha = 0 \ \text{ şunun üzerinde: } \mathbb{C}^n \setminus \Omega . $$
+*Kompakt destekli bir form.* $\partial\Omega$'nın bir komşuluğu üzerinde, her sınır noktasının yakınında tanımlayıcı fonksiyon olan, $C^\infty$ sınıfından tek bir $\rho$ fonksiyonu vardır: yerel tanımlayıcı fonksiyonları bir birimin ayrışımıyla toplayın. $f_2$'yi @lem:berg-flat lemmasından alın ve $\partial\Omega$ yakınında 1 olan bir kesme fonksiyonuyla çarpın. Bu, $\partial\Omega$ üzerinde $g = f$ ve $\partial\Omega$ yakınında $\bar\partial g = \rho^2 \beta$ olan bir $g \in C_c^\infty(\mathbb{C}^n)$ verir. Şunu alın:
+$$ \alpha = \bar\partial g \ \text{, şu küme üzerinde: } \Omega , \qquad \alpha = 0 \ \text{, şu küme üzerinde: } \mathbb{C}^n \setminus \Omega . $$
 $\partial\Omega$ yakınında $\alpha = \min(\rho, 0)^2 \beta$'dır. $t \mapsto \min(t, 0)^2$ fonksiyonu $\mathbb{R}$ üzerinde $C^1$ sınıfındandır. Demek ki $\alpha$'nın katsayıları $C_c^1(\mathbb{C}^n)$'dedir. $\bar\partial\alpha = 0$ denklemi $\partial\Omega$'nın dışında geçerlidir, $\partial\Omega$'da da süreklilik gereğince geçerlidir.
 
 *Düzeltme.* $k = 1$ ile @thm:hart-compact gereğince, $\bar\partial u = \alpha$ olan ve $\mathbb{C}^n \setminus \operatorname{supp} \alpha$'nın sınırsız bileşeni üzerinde $u = 0$ olan bir $u \in C_c^1(\mathbb{C}^n)$ vardır. $\mathbb{C}^n \setminus \overline\Omega$ kümesi bağlantılıdır, sınırsızdır ve $\operatorname{supp} \alpha$ ile ayrıktır. Demek ki onun üzerinde, dolayısıyla $\partial\Omega$ üzerinde de $u = 0$'dır. $F = g - u$ fonksiyonu $\overline\Omega$ üzerinde süreklidir, $\Omega$ üzerinde $\bar\partial F = \alpha - \alpha = 0$ ve $\partial\Omega$ üzerinde $F = f$'dir.
 :::
 
-Burada $n \ge 2$ iki kez kullanılır. $n = 1$ için teğetsel denklem yoktur ve $u$ çözümünün kompakt destekli olması gerekmez.
+Burada $n \ge 2$ iki kez kullanılır. $n = 1$ için teğetsel denklem yoktur ve $u$ çözümü kompakt destekli olmayabilir.
 
 Tümleyen bağlantılı olmalıdır. $\{ 1 < \lvert z \rvert < 2 \}$ kabuğunun sınırında, iç küre üzerinde $f = 0$ ve dış küre üzerinde $f = 1$ olsun. Bu bir CR fonksiyonudur. $F$'nin var olduğunu varsayalım. $z = (z', z_n)$ yazın ve $1 < \lvert z' \rvert < 2$ olan bir $z'$'yü sabit tutun. $\lvert z' \rvert^2 + \lvert z_n \rvert^2 < 4$ olan bütün $z_n$'lerin diski kabuğun içinde, sınır çemberi ise dış kürededir. Demek ki maksimum ilkesi gereğince bu disk üzerinde $F = 1$'dir. Bu diskler boş olmayan bir açık kümeyi doldurur ve kabuk bağlantılıdır. Demek ki @thm:hsev-identity gereğince bütün kabuk üzerinde $F = 1$'dir ve $F$, iç küre üzerinde 0 değildir.
 

@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Bir $\varphi$ ağırlığı ve $m \ge 1$ için $K_{m \varphi}$, @prop:berg-weight içindeki $A^2(\Omega, m \varphi)$ uzayının yeniden üreten çekirdeği olsun.
 
-::: theorem thm:otex-demailly (Demailly yaklaşımı) {lean="none: not in Mathlib"}
+::: theorem thm:otex-demailly (Demailly yaklaşım teoremi) {lean="none: not in Mathlib"}
 $\Omega \subset \mathbb{C}^n$, bütün $z, w \in \Omega$ için $\lvert z - w \rvert \le R$ olan, sınırlı ve sözde dışbükey bir küme olsun. $\varphi \in \operatorname{PSH}(\Omega)$ olsun ve her bileşen üzerinde $\varphi \not\equiv -\infty$ olsun. $m = 1, 2, \ldots$ için şunu alalım:
 $$ \varphi_m(z) = \frac1m \log K_{m \varphi}(z, z) . $$ {#eq:otex-phi-m}
 O zaman $\varphi_m \in \operatorname{PSH}(\Omega)$'dır ve $B(z, r) \subseteq \Omega$ olan bütün $z \in \Omega$ ve $r > 0$ için şu geçerlidir:
@@ -88,7 +88,7 @@ $$ S_{\varphi_m}(r) \le S_\varphi(2r) + \frac1m \log \frac{n!}{\pi^n} - \frac{2n
 Yine $\log r < 0$'a bölüyor ve $r \to 0$ alıyoruz.
 
 *Formül.* $k$, sağdaki minimum olsun. $x$'in bileşeni üzerinde $\varphi_m \not\equiv -\infty$ olduğundan sonludur. $\overline{B}(x, s) \subset \Omega$ olsun. @prop:berg-weight önermesinin 1. maddesi gereğince $A^2(\Omega, m\varphi)$'nin birim yuvarındaki bütün $f$'ler, ortak bir $C'$ ile, $\overline{B}(x, s)$ üzerinde $\lvert f \rvert \le C'$'yü sağlar. $\lvert w \rvert = 1$ için $\tau^{-k} f(x + \tau w)$ fonksiyonu $\lvert \tau \rvert < s$ için holomorftur, dolayısıyla maksimum ilkesi gereğince şu geçerlidir:
-$$ \lvert f(z) \rvert \le C' \Bigl( \frac{\lvert z - x \rvert}{s} \Bigr)^k \qquad \text{şunun üzerinde: } B(x, s) . $$
+$$ \lvert f(z) \rvert \le C' \Bigl( \frac{\lvert z - x \rvert}{s} \Bigr)^k \qquad \text{şu küme üzerinde: } B(x, s) . $$
 O hâlde $\varphi_m(z) \le \frac{2k}{m} \log \lvert z - x \rvert + C''$ ve $\nu(\varphi_m, x) \ge 2k/m$'dir. $f$'nin mertebesi $k$ ve normu 1 ise $\varphi_m \ge \frac1m \log \lvert f \rvert^2$'dir. Demek ki @ex:otex-lelong gereğince $\nu(\varphi_m, x) \le 2k/m$'dir.
 :::
 

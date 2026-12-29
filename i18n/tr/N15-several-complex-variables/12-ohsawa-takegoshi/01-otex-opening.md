@@ -1,5 +1,5 @@
 ---
-title: "Bir hiperdüzlemden, bir sınırla"
+title: "Bir hiperdüzlemden, bir üst sınırla"
 source: content/N15-several-complex-variables/12-ohsawa-takegoshi/01-otex-opening.md
 source_hash: "01715996"
 translator: agent:tr-claude-opus-5-6-2026-12
@@ -26,5 +26,5 @@ Bunu Kısım 12.2-12.5'te ispatlıyoruz. Araç, ikinci bir ağırlıkla kullanı
 
 ::: check chk:otex-opening
 1. $D = \{ 0 < \lvert z_n - 1 \rvert < 2 \}$ olmak üzere $\Omega = \Omega' \times D$ olsun. Sabit genişlemeyi, $g(0) = 1$ olan bir $g \in A^2(D)$ için $f(z') \, g(z_n)$ genişlemesiyle karşılaştırın. Mümkün olan en küçük $C$ sayısı nedir?
-2. $\Omega = \Omega' \times \mathbb{C}$ için @eq:otex-question biçiminde bir sınır neden geçerli olamaz?
+2. $\Omega = \Omega' \times \mathbb{C}$ için @eq:otex-question biçiminde bir üst sınır neden geçerli olamaz?
 :::

@@ -16,7 +16,7 @@ reviewed_by: ""
 ::: answer chk:otex-statement
 1. $F(0) = 1$ ve $\int_D \lvert F \rvert^2 \, d\lambda \le \pi / c_D(0)^2$ olan bir $F \in \mathcal{O}(D)$ vardır.
 2. $V$, $D \setminus \{0\}$ üzerinde verilen fonksiyon olsun. Orada alt harmoniktir. $v \le 0$ olduğundan $\frac12$'de $-\infty$'a gider. 0'da en çok bir sabit artı $\varepsilon \log \lvert z \rvert$'dir, dolayısıyla orada da $-\infty$'a gider. $\lvert z \rvert = 1$ çemberinde üst limitleri en çok 0'dır, çünkü $\lvert z - \frac12 \rvert \le \frac32$'dir. Demek ki maksimum ilkesi gereğince $V \le 0$'dır ve $\varepsilon \to 0$, $z \ne 0$ için $v \le \log \lvert z \rvert$ verir. 0'da, @prop:otex-green önermesinin 1. maddesindeki gibi, $v$'nin değeri $-\infty$'dur.
-3. Genel olarak hayır. @ex:otex-ball içindeki yuvar üzerinde, küçük $\varepsilon$ için $1 + \varepsilon w$ fonksiyonlarının normunun karesi de $\pi^2$'den küçüktür. Sınır mümkün olan en küçük normsa $F$ tek türlü belirlidir, çünkü genişlemeler kapalı bir afin alt uzay oluşturur.
+3. Genel olarak hayır. @ex:otex-ball içindeki yuvar üzerinde, küçük $\varepsilon$ için $1 + \varepsilon w$ fonksiyonlarının normunun karesi de $\pi^2$'den küçüktür. Üst sınır mümkün olan en küçük normsa $F$ tek türlü belirlidir, çünkü genişlemeler kapalı bir afin alt uzay oluşturur.
 :::
 
 ::: answer chk:otex-functions
@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:otex-multiplier
 1. $(z_1^2)$. $z_1$'e göre @ex:otex-phi-m içindeki integraller ve Tonelli teoremi gereğince $z_1^2$ idealdedir. $f$ idealdeyse 0 yakınındaki hemen her $z_2$ için, dolayısıyla hepsi için, $f(\cdot, z_2)$, $z_1^2$ ile bölünür.
 2. $\log(\lvert z_1 \rvert^2 + \lvert z_2 \rvert^2)$ için $e^{-\varphi} = \lvert z \rvert^{-2}$ integrallenebilirdir. $2 \log \lvert z_1 \rvert$ için $e^{-\varphi} = \lvert z_1 \rvert^{-2}$ fonksiyonu integrallenebilir değildir.
-3. $u$'nun $x$'teki filizinin $\mathfrak{m}_x^{k+1}$'de olmasını zorunlu kılar. Demek ki $F$ ve $f$'nin $x$'te $k$. dereceden Taylor polinomu aynıdır.
+3. $u$'nun $x$'teki filizinin $\mathfrak{m}_x^{k+1}$'de olmasını zorunlu kılar. Demek ki $F$ ve $f$'nin $x$'te derecesi $k$ olan Taylor polinomu aynıdır.
 :::
 
 ::: answer chk:otex-variation
@@ -97,11 +97,11 @@ Birinci terim üstten sınırlıdır. İkincisi $\log \lvert \Phi'(a) \rvert$'ya
 ::: solution exr:otex-ellipsoid
 $w = 0$ dilimi $\Delta$'dır. $\Omega$ kümesi ve 1 fonksiyonu $w \mapsto e^{i\theta} w$ dönmeleri altında değişmez. @ex:otex-ball içindeki gibi, bir genişlemenin bu dönmeler üzerinden ortalaması, normu daha büyük olmayan bir genişlemedir ve $w$'nin hiçbir kuvvetini içermez. Demek ki en iyi genişleme 1'dir ve normunun karesi $\lambda(\Omega)$'dır. Sabit $z$ için $w$ değişkeni, alanı $\pi (1 - \lvert z \rvert^2)^{1/m}$ olan bir diski tarar. $x = \lvert z \rvert^2$ ile şu geçerlidir:
 $$ \lambda(\Omega) = \pi^2 \int_0^1 (1 - x)^{1/m} \, dx = \frac{m}{m + 1} \, \pi^2 . $$
-$\Omega$ üzerinde $\lvert w \rvert < 1$'dir, dolayısıyla $D = \Delta$ alıyoruz. Teoremin sınırı $\pi \int_\Delta d\lambda = \pi^2$'dir. Oran $\frac{m}{m+1}$'dir ve $m \to \infty$ için 1'e yaklaşır. O zaman bölgeler $\Delta^2$'ye büyür ve orada sınır bir eşitliktir.
+$\Omega$ üzerinde $\lvert w \rvert < 1$'dir, dolayısıyla $D = \Delta$ alıyoruz. Teoremin üst sınırı $\pi \int_\Delta d\lambda = \pi^2$'dir. Oran $\frac{m}{m+1}$'dir ve $m \to \infty$ için 1'e yaklaşır. O zaman bölgeler $\Delta^2$'ye büyür ve orada üst sınır bir eşitliktir.
 :::
 
 ::: solution exr:otex-ball-center
-$B_n$'nin iki noktasının uzaklığı 2'den küçüktür ve 2, mümkün olan en küçük $R$'dir. Demek ki sınır $(4 \pi)^n$'dir. @ex:otex-centers gereğince mümkün olan en küçük sayı $\lambda(B_n) = \pi^n / n!$ hacmidir. Oran $4^n \, n!$'dir. $4^n$ çarpanı $R$'nin kaba seçiminden gelir, çünkü burada $D(0, 1)$ diskleri yeterlidir. $n!$ çarpanı biçimden gelir: yuvar, $\Delta^n$ polidiskinden çok daha küçüktür.
+$B_n$'nin iki noktasının uzaklığı 2'den küçüktür ve 2, mümkün olan en küçük $R$'dir. Demek ki üst sınır $(4 \pi)^n$'dir. @ex:otex-centers gereğince mümkün olan en küçük sayı $\lambda(B_n) = \pi^n / n!$ hacmidir. Oran $4^n \, n!$'dir. $4^n$ çarpanı $R$'nin kaba seçiminden gelir, çünkü burada $D(0, 1)$ diskleri yeterlidir. $n!$ çarpanı biçimden gelir: yuvar, $\Delta^n$ polidiskinden çok daha küçüktür.
 :::
 
 ::: solution exr:otex-codimension
@@ -138,7 +138,7 @@ ve $\mathbb{C}^2$'nin kutupsal koordinatlarında sağ tarafın bir yuvar üzerin
 ::: solution exr:otex-product-integral
 $a_j / A$ sayıları pozitiftir ve toplamları 1'dir. Ağırlıklı geometrik ve aritmetik ortalama arasındaki eşitsizlik gereğince şu geçerlidir:
 $$ \prod_{j=1}^N \lvert z - z_j \rvert^{-a_j} = \prod_{j=1}^N \bigl( \lvert z - z_j \rvert^{-A} \bigr)^{a_j / A} \le \sum_{j=1}^N \frac{a_j}{A} \, \lvert z - z_j \rvert^{-A} . $$
-Demek ki sınırı, $\zeta \in \mathbb{C}$ olmak üzere, bir $\lvert z - \zeta \rvert^{-A}$ çarpanı için göstermek yeterlidir. $\Delta$ ve $\Delta' = D(\zeta, 1)$ disklerinin alanları eşittir, dolayısıyla $\Delta \setminus \Delta'$ ve $\Delta' \setminus \Delta$'nın alanları da eşittir. Birinci küme üzerinde $\lvert z - \zeta \rvert^{-A} \le 1$'dir, ikinci küme üzerinde en az 1'dir. O hâlde şu geçerlidir:
+Demek ki üst sınırı, $\zeta \in \mathbb{C}$ olmak üzere, bir $\lvert z - \zeta \rvert^{-A}$ çarpanı için göstermek yeterlidir. $\Delta$ ve $\Delta' = D(\zeta, 1)$ disklerinin alanları eşittir, dolayısıyla $\Delta \setminus \Delta'$ ve $\Delta' \setminus \Delta$'nın alanları da eşittir. Birinci küme üzerinde $\lvert z - \zeta \rvert^{-A} \le 1$'dir, ikinci küme üzerinde en az 1'dir. O hâlde şu geçerlidir:
 $$ \int_\Delta \lvert z - \zeta \rvert^{-A} \, d\lambda \le \int_{\Delta'} \lvert z - \zeta \rvert^{-A} \, d\lambda = 2 \pi \int_0^1 \varrho^{1 - A} \, d\varrho = \frac{2 \pi}{2 - A} . $$
 Bütün $z_j$'ler 0 ise iki taraf eşittir. Bu, @lem:otex-one lemmasının ispatındaki Jensen eşitsizliği adımıdır; burada ölçü sonlu sayıda noktadadır.
 :::
@@ -146,7 +146,7 @@ Bütün $z_j$'ler 0 ise iki taraf eşittir. Bu, @lem:otex-one lemmasının ispat
 ::: solution exr:otex-line-restriction
 $S(r)$ ve $S_L(r)$, $\varphi$'nin $\mathbb{C}^n$'de ve $L$'de $\lvert z - x \rvert \le r$ üzerindeki maksimumları olsun. O zaman $S_L(r) \le S(r)$'dir. $r < 1$ için $\log r$ sayısı negatiftir, dolayısıyla $S_L(r) / \log r \ge S(r) / \log r$'dir. $r \to 0$ limiti iddiayı verir.
 
-$f = z^2 - w^3$ için 0'daki sayı 2'dir. $(\alpha, \beta) \ne 0$ ile bütün $(\alpha \tau, \beta \tau)$'ların doğrusu üzerinde $f = \alpha^2 \tau^2 - \beta^3 \tau^3$'tür. $\tau = 0$'daki mertebe $\alpha \ne 0$ için 2, $\alpha = 0$ için 3'tür. Demek ki eşitsizlik yalnızca, sivri uçlu eğrinin teğeti olan $z = 0$ doğrusu için kesindir.
+$f = z^2 - w^3$ için 0'daki sayı 2'dir. $(\alpha, \beta) \ne 0$ ile bütün $(\alpha \tau, \beta \tau)$'ların doğrusu üzerinde $f = \alpha^2 \tau^2 - \beta^3 \tau^3$'tür. $\tau = 0$'daki mertebe $\alpha \ne 0$ için 2, $\alpha = 0$ için 3'tür. Demek ki eşitsizlik yalnızca, sivri noktalı eğrinin teğeti olan $z = 0$ doğrusu için kesindir.
 :::
 
 ::: solution exr:otex-constants
@@ -156,7 +156,7 @@ $$ 1 - \frac{(g')^2}{h''} = \frac{s s''}{(s')^2} , \qquad e^{2g - h + t} = \frac
 
 *Madde 2.* @lem:otex-tail lemmasının ispatında integral en çok $1/q$'dur. $\eta \to 0$ için $q$'nun alt sınırı şuna yaklaşır:
 $$ \lvert h'(T) \rvert \, e^{h(T) - 2 g(T)} = \frac{s'}{s} \cdot \frac1s \cdot \frac{s^2}{(s')^2} = \frac{1}{s'(T)} . $$
-Demek ki her $\varepsilon > 0$ için, integrali en çok $s'(T) + \varepsilon = A - e^{-T} + \varepsilon$ olan fonksiyonlar vardır. $T \to \infty$ için sınır $A$ olur ve o zaman $A$, @eq:otex-extension içindeki sabitin bir çarpanıdır.
+Demek ki her $\varepsilon > 0$ için, integrali en çok $s'(T) + \varepsilon = A - e^{-T} + \varepsilon$ olan fonksiyonlar vardır. $T \to \infty$ için üst sınır $A$ olur ve o zaman $A$, @eq:otex-extension içindeki sabitin bir çarpanıdır.
 
 *Madde 3.* Bütün $t > 0$ için $s'(t) = A - e^{-t} > 0$ olmasından, $t \to 0$ için $A \ge 1$ elde ederiz. $A = 1$ olsun. $s$ pozitif olduğundan 0'daki $1 + B$ limiti en az 0'dır. Demek ki $B \ge -1$'dir. Ayrıca şu ifade
 $$ (s')^2 - s s'' = (1 - e^{-t})^2 - (e^{-t} + t + B) \, e^{-t} = 1 - (2 + B + t) \, e^{-t} $$
@@ -292,7 +292,7 @@ $$ \int_{\Omega_\tau} e^{-\Phi(z, \tau)} \, d\lambda(z) = (2\pi)^n J(\operatorna
 *Genişleme.* Değerleri $[-\infty, \infty)$'da olan $v(\tau) = - \log J(\operatorname{Re} \tau)$ fonksiyonunu alalım. @thm:mct-fatou gereğince $J$ alttan yarı süreklidir, dolayısıyla $v$ üstten yarı süreklidir. $\tau_0$'da @lem:otex-area-means eşitsizliğini gösteriyoruz. $v(\tau_0) = -\infty$ ise geçerlidir. Demek ki $J(\operatorname{Re} \tau_0) < \infty$ olsun ve $r > 0$, $\overline{D}(\tau_0, r)$ üzerinde $\operatorname{Re} \tau \in I$ olacak kadar küçük olsun. @thm:otex-extension teoremini, son koordinat $\tau - \tau_0$ ve $f = 1$ olmak üzere, $\Omega$'nın $D(\tau_0, r)$ üzerindeki parçasına uyguluyoruz. Sonuç, $F(z, \tau_0) = 1$ olan ve şunu sağlayan bir $F$'dir:
 $$ \int \lvert F \rvert^2 e^{-\Phi} \, d\lambda \le \pi r^2 \, (2\pi)^n J(\operatorname{Re} \tau_0) . $$
 
-*Dönmeler üzerinden bir ortalama.* Bölge ve $\Phi$, $z_j \mapsto e^{i\theta_j} z_j$ altında değişmez. Demek ki $F$'nin bütün bu dönmeler üzerinden ortalaması, Cauchy-Schwarz eşitsizliği gereğince, aynı sınırı sağlar ve dilim üzerinde 1'dir. Bu ortalama holomorftur ve yalnızca $\lvert z_1 \rvert, \ldots, \lvert z_n \rvert$'ye ve $\tau$'ya bağlıdır. Tek değişkenli, yalnızca mutlak değere bağlı olan holomorf bir fonksiyon sabittir. O hâlde ortalama, $F_0(\tau_0) = 1$ olan bir $F_0(\tau)$ fonksiyonudur ve şu geçerlidir:
+*Dönmeler üzerinden bir ortalama.* Bölge ve $\Phi$, $z_j \mapsto e^{i\theta_j} z_j$ altında değişmez. Demek ki $F$'nin bütün bu dönmeler üzerinden ortalaması, Cauchy-Schwarz eşitsizliği gereğince, aynı üst sınırı sağlar ve dilim üzerinde 1'dir. Bu ortalama holomorftur ve yalnızca $\lvert z_1 \rvert, \ldots, \lvert z_n \rvert$'ye ve $\tau$'ya bağlıdır. Tek değişkenli, yalnızca mutlak değere bağlı olan holomorf bir fonksiyon sabittir. O hâlde ortalama, $F_0(\tau_0) = 1$ olan bir $F_0(\tau)$ fonksiyonudur ve şu geçerlidir:
 $$ \frac{1}{\pi r^2} \int_{D(\tau_0, r)} \lvert F_0(\tau) \rvert^2 J(\operatorname{Re} \tau) \, d\lambda(\tau) \le J(\operatorname{Re} \tau_0) . $$
 
 *Logaritmalar.* @thm:otex-berndtsson teoreminin ispatının 4. adımındaki gibi logaritma alıyor ve Jensen eşitsizliğini kullanıyoruz. $F_0$ fonksiyonu yalnızca açık disk üzerinde holomorftur, bu nedenle önce logaritmaların integrallenebilir olduğunu gösteriyoruz. $\varphi$ fonksiyonu süreklidir, dolayısıyla $x \in [0, 1]^n$ ve $\tau \in \overline{D}(\tau_0, r)$ için $\varphi(x, \operatorname{Re} \tau) \le C$'dir. O hâlde disk üzerinde $J(\operatorname{Re} \tau) \ge e^{-C}$'dir ve $\lvert F_0 \rvert^2$ integrallenebilirdir. 4. adımdaki gibi $\log \lvert F_0 \rvert^2$ integrallenebilirdir. $\log J$ de öyledir, çünkü şu geçerlidir:
@@ -319,7 +319,7 @@ Birinci integral $p$'nin seçimi gereğince sonludur. $p' \psi$ fonksiyonunun Le
 :::
 
 ::: solution exr:otex-sublevel
-*Madde 1.* $\Omega \times \mathbb{C}$ kümesi sözde dışbükeydir ve $G(z) + \operatorname{Re} \tau$ onun üzerinde çoklu alt harmoniktir. @prop:plsh-operations önermesinin 5. maddesi gereğince $G(z) + \operatorname{Re} \tau < 0$ olan bütün $(z, \tau)$'ların $\hat\Omega$ kümesi sözde dışbükeydir. $\operatorname{Re} \tau = \sigma \ge 0$ için dilimi $\Omega_\sigma$, $\operatorname{Re} \tau < 0$ için $\Omega$'dır. $G$'nin $a$ yakınındaki sınırından $G(a) = -\infty$ elde ederiz, dolayısıyla bütün $\tau$'lar için $(a, \tau) \in \hat\Omega$'dır. 0 ağırlığı için @thm:otex-berndtsson gereğince dilimin $a$'daki çekirdeğinin logaritması, $\tau \in \mathbb{C}$'nin alt harmonik bir fonksiyonudur. Yalnızca $\operatorname{Re} \tau$'ya bağlıdır. $-\infty$ değildir, çünkü 1 sabitinin karesi sınırlı $\Omega$ kümesi üzerinde integrallenebilirdir. @exr:otex-prekopa içindeki gibi, $\operatorname{Re} \tau$'nun dışbükey bir fonksiyonudur ve $[0, \infty)$ üzerinde $\kappa$'dır.
+*Madde 1.* $\Omega \times \mathbb{C}$ kümesi sözde dışbükeydir ve $G(z) + \operatorname{Re} \tau$ onun üzerinde çoklu alt harmoniktir. @prop:plsh-operations önermesinin 5. maddesi gereğince $G(z) + \operatorname{Re} \tau < 0$ olan bütün $(z, \tau)$'ların $\hat\Omega$ kümesi sözde dışbükeydir. $\operatorname{Re} \tau = \sigma \ge 0$ için dilimi $\Omega_\sigma$, $\operatorname{Re} \tau < 0$ için $\Omega$'dır. $G$'nin $a$ yakınındaki üst sınırından $G(a) = -\infty$ elde ederiz, dolayısıyla bütün $\tau$'lar için $(a, \tau) \in \hat\Omega$'dır. 0 ağırlığı için @thm:otex-berndtsson gereğince dilimin $a$'daki çekirdeğinin logaritması, $\tau \in \mathbb{C}$'nin alt harmonik bir fonksiyonudur. Yalnızca $\operatorname{Re} \tau$'ya bağlıdır. $-\infty$ değildir, çünkü 1 sabitinin karesi sınırlı $\Omega$ kümesi üzerinde integrallenebilirdir. @exr:otex-prekopa içindeki gibi, $\operatorname{Re} \tau$'nun dışbükey bir fonksiyonudur ve $[0, \infty)$ üzerinde $\kappa$'dır.
 
 *Madde 2.* $B(a, \varrho)$ üzerinde $G(z) \le \log \lvert z - a \rvert + C$ olsun. $e^{-C-\sigma} \le \varrho$ ise $\Omega_\sigma$, $B(a, e^{-C-\sigma})$ yuvarını içerir. @thm:berg-kernel teoreminin 5. maddesi gereğince $\Omega_\sigma$'nın $a$'daki çekirdeği en çok bu yuvarın merkezindeki çekirdeğidir ve bu, 1 bölü hacimdir. Demek ki şu geçerlidir:
 $$ \kappa(\sigma) \le \log \frac{n!}{\pi^n} + 2n (C + \sigma) \qquad \text{yeterince büyük olan şu sayı için: } \sigma . $$

@@ -31,7 +31,7 @@ O zaman $\bar\partial u = \alpha$ olan ve şunu sağlayan bir $u \in L^2(\Omega,
 $$ \int_\Omega \lvert u \rvert^2 \bigl( 1 - \lvert \bar\partial \psi \rvert_\varphi^2 \bigr) e^{2\psi - \varphi} \, d\lambda \le \int_\Omega \lvert \alpha \rvert_\varphi^2 \, e^{2\psi - \varphi} \, d\lambda . $$ {#eq:otex-two-weight}
 :::
 
-$\psi = 0$ için bu, @thm:dbar-hormander teoremidir. Plan, bir ağırlık için minimal olan bir $u$ çözümü almak ve $u e^\psi$'nin başka bir ağırlık için minimal olduğunu görmektir. O zaman Hörmander sınırı $u e^\psi$ ve onun kendi türevi için geçerlidir.
+$\psi = 0$ için bu, @thm:dbar-hormander teoremidir. Plan, bir ağırlık için minimal olan bir $u$ çözümü almak ve $u e^\psi$'nin başka bir ağırlık için minimal olduğunu görmektir. O zaman Hörmander'in üst sınırı $u e^\psi$ ve onun kendi türevi için geçerlidir.
 
 ::: proof
 *Bir çözüm.* $M$, @eq:otex-two-weight eşitsizliğinin sağ tarafı olsun. $\psi$ sınırlı olduğundan $\int_\Omega \lvert \alpha \rvert_\varphi^2 e^{-\varphi} \, d\lambda < \infty$'dur. @thm:dbar-hormander gereğince $\bar\partial u = \alpha$ denkleminin $L^2(\Omega, \varphi)$'de bir çözümü vardır. $L^2(\Omega, \varphi)$ ve $L^2(\Omega, \varphi - \psi)$ uzayları, yine $\psi$ sınırlı olduğundan, aynı fonksiyonlardan oluşur. $u$, $\varphi - \psi$ ağırlığı için minimal çözüm olsun (@def:dbar-minimal). Demek ki şu geçerlidir:
@@ -45,7 +45,7 @@ $\lvert \bar\partial \psi \rvert_\varphi^2 < 1$ ile bu şunu verir:
 $$ N = \int_\Omega \lvert u \rvert^2 \, \lvert \bar\partial \psi \rvert_\varphi^2 \, e^{2\psi - \varphi} \, d\lambda \le \int_\Omega \lvert u \rvert^2 e^{2\psi - \varphi} \, d\lambda < \infty , $$
 ve $\int_\Omega \lvert \beta \rvert_\varphi^2 e^{-\varphi} \, d\lambda = M + N$ sonludur.
 
-*Hörmander sınırı.* @thm:dbar-hormander gereğince $\bar\partial v = \beta$'nın, $L^2(\Omega, \varphi)$'deki normunun karesi en çok $M + N$ olan bir çözümü vardır. $v$ minimal çözümünün normu en küçüktür, dolayısıyla şu geçerlidir:
+*Hörmander'in üst sınırı.* @thm:dbar-hormander gereğince $\bar\partial v = \beta$'nın, $L^2(\Omega, \varphi)$'deki normunun karesi en çok $M + N$ olan bir çözümü vardır. $v$ minimal çözümünün normu en küçüktür, dolayısıyla şu geçerlidir:
 $$ \int_\Omega \lvert u \rvert^2 e^{2 \psi - \varphi} \, d\lambda = \int_\Omega \lvert v \rvert^2 e^{-\varphi} \, d\lambda \le M + N . $$
 Sonlu $N$ sayısını çıkarıyoruz ve bu, @eq:otex-two-weight eşitsizliğidir.
 :::
@@ -60,6 +60,6 @@ $\lvert z \rvert < \varrho$ diskinde ağırlık $e^{(2\delta - 1)\varphi} = (1 -
 
 ::: check chk:otex-two-weights
 1. İspat, $\psi$'nin sınırlı olduğunu nerede kullanır? İki yer söyleyin.
-2. $\alpha \ne 0$ olan yerde $\bar\partial \psi \ne 0$ ise $\beta$'nın büyüklüğü üzerine adımda ne bozulur?
+2. $\alpha \ne 0$ olan yerde $\bar\partial \psi \ne 0$ ise $\beta$'nın büyüklüğüyle ilgili adımda ne bozulur?
 3. $\chi \in C^\infty_c(\Omega)$ ile $\alpha = \bar\partial \chi$ olsun. $\bar\partial u = \alpha$'nın $L^2(\Omega, \varphi)$'deki $u$ minimal çözümü, $\chi$ ve holomorf fonksiyonların uzayı üzerine izdüşüm cinsinden nedir?
 :::

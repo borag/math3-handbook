@@ -27,11 +27,11 @@ $\Phi \colon D \to D'$, $\mathbb{C}$'deki sınırlı bölgeler arasında biholom
 :::
 
 ::: exercise exr:otex-ellipsoid {level=2}
-$m \ge 1$ bir tam sayı ve $\Omega = \{ \lvert z \rvert^2 + \lvert w \rvert^{2m} < 1 \}$ olsun. $f = 1$'in $w = 0$ diliminden bir genişlemesinin normunun karesinin en küçük değerini bulun ve @thm:otex-extension teoreminin sınırıyla karşılaştırın. $m \to \infty$ için ne olur?
+$m \ge 1$ bir tam sayı ve $\Omega = \{ \lvert z \rvert^2 + \lvert w \rvert^{2m} < 1 \}$ olsun. $f = 1$'in $w = 0$ diliminden bir genişlemesinin normunun karesinin en küçük değerini bulun ve @thm:otex-extension teoreminin üst sınırıyla karşılaştırın. $m \to \infty$ için ne olur?
 :::
 
 ::: exercise exr:otex-ball-center {level=2}
-$\Omega = B_n$, $\varphi = 0$ ve $a = 0$ olsun. @cor:otex-point içindeki sınırın mümkün olan en küçük sayıya oranını bulun.
+$\Omega = B_n$, $\varphi = 0$ ve $a = 0$ olsun. @cor:otex-point içindeki üst sınırın mümkün olan en küçük sayıya oranını bulun.
 :::
 
 ::: exercise exr:otex-codimension {level=2}
@@ -59,7 +59,7 @@ $L$, $x$'ten geçen karmaşık bir doğru olsun; $\varphi$, $x$ yakınında çok
 $s \in C^2(0, \infty)$, $s > 0$, $s' > 0$ ve $(s')^2 > s s''$ olsun. $h = -\log s$ ve $g = \log(s'/s)$ alın.
 
 1. @eq:otex-ode eşitliğinin ancak ve ancak $s = e^{-t} + A t + B$ olacak biçimde $A$ ve $B$ sabitleri varsa geçerli olduğunu gösterin. Demek ki $s'' + s' = A$'dır.
-2. @lem:otex-tail lemmasının ispatıyla, @eq:otex-tail içindeki integralin sınırının $T \to \infty$ için $A$ olduğunu gösterin.
+2. @lem:otex-tail lemmasının ispatıyla, @eq:otex-tail içindeki integralin üst sınırının $T \to \infty$ için $A$ olduğunu gösterin.
 3. $A \ge 1$ olduğunu ve $A = 1$'in yalnızca $B = -1$ için mümkün olduğunu gösterin.
 :::
 

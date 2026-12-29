@@ -12,7 +12,7 @@ Ohsawa ve Takegoshi'nin ilk ispatı Kähler geometrisini kullandı. Siu ve Bernd
 
 Suita, dairesel halkalar için @eq:otex-suita içinde kesin eşitsizliği ispatladı [@suita1972]. Ohsawa genişletme teoremiyle ilişkiyi gördü ve $c_D^2 \le 750 \, \pi K_D$'yi ispatladı. Sonraki ispatlar 2 ve 1.954 çarpanlarını verdi ve Błocki 2013'te 1'e ulaştı [@blocki2013]. Onun ikinci bir ispatı Green fonksiyonunun alt düzey kümelerinden geçer [@blocki2014] ve @exr:otex-sublevel buna yakındır.
 
-Siu'nun, teoreminin ilk ispatı uzundu. Yaklaşımla yapılan ispat Demailly'nindir [@blocki2014a].
+Siu'nun kendi teoremi için verdiği ilk ispat uzundu. Yaklaşımla yapılan ispat Demailly'nindir [@blocki2014a].
 
 ## Buradan nereye
 

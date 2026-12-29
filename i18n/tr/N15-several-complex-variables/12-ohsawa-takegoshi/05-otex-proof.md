@@ -60,7 +60,7 @@ $$ \lvert \bar\partial t \rvert_\Phi^2 \le \frac{1}{h_T''(t)} \qquad \text{şu k
 Demek ki $t < T$ için @lem:otex-ode gereğince $\lvert \bar\partial \psi \rvert_\Phi^2 \le (g')^2 / h'' < 1$'dir. $t > T$ için $\bar\partial \psi = 0$'dır.
 
 *Form.* @prop:otex-green önermesinin 1. maddesi gereğince $\lvert z_n \rvert \le R e^{G} = R e^{-t/2}$'dir. Demek ki $Q$'nun $t \ge T$ olan noktaları $\lvert z_n \rvert \le \varrho_T = R e^{-T/2}$'yi sağlar. $\delta > 0$, $Q$'nun $\Omega$'nın tümleyenine uzaklığından küçük olsun. $\varrho_T < \delta$ ise bu noktalar için $(z', 0) \in \Omega$'dır. $Q'$, $Q$'nun $\lvert z_n \rvert \le \delta$ olan noktalarına ait bütün $z'$'lerin kümesi olsun. Bu, $\Omega'$'nün kompakt bir alt kümesidir. Demek ki şu fonksiyon
-$$ f_T(z) = f(z') \, \chi_T(t) \ \text{ şunun için: } t > T , \qquad f_T(z) = 0 \ \text{ şunun için: } t \le T , $$
+$$ f_T(z) = f(z') \, \chi_T(t) \ \text{, şunun için: } t > T , \qquad f_T(z) = 0 \ \text{, şunun için: } t \le T , $$
 $\Omega_0$ üzerinde pürüzsüzdür. $S$ üzerinde $t = \infty$ ve $\chi_T = 1$ alıyoruz. $\alpha = \bar\partial f_T$ olsun. $\Omega_0 \setminus S$ üzerinde $\alpha = f(z') \, \chi_T'(t) \, \bar\partial t$'dir. Demek ki $S$ yakınında $\alpha = 0$'dır ve $\alpha \ne 0$ yalnızca $T < t < T + 1$ için olabilir; orada $\bar\partial \psi = 0$'dır.
 
 **Adım 3: kestirim.** *Sağ taraf.* $\Omega_0 \setminus S$ üzerinde şu geçerlidir:
@@ -70,7 +70,7 @@ $$ E_T = \int_{\{ T < t < T + 1 \} \cap \Omega_0} \lvert f(z') \rvert^2 e^{-\var
 $J(\zeta)$, $\lvert f(z') \rvert^2 e^{-\varphi_0(z', \zeta)}$'nin, $(z', \zeta) \in \Omega_0$ olan bütün $z'$'lerin kümesi üzerindeki integrali olsun. Tonelli teoremi gereğince şu geçerlidir:
 $$ E_T \le \sup_{\lvert \zeta \rvert \le \varrho_T} J(\zeta) \cdot \int_{\{ T < t < T + 1 \} \cap D} B(t) \, e^{t} \, d\lambda(z_n) . $$ {#eq:otex-split}
 
-*Birinci çarpan.* $\lvert \zeta \rvert \le \delta$ için $J(\zeta)$'nın integrali alınan fonksiyonu $Q'$'nün dışında 0'dır ve ortak bir sayıyla sınırlıdır. $\zeta \to 0$ için $z'$'deki üst limiti en çok $\lvert f(z') \rvert^2 e^{-\varphi_0(z', 0)}$'dır ve $(z', 0) \notin Q$ ise 0'dır, çünkü $Q$ kapalıdır. Üst limitler için Fatou lemması gereğince ($Q'$ üzerindeki sabit sınırla) şu geçerlidir:
+*Birinci çarpan.* $\lvert \zeta \rvert \le \delta$ için $J(\zeta)$'nın integrali alınan fonksiyonu $Q'$'nün dışında 0'dır ve ortak bir sayıyla sınırlıdır. $\zeta \to 0$ için $z'$'deki üst limiti en çok $\lvert f(z') \rvert^2 e^{-\varphi_0(z', 0)}$'dır ve $(z', 0) \notin Q$ ise 0'dır, çünkü $Q$ kapalıdır. Üst limitler için Fatou lemması gereğince ($Q'$ üzerindeki sabit üst sınırla) şu geçerlidir:
 $$ \limsup_{\zeta \to 0} J(\zeta) \le \int_{\Omega'} \lvert f(z') \rvert^2 e^{-\varphi(z', 0)} \, d\lambda(z') = I , $$
 çünkü $\varphi_0 \ge \varphi$'dir.
 
@@ -109,12 +109,12 @@ $a = 0$ alabiliriz. $0 \le k \le n$ için $\Omega^{(k)}$, $(x, 0) \in \Omega$ ol
 ::: example ex:otex-centers (Merkezdeki sabitler)
 $\varphi = 0$ ve $0$'ı içeren, 0'a göre yıldız biçimli bir $\Omega$ Reinhardt kümesi için, $F(0) = 1$ olan en iyi $F$, @ex:otex-ball içindeki gibi dönmeler üzerinden bir ortalama gereğince, 1 sabitidir. Demek ki normun karesinin en küçük değeri hacimdir.
 
-Üç örnekte bütün koordinatlar için $\lvert z_j \rvert < 1$'dir, dolayısıyla yukarıdaki ispat her adımda $D = \Delta$ ile $\pi^n$ sınırını verir. $\Delta$ için hacim $\pi$'dir ve sınır keskindir. $B_2$ için hacim $\frac{\pi^2}{2} = 4.935$, sınır ise $\pi^2 = 9.870$'tir. @ex:berg-ellipsoid içindeki $\lvert z \rvert^2 + \lvert w \rvert^4 < 1$ elipsoidi için hacim $\frac23 \pi^2 = 6.580$'dir.
+Üç örnekte bütün koordinatlar için $\lvert z_j \rvert < 1$'dir, dolayısıyla yukarıdaki ispat her adımda $D = \Delta$ ile $\pi^n$ üst sınırını verir. $\Delta$ için hacim $\pi$'dir ve üst sınır keskindir. $B_2$ için hacim $\frac{\pi^2}{2} = 4.935$, üst sınır ise $\pi^2 = 9.870$'tir. @ex:berg-ellipsoid içindeki $\lvert z \rvert^2 + \lvert w \rvert^4 < 1$ elipsoidi için hacim $\frac23 \pi^2 = 6.580$'dir.
 :::
 
 ::: check chk:otex-proof
 1. @thm:otex-two-weight teoremini $\Phi$ ağırlığıyla $\Omega_0$'ın kendisi üzerinde neden uygulayamayız?
 2. $h_T$'nin hangi özelliği dilim üzerinde $u = 0$ verir?
 3. $c_D(0)$ sayısı ispatın neresinde devreye girer?
-4. $\Omega = \Delta^n$, $\varphi = 0$ ve $a = 0$ olsun. @cor:otex-point sonucunun sınırını mümkün olan en küçük sayıyla karşılaştırın.
+4. $\Omega = \Delta^n$, $\varphi = 0$ ve $a = 0$ olsun. @cor:otex-point sonucunun üst sınırını mümkün olan en küçük sayıyla karşılaştırın.
 :::

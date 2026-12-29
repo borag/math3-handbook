@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:berg-kernel
 1. $\int_\Delta z \, d\lambda = 0$ ve $\int_\Delta \lvert z \rvert^2 \, d\lambda = \frac\pi2$'yi kullanıyoruz. Demek ki $(f, z) = \int (1 - 2i \bar z) z \, d\lambda = - i \pi$'dir ve $(z, f) = i\pi$ bunun karmaşık eşleniğidir. $w = \frac i2$ için $\bar w = - \frac i2$ ve $K_w(z) = \frac{1}{\pi (1 + \frac i2 z)^2}$'dir.
 2. Farklı kümelerdeki noktalar için 0'dır. $A^2(\Omega)$ uzayı, fonksiyonlar 0 ile devam ettirilerek, $A^2(\Omega_1)$ ve $A^2(\Omega_2)$'nin ortogonal toplamıdır. $z, w \in \Omega_1$ için $K_{\Omega_1}(z, w)$'dir.
-3. Kompakt kümeler üzerindeki, 1. maddede verilen sınır. $e^{-\varphi}$ 0'a yakınsa bir fonksiyon büyük olup küçük bir norma sahip olabilir.
+3. Kompakt kümeler üzerindeki, 1. maddede verilen üst sınır. $e^{-\varphi}$ 0'a yakınsa bir fonksiyon büyük olup küçük bir norma sahip olabilir.
 :::
 
 ::: answer chk:berg-examples
@@ -108,7 +108,7 @@ Bu, @eq:berg-triangle eşitliğidir.
 ::: solution exr:berg-increasing
 $k_\nu = K_{\Omega_\nu}(\cdot, w)$ ve $c_\nu = K_{\Omega_\nu}(w, w)$ olsun. @thm:berg-kernel teoreminin 5. maddesi gereğince $c_\nu$ sayıları azalır ve en az $K_\Omega(w, w)$'dir. $c$ bunların limiti olsun.
 
-Her $Q \subset \Omega$ kompakt kümesi bir $\Omega_\mu$'nün içindedir. $\nu \ge \mu$ için $k_\nu$'nün $\Omega_\mu$ üzerindeki normu en çok $\sqrt{c_\nu} \le \sqrt{c_1}$'dir. Demek ki $\Omega_\mu$ için @eq:berg-compact gereğince $\nu \ge \mu$ olan $k_\nu$ fonksiyonlarının $Q$ üzerinde ortak bir sınırı vardır. $\Omega_1, \Omega_2, \ldots$ için @thm:hsev-montel ve bir köşegen dizisi gereğince, $(k_\nu)$'nün her alt dizisinin, $\Omega$ üzerinde bir $k \in \mathcal{O}(\Omega)$'ya yerel düzgün yakınsayan bir alt dizisi vardır.
+Her $Q \subset \Omega$ kompakt kümesi bir $\Omega_\mu$'nün içindedir. $\nu \ge \mu$ için $k_\nu$'nün $\Omega_\mu$ üzerindeki normu en çok $\sqrt{c_\nu} \le \sqrt{c_1}$'dir. Demek ki $\Omega_\mu$ için @eq:berg-compact gereğince $\nu \ge \mu$ olan $k_\nu$ fonksiyonlarının $Q$ üzerinde ortak bir üst sınırı vardır. $\Omega_1, \Omega_2, \ldots$ için @thm:hsev-montel ve bir köşegen dizisi gereğince, $(k_\nu)$'nün her alt dizisinin, $\Omega$ üzerinde bir $k \in \mathcal{O}(\Omega)$'ya yerel düzgün yakınsayan bir alt dizisi vardır.
 
 $k(w) = c$'dir. $k_\nu$'ler 0 ile devam ettirilerek, @thm:mct-fatou gereğince $\lVert k \rVert^2 \le \lim c_\nu = c$'dir. $c > 0$ ise @thm:berg-kernel teoreminin 4. maddesi $K_\Omega(w, w) \ge \lvert k(w) \rvert^2 / \lVert k \rVert^2 \ge c$ verir. $c = 0$ için de bu doğrudur. Demek ki $c = K_\Omega(w, w)$'dir ve $K_w = K_\Omega(\cdot, w)$ ile şu geçerlidir:
 $$ \lVert k - K_w \rVert^2 = \lVert k \rVert^2 - 2 \operatorname{Re} (K_w, k) + \lVert K_w \rVert^2 \le c - 2c + c = 0 . $$
@@ -251,7 +251,7 @@ $F_\nu$ dönüşümleri düzgün sınırlıdır. @thm:hsev-montel gereğince her
 
 *Adım 3, sabitler.* $p$ yakınında $C^2$ sınıfından bir $\rho$ tanımlayıcı fonksiyonu alın; $p$ yakınındaki $q \in \partial\Omega$ için de $\rho / \lvert d\rho(q) \rvert$ fonksiyonunu alın. $\lambda_j(q)$ özdeğerleri, sıraları dışında, $q$'nun sürekli fonksiyonlarıdır. Demek ki iki pozitif sabitin arasındadırlar. $\rho$'nun ikinci türevleri $p$ yakınında düzgün süreklidir. Demek ki $q$'daki Taylor formülünün $o(\lvert z - q \rvert^2)$ hatası $q$'ya göre düzgün olarak küçüktür ve $Q$ polinomlarının katsayıları sınırlıdır.
 
-Bütün $\lambda_j(q)$'lardan küçük bir $\varepsilon > 0$'ı sabit tutun. O zaman $C$ ve $M$, $p$ yakınındaki bütün $q$'lar için birlikte seçilebilir. $\Phi_q$ dönüşümü, üniter bir dönüşüm ve bir ötelemenin ardından gelen, birim dönüşüm artı katsayıları sınırlı 2. dereceden bir polinomdur. Demek ki öyle $r, r' > 0$ vardır ki her $\Phi_q$, $q$ çevresindeki $r$ yarıçaplı $U_q$ yuvarı üzerinde biholomorftur ve görüntüsü $V = \{ \lvert w \rvert < r' \}$'yü içerir. Küçük $r$ ve $r'$ için @thm:berg-boundary teoreminin ispatı şunu verir:
+Bütün $\lambda_j(q)$'lardan küçük bir $\varepsilon > 0$'ı sabit tutun. O zaman $C$ ve $M$, $p$ yakınındaki bütün $q$'lar için birlikte seçilebilir. $\Phi_q$ dönüşümü, üniter bir dönüşüm ve bir ötelemenin ardından gelen, birim dönüşüm artı katsayıları sınırlı ve derecesi 2 olan bir polinomdur. Demek ki öyle $r, r' > 0$ vardır ki her $\Phi_q$, $q$ çevresindeki $r$ yarıçaplı $U_q$ yuvarı üzerinde biholomorftur ve görüntüsü $V = \{ \lvert w \rvert < r' \}$'yü içerir. Küçük $r$ ve $r'$ için @thm:berg-boundary teoreminin ispatı şunu verir:
 $$ E_{+,q} \cap V \subseteq \Phi_q(\Omega \cap U_q) \subseteq E_{-,q} . $$
 
 *Adım 3, dönüşümler.* $a_\nu = F_\nu(a)$, $q_\nu$ $a_\nu$'ye en yakın bir sınır noktası ve $d_\nu$ aralarındaki uzaklık olsun. O zaman $q_\nu \to p$'dir ve $a_\nu$, $q_\nu$'deki iç normalin üzerindedir. $q = q_\nu$ için $\Phi_\nu$ ve $E_{\pm,\nu}$ yazalım. Teoremin ispatındaki gibi, $w_\nu = \Phi_\nu(a_\nu)$ için $w_\nu' = 0$ ve $-q_\pm(w_\nu) = d_\nu + O(d_\nu^2)$'dir; burada $q_\pm$, $E_{\pm,\nu}$'nün fonksiyonlarıdır.

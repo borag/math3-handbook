@@ -18,7 +18,7 @@ Kısım 11.3 ikinci formülü daha genel bölgeler için ispatlar. 0 noktasında
 
 Bir $a \in \Delta$ noktasında bütün katsayılar rol oynar. Cauchy-Schwarz eşitsizliği gereğince şu geçerlidir:
 $$ \lvert f(a) \rvert^2 = \Bigl\lvert \sum_k \frac{c_k}{\sqrt{k+1}} \cdot \sqrt{k+1} \, a^k \Bigr\rvert^2 \le \frac1\pi \int_\Delta \lvert f \rvert^2 \, d\lambda \cdot \sum_k (k+1) \lvert a \rvert^{2k} = \frac{1}{\pi (1 - \lvert a \rvert^2)^2} \int_\Delta \lvert f \rvert^2 \, d\lambda . $$
-Eşitlik, $c_k$'ler $(k+1) \bar a^k$'nin ortak bir katı ise, yani $f$, $(1 - \bar a z)^{-2}$'nin bir katı ise sağlanır. Demek ki şu elde edilir:
+Eşitlik, $c_k$, bütün $k$'ler için aynı sabitle $(k+1) \bar a^k$'nin katı ise, yani $f$, $(1 - \bar a z)^{-2}$'nin bir katı ise sağlanır. Demek ki şu elde edilir:
 $$ m_\Delta(a) = \frac{1}{\pi (1 - \lvert a \rvert^2)^2} . $$ {#eq:berg-disc-largest}
 $a = \frac12$ için bu, $0.5659$'dur. Sayı sınırda sonsuza gider. Orada fonksiyonun, toplam integrali küçük tutarken çok yeri vardır, çünkü büyük değerleri yalnızca küçük bir küme gerektirir.
 

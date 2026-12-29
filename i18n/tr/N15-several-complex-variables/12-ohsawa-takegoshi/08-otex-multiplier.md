@@ -89,7 +89,7 @@ $b = 0$ için, $r$'ye bölünmüş @eq:otex-mass eşitliğinin 0'dan $r_1$'e int
 $$ e^{-v(b)} \le e^{C_2} \exp \int_D A \log \frac{2 r_1}{\lvert z - b \rvert} \, \frac{d\mu(z)}{A} \le e^{C_2} \int_D \Bigl( \frac{2 r_1}{\lvert z - b \rvert} \Bigr)^{a} \, \frac{d\mu(z)}{A} . $$
 Son adımda $A < a$ ve $\lvert z - b \rvert < 2 r_1$ eşitsizliklerini kullandık. $b$ üzerinden integral alıyoruz. Her $z$ için $\lvert b \rvert \le r_1/2$ diski $D(z, 2 r_1)$'in içindedir ve $z$ çevresindeki kutupsal koordinatlar şunu verir:
 $$ \int_{\lvert b \rvert \le r_1/2} e^{-\varphi_\varepsilon} \, d\lambda \le e^{C_2} \, (2 r_1)^a \, 2\pi \int_0^{2 r_1} \varrho^{1 - a} \, d\varrho = e^{C_2} \, \frac{8 \pi r_1^2}{2 - a} . $$
-$A = 0$ için de bu geçerlidir, çünkü $e^{-v} \le e^{C_2}$'dir. $\varepsilon \to 0$ için $e^{-\varphi_\varepsilon}$ fonksiyonları $e^{-\varphi}$'ye artar ve @thm:mct-monotone $\varphi$ için aynı sınırı verir.
+$A = 0$ için de bu geçerlidir, çünkü $e^{-v} \le e^{C_2}$'dir. $\varepsilon \to 0$ için $e^{-\varphi_\varepsilon}$ fonksiyonları $e^{-\varphi}$'ye artar ve @thm:mct-monotone $\varphi$ için aynı üst sınırı verir.
 :::
 
 ::: proof prop:otex-skoda (madde 2)
@@ -98,7 +98,7 @@ $A = 0$ için de bu geçerlidir, çünkü $e^{-v} \le e^{C_2}$'dir. $\varepsilon
 
 2 ile $2n$ arasında Lelong sayısı karar vermez.
 
-::: example ex:otex-cusp (Sivri uçlu eğri)
+::: example ex:otex-cusp (Sivri noktalı eğri)
 $f = z^2 - w^3$ ve $c > 0$ ile $\varphi = c \log \lvert f \rvert$ olsun. Burada $\nu(\varphi, 0) = 2c$'dir. $0 < s < 1$ için $\delta_s(z, w) = (s^3 z, s^2 w)$ olsun. O zaman $f \circ \delta_s = s^6 f$'dir ve $\delta_s$ hacimleri $s^{10}$ ile çarpar. $\Delta^2$ bidiski, orijin dışında, $W_0 = \Delta^2 \setminus \delta_{1/2}(\Delta^2)$ olmak üzere $W_k = \delta_{2^{-k}}(W_0)$ kabuklarının birleşimidir. Demek ki şu geçerlidir:
 $$ \int_{W_k} \lvert f \rvert^{-c} \, d\lambda = 2^{-k (10 - 6c)} \int_{W_0} \lvert f \rvert^{-c} \, d\lambda . $$ {#eq:otex-cusp}
 $f$'nin türevi $\overline{W_0}$ üzerinde 0 değildir, dolayısıyla bir sıfırın yakınında $f$'yi koordinat olarak alabiliriz. $W_0$ üzerindeki integral ancak ve ancak $c < 2$ ise sonludur. $k$ üzerinden toplam ancak ve ancak $c < \frac53$ ise sonludur. O hâlde ancak ve ancak $c < \frac53$ ise $\mathcal{I}(\varphi)_0 = \mathcal{O}_0$'dır. $\frac53 \le c < 2$ için $\lvert z \rvert^2$ ya da $\lvert w \rvert^2$ çarpanı üsteki $10$'u $16$ ya da $14$ yapar ve 0'daki ideal $\mathfrak{m}_0$'dır. Birçok metin $\lvert f \rvert^{-2c}$ kullanır ve o zaman sayı $\frac56$'dır. @fig:otex-cusp integralleri gösteriyor.

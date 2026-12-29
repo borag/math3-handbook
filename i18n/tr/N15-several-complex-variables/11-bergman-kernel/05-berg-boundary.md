@@ -43,7 +43,7 @@ $$ \frac{K_{\Omega \cap U}(z, z)}{K_\Omega(z, z)} \to 1 \qquad \text{şunun içi
 ::: proof
 @thm:berg-kernel teoreminin 5. maddesi gereğince oran en az 1'dir. Bir üst sınıra ihtiyacımız var.
 
-*Bir tepe fonksiyonu.* İspatı yerel olan @lem:plsh-strong gereğince, $p$ yakınında, $p$'deki Levi formu $\mathbb{C}^n$ üzerinde pozitif tanımlı olan bir $\rho$ tanımlayıcı fonksiyonu vardır. $P$, @eq:plsh-second-order içindeki gibi $\rho(z) = \operatorname{Re} P(z) + L_\rho(p; z - p) + o(\lvert z - p \rvert^2)$ olmak üzere, $p$'deki Taylor formülünün derecesi en çok 2 olan holomorf polinomu olsun. Demek ki öyle $c, r > 0$ vardır ki merkezi $p$ ve yarıçapı $r$ olan kapalı yuvar, hem $U$'nun hem de $\rho$'nun tanım bölgesinin içindedir ve orada şu geçerlidir:
+*Bir tepe fonksiyonu.* İspatı yerel olan @lem:plsh-strong gereğince, $p$ yakınında, $p$'deki Levi formu $\mathbb{C}^n$ üzerinde pozitif tanımlı olan bir $\rho$ tanımlayıcı fonksiyonu vardır. $P$, @eq:plsh-second-order içindeki gibi $\rho(z) = \operatorname{Re} P(z) + L_\rho(p; z - p) + o(\lvert z - p \rvert^2)$ olmak üzere, $p$'deki Taylor formülünde geçen, derecesi en çok 2 olan holomorf polinom olsun. Demek ki öyle $c, r > 0$ vardır ki merkezi $p$ ve yarıçapı $r$ olan kapalı yuvar, hem $U$'nun hem de $\rho$'nun tanım kümesinin içindedir ve orada şu geçerlidir:
 $$ \operatorname{Re} P(z) \le \rho(z) - c \lvert z - p \rvert^2 . $$
 $h = e^P$ fonksiyonu için $h(p) = 1$'dir. $\lvert z - p \rvert \le r$ olan $z \in \Omega$ için $\lvert h(z) \rvert < 1$'dir. Ayrıca $\lvert z - p \rvert \ge \frac r2$ ise $\lvert h(z) \rvert \le \eta = e^{-c r^2 / 4} < 1$'dir.
 
@@ -59,7 +59,7 @@ Sabit $k$ için $z \to p$ alın. O zaman $h(z) \to 1$'dir ve @eq:berg-local içi
 :::
 
 ::: proof (@thm:berg-boundary teoreminin ispatı)
-*Koordinatlar.* Bir öteleme ve üniter bir dönüşüm çekirdeği, uzaklıkları ve $\lambda_j$'leri değiştirmez. Demek ki $p = 0$ olsun, $\nu$ pozitif $\operatorname{Re} z_n$ ekseninin yönü olsun ve $\{ z_n = 0 \}$ karmaşık teğet uzayı üzerindeki Levi formu $\sum_{j<n} \lambda_j \lvert z_j \rvert^2$ olsun. $z' = (z_1, \ldots, z_{n-1})$ yazalım. @eq:plsh-second-order gereğince, şunu sağlayan, 2. dereceden homojen holomorf bir $Q$ polinomu vardır:
+*Koordinatlar.* Bir öteleme ve üniter bir dönüşüm çekirdeği, uzaklıkları ve $\lambda_j$'leri değiştirmez. Demek ki $p = 0$ olsun, $\nu$ pozitif $\operatorname{Re} z_n$ ekseninin yönü olsun ve $\{ z_n = 0 \}$ karmaşık teğet uzayı üzerindeki Levi formu $\sum_{j<n} \lambda_j \lvert z_j \rvert^2$ olsun. $z' = (z_1, \ldots, z_{n-1})$ yazalım. @eq:plsh-second-order gereğince, şunu sağlayan, derecesi 2 olan homojen holomorf bir $Q$ polinomu vardır:
 $$ \rho(z) = \operatorname{Re} \bigl( z_n + Q(z) \bigr) + L_\rho(0; z) + o(\lvert z \rvert^2) . $$ {#eq:berg-normal-form}
 $0 < \varepsilon < \min_j \lambda_j$ olsun; $n = 1$ ise $\varepsilon = 1$ olsun. $L_\rho(0; z)$'nin, bir $z_n$ ya da $\bar z_n$ çarpanı olan terimleri en çok bir sabit çarpı $\lvert z' \rvert \lvert z_n \rvert$'dir. Demek ki $\varepsilon$'a bağlı olan ve şunu sağlayan bir $C$ sayısı vardır:
 $$ \Bigl\lvert L_\rho(0; z) - \sum_{j<n} \lambda_j \lvert z_j \rvert^2 \Bigr\rvert \le \frac\varepsilon2 \lvert z' \rvert^2 + C \lvert z_n \rvert^2 . $$
