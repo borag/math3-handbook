@@ -12,7 +12,7 @@ Birçok fonksiyon integrallerle verilir ve integral çoğu zaman büyük bir say
 (a) $n = 10$, $100$ ve $1000$ için $(1 - t^2)^n$ fonksiyonları. (b) $n = 2$ ve $n = 10$ için aynı fonksiyonlar, $s = \sqrt n \, t$'nin fonksiyonu olarak, ve $e^{-s^2}$ limiti (kesikli).
 :::
 
-Bu bölüm bu düşünceden bir kuram kurar. Üs gerçek, sanal ya da holomorf olabilir. Son durumda Cauchy teoremi yolu seçmemize izin verir. İyi bir yol bir eyer noktasından geçer ve oradan iki yana olabildiğince hızlı iner. Böyle bir yol üzerinde integral yine tek tepeli bir integraldir.
+Bu bölüm bu düşünceden bir teori kurar. Üs gerçek, sanal ya da holomorf olabilir. Son durumda Cauchy teoremi yolu seçmemize izin verir. İyi bir yol bir eyer noktasından geçer ve oradan iki yana olabildiğince hızlı iner. Böyle bir yol üzerinde integral yine tek tepeli bir integraldir.
 
 Bu yöntemle, Airy fonksiyonlarının 0'ın iki yanında büyük argümanlar için nasıl davrandığını ve büyük mertebeli Bessel fonksiyonlarının büyüklüğünü buluruz. İki eyer noktasının buluştuğu ya da bir eyer noktasının bir uç noktayla buluştuğu yerde formüller geçerliliğini yitirir. Düzgün açılımlar bunu onarır. Sonunda aynı yollar hesap için de işe yarar. 10 terimli bir toplam $\mathrm{Ai}(5)$'i 10 basamakla verir.
 

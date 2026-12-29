@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Durağan nokta yok
 
-$\varphi$ gerçek olsun ve büyük bir $x > 0$ için $\int_a^b g \, e^{ix\varphi} \, dt$'yi ele alalım. $\varphi(t) = t$ için Riemann-Lebesgue lemması (@thm:ftr-riemann-lebesgue) integralin 0'a yakınsadığını söyler. Ne kadar hızlı? $\varphi'$'nün sıfırı yoksa bunu kısmi integrasyon yanıtlar ve yalnızca uç noktalar önemlidir.
+$\varphi$ gerçek olsun ve büyük bir $x > 0$ için $\int_a^b g \, e^{ix\varphi} \, dt$'yi ele alalım. $\varphi(t) = t$ için Riemann-Lebesgue lemması (@thm:ftr-riemann-lebesgue) integralin 0'a yakınsadığını söyler. Ne kadar hızlı? $\varphi'$'nün sıfırı yoksa bunu kısmi integrasyon cevaplar ve yalnızca uç noktalar önemlidir.
 
 ::: proposition prop:sdpt-endpoints (Durağan nokta yok) {lean="none: Mathlib has integration by parts, not this expansion"}
 1. $a < b$ gerçek olsun, $[a, b]$ üzerinde $\varphi$ gerçek ve pürüzsüz, $g$ karmaşık ve pürüzsüz olsun ve $[a, b]$ üzerinde $\varphi' \ne 0$ olsun. $g_0 = g$ ve $g_{k+1} = - \big( \frac{g_k}{\varphi'} \big)'$ koyun. O zaman her $N \ge 1$ ve her $x > 0$ için

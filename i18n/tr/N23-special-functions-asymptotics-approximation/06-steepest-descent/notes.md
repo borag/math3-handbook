@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-1774'te Pierre-Simon Laplace, gözlenen bir olayın bilinmeyen nedeni hakkında ne söylediğini sordu [@laplace1774]. Birçok gözlemden sonra yanıt, sivri bir tepesi olan bir integraldir ve Laplace onun yerine Gauss fonksiyonunun integralini koydu. Yöntem onun adını taşır.
+1774'te Pierre-Simon Laplace, gözlenen bir olayın bilinmeyen nedeni hakkında ne söylediğini sordu [@laplace1774]. Birçok gözlemden sonra cevap, sivri bir tepesi olan bir integraldir ve Laplace onun yerine Gauss fonksiyonunun integralini koydu. Yöntem onun adını taşır.
 
 Durağan faz yöntemi, George Gabriel Stokes'a ve sonradan Lord Kelvin olan William Thomson'a aittir. Stokes onu, Airy integrali üzerine 1850 tarihli bir makalede kullandı [@stokes1883]. Bir dipnotta integrali, fazın durağan olduğu noktanın çevresinde üç parçaya ayırır ve baş terimi orta parçadan alır. Thomson'ın dört sayfalık makalesi Şubat 1887'de okundu [@thomson1887]. Tek bir itmenin suda hangi dalgaları oluşturduğunu sordu. Stokes'un ve Lord Rayleigh'nin dalga grupları için kullandığı girişim ilkesinden yola çıkar. İntegralin, küçük bir aralığın iki yanındaki parçalarının “birbirini yok eden girişimle sıfırlandığını” yazar. Bu aralıkta Taylor formülünün ikinci mertebeye kadar olan terimlerini tutar ve sınırları $-\infty$'dan $\infty$'a alır. Bu, bir derste görülen ilk ispat olmayı sürdürüyor. Fazın durağan olduğu yer, dalgaların grup hızıyla hareket eder.
 
@@ -26,6 +26,6 @@ Karmaşık bir parametrenin argümanı değişirse, bir eyer noktasından çıka
 
 ## Başka kitaplar
 
-[@olver1974], Laplace yöntemini ve Watson lemmasını 3. bölümde, eyer noktalarını ve en dik iniş yollarını 4. bölümde, hatalar için sınırlarla ele alır. Airy fonksiyonlarıyla düzgün açılımlar oradaki 9. bölümdedir. [@debruijn1958] kitabı, Laplace yöntemini ve eyer noktası yöntemini 4. bölümden 6. bölüme kadar, önce yanlış giden, sonra onarılan örneklerle içerir. [@wong2001] yalnızca integraller üzerinedir: 2. bölüm klasik yöntemleri, 7. bölüm düzgün olanları içerir. Airy fonksiyonları ve büyük mertebeli Bessel fonksiyonları için formüller [@olver2026] içindedir. [@watson1922] kitabının 8. bölümü büyük mertebeli Bessel fonksiyonları üzerinedir.
+[@olver1974], Laplace yöntemini ve Watson lemmasını Bölüm 3'te, eyer noktalarını ve en dik iniş yollarını Bölüm 4'te, hatalar için sınırlarla ele alır. Airy fonksiyonlarıyla düzgün açılımlar aynı kitapta Bölüm 9'dadır. [@debruijn1958] kitabı, Laplace yöntemini ve eyer noktası yöntemini Bölüm 4'ten Bölüm 6'ya kadar, önce yanlış giden, sonra onarılan örneklerle içerir. [@wong2001] yalnızca integraller üzerinedir: Bölüm 2 klasik yöntemleri, Bölüm 7 düzgün olanları içerir. Airy fonksiyonları ve büyük mertebeli Bessel fonksiyonları için formüller [@olver2026] içindedir. [@watson1922, Bölüm 8] büyük mertebeli Bessel fonksiyonları üzerinedir.
 
 Mathlib'de [@mathlib2026] `integral_gaussian` Gauss integralidir ve `Stirling.tendsto_stirlingSeq_sqrt_pi` Stirling formülüdür. Riemann-Lebesgue lemması `Real.zero_at_infty_fourier`'dir. Mathlib'de Laplace, durağan faz ya da en dik iniş yöntemleri için genel bir teorem ve Airy fonksiyonları yoktur. @exr:sdpt-lean alıştırmasının çözümü, @eq:sdpt-peak integrallerinin indirgeme bağıntısını ispatlar.

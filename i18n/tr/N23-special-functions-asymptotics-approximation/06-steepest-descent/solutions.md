@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:sdpt-paths
-1. $z^2 - 2z$ için eyer noktası, $f'' = 2$ ile 1'dir, dolayısıyla yönler $\pm i$'dir. $\cos z$ için eyer noktaları, $f'' = -\cos k\pi$ ile $k\pi$'dir. Çift $k$ için yönler $\pm 1$, tek $k$ için $\pm i$'dir.
+1. $z^2 - 2z$ için eyer noktası, $f'' = 2$ ile 1'dir, dolayısıyla yönler $\pm i$'dir. $\cos z$ için eyer noktaları, $f'' = -\cos k\pi$ ile $k\pi$'dir. $k$ çift sayı ise yönler $\pm 1$, $k$ tek sayı ise $\pm i$'dir.
 2. Orada $\operatorname{Re} f$ fonksiyonu $\cos s < 1$'dir. Demek ki bu noktalar $2\pi i$'nin üstündeki vadidedir.
 3. Bir en dik iniş yolunda $f''(z_0) \, \omega^2 < 0$'dır. Burada yalnızca gerçek kısım negatif olmalıdır, dolayısıyla $\omega$ bu yönden, $\frac\pi4$'ün altında herhangi bir açıyla ayrılabilir. Yolun geri kalanının yalnızca daha alçakta kalması gerekir.
 :::
@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:sdpt-uniform
-1. $h' = 0$ ise, yani $g(t) = g(0) + g'(0) \, t$ için $E$, 0'dır. Tersine, bütün $a$'lar için $E = 0$ ise bütün $a$'lar için $\int_a^\infty h'(t) \, e^{-xt^2} \, dt = 0$'dır ve böylece $h' = 0$'dır. Demek ki yanıt, tam olarak derecesi en çok 1 olan $g$ fonksiyonlarıdır.
+1. $h' = 0$ ise, yani $g(t) = g(0) + g'(0) \, t$ için $E$, 0'dır. Tersine, bütün $a$'lar için $E = 0$ ise bütün $a$'lar için $\int_a^\infty h'(t) \, e^{-xt^2} \, dt = 0$'dır ve böylece $h' = 0$'dır. Demek ki cevap, tam olarak derecesi en çok 1 olan $g$ fonksiyonlarıdır.
 2. Oran $\frac{x}{a + x}$'tir. $a = x$ için $\frac12$'dir, dolayısıyla ifade $a \ge 0$ için düzgün değildir. $0 \le a \le 1$ için oranın 1'den farkı $\frac{a}{a + x} \le \frac1x$'tir, dolayısıyla orada düzgündür.
 3. $\alpha - \tanh\alpha = \frac{\alpha^3}3 + O(\alpha^5)$'tir, dolayısıyla $\zeta^{3/2} \sim \frac{\alpha^3}2$ ve $\zeta \sim 2^{-2/3} \alpha^2$'dir. O zaman $\frac{4\zeta}{\tanh^2 \alpha} \to 2^{4/3}$'tür ve dördüncü kök $2^{1/3}$'tür.
 :::
@@ -177,7 +177,7 @@ $$ \mathrm{Ai}(-x) = \mathrm{Ai}(0) \Big( 1 - \frac{x^3}{2 \cdot 3} + \cdots \Bi
 3. Denklem, @exr:asxp-liouville alıştırmasının 3. maddesidir. $\zeta > \zeta_0$ için $q(\zeta) = 1 + \frac{5}{36\zeta^2}$ çarpanı, $m = 1.107$ ile $m^2$'den küçüktür. $p < p'$, aralarında sıfır olmayan iki sıfır olsun ve orada $W > 0$ olsun (değilse $-W$'yi alın). $p' - p < \frac\pi m$ olduğunu varsayalım. O zaman $s(\zeta) = \sin(m(\zeta - p))$, $(p, p']$ üzerinde pozitiftir ve
 $$ (W's - Ws')' = W''s - Ws'' = (m^2 - q) \, W s \ge 0 \qquad \text{şu küme üzerinde: } [p, p'] . $$
 Demek ki $W's - Ws'$ azalmaz. $p$'de 0'dır, $p'$'de ise $W'(p') \, s(p')$'dür. Sıfırdan farklı bir çözüm için hiçbir noktada $W = W' = 0$ olamaz, dolayısıyla $W'(p') < 0$'dır ve değer negatiftir. Bu bir çelişkidir. Demek ki $p' - p \ge \frac\pi m > \frac{9\pi}{10}$'dur.
-4. 1. madde gereğince $\mathrm{Ai}$'nin bir $-x$ gerçek sıfırı için $\zeta > \zeta_0$'dır ve 2. madde gereğince bu değer hiçbir $\zeta_j$ değildir. 2. madde gereğince $(\zeta_{k-1}, \zeta_k)$ aralığı her $k \ge 1$ için bir sıfır içerir. Bütün sıfırlar basittir, dolayısıyla $W$ her birinde işaret değiştirir ve aralıktaki sayıları tektir. Üç sıfır en az $\frac{18\pi}{10} > \pi$ uzunluğunu gerektirir. Demek ki tam olarak bir sıfır vardır. $\zeta = \big( k - \frac14 \big) \pi + v$ bu sıfır olsun. Aralığın ortası $\big( k - \frac14 \big) \pi$'dir, dolayısıyla $|v| < \frac\pi2$ ve
+4. Madde 1 gereğince $\mathrm{Ai}$'nin bir $-x$ gerçek sıfırı için $\zeta > \zeta_0$'dır ve 2. madde gereğince bu değer hiçbir $\zeta_j$ değildir. 2. madde gereğince $(\zeta_{k-1}, \zeta_k)$ aralığı her $k \ge 1$ için bir sıfır içerir. Bütün sıfırlar basittir, dolayısıyla $W$ her birinde işaret değiştirir ve aralıktaki sıfırların sayısı tek sayıdır. Üç sıfır en az $\frac{18\pi}{10} > \pi$ uzunluğunu gerektirir. Demek ki tam olarak bir sıfır vardır. $\zeta = \big( k - \frac14 \big) \pi + v$ bu sıfır olsun. Aralığın ortası $\big( k - \frac14 \big) \pi$'dir, dolayısıyla $|v| < \frac\pi2$ ve
 $$ \frac{2|v|}\pi \le |\sin v| = \big| \cos \big( \zeta - \tfrac\pi4 \big) \big| \le \frac{0.115}\zeta . $$
 Demek ki $v = O(\frac1k)$ ve $\zeta = \big( k - \frac14 \big) \pi \, \big( 1 + O(k^{-2}) \big)$'dir. $a_k = - \big( \frac{3\zeta}2 \big)^{2/3}$ ve $\frac32 \big( k - \frac14 \big) \pi = \frac{3\pi(4k-1)}8$ ile bu, istenen formüldür.
 

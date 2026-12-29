@@ -35,7 +35,7 @@ $w$ düzleminde $\operatorname{Re} f - \operatorname{Re} f(z_0) = -\operatorname
 Birinci maddenin eğrileri $V$'yi dört sektöre böler. Bunların ikisinde, vadilerde, $\operatorname{Re} f < \operatorname{Re} f(z_0)$'dır. Öteki ikisinde, tepelerde, $\operatorname{Re} f$ daha büyüktür. @fig:sdpt-landscape bir örnek gösteriyor. $z_0$'dan bir **en dik iniş yolu** (path of steepest descent), $z_0$'da başlayan ve üzerinde $\operatorname{Im} f$ sabit kalan, $\operatorname{Re} f$ ise kesin azalan bir eğridir. Adın bir nedeni vardır. $f' \ne 0$ olan yerde $\operatorname{Im} f = \text{sabit}$ eğrisi $\operatorname{Re} f$'nin düzey eğrisine diktir (@cor:hol-orthogonal-levels), dolayısıyla yönü $\operatorname{Re} f$'nin gradyanının yönüdür. Böyle bir yol üzerinde $e^{xf} = e^{x f(z_0)} e^{-xu^2}$'nin argümanı sabittir. Demek ki hiçbir şey birbirini götürmez ve integral Laplace türündendir. @exr:sdpt-constant-phase konuya öteki yönden bakar.
 
 ::: figure fig:sdpt-landscape {fig=n23-sdpt-landscape width=0.72}
-$\operatorname{Re}(e^z - z)$'nin 0 eyer noktası yakınındaki düzey eğrileri. 0'dan geçen iki kalın eğrinin düzeyi 1'dir. Vadiler renklidir; eyer noktasının üstünde ve altında yer alırlar. En dik iniş yolu (oklarla) 0'dan $i$ ve $-i$ yönlerinde ayrılır.
+$\operatorname{Re}(e^z - z)$'nin 0 eyer noktası yakınındaki düzey eğrileri. 0'dan geçen iki kalın eğrinin düzeyi 1'dir. Vadiler boyalıdır; eyer noktasının üstünde ve altında yer alırlar. En dik iniş yolu (oklarla) 0'dan $i$ ve $-i$ yönlerinde ayrılır.
 :::
 
 ::: example ex:sdpt-exp-paths ($e^z - z$ için yollar)

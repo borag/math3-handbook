@@ -93,7 +93,7 @@ $R \ge 0$ olmak üzere $f$, $|z| > R$ için holomorf olsun ve $z \to \infty$ ike
 :::
 
 ::: proof
-$h(w) = f(1/w)$ fonksiyonu $0 < |w| < \frac1R$ için, $R = 0$ ise bütün $w \ne 0$ için holomorftur. $N = 0$ koşulu $h$'nin 0 yakınında sınırlı olduğunu söyler. Demek ki 0 kaldırılabilir bir tekil noktadır (@thm:laur-riemann-removable). $h(0)$'ı doğru tanımladıktan sonra $h$, $|w| < \frac1R$ için $\sum c_n w^n$ Taylor serisinin toplamıdır. Yakınsak bir kuvvet serisi $w \to 0$ iken bir açılımdır, dolayısıyla $f(z) \sim \sum c_n z^{-n}$'dir. @prop:asxp-unique gereğince bütün $n$'ler için $a_n = c_n$'dir.
+$h(w) = f(1/w)$ fonksiyonu $0 < |w| < \frac1R$ için, $R = 0$ ise bütün $w \ne 0$ için holomorftur. $N = 0$ için koşul $h$'nin 0 yakınında sınırlı olduğunu söyler. Demek ki 0 kaldırılabilir bir tekil noktadır (@thm:laur-riemann-removable). $h(0)$'ı doğru tanımladıktan sonra $h$, $|w| < \frac1R$ için $\sum c_n w^n$ Taylor serisinin toplamıdır. Yakınsak bir kuvvet serisi $w \to 0$ iken bir açılımdır, dolayısıyla $f(z) \sim \sum c_n z^{-n}$'dir. @prop:asxp-unique gereğince bütün $n$'ler için $a_n = c_n$'dir.
 :::
 
 Yararlı olan, karşıt ters biçimdir. Seri bütün $z$'ler için ıraksarsa, bütün büyük $|z|$ için holomorf olan hiçbir fonksiyonun bütün yönlerdeki açılımı bu seri olamaz. Demek ki ıraksak bir açılımı olan bir fonksiyonun ya bir kesimi vardır ya da açılım bir yönde geçerliliğini yitirir. @sec:asxp-stokes bunu $S$ fonksiyonu için gösterir.

@@ -64,7 +64,7 @@ Demek ki $J_n(n) = (2/n)^{1/3} \, \mathrm{Ai}(0) + O(\frac1n)$'dir ve bu, @eq:sd
 | --- | --- | --- | --- | --- |
 | $n^{1/3} J_n(n)$ | $0.4400506$ | $0.4470153$ | $0.4472945$ | $0.4473073$ |
 
-$O(n^{-2/3})$ hatası doğrudur, ama en iyisi değildir. Sonraki terim $\frac{nw^5}{120}$'den gelir. $\int_C t^5 e^{t^3/3} \, dt$'yi içerir ve bu 0'dır, çünkü $t^5 \, dt$'nin değerleri iki ışın üzerinde aynıdır. Demek ki bağıl hata $O(n^{-4/3})$'tür. Tablo bununla uyuşur: $n = 10$'dan $n = 100$'e hata $23 \approx 10^{4/3}$ kat küçülür.
+$O(n^{-2/3})$ hatası doğrudur, ama en iyisi değildir. Sonraki terim $\frac{nw^5}{120}$'den gelir. $\int_C t^5 e^{t^3/3} \, dt$'yi içerir ve bu 0'dır, çünkü $t^5 \, dt$'nin değerleri iki ışın üzerinde aynıdır. Demek ki bağıl hata $O(n^{-4/3})$'tür. Tablo bununla uyuşur: $n = 10$'dan $n = 100$'e hata yaklaşık $\frac1{23}$'üne iner; burada $23 \approx 10^{4/3}$'tür.
 
 ## Bir kontur integralinden Stirling formülü
 

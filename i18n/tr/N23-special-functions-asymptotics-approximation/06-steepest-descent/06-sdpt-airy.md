@@ -38,7 +38,7 @@ $C$ yolunu kaydırabiliriz. $\delta > 0$ ve $|\arg t \mp \frac\pi3| \le \frac\pi
 $x > 0$ için $\frac{t^3}3 - xt$ üssünün eyer noktaları $\pm\sqrt x$'tir. $C$ yolu $\sqrt x$'ten geçebilir ve orada en iyi basit yol düşey doğrudur. $\mathrm{Ai}(-x)$ için üs $\frac{t^3}3 + xt$'dir, eyer noktaları $\pm i\sqrt x$'tir ve yola ikisi de gerekir. @fig:sdpt-airy-paths iki durumu gösteriyor.
 
 ::: figure fig:sdpt-airy-paths {fig=n23-sdpt-airy-paths width=1}
-$\frac{t}{\sqrt x}$ düzleminde en dik iniş yolları. Renkli: $\operatorname{Re} t^3 < 0$ olan sektörler. Solda, $\mathrm{Ai}(x)$ için: yol, 1 eyer noktasından geçen bir hiperbol koludur. Öteki eyer noktası $-1$ onun üzerinde değildir. Sağda, $\mathrm{Ai}(-x)$ için: yol aşağıdan $-i$'den geçerek gelir, sola $-\infty$'a gider, geri döner ve $i$'den geçer.
+$\frac{t}{\sqrt x}$ düzleminde en dik iniş yolları. Boyalı: $\operatorname{Re} t^3 < 0$ olan sektörler. Solda, $\mathrm{Ai}(x)$ için: yol, 1 eyer noktasından geçen bir hiperbol koludur. Öteki eyer noktası $-1$ onun üzerinde değildir. Sağda, $\mathrm{Ai}(-x)$ için: yol aşağıdan $-i$'den geçerek gelir, sola $-\infty$'a gider, geri döner ve $i$'den geçer.
 :::
 
 ::: theorem thm:sdpt-airy (Büyük argümanlar için Airy fonksiyonları) {lean="none: the Airy functions are not in Mathlib"}
@@ -80,7 +80,7 @@ $$ 2 e^{i\pi/3} \, \mathrm{Ai}(xe^{i\pi/3}) \sim \frac{e^{-i(\zeta - \pi/4)}}{\s
 Birinci terimin gerçek kısmı @eq:sdpt-airy-minus içindeki $\mathrm{Ai}(-x)$'i verir. $\mathrm{Bi}(-x)$ için ek olarak $e^{-i\pi/2} = -i$ çarpanı vardır ve $\operatorname{Re} (-i e^{-i\eta}) = -\sin\eta$'dır.
 :::
 
-Kosinüsün bir sıfırının yakınında $\mathrm{Ai}(-x)$'in biçimine oranı 1'e yakınsamaz. Bu nedenle N4, @eq:sdpt-airy-minus eşitliklerini daha geniş bir anlamda $\sim$ ile yazar: fark, $x^{-1/4}$'e göre küçüktür. İki cilt de aynı şeyi söyler. @eq:sdpt-airy-phase sonraki terimleri de içerir. Örneğin
+Kosinüsün bir sıfırının yakınında $\mathrm{Ai}(-x)$'in asimptotik biçimine oranı 1'e yakınsamaz. Bu nedenle N4, @eq:sdpt-airy-minus eşitliklerini daha geniş bir anlamda $\sim$ ile yazar: fark, $x^{-1/4}$'e göre küçüktür. İki cilt de aynı şeyi söyler. @eq:sdpt-airy-phase sonraki terimleri de içerir. Örneğin
 $$ \mathrm{Ai}(-x) = \frac{1}{\sqrt\pi \, x^{1/4}} \Big( \cos\eta + \frac{5}{72\zeta} \sin\eta + O \Big( \frac{1}{\zeta^2} \Big) \Big) , \qquad \eta = \zeta - \frac\pi4 . $$ {#eq:sdpt-airy-next}
 
 @eq:sdpt-airy-minus içindeki hatanın açık bir sınırı vardır. Gerçek $v$ için $|\cos v - 1| \le \frac{v^2}2$'dir. Bunu @eq:sdpt-airy-watson içinde, $\operatorname{Re} \sqrt{x e^{i\pi/3}} = \frac{\sqrt3}{2} \sqrt x$ olan $x e^{i\pi/3}$ noktasında kullanırız. @eq:sdpt-airy-negative ile bütün $x > 0$ için şunu elde ederiz:
@@ -107,7 +107,7 @@ $x = 5$ için $\zeta = 7.453560$'tır.
 $\mathrm{Ai}$'nin sıfırları $\cos\eta$'nın sıfırlarının yakınındadır. İlk sıfır $-2.338107$'dir. Biçimin ilk sıfırı $\zeta = \frac{3\pi}4$ olan yerde, yani $- \big( \frac{9\pi}8 \big)^{2/3} = -2.320251$'dedir. @exr:sdpt-airy-zeros, bütün sıfırların bu yolla bulunduğunu ispatlar.
 
 ::: check chk:sdpt-airy
-1. $\mathrm{Ai} \, \mathrm{Bi}' - \mathrm{Ai}' \, \mathrm{Bi} = \frac1\pi$ Wronskiyenini $x \to +\infty$ için baş terimlerle sınayın. (Burada açılımların türevi alınabilir.)
+1. $\mathrm{Ai} \, \mathrm{Bi}' - \mathrm{Ai}' \, \mathrm{Bi} = \frac1\pi$ Wronskiyenini $x \to +\infty$ için baş terimlerle kontrol edin. (Burada açılımların türevi alınabilir.)
 2. $u_2$'yi @eq:sdpt-uk ve @eq:sdpt-uk-gamma ile hesaplayın.
 3. $\mathrm{Ai}(x)$'in açılımı negatif eksene yakın yönlerde geçerlidir. Negatif eksen üzerinde neden geçerli değildir?
 :::

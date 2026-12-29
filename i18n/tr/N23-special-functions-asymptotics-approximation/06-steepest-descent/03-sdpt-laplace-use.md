@@ -87,6 +87,6 @@ $n = 10$ için sol taraf $5\,550\,996\,791\,340$'tır ve sağ taraf $\%2.2$ daha
 
 ::: check chk:sdpt-laplace-use
 1. @eq:sdpt-binomial-form açılımını ilk düzeltmesiyle elde etmek için @eq:sdpt-stirling formülünü üç kez kullanın.
-2. @eq:sdpt-legendre-integral eşitliğini $n = 2$ için sınayın.
+2. @eq:sdpt-legendre-integral eşitliğini $n = 2$ için kontrol edin.
 3. @thm:sdpt-laplace-many, $\mathbb{R}^2$ üzerindeki $\iint e^{-x(u^2 + uv + v^2)} \, du \, dv$ için ne verir? Sonuç kesin midir?
 :::

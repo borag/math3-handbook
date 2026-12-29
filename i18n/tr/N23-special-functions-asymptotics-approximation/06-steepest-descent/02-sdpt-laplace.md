@@ -11,7 +11,7 @@ reviewed_by: ""
 $\varphi$ gerçek olsun. $\int_a^b g \, e^{-x\varphi} \, dt$ integrali, $\varphi$'nin en küçük olduğu noktanın yakınında yaşar. Bu nokta $a$ ise $u = \varphi(t) - \varphi(a)$'yı yeni değişken alırız. O zaman integral $e^{-x\varphi(a)} \int e^{-xu} f(u) \, du$ olur ve gerisini Watson lemması yapar. @fig:sdpt-laplace olanı gösteriyor. Bu, **Laplace yöntemi**dir (Laplace's method).
 
 ::: figure fig:sdpt-laplace {fig=n23-sdpt-laplace width=1}
-Solda: minimumu $\varphi(1) = 1$ olan $\varphi(t) = t - \ln t$ fonksiyonu. Sağda: en genişten en dar eğriye doğru $x = 5$, $20$ ve $100$ için $e^{-x(\varphi(t) - 1)}$. Renkli şerit $|t - 1| \le \frac{2}{\sqrt{20}}$'dir; bu, $x = 20$ için $\frac{1}{\sqrt x}$ ölçeğinin iki birimidir.
+Solda: minimumu $\varphi(1) = 1$ olan $\varphi(t) = t - \ln t$ fonksiyonu. Sağda: en genişten en dar eğriye doğru $x = 5$, $20$ ve $100$ için $e^{-x(\varphi(t) - 1)}$. Boyalı şerit $|t - 1| \le \frac{2}{\sqrt{20}}$'dir; bu, $x = 20$ için $\frac{1}{\sqrt x}$ ölçeğinin iki birimidir.
 :::
 
 ::: theorem thm:sdpt-laplace (Laplace yöntemi) {lean="none: Mathlib has no expansion of an integral with a large parameter"}
@@ -84,14 +84,14 @@ Parantezin $\frac1x$'in kuvvetlerine göre tam bir açılımı vardır.
 :::
 
 ::: proof
-$\varphi$, $c$'de en küçük olduğundan $\varphi'(c) = 0$'dır. @thm:sdpt-laplace teoremini $c$'nin iki yanında kullanırız. $(c, b)$ üzerinde $\varphi$, $\varphi'$ ve $g$ için Taylor formülü gereğince $\mu = 2$, $\alpha = 1$, $p_n = \frac{\varphi_{n+2}}{(n+2)!}$ ve $q_n = \frac{g^{(n)}(c)}{n!}$'dir. $c_n$ bunların katsayıları olsun. Öteki yanda $t = c - \tau$ koyarız ve $p_n$ ile $q_n$, $(-1)^n p_n$ ile $(-1)^n q_n$'ye dönüşür. @eq:sdpt-cn gereğince bu, $\tau$'nun bir kuvvet serisinin yerine onun $-\tau$'daki değerini koyar, dolayısıyla $c_n$, $(-1)^n c_n$'ye dönüşür. Toplamda tek $n$'li terimler birbirini götürür ve integral şuna asimptotiktir:
+$\varphi$, $c$'de en küçük olduğundan $\varphi'(c) = 0$'dır. @thm:sdpt-laplace teoremini $c$'nin iki yanında kullanırız. $(c, b)$ üzerinde $\varphi$, $\varphi'$ ve $g$ için Taylor formülü gereğince $\mu = 2$, $\alpha = 1$, $p_n = \frac{\varphi_{n+2}}{(n+2)!}$ ve $q_n = \frac{g^{(n)}(c)}{n!}$'dir. $c_n$ bunların katsayıları olsun. Öteki yanda $t = c - \tau$ koyarız ve $p_n$ ile $q_n$, $(-1)^n p_n$ ile $(-1)^n q_n$'ye dönüşür. @eq:sdpt-cn gereğince bu, $\tau$'nun bir kuvvet serisinin yerine onun $-\tau$'daki değerini koyar, dolayısıyla $c_n$, $(-1)^n c_n$'ye dönüşür. Toplamda $n$'si tek sayı olan terimler birbirini götürür ve integral şuna asimptotiktir:
 $$ 2 \, e^{-x\varphi(c)} \sum_{k=0}^\infty \Gamma \big( k + \tfrac12 \big) \, c_{2k} \, x^{-k - 1/2} . $$ {#eq:sdpt-even}
 Burada $p_0 = \frac{\varphi_2}2$ ile $c_0 = \frac{g(c)}{2\sqrt{p_0}}$ ve $2 \, \Gamma(\frac12) \, c_0 = \sqrt{2\pi/\varphi_2} \; g(c)$'dir. İkinci terim $2 \, \Gamma(\frac32) \, c_2 = \sqrt\pi \, c_2$'dir ve onu $\sqrt{2\pi/\varphi_2} = \sqrt{\pi/p_0}$'a böleriz. @eq:sdpt-c2 gereğince
 $$ A = \sqrt{p_0} \, c_2 = \frac{1}{2p_0} \Big( q_2 - \frac32 \cdot \frac{p_1 q_1 + p_2 q_0}{p_0} + \frac{15}{8} \cdot \frac{p_1^2 q_0}{p_0^2} \Big) . $$
 $q_2 = \frac{g''(c)}2$, $q_1 = g'(c)$, $p_1 = \frac{\varphi_3}{6}$ ve $p_2 = \frac{\varphi_4}{24}$ ile bu, @eq:sdpt-correction eşitliğidir.
 :::
 
-$A$ sayısı için basit bir sınama vardır. $\varphi$'yi bir $\lambda > 0$ sabitiyle çarparsak $A$, $\lambda$'ya bölünmelidir, çünkü integrale yalnızca $x\varphi$ girer. Dört terimin her birinin bu özelliği vardır. Daha genel olarak @eq:sdpt-correction, $A(-\varphi) = -A(\varphi)$'yi sağlar ve @sec:sdpt-stationary bunu kullanır.
+$A$ sayısı için basit bir kontrol vardır. $\varphi$'yi bir $\lambda > 0$ sabitiyle çarparsak $A$, $\lambda$'ya bölünmelidir, çünkü integrale yalnızca $x\varphi$ girer. Dört terimin her birinin bu özelliği vardır. Daha genel olarak @eq:sdpt-correction, $A(-\varphi) = -A(\varphi)$'yi sağlar ve @sec:sdpt-stationary bunu kullanır.
 
 Baş terim için daha azı yeter. $\varphi$, $c$ yakınında iki kez sürekli türevlenebilirse ve $g$, $c$'de sürekliyse, integralin baş terime oranı $g(c) \ne 0$ için yine 1'e yakınsar. Bu, @thm:sdpt-laplace-many teoreminin $d = 1$ durumudur.
 

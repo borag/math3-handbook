@@ -12,7 +12,7 @@ $\int_0^\infty \cos \big( \frac{t^3}3 + xt \big) \, dt$ gibi bir integral sayıs
 
 $x > 0$ ile $\mathrm{Ai}(x)$ için yol tek formülle yazılabilir. $t = a + ib$ için $\operatorname{Im} (\frac{t^3}3 - xt) = 0$ koşulu, $b = 0$ ya da bir hiperbol olan $a^2 - \frac{b^2}3 = x$'tir. Onun sağ kolunu şu biçimde alırız:
 $$ t = \sqrt x \, \big( \cosh\theta + i \sqrt3 \sinh\theta \big) = 2 \sqrt x \cosh \Big( \theta + \frac{i\pi}3 \Big) , \qquad \theta \in \mathbb{R} . $$ {#eq:sdpt-airy-path}
-Uçlarının yönleri $e^{\pm i\pi/3}$'tür. $4\cosh^3 y - 3\cosh y = \cosh 3y$ ile üs $\frac{t^3}3 - xt = \zeta \cosh(3\theta + i\pi) = -\zeta \cosh 3\theta$ olur. $\frac{dt}{d\theta} = \sqrt x \, (\sinh\theta + i\sqrt3 \cosh\theta)$ çarpanının, katkısı olmayan bir tek kısmı vardır. Demek ki
+Uçlarının yönleri $e^{\pm i\pi/3}$'tür. $4\cosh^3 y - 3\cosh y = \cosh 3y$ ile üs $\frac{t^3}3 - xt = \zeta \cosh(3\theta + i\pi) = -\zeta \cosh 3\theta$ olur. $\frac{dt}{d\theta} = \sqrt x \, (\sinh\theta + i\sqrt3 \cosh\theta)$ çarpanının tek fonksiyon olan parçasının integrale katkısı yoktur. Demek ki
 $$ \mathrm{Ai}(x) = \frac{\sqrt{3x}}{2\pi} \int_{-\infty}^\infty e^{-\zeta \cosh 3\theta} \cosh\theta \, d\theta , \qquad \zeta = \tfrac23 x^{3/2} . $$ {#eq:sdpt-airy-cosh}
 İki taraf da $\operatorname{Re} \zeta > 0$ olan $|\operatorname{Arg} x| < \frac\pi3$ için holomorftur (@lem:gmfn-parameter). Demek ki @eq:sdpt-airy-cosh orada da geçerlidir.
 
@@ -73,13 +73,13 @@ func Trace(f func(complex128) (w, d1, d2 complex128),
 }
 ```
 
-*Sınama.* Bir yolu kullanmadan önce, onun aynı integrali verdiğini bilmeliyiz. Denetlenecek üç nokta vardır.
+*Test.* Bir yolu kullanmadan önce, onun aynı integrali verdiğini bilmeliyiz. Kontrol edilecek üç nokta vardır.
 
 1. Eski ve yeni yol arasında $f$'nin ya da $g$'nin bir tekilliği yoktur ve hiçbir dal kesimi geçilmez.
 2. Yeni yol eskisiyle aynı vadilerde biter. Bir uç sonsuzdaysa, @thm:sdpt-airy teoreminin ispatındaki gibi, iki yol arasındaki yayların limitte katkısının olmadığını gösterin.
 3. Yeni yolun en yüksek eyer noktası zorunludur. Yol onun altından geçebiliyorsa, bu noktanın terimi integrale ait değildir.
 
-Sayısal bir sınama olarak integrali, orta büyüklükte bir $x$ ile iki farklı yol üzerinde, örneğin bir çokgen ve programın yolu üzerinde hesaplayın.
+Sayısal bir kontrol olarak integrali, orta büyüklükte bir $x$ ile iki farklı yol üzerinde, örneğin bir çokgen ve programın yolu üzerinde hesaplayın.
 
 ::: pitfall pit:sdpt-not-crossed (Terim vermeyen bir eyer noktası)
 $x > 0$ ile $\mathrm{Ai}(x)$ için üssün eyer noktaları $\sqrt x$ ve $-\sqrt x$'tir, değerleri $-\zeta$ ve $+\zeta$'dır. İkincisi daha yüksektir. $f'(z) = 0$'ın her çözümü için bir terim ekleseydik $e^\zeta$ büyüklüğünde bir fonksiyon elde ederdik, oysa $\mathrm{Ai}(x)$, $e^{-\zeta}$ büyüklüğündedir. $\infty e^{-i\pi/3}$'ten $\infty e^{i\pi/3}$'e giden yol $-\sqrt x$'ten geçmez, dolayısıyla bu nokta terim vermez. Bir eyer noktası yalnızca kaydırılan yol ondan geçerse sayılır. $\mathrm{Bi}(x)$'in iki yolu $-\sqrt x$'ten geçer ve orada onun terimi baş terimdir.

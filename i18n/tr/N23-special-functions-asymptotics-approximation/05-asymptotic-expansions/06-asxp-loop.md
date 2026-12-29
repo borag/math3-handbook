@@ -29,7 +29,7 @@ $$ F(z) \sim \sum_{n=0}^{\infty} a_n \Gamma(\lambda_n) \, z^{-\lambda_n} \qquad 
 ::: proof
 $\beta' = \beta - \frac\delta2$ olsun ve $C$ ile $c$'yi bu $\beta'$ için alalım. $N = 0$ ile birinci koşul gereğince ve $f$ sürekli olduğundan, öyle bir $K$ vardır ki $|\operatorname{Arg} t| \le \beta'$ ve $|t| \le 1$ için $|f(t)| \le K |t|^{\lambda_0 - 1}$'dir.
 
-*Tek bir ışın.* $|\varphi| \le \beta'$ için şöyle olsun:
+*Bir ışın.* $|\varphi| \le \beta'$ için şöyle olsun:
 $$ I_\varphi(z) = e^{i\varphi} \int_0^\infty e^{-z e^{i\varphi} s} f(e^{i\varphi} s) \, ds . $$ {#eq:asxp-ray}
 Bu, $e^{-zt} f(t)$'nin, açısı $\varphi$ olan ışın üzerindeki integralidir. $\operatorname{Re}(z e^{i\varphi}) > c$ için mutlak yakınsar ve @lem:gmfn-parameter gereğince orada holomorftur.
 

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:sdpt-sine {level=1}
-$x \to \infty$ iken $\int_0^{\pi/2} e^{-x \sin t} \, dt$'nin açılımının ilk üç terimini bulun. Onları, integralin $0.1011264$ olduğu $x = 10$'da sınayın.
+$x \to \infty$ iken $\int_0^{\pi/2} e^{-x \sin t} \, dt$'nin açılımının ilk üç terimini bulun. Onları, integralin $0.1011264$ olduğu $x = 10$'da test edin.
 :::
 
 ::: exercise exr:sdpt-beta {level=1}
@@ -57,7 +57,7 @@ $x \to +\infty$ iken $\int_0^1 e^{ixt^3} \, dt = \Gamma \big( \frac43 \big) \, e
 $T_n$, $(1 + z + z^2)^n$'de $z^n$'nin katsayısı olsun.
 
 1. $T_n = \frac{1}{2\pi} \int_{-\pi}^\pi (1 + 2 \cos\theta)^n \, d\theta$ olduğunu gösterin.
-2. $T_n = \frac{3^{n + 1/2}}{2\sqrt{\pi n}} \, \big( 1 - \frac{3}{16n} + O(n^{-2}) \big)$ olduğunu gösterin. Tek $n$ için integrand iki işareti de alır. Bu neden bir sorun değildir?
+2. $T_n = \frac{3^{n + 1/2}}{2\sqrt{\pi n}} \, \big( 1 - \frac{3}{16n} + O(n^{-2}) \big)$ olduğunu gösterin. $n$ tek sayı ise integrand iki işareti de alır. Bu neden bir sorun değildir?
 :::
 
 ::: exercise exr:sdpt-legendre-large {level=2}
@@ -76,7 +76,7 @@ $f$, bir $D$ bölgesinde $f' \ne 0$ ile holomorf olsun ve $\gamma$, $D$'de $|\ga
 ::: exercise exr:sdpt-square {level=2}
 $x > 0$ için $Q(x) = \int_0^1 \int_0^1 e^{-x(s + t + st)} \, ds \, dt$ olsun.
 
-1. @thm:sdpt-laplace-many neden uygulanmaz?
+1. @thm:sdpt-laplace-many neden uygulanamaz?
 2. @sec:asxp-opening kısmındaki $S(y) = \int_0^\infty \frac{e^{-u}}{1 + yu} \, du$ fonksiyonuyla $\big| Q(x) - \frac{1}{x^2} \, S \big( \frac1x \big) \big| \le \frac{e^{-x}}{x^2}$ olduğunu gösterin.
 3. $x \to \infty$ iken $Q(x)$'in açılımını bulun.
 :::
@@ -101,7 +101,7 @@ $x > 0$ için $\zeta = \frac23 x^{3/2}$ ve $W(\zeta) = \sqrt\pi \, x^{1/4} \, \m
 
 1. $\mathrm{Ai}$'nin $\ge -1$ olan gerçek sıfırının olmadığını ve $0 < \zeta \le \zeta_0$ için $W(\zeta) > 0$ olduğunu gösterin.
 2. $W$'nin $\zeta_j$'deki işaretinin $(-1)^j$ olduğunu gösterin.
-3. $W'' = -\big( 1 + \frac{5}{36 \zeta^2} \big) W$ olduğunu gösterin. $W$'yi bir sinüsle karşılaştırın ve $W$'nin $(\zeta_0, \infty)$ içindeki iki sıfırının uzaklığının en az $\frac{9\pi}{10}$ olduğunu gösterin.
+3. $W'' = -\big( 1 + \frac{5}{36 \zeta^2} \big) W$ olduğunu gösterin. $W$'yi bir sinüsle karşılaştırın ve $W$'nin $(\zeta_0, \infty)$ içindeki herhangi iki sıfırının uzaklığının en az $\frac{9\pi}{10}$ olduğunu gösterin.
 4. $\mathrm{Ai}$'nin sonsuz sayıda $0 > a_1 > a_2 > \cdots$ gerçek sıfırı olduğunu, her $(\zeta_{k-1}, \zeta_k)$ aralığına bunlardan tam olarak birinin ait olduğunu ve şunun geçerli olduğunu çıkarın:
 $$ a_k = - \Big( \frac{3\pi (4k - 1)}{8} \Big)^{2/3} \Big( 1 + O \Big( \frac{1}{k^2} \Big) \Big) \qquad (k \to \infty) . $$
 :::
@@ -124,7 +124,7 @@ $a$ gerçek olsun ve $n$ pozitif bir tam sayı olsun.
 
 1. Her sınırlı aralıktaki $a$'lar için düzgün olarak şunu gösterin:
 $$ \Big( \frac n2 \Big)^{1/3} J_n \big( n + a n^{1/3} \big) \to \mathrm{Ai} \big( {-2^{1/3}} a \big) \qquad (n \to \infty) . $$
-2. $j_n$, $J_n$'nin en küçük pozitif sıfırı ve $a_1 = -2.338107$, $\mathrm{Ai}$'nin en büyük sıfırı olsun. $(0, n]$ üzerinde $J_n > 0$ olduğunu ve $j_n = n + 2^{-1/3} |a_1| \, n^{1/3} + o(n^{1/3})$ olduğunu gösterin. Bunu $j_{100} = 108.8362$ ile sınayın.
+2. $j_n$, $J_n$'nin en küçük pozitif sıfırı ve $a_1 = -2.338107$, $\mathrm{Ai}$'nin en büyük sıfırı olsun. $(0, n]$ üzerinde $J_n > 0$ olduğunu ve $j_n = n + 2^{-1/3} |a_1| \, n^{1/3} + o(n^{1/3})$ olduğunu gösterin. Bunu $j_{100} = 108.8362$ ile test edin.
 :::
 
 ::: exercise exr:sdpt-airy-program {level=2 compute=true}

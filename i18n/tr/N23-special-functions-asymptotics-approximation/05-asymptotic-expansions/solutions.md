@@ -195,7 +195,7 @@ $$ K \int_0^\infty e^{-pt} t^{\lambda_N - 1} |\ln t| \, dt \le K p^{-\lambda_N} 
 | $25$ | $0.9543709303$ | $1.3551800935$ | $8.6 \cdot 10^6$ |
 
 2. @eq:asxp-integral içinde $t = \exp(u - e^{-u})$ koyun. Yeni integrand iki uçta da hızlı azalır ve adımı $\frac{1}{64}$ olan yamuk kuralı tam doğruluk verir. Değerler $S(0.05) = 0.954370909919$, $S(0.1) = 0.915633339398$ ve $S(0.2) = 0.852110881424$'tür.
-3. En iyi $N$ sırasıyla 20, 10 ve 5'tir. $s_N - S$ hataları $-1.15 \cdot 10^{-8}$, $-1.77 \cdot 10^{-4}$ ve $1.83 \cdot 10^{-2}$'dir. $x = 0.05$ için yalnızca $N = 1$, yüzde 1'in üstünde bir hata verir. $x = 0.1$ için bunlar $N = 1$, $N = 2$ ve 21'den 25'e kadar bütün $N$'lerdir. $x = 0.2$ için her $N$ böyledir.
+3. En iyi $N$ sırasıyla 20, 10 ve 5'tir. $s_N - S$ hataları $-1.15 \cdot 10^{-8}$, $-1.77 \cdot 10^{-4}$ ve $1.83 \cdot 10^{-2}$'dir. $x = 0.05$ için yalnızca $N = 1$, %1'in üstünde bir hata verir. $x = 0.1$ için bunlar $N = 1$, $N = 2$ ve 21'den 25'e kadar bütün $N$'lerdir. $x = 0.2$ için her $N$ böyledir.
 :::
 
 ::: solution exr:asxp-lean
