@@ -1,0 +1,10 @@
+# The labels of figs/F13/f13-focl-opening.py in Turkish.
+'$c = \sqrt 2^{\sqrt 2}$ is': '$c = \sqrt 2^{\sqrt 2}$'
+'first pair $(\sqrt 2, \sqrt 2)$': '1. ikili $(\sqrt 2, \sqrt 2)$'
+'second pair $(\sqrt 2^{\sqrt 2}, \sqrt 2)$': '2. ikili $(\sqrt 2^{\sqrt 2}, \sqrt 2)$'
+'rational': 'rasyonel'
+'irrational': 'irrasyonel'
+'power $\sqrt 2^{\sqrt 2}$ rational': '$\sqrt 2^{\sqrt 2}$ rasyonel'
+'first number rational': 'ilk sayı rasyonel'
+'power $\sqrt 2^{\sqrt 2}$ irrational': '$\sqrt 2^{\sqrt 2}$ irrasyonel'
+'power $\bigl(\sqrt 2^{\sqrt 2}\bigr)^{\sqrt 2} = 2$ rational': '$\bigl(\sqrt 2^{\sqrt 2}\bigr)^{\sqrt 2} = 2$ rasyonel'

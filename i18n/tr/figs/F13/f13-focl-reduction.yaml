@@ -1,0 +1,7 @@
+# The labels of figs/F13/f13-focl-reduction.py in Turkish.
+'before': 'önce'
+'after': 'sonra'
+'$\mathrm{ax}$': '$\mathrm{ax}$'
+'$\mathrm{cut}\ \forall x \, P(x)$': '$\mathrm{kes}\ \forall x \, P(x)$'
+'$\mathrm{cut}\ P(c)$': '$\mathrm{kes}\ P(c)$'
+'$\mathrm{cut}\ P(d)$': '$\mathrm{kes}\ P(d)$'
