@@ -42,7 +42,7 @@ $n$ üzerinde tümevarım kullanın. $n = 0$ için $x$ noktası $M^m$'nin tam ol
 Birinci eksen üzerinde bir sonlu kümeler ailesi olarak $x = y^3 - 3y$ eğrisi. $(-\infty, -2)$, $\{-2\}$, $(-2, 2)$, $\{2\}$, $(2, \infty)$ hücreleri üzerinde lifteki nokta sayısı sırasıyla $1$, $2$, $3$, $2$, $1$'dir. Resim, yine hücre olan, yaylar arasındaki bantları göstermez.
 :::
 
-@lem:omin-finiteness gereğince tanımlanabilir bir aile her büyüklükte sonlu küme içeremez. Yoğun olmayan $(\mathbb{Z}, <)$ yapısında $\{z : a < z < b\}$ kümelerinin ailesi ise her büyüklükte sonlu küme içerir.
+@lem:omin-finiteness gereğince tanımlanabilir bir ailedeki sonlu kümeler arasında bütün büyüklükler birden bulunamaz. Yoğun olmayan $(\mathbb{Z}, <)$ yapısında $\{z : a < z < b\}$ kümelerinin ailesi ise her büyüklükte sonlu küme içerir.
 
 ## Aynı cümlelere sahip yapılar
 

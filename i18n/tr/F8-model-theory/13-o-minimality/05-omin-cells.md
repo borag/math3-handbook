@@ -22,7 +22,7 @@ Bu yolla elde edilen bir kümeye **o-minimal yapıda hücre** (cell in an o-mini
 $M$ içindeki hücreler noktalar ve aralıklardır. Açık bir hücre üzerindeki bir bant açıktır, çünkü $f$ ve $g$ süreklidir. Bir grafik hiçbir kutu içermez ve açık kümelerin izdüşümleri açıktır. Demek ki tümevarımla, $M^n$ içindeki bir hücre ancak ve ancak boyutu $n$ ise açıktır. @fig:omin-cells düzlemdeki hücreleri gösterir.
 
 ::: figure fig:omin-cells {fig=f8-omin-cells width=0.72}
-Düzlemdeki hücreler: bir nokta, uçları olmayan dikey bir doğru parçası, bir fonksiyonun bir aralık üzerindeki grafiği ve bir bant. Boyutları $0$, $1$, $1$ ve $2$'dir. Resim $\infty$'a ya da $-\infty$'a kadar süren bantları göstermez.
+Düzlemdeki hücreler: bir nokta, uçları olmayan düşey bir doğru parçası, bir fonksiyonun bir aralık üzerindeki grafiği ve bir bant. Boyutları $0$, $1$, $1$ ve $2$'dir. Resim $\infty$'a ya da $-\infty$'a kadar süren bantları göstermez.
 :::
 
 ::: definition def:omin-decomposition (Ayrışım)

@@ -26,7 +26,7 @@ Bölüm 3 kümelerin ultraçarpımlarını aldı. F9, sayılabilir kesişimler a
 
 ## A7 Değişmeli Cebir ve G7 Cebirsel Varyeteler
 
-Bölüm 5, bir polinom dönüşümünün görüntüsünün sıfır kümelerinin sonlu bir birleşimi, kesişimi ve tümleyeniyle elde edildiğini formüllerle ispatladı ve yol üstünde Nullstellensatz'ı buldu. A7'de bu sonuçların arkasındaki cebir vardır: Noether halkaları, yerelleştirme ve bir halkanın boyutu. G7'de geometri vardır. Cebirsel kapalı bir cisimde bir sıfır kümesinin Morley rankı onun oradaki boyutudur. A7 için ayrıca A6, G7 için ayrıca G1 gerekir.
+Bölüm 5, bir polinom dönüşümünün görüntüsünün sıfır kümelerinin sonlu bir Boole birleşimi olduğunu formüllerle ispatladı ve yol üstünde Nullstellensatz'ı buldu. A7'de bu sonuçların arkasındaki cebir vardır: Noether halkaları, yerelleştirme ve bir halkanın boyutu. G7'de geometri vardır. Cebirsel kapalı bir cisimde bir sıfır kümesinin Morley rankı onun oradaki boyutudur. A7 için ayrıca A6, G7 için ayrıca G1 gerekir.
 
 ## D7 Ekstremal Kombinatorik
 

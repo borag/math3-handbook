@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:omin-opening
 1. $x^4 - 5x^2 + 4 = (x^2 - 1)(x^2 - 4)$'tür. Bu, ancak ve ancak $1 \leq x^2 \leq 4$ ise $\leq 0$'dır. Küme $[-2, -1] \cup [1, 2]$'dir; yani $-2, -1, 1, 2$ noktalarının ve $(-2, -1)$ ile $(1, 2)$ aralıklarının birleşimidir.
 2. İki yay arasındaki bölge dışındaki bütün parçalar. Bunlar $12$ parçadır.
-3. Hayır. $\sin(1/x)$'in işareti, $k = 1, 2, 3, \dots$ olmak üzere $1/(k\pi)$ noktalarının her birinde değişir. Demek ki küme ile tümleyeni $0$ yakınında sonsuz kez yer değiştirir. Noktaların ve aralıkların sonlu bir birleşimi yalnızca sonlu sayıda yerde değişir.
+3. Hayır. $\sin(1/x)$'in işareti, $k = 1, 2, 3, \dots$ olmak üzere $1/(k\pi)$ noktalarının her birinde değişir. Demek ki $0$ yakınında kümenin ve tümleyeninin parçaları sonsuz kez birbirini izler. Noktaların ve aralıkların sonlu bir birleşimi yalnızca sonlu sayıda yerde değişir.
 :::
 
 ::: answer chk:omin-definition
@@ -116,15 +116,15 @@ Bir hücrenin kapanışı genel olarak bir hücre değildir. $\mathbb{R}$ içind
 :::
 
 ::: solution exr:omin-two-lines
-Dikey olmayan bir doğrunun denklemi $y = ax + b$, dikey bir doğrunun denklemi $x = c$'dir.
+Düşey olmayan bir doğrunun denklemi $y = ax + b$, düşey bir doğrunun denklemi $x = c$'dir.
 
-*Dikey olmayan ve kesişen iki doğru.* O zaman sabit bir çarpan farkıyla $P = (y - ax - b)(y - a'x - b')$'dür ve $\rho$ yalnızca ortak noktanın birinci koordinatında $0$'dır. Sütunlarda sırasıyla $5$, $3$ ve $5$ hücre, toplam $13$ hücre vardır.
+*Düşey olmayan ve kesişen iki doğru.* O zaman sabit bir çarpan farkıyla $P = (y - ax - b)(y - a'x - b')$'dür ve $\rho$ yalnızca ortak noktanın birinci koordinatında $0$'dır. Sütunlarda sırasıyla $5$, $3$ ve $5$ hücre, toplam $13$ hücre vardır.
 
-*Dikey olmayan paralel iki doğru.* Burada $\rho$ bir $\neq 0$ sabitidir. Kesim noktası yoktur ve tek sütunun $5$ hücresi vardır.
+*Düşey olmayan paralel iki doğru.* Burada $\rho$ bir $\neq 0$ sabitidir. Kesim noktası yoktur ve tek sütunun $5$ hücresi vardır.
 
-*Bir dikey doğru.* Dikey doğru, $s$'nin $c_1 = x - c$ çarpanını verir ve $P$'nin hiçbir çarpanını vermez. Kesim noktası $c$'dir ve sütunların $3$, $3$ ve $3$ hücresi, toplam $9$ hücre vardır.
+*Bir düşey doğru.* Düşey doğru, $s$'nin $c_1 = x - c$ çarpanını verir ve $P$'nin hiçbir çarpanını vermez. Kesim noktası $c$'dir ve sütunların $3$, $3$ ve $3$ hücresi, toplam $9$ hücre vardır.
 
-*İki dikey doğru.* O zaman $P = 1$'dir ve iki kesim noktası vardır. $5$ sütunun her birinin bir hücresi vardır; toplam $5$.
+*İki düşey doğru.* O zaman $P = 1$'dir ve iki kesim noktası vardır. $5$ sütunun her birinin bir hücresi vardır; toplam $5$.
 :::
 
 ::: solution exr:omin-rational-plane
@@ -171,7 +171,7 @@ Son adım $(2j)! \geq 2^j$'yi kullanır, dolayısıyla toplam en çok $1 + \frac
 
 *Madde 4.* $\varepsilon_1, \dots, \varepsilon_n \in \{0, 1\}$ ve $a = \pi (1 + \sum_i \varepsilon_i 10^i)$ olsun. $x = 10^{-j}$ için şunu elde ederiz:
 $$ \frac{ax}{\pi} = \sum_{i > j} \varepsilon_i 10^{i - j} + \varepsilon_j + r , \qquad r = 10^{-j} + \sum_{i < j} \varepsilon_i 10^{i - j} . $$
-Birinci toplam bir çift tam sayıdır. $r$ sayısı $0 < r \leq 10^{-1} + \dots + 10^{-j} < 1$ koşulunu sağlar. Demek ki $\sin(ax) = \sin(\pi (\varepsilon_j + r))$, $\varepsilon_j = 0$ için pozitif, $\varepsilon_j = 1$ için negatiftir. O hâlde $S_a$, $10^{-j}$'yi ancak ve ancak $\varepsilon_j = 0$ ise içerir. $\varepsilon_i$'lerin $2^n$ seçiminin hepsi farklı örüntüler verir.
+Birinci toplam çift bir tam sayıdır. $r$ sayısı $0 < r \leq 10^{-1} + \dots + 10^{-j} < 1$ koşulunu sağlar. Demek ki $\sin(ax) = \sin(\pi (\varepsilon_j + r))$, $\varepsilon_j = 0$ için pozitif, $\varepsilon_j = 1$ için negatiftir. O hâlde $S_a$, $10^{-j}$'yi ancak ve ancak $\varepsilon_j = 0$ ise içerir. $\varepsilon_i$'lerin $2^n$ seçiminin hepsi farklı örüntüler verir.
 
 *Madde 5.* Her $k$ için, büyük $n$'lerde $2^n > 2 (n+1)^{2k}$'dir. Demek ki 3 ve 4 gereğince $\mathbb{R}$ üzerinde $S_a$ kümelerinin ailesinin tanımlanabilir olduğu hiçbir yapı o-minimal değildir. Sinüsle birlikte $\mathbb{R}$ cismi bir örnektir.
 :::
@@ -192,7 +192,7 @@ for d, want := range map[int64][]int{
 }
 ```
 
-Test geçer. Toplamlar $d = 1$ için $55$, $d = 2$ için $21$ ve $d = 3$ için $27$ hücredir.
+Test başarılıdır. Toplamlar $d = 1$ için $55$, $d = 2$ için $21$ ve $d = 3$ için $27$ hücredir.
 
 Elle: $P = (y^2 + x^2 - 1)(y^2 + (x - d)^2 - 1)$ için $y$'ye göre köklerin kareleri $1 - x^2$ ve $1 - (x - d)^2$'dir. İki kök, bunlardan biri $0$ ise, yani $\pm 1$ ve $d \pm 1$'de, ya da ikisi eşitse, yani $\frac{d}{2}$'de buluşur. Bunlar kesim noktalarıdır.
 

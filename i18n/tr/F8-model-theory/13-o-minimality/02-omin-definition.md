@@ -43,7 +43,7 @@ $\mathfrak{M}$ o-minimal ve $A \subseteq M$ tanımlanabilir olsun.
 :::
 
 ::: proof
-$A$'yı noktaların ve aralıkların sonlu bir birleşimi olarak yazın. Birleşimde hiç aralık yoksa $A$ sonludur. Bu 1'i ispatlar. 2 için $F$, noktaların ve aralıkların $M$ içindeki uçlarının sonlu kümesi olsun. $M$ içinde, $F$'nin hiçbir elemanı $(p, q)$ içinde olmayacak biçimde bir $q > p$ seçin. O zaman birleşimin her aralığı $(p, q)$'yu ya içerir ya da onunla kesişmez. Öbür taraf aynıdır.
+$A$'yı noktaların ve aralıkların sonlu bir birleşimi olarak yazın. Birleşimde hiç aralık yoksa $A$ sonludur. Bu 1'i ispatlar. 2 için $F$, birleşimdeki noktalardan ve aralıkların $M$ içindeki uçlarından oluşan sonlu küme olsun. $M$ içinde, $F$'nin hiçbir elemanı $(p, q)$ içinde olmayacak biçimde bir $q > p$ seçin. O zaman birleşimin her aralığı $(p, q)$'yu ya içerir ya da onunla kesişmez. Öbür taraf aynıdır.
 :::
 
 2\. maddeyi sık sık bir bölüntü için kullanırız. Bir $(p, r)$ aralığı sonlu sayıda tanımlanabilir kümenin birleşimiyse bunlardan en az biri bir $(p, q)$ aralığını içerir. Bir özellik bir $(p, q)$ üzerinde geçerliyse *$p$'nin sağ yakınındaki bütün $x$'ler için* geçerlidir deriz.

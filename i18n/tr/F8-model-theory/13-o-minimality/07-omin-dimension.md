@@ -19,7 +19,7 @@ Ana nokta, bir kutunun daha düşük boyutlu bir uzaya sığmamasıdır.
 ::: lemma lem:omin-injection (Kutular ve birebir dönüşümler)
 $d \geq 1$ olsun.
 
-1. ($\mathrm{a}_d$) $M^d$ içindeki bir kutudan $M^{d-1}$'e tanımlanabilir birebir bir dönüşüm yoktur.
+1. ($\mathrm{a}_d$) $M^d$ içindeki hiçbir kutudan $M^{d-1}$'e tanımlanabilir birebir bir dönüşüm yoktur.
 2. ($\mathrm{b}_d$) $f$, $M^d$ içindeki bir kutudan $M^d$'ye tanımlanabilir birebir bir dönüşümse görüntüsü bir kutu içerir.
 :::
 
@@ -84,7 +84,7 @@ burada $C$, $Z$ içinde $D$ üzerinde duran hücreleri dolaşır. Demek ki $E(Z_
 
 *Madde 4, düzleme indirgeme.* İlk koordinatların $M^{i-1}$ uzayını, üzerlerinde $E(S_x)$'in sabit olduğu kümelere ayırın. 2 ve 3 gereğince $E(S)$ sayısını bu kümeler ve $E(S_x)$ sayıları belirler. Demek ki $S_x$ kümelerini ele almak yeterlidir ve $i = 1$ olduğunu varsayabiliriz. Şimdi ilk iki koordinatın düzlemini $A_e = \{w \in M^2 : E(S_w) = e\}$ kümelerine ayırın. 2 ve 3 gereğince $E(S) = \sum_e e \cdot E(A_e)$'dir. $\sigma(u, v) = (v, u)$ olsun. Yer değiştirmeden sonra toplam $\sum_e e \cdot E(\sigma(A_e))$'dir. Demek ki tanımlanabilir $A \subseteq M^2$ için $E(\sigma(A)) = E(A)$ olduğunu, 2 gereğince de bunu yalnızca bir ayrışımın $A$ hücreleri için göstermek yeterlidir. Hücreleri daha da bölebiliriz.
 
-*Madde 4, düzlem.* Bir nokta için gösterilecek bir şey yoktur. $J$ bir aralık olmak üzere $\{a\} \times J$ kümesi, $J$ üzerinde sabit bir fonksiyonun grafiğine gider. İkisinin de sayısı $-1$'dir. $A$, bir $I$ aralığı üzerinde sürekli bir $f$'nin grafiği olsun. @thm:omin-monotonicity gereğince $I$'yı, $f$ her aralıkta sabit ya da kesin monoton olacak biçimde noktalara ve aralıklara ayırabiliriz. $f$ sabitse son durumdayız. $f$ kesin monotonsa $f(I)$, en küçük ve en büyük elemanı olmayan tanımlanabilir anlamda bağlantılı bir kümedir, dolayısıyla bir aralıktır. $\sigma(A)$ kümesi onun üzerindeki sürekli $f^{-1}$ fonksiyonunun grafiğidir. İki sayı da $-1$'dir.
+*Madde 4, düzlem.* Bir nokta için gösterilecek bir şey yoktur. $J$ bir aralık olmak üzere $\{a\} \times J$ kümesi, $J$ üzerinde sabit bir fonksiyonun grafiğine gider. İkisinin de sayısı $-1$'dir. $A$, bir $I$ aralığı üzerinde sürekli bir $f$'nin grafiği olsun. @thm:omin-monotonicity gereğince $I$'yı, $f$ her aralıkta sabit ya da kesin monoton olacak biçimde noktalara ve aralıklara ayırabiliriz. $f$ sabitse az önceki durumdayız. $f$ kesin monotonsa $f(I)$, en küçük ve en büyük elemanı olmayan tanımlanabilir anlamda bağlantılı bir kümedir, dolayısıyla bir aralıktır. $\sigma(A)$ kümesi onun üzerindeki sürekli $f^{-1}$ fonksiyonunun grafiğidir. İki sayı da $-1$'dir.
 
 $A = (f, g)_I$ bir bant olsun. O zaman $E(A) = 1$'dir. $I$'yı daha da bölerek $f$ ve $g$'nin her birinin sonsuz, sabit ya da kesin monoton olduğunu varsayabiliriz. $y \in M$ için $A^y = \{x \in I : f(x) < y < g(x)\}$ olsun; bu, $\sigma(A)$'nın $y$ üzerindeki lifidir. $\{x \in I : f(x) < y\}$ ve $\{x \in I : y < g(x)\}$ kümeleri açıktır ve iki noktayla birlikte bunların arasındaki bütün noktaları da içerirler. Demek ki $A^y$ de aynı özellikleri taşır ve boştur ya da bir aralıktır. $P$, $A^y \neq \emptyset$ olan bütün $y$'lerin kümesi olsun. Bu, açık ve tanımlanabilir anlamda bağlantılı $A$ kümesinin izdüşümüdür, dolayısıyla bir aralıktır. 3 gereğince $E(\sigma(A)) = (-1) \cdot E(P) = (-1)(-1) = 1$ elde ederiz.
 :::

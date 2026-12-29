@@ -79,7 +79,7 @@ $y^2 = x^3 - x$ eğrisi için $P = y^2 - x^3 + x$ ve $\rho = -4(x^3 - x)$'tir. K
 $y^2 = x^3 - x$ eğrisi için düzlemin $21$ hücresi. Eğri, kesim noktaları üzerindeki üç noktadan ve dört yaydan oluşur. Alttaki sayılar her sütunun hücrelerini sayar. Resim hücrelerin pencerenin dışında kalan kısımlarını göstermez.
 :::
 
-Program işaretleri de ekler: $y^2 - x^3 + x$'in $0$ olduğu hücreler $3 - 4 = -1$ Euler karakteristiğini verir. Çember ve kapalı disk için $0$ ve $1$ verir.
+Program işaretleri de toplar: $y^2 - x^3 + x$'in $0$ olduğu hücreler $3 - 4 = -1$ Euler karakteristiğini verir. Çember ve kapalı disk için $0$ ve $1$ verir.
 
 Ayrışım her zaman en küçük ayrışım değildir. $p_1 = y^2 + 1$ ve $p_2 = y^2 + 1 + x$ için $P = p_1 p_2$ polinomunun $x = 0$'da çift katlı $\pm i$ kökleri vardır. Demek ki orada hiçbir gerçek kök değişmediği hâlde $0$ bir kesim noktasıdır. Sütunların $5, 3, 1, 1, 1$ hücresi vardır. Bu kesim noktası olmadan $9$ hücre yeterlidir.
 

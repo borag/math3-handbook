@@ -14,15 +14,15 @@ Sinüsün sıfırları, aralarında kümeye ait hiçbir aralık bulunmayan sonsu
 
 Şimdi $2$ boyutuna çıkalım. $x^2 + y^2 = 1$ birim çemberi düzlemi parçalara ayırır. Bir formülün, önce $x$ üzerindeki, sonra $y$ üzerindeki sınırlarla betimlediği parçalar istiyoruz. Birinci koordinatın iki özel değeri vardır: $x = -1$ ve $x = 1$. Bunlar doğruyu iki noktaya ve üç aralığa ayırır. Bu beş kümenin her birinin üzerinde bir sütun durur.
 
-- $(-\infty, -1)$ üzerinde dikey doğrular çemberle kesişmez. Sütun tek parçadır.
-- $-1$ noktası üzerinde dikey doğru çemberle bir noktada kesişir. Sütunun üç parçası vardır: nokta, alttaki yarı doğru ve üstteki yarı doğru.
-- $(-1, 1)$ üzerinde dikey doğrular çemberle $y = -\sqrt{1 - x^2}$ ve $y = \sqrt{1 - x^2}$ noktalarında, yani iki noktada kesişir. Sütunun beş parçası vardır: iki yay, alttaki kısım, aradaki kısım ve üstteki kısım.
+- $(-\infty, -1)$ üzerinde düşey doğrular çemberle kesişmez. Sütun tek parçadır.
+- $-1$ noktası üzerinde düşey doğru çemberle bir noktada kesişir. Sütunun üç parçası vardır: nokta, alttaki yarı doğru ve üstteki yarı doğru.
+- $(-1, 1)$ üzerinde düşey doğrular çemberle $y = -\sqrt{1 - x^2}$ ve $y = \sqrt{1 - x^2}$ noktalarında, yani iki noktada kesişir. Sütunun beş parçası vardır: iki yay, alttaki kısım, aradaki kısım ve üstteki kısım.
 - $1$ noktası $-1$ noktası gibidir, $(1, \infty)$ da $(-\infty, -1)$ gibidir.
 
-@fig:omin-circle resminin gösterdiği gibi bunlar toplam $1 + 3 + 5 + 3 + 1 = 13$ parçadır. Çember bunların dördünün, iki noktanın ve iki yayın birleşimidir. Kapalı disk beş tanesinin birleşimidir: bu dördünün ve yayların arasındaki bölgenin.
+@fig:omin-circle resminin gösterdiği gibi bunlar toplam $1 + 3 + 5 + 3 + 1 = 13$ parçadır. Çember bunlardan dördünün birleşimidir: iki nokta ve iki yay. Kapalı disk beş tanesinin birleşimidir: bu dördünün ve yayların arasındaki bölgenin.
 
 ::: figure fig:omin-circle {fig=f8-omin-circle width=0.7}
-Düzlemin birim çembere ait $13$ parçası. $-1$ ve $1$ üzerindeki dikey doğrular sütunları ayırır, eksenin altındaki sayılar her sütunun parçalarını sayar. Resim, yaylar, çemberin iki noktası ve içerideki bölge dışındaki bütün parçaların sonsuza kadar sürdüğünü göstermez.
+Düzlemin birim çembere ait $13$ parçası. $-1$ ve $1$ üzerindeki düşey doğrular sütunları ayırır, eksenin altındaki sayılar her sütunun parçalarını sayar. Resim, yaylar, çemberin iki noktası ve içerideki bölge dışındaki bütün parçaların sonsuza kadar sürdüğünü göstermez.
 :::
 
 Bu parçalara hücre denecektir. Düzlemdeki bir hücre, bir noktanın ya da bir aralığın üzerinde durur. Ya sürekli bir fonksiyonun grafiğidir ya da böyle iki grafik arasındaki bölgedir; burada $-\infty$ ve $\infty$ sınırlarına da izin verilir.

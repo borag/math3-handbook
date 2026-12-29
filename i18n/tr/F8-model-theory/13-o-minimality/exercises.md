@@ -94,7 +94,7 @@ $x, y \in G = [0, 1)$ için $x + y < 1$ ise $x \oplus y$, $x + y$ olsun; aksi h�
 $Z \subseteq M^{m+1}$ tanımlanabilir olsun. Ailenin sonlu bir $F \subseteq M$ kümesi üzerindeki *örüntü*lerinin sayısı, $x \in M^m$ olan farklı $F \cap Z_x$ kümelerinin sayısıdır. Bunun en çok $\lvert F \rvert$'nin bir polinomu olduğunu gösteriyoruz.
 
 1. $p_1 < \dots < p_n$, $F$'nin elemanları olsun. Bir blok, boş olmayan bir $\{p_i, p_{i+1}, \dots, p_j\}$ kümesidir. Yalnızca $Z$'ye bağlı öyle bir $k$ olduğunu gösterin ki her $F \cap Z_x$ en çok $k$ bloğun birleşimi olsun.
-2. $F$'nin tam olarak $\binom{n+1}{2j}$ alt kümesinin $j$ bloğun birleşimi olduğunu ve daha az bloğun birleşimi olmadığını gösterin.
+2. $F$'nin, $j$ bloğun birleşimi olan ama daha az sayıda bloğun birleşimi olmayan tam olarak $\binom{n+1}{2j}$ alt kümesi olduğunu gösterin.
 3. $F$ üzerinde en çok $2 (n+1)^{2k}$ örüntü olduğu sonucuna varın.
 4. Şimdi $a \in \mathbb{R}$ için $S_a = \{x \in \mathbb{R} : \sin(ax) > 0\}$ olsun. Bu ailenin, $10^{-1}, \dots, 10^{-n}$ noktalarının kümesi üzerinde $2^n$ örüntünün hepsine sahip olduğunu gösterin. İpucu: $\varepsilon_i \in \{0, 1\}$ olmak üzere $a = \pi (1 + \sum_i \varepsilon_i 10^i)$.
 5. O hâlde hangi yapılar o-minimal değildir?
