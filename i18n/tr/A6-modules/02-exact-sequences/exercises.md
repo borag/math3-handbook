@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A6-modules/02-exact-sequences/exercises.md
-source_hash: "a89219dc"
+source_hash: "87e05063"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ $A = \begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ matrisinin $\mathbb{Z}^2$ üz
 
 ::: exercise exr:exsq-compute-homology {level=2 compute=true}
 Bir simit bir köşe, üç ayrıt ve iki üçgenden, bir projektif düzlem ise iki köşe, üç ayrıt ve iki yüzden kurulabilir. Bunların sınır matrisleri şunlardır:
-$$ \text{simit: } d_1 = \begin{pmatrix} 0 & 0 & 0 \end{pmatrix}, \; d_2 = \begin{pmatrix} 1 & 1 \\ 1 & 1 \\ -1 & -1 \end{pmatrix}; \qquad \text{düzlem: } d_1 = \begin{pmatrix} -1 & 1 & 0 \\ 1 & -1 & 0 \end{pmatrix}, \; d_2 = \begin{pmatrix} 1 & 1 \\ 1 & 1 \\ -1 & 1 \end{pmatrix}. $$
+$$ \begin{aligned} \text{simit: } d_1 &= \begin{pmatrix} 0 & 0 & 0 \end{pmatrix}, \; d_2 = \begin{pmatrix} 1 & 1 \\ 1 & 1 \\ -1 & -1 \end{pmatrix}; \\ \text{düzlem: } d_1 &= \begin{pmatrix} -1 & 1 & 0 \\ 1 & -1 & 0 \end{pmatrix}, \; d_2 = \begin{pmatrix} 1 & 1 \\ 1 & 1 \\ -1 & 1 \end{pmatrix}. \end{aligned} $$
 $d_1 d_2 = 0$ olduğunu kontrol edin ve her kompleksin $H_0$, $H_1$ ve $H_2$'sini @prop:exsq-homology-smith ile bulun. Sonra böyle herhangi bir kompleksin homolojisini hesaplayan bir program yazın ya da `examples/A6/exact` programını kullanın ve cevaplarınızı kontrol edin.
 :::
 

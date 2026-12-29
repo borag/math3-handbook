@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/solutions.md
-source_hash: "e5cd50e4"
+source_hash: "79756538"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ eşitliği $[0, 1]^2$ üzerinde düzgün olarak geçerlidir. Demek ki $T_k c_n =
 1. @prop:cst-square-root gereğince $\sqrt{K}$'nin özdeğerleri, $\sqrt2 \sin(n \pi x)$ özfonksiyonlarıyla $1/(n \pi)$'dir ve $\ker \sqrt{K} = \ker K = \{0\}$'dır.
 2. Özfonksiyonlar tabanında $\lVert \sqrt K \rVert_{\mathrm{HS}}^2 = \sum_n 1/(n^2 \pi^2) = \frac16$'dır. Ama $\sum_n 1/(n \pi) = \infty$'dur, dolayısıyla $\sqrt K$ iz sınıfından değildir.
 3. @thm:cst-hilbert-schmidt-kernel gereğince, @eq:cst-kernel-expansion açılımındaki gibi, $L^2([0, 1]^2)$ içinde $h = \sum_n \frac{2}{n \pi} \sin(n \pi x) \sin(n \pi y)$ ile $\sqrt K = T_h$'dir. Şimdi $2 \sin a \sin b = \cos(a - b) - \cos(a + b)$ olduğundan şu geçerlidir:
-$$ h(x, y) = \frac1\pi \sum_n \frac{\cos(n \pi (x - y)) - \cos(n \pi (x + y))}{n} = \frac1\pi \Big( -\log \Big| 2 \sin \frac{\pi (x - y)}{2} \Big| + \log \Big| 2 \sin \frac{\pi (x + y)}{2} \Big| \Big) . $$
+$$ \begin{aligned} h(x, y) &= \frac1\pi \sum_n \frac{\cos(n \pi (x - y)) - \cos(n \pi (x + y))}{n} \\ &= \frac1\pi \Big( -\log \Big| 2 \sin \frac{\pi (x - y)}{2} \Big| + \log \Big| 2 \sin \frac{\pi (x + y)}{2} \Big| \Big) . \end{aligned} $$
 $\theta$'ya bağlı seriler $L^2[-\pi, \pi]$ içinde yakınsar ve $2\pi$ periyotludur. $[0, 1]^2$ üzerindeki bir $F(\pi (x \pm y))$ fonksiyonu için $\int \!\! \int |F(\pi (x \pm y))|^2 \le \frac{1}{\pi} \int_{-\pi}^{\pi} |F|^2$ olur, dolayısıyla yerine koyma $L^2([0, 1]^2)$ içindeki yakınsamayı korur. $2$ çarpanları oranda sadeleşir.
 :::
 

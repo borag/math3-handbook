@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/T8-diophantine-approximation/06-linear-forms-in-logarithms/solutions.md
-source_hash: "e2668cf7"
+source_hash: "7e625859"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $$ \Phi(z_1, z_2) = \exp\bigl((1 + \beta_1)z_1\log\alpha_1 + \beta_2z_2\log\alph
 :::
 
 ::: answer chk:dbak-uses
-1. Hem $n$ hem de $n + 1$, $2^i3^j$ biçiminde olmalıdır. $101$'e kadar bu sayılar $1, 2, 3, 4, 6, 8, 9, 12, 16, 18, 24, 27, 32, 36, 48, 54, 64, 72, 81, 96$'dır. Komşular $(1, 2)$, $(2, 3)$, $(3, 4)$ ve $(8, 9)$'dur. Böylece $n = 1, 2, 3, 8$.
+1. Hem $n$ hem de $n + 1$, $2^i3^j$ biçiminde olmalıdır. $101$'e kadar bu sayılar $1, 2, 3, 4, 6, 8, 9, 12, 16$, $18, 24, 27, 32, 36$, $48, 54, 64, 72, 81, 96$'dır. Komşular $(1, 2)$, $(2, 3)$, $(3, 4)$ ve $(8, 9)$'dur. Böylece $n = 1, 2, 3, 8$.
 2. Tek bir kökü olan bir polinom, $r$ rasyonel olmak üzere $a(x - r)^k$ biçimindedir. $f = x^2$ ve $n = 2^j$ için $f(n) = 4^j$ değerinin en büyük asal çarpanı $2$'dir ve bu büyümez.
 3. Burada $x = 3$, $p = 2$, $y = 2$ ve $q = 3$. Her ikisi de geçerlidir: $p = 2$, $y = 2$'yi böler ve $q = 3$, $x = 3$'ü böler.
 :::

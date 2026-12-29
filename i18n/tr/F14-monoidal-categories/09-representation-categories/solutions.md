@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F14-monoidal-categories/09-representation-categories/solutions.md
-source_hash: "1ab203be"
+source_hash: "b1ecddf7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ $R$ tersinir olduğundan hiçbir $r_{ij}$ 0 değildir. Demek ki $r_{0c} = r_{0c}
 $$ R_0 \, \Delta(x) = R_0 (1 \otimes x) + R_0 (x \otimes g) = (g \otimes x + x \otimes 1) R_0 = \Delta^{\mathrm{op}}(x) R_0 . $$
 Ayrıca her terim $x^2$'yi ya da $x g x = -g x^2$'yi içerdiğinden $u \, \Delta(x) = 0 = \Delta(x) u$ olur. Demek ki $R_b \Delta(x) = R_0 \Delta(x) = R_0 \Delta(x) (1 \otimes 1 + bu) = \Delta^{\mathrm{op}}(x) R_b$ olur. $\Delta$ ve $\Delta^{\mathrm{op}}$ homomorfizma olduğundan, @eq:rphf-r-intertwiner eşitliğini sağlayan $a$ elemanları bir alt cebir oluşturur ve $g$ ile $x$, $H$'yi üretir.
 3. $R_0$ için eşitlikler, @prop:rphf-super gereğince, $K[\mathbb{Z}/2]$'nin tensör kuvvetlerinde geçerlidir. $w = x \otimes g \otimes gx$ olsun. O zaman $(\Delta \otimes 1)(u) = u_{23} + w$ ve, $\Delta(gx) = g \otimes gx + gx \otimes 1$ olduğundan, $(1 \otimes \Delta)(u) = w + u_{12}$ olur. Madde 1 gereğince $(1 \otimes gx) R_0 = R_0 (g \otimes gx)$'tir, dolayısıyla $u_{13} (R_0)_{23} = (R_0)_{23} w$ olur. Aynı biçimde $u_{13} (R_0)_{12} = (R_0)_{12} w$ olur. Buradan şu elde edilir:
-$$ (R_b)_{13} (R_b)_{23} = (R_0)_{13} (R_0)_{23} (1 + bw) (1 + b u_{23}) , \qquad (R_b)_{13} (R_b)_{12} = (R_0)_{13} (R_0)_{12} (1 + bw) (1 + b u_{12}) . $$
+$$ \begin{aligned} (R_b)_{13} (R_b)_{23} &= (R_0)_{13} (R_0)_{23} (1 + bw) (1 + b u_{23}) , \\ (R_b)_{13} (R_b)_{12} &= (R_0)_{13} (R_0)_{12} (1 + bw) (1 + b u_{12}) . \end{aligned} $$
 Burada $(gx)^2 = 0$ olduğundan $w u_{23} = 0$ ve $x^2 = 0$ olduğundan $w u_{12} = 0$'dır. Demek ki her iki çarpım da @eq:rphf-r-hexagons eşitliklerinin istediğidir. Son iddia için: $R_0$ takas altında değişmez ve $R_0^2 = 1$'dir. Madde 1 gereğince
 $$ (gx \otimes x) R_0 = (gx \otimes 1) R_0 (g \otimes x) = R_0 (gx \otimes g) (g \otimes x) = R_0 (gxg \otimes gx) = -R_0 u . $$
 Demek ki $u^2 = 0$ olduğundan $(R_b)_{21} R_b = R_0 (1 + b \, gx \otimes x) R_0 (1 + bu) = R_0^2 (1 - bu) (1 + bu) = 1$ olur. Bu eşitliğe takası uygularsak $R_b (R_b)_{21} = 1$ elde ederiz, dolayısıyla $R_b$ tersinirdir.

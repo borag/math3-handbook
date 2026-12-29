@@ -1,7 +1,7 @@
 ---
 title: Bir madenî paranın üç modeli
 source: content/P3-probability-theory/01-measure-foundations/01-pspace-three-models.md
-source_hash: "281eac9c"
+source_hash: "493c9b13"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $D \colon [0, 1) \to \{0, 1\}^{\mathbb{N}}$ dönüşümü, Borel kümelerinden $
 
 ::: proof
 @eq:pspace-dyadic ile $D^{-1}(C(a_1, \ldots, a_n))$ bir aralıktır, yani bir Borel kümesidir. Silindirler $\mathcal{F}_A$'yı ürettiği için $D$, @prop:pspace-measurable-generator ile ölçülebilirdir. $A \mapsto \lambda(D^{-1}(A))$ küme fonksiyonu bir olasılıktır: ters görüntüler tümleyenleri ve ayrık birleşimleri korur ve $\lambda$ sayılabilir toplamsaldır. $n$ uzunluğundaki bir silindirde, @eq:pspace-dyadic aralığının $2^{-n}$ uzunluğunu verir; bu, @eq:pspace-fair koşuludur. Teklik @thm:pspace-law-unique ile gelir, çünkü silindirler ve $\emptyset$, $\mathcal{F}_A$'yı üreten bir π-sistemi oluşturur.
+:::
+
+::: lean prop:pspace-three-models
 :::
 
 Demek ki çarpım modeli vardır ve ikili basamaklar modeli, $D$ dönüşümü üzerinden görülen çarpım modelidir. @sec:pspace-laws içindeki dille, basamak dizisi $\{0, 1\}^{\mathbb{N}}$ içinde bir rastgele elemandır ve dağılımı $\mathbb{P}_A$'dır.

@@ -1,7 +1,7 @@
 ---
 title: "Demetleştirme"
 source: content/F6-category-theory/12-sheaves/06-shv-sheafification.md
-source_hash: "b7f81d77"
+source_hash: "8ba4b316"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -141,7 +141,7 @@ $X = \mathbb{C} \setminus \{0\}$ üzerinde, içerme ve $f \mapsto \exp \circ f$ 
 :::
 
 ::: proof
-Bu fonksiyon toplamadan çarpmaya bir homomorfizmadır. Çekirdeği, değerleri $2 \pi i \mathbb{Z}$ içinde olan sürekli fonksiyonlardan, yani yerel sabit olanlardan oluşur. Saplar üzerinde örtendir: $g \in C(U, \mathbb{C}^\times)$ ve $x \in U$ için $g$, $x$ çevresindeki küçük bir diski $g(x)$ çevresindeki, yarıçapı $|g(x)|$ olan diskin içine götürür. O disk üzerinde $w \mapsto \log g(x) + \operatorname{Log}(w / g(x))$ sürekli bir logaritmadır; burada $\operatorname{Log}$, sağ yarı düzlemdeki esas logaritmadır. $X$ üzerinde $\exp \circ f = z$ olduğunu varsayalım. O zaman $f(e^{it}) - it \in 2 \pi i \mathbb{Z}$, $t \in [0, 2 \pi]$ için süreklidir, dolayısıyla sabittir. $t = 0$ ve $t = 2 \pi$'de bu $f(1) = f(1) - 2 \pi i$ verir ve bu bir çelişkidir.
+Bu fonksiyon toplamadan çarpmaya bir homomorfizmadır. Çekirdeği, değerleri $2 \pi i \mathbb{Z}$ içinde olan sürekli fonksiyonlardan, yani yerel sabit olanlardan oluşur. Saplar üzerinde örtendir: $g \in C(U, \mathbb{C}^\times)$ ve $x \in U$ için $g$, $x$ çevresindeki küçük bir diski $g(x)$ çevresindeki, yarıçapı $|g(x)|$ olan diskin içine götürür. $e^c = g(x)$ olan bir $c \in \mathbb{C}$ seçin. O disk üzerinde $\ell(w) = c + \operatorname{Log}(w / g(x))$ süreklidir; burada $\operatorname{Log}$, sağ yarı düzlemdeki esas logaritmadır. Ayrıca $\exp \circ \ell$ özdeşliktir. Demek ki $\ell \circ g$, $x$'in yakınında $g$'nin sürekli bir logaritmasıdır. $X$ üzerinde $\exp \circ f = z$ olduğunu varsayalım. O zaman $f(e^{it}) - it \in 2 \pi i \mathbb{Z}$, $t \in [0, 2 \pi]$ için süreklidir, dolayısıyla sabittir. $t = 0$ ve $t = 2 \pi$'de bu $f(1) = f(1) - 2 \pi i$ verir ve bu bir çelişkidir.
 :::
 
 Demek ki ön demet koçekirdeği her küçük disk üzerinde $0$'dır ve $X$ üzerinde $0$ değildir. Demetleştirmesi $0$'dır, çünkü sapları $0$'dır; $\exp$ global kesitler üzerinde örten olmadığı hâlde dizi tamdır.

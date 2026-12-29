@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/C9-cryptography/05-rsa-encryption/exercises.md
-source_hash: "3c5f26ec"
+source_hash: "6f456edc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -129,7 +129,7 @@ $(N, e)$ bir RSA anahtarı olsun ve $G$, bir $\mathcal{A}$ algoritmasının $x^e
 
 1. Çarpan tabanını bulun.
 2. $x = 1268, \ldots, 1327$ için bağıntılardan beşi şunlardır:
-$$ Q(1268) = 495, \quad Q(1273) = 13200, \quad Q(1279) = 28512, \quad Q(1313) = 116640, \quad Q(1327) = 153600 . $$
+$$ \begin{aligned} Q(1268) &= 495, & Q(1273) &= 13200, & Q(1279) &= 28512, \\ Q(1313) &= 116640, & Q(1327) &= 153600 . \end{aligned} $$
 Bu değerleri çarpan tabanı üzerinde çarpanlara ayırın ve 2 modülüne göre vektörlerini yazın.
 3. Bu beş bağıntının, vektörlerinin toplamı sıfır olan boş olmayan bütün $S$ kümelerini $\mathbb{F}_2$ üzerinde Gauss yok etmesiyle bulun.
 4. Her küme için adım 8'deki gibi $X$ ve $Y$'yi ve $\gcd(X - Y, N)$'yi hesaplayın. Hangi kümeler $N$'nin bir çarpanını verir?

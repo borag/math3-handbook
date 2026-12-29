@@ -1,7 +1,7 @@
 ---
 title: Sonlu dualite ve Frobenius cebirleri
 source: content/F14-monoidal-categories/04-hopf-algebras/08-hpfm-frobenius.md
-source_hash: "8c05bd81"
+source_hash: "3f8d1f55"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $H^* \otimes H^* \otimes H^*$'ın iki elemanı, bütün $x \otimes y \otimes z$'
 - *Cebir.* Çarpım, $\operatorname{Hom}(H, K)$'nin birimi $\varepsilon$ olan evrişimidir (@prop:hpfm-convolution).
 - *Kocebir.* Kobirleşme yasasının her iki yanının değeri $f(xyz)$'dir. Kobirim yasaları $\sum f_1(1) f_2(x) = f(1x) = f(x)$ ve $\sum f_1(x) f_2(1) = f(x)$'tir.
 - *Bicebir.* $H$'nin aksiyomları gereğince $\Delta(f f')$'nün $x \otimes y$ üzerindeki değeri şudur:
-$$ (f f')(xy) = \sum f(x_1 y_1) f'(x_2 y_2) = \sum f_1(x_1) f_2(y_1) f'_1(x_2) f'_2(y_2) = \sum (f_1 f'_1)(x) \, (f_2 f'_2)(y) , $$
+$$ \begin{aligned} (f f')(xy) &= \sum f(x_1 y_1) f'(x_2 y_2) = \sum f_1(x_1) f_2(y_1) f'_1(x_2) f'_2(y_2) \\ &= \sum (f_1 f'_1)(x) \, (f_2 f'_2)(y) , \end{aligned} $$
 ve bu, $\Delta(f) \Delta(f')$'nün değeridir. $\varepsilon(xy) = \varepsilon(x) \varepsilon(y)$ eşitliği, $H^*$'ın $\varepsilon$ biriminin grup benzeri olduğunu söyler. $(f f')(1) = f(1) f'(1)$ ve $\varepsilon(1) = 1$ olduğundan kobirim çarpımları ve birimleri korur.
 - *Antipot.* $\sum S(f_1) f_2$'nin $x$ üzerindeki değeri $\sum f_1(S(x_1)) f_2(x_2) = f\bigl( \sum S(x_1) x_2 \bigr) = \varepsilon(x) f(1)$'dir. Bu, $f$'nin kobirimi çarpı birimdir. Öbür eşitlik aynıdır.
 

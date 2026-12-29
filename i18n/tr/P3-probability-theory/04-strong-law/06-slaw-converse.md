@@ -1,7 +1,7 @@
 ---
 title: Karşıt ve sonsuz beklenen değer
 source: content/P3-probability-theory/04-strong-law/06-slaw-converse.md
-source_hash: "3e995e74"
+source_hash: "f48a3c2e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $$ \infty = \mathbb{E}[Y] = \int_0^\infty \mathbb{P}(Y > t) \, dt \le \sum_{n \g
 Şimdi $X_n = S_n - S_{n-1}$ olduğundan $|X_n| \le |S_n| + |S_{n-1}|$ olur. $A_n$ üzerinde iki terimden biri $C n / 2$'den büyüktür. Yani $|S_n| / n > C/2$ olur, ya da $n \ge 2$ ve $|S_{n-1}| / (n-1) > |S_{n-1}| / n > C/2$ olur, çünkü $S_0 = 0$'dır. Dolayısıyla hemen hemen kesin olarak $\limsup_n |S_n| / n \ge C/2$ olur. $C = 1, 2, 3, \ldots$ alın ve olasılığı $1$ olan sayılabilir sayıda olayın kesişimini alın.
 :::
 
+::: lean thm:slaw-converse
+:::
+
 @prop:slaw-iid-truncation ile birlikte bu teorem, bağımsız ve aynı dağılımlı diziler için eksiksiz bir cevap verir. $S_n / n$ hemen hemen kesin olarak sonlu bir $c$ limitine yakınsıyorsa $\mathbb{E}[|X_1|] < \infty$ olur ve bu durumda $c = \mathbb{E}[X_1]$ olur. Cauchy dağılımı bu koşulu sağlamaz ve birikimli ortalamaları @ex:slaw-cauchy-means örneğindeki gibi davranır.
 
 ::: pitfall pit:slaw-symmetric-centre (Simetrik bir dağılımın ortalaması olmayabilir)
@@ -59,6 +62,9 @@ $X_1, X_2, \ldots$ bağımsız, aynı dağılımlı ve negatif olmayan olsun ve 
 $M > 0$ sabitleyin. $\min(X_k, M)$ değişkenleri bağımsız, aynı dağılımlı ve sınırlıdır, bu yüzden @prop:slaw-iid-truncation gereğince şu geçerlidir:
 $$ \liminf_{n \to \infty} \frac{S_n}{n} \ge \lim_{n \to \infty} \frac1n \sum_{k \le n} \min(X_k, M) = \mathbb{E}[\min(X_1, M)] \quad \text{hemen hemen kesin olarak.} $$
 $M = 1, 2, 3, \ldots$ büyüdükçe $\min(X_1, M)$ artarak $X_1$'e yakınsar, bu yüzden @thm:mct-monotone gereğince $\mathbb{E}[\min(X_1, M)] \to \infty$ olur. Sayılabilir çoklukta olayın kesişimini alın.
+:::
+
+::: lean prop:slaw-infinite-mean
 :::
 
 ::: example ex:slaw-pareto-infinite (Ortalaması sonsuz bir Pareto dağılımı)

@@ -1,7 +1,7 @@
 ---
 title: Toplanabilir varyanslı seriler
 source: content/P3-probability-theory/04-strong-law/03-slaw-variance-series.md
-source_hash: "15ce8ae8"
+source_hash: "9a121c37"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ ve varyanslar serisi yakınsadığı için sağ taraf $m \to \infty$ iken $0$'a 
 İkinci kısım için, $m < n$ olduğunda $\mathbb{E}[(S_n - S_m)^2] = \sum_{m < k \le n} \operatorname{Var}(X_k)$ olur. Yani $(S_n)$, $L^2$'de bir Cauchy dizisidir ve $L^2$'de bir limiti vardır. Chebyshev eşitsizliğine göre $L^2$'de yakınsaklık, olasılıkta yakınsaklık verir. Bu yüzden bir alt dizi bu limite hemen hemen kesin yakınsar (@prop:pexp-subsequence) ve limit $S$'dir. O zaman $\mathbb{E}[S] = \lim \mathbb{E}[S_n] = 0$ ve $\operatorname{Var}(S) = \lim \operatorname{Var}(S_n) = \sum_n \operatorname{Var}(X_n)$ olur.
 :::
 
+::: lean thm:slaw-variance-series
+:::
+
 Teorem, bölümün ilk sorusunu cevaplar: $\sum_k 1/k^2 < \infty$ olduğundan, işaretli harmonik seri hemen hemen kesin yakınsar. Toplamının varyansı, @ex:slaw-harmonic-law örneğinde olduğu gibi $\pi^2/6$'dır. Terimlerin ortalaması $0$ değilse, teorem $X_n - \mathbb{E}[X_n]$ için uygulanır. Böylece $\sum_n \mathbb{E}[X_n]$ yakınsıyorsa ve $\sum_n \operatorname{Var}(X_n) < \infty$ ise, $\sum_n X_n$ hemen hemen kesin yakınsar.
 
 ::: example ex:slaw-uniform-terms (Düzgün terimler)
@@ -48,13 +51,16 @@ $$ \frac12 \le \mathbb{P}\Big( \max_{k \le n} |S_k| \le \lambda \Big) \le \frac{
 $\sum_k a_k^2 = \infty$ olduğunda sağ taraf $0$'a yakınsar. Bu bir çelişkidir, dolayısıyla $\mathbb{P}(C) = 0$ olur.
 :::
 
+::: lean prop:slaw-rademacher
+:::
+
 ::: example ex:slaw-power-signs ($\pm n^{-a}$ terimlerinin serisi)
 @prop:slaw-rademacher gereğince $\sum_n \varepsilon_n n^{-a}$, $a > \frac12$ için hemen hemen kesin yakınsar, $a \le \frac12$ için hemen hemen kesin ıraksar. Program, $N = 10^6$'ya kadar $\sum_{n \le N} n^{-2a}$ varyans toplamını hesaplar: $a = 0.4$ için $74.8071$, $a = 0.6$ için $5.2761$, $a = 1$ için $1.6449$ bulunur. $a = 0.4$ için toplam $N^{0.2}/0.2$ gibi büyür. $a = 0.6$ için $\zeta(1.2) = 5.5916$'ya yakınsar, ama yavaş: $N$'den sonraki kalan yaklaşık $N^{-0.2}/0.2 = 0.32$'dir.
 
 $a = \frac12$ olduğunda varyans $\log N$ gibi büyür ve @fig:slaw-opening içindeki resimde yolların yayılımı $\sqrt{\log N}$ gibi büyür. $10^6$ terime kadar yapılan bir simülasyon $a = 0.5$ ile $a = 0.6$'yı kesin olarak ayıramaz, ama teorem ayırabilir.
 :::
 
-::: algorithm alg:slaw-random-series (Rastgele bir serinin yolları ve kuyrukları)
+::: algorithm alg:slaw-random-series (Rastgele bir serinin yolları ve kuyrukları) {lean="none: checked by the Go tests"}
 İlk kısım, $\sum_k \varepsilon_k a_k$ serisinin tek bir yolunu izler ve kısmi toplamları verilen yerlerde kaydeder. İkinci kısım, birçok yol üzerinden $\mathbb{P}(\max_{m < k \le n} |S_k - S_m| \ge \lambda)$ olasılığını kestirir ve onu @thm:slaw-maximal teoremindeki $\sum_{m < k \le n} a_k^2 / \lambda^2$ sınırıyla birlikte döndürür. @ex:slaw-tail-harmonic örneğindeki tablo bu kısımdan gelir.
 
 ```go file=examples/P3/series/series.go region=paths

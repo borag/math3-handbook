@@ -1,7 +1,7 @@
 ---
 title: Merkle-Damgård yapısı
 source: content/C9-cryptography/04-hash-functions/04-hmsg-merkle-damgard.md
-source_hash: "4d5a3a42"
+source_hash: "6dc1af6a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Sıkıştırma fonksiyonu 32 bitlik sekiz kelime üzerinde çalışır. @alg:hms
 :::
 
 Turların fonksiyonları kelimelere bit bit etki eder [@fips180, Kısım 4.1.2]:
-$$ \begin{aligned} \mathrm{Ch}(e, f, g) &= (e \wedge f) \oplus (\neg e \wedge g), & \mathrm{Maj}(a, b, c) &= (a \wedge b) \oplus (a \wedge c) \oplus (b \wedge c), \\ \Sigma_0(a) &= \mathrm{ROTR}^{2}(a) \oplus \mathrm{ROTR}^{13}(a) \oplus \mathrm{ROTR}^{22}(a), & \Sigma_1(e) &= \mathrm{ROTR}^{6}(e) \oplus \mathrm{ROTR}^{11}(e) \oplus \mathrm{ROTR}^{25}(e), \\ \sigma_0(x) &= \mathrm{ROTR}^{7}(x) \oplus \mathrm{ROTR}^{18}(x) \oplus \mathrm{SHR}^{3}(x), & \sigma_1(x) &= \mathrm{ROTR}^{17}(x) \oplus \mathrm{ROTR}^{19}(x) \oplus \mathrm{SHR}^{10}(x) . \end{aligned} $$
+$$ \begin{aligned} \mathrm{Ch}(e, f, g) &= (e \wedge f) \oplus (\neg e \wedge g), \\ \mathrm{Maj}(a, b, c) &= (a \wedge b) \oplus (a \wedge c) \oplus (b \wedge c), \\ \Sigma_0(a) &= \mathrm{ROTR}^{2}(a) \oplus \mathrm{ROTR}^{13}(a) \oplus \mathrm{ROTR}^{22}(a), \\ \Sigma_1(e) &= \mathrm{ROTR}^{6}(e) \oplus \mathrm{ROTR}^{11}(e) \oplus \mathrm{ROTR}^{25}(e), \\ \sigma_0(x) &= \mathrm{ROTR}^{7}(x) \oplus \mathrm{ROTR}^{18}(x) \oplus \mathrm{SHR}^{3}(x), \\ \sigma_1(x) &= \mathrm{ROTR}^{17}(x) \oplus \mathrm{ROTR}^{19}(x) \oplus \mathrm{SHR}^{10}(x) . \end{aligned} $$
 Her bit için $\mathrm{Ch}$, $e$'nin 1 olduğu yerde $f$'nin bitini, $e$'nin 0 olduğu yerde $g$'nin bitini alır; $\mathrm{Maj}$ ise üç bitin çoğunluğunu alır. $\mathrm{IV}$'nin kelimeleri, ilk sekiz asalın kareköklerinin kesirli kısımlarının ilk 32 bitidir. $K_0, \ldots, K_{63}$ sabitleri aynı yolla ilk 64 asalın küpköklerinden gelir [@fips180, Kısım 4.2.2 ve 5.3.3]. Böyle sabitleri herkes kontrol edebilir, demek ki tasarımcıların onları seçme özgürlüğü azdı.
 
 Adım 2-5 sıkıştırma fonksiyonudur. Turları, anahtarı mesaj bloğundan gelen ve açık metni zincir değeri olan bir blok şifre gibi davranır. Adım 5 eski zincir değerini sonuca ekler; böylece kimse turları geriye doğru çalıştırarak sıkıştırma fonksiyonunun tersini alamaz. Bir blok şifreden kurulan bu biçimdeki bir sıkıştırma fonksiyonu Davies-Meyer yapısıdır [@katzlindell2020, Bölüm 7]. `examples/C9/hashing` paketinin `Compress` fonksiyonu adım 2-5'i yürütür. Pakette dolgu ve fonksiyonun tamamı da vardır; testleri onu 1000 rastgele metinde Go'nun `crypto/sha256` paketiyle karşılaştırır.

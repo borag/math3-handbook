@@ -1,7 +1,7 @@
 ---
 title: Değiştirilebilir olaylar ve Hewitt-Savage yasası
 source: content/P3-probability-theory/03-independence-zero-one/06-indep-hewitt-savage.md
-source_hash: "88661690"
+source_hash: "b1f7e246"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -105,6 +105,9 @@ Burada ortadaki adım şunu kullanır: soldaki olay $X \circ \pi_n$'ye hangi fon
 4. Şimdi $|\mathbb{P}(A) - \mathbb{P}(A_n)| \le \varepsilon_n$ ve $|\mathbb{P}(A) - \mathbb{P}(A_n \cap A'_n)| \le \mathbb{P}(A \mathbin{\triangle} A_n) + \mathbb{P}(A \mathbin{\triangle} A'_n) = 2 \varepsilon_n$ olur. Adım 3'te $n \to \infty$ alın: $\mathbb{P}(A) = \mathbb{P}(A)^2$.
 :::
 
+::: lean thm:indep-hewitt-savage
+:::
+
 Yasa, bütün terimlerin aynı dağılımlı olmasına ihtiyaç duyar. Adım 2'de permütasyon, dizinin dağılımını değiştirmemelidir. @exr:indep-hewitt-savage-iid, dağılımları farklı bağımsız terimler ve olasılığı $\frac12$ olan değiştirilebilir bir olay verir.
 
 ## Rastgele yürüyüş
@@ -123,6 +126,9 @@ Madde 1 ve madde 2'nin ilk iddiası, kuyruk σ-cebiri yerine değiştirilebilir 
 Madde 2'nin ikinci iddiası için $S_n = X_1 + S'_n$ yazın, burada $S'_n = X_2 + \cdots + X_n$. $(X_2, X_3, \ldots)$ dizisi $(X_1, X_2, \ldots)$ ile aynı dağılıma sahiptir, bu yüzden hemen hemen kesin olarak $\limsup_n S'_n = c$ olur. $c$ sonluysa $c = \limsup_n S_n = X_1 + c$ olur ve hemen hemen kesin olarak $X_1 = 0$ çıkar. Dolayısıyla $c$ sonlu değildir.
 
 Madde 3 için, $-S_n$ yürüyüşünün adımları aynı dağılıma sahiptir, bu yüzden $\limsup_n (-S_n) = -\liminf_n S_n$ aynı $c$ sabit değerine sahiptir. $c = -\infty$ ise $\liminf_n S_n = +\infty$ olur ve bu $\limsup_n S_n = -\infty$'dan büyüktür. Bu imkânsızdır, dolayısıyla $c = +\infty$ ve $\liminf_n S_n = -c = -\infty$ olur.
+:::
+
+::: lean prop:indep-walk-return-01
 :::
 
 $\pm 1$ adımlı [[simple-random-walk|basit rastgele yürüyüş]] için madde 3, yürüyüşün her düzeyin üstüne sonsuz kez çıktığını ve altına sonsuz kez indiğini söyler. $\pm 1$ adımlı bir yürüyüş $0$'ın üzerinden atlayamaz, bu yüzden olasılık $1$ ile $0$'ı sonsuz kez ziyaret eder. Bu, P1, Bölüm 12'deki yürüyüşün yinelenmesidir ve ispatı yolları saymaz. $p = 0.6$ için güçlü yasa $S_n / n \to 0.2$ verir, bu yüzden $S_n \to \infty$ olur ve yürüyüş $0$'ı yalnızca sonlu çoklukta ziyaret eder.

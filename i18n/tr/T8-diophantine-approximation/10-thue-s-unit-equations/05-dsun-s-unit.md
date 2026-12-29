@@ -1,7 +1,7 @@
 ---
 title: S-birimlerde x + y = 1 denklemi
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/05-dsun-s-unit.md
-source_hash: "a3759c8a"
+source_hash: "dc57dc62"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $x + y = 1$ denkleminin $\{2, 3\}$-birimlerdeki çözümleri. $x = \pm2^a3^b$, $
 ## Üç kuvvet arasındaki özdeşlikler
 
 $N \geq 0$ ve $m = 2N + 1$ için şunları koyalım:
-$$ A_N(a, b) = \sum_{k=0}^{N}\binom{3N+1}{k}\binom{2N-k}{N}a^{N-k}b^k, \quad B_N(a, b) = (-1)^NA_N(b, a), \quad C_N(a, b) = A_N(a + b, -b) . $$
+$$ \begin{aligned} A_N(a, b) &= \sum_{k=0}^{N}\binom{3N+1}{k}\binom{2N-k}{N}a^{N-k}b^k, \\ B_N(a, b) &= (-1)^NA_N(b, a), \qquad C_N(a, b) = A_N(a + b, -b) . \end{aligned} $$
 
 ::: lemma lem:dsun-syzygy (Thue özdeşlikleri) {lean="none: Mathlib has no approximants of Padé"}
 $c = a + b$ olsun.

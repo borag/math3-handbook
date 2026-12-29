@@ -1,7 +1,7 @@
 ---
 title: Vitali teoremi ve Scheffé lemması
 source: content/P3-probability-theory/02-expectation-integral/05-pexp-vitali.md
-source_hash: "cfabb900"
+source_hash: "a9ac537d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ $$ \sup_{A} |P_n(A) - P(A)| = \frac12 \int |f_n - f| \, d\mu \to 0 . $$ {#eq:pex
 1. $|x| = 2x^+ - x$ olduğundan $|X - X_n| = 2(X - X_n)^+ - (X - X_n)$ yazılır. $(X - X_n)^+$ değişkeni hemen hemen kesin olarak $0$'a yakınsar ve $0$ ile integrallenebilir olan $X$ arasında kalır. Baskın yakınsaklıkla $\mathbb{E}[(X - X_n)^+] \to 0$ olur. Varsayımdan $\mathbb{E}[X - X_n] \to 0$ da olur. Böylece $\mathbb{E}|X - X_n| \to 0$ olur.
 
 2. İlk iddia, $(S, \mu)$ ölçü uzayında madde 1'dir ve $\int f_n \, d\mu = \int f \, d\mu = 1$ olur. İspat $\mu(S) = 1$ koşulunu kullanmadı, yalnızca $f$'nin integrallenebilir olmasını kullandı. Bir $A$ olayı için $P_n(A) - P(A) = \int_A (f_n - f) \, d\mu$ olur. Bu değer en büyük $A = \{f_n > f\}$ için olur ve o zaman $\int (f_n - f)^+ \, d\mu$ değerine eşittir. $\int (f_n - f) \, d\mu = 0$ olduğundan pozitif ve negatif kısımların integralleri eşittir ve her biri $\frac12 \int |f_n - f| \, d\mu$ olur. Aynı sınır $P(A) - P_n(A)$ için de geçerlidir.
+:::
+
+::: lean prop:pexp-scheffe
 :::
 
 @eq:pexp-total-variation eşitliğinin sol tarafı, P1, Bölüm 12'deki gibi, $P_n$ ile $P$ arasındaki [[total-variation-distance|toplam varyasyon uzaklığıdır]]. Her olayın olasılığını aynı anda kontrol eder, bu yüzden dağılımda yakınsamadan çok daha güçlüdür. Merkezî limit teoremi ise yalnızca dağılımda yakınsamayı verir.

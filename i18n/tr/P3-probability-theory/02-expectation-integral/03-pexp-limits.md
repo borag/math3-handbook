@@ -1,7 +1,7 @@
 ---
 title: Limitler ve beklenen değerler
 source: content/P3-probability-theory/02-expectation-integral/03-pexp-limits.md
-source_hash: "cc2ef68c"
+source_hash: "593456e7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $$ \mathbb{E}\Big[\sum_{i=1}^N X_i\Big] = \sum_{i \ge 1} \mathbb{E}\big[X_i \mat
 Burada son adım, tam sayı değerli bir değişken için kuyruk formülüdür (@prop:tail-formula).
 :::
 
+::: lean prop:pexp-random-sum
+:::
+
 Koşul, P1'deki gibi $N$ bütün diziden bağımsız olduğunda geçerlidir. $X_i$'ler bağımsız olduğunda ve $X_i$ terimini kullanmak anlamına gelen $N \ge i$ kararı yalnızca $X_1, \ldots, X_{i-1}$'e bağlı olduğunda da geçerlidir. O zaman $N$ bir durma zamanıdır (Bölüm 10). Ortalaması $3$ olan Poisson $N$ ve ortalaması $1$ olan üstel $X_i$ için, tohum $6$ ile yapılan $200\,000$ çalıştırma rastgele toplamın ortalamasını $2.9996$ verir. Kesin değer $3$'tür.
 
 ## Ne kadar kütle kaçar
@@ -60,6 +63,9 @@ $K$ üzerindeki limit vardır, çünkü ifade $K$'ye göre artmayandır. Özel o
 Her $K > 0$ için $X_n = \min(X_n, K) + (X_n - K)^+$ olur. Sınırlı parça hemen hemen kesin olarak $\min(X, K)$'ye yakınsar ve $K$ sabitiyle baskındır, bu yüzden $\mathbb{E}[\min(X_n, K)] \to \mathbb{E}[\min(X, K)]$ olur. Buradan şu eşitlik elde edilir:
 $$ \limsup_n \mathbb{E}[X_n] = \mathbb{E}[\min(X, K)] + \limsup_n \mathbb{E}\big[(X_n - K)^+\big] . $$
 $K \to \infty$ iken monoton yakınsaklıkla $\mathbb{E}[\min(X, K)] \uparrow \mathbb{E}[X]$ olur ve $\mathbb{E}[X] < \infty$'dur. Bu yüzden ikinci terim $\limsup_n \mathbb{E}[X_n] - \mathbb{E}[X]$'e yakınsar ve $(x - K)^+$ da $K$'ye göre artmayan olduğu için $K$'ye göre artmayandır. Sol taraf Fatou lemmasına göre $\ge 0$'dır. Sağ taraf $0$ ise yine Fatou lemmasına göre $\limsup_n \mathbb{E}[X_n] = \mathbb{E}[X] \le \liminf_n \mathbb{E}[X_n]$ olur, yani ortalamalar yakınsar.
+:::
+
+::: lean prop:pexp-escape
 :::
 
 Sivri uçlar için ve $n > K$ iken $\mathbb{E}[(X_n - K)^+] = (n - K)/n \to 1$ olur. Yani kaçan kütle her $K$ için $1$'dir; bu da $\limsup \mathbb{E}[X_n] - \mathbb{E}[X] = 1 - 0$ demektir. $x \ge 0$ için $x \mathbf{1}\{x > 2K\} \le 2 (x - K)^+ \le 2x \mathbf{1}\{x > K\}$ olduğundan, kaçış ancak ve ancak büyük $K$ ve büyük $n$ için $\mathbb{E}[X_n \mathbf{1}\{X_n > K\}]$ kuyruk ortalamaları küçük olduğunda $0$'dır. Sonraki kısım bunu bir ailenin özelliğine, düzgün integrallenebilirliğe dönüştürür.

@@ -1,7 +1,7 @@
 ---
 title: İkişerli bağımsızlık karşılıklı bağımsızlık değildir
 source: content/P3-probability-theory/03-independence-zero-one/03-indep-pairwise.md
-source_hash: "cecc7461"
+source_hash: "2aadc89d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Madde 3 için $S \cap T$ içindeki her $i$ için $B_i$, $Y_S + Y_T$ içinde iki 
 
 Program, madde 2'yi ve dolayısıyla madde 1'i, $k = 2, \ldots, 6$ için tohumları sayarak kontrol eder. Madde 3'ü, $k = 3$ ile bir maske üçlüsü için kontrol eder. $k$ bit için $S$'nin maskesini, yani $1$ ile $2^k - 1$ arasında bir sayıyı, ve $x$'in $S$ içindeki bitlerinin paritesini kullanır.
 
-::: algorithm alg:indep-pairwise-bits (İkişerli bağımsız bitler)
+::: algorithm alg:indep-pairwise-bits (İkişerli bağımsız bitler) {lean="none: checked by the Go tests"}
 Girdi: $0$ ile $2^k - 1$ arasında bir sayı olarak kodlanmış $x \in \{0, 1\}^k$ tohumu ve $1$ ile $2^k - 1$ arasında bir $s$ maskesi.
 
 1. $x$'in $s$'nin yerlerindeki bitlerini hesaplayın: $x$ ile $s$'nin bit düzeyinde VE'si.

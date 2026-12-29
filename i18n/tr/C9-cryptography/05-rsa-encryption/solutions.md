@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/C9-cryptography/05-rsa-encryption/solutions.md
-source_hash: "557cafbc"
+source_hash: "25ce6fed"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -168,7 +168,7 @@ olur ve avantaj $\frac12 - 2^{-\ell}$'dir.
 Dördünün de $N$ modülündeki karesi $873\,854$'tür. $\pm x$ çiftleri $416\,384 + 786\,989 = N$ ve $485\,873 + 717\,500 = N$'dir.
 
 3. Bir kökü $0 \le v < 1024$ ile $x = 1024 u + v$ olarak yazın. Bir mesaj için $x < 2^{20}$ ve $u = v$'dir. Kökler şunları verir:
-$$ 416384 = 1024 \cdot 406 + 640, \quad 485873 = 1024 \cdot 474 + 497, \quad 717500 = 1024 \cdot 700 + 700, \quad 786989 = 1024 \cdot 768 + 557 . $$
+$$ \begin{aligned} 416384 &= 1024 \cdot 406 + 640, & 485873 &= 1024 \cdot 474 + 497, \\ 717500 &= 1024 \cdot 700 + 700, & 786989 &= 1024 \cdot 768 + 557 . \end{aligned} $$
 Dördü de $2^{20} = 1\,048\,576$'nın altındadır, ama yalnızca $717\,500$'ün yarıları eşittir. Demek ki $m = 717\,500$ ve $m_0 = 700$'dür. $x = 717\,500$ ile: $416\,384$ kökünün $1091$ modülündeki kalanı aynıdır, $713$'tür, bu yüzden $\gcd(717\,500 - 416\,384, N) = \gcd(301\,116, N) = 1091$ olur. $786\,989$ kökünün $1103$ modülündeki kalanı aynıdır, $550$'dir, bu yüzden $\gcd(717\,500 - 786\,989, N) = 1103$ olur. $485\,873 = N - 717\,500$ kökü $\gcd(485\,873 - 717\,500, N) = \gcd(231\,627, N) = 1$ aşikâr bölenini verir. Bu, @thm:rsac-rabin sonrasındaki kuraldır: tek bir $\pm x$ çiftinde olmayan iki kök çarpanları verir.
 
 4. Mesajlar $0 \le m_0 < 1024$ olan $1025 m_0$ sayılarıdır, bu yüzden $1024$ tanedirler ve hepsi $N$'nin altındadır. $N$ modülünde düzgün dağılımlı bir sayı $1024/N \approx 1/1175$ olasılıkla bu biçimdedir ve birleşim sınırı gereğince böyle üç sayıdan en az biri en çok $3 \cdot 1024/N \approx 0.0026$ olasılıkla bu biçimdedir. Bu sezgisel bir gerekçedir, çünkü üç yanlış kök ne düzgün dağılımlıdır ne de bağımsızdır: onları $m$ ve çarpanlar belirler. Bazı $N$ için, yanlış kökleri de bu biçimde olan mesajlar bulunabilir ve o zaman alıcı karar veremez. Kural bunu yalnızca ender yapar. 10 yerine $t$ bitlik bir desenle aynı sezgisel gerekçe yaklaşık $3 \cdot 2^{-t}$ verir.

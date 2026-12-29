@@ -1,7 +1,7 @@
 ---
 title: Kuyruk olayları ve Kolmogorov 0-1 yasası
 source: content/P3-probability-theory/03-independence-zero-one/05-indep-tail.md
-source_hash: "71110593"
+source_hash: "047a968d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -116,6 +116,9 @@ $$ \sum_{n \ge 1} \mathbb{P}\big( |X_n| > e^{\varepsilon n} \big) = \sum_{n \ge 
 Birinci lemma gereğince hemen hemen kesin olarak yeterince büyük bütün $n$ için $|X_n| \le e^{\varepsilon n}$ olur, yani $\limsup_n |X_n|^{1/n} \le e^{\varepsilon}$. Her $k$ için $\varepsilon = 1/k$ alın: limsup en çok $1$'dir. Öbür sınır için, $X_1$'in $0$ olması hemen hemen kesin olmadığından $p = \mathbb{P}(|X_1| > \delta) > 0$ olacak şekilde bir $\delta > 0$ vardır. $\{|X_n| > \delta\}$ olayları bağımsızdır ve olasılıklarının toplamı $\infty$'dur. İkinci lemma gereğince sonsuz sayıda $n$ için $|X_n| > \delta$ olur ve bu $n$ değerleri için $|X_n|^{1/n} > \delta^{1/n} \to 1$. Yani limsup en az $1$'dir.
 
 Madde 2 için $K > 0$ sabitleyin ve $Z = \log^+ |X_1| / K$ alın. O zaman $\mathbb{E}[Z] = \infty$. Şimdi $t \ge n$ için $\mathbb{P}(Z > n) \ge \mathbb{P}(Z > t)$ olur, bu yüzden $\sum_{n \ge 0} \mathbb{P}(Z > n) \ge \int_0^\infty \mathbb{P}(Z > t) \, dt = \infty$. İkinci lemma gereğince hemen hemen kesin olarak sonsuz sayıda $n$ için $|X_n| > e^{K n}$ olur. Yani her $K$ için $\limsup_n |X_n|^{1/n} \ge e^K$ ve $R = 0$.
+:::
+
+::: lean prop:indep-radius
 :::
 
 Standart normal dağılım için $\mathbb{E}[\log^+ |X_1|] \le \mathbb{E}|X_1| < \infty$ olur, bu yüzden simülasyonun gösterdiği gibi $R = 1$. Cauchy dağılımı da beklenen değeri olmadığı hâlde $R = 1$ verir. $t \ge e$ için $\mathbb{P}(|X_1| > t) = 1 / \log t$ kuyruğuna sahip bir dağılım $R = 0$ verir (@exr:indep-radius-laws).

@@ -1,7 +1,7 @@
 ---
 title: Yakınsama türleri
 source: content/P3-probability-theory/02-expectation-integral/06-pexp-modes.md
-source_hash: "39712d22"
+source_hash: "1f84bb56"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ $$ \mathbb{P}(|X_n - c| > \varepsilon) \le F_n(c - \varepsilon) + 1 - F_n(c + \v
 Karşı örnekler: sivri uçlarda $\mathbb{E}|X_n| = 1$ olur ve bunlar hemen hemen kesin olarak $0$'a yakınsar. Daktilo için $\mathbb{E}|X_n|^p = 2^{-k} \to 0$ olur. Her nokta, $2^k \le n < 2^{k + 1}$ bloklarının her birinde bir kez vurulur, bu yüzden hiçbir $\omega$ için $X_n(\omega)$ yakınsamaz. Ters çevirme dizisinde $|X_n - X| = 1$ olur ve $X_n$ değişkeninin dağılımı $X$ ile aynıdır.
 :::
 
+::: lean thm:pexp-modes
+:::
+
 @fig:pexp-typewriter içindeki resim daktiloyu, örnek uzayın $n$'ye karşı bir resmi olarak gösterir.
 
 ::: figure fig:pexp-typewriter {fig=p3-pexp-typewriter width=1.0}
@@ -85,7 +88,7 @@ $n = 1, \ldots, 63$ için daktilo dizisi. Sütun $n$, $X_n = 1$ olan $\omega$ ar
 
 @ex:pexp-four-sequences örneğindeki simülasyon aşağıdaki algoritmayı izler. Bu algoritma bütün yolları gerektirir, çünkü hemen hemen kesin yakınsama yolların bir özelliğidir.
 
-::: algorithm alg:pexp-modes (Yakınsama türlerini simüle edin)
+::: algorithm alg:pexp-modes (Yakınsama türlerini simüle edin) {lean="none: checked by the Go tests"}
 Girdi: bir $n \mapsto X_n(\omega)$ yolunu ve limiti $X(\omega)$'yı çekmenin bir yolu, bir $n$ indisi, $m$ yol sayısı ve bir $\varepsilon$ toleransı.
 
 1. Üç sayacı $0$ yapın: uzak, ortalama ve oturmuş.
@@ -152,6 +155,9 @@ $X$ ve $Y$ rastgele değişkenleri için $d(X, Y) = \mathbb{E}\big[\min(|X - Y|,
 $t \mapsto \min(t, 1)$ fonksiyonu $[0, \infty)$ üzerinde azalmayan ve alt toplamsaldır, bu yüzden $\min(|X - Z|, 1) \le \min(|X - Y|, 1) + \min(|Y - Z|, 1)$ olur ve üçgen eşitsizliği ortalamalar alınarak çıkar. $d(X, Y) = 0$ ise $X = Y$ hemen hemen kesin olur. $0 < \varepsilon < 1$ için
 $$ \varepsilon \, \mathbb{P}(|X - Y| > \varepsilon) \le d(X, Y) \le \varepsilon + \mathbb{P}(|X - Y| > \varepsilon) . $$
 Soldaki eşitsizlik $\min(|X - Y|, 1)$ için Markov eşitsizliğidir. Sağdaki eşitsizlik ortalamayı $\{|X - Y| > \varepsilon\}$ olayı üzerinde böler. Denkliğin her iki yönü de buradan çıkar.
+:::
+
+::: lean prop:pexp-metric-probability
 :::
 
 Hemen hemen kesin yakınsama için böyle bir uzaklık yoktur. Bir metrik uzayda, her alt dizinin, hep aynı limite yakınsayan bir alt dizisi varsa dizi yakınsar. Bu yüzden @prop:pexp-subsequence önermesinin madde 2'si gereğince, böyle bir uzaklık daktiloyu hemen hemen kesin olarak $0$'a yakınsatırdı. Ayrıntılar için @exr:pexp-metric-probability alıştırmasına bakın.

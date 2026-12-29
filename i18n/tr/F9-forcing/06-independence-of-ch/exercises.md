@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F9-forcing/06-independence-of-ch/exercises.md
-source_hash: "c688ff92"
+source_hash: "0dc46deb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Bu alıştırmalarda $M$, ZFC'nin sayılabilir geçişken bir modelidir.
 
 ::: exercise exr:cnch-chain {level=1}
-$\{1, 2\}, \{2, 3\}, \{3, 4\}, \{4, 5\}, \{5, 6\}, \{6, 7\}, \{7, 8\}$ kümeleri arasında üç üyeli bir Δ-sistemi bulun. Bunun kökü boş olmayan bir küme olabilir mi? Bu ailedeki bir Δ-sisteminin kaç üyesi olabilir?
+$\{1, 2\}$, $\{2, 3\}$, $\{3, 4\}$, $\{4, 5\}$, $\{5, 6\}$, $\{6, 7\}$, $\{7, 8\}$ kümeleri arasında üç üyeli bir Δ-sistemi bulun. Bunun kökü boş olmayan bir küme olabilir mi? Bu ailedeki bir Δ-sisteminin kaç üyesi olabilir?
 :::
 
 ::: exercise exr:cnch-countable-family {level=1}

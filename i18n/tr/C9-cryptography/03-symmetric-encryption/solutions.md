@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/C9-cryptography/03-symmetric-encryption/solutions.md
-source_hash: "2809a972"
+source_hash: "8a0b6321"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -108,7 +108,9 @@ Verimli bir saldırgan için dört terimin hepsi ihmal edilebilirdir.
 :::
 
 ::: solution exr:symc-ctr-repeat
-1. Anahtar akışları eşittir, bu yüzden $c \oplus c' = m \oplus m' = \texttt{00 0a 13 11 00 15 1b 00 00 00 00 00 00 0d}$'dir. İki mesaj 1. ve 5. yerlerde ve 8-13. yerlerde aynıdır.
+1. Anahtar akışları eşittir, bu yüzden şu eşitlik sağlanır:
+$$ c \oplus c' = m \oplus m' = \texttt{00 0a 13 11 00 15 1b 00 00 00 00 00 00 0d} . $$
+İki mesaj 1. ve 5. yerlerde ve 8-13. yerlerde aynıdır.
 2. $m' = m \oplus c \oplus c'$'dür. 2-4. yerlerdeki E, E, T harfleri $\texttt{45} \oplus \texttt{0a} = \texttt{4f}$, $\texttt{45} \oplus \texttt{13} = \texttt{56}$ ve $\texttt{54} \oplus \texttt{11} = \texttt{45}$ olur; bunlar O, V, E'dir. AT kelimesi TO, $\texttt{39}$ rakamı $\texttt{34}$ olur. Mesaj MOVE TO PIER 4'tür (4 numaralı iskeleye geç).
 3. İlk girdileri $r$ ve $r'$ olan iki mesaj alın. Ortak bir girdileri ancak $r - r'$, $2^n$ modülünde $-(\ell - 1), \ldots, \ell - 1$ olan $2\ell - 1$ sayıdan biriyse vardır. $r$ ve $r'$ düzgün dağılımlı ve bağımsız olduğundan bunun olasılığı en çok $(2\ell - 1)/2^n$'dir. $\ell \le 2^n$ için bir mesajın içinde hiçbir girdi tekrarlanmaz. $\ell > 2^n$ için iddia edilen sınır 1'in üzerindedir. $q(q-1)/2$ mesaj çifti vardır, bu yüzden olasılık en çok şudur:
 $$ \frac{q(q-1)}{2} \cdot \frac{2\ell - 1}{2^n} < \frac{q^2 \ell}{2^n} . $$

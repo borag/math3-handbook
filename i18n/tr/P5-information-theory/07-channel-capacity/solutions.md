@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/P5-information-theory/07-channel-capacity/solutions.md
-source_hash: "4adf5356"
+source_hash: "10eee9e4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -127,7 +127,7 @@ $$ C = D(W_0 \,\Vert\, q) = (1 - \alpha) \big( (1 - r) \log 2(1 - r) + r \log 2r
 
 ::: solution exr:cpty-cost
 1. $p'$, ortalama maliyeti en çok $p$'nin ortalama maliyeti kadar olan bir dağılım olsun. Önce @lem:cpty-compensation, sonra koşul, sonra da $s \ge 0$ gereğince
-$$ I(p', W) \le \sum_x p'(x) D(W_x \,\Vert\, q) \le K + s \sum_x p'(x) b(x) \le K + s \sum_x p(x) b(x) = \sum_x p(x) D(W_x \,\Vert\, q) = I(p, W) . $$
+$$ \begin{aligned} I(p', W) &\le \sum_x p'(x) D(W_x \,\Vert\, q) \le K + s \sum_x p'(x) b(x) \le K + s \sum_x p(x) b(x) \\ &= \sum_x p(x) D(W_x \,\Vert\, q) = I(p, W) . \end{aligned} $$
 Son toplama geçilen adımda koşul, $p(x) > 0$ olan her harf için eşitlikle geçerlidir.
 2. Gürültü olmayınca $D(W_x \,\Vert\, q) = \log \frac1{q(x)}$'tir. $s$, $2^{-s} + 2^{-2s} = 1$ denklemini çözsün. $u = 2^{-s}$ ile bu $u + u^2 = 1$'dir, dolayısıyla $u = \frac{\sqrt5 - 1}2$ ve $2^s = \frac1u = \frac{1 + \sqrt5}2$'dir. Nokta ve çizgi üzerinde $q = (u, u^2)$ dağılımını alın. O zaman iki işaret için de $\log \frac1{q(x)} = s \, b(x)$'tir. Her $p'$ dağılımı için bu $I(p', W) \le s \sum_x p'(x) b(x)$ verir, bu yüzden oran en çok $s$'dir. $p' = q$ dağılımı buna ulaşır. En büyük değer, saniye başına $s = \log \frac{1 + \sqrt5}2 = 0.694$ bittir.
 :::

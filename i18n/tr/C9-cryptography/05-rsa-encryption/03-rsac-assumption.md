@@ -1,7 +1,7 @@
 ---
 title: RSA varsayımı
 source: content/C9-cryptography/05-rsa-encryption/03-rsac-assumption.md
-source_hash: "666f4ce2"
+source_hash: "3151ce5d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Böyle en küçük $d$, $e$'nin $\lambda_C(N)$ modülündeki tersidir ve $\varph
 
 ::: example ex:rsac-crt-form (Örnek anahtarın Çin kalan biçimi)
 @prop:prt-rsa-crt, şifreyi bir büyük kuvvet yerine iki küçük kuvvetle çözer. @eq:rsac-running-key ile verilen örnek anahtar için şunlar geçerlidir:
-$$ d_p = 171703 \bmod 1018 = 679, \qquad d_q = 171703 \bmod 1012 = 675, \qquad q' = 1013^{-1} \bmod 1019 = 849 . $$ {#eq:rsac-crt-key}
+$$ \begin{aligned} d_p &= 171703 \bmod 1018 = 679, \\ d_q &= 171703 \bmod 1012 = 675, \\ q' &= 1013^{-1} \bmod 1019 = 849 . \end{aligned} $$ {#eq:rsac-crt-key}
 $c = 461\,920$ şifreli metni için $c \bmod p = 313$ ve $c \bmod q = 1005$'tir. O zaman $m_1 = 313^{679} \bmod 1019 = 1005$ ve $m_2 = 1005^{675} \bmod 1013 = 1011$ olur. Sonra $849 \cdot 6 = 5094 = 5 \cdot 1019 - 1$ olduğu için $h = 849 \cdot (1005 - 1011) \bmod 1019 = 1$ olur. Demek ki $m = 1011 + 1 \cdot 1013 = 2024$'tür. $d$'nin 18 bitine karşılık iki kuvvetin üsleri yaklaşık 10 bitliktir ve modüllerin uzunluğu yarısı kadardır.
 :::
 

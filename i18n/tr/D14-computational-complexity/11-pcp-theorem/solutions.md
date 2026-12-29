@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D14-computational-complexity/11-pcp-theorem/solutions.md
-source_hash: "d79e2a1b"
+source_hash: "9ca5efa8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ $r(n) = n^c + c$ için bu, bir $p'$ polinomu için en çok $2^{p'(n)}$'dir. Deme
 
 ::: solution exr:pcpg-constants
 (a) $p = \frac12$ ve $s = 1024$ ile
-$$ \log_{10} \kappa = - \frac{\ln 2048 + 2 (4 + \sqrt{2048})}{\ln 10} = -46.093\ldots , \qquad \log_{10} \beta = 4 \log_{10} \kappa - \log_{10} \Bigl( 4 + \frac{520}{8 - 5 \sqrt 2} \Bigr) = -187.125\ldots . $$
+$$ \begin{aligned} \log_{10} \kappa &= - \frac{\ln 2048 + 2 (4 + \sqrt{2048})}{\ln 10} = -46.093\ldots , \\ \log_{10} \beta &= 4 \log_{10} \kappa - \log_{10} \Bigl( 4 + \frac{520}{8 - 5 \sqrt 2} \Bigr) = -187.125\ldots . \end{aligned} $$
 olur. Demek ki $\log_{10} t = 2 (\log_{10} 13\,440\,000 - \log_{10} \beta) = 388.507\ldots$'dir ve $t$'nin $389$ basamağı vardır. `examples/D14/pcp` içindeki `TestRoundConstants` testi bunu yineler.
 
 (b) $h > 130^t$ olduğundan $\log_{10} h > t \log_{10} 130 > 2t > 10^{388}$ olur. $D_e$ devrelerinin $k = 2 \cdot 2^h$ girdisi vardır ve sınayıcının sisteminin $s \geq k$ değişkeni vardır. Demek ki $K \geq K_h = 10 R > 2^{2 s^2} \geq 2^{8 \cdot 2^{2h}} > 2^{2^h}$ olur.

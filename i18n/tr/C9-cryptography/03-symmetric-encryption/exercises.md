@@ -1,14 +1,14 @@
 ---
 title: Alıştırmalar
 source: content/C9-cryptography/03-symmetric-encryption/exercises.md
-source_hash: "c5856b06"
+source_hash: "67db3ddb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ::: exercise exr:symc-two-texts {level=1}
 Alice, ASCII'de 12 büyük harf ve boşluktan oluşan iki İngilizce metni aynı anahtar akışıyla şifreliyor. Şifreli metinler şunlardır:
-$$ c = \texttt{a2 db ad fd 45 16 d0 01 c4 db ee 60}, \qquad c' = \texttt{a6 df aa ed 45 04 d7 16 c4 c2 e0 7d} . $$
+$$ \begin{aligned} c &= \texttt{a2 db ad fd 45 16 d0 01 c4 db ee 60}, \\ c' &= \texttt{a6 df aa ed 45 04 d7 16 c4 c2 e0 7d} . \end{aligned} $$
 
 1. $c \oplus c'$'yü hesaplayın. İki metin hangi yerlerde aynıdır?
 2. Saldırgan, metinlerden birinin 6-8. yerlerinde THE kelimesi olduğunu tahmin ediyor. ASCII'de A'dan Z'ye harfler $\texttt{41}$'den $\texttt{5a}$'ya kadardır, boşluk ise $\texttt{20}$'dir. Öbür metinde orada ne vardır?

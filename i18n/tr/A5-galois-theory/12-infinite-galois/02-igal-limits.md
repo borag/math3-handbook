@@ -1,7 +1,7 @@
 ---
 title: Ters limitler ve profinit gruplar
 source: content/A5-galois-theory/12-infinite-galois/02-igal-limits.md
-source_hash: "37ad2386"
+source_hash: "7b81db83"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $\mathbb{Z}/2 \leftarrow \mathbb{Z}/4 \leftarrow \mathbb{Z}/8 \leftarrow \mathbb
 
 ::: example ex:igal-two-adic (İki 2-adik tam sayı)
 $-1$ tam sayısı, $x_k = 2^k - 1$ olan $(1, 3, 7, 15, \dots)$ yoludur. $1/3$ sayısı da bir 2-adik tam sayıdır. Her düzeyde 3 tek sayı olduğu için $2^k$ modülünde bir tersi vardır:
-$$ 3 \cdot 1 \equiv 1 \pmod 2,\quad 3 \cdot 3 \equiv 1 \pmod 4 \text{ ve} \pmod 8,\quad 3 \cdot 11 \equiv 1 \pmod{16} \text{ ve} \pmod{32},\quad 3 \cdot 43 \equiv 1 \pmod{64} . $$
+$$ \begin{aligned} 3 \cdot 1 &\equiv 1 \pmod 2, & 3 \cdot 3 &\equiv 1 \pmod 4 \text{ ve} \pmod 8, \\ 3 \cdot 11 &\equiv 1 \pmod{16} \text{ ve} \pmod{32}, & 3 \cdot 43 &\equiv 1 \pmod{64} . \end{aligned} $$
 Bu tersler uyumludur, çünkü $2^{k+1}$ modülündeki bir ters, $2^k$ modülünde bir terse indirgenir. Böylece $1/3 = (1, 3, 3, 11, 11, 43, \dots)$ olur ve $\mathbb{Z}_2$ içinde $3 \cdot (1/3) = 1$ olur. 2 tam sayısının tersi yoktur, çünkü $2x \equiv 1 \pmod 2$ denkleminin çözümü yoktur.
 :::
 

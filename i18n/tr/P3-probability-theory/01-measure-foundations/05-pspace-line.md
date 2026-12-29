@@ -1,7 +1,7 @@
 ---
 title: Doğru üzerinde dağılımlar
 source: content/P3-probability-theory/01-measure-foundations/05-pspace-line.md
-source_hash: "ae276c16"
+source_hash: "0581d63c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ $C$'nin üçlü tabandaki basamakları $2 b_1, 2 b_2, \ldots$ olduğundan hepsi 
 Cantor dağılımı. (a) Dağılım fonksiyonu [[cantor-function|Cantor fonksiyonu]]dur: süreklidir, $0$'dan $1$'e yükselir ve çıkarılan her orta üçte birlik aralıkta sabittir. (b) @alg:pspace-cantor algoritmasıyla tohum $4$ kullanılarak çekilen $10\,000$ değerin, genişliği $1/81$ olan $81$ kutuluk histogramı. Bütün değerler, [[cantor-set|Cantor kümesi]]nin dördüncü aşamasıyla kesişen $16$ kutuya düşer ve her kutuda yaklaşık $625$ değer vardır.
 :::
 
-::: algorithm alg:pspace-cantor (Cantor dağılımından örneklem çekin ve dağılım fonksiyonunu hesaplayın)
+::: algorithm alg:pspace-cantor (Cantor dağılımından örneklem çekin ve dağılım fonksiyonunu hesaplayın) {lean="none: checked by the Go tests"}
 1. Bir değer çekmek için $b_1, \ldots, b_k$ olmak üzere $k$ hilesiz madenî para atın ve $\sum_{j \le k} 2 b_j 3^{-j}$ değerini verin.
 2. $[0, 1)$ içindeki bir $x$ için $F(x)$'i hesaplamak üzere $x$'in üçlü tabandaki $a_1, a_2, \ldots$ basamaklarını sırayla okuyun; başlangıçta ağırlık $w = 1/2$, toplam $f = 0$ olsun.
 3. Basamak $0$ ise hiçbir şey eklemeyin. Basamak $2$ ise $f$'ye $w$ ekleyin. Her iki durumda da $w$'yi ikiye bölün ve devam edin.
@@ -126,6 +126,9 @@ Cantor fonksiyonu $G$ aynı üç denklemi sağlar ve bu denklemler @alg:pspace-c
 Madde 1 ve 2 gereğince Cantor dağılımının atomu yoktur ve sıfır ölçülü $K$ kümesi üzerinde yaşar, dolayısıyla tekil süreklidir.
 :::
 
+::: lean prop:pspace-cantor-law
+:::
+
 ::: pitfall pit:pspace-continuous-not-density (Sürekli bir dağılım fonksiyonunun yoğunluğu olmak zorunda değildir)
 P1, bir dağılımın yoğunluğu olduğunda ona sürekli dedi. Bunun için sürekli bir dağılım fonksiyonu yetmez. Cantor fonksiyonu süreklidir ve türevi $K$ dışındaki her noktada, yani hemen hemen her yerde $0$'dır. Cantor dağılımının bir $f$ yoğunluğu olsaydı, $\lambda(K) = 0$ olduğundan $\mathbb{P}(C \in K) = \int_K f \, d\lambda = 0$ olurdu. Bu, madde 1 gereğince yanlıştır. Demek ki burada dağılımı $F$'nin türevinden geri elde edemezsiniz: $F'$ fonksiyonunun integrali $F$ değil, $0$'dır.
 :::
@@ -156,6 +159,9 @@ Parçaların var olduğunu ispatlıyoruz. Teklik @exr:pspace-decomposition-uniqu
 *Mutlak sürekli parça.* $\mu_{ac}(B) = \nu(B \setminus S)$ alın. $\lambda(B) = 0$ olsun ve $B' = B \setminus S$ alın. O zaman $\gamma(B') = 0$ olur ve şu eşitlik elde edilir:
 $$ \nu(B') = \int_{B'} h \, d\nu + \int_{B'} h \, d\gamma = \int_{B'} h \, d\nu . $$
 Böylece $\int_{B'} (1 - h) \, d\nu = 0$ olur. $B'$ üzerinde $1 - h > 0$ olduğundan $\nu(B') = 0$ çıkar. Demek ki $\mu_{ac}$ mutlak süreklidir ve $\mu = \mu_d + \mu_{ac} + \mu_{sc}$.
+:::
+
+::: lean thm:pspace-lebesgue-decomposition-law
 :::
 
 Aynı ispat, $\gamma$ olarak $\mathbb{R}^n$'nin standart normal dağılımı alınarak $\mathbb{R}^n$ üzerindeki dağılımlar için de çalışır.

@@ -1,14 +1,14 @@
 ---
 title: Notlar
 source: content/C4-optimization/04-lagrange-duality/notes.md
-source_hash: "f813ed53"
+source_hash: "8109cc6b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-J. Lagrange mekaniğinde denklemlerin çarpanlarını kullandı [@lagrange1788]; dual problem bunlardan çok daha sonra doğdu. J. von Neumann 1928'de oyunlar için minimaks teoremini ispatladı [@vonneumann1928a]. Doğrusal programların dualitesi ise 1947'de onun G. Dantzig ile yaptığı görüşmelerden çıktı. W. Fenchel 1949'da eşleniği tanımladı ve $f + g$ için dualite teoremini ispatladı [@fenchel1949]. R. T. Rockafellar dışbükey analizi eşlenikler ve optimal değer fonksiyonu üzerine kurdu; kitabı, pertürbasyonları dualleri türetmenin standart yolu hâline getirdi [@rockafellar1970]. E. T. Jaynes 1957'de en büyük entropiyi bir çıkarım kuralı olarak önerdi [@jaynes1957]. B. Boser, I. Guyon ve V. Vapnik 1992'de en geniş şerit için çekirdekleri kullandı. C. Cortes ve V. Vapnik 1995'te yumuşak marjini ekledi [@cortes1995] ve J. Platt bunun duali için çiftler yöntemini verdi [@platt1998].
+J. Lagrange mekaniğinde denklemlerin çarpanlarını kullandı [@lagrange1788]; dual problem bunlardan çok daha sonra doğdu. J. von Neumann 1928'de oyunlar için minimaks teoremini ispatladı [@vonneumann1928a]. Doğrusal programların dualitesi ise 1947'de onun G. Dantzig ile yaptığı görüşmelerden çıktı. W. Fenchel 1949'da eşleniği tanımladı ve eşleniğin eşleniğinin kapalı dışbükey bir fonksiyonu geri verdiğini ispatladı [@fenchel1949]. $f + g$ için dualite, onun 1951'de Princeton'da verdiği derslerin notlarındadır [@fenchel1953]. R. T. Rockafellar dışbükey analizi eşlenikler ve optimal değer fonksiyonu üzerine kurdu; kitabı, pertürbasyonları dualleri türetmenin standart yolu hâline getirdi [@rockafellar1970]. E. T. Jaynes 1957'de en büyük entropiyi bir çıkarım kuralı olarak önerdi [@jaynes1957]. B. Boser, I. Guyon ve V. Vapnik 1992'de en geniş şerit için çekirdekleri kullandı. C. Cortes ve V. Vapnik 1995'te yumuşak marjini ekledi [@cortes1995] ve J. Platt bunun duali için çiftler yöntemini verdi [@platt1998].
 
 ## Buradan nereye
 

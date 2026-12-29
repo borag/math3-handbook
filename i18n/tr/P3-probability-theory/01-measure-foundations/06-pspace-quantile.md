@@ -1,7 +1,7 @@
 ---
 title: Rastgele değişkenler üretmek
 source: content/P3-probability-theory/01-measure-foundations/06-pspace-quantile.md
-source_hash: "7822190b"
+source_hash: "5e4351b6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,9 +27,12 @@ Kısım 1.5'teki karışık dağılımın kantil dönüşümü. (a) Dört $u$ d�
 2. $\mu_1, \mu_2, \ldots$, $\mathbb{R}$ üzerinde dağılımlar olsun. Borel kümeleri ve Lebesgue ölçüsüyle donatılmış $[0, 1)$ uzayında, her $n$ için $X_n$ değişkeninin dağılımı $\mu_n$ olacak biçimde bağımsız $X_1, X_2, \ldots$ rastgele değişkenleri vardır.
 :::
 
+::: lean prop:pspace-quantile-sample
+:::
+
 Madde 1, P1, @thm:quantile-transform ile aynıdır ve N6 bunu @prop:omeas-quantile olarak yeniden ispatlar. $F^{-1}$ fonksiyonu azalmayandır, bu yüzden Borel ölçülebilirdir. Değiştirme kuralına göre $\mathbb{P}(F^{-1}(U) \le x) = \mathbb{P}(U \le F(x)) = F(x)$ olur. Madde 2 yeni bir fikir ister ve onu algoritmadan sonra ispatlıyoruz.
 
-::: algorithm alg:pspace-quantile (Bir dağılımdan kantil dönüşümüyle örnek çekin)
+::: algorithm alg:pspace-quantile (Bir dağılımdan kantil dönüşümüyle örnek çekin) {lean="none: checked by the Go tests"}
 1. $(0, 1)$ aralığında düzgün bir $u$ çekin. Üreteç $u = 0$ verirse yeniden çekin.
 2. Dağılım, $x_1 < \cdots < x_m$ değerlerinden ve $c_1 \le \cdots \le c_m = 1$ birikimli toplamlarından oluşan bir tabloysa, $c_i \ge u$ olan en küçük $i$ için $x_i$ değerini çıktı olarak verin.
 3. Dağılım $F$ için bir formülle veriliyorsa $F(a) < u \le F(b)$ olacak şekilde $a < b$ alın. $b - a$ toleranstan büyük olduğu sürece $c$'yi $[a, b]$ aralığının orta noktası yapın. $F(c) \ge u$ ise $b = c$, değilse $a = c$ koyun.

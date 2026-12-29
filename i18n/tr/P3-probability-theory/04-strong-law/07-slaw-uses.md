@@ -1,7 +1,7 @@
 ---
 title: Güçlü yasanın kullanımları
 source: content/P3-probability-theory/04-strong-law/07-slaw-uses.md
-source_hash: "9080ccbe"
+source_hash: "e5e29073"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ \frac{N_t}{t} \to \frac{1}{\mu} \quad \text{hemen hemen kesin olarak, şu lim
 @prop:slaw-iid-truncation gereğince, olasılığı $1$ olan bir $E$ olayı üzerinde $S_n / n \to \mu$ olur. $E$'nin bir noktasını sabitleyin. $\mu > 0$ olduğundan $S_n \to \infty$ olur, bu yüzden $N_t$ sonludur. Her $S_n$ sonludur, bu yüzden $t \ge S_n$ olunca $N_t \ge n$ olur ve $N_t \to \infty$ olur. $N_t$'nin tanımına göre şu geçerlidir:
 $$ S_{N_t} \le t < S_{N_t + 1} , \quad \text{yani} \quad \frac{S_{N_t}}{N_t} \le \frac{t}{N_t} < \frac{S_{N_t + 1}}{N_t + 1} \cdot \frac{N_t + 1}{N_t} $$
 Bu eşitsizlikler $N_t \ge 1$ için geçerlidir. $N_t$ doğal sayılar üzerinden sonsuza ıraksadığı için iki uç da $\mu$'ye yakınsar. Böylece $t / N_t \to \mu$ olur.
+:::
+
+::: lean prop:slaw-renewal
 :::
 
 $1/\mu$ hızı, $T_1$'in dağılımının başka hiçbir özelliğini gerektirmez. $N_t$'nin hızının ötesindeki incelemesi yenileme teorisidir ve P4 bunu geliştirir.
@@ -74,11 +77,14 @@ $$ F_n(x) - F(x) \ge F_n(x_j) - F(x_{j+1}-) \ge F_n(x_j) - F(x_j) - \frac1m . $$
 Böylece $D_n \le R_{n,m} + 1/m$ olur. Burada $R_{n,m}$, $1 \le j \le m - 1$ için $|F_n(x_j) - F(x_j)|$ ve $|F_n(x_j-) - F(x_j-)|$ sayılarının en büyüğüdür. $j = 0$ ve $j = m$ uçları bir şey eklemez, çünkü orada $F_n$ ve $F$ aynıdır. Bunlar sonlu sayıda noktadır, bu yüzden hemen hemen kesin olarak $R_{n,m} \to 0$ olur ve hemen hemen kesin olarak $\limsup_n D_n \le 1/m$ olur. $m = 2, 3, \ldots$ için olayların kesişimini alın.
 :::
 
+::: lean prop:slaw-glivenko-cantelli
+:::
+
 $D_n$ içindeki supremum bütün gerçek $x$ değerleri üzerindendir, ama hesaplaması kolaydır. Sürekli bir $F$ ve sıralanmış $X_{(1)} \le \cdots \le X_{(n)}$ değerleri için fark, $F_n$'nin bir sıçramasında ya da hemen öncesinde en büyüktür. Böylece şu geçerlidir:
 $$ D_n = \max_{1 \le i \le n} \max\Big( \frac{i}{n} - F(X_{(i)}), \; F(X_{(i)}) - \frac{i-1}{n} \Big) . $$
 @alg:slaw-glivenko bunu hesaplar.
 
-::: algorithm alg:slaw-glivenko (Bir ampirik dağılımın sup uzaklığı)
+::: algorithm alg:slaw-glivenko (Bir ampirik dağılımın sup uzaklığı) {lean="none: checked by the Go tests"}
 Örneklemi sıralayın, sonra her sıçramadan önceki ve sonraki en büyük farkı alın.
 
 ```go file=examples/P3/series/series.go region=glivenko
@@ -126,7 +132,7 @@ Oranlar yaklaşık $-1$ ile $1$ arasında kalır. Bir değer, $-1.047$, biraz d�
 Hilesiz işaretlerin on tohumlu yolu için $S_n / \sqrt{2 n \log \log n}$ oranı, $n$ $10^2$'den $10^6$'ya kadar olmak üzere $\log_{10} n$'ye karşı, $\pm 1$ doğrularıyla (kesikli). Yollar çoğu zaman bandın içinde kalır. Birkaçı bir süre $\pm 1$'i aşar ve teorem sonlu $n$ için buna izin verir.
 :::
 
-::: proposition prop:slaw-lil (Yinelenmiş logaritma yasası)
+::: proposition prop:slaw-lil (Yinelenmiş logaritma yasası) {lean="none: the book states the law here without a proof, and Mathlib does not have it"}
 $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun, ortalaması $0$ ve varyansı $\sigma^2 \in (0, \infty)$ olsun. O zaman hemen hemen kesin olarak şunlar geçerlidir:
 $$ \limsup_{n \to \infty} \frac{S_n}{\sqrt{2 \sigma^2 n \log \log n}} = 1 , \qquad \liminf_{n \to \infty} \frac{S_n}{\sqrt{2 \sigma^2 n \log \log n}} = -1 . $$
 :::

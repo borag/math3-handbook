@@ -1,7 +1,7 @@
 ---
 title: Kronecker lemması ve Kolmogorov güçlü yasası
 source: content/P3-probability-theory/04-strong-law/05-slaw-kolmogorov.md
-source_hash: "57b8575e"
+source_hash: "f00bf7fc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ \Big| \sum_{k \le n} w_k (u_{k-1} - u) \Big| \le \frac{b_K}{b_n} B + \varepsi
 ve $b_n \to \infty$ olduğundan sağ taraf yeterince büyük $n$ için $2\varepsilon$'dan küçüktür.
 :::
 
+::: lean lem:slaw-kronecker
+:::
+
 İspat, sabit tutulan her terimin ağırlığı $0$'a yakınsadığında, $w_k$ ağırlıklı bir ortalamanın limiti koruduğunu gösterir. Bu sonuca **Kronecker lemması** (Kronecker's lemma) denir. @fig:slaw-kronecker içindeki ağırlıklar, $w_k = 1/n$ olan $b_k = k$ durumudur.
 
 ## Kolmogorov güçlü yasası
@@ -49,6 +52,9 @@ O zaman hemen hemen kesin olarak $\frac1n \sum_{k \le n} (X_k - \mathbb{E}[X_k])
 
 ::: proof
 $(X_k - \mathbb{E}[X_k])/k$ değişkenleri bağımsızdır, ortalamaları $0$'dır ve varyansları $\operatorname{Var}(X_k)/k^2$'dir. Bu varyansların toplamı sonludur, bu yüzden $\sum_k (X_k - \mathbb{E}[X_k])/k$ serisi @thm:slaw-variance-series gereğince hemen hemen kesin yakınsar. Bu olay üzerinde, $b_k = k$ ve $x_k = X_k - \mathbb{E}[X_k]$ ile @lem:slaw-kronecker istenen sonucu verir.
+:::
+
+::: lean thm:slaw-kolmogorov
 :::
 
 Bu teoreme **Kolmogorov güçlü yasası** (Kolmogorov's strong law) denir. Değişkenlerin aynı dağılımlı olmasını gerektirmez ve varyanslar büyüyebilir.

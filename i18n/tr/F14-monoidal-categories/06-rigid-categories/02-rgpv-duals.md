@@ -1,7 +1,7 @@
 ---
 title: Dual nesneler
 source: content/F14-monoidal-categories/06-rigid-categories/02-rgpv-duals.md
-source_hash: "c3a4959a"
+source_hash: "d22cc7a3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Bunların tersleri $k \mapsto (1_Z \otimes \operatorname{ev}_X) \circ (k \otimes
 
 ::: proof
 @thm:adj-unit-counit teoremini kullanırız. $L = - \otimes X$ ve $R = - \otimes X^*$ için $\eta_A = 1_A \otimes \operatorname{coev}_X \colon A \to A \otimes X \otimes X^*$ ve $\varepsilon_Z = 1_Z \otimes \operatorname{ev}_X \colon Z \otimes X^* \otimes X \to Z$ olsun. Yer değiştirme yasası gereğince bunlar doğaldır. Üçgen özdeşliklerinin iki bileşkesi şunlardır:
-$$ \varepsilon_{A \otimes X} \circ (\eta_A \otimes 1_X) = 1_A \otimes \bigl( (1_X \otimes \operatorname{ev}_X) (\operatorname{coev}_X \otimes 1_X) \bigr) , \qquad (\varepsilon_Z \otimes 1_{X^*}) \circ \eta_{Z \otimes X^*} = 1_Z \otimes \bigl( (\operatorname{ev}_X \otimes 1_{X^*}) (1_{X^*} \otimes \operatorname{coev}_X) \bigr) . $$
+$$ \begin{aligned} \varepsilon_{A \otimes X} \circ (\eta_A \otimes 1_X) &= 1_A \otimes \bigl( (1_X \otimes \operatorname{ev}_X) (\operatorname{coev}_X \otimes 1_X) \bigr) , \\ (\varepsilon_Z \otimes 1_{X^*}) \circ \eta_{Z \otimes X^*} &= 1_Z \otimes \bigl( (\operatorname{ev}_X \otimes 1_{X^*}) (1_{X^*} \otimes \operatorname{coev}_X) \bigr) . \end{aligned} $$
 @eq:rgpv-zigzag gereğince her ikisi de birim morfizmadır. $L = X^* \otimes -$ ve $R = X \otimes -$ için $\eta_B = \operatorname{coev}_X \otimes 1_B$ ve $\varepsilon_C = \operatorname{ev}_X \otimes 1_C$ olsun. Şimdi $\varepsilon L \circ L \eta$, @eq:rgpv-zigzag içindeki ikinci denklemin $1_B$ ile, $R \varepsilon \circ \eta R$ ise birincinin $1_C$ ile tensör çarpımıdır. @thm:adj-unit-counit teoreminin birebir eşlemeleri, iddia edilenlerdir.
 :::
 

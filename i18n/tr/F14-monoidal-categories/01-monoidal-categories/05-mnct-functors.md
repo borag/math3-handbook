@@ -1,7 +1,7 @@
 ---
 title: Funktörler ve dönüşümler
 source: content/F14-monoidal-categories/01-monoidal-categories/05-mnct-functors.md
-source_hash: "6467eb26"
+source_hash: "e6cfb266"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ $F$ ve $G$ güçlü ise $G \circ F$ güçlüdür. $(F, \psi, \psi_0)$ ve $(G, \p
 $\chi$ ailesi, doğal dönüşümlerin bir bileşkesi olarak doğaldır. Üç çarpan için $\alpha_{F(A), F(B), F(C)}$ yerine $\alpha'$ ve $\alpha_{GF(A), GF(B), GF(C)}$ yerine $\alpha''$ yazarız. $\gamma$'nın $\varphi_{A, B}$ ve $1_{F(C)}$ için doğallığı, $G(\varphi_{A, B}) \otimes 1$ dönüşümünü $\gamma$'nın soluna taşımamızı sağlar:
 $$ \begin{aligned} GF(\alpha) \circ \chi_{A \otimes B, C} \circ (\chi_{A, B} \otimes 1) &= G\bigl( F(\alpha) \circ \varphi_{A \otimes B, C} \circ (\varphi_{A, B} \otimes 1) \bigr) \circ \gamma_{F(A) \otimes F(B), F(C)} \circ (\gamma_{F(A), F(B)} \otimes 1) \\ &= G\bigl( \varphi_{A, B \otimes C} \circ (1 \otimes \varphi_{B, C}) \bigr) \circ G(\alpha') \circ \gamma_{F(A) \otimes F(B), F(C)} \circ (\gamma_{F(A), F(B)} \otimes 1) \\ &= G\bigl( \varphi_{A, B \otimes C} \circ (1 \otimes \varphi_{B, C}) \bigr) \circ \gamma_{F(A), F(B) \otimes F(C)} \circ (1 \otimes \gamma_{F(B), F(C)}) \circ \alpha'' \\ &= \chi_{A, B \otimes C} \circ (1 \otimes \chi_{B, C}) \circ \alpha'' . \end{aligned} $$
 İkinci adım $F$ için @eq:mnct-lax-assoc eşitliğidir, üçüncü adım $G$ için aynı eşitliktir, son adım ise $\gamma$'nın $1$ ve $\varphi_{B, C}$ için doğallığıdır. Birim için, $\gamma$'nın $\varphi_0$ için doğallığı ile $F$ ve $G$ için @eq:mnct-lax-unit eşitlikleri şunu verir:
-$$ GF(\lambda_A) \circ \chi_{I, A} \circ (\chi_0 \otimes 1) = G\bigl( F(\lambda_A) \circ \varphi_{I, A} \circ (\varphi_0 \otimes 1) \bigr) \circ \gamma_{I, F(A)} \circ (\gamma_0 \otimes 1) = G(\lambda_{F(A)}) \circ \gamma_{I, F(A)} \circ (\gamma_0 \otimes 1) = \lambda_{GF(A)} . $$
+$$ \begin{aligned} GF(\lambda_A) \circ \chi_{I, A} \circ (\chi_0 \otimes 1) &= G\bigl( F(\lambda_A) \circ \varphi_{I, A} \circ (\varphi_0 \otimes 1) \bigr) \circ \gamma_{I, F(A)} \circ (\gamma_0 \otimes 1) \\ &= G(\lambda_{F(A)}) \circ \gamma_{I, F(A)} \circ (\gamma_0 \otimes 1) = \lambda_{GF(A)} . \end{aligned} $$
 $\rho$ için eşitlik, çarpanların yerleri değiştirilerek aynı şekilde elde edilir. Bütün dönüşümler izomorfizma ise $\chi$ ve $\chi_0$ da izomorfizmadır. Oplax durum, karşıt kategoriler için gevşek durumdur.
 :::
 

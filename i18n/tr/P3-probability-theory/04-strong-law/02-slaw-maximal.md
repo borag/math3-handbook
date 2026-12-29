@@ -1,7 +1,7 @@
 ---
 title: Kolmogorov maksimal eşitsizliği
 source: content/P3-probability-theory/04-strong-law/02-slaw-maximal.md
-source_hash: "eed16072"
+source_hash: "a964778f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $\lambda = 2$ için maksimum düzeye $\frac12$ olasılıkla ulaşır, oysa $\mat
 ::: theorem thm:slaw-maximal (Kolmogorov maksimal eşitsizliği)
 $X_1, \ldots, X_n$ ortalaması $0$ ve sonlu varyansları olan bağımsız rastgele değişkenler olsun ve $S_k = X_1 + \cdots + X_k$ olsun. O zaman her $\lambda > 0$ için
 $$ \mathbb{P}\Big( \max_{k \le n} |S_k| \ge \lambda \Big) \le \frac{\operatorname{Var}(S_n)}{\lambda^2} = \frac{1}{\lambda^2} \sum_{k \le n} \operatorname{Var}(X_k) . $$
+:::
+
+::: lean thm:slaw-maximal
 :::
 
 İspatın fikri, yolu $(-\lambda, \lambda)$ bandından ilk çıktığı $\tau$ anında durdurmaktır. @fig:slaw-maximal içindeki resim bunu gösterir. Bu anda $|S_\tau| \ge \lambda$ olur ve ondan sonra yol, geçmişten bağımsız artışlarla devam eder. Böylece ortalamada $S_n^2$, en az $S_\tau^2$ kadardır.
@@ -79,6 +82,9 @@ $$ \mathbb{P}(S_n \ge \lambda) \ge \sum_{k \le n} \mathbb{P}(\tau = k) \, \mathb
 İkinci eşitsizlik için $|S_k| \ge \lambda$ olan ilk $k$ değerini ve $S_n - S_k$ toplamının $S_k$ ile aynı işarette ya da $0$ olması olayını kullanın.
 :::
 
+::: lean prop:slaw-levy-inequality
+:::
+
 ::: example ex:slaw-levy-signs (On altı işaret için Lévy eşitsizliği)
 $16$ hilesiz işaret için program $2^{16}$ yolu sayar. $\lambda = 2, 4, 6$ için $\mathbb{P}(\max_{k \le 16} S_k \ge \lambda) = 0.6291, 0.3323, 0.1435$ bulur, $2 \, \mathbb{P}(S_{16} \ge \lambda)$ ise $0.8036, 0.4545, 0.2101$'dir. Hilesiz işaretlerde, ispattaki $\tau$ anından sonra yolun yansıtılması, $\lambda \ge 1$ doğal sayıları için $\mathbb{P}(\max_{k \le n} S_k \ge \lambda) = \mathbb{P}(S_n \ge \lambda) + \mathbb{P}(S_n > \lambda)$ verir. Böylece sınır yalnızca $\mathbb{P}(S_n = \lambda)$ terimini kaybeder.
 :::
@@ -97,6 +103,9 @@ $\tau$, $|S_k| > \lambda$ olan ilk $k \le n$ olsun. Böyle bir $k$ yoksa $\tau =
 $S_T$'nin karesini alın ve ortalamasını alın. $j < k$ için $X_j \mathbf{1}\{\tau \ge j\} \mathbf{1}\{\tau \ge k\}$ terimi $X_1, \ldots, X_{k-1}$'in bir fonksiyonudur ve $X_k$'nın ortalaması $0$'dır, bu yüzden çapraz terimler yok olur. Böylece şu geçerlidir:
 $$ \mathbb{E}[S_T^2] = \sum_{k \le n} \mathbb{E}[X_k^2] \, \mathbb{P}(\tau \ge k) \ge \operatorname{Var}(S_n) \, \mathbb{P}(\tau > n) . $$
 $\tau > n$ ise $|S_T| = |S_n| \le \lambda$ olur. $\tau = k \le n$ ise $|S_{k-1}| \le \lambda$ ve $|X_k| \le c$ olur, dolayısıyla $|S_T| \le \lambda + c$ olur. Böylece $\mathbb{E}[S_T^2] \le (\lambda + c)^2$ olur ve $\{\tau > n\}$, lemmadaki olaydır.
+:::
+
+::: lean lem:slaw-lower-maximal
 :::
 
 ::: example ex:slaw-stay-band (Bir bantta kalmak)

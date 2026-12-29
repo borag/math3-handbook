@@ -1,7 +1,7 @@
 ---
 title: Düzgün integrallenebilirlik
 source: content/P3-probability-theory/02-expectation-integral/04-pexp-ui.md
-source_hash: "18a82a89"
+source_hash: "6fb69a14"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Bu, N6'daki tanımdır (@def:mct-uniformly-integrable) ve bir olasılık uzayı 
 $K$ düzeyine karşı en büyük kuyruk ortalaması $\sup_n \mathbb{E}[|X_n| \mathbf{1}\{|X_n| > K\}]$. $n \, \mathbf{1}\{U < 1/n\}$ sivri uçlarında $1$'de kalır. $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$ daha küçük sivri uçlarında $1/K$ gibi düşer. Tek bir üstel değişken için $(K + 1) e^{-K}$'dir. Noktalar, @ex:pexp-ui-three-families örneğindeki simülasyon değerleridir.
 :::
 
-::: algorithm alg:pexp-ui-tail (Ampirik kuyruk ortalaması)
+::: algorithm alg:pexp-ui-tail (Ampirik kuyruk ortalaması) {lean="none: checked by the Go tests"}
 Girdi: bir $X$ rastgele değişkeninin $x_1, \ldots, x_m$ örneklemi ve bir $K \ge 0$ düzeyi.
 
 1. $s = 0$ alın.
@@ -111,6 +111,9 @@ $G$ dışbükey ve azalmayan seçilebilir.
 Koşulun yeterli olduğunu ispatlıyoruz. Dışbükey bir $G$ ile gerekliliği @exr:pexp-vallee-poussin-converse alıştırmasında istenir. $C = \sup_i \mathbb{E}[G(|X_i|)]$ olsun ve $M > 0$ sabitleyin. Her $x > K$ için $G(x) \ge M x$ olacak şekilde $K$ seçin. $\{|X_i| > K\}$ olayında $|X_i| \le G(|X_i|)/M$ olur, bu yüzden her $i$ için şu eşitsizlik geçerlidir:
 $$ \mathbb{E}\big[|X_i| \mathbf{1}\{|X_i| > K\}\big] \le \frac{\mathbb{E}[G(|X_i|)]}{M} \le \frac{C}{M} $$
 $M$ keyfî olduğundan kuyruk ortalamaları düzgün olarak $0$'a yakınsar.
+:::
+
+::: lean thm:pexp-vallee-poussin
 :::
 
 @fig:pexp-vallee-poussin içindeki resim, testi iki sivri uç ailesi için gösterir. $G(x) = x \log(1 + x)$ için $n \, \mathbf{1}\{U < 1/n\}$ sivri uçları $\mathbb{E}[G(X_n)] = \log(1 + n)$ verir ve bu sınırlı değildir. Ölçüt daha fazlasını söyler: $G(x)/x \to \infty$ olan hiçbir $G$ fonksiyonunun bu ailede sınırlı ortalamaları yoktur. Daha küçük sivri uçlar $G(x) = x^2$ ile testi geçer.

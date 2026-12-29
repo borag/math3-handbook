@@ -1,7 +1,7 @@
 ---
 title: "İki yolla hareket ettirilen dokuz nokta"
 source: content/A15-finite-group-theory/06-frobenius-groups/01-frbg-opening.md
-source_hash: "5b7b084c"
+source_hash: "2389485b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 Birinci grup iyi bilinir. $a \ne 0$ olan bütün $x \mapsto ax + b$ dönüşümlerinden oluşur. İkinci grupta dönüşümün biçimi $a$'ya bağlıdır.
 
 $$
-G_1 = \{x \mapsto ax + b : a, b \in \mathbb{F}_9, \ a \ne 0\}, \qquad G_2 = \{x \mapsto ax + b : a \text{ bir kare}\} \cup \{x \mapsto ax^3 + b : a \text{ kare değil}\} .
+\begin{aligned} G_1 &= \{x \mapsto ax + b : a, b \in \mathbb{F}_9, \ a \ne 0\}, \\ G_2 &= \{x \mapsto ax + b : a \text{ bir kare}\} \cup \{x \mapsto ax^3 + b : a \text{ kare değil}\} . \end{aligned}
 $$ {#eq:frbg-two-groups}
 
 $G_2$'de de $a$ sayısı 0 değildir. Küp alma cismin bir otomorfizmasıdır, çünkü karakteristik 3'te $(x + y)^3 = x^3 + y^3$'tür. Ayrıca bütün $x$'ler için $x^9 = x$'tir.

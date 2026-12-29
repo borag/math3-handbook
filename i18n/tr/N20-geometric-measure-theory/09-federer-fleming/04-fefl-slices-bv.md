@@ -1,7 +1,7 @@
 ---
 title: Bir izdüşümle alınan dilimler
 source: content/N20-geometric-measure-theory/09-federer-fleming/04-fefl-slices-bv.md
-source_hash: "4e0e3359"
+source_hash: "956b8be1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ $$ T_y = \sum_{x \in E, \, \pi(x) = y} \operatorname{sgn} \langle dx^I, \tau(x) 
 
 ::: proof
 $\langle dx^I, \tau(x) \rangle$ sayısı, $\pi$'nin $T_xE$'nin bir ortonormal tabanı üzerindeki determinantıdır, dolayısıyla mutlak değeri $J^E \pi(x)$ Jacobi determinantıdır. @thm:rcfb-coarea teoreminden $k = m$ ile
-$$ T( (\psi \circ \pi) \, \varphi \, dx^I ) = \int_E (\psi \circ \pi) \, \varphi \, \operatorname{sgn} \langle dx^I, \tau \rangle \, \theta \, J^E \pi \, d\mathcal{H}^m = \int_{\mathbb{R}^m} \psi(y) \sum_{x \in E, \, \pi(x) = y} \varphi(x) \operatorname{sgn} \langle dx^I, \tau(x) \rangle \, \theta(x) \, dy . $$
+$$ \begin{aligned} T( (\psi \circ \pi) \, \varphi \, dx^I ) &= \int_E (\psi \circ \pi) \, \varphi \, \operatorname{sgn} \langle dx^I, \tau \rangle \, \theta \, J^E \pi \, d\mathcal{H}^m \\ &= \int_{\mathbb{R}^m} \psi(y) \sum_{x \in E, \, \pi(x) = y} \varphi(x) \operatorname{sgn} \langle dx^I, \tau(x) \rangle \, \theta(x) \, dy . \end{aligned} $$
 İşaretin ve $\varphi$'nin yerine $1$ konursa $y$ üzerinden integral en çok $\mathbf{M}(T)$ olur. Dolayısıyla hemen her $y$ için $\theta(x)$'lerin toplamı sonludur ve sonlu sayıda $x$ vardır. İddia, @thm:fefl-slices-bv teoreminin 1. maddesindeki biriciklikten çıkar.
 :::
 

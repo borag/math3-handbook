@@ -1,7 +1,7 @@
 ---
 title: Borel ve Cantelli lemmaları
 source: content/P3-probability-theory/03-independence-zero-one/04-indep-borel-cantelli.md
-source_hash: "1662dc17"
+source_hash: "2404f155"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ $$ \operatorname{Var}(N_n) = \sum_{k \le n} \mathbb{P}(A_k) \big(1 - \mathbb{P}(
 Böylece $\operatorname{Var}(N_n) / m_n^2 \le 1 / m_n \to 0$ olur ve madde 1 uygulanır.
 :::
 
+::: lean thm:indep-borel-cantelli-pairwise
+:::
+
 Madde 1 hiçbir bağımsızlık istemez; yalnızca $N_n$ sayısının ortalamasına yakın olmasını ister. @ex:indep-run-events örneğinde program, $c = 0.8$ için sayının kesin varyansını hesaplar. $\operatorname{Var}(N_n) / m_n^2$ oranı $n = 10^3$'te $0.228$, $n = 10^4$'te $0.141$ ve $n = 10^5$'te $0.087$'dir ve $0$'a düşer. Sıradaki önerme bunu ispatlar.
 
 ::: proposition prop:indep-runs-io (Uzunluğu $c \log_2 n$ olan seriler)
@@ -70,6 +73,9 @@ $c > 1$ için $\sum_n \mathbb{P}(A_n) \le \sum_n n^{-c} < \infty$ olur ve @thm:b
 $c < 1$ olsun. $A_k$ olayı $[k, k + r_k - 1]$ penceresindeki atışlara bağlıdır. $j, k \le n$ için uzunluklar en çok $r_n$'dir, bu yüzden $|j - k| \ge r_n$ olan iki pencere ayrıktır. O zaman $A_j$ ve $A_k$, @thm:indep-grouping gereğince bağımsızdır ve $\operatorname{Cov}(\mathbf{1}_{A_j}, \mathbf{1}_{A_k}) = 0$ olur. Öbür ikililer için $\operatorname{Cov}(\mathbf{1}_{A_j}, \mathbf{1}_{A_k}) \le \mathbb{P}(A_j \cap A_k) \le \mathbb{P}(A_k)$ olur. Her $k$ için $|j - k| < r_n$ olan en çok $2 r_n - 1$ indis $j$ vardır, bu yüzden şu eşitsizlik geçerlidir:
 $$ \operatorname{Var}(N_n) = \sum_{j, k \le n} \operatorname{Cov}(\mathbf{1}_{A_j}, \mathbf{1}_{A_k}) \le (2 r_n - 1) \, m_n . $$
 Ortalama $n$'nin bir kuvveti gibi büyür: $m_n \ge \frac12 \sum_{k=2}^{n} k^{-c} \ge \frac12 \int_2^{n} t^{-c} \, dt$ ve bu, büyük $n$ için en az $n^{1-c}$'nin bir sabitle çarpımı kadardır. Ayrıca $r_n \le c \log_2 n + 1$'dir. Böylece $\operatorname{Var}(N_n) / m_n^2 \le (2 r_n - 1) / m_n \to 0$ olur ve @thm:indep-borel-cantelli-pairwise teoreminin madde 1'i uygulanır.
+:::
+
+::: lean prop:indep-runs-io
 :::
 
 ## En uzun seri
@@ -92,7 +98,10 @@ Büyük $n$ için $2^{-\ell} \ge n^{-(1 - \varepsilon)} / 2$ ve $\lfloor n/\ell 
 $j = 2, 3, \ldots$ için $\varepsilon = 1/j$ alın; olasılığı $1$ olan olayların sayılabilir kesişiminin olasılığı $1$'dir.
 :::
 
-::: algorithm alg:indep-longest-run (En uzun tura serisi)
+::: lean prop:indep-longest-run
+:::
+
+::: algorithm alg:indep-longest-run (En uzun tura serisi) {lean="none: checked by the Go tests"}
 Girdi: her biri tura ya da yazı olan $x_1, \ldots, x_n$ atışları.
 
 1. $\mathit{best} = 0$ ve $\mathit{cur} = 0$ alın.

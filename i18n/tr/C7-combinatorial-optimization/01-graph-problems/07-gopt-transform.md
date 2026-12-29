@@ -1,7 +1,7 @@
 ---
 title: Bir problemin içinde başka bir problem
 source: content/C7-combinatorial-optimization/01-graph-problems/07-gopt-transform.md
-source_hash: "0c884cc9"
+source_hash: "94aba868"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $xy = 5$, $yz = 4$ ve $xz = 3$ ağırlıklı bir $x, y, z$ üçgeniyle başlayı
 ::: proposition prop:gopt-matching-transform (En büyük ağırlık ve mükemmel eşlemeler) {lean="none: Mathlib has no matchings with weights"}
 1. $G$'nin $n$ köşesi ve $w(e)$ ağırlıklı $m$ ayrıtı olsun. $G_2$, $G$'nin iki kopyasından ve her $v$ köşesinden $v'$ kopyasına giden bir $vv'$ ayrıtından oluşsun. Birinci kopyanın bir $e$ ayrıtının maliyeti $-w(e)$, bütün öbür ayrıtların maliyeti 0'dır. O zaman $G_2$'nin $2n$ köşesi, $2m + n$ ayrıtı ve bir mükemmel eşlemesi vardır ve şu geçerlidir:
 $$
-\min \{ \text{bir mükemmel eşlemenin maliyeti; çizge: } G_2 \} = - \max \{ w(M) : M \text{ bir eşlemedir; çizge: } G \} .
+\begin{aligned} & \min \{ \text{bir mükemmel eşlemenin maliyeti; çizge: } G_2 \} \\ & \qquad = - \max \{ w(M) : M \text{ bir eşlemedir; çizge: } G \} . \end{aligned}
 $$
 Optimal bir mükemmel eşlemenin birinci kopyadaki ayrıtları, $G$'nin en büyük ağırlıklı bir eşlemesini oluşturur.
 2. $G$'nin $n$ köşesi ve $c(e)$ maliyetli ayrıtları olsun. $K = 1 + \sum_{e} \lvert c(e) \rvert$ olsun ve her ayrıta $K - c(e)$ ağırlığını verin. $M$ en büyük ağırlıklı bir eşleme olsun. $M$'nin $n / 2$ ayrıtı varsa bu, en küçük maliyetli bir mükemmel eşlemedir. Aksi hâlde $G$'nin mükemmel eşlemesi yoktur.

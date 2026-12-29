@@ -1,7 +1,7 @@
 ---
 title: Üç seri teoremi
 source: content/P3-probability-theory/04-strong-law/04-slaw-three-series.md
-source_hash: "95f148db"
+source_hash: "69f5da99"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Ağır kuyruklu bir dağılımın, bir buçuk serbestlik dereceli bir Student da
 
 ## Teorem
 
-::: theorem thm:slaw-three-series (Kolmogorov'un üç seri teoremi)
+::: theorem thm:slaw-three-series (Kolmogorov'un üç seri teoremi) {lean="none: this library has only one direction, that the sum converges almost surely when the three series converge, not the converse"}
 $X_1, X_2, \ldots$ bağımsız olsun, $c > 0$ olsun ve $Y_n = X_n \mathbf{1}\{|X_n| \le c\}$ olsun. O zaman ancak ve ancak şu üç serinin
 $$ \text{(i)} \ \sum_n \mathbb{P}(|X_n| > c) , \qquad \text{(ii)} \ \sum_n \mathbb{E}[Y_n] , \qquad \text{(iii)} \ \sum_n \operatorname{Var}(Y_n) $$
 hepsi yakınsıyorsa $\sum_n X_n$ hemen hemen kesin yakınsar. Bunlardan biri ıraksarsa $\sum_n X_n$ hemen hemen kesin ıraksar.
@@ -67,7 +67,7 @@ $$ \sum_n \Big( \mathbb{P}(X_n > 1) + \mathbb{E}[X_n \mathbf{1}\{X_n \le 1\}] \B
 Kısacası, ancak ve ancak $\sum_n \mathbb{E}[\min(X_n, 1)] < \infty$ ise hemen hemen kesin olarak $\sum_n X_n < \infty$ olur.
 :::
 
-::: algorithm alg:slaw-three-series (Kesikli bir dağılımın üç serisi)
+::: algorithm alg:slaw-three-series (Kesikli bir dağılımın üç serisi) {lean="none: checked by the Go tests"}
 Her $n$ için değerleri ve olasılıklarıyla verilen bir dağılım için program, @thm:slaw-three-series içindeki üç seriyi $c$ düzeyinde $N$'ye kadar toplar. Her terim kesindir, bu yüzden tek hata $N$'nin ötesindeki kuyruktur. Test bunu, ilk iki serinin $0$, üçüncünün $\sum_n n^{-2} = \pi^2/6$ olduğu $\pm 1/n$ terimleri üzerinde kontrol eder.
 
 ```go file=examples/P3/series/series.go region=three

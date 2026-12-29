@@ -1,12 +1,12 @@
 ---
 title: Fenchel dualitesi
 source: content/C4-optimization/04-lagrange-duality/06-ldual-fenchel.md
-source_hash: "f38de433"
+source_hash: "60b04224"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birçok problem, biri veriye, öteki cevabın yapısına karşılık gelen iki dışbükey fonksiyonun toplamıdır. Cezalı en küçük kareler buna bir örnektir. W. Fenchel 1949'da bu tür toplamlar için, Lagrange fonksiyonu yerine eşlenikleri kullanan bir dual verdi [@fenchel1949]. Bu, Lagrange dualitesinin özel bir hâlidir ve ispatı tek bir yerine koymadır.
+Birçok problem, biri veriye, öteki cevabın yapısına karşılık gelen iki dışbükey fonksiyonun toplamıdır. Cezalı en küçük kareler buna bir örnektir. W. Fenchel 1951 tarihli derslerinde bu tür toplamlar için, Lagrange fonksiyonu yerine eşlenikleri kullanan bir dual verdi [@fenchel1953]. Bu, Lagrange dualitesinin özel bir hâlidir ve ispatı tek bir yerine koymadır.
 
 ## Teorem
 

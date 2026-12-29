@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/P5-information-theory/11-rate-distortion/solutions.md
-source_hash: "f598bda6"
+source_hash: "0b719df3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -190,7 +190,7 @@ Bu alıştırmayı bu bölüm için hazırladık, bir kitaptan almadık.
 1. 3 ve 4 cevaplarının ortalaması $\frac{2 + 1 + 0 + 1 + 2 + 3}6 = 1.5$'tir. 2 ve 5 cevaplarınınki $\frac{11}6$, 1 ve 6 cevaplarınınki $\frac{15}6$'dır. Demek ki $D_{\max} = 1.5$'tir.
 2. $A(s)$ için iki sınırın farkı en çok $10^{-7}$ olduğunda dururuz. $(D, R)$ noktaları $(1.4142, 0.0213)$, $(1.0000, 0.3333)$ ve $(0.4222, 1.1419)$'dur. $-1$ eğimi için dağılım yavaş yakınsar ve $D$ ile $R$ sayıları $A(s)$'den daha az kesindir. Yaklaşık üç basamağa kadar doğrudurlar. $-\frac12$ eğimi için yalnızca 3 ve 4 cevapları ortaya çıkar.
 3. $r = (0, \frac13, \frac16, \frac16, \frac13, 0)$ ve $2^{-s} = \frac12$ olsun. $x = 1$ için $Z_r = \frac16 + \frac1{24} + \frac1{48} + \frac1{48} = \frac14$, $x = 2$ için $\frac13 + \frac1{12} + \frac1{24} + \frac1{24} = \frac12$, $x = 3$ için $\frac16 + \frac16 + \frac1{12} + \frac1{12} = \frac12$ elde ederiz. Öteki üç değer simetriden çıkar. Çarpanlar şunlardır:
-$$ c_r(1) = \frac16 \Big( 4 + 1 + \frac12 + \frac14 + \frac18 + \frac18 \Big) = 1 , \quad c_r(2) = \frac16 \Big( 2 + 2 + 1 + \frac12 + \frac14 + \frac14 \Big) = 1 , \quad c_r(3) = \frac16 \Big( 1 + 1 + 2 + 1 + \frac12 + \frac12 \Big) = 1 . $$
+$$ \begin{aligned} c_r(1) &= \frac16 \Big( 4 + 1 + \frac12 + \frac14 + \frac18 + \frac18 \Big) = 1 , \\ c_r(2) &= \frac16 \Big( 2 + 2 + 1 + \frac12 + \frac14 + \frac14 \Big) = 1 , \\ c_r(3) &= \frac16 \Big( 1 + 1 + 2 + 1 + \frac12 + \frac12 \Big) = 1 . \end{aligned} $$
 Simetri gereğince bütün çarpanlar 1'dir, demek ki $r$ en iyisidir (@thm:ratd-kkt). O zaman $A(1) = \frac{2 \cdot 2 + 4 \cdot 1}6 = \frac43$'tür. $W^r$ kanalının ortalama bozulmaları $x = 1, 2, 3$ için $\frac{19}{12}$, $\frac7{12}$, $\frac56$'dır. Bu üçünün ortalaması 1'dir. Demek ki $R(1) = \frac43 - 1 = \frac13$'tür.
 :::
 
