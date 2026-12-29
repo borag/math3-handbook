@@ -107,7 +107,7 @@ $0 \le r < \min(p, q)$ olmak üzere $M_r$, rankı en çok $r$ olan karmaşık $p
 
 ::: exercise exr:aset-growth {level=4 source=demailly2012}
 $1 \le d < n$ olsun ve $z' \in \mathbb{C}^d$ ile $z = (z', z'')$ yazın. $A \ne \emptyset$, $\mathbb{C}^n$'de saf boyutu $d$ olan ve $C$ ile $N$ sabitleriyle
-$$ |z''| \le C(1 + |z'|)^N \text{, bütün şunlar için: } z \in A $$
+$$ |z''| \le C(1 + |z'|)^N \text{, her nokta için: } z \in A $$
 eşitsizliğini sağlayan bir analitik küme olsun. $A$'nın sonlu sayıda polinomun ortak sıfırlarının kümesi olduğunu gösterin. Şu adımları kullanın.
 
 1. $A \to \mathbb{C}^d$ izdüşümü sonlu bir dönüşümdür ve örtendir.

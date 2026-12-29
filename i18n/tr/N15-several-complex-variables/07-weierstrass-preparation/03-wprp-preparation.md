@@ -29,7 +29,7 @@ $f_1, \dots, f_m$, $z_n$'ye göre düzenli filizler olsun.
 :::
 
 ::: proof
-1. $f_j(0, \cdot)$ fonksiyonları özdeş olarak $0$ değildir, dolayısıyla sıfırları yalıtılmıştır (@prop:cif-zeros-isolated). $\rho_0$'ı o kadar küçük seçin ki bütün $f_j$'ler $|z_n| \le \rho_0$ olan $(0, z_n)$ noktalarının yakınında holomorf olsun ve orada $z_n = 0$ dışında sıfırları olmasın. $\rho \le \rho_0$ olsun. Bütün $f_j$'lerin holomorf olduğu küme, kompakt $\{0\} \times \bar D(0, \rho)$ kümesinin açık bir komşuluğudur. Hiçbir $f_j$'nin $0$ olmadığı küme, $\{0\} \times \partial D(0, \rho)$'nun açık bir komşuluğudur. $K$ kompakt olmak üzere $\{0\} \times K$'yi içeren bir açık küme, bir $\delta > 0$ için $\{|z_j| \le \delta \text{, şunlar için: } j < n\} \times K$'yi içerir. Son ifade tanımdan açıktır.
+1. $f_j(0, \cdot)$ fonksiyonları özdeş olarak $0$ değildir, dolayısıyla sıfırları yalıtılmıştır (@prop:cif-zeros-isolated). $\rho_0$'ı o kadar küçük seçin ki bütün $f_j$'ler $|z_n| \le \rho_0$ olan $(0, z_n)$ noktalarının yakınında holomorf olsun ve orada $z_n = 0$ dışında sıfırları olmasın. $\rho \le \rho_0$ olsun. Bütün $f_j$'lerin holomorf olduğu küme, kompakt $\{0\} \times \bar D(0, \rho)$ kümesinin açık bir komşuluğudur. Hiçbir $f_j$'nin $0$ olmadığı küme, $\{0\} \times \partial D(0, \rho)$'nun açık bir komşuluğudur. $K$ kompakt olmak üzere $\{0\} \times K$'yi içeren bir açık küme, bir $\delta > 0$ için $\{|z_j| \le \delta \text{, her indis için: } j < n\} \times K$'yi içerir. Son ifade tanımdan açıktır.
 2. Sıfırların sayısı şudur:
 $$ N(z') = \frac{1}{2\pi i} \oint_{|\zeta| = \rho} \frac{\partial_n f(z', \zeta)}{f(z', \zeta)} \, d\zeta , $$ {#eq:wprp-number}
 Bu, @thm:argp-power-sums gereğince çıkar. İntegrali alınan fonksiyon kompakt $\bar P' \times \partial D$ kümesi üzerinde süreklidir, dolayısıyla $N$, $\bar P'$ üzerinde süreklidir. Yalnızca tam sayı değerleri alır ve $\bar P'$ bağlantılıdır. Demek ki $N(z') = N(0) = k$'dir.
@@ -75,7 +75,7 @@ $f(z', z_n)$ 1. mertebeden düzenliyse $W = z_n - h(z')$'dir ve $f = 0$, holomor
 $$ \frac{s^2}{2} = -z . $$
 $w = \omega(s)$ ters fonksiyonu $s = 0$ yakınında holomorftur. $s$, $s^2 = -2z$'nin bir çözümü ise iki sıfır $\omega(s)$ ve $\omega(-s)$'dir. $\omega$'yı $\omega' (e^{\omega} - 1) = s$ eşitliğinden terim terim buluruz:
 $$ \omega(s) = s - \frac{s^2}{6} + \frac{s^3}{36} - \frac{s^4}{270} + \frac{s^5}{4320} + \frac{s^6}{17010} + \cdots . $$ {#eq:wprp-omega}
-$\omega(s) + \omega(-s)$ toplamında $s$'nin tek kuvvetleri birbirini götürür. $s^2 = -2z$ ile şunu elde ederiz:
+$\omega(s) + \omega(-s)$ toplamında $s$'nin üssü tek sayı olan kuvvetleri birbirini götürür. $s^2 = -2z$ ile şunu elde ederiz:
 $$ -a_1 = 2\left( -\frac{s^2}{6} - \frac{s^4}{270} + \frac{s^6}{17010} \right) + \cdots = \frac{2}{3} z - \frac{4}{135} z^2 - \frac{8}{8505} z^3 + \cdots . $$
 Çift kısım $E$ ve tek kısım $O$ olmak üzere $\omega = E + O$ yazın. O zaman $a_2 = \omega(s)\omega(-s) = E^2 - O^2$'dir ve bu şuna eşittir:
 $$ -s^2 + \left( \frac{1}{36} - \frac{1}{18} \right) s^4 + \left( \frac{1}{810} - \frac{1}{1296} - \frac{1}{2160} \right) s^6 + \cdots = 2z - \frac{1}{9} z^2 + 0 \cdot z^3 + \cdots . $$

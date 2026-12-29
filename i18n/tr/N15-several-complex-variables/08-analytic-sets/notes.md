@@ -26,4 +26,4 @@ Demailly'nin ikinci bölümünde yerel parametreleme, Remmert ve Stein teoremler
 
 ## Lean
 
-Mathlib'de bu bölümün çevresindeki cebir vardır [@mathlib2026]. Bir halkanın boyutu `ringKrullDim`'dir. Resültant ve diskriminant `Polynomial.resultant` ve `Polynomial.discr`, örtüler `IsCoveringMap`'tir. Polinomlar için idealler ve sıfır kümeleri üzerine teorem `MvPolynomial.vanishingIdeal_zeroLocus_eq_radical`'dir. Orada holomorf fonksiyon filizleri için bir biçim ve analitik kümeler bilmiyoruz.
+Mathlib'de bu bölümün çevresindeki cebir vardır [@mathlib2026]. Bir halkanın boyutu `ringKrullDim`'dir. Resültant ve diskriminant `Polynomial.resultant` ve `Polynomial.discr`, örtüler `IsCoveringMap`'tir. Polinomlar için idealler ve sıfır kümeleri üzerine teorem `MvPolynomial.vanishingIdeal_zeroLocus_eq_radical`'dir. Bildiğimiz kadarıyla orada teoremin holomorf fonksiyon filizleri için bir biçimi ve analitik kümeler yoktur.

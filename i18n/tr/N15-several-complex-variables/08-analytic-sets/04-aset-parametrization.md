@@ -13,7 +13,7 @@ $A$, $t \mapsto (t^3, t^4, t^5)$'in $\mathbb{C}^3$'teki görüntüsü ve $\mathf
 $$ f_1 = z_2^2 - z_1z_3 , \quad f_2 = z_2z_3 - z_1^3 , \quad f_3 = z_3^2 - z_1^2z_2 . $$ {#eq:aset-space-curve}
 Bunlar $\mathfrak{p}$'yi üretir. $I = (f_1, f_2, f_3)$ olsun. $I$ modülünde $z_2^3 = z_1z_2z_3 = z_1^4$ ve $z_3^3 = z_1^2z_2z_3 = z_1^5$'tir. Demek ki $I$ şu Weierstrass polinomlarını içerir:
 $$ W_2 = z_2^3 - z_1^4 , \qquad W_3 = z_3^3 - z_1^5 . $$ {#eq:aset-curve-weierstrass}
-Bunlara, önce $z_3$'e, sonra $z_2$'ye göre böleriz. Demek ki her filiz $I$ modülünde, katsayıları $z_1$'e göre filizlerin $\mathcal{O}_1$ halkasında olan, $z_2, z_3$'e göre bir polinomdur. $f_i$'lerle $z_2^2$, $z_2z_3$ ve $z_3^2$'nin yerine başkalarını koyarız. Geriye $a, b, c \in \mathcal{O}_1$ ile $a + bz_2 + cz_3$ kalır. Bu $\mathfrak{p}$'deyse
+Bunlara, önce $z_3$'e, sonra $z_2$'ye göre böleriz. Demek ki her filiz $I$ modülünde, katsayıları $z_1$'e göre filizlerin $\mathcal{O}_1$ halkasında olan, $z_2, z_3$'e göre bir polinomdur. $f_i$'leri kullanarak $z_2^2$, $z_2z_3$ ve $z_3^2$'nin yerine $I$ modülündeki eşitlerini koyarız. Geriye $a, b, c \in \mathcal{O}_1$ ile $a + bz_2 + cz_3$ kalır. Bu $\mathfrak{p}$'deyse
 $$ a(t^3) + b(t^3) \, t^4 + c(t^3) \, t^5 = 0 . $$
 Üç terimdeki üslerin 3 modülündeki kalanları farklıdır, dolayısıyla $a = b = c = 0$'dır. O hâlde $\mathfrak{p} = I$'dır.
 

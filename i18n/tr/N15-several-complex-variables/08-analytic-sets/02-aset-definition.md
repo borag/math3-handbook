@@ -23,7 +23,7 @@ Sonlu birleşimler ve kesişimler için denklemlerin çarpımlarını ve toplulu
 
 $\mathbb{C}^n$'nin iki alt kümesi $x$'in bir komşuluğunda uyuşuyorsa $x$'te *filizleri* aynıdır. $A$'nın $x$'teki filizi için $A_x$ yazarız. Filizler için birleşim, kesişim ve kapsama sözcükleri anlamlıdır. Bu bölümde bir $A_x$ filizi her zaman $x$'in bir komşuluğundaki bir analitik kümenin filizidir. $x \notin A$ ise filiz boştur. Şunu koyarız:
 
-$$ \mathcal{I}(A_x) = \{f \in \mathcal{O}_{n, x} : f = 0 \text{, üzerinde: } A \text{, yakınında: } x\} . $$ {#eq:aset-ideal}
+$$ \mathcal{I}(A_x) = \{f \in \mathcal{O}_{n, x} : f = 0 \text{, şu küme üzerinde: } A \text{, şu noktanın yakınında: } x\} . $$ {#eq:aset-ideal}
 
 Bu bir idealdir. Ancak ve ancak $A_x$ boşsa halkanın tamamıdır. Öteki yönde, $I \subseteq \mathcal{O}_{n, x}$ bir ideal olsun. @thm:wprp-noetherian gereğince sonlu sayıda $f_1, \dots, f_m$ üreteci vardır. $\mathcal{V}(I)$, $f_1 = \dots = f_m = 0$ kümesinin $x$'teki filizi olsun. Başka üreteçler $x$ yakınında bunların bileşimleridir, bunlar da onların; dolayısıyla aynı filizi verirler. $I$'nın öteki bütün elemanları bu filiz üzerinde sıfırdır.
 

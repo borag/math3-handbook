@@ -9,7 +9,7 @@ reviewed_by: ""
 Hazırlık teoremi, $\mathcal{O}_n$ üzerine soruları $\mathcal{O}_{n - 1}$ üzerindeki polinomlar üzerine sorulara dönüştürür. Demek ki teoremleri $n$ üzerinden tümevarımla ispatlayabiliriz. $\mathcal{O}_0 = \mathbb{C}$ halkası bir cisimdir ve her adım bir değişken ekler. @fig:wprp-induction bu kısmın planını gösterir. Sonraki kısım aynı adımları kullanır.
 
 ::: figure fig:wprp-induction {fig=n15-wprp-induction width=1.0}
-Değişken sayısı üzerinden tümevarım. $n - 1$ değişken için soldaki iki teorem $z_n$'ye göre polinomlara geçer ve bir Weierstrass polinomuna bölme, polinomlardan $\mathcal{O}_n$'ye geçirir.
+Değişken sayısı üzerinden tümevarım. $n - 1$ değişken için soldaki iki teorem $z_n$'ye göre polinomlara geçer ve bir Weierstrass polinomuna bölme de polinomlardan $\mathcal{O}_n$'ye geçmeyi sağlar.
 :::
 
 Önce $W$'nin iki halkadaki, $\mathcal{O}_{n - 1}[z_n]$ ve $\mathcal{O}_n$'deki çarpanlarını karşılaştırırız. İkinci halka daha büyüktür. Daha çok tersinir elemanı vardır ve daha çok çarpanlara ayrılışı olabilir.

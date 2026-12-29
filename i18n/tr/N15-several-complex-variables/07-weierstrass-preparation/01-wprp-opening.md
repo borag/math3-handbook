@@ -26,7 +26,7 @@ polinomunun, küçük her $z$ için, diskte $f$ ile aynı sıfırları vardır. 
 
 $$ a_1(z) = -\frac{2}{3}z + \frac{4}{135}z^2 + \frac{8}{8505}z^3 + \cdots, \qquad a_2(z) = 2z - \frac{1}{9}z^2 + 0 \cdot z^3 + \cdots . $$ {#eq:wprp-coefficients}
 
-Her $z$ üzerinde sonlu sayıda $w$ sıfırı olması, her fonksiyon için doğru değildir. $zw$ fonksiyonu $z = 0$ üzerindeki bütün $w$-doğrusunda sıfırdır. Burada suç koordinatlardadır ve sonraki kısım onları değiştirir.
+Öyle fonksiyonlar vardır ki en az bir $z$ üzerinde sonsuz sayıda $w$ sıfırları vardır. $zw$ fonksiyonu $z = 0$ üzerindeki bütün $w$-doğrusunda sıfırdır. Burada suç koordinatlardadır ve sonraki kısım onları değiştirir.
 
 ::: check chk:wprp-opening
 $z = 0.1$ için $z$'yi @eq:wprp-coefficients içindeki terimlerde yerine koyun ve sonucu sıfırların toplamı ve çarpımıyla karşılaştırın. Neden $a_1(0) = a_2(0) = 0$ olmak zorundadır?

@@ -29,7 +29,7 @@ $\mathfrak{p}_i = \mathcal{I}(A^i)$ koyun. $i \ne j$ için $A^i \not\subseteq A^
 *1 ve 2.* $\mathcal{I}(A_x) = \bigcap_i \mathfrak{p}_i$'yi içeren bir asal ideal, $\mathfrak{p}_i$'lerden en az birini içerir. Demek ki $\mathcal{I}(A_x)$'i içeren asal ideallerin her zinciri, bir $\mathfrak{p}_i$'yi içeren asal ideallerin bir zinciridir. O hâlde $\dim_x A = \max_i \dim \mathcal{O}_{n, x}/\mathfrak{p}_i = \max_i d_i$'dir.
 
 *Düzenli noktalar.* $A^i$'lerin temsilcilerini $x$'in, içinde $A = A^1 \cup \dots \cup A^s$ olan ve $g_{ij}$'lerin holomorf olup $A^j$ üzerinde sıfır olduğu bir $U_0$ komşuluğunda seçeriz. Her $i$ için $P_i$, $i$'ye ait koordinatlarda, @thm:aset-parametrization teoremindeki gibi, $\bar P_i \subseteq U_0$ olan bir polidisk olsun. $G_i$ için @cor:aset-generic gereğince $A^i \cap P_i$'de yoğun, $A^i$ içinde açık, $d_i$ boyutlu bağlantılı bir altmanifold olan ve üzerinde $G_i$'nin sıfırı bulunmayan bir $S_i \subseteq A^i \cap P_i$ kümesi vardır. $S_i$'nin bir noktasının yakınında $A$ kümesi $A^i$'dir. Demek ki
-$$ S_i \subseteq \operatorname{Reg} A \text{, boyutu: } d_i , \qquad S_1 \cup \dots \cup S_s \text{ yoğundur, şunun içinde: } A \text{, yakınında: } x . $$ {#eq:aset-good-parts}
+$$ S_i \subseteq \operatorname{Reg} A \text{, boyutu: } d_i , \qquad S_1 \cup \dots \cup S_s \text{ şu kümede yoğundur: } A \text{, şu noktanın yakınında: } x . $$ {#eq:aset-good-parts}
 Özellikle düzenli noktalar $A$'da yoğundur.
 
 *2 ve 3.* $x$'in her komşuluğu $S_i$'nin noktalarını içerir ve bunlar $d_i$ boyutlu düzenli noktalardır. Tersine, $y$, $A$'nın $\bigcap P_i$'deki $e$ boyutlu düzenli bir noktası olsun. $y$ yakınında $A$'nın bütün noktaları $e$ boyutlu düzenli noktalardır ve bunların bazıları bir $S_i$'dedir. Demek ki $e = d_i$'dir. O hâlde $x$ yakınında düzenli noktalardaki boyutlar tam olarak $d_1, \dots, d_s$ sayılarıdır.
@@ -63,9 +63,9 @@ Boyut noktaya bağlı olabilir, ama her biçimde değil.
 1. $x$ yakınında düzenli noktalardaki boyutlar $d_1, \dots, d_s$ sayıları arasındadır. Demek ki iddia, $y$'de @thm:aset-dimension teoreminin 3. maddesinden çıkar.
 2. @thm:aset-parametrization teoreminin $P$ polidiskinde, bir $y \in A \cap P$ noktasının her komşuluğu $A_\delta$'nın noktalarını içerir. Demek ki $y$ yakınındaki düzenli noktaların boyutu $d$'dir ve $\dim_y A = d$'dir.
 3. $\mathfrak{p} = \mathcal{I}(A_x)$ ideali asaldır ve $\mathcal{I}(B_x)$'ten küçüktür. $\mathfrak{p}$'yi, $\mathcal{I}(B_x)$'i içeren asal ideallerin bir zincirinin başına koyarız. Demek ki $\dim_x A \ge 1 + \dim_x B$'dir.
-4. $\dim_x A = n$ ise @lem:aset-coordinates gereğince bir $\mathfrak{p}_i$, $0$'dır. Şimdi bütün $d_i = n - 1$ olsun. O zaman $\mathfrak{p}_i \ne 0$'dır ve indirgenemez bir $p_i$ filizi içerir. $(p_i) \subseteq \mathfrak{p}_i$ ideallerinin ikisi de asaldır ve bölümlerinin boyutu $n - 1$'dir ($(p_i)$ için @prop:hsam-hypersurface), dolayısıyla eşittirler. O hâlde $\mathcal{I}(A_x) = \bigcap_i (p_i) = (p_1 \cdots p_s)$'dir.
+4. $\dim_x A = n$ ise @lem:aset-coordinates gereğince bir $\mathfrak{p}_i$, $0$'dır. Şimdi bütün $d_i = n - 1$ olsun. O zaman $\mathfrak{p}_i \ne 0$'dır ve indirgenemez bir $p_i$ filizi içerir. $(p_i) \subseteq \mathfrak{p}_i$ ideallerinin ikisi de asaldır ve bölüm halkalarının boyutu $n - 1$'dir ($(p_i)$ için @prop:hsam-hypersurface), dolayısıyla eşittirler. O hâlde $\mathcal{I}(A_x) = \bigcap_i (p_i) = (p_1 \cdots p_s)$'dir.
 
-   Tersine, $f \ne 0$ ve $f(x) = 0$ ile $\mathcal{I}(A_x) = (f)$ olsun. $\mathcal{O}_{n, x}$ halkası faktöriyeldir (@thm:wprp-noetherian) ve bir filizin ideali kendi radikaline eşittir. Demek ki $f$, tersinir bir eleman ile, hiçbiri bir başkası ile tersinir bir elemanın çarpımı olmayan indirgenemez filizlerin $p_1 \cdots p_s$ çarpımının çarpımıdır. O hâlde $(f) = \bigcap_i (p_i)$'dir, $(p_i)$ idealleri asaldır ve hiçbiri bir başkasını içermez. @cor:aset-primes ve @lem:aset-dictionary gereğince $\mathcal{V}(p_i)$'ler $A_x$'in bileşenleridir ve idealleri $(p_i)$'lerdir. @prop:hsam-hypersurface gereğince boyutları $n - 1$'dir.
+   Tersine, $f \ne 0$ ve $f(x) = 0$ ile $\mathcal{I}(A_x) = (f)$ olsun. $\mathcal{O}_{n, x}$ halkası faktöriyeldir (@thm:wprp-noetherian) ve bir filizin ideali kendi radikaline eşittir. Demek ki $f$, tersinir çarpan farkıyla, indirgenemez filizlerin bir $p_1 \cdots p_s$ çarpımıdır; bu filizlerin hiçbiri bir başkası ile tersinir bir elemanın çarpımı değildir. O hâlde $(f) = \bigcap_i (p_i)$'dir, $(p_i)$ idealleri asaldır ve hiçbiri bir başkasını içermez. @cor:aset-primes ve @lem:aset-dictionary gereğince $\mathcal{V}(p_i)$'ler $A_x$'in bileşenleridir ve idealleri $(p_i)$'lerdir. @prop:hsam-hypersurface gereğince boyutları $n - 1$'dir.
 :::
 
 ::: example ex:aset-plane-line (Bir düzlem ve bir doğru)
@@ -90,7 +90,7 @@ $A$ ve $B$, $\Omega$'da analitik kümeler ve $x \in A$ olsun.
 
 3\. madde tekil bir kümenin içinde yanlıştır. $\mathbb{C}^4$'te $Q$, 3 boyutlu $xy = zw$ konisi olsun. Bu koni $x = z = 0$ ve $y = w = 0$ düzlemlerini içerir. Düzlemler yalnızca $0$'da buluşur, ama $2 + 2 - 3 = 1$'dir. $\mathbb{C}^3$'te $0$'dan geçen iki düzlemin her zaman ortak bir doğrusu vardır. İspat, $\mathbb{C}^n$'nin köşegenini $n$ denklemin betimlediğini kullandı. $Q$'nun köşegeni daha fazlasını gerektirir.
 
-2\. madde denklemlerin sayısı için bir sınama verir. $\mathbb{C}^n$'de $x$'ten geçen bir eğrinin $x$ yakınında en az $n - 1$ denklemi vardır. $n - 2$ boyutlu bir küme hiçbir zaman bir fonksiyonun sıfır kümesi değildir.
+2\. madde denklemlerin sayısı için bir test verir. $\mathbb{C}^n$'de $x$'ten geçen bir eğrinin $x$ yakınında en az $n - 1$ denklemi vardır. $n - 2$ boyutlu bir küme hiçbir zaman bir fonksiyonun sıfır kümesi değildir.
 
 ::: check chk:aset-dimension
 1. $A = \{(z, w, v) : zw = 0\}$ ve $B = \{(z, w, v) : z = w\}$ olsun. $A \cap B$'yi ve $0$'daki bütün boyutları bulun. @cor:aset-cut sonucunun 3. maddesiyle karşılaştırın.

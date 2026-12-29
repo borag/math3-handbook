@@ -53,7 +53,7 @@ $|z_n| < \rho_1$ için aynı üst sınır, $|z_n| < \sigma$ diski üzerinde $z_n
 
 $C$ sayısı açıkça hesaplanabilir. $\{|z| < \frac14\} \times \{|w| < 1\}$ üzerinde $W = w^2 - z$ için $|w| = 1$ çemberi üzerinde $|W| \ge \frac34$'tür. @eq:wprp-kernel içindeki fonksiyonlar $b_0 = \zeta$ ve $b_1 = 1$'dir. Demek ki $|r_0|$ ve $|r_1|$ en çok $\frac43 \sup|g|$'dir.
 
-Fonksiyonun diskteki sıfırları çok azsa teorem geçerli olmayabilir. $k \ge 1$ olsun ve $f(c', c_n) \ne 0$ olan bir $(c', c_n)$ noktasının çevresinde küçük bir polidisk alın. Orada $1/f$ holomorftur. Demek ki $1 = \frac{1}{f} \cdot f + 0$ ve $1 = 0 \cdot f + 1$, aynı fonksiyonun iki bölmesidir ve ikisinde de kalanın derecesi $k$'den küçüktür. Diskteki sıfırların sayısı, kalanın derecesini sınırlayan $k$ sayısı olmalıdır.
+Fonksiyonun diskteki sıfırlarının sayısı gerekenden azsa teorem geçerli olmayabilir. $k \ge 1$ olsun ve $f(c', c_n) \ne 0$ olan bir $(c', c_n)$ noktasının çevresinde küçük bir polidisk alın. Orada $1/f$ holomorftur. Demek ki $1 = \frac{1}{f} \cdot f + 0$ ve $1 = 0 \cdot f + 1$, aynı fonksiyonun iki bölmesidir ve ikisinde de kalanın derecesi $k$'den küçüktür. Diskteki sıfırların sayısı, kalanın derecesini sınırlayan $k$ sayısı olmalıdır.
 
 ::: corollary cor:wprp-polynomial-quotient (Polinomların bölümleri) {lean="none: rests on thm:wprp-division"}
 $W$, $z_n$'ye göre bir Weierstrass polinomu ve $g \in \mathcal{O}_{n - 1}[z_n]$ olsun. $W$, $\mathcal{O}_n$'de $g$'yi bölüyorsa bölüm $\mathcal{O}_{n - 1}[z_n]$'de bir polinomdur.

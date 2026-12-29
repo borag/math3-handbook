@@ -24,7 +24,7 @@ Genel olarak sonsuz çoklukta koşul vardır. Doğru araç üst sınırdır ve �
 
 ::: theorem thm:wprp-bounds (Üst sınırlı katsayılar) {lean="none: rests on thm:wprp-division"}
 $n \ge 0$ ve $p \ge 1$ olsun ve $M \subseteq \mathcal{O}_n^p$ bir alt modül olsun. $G_1, \dots, G_m$, değerleri $\mathbb{C}^p$'de olan, $0$ yakınında holomorf ve filizleri $M$'yi üreten fonksiyonlar olsun. $P$, $0$ merkezli bir polidisk ya da $0$'ın herhangi başka bir açık komşuluğu olsun. O zaman $0$ merkezli bir $P_1 \subseteq P$ polidiski ve şu özelliği olan bir $C$ sayısı vardır: $F \in \mathcal{O}(P)^p$ sınırlıysa ve $F$'nin $0$'daki filizi $M$'deyse şu koşulları sağlayan $c_1, \dots, c_m \in \mathcal{O}(P_1)$ vardır:
-$$ F = \sum_{j = 1}^{m} c_jG_j \text{, üzerinde: } P_1 , \qquad \sup_{P_1} |c_j| \le C \sup_P |F| . $$ {#eq:wprp-bounds}
+$$ F = \sum_{j = 1}^{m} c_jG_j \text{, şu küme üzerinde: } P_1 , \qquad \sup_{P_1} |c_j| \le C \sup_P |F| . $$ {#eq:wprp-bounds}
 :::
 
 $C$ sayısı ve $P_1$ polidiski $P$'ye ve $G_1, \dots, G_m$'ye bağlıdır, $F$'ye bağlı değildir. Özellik $P_1$ için geçerliyse daha küçük her polidisk için de geçerlidir.
@@ -39,15 +39,15 @@ $C$ sayısı ve $P_1$ polidiski $P$'ye ve $G_1, \dots, G_m$'ye bağlıdır, $F$'
 Şimdi $n \ge 1$ olsun ve teorem $n - 1$ ve bütün $p$'ler için geçerli olsun.
 
 *$p = 1$ durumu.* Burada $M = I$ bir idealdir. $I = 0$ için $P_1 \subseteq P$, üzerinde bütün $G_j$'lerin tanımlı olduğu, $0$ merkezli herhangi bir polidisk olsun. $F$'nin filizi $0$'dır, dolayısıyla @thm:hsev-identity gereğince $P_1$ üzerinde $F = 0$'dır ve bütün $c_j = 0$ alırız. $I \ne 0$ olsun. (b) ve @thm:wprp-preparation gereğince koordinatları, $I$, $z_n$'ye göre $k$. dereceden bir $W$ Weierstrass polinomu içerecek biçimde seçebiliriz. $k = 0$ ise $W = 1$, $I$'yı üretir ve $F = F \cdot W$'dir. Demek ki özellik, $C = 1$ ve herhangi bir $P_1 \subseteq P$ polidiski ile $W$ üreteci için geçerlidir ve (a) gereğince $G_j$'ler için de geçerlidir. Şimdi $k \ge 1$ olsun. @lem:wprp-good gereğince $W$ için iyi olan bir $Q = Q' \times D \subseteq P$ polidiski vardır. @thm:wprp-division gereğince şu geçerlidir:
-$$ F = qW + \sum_{j < k} r_jz_n^j \text{, üzerinde: } Q , \qquad \sup_Q |q|, \ \sup_{Q'} |r_j| \le C_1 \sup_P |F| . $$
+$$ F = qW + \sum_{j < k} r_jz_n^j \text{, şu küme üzerinde: } Q , \qquad \sup_Q |q|, \ \sup_{Q'} |r_j| \le C_1 \sup_P |F| . $$
 $M'$, $\sum_j s_jz_n^j \in I$ olan bütün $(s_0, \dots, s_{k - 1}) \in \mathcal{O}_{n - 1}^k$'lerin kümesi olsun. Bu bir alt modüldür ve @thm:wprp-noetherian ile @prop:noeth-fg-module gereğince sonlu sayıda $S_1, \dots, S_t$ üreteci vardır. $F$ ve $W$'nin filizleri $I$'dadır, dolayısıyla $(r_0, \dots, r_{k - 1})$'in filizi $M'$'dedir. $Q'$ komşuluğu için, $n$ üzerinden tümevarım gereğince, şu koşulları sağlayan $P'_1 \subseteq Q'$ ve $C_2$ vardır:
-$$ (r_0, \dots, r_{k - 1}) = \sum_{i = 1}^{t} c_iS_i \text{, üzerinde: } P'_1 , \qquad \sup_{P'_1} |c_i| \le C_2 \max_j \sup_{Q'} |r_j| \le C_1C_2 \sup_P |F| . $$
+$$ (r_0, \dots, r_{k - 1}) = \sum_{i = 1}^{t} c_iS_i \text{, şu küme üzerinde: } P'_1 , \qquad \sup_{P'_1} |c_i| \le C_2 \max_j \sup_{Q'} |r_j| \le C_1C_2 \sup_P |F| . $$
 $R_i$, $z_n$'ye göre katsayıları $S_i$ olan polinom olsun. O zaman $P'_1 \times D$ üzerinde $F = qW + \sum_i c_iR_i$'dir. $W, R_1, \dots, R_t$ filizleri $I$'yı üretir ve özellik bu üreteçler için geçerlidir. (a) gereğince $G_1, \dots, G_m$ için de geçerlidir.
 
 *$p > 1$ durumu.* Teorem bu $n$ için ve $p - 1$ için geçerli olsun. $I$, $M$'nin elemanlarının birinci bileşenlerinin ideali olsun. $G_1^1, \dots, G_m^1$ filizleri onu üretir. $p = 1$ durumu gereğince şu koşulları sağlayan bir $Q \subseteq P$ polidiski ve $C_3$ vardır:
-$$ F^1 = \sum_j b_jG_j^1 \text{, üzerinde: } Q , \qquad \sup_Q |b_j| \le C_3 \sup_P |F| . $$
+$$ F^1 = \sum_j b_jG_j^1 \text{, şu küme üzerinde: } Q , \qquad \sup_Q |b_j| \le C_3 \sup_P |F| . $$
 $Q$'yu, bütün $G_j$'ler $\bar Q$ yakınında holomorf olacak biçimde küçültürüz. O zaman $H = F - \sum_j b_jG_j$, $Q$ üzerinde $C_4 \sup_P |F|$ ile sınırlıdır. Birinci bileşeni $0$'dır ve filizi $M$'dedir. Demek ki filizi, $\mathcal{O}_n^{p - 1}$'in bir alt modülü olan $N = \{H \in M : H^1 = 0\}$ modülündedir. @prop:noeth-fg-module gereğince $N$'nin sonlu sayıda $H_1, \dots, H_s$ üreteci vardır. $p - 1$ için teorem, $Q$ komşuluğuyla, bir $P_1 \subseteq Q$ ve $P_1$ üzerinde $\sup_{P_1} |d_i| \le C_5 \sup_P |F|$ olan $H = \sum_i d_iH_i$ yazılışını verir. Demek ki
-$$ F = \sum_j b_jG_j + \sum_i d_iH_i \text{, üzerinde: } P_1 . $$
+$$ F = \sum_j b_jG_j + \sum_i d_iH_i \text{, şu küme üzerinde: } P_1 . $$
 $G_1, \dots, G_m, H_1, \dots, H_s$ filizleri $M$'yi üretir ve (a) gereğince özellik $G_1, \dots, G_m$ için geçerlidir.
 :::
 
@@ -57,7 +57,7 @@ $M \subseteq \mathcal{O}_n^p$ bir alt modül ve $V$, $0$'ın açık bir komşulu
 
 ::: proof
 @thm:hsev-weierstrass gereğince $F$, $V$ üzerinde holomorftur. $P$, $\bar P \subseteq V$ olan bir polidisk olsun. $P$ üzerinde yakınsama düzgündür. $\sup_P |F_{k + 1} - F_k| \le 2^{-k}$ olan bir alt diziye geçeriz. $M$ modülünün sonlu sayıda $G_1, \dots, G_m$ üreteci vardır. $P_1$ ve $C$'yi @thm:wprp-bounds teoreminden alın. $F_{k + 1} - F_k$'nin filizi $M$'dedir, dolayısıyla şu geçerlidir:
-$$ F_{k + 1} - F_k = \sum_j c_{jk}G_j \text{, üzerinde: } P_1 , \qquad \sup_{P_1} |c_{jk}| \le 2^{-k}C . $$
+$$ F_{k + 1} - F_k = \sum_j c_{jk}G_j \text{, şu küme üzerinde: } P_1 , \qquad \sup_{P_1} |c_{jk}| \le 2^{-k}C . $$
 Demek ki $c_j = \sum_k c_{jk}$, $P_1$ üzerinde holomorf bir fonksiyona düzgün yakınsar ve $P_1$ üzerinde $F = F_1 + \sum_k (F_{k + 1} - F_k) = F_1 + \sum_j c_jG_j$'dir. O hâlde $F$'nin filizi $M$'dedir.
 :::
 

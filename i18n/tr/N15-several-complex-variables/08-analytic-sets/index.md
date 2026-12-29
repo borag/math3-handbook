@@ -22,7 +22,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir sıfır kümesinin düzenli noktalarını ve indirgenemez bileşenlerini bulmak;
 - $\mathbb{C}^n$'nin açık kümeleri arasındaki birebir holomorf bir dönüşümün holomorf bir tersi olduğunu ispatlamak;
-- indirgenemez bir filizi, içinde sonlu sayıda yaprağı olan bir örtü olduğu koordinatlarla betimlemek;
+- indirgenemez bir filizi, sonlu yapraklı bir örtü olarak göründüğü koordinatlarla betimlemek;
 - bir sıfır kümesi üzerinde hangi fonksiyonların sıfır olduğuna karar vermek ve kümenin boyutunu dört yoldan hesaplamak;
 - holomorf fonksiyonları küçük boyutlu kümelerin üzerine genişletmek;
 - projektif uzaydaki bir küme için izdüşümlerinden polinom denklemleri bulmak.

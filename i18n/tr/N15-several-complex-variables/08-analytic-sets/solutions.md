@@ -9,8 +9,8 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:aset-opening
-1. $m = 1$ dışında bütün $m \ge 0$'lar. Çift bir kuvvet $t^{2i} = z^i$, $t^3$'ten başlayarak tek bir kuvvet $t^{2i + 3} = z^iw$'dir. $m = 1$ için bkz. @eq:aset-cusp-pullback. $t^7$ için $g = z^2w$ alın.
-2. Evet. $\sin t - t = -\frac{t^3}{6} + \frac{t^5}{120} - \cdots$ serisinde, $t^3$'ten başlayarak, yalnızca tek kuvvetler vardır. Demek ki $g = w \sum_{j \ge 1} \frac{(-1)^j}{(2j + 1)!} \, z^{j - 1}$ bir çözümdür.
+1. $m = 1$ dışında bütün $m \ge 0$'lar. Üssü çift sayı olan bir kuvvet $t^{2i} = z^i$'dir; $t^3$'ten başlayarak üssü tek sayı olan bir kuvvet $t^{2i + 3} = z^iw$'dir. $m = 1$ için bkz. @eq:aset-cusp-pullback. $t^7$ için $g = z^2w$ alın.
+2. Evet. $\sin t - t = -\frac{t^3}{6} + \frac{t^5}{120} - \cdots$ serisinde, $t^3$'ten başlayarak, yalnızca üssü tek sayı olan kuvvetler vardır. Demek ki $g = w \sum_{j \ge 1} \frac{(-1)^j}{(2j + 1)!} \, z^{j - 1}$ bir çözümdür.
 :::
 
 ::: answer chk:aset-definition
@@ -66,7 +66,7 @@ $f$, iki tarafın farkı olsun. $f = 0$ ve $f' \ne 0$ olan bir nokta düzenlidir
 :::
 
 ::: solution exr:aset-dimension-point
-$A$, 3 boyutlu $H = \{z = 0\}$ ile 2 boyutlu $L = \{w = v = 0\}$'ın birleşimidir. İkisi de doğrusal uzaydır, dolayısıyla indirgenemezdir ve hiçbiri ötekini içermez. $x \in H$ için, $L$'deki noktalar için de, boyut 3'tür. $L$'nin $z \ne 0$ olan noktaları için 2'dir. İki küme $z = w = v = 0$ $u$-ekseninde buluşur. Orada filizin iki bileşeni vardır, dolayısıyla tekildir. Öteki bütün noktalar düzenlidir. $\mathbb{C}^4$'te iki denklem en az 2 boyut bırakır ve $L$'nin $z \ne 0$ olan noktalarında bu alt sınıra ulaşılır.
+$A$, 3 boyutlu $H = \{z = 0\}$ ile 2 boyutlu $L = \{w = v = 0\}$'ın birleşimidir. İkisi de doğrusal uzaydır, dolayısıyla indirgenemezdir ve hiçbiri ötekini içermez. $x \in H$ için, $L$'deki noktalar için de, boyut 3'tür. $L$'nin $z \ne 0$ olan noktaları için 2'dir. İki küme $z = w = v = 0$ olan $u$-ekseninde buluşur. Orada filizin iki bileşeni vardır, dolayısıyla tekildir. Öteki bütün noktalar düzenlidir. $\mathbb{C}^4$'te iki denklem en az 2 boyut bırakır ve $L$'nin $z \ne 0$ olan noktalarında bu alt sınıra ulaşılır.
 :::
 
 ::: solution exr:aset-three-lines
@@ -75,8 +75,8 @@ $z^2w - w^3 = w(z - w)(z + w)$. Demek ki $A$, $w = 0$, $w = z$ ve $w = -z$ doğr
 
 ::: solution exr:aset-conjugate
 Hayır. $f = \sum f_{jk}z^jw^k$, $0$ yakınında küme üzerinde sıfır olsun. $z = re^{i\theta}$ için şunu elde ederiz:
-$$ 0 = f(z, \bar z) = \sum_m r^m \sum_{j + k = m} f_{jk} e^{i(j - k)\theta} \text{, şunlar için: küçük } r \text{ ve bütün } \theta . $$
-Demek ki her $m$ için içteki toplam bütün $\theta$'lar için $0$'dır. $j + k = m$ olan terimler için $j - k = 2j - m$ sayıları farklıdır, dolayısıyla bütün $f_{jk}$'ler $0$'dır. $0$ yakınında küme üzerinde yalnızca $f = 0$ sıfırdır. Küme analitik olsaydı $0$'ın bir komşuluğunu içerirdi ve içermez.
+$$ 0 = f(z, \bar z) = \sum_m r^m \sum_{j + k = m} f_{jk} e^{i(j - k)\theta} \text{, şu değerler için: küçük } r \text{ ve bütün } \theta . $$
+Demek ki her $m$ için içteki toplam bütün $\theta$'lar için $0$'dır. $j + k = m$ olan terimler için $j - k = 2j - m$ sayıları farklıdır, dolayısıyla bütün $f_{jk}$'ler $0$'dır. $0$ yakınında küme üzerinde yalnızca $f = 0$ sıfırdır. Küme analitik olsaydı $0$'ın bir komşuluğunu içerirdi, ama içermez.
 :::
 
 ::: solution exr:aset-axis-ideal
@@ -203,7 +203,7 @@ $m > jN$ için sağ taraf $r \to \infty$ iken $0$'a gider. Demek ki $p_m = 0$'d�
 
 4. $q \notin A$ olsun ve $(q', x_1), \dots, (q', x_s)$, $A$'nın $q'$ üzerindeki noktaları olsun. O zaman bütün $i$'ler için $q'' \ne x_i$'dir. Bütün $i$'ler için $\ell(q'' - x_i) \ne 0$ olan bir $\ell$ seçin. O zaman $\ell(q'')$, $H_\ell(q', \cdot)$'nin bir sıfırı değildir. Demek ki $A$, $H_\ell(z', \ell(z''))$ polinomlarının ortak sıfırlarının kümesidir. @thm:noeth-hilbert-basis gereğince bunlardan sonlu sayıdası yeter.
 
-*Grafikler.* $g$ bir polinomsa grafik, $w - g(z)$'nin sıfır kümesidir. Tersine, grafik polinomların sıfır kümesi olsun ve $p \ne 0$ bunlardan biri olsun. O zaman $p(z, g(z)) = 0$'dır. $b_m \ne 0$ ile $p = \sum_{i \le m} b_i(z)w^i$ yazarız. Burada $m \ge 1$'dir, çünkü bütün $z$'ler için $b_0(z) = 0$ olması dışlanmıştır. Bir polinomun bir sıfırının mutlak değeri en çok, $1$ ile, öteki katsayıların, her biri baş katsayının mutlak değerine bölünmüş mutlak değerlerinin toplamının toplamıdır. Demek ki büyük $|z|$ için $|g(z)| \le 1 + \sum_{i < m} |b_i(z)/b_m(z)|$'dir ve bu en çok $C|z|^N$'dir. 3. adımdaki akıl yürütme gereğince $g$ bir polinomdur.
+*Grafikler.* $g$ bir polinomsa grafik, $w - g(z)$'nin sıfır kümesidir. Tersine, grafik polinomların sıfır kümesi olsun ve $p \ne 0$ bunlardan biri olsun. O zaman $p(z, g(z)) = 0$'dır. $b_m \ne 0$ ile $p = \sum_{i \le m} b_i(z)w^i$ yazarız. Burada $m \ge 1$'dir, çünkü bütün $z$'ler için $b_0(z) = 0$ olması dışlanmıştır. Bir polinomun bir sıfırının mutlak değeri en çok, $1$ artı şu toplamdır: öteki katsayıların mutlak değerlerinin her biri baş katsayının mutlak değerine bölünür ve sonuçlar toplanır. Demek ki büyük $|z|$ için $|g(z)| \le 1 + \sum_{i < m} |b_i(z)/b_m(z)|$'dir ve bu en çok $C|z|^N$'dir. 3. adımdaki akıl yürütme gereğince $g$ bir polinomdur.
 
 $N = 1$ durumu [@demailly2012, Bölüm II, Alıştırma 11.7] içindedir.
 :::

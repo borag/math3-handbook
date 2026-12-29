@@ -37,7 +37,7 @@ Burada analitik, $\mathbb{P}^n$ için olduğu gibi, koordinat haritalarının he
 ::: example ex:aset-image (Analitik olmayan bir görüntü)
 $\mathbb{C}^2$ üzerinde $F(z, w) = (z, zw)$ olsun. Görüntü $x \ne 0$ olan her $(x, y)$'yi, yani $F(x, y/x)$'i ve ayrıca $0$'ı içerir. Demek ki
 $$ F(\mathbb{C}^2) = \{(x, y) : x \ne 0\} \cup \{(0, 0)\} . $$ {#eq:aset-bad-image}
-Bu küme kapalı değildir (@fig:aset-image), dolayısıyla analitik değildir. Dönüşüm has değildir: $0$ üzerindeki lif bütün $z = 0$ doğrusudur. Doğruyu kompakt yaparsak kusur ortadan kalkar. $X$, $xt = ys$ olan bütün $((x, y), [s : t]) \in \mathbb{C}^2 \times \mathbb{P}^1$'lerin kümesi, yani $\mathbb{C}^2$'nin $0$'daki *patlatması* olsun. $\mathbb{P}^1$ kompakt olduğundan $X \to \mathbb{C}^2$ izdüşümü hastır. Görüntüsü $\mathbb{C}^2$'dir. $F$ dönüşümü, $z = x$ ve $w = t/s$ ile, $s \ne 0$ parçası üzerinde bu izdüşümdür. Eksik olan $y \ne 0$ ile $(0, y)$ noktaları $\mathbb{P}^1$'in bir noktasından, $s = 0$'dan gelir.
+Bu küme kapalı değildir (@fig:aset-image), dolayısıyla analitik değildir. Dönüşüm has değildir: $0$ üzerindeki lif bütün $z = 0$ doğrusudur. Doğruyu kompakt yaparsak kusur ortadan kalkar. $X$, $xt = ys$ olan bütün $((x, y), [s : t]) \in \mathbb{C}^2 \times \mathbb{P}^1$'lerin kümesi, yani $\mathbb{C}^2$'nin $0$'daki *patlatması* olsun. $\mathbb{P}^1$ kompakt olduğundan $X \to \mathbb{C}^2$ izdüşümü hastır. Görüntüsü $\mathbb{C}^2$'dir. $F$ dönüşümü, $z = x$ ve $w = t/s$ ile, $s \ne 0$ parçası üzerinde bu izdüşümdür. Eksik olan $y \ne 0$ ile $(0, y)$ noktaları $\mathbb{P}^1$'in tek bir noktasından, $s = 0$'dan gelir.
 :::
 
 ::: figure fig:aset-image {fig=n15-aset-image width=1.0 panels=2}
