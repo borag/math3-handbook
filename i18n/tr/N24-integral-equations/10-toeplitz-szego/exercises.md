@@ -56,7 +56,7 @@ $c_d \ne 0$ ile $p(z) = c_d (z - w_1)(z - w_2) \cdots (z - w_d)$ ve çember üze
 ::: exercise exr:tplz-weight-one {level=2}
 $a = 1$ ağırlığını alın.
 
-1. Baş katsayısı 1 olan $n$ dereceli polinomlar üzerinden $\int |p|^2 \, dm$'nin en küçük değerini ve bu değere ulaşan bütün $p$'leri bulun.
+1. Baş katsayısı 1 olan $n$. dereceden polinomlar üzerinden $\int |p|^2 \, dm$'nin en küçük değerini ve bu değere ulaşan bütün $p$'leri bulun.
 2. $w \in \mathbb{C}$ olsun. Derecesi en çok $n$ olan ve $q(w) = 1$'i sağlayan $q$ polinomları üzerinden $\int |q|^2 \, dm$'nin en küçük değerini bulun. $n \to \infty$ için limiti, $|w|$'ye bağlı olarak, nedir?
 :::
 

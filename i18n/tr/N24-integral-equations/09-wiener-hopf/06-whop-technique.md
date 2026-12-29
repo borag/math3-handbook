@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-İki yarı düzleme ayırma, integral denklemlerinden fazlası için işe yarar. Koşulun türünün bir noktada değiştiği sınır değer problemlerini çözer. İşte bu türden bir problem (@fig:whop-mixed). $y > 0$ için şunu sağlayan $u(x, y)$'yi bulun:
+İki yarı düzleme ayrışım, integral denklemlerinden fazlası için işe yarar. Koşulun türünün bir noktada değiştiği sınır değer problemlerini çözer. İşte bu türden bir problem (@fig:whop-mixed). $y > 0$ için şunu sağlayan $u(x, y)$'yi bulun:
 $$ \Delta u = u , \qquad u(x, 0) = e^{-x} \ \text{ şu değerler için: } x > 0 , \qquad \partial_y u(x, 0) = 0 \ \text{ şu değerler için: } x < 0 . $$ {#eq:whop-mixed}
 Örneğin $u$, yüzlerinden ısı kaybeden ince bir levhanın kararlı sıcaklığı olabilir. Kenarı $x > 0$ için $e^{-x}$ sıcaklığında tutulur, $x < 0$ için ise ısıya karşı yalıtılmıştır. 0 noktasının yakınında kenardan ne kadar ısı geçer?
 
@@ -63,7 +63,7 @@ Sınır üzerinde iki fonksiyon bilinmiyor: $x > 0$ için $q(x) = -\partial_y u(
 $$ H(\omega) = \int_0^\infty q(x) \, e^{i\omega x} \, dx , \qquad F_-(\omega) = \int_{-\infty}^0 f(x) \, e^{i\omega x} \, dx . $$
 O zaman $H$, $\operatorname{Im} \omega \ge 0$ için sınırlı ve sürekli, $\operatorname{Im} \omega > 0$ için holomorftur ve $F_-$ alt yarı düzlemde bu özellikleri taşır. $(0, \infty)$ üzerindeki $e^{-x}$ fonksiyonunun dönüşümü $\frac{i}{\omega + i}$'dir. @eq:whop-representation gereğince akının dönüşümü, sınır fonksiyonunun dönüşümünün $m$ katıdır:
 $$ H(\omega) = \sqrt{\omega^2 + 1} \, \Big( \frac{i}{\omega + i} + F_-(\omega) \Big) , \qquad \omega \in \mathbb{R} . $$ {#eq:whop-technique}
-Bu, @eq:whop-half-line-transform içindeki gibi, bilinmeyen iki fonksiyonu olan bir denklemdir. **Wiener-Hopf tekniği** (Wiener-Hopf technique) onu dört hamlede çözer.
+Bu, @eq:whop-half-line-transform içindeki gibi, bilinmeyen iki fonksiyonu olan bir denklemdir. **Wiener-Hopf tekniği** (Wiener-Hopf technique) onu dört adımda çözer.
 
 *Çarpanlara ayırın.* Her karekökün esas dalını alırız. O zaman $\sqrt{\omega + i}$, $\operatorname{Im} \omega > -1$ için, $\sqrt{\omega - i}$ ise $\operatorname{Im} \omega < 1$ için holomorftur. Gerçek $\omega$ için $\omega + i$ ve $\omega - i$ sayılarının argümanları zıt işaretlidir, dolayısıyla $\sqrt{\omega^2 + 1} = \sqrt{\omega + i} \sqrt{\omega - i}$'dir. Üst yarı düzlemin çarpanına böleriz:
 $$ \frac{H(\omega)}{\sqrt{\omega + i}} = \sqrt{\omega - i} \, F_-(\omega) + \frac{i \sqrt{\omega - i}}{\omega + i} . $$

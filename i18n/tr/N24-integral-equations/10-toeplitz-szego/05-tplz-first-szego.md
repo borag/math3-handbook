@@ -20,7 +20,7 @@ Demek ki $T_n(a)$, $\int \overline{f} g \, a \, dm$ iç çarpımı için $1, z, 
 ::: lemma lem:tplz-least (İki determinantın oranı) {lean="none: the library has no Toeplitz matrices of a symbol, and the book does the elimination by hand"}
 Her $n \ge 0$ için
 $$ \frac{D_{n+1}(a)}{D_n(a)} = \min_p \int |p|^2 a \, dm = \min_q \int |q|^2 a \, dm , $$ {#eq:tplz-least}
-burada $p$, baş katsayısı 1 olan $n$ dereceli polinomları, $q$ ise derecesi en çok $n$ olan ve $q(0) = 1$'i sağlayan polinomları tarar.
+burada $p$, baş katsayısı 1 olan $n$. dereceden polinomları, $q$ ise derecesi en çok $n$ olan ve $q(0) = 1$'i sağlayan polinomları tarar.
 :::
 
 ::: proof
@@ -80,7 +80,7 @@ Eşitlik $r_0 = \dots = r_n = \frac{1}{n+1}$ için, yani $p = \frac{1 + 2z + 3z^
 
 Teoremin rastgele diziler için bir anlamı vardır. $X_0, X_1, X_2, \dots$, ortalaması 0 olan karmaşık rastgele değişkenler olsun ve $\overline{X_j} X_k$'nin beklenen değeri $a_{j-k}$ olsun. Demek ki iki terimin korelasyonu yalnızca indislerinin farkına bağlıdır. @eq:tplz-quadratic-form gereğince $p = z^n + \sum_{k<n} c_k z^k$ için $\int |p|^2 a \, dm$ sayısı, $|X_n + c_{n-1} X_{n-1} + \dots + c_0 X_0|^2$'nin beklenen değeridir. Demek ki $D_{n+1}/D_n$, $X_n$'yi önceki $n$ değerin bir doğrusal bileşimiyle öngörürsek, en küçük ortalama karesel hatadır. $G(a)$ limiti, bütün geçmişten yapılan bir öngörünün en küçük hatasıdır. $G(a) = 0$ ise geçmiş, sıradaki değeri belirler. Bu, bir yay üzerinde $a = 0$ ise olur; logaritması integrallenebilir olmayan $e^{-1/|\theta|}$ gibi pozitif bir fonksiyon için de olur.
 
-İki not bu kısmı başka konulara bağlar. En iyi $p$ polinomları, $\int \overline{f} g \, a \, dm$ iç çarpımı için $1, z, \dots, z^{n-1}$'e ortogonaldir. Bunlar, [@simon2005b]'nin konusu olan, birim çember üzerindeki ortogonal polinomlardır. $a \ge 0$ bir trigonometrik polinomsa $|f|^2 = a$ olan $f$ dış fonksiyonunun kendisi bir polinomdur. Bu, C6'nın ispatladığı Fejér ve Riesz teoremidir.
+İki açıklama bu kısmı başka konulara bağlar. En iyi $p$ polinomları, $\int \overline{f} g \, a \, dm$ iç çarpımı için $1, z, \dots, z^{n-1}$'e ortogonaldir. Bunlar, [@simon2005b]'nin konusu olan, birim çember üzerindeki ortogonal polinomlardır. $a \ge 0$ bir trigonometrik polinomsa $|f|^2 = a$ olan $f$ dış fonksiyonunun kendisi bir polinomdur. Bu, C6'nın ispatladığı Fejér ve Riesz teoremidir.
 
 ::: check chk:tplz-first-szego
 1. $a(e^{i\theta}) = 5 + 4\cos\theta = |2 + z|^2$ için $D_1$'i, $D_2$'yi, oranlarını ve $G(a)$'yı hesaplayın.

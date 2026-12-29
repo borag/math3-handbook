@@ -60,7 +60,7 @@ $\sigma(-\omega) = \sigma(\omega)$ olduğundan $\tau_+(\omega) = \sigma_-(-\omeg
 
 Çarpanlara ayırma her zaman var değildir. $k$ çekirdeğinin sembolü, üst yarı düzlemde bir sıfırı ve alt yarı düzlemde bir kutbu olan $\frac{\omega - i}{\omega + i}$ olabilir. Ne bir $\sigma_+$ çarpanı ne de bir $\sigma_-$ çarpanı sıfırı alıp kutbu bırakabilir. Bu fonksiyona sık sık ihtiyacımız olduğundan ona bir harf veririz:
 $$ t(\omega) = \frac{\omega - i}{\omega + i} , \qquad \omega = i \, \frac{1 + t}{1 - t} . $$ {#eq:whop-cayley}
-Bu dönüşüm üst yarı düzlemi $|t| < 1$ diskine, alt yarı düzlemi, $\infty$ ile birlikte, çemberin dışına, gerçek doğruyu ise 1 noktası çıkarılmış birim çembere gönderir. $t = e^{i\theta}$ için $\omega = -\cot \frac\theta2$'dir. Demek ki $\omega$, $-\infty$'dan $\infty$'a giderken $t$ noktası çemberi pozitif yönde bir kez, 1'den 1'e dolanır.
+Bu dönüşüm üst yarı düzlemi $|t| < 1$ diskinin üzerine, alt yarı düzlemi çemberin, $\infty$ noktasını da içeren dışının üzerine, gerçek doğruyu ise 1 noktası çıkarılmış birim çemberin üzerine gönderir. $t = e^{i\theta}$ için $\omega = -\cot \frac\theta2$'dir. Demek ki $\omega$, $-\infty$'dan $\infty$'a giderken $t$ noktası çemberi pozitif yönde bir kez, 1'den 1'e dolanır.
 
 $\sigma = 1 - \hat k$'nin $\mathbb{R}$ üzerinde sıfırı olmasın. $G(1) = 1$ ile $G(t) = \sigma(\omega)$ fonksiyonu birim çember üzerinde sürekli ve sıfırsızdır. @def:rhpr-index anlamındaki indeksi bir tam sayıdır.
 
@@ -116,11 +116,11 @@ $\sigma$'nın bir Wiener-Hopf çarpanlara ayırmasını verir.
 *Adım 5: madde 1'deki karşıt.* $\sigma = \sigma_- \sigma_+$ bir çarpanlara ayırma olsun. $\sigma_+$, $t$'nin bir fonksiyonu olarak, kapalı $|t| \le 1$ diskinde sürekli ve sıfırsızdır. Ona $G_+(t)$ deyin. $0 \le \varrho \le 1$ ile $G_+(\varrho t)$ fonksiyonları $G_+$'yı bir sabite bağlar, dolayısıyla @prop:rhpr-index içindeki madde 3 gereğince $\operatorname{wind} G_+ = 0$'dır. $\sigma_-$ için aynısını $G_-(t/\varrho)$ fonksiyonları yapar. Demek ki $\kappa = 0$'dır.
 :::
 
-## Logaritma ve ayırma
+## Logaritma ve ayrışım
 
 İspat, logaritmayı yalnızca küçük $1 + s$ parçası için kullanır. Bir hesap için bütün sembolün logaritmasını alırız.
 
-::: example ex:whop-split (λ = 3/8 için ayırma)
+::: example ex:whop-split (λ = 3/8 için ayrışım)
 $\log \frac{\omega^2 + 1/4}{\omega^2 + 1} = -\int_{1/2}^1 \frac{2a}{\omega^2 + a^2} \, da$ olduğundan $\log \sigma$ fonksiyonu şunun dönüşümüdür:
 $$ \ell(x) = -\int_{1/2}^1 e^{-a|x|} \, da = \frac{e^{-|x|} - e^{-|x|/2}}{|x|} , \qquad \ell(0) = -\tfrac12 . $$
 $\ell$'nin $(0, \infty)$ üzerindeki parçasının dönüşümü $-\int_{1/2}^1 \frac{i}{\omega + ia} \, da = \log \frac{\omega + i/2}{\omega + i}$'dir. Bu $\log \sigma_+$'dır (@fig:whop-split).
@@ -130,7 +130,7 @@ $\ell$'nin $(0, \infty)$ üzerindeki parçasının dönüşümü $-\int_{1/2}^1 
 @ex:whop-split içindeki, $\hat\ell = \log \sigma$ olan $\ell$ fonksiyonu, $x = 0$'da kesilmiş olarak. Sağdaki parçanın dönüşümü $\log \sigma_+$, soldakinin dönüşümü $\log \sigma_-$'dir.
 :::
 
-Birim çember üzerinde bu ayırma bir Fourier serisinin ayrılmasıdır ve onu hızlı Fourier dönüşümü yapar. $\kappa$, $\sigma$'nın dolanım sayısı ve $G(t) = \sigma(\omega)$ olsun. @prop:rhpr-index içindeki madde 5 gereğince çember üzerinde sürekli bir $h$ fonksiyonuyla $t^{-\kappa} G(t) = e^{h(t)}$'dir ve $h(1) = 0$ seçeriz. $c_n$, $h$'nin Fourier katsayıları olsun ve $\sum |c_n| < \infty$ olduğunu varsayın. Bu, örneğin $G$ sürekli türevlenebilirse geçerlidir. O zaman
+Birim çember üzerinde bu ayrışım bir Fourier serisinin ayrışımıdır ve onu hızlı Fourier dönüşümü yapar. $\kappa$, $\sigma$'nın dolanım sayısı ve $G(t) = \sigma(\omega)$ olsun. @prop:rhpr-index içindeki madde 5 gereğince çember üzerinde sürekli bir $h$ fonksiyonuyla $t^{-\kappa} G(t) = e^{h(t)}$'dir ve $h(1) = 0$ seçeriz. $c_n$, $h$'nin Fourier katsayıları olsun ve $\sum |c_n| < \infty$ olduğunu varsayın. Bu, örneğin $G$ sürekli türevlenebilirse geçerlidir. O zaman
 $$ \sigma_+ = \exp \Big( \sum_{n \ge 1} c_n (t^n - 1) \Big) , \qquad \sigma_- = \exp \Big( \sum_{n \le -1} c_n (t^n - 1) \Big) . $$ {#eq:whop-fourier-factors}
 Gerçekten, iki üssün toplamı $h(t) - h(1) = h(t)$'dir. Birinci seri $|t| \le 1$ için düzgün yakınsar ve içeride holomorftur, ikincisi ise aynısını $|t| \ge 1$ için yapar. İkisi de $t = 1$'de, yani $\omega = \infty$'da 0'dır. Demek ki @prop:whop-unique-factors uygulanabilir.
 

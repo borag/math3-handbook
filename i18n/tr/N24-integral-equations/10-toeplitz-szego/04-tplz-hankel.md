@@ -77,9 +77,9 @@ $\alpha_1, \alpha_2, \dots$ karmaşık sayılar olsun. $(\alpha_{j+k+1})_{j, k \
 $a \in L^\infty(\mathbb{T})$ olsun. $H(a)$ operatörü, ancak ve ancak $\mathbb{T}$ üzerinde her $k \ge 1$ için $b_k = a_k$ olan sürekli bir $b$ fonksiyonu varsa kompakttır.
 :::
 
-Birinci sonuca **Nehari teoremi** (Nehari's theorem) denir. Bu teorem, örneğin en iyi sembolü bulduğunu söyler. Her $k \ge 1$ için $b_k = \frac1k$ olan her sınırlı $b$ fonksiyonu için $\lVert b \rVert_\infty \ge \pi$'dir, çünkü Hilbert matrisinin normu $\pi$'dir. İkinci sonuç, @prop:tplz-hankel-compact önermesinin 1. maddesinin, olabilecek en iyi biçimde, tersidir. Demek ki hiçbir sürekli fonksiyonun $k \ge 1$ için katsayıları $\frac1k$ değildir.
+Birinci sonuca **Nehari teoremi** (Nehari's theorem) denir. Bu teorem, örneğin en iyi sembolü bulduğunu söyler. Her $k \ge 1$ için $b_k = \frac1k$ olan her sınırlı $b$ fonksiyonu için $\lVert b \rVert_\infty \ge \pi$'dir, çünkü Hilbert matrisinin normu $\pi$'dir. İkinci sonuç, @prop:tplz-hankel-compact önermesinin 1. maddesinin, olabilecek en iyi biçimde, karşıtıdır. Demek ki hiçbir sürekli fonksiyonun $k \ge 1$ için katsayıları $\frac1k$ değildir.
 
-::: pitfall pit:tplz-hankel-symbol (Sembol tek değildir)
+::: pitfall pit:tplz-hankel-symbol (Sembol tek türlü belirli değildir)
 Bir Toeplitz operatörü sembolünü belirler ve $\lVert T(a) \rVert = \lVert a \rVert_\infty$'dur. Hankel operatörleri için bu iki ifadeden hiçbiri doğru değildir. $H(a)$ operatörü $a = z^{-1}$ için, ayrıca her sabit $a$ için 0'dır. Büyük bir sembolden Hankel operatörünün büyük olduğu, ya da sürekli olmayan bir sembolden $H(a)$'nın kompakt olmadığı sonucunu çıkarmayın. $\overline{a} \in H^\infty$ ise, $a$ sürekli olmasa da, $H(a) = 0$'dır.
 :::
 

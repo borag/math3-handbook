@@ -12,7 +12,7 @@ Birinci limit teoremi $D_{n+1}/D_n$'nin limitini verir. Determinantların kendil
 
 $b$, $\mathbb{T}$ üzerinde şunları sağlayan bir fonksiyon olsun:
 $$ \sum_{k \in \mathbb{Z}} |b_k| < \infty \qquad \text{ve} \qquad \sum_{k \in \mathbb{Z}} |k| \, |b_k|^2 < \infty . $$ {#eq:tplz-smooth}
-Birinci koşul gereğince $b$ süreklidir (@thm:fser-absolute-convergence). İkinci türevi sürekli olan bir fonksiyon ikisini de sağlar, çünkü o zaman $|b_k| \le \frac{C}{k^2}$'dir. $\mathcal{W}$, böyle bütün fonksiyonların şu normla kümesi olsun:
+Birinci koşul gereğince $b$ süreklidir (@thm:fser-absolute-convergence). İkinci türevi sürekli olan bir fonksiyon ikisini de sağlar, çünkü o zaman $|b_k| \le \frac{C}{k^2}$'dir. $\mathcal{W}$, böyle bütün fonksiyonların kümesi olsun; normu şudur:
 $$ \lVert b \rVert_{\mathcal{W}} = \sum_k |b_k| + \Big( \sum_k |k| \, |b_k|^2 \Big)^{1/2} . $$
 
 ::: lemma lem:tplz-algebra (Bir sembol cebiri) {lean="none: the library does not have this algebra of functions on the circle"}

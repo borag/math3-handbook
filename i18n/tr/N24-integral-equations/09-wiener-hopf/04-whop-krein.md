@@ -92,7 +92,7 @@ Hölder eşitsizliği gereğince $g \mapsto \int g w_j \, dx$, her $p$ için $L^
 :::
 
 ::: remark rem:whop-index-sign (İndeksin işareti)
-$W_\sigma$'nın indeksi, $\sigma$'nın dolanım sayısının *eksi* işaretlisidir. Nedenini $S$ operatörü gösterir: $t$'nin dolanım sayısı 1'dir ve $S$, bir koşulla birebirdir. @sec:tplz-toeplitz kısmındaki $z$ sembollü Toeplitz operatörü de bu özellikleri taşır ve Bölüm 11 bütün Toeplitz operatörleri için aynı işareti bulur. @sec:rhpr-dominant kısmında $aI + bS$'nin indeksi, $\frac{a - b}{a + b}$ katsayısının indeksinin *artı* işaretlisidir. Nedeni bu oranın seçimidir. $\frac{a + b}{a - b}$ ile orada da işaret eksi olurdu.
+$W_\sigma$'nın indeksi, $\sigma$'nın dolanım sayısının *eksi* işaretlisidir. Nedenini $S$ operatörü gösterir: $t$'nin dolanım sayısı 1'dir ve $S$ birebirdir, görüntüsünü ise bir koşul belirler. @sec:tplz-toeplitz kısmındaki $z$ sembollü Toeplitz operatörü de bu özellikleri taşır ve Bölüm 11 bütün Toeplitz operatörleri için aynı işareti bulur. @sec:rhpr-dominant kısmında $aI + bS$'nin indeksi, $\frac{a - b}{a + b}$ katsayısının indeksinin *artı* işaretlisidir. Nedeni bu oranın seçimidir. $\frac{a + b}{a - b}$ ile orada da işaret eksi olurdu.
 :::
 
 $\sigma = t^\kappa$ için taban fonksiyonları ve $w_j$ fonksiyonları basittir, çünkü iki çarpan da 1'dir. @fig:whop-krein onları gösterir.
