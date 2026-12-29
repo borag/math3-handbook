@@ -55,7 +55,7 @@ $[1, \infty)$ yarı doğrusu burada gerçek bir engeldir. Bir $x > 1$ noktasın�
 
 $\operatorname{Re} c > \operatorname{Re} b > 0$ varsayımı fonksiyona değil, integrale aittir. Komşu parametreler arasındaki iki bağıntı onu ortadan kaldırır.
 
-::: theorem thm:hygf-continuation (Kesimli düzleme devam) {lean="none: Mathlib has the function only as the sum of its series"}
+::: theorem thm:hygf-continuation (Yarıklı düzleme devam) {lean="none: Mathlib has the function only as the sum of its series"}
 $c \notin \{0, -1, -2, \dots\}$ olmak üzere $a, b, c \in \mathbb{C}$ olsun.
 
 1. $F(a, b; c; z)$ fonksiyonunun $|z| < 1$ diskinden $\mathbb{C} \setminus [1, \infty)$'a tam olarak bir holomorf devamı vardır. Devam için de $F(a, b; c; z)$ yazarız.

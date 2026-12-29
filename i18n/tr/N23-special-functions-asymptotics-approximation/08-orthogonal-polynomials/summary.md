@@ -14,7 +14,7 @@ reviewed_by: ""
 - $(0, \infty)$ üzerindeki $x^{-\ln x} (1 + \varepsilon \sin(2\pi \ln x))$ ağırlıklarının momentleri bütün $\varepsilon \in [-1, 1]$ için aynıdır (@prop:opol-stieltjes).
 - Destek kompaktsa (@prop:opol-complete-compact) ya da bir $c > 0$ için $\int e^{c|x|} w \, dx < \infty$ ise (@thm:opol-complete) polinomlar $L^2(\mu)$ içinde yoğundur.
 - Jacobi, Gegenbauer, Laguerre ve Hermite polinomlarının (@def:opol-classical) Rodrigues formülleri (@thm:opol-rodrigues), ikinci mertebeden diferansiyel denklemleri (@prop:opol-classical-ode) ve açık normları (@prop:opol-norms) vardır. Kitaplar farklı sabit çarpanlar kullanır (@pit:opol-normalization).
-- Üreteç fonksiyonları: $\sum C_n^{(\lambda)}(x) \, r^n = (1 - 2xr + r^2)^{-\lambda}$ ve Laguerre ile Hermite polinomları için benzer formüller (@thm:opol-generating). Mehler formülü, $H_n(x) \, H_n(y)$ çarpımlarını iki değişkenli bir Gauss fonksiyonuna toplar (@thm:opol-mehler).
+- Üreteç fonksiyonları: $\sum C_n^{(\lambda)}(x) \, r^n = (1 - 2xr + r^2)^{-\lambda}$ ve Laguerre ile Hermite polinomları için benzer formüller (@thm:opol-generating). Mehler formülü, $H_n(x) \, H_n(y)$ çarpımlarının toplamını iki değişkenli bir Gauss fonksiyonu olarak verir (@thm:opol-mehler).
 - Büyük $n$ için ve aralığın içinde $P_n(\cos\theta) \approx \sqrt{\frac{2}{\pi n \sin\theta}} \, \cos \big( (n + \frac12) \theta - \frac\pi4 \big)$'tür (@thm:opol-legendre-asymptotic). Ucun yakınında $n^{-\alpha} P_n^{(\alpha,\beta)}(\cos\frac zn)$, $(z/2)^{-\alpha} J_\alpha(z)$'ye yakınsar (@thm:opol-mehler-heine).
 - Bir program düğümleri $J_n$'nin özdeğerleri olarak, ağırlıkları özvektörlerin ilk girdilerinden bulur (@prop:opol-golub-welsch). $p_n$'nin katsayıları kötü bir başlangıçtır (@pit:opol-coefficients).
 

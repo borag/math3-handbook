@@ -62,7 +62,7 @@ Bir serinin hızı argümanının mutlak değerine bağlıdır. Bu yüzden mutla
 Düzlemin, altı argümandan her birinin mutlak değerinin en küçük olduğu bölgeleri. Sınırlar $|z| = 1$ ve $|z - 1| = 1$ çemberleri ile $\operatorname{Re} z = \frac12$ doğrusudur. Altı bölgenin hepsi $e^{i \pi/3}$ ve $e^{-i\pi/3}$ noktalarında (noktalar) buluşur.
 :::
 
-Bu noktalarda diferansiyel denklem yardım eder. $\operatorname{Re} z \le 2$ için $F$ fonksiyonu, merkezi $\frac z2$ ve yarıçapı $|1 - \frac z2|$ olan diskte holomorftur, çünkü sonlu tek tekil noktası 1'dir. $z = e^{i\pi/3}$ için bu yarıçap $\frac{\sqrt3}{2}$'dir ve $z$'nin merkeze uzaklığı $\frac12$'dir. Demek ki $\frac z2$'deki Taylor serisi, oranı $\frac{1}{\sqrt3} = 0.577$ olan bir geometrik seri gibi yakınsar. Denklem, onun katsayıları için bir indirgeme bağıntısı verir. $\frac z2$'deki değer ve türev 0'daki seriden gelir.
+Bu noktalarda diferansiyel denklem yardım eder. $\operatorname{Re} z \le 2$ için $F$ fonksiyonu, merkezi $\frac z2$ ve yarıçapı $|1 - \frac z2|$ olan diskte holomorftur, çünkü 1'den başka sonlu tekil noktası yoktur. $z = e^{i\pi/3}$ için bu yarıçap $\frac{\sqrt3}{2}$'dir ve $z$'nin merkeze uzaklığı $\frac12$'dir. Demek ki $\frac z2$'deki Taylor serisi, oranı $\frac{1}{\sqrt3} = 0.577$ olan bir geometrik seri gibi yakınsar. Denklem, onun katsayıları için bir indirgeme bağıntısı verir. $\frac z2$'deki değer ve türev 0'daki seriden gelir.
 
 ::: algorithm alg:hygf-choice (En iyi argümanla F)
 Girdi: $c \notin \{0, -1, -2, \dots\}$ olan $a$, $b$, $c$ ve $z \in \mathbb{C} \setminus [1, \infty)$. Çıktı: $F(a, b; c; z)$'nin bir yaklaşık değeri.

@@ -51,7 +51,7 @@ $$ K(k) = \frac{\pi}{2 M(1, k')} . $$ {#eq:hygf-k-agm}
 
 $\alpha \ge \beta > 0$ için $I(\alpha, \beta) = \frac1\alpha K \big( \sqrt{1 - \beta^2/\alpha^2} \big)$ olsun. Aritmetik-geometrik ortalamanın bir adımında $I$'nın değişmediğini gösteriyoruz. $\alpha_1 = \frac{\alpha + \beta}{2}$, $\beta_1 = \sqrt{\alpha \beta}$ ve $k = \frac{\alpha - \beta}{\alpha + \beta}$ olsun. O zaman
 $$ 1 + k = \frac{\alpha}{\alpha_1} , \qquad \frac{2 \sqrt k}{1 + k} = \frac{\sqrt{\alpha^2 - \beta^2}}{\alpha} , \qquad k^2 = 1 - \frac{4 \alpha \beta}{(\alpha + \beta)^2} = 1 - \frac{\beta_1^2}{\alpha_1^2} . $$
-Demek ki @eq:hygf-landen, $I(\alpha, \beta) = \frac{1 + k}{\alpha} K(k) = \frac{1}{\alpha_1} K(k) = I(\alpha_1, \beta_1)$ olduğunu söyler. Adımı tekrarlarız. İki dizinin ortak limiti $M(\alpha, \beta) > 0$'dır ve $K$, $K(0) = \frac\pi2$ ile süreklidir. Bu yüzden $I(\alpha, \beta) = \frac{\pi}{2 M(\alpha, \beta)}$'dır. Sonuç, $\alpha = 1$, $\beta = k'$ durumudur.
+Demek ki @eq:hygf-landen, $I(\alpha, \beta) = \frac{1 + k}{\alpha} K(k) = \frac{1}{\alpha_1} K(k) = I(\alpha_1, \beta_1)$ olduğunu söyler. Adımı tekrarlarız. İki dizinin ortak limiti $M(\alpha, \beta) > 0$'dır ve $K$ süreklidir ve $K(0) = \frac\pi2$'dir. Bu yüzden $I(\alpha, \beta) = \frac{\pi}{2 M(\alpha, \beta)}$'dır. Sonuç, $\alpha = 1$, $\beta = k'$ durumudur.
 :::
 
 Bu, @thm:ell-agm-period için ikinci bir ispattır. N5 integralde bir değişken değiştirmesi kullandı, burada ise sonuç diferansiyel denklemden gelir.
@@ -90,9 +90,9 @@ $0 < q < 1$ olsun.
 :::
 
 ::: proof
-*Madde 1.* Buradaki bütün çift katlı seriler mutlak yakınsar, dolayısıyla terimlerinin sırasını değiştirebiliriz. $\vartheta_3(q)^2$ karesi, $q^{m^2 + n^2}$'nin bütün $(m, n) \in \mathbb{Z}^2$ üzerinden toplamıdır ve $\vartheta_4(q)^2$'de ek olarak $(-1)^{m + n}$ işareti vardır. $\vartheta_3(q)^2 + \vartheta_4(q)^2$'de yalnızca $m + n$'nin çift olduğu ikililer, 2 çarpanıyla kalır. Bu ikililer, $(u, v) \in \mathbb{Z}^2$ ile $m = u + v$, $n = u - v$'dir ve $m^2 + n^2 = 2u^2 + 2v^2$'dir. Demek ki toplam $2 \vartheta_3(q^2)^2$'dir. Farkta ise $m + n$'nin tek sayı olduğu ikililer kalır. Bunlar $m = u + v + 1$, $n = u - v$'dir ve $m^2 + n^2 = 2 (u + \frac12)^2 + 2 (v + \frac12)^2$'dir. Demek ki
+*Madde 1.* Buradaki bütün çift seriler mutlak yakınsar, dolayısıyla terimlerinin sırasını değiştirebiliriz. $\vartheta_3(q)^2$ karesi, $q^{m^2 + n^2}$'nin bütün $(m, n) \in \mathbb{Z}^2$ üzerinden toplamıdır ve $\vartheta_4(q)^2$'de ek olarak $(-1)^{m + n}$ işareti vardır. $\vartheta_3(q)^2 + \vartheta_4(q)^2$'de yalnızca $m + n$'nin çift sayı olduğu ikililer, 2 çarpanıyla kalır. Bu ikililer, $(u, v) \in \mathbb{Z}^2$ ile $m = u + v$, $n = u - v$'dir ve $m^2 + n^2 = 2u^2 + 2v^2$'dir. Demek ki toplam $2 \vartheta_3(q^2)^2$'dir. Farkta ise $m + n$'nin tek sayı olduğu ikililer kalır. Bunlar $m = u + v + 1$, $n = u - v$'dir ve $m^2 + n^2 = 2 (u + \frac12)^2 + 2 (v + \frac12)^2$'dir. Demek ki
 $$ \vartheta_3(q)^2 - \vartheta_4(q)^2 = 2 \, \vartheta_2(q^2)^2 . $$
-$\vartheta_3(q) \vartheta_4(q)$ çarpımı, $(-1)^n q^{m^2 + n^2}$'nin toplamıdır. $m + n$'nin tek sayı olduğu $(m, n)$ ve $(n, m)$ ikilileri birbirini götürür. $m + n$'nin çift olduğu ikililer $(-1)^{u - v} q^{2u^2 + 2v^2}$'nin toplamını verir ve bu $\vartheta_4(q^2)^2$'dir.
+$\vartheta_3(q) \vartheta_4(q)$ çarpımı, $(-1)^n q^{m^2 + n^2}$'nin toplamıdır. $m + n$'nin tek sayı olduğu $(m, n)$ ve $(n, m)$ ikilileri birbirini götürür. $m + n$'nin çift sayı olduğu ikililer $(-1)^{u - v} q^{2u^2 + 2v^2}$'nin toplamını verir ve bu $\vartheta_4(q^2)^2$'dir.
 
 Son özdeşlik için $\vartheta_2(q)^2 = 2 \, \vartheta_2(q^2) \, \vartheta_3(q^2)$ gerekir. $q^{(m + 1/2)^2 + (n + 1/2)^2}$'nin toplamında $r = m + n + 1$ ve $s = m - n$ olsun. O zaman $r$ ve $s$, pariteleri farklı herhangi iki tam sayıdır ve üs $\frac12 (r^2 + s^2)$'dir. $r = 2i + 1$ ve $s = 2j$ olan ikililer $2 (i + \frac12)^2 + 2j^2$ üssünü ve $\vartheta_2(q^2) \vartheta_3(q^2)$ toplamını verir. $r$'nin çift, $s$'nin tek sayı olduğu ikililer aynısını verir. Şimdi
 $$ \vartheta_3(q)^4 - \vartheta_4(q)^4 = \big( 2 \vartheta_3(q^2)^2 \big) \big( 2 \vartheta_2(q^2)^2 \big) = \vartheta_2(q)^4 . $$

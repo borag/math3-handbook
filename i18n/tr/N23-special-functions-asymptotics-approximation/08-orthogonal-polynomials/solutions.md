@@ -174,7 +174,7 @@ $$ N E' = x P'^2 - P P' - x P P'' . $$
 $$ N E' = P^2 \sum_{k=1}^n \Big( \frac{x}{(x - x_k)^2} - \frac{1}{x - x_k} \Big) = P^2 \sum_{k=1}^n \frac{x_k}{(x - x_k)^2} . $$
 Sıfırlar simetriktir. $x_k > 0$ ve $-x_k$ sıfırları birlikte şunu verir:
 $$ \frac{x_k}{(x - x_k)^2} - \frac{x_k}{(x + x_k)^2} = \frac{4x \, x_k^2}{(x^2 - x_k^2)^2} \ge 0 \qquad (x \ge 0) . $$
-Demek ki $[0, 1]$ üzerinde $E' \ge 0$'dır. $P$'nin bütün sıfırları basit olduğundan $x = 0$'da $E(0) = P(0)^2 + P'(0)^2/N > 0$'dır. Demek ki $[0, 1]$ üzerinde $E > 0$'dır ve $E$ çift olduğundan $[-1, 0]$ üzerinde de öyledir. İddia bundan çıkar. $x = \pm 1$'de $1 - x^2$ çarpanı 0'dır ve orada eşitlik geçerlidir.
+Demek ki $[0, 1]$ üzerinde $E' \ge 0$'dır. $P$'nin bütün sıfırları basit olduğundan $x = 0$'da $E(0) = P(0)^2 + P'(0)^2/N > 0$'dır. Demek ki $[0, 1]$ üzerinde $E > 0$'dır ve $E$ çift fonksiyon olduğundan $[-1, 0]$ üzerinde de öyledir. İddia bundan çıkar. $x = \pm 1$'de $1 - x^2$ çarpanı 0'dır ve orada eşitlik geçerlidir.
 :::
 
 ::: solution exr:opol-bochner

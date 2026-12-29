@@ -46,9 +46,9 @@ $$ C_n^{(\lambda)}(\cos\theta) = \sum_{j+k=n} \frac{(\lambda)_j \, (\lambda)_k}{
 $\lambda > 0$ için bütün katsayılar pozitiftir, dolayısıyla mutlak değer en büyük değerini $\theta = 0$'da alır. Demek ki $[-1, 1]$ üzerinde $|C_n^{(\lambda)}(x)| \le C_n^{(\lambda)}(1)$'dir ve özel olarak $|P_n(x)| \le 1$'dir.
 
 ::: example ex:opol-potential (Bir dipol ve bir kuadrupol)
-Bir eksen üzerinde $h$ yüksekliğine bir $+1$ yükü, $-h$ yüksekliğine bir $-1$ yükü koyun. Başlangıç noktasından uzaklığı $R > h$ olan ve eksenle $\theta$ açısı yapan bir noktada potansiyel şudur:
+Bir eksen üzerinde $h$ yüksekliğine bir $+1$ yükü, $-h$ yüksekliğine bir $-1$ yükü koyun. Orijinden uzaklığı $R > h$ olan ve eksenle $\theta$ açısı yapan bir noktada potansiyel şudur:
 $$ \frac1R \sum_{n=0}^\infty \big( P_n(\cos\theta) - P_n(-\cos\theta) \big) \Big( \frac hR \Big)^n = \frac{2h \cos\theta}{R^2} + \frac{2h^3 P_3(\cos\theta)}{R^4} + \cdots . $$
-İlk terim bir dipolün potansiyelidir. Çift terimler birbirini götürür. $\pm h$'deki iki $+1$ yükü ile 0'daki bir $-2$ yükü, en büyük terim olarak $\frac{2h^2 P_2(\cos\theta)}{R^3}$ terimini bırakır ve bu bir kuadrupoldür. $h = 1$, $R = 5$ ve $\theta = 60°$ için dipolün iki terimi $0.04 - 0.0014 = 0.0386$ verir ve kesin potansiyel $0.03861$'dir.
+İlk terim bir dipolün potansiyelidir. Çift indisli terimler birbirini götürür. $\pm h$'deki iki $+1$ yükü ile 0'daki bir $-2$ yükü, en büyük terim olarak $\frac{2h^2 P_2(\cos\theta)}{R^3}$ terimini bırakır ve bu bir kuadrupoldür. $h = 1$, $R = 5$ ve $\theta = 60°$ için dipolün iki terimi $0.04 - 0.0014 = 0.0386$ verir ve kesin potansiyel $0.03861$'dir.
 :::
 
 ## Mehler formülü

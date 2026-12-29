@@ -38,7 +38,7 @@ $\mu((c, d)) = 0$ olsun. O zaman $p_n$'nin $(c, d)$ içinde en çok bir sıfır�
 $$ 0 = \int p_n \, q \, d\mu = \int (x - x_1)(x - x_2) \, q(x)^2 \, d\mu(x) . $$
 Ama $(c, d)$'nin dışındaki bütün $x$'ler için $(x - x_1)(x - x_2) > 0$'dır, dolayısıyla integral pozitiftir. Bu bir çelişkidir.
 
-Şimdi $\mu$, $[-2, -1] \cup [1, 2]$ üzerinde $dx$ olsun. Ölçü simetriktir. Demek ki $p_n$'nin sıfırları simetriktir (@exr:opol-symmetric); $n$ tek sayı ise $p_n$'nin 0 sıfırı vardır, $n$ çift ise boşlukta hiç sıfırı yoktur. $p_4$'ün sıfırları $\pm 1.24815$ ve $\pm 1.81870$, $p_5$'in sıfırları $0$, $\pm 1.31058$ ve $\pm 1.84886$'dır. İndirgeme bağıntısının sayıları $b_n = 0$ ve şunlardır:
+Şimdi $\mu$, $[-2, -1] \cup [1, 2]$ üzerinde $dx$ olsun. Ölçü simetriktir. Demek ki $p_n$'nin sıfırları simetriktir (@exr:opol-symmetric); $n$ tek sayı ise $p_n$'nin 0 sıfırı vardır, $n$ çift sayı ise boşlukta hiç sıfırı yoktur. $p_4$'ün sıfırları $\pm 1.24815$ ve $\pm 1.81870$, $p_5$'in sıfırları $0$, $\pm 1.31058$ ve $\pm 1.84886$'dır. İndirgeme bağıntısının sayıları $b_n = 0$ ve şunlardır:
 $$ a_1, \dots, a_6 = 1.52753, \; 0.56904, \; 1.48607, \; 0.51995, \; 1.49503, \; 0.50846 . $$
 Legendre ağırlığındakinin tersine, bunlar tek bir limite yakınsamaz. İndisi $n$ tek sayı olanlar $\frac32$'ye, ötekiler $\frac12$'ye yaklaşır. 2 periyodu boşluğun izidir.
 :::

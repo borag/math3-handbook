@@ -100,7 +100,7 @@ $$ P_n(x) = \Big( \frac{1 + x}{2} \Big)^n F \Big( -n, -n; 1; \frac{x - 1}{x + 1}
 :::
 
 ::: solution exr:hygf-hermite
-$y = H_{2n}$ polinomu $y'' - 2xy' + 4ny = 0$'ı sağlar (@exr:frob-hermite-recurrence) ve çifttir. Demek ki $u = x^2$ ve bir $w$ polinomu ile $y = w(u)$'dur. $y' = 2x w'$ ve $y'' = 2w' + 4u w''$'den $u w'' + (\frac12 - u) w' + n w = 0$ elde ederiz. Bu, $a = -n$, $c = \frac12$ ile @eq:hygf-kummer-equation denklemidir. $(k + 1)(k + c) u_{k+1} = (k + a) u_k$ indirgeme bağıntısı, 0'da holomorf olan her çözümün $M(-n, \frac12, u)$'nun bir katı olduğunu gösterir. Çarpan $H_{2n}(0)$'dır. Bu, $e^{-x^2}$'nin 0'daki $2n$. mertebeden türevidir, dolayısıyla $(2n)!$ çarpı $x^{2n}$'nin $\frac{(-1)^n}{n!}$ katsayısıdır.
+$y = H_{2n}$ polinomu $y'' - 2xy' + 4ny = 0$'ı sağlar (@exr:frob-hermite-recurrence) ve çift fonksiyondur. Demek ki $u = x^2$ ve bir $w$ polinomu ile $y = w(u)$'dur. $y' = 2x w'$ ve $y'' = 2w' + 4u w''$'den $u w'' + (\frac12 - u) w' + n w = 0$ elde ederiz. Bu, $a = -n$, $c = \frac12$ ile @eq:hygf-kummer-equation denklemidir. $(k + 1)(k + c) u_{k+1} = (k + a) u_k$ indirgeme bağıntısı, 0'da holomorf olan her çözümün $M(-n, \frac12, u)$'nun bir katı olduğunu gösterir. Çarpan $H_{2n}(0)$'dır. Bu, $e^{-x^2}$'nin 0'daki $2n$. mertebeden türevidir, dolayısıyla $(2n)!$ çarpı $x^{2n}$'nin $\frac{(-1)^n}{n!}$ katsayısıdır.
 
 $H_{2n+1}$ polinomu tek fonksiyondur, dolayısıyla $x \, w(x^2)$'dir. $y'' - 2xy' + (4n + 2) y = 0$ denklemi $u w'' + (\frac32 - u) w' + n w = 0$ olur. Demek ki $w = w(0) \, M(-n, \frac32, u)$ ve $w(0) = H_{2n+1}'(0)$'dır. $g$, $e^{-x^2}$'nin $2n + 1$. mertebeden türevi olmak üzere $H_{2n+1} = -e^{x^2} g$'dir ve $g(0) = 0$'dır. Demek ki
 $$ H_{2n+1}'(0) = -g'(0) = -\frac{(-1)^{n+1} (2n + 2)!}{(n + 1)!} = (-1)^n \, \frac{2 (2n + 1)!}{n!} . $$
@@ -171,7 +171,7 @@ $EK'$'nün katsayısı $k'^2 + k^2 - 1 = 0$, $E'K$'ninki $-k^2 - k'^2 + 1 = 0$'d
 $$ G(k + 1) - G(k) = \tfrac12 P \big( (a - k)(b - k)(C - k) + (a + k)(b + k)(C + k) \big) = P \big( abC + k^2 (a + b + C) \big) . $$
 İddianın sol tarafı $P$ çarpı $C (a + C)(b + C) - (a + b + C)(C^2 - k^2)$'dir ve bu da $abC + k^2 (a + b + C)$'dir.
 2. Bütün $k \in \mathbb{Z}$ üzerinden toplarız. Yalnızca sonlu sayıda $G(k)$, 0'dan farklıdır, dolayısıyla sağ taraf 0 verir. $S_c = \sum_k T_c(k)$ için bu, $S_C = \frac{a + b + C}{C (a + C)(b + C)} \, S_c$ olduğunu söyler. İddiadaki formül aynı indirgeme bağıntısını sağlar. $c = 0$ için yalnızca $k = 0$ terimi kalır. Bu terim $\frac{1}{(a!)^2 (b!)^2}$'dir ve formül aynısını verir.
-3. $a = b = c = n$ için $T_n(k) = \frac{(-1)^k}{((2n)!)^3} \binom{2n}{n + k}^3$'tür. Demek ki $\sum_k (-1)^k \binom{2n}{n + k}^3 = \frac{(3n)!}{(n!)^3}$'tür. $k$'nin yerine $n + k$ geçince işaret $(-1)^n$ kadar değişir.
+3. $a = b = c = n$ için $T_n(k) = \frac{(-1)^k}{((2n)!)^3} \binom{2n}{n + k}^3$'tür. Demek ki $\sum_k (-1)^k \binom{2n}{n + k}^3 = \frac{(3n)!}{(n!)^3}$'tür. $k$'nin yerine $n + k$ geçince işaret $(-1)^n$ ile çarpılır.
 :::
 
 ::: solution exr:hygf-triangle
@@ -212,7 +212,7 @@ Burada $\varepsilon_n \to 0$'dır. $r_n$ dizisi sınırlıdır, dolayısıyla $|
 :::
 
 ::: solution exr:hygf-circle
-1. Mutlak değerler $z$ ve $\frac1z$ için 1'dir. $1 - z$ ve $1 - \frac1z$ için $2 \sin \frac\varphi2$, $\frac{z}{z - 1}$ ve $\frac{1}{1 - z}$ için $\frac{1}{2 \sin(\varphi/2)}$'dir. Demek ki $60^\circ$ dışındaki bütün $\varphi$'ler için bunlardan biri 1'den küçüktür.
+1. Mutlak değerler $z$ ve $\frac1z$ için 1'dir. $1 - z$ ve $1 - \frac1z$ için $2 \sin \frac\varphi2$, $\frac{z}{z - 1}$ ve $\frac{1}{1 - z}$ için $\frac{1}{2 \sin(\varphi/2)}$'dir. Demek ki $60^\circ$ dışındaki bütün $\varphi$'ler için bunlardan en az biri 1'den küçüktür.
 2. $a - b = \frac16$ ve $c - a - b = \frac{5}{12}$ olduğundan tablodaki koşullar sağlanır. Paketin `F` fonksiyonu $15^\circ$ için $1 - z$'yi ya da $1 - \frac1z$'yi, $60^\circ$ için Taylor serisini, öteki açılar için $\frac{z}{z - 1}$'i ya da $\frac{1}{1 - z}$'yi alır.
 
 | $\varphi$ | $F(\frac12, \frac13; \frac54; e^{i\varphi})$ |

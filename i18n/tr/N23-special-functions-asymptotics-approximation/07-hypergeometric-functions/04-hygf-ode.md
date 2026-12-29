@@ -33,7 +33,7 @@ Bu, $a$, $b$ ve $c$'nin yerinde $a - c + 1$, $b - c + 1$ ve $2 - c$ ile yine @eq
 
 *Madde 3.* $z_0 \in G$ olsun. $z_0$ yakınında denklem, holomorf $p$ ve $q$ ile $w'' = p w' + q w$ biçimindedir. Art arda türev almak, $w$'nin $z_0$'daki bütün türevlerini $w(z_0)$ ve $w'(z_0)$ ile ifade eder. İki sayı da 0 ise $w$'nin Taylor serisi 0'dır ve $G$ üzerinde $w = 0$'dır. Demek ki $w \mapsto (w(z_0), w'(z_0))$ doğrusal dönüşümü birebirdir ve boyut en çok 2'dir.
 
-$c \notin \mathbb{Z}$ olsun ve $D$ üzerinde $z^{1-c} F(a - c + 1, b - c + 1; 2 - c; z) = \lambda F(a, b; c; z)$ olduğunu varsayalım. İki hipergeometrik fonksiyon da 0'da 1'dir. Demek ki 0 yakınında $z^{1-c}$ fonksiyonu, 0'da holomorf olan bir fonksiyona eşittir. Ama $z^{1-c}$'nin $(-\infty, 0)$'ın bir noktasındaki yukarıdan ve aşağıdan limitleri $e^{2 \pi i (1 - c)} \ne 1$ çarpanı kadar farklıdır. Bu bir çelişkidir. Demek ki iki çözüm doğrusal bağımsızdır ve bir taban oluşturur.
+$c \notin \mathbb{Z}$ olsun ve $D$ üzerinde $z^{1-c} F(a - c + 1, b - c + 1; 2 - c; z) = \lambda F(a, b; c; z)$ olduğunu varsayalım. İki hipergeometrik fonksiyon da 0'da 1'dir. Demek ki 0 yakınında $z^{1-c}$ fonksiyonu, 0'da holomorf olan bir fonksiyona eşittir. Ama $z^{1-c}$'nin $(-\infty, 0)$'ın bir noktasındaki yukarıdan ve aşağıdan limitleri arasında $e^{2 \pi i (1 - c)} \ne 1$ çarpanı vardır. Bu bir çelişkidir. Demek ki iki çözüm doğrusal bağımsızdır ve bir taban oluşturur.
 :::
 
 $c = 1$ ise iki çözüm eşittir. O zaman ikinci çözüm, @sec:frob-method kısmındaki yöntemle görüldüğü gibi $\ln z$ içerir. $c$ başka bir tam sayıysa iki fonksiyondan biri tanımlı değildir ve genel olarak yine bir logaritma ortaya çıkar.

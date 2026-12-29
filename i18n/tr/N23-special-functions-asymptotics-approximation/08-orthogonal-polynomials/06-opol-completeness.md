@@ -47,7 +47,7 @@ $$ \Phi^{(n)}(0) = \int_{-\infty}^\infty (-ix)^n \, g(x) \, w(x) \, dx = 0 \qqua
 *Son.* $\Phi$'nin 0'daki kuvvet serisi 0'dır. Demek ki 0 yakınında $\Phi = 0$'dır ve [[identity-theorem|özdeşlik teoremi]] (@thm:cif-identity) gereğince $S$ içinde $\Phi = 0$'dır. Gerçek $\xi$ için $\Phi(2\pi\xi)$ sayısı, $g w$'nin $\xi$'deki Fourier dönüşümüdür ve $g w \in L^1(\mathbb{R})$'dir. @cor:ftr-injective gereğince hemen her yerde $g w = 0$'dır. Demek ki $g$, $L^2(\mathbb{R}, w \, dx)$ içinde 0'dır ve @prop:hilb-perp-perp iddiayı verir.
 :::
 
-Teorem $e^{-x^2}$ ağırlığını kapsar, dolayısıyla Hermite fonksiyonlarının tam olduğuna ilişkin ikinci bir ispat verir (@thm:plch-hermite-basis). $\alpha > -1$ ile $(0, \infty)$ üzerindeki $x^\alpha e^{-x}$'i ve bütün $s \ge 1$'ler için $e^{-|x|^s}$'yi kapsar. Daha yavaş bir azalma için teorem yanlış olabilir: @exr:opol-quarter bunu $(0, \infty)$ üzerindeki $e^{-x^{1/4}}$ için gösterir.
+Teorem $e^{-x^2}$ ağırlığını kapsar, dolayısıyla Hermite fonksiyonlarının tam olduğuna ilişkin ikinci bir ispat verir (@thm:plch-hermite-basis). $\alpha > -1$ ile $(0, \infty)$ üzerindeki $x^\alpha e^{-x}$'i ve bütün $s \ge 1$'ler için $e^{-|x|^s}$'yi kapsar. Daha yavaş bir azalma için teoremin sonucu geçerli olmayabilir: @exr:opol-quarter bunu $(0, \infty)$ üzerindeki $e^{-x^{1/4}}$ için gösterir.
 
 ::: check chk:opol-completeness
 1. $\mu$, $\sum m_k < \infty$ olmak üzere, $k = 1, 2, \dots$ için $\frac1k$'deki $m_k > 0$ nokta kütlelerinin bir toplamı olsun. Polinomlar $L^2(\mu)$ içinde yoğun mudur?

@@ -23,7 +23,7 @@ $$ \int p_m \, p_n \, d\mu = \begin{cases} 1 & \text{eğer } m = n , \\ 0 & \tex
 Bu polinomlara **ölçüye göre ortonormal polinomlar** (orthonormal polynomials of a measure) denir. Baş katsayı, $x^n$'nin katsayısıdır. $p_{-1} = 0$ koyarız.
 :::
 
-Sonraki teorem bunların var ve tek olduğunu söyler. $p_0, \dots, p_{n}$'yi biliyorsak, bunlar derecesi en çok $n$ olan polinomların uzayının bir tabanını oluşturur. Demek ki @eq:opol-orthonormal, $p_n$'nin derecesi $n$'den küçük olan bütün polinomlara ortogonal olduğunu söyler. Bunu sürekli kullanırız.
+Sonraki teorem bunların var olduğunu ve tek biçimde belirli olduğunu söyler. $p_0, \dots, p_{n}$'yi biliyorsak, bunlar derecesi en çok $n$ olan polinomların uzayının bir tabanını oluşturur. Demek ki @eq:opol-orthonormal, $p_n$'nin derecesi $n$'den küçük olan bütün polinomlara ortogonal olduğunu söyler. Bunu sürekli kullanırız.
 
 ::: theorem thm:opol-recurrence (İndirgeme bağıntısı) {lean="none: Mathlib has no orthogonal polynomials of a measure"}
 $\mu$ ölçüsünün tam olarak bir ortonormal polinomlar dizisi vardır ve bunların katsayıları gerçektir.

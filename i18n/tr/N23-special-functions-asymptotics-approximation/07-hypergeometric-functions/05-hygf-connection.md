@@ -82,7 +82,7 @@ $$ F(a, b; a + b; x) = -\frac{\Gamma(a + b)}{\Gamma(a) \Gamma(b)} \big( \ln(1 - 
 ::: proof
 @thm:hygf-connection-one içinde $c = a + b + \varepsilon$ alır ve $\varepsilon \to 0$ yaparız. İki sonsuz terim birleşip bir fark bölümü oluşturur.
 
-*$\varepsilon \ne 0$ için toplam.* $s = 1 - z$ olsun. $0 < \rho < 1$ olan $\rho$'yu o kadar küçük seçeriz ki $|\varepsilon| \le \rho$ için $a + \varepsilon$, $b + \varepsilon$ ve $a + b + \varepsilon$, $\{0, -1, -2, \dots\}$ içinde olmaz. Yansıma formülü şunu verir:
+*$\varepsilon \ne 0$ için toplam.* $s = 1 - z$ olsun. $0 < \rho < 1$ olan $\rho$'yu o kadar küçük seçeriz ki $|\varepsilon| \le \rho$ için $a + \varepsilon$, $b + \varepsilon$ ve $a + b + \varepsilon$'un hiçbiri $\{0, -1, -2, \dots\}$ içinde olmaz. Yansıma formülü şunu verir:
 $$ \frac{\Gamma(\varepsilon)}{(1 - \varepsilon)_n} = \frac{\Gamma(\varepsilon) \Gamma(1 - \varepsilon)}{\Gamma(n + 1 - \varepsilon)} = \frac{\pi}{\sin \pi \varepsilon} \cdot \frac{1}{\Gamma(n + 1 - \varepsilon)} , \qquad \frac{\Gamma(-\varepsilon)}{(1 + \varepsilon)_n} = -\frac{\pi}{\sin \pi \varepsilon} \cdot \frac{1}{\Gamma(n + 1 + \varepsilon)} . $$
 Bunları @eq:hygf-connection-one içindeki iki seriye koyar ve bütün Pochhammer sembollerini $\Gamma$ ile yazarız. $0 < |\varepsilon| \le \rho$ için bu şunu verir:
 $$ F(a, b; a + b + \varepsilon; z) = \frac{\Gamma(a + b + \varepsilon)}{\Gamma(a) \Gamma(b) \Gamma(a + \varepsilon) \Gamma(b + \varepsilon)} \cdot \frac{\pi}{\sin \pi \varepsilon} \, S(\varepsilon) , \qquad S(\varepsilon) = \sum_{n=0}^{\infty} \frac{h_n(\varepsilon)}{n!} \, s^n , $$

@@ -48,7 +48,7 @@ Son adımda $N + 1 + |t| \le (N + 1)(1 + |t|)$'yi kullandık. $|z| < 1$ olduğun
 Bu, @eq:hygf-barnes eşitliğini $0 < |z| < 1$, $z \notin [0, 1)$ için ispatlar. İki taraf da bağlantılı $\mathbb{C} \setminus [0, \infty)$ kümesi üzerinde holomorftur ve özdeşlik teoremi ispatı tamamlar.
 :::
 
-$|z| > 1$ için yol sola kaydırılabilir. $a - b$ bir tam sayı değilse $-a - n$ ve $-b - n$ kutupları basittir ve rezidüler, @eq:hygf-connection-infinity içindeki $\frac1z$'ye göre iki seriyi verir. Demek ki tek bir integral iki açılımı da içerir ve aralarındaki bağlantı ek bir çalışma gerektirmez. $a - b$ bir tam sayıysa bazı kutuplar iki katlıdır. Rezidüdeki, $(-z)^s$'nin türevi logaritmanın kaynağıdır.
+$|z| > 1$ için yol sola kaydırılabilir. $a - b$ bir tam sayı değilse $-a - n$ ve $-b - n$ kutupları basittir ve rezidüler, @eq:hygf-connection-infinity içindeki $\frac1z$'ye göre iki seriyi verir. Demek ki tek bir integral iki açılımı da içerir ve aralarındaki bağlantı ek bir çalışma gerektirmez. $a - b$ bir tam sayıysa bazı kutuplar çift katlıdır. Rezidüdeki, $(-z)^s$'nin türevi logaritmanın kaynağıdır.
 
 ## Barnes'ın birinci lemması
 

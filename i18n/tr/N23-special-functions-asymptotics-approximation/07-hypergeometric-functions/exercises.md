@@ -140,7 +140,7 @@ $$ (n + 1)^3 \lambda(n + 1, k) - (34 n^3 + 51 n^2 + 27 n + 5) \, \lambda(n, k) +
 ::: exercise exr:hygf-circle {level=2 compute=true}
 $0 < \varphi \le \pi$ ile $a = \frac12$, $b = \frac13$, $c = \frac54$ ve $z = e^{i \varphi}$ olsun.
 
-1. @sec:hygf-saalschutz kısmındaki altı argümanın mutlak değerleri nedir? Hangi $\varphi$'ler için bunlardan biri 1'den küçüktür?
+1. @sec:hygf-saalschutz kısmındaki altı argümanın mutlak değerleri nedir? Hangi $\varphi$'ler için bunlardan en az biri 1'den küçüktür?
 2. $F(a, b; c; e^{i \varphi})$'yi $\varphi = 15^\circ, 60^\circ, 90^\circ, 120^\circ, 180^\circ$ için hesaplayan bir program yazın ve sonucu Euler integraliyle karşılaştırın.
 3. Seri $|z| = 1$ çemberi üzerinde de yakınsar. $10^{-10}$'luk bir hata için kabaca kaç terim gerektirir?
 :::

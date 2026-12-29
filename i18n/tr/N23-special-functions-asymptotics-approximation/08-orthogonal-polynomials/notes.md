@@ -20,7 +20,7 @@ Bu yüzyılın iki sonucu bu araçları kullanır. Doron Lubinsky 2009'da $[-1, 
 
 Bölüm 9 bir düzlem dalgayı Legendre polinomlarına açar ve katsayılar Bessel fonksiyonlarıdır. Bölüm 10, @lem:opol-selection lemmasını $[0, \infty)$ üzerindeki monoton fonksiyonlar için kullanır. Bölüm 12, $U_n$ Chebyshev polinomlarının sıfırlarını düğüm olarak kullanır ve Bölüm 13, bir polinomun bir aralıktaki türevini $T_n'(1)$ değeriyle sınırlar.
 
-Üç köşegenli Jacobi matrisi, ikinci mertebeden bir diferansiyel operatörün ayrık bir biçimidir. Bütün satırları olan sonsuz matrisi bir operatör olarak alırsak ölçü onun spektral ölçüsüdür. O zaman moment problemi ancak ve ancak bu operatörün yalnızca bir özeşlenik genişlemesi varsa belirlidir. Barry Simon'ın makalesi bütün problemi bu yolla ele alır [@simon1998].
+Üç köşegenli Jacobi matrisi, ikinci mertebeden bir diferansiyel operatörün ayrık bir biçimidir. Bütün satırları olan sonsuz matrisi bir operatör olarak alırsak ölçü onun spektral ölçüsüdür. O zaman moment problemi ancak ve ancak bu operatörün yalnızca bir öz-eşlenik genişlemesi varsa belirlidir. Barry Simon'ın makalesi bütün problemi bu yolla ele alır [@simon1998].
 
 Rastgele matrisler, $K_n$ çekirdeğinin ortaya çıktığı ikinci bir yerdir. Köşegenindeki ve üstündeki girdileri bağımsız ve uygun varyanslı Gauss sayıları olan, köşegende gerçek ve üstünde karmaşık olan bir $n \times n$ Hermitsel matris alın. Özdeğerlerinin yoğunluğu, bir Vandermonde determinantının karesini içerir. Demek ki Hermite ağırlığının $K_n$ çekirdeği özdeğerlerin bütün korelasyonlarını verir ve Christoffel-Darboux formülü büyük $n$ için onların limitini verir.
 

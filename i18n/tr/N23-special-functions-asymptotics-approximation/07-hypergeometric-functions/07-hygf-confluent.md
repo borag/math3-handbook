@@ -62,7 +62,7 @@ $0 < \delta < \frac\pi2$ olsun.
 
 1. $\operatorname{Re} a > 0$ ve $c \in \mathbb{C}$ olsun. $U(a, c, z)$ fonksiyonunun $\operatorname{Re} z > 0$'dan $|\arg z| < \frac{3\pi}{2}$ sektörüne bir holomorf devamı vardır ve $|\arg z| \le \frac{3\pi}{2} - \delta$ için düzgün olarak
 $$ U(a, c, z) \sim z^{-a} \sum_{n=0}^{\infty} \frac{(a)_n (a - c + 1)_n}{n!} \, (-z)^{-n} \qquad (z \to \infty) . $$ {#eq:hygf-u-asymptotic}
-2. $a$ ve $c$, $\{0, -1, -2, \dots\}$ içinde olmasın. $|\operatorname{Arg} z| \le \frac\pi2 - \delta$ için düzgün olarak
+2. $a$ ve $c$'nin hiçbiri $\{0, -1, -2, \dots\}$ içinde olmasın. $|\operatorname{Arg} z| \le \frac\pi2 - \delta$ için düzgün olarak
 $$ M(a, c, z) \sim \frac{\Gamma(c)}{\Gamma(a)} \, e^z z^{a - c} \sum_{n=0}^{\infty} \frac{(1 - a)_n (c - a)_n}{n!} \, z^{-n} \qquad (z \to \infty) . $$ {#eq:hygf-m-asymptotic}
 :::
 
@@ -85,7 +85,7 @@ Son integralin $[\frac12, 1]$ üzerindeki parçası $O(e^{-\operatorname{Re} z/2
 
 *Genel olarak madde 2.* @eq:hygf-raise-c ve @eq:hygf-raise-b için olduğu gibi, katsayıların karşılaştırılması şunu gösterir:
 $$ \begin{aligned} M(a, c, z) &= M(a, c + 1, z) + \tfrac{a}{c (c + 1)} \, z \, M(a + 1, c + 2, z) , \\ M(a, c, z) &= M(a + 1, c + 1, z) - \tfrac{c - a}{c (c + 1)} \, z \, M(a + 1, c + 2, z) . \end{aligned} $$ {#eq:hygf-confluent-raise}
-@eq:hygf-m-asymptotic açılımının, birinci satırın sağındaki iki fonksiyon için geçerli olduğunu varsayalım. O zaman sol tarafın, $p_n$'nin $a$ ve $c$'nin bir polinomu olduğu bir $\frac{\Gamma(c)}{\Gamma(a)} e^z z^{a-c} \sum_n p_n z^{-n}$ açılımı vardır. $\operatorname{Re} c > \operatorname{Re} a > 0$ için $p_n = \frac{(1 - a)_n (c - a)_n}{n!}$ olduğunu biliyoruz, çünkü bir açılımın katsayıları tektir. Bir açık kümede uyuşan iki polinom eşittir, dolayısıyla bu, bütün $a$ ve $c$'ler için geçerlidir. İkinci satır için $p_n$, $a$ ve $c$'nin paydası $a$ olan rasyonel bir fonksiyonudur ve aynı akıl yürütme işler. Şimdi @thm:hygf-continuation ispatındaki gibi ilerleriz. Birinci satır $c - a$'yı yükseltir ve iddiayı $\operatorname{Re} a > 0$ ve bütün $c$'ler için ispatlar. Sonra ikinci satır $a$'yı yükseltir ve onu bütün $a \notin \{0, -1, -2, \dots\}$ için ispatlar.
+@eq:hygf-m-asymptotic açılımının, birinci satırın sağındaki iki fonksiyon için geçerli olduğunu varsayalım. O zaman sol tarafın, $p_n$'nin $a$ ve $c$'nin bir polinomu olduğu bir $\frac{\Gamma(c)}{\Gamma(a)} e^z z^{a-c} \sum_n p_n z^{-n}$ açılımı vardır. $\operatorname{Re} c > \operatorname{Re} a > 0$ için $p_n = \frac{(1 - a)_n (c - a)_n}{n!}$ olduğunu biliyoruz, çünkü bir açılımın katsayıları tek biçimde belirlidir. Bir açık kümede uyuşan iki polinom eşittir, dolayısıyla bu, bütün $a$ ve $c$'ler için geçerlidir. İkinci satır için $p_n$, $a$ ve $c$'nin paydası $a$ olan rasyonel bir fonksiyonudur ve aynı akıl yürütme işler. Şimdi @thm:hygf-continuation ispatındaki gibi ilerleriz. Birinci satır $c - a$'yı yükseltir ve iddiayı $\operatorname{Re} a > 0$ ve bütün $c$'ler için ispatlar. Sonra ikinci satır $a$'yı yükseltir ve onu bütün $a \notin \{0, -1, -2, \dots\}$ için ispatlar.
 :::
 
 Sol yarı düzlemde $M$'nin açılımı Kummer dönüşümünden çıkar. $c - a$, $\{0, -1, -2, \dots\}$ içinde değilse, orada $M$'nin büyüklüğü $z^{-a}$'nınki gibidir. Demek ki $M$ bir yanda $e^z$ gibi, öteki yanda bir kuvvet gibi büyür ve @sec:asxp-stokes böyle bir değişimi açıklar. $U$ fonksiyonu, @eq:hygf-kummer-equation denkleminin $z \to +\infty$ iken $e^z$ içermeyen çözümüdür. Bu özellik onu bir çarpan farkıyla belirler, çünkü $M$ ve $U$ doğrusal bağımsızdır (@exr:hygf-wronskian).
