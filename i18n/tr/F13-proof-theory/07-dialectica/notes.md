@@ -10,7 +10,7 @@ reviewed_by: ""
 
 K. Gödel ve G. Gentzen negatif çeviriyi 1933'te, birbirinden habersiz olarak buldu. Gentzen, Gödel'inkini duyunca makalesini geri çekti. A. Kolmogorov'un daha 1925'te benzer bir çevirisi vardı, ama onu bilen azdı. A. Heyting'in sezgici mantık ve aritmetik için aksiyomları 1930'dandır.
 
-S. C. Kleene gerçeklenebilirliği 1945'te yayımladı [@kleene1945]. Sezgici bir varlık iddiasının, bir tanığın tamamladığı eksik bir bildirim olduğunu kesinleştirmek istiyordu. $\mathsf{HA}$'nın bütün teoremlerinin gerçeklendiği teoremi, öğrencisi D. Nelson'a aittir. Kleene'nin aynı makalesinde, bazı maddelerde ispat isteyen ve @exr:dial-disjunction-property alıştırmasındakine yakın bir biçim vardır. Bugün yaygın olan doğruluklu biçimi ilk kez R. J. Grayson verdi. Bu, Kleene ve Troelstra'nın q-gerçeklenebilirliğinin bir çeşididir.
+S. C. Kleene gerçeklenebilirliği 1945'te yayımladı [@kleene1945]. Sezgici bir varlık iddiasının, bir tanığın tamamladığı eksik bir bildirim olduğunu kesinleştirmek istiyordu. $\mathsf{HA}$'nın bütün teoremlerinin gerçeklendiği teoremi, öğrencisi D. Nelson'a aittir. Kleene'nin aynı makalesinde, bazı maddelerde ispat isteyen ve @exr:dial-disjunction-property alıştırmasındakine yakın bir varyant vardır. Bugün yaygın olan doğruluklu biçimi ilk kez R. J. Grayson verdi. Bu, Kleene ve Troelstra'nın q-gerçeklenebilirliğinin bir varyantıdır.
 
 Gödel, yorumunu yayımlamadan çok önce bulmuştu. 1941'de Yale'de bir konuşmada ondan söz etti; makale ise 1958'de, *Dialectica*'nın P. Bernays'ın 70. doğum günü için çıkan bir sayısında yayımlandı [@godel1958]. S. Feferman, yorumun Gödel'in çalışmalarındaki yeri üzerine yazdı [@feferman1998]. G. Kreisel 1950'lerde, bir teoremin yalnızca doğru olduğunu bilmekle kalmayıp onu sınırlı araçlarla ispatlamışsak daha fazla ne bildiğimizi sordu. Karşı örneksizlik yorumu 1951'dendir [@kreisel1951]. Değiştirilmiş gerçeklenebilirliğin kökeni 1959 tarihli makalesindedir [@kreisel1959]. C. Spector, Gödel'in yorumunu analize genişletti. 1961'de öldü; makale 1962'de çıktı [@spector1962]. W. W. Tait 1967'de T sisteminin terimlerinin normal biçimleri olduğunu ispatladı [@tait1967].
 
@@ -20,11 +20,11 @@ Kleene, Kreisel, Spector, Friedman ve Gödel'in özgün makalelerini ve Troelstr
 
 ## Başka gelenekler
 
-Birçok kitap $\mathsf{HA}^\omega$'yı $\lambda$ yerine birleştiricilerle tanımlar ve daha yüksek tipteki terimler arasındaki eşitlikleri formül olarak ekler. Böyle eşitliklere karar veren bir teoriye *içlemsel* (intensional), zayıf bir genişleme kuralı olan bir teoriye *zayıf kaplamsal* (weakly extensional) denir. Bizde yalnızca sayılar arasında eşitlikler vardır ve birbirine çevrilebilir terimleri özdeşleştiririz.
+Birçok kitap $\mathsf{HA}^\omega$'yı $\lambda$ yerine birleştiricilerle tanımlar ve daha yüksek tipteki terimler arasındaki eşitlikleri formül olarak ekler. Böyle eşitliklere karar veren bir teoriye *içlemsel* (intensional), zayıf bir genişleme kuralı olan bir teoriye *zayıf genişlemeli* (weakly extensional) denir. Bizde yalnızca sayılar arasında eşitlikler vardır ve birbirine çevrilebilir terimleri özdeşleştiririz.
 
 Negatif çevirinin birkaç biçimi vardır. Kuroda'nınki formülün önüne bir, her $\forall$'nin arkasına da bir çifte değilleme koyar. J. R. Shoenfield'ınki çeviriyi Gödel'in yorumuyla bir tek adımda birleştirir ve her formül için yalnızca iki niceleyici listesi kullanır.
 
-İki itiraz birleştirilecekse ikisi de tutulabilir ve itiraz sonlu bir kümeyle sınırlanabilir. Bu, J. Diller ve W. Nahm'ın biçimidir. $A_D$ hakkında hiçbir karar gerektirmez. Kohlenbach'ın *monoton* yorumu yalnızca tanığın bir sınırını ister ve ispat madenciliğinin başlıca aracıdır.
+İki itiraz birleştirilecekse ikisi de tutulabilir ve itiraz sonlu bir kümeyle sınırlanabilir. Bu, J. Diller ve W. Nahm'ın varyantıdır. $A_D$ hakkında hiçbir karar gerektirmez. Kohlenbach'ın *monoton* yorumu yalnızca tanığın bir sınırını ister ve ispat madenciliğinin başlıca aracıdır.
 
 V. de Paiva yorumu bir kategori kurma yöntemi olarak betimledi. Mathlib'de yorum, `CategoryTheory/Dialectica/Basic.lean` dosyasında `CategoryTheory.Dial` olarak bulunur. Bu bölümün hiçbir teoreminin ispatını vermez.
 

@@ -103,7 +103,7 @@ $\alpha \ge e_{n - 1}$ ise $\beta + 2 < \alpha$'dır ve @thm:ptot-domination ger
 
 ## Bir niceleyici eksiğiyle tırmanmak
 
-Geriye $\mathsf{I}\Sigma_n$'de ne kadar sonlu ötesi tümevarım olduğunu göstermek kalır. Bölüm 4'te sıçrama $\mathrm{TI}(\alpha, A')$'yü $\mathrm{TI}(\omega^\alpha, A)$'ya çevirdi. Her sıçramanın bedeli bir niceleyicidir ve şimdi elimizde yalnızca $n$ tane vardır. Bu yüzden sayarız.
+Geriye $\mathsf{I}\Sigma_n$'de ne kadar sonlu ötesi tümevarım olduğunu göstermek kalır. Bölüm 4'te sıçrama $\mathrm{TI}(\alpha, A')$'yı $\mathrm{TI}(\omega^\alpha, A)$'ya çevirdi. Her sıçramanın bedeli bir niceleyicidir ve şimdi elimizde yalnızca $n$ tane vardır. Bu yüzden sayarız.
 
 ::: lemma lem:frag-ti (Parçalarda sonlu ötesi tümevarım) {lean="none: Mathlib has no fragments of arithmetic"}
 

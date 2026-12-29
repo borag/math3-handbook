@@ -10,7 +10,7 @@ $\mathsf{I}\Sigma_1$'deki bir ispat, her $x$ için, bir makinenin kontrol edebil
 
 ## Bir ispatı program olarak okumak
 
-Bir tek ispatla başlıyoruz. Sembollü dilde $y = 2^x$ için kısa bir formüle ihtiyacımız vardır. $y$ sayısını alın ve $x$ kez yarıya bölün; burada bir tek sayının yarısı 0 sayılır. $P(x, y)$, sonucun 1 olduğunu söylesin. Bu, $\mathsf{PRA}$'nın bir eşitliğidir. Örneğin $P(5, 32)$ doğrudur, çünkü 32, 16, 8, 4, 2, 1 elde ederiz. $\mathsf{PRA}$, $P(0, 1)$ ve $P(x, y) \rightarrow P(S(x), y + y)$ olgularını ispatlar.
+Bir tek ispatla başlıyoruz. Sembollü dilde $y = 2^x$ için kısa bir formüle ihtiyacımız vardır. $y$ sayısını alın ve $x$ kez yarıya bölün; burada tek sayı olan bir sayının yarısı 0 sayılır. $P(x, y)$, sonucun 1 olduğunu söylesin. Bu, $\mathsf{PRA}$'nın bir eşitliğidir. Örneğin $P(5, 32)$ doğrudur, çünkü 32, 16, 8, 4, 2, 1 elde ederiz. $\mathsf{PRA}$, $P(0, 1)$ ve $P(x, y) \rightarrow P(S(x), y + y)$ olgularını ispatlar.
 
 ::: example ex:frag-witness-power ($2^x$ için tanık fonksiyonu)
 $2^x$'in var olduğunun ispatı, $\mathsf{I}\Sigma_1$'in hesabında bir türetim olarak şöyledir.
@@ -57,14 +57,14 @@ $$ \mathsf{PRA} \; \vdash \; \bigvee_i A_i(u_i) \; \vee \; \bigvee_j B_j\bigl(f_
 Türetimin yüksekliği üzerinde tümevarım kullanırız. Tümevarım $\mathsf{PRA}$'nın dışındadır: her türetim için sembolleri ve $\mathsf{PRA}$'da bir ispat kurarız. Bazı şeyler bütün durumlarda ortaktır.
 
 - *Testler.* @lem:hilp-indicator gereğince her niceleyicisiz formülün, doğru olup olmadığını söyleyen bir fonksiyon sembolü vardır. Demek ki “$B(a)$ doğruysa $a$'yı, değilse $b$'yi al” ilkel özyinelemelidir.
-- *İki kopya.* Bir sekuent bir kümedir, dolayısıyla bir kural zaten orada olan bir formülü yapabilir. Aynı $\exists v \, B$ formülü için elimizde iki fonksiyon, $f$ ve $f'$ varsa, $B(f)$ doğruysa $f$'yi, değilse $f'$'yü alın. $\forall u \, A$'nın iki kopyası için aynı $u$ sayısını kullanın.
+- *İki kopya.* Bir sekuent bir kümedir, dolayısıyla bir kural zaten orada olan bir formülü yapabilir. Aynı $\exists v \, B$ formülü için elimizde iki fonksiyon, $f$ ve $f'$ varsa, $B(f)$ doğruysa $f$'yi, değilse $f'$'yi alın. $\forall u \, A$'nın iki kopyası için aynı $u$ sayısını kullanın.
 - *Kaybolan değişkenler.* Bir öncülün serbest bir değişkeni sonuçta geçmiyorsa onun yerine 0 koyun.
 
 Her durumda sonucun tikel evetlemesinin bazı değerler için yanlış olduğunu varsayar ve bir çelişki ararız. Akıl yürütme yalnızca öncüllerin tikel evetlemelerini, mantığı ve son durumda niceleyicisiz bir tümevarımı kullanır. Demek ki $\mathsf{PRA}$'da bir ispattır.
 
 *Aksiyom.* Bir aksiyomun literalleri $D$'dedir ve $\mathsf{PRA}$, $D$'yi ispatlar. Bütün $f_j$'ler 0 olsun.
 
-*$\vee$ ve $\wedge$ kuralları.* Esas formülde niceleyici yoktur, çünkü bu formül $\Phi$'dedir. $\vee$ için öncülün fonksiyonlarını tutun. $\wedge$ için $g_j$ ve $g_j'$, $D_1$'li ve $D_2$'li öncüllerin fonksiyonları olsun. $B_j(g_j)$ doğruysa $g_j$'yi, değilse $g_j'$'yü alın. Sonuç yanlışsa hiçbir $g_j$ ve hiçbir $g_j'$ tanık değildir. Demek ki birinci öncül $D_1$'i, ikincisi $D_2$'yi verir. O zaman $D_1 \wedge D_2$ doğrudur; bu bir çelişkidir.
+*$\vee$ ve $\wedge$ kuralları.* Esas formülde niceleyici yoktur, çünkü bu formül $\Phi$'dedir. $\vee$ için öncülün fonksiyonlarını tutun. $\wedge$ için $g_j$ ve $g_j'$, $D_1$'li ve $D_2$'li öncüllerin fonksiyonları olsun. $B_j(g_j)$ doğruysa $g_j$'yi, değilse $g_j'$'yi alın. Sonuç yanlışsa hiçbir $g_j$ ve hiçbir $g_j'$ tanık değildir. Demek ki birinci öncül $D_1$'i, ikincisi $D_2$'yi verir. O zaman $D_1 \wedge D_2$ doğrudur; bu bir çelişkidir.
 
 *$\forall$ kuralı.* Öncülde bir $y$ özdeğişkeniyle $A(y)$, sonuçta $\forall u \, A(u)$ vardır. Öncülün fonksiyonlarında $y$ yerine yeni $u$ sayısı konur.
 
@@ -83,7 +83,7 @@ $$ B\bigl(y, h(y, v)\bigr) \rightarrow B\bigl(S(y), h(S(y), v)\bigr) . $$
 Niceleyicisi olmayan $y \le t \rightarrow B(y, h(y, v))$ formülü için $y$ üzerinde tümevarımla $B(t, h(t, v))$'yi elde ederiz. Bu bir çelişkidir. Tümevarım formülünde niceleyici yoksa $h$'yi ve $v$ sayılarını atın ve aynı biçimde akıl yürütün.
 :::
 
-Bir yan formül tanığını bir tümevarımın ortasında alırsa ne olur? O zaman tümevarım kırılmış olurdu: adımın artık $B(S(y), \dots)$'yi vermesi gerekmez. İspat onu onarmaya çalışmaz. Yan formülün tanığını, bunun olduğu ilk yerden geri verir. Bunun için bütün formüller sınanabilir olmalıdır, bu yüzden $B$'de niceleyici olmaması önemlidir. Yöntem bu biçimiyle $\mathsf{I}\Sigma_2$ için burada durur.
+Bir yan formül tanığını bir tümevarımın ortasında alırsa ne olur? O zaman tümevarım kırılmış olurdu: adımın artık $B(S(y), \dots)$'yi vermesi gerekmez. İspat onu onarmaya çalışmaz. Yan formülün tanığını, bunun olduğu ilk yerden geri verir. Bunun için bütün formüller test edilebilir olmalıdır, bu yüzden $B$'de niceleyici olmaması önemlidir. Yöntem bu biçimiyle $\mathsf{I}\Sigma_2$ için burada durur.
 
 ## Teorem
 
@@ -145,7 +145,7 @@ Bu, @sec:frag-opening kısmının bütün ispatlar hakkındaki iddiasıdır: $A(
 ::: check chk:frag-parsons
 
 1. @ex:frag-witness-power içinde $P(0, 5)$ formülü yanlıştır. $h(3, 5)$'i hesaplayın. Bu neden lemmayla çelişmez?
-2. Kesme durumunda neden önce $B_j(g_j)$'yi sınarız? Her zaman $h_j(\dots, g)$'yi alabilir miydik?
+2. Kesme durumunda neden önce $B_j(g_j)$'yi test ederiz? Her zaman $h_j(\dots, g)$'yi alabilir miydik?
 3. Lemmanın ispatı bir durumda $\mathsf{PRA}$ içinde tümevarım kullanır. Hangi formül için?
 4. @lem:frag-witnessing ispatı bir $\exists v \, \forall w \, B(y, v, w)$ tümevarım formülü için nerede bozulur?
 :::

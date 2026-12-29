@@ -100,7 +100,7 @@ $0 \le a_0 \le a_1 \le a_2 \le \cdots \le c$, sınırı bir $c$ doğal sayısı 
 :::
 
 ::: exercise exr:dial-division {level=2 compute=true}
-$x$ üzerinde tümevarımla, bütün $x$ ve $b$ için $x = q \cdot (b + 1) + r$ ve $r \le b$ olan $q$ ve $r$ bulunduğunu ispatlayın. Herhangi bir şey çalıştırmadan önce ispatınızdan özyineli $q(x)$ ve $r(x)$ fonksiyonlarını okuyun. Sonra türetimi `extract` paketinin fonksiyonlarıyla yazın ve terimleri programa buldurun. $x = 23$ ve $b = 4$ için değerleri kendi fonksiyonlarınızla karşılaştırın.
+$x$ üzerinde tümevarımla, bütün $x$ ve $b$ için $x = q \cdot (b + 1) + r$ ve $r \le b$ olan $q$ ve $r$ bulunduğunu ispatlayın. Herhangi bir şey çalıştırmadan önce ispatınızdan özyinelemeli $q(x)$ ve $r(x)$ fonksiyonlarını okuyun. Sonra türetimi `extract` paketinin fonksiyonlarıyla yazın ve terimleri programa buldurun. $x = 23$ ve $b = 4$ için değerleri kendi fonksiyonlarınızla karşılaştırın.
 :::
 
 ::: exercise exr:dial-lean-implication {level=2 lean=true}

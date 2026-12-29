@@ -99,7 +99,7 @@ $$ \hat{\eta} = \omega^{\eta_1 + k} + \dots + \omega^{\eta_r + k} , \qquad \hat{
 
 *Sayaç.* $q(m) = (k + 1)(g(m) + 1)$ olsun ve şöyle tanımlayalım:
 $$ M_0 = q(n) , \qquad M_{i + 1} = F_k(M_i) . $$
-$M_i \ge q(g^{(i)}(n))$ olduğunu öne sürüyoruz. Bu $i = 0$ için geçerlidir. Adım için $m = g^{(i)}(n)$ ve $x = q(m)$ olsun; böylece $x \ge k + 1$ ve $x \ge g(m)$. @eq:ptot-choice-of-k gereğince
+$M_i \ge q(g^{(i)}(n))$ olduğunu iddia ediyoruz. Bu $i = 0$ için geçerlidir. Adım için $m = g^{(i)}(n)$ ve $x = q(m)$ olsun; böylece $x \ge k + 1$ ve $x \ge g(m)$. @eq:ptot-choice-of-k gereğince
 $$ q(g(m)) = (k + 1)(g(g(m)) + 1) \le x \cdot (g(x) + 1) \le F_k(x) \le F_k(M_i) = M_{i + 1} . $$
 
 *İniş.* $\alpha_0 = \alpha$ ve $\alpha_1, \dots, \alpha_l$ denetimli bir dizi olsun. $i < l$ için $\eta = \alpha_{i + 1}$ alın. (b) gereğince

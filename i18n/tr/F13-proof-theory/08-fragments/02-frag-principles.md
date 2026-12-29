@@ -83,7 +83,7 @@ $$ \forall x \le a \; \exists \vec{y} \, A(x, \vec{y}) \rightarrow \exists w \; 
 $n \ge 1$ için $\mathsf{B}\Sigma_n$ teorisi, $\Sigma_n$ için koleksiyon eklenmiş $\mathsf{I}\Sigma_0$'dır. $n \ge 0$ için $\mathsf{B}\Pi_n$ teorisi, $\Pi_n$ için koleksiyon eklenmiş $\mathsf{I}\Sigma_0$'dır.
 :::
 
-B harfi İngilizce “bound” (sınır) sözcüğünden gelir. $\mathsf{B}\Sigma_{n + 1}$ ve $\mathsf{B}\Pi_n$ teorileri aynıdır. $A$, $A'$ $\Pi_n$'de olmak üzere $\exists \vec{z} \, A'$ ise koleksiyonu $A'$'ye ve daha uzun olan $\vec{y}, \vec{z}$ listesine uygulayın. Elde ettiğiniz $w$ sınırı $\vec{y}$ için iyidir ve $\vec{z}$ için olan sınırı unutabilirsiniz.
+B harfi İngilizce “bound” (sınır) sözcüğünden gelir. $\mathsf{B}\Sigma_{n + 1}$ ve $\mathsf{B}\Pi_n$ teorileri aynıdır. $A$, $A'$ $\Pi_n$'de olmak üzere $\exists \vec{z} \, A'$ ise koleksiyonu $A'$'ya ve daha uzun olan $\vec{y}, \vec{z}$ listesine uygulayın. Elde ettiğiniz $w$ sınırı $\vec{y}$ için iyidir ve $\vec{z}$ için olan sınırı unutabilirsiniz.
 
 ::: example ex:frag-pigeonhole (Sonsuz sayıda güvercin)
 Her sayı $k$ renkten birini alır. O zaman bir renk tekrar tekrar, her sınırın ötesinde kullanılır. Sınırlı $C(z, i)$ formülü $z$'nin renginin $i$ olduğunu söylesin ve karşıtını varsayalım:
@@ -137,11 +137,11 @@ $n = 0$ için yalnızca sınırlı formüller için koleksiyon da isteyebilirdik
 Parçaların merdiveni. Her ok bir teoriden daha zayıf bir teoriye götürür. Bir kutudaki dört teori aynıdır, aralarındaki her kutunun iki teorisi de aynıdır. Hiçbir ok ters çevrilemez.
 :::
 
-::: theorem thm:frag-strict (Merdiven kesindir; Parsons, Lessan, Paris ve Kirby) {lean="none: stated without proof"}
+::: theorem thm:frag-strict (Merdivendeki kapsamalar kesindir; Parsons, Lessan, Paris ve Kirby) {lean="none: stated without proof"}
 Her $n \ge 0$ için, $\mathsf{I}\Sigma_n$ $\mathsf{B}\Sigma_{n + 1}$'in en az bir aksiyomunu ispatlamaz ve $\mathsf{B}\Sigma_{n + 1}$ $\mathsf{I}\Sigma_{n + 1}$'in en az bir aksiyomunu ispatlamaz.
 :::
 
-Bu teoremi ispatlamıyoruz. Birinci yarısı H. Lessan'a ve ondan bağımsız olarak J. Paris ile L. Kirby'ye aittir ve aritmetik modelleri kullanır [@pariskirby1978]. İkinci yarısı daha C. Parsons'ın makalesinde vardır [@parsons1970]. Bu bölümün sonuçlarından da çıkar ve bunu @sec:frag-outlook kısmında gösteririz. $\mathsf{I}\Sigma_n$'den $\mathsf{I}\Sigma_{n + 1}$'e olan basamaklar da kesindir ve $n \ge 1$ için @sec:frag-consistency kısmında tam bir ispat veririz.
+Bu teoremi ispatlamıyoruz. Birinci yarısı H. Lessan'a ve ondan bağımsız olarak J. Paris ile L. Kirby'ye aittir ve aritmetik modelleri kullanır [@pariskirby1978]. İkinci yarısı zaten C. Parsons'ın makalesinde vardır [@parsons1970]. Bu bölümün sonuçlarından da çıkar ve bunu @sec:frag-outlook kısmında gösteririz. $\mathsf{I}\Sigma_n$'den $\mathsf{I}\Sigma_{n + 1}$'e olan basamaklar da kesindir ve $n \ge 1$ için @sec:frag-consistency kısmında tam bir ispat veririz.
 
 ::: check chk:frag-principles
 

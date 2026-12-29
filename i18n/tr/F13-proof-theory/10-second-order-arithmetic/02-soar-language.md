@@ -57,7 +57,7 @@ $E(n)$, $\exists m \le n \; n = m + m$ olsun. Sınırlıdır, dolayısıyla hem 
 Aynı biçimde $X$ ve $Y$'den, ikisinin de bilgisini taşıyan $X \oplus Y = \{ 2n : n \in X \} \cup \{ 2n + 1 : n \in Y \}$ kümesini elde ederiz.
 :::
 
-$\forall n \, ( A(n) \leftrightarrow B(n) )$ hipotezi aksiyomun bir parçasıdır ve aksiyom kullanılırken ispatlanmalıdır. Bunun arkasında bir program olabilir. $A(n)$, $\exists y \, \theta$ ve $B(n)$, $\forall y \, \theta'$ ise, sırayla $y = 0, 1, 2, \dots$'ye bakıp $\theta$'yı ya da $\neg \theta'$'yü sağlayan bir $y$ arayın. İkisinden biri gelmek zorundadır.
+$\forall n \, ( A(n) \leftrightarrow B(n) )$ hipotezi aksiyomun bir parçasıdır ve aksiyom kullanılırken ispatlanmalıdır. Bunun arkasında bir program olabilir. $A(n)$, $\exists y \, \theta$ ve $B(n)$, $\forall y \, \theta'$ ise, sırayla $y = 0, 1, 2, \dots$'ye bakıp $\theta$'yı ya da $\neg \theta'$'yı sağlayan bir $y$ arayın. İkisinden biri gelmek zorundadır.
 
 1 ve 2'deki aksiyomların küme değişkeni içermeyen formülleri $\mathsf{I}\Sigma_1$'in aksiyomlarıdır. Demek ki $\mathsf{RCA}_0$, $\mathsf{I}\Sigma_1$'in bütün teoremlerini ispatlar.
 

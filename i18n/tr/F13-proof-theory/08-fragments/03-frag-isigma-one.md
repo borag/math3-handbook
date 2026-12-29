@@ -49,7 +49,7 @@ $\mathsf{I}\Sigma_1$'de çalışın ve $\forall x \le n \, \exists y \, F(x, y)$
 
 2. *$d$ sayısı.* Her $m$ için, $1 \le e \le m$ olan bütün $e$'lerin böldüğü bir $d \ne 0$ vardır. Bu bir $\Sigma_1$ formülüdür ve $m$ üzerinde tümevarım kullanırız. $m = 0$ için $d = 1$ alın. $d$ $m$ için iyiyse $d \cdot S(m)$, $S(m)$ için iyidir. $m$, $n$, $w$ ve 1 sayılarının en büyüğü olsun ve iyi bir $d$ sabitleyin. O zaman $w \le m \le d$'dir, dolayısıyla $w$ bütün $m_i$ sayılarından küçüktür.
 
-3. *Tersler.* $s \cdot u \equiv 1 \pmod v$ olan bir $s < v$ varsa $u$'ya *$v$ modülüne göre tersinir* deriz. Bu, sınırlı bir formüldür. $u$ ve $u'$ $v$ modülüne göre tersinirse $u \cdot u'$ de öyledir: tersleri çarpın. $i \ne j$ ve $i, j \le n$ ise $m_i$'nin $m_j$ modülüne göre tersinir olduğunu öne sürüyoruz.
+3. *Tersler.* $s \cdot u \equiv 1 \pmod v$ olan bir $s < v$ varsa $u$'ya *$v$ modülüne göre tersinir* deriz. Bu, sınırlı bir formüldür. $u$ ve $u'$ $v$ modülüne göre tersinirse $u \cdot u'$ de öyledir: tersleri çarpın. $i \ne j$ ve $i, j \le n$ ise $m_i$'nin $m_j$ modülüne göre tersinir olduğunu iddia ediyoruz.
 Önce $e \ge 1$ olmak üzere $i = j + e$ olsun. $e \le n$ olduğundan $d = e \cdot g$ olan bir $g$ vardır. $m_j$ modülüne göre $m_i = m_j + e \cdot d \equiv e \cdot d$'dir. Ayrıca $(j + 1) \cdot d + 1 \equiv 0$'dır, dolayısıyla $(j + 1) \cdot d$'nin karesi $\equiv 1$'dir. Birlikte
 $$ (j + 1)^2 \cdot g \cdot m_i \; \equiv \; (j + 1)^2 \cdot g \cdot e \cdot d \; = \; \bigl( (j + 1) \cdot d \bigr)^2 \; \equiv \; 1 \pmod{m_j} . $$ {#eq:frag-inverse}
 Şimdi $e \ge 1$ olmak üzere $j = i + e$ olsun. O zaman $m_i + e \cdot d = m_j \equiv 0$'dır, dolayısıyla aynı çarpım 1'in ters işaretlisidir. Onu bir kez daha, o da 1'in ters işaretlisi olan $m_j - 1$ ile çarpın.

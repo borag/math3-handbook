@@ -26,7 +26,7 @@ $T$, $\mathsf{PRA}$'yı içeren bir teori olsun (@def:hilp-contains-pra). Bir $f
 İki maddenin niteliği farklıdır. Madde 1 makine hakkında bir olgudur. $T$ ne derse desin, geçerlidir ya da değildir. Madde 2, $T$ içindeki ispatlar hakkında bir olgudur. İki özelliği de olan bir programa $f$ için *ispatlanabilir biçimde tam program* denir. $k$ argümanlı bir fonksiyon için aynı biçimde $T_k$'yi kullanın ya da argümanları bir sayıya kodlayın.
 
 ::: pitfall pit:ptot-program (Fonksiyon mu, program mı?)
-“$\mathsf{PA}$, $f$'nin tam olduğunu ispatlamaz” sözü iki anlama gelebilir. Akıldaki $e$ programı için $\mathsf{PA}$'da $\mathrm{Tot}(\bar{e})$ cümlesinin bir ispatının olmadığı anlamına gelebilir. O zaman aynı $f$ için başka bir programın yine de bir ispatı olabilir. Ya da $f$ için hiçbir programın bir ispatının olmadığı anlamına gelebilir. $f$'nin ispatlanabilir biçimde tam olmadığını yalnızca ikincisi söyler. Her iki türden ifadeler de ispatlayacağız, bu yüzden her seferinde neyin öne sürüldüğüne bakın.
+“$\mathsf{PA}$, $f$'nin tam olduğunu ispatlamaz” sözü iki anlama gelebilir. Akıldaki $e$ programı için $\mathsf{PA}$'da $\mathrm{Tot}(\bar{e})$ cümlesinin bir ispatının olmadığı anlamına gelebilir. O zaman aynı $f$ için başka bir programın yine de bir ispatı olabilir. Ya da $f$ için hiçbir programın bir ispatının olmadığı anlamına gelebilir. $f$'nin ispatlanabilir biçimde tam olmadığını yalnızca ikincisi söyler. Her iki türden ifadeler de ispatlayacağız, bu yüzden her seferinde neyin iddia edildiğine bakın.
 :::
 
 ## Arayan programlar

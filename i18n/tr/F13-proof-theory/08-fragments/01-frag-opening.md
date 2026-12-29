@@ -45,7 +45,7 @@ Demek ki ilginç olan iddia, bütün ispatlar hakkında olandır: bu teoremin he
 
 ## Bu bölümün teorileri
 
-Burada, daha sonrası için genel bir bakış vardır. Kesin tanımlar @sec:frag-principles kısmında gelir ve her girişin ispatı ya da kaynağı bu bölümde ya da Bölüm 9'dadır. “Tam” sözü, teorinin fonksiyonun her sayı için bir değeri olduğunu ispatladığı anlamına gelir.
+Burada, daha sonrası için genel bir bakış vardır. Kesin tanımlar @sec:frag-principles kısmında gelir ve tablonun her elemanının ispatı ya da kaynağı bu bölümde ya da Bölüm 9'dadır. “Tam” sözü, teorinin fonksiyonun her sayı için bir değeri olduğunu ispatladığı anlamına gelir.
 
 | Teori | İçerdiği | İspatladığı | İspatlamadığı |
 | --- | --- | --- | --- |

@@ -55,7 +55,7 @@ koşulunu sağlıyorsa uzunluğu için $n \le M$ olur.
 
 Bu, [@weiermann2003] kaynağındandır. İfade iki durumda da doğrudur: ordinaller iyi sıralıdır, her sınır için sonlu sayıda kod vardır ve König lemması bir kez daha uygulanır. İki sınır arasında az yer vardır. Birinde herhangi bir sabit $h$ ile $|i|_h$, öbüründe ise büyük $i$ için $|i|_h$'den küçük olan $\operatorname{inv}(i)$ vardır. Sınırdaki çok küçük bir değişiklik, zayıf $\mathsf{PRA}$ teorisinin ispatladığı bir ifadeden $\mathsf{PA}$'nın ispatlamadığı bir ifadeye götürür. İspat, normu $n$ olan kodları, yani $n + 1$ düğümlü köklü ağaçları (@prop:onot-trees) sayar ve bunların sayısının ne kadar hızlı büyüdüğünü kullanır.
 
-## Neyi öne sürmüyoruz?
+## Neyi iddia etmiyoruz?
 
 “İspatlanamaz” sözcüğü bir teori gerektirir. Bu bölümün her cümlesinin bir ispatı vardır ve bunların üçü için ispatı okudunuz. Olmayan, $\mathsf{PA}$ içinde, yani sayılar ve aritmetiğin formülleri için tümevarımla bir ispattır. Bu teoremler bir ifadenin kuşkulu olduğunu söylemez, onun için sonsuz kümeler gerektiğini de söylemez. @sec:indp-goodstein ve @sec:indp-hydra-unprovable kısımlarının ispatları, sonlu kodların belirli bir sıralaması boyunca bir tümevarım kullanır.
 

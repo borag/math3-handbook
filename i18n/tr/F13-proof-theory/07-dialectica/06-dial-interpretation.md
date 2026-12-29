@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$\neg A$ için delilde bir şey olmalıdır. $A$'nın yanlış olduğunu öne sürüyorsanız $A$'yı savunan her girişime cevap verebilmelisiniz. 1958'de Gödel, *Dialectica* dergisinde bunu yapan bir yorum yayımladı ve yorum adını bu dergiden aldı. Her formül iki hamleli bir oyun olur. Siz bir $u$ tanığı söylersiniz. Rakibiniz ona bakar ve bir $x$ itirazı söyler. Sonra bir hesaplama kimin kazandığına karar verir.
+$\neg A$ için delilde bir şey olmalıdır. $A$'nın yanlış olduğunu iddia ediyorsanız $A$'yı savunan her girişime cevap verebilmelisiniz. 1958'de Gödel, *Dialectica* dergisinde bunu yapan bir yorum yayımladı ve yorum adını bu dergiden aldı. Her formül iki hamleli bir oyun olur. Siz bir $u$ tanığı söylersiniz. Rakibiniz ona bakar ve bir $x$ itirazı söyler. Sonra bir hesaplama kimin kazandığına karar verir.
 
 ## Tanım
 
@@ -20,7 +20,7 @@ $u$'ya $A$'nın *tanıkları*, $x$'e de $A$'nın *itirazları* deriz. Beş madde
 $\rightarrow$ maddesi bir açıklama gerektirir. $A \rightarrow B$'nin bir tanığından iki şey istenir. $V$ terimi, $A$'nın bir $u$ tanığını $B$'nin bir $V u$ tanığına çevirir. Bunu öbür okumalardan biliyoruz. $X$ terimi yenidir. Birinin $V u$ tanığına $y$ itirazıyla saldırdığını varsayalım. O zaman $X u y$, $u$'ya bir saldırıdır. $u$ bu tek saldırıdan sağ çıkarsa $V u$ da $y$'den sağ çıkar. Tersinden söylersek: $y$, $V u$'ya bir karşı örnekse $X u y$ de $u$'ya bir karşı örnektir. @fig:dial-game dört hamleyi gösterir.
 
 ::: figure fig:dial-game {fig=f13-dial-game width=0.95}
-Bir oyun olarak koşullu önerme. Rakip $A$'yı öne sürer ve bir $u$ tanığı söyler. Siz $B$ için bir tanık olarak $V u$ ile cevap verirsiniz. Rakip ona $y$ ile saldırır. Siz saldırıyı $X u y$ olarak geri iletirsiniz. $u$, $X u y$'de başarısız olursa ya da $V u$, $y$'de sağlanırsa siz kazanırsınız.
+Bir oyun olarak koşullu önerme. Rakip $A$'yı iddia eder ve bir $u$ tanığı söyler. Siz $B$ için bir tanık olarak $V u$ ile cevap verirsiniz. Rakip ona $y$ ile saldırır. Siz saldırıyı $X u y$ olarak geri iletirsiniz. $u$, $X u y$'de başarısız olursa ya da $V u$, $y$'de sağlanırsa siz kazanırsınız.
 :::
 
 ## Koşullu önermeye dört adım
@@ -56,7 +56,7 @@ $$ \bigl( \neg \neg \exists y \, P(y) \rightarrow \exists y \, P(y) \bigr)^D = \
 $Y = \lambda y . \, y$ terimi bir tanıktır. Demek ki çifte değilleme ihtiyacımız olanı korumuştur ve Markov ilkesine yapacak bir şey kalmaz.
 :::
 
-Değiştirilmiş gerçeklenebilirlikte $\neg \neg \exists y \, P(y)$ öncülünün delili boştur ve $y$'nin hiçbir yerden gelmesi gerekirdi.
+Değiştirilmiş gerçeklenebilirlikte $\neg \neg \exists y \, P(y)$ öncülünün delili boştur ve $y$'nin yoktan var olması gerekirdi.
 
 $E$ cümlemiz için yorum, @ex:dial-even-modified içindeki aynı üç fonksiyonu verir, çünkü $E$'de koşullu önerme yoktur. Bir $\forall x \, \exists y \, \forall z \, P(x, y, z)$ cümlesi $\exists Y \, \forall x, z \; P(x, Y x, z)$ olur. Demek ki burada $\mathsf{HA}$'nın bu biçimdeki bir teoremi, bütün $z$'ler için iyi olan bir $Y$ fonksiyonu verir. Negatif çeviriden sonra aynı cümle şu olur:
 $$ \exists Y \, \forall x, Z \; P \bigl( x, Y x Z, Z (Y x Z) \bigr) , $$ {#eq:dial-three-quantifiers}

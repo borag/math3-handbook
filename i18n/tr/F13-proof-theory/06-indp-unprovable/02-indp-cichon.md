@@ -44,7 +44,7 @@ Planın üç adımı vardır: yürüyüş bir $\beta + 1$ ardılına ulaşır, l
 
 Demek ki $v_{b + 1}(\beta + 1) = v_{b + 1}(\alpha) = B_b(m)$ ve $v_{b + 1}(\beta) = B_b(m) - 1 = m'$.
 
-*Adım 3.* $\gamma + \omega^\delta$, $K(\gamma) \le b$ ve $K(\delta) \le b$ olan bir normal toplam olsun. Şunu öne sürüyoruz: *$b$ sayısıyla yapılan limit adımları ondan, $K(\beta) \le b$ olan bir $\beta + 1$ ardılına götürür.* $\delta$ ordinali üzerinde, bütün $\gamma$'lar için birlikte tümevarım kullanırız.
+*Adım 3.* $\gamma + \omega^\delta$, $K(\gamma) \le b$ ve $K(\delta) \le b$ olan bir normal toplam olsun. Şunu iddia ediyoruz: *$b$ sayısıyla yapılan limit adımları ondan, $K(\beta) \le b$ olan bir $\beta + 1$ ardılına götürür.* $\delta$ ordinali üzerinde, bütün $\gamma$'lar için birlikte tümevarım kullanırız.
 
 $\delta = 0$ ise $\beta = \gamma$'dır. $\delta > 0$ olsun. $\delta$'yı $\delta = \gamma_1 + \omega^{\delta_1}$ normal toplamı olarak yazarız. O zaman $\delta_1 < \delta$ olur, bu yüzden hipotez gereğince limit adımları $\delta$'dan, $K(\eta) \le b$ olan bir $\eta + 1$ ardılına götürür. Üs bir limit olduğu sürece $\gamma + \omega^\delta$'dan bir adım, üste yapılan bir adımdır. Demek ki $\gamma + \omega^\delta$, $\gamma + \omega^{\eta + 1}$'e gider ve sonraki adım şuna götürür:
 $$ \gamma + \omega^\eta \cdot (b + 1) = \gamma' + \omega^\eta \quad \text{burada} \quad \gamma' = \gamma + \omega^\eta \cdot b . $$

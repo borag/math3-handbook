@@ -75,7 +75,7 @@ $H = \{x_1 < \dots < x_h\}$ olsun. $h < 2d$ ise ispatlanacak bir şey yoktur, ç
 
 Aşağıda her satırda bir eleman yitiririz. $h_0 = h$ ve $1 \le r \le d$ için $h_r = h - d - r + 1$ olsun ve $r$ numaralı satırın yalnızca ilk $h_r$ elemanına bakın. O zaman $h_{r + 1} + 1 \le h_r$ ve $h_d = h - 2d + 1 \ge 1$ olur.
 
-*Adım 2: satırlar hakkındaki iddia.* $r \le d$ olsun ve 1'den $r$'ye kadar hiçbir satırın sabit olmadığını varsayalım. Şunu öne sürüyoruz: *$r$ numaralı satırın ilk $h_r$ elemanı $e_{d - r}$'den küçüktür ve iki durumdan biri geçerlidir.*
+*Adım 2: satırlar hakkındaki iddia.* $r \le d$ olsun ve 1'den $r$'ye kadar hiçbir satırın sabit olmadığını varsayalım. Şunu iddia ediyoruz: *$r$ numaralı satırın ilk $h_r$ elemanı $e_{d - r}$'den küçüktür ve iki durumdan biri geçerlidir.*
 
 - (a) *Kesin azalırlar ve $K(c^r_1) \le K_0$.*
 - (b) *Kesin artarlar ve bütün $j \le h_r$ için $K(c^r_j) \le K_0$.*

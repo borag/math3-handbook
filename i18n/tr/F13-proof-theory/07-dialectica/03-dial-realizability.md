@@ -30,7 +30,7 @@ Bir $\neg A$ cümlesi $A \rightarrow \bot$'dir. Madde 4, hiçbir sayı $A$'yı g
 ::: example ex:dial-even-realizer (“Çift ya da tek” için bir program)
 Madde 5, $x$'i alıp $\exists y \, (x = 2y) \vee \exists y \, (x = 2y + 1)$'in bir gerçekleyicisini veren bir program ister. Madde 3 ve 6 gereğince çıktı $\langle s, \langle y, c \rangle \rangle$ biçimindedir. Burada $s$ taraftır, $y$ tanıktır ve $c$ doğru bir eşitliği gerçekler, dolayısıyla $c = 0$ iş görür. $\operatorname{rem}(x)$, $x$'in 2'ye bölümünden kalan, $\operatorname{half}(x)$ de bu bölmenin bölümü olsun. Şu eşitliği sağlayan her $e$ programı
 $$ \varphi_e(x) = \bigl\langle \operatorname{rem}(x), \langle \operatorname{half}(x), 0 \rangle \bigr\rangle $$
-$E$'yi gerçekler. $x = 7$ için $\langle 1, \langle 3, 0 \rangle \rangle$ verir: 7 sayısı tektir ve $7 = 2 \cdot 3 + 1$.
+$E$'yi gerçekler. $x = 7$ için $\langle 1, \langle 3, 0 \rangle \rangle$ verir: 7 tek sayıdır ve $7 = 2 \cdot 3 + 1$.
 :::
 
 @fig:dial-realizability maddeleri daha sonra gelecek iki okumayla karşılaştırır.
@@ -86,7 +86,7 @@ Church kuralı çoğu zaman daha fazlasını söyler: $e$'nin her $x$ için iyi 
 
 $\mathsf{HA}$ yerine $\mathsf{PA}$ konursa sonuç yanlıştır. $\mathsf{PA}$, her $e$ programı için “$y = 0$ ve $e$, $e$ girdisinde durur ya da $y = 1$ ve $e$, $e$ girdisinde durmaz” koşulunu sağlayan bir $y$ olduğunu ispatlar. Bu cümle için hesaplanabilir bir $f$ durma problemine karar verirdi.
 
-## Heyting aritmetiğinin ispatlamadığı
+## Heyting aritmetiği neleri ispatlamaz
 
 $H(e)$, $\exists s \, \mathrm{Run}(e, e, s)$ formülü olsun. $e$ programının $e$ girdisinde durduğunu söyler (Kısım 5.2).
 

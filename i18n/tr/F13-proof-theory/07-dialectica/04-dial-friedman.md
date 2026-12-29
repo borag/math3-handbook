@@ -30,7 +30,7 @@ Demek ki $(A \wedge B)^C$, $A^C \wedge B^C$'dir ve aynısı öbür bağlaçlar v
 
 *Madde 3.* $P$ üzerinde tümevarım. Eşitlikler ve $\bot$ için sağlanır, çünkü $\bot \vee C$, $C$'ye denktir. İddia $P$ ve $Q$ için sağlanıyorsa şunları karşılaştırmalıyız:
 $$ \begin{aligned} (P \vee C) \wedge (Q \vee C) \ &\text{ ile } \ (P \wedge Q) \vee C , \\ (P \vee C) \vee (Q \vee C) \ &\text{ ile } \ (P \vee Q) \vee C , \\ (P \vee C) \rightarrow (Q \vee C) \ &\text{ ile } \ (P \rightarrow Q) \vee C . \end{aligned} $$
-İlk iki ikili, durumlara ayırarak denktir. Üçüncü ikilide sağ taraf sol tarafı durumlara ayırarak gerektirir. Öbür yön için @lem:dial-decidable lemmasındaki $P \vee \neg P$'yi kullanın. $P$ ise sol taraf $Q \vee C$'yi, dolayısıyla $(P \rightarrow Q) \vee C$'yi verir. $\neg P$ ise $P \rightarrow Q$.
+İlk iki ikilinin denkliği durumlara ayırarak görülür. Üçüncü ikilide sağ taraf sol tarafı durumlara ayırarak gerektirir. Öbür yön için @lem:dial-decidable lemmasındaki $P \vee \neg P$'yi kullanın. $P$ ise sol taraf $Q \vee C$'yi, dolayısıyla $(P \rightarrow Q) \vee C$'yi verir. $\neg P$ ise $P \rightarrow Q$.
 :::
 
 Yalnızca son adım $P$'nin karar verilebilir olmasını gerektirir. Yöntemin sınırlarının nedeni de budur.
@@ -66,7 +66,7 @@ $n \ge 2$ için $P(d)$ şu formül olsun: “$d \ge 2$, $d$ $n$'yi böler ve $2 
 
 Şimdi $\bot$'nin yerine $C = \exists d \, P(d)$ koyun. “Hiçbir $d$ $P$'yi sağlamaz” varsayımı “her $d$ için, $P(d)$ ise $C$” olur. Bu bir teoremdir, bir varsayım bile değildir. $k$ için iddia, “$2 \le d \le k$ olan ve $n$'yi bölen her $d$, $C$'ye götürür” olur. Adımı yeniden okuyun. $d = k + 1$ $n$'yi bölüyorsa ya $P(d)$ sağlanır ve $d$ $C$ için bir tanıktır ya da bir $e$ vardır ve iddiayı daha küçük olan $e$ sayısı için kullanırız. Son satır şu olur: $n$ $n$'yi böler, demek ki elimizde $C$ vardır.
 
-Sonuç, özyineli bir programdır. $d = n$ ile başlayın. $d$'nin $2 \le e < d$ olan bir $e$ böleni varsa $e$'ye gidin. Yoksa cevap $d$'dir. Her seferinde böyle $e$'lerin en büyüğünü alırsak $n = 60$ için çalışma $60, 30, 15, 5$ olur ve cevap 5'tir.
+Sonuç, özyinelemeli bir programdır. $d = n$ ile başlayın. $d$'nin $2 \le e < d$ olan bir $e$ böleni varsa $e$'ye gidin. Yoksa cevap $d$'dir. Her seferinde böyle $e$'lerin en büyüğünü alırsak $n = 60$ için çalışma $60, 30, 15, 5$ olur ve cevap 5'tir.
 :::
 
 ::: figure fig:dial-friedman {fig=f13-dial-friedman width=0.95}
@@ -84,7 +84,7 @@ $$ \forall \vec{x} \, \bigl( \neg \neg \exists y \, P(\vec{x}, y) \rightarrow \e
 
 $P(e, x, y) = \mathrm{Run}(e, x, y)$ için şunu söyler: sonsuza kadar çalışması olanaksız olan bir program durur. Rusya'da A. A. Markov'un okulu onu kabul etti. Bir arama başarısız olamıyorsa aramaya başlayın, bir şey bulursunuz. Brouwer onu kabul etmedi, çünkü varsayım süre için hiçbir sınır vermez.
 
-Bu şemanın bütün formülleri $\mathsf{PA}$'nın teoremleridir ve gerçeklenirler. Bir gerçekleyici $y = 0, 1, 2, \dots$ değerlerini arar ve $P$'yi sağlayan ilk $y$'de durur. Ama hepsi $\mathsf{HA}$'nın teoremi değildir (@exr:dial-markov-modified). Demek ki $\mathsf{HA}$ kural altında kapalıdır ve ilkeyi ispatlamaz. Bu bir çelişki değildir. Kural, $\neg \neg \exists y \, P$'nin bir ispatıyla başlar ve ondan yeni bir ispat kurar. İlke ise koşullu önermeyi her $\vec{x}$ için, elimizde öncülünün bir ispatı olmadığı zaman da öne sürer.
+Bu şemanın bütün formülleri $\mathsf{PA}$'nın teoremleridir ve gerçeklenirler. Bir gerçekleyici $y = 0, 1, 2, \dots$ değerlerini arar ve $P$'yi sağlayan ilk $y$'de durur. Ama hepsi $\mathsf{HA}$'nın teoremi değildir (@exr:dial-markov-modified). Demek ki $\mathsf{HA}$ kural altında kapalıdır ve ilkeyi ispatlamaz. Bu bir çelişki değildir. Kural, $\neg \neg \exists y \, P$'nin bir ispatıyla başlar ve ondan yeni bir ispat kurar. İlke ise koşullu önermeyi her $\vec{x}$ için, elimizde öncülünün bir ispatı olmadığı zaman da iddia eder.
 
 ::: pitfall pit:dial-three-quantifiers (Bir niceleyici daha olunca tanık yok)
 Teorem $\forall \exists$'te durur. $\exists s \, \forall t \, \bigl( \mathrm{Run}(e, e, t) \rightarrow \mathrm{Run}(e, e, s) \bigr)$ formülü her $e$ için $\mathsf{PA}$'nın bir teoremidir: $e$, $e$ girdisinde duruyorsa doğru $s$'yi, durmuyorsa herhangi bir $s$'yi alın. Ama $\mathsf{HA}$, $\forall e \, \exists s \, \forall t \, (\cdots)$'yi ispatlamaz, çünkü $e$'den $s$'ye hesaplanabilir bir fonksiyon durma problemine karar verirdi. Yukarıdaki ispatta $\exists$'in altındaki formül karar verilebilir olmalıdır ve $\forall t \, (\cdots)$ böyle değildir. @exr:dial-friedman-limit tam olarak hangi adımın bozulduğunu bulur.

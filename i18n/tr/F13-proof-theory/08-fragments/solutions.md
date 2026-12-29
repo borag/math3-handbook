@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:frag-parsons
 
-1. $5, 10, 20, 40$ ile $h(3, 5) = 40$'tır. Lemma satır 4'ün sekuentinden söz eder: $\neg P(0, 5)$ doğrudur, dolayısıyla tikel evetleme sağlanır ve 40 hakkında hiçbir şey öne sürülmez.
+1. $5, 10, 20, 40$ ile $h(3, 5) = 40$'tır. Lemma satır 4'ün sekuentinden söz eder: $\neg P(0, 5)$ doğrudur, dolayısıyla tikel evetleme sağlanır ve 40 hakkında hiçbir şey iddia edilmez.
 2. $g_j$ bir tanıksa kesme formülü için $B(g)$ formülü yanlış olabilir. O zaman ikinci öncül $\neg B(g)$ ile sağlanır ve $h_j(\dots, g)$ herhangi bir sayı olabilir. Demek ki onu her zaman alamayız.
 3. $y$ değişkenli $y \le t \rightarrow B(y, h(y, v))$ için. Niceleyicisi yoktur.
 4. Testlerde. $\forall w \, B(y, v, w)$'ye karar veremeyiz, dolayısıyla iki tanık arasında seçim yapamayız ve sondaki tümevarımın bir niceleyicisi olurdu.
@@ -129,7 +129,7 @@ $m = a$ için $c, d$'nin birebir olmadığı çıkar. Demek ki iki sayının de�
 
 1. $\exists y \, P(x, y)$ formülü, öndeki üç niceleyici birleştirildikten sonra $\Sigma_1$'dir. $x = 0$ için bir tek 1 elemanı olan diziyi kodlayın. $c, d$, değeri $y$ olmak üzere $x$ için kodlar olsun. @lem:frag-coding lemmasını, $i \le S(x)$ için şu $\Sigma_1$ formülüne uygularız:
 $$ \bigl( i \le x \wedge z = \beta(c, d, i) \bigr) \vee \bigl( i = S(x) \wedge z = y + y \bigr) $$
-Lemma, dizisinin $x$'e kadar elemanları aynı, sonraki elemanı $y + y$ olan $c', d'$'yü verir. Demek ki $P(S(x), y + y)$.
+Lemma, dizisinin $x$'e kadar elemanları aynı, sonraki elemanı $y + y$ olan $c', d'$'yi verir. Demek ki $P(S(x), y + y)$.
 
 2. Evet. $T$ ilkel özyinelemelidir, dolayısıyla bu @cor:frag-primitive-recursive sonucudur. Doğrudan: madde 1 gereğince $2^z$ fonksiyonu $\mathsf{I}\Sigma_1$'de tanımlıdır ve @lem:frag-recursion, $h(i, z) = 2^z$ ile uygulanabilir. Tümevarım, bir $\Sigma_1$ formülü olan “$T(0), \dots, T(x)$ dizisinin bir kodu vardır” içindir. Kule $2^x$'ten çok daha hızlı büyür, ama daha çok niceleyici gerektirmez.
 :::
@@ -139,11 +139,11 @@ $R(y)$, $y$'nin 3'e bölümünden kalanın 1 olduğunu söylesin. Bu sınırlıd
 $$ \exists y \, \bigl( P(x, y) \wedge R(y) \bigr) \; \leftrightarrow \; \forall y \, \bigl( P(x, y) \rightarrow R(y) \bigr) . $$
 Sol yan $\Sigma_1$, sağ yan $\Pi_1$'dir. Demek ki $E$, $\mathsf{I}\Sigma_1$'de $\Delta_1$'dir.
 
-$R'(y)$, kalanın 2 olduğunu söylesin ve $E'(x)$, $\exists y \, ( P(x, y) \wedge R'(y) )$ olsun. “$x$ çifttir ve $E(x)$ ya da $x$ tek sayıdır ve $E'(x)$” formülü için $x$ üzerinde tümevarım kullanın. Bu formül $\Sigma_1$'dir. $2^0 = 1$ olduğundan $E(0)$ sağlanır. $y$'nin kalanı 1 ise $y + y$'nin kalanı 2'dir. $y$'nin kalanı 2 ise $y + y$'nin kalanı 4'ün kalanıdır, yani 1'dir. Adım budur. $y$ biricik olduğundan $E(x)$ ve $E'(x)$ birlikte sağlanmaz. Demek ki $E(x)$ yalnızca çift $x$ için sağlanır.
+$R'(y)$, kalanın 2 olduğunu söylesin ve $E'(x)$, $\exists y \, ( P(x, y) \wedge R'(y) )$ olsun. “$x$ çift sayıdır ve $E(x)$ ya da $x$ tek sayıdır ve $E'(x)$” formülü için $x$ üzerinde tümevarım kullanın. Bu formül $\Sigma_1$'dir. $2^0 = 1$ olduğundan $E(0)$ sağlanır. $y$'nin kalanı 1 ise $y + y$'nin kalanı 2'dir. $y$'nin kalanı 2 ise $y + y$'nin kalanı 4'ün kalanıdır, yani 1'dir. Adım budur. $y$ biricik olduğundan $E(x)$ ve $E'(x)$ birlikte sağlanmaz. Demek ki $E(x)$ yalnızca çift $x$ için sağlanır.
 :::
 
 ::: solution exr:frag-one-cut
-2'ye bölmenin bölümü için $\lfloor x / 2 \rfloor$ yazın. Birinci sekuent için $g_v(x) = g_u(x) = \lfloor x / 2 \rfloor$ alın: $x$ çiftse $g_v$, $x$ tek sayıysa $g_u$ bir tanıktır. İkinci sekuent için $h_w(x, v) = v \cdot S(x)$ alın, çünkü $v + v = x$, $v \cdot S(x) + v \cdot S(x) = x \cdot S(x)$'i gerektirir.
+2'ye bölmenin bölümü için $\lfloor x / 2 \rfloor$ yazın. Birinci sekuent için $g_v(x) = g_u(x) = \lfloor x / 2 \rfloor$ alın: $x$ çift sayıysa $g_v$, $x$ tek sayıysa $g_u$ bir tanıktır. İkinci sekuent için $h_w(x, v) = v \cdot S(x)$ alın, çünkü $v + v = x$, $v \cdot S(x) + v \cdot S(x) = x \cdot S(x)$'i gerektirir.
 
 Sonuç $\exists u \, ( S(u + u) = x ), \exists w \, ( w + w = x \cdot S(x) )$'tir. $u$'lu formül yalnızca birinci öncülde geçer, dolayısıyla $f_u(x) = \lfloor x / 2 \rfloor$'dir. $w$'li formül yalnızca ikinci öncülde geçer, dolayısıyla $f_w(x) = \lfloor x / 2 \rfloor \cdot S(x)$'tir.
 
@@ -163,7 +163,7 @@ $n \ge 1$ olsun. @thm:frag-consistency gereğince $\mathsf{I}\Sigma_{n + 1}$, do
 ::: solution exr:frag-boolean-least
 @prop:frag-signs gereğince ilkel özyinelemeli fonksiyonlar için semboller kullanabiliriz. $\operatorname{bit}(s, x)$, $s$'nin $2^x$ basamağındaki rakamı olsun.
 
-1. $Q(s)$, $\forall x \le a \, ( \operatorname{bit}(s, x) = 1 \rightarrow A(x) )$ olsun. @lem:frag-bounded ve @thm:frag-collection teoreminin 1. maddesi gereğince $\mathsf{I}\Sigma_n$'de $\Sigma_n$'dir. $Q(0)$ sağlanır. $Q(s)$ olan en büyük $s < 2^{a + 1}$'i ararız. @thm:frag-induction-least gereğince, $z \ge 1$ ve $Q(2^{a + 1} - z)$ olan bir en küçük $z \le 2^{a + 1}$ vardır. O zaman en büyük olan $s = 2^{a + 1} - z$'dir. Bir $x \le a$ $A(x)$'i sağlıyor ve $x$'teki rakam 0 ise $s + 2^x$ daha büyüktür, $2^{a + 1}$'in altındadır ve $Q$ onun için sağlanır. Bu bir çelişkidir. Demek ki $s$ öne sürüldüğü gibidir.
+1. $Q(s)$, $\forall x \le a \, ( \operatorname{bit}(s, x) = 1 \rightarrow A(x) )$ olsun. @lem:frag-bounded ve @thm:frag-collection teoreminin 1. maddesi gereğince $\mathsf{I}\Sigma_n$'de $\Sigma_n$'dir. $Q(0)$ sağlanır. $Q(s)$ olan en büyük $s < 2^{a + 1}$'i ararız. @thm:frag-induction-least gereğince, $z \ge 1$ ve $Q(2^{a + 1} - z)$ olan bir en küçük $z \le 2^{a + 1}$ vardır. O zaman en büyük olan $s = 2^{a + 1} - z$'dir. Bir $x \le a$ $A(x)$'i sağlıyor ve $x$'teki rakam 0 ise $s + 2^x$ daha büyüktür, $2^{a + 1}$'in altındadır ve $Q$ onun için sağlanır. Bu bir çelişkidir. Demek ki $s$ iddia edildiği gibidir.
 2. $B(a)$'yı varsayalım. $A_1, \dots, A_k$ ve $a$ için $s_1, \dots, s_k$ sayılarını alın. $x \le a$ için $B$'de $A_i(x)$ yerine $\operatorname{bit}(s_i, x) = 1$ koyun. Elde edilen $B^*(x)$'te niceleyici yoktur ve bütün $x \le a$'lar için $B(x)$'e denktir. $B^*(a)$ sağlanır. Demek ki niceleyicisiz bir formül için tümevarımla, $B^*(x)$ olan bir en küçük $x$ vardır. En çok $a$'dır ve $B(x)$ olan en küçük sayıdır.
 :::
 
@@ -176,7 +176,7 @@ $n \ge 1$, $\sigma$ $\Sigma_n$'de olacak biçimde olsun. $\mathsf{I}\Sigma_{n + 
 ::: solution exr:frag-pi-one-gap
 $n = 1$ ile @thm:frag-consistency gereğince $\mathrm{Con}_{\mathsf{I}\Sigma_1}$. $\mathsf{B}\Sigma_2$ onu ispatlamaz: cümle aynı zamanda $\Pi_3$'tür, dolayısıyla @thm:frag-paris-friedman gereğince $\mathsf{I}\Sigma_1$ onu ispatlardı.
 
-Ackermann fonksiyonunun tam olması da bir fark gösterir, ama bu bir $\Pi_2$ cümlesidir. Her $\forall x \, \theta(x)$ $\Pi_1$ cümlesi yalnızca bir testin her zaman geçildiğini söyler ve içinde büyüyebilecek bir fonksiyon yoktur. Demek ki büyüme, teorileri $\Pi_2$ cümleleri için ayırır, tutarlılık ise daha $\Pi_1$ cümleleri için ayırır.
+Ackermann fonksiyonunun tam olması da bir fark gösterir, ama bu bir $\Pi_2$ cümlesidir. Her $\forall x \, \theta(x)$ $\Pi_1$ cümlesi yalnızca bir testin her zaman geçildiğini söyler ve içinde büyüyebilecek bir fonksiyon yoktur. Demek ki büyüme, teorileri $\Pi_2$ cümleleri için ayırır, tutarlılık ise onları $\Pi_1$ cümleleri için bile ayırır.
 :::
 
 ::: solution exr:frag-pra-no-induction
@@ -190,7 +190,7 @@ Ackermann fonksiyonunun tam olması da bir fark gösterir, ama bu bir $\Pi_2$ c�
 ::: solution exr:frag-third-program
 $x = 0$ için bölüm $w = 0$'dır. $v$, $y$ için bölüm olsun. $S(y) < 3 \cdot S(v)$ ise $v$, $S(y)$ için de bölümdür. Değilse $S(y) = 3 v + 3$'tür ve bölüm $S(v)$'dir. Demek ki birinci durumda $g(y, v) = v$, ikincisinde $g(y, v) = S(v)$'dir. Fonksiyon $h(0) = 0$ ve $h(S(y)) = g(y, h(y))$'dir.
 
-Türetim, `examples/F13/fragments/proofs.go` içindeki `Third` fonksiyonudur. İki yaprak, her biri bir $\exists$ kuralıyla, iki durumdur ve kesme $S(y) < 3 \cdot S(v)$ formülü üzerindedir. Bu kesmede program birinci tanığın iyi olup olmadığını sınar, değilse öbürünü alır. $x = 0, \dots, 7$ için tanıklar 0, 0, 0, 1, 1, 1, 2, 2'dir ve $x = 100$ için 33 elde ederiz. Paketin testi bütün $x < 200$'leri $\lfloor x / 3 \rfloor$ ile karşılaştırır.
+Türetim, `examples/F13/fragments/proofs.go` içindeki `Third` fonksiyonudur. İki yaprak, her biri bir $\exists$ kuralıyla, iki durumdur ve kesme $S(y) < 3 \cdot S(v)$ formülü üzerindedir. Bu kesmede program birinci tanığın iyi olup olmadığını test eder, değilse öbürünü alır. $x = 0, \dots, 7$ için tanıklar 0, 0, 0, 1, 1, 1, 2, 2'dir ve $x = 100$ için 33 elde ederiz. Paketin testi bütün $x < 200$'leri $\lfloor x / 3 \rfloor$ ile karşılaştırır.
 :::
 
 ::: solution exr:frag-lean-least

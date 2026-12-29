@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$A^D$ formülü bir tanığın var olduğunu öne sürer. Şimdi $A$'nın bir ispatının, T sisteminin bir terimi olarak bir tanık sağladığını gösteriyoruz. Tanığın iyi olduğunu kontrol etmek için niceleyicilere ihtiyacımız yoktur. Terimlerle hesaplar ve hesaplanabilen formüller için tümevarım yeter.
+$A^D$ formülü bir tanığın var olduğunu iddia eder. Şimdi $A$'nın bir ispatının, T sisteminin bir terimi olarak bir tanık sağladığını gösteriyoruz. Tanığın iyi olduğunu kontrol etmek için niceleyicilere ihtiyacımız yoktur. Terimlerle hesaplar ve hesaplanabilen formüller için tümevarım yeter.
 
 ## Bir eşitlikler teorisi
 
@@ -30,7 +30,7 @@ $n$ ve $y$'yi sabitleyin. @lem:dial-lists gereğince $q(0) = y$ ve $q(S k) = p(n
 
 ## İki kez kullanılan bir hipotez
 
-$B$'nin $A$'dan bir türetiminde $A$ varsayımı iki yerde kullanılabilir. Her yer, $A$'nın $u$ tanığına kendi saldırısını yapar. Demek ki iki itirazımız, $s$ ve $s'$ olur, ama $\rightarrow$ maddesinde bir tek itiraza yer vardır. Hangisini almalıyız? $A_D$'nin kendisine sorun. $u$, $s$'de başarısız oluyorsa $s$ iyi bir saldırıdır ve onu alırız. $u$, $s$'den sağ çıkıyorsa $s'$'yü alırız.
+$B$'nin $A$'dan bir türetiminde $A$ varsayımı iki yerde kullanılabilir. Her yer, $A$'nın $u$ tanığına kendi saldırısını yapar. Demek ki iki itirazımız, $s$ ve $s'$ olur, ama $\rightarrow$ maddesinde bir tek itiraza yer vardır. Hangisini almalıyız? $A_D$'nin kendisine sorun. $u$, $s$'de başarısız oluyorsa $s$ iyi bir saldırıdır ve onu alırız. $u$, $s$'den sağ çıkıyorsa $s'$'yi alırız.
 
 ::: lemma lem:dial-contraction (İki itiraz bir olur) {lean="none: Mathlib has no System T"}
 $s$ ve $s'$, tipleri $A$'nın itirazlarının tipleri olan terim listeleri olsun. $s'' = \operatorname{if}(\chi_{A_D(u, s)}, s, s')$ koyun. O zaman
@@ -63,7 +63,7 @@ Demek ki $t$, varsayımların $\vec{u}$ tanıklarından yapılan ve $B$ için ol
 - *$\bot$.* $\bot$ formülünün listeleri boştur. Demek ki öncülden $A_i$'lere gelen itirazlar hiçbir şeye bağlı değildir ve $(A_i)_D$'lerin tümel evetlemesi $\bot$'yi gerektirir. O zaman $B_D(0^\sigma, y)$'yi de gerektirir.
 - *$\forall$.* $t(z)$ $A(z)$ için tanıksa $U = \lambda z . \, t(z)$ alın. $\forall z \, A(z)$'ye bir itiraz bir $z, x$ ikilisidir. $q$ terimiyle eleme için $U q$'yu alın ve $q, x$ itirazını kullanın.
 - *$\exists$.* $t$ $A(q)$ için tanıksa $q, t$'yi alın. Eleme için $q, a$ $\exists z \, A(z)$ için tanık olsun. $C$'nin $A(z)$'den türetimi $c(z, v)$'yi ve $A(z)$'ye bir $p(z, v, w)$ itirazını verir. $c(q, a)$'yı alın ve birinci öncülde $p(q, a, w)$ itirazını kullanın.
-- *Eşitlik ve aksiyomlar.* $q = q$ eşitliği $\mathsf{T}$'nin bir aksiyomudur. $q = q'$ ile, tanığı $a$ olan $A(q)$'dan, $\mathsf{T}$'deki eşitlik kuralıyla, aynı tanıkla ve aynı itirazla $A(q')$'yü elde ederiz. $S$ ile ilgili aksiyomlarda niceleyici yoktur, bu yüzden onlar kendi yorumlarıdır.
+- *Eşitlik ve aksiyomlar.* $q = q$ eşitliği $\mathsf{T}$'nin bir aksiyomudur. $q = q'$ ile, tanığı $a$ olan $A(q)$'dan, $\mathsf{T}$'deki eşitlik kuralıyla, aynı tanıkla ve aynı itirazla $A(q')$'yu elde ederiz. $S$ ile ilgili aksiyomlarda niceleyici yoktur, bu yüzden onlar kendi yorumlarıdır.
 - *Üç ilke.* $\mathsf{MP}^\omega$, @ex:dial-markov içinde ele alındı. $\mathsf{AC}$ için hem $\forall x \, \exists y \, A$'nın hem $\exists Y \, \forall x \, A$'nın yorumu $\exists Y, U \, \forall x, w \, A_D(U x, w, x, Y x)$'tir. $\mathsf{IP}_\forall$ için iki yanın da yorumu $\exists y, u, X \, \forall w \, ( B(X w) \rightarrow A_D(u, w, y) )$'dir. Bir koşullu önermenin iki yanının yorumu aynıysa $V = \lambda u . \, u$ ve $X = \lambda u . \lambda y . \, y$ tanıktır.
 
 *Tümevarım.* $A(0)$ öncülü $a$ tanığını ve $s_i(y)$ itirazlarını versin. $A(S x)$'in $A(x)$'ten türetimi $g(x, v)$ tanığını, $A(x)$'e $p(x, v, y)$ itirazını ve $A_i$'lere $r_i(x, v, y)$ itirazlarını versin. $A(x)$ için tanık şu özyinelemeden gelir:

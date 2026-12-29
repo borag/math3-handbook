@@ -54,7 +54,7 @@ $Y$, ancak ve ancak $Y \le_T X$ ise $X$'te $\Delta^0_1$'dir.
 ::: proof
 Bu, teorilerin dışında, $\mathbb{N}$ hakkında bir ispattır.
 
-*Formüllerden bir programa.* $A(n)$, $\exists \vec{y} \, \theta$ ve $B(n)$, $\forall \vec{y} \, \theta'$ olsun. Verilen sayılar için, $X$ kâhinli bir program $\theta$ ve $\theta'$ sınırlı formüllerine karar verir, çünkü sınırlı bir niceleyici sonlu sayıda test gerektirir ve bir $t \in X$ formülü kâhine bir sorudur. Program $n$ girdisinde, $\theta$'yı ya da $\neg \theta'$'yü sağlayan bir tane bulana kadar bütün $\vec{y}$ sayı listelerini dolaşır. Birinci durumda “$n \in Y$”, ikincisinde “$n \notin Y$” cevabını verir. Durumlardan biri ortaya çıkar, çünkü $A(n)$ ya da $\neg B(n)$ doğrudur.
+*Formüllerden bir programa.* $A(n)$, $\exists \vec{y} \, \theta$ ve $B(n)$, $\forall \vec{y} \, \theta'$ olsun. Verilen sayılar için, $X$ kâhinli bir program $\theta$ ve $\theta'$ sınırlı formüllerine karar verir, çünkü sınırlı bir niceleyici sonlu sayıda test gerektirir ve bir $t \in X$ formülü kâhine bir sorudur. Program $n$ girdisinde, $\theta$'yı ya da $\neg \theta'$'yı sağlayan bir tane bulana kadar bütün $\vec{y}$ sayı listelerini dolaşır. Birinci durumda “$n \in Y$”, ikincisinde “$n \notin Y$” cevabını verir. Durumlardan biri ortaya çıkar, çünkü $A(n)$ ya da $\neg B(n)$ doğrudur.
 
 *Bir programdan formüllere.* $e$ kâhinli programı $Y$'ye $X$'ten karar versin. Bir çalışma yalnızca sonlu sayıda soru sorar. Demek ki $n \in Y$, ancak ve ancak sıfır ve birlerden oluşan, aşağıdakileri sağlayan sonlu bir $\sigma$ dizgisi ve bir $t$ sayısı varsa sağlanır:
 

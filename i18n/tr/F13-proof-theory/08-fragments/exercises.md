@@ -52,7 +52,7 @@ $P$, @eq:frag-power formülü olsun.
 :::
 
 ::: exercise exr:frag-power-parity {level=2}
-$E(x)$, @eq:frag-power içindeki $P$ ile, “$2^x$'in 3'e bölümünden kalan 1'dir” formülü olsun. $E$'nin $\mathsf{I}\Sigma_1$'de $\Delta_1$ olduğunu gösterin. Sonra $\mathsf{I}\Sigma_1$'de, ancak ve ancak $x$ çiftse $E(x)$'in sağlandığını gösterin.
+$E(x)$, @eq:frag-power içindeki $P$ ile, “$2^x$'in 3'e bölümünden kalan 1'dir” formülü olsun. $E$'nin $\mathsf{I}\Sigma_1$'de $\Delta_1$ olduğunu gösterin. Sonra $\mathsf{I}\Sigma_1$'de, ancak ve ancak $x$ çift sayıysa $E(x)$'in sağlandığını gösterin.
 :::
 
 ::: exercise exr:frag-one-cut {level=2}

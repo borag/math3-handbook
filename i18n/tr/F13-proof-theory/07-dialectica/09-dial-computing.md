@@ -94,7 +94,7 @@ Program bu terimleri türetimden bulur. Bir test, programın çıktısını ve @
 
 ## Karşı örnek yok
 
-Gödel'in makalesinden yedi yıl önce Kreisel, çok niceleyicili teoremlerin anlamını aradı. Düşüncesi bir tartışmadır. Siz $\exists y \, \forall z \, P(y, z)$'yi öne sürersiniz. İddia yanlış olsaydı her $y$ için bir $z = g(y)$ karşı örneği veren bir $g$ fonksiyonu olurdu. Demek ki her $g$'ye, $g$'nin başarısız olduğu bir $y$ ile cevap verebiliyorsanız kazanırsınız.
+Gödel'in makalesinden yedi yıl önce Kreisel, çok niceleyicili teoremlerin anlamını aradı. Düşüncesi bir tartışmadır. Siz $\exists y \, \forall z \, P(y, z)$'yi iddia edersiniz. İddia yanlış olsaydı her $y$ için bir $z = g(y)$ karşı örneği veren bir $g$ fonksiyonu olurdu. Demek ki her $g$'ye, $g$'nin başarısız olduğu bir $y$ ile cevap verebiliyorsanız kazanırsınız.
 
 ::: definition def:dial-ncc (Karşı örneksizlik yorumu) {lean="none: planned in math3-lean on Nat.Partrec.Code"}
 $A$, $P$ niceleyicisiz olmak üzere, $\forall x \, \exists y_1 \, \forall z_1 \cdots \exists y_k \, \forall z_k \, P(x, y_1, z_1, \dots, y_k, z_k)$ cümlesi olsun. $A$'nın **karşı örneksizlik yorumu** (no-counterexample interpretation), $x$'in ve $g_1, \dots, g_k$ fonksiyonlarının öyle $Y_1, \dots, Y_k$ fonksiyonellerini ister ki bütün $x$'ler ve bütün $g_i \colon \mathbb{N}^i \to \mathbb{N}$'ler için $y_i = Y_i(x, \vec{g})$ değerleri şunu sağlasın:

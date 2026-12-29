@@ -1,4 +1,4 @@
 # The labels of figs/F13/f13-focl-herbrand.py in Turkish.
-'$\exists,\ \text{term } c$': '$\exists,\ \text{terim } c$'
-'$\exists,\ \text{term } f(c)$': '$\exists,\ \text{terim } f(c)$'
+'$\exists,\ \text{term } c$': '$\exists,\ c$'
+'$\exists,\ \text{term } f(c)$': '$\exists,\ f(c)$'
 '$\mathrm{ax}$': '$\mathrm{ax}$'

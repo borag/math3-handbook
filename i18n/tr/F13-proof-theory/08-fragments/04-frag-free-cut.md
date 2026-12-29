@@ -33,7 +33,7 @@ Ancak ve ancak $\mathsf{I}\Sigma_n$, $\Gamma$'nın formüllerinin tikel evetleme
 *Teoriden hesaba.* $A$ için tümevarım aksiyomunu türetiriz. $B$, adımın bir yerde bozulduğunu söyleyen $\exists x \, ( A(x) \wedge \neg A(S(x)) )$ formülü olsun. @lem:focl-identity gereğince $\neg A(y), A(y)$'nin ve $\neg A(S(y)), A(S(y))$'nin türetimleri vardır. $\wedge$ ve $\exists$ kuralları $B, \neg A(y), A(S(y))$'yi verir. $B$ yan formülüyle ve $t$ olarak yeni bir $z$ değişkeniyle tümevarım kuralı $B, \neg A(0), A(z)$'yi verir. $\forall$ ve $\vee$ kuralları bundan aksiyomu yapar. Şimdi $\mathsf{I}\Sigma_n$, $\Gamma$'nın tikel evetlemesini ispatlasın. @cor:focl-complete gereğince bazı $B_i$ aksiyomları için $\neg B_1, \dots, \neg B_r, \Gamma$'nın bir türetimi vardır ve $B_i$'ler üzerindeki kesmeler onları kaldırır.
 :::
 
-$B$ yan formülü gerekliydi. Yan formüller olmasaydı kural, $A(y) \rightarrow A(S(y))$ adımının hiçbir şeyden bir ispatını isterdi. Böyle kurallar aksiyomlardan daha zayıf olabilir.
+$B$ yan formülü gerekliydi. Yan formüller olmasaydı kural, $A(y) \rightarrow A(S(y))$ adımının hiçbir varsayım olmadan ispatlanmasını isterdi. Böyle kurallar aksiyomlardan daha zayıf olabilir.
 
 ## Hangi kesmeler serbesttir?
 
@@ -49,7 +49,7 @@ $\mathsf{I}\Sigma_n$'nin hesabı için $\Phi_n$, bütün $\Sigma_n$ ve $\Pi_n$ f
 
 ::: theorem thm:frag-free-cut (Serbest kesmeler kaldırılabilir) {lean="none: Mathlib has no sequent calculus for arithmetic"}
 
-1. $\Phi$, @def:frag-free-cut tanımındaki gibi olsun ve bütün aritmetik aksiyomlarının ve bütün tümevarım kurallarının esas formüllerini içersin. $\Gamma$'nın, yüksekliği en çok $d$ olan ve her kesme formülünün $\Phi$ üzerindeki rankı en çok $\rho$ olan bir türetimi bulunduğunu varsayalım. O zaman $\Gamma$'nın, yüksekliği en çok $2_\rho(d)$ olan ve serbest kesmesi olmayan bir türetimi vardır. $\Phi_n$ için olduğu gibi, $\Phi$'de olmak ilkel özyinelemeliyse yeni türetim birincisinin ilkel özyinelemeli bir fonksiyonudur ve $\mathsf{PRA}$ onun öne sürüldüğü gibi olduğunu ispatlar.
+1. $\Phi$, @def:frag-free-cut tanımındaki gibi olsun ve bütün aritmetik aksiyomlarının ve bütün tümevarım kurallarının esas formüllerini içersin. $\Gamma$'nın, yüksekliği en çok $d$ olan ve her kesme formülünün $\Phi$ üzerindeki rankı en çok $\rho$ olan bir türetimi bulunduğunu varsayalım. O zaman $\Gamma$'nın, yüksekliği en çok $2_\rho(d)$ olan ve serbest kesmesi olmayan bir türetimi vardır. $\Phi_n$ için olduğu gibi, $\Phi$'de olmak ilkel özyinelemeliyse yeni türetim birincisinin ilkel özyinelemeli bir fonksiyonudur ve $\mathsf{PRA}$ onun iddia edildiği gibi olduğunu ispatlar.
 2. $n \ge 1$ olsun. $\mathsf{I}\Sigma_n$, $B$ $\Sigma_n$'de olmak üzere $\forall \vec{x} \, B(\vec{x})$ cümlesini ispatlıyorsa cümlenin, her formülü $\Sigma_n$'de ya da $\Pi_n$'de olan ya da bu $\Pi_{n + 1}$ cümlesinin bir parçası olan bir türetimi vardır. Bütün kesme formülleri $\Sigma_n$'de ya da $\Pi_n$'dedir.
 3. Bu durumda serbest değişkenli $B(\vec{x})$ sekuentinin, bütün formülleri $\Sigma_n$'de ya da $\Pi_n$'de olan bir türetimi vardır.
 :::
@@ -79,7 +79,7 @@ Plan, @thm:focl-cut-elimination ispatını yeniden baştan sona izlemektir. Onun
 ::: example ex:frag-free-cut (Bir kesme gider, biri kalır)
 $L$ yine $\forall x \, \exists y \, P(x, y)$ olsun ve $2^5$'in var olduğunu $L$'den türetelim. $L$'yi tümevarım kuralıyla türetiriz: $\neg \exists y \, P(0, y), \exists y \, P(x, y)$'den ve $\exists y \, P(0, y)$ ile bir kesmeden $\exists y \, P(x, y)$'yi elde ederiz ve $\forall$ kuralı $L$'yi verir. Sonra $\neg L, \exists y \, P(\bar{5}, y)$ ile bir kesme ispatı bitirir.
 
-$L$ üzerindeki kesme serbesttir. İndirgeme $\neg L$ yanında yukarı çıkar ve ispatın $L$'yi kullandığı 5 sayısını bulur. Demek ki $L$'nin türetiminde $x$ yerine $\bar{5}$ koyar. $\exists y \, P(0, y)$ üzerindeki kesme serbest değildir ve kalır. @fig:frag-free-cut iki türetimi de gösterir.
+$L$ üzerindeki kesme serbesttir. İndirgeme $\neg L$ tarafında yukarı çıkar ve ispatın $L$'yi kullandığı 5 sayısını bulur. Demek ki $L$'nin türetiminde $x$ yerine $\bar{5}$ koyar. $\exists y \, P(0, y)$ üzerindeki kesme serbest değildir ve kalır. @fig:frag-free-cut iki türetimi de gösterir.
 :::
 
 ::: figure fig:frag-free-cut {fig=f13-frag-free-cut width=1.0}

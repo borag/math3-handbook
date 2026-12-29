@@ -54,7 +54,7 @@ Madde 1-4, kodlar üzerinde niceleyicileri olan tek tek cümlelerdir. Madde 5 bi
 $n \ge 1$ olsun.
 
 1. $\mathsf{I}\Sigma_{n + 1}$, $\mathsf{I}\Sigma_n$'nin tutarlılığını, yani aksiyomların ilkel özyinelemeli bir listesinden yapılan $\mathrm{Con}_{\mathsf{I}\Sigma_n}$ cümlesini ispatlar.
-2. $\mathsf{I}\Sigma_n$ bu cümleyi ispatlamaz. Demek ki $\mathsf{I}\Sigma_{n + 1}$, daha $\Pi_1$ cümleleri için, $\mathsf{I}\Sigma_n$'den güçlüdür.
+2. $\mathsf{I}\Sigma_n$ bu cümleyi ispatlamaz. Demek ki $\mathsf{I}\Sigma_{n + 1}$, $\Pi_1$ cümleleri için bile $\mathsf{I}\Sigma_n$'den güçlüdür.
 3. $\mathsf{PA}$, her $n$ için $\mathrm{Con}_{\mathsf{I}\Sigma_n}$'yi ispatlar. “Bütün $n$'ler için $\mathsf{I}\Sigma_n$ tutarlıdır” tek cümlesini ise ispatlamaz.
 :::
 
@@ -78,7 +78,7 @@ Madde 1'in ispatının üç adımı vardır ve hepsi $\mathsf{I}\Sigma_{n + 1}$'
 
    *Adım 2.* Bütün formülleri $\Phi_n$'de olan bir $d$ türetimi için $V(d)$ şu ifade olsun:
 $$ \text{her } s \text{ ataması için bir } A \text{ formülü vardır; bu formül } d \text{'nin son sekuentindedir ve şu sağlanır: } \mathrm{Tr}(A, s) . $$ {#eq:frag-valid-end}
-   Sınıfı nedir? $\mathrm{Tr}$ bir $\Sigma_n$ ve bir $\Pi_n$ formülünden yapılmıştır, dolayısıyla hem bir $\Sigma_{n + 1}$ hem bir $\Pi_{n + 1}$ formülü olarak yazılabilir. Son sekuent sonlu bir listedir, dolayısıyla “onda bir formül vardır” sınırlı bir niceleyicidir. @lem:frag-bounded ve @thm:frag-collection gereğince bu, $\Pi_{n + 1}$'in dışına çıkarmaz. Önündeki “her $s$ için” ile $V(d)$, $\mathsf{I}\Sigma_{n + 1}$'de $\Pi_{n + 1}$'dir. @thm:frag-induction-least gereğince onun değillemesi için en küçük sayı ilkesi elimizdedir. Demek ki $V(d)$ bir $d$ için sağlanmıyorsa bu türden en küçük $d$ kodunu alın. Öncüllerinin türetimlerinin kodları daha küçüktür ve $V$ onlar için sağlanır. Son kurala bakarız. $s$, son sekuentin hiçbir formülünün altında doğru olmadığı bir atama olsun.
+   Sınıfı nedir? $\mathrm{Tr}$ bir $\Sigma_n$ ve bir $\Pi_n$ formülünden yapılmıştır, dolayısıyla hem bir $\Sigma_{n + 1}$ hem bir $\Pi_{n + 1}$ formülü olarak yazılabilir. Son sekuent sonlu bir listedir, dolayısıyla “onda bir formül vardır” sınırlı bir niceleyicidir. @lem:frag-bounded ve @thm:frag-collection gereğince bu, $\Pi_{n + 1}$'in dışına çıkarmaz. Önündeki “her $s$ için” ile $V(d)$, $\mathsf{I}\Sigma_{n + 1}$'de $\Pi_{n + 1}$'dir. @thm:frag-induction-least gereğince onun değillemesi için en küçük sayı ilkesi elimizdedir. Demek ki $V(d)$ bir $d$ için sağlanmıyorsa bu türden en küçük $d$ kodunu alın. Öncüllerinin türetimlerinin kodları daha küçüktür ve $V$ onlar için sağlanır. Son kurala bakarız. $s$, altında son sekuentin hiçbir formülü doğru olmayan bir atama olsun.
 
    - *Mantıksal aksiyomlar.* Böyle bir sekuentin bütün literallerinin $s$ altında yanlış olduğunu varsayalım. O zaman, $\sim$'yi kuran adımlar üzerinde tümevarımla, @lem:focl-axioms anlamında $t \sim u$ olan bütün terimlerin değerleri eşittir. Demek ki o lemma gereğince sekuentte $\top$ ya da eşit değerler arasında bir eşitlik ya da eşit değerlerle bir literal ve değillemesi vardır. @lem:frag-truth lemmasının 1. maddesi gereğince bunlardan biri doğrudur; bu bir çelişkidir. *Aritmetik aksiyomları* lemma ve $\mathsf{Q}$'nun yasaları gereğince doğrudur.
    - *$\wedge$ ve $\vee$ kuralları.* Esas formül sınırlıdır, çünkü $\Phi_n$'de en dıştaki sembolü böyle olan bir formülün önünde niceleyici yoktur. Madde 2'yi kullanın.

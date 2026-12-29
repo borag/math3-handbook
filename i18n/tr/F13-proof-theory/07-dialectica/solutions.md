@@ -25,7 +25,7 @@ reviewed_by: ""
 ::: answer chk:dial-realizability
 
 1. $x$ girdisi için $\langle x \cdot x, 0 \rangle$ veren bir programın numarası. Birinci parça tanıktır ve 0 doğru eşitliği gerçekler.
-2. Bütün sayılar. Madde 1 gereğince hiçbir sayı $A$'yı gerçeklemez, dolayısıyla madde 4'teki koşul hiçbir zaman sınanmaz.
+2. Bütün sayılar. Madde 1 gereğince hiçbir sayı $A$'yı gerçeklemez, dolayısıyla madde 4'teki koşul hiçbir zaman test edilmez.
 3. $\vee$'nin elemesi kuralında seçilmeyen dal tanımsız olabilir. $\rightarrow$'nin girişinde $\Lambda b . \, t_1(b)$ programı, $b$ hiçbir şeyi gerçeklemiyorsa sonsuza kadar çalışabilir. Tümevarımın $r$ fonksiyonunun tanımlı olduğu da yalnızca $\vec{a}$ gerçekleyicilerse kesindir.
 :::
 
@@ -46,7 +46,7 @@ reviewed_by: ""
 ::: answer chk:dial-interpretation
 
 1. $A^D = \exists X \, \forall y \; \bigl( f (X y) = 0 \rightarrow g y = 0 \bigr)$. $g y \ne 0$ ise, yani $y$ sonuca bir karşı örnekse, $X y$ öncüle bir karşı örnektir: $f(X y) \ne 0$.
-2. $A_D(u, x)$'i birinci $x$ için sınayın. Sağlanmıyorsa ihtiyacımız olan itiraz bu $x$'tir. Sağlanıyorsa ikinci $x$'i alın.
+2. $A_D(u, x)$'i birinci $x$ için test edin. Sağlanmıyorsa ihtiyacımız olan itiraz bu $x$'tir. Sağlanıyorsa ikinci $x$'i alın.
 3. $B = \lambda X . \, \underline{7}$. Bu $b$ bütün itirazlara karşı iyidir, bu yüzden $X$'e bakması gerekmez.
 :::
 
@@ -95,7 +95,7 @@ Gödel'in yorumunda bu ikisi $V$ terimidir. $B \wedge A$'ya bir itiraz, $y$ $B$ 
 ::: solution exr:dial-forall-exists
 $\exists y \, P(x, y)$ formülü, $y$ tanığıyla, kendi yorumudur. $\forall$ maddesi $A^D = \exists Y \, \forall x \, P(x, Y x)$'i verir. @eq:dial-double-negation gereğince
 $$ (\neg A)^D = \exists X \, \forall Y \; \neg P \bigl( X Y, \, Y (X Y) \bigr) . $$
-$\neg A$'nın bir tanığı bir $X$ fonksiyonelidir. Biri bir $Y$ fonksiyonunun her $x$ için bir $y$ bulduğunu öne sürdüğünde $X$, $Y$'den, $Y$'nin yanlış olduğu bir $x = X Y$ yeri hesaplar.
+$\neg A$'nın bir tanığı bir $X$ fonksiyonelidir. Biri bir $Y$ fonksiyonunun her $x$ için bir $y$ bulduğunu iddia ettiğinde $X$, $Y$'den, $Y$'nin yanlış olduğu bir $x = X Y$ yeri hesaplar.
 :::
 
 ::: solution exr:dial-equality-decidable
@@ -182,7 +182,7 @@ Bir niceleyici için $\exists y \, (P \vee C)$'den $\exists y \, P \vee C$'ye ge
 
 ::: solution exr:dial-rising
 
-1. Dizi artar, dolayısıyla $c \ge a_{m_r} - a_{n_1} \ge \sum_i (a_{m_i} - a_{n_i}) \ge r / k$. Hamleler arasındaki boşluklar yalnızca bir şey ekler. $a_n = \min(n / k, c)$ için $n < ck$ olan $n, n + 1$ ikilileri $ck$ hamledir.
+1. Dizi artar, dolayısıyla $c \ge a_{m_r} - a_{n_1} \ge \sum_i (a_{m_i} - a_{n_i}) \ge r / k$. Hamleler arasındaki boşluklar toplamı yalnızca artırabilir. $a_n = \min(n / k, c)$ için $n < ck$ olan $n, n + 1$ ikilileri $ck$ hamledir.
 2. $0 \le j \le ck$ olan bütün $h^j(0), h^{j + 1}(0)$ ikililerinin hamle olduğunu varsayalım. Bu, birbiri ardına gelen $ck + 1$ hamlenin bir listesidir ve madde 1 ile çelişir. $g(n) = 0$ ise $n, n$ ikilisi bir hamle değildir, çünkü fark 0'dır.
 3. $+$ ve $\cdot$ için terimlerle $\Phi = \lambda c . \lambda k . \lambda g . \, R_{\mathbb{N}} \, 0 \, (\lambda i . \lambda n . \, n + g n) \, (c \cdot k)$.
 4. $h^*(n) = n + g^*(n)$ olsun. Azalmaz ve $h(n) \le h^*(n)$'dir. $j$ üzerinde tümevarımla $h^j(0) \le (h^*)^j(0)$ elde ederiz: bu $j$ için sağlanıyorsa $h(h^j(0)) \le h^*(h^j(0)) \le h^*((h^*)^j(0))$. Demek ki madde 2'deki iyi sayı en çok $\Phi \, c \, k \, g^*$'dır.
@@ -224,7 +224,7 @@ func Division(b *Term) *Deriv {
 }
 ```
 
-Program, serbest değişkeni $b$ olan iki terim verir. Bir test onları bütün $x < 40$ ve bütün $b < 9$ için hesaplar ve Go'nun hesapladığı bölüm ve kalanla karşılaştırır. Türetimin yaprakları, ispattaki üç olgu ve $r = b$ kararıdır. Program onları sınar; biz onları yukarıda ispatladık.
+Program, serbest değişkeni $b$ olan iki terim verir. Bir test onları bütün $x < 40$ ve bütün $b < 9$ için hesaplar ve Go'nun hesapladığı bölüm ve kalanla karşılaştırır. Türetimin yaprakları, ispattaki üç olgu ve $r = b$ kararıdır. Program onları test eder; biz onları yukarıda ispatladık.
 :::
 
 ::: solution exr:dial-lean-implication

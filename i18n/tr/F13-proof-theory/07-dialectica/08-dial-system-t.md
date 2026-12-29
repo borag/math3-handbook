@@ -26,14 +26,14 @@ Terimlerin ve sonlu adım dizilerinin kodları vardır ve “$y$ dizisi $a$ teri
 - $C_{\mathbb{N}}(a)$, bir adım dizisinin $a$'dan bir sayı terimine götürdüğünü söyler;
 - $C_{\sigma \to \tau}(a)$, $b$ $\sigma$ tipindeki kapalı terimler için olmak üzere, $\forall b \, \bigl( C_\sigma(b) \rightarrow C_\tau(a b) \bigr)$'dir.
 
-*Adım 1.* Her $\sigma$ için $\mathsf{PA}$ şunu ispatlar: $a$ bir adımda $a'$'ye gidiyor ve $C_\sigma(a')$ sağlanıyorsa $C_\sigma(a)$ sağlanır. $\mathbb{N}$ için adımı dizinin önüne koyun. $\sigma \to \tau$ için $C_\sigma(b)$ olsun. O zaman $C_\tau(a' b)$ sağlanır ve $a b$ bir adımda $a' b$'ye gider, dolayısıyla $\tau$ için iddia gereğince $C_\tau(a b)$ sağlanır. $\mathsf{PA}$ içinde adımların sayısı üzerinde bir tümevarımla iddia adım dizileri için de sağlanır.
+*Adım 1.* Her $\sigma$ için $\mathsf{PA}$ şunu ispatlar: $a$ bir adımda $a'$'ya gidiyor ve $C_\sigma(a')$ sağlanıyorsa $C_\sigma(a)$ sağlanır. $\mathbb{N}$ için adımı dizinin önüne koyun. $\sigma \to \tau$ için $C_\sigma(b)$ olsun. O zaman $C_\tau(a' b)$ sağlanır ve $a b$ bir adımda $a' b$'ye gider, dolayısıyla $\tau$ için iddia gereğince $C_\tau(a b)$ sağlanır. $\mathsf{PA}$ içinde adımların sayısı üzerinde bir tümevarımla iddia adım dizileri için de sağlanır.
 
 *Adım 2.* $s$, serbest değişkenleri $\sigma_1, \dots, \sigma_k$ tiplerindeki $x_1, \dots, x_k$ olan bir terim olsun. $\mathsf{PA}$'nın şunu ispatladığını gösteririz: $i = 1, \dots, k$ için $C_{\sigma_i}(b_i)$ ise, $s'$ $s$'de $x_i$ yerine $b_i$ konmuş biçimi olmak üzere, $C_\sigma(s')$. $s$'nin parçalarından içeriden dışarıya doğru geçeriz.
 
 - Bir değişken için bu, varsayımdır. Bir uygulama için $C_{\sigma \to \tau}$'nun tanımıdır.
 - $\lambda y . \, s$ için $C(c)$ sağlansın. $(\lambda y . \, s') c$ terimi bir adımda, $y$ yerine $c$ konmuş $s'$'ye gider. Bu terim, $s$ için iddia gereğince $C$'yi sağlar ve adım 1 iddiayı verir.
 - $0$ bir sayı terimidir. Bir dizi $s'$'den bir sayı terimine götürüyorsa $S s'$'den de bir sonraki sayı terimine götüren bir dizi vardır.
-- $R_\tau \, a \, g \, s$ için $C(a')$ ve $C(g')$ sağlansın. $\mathsf{PA}$ içinde bir tümevarımla, bütün $n$'ler için $C_\tau(R_\tau \, a' \, g' \, \underline{n})$'yi gösteririz. $n = 0$ için terim $a'$'ye gider. $n + 1$ için $g' \, \underline{n} \, (R_\tau \, a' \, g' \, \underline{n})$'ye gider ve sayı terimleri $C_{\mathbb{N}}$'yi sağladığından bu, hipotez gereğince $C_\tau$'yu sağlar. İki durumda da adım 1'i kullanın. Şimdi bir dizi $s'$'den bir $\underline{n}$ sayı terimine götürür. Aynı adımlar $R_\tau \, a' \, g' \, s'$'den $R_\tau \, a' \, g' \, \underline{n}$'ye götürür ve adım 1 iddiayı verir.
+- $R_\tau \, a \, g \, s$ için $C(a')$ ve $C(g')$ sağlansın. $\mathsf{PA}$ içinde bir tümevarımla, bütün $n$'ler için $C_\tau(R_\tau \, a' \, g' \, \underline{n})$'yi gösteririz. $n = 0$ için terim $a'$'ya gider. $n + 1$ için $g' \, \underline{n} \, (R_\tau \, a' \, g' \, \underline{n})$'ye gider ve sayı terimleri $C_{\mathbb{N}}$'yi sağladığından bu, hipotez gereğince $C_\tau$'yu sağlar. İki durumda da adım 1'i kullanın. Şimdi bir dizi $s'$'den bir $\underline{n}$ sayı terimine götürür. Aynı adımlar $R_\tau \, a' \, g' \, s'$'den $R_\tau \, a' \, g' \, \underline{n}$'ye götürür ve adım 1 iddiayı verir.
 
 $t$ terimi için adım 2 $C_{\mathbb{N} \to \mathbb{N}}(t)$'yi verir. Sayı terimleri $C_{\mathbb{N}}$'yi sağladığından $\mathsf{PA}$, bütün $x$'ler için $C_{\mathbb{N}}(t \, \underline{x})$'i ispatlar.
 :::
@@ -75,7 +75,7 @@ $\mathbb{N}$ tipindeki her bir kapalı $a$ terimi için $\mathsf{PA}$, bir adım
 :::
 
 ::: proof
-@thm:indt-system-t-sn ve bu kısmın başındaki akıl yürütme gereğince bir adım dizisi $a$'dan bir sayı terimine götürür. Bir program bu tek diziyi kontrol edebilir, dolayısıyla birinci ifadeyi daha $\mathsf{PRA}$ bir hesaplamayla ispatlar.
+@thm:indt-system-t-sn ve bu kısmın başındaki akıl yürütme gereğince bir adım dizisi $a$'dan bir sayı terimine götürür. Bir program bu tek diziyi kontrol edebilir, dolayısıyla birinci ifadeyi $\mathsf{PRA}$ bile bir hesaplamayla ispatlar.
 
 İkincisi için $\mathsf{PA}$'nın cümleyi ispatladığını varsayalım. Şu $h$ fonksiyonuna bakın: $n$, $\mathbb{N} \to \mathbb{N}$ tipinde kapalı bir $t$ teriminin koduysa ve $v$, $t \, \underline{n}$'nin değeriyse $h(n) = v + 1$; $n$ böyle bir kod değilse $h(n) = 0$. $h$ için program, $t \, \underline{n}$'den bir sayı terimine giden bir adım dizisi arar. Varsayımımız ve @lem:ptot-search gereğince $\mathsf{PA}$ onun her girdide durduğunu ispatlar. @thm:dial-system-t gereğince $h$ için kapalı bir $t$ terimi vardır. Kodu $m$ olsun. O zaman $t \, \underline{m}$'nin değeri $h(m)$'dir ve $h$'nin tanımı gereğince bu değerin 1 fazlası $h(m)$'dir. Bu bir çelişkidir.
 :::

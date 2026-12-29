@@ -44,7 +44,7 @@ Lemma, delil hakkında bir ifadedir. Bir program bir eşitliğin iki yanını he
 
 F7'nin Kısım 3.7'sinde klasik önerme mantığının sezgici mantığa bir çevirisi vardır (@def:cuho-negative). Onu aritmetiğe genişletiriz. $A^N$ formülü $A$'dan şu maddelerle elde edilir:
 $$ \begin{aligned} (t = u)^N &= (t = u) , & (A \wedge B)^N &= A^N \wedge B^N , & (A \vee B)^N &= \neg (\neg A^N \wedge \neg B^N) , \\ \bot^N &= \bot , & (A \rightarrow B)^N &= A^N \rightarrow B^N , & (\exists x \, A)^N &= \neg \forall x \, \neg A^N , \\ & & (\forall x \, A)^N &= \forall x \, A^N . & & \end{aligned} $$ {#eq:dial-negative}
-F7 her atomun önüne iki değilleme koyar. Burada bunları atabiliriz, çünkü $\mathsf{HA}$'da bir $P$ eşitliği $\neg \neg P$'ye denktir. $\exists$ için yeni madde, $\vee$ için olan maddeyi izler. Bir tanık olduğunu öne sürmez. Yalnızca bütün sayıların birden başarısız olmadığını öne sürer.
+F7 her atomun önüne iki değilleme koyar. Burada bunları atabiliriz, çünkü $\mathsf{HA}$'da bir $P$ eşitliği $\neg \neg P$'ye denktir. $\exists$ için yeni madde, $\vee$ için olan maddeyi izler. Bir tanık olduğunu iddia etmez. Yalnızca bütün sayıların birden başarısız olmadığını iddia eder.
 
 ::: example ex:dial-even-negative (Çift ya da tek)
 Bölüm boyunca bize eşlik edecek cümle, her sayının çift ya da tek olduğunu söyler:
@@ -80,7 +80,7 @@ $A$ üzerinde tümevarım. Eşitlikler için bu, @lem:dial-decidable lemmasıdı
 *Madde 2.* $A$'da $\vee$ ve $\exists$ geçmiyorsa $A^N = A$'dır. *Madde 3*, $A = \bot$ için madde 2'dir.
 :::
 
-Teorem, onu 1933'te birbirinden bağımsız olarak bulan Gödel'e ve Gentzen'e aittir. İki sonucu vardır. Birincisi, $\mathsf{HA}$, $\mathsf{PA}$'dan daha güvenli bir teori değildir. Biri tutarlıysa öbürü de tutarlıdır ve bunu görmek için ordinallere ihtiyacımız yoktur. İspat, bir türetimi satır satır değiştiren bir tariftir, bu yüzden iki tutarlılık önermesinin denk olduğunu daha $\mathsf{PRA}$ ispatlar. İkincisi, $\mathsf{PA}$'nın, $P$ niceleyicisiz olmak üzere $\forall \vec{x} \, P$ biçimindeki bütün teoremleri $\mathsf{HA}$'nın da teoremleridir: içerideki her $P \vee Q$'nun yerine $\neg (\neg P \wedge \neg Q)$ koyun; @lem:dial-decidable buna izin verir. Özel olarak $\mathsf{HA}$, $\mathsf{PRA}$'nın bütün niceleyicisiz teoremlerini, örneğin $+$, $\cdot$ ve $\le$'nin bütün yasalarını ispatlar.
+Teorem, onu 1933'te birbirinden bağımsız olarak bulan Gödel'e ve Gentzen'e aittir. İki sonucu vardır. Birincisi, $\mathsf{HA}$, $\mathsf{PA}$'dan daha güvenli bir teori değildir. Biri tutarlıysa öbürü de tutarlıdır ve bunu görmek için ordinallere ihtiyacımız yoktur. İspat, bir türetimi satır satır değiştiren bir tariftir, bu yüzden iki tutarlılık önermesinin denk olduğunu $\mathsf{PRA}$ bile ispatlar. İkincisi, $\mathsf{PA}$'nın, $P$ niceleyicisiz olmak üzere $\forall \vec{x} \, P$ biçimindeki bütün teoremleri $\mathsf{HA}$'nın da teoremleridir: içerideki her $P \vee Q$'nun yerine $\neg (\neg P \wedge \neg Q)$ koyun; @lem:dial-decidable buna izin verir. Özel olarak $\mathsf{HA}$, $\mathsf{PRA}$'nın bütün niceleyicisiz teoremlerini, örneğin $+$, $\cdot$ ve $\le$'nin bütün yasalarını ispatlar.
 
 @fig:dial-translations önümüzdeki yolu gösterir.
 
@@ -92,7 +92,7 @@ Teoremin vermediği şey bir tanıktır. $\mathsf{PA}$'da $\exists y \, P(y)$'ni
 
 ::: check chk:dial-heyting
 
-1. $\exists x \, \forall y \, (f(x) \le f(y))$'yi @eq:dial-negative ile çevirin. Sonucun neyi öne sürdüğünü sözle söyleyin.
+1. $\exists x \, \forall y \, (f(x) \le f(y))$'yi @eq:dial-negative ile çevirin. Sonucun neyi iddia ettiğini sözle söyleyin.
 2. $\mathsf{PA}$'nın $\mathsf{HA}$'da eksik olan tek kuralı hangisidir? @thm:dial-negative ispatı onu nerede ele alır?
 3. $\mathsf{HA}$ her $A$ formülü için $\neg \neg (A \vee \neg A)$'yı ispatlar. Bu, $A \vee \neg A$'yı ispatlamadığı $A$ formüllerinin bulunmasıyla neden çelişmez?
 :::

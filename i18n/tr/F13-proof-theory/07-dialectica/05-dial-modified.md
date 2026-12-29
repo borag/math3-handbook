@@ -43,11 +43,11 @@ Bundan sonra $u$ gibi bir harf, herhangi tiplerdeki değişkenlerin sonlu bir $u
 :::
 
 ::: proof
-*Madde 1.* Bir tek $\sigma$ tipi için $R_\sigma \, a \, (\lambda k . \lambda r . \, b) \, z$'yi alın. Bir liste için bunu her girişte yapın.
+*Madde 1.* Bir tek $\sigma$ tipi için $R_\sigma \, a \, (\lambda k . \lambda r . \, b) \, z$'yi alın. Bir liste için bunu her elemanda yapın.
 
-*Madde 2.* Listenin bir girişi varsa $R_\sigma \, a \, g \, z$'yi alın. Genel olarak $r_i(S z)$ girişi, $r(z)$'nin bütün girişlerini gerektirebilir. Listeyi bir tek fonksiyonun içine paketleriz. Her $\sigma_i$ tipi, $\rho_i$ argüman tiplerinin bir listesi olmak üzere $\rho_{i} \to \mathbb{N}$ biçimindedir. Bu tiplerdeki bir $b_1, \dots, b_k$ listesi şu fonksiyon olarak paketlenir:
+*Madde 2.* Listenin yalnızca bir elemanı varsa $R_\sigma \, a \, g \, z$'yi alın. Genel olarak $r_i(S z)$ elemanı, $r(z)$'nin bütün elemanlarını gerektirebilir. Listeyi bir tek fonksiyonun içine paketleriz. Her $\sigma_i$ tipi, $\rho_i$ argüman tiplerinin bir listesi olmak üzere $\rho_{i} \to \mathbb{N}$ biçimindedir. Bu tiplerdeki bir $b_1, \dots, b_k$ listesi şu fonksiyon olarak paketlenir:
 $$ \lambda j \, w_1 \cdots w_k . \, (b_1 w_1 \text{, eğer } j = 1, \ b_2 w_2 \text{, eğer } j = 2, \ \dots) , $$
-burada her $w_i$, tipleri $\rho_i$ olan bir değişken listesidir. Değeri bir sayıdır, dolayısıyla $\mathbb{N}$ tipi için madde 1 durumları sağlar. Paketlenmiş bir $h$ listesinden $i$ girişini $\lambda w_i . \, h \, \underline{i} \, 0 \cdots w_i \cdots 0$ olarak geri alırız. $h$, paketlenmiş $b$ listesiyse bu, $\lambda w_i . \, b_i w_i$'ye, η-adımlarıyla da $b_i$'ye çevrilebilir. Şimdi özyineleyiciyi, paketlenmiş listelerin bir tek tipi için kullanın. Her adımda girişleri çıkarın, $g$'yi uygulayın ve sonuçları yeniden paketleyin.
+burada her $w_i$, tipleri $\rho_i$ olan bir değişken listesidir. Değeri bir sayıdır, dolayısıyla $\mathbb{N}$ tipi için madde 1 durumları sağlar. Paketlenmiş bir $h$ listesinden $i$ numaralı elemanı $\lambda w_i . \, h \, \underline{i} \, 0 \cdots w_i \cdots 0$ olarak geri alırız. $h$, paketlenmiş $b$ listesiyse bu, $\lambda w_i . \, b_i w_i$'ye, η-adımlarıyla da $b_i$'ye çevrilebilir. Şimdi özyineleyiciyi, paketlenmiş listelerin bir tek tipi için kullanın. Her adımda elemanları çıkarın, $g$'yi uygulayın ve sonuçları yeniden paketleyin.
 :::
 
 Niceleyicisiz ve $\vee$ içermeyen bir $P$ formülünün, @lem:hilp-indicator lemmasındaki gibi, $\mathbb{N}$ tipinde bir $\chi_P$ *karakteristik terimi* vardır: değeri $P$ sağlanıyorsa 1, sağlanmıyorsa 0'dır. Demek ki $\operatorname{if}(\chi_P, a, b)$, $P$ yanlışsa $a$, $P$ doğruysa $b$'dir. $\mathsf{HA}^\omega$'da “niceleyicisiz” sözünü yalnızca $\vee$ de içermeyen formüller için kullanacağız. Bununla bir şey yitirmeyiz, çünkü böyle $P$ ve $Q$ için $P \vee Q$, $\neg P \rightarrow Q$'ya denktir.
@@ -91,7 +91,7 @@ Terimler, @thm:dial-realizability ispatındakilerin tiplerle yazılmış biçimi
 *İki ilke.* $\forall x \, \exists y \, A(x, y)$'nin bir gerçekleyicisi, $\forall x \, (T x \mathrel{\mathbf{mr}} A(x, Y x))$ olan bir $Y, T$ listesidir. Bu, sembolü sembolüne, $Y, T$'nin $\exists Y \, \forall x \, A(x, Y x)$'i gerçeklemesinin anlamıdır. Demek ki özdeşlik $\mathsf{AC}$'yi gerçekler. $\mathsf{IP}_{\mathrm{ef}}$ için $B$'nin listesi boştur. Öncülün bir gerçekleyicisi, $B \rightarrow t \mathrel{\mathbf{mr}} A(s)$ olan bir $s, t$ listesidir ve bu aynı zamanda $s, t$'nin sonucu gerçeklediğini söyler.
 :::
 
-Küme teorisinde seçim aksiyomu bir fonksiyonun var olduğunu öne sürer ve onun için bir kural vermez. Burada ise “her $x$ için bir $y$ vardır” için delil zaten bir fonksiyon*dur*, bu yüzden seçilecek bir şey kalmaz.
+Küme teorisinde seçim aksiyomu bir fonksiyonun var olduğunu iddia eder ve onun için bir kural vermez. Burada ise “her $x$ için bir $y$ vardır” için delil zaten bir fonksiyon*dur*, bu yüzden seçilecek bir şey kalmaz.
 
 Peki klasik ispatlar? $\mathsf{PA}$ için, $\neg \neg \exists y \, P(y)$'nin tanığı koruyan bir okumasına ihtiyacımız vardır. Değiştirilmiş gerçeklenebilirlik bunu yapamaz. $\neg A$ formülünün delili her zaman boş listedir, dolayısıyla içerideki bir tanık kaybolur. Markov ilkesinin de değiştirilmiş bir gerçekleyicisi yoktur (@exr:dial-markov-modified). Bir sonraki kısım bunu ikinci bir terim listesiyle onarır.
 
