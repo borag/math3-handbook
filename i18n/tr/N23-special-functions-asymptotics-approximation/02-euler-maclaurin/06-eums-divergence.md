@@ -21,13 +21,13 @@ $$ A(x) \Big/ \frac{e^{-2\pi x}}{\pi \sqrt x} \to 1 \qquad (x \to \infty) . $$ {
 $$ \frac{2 (2j)! \, \zeta(2j)}{(2\pi)^{2j} \, 2j (2j - 1) \, r^{2j-1}} = \frac{\zeta(2j)}{\pi} \, b_u , \qquad b_u = \frac{(u - 1)!}{y^u} , \quad y = 2\pi r . $$ {#eq:eums-term-size}
 $b_{u+1} / b_u = u/y$ oranı sonsuza gider, dolayısıyla $b_u \to \infty$'dur.
 
-*Madde 2.* Plan, önce bütün $u \ge 1$ tam sayıları üzerinden $b_u$'nun en küçük değerini bulmak, sonra tek $u$'lara ve $\zeta(2j)$ çarpanına geçmektir. $r = x$ olsun.
+*Madde 2.* Plan, önce bütün $u \ge 1$ tam sayıları üzerinden $b_u$'nun en küçük değerini bulmak, sonra tek sayı olan $u$'lara ve $\zeta(2j)$ çarpanına geçmektir. $r = x$ olsun.
 
 *$b_u$'nun en küçük değeri.* $b_{u+1} = \frac uy b_u$'dan, $b_u$'nun $u < y$ olduğu sürece azaldığını, ondan sonra azalmadığını görürüz. Demek ki en küçük değer $v = \lceil y \rceil$'dedir. $0 \le s < 1$ ile $v = y + s$ olsun. $m = 1$ ile @thm:eums-stirling gereğince $(v - 1)! = \Gamma(v) = \sqrt{2\pi / v} \, v^v e^{-v} (1 + O(\frac1v))$'dir, dolayısıyla
 $$ b_v = \sqrt{\frac{2\pi}{v}} \Big( 1 + \frac sy \Big)^{y+s} e^{-y-s} \Big( 1 + O \Big( \frac1y \Big) \Big) . $$
 Burada, $0 \le s < 1$ için düzgün olarak, $(1 + \frac sy)^{y+s} = e^{s + O(1/y)}$'dir. Bu yüzden $b_v = \sqrt{2\pi / y} \, e^{-y} (1 + O(\frac1y))$'dir ve $y = 2\pi x$ ile bu, $\frac{1}{\sqrt x} e^{-2\pi x} (1 + O(\frac1x))$'dir.
 
-*Tek $u$ ve çarpan.* $v$ ve $v + 1$ sayılarından biri tektir. Ona $u_0 = 2j_0 - 1$ deriz. Oran formülü gereğince $b_{u_0} \le \frac{v}{y} b_v \le (1 + \frac1y) b_v$'dir. Bütün $j$'ler için $\zeta(2j) \ge 1$ olduğundan
+*Tek sayı olan $u$ ve çarpan.* $v$ ve $v + 1$ sayılarından biri tek sayıdır. Ona $u_0 = 2j_0 - 1$ deriz. Oran formülü gereğince $b_{u_0} \le \frac{v}{y} b_v \le (1 + \frac1y) b_v$'dir. Bütün $j$'ler için $\zeta(2j) \ge 1$ olduğundan
 $$ \frac{b_v}{\pi} \le A(x) \le \frac{\zeta(2j_0)}{\pi} \, b_{u_0} \le \frac{\zeta(2j_0)}{\pi} \Big( 1 + \frac1y \Big) b_v . $$
 $x \to \infty$ iken $j_0 \to \infty$ ve $\zeta(2j_0) \to 1$'dir. İki uçtaki ifade, $\frac{e^{-2\pi x}}{\pi \sqrt x}$'e bölününce, 1'e yakınsar.
 :::
@@ -64,6 +64,6 @@ Bu bölümün öteki serileri de aynı biçimde davranır. @ex:eums-basel içind
 
 ::: check chk:eums-divergence
 1. Stirling serisi, öteleme olmadan, $\ln \Gamma(5)$'in yaklaşık kaç ondalık basamağını verebilir?
-2. $x = 1$'de $j = 3$ ve $j = 4$ terimlerinin oranını @eq:eums-stirling-series içinden hesaplayın. Bu, en küçük terimin yeri hakkında ne söyler?
+2. $x = 1$'de $j = 3$ ve $j = 4$ terimlerinin oranını @eq:eums-stirling-series serisinden hesaplayın. Bu, en küçük terimin yeri hakkında ne söyler?
 3. Serinin ıraksaması @thm:eums-stirling ile çelişir mi?
 :::

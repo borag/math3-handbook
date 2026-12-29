@@ -18,7 +18,7 @@ Giovanni Plana @sec:eums-abel-plana kısmındaki formülü 1820'de yayımladı, 
 
 ## Buradan nereye
 
-Bu cildin 5. bölümü asimptotik seri kavramını kesinleştirir. @sec:eums-divergence kısmındaki en küçük terimden önce durma kuralı, oradaki üstel olarak küçük hatalar teorisinin başlangıcıdır. Bölüm 7 ve 11 düşey doğrular boyunca integral alır ve yakınsaklık için @cor:eums-vertical sonucunu gerektirir. Bir kontur üzerinde yamuk kuralı, Bölüm 10'da sayısal ters Laplace dönüşümleri verir.
+Bu ciltte Bölüm 5, asimptotik seri kavramını kesinleştirir. @sec:eums-divergence kısmındaki en küçük terimden önce durma kuralı, oradaki üstel olarak küçük hatalar teorisinin başlangıcıdır. Bölüm 7 ve 11 düşey doğrular boyunca integral alır ve yakınsaklık için @cor:eums-vertical sonucunu gerektirir. Bir kontur üzerinde yamuk kuralı, Bölüm 10'da sayısal ters Laplace dönüşümleri verir.
 
 Sayılar teorisinde, $\zeta$'nın fonksiyonel denklemini kullanan her ispatta $\Gamma$'nın düşey doğrular üzerindeki büyüklüğü vardır. Orada @thm:eums-zeta, $\zeta$'yı ve küçük bir yükseklikteki sıfırları hesaplamanın olağan yoludur.
 

@@ -15,7 +15,7 @@ $m \ge 1$ bir tam sayı olsun ve $z \in \mathbb{C}$, $mz$ sayısı $\{0, -1, -2,
 $$ \prod_{k=0}^{m-1} \Gamma \Big( z + \frac km \Big) = (2\pi)^{\frac{m-1}{2}} \, m^{\frac12 - mz} \, \Gamma(mz) . $$ {#eq:gmfn-multiplication}
 :::
 
-Bu, **Gauss çarpma formülü**dür (Gauss multiplication formula). $0 \le k < m$ olan bir $k$ için $z + \frac km$ sayısı, ancak ve ancak $mz$ bir $\le 0$ tam sayısıysa bir $\le 0$ tam sayısıdır. Demek ki teorem, tam olarak sol taraftaki çarpanların kutuplarını dışarıda bırakır ve bunlar sağ tarafın kutuplarıdır.
+Bu, **Gauss çarpma formülü**dür (Gauss multiplication formula). Ancak ve ancak $mz$, $\le 0$ olan bir tam sayıysa, $0 \le k < m$ olan en az bir $k$ için $z + \frac km$ sayısı da $\le 0$ olan bir tam sayıdır. Demek ki teorem, tam olarak sol taraftaki çarpanların kutuplarını dışarıda bırakır ve bunlar sağ tarafın kutuplarıdır.
 
 İspat için bir sabit gerekir; önce onu hesaplarız.
 

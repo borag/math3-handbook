@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Logaritma alırsak $n! = 1 \cdot 2 \cdots n$ çarpımı bir toplama dönüşür ve formülü $\ln x$'e uygulayabiliriz. Daha fazlasını istiyoruz: $(-\infty, 0]$ dışındaki her karmaşık $z$'de $\Gamma$'nın değerini, bir hata sınırıyla birlikte. Bunun için $\Gamma$'nın holomorf bir logaritması gerekir. Yarıklı düzlemdeki $z$ için şu olsun:
 $$ \operatorname{Log} \Gamma(z) = -\gamma z - \operatorname{Log} z + \sum_{k=1}^{\infty} \Big( \frac zk - \operatorname{Log} \Big( 1 + \frac zk \Big) \Big) . $$ {#eq:eums-log-gamma}
-$|w| \le \frac12$ için logaritmanın serisi (@prop:cps-log-series) $|w - \operatorname{Log}(1 + w)| \le |w|^2$ verir. Demek ki $|z| \le R$ ve $k \ge 2R$ için $k$ numaralı terim en çok $R^2/k^2$'dir ve seri yerel düzgün yakınsar. Toplamı yarıklı düzlemde holomorftur (@thm:cif-weierstrass) ve $z > 0$ için gerçektir. @eq:gz-weierstrass gereğince üsteli $\Gamma(z)$'dir. Bu yüzden $z > 0$ için $\ln \Gamma(z)$'dir.
+$|w| \le \frac12$ için logaritmanın serisi (@prop:cps-log-series) $|w - \operatorname{Log}(1 + w)| \le |w|^2$ verir. Demek ki $|z| \le R$ ve $k \ge 2R$ için $k$ numaralı terim mutlak değerce en çok $R^2/k^2$'dir ve seri yerel düzgün yakınsar. Toplamı yarıklı düzlemde holomorftur (@thm:cif-weierstrass) ve $z > 0$ için gerçektir. @eq:gz-weierstrass gereğince üsteli $\Gamma(z)$'dir. Bu yüzden $z > 0$ için $\ln \Gamma(z)$'dir.
 
 Bu fonksiyon, $\Gamma(z)$ sayısının esas logaritması değildir. $\operatorname{Log} \Gamma$'nın sanal kısmı süreklidir ve $(-\pi, \pi]$ aralığının dışına çıkar. @ex:eums-critical-line içinde sayılar vardır.
 
@@ -26,7 +26,7 @@ $z \in \mathbb{C} \setminus (-\infty, 0]$, $\theta = \operatorname{Arg} z \in (-
 $$ \operatorname{Log} \Gamma(z) = \Big( z - \frac12 \Big) \operatorname{Log} z - z + \frac12 \ln 2\pi + \sum_{j=1}^{m-1} \frac{B_{2j}}{2j (2j - 1) z^{2j-1}} + R_m(z) , $$ {#eq:eums-stirling}
 burada
 $$ R_m(z) = \frac{1}{2m} \int_0^\infty \frac{B_{2m} - \tilde B_{2m}(x)}{(z + x)^{2m}} \, dx , \qquad |R_m(z)| \le \frac{|B_{2m}|}{2m (2m - 1)} \cdot \frac{\sec^{2m}(\theta/2)}{|z|^{2m-1}} . $$ {#eq:eums-stirling-remainder}
-Gerçek $z > 0$ için $R_m(z)$, 0 ile dışarıda bırakılan ilk terim $\frac{B_{2m}}{2m(2m-1) z^{2m-1}}$ arasındadır.
+Gerçek $z > 0$ için $R_m(z)$, 0 ile atlanan ilk terim $\frac{B_{2m}}{2m(2m-1) z^{2m-1}}$ arasındadır.
 :::
 
 ::: proof

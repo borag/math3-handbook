@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Sonlu bir toplamdan sonsuza
 
-@eq:eums-even-form içindeki düzeltmeler $f$'nin iki uçtaki türevlerini kullanır. Büyük bir $b$'de bunlar çoğu zaman küçüktür. $a$'da büyük olabilirler ve o zaman $a$'dan $b$'ye formül işe yaramaz. Çare, formülü yalnızca $n$'den sonsuza kadar kullanmak ve $n$'den önceki terimleri teker teker toplamaktır. $n$'ye bağlı olmayan her şey bir sabittir.
+@eq:eums-even-form içindeki düzeltmeler $f$'nin iki uçtaki türevlerini kullanır. Büyük bir $b$'de bunlar çoğu zaman küçüktür. $a$'da büyük olabilirler ve o zaman $a$'dan $b$'ye formül işe yaramaz. Çare, formülü yalnızca $n$'den sonsuza kadar kullanmak ve $n$'den önceki terimleri teker teker toplamaktır. $n$'ye bağlı olmayan her şey tek bir sabittir.
 
 ::: proposition prop:eums-constant (Bir toplamın sabiti) {lean="none: Mathlib has no Euler-Maclaurin formula with a remainder of order m"}
 $a$ bir tam sayı olsun.
@@ -31,7 +31,7 @@ $n$ ve $b$ sonsuza giderken bu 0'a yakınsar, dolayısıyla $C(b)$ sayıları bi
 $m$ ve $m + 1$'in ikisi de 1. maddenin hipotezini sağlıyorsa aynı sabiti verirler. Gerçekten de o zaman $f^{(2m-1)}$ ve $f^{(2m+1)}$'in türevleri integrallenebilir olduğundan sonsuzda limitleri vardır, dolayısıyla $f^{(2m+1)}$'in limiti 0'dır. İki @eq:eums-constant eşitliğinin farkı, 0'a yakınsayan terimlerdir.
 
 ::: example ex:eums-gamma (On terimden Euler sabiti)
-$f(x) = 1/x$ ve $a = 1$ olsun. $2j - 1$ mertebeli tek türev $-(2j - 1)! \, x^{-2j}$'dir ve çift mertebeli bütün türevler pozitiftir. $C$ sabiti, $H_n = 1 + \frac12 + \dots + \frac1n$ ile $H_n - \ln n$'nin limitidir, dolayısıyla [[euler-constant|Euler sabiti]] $\gamma$'dır. Her $m \ge 0$ ve $n \ge 1$ için 2. madde şunu verir:
+$f(x) = 1/x$ ve $a = 1$ olsun. Tek sayı olan $2j - 1$ mertebesindeki türev $-(2j - 1)! \, x^{-2j}$'dir ve çift mertebeli bütün türevler pozitiftir. $C$ sabiti, $H_n = 1 + \frac12 + \dots + \frac1n$ ile $H_n - \ln n$'nin limitidir, dolayısıyla [[euler-constant|Euler sabiti]] $\gamma$'dır. Her $m \ge 0$ ve $n \ge 1$ için 2. madde şunu verir:
 $$ \gamma = H_n - \ln n - \frac{1}{2n} + \sum_{j=1}^{m} \frac{B_{2j}}{2j \, n^{2j}} + \theta \, \frac{B_{2m+2}}{(2m + 2) \, n^{2m+2}} , \qquad 0 \le \theta \le 1 . $$ {#eq:eums-gamma}
 $n = 10$ alırız; burada $H_{10} = \frac{7381}{2520} = 2.928968253968$ ve $\ln 10 = 2.302585092994$'tür.
 
@@ -46,7 +46,7 @@ $n = 10$ alırız; burada $H_{10} = \frac{7381}{2520} = 2.928968253968$ ve $\ln 
 Üç düzeltmeden sonra sonraki terim $-4.2 \cdot 10^{-11}$'dir, dolayısıyla $\gamma$ sayısı $0.577215664900$ ile $0.577215664943$ arasındadır. Bu, on ondalık basamak verir. Dört düzeltmeden sonra sonraki terim $7.6 \cdot 10^{-13}$'tür ve hata $10^{-12}$'nin altındadır. On iki ondalık basamağa kadar değer $\gamma = 0.577215664902$'dir.
 :::
 
-$\sum f(k)$ yakınsarsa aynı formülü toplamın kendisi için kullanabiliriz. Madde 1'in geçerli olduğunu, $\int_a^\infty f \, dx$'in yakınsadığını ve $f$ ile $2m - 1$ mertebesine kadar tek mertebeli türevlerinin 0'a yakınsadığını varsayın. @eq:eums-constant içinde $n \to \infty$ için $\sum_{k \ge a} f(k) = C + \int_a^\infty f \, dx$ elde ederiz ve bu yüzden
+$\sum f(k)$ yakınsarsa aynı formülü toplamın kendisi için kullanabiliriz. Madde 1'in geçerli olduğunu, $\int_a^\infty f \, dx$'in yakınsadığını ve $f$ ile $2m - 1$ mertebesine kadar, mertebesi tek sayı olan türevlerinin 0'a yakınsadığını varsayın. @eq:eums-constant içinde $n \to \infty$ için $\sum_{k \ge a} f(k) = C + \int_a^\infty f \, dx$ elde ederiz ve bu yüzden
 $$ \sum_{k=a}^{\infty} f(k) = \sum_{k=a}^{n} f(k) + \int_n^\infty f(x) \, dx - \frac{f(n)}{2} - \sum_{j=1}^{m} \frac{B_{2j}}{(2j)!} f^{(2j-1)}(n) - \frac{1}{(2m)!} \int_n^\infty \tilde B_{2m} f^{(2m)} \, dx . $$ {#eq:eums-tail}
 $f(x) = 1/x^2$ için bu, @ex:eums-basel hesabıdır, şimdi ispatıyla birlikte. Madde 2 gereğince hata 0 ile sonraki düzeltme arasındadır.
 
@@ -67,7 +67,7 @@ ve integral mutlak yakınsar.
 
 *İntegral holomorftur.* $k \ge N$ için $I_k(s)$, $\tilde B_{2m}(x) x^{-s-2m}$'nin $[k, k + 1]$ üzerindeki integrali olsun. İntegrand $(x, s)$'ye göre sürekli ve $s$'ye göre holomorftur, dolayısıyla $I_k$ bir tam fonksiyondur (@prop:cif-integral-holomorphic). $\varepsilon > 0$ olsun. $\operatorname{Re} s \ge 1 - 2m + \varepsilon$ için
 $$ |I_k(s)| \le \int_k^{k+1} |\tilde B_{2m}(x)| \, x^{-\operatorname{Re} s - 2m} \, dx \le |B_{2m}| \, k^{-1-\varepsilon} $$
-İkinci eşitsizlik @eq:eums-bernoulli-size içinden çıkar. Bu sınırların toplamı yakınsar. Demek ki $[N, \infty)$ üzerindeki integral mutlak yakınsar ve $\sum_k I_k$ bu yarı düzlem üzerinde ona düzgün yakınsar (@prop:nsp-m-test). $\varepsilon$ keyfî olduğundan, @thm:cif-weierstrass gereğince toplam $\operatorname{Re} s > 1 - 2m$ için holomorftur.
+İkinci eşitsizlik @eq:eums-bernoulli-size bağıntısından çıkar. Bu sınırların toplamı yakınsar. Demek ki $[N, \infty)$ üzerindeki integral mutlak yakınsar ve $\sum_k I_k$ bu yarı düzlem üzerinde ona düzgün yakınsar (@prop:nsp-m-test). $\varepsilon$ keyfî olduğundan, @thm:cif-weierstrass gereğince toplam $\operatorname{Re} s > 1 - 2m$ için holomorftur.
 
 *Bitiş.* $U = \{ s : \operatorname{Re} s > 1 - 2m , \, s \ne 1 \}$ kümesi bir bölgedir. @eq:eums-zeta eşitliğinin iki tarafı da $U$ üzerinde holomorftur: sol taraf @thm:gz-functional-equation gereğince, sağ taraf ise $\frac{N^{1-s}}{s-1}$'in tek kutbu 1'de olduğu için. İki taraf $\operatorname{Re} s > 1$ için eşittir, dolayısıyla @thm:cif-identity gereğince $U$ üzerinde eşittir.
 :::
@@ -80,7 +80,7 @@ ve $2j > n$ için bu çarpım 0'dır. Demek ki
 $$ \zeta(1 - n) = \frac12 - \frac1n - \sum_{2 \le 2j \le n} \frac{B_{2j}}{(2j)!} \cdot \frac{(n - 1)!}{(n - 2j)!} = - \frac1n \sum_{k=0}^{n} \binom nk B_k , $$
 ve bu yüzden
 $$ \zeta(1 - n) = - \frac{B_n(1)}{n} = - \frac{B_n}{n} , \qquad n \ge 2 . $$ {#eq:eums-zeta-values}
-Tek $k \ge 3$ için $B_k = 0$ olduğunu, sonra @eq:eums-bernoulli-expansion eşitliğini ve @prop:eums-bernoulli-rules önermesinin 5. maddesini kullandık. $n = 1$ için aynı hesap $\zeta(0) = \frac12 - 1 = -\frac12$ verir ve bu, $-B_1(1)$'dir. Bunlar @prop:gz-zeta-bernoulli önermesindeki değerlerdir. N5 onları fonksiyonel denklemden buldu. Örneğin $\zeta(-1) = -\frac1{12}$, $\zeta(-2) = 0$ ve $\zeta(-3) = \frac1{120}$'dir.
+Tek sayı olan $k \ge 3$ için $B_k = 0$ olduğunu, sonra @eq:eums-bernoulli-expansion eşitliğini ve @prop:eums-bernoulli-rules önermesinin 5. maddesini kullandık. $n = 1$ için aynı hesap $\zeta(0) = \frac12 - 1 = -\frac12$ verir ve bu, $-B_1(1)$'dir. Bunlar @prop:gz-zeta-bernoulli önermesindeki değerlerdir. N5 onları fonksiyonel denklemden buldu. Örneğin $\zeta(-1) = -\frac1{12}$, $\zeta(-2) = 0$ ve $\zeta(-3) = \frac1{120}$'dir.
 
 ::: example ex:eums-zeta-three (3'te zeta)
 $s = 3$, $N = 10$ ve $m = 2$ alın. İlk dokuz terimin toplamı $1.196531985674$'tür. Öteki parçalar şunlardır:

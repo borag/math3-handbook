@@ -20,7 +20,7 @@ $m = 1$ durumunu iki tam sayı arasındaki her aralık üzerinde ispatlarız. So
 
 *$m = 1$ durumu.* $a < k \le b$ olsun. Kısmi integrasyon şunu verir:
 $$ \int_{k-1}^{k} \Big( x - k + \frac12 \Big) f'(x) \, dx = \frac{f(k) + f(k - 1)}{2} - \int_{k-1}^{k} f(x) \, dx . $$
-Parantez içindeki çarpan $k - 1 \le x < k$ için $\tilde B_1(x)$'tir ve yalnızca bir $x = k$ noktası integrali değiştirmez. $\frac{f(k) + f(k-1)}{2} = f(k) - \frac{f(k) - f(k-1)}{2}$ yardımıyla $f(k)$'yi çeker ve $k = a + 1, \dots, b$ üzerinden toplarız:
+Parantez içindeki çarpan $k - 1 \le x < k$ için $\tilde B_1(x)$'tir ve tek bir nokta olan $x = k$ integrali değiştirmez. $\frac{f(k) + f(k-1)}{2} = f(k) - \frac{f(k) - f(k-1)}{2}$ yardımıyla $f(k)$'yi çeker ve $k = a + 1, \dots, b$ üzerinden toplarız:
 $$ \sum_{k=a+1}^{b} f(k) = \int_a^b f(x) \, dx + \frac{f(b) - f(a)}{2} + \int_a^b \tilde B_1(x) f'(x) \, dx . $$
 $(-1)^1 B_1 = \frac12$ olduğundan bu, $m = 1$ için formüldür.
 
@@ -29,7 +29,7 @@ $$ \int_a^b \tilde B_m f^{(m)} \, dx = \frac{B_{m+1}}{m + 1} \Big( f^{(m)}(b) - 
 Her tam sayıda $\tilde B_{m+1}$'in değerinin $B_{m+1}$ olduğunu kullandık. $\frac{(-1)^{m+1}}{m!}$ ile çarptıktan sonra birinci parça $j = m + 1$ terimidir, ikinci parça yeni kalandır.
 :::
 
-Bir toplamın yerine @eq:eums-euler-maclaurin eşitliğinin sağ tarafını koyan yönteme **Euler-Maclaurin toplama formülü** (Euler-Maclaurin summation) denir. $(-1)^j$ çarpanı yalnızca $j = 1$ için önemlidir, çünkü $j$'nin tek olduğu öteki $B_j$'ler 0'dır. İki tarafa $f(a)$ ekler ve çift bir $2m$ mertebesi alırsak formül en sık kullandığımız biçimi alır:
+Bir toplamın yerine @eq:eums-euler-maclaurin eşitliğinin sağ tarafını koyan yönteme **Euler-Maclaurin toplama formülü** (Euler-Maclaurin summation) denir. $(-1)^j$ çarpanı yalnızca $j = 1$ için önemlidir, çünkü indisi tek sayı olan öteki $B_j$'ler 0'dır. İki tarafa $f(a)$ ekler ve çift bir $2m$ mertebesi alırsak formül en sık kullandığımız biçimi alır:
 $$ \sum_{k=a}^{b} f(k) = \int_a^b f(x) \, dx + \frac{f(a) + f(b)}{2} + \sum_{j=1}^{m} T_j - \frac{1}{(2m)!} \int_a^b \tilde B_{2m}(x) f^{(2m)}(x) \, dx , $$ {#eq:eums-even-form}
 burada *düzeltmeler* şunlardır:
 $$ T_j = \frac{B_{2j}}{(2j)!} \Big( f^{(2j-1)}(b) - f^{(2j-1)}(a) \Big) . $$ {#eq:eums-correction}
@@ -52,7 +52,7 @@ Demek ki [[trapezoidal-rule]] için hatanın, $h$ adımının çift kuvvetleriyl
 
 $2m + 2$ türevi olan $f$ için $T_m$ düzeltmesinden sonraki hata gerekir. $m = 0$ için hiçbir düzeltme yoktur, yalnızca integral ve uç değerlerin yarısı kullanılır. Şu olsun:
 $$ E_m = \sum_{k=a}^{b} f(k) - \int_a^b f(x) \, dx - \frac{f(a) + f(b)}{2} - \sum_{j=1}^{m} T_j , \qquad m \ge 0 . $$ {#eq:eums-error}
-*Dışarıda bırakılan ilk terim* $T_{m+1}$'dir.
+*Atlanan ilk terim* $T_{m+1}$'dir.
 
 ::: corollary cor:eums-remainder (Kalan) {lean="none: Mathlib has no Euler-Maclaurin formula with a remainder of order m"}
 $a < b$ tam sayılar ve $m \ge 0$ olsun; $f \colon [a, b] \to \mathbb{C}$'nin $2m + 2$ sürekli türevi olsun. O zaman
@@ -62,18 +62,18 @@ $$ |E_m| \le \frac{2 |B_{2m+2}|}{(2m + 2)!} \int_a^b |f^{(2m+2)}(x)| \, dx \le \
 :::
 
 ::: proof
-@eq:eums-even-form eşitliğini $m$ yerine $m + 1$ ile kullanın. Eşitlik, $E_m$'nin $T_{m+1}$ eksi $\tilde B_{2m+2} f^{(2m+2)} / (2m + 2)!$'in integrali olduğunu söyler. $f^{(2m+1)}$'in $b$ ile $a$'daki farkı $f^{(2m+2)}$'nin integralidir, dolayısıyla $T_{m+1} = \frac{B_{2m+2}}{(2m + 2)!} \int_a^b f^{(2m+2)} \, dx$'tir. Bu, @eq:eums-remainder eşitliğini ispatlar. Sınır, $\zeta(2m + 2) < 2$ olmak üzere, @eq:eums-bernoulli-size içinden çıkar.
+@eq:eums-even-form eşitliğini $m$ yerine $m + 1$ ile kullanın. Eşitlik, $E_m$'nin $T_{m+1}$ eksi $\tilde B_{2m+2} f^{(2m+2)} / (2m + 2)!$'in integrali olduğunu söyler. $f^{(2m+1)}$'in $b$ ile $a$'daki farkı $f^{(2m+2)}$'nin integralidir, dolayısıyla $T_{m+1} = \frac{B_{2m+2}}{(2m + 2)!} \int_a^b f^{(2m+2)} \, dx$'tir. Bu, @eq:eums-remainder eşitliğini ispatlar. Sınır, $\zeta(2m + 2) < 2$ olmak üzere, @eq:eums-bernoulli-size bağıntısından çıkar.
 :::
 
 $m = 1$ ve $h$ adımı için kalan $\frac{h^4}{24} \int_a^b (B_4 - \tilde B_4) f^{(4)} \, dx$'tir. @exr:eums-b4 alıştırmasına göre $B_4 - B_4(x) = -x^2 (1 - x)^2$'dir ve bu, $[0, 1]$ üzerinde mutlak değerce en çok $\frac1{16}$'dır. Demek ki hata en çok $\frac{(b - a) h^4}{384} \max |f^{(4)}|$'tür. Bu, @prop:num-trapezoid-expansion önermesindeki $\frac{1}{288}$'li sınırdan biraz daha iyidir. Ama N1'de $f^{(4)}$'ün sürekli olması gerekmiyordu.
 
-$B_{2m+2} - \tilde B_{2m+2}$ fonksiyonu, @lem:eums-sign gereğince, işaret değiştirmez. $f^{(2m+2)}$ de işaret değiştirmezse @eq:eums-remainder içinde sadeleşme olmaz ve hatanın işareti hakkında bir sonuç elde ederiz.
+$B_{2m+2} - \tilde B_{2m+2}$ fonksiyonu, @lem:eums-sign gereğince, işaret değiştirmez. $f^{(2m+2)}$ de işaret değiştirmezse @eq:eums-remainder integralinde parçalar birbirini götürmez ve hatanın işareti hakkında bir sonuç elde ederiz.
 
 ::: theorem thm:eums-sign-of-error (Hatanın işareti) {lean="none: Mathlib has no Euler-Maclaurin formula with a remainder of order m"}
 $a < b$ tam sayılar, $m \ge 0$ ve $f \colon [a, b] \to \mathbb{R}$ olsun.
 
-1. $f$'nin $2m + 2$ sürekli türevi olsun ve $[a, b]$ üzerinde $f^{(2m+2)} \ge 0$ veya $[a, b]$ üzerinde $f^{(2m+2)} \le 0$ olsun. O zaman $E_m T_{m+1} \ge 0$ ve $|E_m| \le 2 |T_{m+1}|$'dir. Demek ki hata 0'dır veya dışarıda bırakılan ilk terimin işaretini taşır.
-2. $f$'nin $2m + 4$ sürekli türevi olsun. $f^{(2m+2)}$ ve $f^{(2m+4)}$'ün ikisi de $[a, b]$ üzerinde $\ge 0$ veya ikisi de $[a, b]$ üzerinde $\le 0$ olsun. O zaman bir $0 \le \theta \le 1$ sayısıyla $E_m = \theta \, T_{m+1}$'dir. Demek ki hata, iki uç da içeride olmak üzere, 0 ile dışarıda bırakılan ilk terim arasındadır.
+1. $f$'nin $2m + 2$ sürekli türevi olsun ve $[a, b]$ üzerinde $f^{(2m+2)} \ge 0$ veya $[a, b]$ üzerinde $f^{(2m+2)} \le 0$ olsun. O zaman $E_m T_{m+1} \ge 0$ ve $|E_m| \le 2 |T_{m+1}|$'dir. Demek ki hata 0'dır veya atlanan ilk terimin işaretini taşır.
+2. $f$'nin $2m + 4$ sürekli türevi olsun. $f^{(2m+2)}$ ve $f^{(2m+4)}$'ün ikisi de $[a, b]$ üzerinde $\ge 0$ veya ikisi de $[a, b]$ üzerinde $\le 0$ olsun. O zaman bir $0 \le \theta \le 1$ sayısıyla $E_m = \theta \, T_{m+1}$'dir. Demek ki hata, iki uç da içeride olmak üzere, 0 ile atlanan ilk terim arasındadır.
 :::
 
 ::: proof
@@ -88,8 +88,8 @@ $T_{m+1} \ne 0$ ise $T_{m+1}^2$'ye böler ve $\theta = E_m / T_{m+1} \in [0, 1]$
 
 İkinci madde birçok fonksiyona uygulanır. $s > 0$ ile $f(x) = x^{-s}$ için ve $f(x) = e^{-x}$ için çift mertebeli bütün türevler $(0, \infty)$ üzerinde pozitiftir. $f(x) = \ln x$ için bunların hepsi negatiftir. Böyle fonksiyonlar için düzeltmelerin kısmi toplamları sırayla alt ve üst sınırlardır. Bu, @ex:eums-basel tablosundaki işaretleri açıklar.
 
-::: pitfall pit:eums-sign (Bırakılan terim her zaman bir sınır değildir)
-İşaret üzerindeki koşul olmadan dışarıda bırakılan ilk terim bir şey söylemez. $f(x) = \cos 2\pi x$ ve $a = 0$ alın. Tek mertebeli bütün türevler tam sayılarda 0'dır, dolayısıyla her düzeltme 0'dır. İntegral de 0'dır. Ama $f(0) + \dots + f(b)$ toplamı $b + 1$, uç değerlerin yarısı 1'dir ve hata her $m$ için $b$'dir. Bu fonksiyonun çift mertebeli türevleri işaret değiştirir.
+::: pitfall pit:eums-sign (Atlanan terim her zaman bir sınır değildir)
+İşaret üzerindeki koşul olmadan atlanan ilk terim bir şey söylemez. $f(x) = \cos 2\pi x$ ve $a = 0$ alın. Mertebesi tek sayı olan bütün türevler tam sayılarda 0'dır, dolayısıyla her düzeltme 0'dır. İntegral de 0'dır. Ama $f(0) + \dots + f(b)$ toplamı $b + 1$, uç değerlerin yarısı 1'dir ve hata her $m$ için $b$'dir. Bu fonksiyonun çift mertebeli türevleri işaret değiştirir.
 :::
 
 ::: check chk:eums-formula

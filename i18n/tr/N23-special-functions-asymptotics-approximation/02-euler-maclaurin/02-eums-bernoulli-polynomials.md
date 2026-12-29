@@ -49,11 +49,11 @@ Sağ taraf, $t$ yerine $-t$ konmuş @eq:eums-generating eşitliğidir, dolayıs�
 
 N8, bir polinom ailesini $B_0(x) = 1$ değeriyle ve 1. ile 4. maddelerdeki iki kuralla tanımlar (@eq:ltwo-bernoulli-polynomials). Bu kurallar aileyi belirler, dolayısıyla aile aynı ailedir.
 
-Jacob Bernoulli bu sayıları 2. madde yüzünden buldu. $m \ge 1$ ve $N \ge 1$ tam sayıları için $n = m + 1$ alır ve $x = 0, 1, \dots, N - 1$ için eşitlikleri toplarız:
+Jacob Bernoulli'yi bu sayılara götüren neden 2. maddeydi. $m \ge 1$ ve $N \ge 1$ tam sayıları için $n = m + 1$ alır ve $x = 0, 1, \dots, N - 1$ için eşitlikleri toplarız:
 $$ \sum_{k=0}^{N-1} k^m = \frac{B_{m+1}(N) - B_{m+1}}{m + 1} . $$ {#eq:eums-power-sums}
 Örneğin $\sum_{k=0}^{N-1} k^2 = \frac13 B_3(N) = \frac13 N^3 - \frac12 N^2 + \frac16 N$'dir.
 
-@fig:eums-bernoulli, $[0, 1]$ üzerinde ilk dört polinomu gösterir. Madde 3 gereğince $B_n$'nin grafiği, $n$ çiftse $x = \frac12$ doğrusuna göre, $n$ tekse $(\frac12, 0)$ noktasına göre simetriktir.
+@fig:eums-bernoulli, $[0, 1]$ üzerinde ilk dört polinomu gösterir. Madde 3 gereğince $B_n$'nin grafiği, $n$ çift sayıysa $x = \frac12$ doğrusuna göre, $n$ tek sayıysa $(\frac12, 0)$ noktasına göre simetriktir.
 
 ::: figure fig:eums-bernoulli {fig=n23-eums-bernoulli width=0.72}
 $[0, 1]$ üzerinde $B_1$ (düz çizgi), $B_2$ (kesikli), $B_3$ (noktalı) ve $B_4$ (çizgi ve nokta) Bernoulli polinomları. 0'da ve 1'de eğrilerin değerleri $\mp\frac12$, $\frac16$, $0$ ve $-\frac1{30}$'dur.
@@ -103,7 +103,7 @@ $$ \tilde B_n(x) = - \frac{n!}{(2\pi i)^n} \sum_{k \ne 0} \frac{e^{2\pi i k x}}{
 eşitliği şu anlamda geçerlidir.
 
 1. $n \ge 2$ için seri $\mathbb{R}$ üzerinde mutlak ve düzgün yakınsar ve eşitlik her $x \in \mathbb{R}$ için geçerlidir.
-2. $n = 1$ için, toplam $0 < |k| \le K$ üzerinden toplamların $K \to \infty$ iken limiti ise, eşitlik her $x \in \mathbb{R} \setminus \mathbb{Z}$ için geçerlidir. Bu kısmi toplamlar, her $\delta \in (0, \frac12)$ için $[\delta, 1 - \delta]$ üzerinde düzgün yakınsar. $x \in \mathbb{Z}$ için her kısmi toplam 0'dır.
+2. $n = 1$ için, toplam $0 < |k| \le K$ üzerinden toplamların $K \to \infty$ iken limiti olarak anlaşılırsa, eşitlik her $x \in \mathbb{R} \setminus \mathbb{Z}$ için geçerlidir. Bu kısmi toplamlar, her $\delta \in (0, \frac12)$ için $[\delta, 1 - \delta]$ üzerinde düzgün yakınsar. $x \in \mathbb{Z}$ için her kısmi toplam 0'dır.
 :::
 
 ::: proof
@@ -120,7 +120,7 @@ $$ \frac{1}{(2K + 1) \pi} \Big( \frac{2}{\sin \pi \delta} + \frac{\pi}{2 \sin^2 
 kadardır ve bu, 0'a yakınsar. $x - \frac12$ limiti $\tilde B_1(x)$'tir.
 :::
 
-Bir tam sayıda $n = 1$ için kısmi toplamların limiti $-\frac12$ değeri değil, $\tilde B_1$'in iki tek yanlı limitinin ortalaması olan 0'dır. Bir integralde bu fark yaratmaz.
+Bir tam sayıda $n = 1$ için kısmi toplamların limiti $-\frac12$ değeri değil, $\tilde B_1$'in iki tek yanlı limitinin ortalaması olan 0'dır. Bunun bir integralde etkisi yoktur.
 
 Çift $n = 2m$ için $-\frac{(2m)!}{(2\pi i)^{2m}}$ çarpanı $(-1)^{m+1} \frac{(2m)!}{(2\pi)^{2m}}$'dir. $x = 0$'da bütün $k^{-2m}$ terimleri pozitiftir, dolayısıyla
 $$ B_{2m} = (-1)^{m+1} \, \frac{2 \, (2m)!}{(2\pi)^{2m}} \, \zeta(2m) , \qquad |\tilde B_{2m}(x)| \le |B_{2m}| \quad (x \in \mathbb{R}) . $$ {#eq:eums-bernoulli-size}

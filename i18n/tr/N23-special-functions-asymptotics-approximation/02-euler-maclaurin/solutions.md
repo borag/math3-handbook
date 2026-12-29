@@ -87,7 +87,7 @@ $n = 100$ için ilk dört parçanın toplamı $363.7393755583$'tür ve son parç
 :::
 
 ::: solution exr:eums-polynomial
-1. $m > d$ için $f^{(m)} = 0$'dır. $m = d \ge 1$ için $f^{(d)}$ türevi bir $c$ sabitidir ve integral, @prop:eums-bernoulli-rules önermesinin 4. maddesi gereğince $c \, (b - a) \int_0^1 B_d(u) \, du = 0$'dır. Tek $d \ge 3$ ve $m = d - 1$ için, $m = d - 1$ ve $m = d$ formüllerinin tek farkı $B_d = 0$'lı terimdir. Demek ki çarpanlarıyla birlikte integralleri eşittir.
+1. $m > d$ için $f^{(m)} = 0$'dır. $m = d \ge 1$ için $f^{(d)}$ türevi bir $c$ sabitidir ve integral, @prop:eums-bernoulli-rules önermesinin 4. maddesi gereğince $c \, (b - a) \int_0^1 B_d(u) \, du = 0$'dır. Tek sayı olan $d \ge 3$ ve $m = d - 1$ için, $m = d - 1$ ve $m = d$ formüllerinin tek farkı $B_d = 0$'lı terimdir. Demek ki çarpanlarıyla birlikte integralleri eşittir.
 2. $f(x) = x^5$, $a = 0$, $b = n$ ve $m = 4$ alın. Düzeltmeler $\frac12 n^5$, $\frac{1}{12} \cdot 5 n^4$ ve $-\frac{1}{720} \cdot 60 n^2$'dir, dolayısıyla
 $$ \sum_{k=1}^{n} k^5 = \frac{n^6}{6} + \frac{n^5}{2} + \frac{5 n^4}{12} - \frac{n^2}{12} . $$
 $n = 2$ için bu, $\frac{64}{6} + 16 + \frac{80}{12} - \frac13 = 33$'tür ve $1 + 32 = 33$'tür.
@@ -202,7 +202,7 @@ $$ \frac{1}{\pi^2} + \frac4\pi \sum_{n=1}^{N} n \coth \pi n = \frac{1}{\pi^2} + 
 $$ \int_{-X}^{X} (X + iy) (-i \tanh \pi y) \, i \, dy + o(1) = 2i \int_0^X y \tanh \pi y \, dy + o(1) , $$
 çünkü $X$'li parça tek fonksiyondur. Burada $1 - \tanh \pi y = \frac{2}{e^{2\pi y} + 1}$'dir ve
 $$ \int_0^\infty \frac{2y}{e^{2\pi y} + 1} \, dy = \int_0^\infty \Big( \frac{2y}{e^{2\pi y} - 1} - \frac{4y}{e^{4\pi y} - 1} \Big) dy = \frac{2}{24} - \frac{1}{24} = \frac{1}{24} $$
-eşitliği @eq:eums-bose-integral içinden çıkar. Demek ki bir kenar üzerindeki integral $2i \big( \frac{X^2}{2} - \frac{1}{24} \big) + o(1)$'dir.
+eşitliği @eq:eums-bose-integral formülünden çıkar. Demek ki bir kenar üzerindeki integral $2i \big( \frac{X^2}{2} - \frac{1}{24} \big) + o(1)$'dir.
 
 *Eşitlik.* Rezidü teoremi gereğince rezidülerin toplamı bu integralin $\frac{4}{2\pi i}$ katıdır; bu, $\frac{4}{\pi} \big( \frac{X^2}{2} - \frac{1}{24} \big) + o(1)$'dir. $X^2 = N(N + 1) + \frac14$ olduğundan $N(N + 1)$'li terimler birbirini götürür ve
 $$ \frac{1}{\pi^2} + \frac{8 S_N}{\pi} = \frac4\pi \Big( \frac18 - \frac{1}{24} \Big) + o(1) = \frac{1}{3\pi} + o(1) . $$

@@ -22,7 +22,7 @@ $\ln 100!$'i @thm:eums-stirling ile altı ondalık basamağa kadar hesaplayın v
 ::: exercise exr:eums-polynomial {level=1}
 $f$, $d$. dereceden bir polinom olsun.
 
-1. $m \ge d$ ve $m \ge 1$ ise bütün $a < b$ tam sayıları için @eq:eums-euler-maclaurin içindeki integralin 0 olduğunu gösterin. $d \ge 3$ tekse aynısını $m = d - 1$ için gösterin.
+1. $m \ge d$ ve $m \ge 1$ ise bütün $a < b$ tam sayıları için @eq:eums-euler-maclaurin içindeki integralin 0 olduğunu gösterin. $d \ge 3$ tek sayıysa aynısını $m = d - 1$ için gösterin.
 2. $\sum_{k=1}^{n} k^5$ toplamını $n$'nin bir polinomu olarak bulun.
 :::
 
@@ -106,7 +106,7 @@ $f(z) = \frac{\sin 2\pi z}{1 + z}$ olsun.
 ::: exercise exr:eums-exponential-sum {level=4 source=berndt1989}
 Şunu gösterin:
 $$ \sum_{n=1}^{\infty} \frac{n}{e^{2\pi n} - 1} = \frac{1}{24} - \frac{1}{8\pi} . $$
-@eq:eums-tail eşitliğini $n = 0$'da kullanır ve kalanını atarsanız her $m \ge 1$ için bu toplam yerine $\frac1{12} - \frac{1}{4\pi}$ bulursunuz. Bu, gerçek değerin iki katıdır. Demek ki kalan toplamın kendisi kadar büyüktür.
+@eq:eums-tail eşitliğini $n = 0$'da kullanır ve kalanını atarsanız her $m \ge 1$ için bu toplam yerine $\frac1{12} - \frac{1}{4\pi}$ bulursunuz. Bu, gerçek değerin iki katıdır. Demek ki kalan, toplamın kendisi kadar büyüktür.
 :::
 
 ::: exercise exr:eums-zeta-zero {level=2 compute=true}

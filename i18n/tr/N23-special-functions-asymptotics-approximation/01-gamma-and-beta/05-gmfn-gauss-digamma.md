@@ -27,7 +27,7 @@ $$ \psi \Big( \frac pq \Big) + \gamma = \sum_{n=0}^{\infty} c_n , \qquad c_n = \
 $$ \sum_{n=0}^{\infty} \frac{y^{qn + p}}{n + 1} = y^{p - q} \sum_{n=1}^{\infty} \frac{y^{qn}}{n} = -y^{p - q} \ln (1 - y^q) . $$
 İkinci parça, $q$ modülüne göre $j \equiv p$ olan bütün $j \ge 1$'ler üzerinden $\sum \frac{q}{j} y^j$'dir. $\sum_{k=0}^{q-1} \omega^{k(j - p)}$ toplamı bu $j$'ler için $q$, ötekiler için 0'dır; dolayısıyla
 $$ \sum_{n=0}^{\infty} \frac{q \, y^{qn + p}}{qn + p} = \sum_{j=1}^{\infty} \frac{y^j}{j} \sum_{k=0}^{q-1} \omega^{k(j - p)} = \sum_{k=0}^{q-1} \omega^{-kp} \sum_{j=1}^{\infty} \frac{(\omega^k y)^j}{j} = -\sum_{k=0}^{q-1} \omega^{-kp} \operatorname{Log}(1 - \omega^k y) , $$
-Son adım @prop:cps-log-series içinden çıkar. $k$ üzerinden toplam sonludur, dolayısıyla iki toplamın sırasını değiştirebiliriz. $k = 0$ terimini ayrı yazarız:
+Son adım @prop:cps-log-series gereğince geçerlidir. $k$ üzerinden toplam sonludur, dolayısıyla iki toplamın sırasını değiştirebiliriz. $k = 0$ terimini ayrı yazarız:
 $$ A(y) = -y^{p - q} \ln (1 - y^q) + \ln (1 - y) + \sum_{k=1}^{q-1} \omega^{-kp} \operatorname{Log}(1 - \omega^k y) . $$
 
 *Limit.* İlk iki terim $-\ln \frac{1 - y^q}{1 - y} + (1 - y^{p - q}) \ln (1 - y^q)$'dur. $y \to 1^-$ iken oran $q$'ya yakınsar. $1 - y^{p - q}$ çarpanı mutlak değerce en çok bir sabit çarpı $1 - y^q$'dur, dolayısıyla ikinci terim 0'a yakınsar. $1 \le k \le q - 1$ için $1 - \omega^k$ sayısının gerçek kısmı pozitiftir ve $\operatorname{Log}$ orada süreklidir. Buna göre

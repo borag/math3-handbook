@@ -18,7 +18,7 @@ Otto Hölder 1886'da $\Gamma$'nın, katsayıları rasyonel fonksiyonlar olan hi�
 
 ## Buradan nereye
 
-Bölüm 2, $\Gamma$'nın bütün yarıklı düzlemdeki büyüklüğünü bulur. Hata için sınırlarla birlikte Stirling formülünü verir ve @sec:gmfn-computing kısmındaki yamuk kuralının neden bu kadar duyarlı olduğunu açıklar. Bölüm 7, Pochhammer sembolünü hipergeometrik seri için kullanır; bu serinin 1'deki değeri dört gama fonksiyonunun bir oranıdır. Hankel konturu, Bölüm 9'da Bessel fonksiyonları için ve Bölüm 10'da ters Laplace dönüşümü için geri gelir. Bölüm 11'de $\Gamma$, $e^{-x}$'in Mellin dönüşümüdür ve kutupları $e^{-x}$'in kuvvet serisini verir.
+Bölüm 2, $\Gamma$'nın bütün yarıklı düzlemdeki büyüklüğünü bulur. Hata için sınırlarla birlikte Stirling formülünü verir ve @sec:gmfn-computing kısmındaki yamuk kuralının neden bu kadar doğru sonuç verdiğini açıklar. Bölüm 7, Pochhammer sembolünü hipergeometrik seri için kullanır; bu serinin 1'deki değeri dört gama fonksiyonunun bir oranıdır. Hankel konturu, Bölüm 9'da Bessel fonksiyonları için ve Bölüm 10'da ters Laplace dönüşümü için geri gelir. Bölüm 11'de $\Gamma$, $e^{-x}$'in Mellin dönüşümüdür ve kutupları $e^{-x}$'in kuvvet serisini verir.
 
 ## Başka kitaplar
 

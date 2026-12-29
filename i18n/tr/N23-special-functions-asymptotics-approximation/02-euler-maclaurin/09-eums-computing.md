@@ -28,10 +28,10 @@ Gerçek $s$ için çarpan 1'dir. Kritik doğru üzerinde ve en az yaklaşık $|t
 
 Hangi $N$ ve $m$ iyidir? Ardışık iki terimin oranı şunu sağlar:
 $$ \Big| \frac{T_{j+1}(s)}{T_j(s)} \Big| = \frac{\zeta(2j + 2)}{\zeta(2j)} \cdot \frac{|s + 2j - 1| \, |s + 2j|}{(2\pi N)^2} \le \Big( \frac{|s| + 2j}{2\pi N} \Big)^2 , $$ {#eq:eums-zeta-quotient}
-Eşitlik @eq:eums-bernoulli-size içinden, eşitsizlik ise $\zeta(x)$'in $x > 1$ için azalmasından çıkar. Demek ki terimlerin mutlak değerleri $|s| + 2j \le 2\pi N$ olduğu sürece azalır. $|s| + 2j \le \pi N$ ise her terim mutlak değerce kendinden öncekinin en çok dörtte biridir.
+Eşitlik @eq:eums-bernoulli-size bağıntısından, eşitsizlik ise $\zeta(x)$'in $x > 1$ için azalmasından çıkar. Demek ki terimlerin mutlak değerleri $|s| + 2j \le 2\pi N$ olduğu sürece azalır. $|s| + 2j \le \pi N$ ise her terim mutlak değerce kendinden öncekinin en çok dörtte biridir.
 
 ::: algorithm alg:eums-zeta (Durma kurallı zeta)
-**Girdi:** $\sigma > 0$ ve $s \ne 1$ olan bir $s = \sigma + it$ sayısı, bir $\varepsilon > 0$ toleransı ve düzeltmelerin en büyük sayısı $J$. **Çıktı:** $\zeta(s)$'nin bir yaklaşık değeri ve yuvarlama dışındaki hatası için bir sınır.
+Girdi: $\sigma > 0$ ve $s \ne 1$ olan bir $s = \sigma + it$ sayısı, bir $\varepsilon > 0$ toleransı ve düzeltme sayısı için bir $J$ üst sınırı. Çıktı: $\zeta(s)$'nin bir yaklaşık değeri ve yuvarlama dışındaki hatası için bir sınır.
 
 1. $N$, $\pi N \ge |s| + 2J$ olan en küçük tam sayı olsun.
 2. $Z_0(s)$'yi hesaplayın; $m = 0$ ve $T = T_1(s) = \frac{s}{12} N^{-s-1}$ olsun.
