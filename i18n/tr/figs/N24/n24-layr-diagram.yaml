@@ -1,0 +1,6 @@
+# The labels of figs/N24/n24-layr-diagram.py in Turkish.
+'Dirichlet inside': 'iç Dirichlet'
+'Neumann outside': 'dış Neumann'
+'transposed': 'devrik'
+'Dirichlet outside': 'dış Dirichlet'
+'Neumann inside': 'iç Neumann'
