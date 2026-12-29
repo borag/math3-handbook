@@ -22,7 +22,7 @@ Bölüm 8, $a$ ve $b$ fonksiyonken $a\varphi + bS\varphi = f$'nin çözümlerini
 
 Bölüm 9, bir ucu olan yarı doğru üzerindeki denklemleri ele alır. Orada da kaç çözüm olduğunu uçtaki davranış belirler.
 
-Bölüm 12, Symm denklemini kapalı eğriler üzerinde, @thm:siec-symm-curve teoreminin ispatının kullandığı, logaritmanın ayrılışıyla, bir programla çözer.
+Bölüm 12, Symm denklemini kapalı eğriler üzerinde, @thm:siec-symm-curve teoreminin ispatının kullandığı, logaritmanın ayrışımıyla, bir programla çözer.
 
 Mekanikte aynı operatörler iki esnek cismin değmesi için ortaya çıkar [@johnson1985]. Logaritmik ve hipertekil denklem, ince bir perdeyle karşılaşan dalgaları da betimler [@stephanwendland1984]. Sonlu Hilbert dönüşümü, tarayıcı vücudun yalnızca bir parçasını gördüğünde X ışını tomografisinde ortaya çıkar [@noo2004].
 

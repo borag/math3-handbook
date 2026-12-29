@@ -25,7 +25,7 @@ Limit vardır. $\varphi = 1$ için $|t - x| > \varepsilon$ üzerindeki integral 
 ::: pitfall pit:siec-finite-part (İntegrali negatif olan pozitif bir fonksiyon)
 $\varphi = 1$ ve $x = 0$ için
 $$ \operatorname{FP} \int_{-1}^1 \frac{dt}{t^2} = -2 . $$ {#eq:siec-minus-two}
-Fonksiyon pozitif, sonlu kısım negatiftir. Sonsuz büyük, pozitif bir terimi çıkardık. Demek ki bir sonlu kısım integrali eşitsizlikleri korumaz ve onu modülün integraliyle sınırlayamazsınız. İlkelle yazılan $-\frac1t \big|_{-1}^1 = -2$ formülü, olağan integral için yanlış, sonlu kısım için doğrudur.
+Fonksiyon pozitif, sonlu kısım negatiftir. Sonsuz büyük, pozitif bir terimi çıkardık. Demek ki bir sonlu kısım integrali eşitsizlikleri korumaz ve onu modülün integraliyle sınırlayamazsınız. Ters türevle yazılan $-\frac1t \big|_{-1}^1 = -2$ formülü, olağan integral için yanlış, sonlu kısım için doğrudur.
 :::
 
 $\mathcal{D}$, $[-1, 1]$ üzerinde sürekli, $\varphi(-1) = \varphi(1) = 0$ olan, $(-1, 1)$ üzerinde yerel Hölder sürekli bir türevi bulunan ve bu türev için $\varphi' \in \mathcal{L}$ olan $\varphi$ fonksiyonlarının kümesi olsun. $\sqrt{1 - t^2}$ fonksiyonu $\mathcal{D}$'dedir, çünkü $-\frac{t}{\sqrt{1 - t^2}}$ türevi $\mathcal{L}$'dedir.
@@ -66,7 +66,7 @@ Logaritmanın tersine burada istisnai uzunluk, $T$'nin tersine de serbest sabit 
 
 Son kısımların üç çekirdeği birlikte bir bütündür (@fig:siec-map). Bu parça Kısım 7.6'yı kullanır. Onu atlayan bir okur, $L$'yi kullanmayan sonraki parçaya geçebilir. @eq:siec-hypersingular-equation denkleminin sol tarafı için $N\varphi$ yazın. $\mathcal{D}$'deki fonksiyonlar için
 $$ \frac{d}{dx} L = T , \qquad \frac{d}{dx} T = N , \qquad T = L \, \frac{d}{dx} , \qquad N = T \, \frac{d}{dx} . $$ {#eq:siec-three}
-Birinci eşitlik @prop:siec-log-chebyshev içindeki madde 2'dir, ikinci ve dördüncü eşitlik yukarıdaki 1. maddedir. Üçüncüsü için $\frac{\varphi(t)}{t - x}$'i, $\log|t - x|$ ilkeliyle, kısmi integrasyonla integralleyin.
+Birinci eşitlik @prop:siec-log-chebyshev içindeki madde 2'dir, ikinci ve dördüncü eşitlik yukarıdaki 1. maddedir. Üçüncüsü için $\frac{\varphi(t)}{t - x}$'i, $\log|t - x|$ ters türeviyle, kısmi integrasyonla integralleyin.
 
 | Operatör | Çekirdek | Gönderilen | Görüntü | Sıfır uzayı |
 |---|---|---|---|---|

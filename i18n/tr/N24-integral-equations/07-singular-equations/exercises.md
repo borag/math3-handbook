@@ -126,7 +126,7 @@ ve dört uçta karekökün tersi gibi büyüyebilir.
 
 1. Bir program yazın: iki aralığın her birinde, @alg:siec-symm içindeki gibi, $n$ Chebyshev polinomunun köke bölünmüş bir toplamını kullanın. İki aralık arasındaki çekirdek pürüzsüzdür. $f = 1$ için $Q$ toplam yükünü $(a, b) = (1, 2)$, $(\frac12, 1)$ ve $(1, 3)$ için hesaplayın.
 2. Bir aralık için olduğu gibi, kapasite $c = e^{-\pi/Q}$'dur. Sayılardan $c$ için bir formül tahmin edin.
-3. Formülü ispatlayın. *İpucu: $f = 1$ için yoğunluk çifttir. $s = t^2$ koyun.*
+3. Formülü ispatlayın. *İpucu: $f = 1$ için yoğunluk çift fonksiyondur. $s = t^2$ koyun.*
 4. $b^2 - a^2 \ne 4$ ise denklemin $f = 1$ ve $f(x) = x$ için tek türlü çözülebilir olduğunu gösterin. $b^2 - a^2 = 4$ için iki çözüme ne olur? Programı $a = 1$, $b = \sqrt5$'in yakınında test edin. *İpucu: Bir yoğunluğu çift kısmına ve tek kısmına ayırın.*
 :::
 

@@ -15,7 +15,7 @@ $$ \frac{1}{2\pi} \operatorname{PV} \int_{-1}^1 \frac{\gamma(t)}{x - t} \, dt = 
 Bu, levhanın **kanat profili denklemi**dir (airfoil equation). Esas değerin fizikte bir nedeni vardır: $x$'e yakın girdaplar, $x$'teki havayı iki taraftan aynı kuvvetle zıt yönlerde iter.
 
 ::: figure fig:siec-wing {fig=n24-siec-wing width=0.95}
-Solda: @ex:siec-plate içindeki birinci çözüm ve $\alpha = 0.2$ için levhanın çevresindeki akım çizgileri. Sağda: bu akışı oluşturan girdap tabakası. Bir dairenin alanı, ön kenarda büyük, arka kenarda 0 olan $\gamma$ şiddetini gösterir.
+Solda: @ex:siec-plate içindeki birinci çözüm ve $\alpha = 0.2$ için levhanın çevresindeki akım çizgileri. Sağda: bu akışı oluşturan girdap tabakası. Bir diskin alanı, ön kenarda büyük, arka kenarda 0 olan $\gamma$ şiddetini gösterir.
 :::
 
 ::: example ex:siec-plate (İki çözüm)
