@@ -62,7 +62,7 @@ Yani yüzeyin düzlemsel noktaları $g'$ fonksiyonunun sıfırlarıdır. $(f, z)
 ::: proposition prop:msf-enneper-total (Enneper yüzeyinin toplam eğriliği)
 $D_R$, @ex:msf-enneper-data örneğindeki haritada $u^2 + v^2 \le R^2$ diski olsun. O zaman şu eşitlik geçerlidir:
 $$ \iint_{D_R} K \, dA = -\frac{4\pi R^2}{1 + R^2} , $$
-ve bu değer $R \to \infty$ iken $-4\pi$'ye yakınsar. Gauss dönüşümü $D_R$'yi, alanı $4\pi R^2/(1 + R^2)$ olan bir küresel kalotun üzerine birebir gönderir, yüzeyin tamamını ise kuzey kutbu çıkarılmış kürenin üzerine gönderir.
+ve bu değer $R \to \infty$ iken $-4\pi$'ye yakınsar. Gauss dönüşümü $D_R$'yi, alanı $4\pi R^2/(1 + R^2)$ olan bir küre takkesinin üzerine birebir gönderir, yüzeyin tamamını ise kuzey kutbu çıkarılmış kürenin üzerine gönderir.
 :::
 
 ::: proof

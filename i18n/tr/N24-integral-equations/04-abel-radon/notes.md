@@ -28,6 +28,6 @@ Hatalı veri için bu bölümün formülleri oldukları gibi kullanılmaz. C6'da
 
 ## Başka kitaplar
 
-[@gorenflovessella1991], birçok uygulamasıyla ve kararlılığının teorisiyle yalnızca Abel denklemi üzerine bir kitaptır. [@kress2014] zayıf tekil denklemleri genel teorinin bir parçası olarak ele alır. [@natterer2001] tomografinin matematiği üzerine standart kitaptır. Radon formülünü, Cormack formülünü ve görüntü kümesi teoremini bütün boyutlarda, ayrıca örneklemeyi ve algoritmaları içerir.
+[@gorenflovessella1991], birçok uygulamasıyla ve kararlılığının teorisiyle yalnızca Abel denklemi üzerine bir kitaptır. [@kress2014] zayıf tekilliği olan denklemleri genel teorinin bir parçası olarak ele alır. [@natterer2001] tomografinin matematiği üzerine standart kitaptır. Radon formülünü, Cormack formülünü ve görüntü kümesi teoremini bütün boyutlarda, ayrıca örneklemeyi ve algoritmaları içerir.
 
 Mathlib'de [@mathlib2026] Abel ters çevirmesinin arkasındaki integral `Complex.betaIntegral`'dir. $\Gamma$'lı formül `Complex.Gamma_mul_Gamma_eq_betaIntegral`, Euler'in yansıma formülü ise `Complex.Gamma_mul_Gamma_one_sub`'dır; gerçek sayılar için `Real.Gamma_mul_Gamma_one_sub` vardır. @prop:abeq-smoothing önermesinin Hölder koşulu `HolderWith`'tir. Mathlib'de kesirli mertebeden integraller, Abel denklemi ve Radon dönüşümü yoktur.
