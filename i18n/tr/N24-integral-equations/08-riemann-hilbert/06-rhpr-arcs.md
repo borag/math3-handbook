@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bir uçak kanadı, bir levhadaki bir çatlak ve düz bir anten, kapalı bir eğri üzerinde değil, bir yay üzerinde denklemlere götürür. Son kısımların yöntemi bir yay için de işler. Uçlar yeni bir şey getirir: $\Phi$'nin orada nasıl davranabileceğini söylememiz gerekir. Her seçim bir çözüm sınıfı verir ve her sınıfın kendi indeksi vardır.
+Bir uçak kanadı, bir levhadaki bir çatlak ve düz bir anten, kapalı bir eğri üzerinde değil, bir yay üzerinde denklemlere götürür. Önceki kısımların yöntemi bir yay için de işler. Uçlar yeni bir şey getirir: $\Phi$'nin orada nasıl davranabileceğini söylememiz gerekir. Her seçim bir çözüm sınıfı verir ve her sınıfın kendi indeksi vardır.
 
 Bu kısımda $\Gamma$, @sec:plem-arcs kısmındaki gibi, $a$'dan $b$'ye giden, $C^2$ sınıfından bir yaydır. Sol taraf yine $+$ tarafıdır. $\Gamma$'nın tümleyeni bağlantılıdır, dolayısıyla $\Phi$ bir bütün olarak bir holomorf fonksiyondur; $\Gamma$'nın $a$ ve $b$ dışındaki her noktasında soldan $\Phi^+$ ve sağdan $\Phi^-$ limitleri vardır.
 

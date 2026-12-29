@@ -64,7 +64,7 @@ Logaritmanın tersine burada istisnai uzunluk, $T$'nin tersine de serbest sabit 
 
 ## Üç operatör
 
-Son kısımların üç çekirdeği birlikte bir bütündür (@fig:siec-map). Bu parça Kısım 7.6'yı kullanır. Onu atlayan bir okur, $L$'yi kullanmayan sonraki parçaya geçebilir. @eq:siec-hypersingular-equation denkleminin sol tarafı için $N\varphi$ yazın. $\mathcal{D}$'deki fonksiyonlar için
+Önceki kısımların üç çekirdeği birlikte bir bütündür (@fig:siec-map). Bu parça Kısım 7.6'yı kullanır. Onu atlayan bir okur, $L$'yi kullanmayan sonraki parçaya geçebilir. @eq:siec-hypersingular-equation denkleminin sol tarafı için $N\varphi$ yazın. $\mathcal{D}$'deki fonksiyonlar için
 $$ \frac{d}{dx} L = T , \qquad \frac{d}{dx} T = N , \qquad T = L \, \frac{d}{dx} , \qquad N = T \, \frac{d}{dx} . $$ {#eq:siec-three}
 Birinci eşitlik @prop:siec-log-chebyshev içindeki madde 2'dir, ikinci ve dördüncü eşitlik yukarıdaki 1. maddedir. Üçüncüsü için $\frac{\varphi(t)}{t - x}$'i, $\log|t - x|$ ters türeviyle, kısmi integrasyonla integralleyin.
 
