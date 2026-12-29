@@ -8829,6 +8829,7 @@
   term:
     en: expansion of a structure
     vi: mở rộng ngôn ngữ của một cấu trúc
+    tr: yapının zenginleştirmesi
   forms:
     en: [expansion, expansions, expansions of a structure]
     vi: [mở rộng ngôn ngữ, các mở rộng ngôn ngữ của một cấu trúc]
@@ -8839,6 +8840,7 @@
   term:
     en: reduct of a structure
     vi: thu hẹp của một cấu trúc
+    tr: yapının indirgemesi
   forms:
     en: [reduct, reducts, reducts of a structure]
     vi: [thu hẹp, các thu hẹp của một cấu trúc]
@@ -8848,6 +8850,7 @@
   term:
     en: atomic diagram
     vi: sơ đồ nguyên tử
+    tr: atomik diyagram
   forms:
     en: [atomic diagrams]
     vi: [các sơ đồ nguyên tử]
@@ -8857,6 +8860,7 @@
   term:
     en: elementary diagram
     vi: sơ đồ sơ cấp
+    tr: elemanter diyagram
   forms:
     en: [elementary diagrams]
     vi: [các sơ đồ sơ cấp]
@@ -8867,6 +8871,7 @@
   term:
     en: partial elementary map
     vi: ánh xạ sơ cấp bộ phận
+    tr: kısmi elemanter dönüşüm
   forms:
     en: [partial elementary maps]
     vi: [các ánh xạ sơ cấp bộ phận]
@@ -8876,6 +8881,7 @@
   term:
     en: elementary chain
     vi: xích sơ cấp
+    tr: elemanter zincir
   forms:
     en: [elementary chains]
     vi: [các xích sơ cấp]
@@ -8885,6 +8891,7 @@
   term:
     en: definable closure
     vi: bao đóng định nghĩa được
+    tr: tanımlanabilir kapanış
   forms:
     en: [definable closures]
     vi: [các bao đóng định nghĩa được]
@@ -8894,6 +8901,7 @@
   term:
     en: algebraic closure in a structure
     vi: bao đóng đại số trong một cấu trúc
+    tr: yapıda cebirsel kapanış
   forms:
     en: [algebraic closures in a structure]
     vi: [các bao đóng đại số trong một cấu trúc]
@@ -8903,6 +8911,7 @@
   term:
     en: imaginary element
     vi: phần tử ảo
+    tr: sanal eleman
   forms:
     en: [imaginary elements]
     vi: [các phần tử ảo]
@@ -8912,6 +8921,7 @@
   term:
     en: elimination of imaginaries
     vi: khử phần tử ảo
+    tr: sanal elemanların elenmesi
   home: F8/01-structures-theories/09-mstr-imaginaries
   prerequisites: [imaginary-element, definable-closure]
 - id: one-sided-sequent-calculus
@@ -9409,6 +9419,7 @@
   term:
     en: orderable group
     vi: nhóm sắp thứ tự được
+    tr: sıralanabilir grup
   forms:
     en: [orderable groups]
     vi: [các nhóm sắp thứ tự được]
@@ -9418,6 +9429,7 @@
   term:
     en: universal theory
     vi: lý thuyết phổ dụng
+    tr: evrensel teori
   forms:
     en: [universal theories]
     vi: [các lý thuyết phổ dụng]
@@ -9427,6 +9439,7 @@
   term:
     en: inductive theory
     vi: lý thuyết quy nạp
+    tr: tümevarımsal teori
   forms:
     en: [inductive theories]
     vi: [các lý thuyết quy nạp]
@@ -9436,6 +9449,7 @@
   term:
     en: explicit definition
     vi: định nghĩa tường minh
+    tr: açık tanım
   forms:
     en: [explicit definitions]
     vi: [các định nghĩa tường minh]
@@ -9445,6 +9459,7 @@
   term:
     en: implicit definition
     vi: định nghĩa ẩn
+    tr: örtük tanım
   forms:
     en: [implicit definitions]
     vi: [các định nghĩa ẩn]
@@ -9454,18 +9469,21 @@
   term:
     en: Beth definability theorem
     vi: định lý Beth về tính định nghĩa được
+    tr: Beth tanımlanabilirlik teoremi
   home: F8/02-compactness-uses/07-cpct-beth
   prerequisites: [explicit-definition, implicit-definition, compactness-theorem]
 - id: infinite-ramsey-theorem
   term:
     en: infinite Ramsey theorem
     vi: định lý Ramsey vô hạn
+    tr: sonsuz Ramsey teoremi
   home: F8/02-compactness-uses/08-cpct-ramsey
   prerequisites: [infinite-set]
 - id: indiscernible-sequence
   term:
     en: indiscernible sequence
     vi: dãy không phân biệt được
+    tr: ayırt edilemez dizi
   forms:
     en: [indiscernible sequences]
     vi: [các dãy không phân biệt được]
@@ -9475,6 +9493,7 @@
   term:
     en: ultrapower
     vi: siêu lũy thừa
+    tr: ultrakuvvet
   forms:
     en: [ultrapowers]
     vi: [các siêu lũy thừa]
@@ -9485,6 +9504,7 @@
   term:
     en: regular ultrafilter
     vi: siêu lọc chính quy
+    tr: düzenli ultrafiltre
   forms:
     en: [regular ultrafilters]
     vi: [các siêu lọc chính quy]
@@ -9494,6 +9514,7 @@
   term:
     en: countably incomplete ultrafilter
     vi: siêu lọc không đầy đủ đếm được
+    tr: sayılabilir eksik ultrafiltre
   forms:
     en: [countably incomplete ultrafilters]
     vi: [các siêu lọc không đầy đủ đếm được]
@@ -9503,6 +9524,7 @@
   term:
     en: pseudofinite structure
     vi: cấu trúc giả hữu hạn
+    tr: sözde sonlu yapı
   forms:
     en: [pseudofinite structures]
     vi: [các cấu trúc giả hữu hạn]
@@ -9512,6 +9534,7 @@
   term:
     en: pseudofinite field
     vi: trường giả hữu hạn
+    tr: sözde sonlu cisim
   forms:
     en: [pseudofinite fields]
     vi: [các trường giả hữu hạn]
@@ -9521,6 +9544,7 @@
   term:
     en: nonstandard real numbers
     vi: số thực không chuẩn
+    tr: standart olmayan gerçek sayılar
   forms:
     en: [nonstandard real number]
     vi: [các số thực không chuẩn]
@@ -9531,6 +9555,7 @@
   term:
     en: standard part
     vi: phần chuẩn
+    tr: standart kısım
   forms:
     en: [standard parts]
     vi: [các phần chuẩn]
@@ -9541,6 +9566,7 @@
   term:
     en: model complete theory
     vi: lý thuyết đầy đủ theo mô hình
+    tr: model tam teori
   forms:
     en: [model complete theories]
     vi: [các lý thuyết đầy đủ theo mô hình]
@@ -9550,6 +9576,7 @@
   term:
     en: primitive formula
     vi: công thức nguyên thủy
+    tr: ilkel formül
   forms:
     en: [primitive formulas]
     vi: [các công thức nguyên thủy]
@@ -9559,6 +9586,7 @@
   term:
     en: existentially closed structure
     vi: cấu trúc đóng tồn tại
+    tr: varlıksal kapalı yapı
   forms:
     en: [existentially closed structures]
     vi: [các cấu trúc đóng tồn tại]
@@ -9568,6 +9596,7 @@
   term:
     en: ordered divisible abelian group
     vi: nhóm abel chia được có thứ tự
+    tr: sıralı bölünebilir değişmeli grup
   forms:
     en: [ordered divisible abelian groups]
     vi: [các nhóm abel chia được có thứ tự]
@@ -9577,6 +9606,7 @@
   term:
     en: model companion
     vi: bạn mô hình
+    tr: model eşlikçisi
   forms:
     en: [model companions]
     vi: [các bạn mô hình]
@@ -9586,12 +9616,14 @@
   term:
     en: Lefschetz principle
     vi: nguyên lý Lefschetz
+    tr: Lefschetz ilkesi
   home: F8/05-algebraically-closed-fields/08-acfm-lefschetz
   prerequisites: [algebraically-closed-field, characteristic, complete-theory, ultraproduct]
 - id: ax-grothendieck-theorem
   term:
     en: Ax-Grothendieck theorem
     vi: định lý Ax-Grothendieck
+    tr: Ax-Grothendieck teoremi
   home: F8/05-algebraically-closed-fields/09-acfm-ax-grothendieck
   prerequisites: [algebraically-closed-field, definable-set, finite-field, lefschetz-principle]
 # F8 Chapter 6: real closed fields and Tarski's theorem
@@ -9599,6 +9631,7 @@
   term:
     en: formally real field
     vi: trường thực hình thức
+    tr: biçimsel gerçek cisim
   forms:
     en: [formally real, formally real fields]
     vi: [thực hình thức, các trường thực hình thức]
@@ -9609,6 +9642,7 @@
   term:
     en: real closed field
     vi: trường đóng thực
+    tr: gerçek kapalı cisim
   forms:
     en: [real closed, real closed fields]
     vi: [đóng thực, các trường đóng thực]
@@ -9619,6 +9653,7 @@
   term:
     en: real closure
     vi: bao đóng thực
+    tr: gerçek kapanış
   forms:
     en: [real closures]
     vi: [các bao đóng thực]
@@ -9628,6 +9663,7 @@
   term:
     en: Sturm's theorem
     vi: định lý Sturm
+    tr: Sturm teoremi
   forms:
     en: []
   home: F8/06-real-closed-fields/04-rcfm-sturm
@@ -9636,6 +9672,7 @@
   term:
     en: semialgebraic set
     vi: tập nửa đại số
+    tr: yarı cebirsel küme
   forms:
     en: [semialgebraic sets]
     vi: [các tập nửa đại số]
@@ -9645,6 +9682,7 @@
   term:
     en: Tarski-Seidenberg theorem
     vi: định lý Tarski-Seidenberg
+    tr: Tarski-Seidenberg teoremi
   forms:
     en: []
   home: F8/06-real-closed-fields/06-rcfm-tarski
@@ -9653,6 +9691,7 @@
   term:
     en: Hilbert's seventeenth problem
     vi: bài toán thứ mười bảy của Hilbert
+    tr: "Hilbert'in on yedinci problemi"
   forms:
     en: []
   home: F8/06-real-closed-fields/08-rcfm-hilbert
@@ -9661,6 +9700,7 @@
   term:
     en: partial type
     vi: kiểu bộ phận
+    tr: kısmi tip
   forms:
     en: [partial types]
     vi: [các kiểu bộ phận]
@@ -9670,6 +9710,7 @@
   term:
     en: complete type
     vi: kiểu đầy đủ
+    tr: tam tip
   forms:
     en: [complete types]
     vi: [các kiểu đầy đủ]
@@ -9679,6 +9720,7 @@
   term:
     en: realized type
     vi: kiểu được thực hiện
+    tr: gerçeklenen tip
   forms:
     en: [realized types]
     vi: [các kiểu được thực hiện]
@@ -9688,6 +9730,7 @@
   term:
     en: space of types
     vi: không gian kiểu
+    tr: tip uzayı
   forms:
     en: [spaces of types]
     vi: [các không gian kiểu]
@@ -9697,6 +9740,7 @@
   term:
     en: saturated model
     vi: mô hình bão hòa
+    tr: doygun model
   forms:
     en: [saturated models]
     vi: [các mô hình bão hòa]
@@ -9706,6 +9750,7 @@
   term:
     en: homogeneous model
     vi: mô hình thuần nhất
+    tr: homojen model
   forms:
     en: [homogeneous models]
     vi: [các mô hình thuần nhất]
@@ -9715,6 +9760,7 @@
   term:
     en: universal model
     vi: mô hình phổ dụng
+    tr: evrensel model
   forms:
     en: [universal models]
     vi: [các mô hình phổ dụng]
@@ -9724,6 +9770,7 @@
   term:
     en: big model
     vi: mô hình lớn
+    tr: büyük model
   forms:
     en: [big models]
     vi: [các mô hình lớn]
@@ -9733,6 +9780,7 @@
   term:
     en: isolated type
     vi: kiểu cô lập
+    tr: yalıtılmış tip
   forms:
     en: [isolated types]
     vi: [các kiểu cô lập]
@@ -9742,6 +9790,7 @@
   term:
     en: omitted type
     vi: kiểu bị bỏ qua
+    tr: atlanan tip
   forms:
     en: [omitted types]
     vi: [các kiểu bị bỏ qua]
@@ -9751,6 +9800,7 @@
   term:
     en: omitting types theorem
     vi: định lý bỏ qua kiểu
+    tr: tip atlama teoremi
   forms:
     en: [omitting types]
     vi: [bỏ qua kiểu]
@@ -9760,6 +9810,7 @@
   term:
     en: prime model
     vi: mô hình nguyên tố
+    tr: asal model
   forms:
     en: [prime models]
     vi: [các mô hình nguyên tố]
@@ -9769,6 +9820,7 @@
   term:
     en: atomic model
     vi: mô hình nguyên tử
+    tr: atomik model
   forms:
     en: [atomic models]
     vi: [các mô hình nguyên tử]
@@ -9778,6 +9830,7 @@
   term:
     en: small theory
     vi: lý thuyết nhỏ
+    tr: küçük teori
   forms:
     en: [small theories]
     vi: [các lý thuyết nhỏ]
@@ -9787,6 +9840,7 @@
   term:
     en: Ryll-Nardzewski theorem
     vi: định lý Ryll-Nardzewski
+    tr: Ryll-Nardzewski teoremi
   forms:
     en: [theorem of Ryll-Nardzewski]
     vi: [định lý của Ryll-Nardzewski]
@@ -9796,6 +9850,7 @@
   term:
     en: Vaught's conjecture
     vi: giả thuyết Vaught
+    tr: Vaught sanısı
   forms:
     en: [conjecture of Vaught]
     vi: [giả thuyết của Vaught]
@@ -9805,6 +9860,7 @@
   term:
     en: end extension
     vi: mở rộng cuối
+    tr: uç genişleme
   forms:
     en: [end extensions]
     vi: [các mở rộng cuối]
@@ -9815,6 +9871,7 @@
   term:
     en: age of a structure
     vi: tuổi của một cấu trúc
+    tr: yapının yaşı
   forms:
     en: [age, ages of structures]
     vi: [tuổi, tuổi của các cấu trúc]
@@ -9824,6 +9881,7 @@
   term:
     en: hereditary property
     vi: tính chất di truyền
+    tr: kalıtsallık özelliği
   forms:
     en: [hereditary properties]
     vi: [các tính chất di truyền]
@@ -9833,6 +9891,7 @@
   term:
     en: joint embedding property
     vi: tính chất nhúng chung
+    tr: ortak gömme özelliği
   forms:
     en: [joint embedding]
     vi: [nhúng chung]
@@ -9842,6 +9901,7 @@
   term:
     en: amalgamation property
     vi: tính chất hợp nhất
+    tr: amalgamlama özelliği
   forms:
     en: [amalgamation, amalgam]
     vi: [sự hợp nhất]
@@ -9851,6 +9911,7 @@
   term:
     en: ultrahomogeneous structure
     vi: cấu trúc siêu thuần nhất
+    tr: ultrahomojen yapı
   forms:
     en: [ultrahomogeneous structures, ultrahomogeneous]
     vi: [các cấu trúc siêu thuần nhất, siêu thuần nhất]
@@ -9860,6 +9921,7 @@
   term:
     en: Fraïssé class
     vi: lớp Fraïssé
+    tr: Fraïssé sınıfı
   forms:
     en: [Fraïssé classes]
     vi: [các lớp Fraïssé]
@@ -9869,6 +9931,7 @@
   term:
     en: Fraïssé limit
     vi: giới hạn Fraïssé
+    tr: Fraïssé limiti
   forms:
     en: [Fraïssé limits]
     vi: [các giới hạn Fraïssé]
@@ -9878,6 +9941,7 @@
   term:
     en: Henson graph
     vi: đồ thị Henson
+    tr: Henson çizgesi
   forms:
     en: [Henson graphs]
     vi: [các đồ thị Henson]
@@ -9887,6 +9951,7 @@
   term:
     en: extension axiom
     vi: tiên đề mở rộng
+    tr: genişletme aksiyomu
   forms:
     en: [extension axioms]
     vi: [các tiên đề mở rộng]
@@ -9896,6 +9961,7 @@
   term:
     en: random graph
     vi: đồ thị ngẫu nhiên
+    tr: rastgele çizge
   forms:
     en: [the random graph]
     vi: [đồ thị ngẫu nhiên đếm được]
@@ -9905,6 +9971,7 @@
   term:
     en: zero-one law for first-order logic
     vi: luật 0-1 của logic bậc nhất
+    tr: birinci mertebeden mantık için sıfır-bir yasası
   forms:
     en: [zero-one law]
     vi: [luật 0-1]
@@ -9914,6 +9981,7 @@
   term:
     en: Morley rank
     vi: hạng Morley
+    tr: Morley rankı
   forms:
     en: [Morley ranks]
     vi: [các hạng Morley]
@@ -9923,6 +9991,7 @@
   term:
     en: Morley degree
     vi: bậc Morley
+    tr: Morley derecesi
   forms:
     en: [Morley degrees]
     vi: [các bậc Morley]
@@ -9932,6 +10001,7 @@
   term:
     en: ω-stable theory
     vi: lý thuyết ω-ổn định
+    tr: ω-kararlı teori
   forms:
     en: [ω-stable theories, ω-stable]
     vi: [các lý thuyết ω-ổn định, ω-ổn định]
@@ -9941,6 +10011,7 @@
   term:
     en: totally transcendental theory
     vi: lý thuyết siêu việt hoàn toàn
+    tr: tümüyle aşkın teori
   forms:
     en: [totally transcendental theories, totally transcendental]
     vi: [các lý thuyết siêu việt hoàn toàn, siêu việt hoàn toàn]
@@ -9950,6 +10021,7 @@
   term:
     en: minimal definable set
     vi: tập định nghĩa được cực tiểu
+    tr: minimal tanımlanabilir küme
   forms:
     en: [minimal definable sets]
     vi: [các tập định nghĩa được cực tiểu]
@@ -9959,6 +10031,7 @@
   term:
     en: strongly minimal set
     vi: tập cực tiểu mạnh
+    tr: güçlü minimal küme
   forms:
     en: [strongly minimal sets, strongly minimal, strongly minimal theory]
     vi: [các tập cực tiểu mạnh, cực tiểu mạnh]
@@ -9968,6 +10041,7 @@
   term:
     en: pregeometry
     vi: tiền hình học
+    tr: ön geometri
   forms:
     en: [pregeometries]
     vi: [các tiền hình học]
@@ -9977,6 +10051,7 @@
   term:
     en: connected component of a definable group
     vi: thành phần liên thông của một nhóm định nghĩa được
+    tr: tanımlanabilir grubun bağlantılı bileşeni
   forms:
     en: [connected components of definable groups]
     vi: [các thành phần liên thông của các nhóm định nghĩa được]
@@ -9986,6 +10061,7 @@
   term:
     en: o-minimal structure
     vi: cấu trúc o-cực tiểu
+    tr: o-minimal yapı
   forms:
     en: [o-minimal structures]
     vi: [các cấu trúc o-cực tiểu]
@@ -9995,6 +10071,7 @@
   term:
     en: definably connected set
     vi: tập liên thông định nghĩa được
+    tr: tanımlanabilir bağlantılı küme
   forms:
     en: [definably connected sets]
     vi: [các tập liên thông định nghĩa được]
@@ -10004,6 +10081,7 @@
   term:
     en: definable choice
     vi: phép chọn định nghĩa được
+    tr: tanımlanabilir seçim
   forms:
     en: [definable choices]
     vi: [các phép chọn định nghĩa được]
@@ -10013,6 +10091,7 @@
   term:
     en: monotonicity theorem
     vi: định lý đơn điệu
+    tr: monotonluk teoremi
   forms:
     en: [monotonicity theorem for o-minimal structures]
     vi: [định lý đơn điệu cho cấu trúc o-cực tiểu]
@@ -10022,6 +10101,7 @@
   term:
     en: cell in an o-minimal structure
     vi: ô trong một cấu trúc o-cực tiểu
+    tr: o-minimal yapıda hücre
   forms:
     en: [cells in an o-minimal structure]
     vi: [các ô trong một cấu trúc o-cực tiểu]
@@ -10031,6 +10111,7 @@
   term:
     en: cell decomposition
     vi: phân tích ô
+    tr: hücre ayrışımı
   forms:
     en: [cell decompositions]
     vi: [các phân tích ô]
@@ -10040,6 +10121,7 @@
   term:
     en: dimension of a definable set
     vi: số chiều của một tập định nghĩa được
+    tr: tanımlanabilir kümenin boyutu
   forms:
     en: [dimensions of definable sets]
     vi: [số chiều của các tập định nghĩa được]
@@ -10049,6 +10131,7 @@
   term:
     en: Euler characteristic of a definable set
     vi: đặc trưng Euler của một tập định nghĩa được
+    tr: tanımlanabilir kümenin Euler karakteristiği
   forms:
     en: [Euler characteristics of definable sets]
     vi: [đặc trưng Euler của các tập định nghĩa được]
@@ -10058,6 +10141,7 @@
   term:
     en: uncountably categorical theory
     vi: lý thuyết phạm trù ở các cỡ không đếm được
+    tr: sayılamaz kategorik teori
   forms:
     en: [uncountably categorical theories, uncountably categorical]
     vi: [các lý thuyết phạm trù ở các cỡ không đếm được]
@@ -10067,6 +10151,7 @@
   term:
     en: Skolem expansion
     vi: mở rộng Skolem
+    tr: Skolem zenginleştirmesi
   forms:
     en: [Skolem expansions]
     vi: [các mở rộng Skolem]
@@ -10076,6 +10161,7 @@
   term:
     en: Ehrenfeucht-Mostowski model
     vi: mô hình Ehrenfeucht-Mostowski
+    tr: Ehrenfeucht-Mostowski modeli
   forms:
     en: [Ehrenfeucht-Mostowski models]
     vi: [các mô hình Ehrenfeucht-Mostowski]
@@ -10085,6 +10171,7 @@
   term:
     en: prime model over a set
     vi: mô hình nguyên tố trên một tập
+    tr: küme üzerinde asal model
   forms:
     en: [prime models over a set, prime models over sets]
     vi: [các mô hình nguyên tố trên một tập]
@@ -10094,6 +10181,7 @@
   term:
     en: Vaughtian pair
     vi: cặp Vaught
+    tr: Vaught çifti
   forms:
     en: [Vaughtian pairs]
     vi: [các cặp Vaught]
@@ -10103,6 +10191,7 @@
   term:
     en: Morley's categoricity theorem
     vi: định lý phạm trù của Morley
+    tr: Morley kategoriklik teoremi
   forms:
     en: [Morley's theorem]
     vi: [định lý Morley]
@@ -10112,6 +10201,7 @@
   term:
     en: order property
     vi: tính chất thứ tự
+    tr: sıra özelliği
   forms:
     en: [order properties]
     vi: [các tính chất thứ tự]
@@ -10121,6 +10211,7 @@
   term:
     en: stable formula
     vi: công thức ổn định
+    tr: kararlı formül
   forms:
     en: [stable formulas]
     vi: [các công thức ổn định]
@@ -10130,6 +10221,7 @@
   term:
     en: stable theory
     vi: lý thuyết ổn định
+    tr: kararlı teori
   forms:
     en: [stable theories]
     vi: [các lý thuyết ổn định]
@@ -10139,6 +10231,7 @@
   term:
     en: φ-type
     vi: φ-kiểu
+    tr: φ-tipi
   forms:
     en: [φ-types]
     vi: [các φ-kiểu]
@@ -10148,6 +10241,7 @@
   term:
     en: definable type
     vi: kiểu định nghĩa được
+    tr: tanımlanabilir tip
   forms:
     en: [definable types]
     vi: [các kiểu định nghĩa được]
@@ -10157,6 +10251,7 @@
   term:
     en: heir
     vi: kiểu thừa kế
+    tr: mirasçı
   forms:
     en: [heirs]
     vi: [các kiểu thừa kế]
@@ -10166,6 +10261,7 @@
   term:
     en: coheir
     vi: kiểu đối thừa kế
+    tr: komirasçı
   forms:
     en: [coheirs]
     vi: [các kiểu đối thừa kế]
@@ -10175,6 +10271,7 @@
   term:
     en: dividing
     vi: sự chia
+    tr: bölünme
   forms:
     en: [divides over]
     vi: [chia trên]
@@ -10184,6 +10281,7 @@
   term:
     en: forking
     vi: sự rẽ nhánh
+    tr: çatallanma
   forms:
     en: [forks over]
     vi: [rẽ nhánh trên]
@@ -10193,6 +10291,7 @@
   term:
     en: independence over a model
     vi: tính độc lập trên một mô hình
+    tr: model üzerinde bağımsızlık
   forms:
     en: [independent over a model]
     vi: [độc lập trên một mô hình]
@@ -10202,6 +10301,7 @@
   term:
     en: independence property
     vi: tính chất độc lập
+    tr: bağımsızlık özelliği
   forms:
     en: [independence properties]
     vi: [các tính chất độc lập]
@@ -10211,6 +10311,7 @@
   term:
     en: strict order property
     vi: tính chất thứ tự chặt
+    tr: kesin sıra özelliği
   forms:
     en: [strict order properties]
     vi: [các tính chất thứ tự chặt]
