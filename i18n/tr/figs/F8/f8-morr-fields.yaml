@@ -1,0 +1,10 @@
+# The labels of figs/F8/f8-morr-fields.py in Turkish.
+'$(K, +)$ is connected': '$(K, +)$ bağlantılı'
+'$K^\times$ is connected': '$K^\times$ bağlantılı'
+'$x \mapsto x^p - x$ is onto': '$x \mapsto x^p - x$ örten'
+'$x \mapsto x^n$ is onto': '$x \mapsto x^n$ örten'
+'no Galois extension': 'Galois genişlemesi yok:'
+'of degree $p$': 'derecesi $p$'
+'of prime degree $q \neq p$': 'derecesi asal $q \neq p$'
+'$K$ is algebraically closed': '$K$ cebirsel kapalı'
+'degree 1': 'derece 1'
