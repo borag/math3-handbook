@@ -1,0 +1,6 @@
+# The labels of figs/F13/f13-soar-sorts.py in Turkish.
+'numbers': 'sayılar'
+'sets': 'kümeler'
+'$\text{comprehension: the formula } A(n) \text{ gives the set } \{ n : A(n) \}$': '$\text{kavrama: } A(n) \text{ formülü şu kümeyi verir: } \{ n : A(n) \}$'
+'induction: a set that has 0, and with each number': 'tümevarım: 0''ı ve her sayıyla birlikte sonrakini de'
+'also the next one, has all numbers': 'içeren bir küme bütün sayıları içerir'
