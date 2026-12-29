@@ -10,7 +10,7 @@ $k(x, y)$, $x = y$ için sonsuzsa @eq:nyst-system sisteminin matrisinin köşege
 
 ## Logaritma için ağırlıklar
 
-$0 \le j < 2n$ olmak üzere $2n$ tane $t_j = \frac{\pi j}{n}$ düğümünü alın. Geçen kısımdaki $N$'nin yerini $2n$ çift sayısı alır. $\mathcal{T}_n$; 1, $1 \le m < n$ için $\cos ms$, $\sin ms$ ve $\cos ns$, yani toplam $2n$ fonksiyonun gerdiği uzay olsun. $\sin ns$ fonksiyonu bütün düğümlerde 0'dır, bu yüzden listede yoktur.
+$0 \le j < 2n$ olmak üzere $2n$ tane $t_j = \frac{\pi j}{n}$ düğümünü alın. Önceki kısımdaki $N$'nin yerini $2n$ çift sayısı alır. $\mathcal{T}_n$; 1, $1 \le m < n$ için $\cos ms$, $\sin ms$ ve $\cos ns$, yani toplam $2n$ fonksiyonun gerdiği uzay olsun. $\sin ns$ fonksiyonu bütün düğümlerde 0'dır, bu yüzden listede yoktur.
 
 ::: proposition prop:nyst-log-weights (Logaritmik bir çekirdek için kuadratür) {lean="none: the library has no Fourier series of the logarithm"}
 Şöyle yazalım:
@@ -221,7 +221,7 @@ Birinci tür Abel denklemi aynı ağırlıkları kullanabilir. $[0, 1]$ üzerind
 
 ## Köşeler
 
-Bir eğrinin köşesinde çift tabaka potansiyelinin çekirdeğinin sınırı yoktur ve yoğunluk pürüzsüz değildir (@sec:layr-surfaces). Eğri yine de pürüzsüz yayların birleşimidir ve her yay üzerindeki dereceli bir ağ düğümleri köşelere yaklaştırır. Bir çokgenin $0 \le v \le 1$ kenarı için yeni bir $s$ değişkeninde $m$ eşit adım ve
+Bir eğrinin köşesinde çift tabaka potansiyelinin çekirdeği sınırsızdır ve yoğunluk pürüzsüz değildir (@sec:layr-surfaces). Eğri yine de pürüzsüz yayların birleşimidir ve her yay üzerindeki dereceli bir ağ düğümleri köşelere yaklaştırır. Bir çokgenin $0 \le v \le 1$ kenarı için yeni bir $s$ değişkeninde $m$ eşit adım ve
 $$ v(s) = \frac{s^p}{s^p + (1 - s)^p} , \qquad s_j = \frac{j + \frac12}{m} , \quad w_j = \frac{v'(s_j)}{m} . $$ {#eq:nyst-corner-mesh}
 alın. Burada $v$, 0'dan 1'e gider. Kenar üzerindeki integral için $w_j$'yi kenarın uzunluğuyla çarpın. $p = 1$ için adımlar eşittir. $p > 1$ için $v'$ türevi iki uçta da 0'dır ve düğümler köşelerin yakınında birbirine yakındır.
 

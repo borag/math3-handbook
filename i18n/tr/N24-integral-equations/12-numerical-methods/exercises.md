@@ -61,8 +61,8 @@ $T_n$ ve $T_{2n}$, $n$ ve $2n$ adımlı yamuk kuralı için Nyström yönteminin
 ::: exercise exr:nyst-abs-sine {level=2}
 $|\sin t|$ fonksiyonunun periyodu $2\pi$'dir ve bir periyot üzerindeki integrali 4'tür.
 
-1. Çift $N$ için $T_N |\sin t| = \frac{4\pi}{N} \cot \frac{\pi}{N}$, tek $N$ için bu değerin $\frac{2\pi}{N} \cot \frac{\pi}{2N}$ olduğunu gösterin.
-2. Büyük $N$ için hatayı, çift ve tek $N$ için, $N^{-4}$ mertebesindeki terimler dışında bulun. Tek bir $N$ neden $2N$ kadar iyidir?
+1. $N$ çift sayı ise $T_N |\sin t| = \frac{4\pi}{N} \cot \frac{\pi}{N}$, $N$ tek sayı ise bu değerin $\frac{2\pi}{N} \cot \frac{\pi}{2N}$ olduğunu gösterin.
+2. Büyük $N$ için hatayı, çift sayı ve tek sayı olan $N$'ler için, $N^{-4}$ mertebesindeki terimler dışında bulun. Tek sayı olan bir $N$ neden $2N$ kadar iyidir?
 3. Hata neden yalnızca $N^{-2}$ gibi azalır? Aynı sayıda düğümü olan ve hatası $N$'nin her kuvvetinden daha hızlı azalan bir kural betimleyin.
 :::
 

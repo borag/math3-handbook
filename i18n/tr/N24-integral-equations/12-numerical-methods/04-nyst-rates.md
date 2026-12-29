@@ -87,7 +87,7 @@ $$ |c_{m,n} - c_m| \le m \, (b - a)^{m-1} \varepsilon_m . $$ {#eq:nyst-minor-err
 :::
 
 ::: example ex:nyst-determinants (İki tam çekirdek)
-Birinci sütun, $[0, 1]$ üzerinde $k(x, y) = e^{xy}$ ve $\lambda = \frac12$ için @ex:fdet-exponential örneğinin determinantıdır. İkincisinde $[0, 1]$ üzerinde, $k(x, x) = 1$ olan $k(x, y) = \frac{\sin \pi(x - y)}{\pi (x - y)}$ *sinüs çekirdeği* ve $\lambda = 1$ vardır. Kurallar Gauss'un kurallarıdır.
+Birinci sütun, $[0, 1]$ üzerinde $k(x, y) = e^{xy}$ ve $\lambda = \frac12$ için @ex:fdet-exponential örneğinin determinantıdır. İkincisinde $[0, 1]$ üzerinde, $k(x, x) = 1$ olan $k(x, y) = \frac{\sin \pi(x - y)}{\pi (x - y)}$ *sinüs çekirdeği* ve $\lambda = 1$ vardır. Kurallar Gauss kurallarıdır.
 
 | düğüm $n$ | $e^{xy}$ için $D_n(\frac12)$ | sinüs çekirdeği için $D_n(1)$ |
 | --- | --- | --- |
@@ -101,7 +101,7 @@ Birinci sütun, $[0, 1]$ üzerinde $k(x, y) = e^{xy}$ ve $\lambda = \frac12$ iç
 
 İki çekirdek de madde 2'nin varsayımını her $\rho$ için sağlar. Sinüs çekirdeği için $k(z, z) = 1$ fonksiyonu olabilecek en basit fonksiyondur. Demek ki hata her geometrik diziden daha hızlı azalır. 64 adımlı yamuk kuralı $3.1 \cdot 10^{-5}$ ve $3.7 \cdot 10^{-5}$ hatalarıyla $.305754$ ve $.170254$ verir.
 
-$.17021742$ sayısının bir anlamı vardır. Elemanları bağımsız ve Gauss dağılımlı olan büyük bir rastgele Hermityen matris alın. Onu, spektrumun ortasındaki özdeğerlerinin ortalama uzaklığı 1 olacak biçimde ölçekleyin. Sayı, spektrumun ortasında uzunluğu 1 olan bir aralıkta hiç özdeğer bulunmaması olasılığının limitidir [@bornemann2010]. Planlanan P9 Rastgele Matrisler cildi bunu ispatlar.
+$.17021742$ sayısının bir anlamı vardır. Elemanları bağımsız ve Gauss dağılımlı olan büyük bir rastgele Hermitsel matris alın. Onu, spektrumun ortasındaki özdeğerlerinin ortalama uzaklığı 1 olacak biçimde ölçekleyin. Sayı, spektrumun ortasında uzunluğu 1 olan bir aralıkta hiç özdeğer bulunmaması olasılığının limitidir [@bornemann2010]. Planlanan P9 Rastgele Matrisler cildi bunu ispatlar.
 :::
 
 ## Lambalar

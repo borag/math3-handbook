@@ -14,7 +14,7 @@ $X$ bir Banach uzayı olsun. Bir *izdüşüm*, $P^2 = P$ olan bir $P \in B(X)$ o
 $$ u_n - P_n K u_n = P_n g . $$ {#eq:nyst-projection}
 $u_n = P_n(g + Ku_n)$ olduğundan her çözüm $X_n$'dedir. $X_n$'nin bir tabanında bu, bilinmeyen sayısı kadar denklemi olan bir sistemdir.
 
-- *Kolokasyon.* $X = C(D)$ olsun ve $P_n v$, $X_n$'de olan ve bazı sabit $x_1, \dots, x_m$ noktalarında $v$'nin değerlerini alan fonksiyon olsun. Bunun için, noktalardaki her değer kümesi $X_n$'deki tam olarak bir fonksiyona ait olmalıdır. O zaman @eq:nyst-projection, $u_n \in X_n$'nin integral denklemi $x_i$ noktalarında sağladığını söyler. Noktalar arasında doğrusal interpolasyon bir örnektir. Matrisin elemanları tek katlı integrallerdir.
+- *Kolokasyon.* $X = C(D)$ olsun ve $P_n v$, $X_n$'de olan ve bazı sabit $x_1, \dots, x_m$ noktalarında $v$'nin değerlerini alan fonksiyon olsun. Bunun için, noktalardaki her değer kümesi $X_n$'deki tam olarak bir fonksiyona ait olmalıdır. O zaman @eq:nyst-projection, $u_n \in X_n$'nin integral denklemini $x_i$ noktalarında sağladığını söyler. Noktalar arasında doğrusal interpolasyon bir örnektir. Matrisin elemanları tek katlı integrallerdir.
 - *Galerkin yöntemi.* $X$, $L^2(D)$ gibi bir Hilbert uzayı olsun ve $P_n$, $X_n$ üzerine ortogonal izdüşüm olsun. O zaman @eq:nyst-projection, $u_n - Ku_n - g$'nin $X_n$'ye dik olduğunu söyler. Elemanlar, $X_n$'nin bir $e_1, \dots, e_m$ tabanı için $\langle K e_j, e_i \rangle$ çift katlı integralleridir.
 
 ::: theorem thm:nyst-projection (İzdüşüm yöntemleri yakınsar) {lean="none: the library has no projection methods for operator equations"}
@@ -35,7 +35,7 @@ $$ (I - P_n K)(u_n - u) = P_n g - u + P_n K u = P_n u - u . $$
 Demek ki $\lVert u_n - u \rVert \le 2L \lVert u - P_n u \rVert$'dir. Aynı eşitlik $\lVert u - P_n u \rVert \le (1 + b \lVert K \rVert) \lVert u - u_n \rVert$ verir.
 :::
 
-Yöntemin hatası, bir sabit çarpan dışında, $P_n$'nin tek bir $u$ fonksiyonu için hatasıdır. Galerkin yöntemi için $\lVert u - P_n u \rVert$, $u$'nun $X_n$'ye uzaklığıdır, dolayısıyla $X_n$'nin başka hiçbir elemanı bir sabit çarpandan daha iyi değildir. @prop:hilb-galerkin önermesinde aynısı her $n$ için doğruydu, çünkü oradaki form koersifti. Burada $I - K$ yalnızca birebirdir ve küçük bir $n$ tekil bir sistem verebilir.
+Yöntemin hatası, sabit bir çarpan farkıyla, $P_n$'nin tek bir $u$ fonksiyonu için hatasıdır. Galerkin yöntemi için $\lVert u - P_n u \rVert$, $u$'nun $X_n$'ye uzaklığıdır, dolayısıyla $X_n$'nin başka hiçbir elemanı, sabit bir çarpandan fazlasıyla daha iyi olamaz. @prop:hilb-galerkin önermesinde aynısı her $n$ için doğruydu, çünkü oradaki form koersifti. Burada $I - K$ yalnızca birebirdir ve küçük bir $n$ tekil bir sistem verebilir.
 
 İspat, $P_n v \to v$ yalnızca, bütün $u \in X$ için $Ku$'yu içeren kapalı bir $Y$ alt uzayındaki bütün $v$'ler için doğruysa, her $n$ için $\lVert P_n \rVert \le b$ ise ve $g \in Y$ ise de geçerlidir. Bu, sürekli olmayan basamak fonksiyonlarını kapsar: $X$, supremum normuyla $[0, 1]$ üzerindeki sınırlı ölçülebilir fonksiyonların uzayıdır ve $Y = C[0, 1]$'dir. Teorem, kompakt $K$'li $I - K$ operatörleri üzerinedir. İndeksi sıfırdan farklı olan bir $T$ operatörü için bu türden hiçbir yöntem bütün $g$'ler için yakınsayamaz. $P_n T u_n = P_n g$'nin her $g$ için $X_n$'de tam olarak bir $u_n = B_n g$ çözümü olduğunu ve $B_n g \to Bg$ olduğunu varsayın. @thm:omap-banach-steinhaus gereğince $\lVert B_n \rVert$ normlarının ortak bir sınırı vardır. $P_n T B_n g = P_n g$'nin limiti $TBg = g$'dir. $B_n T P_n v = P_n v$ olduğundan limit ayrıca $BTv = v$'dir. Demek ki $T$ birebir örtendir ve indeksi 0'dır. Dolanım sayısı 0 olan Toeplitz operatörleri için sonlu kesitler yakınsar, ama ispat küçük bir normdan fazlasını gerektirir (@exr:gkrn-finite-section).
 
@@ -57,7 +57,7 @@ Bir basamak fonksiyonunun $e^t$ için hatası en iyi durumda $h = \frac1m$ merte
 
 Genel olarak $\hat u_n = g + Ku_n$ fonksiyonuna *yinelenmiş* çözüm denir. Bu fonksiyon $\hat u_n - u = K(u_n - u)$ eşitliğini sağlar. $K$ operatörü ortalama alır ve $u_n - u$ hatası çoğu zaman birçok kez işaret değiştirir, dolayısıyla $K(u_n - u)$ çok daha küçük olabilir. Bu, şansa bağlı değildir: $P_n \hat u_n = u_n$'dir, dolayısıyla $\hat u_n = g + KP_n \hat u_n$ Nyström türünden bir denklemdir ve onun hatasını $K(P_n u - u)$ belirler.
 
-Bir izdüşüm yöntemindeki integraller bir kuralla hesaplanırsa kuralın hatası izdüşümün hatasına eklenir. Bir eğri ya da bir aralık üzerindeki pürüzsüz bir çekirdek için Nyström yöntemi hiç integral gerektirmez ve en iyi kuralların hızına sahiptir. İzdüşüm yöntemleri, köşeleri ve ayrıtları olan yüzeylerde olduğu gibi, iyi genel kuralların bulunmadığı yerlerde kullanılır.
+Bir izdüşüm yöntemindeki integraller bir kuralla hesaplanırsa kuralın hatası izdüşümün hatasına eklenir. Bir eğri ya da bir aralık üzerindeki pürüzsüz bir çekirdek için Nyström yöntemi hiç integral gerektirmez ve en iyi kuralların hızına sahiptir. İzdüşüm yöntemleri, köşeleri ve ayrıtları olan yüzeylerde olduğu gibi, iyi global kuralların bulunmadığı yerlerde kullanılır.
 
 ## Kuvvetler uzayında yineleme
 
@@ -75,7 +75,7 @@ $X$ karmaşık bir Banach uzayı, $K \in B(X)$ kompakt ve $I - K$ birebir olsun.
 1. Her $\varepsilon > 0$ için öyle bir $C_\varepsilon$ vardır ki bütün $m \ge 0$ ve bütün $g \in X$ için en az bir $v_m \in \mathcal{K}_m$ şunu sağlar:
 $$ \lVert g - (I - K)v_m \rVert \le C_\varepsilon \, \varepsilon^m \, \lVert g \rVert . $$ {#eq:nyst-superlinear}
 Bir Hilbert uzayında GMRES yinelemelerinin bu özelliği vardır.
-2. $K_n$, her $v \in X$ için $K_n v \to Kv$ olan topluca kompakt operatörler olsun. Her $\eta > 0$ için $m$ ve $n_0$ sayıları ve $\deg p \le m$ ve $p(1) = 1$ olan öyle tek bir $p$ polinomu vardır ki her $n \ge n_0$ için $\lVert p(K_n) \rVert \le \eta$'dır.
+2. $K_n$, her $v \in X$ için $K_n v \to Kv$ olan topluca kompakt operatörler olsun. Her $\eta > 0$ için $m$ ve $n_0$ sayıları ve $\deg p \le m$ ve $p(1) = 1$ olan öyle ortak bir $p$ polinomu vardır ki her $n \ge n_0$ için $\lVert p(K_n) \rVert \le \eta$'dır.
 :::
 
 ::: proof
@@ -116,7 +116,7 @@ Yarı eksenleri 2 ve 1 olan elips için, artık en çok $10^{-10}$ çarpı sağ 
 | Symm | $f$ | 9 | 11 | 11 | 11 | 11 |
 | Symm | rastgele | 16 | 23 | 31 | 40 | 51 |
 
-$N = 32$ ve $f$ için birinci operatörün bağıl artıkları $.23$, $.027$, $1.1 \cdot 10^{-3}$, $1.4 \cdot 10^{-5}$, $5 \cdot 10^{-8}$ ve $5 \cdot 10^{-11}$'dir. Her adım bir öncekinden daha çok kazandırır. $2K$'nin özdeğerleri $-1$ ve $m \ge 1$ için $\pm 3^{-m}$'dir (@chk:nyst-projection) ve düşük dereceli tek bir polinom hepsinde küçüktür.
+$N = 32$ ve $f$ için birinci operatörün bağıl artıkları $.23$, $.027$, $1.1 \cdot 10^{-3}$, $1.4 \cdot 10^{-5}$, $5 \cdot 10^{-8}$ ve $5 \cdot 10^{-11}$'dir. Her adım bir öncekinden daha çok kazandırır. $2K$'nin özdeğerleri $-1$ ve $m \ge 1$ için $\pm 3^{-m}$'dir (@chk:nyst-projection) ve düşük dereceli ortak bir polinom hepsinde küçüktür.
 
 Symm'in operatörü kompakttır ve $I - K$ biçiminde değildir. $m$ frekansı için özdeğeri yaklaşık $\frac{1}{2m}$'dir. $f$ fonksiyonunda yüksek frekanslar hemen hemen yoktur, dolayısıyla küçük özdeğerler rol oynamaz ve adım sayısı 11'de kalır. Rastgele bir vektörde bütün frekanslar vardır ve o zaman adım sayısı $N$ ile büyür.
 :::

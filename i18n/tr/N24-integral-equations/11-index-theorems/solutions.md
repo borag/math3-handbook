@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:gkrn-gohberg-krein
 1. $3z + z^{-1} = 3z \big( 1 + \frac{1}{3z^2} \big)$'nin dolanım sayısı 1'dir, dolayısıyla operatörün indeksi $-1$'dir. Aynı biçimde $z + 3z^{-1} = 3z^{-1} \big( 1 + \frac{z^2}{3} \big)$'ün dolanım sayısı $-1$, operatörün indeksi 1'dir.
 2. Sembol $2\cos\theta$'dır ve eğrisi $[-2, 2]$ doğru parçasıdır. Demek ki $T(z + z^{-1}) - \lambda$, ancak ve ancak $\lambda \notin [-2, 2]$ ise bir Fredholm operatörüdür. Bir doğru parçası üzerindeki bir eğri, parçanın dışındaki bir noktanın çevresini dolanmaz. Operatörün indeksi 0'dır.
-3. Tam olarak sembolünün sıfırı olmayanlar için. Adım 2, $a$'nın sıfırı olmadığını gösterir ve o zaman Adım 1 $B = T(\frac1a)$'yı verir. Demek ki sembolü sürekli olan bir Toeplitz operatörü için, kompakt operatörler farkıyla, bir yandan ters olması yeterlidir.
+3. Tam olarak sembolünün sıfırı olmayanlar için. Adım 2, $a$'nın sıfırı olmadığını gösterir ve o zaman Adım 1 $B = T(\frac1a)$'yı verir. Demek ki sembolü sürekli olan bir Toeplitz operatörü için, kompakt operatörler farkıyla tek yanlı bir tersin bulunması yeterlidir.
 :::
 
 ::: answer chk:gkrn-spectrum

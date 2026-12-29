@@ -97,7 +97,7 @@ Girdi: bir karedeki $z_j$ noktaları, $q_j$ yükleri, terimlerin $p$ sayısı ve
 1. Noktaları en küçük $4^L$ kareye dağıtın. Her biri için, yüklerinin karenin merkezi çevresindeki çokkutup açılımını hesaplayın.
 2. *Yukarı.* $l = L - 1, \dots, 2$ ve $l$ düzeyindeki her kare için, dört çocuğunun çokkutup açılımlarını, karenin merkezine öteledikten sonra toplayın.
 3. *Aşağı.* $l = 2, \dots, L$ ve $l$ düzeyindeki her $T$ karesi için, ebeveyninin $T$'nin merkezine ötelenmiş yerel açılımıyla ($l = 2$ için 0 ile) başlayın. $T$'nin uzak listesindeki bütün karelerin çokkutup açılımlarının yerel açılımlarını ekleyin.
-4. En küçük bir $T$ karesindeki her $z_i$ noktası için, $T$'nin yerel açılımının $z_i$'deki değerini alın ve $T$'nin yakın karelerindeki bütün öteki $z_j$ noktaları için $q_j \log(z_i - z_j)$'yi ekleyin. Gerçek kısmı verin.
+4. En küçük bir $T$ karesindeki her $z_i$ noktası için, $T$'nin yerel açılımının $z_i$'deki değerini alın ve $T$'nin yakın karelerindeki bütün öteki $z_j$ noktaları için $q_j \log(z_i - z_j)$'yi ekleyin. Gerçek kısmı döndürün.
 
 Yöntemin tamamı `examples/N24/multipole` paketindedir. İki listeyi yapan fonksiyon şudur.
 
@@ -139,7 +139,7 @@ $\varepsilon \in (0, 1)$ ve $p = \max \big( 2, \lceil \frac{\log(1/\varepsilon)}
 *Son ifade.* $p$'nin seçimi gereğince $c^{-p} \le \varepsilon$'dur, dolayısıyla madde 1 hatayı verir. $p \le 2 + 2 \log \frac1\varepsilon$ olduğundan madde 2 işlem sayısını verir. $N < 16p$ ise çift döngünün en çok $16Np$ terimi vardır.
 :::
 
-Bu, L. Greengard ile V. Rokhlin'in **hızlı çokkutup yöntemi**dir (fast multipole method) [@greengardrokhlin1987]. Rokhlin bu türden açılımları integral denklemler için daha önce kullanmıştı [@rokhlin1985]. $\log c = .603$ olduğundan, sınıra göre bir ondalık basamak $3.8$ terim gerektirir.
+Bu, L. Greengard ile V. Rokhlin'in **hızlı çokkutup yöntemi**dir (fast multipole method) [@greengardrokhlin1987]. Rokhlin bu türden açılımları integral denklemleri için daha önce kullanmıştı [@rokhlin1985]. $\log c = .603$ olduğundan, sınıra göre bir ondalık basamak $3.8$ terim gerektirir.
 
 ::: example ex:nyst-fast (Çift döngüye karşı hızlı yöntem)
 Noktalar birim karede, yükler $(-1, 1)$'de düzgün dağılımlıdır ve $L$ teoremdeki gibi, ama en az 2 olarak seçilmiştir. Hata, bütün $N$ nokta üzerinden en büyük hatanın $A$'ya bölümüdür. @eq:nyst-fast-error sınırı $p = 10$ için $5.3 \cdot 10^{-4}$, $p = 20$ için $6.6 \cdot 10^{-7}$'dir. Süreler test makinemizin tek bir çekirdeğinde saniye cinsindendir ve yalnızca büyümeleri önemlidir.
@@ -160,7 +160,7 @@ Dört kat nokta, çift döngü için yaklaşık 16 kat, hızlı yöntem için 4 
 @ex:nyst-fast örneğinin $p = 20$ ve $N = 1000$, 4000, 16 000 için süreleri, logaritmik bir resimde, ve hızlı yöntemin $N = 64\,000$ ile bir çalıştırması daha. Kesikli doğruların eğimleri 2 ve 1'dir.
 :::
 
-## Bir integral denklemin matrisi
+## Bir integral denkleminin matrisi
 
 Çift tabaka için, @eq:nyst-double-cauchy gereğince, karmaşık $m_j = \frac{n_j w_j \varphi_j}{2\pi}$ sayılarıyla $\frac{m_j}{z - z_j}$'nin toplamlarına ihtiyacımız vardır. Bu, $\sum_j m_j \log(z - z_j)$'nin türevidir ve hiç dalı yoktur. Demek ki 4. adımda yerel açılımların türevini ve $\frac{m_j}{z_i - z_j}$'nin doğrudan toplamlarını alırsak aynı algoritma karmaşık yükler için çalışır. @lem:nyst-translations lemmasının ispatı, kesilen terimlerin türevini de sınırlar. Yarıçapı $R$ olan en küçük bir karede hata, $A = \sum_j |m_j|$ ile, en çok $\frac{2 A c^{-p}}{(c - 1)R}$'dir (@exr:nyst-fast-ellipse). @alg:layr-dirichlet algoritmasının matrisinin bir `x` vektörüyle çarpımı o zaman şu fonksiyondur.
 

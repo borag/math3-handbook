@@ -16,7 +16,7 @@ Sistemler birbirine benzer, ama üç farklı biçimde davranır. Birinci sistemi
 
 Bu üç sayıyı hiçbir şey çözmeden görmenin bir yolu vardır. $z$ birim çemberi bir kez dolansın ve $z^{-1} - 2$, $2 z^{-1} - 1$ ve $2z - 1$ eğrilerini çizin. Birinci eğri 0 noktasının çevresini dolanmaz. İkincisi onu negatif yönde bir kez, üçüncüsü pozitif yönde bir kez dolanır. Sistemin sayısı, tur sayısının eksi işaretlisidir.
 
-Bu, Gohberg-Krein teoreminin bir durumudur ve bu teorem kitabın kilometre taşıdır. Teorem, analitik bir sorunun, kaç çözüm olduğu sorusunun, bir resimden okuyabileceğiniz bir cevabı olduğunu söyler. Yukarıdaki sistemler, yarı doğru üzerindeki bir integral denklemin ayrık biçimidir. Bir integral denklemde bilinmeyen fonksiyon, $u(x) - \int k(x, y) u(y) \, dy = g(x)$'teki gibi, bir integral işaretinin altındadır. Kitap, sayımı bir kare matristeki gibi her zaman 0 olan denklemlerle başlar. Sonra $k$ çekirdeğinin bir tekilliği olduğunda ya da aralığın bir ucu olmadığında ne olduğunu sorar. @fig:n24-chapter-graph yolu gösterir.
+Bu, Gohberg-Krein teoreminin bir durumudur ve bu teorem kitabın kilometre taşıdır. Teorem, analitik bir sorunun, kaç çözüm olduğu sorusunun, bir resimden okuyabileceğiniz bir cevabı olduğunu söyler. Yukarıdaki sistemler, yarı doğru üzerindeki bir integral denkleminin ayrık biçimidir. Bir integral denkleminde bilinmeyen fonksiyon, $u(x) - \int k(x, y) u(y) \, dy = g(x)$'teki gibi, bir integral işaretinin altındadır. Kitap, sayımı bir kare matristeki gibi her zaman 0 olan denklemlerle başlar. Sonra $k$ çekirdeğinin bir tekilliği olduğunda ya da aralığın bir ucu olmadığında ne olduğunu sorar. @fig:n24-chapter-graph yolu gösterir.
 
 ::: figure fig:n24-chapter-graph {fig=n24-front-chapter-graph width=0.95}
 Bu kitabın on iki bölümü, kısa başlıklarıyla, beş kesim için çizilen çerçevelerin içinde. Oklar kısa kalsın diye Kesim V, Kesim IV'ün solunda durur. Boyalı Bölüm 8, 10 ve 11 kilometre taşına götürür. Bir bölümden başka bir bölüme giden ok, ikinci bölümün birinciyi kullandığını söyler. Bir bölüm, kendisine oklardan oluşan bir yolla ulaşılan bölümleri de kullanabilir. Yalnızca, oklardan oluşan başka hiçbir yolun vermediği oklar çizilmiştir. Çoğu zaman önceki bölümün yalnızca birkaç kısmı gerekir. Örneğin kilometre taşı için Bölüm 8'in bir, Bölüm 10'un üç kısmı gerekir.
@@ -24,19 +24,19 @@ Bu kitabın on iki bölümü, kısa başlıklarıyla, beş kesim için çizilen 
 
 ## Neden okumalı
 
-Bir bölgedeki bir diferansiyel denklem, bölgenin her noktasında bir fonksiyon ister. Bir integral denklem olarak yazıldığında çoğu zaman yalnızca sınır üzerinde bir yoğunluk ister. Bölüm 5'te bir elipsin içindeki harmonik bir fonksiyon, kenarındaki 64 sayıdan, içerideki bir noktada $2 \cdot 10^{-11}$ hatayla bulunur. Mühendislerin kanatlar, antenler ve çatlaklar üzerine problemleri integral denklemlerle çözmesinin nedeni budur.
+Bir bölgedeki bir diferansiyel denklem, bölgenin her noktasında bir fonksiyon ister. Bir integral denklemi olarak yazıldığında çoğu zaman yalnızca sınır üzerinde bir yoğunluk ister. Bölüm 5'te bir elipsin içindeki harmonik bir fonksiyon, kenarındaki 64 sayıdan, içerideki bir noktada $2 \cdot 10^{-11}$ hatayla bulunur. Mühendislerin kanatlar, antenler ve çatlaklar üzerine problemleri integral denklemleriyle çözmesinin nedeni budur.
 
-Öteki neden teorinin kendisidir. Fredholm'ün 1903 tarihli makalesi, bir integral denklemin sonlu boyutlu bir doğrusal sistem gibi davrandığını gösterdi ve fonksiyonel analiz onunla başladı. Böyle davranmayan denklemler indeksi verdi; bu, hem analizin hem de topolojinin hesapladığı bir sayının erken bir örneğidir.
+Öteki neden teorinin kendisidir. Fredholm'ün 1903 tarihli makalesi, bir integral denkleminin sonlu boyutlu bir doğrusal sistem gibi davrandığını gösterdi ve fonksiyonel analiz onunla başladı. Böyle davranmayan denklemler indeksi verdi; bu, hem analizin hem de topolojinin hesapladığı bir sayının erken bir örneğidir.
 
 Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
-- başlangıç ya da sınır değerleri olan bir diferansiyel denklemi bir integral denkleme dönüştürmek ve onun birinci türden mi, ikinci türden mi olduğunu söylemek;
+- başlangıç ya da sınır değerleri olan bir diferansiyel denklemi bir integral denklemine dönüştürmek ve onun birinci türden mi, ikinci türden mi olduğunu söylemek;
 - bir Volterra denkleminin rezolvent çekirdeğini yazmak ve çözümünün sınırlı kalıp kalmadığına bir Laplace dönüşümünden karar vermek;
 - bir Fredholm determinantını hesaplamak ve özdeğerleri onun sıfırlarından okumak;
 - bir çekirdeğin tekil değerlerinin ne kadar hızlı azaldığını ve bunun birinci tür bir denklem için ne anlama geldiğini söylemek;
 - Abel denklemini ters çevirmek ve bir fonksiyonu doğrular üzerindeki integrallerinden bulmak;
 - pürüzsüz bir bölgede Dirichlet ve Neumann problemlerini, bölgenin sınırı üzerindeki bir yoğunlukla çözmek;
-- bir Cauchy integralinin sınır değerlerini bulmak ve bir tekil integral denklemi kapalı biçimde çözmek;
+- bir Cauchy integralinin sınır değerlerini bulmak ve bir tekil integral denklemini kapalı biçimde çözmek;
 - skaler bir Riemann-Hilbert problemini çözmek ve çözümlerini tek bir dolanım sayısından saymak;
 - bir sembolü çarpanlarına ayırmak ve yarı doğru üzerinde bir denklemi çözmek;
 - Szegő'nün Toeplitz determinantları üzerine iki limit teoremini ve Gohberg-Krein teoremini ispatlamak;
@@ -46,13 +46,13 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
 Kitap, yüksek lisansın ilk ya da ikinci yılında olan ve N7 Fonksiyonel Analiz ile N8 Fourier Analizi kitaplarını bitirmiş öğrenciler içindir. Kendi kendine öğrenen yetişkinler için de yazılmıştır. Bir sınır elemanları programı kullanan mühendisler, onun neden çalıştığını görmek için aşağıdaki “Laplace denklemi için bir çözücü” yolunu izleyebilir. Daha sonraki iki cilt bu kitabın üzerine kurulur; biri karmaşık bölgede diferansiyel denklemler, öteki ters problemler üzerinedir.
 
-İntegral denklemler hakkında hiçbir şey bilmeniz gerekmez. Önceki kitapların şu parçalarına ihtiyacınız vardır.
+İntegral denklemleri hakkında hiçbir şey bilmeniz gerekmez. Önceki kitapların şu parçalarına ihtiyacınız vardır.
 
 - N7'den: Hilbert uzayları ve sınırlı operatörler üzerine Bölüm 2 ve 3, düzgün sınırlar ve sınırlı tersler üzerine Bölüm 5 ve spektrum üzerine Bölüm 8. Kısım 9.2-9.8 kompakt operatörler ve indeks üzerinedir. Kısım 10.2-10.7 spektral teorem ve tekil değerler, Kısım 11.2-11.4 Banach cebirleri üzerinedir.
 - N8'den: Fourier serileri üzerine Kısım 1.3-1.7, 2.4-2.6, 3.2 ve 3.3 ile Fourier dönüşümü üzerine Kısım 5.2, 5.3 ve 5.6. Ayrıca Plancherel teoremi ve Hilbert dönüşümü üzerine Kısım 6.3 ve 6.6.
 - N5'ten: dolanım sayıları üzerine Kısım 3.6 ve 3.7, Cauchy formülü üzerine Bölüm 4 ve rezidüler ile argüman ilkesi üzerine Bölüm 5-7. Kısım 8.2-8.4 harmonik fonksiyonlar üzerinedir. Tam fonksiyonlar üzerine Kısım 11.5-11.7, Bölüm 2 ve 10'da; gama ve beta fonksiyonları üzerine Kısım 12.5, Bölüm 1 ve 4'te gerekir.
 - N2'den: eğrilik üzerine Kısım 3.4, ters ve kapalı fonksiyonlar üzerine Kısım 8.3 ve 8.5, açı ve dolanım sayısı üzerine Kısım 12.6 ve Green teoremi üzerine Bölüm 13.
-- N3'ten: ilk integral denklemin çözüldüğü, büzülmeler üzerine Bölüm 8. Ayrıca Arzelà-Ascoli teoremi üzerine Bölüm 10 ve polinomlarla yaklaşım üzerine Bölüm 14. Lebesgue integrali, N7'nin kullandığı biçimde, hemen her sayfada kullanılır.
+- N3'ten: ilk integral denkleminin çözüldüğü, büzülmeler üzerine Bölüm 8. Ayrıca Arzelà-Ascoli teoremi üzerine Bölüm 10 ve polinomlarla yaklaşım üzerine Bölüm 14. Lebesgue integrali, N7'nin kullandığı biçimde, hemen her sayfada kullanılır.
 - A2'den: bir matrisin üçgensel biçimi üzerine Kısım 9.1.
 - N1'den: hatanın açılımıyla birlikte yamuk kuralı ve Simpson kuralı üzerine Kısım 13.5 ve 13.6. Bunlar yalnızca Bölüm 12 için gerekir.
 

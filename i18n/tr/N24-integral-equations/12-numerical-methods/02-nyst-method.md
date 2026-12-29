@@ -72,7 +72,7 @@ Birinci adım, çekirdeğin $n^2$ değerine ve yaklaşık $\frac13 n^3$ çarpmay
 
 $I - A$ matrisi aynı zamanda @alg:fdet-matrix algoritmasının matrisidir. Demek ki tek bir yok etme hem çözümü hem de $D$ determinantının bir yaklaşımını verir. Yöntem, N7'nin ispatsız kullandığı @alg:fred-nystrom algoritmasıdır. Madde 4, sistemin denklem kadar iyi koşullu olduğunu söyler: $\lVert K_n \rVert$ ile $\lVert (I - K_n)^{-1} \rVert$ sınırlı kalırsa matrislerin koşul sayıları da sınırlı kalır. Kısım 1'in çekirdeği ve 1'den 64'e kadar adımlı yamuk kuralı için maksimum normundaki koşul sayıları 5.0 ile 6.8 arasındadır.
 
-Planlanan Rastgeleleştirilmiş Sayısal Doğrusal Cebir cildi, Nyström'ün adını başka bir yöntem için kullanır. Orada büyük bir matrisin yerine, onun birkaç sütunundan yapılmış düşük ranklı bir matris konur.
+Planlanan Rastgele Sayısal Doğrusal Cebir cildi, Nyström'ün adını başka bir yöntem için kullanır. Orada büyük bir matrisin yerine, onun birkaç sütunundan yapılmış düşük ranklı bir matris konur.
 
 ## Operatörler normda yakınsamaz
 

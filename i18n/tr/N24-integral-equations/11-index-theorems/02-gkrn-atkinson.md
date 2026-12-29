@@ -45,7 +45,7 @@ $I - BA$ ve $I - AB$ kompaktsa eşlenikleri $I - A^* B^*$ ve $I - B^* A^*$ da ko
 $H$ sonsuz boyutlu bir Hilbert uzayı ve $\mathcal{K}$, $H$ üzerindeki kompakt operatörlerin kümesi olsun. Bu küme, $B(H)$'nin kapalı iki yanlı bir idealidir (@prop:fred-ideal). Demek ki tam sayılarla modulo $n$ hesap yaptığımız gibi, operatörlerle hesap yapıp kompakt farkları göz ardı edebiliriz.
 
 ::: definition def:gkrn-calkin (Calkin cebiri) {lean="none: Mathlib has the quotient of a normed ring by a closed ideal, but no name for this algebra"}
-$B(H) / \mathcal{K}$ bölümüne $H$'nin **Calkin cebiri** (Calkin algebra) denir. $A$'nın sınıfı için $[A] = A + \mathcal{K}$ yazarız. İşlemler $[A] + [B] = [A + B]$, $[A][B] = [AB]$ ve $[A]^* = [A^*]$'dır, norm ise bölüm normudur (@def:bsp-quotient-norm):
+$B(H) / \mathcal{K}$ bölüm cebirine $H$'nin **Calkin cebiri** (Calkin algebra) denir. $A$'nın sınıfı için $[A] = A + \mathcal{K}$ yazarız. İşlemler $[A] + [B] = [A + B]$, $[A][B] = [AB]$ ve $[A]^* = [A^*]$'dır, norm ise bölüm normudur (@def:bsp-quotient-norm):
 $$ \lVert [A] \rVert = \inf_{K \in \mathcal{K}} \lVert A + K \rVert . $$ {#eq:gkrn-calkin-norm}
 :::
 

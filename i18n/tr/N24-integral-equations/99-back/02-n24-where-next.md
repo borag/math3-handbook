@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Artık bir integral denklemi, kapalı bir biçim varsa kapalı biçimde, yoksa hatası bilinen bir programla çözebilirsiniz. Bir denklemi çözmeden önce kaç çözümü olduğunu söyleyebilirsiniz ve zor durumlarda bu sayıyı bir eğriden okursunuz. Bu beceriler birkaç yol açar.
+Artık bir integral denklemini, kapalı bir biçim varsa kapalı biçimde, yoksa hatası bilinen bir programla çözebilirsiniz. Bir denklemi çözmeden önce kaç çözümü olduğunu söyleyebilirsiniz ve zor durumlarda bu sayıyı bir eğriden okursunuz. Bu beceriler birkaç yol açar.
 
 ## Karmaşık Bölgede Diferansiyel ve Fark Denklemleri
 
@@ -34,7 +34,7 @@ Kısım 6.6, $S$ operatörünün pürüzsüz bir eğrinin $L^2$'si üzerinde sı
 
 ## Özel Fonksiyonlar, Asimptotik ve Yaklaşım
 
-Gama fonksiyonu, Chebyshev polinomları ve $E_1$ üstel integrali, bir denklemin onlara ihtiyaç duyduğu yerlerde ortaya çıktı. Bu başlığı taşıyan N23 cildi bu fonksiyonları, Laplace, Mellin ve Hankel dönüşümleriyle birlikte ele alır. Onda Abel denklemi de kesirli integraller tarafından ele alınır. N23 için N4 ve N8 gerekir.
+Gama fonksiyonu, Chebyshev polinomları ve $E_1$ üstel integrali, bir denklemin onlara ihtiyaç duyduğu yerlerde ortaya çıktı. Bu başlığı taşıyan N23 cildi bu fonksiyonları, Laplace, Mellin ve Hankel dönüşümleriyle birlikte ele alır. Onda Abel denklemi de kesirli integraller açısından ele alınır. N23 için N4 ve N8 gerekir.
 
 ## Harmonik Ölçü ve Doğrultulabilirlik
 
@@ -56,7 +56,7 @@ Büyük bir rastgele matrisin bir aralıkta hiç özdeğeri olmaması olasılı�
 
 C1 Sayısal Analiz'de Bölüm 12'nin kuadratür kuralları ve onların hataları vardır. C3 Sayısal Doğrusal Cebir'de, Nyström yönteminin verdiği yoğun sistemler için yöntemler vardır. C6 Sinyal İşleme'de sonlu Toeplitz sistemleri, öngörü ve örneklenmiş verilerle tomografi vardır.
 
-## Rastgeleleştirilmiş Sayısal Doğrusal Cebir
+## Rastgele Sayısal Doğrusal Cebir
 
 Bir çekirdek matrisinin birbirinden uzak iki nokta kümesine ait bir bloğunun rankı, küçük bir hata dışında, küçüktür. Kısım 12.8'deki hızlı çokkutup yöntemi bunu formüllerle kullanır. Bu başlığı taşıyan planlanan C26 cildi böyle yaklaşımları matrisin rastgele örneklerinden bulur. C26 için C3 ve P8 gerekir.
 
