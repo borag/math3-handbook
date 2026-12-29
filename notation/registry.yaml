@@ -273,6 +273,9 @@ symbols:
     concept: identity-matrix
     volume: A1
     local:
+      - scope: G24/05-triangle-circles
+        meaning: 'the excentre opposite A, the centre of the excircle opposite A, as I_a; also I_b and I_c'
+        concept: excentre
       - scope: C8/10-liouville-arnold
         meaning: the action variable I_j, the integral of p dq over gamma_j, divided by 2 pi
       - scope: A7/13-groebner-bases
@@ -8923,6 +8926,9 @@ symbols:
     concept: hyperbolic-reflection
     volume: G2
     local:
+      - scope: G24/05-triangle-circles
+        meaning: 'the radius of the excircle opposite A, as r_a; also r_b and r_c'
+        concept: excircle
       - meaning: the reflection x to x - 2 B(x, v)/B(v, v) v of a symmetric bilinear form B in an anisotropic vector v, as r_v
         scope: G2/12-erlangen
       - scope: G5/06-singular-homology
@@ -22352,6 +22358,11 @@ symbols:
   - latex: '\operatorname{pow}(., .)'
     meaning: 'the power |OP|^2 - \rho^2 of a point P with respect to a circle with centre O and radius \rho, as \operatorname{pow}(P, \Gamma)'
     concept: power-of-a-point
+    volume: G24
+  # G24 Olympiad Geometry, Chapter 4
+  - latex: '[ABC]'
+    meaning: 'the signed area of the triangle ABC, positive when A, B, C run counterclockwise'
+    concept: signed-area-of-triangle
     volume: G24
   # D13 Posets, Lattices and Matroids, Chapter 1
   - latex: '. \lessdot .'

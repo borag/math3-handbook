@@ -12,7 +12,9 @@ chapters:
   - 01-directed-angles
   - 02-angle-chasing
   - 03-radical-axis
+  - 04-ceva-menelaus
+  - 05-triangle-circles
 source: content/G24-olympiad-geometry/volume.yaml
-source_hash: "d195b7ea"
+source_hash: "53a923a4"
 translator: agent
 reviewed_by: ""
