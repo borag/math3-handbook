@@ -14,7 +14,9 @@ chapters:
   - 03-radical-axis
   - 04-ceva-menelaus
   - 05-triangle-circles
+  - 06-homothety-spiral
+  - 07-lengths-sines
 source: content/G24-olympiad-geometry/volume.yaml
-source_hash: "53a923a4"
+source_hash: "266efa2a"
 translator: agent
 reviewed_by: ""

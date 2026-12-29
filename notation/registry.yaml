@@ -273,6 +273,9 @@ symbols:
     concept: identity-matrix
     volume: A1
     local:
+      - scope: G24/06-homothety-spiral
+        meaning: 'the inner centre of similitude of the circles omega_i and omega_j, as I_{ij}; I_a stays the excentre opposite A'
+        concept: centre-of-similitude
       - scope: G24/05-triangle-circles
         meaning: 'the excentre opposite A, the centre of the excircle opposite A, as I_a; also I_b and I_c'
         concept: excentre
@@ -914,6 +917,9 @@ symbols:
     concept: eigenspace
     volume: A1
     local:
+      - scope: G24/06-homothety-spiral
+        meaning: 'the outer centre of similitude of the circles omega_i and omega_j, as E_{ij}'
+        concept: centre-of-similitude
       - scope: N12/12-scattering
         meaning: the energy E_r of a resonance, the real part of the pole
       - scope: C4/10-proximal-methods
@@ -12761,6 +12767,9 @@ symbols:
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
     local:
+      - scope: G24/06-homothety-spiral
+        meaning: 'the Nagel point of a triangle ABC, as N_a'
+        concept: nagel-point
       - scope: C5/08-mixture-models
         meaning: the soft count N_j of component j, the sum of its responsibilities
       - scope: N11/09-de-giorgi-nash-moser
@@ -19466,6 +19475,9 @@ symbols:
     meaning: 'the oriented excess of a set E in the ball B(x, r) for the unit vector \nu, as \mathbf{e}(E; x, r, \nu)'
     concept: epsilon-regularity-theorem
     volume: N20
+    local:
+      - scope: G24/07-lengths-sines
+        meaning: 'the unit vector (\cos\theta, \sin\theta) at the angle \theta, as \mathbf{e}(\theta)'
   - latex: '\Theta_\infty(.)'
     meaning: 'the density at infinity of the boundary of a perimeter minimizer E in the whole space, as \Theta_\infty(E)'
     concept: minimizing-cone
@@ -19761,6 +19773,9 @@ symbols:
         meaning: 'the chance given the data, for draws from the empirical law'
       - scope: P7/07-empirical-processes
         meaning: 'the outer probability of an event, as P^*(A)'
+      - scope: G24/07-lengths-sines
+        meaning: 'the isogonal conjugate of a point P off the side lines of a triangle, as P^*'
+        concept: isogonal-conjugate
   - latex: 'P_\theta^T'
     meaning: 'the law of the statistic T under P_\theta'
     volume: P7
