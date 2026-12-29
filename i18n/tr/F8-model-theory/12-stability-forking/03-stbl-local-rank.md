@@ -32,7 +32,7 @@ $R_\varphi(\theta)$ rankı, $\theta$'nın yüksekliği $h$ olan bir φ-ağacın�
 $(\mathbb{Z}, <)$ içinde $x < y$ formülü için yüksekliği $3$ olan bir φ-ağacı. Her sorunun altında sol ayrıt “evet”, sağ ayrıt “hayır” demektir. Son satır her yol için bir çözüm gösterir. İşaretli yol $x = 6$'ya aittir. Resim tek bir ağaç gösterir. Başka soruları olan başka ağaçlar da vardır.
 :::
 
-Şekildeki ağaç, $1$ ile $8$ arasında bir sayıyı ikiye bölerek arar. Aynı yöntem her merdiven için işler. $a_1, \dots, a_n$ ve $b_1, \dots, b_n$, uzunluğu $n = 2^h$ olan bir merdiven olsun. Önce $b_{n/2 + 1}$'i sorun. Cevap, $a_i$'lerin ilk yarısı için “evet”, ikinci yarısı için “hayır”dır. Yarılarda sürdürün. Demek ki sıra özelliği taşıyan bir formülün rankı $\infty$'dur. Öbür yön bir sonraki teoremin bir parçasıdır.
+Şekildeki ağaç, $1$ ile $8$ arasında bir sayıyı ikiye bölerek arar. Aynı yöntem her merdiven için işler. $a_1, \dots, a_n$ ve $b_1, \dots, b_n$, uzunluğu $n = 2^h$ olan bir merdiven olsun. Önce $b_{n/2 + 1}$'i sorun. Cevap, $a_i$'lerin ilk yarısı için “evet”, ikinci yarısı için “hayır”dır. Yarılarda sürdürün. Demek ki sıralama özelliği taşıyan bir formülün rankı $\infty$'dur. Öbür yön bir sonraki teoremin bir parçasıdır.
 
 ::: example ex:stbl-local-ranks (Küçük ranklar)
 $\varphi$, sonsuz bir kümede $x = y$ olsun. Bir sorunun iki cevabı da olabilir, dolayısıyla $R_\varphi(x = x) \geq 1$'dir. $x = b$ cevabından sonra hiçbir sorunun mümkün iki cevabı yoktur. Demek ki rank $1$'dir. Aynı akıl yürütme, en az iki sınıfı olan bir denklik bağıntısı için $1$ rankını verir: $x \mathrel{E} b$'den sonra $x$'in sınıfı bilinir.
@@ -84,7 +84,7 @@ $$ \varphi(x, b) \in p \quad \text{ancak ve ancak} \quad \mathfrak{M} \models \d
 $\delta$ formülü $p$'nin bir *tanımı*dır. Teoremi bir çember boyunca dönerek ispatlarız. @fig:stbl-circle yolu gösterir ve her adımın aracını adlandırır.
 
 ::: figure fig:stbl-circle {fig=f8-stbl-circle width=0.95}
-@thm:stbl-equivalents teoreminin ispatı. Her ok kendi adımının aracını taşır. Resim, sıra özelliğinden ikiye bölerek bir ağaca giden doğrudan yolu göstermez.
+@thm:stbl-equivalents teoreminin ispatı. Her ok kendi adımının aracını taşır. Resim, sıralama özelliğinden ikiye bölerek bir ağaca giden doğrudan yolu göstermez.
 :::
 
 ::: proof {of=thm:stbl-equivalents}
@@ -98,7 +98,7 @@ $\Sigma$'nın sonlu bir parçası, bir $h$ için, yalnızca uzunluğu en çok $h
 
 *4'ten 5'e.* $p \in S_\varphi(A)$ olsun. $p$'nin sonlu sayıda formülünün $\theta$ tümel evetlemelerini ele alın. $x = x$ formülü boş tümel evetlemedir. Her $\theta$'nın bir çözümü vardır ve $R_\varphi(\theta) \leq R_\varphi(x = x)$ sonludur. $h = R_\varphi(\theta)$ olabildiğince küçük olacak biçimde $\theta$'yı seçin ve $\delta(y)$, “$\theta(x) \wedge \varphi(x, y)$'nin yüksekliği $h$ olan bir φ-ağacı vardır” $\mathcal{L}(A)$-formülü olsun. $b$, $A$ içinde bir sıralı olsun. $\varphi(x, b) \in p$ ise $\theta \wedge \varphi(x, b)$ yine $p$'nin formüllerinin bir tümel evetlemesidir. Demek ki rankı en az $h$'dir ve $\delta(b)$ doğrudur. $\neg \varphi(x, b) \in p$ ise aynı nedenle $\theta \wedge \neg \varphi(x, b)$'nin yüksekliği $h$ olan bir φ-ağacı vardır. $\delta(b)$ doğru olsaydı, $b$ kökünün altındaki iki ağaç $\theta$ için yüksekliği $h + 1$ olan bir ağaç verirdi. Bu bir çelişkidir, dolayısıyla $\delta(b)$ yanlıştır.
 
-*5'ten 1'e.* $\varphi$ sıra özelliği taşısın. @lem:stbl-staircases gereğince bir $\mathfrak{M}$ modeli ve $q \in \mathbb{Q}$ için $a_q b_q$ sıralılarından oluşan, $\varphi(a_q, b_r)$'nin ancak ve ancak $q < r$ ise doğru olduğu ayırt edilemez bir dizi vardır. $A$, bütün $b_q$'ların bileşenlerinin kümesi olsun. $\sqrt{2}$'deki kesimin φ-tipini alırız.
+*5'ten 1'e.* $\varphi$ sıralama özelliği taşısın. @lem:stbl-staircases gereğince bir $\mathfrak{M}$ modeli ve $q \in \mathbb{Q}$ için $a_q b_q$ sıralılarından oluşan, $\varphi(a_q, b_r)$'nin ancak ve ancak $q < r$ ise doğru olduğu ayırt edilemez bir dizi vardır. $A$, bütün $b_q$'ların bileşenlerinin kümesi olsun. $\sqrt{2}$'deki kesimin φ-tipini alırız.
 $$ \{\varphi(x, b_r) : r > \sqrt{2}\} \cup \{\neg \varphi(x, b_r) : r < \sqrt{2}\} $$
 kümesi sonlu sağlanabilirdir: sonlu sayıda $r$ için, bunların $\sqrt{2}$'den büyük olanlarından küçük ve $\sqrt{2}$'den küçük olanlarından büyük bir $q$ rasyonel sayısıyla $a_q$'yu alın. Demek ki küme bir $p \in S_\varphi(A)$'nın içindedir. $\delta(y)$'nin $p$'yi tanımladığını varsayalım. Parametreleri, sonlu sayıda $b_{q_1}, \dots, b_{q_m}$ sıralısının bileşenleridir. Hiçbir $q_i$, $r$'den $s$'ye aralıkta olmayacak biçimde $r < \sqrt{2} < s$ rasyonel sayılarını seçin. O zaman $r$ ve $s$'nin $q_1, \dots, q_m$'ye göre konumu aynıdır. Dizi ayırt edilemezdir, dolayısıyla $\delta(b_r)$ ancak ve ancak $\delta(b_s)$ doğruysa doğrudur. Ama $\varphi(x, b_s) \in p$ ve $\varphi(x, b_r) \notin p$'dir. Bu bir çelişkidir.
 :::

@@ -11,7 +11,7 @@ Morley teoremi sayılamaz modellerden söz eder. İspatı sayılabilir olanlar h
 ## Sayılabilir modeller
 
 ::: corollary cor:mcat-countable-models (En çok sayılabilir sayıda sayılabilir model)
-Sayılamaz kategorik bir teorinin izomorfizma farkıyla en çok $\aleph_0$ sayılabilir modeli vardır.
+Sayılamaz kardinallerde kategorik bir teorinin izomorfizma farkıyla en çok $\aleph_0$ sayılabilir modeli vardır.
 :::
 
 ::: proof
@@ -21,7 +21,7 @@ Sayılamaz kategorik bir teorinin izomorfizma farkıyla en çok $\aleph_0$ sayı
 $\mathbb{Q}$ üzerindeki vektör uzayları $\aleph_0$ sayılabilir modelin ortaya çıkabildiğini, sonsuz kümeler de tek bir model olabildiğini gösterir. Boyutun daha dikkatli bir incelemesi başka bir şeyin olanaklı olmadığını gösterir.
 
 ::: theorem thm:mcat-one-or-all (Bir ya da sonsuz sayıda)
-Sayılamaz kategorik bir teorinin, izomorfizma farkıyla, ya tam olarak bir sayılabilir modeli ya da tam olarak $\aleph_0$ sayılabilir modeli vardır. [@baldwinlachlan1971; @kruckman2022]
+Sayılamaz kardinallerde kategorik bir teorinin, izomorfizma farkıyla, ya tam olarak bir sayılabilir modeli ya da tam olarak $\aleph_0$ sayılabilir modeli vardır. [@baldwinlachlan1971; @kruckman2022]
 :::
 
 Bunu ispatlamıyoruz. Güçlük parametrelerdedir. Sayılabilir bir model $a$'nın birçok $a'$ kopyasını içerebilir ve farklı kopyalar için $\dim(\mathfrak{M}, a')$ sayıları farklı olabilir. Demek ki farklı boyutlar hemen farklı modeller vermez. Güçlü minimal formülün parametresi yoksa bu güçlük ortadan kalkar ve bu durumu @exr:mcat-infinitely-many ispatlar.
@@ -40,7 +40,7 @@ Sayılabilir bir dil için bu, Morley teoremidir. Genel olarak ispat “$T$ ω-k
 
 ## Hangi güçlü minimal kümeler vardır?
 
-Her sayılamaz kategorik teori güçlü minimal bir kümeye dayanır. Bu yüzden güçlü minimal kümeleri tanımak isteriz. Bu ciltteki örnekler üç türdendir.
+Her sayılamaz kardinallerde kategorik teori güçlü minimal bir kümeye dayanır. Bu yüzden güçlü minimal kümeleri tanımak isteriz. Bu ciltteki örnekler üç türdendir.
 
 1. Sonsuz bir kümede ya da $(\mathbb{Z}, S)$ içinde bir $X$ kümesinin kapanışı, elemanlarının kapanışlarının birleşimidir.
 2. Bir vektör uzayında kapanış doğrusal gerendir.
@@ -58,7 +58,7 @@ Başka bir yönde birinci mertebeden mantık korunur ve kategorik olsun olmasın
 
 ::: check chk:mcat-beyond
 
-1. $T$, tam olarak bir sayılabilir modeli olan sayılamaz kategorik bir teori olsun. $T$ hangi büyüklüklerde kategoriktir?
-2. Sayılabilir bir dildeki tam bir teorinin tam olarak üç sayılabilir modeli vardır. Bu teori sayılamaz kategorik olabilir mi?
+1. $T$, tam olarak bir sayılabilir modeli olan sayılamaz kardinallerde kategorik bir teori olsun. $T$ hangi büyüklüklerde kategoriktir?
+2. Sayılabilir bir dildeki tam bir teorinin tam olarak üç sayılabilir modeli vardır. Bu teori sayılamaz kardinallerde kategorik olabilir mi?
 3. $K$, $\aleph_1$ elemanlı bir cisim olsun. $K$ üzerinde, $\aleph_1$ büyüklüğünde, izomorfizma farkıyla kaç vektör uzayı vardır? Bu, @thm:mcat-shelah ile çelişir mi?
 :::

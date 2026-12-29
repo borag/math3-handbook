@@ -26,9 +26,9 @@ $G$, ω-kararlı bir teorinin bir modelinde tanımlanabilir bir grup olsun.
 
 *Madde 2.* Madde 1 gereğince her adım ya rankı düşürür ya da rankı korur ve dereceyi düşürür. Ordinallerin sonsuz bir azalan dizisi olmadığından rank sonlu kez düşebilir. Son düşüşten sonra derece sonlu kez düşer.
 
-*Madde 3.* Hiçbir sonlu alt ailenin kesişimi ailenin kesişimiyle aynı değilse, ailede $H_1, H_2, \dots$'yi, her $k$ için $H_1 \cap \dots \cap H_{k+1}$, $H_1 \cap \dots \cap H_k$'nin öz alt grubu olacak biçimde seçebiliriz. Bu, madde 2 ile çelişir.
+*Madde 3.* Hiçbir sonlu alt ailenin kesişimi ailenin kesişimiyle aynı değilse, ailede $H_1, H_2, \dots$'yi, her $k$ için $H_1 \cap \dots \cap H_{k+1}$, $H_1 \cap \dots \cap H_k$'nin has alt grubu olacak biçimde seçebiliriz. Bu, madde 2 ile çelişir.
 
-*Madde 4.* $f$, $f(G)$ üzerine tanımlanabilir, birebir örten bir dönüşüm olduğundan $f(G)$ alt grubunun rankı ve derecesi $G$'ninkilerdir. Madde 1 gereğince öz alt grup değildir.
+*Madde 4.* $f$, $f(G)$ üzerine tanımlanabilir, birebir örten bir dönüşüm olduğundan $f(G)$ alt grubunun rankı ve derecesi $G$'ninkilerdir. Madde 1 gereğince has alt grup değildir.
 :::
 
 @fig:morr-groups duran bir zinciri gösterir. 4. madde gereğince $(\mathbb{Z}, +)$ grubu ω-kararlı değildir, çünkü $x \mapsto 2x$ birebirdir ve örten değildir.
@@ -88,7 +88,7 @@ Sağ yan, parametreleri $\theta$'nınkiler olan, $b$ hakkında bir formüldür, 
 :::
 
 ::: proposition prop:morr-connected-degree (Bağlantılı grupların derecesi 1'dir)
-$G$, ω-kararlı bir teorinin bir modelinde tanımlanabilir bağlantılı bir grup olsun. O zaman $\operatorname{MD}(G) = 1$ olur. Demek ki her tanımlanabilir $G$ grubu için $\operatorname{MD}(G)$ derecesi, $\operatorname{MD}(G^\circ)$ ile $G^\circ$'nin indeksinin çarpımıdır; bu da o indekstir.
+$G$, ω-kararlı bir teorinin bir modelinde tanımlanabilir anlamda bağlantılı bir grup olsun. O zaman $\operatorname{MD}(G) = 1$ olur. Demek ki her tanımlanabilir $G$ grubu için $\operatorname{MD}(G)$ derecesi, $\operatorname{MD}(G^\circ)$ ile $G^\circ$'nin indeksinin çarpımıdır; bu da o indekstir.
 :::
 
 ::: proof

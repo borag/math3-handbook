@@ -51,7 +51,7 @@ $T$, sonsuz modelleri olan tam bir teori olsun. Aşağıdakiler denktir.
 
 *3'ten 4'e.* $\kappa = 2^{\lvert \mathcal{L} \rvert}$ olsun. $\lvert A \rvert \leq \kappa$ ise, @prop:crd-power-laws ve @thm:crd-hessenberg gereğince $\lvert S_1(A) \rvert \leq \kappa^{\lvert \mathcal{L} \rvert} = 2^{\lvert \mathcal{L} \rvert \cdot \lvert \mathcal{L} \rvert} = \kappa$ olur.
 
-*4'ten 1'e.* $\varphi(x, y)$ sıra özelliği taşısın ve $\kappa$ herhangi bir sonsuz kardinal olsun. $\lvert A \rvert \leq \kappa$ olan ve üzerinde $\kappa$'dan çok tip bulunan bir $A$ kümesi buluruz.
+*4'ten 1'e.* $\varphi(x, y)$ sıralama özelliği taşısın ve $\kappa$ herhangi bir sonsuz kardinal olsun. $\lvert A \rvert \leq \kappa$ olan ve üzerinde $\kappa$'dan çok tip bulunan bir $A$ kümesi buluruz.
 
 $\mu$, $2^\mu > \kappa$ olan en küçük kardinal olsun. O zaman $\mu$ sonsuzdur, $\mu \leq \kappa$'dır ve her $\alpha < \mu$ için $2^{\lvert \alpha \rvert} \leq \kappa$'dır. $I$, bütün $f \colon \mu \to \{0, 1\}$ fonksiyonlarının kümesi olsun. Onu bir sözlükteki kelimeler gibi sıralarız: farklı oldukları ilk $\alpha$ yerinde $f(\alpha) = 0$ ve $g(\alpha) = 1$ ise $f < g$'dir. $D$, $I$'nın, bir $\alpha < \mu$ yerinden sonra hep $0$ olan fonksiyonlarının kümesi olsun. Her $\alpha$ için bunlardan en çok $2^{\lvert \alpha \rvert} \leq \kappa$ tane vardır, dolayısıyla $\lvert D \rvert \leq \mu \cdot \kappa = \kappa$ olur.
 
@@ -76,7 +76,7 @@ $\varphi(x, y)$, $T$'nin kararlı bir formülü olsun, $\mathfrak{M} \preccurlye
 @prop:stbl-boolean önermesinin 1. maddesi gereğince $\varphi^*(y, x)$ karşıt formülü kararlıdır. $e$ sıralısı $M$ üzerinde bir $p$ $\varphi^*$-tipini gerçekler. Bu tip $\varphi^*(y, a)$'yı ancak ve ancak $\mathfrak{N} \models \varphi(a, e)$ ise içerir. @thm:stbl-equivalents teoreminin 5. maddesi gereğince, $\varphi^*(y, a) \in p$'nin ancak ve ancak $\mathfrak{M} \models \delta(a)$ ise geçerli olduğu bir $\delta(x)$ $\mathcal{L}(M)$-formülü vardır. Demek ki $\delta$ kümeyi tanımlar.
 :::
 
-$(\mathbb{Q}, <) \preccurlyeq (\mathbb{R}, <)$ içinde $x < \sqrt{2}$ formülü, $\sqrt{2}$'nin altındaki rasyonel sayıları keser. Bu küme $\mathbb{Q}$ içinde tanımlanabilir değildir. Eleme gereğince (@thm:dfn-dlo-qe) $\mathbb{Q}$'nun tanımlanabilir bir alt kümesi, noktaların ve uçları $\mathbb{Q} \cup \{-\infty, \infty\}$ içinde olan aralıkların sonlu bir birleşimidir. Demek ki sonuç, sıra özelliği taşıyan formüller için geçerli değildir.
+$(\mathbb{Q}, <) \preccurlyeq (\mathbb{R}, <)$ içinde $x < \sqrt{2}$ formülü, $\sqrt{2}$'nin altındaki rasyonel sayıları keser. Bu küme $\mathbb{Q}$ içinde tanımlanabilir değildir. Eleme gereğince (@thm:dfn-dlo-qe) $\mathbb{Q}$'nun tanımlanabilir bir alt kümesi, noktaların ve uçları $\mathbb{Q} \cup \{-\infty, \infty\}$ içinde olan aralıkların sonlu bir birleşimidir. Demek ki sonuç, sıralama özelliği taşıyan formüller için geçerli değildir.
 
 ::: example ex:stbl-curve-type (Boyutla bir tanım)
 $\mathbb{C}$ cisminde $x = (x_1, x_2)$ ile çalışın ve $\varphi(x, z)$, $x_1 x_2 = z$ olsun. $C \subseteq \mathbb{C}^2$ derecesi $1$ olan tanımlanabilir bir küme olsun ve $p$, $\mathbb{C}$ üzerinde, $C$'yi içeren ve rankı $C$'nin rankı olan tip olsun. @prop:morr-type-formula önermesinin 1. maddesi gereğince böyle tam olarak bir tip vardır. Bu tip $\varphi(x, c)$'yi ancak ve ancak $C$'nin $x_1 x_2 = c$ olan parçasının rankı $C$'ninkiyle aynıysa içerir. Bu, her durumda tanımı verir.

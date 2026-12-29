@@ -80,11 +80,11 @@ Bu, @thm:mcat-baldwin-lachlan teoreminin “1'den 3'e” kısmıdır.
 @ex:mcat-group-four örneğinde $D$ kümesi, $\mathbb{F}_2$ üzerinde bir vektör uzayı olan $\{x : 2x = 0\}$ alt grubudur ve boyutu, grubun bütününün bir tabanının büyüklüğüdür. Bir modelin büyüklüğü tabanınınkiyle aynıdır, dolayısıyla burada teori $\aleph_0$'da da kategoriktir.
 :::
 
-Teorem öbür yönde de bir test verir. Sayılabilir bir dilde tam bir teorinin sayılamaz kategorik olmadığını göstermek için bir Vaught çifti ya da bir sayılabilir küme üzerinde sayılamaz sayıda tip bulmak yeter. Hiçbir sayılamaz modeli saymak gerekmez.
+Teorem öbür yönde de bir test verir. Sayılabilir bir dilde tam bir teorinin sayılamaz kardinallerde kategorik olmadığını göstermek için bir Vaught çifti ya da bir sayılabilir küme üzerinde sayılamaz sayıda tip bulmak yeter. Hiçbir sayılamaz modeli saymak gerekmez.
 
 ::: check chk:mcat-theorem
 
 1. @lem:mcat-dimension-decides ispatı Vaught çifti olmadığını nerede kullanır? Bütün yerleri bulun.
 2. “2'den 3'e” ispatında $\mathfrak{M}$'nin $\mathfrak{N}$ içine ve $\mathfrak{N}$'nin $\mathfrak{M}$ içine elemanter olarak gömülmesi neden yetmez?
-3. $T$ sayılamaz kategorik olsun ve $\mathfrak{M} \prec \mathfrak{N}$, $\aleph_1$ büyüklüğünde, $M \neq N$ olan iki model olsun. İzomorf mudurlar? $D(\mathfrak{M}, a')$, $D(\mathfrak{N}, a')$'ne eşit olabilir mi?
+3. $T$ sayılamaz kardinallerde kategorik olsun ve $\mathfrak{M} \prec \mathfrak{N}$, $\aleph_1$ büyüklüğünde, $M \neq N$ olan iki model olsun. İzomorf mudurlar? $D(\mathfrak{M}, a')$, $D(\mathfrak{N}, a')$'ne eşit olabilir mi?
 :::

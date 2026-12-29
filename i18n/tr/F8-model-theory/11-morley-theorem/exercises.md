@@ -41,10 +41,10 @@ $\mathfrak{M}$, uç noktasız yoğun doğrusal sıralamaların teorisi için, $(
 :::
 
 ::: exercise exr:mcat-definable-size {level=2}
-$T$ sayılamaz kategorik olsun.
+$T$ sayılamaz kardinallerde kategorik olsun.
 
 1. $T$'nin sayılamaz bir $\mathfrak{M}$ modelindeki her sonsuz tanımlanabilir kümenin büyüklüğünün $\lvert M \rvert$ olduğunu gösterin.
-2. Tersine, $T$ sayılabilir bir dilde, her sayılamaz modelinde her sonsuz tanımlanabilir kümenin büyüklüğü modelinkine eşit olan ω-kararlı bir teori olsun. $T$'nin sayılamaz kategorik olduğunu gösterin.
+2. Tersine, $T$ sayılabilir bir dilde, her sayılamaz modelinde her sonsuz tanımlanabilir kümenin büyüklüğü modelinkine eşit olan ω-kararlı bir teori olsun. $T$'nin sayılamaz kardinallerde kategorik olduğunu gösterin.
 :::
 
 ::: exercise exr:mcat-indiscernible-prime {level=2}
@@ -104,7 +104,7 @@ $T$, bir $\mathcal{L}$ dilinde, bütün aksiyomları, $\chi$ niceleyicisiz ve $x
 :::
 
 ::: exercise exr:mcat-infinitely-many {level=4}
-$T$ sayılamaz kategorik olsun ve $\aleph_0$-kategorik olmasın. Tek değişkenli, parametresiz, güçlü minimal bir $\varphi(x)$ formülü olduğunu varsayalım. $D(\mathfrak{M}) = \varphi(\mathfrak{M})$ ve $\emptyset$ üzerindeki bir tabanın büyüklüğü için $\dim \mathfrak{M}$ yazarız. $T$'nin sonsuz sayıda sayılabilir modeli olduğunu adım adım gösterin.
+$T$ sayılamaz kardinallerde kategorik olsun ve $\aleph_0$-kategorik olmasın. Tek değişkenli, parametresiz, güçlü minimal bir $\varphi(x)$ formülü olduğunu varsayalım. $D(\mathfrak{M}) = \varphi(\mathfrak{M})$ ve $\emptyset$ üzerindeki bir tabanın büyüklüğü için $\dim \mathfrak{M}$ yazarız. $T$'nin sonsuz sayıda sayılabilir modeli olduğunu adım adım gösterin.
 
 1. Sayılabilir iki modelin ancak ve ancak boyutları aynıysa izomorf olduğunu gösterin.
 2. En az bir sayılabilir modelin boyutunun $\aleph_0$, en az bir sayılabilir modelin boyutunun da sonlu olduğunu gösterin. Modellerin boyutlarının en küçüğü $m$ olsun.
@@ -121,6 +121,6 @@ Lean'de Mathlib ile çalışın. `b : Module.Basis ι K V` ve `b' : Module.Basis
 
 ## Konuşalım
 
-- *Öğretin.* Karakteristiği $0$ olan ve büyüklükleri aynı olan iki sayılamaz cebirsel kapalı cismin neden izomorf olduğunu bir arkadaşınıza açıklayın. Sonra Morley teoreminin bu akıl yürütmenin hangi kısmını her sayılamaz kategorik teori için koruduğunu açıklayın.
+- *Öğretin.* Karakteristiği $0$ olan ve büyüklükleri aynı olan iki sayılamaz cebirsel kapalı cismin neden izomorf olduğunu bir arkadaşınıza açıklayın. Sonra Morley teoreminin bu akıl yürütmenin hangi kısmını her sayılamaz kardinallerde kategorik teori için koruduğunu açıklayın.
 - Teorem, sayma hakkında bir ifade gibi görünür. İspatı size, sayımın söylemediği neyi söyler?
 - Bir sınıf arkadaşınız şöyle diyor: “ω-kararlı bir teorinin az tipi vardır, dolayısıyla az modeli vardır.” Ona bu bölümün hangi teorilerini gösterirdiniz?

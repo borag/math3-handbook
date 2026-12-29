@@ -16,16 +16,16 @@ $\mathbb{K}$'nin, tam sayı katsayılı hiçbir $f \neq 0$ polinomunun kökü ol
 
 Genel ispat aynı şeyi yapar: her indiste, büyüyen bir sınıra kadar, olabildiğince çok koşulu sağlar. Buradaki sınır $n \leq p$ idi. Genel durumda sınır ultrafiltreden gelir.
 
-::: definition def:ulpr-countably-incomplete (Sayılabilir eksik ultrafiltre)
-$I$ üzerinde bir **sayılabilir eksik ultrafiltre** (countably incomplete ultrafilter), $I$ üzerinde, $U$ içinde $\bigcap_{n \in \mathbb{N}} X_n = \emptyset$ olan $X_0, X_1, X_2, \dots$ kümeleri bulunan bir $U$ ultrafiltresidir.
+::: definition def:ulpr-countably-incomplete (Sayılabilir tam olmayan ultrafiltre)
+$I$ üzerinde bir **sayılabilir tam olmayan ultrafiltre** (countably incomplete ultrafilter), $I$ üzerinde, $U$ içinde $\bigcap_{n \in \mathbb{N}} X_n = \emptyset$ olan $X_0, X_1, X_2, \dots$ kümeleri bulunan bir $U$ ultrafiltresidir.
 :::
 
-$X_n$ yerine $X_0 \cap \dots \cap X_n$ koyarsak kümeler yine $U$ içindedir ve kesişimi boş olan, azalan bir $X_0 \supseteq X_1 \supseteq \cdots$ dizisi oluştururlar. O zaman her $i \in X_0$ için, $i$'yi içeren son bir $X_n$ vardır. $\mathbb{N}$ üzerinde esas olmayan bir ultrafiltre, $X_n = \{n, n + 1, \dots\}$ ile, sayılabilir eksiktir. Her düzenli ultrafiltre sayılabilir eksiktir: hiçbir indis $E$'nin sonsuz sayıda elemanının içinde değildir, bu yüzden sonsuz sayıda farklı eleman alın. Esas bir ultrafiltre sayılabilir eksik değildir. Sayılabilir eksik olmayan başka ultrafiltreler büyük kümeler gerektirir ve ZFC aksiyomları böyle ultrafiltrelerin var olduğunu ispatlamaz [@keisler2010, Kısım 5].
+$X_n$ yerine $X_0 \cap \dots \cap X_n$ koyarsak kümeler yine $U$ içindedir ve kesişimi boş olan, azalan bir $X_0 \supseteq X_1 \supseteq \cdots$ dizisi oluştururlar. O zaman her $i \in X_0$ için, $i$'yi içeren son bir $X_n$ vardır. $\mathbb{N}$ üzerinde esas olmayan bir ultrafiltre, $X_n = \{n, n + 1, \dots\}$ ile, sayılabilir tam değildir. Her düzenli ultrafiltre sayılabilir tam değildir: hiçbir indis $E$'nin sonsuz sayıda elemanının içinde değildir, bu yüzden sonsuz sayıda farklı eleman alın. Esas bir ultrafiltre sayılabilir tamdır. Sayılabilir tam olan başka ultrafiltreler büyük kümeler gerektirir ve ZFC aksiyomları böyle ultrafiltrelerin var olduğunu ispatlamaz [@keisler2010, Kısım 5].
 
 ## Sayılabilir sayıda koşul
 
 ::: theorem thm:ulpr-countable-saturation (Sayılabilir sayıda koşulun ortak bir çözümü vardır)
-$\mathcal{L}$ sayılabilir, $U$, $I$ üzerinde sayılabilir eksik bir ultrafiltre ve $\mathfrak{M} = \prod_{i \in I} \mathfrak{M}_i / U$ olsun. $A \subseteq M$ sayılabilir olsun ve $\Sigma(x)$, $x = (x_1, \dots, x_k)$ değişkenlerindeki $\mathcal{L}(A)$-formüllerinden oluşan bir küme olsun. Her sonlu $\Sigma_0 \subseteq \Sigma$ için $M^k$ içinde $\Sigma_0$'ın bütün formüllerini sağlayan bir sıralı varsa, $M^k$ içinde $\Sigma$'nın bütün formüllerini sağlayan bir sıralı vardır.
+$\mathcal{L}$ sayılabilir, $U$, $I$ üzerinde sayılabilir tam olmayan bir ultrafiltre ve $\mathfrak{M} = \prod_{i \in I} \mathfrak{M}_i / U$ olsun. $A \subseteq M$ sayılabilir olsun ve $\Sigma(x)$, $x = (x_1, \dots, x_k)$ değişkenlerindeki $\mathcal{L}(A)$-formüllerinden oluşan bir küme olsun. Her sonlu $\Sigma_0 \subseteq \Sigma$ için $M^k$ içinde $\Sigma_0$'ın bütün formüllerini sağlayan bir sıralı varsa, $M^k$ içinde $\Sigma$'nın bütün formüllerini sağlayan bir sıralı vardır.
 :::
 
 İspat, @fig:ulpr-saturation içinde görüldüğü gibi, her çarpanda bir çözüm seçer.
@@ -47,7 +47,7 @@ $i \notin Y_0$ için $b(i)$, $M_i^k$ içinde herhangi bir sıralı olsun. Şimdi
 Bölüm 7 bu özelliğe bir ad verir ve onu inceler.
 
 ::: example ex:ulpr-cofinal (Hiçbir sayılabilir küme tepeye ulaşmaz)
-$\mathfrak{M}$, $(\mathbb{N}, <)$ yapısının $\mathbb{N}$ üzerinde esas olmayan bir ultrafiltreye göre ultrakuvveti olsun. Sayılabilir bir $A \subseteq M$ için, $m \in A$ olmak üzere $x > c_m$ formüllerini alın. Bunlardan alınan herhangi sonlu sayıda formülün ortak bir çözümü vardır, çünkü $\mathfrak{M}$'nin en büyük elemanı yoktur. Dolayısıyla $A$'nın bütün elemanlarının üstünde olan bir $b \in M$ vardır. $(\mathbb{R}, <)$ içinde sayılabilir $\mathbb{N}$ kümesinin üst sınırı yoktur. Demek ki $(\mathbb{R}, <)$, doğrusal sıralamaların sayılabilir eksik bir ultrafiltre üzerindeki bir ultraçarpımına izomorf değildir.
+$\mathfrak{M}$, $(\mathbb{N}, <)$ yapısının $\mathbb{N}$ üzerinde esas olmayan bir ultrafiltreye göre ultrakuvveti olsun. Sayılabilir bir $A \subseteq M$ için, $m \in A$ olmak üzere $x > c_m$ formüllerini alın. Bunlardan alınan herhangi sonlu sayıda formülün ortak bir çözümü vardır, çünkü $\mathfrak{M}$'nin en büyük elemanı yoktur. Dolayısıyla $A$'nın bütün elemanlarının üstünde olan bir $b \in M$ vardır. $(\mathbb{R}, <)$ içinde sayılabilir $\mathbb{N}$ kümesinin üst sınırı yoktur. Demek ki $(\mathbb{R}, <)$, doğrusal sıralamaların sayılabilir tam olmayan bir ultrafiltre üzerindeki bir ultraçarpımına izomorf değildir.
 :::
 
 ## Ne ters gidebilir

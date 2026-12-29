@@ -12,11 +12,11 @@ Gerçek sayıların bir sıralaması vardır. Başka cisimlerin hiç sıralamas�
 
 Bir $K$ cisminin bir *sıralaması*, $K$ üzerinde, N1'deki bir [[ordered-field|sıralı cismin]] aksiyomlarını (@def:reals-ordered-field) sağlayan bir $<$ doğrusal sıralamasıdır: $x < y$ ise $x + z < y + z$ olur, $0 < x$ ve $0 < y$ ise $0 < xy$ olur. @prop:reals-order-rules önermesinin kuralları yalnızca bu aksiyomları kullanır, dolayısıyla her sıralı cisimde geçerlidir. Özel olarak her $x$ için $x^2 \geq 0$'dır, dolayısıyla bir kareler toplamı $\geq 0$'dır. $-1 < 0$ olduğundan $-1$ elemanı bir kareler toplamı değildir. Ayrıca $1 + 1 + \dots + 1 > 0$'dır, dolayısıyla sıralı bir cismin karakteristiği $0$'dır.
 
-::: definition def:rcfm-formally-real (Biçimsel gerçek cisim)
-$K$ cisminde $-1$ bir kareler toplamı değilse $K$'ye **biçimsel gerçek cisim** (formally real field) denir.
+::: definition def:rcfm-formally-real (Biçimsel olarak gerçek cisim)
+$K$ cisminde $-1$ bir kareler toplamı değilse $K$'ye **biçimsel olarak gerçek cisim** (formally real field) denir.
 :::
 
-Demek ki bir sıralaması olan bir cisim biçimsel gerçektir. $\mathbb{Q}$ ve $\mathbb{R}$ cisimleri biçimsel gerçektir. $\mathbb{C}$ cismi değildir, çünkü $-1 = i^2$'dir. Sonlu bir cisim de değildir, çünkü karakteristiği bir asaldır ve $-1 = 1 + \dots + 1$, $1^2$ karelerinin bir toplamıdır.
+Demek ki bir sıralaması olan bir cisim biçimsel olarak gerçektir. $\mathbb{Q}$ ve $\mathbb{R}$ cisimleri biçimsel olarak gerçektir. $\mathbb{C}$ cismi değildir, çünkü $-1 = i^2$'dir. Sonlu bir cisim de değildir, çünkü karakteristiği bir asaldır ve $-1 = 1 + \dots + 1$, $1^2$ karelerinin bir toplamıdır.
 
 Karşıtını ispatlamak için hiçten bir sıralama kurmalıyız. Önce $\geq 0$ olan elemanların kümesini adım adım kurarız. Bir $K$ cisminin bir *konisi*, şu özellikleri olan bir $P \subseteq K$ alt kümesidir.
 
@@ -24,7 +24,7 @@ Karşıtını ispatlamak için hiçten bir sıralama kurmalıyız. Önce $\geq 0
 2. Her $x \in K$ için $x^2 \in P$.
 3. $-1 \notin P$.
 
-$K$ biçimsel gerçek ise bütün kareler toplamlarının kümesi bir konidir ve her koninin içindedir. $<$, $K$'nin bir sıralaması ise $\{x : x \geq 0\}$ kümesi bir konidir.
+$K$ biçimsel olarak gerçek ise bütün kareler toplamlarının kümesi bir konidir ve her koninin içindedir. $<$, $K$'nin bir sıralaması ise $\{x : x \geq 0\}$ kümesi bir konidir.
 
 ::: lemma lem:rcfm-cone-step (Bir eleman daha)
 $P$, bir $K$ cisminin bir konisi ve $a \in K$, $a \notin P$ olsun. O zaman $P - aP = \{x - ay : x, y \in P\}$ bir konidir. $P$'yi ve $-a$'yı içerir.
@@ -55,11 +55,11 @@ $y - x \in P$ ve $y \neq x$ ise $x < y$ diye tanımlayın. Bir önceki paragraf 
 ## Artin ile Schreier'in teoremi
 
 ::: theorem thm:rcfm-orderable (Artin ve Schreier)
-Bir cismin ancak ve ancak biçimsel gerçek ise bir sıralaması vardır.
+Bir cismin ancak ve ancak biçimsel olarak gerçek ise bir sıralaması vardır.
 :::
 
 ::: proof
-Başta gösterildiği gibi sıralı bir cisim biçimsel gerçektir. Tersine, $K$ biçimsel gerçek ise kareler toplamları bir koni oluşturur ve @lem:rcfm-maximal-cone bir sıralama verir.
+Başta gösterildiği gibi sıralı bir cisim biçimsel olarak gerçektir. Tersine, $K$ biçimsel olarak gerçek ise kareler toplamları bir koni oluşturur ve @lem:rcfm-maximal-cone bir sıralama verir.
 :::
 
 Aynı lemmalar, her sıralamada $\geq 0$ olan elemanların hangileri olduğunu söyler.
@@ -71,10 +71,10 @@ $K$, karakteristiği $2$'den farklı bir cisim ve $a \in K$ olsun. O zaman $a$, 
 ::: proof
 Bir kareler toplamı her sıralamada $\geq 0$'dır. Karşıtı için iki durumu ele alırız.
 
-Önce $K$'nin biçimsel gerçek olmadığını varsayalım. O zaman $K$'nin sıralaması yoktur ve $a$'nın bir kareler toplamı olduğunu göstermeliyiz. $-1 = s_1^2 + \dots + s_k^2$ yazın. $K$ içinde $2 \neq 0$ olduğundan
+Önce $K$'nin biçimsel olarak gerçek olmadığını varsayalım. O zaman $K$'nin sıralaması yoktur ve $a$'nın bir kareler toplamı olduğunu göstermeliyiz. $-1 = s_1^2 + \dots + s_k^2$ yazın. $K$ içinde $2 \neq 0$ olduğundan
 $$ a = \left(\frac{a + 1}{2}\right)^2 - \left(\frac{a - 1}{2}\right)^2 = \left(\frac{a + 1}{2}\right)^2 + \sum_{j=1}^{k} \left(\frac{s_j (a - 1)}{2}\right)^2 . $$
 
-Şimdi $K$'nin biçimsel gerçek olduğunu ve $a$'nın bir kareler toplamı olmadığını varsayalım. $S$, kareler toplamlarının konisi olsun. O zaman $a \notin S$'dir, dolayısıyla @lem:rcfm-cone-step gereğince $S - aS$, $-a$'yı içeren bir konidir. @lem:rcfm-maximal-cone gereğince $-a \geq 0$ olan bir sıralama vardır. $0 = 0^2$ bir kareler toplamı olduğundan $a \neq 0$'dır, dolayısıyla bu sıralamada $a < 0$ olur.
+Şimdi $K$'nin biçimsel olarak gerçek olduğunu ve $a$'nın bir kareler toplamı olmadığını varsayalım. $S$, kareler toplamlarının konisi olsun. O zaman $a \notin S$'dir, dolayısıyla @lem:rcfm-cone-step gereğince $S - aS$, $-a$'yı içeren bir konidir. @lem:rcfm-maximal-cone gereğince $-a \geq 0$ olan bir sıralama vardır. $0 = 0^2$ bir kareler toplamı olduğundan $a \neq 0$'dır, dolayısıyla bu sıralamada $a < 0$ olur.
 :::
 
 Karakteristik hakkındaki varsayım atılamaz. İki elemanlı cisim üzerindeki rasyonel fonksiyonların $\mathbb{F}_2(t)$ cisminde $-1 = 1 = 1^2$'dir, dolayısıyla sıralama yoktur ve $a$ hakkındaki koşul bütün $a$'lar için sağlanır. Ama $2$ karakteristiğinde $u^2 + v^2 = (u + v)^2$ olduğundan bir kareler toplamı bir karedir. $t$ elemanı bir kare değildir, dolayısıyla bir kareler toplamı da değildir.

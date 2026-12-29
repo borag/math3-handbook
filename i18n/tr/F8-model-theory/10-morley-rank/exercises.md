@@ -49,7 +49,7 @@ $T$ güçlü minimal ve $X \subseteq M^m$ ile $Y \subseteq M^n$, bir modelde bo�
 :::
 
 ::: exercise exr:morr-separably-closed {level=2}
-Sonlu ve ayrılabilir öz genişlemesi olmayan bir cisme *ayrılabilir kapalı* denir. $K$, cebirsel kapalı olmayan ayrılabilir kapalı bir cisim olsun. $K$'nin ω-kararlı olmadığını @thm:morr-macintyre olmadan gösterin. İpucu: $K \supseteq K^p \supseteq K^{p^2} \supseteq \cdots$ cisimlerine bakın.
+Sonlu ve ayrılabilir has genişlemesi olmayan bir cisme *ayrılabilir kapalı* denir. $K$, cebirsel kapalı olmayan ayrılabilir kapalı bir cisim olsun. $K$'nin ω-kararlı olmadığını @thm:morr-macintyre olmadan gösterin. İpucu: $K \supseteq K^p \supseteq K^{p^2} \supseteq \cdots$ cisimlerine bakın.
 :::
 
 ::: exercise exr:morr-additive-group {level=2}
@@ -87,7 +87,7 @@ $T$ güçlü minimal ve $f \colon X \to Y$, $T$'nin bir modelinde, her lifinin r
 ::: exercise exr:morr-abelian-subgroup {level=4}
 $G$, ω-kararlı bir teorinin bir modelinde tanımlanabilir sonsuz bir grup olsun. $G$'nin sonsuz, tanımlanabilir ve değişmeli bir alt grubu olduğunu şu adımlarla gösterin.
 
-1. Sonsuz tanımlanabilir alt gruplar arasında, rankı en küçük ve bu rank için derecesi en küçük olan bir $H$ seçin. $H$'nin her tanımlanabilir öz alt grubunun sonlu olduğunu ve $H$'nin bağlantılı olduğunu gösterin.
+1. Sonsuz tanımlanabilir alt gruplar arasında, rankı en küçük ve bu rank için derecesi en küçük olan bir $H$ seçin. $H$'nin her tanımlanabilir has alt grubunun sonlu olduğunu ve $H$'nin bağlantılı olduğunu gösterin.
 2. $H$'nin değişmeli olmadığını varsayın; merkezi $Z$ olsun. $a \in H \setminus Z$ için $a$'nın $H$ içindeki eşleniklerinin kümesinin rankının $H$'nin rankı olduğunu gösterin.
 3. $H$'nin derecesini kullanarak $H \setminus Z$'nin tek bir eşlenik eleman sınıfı olduğunu gösterin.
 4. @exr:morr-reineke alıştırmasındaki gibi bitirin.

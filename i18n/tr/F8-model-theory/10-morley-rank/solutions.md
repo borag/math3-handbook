@@ -114,7 +114,7 @@ Gerçekten de birinci terim en çok $\operatorname{MR}(X)$'tir ve $Y$, $A \cup a
 :::
 
 ::: solution exr:morr-separably-closed
-$K$ mükemmel olsaydı $K$'nin her sonlu genişlemesi ayrılabilir olurdu, dolayısıyla öz genişlemesi olmazdı ve $K$ cebirsel kapalı olurdu. Demek ki $K$ mükemmel değildir. @thm:sepn-perfect-fields gereğince karakteristiği bir $p$ asalıdır ve $f(x) = x^p$ dönüşümü örten değildir. $(K, +)$ grubunun birebir bir endomorfizmasıdır ve tanımlanabilirdir. $K$ ω-kararlı olsaydı @thm:morr-chains teoreminin 4. maddesi gereğince $f$ örten olurdu. İpucundaki zincir nedeni gösterir: birebir $f$ dönüşümünü $K \supsetneq K^p$'ye tekrar tekrar uygulayın; her $n$ için $K^{p^n} \supsetneq K^{p^{n+1}}$ elde edersiniz. Bu, tanımlanabilir alt grupların sonsuz bir azalan zinciridir.
+$K$ mükemmel olsaydı $K$'nin her sonlu genişlemesi ayrılabilir olurdu, dolayısıyla has genişlemesi olmazdı ve $K$ cebirsel kapalı olurdu. Demek ki $K$ mükemmel değildir. @thm:sepn-perfect-fields gereğince karakteristiği bir $p$ asalıdır ve $f(x) = x^p$ dönüşümü örten değildir. $(K, +)$ grubunun birebir bir endomorfizmasıdır ve tanımlanabilirdir. $K$ ω-kararlı olsaydı @thm:morr-chains teoreminin 4. maddesi gereğince $f$ örten olurdu. İpucundaki zincir nedeni gösterir: birebir $f$ dönüşümünü $K \supsetneq K^p$'ye tekrar tekrar uygulayın; her $n$ için $K^{p^n} \supsetneq K^{p^{n+1}}$ elde edersiniz. Bu, tanımlanabilir alt grupların sonsuz bir azalan zinciridir.
 :::
 
 ::: solution exr:morr-additive-group
@@ -139,9 +139,9 @@ $a \neq 0$ olmak üzere $a \in R$ olsun. $x \mapsto ax$ dönüşümü $(R, +)$ g
 :::
 
 ::: solution exr:morr-reineke
-@prop:morr-connected-degree gereğince $G$'nin derecesi $1$'dir, dolayısıyla @prop:morr-sm-tests gereğince $G$ güçlü minimaldir. Demek ki $G$'nin her tanımlanabilir alt kümesi sonlu ya da sonlu tümleyenlidir. Tanımlanabilir bir öz alt grup, ikinci bir yan kümesi olduğundan, sonlu tümleyenli değildir. Demek ki sonludur. $G$'nin değişmeli olmadığını varsayalım.
+@prop:morr-connected-degree gereğince $G$'nin derecesi $1$'dir, dolayısıyla @prop:morr-sm-tests gereğince $G$ güçlü minimaldir. Demek ki $G$'nin her tanımlanabilir alt kümesi sonlu ya da sonlu tümleyenlidir. Tanımlanabilir bir has alt grup, ikinci bir yan kümesi olduğundan, sonlu tümleyenli değildir. Demek ki sonludur. $G$'nin değişmeli olmadığını varsayalım.
 
-1. $Z$ merkezi tanımlanabilir bir öz alt gruptur, dolayısıyla sonludur. $a \notin Z$ için aynısı $C(a) \neq G$ için de doğrudur.
+1. $Z$ merkezi tanımlanabilir bir has alt gruptur, dolayısıyla sonludur. $a \notin Z$ için aynısı $C(a) \neq G$ için de doğrudur.
 2. $a \notin Z$ olsun. $a^G = \{g^{-1} a g : g \in G\}$ sınıfı tanımlanabilirdir ve $g \mapsto g^{-1} a g$'nin lifleri sonlu $C(a)$ grubunun yan kümeleridir. Demek ki $a^G$ sonsuzdur, dolayısıyla sonlu tümleyenlidir. Sonlu tümleyenli iki küme kesişir ve kesişen iki sınıf eşittir. Demek ki $Z$ dışındaki bütün elemanlar tek bir sınıftadır.
 3. Bir $a \notin Z$ için $a^2 \in Z$ olduğunu varsayalım. 2. madde gereğince $Z$ dışındaki her elemanın karesi $Z$ içindedir; $Z$'nin her elemanının karesi de öyledir. Demek ki $G/Z$ grubunda her elemanın karesi $1$'dir ve böyle bir grup değişmelidir. O hâlde her $g \in G$ için $g^{-1} a g \in aZ$ olur. $aZ$ kümesi sonludur, ama $a$'nın sınıfı sonsuzdur; bu bir çelişkidir.
 4. $a \notin Z$ olsun. O zaman $a^{-1} \notin Z$'dir, dolayısıyla 2. madde gereğince $b^{-1} a b = a^{-1}$ olan bir $b$ vardır. $b \in Z$ ise $a = a^{-1}$ ve $a^2 = 1 \in Z$ olur; bu, 3. maddeye aykırıdır. Demek ki $b \notin Z$ ve 3. madde gereğince $b^2 \notin Z$ olur. 2. madde gereğince $b$ ve $b^2$ elemanları eşleniktir, dolayısıyla sonlu $C(b)$ ve $C(b^2)$ gruplarının eleman sayısı aynıdır. $C(b) \subseteq C(b^2)$ olduğundan eşittirler. Şimdi $b^{-2} a b^2 = b^{-1} a^{-1} b = a$'dır, dolayısıyla $a \in C(b^2) = C(b)$ olur. O zaman $a^{-1} = b^{-1} a b = a$, dolayısıyla $a^2 = 1$ olur; bu, 3. maddeye aykırıdır. Demek ki $G$ değişmelidir.
@@ -156,8 +156,8 @@ $f$, satırları $(a, b)$ ve $(c, d)$ olan matrisi $(a, b)$'ye götürsün. Gör
 :::
 
 ::: solution exr:morr-abelian-subgroup
-1. Rank ve derece ikilileri önce ranka göre sıralanır ve böyle ikililerin boş olmayan her kümesinin bir en küçük elemanı vardır. Demek ki $H$ vardır. @thm:morr-chains teoreminin 1. maddesi gereğince $H$'nin tanımlanabilir bir öz alt grubunun ikilisi daha küçüktür, dolayısıyla $H$'nin seçimi gereğince sonludur. Sonsuz $H$ grubunda indeksi sonlu olan tanımlanabilir bir alt grup sonsuzdur, dolayısıyla $H$'dir. Demek ki $H$ bağlantılıdır.
-2. $H$ değişmeli değilse $Z$, $H$'nin tanımlanabilir bir öz alt grubudur, dolayısıyla sonludur. $a \in H \setminus Z$ için $a$'nın $H$ içindeki merkezleyeni tanımlanabilir bir öz alt gruptur, dolayısıyla sonludur. $H$'den $a$'nın sınıfı üzerine giden $h \mapsto h^{-1} a h$ dönüşümünün lifleri bu grubun yan kümeleridir. Demek ki @prop:morr-rank-rules önermesinin 6. maddesi gereğince sınıfın rankı $H$'nin rankıdır.
+1. Rank ve derece ikilileri önce ranka göre sıralanır ve böyle ikililerin boş olmayan her kümesinin bir en küçük elemanı vardır. Demek ki $H$ vardır. @thm:morr-chains teoreminin 1. maddesi gereğince $H$'nin tanımlanabilir bir has alt grubunun ikilisi daha küçüktür, dolayısıyla $H$'nin seçimi gereğince sonludur. Sonsuz $H$ grubunda indeksi sonlu olan tanımlanabilir bir alt grup sonsuzdur, dolayısıyla $H$'dir. Demek ki $H$ bağlantılıdır.
+2. $H$ değişmeli değilse $Z$, $H$'nin tanımlanabilir bir has alt grubudur, dolayısıyla sonludur. $a \in H \setminus Z$ için $a$'nın $H$ içindeki merkezleyeni tanımlanabilir bir has alt gruptur, dolayısıyla sonludur. $H$'den $a$'nın sınıfı üzerine giden $h \mapsto h^{-1} a h$ dönüşümünün lifleri bu grubun yan kümeleridir. Demek ki @prop:morr-rank-rules önermesinin 6. maddesi gereğince sınıfın rankı $H$'nin rankıdır.
 3. @prop:morr-connected-degree gereğince $H$'nin derecesi $1$'dir. Demek ki $H$, rankı $H$'nin rankı olan ayrık iki tanımlanabilir küme içermez. O hâlde $Z$ dışındaki elemanların herhangi iki sınıfı kesişir ve o zaman eşittir.
 4. Artık $H$ grubu için @exr:morr-reineke alıştırmasının ilk iki maddesi elimizdedir ve $Z$ dışındaki sınıflar sonsuzdur. Onun çözümünün 3. ve 4. maddeleri yalnızca bu olguları kullanır. Demek ki bir çelişki verirler ve $H$, $G$'nin sonsuz, tanımlanabilir ve değişmeli bir alt grubudur.
 :::

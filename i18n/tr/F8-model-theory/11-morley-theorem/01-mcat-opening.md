@@ -22,8 +22,8 @@ $I(T, \kappa)$, $T$'nin $\kappa$ büyüklüğündeki modellerinin izomorfizma fa
 
 İlk üç satırda bütün sayılamaz değerler $1$'dir, son iki satırda ise hiçbiri $1$ değildir. 4. satırın teorisi $\aleph_0$-kategoriktir ve bu, sayılamaz büyüklüklerde bir işe yaramaz.
 
-::: definition def:mcat-uncountably-categorical (Sayılamaz kategorik teori)
-Sayılabilir bir dilde, sonsuz modelleri olan ve her sayılamaz $\kappa$ kardinali için $\kappa$-kategorik olan tam bir teoriye **sayılamaz kategorik teori** (uncountably categorical theory) denir.
+::: definition def:mcat-uncountably-categorical (Sayılamaz kardinallerde kategorik teori)
+Sayılabilir bir dilde, sonsuz modelleri olan ve her sayılamaz $\kappa$ kardinali için $\kappa$-kategorik olan tam bir teoriye **sayılamaz kardinallerde kategorik teori** (uncountably categorical theory) denir.
 :::
 
 Łoś 1954'te, sayılabilir bir dilde olan ve bir sayılamaz büyüklükte kategorik olan tam bir teorinin sayılamaz büyüklüklerin hepsinde kategorik olup olmadığını sordu [@los1954]. Morley bunu 1962 tarihli tezinde ispatladı ve makale 1965'te çıktı [@morley1965]. Daha fazlasını ispatlayacağız. Sıradaki iki özellik kategoriklikten söz etmez ve birlikte ona denktir. Birincisi, $T$'nin ω-kararlı olmasıdır. İkincisi, çevresindeki model büyürken hiçbir sonsuz tanımlanabilir kümenin aynı kalmamasıdır.

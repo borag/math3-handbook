@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Ehrenfeucht ve Mostowski 1956'da, çok sayıda otomorfizması olan modeller elde etmek için ayırt edilemez dizilerden modeller kurdu [@ehrenfeuchtmostowski1956; @kruckman2022]. Vaught 1961'de sayılabilir modelleri inceledi [@vaught1961]. Morley ile birlikte yazdığı 1962 tarihli makale homojen evrensel modelleri ele alır [@morleyvaught1962].
 
-Bu bölümün ispatı Morley'in ilk ispatı değildir. Güçlü minimal kümeler ve boyutları Marsh'ın 1966 tarihli tezinden gelir. Lachlan'ın yönettiği tezinde Baldwin ve Lachlan, her sayılamaz kategorik teorinin modellerinde böyle bir küme buldu [@baldwinlachlan1971; @kruckman2022]. Lindström model tamlık üzerine teoremini (@exr:mcat-lindstrom) 1964'te yayımladı [@lindstrom1964]. Shelah'ın sayılamaz diller için teoremi 1974'te çıktı [@shelah1974a].
+Bu bölümün ispatı Morley'in ilk ispatı değildir. Güçlü minimal kümeler ve boyutları Marsh'ın 1966 tarihli tezinden gelir. Lachlan'ın yönettiği tezinde Baldwin ve Lachlan, her sayılamaz kardinallerde kategorik teorinin modellerinde böyle bir küme buldu [@baldwinlachlan1971; @kruckman2022]. Lindström model tamlık üzerine teoremini (@exr:mcat-lindstrom) 1964'te yayımladı [@lindstrom1964]. Shelah'ın sayılamaz diller için teoremi 1974'te çıktı [@shelah1974a].
 
 Mathlib'de kategorik teori tanımı `Cardinal.Categorical` adıyla bulunur. Cebirsel kapalı cisimlerin teorisinin her sayılamaz büyüklükte kategorik olduğunun bir ispatı da `FirstOrder.Field.ACF_categorical` adıyla vardır [@mathlib2026].
 
@@ -29,7 +29,7 @@ Bölüm 12, tiplerin tanımlanabilir olduğu, ama bir rankın var olması gerekm
 ## Başka kitaplar
 
 - Ayırt edilemezler ve ω-kararlı teoriler üzerine bölümler [@marker2002, Bölüm 5 ve 6].
-- Sayılamaz kategorik teoriler ve Morley rankı üzerine bölümler [@tentziegler2012, Bölüm 5 ve 6].
+- Sayılamaz kardinallerde kategorik teoriler ve Morley rankı üzerine bölümler [@tentziegler2012, Bölüm 5 ve 6].
 - Kruckman'ın ücretsiz ders notları; teoreme aynı yolla gider ve birçok örnek içerir [@kruckman2022].
 - Chernikov'un ücretsiz ders notları; teorem Kısım 2.9'dadır ve ardından geometrik kararlılık teorisi gelir [@chernikov2017].
 - Morley teoreminden sonra konu üzerine bütün bir kitap [@baldwin1988].

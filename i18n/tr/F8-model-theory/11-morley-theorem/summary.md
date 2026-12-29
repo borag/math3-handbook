@@ -13,7 +13,7 @@ reviewed_by: ""
 - Vaught çifti yoksa “sonsuz sayıda” parametreler üzerinde birinci mertebeden bir koşuldur (@prop:mcat-infinity). $T$ ayrıca ω-kararlıysa asal model üzerinde güçlü minimal bir formül vardır (@prop:mcat-minimal-formula).
 - Modeli güçlü minimal kümenin boyutu belirler ve sayılamaz bir modelde bu boyut modelin büyüklüğüdür (@lem:mcat-dimension-decides).
 - Baldwin ve Lachlan: en az bir sayılamaz büyüklükte kategorik, ω-kararlı ve Vaught çifti yok, her sayılamaz büyüklükte kategorik; bu üçü aynı şeyi söyler (@thm:mcat-baldwin-lachlan). Bu, Morley teoremini içerir (@thm:mcat-morley).
-- Sayılamaz kategorik bir teorinin en çok $\aleph_0$ sayılabilir modeli vardır (@cor:mcat-countable-models). Bu sayı $1$ ya da $\aleph_0$'dır (@thm:mcat-one-or-all, yalnızca ifade). Shelah'ın teoremi daha büyük diller için olan biçimdir (@thm:mcat-shelah, yalnızca ifade).
+- Sayılamaz kardinallerde kategorik bir teorinin en çok $\aleph_0$ sayılabilir modeli vardır (@cor:mcat-countable-models). Bu sayı $1$ ya da $\aleph_0$'dır (@thm:mcat-one-or-all, yalnızca ifade). Shelah'ın teoremi daha büyük diller için olan biçimdir (@thm:mcat-shelah, yalnızca ifade).
 
 ## Semboller
 

@@ -71,7 +71,7 @@ $R$ gerçek kapalı bir cisim olsun.
 :::
 
 ::: proof
-1. Yarı cebirsel bir küme, parametreleri katsayıları olan bir formülle tanımlanır. Tersine, $c$ parametreli bir $\psi(x, c)$ formülü kümeyi tanımlasın. @thm:rcfm-tarski gereğince bu, $R$ içinde aynı parametreleri olan niceleyicisiz bir formüle denktir. Onun atomik formülleri, $f$'ler $R$ üzerinde polinom olmak üzere $f > 0$'a ya da $f = 0$'a denktir. Değillemeler, yukarıdaki 2. adımdaki gibi $f < 0 \vee f > 0$ ve $f = 0 \vee f < 0$ olur. Bir disjonktif normal biçim, tümel evetlemelerle tanımlanan kümelerin sonlu bir birleşimini verir. Bir tümel evetlemede $f_1 = 0 \wedge \dots \wedge f_r = 0$ yerine $f_1^2 + \dots + f_r^2 = 0$ yazarız; biçimsel gerçek bir cisimde bu aynı kümedir.
+1. Yarı cebirsel bir küme, parametreleri katsayıları olan bir formülle tanımlanır. Tersine, $c$ parametreli bir $\psi(x, c)$ formülü kümeyi tanımlasın. @thm:rcfm-tarski gereğince bu, $R$ içinde aynı parametreleri olan niceleyicisiz bir formüle denktir. Onun atomik formülleri, $f$'ler $R$ üzerinde polinom olmak üzere $f > 0$'a ya da $f = 0$'a denktir. Değillemeler, yukarıdaki 2. adımdaki gibi $f < 0 \vee f > 0$ ve $f = 0 \vee f < 0$ olur. Bir disjonktif normal biçim, tümel evetlemelerle tanımlanan kümelerin sonlu bir birleşimini verir. Bir tümel evetlemede $f_1 = 0 \wedge \dots \wedge f_r = 0$ yerine $f_1^2 + \dots + f_r^2 = 0$ yazarız; biçimsel olarak gerçek bir cisimde bu aynı kümedir.
 
 2. $S$, $\psi(x, y, c)$ ile tanımlanıyorsa görüntüsü $\exists y \, \psi(x, y, c)$ ile tanımlanır. 1. maddeyi kullanın.
 :::

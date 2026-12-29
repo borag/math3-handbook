@@ -24,7 +24,7 @@ Sonsuz bir $\mathfrak{M}$ için ikinci koşul $\mathfrak{M}$'nin $\lvert M \rver
 
 *Rasyonel doğru.* $(\mathbb{Q}, <)$ doygundur: büyüklüğü $\aleph_0$'dan küçük olan bir küme sonludur ve Alıştırma 5 gereğince sonlu bir küme üzerindeki her tip $\mathbb{Q}$ içinde gerçeklenir. $\aleph_1$-doygun değildir, çünkü $\mathbb{Q}$ üzerindeki $+\infty$ tipini atlar.
 
-*Ultraçarpımlar.* $\mathcal{L}$ sayılabilir ve $U$ sayılabilir eksik bir ultrafiltre olsun. @thm:ulpr-countable-saturation gereğince $U$ modülünde her ultraçarpım, parametrelerin her sayılabilir kümesi üzerindeki her kısmi tipi gerçekler. Demek ki $\aleph_1$-doygundur. Bölüm 3'ün söz verdiği ad budur.
+*Ultraçarpımlar.* $\mathcal{L}$ sayılabilir ve $U$ sayılabilir tam olmayan bir ultrafiltre olsun. @thm:ulpr-countable-saturation gereğince $U$ modülünde her ultraçarpım, parametrelerin her sayılabilir kümesi üzerindeki her kısmi tipi gerçekler. Demek ki $\aleph_1$-doygundur. Bölüm 3'ün söz verdiği ad budur.
 :::
 
 ## Tek değişken yeter

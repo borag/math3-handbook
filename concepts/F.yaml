@@ -9514,7 +9514,7 @@
   term:
     en: countably incomplete ultrafilter
     vi: siêu lọc không đầy đủ đếm được
-    tr: sayılabilir eksik ultrafiltre
+    tr: sayılabilir tam olmayan ultrafiltre
   forms:
     en: [countably incomplete ultrafilters]
     vi: [các siêu lọc không đầy đủ đếm được]
@@ -9631,7 +9631,7 @@
   term:
     en: formally real field
     vi: trường thực hình thức
-    tr: biçimsel gerçek cisim
+    tr: biçimsel olarak gerçek cisim
   forms:
     en: [formally real, formally real fields]
     vi: [thực hình thức, các trường thực hình thức]
@@ -10071,7 +10071,7 @@
   term:
     en: definably connected set
     vi: tập liên thông định nghĩa được
-    tr: tanımlanabilir bağlantılı küme
+    tr: tanımlanabilir anlamda bağlantılı küme
   forms:
     en: [definably connected sets]
     vi: [các tập liên thông định nghĩa được]
@@ -10141,7 +10141,7 @@
   term:
     en: uncountably categorical theory
     vi: lý thuyết phạm trù ở các cỡ không đếm được
-    tr: sayılamaz kategorik teori
+    tr: sayılamaz kardinallerde kategorik teori
   forms:
     en: [uncountably categorical theories, uncountably categorical]
     vi: [các lý thuyết phạm trù ở các cỡ không đếm được]
@@ -10201,7 +10201,7 @@
   term:
     en: order property
     vi: tính chất thứ tự
-    tr: sıra özelliği
+    tr: sıralama özelliği
   forms:
     en: [order properties]
     vi: [các tính chất thứ tự]
@@ -10311,7 +10311,7 @@
   term:
     en: strict order property
     vi: tính chất thứ tự chặt
-    tr: kesin sıra özelliği
+    tr: kesin sıralama özelliği
   forms:
     en: [strict order properties]
     vi: [các tính chất thứ tự chặt]

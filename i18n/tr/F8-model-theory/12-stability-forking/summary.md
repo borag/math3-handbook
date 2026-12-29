@@ -11,7 +11,7 @@ reviewed_by: ""
 - Bir teori ancak ve ancak bütün tipleri tanımlanabilirse, ve ancak ve ancak en az bir sonsuz $\kappa$ için $\kappa$-kararlıysa kararlıdır (@thm:stbl-stable-theories).
 - Kararlı bir teoride bir model üzerindeki bir tipin, daha büyük her küme üzerinde tam olarak bir mirasçısı vardır ve bu tek komirasçıdır (@thm:stbl-unique-heir). Bir formülün modelde ancak ve ancak model üzerinde bölünmüyorsa, ve ancak ve ancak model üzerinde çatallanmıyorsa bir çözümü vardır (@thm:stbl-forking-models).
 - Bir model üzerinde bağımsızlık simetrik ve geçişlidir (@thm:stbl-independence). Cebirsel kapalı cisimlerde cebirsel bağımsızlıktır (@prop:stbl-fields). Tümüyle aşkın teorilerde rankın düşmediğini söyler (@prop:stbl-rank).
-- Kararlı olmayan bir teori bağımsızlık özelliği ya da kesin sıra özelliği taşır (@thm:stbl-dividing-line). Birincisi, VC boyutunun sonsuz olması demektir (@prop:stbl-vc-dimension).
+- Kararlı olmayan bir teori bağımsızlık özelliği ya da kesin sıralama özelliği taşır (@thm:stbl-dividing-line). Birincisi, VC boyutunun sonsuz olması demektir (@prop:stbl-vc-dimension).
 - Uzun merdivenleri olmayan sonlu bir çizge, az sayıda iyi kümenin ve küçük bir artığın birleşimidir ve iki iyi küme arasında ya hemen hemen bütün ayrıtlar vardır ya da hemen hemen hiçbiri yoktur (@prop:stbl-good-partition).
 - İspatsız ifade edilenler: @thm:stbl-general-base, @thm:stbl-kim-pillay ve @thm:stbl-regularity.
 

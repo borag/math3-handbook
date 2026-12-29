@@ -27,7 +27,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 3. kararlı bir teorinin bir modeli üzerindeki bir tipin tanımını yazmak;
 4. bir tipin mirasçılarını ve komirasçılarını bulmak ve bir formülün bir küme üzerinde bölünüp bölünmediğine karar vermek;
 5. bir model üzerinde bağımsızlıkla hesap yapmak ve onu rankla karşılaştırmak;
-6. bir teoriyi sıra özelliğine, bağımsızlık özelliğine ve kesin sıra özelliğine göre haritaya yerleştirmek;
+6. bir teoriyi sıralama özelliğine, bağımsızlık özelliğine ve kesin sıralama özelliğine göre haritaya yerleştirmek;
 7. merdivenlerinin bir sınırı olan sonlu bir çizgeyi iyi kümelere bölmek.
 
 ## Ön koşullar

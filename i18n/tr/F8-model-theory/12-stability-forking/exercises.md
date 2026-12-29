@@ -12,7 +12,7 @@ $$ b_1 \leq a_1 < b_2 \leq a_2 < b_3 \leq a_3 < b_4 \leq a_4 . $$
 :::
 
 ::: exercise exr:stbl-divides {level=1}
-Pozitif tam sayılarda “$x$, $y$'yi böler” formülünün sıra özelliği taşıdığını gösterin. *İpucu.* $2$'nin kuvvetlerini kullanın.
+Pozitif tam sayılarda “$x$, $y$'yi böler” formülünün sıralama özelliği taşıdığını gösterin. *İpucu.* $2$'nin kuvvetlerini kullanın.
 :::
 
 ::: exercise exr:stbl-class-types {level=1}
@@ -28,8 +28,8 @@ Sonsuz bir kümede $x = y$'nin en uzun merdiveninin uzunluğu $2$'dir. $x_1 = y_
 :::
 
 ::: exercise exr:stbl-parameters {level=2}
-1. $(\mathbb{Q}, <)$ içinde $\varphi(x, y, z)$, $x = y \wedge y < z$ olsun. $\varphi$'nin $x$ nesnesi ve $(y, z)$ parametresiyle kararlı olduğunu, $(x, y)$ nesnesi ve $z$ parametresiyle ise sıra özelliği taşıdığını gösterin.
-2. $(\mathbb{Q}, <)$ içinde, sıra özelliği taşıyan ve her sabit $c \in \mathbb{Q}$ için $\psi(x, y, c)$'nin kararlı olduğu bir $\psi(x, (y, z))$ formülü bulun.
+1. $(\mathbb{Q}, <)$ içinde $\varphi(x, y, z)$, $x = y \wedge y < z$ olsun. $\varphi$'nin $x$ nesnesi ve $(y, z)$ parametresiyle kararlı olduğunu, $(x, y)$ nesnesi ve $z$ parametresiyle ise sıralama özelliği taşıdığını gösterin.
+2. $(\mathbb{Q}, <)$ içinde, sıralama özelliği taşıyan ve her sabit $c \in \mathbb{Q}$ için $\psi(x, y, c)$'nin kararlı olduğu bir $\psi(x, (y, z))$ formülü bulun.
 :::
 
 ::: exercise exr:stbl-omega-stable {level=2}
@@ -86,12 +86,12 @@ $\mathfrak{M} \models T$ olsun. $e$ bir parametre sıralısı olmak üzere bir $
 :::
 
 ::: exercise exr:stbl-dividing-line {level=4}
-$\varphi(x, y)$ sıra özelliği taşısın ve bağımsızlık özelliği taşımasın. Dört adım, $T$'nin kesin sıra özelliği taşıdığını gösterir.
+$\varphi(x, y)$ sıralama özelliği taşısın ve bağımsızlık özelliği taşımasın. Dört adım, $T$'nin kesin sıralama özelliği taşıdığını gösterir.
 
 1. $i \in \mathbb{Q}$ için, $\varphi(a_i, b_j)$ ancak ve ancak $i < j$ ise doğru olacak biçimde, $a_i b_i$ sıralılarından oluşan ayırt edilemez bir dizi alın. $S \subseteq \{1, \dots, n\}$ için $\Psi_S(y)$, $\varphi(a_i, y)$'nin $i \in S$ için doğru, öbür $i \leq n$ için yanlış olduğunu söylesin. $\Psi_S$ formülünün çözümü olmayacak biçimde bir $n$ ve bir $S$ bulunduğunu, $0 \leq m \leq n$ ile $S = \{1, \dots, m\}$ ise $\Psi_S$'nin bir çözümü olduğunu gösterin.
 2. $r \notin S$ ve $r + 1 \in S$ olan öyle $S$ ve $r$ bulun ki $\Psi_S$'nin çözümü olmasın, ama $S'$, $r + 1$'in yerine $r$'yi içeren küme olmak üzere $\Psi_{S'}$'nün bir çözümü olsun.
 3. $\theta(y)$, $\Psi_S$'nin $a_r$ ve $a_{r+1}$'siz parçası olsun. $r \leq s \leq r + 1$ olan bir $s$ rasyonel sayısı için $D_s$, $\theta(y) \wedge \varphi(a_s, y)$'nin tanımladığı küme olsun. $s < t$ için $D_t \subsetneq D_s$ olduğunu gösterin.
-4. Kesin sıra özelliği taşıyan bir formül yazın.
+4. Kesin sıralama özelliği taşıyan bir formül yazın.
 :::
 
 ::: exercise exr:stbl-lean {level=2 lean=true}

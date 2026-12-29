@@ -74,8 +74,8 @@ $a \colon \mathbb{N} \to \mathbb{R}$ bir dizi ve $L \in \mathbb{R}$ olsun. Bir $
 :::
 
 ::: exercise exr:ulpr-countably-incomplete {level=2}
-1. Sayılabilir bir küme üzerinde esas olmayan her ultrafiltrenin sayılabilir eksik olduğunu gösterin.
-2. $U$, herhangi bir $I$ kümesi üzerinde bir ultrafiltre olsun. $U$'nun, ancak ve ancak her $n$ için $h^{-1}(n) \notin U$ olacak biçimde bir $h \colon I \to \mathbb{N}$ dönüşümü varsa sayılabilir eksik olduğunu gösterin.
+1. Sayılabilir bir küme üzerinde esas olmayan her ultrafiltrenin sayılabilir tam olmayan olduğunu gösterin.
+2. $U$, herhangi bir $I$ kümesi üzerinde bir ultrafiltre olsun. $U$'nun, ancak ve ancak her $n$ için $h^{-1}(n) \notin U$ olacak biçimde bir $h \colon I \to \mathbb{N}$ dönüşümü varsa sayılabilir tam olmayan olduğunu gösterin.
 :::
 
 ::: exercise exr:ulpr-finite-order {level=2}

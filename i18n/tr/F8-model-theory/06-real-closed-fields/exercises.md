@@ -92,7 +92,7 @@ $$ g^{2m} + \sigma = h f . $$
 $T$, $\mathbb{R}$ cisminin, $<$ içermeyen $\{0, 1, +, -, \cdot\}$ dilindeki teorisi olsun.
 
 1. $\mathcal{L}_{\mathrm{or}}$'nin her formülünün $\mathbb{R}$ içinde cisimler dilinin varlıksal bir formülüne denk olduğunu gösterin. $T$'nin model tam olduğu sonucunu çıkarın.
-2. $T$'nin, biçimsel gerçek cisimler teorisinin model eşlikçisi olduğunu gösterin.
+2. $T$'nin, biçimsel olarak gerçek cisimler teorisinin model eşlikçisi olduğunu gösterin.
 3. Cisimler dilinde, $T$'ye göre $x \geq 0$'a denk olan evrensel bir formül bulun.
 4. Cisimler dilinin hiçbir niceleyicisiz formülünün, parametrelerle bile, $\mathbb{R}$ içinde $[0, \infty)$ kümesini tanımlamadığını gösterin. Demek ki $T$'de niceleyici eleme yoktur.
 :::
@@ -112,7 +112,7 @@ $C$ cebirsel kapalı bir cisim ve $K \subseteq C$, $2 \leq [C : K] < \infty$ ola
 1. $C / K$'nin bir Galois genişlemesi olduğunu gösterin. İpucu: $p > 0$ karakteristiğinde, $C^p$ ve $K^p$, $p$. kuvvetlerin kümeleri olmak üzere, $[C : K]$ ile $[C^p : K^p]$'yi karşılaştırın.
 2. $K' = K(i)$ olsun ve $K' \neq C$ olduğunu varsayın. $q$, $\operatorname{Gal}(C / K')$'nin mertebesini bölen bir asal olsun. $K' \subseteq F \subseteq C$ ve $[C : F] = q$ olan bir $F$ cismi bulun. $C / F$'nin devirli olduğunu, $q$'nun karakteristik olmadığını ve $F$'nin $q$. dereceden ilkel bir birim kök içerdiğini gösterin. İpucu: $q$ karakteristik ise @prop:kumm-artin-schreier önermesini kullanarak $a = \beta^q - \beta \in F$ ile $C = F(\beta)$ yazın ve $x^q - x - a \beta^{q-1}$'in bir $\gamma \in C$ köküne bakın.
 3. @thm:kumm-hilbert90 teoremini kullanarak $a = \beta^q \in F$ ile $C = F(\beta)$ olduğunu gösterin. $N$, $C / F$'nin normu olsun (@def:fext-norm-trace). $\gamma^q = \beta$ olan bir $\gamma \in C$ seçin. $N(\beta) = \pm a$ olduğunu gösterin ve $a$'nın $F$ içinde bir $q$. kuvvet olduğunu çıkarın. Bu bir çelişkidir, dolayısıyla $C = K(i)$ ve $i \notin K$ olur.
-4. $K$ içindeki iki karenin her toplamının $K$ içinde bir kare olduğunu ve $K$'nin biçimsel gerçek olduğunu gösterin. Karakteristik neden $0$'dır?
+4. $K$ içindeki iki karenin her toplamının $K$ içinde bir kare olduğunu ve $K$'nin biçimsel olarak gerçek olduğunu gösterin. Karakteristik neden $0$'dır?
 5. @thm:rcfm-equivalents ile $K$'nin gerçek kapalı olduğu sonucunu çıkarın.
 
 [@artinschreier1927b] kaynağının başlığı, gerçek kapalı cisimlerin bir karakterizasyonunu anar.

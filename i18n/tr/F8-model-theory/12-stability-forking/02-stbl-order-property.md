@@ -1,5 +1,5 @@
 ---
-title: "Sıra özelliği"
+title: "Sıralama özelliği"
 source: content/F8-model-theory/12-stability-forking/02-stbl-order-property.md
 source_hash: "750a3f9f"
 translator: agent:tr-claude-opus-5-6-2026-12
@@ -8,22 +8,22 @@ reviewed_by: ""
 
 Sabit bir $n$ için “$\varphi$'nin uzunluğu $n$ olan bir merdiveni vardır” ifadesi $\mathcal{L}$'nin tek bir cümlesidir. Bu cümle, sonlu bir koşul listesini sağlayan $x_1, \dots, x_n, y_1, \dots, y_n$ sıralılarının bulunduğunu söyler. $T$ teorisi tamdır, dolayısıyla bu cümle ya $T$'nin bütün modellerinde doğrudur ya da hiçbirinde doğru değildir. Demek ki bir sonraki tanım modele bağlı değildir.
 
-::: definition def:stbl-order-property (Sıra özelliği ve kararlı formüller)
-$\varphi(x, y)$ formülünün her $n$ için $T$'nin bir modelinde uzunluğu $n$ olan bir merdiveni varsa, bu formül $T$ içinde **sıra özelliği** (order property) taşır. Sıra özelliği taşımayan bir formüle **kararlı formül** (stable formula) denir.
+::: definition def:stbl-order-property (Sıralama özelliği ve kararlı formüller)
+$\varphi(x, y)$ formülünün her $n$ için $T$'nin bir modelinde uzunluğu $n$ olan bir merdiveni varsa, bu formül $T$ içinde **sıralama özelliği** (order property) taşır. Sıralama özelliği taşımayan bir formüle **kararlı formül** (stable formula) denir.
 :::
 
-Demek ki bir formül ancak ve ancak merdivenlerinin bir sınırı varsa kararlıdır. Sınır farklı formüller için farklı olabilir. Kısım 12.1'deki örnekler, eşitliğin, bir denklik bağıntısının ve bir cisim üzerindeki her polinom denkleminin kararlı olduğunu, $(\mathbb{Z}, <)$ içindeki $x < y$'nin ise sıra özelliği taşıdığını söyler.
+Demek ki bir formül ancak ve ancak merdivenlerinin bir sınırı varsa kararlıdır. Sınır farklı formüller için farklı olabilir. Kısım 12.1'deki örnekler, eşitliğin, bir denklik bağıntısının ve bir cisim üzerindeki her polinom denkleminin kararlı olduğunu, $(\mathbb{Z}, <)$ içindeki $x < y$'nin ise sıralama özelliği taşıdığını söyler.
 
 ::: example ex:stbl-random-graph-order (Rastgele çizge kararlı değildir)
-$E(x, y)$ rastgele çizgenin ayrıt bağıntısı olsun. $n$ tane farklı $b_1, \dots, b_n$ köşesi seçin. Genişletme özelliği (@def:frai-extension-property) gereğince her $i$ için, $b_{i+1}, \dots, b_n$'ye bağlı olan ve $b_1, \dots, b_i$'nin hiçbirine bağlı olmayan bir $a_i$ köşesi vardır. Bu, uzunluğu $n$ olan bir merdivendir. Demek ki ayrıt bağıntısı sıra özelliği taşır. Rastgele çizgenin hiçbir formülü, sonsuz bir köşe kümesi üzerinde bir doğrusal sıralama tanımlamaz; bunu Kısım 12.8 gösterir. “Sıra özelliği” adı tanımlanabilir bir sıralamadan değil, formülün tablosundan söz eder.
+$E(x, y)$ rastgele çizgenin ayrıt bağıntısı olsun. $n$ tane farklı $b_1, \dots, b_n$ köşesi seçin. Genişletme özelliği (@def:frai-extension-property) gereğince her $i$ için, $b_{i+1}, \dots, b_n$'ye bağlı olan ve $b_1, \dots, b_i$'nin hiçbirine bağlı olmayan bir $a_i$ köşesi vardır. Bu, uzunluğu $n$ olan bir merdivendir. Demek ki ayrıt bağıntısı sıralama özelliği taşır. Rastgele çizgenin hiçbir formülü, sonsuz bir köşe kümesi üzerinde bir doğrusal sıralama tanımlamaz; bunu Kısım 12.8 gösterir. “Sıralama özelliği” adı tanımlanabilir bir sıralamadan değil, formülün tablosundan söz eder.
 :::
 
 Kompaktlık gereğince sonlu merdivenlerden, istediğimiz her sıralama boyunca, sonsuz merdivenlere geçebiliriz.
 
 ::: lemma lem:stbl-staircases (Sonsuz merdivenler)
-$\varphi(x, y)$, $T$ içinde sıra özelliği taşısın, $\mathfrak{M} \models T$ olsun ve $(I, <)$ bir doğrusal sıralama olsun. O zaman $\mathfrak{M}$'nin bir $\mathfrak{N}$ elemanter genişlemesi ve $i \in I$ için $\mathfrak{N}$ içinde öyle $a_i, b_i$ sıralıları vardır ki bütün $i, j \in I$ için
+$\varphi(x, y)$, $T$ içinde sıralama özelliği taşısın, $\mathfrak{M} \models T$ olsun ve $(I, <)$ bir doğrusal sıralama olsun. O zaman $\mathfrak{M}$'nin bir $\mathfrak{N}$ elemanter genişlemesi ve $i \in I$ için $\mathfrak{N}$ içinde öyle $a_i, b_i$ sıralıları vardır ki bütün $i, j \in I$ için
 $$ \mathfrak{N} \models \varphi(a_i, b_j) \quad \text{ancak ve ancak} \quad i < j . $$
-Bunları, $a_i b_i$ sıralılarının dizisi $\emptyset$ üzerinde ayırt edilemez olacak biçimde seçebiliriz. Tersine, bir modelde $I = \mathbb{N}$ için böyle sıralılar varsa $\varphi$ sıra özelliği taşır.
+Bunları, $a_i b_i$ sıralılarının dizisi $\emptyset$ üzerinde ayırt edilemez olacak biçimde seçebiliriz. Tersine, bir modelde $I = \mathbb{N}$ için böyle sıralılar varsa $\varphi$ sıralama özelliği taşır.
 :::
 
 ::: proof
@@ -55,9 +55,9 @@ $\varphi(x, y)$ ve $\psi(x, z)$ formüller olsun.
 ::: proof
 1. $a_1, \dots, a_n$ ve $b_1, \dots, b_n$, $\varphi$ için bir merdiven olsun. İki sırayı da sondan okuyun: $c_i = b_{n+1-i}$ ve $d_j = a_{n+1-j}$ olsun. O zaman $\varphi^*(c_i, d_j)$, $\varphi(a_{n+1-j}, b_{n+1-i})$ der. Bu, ancak ve ancak $n + 1 - j < n + 1 - i$ ise, yani ancak ve ancak $i < j$ ise doğrudur. $\varphi^*$'ın karşıtı $\varphi$'dir, dolayısıyla karşıt yön çıkar.
 
-2. $a_1, \dots, a_{n+1}$ ve $b_1, \dots, b_{n+1}$, $\neg \varphi$ için bir merdiven olsun. Demek ki $\varphi(a_i, b_j)$ ancak ve ancak $j \leq i$ ise doğrudur. $i, j \leq n$ için $c_i = a_{n+1-i}$ ve $d_j = b_{n+2-j}$ olsun. O zaman $\varphi(c_i, d_j)$ ancak ve ancak $n + 2 - j \leq n + 1 - i$ ise, yani ancak ve ancak $i < j$ ise doğrudur. $\neg \varphi$ sıra özelliği taşıyorsa $\varphi$ de taşır. Karşıt, $\varphi$ yerine $\neg \varphi$ için aynı ifadedir.
+2. $a_1, \dots, a_{n+1}$ ve $b_1, \dots, b_{n+1}$, $\neg \varphi$ için bir merdiven olsun. Demek ki $\varphi(a_i, b_j)$ ancak ve ancak $j \leq i$ ise doğrudur. $i, j \leq n$ için $c_i = a_{n+1-i}$ ve $d_j = b_{n+2-j}$ olsun. O zaman $\varphi(c_i, d_j)$ ancak ve ancak $n + 2 - j \leq n + 1 - i$ ise, yani ancak ve ancak $i < j$ ise doğrudur. $\neg \varphi$ sıralama özelliği taşıyorsa $\varphi$ de taşır. Karşıt, $\varphi$ yerine $\neg \varphi$ için aynı ifadedir.
 
-3. $\varphi(x, y) \vee \psi(x, z)$'nin sıra özelliği taşıdığını varsayalım. @lem:stbl-staircases gereğince $i \in \mathbb{N}$ için öyle $a_i$ ve $b_i c_i$ sıralıları vardır ki $\varphi(a_i, b_j) \vee \psi(a_i, c_j)$ ancak ve ancak $i < j$ ise doğrudur. $i < j$ olan $\{i, j\}$ kümesini, $\varphi(a_i, b_j)$ doğruysa kırmızıya, aksi hâlde maviye boyayın. Maviyse $\psi(a_i, c_j)$ doğrudur. @thm:cpct-infinite-ramsey gereğince, bütün ikililerinin rengi aynı olan sonsuz bir $H \subseteq \mathbb{N}$ kümesi vardır. Bu renk kırmızı olsun. $i \geq j$ olan $i, j \in H$ için $\varphi(a_i, b_j) \vee \psi(a_i, c_j)$ formülü yanlıştır, $\varphi(a_i, b_j)$ de yanlıştır. Demek ki $i, j \in H$ için $\varphi(a_i, b_j)$ formülü ancak ve ancak $i < j$ ise doğrudur ve $\varphi$ sıra özelliği taşır. Renk maviyse aynı biçimde $\psi$ sıra özelliği taşır. Bu, iki durumda da bir çelişkidir.
+3. $\varphi(x, y) \vee \psi(x, z)$'nin sıralama özelliği taşıdığını varsayalım. @lem:stbl-staircases gereğince $i \in \mathbb{N}$ için öyle $a_i$ ve $b_i c_i$ sıralıları vardır ki $\varphi(a_i, b_j) \vee \psi(a_i, c_j)$ ancak ve ancak $i < j$ ise doğrudur. $i < j$ olan $\{i, j\}$ kümesini, $\varphi(a_i, b_j)$ doğruysa kırmızıya, aksi hâlde maviye boyayın. Maviyse $\psi(a_i, c_j)$ doğrudur. @thm:cpct-infinite-ramsey gereğince, bütün ikililerinin rengi aynı olan sonsuz bir $H \subseteq \mathbb{N}$ kümesi vardır. Bu renk kırmızı olsun. $i \geq j$ olan $i, j \in H$ için $\varphi(a_i, b_j) \vee \psi(a_i, c_j)$ formülü yanlıştır, $\varphi(a_i, b_j)$ de yanlıştır. Demek ki $i, j \in H$ için $\varphi(a_i, b_j)$ formülü ancak ve ancak $i < j$ ise doğrudur ve $\varphi$ sıralama özelliği taşır. Renk maviyse aynı biçimde $\psi$ sıralama özelliği taşır. Bu, iki durumda da bir çelişkidir.
 
 $\varphi \wedge \psi$ formülü $\neg (\neg \varphi \vee \neg \psi)$'ye denktir. Demek ki 2. madde ve “ya da” durumu gereğince kararlıdır.
 :::
@@ -85,7 +85,7 @@ Demek ki hiçbir formül, $\mathbb{C}$ cisminde sonsuz bir kümeyi sıralamaz. �
 Nesne ile parametreye ayrılış önemlidir.
 
 ::: example ex:stbl-splitting (Aynı formül, başka bir ayrılış)
-$(\mathbb{Z}, <)$ içinde $\varphi$, $x < z$ formülü olsun ve geçmeyen bir $y$ değişkeni ekleyin. $(x, z)$ nesnesi ve $y$ parametresiyle kararlıdır, çünkü yalnızca nesne üzerinde bir koşuldur. $x$ nesnesi ve $(z, y)$ parametresiyle sıra özelliği taşır. Bu nedenle kararlı teori tanımı bütün ayrılışlardan söz eder.
+$(\mathbb{Z}, <)$ içinde $\varphi$, $x < z$ formülü olsun ve geçmeyen bir $y$ değişkeni ekleyin. $(x, z)$ nesnesi ve $y$ parametresiyle kararlıdır, çünkü yalnızca nesne üzerinde bir koşuldur. $x$ nesnesi ve $(z, y)$ parametresiyle sıralama özelliği taşır. Bu nedenle kararlı teori tanımı bütün ayrılışlardan söz eder.
 :::
 
 ::: check chk:stbl-order-property
