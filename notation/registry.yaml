@@ -560,6 +560,8 @@ symbols:
         meaning: 'the area of a circle of radius r'
       - scope: D13/11-tutte-polynomial
         meaning: 'the fundamental circuit of an element f outside a base B, as C(f, B)'
+      - scope: A18/04-goldie-theorem
+        meaning: 'the set of the elements of R that are regular modulo the prime radical N, as C(N)'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -6253,6 +6255,8 @@ symbols:
       - scope: D13/11-tutte-polynomial
         meaning: 'the Tutte polynomial of a matroid M or a multigraph G, as T(M; x, y) and T(G; x, y)'
         concept: tutte-polynomial
+      - scope: A18/04-goldie-theorem
+        meaning: 'the torsion submodule of a module M over a semiprime left Goldie ring, the elements killed by a regular element, as T(M)'
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -8632,6 +8636,8 @@ symbols:
         meaning: 'the tail rate, the chance that a hypothesis is true if its statistic is at least z, as Q(z)'
       - scope: D15/03-randomized-hashing
         meaning: 'the set of keys with the answer "yes" for the string w, as Q(w)'
+      - scope: A18/04-goldie-theorem
+        meaning: 'the ring of left fractions of a semiprime left Goldie ring R with respect to its regular elements, as Q(R)'
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -9319,6 +9325,8 @@ symbols:
         meaning: 'the inradius of a convex body K, as r(K)'
       - scope: D15/05-random-walks-electrical
         meaning: 'the resistance of the edge $e$'
+      - scope: A18
+        meaning: 'the right annihilator of a subset X of a ring, the set of r with xr = 0 for all x in X, as r(X)'
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution
@@ -23780,6 +23788,15 @@ symbols:
     volume: A18
   - latex: '\operatorname{Nil}^*(.)'
     meaning: 'the upper nilradical of a ring R, the sum of its nil ideals, as \operatorname{Nil}^*(R)'
+    volume: A18
+  # A18 Noncommutative Rings, Chapter 4
+  - latex: '\operatorname{u.dim} .'
+    meaning: 'the uniform dimension of a module M, as \operatorname{u.dim} M'
+    concept: uniform-dimension
+    volume: A18
+  - latex: '\operatorname{Sing}(.)'
+    meaning: 'the left singular ideal of a ring R, the set of a with essential left annihilator, as \operatorname{Sing}(R)'
+    concept: singular-ideal
     volume: A18
   # A14 Lattices and Universal Algebra, Chapter 1
   - latex: '\bigvee .'
