@@ -15143,3 +15143,389 @@
   home: G26/05-brunn-minkowski/06-brmk-difference
   prerequisites: [difference-body, lebesgue-measure]
   mathlib: none
+- id: parallel-body
+  term:
+    en: parallel body
+    vi: vật thể song song
+  forms:
+    en: [parallel bodies]
+    vi: [các vật thể song song]
+  home: G26/06-mixed-volumes/01-mixv-opening
+  prerequisites: [convex-body, minkowski-sum]
+  mathlib: none
+- id: mixed-volume
+  term:
+    en: mixed volume
+    vi: thể tích hỗn hợp
+  forms:
+    en: [mixed volumes]
+    vi: [các thể tích hỗn hợp]
+  home: G26/06-mixed-volumes/03-mixv-polynomial
+  prerequisites: [convex-body, minkowski-sum, lebesgue-measure]
+  mathlib: none
+- id: minkowski-first-inequality
+  term:
+    en: "Minkowski's first inequality"
+    vi: bất đẳng thức thứ nhất của Minkowski
+  home: G26/06-mixed-volumes/04-mixv-rules
+  prerequisites: [mixed-volume, brunn-minkowski-inequality]
+  mathlib: none
+- id: mixed-subdivision
+  term:
+    en: mixed subdivision
+    vi: phân hoạch hỗn hợp
+  forms:
+    en: [mixed subdivisions]
+    vi: [các phân hoạch hỗn hợp]
+  home: G26/06-mixed-volumes/05-mixv-examples
+  prerequisites: [polytope, minkowski-sum]
+  mathlib: none
+- id: mixed-area-measure
+  term:
+    en: mixed area measure
+    vi: độ đo diện tích hỗn hợp
+  forms:
+    en: [mixed area measures]
+    vi: [các độ đo diện tích hỗn hợp]
+  home: G26/06-mixed-volumes/06-mixv-area
+  prerequisites: [mixed-volume, support-function-convex-body]
+  mathlib: none
+- id: steiner-polynomial
+  term:
+    en: Steiner polynomial
+    vi: đa thức Steiner
+  home: G26/06-mixed-volumes/07-mixv-steiner
+  prerequisites: [parallel-body, mixed-volume]
+  mathlib: none
+- id: quermassintegral
+  term:
+    en: quermassintegral
+    vi: tích phân quermass
+  forms:
+    en: [quermassintegrals]
+    vi: [các tích phân quermass]
+  home: G26/06-mixed-volumes/07-mixv-steiner
+  prerequisites: [mixed-volume]
+  mathlib: none
+- id: intrinsic-volume
+  term:
+    en: intrinsic volume
+    vi: thể tích nội tại
+  forms:
+    en: [intrinsic volumes]
+    vi: [các thể tích nội tại]
+  home: G26/06-mixed-volumes/07-mixv-steiner
+  prerequisites: [quermassintegral]
+  mathlib: none
+- id: kubota-formula
+  term:
+    en: "Kubota's formula"
+    vi: công thức Kubota
+  home: G26/06-mixed-volumes/08-mixv-projections
+  prerequisites: [intrinsic-volume, orthogonal-projection]
+  mathlib: none
+- id: mixed-discriminant
+  term:
+    en: mixed discriminant
+    vi: biệt thức hỗn hợp
+  forms:
+    en: [mixed discriminants]
+    vi: [các biệt thức hỗn hợp]
+  home: G26/06-mixed-volumes/09-mixv-smooth
+  prerequisites: [determinant, mixed-volume]
+  mathlib: none
+- id: alexandrov-fenchel-inequality
+  term:
+    en: Alexandrov-Fenchel inequality
+    vi: bất đẳng thức Alexandrov-Fenchel
+  forms:
+    en: [Alexandrov-Fenchel inequalities]
+    vi: [các bất đẳng thức Alexandrov-Fenchel]
+  home: G26/07-alexandrov-fenchel/01-alfe-opening
+  prerequisites: [mixed-volume, minkowski-first-inequality]
+  mathlib: none
+- id: hyperbolic-quadratic-form
+  term:
+    en: quadratic form with one positive direction
+    vi: dạng toàn phương có một hướng dương
+  forms:
+    en: [quadratic forms with one positive direction, form with one positive direction, forms with one positive direction]
+    vi: [các dạng toàn phương có một hướng dương]
+  home: G26/07-alexandrov-fenchel/02-alfe-forms
+  prerequisites: [bilinear-form, quadratic-form, eigenvalue]
+  mathlib: none
+- id: log-concave-sequence
+  term:
+    en: log-concave sequence
+    vi: dãy lõm loga
+  forms:
+    en: [log-concave sequences]
+    vi: [các dãy lõm loga]
+  home: G26/07-alexandrov-fenchel/05-alfe-general
+  prerequisites: [sequence, logarithm]
+  mathlib: none
+- id: space-filling-curve
+  term:
+    en: space-filling curve
+    vi: đường cong lấp đầy
+  forms:
+    en: [space-filling curves, Peano curve, Peano curves]
+    vi: [các đường cong lấp đầy, đường cong Peano]
+  home: G27/01-peano-curves/01-pean-opening
+  prerequisites: [top-continuous-map, top-interior]
+  mathlib: none
+- id: hilbert-curve
+  term:
+    en: Hilbert curve
+    vi: đường cong Hilbert
+  forms:
+    en: [Hilbert's curve]
+    vi: [đường cong của Hilbert]
+  home: G27/01-peano-curves/02-pean-hilbert
+  prerequisites: [space-filling-curve, metric-contraction]
+  mathlib: none
+- id: peano-continuum
+  term:
+    en: Peano continuum
+    vi: continuum Peano
+  forms:
+    en: [Peano continua]
+    vi: [các continuum Peano]
+  home: G27/01-peano-curves/04-pean-peano-continua
+  prerequisites: [metric-space, top-compact-space, top-connected-space, locally-connected]
+  mathlib: none
+- id: topological-arc
+  term:
+    en: topological arc
+    vi: cung tôpô
+  forms:
+    en: [topological arcs]
+    vi: [các cung tôpô]
+  home: G27/01-peano-curves/04-pean-peano-continua
+  prerequisites: [top-homeomorphism, hausdorff-space]
+  mathlib: none
+- id: arcwise-connected
+  term:
+    en: arcwise connected
+    vi: liên thông cung
+  forms:
+    en: [arcwise connected space, arcwise connected spaces, arc-connected]
+    vi: [không gian liên thông cung]
+  home: G27/01-peano-curves/04-pean-peano-continua
+  prerequisites: [topological-arc, path-connected-space]
+  mathlib: none
+- id: hahn-mazurkiewicz-theorem
+  term:
+    en: Hahn-Mazurkiewicz theorem
+    vi: định lý Hahn-Mazurkiewicz
+  forms:
+    en: [theorem of Hahn and Mazurkiewicz]
+    vi: [định lý của Hahn và Mazurkiewicz]
+  home: G27/01-peano-curves/05-pean-hahn-mazurkiewicz
+  prerequisites: [peano-continuum, space-filling-curve, cantor-set]
+  mathlib: none
+- id: sperner-lemma
+  term:
+    en: Sperner's lemma
+    vi: bổ đề Sperner
+  forms:
+    en: [Sperner lemma, Sperner labelling, Sperner labellings]
+    vi: [cách gán nhãn Sperner]
+  home: G27/01-peano-curves/06-pean-sperner
+  prerequisites: [standard-simplex, barycentric-subdivision]
+  mathlib: none
+- id: kkm-lemma
+  term:
+    en: KKM lemma
+    vi: bổ đề KKM
+  forms:
+    en: [Knaster-Kuratowski-Mazurkiewicz lemma]
+    vi: [bổ đề Knaster-Kuratowski-Mazurkiewicz]
+  home: G27/01-peano-curves/06-pean-sperner
+  prerequisites: [sperner-lemma, top-closed-set]
+  mathlib: none
+- id: surface-area-of-convex-body
+  term:
+    en: surface area of a convex body
+    vi: diện tích mặt của vật thể lồi
+  forms:
+    en: [surface areas of convex bodies]
+    vi: [các diện tích mặt của vật thể lồi]
+  home: G26/08-isoperimetric/02-isym-surface
+  prerequisites: [quermassintegral, minkowski-content, hausdorff-measure]
+  mathlib: none
+- id: isoperimetric-deficit
+  term:
+    en: isoperimetric deficit
+    vi: độ hụt đẳng chu
+  forms:
+    en: [isoperimetric deficits]
+    vi: [các độ hụt đẳng chu]
+  home: G26/08-isoperimetric/03-isym-theorem
+  prerequisites: [surface-area-of-convex-body, isoperimetric-inequality]
+  mathlib: none
+- id: inradius
+  term:
+    en: inradius
+    vi: bán kính nội tiếp
+  forms:
+    en: [inradii]
+    vi: [các bán kính nội tiếp]
+  home: G26/08-isoperimetric/04-isym-steiner
+  prerequisites: [convex-body]
+  mathlib: none
+- id: circumradius
+  term:
+    en: circumradius
+    vi: bán kính ngoại tiếp
+  forms:
+    en: [circumradii]
+    vi: [các bán kính ngoại tiếp]
+  home: G26/08-isoperimetric/04-isym-steiner
+  prerequisites: [convex-body]
+  mathlib: none
+- id: urysohn-inequality
+  term:
+    en: "Urysohn's inequality"
+    vi: bất đẳng thức Urysohn
+  home: G26/08-isoperimetric/05-isym-width
+  prerequisites: [mean-width, isoperimetric-inequality]
+  mathlib: none
+- id: bonnesen-inequality
+  term:
+    en: "Bonnesen's inequality"
+    vi: bất đẳng thức Bonnesen
+  home: G26/08-isoperimetric/06-isym-bonnesen
+  prerequisites: [isoperimetric-inequality, inradius, circumradius]
+  mathlib: none
+- id: fraenkel-asymmetry
+  term:
+    en: Fraenkel asymmetry
+    vi: độ bất đối xứng Fraenkel
+  home: G26/08-isoperimetric/08-isym-stability
+  prerequisites: [lebesgue-measure, isoperimetric-inequality]
+  mathlib: none
+# G26 Convex Geometry, Chapter 9: John's theorem.
+- id: john-ellipsoid
+  term:
+    en: John ellipsoid
+    vi: ellipsoid John
+  forms:
+    en: [John ellipsoids]
+    vi: [các ellipsoid John]
+  home: G26/09-john-ellipsoid/02-jhne-ellipsoid
+  prerequisites: [ellipsoid, convex-body, determinant]
+- id: lowner-ellipsoid
+  term:
+    en: Löwner ellipsoid
+    vi: ellipsoid Löwner
+  forms:
+    en: [Löwner ellipsoids]
+    vi: [các ellipsoid Löwner]
+  home: G26/09-john-ellipsoid/02-jhne-ellipsoid
+  prerequisites: [ellipsoid, convex-body, determinant]
+- id: john-decomposition
+  term:
+    en: John decomposition of the identity
+    vi: phân tích John của ánh xạ đồng nhất
+  forms:
+    en: [John decomposition, John decompositions]
+    vi: [phân tích John]
+  home: G26/09-john-ellipsoid/03-jhne-john
+  prerequisites: [john-ellipsoid, identity-matrix]
+- id: banach-mazur-distance
+  term:
+    en: Banach-Mazur distance
+    vi: khoảng cách Banach-Mazur
+  forms:
+    en: []
+    vi: []
+  home: G26/09-john-ellipsoid/04-jhne-distance
+  prerequisites: [convex-body, linear-map, normed-space]
+- id: brascamp-lieb-inequality
+  term:
+    en: geometric Brascamp-Lieb inequality
+    vi: bất đẳng thức Brascamp-Lieb hình học
+  forms:
+    en: [Brascamp-Lieb inequality]
+    vi: [bất đẳng thức Brascamp-Lieb]
+  home: G26/09-john-ellipsoid/05-jhne-brascamp-lieb
+  prerequisites: [john-decomposition, lebesgue-integral, holder-inequality]
+- id: volume-ratio
+  term:
+    en: volume ratio
+    vi: tỉ số thể tích
+  forms:
+    en: [volume ratios]
+    vi: []
+  home: G26/09-john-ellipsoid/06-jhne-ratio
+  prerequisites: [john-ellipsoid, volume]
+- id: reverse-isoperimetric-inequality
+  term:
+    en: reverse isoperimetric inequality
+    vi: bất đẳng thức đẳng chu ngược
+  forms:
+    en: []
+    vi: []
+  home: G26/09-john-ellipsoid/06-jhne-ratio
+  prerequisites: [isoperimetric-inequality, volume-ratio, surface-area]
+- id: volume-product
+  term:
+    en: volume product
+    vi: tích thể tích
+  forms:
+    en: [volume products]
+    vi: [các tích thể tích]
+  home: G26/10-polar-bodies/03-plbd-santalo-point
+  prerequisites: [convex-body, polar-polytope, lebesgue-measure]
+  mathlib: none
+- id: santalo-point
+  term:
+    en: Santaló point
+    vi: điểm Santaló
+  forms:
+    en: [Santaló points]
+    vi: [các điểm Santaló]
+  home: G26/10-polar-bodies/03-plbd-santalo-point
+  prerequisites: [convex-body, polar-polytope, centre-of-mass]
+  mathlib: none
+- id: blaschke-santalo-inequality
+  term:
+    en: Blaschke-Santaló inequality
+    vi: bất đẳng thức Blaschke-Santaló
+  forms:
+    en: [Blaschke-Santaló inequalities]
+    vi: [các bất đẳng thức Blaschke-Santaló]
+  home: G26/10-polar-bodies/04-plbd-inequality
+  prerequisites: [volume-product, santalo-point, steiner-symmetrization]
+  mathlib: none
+- id: unconditional-body
+  term:
+    en: unconditional body
+    vi: vật thể không điều kiện
+  forms:
+    en: [unconditional bodies]
+    vi: [các vật thể không điều kiện]
+  home: G26/10-polar-bodies/06-plbd-mahler
+  prerequisites: [convex-body]
+  mathlib: none
+- id: hanner-polytope
+  term:
+    en: Hanner polytope
+    vi: đa diện Hanner
+  forms:
+    en: [Hanner polytopes]
+    vi: [các đa diện Hanner]
+  home: G26/10-polar-bodies/06-plbd-mahler
+  prerequisites: [polar-polytope, convex-body]
+  mathlib: none
+- id: zonoid
+  term:
+    en: zonoid
+    vi: zonoid
+  forms:
+    en: [zonoids]
+    vi: [các zonoid]
+  home: G26/10-polar-bodies/07-plbd-cases
+  prerequisites: [zonotope, hausdorff-distance]
+  mathlib: none
