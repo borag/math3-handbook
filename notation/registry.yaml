@@ -551,6 +551,8 @@ symbols:
         concept: collapsing-function
       - scope: D15/05-random-walks-electrical
         meaning: 'the commute time $H(u, v) + H(v, u)$'
+      - scope: F12/03-greek-mathematics
+        meaning: 'the area of a circle of radius r'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -3095,6 +3097,8 @@ symbols:
         meaning: 'the lattice of flats of a matroid M, ordered by inclusion, as L(M)'
       - scope: D13/10-matroid-duality-minors
         meaning: 'the lattice of flats of a matroid M, as L(M)'
+      - scope: F12/03-greek-mathematics
+        meaning: 'the fractions m/n with mb < na'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -13573,6 +13577,8 @@ symbols:
         meaning: 'the least mean share of differing places over the couplings of two laws of blocks of length n, as d_n(\mu, \nu)'
       - scope: T8/03-liouville-e-pi
         meaning: 'the least common multiple of 1, ..., n'
+      - scope: F12/03-greek-mathematics
+        meaning: 'the diagonal numbers'
   - latex: 'h_T'
     meaning: the smoothing density
     volume: P3
