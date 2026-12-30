@@ -9184,6 +9184,10 @@ symbols:
     meaning: the coefficient of determination 1 - RSS/TSS
     concept: coefficient-of-determination
     volume: P2
+    local:
+      - scope: C13/03-variance-reduction
+        meaning: 'the squared multiple correlation of $f$ with the controls'
+        concept: control-variate
   - latex: '\operatorname{VIF}_{.}'
     meaning: the variance inflation factor of regressor j
     concept: variance-inflation-factor
@@ -15078,6 +15082,10 @@ symbols:
     meaning: the true coefficients of a sparse linear model, with the support S of size k
     concept: lasso
     volume: C5
+    local:
+      - scope: C13/03-variance-reduction
+        meaning: 'the best control coefficient $\operatorname{Cov}(f, h)/\operatorname{Var} h$'
+        concept: control-variate
   # C5 Data Analysis, Chapter 5
   - latex: 'R^*'
     meaning: the Bayes error, the error rate of the Bayes classifier
@@ -24456,6 +24464,39 @@ symbols:
     meaning: 'the injective tuples of a decidable object M indexed by the finite set c'
     concept: schanuel-topos
     volume: F10
+  # C13 Monte Carlo Methods, Chapter 3
+  - latex: '\hat{\theta}_{\mathrm{anti}}'
+    meaning: 'the antithetic estimator, the mean of $m$ pair means $\frac{1}{2}(f(U_i) + f(1 - U_i))$'
+    concept: antithetic-variates
+    volume: C13
+  - latex: '\hat{\theta}_\beta'
+    meaning: 'the control estimator $\bar{f} - \beta(\bar{h} - \mu_h)$ with the coefficient $\beta$'
+    concept: control-variate
+    volume: C13
+  - latex: 'S_{fh}'
+    meaning: 'the sample covariance of the values $f(X_i)$ and the control values $h(X_i)$, with the divisor $n$'
+    concept: control-variate
+    volume: C13
+  - latex: 'S_{hh}'
+    meaning: 'the sample variance of the control values $h(X_1), \dots, h(X_n)$, with the divisor $n$'
+    concept: control-variate
+    volume: C13
+  - latex: '\hat{\theta}_{\mathrm{reg}}'
+    meaning: 'the regression estimator, a control estimator whose coefficient is 0 when $S_{hh}$ is below a floor'
+    concept: regression-estimator
+    volume: C13
+  - latex: '\hat{\theta}_{\mathrm{str}}'
+    meaning: 'the stratified estimator $\sum_k p_k \bar{f}_k$'
+    concept: stratified-estimator
+    volume: C13
+  - latex: '\hat{\theta}_{\mathrm{cube}}'
+    meaning: 'the stratified estimator with one uniform point in each of $k^d$ small cubes'
+    concept: stratified-estimator
+    volume: C13
+  - latex: '\hat{\theta}_{\mathrm{LHS}}'
+    meaning: 'the Latin hypercube estimator, the mean of $f$ over a Latin hypercube sample'
+    concept: latin-hypercube-sampling
+    volume: C13
   # F10 Topos Theory, Chapter 11
   - latex: '\mathbb{A}'
     meaning: a partial combinatory algebra
