@@ -569,6 +569,8 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: A18/06-cyclic-algebras-crossed-products
+        meaning: 'the norm \prod_{\sigma \in G} \sigma(a) of an element a of K for a finite group G of automorphisms of K, as N(a)'
       - scope: A20/04-real-imaginary-roots
         meaning: 'the set of the positive roots alpha with w(alpha) negative, as N(w)'
       - scope: P7/07-empirical-processes
@@ -4446,6 +4448,9 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
+      - scope: A18/06-cyclic-algebras-crossed-products
+        meaning: 'a factor set, a function G \times G \to K^\times with the cocycle condition, as c(\sigma, \tau)'
+        concept: factor-set
       - scope: G14/13-chern-classes
         meaning: 'the total Chern class of a locally free sheaf \mathcal{E}, the sum of its Chern classes, as c(\mathcal{E})'
         concept: chern-class-chow
@@ -6168,6 +6173,8 @@ symbols:
     concept: order-of-element
     volume: A3
     local:
+      - scope: A18/06-cyclic-algebras-crossed-products
+        meaning: 'the order of a nonzero twisted Laurent series, the least i with a nonzero coefficient of t^i'
       - scope: A7/09-hilbert-samuel
         meaning: the order of g at the origin, the least degree of a term of its numerator
       - scope: G27/02-paracompact-spaces
@@ -9177,6 +9184,9 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
+      - scope: A18/06-cyclic-algebras-crossed-products
+        meaning: 'the ring of twisted Laurent series with t a = \sigma(a) t, as K((t; \sigma))'
+        concept: twisted-laurent-series
       - scope: F13/06-indp-unprovable
         meaning: 'the largest coefficient in the code \alpha of an ordinal, at any depth of the exponents, as K(\alpha)'
       - scope: P7/07-empirical-processes
@@ -15976,6 +15986,9 @@ symbols:
     concept: field-trace
     volume: D5
     local:
+      - scope: A18/06-cyclic-algebras-crossed-products
+        meaning: 'the trace \sum_{\sigma \in G} \sigma(a) of an element a of K for a finite group G of automorphisms of K, as \operatorname{Tr}(a)'
+        concept: field-trace
       - scope: G14/05-serre-duality
         meaning: 'the trace of a rational form \omega under a finite morphism of curves'
         concept: trace-of-differentials
@@ -24242,6 +24255,19 @@ symbols:
   - latex: '\operatorname{Sing}(.)'
     meaning: 'the left singular ideal of a ring R, the set of a with essential left annihilator, as \operatorname{Sing}(R)'
     concept: singular-ideal
+    volume: A18
+  # A18 Noncommutative Rings, Chapter 6
+  - latex: '(./., ., .)'
+    meaning: 'the cyclic algebra (K/F, \sigma, b), with the basis 1, u, ..., u^{n-1} over K, u a = \sigma(a) u and u^n = b'
+    concept: cyclic-algebra
+    volume: A18
+  - latex: 'K^G'
+    meaning: 'the fixed field of a group G of automorphisms of a field K'
+    concept: fixed-field
+    volume: A18
+  - latex: '\operatorname{Nrd}(.)'
+    meaning: 'the reduced norm of an element x of a cyclic algebra of degree 3, the determinant of y \mapsto yx over K, as \operatorname{Nrd}(x)'
+    concept: cyclic-algebra
     volume: A18
   # A14 Lattices and Universal Algebra, Chapter 1
   - latex: '\bigvee .'
