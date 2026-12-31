@@ -1909,6 +1909,8 @@ symbols:
         meaning: the given function of a renewal equation
       - scope: C13/01-monte-carlo-integration
         meaning: 'the normal quantile $\Phi^{-1}(1 - a/2)$ of an interval with the level $1 - a$'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the generating vector of a rank-1 lattice rule'
   - latex: 'z_p'
     meaning: the pth percentile of the standard normal curve
     concept: normal-percentile
@@ -2068,6 +2070,8 @@ symbols:
         meaning: 'a Markov control, a feedback u_s = \alpha(s, X_s)'
       - scope: D15/03-randomized-hashing
         meaning: 'the load factor \alpha = n/m'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the smoothness $\alpha > 1/2$ of the Korobov space'
       - scope: D13/12-hyperplane-arrangements
         meaning: 'the seat of person 1 in a seating at a round table'
       - scope: C23/01-single-population
@@ -2288,6 +2292,8 @@ symbols:
       - scope: D6
         meaning: 'the involution of the ring of symmetric functions with \omega(e_n) = h_n'
         concept: omega-involution
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the kernel $2\pi^2 (x^2 - x + 1/6)$ of the worst-case error of a lattice rule'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -4320,6 +4326,8 @@ symbols:
       - scope: D13/10-matroid-duality-minors
         meaning: 'the set of the edges at a vertex v of a graph, as \delta(v)'
         concept: graph-bond
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the local discrepancy $A([0, a))/n - \lvert a \rvert_\times$'
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -5646,6 +5654,8 @@ symbols:
       - scope: D13/07-order-complexes
         meaning: 'a complex, a family of finite sets closed under subsets'
         concept: reduced-euler-characteristic
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'a random shift, uniform on $[0, 1)^d$'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -7234,6 +7244,8 @@ symbols:
         meaning: 'the least value of I(p, W) + s d(p, W) over all test channels W, as A(s)'
       - scope: D15/04-fingerprints-identity-testing
         meaning: 'the polynomial \sum_i a_i z^{n-i} of a string a of n bits, as A(z)'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the number of points of $P$ in a box $B$, as in $A([0, a))$'
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -8352,6 +8364,8 @@ symbols:
     concept: standard-model-floating-point
     volume: C1
     local:
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the weight $\gamma_j$ of the coordinate $j$ in a weighted function space, and the product weight $\gamma_u = \prod_{j \in u} \gamma_j$ of a set $u$ of coordinates'
       - scope: C3/11-gmres
         meaning: the entry gamma_k of the rotated beta e_1 in GMRES, with ||r_k|| = |gamma_{k+1}|
       - scope: C8/10-liouville-arnold
@@ -8796,6 +8810,8 @@ symbols:
         meaning: 'the rate in the value e^{\lambda (T - t)} \Psi(x) of the Merton problem'
       - scope: D9/08-sharp-thresholds
         meaning: 'the smaller of p and 1 - p, for a biased bit with parameter p'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the exponent in $(1/(2\alpha), 1]$ of the bound of the component-by-component construction'
       - scope: C13/04-importance-sampling
         meaning: 'the Lebesgue measure, as d\lambda, and in Section 4.6 the tilt of an exponential tilting, which P3 writes $\theta$'
       - scope: G27/01-peano-curves
@@ -9242,6 +9258,8 @@ symbols:
     local:
       - scope: N11/10-krylov-safonov
         meaning: the closed cube with center x_0 and side l, as Q_l(x_0)
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the mean $\frac{1}{n} \sum_{i<n} f(x_i)$ over the points of $P$'
   - latex: 'K(.)'
     meaning: the Peano kernel of a quadrature error functional, as K(t)
     concept: peano-kernel
@@ -9642,6 +9660,8 @@ symbols:
         meaning: 'the resolvent kernel of a Wiener-Hopf operator, as r(x, y)'
       - scope: G26/08-isoperimetric
         meaning: 'the inradius of a convex body K, as r(K)'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the weight $\prod_{j : h_j \ne 0} \lvert h_j \rvert^{2\alpha}/\gamma_j$ in the norm of the Korobov space'
       - scope: D15/05-random-walks-electrical
         meaning: 'the resistance of the edge $e$'
       - scope: A18
@@ -9745,6 +9765,8 @@ symbols:
         meaning: 'the Lovász extension of f'
       - scope: N24/09-wiener-hopf
         meaning: 'the transform \int f(x) e^{i\omega x} dx of a function on the line, as \hat f(\omega)'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the Fourier coefficients of a function on $[0, 1)^d$'
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -9952,6 +9974,8 @@ symbols:
         meaning: 'the mollifier'
       - scope: C23/03-structured-populations
         meaning: 'the mean age of the mothers at the births in the stable population'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the constant $2 \zeta(2 \alpha \lambda)$ of the bound of the component-by-component construction'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -10356,6 +10380,8 @@ symbols:
       - scope: F11/09-covering-types-hopf-fibration
         meaning: 'the map \Omega(B, b_0) \to \mathrm{fib}_f(b_0), q \mapsto (e_0, f_0 \bullet q), of a pointed map f'
         concept: fibre-sequence
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the local discrepancy $A([0, a))/n - \lvert a \rvert_\times$ of a point set'
       - scope: D15/06-streaming-sketches
         meaning: 'the failure probability'
   - latex: '\tau F'
@@ -13099,6 +13125,8 @@ symbols:
         meaning: 'the quadratic model $m_k(p)$ of $f$ around the point $x_k$'
       - scope: P3/09-conditional-expectations
         meaning: the conditional mean of the state in the Kalman filter
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the integers of the Sobol'' recurrence, with $v_k = m_k/2^k$'
   - latex: 'v_k'
     meaning: the mean with exponential weights of the squares of the gradients in Adam
     concept: adam-method
@@ -14356,6 +14384,8 @@ symbols:
         meaning: 'the probability that a query for a fixed y \notin S gets the answer "yes"'
       - scope: C13/01-monte-carlo-integration
         meaning: 'the third absolute central moment $\mathbb{E} \lvert f(X) - \theta \rvert^3$'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the Zaremba index of a lattice rule in two dimensions'
       - scope: D15/07-dimension-reduction-nns
         meaning: 'the exponent \ln(1/p_1)/\ln(1/p_2) of a locality-sensitive family'
   - latex: 'k_i'
@@ -16716,6 +16746,8 @@ symbols:
         meaning: 'the squared distance to $[a, b]$'
       - scope: G24/08-complex-coordinates
         meaning: 'the root of unity e^{i360^\circ/n} in an exercise on a regular polygon'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the Riemann zeta function'
   - latex: '\partial'
     meaning: the point outside S where the minimal chain is after \zeta
     concept: minimal-chain
@@ -24807,6 +24839,44 @@ symbols:
   - latex: 'C_\varepsilon'
     meaning: 'the sample size $z^2 \sigma^2/\varepsilon^2$ that a known $\sigma$ would give'
     concept: sequential-stopping-rule
+    volume: C13
+  # C13 Monte Carlo Methods, Chapter 5
+  - latex: '\lvert a \rvert_\times'
+    meaning: 'the volume $a_1 \cdots a_d$ of the box $[0, a)$'
+    volume: C13
+  - latex: 'D^*_n'
+    meaning: 'the star discrepancy of $n$ points, the supremum of the local discrepancy over boxes $[0, a)$'
+    concept: star-discrepancy
+    volume: C13
+  - latex: 'D_2'
+    meaning: 'the $L^2$ discrepancy, the $L^2$ norm of the local discrepancy'
+    concept: l2-discrepancy
+    volume: C13
+  - latex: 'V_{\mathrm{HK}}(.)'
+    meaning: 'the variation of a function in the sense of Hardy and Krause, anchored at $1$'
+    concept: hardy-krause-variation
+    volume: C13
+  - latex: '\varphi_b(.)'
+    meaning: 'the radical inverse in base $b$, which mirrors the digits of $i$ at the point'
+    concept: van-der-corput-sequence
+    volume: C13
+  - latex: 's_b(.)'
+    meaning: 'the sum of the digits of $n$ in base $b$'
+    volume: C13
+  - latex: 'h_R'
+    meaning: 'the Haar function of a dyadic rectangle $R$, with the values $\pm 1$ on its four quarters'
+    volume: C13
+  - latex: 'L^\perp'
+    meaning: 'the dual lattice $\{ h \in \mathbb{Z}^d : h \cdot z \equiv 0 \pmod n \}$ of a rank-1 lattice rule'
+    concept: rank-one-lattice-rule
+    volume: C13
+  - latex: 'e_n(.)'
+    meaning: 'the worst-case error of the rank-1 lattice rule with $n$ points and the generating vector $z$'
+    concept: component-by-component-construction
+    volume: C13
+  - latex: 'Q_n^\Delta(.)'
+    meaning: 'the randomly shifted rule $\frac{1}{n} \sum_{i<n} f(\{x_i + \Delta\})$'
+    concept: random-shift
     volume: C13
   # C13 Monte Carlo Methods, Chapter 4
   - latex: 'w_u'
