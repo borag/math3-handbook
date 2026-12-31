@@ -25494,3 +25494,20 @@ symbols:
   - latex: '\mathbf{x}^*'
     meaning: 'an inner equilibrium of a Lotka-Volterra system, with all coordinates positive'
     volume: C23
+  # D15 Randomized Algorithms, Chapter 8
+  - latex: '\Gamma[.]'
+    meaning: 'the list, or the set, of an event or a set of events together with its neighbours in a dependency graph, as $\Gamma[i]$ or $\Gamma[I]$'
+    concept: event-dependency-graph
+    volume: D15
+  - latex: '\operatorname{code}(.)'
+    meaning: 'the code word of a string of random bits under an encoding, as $\operatorname{code}(r)$'
+    concept: entropy-compression
+    volume: D15
+  - latex: 'q_I'
+    meaning: 'the alternating sum of Shearer for a set $I$ of events, with $q_\emptyset$ for the empty set'
+    concept: lovasz-local-lemma
+    volume: D15
+  - latex: '\operatorname{occ}(.)'
+    meaning: 'the set of the events that occur at an assignment $\sigma$, as $\operatorname{occ}(\sigma)$'
+    concept: partial-rejection-sampling
+    volume: D15
