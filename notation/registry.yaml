@@ -2899,6 +2899,9 @@ symbols:
         scope: N6/12-riesz-representation
       - scope: T8/04-lindemann-weierstrass
         meaning: 'z has a smaller real part than w, or the same real part and a smaller imaginary part'
+      - scope: A17
+        meaning: 'majorization between two real lists, x \prec y: the sums of the k largest entries of x are at most those of y, and the full sums are equal'
+        concept: majorization
   - latex: '\forall .'
     meaning: for all, the universal quantifier
     concept: universal-quantifier
@@ -4568,6 +4571,9 @@ symbols:
         concept: phi-type
       - scope: N24/12-numerical-methods
         meaning: 'the sum with N equal steps for a Cauchy integral, as S_N(z)'
+      - scope: A17/03-majorization
+        meaning: 'the sum of the k largest entries of a real list x, as S_k(x)'
+        concept: majorization
   # N1 Calculus, Chapter 9
   - latex: 'T_{.}'
     meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
@@ -25646,3 +25652,23 @@ symbols:
     meaning: 'the exponential specialization, the ring homomorphism with ex(p_1) = t and ex(p_k) = 0 for k >= 2'
     concept: exponential-specialization
     volume: D6
+  - latex: '. \prec_w .'
+    meaning: 'weak majorization between two real lists, x \prec_w y: the sums of the k largest entries of x are at most those of y'
+    concept: weak-majorization
+    volume: A17
+  - latex: '. \prec_{w \log} .'
+    meaning: 'weak log-majorization between two lists with entries >= 0, x \prec_{w \log} y: the products of the k largest entries of x are at most those of y'
+    concept: log-majorization
+    volume: A17
+  - latex: '. \prec_{\log} .'
+    meaning: 'log-majorization between two lists with entries >= 0, x \prec_{\log} y: weak log-majorization with equal full products'
+    concept: log-majorization
+    volume: A17
+  - latex: '.^\downarrow'
+    meaning: 'the entries of a real list x in decreasing order, as x^\downarrow'
+    concept: majorization
+    volume: A17
+  - latex: '.^\uparrow'
+    meaning: 'the entries of a real list x in increasing order, as x^\uparrow'
+    concept: majorization
+    volume: A17
