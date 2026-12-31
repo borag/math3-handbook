@@ -410,6 +410,8 @@ symbols:
       - scope: G14/09-hilbert-polynomials
         meaning: 'the Hilbert polynomial of a coherent sheaf \mathcal{F} on a projective space, or of the structure sheaf of a closed subscheme X, as P_\mathcal{F} and P_X'
         concept: hilbert-polynomial-of-sheaf
+      - scope: C23/03-structured-populations
+        meaning: 'the product A_t \cdots A_1 of random projection matrices'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -1090,6 +1092,8 @@ symbols:
         meaning: Lebesgue's curve, the map lambda extended linearly over the gaps of C
       - scope: G27/02-paracompact-spaces
         meaning: 'the long line, a copy of [0, 1) for each countable ordinal'
+      - scope: C23/03-structured-populations
+        meaning: 'the Leslie matrix of an age-structured population'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -1155,6 +1159,8 @@ symbols:
         meaning: 'the norm of an interpolation map, a Lebesgue constant'
       - scope: N24/12-numerical-methods
         meaning: 'the logarithm operator on the circle, with the kernel -(1/4\pi) log(4 sin^2((t - s)/2))'
+      - scope: C23/03-structured-populations
+        meaning: 'the long-run growth rate E ln(g Y + (1 - g) \sigma) of a seed bank'
       - scope: D6
         meaning: 'the ring of symmetric functions over Z in the variables x_1, x_2, ...'
         concept: ring-of-symmetric-functions
@@ -1708,6 +1714,8 @@ symbols:
         meaning: 'the area of a segment of a parabola'
       - scope: C23/02-competing-species
         meaning: 'the sum of the three sizes in the May-Leonard system'
+      - scope: C23/03-structured-populations
+        meaning: 'the part of a projection matrix for survival and moves'
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -1950,6 +1958,8 @@ symbols:
         meaning: 'the number of cells of each cuckoo table'
       - scope: C23/01-single-population
         meaning: 'the intrinsic growth rate, the per capita growth rate of a small population'
+      - scope: C23/03-structured-populations
+        meaning: 'the growth rate \ln \lambda, or the root of the continuous Euler-Lotka equation'
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -3391,6 +3401,8 @@ symbols:
         meaning: 'the relative risk aversion in Section 10.6, and 2 r / \sigma^2 in Section 10.7'
       - scope: D9/09-invariance-principle
         meaning: 'the noise rate in T_{1 - gamma} f'
+      - scope: C23/03-structured-populations
+        meaning: 'the stochastic growth rate of a product of random matrices'
       - scope: C13/04-importance-sampling
         meaning: 'the Cramér root, the positive root of $\mathbb{E} e^{\gamma X} = 1$'
   - latex: '\Gamma(x)'
@@ -4407,6 +4419,8 @@ symbols:
         meaning: 'an affine bijection from \mathbb{K}^{n-1} onto a hyperplane H'
       - scope: C23/02-competing-species
         meaning: 'the Dulac function of the Rosenzweig-MacArthur model'
+      - scope: C23/03-structured-populations
+        meaning: 'the Laplace transform of the maternity function in the Euler-Lotka equation'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -4859,6 +4873,8 @@ symbols:
         meaning: 'the suspension unit map X \to \Omega(\Sigma X, \mathrm{N}), x \mapsto m_x \bullet m_{x_0}^{-1}'
       - scope: C23/02-competing-species
         meaning: 'the rate at which eaten prey turns into predators'
+      - scope: C23/03-structured-populations
+        meaning: 'the survival of a seed in the soil for one year'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -6503,6 +6519,8 @@ symbols:
         meaning: 'the separation distance of a chain at the time t'
       - scope: C5/07-k-means
         meaning: the silhouette of the point x_i in a partition
+      - scope: C23/03-structured-populations
+        meaning: 'the spectral abscissa of a matrix A, the largest real part of an eigenvalue of A, as s(A)'
       - meaning: the syndrome of a word, as s(y) = H y^T
         scope: D5/02-linear-codes
       - scope: G7/08-divisors-riemann-roch
@@ -6574,6 +6592,8 @@ symbols:
         meaning: 'the number of bits that a filter writes'
       - scope: D15/04-fingerprints-identity-testing
         meaning: 'the matrix with B_{ij} = 2^{w(ij)} on the edges'
+      - scope: C23/03-structured-populations
+        meaning: 'the birth rate B(t) of an age-structured population'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -8431,6 +8451,8 @@ symbols:
     local:
       - scope: D15/07-dimension-reduction-nns
         meaning: 'the sum Z_1^2 + \dots + Z_k^2 of squares of independent standard normal numbers'
+      - scope: C23/03-structured-populations
+        meaning: 'the random number of seeds from one seed that germinates'
   - latex: 'T'
     meaning: the upper triangular matrix of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -8780,6 +8802,8 @@ symbols:
         meaning: Lebesgue's map of the Cantor set C onto the square
       - scope: C23/01-single-population
         meaning: 'the birth rate of one individual; in the delay section a root of the characteristic equation'
+      - scope: C23/03-structured-populations
+        meaning: 'the growth factor, the Perron root of a projection matrix'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -8833,6 +8857,8 @@ symbols:
         concept: reduced-euler-characteristic
       - scope: D15/06-streaming-sketches
         meaning: 'the count of the item i, the number of times it occurs in a stream'
+      - scope: C23/03-structured-populations
+        meaning: 'the fertility of the age class i of a Leslie matrix'
   - latex: 'A_k'
     meaning: the truncated SVD of rank k of a matrix A
     concept: truncated-svd
@@ -9924,6 +9950,8 @@ symbols:
         concept: wiener-hopf-factorization
       - scope: N15/04-pseudoconvexity
         meaning: 'the mollifier'
+      - scope: C23/03-structured-populations
+        meaning: 'the mean age of the mothers at the births in the stable population'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -10234,6 +10262,8 @@ symbols:
         meaning: 'an idempotent of K[S_n] of rank 1 on the Specht module of \lambda, as e_\lambda'
       - scope: F13/08-fragments
         meaning: 'the towers of ordinals with e_0 = \omega and e_{n + 1} = \omega^{e_n}, as e_n'
+      - scope: C23/03-structured-populations
+        meaning: 'the elasticity of the growth factor to the entry a_{ij}'
       - scope: D6
         meaning: 'the elementary symmetric function e_k, and e_\lambda = e_{\lambda_1} e_{\lambda_2} ...'
         concept: elementary-symmetric-function
@@ -12476,6 +12506,8 @@ symbols:
         concept: compact-operator
       - scope: C23/01-single-population
         meaning: 'the carrying capacity of a population'
+      - scope: C23/03-structured-populations
+        meaning: 'the next generation matrix F(I - S)^{-1}'
       - scope: G25/02-desargues-coordinates
         meaning: the kernel of the translation group of a plane
         concept: kernel-of-translations
@@ -12991,6 +13023,8 @@ symbols:
         meaning: 'the solution of the equation on (0, T), as u_T'
         concept: finite-section-method
   # C4 Optimization, Chapter 11
+      - scope: C23/03-structured-populations
+        meaning: 'the ratio e^{-\lambda t} n_i(t) / w_i in the general relative entropy'
   - latex: '\sigma^2(.)'
     meaning: the variance sigma^2(x) of the stochastic gradient at x
     concept: stochastic-gradient
@@ -13039,6 +13073,8 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the ratio of the radiocarbon activity of a sample to the modern standard'
         concept: conventional-radiocarbon-age
+      - scope: C23/03-structured-populations
+        meaning: 'the part of a projection matrix for births'
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -13093,6 +13129,8 @@ symbols:
         meaning: 'the length of the code word of the letter x, as \ell_x'
       - scope: F11/08-circle-fundamental-group
         meaning: 'the loop of the bouquet W_A for an element a of A, as \ell_a'
+      - scope: C23/03-structured-populations
+        meaning: 'the chance that a newborn lives to the age class i, the product s_1 \cdots s_{i-1}'
   # N6 Measure, Chapter 11
   - latex: 'S^{n-1}'
     meaning: the unit sphere of R^n, the vectors of length 1
@@ -13543,6 +13581,8 @@ symbols:
         concept: haar-space
       - scope: P6/12-feynman-kac
         meaning: 'the potential of the weight Z_s'
+      - scope: C23/03-structured-populations
+        meaning: 'the matrix of the rates of death and of moves in a stage model'
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -13987,6 +14027,8 @@ symbols:
         meaning: the countable set of points x with more than one minimum point at the time t
       - scope: P6/01-quadratic-variation
         meaning: 'a second continuous local martingale, and in the section on jumps a Poisson process of rate lambda'
+      - scope: C23/03-structured-populations
+        meaning: 'the size of a population in a random environment at the time t'
   # P3 Probability Theory, Chapter 13
   - latex: '\mathbb{W}'
     meaning: the Wiener measure on the space of continuous paths
@@ -14161,6 +14203,8 @@ symbols:
         meaning: 'the weight of the unique perfect matching of minimum weight'
       - scope: D13/12-hyperplane-arrangements
         meaning: 'the common kernel of the normals'
+      - scope: C23/03-structured-populations
+        meaning: 'the integral of e^{-ra} \ell(a), the total of the stable age shape'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -14688,6 +14732,8 @@ symbols:
         meaning: 'the harmonic sum with the base function g'
       - scope: G14/11-characteristic-p
         meaning: 'a lift of Frobenius, an endomorphism of the sheaf of functions of a lift modulo p^2'
+      - scope: C23/03-structured-populations
+        meaning: 'the births G(t) to the females that are alive at the time 0'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -15651,6 +15697,8 @@ symbols:
         meaning: 'the copies in one mean'
       - scope: F12/04-archimedes-and-apollonius
         meaning: 'the latus rectum of a conic, the parameter of its symptom'
+      - scope: C23/03-structured-populations
+        meaning: 'the survival function: \ell(a) is the chance that a newborn lives to the age a'
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem
@@ -15681,6 +15729,8 @@ symbols:
         meaning: 'the order of a finite abelian group'
       - scope: D15/06-streaming-sketches
         meaning: 'the number of counters of Misra-Gries, or of values kept by the sketch of @def:skch-kmv'
+      - scope: C23/03-structured-populations
+        meaning: 'the maternity function k(a) = \ell(a) f(a)'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -15849,6 +15899,8 @@ symbols:
         meaning: 'the number of means'
       - scope: C23/01-single-population
         meaning: 'the growth law, the per capita growth rate as a function of the size'
+      - scope: C23/03-structured-populations
+        meaning: 'the fraction of the seeds that germinate in a year'
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -15936,6 +15988,8 @@ symbols:
         meaning: 'the function of q that extends m - H, with the slope \pi + \varepsilon far away'
       - scope: D15/06-streaming-sketches
         meaning: 'the frequency vector'
+      - scope: C23/03-structured-populations
+        meaning: 'the fertility f(a) at the age a in continuous time'
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -16816,6 +16870,8 @@ symbols:
         meaning: 'the importance weight $\pi/q$ of a proposal $q$ for the target $\pi$'
       - scope: D15/06-streaming-sketches
         meaning: 'the width of a sketch, the number of counters in one row'
+      - scope: C23/03-structured-populations
+        meaning: 'the stable distribution, the right Perron vector of a projection matrix'
   - latex: 'X_l'
     meaning: the location of an error
     concept: error-locator-polynomial
@@ -16841,6 +16897,8 @@ symbols:
         meaning: the sum of the weights of the paths of a discrete gradient from a critical cell sigma to a critical cell tau, as n(\sigma, \tau)
       - scope: C17/11-self-concordant-barriers
         meaning: 'the Newton step of a self-concordant function phi at x, as n(x) = -\nabla^2 \phi(x)^{-1} \nabla \phi(x)'
+      - scope: C23/03-structured-populations
+        meaning: 'the density of the females of age a at the time t, as n(t, a)'
   - latex: 'w_0'
     meaning: the longest element of the Weyl group
     concept: longest-element
@@ -16960,6 +17018,8 @@ symbols:
         meaning: the basic reproduction number of an epidemic
       - scope: D13/13-zaslavsky-theorem
         meaning: 'the region of \mathcal{S}_n where x_1 > x_2 > \dots > x_n > x_1 - 1'
+      - scope: C23/03-structured-populations
+        meaning: 'the net reproductive number \rho(F(I - S)^{-1}) of a projection matrix F + S'
   # N9 Partial Differential Equations, Chapter 3
   - latex: 'M_u(x, r)'
     meaning: the mean of u over the sphere of radius r with center x
@@ -17270,6 +17330,8 @@ symbols:
         meaning: the dual weight w^(1-p') of a weight w in A_p
       - scope: N24/03-hilbert-schmidt-kernels
         meaning: 'the positive eigenfunction of the operator K^T with the transposed kernel'
+      - scope: C23/03-structured-populations
+        meaning: 'the reproductive values, the left Perron vector of a projection matrix'
   - latex: 'G_{1000}'
     meaning: the random (5, 10)-regular Tanner graph with 1000 positions and seed 1
     concept: tanner-graph
@@ -22738,6 +22800,8 @@ symbols:
         meaning: 'the weighted sum of the vectors of the neighbors of the vertex i'
       - scope: D15/06-streaming-sketches
         meaning: 'the random sign of the item $i$'
+      - scope: C23/03-structured-populations
+        meaning: 'the survival from the age class i to the class i + 1'
   - latex: 'M_\Delta'
     meaning: 'the symplectic toric manifold that Delzant constructs from the polytope \Delta'
     concept: symplectic-toric-manifold
@@ -25628,6 +25692,16 @@ symbols:
   - latex: '\mathbf{x}^*'
     meaning: 'an inner equilibrium of a Lotka-Volterra system, with all coordinates positive'
     volume: C23
+  # C23 Mathematical Biology, Chapter 3
+  - latex: '\bar T'
+    meaning: 'the mean age of the mothers at the births, the generation time'
+    volume: C23
+  - latex: '\mathcal{H}'
+    meaning: 'the general relative entropy, the sum of v_i w_i H(u_i)'
+    volume: C23
+  - latex: 'c^*'
+    meaning: 'the limit of e^{-rt} B(t) in the renewal theorem'
+    volume: C23
   # D15 Randomized Algorithms, Chapter 8
   - latex: '\Gamma[.]'
     meaning: 'the list, or the set, of an event or a set of events together with its neighbours in a dependency graph, as $\Gamma[i]$ or $\Gamma[I]$'
@@ -25658,6 +25732,9 @@ symbols:
   - latex: 'm^*'
     meaning: the points of a line m that are not on a given second line
     volume: G25
+    local:
+      - scope: C23/03-structured-populations
+        meaning: 'the conserved number v^T n(0), the limit of every u_i'
   # D6 Algebraic Combinatorics, Chapter 2
   - latex: '\Lambda^{.}'
     meaning: 'the part of degree n of the ring of symmetric functions, as \Lambda^n'
