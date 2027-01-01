@@ -579,6 +579,8 @@ symbols:
     local:
       - scope: A18/06-cyclic-algebras-crossed-products
         meaning: 'the norm \prod_{\sigma \in G} \sigma(a) of an element a of K for a finite group G of automorphisms of K, as N(a)'
+      - scope: C21/04-computing-equilibria
+        meaning: 'the length of the path with the dropped label k'
       - scope: A20/04-real-imaginary-roots
         meaning: 'the set of the positive roots alpha with w(alpha) negative, as N(w)'
       - scope: C24/03-observability
@@ -1296,6 +1298,8 @@ symbols:
     local:
       - scope: A20/06-integrable-highest-weight
         meaning: 'the integral weights'
+      - scope: C21/04-computing-equilibria
+        meaning: 'the best-response polytope of the row player, the points x >= 0 with B^T x <= 1'
       - scope: C21/01-strategic-games
         meaning: 'Rosenthal''s potential of a congestion game'
       - scope: P5/10-gaussian-channel
@@ -1337,6 +1341,8 @@ symbols:
     concept: qr-factorization
     volume: A1
     local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the best-response polytope of the column player, the points y >= 0 with A y <= 1'
       - scope: A20/02-kac-moody-by-generators
         meaning: 'the root lattice, the integer span of the simple roots of a realization'
       - scope: F10/06-internal-logic
@@ -3176,6 +3182,8 @@ symbols:
     local:
       - scope: A20/05-affine-loop-algebras
         meaning: 'the twisted loop algebra of an automorphism'
+      - scope: C21/04-computing-equilibria
+        meaning: 'the set of the labels of a point of P or Q'
       - scope: A14/05-ordered-groups-holder
         meaning: 'the set of the fractions m/n with e^m <= g^n, for an element g of an Archimedean ordered group, as L(g)'
       - scope: A20/06-integrable-highest-weight
@@ -11477,6 +11485,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the bound on the regret of each player in an ε-Nash equilibrium'
       - scope: P8/01-sub-gaussian
         meaning: with an index, independent random signs
       - scope: G13/02-spectrum-of-a-ring
@@ -12233,6 +12243,9 @@ symbols:
     meaning: the successor
     concept: initial-function
     volume: F5
+    local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the successor circuit of an instance of END-OF-LINE'
   - latex: '\operatorname{proj}^k_i'
     meaning: the projection of k arguments onto the i-th
     concept: initial-function
@@ -13276,6 +13289,8 @@ symbols:
     concept: frobenius-endomorphism
     volume: T4
     local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the golden ratio'
       - scope: C21/03-nash-fixed-points
         meaning: 'the Nash map of a finite game, which moves each mixed strategy toward the pure strategies with a gain'
       - scope: C17/12-path-following
@@ -23254,6 +23269,9 @@ symbols:
   - latex: 'G_k'
     meaning: 'two triangles that are joined by three paths with k edges each'
     volume: C7
+    local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the graph of the pairs of vertices with all labels except possibly k'
   # N15 Several Complex Variables, Chapter 4
   - latex: '\operatorname{PSH}(.)'
     meaning: 'the plurisubharmonic functions on an open set, as \operatorname{PSH}(\Omega)'
@@ -24111,6 +24129,9 @@ symbols:
     meaning: 'the function t <c, x> + phi(x) whose minimizer is the point x(t) of the central path'
     concept: central-path
     volume: C17
+    local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the Fibonacci numbers with f_0 = 1, f_1 = 2'
   - latex: 'x_F'
     meaning: 'the analytic centre of Q for a barrier phi, the minimizer of phi'
     concept: central-path
@@ -25909,3 +25930,12 @@ symbols:
     meaning: 'the shifted block Hankel matrix with the block h_{i+j} at the place (i, j), as H^\sigma_{r,s}'
     concept: block-hankel-matrix
     volume: C24
+  # C21 Game Theory, Chapter 4
+  - latex: '\operatorname{pred}'
+    meaning: 'the predecessor circuit of an instance of END-OF-LINE'
+    concept: end-of-line-problem
+    volume: C21
+  - latex: '0^n'
+    meaning: 'the string of n zeros'
+    concept: end-of-line-problem
+    volume: C21
