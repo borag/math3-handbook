@@ -1102,6 +1102,9 @@ symbols:
         meaning: 'the long line, a copy of [0, 1) for each countable ordinal'
       - scope: C23/03-structured-populations
         meaning: 'the Leslie matrix of an age-structured population'
+      - scope: D6/03-hall-inner-product
+        meaning: 'the dual Cauchy kernel, the product of the 1 + x_i y_j'
+        concept: cauchy-kernel
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -1276,6 +1279,9 @@ symbols:
         meaning: 'the inner product of two words of n bits modulo 2'
       - scope: N15/01-holomorphic-functions
         meaning: 'the inner product of \mathbb{C}^n, linear in the first slot, the sum of z_j \bar w_j'
+      - scope: D6
+        meaning: 'the Hall inner product of two symmetric functions, with <h_\lambda, m_\mu> = 1 if \lambda = \mu and 0 if not'
+        concept: hall-inner-product
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
@@ -1291,6 +1297,9 @@ symbols:
         meaning: 'the subspace of the vectors that are orthogonal to a subset with respect to a form'
       - scope: A14/03-boolean-algebras-stone-duality
         meaning: 'the largest open set disjoint from an open set O, the complement of its closure, as O^\perp'
+      - scope: D6
+        meaning: 'the skewing operator of a symmetric function f, the adjoint of the product with f, as f^\perp'
+        concept: skewing-operator
   - latex: 'P'
     meaning: the projection matrix on a subspace
     concept: projection-matrix
@@ -2650,6 +2659,8 @@ symbols:
         meaning: 'the running cost of a control problem, as f(x, u)'
       - scope: D15/07-dimension-reduction-nns
         meaning: 'the image Gx/\sqrt k or Rx/\sqrt k of a point x, as f(x)'
+      - scope: D6/03-hall-inner-product
+        meaning: 'a symmetric function f in the variables x_1, x_2, ..., y_1, y_2, ..., as f(x, y)'
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -4749,6 +4760,9 @@ symbols:
       - scope: C24/02-controllability
         meaning: 'the reachable set at the time T from the state x^0, as R_T(x^0)'
         concept: reachable-set
+      - scope: D6/03-hall-inner-product
+        meaning: 'the coefficient of m_\mu in p_\lambda, the number of ways to give the parts of \lambda to the places of \mu, as R_{\lambda\mu}'
+        concept: power-sum-symmetric-function
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -6633,6 +6647,8 @@ symbols:
     local:
       - scope: C13/01-monte-carlo-integration
         meaning: 'the square integrable functions on $[0, 1]^d$ with variance at most 1'
+      - scope: D6/03-hall-inner-product
+        meaning: 'the part of degree d of the product of the 1 + x_i x_j over all i < j'
   # D11 Olympiad Combinatorics, Chapter 12
   - latex: '\operatorname{mex} .'
     meaning: the least natural number that is not in a finite set S of natural numbers, as mex S
@@ -12575,6 +12591,9 @@ symbols:
         concept: kernel-of-translations
       - scope: G25/03-projective-space-axioms
         meaning: the endomorphisms of the group T of elations that keep the elations with each centre
+      - scope: D6/03-hall-inner-product
+        meaning: 'the Cauchy kernel, the product of the 1/(1 - x_i y_j)'
+        concept: cauchy-kernel
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -14036,6 +14055,9 @@ symbols:
         meaning: 'the space of the functions P(x)e^{-x} with polynomials P of degree less than n, as N_n'
       - scope: G26/07-alexandrov-fenchel
         meaning: 'the number of linear extensions of a poset with the fixed element z in place i, as N_i'
+      - scope: D6/03-hall-inner-product
+        meaning: 'the number of contingency tables with row sums \lambda and column sums \mu, as N_{\lambda\mu}'
+        concept: contingency-table
   - latex: '. \ast_{.} .'
     meaning: the amalgamated free product G_1 *_H G_2 of two groups over H
     concept: amalgamated-free-product
@@ -14808,6 +14830,8 @@ symbols:
         meaning: 'a lift of Frobenius, an endomorphism of the sheaf of functions of a lift modulo p^2'
       - scope: C23/03-structured-populations
         meaning: 'the births G(t) to the females that are alive at the time 0'
+      - scope: D6/03-hall-inner-product
+        meaning: 'the product of the 1 + x_i x_j over all i < j, the series of all finite graphs on 1, 2, ...'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -23700,6 +23724,10 @@ symbols:
   - latex: 'f_\lambda'
     meaning: 'the differential of a lift of Frobenius on the open set U_\lambda, divided by p, as a map of 1-forms'
     volume: G14
+    local:
+      - scope: D6/03-hall-inner-product
+        meaning: 'the forgotten symmetric function \omega(m_\lambda)'
+        concept: forgotten-symmetric-function
   - latex: 'h_{\lambda\mu}'
     meaning: 'the map from 1-forms on the twist to functions with f_\mu - f_\lambda = d h_{\lambda\mu}'
     volume: G14
