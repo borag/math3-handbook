@@ -2972,6 +2972,9 @@ symbols:
         meaning: 'B - A is positive semidefinite, for symmetric matrices A and B'
       - scope: A17/02-weyl-inequalities
         meaning: 'B - A is positive semidefinite, for Hermitian matrices A and B'
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the order of the states of a monotone chain; for spins, $\sigma_v \le \tau_v$ at each site $v$, as $\sigma \preceq \tau$'
+        concept: monotone-coupling
   - latex: '. \prec .'
     meaning: a is below b in a partial order and a differs from b
     concept: partial-order
@@ -5151,6 +5154,9 @@ symbols:
         meaning: 'the largest norm of a point of a convex body K, as \rho(K)'
       - scope: D13/12-hyperplane-arrangements
         meaning: 'the rank n - \dim x of an element x of the intersection poset, as \rho(x)'
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the path metric of a graph $H$, the length of a shortest path from $x$ to $y$ in $H$, as $\rho(x, y)$'
+        concept: path-coupling
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -6764,6 +6770,9 @@ symbols:
         concept: zeta-polynomial
       - scope: G27/03-stone-cech-compactification
         meaning: 'the zero set of a continuous real function f, as Z(f)'
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the partition function of the hardcore model, the sum of $\lambda^{\lvert J \rvert}$ over the independent sets $J$, as $Z(\lambda)$'
+        concept: hardcore-model
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -7345,6 +7354,9 @@ symbols:
         meaning: Ackermann's function in the form A_0(j) = j + 1, A_k(j) = A_{k-1} applied j + 1 times to j
       - scope: F5/03-primitive-recursion
         meaning: the row n -> A(m, n) of the Ackermann-Péter function, as A_m(n)
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the set of the colours that no neighbour of $v$ has in the colouring $x$, as $A_v(x)$'
+        concept: glauber-dynamics
   # D3 Graph Theory, Chapter 1
   - latex: "\\kappa'(.)"
     meaning: the edge connectivity of a graph G, the least number of edges whose removal disconnects G
@@ -7514,6 +7526,10 @@ symbols:
     meaning: the least element of a poset; \hat{1} is the greatest element
     concept: graded-poset
     volume: D2
+    local:
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the least state of a monotone chain; $\hat{1}$ is the greatest state'
+        concept: monotone-coupling
   # D2 Combinatorics, Chapter 10
   - latex: '\operatorname{fix}(.)'
     meaning: the number of points of a finite set that a permutation or a group element g fixes, as fix(g)
@@ -26118,3 +26134,12 @@ symbols:
     meaning: 'the annihilator of a subspace in the dual space, or back in V'
     concept: annihilator
     volume: G25
+  # D15 Randomized Algorithms, Chapter 9
+  - latex: '\lambda_c(.)'
+    meaning: 'the uniqueness threshold $(\Delta - 1)^{\Delta - 1}/(\Delta - 2)^{\Delta}$ of the hardcore model for the largest degree $\Delta$, as $\lambda_c(\Delta)$'
+    concept: uniqueness-threshold
+    volume: D15
+  - latex: 'F^{0}_{-T}'
+    meaning: 'the composition $f_{-1} \circ f_{-2} \circ \cdots \circ f_{-T}$ of the random maps of the times $-1, \dots, -T$'
+    concept: coupling-from-the-past
+    volume: D15
